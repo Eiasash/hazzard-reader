@@ -4,203 +4,368 @@
 
 **Syncope** is transient loss of consciousness from cerebral hypoperfusion, distinct from seizures, true vertigo, and multifactorial disequilibrium. Posture, meals, medications, neck pressure, auditory or focal neurologic clues, and recovery speed narrow the cause. A focused history and orthostatic vitals guide safe disposition and targeted testing.
 
-## Definitions and epidemiology
+## Was it a faint, a seizure or a fall
 
-### Clinical definitions and patterns
+**Syncope** is a transient loss of consciousness from cerebral hypoperfusion. The patient is unresponsive, loses postural tone, and recovers spontaneously and completely.
 
-**Syncope** is a transient loss of consciousness (TLOC) from cerebral hypoperfusion. It causes unresponsiveness and lost postural tone with spontaneous, complete recovery. Syncope frequently presents as an otherwise unexplained fall in older adults.
+It was not syncope if he had focal neurologic signs, such as double vision or slurred speech, or needed oxygen or glucose to recover. Think of vertebrobasilar ischemia, hypoxemia or hypoglycemia.
 
-Vertebrobasilar transient ischemic attack (TIA), hypoxemia, and hypoglycemia are not true syncope. These mimics produce focal deficits or require intervention for recovery. Hypoperfusion during syncope can trigger seizures, though seizures rarely cause syncope.
+Older adults often have no warning and forget losing consciousness, so syncope looks like an unexplained fall. A head injury or a fracture is more common in syncope, because protective reflexes are lost. An unexplained fall is worked up like unexplained syncope<span class="study-source-link"> (ESC, 2018)</span>.
 
-**Dizziness** is an abnormal perception of the body's spatial relationship. Patients often report imbalance alone or dizziness before syncope or falls. Pallor, syncope, prolonged standing, palpitations, or relief when lying down suggest cardiovascular dizziness.
+Jerks do not exclude syncope. Hypoperfusion during syncope can trigger seizures, though seizures rarely cause syncope.
 
-Dizziness falls into four clinical patterns with distinct time courses. **Vertigo** and presyncope are usually acute and episodic. Disequilibrium and nonspecific dizziness are usually chronic and sustained.
+**Syncope or generalized seizure**
 
-### Epidemiology and downstream harm
-
-Syncope causes 3% of emergency department (ED) visits. Annual incidence rises to **2% to 6%** in older adults. Up to 40% of cases remain unexplained despite extensive inpatient testing. Unlike young adults, whose syncope is mostly vasovagal, older adults more often have cardiovascular causes.
-
-Dizziness affects **4% to 30%** of adults aged 65 years or older and is more common in women. Chronic dizziness is associated with problems across multiple domains:
-
-- Falls, fear of falling, and functional disability
-- Orthostatic hypotension (OH) and stroke
-- Depressive symptoms, polypharmacy, and social isolation
-
-**Syncope, vertigo, presyncope, and disequilibrium time courses**
-
-| Pattern | Typical time course | Classic presentation |
+| What you ask about | Syncope | Generalized seizure |
 | --- | --- | --- |
-| Syncope | Acute, self-limited | Brief TLOC, unexplained fall |
-| Vertigo and presyncope | Acute and episodic | Spinning or impending faint |
-| Disequilibrium and nonspecific | Chronic and sustained | Leg unsteadiness or vague imbalance |
+| Trigger | Emotion, straining, standing up | Usually none |
+| Warning before | Tiredness, nausea, sweating, **vision that narrows** | None, or an aura such as an odd smell |
+| Length of the jerks | Often 1 to 10 seconds, never more than 15 | 30 to 60 seconds |
+| Start of the jerks | After he lost consciousness | Mostly as he lost consciousness |
+| Face | Pale | Cyanotic, frothing at the mouth |
+| Tongue bite | Rare, at the tip | Sometimes, at the side |
+| **Aching muscles** afterward | Sometimes | Often, so they point to a seizure |
+| Confusion afterward | Less than 5 minutes | Many minutes to hours |
 
-```chart
-type: bar
-title: Syncope epidemiology and 1-year ED outcomes (%)
-Lifetime syncope prevalence (up to) | 47% | p. 665
-Unexplained syncope after inpatient workup (up to) | 40% | p. 666
-1-year ED recurrence requiring admission | 16% | p. 665
-1-year post-ED mortality | 7% | p. 665
-1-year post-ED device insertion | 6.0% | p. 665
-Annual syncope incidence (older adults) (2%–6%) | 6% | p. 665
-```
+An older patient can stay confused or tired for longer after a faint, and be misdiagnosed with a seizure.
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–666</a> · <a href="?chapter=45#p670">p. 670</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665</a>, <a href="?chapter=45#p669">669–670</a>, <a href="?chapter=45#p673">673</a>; Harrison 22e, p. 3419; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7e29198920ca95a14795d359">Asked 1x · 2023</a></p>
 
-## Pathophysiology and causes of syncope
+## What to do first: pressure, ECG, and look for a bleed
 
-### Age-related physiology and baroreflex blunting
+Ask the patient or a witness about the **1 to 2 hours** before the event: a meal, a medicine, exercise, standing up or straining. Ask also about heart disease.
 
-Standing pools 500 to 1,000 mL of blood in the legs and splanchnic vessels. Venous return and cardiac output fall. Normally, carotid sinus and aortic arch baroreceptors trigger the baroreflex. Sympathetic outflow rises and vagal tone falls, boosting heart rate (HR), vascular resistance, and blood pressure (BP).
+### Blood pressure lying, standing and after meals
 
-Aging blunts this defense through a **decline in baroreflex sensitivity** and impaired beta-adrenergic signaling. Resting sympathetic activity and norepinephrine rise with age, yet postural HR and vasoconstriction diminish. Therefore, tachycardia is an unreliable sign of hypovolemia in older adults.
+In one review of older inpatients, **postural blood pressure** had the highest yield of all tests, yet was measured in only 38% of episodes. Measure it before intravenous fluids, which spoil the test.
 
-Older adults face volume loss from blunted thirst, diuretics, and renal salt wasting. Salt wasting reflects lower renin and aldosterone alongside higher atrial natriuretic peptide (ANP). Diastolic stiffness limits ventricular filling, while chronic hypertension shifts **cerebral autoregulation** upward. Sudden BP drops trigger ischemia at usually safe pressures, though chronic BP control may lower OH risk.
+Average two lying readings over 5 minutes, then measure at 1 and 3 minutes standing.
 
-### Cardiac and noncardiac classification
+Measure also during the activity that preceded the event. For a meal or a medicine, measure before it and 30 and 60 minutes after. Ambulatory blood pressure monitoring can catch falls after meals or exercise that are otherwise missed<span class="study-source-link"> (Ham's 8e, ch. 36)</span>.
 
-Syncope divides into cardiac and noncardiac causes. **Cardiac syncope** causes about one-third of older-adult cases and raises mortality at any age. Clues include chest pain, dyspnea, palpitations, cyanosis, or an abnormal electrocardiogram (ECG). High troponin or B-type natriuretic peptide (BNP) also signals cardiac syncope, and myocardial infarction (MI) can lack chest pain.
+### A hidden bleed
 
-![Table 45-1: Cardiac and noncardiac causes of syncope (p. 667)](hazzard8e_ch45_table45-1_p667.webp)
+Upper gastrointestinal bleeding in an older patient may first show as syncope or postural hypotension. Suspect it when:
 
-Structural heart lesions, arrhythmias, and noncardiac conditions all contribute. Up to 40% of cases remain **unexplained**, often from missed OH, postprandial hypotension, drugs, or occult arrhythmias.
+- he takes an NSAID
+- the urea is too high for the creatinine (BUN-to-creatinine ratio above 20:1)
+- the pulse is fast (with age it may not rise on standing despite volume loss)
 
-**Syncope classification: reflex, orthostatic, cardiac, and mimics (Table 45-1)**
+The hemoglobin may still be normal at first. Do a **rectal examination** and look for melena.
 
-| Syncope category | Key mechanisms and causes | Distinguishing clinical features |
+### ECG and blood tests
+
+Obtain a **baseline ECG** in every patient. Check troponin and serial ECGs for cardiac symptoms.
+
+Order other blood tests by suspicion: dehydration, anemia, adrenal insufficiency, hypoxia or diabetes. Pulmonary embolism can present with syncope, breathlessness and pleuritic chest pain<span class="study-source-link"> (ESC, 2018)</span>.
+
+### Further tests
+
+The **rhythm recorded during syncope** is the gold standard for cardiac syncope. If it is normal, arrhythmia is excluded. A Holter without symptoms does not exclude it, and pauses only during sleep do not prove the cause.
+
+**Which test for which patient**
+
+| The patient has | Test | What to know |
 | --- | --- | --- |
-| **Reflex (neurally mediated)** | Vasovagal, reflex or situational (cough, swallow, post-micturition, defecation), and carotid sinus hypersensitivity or syndrome | Peaks at ages 10–30 years; older adults are less likely to have a warning prodrome |
-| **Orthostatic hypotension** | Volume depletion or dehydration, medications, adrenal insufficiency, autonomic failure, and postprandial hypotension | Triggered by standing up, meals, or preload-lowering drugs; blunted postural heart rate response |
-| **Cardiac — structural or myocardial** | Severe aortic stenosis, hypertrophic cardiomyopathy (HCM), valve or prosthetic disease, coronary anomalies, masses, myocardial infarction (MI), pericardial disease, dilated cardiomyopathy, myocarditis | Together with arrhythmias, about one-third of older-adult cases; higher mortality; MI may lack chest pain |
-| **Cardiac — arrhythmias** | Bradyarrhythmias (atrioventricular [AV] block, sinus node dysfunction [SND]); tachyarrhythmias (supraventricular [SVT] or ventricular tachycardia [VT], long QT, Wolff-Parkinson-White [WPW] syndrome) | Higher morbidity and mortality at any age; may cause dyspnea, chest pain, palpitations, cyanosis, or abnormal ECG |
-| **Other noncardiac and mimics** | Vascular or pulmonary (hemorrhage, aortic dissection, pulmonary embolism [PE], pulmonary hypertension, respiratory failure, vertebral artery compression); mimics (seizure, stroke, transient ischemic attack [TIA], hypoxemia, hypoglycemia) | Focal neurologic deficits or recovery needing oxygen or glucose exclude true syncope; seizures rarely cause syncope |
+| Known heart disease or a suspicious murmur | **Echocardiography** | It helps most in aortic stenosis and mitral regurgitation. |
+| Syncope during or just after exertion | **Exercise stress test** | If he cannot exercise, a pharmacologic stress test or angiography may be needed. |
+| Syncope almost every day | **Holter** | In unselected patients 24 hours yield only 1% to 2%. |
+| Unexplained syncope that comes less often | **Loop recorder** | External if it comes more than once a month, implanted if less.<br>Hazzard advises implanting early. The ESC does so in recurrent syncope likely to return, without high-risk features. |
+| Suspected arrhythmia that prolonged monitoring missed | **Electrophysiologic study** | It helps most with sinus bradycardia of 50 or less, bifascicular block, a previous infarction, or palpitations. |
+| Syncope on prolonged standing, or unexplained | **Tilt test** | It can show delayed orthostatic hypotension. False positives are common. |
+| Focal neurologic signs or a suspected seizure | **Brain imaging or EEG** | Without these, both rarely help. |
 
-**How to read syncope categories (Table 45-1)**
+<p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p671">671–672</a>, <a href="?chapter=84#p1312">Ch. 84 p. 1312</a>, <a href="?chapter=85#p1332">Ch. 85 p. 1332</a>; Harrison 22e, pp. 161, 318, 2381; Ham's 8e, pp. 383, 386; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-34ff8f5428c6552af1c3341b">Asked 1x · 2022</a></p>
 
-- **Cardiac (structural + arrhythmias):** accounts for about **one-third** of older-adult syncope and carries higher mortality at any age — look for chest pain, dyspnea, palpitations, or abnormal ECG (MI may lack chest pain).
-- **Reflex vs orthostatic:** reflex (vasovagal, situational, carotid sinus) often lacks a prodrome in older adults; orthostatic follows standing, meals, or preload-lowering drugs.
-- **Mimics rule:** focal neurologic deficits, seizures, or recovery requiring oxygen/glucose exclude true syncope, although the book's table of causes lists seizure disorder, stroke, and TIA as noncardiac causes.
+## The pressure falls on standing
 
-### Orthostatic hypotension and offending drugs
+### Why it happens with age
 
-**Orthostatic hypotension (OH)** is a blood pressure drop on standing from supine or sitting. Threshold is systolic BP (SBP) drop ≥20 mm Hg or diastolic BP (DBP) drop ≥10 mm Hg. Either threshold alone establishes OH. Average two supine readings over 5 minutes, then recheck immediately and at 1 and 3 minutes upright.
+Standing pools 500 to 1,000 mL of blood in the legs and splanchnic vessels. Venous return and cardiac output fall. The **baroreflex** limits the drop in pressure: the heart speeds up and the vessels tighten.
 
-**Diagnostic patterns and thresholds for orthostatic hypotension**
+With normal aging **the baroreflex becomes less sensitive**. Sympathetic activity is higher, yet the heart and the vessels respond to it less.
 
-| OH pattern | Diagnostic threshold or timing | Key clinical feature |
-| --- | --- | --- |
-| Baseline supine hypertension | Systolic drop ≥30 mm Hg | Proposed higher cutoff for greater specificity<span class="study-source-link"> (AHA, 2024)</span> |
-| Delayed OH | Drop appears after 3 minutes | Missed on brief standing |
-| Initial OH | Fall ≥40 systolic and/or ≥20 mm Hg diastolic within 15 seconds | Rapid transient drop; symptoms within a few steps |
-| Neurogenic OH | Heart-rate rise to systolic drop ratio <0.5 beats/min per mm Hg | Weakness, falls, coat-hanger pain, platypnea |
+Older adults are also prone to a low blood volume. The aging kidney wastes salt, because renin and aldosterone fall. Blunted thirst and diuretics add to this.
 
-**How to read orthostatic hypotension (OH) diagnostic patterns**
+**Exam:** more sensitive osmoreceptors were a wrong choice for the autonomic change of normal aging. Osmoreceptors control thirst and vasopressin.
 
-- **Supine hypertension:** a systolic fall of **30 mm Hg** instead of **20 mm Hg** has been proposed to increase specificity<span class="study-source-link"> (American Heart Association, 2024)</span>.
-- **Timing variants:** **initial OH** is a transient fall of **≥40 systolic and/or ≥20 mm Hg diastolic within 15 seconds** of standing; **delayed OH** appears later and is missed by brief standing checks.
-- **Neurogenic OH trigger:** blunted upright heart-rate rise (heart-rate/SBP ratio **<0.5**) with coat-hanger pain, weakness, or platypnea separates autonomic failure from volume depletion.
+Chronic hypertension shifts **cerebral autoregulation** upward, so a sudden fall in pressure may cause cerebral ischemia even within the "normal" range.
 
-Neurogenic OH presents with weakness, falls, coat-hanger pain, or platypnea. Non-neurogenic causes span seven common conditions:
+When pressure regulation is impaired, acute dosing of an antihypertensive may add to the risk of orthostatic hypotension. Long-term treatment may lower this risk and increase cerebral blood flow.
 
-- Volume loss, medications, and deconditioning
-- Adrenal insufficiency, chronic hypertension, cardiac outflow obstruction, and severe varicose veins
+### When it is orthostatic hypotension
 
-In **acute gastrointestinal (GI) hemorrhage**, postural hypotension precedes hemoglobin drops because whole blood is lost. Nonsteroidal anti-inflammatory drugs (NSAIDs) are a common culprit. Disproportionately high blood urea nitrogen (BUN) with normal creatinine points to upper GI bleeding. Always perform a digital rectal examination for melena. GI bleeding warrants admission.
+**Orthostatic hypotension (OH)** is a fall of at least 20 mm Hg systolic or at least 10 mm Hg diastolic when the patient stands up from lying or sitting. **Either one alone is enough.**
 
-Baroreflex blunting gives older adults partial functional beta-blockade. Adding an alpha-1 blocker such as terazosin, doxazosin, or tamsulosin can therefore precipitate OH and syncope. The combination of alpha- and beta-blockade is especially dangerous. Common offending **medications** include:
+- **Classic OH:** the fall appears within 3 minutes of standing and is sustained.
+- **Initial OH:** the pressure drops at least 40 mm Hg systolic or 20 mm Hg diastolic within 15 seconds of standing, and recovers. A cuff misses it, but the history is often enough: symptoms within the first few steps.
+- **Delayed OH:** the same fall, but only after 3 minutes. A short standing test misses it.
+- **In a patient with hypertension**, a systolic limit of 30 mm Hg instead of 20 has been proposed as more specific<span class="study-source-link"> (AHA, 2024)</span>.
 
-- Tricyclic antidepressants, monoamine oxidase inhibitors (MAOIs), and antipsychotics
+### Drugs that cause it
+
 - Diuretics, beta-blockers, nitrates, and alpha-1 blockers
+- Tricyclic antidepressants, monoamine oxidase inhibitors (MAOIs), and antipsychotics
+- Dopaminergic drugs for Parkinson disease
 
-### Autonomic failure and dysautonomia
+The weak baroreflex leaves an older adult already partly beta-blocked. Adding an **alpha blocker**, such as terazosin or tamsulosin for urinary frequency, can precipitate OH and syncope. The combination of alpha- and beta-blockade is especially dangerous.
 
-Autonomic failure impairs vasoconstriction, sweating, sexual function, and bladder or bowel control. Central causes include **multiple system atrophy (MSA)**, Parkinson disease, Lewy body dementia (LBD), and brainstem strokes. Peripheral dysautonomia stems from metabolic, autoimmune, infectious, or toxic disorders:
+### Autonomic failure or another cause
 
-- Diabetes, amyloidosis, pure autonomic failure, vitamin B12 deficiency, and autoimmune or paraneoplastic syndromes
-- Infections like human immunodeficiency virus (HIV) or syphilis, and neurotoxins like alcohol or chemotherapy
+**What the pulse and the symptoms tell**
 
-In Parkinson disease with OH, attention and executive deficits are more common, possibly from watershed hypoperfusion. MSA causes severe OH, neuropathy, dysphagia, and lethal laryngeal stridor. In MSA, resting norepinephrine is normal but fails to rise upright.
+| What you find | Think of | Because |
+|---|---|---|
+| Small pulse rise | Neurogenic OH | The pulse rises less than 0.5 beats per minute for each mm Hg of systolic fall.<br>Not valid when atrial fibrillation, a beta-blocker or the like affects the pulse. |
+| Larger pulse rise | Volume loss or a drug | A ratio above 0.5 suggests an aggravating, possibly reversible cause. |
+| Neck and shoulder pain on standing | OH, above all neurogenic | The muscles there get too little blood ("coat-hanger pain"). |
+| Other autonomic symptoms | Neurogenic OH | Sweating, erection, bladder and bowel may fail too. |
 
-Unlike Parkinson disease and LBD, MSA lacks hallucinations or early dementia. MSA also responds poorly or only transiently to levodopa.
+Other non-neurogenic causes include deconditioning, adrenal insufficiency and aortic stenosis.
 
-### Postprandial hypotension
+Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple system atrophy (MSA), diabetes and amyloidosis.
 
-**Postprandial hypotension (PPH)** drops SBP ≥20 mm Hg within 2 hours of starting a meal. Standing is not required to make the diagnosis. Splanchnic blood pools while aging blunts compensatory sympathetic tone, HR, and vascular resistance. Insulin and gut vasodilators such as neurotensin and vasoactive intestinal peptide (VIP) may contribute to the drop.
+**MSA** can look like Parkinson disease or Lewy body dementia, but without hallucinations or cognitive defects. Levodopa helps poorly, briefly or not at all. It can cause life-threatening laryngeal stridor. Norepinephrine is usually normal at rest but fails to rise on standing.
 
-PPH affects **24% to 36%** of nursing home residents and 23% of older adults admitted with syncope or falls. It is found in 50% of older adults with unexplained syncope and may occur independently of OH. PPH carries high risk of recurrent syncope and falls, sharing seven risk factors with OH:
+### Treatment: first the drugs
 
-- Hypertension, diabetes, renal disease, and cerebrovascular disease
-- Parkinson disease, autonomic failure, and polypharmacy
+**Withdraw, replace or reduce the culprit drug first.** In older adults this is often the only step needed.
 
-### Vasovagal syncope and carotid sinus syndrome
+**Exam:** the drug review comes before Holter, echocardiography and strengthening exercise.
 
-Low preload and vigorous contraction of an underfilled ventricle trigger the **Bezold-Jarisch reflex**. Serotonin, endorphins, and vasopressin may blunt central sympathetic tone, producing cardioinhibitory, vasodepressor, or mixed vasovagal syncope. Triggers include pain, emotional stress, heat, prolonged standing, micturition, defecation, and coughing. Unlike younger patients, older adults often lack a prodrome of diaphoresis, nausea, or pallor.
+### Then measures without drugs
 
-Counterpressure maneuvers need enough warning before a reflex faint. If fainting recurs despite salt and fluids, consider midodrine<span class="study-source-link"> (Harrison 22e, pp. 158–159)</span>.
+**Exam:** sleeping with the head raised **30 to 45 degrees** can help. Wrong choices: avoiding cold, salt, coffee or smoking.
 
-**Carotid sinus hypersensitivity (CSH)** reflects exaggerated baroreceptor firing in older men. Risk factors include coronary artery disease (CAD), hypertension, neck radiotherapy, digoxin, beta-blockers, and alpha-methyldopa. Head turning or tight collars trigger episodes.
+**Now:** it works only with the whole bed tilted at least 12 degrees, judged impractical, poorly tolerated and unsafe<span class="study-source-link"> (AHA, 2024)</span>.
 
-Diagnose CSH with monitored sequential unilateral carotid sinus massage for 5 to 10 seconds. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack, stroke or myocardial infarction in the past 3 months. Routine carotid Doppler ultrasound is unnecessary.
+- **Fluids and salt:** keep him well hydrated and increase salt, unless heart failure or supine hypertension prevents it. In severe OH, 500 mL of water drunk quickly may raise the standing pressure<span class="study-source-link"> (small studies; AHA, 2024)</span>.
+- **Compression:** use an abdominal binder or waist-high stockings. A binder raises the standing pressure without raising the supine pressure<span class="study-source-link"> (AHA, 2024)</span>. Thigh-high stockings do little<span class="study-source-link"> (Wieling, 2022)</span>.
+- **Counterpressure:** squat or cross the legs when symptoms begin. This needs a warning, and helps less in reflex syncope above age 60<span class="study-source-link"> (ESC, 2018)</span>.
+- **Habits:** avoid warm places and straining, and sit on the edge of the bed before standing.
 
-CSH means asystole **≥3 seconds**, an SBP drop >50 mm Hg, or both. Reproducing spontaneous syncope confirms carotid sinus syndrome (CSS). One-third have coexisting OH or vasovagal syncope, and about half sustain injury or fracture.
+### When that is not enough
 
-### Distinguishing syncope from seizure
+Medicines are for severe OH or postprandial hypotension that persists. Most raise the supine pressure too, so monitor it.
 
-Older adults often forget losing consciousness and present with unwitnessed falls or head injuries. Orientation usually returns quickly after syncope. Brief myoclonic jerks from hypoperfusion can still mimic a **generalized seizure**.
+**Medicines for orthostatic and postprandial hypotension**
 
-**Clinical features distinguishing syncope from generalized seizure**
+| Medicine | Dose | What to know |
+|---|---|---|
+| Fludrocortisone | Exam: 0.1 to 0.5 mg/day.<br>Now: 0.05 to 0.2 mg once daily. | Avoid in heart failure.<br>It expands volume.<br>Monitor for supine hypertension and hypokalemia. |
+| Midodrine | 2.5 to 10 mg three times daily | Approved for OH.<br>Take the last dose 3 to 4 hours before bed.<br>Not in urinary retention, because it tightens the bladder neck, and not in severe organic heart disease.<br>It raises supine more than standing pressure. |
+| Droxidopa | 100 to 600 mg up to three times daily | Norepinephrine precursor, for neurogenic OH. |
+| Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
+| Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
+| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
 
-| Feature | Syncope | Generalized seizure |
+<p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard pp. 666–668</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=76#p1176">Ch. 76 p. 1176</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a>; Harrison 22e, pp. 3014, 3019, 3547–3548; Ham's 8e, pp. 380, 387; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a>; Wieling, Lancet Neurol, 2022; Jansen, 1989; midodrine label (FDA), 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-10be7c951b2f4755be8289f0,mcq-b83da14732e3306ed9970cce">Asked 3x · 2026, 2024</a></p>
+
+## The pressure falls after a meal
+
+**Postprandial hypotension** is a fall of at least 20 mm Hg in systolic pressure within 2 hours of the start of a meal. It can give symptoms even while the patient sits.
+
+After a meal **blood pools in the splanchnic vessels, so less blood returns to the heart**. The sympathetic response fails, so heart rate and vascular resistance do not rise. When pressure falls, the baroreflex normally lowers vagal (parasympathetic) activity. Insulin and gut peptides released by the meal, such as neurotensin and vasoactive intestinal peptide (VIP), widen vessels and may add to the fall.
+
+It is found in 50% of older adults with unexplained syncope and in 24% to 36% of nursing home residents, with or without OH. It is associated with:
+
+- hypertension, diabetes, renal failure and cerebrovascular disease
+- Parkinson disease, autonomic failure, alcohol use disorder and polypharmacy
+
+### Treatment
+
+- Give antihypertensives between meals rather than with food.
+- Avoid diuretics, and maintain intravascular volume.
+- Advise small, frequent, cold meals, high in protein and fat and low in carbohydrate, without alcohol.
+- Advise walking after the meal, not prolonged sitting.
+
+If this fails, medicines come next: caffeine, octreotide or acarbose<span class="study-source-link"> (Wieling, 2022)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p675">675</a>; Wieling, Lancet Neurol, 2022; Arnold and Shibao, orthostatic hypotension review, 2013</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3">Asked 2x · 2026, 2024</a></p>
+
+## Is it the heart: ECG, QT drugs, and who stays in hospital
+
+The heart causes about **one-third** of syncope in older patients. Cardiac syncope is associated with higher mortality at any age. These point to it:
+
+- chest pain, dyspnea or palpitations before the event
+- cyanosis while he is unconscious
+- cardiac symptoms that persist after he wakes
+- an abnormal ECG, or a raised troponin or B-type natriuretic peptide (BNP), after the event
+
+An older patient may not recall cardiac symptoms before the event. A myocardial infarction (MI) can also present as syncope.
+
+Think of severe aortic stenosis, hypertrophic cardiomyopathy, atrioventricular (AV) block, sinus node dysfunction, and supraventricular (SVT) or ventricular tachycardia (VT). Outside the heart, hemorrhage, aortic dissection and pulmonary embolism also cause syncope.
+
+### Drugs that prolong the QT interval
+
+A drug that prolongs the QT interval can cause syncope through **torsades de pointes**. On the monitor this is a VT whose complexes grow and shrink while their axis shifts, as if they twist. Stop the suspected drug at once<span class="study-source-link"> (ESC, 2018)</span>.
+
+**The QT interval by drug group**
+
+| Drug group | QT interval | Drugs |
 | --- | --- | --- |
-| Motor activity | Brief jerks (usually <15 seconds) | Sustained tonic-clonic (30–60 seconds) |
-| Post-event recovery | Rapid (<5 minutes disorientation) | Postictal confusion and sleepiness (minutes to hours) |
-| Associated clues | Pallor, diaphoresis, upright posture, meal or pain trigger | Aura, cyanosis, muscle soreness, occasional tongue biting |
+| Antiarrhythmics | Prolonged | Amiodarone |
+| Antibiotics | Prolonged | Fluoroquinolones such as levofloxacin<br>Macrolides |
+| Antidepressants | Prolonged | Citalopram and escitalopram<br>Tricyclics |
+| Antipsychotics | Prolonged | For example haloperidol |
+| Direct oral anticoagulant | **Not prolonged** | Rivaroxaban |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · <a href="?chapter=77#p1194">ch. 77 pp. 1194–1195</a> · ESC Syncope Guideline 2018 · Harrison 22e, Table 436-7 (p. 3419), p. 2381 · initial OH: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8437071/">Tran et al., Age Ageing, 2021</a> · Wieling, Lancet Neurol, 2022 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">European Society of Cardiology (ESC) syncope guideline</a>.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b">Asked 5x · 2026, 2024, 2023, 2022</a></p>
+Two drugs that prolong it add to the risk when given together. Citalopram and escitalopram are contraindicated with any other drug that prolongs the QT interval<span class="study-source-link"> (MHRA, 2011)</span>.
 
-## Dizziness: subtypes, timing, pathophysiology, and causes
+Above age 60, give at most 20 mg of citalopram or 10 mg of escitalopram a day<span class="study-source-link"> [Ch. 60]</span>.
 
-### Dizziness subtypes and timing
+Current guidance sets the same limits, 20 mg and 10 mg, above age 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
 
-Dizziness has four subtypes: **vertigo**, presyncope, disequilibrium, and nonspecific dizziness. Vertigo is a spinning sensation from imbalanced inner ear, brainstem, or cerebellar vestibular signals. Common causes are benign paroxysmal positional vertigo (BPPV), cerebrovascular disease, acute labyrinthitis, and post-viral vestibular neuronitis.
+### Admit or send home
 
-**Presyncope** signals impending loss of consciousness from diffuse cerebral hypoperfusion. Disequilibrium is unsteadiness felt in the legs or trunk rather than the head. It stems from stroke, neuropathy, sensory loss, deconditioning, or cerebellar disease. Vague dizziness lasting ≥3 months, worse upright or in busy visual scenes, is persistent postural-perceptual dizziness (PPPD).
+About **10%** of patients who come to the emergency department with syncope have a serious outcome within 7 to 30 days, so investigate high-risk patients early.
 
-**Four clinical dizziness subtypes**
+**Who stays in hospital after syncope**
 
-| Dizziness subtype | Sensation and typical course | Main mechanisms and causes |
+| What you find | Which | What you do |
 | --- | --- | --- |
-| **Vertigo** | Spinning or motion sensation; usually acute and episodic | Imbalanced inner ear, brainstem, or cerebellar vestibular signals (BPPV, cerebrovascular disease, acute labyrinthitis, vestibular neuronitis) |
-| **Presyncope** | Impending loss of consciousness; usually acute and episodic | Diffuse cerebral ischemia, typically from vascular or cardiac causes |
-| **Disequilibrium** | Unsteadiness in legs or trunk rather than head; usually chronic and sustained | Visual, vestibulospinal, proprioceptive, somatosensory, cerebellar, or motor deficits (strokes, neuropathy, deconditioning, cerebellar disease) |
-| **Other (nonspecific)** | Vague symptoms hard to describe; usually chronic and sustained | May be associated with anxiety or other psychological diagnoses; often multifactorial |
+| Abnormal ECG | Prolonged QT interval<br>Fascicular block<br>Sinus pauses or repetitive sinoatrial block<br>Persistent bradycardia or slow atrial fibrillation, below 40 beats/min<br>Ventricular arrhythmia<br>Brugada pattern | Consider admission |
+| Heart disease | Acute coronary syndrome<br>Heart failure or new dyspnea<br>Valve disease or an undiagnosed murmur<br>Family history of sudden death | Consider admission |
+| Dangerous circumstances | Syncope during exertion<br>Syncope while supine or sitting<br>Palpitations with the event | Admit |
+| Unstable patient | Vital signs that stay abnormal<br>Volume depletion<br>Gastrointestinal bleeding<br>Acute change in hematocrit to below 30% | Consider admission |
+| Implanted cardiac device | It does not work properly | Consider admission. Have any device interrogated promptly. |
+| Patient who needs watching | Syncope recurs<br>Nobody can observe him<br>He cannot call for help | Observe in hospital for at least 24 hours |
+| Reflex or orthostatic syncope | None of the findings above | **Send home** if he can be observed, keep up his fluids and be kept safe there |
 
-**How to read the four dizziness subtypes**
+<p class="section-sources">Sources: <a href="?chapter=45#p667">Hazzard pp. 667</a>, <a href="?chapter=45#p673">673</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, pp. 1171, 1956, 1970; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; Medicines and Healthcare products Regulatory Agency, 2011; Kubitza et al., rivaroxaban and the QT interval, 2008; citalopram and escitalopram labels (Israel), 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1dfbf73e2dc873a06712d01b">Asked 1x · 2021</a></p>
 
-- **Acute/episodic (vertigo vs presyncope):** **vertigo** is a spinning/motion illusion (vestibular inner ear, brainstem, or cerebellum); **presyncope** is impending fainting from diffuse cerebral hypoperfusion.
-- **Chronic/sustained (disequilibrium vs nonspecific):** **disequilibrium** is unsteadiness felt in the legs/trunk (neuropathy, sensory loss, stroke, cerebellum); **nonspecific** dizziness is vague, often multifactorial, and lasts ≥3 months in PPPD.
+## Reflex faint, carotid sinus and pacemaker
 
-Episode duration, head-position triggers, and auditory symptoms narrow the differential diagnosis. Continuous daily dizziness suggests multisensory loss, stroke, or medication toxicity.
+### Vasovagal and situational syncope
 
-**Dizziness causes grouped by episode duration and triggers**
+**Vasovagal syncope** follows pain, emotional stress, a warm place or prolonged standing. Situational reflex syncope comes with micturition, defecation, swallowing or coughing. The reflex slows the heart and widens the peripheral vessels.
 
-| Timing and trigger | Likely cause | Key clinical clues |
+Healthy older adults are less prone to vasovagal syncope than younger adults. Recovery is usually rapid, but confusion, nausea and headache can last longer in older patients.
+
+Teach the patient to avoid the trigger, to lie down when he feels the warning, and to take enough fluid and salt.
+
+Counterpressure maneuvers need a warning, which many older adults do not have<span class="study-source-link"> (ESC, 2018)</span>. If fainting recurs despite salt and fluids, consider midodrine. Unlike fludrocortisone and beta-blockers, it worked in multicenter randomized trials<span class="study-source-link"> (Harrison 22e, p. 158)</span>.
+
+### Carotid sinus
+
+**Carotid sinus hypersensitivity (CSH)** becomes more common with age and predominantly affects men with atherosclerotic disease. Coronary disease, hypertension, digoxin, beta-blockers and alpha-methyldopa add to the risk.
+
+Turning the head, a tight collar or scarring after neck radiotherapy may set off syncope. Many patients have no trigger.
+
+To diagnose it, massage one side of the neck and then the other, each for **5 to 10 seconds**, while blood pressure and heart rate are monitored. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack, stroke or myocardial infarction in the past 3 months.
+
+CSH is an abnormal response with or without symptoms. It becomes **carotid sinus syndrome (CSS)** when massage reproduces his syncope and the story fits a reflex cause<span class="study-source-link"> (ESC, 2018)</span>.
+
+**The three forms**
+
+| Form | Massage causes | Treatment of the syndrome |
 | --- | --- | --- |
-| Episodic <1 minute, head-position change | Benign paroxysmal positional vertigo (BPPV) | Triggered by rolling in bed, looking up, lying down |
-| Episodic 20 to 120 minutes | Posterior-circulation TIA or vestibular migraine | Brainstem signs or migraine headache |
-| Episodic >120 minutes to 2 days | Ménière disease or recurrent vestibulopathy | Fluctuating low-frequency sensorineural hearing loss (SNHL) and tinnitus vs no hearing loss |
-| Continuous daily | Multisensory deficit, PPPD, stroke, ototoxicity | Oscillopsia from aminoglycosides, ataxia, or neuropathy |
+| Cardioinhibitory | Asystole of 3 seconds or longer | Dual-chamber pacing is the treatment of choice. |
+| Vasodepressor | A systolic fall of more than 50 mm Hg | Midodrine helped in one small trial. |
+| Mixed | Both | Pacing alone may not be enough. Reduce the drugs that lower the pressure. |
 
-> Current practice (not the book): Exam: Ménière attacks last more than 120 minutes to 2 days. Now: attacks often last hours, and shorter ones than the book's also fit the diagnosis. <span class="study-source-link">— Harrison 22e, p. 162, 2025; Bárány Society, 2015</span>
+With appropriate pacing, syncope disappears in 85% to 90% of cardioinhibitory cases. In cardioinhibitory CSS, consider pacing over age 40 when syncope is recurrent, frequent and unpredictable<span class="study-source-link"> (ESC, 2018)</span>.
 
-### Multisensory, cerebrovascular, and medication causes
+Orthostatic hypotension or vasovagal syncope may coexist in one-third of patients with CSH.
 
-Normal **balance** integrates vestibular, proprioceptive, visual, auditory, and central cortical networks. Osteoarthritis disrupts joint mechanoreceptors, while diabetic neuropathy, vitamin B12 deficiency, and cervical spondylosis also impair proprioception. Cataracts, macular degeneration, and glaucoma degrade vision, making geriatric dizziness multifactorial as aging reduces synapses.
+Routine carotid Doppler ultrasound is unnecessary for syncope.
 
-**Cerebrovascular** causes include vertebrobasilar, cerebellar, anterior inferior cerebellar artery (AICA), and lacunar strokes. Cervical dizziness reflects vertebral artery compression by osteoarthritic spurs or overstimulated neck facet proprioceptors. Physical deconditioning and anxiety, depression, adjustment, or conversion disorders also contribute frequently.
+### Who gets a pacemaker, who an ICD
 
-Medications provoke **drug-induced dizziness** through five mechanisms. Review renal function and every over-the-counter sleep or cold aid.
+Before pacing, look for a reversible cause of the bradycardia. A cholinesterase inhibitor such as donepezil can cause bradycardia, AV block and syncope, so stop it first.
+
+**Pacing** is the treatment of choice for symptomatic AV block and sick sinus syndrome. In a frail older adult it may be appropriate if it can improve his quality of life and prevent falls or syncope.
+
+In **bifascicular block**, empirical pacing may help when syncope stays unexplained after a reasonable workup, especially if it came without warning, while supine or during effort.
+
+Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is indicated in:
+
+- syncope due to VT with an ejection fraction (EF) below 35%
+- syncope with a previous MI
+- VT induced during an electrophysiologic study
+
+With an EF above 35%, consider an ICD when syncope due to VT recurs and drugs and ablation have failed or could not be performed.
+
+> Current practice (not the book): Exam: an ICD is indicated for syncope with a previous MI. Now: it is indicated if an electrophysiologic study induces VT, or in symptomatic heart failure with an EF of 35% or lower after at least 3 months of optimal treatment, with at least 1 year of good function expected. Otherwise, consider it in unexplained syncope with a reduced EF. <span class="study-source-link">— European Society of Cardiology, 2018</span>
+
+<p class="section-sources">Sources: <a href="?chapter=45#p667">Hazzard pp. 667</a>, <a href="?chapter=45#p669">669</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=59#p911">Ch. 59 p. 911</a>; Harrison 22e, p. 158; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; de Lange et al., carotid sinus massage consensus statement, 2026</p>
+
+## Dizziness: how long does it last, and is the hearing affected
+
+A patient who feels about to faint (**presyncope**) is worked up as syncope, with long-term ambulatory ECG monitoring. A feeling of spinning or motion is **vertigo**. Ask whether it comes in attacks or is there every day, how long an attack lasts, and what brings it on:
+
+- standing up, rolling over in bed, or moving the head or neck
+- a missed meal, alcohol or a medicine
+- urinating or defecating
+
+Check orthostatic vitals, near and distant vision, otoscopy, whisper or audioscope hearing, and neck mobility.
+
+**Vertigo and dizziness by duration and hearing**
+
+| Think of | The patient has | Hearing and other clues |
+| --- | --- | --- |
+| **Benign paroxysmal positional vertigo (BPPV)** | Spinning for less than 1 minute when the head moves | It starts suddenly.<br>Triggered by rolling in bed, looking up, lying down. Rolling over helps to tell it from orthostatic hypotension.<br>Hearing is not affected. |
+| **TIA** of the posterior circulation | Attacks of 20 to 120 minutes with double vision or slurred speech | A numb face also points to the vertebrobasilar arteries. |
+| **Vestibular migraine** | Attacks of 20 to 120 minutes with sensitivity to light and sound | Often there is no headache, or only a mild one. Ask about past migraine and a visual aura.<br>Attacks can last from 5 minutes to 72 hours.<br>Low-frequency hearing loss speaks against it. |
+| **Ménière disease** | Attacks of more than 120 minutes to 2 days with hearing loss | The sensorineural loss is in the low frequencies and fluctuates, with tinnitus or fullness in the same ear. |
+| **Recurrent vestibulopathy** | Attacks of more than 120 minutes to 2 days without hearing loss | The normal hearing separates it from Ménière disease. |
+| **Vestibular neuritis (neuronitis) or acute labyrinthitis**, after excluding a stroke | Sudden, severe, constant vertigo | Both commonly follow a viral infection.<br>Hearing is spared in neuritis and may be reduced in labyrinthitis. |
+| **Acoustic neuroma** (vestibular schwannoma) | Slowly growing hearing loss in one ear | The loss is greater in the high frequencies.<br>The patient is unsteady and typically has no vertigo.<br>An absent corneal reflex suggests it, especially with tinnitus and cerebellar signs. |
+| **Several senses failing together**, among other causes | Dizziness every day | Ménière disease, by contrast, comes in attacks. |
+
+> Current practice (not the book): Exam: Ménière attacks last more than 120 minutes to 2 days. Now: definite disease has attacks of 20 minutes to 12 hours with low- to medium-frequency hearing loss. Probable disease has attacks of 20 minutes to 24 hours with fluctuating ear symptoms. <span class="study-source-link">— Bárány Society, 2015</span>
+
+### The Dix-Hallpike test
+
+For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge and neck extended about 20 degrees<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
+
+![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
+
+In BPPV of the posterior canal the nystagmus is rotatory and beats upward. It starts after 1 to 5 seconds, lasts 10 to 20 seconds and weakens when the test is repeated.
+
+If the history fits BPPV but the nystagmus is horizontal or absent, do a **supine roll test** for BPPV of the lateral canal<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
+
+### Signs of a central lesion
+
+Non-suppressible vertical nystagmus points to central lesions. Order an **MRI** of the brain: it is more sensitive than CT, particularly in the brainstem. CT may miss a small ischemic lesion<span class="study-source-link"> (Ham's 8e, p. 240)</span>.
+
+In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>.
+
+Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. Without nystagmus, assess gait.
+
+**Peripheral or central vertigo**
+
+| Feature | Suggests a peripheral lesion | Suggests a central lesion |
+| --- | --- | --- |
+| Spontaneous nystagmus | Unidirectional horizontal, suppressed by visual fixation | Pure vertical, pure torsional, or direction-changing |
+| HINTS exam in continuous vertigo | Abnormal head impulse, no skew deviation | Normal head impulse, vertical skew deviation |
+| Associated clues | Hearing loss in one ear | Diplopia, dysarthria, limb ataxia |
+
+In the book, rotatory nystagmus is also peripheral when visual fixation suppresses it.
+
+An older patient with vascular risk factors and acute continuous vertigo is evaluated for **stroke** even without central signs<span class="study-source-link"> (Harrison 22e, p. 163)</span>.
+
+### Dizzy or unsteady every day
+
+**Disequilibrium** is unsteadiness felt in the legs or trunk rather than the head. In older adults several causes often act together:
+
+- cataract, macular degeneration or glaucoma
+- a disturbed sense of position, from arthritis of the large joints, diabetic neuropathy, vitamin B12 deficiency or cervical spondylosis
+- a stroke, cerebellar disease or parkinsonism
+- labyrinthitis that has not resolved
+- deconditioning
+- a medicine
+
+A positive Romberg sign suggests a proprioceptive or vestibular disorder. A wide-based stance, with a gait that improves when you lightly hold the patient's hand, suggests a proprioceptive deficit or neuropathy.
+
+**Persistent postural-perceptual dizziness (PPPD)** fluctuates for 3 months or longer. It is worse on standing and in busy places such as a supermarket<span class="study-source-link"> (Harrison 22e, p. 165)</span>. Dizziness that is hard to describe may go with anxiety or another psychological disorder.
+
+**Cervical dizziness** comes from disturbed flow in the vertebral arteries, commonly from an osteoarthritic spur, or from overstimulated position receptors in the neck joints. But a patient may hold the neck still to limit inner-ear vertigo.
 
 **Medications causing dizziness by class and mechanism**
 
@@ -209,207 +374,72 @@ Medications provoke **drug-induced dizziness** through five mechanisms. Review r
 | Antihypertensives | Calcium channel blockers (CCBs), nitrates, hydralazine | Lower BP to symptomatic levels |
 | Loop diuretics | Furosemide | Ototoxicity and/or volume depletion |
 | Central nervous system (CNS)-active agents | Antiarrhythmics, anticonvulsants, anxiolytics | Direct CNS effects |
-| Anticholinergic and sedating | Tricyclic antidepressants, antihistamines, sleep or cold aids | Sedation and anticholinergic toxicity |
+| Anticholinergic and sedating | Tricyclic antidepressants, antihistamines, cold preparations | Sedating and anticholinergic effects |
 | Ototoxic drugs | Aminoglycosides, macrolides, vancomycin analogs, NSAIDs, loop diuretics | Inner ear damage, worse in renal impairment |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a> · <a href="?chapter=45#p674">p. 674</a> · Harrison 22e, p. 165 · Bárány Society criteria, 2015</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
+**Aminoglycosides** are especially hazardous, because they harm both the kidney and the balance organ. The patient loses balance in the dark, and his view shakes when he moves his head (oscillopsia)<span class="study-source-link"> (Harrison 22e, p. 164)</span>. Ask about over-the-counter sleep and cold preparations too.
 
-## Evaluation of syncope and hospital admission
+### Which tests are worth doing
 
-### History and initial workup
-
-Explore the **1 to 2 hours** before syncope: meals, standing, straining, medications, heart disease, and GI bleeding. Known heart disease predicts cardiac syncope with 95% sensitivity and 45% specificity. Check BP before and 30 and 60 minutes after a meal or suspect drug dose.
-
-Obtain a **baseline ECG** in every patient. Order targeted labs for dehydration, anemia, adrenal insufficiency, hypoxia, PE, or diabetes. Check troponin and serial ECGs for cardiac symptoms; abnormal troponin predicts post-ED major adverse cardiovascular events (MACE). BNP ≥300 pg/mL or N-terminal pro-BNP (NT-proBNP) >156 pg/mL also independently predicts MACE.
-
-### High-yield cardiac and postural testing
-
-**Postural BP** is the highest-yield test yet is often omitted or spoiled by intravenous (IV) fluids. Hospitalized seniors had orthostatic vitals checked in only 38% of episodes despite top diagnostic impact. Record two supine readings over 5 minutes, then recheck at 1 and 3 minutes standing. Measure the postural blood pressure during the activities that came before the event.
-
-The gold standard for arrhythmic syncope is **symptom-rhythm correlation**, since normal rhythm during a recorded syncopal event excludes arrhythmia. Arrhythmias occur in up to 50% of patients with left ventricular ejection fraction (LVEF) <40%. Atrial fibrillation (AF) affects one in five men older than 80 years. A 24-hour Holter yields only 1% to 2%, and resting telemetry misses exertional arrhythmias.
-
-Implant a subcutaneous implantable loop recorder (ILR) early for unexplained syncope. Order echocardiography for known heart disease or a suspicious murmur, and stress testing for exertional syncope. Reserve an **electrophysiologic study (EPS)** for suspected uncaptured arrhythmias. EPS suits sinus bradycardia ≤50/min, bifascicular block, inducible monomorphic VT after MI, or hypotensive SVT.
-
-Reserve tilt-table testing for unexplained syncope because false positives are common. Skip routine carotid ultrasound, and skip electroencephalography (EEG) unless seizure clues are present. Skip brain computed tomography (CT) or magnetic resonance imaging (MRI) unless focal deficits appear.
-
-### Risk stratification and hospital admission
-
-About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 days. Admit for at least 24 hours if syncope is recurrent, the patient lives alone, or help is unreachable. Uncomplicated reflex or orthostatic syncope can go home safely after hydration and observation.
-
-**High-risk syncope features requiring hospital admission**
-
-| Category | High-risk features requiring admission |
+| The test | When it helps |
 | --- | --- |
-| Clinical and history | Exertional or supine syncope, new dyspnea, heart failure, undiagnosed murmur, family history of sudden cardiac death (SCD) |
-| Vitals and labs | Persistent hypotension, volume depletion, GI bleeding, acute change in hematocrit to <30%, acute coronary syndrome (ACS) |
-| ECG and devices | Prolonged QT interval, persistent bradycardia or slow AF <40 beats/min, sinus pauses, fascicular block, VT, Brugada pattern, device dysfunction |
+| Blood tests | Hematocrit, hemoglobin A1c, metabolic panel, thyroid tests and vitamin B12 are the baseline. |
+| Audiometry | The hearing loss fluctuates or is gradual. |
+| MRI of the brain | You suspect a stroke or a cerebellopontine tumor. Routine MRI is unlikely to show the cause. |
+| MRA or transcranial Doppler | You strongly suspect vertebrobasilar insufficiency. |
+| Imaging of the cervical spine | It can be considered when you suspect cervical osteoarthritis, but false positives are frequent. |
+| Vestibular tests, such as caloric testing | Older people without dizziness often have abnormal results, so a positive test is neither sensitive nor specific. |
 
-**How to read high-risk syncope admission criteria**
-
-- **Admission red flags** include an acute change in hematocrit to **<30%**, gastrointestinal bleeding or signs of volume depletion.
-- **Low-risk discharge vs social safety:** uncomplicated reflex or orthostatic syncope can go home after hydration/observation, unless syncope is recurrent or the patient lives alone without help.
-
-Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
-
-- Amiodarone, fluoroquinolones (such as levofloxacin), and macrolides
-- Antipsychotics, tricyclic antidepressants, and citalopram or escitalopram (over age 65, maximum 20 mg/day citalopram and 10 mg/day escitalopram<span class="study-source-link"> — MHRA, 2011; Israeli leaflets, 2021</span>). Exam cap applies above age 60<span class="study-source-link"> [Ch. 60]</span>.
-
-**Syncope workup and hospital admission flow**
-
-```flow
-Ask about the 1 to 2 hours before the event. Get a baseline ECG. Measure BP twice over 5 minutes lying down, then at 1 and 3 minutes standing. Do this before IV fluids.
-High-risk ECG, acute fall in hematocrit to <30%, ACS, exertional syncope, or unsafe home?
-yes: Arrange an urgent inpatient evaluation, and have any implanted cardiac device interrogated promptly.
-no: Reflex or orthostatic syncope can go home if the patient can be observed, drink enough, and be kept safe. For unexplained syncope, use an implantable loop recorder early. The 24-hour Holter has limits.
-```
-
-```chart
-type: bar
-title: Syncope diagnostic test yield and accuracy (%)
-Known heart disease sensitivity (cardiac syncope) | 95% | p. 671
-Arrhythmias with LVEF <40% (up to) | 50% | p. 671
-Known heart disease specificity (cardiac syncope) | 45% | p. 671
-Inpatient episodes with postural BP checked | 38% | p. 672
-Postural BP impact on syncope management (25%–30%) | 30% | p. 672
-24-hour Holter yield (unselected) (1%–2%) | 2% | p. 672
-```
-
-<p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p671">pp. 671–673</a>; ESC Syncope Guideline 2018; Medicines and Healthcare products Regulatory Agency, 2011.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-34ff8f5428c6552af1c3341b,mcq-1dfbf73e2dc873a06712d01b">Asked 2x · 2022, 2021</a></p>
-
-## Evaluation of dizziness
-
-### Focused history and physical screen
-
-Start with episode duration, peripheral versus central signs, and provoking triggers. Ask about missed meals, alcohol, drugs, standing, rolling in bed, neck turning, or straining. Check orthostatic vitals, near and distant vision, otoscopy, whisper or audioscope hearing, and neck mobility. Patients often restrict neck range of motion (ROM) to curb vertigo and improve with vestibular rehabilitation.
-
-### Bedside examination and Dix-Hallpike
-
-Check for diplopia, dysarthria, facial paresthesia (vertebrobasilar ischemia), parkinsonism, and cerebellar ataxia. An **absent corneal reflex** with unilateral tinnitus and progressive high-frequency SNHL signals acoustic neuroma (vestibular schwannoma). Acoustic neuroma causes gradual imbalance rather than severe spinning. A positive Romberg indicates proprioceptive or vestibular loss; wide-based gait improved by light hand assist indicates neuropathy.
-
-Non-suppressible vertical nystagmus points to central lesions. Suppressible horizontal-rotatory nystagmus suggests peripheral vestibular disease. Remember that a normal head CT does not exclude a posterior-circulation stroke.
-
-In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>. Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>.
-
-For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge and neck extended about 20 degrees<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
-
-![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
-
-Posterior-canal BPPV produces torsional-upbeating nystagmus after a 1 to 5 second latency. The nystagmus lasts 10 to 20 seconds (<1 minute) and fatigues with repeat testing. Perform a supine roll test when the Dix-Hallpike shows horizontal or no nystagmus (American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017).
-
-**Peripheral versus central vertigo exam and HINTS findings**
-
-| Feature | Peripheral lesion | Central lesion |
-| --- | --- | --- |
-| Spontaneous nystagmus | Unidirectional horizontal, suppressed by visual fixation | Pure vertical, pure torsional, or direction-changing |
-| HINTS exam in continuous vertigo | Abnormal head impulse, no skew deviation | Normal head impulse, vertical skew deviation |
-| Associated clues | Positional (<1 min) or unilateral hearing symptoms | Diplopia, dysarthria, ataxia, severe inability to walk |
-
-**How to read HINTS and peripheral vs central vertigo**
-
-- **Reassuring peripheral pattern:** unidirectional horizontal nystagmus suppressed by fixation, **abnormal** head impulse test, and **no** skew deviation.
-- **Central stroke red flags:** pure vertical/torsional or direction-changing nystagmus, **normal** head impulse test, vertical skew deviation, or diplopia/dysarthria/ataxia/inability to walk.
-- **Exam trap:** use **HINTS only in continuous acute vestibular syndrome**, not in brief positional spells (use Dix-Hallpike for BPPV).
-
-### Laboratory and specialized testing
-
-Order baseline hematocrit, hemoglobin A1c (HbA1c), metabolic panel, thyroid tests, and vitamin B12. Evaluate presyncopal dizziness like syncope with continuous ambulatory ECG monitoring. Obtain **audiometry** whenever hearing loss accompanies dizziness. Low-frequency SNHL suggests Ménière disease, while unilateral high-frequency SNHL suggests acoustic neuroma.
-
-Avoid routine cervical spine radiographs because incidental spondylosis causes frequent false positives. Reserve **brain MRI** (and magnetic resonance angiography [MRA] or transcranial Doppler for high suspicion of vertebrobasilar insufficiency) for suspected stroke or cerebellopontine tumor, chronic dizziness, vertigo, and/or focal neurologic findings. MRI is preferred over CT because it is more sensitive, particularly for brainstem lesions.
-
-Electronystagmography (ENG) with caloric testing, rotational chair, and computerized posturography lack sensitivity and specificity in seniors.
-
-**Dizziness evaluation by timing and signs**
-
-```flow
-Ask about timing, triggers and drugs. Check postural blood pressure, vision, hearing and neck movement. If the patient feels faint, work it up as syncope
-Vertigo present: are focal brainstem signs or vertical non-suppressible nystagmus present (pp. 673–674)?
-yes: Suspect a lesion in the brainstem or cerebellum, and order an MRI or MRA of the brain rather than a CT
-no: Stroke remains possible. In continuous acute vertigo with nystagmus, a trained examiner should use HINTS and test hearing. Without nystagmus, assess gait. A central or uncertain HINTS result warrants MRI. For brief positional spells, use Dix-Hallpike with the head turned 45 degrees. If hearing loss fluctuates or progresses, order audiometry for Ménière disease or acoustic neuroma.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard p. 666</a> · <a href="?chapter=45#p673">pp. 673–675</a> · <a href="?chapter=45#p674">Figure 45-1 (p. 674)</a> · Harrison 22e, Table 24-1 (p. 163) · GRACE-3, 2023 · American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p670">Hazzard pp. 670–671</a>, <a href="?chapter=45#p673">673–674</a> (<a href="?chapter=45#p674">Figure 45-1</a>); Harrison 22e, pp. 162–165; Ham's 8e, pp. 237–240; Bárány Society criteria, 2015; GRACE-3, 2023; American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
 
-## Management of syncope
+## Treating dizziness
 
-### Trigger avoidance and medication review
+### BPPV: the Epley maneuver
 
-Because geriatric syncope is often multifactorial and unheralded, combine trigger avoidance with targeted treatment. **Withdrawing, substituting, or reducing culprit medications** is the first step and is often the only measure needed.
-
-### Nonpharmacologic therapy for orthostatic and postprandial hypotension
-
-For OH, avoid warm environments and straining, and squat or cross legs at symptom onset. Maintain hydration and salt intake unless heart failure or supine hypertension prevents it. Waist-high stockings, an abdominal binder, and sleeping with the head raised can help, and a rapid 500 mL water bolus may raise standing BP in severe OH<span class="study-source-link"> (small studies; American Heart Association, 2024)</span>.
-
-> Current practice (not the book): Exam: sleep with the head raised 30 to 45 degrees. Now: tilting the whole bed at least 12 degrees works, but is often impractical, poorly tolerated or unsafe. <span class="study-source-link">— American Heart Association, 2024</span>
-
-For **postprandial hypotension**, give antihypertensives between meals rather than with food. Avoid diuretics, alcohol, and prolonged sitting after meals while maintaining intravascular volume. Eat small, frequent, cold, low-carbohydrate meals higher in protein and fat, then walk gently.
-
-### Pharmacotherapy for severe persistent hypotension
-
-Reserve medications for disabling orthostatic or postprandial hypotension that persists despite nonpharmacologic steps. Monitor supine BP carefully whenever starting pressor or volume-expanding agents.
-
-**Orthostatic hypotension medications, doses, and key caveats**
-
-| Medication | Typical dose | Clinical caveats |
-| --- | --- | --- |
-| Midodrine | 2.5 to 10 mg three times daily | Approved for OH.<br>Take the last dose 3 to 4 hours before bed.<br>Avoid in urinary retention or severe organic heart disease. |
-| Droxidopa | 100 to 600 mg three times daily | Norepinephrine precursor; not approved in Israel or Europe; monitor supine hypertension |
-| Fludrocortisone | Exam: 0.1 to 0.5 mg/day. Now: 0.05 to 0.2 mg once daily. | Avoid in heart failure. It expands volume. Monitor for supine hypertension and hypokalemia. |
-| Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
-| Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
-| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
-
-> Current practice (not the book): Exam: the book gives a higher maximum dose of fludrocortisone. Now: avoid it in heart failure. Before choosing midodrine, check for urinary retention and severe organic heart disease. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36</span>
-
-### Carotid sinus syndrome and cardiac syncope
-
-For symptomatic cardioinhibitory CSS, **dual-chamber pacing** is the treatment of choice and abolishes syncope in 85% to 90% of patients. Pacing targets adults over 40 with severe, unpredictable syncope<span class="study-source-link"> (European Society of Cardiology, 2018)</span>; vasodepressor drops may persist. Midodrine helped in one small vasodepressor CSS trial, while surgery is reserved for refractory cases.
-
-Pacing is the treatment of choice for symptomatic AV block and sick sinus syndrome and may be appropriate even in frail older adults if it can prevent falls or syncope. Empirical pacing may help unexplained syncope with **bifascicular block**, especially when supine, exertional, or unheralded.
-
-Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is advised for VT syncope with ejection fraction (EF) <35%. Other ICD indications include prior MI with syncope or inducible VT on EPS. Also consider an ICD when EF >35% fails drugs and ablation.
-
-> Current practice (not the book): Exam: an ICD is indicated for syncope with a previous MI. Now: only if electrophysiologic study induces sustained VT or EF is 35% or lower. <span class="study-source-link">— European Society of Cardiology, 2018 and 2022</span>
-
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a> · Wieling, Lancet Neurol, 2022 · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · Jansen, 1989 · ESC ventricular arrhythmia guideline, 2022 · <a href="https://doi.org/10.1093/eurheartj/ehac262">European Society of Cardiology (ESC) ventricular arrhythmia guideline</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b83da14732e3306ed9970cce,mcq-10be7c951b2f4755be8289f0">Asked 2x · 2024</a></p>
-
-## Management of dizziness
-
-### Reversible factors and optical aids
-
-Correct anemia, metabolic defects, vitamin B12 deficiency, hypothyroidism, vision loss, and hearing loss first. Stop offending drugs before adding new medications. Replace **bifocal glasses** worn while walking with single-vision lenses, since reading segments distort depth perception. Treat anxiety and depression cautiously because most antidepressants can provoke dizziness.
-
-### Vestibular suppressants and rehabilitation
-
-Antihistamines (meclizine), anticholinergics (scopolamine), and benzodiazepines (diazepam) cause falls, confusion, and anticholinergic toxicity. Limit them to brief low-dose acute vertigo; prolonged use **may compromise central and peripheral adaptation** and prolong dizziness. One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness. Treat PPPD with an SSRI, cognitive-behavioral therapy (CBT), and vestibular rehabilitation<span class="study-source-link"> (Harrison 22e, p. 165, 2025)</span>.
-
-**Vestibular rehabilitation** uses supervised eye, head, and body exercises continued at home for central habituation. Symptoms may worsen briefly at first, with meaningful improvement typically emerging after 6 to 8 weeks. For cervical dizziness, physical therapy reduces dizziness and neck pain, while collars or traction help selected patients.
-
-### Repositioning maneuvers and surgery
-
-Treat posterior-canal BPPV with the **Epley canalith repositioning procedure**. Gravity moves otoconia from the posterior semicircular canal into the utricle. With a mastoid vibrator, hold five head-and-body turns for 10 to 15 seconds each. Avoid lying flat for 24 to 48 hours and repeat weekly until Dix-Hallpike turns negative.
+Treat posterior-canal BPPV with the **Epley canalith repositioning procedure**. Gravity moves otoconia from the posterior semicircular canal into the utricle.
 
 ![Figure 45-2: The Epley canalith repositioning procedure for BPPV (p. 676)](hazzard8e_ch45_figure45-2.webp)
 
-> Current practice (not the book): Exam: a mastoid vibrator during the Epley maneuver, then no lying flat for 24 to 48 hours. Now: no vibrator, each position held at least 30 seconds, and no position limits afterwards. <span class="study-source-link">— Harrison 22e, p. 164, 2025; AAO-HNS, 2017</span>
+It can be repeated every week until the vertigo stops and the Dix-Hallpike test is negative. Do not treat BPPV routinely with vestibular suppressants, and reassess the patient within **1 month**<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
 
-Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids, or intratympanic gentamicin in recalcitrant cases. Reserve **surgery** (labyrinthectomy, neurectomy, sac decompression, or canal occlusion) for refractory vertigo or cerebellopontine angle tumors.
+> Current practice (not the book): Exam: the maneuver uses a mastoid vibrator, holds each of five positions for about 10 to 15 seconds or until the vertigo subsides, and forbids lying flat for 24 to 48 hours. Now: hold the head-hanging position for at least 30 seconds and until the nystagmus stops, then each later lying position for 30 seconds. Do not restrict posture afterwards. <span class="study-source-link">— Harrison 22e, p. 164, 2025; AAO-HNS, 2017</span>
 
-**Dizziness therapies, indications, and key clinical rules**
+### Vestibular rehabilitation
 
-| Dizziness therapy | Indication | Key clinical rule |
-| --- | --- | --- |
-| Single-vision glasses | Walking with bifocals | Avoid depth distortion from reading lens |
-| Vestibular suppressants | Brief acute vertigo | Avoid prolonged use; may impair compensation |
-| Vestibular rehabilitation | Chronic dizziness or cervical | Improves after 6 to 8 weeks |
-| Epley maneuver | Posterior-canal BPPV | Moves otoconia into utricle |
-| Low-salt diet | Ménière disease | Diuretics, glucocorticoids, or intratympanic gentamicin if recalcitrant |
+**Vestibular rehabilitation** uses eye, head, and body exercises, first supervised, then at home. It helps **chronic dizziness**. Symptoms may worsen at first. Improvement usually comes after 6 to 8 weeks.
 
-<p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> · <a href="?chapter=45#p676">Figure 45-2 (p. 676)</a> · Harrison 22e, pp. 164–165, 247 · American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017 · American Geriatrics Society Beers Criteria, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96ca17572f1dc65de0f78ebe">Asked 1x · 2021</a></p>
+In **cervical dizziness**, physical therapy can reduce dizziness and neck pain and steady the patient. A collar or traction may help some.
+
+One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness. Treat PPPD with an SSRI, cognitive-behavioral therapy (CBT), and vestibular rehabilitation<span class="study-source-link"> (Harrison 22e, p. 165, 2025)</span>.
+
+### Suppressants: only briefly
+
+Antihistamines (meclizine), anticholinergics (scopolamine) and benzodiazepines (diazepam) are dangerous in older adults and often cause falls and confusion. If one is needed, give a low dose for an acute episode only. Prolonged use **may compromise central and peripheral adaptation** and so prolong the dizziness.
+
+### Glasses, drugs and other things to correct
+
+Stop offending drugs before adding new medications. Correct anemia, metabolic disorders, vitamin B12 deficiency, thyroid disease, and poor vision or hearing. Treat anxiety and depression cautiously because most antidepressants can provoke dizziness.
+
+The near part of **bifocal glasses** may distort the view of the ground when the patient walks and looks down. He may need separate glasses for near and far. An active older adult avoids bifocal and progressive lenses outside<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+
+### Ménière disease and surgery
+
+Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids, or intratympanic gentamicin in recalcitrant cases.
+
+**Surgery** is for the few patients in whom drugs or vestibular rehabilitation fail, or who have a cerebellopontine angle tumor. In uncontrolled Ménière disease it is labyrinthectomy, partial vestibular neurectomy or endolymphatic sac decompression. Very rarely, the posterior canal may be occluded for BPPV that repeated maneuvers did not cure.
+
+<p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> (<a href="?chapter=45#p676">Figure 45-2</a>); Harrison 22e, pp. 164–165, 247; American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017; World Falls Guidelines, 2022; Lord et al., multifocal glasses and falls, 2002</p>
+
+## How common, how harmful
+
+Up to 47% of healthy adults have syncope in their lifetime, and 2% to 6% of older adults each year. Even after extensive inpatient testing, up to 40% of cases remain unexplained.
+
+In the year after an emergency visit for syncope, 7% died and 16% were hospitalized again for a recurrence.
+
+Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it is associated with falls, disability, stroke, depressive symptoms and social isolation.
+
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–666</a></p>
 
 ## Book quirks
 
@@ -425,17 +455,17 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 |---|---|---|
 | Orthostatic hypotension | On standing, systolic pressure falls by at least 20 mmHg or diastolic by at least 10.<br>Measure twice over 5 minutes lying down, then at 1 and 3 minutes standing. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p672">p. 672</a></span> · <span class="exam-chip">2024</span> |
 | Postprandial hypotension | The systolic pressure falls by 20 mmHg or more within 2 hours of starting a meal.<br>It is found in 50% of older adults with unexplained syncope. | <span class="study-source-link"><a href="?chapter=45#p668">p. 668</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Sleeping with the head raised | A position of 30° to 45° may help in orthostatic hypotension. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> · <span class="exam-chip">2024</span> |
-| How long the vertigo lasts | Under 1 minute: benign positional vertigo.<br>20 to 120 minutes: transient ischemic attack or migraine.<br>120 minutes to 2 days: Ménière disease or recurrent vestibulopathy. | <span class="study-source-link"><a href="?chapter=45#p670">p. 670</a></span> · <span class="exam-chip">2021</span> |
-| When to admit after syncope | Long QT, Brugada pattern, ventricular tachycardia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
+| Sleeping with the head raised | Exam: 30° to 45° may help in orthostatic hypotension.<br>Now: only a bed tilt of at least 12 degrees works, judged impractical and unsafe. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> · <span class="exam-chip">2024</span> |
+| How long the vertigo lasts | Under 1 minute: benign positional vertigo.<br>20 to 120 minutes: TIA or migraine.<br>120 minutes to 2 days: Ménière disease or recurrent vestibulopathy.<br>Now: Ménière 20 minutes to 12 hours, vestibular migraine 5 minutes to 72 hours. | <span class="study-source-link"><a href="?chapter=45#p670">p. 670</a></span> · <span class="exam-chip">2021</span> |
+| When to admit after syncope | Long QT, Brugada pattern, ventricular arrhythmia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
 | Syncope: whom to observe in the hospital | At least 24 hours if it recurs, nobody can watch the patient, or the patient cannot call for help. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
 | Pressure around a meal or drug | Ask about the 1 to 2 hours before the event.<br>Measure before the meal or drug, and 30 and 60 minutes after it. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
 | Dix-Hallpike test | The head is turned 45 degrees.<br>Vertigo and a rotatory nystagmus start after 1 to 5 seconds.<br>They last 10 to 20 seconds and fatigue with repeat testing. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a>, <a href="?chapter=45#p674">p. 674</a></span> |
 | Carotid sinus hypersensitivity | Asystole of 3 seconds or longer, a systolic fall of more than 50 mmHg, or both.<br>If stimulation causes syncope, it is carotid sinus syndrome. | <span class="study-source-link"><a href="?chapter=45#p669">p. 669</a></span> |
-| Carotid sinus massage | Massage first one side of the neck and then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or heart attack. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
+| Carotid sinus massage | Massage one side, then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or heart attack. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
 | Drugs for severe orthostatic hypotension | Midodrine 2.5 to 10 mg three times a day. Not in urinary retention or severe heart disease.<br>Fludrocortisone 0.1 to 0.5 mg daily. Now 0.05 to 0.2 mg, and none in heart failure. | <span class="study-source-link">[<a href="?chapter=45#p675">p. 675</a>]</span> |
 | Cardiac syncope in older adults | It is about one-third of cases.<br>Known heart disease points to it with 95% sensitivity but only 45% specificity. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p671">p. 671</a></span> |
-| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole of more than 3 seconds is diagnostic.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
+| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is diagnostic.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
 | Blood tests that predict a cardiac event | Abnormal troponin.<br>B-type natriuretic peptide (BNP) of 300 pg/mL or more.<br>N-terminal pro-BNP above 156 pg/mL. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
 | Pacing in carotid sinus syndrome | Dual-chamber pacing is the treatment of choice for the cardioinhibitory form. It abolishes syncope in 85% to 90%. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> |
 | Epley maneuver | In the book, each of five positions is held for 10 to 15 seconds. Then no lying flat for 24 to 48 hours.<br>Now each position is held for at least 30 seconds, with no limits on posture afterwards. | <span class="study-source-link">[<a href="?chapter=45#p676">p. 676</a>], Harrison p. 164; AAO-HNS, 2017</span> |
