@@ -487340,31 +487340,11 @@
       "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
       "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
     },
-    "study/79s/sentence/ff574886e15ec4993095@ff574886e15ec499309538a062e0a0bd0053ffa3e3db4894615d03535f300d72": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בגילה היעד להורדת לחץ הדם הסיסטולי",
-      "sha256": "f80cff2c5d1b8fecc9abbcb6112e0fdd7ae6d6835020ebc35f5a15a394df0f38"
-    },
     "study/79s/sentence/e0dfdd2cec672b438af9@e0dfdd2cec672b438af9918a01a85cfd7861fe6bc6b5ba51ee20f6dc1df8490e": {
       "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
       "locator": "section: DESIGN, SETTING, AND PARTICIPANTS",
       "firstSix": "Participants whose primary care physician considered",
       "sha256": "61bc0466afd55fa6d3f1d5671d2e296a19e33d1c88d4a8310ebe356add18f458"
-    },
-    "study/79s/sentence/fca5f31dc624fce5e021@fca5f31dc624fce5e02180bcb6099e4605fa6ae7b4b87480030f90d8fbbfaf6a": {
-      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-      "locator": "section: Beta blockers",
-      "firstSix": "However a major shift in the",
-      "sha256": "10eac199218db10ac67d4df8346371400725e2a550f2a585d9b97cd66fc0c8aa",
-      "also": [
-        {
-          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-          "locator": "section: Beta blockers",
-          "firstSix": "7 Ongoing beta blocker therapy is",
-          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
-        }
-      ]
     },
     "study/79s/sentence/ffdc8666f2d17b342fe0@ffdc8666f2d17b342fe01c1a5c002d57fe36ebe5527631931344fbfa9cafe03e": {
       "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
@@ -487448,12 +487428,6 @@
         }
       ]
     },
-    "study/79s/sentence/efd7486b419232e0916c@efd7486b419232e0916ca557971046742e53972853e72f2749a9960335dcdfb3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Based on these observations α1-receptor antagonist",
-      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106"
-    },
     "study/79s/row/92d437697d15bb3ef8f4@92d437697d15bb3ef8f4b1e73654a93943a7bf6e76b3244f6e4c3771d634adda": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
@@ -487511,12 +487485,6 @@
           "sha256": "936f8f3a2e318222a0ec0eb2263cab620008e894a936371a1f9d8bf411c07e13"
         }
       ]
-    },
-    "study/79s/sentence/5549f53ecaa7370606e2@5549f53ecaa7370606e24fd0511771d7beff29ad0677684f2ada77eedb966c5a": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "All adults with an average BP",
-      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587"
     },
     "study/79s/sentence/2a06fd9438eae8449069@2a06fd9438eae8449069028b6a5a53e35d20ecaeec9202080d6cb1e509716f12": {
       "source": "Hazzard 8e",
@@ -487662,12 +487630,6 @@
       "firstSix": "In con trast adults with masked",
       "sha256": "edada73f970da349b252411e2550e5d3e8ac94455089bef4ca56341d295b916f"
     },
-    "study/79s/row/2df1bab27900c79dc18b@c7e3e9a4cb2482acdffc37be9f5cb18ff2120a02c863d7f1ab7c3642b8349808": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Current guidelines suggest consideration of ACE",
-      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
-    },
     "study/79s/sentence/730b5a5857b01c5194d1@730b5a5857b01c5194d109634bc81cb511f63aa6cd21c19445086ab3e77294ca": {
       "source": "Hazzard 8e",
       "locator": "p. 1227",
@@ -487777,12 +487739,6 @@
       "locator": "section: Severe Hypertension and Acute-Care Settings",
       "firstSix": "Intermittent intravenous medication or short-acting oral",
       "sha256": "2302ffafafd47c0dde1e03879b09cc068217975c5d113218383e4a753435d681"
-    },
-    "study/79s/sentence/42903aa6c44593959153@42903aa6c44593959153fc2791ee13ad512ac9928e3c64e95865928de9b4d82e": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "טיפול ב DOXAZOCIN CADEX כקו ראשון",
-      "sha256": "fb0b77de4e11d91d3bff0b725d422c24d84e0827d51fe39b9ab255949b51e2df"
     },
     "study/79s/row/61d111434082018079b5@cf5ba72424495c78d52dbcb4c1c73d4416cf4de2678e3a65e5310dc4b0aa790d": {
       "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
@@ -488768,12 +488724,6 @@
       "firstSix": "Most often one of these two",
       "sha256": "0a6e2d8588ea61b6d08335949c671199d338d12245d2ebc30f4f754afd0de0a6"
     },
-    "study/79s/row/2df1bab27900c79dc18b@002bffb4da961ccb8b3d8cbd28ae5bb885af6a99dba4e8f08a8c930c6cf0b533": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
-      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149"
-    },
     "study/79s/sentence/2d0af54dfa77153cb203@2d0af54dfa77153cb2035ea5f5419a97816c05ea2976132c69d46a2893e0ea17": {
       "source": "Hazzard 8e",
       "locator": "p. 1222",
@@ -488805,34 +488755,6 @@
       "locator": "p. 2134",
       "firstSix": "e Instruct the patient to rest",
       "sha256": "4bb00f4c3be2dbbb08da076d46ad5d2a3e887130f1d7ea1ec1f97843f15691c4"
-    },
-    "study/79s/sentence/620ac9df49b937f6146e@620ac9df49b937f6146ef6d981a7f938cc6c1259db7e9dda319112455d0e6beb": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "אוסטאופורוזיס הינו התוויית נגד לטיפול ב",
-      "sha256": "99266aebc2f64ea00fc528a6e50048e7955605dfd097c3c2220028b149f14539",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "הימנעות מטיפול ב HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס",
-          "sha256": "86158fd31e1f8678416f23280b2020797d583c28548b5a13c4bbc54f58433156"
-        }
-      ]
-    },
-    "study/79s/sentence/708a8ad20eaa9b21685f@708a8ad20eaa9b21685fcb52f3f825b2f1640391591888fe09450e7ea40d9535": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך ולכן",
-      "sha256": "a1a5f83fa8f242038d2027a9fcb8429f8feafa363f490abae8047a798b6c82ad",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך אין",
-          "sha256": "44f18c746b32a61dc85b93a55c3776a7d3ba19e2f596c77390b3977af2c8b8b4"
-        }
-      ]
     },
     "study/79s/sentence/d36eb16956fb4063b1e1@d36eb16956fb4063b1e171a2fe86bde0fb90bac89a939c7115b8258d052eff98": {
       "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml",
@@ -489380,59 +489302,11 @@
         }
       ]
     },
-    "study/79s/sentence/3c6197ad2d2b8e2d61a0@3c6197ad2d2b8e2d61a0e4bcc3ea05adbac7dc14662ddeed1b1511621a74d2e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Its recommendation for ambulatory community-living older",
-      "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Focus treatment goal on systolic blood",
-          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
-        }
-      ]
-    },
     "study/79s/sentence/60223dbb6a8c6ca9323a@60223dbb6a8c6ca9323ab2b0a516a50e78754ee0242012a0957f9239b5eceeae": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
       "locator": "section: Results",
       "firstSix": "Time to Benefit Months in the",
       "sha256": "0c5100ae524ee267e10b3c95dab770e3b2c3b946b78c8338110c8476d19c0a38"
-    },
-    "study/79s/sentence/1c680b8204b40dde1c63@1c680b8204b40dde1c638468d8d67f2c63dc3f08f2278c2cb0475891ca03ed6f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "The BP for recognition of hypertension",
-      "sha256": "ced9ef09213a7e744862221c02f06742ac6aff38726c88e318181d436eb715c9",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2135",
-          "firstSix": "Likewise the BP control is defined",
-          "sha256": "c431e2c9a3898477b1fd9493c8e2e38243cae1a09d091a4e8114d5c47cdb4dc6"
-        }
-      ]
-    },
-    "study/79s/sentence/af590d268e3e559d1c9e@af590d268e3e559d1c9e5835a4c4ac2920b5c84bde8001dd64d1462a36aa4b33": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
-      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
-          "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "שנה79 65 גיל ממ כ 135",
-          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
-        }
-      ]
     },
     "study/79s/sentence/e9131faa739b11c06883@e9131faa739b11c06883e0aeacfe9026fcb12f1158741b421d93a27227dd876f": {
       "source": "subspecialty/2020_paper.pdf",
@@ -489537,12 +489411,6 @@
       "locator": "p. 2143",
       "firstSix": "However in head-to-head RCTs beta blockers",
       "sha256": "e4dbac338b43fd899831dfd31a1572656cd57857e43868b9d7a6a506fbb0ff50"
-    },
-    "study/79s/sentence/6cdbc266a211c0de3e3b@6cdbc266a211c0de3e3b100827d4a423cc2a6d2fb10519a923c26a69fc44ca1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Improve bone mineral density",
-      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
     },
     "study/79s/sentence/5bb14d3ba97c6d013a30@5bb14d3ba97c6d013a30e2fcf1598225bf4aeb4af78eee8fc972e888ab229055": {
       "source": "Hazzard 8e",
@@ -489872,20 +489740,6 @@
       "firstSix": "3.4 Blood pressure control The Work",
       "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
     },
-    "study/79s/row/2df1bab27900c79dc18b@f264c962bef1ba42317b4315a31fffa1594debb72b0d1f7585489f48916a4724": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "β-Receptor antagonists should be reserved for",
-      "sha256": "23d80c427926c82cdcbc68fceb98fb8fbec4b8e7c544ed7cae6a3246399d8c6e",
-      "also": [
-        {
-          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-          "locator": "section: Beta blockers",
-          "firstSix": "7 Ongoing beta blocker therapy is",
-          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
-        }
-      ]
-    },
     "study/79s/row/f24ca548f33e848228e1@9683b27363f48e49f63ed379ac47638a1a95d0434b7e9386cec9bd3facbf1e97": {
       "source": "Hazzard 8e",
       "locator": "p. 1222",
@@ -489991,6 +489845,124 @@
           "locator": "p. 1222",
           "firstSix": "This is especially true for those",
           "sha256": "9c278ff42bfcb2f26884c870590c6d99c932eb5358130e8b8d8aa3b0d0876b10"
+        }
+      ]
+    },
+    "study/79s/sentence/a2913980227ec0c7031f@3380b1e72c1ee6cdd08506d2cde82dbe5ea69804fb39f9139902efb64c3c0c7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Its recommendation for ambulatory community-living older",
+      "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1225",
+          "firstSix": "Focus treatment goal on systolic blood",
+          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1223",
+          "firstSix": "Results published from the Systolic Blood",
+          "sha256": "4f46a14afde3493a3301be524eb73e3c09baf2f2a9b78e99f64bbb2dd1bd1423"
+        }
+      ]
+    },
+    "study/79s/sentence/764eeb3ffd5250e1661e@764eeb3ffd5250e1661ee060f6cfa0677483d9af1b79ba9afcc9ad6e045f7d5d": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "However a major shift in the",
+      "sha256": "10eac199218db10ac67d4df8346371400725e2a550f2a585d9b97cd66fc0c8aa",
+      "also": [
+        {
+          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+          "locator": "section: Beta blockers",
+          "firstSix": "7 Ongoing beta blocker therapy is",
+          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+        }
+      ]
+    },
+    "study/79s/row/063c9c640545f2ae5977@063c9c640545f2ae59771b6f3dc3af7a6ef5616f39c1b1993209e15c5647854a": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Angina",
+      "firstSix": "1.4.1Pharmacologic approachFor the management of angina",
+      "sha256": "271796f118047c4c4a235b8c8617ddb2ed41e2f1b8f9c8e65c6ff00fe1b35632",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2144",
+          "firstSix": "Similar to placebo Do not use",
+          "sha256": "093a719e686906543b620f4508d1b8c2eb034bf428bd4b062032be137da78256"
+        }
+      ]
+    },
+    "study/79s/row/69e48b2169114344e0cc@c7e3e9a4cb2482acdffc37be9f5cb18ff2120a02c863d7f1ab7c3642b8349808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
+    },
+    "study/79s/sentence/74605f0fb229910b35c1@bb2ce87173fa24cde6f588013a906fddeb386a23ee4e054d480132ab5f7e8a42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Based on these observations α1-receptor antagonist",
+      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106"
+    },
+    "study/79s/sentence/228029c80b57fa2c58bc@309c2fe125449b7afa1276c7a78c4c2035184427eca8c4358d4d103facaddbbb": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: When to Start Medication and How Low to Aim",
+      "firstSix": "All adults with an average BP",
+      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587"
+    },
+    "study/79s/row/69e48b2169114344e0cc@bc5ea36f8be20f5b8b858dfa568daee83030b409156b54cc2187f0a9d690c799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "β-Receptor antagonists should be reserved for",
+      "sha256": "23d80c427926c82cdcbc68fceb98fb8fbec4b8e7c544ed7cae6a3246399d8c6e"
+    },
+    "study/79s/row/69e48b2169114344e0cc@002bffb4da961ccb8b3d8cbd28ae5bb885af6a99dba4e8f08a8c930c6cf0b533": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
+      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149"
+    },
+    "study/79s/sentence/a2eb4fce205829710b3b@c8d9ba148d9737d4937e38365f42d1969fc15a18e2a70c8d3469de4848fca879": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Improve bone mineral density",
+      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
+    },
+    "study/79s/sentence/a82cc167cbb085b43498@a82cc167cbb085b4349843c2cb3aca36798b4590880e1840db1181fa005b4282": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "Likewise the BP control is defined",
+      "sha256": "c431e2c9a3898477b1fd9493c8e2e38243cae1a09d091a4e8114d5c47cdb4dc6",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "שנה79 65 גיל ממ כ 135",
+          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+        }
+      ]
+    },
+    "study/79s/sentence/294ba799e97385fbcd2b@294ba799e97385fbcd2bd01f70724a56071868ada7ac13f1a687754a37dbeead": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f",
+      "also": [
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+          "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+        },
+        {
+          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "שנה79 65 גיל ממ כ 135",
+          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
         }
       ]
     }
@@ -526541,7 +526513,7 @@
       "change": "aaef6da6e0ce151ef9e595aa551c98a38c0d76e9b86f27f9a77708be4b091c4c"
     },
     "study/79s": {
-      "issue": "summary2-2612/s79/79s",
+      "issue": "t2-2612/s79/79s",
       "change": "da88a4f95d428331c838d1943e0a96b8b704a98f87229bf7ea7581608e7d19fd"
     },
     "study/7s": {
