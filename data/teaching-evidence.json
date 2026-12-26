@@ -326351,18 +326351,6 @@
       "firstSix": "While early constructs of frailty failed",
       "sha256": "596bae9018773041044ab7d66d70fcc58b8b73490b280c99dc669e7f717e2a79"
     },
-    "study/15s/row/886b5132b5965f558a02@bb0461e3c3fb489ce209ba9b7efd0fe177385319bf4dfcc1d0d963e0ab72c342": {
-      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
-      "locator": "section: חובת דיווח",
-      "firstSix": "א היה לאדם יסוד סביר לחשוב",
-      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
-    },
-    "study/15s/row/886b5132b5965f558a02@f47fbbdac5df0070edce8e6a527407a9db41feba5df05bcc599e029724331d83": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
-    },
     "study/15s/row/9dde7f09328735d1bb85@098cb1c20079bab79e2c9e91065a055d070d44571d78b31ef6222dceb5142f6e": {
       "source": "Hazzard 8e",
       "locator": "p. 884",
@@ -326518,12 +326506,6 @@
       "locator": "PDF p. 6",
       "firstSix": "70 Abdominal pain with associated back",
       "sha256": "7abd3250a9fd0f4c32f1704ebd3747eed0ab9e6488061a7c388bb195d042f54c"
-    },
-    "study/15s/sentence/4e8c19b902af9c729ce5@4e8c19b902af9c729ce591428a43a7d797ace6299d515f7df3e0dfaff0d96ac2": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
     },
     "study/15s/sentence/53b14aa829bad9262ebf@53b14aa829bad9262ebfdc6f3ae4dbdd37406d9d736123907869b9ca9fb586a4": {
       "source": "Hazzard 8e",
@@ -326692,12 +326674,6 @@
       "locator": "PDF p. 23",
       "firstSix": "לא ניתן להשליםCAM חסר מידע ולכן",
       "sha256": "2b04cee10ee72bc1703aaee02f73dbc830b07c04f197d268db9ff28e66774e76"
-    },
-    "study/15s/sentence/cfd9a8cbac89c13959c3@cfd9a8cbac89c13959c3edb3644549471ec8e3b85195e762ed7a76b9a2455353": {
-      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "If a person with delirium is",
-      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83"
     },
     "study/15s/sentence/d04ac5267c720667d157@d04ac5267c720667d157f3ec70ba3989ca7f2210e77b2494222171c6b3e29922": {
       "source": "Hazzard 8e",
@@ -487738,12 +487714,6 @@
         }
       ]
     },
-    "study/15s/sentence/c00bb7aff43b0fc860ff@c00bb7aff43b0fc860ff51242566ff350943a4cefba86091b99d836f1b0f5914": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "Normal fully alert but not agitated",
-      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
-    },
     "study/15s/sentence/1cb8d851785f0a603519@1cb8d851785f0a603519eed1044a21df11369fc756f4614c4db1437198c8366d": {
       "source": "Hazzard 8e",
       "locator": "p. 214",
@@ -488622,12 +488592,6 @@
       "firstSix": "The observation unit can serve as",
       "sha256": "296db7b45df19f3a346933902b300574fd89805f8656a611687e6d195b685f88"
     },
-    "study/15s/sentence/5e5266dde024191c6fb5@5e5266dde024191c6fb50e071a41f2a05b27103ddac69d4e6a060093cb691ddd": {
-      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "2010 1.7.4 If a person with",
-      "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37"
-    },
     "study/15s/row/4256ff284d0f047d892a@4256ff284d0f047d892a2ee5b9d1e39352b4c043e73e2fcab11c3bedba2cab33": {
       "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
       "locator": "section: 1.2.2",
@@ -488665,12 +488629,6 @@
       "locator": "p. 211",
       "firstSix": "Normal fully alert but not agitated",
       "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d"
-    },
-    "study/15s/sentence/66a04d3b550ea4c18a99@66a04d3b550ea4c18a993a3489526c5fdf6d71923ee9181c2ef89d03d0611966": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "Months of the year backward Achieves",
-      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7"
     },
     "study/15s/sentence/2ef15c0fab2d6dae8b7e@2ef15c0fab2d6dae8b7e047137d30fbd826b99850cfaa6a50ba31370c836840a": {
       "source": "Hazzard 8e",
@@ -488749,20 +488707,6 @@
       "locator": "PDF p. 137",
       "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
       "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85"
-    },
-    "study/15s/sentence/f08d2fffc9d2c857c697@f08d2fffc9d2c857c6978bb320c814318a5cfe3d22fbaf920dcd9dd9321901e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "1 Drowsy not alert but awake",
-      "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 211",
-          "firstSix": "0 Alert calm no issues all",
-          "sha256": "ba7a032b02baeb655221e4dae18e3c2cfffada898d3abd8b49f9cc37e7784389"
-        }
-      ]
     },
     "study/15s/sentence/65b12ce4d1461b454112@65b12ce4d1461b454112cc0d30badfe6437e790d5df9234e6ab10a1f1c61a9af": {
       "source": "Hazzard 8e",
@@ -489096,12 +489040,6 @@
         }
       ]
     },
-    "study/15s/sentence/25e5ddb5b1f9d52c1bf9@25e5ddb5b1f9d52c1bf93e6f363ba7e78fe49208b71a357c12639b709c117551": {
-      "source": "Hazzard 8e",
-      "locator": "p. 211",
-      "firstSix": "2 Light sedation briefly awakens with",
-      "sha256": "6386009b9c50a2e21e065681db4e96cb0194ae3c1430d5bc671ef1f8e761e96a"
-    },
     "study/15s/sentence/edd938dc5beef532cca8@edd938dc5beef532cca8c7202fd9f01835d22fc12a8b8b908e499a50718fe0c1": {
       "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
       "locator": "PDF p. 1",
@@ -489431,6 +489369,246 @@
           "sha256": "1d47602e496bff327b8c906642ecfe0242340862e94fb57cc532d467ac0f90e0"
         }
       ]
+    },
+    "study/15s/sentence/bef4d9e4f81c6b5fd765@bef4d9e4f81c6b5fd7653b16936d0149da6091f1cb6ef0e4fa459b8b3e2dd5d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Normal fully alert but not agitated",
+      "sha256": "d40099e8a3378cdb47cd4f4f165e42f22ccc3ecbaa98b10d2d9e5bbfaf493b3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "While awaiting research to harmonize dissimilar",
+          "sha256": "ddc3cd03651bde52780322243157e17671150cd1c020025b7014608b9f9ea4a6"
+        }
+      ]
+    },
+    "study/15s/row/0be3fbf6c450de29b26b@bb0461e3c3fb489ce209ba9b7efd0fe177385319bf4dfcc1d0d963e0ab72c342": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "study/15s/sentence/97941a0cb2d33afb4f2f@97941a0cb2d33afb4f2f7f4508c5e32d4fcdbfa411bd6842670cba8c3bd1cbc9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "העובד על הוראה זו דינו מאסר",
+      "sha256": "74ba57e65694d5bf0a778d44347bfd26154a1172b7ddf86de5629b14b51d2268",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+          "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+        }
+      ]
+    },
+    "study/15s/sentence/a36b6a8e5029a27cafcc@a36b6a8e5029a27cafccbf2e7f33773636878fad90900a6fc4d901aebdbd01f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "No 0 Yes 4 4 or",
+      "sha256": "c88013da3b1317357d5379dfb3b4afeb9e94d582a47aa92689f7a800a548d87a"
+    },
+    "study/15s/sentence/c98796f4feb209cc0c3b@c98796f4feb209cc0c3b41e606faba588988f887ed22df3be45053106126e395": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Months of the year backward Achieves",
+      "sha256": "c2b47793170b824152c36a876557122e6c9adc3d9fc727e877d571bce59496d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 211",
+          "firstSix": "No mistakes 0 1 mistake 1",
+          "sha256": "134d1620a5fbb6aef7d382ff1049432b945bea22938ec8b95927063863ee08ad"
+        }
+      ]
+    },
+    "study/15s/sentence/e2b4ae1dfe8471bc537f@e2b4ae1dfe8471bc537f8109799d446f04bac56d80c22027f4bb6ceb88a7a683": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "המטופל נראה רזה ומוזנח",
+      "sha256": "4b9d8070cd16575efa822c8b3607112c6bbfe1a68363b38c9c5564ed6b0c3983",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "בן88 הסובל מדמנציה וסוכרת הובא למחלקה",
+          "sha256": "3a0e86164af75f050d54cb493fbd6a1af5a9ad4234003094932acf593a28ae1d"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
+          "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
+        }
+      ]
+    },
+    "study/15s/sentence/58ff017acbba16e295ee@58ff017acbba16e295eee86a1f82058c6635feb94d4d358dbb2d4831a6d62a7a": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "הוא הגיע בליווי בנו שהוא אפוטרופוס",
+      "sha256": "8caa63a20f9c8dd8bdb45f6e23339a2b636db7b4ef67dbe8d4a426cd1760f7c3",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "הומלץ על אש פוז במחלקה פנימית",
+          "sha256": "d1d73b9d12349b39df2d951cac03c2f049752ea1b47a633c6c452d4dab92be3d"
+        }
+      ]
+    },
+    "study/15s/sentence/5a5650da9f8b77afd2a3@5a5650da9f8b77afd2a3a2663a7b98c7c398c5cc4d5e1729677c1a7d8bb545c2": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "2010 1.7.4 If a person with",
+      "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Start at the lowest clinically appropriate",
+          "sha256": "8bf686df5159b3a9eb9c5365546e99b9a81f17efc2b0a057818cdc36780d30fd"
+        }
+      ]
+    },
+    "study/15s/sentence/9a74297ac0bfa014dd0f@9a74297ac0bfa014dd0f74d25080bd39032844b732d037cb3875c150907f1930": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/9ba423b1c76d372cbf70@9ba423b1c76d372cbf705be9f210295f1c9e461d800fb2e99006bb4686be5e22": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/2d4475ae538b8d0ac91d@2d4475ae538b8d0ac91d6f13e39da326f7eacfe163f1a774bc608fa1dd0824f0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "היה פקיד סעד סבור כי שלומו",
+      "sha256": "0d37f791ecb76714d5456c8e7e2833505d285f64d8a092eacca6ee0ea9d5a37e"
+    },
+    "study/15s/sentence/9b901dbb152e507c8a10@9b901dbb152e507c8a100d034ef41c7e8c7df408773720953eae0fbf21c3ed34": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "כיוון שהבן הוא אפוטרופוס עליו לחתום",
+      "sha256": "aa03f362deda88e162cec5aea750566c3e8fc7251e824108d25c9520396c912e",
+      "also": [
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "28ב",
+          "sha256": "0fddd2ea11d680cfb473a781bfe43ddc983ed144e118dc0746257215479bf9bc"
+        }
+      ]
+    },
+    "study/15s/sentence/2a2b64db7b27c53d59bb@2a2b64db7b27c53d59bbe52e0a4c0e82ba098b65938c56b2499b0e539fa71893": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+      "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+    },
+    "study/15s/sentence/a59b802ac916ce21e98d@a59b802ac916ce21e98d3fc79e10910229c224c112cd20523a9e3bf4b8f0b27c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0"
+    },
+    "study/15s/sentence/67a8d4972f24a132cf3a@67a8d4972f24a132cf3a37f1abf8c514d93bac3e1f08ae683ed06685ec8b7f79": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "אם בבדיקה גופנית יסודית אין סימני",
+      "sha256": "87168efa7ae4114b43b1ec31ad8e2f1659d8e309318482c464fa91b5a7bee05a",
+      "also": [
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "28ב",
+          "sha256": "0fddd2ea11d680cfb473a781bfe43ddc983ed144e118dc0746257215479bf9bc"
+        }
+      ]
+    },
+    "study/15s/sentence/54f667986e4d450f356f@54f667986e4d450f356f9ced982df363e6e7e779125bf16548f385264cc66283": {
+      "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Start at the lowest clinically appropriate",
+      "sha256": "8bf686df5159b3a9eb9c5365546e99b9a81f17efc2b0a057818cdc36780d30fd",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG103-2023-Delirium-Recommendations.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2010 1.7.4 If a person with",
+          "sha256": "b8f0a29c45a4b1f342fa0588f42a517fbad5c0384fb44be0c8dae8f7f45cde37"
+        }
+      ]
+    },
+    "study/15s/row/0be3fbf6c450de29b26b@7fcbed4dccc15e0678362ebef3a6ab26d1b4b4a2136aa0476d944a062a5ffcb0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "זקן שקיים לגביו חשד כי הוא",
+      "sha256": "1e9015b0244fa2b9adf2b27214bb8dc7b73b869492ea715365d0f947a3d406b0",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+          "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298"
+        }
+      ]
+    },
+    "study/15s/sentence/1dbf964f562ab9c9149e@1dbf964f562ab9c9149eba32076c4bbc694b6161353b6736669bf34143564ab4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "רופא אחות עובד חינוך עובד סוציאלי",
+      "sha256": "62bd4ec282e400ee29852de78a8395480889d33ae8ccf9bb3c1d309af56cc298",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "הורה או מי שעליו האחריות לצרכי",
+          "sha256": "dbaf9767a3ea1003a96a706f3328d37f360e126ef072473c8c9ca44e6d62ab75"
+        }
+      ]
+    },
+    "study/15s/sentence/6aac4eb8399ee4511543@6aac4eb8399ee451154322f89b3fd61c30098ccdf7091545c02fa8d58376ce33": {
+      "source": "law-sources-2026/mk20_2012.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "חובת הדיווח גוברת על כל הוראה",
+      "sha256": "689048e39a934c9af6c5db3b0fa7ea84033ef034dde2f5e433e4bb3652fc8b04"
+    },
+    "study/15s/sentence/3f915d917cf14f7882cb@3f915d917cf14f7882cba40937c59f41e31681a4a7fc22156d067b81d563f520": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הורה או מי שעליו האחריות לצרכי",
+      "sha256": "dbaf9767a3ea1003a96a706f3328d37f360e126ef072473c8c9ca44e6d62ab75",
+      "also": [
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "בן משפחה של קטין או של",
+          "sha256": "6d747d64b88e27c0c431b425cc4d77662f8377efb5bfff10dc3224fe9c82c1aa"
+        },
+        {
+          "source": "required-reading/9Procedurefortreatingelderly.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "מי שהקטין או חסר הישע מתגורר",
+          "sha256": "1536bf23bd1030a06af2812dee1c0d43d4aa455844200abee44cf65b25bda311"
+        }
+      ]
+    },
+    "study/15s/sentence/9861789efd1dc3860dba@9861789efd1dc3860dba2b8b9f0f2e652ff33c890d9320e2c6b351ec1f18a0b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "1 Drowsy not alert but awake",
+      "sha256": "76d1fc9232c1496b1f9d8721aeb044118a38bee23fbf00f1bcaf8bc0cf1716c9"
+    },
+    "study/15s/sentence/d3883b4665be0da63dd9@d3883b4665be0da63dd90e34d0f2650852c1516426dd8db4f86909cae143e909": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "2 Light sedation briefly awakens with",
+      "sha256": "6386009b9c50a2e21e065681db4e96cb0194ae3c1430d5bc671ef1f8e761e96a"
     }
   },
   "corrections": {
@@ -525699,8 +525877,8 @@
       "change": "48cdbdf59e121f563cf9dd493fbef6b494ee5c00c5b25e1b8bbab188827922a7"
     },
     "study/15s": {
-      "issue": "summary2-2612/s15/15s",
-      "change": "11d88c47db954ceae9cf272f81cc8e56945aa7def8206b95b020f5d3e3a23c55"
+      "issue": "t2-2612/s15/15s",
+      "change": "68cc7637a6b5c15fc0f2c830562827ee76ccf2fddb4caf8c39a025eb916a63b2"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",
