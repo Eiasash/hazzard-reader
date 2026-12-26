@@ -71042,60 +71042,6 @@
       "firstSix": "MEDICAL MANAGEMENT Antiplatelet Therapy There is",
       "sha256": "9ff6fd3709d6764ef277dd4b980110bf0d5e54d0c8248df06d0c2905f15f9cc7"
     },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/key-note@cde644dea4813d41964153e1f9f8e5d162c0f195be87ef87d6eb3066893caccc": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "In addition it may be beneficial",
-      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/key-note@f13870806522f1191f0b9f1c2d46bcb1a59eeea84db9f2f9945bed844102369e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Consideration should be given to reducing",
-      "sha256": "4e53e62f5bea287923c1867df129cdfbe1c2d0eca18785be0955250e10371da5"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/key-note@f594359fb8cbc5a4b2f973d89df91480c181db943550ebde33ca23b982d2450f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Dopamine agonists are more likely than",
-      "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/1@2d93d35afd5c91fb341aa6685974c6d824f408eadbde3722e6739c6562f71376": {
-      "source": "Hazzard 8e",
-      "locator": "p. 943",
-      "firstSix": "Entacapone is a currently available COMT",
-      "sha256": "60cc306f7cd733fbe1a2120d9850f5f1e1b2c6aed86de204bfe7dbae2dfd9303"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/1@b5ef4885f63cdcef82d971d1b799b75c6a4f7d3c261809ff6ef800b85d3ce6a2": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "In addition it may be beneficial",
-      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/2@343e7a566aba7838c864643026a3902bcc5aa0e17d0f77faea8e19f53a7f527d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
-      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/2@3a9cfa8e6964e14fa904eb1361512d4f8d6c8279e0c6389cc83450256c8c7c8b": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "The regimen should be changed to",
-      "sha256": "e5a3813dbf96c5c71b65c92787cc4dfa86d9590396684f9d04a49daf62fbed67"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/3@0841814438347513fcc0d33ade82a9cf5b49dcc5eb7007a2c7878e18871a9be5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 943",
-      "firstSix": "The most powerful oral drug is",
-      "sha256": "69f15c4c13146fee3fd0d7e98367cc8c98e1ac000b148832ceb31d35e141981e"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/3@d3c20644a753c06cfff4653e529811dea4764a933a2f842090f14da0158db7db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Consideration should be given to reducing",
-      "sha256": "4e53e62f5bea287923c1867df129cdfbe1c2d0eca18785be0955250e10371da5"
-    },
     "question/mcq-9ea2f8a0c96c9f3eb7f2b802/opening@c4ac8d7c3ad304b0912f8706568dfff8f8f90cd680e8029bea21d08339c39587": {
       "source": "Hazzard 8e",
       "locator": "p. 883",
@@ -108754,12 +108700,6 @@
       "firstSix": "These consensus-based criteria/guidance include the Agency",
       "sha256": "f93a0328fa03a9793021c73218c4181399b41898c3a0782b37bd107ef8752c61"
     },
-    "study/106s/sentence/09a0b1344e68b7506eb5@09a0b1344e68b7506eb5ac84583d21b7642568b814e612d826c2b8897a3dd27c": {
-      "source": "guidelines/PubMed-41419448-IDSA-2025-cUTI-duration-abstract.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "The guidelines panel suggests that patients",
-      "sha256": "cf7a8394dee9f4b7647e66acd2fb0987fad535d86af8f1f635c79a31cb920b04"
-    },
     "study/106s/sentence/17b1bb349f74be9172f5@17b1bb349f74be9172f52bb8642c4b12b3fd6889480fe9d49e458adfdcf96395": {
       "firstSix": "For CBP a 4 to 6-week",
       "locator": "p. 1094",
@@ -109017,12 +108957,6 @@
       "locator": "p. 1737",
       "firstSix": "At the present time there are",
       "sha256": "f9f2e8150abc09afceb81dc5912e92965bb23f8708601c08ed7f05d7bf503340"
-    },
-    "study/108s/sentence/2579a1d5a470d53b8349@2579a1d5a470d53b8349191f09630cd57b198518ce1f60a821714ca3f004c6bf": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
-      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
     },
     "study/108s/sentence/286107711f78c41d8f32@286107711f78c41d8f32d4eb8a248a5cf924533492f666868d2ff6a68714230c": {
       "source": "Hazzard 8e",
@@ -111004,12 +110938,6 @@
       "firstSix": "Higher than recommended doses of any",
       "sha256": "d7649907fb5610c52df59d923a7f1406f0e9441862406818dc402c9f8ed7d51e"
     },
-    "study/28s/sentence/04d12a9e53bbde0c423f@04d12a9e53bbde0c423feca2613933237e1006de08e3d00b04ef6b858226513d": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "IIa B TEER is recommended to",
-      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc"
-    },
     "study/28s/sentence/06a6c955faea1eea1b18@06a6c955faea1eea1b18a501fd7a3ff63b453b2978715a08dbbc1a08334cb534": {
       "source": "Hazzard 8e",
       "locator": "p. 390",
@@ -111081,12 +111009,6 @@
       "locator": "p. 393",
       "firstSix": "Indications for aortic valve replacement include",
       "sha256": "88e78d3633afddae89957994ef0d28c3d46099332804d43847f65299ef9c0e39"
-    },
-    "study/28s/sentence/d6d6f7c463695a1aed8e@d6d6f7c463695a1aed8ecb0552dee56f6c3fab805ea4c239e09d293db1a84042": {
-      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "MANAGEMENT OF NEURAXIAL BLOCK OR DEEP",
-      "sha256": "73d45e0bda3c3067ae0bab1b5a8881b6c5c999cecb69f3fe1efd3e5af5c8dcc1"
     },
     "study/28s/sentence/dc1e7b5321d242d0e9f2@dc1e7b5321d242d0e9f270a99e40a4beca06544afff8701b47ceebe615025d8e": {
       "source": "Hazzard 8e",
@@ -111309,12 +111231,6 @@
       "locator": "section: חלק שני: שרותים בהשתתפות כספית עצמית של המבוטח",
       "sha256": "df9dbaf71fb7b131b68267cd7390be89a35c149ae23a4112a0e914df93758918",
       "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm"
-    },
-    "study/32s/sentence/0d07519b3f3ed6c32b49@0d07519b3f3ed6c32b49d02186ccf5c8585c088c5329c7e914f3d505c0c63b21": {
-      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
-      "locator": "section: Recommendations (Abridged)",
-      "firstSix": "Alternatives for mild disease include nystatin",
-      "sha256": "4f3fc0d27e2f3e5f45d8756b182379649b7940b67c6914f6e586fcfe512aa56f"
     },
     "study/32s/sentence/12c6837509612ff81714@12c6837509612ff817146d9a340679b4efa348e6fd1b8c68d7e60828f66086fb": {
       "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
@@ -114268,12 +114184,6 @@
       "firstSix": "Prevalence and Impact Parkinson's disease PD",
       "sha256": "951c29897cc41a20bd24f0677eced94473104f3c2318464adb6ed09d93de3c90"
     },
-    "study/61s/sentence/b61a0b36368069afc850@b61a0b36368069afc85061323d16d9c38739f75aa80180917ce1d2d511c99fc9": {
-      "firstSix": "These medications could even be withdrawn",
-      "locator": "p. 946",
-      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218",
-      "source": "Hazzard 8e"
-    },
     "study/61s/sentence/f909bc9d4fa04eb1ab38@f909bc9d4fa04eb1ab38399c0a9bdf020b846ce5724f2fcdf22029aaa13c221f": {
       "source": "guidelines/FDA-label-Nuplazid-pimavanserin-2026-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -116170,12 +116080,6 @@
       "firstSix": "Patients with mechanical aortic valves without",
       "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
     },
-    "study/75s/sentence/d9a517a5df3afd1d7b3c@d9a517a5df3afd1d7b3cd35e58fe8c11bbd5a4db5e8700eddf79ff0ddeea5bce": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "I A Low-dose ASA 75 100",
-      "sha256": "3e6daf389d91453c2597eb13f3a90fb6227846d31a7fe08bd7c5f2a33f9dd629"
-    },
     "study/75s/sentence/dbfe073f4de1d8d20cef@dbfe073f4de1d8d20ceff6ca50ec16992bb3ed853bc4c18f90920a92ded494a8": {
       "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
       "locator": "PDF p. 14",
@@ -117628,12 +117532,6 @@
       "firstSix": "Vascular access site was the most",
       "sha256": "f183e6f736a38e5189263fd99ed0cac36ed10772c3f522efd40bd74a6159e01a"
     },
-    "study/82s/sentence/bb6f0d3ace20d8e9936a@bb6f0d3ace20d8e9936ac2cb5f33fc68e80f07b9e23db01f189d472dd0a3a79a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3386",
-      "firstSix": "The risk of contrast nephropathy is",
-      "sha256": "67c56543f5423b477a8f0f26ce8376a7fbab4cccb355829236852a4de43961d0"
-    },
     "study/82s/sentence/cdd0db4ecf3f85d5da8b@cdd0db4ecf3f85d5da8b1dd9e7d6ed170f87ea8911b24e31fb779fb9e4724813": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
       "locator": "PDF p. 39",
@@ -117645,12 +117543,6 @@
       "locator": "p. 1271",
       "firstSix": "Glomerulus The young healthy human kidney",
       "sha256": "80ff7443c5f592cb31b34cc2f2fe858553f36967d9d01e51b5d35d218664d12d"
-    },
-    "study/82s/sentence/e1a107233b261eecbb82@e1a107233b261eecbb825081910d44b8b3ed277fbc4d803d8b1f49483e77a70a": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
-      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69"
     },
     "study/82s/sentence/e6382fefadf64fe331b3@e6382fefadf64fe331b35327a508ab662b0bededdfcc4a8f912a6689c0ceb907": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -117675,12 +117567,6 @@
       "locator": "p. 1269",
       "firstSix": "The most reliable results come from",
       "sha256": "1199dc850f6c308719e67d1e3ee0860b35d76dee652eabf1e3fb75fc8de1540f"
-    },
-    "study/82s/sentence/fd9476d970b9bcfb5c4a@fd9476d970b9bcfb5c4adbc25321a99fac14737eb9541e7265379bfe4b7d1b07": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
-      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69"
     },
     "study/83s/row/9f460bdb82a33a7bc669@9f460bdb82a33a7bc66919a6575dd20df60ccf617fe81989c58d861a16d4b765": {
       "source": "Hazzard 8e",
@@ -117717,12 +117603,6 @@
       "locator": "p. 1280",
       "firstSix": "There is some evidence that low-protein",
       "sha256": "e40ab78a61f6e5deac78faabd8a98dcffc8299ca97dd12eea76b6304218cb0ba"
-    },
-    "study/83s/sentence/3763c0ff7de9f8851eff@3763c0ff7de9f8851eff57d4f834bd908f631ba8fc92e4075383ff629f40b936": {
-      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
-      "locator": "PDF p. 76",
-      "firstSix": "The toxic effects of potassium on",
-      "sha256": "aeb809ae716fa90268a251839765561848fe9cd617b33c17ec7ec25ee7ddbf60"
     },
     "study/83s/sentence/3a929ddfb787e72a78a9@3a929ddfb787e72a78a909319c1b0e9b66e6b8b9990d1117b8fd73cb52174e5f": {
       "source": "guidelines/DermNet-asteatotic-eczema-Oakley-2014-web.html",
@@ -118120,12 +118000,6 @@
       "firstSix": "This intervention could be considered in",
       "sha256": "12cd031bd662c69fb9a9b37eb8ed99b8c40bad2d21f7e49f48e95d2946834eff"
     },
-    "study/85s/sentence/07977df2c88035a1bdca@07977df2c88035a1bdcac1a38d6cf6adb63786a611c00df665b93adc5c2aad8c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2512",
-      "firstSix": "Additional first-line therapies include elimina tion",
-      "sha256": "2a93d149790b1b019981b752cf72bb5af30f69247ecb53160ff61d52a09753cb"
-    },
     "study/85s/sentence/0e184fe924fcf6a8ad58@0e184fe924fcf6a8ad585f5fc67451c9ce856568aed7b9fac51e1faa772b2e98": {
       "source": "Hazzard 8e",
       "locator": "p. 1333",
@@ -118143,12 +118017,6 @@
       "locator": "p. 1327",
       "sha256": "50955b47a0756ddd68c657ff98c1c3672bffd3c000798cf5f9e7e6088e06f745",
       "source": "Hazzard 8e"
-    },
-    "study/85s/sentence/23edb94e968da8ee7a42@23edb94e968da8ee7a42dbb3dad0cbcdf62bd14705f4758dd9137af60034f071": {
-      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The maximum recommended treatment period is",
-      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b"
     },
     "study/85s/sentence/240016a1718def981fcb@240016a1718def981fcbb25c2755e6b6b9c7dab100aa8ec4cda626869d512799": {
       "firstSix": "Thus PPI is the most effective",
@@ -118965,12 +118833,6 @@
       "locator": "p. 1406",
       "firstSix": "Patients felt to be at risk",
       "sha256": "71e832cd30063b875d1eae5f2ecd8b3979cb10f796f836c2f4b14ca6975f1c2c"
-    },
-    "study/89s/sentence/2abffed41198abf1a21b@2abffed41198abf1a21b66dc9bc130b208fc21641fceea73a60b6d4b001a22b7": {
-      "source": "guidelines/EMA-Herceptin-trastuzumab-EPAR-product-information.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Cardiac assessments as performed at baseline",
-      "sha256": "1e813a22cb88a81459116dcc48beb1e5a4b8b1f033ca76632c5cb8e452da8797"
     },
     "study/89s/sentence/3171c6adbaee55ecf10f@3171c6adbaee55ecf10f2623fa8e3a46ebbcf7a7989533dfacea4398b25ed813": {
       "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
@@ -120467,12 +120329,6 @@
       "firstSix": "In the TRAVERSE trial a ran",
       "sha256": "a51a9aec0f5f876e7a1993584763f282785809c1438f9829685369995ae02436"
     },
-    "study/97s/sentence/9a5990772f1a04e5c166@9a5990772f1a04e5c16697a21db69b88428f4708cd28a0784484010c596a60d6": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "The recommended stress dose of hydrocortisone",
-      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
-    },
     "study/97s/sentence/9f8dfe58fdac58f7e44b@9f8dfe58fdac58f7e44b09d7b800a4cdc614627d9bb7536e494589e4ff154639": {
       "source": "guidelines/PubMed-38828931-Demay-2024-ES-vitamin-D-prevention-guideline-abstract.txt",
       "locator": "section: RESULTS",
@@ -120580,12 +120436,6 @@
       "locator": "p. 1555",
       "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
       "source": "Hazzard 8e"
-    },
-    "study/98s/sentence/1d4a988f76f28a6b11fd@1d4a988f76f28a6b11fdcd9a9dc51fb448d285924d140cb35c143bb2816c8965": {
-      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
-      "locator": "section: Introduction",
-      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
-      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
     },
     "study/98s/sentence/1e2a1336bc9e0a80044b@1e2a1336bc9e0a80044b2e4bc6279b9e0a6e887358ef613df662c82892ba7141": {
       "source": "Harrison 22e",
@@ -124885,12 +124735,6 @@
       "firstSix": "There are several factors that have",
       "sha256": "2705ef947539970d5f7253b1fc5ac63c7788ec62b07e7f7f99fc72744128ebf6"
     },
-    "study/61s/sentence/9f0b3be25faee78f81e8@9f0b3be25faee78f81e88d9c367aef05b94aeac450cb47d7ef0213f2386e0398": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "In the originally proposed model Lewy",
-      "sha256": "0a9945fee46e6298a51ec0ec9dc1764d6f57886e22881e940843ea5dcb45be5c"
-    },
     "study/61s/sentence/7110b6e0447feb3bdb50@7110b6e0447feb3bdb50b56dde26795693f7c6207f4454b773c1dd2e3724eff3": {
       "source": "Hazzard 8e",
       "locator": "p. 940",
@@ -124980,12 +124824,6 @@
       "locator": "p. 938",
       "firstSix": "Atypical parkinsonian conditions including PSP MSA",
       "sha256": "7ecd376754f8d8ae6ae0edaaf0c4a2b29a690cd0cee7a9fa7507c675300440e2"
-    },
-    "study/61s/sentence/5e6b1b1bbc0fb5d3d2cd@5e6b1b1bbc0fb5d3d2cd7c2f7dd15cf5b5e0f1b8ca33c3b00062a1a87d812ba4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 940",
-      "firstSix": "Clinical features suggesting an alternative parkinsonian",
-      "sha256": "31927d01a52e53380af4ece1978439541cc441096c72a286bee3c74c7b1e8ab5"
     },
     "study/61s/sentence/b79372dd3c1124d03290@b79372dd3c1124d032909384c72a77ff207ddc7ac80f51c52162de7a82455c8d": {
       "source": "Hazzard 8e",
@@ -132847,18 +132685,6 @@
       "firstSix": "Finally in a large study of",
       "sha256": "d7d5afec35e94862a97b4d2d638587935e042c0dc8c417f72b42da88cff69085"
     },
-    "study/29s/sentence/8ff89e0332d45a9c91f2@8ff89e0332d45a9c91f21b4bf51b19e3f5f05994444a5e93e950fcb5db105a51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 399",
-      "firstSix": "Hospitalized older adults undergoing surgery are",
-      "sha256": "3928ac93b08782cd28187f30e8a471b471db6f868dc670075cad084bdfbcd8c9"
-    },
-    "study/29s/sentence/316bf28ad78b49df403d@316bf28ad78b49df403d82a063cebf1c9aedc17def889ebd34d5583d92f1f94c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 401",
-      "firstSix": "these fall into three categories Routine",
-      "sha256": "7aa7f2aecd6533da97a0d0b5b803a7a395b37291f135b78b4c0b311c21e8b15b"
-    },
     "study/29s/sentence/2f189ba35bea685d7bd6@2f189ba35bea685d7bd6242c71f66da4fae76382fe2d95cc19a915cfd2fcc47f": {
       "source": "Hazzard 8e",
       "locator": "p. 404",
@@ -135096,12 +134922,6 @@
       "locator": "p. 273",
       "firstSix": "Patient health outcomes also include patient-reported",
       "sha256": "fff910eb275ccc5e8d01842dde1896ecdec5b3ea2442810f488fa79da6a43aa3"
-    },
-    "study/19s/sentence/6fb7e9a62ee1e341ad50@6fb7e9a62ee1e341ad50ea724437856f60e9c5ddf830a115dc7f5124cafd77c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 273",
-      "firstSix": "Dementia falls urinary incontinency hearing impairment",
-      "sha256": "f8ed2cc00004b1c12fb4b7028116c46b0b861a0c6ef955ddb9cc3bb809a6ca98"
     },
     "study/19s/sentence/06fceb8530db2b868387@06fceb8530db2b868387fb81ae9786002c2c5cb5fad310a4648af0e634cec05c": {
       "source": "Hazzard 8e",
@@ -142447,12 +142267,6 @@
       "firstSix": "Improvement is usually seen after 6",
       "sha256": "997d69b3efa343ac5a59eec2712df6366802c46ce6a9e319df8f0ca33992e07a"
     },
-    "study/73s/sentence/1e2e8831866b8997e809@1e2e8831866b8997e809da840cb96c802a007d820152288b10c1c97d2404e3ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "It has been proposed that a",
-      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
-    },
     "study/73s/sentence/bc398138f393839ffc28@bc398138f393839ffc28c620648df82adbdb0887e3f4e4d7433dfec5b9109fe0": {
       "source": "Hazzard 8e",
       "locator": "p. 1117",
@@ -149365,12 +149179,6 @@
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
     },
-    "study/42s/sentence/8913e1cebd228bfc31f7@8913e1cebd228bfc31f70314118352c414dcdb3788d9743ebfa2fadcc05f833f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
-    },
     "study/42s/sentence/a4bb9eca88080d0fb848@a4bb9eca88080d0fb848b93359d00f8f91039e2c47d356e290dd7c412d9017a0": {
       "source": "Hazzard 8e",
       "locator": "p. 625",
@@ -155738,12 +155546,6 @@
       "firstSix": "TEST PROS LIMITS H pylori stool",
       "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
     },
-    "study/46s/sentence/1e591149f55681dd2448@1e591149f55681dd2448ae37af7eaa372995a169fa32ce5b80b8b0bf1e7fc43c": {
-      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
-      "locator": "PDF p. 18",
-      "firstSix": "Strong recommendation Moderate Supported by Tiers",
-      "sha256": "cd0ae6212ba85831424538e7fc80dc019ad7b2112fb81d32edaac9b04926212f"
-    },
     "study/46s/sentence/b2348e6aacd709d283a8@b2348e6aacd709d283a8b06966202aa43b6d44c1676895a93bb8b0fbfd337b4f": {
       "source": "Hazzard 8e",
       "locator": "p. 697",
@@ -156561,12 +156363,6 @@
       "firstSix": "Persons who would not want further",
       "sha256": "dc2476bc9299cc735621444d725eaa38f1b20328c98924787d21137344da4340"
     },
-    "study/12s/sentence/90642e5a8ff15cb75c83@90642e5a8ff15cb75c8360604feac1426d0402e629e8385f662566419cd93541": {
-      "source": "Hazzard 8e",
-      "locator": "p. 175",
-      "firstSix": "Dementia delirium and depression are covered",
-      "sha256": "046e121a57fad8274b0e9f33a691d9022f6e5d6479d2793e5f0fe389f85c2093"
-    },
     "study/13s/sentence/b78b265b576d74dd7abb@b78b265b576d74dd7abbd8779636751233cc1db97b0f5c4bc47a9b97ca49429c": {
       "source": "Hazzard 8e",
       "locator": "p. 179",
@@ -156645,12 +156441,6 @@
       "firstSix": "In some cases rehospitalizations may arise",
       "sha256": "716ca6fa89f81db183297c8eeec64e4b0d8f97d1bf52bafb01fb997c84b5ff2f"
     },
-    "study/18s/sentence/08ffb3b22d1440240cdc@08ffb3b22d1440240cdc89633ce96c62f3d3415e21ba6b98a7c870575505d9dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 252",
-      "firstSix": "Patients and caregivers sense of underpreparation",
-      "sha256": "85db34be0728d809aa477ff2dbebba8d1ee44fdebe5dd1770a18b20a653e5fae"
-    },
     "study/18s/sentence/2c36fcd230d2eee5b9da@2c36fcd230d2eee5b9da1acc216f34601ab48e16051c979d578f539362397e05": {
       "source": "Hazzard 8e",
       "locator": "p. 255",
@@ -156668,24 +156458,6 @@
       "locator": "p. 259",
       "firstSix": "Considerable changes in surroundings eg transitioning",
       "sha256": "1587985542f88ea1980080caa08b1866ca1825a2df7f9ba1e1ca2db5a7e022f1"
-    },
-    "study/19s/sentence/75b8c16fc7a430eab78e@75b8c16fc7a430eab78eac3e3955a8339e3c76635058886c232d4e7821a2cafa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 264",
-      "firstSix": "Don't use benzodiazepines or other sedative-hypnotics",
-      "sha256": "bfd303dd7676adaebb277c888fcb3a8216161df38f6a7bbce17f1bd1fcb67fb6"
-    },
-    "study/19s/sentence/581c55b2bb0495202fb4@581c55b2bb0495202fb4eabfede3f43fa9a34dc321f53f29aeeaabacf301a815": {
-      "source": "Hazzard 8e",
-      "locator": "p. 264",
-      "firstSix": "Don't use antimicrobials to treat bacteriuria",
-      "sha256": "88aeda949bfae39eba51af8727bd004c153c8172150e757d1698073b0a43883d"
-    },
-    "study/19s/sentence/04bbbb7d7b1b4543cde8@04bbbb7d7b1b4543cde8f60fbace6d303738868a614c1310419701f5dcf31cd4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 264",
-      "firstSix": "Don't use physical restraints to manage",
-      "sha256": "0f60b5790ff824db6de1f01637b05fc692a6facae4058be9c5d55dbd9662ba9b"
     },
     "study/19s/sentence/99d55f445084ea4ff30b@99d55f445084ea4ff30b3a13ec1ccd188dfa71c72aa1f2ff819cc9d392b03c9c": {
       "source": "Hazzard 8e",
@@ -156728,12 +156500,6 @@
       "locator": "p. 20",
       "firstSix": "WS patients usually have mutations in",
       "sha256": "2dabee61dd5152ef93fd1b8693216f756a54990fa41ba878e37eeb00f0a780c2"
-    },
-    "study/21s/sentence/938a51758f061a1f22a3@938a51758f061a1f22a3051045cab6fb5e95cdae7cc9b4a9b04d8d52611223ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 287",
-      "firstSix": "Surveys are fielded two to three",
-      "sha256": "f1fbf1f6d6e5e442c40220b331224b0d01d284d32c77879b03906f4e70c582cf"
     },
     "study/21s/sentence/fb77b7cb2b57827f464e@fb77b7cb2b57827f464e771d4eeaa919d782e2217babcf6f18d2e42673085cac": {
       "source": "Hazzard 8e",
@@ -157173,12 +156939,6 @@
       "firstSix": "Since PLMS are often seen in",
       "sha256": "ef317237e77475f70cf6761044741c1de0cddd179852b8dae426de01116ac157"
     },
-    "study/44s/sentence/76174214eb3dd7fc5582@76174214eb3dd7fc5582147a6201c5fe830a2c188f00e2bbf4b01127b26f6208": {
-      "source": "Hazzard 8e",
-      "locator": "p. 658",
-      "firstSix": "One popular theoretical model for insomnia",
-      "sha256": "785d779d8c187208d1ee62f7532d89dd2c657321d951746399b063c8c053995d"
-    },
     "study/45s/sentence/ffd2601e22f9e5aa4eae@ffd2601e22f9e5aa4eae409fa228cfcd7de93bdb089882fba636ad55a612bc73": {
       "source": "Hazzard 8e",
       "locator": "p. 668",
@@ -157394,12 +157154,6 @@
       "locator": "p. 798",
       "firstSix": "If antiresorptive therapy is being considered",
       "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "study/54s/sentence/12906702a8515c85cdb4@12906702a8515c85cdb461a963b9e60be999730798175178d4db9dfc2db8e145": {
-      "source": "Hazzard 8e",
-      "locator": "p. 809",
-      "firstSix": "These conditions include unstable angina uncontrolled",
-      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
     },
     "study/57s/sentence/1b0b0449d4ac86ac31a2@1b0b0449d4ac86ac31a256fc76442bed354827ec984d494956969f11e9b44106": {
       "source": "Hazzard 8e",
@@ -157755,12 +157509,6 @@
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
     },
-    "study/74s/sentence/8b62839f5d9b2b08bb67@8b62839f5d9b2b08bb673f6fbfbf0a8a18beaf83300b1524ff6c273c1d0c2b67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1140",
-      "firstSix": "Prasugrel has a black box warning",
-      "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634"
-    },
     "study/74s/sentence/acf7af18b7c0d68fd422@acf7af18b7c0d68fd422b2bcceb0478c89bafa64d250ddf1c9a37ab3d00c6e5d": {
       "source": "Hazzard 8e",
       "locator": "p. 1144",
@@ -157772,12 +157520,6 @@
       "locator": "p. 1144",
       "firstSix": "Interestingly the successful enrollment of older",
       "sha256": "82738c2b8eb47cf9e94b42367616cf89c9a212428523fbd4d8d6132470970c33"
-    },
-    "study/74s/sentence/0dd6b2aabce29ca01e83@0dd6b2aabce29ca01e83e23ecc201c0c4486a7d986bdcbfb4f91e1e4d813922a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1146",
-      "firstSix": "The risk factors for intracranial hemorrhage",
-      "sha256": "afa7a2a6d6a2e0a41641f26c0559c3a77480c46026e4affb8a8e6e4d247de03e"
     },
     "study/74s/sentence/566f45f910b46ed6daed@566f45f910b46ed6daedf8778e4d04421328f2ca97ffb1759f5f7a21790b8108": {
       "source": "Hazzard 8e",
@@ -164064,12 +163806,6 @@
       "firstSix": "Not infrequently absolute and functional iron",
       "sha256": "345af8ec2def6678f221410e8c950c535d8dea8098147820a27b876fa35fbda5"
     },
-    "question/mcq-bcbe84b9e53edf0334e59617/option/0@17c29a3b69c6789b49fb8ca5ba0efdfab4b7f6c5a632eb1b1d3226cc548eb326": {
-      "source": "Harrison 22e",
-      "locator": "p. 889",
-      "firstSix": "Follow-up once a year or less",
-      "sha256": "1db9719e1ee97b7430b0442114a4b541e7a0c159f40f8595bf46094c006b4ad7"
-    },
     "question/mcq-bcbe84b9e53edf0334e59617/option/1@e67b2cec9ca4cce94e04122102032a446b58cf804a10709373a9d601ce3ce7a6": {
       "source": "Harrison 22e",
       "locator": "p. 889",
@@ -164081,18 +163817,6 @@
       "locator": "p. 889",
       "firstSix": "A patient with MGUS and severe",
       "sha256": "39aef310f10d3872865f0b64e47e136e3d7965b61db37eaeb986718312c1ee1b"
-    },
-    "question/mcq-bcbe84b9e53edf0334e59617/option/2@83692187852ce3977cd8217e989773726de166acdc1cf13168c086d99f9ec312": {
-      "source": "Harrison 22e",
-      "locator": "p. 887",
-      "firstSix": "Absence of all three features predicts",
-      "sha256": "752062407e4432f5e860b677b6a8655d242892df873b166db05f371f7bf54a91"
-    },
-    "question/mcq-bcbe84b9e53edf0334e59617/option/2@44c44e63ba4652d6d9fb236164eaaa010a47ed1c4544d52f96d408041743fb07": {
-      "source": "Harrison 22e",
-      "locator": "p. 887",
-      "firstSix": "Absence of all three features predicts",
-      "sha256": "752062407e4432f5e860b677b6a8655d242892df873b166db05f371f7bf54a91"
     },
     "question/mcq-bcbe84b9e53edf0334e59617/option/3@43210a56417ca2590784b48e79519765d993b000bad043beeeefddd444320fdd": {
       "source": "Harrison 22e",
@@ -237784,12 +237508,6 @@
       "firstSix": "Cholinesterase inhibitors including donepezil and rivastigmine",
       "sha256": "68a2f3aa71498d2b960a3da9ed100c0382868026d396263038e52d0d07e97c94"
     },
-    "study/61s/row/91b0fc713a9618c92963@726e5407b775566dd1712bd3ec6d581d0f8efd7fafc53245e1c0704c57bd8bd8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "Clozapine is more effective than quetiapine",
-      "sha256": "8cdcd4c9f8d8375251d03507641b7d0e469a09ac2594d0d7d210396aecf18645"
-    },
     "study/61s/sentence/695bbe503c91ba2defa8@695bbe503c91ba2defa80c7f30116a480205b57ef42483356399f72bd12246b8": {
       "source": "subspecialty/2024b_paper.pdf",
       "locator": "PDF p. 18",
@@ -237819,18 +237537,6 @@
       "locator": "p. 655",
       "firstSix": "Avoiding benzodiazepines is generally preferable in",
       "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
-    },
-    "study/61s/row/91b0fc713a9618c92963@632bced3ee2c23a3cdd01f0163c437832d0594803553d60a8aed01e7d2453917": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Consideration should be given to reducing",
-      "sha256": "4e53e62f5bea287923c1867df129cdfbe1c2d0eca18785be0955250e10371da5"
-    },
-    "study/61s/row/512cc9babfc6ff472900@93bd1d48be1356f25cbfb5b1d10ff2522cedf6b16a5b8e7e00eb125688a1401d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "which coexist and contribute in additive",
-      "sha256": "8ff2f0af6b6cba6cbf72308de20a6b8dece82a025de374113a56b947b5854d9f"
     },
     "study/61s/row/36d493c703e1e8d16bb8@220b5b62b8ff9c85a5b386cbc6fe436858b8899414c80c3e723cc69900dbd644": {
       "source": "Hazzard 8e",
@@ -237868,12 +237574,6 @@
       "firstSix": "הפחתת העומס התרופתי הדופמינרגי ד",
       "sha256": "99e7b7a488f1c642825da3e6ea234eef8e16ff287f1d6bbbce91f6b7b90775c9"
     },
-    "study/61s/row/512cc9babfc6ff472900@2877746bae0f71dbb5c342b2117b1153fbe89803868c0aba5a161945c5ff6566": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "These possibilities include 1 damage to",
-      "sha256": "63a21d3725afce6b6758e2bbdb405165e5dc0fbc37507703bd077bfe11d5ab6c"
-    },
     "study/61s/sentence/25d6fb2c9e591f61d40a@25d6fb2c9e591f61d40aa953be24cefebe345eb354f90bb72a678a015e68683a": {
       "source": "Hazzard 8e",
       "locator": "p. 944",
@@ -237903,12 +237603,6 @@
       "locator": "PDF p. 19",
       "firstSix": "Essential Tremor ד",
       "sha256": "cde6a1dcc458b990220c72651004055803c2567cdb5a6713816e4d308c67ed60"
-    },
-    "study/61s/row/91b0fc713a9618c92963@3ca5fb7872b2cd73f90cf6f713f4986c68916e3564257979dff70bd6853ae4cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "As mentioned previously the reason clozapine",
-      "sha256": "0bea6371e3ebe166c6a8a3201747e45c1492ce3634c365dfa46015224dee298b"
     },
     "study/61s/sentence/b3d8a1dc66bd2bd9f3c0@b3d8a1dc66bd2bd9f3c0ce501ac5a8bc59674c0d604092cade4232291d63f680": {
       "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
@@ -237999,12 +237693,6 @@
       "locator": "p. 947",
       "firstSix": "The mainstay of medical treatment is",
       "sha256": "526d4ce197fa668fe6c815a93cf79e8d4ef4a1957124caeeecbea9a04e485db2"
-    },
-    "study/61s/row/91b0fc713a9618c92963@3a33f9c336568625e90dbc56c85405326cc071e4ef891add1f8718ebf5e6c448": {
-      "source": "Hazzard 8e",
-      "locator": "p. 946",
-      "firstSix": "Adjunctive treatment can begin with the",
-      "sha256": "0c2d8ebee82a923723f90d8ef4e4731bd7bdc99fa6620e85dc60e1d0702a07f8"
     },
     "study/61s/sentence/ccac193b2cc61338c3d1@ccac193b2cc61338c3d1bfe2c62d7bce73aa3ca6ea2d782dc1bb95ade60063eb": {
       "source": "Hazzard 8e",
@@ -243930,12 +243618,6 @@
       "firstSix": "Cryotherapy Cryotherapy with liquid nitrogen is",
       "sha256": "d5aafafe74c116174c58e36622df386e6f626ea10b3786d72127724614a23fcf"
     },
-    "study/93s/row/bbff846484d9f921da0f@d43a80f365dcff6239b42c529cd3fe49996254353ef5f7806974d8eb1f11f378": {
-      "source": "Harrison 22e",
-      "locator": "p. 603",
-      "firstSix": "Adjuvant anti-PD-1 immunotherapy using pembrolizumab or",
-      "sha256": "098ae4693b02c94ae0766b3a43a26a2761da10c6a331c80ad343f70333368cf4"
-    },
     "study/93s/sentence/bd5ffa3daf7793cb9977@bd5ffa3daf7793cb9977264fef324416ff61ab7aa09c8135d061a44c6816361f": {
       "source": "Hazzard 8e",
       "locator": "p. 1459",
@@ -244013,12 +243695,6 @@
       "locator": "p. 1463",
       "firstSix": "For SCC in particular recurrence most",
       "sha256": "8e294db0070f3ae4a1c3424690572ffe4462c8771223b804628008175e9a7e65"
-    },
-    "study/93s/row/64b11aa7d0bb8c92cd3e@1492f83e3ad672d9e3643a85776a3c81236b77faa3eadd797dcc6ea460f1f049": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1462",
-      "firstSix": "Both drugs are indicated for the",
-      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
     },
     "study/93s/row/7890b1a311483091776f@a4193de24b74daff617ad8d4b065f0f44312de755295e173fa602906c6736239": {
       "source": "Hazzard 8e",
@@ -244170,12 +243846,6 @@
       "firstSix": "Historically D stood for a diameter",
       "sha256": "8bbd35ca03cf57b9244149eb7f155c631825f61b731d052d551f0deda2a27c95"
     },
-    "study/93s/row/64b11aa7d0bb8c92cd3e@38e010baf9bb7d43c15ad756fecc03c24427de84722b6006bb58405dd4a2f16f": {
-      "source": "guidelines/FDA-label-Odomzo-sonidegib-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "2.2 Recommended Dosage The recommended dosage",
-      "sha256": "0ef8d414885df42daba58aff907123ca534c235d5fdac286574145ed969b2e86"
-    },
     "study/93s/sentence/4ed0bbb9663b858cb3c2@4ed0bbb9663b858cb3c276980d802b0a0b82700dc88180b9045c33926df893d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1463",
@@ -244247,12 +243917,6 @@
       "locator": "p. 603",
       "firstSix": "This includes patients with tumors 1",
       "sha256": "83df19eab0d2ac9f3900976b689dad9d43c9648758102145329b28dcd82bb576"
-    },
-    "study/93s/row/64b11aa7d0bb8c92cd3e@23755e66d17d13becbbbb756827851aa6cbf337b712b8baaf0015017cf2299a8": {
-      "source": "guidelines/FDA-label-Erivedge-vismodegib-openFDA.json",
-      "locator": "section: results[0].dosage_and_administration",
-      "firstSix": "2.2 Recommended Dosage The recommended dosage",
-      "sha256": "2a1cee15c3b7d4943be66102007a7543adfe05a7aad03658e4f3e0acc45452c3"
     },
     "study/93s/sentence/8b60a22ccdc44731dfdb@8b60a22ccdc44731dfdb5c015cac089f1425bfe3233fbb632de167b0e696b759": {
       "source": "subspecialty/2023_paper.pdf",
@@ -246847,12 +246511,6 @@
       "locator": "PDF p. 13",
       "firstSix": "לשניהם תסמינים דומים אך חום אופייני",
       "sha256": "4ac50603d977053afa221fabfab160d68f846fd5fdece356a58983a785dd6050"
-    },
-    "study/108s/row/36db795357a757a6773b@5c8e7bcd5eb121a2c62496d86aeae06ed4e77fadc6a4d98d9d453cd818d5af75": {
-      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
-      "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
     },
     "study/108s/row/a3a02ddb501742870887@fd1d02915f991e0c565c66f22ee0d8638d30d72c126087a05a71778eaa6ca3a6": {
       "source": "Hazzard 8e",
@@ -252933,12 +252591,6 @@
       "firstSix": "The three main causes of nocturia",
       "sha256": "558fc9c2bbb606c717c295af3ef03dccf9470312848dc705407d63ebb1b3b3a5"
     },
-    "study/38s/sentence/c38fbd41d52e79bdbe08@c38fbd41d52e79bdbe087eba22c9d60b61094d6c05091d8bc2a8c6e0564e107e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 558",
-      "firstSix": "Potentially modifiable risk factors for BPH",
-      "sha256": "03a64f409ba86046f1c333fd39b9c2ffc7c9498a080fb88b695d3f24ce324a16"
-    },
     "study/38s/row/ea5268c27941ba66338e@b6e7f792ae60245da09b9daef3e046b9902e2307dc390c6fe86e3231f1c3463f": {
       "source": "Hazzard 8e",
       "locator": "p. 703",
@@ -258473,12 +258125,6 @@
       "firstSix": "למרות ירידה טבעית ב GFR עם",
       "sha256": "48dc1424d4328c9b4dcf6adc719c6cc6fb9cfab7511c0c6854824a99ed290fba"
     },
-    "study/82s/row/111238952fd0c8e21a18@d5605a8cfab4432ece56ecef6d55e1d3ca5f4d5442fe7501ec0e7cdb8988b612": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Thus the absence of ECG findings",
-      "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
-    },
     "study/82s/row/ee92a37a3c6047180efd@761590183481306a3dc594957ea63a70ee656a47c223d5a93c5172559f254543": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
@@ -258707,12 +258353,6 @@
       "firstSix": "Light microscopy showed the development of",
       "sha256": "87284eb04ac587890aea91e0815a166d4abbbc64a126f6b8d33bf9a965cf980d"
     },
-    "study/82s/row/111238952fd0c8e21a18@e67150cc60241788817541aa05c6924de8fb9de505c67d03489e42e92503e4a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Generally a potassium of greater than",
-      "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce"
-    },
     "study/82s/row/72297e4f3b335f631d0a@a67a053187baf99b7fdc9afbdb39dba0d4ce158cfa40f332e869a4e3e73ceb7f": {
       "source": "Hazzard 8e",
       "locator": "p. 1270",
@@ -258790,12 +258430,6 @@
       "locator": "PDF p. 37",
       "firstSix": "4 Renal Tubular Acidosis Type ג",
       "sha256": "ccf2a6baaa2388b61ba7e5739343963f02b89e174fef810a8ea83460c49904c9"
-    },
-    "study/82s/row/111238952fd0c8e21a18@318478b09b5c99f1d1c74a97c4a28b2a6b857078807e6205197faf3b530956a1": {
-      "source": "Harrison 22e",
-      "locator": "p. 358",
-      "firstSix": "358 Qa e A a 5",
-      "sha256": "8e06a4c8260ee73df68c03a547c26f411ae14b714dbee8f76fdf243a1042c4db"
     },
     "study/82s/sentence/8f4f3f3854cf23e4ceab@8f4f3f3854cf23e4ceab03c0d16bfcec2b0669b7a8a20f08c29388a5b2886d75": {
       "source": "Harrison 22e",
@@ -262484,12 +262118,6 @@
       "sha256": "9952f32599080ab0d579f07098d0b2a364b2f9cbd195675c0238f993df091c1a",
       "continues": true
     },
-    "study/102s/row/2632052b9056dbe3f1fd@415c5c7292a1dc005f3454344f3a229ceb83c7b951f6d9fc700f85b52bd39051": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "Calcitonin 2 to 4-week course does",
-      "sha256": "9705b64113d827c39412dfec55ae2f8442cb1f131cef93559ff0119d0efe3f22"
-    },
     "study/102s/row/f4deaa24c74c88994e34@d1d7f5e1a859a248816f6c74648939f90ccd61478b390e33006b0e6ad945f004": {
       "source": "Hazzard 8e",
       "locator": "p. 1632",
@@ -262537,12 +262165,6 @@
       "locator": "p. 1633",
       "firstSix": "Spinal involvement is characterized by the",
       "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
-    },
-    "study/102s/row/2632052b9056dbe3f1fd@15438d4d10f17dfc61e8e93d8c4fc8b661e614e657effd0b429a297883a7ab95": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1638",
-      "firstSix": "The pain score was significantly decreased",
-      "sha256": "d05d05b9bd210f0801d06fb5b4e2082de1882eb11fb525637ff3183661e4a398"
     },
     "study/102s/row/e73bf45a5b0e5c51f0e1@c6bd7bef6f8365f5aacfdccb9f1ead3bcede9b7e538158cc9388f77acd13d337": {
       "source": "Hazzard 8e",
@@ -276734,35 +276356,11 @@
       "firstSix": "Current Movement Disorder Society task force",
       "sha256": "43f80fe0b50977c4e113f2eaca9037519117458585eed4c10c19cbc5ff110d7d"
     },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/0@8f4731dab9b43c6984f3fb61f6dbfc2f30d0f883dc8082d2b7efbaf5c5de9463": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "The regimen should be changed to",
-      "sha256": "e5a3813dbf96c5c71b65c92787cc4dfa86d9590396684f9d04a49daf62fbed67"
-    },
     "question/mcq-9e8b34a1a6ebdbc3336f9c70/opening@5c1e3ac4ad47d1754b722e1266bd0ac9c448b4266c06cd29afd735716b9932d0": {
       "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
       "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
       "firstSix": "The regimen should be changed to",
       "sha256": "e5a3813dbf96c5c71b65c92787cc4dfa86d9590396684f9d04a49daf62fbed67"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/opening@b1190d9da61baf9a7bde2bc059ec1b51464c685e45379c22647b83f2ca4ccf74": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "The regimen should be changed to",
-      "sha256": "e5a3813dbf96c5c71b65c92787cc4dfa86d9590396684f9d04a49daf62fbed67"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/trap@8f98653a341d77ecab734b070233e7a9cb07a7e8cba6ef392cfbca9b649c272d": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "In addition it may be beneficial",
-      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
-    },
-    "question/mcq-9e8b34a1a6ebdbc3336f9c70/trap@b53f8d1e752393feb4a118eae383eabd2345878d4a9e223376457979af567252": {
-      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
-      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
-      "firstSix": "In addition it may be beneficial",
-      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
     },
     "question/mcq-3b037c400863e51f4b51195f/option/3@77ce71fb99f6e2e0b79dd0c5215b4b34a9fcf08d3baf0ccbae49c988a485f7d7": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
@@ -317447,12 +317045,6 @@
       "locator": "p. 765",
       "firstSix": "Although the precise cutoff is debated",
       "sha256": "e367d7b6de52c17935592a850fe338a418ab1e802620ca67cc56034476457484"
-    },
-    "question/mcq-bcbe84b9e53edf0334e59617/option/0@86ce2efe82f3e1b35c7433b54a02264ab846531f53f402dcc6c3e117830fd59c": {
-      "source": "Harrison 22e",
-      "locator": "p. 887",
-      "firstSix": "Non-IgG subtype abnormal kappa/lambda free light",
-      "sha256": "0df4675cfbaf6303bbeae6b2eef9f337afa7df129f503d1418a52ad924243a86"
     },
     "question/mcq-aa5e3ea32669e116822f830b/option/2@6601e6f4bccf076f22d3b12fec13f3e69f27b5a714831dab14a771bfc4b3af61": {
       "source": "Harrison 22e",
@@ -418174,6 +417766,1138 @@
         }
       ]
     },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/key-note@4acc0cba0adc3df2da09c8194ab61348ddd65b51368128de6e9d3c0d205b28b9": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/key-note@8c9cb0d469e20d72f12874c5b3f19c59e69482beb9e8c38473611c971b444122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Consideration should be given to reducing",
+      "sha256": "4e53e62f5bea287923c1867df129cdfbe1c2d0eca18785be0955250e10371da5"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/opening@9f4034a45ff5bcdef193743e4b254f0ea86779124d9aaa75bc124b0e36dcbbf1": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/0@d29ab3d0a59efb87c73d30464a06fdf10f83d9bc30a05dea77008ac6701105f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "TABLE 61-5 DOPAMINERGIC AGENTS Dopamine precursor",
+      "sha256": "b8642f93fb417c5393333c9fc84ebbf492c266bdfc9c45c3d656495bec108052"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/0@ed72d940760db6c3b086f53c57f2a2b6619b743c487f8ee0a819e822afb027a7": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/1@b98c6ac07518d21cc1bfe9f7ddd595ecd37bc6f7d95a8c173cc5d0615ea69b34": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/1@ffdfee1694db4c9bc15c9b92fc5d84f36f6fe8aeaa43bcc6b1caabfba8c4548d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "TABLE 61-5 DOPAMINERGIC AGENTS Dopamine precursor",
+      "sha256": "b8642f93fb417c5393333c9fc84ebbf492c266bdfc9c45c3d656495bec108052"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/2@d29ebbea0392c60fe42da0a007bb98707de37b34a0785d69321eedceea24cb6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "TABLE 61-5 DOPAMINERGIC AGENTS Dopamine precursor",
+      "sha256": "b8642f93fb417c5393333c9fc84ebbf492c266bdfc9c45c3d656495bec108052"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/2@f7e42344b3ec5a174b299e639dced6d4bfed049ac9624fc101ab94869ccbc71c": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/3@c31f5a4af822aabb8432bc7beef15325b316db63d43a1f0a31be77a8c07aeaa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Consideration should be given to reducing",
+      "sha256": "4e53e62f5bea287923c1867df129cdfbe1c2d0eca18785be0955250e10371da5"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/option/3@e71840eeb64617a1b7d07311cabf9610a1efefce0a0f5f29f6cb56cc46cc20ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 943",
+      "firstSix": "The most powerful oral drug is",
+      "sha256": "69f15c4c13146fee3fd0d7e98367cc8c98e1ac000b148832ceb31d35e141981e",
+      "also": [
+        {
+          "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+          "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+          "firstSix": "In addition it may be beneficial",
+          "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+        }
+      ]
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/trap@2315c856d0b8b851be5d1dc92a2b5178d571a354b7b5ae26d42adf9d58b9e46b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Dopamine agonists are more likely than",
+      "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57"
+    },
+    "question/mcq-9e8b34a1a6ebdbc3336f9c70/trap@b4046b9f95570c7361f136c13570858b780122a2bb9f3e1f325f2d5a5f50e8b1": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "question/mcq-bcbe84b9e53edf0334e59617/option/0@41b1c74d9fdd0d85fc67f4ca4ea560616e6847b58a26fe190963ee661f7d3cea": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "Non-IgG subtype abnormal kappa/lambda free light",
+      "sha256": "0df4675cfbaf6303bbeae6b2eef9f337afa7df129f503d1418a52ad924243a86",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "Follow-up once a year or less",
+          "sha256": "1db9719e1ee97b7430b0442114a4b541e7a0c159f40f8595bf46094c006b4ad7"
+        }
+      ]
+    },
+    "question/mcq-bcbe84b9e53edf0334e59617/option/2@49be9830f1527e66567d91eabea53862637e67b91ff6012392212d3f6af4e38b": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "Absence of all three features predicts",
+      "sha256": "931f6502d78f54ad0d2d29bed8e97f4f97d9cdd1d2122572622459bf25240369"
+    },
+    "study/100s/sentence/222d1aa3264b51c5d180@222d1aa3264b51c5d180e302696cdd8902074a1debf8c137229cb65c600ffa53": {
+      "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The final criteria items and weights",
+      "sha256": "43417e993ecb30a56c0eed9c176a80486837c7d72e42e84529d0ac8318cbe839"
+    },
+    "study/100s/sentence/4eef9197aaa7d51d956d@4eef9197aaa7d51d956d98df756ade37a24eaeb959cacf03b680b12e7faaf6a6": {
+      "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The final criteria items and weights",
+      "sha256": "43417e993ecb30a56c0eed9c176a80486837c7d72e42e84529d0ac8318cbe839"
+    },
+    "study/100s/sentence/545d1ddf5d0ef2abc238@545d1ddf5d0ef2abc238b01e2b3bee780dc6ffaed4bef70f2d2e32dec740b8f6": {
+      "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The final criteria items and weights",
+      "sha256": "43417e993ecb30a56c0eed9c176a80486837c7d72e42e84529d0ac8318cbe839"
+    },
+    "study/100s/sentence/c574fd7c28f4bb5734cf@c574fd7c28f4bb5734cf67b2fea16a20270a2b1d6920cf98643cac43dd790d6c": {
+      "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The final criteria items and weights",
+      "sha256": "43417e993ecb30a56c0eed9c176a80486837c7d72e42e84529d0ac8318cbe839"
+    },
+    "study/100s/sentence/c8b8f2af94c107212a0e@c8b8f2af94c107212a0e8e0d7c0219b28371836d55d13efab2f54504312fe565": {
+      "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Age 50 years at diagnosis was",
+      "sha256": "dd35066183e812d0bb33b0c601051c77dee386e05adae072b63cc6738091401f"
+    },
+    "study/102s/row/394798092747d3c4740f@15438d4d10f17dfc61e8e93d8c4fc8b661e614e657effd0b429a297883a7ab95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "The pain score was significantly decreased",
+      "sha256": "d05d05b9bd210f0801d06fb5b4e2082de1882eb11fb525637ff3183661e4a398"
+    },
+    "study/102s/row/394798092747d3c4740f@415c5c7292a1dc005f3454344f3a229ceb83c7b951f6d9fc700f85b52bd39051": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1638",
+      "firstSix": "Calcitonin 2 to 4-week course does",
+      "sha256": "9705b64113d827c39412dfec55ae2f8442cb1f131cef93559ff0119d0efe3f22"
+    },
+    "study/102s/row/394798092747d3c4740f@89cd6ecfdf59f8cb994c5dc66f0b6265acdbb43e1adffbb22d3cd51e289c9a1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3310",
+      "firstSix": "Vertebral augmentation should be avoided in",
+      "sha256": "ba4626ee0598bb70edb084258d7e94ee187c9198df2b98fbe94886133c80e2b1"
+    },
+    "study/102s/sentence/b6051d8fa831f583ed89@b6051d8fa831f583ed89655365abaec6765acf81b50c48912676cc8cebf324ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 3310",
+      "firstSix": "Vertebral augmentation should be avoided in",
+      "sha256": "ba4626ee0598bb70edb084258d7e94ee187c9198df2b98fbe94886133c80e2b1"
+    },
+    "study/104s/sentence/7ed91f3419309ef9f735@7ed91f3419309ef9f735d70b7067ab43ddeda9901e112acb8a0ee7252bd821f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "This means that after a negative",
+      "sha256": "a95372dc447adfd0bc6d6b614c371dee5b590ee37c36e366ed0208780a251ba2"
+    },
+    "study/104s/sentence/bb9307eba030c6c38ffd@bb9307eba030c6c38ffd3f71e894854abcdb7dde11de18bf3891ac9cf47fcd4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "A positive TST reaction is a",
+      "sha256": "4e887f739c53c4bfe3aeb9a1729bd48a00e29201050a54427724b430835d85db"
+    },
+    "study/104s/sentence/fb6509da781b441165ab@fb6509da781b441165ab4105ca9bb55a77a07f89e2bf5451fc06d6f53946e0c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "Therefore the two-step tuberculin test is",
+      "sha256": "6bbd8de6a004f81b2d27571832591a410f069b7228388968340641d436998b9e"
+    },
+    "study/106s/row/97fa17852229ebf02b89@97fa17852229ebf02b897bd07087e78535af3bbc505214f9aa82e5df7d8b2288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling urinary",
+          "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "100 °F",
+          "to": "37.8 °C"
+        },
+        {
+          "from": "+2.4 °F",
+          "to": "+1.3 °C"
+        }
+      ]
+    },
+    "study/106s/sentence/3e510f368f6c66d7b6af@3e510f368f6c66d7b6afab592c889d099f0084bd20b6f40269a424ad2329f458": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Remarks",
+      "firstSix": "In patients with complicated UTI including",
+      "sha256": "ec54a96e001d491172be05c20f4b74042b638eea136d77271540d546f8c24feb"
+    },
+    "study/106s/sentence/996cf305556c10515c3e@996cf305556c10515c3eb89c5678b384b9f3cc74cc2c3a62e02890e8fbc7104a": {
+      "source": "guidelines/PubMed-41419448-IDSA-2025-cUTI-duration-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The guidelines panel suggests that patients",
+      "sha256": "cf7a8394dee9f4b7647e66acd2fb0987fad535d86af8f1f635c79a31cb920b04",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41419448-IDSA-2025-cUTI-duration-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "However men with febrile UTI in",
+          "sha256": "84600ab6d0b39564b11ad723dd8cb2a2dce2f728486a2275f359ab6f68eec774"
+        }
+      ]
+    },
+    "study/106s/sentence/b229bfa0c21b72c8a974@b229bfa0c21b72c8a9743fe9d184a0c90be651ec4ffcf7f81b43de84c246d865": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Definitions",
+      "firstSix": "The duration of therapy is counted",
+      "sha256": "e835c94953219c243f8b2e26a1dad367fda5c04be2286ebfdf30bbfaf89cb5ed"
+    },
+    "study/108s/row/6fe371a7c62e46f33e19@7f3fa61912c821a89c4177c74dd3785c817a7546a15f4c9458a2acfdd234bab6": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+          "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
+        }
+      ]
+    },
+    "study/108s/sentence/6e10c478f88714f0a2f2@6e10c478f88714f0a2f211a275b6a89b6b0eac8c19b2f50ffd53b83bff9b9cf9": {
+      "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "c4393f081e568f67f49ab75de6212a0745eb8bb1a7bc77e030983533bbfe894e",
+      "also": [
+        {
+          "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
+          "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
+        }
+      ]
+    },
+    "study/12s/sentence/ab11ee2a25fb651ea517@ab11ee2a25fb651ea517fecb7d0ff53916cbade8265aa32a8f1b8e407a07f4fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Mentation Assessment and care planning for",
+      "sha256": "4efb696d21592db6e9d4671ebadc785a1e8138de7dc14070dd1e95d73063b399"
+    },
+    "study/18s/sentence/12925cf1ef1b89cf1edf@12925cf1ef1b89cf1edf3a68c6e23ea13f120c5c21065c0953e0b4b7ece5415d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 252",
+      "firstSix": "Additionally clinical training often takes place",
+      "sha256": "697bbbecce55e80b714b2c9e539f94f6429a003b69577baf4f0acc96e051c6a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 252",
+          "firstSix": "Patients and caregivers sense of underpreparation",
+          "sha256": "85db34be0728d809aa477ff2dbebba8d1ee44fdebe5dd1770a18b20a653e5fae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 252",
+          "firstSix": "In focus groups SNF nurses have",
+          "sha256": "d2156d26516766fd890755f03151e3d94c40abb3610f7b2fb450dbd59c151c88"
+        }
+      ]
+    },
+    "study/19s/sentence/6d422faadab06078e980@6d422faadab06078e980b4c7a0226ce475ba7688f479e00508a98053353857ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 264",
+      "firstSix": "Don't use benzodiazepines or other sedative-hypnotics",
+      "sha256": "43fa5151289a09d5b716ddc6748a7235b339ba89d58f9bb982379870128498f0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 264",
+          "firstSix": "Don't use antimicrobials to treat bacteriuria",
+          "sha256": "a77d52d9b1151c88bc98f37544f8c861822ccf52b02fbf16dfa8f9d9c7754cee"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 264",
+          "firstSix": "Don't recommend percutaneous feeding tubes in",
+          "sha256": "b3cd3018be2ede8a6124ef30fd793665adf53d31951759b2c206e9cce9707d78"
+        }
+      ]
+    },
+    "study/19s/sentence/f4369f0763a6ef998d09@f4369f0763a6ef998d0933593562a23f46c9e8cfe7990c835191e17ca2999495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 273",
+      "firstSix": "However there are a number of",
+      "sha256": "aa33c826222bf440a8ffeedb25adc2bd70b36bece0a70812f40ebb1fe2826687",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 273",
+          "firstSix": "The benefits of tight control only",
+          "sha256": "8c451d9bc75c10fed9e214e00c8d2e34f2de2922b83435f37bd649246f70d563"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 273",
+          "firstSix": "Moreover younger adults have fewer health",
+          "sha256": "89df03d31f1356e6f58151090beb2e07e78b6414770ec72ef823ca04bbe53a84"
+        }
+      ]
+    },
+    "study/21s/sentence/4d16880d90caa6b21e2a@4d16880d90caa6b21e2aa78a8b1c3f8243a068f87c4777b117be95762f02f3e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 288",
+      "firstSix": "it just 5 of all adults",
+      "sha256": "24dc119ca4b048840ba2f047f14871e63c9d33c089c780f9c6b3ea7ebb38c8ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 288",
+          "firstSix": "In December 2019 the NPHA asked",
+          "sha256": "bec11e0fdc4350f2c37310e0a576aa9604abdcc61ca2948f7cbc01f7265c56c0"
+        }
+      ]
+    },
+    "study/24s/sentence/b7f540c59b8a13cb4b82@b7f540c59b8a13cb4b82257e6b04eb2468772f52e0bf4c2558a3b2b9d8453b8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Older patients with mild to moderate",
+      "sha256": "5518fe7cc4f6cddbe83728f554ae35f234e993e7345d0a7d2bb466a84bdc1040"
+    },
+    "study/27s/sentence/be8a6e38486be1c34aca@be8a6e38486be1c34aca84c709a8581de7e3aa3483cac523284bddee179089a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3909",
+      "firstSix": "Perioperative hyperglycemia should be treated with",
+      "sha256": "91a78371bb8d40a39a35cb33e8d0649d7824aa176856aa0337a8c9f0d5afca13"
+    },
+    "study/28s/sentence/6dfabc87fbeed7b6d3a6@6dfabc87fbeed7b6d3a676a2f4ad804036d538f762346a49965c93b322f02aec": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "MANAGEMENT OF NEURAXIAL BLOCK OR DEEP",
+      "sha256": "73d45e0bda3c3067ae0bab1b5a8881b6c5c999cecb69f3fe1efd3e5af5c8dcc1",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The updated recommendations are clearly denoted",
+          "sha256": "a917b0e81429ea531e96244811516d33aea9e8c2a56c5288b235d94c48e8add5"
+        }
+      ]
+    },
+    "study/28s/sentence/7768724de02febd18c32@7768724de02febd18c32e891d3366c58bb40104d491c407ab6e5e207bd9e8d4e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "IIa B TEER is recommended to",
+      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "Table 7 Clinical and echocardiographic criteria",
+          "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+        }
+      ]
+    },
+    "study/28s/sentence/a7c1fa4e33d42f8e1284@a7c1fa4e33d42f8e1284e8595708d7f82d78651d4e455e7453fdd592fa6e19cc": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "We suggest that a residual apixaban",
+      "sha256": "3bb4e0f4866b8df6c55b4aa0492cf645008a969cb7aa34741ef60ab59fd8a33c"
+    },
+    "study/28s/sentence/dbdb731bfa864570b03d@dbdb731bfa864570b03de38755c28c4f8248b5f4d64eb8c35c9b4f14c1768097": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The updated recommendations are clearly denoted",
+      "sha256": "a917b0e81429ea531e96244811516d33aea9e8c2a56c5288b235d94c48e8add5",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+          "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483"
+        }
+      ]
+    },
+    "study/29s/sentence/28947b453e54edf26615@28947b453e54edf266152733ea2e83d912c7bd27bfa9099e34fa701792be29ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 402",
+      "firstSix": "Advanced age 75 years old lower",
+      "sha256": "021807518f3e631fdaf16cf2db82282585743dc8effb01dae05c8b4e56d67c9b"
+    },
+    "study/29s/sentence/2f36c42f457c0c880424@2f36c42f457c0c880424ce47a9aac9f7095d791be989a9065ab2d83dfe6f407f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 401",
+      "firstSix": "these fall into three categories Routine",
+      "sha256": "7aa7f2aecd6533da97a0d0b5b803a7a395b37291f135b78b4c0b311c21e8b15b"
+    },
+    "study/29s/sentence/77dbd553b0a585c22f7a@77dbd553b0a585c22f7a6d4c420373e17aa4cd2d9d4ce346618ac0b8650169ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 399",
+      "firstSix": "Hospitalized older adults undergoing surgery are",
+      "sha256": "3928ac93b08782cd28187f30e8a471b471db6f868dc670075cad084bdfbcd8c9"
+    },
+    "study/30s/sentence/8dccced4d471ba20e040@8dccced4d471ba20e0406649af568622f8ef0e7411996e0d3ca0921ebc48f388": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
+    },
+    "study/32s/sentence/56386147597552765b64@56386147597552765b64f872f9a7b536b4f688bf70ac474e5a522f158f456339": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Alternatives for mild disease include nystatin",
+      "sha256": "4f3fc0d27e2f3e5f45d8756b182379649b7940b67c6914f6e586fcfe512aa56f"
+    },
+    "study/36s/sentence/a74fd38ad1051080ba4b@a74fd38ad1051080ba4b6f34815f9452be5ec63cb9d2a38b930bc8fa73f7d244": {
+      "source": "guidelines/HSE-RCPI-2023-NCG-assessment-management-postmenopausal-bleeding-Irish-guideline.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "We recommend that a diagnostic hysteroscopy",
+      "sha256": "030266cd775d009747da41c4c952fe43505d5c5334f2d387d34dddbc858cd58f"
+    },
+    "study/38s/sentence/0447a916bf49054bad14@0447a916bf49054bad141ebb5bd9cf5a9a35d39d5d28b691a236048c40442ce3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 558",
+      "firstSix": "Potentially modifiable risk factors for BPH",
+      "sha256": "03a64f409ba86046f1c333fd39b9c2ffc7c9498a080fb88b695d3f24ce324a16"
+    },
+    "study/38s/sentence/cd508363ea3a34119a71@cd508363ea3a34119a7182bf5af5fc3d8f7f29ddf1894ea184ff24667853b1cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 558",
+      "firstSix": "Potentially modifiable risk factors for BPH",
+      "sha256": "03a64f409ba86046f1c333fd39b9c2ffc7c9498a080fb88b695d3f24ce324a16"
+    },
+    "study/41s/sentence/37ea62b9b19ec11738c7@37ea62b9b19ec11738c7ad08b20cd4db1207dabffa564d7296dffa023380b0d7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A new criterion was added advising",
+      "sha256": "3fc5d799ab005aca16c26d243dd6f5348c45bf96b4b498c0c822c529461c8ff0"
+    },
+    "study/41s/sentence/43dd722865e324092b7f@43dd722865e324092b7f017385a70499230dfd0f0e500553d327431d2fded6b4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A new criterion was added advising",
+      "sha256": "3fc5d799ab005aca16c26d243dd6f5348c45bf96b4b498c0c822c529461c8ff0"
+    },
+    "study/42s/sentence/85c99c4f3ed8bde3eacf@85c99c4f3ed8bde3eacfb2b0b62fa1047d0aecda8a3b66ebb7bf5cca65cf6d52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "study/44s/sentence/854fdb5cdef5f305ad31@854fdb5cdef5f305ad31fd413643223d2be2ffa9db71f557875ac413edd1bbaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 658",
+      "firstSix": "One popular theoretical model for insomnia",
+      "sha256": "785d779d8c187208d1ee62f7532d89dd2c657321d951746399b063c8c053995d"
+    },
+    "study/46s/sentence/8916b02334674c041a29@8916b02334674c041a2989d5e96ed1fc7078e405b548a2bbd718e160a1b32f51": {
+      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+      "locator": "section: Implementation considerations",
+      "firstSix": "Initially limit time sitting out of",
+      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4",
+      "also": [
+        {
+          "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Strong recommendation Moderate Supported by Tiers",
+          "sha256": "cd0ae6212ba85831424538e7fc80dc019ad7b2112fb81d32edaac9b04926212f"
+        }
+      ]
+    },
+    "study/46s/sentence/c7c393af9734ba6b2a62@c7c393af9734ba6b2a62ce2a81505ff60b454b7569fbdc7363ae64137d29bdd8": {
+      "source": "guidelines/IPIG-4th-ed-web-Seating-section.html",
+      "locator": "section: Implementation considerations",
+      "firstSix": "Initially limit time sitting out of",
+      "sha256": "b22c9a81e69ba0fd79bf8e6603ca286bb0a7b2ee723a5caaa10a3849d602e9e4"
+    },
+    "study/50s/sentence/a7b3624c9135e407bf2d@a7b3624c9135e407bf2d12a8f464be617ba5f40cb647512298e1e9f1c9d78749": {
+      "source": "guidelines/Delbaere-2010-AgeAgeing-FES-I-comprehensive-longitudinal-validation-author-manuscript-Ghent.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The area under the curve for",
+      "sha256": "f5783c794db8a8bcab04d4a006e1249b0f8a3f7f60fa4e7c61d2c1a42d242fdd"
+    },
+    "study/51s/row/b5826565db6593fd8b16@b5826565db6593fd8b16f87741114ab29fb3100ab42139b211f6287459c44226": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+      "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Impaired vision early estrogen deficiency dementia",
+          "sha256": "53f7a82f189383de372db90dbb17682cb11860009a29723d0aa5499eea8ff5c1"
+        }
+      ]
+    },
+    "study/54s/sentence/a1715544ad953d91bebc@a1715544ad953d91bebc2d24cdd81eca4debb93e5816cd408227045186b3f7ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 809",
+      "firstSix": "These conditions include unstable angina uncontrolled",
+      "sha256": "22de73bd2515072b601a055f3a4bcaaf374218a39a9273d18715c73265e63b49"
+    },
+    "study/56s/sentence/3c1a71186efb5f59577b@3c1a71186efb5f59577b0a4655bbf5676f6b4bbb7dbf01157e4295d402539815": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Guideline scope",
+      "firstSix": "A triaging test refers to a",
+      "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
+    },
+    "study/56s/sentence/5a018990ebbeaa13ec24@5a018990ebbeaa13ec245cf8904356b897d59f20504c89c186b315a406a65fb2": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "RECOMMENDATIONSThe key recommendations in this Clinical",
+      "sha256": "3669cf8c5ed57a959bed46160d05c3b11c59c5cd67dd034abf44efae9be29c0c"
+    },
+    "study/56s/sentence/91ce6e4b10c26bcb04d6@91ce6e4b10c26bcb04d636beefac637beb14eae321ff43ff58df63bc0adb68f2": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "RECOMMENDATIONSThe key recommendations in this Clinical",
+      "sha256": "3669cf8c5ed57a959bed46160d05c3b11c59c5cd67dd034abf44efae9be29c0c"
+    },
+    "study/56s/sentence/ebba6d3fc49b5753c68d@ebba6d3fc49b5753c68d82ac98497d43a34cc74ceae2108368b8579397af5ea2": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "RECOMMENDATIONSThe key recommendations in this Clinical",
+      "sha256": "3669cf8c5ed57a959bed46160d05c3b11c59c5cd67dd034abf44efae9be29c0c"
+    },
+    "study/56s/sentence/f2587cbb7b9cd8cfaf0e@f2587cbb7b9cd8cfaf0ecec60d5428a84500268c254cfaa631d0566435405dc6": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Guideline scope",
+      "firstSix": "A triaging test refers to a",
+      "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
+    },
+    "study/61s/row/1601b3f6cdee52c6115d@3a33f9c336568625e90dbc56c85405326cc071e4ef891add1f8718ebf5e6c448": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Adjunctive treatment can begin with the",
+      "sha256": "0c2d8ebee82a923723f90d8ef4e4731bd7bdc99fa6620e85dc60e1d0702a07f8"
+    },
+    "study/61s/row/1601b3f6cdee52c6115d@3ca5fb7872b2cd73f90cf6f713f4986c68916e3564257979dff70bd6853ae4cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "As mentioned previously the reason clozapine",
+      "sha256": "0bea6371e3ebe166c6a8a3201747e45c1492ce3634c365dfa46015224dee298b"
+    },
+    "study/61s/row/1601b3f6cdee52c6115d@726e5407b775566dd1712bd3ec6d581d0f8efd7fafc53245e1c0704c57bd8bd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Clozapine is more effective than quetiapine",
+      "sha256": "8cdcd4c9f8d8375251d03507641b7d0e469a09ac2594d0d7d210396aecf18645"
+    },
+    "study/61s/row/1601b3f6cdee52c6115d@8d34b9fec1cd4fa2e807560376e2a98589d2274cdfff559c872877bb7dcbc946": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/row/ebfa17f14887ec3c1331@1c83c0f78b655bb30594862f7db0b141c2424dfd1dccab90edd5fb00ffd152da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Freezing of gait developing within 3",
+      "sha256": "09bedc37bea2acd7bde9cda99c61d6aa88722c843f2c0fa4c8ffcc30cca63bc6",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Recurrent 1/y falls because of impaired",
+          "sha256": "6496cd23eb9c4f838d3f235315e624f8bb515b894a69e92fd2429c4f61471126"
+        }
+      ]
+    },
+    "study/61s/row/ebfa17f14887ec3c1331@93bd1d48be1356f25cbfb5b1d10ff2522cedf6b16a5b8e7e00eb125688a1401d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "which coexist and contribute in additive",
+      "sha256": "8ff2f0af6b6cba6cbf72308de20a6b8dece82a025de374113a56b947b5854d9f"
+    },
+    "study/61s/sentence/005974f608d10ac209c0@005974f608d10ac209c05e736fc74c31aceb5ac4486864cd9b367b0d832f3d18": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/sentence/0cc721acc44dda6c27cc@0cc721acc44dda6c27ccf4e0fda46d19fc46c721038ec32b4857b70af2a07c55": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/sentence/4bf9aecba6444a6aee9c@4bf9aecba6444a6aee9c3f052b7123783dfa761693136d490629ef2c9f5da659": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "The regimen should be changed to",
+      "sha256": "e5a3813dbf96c5c71b65c92787cc4dfa86d9590396684f9d04a49daf62fbed67",
+      "also": [
+        {
+          "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+          "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+          "firstSix": "The dose of anti-Parkinson's medication can",
+          "sha256": "4726ba0c61a5c5be2d566f934735179edf4c94f84b14140bf9646c8be733dc78"
+        }
+      ]
+    },
+    "study/61s/sentence/55cf191a102ddb844d55@55cf191a102ddb844d551c4c5174809d4c7b071847762998ee8f4bbdddb4eb4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "Braak stages 1 and 2 correspond",
+      "sha256": "a1ad29d992275926023f353192a170ce447313709f14590bd6461dde52d3502d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 939",
+          "firstSix": "Lewy body deposition in the original",
+          "sha256": "f8b3e27f19f43f9356a0a7cd0fe131d9ab435f4c32f09edd1d5698287450a03c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 939",
+          "firstSix": "Similarly cortical Lewy body formation seen",
+          "sha256": "27de668312e0302e77d82edadc394b56db5181500953ec76988481684bd08f62"
+        }
+      ]
+    },
+    "study/61s/sentence/7bae371e6594bb2484ce@7bae371e6594bb2484cea3a00ba8e758f3cc4ff83c95f7eccd115c502e373978": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/sentence/8302648a2bb36e7f9093@8302648a2bb36e7f90935052b5d19b0e25ce395c32766116126808f718b81971": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "A complete review of medications is",
+      "sha256": "41984da8eec383c85b9474699ac0a2ecbb94eccd3d58eaf570cc1d530898e066",
+      "also": [
+        {
+          "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+          "locator": "section: Do other pharmacological therapies lead to a reduction in delirium in PD?",
+          "firstSix": "Paradoxical effects are also possible.Recommendation for",
+          "sha256": "9fd25e92e0cdd9827995a120fe0f3a9eb69472e2c66511e940e88e4423ea3b66"
+        }
+      ]
+    },
+    "study/61s/sentence/87ff66a521903895f09d@87ff66a521903895f09d6f4bcfca8667d66b0b092d1ebc4d80e70a15a220643b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "These medications could even be withdrawn",
+      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
+    },
+    "study/61s/sentence/9416176db1e62acdb326@9416176db1e62acdb32660b7aa393a9072975f0f25c6fddb219605e4421bfe4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "These medications could even be withdrawn",
+      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
+    },
+    "study/61s/sentence/9978bba0a491179ad52e@9978bba0a491179ad52ede7d91649efabf9d527fdf048e6b278eac5547004e07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "A complete review of medications is",
+      "sha256": "41984da8eec383c85b9474699ac0a2ecbb94eccd3d58eaf570cc1d530898e066"
+    },
+    "study/61s/sentence/c440eb4d57f951d1d0f2@c440eb4d57f951d1d0f29dfc74a9846da3fb61584d6d6a733159783771452d92": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/sentence/e84dfa0bc1ae06bdfb8c@e84dfa0bc1ae06bdfb8cab9928c4e834b6d0d27e36824c68dd7f8f1349f0c087": {
+      "source": "guidelines/PMC11588934-PD-delirium-psychosis-2024-fulltext.xml",
+      "locator": "section: Does a change in Parkinson's disease therapy in people with PD who experience psychosis lead to a reduction in psychotic symptoms?",
+      "firstSix": "In addition it may be beneficial",
+      "sha256": "878d3abeb6990eced73a5611472a18447d76484a22409229465ccee8baf3d5bf"
+    },
+    "study/61s/sentence/f0ebe1d599a28a8b98b4@f0ebe1d599a28a8b98b4306021c4a2a8d80ffffd173bef37ccf3709456957eb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "Freezing of gait developing within 3",
+      "sha256": "09bedc37bea2acd7bde9cda99c61d6aa88722c843f2c0fa4c8ffcc30cca63bc6",
+      "also": [
+        {
+          "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Recurrent 1/y falls because of impaired",
+          "sha256": "6496cd23eb9c4f838d3f235315e624f8bb515b894a69e92fd2429c4f61471126"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 940",
+          "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+          "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+        }
+      ]
+    },
+    "study/63s/sentence/a4958ebc5d1253625f3f@a4958ebc5d1253625f3f0c3a353ae853baf1008b4967db8c8b1547660fe2f932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Amyloid imaging is extremely valuable in",
+      "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
+    },
+    "study/69s/sentence/8946101c91bb9fe2ba19@8946101c91bb9fe2ba1957872d808d3cd19df7406304742c19e03f2145582f8c": {
+      "source": "guidelines/PubMed-36413230-Ekstrom-2022-JAMA-BEAMS-ER-morphine-COPD-breathlessness-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The change in the intensity of",
+      "sha256": "a7200b791265cc27e2535f94e7f10709d0277ffc6407fbbf217d26f3dcea59f2",
+      "also": [
+        {
+          "source": "guidelines/PubMed-36413230-Ekstrom-2022-JAMA-BEAMS-ER-morphine-COPD-breathlessness-abstract.txt",
+          "locator": "section: CONCLUSIONS AND RELEVANCE",
+          "firstSix": "Among people with COPD and severe",
+          "sha256": "cd49e31011ad4a8de4f052cddfd511956da065a6fd415d9b54a29d1972222041"
+        }
+      ]
+    },
+    "study/72s/sentence/7b4f65ee4b4ce9018c06@7b4f65ee4b4ce9018c06f12746c657d8c051310f30cec443697035024faf947f": {
+      "source": "guidelines/PMC10865771-EAPC-2024-palliative-sedation-framework-fulltext.xml",
+      "locator": "section: Results of the Delphi procedure",
+      "firstSix": "It can be adjusted every 1",
+      "sha256": "bb74273d7d30e8c16140fccd13b4316e604c8cc96a1977eeb5487bb715092fc2"
+    },
+    "study/72s/sentence/df03d04d0ccb95b56d6d@df03d04d0ccb95b56d6d703df7141fb790d7527dded18ffc9ca9768c8396b189": {
+      "source": "guidelines/PMC10865771-EAPC-2024-palliative-sedation-framework-fulltext.xml",
+      "locator": "section: Results of the Delphi procedure",
+      "firstSix": "It can be adjusted every 1",
+      "sha256": "bb74273d7d30e8c16140fccd13b4316e604c8cc96a1977eeb5487bb715092fc2"
+    },
+    "study/73s/sentence/c0a1df2fe5c5740531e5@c0a1df2fe5c5740531e5744db914b136e2b9d08e47679b71bebe6b0e08076cc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "It has been proposed that a",
+      "sha256": "e6be32eacdedc4dac2d1cdd66320e8ec6fa51d7456b214268e5fce9a20054f2b"
+    },
+    "study/74s/sentence/06c66e36a891c5114ea3@06c66e36a891c5114ea3528b57a71e70c11bc9feed2624abe4f30aeb11b696ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1146",
+      "firstSix": "The risk factors for intracranial hemorrhage",
+      "sha256": "afa7a2a6d6a2e0a41641f26c0559c3a77480c46026e4affb8a8e6e4d247de03e"
+    },
+    "study/74s/sentence/4eff15dc7de66df2057c@4eff15dc7de66df2057cb65d853130b834429d8ebf0ca17e16677cdf7b4002dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1140",
+      "firstSix": "Prasugrel has a black box warning",
+      "sha256": "741a282bd33054c9168907263d642d6a7bd5911320c6aa7ec61195c2f1100634"
+    },
+    "study/74s/sentence/f74dcd157a11d9226129@f74dcd157a11d922612972090873def4f546e4073267ad01f6095709b0a587a8": {
+      "source": "guidelines/ESC-2023-ACS-guideline.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "For patients who experience a second",
+      "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
+    },
+    "study/75s/sentence/5c440fd7d3a8f2fcaa9d@5c440fd7d3a8f2fcaa9dfd601e93055eb8aeb4871fb66dc7ada5aa91b13b6905": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "I A Low-dose ASA 75 100",
+      "sha256": "3e6daf389d91453c2597eb13f3a90fb6227846d31a7fe08bd7c5f2a33f9dd629",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "I A Long-term after the first",
+          "sha256": "62ca09f2ab9a525bed99a3391f4237a730a025ab088e69f8e4db5e990d956c57"
+        }
+      ]
+    },
+    "study/77s/row/e8a4b6c76786ab5a1a4f@e8a4b6c76786ab5a1a4ff6bfbb8e7687bf9e916d3d9c098cae32aaff1af08986": {
+      "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "Avoid the use of XARELTO in",
+      "sha256": "a2f6ec30e3acb3bc5541dc2e44c6c54feebb10a6e2386c989205b1b1282c28dc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 952",
+          "firstSix": "DOSING For prevention of stroke in",
+          "sha256": "2e72d3684067163beda1260a3a189c66490406d7acbed3da5460f37355a28e08"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "The recommendation for rivaroxaban has changed",
+          "sha256": "3431569e32f663594079475789add8110a5a9b1d1bd6747f7e6409c9a1df9ba6"
+        }
+      ]
+    },
+    "study/81s/sentence/f293f7ab531a143570b0@f293f7ab531a143570b039a17e9fcef1c972639c3cbe430b6611c31ca5efa60f": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 113",
+      "firstSix": "An exacerbation of COPD is an",
+      "sha256": "877e72048b5b2dc93bf988dc7f0caed5d992d5a4b3be16a7a589193e615a6b08"
+    },
+    "study/82s/row/ad6f046585713051f68f@318478b09b5c99f1d1c74a97c4a28b2a6b857078807e6205197faf3b530956a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "358 Qa e A a 5",
+      "sha256": "8e06a4c8260ee73df68c03a547c26f411ae14b714dbee8f76fdf243a1042c4db"
+    },
+    "study/82s/row/ad6f046585713051f68f@d5605a8cfab4432ece56ecef6d55e1d3ca5f4d5442fe7501ec0e7cdb8988b612": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Thus the absence of ECG findings",
+      "sha256": "ad2815a77e969ef0edc945d5c90ad03fab70689becbc1c6a43fc5853438a6007"
+    },
+    "study/82s/row/ad6f046585713051f68f@d9bc40296ee9eba65b17469db35352c885df7e46312beba79b1366ab791fbe28": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Hyperkalaemia may be mild K 5.5",
+      "sha256": "f6d3fd1f7ee2753834ddc5149307b7c0e867d8de277cacde4168f6a105772412"
+    },
+    "study/82s/row/ad6f046585713051f68f@e67150cc60241788817541aa05c6924de8fb9de505c67d03489e42e92503e4a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1271",
+      "firstSix": "Generally a potassium of greater than",
+      "sha256": "b97eb6f21761f3fb811a261958a9b6bd12c32c62c2c2d70e61e0ca18862f46ce"
+    },
+    "study/82s/sentence/08fc223ba60980143cd1@08fc223ba60980143cd143a0fe42b618d5f1d12c328e2684c19dcd0cd845c475": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "1A Guideline 10.1 Sodium Zirconium Cyclosilicate",
+      "sha256": "7a48571187ce93a6dd81dec00180aadd1ad5300cf7660fabc84de45371f6e076",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "2C Guideline 9.1 Patiromer for the",
+          "sha256": "b175d467c71fb2972007fd732d755b285a4643931d3c540811b86991219040f2"
+        }
+      ]
+    },
+    "study/82s/sentence/0b61b3449cf2b2d69e90@0b61b3449cf2b2d69e90587a61c225389d749e27f49da29d8237f48a28f92f8a": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Hyperkalaemia may be mild K 5.5",
+      "sha256": "f6d3fd1f7ee2753834ddc5149307b7c0e867d8de277cacde4168f6a105772412",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1271",
+          "firstSix": "Hyperkalemia is seen in up to",
+          "sha256": "fc2d96d6af2e6a802ac1b138c2e36cb7246cef59d42aea2049dc693fa14ed9f3"
+        }
+      ]
+    },
+    "study/82s/sentence/1db539198721bd4f914b@1db539198721bd4f914b9b20233d721f13176b821e8cd09b642f37dfe1627307": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Practice Point 2.2.1 A 5-year kidney",
+      "sha256": "569f1913809e7c516e993253f8ce1731b2103ba979a784fb327402ea14ab820a"
+    },
+    "study/82s/sentence/2143e04da9f4f5e84c63@2143e04da9f4f5e84c637de2c984f519b48f664720a864ae89a384a23be525e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3386",
+      "firstSix": "The risk of contrast nephropathy is",
+      "sha256": "67c56543f5423b477a8f0f26ce8376a7fbab4cccb355829236852a4de43961d0",
+      "also": [
+        {
+          "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
+          "locator": "section: ABSTRACT",
+          "firstSix": "In individual high-risk circumstances prophylaxis may",
+          "sha256": "9f79637f6e8f3fcfd05ef7d09b46762c60740567fb64f5c953e28f7624b06c50"
+        },
+        {
+          "source": "guidelines/PubMed-31961246-Davenport-2020-ACR-NKF-IV-contrast-kidney-disease-consensus-abstract.txt",
+          "locator": "section: ABSTRACT",
+          "firstSix": "Although the true risk of CI-AKI",
+          "sha256": "898fefeb2429cec5dc9b8f6a58e9fe4f64d46308fdf31973710da77daf795dc1"
+        }
+      ]
+    },
+    "study/82s/sentence/6ceff02554820dbcd9b3@6ceff02554820dbcd9b32c959e29852c19a64e9fffdd03fe01901caf3bd25c3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Several factors will regulate the movement",
+      "sha256": "86fac40b38e40f34bb122466f97fab88a388d3faa25660ba244c76524c1a1f1c"
+    },
+    "study/82s/sentence/be265addbbb59492231b@be265addbbb59492231b8760da9022d71b25cc087acb108a9c0ea7b9a3d9307d": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "1A Guideline 10.1 Sodium Zirconium Cyclosilicate",
+      "sha256": "7a48571187ce93a6dd81dec00180aadd1ad5300cf7660fabc84de45371f6e076",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "2C Guideline 9.1 Patiromer for the",
+          "sha256": "b175d467c71fb2972007fd732d755b285a4643931d3c540811b86991219040f2"
+        }
+      ]
+    },
+    "study/82s/sentence/cf2471847a635eef35ab@cf2471847a635eef35abc343cc0ca77f8120d33b45021e339eabfa1397bf0711": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
+      "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 117",
+          "firstSix": "Pierce et al 2015 reported late",
+          "sha256": "cd5d497074f97a73d9a27af590d02a496c0a23e25ef2951bb5ea5385e688766d"
+        }
+      ]
+    },
+    "study/82s/sentence/d98cbeff6a7812dfa851@d98cbeff6a7812dfa8515546cc0be759969070396702796cc80f6377984c7d47": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Practice Point 3.3.1.1 Avoid high protein",
+      "sha256": "19eb371582fe6555f39966ac39fa26cda0765a2516e1cd7b90e225d801a7b2b9"
+    },
+    "study/83s/sentence/a612cf37ae1adecb5371@a612cf37ae1adecb5371c9d3839bd98c5d79b98c82c735b8d4a2dc76ae8e7fe5": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 76",
+      "firstSix": "The toxic effects of potassium on",
+      "sha256": "aeb809ae716fa90268a251839765561848fe9cd617b33c17ec7ec25ee7ddbf60",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 117",
+          "firstSix": "Pierce et al 2015 reported late",
+          "sha256": "cd5d497074f97a73d9a27af590d02a496c0a23e25ef2951bb5ea5385e688766d"
+        }
+      ]
+    },
+    "study/85s/sentence/492266f640ff91bc3b48@492266f640ff91bc3b4811dabd3f1066341e5513bf559588385036cd3eaa0fb3": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The maximum recommended treatment period is",
+      "sha256": "a3dd99e28a1aab4ee0a63b5574293e111567ec78cc2d52a41085fe79b087c15b",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In patients with diabetic gastroparesis the",
+          "sha256": "f58a393d7a030367af48a5dedd3686e0d1282e89d4d2dfc7b57a028931b1366e"
+        }
+      ]
+    },
+    "study/85s/sentence/769070495b5dca6843cd@769070495b5dca6843cdfea5179cc344d99d95beefac819554ac5eb8f607136b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2512",
+      "firstSix": "Additional first-line therapies include elimina tion",
+      "sha256": "2a93d149790b1b019981b752cf72bb5af30f69247ecb53160ff61d52a09753cb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2512",
+          "firstSix": "Histologic confirmation is made with the",
+          "sha256": "efcca70a57481f45b44780302c8edc9c493fe60fa36ffceabd1a54d8b65305db"
+        }
+      ]
+    },
+    "study/85s/sentence/9436bd306f4cd54df972@9436bd306f4cd54df97221740b09ee7aa2a56e6a5069958313eb817ab6d94242": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The maximum recommended daily dose is",
+      "sha256": "acb5590f77d03b1c38bd91cb1f6798a8fffa063f5fe7f3e8b83ea0b972c039c4"
+    },
+    "study/85s/sentence/b7804369aa7e75a7a8cb@b7804369aa7e75a7a8cb4c57827ddb918b3f685592986485696168c37c7f19d1": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Prolonged treatment with metoclopramide may cause",
+      "sha256": "90d9ec1254371c439ad02b7cac85bc760d4db04b3cabc0c31abff28a1758e1d0",
+      "also": [
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Pramin_injection-SPC August_2024-02 3 Special populations Elderly",
+          "sha256": "88880698ea074047c534d82fbd95c88ac69bced8cd795d58fd675a5dc20f74ee"
+        },
+        {
+          "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Drowsiness decreased level of consciousness confusion",
+          "sha256": "0cd3f11f040517e6ee92bedfea0a5c5da6e68001677e640cda89e77b99682de5"
+        }
+      ]
+    },
+    "study/85s/sentence/f0b21d3098dd7e1ddbc3@f0b21d3098dd7e1ddbc3586fc2347d62053276844df7561dbcbcd3f2053527d1": {
+      "source": "guidelines/Pramin-metoclopramide-injection-SPC-Israel-2024-08.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 4.2 Posology and method of",
+      "sha256": "196f3514d8cb98edf7ab8eefaf594642e7fd212c4fcb5eabd4e49c0f9cc9a545"
+    },
+    "study/89s/sentence/968cc0f89a868f2a1fdf@968cc0f89a868f2a1fdf90fe5961f319a9e504273da85f445162603359a6579b": {
+      "source": "guidelines/EMA-Herceptin-trastuzumab-EPAR-product-information.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Cardiac assessments as performed at baseline",
+      "sha256": "1e813a22cb88a81459116dcc48beb1e5a4b8b1f033ca76632c5cb8e452da8797"
+    },
+    "study/90s/sentence/0e505b1cde1643091e9b@0e505b1cde1643091e9b4a5e56f1ecb417882dc9f7c0d3f8aa8c20549e956f73": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Follow-up intervals of two years may",
+      "sha256": "48f6967c8b97d5abb827859d9782f0187d3f15ba5d06aee86192facd9e04308e"
+    },
+    "study/90s/sentence/c7ba73eacf0956708788@c7ba73eacf09567087888551d83acff173b762b09ed80bfaa3cd1f70c0f2b4dc": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Postpone follow-up for up to eight",
+      "sha256": "9cfeebb5f663a89656e02f6082df2159d3362ba8ab2a6a3f9e92737e42285ca0"
+    },
+    "study/93s/row/2c41a15fec8a9f855b3a@1492f83e3ad672d9e3643a85776a3c81236b77faa3eadd797dcc6ea460f1f049": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "study/93s/row/2c41a15fec8a9f855b3a@23755e66d17d13becbbbb756827851aa6cbf337b712b8baaf0015017cf2299a8": {
+      "source": "guidelines/FDA-label-Erivedge-vismodegib-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "2a1cee15c3b7d4943be66102007a7543adfe05a7aad03658e4f3e0acc45452c3"
+    },
+    "study/93s/row/2c41a15fec8a9f855b3a@38e010baf9bb7d43c15ad756fecc03c24427de84722b6006bb58405dd4a2f16f": {
+      "source": "guidelines/FDA-label-Odomzo-sonidegib-openFDA.json",
+      "locator": "section: results[0].dosage_and_administration",
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "sha256": "0ef8d414885df42daba58aff907123ca534c235d5fdac286574145ed969b2e86"
+    },
+    "study/93s/row/2c41a15fec8a9f855b3a@6d807c138d558667d7f0f6f1eb7a3f1475e69f43d46d21aa5bbddaa0982cfe09": {
+      "source": "guidelines/FDA-label-Odomzo-sonidegib-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "ODOMZO is a hedgehog pathway inhibitor",
+      "sha256": "904f1db12455fd72d0bff228a394c120c60c821ea627ba558a4a8eee1528dd13"
+    },
+    "study/93s/row/67c9b96e889a0e1436e3@8b0e551a7217254fb7984300e04abe548f31767a4f926a823cbea11951ff10ed": {
+      "source": "guidelines/PMC7618628-Amaral-2025-ESMO-cutaneous-melanoma-guideline-fulltext.xml",
+      "locator": "section: Adjuvant systemic therapy in resected stage III and IV NED",
+      "firstSix": "Adjuvant systemic therapy options are anti-PD-1",
+      "sha256": "f602d0ead020a9f1204a7a4162c756c014c8ee965357e625289684920735a938",
+      "also": [
+        {
+          "source": "guidelines/PMC7618628-Amaral-2025-ESMO-cutaneous-melanoma-guideline-fulltext.xml",
+          "locator": "section: Resectable stage III disease",
+          "firstSix": "Therefore for patients with AJCC8 stage",
+          "sha256": "4d508b2ea71dd47c574970b19f885b35367e204b0ec47e0682b43bdd077cda9c"
+        }
+      ]
+    },
+    "study/93s/row/67c9b96e889a0e1436e3@d43a80f365dcff6239b42c529cd3fe49996254353ef5f7806974d8eb1f11f378": {
+      "source": "Harrison 22e",
+      "locator": "p. 603",
+      "firstSix": "Adjuvant anti-PD-1 immunotherapy using pembrolizumab or",
+      "sha256": "098ae4693b02c94ae0766b3a43a26a2761da10c6a331c80ad343f70333368cf4"
+    },
+    "study/93s/sentence/375b7e0108ac23c77573@375b7e0108ac23c77573d8a61f15cefe1b90ac463914be1cc78321369c20c881": {
+      "source": "guidelines/PMC7618628-Amaral-2025-ESMO-cutaneous-melanoma-guideline-fulltext.xml",
+      "locator": "section: Adjuvant systemic therapy in resected stage III and IV NED",
+      "firstSix": "Adjuvant systemic therapy options are anti-PD-1",
+      "sha256": "f602d0ead020a9f1204a7a4162c756c014c8ee965357e625289684920735a938",
+      "also": [
+        {
+          "source": "guidelines/PMC7618628-Amaral-2025-ESMO-cutaneous-melanoma-guideline-fulltext.xml",
+          "locator": "section: Resectable stage III disease",
+          "firstSix": "Therefore for patients with AJCC8 stage",
+          "sha256": "4d508b2ea71dd47c574970b19f885b35367e204b0ec47e0682b43bdd077cda9c"
+        }
+      ]
+    },
+    "study/93s/sentence/3d40cdf5804d21b0b13d@3d40cdf5804d21b0b13de2b132059a9d293aa9641a792159a4ab632348cef4ae": {
+      "source": "guidelines/FDA-label-Odomzo-sonidegib-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "ODOMZO is a hedgehog pathway inhibitor",
+      "sha256": "904f1db12455fd72d0bff228a394c120c60c821ea627ba558a4a8eee1528dd13",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Erivedge-vismodegib-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "ERIVEDGE vismodegib is a hedgehog pathway",
+          "sha256": "7902e3588a845614b846a4738182b2c5623ec39d1deaeeba1651ddfb4f6ba3fd"
+        }
+      ]
+    },
+    "study/93s/sentence/9bc4b76dc44659c53ba6@9bc4b76dc44659c53ba6e8fcc6cd46d719e39eafbee9fba03b4a58703093862f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "study/97s/sentence/ae62fc0670406c42d945@ae62fc0670406c42d9459bd45a3b849ee90f0a9e017bc956d10b8e2955bc971f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1535",
+      "firstSix": "cypionate 150 200 mg IM every",
+      "sha256": "a413d556b35fb4f79270e0a2b8f771b27c21b4a41abcd58e8a0051ccc0a66967"
+    },
+    "study/97s/sentence/b8a9cff2d0970fa92286@b8a9cff2d0970fa92286679c71620e14793b11c0bd9f7262b8fb45bdaae6ce12": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b",
+      "also": [
+        {
+          "source": "guidelines/PMC4880116-Bornstein-2016-ES-primary-adrenal-insufficiency-guideline-fulltext-headed.md",
+          "locator": "section: Mineralocorticoid replacement in PAI",
+          "firstSix": "3.7 We recommend that all patients",
+          "sha256": "92ff4aeba69a7f55ff8eca4783a3af3f0eb855774a2730ae256175337a3810a4"
+        }
+      ]
+    },
+    "study/98s/sentence/2a4a35b7df5a0cbb1d7d@2a4a35b7df5a0cbb1d7d375d1ad45d08675fe163a28756b4e000e80ba4d54885": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
+    },
+    "study/98s/sentence/42a6393134ab9fabe934@42a6393134ab9fabe9341998ff137c811bed9aef75f2fe3611d97fec3c41b554": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
+    },
+    "study/98s/sentence/d0313fdab042443a29b5@d0313fdab042443a29b52e3a2d745d322294626af0d2b0f0c3b2c94e24f9d336": {
+      "source": "guidelines/PMC10448590-Durante-2023-ETA-thyroid-nodule-guideline-fulltext-BioC.json",
+      "locator": "section: Introduction",
+      "firstSix": "Agreement 7/9 77.8 round 2 Bethesda",
+      "sha256": "74217167865bbf8bcc113d5e4bb3272220f0db5e4a5c7b61c3dd5df162203031"
+    },
+    "study/articles/sentence/68c9167a07f59bdf992b@68c9167a07f59bdf992b3c8f491512bc44de1da145d7ed04d43bbca379c7a645": {
+      "source": "required-reading/articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The criteria are intended to be",
+      "sha256": "360a9a57e708fb168d22ea5920a79cf0eb62a75dc75c977eaf89a3a32daadb7d"
+    },
     "study/H321s/sentence/c8a872fe72503f55d858@c8a872fe72503f55d85876c0d2e217f95d2ea2b54b9dd755f1db1e09bd683c74": {
       "source": "basic/2026/questions.pdf",
       "locator": "PDF p. 42",
@@ -447627,8 +448351,8 @@
       "change": "ae6614dce7c6254b73802079b40a1ad461e52c5a40036b1b3554397a94699e6f"
     },
     "question/mcq-9e8b34a1a6ebdbc3336f9c70": {
-      "issue": "explanation-contrast",
-      "change": "f4459d2ceb325749a1d45f3cb7f04d0b749ece1a8d814c5f1c5bfe12d4409ec0"
+      "issue": "lost-facts-2612/mcq-9e8b34a1a6ebdbc3336f9c70",
+      "change": "4322ec30ef220c354d04f24a96ebcf5612fd81adba82758229bf035169288eb3"
     },
     "question/mcq-9ea2f8a0c96c9f3eb7f2b802": {
       "issue": "explanation-contrast",
@@ -450235,8 +450959,8 @@
       "change": "1bc1b8f90d1a9a852e75198ae3f469d214914684cae9d693101fbfbf2523850e"
     },
     "question/mcq-bcbe84b9e53edf0334e59617": {
-      "issue": "explanation-contrast",
-      "change": "0f0be03d83749f62798c93e3d797f7589d52b071aec41ecc81f97416beaf88a9"
+      "issue": "lost-facts-2612/mcq-bcbe84b9e53edf0334e59617",
+      "change": "578dfab2f8f81ef9dec6d924f7db320ba049d9865283e41391c2501504b80410"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6": {
       "change": "0d4c31dc4e1f77ffe0858dc79c30c89ab6c88ce0f879761fafc4ac9e6068f763",
@@ -462220,15 +462944,15 @@
     },
     "study/106s": {
       "issue": "lost-facts-2612/106s",
-      "change": "7a23e1d8b136c3f032d66649ec9d939e99927fd28517a4f4efb852b943d826b3"
+      "change": "9bf925aa67a83663875165871cfa6a42f35826dde8bcec3d4b881f3dac1706e1"
     },
     "study/107s": {
       "issue": "lost-facts-2612/107s",
       "change": "30a3dc5adf6d3d8cf8c2d9e0427fda5212008af0553ab28e807f795d13e3b6c7"
     },
     "study/108s": {
-      "issue": "revision-2612/r8/108s",
-      "change": "4b4c6098c272b2b075435d7607837323ce1e53d2ca5afa440a8348317045d444"
+      "issue": "lost-facts-2612/108s",
+      "change": "9026079b1d0467d7e60fcceb97d82b88ddc8b5c21bba8c3bab2679b2bde65ff4"
     },
     "study/10s": {
       "issue": "revision-2612/r11/10s",
@@ -462239,8 +462963,8 @@
       "change": "6f6d5a5850a3ccb8793ea898393414fbf9568982a7ac00230e1fb4f4d8c66b86"
     },
     "study/12s": {
-      "issue": "revision-2612/r12/12s",
-      "change": "c53d445ef1d74f4e1bd3b854a88b3a048e37c0ba5d0fdf923360a026f965b192"
+      "issue": "lost-facts-2612/12s",
+      "change": "e52eea7ad8df96ef3b3b0af79b456efb4bd772a77836c899d15ca84144acd865"
     },
     "study/13s": {
       "issue": "revision-2612/r11/13s",
@@ -462259,12 +462983,12 @@
       "change": "e22bc2181e8fb31199cbbd62064cd20ee02bf0e43124ae9832bcf92cb9d76052"
     },
     "study/18s": {
-      "issue": "revision-2612/r12/18s",
-      "change": "ce74522923fdf3a844488c326b3d4b9d3acc46dafce12bd0c0d13f1a0b10c4b4"
+      "issue": "lost-facts-2612/18s",
+      "change": "db74ae877263a1310bb8f3ddb01a11c0276fe2d52b5b9790cea6c452e38e3212"
     },
     "study/19s": {
-      "issue": "revision-2612/r11/19s",
-      "change": "45557228c20348d2409c67d791843973c89449e62e18e25ad16ba86748e5b0ea"
+      "issue": "lost-facts-2612/19s",
+      "change": "5fcf7c55f91eb67db70f54bc5d7a42cc616d61d8a89437a3a5cced9380d10ad1"
     },
     "study/20s": {
       "issue": "revision-2612/r12/20s",
@@ -462272,7 +462996,7 @@
     },
     "study/21s": {
       "issue": "lost-facts-2612/21s",
-      "change": "75e3a0c9e96759df4823f3a8f8da61a728b5d03c78a920f8e23ea960f756895b"
+      "change": "0efaf1375ead282e6aa889323418c3e4f4a1b6b80799f8ca477e9d1281de5749"
     },
     "study/23s": {
       "issue": "lost-facts-2612/23s",
@@ -462291,12 +463015,12 @@
       "change": "a63ee2841200eb5f5b003d0fd6f507a7c5f331b8e00d1b33114b29a52406093e"
     },
     "study/28s": {
-      "issue": "join-1070/28s",
-      "change": "3c801709416f22c32ef1844cdd566d56c9ef8a01a7d01b0ae3e7b55daa55b938"
+      "issue": "lost-facts-2612/28s",
+      "change": "987a6371461d453e62fdb9e6726f236aa21f0f3cf6905fdaef782bbd38b1c060"
     },
     "study/29s": {
-      "issue": "revision-2612/r12/29s",
-      "change": "2f5b1a12082db6ed4a65cb3f5d1e9977eb044c12783837605d1f0f56c379c3e4"
+      "issue": "lost-facts-2612/29s",
+      "change": "595a5a6e191a0f04d9530013a1ad3ad02db1f0db242db7c21eb0da68c21f2c7a"
     },
     "study/33s": {
       "issue": "Audit-B-metric",
@@ -462311,8 +463035,8 @@
       "change": "e9d4243b1cc374787645dc75a0c1fb7ee01ba74c8d5f0904b8579975a431d524"
     },
     "study/38s": {
-      "issue": "U1",
-      "change": "e9dd87615d8e98485db9aa786b778345dd1646a566dd5adbb03386a2763b8fca"
+      "issue": "lost-facts-2612/38s",
+      "change": "141b7a303fa550745637a905aa1b1a792e7827c4033415503d48b6fc5cb71ded"
     },
     "study/39s": {
       "issue": "revision-2612/r7/39s",
@@ -462348,7 +463072,7 @@
     },
     "study/54s": {
       "issue": "lost-facts-2612/54s",
-      "change": "67f616135630007c62e8055dd08d052add31cf59c3ed4c384b03be62c5028b02"
+      "change": "b5d72939363f187bdac257a98316418505b77dd4b809e1b0b0367fcfc3a465b1"
     },
     "study/57s": {
       "issue": "lost-facts-2612/57s",
@@ -462363,8 +463087,8 @@
       "change": "12e554447b2eb1e6991d0fa2a7d6aa739f3fcf5585ed79b84f7e8d5126d156eb"
     },
     "study/61s": {
-      "issue": "revision-2612/r2/61s",
-      "change": "6d9f5c6c5a518149d805d2d30b125215e425365b72e96090958aef78256f9fd2"
+      "issue": "lost-facts-2612/61s",
+      "change": "7f252b5298b0a3734ae08844c31c22924a0fcc0aec754fd41ea53e00b9cfb1b2"
     },
     "study/63s": {
       "issue": "revision-2612/r3/63s",
@@ -462399,16 +463123,16 @@
       "change": "51c47962c3abe5f22a81942e020987c7b856d39105a33dffbb47183000062f1e"
     },
     "study/73s": {
-      "issue": "U1",
-      "change": "ad9823da0627c58387e974b8501e817d66274553eda606c9d935fd1b605006a7"
+      "issue": "lost-facts-2612/73s",
+      "change": "3c6b786e5e4c6a1803c278bc31bfe120cb9030c9bc1d53d1d645c2f8ab6c554f"
     },
     "study/74s": {
       "issue": "lost-facts-2612/74s",
-      "change": "7ea1adce9431dc22c6a64a44500dfd8b134afa9a7c8b95882a16ed4fb63733f1"
+      "change": "8227a26eb9502a583928166203bdebc402a6e5ab00803669dbf704c2358f14e4"
     },
     "study/75s": {
-      "issue": "revision-2612/r4/75s",
-      "change": "40a7576ed70f5dd22d9c1ab236c52a97ee27d081d6dceb04327cf74c7c87e417"
+      "issue": "lost-facts-2612/75s",
+      "change": "a0ed54d97661d234f24ee003699c3cc0c708c345adba50f00f1fb9ea98001d05"
     },
     "study/78s": {
       "issue": "lost-facts-2612/78s",
@@ -462423,20 +463147,20 @@
       "change": "0c3384b3ba8110358b7783ed20e0d0638f86eb3baf7b969c4cbb02bd34153ef0"
     },
     "study/82s": {
-      "issue": "revision-2612/r6/82s",
-      "change": "3ae16a3792b680da9f2e5dbca9cd6516d2a2f43089cd1456b7b36af95aa81cfc"
+      "issue": "lost-facts-2612/82s",
+      "change": "83ec7a39e21eda7d2a72baf6c6e7b784eab4e2452ad56959302c865ab24b505c"
     },
     "study/83s": {
-      "issue": "join-1070/83s",
-      "change": "a5aa999bf51a4b0e5220beb534dd06321463a4c7bac2cfcb813bbe82ab1ace96"
+      "issue": "lost-facts-2612/83s",
+      "change": "7e82d908be45e69ba631f7256d9fe8b314305ab2bc870ed41cc3b3f2c81ea75a"
     },
     "study/84s": {
       "issue": "revision-2612/r9/84s",
       "change": "e5dc7adc9cd814103a98be4348a3b00cf2cf99234a37f682e58baf1cd2ff683d"
     },
     "study/85s": {
-      "issue": "revision-2612/r7/85s",
-      "change": "dfd62c0fc6c71b8ce535b18ae848726ad6a0590d8b035b5e3240c8a2578483a1"
+      "issue": "lost-facts-2612/85s",
+      "change": "0f0f1b73389275f0cbc835900523deb22842fd29d31f0ce127e2636b171f8350"
     },
     "study/86s": {
       "issue": "revision-2612/r9/86s",
@@ -462455,8 +463179,8 @@
       "change": "c54a3f456728b7dd7fabeb44959a2a83ff51c5fd708e724f1f9d335bc7ee9531"
     },
     "study/93s": {
-      "issue": "revision-2612/r8/93s",
-      "change": "d6dc70d6902a6c6729282314b3791727342dabcd22f8c3f0118f8ff7c236bc29"
+      "issue": "lost-facts-2612/93s",
+      "change": "f47708d563a5e9e879934c511afe34e47c67f0b3608fb4593c522ca3a156e623"
     },
     "study/94s": {
       "issue": "U1b-dose-CKD-oxygen",
@@ -462471,8 +463195,8 @@
       "change": "434f77c2b06c8325edfc27091fd15cf90744fce5f6f84a3d73871fb32e9d7078"
     },
     "study/97s": {
-      "issue": "join-1070/97s",
-      "change": "527fc168762187cf00e826df11c5d48910acf3207270a17993f72c947ecf1a12"
+      "issue": "lost-facts-2612/97s",
+      "change": "4320781a36e8bf021b192acc0222be99174e465abc1cb6842e6b33dd620000cb"
     },
     "study/9s": {
       "issue": "lost-facts-2612/9s",
@@ -462767,32 +463491,32 @@
       "change": "8b543d04ed56f287c48b336e3d6ff40133b604124a61c4910729c9cbaa4e197e"
     },
     "study/42s": {
-      "issue": "Audit-B-metric",
-      "change": "235a331a2ea7f33338cef609fb8999df8999f8f2d2cc52a231ab9b581991d6aa"
+      "issue": "lost-facts-2612/42s",
+      "change": "32942e28921da037366128a0d68d06d2aec399fda949b2b3c14a78ac30190a0e"
     },
     "study/43s": {
       "issue": "join-1070/43s",
       "change": "6474858b3ca3c0a5f64ea8a73a3815b9a39bb35a489ba1fae830d111dfa4d81b"
     },
     "study/44s": {
-      "issue": "join-1070/44s",
-      "change": "c1e3f53db3955dd08c0704b81ec4c4cf192bdf984790df47d54154feb12489a1"
+      "issue": "lost-facts-2612/44s",
+      "change": "4f489e370600899238275c14e122e2edd9274b1be7da2a0b8c52504c9b7e44a8"
     },
     "study/45s": {
       "issue": "join-1070/45s",
       "change": "0b8f9bc31e8f4b49701c4b851817a51b3305f4084338166efc243ef8d5ec1b5c"
     },
     "study/46s": {
-      "issue": "Audit-B-metric",
-      "change": "cf24734e175d67ddb95d82a8a892cc461804e2bc951a0d70429d9bc538d41086"
+      "issue": "lost-facts-2612/46s",
+      "change": "f429eab2a1955b6b0bb2f7279612c84303a90dac88bdc5d6a111c5d071650b82"
     },
     "study/47s": {
       "issue": "Audit-B-metric",
       "change": "7b15d031da13cdc3ea6374790a1414e0da6bcc38aad3d252a7d267403f7970eb"
     },
     "study/51s": {
-      "issue": "Audit-B-metric",
-      "change": "7fb237b10858e69669da6742fc0fabea71dd4be55117bcf11c1db293c68d0f1f"
+      "issue": "lost-facts-2612/51s",
+      "change": "47389371a05a1d088141e99b0e8f0cd356ac36c26b346d955e3858f635ab2c1e"
     },
     "study/53s": {
       "issue": "lost-facts-2612/53s",
@@ -462831,8 +463555,8 @@
       "change": "130a1fab4e3eccfc7601c602bba369c9b6793acc3405c518cf73d1eedf4739d9"
     },
     "study/98s": {
-      "issue": "revision-2612/r4/98s",
-      "change": "3aa0d74c1b42645538ef6c57539debe7930c80081f0b63ed6ec8e6a5f705c083"
+      "issue": "lost-facts-2612/98s",
+      "change": "9500e3d73410cc912c14646773102b52ed73e14511dd71902fd74e16a9fe4ef3"
     },
     "question/mcq-7009604b410469fb5561dce7": {
       "issue": "explanation-contrast",
@@ -463071,8 +463795,8 @@
       "change": "c4227d0f0d7d28edaa3b38f5ca8ac66084348ce7a1afe517b23ab44e5fa80967"
     },
     "study/102s": {
-      "issue": "revision-2612/r5/102s",
-      "change": "6c6cd39216335136c248739ae06cbf127ceac3e3f45bb84a9ff8df741a04c7c7"
+      "issue": "lost-facts-2612/102s",
+      "change": "e4a9be7d2336609997e845eda5ddd51789bc253374f406cece1423ff77996c32"
     },
     "study/16s": {
       "issue": "lost-facts-2612/16s",
@@ -463100,15 +463824,15 @@
     },
     "study/77s": {
       "issue": "lost-facts-2612/77s",
-      "change": "80358c097a251bafd62e70c0db071467f2f56ebe082251c747ac4f199ba1d2ee"
+      "change": "ab5b5e1c2a8743e05d7bf0bcd7c32272af15f55d1b46b9323ae3e988efd0cec1"
     },
     "study/79s": {
       "issue": "lost-facts-2612/79s",
       "change": "be6b61e7c6efb2d497f894b929dad7b835ad9e1b26f33c507a1fe495a023537c"
     },
     "study/89s": {
-      "issue": "revision-2612/r9/89s",
-      "change": "90daedc421c8bec6c12d80dae609efe43619d4b4688c55c7b9bf8c2ad6d72c6b"
+      "issue": "lost-facts-2612/89s",
+      "change": "937e3416b379ad307429ebd00b3e838ab04d3593134bdddf4da41f3b2f2620ab"
     },
     "study/99s": {
       "issue": "U1",
@@ -463167,8 +463891,8 @@
       "change": "249385935b18bacf7d81ff4a4230127f01f5792825c83c19a3d86f11342338ba"
     },
     "study/32s": {
-      "issue": "revision-2612/r11/32s",
-      "change": "27782f6a2c7bf698c269fc7debd98624b57d275a3afeb86e38e9bbbf9dc8464a"
+      "issue": "lost-facts-2612/32s",
+      "change": "3d88d2d8ea2127d39f8d9f2d5fa426b3b96e3fbc89c97ce1fa824742512ddbaf"
     },
     "study/36s": {
       "issue": "lost-facts-2612/36s",

@@ -2220,7 +2220,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 
 /* Use normal list and paragraph spacing around standalone reading boxes. */
 #copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
-#copy :is(.study-current-practice,.mistake-trap) + :is(p,ul,ol) {margin-block-start:var(--prose-gap)}
+#copy.reading-copy :is(.study-current-practice,.mistake-trap,.study-key-point):not([hidden],details) {margin-block-end:var(--prose-gap)}
 #copy .reading-actions-only {margin-block-end:4px}
 #copy .reading-actions-only .reading-table-subject {position:absolute}
 #copy .reading-media-footer {align-items:center;gap:4px 12px}
@@ -2272,7 +2272,7 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 
 #copy .sic-replacement::before {content:attr(data-shown)}
 #copy .sic-printed-original,#copy .sic-printed-original * {font-size:0!important;line-height:0!important}
-#copy .practice-inline-label {text-transform:capitalize}
+#copy .practice-inline-label:not(.practice-both) {text-transform:capitalize}
 #copy .reading-guidance-link {font:600 var(--type-small)/1.4 var(--ui)!important}
 #mcqViewport [data-mcq="mark-test"][aria-pressed=true] svg {fill:currentColor}
 

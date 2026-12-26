@@ -42,7 +42,9 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 | Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
 | Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
 
-Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. Nystatin suspension 4 times daily is the alternative<span class="study-source-link"> (IDSA, 2016)</span>. For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
+Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. The alternative is nystatin suspension (100&nbsp;000 units/mL), 4 to 6 mL 4 times daily<span class="study-source-link"> (IDSA, 2016)</span>.
+
+For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
 

@@ -222,7 +222,7 @@ Prolonged catheters, ventilation, and antibiotics promote device and *Clostridio
 
 Stress hyperglycemia and impaired glucose tolerance are common and may elevate infection risk, warranting careful monitoring. Reduced mobility and sensory perception heighten pressure-injury risk, demanding frequent skin checks and pressure offloading.
 
-Aim for a perioperative glucose of 100 to 180 mg/dL; tighter control does not improve outcomes and may cause hypoglycemia<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>. Do not give oral glucose-lowering drugs on the morning of surgery<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>.
+Aim for a perioperative glucose of 100 to 180 mg/dL; tighter control does not improve outcomes and may cause hypoglycemia<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>. Treat a higher value with short-acting insulin, into a vein or under the skin<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>. Do not give oral glucose-lowering drugs on the morning of surgery<span class="study-source-link"> (Harrison 22e, p. 3909, 2025)</span>.
 
 ### Emergency surgery and acute cholecystitis
 

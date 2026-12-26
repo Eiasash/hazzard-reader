@@ -281,7 +281,11 @@ Traditional acute fracture care pairs activity modification with individualized 
 
 **Avoid complete bed rest** and resume gait, core, and aquatic therapy, warning recovery can take several months. Bracing is rarely needed for osteoporotic fractures (though helpful in acute traumatic fractures), and prolonged bracing weakens core muscles and worsens disuse osteoporosis. Start antiresorptive therapy and treat secondary causes: hyperthyroidism, granulomatous disease, or infection. Counsel smoking cessation, limit alcohol intake, and implement fall prevention.
 
-Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics should suffice, with antiresorptive therapy to prevent future fractures. Vertebroplasty injects bone cement into a cleft, whereas kyphoplasty inflates a balloon before cementing. Nonrandomized vertebroplasty data showed brief relief with no 6-week or 12-month gain; compared with sham procedures it brings little pain relief, so do not offer it routinely<span class="study-source-link"> (American Society for Bone and Mineral Research, 2019; Bone Health and Osteoporosis Foundation, 2022)</span>. A small nonrandomized study gave kyphoplasty to patients with pain for more than 1 year. At 1 year their pain scores had improved more. Keep augmentation for refractory pain.
+Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics should suffice, with antiresorptive therapy to prevent future fractures.
+
+Vertebroplasty injects bone cement into a cleft, whereas kyphoplasty inflates a balloon before cementing. Nonrandomized vertebroplasty data showed brief relief with no 6-week or 12-month gain; compared with sham procedures it brings little pain relief, so do not offer it routinely<span class="study-source-link"> (American Society for Bone and Mineral Research, 2019; Bone Health and Osteoporosis Foundation, 2022)</span>. A small nonrandomized study gave kyphoplasty to patients with pain for more than 1 year. At 1 year their pain scores had improved more.
+
+Keep augmentation for refractory pain. Avoid it in vertebral fractures that follow stopping denosumab, because it can bring on fractures next to them<span class="study-source-link"> (Harrison 22e, p. 3310, 2025)</span>.
 
 ### Lumbar spinal stenosis: conservative care and surgery
 
@@ -372,7 +376,7 @@ no: In spinal stenosis or mechanical back pain, go on with physical therapy and 
 | Sacral insufficiency fracture | About 50% had a preceding fall.<br>If films are negative and suspicion is high: MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
 | Normal passive hip motion, lying down | Abduction 40°, flexion over 100°.<br>External rotation 50° to 60°, internal rotation 20°. | <span class="study-source-link"><a href="?chapter=102#p1634">p. 1634</a></span> |
 | Surgery for spinal stenosis | In a large trial (SPORT), surgery was better from 3 months to 2 years.<br>Complications run from 1.8% to 18%. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
-| Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a></span> |
+| Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. Avoid it after stopping denosumab. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a>, Harrison 22e, p. 3310</span> |
 | Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification along at least 4 contiguous vertebrae.<br>Discs are preserved, without apophyseal ankylosis. | <span class="study-source-link"><a href="?chapter=102#p1633">p. 1633</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1639</a> · <a href="?chapter=78#p1209">Hazzard Ch. 78, p. 1209</a> · <a href="?chapter=78#p1210">p. 1210</a>.</p>

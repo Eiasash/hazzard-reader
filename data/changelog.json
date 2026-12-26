@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1072",
+      "date": "2026-12-26",
+      "changes": [
+        "70 more doses, cut-offs and drug orders are back on the study pages. Parkinson disease: which drug to cut first when the patient hallucinates. Kidney: how high a potassium is dangerous, and from which value each binder starts.",
+        "Infection: treatment days count from the first effective drug, and no fluoroquinolone if one was taken in the past 12 months. Pressure injuries: at first at most 2 hours of sitting at a time.",
+        "Metoclopramide, rivaroxaban, nystatin, fludrocortisone and trastuzumab show their dose or follow-up limits again.",
+        "The points of the 2022 giant cell arteritis criteria are listed, so that you can count them.",
+        "16 memory hooks say again how many members they have.",
+        "Text after a yellow or red box no longer touches the box."
+      ]
+    },
+    {
       "version": "v1071",
       "date": "2026-12-26",
       "changes": [
