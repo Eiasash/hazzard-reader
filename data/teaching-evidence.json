@@ -407310,42 +407310,6 @@
       "locator": "p. 828",
       "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
       "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
-    "study/11s/sentence/695cdf0bfb80589d8fb5@695cdf0bfb80589d8fb56445b6524747178490834ea8be549e2aa71c08e095ab": {
-      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
-      "locator": "section: Recommendations for Use of PCV",
-      "firstSix": "The pneumococcal vaccination series is complete",
-      "sha256": "38cd5223ac823a0aeed55c904d13a3dd1cff681dd559c17fdebe7acc5c4da62c"
-    },
-    "study/11s/sentence/88b7bd428ccec147ff7c@88b7bd428ccec147ff7cd55221dd68b97c0c11191ebb7b80171b56d976c1d587": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "כדאי לבצע את החיסון מאחר והוא",
-      "sha256": "6acadeb29878d904eea84743954c2092f74aa93c62349a4c3f05adc1e1df7913"
-    },
-    "study/74s/sentence/fb1a683c959dbc722319@fb1a683c959dbc7223194411e811e8e16ea34402cf6f5adcc76df4aa30ff1765": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "LERCANIDIPINE VASODIP RAMIPRIL TRITACE ג",
-      "sha256": "e812362a653bb56b46058f3b361e36c559d825e875c79e6fc73de259e5cfe30a"
-    },
-    "study/78s/sentence/00147c797f12c9766010@00147c797f12c9766010eec5ebd09177a7894637526052adb7f20df44b960069": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "צנתור ואנגיופלסטיה של חסימה קצרה מתאים",
-      "sha256": "88d1be7b5532607c1da4c8ea3a1e67059b2c697c41d18b15f31ab589be1dd3dc"
-    },
-    "study/90s/sentence/f6326f51d96d52ae0e1f@f6326f51d96d52ae0e1fcf865f8cbc8738b7673ea97adc063a0205258e8c5ed3": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "טיפול ב LHRH AGONIST ג",
-      "sha256": "904cc5a5cf8863d533adc1f6eb3f554744f255a382eeef2e79b5106a5fca3904"
-    },
-    "study/107s/sentence/88b7bd428ccec147ff7c@88b7bd428ccec147ff7cd55221dd68b97c0c11191ebb7b80171b56d976c1d587": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "כדאי לבצע את החיסון מאחר והוא",
-      "sha256": "6acadeb29878d904eea84743954c2092f74aa93c62349a4c3f05adc1e1df7913"
     }
   },
   "corrections": {
@@ -439051,7 +439015,7 @@
     },
     "study/107s": {
       "issue": "revision-2612/r7/107s",
-      "change": "4ff30bd69bc7f47c5db7ff43e54ac24fb899167c911bdd7bff63534588db7428"
+      "change": "255a9119a54346026ab241da08f18674434e1b1af87e0fe298df428ac7dee8e5"
     },
     "study/108s": {
       "issue": "revision-2612/r8/108s",
@@ -439075,7 +439039,7 @@
     },
     "study/15s": {
       "issue": "revision-2612/r6/15s",
-      "change": "ca87238b26845016096237a0b9caec05c4d077481d84b1f46aace7a4c1e27a24"
+      "change": "cc5c0caada3a8268d13bdbdfc90144c9f95e2a2409cd3c1809a618d50d4fef4b"
     },
     "study/16s": {
       "issue": "revision-2612/r10/16s",
@@ -439287,7 +439251,7 @@
     },
     "study/77s": {
       "issue": "revision-2612/r6/77s",
-      "change": "dfe22aa62b4094910f157a8e1645df25df26b45351c85f896fcf2f4c87349f9f"
+      "change": "2813563b4237cffa7f3d0861c06f89ead9a99941bf220b44cc52d21e04eb94ec"
     },
     "study/79s": {
       "issue": "revision-2612/r9/79s",
@@ -439359,7 +439323,7 @@
     },
     "study/97s": {
       "issue": "revision-2612/r5/97s",
-      "change": "db77c87840354e44ebe2a1f321bd2da790ad450d773470b866bce20efa0d25b0"
+      "change": "ced6d4b08880b7dae69e0e269d10d40be30edfbc7399daf9b1348c3c691d4dd0"
     },
     "study/9s": {
       "issue": "revision-2612/r8/9s",
@@ -439719,7 +439683,7 @@
     },
     "study/99s": {
       "issue": "revision-2612/r3/99s",
-      "change": "a6f09683d9cc200c78b60bc941dc910f273276c571dcae5b80385b38bc2827f9"
+      "change": "96edf80d576c464c92537bcaca10d2df7a6ace9f51f23da65825cfc1fd8c712f"
     },
     "question/mcq-7009604b410469fb5561dce7": {
       "change": "bd07382e151784feeed975ebf9f323faa28132b2f381dff133bbf75257186d23",
@@ -439851,23 +439815,23 @@
     },
     "study/11s": {
       "issue": "revision-2612/r8/11s",
-      "change": "244931dbba1dd3a118826797cb3e59e24c836616cf0c513458ee7a29d99d4b41"
+      "change": "463cf1597adb01434e2cdee1809872777632977f335bbc791783caff964c7e57"
     },
     "study/74s": {
       "issue": "revision-2612/r8/74s",
-      "change": "9e7cf3488acb1b8d9b8e85770fc45000e9ddef2bc0728f7d22ac7d5dcc3c976a"
+      "change": "4186e0a6baaba1b241002f060152bb69a098a98f74c329ac9888945dc468b705"
     },
     "study/78s": {
       "issue": "revision-2612/r8/78s",
-      "change": "cc5aeaf535f06a82891570a23844fce4f6ec8b3b1296cde7cf091f2e8676f01b"
+      "change": "9bf79c94d5a8ff1c50ca29ccf7367746dc7fe341dcf90d2093733c2b24fcfd7f"
     },
     "study/90s": {
       "issue": "revision-2612/r8/90s",
-      "change": "05fa3db9ec84a4370e3747413a06ddf9964d34674b6d5577020bb367324ae1e5"
+      "change": "5b21d59627ff1fa9ba5384b72ac27846c1839206cd2b9815515f6621ee5e8f4c"
     },
     "study/55s": {
       "issue": "revision-2612/r1/55s",
-      "change": "a7bca64d1654681eaa5abc0ddf3160d7c2fe910849f31c3d72b5082d6e853d1c"
+      "change": "bb344baacca8cb690283062aca5f1b687df21cd7a22bdc8e1376ec402caa45dd"
     }
   }
 }
