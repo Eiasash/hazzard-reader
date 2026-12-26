@@ -129541,30 +129541,6 @@
       "firstSix": "A decrease in cerebral blood flow",
       "sha256": "a552d2d0245ef25954ebce53e7761b6f31d728ee61f4d4a379a915d5e3c60d64"
     },
-    "study/H438s/row/b23b172a71e0bf7ae229@b39344b670662e33ee205edadffe6ab94f1c20acf0ae28db35b08a8d32f49414": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Serum glucose should be monitored and",
-      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
-    },
-    "study/H438s/row/b23b172a71e0bf7ae229@78062e651ba6c53ed402709fa516b92dd4156947d0c6c291067929421f28e3be": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Between 5 and 10 of patients",
-      "sha256": "6fc1669d39ed2cac60db9e86168ab9862b2f4576194e8c11b15f98eaadbcacc4"
-    },
-    "study/H438s/row/b23b172a71e0bf7ae229@934074af102aa7fcfbfa26354391f57746c5dd5d9eac4423f847fabd4f2fda3f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Edema peaks on the second or",
-      "sha256": "53193a5f62c5e0236540b52fe59341dcdbd35edeae12ab85c914293a4b9f0c0e"
-    },
-    "study/H438s/row/b23b172a71e0bf7ae229@38c08fbb61125c355f4a16830341b17e3e1b6c4fd9889cfc54963aa30e265317": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Combined analysis of three randomized European",
-      "sha256": "5b9c158ccf941543a7220ac7d34019116de6c6b42f0382c234a3384a7497fcd4"
-    },
     "study/H438s/row/970c785663e74b189767@64f5b2031f4d90ca025d112cd347b73b5707d948782204612685143c75d74ec7": {
       "source": "Harrison 22e",
       "locator": "p. 3441",
@@ -428706,12 +428682,6 @@
       "firstSix": "Fever is detrimental and should be",
       "sha256": "110ce13ed7d17939f741cfd9611d2c12cc151d85e71bd84484ecd653857c240a"
     },
-    "study/H438s/sentence/cf19fce5eb3cdf60ce0c@cf19fce5eb3cdf60ce0ce3f8b90c0a4d9cc869098f45ad1f34ee4bef5cf378b5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Serum glucose should be monitored and",
-      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
-    },
     "study/H438s/sentence/18cfc120fd2cdf1af60a@18cfc120fd2cdf1af60a2453b557baa46441c02e72e7e7545250a4134a3f0f9a": {
       "source": "Harrison 22e",
       "locator": "p. 3440",
@@ -429032,12 +429002,6 @@
       "firstSix": "Therefore urgent evaluation and treatment are",
       "sha256": "fd777a67de6cffc1e2bc8cac02de3144d1f3d45ed9e3d7dfdf897c607e26c4fc"
     },
-    "study/H438s/sentence/75ca0abadf8e3244cd95@75ca0abadf8e3244cd95972e592891a66b2ebe4ecceef6e142ad032db0ba32e6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3448",
-      "firstSix": "The risk of stroke after a",
-      "sha256": "0157572de417202afa52fb589f428c986a3bfe55035f6edffd91bde75a6ecc65"
-    },
     "study/H438s/sentence/00b5dc1919cddc5864c9@00b5dc1919cddc5864c9820260acf836f26fec95d1470459f477c885f1ac0dd0": {
       "source": "Harrison 22e",
       "locator": "p. 3448",
@@ -429131,12 +429095,6 @@
       "locator": "p. 3440",
       "firstSix": "Ticagrelor has the advantage of not",
       "sha256": "3d18df4ffe947531bf142947d7b8ed12d102d3ca63e11a9c16508121d928f5c3"
-    },
-    "study/H438s/sentence/5945461a65f1e0c014ff@5945461a65f1e0c014ffdd82ed4c4ee2de8bc70e33cb8f12f9b1d4a6d26b1a60": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "We add either clopidogrel 600-mg load",
-      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
     },
     "study/H438s/sentence/42c2a2018bef319e7d04@42c2a2018bef319e7d04c48ceb32534942e13bec3ea328b2f0056e6b943e42d3": {
       "source": "Harrison 22e",
@@ -437997,6 +437955,74 @@
           "locator": "p. 598",
           "firstSix": "Candidate patients for desensitization include those",
           "sha256": "7c00329d63c91563d6225db8bc0b07823749435a4a607702d9b782d8d72f75c1"
+        }
+      ]
+    },
+    "study/H438s/sentence/4271bec75c427788412a@d04536f5cd6dc9b4816e5fcac407cbe05115042aa0d52f0d89da852c3df40089": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2"
+    },
+    "study/H438s/sentence/1d8ecdd382b58b20be11@1d8ecdd382b58b20be115b3e3c0289cb1b81c4bea9496ffa9dab1eae2d9027a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "The risk of stroke after a",
+      "sha256": "0157572de417202afa52fb589f428c986a3bfe55035f6edffd91bde75a6ecc65"
+    },
+    "study/H438s/row/aa22213b231519d489cc@38c08fbb61125c355f4a16830341b17e3e1b6c4fd9889cfc54963aa30e265317": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Combined analysis of three randomized European",
+      "sha256": "5b9c158ccf941543a7220ac7d34019116de6c6b42f0382c234a3384a7497fcd4"
+    },
+    "study/H438s/sentence/1bdb4cb9b97e33f57eb7@1bdb4cb9b97e33f57eb7dd3ab7d0204ef3ba6b7ce7509685a6e07c6a0bf268b8": {
+      "source": "guidelines/PubMed-17258668-Johnston-2007-Lancet-ABCD2-score-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In both derivation groups c statistics",
+      "sha256": "8abdc23d5606e62c5a9a15a73d38ce4cd3063188850115ea91e7038adcd14052"
+    },
+    "study/H438s/row/aa22213b231519d489cc@934074af102aa7fcfbfa26354391f57746c5dd5d9eac4423f847fabd4f2fda3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Edema peaks on the second or",
+      "sha256": "53193a5f62c5e0236540b52fe59341dcdbd35edeae12ab85c914293a4b9f0c0e"
+    },
+    "study/H438s/row/aa22213b231519d489cc@78062e651ba6c53ed402709fa516b92dd4156947d0c6c291067929421f28e3be": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Between 5 and 10 of patients",
+      "sha256": "6fc1669d39ed2cac60db9e86168ab9862b2f4576194e8c11b15f98eaadbcacc4"
+    },
+    "study/H438s/sentence/140b0fb515798797436f@140b0fb515798797436fe3841ef2c7ae43b30f137f8584134406196db750f87d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "We add either clopidogrel 600-mg load",
+      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+    },
+    "study/H438s/sentence/33a778446bf13f4328d6@e5593cb1bf4446c2703de601d35edbf4d4742d5877c3aba546244ccc593d1c47": {
+      "source": "guidelines/AHA-ASA-2026-Prabhakaran-guideline-early-management-acute-ischemic-stroke-STR0000000000000513-prepublication-pdf-strokemanual-copy.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "In patients with minor NIHSS score",
+      "sha256": "e71c842e902c404d26a59572dfb356397241c76b4534770d3890ad8842cadc53"
+    },
+    "study/H438s/row/aa22213b231519d489cc@b955af4c1c21105ec6c04a5ee41a3b452e5935125f55b324eacfe315541e4a12": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Serum glucose should be monitored and",
+      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
+    },
+    "study/H438s/sentence/4abcaeaa03d8181c3683@4abcaeaa03d8181c36831b6c274dadb25803bf67934f0c314fd1a2b7dc43d25b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Serum glucose should be monitored and",
+      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 970",
+          "firstSix": "The Stroke Hyperglycemia Insulin Network Effort",
+          "sha256": "62b8e266680642faaa54b393c1c868f8bb8dc7579bcca48a316459a15878fa5a"
         }
       ]
     }
@@ -470143,8 +470169,8 @@
       "change": "d48cfc6d23a657680e98ef82d86d85dcd787828364a3ff8fb3680dc2b6b29d25"
     },
     "study/H438s": {
-      "issue": "U2-H438s",
-      "change": "c3cbd22fb0ac2e39ece4e21cad4df957adfce1147f2abc2d7745fe451d1ffcd5"
+      "issue": "summary2-2612/sH438/H438s",
+      "change": "0122b5fb01dcc8545a97acade2df629d1faa75594ffffb011500b4dd74fe835d"
     },
     "study/H439s": {
       "issue": "prose-2512/s23/H439s",
