@@ -3545,15 +3545,15 @@
     "20s": [
       {
         "title": "Social work setting terms",
-        "mnemonic": "Patient, Resident, Client — as walls fall away, autonomy rises.",
+        "mnemonic": "Patient, resident, client: as walls fall away, autonomy rises.",
         "page": "277–278",
         "groups": [
           {
             "title": "",
             "items": [
               "Hospital care uses patient, long-term facilities use resident, and community programs use client or consumer to emphasize agency and autonomy.",
-              "Most health care social workers see older adults, yet not all have geriatric training; trained care can cut yearly costs 10%, improve psychosocial outcomes, and reduce mortality.",
-              "Direct groups split into support groups for coping, self-help groups for habits like smoking or drinking, and psychotherapy groups for depression or abuse."
+              "Most health care social workers see older adults, but not all have geriatric training. Trained care can cut yearly costs by 10%, improve psychosocial outcomes and reduce mortality.",
+              "Support groups help older adults with health concerns such as cancer or low vision. Self-help groups deal with problems such as drinking or smoking. Psychotherapy groups work on abuse, depression and marital problems."
             ]
           }
         ],
@@ -3562,15 +3562,15 @@
       },
       {
         "title": "Social work linkage roles",
-        "mnemonic": "Broker links once, Manager stays the course, Mediator clears the clash.",
+        "mnemonic": "The broker links once, the manager stays the course, the mediator clears the clash.",
         "page": "278–279",
         "groups": [
           {
             "title": "",
             "items": [
-              "Linkage overcomes agency gaps, limited resource knowledge or access, and fears or stigma; brokers match services and build trust across marginalized groups.",
+              "Linkage helps when agencies fall short, when resources are unknown or out of reach, and when fear or stigma blocks care. Brokers match people to services. They also build trust with marginalized groups, such as African-American elders.",
               "Case management follows seven steps: screen, assess with collateral input, plan around patient goals, implement, monitor delivery, reassess, and evaluate outcomes.",
-              "Mediators uncover conflict roots and guide guardianship talks to preserve autonomy, while advocates defend home care over unwanted institutionalization."
+              "Mediators find the issues behind a conflict. Guardianship mediation can help preserve autonomy. Advocates help a patient bound for a nursing home get home care instead."
             ]
           }
         ],
@@ -3579,15 +3579,15 @@
       },
       {
         "title": "Community care settings",
-        "mnemonic": "Home hunts hazards, Primary prevents, Community connects, Adult Day activates.",
+        "mnemonic": "Home care hunts hazards, primary care prevents, community care connects, adult day care activates.",
         "page": "279–280",
         "groups": [
           {
             "title": "",
             "items": [
               "Home care social workers spot unsafe housing, caregiver strain, abuse, and prescription misuse while supporting illness adaptation and treatment adherence.",
-              "Primary care targets social disease drivers and prevention groups, whereas adult day programs assess abilities and maximize physical and cognitive function.",
-              "Community mental health teams deliver crisis care, brief psychotherapy, and housing support, while community agencies run outreach, protective services, and policy standards."
+              "In primary care, social workers find social causes of disease and run support groups. In adult day programs, they assess abilities and maximize physical and cognitive function.",
+              "Community mental health teams give crisis services. Their social workers also offer brief psychotherapy. They help with supportive housing. Community agencies do outreach and protective services. Social workers can also develop policy and practice standards."
             ]
           }
         ],
@@ -3596,15 +3596,15 @@
       },
       {
         "title": "Institutional and hospice roles",
-        "mnemonic": "Nursing home at move-in, Hospital at discharge, Hospice past death.",
+        "mnemonic": "Nursing home at move-in, hospital at discharge, hospice past death.",
         "page": "279–281",
         "groups": [
           {
             "title": "",
             "items": [
               "Nursing home social workers start at move-in and are often the only staff focused on psychosocial needs, so they are first to spot depression, withdrawal or grief.",
-              "Hospital social workers span emergency to intensive care, easing shock during bad news and verifying caregiver willingness and ability, finances and home safety before discharge.",
-              "Israel: if a specialist finds that an adult needs urgent treatment (not psychiatric admission) and cannot understand their medical affairs, and there is no proxy or medical guardian, the hospital social worker, with the institution director's approval, may certify a temporary decision maker: spouse, then child, parent, sibling; valid 6 months (Patient's Rights Act 1996, sections 14A–14B).",
+              "Hospital social workers work from the emergency department to intensive care. They can ease shock when bad news is given. Before discharge, they check caregivers' willingness and ability, money and home safety.",
+              "Israel: a specialist first finds that an adult needs urgent treatment (not psychiatric admission) and cannot understand their medical affairs. If there is no proxy or medical guardian, the hospital social worker may certify a temporary decision maker, with the institution director's approval. The order is spouse, then child, parent, sibling. Under the Patient's Rights Act the certificate is valid for 6 months.",
               "Hospice social work continues after death: bereavement counseling, support groups, children's grief camps and memorial services."
             ]
           }
@@ -3614,15 +3614,15 @@
       },
       {
         "title": "Culture, poverty, and migration",
-        "mnemonic": "Not One Mold: Cultural Decider, Lifelong Poverty, Late Migration.",
+        "mnemonic": "No group is all alike. Ask who decides.",
         "page": "281–282",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cultural groups are not homogeneous; assess illness beliefs, language, within-group differences, and who holds decision authority such as a relative or elder.",
+              "Cultural groups are not all alike. Look for differences within a group, such as in language. Ask what the person believes causes illness. Find out who decides, such as a relative or an elder.",
               "Cumulative lifelong discrimination fuels poverty and care underuse, especially in women, rural residents, adults over 75, marginalized racial groups, and sexual minorities.",
-              "Older immigrants more often live with extended family where scarce resources may raise abuse risk; migrating after age 60 adds language and institutional gaps."
+              "Older immigrants more often live with extended family. Caregiving there often meets limited coping resources. The strain may increase neglect and abuse. Those who migrated after age 60 also face limited ties to social institutions and possibly limited English."
             ]
           }
         ],
@@ -3638,8 +3638,8 @@
             "title": "",
             "items": [
               "Fear of bias pushes many lesbian, gay, bisexual, and transgender older adults into the closet in long-term care, delaying care and raising disability.",
-              "Intersecting marginalized identities compound health risks; transgender older adults face high discrimination and depressive symptoms, while partners and similar-age friends often provide vital caregiving.",
-              "Older adults visit physicians more often yet discuss sexual behavior less, making many newly diagnosed human immunodeficiency virus patients late testers needing confidential linkage."
+              "Overlapping marginalized identities can raise health risks even higher. Transgender older adults report much discrimination in health care. They have a higher risk of depressive symptoms. Partners and friends of similar age often give vital informal care to LGBT older adults.",
+              "Older adults visit doctors more often but discuss sexual behavior less. Many newly diagnosed with human immunodeficiency virus (HIV) are late testers. Social workers can link them, in confidence, to services."
             ]
           }
         ],
@@ -3648,15 +3648,15 @@
       },
       {
         "title": "Elder abuse and cognition",
-        "mnemonic": "Abuse hides, Reserve masks — ask alone, let capacity decide, plan early.",
+        "mnemonic": "Abuse can hide. Reserve can mask decline.",
         "page": "283–284",
         "groups": [
           {
             "title": "",
             "items": [
-              "Five mistreatment types (neglect or self-neglect, physical with high gun risk, psychological, financial, and sexual) can also occur in institutions.",
-              "Detection may require multiple private interviews; take cognitively impaired adults' complaints especially seriously, yet adults with decision capacity accept help voluntarily.",
-              "High cognitive reserve may keep some activities intact while others fail, so formal screening helps once impairment is suspected; plan legal and financial matters early, while the person can still express wishes."
+              "All types of mistreatment (neglect or self-neglect, and physical, psychological, financial and sexual abuse) can also occur in institutions. Physical abuse is an especially high risk where there are guns.",
+              "Detection may take several contacts, with an interview of the older adult alone. Take complaints from cognitively impaired adults especially seriously. For an adult with capacity, accepting help is voluntary.",
+              "With high cognitive reserve, some activities may stay intact while others are impaired. Formal screening helps once impairment is detected. Plan legal and financial matters early, while the person can still express wishes."
             ]
           }
         ],
@@ -3665,15 +3665,15 @@
       },
       {
         "title": "Mood and substance screening",
-        "mnemonic": "Nerves, Booze, and Blues — screen mood and meds before blaming age.",
+        "mnemonic": "Nerves, booze and blues: check mood and medicines before blaming age.",
         "page": "284–285",
         "groups": [
           {
             "title": "",
             "items": [
-              "Anxiety may present as \"problems with nerves\", restlessness or poor concentration; depression in older adults shows more cognitive and affective complaints, and those treated before tend to respond better.",
+              "Anxiety may present as \"problems with nerves\", restlessness or poor concentration. In depression, older adults more often report cognitive and affective concerns. Those treated for it before tend to respond better.",
               "Suicide trap: older men with bipolar disorder, especially if untreated, are at especially high risk. Late-onset schizophrenia is believed to be more common in women, with milder positive symptoms.",
-              "Alcohol with psychoactive drugs and concurrent opioids plus benzodiazepines raise falls and crashes; value-based teams pair medications, structured therapy, and social-determinants support."
+              "Mixing alcohol with psychoactive drugs can be dangerous. Opioids taken together with benzodiazepines raise the risk of falls and car crashes. In team-based care, social workers address social determinants of health. Structured therapy works, often together with prescribed medication."
             ]
           }
         ],
@@ -3856,15 +3856,15 @@
     "22s": [
       {
         "title": "Aging PK and PD",
-        "mnemonic": "Blame a pill for any new ill: gut stays steady, clearance slows, sensitivity grows.",
+        "mnemonic": "Blame a pill for any new ill.",
         "page": "301–303",
         "groups": [
           {
             "title": "",
             "items": [
-              "Consider adverse drug events for new symptoms; older adults take about three times more prescriptions, and in one survey almost 75% did not tell physicians about unconventional treatments including herbals.",
+              "With any new symptom, consider an adverse drug event. Older people take about three times as many prescriptions as younger people. In one survey, almost 75% did not tell their physician about unconventional treatments, including herbals.",
               "Absorption stays largely unchanged, while higher body fat widens lipid-soluble drug distribution, liver cytochrome P450 metabolism drops, and kidney clearance falls.",
-              "Older adults may be more sensitive to benzodiazepines, opioids, and warfarin (women to some drugs); short-acting benzodiazepines and zolpidem may match long-acting fall risk."
+              "Older adults may be more sensitive to benzodiazepines, opioids and warfarin. Older women may be even more sensitive to some drugs. Short-acting benzodiazepines and zolpidem may carry the same fall risk as long-acting ones."
             ]
           }
         ],
@@ -3885,15 +3885,15 @@
       },
       {
         "title": "Beers and high-risk drugs",
-        "mnemonic": "Mad as a hatter, dry as a bone, full as a flask—lists miss the big three.",
+        "mnemonic": "Fear blood thinners, opioids and insulin most.",
         "page": "303–304",
         "groups": [
           {
             "title": "",
             "items": [
-              "Beers checks five criteria lists, while Screening Tool of Older Persons potentially inappropriate Prescriptions version 2 lists 80 items across settings.",
+              "The Beers Criteria have five lists. Version 2 of STOPP, the Screening Tool of Older Persons potentially inappropriate Prescriptions, has 80 criteria.",
               "Cumulative anticholinergic burden brings confusion, dry mouth, constipation, falls, and urinary retention; measure with Drug Burden Index or Anticholinergic Risk Scale.",
-              "Studies suggest Beers catches only a very small fraction of emergency adverse drug events; top three high-risk classes: anticoagulants (bleeding), opioids (delirium), and insulin (hypoglycemia)."
+              "Studies suggest that Beers drugs are only a very small fraction of the drugs behind emergency adverse events. Three drug classes carry the highest risk. They are anticoagulants (bleeding), opioids (delirium) and insulin (hypoglycemia)."
             ]
           }
         ],
@@ -3951,8 +3951,8 @@
             "title": "",
             "items": [
               "A prescribing cascade misreads a drug side effect as new disease; map the timeline, then stop, lower, or switch the culprit.",
-              "Calcium channel blockers cause edema prompting loop diuretics; typical antipsychotics or clozapine (over fivefold) or metoclopramide cause parkinsonism prompting anti-Parkinson drugs.",
-              "Cholinesterase inhibitors can trigger urge incontinence treated with anticholinergics that may counter cognitive benefit; hydrochlorothiazide prompts gout drugs, nonsteroidal anti-inflammatory drugs prompt antihypertensives."
+              "Calcium channel blockers can cause edema, which leads to a loop diuretic. Antipsychotics can cause parkinsonism, which leads to an anti-Parkinson drug. So can metoclopramide. With typical antipsychotics or clozapine, anti-Parkinson therapy was started more than five times as often.",
+              "Cholinesterase inhibitors can trigger urge incontinence. The anticholinergic given for it may counter the cognitive benefit. Hydrochlorothiazide can lead to anti-gout therapy. Nonsteroidal anti-inflammatory drugs can lead to antihypertensives."
             ]
           }
         ],
@@ -3978,15 +3978,15 @@
       },
       {
         "title": "Underuse and BP targets",
-        "mnemonic": "Omission meets commission—and below one-forty, the frail and eighty fall.",
+        "mnemonic": "Too much and too little are both errors. Below 140, go gently with the frail.",
         "page": "306–308",
         "groups": [
           {
             "title": "",
             "items": [
-              "Overprescribing and underuse coexist in over 40% in some studies; balance omission tools with remaining life expectancy, lag time, and goals.",
+              "Overprescribing and underprescribing coexist in more than 40% of older adults in some studies. Weigh remaining life expectancy, the time until benefit and the goals of care.",
               "Caution with systolic blood pressure below 140 millimeters of mercury in age over 80, moderate-to-severe frailty, cognitive impairment, orthostasis, or falls.",
-              "Nearly half of nursing-home residents take ≥9 drugs; antipsychotics increase dementia mortality, and 70% of fatal or life-threatening adverse drug events may be preventable."
+              "Nearly half of nursing-home residents take nine or more drugs. Antipsychotics raise mortality in dementia. Of fatal or life-threatening adverse drug events, 70% may be preventable."
             ]
           }
         ],
@@ -3996,15 +3996,15 @@
       },
       {
         "title": "Sex dosing and reconciliation",
-        "mnemonic": "Trials bar the frail; real-world checks and halved female doses tell the tale.",
+        "mnemonic": "Trials leave out the frail.",
         "page": "309–312",
         "groups": [
           {
             "title": "",
             "items": [
-              "Five-disease guidelines yield 12 drugs; trials often exclude frail elders, <5% of coronavirus disease 2019 studies planned sex analysis, and zolpidem's female dose halved.",
+              "Following every guideline would give a hypothetical 79-year-old with several diseases 12 drugs. Trials have often left out frail older adults. Fewer than 5% of COVID-19 investigators had planned a sex-disaggregated analysis. The zolpidem dose for women is now half of the dose for men.",
               "Pharmacoepidemiology catches rare or delayed harms and functional outcomes in frail populations; propensity scores, homogeneous restriction, and crossover designs help control confounding.",
-              "Reconcile at transitions, where adverse events hit 20% on nursing-home transfer and 25% in one post-discharge study; try exercise or dementia routines first."
+              "Review all medications at important health transitions. Changes caused adverse events in 20% of transfers from hospital to a nursing home. In one study, 25% of older adults had an adverse event after discharge home. Try non-drug care first, such as gentle exercise for pain. An example for dementia behaviors is a structured bedtime routine."
             ]
           }
         ],
@@ -4014,7 +4014,7 @@
       },
       {
         "title": "DRUGS deprescribing guide",
-        "mnemonic": "Beat inertia with DRUGS: Discuss, Review, Use tools, Geriatric-match, Stop; skip tight sugar.",
+        "mnemonic": "DRUGS: Discuss, Review, Use tools, Geriatric-match, Stop.",
         "page": "301, 312–315",
         "groups": [
           {
@@ -7494,7 +7494,7 @@
           {
             "title": "",
             "items": [
-              "Homeostenosis narrows stress capacity so normal resting function hides low reserve until a challenge may cause delayed recovery, disability, or death."
+              "Homeostenosis narrows the capacity to cope with stress, so normal resting function hides low reserve. A challenge may then cause delayed recovery, disability or death."
             ]
           }
         ],
@@ -7555,7 +7555,7 @@
           {
             "title": "",
             "items": [
-              "Always use a low-reading thermometer and check thyroid-stimulating hormone for myxedema coma alongside sepsis, hypoglycemia, sedative drugs, malnutrition, and cold rooms.",
+              "Always use a low-reading thermometer. Check thyroid-stimulating hormone to exclude myxedema coma. Think also of sepsis, hypoglycemia, sedative drugs, malnutrition and cold rooms.",
               "Stages (degrees Celsius): 32 to 35 early, 28 to below 32 advanced, below 28 near death; electrocardiograms may show specific Osborn J waves."
             ]
           }
@@ -7630,7 +7630,7 @@
             "title": "",
             "items": [
               "Lower body water, glomerular filtration rate, and thirst magnify osmolality swings; vasopressin rises for hyperosmolality yet responds poorly to hypovolemia.",
-              "Syndrome of inappropriate antidiuretic hormone is commonest; chronic cases may seem quiet at 120 to 125, yet below 115 is virtually always symptomatic."
+              "Syndrome of inappropriate antidiuretic hormone is the commonest cause. A chronic case may seem quiet at 120 to 125, yet below 115 it virtually always causes symptoms."
             ]
           }
         ],
@@ -7726,7 +7726,7 @@
           {
             "title": "",
             "items": [
-              "Anticholinergics trigger altered cognition, dry mouth, constipation, and urinary retention, with proposed higher blood-brain permeability and lost muscarinic receptor upregulation with age.",
+              "Anticholinergics trigger altered cognition, dry mouth, constipation and urinary retention. One proposed reason is a more permeable blood-brain barrier in old age. Muscarinic receptors also lose their ability to be upregulated.",
               "Neuroleptics trigger rigidity, poverty of movement, and tardive dyskinesia while acute dystonia stays rare; early mobilization and exercise help even frail residents."
             ]
           }
@@ -14571,15 +14571,15 @@
     "69s": [
       {
         "title": "Older adult symptom burden",
-        "mnemonic": "Fatigue is first; final months flare",
+        "mnemonic": "Fatigue comes first, and symptoms flare in the final months.",
         "page": "1071",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screen symptoms routinely in comprehensive geriatric assessment: 28% had three or more (national study); a 10-item cohort averaged 3.7 (one-third five or more).",
+              "Screen for symptoms routinely in every comprehensive geriatric assessment. In a national study, 28% had three or more. With a 10-item tool, the average was 3.7 and one-third had five or more.",
               "In that cohort, fatigue (48%) led nonpain symptoms; in a 318-adult housecalls study, 43% reported severe burden from one or more symptoms.",
-              "Last year of life (754 adults): restricting symptoms stayed near 20% early, rising from 27% around five months to 57% in the final month."
+              "In 754 adults' last year of life, restricting symptoms stayed fairly constant at 20% at first. They rose from 27% about 5 months before death to 57% in the last month."
             ]
           }
         ],
@@ -14589,7 +14589,7 @@
       },
       {
         "title": "Symptoms by chronic disease",
-        "mnemonic": "Chest and Dementia gasp; Kidney and AIDS drag; Cancer aches",
+        "mnemonic": "Heart, lungs and dementia gasp, kidney disease and AIDS drag, and cancer aches.",
         "page": "1072",
         "groups": [
           {
@@ -14613,7 +14613,7 @@
       },
       {
         "title": "Symptom assessment tools",
-        "mnemonic": "Edmonton's Nine, Brief's Ten, Memorial's Many, Denmark's Dozens",
+        "mnemonic": "Edmonton's nine, Brief's ten, Memorial's many, Denmark's dozens.",
         "page": "1072",
         "groups": [
           {
@@ -14631,15 +14631,15 @@
       },
       {
         "title": "Fatigue prognosis and fatigability",
-        "mnemonic": "'Tired most' warns ten-year risk; Fatigability fixes fatigue to a task",
+        "mnemonic": "\"Tired most of the time\" predicts mortality. Fatigability ties fatigue to a task.",
         "page": "1072–1073",
         "groups": [
           {
             "title": "",
             "items": [
-              "Generalized fatigue: 5% to almost 70% by measure, population, time of day, and cut point; associated with decreased function and higher mortality.",
+              "Generalized fatigue ranges from 5% to almost 70% with the measure, the population, the time of day and the cut point. It is associated with decreased function and higher mortality.",
               "In 492 older primary care patients, \"Do you feel tired most of the time?\" identified a 1.5 to almost twofold higher 10-year mortality risk.",
-              "Brief Fatigue Inventory (9 items, past 24 hours) serves cancer; fatigability ties fatigue to a defined task (5-minute treadmill), harder in routine practice."
+              "The Brief Fatigue Inventory (9 items, past 24 hours) is used mainly in cancer. Fatigability ties fatigue to a defined task, such as a 5-minute treadmill test. It is harder to use in routine practice."
             ]
           }
         ],
@@ -14667,7 +14667,7 @@
       },
       {
         "title": "Fatigue management",
-        "mnemonic": "Train, Sleep, D3—Skip Protein, Hormones, and Racing Hearts",
+        "mnemonic": "Train, sleep and vitamin D3. Spare racing hearts the stimulants.",
         "page": "1071, 1073",
         "groups": [
           {
@@ -14685,7 +14685,7 @@
       },
       {
         "title": "Breathlessness mechanisms",
-        "mnemonic": "Patient beats pulse oximetry: Effort, Weakness, or Mismatch",
+        "mnemonic": "The patient beats the pulse oximeter. Think effort, weakness or mismatch.",
         "page": "1073",
         "groups": [
           {
@@ -14709,7 +14709,7 @@
       },
       {
         "title": "MRC breathlessness scale",
-        "mnemonic": "Strenuous, Slight hill, Slower, Short walk, Stay home—modified scale subtracts one",
+        "mnemonic": "Strenuous, slight hill, slower, short walk, stay home; the modified scale subtracts one.",
         "page": "1074",
         "groups": [
           {
@@ -14727,7 +14727,7 @@
       },
       {
         "title": "Nonpharmacologic dyspnea relief",
-        "mnemonic": "Fan your Face First-line: Purse, Pace, and Peace",
+        "mnemonic": "Fan the face first: purse, pace and peace.",
         "page": "1074",
         "groups": [
           {
@@ -14744,7 +14744,7 @@
       },
       {
         "title": "Oxygen and NIV",
-        "mnemonic": "Hypoxia wants Oxygen; Normal oxygen matches Air; Masks spare Morphine",
+        "mnemonic": "Hypoxia wants oxygen. Without it, air does as well.",
         "page": "1074",
         "groups": [
           {
@@ -14783,7 +14783,7 @@
       },
       {
         "title": "Opioids for breathlessness",
-        "mnemonic": "Cause first; in bad Kidneys, Morphine-3-glucuronide triggers Twitches and Touch-pain",
+        "mnemonic": "Treat the cause first. In bad kidneys, morphine-3-glucuronide brings twitches and pain on touch.",
         "page": "1074",
         "groups": [
           {
@@ -14801,7 +14801,7 @@
       },
       {
         "title": "Symptom prescribing cascades",
-        "mnemonic": "Cascade: One Drug Drags Another—Opioids Demand Laxatives",
+        "mnemonic": "A drug drags in another, and opioids demand laxatives.",
         "page": "1074–1075",
         "groups": [
           {
@@ -14825,7 +14825,7 @@
       },
       {
         "title": "Preference-sensitive symptom care",
-        "mnemonic": "Data are thin—let the patient rank Live, Function, Think, Comfort",
+        "mnemonic": "Data are thin, so let the patient rank living, function, thinking and comfort.",
         "page": "1075",
         "groups": [
           {
@@ -16659,15 +16659,15 @@
     "79s": [
       {
         "title": "Hypertension epidemiology",
-        "mnemonic": "Common with age, never normal—ten-five makes big risks dive.",
+        "mnemonic": "Common with age, but never normal. A 10/5 fall cuts the big risks.",
         "page": "1219–1220",
         "groups": [
           {
             "title": "",
             "items": [
-              "Systolic blood pressure (SBP) at least 110–115 mm Hg tops global preventable deaths; relative risk is 2.0–4.0 for heart, kidney, and cognitive disease.",
+              "A systolic blood pressure (SBP) of at least 110 to 115 mm Hg is the leading cause of preventable death worldwide. It also raises heart, kidney and cognitive disease with a relative risk of 2.0 to 4.0.",
               "A 10/5 mm Hg drop at age 65 is linked to up to 50% less heart failure, 40% stroke, 25% myocardial infarction, 10%–20% mortality.",
-              "Prevalence reaches 77% past 70 (Israel ≥65: 60% of women, 50% of men, position paper 2026); women pass men postmenopause; nearly 90% normotensive at 55 develop it within 20–25 years."
+              "Above age 70 the prevalence reaches 77%. In Israel, 60% of women and 50% of men aged 65 and older have it. After the menopause women pass men. Of people with normal pressure at 55, nearly 90% develop it over the next 20 to 25 years."
             ]
           }
         ],
@@ -16676,7 +16676,7 @@
       },
       {
         "title": "Systolic pressure primacy",
-        "mnemonic": "Systolic steals the show—higher bucket wins, and pulse pressure packs the punch.",
+        "mnemonic": "The higher category wins. Pulse pressure may outweigh both.",
         "page": "1220–1222",
         "groups": [
           {
@@ -16700,7 +16700,7 @@
       },
       {
         "title": "Vascular aging pathophysiology",
-        "mnemonic": "Stiff pipes, sleepy sensors, salty kidneys—and aldosterone ties the knot.",
+        "mnemonic": "Stiff pipes, sleepy sensors, salty kidneys.",
         "page": "1221–1222",
         "groups": [
           {
@@ -16716,14 +16716,14 @@
       },
       {
         "title": "Blood pressure measurement",
-        "mnemonic": "Never one cuff—nine over three, then stand up to see.",
+        "mnemonic": "Average nine readings from three visits. Then measure standing too.",
         "page": "1219, 1222",
         "groups": [
           {
             "title": "",
             "items": [
-              "Rest seated five minutes, feet on floor; never diagnose on one reading—up to one-third of treated trial entrants failed to meet entry BP criteria off drugs.",
-              "Measure supine and standing pressure every visit: ≥20 systolic or ≥10 diastolic mm Hg drop risks falls; SPRINT excluded standing <110 mm Hg."
+              "Rest seated 5 minutes, feet on the floor. Never diagnose on a single reading. In one trial, up to one-third of treated entrants no longer met the blood pressure entry criteria off drugs.",
+              "Measure supine and standing pressure at every visit. A fall of at least 20 mm Hg systolic or 10 mm Hg diastolic is postural hypotension. It raises the risk of falls. SPRINT excluded a standing systolic pressure below 110 mm Hg."
             ]
           }
         ],
@@ -16732,7 +16732,7 @@
       },
       {
         "title": "Secondary hypertension workup",
-        "mnemonic": "Sudden bottom jump? Think kidney pump—plus pills, snores, and rare adrenal.",
+        "mnemonic": "A sudden diastolic rise points to the renal arteries.",
         "page": "1222–1223",
         "groups": [
           {
@@ -16755,7 +16755,7 @@
       },
       {
         "title": "Landmark hypertension trials",
-        "mnemonic": "SHEP started, HYVET hit eighty, SPRINT broke one-twenty—even the frail won.",
+        "mnemonic": "SPRINT aimed below 120. Even the frailest gained.",
         "page": "1223–1224, 1227",
         "groups": [
           {
@@ -16779,13 +16779,13 @@
       },
       {
         "title": "Intensive BP benefit lag",
-        "mnemonic": "Two hundred before one hundred—wait three years to win one in a hundred.",
+        "mnemonic": "Treat 100 older people for about 3 years to prevent one event.",
         "groups": [
           {
             "title": "",
             "items": [
               "Across six trials (27,414 adults aged 60 or older), intensive systolic lowering cut major adverse cardiovascular events 21% (hazard ratio 0.79).",
-              "Time to benefit: 9.1 months prevents one event per 500 and 19.1 months one per 200 (corrected order).",
+              "It takes 9.1 months to prevent one event in 500 people. It takes 19.1 months to prevent one in 200.",
               "Intensive targets may suit >3-year life expectancy; harms may outweigh benefits <1 year, and below 120 (versus below 140 mm Hg) takes longer to pay off."
             ]
           }
@@ -16802,14 +16802,14 @@
       },
       {
         "title": "Blood pressure targets",
-        "mnemonic": "Stand to check weakness, ease to one-sixty, step down once steady.",
+        "mnemonic": "Weakness may mean postural hypotension. Once stable, try stepping down.",
         "page": "1220, 1223–1224",
         "groups": [
           {
             "title": "",
             "items": [
               "Exam: systolic below 130 from age 65, by judgment with heavy comorbidity; today's goals are looser in the very old and the frail.",
-              "Orthostatic hypotension may cause only weakness or fatigue; if seated <130 causes postural hypotension, consider targeting standing pressure.",
+              "Orthostatic hypotension may cause only weakness or fatigue; if a seated systolic below 130 causes postural hypotension, consider targeting standing pressure.",
               "Without acute organ damage, avoid rapid lowering (aim temporarily for 160 mm Hg); once stable, especially after lifestyle gains, consider monitored step-down or withdrawal."
             ]
           }
@@ -16826,7 +16826,7 @@
       },
       {
         "title": "Lifestyle therapy and TONE",
-        "mnemonic": "Six months of sweat and less salt cuts five each—and TONE cuts pills by thirty.",
+        "mnemonic": "Exercise and less salt each cut about 5 mm Hg.",
         "page": "1224–1225",
         "groups": [
           {
@@ -16849,7 +16849,7 @@
       },
       {
         "title": "Starting antihypertensive therapy",
-        "mnemonic": "Start low, go slow, once a day—two for stage two, skip central and beta.",
+        "mnemonic": "Start low and go slow. Stage 2 needs at least two drugs.",
         "page": "1224–1225",
         "groups": [
           {
@@ -16891,7 +16891,7 @@
             "items": [
               "Thiazides cut systolic pressure best, improve bone density (osteoporosis favors them); hypokalemia, hyponatremia, gout, glucose intolerance, and urinary frequency are uncommon at low doses.",
               "Hazzard prefers longer-acting chlorthalidone, though a 2022 trial found no fewer events than hydrochlorothiazide (hazard ratio 1.04) and more hypokalemia (6.0% versus 4.4%).",
-              "Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers suit diabetes, proteinuria, heart failure (no metabolic effects; cough enzyme-inhibitor only); spironolactone helps resistant hypertension—watch hyperkalemia."
+              "Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers suit diabetes and heart failure. They reduce proteinuria. They have no metabolic effects. The troublesome cough comes from the ACE inhibitor. Spironolactone helps resistant hypertension. Some patients on it develop hyperkalemia."
             ]
           }
         ],
@@ -16917,7 +16917,7 @@
       },
       {
         "title": "Calcium channel and adrenergic blockers",
-        "mnemonic": "Ankle puff or sluggish gut; beta needs heart disease, alpha doubles failure.",
+        "mnemonic": "Beta-blockers are for heart disease. Alpha-blockers double heart failure admissions.",
         "page": "1225–1226",
         "groups": [
           {
@@ -16961,14 +16961,14 @@
       },
       {
         "title": "Israeli hypertension guidelines",
-        "mnemonic": "Function beats birthday: fit eighty joins seventy on two drugs; frail eighty starts one slow.",
+        "mnemonic": "Go by function, not by age: the independent old are treated like the young old.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ages 65–79 (or independent 80+ without dementia): start at 140/90 clinic (135/85 home) with combination therapy, targeting below 130/80 if tolerated without dropping below 120/60.",
-              "At 80+ without kidney, heart, or stroke disease, start monotherapy at systolic 160+ (140–160 by frailty); aim 140–150, then 130–139 if tolerated, watching diastolic below 60.",
-              "Stratify by activities of daily living: partial dependence starts above 160 and aims 140–150; marked dependence with cognitive decline is individualized; dementia aims about 140–150/70–80 with standing checks."
+              "From 65 to 79, start treatment at 140/90 in the clinic or 135/85 at home. An older person who is independent and has no dementia is treated the same way. Aim below 130/80 if it is tolerated, but not below 120/60. Start with a combination of drugs.",
+              "From age 80, treatment starts at a systolic pressure of 160. This holds without kidney or heart disease or an earlier stroke. Start with one drug. Aim first for 140 to 150. Then 130 to 139 may follow if tolerated, with care when the diastolic is below 60.",
+              "With partial dependence in daily activities, start above 160. Aim for 140 to 150. With marked dependence and cognitive decline, decide for each patient. In dementia aim for about 140–150/70–80, and check the standing pressure."
             ]
           }
         ],
@@ -18409,7 +18409,7 @@
     "85s": [
       {
         "title": "Aging esophagus and GERD",
-        "mnemonic": "Presbyesophagus: Weak Gate, Slow Clear, Burn-or-Relax Pills",
+        "mnemonic": "Presbyesophagus: a weak gate, slow clearing, and pills that burn or relax.",
         "page": "1315–1316, 1318",
         "groups": [
           {
@@ -18433,7 +18433,7 @@
       },
       {
         "title": "Atypical geriatric esophagitis",
-        "mnemonic": "Older Esophagitis: Numb to Burn, Loud with Alarms",
+        "mnemonic": "Older esophagitis: numb to the burn, loud with alarm signs.",
         "page": "1316–1318",
         "groups": [
           {
@@ -18457,7 +18457,7 @@
       },
       {
         "title": "GERD diagnostic workup",
-        "mnemonic": "Scope Before Acid Trials; Length Grades Mild, Circumference Severe",
+        "mnemonic": "Scope before any acid trial. Break length grades the mild, circumference the severe.",
         "page": "1315, 1317–1318",
         "groups": [
           {
@@ -18474,7 +18474,7 @@
       },
       {
         "title": "GERD treatment and maintenance",
-        "mnemonic": "Prokinetics Flop, Acid Blockers Heal; Quit Maintenance, Invite Relapse",
+        "mnemonic": "Prokinetics flop and acid blockers heal. Stopping maintenance invites relapse.",
         "page": "1318–1322, 1324",
         "groups": [
           {
@@ -18491,7 +18491,7 @@
       },
       {
         "title": "Long-term PPI risks",
-        "mnemonic": "Acid Blockers: Gut and Bone Risks, Safe Lungs, Clopidogrel Clash",
+        "mnemonic": "Acid blockers carry a risk for bone and gut. They clash with clopidogrel.",
         "page": "1316, 1322–1324",
         "groups": [
           {
@@ -18521,13 +18521,13 @@
       },
       {
         "title": "Peptic ulcer disease",
-        "mnemonic": "Bug, Drug, or Shrug: Quiet Ulcers Need Rim-and-Bed Biopsy",
+        "mnemonic": "Bug, drug or shrug. A quiet gastric ulcer needs a biopsy of its rim and bed.",
         "page": "1324–1327",
         "groups": [
           {
             "title": "",
             "items": [
-              "Bug, drug, or neither: H. pylori about 70%; NSAIDs or aspirin 25% duodenal, 40% gastric; neither 20%.",
+              "H. pylori is found in about 70% of older ulcer patients. NSAIDs or aspirin are linked to 25% of duodenal and 40% of gastric ulcers. About 20% have neither.",
               "Pain is often vague; bleeding or stenosis may be the first sign.",
               "Scope new abdominal symptoms; biopsy center and rim of every gastric ulcer."
             ]
@@ -18538,7 +18538,7 @@
       },
       {
         "title": "Helicobacter pylori testing",
-        "mnemonic": "Acid Pills Push Pylori Up: Biopsy Two Sites, Never Trust Serology",
+        "mnemonic": "Acid pills push pylori up. Never trust serology.",
         "page": "1315, 1327–1328",
         "groups": [
           {
@@ -18555,7 +18555,7 @@
       },
       {
         "title": "Helicobacter pylori eradication",
-        "mnemonic": "Old Seven-Day Triple Yields to Fourteen-Day Bismuth Quadruple",
+        "mnemonic": "The old triple ran for 7 days. Now it is bismuth quadruple for 14 days.",
         "page": "1328–1329",
         "groups": [
           {
@@ -18572,7 +18572,7 @@
       },
       {
         "title": "NSAID ulcer prophylaxis",
-        "mnemonic": "Three to Shield One: Solo Steroid or Anticoagulant Goes Bare",
+        "mnemonic": "The number needed to treat is 3. A steroid or an anticoagulant alone needs no shield.",
         "page": "1329–1331",
         "groups": [
           {
@@ -18589,13 +18589,13 @@
       },
       {
         "title": "Upper GI bleeding presentation",
-        "mnemonic": "Above Treitz: Faint or Fog; Half in Cirrhosis Aren't Varices",
+        "mnemonic": "A bleed may show as a faint or fog. Cirrhosis does not prove varices.",
         "page": "1331–1332",
         "groups": [
           {
             "title": "",
             "items": [
-              "Bleeding above the ligament of Treitz; posterior duodenal ulcers erode the gastroduodenal artery.",
+              "Upper GI bleeding starts above the ligament of Treitz. Posterior duodenal ulcers erode the gastroduodenal artery.",
               "Older patients may first show syncope, angina, stroke, falls, or delirium.",
               "Cirrhosis does not prove varices; newer oral anticoagulant (NOAC) ulcer bleeds carry up to 12% mortality."
             ]
@@ -18606,14 +18606,14 @@
       },
       {
         "title": "Ulcer bleeding management",
-        "mnemonic": "Fill First, Scope Soon, Bolus-Drip High Risk; Spurt Bleeds Half Again",
+        "mnemonic": "Fill first. Scope soon.",
         "page": "1331, 1333–1334",
         "groups": [
           {
             "title": "",
             "items": [
-              "Resuscitate before endoscopy; the exam transfuses at 8 g/dL or less, today's threshold is lower.",
-              "Spurting, oozing, or visible vessel: high risk; clean base: low risk; no routine second look.",
+              "Resuscitate before endoscopy. The exam transfuses at 8 g/dL or less. Today's threshold is lower.",
+              "Spurting, oozing or a visible vessel means high risk. A clean base means low risk. A routine second look is not recommended.",
               "Hazzard reverses dabigatran with idarucizumab; current guidance avoids routine reversal."
             ]
           }
@@ -18623,7 +18623,7 @@
       },
       {
         "title": "Variceal bleeding care",
-        "mnemonic": "Varices Above Twelve: Vasoactive Now, Band Not Inject; Beta-Blockers Prevent",
+        "mnemonic": "Varices get a vasoactive drug at once. Band, do not inject.",
         "page": "1332–1335",
         "groups": [
           {
@@ -18640,13 +18640,13 @@
       },
       {
         "title": "UGIB prognostic scores",
-        "mnemonic": "Blatchford Before, Rockall After, Index for Frailty; Restart Heart Aspirin Fast",
+        "mnemonic": "Blatchford before the scope. Rockall after it.",
         "page": "1334–1335",
         "groups": [
           {
             "title": "",
             "items": [
-              "Blatchford before endoscopy (transfusion or intervention); Rockall after (rebleeding and death).",
+              "Before endoscopy, Blatchford predicts the need for transfusion or intervention. After it, Rockall predicts rebleeding and death.",
               "The Multidimensional Prognostic Index averages eight geriatric domains.",
               "Restart secondary-prevention aspirin with a PPI; stop primary-prevention aspirin."
             ]
@@ -18657,15 +18657,15 @@
       },
       {
         "title": "Autoimmune atrophic gastritis",
-        "mnemonic": "Dry Stomach, Wrong Acid Pill: Lose Acid and Intrinsic, Scope and Shot",
+        "mnemonic": "Acid and intrinsic factor are both lost. Give the shot.",
         "page": "1335",
         "groups": [
           {
             "title": "",
             "items": [
-              "Women 3:1; behind 20%–30% of refractory iron or vitamin B12 deficiency.",
+              "Women are affected three times as often as men. The disease is found in about 20% to 30% of refractory iron or vitamin B12 deficiency.",
               "Achlorhydria makes the reflux nonacid, so PPIs are wrong; intrinsic-factor antibodies cause pernicious anemia.",
-              "Biopsy the corpus; exclude thyroiditis and diabetes; give parenteral vitamin B12."
+              "Biopsy the corpus. Exclude thyroiditis and diabetes, and give parenteral vitamin B12."
             ]
           }
         ],
@@ -19969,7 +19969,7 @@
     "92s": [
       {
         "title": "GI trial evidence",
-        "mnemonic": "Trials Skew Young — Match Care to Reserve",
+        "mnemonic": "Trials skew young, so match care to reserve.",
         "page": "1435–1436",
         "groups": [
           {
@@ -19985,7 +19985,7 @@
       },
       {
         "title": "Colorectal cancer presentation",
-        "mnemonic": "Old Colon Goes Right and Acute",
+        "mnemonic": "The old colon goes right and presents acutely.",
         "page": "1437–1438",
         "groups": [
           {
@@ -20014,14 +20014,14 @@
       },
       {
         "title": "Colorectal screening tests",
-        "mnemonic": "Scope High, Stool True, Skip Septin",
+        "mnemonic": "Colonoscopy sees high. Skip septin 9.",
         "page": "1439",
         "groups": [
           {
             "title": "",
             "items": [
               "Colonoscopy (50% lower CRC incidence) sees proximal tumors that sigmoidoscopy misses, at the cost of more perforation and bleeding.",
-              "Stool DNA is more sensitive than fecal immunochemical testing (92.3% vs 73.8%) but not advised at 85+; skip septin 9."
+              "Stool DNA is more sensitive than fecal immunochemical testing (92.3% against 73.8%). It is not advised at 85 or older. Skip septin 9."
             ]
           }
         ],
@@ -20031,7 +20031,7 @@
       },
       {
         "title": "Stopping colorectal screening",
-        "mnemonic": "Polyp Clock Beats Birthday Clock",
+        "mnemonic": "The polyp clock beats the birthday clock.",
         "page": "1439–1440",
         "groups": [
           {
@@ -20047,7 +20047,7 @@
       },
       {
         "title": "Localized colorectal surgery",
-        "mnemonic": "Twelve Nodes, Big Centers, Small Scopes",
+        "mnemonic": "Twelve nodes, big centers, small scopes.",
         "page": "1436, 1440",
         "groups": [
           {
@@ -20071,7 +20071,7 @@
       },
       {
         "title": "Adjuvant colorectal therapy",
-        "mnemonic": "Fluorouracil Holds, Oxaliplatin Trips",
+        "mnemonic": "Fluorouracil keeps its benefit, and oxaliplatin trips the patient.",
         "page": "1440–1442",
         "groups": [
           {
@@ -20087,7 +20087,7 @@
       },
       {
         "title": "Metastatic CRC chemo",
-        "mnemonic": "Block, Bleed, or Oligo-Cure; Chemo Matches, Toxicity's More",
+        "mnemonic": "Remove the primary only for a block, a bleed or a cure.",
         "page": "1442–1443",
         "groups": [
           {
@@ -20104,7 +20104,7 @@
       },
       {
         "title": "CRC biologics and MSI",
-        "mnemonic": "Bevacizumab Clots, Rash Cheers, Mismatch Clears",
+        "mnemonic": "Bevacizumab clots. An early rash is good news.",
         "page": "1443–1445",
         "groups": [
           {
@@ -20120,7 +20120,7 @@
       },
       {
         "title": "Resectable pancreatic cancer",
-        "mnemonic": "Test Tissue, Test Genes, Cut to Cure",
+        "mnemonic": "Test the tissue, test the genes, and cut to cure.",
         "page": "1445",
         "groups": [
           {
@@ -20143,15 +20143,15 @@
       },
       {
         "title": "Advanced pancreatic therapy",
-        "mnemonic": "Gentle Gemcitabine, Fierce Four, Olaparib Pauses",
+        "mnemonic": "Gemcitabine is gentle and FOLFIRINOX is fierce. Olaparib delays progression.",
         "page": "1445–1446",
         "groups": [
           {
             "title": "",
             "items": [
-              "Gemcitabine suits less fit adults (survival 5 to 7 months; can raise liver enzymes, rarely hemolytic uremic syndrome); erlotinib adds no benefit at 65+.",
-              "FOLFIRINOX (folinic acid, fluorouracil, irinotecan, oxaliplatin) reaches 11.1 vs 6.8 months (febrile neutropenia, neuropathy); gemcitabine plus albumin-bound paclitaxel reaches 8.5 vs 6.7 months.",
-              "Maintenance olaparib for germline breast cancer gene (BRCA) extends progression-free survival (7.4 vs 3.8 months), not overall survival; palliate with stents, lipase, celiac neurolysis."
+              "Gemcitabine suits less fit adults, with median survival of 5 to 7 months. It can raise liver enzymes and rarely causes hemolytic uremic syndrome. Erlotinib adds no benefit at 65 or older.",
+              "FOLFIRINOX (folinic acid, fluorouracil, irinotecan, oxaliplatin) reaches a median survival of 11.1 months, against 6.8 with gemcitabine. It brings febrile neutropenia and neuropathy. Gemcitabine plus albumin-bound paclitaxel reaches 8.5 months, against 6.7 with gemcitabine.",
+              "In germline breast cancer gene (BRCA) disease, maintenance olaparib extends progression-free survival (7.4 months against 3.8). It did not extend overall survival. Palliate with stents, lipase and celiac plexus neurolysis."
             ]
           }
         ],
@@ -20167,7 +20167,7 @@
       },
       {
         "title": "Gastric cancer management",
-        "mnemonic": "Surgery Cures, Chemo Endures, Kidneys Guard Platinum",
+        "mnemonic": "Surgery cures, chemotherapy holds, and the kidneys guard the platinum dose.",
         "page": "1446–1447",
         "groups": [
           {
@@ -20184,7 +20184,7 @@
       },
       {
         "title": "HCC local therapy",
-        "mnemonic": "Embolize Equal at Seventy-Five; Frailty Gates Surgery",
+        "mnemonic": "Embolization works as well at 75, and frailty decides on surgery.",
         "page": "1448",
         "groups": [
           {
@@ -20208,13 +20208,13 @@
       },
       {
         "title": "HCC systemic therapy",
-        "mnemonic": "Sore Hands on Sorafenib, Lifted Pressure on Lenvatinib",
+        "mnemonic": "Sore hands on sorafenib, high blood pressure on lenvatinib.",
         "page": "1448–1449",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cytotoxic chemotherapy adds little in advanced hepatocellular carcinoma (HCC); textbook targeted options are sorafenib (10.7 vs 7.9 months in Child-Pugh A) or lenvatinib.",
+              "Cytotoxic chemotherapy adds little in advanced hepatocellular carcinoma (HCC); textbook targeted options are sorafenib (10.7 months against 7.9 with placebo in Child-Pugh A) or lenvatinib.",
               "In older adults, sorafenib appears to cause more hand-foot syndrome and lenvatinib more hypertension; second-line options include regorafenib and cabozantinib."
             ]
           }
@@ -20231,7 +20231,7 @@
       },
       {
         "title": "Esophageal cancer",
-        "mnemonic": "Complications Cut Survival, Not Age Alone",
+        "mnemonic": "Age alone does not bar surgery, but complications rise.",
         "page": "1449–1450",
         "groups": [
           {
@@ -20254,7 +20254,7 @@
       },
       {
         "title": "Biliary and anal cancers",
-        "mnemonic": "Safe Scope at 90; Save the Sphincter, Guard the Pelvis",
+        "mnemonic": "A safe scope at 90. Save the sphincter and guard the pelvis.",
         "page": "1450–1451",
         "groups": [
           {
@@ -20271,7 +20271,7 @@
       },
       {
         "title": "GI cancer NGS",
-        "mnemonic": "Germline Warns Kin, Somatic Picks Drugs",
+        "mnemonic": "Germline results warn the family, and somatic results pick the drugs.",
         "page": "1451–1452",
         "groups": [
           {
@@ -23554,7 +23554,7 @@
     "107s": [
       {
         "title": "Older adult HIV",
-        "mnemonic": "U = U: Undetectable means Untransmittable, yet HIV still ages.",
+        "mnemonic": "Undetectable means untransmittable, yet the person still ages with HIV.",
         "page": "1719–1720",
         "groups": [
           {
@@ -23586,7 +23586,7 @@
       },
       {
         "title": "Immediate ART initiation",
-        "mnemonic": "ART = ASAP, Any count, Add exercise.",
+        "mnemonic": "ART as soon as possible, at any count, and add exercise.",
         "page": "1720–1721",
         "groups": [
           {
@@ -23602,13 +23602,13 @@
       },
       {
         "title": "Accelerated HIV aging",
-        "mnemonic": "Accelerated = Earlier; Accentuated = Amplified — manage aging with the six M's.",
+        "mnemonic": "Accelerated means earlier and accentuated means amplified. Manage aging with the 6 M's.",
         "page": "1721–1722, 1724",
         "groups": [
           {
             "title": "",
             "items": [
-              "Accelerated = earlier (bone loss, falls, frailty, some cancers), so screen earlier; accentuated = more often (cardiovascular disease), so watch harder.",
+              "Accelerated means earlier (bone loss, falls, frailty, some cancers), so screen earlier. Accentuated means more often (cardiovascular disease), so watch harder.",
               "Six M's: Mind, Multimorbidity, Medications, Mobility, Matters most, plus Modifiable."
             ]
           }
@@ -23651,7 +23651,7 @@
       },
       {
         "title": "Herpes zoster transmission",
-        "mnemonic": "Zoster wakes Within — naive contacts catch chickenpox, never zoster.",
+        "mnemonic": "Zoster wakes from within. Naive contacts catch chickenpox, never zoster.",
         "page": "1724–1726",
         "groups": [
           {
@@ -23674,7 +23674,7 @@
       },
       {
         "title": "Zoster presentation and complications",
-        "mnemonic": "Nerve first, Rash next — V1 threatens eye and stroke; ear-plus-palsy screams zoster.",
+        "mnemonic": "Nerve first, rash next. Zoster near the eye raises stroke risk.",
         "page": "1726–1727",
         "groups": [
           {
@@ -23756,7 +23756,7 @@
       },
       {
         "title": "Shingrix vaccine efficacy",
-        "mnemonic": "Zero live virus, Ninety-plus protection — even past seventy and frail.",
+        "mnemonic": "No live virus, and 91% protection at 70 or older. The frail keep it too.",
         "page": "1728–1729",
         "groups": [
           {

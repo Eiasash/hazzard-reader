@@ -59,7 +59,7 @@ As **educators**, social workers translate unfamiliar medical processes (<a href
 
 - Caregiving and stress management
 - Physical and mental health
-- End-of-life topics: dying, pain control, grief stages, and hospice burial options
+- In hospice, end-of-life topics are dying, pain control, the stages of grief, and options for burial services
 
 On interdisciplinary teams, social workers share cultural and personal context with physicians and nurses. This context makes care more efficient. As **discharge planners**, they design practical post-facility plans. They arrange transport, meal delivery, home care, and home safety assessments.
 
@@ -153,7 +153,7 @@ Hospital social workers practice across every unit, from emergency departments t
 - Chronic illness coping, disability adjustment, and treatment adherence
 - Crisis management, end-of-life decisions, and long-term care planning
 - Mental health needs: depression, substance misuse, cognitive deficits, and suicide prevention
-- Cultural, linguistic, sexual, ethnic, and religious diversity affirmation
+- Affirming diversity of culture, language, sexuality, ethnicity, and religion.
 - Team advocacy and required abuse documentation or reporting
 
 Acute hospital stays are short. Priorities therefore center on **high-risk screening, brief counseling, bereavement support, discharge planning, referral, follow-up, and emergency on-call coverage**. Patients reach social work via screening, team meetings, clinician referrals, or patient and family requests. Having a social worker present when serious news is delivered can ease shock, support decision-making, and clarify options.
@@ -177,7 +177,7 @@ Hospice and palliative social workers practice across hospitals, nursing homes, 
 | **General inpatient care** | Inpatient intensive symptom control | Aggressive pain control, uncontrolled nausea or vomiting, or severe dyspnea unsafe outside inpatient care |
 | **Hospice home (residence)** | Similar entry criteria to general inpatient care | Patients very near the end of life |
 
-Hospice social workers act as liaisons, educators, mediators, advocates, brokers, and counselors. They assess palliative readiness and address psychological, spiritual, financial, and cultural needs. They also help complete advance directives, last wishes, and funeral plans. Care continues after death through **bereavement support**, including individual counseling, support groups, children's grief camps, and memorial ceremonies.
+Hospice social workers act as liaisons, educators, mediators, advocates, brokers, and counselors. They assess readiness for palliative care. They address psychological, spiritual, financial, and cultural needs. They also help complete advance directives, last wishes, and funeral plans. Care continues after death through **bereavement support**, including individual counseling, support groups, children's grief camps, and memorial ceremonies.
 
 Early involvement matters because family caregivers often face major financial and work disruption.
 
@@ -222,15 +222,15 @@ One practical check cuts across barriers. Ask whom the patient would actually ca
 
 LGBT older adults often form an invisible population shaped by lifetime discrimination. Many grew up when nonconformity risked job loss, involuntary hospitalization, loss of parental rights, or criminal punishment. Fear of biased care leads many to **return to the "closet"** in long-term care. Others hide their identity from clinicians or delay care until a crisis.
 
-Discrimination and delayed care drive **higher rates of disability, mental distress, excessive drinking, and poorer physical health**. Intersecting marginalized identities further compound lifetime discrimination. Combined stigma lowers vitality, mobility, sleep satisfaction, daily function, and pain control.
+Discrimination and delayed care drive **higher rates of disability, mental distress, excessive drinking, and poorer physical health**. Intersecting marginalized identities further compound lifetime discrimination. In one study, African-American LGBT older adults had more lifetime LGBT-related discrimination than White ones. It was linked to worse health-related quality of life, including vitality, mobility, pain, sleep satisfaction, daily activities, and work capacity.
 
-**Transgender older adults** carry higher risks of poor physical health, disability, depression, and stress than cisgender peers. They also report high healthcare discrimination, coverage barriers to gender-affirming care, legal ambiguity, and clinician care refusals.
+**Transgender older adults** carry higher risks of poor physical health, disability, depression, and stress than cisgender peers. They also report particularly high rates of discrimination in health care. Many meet insurance barriers to gender-affirming care. For LGBT older adults generally, unclear laws often limit access. Some providers have refused them care.
 
 Many LGBT older adults sustain resilient informal caregiving networks of partners and similar-age friends, called chosen family. Narrow family histories often miss these supports. Ask privately which relationships matter and whom the patient wants involved. Protect confidentiality rigorously, and connect clients to inclusive clinicians, welcoming facilities, and legal professionals.
 
 ### Older adults living with human immunodeficiency virus
 
-Older adults encounter human immunodeficiency virus and acquired immunodeficiency syndrome (**HIV/AIDS**) as patients or caregivers. Transmission risks match younger adults, with particularly high rates among LGBT older adults and marginalized transgender groups. Many newly diagnosed older adults are "late testers" who lived with undiagnosed HIV for years. Late diagnosis brings immediate medical and psychosocial challenges.
+Older adults encounter human immunodeficiency virus and acquired immunodeficiency syndrome (**HIV/AIDS**) as patients or caregivers. Their risk factors are the same as in younger people. Rates are particularly high in LGBT older adults and transgender people of color. Many newly diagnosed older adults are "late testers" who lived with undiagnosed HIV for years. Late diagnosis brings immediate medical and psychosocial challenges.
 
 Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Because late-diagnosed older adults face immediate clinical challenges, clinicians should avoid overlooking sexual health in older patients. Social workers help identify older HIV/AIDS patients, educate patients, strengthen medical and informal care, and coordinate respite, home health, hospice, counseling, and financial aid.
 
@@ -249,7 +249,7 @@ Elder mistreatment frequently comes to light in healthcare settings. Hazzard rep
 | **Neglect (and self-neglect)** | Pressure wounds, poor medical care access, inadequate nutrition, poor hygiene, and unsanitary housing; includes self-neglect, caregiver neglect, or institutional negligence |
 | **Physical abuse** | Abrasions, contusions, fractures, or lacerations suggesting intentional harm; risk is especially high when **firearms** are present |
 | **Psychological abuse** | Fear, distrust, or withdrawal around specific caregivers; the abuser is typically well known to the victim |
-| **Financial exploitation** | Sudden unexplained financial difficulty or unexpected asset transfers; alongside identity theft, harder to detect in clinic and complicated by lost capacity |
+| **Financial exploitation** | Sudden unexplained money trouble, or unexpected transfers of property. Like identity theft, it is harder to detect in health care settings. It can be more complicated when the victim lacks capacity. |
 | **Sexual abuse** | Contusions on the breasts or genital area, or unexplained vaginal or anal bleeding; uncommon, but causes severe physical and psychological harm |
 
 A single red flag prompts structured evaluation without prematurely assigning intent. Disability, poverty, caregiver overload, self-neglect, and deliberate harm produce overlapping signs. Document objective findings, clarify needed help, and **interview the older adult alone** free of intimidation. Detection may take several contacts, and complaints from cognitively impaired adults require serious attention.
@@ -293,11 +293,11 @@ Anxiety and depression are the most common mental health conditions in older adu
 
 | Condition | Prevalence and risk factors | Key clinical and social work notes |
 | --- | --- | --- |
-| **Depression** | **5%** overall (up to **44%** if homebound or isolated); risks: poverty, poor health, prior depression, low cognition, spousal loss | Older adults endorse more cognitive and affective concerns; previously treated patients tend to respond better |
-| **Anxiety** | **~5%**; risks: overlaps depression, strong link to early-life experiences; high depression comorbidity | Often presents as "problems with nerves," restlessness, or difficulty concentrating |
-| **Bipolar disorder (I and II)** | **<1%**; risks: family history, high stress, substance misuse | Untreated illness worsens with age; often coexists with anxiety and substance use; **older men, especially untreated, face high suicide risk** |
-| **Schizophrenia** | **~1%**; risks: family history, birth complications, early substance misuse; onset usually ages 20s–30s (rare after **40**) | Late-onset disease is believed to be more common in women, with milder positive symptoms and less impairment; depression and substance misuse are common |
-| **Intellectual disabilities and autism spectrum disorder** | Childhood onset; risks: family history, birth complications, maternal health or age; prevalence hard to estimate | May remain undiagnosed in functionally independent adults (especially autism); focus on community linkage, advocate support, and medical monitoring |
+| **Depression** | **5%** overall, and up to **44%** in some groups, such as homebound and isolated people. Risks: poverty, poor health, earlier depression, low cognitive function, and loss of a spouse. | Older adults more often report cognitive and affective concerns. Those treated before tend to respond better. |
+| **Anxiety** | About **5%**. Risks are like those of depression, with a strong link to early-life experiences. It very often occurs with depression. | Often presents as "problems with nerves," restlessness, or difficulty concentrating. |
+| **Bipolar disorder (I and II)** | Under **1%**. Risks: family history, high stress, and substance misuse. | Untreated illness tends to worsen with age. Anxiety and substance use disorders very often occur with it. **Older men, especially if untreated, are at especially high risk for suicide.** |
+| **Schizophrenia** | About **1%**. Risks: family history, complications at birth, and early substance misuse. It is usually first diagnosed in the 20s and 30s. A first diagnosis after age **40** is rare. | Late-onset disease is believed to be more common in women, with milder positive symptoms. Late-onset patients generally have less impairment. Depression and substance misuse are common. |
+| **Intellectual disabilities and autism spectrum disorder** | Starts in childhood. Risks: family history, birth complications, and parents' health and behavior. For autism, also an older mother. Prevalence is hard to estimate. | Independent adults may be undiagnosed, especially with autism. Link to community services, involve family and advocates, and monitor health closely. |
 
 ```chart
 type: bar
@@ -342,14 +342,14 @@ Gerontologically trained social workers are integral to interprofessional geriat
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 80% | Patients who wish to die at home, the setting most hospice patients prefer | — |
-| 24 hours | Hospice nursing access in long-term care (LTC) facilities, without 1:1 bedside care | — |
-| ~7% (>65 years) | Dementia prevalence; high cognitive reserve can mask decline | — |
-| 5% (up to 44%) | Depression overall (5%); up to 44% in some homebound or socially isolated older adults | — |
-| ~5% | Anxiety prevalence; high comorbidity with depression | — |
-| ~4% | Substance use disorders; rising alcohol and prescription misuse | — |
-| ~1% / >40 years | Schizophrenia prevalence (~1%); initial diagnosis is rare after age 40 | — |
-| <1% | Bipolar I/II prevalence; high suicide risk in older men, especially if untreated | — |
+| 80% | Patients who say they wish to die at home. It is the preferred setting for most. |
+| Round the clock | Skilled nursing facilities and some assisted-living facilities offer nurses round the clock, but no 1:1 care. |
+| About 7% (over 65) | How common dementia is after that age. High cognitive reserve can mask the decline. |
+| 5% (up to 44%) | Depression affects 5% overall, but up to 44% in some groups, such as homebound and socially isolated older adults. |
+| About 5% | How common anxiety is. It very often occurs with depression. |
+| About 4% | How common substance use disorders are. Misuse of alcohol and prescription drugs is rising. |
+| About 1% | How common schizophrenia is. A first diagnosis after age 40 is rare. |
+| Under 1% | How common bipolar disorder (I and II) is. Older men with it, especially if untreated, are at especially high risk for suicide. |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 
