@@ -78560,7 +78560,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Keep metformin withheld because kidney function has worsened since contrast exposure. Her creatinine rose from 1.2 to 1.8 mg/dL in two days.**\n\n**A. Withhold it until kidney function recovers.** A creatinine rise of at least 0.3 mg/dL within 48 hours meets a criterion for acute kidney injury. Metformin could accumulate and cause lactic acidosis, so it stays off until recovery.\n**B. Resume it at a reduced dose.** A reduced dose suits a stable eGFR between 30 and 45. It would be right if creatinine were still 1.2 mg/dL.\n**C. Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged. Her creatinine has risen.\n**D. Switch permanently to linagliptin.** A permanent change fits an eGFR that stays below 30. It would be right if her kidney function had not recovered after three months.\n\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8.",
+    "explanation": "**Keep metformin withheld because kidney function has worsened since contrast exposure. Her creatinine rose from 1.2 to 1.8 mg/dL in two days.**\n\n**A. Withhold it until kidney function recovers.** A creatinine rise of at least 0.3 mg/dL within 48 hours meets a criterion for acute kidney injury. Metformin could accumulate and cause lactic acidosis, so it stays off until recovery.\n**B. Resume it at a reduced dose.** At an eGFR of 30 to 44 the maximum of metformin is 1000 mg a day. A reduced dose would be right if her creatinine were still 1.2 mg/dL and she had been taking more than that.\n**C. Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged and the dose is within the limit for her eGFR. Her creatinine has risen.\n**D. Switch permanently to linagliptin.** A permanent change fits an eGFR that stays below 30. It would be right if her kidney function had not recovered after three months.\n\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576, Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8, and European Medicines Agency, metformin product information, 2016, PDF p. 3.",
     "ref": "Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8",
     "images": [],
     "topic": 8,
@@ -78589,14 +78589,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Resume it at a reduced dose.** A reduced dose suits a stable eGFR between 30 and 45. It would be right if creatinine were still 1.2 mg/dL."
+          "body": ". Resume it at a reduced dose.** At an eGFR of 30 to 44 the maximum of metformin is 1000 mg a day. A reduced dose would be right if her creatinine were still 1.2 mg/dL and she had been taking more than that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged. Her creatinine has risen."
+          "body": ". Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged and the dose is within the limit for her eGFR. Her creatinine has risen."
         }
       ],
       [
@@ -78632,7 +78632,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8."
+        "text": "\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576, Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8, and European Medicines Agency, metformin product information, 2016, PDF p. 3."
       }
     ],
     "content_changed": true
@@ -202726,7 +202726,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Sodium–glucose cotransporter inhibitors slow kidney disease progression. The other credited option, glucagon-like peptide (GLP-1) agonists, can reduce cardiovascular events, which differs from relieving heart failure symptoms.**\n\n**A. משפחת GLP1 להורדת תסמיני אי-ספיקת לב.** This choice received credit on appeal. The benefit relevant to his coronary disease and prior stroke is fewer cardiovascular events, which differs from relief of heart failure symptoms.\n**B. משפחת מעכבי SGLT2 לצורך הגנה כלייתית.** These drugs slow kidney disease progression. His filtration rate of 45 is above the current threshold of 20 for patients with diabetes and chronic kidney disease.\n**C. METFORMIN כמניעה שניונית לשבץ.** Metformin is used to lower glucose, which is a different indication from specifically preventing another stroke.\n**D. משפחת DPP4 למחלת לב איסכמית.** Outcome trials established the cardiovascular safety of dipeptidyl peptidase (DPP-4) inhibitors rather than a reduction in coronary events. These once-daily drugs fit a patient who needs a modest reduction of hemoglobin A1C rather than protection of the heart.\n\nTrap: Metformin may be the initial glucose-lowering drug, but the question asks for a specific benefit after a prior stroke.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Kidney protection with a sodium–glucose cotransporter 2 inhibitor directly applies here. Reducing cardiovascular events with semaglutide is a different outcome from relieving heart failure symptoms, which are not reported here. Hazzard says that use of these inhibitors when the eGFR is 30 to 60 varies with the specific product but may be best avoided until more data are available.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, 1576, 1579–1580, Table 99-11; Marso and colleagues, New England Journal of Medicine 2016, pp. 1834–1844; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease, Kidney International 2024, Supplement 4S, p. S214.",
+    "explanation": "**An SGLT2 inhibitor protects his kidneys, and some glucagon-like peptide (GLP-1) agonists lower the risk of another cardiovascular event. Metformin and a dipeptidyl peptidase (DPP-4) inhibitor mainly lower his glucose.**\n\n**A. משפחת GLP1 להורדת תסמיני אי-ספיקת לב.** What some GLP-1 agonists offer him is fewer cardiovascular events after coronary disease and a stroke. Relief of heart failure symptoms is another matter, and no heart failure is reported.\n**B. משפחת מעכבי SGLT2 לצורך הגנה כלייתית.** These drugs slow kidney disease progression. His filtration rate of 45 is above the current threshold of 20 for patients with diabetes and chronic kidney disease.\n**C. METFORMIN כמניעה שניונית לשבץ.** Metformin is used to lower glucose, which is a different indication from specifically preventing another stroke.\n**D. משפחת DPP4 למחלת לב איסכמית.** Outcome trials established the cardiovascular safety of dipeptidyl peptidase (DPP-4) inhibitors rather than a reduction in coronary events. These once-daily drugs fit a patient who needs a modest reduction of hemoglobin A1C rather than protection of the heart.\n\nTrap: Metformin may be the initial glucose-lowering drug, but the question asks for a specific benefit after a prior stroke.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Kidney protection with a sodium–glucose cotransporter 2 inhibitor directly applies here. Fewer cardiovascular events is a different outcome from relief of heart failure symptoms. Hazzard says that use of these inhibitors when the eGFR is 30 to 60 varies with the specific product but may be best avoided until more data are available.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, 1576, 1579–1580, Table 99-11; Marso and colleagues, New England Journal of Medicine 2016, pp. 1834–1844; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease, Kidney International 2024, Supplement 4S, p. S214.",
     "ref": "Hazzard 8e · p. 1577-1578 · Table 99-11",
     "images": [],
     "topic": 22,
@@ -202756,7 +202756,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". משפחת GLP1 להורדת תסמיני אי-ספיקת לב.** This choice received credit on appeal. The benefit relevant to his coronary disease and prior stroke is fewer cardiovascular events, which differs from relief of heart failure symptoms."
+          "body": ". משפחת GLP1 להורדת תסמיני אי-ספיקת לב.** What some GLP-1 agonists offer him is fewer cardiovascular events after coronary disease and a stroke. Relief of heart failure symptoms is another matter, and no heart failure is reported."
         }
       ],
       [
@@ -202783,7 +202783,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Sodium–glucose cotransporter inhibitors slow kidney disease progression. The other credited option, glucagon-like peptide (GLP-1) agonists, can reduce cardiovascular events, which differs from relieving heart failure symptoms.**\n"
+        "text": "**An SGLT2 inhibitor protects his kidneys, and some glucagon-like peptide (GLP-1) agonists lower the risk of another cardiovascular event. Metformin and a dipeptidyl peptidase (DPP-4) inhibitor mainly lower his glucose.**\n"
       },
       {
         "options": [
@@ -202806,7 +202806,7 @@
         ]
       },
       {
-        "text": "\nTrap: Metformin may be the initial glucose-lowering drug, but the question asks for a specific benefit after a prior stroke.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Kidney protection with a sodium–glucose cotransporter 2 inhibitor directly applies here. Reducing cardiovascular events with semaglutide is a different outcome from relieving heart failure symptoms, which are not reported here. Hazzard says that use of these inhibitors when the eGFR is 30 to 60 varies with the specific product but may be best avoided until more data are available.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, 1576, 1579–1580, Table 99-11; Marso and colleagues, New England Journal of Medicine 2016, pp. 1834–1844; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease, Kidney International 2024, Supplement 4S, p. S214."
+        "text": "\nTrap: Metformin may be the initial glucose-lowering drug, but the question asks for a specific benefit after a prior stroke.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Kidney protection with a sodium–glucose cotransporter 2 inhibitor directly applies here. Fewer cardiovascular events is a different outcome from relief of heart failure symptoms. Hazzard says that use of these inhibitors when the eGFR is 30 to 60 varies with the specific product but may be best avoided until more data are available.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, 1576, 1579–1580, Table 99-11; Marso and colleagues, New England Journal of Medicine 2016, pp. 1834–1844; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease, Kidney International 2024, Supplement 4S, p. S214."
       }
     ]
   },
@@ -205700,7 +205700,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Intensive lifestyle change prevented more diabetes than metformin in older adults. Lifestyle intervention was especially effective after age 60.**\n\n**A. ישנה יעילות שווה ל- METFORMIN ולשינוי אורחות חיים בהשוואה לפלצבו.** Both interventions lowered diabetes incidence in the trial overall. Their effects differed in size.\n**B. שינוי אורחות חיים יעיל יותר בהשוואה לשימוש ב- METFORMIN.** The lifestyle program was particularly effective in participants over 60, the group relevant here.\n**C. טיפול ב- METFORMIN יעיל יותר בהשוואה לשינוי באורחות החיים.** Metformin reduced progression compared with placebo. That benefit was smaller than the benefit of intensive lifestyle change.\n**D. טיפול ב- METFORMIN יעיל יותר במבוגרים לעומת צעירים.** Metformin had more effect in younger participants. Advancing age did not improve its preventive effect.\n\nTrap: Do not transfer the original trial percentages to long-term follow-up. Over 22 years, incidence was 24% lower with lifestyle intervention and 17% lower with metformin than with placebo.\n\nReference · Hazzard 8e, ch. 99, p. 1566, Figure 99-6; Knowler et al., long-term diabetes prevention follow-up 2025, Introduction, Findings and Discussion, PMC12414453.",
+    "explanation": "**Intensive lifestyle change prevented more diabetes than metformin in older adults. Lifestyle intervention was especially effective after age 60.**\n\n**A. ישנה יעילות שווה ל- METFORMIN ולשינוי אורחות חיים בהשוואה לפלצבו.** In the whole trial both lowered the incidence of diabetes compared with placebo, but not equally: lifestyle change by 58% and metformin by 31%.\n**B. שינוי אורחות חיים יעיל יותר בהשוואה לשימוש ב- METFORMIN.** The lifestyle program was particularly effective in participants over 60, the group relevant here. In the long term, at all ages together, little difference between the two was left, but metformin did not prevent diabetes in those who were 60 or older at the start.\n**C. טיפול ב- METFORMIN יעיל יותר בהשוואה לשינוי באורחות החיים.** Metformin reduced progression compared with placebo. That benefit was smaller than the benefit of intensive lifestyle change.\n**D. טיפול ב- METFORMIN יעיל יותר במבוגרים לעומת צעירים.** Metformin had more effect in younger participants. Advancing age did not improve its preventive effect.\n\nTrap: It is tempting to trust a tablet more than a diet in old age. After 60 metformin lost some of its effect, while lifestyle change cut the progression to diabetes by more than 70%.\n\nReference · Hazzard 8e, ch. 99, p. 1566, Figure 99-6; Knowler et al., long-term diabetes prevention follow-up 2025, Introduction, Findings and Discussion, PMC12414453.",
     "ref": "Hazzard 8e · p. 1565-1566",
     "images": [],
     "topic": 22,
@@ -205718,14 +205718,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ישנה יעילות שווה ל- METFORMIN ולשינוי אורחות חיים בהשוואה לפלצבו.** Both interventions lowered diabetes incidence in the trial overall. Their effects differed in size."
+          "body": ". ישנה יעילות שווה ל- METFORMIN ולשינוי אורחות חיים בהשוואה לפלצבו.** In the whole trial both lowered the incidence of diabetes compared with placebo, but not equally: lifestyle change by 58% and metformin by 31%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". שינוי אורחות חיים יעיל יותר בהשוואה לשימוש ב- METFORMIN.** The lifestyle program was particularly effective in participants over 60, the group relevant here."
+          "body": ". שינוי אורחות חיים יעיל יותר בהשוואה לשימוש ב- METFORMIN.** The lifestyle program was particularly effective in participants over 60, the group relevant here. In the long term, at all ages together, little difference between the two was left, but metformin did not prevent diabetes in those who were 60 or older at the start."
         }
       ],
       [
@@ -205768,7 +205768,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not transfer the original trial percentages to long-term follow-up. Over 22 years, incidence was 24% lower with lifestyle intervention and 17% lower with metformin than with placebo.\n\nReference · Hazzard 8e, ch. 99, p. 1566, Figure 99-6; Knowler et al., long-term diabetes prevention follow-up 2025, Introduction, Findings and Discussion, PMC12414453."
+        "text": "\nTrap: It is tempting to trust a tablet more than a diet in old age. After 60 metformin lost some of its effect, while lifestyle change cut the progression to diabetes by more than 70%.\n\nReference · Hazzard 8e, ch. 99, p. 1566, Figure 99-6; Knowler et al., long-term diabetes prevention follow-up 2025, Introduction, Findings and Discussion, PMC12414453."
       }
     ]
   },
@@ -218600,7 +218600,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Insulin sensitivity generally falls with age. An increase in body fat, particularly around the abdomen, accounts for much of the change.**\n\n**א. קיימת עליה ברגישות לאינסולין.** Impaired insulin signaling means fewer glucose transporters are mobilized in muscle and fat. The result is lower sensitivity.\n**ב. עליה בכמות רקמת השומן קשורה בירידה ברגישות לאינסולין.** Central fat can increase even as its share of total body weight changes. Greater abdominal fat is associated with greater insulin resistance.\n**ג. קיימת ירידה בפעילות הגופנית שמעלה רגישות לאינסולין.** Less physical activity can reduce insulin sensitivity. Exercise training can improve it.\n**ד. לא נמצא שינוי ברגישות לאינסולין עם הגיל.** The separate effect of age is hard to demonstrate after accounting for body composition and activity. That does not mean sensitivity remains constant as people age.\n\nTrap: Similar insulin concentrations in younger and older adults can be misleading. Ask how much glucose the tissues take up in response to that insulin.\n\nReference · Hazzard 8e, ch. 99, pp. 1563–1564, 1576.",
+    "explanation": "**Insulin sensitivity generally falls with age. An increase in body fat, particularly around the abdomen, accounts for much of the change.**\n\n**א. קיימת עליה ברגישות לאינסולין.** Impaired insulin signaling means fewer glucose transporters are mobilized in muscle and fat. The result is lower sensitivity.\n**ב. עליה בכמות רקמת השומן קשורה בירידה ברגישות לאינסולין.** More resistance to insulin is the same as less sensitivity. The pancreas should answer it with more insulin, but in older people the insulin levels stay like those of young people who are sensitive to it.\n**ג. קיימת ירידה בפעילות הגופנית שמעלה רגישות לאינסולין.** Less physical activity can reduce insulin sensitivity. Exercise training can improve it.\n**ד. לא נמצא שינוי ברגישות לאינסולין עם הגיל.** The separate effect of age is hard to demonstrate after accounting for body composition and activity. That does not mean sensitivity remains constant as people age.\n\nTrap: Similar insulin concentrations in younger and older adults can be misleading. Ask how much glucose the tissues take up in response to that insulin.\n\nReference · Hazzard 8e, ch. 99, pp. 1563–1564, 1576.",
     "ref": "Hazzard 8e · p. 1563-1564",
     "images": [],
     "topic": 22,
@@ -218633,7 +218633,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". עליה בכמות רקמת השומן קשורה בירידה ברגישות לאינסולין.** Central fat can increase even as its share of total body weight changes. Greater abdominal fat is associated with greater insulin resistance."
+          "body": ". עליה בכמות רקמת השומן קשורה בירידה ברגישות לאינסולין.** More resistance to insulin is the same as less sensitivity. The pancreas should answer it with more insulin, but in older people the insulin levels stay like those of young people who are sensitive to it."
         }
       ],
       [
@@ -233187,7 +233187,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Exam: Continue empagliflozin because 8.1% meets her less intensive HbA1c target. Now: in a dependent resident with dementia, focus on avoiding hypoglycemia and symptomatic hyperglycemia.**\n\n**A. להמשיך בטיפול הנוכחי.** Her HbA1c of 8.1% already meets the poor-health target below 8.5% (roughly 200 mg/dL average glucose) without hypoglycemia-inducing drugs. Among the available drug classes only insulin and sulfonylureas pose a significant risk of hypoglycemia, so empagliflozin suits her.\n**B. להוסיף טיפול באינסולין ארוך טווח.** Insulin would add the primary iatrogenic risk factor for hypoglycemia to a patient whose 8.1% is already within her goal. It can be indicated when adding a second or third oral or injectable agent has not achieved the glycemic goal.\n**C. להפסיק טיפול ב- JARDIANCE.** Empagliflozin can benefit her heart and kidneys. Recurrent troublesome genital infections could prompt withdrawal, but none are described.\n**D. להחליף טיפול ל- METFORMIN.** Metformin is an option for glucose lowering when renal function permits. Her HbA1c alone gives no reason to replace a drug with kidney benefits.\n\nTrap: Applying the target for an independent older adult would make this nursing home resident look undertreated.\n\nCurrent practice: Empagliflozin and its class were taught as contraindicated at an eGFR below 30 mL/min/1.73 m2. The current guidance is the American Diabetes Association Standards of Care in Diabetes, 2027. It recommends them in type 2 diabetes with chronic kidney disease at an eGFR of 20 or above, to slow the kidney disease and reduce cardiovascular events.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1576, 1577, 1580, 1581, 1584, 1585, Table 99-6; American Diabetes Association, Older Adults, Diabetes Care 2027, SGLT2 Inhibitors, PDF p. 12; American Diabetes Association, Chronic Kidney Disease and Risk Management, Diabetes Care 2027, PDF pp. 1, 7, 10. ADA Older Adults 2027, PDF p. 8.",
+    "explanation": "**Exam: Continue empagliflozin because 8.1% meets her less intensive HbA1c target. Now: in a dependent resident with dementia, focus on avoiding hypoglycemia and symptomatic hyperglycemia.**\n\n**A. להמשיך בטיפול הנוכחי.** Her HbA1c of 8.1% already meets the poor-health target below 8.5% (roughly 200 mg/dL average glucose) without hypoglycemia-inducing drugs. Insulin, sulfonylureas and glinides can cause low glucose, and empagliflozin rarely does, so it suits her.\n**B. להוסיף טיפול באינסולין ארוך טווח.** Insulin would add the primary iatrogenic risk factor for hypoglycemia to a patient whose 8.1% is already within her goal. It can be indicated when adding a second or third oral or injectable agent has not achieved the glycemic goal.\n**C. להפסיק טיפול ב- JARDIANCE.** Empagliflozin can benefit her heart and kidneys. Recurrent troublesome genital infections could prompt withdrawal, but none are described.\n**D. להחליף טיפול ל- METFORMIN.** Metformin is an option for glucose lowering when renal function permits. Her HbA1c alone gives no reason to replace a drug with kidney benefits.\n\nTrap: Applying the target for an independent older adult would make this nursing home resident look undertreated.\n\nCurrent practice: Empagliflozin and its class were taught as contraindicated at an eGFR below 30 mL/min/1.73 m2. The current guidance is the American Diabetes Association Standards of Care in Diabetes, 2027. It recommends them in type 2 diabetes with chronic kidney disease at an eGFR of 20 or above, to slow the kidney disease and reduce cardiovascular events.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1576, 1577, 1580, 1581, 1584, 1585, Table 99-6; American Diabetes Association, Older Adults, Diabetes Care 2027, SGLT2 Inhibitors, PDF p. 12; American Diabetes Association, Chronic Kidney Disease and Risk Management, Diabetes Care 2027, PDF pp. 1, 7, 10. ADA Older Adults 2027, PDF p. 8.",
     "ref": "Hazzard 8e · p. 1571 · Table 99-6",
     "images": [],
     "topic": 22,
@@ -233205,7 +233205,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". להמשיך בטיפול הנוכחי.** Her HbA1c of 8.1% already meets the poor-health target below 8.5% (roughly 200 mg/dL average glucose) without hypoglycemia-inducing drugs. Among the available drug classes only insulin and sulfonylureas pose a significant risk of hypoglycemia, so empagliflozin suits her."
+          "body": ". להמשיך בטיפול הנוכחי.** Her HbA1c of 8.1% already meets the poor-health target below 8.5% (roughly 200 mg/dL average glucose) without hypoglycemia-inducing drugs. Insulin, sulfonylureas and glinides can cause low glucose, and empagliflozin rarely does, so it suits her."
         }
       ],
       [
@@ -245441,7 +245441,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Exam: advanced dementia places him in the poor-health group, with an HbA1c goal below 8.5%. Check for other medicines that can cause hypoglycemia even if he uses no insulin.**\n\n**A. סוכר בצום בין 90-130.** The fasting range of 90–130 mg/dL suits healthy older adults taking no medicines that cause hypoglycemia. His advanced dementia calls for a wider range.\n**B. סוכר בצום בין 180-250.** His fasting range is 100–180 mg/dL. Higher targets can bring glucose in the urine, dehydration, hyperglycemic crisis and poor wound healing.\n**C. ערך המוגלובין מסוכרר פחות מ-7%.** He is unlikely to gain much from intensive control. A goal below 7.5% suits a healthy older adult with preserved cognition and few other illnesses.\n**D. ערך המוגלובין מסוכרר פחות מ-8.5%.** The upper limit is below 8.5% in either treatment group. Insulin, a sulfonylurea or a glinide adds a lower boundary of 8.0%.\n\nTrap: In June 2022 the patient with advanced dementia had started insulin, so the same HbA1c goal was paired with a fasting glucose range.\n\nCurrent practice: Now: the diabetes recommendations were updated for 2027. In very poor health, focus on preventing hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; Harrison 22e, p. 3208; American Diabetes Association Standards of Care in Diabetes 2027, section 13, Older Adults, Table 13.2, PDF pp. 1, 8. June 2022 subspecialty paper, Q28, PDF p. 12 and final key p. 1.",
+    "explanation": "**Exam: advanced dementia places him in the poor-health group, with an HbA1c goal below 8.5%. Check for other medicines that can cause hypoglycemia even if he uses no insulin.**\n\n**A. סוכר בצום בין 90-130.** The fasting range of 90–130 mg/dL suits healthy older adults taking no medicines that cause hypoglycemia. His advanced dementia calls for a wider range.\n**B. סוכר בצום בין 180-250.** His fasting range is 100–180 mg/dL. Higher targets can bring glucose in the urine, dehydration, hyperglycemic crisis and poor wound healing.\n**C. ערך המוגלובין מסוכרר פחות מ-7%.** He is unlikely to gain much from intensive control. A goal below 7.5% suits a healthy older adult with preserved cognition and few other illnesses.\n**D. ערך המוגלובין מסוכרר פחות מ-8.5%.** The upper limit is below 8.5% in either treatment group. Insulin, a sulfonylurea or a glinide adds a lower boundary of 8.0%.\n\nTrap: It is tempting to choose the tight fasting range because he takes no insulin. The range of 90 to 130 mg/dL is for healthy older adults, and dementia this advanced puts him in poor health.\n\nCurrent practice: Now: the diabetes recommendations were updated for 2027. In very poor health, focus on preventing hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; Harrison 22e, p. 3208; American Diabetes Association Standards of Care in Diabetes 2027, section 13, Older Adults, Table 13.2, PDF pp. 1, 8.",
     "ref": "Hazzard 8e · p. 1571 · Table 99-6",
     "images": [],
     "topic": 22,
@@ -245509,7 +245509,7 @@
         ]
       },
       {
-        "text": "\nTrap: In June 2022 the patient with advanced dementia had started insulin, so the same HbA1c goal was paired with a fasting glucose range.\n\nCurrent practice: Now: the diabetes recommendations were updated for 2027. In very poor health, focus on preventing hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; Harrison 22e, p. 3208; American Diabetes Association Standards of Care in Diabetes 2027, section 13, Older Adults, Table 13.2, PDF pp. 1, 8. June 2022 subspecialty paper, Q28, PDF p. 12 and final key p. 1."
+        "text": "\nTrap: It is tempting to choose the tight fasting range because he takes no insulin. The range of 90 to 130 mg/dL is for healthy older adults, and dementia this advanced puts him in poor health.\n\nCurrent practice: Now: the diabetes recommendations were updated for 2027. In very poor health, focus on preventing hypoglycemia and symptomatic hyperglycemia without relying on an HbA1c target.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; Harrison 22e, p. 3208; American Diabetes Association Standards of Care in Diabetes 2027, section 13, Older Adults, Table 13.2, PDF pp. 1, 8."
       }
     ]
   },
@@ -246515,7 +246515,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Relax her dietary restrictions and simplify diabetes treatment. With months to live, preserving comfort and food intake matters more than tight control.**\n\n**A. עדיפות לשימוש במעכבי SGLT2 להשגת המוגלובין A1C 7-7.5%.** There is no established glycated hemoglobin target of 7% to 7.5% for hospice care. Avoid medicines likely to worsen volume depletion.\n**B. הפסקת טיפול תרופתי לסוכרת והפסקת מעקב בדיקות דם.** Glucose of 350 mg/dL or more can cause thirst and dehydration. Stopping monitoring may suit the final days in type 2 diabetes managed with diet or metformin.\n**C. שחרור ההגבלות התזונתיות.** She can eat foods she enjoys without tight restrictions. This becomes especially helpful when oral intake is poor.\n**D. איזון סוכר בצום בערכים בין 100 ל- 130.** A fasting target of 100 to 130 mg/dL is unnecessarily strict. The suggested comfort-oriented glucose range is 108 to 270 mg/dL.\n\nTrap: Hospice does not automatically mean stopping all diabetes care. Distinguish a prognosis of months from the final days.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, 1586, Table 99-16.",
+    "explanation": "**Relax her dietary restrictions and simplify diabetes treatment. With months to live, preserving comfort and food intake matters more than tight control.**\n\n**A. עדיפות לשימוש במעכבי SGLT2 להשגת המוגלובין A1C 7-7.5%.** A goal of 7.0% to below 7.5% is for an older adult in good health who takes a drug that can cause low glucose, such as insulin. For the end of life no HbA1c goal is proven. An SGLT2 inhibitor can also cause volume depletion, which she should be spared.\n**B. הפסקת טיפול תרופתי לסוכרת והפסקת מעקב בדיקות דם.** Glucose of 350 mg/dL or more can cause thirst and dehydration. Stopping monitoring may suit the final days in type 2 diabetes managed with diet or metformin.\n**C. שחרור ההגבלות התזונתיות.** She can eat foods she enjoys without tight restrictions. This becomes especially helpful when oral intake is poor.\n**D. איזון סוכר בצום בערכים בין 100 ל- 130.** A fasting target of 100 to 130 mg/dL is unnecessarily strict. The suggested comfort-oriented glucose range is 108 to 270 mg/dL.\n\nTrap: Hospice does not automatically mean stopping all diabetes care. Distinguish a prognosis of months from the final days.\n\nReference · Hazzard 8e, ch. 99, pp. 1571, 1580, 1586, Table 99-16.",
     "ref": "Hazzard 8e · p. 1586 · Table 99-16",
     "images": [],
     "topic": 22,
@@ -246533,7 +246533,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עדיפות לשימוש במעכבי SGLT2 להשגת המוגלובין A1C 7-7.5%.** There is no established glycated hemoglobin target of 7% to 7.5% for hospice care. Avoid medicines likely to worsen volume depletion."
+          "body": ". עדיפות לשימוש במעכבי SGLT2 להשגת המוגלובין A1C 7-7.5%.** A goal of 7.0% to below 7.5% is for an older adult in good health who takes a drug that can cause low glucose, such as insulin. For the end of life no HbA1c goal is proven. An SGLT2 inhibitor can also cause volume depletion, which she should be spared."
         }
       ],
       [
@@ -584597,15 +584597,15 @@
       "Below 150/90 mm Hg",
       "Below 140/90 mm Hg",
       "Below 130/80 mm Hg",
-      "Below 120/70 mm Hg"
+      "Below 110/70 mm Hg"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Most older adults with diabetes aim for blood pressure below 130/80 mm Hg when it can be reached safely. A previous stroke strengthens the case for this target.**\n\n**A. Below 150/90 mm Hg.** His pressure of 152/86 mm Hg would then need almost no treatment. Higher systolic targets are for patients in poor health.\n**B. Below 140/90 mm Hg.** This more relaxed target suits poor health, limited life expectancy or a high risk of drug side effects. He has none of these.\n**C. Below 130/80 mm Hg.** He is independent and has no orthostatic symptoms, so the target can be reached safely. His stroke places him at high risk of another event.\n**D. Below 120/70 mm Hg.** So low a target is not set for most older adults with diabetes and raises the risk of orthostatic hypotension. It would add treatment burden without an indication.\n\nTrap: Below 140/90 mm Hg is tempting because it was long the usual target in older adults, but he is fit and has had a stroke.\n\nKey note: Hazzard recommends below 140/90 mm Hg for most older adults with diabetes and allows 130/80 mm Hg after a stroke. Current guidance instead sets below 130/80 mm Hg for most.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2",
+    "explanation": "**Most older adults with diabetes aim for blood pressure below 130/80 mm Hg when it can be reached safely. A previous stroke strengthens the case for this target.**\n\n**A. Below 150/90 mm Hg.** His pressure of 152/86 mm Hg would then need almost no treatment. Higher systolic targets are for patients in poor health.\n**B. Below 140/90 mm Hg.** This more relaxed target suits poor health, limited life expectancy or a high risk of drug side effects. He has none of these.\n**C. Below 130/80 mm Hg.** He is independent and has no orthostatic symptoms, so the target can be reached safely. His stroke places him at high risk of another event.\n**D. Below 110/70 mm Hg.** The lowest goal today is a systolic pressure below 120 mm Hg, encouraged at high risk such as his when it can be reached safely. A goal of 110 mm Hg goes beyond it and invites falls in pressure on standing.\n\nTrap: Below 140/90 mm Hg is tempting because it was long the usual target in older adults, but he is fit and has had a stroke.\n\nKey note: Hazzard recommends below 140/90 mm Hg for most older adults with diabetes and allows 130/80 mm Hg after a stroke. Current guidance instead sets below 130/80 mm Hg for most, and at high cardiovascular or kidney risk it encourages a systolic pressure below 120 mm Hg if this is safe.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2, and section 10, recommendation 10.4.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2, and section 10, recommendation 10.4",
     "images": [],
     "topic": 22,
     "law": false,
@@ -584613,12 +584613,12 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2",
+      "source": "ADA Standards of Care in Diabetes 2027",
+      "locator": "ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2, and section 10, recommendation 10.4; Hazzard 8e, Ch. 99, p. 1572",
       "outcome": "VERIFIED",
-      "release": "final-t3-current",
-      "route": "meaning",
-      "changedAt": "2026-12-26T04:15:11+00:00",
+      "release": "topic-99",
+      "route": "t1-2612",
+      "changedAt": "2026-12-26T22:05:00+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -584647,7 +584647,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Below 120/70 mm Hg.** So low a target is not set for most older adults with diabetes and raises the risk of orthostatic hypotension. It would add treatment burden without an indication."
+          "body": ". Below 110/70 mm Hg.** The lowest goal today is a systolic pressure below 120 mm Hg, encouraged at high risk such as his when it can be reached safely. A goal of 110 mm Hg goes beyond it and invites falls in pressure on standing."
         }
       ]
     ],
@@ -584676,7 +584676,7 @@
         ]
       },
       {
-        "text": "\nTrap: Below 140/90 mm Hg is tempting because it was long the usual target in older adults, but he is fit and has had a stroke.\n\nKey note: Hazzard recommends below 140/90 mm Hg for most older adults with diabetes and allows 130/80 mm Hg after a stroke. Current guidance instead sets below 130/80 mm Hg for most.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2."
+        "text": "\nTrap: Below 140/90 mm Hg is tempting because it was long the usual target in older adults, but he is fit and has had a stroke.\n\nKey note: Hazzard recommends below 140/90 mm Hg for most older adults with diabetes and allows 130/80 mm Hg after a stroke. Current guidance instead sets below 130/80 mm Hg for most, and at high cardiovascular or kidney risk it encourages a systolic pressure below 120 mm Hg if this is safe.\n\nReference · Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2, and section 10, recommendation 10.4."
       }
     ],
     "content_changed": true
@@ -706276,7 +706276,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Spread the walks out. The weekly total is enough, but he goes from Wednesday through Saturday without exercise.**\n\n**A. Lengthen each of the walks to 60 minutes.** Three walks of 50 minutes already meet the 150-minute weekly minimum. Longer walks would leave the same gap.\n**B. Increase the pace and effort of each walk.** Brisk walking already provides moderate activity, so a faster pace suits someone who only strolls. A challenging program would first call for medically supervised stress testing.\n**C. Add strength training on the third walking day.** He already does strength training twice a week, meeting the minimum recommendation.\n**D. Spread the walks more evenly over the week.** Aim for at least 3 active days and no more than 2 consecutive rest days. Moving Monday’s walk to Thursday achieves both.\n\nTrap: Before increasing the length of each walk to 60 minutes, mark the rest days on a calendar. They cluster together here.\n\nReference · Hazzard 8e, Ch. 99, p. 1574.",
+    "explanation": "**Spread the walks out. The weekly total is enough, but he goes from Wednesday through Saturday without exercise.**\n\n**A. Lengthen each of the walks to 60 minutes.** Three walks of 50 minutes already meet the 150-minute weekly minimum. Longer walks would leave the same gap.\n**B. Increase the pace and effort of each walk.** Brisk walking already provides moderate activity, so a faster pace suits someone who only strolls. It would leave the same gap from Wednesday to Saturday.\n**C. Add strength training on the third walking day.** He already does strength training twice a week, meeting the minimum recommendation.\n**D. Spread the walks more evenly over the week.** Aim for at least 3 active days and no more than 2 consecutive rest days. Moving Monday’s walk to Thursday achieves both.\n\nTrap: Before increasing the length of each walk to 60 minutes, mark the rest days on a calendar. They cluster together here.\n\nReference · Hazzard 8e, Ch. 99, p. 1574.",
     "ref": "Hazzard 8e, Ch. 99, p. 1574",
     "images": [],
     "topic": 22,
@@ -706302,7 +706302,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase the pace and effort of each walk.** Brisk walking already provides moderate activity, so a faster pace suits someone who only strolls. A challenging program would first call for medically supervised stress testing."
+          "body": ". Increase the pace and effort of each walk.** Brisk walking already provides moderate activity, so a faster pace suits someone who only strolls. It would leave the same gap from Wednesday to Saturday."
         }
       ],
       [
@@ -707094,7 +707094,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Offer duloxetine for painful diabetic neuropathy. Burning feet and absent ankle reflexes persist despite glucose control, with other common causes excluded.**\n\n**A. Nerve conduction studies.** Further testing can define the fibers involved but need not delay pain relief.\n**B. Tighter glucose control.** His glucose is already at goal and he needs relief of established neuropathic pain.\n**C. Duloxetine.** This is an initial treatment option for the pain keeping him awake at night.\n**D. Ankle-brachial index.** Preserved pulses and sensory symptoms with absent reflexes point more toward nerve than arterial disease.\n\nTrap: Nerve conduction studies can characterize atypical neuropathy, but his distal pain and absent ankle reflexes already support the diagnosis.\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1563, 1565 and NICE CG173, recommendation 1.1.8.",
+    "explanation": "**Offer duloxetine for painful diabetic neuropathy. Burning feet and absent ankle reflexes persist despite glucose control, with other common causes excluded.**\n\n**A. Nerve conduction studies.** Further testing can define the fibers involved but need not delay pain relief.\n**B. Tighter glucose control.** His glucose is already at goal and he needs relief of established neuropathic pain.\n**C. Duloxetine.** This is an initial treatment option for the pain keeping him awake at night.\n**D. Ankle-brachial index.** Preserved pulses and sensory symptoms with absent reflexes point more toward nerve than arterial disease.\n\nTrap: Nerve conduction studies can characterize atypical neuropathy, but his distal pain and absent ankle reflexes already support the diagnosis.\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1563, 1565, 1573 and NICE CG173, recommendation 1.1.8.",
     "ref": "Hazzard 8e, Ch. 99, pp. 1562, 1563, 1565 and NICE CG173, recommendation 1.1.8",
     "images": [],
     "topic": 22,
@@ -707166,7 +707166,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nerve conduction studies can characterize atypical neuropathy, but his distal pain and absent ankle reflexes already support the diagnosis.\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1563, 1565 and NICE CG173, recommendation 1.1.8."
+        "text": "\nTrap: Nerve conduction studies can characterize atypical neuropathy, but his distal pain and absent ankle reflexes already support the diagnosis.\n\nReference · Hazzard 8e, Ch. 99, pp. 1562, 1563, 1565, 1573 and NICE CG173, recommendation 1.1.8."
       }
     ],
     "content_changed": true
@@ -771025,7 +771025,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce sitagliptin to 50 mg once daily. Her kidney function still permits continued metformin with review and monitoring.**\n\n**A. Metformin is now contraindicated by her kidney function.** The contraindication starts below an eGFR of 30 mL/min/1.73 m². Her current value is 36.\n**B. Metformin can now be raised to a higher daily dose.** Falling renal clearance warrants reassessing her current dose before considering any increase.\n**C. Her present drug doses still suit her kidney function.** Linagliptin needs no renal dose adjustment, but she takes a different drug in this class.\n**D. Sitagliptin now needs a lower daily dose.** Her value falls in the range from 30 to below 45 mL/min/1.73 m², where 100 mg is too high.\n\nTrap: Before stopping metformin, check the renal limits for both medicines separately. They require different actions at the same eGFR.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1577. FDA Januvia prescribing information, section 2.2.",
+    "explanation": "**Reduce sitagliptin to 50 mg once daily. Her kidney function still permits continued metformin with review and monitoring.**\n\n**A. Metformin is now contraindicated by her kidney function.** The contraindication starts below an eGFR of 30 mL/min/1.73 m². Her current value is 36.\n**B. Metformin can now be raised to a higher daily dose.** At an eGFR of 30 to 44 the maximum of metformin is 1000 mg a day, and she already takes that. A higher dose would fit if her eGFR were still 64.\n**C. Her present drug doses still suit her kidney function.** Linagliptin needs no renal dose adjustment, but she takes a different drug in this class.\n**D. Sitagliptin now needs a lower daily dose.** Her value falls in the range from 30 to below 45 mL/min/1.73 m², where 100 mg is too high.\n\nTrap: Before stopping metformin, check the renal limits for both medicines separately. They require different actions at the same eGFR.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1577. FDA Januvia prescribing information, section 2.2. European Medicines Agency, metformin product information, 2016, PDF p. 3.",
     "ref": "Hazzard 8e, Ch. 99, pp. 1576–1577, Table 99-11",
     "images": [],
     "topic": 22,
@@ -771051,7 +771051,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Metformin can now be raised to a higher daily dose.** Falling renal clearance warrants reassessing her current dose before considering any increase."
+          "body": ". Metformin can now be raised to a higher daily dose.** At an eGFR of 30 to 44 the maximum of metformin is 1000 mg a day, and she already takes that. A higher dose would fit if her eGFR were still 64."
         }
       ],
       [
@@ -771094,7 +771094,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before stopping metformin, check the renal limits for both medicines separately. They require different actions at the same eGFR.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1577. FDA Januvia prescribing information, section 2.2."
+        "text": "\nTrap: Before stopping metformin, check the renal limits for both medicines separately. They require different actions at the same eGFR.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1577. FDA Januvia prescribing information, section 2.2. European Medicines Agency, metformin product information, 2016, PDF p. 3."
       }
     ]
   },
@@ -813357,7 +813357,7 @@
     "o": [
       "Glucagon-like peptide-1 agonists suppress glucagon secretion and speed gastric emptying",
       "Thiazolidinediones enhance insulin sensitivity and lower the risk of heart failure",
-      "Nateglinide stimulates insulin secretion and is suitable in renal insufficiency",
+      "Nateglinide stimulates insulin secretion and is taken immediately before meals",
       "Alpha-glucosidase inhibitors blunt glucose rises after meals and lower glycated hemoglobin by about 2%"
     ],
     "c": 2,
@@ -813365,8 +813365,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Nateglinide acts directly on pancreatic beta cells to stimulate insulin secretion rapidly. It can be used in patients with renal insufficiency.**\n\n**A. Glucagon-like peptide-1 agonists suppress glucagon secretion and speed gastric emptying.** Glucagon suppression is correct, but these drugs slow rather than speed gastric emptying.\n**B. Thiazolidinediones enhance insulin sensitivity and lower the risk of heart failure.** Better insulin sensitivity comes with fluid retention and a higher risk of heart failure.\n**C. Nateglinide stimulates insulin secretion and is suitable in renal insufficiency.** Taken immediately before meals, this short-acting drug helps control the rise in glucose after eating.\n**D. Alpha-glucosidase inhibitors blunt glucose rises after meals and lower glycated hemoglobin by about 2%.** A reduction of 1% to 2% is more characteristic of a biguanide.\n\nTrap: Alpha-glucosidase inhibitors help after meals, but the expected reduction in HbA1c is only about 0.5%.\n\nKey note: Hazzard allows nateglinide in patients with renal insufficiency, whereas Harrison lists renal or liver insufficiency among its contraindications.\n\nReference · Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3214.",
-    "ref": "Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3214",
+    "explanation": "**Nateglinide and repaglinide make the beta cells release insulin quickly. They are taken immediately before meals to limit the rise of glucose after eating.**\n\n**A. Glucagon-like peptide-1 agonists suppress glucagon secretion and speed gastric emptying.** Glucagon suppression is correct, but these drugs slow rather than speed gastric emptying.\n**B. Thiazolidinediones enhance insulin sensitivity and lower the risk of heart failure.** Better insulin sensitivity comes with fluid retention and a higher risk of heart failure.\n**C. Nateglinide stimulates insulin secretion and is taken immediately before meals.** Nateglinide acts fast and briefly, so each dose goes with a meal. In chronic kidney disease repaglinide is the one that may be used, with caution, because the kidney clears active products of nateglinide.\n**D. Alpha-glucosidase inhibitors blunt glucose rises after meals and lower glycated hemoglobin by about 2%.** A reduction of 1% to 2% is more characteristic of a biguanide.\n\nTrap: Alpha-glucosidase inhibitors help after meals, but the expected reduction in HbA1c is only about 0.5%.\n\nKey note: Hazzard allows nateglinide in renal insufficiency, whereas Harrison lists renal insufficiency as a contraindication and excepts repaglinide.\n\nReference · Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3213, 3214.",
+    "ref": "Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3213, 3214",
     "images": [],
     "topic": 22,
     "law": false,
@@ -813375,9 +813375,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, p. 1580",
+      "locator": "Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3213, 3214",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "topic-99",
+      "route": "t1-2612",
+      "changedAt": "2026-12-26T22:05:00+00:00"
     },
     "optionRationales": [
       [
@@ -813398,7 +813400,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nateglinide stimulates insulin secretion and is suitable in renal insufficiency.** Taken immediately before meals, this short-acting drug helps control the rise in glucose after eating."
+          "body": ". Nateglinide stimulates insulin secretion and is taken immediately before meals.** Nateglinide acts fast and briefly, so each dose goes with a meal. In chronic kidney disease repaglinide is the one that may be used, with caution, because the kidney clears active products of nateglinide."
         }
       ],
       [
@@ -813411,7 +813413,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Nateglinide acts directly on pancreatic beta cells to stimulate insulin secretion rapidly. It can be used in patients with renal insufficiency.**\n"
+        "text": "**Nateglinide and repaglinide make the beta cells release insulin quickly. They are taken immediately before meals to limit the rise of glucose after eating.**\n"
       },
       {
         "options": [
@@ -813434,10 +813436,11 @@
         ]
       },
       {
-        "text": "\nTrap: Alpha-glucosidase inhibitors help after meals, but the expected reduction in HbA1c is only about 0.5%.\n\nKey note: Hazzard allows nateglinide in patients with renal insufficiency, whereas Harrison lists renal or liver insufficiency among its contraindications.\n\nReference · Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3214."
+        "text": "\nTrap: Alpha-glucosidase inhibitors help after meals, but the expected reduction in HbA1c is only about 0.5%.\n\nKey note: Hazzard allows nateglinide in renal insufficiency, whereas Harrison lists renal insufficiency as a contraindication and excepts repaglinide.\n\nReference · Hazzard 8e, Ch. 99, p. 1580; Harrison 22e, pp. 3211, 3213, 3214."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "content_changed": true
   },
   {
     "id": "mcq-bcda09868d9a3441981f7d57",
