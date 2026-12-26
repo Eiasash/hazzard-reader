@@ -424,23 +424,20 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| At least 30% less pain | The target, together with significantly improved function. The 20-question Fibromyalgia Impact Questionnaire (FIQ) tracks it. The same target applies in myofascial pain. | — |
-| 20 minutes, 2 to 3 times a week | The aerobic exercise regimen that helped. Exercise is the only "strong for" therapy (European League Against Rheumatism, EULAR). | — |
-| At least 3 months | Minimum widespread pain duration required across diagnostic criteria. | — |
-| ≥11/18 | American College of Rheumatology (ACR) 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1%; Wolfe 1990) | — |
-| WPI ≥7 + SS ≥5 | Widespread pain index (WPI) with symptom severity (SS) score, 2011 and 2016; or WPI 3–6 + SS ≥9 (2016: 4–6); 2016 adds ≥4/5 regions | — |
-| Total of 13 or more | This cutoff is 96.6% sensitive and 91.8% specific. It comes from the 2011 self-report survey. The scale adds the WPI and SS scores, from 0 to 31. | — |
-| At least 6 of 9 regions | The pain sites required by the ACTTION-APS Pain Taxonomy (AAPT). It also needs moderate fatigue or sleep disturbance. The criteria date from 2019. | — |
-| 30 mg per day | High-dose prednisone equivalents linked to toxic steroid myopathy (exclude) | — |
-| 20–60 mg/day | Duloxetine: authors start 20 mg and reach 60 mg over weeks; avoid at creatinine clearance (CrCl) <30 mL/min | — |
-| 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
-| ≤20 mg/day | Maximum citalopram dose >60 y<span class="study-source-link"> [Ch. 60]</span>. Now: applies >65 y (QT prolongation) | — |
-| 150–300 mg/day | Pregabalin target. The maximum is 450 mg a day. Reduce the dose below a CrCl of 60 mL/min. | — |
-| 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
-| 50 to 100 mg every 6 h | Immediate-release tramadol as needed. Over age 75, give no more than 300 mg/day. Below a CrCl of 30 mL/min, give it every 12 hours, up to 200 mg a day. | — |
-| QTc over 500 ms | Do not start or continue a tricyclic antidepressant (TCA) above this corrected QT (QTc), or after a rise of 60 ms or more. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
+| Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1652">p. 1652</a></span> |
+| Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
+| Fibromyalgia criteria | Widespread pain for at least 3 months.<br>Widespread pain index 7 or more with symptom severity 5 or more, or index 3 to 6 with severity 9 or more. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a></span> |
+| Gabapentinoid doses | Pregabalin: 150 to 300 mg a day, at most 450.<br>Gabapentin: 100 to 600 mg/day. The maximum is 1800 mg a day.<br>Reduce both below a CrCl of 60. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| Tramadol | 50 to 100 mg every 6 hours as needed. Over 75, at most 300 mg a day.<br>Below a CrCl of 30: every 12 hours, at most 200 mg a day. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, FDA tramadol label, 2025</span> |
+| Venlafaxine dose | 75 to 100 mg a day.<br>Reduce the daily dose by 25% to 50% at a CrCl of 30 to 89. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| Citalopram maximum | At most 20 mg a day above age 60. Now above age 65, because of QT prolongation. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> |
+| QT limit for a tricyclic | Do not start or continue it above a QTc of 500 ms, or after a rise of 60 ms or more. | <span class="study-source-link"><a href="?chapter=103#p1647">p. 1647</a></span> |
+| Older and newer criteria | Oldest: at least 11 of 18 tender points on examination.<br>Newest: pain in at least 6 of 9 regions, with moderate fatigue or sleep disturbance. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a>, <a href="?chapter=103#p1646">p. 1646</a></span> |
+| Self-report survey score | A total of 13 or more: sensitivity 96.6% and specificity 91.8%.<br>The scale runs from 0 to 31. | <span class="study-source-link"><a href="?chapter=103#p1645">p. 1645</a></span> |
+| Steroid myopathy to exclude | Linked to high doses, at the equivalent of 30 mg of prednisone a day. | <span class="study-source-link"><a href="?chapter=103#p1650">p. 1650</a>, <a href="?chapter=103#p1651">p. 1651</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a> · Wolfe et al., J Rheumatol 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>

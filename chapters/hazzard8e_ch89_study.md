@@ -387,25 +387,20 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| >75 yr | No trial mortality benefit from routine screening mammography | 2020 |
-| 50–74 yr | Biennial screening mammography age range (Israel Ministry of Health) | — |
-| 10 years or more | Life expectancy needed to consider screening from age 75. | — |
-| Up to 15% | Palpable breast cancers that a mammogram may miss. Biopsy every new mass after menopause. | — |
-| Under 2.5 cm, margins over 1 cm | DCIS of this size with these margins may be treated by excision alone. | — |
-| Under 1% | Share of DCIS with positive axillary nodes, so staging is usually omitted. | — |
-| Over 5 cm, or 2 or more quadrants | Either one rules out breast-conserving surgery, and tumor size is judged against breast size. | — |
-| 1 to 2, or 3 or more nodes | With 1 or 2 positive sentinel nodes, axillary dissection can be omitted. With 3 or more, it is indicated. | — |
-| Age 70 or older, 2 cm or less | Axillary staging may be omitted for a clinically node-negative, ER-positive tumor if she will take endocrine therapy for at least 5 years. | — |
-| ≥65–70 yr; ≤3 cm | May omit post-lumpectomy radiation if node-negative, ER+, on endocrine therapy | — |
-| Over 5 cm, or 4 or more nodes | Radiation after mastectomy is generally recommended here. It cuts local recurrence by 70%. | — |
-| >70 yr | Screen with G8 or VES-13 before geriatric assessment | — |
-| 0 to 5, 6 to 11, 12 or more | Low, intermediate and high CARG-BC risk of chemotherapy toxicity. The score is for age 65 and older. | — |
-| 18 to 24 months | How long primary endocrine therapy usually controls the tumor, which shrinks in 40% to 70% of patients. | — |
-| Every 1 to 2 years | Follow-up mammography while life expectancy is at least 5 to 10 years. | — |
-| Yearly | Gynecologic exam on tamoxifen with an intact uterus | — |
-| Cyclophosphamide | Causes myelosuppression, nausea and vomiting, and cystitis. Its metabolite acrolein causes chemical cystitis, so maintain excellent hydration. Mesna may prevent severe cystitis. | <span class="exam-chip">2025</span> |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening mammography | After 75, no trial shows that it lowers mortality. Consider it if the patient has at least 10 years to live and wants treatment.<br>Israel: every 2 years at 50 to 74, for average risk. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a>, Ministry of Health, 2026</span> · <span class="exam-chip">2020</span> |
+| Drug and the organ it harms | Cyclophosphamide: the bladder. Keep the patient well hydrated, and mesna may prevent severe cystitis.<br>Trastuzumab: the heart, most often with an anthracycline. | <span class="study-source-link"><a href="?chapter=89#p1404">p. 1404</a></span> · <span class="exam-chip">2025, 2026</span> |
+| A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
+| When axillary staging may be omitted | Age 70 or older, clinically node-negative, ER-positive tumor of 2 cm or less.<br>With at least 5 years of endocrine therapy. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Positive sentinel nodes | 1 or 2: axillary dissection can be omitted.<br>3 or more: dissect. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Radiation after mastectomy | Standard for tumors over 5 cm, or 4 or more positive nodes.<br>It cuts local recurrence by 70%. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| When the breast cannot be conserved | A mass over 5 cm, or tumors in 2 or more quadrants.<br>Tumor size is judged against breast size. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
+| Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
+| Scores before chemotherapy | Screen those older than 70 years. Use VES-13 or G8.<br>CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
+| Follow-up after breast cancer | Mammography every 1 to 2 years while life expectancy is at least 5 to 10 years.<br>On tamoxifen with an intact uterus: a yearly gynecologic exam. | <span class="study-source-link"><a href="?chapter=89#p1405">p. 1405</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>

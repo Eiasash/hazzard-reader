@@ -420,24 +420,19 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 8–10 years | Ulcerative colitis (UC) or Crohn colitis: onset to first surveillance colonoscopy | 2024 |
-| 1–3 years | Surveillance colonoscopy interval in long-standing colitis | 2024 |
-| 2% at 10 y; 18% at 30 y | Cumulative colorectal cancer risk in ulcerative colitis | 2024 |
-| ≥10 cm (≥12 cm) | Ogilvie syndrome cecal dilation (≥12 cm = megacolon); in-hospital mortality ~30% | — |
-| 1–2 mg | Neostigmine, intravenous or subcutaneous, for refractory Ogilvie syndrome | — |
-| 48–72 hours | Most patients with diverticulitis improve in this time. Surgery is recommended if medical therapy fails within 72 hours. | — |
-| More than 3 units in 24 h | A diverticular bleed needing this much transfusion may require surgery. Bleeding stops on its own in 70% to 80%. | — |
-| 0.5 versus 0.1 mL/min | Angiography needs a faster bleed than a red-cell scan does: 0.5 compared with 0.1 mL/min. | — |
-| Above 20:1 | A blood urea nitrogen-to-creatinine ratio that usually points to an upper source. About 12% of presumed lower GI bleeds come from there. | — |
-| 1 to 3 or more than 3 criteria | Up to 3 moderate criteria is moderate colon ischemia, and more than 3 is severe. The criteria include systolic pressure below 90 mm Hg, pulse above 100 and hemoglobin below 12 g/dL. | — |
-| Within 24 hours | In ischemia of the colon, bloody diarrhea comes with the pain, or within 24 hours after it. The rectum is involved in under 10%. | — |
-| 125 mg 4×/day, 10 days | Initial *Clostridioides difficile*: oral vancomycin (or fidaxomicin 200 mg twice daily) | — |
-| 500 mg 4 times a day and 500 mg every 8 hours | Very ill *C. difficile* patients get oral vancomycin and intravenous metronidazole. | — |
-| 9 mg/day | Oral budesonide first-line dose for microscopic colitis | — |
-| 4–6 g/d; ≤4.8 g/d | Inflammatory bowel disease (IBD): sulfasalazine and mesalamine; prednisone ≤60 mg/day | — |
-| 3 mg/kg; 5–10 mg/kg | IBD: azathioprine and infliximab (anti-tumor necrosis factor; not in class III–IV heart failure) | — |
+| Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg. | <span class="study-source-link"><a href="?chapter=84#p1311">p. 1311</a></span> · <span class="exam-chip">2023</span> |
+| Cancer surveillance in colitis | First colonoscopy 8 to 10 years after onset, then every 1 to 3 years.<br>Ulcerative colitis: cancer risk 2% at 10 years, 18% at 30.<br>Stop when life expectancy is below 10 years. | <span class="exam-chip">2024</span> |
+| First C. difficile infection | Oral vancomycin 125 mg four times a day for 10 days, or fidaxomicin 200 mg twice daily.<br>Now fidaxomicin first. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a>, AGA 2026</span> |
+| Very ill with C. difficile | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |
+| Diverticulitis: when surgery | Most improve in 48 to 72 hours.<br>Surgery if medical therapy fails within 72 hours. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
+| Lower bleed from an upper source | A BUN-to-creatinine ratio above 20:1 usually points upstairs.<br>About 12% of presumed lower bleeds come from there. | <span class="study-source-link"><a href="?chapter=84#p1312">p. 1312</a></span> |
+| Diverticular bleeding | It stops on its own in 70% to 80%.<br>More than 3 units in 24 hours may require surgery. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
+| Ischemia of the colon | Bloody diarrhea comes with the pain or within 24 hours.<br>Severe: more than 3 criteria, such as systolic pressure below 90 mmHg or hemoglobin below 12 g/dL. | <span class="study-source-link">p. 1310, p. 1311</span> |
+| Angiography or red-cell scan | Angiography needs 0.5 mL/min of bleeding, the scan 0.1 mL/min. | <span class="study-source-link"><a href="?chapter=84#p1313">p. 1313</a></span> |
+| Microscopic colitis | Budesonide 9 mg a day by mouth is first line. | <span class="study-source-link"><a href="?chapter=84#p1306">p. 1306</a></span> |
+| Drug doses in bowel inflammation | Sulfasalazine 4 to 6 g a day. Mesalamine up to 4.8 g.<br>Prednisone up to 60 mg a day. Azathioprine 3 mg/kg.<br>Infliximab 5 to 10 mg/kg, not in class III to IV heart failure. | <span class="study-source-link"><a href="?chapter=84#p1307">p. 1307</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a>; <a href="?chapter=87#p1362">Ch. 87, p. 1362</a> (Ogilvie cecal dilation)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>

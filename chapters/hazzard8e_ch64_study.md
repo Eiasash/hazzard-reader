@@ -277,18 +277,17 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 63–96% | Increased all-cause dementia risk after mild-to-severe traumatic brain injury (TBI), per Harrison 22e | 2024 |
-| GCS 13–15 | Mild TBI on the Glasgow Coma Scale (GCS) | — |
-| GCS 9–12 | Moderate TBI severity cutoff | — |
-| GCS 3–8 | Severe TBI severity cutoff | — |
-| LOC ≤ 1 h | Loss of consciousness (LOC) after TBI associated with cortical Lewy bodies (in one pooled cohort; Hazzard prints < 1 h) | — |
-| LOC > 1 h | TBI associated with microinfarcts (same pooled study) and, in one of its cohorts, Parkinson disease | — |
-| > 8 years | Contact-sport exposure threshold best predicting neocortical Lewy body disease (pooled analysis) | — |
-| McKee I–II (< 5/10) | Low (mild) chronic traumatic encephalopathy (CTE): fewer than 5 of 10 consensus tangle features | — |
-| McKee III–IV (≥ 5/10) | High (severe) CTE: 5 or more of the 10 features | — |
-| DICE Investigate step | Describe, Investigate, Create, Evaluate (DICE): Investigate screens dementia behavioral symptoms for reversible triggers (constipation, pain, medications) | 2024 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Dementia after traumatic brain injury (TBI) | All-cause dementia risk rises by 63% to 96%, most after severe injury.<br>It is listed as a risk factor for Alzheimer disease, but large autopsy cohorts find no link. | <span class="study-source-link">Harrison 22e, p. 3576, <a href="?chapter=64#p997">p. 997</a></span> · <span class="exam-chip">2024</span> |
+| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours (NICE). | <span class="study-source-link">NICE, 2023</span> |
+| Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet or prothrombin concentrate.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
+| Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
+| Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
+| DICE model: the Investigate step | Look for reversible triggers of the behavior, such as constipation, pain and medications. | <span class="study-source-link"><a href="?chapter=60#p924">Ch. 60, p. 924</a></span> · <span class="exam-chip">2024</span> |
+| Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p1000">p. 1000</a></span> |
+| Loss of consciousness and pathology | 1 hour or less went with cortical Lewy bodies.<br>Over 1 hour went with microinfarcts and Parkinson disease. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
+| CTE low or high on tissue blocks | Low: fewer than 5 of 10 features, stages I and II.<br>High: 5 or more features, stages III and IV. | <span class="study-source-link"><a href="?chapter=64#p1005">p. 1005</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a>, <a href="?chapter=60#p924">p. 924</a> (DICE); Harrison 22e, pp. 3571, 3576</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18490c5933b53a866c445587,mcq-f6a71ecfcb071e0bd0b70bca">Asked 2x · 2024</a></p>
