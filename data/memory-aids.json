@@ -515,7 +515,7 @@
     "3s": [
       {
         "title": "Immunosenescence and inflammaging",
-        "mnemonic": "Simmer at baseline, stall on attack; more marrow stem cells, myeloid track.",
+        "mnemonic": "With age, inflammation is always a little on, but the answer to an infection is weak.",
         "page": "47–50",
         "groups": [
           {
@@ -523,7 +523,7 @@
             "items": [
               "Baseline inflammation rises while acute innate and adaptive responses falter, often impairing naive antigen responses more than memory and raising severe infection risk.",
               "Bone marrow hematopoietic stem cells appear to increase in number, yet lose repopulation capacity and skew toward myeloid over lymphoid progenitors.",
-              "Inflammaging elevates interleukin-6, tumor necrosis factor-alpha, C-reactive protein, and clotting factors—hypothesized drivers include chronic viruses, cell debris, senescent secretions, and falling sex hormones."
+              "Inflammaging raises interleukin-6, tumor necrosis factor-alpha, C-reactive protein and clotting factors. The suspected causes are chronic viruses, debris of cells, the secretions of senescent cells and falling sex hormones."
             ]
           }
         ],
@@ -531,7 +531,7 @@
       },
       {
         "title": "Pattern recognition receptors and the inflammasome",
-        "mnemonic": "Outside coats, inside codes, and specks that spark caspase-one.",
+        "mnemonic": "Toll-like receptors on the surface see the coat of a microbe. Those inside the cell see its genes.",
         "page": "49",
         "groups": [
           {
@@ -539,7 +539,7 @@
             "items": [
               "Surface Toll-like receptors 4, 5, 1/2, 2/6 sense bacterial lipopolysaccharide, flagellin, and lipopeptides, raising CD80 and CD86 on antigen-presenting cells.",
               "Endosomal Toll-like receptors 3, 7, 8, and 9 plus cytoplasmic viral RNA and DNA sensors drive type I interferons and proinflammatory cytokines.",
-              "Cytoplasmic NLRP3 inflammasome senses uric acid, necrotic cells, silica, or asbestos, assembling adaptor specks that activate caspase-1 to mature interleukin-1 beta and interleukin-18."
+              "The NLRP3 inflammasome in the cytoplasm senses uric acid, necrotic cells, silica or asbestos. It then activates caspase-1, which matures interleukin-1 beta and interleukin-18."
             ]
           }
         ],
@@ -547,13 +547,13 @@
       },
       {
         "title": "Innate immune cell aging",
-        "mnemonic": "Neutrophils linger, killer cells misfire, and resting dendritic cells already shout.",
+        "mnemonic": "Old neutrophils reach the microbe badly, and each old natural killer cell kills less.",
         "page": "50–52",
         "groups": [
           {
             "title": "",
             "items": [
-              "Neutrophils (about five-day lifespan) lose chemotaxis, phagocytosis, killing, extracellular traps, and survival signaling; elevated macrophage p38 mitogen-activated protein kinase impairs efferocytosis.",
+              "Neutrophils live about five days. With age they move, engulf, kill and form extracellular traps less well, and they answer less to survival signals. In macrophages, more p38 mitogen-activated protein kinase disturbs the removal of dead cells.",
               "Natural killer cells shift toward cytotoxic CD56-low over CD56-high subsets, yet per-cell killing drops, likely partly from reduced perforin recruitment.",
               "Dendritic cells make high basal cytokines without further Toll-like receptor boosting; monocytes lose surface Toll-like receptor-1, while tissue context modifies macrophage responses."
             ]
@@ -570,14 +570,14 @@
       },
       {
         "title": "Thymic T-cell aging",
-        "mnemonic": "Thymus to fat, rookies to veterans, and CD8 loses CD28.",
+        "mnemonic": "The thymus turns to fat, so new T cells are few and memory cells take over.",
         "page": "52–58",
         "groups": [
           {
             "title": "",
             "items": [
               "Recombinase activating genes cut and nonhomologous end joining repairs receptor DNA; positive selection keeps major histocompatibility recognition while negative selection deletes self-reactive clones.",
-              "Thymic involution (fat replacing epithelium) cuts new output, dropping excision circles and shifting naive CD45RA toward memory CD45RO T cells.",
+              "When the thymus shrinks and fat replaces its epithelium, fewer new T cells leave it, and the excision circles fall. The pool shifts from naive CD45RA cells to memory CD45RO cells.",
               "Latent cytomegalovirus drives oligoclonal expansions that shrink T cell receptor diversity (linked to shorter lifespan), while CD8 cells lose CD28 and downstream signaling."
             ]
           }
@@ -593,7 +593,7 @@
       },
       {
         "title": "B-cell humoral aging",
-        "mnemonic": "Marrow stays full, blood and AID fall, rogue clones rise.",
+        "mnemonic": "The marrow still makes B cells, but fewer of them switch their antibody class.",
         "page": "52–54, 58–59",
         "groups": [
           {
@@ -601,7 +601,7 @@
             "items": [
               "Bone marrow B cells rearrange heavy then light chains for surface immunoglobulin M; activation-induced cytidine deaminase (AID) drives class switching and somatic hypermutation.",
               "Human marrow B lymphopoiesis appears generally preserved, yet blood B cells, class-switched memory cells, day-seven plasmablasts, and AID (via lower E47) decline.",
-              "Monoclonal gammopathy affects up to three percent aged fifty or older and five percent aged seventy or older, alongside autoantibodies and frailty-linked repertoire loss."
+              "Monoclonal gammopathy affects up to 3% of people aged 50 or older and 5% of those aged 70 or older. Autoantibodies are more common too, and in frailty the repertoire of B cells is smaller."
             ]
           }
         ],
@@ -609,15 +609,15 @@
       },
       {
         "title": "Vaccines and immune modulation",
-        "mnemonic": "Boost the shot, hook a helper, brake mTOR.",
+        "mnemonic": "Older people need a stronger vaccine: a higher dose, an adjuvant or a carrier protein.",
         "page": "60–62",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fourfold-hemagglutinin high-dose flu vaccine and the squalene-adjuvanted (MF59) vaccine beat standard dose; the adjuvanted recombinant zoster vaccine shows no age-related loss of efficacy, unlike the live vaccine.",
-              "Twenty-three-valent polysaccharide vaccine is T-cell-independent without proven noninvasive pneumonia benefit; conjugation to a carrier protein (CRM197, a nontoxic diphtheria toxin mutant) recruits T-cell memory, cutting vaccine-strain invasive and noninvasive disease.",
-              "Messenger RNA COVID-19 vaccines (92% BNT162b2, 86% mRNA-1273) show initial 65+ efficacy; low-dose mechanistic target of rapamycin (mTOR) inhibition boosts flu antibody responses."
+              "For influenza, the high-dose vaccine with four times the hemagglutinin and the vaccine with the adjuvant MF59 are better than the standard dose. The recombinant zoster vaccine with adjuvant loses no efficacy with age, unlike the live vaccine.",
+              "The 23-valent polysaccharide vaccine works without T cells, and no benefit against noninvasive pneumonia is proven. When the polysaccharide is linked to a carrier protein (CRM197, a nontoxic diphtheria toxin), T cells form a memory. The conjugate vaccine lowers both invasive and noninvasive disease from its strains.",
+              "The first messenger RNA vaccines against the coronavirus had an excellent initial efficacy at age 65 and over: 92% for BNT162b2 and 86% for mRNA-1273. Low-dose inhibition of the mechanistic target of rapamycin (mTOR) improves the antibody response to influenza vaccine."
             ]
           }
         ],
@@ -1728,15 +1728,15 @@
     "10s": [
       {
         "title": "Competence vs capacity",
-        "mnemonic": "Court Competence versus Clinical Capacity — U ARE able: Understand, Appreciate, Reason, Express.",
+        "mnemonic": "U ARE able: Understand, Appreciate, Reason, Express.",
         "page": "151–152",
         "groups": [
           {
             "title": "",
             "items": [
-              "Judges rule legal competence; clinicians judge task-specific capacity. Neither rests on age, diagnosis, or eccentricity alone, and paternalism requires incapacity.",
-              "Understand clear facts after removing hearing or language barriers, appreciate personal consequences, reason using personal values, and express a choice.",
-              "Refusal or inconsistency prompts exploration, not automatic incapacity; capable adults may delegate consent, and impairment balances rights, protection, and public safety."
+              "A judge rules on legal competence, and a clinician judges the capacity for one task. Age, a diagnosis or eccentric behavior alone decides neither. Paternalism is justified only when capacity is lacking.",
+              "The patient has to understand the facts, once barriers of hearing or language are removed. The patient also has to see what they mean personally, reason by personal values, and express a choice.",
+              "A refusal or a change of mind is a reason to ask more, and it does not prove incapacity. A capable adult may delegate consent. When capacity is impaired, balance the patient's rights, protection and the safety of the public."
             ]
           }
         ],
@@ -1752,15 +1752,15 @@
       },
       {
         "title": "Capacity tools and voluntarism",
-        "mnemonic": "Memory, Language, Frontal frame capacity — Screens flag but never decide; Ask Why.",
+        "mnemonic": "A screening test raises a flag but never decides. Ask why.",
         "page": "151, 153–154",
         "groups": [
           {
             "title": "",
             "items": [
-              "Immediate memory, language, and frontal executive function underpin the four elements; frontal lobe problems can interfere with all four.",
-              "Screens that test cortical and frontal function, such as the St Louis University Mental Status examination or Montreal Cognitive Assessment, trigger deeper evaluation; no single cutoff score determines capacity.",
-              "Ask why to spot coercion or undue influence; pain, emotional distress, power relationships, and poor communication can change a choice."
+              "The four elements rest on immediate memory, language and the executive function of the frontal lobe. A frontal problem can disturb all four.",
+              "Tests of cortical and frontal function, such as the St Louis University Mental Status examination or the Montreal Cognitive Assessment, lead to a deeper evaluation. No single cutoff decides on capacity.",
+              "Ask why the patient chose this, and you may discover coercion or undue influence. Pain, distress, power relationships and poor communication can change a choice."
             ]
           }
         ],
@@ -1770,15 +1770,15 @@
       },
       {
         "title": "Task-specific capacity domains",
-        "mnemonic": "Bills go before Wills; Person and Purse — Task-specific capacity spares Health Proxy.",
+        "mnemonic": "The ability to handle money goes before the ability to make a will.",
         "page": "152–155",
         "groups": [
           {
             "title": "",
             "items": [
-              "Guardianship splits into person or finance (trend toward limited guardianship); power of attorney or informal care may avoid court.",
-              "Medical choices rarely need formal test scores, just interview documentation; self-care action follows frontal deficits, unsafe daily function, and often refusal of workable help.",
-              "Will making and health-proxy naming are felt to outlast financial capacity, whereas hypothetical living wills can challenge even intact adults."
+              "Guardianship can be for the person or for the finances, and the trend is to limit it. A power of attorney or informal care may avoid the court.",
+              "A medical choice rarely needs a formal test score. A thoughtful interview and a written description are usually enough. In self-care, frontal findings and a proven inability to manage often justify action, above all when the patient refuses safe help.",
+              "The capacity to make a will or to name a health proxy is felt to last longer than financial capacity. A living will about imagined situations can be hard even for an intact adult."
             ]
           }
         ],
@@ -1788,15 +1788,15 @@
       },
       {
         "title": "Substituted judgment and assent",
-        "mnemonic": "Wait out fog; stand in past shoes, ask present assent, raise the research bar.",
+        "mnemonic": "In delirium, wait if you can. If you cannot, decide as the patient would have.",
         "page": "151, 153, 155",
         "groups": [
           {
             "title": "",
             "items": [
-              "In transient delirium or recent stroke, delay nonurgent choices; otherwise an interim surrogate follows prior wishes or protects life and function when unknown.",
-              "Substituted judgment decides as the patient would (best interests if wishes are unknown), paired with patient assent reflecting present willingness and comfort.",
-              "Research risks are more abstract, requiring higher capacity than standard care, dual surrogate consent with patient assent, and asking why someone is volunteering."
+              "In delirium or after a recent stroke, put off any choice that is not urgent. Otherwise an interim surrogate follows the patient's earlier wishes. If these are unknown, protect life and function.",
+              "Substituted judgment decides as the patient would have, and by best interests when the wishes are unknown. It goes together with the assent of the patient, which shows present willingness and comfort.",
+              "The risks of research are more abstract, so research needs more capacity than ordinary care. The surrogate consents and the patient assents. Ask why the person is volunteering."
             ]
           }
         ],
@@ -2823,15 +2823,15 @@
     "16s": [
       {
         "title": "Nursing home resident subgroups",
-        "mnemonic": "Patients Pass, Residents Remain: Home Meets Clinic",
+        "mnemonic": "Short-stay patients go home. For long-stay residents the facility is home.",
         "page": "221–224",
         "groups": [
           {
             "title": "",
             "items": [
-              "Eight goals balance safe care, autonomy, function, and dignity across six subgroups: three short-stay patients and three long-stay residents.",
-              "Mental and functional status rank at least equal to medical diagnoses; certified nursing assistants provide vital daily observations for individualized care plans.",
-              "Weigh high risk-to-benefit ratios before sedated imaging, nitrates (postural falls), or tight chronic-disease targets in frail residents with fluctuating intake."
+              "The goals of care balance safety, autonomy, function and dignity. They differ between short-stay patients and long-stay residents, because the groups are so different.",
+              "Mental and functional status count at least as much as the medical diagnoses. The daily observations of nursing assistants are vital for an individual care plan.",
+              "Weigh the risks first. Imaging may need sedation. Nitrates can cause falls with postural hypotension. Sugar is hard to control when intake fluctuates. Tight targets can harm the very old."
             ]
           }
         ],
@@ -2840,15 +2840,15 @@
       },
       {
         "title": "Interdisciplinary care and SOAP (subjective, objective, assessment, plan) notes",
-        "mnemonic": "Hands-On Beats Phone; SOAP Scrubs 'Stable'",
+        "mnemonic": "See the resident, don't just phone. Write a SOAP note, not just \"stable\".",
         "page": "224–230",
         "groups": [
           {
             "title": "",
             "items": [
-              "Assess medically within 72 hours (up to 1 week), follow monthly for 90 days, and plan care within 2 weeks then quarterly.",
-              "Onsite acute evaluation by a physician, nurse practitioner, or physician assistant beats phone calls; infection, dehydration, and adverse drug effects top the differential.",
-              "Send the clinical face sheet on transfer, write subjective, objective, assessment, and plan (SOAP) notes, and engage direct-care staff in continuous quality improvement."
+              "See the resident within 72 hours, or 1 week at most. Then visit every month for 90 days. The care plan is made within 2 weeks and reviewed every quarter.",
+              "In an acute change, a physician, nurse practitioner or physician assistant at the bedside is better than a phone call. First think of infection, dehydration and side effects of drugs.",
+              "Send the clinical face sheet with every transfer. Write notes in the SOAP form (subjective, objective, assessment and plan), and bring the direct-care staff into quality improvement."
             ]
           }
         ],
@@ -2857,15 +2857,15 @@
       },
       {
         "title": "Long-stay resident prevention",
-        "mnemonic": "Prevent by Prognosis, Not by Calendar",
+        "mnemonic": "Prevention depends on the prognosis, not on the calendar.",
         "page": "228, 231–232",
         "groups": [
           {
             "title": "",
             "items": [
-              "Skip annual screening if time to benefit exceeds life expectancy; weigh long-stay residents monthly and review physical, sensory, dental, and mental status yearly.",
-              "Give yearly influenza vaccine to residents and staff, antivirals within 24–48 hours of suspected outbreak, and tetanus boosters every 10 years (5, prone).",
-              "Never give continuous antibiotic prophylaxis for chronic catheters; avoid routine asymptomatic urine cultures and arbitrary monthly changes, preferring intermittent catheterization when practical."
+              "Leave out a yearly screening test if its benefit comes later than the life expectancy. Weigh long-stay residents every month. Review physical, sensory, dental and mental status every year.",
+              "Give influenza vaccine yearly to residents and staff. Start antivirals within 24 to 48 hours of a suspected outbreak. Give a tetanus booster every 10 years, or every 5 with a tetanus-prone wound.",
+              "Never give continuous preventive antibiotics for a chronic catheter. Avoid routine urine cultures without symptoms and fixed monthly changes. Where it is practical, prefer intermittent catheterization."
             ]
           }
         ],
@@ -2881,14 +2881,14 @@
       },
       {
         "title": "INTERACT and hospital transfers",
-        "mnemonic": "INTERACT: Intercept Early, Act Onsite",
+        "mnemonic": "INTERACT: catch change early and treat it on site.",
         "page": "221, 230, 232–233",
         "groups": [
           {
             "title": "",
             "items": [
-              "Adverse events cluster in the first 1–2 months after admission and early readmissions are common; each hospital transfer risks delirium and deconditioning.",
-              "Interventions to Reduce Acute Care Transfers (INTERACT) covers 10 conditions via six strategies: early detection, onsite care, advance planning, documentation, communication, and workflow integration.",
+              "Adverse events cluster in the first 1–2 months after admission, and early readmissions are common. Every transfer to hospital brings a risk of delirium and deconditioning.",
+              "The INTERACT program (Interventions to Reduce Acute Care Transfers) covers 10 conditions. It works by early detection, care on site, advance planning, documentation, communication and a fit into the daily work.",
               "Respiratory alert: temp >38.1 °C, apical HR >100 or <50/min, RR >28 or <10/min, systolic BP <90 or >200 mm Hg, SpO2 <90%, glucose <70 or >300 mg/dL, or unable to eat/drink."
             ]
           }
@@ -2898,14 +2898,14 @@
       },
       {
         "title": "Post-COVID facility ethics",
-        "mnemonic": "From Bedtime Choice to Do Not Hospitalize",
+        "mnemonic": "Ethical questions run from bedtime to \"Do Not Hospitalize\".",
         "page": "234–235",
         "groups": [
           {
             "title": "",
             "items": [
-              "Daily ethical dilemmas affect capable residents too across five domains: autonomy, decision-making capacity, surrogate decision making, quality of life, and treatment intensity.",
-              "No standard capacity tool exists for this population; facilities should maintain or join an ethics committee to guide policy and difficult cases.",
+              "Ethical dilemmas come up every day, also with capable residents. They concern autonomy, the capacity to decide, the surrogate's decisions, quality of life and how intensive treatment should be.",
+              "There is no standard test of capacity for these residents. A facility should have or join an ethics committee, which guides policy and difficult cases.",
               "Following early COVID-19 pandemic staffing shortages (when positive viral tests or close exposure required ≥14-day staff work quarantines), eight preparedness priorities include an infection preventionist, telemedicine, deprescribing, Do Not Hospitalize orders, and smaller homelike units."
             ]
           }
@@ -2973,14 +2973,14 @@
       },
       {
         "title": "Complex nursing vs rehabilitation",
-        "mnemonic": "Rehabilitation Beats Complex: Permanent Status Plus Seven",
+        "mnemonic": "Rehabilitation potential rules out complex nursing.",
         "source": "Israel Ministry of Health (MoH), Medical Administration Circular 4/2010 (Complex Nursing Geriatric Departments, 10.02.2010); Medical Administration Circular 4/2009 (Geriatric Rehabilitation Criteria, 14.01.2009)",
         "groups": [
           {
             "title": "",
             "items": [
               "Complex nursing requires permanent Nursing or Cognitively Frail status plus one of seven: instability, stage 3–4 pressure ulcer, prolonged intravenous therapy, or dialysis.",
-              "Remaining three: active oncology, transfusions over once monthly, or tracheostomy, bilevel positive airway pressure, or suction over once daily; rehabilitation potential excludes complex nursing.",
+              "The other conditions are actively treated cancer, transfusions more than once a month, and a tracheostomy, bilevel positive airway pressure, or suction more than once a day. Rehabilitation potential excludes complex nursing.",
               "Pressure ulcers or feeding tubes (unless preventing therapy) and temporary non-weight-bearing do not delay rehabilitation; inpatient minimums are 14 orthopedic or 25 neurological days (neurological inpatient threshold: Barthel Index <16)."
             ]
           }
@@ -4068,15 +4068,15 @@
     "23s": [
       {
         "title": "Unhealthy substance spectrum, alcohol limits, and misuse",
-        "mnemonic": "14 g = 1 drink; Less alcohol is best, Zero if driving/drugs; Prescriptions are physician-sourced and unintentional.",
+        "mnemonic": "A standard drink is 14 g. None when driving.",
         "page": "317–319",
         "groups": [
           {
             "title": "",
             "items": [
               "Limits shrank: healthy older adults on no medications, ≤3 drinks a day and ≤7 a week; then ≤2 (men) and ≤1 (women) for all adults; Israel's Ministry of Health now advises older adults to avoid alcohol.",
-              "Zero if driving, on interacting drugs, with a contraindicating illness, in recovery, or unable to control intake.",
-              "Prescription misuse in older adults: more often from their own physicians than in younger adults, and mostly unintentional (overprescription, dosing errors, mix-ups)."
+              "Alcohol is out before driving, with drugs that interact, in an illness that forbids it, in recovery, or when the patient cannot control the intake.",
+              "Older adults who misuse prescription drugs rely on their own physicians much more than younger adults do. The misuse is often unintentional: overprescription, dosing errors and mix-ups."
             ]
           }
         ],
@@ -4085,15 +4085,15 @@
       },
       {
         "title": "Risk factors, pharmacokinetics, and drug interactions",
-        "mnemonic": "Sick Quitters skew drinker data; Less water concentrates ethanol, More fat traps diazepam.",
+        "mnemonic": "Sick people stop drinking, so drinkers look healthier than they are.",
         "page": "319–321",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sick quitters: ill people stop drinking, so drinkers look healthier in observational studies.",
-              "Less water: more blood alcohol per drink. More fat: diazepam sedates longer. Net: lower tolerance and less awareness of impairment.",
-              "Pairs to remember: alcohol + niacin (flushing), alcohol + nitrates (hypotension), opioids + sedatives (oversedation), alcohol + benzodiazepines (injury, cognitive harm)."
+              "Ill people stop drinking (\"sick quitters\"), so drinkers look healthier in observational studies.",
+              "An older body holds less water, so each drink gives a higher blood alcohol. It holds more fat, so diazepam sedates longer. The result is lower tolerance, and the patient notices the impairment less.",
+              "Pairs to remember: alcohol with niacin flushes, and alcohol with nitrates drops the pressure. Opioids with sedatives oversedate. Alcohol with benzodiazepines adds injury and cognitive harm."
             ]
           }
         ],
@@ -4110,7 +4110,7 @@
             "items": [
               "Exam 2026: alert 90-year-old on venlafaxine, mirtazapine, quetiapine and scheduled clonazepam: clonazepam goes first; intact cognition does not excuse a benzodiazepine (American Geriatrics Society Beers 2023).",
               "Beers exceptions: seizures, rapid eye movement sleep behavior disorder, benzodiazepine or alcohol withdrawal, severe generalized anxiety, periprocedural anesthesia; quetiapine is allowed as an adjunct in major depression.",
-              "Dependence is not addiction: regular use can cause physical dependence without a substance use disorder, so taper, never stop abruptly."
+              "Physical dependence is not addiction. Regular use can cause it without a substance use disorder, so taper and never stop abruptly."
             ]
           }
         ],
@@ -4126,15 +4126,15 @@
       },
       {
         "title": "Nonstigmatizing language and geriatric screening tools",
-        "mnemonic": "No \"addict\", no \"dirty\"; for older drinkers the bar drops: AUDIT five, MAST five, a single CAGE \"yes\".",
+        "mnemonic": "Never write \"addict\". Older drinkers have lower cutoffs.",
         "page": "321–323",
         "groups": [
           {
             "title": "",
             "items": [
-              "Talk about it like diabetes: a chronic, relapsing brain disease; avoid \"abuse\", \"addict\", \"junkie\", \"clean/dirty\".",
-              "CAGE trap: misses binge drinking and cannot tell past from current use; CAGE-AID (adapted to include drugs) is untested in older adults.",
-              "A positive screen is not a diagnosis: next comes a full assessment, including cognition and fall risk."
+              "Speak about it as about diabetes, a chronic, relapsing disease. Avoid \"abuse\", \"addict\", \"junkie\" and \"clean\" or \"dirty\".",
+              "CAGE misses binge drinking and cannot tell past use from current use. CAGE-AID, which includes drugs, has not been tested in older adults.",
+              "A positive screen is not a diagnosis. The next step is a full assessment, which includes cognition and the risk of falls."
             ]
           }
         ],
@@ -4143,14 +4143,14 @@
       },
       {
         "title": "DSM-5 diagnosis and geriatric underdiagnosis pitfalls",
-        "mnemonic": "Orphaned at One (need ≥2 of 11 in 12 months): Aging lowers tolerance and hides work clues.",
+        "mnemonic": "Two criteria within 12 months make a disorder. A single one still deserves a talk.",
         "page": "318, 322–323",
         "groups": [
           {
             "title": "",
             "items": [
-              "Orphaned at one: one criterion is subthreshold (\"diagnostic orphan\") yet still worth a brief intervention.",
-              "Why the criteria miss older adults: tolerance falls rather than rises, retirement hides role failure, problems get blamed on aging, withdrawal is subtle and protracted."
+              "A patient with one criterion does not reach the threshold (a \"diagnostic orphan\"), but a brief intervention is still worthwhile.",
+              "The criteria miss older adults. Their tolerance falls instead of rising, retirement hides failure at work, problems are blamed on aging, and withdrawal is subtle and long."
             ]
           }
         ],
@@ -4159,15 +4159,15 @@
       },
       {
         "title": "Screening, Brief Intervention, and Referral to Treatment (SBIRT), psychosocial care and acute withdrawal",
-        "mnemonic": "SBIRT matches severity; Slow-paced notes for cognitive-behavioral therapy (CBT); Alcohol withdrawal gets benzos + thiamine, avoid antipsychotics.",
+        "mnemonic": "Alcohol withdrawal gets benzodiazepines. Avoid antipsychotics.",
         "page": "323–324",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screening, Brief Intervention, and Referral to Treatment (SBIRT): brief interventions (15 minutes to four 1-hour sessions) suit use without a disorder; a suspected disorder means referral.",
-              "Cognitive-behavioral therapy (CBT) for older adults: notes, slower pace, summaries; motivational interviewing is harder when drinking is \"one last pleasure\".",
-              "Older adult in alcohol or benzodiazepine withdrawal: inpatient or closely monitored care. Alcohol withdrawal: starts in 5–10 hours, peaks on days 2–3; benzodiazepines plus thiamine, no antipsychotics (seizures)."
+              "Brief interventions, from 15 minutes to four 1-hour sessions, suit unhealthy use without a disorder. When you suspect a disorder, refer the patient.",
+              "Cognitive-behavioral therapy (CBT) for older adults goes more slowly, with notes and summaries. Motivational interviewing is harder when drinking is \"one last pleasure\".",
+              "An older adult in alcohol or benzodiazepine withdrawal needs inpatient or closely monitored care. Alcohol withdrawal starts within 5 to 10 hours and peaks on day 2 or 3. Treat it with benzodiazepines. Add thiamine. Avoid antipsychotics, which may raise the risk of seizures."
             ]
           }
         ],
@@ -4176,15 +4176,15 @@
       },
       {
         "title": "Pharmacotherapy for alcohol use disorder (AUD)",
-        "mnemonic": "Naltrexone Now (off opioids, healthy liver), Acamprosate After abstinence (watch the kidneys), Disulfiram Don't.",
+        "mnemonic": "For alcohol use disorder, start with naltrexone. Acamprosate comes after the patient has stopped.",
         "page": "324–325",
         "groups": [
           {
             "title": "",
             "items": [
-              "Naltrexone Now: the only AUD drug tested (short term) in older adults; can start while still drinking; needs 7–10 opioid-free days; not with prescribed opioids, acute hepatitis or liver failure.",
-              "Acamprosate After: for protracted withdrawal after initial abstinence; dose by kidney function; fine in liver disease and with opioids; three times daily hurts adherence.",
-              "Disulfiram Don't: the alcohol reaction (flushing, tachycardia, blood pressure swings) endangers older hearts and livers."
+              "Naltrexone now: it is the only AUD drug tested in older adults, in short-term trials. It can be started while the patient still drinks. It needs 7 to 10 opioid-free days. Do not give it with prescribed opioids, acute hepatitis or liver failure.",
+              "Acamprosate after: it works best after initial abstinence. It eases protracted withdrawal. It needs dosing three times a day and a lower dose in renal insufficiency. It can be used in liver disease and with opioids. Adherence may be hard.",
+              "Avoid disulfiram. Its reaction with alcohol (flushing, tachycardia, swings of blood pressure) is dangerous for an older heart and liver."
             ]
           }
         ],
@@ -4193,14 +4193,14 @@
       },
       {
         "title": "Medications for opioid use disorder, naloxone, and tobacco",
-        "mnemonic": "Buprenorphine's Ceiling beats a full agonist; Naloxone kit at 50 a day; Varenicline plus nicotine replacement leads tobacco.",
+        "mnemonic": "Buprenorphine has a ceiling. Give naloxone at 50 morphine milligram equivalents a day.",
         "page": "324–326",
         "groups": [
           {
             "title": "",
             "items": [
-              "Medications for opioid use disorder beat counseling alone and cut mortality; buprenorphine's ceiling makes it likely safer to start than methadone (less respiratory depression, safer with arrhythmias, no renal adjustment).",
-              "Naloxone kit and training at 50 morphine milligram equivalents (MME) a day or with a benzodiazepine; family and caregivers can be trained too.",
+              "Medications for opioid use disorder come before counseling alone. They cut mortality. Buprenorphine's ceiling effect makes respiratory depression and overdose less likely than with methadone. It is likely safer with ventricular arrhythmias. It needs no renal dose adjustment.",
+              "Give a naloxone kit and training from 50 morphine milligram equivalents (MME) a day, or when the patient also takes a benzodiazepine. The family and caregivers can be trained too.",
               "Tobacco (adult data): varenicline is the best single drug, varenicline plus nicotine replacement therapy (NRT) the best combination, two NRTs beat one."
             ]
           }
@@ -4210,14 +4210,14 @@
       },
       {
         "title": "Follow-up and long-term recovery outcomes",
-        "mnemonic": "Older adults thrive in age-tailored care: treat relapse like a heart-failure or diabetes flare, re-engage without judgment.",
+        "mnemonic": "Treat a relapse like a flare of heart failure: adjust the treatment, and do not judge.",
         "page": "321, 324, 326",
         "groups": [
           {
             "title": "",
             "items": [
               "Some studies suggest older adults do better than younger ones in specialized, age-tailored treatment.",
-              "Return to use is common, like a heart-failure flare: adjust treatment and re-engage, without judgment."
+              "Return to use is common. Adjust the treatment and bring the patient back in, without judgment."
             ]
           }
         ],
@@ -5838,14 +5838,14 @@
     "31s": [
       {
         "title": "Dysphagia definitions and aspiration",
-        "mnemonic": "Presby-aged, Globus-lump, Dys-danger; Silent sinks without a sound.",
+        "mnemonic": "A slow old swallow is normal. Silent aspiration gives no cough.",
         "page": "437–438",
         "groups": [
           {
             "title": "",
             "items": [
-              "Presbyphagia is a healthy older swallow and globus a lump sensation; calling either dysphagia invites overtreatment.",
-              "Silent aspiration passes below the true vocal folds with no cough or throat clearing, so a quiet meal does not rule it out."
+              "Presbyphagia is the slower swallow of a healthy older person, and globus is the feeling of a lump. If either is called dysphagia, the patient is overtreated.",
+              "In silent aspiration, material passes below the true vocal folds without a cough or throat clearing. A quiet meal therefore does not rule it out."
             ]
           }
         ],
@@ -5861,15 +5861,15 @@
       },
       {
         "title": "Normal swallowing physiology",
-        "mnemonic": "Oral hands off to Gravity; True folds are the last lock.",
+        "mnemonic": "The mouth hands off to gravity. The true folds are the last lock.",
         "page": "438–442",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mouth phase is horizontal and volitional; the pharyngeal phase is vertical and gravity helps.",
-              "Three closures guard the airway: aryepiglottic folds, false vocal folds, then true vocal folds as the last line of defense.",
-              "The upper esophageal sphincter opens before the bolus arrives: relaxation, compliant tissue, hyolaryngeal traction, bolus push."
+              "The mouth phase is horizontal and under the patient's control. The pharyngeal phase is vertical, so gravity helps.",
+              "Three closures guard the airway: first the aryepiglottic folds, then the false vocal folds, and last the true vocal folds.",
+              "The upper esophageal sphincter opens before the bolus arrives. It relaxes, its tissue stretches, the hyoid and larynx pull it open, and the bolus pushes."
             ]
           }
         ],
@@ -5878,15 +5878,15 @@
       },
       {
         "title": "Presbyphagia and swallowing reserve",
-        "mnemonic": "Presbyphagia: paused pharynx, pooled pockets, narrowed reserve.",
+        "mnemonic": "In normal aging the pharynx starts late, and food can pool.",
         "page": "442–444",
         "groups": [
           {
             "title": "",
             "items": [
-              "The older swallow is slower, not unsafe: pharyngeal events start later, so the bolus can pool beside an open airway.",
-              "Reserve is the gap between maximal tongue pressure (falls) and swallow pressure (stays young); central nervous system drugs, nasogastric tubes, tracheostomy or frailty use it up.",
-              "Trap: thin water and tea outrun the slowed swallow."
+              "The older swallow is slower but not unsafe. The pharynx starts later, so the bolus can pool beside an open airway.",
+              "The reserve is the gap between the maximal pressure of the tongue, which falls with age, and the pressure of a swallow, which stays the same. Drugs that act on the brain, a nasogastric tube, a tracheostomy or frailty use it up.",
+              "Thin liquids such as water and tea run ahead of the slow swallow."
             ]
           }
         ],
@@ -5895,15 +5895,15 @@
       },
       {
         "title": "Dysphagia etiologies and risks",
-        "mnemonic": "Weak grip, Inhaled sip, Brain blip, or Tube slip.",
+        "mnemonic": "A weak grip goes with a weak tongue. Old people also swallow while they breathe in.",
         "page": "444–446",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tongue pressure tracks handgrip strength: sarcopenia and frailty predict dysphagia.",
-              "Older adults swallow more often during inspiration, so material can enter the airway when breathing resumes.",
-              "Traps: vertebral osteophytes alone rarely cause dysphagia; feeding a delirious patient may be disastrous."
+              "The pressure of the tongue goes with the strength of the hand grip, so sarcopenia and frailty predict dysphagia.",
+              "Older adults swallow more often while they breathe in, so material can enter the airway when the breathing starts again.",
+              "Vertebral osteophytes alone rarely cause dysphagia. Feeding a delirious patient can be a disaster."
             ]
           }
         ],
@@ -5929,7 +5929,7 @@
       },
       {
         "title": "Myasthenia gravis dysphagia",
-        "mnemonic": "Myasthenia gravis: Muscles Give out late, rebound with rest",
+        "mnemonic": "Myasthenia gravis: muscles give out late and rebound with rest.",
         "page": "445",
         "groups": [
           {
@@ -5957,15 +5957,15 @@
       },
       {
         "title": "Drug-induced dysphagia mechanisms",
-        "mnemonic": "Dry as a bone, Slow wave tone, Sedated tongue, Pill-burned tube.",
+        "mnemonic": "Drugs dry the mouth, slow the esophagus, sedate the swallow or burn as a pill.",
         "page": "446",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dry: anticholinergics; diuretics and calcium channel blockers dry the mouth by other mechanisms.",
-              "Slow: dihydropyridines and nitrates reduce peristalsis and relax the lower esophageal sphincter.",
-              "Sedated: delirium-promoting drugs and antipsychotics delay bulbar responses; Pill-burned: large pills that stall in the esophagus."
+              "Anticholinergics dry the mouth. Diuretics and calcium channel blockers do the same by other mechanisms.",
+              "Dihydropyridines and nitrates weaken peristalsis and relax the lower esophageal sphincter.",
+              "Antipsychotics and drugs that promote delirium delay the bulbar responses. Large pills can get stuck in the esophagus and injure it."
             ]
           }
         ],
@@ -5981,15 +5981,15 @@
       },
       {
         "title": "Dysphagia symptom localization",
-        "mnemonic": "Mouth packs, Throat chokes, Chest hangs up; Solids block, Both misfire.",
+        "mnemonic": "Mouth packs, throat chokes, chest hangs up.",
         "page": "445–447",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mouth can't start the swallow; throat chokes at once or after a delay; chest sticks behind the sternum seconds later.",
-              "Solids only means mechanical (intermittent ring; progressive stricture or cancer); solids and liquids mean a motility disorder.",
-              "Mimics: in frail patients, depression or early parkinsonism can show only weight loss and slow eating."
+              "When the problem is in the mouth, the swallow cannot start. In the throat, the patient chokes at once or a little later. In the chest, food sticks behind the sternum seconds after the swallow.",
+              "Trouble with solids only means a mechanical cause. If it comes and goes, think of a ring, and if it gets worse, of a stricture or cancer. Trouble with solids and liquids means a motility disorder.",
+              "In a frail patient, depression or early parkinsonism can look the same: only weight loss and slow eating."
             ]
           }
         ],
@@ -6005,7 +6005,7 @@
             "title": "",
             "items": [
               "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing, choking.",
-              "Trap: evidence does not support routine bedside screening of general inpatients aged 65 or older without stroke or Parkinson disease; it misses silent aspiration and shows no pathophysiology."
+              "The evidence does not support routine bedside screening of all inpatients aged 65 or older without stroke or Parkinson disease."
             ]
           }
         ],
@@ -6014,14 +6014,14 @@
       },
       {
         "title": "Videofluoroscopy and endoscopic evaluation",
-        "mnemonic": "Bedside suspects, Barium films motion, Scope feeds real food.",
+        "mnemonic": "The bedside test only raises suspicion. Barium shows the movement, and the scope tests real food.",
         "page": "448–449",
         "groups": [
           {
             "title": "",
             "items": [
-              "The bedside exam only raises suspicion; no cough does not exclude silent aspiration.",
-              "Videofluoroscopy (modified barium swallow) is most used and tests postures and textures; fiberoptic endoscopic evaluation of swallowing (FEES) is portable and uses real food but whites out mid-swallow."
+              "The bedside examination only raises a suspicion, because silent aspiration gives no cough.",
+              "Videofluoroscopy (modified barium swallow) is used most, and it tests postures and textures. Fiberoptic endoscopic evaluation of swallowing (FEES) is portable and uses real food, but during the swallow itself the view is lost."
             ]
           }
         ],
@@ -6030,14 +6030,14 @@
       },
       {
         "title": "Swallowing postures and exercises",
-        "mnemonic": "Turn Toward the Trouble, Tuck the chin, Train the tongue.",
+        "mnemonic": "Turn toward the trouble, tuck the chin, train the tongue.",
         "page": "449–450",
         "groups": [
           {
             "title": "",
             "items": [
-              "Turn toward the weak side, tuck the chin for uncoupled swallows, and avoid tipping the head back (use a cut-out cup or straw).",
-              "Exercise builds reserve rather than draining it: tongue strengthening, expiratory muscle training and head-lift programmes."
+              "Turn the head toward the weak side. Tuck the chin when the parts of the swallow are not coordinated. Do not tip the head back, and use a cut-out cup or a straw.",
+              "Exercise builds the reserve and does not drain it. It includes tongue strengthening, expiratory muscle training and head lifts."
             ]
           }
         ],
@@ -6046,14 +6046,14 @@
       },
       {
         "title": "Thickened liquids and free water",
-        "mnemonic": "Thick stops spills fast, yet Thirst climbs; Free water flows between meals.",
+        "mnemonic": "Thick stops spills fast. Thirst is the risk. Free water goes between meals.",
         "page": "450",
         "groups": [
           {
             "title": "",
             "items": [
-              "Honey-thick stops aspiration best on screen, yet 3-month pneumonia did not differ from chin-down, and thickened liquids brought more dehydration.",
-              "Free water between meals after oral care was tested only in small, ambulatory, cognitively intact rehabilitation groups."
+              "On the screen, honey-thick liquid stopped aspiration best. Yet pneumonia over 3 months was the same as with the chin-down posture, and thickened liquids caused more dehydration.",
+              "Free water between meals, after mouth care, was tested only in small groups in rehabilitation who could walk and had intact cognition."
             ]
           }
         ],
@@ -6062,13 +6062,13 @@
       },
       {
         "title": "Aspiration pneumonia prevention",
-        "mnemonic": "Sit up for pills, Scrub the mouth, Spare the cough.",
+        "mnemonic": "Sit up for pills. Scrub the mouth. Spare the cough.",
         "page": "451",
         "groups": [
           {
             "title": "",
             "items": [
-              "Take pills upright with plenty of water; check which tablets may be crushed.",
+              "Take pills sitting up, with plenty of water. Check which tablets may be crushed.",
               "Clean the mouth several times daily, although a nursing-home brushing-plus-chlorhexidine trial did not lower pneumonia.",
               "Trap: antipsychotics, sedatives and unneeded proton pump inhibitors raise risk; angiotensin-converting enzyme inhibitors may protect by boosting cough."
             ]
@@ -6091,14 +6091,14 @@
       },
       {
         "title": "Feeding tube harm evidence",
-        "mnemonic": "To tube or not: tubes add sores, not survival",
+        "mnemonic": "Feeding tubes bring pressure ulcers, not a longer life.",
         "page": "444, 451",
         "groups": [
           {
             "title": "",
             "items": [
-              "Swallow tests alone do not decide: weigh autonomy, dignity and quality of life; the competent patient's wishes come before the family's.",
-              "No evidence that tubes prolong survival in dementia or that early placement helps poststroke recovery; tubes still carry diarrhea and pressure-ulcer risk."
+              "The swallow test alone does not decide. Weigh autonomy, dignity and quality of life. The wishes of a competent patient come before those of the family.",
+              "There is no evidence that a tube prolongs survival in dementia, or that placing it early helps recovery after a stroke. It still carries a risk of diarrhea and pressure ulcers."
             ]
           }
         ],
@@ -6119,7 +6119,7 @@
       },
       {
         "title": "Hand-feeding in dementia",
-        "mnemonic": "Hand-feed, don't tube-feed: food over tubes in advanced dementia",
+        "mnemonic": "In advanced dementia, feed by hand and not by tube.",
         "page": "451",
         "groups": [
           {
@@ -6387,16 +6387,16 @@
     "33s": [
       {
         "title": "Low-vision epidemiology and functional impact",
-        "mnemonic": "Arthritis, Heart, then Eyes: vision is third in line for daily-living help.",
+        "mnemonic": "Arthritis and heart disease come first, and vision is third for daily-living help.",
         "page": "469–470",
         "groups": [
           {
             "title": "",
             "items": [
-              "Activities of daily living (ADLs): vision loss ranks third for needing help, behind arthritis and heart disease.",
-              "Versus sighted peers: twice the difficulty walking, three times the trouble getting outside or making a meal.",
-              "About 60% of community-dwelling visually impaired adults carry another impairment: hearing, falls, stamina or cognition.",
-              "Most keep useful vision, so rehabilitation pays."
+              "Among the reasons that people need help with activities of daily living (ADLs), vision loss is third, after arthritis and heart disease.",
+              "Compared with sighted peers, they are twice as likely to have difficulty walking, and three times as likely to struggle to get outside or make a meal.",
+              "About 60% of visually impaired adults who live in the community have another impairment too: hearing, falls, stamina or cognition.",
+              "Most keep some useful vision, so rehabilitation is worth the effort."
             ]
           }
         ],
@@ -6405,16 +6405,16 @@
       },
       {
         "title": "Normal visual aging versus pathologic acuity loss",
-        "mnemonic": "Aging dims, glares and fades, but does not blur the bright chart: a drop on the high-contrast chart is disease.",
+        "mnemonic": "Aging hurts vision in dim light and glare. A clear drop on the high-contrast chart means disease.",
         "page": "470–472",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2020: slower focusing, dark-color confusion and slow dark adaptation are normal; a clear drop in corrected high-contrast acuity is pathologic.",
-              "Most aging changes (clouded media, light scatter, small pupil) are not fixed by spectacles.",
-              "Pill pastels and navy, black or brown blur first: ask how she tells her tablets apart.",
-              "Bright to dim: sunglasses on outside, off inside, and wait before walking."
+              "Slower focusing, confusion of dark colors and slow adaptation to the dark are normal aging. A clear drop in corrected high-contrast acuity is disease.",
+              "Spectacles do not fix most changes of aging, such as clouded media, scattered light and a small pupil.",
+              "Pale pill colors are hard to tell apart. So are navy, black and brown. Ask how she tells her tablets apart.",
+              "When going from bright light into a dim room, take the sunglasses off inside, and wait before walking."
             ]
           }
         ],
@@ -6430,14 +6430,14 @@
       },
       {
         "title": "Multifocal spectacles and falls prevention",
-        "mnemonic": "The Bifocal Bottom Blurs the step.",
+        "mnemonic": "The bottom of a bifocal blurs the step.",
         "page": "472",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chin-tucking to look over the reading segment worsens postural sway.",
-              "Fall-prone? Ask the eye specialist about separate near and distance glasses.",
+              "Tucking the chin to look over the reading part of the glasses makes the body sway more.",
+              "If the patient tends to fall, ask the eye specialist about separate glasses for near and for distance.",
               "Trial trap: distance-only glasses helped only regular outdoor walkers and raised outdoor falls in people who rarely go out."
             ]
           }
@@ -6447,16 +6447,16 @@
       },
       {
         "title": "Leading ocular causes of low vision",
-        "mnemonic": "Macula Waves, Diabetes Fluctuates, Cataract Glares, Glaucoma pops up like a Jack-in-the-box.",
+        "mnemonic": "Macular disease takes the center, glaucoma takes the edges, and cataract brings glare.",
         "page": "473–474",
         "groups": [
           {
             "title": "",
             "items": [
-              "Age-related macular degeneration (AMD): bilateral central scotomas usually create a preferred retinal locus (PRL), sometimes without her knowing a scotoma exists.",
-              "Diabetic retinopathy: sudden 'smoky vision, dropped veil, black or red strings' means hemorrhage.",
-              "Cataract: operate when it interferes with her lifestyle; an intraocular lens implant restores normal acuity in most.",
-              "Glaucoma takes the periphery: collisions, and a startle when people pop into view."
+              "In age-related macular degeneration (AMD), both eyes usually lose the center, and the patient looks with another spot of the retina, the preferred retinal locus (PRL). Some patients do not even know that a scotoma exists.",
+              "In diabetic retinopathy, sudden \"smoky vision\", a \"dropped veil\" or \"black or red strings\" mean a hemorrhage.",
+              "Operate on a cataract when it interferes with the patient's life. In most patients an intraocular lens restores normal acuity.",
+              "Glaucoma takes the peripheral field. She may bump into things outside that field. People who suddenly pop into view can startle her."
             ]
           }
         ],
@@ -6471,10 +6471,10 @@
           {
             "title": "",
             "items": [
-              "Patients often do not know a field is missing: only perimetry finds it.",
+              "Patients often do not know that a part of the field is missing, and only perimetry finds it.",
               "Hemianopsia is the commonest field loss, then quadranopsia, then paracentral scotoma.",
               "Neglect shows as a half-shaved face or a half-dressed body.",
-              "Traumatic brain injury (TBI) trap: an undetected visual deficit makes cognitive and motor tests look falsely poor."
+              "After a traumatic brain injury (TBI), a visual deficit that nobody noticed makes cognitive and motor tests look worse than they are."
             ]
           }
         ],
@@ -6483,15 +6483,15 @@
       },
       {
         "title": "Geriatrician screening, dual referral, and functional exam",
-        "mnemonic": "Two charts, two referrals: logarithmic acuity plus Pelli-Robson contrast; eye specialist plus vision rehabilitation professional.",
+        "mnemonic": "Use logarithmic acuity and the Pelli-Robson chart. Refer to an eye specialist and a rehabilitation professional.",
         "page": "474–478",
         "groups": [
           {
             "title": "",
             "items": [
-              "Refer even with good acuity if field loss, low contrast, glare, slow adaptation or TBI limit function; cataract candidates with macular disease may benefit from preoperative training.",
-              "Clinic: face her, say your name, announce leaving, never leave her standing without a wall to touch, and say 'the red chair against the white wall to your right' instead of pointing.",
-              "Nursing homes: in one study only 25% of eligible residents were referred, and referral ignored whether residents complained.",
+              "Refer even with good acuity when field loss, low contrast, glare, slow adaptation or TBI limit function. A patient with macular disease who is waiting for cataract surgery may benefit from training before it.",
+              "In clinic, face her and speak directly to her. Say your name on coming in, and tell her when you leave. Never leave her standing without a wall or furniture near to touch. Instead of pointing, say \"the red chair against the white wall to your right\".",
+              "In nursing homes, one study estimated that only 25% of eligible residents were referred. Another found that complaining about vision made no difference to the referral rate.",
               "Israel: blind certificate = total blindness, better-eye acuity 3/60 or worse, or a field of 20° or less (Welfare Ministry directive 6.3)."
             ]
           }
@@ -6501,16 +6501,16 @@
       },
       {
         "title": "Low-vision devices, safety, and reading rehabilitation",
-        "mnemonic": "Stand magnifier needs Bifocals; a telescope needs a Seat; a reverse telescope widens the Street.",
+        "mnemonic": "Stand magnifiers need bifocals. A reverse telescope shrinks the image to widen the field.",
         "page": "478–482",
         "groups": [
           {
             "title": "",
             "items": [
-              "Guided therapy beats a prescription alone; lend the device for a home trial first.",
-              "Never walk while looking through monoculars or binoculars; severe tremor favors spectacle-mounted aids.",
+              "Guided training works better than a prescription alone. Lend the device for a trial at home first.",
+              "Never walk while looking through a monocular or binoculars. With a severe tremor, aids mounted on spectacles are better.",
               "Closed-circuit television (CCTV) gives the most magnification and the widest field.",
-              "Reading is the main goal: a PRL below the scotoma reads faster; macular atrophy size limits speed, not comprehension."
+              "Reading is the main goal. A patient reads faster with a PRL below the scotoma. The size of the macular atrophy limits the speed, but not the understanding."
             ]
           }
         ],
@@ -6519,16 +6519,16 @@
       },
       {
         "title": "Accessible lighting, contrast, safety, and room orientation",
-        "mnemonic": "Light falls with distance squared: bring the lamp, not the ceiling.",
+        "mnemonic": "Light grows weaker with distance, so bring the lamp close.",
         "page": "482–484",
         "groups": [
           {
             "title": "",
             "items": [
-              "Central loss: enlarge or move closer; peripheral loss with good acuity: minify or step back.",
-              "Doors fully open or fully closed: a half-open door hits a narrow field.",
-              "Bulb type: let her preference decide; objective reading did not differ in one study.",
-              "Orientation: start at the door, name walls by features ('bed wall'), and never rush."
+              "For central vision loss, make things larger or move closer. For peripheral loss with good acuity, make the image smaller or move farther away.",
+              "Keep doors fully open or fully closed. A narrow visual field can miss a half-open door.",
+              "Let her preference decide the bulb type. A study found no difference in objective reading performance between types of light.",
+              "To learn a room, start at the door and name each wall by what is on it, such as \"bed wall\". Do not rush."
             ]
           }
         ],
@@ -6543,10 +6543,10 @@
           {
             "title": "",
             "items": [
-              "Loss theory: grieve first, then rehabilitate; confidence theory: rehabilitation itself lifts depression.",
-              "Picks up a coin yet walks into a half-open door: peripheral field loss, not pretending.",
-              "Palliative bedside: spectacles, magnifier, phone and call bell in one fixed spot; never move them without telling her.",
-              "Human Guide: she holds your elbow; you walk one step ahead at her pace."
+              "Loss theory says she must grieve first and only then start rehabilitation. Confidence theory says that successful rehabilitation itself lowers depression.",
+              "A patient who picks up a coin but walks into a half-open door has lost the peripheral field and is not pretending.",
+              "At the bedside in palliative care, keep spectacles, magnifiers and other aids within reach and always in the same place.",
+              "To guide a patient, offer your elbow and walk one step ahead, at the patient's pace."
             ]
           }
         ],
@@ -6676,15 +6676,15 @@
     "35s": [
       {
         "title": "Biopsychosocial model and communication barriers",
-        "mnemonic": "IBM: Interactive, Both ways, Mutual: the doctor asks first, partnered or not.",
+        "mnemonic": "Illness affects sex, and sex affects health. The doctor asks first.",
         "page": "503–506",
         "groups": [
           {
             "title": "",
             "items": [
-              "Interactive biopsychosocial model (IBM): illness and drugs can impair sex, while intimacy, and even aging, may help health; always ask about the partner's health too.",
+              "In the interactive biopsychosocial model (IBM), illness and drugs can harm sexual life, while intimacy, and even aging, may help health. Always ask about the partner's health too.",
               "Trap: an inactive heterosexual couple most often blames the man's health, not hers.",
-              "Older women expect the physician to raise sex; they fear seeming asexual to the doctor, a painful exam, or orientation bias."
+              "Older women expect the physician to raise sex. They worry that doctors assume they are asexual, that the exam will hurt, or that their sexual orientation will harm the relationship."
             ]
           }
         ],
@@ -6693,15 +6693,15 @@
       },
       {
         "title": "Sexuality in dementia, long-term care, and palliation",
-        "mnemonic": "Consent waxes and wanes: write intimacy wishes into the advance directive early.",
+        "mnemonic": "Consent can come and go. Write wishes about intimacy into the advance directive early.",
         "page": "505–507",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cognitive impairment: men are more often partnered than women, many partnered adults stay sexually active, and some have obligatory sex.",
-              "Long-term care: rights-based homes give private rooms and train staff; cognitive impairment raises exploitation risk.",
-              "Palliation trap: sex hormones may be offered even after an estrogen-sensitive cancer; time breakthrough analgesia before sex."
+              "Among people with cognitive impairment, men more often have a partner than women. Many who have a partner stay sexually active, and some have sex only because they feel obliged.",
+              "In long-term care, homes that respect rights give private rooms and train their staff. Cognitive impairment raises the risk of exploitation.",
+              "In palliative care, sex hormones may be offered even after an estrogen-sensitive cancer. Give the breakthrough analgesic before sex."
             ]
           }
         ],
@@ -6710,14 +6710,14 @@
       },
       {
         "title": "Partnership, sexually active life, and sexually transmitted infections (STIs)",
-        "mnemonic": "No pregnancy is not no infection: Water or Silicone with latex, Oil weakens it; the Female condom needs no full erection.",
+        "mnemonic": "No risk of pregnancy does not mean no risk of infection. Offer condoms anyway.",
         "page": "507–509",
         "groups": [
           {
             "title": "",
             "items": [
               "Check the denominator: partnered women stay active, but overall rates fall because partners die first (Israel: about 70% of women aged ≥85 are widowed).",
-              "Viral sexually transmitted infections (herpes simplex virus 2, human papillomavirus, human immunodeficiency virus [HIV]) outnumber bacterial ones; atrophic mucosa tears, easing HIV entry.",
+              "Viral sexually transmitted infections (herpes simplex virus 2, human papillomavirus, human immunodeficiency virus [HIV]) are more common than bacterial ones. An atrophic mucosa tears easily, which lets HIV in.",
               "Skip spermicide condoms after menopause (shorter shelf-life; linked to urinary tract infection in younger women); barriers are single-use."
             ]
           }
@@ -6733,8 +6733,8 @@
           {
             "title": "",
             "items": [
-              "Intimate partner violence (IPV): risk rises with no partner, cognitive impairment, or institutional living; trauma predisposes to vaginismus, dyspareunia and anorgasmia.",
-              "Red flags in acute care: unexplained injury, vague recurrent visits, acute confusion, or a companion who interferes.",
+              "Intimate partner violence (IPV) is more likely without a partner, with cognitive impairment or in an institution. Trauma can lead to vaginismus, dyspareunia and anorgasmia.",
+              "In acute care, suspect abuse when an injury has no explanation, when visits are repeated and vague, in acute confusion, or when a companion interferes.",
               "Israel: a physician must report suspected abuse of a helpless person by a carer to a social worker or the police (Penal Law §368d); state this limit before she discloses."
             ]
           }
@@ -6744,16 +6744,16 @@
       },
       {
         "title": "Sexual response cycles and systemic disease links",
-        "mnemonic": "Basson Bends the line: desire may follow arousal; aging men 'feminize': slower, needing more touch.",
+        "mnemonic": "Desire may follow arousal. Aging men need more touch and time.",
         "page": "511–515",
         "groups": [
           {
             "title": "",
             "items": [
-              "Serotonin brakes desire, orgasm and genital congestion; dopamine, oxytocin and nitric oxide accelerate.",
-              "Post-infarction trap: her physician's counseling is the single strongest predictor that she resumes sex.",
-              "No antihypertensive class is consistently linked to female dysfunction: treat the blood pressure.",
-              "Hip or spine disease: side-lying or non-penetrative sex; after a sexual hiatus, screen for stool or urine leakage."
+              "Serotonin slows desire, orgasm and genital congestion. Dopamine, oxytocin and nitric oxide speed them up.",
+              "After a heart attack, the best single predictor that a woman resumes sex is the advice of her physician.",
+              "No class of antihypertensive drugs is consistently linked to sexual dysfunction in women, so treat the blood pressure.",
+              "With hip or spine disease, suggest lying on the side or sex without penetration. After a long break from sex, ask about leakage of stool or urine."
             ]
           }
         ],
@@ -6769,8 +6769,8 @@
             "title": "",
             "items": [
               "Exam 2021: skin collagen loss tracks years since menopause, not chronological age, and estrogen restores it.",
-              "Genitourinary syndrome of menopause (GSM, 2014): less glycogen, fewer lactobacilli, higher pH, vaginitis.",
-              "Trap: persistent symptoms or postcoital bleeding need an exam, because lichen sclerosus, infection or cancer can mimic GSM.",
+              "In the genitourinary syndrome of menopause (GSM) there is less glycogen and there are fewer lactobacilli, so the pH rises and vaginitis follows.",
+              "When symptoms persist, or there is bleeding after sex, examine the patient. Lichen sclerosus, an infection or cancer can look like GSM.",
               "Serum androgen levels do not predict sexual function."
             ]
           }
@@ -6793,10 +6793,10 @@
           {
             "title": "",
             "items": [
-              "Extended PLISSIT (Ex-PLISSIT) gives permission again at every step.",
-              "Diagnostic and Statistical Manual, 5th edition (DSM-5) trap: her own distress counts; a partner's dissatisfaction or low frequency alone does not.",
-              "DSM-5 merged dyspareunia with vaginismus (genito-pelvic pain/penetration disorder, the one without a generalized/situational specifier) and desire with arousal (interest/arousal disorder).",
-              "Treat incontinence, atrophy, poor sleep and depression first; this can offset drug side effects."
+              "The extended model (Ex-PLISSIT) gives permission again at every step.",
+              "For the diagnosis, the distress of the woman herself counts. A dissatisfied partner or infrequent sex alone does not.",
+              "DSM-5 joined dyspareunia and vaginismus into genito-pelvic pain/penetration disorder, the only one without a generalized or situational specifier. It also joined desire and arousal into interest/arousal disorder.",
+              "First treat incontinence, atrophy, poor sleep and depression. This can make up for the side effects of drugs."
             ]
           }
         ],
@@ -6805,16 +6805,16 @@
       },
       {
         "title": "Clinical evaluation, nonhormonal care, and lubricants",
-        "mnemonic": "Water for yeast, Silicone lasts (but ruins silicone toys), Oil weakens latex.",
+        "mnemonic": "Water-based lubricants suit most women. Silicone lasts longer, and oil weakens latex.",
         "page": "521–523",
         "groups": [
           {
             "title": "",
             "items": [
-              "Interview her alone first; the partner only with her permission.",
-              "The Derogatis distress scale is not validated in older women; use Patient-Reported Outcomes Measurement Information System (PROMIS) measures.",
-              "Orgasmic disorder: masturbation instruction ('sexual skills training'), mindful that women aged ≥75 often report little experience.",
-              "Vaginal lasers: not approved for vulvovaginal atrophy and offered only inside a randomized trial; a 2018 warning reported injuries."
+              "First talk with her alone, and with the partner only if she allows it.",
+              "The Derogatis distress scale is not validated in older women, so use the measures of the Patient-Reported Outcomes Measurement Information System (PROMIS).",
+              "For orgasmic disorder, teach masturbation (\"sexual skills training\"). Remember that women aged 75 or older often report little experience with it.",
+              "Vaginal lasers are not approved for vulvovaginal atrophy and belong only in a randomized trial. A warning in 2018 reported injuries."
             ]
           }
         ],
@@ -20472,15 +20472,15 @@
     "94s": [
       {
         "title": "Hematopoietic hierarchy and HSC stress decline",
-        "mnemonic": "Four divisions then dormant, Fifth fails: MultiRPs hold baseline, marrow Stress exposes aged stems.",
+        "mnemonic": "Old stem cells manage in quiet times. Under stress they fail.",
         "page": "1473–1474",
         "groups": [
           {
             "title": "",
             "items": [
               "Quiescent HSCs sit atop multipotent repopulating progenitors (MultiRPs), which self-renew and supply daily blood; the progenitors below them lose self-renewal.",
-              "Three hallmarks, three consequences: HSC decline blunts stress hematopoiesis, clonal hematopoiesis raises myeloid malignancy, myeloid skewing brings immunosenescence.",
-              "Older donors engraft normally, yet aged HSCs repopulate poorly in competition, so cytopenia probably surfaces only under marrow stress: bleeding, infection, inflammation."
+              "Aging of the marrow has three marks. When the HSCs decline, blood formation cannot answer to stress. Clonal hematopoiesis raises the risk of myeloid malignancy. The shift toward myeloid cells weakens the immune system.",
+              "Marrow from an older donor engrafts normally, but aged HSCs do poorly when they compete with young ones. Cytopenia therefore probably shows only when the marrow is under stress from bleeding, infection or inflammation."
             ]
           }
         ],
@@ -20489,7 +20489,7 @@
       },
       {
         "title": "Clonal hematopoiesis (CHIP) and immunosenescence",
-        "mnemonic": "The DTA trio (DNMT3A, TET2, ASXL1) chips away quietly: a first hit that usually never becomes leukemia.",
+        "mnemonic": "Clonal hematopoiesis is a first hit on the way to leukemia.",
         "page": "1474–1476",
         "groups": [
           {
@@ -20497,7 +20497,7 @@
             "items": [
               "Driver mutations, mostly DNMT3A, TET2 and ASXL1 (epigenetic regulators), give a clone a 'first hit'; most CHIP never becomes MDS or AML.",
               "CHIP is also associated with cardiovascular disease, chronic obstructive pulmonary disease, autoimmunity and death; add an unexplained cytopenia and it becomes clonal cytopenia of undetermined significance.",
-              "Myeloid skewing: more but weaker myeloid cells and fewer B and naïve T cells, so weaker vaccine responses, more infections, autoimmunity and viral reactivation."
+              "The aging marrow makes more myeloid cells, but they work less well, and fewer B cells and naïve T cells. The results are weaker vaccine responses, more infections, autoimmunity and reactivated viruses."
             ]
           }
         ],
@@ -20506,15 +20506,15 @@
       },
       {
         "title": "DNA repair, epigenetic drift, and C→T transitions",
-        "mnemonic": "DNA repair holds; 5mC slips to T (CpG→TpG) while Outside-In epigenetic drift rewires aged stems.",
+        "mnemonic": "DNA repair still works. Stem cells age by epigenetic drift, from the outside in.",
         "page": "1476–1477",
         "groups": [
           {
             "title": "",
             "items": [
               "Aged HSCs repair deoxyribonucleic acid (DNA) normally and reprogramming rejuvenates them, so most decline is likely reversible epigenetic drift.",
-              "Methylated cytosine (5mC) at CpG (cytosine–phosphate–guanine) sites deaminates to thymine, which can escape repair: C→T is the commonest aging-HSC mutation.",
-              "Methylation clocks predict age and mortality and flag accelerated aging in Down syndrome and human immunodeficiency virus (HIV) infection; drift likely comes 'outside-in'."
+              "Methylated cytosine at CpG (cytosine–phosphate–guanine) sites can turn into thymine and escape repair. This change from C to T is the commonest mutation in aging HSCs.",
+              "Methylation clocks predict age and mortality. They show faster aging in Down syndrome and in human immunodeficiency virus (HIV) infection."
             ]
           }
         ],
@@ -20523,7 +20523,7 @@
       },
       {
         "title": "Mitochondrial ROS and intrinsic HSC signaling",
-        "mnemonic": "ROS Rusts hypoxic stems; Wnt5a-Cdc42 loses polarity (CASIN corrects); AF1q fires Notch and PI3K.",
+        "mnemonic": "ROS rust the stem cells. Wnt5a and Cdc42 cost them their polarity.",
         "page": "1473, 1476–1478",
         "groups": [
           {
@@ -20540,7 +20540,7 @@
       },
       {
         "title": "Bone marrow niches, stromal aging, and inflammaging",
-        "mnemonic": "Arterioles keep stems Asleep (lymphoid), Sinusoids Skew myeloid amid fatty MSCs, noradrenaline, and IL-1/6.",
+        "mnemonic": "Near the arterioles stem cells sleep. Near the sinusoids they are active and myeloid.",
         "page": "1478–1480",
         "groups": [
           {
@@ -20557,7 +20557,7 @@
       },
       {
         "title": "Anemia cutoffs, aging stability, and postoperative blood loss",
-        "mnemonic": "Thirteen Him, Twelve Her—normal aging spares Hb; hip-fixation drops 2.8 g/dL normocytic with normal iron.",
+        "mnemonic": "Thirteen for him, twelve for her. Aging alone does not lower hemoglobin.",
         "page": "1474, 1479–1480",
         "groups": [
           {
@@ -20581,7 +20581,7 @@
       },
       {
         "title": "Anemia etiologies, inflammatory iron trapping, and UAE",
-        "mnemonic": "Hepcidin Holds iron hostage in sepsis (ferritin high, TSAT <20%): treat the bug, skip intravenous iron; UAE is exclusionary.",
+        "mnemonic": "Hepcidin holds iron hostage. Treat the underlying disease.",
         "page": "1480",
         "groups": [
           {
@@ -20605,14 +20605,14 @@
       },
       {
         "title": "Tiered anemia workup and oral versus intravenous iron",
-        "mnemonic": "First-tier basics, second-tier rare, biopsy for blasts; skip a day for iron salts (hepcidin stays raised for up to 24 hours).",
+        "mnemonic": "Basics first, rare causes next. Iron salts go every other day.",
         "page": "1480",
         "groups": [
           {
             "title": "",
             "items": [
               "Tier 1: blood count with differential, reticulocytes, iron studies, creatinine, B12, red-cell folate, thyroid and liver tests, CKD or not; add methylmalonic acid if B12 is borderline.",
-              "Tier 2: EPO, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin, electrophoresis; marrow biopsy is mandatory if MDS or leukemia is suspected.",
+              "The second tests are EPO, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin and electrophoresis. If you suspect MDS or leukemia, a marrow biopsy is mandatory.",
               "Tailor to quality of life (weekly injections burden the frail); give intravenous iron if oral iron fails or is not tolerated, after checking adherence and bleeding, but not in active infection."
             ]
           }
@@ -20622,7 +20622,7 @@
       },
       {
         "title": "Renal anemia, ESAs, and red-cell transfusion thresholds",
-        "mnemonic": "Iron first, Resolve sepsis, Cap CKD below 11.5; Transfuse 7 steady, 8 ischemic, skip 6 if adapted.",
+        "mnemonic": "On an ESA, keep hemoglobin below 11.5. Transfuse at 7, or 8 with ischemia.",
         "page": "1480",
         "groups": [
           {

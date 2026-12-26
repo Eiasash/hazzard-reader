@@ -2,7 +2,9 @@
 
 # Low Vision: Assessment and Rehabilitation
 
-Age-related vision loss climbs sharply after age 75 and compromises reading, mobility, medication self-management, cognition, and mental health—yet most visually impaired older adults retain useful remaining vision. Distinguishing expected optical and neural aging from treatable eye disease, evaluating real-world task performance alongside acuity and contrast, and pairing task-specific aids with guided rehabilitation and environmental adaptations preserve independence from community living through palliative care.
+Age-related vision loss climbs sharply after age 75 and compromises reading, mobility, medication self-management, cognition, and mental health—yet most visually impaired older adults retain useful remaining vision.
+
+Distinguishing expected optical and neural aging from treatable eye disease, evaluating real-world task performance alongside acuity and contrast, and pairing task-specific aids with guided rehabilitation and environmental adaptations preserve independence from community living through palliative care.
 
 ## Epidemiology and functional impact
 
@@ -69,17 +71,19 @@ Healthy aging alters focus, contrast sensitivity, glare recovery, adaptation, co
 |---|---|---|
 | Presbyopia (from ~age 45) | Lens loses flexibility and ciliary muscles lose tone, impairing near focus | Plus (converging/convex) optical additions in reading glasses, bifocals, or contacts |
 | Low-contrast acuity loss | Steep acuity drop in dim light despite preserved high-contrast acuity | Increase task lighting 2–3× and boost target contrast |
-| Glare sensitivity | Media scatter causes discomfort and slow recovery (headlights, flashes); linked to crashes | Outdoors: sun lenses, hats, visors, umbrellas; indoors: tinted lenses may help |
-| Slowed light/dark adaptation | Brief functional blindness during bright-to-dim shifts risks falls and shuffling | Wear sunglasses outdoors, remove indoors, and **wait before walking** |
-| Color discrimination loss | Lens yellowing and miosis blur darks (navy/black/brown), pill pastels, and blue–green–violet | Use directional daylight lamps or match colors near a sunny window |
-| Narrowed attentional field | Slower selective/divided attention; links to driving crashes and mobility deficits | Specialized visual attention training (not widely available) |
+| Glare sensitivity | Scatter inside the eye causes discomfort and slow recovery from headlights and flashes, and is linked to crashes | Outdoors: sun lenses, hats, visors, umbrellas; indoors: tinted lenses may help |
+| Slowed light and dark adaptation | Going from bright to dim light briefly blinds her, with a risk of shuffling and falls | Wear sunglasses outdoors, remove indoors, and **wait before walking** |
+| Color discrimination loss | The yellow lens and small pupil make dark colors (navy, black, brown), pill pastels, and blue, green and violet hard to tell apart | Use directional daylight lamps or match colors near a sunny window |
+| Narrowed attentional field | Slower selective and divided attention, linked to driving crashes and mobility problems | Specialized visual attention training (not widely available) |
 | Slower visual reading rate | Speed drops up to one-third even at `6/9` (`20/30`), though accuracy can stay intact | Optimize lighting, contrast, and typography (font, size, spacing, line length) |
 
 ### Multifocal spectacles and falls
 
 Bifocals and varifocals place near-vision power in the lower visual field. As add power increases with age, that segment blurs steps, curbs, stairs, and pets.
 
-Multifocal wearers are **twice as likely** to fall as single-focus wearers (adjusted odds ratio 2.29). Trips over outdoor step edges are especially common. Chin-tucking to look over the segment also worsens postural instability. Evaluate fall-prone older adults for separate near and distance glasses. Single-vision distance glasses, given with counseling, cut falls by 40% in people who are regularly active outdoors<span class="study-source-link"> (Hazzard p. 639)</span>. They increased outdoor falls in people who seldom go out, so do not switch those patients<span class="study-source-link"> (Haran et al., BMJ, 2010)</span>.
+Multifocal wearers are **twice as likely** to fall as single-focus wearers (adjusted odds ratio 2.29). Trips over outdoor step edges are especially common. Chin-tucking to look over the segment also worsens postural instability.
+
+Evaluate fall-prone older adults for separate near and distance glasses. Single-vision distance glasses, given with counseling, cut falls by 40% in people who are regularly active outdoors<span class="study-source-link"> (Hazzard p. 639)</span>. They increased outdoor falls in people who seldom go out, so do not switch those patients<span class="study-source-link"> (Haran et al., BMJ, 2010)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a>; Lord et al. 2002 (odds ratio); Haran et al. 2010 (VISIBLE)</p>
 
@@ -115,7 +119,7 @@ Cataract is a gradual opacity of the crystalline lens. It reduces acuity and con
 
 Consider surgery when vision loss interferes with lifestyle rather than at a fixed acuity cutoff. Replacing the cloudy lens with an **intraocular lens (IOL)** implant restores normal acuity in most cases. Rarely, clinicians use glasses or contact lenses instead of an implant.
 
-Glaucoma causes optic disc degeneration and progressive peripheral visual field loss. Untreated or unsuccessfully treated disease causes peripheral field loss and can lead to blindness. Restricted peripheral vision impairs reading, writing, and safe ambulation. Patients risk collisions and a **"jack-in-the-box" startle** when passersby appear suddenly.
+Glaucoma causes optic disc degeneration and progressive peripheral visual field loss. If it is not treated, or treatment fails, it can lead to blindness. Restricted peripheral vision impairs reading, writing, and safe ambulation. Patients risk collisions and a **"jack-in-the-box" startle** when passersby appear suddenly.
 
 ### Stroke and traumatic brain injury
 
@@ -152,10 +156,10 @@ Patients are likely to benefit from rehabilitation when better-eye acuity is **`
 **Algorithm — geriatrician low-vision screening and dual referral (p. 475)**
 
 ```flow
-Screen older adult with logarithmic acuity chart and Pelli-Robson contrast sensitivity chart (p. 474–475)
-Better-eye acuity <20/50, field loss, or disabling contrast, glare, adaptation, or TBI deficit (p. 475)?
-yes: Ensure medical or surgical eye care, then refer to BOTH low-vision eye specialist and certified vision rehabilitation professional (p. 475)
-no: Reassure on normal aging changes; advise 2 to 3 times brighter lighting, higher contrast, sun lenses, and separate single-vision glasses if fall-prone (p. 471–472)
+Screen the older adult with a logarithmic acuity chart and the Pelli-Robson contrast chart
+Is the better eye worse than 20/50, is part of the field lost, or do contrast, glare, adaptation or a TBI disable the patient?
+yes: First arrange medical or surgical eye care. Then refer to both a low-vision eye specialist and a certified vision rehabilitation professional
+no: Explain what is normal aging. Advise light that is 2 to 3 times brighter, more contrast and sunglasses, and separate single-vision glasses for a patient who tends to fall
 ```
 
 In Israel, send every older adult for an eye examination every other year, to detect glaucoma, cataract and tumors<span class="study-source-link"> (Ministry of Health, 2026)</span>.
@@ -173,7 +177,9 @@ A pre-visit telephone interview clarifies task-specific goals before the appoint
 
 The specialist exam assesses refraction, eye health, acuities, visual fields, color, contrast, glare, and optical devices. Eye health checks use retinoscopy, tonometry, slit-lamp biomicroscopy, ophthalmoscopy, and ophthalmometry. Careful refraction and updated spectacles alone often yield major functional gains.
 
-Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints. Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home, so family caregivers also need education.
+Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints.
+
+Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home, so family caregivers also need education.
 
 ### Functional visual assessment
 
@@ -235,8 +241,8 @@ Rehabilitation training follows a clear progression from basic control to daily 
 **Timeline — three-step low-vision rehabilitation sequence (p. 481)**
 
 ```flow
-Clinical low-vision exam and daily-environment functional assessment with patient goals (p. 478) -> Stage 1: train unaided visual skills (fixation, scanning, tracking, and PRL use) (p. 481–482)
-Stage 2: loan device for home trial and train focal distance, eye-head coordination, and eccentric viewing (p. 479, 482) -> Stage 3: integrate vision, devices, lighting, and nonvisual cues into daily tasks with caregiver support (p. 479, 481)
+Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals -> Stage 1: train the vision without aids: fixing, scanning, tracking and using the PRL
+Lend a device for a trial at home. This is stage 2: train the focal distance, eye-head coordination and eccentric viewing -> Stage 3: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
 ```
 
 Reading is the primary goal of older-adult vision rehabilitation. In a Swedish cohort, **71%** of older adults could read the newspaper after rehabilitation. At 3 years, 48% still read the newspaper. Meanwhile, fluent readers (≥70 words/minute) rose from 41% to 48%.
@@ -268,10 +274,10 @@ Manage shadows deliberately around stairs and walkways. A triangular shadow at a
 
 | Bulb type | Key optical traits | Practical adjustments and cautions |
 |---|---|---|
-| Fluorescent | Even, energy-efficient, low contrast/shadow, harsh flicker | Shade the bulb or bounce light off the ceiling |
-| Incandescent | Directable, higher contrast/shadow, single ceiling bulb glares | Use multiple fixtures or close task lamps |
-| Halogen | Brighter, bluer spectrum | May require filtering; caution regarding blue-light hazard (fair skin/light irises) |
-| Neodymium oxide (full-spectrum) | Less ultraviolet/infrared, sharp drop in yellow | Gives vivid true colors and higher contrast |
+| Fluorescent | Even and energy efficient with little contrast or shadow, but harsh and flickering | Shade the bulb or bounce light off the ceiling |
+| Incandescent | Can be aimed and gives more contrast and shadow, but a single ceiling bulb glares | Use multiple fixtures or close task lamps |
+| Halogen | Brighter, bluer spectrum | It may need filtering, and blue light is a greater risk with fair skin or light irises |
+| Neodymium oxide (full-spectrum) | Less ultraviolet and infrared light, and much less yellow | Gives vivid true colors and higher contrast |
 
 In one study, objective reading performance did not differ across bulb types. Let **informed reader preference** guide bulb selection. Avoid abrupt bright-to-dim transitions between rooms. For severe field loss, lightweight long-battery portable lamps ("night-hunter" lights) prevent functional blindness in dim light.
 
@@ -347,16 +353,16 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 |---|---|---|
 | ~Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |
 | **<6/15** | Better-eye visual acuity threshold likely to benefit from low-vision rehabilitation | — |
-| 20/30 vs 20/160 | Median acuity at age 82 in a sample of 900 older observers: high-contrast (20/30) vs low-contrast with glare (20/160) | — |
+| 20/30 and 20/160 | In 900 older observers, median acuity at age 82 was 20/30 on a high-contrast chart and 20/160 with low contrast and glare. | — |
 | 2–3x | Extra illumination older adults need versus younger adults | — |
 | ~6/12 | Acuity target required to read standard newsprint | — |
 | ≥70 words/min | Fluent-reader threshold in a Swedish low-vision rehabilitation study | — |
 | Odds ratio 2.29 | Multifocal glasses more than double fall risk | — |
-| 40% fewer falls | Single-vision distance glasses in regular outdoor walkers (VISIBLE subgroup; no overall effect; more outdoor falls with little outdoor activity) | — |
+| 40% fewer falls | Single-vision distance glasses did this in regular outdoor walkers, a subgroup of the VISIBLE trial. There was no overall effect, and people with little outdoor activity had more outdoor falls. | — |
 | 20%–40% | Stroke patients with visual disorders; screen with perimetry | — |
 | 1 in 4 (>85 yr) | Visual impairment prevalence after age 85 (rises after 75) | — |
 | Up to 50% | Long-term care residents visually impaired (one study estimated only 25% of eligible residents referred) | — |
-| 1–2 years | Post-prescription device-use window most strongly predicted by caregiver support (in one study) | — |
+| 1–2 years | In one study, caregiver support best predicted whether devices were still used this long after prescription | — |
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>
@@ -421,9 +427,12 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | --- | --- | --- |
 | **Glaucoma definition** | Prints glaucoma as "an increase in intraocular pressure" | Defines glaucoma as an **optic neuropathy**; IOP is relative—low-pressure glaucoma damages the optic nerve at **<21 mm Hg**, whereas ocular hypertension may spare the nerve at **>21 mm Hg** |
 
-- **Age-related macular degeneration (AMD):** **Dry (non-neovascular) AMD** accounts for **80%** of cases, whereas **wet (neovascular) AMD** causes nearly **90%** of severe AMD vision loss. **Smoking** is the primary modifiable risk factor for late progression, and **drusen** (yellow macular deposits) are pathognomonic. Progression from early/intermediate to late AMD can happen **within days**, and visual prognosis tracks baseline acuity—encourage home **Amsler grid** monitoring with immediate reporting of sudden distortion. <br><br>Per the 2024 AAO guideline, **AREDS2** supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) are recommended for **intermediate or advanced AMD** only (no evidence in early AMD or unaffected relatives; LOE A). First-line wet AMD therapy is intravitreal **anti-VEGF** (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib; LOE A), with **aflibercept** and **brolucizumab** effective every **1–2 months**.
+- **Age-related macular degeneration (AMD):** **Dry (non-neovascular) AMD** accounts for **80%** of cases, whereas **wet (neovascular) AMD** causes nearly **90%** of severe AMD vision loss.
+- **Smoking** is the primary modifiable risk factor for late progression, and **drusen** (yellow macular deposits) are pathognomonic. Progression from early/intermediate to late AMD can happen **within days**, and visual prognosis tracks baseline acuity—encourage home **Amsler grid** monitoring with immediate reporting of sudden distortion. <br><br>Per the 2024 AAO guideline, **AREDS2** supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) are recommended for **intermediate or advanced AMD** only (no evidence in early AMD or unaffected relatives; LOE A). First-line wet AMD therapy is intravitreal **anti-VEGF** (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib; LOE A), with **aflibercept** and **brolucizumab** effective every **1–2 months**.
 - **Cataracts:** Risk factors include age, trauma, inflammation, metabolic/nutritional defects, smoking, alcohol, UV radiation, and **steroid use**. Nuclear sclerosis can temporarily produce **"second sight"** (patients no longer need reading glasses), starbursts around lights, impaired night driving, and yellow-brown hue shifts. <br><br>**Second-eye cataract surgery** improves visual function and quality of life well beyond first-eye surgery alone. First-eye surgery appears to reduce falls, but **new eyeglass prescriptions after surgery alter depth perception and may temporarily increase falls** during adaptation. Cataract surgery is associated with improved **cognition and mood**, though reduction in visual hallucinations is unlikely.
-- **Glaucoma (POAG):** Roughly **50%** of glaucoma cases are undiagnosed. POAG affects ~**3%** of adults aged 40–80 worldwide; risk factors include older age, Black race or Latino/Hispanic ethnicity, elevated IOP, lower ocular perfusion pressure, type 2 diabetes, family history, high myopia, and male sex. Because IOP measurement has low sensitivity, **direct visualization of the optic nerve head and retinal nerve fiber layer** is the most reliable detection method (visual fields are most sensitive later). Drop adherence is poor and falls as regimens grow; instruct patients and caregivers to **gently occlude the lower lacrimal duct or close the eyes** after instilling drops to limit systemic absorption.
+- **Glaucoma (POAG):** Roughly **50%** of glaucoma cases are undiagnosed. POAG affects ~**3%** of adults aged 40–80 worldwide; risk factors include older age, Black race or Latino/Hispanic ethnicity, elevated IOP, lower ocular perfusion pressure, type 2 diabetes, family history, high myopia, and male sex.
+- Because IOP measurement has low sensitivity, **direct visualization of the optic nerve head and retinal nerve fiber layer** is the most reliable detection method (visual fields are most sensitive later).
+- Drop adherence is poor and falls as regimens grow; instruct patients and caregivers to **gently occlude the lower lacrimal duct or close the eyes** after instilling drops to limit systemic absorption.
 
 **Medications used for treating glaucoma and systemic side effects**
 
@@ -436,9 +445,10 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | **Miotics** | Pilocarpine | Rare; sweating and GI side effects in sensitive patients |
 | **ρ-kinase inhibitors** | Netarsudil, ripasudil | Rare; very low systemic absorption |
 
-- **Diabetic retinopathy (DR):** Affects up to **one-third** of patients with diabetes (one-third of whom have vision-threatening disease) and correlates with macrovascular events (MI, stroke). Risk factors include hyperglycemia severity/duration, hypertension, dyslipidemia, smoking, cataract surgery, and Black, Hispanic, or South Asian ancestry. **Macular edema** is the primary cause of moderate vision loss at any stage; first-line therapy is intravitreal **anti-VEGF** (6 months, then as needed). Proliferative DR treated with anti-VEGF needs injections every **2–4 weeks** (limiting adherence), whereas **panretinal photocoagulation** is indicated for high-risk proliferative (and sometimes severe nonproliferative) DR.
+- **Diabetic retinopathy (DR):** Affects up to **one-third** of patients with diabetes (one-third of whom have vision-threatening disease) and correlates with macrovascular events (MI, stroke). Risk factors include hyperglycemia severity/duration, hypertension, dyslipidemia, smoking, cataract surgery, and Black, Hispanic, or South Asian ancestry.
+- **Macular edema** is the primary cause of moderate vision loss at any stage; first-line therapy is intravitreal **anti-VEGF** (6 months, then as needed). Proliferative DR treated with anti-VEGF needs injections every **2–4 weeks** (limiting adherence), whereas **panretinal photocoagulation** is indicated for high-risk proliferative (and sometimes severe nonproliferative) DR.
 - **Dry eye disease (DED):** Moderate-to-severe DED impairs quality of life comparably to **angina or hip fracture** and has a bidirectional link with poor sleep, depression, and anxiety. <br><br>Most important treatment is removing exacerbators (especially **anticholinergics** such as oxybutynin—consider switching to a β3-agonist—poorly fitting CPAP masks, dry air, and sleep loss) and checking for **ectropion, lagophthalmos, blepharitis, or Sjögren syndrome** (dry mouth, parotid enlargement). <br><br>Start **preservative-free artificial tears 2–4×/day** (preserved tears >3–4×/day and OTC vasoconstrictor "antiredness" drops >3–4 days worsen DED); refer if unimproved in **1–2 weeks**. Specialist options include topical **cyclosporine**, **lifitegrast**, **varenicline nasal spray** (raises tear volume, not quality), and **punctal plugs**.
-- **Geriatric red eye assessment and red flags:** Assume noncommunicative patients have **eye pain**. Assess seven elements (Ham's Box 38.2): (1) visual acuity with glasses; (2) conjunctival discharge type and volume; (3) eyelids, extraocular movements, proptosis; (4) corneal opacities; (5) pupil symmetry, shape, reactivity; (6) fluorescein staining under blue light; (7) tonometry if skilled. Refer to ophthalmology **same day** for any **red flag** (Ham's Box 38.1): decreased VA (not clearing with blinking), pain, photophobia, colored halos, ciliary flush, corneal opacification, fluorescein uptake, pupil abnormality (fixed pupil), elevated IOP (**emergent if >40 mm Hg**), or proptosis.
+- **Geriatric red eye assessment and red flags:** Assume noncommunicative patients have **eye pain**. Assess seven elements (Ham's Box 38.2):<br><br>(1) visual acuity with glasses;<br><br>(2) conjunctival discharge type and volume;<br><br>(3) eyelids, extraocular movements, proptosis;<br><br>(4) corneal opacities;<br><br>(5) pupil symmetry, shape, reactivity;<br><br>(6) fluorescein staining under blue light;<br><br>(7) tonometry if skilled. Refer to ophthalmology **same day** for any **red flag** (Ham's Box 38.1): decreased VA (not clearing with blinking), pain, photophobia, colored halos, ciliary flush, corneal opacification, fluorescein uptake, pupil abnormality (fixed pupil), elevated IOP (**emergent if >40 mm Hg**), or proptosis.
 
 **Common causes of red eye manageable in primary care**
 
@@ -503,7 +513,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Israeli context
 
-**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים: (1) **היעדר ראייה מוחלט**; (2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או (3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**. התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
+**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**. התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
 
 במסגרת נוהל עבודה משותף בין שירות קש"ת (לשעבר השירות לעיוור) למוסד לביטוח לאומי (חוזר פברואר 2015), קיימת **הכרה הדדית בבדיקות הראייה** (לרבות הכרה אוטומטית במי שנקבעו לו 90% נכות ומעלה בראייה בביטוח לאומי, או העברת חוות דעת רופא האמון לביטוח הלאומי), ולקשישים מרותקי בית ניתן במקרים חריגים לקבוע זכאות על סמך מסמכים רפואיים בלבד [כל-זכות — תעודת עיוור / לקוי ראייה](https://www.kolzchut.org.il/he/%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%A2%D7%99%D7%95%D7%95%D7%A8_/_%D7%9C%D7%A7%D7%95%D7%99_%D7%A8%D7%90%D7%99%D7%99%D7%94).
 
