@@ -390847,23 +390847,11 @@
       "firstSix": "Furthermore coronary revascularization before noncardiac surgery",
       "sha256": "c58c12840595d174771fe2290af677c6d2095046fb6a52e35b5b20190e0cc77e"
     },
-    "question/mcq-7b6cc300fca7b2feb736490d/opening@5b6abdc9882a81694dfface209b16e39da5f5daabc74dc49139eb26a18301817": {
-      "source": "Harrison 22e",
-      "locator": "p. 3906",
-      "firstSix": "3906 e 2 5 3 S",
-      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
-    },
     "question/mcq-7b6cc300fca7b2feb736490d/option/0@9dc8d74186ec179fb37924aca41386d755969a6d4368d30dc42f340c895e7c46": {
       "source": "Harrison 22e",
       "locator": "p. 3906",
       "firstSix": "3906 e 2 5 3 S",
       "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
-    },
-    "question/mcq-7b6cc300fca7b2feb736490d/opening@dfd703ff2a47d56ba5188329254d4b71b5ded34573361e3a1f47c74c33627a60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "Alternatively for patients who cannot exercise",
-      "sha256": "5664db7d609662db57b08ecd0887b1c0fcc62a8fba6a5a07682edeae40b7e403"
     },
     "question/mcq-367e30a2ed9b80657da3ed48/option/1@d7b688bf5cba54718930d78ad2f22076525c6b2029423427277701e5f6aee1e0": {
       "source": "Harrison 22e",
@@ -391129,18 +391117,6 @@
       "firstSix": "While ε4 genotype modifies an individual's",
       "sha256": "3383be3c7b842d2fff71ac305c115bca2083db88986e5a3fa350a4d383233c35"
     },
-    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@aa450657994d40a286cd37da8417ac421982c280f96869cf55c2f3dbfb589dc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "Factors that are useful in discriminating",
-      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7"
-    },
-    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@1e51079b30140288330a0d0388384640da0190cdd77dbc581275a432fef01bed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "As depression is a potentially reversible",
-      "sha256": "61e4b170d4aa7f7ff6e448bfb482e3393a789c5b4d3c55252f349d6648c080aa"
-    },
     "question/mcq-4b2eecbd346cf984c3b9e3ed/trap@503e17cf6965db461699b577b1a54d6c1a503ee21596841d4415f3490198a730": {
       "source": "Hazzard 8e",
       "locator": "p. 861",
@@ -391387,12 +391363,6 @@
       "firstSix": "In such patients it is important",
       "sha256": "e55ee0dd971b6d228e6e8787de7895bf6e2103b97c2667b6c169f606b241b40f"
     },
-    "question/mcq-55806966640834d88ff96fbd/opening@1079ca4b1d7ee48c52cb76791c4913ee1031464aa9f1c85144e7f5e7b0c3b9b9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1650",
-      "firstSix": "Comorbid fibromyalgia is not uncommon Generally",
-      "sha256": "6afd344ce88320cb760153e12205097645a64eb4c0deffa2d6426a168b911298"
-    },
     "question/mcq-55806966640834d88ff96fbd/trap@edad8e17483f31be6fd0cc6ee4211c4be9630208d78786c76b498629d12052da": {
       "source": "Hazzard 8e",
       "locator": "p. 1651",
@@ -391404,12 +391374,6 @@
       "locator": "p. 1651",
       "firstSix": "Polymyalgia rheumatica May be prolonged lasting",
       "sha256": "c66279999db7cd5f0c451af4639627fc4f740db69d8d355b120b19d5f3b0c6ae"
-    },
-    "question/mcq-55806966640834d88ff96fbd/opening@710795bd46565c2a28360db6b8239e1da5c5dd3aa48bd7d148b704a7df6c57d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1625",
-      "firstSix": "Procainamide procainamide-induced lupus PIL and hydralazine",
-      "sha256": "a5859e865b00f24eee98c166ebfd73db4abe5284c4f1a82efbdbc1425d007ecf"
     },
     "question/mcq-e2a9158c86980c885a07c5d2/option/0@474dff70a512abad3629699ff8787288aed1924205d9fb479baec24b99e19806": {
       "source": "Harrison 22e",
@@ -418950,6 +418914,72 @@
       "locator": "PDF p. 6",
       "firstSix": "Organ system therapeutic category drug s",
       "sha256": "4e0d5c5ed2a090031aad588344e16e5a8c86e5d43b5e70dc2a859880bf556682"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/teaching/27401b945e8f6090fded@39480fad1eb5bf3602ae25b857a2e6513de984c4c1a5e32bb60ef10eb3e7c8f7": {
+      "source": "subspecialty/2022_Q4_official_plate.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תמונה 1 שאלה 4 I aVL",
+      "sha256": "e433c0ffea74866fdc55a28f49f1a59964c700094908fb41e6a73ca532e28d24"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/teaching/27401b945e8f6090fded@e43e78c14c56fa018e642da3098a3a4cb27ba6c08ad5abb128f6706dfdeb35c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "However clinicians may also overdiagnose ischemia",
+      "sha256": "a57eab379e0007c0a1a5e88dff773acf3a2d1d319d4b81fc1714d672f1ac7e9c"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/option/3@5b6abdc9882a81694dfface209b16e39da5f5daabc74dc49139eb26a18301817": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "3906 e 2 5 3 S",
+      "sha256": "beb164a9d8c6f1111338d8388ca2d7d87796255431ecb3e3e8fb90bd1155e3d9"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/option/1@696f8d4692e2fd0a8dee6567ac3e3afa35b11dd3f986d8cd753a1377642971f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Furthermore the diagnostic changes of acute",
+      "sha256": "e60b665b08d7b4dee8be2b9e655fc44dce6c1ae3c7ea3c8e68be94a678d7fd29"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/opening@cb116c47bcd6197ce1d4fc97e684b79ed2d3c397c7bb9317d81e0c5ce98bd4a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2094",
+      "firstSix": "248 When the resting ECG is",
+      "sha256": "5a54b642daa7fd307dc70a3d7f72dd8ac94873d1786458dfb178911b0e4af19f"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/opening@4c4105d8707062e1fdf097693dab2ae90a052bbb01cf5ee80e3f22dc0a496a2b": {
+      "source": "subspecialty/2022_Q4_official_plate.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תמונה 1 שאלה 4 I aVL",
+      "sha256": "e433c0ffea74866fdc55a28f49f1a59964c700094908fb41e6a73ca532e28d24"
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@058bc9e8afc15c1abf864768c1b89e6f375613a37779a87c0518e4aeebbacad3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Factors that are useful in discriminating",
+      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7"
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@d72569cc7678031ea34b7705d9898b0dafe4c2cc1013ef76ac7035eea121a48c": {
+      "source": "subspecialty/2022_Q19_official_plate.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תמונה 3 שאלה 19 ציון סופי",
+      "sha256": "8ec1ef48df6331e6de7e154ebd9c02266354ffe0c5e92bd49ea9d3c3745dea73"
+    },
+    "question/mcq-55806966640834d88ff96fbd/opening@66e0282022018148197a47363ef11703aaa8d6f9626b64f7386fa35152741052": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "pital ee EE m fe fff",
+      "sha256": "cddcb7a1f0d7fb102bb0e868a076253e94ca7ec0bf896684b418c77cd2d13835"
+    },
+    "question/mcq-55806966640834d88ff96fbd/teaching/09f31c7ba0cdae492619@09f31c7ba0cdae4926191f6fd330cb5cbc8c95eed14f17174742032a1f31c7bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "38a824e3c499122d296e2331521402e58f520e340ce29540a6d11047a0a98c67"
+    },
+    "question/mcq-55806966640834d88ff96fbd/opening@a8159d297528813624dacd9b3010a23dfe8360879e8dfb79793c94c1c51bb80e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1625",
+      "firstSix": "Procainamide procainamide-induced lupus PIL and hydralazine",
+      "sha256": "a5859e865b00f24eee98c166ebfd73db4abe5284c4f1a82efbdbc1425d007ecf"
     }
   },
   "corrections": {
@@ -428398,8 +428428,8 @@
       "change": "75aa9c8e0a39e647398bb7fb2d7b2bc714990d171fae4764b7146681e2e49dcf"
     },
     "question/mcq-4b2eecbd346cf984c3b9e3ed": {
-      "issue": "official-explanation",
-      "change": "b7bcbfc0894c5fc927919cda7898126ba98c978abbaa2596a012125d85feedd4"
+      "issue": "C43",
+      "change": "a91d259c07cec09a10538de53d247e79b5dab2958a53da2158dfffd2b1affc38"
     },
     "question/mcq-4b355a2a4e2a3664bc72e956": {
       "issue": "lane-A/over-coverage-later",
@@ -429402,8 +429432,8 @@
       "change": "2d562350a4609300175f2f7756b347e4df9fd5aa501b13c11757d3798ca25822"
     },
     "question/mcq-55806966640834d88ff96fbd": {
-      "issue": "official-explanation",
-      "change": "45d4895a14972980a8f957ceccd02f344d3427ffbbfd618c1e379566e064baeb"
+      "issue": "C43",
+      "change": "aba85fb585520a7b5be79a4af7407b6bea5d8daefbe75e58a326983c6968b1f1"
     },
     "question/mcq-55865337b496f04c652ddeb9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -432914,8 +432944,8 @@
       "change": "b8d323f004b5d01e3c51c1a1401a30167009eb1c0225707de4a6d6b2d23ed9da"
     },
     "question/mcq-7b6cc300fca7b2feb736490d": {
-      "issue": "official-explanation",
-      "change": "f9c30d08daa4aab323ce1c84e63cc652a475f226c1ac70627dbed1ca538d754a"
+      "issue": "C43",
+      "change": "8b600c94a5b3dee0a8e9ac325a1de6554ebc5d7298dcaa902a9d05318856e453"
     },
     "question/mcq-7b70f07311595f68ed7aa9ea": {
       "issue": "parked-unchecked-16.12.2026",

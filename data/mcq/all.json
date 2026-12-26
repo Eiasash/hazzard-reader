@@ -188258,7 +188258,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**His hip disease limits exercise, so use pharmacologic stress imaging if testing is warranted. First confirm elevated perioperative risk and that the result would change management.**\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2.",
+    "explanation": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n\n**א. אין צורך בבירור קרדיאלי נוסף לפני ניתוח זה.** His limited exercise capacity and cardiovascular risk factors warrant risk assessment before dismissing further testing.\n**ב. יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing.\n**ג. יש צורך צנתור קורונרי לאחר הכנה כילייתית.** Angiography would be more appropriate if he had refractory angina or suspected severe coronary disease.\n**ד. יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. First confirm elevated perioperative risk and that the result would change management.\n\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094.",
     "ref": "GRS — Perioperative Care",
     "images": [
       "data/mcq/images/6061dda9b4d47f6fb51f.png"
@@ -188284,7 +188284,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload."
+          "body": ". יש צורך מבחן מאמץ על הליכון חשמלי או אופני כושר.** Hip pain can stop a treadmill or bicycle test before his heart reaches an adequate workload. Even if he reaches it, preexcitation can mask ischemic changes on the tracing."
         }
       ],
       [
@@ -188298,13 +188298,13 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise."
+          "body": ". יש צורך מבחן מאמץ פרמקולוגי עם הדמיה כגון אקו דובוטמין.** Dobutamine stress echocardiography permits assessment for inducible ischemia without requiring him to exercise. First confirm elevated perioperative risk and that the result would change management."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**His hip disease limits exercise, so use pharmacologic stress imaging if testing is warranted. First confirm elevated perioperative risk and that the result would change management.**\n"
+        "text": "**The short PR interval and slurred upstroke (delta wave) indicate ventricular preexcitation. If testing is indicated, use pharmacologic stress imaging because his hip limits exercise and preexcitation makes ST changes unreliable.**\n\nLook for the delta wave in I, aVL and V4 to V6. The negative complexes in III and aVF can mimic an old inferior infarct.\n"
       },
       {
         "options": [
@@ -188327,7 +188327,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2."
+        "text": "\nTrap: Elevated cardiac risk before hip replacement is not by itself a reason to proceed directly to coronary angiography.\n\nReference · Hazzard 8e, pp. 1137–1138; Harrison 22e, pp. 2094, 3906–3907, Table 492-2. June 2022 subspecialty image booklet, tracing 1. Harrison 22e, pp. 1873, 2094."
       }
     ]
   },
@@ -189504,7 +189504,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Antidepressant treatment could explain the rise in his Mini-Mental State Examination (MMSE) score to 28. Poor concentration after bereavement can accompany depression and improve with treatment.**\n\n**A. מעכבי אצטיל כולין.** In Alzheimer disease these drugs delay the progression of symptoms and do not significantly improve cognition, so they do not explain a recovery to 28 of 30.\n**B. נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year.\n**C. קנאביס רפואי.** Older adults use cannabis as a sleep aid or for chronic pain; it does not treat the depression that underlay his cognitive complaints.\n**D. תרגול קוגניטיבי.** Training can improve some cognitive functions, but it leaves untreated the depression that followed his bereavement and drove his poor concentration.\n\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009.",
+    "explanation": "**The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step. Antidepressant treatment could explain the rise to 28/30 a year later as concentration improved after bereavement.**\n\n**A. מעכבי אצטיל כולין.** In Alzheimer disease these drugs delay the progression of symptoms and do not significantly improve cognition, so they do not explain a recovery to 28 of 30.\n**B. נוגדי דיכאון.** Treating depression, a potentially reversible cause of cognitive impairment, explains why his score returned to near normal after a year.\n**C. קנאביס רפואי.** Older adults use cannabis as a sleep aid or for chronic pain; it does not treat the depression that underlay his cognitive complaints.\n**D. תרגול קוגניטיבי.** Training can improve some cognitive functions, but it leaves untreated the depression that followed his bereavement and drove his poor concentration.\n\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination.",
     "ref": "Hazzard 7e · p. 1072",
     "images": [
       "data/mcq/images/0a9740e814bf27942dc7.png"
@@ -189551,7 +189551,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Antidepressant treatment could explain the rise in his Mini-Mental State Examination (MMSE) score to 28. Poor concentration after bereavement can accompany depression and improve with treatment.**\n"
+        "text": "**The initial Mini-Mental State Examination shows 24/30, with errors on the date, two subtractions, two of three words and one command step. Antidepressant treatment could explain the rise to 28/30 a year later as concentration improved after bereavement.**\n"
       },
       {
         "options": [
@@ -189574,7 +189574,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009."
+        "text": "\nTrap: Before attributing the low score to Alzheimer disease, ask how soon the memory problems began after bereavement.\n\nReference · Hazzard 8e, pp. 320, 849, 861, 911, 1008–1009. June 2022 subspecialty image booklet, figure 3, initial Mini-Mental State Examination."
       }
     ]
   },
@@ -191079,7 +191079,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Suspect hydralazine-induced lupus after the recent change in treatment. Joint pain with a pericardial rub suggests inflammation involving both joints and the pericardium.**\n\n**A. DERMATOMYOSITIS.** Classic dermatomyositis presents with symmetric proximal muscle weakness, elevated muscle enzymes, and characteristic cutaneous findings, none of which appear here.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the link: more than 90% of patients with hydralazine-induced lupus have antihistone antibodies.\n**C. POLYMIALGIA RHEUMATICA.** Ask about prolonged morning stiffness around both shoulders and hips when considering this diagnosis.\n**D. FELTY SYNDROME.** Felty syndrome combines chronic erosive rheumatoid arthritis with splenomegaly and neutropenia, all of which are absent here.\n\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5.",
+    "explanation": "**The arrows show beat-to-beat changes in the height of low-voltage complexes. The rub, chest pain and joint pain after starting hydralazine point to drug-induced lupus with pericarditis.**\n\nThis electrical alternans suggests an accompanying pericardial effusion.\n\n**A. DERMATOMYOSITIS.** Classic dermatomyositis presents with symmetric proximal muscle weakness, elevated muscle enzymes, and characteristic cutaneous findings, none of which appear here.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** In lupus arthralgias are more common than arthritis and pericarditis is common, which fits her joint pains, chest pain and pericardial rub. Hydralazine, started a month ago, is the link: more than 90% of patients with hydralazine-induced lupus have antihistone antibodies.\n**C. POLYMIALGIA RHEUMATICA.** Ask about prolonged morning stiffness around both shoulders and hips when considering this diagnosis.\n**D. FELTY SYNDROME.** Felty syndrome combines chronic erosive rheumatoid arthritis with splenomegaly and neutropenia, all of which are absent here.\n\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081.",
     "ref": "GRS — Rheumatology + Heart Failure",
     "images": [
       "data/mcq/images/a741abc09513ed08a0bc.png"
@@ -191125,7 +191125,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Suspect hydralazine-induced lupus after the recent change in treatment. Joint pain with a pericardial rub suggests inflammation involving both joints and the pericardium.**\n"
+        "text": "**The arrows show beat-to-beat changes in the height of low-voltage complexes. The rub, chest pain and joint pain after starting hydralazine point to drug-induced lupus with pericarditis.**\n\nThis electrical alternans suggests an accompanying pericardial effusion.\n"
       },
       {
         "options": [
@@ -191148,7 +191148,7 @@
         ]
       },
       {
-        "text": "\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5."
+        "text": "\nTrap: Polymyalgia rheumatica fits shoulder girdle stiffness better than a new pericardial rub after a medication change.\n\nReference · Hazzard 8e, Ch. 100, p. 1592; Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10; Ch. 103, pp. 1650–1651, Table 103-5. June 2022 subspecialty image booklet, tracing 6. Harrison 22e, pp. 1874–1875, 2081."
       }
     ]
   },
