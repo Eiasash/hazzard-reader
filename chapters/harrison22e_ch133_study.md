@@ -2,15 +2,28 @@
 
 # Infective Endocarditis
 
-In older adults, **infective endocarditis (IE)** increasingly involves **degenerative valves, surgical or transcatheter prosthetic valves (TAVR-PVE), cardiac implantable electronic devices (CIEDs), and health care–associated bacteremia**, yet **fever is frequently blunted** in elderly, debilitated, or renal-failure patients—so disciplined use of the **2023 Duke-ISCVID criteria**, pathogen-matched bactericidal regimens, and early surgical recognition is decisive (pp. 1037–1040, 1046).
+**A muted fever does not exclude infective endocarditis (IE)** in an older, debilitated patient or someone with renal failure. Ask about degenerative valve disease, surgical or transcatheter prosthetic valves, implanted cardiac devices and recent health care exposure.
+
+Apply the **2023 Duke-ISCVID criteria**. Choose bactericidal treatment for the organism and identify the need for surgery early.
 
 ## Etiology, pathogenesis, and clinical syndromes
 
-The prototypic lesion is the **vegetation**—a mass of platelets, fibrin, microorganisms, and scant inflammatory cells forming on heart valves, aberrant jet-damaged mural endocardium, or intracardiac devices (p. 1036). Endothelial injury creates a sterile platelet–fibrin **nonbacterial thrombotic endocarditis (NBTE)** thrombus (most commonly on MR, AS, AR, VSD, or complex congenital lesions; also marantic/SLE/APS vegetations), to which bacteria adhere via surface **MSCRAMMs** (p. 1038).
+**What is a vegetation?** Platelets, fibrin and microorganisms form a mass with few inflammatory cells. It can grow on a valve, on mural endocardium damaged by a jet of blood or on a cardiac device.
 
-Unlike most organisms, ***Staphylococcus aureus* can adhere to and invade intact endothelium** (via von Willebrand factor and fibronectin-binding proteins), infecting structurally normal valves (p. 1038). Organisms deep inside vegetations are metabolically inactive and relatively tolerant to antibiotics, necessitating prolonged bactericidal parenteral therapy (pp. 1038, 1041).
+Endothelial injury can first produce a sterile platelet and fibrin thrombus called **nonbacterial thrombotic endocarditis (NBTE)**. Bacteria can then attach through surface adhesins called MSCRAMMs.
 
-In developed countries, **25–35% of native-valve endocarditis (NVE)** is health care–associated (55% nosocomial onset, 45% community onset), **16–30%** of all IE is **prosthetic-valve endocarditis (PVE)** (highest risk in year 1; greater on bioprosthetic than mechanical valves; TAVR-PVE mirrors surgical bioprosthetic rates), and **CIED-IE** occurs in **0.5–1.14 per 1000 recipients** (higher on ICDs/CRT than pacemakers; 1/3 within 3 mo, 1/3 at 3–12 mo, 1/3 >1 y) (p. 1037).
+- Look for mitral regurgitation, aortic stenosis or regurgitation, a ventricular septal defect or complex congenital heart disease.
+- Sterile vegetations also occur in marantic endocarditis, lupus and antiphospholipid syndrome.
+
+**Staphylococcus aureus can infect a normal valve.** Unlike most organisms, it can attach to intact endothelium through von Willebrand factor and invade through fibronectin-binding proteins.
+
+Organisms deep inside vegetations have little metabolic activity. Their relative tolerance to antibiotics helps explain the need for prolonged bactericidal treatment, usually starting intravenously.
+
+**Which valve or device is involved?**
+
+- **Native valve (NVE):** in developed countries 25% to 35% of cases are health care associated. Of health care associated cases, 55% begin in hospital and 45% in the community.
+- **Prosthetic valve (PVE):** 16% to 30% of all IE involves a prosthesis. Risk peaks in the first year and is higher for bioprosthetic than mechanical valves. Rates after TAVR are similar to those after surgical bioprosthetic aortic valve replacement.
+- **Cardiac implantable electronic device (CIED):** IE affects 0.5 to 1.14 per 1,000 recipients. Risk is higher with ICDs and resynchronization devices than with pacemakers. A third present within 3 months of implantation or manipulation, a third at 3 to 12 months and a third after a year.
 
 **Endocarditis: setting and pathogens**
 
@@ -23,9 +36,30 @@ In developed countries, **25–35% of native-valve endocarditis (NVE)** is healt
 | **TAVR-PVE** | **Enterococci (24%)**, *S. aureus* (23%), CoNS (20%), streptococci (18%) | Notably **high enterococcal share**; risks: male sex, diabetes, renal failure, moderate post-implant AR |
 | **CIED-IE** | **CoNS (41%)**, *S. aureus* (36%), gram-negative bacilli (6%), culture-negative (6%) | Pocket infection (obvious or cryptic) or bacteremic seeding; minimal murmur, septic pulmonary emboli |
 
-- **Culture-negative IE (5–15% of cases):** One-third to one-half reflect **prior antibiotic exposure**; the rest stem from fastidious organisms—nutritionally variant streptococci (*Granulicatella*, *Gemella*, *Abiotrophia*), ***Coxiella burnetii*** (predilection for prosthetic valves), ***Bartonella* spp.**, *Tropheryma whipplei* (indolent), *Cutibacterium acnes*/*Corynebacterium* (devices), or *Mycobacterium chimaera* (contaminated bypass heater-cooler aerosols) (pp. 1037–1038). Noninfectious mimics include **atrial myxoma, marantic endocarditis, and antiphospholipid syndrome** (p. 1038).
-- **Acute vs subacute course:** Acute IE (*S. aureus*, β-hemolytic streptococci, pneumococci; sometimes *S. lugdunensis* or enterococci) causes hectic fever (39.4°–40°C) and rapid valve destruction. Subacute IE (viridans streptococci, enterococci, CoNS, HACEK) causes low-grade fever (<39.4°C) and indolent progression (p. 1038).
-- **Cardiac and extracardiac features (Table 133-2, pp. 1038–1039):** Fever (80–90%), murmur (80–85%; new/worsened regurgitant murmur 20–50%), **CHF (30–40%)**, paravalvular abscess (aortic root invasion burrows into the septum causing **heart block**; mitral rarely affects conduction), coronary emboli (2%). <br><br>**Arterial emboli** occur clinically in **20–50%** (half before diagnosis; independent risks: *S. aureus*, mobile vegetation **>10 mm**, anterior mitral leaflet); **stroke complicates 15–35%** clinically (**30–65% silent on MRI**), with stroke incidence falling from 8 to 4.8 and 1.7 per 1000 patient-days in weeks 1 and 2 of effective therapy (**only 3% occur after 1 week**—late emboli alone do not prove antibiotic failure) (p. 1039). <br><br>Focal metastatic seeding (10–15%, e.g., **spondylodiscitis**), diffuse hypocomplementemic immune-complex glomerulonephritis, elevated CRP (>90%), ESR (60–90%), anemia (70–90%), and rheumatoid factor (50%) are common (pp. 1038–1039). In PWID, 35–60% involves the tricuspid valve (*S. aureus*, faint/no murmur, septic pulmonary emboli) (p. 1039).
+**What if cultures are negative?** This occurs in **5% to 15%** of IE. Previous antibiotics explain a third to a half of these cases.
+
+- Consider fastidious organisms including nutritionally variant streptococci such as *Granulicatella*, *Gemella* and *Abiotrophia*, as well as *Bartonella*.
+- *Coxiella burnetii* favors prosthetic valves. *Tropheryma whipplei* can cause a particularly indolent illness.
+- With a device, consider *Cutibacterium acnes* and *Corynebacterium*. After bypass surgery, consider prior exposure to *Mycobacterium chimaera* from aerosols released by contaminated heater-cooler units.
+- Noninfectious mimics include atrial myxoma, marantic endocarditis and antiphospholipid syndrome.
+
+**How fast is the illness progressing?**
+
+- **Acute IE** can destroy valves rapidly. Fever often reaches 39.4 to 40°C. Think of *S. aureus*, beta-hemolytic streptococci and pneumococci. *S. lugdunensis* and enterococci can also present acutely.
+- **Subacute IE** progresses slowly, usually with fever below 39.4°C. Consider viridans streptococci, enterococci, coagulase-negative staphylococci and HACEK organisms.
+
+**Look for valve damage and emboli**
+
+- Fever occurs in 80% to 90% and a murmur in 80% to 85%. A new or worse regurgitant murmur occurs in 20% to 50%.
+- **Heart failure** develops in 30% to 40%. An aortic root abscess can extend into the septum and cause heart block. Mitral abscesses rarely affect conduction. Coronary emboli occur in 2%.
+- **Arterial emboli** are apparent in 20% to 50%. Half occur before diagnosis. Independent risks include *S. aureus*, a mobile vegetation larger than 10 mm and anterior mitral leaflet involvement.
+- **Clinical stroke** occurs in 15% to 35%. MRI detects silent emboli in 30% to 65% of left-sided IE.
+
+**When does the stroke risk fall?** The rate is 8 per 1,000 patient-days in the week before diagnosis. It falls to 4.8 during the first week of effective therapy and 1.7 during the second, per 1,000 patient-days. Only 3% of strokes occur after the first week. A late embolus alone does not establish treatment failure.
+
+- **Metastatic infection** such as spondylodiscitis occurs in 10% to 15%. Immune complex deposition can cause diffuse glomerulonephritis with low complement.
+- **Laboratory clues:** CRP is elevated in over 90% and ESR in 60% to 90%. Anemia occurs in 70% to 90% and rheumatoid factor is positive in 50%.
+- **Injection drug use:** 35% to 60% of IE in this group involves only the tricuspid valve. Look for *S. aureus*, a faint or absent murmur and septic pulmonary emboli.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Late PVE (&gt;12 months after valve replacement) follows <strong>community-acquired NVE microbiology</strong>, not early nosocomial flora—so subacute fever after colonoscopy/polypectomy in a 6-year-old bioprosthesis points to <strong><em>Streptococcus gallolyticus</em></strong>, not <em>S. aureus</em> or enterococci (p. 1037).</p></div>
 
@@ -34,7 +68,13 @@ In developed countries, **25–35% of native-valve endocarditis (NVE)** is healt
 
 ## Diagnosis: 2023 Duke-ISCVID criteria and cardiac imaging
 
-The **2023 Duke-ISCVID criteria** (sensitivity **80–93%**) updated microbiologic and imaging definitions (pp. 1039–1040; Table 133-3). **Definite IE** requires pathologic proof OR **2 major**, **1 major + 3 minor**, or **5 minor** clinical criteria; **Possible IE** requires **1 major + 1 minor** or **3 minor**; **Rejected IE** requires a firm alternative diagnosis, no recurrence with **<4 days** of antibiotics, or no surgical/autopsy evidence after <4 days of therapy (pp. 1039–1040). Absent extenuating circumstances, both definite and possible IE are treated as IE (p. 1039).
+**How many Duke-ISCVID criteria does the patient meet?** The 2023 revision updated the microbiology and imaging criteria. Sensitivity in validation cohorts was 80% to 93%.
+
+- **Definite IE:** pathologic proof, or any of these clinical combinations: **2 major**, **1 major and 3 minor**, or **5 minor**.
+- **Possible IE:** **1 major and 1 minor**, or **3 minor**, if the case is neither definite nor rejected.
+- **Rejected IE:** a firm alternative diagnosis, no recurrence despite less than 4 days of antibiotics, or no histologic evidence at surgery or autopsy after less than 4 days of treatment. Cases below the threshold for possible IE are also rejected.
+
+Unless there are extenuating circumstances, treat both definite and possible IE.
 
 **Duke-ISCVID criteria**
 
@@ -50,11 +90,28 @@ The **2023 Duke-ISCVID criteria** (sensitivity **80–93%**) updated microbiolog
 - **Strict fever & non-criteria traps:** Fever requires **>38.0°C** (38.0°C flat fails); weight loss, leukocytosis, elevated CRP, isolated proteinuria, and new valve *stenosis* are **not** Duke criteria (p. 1040).
 - **Prosthetic upgrades:** Prosthetic material upgrades CoNS (≥2 sets) to a **typical Major** criterion, and FDG-PET/CT >3 months post-implant is a **Major** imaging criterion—making definite IE possible even in an **afebrile** older adult (pp. 1038–1041).
 
-**Blood cultures and imaging workflow (pp. 1039–1042; Table 133-4; Fig. 133-3):** Draw **3 two-bottle sets (10 mL/bottle)** from separate sites before antibiotics; if still negative at 48–72 h, draw 2–3 additional sets. Withhold empiric antibiotics briefly in stable subacute suspected IE (especially with antibiotics in prior 2 weeks); start immediately after 3 sets in sepsis or hemodynamic instability (p. 1040). Prioritize **molecular PCR** (16S/28S rRNA or organism-specific) over culture when excised tissue is limited, noting PCR cannot establish bacterial viability (p. 1040).
+**When can antibiotics wait?**
 
-- **TTE vs TEE:** TTE images are inadequate in 20% and **miss vegetations in 20–35%** (<2 mm, prosthetic valves, TAVR stents). **TEE detects >90%** (false-negative **6–18%**, especially TAVR-PVE); if suspicion persists despite negative TEE, **repeat TEE in 7–10 days** (p. 1040).
-- **CTA and FDG-PET/CT:** ECG-gated **cardiac CTA** is inferior to TEE for vegetations/perforation/paravalvular leak but **superior for pseudoaneurysm or abscess** and can replace catheter angiography in low/intermediate CAD risk (p. 1040). **FDG-PET/CT** boosts sensitivity in PVE, TAVR-PVE, aortic grafts, LVAD, and CIED pocket/lead infection, modifying therapy in **25%** (avoid <3 mo post-op) (p. 1040). Skip routine contrast whole-body CT in asymptomatic patients (contrast AKI risk) (p. 1041).
-- **Echocardiography in monomicrobial bacteremia (Table 133-4, p. 1041):** IE occurs in **12–17%** of *E. faecalis*, **8–14%** of *S. aureus*, and **7%** of non-β-hemolytic streptococcal bacteremias. For *S. aureus*, obtain echo routinely; **any 1 risk feature** (CIED, preexisting valve disease, IDU, emboli, meningitis, persistent bacteremia ≥72 h, vertebral osteomyelitis, community or nonnosocomial health care/HD acquisition) confers **≥6% IE risk → early TEE**. For *E. faecalis* or non-β-hemolytic streptococci (*S. gallolyticus*, *S. sanguinis*, *S. mutans*—not *S. anginosus*), **≥3 risk features** justify TEE (NNT 2.4 and 3.6) (p. 1041).
+- **Before antibiotics**, obtain 3 sets of blood cultures from separate sites, with 2 bottles per set and 10 mL per bottle. If cultures remain negative at 48 to 72 hours, obtain 2 to 3 more sets.
+- **Sepsis or deteriorating hemodynamics:** start empiric treatment immediately after the first 3 sets.
+- **Stable subacute presentation:** briefly withhold empiric treatment while awaiting cultures, especially after antibiotic exposure in the previous 2 weeks.
+
+With limited excised tissue, prioritize molecular testing over culture. Options include organism-specific PCR and broad-range testing for 16S rRNA or, for fungi, 28S rRNA. A positive PCR cannot establish whether organisms are alive.
+
+**Can a negative echo exclude IE?**
+
+- **TTE:** images are inadequate in 20% of patients. Transthoracic echo misses vegetations in 20% to 35% of definite cases. It can miss lesions smaller than 2 mm and is less reliable with prosthetic valves, especially large TAVR stents.
+- **TEE:** transesophageal echo detects vegetations in over 90% of definite cases. The first study can still be negative in 6% to 18%, especially after TAVR. If suspicion remains high, **repeat TEE in 7 to 10 days**.
+- **ECG-gated cardiac CTA:** better than TEE for a pseudoaneurysm or abscess. TEE detects vegetations, valve perforation and paravalvular leaks more reliably. In patients with low or intermediate coronary risk, CTA can replace preoperative catheter angiography.
+- **FDG-PET/CT:** most useful for a prosthetic valve including TAVR, an aortic graft, an LVAD or a CIED pocket or lead. Whole-body findings can change treatment in 25% of cases. Avoid routine use within 3 months of valve surgery because inflammation can give false positives.
+- **Whole-body contrast CT:** avoid routine scanning in asymptomatic patients. It adds little diagnostic information and risks kidney injury.
+
+**Who needs TEE after monomicrobial bacteremia?**
+
+- **S. aureus:** 8% to 14% have IE. Obtain echocardiography routinely. Even **one risk feature** raises the estimated risk to at least 6% and favors early TEE.
+- Look for a cardiac device, prior valve disease, injection drug use, emboli, meningitis, bacteremia lasting at least 72 hours or vertebral osteomyelitis. Community acquisition and health care exposure outside hospital, including hemodialysis, also count.
+- **E. faecalis:** 12% to 17% have IE. For **non-beta-hemolytic streptococci** the figure is 7%. In either group, **at least 3 of the organism-specific risk features** in Table 133-4 justify TEE.
+- The streptococcal species criterion includes *S. gallolyticus*, *S. sanguinis* and *S. mutans*. It excludes *S. anginosus*. To detect one case, the estimated numbers needing TEE are 2.4 for *E. faecalis* and 3.6 for the streptococcal group.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> One blood culture growing <em>Coxiella burnetii</em> counts as a major criterion. One positive culture for viridans streptococci counts as minor. <strong>New regurgitation on echocardiography</strong> is major. The 22nd edition lists newly heard regurgitation as minor, whereas the older modified Duke criteria did not count a new murmur alone as major. A qualifying vegetation plus fever, a vascular phenomenon and a single positive viridans culture can meet the one-major-plus-three-minor rule (pp. 1039–1040).</p></div>
 
@@ -65,7 +122,7 @@ The **2023 Duke-ISCVID criteria** (sensitivity **80–93%**) updated microbiolog
 
 ## Antimicrobial therapy and monitoring
 
-Therapy duration is counted from the **first negative blood culture**; PVE regimens generally run **6 weeks** (6–8 weeks for staphylococci) (pp. 1041, 1043–1044). Infectious diseases consultation improves *S. aureus* outcomes and is recommended (p. 1042).
+**Count treatment from the first negative blood culture.** Prosthetic valve infections generally need 6 weeks of therapy, or 6 to 8 weeks for staphylococci. Involve an infectious diseases specialist for *S. aureus*. Consultation improves outcomes.
 
 **Endocarditis treatment by organism**
 
@@ -80,8 +137,24 @@ Therapy duration is counted from the **first negative blood culture**; PVE regim
 | **HACEK / *C. burnetii* / *Bartonella*** | HACEK: **ceftriaxone 2 g IV q24h × 4 wk** (6 wk PVE).<br>*C. burnetii*: **doxycycline + hydroxychloroquine ≥18 mo (NVE) or ≥24 mo (PVE)**.<br>*Bartonella*: **doxycycline 6 wk + gentamicin 2 wk** | *Candida* IE: lipid amphotericin B 5 mg/kg/d ± flucytosine (or high-dose echinocandin) + early surgery (if dysfunction/PVE) + long-term oral azole suppression |
 | **Empirical & culture-negative** <span class="study-source-link">(pp. 1044–1045)</span> | Acute / PWID / health care NVE: **vancomycin + (gentamicin or cefepime)**.<br>Subacute NVE: **vancomycin + ceftriaxone**.<br>**Early PVE (≤1 y)**: **vancomycin + gentamicin + cefepime**.<br>**Late PVE (>1 y)** or **culture-negative subacute NVE (no prior antibiotics)**: **vancomycin + (ceftriaxone or ampicillin-sulbactam) + doxycycline**. | Without prior antibiotics, *S. aureus*/CoNS/enterococci/Enterobacterales rarely yield negative cultures—cover fastidious streptococci, HACEK, and *Bartonella* (doxycycline 100 mg PO bid). TAVR-PVE empirical therapy must cover enterococci |
 
-- **Monitoring and oral/outpatient transition (p. 1045):** Antibiotic adverse events occur in **25–40%** (often after weeks). Repeat blood cultures daily until sterile in *S. aureus* or difficult pathogens: expected clearance is **~2 days** (viridans, *E. faecalis*, HACEK), **3–5 days** (MSSA on β-lactam), and longer in MRSA. Persistent fever **≥7 days** warrants evaluation for paravalvular/splenic/renal abscess, emboli, or drug reaction. <br><br>**Three months after cure, 50% of vegetations remain unchanged**, 25% slightly larger, and 25% slightly smaller (not treatment failure) (p. 1045). <br><br>Selected stable left-sided IE patients (streptococci, enterococci, MSSA—**no MRSA**) after ≥10 d IV (median 16 d) had comparable mortality with **partial oral switch** (6.5% vs 7.5%); dalbavancin or OPAT may be considered in stable, cleared patients with ID input (p. 1045).
-- **Antithrombotic therapy (pp. 1045–1046):** Neither anticoagulants nor antiplatelets prevent emboli in NVE—**do not start them for IE**. Continue anticoagulation (prefer UFH or LMWH for reversibility) for coexisting indications (mechanical valve, AF with MS or CHA₂DS₂-VASc ≥2, DVT) unless recent large stroke, ICH, or mycotic aneurysm; reverse temporarily after acute ischemic stroke or ICH (pp. 1045–1046).
+**Is treatment working?**
+
+- **Cultures:** with *S. aureus* or other difficult pathogens, repeat cultures daily until sterile. Expect clearance in about 2 days with viridans streptococci, *E. faecalis* or HACEK. With a beta-lactam, MSSA usually clears in 3 to 5 days. MRSA may take longer.
+- **Fever after 7 days of appropriate therapy:** look for a paravalvular, splenic or renal abscess, emboli or a drug reaction.
+- **Drug toxicity:** adverse events affect 25% to 40% of patients, often after several weeks.
+- **Persistent vegetation alone does not prove failure.** Three months after cure, 50% of vegetations are unchanged, 25% slightly larger and 25% slightly smaller.
+
+**Who can finish treatment outside hospital?**
+
+The oral switch trial enrolled stable patients with left-sided IE due to streptococci, enterococci or MSSA. It included no MRSA. Patients had received at least 10 days of IV treatment or at least 7 days after surgery. Median IV treatment before switching was 16 days. Mortality was 6.5% after a partial oral switch and 7.5% with IV treatment throughout.
+
+Decide with an infectious diseases specialist. In selected stable patients with negative cultures, options include outpatient parenteral treatment or dalbavancin. Evidence for dalbavancin is limited.
+
+**Should anticoagulation continue?**
+
+- **Native valve IE alone:** neither anticoagulation nor antiplatelet therapy prevents emboli. Do not start either drug for this reason.
+- **A separate indication** may justify continuing anticoagulation. Examples include a mechanical valve, DVT or AF with mitral stenosis or a CHA₂DS₂-VASc score of at least 2. Heparin, either unfractionated or low molecular weight, is easier to reverse.
+- **Check first for a recent large embolic stroke, intracerebral hemorrhage or mycotic aneurysm.** After an acute ischemic stroke or intracerebral hemorrhage, Harrison advises at least temporary reversal in most patients.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Classic antibiotic mistakes include adding <strong>gentamicin</strong> to left-sided MSSA NVE instead of using <strong>cefazolin or antistaphylococcal penicillin monotherapy</strong> <span class="study-source-link">(p. 1043)</span>, giving early-PVE cefepime/gentamicin to <strong>late PVE (&gt;1 year)</strong> instead of culture-negative NVE therapy (<strong>vancomycin + ceftriaxone or ampicillin-sulbactam, with doxycycline for <em>Bartonella</em></strong>) <span class="study-source-link">(p. 1045)</span>, and omitting <strong>doxycycline</strong> (for <em>Bartonella</em>) in culture-negative subacute NVE without prior antibiotics <span class="study-source-link">(p. 1045)</span>.</p></div>
 
@@ -90,7 +163,9 @@ Therapy duration is counted from the **first negative blood culture**; PVE regim
 
 ## Cardiac surgery, CIED removal, and extracardiac complications
 
-Roughly **25–40% of left-sided IE** patients undergo surgery during active infection, with NVE survival benefit of **27–55%** (greatest for pressing indications) (p. 1046). Although **50–80% of TAVR-PVE** patients have a surgical indication, **<15% undergo surgery** because of prohibitive pre-TAVR operative risk (p. 1046).
+About **25% to 40%** of patients with left-sided IE undergo surgery during active infection. In NVE, the reported survival benefit is 27% to 55%. Patients with the most urgent indications gain the most.
+
+**After TAVR**, 50% to 80% of patients with prosthetic valve infection have an indication for surgery. Fewer than 15% undergo it because their operative risk was already high before TAVR.
 
 **Timing of valve surgery**
 
@@ -100,17 +175,57 @@ Roughly **25–40% of left-sided IE** patients undergo surgery during active inf
 | **Urgent (within 1–2 days)** | Valve obstruction; **unstable/dehisced prosthesis**;<br>acute AR/MR with NYHA III–IV HF;<br>septal perforation; **paravalvular extension (abscess, fistula, or new ECG conduction block)**;<br>lack of effective antibiotics (molds, *Brucella*, MDR GNB) | Also consider for **>10-mm vegetation** with severe dysfunction or major embolus (early surgery ≤48 h prevents emboli without proven survival gain), or **mobile >30-mm** vegetation |
 | **Elective (earlier preferred)** | Progressive paravalvular prosthetic leak; valve dysfunction with **persistent bacteremia/infection ≥7–10 days** despite optimal therapy; fungal (mold) IE | Also consider for *S. aureus* PVE with intracardiac complications (not routine in uncomplicated *S. aureus* PVE), early PVE (≤2 mo), relapse, or persistent unexplained fever ≥10 d in culture-negative IE |
 
-- **Paravalvular extension (p. 1047):** Occurs in **10–15% of NVE** and **45–60% of PVE** (most often aortic); suspected with persistent fever, **new AV block**, or pericarditis; TEE with color Doppler has **≥85% sensitivity**. Isolated tricuspid *S. aureus* IE rarely needs surgery even with persistent fever (p. 1047).
-- **Neurologic timing & post-op therapy (p. 1047):** Urgent surgery can proceed early in nonobtunded ischemic stroke (hemorrhage excluded) and even ICH if meaningful recovery is expected; **delay nonurgent surgery 2–3 weeks after large ischemic stroke and 4 weeks after significant ICH**; repair ruptured mycotic aneurysm beforehand. Excised valves show Gram stain/PCR organisms in **45%** of cured patients (not failure): complete remaining total duration in uncomplicated NVE, or give a **full postoperative course** for paravalvular abscess, partially treated PVE, or culture-positive valves (p. 1047).
-- **CIED-IE & extracardiac foci (pp. 1045, 1047):** **Complete hardware removal** (percutaneous extraction preferred) improves 30-day and 1-year survival; give **4–6 wk** NVE-directed antibiotics (10–14 d for pocket-only without bacteremia) and reimplant at a new site after **≥10–14 days** of effective therapy. **Splenic abscess (3–5%)** requires percutaneous drainage or splenectomy. **Mycotic aneurysms (2–15%; half cerebral)** need angiographic monitoring and surgical repair if leaking, persisting, or enlarging (extracerebral treated surgically) (p. 1047). In PWID, start medication-assisted OUD therapy in-hospital to cut relapse and recurrent IE (p. 1047).
+**New AV block can signal an abscess.** Also suspect paravalvular extension with persistent unexplained fever or pericarditis. It most often affects the aortic valve and occurs in 10% to 15% of NVE and 45% to 60% of PVE. TEE with color Doppler has a sensitivity of at least 85%.
+
+Isolated tricuspid *S. aureus* IE rarely requires surgery, even with persistent fever.
+
+**When can valve surgery proceed after stroke?**
+
+- **Urgent surgery after ischemic stroke:** proceed early if the patient is not obtunded and imaging excludes hemorrhage.
+- **Urgent surgery with intracranial hemorrhage:** early surgery can still be appropriate if meaningful recovery is expected.
+- **Nonurgent surgery:** wait 2 to 3 weeks after a large nonhemorrhagic embolic infarct and 4 weeks after significant intracranial hemorrhage.
+- Repair a ruptured mycotic aneurysm before cardiac surgery.
+
+**Does surgery restart the antibiotic course?**
+
+- Gram stain or PCR can still detect organisms or their DNA in 45% of excised valves after a complete course. That finding alone does not prove failure.
+- In uncomplicated NVE with a susceptible organism, count treatment before surgery toward the total course.
+- Give a **full postoperative course** for a paravalvular abscess, partially treated PVE or growth of the original organism from the excised valve.
+
+**An infected cardiac device**
+
+- Remove **all hardware**, preferably by percutaneous extraction. Removal during the initial admission improves survival at 30 days and one year.
+- For CIED endocarditis, use the native valve regimen for the organism for 4 to 6 weeks. A pocket infection alone without bacteremia needs 10 to 14 days.
+- If a device is still needed, reimplant at a new site after at least 10 to 14 days of effective therapy.
+
+**Other infection sites and recurrence**
+
+- **Splenic abscess** occurs in 3% to 5% of cases. Drain it percutaneously under imaging guidance or perform splenectomy.
+- **Mycotic aneurysms** occur in 2% to 15% of cases. Half are cerebral. Monitor cerebral aneurysms by angiography. Repair those that leak, persist or enlarge if feasible. Extracerebral aneurysms require surgery.
+- **Opioid use disorder:** start medication treatment during admission. This reduces return to injection drug use and recurrent IE.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 133, pp. 1045–1047; Tables 133-6, 133-7.</p>
 
 ## Prognosis and prophylaxis
 
-Overall survival in developed countries is **80–85%** (1-year crude survival 80–90%, 2-year 70–80%), but falls sharply with older age, comorbidities, aortic/prosthetic involvement, or *S. aureus* (p. 1048): viridans/HACEK/enterococcal NVE survival **85–90%**; non-PWID *S. aureus* NVE **55–70%** (vs 85–90% in PWID); early PVE (<2 mo) mortality **40–50%** vs late PVE **10–20%**; and **elderly TAVR-PVE in-hospital mortality 35–50% (1-year 60–75%)** (p. 1048).
+**Prognosis depends on the valve and organism.** In developed countries overall survival is 80% to 85%. Older age, comorbidity, aortic or prosthetic valve involvement and *S. aureus* predict poorer outcomes. After successful treatment, crude survival is 80% to 90% at one year and 70% to 80% at two years.
 
-Antibiotic prophylaxis is restricted to **high-risk cardiac lesions (Table 133-9, p. 1048)** undergoing **dental procedures manipulating gingival/periapical tissue or perforating oral mucosa** (including respiratory tract surgery): **prosthetic heart valves/material (including TAVR)**, **LVAD/implantable heart**, **prior IE**, unrepaired cyanotic CHD (including palliative shunts/conduits), completely repaired CHD during the **first 6 months**, repaired CHD with residual defects adjacent to prosthetic material, surgical/transcatheter pulmonary valve/conduit, and **cardiac transplant valvulopathy** (p. 1048).
+- **Native valve survival:** 85% to 90% with viridans streptococci, HACEK or enterococci susceptible to synergistic therapy. With *S. aureus*, survival is 55% to 70% in patients who do not inject drugs and 85% to 90% in people who do.
+- **Prosthetic valve mortality:** 40% to 50% if infection begins within 2 months of valve replacement, compared with 10% to 20% for late infection.
+- **Older patients with TAVR infection:** 35% to 50% die in hospital. Mortality reaches 60% to 75% at one year.
+
+**Who needs antibiotic prophylaxis?** Check both the procedure and the cardiac lesion.
+
+**Procedure:** dental work that manipulates gingival tissue or the area around a tooth root, or perforates oral mucosa. Harrison includes respiratory tract surgery that breaches this mucosa.
+
+**High-risk cardiac lesions** <span class="study-source-link">(Table 133-9)</span>
+
+- Previous IE, a prosthetic heart valve including TAVR, or prosthetic material.
+- LV assist device or implanted artificial heart.
+- Unrepaired cyanotic congenital heart disease, including palliative shunts or conduits.
+- A completely repaired congenital defect during the first 6 months after repair, or a residual defect next to prosthetic material.
+- A surgical or transcatheter pulmonary valve or conduit.
+- Valvular disease that develops after heart transplantation.
 
 **Prophylaxis is NOT advised for GI (e.g., colonoscopy) or GU procedures** (treat active GU or skin infections beforehand) (p. 1048).
 
