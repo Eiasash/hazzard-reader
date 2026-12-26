@@ -276843,12 +276843,6 @@
       "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
       "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673"
     },
-    "question/mcq-f6c1d45922e1027bb5ab4324/trap@ab46d1d7ce7112000f6ae1f02339408bd4ec9ccd52ef97538e721dfeb6c98d52": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
-      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
-    },
     "question/mcq-4b44b39c5b0c8af6453401f9/trap@4bb498de9f13a9ba159504dbaeaa285c39f843f98c8fd418b30cb912f2e2afca": {
       "source": "law/ng-0-4-4.pdf",
       "locator": "PDF p. 1",
@@ -276926,12 +276920,6 @@
       "locator": "PDF p. 4",
       "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
       "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673"
-    },
-    "question/mcq-92187e5ab10d4fe7ecd14771/trap@f477deea66879217efea31ee319bf75883884adac0d791f5dd9a725209d41740": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
-      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
     },
     "question/mcq-ab246d8a80dcfd2a5a047994/option/1@9cf16d69a4f7ebcb1ab9e295971fc31ab81048e5efda003a3c5346a8155205ac": {
       "source": "law/ng-0-2-1.pdf",
@@ -416740,6 +416728,18 @@
       "locator": "p. 270",
       "firstSix": "When examining the abdo men with",
       "sha256": "6824835ca579c9d6ef92ed7cb6be1674c5e601cd28800c14893945261530f811"
+    },
+    "question/mcq-92187e5ab10d4fe7ecd14771/trap@ab46d1d7ce7112000f6ae1f02339408bd4ec9ccd52ef97538e721dfeb6c98d52": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "question/mcq-f6c1d45922e1027bb5ab4324/trap@f477deea66879217efea31ee319bf75883884adac0d791f5dd9a725209d41740": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
     }
   },
   "corrections": {
@@ -432733,7 +432733,7 @@
     },
     "question/mcq-92187e5ab10d4fe7ecd14771": {
       "issue": "LW002",
-      "change": "c566b50dda7866c89e1ab91b5b0a30b9463e35c00cabaa0db65d1a9f29e840c9"
+      "change": "a53323025dcac12af34f8e35627ad8d6e376dbd41ecd3909ebbec4241973a6d5"
     },
     "question/mcq-923d2ebf3ddbd5998c170229": {
       "issue": "explanation-contrast",
@@ -441653,7 +441653,7 @@
     },
     "question/mcq-f6c1d45922e1027bb5ab4324": {
       "issue": "LW002",
-      "change": "26afb20229064afd889bc7cef494924ad1e782bd6ec193cc9e1332ab765c6e89"
+      "change": "3510e5c69be62a46e3d424b8de05589bf4b551bef2c998411c59afb5f21d5eb1"
     },
     "question/mcq-f6c27f096eef8b73ab7c7e44": {
       "issue": "onefact-2512",
