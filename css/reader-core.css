@@ -1817,7 +1817,6 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
 
 body .question-navigator .directory-question[dir] .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center}
-body .question-navigator .directory-question[lang="he"] .directory-meta {text-align:right}
 body .question-navigator .question-list-entry {padding-inline:8px}
 
 body .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px}
@@ -2632,7 +2631,10 @@ body #imageZoom[open] {z-index:25}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
 #highlightEditor .mark-row {flex-wrap:wrap;justify-content:center}
-#highlightEditor .mark-row > #inkStyle {flex:1 0 100%}
+#highlightEditor .mark-row > #markDelete {flex:0 0 44px;padding-inline:0;justify-content:center}
+/* Four equal places, the picture above its word like the tabs below, so that they stay on one line in every text size. */
+body #highlightEditor .mark-tools.action-bar {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;max-inline-size:26rem;margin-inline:auto}
+body #highlightEditor .mark-tools.action-bar > button:not([hidden]) {display:grid;justify-items:center;align-content:center;gap:2px;padding:4px 0;line-height:1.2;white-space:nowrap}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
 body #markBar .mark-more.action-bar {gap:1px 3px}
 #markBar #inkStyle button[data-ink=green] {display:flex;align-items:center;gap:4px;padding-inline:5px}
