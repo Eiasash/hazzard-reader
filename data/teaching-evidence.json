@@ -395690,6 +395690,12 @@
       "locator": "PDF p. 62",
       "firstSix": "IIa C Low-dose ASA 75 100",
       "sha256": "6200d68242d25dca6882ddf3e6405703728ec377029c3f73a1fd039272c4e085"
+    },
+    "study/articles/sentence/568cf5e96165b5aa72a6@568cf5e96165b5aa72a6dd90d7d9759fd498c21aa911d8fe1ae5e6966ec50c9f": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "גלוקוז בצום עד150 איזון לחצי דם",
+      "sha256": "c54fea7364a9f0f41b9f7cbc8ed7b48d682d3e46715dd3a67e5f23c786b81eed"
     }
   },
   "corrections": {
@@ -427999,7 +428005,7 @@
     },
     "study/articles": {
       "issue": "AR001-C24",
-      "change": "c1af63fdd2d4ba89c253ff814ba2822523b9b6d4b7a1c75565f389cb5697b744"
+      "change": "82d4f5fdc5031a9ded05d23f423c3e11ad23baa375cc317df58023d731e0be59"
     },
     "study/law": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04",
