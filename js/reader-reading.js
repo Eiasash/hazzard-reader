@@ -574,7 +574,7 @@ function finishNativeSelection(){
   window.getSelection()?.removeAllRanges();
 }
 function selectReaderText(){
-  dismissMarkBar();clearMarkUndo();setHeaderHidden(false);window.getSelection()?.removeAllRanges();
+  dismissMarkBar();stopNumbering();clearEraseMode();clearMarkUndo();setHeaderHidden(false);window.getSelection()?.removeAllRanges();
   selectionHint.hidden=false;document.documentElement.classList.add('browser-text-selection');
 }
 selectionHint.querySelector('button').onclick=finishNativeSelection;
@@ -590,15 +590,25 @@ const numberHint=document.createElement('div');
 numberHint.className='reader-selection-hint';numberHint.id='numberHint';numberHint.hidden=true;
 numberHint.innerHTML='<span role="status"></span><button type="button">Done</button>';
 document.body.append(numberHint);
-function stopNumbering(){numbering=null;numberHint.hidden=true;}
-numberHint.querySelector('button').onclick=stopNumbering;
+// The next question ends it, however it was opened.
+const questionWatch=new MutationObserver(()=>syncNumbering());
+function stopNumbering(){numbering=null;questionWatch.disconnect();syncNumbering();}
+numberHint.querySelector('button').onclick=()=>{if(host.erasing)clearEraseMode();else stopNumbering();};
+function showNumberHint(message,action){
+  numberHint.querySelector('span').textContent=message;numberHint.querySelector('button').textContent=action;
+  numberHint.hidden=false;
+}
 function syncNumbering(){
-  if(!numbering)return;
+  if(host.erasing){showNumberHint('Drag over highlights to erase them','Cancel');return;}
+  if(!numbering){numberHint.hidden=true;return;}
   const root=numbering.kind==='answer'?document.querySelector('.mcq-question[data-mark-prompt],.mcq-explanation'):host.copy;
   const shown=numbering.ids.map(id=>root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')).filter(node=>node?.getClientRects().length);
   if(!shown.length){stopNumbering();return;}
-  numberHint.querySelector('span').textContent='The next highlight gets number '+(Math.max(...shown.map(node=>Number(node.dataset.point)||0))+1);
-  numberHint.hidden=false;
+  // The run can hold numbers from an earlier visit: count on to its last one.
+  const points=[...root.querySelectorAll('[data-mark-key][data-point]')];
+  let last=Math.max(...shown.map(node=>points.indexOf(node)));
+  while(Number(points[last+1]?.dataset.point)===Number(points[last].dataset.point)+1)last++;
+  showNumberHint('The next highlight gets number '+(Number(points[last].dataset.point)+1),'Done');
 }
 function startNumbering(kind,id){
   let place=null;
@@ -608,8 +618,10 @@ function startNumbering(kind,id){
     place=item.group;
   }
   numbering={kind,key:host.highlightStorageKey,place,ids:[id]};
+  if(kind==='answer')questionWatch.observe(document.querySelector('#mcqViewport'),{childList:true,subtree:true});
   closeMark();syncNumbering();
 }
+addEventListener('hazzard-summary-mode',stopNumbering);
 addEventListener('hazzard-answer-highlights-ready',()=>{if(numbering?.kind==='answer')syncNumbering();});
 
 let activeMark=null,stopStroke=()=>{};
@@ -854,7 +866,7 @@ function editMark(kind,id,choices=[]){
 }
 function clearEraseMode(){
   if(!host.erasing)return;
-  host.erasing=false;selectInk(activeMark?.mark?.colour||host.colour);syncMarkingUI();
+  host.erasing=false;selectInk(activeMark?.mark?.colour||host.colour);syncMarkingUI();syncNumbering();
 }
 function createBook(range,tap=null){
   let openItem=null;
@@ -954,7 +966,7 @@ $('#inkStyle').onclick=event=>{
 };
 function chooseInk(next){
   if(next==='erase'){
-    host.erasing=true;syncMarkingUI();closeMark();
+    host.erasing=true;syncMarkingUI();closeMark();syncNumbering();
     return;
   }
   const wasErasing=host.erasing;

@@ -365,7 +365,9 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 -2px 8px rgba(0,0,0,.06);margin-block-end:-1px}
+/* The strip lies above the tabs; the question's own row (Previous, Next) stays above the strip. */
+body:has(>.reader-selection-hint:not([hidden])):not(.mark-bar-open) #mcqViewport :is(.mcq-actions,.sim-actions){inset-block-end:52px!important}
 body:has(#panel[open])>.reader-selection-hint,body.mark-bar-open>#numberHint,body>.reader-selection-hint[hidden]{display:none}
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
