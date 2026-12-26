@@ -386,26 +386,26 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 800 mg 5×/day × 7 d | Oral acyclovir for immunocompetent or ophthalmic zoster | 2023 |
+| 800 mg five times daily for 7 days | Oral acyclovir for immunocompetent or ophthalmic zoster. | <span class="exam-chip">2023</span> |
 | ≤72 h | Antiviral start window (exceptions: ophthalmic zoster, new vesicles) | 2023 |
 | 10 mg/kg IV q8h × 7–10 d | IV acyclovir for severe immunocompromise/disseminated (≈ 700 mg for 70 kg, calculated) | 2022 |
-| ≥90 days | Pain duration after rash onset defining postherpetic neuralgia (PHN) | 2021 |
+| ≥90 days | Pain lasting this long after the rash starts is postherpetic neuralgia (PHN). | <span class="exam-chip">2021</span> |
 | 2 doses, 2–6 mo apart | Recombinant zoster vaccine (RZV) schedule from age ≥50 yr | 2020 |
 | Age 13–15 to 64–65 yr | One-time routine HIV screening in Hazzard (up to 75 in one recommendation); test at any age for indicator conditions | — |
 | ~5–7 days | HIV-1 RNA polymerase chain reaction (PCR) detects acute HIV earlier than p24 antigen | — |
 | >500 cells/µL | Target CD4+ count on antiretroviral therapy (ART; start at any CD4) | — |
-| ~6 mo / ≥12 mo | Viral load / CD4 check interval once suppressed 6–12 mo (>350–500 cells/µL) | — |
+| ~6 mo / ≥12 mo | After the first 6 to 12 months of therapy, if the virus is suppressed and CD4 is above 350 to 500 cells/µL, check viral load every 6 months and CD4 once a year or less often. | — |
 | Age 50 yr | Clinical HIV aging onset (~5 yr biologically older; screen bone/frailty) | — |
 | Age 40–75 yr | Pitavastatin 4 mg in HIV at low-to-moderate cardiovascular risk: hazard ratio 0.65 for major events (REPRIEVE 2023) | — |
-| >800% | Atorvastatin exposure rise with protease inhibitors | — |
-| 1 g q8h / 500 mg q8h | Oral valacyclovir / famciclovir × 7 d (7–10 d mild compromise) | — |
+| >800% | Protease inhibitors can raise atorvastatin levels by this much. | — |
+| 1 g every 8 h / 500 mg every 8 h | Oral valacyclovir or famciclovir, for 7 days, or for 7 to 10 days with mild immune compromise. | — |
 | CrCl 30–49 / 10–25 mL/min | Creatinine clearance (CrCl) cutoffs for valacyclovir q12h / oral acyclovir q8h (labels) | — |
 | CrCl 25–50 / 10–25 mL/min | IV acyclovir spaced to q12h / q24h; infuse over 1 h | — |
 | 40 mg/kg IV q8h | Foscarnet until healed for acyclovir-resistant zoster (nephrotoxic; hydrate) | — |
-| 60 → 30 → 15 mg/d | Prednisone 21-day taper (7 d each) + antiviral for severe neuritis | — |
+| 60 → 30 → 15 mg/d | A 21-day prednisone taper, with 7 days at each dose, studied for acute zoster pain. It is always given together with an antiviral. Steroids are also used for facial paralysis and cranial polyneuritis. | — |
 | 97% / 91% | RZV efficacy at 50–69 / ≥70 yr | — |
 | 24 h / 7–10 d / 2–4 wk | Zoster rash course: vesicles appear / crust / heal | — |
-| ~10–14 / 1000/yr | Zoster incidence above age 65 (~30% lifetime; up to 50% at ≥85) | — |
+| ~10–14 / 1000/yr | This is the number of zoster cases per 1000 people a year above age 65. Lifetime risk is about 30%, and may reach 50% in those who live to 85. | — |
 | Risk-based (adult) | Adult meningococcal vaccination is risk-based, unlike age-based influenza, pneumococcal, and zoster vaccines | 2022 |
 | PHN risk factors | Prodromal/severe pain, severe rash, ophthalmic zoster—not intercostal location | 2021 |
 

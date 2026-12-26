@@ -242,7 +242,7 @@ Treating *H. pylori* heals over **95%** of ulcers and improves symptoms in over 
 
 ### NSAID-related ulcers
 
-NSAID ulcer risk rises linearly with age and peaks with disability, comorbidity, and polypharmacy. Among over 3000 older patients undergoing endoscopy, NSAID or aspirin users had more ulcers than nonusers. Gastric ulcers occurred in **20% vs 7.5%**, and duodenal ulcers in 21% vs 12%. Acute use carried higher odds than chronic use (gastric ulcer odds ratio 4.47 vs 2.80; duodenal 2.39 vs 1.68).
+NSAID ulcer risk rises linearly with age and peaks with disability, comorbidity, and polypharmacy. Among over 3000 older patients undergoing endoscopy, NSAID or aspirin users had more ulcers than nonusers. Gastric ulcers occurred in **20% against 7.5%**, and duodenal ulcers in 21% against 12%. Acute use carried higher odds than chronic use (gastric ulcer odds ratio 4.47 against 2.80; duodenal 2.39 against 1.68).
 
 NSAIDs and aspirin inhibit cyclooxygenase-1 (COX-1) mucosal defense. They also block thromboxane A2 platelet function, increasing bleeding risk. High-acid/base-ratio NSAIDs can also cause direct surface injury, and slow cytochrome P450 2C9 (CYP2C9) metabolism may increase toxicity. No NSAID has an absolutely safe profile, and neither enteric coating nor absent pain ensures mucosal protection: enteric-coated or buffered preparations still cause ulcers, and over 80% of serious NSAID complications have no preceding dyspepsia (Harrison 22e, p. 2521).
 
@@ -267,10 +267,10 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 | Test | What it offers | Limits |
 |---|---|---|
 | Histology | Presence and severity of gastritis at different sites; sensitivity and specificity 95%–98% | Invasive; reduced by acute bleeding and PPIs; observer variability; patchy distribution |
-| Rapid urease test | Result in 1 hour; 90%–95% | Invasive; false negatives with acute bleeding, PPIs, antibiotics, or bismuth |
+| Rapid urease test | Result in 1 hour. Sensitivity and specificity 90% to 95%. | Invasive; false negatives with acute bleeding, PPIs, antibiotics, or bismuth. |
 | Culture | High specificity; antibiotic susceptibility | Invasive; more than 7 days; low sensitivity |
 | Serology | Easy | Low sensitivity and specificity; cannot distinguish active from past infection; inaccurate in older people |
-| Stool antigen | Noninvasive; 94%–97%; shows active infection; monitoring after treatment | Less acceptable to some; active bleeding lowers specificity, not sensitivity |
+| Stool antigen | Noninvasive, with sensitivity and specificity of 94% to 97%. Shows active infection, and is used after the treatment to check the result. | Less acceptable to some; active bleeding lowers specificity, not sensitivity. |
 | Carbon-13 (13C)-urea breath test | Noninvasive; 91%–92%; shows active infection; monitoring after treatment | False negatives with PPIs, bismuth, antibiotics, or active ulcer bleeding |
 
 **Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. A noninvasive test may be used for mild or moderate chronic gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients. Stop PPIs for 2 weeks before a breath or stool antigen test; an H2-blocker or antacid may continue<span class="study-source-link"> (ACG, 2024)</span>. Avoid bismuth and antibiotics for at least 4 weeks before any test of cure<span class="study-source-link"> (ACG, 2024)</span>.
@@ -543,27 +543,27 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 76% → 24% | Heartburn in esophagitis, mean age 37 vs 88 | 2021 |
-| 4% → 30% | Vomiting rises with age (anemia 0% → 21%, dysphagia 0% → 12%) | 2021 |
-| ≥ 1 year | Long-term proton pump inhibitor (PPI) use linked to fractures (more with multiple daily doses) | 2021 |
+| 76% → 24% | The share of reflux esophagitis patients with heartburn falls from 76% at a mean age of 37 to 24% at 88. | <span class="exam-chip">2021</span> |
+| 4% → 30% | Vomiting becomes more common with age. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="exam-chip">2021</span> |
+| ≥ 1 year | Proton pump inhibitor (PPI) use this long is linked to fractures. The risk is higher with multiple daily doses. | <span class="exam-chip">2021</span> |
 | ~2× | *Clostridioides difficile* infection risk with PPI use | 2021 |
 | > 3 cm | Hiatus hernia that is a key prognostic factor for long-term treatment | — |
-| 78% / 54% | Empiric PPI trial sensitivity/specificity; do endoscopy first in older adults | — |
-| ≤ 5 mm; ≥ 75% | Los Angeles: A ≤5 mm, B >5 mm, C <75%, D ≥75% of circumference | — |
-| 4–8 wk / 8–12 wk | PPI course: nonerosive reflux disease or ulcer 4–8 wk; Los Angeles A–D 8–12 wk | — |
+| 78% / 54% | The sensitivity and specificity of an empiric PPI trial. In older adults, do endoscopy first. | — |
+| ≤ 5 mm; ≥ 75% | Los Angeles grade A breaks are 5 mm or shorter and grade B breaks are longer. Grade C involves less than 75% of the circumference and grade D at least 75%. | — |
+| 4–8 wk / 8–12 wk | The PPI course is 4 to 8 weeks for nonerosive reflux disease and 8 to 12 weeks for Los Angeles A to D esophagitis. Ulcers also get 4 to 8 weeks. | — |
 | 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
 | ≥ 60 yr | Rapid urease sensitivity falls [<a href="?chapter=85#p1327">p. 1327</a>]. Above 60 yr, only one-third have typical ulcer pain [<a href="?chapter=85#p1326">p. 1326</a>] | — |
 | ≥ 1 month | Wait after therapy before testing for *H. pylori* cure | — |
-| ≥ 7 days | Book triple therapy: PPI + clarithromycin 250–500 mg + amoxicillin 1 g, each twice daily | — |
-| < 15% / < 40% | Local resistance ceilings: clarithromycin / metronidazole | — |
-| 3 | Number needed to treat with a PPI to prevent nonsteroidal anti-inflammatory drug (NSAID) ulcers (acute 51% → 14%, chronic 37% → 2.3%) | — |
+| ≥ 7 days | The book's triple therapy is a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice daily. In older patients, clarithromycin 250 mg twice daily cured as many as 500 mg. The book therefore suggests the low dose for them. | — |
+| < 15% / < 40% | Use clarithromycin below the first level of local resistance and metronidazole below the second. | — |
+| 3 | The number needed to treat with a PPI to prevent a nonsteroidal anti-inflammatory drug (NSAID) ulcer. Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | — |
 | > 50% | Share of upper gastrointestinal bleeding (UGIB) in cirrhosis that is nonvariceal | — |
 | > 12 mm Hg | Hepatic venous pressure gradient at which varices can bleed | — |
 | ≤ 8 g/dL (80 g/L) | Book transfusion threshold in UGIB (higher if unstable or comorbid; current < 7) | — |
-| 24–48 h | Book's endoscopy window in acute UGIB; current: within 24 h (repeat only if rebleeding) | — |
+| 24–48 h | The book's endoscopy window in acute upper GI bleeding. Current practice is within 24 hours. Repeat it only for rebleeding. | — |
 | 55% / 43% / 5% | Forrest rebleeding: 1a–1b active, 2a visible vessel, 3 clean base | — |
 | 80 mg + 8 mg/h × 72 h | IV PPI bolus and infusion after high-risk ulcer hemostasis | — |
-| 1–3 days (≤ 7 days) | Book's restart of secondary-prevention aspirin after hemostasis; current: do not stop it, or restart the same day | — |
+| 1–3 days (≤ 7 days) | The book restarts secondary-prevention aspirin this soon after hemostasis. Current practice is not to stop it, or to restart it once hemostasis is confirmed. | — |
 | 0 / ≤ 2 | Low risk: Glasgow-Blatchford 0 (range 0–23); complete Rockall ≤ 2 (range 0–11) | — |
 | < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1) low / high risk | — |
 | Every 3 years | Surveillance endoscopy in autoimmune atrophic gastritis | — |

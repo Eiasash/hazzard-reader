@@ -106,8 +106,8 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | > 12 seconds prompts further evaluation; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
-| Gait speed | Time a 10-meter walk | > 13 seconds (< 0.8 meters/second) doubles recurrent fall odds (LR 2.0, 95% confidence interval [CI] 1.5–2.7) |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit. More than 12 seconds prompts further evaluation. At more than 15 seconds, Table 8-3 gives 88% sensitivity and 94% specificity. |
+| Gait speed | Time a 10-meter walk. Taking more than 13 seconds, slower than 0.8 meters a second, predicts recurrent falls (likelihood ratio [LR] 2.0, 95% confidence interval [CI] 1.5 to 2.7). |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
 
@@ -159,12 +159,12 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 | Screen (time) | Sensitivity / specificity | Features and limitations |
 | --- | --- | --- |
-| Mini-Cog (2–4 min) | 76% / 89% | 3-item recall plus clock drawing; little education or language bias; word-list variability, needs in-person clock |
-| Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Verbal memory only; little education bias; omits executive and visuospatial skills |
+| Mini-Cog (2–4 min) | 76% / 89% | Little education or language bias. It combines 3-item recall with clock drawing. Different word lists may affect failure rates. The clock drawing needs an in-person visit. |
+| Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Little education bias. It tests verbal memory only. It does not test executive function or visuospatial skills. |
 | General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Little education bias; indeterminate score needs informant input; informant section alone has low specificity |
-| Brief Alzheimer Screen (BAS; < 5 min) | 92% / 97% | No visual tasks; hard for clinicians to recall items; insensitive to mild cognitive impairment (MCI) |
+| Brief Alzheimer Screen (BAS; under 5 min) | 92% / 97% | It needs no visual tasks. Clinicians find the items hard to remember. It is insensitive to mild cognitive impairment (MCI). |
 | Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase; affected by education and age |
-| Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | Designed for MCI; requires paid certification; bias with ≤ 12 years schooling |
+| Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | It was designed for MCI. It requires paid certification. Schooling of 12 years or less biases the result. |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
 
 **How to read brief cognitive screens**
@@ -235,7 +235,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 | 1–3 | Very fit to managing well | 1: robust, exercises regularly; 2: fit, occasionally active; 3: controlled illness, limited to ordinary walking |
 | 4 | Living with very mild frailty | Not dependent for daily help, but symptoms limit activity; often feels "slowed up" or tired |
 | 5 | Mild frailty | Needs help with higher-order tasks (finances, transport, heavy housework); progressive limits in shopping, solo walking, meals, medicines |
-| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and may need minimal dressing assistance |
+| 6 | Moderate frailty | Needs help with all outside activities and with keeping house. Often has problems with stairs, needs help with bathing and may need minimal help with dressing. |
 | 7 | Severe frailty | Completely dependent for personal care (physical or cognitive), yet stable without high 6-month mortality risk |
 | 8 | Very severe frailty | Completely dependent and approaching end of life; typically cannot recover even from minor illness |
 | 9 | Terminally ill | Expected survival under 6 months in someone not otherwise living with severe frailty |
@@ -379,25 +379,25 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| Clinical Frailty Scale (CFS) 6 | Moderate frailty: help with all outside activities, housekeeping and bathing; may need minimal help with dressing | 2026 |
-| ≥ 9.5 yr | Life expectancy keeping biennial mammography cost-effective (modeling; ch. 11) | 2024 |
-| > 10 yr | Life expectancy for which breast and colorectal screening may be most appropriate (ch. 11) | 2024 |
-| ≥ 65 yr | Age from which comprehensive geriatric assessment (CGA) identifies higher chemotherapy-toxicity risk (ch. 88) | 2022 |
+| Clinical Frailty Scale (CFS) 6 | Moderately frail: help is needed with all outside activities and with keeping house. Bathing needs help too, and dressing may need minimal help. | <span class="exam-chip">2026</span> |
+| 9.5 years or more | Life expectancy at which mammography every other year stays cost-effective, by modeling<span class="study-source-link"> (ch. 11)</span>. | <span class="exam-chip">2024</span> |
+| More than 10 years | Life expectancy at which colorectal cancer screening may be most appropriate. The same holds for screening mammography in women<span class="study-source-link"> (ch. 11)</span>. | <span class="exam-chip">2024</span> |
+| 65 years or older | The age from which comprehensive geriatric assessment (CGA) identifies a higher risk of chemotherapy toxicity<span class="study-source-link"> (ch. 88)</span>. | <span class="exam-chip">2022</span> |
 | 6 m; 20/40 | Snellen vision screen at 6 m (with glasses); fail if unable to read all 20/40 letters | — |
 | 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
-| > 4% in 1 yr | Weight loss threshold requiring evaluation | — |
-| ≥ 5% / 30 d; ≥ 10% / 180 d | Nursing-home weight loss or gain triggering malnutrition evaluation | — |
-| ≥ 6 d/yr | Urinary leakage frequency screening positive for incontinence | — |
-| ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
-| > 12 sec | Timed Up and Go cutoff for further evaluation (at > 15 sec: 88% sensitivity, 94% specificity). No set cut-point<span class="study-source-link"> [Ch. 43]</span>. Osteoporosis screen: >14 s<span class="study-source-link"> [Ch. 51]</span> | — |
-| < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
+| More than 4% in a year | Weight loss that needs further evaluation. | — |
+| 5% in 30 days, or 10% in 180 days | At least this much weight loss or gain triggers a malnutrition evaluation in a nursing home. | — |
+| At least 6 days a year | Urine leakage this often counts toward a positive incontinence screen. | — |
+| 2 or more falls a year | Ask about this at the first visit and every year. It best predicts injury from a fall. | — |
+| More than 12 seconds | Timed Up and Go result that needs further evaluation. At more than 15 seconds it has 88% sensitivity and 94% specificity. For predicting falls, a systematic review could recommend no cut-point<span class="study-source-link"> [Ch. 43]</span>. Osteoporosis screen: >14 s<span class="study-source-link"> [Ch. 51]</span> | — |
+| Slower than 0.8 meters a second | Gait speed that predicts recurrent falls: more than 13 seconds for 10 meters. | — |
 | < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 | — |
-| ≥ 10 | Patient Health Questionnaire-9 (PHQ-9) cutoff: 88% sensitivity and specificity | — |
-| ≥ 6 | Cornell Scale depression cutoff in dementia | — |
-| ≥ 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
+| 10 or more | Patient Health Questionnaire-9 (PHQ-9) score with 88% sensitivity and 88% specificity for major depression. | — |
+| 6 or more | Cornell Scale score for depression in dementia. | — |
+| 3 or more of 5 | Frail on the physical frailty phenotype. With 1 or 2 the patient is prefrail. | — |
 | ≥ 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
 | CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
-| RR 1.06; RR 0.80 | Inpatient CGA units: living at home (1.06), nursing-home admission (0.80) | — |
+| RR 1.06 and RR 0.80 | With inpatient CGA units, patients are slightly more likely to be living at home (1.06) and less likely to enter a nursing home (0.80). | — |
 
 <p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=88#p1388">p. 1388</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>

@@ -2,7 +2,9 @@
 
 # Gynecologic Disorders
 
-Gynecologic problems in older women are common and often go unspoken: lifetime risk of a gynecologic cancer (excluding breast cancer) is over 5%, and pelvic floor symptoms bother at least 40% of women aged 70 to 79 (<a href="?chapter=36#p527">p. 527</a>). The chapter moves through the body in the order of a pelvic examination, from the breast and vulva to the vagina, cervix, uterus, ovaries, urethra and pelvic floor, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
+Gynecologic problems in older women are common and often go unspoken: lifetime risk of a gynecologic cancer (excluding breast cancer) is over 5%, and pelvic floor symptoms bother at least 40% of women aged 70 to 79 (<a href="?chapter=36#p527">p. 527</a>).
+
+The chapter moves through the body in the order of a pelvic examination, from the breast and vulva to the vagina, cervix, uterus, ovaries, urethra and pelvic floor, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
 
 ## The gynecologic visit
 
@@ -51,7 +53,7 @@ Begin clinical breast examination by inspecting for asymmetry, erythema, swellin
 
 ### Breast pain
 
-Mastalgia has a **66%** prevalence and peaks nearing menopause rather than before it. Cyclic pain is typically bilateral, diffuse, and worst in the late luteal phase before menopause. Noncyclic pain is often focal from a simple cyst, though breast cancer occasionally presents as localized pain.
+Mastalgia has a **66%** prevalence and is higher in women nearing menopause than in premenopausal women. Cyclic pain is typically bilateral, diffuse, and worst in the late luteal phase before menopause. Noncyclic pain is often focal from a simple cyst, though breast cancer occasionally presents as localized pain.
 
 **Breast pain alone is not an indication for diagnostic mammography.** Persistent focal pain accompanies cancer in 1% to 3% of patients, mostly younger women. Such focal pain warrants imaging or referral if concerning. Pain perceived in the breast often arises from extramammary sources:
 
@@ -169,7 +171,9 @@ Antiviral agents speed lesion healing. Also consider syphilis, autoimmune or bli
 
 Vulvar carcinoma represents under 5% of female genital tract cancers. It predominantly affects older women, with most diagnoses occurring after age 60. SCC accounts for **90%** of cases and commonly presents as vulvar burning or pruritus.
 
-VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN, now called vulvar high-grade squamous intraepithelial lesion (HSIL)<span class="study-source-link"> (European vulval guideline, 2021)</span>, affects younger women, links mainly to HPV 16, develops slowly and may regress. **HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway is more likely to progress rapidly to invasive SCC.
+VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN, now called vulvar high-grade squamous intraepithelial lesion (HSIL)<span class="study-source-link"> (European vulval guideline, 2021)</span>, affects younger women, links mainly to HPV 16, develops slowly and may regress.
+
+**HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway is more likely to progress rapidly to invasive SCC.
 
 Vulvar cancer is surgically staged. **Lymph node metastasis is the strongest prognostic factor.** Five-year survival drops from 91% when nodes are negative to 57% when positive.
 
@@ -209,7 +213,7 @@ Bacterial vaginosis (BV) rises with age, but treat it only for bothersome sympto
 
 ### Genitourinary syndrome of menopause
 
-Hypoestrogenism thins the vaginal mucosa, reduces secretions, and effaces rugae. It also raises vaginal pH above **4.5**, collectively termed genitourinary syndrome of menopause (GSM). Altered vaginal flora also predisposes to urinary tract infections (UTIs). <a href="?chapter=36#book-figure-36-3">Figure 36-3</a> contrasts atrophic mucosa with normal estrogenized epithelium.
+Hypoestrogenism thins the vaginal mucosa, reduces secretions, and effaces rugae. It also raises vaginal pH above **4.5**. Together these changes contribute to the genitourinary syndrome of menopause (GSM). Altered vaginal flora also predisposes to urinary tract infections (UTIs). <a href="?chapter=36#book-figure-36-3">Figure 36-3</a> contrasts atrophic mucosa with normal estrogenized epithelium.
 
 Atrophic vaginitis is diagnosed clinically from typical symptoms and examination signs. Symptoms include dryness, burning, dyspareunia, and irritative voiding. Signs include pale, smooth, shiny mucosa with petechiae or telangiectasias.
 
@@ -228,7 +232,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 | Low (<20 pg/mL [73 pmol/L]) | Estradiol 4-mcg insert or 10-mcg tablet/insert | Daily for 2 weeks, then twice weekly |
 | Low (<20 pg/mL [73 pmol/L]) | Estradiol 7.5-mcg/day ring | Replace every 90 days |
 | Moderate (>20 pg/mL intermittently) | Conjugated equine estrogen (CEE) cream 0.625 mg/g | 0.5–1 g (0.3–0.625 mg) 1–3 times weekly |
-| Higher (can reach premenopausal levels) | CEE cream ≥1 g or estradiol cream 100 mcg/g at ≥0.5 g | Estradiol cream daily 2 weeks, then twice weekly |
+| Higher (can reach premenopausal levels) | CEE cream 1 g or more, or estradiol cream (100 μg/g) 0.5 g or more | CEE cream 1–3 times weekly. Estradiol cream daily for 2 weeks, then twice weekly |
 | Non-estrogen local steroid | Vaginal dehydroepiandrosterone (DHEA, prasterone) 6.5 mg (0.5%) | 1 insert daily |
 
 **How to read the vaginal estrogen tiers**
@@ -241,9 +245,13 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 ### After breast cancer, and alternatives to estrogen
 
-**Women with a history of breast cancer should try nonhormonal therapies first.** Oral estrogen is contraindicated during breast cancer treatment. Women on aromatase inhibitors may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
+**Women with a history of breast cancer should try nonhormonal therapies first.** Oral estrogen is contraindicated during breast cancer treatment.
 
-Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system. Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
+Women on aromatase inhibitors may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
+
+Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
+
+Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
 
 > Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated. <span class="study-source-link">— NICE, 2024; Harrison 22e, p. 3145, 2025</span>
 
@@ -270,7 +278,9 @@ In older women, the squamocolumnar junction usually recedes into the endocervica
 
 In Hazzard, cervical cancer is the fourth most common cancer in women worldwide. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
 
-Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain. Radical hysterectomy is the primary treatment for early-stage disease; radiation treats locally advanced disease, serves as adjunctive therapy or replaces surgery when it is not an option, and joins chemotherapy for palliation.
+Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain.
+
+Radical hysterectomy is the primary treatment for early-stage disease; radiation treats locally advanced disease, serves as adjunctive therapy or replaces surgery when it is not an option, and joins chemotherapy for palliation.
 
 > Current practice (not the book): Exam: radiation for locally advanced cervical cancer, with chemotherapy added for palliation; now: radiation together with cisplatin, aiming at cure. <span class="study-source-link">— ESGO/ESTRO/ESP, 2023; Harrison 22e, p. 713, 2025</span>
 
@@ -303,10 +313,10 @@ Many women do not know whether their cervix remains, so inspect directly and obt
 **Algorithm — discontinuing cervical cancer screening in older women (p. 537)**
 
 ```flow
-Confirm cervical status by exam or pathology records: total hysterectomy for benign disease needs no screening (p. 537)
-Cervix present: age 65 or older, low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer, or DES), and adequate negative screening in past 10 years (p. 537)?
-yes: Stop routine cervical screening; a new sexual partner after age 65 does not restart screening (p. 537)
-no: Continue screening until criteria met, for at least 25 years after CIN 2+, or annually indefinitely if HIV-positive (p. 537)
+Check by examination or in the pathology report whether there is a cervix. After a total hysterectomy for benign disease, no screening is needed
+Does the woman have a cervix, is she 65 or older, at low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer or DES), and was her earlier screening negative often enough?
+yes: Stop routine cervical screening, if 3 cytology tests, or 2 with an HPV test, were negative in the past 10 years and the last was within 5 years. A new sexual partner after 65 does not start it again
+no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, screen every year without end
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
@@ -326,7 +336,9 @@ Endometrial cancer is the most common gynecologic malignancy in developed nation
 
 Type II cancers, including clear cell and papillary serous, behave far more aggressively. **Papillary serous carcinoma accounts for only 10% of uterine cancers but causes 40% of uterine cancer deaths.**
 
-Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. Every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow (Society of Gynecologic Oncology, 2014). Testing every tumor for microsatellite instability is now routine<span class="study-source-link"> (Harrison 22e, p. 714, 2025)</span>.
+Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation.
+
+Every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow (Society of Gynecologic Oncology, 2014). Testing every tumor for microsatellite instability is now routine<span class="study-source-link"> (Harrison 22e, p. 714, 2025)</span>.
 
 Hysterectomy with bilateral salpingo-oophorectomy and lymph node sampling, now usually by sentinel node biopsy<span class="study-source-link"> (Harrison 22e, p. 714, 2025)</span>, is the mainstay of treatment. Radiation or chemotherapy is reserved for adjunctive care or frail patients. Overall 5-year survival reaches **82%** because bleeding appears early. Older age worsens prognosis due to aggressive histologies, comorbidities, and delayed care.
 
@@ -354,7 +366,9 @@ Postmenopausal bleeding affects up to 20% of women. Endometrial hyperplasia or n
 
 Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if due. Biopsy abnormal cervical lesions and add bimanual and rectal exams. **Regardless of other findings, postmenopausal bleeding mandates endometrial biopsy or transvaginal ultrasound.**
 
-Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) allows sampling to be deferred at 4 mm or less, but prefers biopsy in older women or with recurrent or persistent bleeding, regardless of imaging [p. 539]. Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]. If bleeding persists or recurs after a negative workup, consider hysteroscopy with a repeat biopsy<span class="study-source-link"> (Irish guideline, 2023)</span>.
+Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) allows sampling to be deferred at 4 mm or less, but prefers biopsy in older women or with recurrent or persistent bleeding, regardless of imaging [p. 539].
+
+Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]. If bleeding persists or recurs after a negative workup, consider hysteroscopy with a repeat biopsy<span class="study-source-link"> (Irish guideline, 2023)</span>.
 
 > Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, at 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
 
@@ -377,10 +391,10 @@ In Hazzard, repeat ultrasound and serum cancer antigen 125 (CA-125) in 3 to 6 mo
 **Algorithm — evaluating a postmenopausal adnexal mass (p. 539)**
 
 ```flow
-Perform transvaginal ultrasound (preferred initial imaging) and serum CA-125; use MRI if indeterminate or CT for suspected extraovarian spread (p. 539)
-Asymptomatic simple ovarian cyst smaller than 10 cm with normal serum CA-125 (p. 539)?
-yes: Repeat transvaginal ultrasound and CA-125 in 3 to 6 months, as half resolve spontaneously (p. 539)
-no: Urgent gynecologic consultation for cyst 10 cm or larger, complex features, or elevated CA-125 (p. 539)
+Do a transvaginal ultrasound, which is the best first imaging, and a serum CA-125. If they do not decide, use MRI. For suspected spread beyond the ovary, use CT
+Is it a simple ovarian cyst under 10 cm, without symptoms and with a normal serum CA-125?
+yes: Repeat the transvaginal ultrasound and CA-125 in 3 to 6 months, because half go away by themselves
+no: Send her urgently to a gynecologist, for a cyst of 10 cm or larger, complex features or a high CA-125
 ```
 
 > Current practice (not the book): Exam: repeat ultrasound and CA-125 in 3 to 6 months for a simple cyst under 10 cm with a normal CA-125. Now: no routine follow-up when it is one-sided, unilocular and 3 cm or less. <span class="study-source-link">— RCOG, 2025</span>
@@ -399,7 +413,9 @@ Most epithelial ovarian malignancies appear to arise in the fallopian tube or en
 
 ACOG recommends incidental bilateral salpingectomy when feasible. Older women already routinely undergo bilateral salpingo-oophorectomy during abdominal hysterectomy.
 
-Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.** In women with a DNA-repair defect, an oral poly-ADP ribose polymerase (PARP) inhibitor such as olaparib after chemotherapy improves survival<span class="study-source-link"> (Harrison 22e, p. 712, 2025)</span>.
+Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking.
+
+**Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.** In women with a DNA-repair defect, an oral poly-ADP ribose polymerase (PARP) inhibitor such as olaparib after chemotherapy improves survival<span class="study-source-link"> (Harrison 22e, p. 712, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a> · Harrison 22e pp. 710, 712, 2025</p>
 
@@ -417,7 +433,7 @@ Common menopausal symptoms span vasomotor, genitourinary, and neurocognitive dom
 
 ### Systemic hormone therapy: risks and the age question
 
-Estrogen remains the most effective therapy for vasomotor symptoms. Systemic hormone therapy (HT) declined after the Women's Health Initiative (WHI) enrolled postmenopausal women aged 50 to 79.
+Estrogen remains the most effective therapy for vasomotor symptoms. Use of systemic hormone therapy (HT) has been complicated by the results of the Women's Health Initiative (WHI). The WHI examined postmenopausal women aged 50 to 79.
 
 **In the WHI, systemic estrogen alone raised stroke risk with a relative risk of 1.39.** Estrogen plus progestin raised coronary events (1.28), breast cancer (1.26), and pulmonary embolism (2.13). Absolute risks were much lower in younger, recently menopausal women.
 
@@ -525,7 +541,9 @@ The Baden-Walker system grades prolapse relative to the vaginal midpoint and int
 
 Base management on symptom bother, overall health, and patient goals (<a href="?chapter=36#book-table-36-6">Table 36-6</a>). **Refer promptly for nonhealing ulcerations, bleeding, elevated postvoid residual causing recurrent UTIs, or hydronephrosis.** Without those red flags or significant bother, observation and reassurance suffice.
 
-**Preventive vaginal estrogen cream once or twice weekly** reduces mucosal irritation and ulceration. Pair it with barrier ointments or supportive underwear. In older women preferring conservative care, start with pelvic floor muscle exercises, medications, and support devices. Pelvic floor exercises work best before prolapse extends past the introitus; for symptomatic stage I or II, consider a supervised program of at least 16 weeks first<span class="study-source-link"> (NICE, 2019)</span>.
+**Preventive vaginal estrogen cream once or twice weekly** reduces mucosal irritation and ulceration. Pair it with barrier ointments or supportive underwear. In older women preferring conservative care, start with pelvic floor muscle exercises, medications, and support devices.
+
+Pelvic floor exercises work best before prolapse extends past the introitus; for symptomatic stage I or II, consider a supervised program of at least 16 weeks first<span class="study-source-link"> (NICE, 2019)</span>.
 
 ### Pessaries
 
@@ -567,25 +585,25 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 2 months | Reassess prior patient-felt lump when both patient and physician agree it is no longer palpable | — |
+| 2 months | When to reassess a lump the woman had found, if you both agree that nothing can be felt now. |
 | ~20% | Malignancy risk: spontaneous single-duct bloody/serous nipple discharge in older women | — |
-| ≥6 months | Chronic pelvic pain; rarely gynecologic after menopause | — |
-| Up to 4%–5% | Debated vulvar lichen sclerosus cancer risk; inspect at least annually | — |
+| 6 months or more | Chronic pelvic pain lasts this long. A strictly gynecologic cause is uncommon in older women, except with advanced cancer. |
+| Up to 4%–5% | The cancer risk with vulvar lichen sclerosus, which is debated. Inspect at least once a year. |
 | ≥4 weeks | Moderate-strength topical steroid course for lichen sclerosus (now a potent one for longer, then maintenance) | — |
-| ≥3 months | Unexplained pain duration for vulvodynia diagnosis | — |
+| 3 months or more | How long unexplained vulvar pain must last to be called vulvodynia. |
 | pH >4.5 | Vaginal pH in genitourinary syndrome of menopause (GSM) | — |
 | 10 mcg | Vaginal estradiol tablet: nightly 2 wk, then twice weekly | — |
 | 7.5 mcg/day | Estradiol 2-mg vaginal ring release for 90 days | — |
 | <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
-| Age ≥65 | Stop cervical screening only if low-risk with 3 consecutive negative Pap or 2 negative cotests/10 yr (latest ≤5 yr) | — |
-| ≥25 years | Continue cervical screening after cervical intraepithelial neoplasia (CIN) 2+ (annual indefinitely if HIV) | — |
+| Age 65 or older | Stop cervical screening only in a low-risk woman with adequate negative tests. That means 3 negative Pap tests in a row, or 2 negative cotests, within 10 years, the latest within 5 years. |
+| 25 years or more | How long to keep screening after cervical intraepithelial neoplasia (CIN) 2 or worse. With HIV, screen every year indefinitely. |
 | ≤4 mm | Endometrial biopsy may be deferred in postmenopausal bleeding (now only after a single bleed without strong risk factors<span class="study-source-link">, ACOG, 2026</span>). Biopsy is preferred in older women or recurrent bleeding | — |
 | <4 cm³ | Average postmenopausal ovarian volume | — |
-| 3–6 months | Usual repeat transvaginal ultrasound and CA-125 for asymptomatic simple cyst <10 cm with normal CA-125 | — |
-| ≥10 cm | Ovarian cyst urgent referral threshold (or complex/high CA-125) | — |
-| 12 months | Amenorrhea defining menopause (postmenopausal estradiol usually <20 pg/mL, FSH most often >70 mU/mL) | — |
+| 3–6 months | When to repeat transvaginal ultrasound and CA-125 for a simple cyst under 10 cm, without symptoms and with a normal CA-125. |
+| 10 cm or larger | An ovarian cyst this size needs urgent referral, and so does a complex cyst or a high CA-125. |
+| 12 months | Amenorrhea for this long defines menopause. Afterward, estradiol is usually below 20 pg/mL, and FSH is most often above 70 mU/mL. |
 | >65 yr | Starting systemic hormone therapy is contraindicated (now an individual decision, with caution) | — |
-| ~6%–9% | Malignancy risk in urethral diverticulum | — |
+| About 6%–9% | The share of patients with a urethral diverticulum in whom cancer has been found. |
 | 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
 | 6 months | Maximum interval between pessary removals (current practice, NICE; Hazzard gives no interval) | — |
 
@@ -594,7 +612,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>מה כולל דף משרד הבריאות על סרטן בגיל המבוגר?</strong> בין הבדיקות התקופתיות המומלצות באוכלוסייה הכללית מונה הדף ממוגרפיה אחת לשנתיים מגיל 50 עד 75, בדיקת דם סמוי בצואה אחת לשנה מגיל 50, ו״בדיקה שגרתית אצל רופא נשים, כולל אולטרסאונד רחם ושחלות, לאיתור גידולים״. הדף אינו מזכיר משטח מצוואר הרחם או בדיקת HPV לנשים מבוגרות. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/">משרד הבריאות, הגיל השלישי: ״סרטן בגיל המבוגר״, 9 באוקטובר 2024, בפסקת הבדיקות התקופתיות</a>.</p>
+<p><strong>מה כולל דף משרד הבריאות על סרטן בגיל המבוגר?</strong> בין הבדיקות התקופתיות המומלצות באוכלוסייה הכללית מונה הדף ממוגרפיה אחת לשנתיים מגיל 50 עד 75, בדיקת דם סמוי בצואה אחת לשנה מגיל 50, ו״בדיקה שגרתית אצל רופא נשים, כולל אולטרסאונד רחם ושחלות, לאיתור גידולים״.<br><br>הדף אינו מזכיר משטח מצוואר הרחם או בדיקת HPV לנשים מבוגרות. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/">משרד הבריאות, הגיל השלישי: ״סרטן בגיל המבוגר״, 9 באוקטובר 2024, בפסקת הבדיקות התקופתיות</a>.</p>
 <p><strong>דימום נרתיקי ונפיחות חדשה של הבטן.</strong> לפי אותו דף, ״בכל מקרה של הופעת דימום נרתיקי אצל אישה בגיל המעבר, או במקרה של נפיחות חדשה של הבטן, יש לפנות לבדיקה רפואית באופן מיידי״.</p>
 <p><strong>סיפור משפחתי של סרטן.</strong> הדף ממליץ שאנשים עם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה יקבלו ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב.</p>
 <p><strong>אולטרסאונד שחלות כבדיקת שגרה.</strong> הדף אינו מביא נימוק לאולטרסאונד שגרתי; על סקר לסרטן שחלה בנשים ללא תסמינים ראו בעמוד זה את הסעיף Ovarian cancer.</p>

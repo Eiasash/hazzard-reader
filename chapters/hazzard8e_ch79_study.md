@@ -141,7 +141,7 @@ Earlier Joint National Committee (JNC) guidelines targeted <140 mm Hg (JNC 7) or
 | Trial | Population & target (mm Hg) | Principal outcome |
 | --- | --- | --- |
 | **SHEP** (1991) | Isolated systolic hypertension in older adults | First proved systolic lowering safe and effective |
-| **Hypertension in the Very Elderly Trial (HYVET)** | 3,845 adults ≥80, SBP ≥160; target 150/80 | Fatal stroke −39%, heart failure −64%, death −21% |
+| **Hypertension in the Very Elderly Trial (HYVET)** | 3,845 adults aged 80 or older with SBP of 160 mm Hg or more. Target 150/80 mm Hg. | Death from stroke fell by 39% and death from any cause by 21%. Heart failure fell by 64%. |
 | **SPRINT** (age ≥75) | 2,636 community adults (28%); <120 vs <140 (3.14 y) | Cardiovascular composite −34% (number needed to treat [**NNT**] **27**), death −33% (**NNT 41**) |
 | **SPRINT-MIND / MRI** | SPRINT Memory and Cognition in Decreased Hypertension (MIND) and magnetic resonance imaging (MRI) substudies | MCI −19% (P = 0.01), composite −15%; slower white-matter progression |
 | **STEP** (Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients) | Chinese adults 60–80; 110–<130 vs 130–<150 (3.3 y) | Cardiovascular events −26% (hazard ratio [HR] 0.74); more hypotension |
@@ -205,9 +205,9 @@ The Israeli Society of Hypertension and Israeli Geriatrics Society avoids target
 
 | Patient profile | Start threshold (mm Hg) | Target and key rules |
 | --- | --- | --- |
-| Independent ≥80 (ADL >5/6, no dementia). Ages 65–79 | Clinic ≥140/90; home/daytime ≥135/85. | Below 130/80 if tolerated, aiming not below 120/60 <span class="study-source-link">(p. 3)</span>. As a general rule, do not lower below 120/70 <span class="study-source-link">(p. 8)</span>. At age ≥80, consider reducing well-tolerated therapy only below 120/70 <span class="study-source-link">(p. 4)</span>. If SBP stays high, DBP around 60 is acceptable cautiously after excluding coronary ischemia <span class="study-source-link">(p. 8)</span>. |
-| Age ≥80 without CKD, heart disease, or stroke | SBP ≥160 (140–160 by frailty); partial dependence >160. | Initial **140–150** <span class="study-source-link">(p. 4)</span>. Consider 130–139 if tolerated, with caution if DBP <60 <span class="study-source-link">(p. 8)</span>. As a general rule, do not lower below 120/70, starting monotherapy <span class="study-source-link">(p. 8)</span>. |
-| Dementia / marked dependence with cognitive decline | Individualized (dementia managed like frailty). | Dementia target around **140–150/70–80 mm Hg** with standing BP monitoring <span class="study-source-link">(p. 5)</span>. With marked dependence and cognitive decline, individualize by symptoms, comorbidity, and polypharmacy <span class="study-source-link">(p. 5)</span>. |
+| Age 65 to 79 | Start at 140/90 in the clinic, or 135/85 at home or by day. The same goes for an independent older person (ADL over 5 of 6) without dementia. | Aim below 130/80 if it is tolerated, but not below 120/60 <span class="study-source-link">(p. 3)</span>. As a general rule, do not go below 120/70 <span class="study-source-link">(p. 8)</span>. At age ≥80, consider reducing well-tolerated therapy only below 120/70 <span class="study-source-link">(p. 4)</span>. If SBP stays high, DBP around 60 is acceptable cautiously after excluding coronary ischemia <span class="study-source-link">(p. 8)</span>. |
+| Age 80 or older | Start at SBP 160 <span class="study-source-link">(p. 4)</span>. This holds without CKD, heart disease or an earlier stroke. The summary of the paper gives 140 to 160, depending on frailty and other illnesses <span class="study-source-link">(p. 8)</span>. With partial dependence, start above 160. | Aim first for **140 to 150** <span class="study-source-link">(p. 4)</span>. Then consider 130 to 139 if tolerated, with caution if DBP is below 60 <span class="study-source-link">(p. 8)</span>. As a general rule, do not go below 120/70 <span class="study-source-link">(p. 8)</span>. Start with one drug. |
+| Dementia, or marked dependence with cognitive decline | Decide for each patient. Treat a patient with dementia like a frail one. | In dementia, aim for about **140–150/70–80 mm Hg** and check the standing BP <span class="study-source-link">(p. 5)</span>. With marked dependence and cognitive decline, go by the symptoms, the other illnesses and the number of drugs <span class="study-source-link">(p. 5)</span>. |
 
 **How to read frailty-stratified hypertension targets (Israel 2026)**
 
@@ -215,7 +215,7 @@ The Israeli Society of Hypertension and Israeli Geriatrics Society avoids target
 - **Age ≥80 without CKD, heart disease, or stroke (or partially dependent):** start monotherapy at **SBP ≥160** (140–160 by frailty; partial dependence >160) and consider **130–139** if tolerated, with caution if **DBP <60** <span class="study-source-link">(p. 8)</span>. The initial target is **140–150** <span class="study-source-link">(p. 4)</span>.
 - **Dementia, marked dependence & orthostasis rule:** manage dementia like frailty (**~140–150/70–80 mm Hg** with standing BP monitoring; individualize in marked dependence with cognitive decline) <span class="study-source-link">(p. 5)</span>.
 
-**Postural hypotension** is the most common class-wide adverse effect, often presenting atypically as generalized weakness or fatigue rather than dizziness; check supine and standing BP at every visit, and if seated SBP below 130 mm Hg triggers orthostasis, base the target on standing BP instead.
+**Postural hypotension** is the most common adverse effect of all antihypertensive classes. It may present as generalized weakness or fatigue rather than dizziness. Check supine and standing BP at every visit. If seated SBP cannot be lowered below 130 mm Hg without postural hypotension, base the target on standing BP instead.
 
 ### Hypertensive emergencies and step-down therapy
 
@@ -231,7 +231,7 @@ Without acute organ damage, rapid lowering to normal is unnecessary and may be h
 
 <span id="ch79s-encephalopathy" data-practice-ids="mcq-9a99d84c53c51ab5655c9e9f" data-reader-metadata="exam"></span>For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by no more than 20% to 25% over several hours.
 
-Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
+Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. They had SBP below 150 mm Hg on at least 2 antihypertensive drugs. Withdrawing one drug was noninferior: at 12 weeks, 86.4% still had SBP below 150 mm Hg, against 87.7% with usual care. Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8; British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023; Sheppard et al., JAMA 2020 (OPTIMISE)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba95508abaa2e8c6c5b63ba6">Asked 1x · 2025</a></p>
@@ -302,7 +302,7 @@ At low doses, thiazide adverse effects are uncommon. Watch for five main adverse
 
 Table 79-4 cautions against thiazides in **hyponatremia and gout**. Recheck potassium and creatinine after falls, hypokalemia, or postural drops.
 
-Hazzard highlights **chlorthalidone** for its potency and longer half-life, stating that equipotent doses yield comparable hypokalemia (whereas the Diuretic Comparison Project below is outside Hazzard). However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
+Hazzard highlights **chlorthalidone** for its potency and longer half-life. It states that equipotent doses yield comparable hypokalemia. However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
 
 Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as other alternatives to consider given aldosterone's similarity to age-related BP contributors. In resistant hypertension, spironolactone is the most effective fourth-line drug<span class="study-source-link"> (PATHWAY-2; Giacona and Vongpatanasin, 2026)</span>. Monitor potassium carefully because these drugs can cause hyperkalemia.
 
@@ -368,19 +368,19 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≥140 / ≥90 mm Hg | Stage 2 hypertension; start two drugs at reduced doses | 2025 |
-| 6 months | Initial lifestyle trial in stage 1 hypertension without diabetes | 2025, 2023 |
+| 140/90 mm Hg or more | This is stage 2 hypertension. Start two drugs, each at a reduced dose. | <span class="exam-chip">2025</span> |
+| 6 months | Stage 1 hypertension without diabetes gets this long a trial of lifestyle change first. | <span class="exam-chip">2025, 2023</span> |
 | 130–139 / 80–89 mm Hg | Stage 1 hypertension [<a href="?chapter=79#p1221">p. 1221</a>]. Assign the higher category when systolic and diastolic readings differ (AHA/ACC). | 2023 |
 | 150/110 mm Hg (exam example, not a cut-off). | Repeated reading in a healthy 85-year-old. Hazzard sets no numeric cut-off: primarily diastolic hypertension, especially abrupt-onset, merits renovascular evaluation [<a href="?chapter=79#p1222">p. 1222</a>]. | 2023 |
-| >90% | Older hypertensive cases that are essential, mostly systolic | 2023 |
-| 1 MACE / 100 / ~3 years | Major adverse cardiovascular events (MACE) prevented by intensive blood pressure (BP) lowering at age ≥60 (Chen et al., not Hazzard). | 2023 |
-| 12–25% / 35% / 25% | Reduction in death, stroke, and myocardial infarction with active treatment | 2020 |
-| ≥9 readings / 3 visits | Minimum office measurements (or out-of-office) to confirm diagnosis | — |
-| <120 / <80 mm Hg | Normal blood pressure; cardiovascular risk rises above 115/75 mm Hg | — |
-| 120–129 / <80 mm Hg | Elevated blood pressure. Lifestyle measures only per AHA/ACC. | — |
-| ~5 mm Hg | Systolic blood pressure (SBP) drop per lifestyle change (weight, exercise, salt, alcohol) | — |
-| SBP <130 mm Hg | General older adult goal; individualize if frail or high comorbidity | — |
-| 150/80 mm Hg | Hypertension in the Very Elderly Trial (HYVET) goal (age ≥80); cut fatal stroke 39%, heart failure 64%, death 21% | — |
+| Over 90% | This share of older hypertensive patients has essential hypertension. Most of it is systolic. | <span class="exam-chip">2023</span> |
+| 100 people for about 3 years | From age 60, intensive blood pressure lowering in this many prevents one major adverse cardiovascular event (MACE) (Chen et al., not Hazzard). | <span class="exam-chip">2023</span> |
+| 12% to 25%, 35% and 25% | Active treatment lowers deaths, strokes and myocardial infarctions by these shares, in that order. | <span class="exam-chip">2020</span> |
+| At least 9 readings over 3 visits | Minimum office measurements to confirm the diagnosis, or use out-of-office monitoring. | — |
+| Below 120 and below 80 mm Hg | Normal blood pressure. Cardiovascular risk starts to rise at 115/75 mm Hg. | — |
+| 120 to 129 and below 80 mm Hg | Elevated blood pressure. Lifestyle measures only per AHA/ACC. | — |
+| About 5 mm Hg | Average fall in systolic blood pressure (SBP) with each lifestyle change: weight, exercise, salt or alcohol. | — |
+| SBP below 130 mm Hg | The general goal for older adults. Individualize it for frailty or many comorbidities. | — |
+| 150/80 mm Hg | The goal in the Hypertension in the Very Elderly Trial (HYVET). Its patients were 80 or older. It cut death from stroke by 39%, death from any cause by 21% and heart failure by 64%. | — |
 | SBP <120 vs <140 mm Hg | Systolic Blood Pressure Intervention Trial (SPRINT, age ≥75): cut cardiovascular events 34%, death 33% | — |
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example); Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>

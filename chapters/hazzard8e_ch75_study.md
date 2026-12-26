@@ -54,7 +54,7 @@ In apparently asymptomatic severe AS, closely supervised exercise testing unmask
 
 Truly asymptomatic patients need no activity restriction. Repeat TTE every **6 to 12 months** for severe AS. Repeat TTE every 1 to 2 years for moderate AS and every 3 to 5 years for mild AS. Any new symptoms require prompt re-evaluation.
 
-No medication slows or reverses AS, and statins failed in randomized controlled trials (RCTs). Reserve statins for concomitant CAD or high atherosclerotic cardiovascular disease (ASCVD) risk. Follow standard hypertension therapy: beta-blockers help concomitant CAD, and angiotensin-converting enzyme (ACE) inhibitors may aid LV fibrosis. Discourage diuretics when the LV cavity is small because they lower cardiac output.
+No medication slows or reverses AS, and statins failed in randomized controlled trials (RCTs). Reserve statins for concomitant CAD or high atherosclerotic cardiovascular disease (ASCVD) risk. Follow standard hypertension therapy: beta-blockers help concomitant CAD, and angiotensin-converting enzyme (ACE) inhibitors may have a beneficial effect on LV fibrosis. Discourage diuretics when the LV cavity is small because they lower cardiac output.
 
 ### Indications for valve replacement
 
@@ -68,7 +68,7 @@ Once symptoms appear, surgical aortic valve replacement (SAVR) or TAVR is consid
 | Considered (low surgical risk) | Asymptomatic severe AS with exercise intolerance or BP drop, velocity ≥5 m/s, B-type natriuretic peptide (BNP) >3 times normal, or rapid progression |
 | Possible / controversial | Moderate AS during cardiac surgery (possible); mild AS during cardiac surgery (controversial; arguable with moderate-to-severe calcification) |
 
-Balloon aortic valvuloplasty (BAV) is not a replacement substitute and rarely enlarges AVA >1.0 cm². BAV carries a 10% complication rate and restenoses within 6 to 12 months. Use BAV only for temporary palliation or unstable bridging.
+Balloon aortic valvuloplasty (BAV) is not a substitute for valve replacement. It rarely enlarges the valve area beyond 1.0 cm². It carries a 10% risk of complications, and restenosis follows within 6 months to a year. Use BAV only for temporary palliation or unstable bridging.
 
 > Current practice (not the book): Exam: asymptomatic severe AS with none of the triggers above: follow with echocardiography; now: with LVEF ≥50% and low procedural risk, early valve replacement is an accepted alternative to follow-up. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
@@ -81,43 +81,43 @@ Choosing among SAVR, TAVR, and palliative care requires shared decision-making w
 | Option | Benefits and trade-offs | Favored patient profile |
 | :--- | :--- | :--- |
 | SAVR | Prolongs life, fewer pacemakers and vascular events, longer stay | Longer life expectancy, low frailty, concomitant CAD (eg, three-vessel disease needing CABG) or valve disease, TAVR-unsuited anatomy |
-| TAVR | Matches SAVR across risk tiers; less stroke, bleeding, AF; faster recovery; higher pacemaker, paravalvular leak, vascular risk | Shorter life expectancy, severe lung/liver/renal disease, mobility limits, prior chest irradiation, prohibitive risk (Society of Thoracic Surgeons [STS] >50%) |
+| TAVR | As good as SAVR in low, intermediate and high-risk patients. Less stroke, major bleeding and AF, and faster recovery. More pacemakers, paravalvular leak and vascular complications. | Shorter life expectancy, severe lung/liver/renal disease, mobility limits, prior chest irradiation, prohibitive risk (Society of Thoracic Surgeons [STS] >50%) |
 | Palliative care | Temporary symptom relief only; avoids procedural stroke, pacemaker, and vascular risk | Life expectancy <1 year, severe dementia, severe frailty, multiorgan failure, futile goals |
 
 TAVR, also called transcatheter aortic valve implantation (TAVI), increases permanent pacemaker and paravalvular leak rates. Its frame sits near the conduction system and may seal incompletely against a calcified annulus. Pre-deployment BAV is increasingly skipped in favor of single-step deployment.
 
 Prohibitive surgical risk means a Society of Thoracic Surgeons (STS) morbidity and mortality risk >50%. In these patients, TAVR cuts mortality and hospitalizations versus medical care with or without BAV. However, stroke and vascular events increase.
 
-### Outcome and exam traps
+### Outcome
 
 ![Figure 75-1: Average clinical course of valvular aortic stenosis in adults (p. 1150)](hazzard8e_ch75_figure75-1.webp)
 
 Truly asymptomatic AS carries <1% sudden death and normal age-matched survival. However, in severe AS, 5-year symptom-free survival averages only 50%. Abnormal exercise tests feature symptoms, systolic BP rise <20 mm Hg, or ST changes. These abnormal findings cut 2-year symptom-free survival from 85% to 19%.
 
-Without replacement, symptomatic prognosis plunges to **50% 5-year survival** with angina. Mortality reaches 50% at 3 years with syncope and 50% at 2 years with heart failure. Palliative BAV alone yields 35% to 50% 1-year mortality.
+Without replacement, patients with angina have a **50% 5-year survival**. Mortality reaches 50% at 3 years with syncope and 50% at 2 years with heart failure. Palliative BAV alone yields 35% to 50% 1-year mortality.
 
-Operative SAVR mortality in older adults spans 3% to 4% up to 24%. Higher mortality follows emergency surgery, right failure, New York Heart Association (NYHA) class IV, and renal insufficiency. Female sex (male sex is favorable), depressed LV function, CABG, and concomitant mitral surgery also worsen operative mortality.
+Operative SAVR mortality in older adults ranges from 3% to 4% to as high as 24%. Higher mortality follows emergency surgery, right failure, New York Heart Association (NYHA) class IV, and renal insufficiency. Female sex (male sex is favorable), depressed LV function, CABG, and concomitant mitral surgery also worsen operative mortality.
 
 In two studies, 41% of symptomatic severe AS patients >70 years and 33% >75 years were not offered replacement; deferred referral can end in riskier emergency surgery. Bioprosthetic SAVR primary structural deterioration is about 10% at 15 to 20 years. The book notes TAVR durability beyond 5 years remains unknown, with possible valve-in-valve reintervention. In lower-risk patients, death, stroke and myocardial infarction at 10 years have since been as frequent as after surgery<span class="study-source-link"> (Thyregod et al., 2024)</span>.
 
 **Aortic stenosis evaluation and management flow**
 
 ```flow
-Grade ≥3 mid-systolic or other suspicious murmur: obtain transthoracic echocardiography (p. 1151)
+A mid-systolic murmur of grade 3 or more, or another suspicious murmur: order an echocardiogram.
 Severe AS with angina, syncope, or heart failure (p. 1150)?
-yes: Complete pre-replacement workup (cardiac catheterization for CAD; CT angiography for TAVR) -> if life expectancy ≥1 yr, perform SAVR or TAVR (reserve BAV for bridge or palliation) (pp. 1151–1152)
-no: Check asymptomatic AVR triggers (LVEF <50% or concomitant cardiac surgery). -> Confirm truly asymptomatic status via supervised exercise test (contraindicated if symptomatic) -> follow serial TTE (severe: annual or biannual; moderate: every 1–2 yr; mild: every 3–5 yr)
+yes: Do cardiac catheterization before the valve is replaced, to look for coronary disease. When TAVR is planned, do a CT angiography too. Replace the valve, by SAVR or TAVR, if the patient has at least 1 year to live. BAV only palliates, or serves as a bridge.
+no: Replace the valve also when the ejection fraction is below 50%. Do the same when the patient is having other heart surgery anyway. Otherwise consider an exercise test, under supervision, to make sure that there are no symptoms. Never do it in a patient with symptoms. Repeat the echocardiogram once or twice a year in severe AS, every 1 to 2 years in moderate and every 3 to 5 years in mild AS.
 ```
 
 **Aortic stenosis progression and prognosis timeline**
 
 ```flow
-Valve sclerosis (>65 yr: 25%; >75 yr: 48%): ~10% progress to AS within 5 yr (p. 1150)
-Mean AS progression: jet velocity +0.3 m/s/yr; valve area −0.1 cm²/yr (p. 1150)
-Asymptomatic AS: peer-matched survival; 50% symptom-free at 5 yr in severe AS (p. 1151)
-Symptom onset: angina carries 50% 5-yr survival; syncope carries 50% 3-yr mortality (p. 1151)
-Heart failure onset: worst prognosis, with 50% mortality at 2 yr without valve replacement (p. 1151)
-Post-BAV dilation: valve area rarely >1.0 cm², with 10% complication risk (p. 1152)
+Aortic valve sclerosis is found in 25% of people over 65 and in 48% of those over 75. About 10% go on to stenosis within 5 years.
+In stenosis the jet velocity rises on average by 0.3 m/s a year, and the valve area shrinks by 0.1 cm² a year.
+Asymptomatic AS: survival is the same as in people of the same age without AS. In severe AS, only 50% are still symptom-free at 5 years.
+After symptoms begin: with angina, half of the untreated patients are alive at 5 years. With syncope, half die within 3 years without a new valve.
+With heart failure the outlook is worst: half die within 2 years without a new valve.
+After BAV the valve area rarely exceeds 1.0 cm², and 10% have a complication.
 ```
 
 ```chart
@@ -139,7 +139,7 @@ Severe AS average (5-yr) | 50% | p. 1151
 
 Aortic insufficiency (AI), or aortic regurgitation (AR), occurs when the aortic valve fails to close in diastole. Blood then returns from the aorta into the LV. **Acute AR is a surgical emergency**, whereas chronic AI affects 20% to 30% of adults >65 years. Acute AR presents in cardiogenic shock, usually from acute aortic dissection or infective endocarditis (IE).
 
-Intravenous (IV) opiate use causes IE far less often in older than in younger adults. Instead, it seeds from dental infections, abscesses, sepsis, pneumonia, or infected foreign bodies. Culprit foreign bodies include dialysis access, catheters, and IV pacing leads.
+Intravenous (IV) opiate use causes IE far less often in older than in younger adults. In older adults, IE more often comes from dental infections, abscesses, sepsis, pneumonia, or infected foreign bodies. Culprit foreign bodies include dialysis access, catheters, and IV pacing leads.
 
 ### Chronic course and classic exam signs
 
@@ -181,7 +181,7 @@ Exercise testing clarifies equivocal symptoms, though it inconsistently predicts
 
 ### Medical therapy and surveillance
 
-Vasodilators reduce afterload in nonsurgical candidates, preoperative optimization, or asymptomatic hypertension with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. Evaluate patients for surgery if symptoms or ventricular dysfunction develop (pages 1154–1155).
+Vasodilators, which reduce afterload, are mainly for patients who cannot have surgery, for improving hemodynamics before surgery, and for asymptomatic hypertensive patients with normal LV function. They are not indicated in normotensive asymptomatic patients with normal LV function. Evaluate patients for surgery if symptoms or ventricular dysfunction develop (pages 1154–1155).
 
 Asymptomatic patients with normal LV function may exercise safely after prudent exercise testing. Isometric exercises and intra-aortic balloon counterpulsation (IABP) are contraindicated.
 
@@ -201,7 +201,7 @@ Valve-sparing root replacement (David procedure) is used judiciously in older ad
 
 > Current practice (not the book): Exam: TAVR is not recommended in aortic insufficiency. Now: it may be used for symptomatic severe AR when surgery is not possible and the anatomy suits; operable patients still get surgery. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
 
-### Outcome and exam traps
+### Outcome
 
 Asymptomatic chronic AI with normal LV carries 0.2% sudden death and about 3.5% annual symptom onset. LV dysfunction or symptoms develop in about 6% yearly. Risk rises with age, LVESD, LVEDD, and exercise LVEF. An LVESD >50 mm predicts **19% annual events** versus 6% for 40 to 50 mm.
 
@@ -218,7 +218,7 @@ Mitral stenosis (MS) is progressive narrowing of the mitral orifice. It raises l
 
 Most MS is rheumatic, causing leaflet calcification and commissural fusion. However, only 60% recall rheumatic fever 20 to 40 years earlier. Normal mitral valve area (MVA) is 4.0 to 5.0 cm². It narrows 0.09 to 0.32 cm² yearly, causing symptoms around 2.5 to 1.5 cm².
 
-**Senile calcific MS** occurs when mitral annular calcification (MAC) extends into the leaflets. It associates with older age, renal impairment, inflammation, and senile AS, progressing faster when progressive. Rarer causes include intracardiac thrombus, myxoma, and congenital malformations.
+**Senile calcific MS** occurs when mitral annular calcification (MAC) extends into the leaflets. It is linked to older age, renal impairment, inflammation and senile AS. Not every case progresses, but those that do progress faster than rheumatic disease. Rarer causes include intracardiac thrombus, myxoma, and congenital malformations.
 
 ### Clinical presentation
 
@@ -274,9 +274,9 @@ Open commissurotomy or valve replacement is **not recommended for isolated mild 
 - Indicated: NYHA III–IV patients ineligible for PMBV who are not high risk, or severe MS during other cardiac surgery
 - Possible: moderate MS during other cardiac surgery, or recurrent emboli despite anticoagulation
 
-In senile calcific MS, replacement often needs hazardous annular debridement, so intervention is often delayed until symptoms are severely limiting, mindful that catastrophic atrioventricular groove disruption links to older age and MAC.
+In senile calcific MS, valve replacement often needs debridement of the annulus, which significantly raises the operative risk. So surgery is often delayed until symptoms are severely limiting and cannot be managed medically. Atrioventricular groove disruption is a rare but catastrophic complication. It is most closely linked to age and mitral annular calcification.
 
-### Outcome and exam traps
+### Outcome
 
 Ten-year survival is **80%** when asymptomatic or minimally symptomatic, with 60% free of progression. Survival falls to 50% to 60% once symptomatic and <30% if unoperated despite surgical criteria. Ten-year survival is 25% with AF versus 46% in sinus rhythm. Severe pulmonary hypertension usually limits survival to <3 years.
 
@@ -337,9 +337,9 @@ Replacement **must not be performed** for isolated primary MR involving under ha
 
 > Current practice (not the book): Exam: the mitral clip (edge-to-edge repair) is under investigation; now: recommended in selected severe secondary MR with symptoms despite full heart failure treatment, and considered in primary MR at high surgical risk. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
 
-### Outcome and exam traps
+### Outcome
 
-Severe chronic MR, especially with a flail leaflet, carries 7% annual mortality. Untreated 10-year survival falls sharply with EF: 70% (>60%), 53% (50%–60%), and 32% (<50%). Although older adults have higher operative risk, surgery restores life expectancy to match younger peers.
+Severe chronic MR, especially with a flail leaflet, carries 7% annual mortality. Untreated 10-year survival falls sharply with EF. It is 70% with EF above 60% and 32% with EF below 50%. In between, with EF 50% to 60%, it is 53%. Although older adults have higher operative risk, surgery restores life expectancy to match younger peers.
 
 **Mitral valve repair versus replacement surgical outcomes**
 
@@ -419,7 +419,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 **Mechanical valves require lifelong warfarin**, since direct oral anticoagulants (DOACs) like apixaban or dabigatran are not approved. Antiplatelets alone cannot substitute for warfarin. Annual thromboembolism averages 1% to 2% for anticoagulated mechanical valves versus 0.7% for unanticoagulated bioprostheses. Rates are lower in the aortic than mitral position.
 
-Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg, and bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin with no 3-month limit for risk factors (aortic INR 2–3, mitral INR 2.5–3.5).
+Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves get daily aspirin 75 to 325 mg on top of warfarin. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily. With risk factors, warfarin continues with no 3-month limit (aortic INR 2–3, mitral INR 2.5–3.5).
 
 > Current practice (not the book): Exam: poor LV function raises the INR target when LVEF is below 30%. Now: when LVEF is below 35%. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
@@ -485,28 +485,30 @@ Specialized surgical and transcatheter valve options fit selected older patients
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Infective endocarditis (IE) prophylaxis, oral | **Book (Table 75-14):** amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior · **Current practice (ESC 2023):** no clindamycin — use cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30–60 min prior | [p. 1161](?chapter=75#p1161) · 2025 |
-| Mechanical mitral anticoagulation | **Book (Table 75-15):** lifelong warfarin, international normalized ratio (INR) 2.5–3.5, plus aspirin 75–325 mg daily. Direct oral anticoagulants (DOACs) unapproved. · **Current practice:** ESC/EACTS targets INR 3.0 (2.5–3.5) without risk factors or 3.5 (3.0–4.0) with pro-thrombotic factors, without routine aspirin. ACC/AHA keeps target INR 3.0. DOACs remain unapproved. | [<a href="?chapter=75#p1161">p. 1161</a>] · 2025 |
-| Symptomatic aortic stenosis (AS): aortic valve replacement (AVR) vs palliation | Consider AVR if survival ≥1 yr; palliate if <1 yr or severe dementia/frailty | [p. 1151](?chapter=75#p1151), [p. 1152](?chapter=75#p1152) · 2025 |
-| Asymptomatic AS echo schedule | Severe every 6–12 mo; moderate every 1–2 yr; mild every 3–5 yr | [p. 1151](?chapter=75#p1151) · 2024 |
-| Severe AS bleeding (von Willebrand factor loss) | Impaired platelets; may cause epistaxis or ecchymoses in 20%; Heyde colonic angiodysplasia | [p. 1151](?chapter=75#p1151) · 2024 |
-| AS severity (area / velocity / mean gradient) | Mild >1.5 cm², <3 m/s, <25 mm Hg; mod 1.0–1.5, 3–4, 25–40; severe <1.0, >4, >40 | [p. 1150](?chapter=75#p1150) · 2023, 2020 |
-| AS valve replacement triggers | Symptomatic severe (or low-gradient if left ventricular ejection fraction [LVEF] >50% fits obstruction); asymptomatic LVEF <50% or cardiac surgery | [p. 1152](?chapter=75#p1152) · 2023, 2020 |
+| Preventing endocarditis before dental work | Amoxicillin 2 g by mouth, 1 hour before. In penicillin allergy the exam answer is clindamycin 600 mg. Cephalexin 2 g is the other choice. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
+| Penicillin allergy, current practice | Clindamycin is no longer advised. Give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30 to 60 minutes before. Cephalexin is not for a patient who had anaphylaxis, angioedema or urticaria from a penicillin. | <span class="study-source-link">ESC, 2023</span> |
+| Mechanical mitral valve | Lifelong warfarin with an international normalized ratio (INR) of 2.5 to 3.5. Add aspirin 75 to 325 mg daily. Direct oral anticoagulants (DOACs) are not approved. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
+| Mechanical mitral valve, current practice | The INR target is 3 (range 2.5 to 3.5), or 3.5 (3 to 4) with factors that promote clotting. Low-dose aspirin is added only in selected patients, such as those with symptomatic atherosclerotic disease. | <span class="study-source-link">ESC/EACTS, 2025</span> |
+| Symptomatic aortic stenosis (AS): aortic valve replacement (AVR) or palliation | Consider AVR if remaining life expectancy is at least 1 year. Palliate if it is under 1 year. Also palliate with severe dementia or severe frailty. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2025</span> |
+| Asymptomatic AS echo schedule | Severe: once or twice a year. Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
+| Severe AS bleeding (von Willebrand factor loss) | Platelet function is impaired, and 20% may have epistaxis or ecchymoses. Heyde syndrome is GI bleeding from colonic angiodysplasias. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
+| AS severity (area / velocity / mean gradient) | Mild: area over 1.5 cm², velocity under 3 m/s, gradient under 25 mm Hg. Moderate: area 1.0 to 1.5, velocity 3 to 4, gradient 25 to 40. Severe: area under 1.0, velocity over 4, gradient over 40. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
+| AS valve replacement triggers | Symptomatic severe AS, or low-gradient AS with LVEF above 50% when obstruction fits the symptoms. Asymptomatic with LVEF below 50%. Also during other cardiac surgery. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
 | AS angina and coronary artery disease (CAD) | Angina in two-thirds; may be from concomitant CAD, though 40% lack significant CAD | [p. 1150](?chapter=75#p1150), [p. 1151](?chapter=75#p1151) · 2023 |
 | IE prophylaxis eligibility | Dental gingival/mucosal perforation in prosthetic valve, prior IE, transplant valvulopathy, complex congenital heart disease; none for native mitral stenosis (MS) or bronchoscopy | [p. 1161](?chapter=75#p1161) · 2021 |
-| Valve & AS epidemiology | Mod/severe <1% (18–44 yr) vs 13% (≥75 yr); AS 2%–9% (>65 yr: 90% calcific tricuspid); bicuspid ~2% of population | [p. 1149](?chapter=75#p1149) |
-| Aortic sclerosis & AS progression | Sclerosis 25% (>65 yr), 48% (>75 yr), ~10% in 5 yr; AS average +0.3 m/s/yr, −0.1 cm²/yr; asymptomatic sudden death <1% | [p. 1150](?chapter=75#p1150) |
-| Untreated symptomatic AS 50% | 50% 5-yr survival (angina); 50% 3-yr mortality (syncope); 50% 2-yr mortality (heart failure) | [p. 1151](?chapter=75#p1151) |
-| Asymptomatic AS exercise test | May unmask symptoms in up to 1/3; abnormal (blood pressure rise <20 mm Hg, ST change, symptoms): 19% vs 85% 2-yr symptom-free survival | [p. 1151](?chapter=75#p1151) |
-| AS low-risk AVR considerations | Consider in asymptomatic severe AS if exercise BP drop/intolerance, velocity ≥5 m/s, B-type natriuretic peptide >3× normal, or rapid progression | [p. 1152](?chapter=75#p1152) |
-| Balloon aortic valvuloplasty (BAV) | Area rarely >1.0 cm²; 10% complications, 6–12 mo restenosis, 35%–50% 1-yr mortality | [p. 1152](?chapter=75#p1152) |
-| Surgical (SAVR) mortality & transcatheter (TAVR) durability | SAVR mortality 3%–4% up to 24% (deterioration ~10% at 15–20 yr); TAVR >5-yr durability unknown | [p. 1152](?chapter=75#p1152), [p. 1153](?chapter=75#p1153) |
-| Aortic insufficiency (AI) prevalence & mortality | 20%–30% (>65 yr); symptomatic >10%/yr (New York Heart Association [NYHA] II 6%/yr, III–IV 25%/yr) | [p. 1153](?chapter=75#p1153) |
-| Aortic regurgitation (AR) severity (jet / vena contracta) | Mild <25%, <0.3 cm; mod 25%–64%, 0.3–0.59; severe ≥65%, ≥0.6 | [p. 1154](?chapter=75#p1154) |
-| AR severity (volume / fraction / effective regurgitant orifice area) | Mild <30 mL/beat, <30%, <10 mm²; mod 30–59, 30%–49%, 10–29; severe ≥60, ≥50%, ≥30 | [p. 1154](?chapter=75#p1154) |
-| AI progression & echo schedule | Left ventricular end-systolic dimension (LVESD) >50 mm: 19%/yr events (vs 6% at 40–50 mm); echo 2–3 yr mild, 4–6 mo if >70 mm (up to 20%/yr) | [p. 1153](?chapter=75#p1153), [p. 1155](?chapter=75#p1155) |
-| AI surgery triggers | Symptomatic severe; asymptomatic LVEF <50%; consider LVESD >50 mm; possible dilatation >65 mm (×2 echoes); TAVR not advised | [p. 1155](?chapter=75#p1155) |
-| MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², mean gradient >10, pulmonary artery pressure >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
+| Valve and AS epidemiology | Moderate or severe valve disease: under 1% at 18 to 44 years, and 13% at 75 and older. AS affects 2% to 9% of older people. Over 65, 90% of AS is calcific disease of a tricuspid valve. Bicuspid valves occur in about 2% of the population. | <span class="study-source-link"><a href="?chapter=75#p1149">p. 1149</a></span> |
+| Aortic sclerosis and AS progression | Sclerosis is present in 25% of people over 65 and 48% over 75. About 10% progress to stenosis within 5 years. On average, AS adds 0.3 m/s a year to jet velocity and takes 0.1 cm² off the valve area. Sudden death in asymptomatic patients is under 1%. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> |
+| Untreated symptomatic AS 50% | With angina, 50% survive 5 years. With syncope, 3-year mortality is 50%. With heart failure, 2-year mortality is 50%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
+| Asymptomatic AS exercise test | It may bring out symptoms in up to a third. With an abnormal test (symptoms, BP rise under 20 mm Hg or ST change), 2-year symptom-free survival is 19%, against 85%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
+| AS low-risk AVR considerations | Consider AVR in asymptomatic severe AS at low surgical risk if exercise tolerance is poor or BP falls with exercise. Velocity of 5 m/s or more also counts. So does BNP over 3 times normal. So does rapid progression. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
+| Balloon aortic valvuloplasty (BAV) | Valve area rarely exceeds 1.0 cm². Complications occur in 10%, and restenosis follows within 6 months to a year. One-year mortality is 35% to 50%. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
+| Surgical (SAVR) mortality and transcatheter (TAVR) durability | SAVR mortality ranges from 3% to 4% to as high as 24%. A surgical bioprosthesis deteriorates in about 10% at 15 to 20 years. TAVR durability beyond 5 years is unknown. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a>, <a href="?chapter=75#p1153">p. 1153</a></span> |
+| Aortic insufficiency (AI) prevalence and mortality | AI affects 20% to 30% of people over 65. Symptomatic patients have mortality above 10% a year. It is 6% a year in NYHA class II and 25% in class III or IV. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a></span> |
+| Aortic regurgitation (AR) severity (jet / vena contracta) | Mild: jet under 25%, vena contracta under 0.3 cm. Moderate: jet 25% to 64%, vena contracta 0.3 to 0.59. Severe: jet 65% or more, vena contracta 0.6 or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
+| AR severity (volume / fraction / effective regurgitant orifice area) | Mild: volume under 30 mL/beat, fraction under 30%, area under 10 mm². Moderate: 30 to 59, 30% to 49%, and 10 to 29. Severe: 60 or more, 50% or more, and 30 or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
+| AI progression and echo schedule | With LVESD over 50 mm, events are 19% a year. At 40 to 50 mm they are 6% a year. Mild AR: yearly review, with echo every second or third year. Dilatation over 70 mm: every 4 to 6 months, as the yearly risk reaches 20%. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a>, <a href="?chapter=75#p1155">p. 1155</a></span> |
+| AI surgery triggers | Operate for symptomatic severe AR, or asymptomatic with LVEF below 50%. Consider it at LVESD over 50 mm. Possibly for progressive dilatation over 65 mm if surgical risk is low. Before surgery for size or function, confirm the finding in two consecutive studies. TAVR is not advised. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
+| MS area and severity | Normal mitral area is 4.0 to 5.0 cm². Symptoms usually start at 2.5 to 1.5 cm². Severe: area under 1.0 cm², mean gradient over 10, PA pressure over 50 mm Hg. Moderate: 1.0 to 1.5, 5 to 10, and 30 to 50. | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); AHA prevention of infective endocarditis wallet card, pp. 1–2 (Wilson et al., 2021 statement); ESC infective endocarditis guideline, 2023, Recommendation Table 1 and Table 6 (PDF p. 14).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

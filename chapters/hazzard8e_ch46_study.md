@@ -6,9 +6,19 @@ Identify pressure damage early and **relieve mechanical load first**. Stage, art
 
 ## Definition, epidemiology, morbidity, and pathophysiology
 
-A pressure injury is localized damage to the skin and soft tissue, usually over a bony prominence or under a medical device. It is caused by pressure, alone or together with shear. The commonest sites are the **sacrum and heels**, then the ischial tuberosities, trochanters and lateral malleoli. About 70% occur after age 65, in 9% to 22% of nursing-home residents and 5% to 32% of hospital patients. Pain affects 87% during dressing changes and 84% at rest, yet only **6%** receive analgesia. **Septicemia** is the deadliest complication: when the injury is the source of bacteremia, mortality is **48%**. It is reported in 40% of deaths linked to pressure injury. Debridement causes transient bacteremia in up to 50% of patients. In nursing homes, mortality is **64%** when the injury does not heal within 6 months, against **11%** when it does. In-hospital mortality is also 11% when the injury was acquired there.
+A pressure injury is localized damage to the skin and soft tissue, usually over a bony prominence or under a medical device. It is caused by pressure, alone or together with shear.
 
-Ischemic muscle is more sensitive to deformation than skin, so irreversible damage can lie under intact skin. In a whole muscle it takes **2 hours at more than 50% strain**. Edema can start 2 to 7 days before the skin breaks down. A semi-reclined patient loads the occiput, sacrum and heels. Sitting loads the ischial tuberosities, and lying on the side loads the trochanters.
+The commonest sites are the **sacrum and heels**, then the ischial tuberosities, trochanters and lateral malleoli. About 70% occur after age 65, in 9% to 22% of nursing-home residents and 5% to 32% of hospital patients.
+
+Pain affects 87% during dressing changes and 84% at rest, yet only **6%** receive analgesia.
+
+**Septicemia** is the deadliest complication: when the injury is the source of bacteremia, mortality is **48%**. It is reported in 40% of deaths linked to pressure injury. Debridement causes transient bacteremia in up to 50% of patients.
+
+In nursing homes, mortality is **64%** when the injury does not heal within 6 months, against **11%** when it does. In-hospital mortality is also 11% when the injury was acquired there.
+
+Ischemic muscle is more sensitive to deformation than skin, so irreversible damage can lie under intact skin. In a whole muscle it takes **2 hours at more than 50% strain**. Edema can start 2 to 7 days before the skin breaks down.
+
+A semi-reclined patient loads the occiput, sacrum and heels. Sitting loads the ischial tuberosities, and lying on the side loads the trochanters.
 
 **Shear** stretches and kinks vessels; superficial friction and moisture-associated skin damage (MASD) weaken tolerance but are NOT pressure injuries. Scar tissue has only **40%** of the tensile strength of native tissue.
 
@@ -18,16 +28,26 @@ Tissue tolerates pressure less in poor perfusion, vasopressor treatment, diabeti
 
 ## Risk assessment and prevention
 
-**Severely restricted mobility** is the most important risk factor, and a necessary condition. Age over 75 adds risk. So do sepsis, long surgery or vasopressors in the intensive care unit (ICU). So do diabetes and vascular disease. A previous pressure injury does too. A structured scale is better than judgment alone:
+**Severely restricted mobility** is the most important risk factor, and a necessary condition. Age over 75 adds risk.
+
+In the intensive care unit (ICU), sepsis, surgery of 8 hours or more and long treatment with vasopressors put a patient at high risk. Diabetes, vascular disease, anemia and poor nutrition make the skin less tolerant, and a previous pressure injury counts too. A structured scale is better than judgment alone:
 - The **Braden** scale runs from 6 to 23. A score of **18 or less** means risk. It rates sensory perception, moisture, activity, mobility, nutrition, and friction with shear.
 - The **Norton** scale runs from 5 to 20. A score of **14 or less** means risk. It rates physical condition, mental condition, activity, mobility and incontinence, with no laboratory value.
 - Reassess every shift in acute care. At home, reassess weekly for 4 weeks and then every other week. In nursing homes, reassess weekly for 4 weeks and then quarterly. Reassess whenever the patient moves or eats less.
 
-**Repositioning and surfaces:** Turn dependent patients every **2 to 3 hours**. Tilt them **30°** to the side. Put a pillow between the legs. Keep the head of the bed as low as is safe. Lift with a draw sheet and never drag. **Float heels completely off the bed** (heel protectors reduce friction only, not pressure). In a chair, reposition every hour. Those who can should shift their weight every **15 minutes**. Footrests help to keep the hips at **90°**.
+**Repositioning and surfaces:** Turn dependent patients every **2 to 3 hours**. Tilt them **30°** to the side, with the upper leg in front of the lower one and a pillow between the legs. Keep the head of the bed as low as is safe, and lift with a draw sheet, never drag.
 
-Reactive surfaces (e.g., viscoelastic foam) redistribute load by immersion; **active powered alternating-air mattresses** are recommended when frequent turning is not feasible. In the operating room, the risk is high when surgery takes more than 3 hours, the American Society of Anesthesiologists (ASA) score is 3 or higher, or the patient lies prone. Pad the table or use prophylactic dressings. In the ICU, prophylactic silicone foam cut heel injuries from 12% to 3% and sacral injuries from 5% to 1% (number needed to treat, **NNT, 10**). It also reduces injuries under tracheostomy tubes and nasal continuous positive airway pressure (CPAP) devices.
+**Float heels completely off the bed** (heel protectors reduce friction only, not pressure).
 
-In obesity the side tilt may need to be 40°. Patients who sit for long and cannot shift their own weight need a pressure-redistributing cushion. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
+In a chair, reposition every hour. Teach those who can to shift their weight every **15 minutes**. Footrests help to keep the hips at **90°**.
+
+Reactive surfaces (e.g., viscoelastic foam) redistribute load by immersion; **active powered alternating-air mattresses** are recommended when frequent turning is not feasible.
+
+In the operating room, the risk is high when surgery takes more than 3 hours, the American Society of Anesthesiologists (ASA) score is 3 or higher, or the patient lies prone. Pad the table or use prophylactic dressings.
+
+In the ICU, prophylactic silicone foam cut heel injuries from 12% to 3% and sacral injuries from 5% to 1% (number needed to treat, **NNT, 10**). It also reduces injuries under tracheostomy tubes and nasal continuous positive airway pressure (CPAP) devices.
+
+In obesity the side tilt may need to be 40°. A patient who cannot shift the weight while seated should sit out of bed as little as possible, and on a pressure-redistributing cushion. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
 
 **Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Malnutrition carries a **fourfold** risk. Oral supplements may cut the incidence by 25%, on modest evidence. **Never diagnose malnutrition from albumin or prealbumin alone**, because they reflect inflammation.
 
@@ -40,7 +60,11 @@ Table 46-1 (p. 683): what to do for each risk factor, from immobility to dry ski
 
 ## Diagnosis, early detection, and staging
 
-**Deep tissue pressure injury (DTPI)** typically follows intense pressure **48–72 hours** earlier (exclude embolic disease/hematoma). Ultrasound, thermography and surface electrical capacitance may show the damage before the eye can. Capacitance measures the moisture under the skin within 3 to 8 seconds. It also works in dark skin. Nearly 80% of patients with abnormal ultrasound images had no documented erythema. On thermography, a cooler patch of blanchable erythema is more likely to become necrotic within 7 days.
+**Deep tissue pressure injury (DTPI)** typically follows intense pressure **48–72 hours** earlier (exclude embolic disease/hematoma).
+
+Ultrasound, thermography and surface electrical capacitance may show the damage before the eye can. Capacitance measures the moisture under the skin within 3 to 8 seconds. It also works in dark skin. Nearly 80% of patients with abnormal ultrasound images had no documented erythema.
+
+On thermography, a cooler patch of blanchable erythema is more likely to become necrotic within 7 days.
 
 Stage by the deepest visible layer (National Pressure Injury Advisory Panel, **NPIAP 2016**); **never reverse-stage** a healing wound. In dark skin, compare temperature, firmness, and tenderness against adjacent skin.
 
@@ -77,9 +101,20 @@ Figure 46-1 (p. 687): definition and photograph of stages 1 to 4, unstageable in
 
 Track wounds weekly. The Pressure Ulcer Scale for Healing (PUSH) Tool 3.0 scores 0 to 17. The Bates-Jensen Wound Assessment Tool (BWAT) scores 13 to 65. **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). Within 60 days, **75%** of stage 2 injuries heal, but only **17%** of stage 3 or 4.
 
-Keep the patient off the wound. For the sacrum, turn from side to side. For the ischium, use a high-immersion cushion. Let the patient sit only a few hours at a time. For the heel, use a **dedicated heel off-loading device (HOLD)**, never pillows. Pillows collapse. For the trochanter, lay the patient on the side at less than 90° with wedges. For a stage 1 or 2 injury that cannot be kept free of pressure, use a reactive or a low-air-loss (LAL) surface. Full-thickness injuries heal better on an air-fluidized or a low-air-loss bed. In one study the healing rates were 5.2 and 1.8 cm² a week.
+Keep the patient off the wound.
 
-**Healing nutrition:** Give **30 to 35 kcal/kg** and **1.3 to 1.5 g/kg of protein** a day. Feed by mouth if possible. Combined oral formulas (arginine, zinc, antioxidants, micronutrients) help when given for **more than 4 weeks**. Vitamins A, E and C and iron help only in a deficiency. **Exam traps:** megestrol does not work and has steroid side effects. **Tube feeding, by gastrostomy or nasogastric tube, has not consistently improved healing.** It often brings aspiration, tube problems and death. It also causes diarrhea.
+- For a wound on the sacrum, turn the patient from side to side.
+- For the ischium, use a high-immersion cushion, and let the patient sit only a few hours at a time.
+- For the heel, use a **dedicated heel off-loading device (HOLD)**, never pillows, because they collapse.
+- For the trochanter, lay the patient on the side at less than 90° with wedges.
+
+For a stage 1 or 2 injury that cannot be kept free of pressure, use a reactive or a low-air-loss (LAL) surface. Full-thickness injuries heal better on an air-fluidized or a low-air-loss bed. In one study the healing rates were 5.2 and 1.8 cm² a week.
+
+**Healing nutrition:** Give **30 to 35 kcal/kg** and **1.3 to 1.5 g/kg of protein** a day. Feed by mouth if possible.
+
+Combined oral formulas (arginine, zinc, antioxidants, micronutrients) help when given for **more than 4 weeks**. Vitamins A, E and C and iron help only in a deficiency.
+
+**Exam traps:** megestrol does not work and has steroid side effects. **Tube feeding, by gastrostomy or nasogastric tube, has not consistently improved healing.** It often brings aspiration, tube problems and death. It also causes diarrhea.
 
 > Current practice (not the book): Exam: give 30 to 35 kcal/kg daily to heal a pressure injury. Now: estimate the need at 25 to 30 kcal/kg daily. <span class="study-source-link">— International Pressure Injury Guideline, 4th ed., 2026</span>
 
@@ -98,7 +133,7 @@ Figure 46-3 (p. 690): how to score a wound by surface area, exudate and tissue t
 
 ## Local wound care: cleansing and moisture-retentive dressings
 
-Cleanse clean granulating beds with **normal saline**. Avoid hydrogen peroxide, povidone-iodine, hypochlorite and acetic acid there. They are toxic to fibroblasts. Low-pressure lavage (4 to 15 pounds per square inch) lifts loose slough. For dirty or colonized beds, use hypochlorous acid, 0.25% Dakin's solution or dilute povidone-iodine. Polyhexamethylene biguanide (PHMB) and octenidine work too. Leave them on for 10 to 15 minutes. <br><br>Moist dressings are better than any form of dry gauze. Moist wounds re-epithelialize up to **40% faster than wounds left open to air**. Avoid regular gauze when changes are frequent. Semi-occlusive **hydrocolloid and foam dressings** improve the healing of stage 2 injuries. Change them every **3 to 5 days**, so that fluid gathers and the epithelium can migrate. If the skin around the wound macerates, choose a more absorbent dressing.
+Cleanse clean granulating beds with **normal saline**. Avoid hydrogen peroxide, povidone-iodine, hypochlorite and acetic acid there, because they are toxic to fibroblasts. Low-pressure lavage (4 to 15 pounds per square inch) lifts loose slough.<br><br>For dirty or colonized beds, use hypochlorous acid, 0.25% Dakin's solution or dilute povidone-iodine. Polyhexamethylene biguanide (PHMB) and octenidine work too, when you leave them on for 10 to 15 minutes. <br><br>Moist dressings are better than any form of dry gauze, because moist wounds re-epithelialize up to **40% faster than wounds left open to air**.<br><br>Avoid regular gauze when changes are frequent. Semi-occlusive **hydrocolloid and foam dressings** improve the healing of stage 2 injuries. Change them every **3 to 5 days**, so that fluid gathers and the epithelium can migrate. If the skin around the wound macerates, choose a more absorbent dressing.
 
 | Exudate | Dressing class | Role and trap |
 |---|---|---|
@@ -123,13 +158,25 @@ Table 46-2 (p. 693): uses and limits of each dressing type, from films to hydrof
 
 ## Biofilm, wound infection, and osteomyelitis
 
-Pressure injuries commonly carry 10⁵ organisms/mL or more without infection. **Biofilm** is found in **60%** of chronic wounds. It re-forms, so debridement must be repeated. Cadexomer iodine, honey, silver and PHMB dressings slow it. Mupirocin works against methicillin-resistant *Staphylococcus aureus* (MRSA). Ground metronidazole controls odor. Diagnose infection of a deep wound by **tissue biopsy**, the gold standard, or by a quantitative Levine swab. **Never rely on a surface swab.**
+Pressure injuries commonly carry 10⁵ organisms/mL or more without infection. **Biofilm** is found in **60%** of chronic wounds. It re-forms, so repeat the debridement and slow it with cadexomer iodine, honey, silver or PHMB dressings.
 
-**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is bone that can be felt or seen. Most infections are polymicrobial: *S. aureus*, Enterobacteriaceae and anaerobes. Confirm it with magnetic resonance imaging (MRI) and a **bone biopsy**. Do not wait for fever, which may be blunted in older patients. Treat it with surgical debridement and antibiotics.
+Mupirocin is for methicillin-resistant *Staphylococcus aureus* (MRSA), and ground metronidazole for odor.
 
-Give **systemic antibiotics** for sepsis, or for cellulitis with fever and a raised white-cell count. Give them also for **osteomyelitis**, and to prevent endocarditis when a patient with valvular heart disease needs debridement. **Spreading cellulitis** needs them too. Older patients may have it without fever. It also calls for surgical debridement. **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
+Diagnose infection of a deep wound by **tissue biopsy**, the gold standard, or by a quantitative Levine swab. **Never rely on a surface swab.**
 
-For methicillin-sensitive staphylococci and streptococci, the oral choices are cephalexin, cefadroxil, dicloxacillin and clindamycin. For suspected MRSA they are clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin with doxycycline (amoxicillin alone misses MRSA). Suspected bacteremia needs **broad-spectrum** cover of gram-negative rods, gram-positive cocci and anaerobes while cultures are pending. Intravenous empiric drugs are cefazolin, ceftriaxone and clindamycin. MRSA may need vancomycin. For anaerobes, use metronidazole, a carbapenem or a β-lactamase inhibitor.
+**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is bone that can be felt or seen. Most infections are polymicrobial: *S. aureus*, Enterobacteriaceae and anaerobes.
+
+Confirm it with magnetic resonance imaging (MRI) and a **bone biopsy**. Do not wait for fever, which may be blunted in older patients. Send the bone for culture too.
+
+Treat with surgical debridement and with antibiotics that fit the culture.
+
+Give **systemic antibiotics** for sepsis, or for cellulitis with fever and a raised white-cell count. Give them also for **osteomyelitis**, and to prevent endocarditis when a patient with valvular heart disease needs debridement.
+
+**Spreading cellulitis** needs them too, together with surgical debridement, and in older patients it may come without fever. **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
+
+For methicillin-sensitive staphylococci and streptococci, the oral choices are cephalexin, cefadroxil, dicloxacillin and clindamycin. For suspected MRSA they are clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin with doxycycline (amoxicillin alone misses MRSA).
+
+Suspected bacteremia needs **broad-spectrum** cover of gram-negative rods, gram-positive cocci and anaerobes while cultures are pending. Intravenous empiric drugs are cefazolin, ceftriaxone and clindamycin. MRSA may need vancomycin. For anaerobes, use metronidazole, a carbapenem or a β-lactamase inhibitor.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p693">Hazzard p. 693–695</a>, <a href="?chapter=46#p697">p. 697</a>; <a href="?chapter=46#p696">p. 696</a>; Harrison 22e, pp. 1038, 1054</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3e85381471c86c4427c12e34,mcq-eb47440c5f32121d9311f418,mcq-f43f24aa5483c1c8750901a0">Asked 3x · 2024, 2021, 2020</a></p>
@@ -148,7 +195,14 @@ For methicillin-sensitive staphylococci and streptococci, the oral choices are c
 
 <div hidden data-study-aid="Five debridement methods" data-reader-metadata="study-aid"></div>
 
-Advanced therapies need a clean, uninfected wound and good nutrition. **Electrical stimulation** has the strongest evidence, in stages 2 to 4. The newer guideline only suggests it, in addition to standard wound care<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>. Noncontact low-frequency ultrasound (**NCLFUS**) is only for a deep tissue injury that is still evolving. Negative-pressure wound therapy (**NPWT**) starts only after full debridement. After flap surgery, **70% to 80%** of injuries are healed at discharge. Complications reach 50%, and 30% to 70% come back at the same site. Of older patients, 30% develop a new injury elsewhere and nearly 50% to 68% die.
+Advanced therapies need a clean, uninfected wound and good nutrition.
+
+**Electrical stimulation** has the strongest evidence, in stages 2 to 4. The newer guideline only suggests it, in addition to standard wound care<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
+
+- Noncontact low-frequency ultrasound (**NCLFUS**) is only for a deep tissue injury that is still evolving.
+- Negative-pressure wound therapy (**NPWT**) starts only after full debridement.
+
+After flap surgery, **70% to 80%** of injuries are healed at discharge. Complications reach 50%, and 30% to 70% come back at the same site. Of older patients, 30% develop a new injury elsewhere, and in the long term nearly 50% to 68% die.
 
 Figure 46-2 (p. 689): photographs of epithelium, granulation, slough and eschar, with which ones need debridement.
 
@@ -159,7 +213,13 @@ Figure 46-2 (p. 689): photographs of epithelium, granulation, slough and eschar,
 
 ## Pain management and palliative pressure injury care
 
-Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, foams, hydrocolloids, soft silicone). For severe pain, give opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) **30 minutes before** a procedure and again after it. Topical options are EMLA cream (lidocaine 2.5% and prilocaine 2.5%) and diamorphine gel. EMLA may affect the skin vessels. In **palliative care** the goal is comfort, not healing. Highly absorptive dressings need changing less often. Treat odor with **topical metronidazole**. A room deodorizer helps too. Care may still include debridement and treatment of infection. Turn the patient as comfort allows. Give analgesia **30 to 40 minutes before** each turn.
+Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, foams, hydrocolloids, soft silicone). For severe pain, give opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) **30 minutes before** a procedure and again after it.
+
+Topical options are EMLA cream (lidocaine 2.5% and prilocaine 2.5%) and diamorphine gel, but EMLA may affect the skin vessels.
+
+In **palliative care** the goal is comfort, not healing. Choose highly absorptive dressings there, because they need changing less often. Treat odor with **topical metronidazole**, and hide what is left with a room deodorizer. Debridement and treatment of infection still have a place, to relieve symptoms.
+
+Turn the patient as comfort allows, with analgesia **30 to 40 minutes before** each turn.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p697">Hazzard p. 697–698</a>, <a href="?chapter=46#p680">p. 680</a>, <a href="?chapter=46#p693">p. 693–694</a>, <a href="?chapter=46#p696">p. 696</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-beb6eeb9a6b97998b481179e">Asked 2x · 2026, 2024</a></p>
@@ -174,7 +234,7 @@ Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, f
 | --- | --- | --- |
 | Oral healing nutrition | Give 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein a day. A combined formula with arginine, zinc and antioxidants helps when given for more than 4 weeks. Isolated vitamins help only in a deficiency. | <span class="study-source-link"><a href="?chapter=46#p692">p. 692</a></span> · <span class="exam-chip">2025, 2024, 2022, 2020</span> |
 | Turning and offloading | In bed, turn every 2 to 3 hours. Tilt 30° to the side. Keep the head of the bed as low as is safe. In a chair, reposition every hour. Shift weight every 15 minutes. Keep the hips at 90°. In intensive care, silicone foam prevents one injury for every 10 patients treated. | <span class="study-source-link"><a href="?chapter=46#p683">p. 683</a>, <a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Osteomyelitis and healing | Osteomyelitis is found in 32% of stage 4 injuries. Deep tissue pressure injury (DTPI) appears 48 to 72 hours after the pressure. Reconsider the treatment if nothing heals within 2 weeks. Within 60 days, 75% of stage 2 injuries heal, but only 17% of stage 3 or 4. A scar has 40% of the tensile strength of native tissue. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a>, <a href="?chapter=46#p685">p. 685</a>, <a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p695">p. 695</a></span> · <span class="exam-chip">2024</span> |
+| Osteomyelitis and healing | Osteomyelitis is found in 32% of stage 4 injuries. Deep tissue pressure injury (DTPI) appears 48 to 72 hours after the pressure. Reconsider the treatment if there is no sign of healing within 2 weeks. Within 60 days, 75% of stage 2 injuries heal, but only 17% of stage 3 or 4. A scar has 40% of the tensile strength of native tissue. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a>, <a href="?chapter=46#p685">p. 685</a>, <a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p695">p. 695</a></span> · <span class="exam-chip">2024</span> |
 | Moist care, pain and sepsis | Moist wounds re-epithelialize up to 40% faster than wounds left open to air. Change hydrocolloids and foams every 3 to 5 days. Give analgesia 30 minutes before a painful procedure. Bacteremia from a pressure injury has a mortality of 48%. In nursing homes, mortality is 64% when the injury does not heal within 6 months, against 11% when it does. | <span class="study-source-link"><a href="?chapter=46#p680">p. 680</a>, <a href="?chapter=46#p693">p. 693</a>, <a href="?chapter=46#p697">p. 697</a></span> |
 
 Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or low-exudate wounds.
@@ -199,11 +259,15 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | --- | --- | --- |
 | **Scar tensile strength** | Healed full-thickness scar retains **40%** of native tissue tensile strength | Healed full-thickness scar retains **80%** of native tissue tensile strength |
 
-- **Updated prevalence and incidence:** In 2018 to 2019, **8.97%** of hospital patients had a pressure injury (PI), and **2.58%** acquired one in the hospital. A meta-analysis of 30 studies found a PI in **11.6%** of nursing-home residents. In nursing homes, **8.5%** acquired one there. In a skilled-nursing department of geriatric hospitals, **61.5%** had one on admission. Among older outpatients the figure was **1.61%**, rising to **4.2%** over age 85.
+- **Updated prevalence and incidence:** In 2018 to 2019, **8.97%** of hospital patients had a pressure injury (PI), and **2.58%** acquired one in the hospital.
+- A meta-analysis of 30 studies found a PI in **11.6%** of nursing-home residents. In nursing homes, **8.5%** acquired one there. In a skilled-nursing department of geriatric hospitals, **61.5%** had one on admission.
+- Among older outpatients the figure was **1.61%**, rising to **4.2%** over age 85.
 - **Critical illness and prone positioning:** Critically ill patients with COVID-19 had **3×** higher PI risk, and **~77%** of patients placed prone developed PIs on the face, shoulders, knees, and shins (age was the strongest predictor).
 - **Advanced dementia survival:** In a retrospective study of advanced dementia, median survival was **96 days** with pressure injuries versus **863 days** without.
-- **Pathophysiology nuances:** Superficial PIs arise mainly from high surface shear on moisture-macerated skin ("top-down"), whereas deeper PIs stem from combined high pressure and shear over bony prominences. Deep tissue PI behaves as localized **rhabdomyolysis** (sarcolemmal fracture releasing myoglobin and creatine phosphokinase): muscle necroses beneath intact skin over **48 hours**, vertical perforators fail turning the skin maroon-purple, epidermolysis follows, and by **~1 week** it evolves into an eschar-covered full-thickness wound.
-- **Acute skin failure or immobility:** In critically ill patients, poor perfusion breaks the skin down more often (number needed to harm **4 to 10**) than immobility does (**12 to 17**). Poor perfusion here means two or more vasopressors or inotropes, extracorporeal membrane oxygenation, or mechanical circulatory support. Immobility means more than 72 hours of ventilation or more than 6 hours in the operating room.
+- **Pathophysiology nuances:** Superficial PIs arise mainly from high surface shear on moisture-macerated skin ("top-down"), whereas deeper PIs stem from combined high pressure and shear over bony prominences.
+- Deep tissue PI behaves as localized **rhabdomyolysis** (sarcolemmal fracture releasing myoglobin and creatine phosphokinase): muscle necroses beneath intact skin over **48 hours**, vertical perforators fail turning the skin maroon-purple, epidermolysis follows, and by **~1 week** it evolves into an eschar-covered full-thickness wound.
+- **Acute skin failure or immobility:** In critically ill patients, poor perfusion breaks the skin down more often (number needed to harm **4 to 10**) than immobility does (**12 to 17**).
+- Poor perfusion here means two or more vasopressors or inotropes, extracorporeal membrane oxygenation, or mechanical circulatory support. Immobility means more than 72 hours of ventilation or more than 6 hours in the operating room.
 
 <figure><img src="hams8e_ch33_figure-33-1_a2fe92f7.webp" alt="Figure 33.1"><figcaption>Common pressure-injury and shear sites by recumbent posture (Ham's 8e, Fig. 33.1, p. 336)</figcaption></figure>
 
@@ -211,9 +275,15 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 ### Risk assessment and prevention
 
-- **Additional risk factors and drugs slowing healing:** Joint **contractures** and **spasticity** expose the **elbow, posterior knee, and palm** to repeated shear and pressure. In **obesity**, excess adipose creates skin-fold pressure rather than padding, lift-team dependence reduces turning frequency, and narrow chairs or bed rails cause device-related injury. Key medications that delay wound healing include **cytotoxic antineoplastics, immunosuppressants, corticosteroids, NSAIDs, and anticoagulants**.
+- **Additional risk factors and drugs slowing healing:** Joint **contractures** and **spasticity** expose the **elbow, posterior knee, and palm** to repeated shear and pressure.
+- In **obesity**, excess adipose creates skin-fold pressure rather than padding, lift-team dependence reduces turning frequency, and narrow chairs or bed rails cause device-related injury.
+- Key medications that delay wound healing include **cytotoxic antineoplastics, immunosuppressants, corticosteroids, NSAIDs, and anticoagulants**.
 - **Risk tools and AI:** The Braden Scale (6 highest risk to 23 lowest) does not capture every clinical risk domain and must be paired with clinical judgment. Machine-learning risk models currently lack sufficient specificity for definitive risk prediction.
-- **Prevention additions:** Baseline high-specification foam mattresses are typically **5 inches** thick. Begin range-of-motion mobilization in critically ill patients while still on bed rest. **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk); use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis). Prophylactic multilayered foam dressings are now used in the **emergency department, operating room, and prolonged cardiac catheterization** procedures in addition to the ICU. About **25%** of older adults have protein-calorie malnutrition; formal dietitian screening is recommended.
+- **Prevention additions:** Baseline high-specification foam mattresses are typically **5 inches** thick.
+- Begin range-of-motion mobilization in critically ill patients while still on bed rest.
+- **Never place an indwelling urinary catheter** simply to keep skin dry (high CAUTI risk); use external collection devices, or intermittent self-catheterization every **4–6 hours** in neurogenic bladder (spinal cord injury or multiple sclerosis).
+- Prophylactic multilayered foam dressings are now used in the **emergency department, operating room, and prolonged cardiac catheterization** procedures in addition to the ICU.
+- About **25%** of older adults have protein-calorie malnutrition; formal dietitian screening is recommended.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 331–332, 336–337</p>
 
@@ -225,7 +295,10 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | --- | --- | --- |
 | **Stage 1 recovery time** | Typically resolves in **1–3 weeks** | Should recover **within hours** |
 
-- **Examination and staging pearls:** Cleanse the wound bed before staging; if the historical stage of a healing PI is unknown, stage it as it currently appears. In **darkly pigmented skin (Fitzpatrick types 5–6)**, subtle early color changes are easily missed, leading to later detection at higher stages. When multiple PIs are present, probe for **interconnecting tracts** with overlying skin bridging, and consider **premedication** before a thorough skin exam. **Oxygen delivery devices** (endotracheal tubes, nasal cannulas, CPAP/BiPAP masks, oxygen tubing, oximetry sensors, tracheostomy plates) are the commonest cause of medical device-related pressure injuries (MDRPIs).
+- **Examination and staging pearls:** Cleanse the wound bed before staging; if the historical stage of a healing PI is unknown, stage it as it currently appears.
+- In **darkly pigmented skin (Fitzpatrick types 5–6)**, subtle early color changes are easily missed, leading to later detection at higher stages.
+- When multiple PIs are present, probe for **interconnecting tracts** with overlying skin bridging, and consider **premedication** before a thorough skin exam.
+- **Oxygen delivery devices** (endotracheal tubes, nasal cannulas, CPAP/BiPAP masks, oxygen tubing, oximetry sensors, tracheostomy plates) are the commonest cause of medical device-related pressure injuries (MDRPIs).
 
 **Pressure injury staging details (NPIAP categories)**
 
@@ -269,12 +342,16 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 <figure><img src="hams8e_ch33_figure-33-4_68d64615.webp" alt="Figure 33.4"><figcaption>Plantar diabetic foot ulcer developing within a thick callus (Ham's 8e, Fig. 33.4, p. 344)</figcaption></figure>
 
-- **Incontinence-associated dermatitis (IAD):** Requires urinary and/or fecal incontinence (published prevalence **4.3%–50%**) and increases sacral PI risk by making boggy skin stick to linens and shear. Appears red/denuded in lighter skin or pale/darker in dark skin across brief-covered zones. Cleanse daily and after every incontinence episode with a **no-rinse, pH-balanced cleanser (pH 4.0–6.8)**—avoid alkaline soap and washcloths—and apply a compatible barrier product. Expect pain and skin improvement within **1–2 days** and full resolution in **1–2 weeks**; avoid routine topical antibiotics or antifungals unless *Candida albicans* infection is present.
-- **Intertriginous dermatitis (ITD):** Mirrored skin-fold inflammation (neck, axillae, submammary, groin, abdominal folds). **Satellite papules and pustules** are pathognomonic for *Candida*, whereas fiery red exudative malodorous lesions suggest bacterial infection and a **bluish-green tint** suggests *Pseudomonas*. Cleanse daily (prefer showering over tub bathing), dry with a **cool hair dryer**, place **moisture-wicking silver-impregnated textiles** in high-risk folds (stop placing damp bed linen in skin folds), and treat *Candida* first-line with **topical miconazole** (which also adds gram-positive bacteriostatic activity); reserve topical corticosteroids for marked pruritus due to atrophy risk.
+- **Incontinence-associated dermatitis (IAD):** Requires urinary and/or fecal incontinence (published prevalence **4.3%–50%**) and increases sacral PI risk by making boggy skin stick to linens and shear. Appears red/denuded in lighter skin or pale/darker in dark skin across brief-covered zones.
+- Cleanse daily and after every incontinence episode with a **no-rinse, pH-balanced cleanser (pH 4.0–6.8)**—avoid alkaline soap and washcloths—and apply a compatible barrier product.
+- Expect pain and skin improvement within **1–2 days** and full resolution in **1–2 weeks**; avoid routine topical antibiotics or antifungals unless *Candida albicans* infection is present.
+- **Intertriginous dermatitis (ITD):** Mirrored skin-fold inflammation (neck, axillae, submammary, groin, abdominal folds). **Satellite papules and pustules** are pathognomonic for *Candida*, whereas fiery red exudative malodorous lesions suggest bacterial infection and a **bluish-green tint** suggests *Pseudomonas*.
+- Cleanse daily (prefer showering over tub bathing), dry with a **cool hair dryer**, place **moisture-wicking silver-impregnated textiles** in high-risk folds (stop placing damp bed linen in skin folds), and treat *Candida* first-line with **topical miconazole** (which also adds gram-positive bacteriostatic activity); reserve topical corticosteroids for marked pruritus due to atrophy risk.
 
 <figure><img src="hams8e_ch33_figure-33-8_2ed77315.webp" alt="Figure 33.8"><figcaption>Intertriginous dermatitis with pathognomonic candidal satellite lesions (Ham's 8e, Fig. 33.8, p. 348)</figcaption></figure>
 
-- **Skin tears:** Control bleeding (often profuse on anticoagulants) with pressure and elevation for up to **10 minutes**, flush clots gently with normal saline, realign viable flaps with a **moist cotton swab**, and use skin sealants rather than adhesive tape strips. Cover with a moist nonadhesive dressing (avoid transparent films and hydrocolloids) and **draw an arrow on the dressing** indicating the safe direction of removal.
+- **Skin tears:** Control bleeding (often profuse on anticoagulants) with pressure and elevation for up to **10 minutes**, flush clots gently with normal saline, realign viable flaps with a **moist cotton swab**, and use skin sealants rather than adhesive tape strips.
+- Cover with a moist nonadhesive dressing (avoid transparent films and hydrocolloids) and **draw an arrow on the dressing** indicating the safe direction of removal.
 
 **ISTAP classification of skin tears**
 
@@ -295,7 +372,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | **Micronutrient supplements** | Isolated vitamins (A, E, C, iron) lack benefit without deficiency; favors combined arginine/zinc/antioxidant formula >4 wk | Recommends high-calorie, high-protein oral supplements containing **vitamins A, E, C, and zinc** |
 | **Enteral tube feeding** | Does **not** heal pressure injuries and increases aspiration, diarrhea, tube problems, and mortality | May be considered (or parenteral nutrition in critical illness) when oral intake is inadequate, guided by advance directives |
 
-- **Offloading and mealtime balance:** Standard back–left–back–right turning schedules leave a patient supine for half of each 24-hour day; for a sacral or buttock PI, turn strictly side-to-side, allowing the patient to sit in a chair or lie supine **for 1 hour, 3 times daily to eat**. For agitated patients who kick off calf pillows, secure **heel-offloading boots** are more reliable.
+- **Offloading and mealtime balance:** Standard back–left–back–right turning schedules leave a patient supine for half of each 24-hour day; for a sacral or buttock PI, turn strictly side-to-side, allowing the patient to sit in a chair or lie supine **for 1 hour, 3 times daily to eat**.
+- For agitated patients who kick off calf pillows, secure **heel-offloading boots** are more reliable.
 - **Nutrition workflow:** Request formal **dietitian consultation** for deep tissue PI, Stage 3–4, and unstageable injuries, and consider **liberalizing restrictive diets** (with clinical judgment) to improve actual intake.
 
 **Support surfaces for pressure redistribution**
@@ -320,7 +398,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | --- | --- | --- |
 | **Calcium alginate on bleeding wounds** | Used to pack cavities and bleeding wounds | Advises **against** using calcium alginate on non-draining or **bleeding wounds** |
 
-- **Cleansing and dressing selection principles:** Cleanse open PIs at each dressing change, commonly using **hypochlorous acid** or a **surfactant wound cleanser**. Because **slough** is a by-product of inflammation accompanied by heavy drainage, select **antimicrobial, highly absorptive** dressings; for clean wound beds, dressings that stay in place for **3–5 days** are ideal. Superficial Stage 1–2 injuries are often managed with moisturizing creams, foam dressings, and zinc oxide/barrier ointments.
+- **Cleansing and dressing selection principles:** Cleanse open PIs at each dressing change, commonly using **hypochlorous acid** or a **surfactant wound cleanser**. Because **slough** is a by-product of inflammation accompanied by heavy drainage, select **antimicrobial, highly absorptive** dressings; for clean wound beds, dressings that stay in place for **3–5 days** are ideal.
+- Superficial Stage 1–2 injuries are often managed with moisturizing creams, foam dressings, and zinc oxide/barrier ointments.
 
 **Dressings for topical treatment of pressure injury**
 
@@ -340,7 +419,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 ### Biofilm, wound infection, and osteomyelitis
 
-- **Colonization and biofilm biology:** Open wounds are first colonized by **planktonic bacteria** from three sources—the environment (airborne microbes), surrounding skin microflora, and endogenous mucous membranes (primarily the GI tract)—before forming a polymicrobial **biofilm** shielded by a protective proteinaceous matrix that blocks systemic antibiotics, topical antiseptics, antibodies, complement, and phagocytosis while sustaining destructive, nonhealing inflammation. **Curettes and scalpels** are the most effective methods for physically disrupting biofilm.
+- **Colonization and biofilm biology:** Open wounds are first colonized by **planktonic bacteria** from three sources—the environment (airborne microbes), surrounding skin microflora, and endogenous mucous membranes (primarily the GI tract)—before forming a polymicrobial **biofilm** shielded by a protective proteinaceous matrix that blocks systemic antibiotics, topical antiseptics, antibodies, complement, and phagocytosis while sustaining destructive, nonhealing inflammation.
+- **Curettes and scalpels** are the most effective methods for physically disrupting biofilm.
 - **Severe infection and fecal diversion:** Open PIs can progress to sepsis or **necrotizing fasciitis**. For large pelvic wounds with relentless stool contamination, a **diverting colostomy** may be considered.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 338–339, 341</p>
@@ -366,7 +446,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | **Selective sharp** | Scalpel, scissors, or curette under local anesthesia, largely sparing viable tissue | Usable on all wound types, including necrotic tissue, suspected biofilm, or delayed healing |
 | **Surgical** | Scalpel, scissors, or curette in the operating room (requires anesthesia clearance) | Extensive necrotic tissue, septic wounds or septic patients, or failure of other debridement methods |
 
-- **Surgical flap reconstruction requirements and outcomes:** Musculocutaneous flaps (such as the **tensor fascia lata flap** for trochanteric PIs) fill deep cavities with vascularized tissue, but available flaps are finite. Preoperative prerequisites include achieving **positive nitrogen balance** when malnutrition drives nonhealing, controlling UTIs/infections and spinal cord **spasticity**, **complete smoking cessation** (nicotine vasoconstriction causes flap necrosis/failure), strong social support, and patient agreement to **2–4 weeks of postoperative bed rest**. <br><br>Postoperative care uses air-fluidized or low-air-loss beds, strict avoidance of suture-line tension, and occasionally a low-residue/constipating regimen or diverting colostomy for fecal incontinence. In one series (Lee et al.), overall complications were **58.7%** (wound dehiscence commonest at **31.2%**), and PI recurrence was **28.6%**—highest with **high BMI, active smoking, or ischial PIs**.
+- **Surgical flap reconstruction requirements and outcomes:** Musculocutaneous flaps (such as the **tensor fascia lata flap** for trochanteric PIs) fill deep cavities with vascularized tissue, but available flaps are finite.
+- Preoperative prerequisites include achieving **positive nitrogen balance** when malnutrition drives nonhealing, controlling UTIs/infections and spinal cord **spasticity**, **complete smoking cessation** (nicotine vasoconstriction causes flap necrosis/failure), strong social support, and patient agreement to **2–4 weeks of postoperative bed rest**. <br><br>Postoperative care uses air-fluidized or low-air-loss beds, strict avoidance of suture-line tension, and occasionally a low-residue/constipating regimen or diverting colostomy for fecal incontinence. In one series (Lee et al.), overall complications were **58.7%** (wound dehiscence commonest at **31.2%**), and PI recurrence was **28.6%**—highest with **high BMI, active smoking, or ischial PIs**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 338–339, 341</p>
 
@@ -384,7 +465,13 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 ## Israeli context
 
-**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. **סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span> הוא מטופל שמוגדר באופן קבוע סיעודי או תשוש נפש, ויש לו **לפחות אחד משבעה מצבים**. שניים מהם הם מצב רפואי לא יציב ו**פצע לחץ בדרגה 3–4**. האחרים הם טיפול ממושך דרך הווריד, בעיה נשימתית מורכבת, דיאליזה קבועה, ממאירות בטיפול פעיל ועירויי דם יותר מפעם בחודש. בעיה נשימתית מורכבת היא טרכאוסטומיה, BiPAP, אינהלציות או סקשן יותר מפעם ביום, או ניטור חמצון בכל משמרת. גסטרוסטומיה (PEG) או קטטר יציב אינם מזכים. מטופל עם פוטנציאל שיקום אינו מתאים למחלקה זו. גם מי שזקוק להנשמה ממושכת אינו מתאים לה. ראו [סיווגי אשפוז](?chapter=laws#law-card-placement).
+**אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**.
+
+**סיעודי־מורכב** <span class="study-source-link">(חוזר 4/2010)</span> הוא מטופל שמוגדר באופן קבוע סיעודי או תשוש נפש, ויש לו **לפחות אחד משבעה מצבים**. שניים מהם הם מצב רפואי לא יציב ו**פצע לחץ בדרגה 3–4**. האחרים הם טיפול ממושך דרך הווריד, בעיה נשימתית מורכבת, דיאליזה קבועה, ממאירות בטיפול פעיל ועירויי דם יותר מפעם בחודש.
+
+בעיה נשימתית מורכבת היא טרכאוסטומיה, BiPAP, אינהלציות או סקשן יותר מפעם ביום, או ניטור חמצון בכל משמרת.
+
+גסטרוסטומיה (PEG) או קטטר יציב אינם מזכים. מטופל עם פוטנציאל שיקום אינו מתאים למחלקה זו. גם מי שזקוק להנשמה ממושכת אינו מתאים לה. ראו [סיווגי אשפוז](?chapter=laws#law-card-placement).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd153-2019/he/files_circulars_nd_ND153_2019.pdf">חוזר 153/2019</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-13/he/files_circulars_ng_2_3_13.pdf">נוהל 2.3.13</a>; <a href="https://www.gov.il/BlobFolder/policy/mr04-2010/he/files_circulars_mr_mr04_2010.pdf">חוזר 4/2010</a>; <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-0-2-1/he/files_circulars_ng_0_2_1.pdf">נוהל 0.2.1</a>.</p>
 

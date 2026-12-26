@@ -2,7 +2,9 @@
 
 # Traumatic Brain Injury and Chronic Traumatic Encephalopathy
 
-A remote head injury and a new dementia invite one label, but this chapter keeps three questions apart: what kind of injury happened, which outcome was measured (all-cause dementia, a clinical Alzheimer diagnosis, or a microscopic lesion), and what only tissue can show. Traumatic brain injury (TBI) of every severity is a risk factor for dementia and parkinsonism, while chronic traumatic encephalopathy (CTE), the tauopathy of repetitive head impacts, is diagnosed only by neuropathological examination after death.
+A remote head injury and a new dementia invite one label, but this chapter keeps three questions apart: what kind of injury happened, which outcome was measured (all-cause dementia, a clinical Alzheimer diagnosis, or a microscopic lesion), and what only tissue can show.
+
+Traumatic brain injury (TBI) of every severity is a risk factor for dementia and parkinsonism, while chronic traumatic encephalopathy (CTE), the tauopathy of repetitive head impacts, is diagnosed only by neuropathological examination after death.
 
 ## Traumatic brain injury and dementia
 
@@ -14,7 +16,9 @@ Harrison's textbook uses GCS scores to classify TBI as mild (13–15), moderate 
 
 A useful history records age at injury, mechanism, acute imaging, and cumulative exposure. Ask specifically about contact sports, military service, and physical abuse. Repeated subconcussive blows matter even without diagnosed concussions.
 
-Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later. Outcome may be substantially influenced by injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
+Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later.
+
+Outcome may be substantially influenced by injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
 
 ### All-cause dementia versus Alzheimer disease
 
@@ -22,7 +26,9 @@ Large cohort studies show that TBI raises all-cause dementia risk across **all s
 
 Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, and amyloid angiopathy likewise show no association.
 
-Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**. TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
+Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
+
+TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 ### Neuropathology after remote moderate or severe injury
 
@@ -96,10 +102,10 @@ Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebro
 **Workflow — evaluating a living patient with suspected CTE or remote TBI (p. 997, p. 1000)**
 
 ```flow
-Document head-impact history (contact sports, concussions, subconcussive blows, military blasts, physical abuse) and behavioral, cognitive, mood, or motor symptoms (p. 997, p. 1000) -> Perform neurologic exam targeting LBD, parkinsonism, language deficits, muscle fasciculations, and motor neuron disease (p. 1000) -> Obtain neuropsychological testing (memory, attention, language, visuospatial), routine labs, and brain MRI (p. 1000)
-Additional biomarker testing needed to evaluate competing neurodegenerative diagnoses (p. 1000)?
-yes: Consider amyloid or tau PET, or CSF amyloid and tau assays, noting no test confirms CTE during life (p. 997, p. 1000)
-no: Manage observable symptoms and coexisting disorders while counseling family that CTE requires postmortem diagnosis (p. 997, p. 1000, p. 1005)
+Ask about blows to the head: contact sport, concussions, blows without symptoms, military blasts and physical abuse. Ask about changes in behavior, mood, cognition and movement -> In the neurologic examination, look for Lewy body disease, parkinsonism, language deficits, fasciculations and motor neuron disease -> Order neuropsychological testing (memory, attention, language, visuospatial), routine blood tests and an MRI of the brain
+Do you need more tests to tell it from another neurodegenerative disease?
+yes: Consider amyloid or tau PET, or amyloid and tau in the CSF. No test confirms CTE during life
+no: Treat the symptoms and any other disorder, and explain to the family that CTE can be diagnosed only after death
 ```
 
 > Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
@@ -201,10 +207,10 @@ Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I�
 **Algorithm — CTE neuropathological diagnosis and McKee staging (p. 1000–1004)**
 
 ```flow
-Confirm ≥1 pathognomonic cortical lesion on p-tau immunohistochemistry: perivascular neuronal NFTs and disordered neurites at sulcal depth (purely astrocytic tau is ARTAG, not CTE) (p. 1004) -> Stage I (Mild): 1-2 isolated sulcal-depth perivascular foci without required amyloid-beta pathology (p. 1000, p. 1004) -> Stage II (Mild): ≥3 larger multiregional lesions plus superficial sulcal-wall and gyral-crest NFTs, medial temporal lobe spared (p. 1000)
-Medial temporal lobe spread or ≥5 of 10 restricted-block NFT features present (p. 1000, p. 1001, p. 1004)?
-yes: High CTE (Stages III-IV): confluent patches with hippocampus (CA4, CA2, CA1), entorhinal cortex, amygdala (III), progressing to dense diencephalon, brainstem, cerebellar dentate, and spinal cord (IV) (p. 1000, p. 1004)
-no: Low CTE (Stages I-II): fewer than 5 of 10 consensus NFT features with focal cortical distribution (p. 1001, p. 1004)
+Look for the lesion that proves CTE, with a stain for p-tau: tangles in neurons and disordered neurites around a vessel, at the depth of a sulcus. Tau in astrocytes alone is ARTAG, not CTE -> Stage I (mild): 1-2 isolated lesions at sulcal depths. Amyloid-beta is not required -> Stage II (mild): 3 or more larger lesions in several regions, with superficial tangles on the sulcal walls and gyral crests. The medial temporal lobe is spared
+Has it spread to the medial temporal lobe, or are 5 or more of the 10 consensus features present?
+yes: High CTE (stages III-IV). Stage III has confluent patches with the hippocampus (CA4, CA2, CA1), entorhinal cortex and amygdala. Stage IV also fills the diencephalon, brainstem, cerebellar dentate and spinal cord
+no: Low CTE (stages I-II), with fewer than 5 of the 10 consensus features and only local lesions in the cortex
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a></p>
@@ -251,7 +257,11 @@ Acute subdural hemorrhage can follow minor trauma or acceleration without direct
 
 Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
 
-Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially. Symptomatic hematomas are usually evacuated via burr holes. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>. Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
+Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially.
+
+Symptomatic hematomas are usually evacuated via burr holes. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>.
+
+Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
 
 ### Seizures after head injury
 
@@ -285,7 +295,9 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 ## Israeli context
 
-**סקר הנפילות הלאומי לבני 65+ בקהילה (מלב״ם ומשרד הבריאות, 2018–2019).** בסקר הארצי (3,181 מרואיינים בני 65+ החיים בקהילה) דיווחו **23.8%** על נפילה אחת לפחות בשנה האחרונה — **29.4%** מהנשים לעומת **16.4%** מהגברים (הבדל מובהק), ובעלייה מ־**17.8%** בגילי 65–69 ל־**29.8%** בגילי 80 ומעלה. כ־**44.5%** מהנופלים נפלו פעמיים או יותר (21.7% פעמיים, 22.8% שלוש פעמים ומעלה); כמחצית הנפילות אירעו בבית (**45.5%**) וכמחצית בחוץ (**45.3%**). פחד מנפילות דווח ב־**48.2%** מכלל המשתתפים (**69.8%** בקרב נופלים). **49.9%** מהנופלים נבדקו רפואית, **14.2%** אושפזו, **19.7%** סבלו משבר (**26.6%** בערבים לעומת **16.3%** ביהודים, הבדל מובהק) ו־**0.6%** סבלו מ**דימום תוך־גולגולתי**.
+**סקר הנפילות הלאומי לבני 65+ בקהילה (מלב״ם ומשרד הבריאות, 2018–2019).** בסקר הארצי (3,181 מרואיינים בני 65+ החיים בקהילה) דיווחו **23.8%** על נפילה אחת לפחות בשנה האחרונה — **29.4%** מהנשים לעומת **16.4%** מהגברים (הבדל מובהק), ובעלייה מ־**17.8%** בגילי 65–69 ל־**29.8%** בגילי 80 ומעלה.
+
+כ־**44.5%** מהנופלים נפלו פעמיים או יותר (21.7% פעמיים, 22.8% שלוש פעמים ומעלה); כמחצית הנפילות אירעו בבית (**45.5%**) וכמחצית בחוץ (**45.3%**). פחד מנפילות דווח ב־**48.2%** מכלל המשתתפים (**69.8%** בקרב נופלים). **49.9%** מהנופלים נבדקו רפואית, **14.2%** אושפזו, **19.7%** סבלו משבר (**26.6%** בערבים לעומת **16.3%** ביהודים, הבדל מובהק) ו־**0.6%** סבלו מ**דימום תוך־גולגולתי**.
 
 | מדד נפילות וחבלות ראש בישראל (65+) | ממצא עיקרי | מקור |
 |---|---|---|

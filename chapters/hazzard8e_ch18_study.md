@@ -121,11 +121,11 @@ Fourth, perform **high-quality medication reconciliation** at every care interfa
 **Algorithm — safe hospital discharge and inter-team handoff pathway (p. 251–252, 255–257)**
 
 ```flow
-Engage patient and caregiver early to align goals, assess capacity, and match post-acute setting acuity (p. 251–252, 255–256) -> Teach medication management, follow-up care, worsening red flags, and contact info via observed performance (p. 256)
-Are last-minute medication or equipment order changes needed before transfer (p. 256)?
-yes: Phone the receiving facility before patient transport in addition to updating the standardized discharge summary (p. 256–257)
-no: Have one familiar clinician sign a standardized EMR summary with interdisciplinary input and complete nurse-to-nurse verbal handoff (p. 256–257)
-Complete formal medication reconciliation and reinforce learning through early postdischarge follow-up contacts (p. 256–257)
+Bring in the patient and the caregiver early. Agree on goals, check capacity, and choose a place with the right level of care -> Teach the drugs, the follow-up, the warning signs and whom to call, and let the patient show it
+Is there a last-minute change of a drug or equipment?
+yes: Phone the receiving facility before the patient leaves, and also correct the discharge summary
+no: A clinician who knows the patient signs a standard summary with input from the team. The nurses also hand over by voice
+Do a full medication reconciliation, and repeat the teaching in early contacts after discharge
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=18#p253">Hazzard p. 253</a>, <a href="?chapter=18#p255">p. 255–257</a>.</p>
@@ -159,11 +159,11 @@ To prevent postdischarge drift, check every medicine at each transition for its 
 **Workflow — formal medication reconciliation across care interfaces (p. 257)**
 
 ```flow
-Gather preadmission history from patient and caregiver interview, past records, and community pharmacy or external providers (p. 257) -> Build complete current list including OTC drugs, herbals, vitamins, supplements, and nonoral agents (p. 257) -> Build list of medications to be prescribed and compare both lists (p. 257)
-Discrepancies such as omissions, additions, duplications, or dosing errors identified (p. 257)?
-yes: Make explicit clinical decisions on each discrepancy and document all regimen changes in the chart (p. 257)
-no: Confirm appropriateness of each medication and dose for the receiving setting (p. 257)
-Communicate the unified reconciled medication list to the patient, caregiver, and next clinical team (p. 257)
+Ask the patient and the caregiver what was taken before admission, and use past records, the community pharmacy and other prescribers -> List all current drugs, with over-the-counter drugs, herbals, vitamins, supplements, and those not taken by mouth -> List the drugs to be prescribed, and compare the two lists
+Is there a difference: a drug left out, added, given twice or in a wrong dose?
+yes: Decide on each difference, and write every change in the chart
+no: Confirm that each drug and dose suits the next place of care
+Give the final list to the patient, the caregiver and the next team
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a>; Harrison 22e (medication review at care transitions)</p>
@@ -209,7 +209,9 @@ Develop longitudinal care plans and dementia-specific advance directives early t
 
 ### Case example and end-of-life transitions
 
-A classic case involved an 87-year-old woman with Alzheimer disease (cognitive score 23/30) needing thickened liquids after pneumonia. At discharge, diet orders were omitted and her **primary care physician (PCP)** was never notified. Staff also made flawed assumptions about teaching and capacity, and she was readmitted 5 days later with aspiration pneumonia. This case underscores the need for reliable order transmission and individualized assessment.
+A classic case involved an 87-year-old woman with Alzheimer disease (cognitive score 23/30) needing thickened liquids after pneumonia. At discharge, diet orders were omitted and her **primary care physician (PCP)** was never notified.
+
+Staff also made flawed assumptions about teaching and capacity, and she was readmitted 5 days later with aspiration pneumonia. This case underscores the need for reliable order transmission and individualized assessment.
 
 Late-life care transitions are common. Over **80%** experience at least one transition in the last 6 months of life. About one-third experience four or more transitions during that period. Persons with dementia undergo more transitions in the last 3 months of life than those without.
 
@@ -240,8 +242,8 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | --- | --- | --- |
 | 8 physicians/year | Average for older adults with one or more chronic conditions; the patient is often the only link | — |
 | 1 in 5 | Medical patients with an adverse event within 3 weeks of discharge | — |
-| >50% | Avoidable postdischarge events due to poor communication between providers | — |
-| ~1/3 (≥10% actionable) | Patients discharged with pending laboratory tests not passed on | — |
+| More than half | Avoidable postdischarge events due to poor communication between providers. | — |
+| About a third, at least 10% actionable | Patients discharged with pending laboratory tests not passed on. | — |
 | 30%–50% | Patients with medication errors or discrepancies after hospital discharge | — |
 | Nearly half | Early rehospitalizations that better transitional care could avoid (current practice: median 27% judged avoidable in a systematic review, range 5%–79%) | — |
 | Up to 30 days | Hospital discharge orders may direct nursing-facility care | — |
@@ -249,8 +251,8 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | ~1/3 fewer | Rehospitalizations with the Care Transitions Intervention (CTI) and Transitional Care Model (TCM), lasting up to 180 days; 30-day drop in Coordinated-Transitional Care (C-TraC) pilot | — |
 | 50 years | Mean age in the Project Re-Engineered Discharge (RED) trial: fewer emergency visits, no significant effect on rehospitalization | — |
 | 30% | Fewer all-cause hospitalizations at one Interventions to Reduce Acute Care Transfers (INTERACT) site with on-site nurse practitioners | — |
-| ~40% | Higher rehospitalization risk with dementia | — |
-| >80%; ~1/3 | Older adults with at least one transition, and with four or more, in the last 6 months of life | — |
+| About 40% | Higher rehospitalization risk with dementia. | — |
+| More than 80%, and about a third | Older adults with at least one transition, and with four or more, in the last 6 months of life. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
@@ -351,15 +353,19 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 יש למסור למטופל **תמצית עדכנית כתובה** בעברית של רשימת התכשירים והוראות הנטילה (שמות התכשירים באותיות לטיניות, ומומלץ להוסיף בשפת המטופל; סעיפים 5.1 עד 5.5), ולהעביר מידע כתוב לרופא המטפל העיקרי על כל שינוי תרופתי (סעיף 3.1.2).
 
-**מעבר מאשפוז כללי לשיקום גריאטרי (חוזר מינהל הרפואה 4/2009 — "אמות מידה למתן טיפול שיקומי לקשישים").** האחריות לשיקום תפקודי חלה על **קופות החולים** מכוח חוק ביטוח בריאות ממלכתי (סעיף 4.1). לקראת שחרור מבית חולים כללי תתבצע הערכה תפקודית כוללנית והחלטת גריאטר/רופא שיקום תועבר לקופת החולים ולמטופל **לפחות 2 ימי עבודה לפני השחרור**; נציג הקופה (מומחה בגריאטריה או בשיקום) מחויב להשיב **תוך לא יאוחר מ-2 ימי עבודה**, וכל סטייה מהמלצת בית החולים מחייבת נימוק מתועד ותכנית חלופית (סעיפים 6.2 עד 6.6).
+**מעבר מאשפוז כללי לשיקום גריאטרי (חוזר מינהל הרפואה 4/2009 — "אמות מידה למתן טיפול שיקומי לקשישים").** האחריות לשיקום תפקודי חלה על **קופות החולים** מכוח חוק ביטוח בריאות ממלכתי (סעיף 4.1).
+
+לקראת שחרור מבית חולים כללי תתבצע הערכה תפקודית כוללנית והחלטת גריאטר/רופא שיקום תועבר לקופת החולים ולמטופל **לפחות 2 ימי עבודה לפני השחרור**; נציג הקופה (מומחה בגריאטריה או בשיקום) מחויב להשיב **תוך לא יאוחר מ-2 ימי עבודה**, וכל סטייה מהמלצת בית החולים מחייבת נימוק מתועד ותכנית חלופית (סעיפים 6.2 עד 6.6).
 
 התוויות מחייבות ל**שיקום באשפוז** (ולא בקהילה) כוללות תנאים משפחתיים/סביבתיים שאינם מאפשרים טיפול בבית (כגון היעדר מטפל עיקרי), צורך בהשגחה רפואית-סיעודית ממושכת, היעדר מסגרת קהילתית מתאימה, עיכוב דריכה (אלא בהסכמה מפורשת ומענה קהילתי מיטבי), או לאחר אירוע מוחי/פגיעה נוירולוגית עם ציון **`FIM < 75`** או **`Barthel < 16`** (סעיף 7). משך השיקום המינימלי באשפוז הוא **14 ימים** באורתופדי ו-**25 ימים** בנוירולוגי (סעיף 9.2).
 
 במעבר לשיקום בקהילה תיערך הערכה תוך **2 ימי עבודה** מהשחרור ותותאם תכנית ומסגרת תוך **5 ימי עבודה** מההפניה (סעיף 10.3); בסיום השיקום יימסר סיכום רפואי-תפקודי מפורט לרופא המשפחה ולמסגרת ההמשך (סעיפים 9.3, 11), ורופא המשפחה יבצע מעקב תפקודי **6 חודשים** מסיום השיקום (סעיף 12.1).
 
 **סיווג מסגרות המשך, "קוד" אשפוז סיעודי, מרפאה מתאמת והוספיס בית.** בישראל מובחנים שלבי ההמשך לפי רמת המורכבות והגורם המממן:
-- **סיעוד מורכב (חוזר מינהל הרפואה 4/2010 ונוהל אגף גריאטריה 0.2.1):** באחריות קופות החולים (בהשתתפות עצמית) עבור מטופל סיעודי או תשוש נפש קבוע הזקוק לניטור וטיפול רפואי-סיעודי פעיל (כגון פצעי לחץ דרגה 3 או 4, עירוי תוך-ורידי ממושך, טרכאוסטומיה או הנשמה לא-פולשנית ב-BiPAP). מחלקה זו אינה מיועדת למטופלים בעלי פוטנציאל שיקום, למונשמים כרונית או לחולים תת-אקוטיים הנזקקים לאיזון בבית חולים כללי; מחלוקות השמה מוכרעות על ידי **הגריאטר המחוזי** (סעיפים 4 עד 6).
-- **אשפוז סיעודי כרוני ("קוד" משרד הבריאות) וקשר עם קופת החולים (חוזר מינהל הרפואה 20/2009, חוזר מנכ"ל 8/2018 ונהלי אגף גריאטריה 0.4.4 ו-3.4.2):** סיוע במימון אשפוז לחולים **סיעודיים ותשושי נפש** ניתן באישור לשכת הבריאות (רפואי, סיעודי וסוציאלי) ובהשתתפות עצמית מדורגת לפי מבחן הכנסות של המטופל, בן/בת זוגו וילדיו הבגירים מגיל 21 (בחוזר 8/2018 בוטלו דמי הכניסה ודרישת הערבות). גם בעת שהייה במוסד סיעודי נותר המטופל מבוטח בקופת החולים, והרצף לקבלת תרופות, בדיקות, ייעוצים ואשפוז בבית חולים כללי מוסדר מול **"מרפאה מתאמת"** של הקופה (נוהל 0.4.4).
+- **סיעוד מורכב (חוזר מינהל הרפואה 4/2010 ונוהל אגף גריאטריה 0.2.1):** באחריות קופות החולים (בהשתתפות עצמית) עבור מטופל סיעודי או תשוש נפש קבוע הזקוק לניטור וטיפול רפואי-סיעודי פעיל (כגון פצעי לחץ דרגה 3 או 4, עירוי תוך-ורידי ממושך, טרכאוסטומיה או הנשמה לא-פולשנית ב-BiPAP).
+- מחלקה זו אינה מיועדת למטופלים בעלי פוטנציאל שיקום, למונשמים כרונית או לחולים תת-אקוטיים הנזקקים לאיזון בבית חולים כללי; מחלוקות השמה מוכרעות על ידי **הגריאטר המחוזי** (סעיפים 4 עד 6).
+- **אשפוז סיעודי כרוני ("קוד" משרד הבריאות) וקשר עם קופת החולים (חוזר מינהל הרפואה 20/2009, חוזר מנכ"ל 8/2018 ונהלי אגף גריאטריה 0.4.4 ו-3.4.2):** סיוע במימון אשפוז לחולים **סיעודיים ותשושי נפש** ניתן באישור לשכת הבריאות (רפואי, סיעודי וסוציאלי) ובהשתתפות עצמית מדורגת לפי מבחן הכנסות של המטופל, בן/בת זוגו וילדיו הבגירים מגיל 21 (בחוזר 8/2018 בוטלו דמי הכניסה ודרישת הערבות).
+- גם בעת שהייה במוסד סיעודי נותר המטופל מבוטח בקופת החולים, והרצף לקבלת תרופות, בדיקות, ייעוצים ואשפוז בבית חולים כללי מוסדר מול **"מרפאה מתאמת"** של הקופה (נוהל 0.4.4).
 - **שירות פליאטיבי והוספיס (חוזר מנכ"ל 30/2009):** כלול בסל השירותים שבאחריות קופות החולים ומחייב הפעלת **מערך פליאטיבי ביתי ייעודי הזמין 24 שעות ביממה**, לצד שירותי ייעוץ ואשפוז פליאטיבי למטופלים עם מחלה חשוכת מרפא מתקדמת (סרטן, אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי ועוד).
 
 ## Test yourself

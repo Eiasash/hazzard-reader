@@ -471,32 +471,32 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Acetaminophen | 500–1,000 mg every 6 h; max **4,000 mg/day** all routes (**2,000–3,000 mg/day** liver/alcohol) | [p. 1062](?chapter=68#p1062) · 2025 |
-| Opioid initiation | Start immediate-release (IR) at ~**25%–50%** adult dose; single agent avoids acetaminophen cap | [p. 1060](?chapter=68#p1060) · 2023 |
+| Starting an opioid | Begin with an immediate-release (IR) drug, at about **25% to 50%** of the dose for a younger adult. A combination tablet is limited by the maximum dose of its acetaminophen. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> · <span class="exam-chip">2023</span> |
 | Oxycodone IR | 5–10 mg every 4–6 h (adult start) | [p. 1061](?chapter=68#p1061) · 2023 |
 | Transdermal fentanyl | 25 mcg/h patch every 72 h; **avoid** if opioid-naive | [p. 1061](?chapter=68#p1061) · 2024, 2023 |
 | Visual Analog Scale | 100 mm line; **avoid** (high failure, low reliability) | [p. 1059](?chapter=68#p1059) · 2026 |
 | Duloxetine | 20–60 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) · 2026, 2024 |
 | Amitriptyline, nortriptyline | 10–50 mg bedtime; **avoid** (anticholinergic toxicity, falls) | [p. 1063](?chapter=68#p1063) · 2025 |
-| Carbamazepine, oxcarbazepine | 200–400 mg 2×/day (max 1,200); 150–300 mg 2×/day (max 2,400 mg/day) | [p. 1063](?chapter=68#p1063) · 2024 |
-| Gabapentin, pregabalin | Book start → maximum: gabapentin 100 mg QHS → 900 mg TID, pregabalin 25 mg QHS → 75 mg TID. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a> · AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
+| Carbamazepine and oxcarbazepine | Carbamazepine 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2024</span> |
+| Gabapentin and pregabalin | The book goes from gabapentin 100 mg at bedtime up to 900 mg TID. Pregabalin goes from 25 mg at bedtime up to 75 mg TID. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a> · AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
 | Capsaicin 0.075% cream | Thin film up to 4×/day | [p. 1064](?chapter=68#p1064) · 2020 |
-| Pain duration | Acute approx. ≤3 mo; chronic >3 mo; high-impact: 6 mo most/every-day limitation | [p. 1055](?chapter=68#p1055) |
-| Chronic pain burden | Estimated 25%–75% (higher in care homes); 60%–70% multisite; >60% multiple types | [p. 1055](?chapter=68#p1055) |
-| Neuropathic & osteoarthritis burden | Neuropathic 7%–10% overall; arthritis/chronic joint pain 60% (≥65 yr) | [p. 1056](?chapter=68#p1056), [p. 1066](?chapter=68#p1066) |
-| Vertebral fractures | Estimated 40%–50% (>80 yr); 5× repeat risk; 25% from falls; T12–L3 | [p. 1066](?chapter=68#p1066) |
-| Other pain scales | Numeric Rating Scale 0–5/10/20/100 (vertical preferred); Faces Pain Scale–Revised 6 faces; items: Pain, Enjoyment, General activity (PEG) 3, Geriatric Pain Measure–Short Form 12, Brief Pain Inventory–Short Form 15; McGill 78 words | [p. 1059](?chapter=68#p1059) |
-| Opioid follow-up, morphine milligram equivalents (MME) | Reassess 1–4 wk, then every 3 mo; weigh >50, avoid >90 MME/day | [p. 1060](?chapter=68#p1060) |
+| Acute and chronic pain | Acute pain lasts up to about 3 months. Chronic pain lasts or returns for more than 3 months. It is called high-impact when it has limited life or work on most days, or every day, for the past 6 months. | <span class="study-source-link"><a href="?chapter=68#p1055">p. 1055</a></span> |
+| How common chronic pain is | About 25% to 75% of older adults have it, and more in residential care. Of these, 60% to 70% have pain in several places, and more than 60% have several types. | <span class="study-source-link"><a href="?chapter=68#p1055">p. 1055</a></span> |
+| Neuropathic pain and osteoarthritis | Neuropathic pain affects 7% to 10% of the population. From age 65, 60% have arthritis or chronic joint pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a>, <a href="?chapter=68#p1066">p. 1066</a></span> |
+| Vertebral compression fracture | An estimated 40% to 50% of people over 80 have had one. A first fracture makes a second five times more likely. Only a quarter come from falls. The usual place is T12 to L3. | <span class="study-source-link"><a href="?chapter=68#p1066">p. 1066</a></span> |
+| Pain scales | The Numeric Rating Scale runs from no pain to 5, 10, 20 or 100, and is better drawn upright. The Faces Pain Scale–Revised ends with face 6, the worst pain. The Pain, Enjoyment, General activity (PEG) scale has 3 questions. The Geriatric Pain Measure–Short Form has 12. The Brief Pain Inventory–Short Form has 15. The McGill questionnaire has 78 words. | <span class="study-source-link"><a href="?chapter=68#p1059">p. 1059</a></span> |
+| Opioid follow-up | See the patient 1 to 4 weeks after starting, and then at least every 3 months. Think twice above 50 morphine milligram equivalents (MME) a day, and avoid more than 90. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
 | Codeine, tramadol | Codeine 15–60 mg every 4 h (max 360 mg/day); tramadol 25–50 mg every 4–6 h (max 300 mg/day) | [p. 1061](?chapter=68#p1061) |
 | Strong IR/extended-release (ER) opioids | Morphine IR 10 mg, tapentadol 50 mg (every 4–6 h); hydromorphone IR 1–2 mg (every 3–4 h); methadone 2.5–10 mg/day; avoid ER if opioid-naive | [p. 1061](?chapter=68#p1061) |
-| Buprenorphine | 75–150 mcg buccal 2×/day (max 900 mcg 2×/day); 5 mcg/h patch every 7 d (max 20 mcg/h); 0.3 mg intravenous/intramuscular every 6 h | [p. 1061](?chapter=68#p1061) |
+| Buprenorphine | Buccal: 75 to 150 mcg twice a day, at most 900 mcg twice a day. Patch: 5 mcg/h every 7 days, at most 20 mcg/h. Into a vein or muscle: 0.3 mg every 6 hours. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> |
 | Postoperative end-tidal carbon dioxide (CO₂) monitoring | First 24 h in high-risk opioid patients (supplemental oxygen may mask hypoventilation) | [p. 1062](?chapter=68#p1062) |
-| Oral nonsteroidal anti-inflammatory drugs (NSAIDs) | Ibuprofen ≤2,400, naproxen ≤1,000, diclofenac ≤150–200 mg/day; meloxicam 7.5–15 mg/day; nabumetone 1,000 mg 1–2×/day; celecoxib 100–200 mg 2×/day | [p. 1063](?chapter=68#p1063) |
+| Oral nonsteroidal anti-inflammatory drugs (NSAIDs) | At most 2400 mg of ibuprofen a day. Naproxen stops at 1000 mg a day, and diclofenac at 150 to 200 mg. Meloxicam is given as 7.5 to 15 mg once a day. Nabumetone is given as 1000 mg once or twice a day. Celecoxib 100 to 200 mg twice a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
 | Topical & avoided NSAIDs | Topical diclofenac 1% gel 2–4 g ≤4×/day; **avoid** indomethacin and ketorolac | [p. 1063](?chapter=68#p1063) |
 | Venlafaxine | 37.5–75 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) |
-| Benzodiazepines | Clonazepam 0.5 mg bedtime; diazepam 2–2.5 mg ≤2×/day; >30 d daily may cause dependence; avoid concurrent opioids | [p. 1064](?chapter=68#p1064), [p. 1065](?chapter=68#p1065) |
+| Benzodiazepines | Clonazepam 0.5 mg at bedtime. Diazepam 2 to 2.5 mg, up to twice a day. Daily use for more than 30 days may cause dependence. Do not combine them with opioids. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a>, <a href="?chapter=68#p1065">p. 1065</a></span> |
 | Muscle relaxants | Baclofen 5–10 mg ≤3×/day; tizanidine 2–4 mg ≤4×/day; **avoid** cyclobenzaprine, methocarbamol, metaxalone | [p. 1064](?chapter=68#p1064) |
 | Topical lidocaine | 3%–5% cream, 2% mucosal, 1.8%–5% patch | [p. 1064](?chapter=68#p1064) |
-| Spine procedures | 80% facet or sacroiliac block relief supports denervation; height loss >66% contraindicates vertebroplasty/kyphoplasty | [p. 1066](?chapter=68#p1066) |
+| Spine procedures | An 80% fall in pain after a facet nerve block supports burning the nerve for longer relief. The same holds for the sacroiliac joint. A vertebra that has lost more than 66% of its height should not be filled with cement (vertebroplasty or kyphoplasty). | <span class="study-source-link"><a href="?chapter=68#p1066">p. 1066</a></span> |
 | Opioids in chronic obstructive pulmonary disease (COPD) | COPD warrants cautious opioids, not withholding (monitor respiration/CO₂) | [p. 1062](?chapter=68#p1062) · 2025 |
 
 Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale, including which ones suit cognitive decline.

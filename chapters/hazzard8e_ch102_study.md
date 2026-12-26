@@ -12,7 +12,7 @@ Low back pain (LBP) is common in older adults and ranks second among physician v
 
 Back pain is associated with mobility impairment, dependence in **activities of daily living (ADLs)**, and poor self-rated health, and back symptoms account for much functional limitation, especially in women. Months of activity-restricting pain correlate with frailty markers. Affected patients show slower gait, worse chair stands, and slower foot tapping.
 
-Longitudinal recurrence and disability reflect both medical burden and psychological distress. Always evaluate multimorbidity, mental health, and other pain sites together.
+Whether back pain recurs and disables depends on both medical burden and psychological distress. Always evaluate multimorbidity, mental health, and other pain sites together.
 
 - **Recurrence risk factors:** Female sex, depression, arthritis, or two or more chronic conditions.
 - **Potential disability mediators:** Depression, anxiety, fear avoidance, and pain catastrophizing.
@@ -38,11 +38,11 @@ Systemic inflammatory causes include ankylosing spondylitis, psoriatic arthritis
 **Back pain duration and recovery timeline**
 
 ```flow
-Weeks 0–4 (acute low back pain; typically recurrent or episodic in older adults): start conservative care unless immediate red flags appear (p. 1630)
-Weeks 4–6 expected recovery milestone: osteoporotic vertebral or sacral compression fracture pain typically resolves in 4–6 wk (>20% sustain another fracture within 5 yr), and ~50% of sciatica in younger adults resolves within 6 wk, with abrupt older-adult sciatica behaving similarly (pp. 1631–1632)
-Pain persisting beyond 6 weeks (entering 4–12 wk subacute phase, >3 mo chronic) (pp. 1630, 1636)?
-yes: Treat duration >6 weeks as an American College of Radiology (ACR) red flag for possible systemic disease and re-evaluate for tumor, infection, or fracture (p. 1636)
-no: Recovery on expected benign timeline; focus on episodic recurrence and secondary osteoporotic fracture prevention (pp. 1630–1631)
+In the first 4 weeks back pain is called acute. Start conservative care unless there are red flags. In older adults the pain tends to come back or to come in episodes.
+Weeks 4 to 6, expected recovery: osteoporotic vertebral or sacral compression fracture pain usually resolves in this time. Over 20% of these patients have another fracture within 5 years. About half of sciatica in younger adults resolves within 6 weeks. Abrupt sciatica in older adults behaves similarly.
+Does the pain go on beyond 6 weeks, into the subacute phase (4 to 12 weeks) or the chronic phase (over 3 months)?
+yes: Pain of more than 6 weeks is a red flag of the American College of Radiology (ACR). Look again for a tumor, an infection or a fracture.
+no: Recovery is on the expected course. Prevent the next episode and the next osteoporotic fracture.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a>; WHO Chronic Primary Low Back Pain Guideline, 2023</p>
@@ -57,9 +57,9 @@ Visceral diseases refer progressive, nonpositional back pain while lumbar spine 
 - **Renal and urologic:** Nephrolithiasis, pyelonephritis, perinephric abscess, and prostatitis.
 - **Soft tissue:** Lumbar fat herniation.
 
-Spinal tumors increase with age, spanning multiple myeloma, metastases, lymphoma, spinal cord tumors, and retroperitoneal tumors. Suspect malignancy when **nonpositional pain worsens at night**, progresses over 4 weeks, and brings constitutional symptoms. Older patients often blame minor trauma for a pathological fracture, though atraumatic acute pain also raises concern. Early tumor pain stretches periosteum, whereas post-fracture pain reflects neural compression, radiculopathy, and micromotion instability.
+Spinal tumors increase with age, spanning multiple myeloma, metastases, lymphoma, spinal cord tumors, and retroperitoneal tumors. Suspect malignancy when **nonpositional pain worsens at night**, lasts more than 4 weeks and comes with constitutional symptoms. Older patients often blame minor trauma for a pathological fracture, though atraumatic acute pain also raises concern. Early tumor pain comes from stretched periosteum. After a pathological fracture, neural compression, radiculopathy and micromotion instability cause the pain.
 
-Vertebral osteomyelitis and septic discitis mimic disc disease with abrupt, positional pain and L4–L5 or L5–S1 deficits. **Unremitting pain unrelieved by rest** is typical, and back pain leads musculoskeletal complaints in infective endocarditis. Fever may be absent, so check for prosthetic valves, venous catheters, or intravenous (IV) drug use.
+Vertebral osteomyelitis and septic discitis mimic disc disease with abrupt, positional pain and L4–L5 or L5–S1 deficits. **Unremitting pain unrelieved by rest** is typical, and back pain is the most common musculoskeletal complaint in infective endocarditis. Fever may be absent, so check for prosthetic valves, venous catheters, or intravenous (IV) drug use.
 
 Once diagnosed, order magnetic resonance imaging (MRI) with and without contrast of the entire neural axis. Imaging all spinal segments excludes tandem noncontiguous infection. Draw 2 sets of blood cultures before any antibiotic<span class="study-source-link"> (IDSA, 2015)</span>. Withhold empiric antibiotics until the organism is identified, unless the patient is septic or has a neurologic deficit<span class="study-source-link"> (IDSA, 2015; Harrison 22e, p. 1062, 2025)</span>.
 
@@ -81,7 +81,7 @@ Sacral fracture pain usually resolves within 4 to 6 weeks. Obtain plain pelvic r
 
 ### Sciatica and spinal canal anatomy
 
-Sciatica causes unilateral leg pain below the gluteal fold, often to the ankle, or calf pseudoclaudication. About 50% of younger adults recover within 6 weeks, and abrupt older-adult sciatica behaves similarly. In contrast, gradual stenosis-related sciatica may persist longer.
+Sciatica is usually pain radiating down one leg below the gluteal fold. It may be incomplete, as in the calf pain of "pseudoclaudication" with lumbar spinal stenosis. About 50% of younger adults recover within 6 weeks, and abrupt older-adult sciatica behaves similarly. In contrast, gradual stenosis-related sciatica may persist longer.
 
 Lumbar spinal stenosis (LSS) narrows the central canal, lateral recesses, or neural foramina around the thecal sac. Congenital stenosis from shortened pedicles appears in the 30s to 50s. **Acquired stenosis** typically presents at age 50 years or older from spinal osteoarthritis (spondylosis).
 
@@ -226,8 +226,8 @@ Never diagnose back pain from imaging alone because degenerative findings are ub
 ```flow
 Rely on history, observation, and spine-hip exam; avoid routine imaging due to false positives (p. 1633)
 Any ACR red flag (age > 70, cancer, fever, steroid use, progressive deficit, or duration > 6 weeks) (p. 1636)?
-yes: Screen with CBC and ESR/CRP if tumor or infection suspected, plus targeted radiograph or urgent MRI/CT (p. 1635)
-no: Perform postural, L4–S1 motor, and hip exam: standing/walking leg pain eased by sitting or flexion suggests lumbar spinal stenosis (separate from vascular claudication via bicycle vs treadmill; confirm with MRI); lying-to-sitting pain favors mechanical pain; groin pain, limp, or limited internal rotation favors hip disease (pp. 1632, 1634, 1636)
+yes: Order a blood count and ESR or CRP if a tumor or infection is suspected. Add a targeted X-ray, or an urgent MRI or CT when a bone fragment may press on the canal or the foramina.
+no: Examine posture, L4 to S1 strength and the hip. Leg pain on standing or walking that sitting or flexion eases suggests lumbar spinal stenosis. Tell it from vascular claudication with bicycle and treadmill tests. Confirm it with MRI. Pain from lying to sitting favors mechanical pain. Groin pain, a limp or limited internal rotation favors hip disease.
 ```
 
 ```chart
@@ -281,13 +281,13 @@ Traditional acute fracture care pairs activity modification with individualized 
 
 **Avoid complete bed rest** and resume gait, core, and aquatic therapy, warning recovery can take several months. Bracing is rarely needed for osteoporotic fractures (though helpful in acute traumatic fractures), and prolonged bracing weakens core muscles and worsens disuse osteoporosis. Start antiresorptive therapy and treat secondary causes: hyperthyroidism, granulomatous disease, or infection. Counsel smoking cessation, limit alcohol intake, and implement fall prevention.
 
-Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics should suffice, with antiresorptive therapy to prevent future fractures. Vertebroplasty injects bone cement into a cleft, whereas kyphoplasty inflates a balloon before cementing. Nonrandomized vertebroplasty data showed brief relief with no 6-week or 12-month gain; compared with sham procedures it brings little pain relief, so do not offer it routinely<span class="study-source-link"> (American Society for Bone and Mineral Research, 2019; Bone Health and Osteoporosis Foundation, 2022)</span>. One small nonrandomized kyphoplasty study for pain over 1 year showed 1-year benefit, reserving augmentation for refractory pain.
+Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics should suffice, with antiresorptive therapy to prevent future fractures. Vertebroplasty injects bone cement into a cleft, whereas kyphoplasty inflates a balloon before cementing. Nonrandomized vertebroplasty data showed brief relief with no 6-week or 12-month gain; compared with sham procedures it brings little pain relief, so do not offer it routinely<span class="study-source-link"> (American Society for Bone and Mineral Research, 2019; Bone Health and Osteoporosis Foundation, 2022)</span>. A small nonrandomized study gave kyphoplasty to patients with pain for more than 1 year. At 1 year their pain scores had improved more. Keep augmentation for refractory pain.
 
 ### Lumbar spinal stenosis: conservative care and surgery
 
 Begin stenosis management with PT targeting **abdominal stabilization** and posture correction to reduce lumbar lordosis. Pair physical therapy with stretching, strengthening, aerobic exercise, and cautious analgesics. Epidural steroid injections (ESIs) have been used over 50 years, yet stenosis trial results vary. In 400 older adults, epidural steroid plus lidocaine gave minimal or no short-term gain over lidocaine alone.
 
-Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care: in the Spine Patient Outcomes Research Trial (SPORT; Hazzard prints average age in the 40s), surgery beat nonoperative care from 3 months to 2 years. In fact, the SPORT lumbar spinal stenosis cohorts averaged 65.5 years (randomized) and 63.9 years (observational; see Book quirks). However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
+Consider **surgical decompression** when moderate-to-severe neurogenic claudication persists despite full conservative care. In the Spine Patient Outcomes Research Trial (SPORT), surgery did better than nonoperative care from 3 months to 2 years. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
 
 Good preoperative self-reported health and **low cardiovascular comorbidity** were the strongest predictors of surgical success in one observational study. Obtain static and flexion-extension radiographs, MRI, and CT before surgery to exclude instability; without it, adding fusion to decompression brings more complications and no greater benefit<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>. Procedures include decompressive laminectomy with or without fusion, laminotomy, or interspinous devices, mostly done as outpatient surgery. Reported surgical complication rates range from 1.8% to 18%.
 
@@ -298,7 +298,7 @@ Good preoperative self-reported health and **low cardiovascular comorbidity** we
 
 Treat mechanical pain with isometric abdominal strengthening, knee-bent straight-back lifting, and brief corsets, avoiding extended bracing. Reserve spinal fusion for intractable pain with progressive deformity, dynamic instability, or pars interarticularis defects. Spontaneous sciatica usually resolves without prolonged bed rest; epidural steroids or delayed surgery are occasional options.
 
-NSAIDs offer little proof of superiority over simple analgesics despite high geriatric toxicity.
+There is little evidence that NSAIDs work better than simple analgesics, and they often cause complications in older people.
 
 > Current practice (not the book): Exam: opioids may help severe pain, and nortriptyline, desipramine, gabapentin or pregabalin may be added with caution. Now: for chronic low back pain, do not use opioids, tricyclics or anticonvulsants routinely. <span class="study-source-link">— World Health Organization, 2023</span>
 
@@ -316,7 +316,7 @@ NSAIDs offer little proof of superiority over simple analgesics despite high ger
 
 ### Prevention, multimorbidity, and therapeutic alliance
 
-Help patients recognize and modify movement triggers because back pain waxes and wanes. Modifiable risk factors include **depressive symptoms**, poor grip or hip strength, and high body mass index (BMI). Nonmodifiable female sex and multimorbidity also raise disabling pain risk.
+Help patients recognize and modify movement triggers because back pain waxes and wanes. Modifiable risk factors include **depressive symptoms**, poor grip or hip strength, and high body mass index (BMI). Female sex and multimorbidity, which cannot be changed, also raise the risk of disabling pain.
 
 Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depression and anxiety concurrently, and adapt exercise using family, attendants, and community programs. Build a **therapeutic alliance** around five clinical pillars.
 
@@ -329,10 +329,10 @@ Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depress
 **Back pain and stenosis management flow**
 
 ```flow
-Begin multimodal nonpharmacologic care and PT/OT (strengthening, balance, mobility aids), avoiding complete bed rest and long-term bracing to prevent muscle weakness and disuse osteoporosis (pp. 1637–1638)
+Begin with care without drugs: physical therapy and occupational therapy. Train strength and balance. Avoid complete bed rest. Long-term bracing weakens the muscles and the bones, so avoid it too.
 Acute osteoporotic vertebral compression fracture (p. 1638)?
-yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and secondary antiresorptive therapy; reserve vertebral augmentation for refractory pain (p. 1638)
-no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious analgesics, trigger modification, mood care, and a 5-element therapeutic alliance (epidural steroid trials show inconsistent results) -> if moderate-to-severe neurogenic claudication fails maximal conservative care, consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (pp. 1639–1640)
+yes: Give analgesics. Calcitonin for 2 to 4 weeks adds to the relief. Start antiresorptive treatment to prevent another fracture. Keep vertebral augmentation for severe pain that persists.
+no: In spinal stenosis or mechanical back pain, go on with physical therapy and careful analgesics. Work with the patient to avoid the movements that bring the pain, and treat a low mood. Epidural steroids gave little or no benefit in stenosis. When moderate to severe neurogenic claudication persists in spite of full conservative care, consider surgical decompression. It does best in patients in good health with little cardiovascular disease.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; Lurie et al., Spine 2015 (SPORT 8-year); Harrison 22e, p. 128; Försth et al., NEJM 2016; WHO Chronic Primary Low Back Pain Guideline, 2023</p>
@@ -356,31 +356,31 @@ no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious an
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Neurogenic vs vascular claudication | Neurogenic: variable distance, often eases 15 min to over hours (worse treadmill, eases bicycle); vascular: fixed distance, ≤10 min standing still (persists both) | [p. 1632](?chapter=102#p1632), [p. 1636](?chapter=102#p1636), Chapter 78 [p. 1209](?chapter=78#p1209), [p. 1210](?chapter=78#p1210) · 2026 |
+| Neurogenic versus vascular claudication | Neurogenic: walking distance varies, and relief often takes 15 minutes to hours. Worse on the treadmill, eased on the bicycle. Vascular: pain starts after a fairly fixed distance. It is gone within 10 minutes of stopping. It persists on both tests. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a>, <a href="?chapter=102#p1636">p. 1636</a>, Chapter 78 <a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2026</span> |
 | American College of Radiology (ACR) red-flag duration | >6 wk (2 wk of isolated pain alone is not a red flag) | [p. 1636](?chapter=102#p1636) · 2024 |
-| Symptomatic vertebral compression fractures (VCFs) | Only ~30%–40% symptomatic (slow mid/upper thoracic often asymptomatic) | [p. 1631](?chapter=102#p1631) · 2024 |
+| Symptomatic vertebral compression fractures (VCFs) | Only about 30% to 40% cause symptoms. Slow ones in the mid and upper thoracic spine are often silent. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> · <span class="exam-chip">2024</span> |
 | Asymptomatic lumbar magnetic resonance imaging (MRI) (>60 yr) | One study: 93% degenerative disc disease, 36% herniated nucleus pulposus, 21% spinal stenosis | [p. 1636](?chapter=102#p1636) · 2021 |
-| Asymptomatic lumbar MRI (all adults) | One study: 36% normal (52% bulge ≥1 level, 27% protrusion); another: 56% annular tears | [p. 1636](?chapter=102#p1636) · 2021 |
+| Asymptomatic lumbar MRI (all adults) | In one study only 36% were normal. Of those scanned, 52% had a disc bulge at one level or more, and 27% protrusions. Another study found annular tears in 56%. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2021</span> |
 | Low back pain (LBP) prevalence | 27%–86% across studies; Israeli study: 44% (age 70), 58% (age 77) | [p. 1629](?chapter=102#p1629) |
-| LBP duration classes | Acute <4 wk; subacute 4–12 wk; chronic >3 mo (some >6 mo); episodic | [p. 1630](?chapter=102#p1630) |
-| Spinal tumor pain | >4 wk, usually progressive and nocturnal, often nonpositional, constitutional symptoms | [p. 1630](?chapter=102#p1630), [p. 1631](?chapter=102#p1631) |
-| Spinal infection MRI | Contrast and noncontrast MRI of entire neural axis; rest-unrelieved pain | [p. 1631](?chapter=102#p1631) |
-| VCF recovery and refracture | Resolves in 4–6 wk; studies suggest >20% refracture within 5 yr | [p. 1631](?chapter=102#p1631) |
-| Sacral insufficiency fracture | Usually resolves in 4–6 wk; ~50% fall history; MRI or computed tomography (CT) if films negative | [p. 1631](?chapter=102#p1631) |
-| Sciatica natural history | 50% of younger adults resolve in 6 wk (stenosis-related may persist) | [p. 1632](?chapter=102#p1632) |
-| Lumbar spinal stenosis age and levels | Congenital 30s–50s; acquired ≥50 yr; most often L4–L5 (L5 root), then L3–L4, L5–S1 | [p. 1632](?chapter=102#p1632) |
+| LBP duration classes | Acute is under 4 weeks and subacute 4 to 12 weeks. Chronic is over 3 months, though some require over 6. It is usually recurrent or episodic. | <span class="study-source-link"><a href="?chapter=102#p1630">p. 1630</a></span> |
+| Spinal tumor pain | Usually gradual, progressive and worse at night. It lasts more than 4 weeks, with constitutional symptoms. It is often nonpositional. | <span class="study-source-link"><a href="?chapter=102#p1630">p. 1630</a>, <a href="?chapter=102#p1631">p. 1631</a></span> |
+| Spinal infection MRI | MRI with and without contrast of the entire neural axis. Pain is not relieved by rest. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| VCF recovery and refracture | Pain typically resolves in 4 to 6 weeks. Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| Sacral insufficiency fracture | Pain usually resolves in 4 to 6 weeks. About 50% had a preceding fall. If films are negative and suspicion is high, use MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| Sciatica natural history | Half of younger adults recover fully within 6 weeks. With stenosis it may last longer. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> |
+| Lumbar spinal stenosis age and levels | Congenital stenosis appears in the 30s to 50s. Acquired stenosis is typically seen at 50 years and older. Most often L4–L5 (L5 root), then L3–L4 and L5–S1. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> |
 | Disc herniation age decline | Less common after age 55 yr (nucleus pulposus loses water) | [p. 1633](?chapter=102#p1633) |
-| Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification ≥4 contiguous vertebrae; preserved discs; no apophyseal ankylosis | [p. 1633](?chapter=102#p1633) |
+| Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification along at least 4 contiguous vertebrae, with preserved discs and no apophyseal ankylosis. | <span class="study-source-link"><a href="?chapter=102#p1633">p. 1633</a></span> |
 | Normal supine passive hip motion | Abduction 40°, flexion >100°, external rotation 50°–60°, internal rotation 20° | [p. 1634](?chapter=102#p1634) |
-| Retropulsed bone emergency | Abrupt pain + new focal deficits (sensory loss, weakness, clonus) warrants urgent MRI or CT | [p. 1635](?chapter=102#p1635) |
-| Other ACR systemic red flags | Age >70 yr; significant or mild (>50 yr) trauma; fever, weight loss, cancer, immunosuppression (diabetes), progressive deficits, intravenous drug use | [p. 1636](?chapter=102#p1636) |
+| Retropulsed bone emergency | Abrupt back pain with new focal deficits (sensory loss, weakness, clonus) needs urgent MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1635">p. 1635</a></span> |
+| Other ACR systemic red flags | Age over 70. Significant trauma, or milder trauma over age 50. Fever, weight loss, cancer, immunosuppression (diabetes) or progressive deficits. Intravenous drug use. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> |
 | Asymptomatic lumbar MRI (>65 yr) | One study: 100% disc degeneration and desiccation, 83% bulge, 38% facet degeneration | [p. 1636](?chapter=102#p1636) |
-| Nonpharmacologic trial duration | Nearly all trials <6 mo (long-term efficacy inadequately defined) | [p. 1637](?chapter=102#p1637) |
+| Nonpharmacologic trial duration | Nearly all trials lasted under 6 months. Long-term efficacy is still unclear. | <span class="study-source-link"><a href="?chapter=102#p1637">p. 1637</a></span> |
 | Spinal manipulation trial exclusions | Studies often exclude stenosis, grade ≥2 spondylolisthesis, scoliosis >20°, osteoporosis, prior vertebral fracture, systemic, psychiatric, or cognitive illness | [p. 1637](?chapter=102#p1637), [p. 1638](?chapter=102#p1638) |
-| Acute VCF calcitonin and vertebroplasty | Calcitonin 2–4 wk may add acute analgesia; nonrandomized vertebroplasty: no 6-wk or 6–12-mo gain | [p. 1638](?chapter=102#p1638) |
-| Epidural steroid injection (stenosis) | Used >50 yr (for sciatica); 400-older-adult trial: minimal or no short-term gain vs lidocaine alone | [p. 1639](?chapter=102#p1639) |
-| Stenosis surgery outcomes | Spine Patient Outcomes Research Trial (SPORT): better 3 mo–2 yr, 52% crossover by 8 yr; Maine study: no gain >10 yr | [p. 1639](?chapter=102#p1639) |
-| Decompression complications | 1.8%–18% rate; best outcomes with good baseline health, low cardiovascular comorbidity | [p. 1639](?chapter=102#p1639) |
+| Acute VCF calcitonin and vertebroplasty | A 2 to 4 week course of calcitonin adds some acute pain relief. In a nonrandomized study, vertebroplasty gave no gain at 6 weeks or at 6 to 12 months. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a></span> |
+| Epidural steroid injection (stenosis) | Used for more than 50 years for sciatica. In 400 older adults, adding steroid to lidocaine gave minimal or no short-term gain. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
+| Stenosis surgery outcomes | In the Spine Patient Outcomes Research Trial (SPORT), surgery was better from 3 months to 2 years. By 8 years, 52% of the nonoperative group had had surgery. In the Maine study, the difference was no longer significant after 10 years. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
+| Decompression complications | Rates range from 1.8% to 18%. Outcomes are best with good self-reported health and low cardiovascular comorbidity. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1639</a> · <a href="?chapter=78#p1209">Hazzard Ch. 78, p. 1209</a> · <a href="?chapter=78#p1210">p. 1210</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7,mcq-9512d5398ddbd032e93d9aa1">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

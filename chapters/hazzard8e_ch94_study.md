@@ -31,7 +31,11 @@ Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations 
 - Autoimmune disorders
 - Mortality
 
-CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years). The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML. CHIP means such a mutation in at least 2% of alleles with normal blood counts; with a persistent unexplained cytopenia it becomes clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
+CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years).
+
+The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML.
+
+CHIP means such a mutation in at least 2% of alleles with normal blood counts; with a persistent unexplained cytopenia it becomes clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
 
 ```chart
 type: bar
@@ -211,13 +215,15 @@ Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV
 **Algorithm — tiered diagnostic workup of anemia in older adults (p. 1480)**
 
 ```flow
-Confirm anemia (hemoglobin <13 g/dL men, <12 g/dL women); do not attribute to normal aging alone (p. 1479) -> Tier 1 labs: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, B12, RBC folate, thyroid and liver tests (p. 1480)
-Underlying cause identified on Tier 1 testing (p. 1480)?
-yes: Treat iron, nutritional, renal, inflammatory, thyroid, or liver cause (p. 1480)
-no: Tier 2 labs: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis; mandatory bone marrow biopsy if MDS or leukemia suspected (p. 1480)
+Confirm the anemia: hemoglobin below 13 g/dL in men or below 12 g/dL in women. Do not blame normal aging -> Order the first tests: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, B12, RBC folate, thyroid and liver tests
+Do they show the cause?
+yes: Treat the cause: iron, vitamins, kidney, inflammation, thyroid or liver
+no: Order the second tests: EPO, copper, zinc, CRP, LDH, haptoglobin and serum electrophoresis. If you suspect MDS or leukemia, a bone marrow biopsy is mandatory
 ```
 
-**Iron deficiency** is a ferritin below 30 ng/mL, or below 100 ng/mL with TSAT below 20% in inflammation or chronic disease<span class="study-source-link"> (IMA, 2025)</span>. In men and postmenopausal women, look for the cause at once with imaging and endoscopy, to rule out malignancy or another serious source of bleeding<span class="study-source-link"> (Harrison 22e, p. 765, 2025)</span>. In anyone, investigate further, endoscopy included, when anemia does not respond to iron or hemoglobin falls quickly<span class="study-source-link"> (IMA, 2025)</span>.
+**Iron deficiency** is a ferritin below 30 ng/mL, or below 100 ng/mL with TSAT below 20% in inflammation or chronic disease<span class="study-source-link"> (IMA, 2025)</span>. In men and postmenopausal women, look for the cause at once with imaging and endoscopy, to rule out malignancy or another serious source of bleeding<span class="study-source-link"> (Harrison 22e, p. 765, 2025)</span>.
+
+In anyone, investigate further, endoscopy included, when anemia does not respond to iron or hemoglobin falls quickly<span class="study-source-link"> (IMA, 2025)</span>.
 
 **Pernicious anemia:** start with cobalamin injections, above all with severe anemia or neuropathy; large daily oral doses of cyanocobalamin are an alternative<span class="study-source-link"> (Harrison 22e, p. 789, 2025)</span>.
 
@@ -237,13 +243,19 @@ IV iron is effective when oral iron causes intolerance or fails. First check adh
 
 These findings indicate renal anemia rather than prosthetic-valve hemolysis. Clinically, confirm chronic kidney impairment and resolve acute infection before starting an ESA.
 
-Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete. Kidney Disease: Improving Global Outcomes (KDIGO) 2026 suggests starting iron in nondialysis CKD at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
+Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete.
+
+Kidney Disease: Improving Global Outcomes (KDIGO) 2026 suggests starting iron in nondialysis CKD at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
 
 In CKD, correct iron deficiency and other reversible causes before starting an ESA. Without dialysis, start it in most patients at hemoglobin 8.5–10.0 g/dL. On the drug, keep hemoglobin below 11.5 g/dL to avoid stroke and thrombosis<span class="study-source-link"> (KDIGO, 2026)</span>.
 
 ### Red-cell transfusion
 
-Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia. Always individualize transfusion targets: 8 g/dL is also accepted in orthopedic surgery or known cardiovascular disease, and 7.5 g/dL in cardiac surgery<span class="study-source-link"> (AABB, 2023)</span>. In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL adds transfusions without improving quality of life.
+Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia.
+
+Always individualize transfusion targets: 8 g/dL is also accepted in orthopedic surgery or known cardiovascular disease, and 7.5 g/dL in cardiac surgery<span class="study-source-link"> (AABB, 2023)</span>.
+
+In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL adds transfusions without improving quality of life.
 
 ```chart
 type: bar
@@ -330,8 +342,11 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | **Vitamin B12 and/or folate deficiency** | <1%–2% | Less common than IDA, but easily treatable and linked to neurologic deficits |
 
 - **Iron deficiency nuances:** Ham's prefers **"micronutrient deficiency"** over "nutritional deficiency," because acquired pathology—especially GI bleeding worsened by **aspirin, warfarin, and DOACs**, plus GI cancer, diverticulitis, and gastritis—usually drives IDA rather than low intake alone, and diet modification rarely corrects it. When upper and lower endoscopies are negative, small-bowel evaluation often identifies **small-bowel angiodysplasia**. Always consider IDA even without microcytosis.
-- **Vitamin B12 and folate nuances:** B12 deficiency may be rising with widespread **PPI** use and *Helicobacter pylori* infection, whereas classic pernicious anemia from atrophic gastritis is relatively rare. Folate deficiency is linked mainly to alcohol-related malnutrition, malabsorption (e.g., gastric bypass), and drugs (**methotrexate**, **anticonvulsants**). **Cognitive and neurologic deficits appear in mild B12 or folate deficiency**, whereas anemia develops only in moderate-to-severe deficiency—so testing may be warranted even without anemia.
-- **Anemia of chronic inflammation (ACI):** In addition to blunted EPO and hepcidin-driven functional iron deficiency, chronic inflammation accelerates **erythrophagocytosis** by splenic and hepatic macrophages, shortening RBC survival. Beyond classic causes (advanced cancer, infection, autoimmune disease), milder inflammation in **diabetes, heart failure, and obesity** can predispose to ACI. Anemia severity does not necessarily track disease severity, and **coexisting ACI and IDA** is more common than previously thought.
+- **Vitamin B12 and folate nuances:** B12 deficiency may be rising with widespread **PPI** use and *Helicobacter pylori* infection, whereas classic pernicious anemia from atrophic gastritis is relatively rare.
+- Folate deficiency is linked mainly to alcohol-related malnutrition, malabsorption (e.g., gastric bypass), and drugs (**methotrexate**, **anticonvulsants**).
+- **Cognitive and neurologic deficits appear in mild B12 or folate deficiency**, whereas anemia develops only in moderate-to-severe deficiency—so testing may be warranted even without anemia.
+- **Anemia of chronic inflammation (ACI):** In addition to blunted EPO and hepcidin-driven functional iron deficiency, chronic inflammation accelerates **erythrophagocytosis** by splenic and hepatic macrophages, shortening RBC survival.
+- Beyond classic causes (advanced cancer, infection, autoimmune disease), milder inflammation in **diabetes, heart failure, and obesity** can predispose to ACI. Anemia severity does not necessarily track disease severity, and **coexisting ACI and IDA** is more common than previously thought.
 - **CKD overlap:** Progression of anemia—or rising ESA dose requirements—in stable CKD warrants evaluation for concomitant causes, especially IDA.
 - **UAE mechanisms and clonal classification:** Contributing aging factors likely include declining **testosterone**, subclinical renal/EPO decline, low-grade occult inflammation, occult myelodysplasia, and shortened RBC survival. Blood or marrow myeloid-mutation testing reclassifies unexplained cytopenia with a mutation as **clonal cytopenia of unknown significance (CCUS)** and without a mutation as **idiopathic cytopenia of unknown significance (ICUS)**.
 
@@ -372,8 +387,10 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 ### Management
 
-- **Oral vs IV iron:** First-line oral therapy is approximately **50 mg elemental iron** once daily (e.g., ferrous sulfate 325 mg supplies 65 mg elemental iron) or every other day, which improves absorption and tolerance compared with traditional three-times-daily dosing. Use **IV iron** for severe anemia, impaired GI uptake, adherence barriers, or hospitalized patients, and prefer **IV iron in ACI** because high hepcidin blocks duodenal absorption.
-- **Confirming iron repletion and trial length:** Serum iron and TSAT rise rapidly after oral or IV iron without confirming clinical repletion; an increase in **reticulocyte hemoglobin** is the most meaningful marker of improved Hb synthesis in new RBCs. Run an iron or vitamin replacement trial for **3 months** and stop if ineffective despite adherence; low-dose maintenance iron may be needed for intermittent bleeding or poor absorption.
+- **Oral vs IV iron:** First-line oral therapy is approximately **50 mg elemental iron** once daily (e.g., ferrous sulfate 325 mg supplies 65 mg elemental iron) or every other day, which improves absorption and tolerance compared with traditional three-times-daily dosing.
+- Use **IV iron** for severe anemia, impaired GI uptake, adherence barriers, or hospitalized patients, and prefer **IV iron in ACI** because high hepcidin blocks duodenal absorption.
+- **Confirming iron repletion and trial length:** Serum iron and TSAT rise rapidly after oral or IV iron without confirming clinical repletion; an increase in **reticulocyte hemoglobin** is the most meaningful marker of improved Hb synthesis in new RBCs.
+- Run an iron or vitamin replacement trial for **3 months** and stop if ineffective despite adherence; low-dose maintenance iron may be needed for intermittent bleeding or poor absorption.
 - **Vitamin B12 replacement:** Oral **1,000 µg daily** is generally recommended; intranasal, IM, and SC formulations are also effective.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 416–417</p>
@@ -403,9 +420,13 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 **פענוח בדיקות ברזל במחלות כרוניות ודלקת.** בהנחיה הקלינית של ההסתדרות הרפואית בישראל (הר״י) מיוני 2025 לאבחון, מניעה וטיפול בחסר ברזל במבוגרים (מעל גיל 18, ללא נשים בהיריון), אנמיה מוגדרת כהמוגלובין מתחת ל־**13 גרם/ד״ל** בגברים ומתחת ל־**12 גרם/ד״ל** בנשים, ויש לפרש את ספירת הדם יחד עם **פריטין** ו**רוויית טרנספרין (TSAT)**.
 
-במצבי דלקת או מחלה כרונית (אי־ספיקת לב, אי־ספיקת כליות), **פריטין מתחת ל־100 נ״ג/מ״ל** (או מתחת ל־200 נ״ג/מ״ל בדיאליזה) עם `TSAT < 20%` מגדיר חסר ברזל אבסולוטי, ואילו **פריטין מעל 100 נ״ג/מ״ל** עם `TSAT < 20%` משקף **חסר ברזל פונקציונלי** (כליאת ברזל עקב עליית הפסידין). גם בחולה עם מחלת כליות כרונית יש לשלול דימום, דלקת, המוליזה ומחלת מח עצם לפני שמייחסים את האנמיה לחסר אריתרופואיטין. [הנחיית הר״י לחסר ברזל במבוגרים, יוני 2025, עמ׳ 6–7 ו־12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+במצבי דלקת או מחלה כרונית (אי־ספיקת לב, אי־ספיקת כליות), **פריטין מתחת ל־100 נ״ג/מ״ל** (או מתחת ל־200 נ״ג/מ״ל בדיאליזה) עם `TSAT < 20%` מגדיר חסר ברזל אבסולוטי, ואילו **פריטין מעל 100 נ״ג/מ״ל** עם `TSAT < 20%` משקף **חסר ברזל פונקציונלי** (כליאת ברזל עקב עליית הפסידין).
 
-**בחירת טיפול בברזל ובאריתרופואיטין בישראל.** ברזל פומי מתאים לרוב המטופלים (מינון יומי של לפחות **30 מ״ג** ועד **80 מ״ג** ברזל אלמנטלי): ההנחיה מבחינה בין **מלחי ברזל** (שניתן ליטול **אחת ליומיים לסירוגין**) לבין **ברזל סוכרוזומאלי** (שיש ליטול **פעם ביום**). ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**.
+גם בחולה עם מחלת כליות כרונית יש לשלול דימום, דלקת, המוליזה ומחלת מח עצם לפני שמייחסים את האנמיה לחסר אריתרופואיטין. [הנחיית הר״י לחסר ברזל במבוגרים, יוני 2025, עמ׳ 6–7 ו־12](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+
+**בחירת טיפול בברזל ובאריתרופואיטין בישראל.** ברזל פומי מתאים לרוב המטופלים (מינון יומי של לפחות **30 מ״ג** ועד **80 מ״ג** ברזל אלמנטלי): ההנחיה מבחינה בין **מלחי ברזל** (שניתן ליטול **אחת ליומיים לסירוגין**) לבין **ברזל סוכרוזומאלי** (שיש ליטול **פעם ביום**).
+
+ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**.
 
 במחלת כליות כרונית ההנחיה ממליצה ככלל **לא להתחיל טיפול באריתרופואיטין כאשר ההמוגלובין מעל 10.0 גרם/ד״ל**, תוך התאמה אינדיבידואלית לתסמינים ולסיכוני שבץ, יתר לחץ דם וממאירות. [הנחיית הר״י, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
 

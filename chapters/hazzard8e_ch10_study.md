@@ -2,7 +2,9 @@
 
 # Assessment of Decisional Capacity and Competencies
 
-Every clinician must be able to evaluate decision-making capacity for common clinical choices through a focused, accessible bedside interview rather than deferring automatically to cognitive screening scores, diagnoses, or courts. Capacity is task-specific and potentially time-limited, resting on four patient abilities—understanding, appreciation, reasoning, and expressing a choice—while respecting autonomy and invoking surrogate or assent-based shared decision making only when capacity is genuinely impaired.
+Every clinician must be able to evaluate decision-making capacity for common clinical choices through a focused, accessible bedside interview rather than deferring automatically to cognitive screening scores, diagnoses, or courts.
+
+Capacity is task-specific and potentially time-limited, resting on four patient abilities—understanding, appreciation, reasoning, and expressing a choice—while respecting autonomy and invoking surrogate or assent-based shared decision making only when capacity is genuinely impaired.
 
 ## Autonomy, paternalism, and the four elements of capacity
 
@@ -47,10 +49,10 @@ A narrow scope guides care without implying a broader loss of rights. Give patie
 **Algorithm — bedside assessment of decisional capacity (p. 151–155)**
 
 ```flow
-Remove hearing, vision, literacy, and language barriers, and disclose the specific options and outcomes plainly (p. 152, 154) -> Test understanding, appreciation, reasoning, and expressing a choice for this task (p. 151–152)
-All four elements intact and choice free of undue influence (p. 152–154)?
-yes: Respect patient autonomy, including informed refusal or voluntary waiver of consent (p. 151–152)
-no: Address reversible causes such as delirium, pain, or distress, and engage a surrogate if incapacity persists (p. 152, 154–155)
+Remove barriers of hearing, vision, reading and language. Explain the options and their outcomes in plain words -> Test the four elements for this task: understanding, appreciation, reasoning and expressing a choice
+Are all four intact, and is the choice free of undue influence?
+yes: Respect the choice, also an informed refusal or a voluntary waiver of consent
+no: Treat what is reversible, such as delirium, pain or distress. If incapacity persists, bring in a surrogate
 ```
 
 ### Reasoning, refusal, and waiver of consent
@@ -244,11 +246,11 @@ Combining surrogate informed consent with patient assent defines the assent-cons
 **Workflow — surrogate decision-making and assent-consent pathway (p. 153–155)**
 
 ```flow
-Identify task-specific incapacity and clarify whether impairment is transient such as delirium or recent stroke (p. 154–155) -> Postpone non-urgent decisions when safe, or engage a durable POA, informal surrogate, or temporary guardian for urgent care (p. 153, 155)
-Are the patient's prior wishes and long-held beliefs known (p. 153, 155)?
-yes: Apply substituted judgment to decide as the patient would have decided (p. 153, 155)
-no: Protect life or continued function during acute uncertainty, or apply objective best interests (p. 153, 155)
-Combine surrogate informed consent with patient assent to honor present comfort and cooperation (p. 155)
+The patient lacks capacity for this task. Is it passing, as in delirium or after a recent stroke? -> Put off a decision that is not urgent, when this is safe. For urgent care, turn to a durable POA, an informal surrogate or a temporary guardian
+Are the patient's earlier wishes and beliefs known?
+yes: Decide as the patient would have decided (substituted judgment)
+no: While things are unclear and acute, protect life and function. Otherwise decide by best interests
+The surrogate gives informed consent, and the patient gives assent, so that present comfort and cooperation are respected
 ```
 
 ### Treatment without consent and the Dying Patient Act
@@ -259,7 +261,9 @@ Israel's Patient's Rights Law permits treatment without consent in three specifi
 - Ethics committee override in grave danger expecting marked improvement and retroactive consent
 - Immediate emergencies, requiring 3 physicians for First-Schedule procedures, never for elective or next-day surgery
 
-Under the **Dying Patient Act 2005**, advance directives and Dying Patient proxies apply only in terminal illness. The responsible physician must certify an incurable condition with up to 6 months life expectancy. Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a committee ruling. The physician then decides while weighing an explicit declaration from a close person (*adam karov*).
+Under the **Dying Patient Act 2005**, advance directives and Dying Patient proxies apply only in terminal illness. The responsible physician must certify an incurable condition with up to 6 months life expectancy.
+
+Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a committee ruling. The physician then decides while weighing an explicit declaration from a close person (*adam karov*).
 
 An *adam karov* is a devoted relative or close friend with ongoing contact with the patient. Their declaration states the patient's wish not to prolong life.
 
@@ -293,13 +297,19 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 לפי סעיף **2** לחוק הכשרות המשפטית והאפוטרופסות, כל אדם כשר לפעולות משפטיות אלא אם נשללה או הוגבלה כשרותו בחוק או בפסק דין. בחוק זכויות החולה (סעיף **14א(א)(2)**) מוגדר מטופל שאינו מסוגל להבין בענייניו הרפואיים כמי שאינו מסוגל להבין בענייניו הרפואיים, לקבל החלטות בקשר אליהם ולתת הסכמה מדעת גם בהינתן התאמות נגישות לפי חוק שוויון זכויות לאנשים עם מוגבלות, תשנ״ח–1998.
 
-**ייפוי כוח מתמשך** מאפשר לכל בגיר (**בן 18 ומעלה**) כשיר למנות מראש מיופה כוח אחד או יותר לענייניו האישיים (כולל בריאות), הרכושיים או הרפואיים כאשר לא יהיה עוד **"מסוגל להבין בדבר"** (סעיפים 32א–32ב). **ייפוי כוח מתמשך מלא** (אישי או רכושי) **חייב להיחתם בפני עורך דין שעבר הכשרה ייעודית** ואין לו עניין אישי, תוך מתן הסבר בלשון פשוטה **בלא נוכחות מיופה הכוח** והפניה לחוות דעת מומחה בספק (סעיפים 32יג(ד), 32יד).
+**ייפוי כוח מתמשך** מאפשר לכל בגיר (**בן 18 ומעלה**) כשיר למנות מראש מיופה כוח אחד או יותר לענייניו האישיים (כולל בריאות), הרכושיים או הרפואיים כאשר לא יהיה עוד **"מסוגל להבין בדבר"** (סעיפים 32א–32ב).
+
+**ייפוי כוח מתמשך מלא** (אישי או רכושי) **חייב להיחתם בפני עורך דין שעבר הכשרה ייעודית** ואין לו עניין אישי, תוך מתן הסבר בלשון פשוטה **בלא נוכחות מיופה הכוח** והפניה לחוות דעת מומחה בספק (סעיפים 32יג(ד), 32יד).
 
 **ייפוי כוח רפואי בלבד** (טופס ד׳, סעיף 32טו) יכול להיחתם בפני **עורך דין** (גם ללא הכשרה מיוחדת) או בפני **רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/אחות מוסמכים**, וחל גם על בדיקה וטיפול פסיכיאטריים בקהילה ועל קבלת מידע לגבי אשפוז פסיכיאטרי אלא אם נקבע אחרת.
 
-מיופה הכוח חייב להיות בן **18 ומעלה**, ללא אפוטרופוס או ייפוי כוח מתמשך פעיל בעניינו, שאינו נותן לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, אינו מספק לו מגורים בתשלום (אלא אם הוא קרוב) ואינו עורך המסמך, והוא רשאי לייצג **עד 3 ממנים לכל היותר** שאינם קרוביו (סעיף 32ג). **הפקדה אצל האפוטרופוס הכללי** היא תנאי מוקדם לכניסה לתוקף; ייפוי כוח רפואי שלא הופקד תקף **לשנה אחת** בלבד (ואם הופעל במהלכה, נשאר בתוקף) (סעיף 32יז).
+מיופה הכוח חייב להיות בן **18 ומעלה**, ללא אפוטרופוס או ייפוי כוח מתמשך פעיל בעניינו, שאינו נותן לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, אינו מספק לו מגורים בתשלום (אלא אם הוא קרוב) ואינו עורך המסמך, והוא רשאי לייצג **עד 3 ממנים לכל היותר** שאינם קרוביו (סעיף 32ג).
 
-**כניסה לתוקף, שמירת כשרות ועדכוני 2024–2026.** ייפוי הכוח נכנס לתוקף כשהממנה חדל להבין בעניין הספציפי, לאחר שמיופה הכוח מיידע את הממנה והמיודעים (וכן קרוב או מנהל מעון אם גר שם) ומגיש הצהרה לאפוטרופוס הכללי; בהעדר מנגנון שנקבע מראש (לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח), נדרשת **חוות דעת מומחה** (סעיף 32יט). נדרשת אי־יכולת ממשית לאחר הנגשה (כגון דליריום חריף באלח־דם או באי־ספיקת כליות), ולא ליקוי שמיעה ללא מכשיר, גיל מבוגר, ליווי משפחתי או אבחנת ממאירות כשלעצמם.
+**הפקדה אצל האפוטרופוס הכללי** היא תנאי מוקדם לכניסה לתוקף; ייפוי כוח רפואי שלא הופקד תקף **לשנה אחת** בלבד (ואם הופעל במהלכה, נשאר בתוקף) (סעיף 32יז).
+
+**כניסה לתוקף, שמירת כשרות ועדכוני 2024–2026.** ייפוי הכוח נכנס לתוקף כשהממנה חדל להבין בעניין הספציפי, לאחר שמיופה הכוח מיידע את הממנה והמיודעים (וכן קרוב או מנהל מעון אם גר שם) ומגיש הצהרה לאפוטרופוס הכללי; בהעדר מנגנון שנקבע מראש (לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח), נדרשת **חוות דעת מומחה** (סעיף 32יט).
+
+נדרשת אי־יכולת ממשית לאחר הנגשה (כגון דליריום חריף באלח־דם או באי־ספיקת כליות), ולא ליקוי שמיעה ללא מכשיר, גיל מבוגר, ליווי משפחתי או אבחנת ממאירות כשלעצמם.
 
 כניסה לתוקף **אינה שוללת כשלעצמה את הכשרות המשפטית** (סעיף 32כ), ואם הכשירות שבה המטופל מחליט בעצמו; כל עוד לא הופעל נשלחת **תזכורת אחת ל־3 שנים** (סעיף 32כא(ב)).
 
@@ -307,9 +317,13 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 ב**תיקון 24 (תשפ״ו–2026, ס״ח 3486, עמ׳ 230, התקבל 14.01.2026 ופורסם 18.01.2026 ללא סעיף תחילה נדחה)** נוספו **סעיף 47א** (המסמיך אפוטרופוס לפתוח או לנהל חשבון תשלום ולהשתמש באמצעי תשלום, שיקים והרשאות חיוב כולל מקוונות, ואוסר על נותן שירותי תשלום לסרב או להתנות בתנאים בלתי סבירים רק בשל האפוטרופסות) ו**סעיף 32ו(ה1)**, המחיל את הוראות סעיף 47א גם על **מיופה כוח מתמשך**.
 
-**הפעלה דחופה בבית חולים ואבחנה מחוק החולה הנוטה למות.** בדרך המלך מתקבל אישור האפוטרופוס הכללי **בדרך כלל בתוך 3 ימי עסקים**. במקרים **דחופים וחריגים** שבהם הטיפול אינו סובל דיחוי, הרופאים המטפלים מתרשמים שהמטופל אינו מסוגל לתת הסכמה מדעת וההפעלה תואמת את רצונו בייפוי הכוח, רשאי בית החולים לקבל את הסכמת מיופה הכוח לפני האישור הרשמי בתנאי שהציג את ייפוי הכוח והתחייב לפעול בהקדם (ובמינוי משותף — הסכמה והתחייבות של **כל מיופי הכוח**), העותק וההתחייבות מתועדים ברשומה ובית החולים מסייע באישורים רפואיים; **לאחר 5 ימים** חובה לצרף את אישור האפוטרופוס הכללי או לתעד סיבת עיכוב (הנחיה משותפת 07.08.2023).
+**הפעלה דחופה בבית חולים ואבחנה מחוק החולה הנוטה למות.** בדרך המלך מתקבל אישור האפוטרופוס הכללי **בדרך כלל בתוך 3 ימי עסקים**.
 
-מיופה כוח מתמשך **אינו מוסמך** לפעול לפי חוק החולה הנוטה למות, תשס״ו–2005 (סעיף 32ו(ב)(5)). במצב חריף שאינו מוגדר כחולה נוטה למות (כגון טרכאוסטומיה בטיפול נמרץ באלח־דם או קטיעת רגל איסכמית בדמנציה בינונית) מפעילים ייפוי כוח מתמשך/רפואי, ולא מסמכי חוק החולה הנוטה למות (המופעלים רק לאחר קביעת מחלה חשוכת מרפא ותוחלת חיים של **עד 6 חודשים**; אדם בריא וכשיר יכול לחתום עליהם מראש, וחזקת הכשרות בחוק זה היא מגיל 17, סעיף 6).
+במקרים **דחופים וחריגים** שבהם הטיפול אינו סובל דיחוי, הרופאים המטפלים מתרשמים שהמטופל אינו מסוגל לתת הסכמה מדעת וההפעלה תואמת את רצונו בייפוי הכוח, רשאי בית החולים לקבל את הסכמת מיופה הכוח לפני האישור הרשמי בתנאי שהציג את ייפוי הכוח והתחייב לפעול בהקדם (ובמינוי משותף — הסכמה והתחייבות של **כל מיופי הכוח**), העותק וההתחייבות מתועדים ברשומה ובית החולים מסייע באישורים רפואיים; **לאחר 5 ימים** חובה לצרף את אישור האפוטרופוס הכללי או לתעד סיבת עיכוב (הנחיה משותפת 07.08.2023).
+
+מיופה כוח מתמשך **אינו מוסמך** לפעול לפי חוק החולה הנוטה למות, תשס״ו–2005 (סעיף 32ו(ב)(5)).
+
+במצב חריף שאינו מוגדר כחולה נוטה למות (כגון טרכאוסטומיה בטיפול נמרץ באלח־דם או קטיעת רגל איסכמית בדמנציה בינונית) מפעילים ייפוי כוח מתמשך/רפואי, ולא מסמכי חוק החולה הנוטה למות (המופעלים רק לאחר קביעת מחלה חשוכת מרפא ותוחלת חיים של **עד 6 חודשים**; אדם בריא וכשיר יכול לחתום עליהם מראש, וחזקת הכשרות בחוק זה היא מגיל 17, סעיף 6).
 
 ### הסכמה מדעת, מקבל החלטות זמני, טיפול חירום ואפוטרופסות מידתית
 
@@ -319,7 +333,9 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 סעיף **15** מתיר טיפול ללא הסכמה בשלושה מצבים בלבד: (**15(1)**) טיפול **שאינו** בתוספת הראשונה כשאין אפשרות להסכמה, אין התנגדות ידועה ולא ניתן להשיג נציג; (**15(2)**) **אישור ועדת אתיקה** בסכנה חמורה בניגוד לרצון מטופל שקיבל מידע, צפוי שיפור ניכר ויש יסוד להסכמה למפרע; (**15(3)**) **מצב חירום רפואי** (סכנה מיידית לחיים או לנכות קשה בלתי הפיכה) — טיפול דחוף ללא הסכמה, ובטיפולי התוספת הראשונה בהסכמת **3 רופאים** אלא אם נסיבות החירום אינן מאפשרות (אינו חל על פעולה אלקטיבית או מתוכננת למחרת).
 
-**מקבל החלטות זמני לעניינים רפואיים — תיקון 16 (15.01.2024, סעיפים 14א–14ג; חוזר 15.02.2024).** חלופה מוסדית מהירה לפנייה לבית משפט לטיפול רפואי דחוף (**שאינו חירום רפואי ואינו אשפוז פסיכיאטרי**) בבגיר שאינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות, כשאין אפוטרופוס או ייפוי כוח רפואי/מתמשך פעיל. אם הופקד ייפוי כוח שטרם הופעל או הנחיות מקדימות לאפוטרופסות לפי סעיף **35א**, האישור ניתן **תחילה לאדם הנקוב בהם** (סעיף 14ב(ה)).
+**מקבל החלטות זמני לעניינים רפואיים — תיקון 16 (15.01.2024, סעיפים 14א–14ג; חוזר 15.02.2024).** חלופה מוסדית מהירה לפנייה לבית משפט לטיפול רפואי דחוף (**שאינו חירום רפואי ואינו אשפוז פסיכיאטרי**) בבגיר שאינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות, כשאין אפוטרופוס או ייפוי כוח רפואי/מתמשך פעיל.
+
+אם הופקד ייפוי כוח שטרם הופעל או הנחיות מקדימות לאפוטרופסות לפי סעיף **35א**, האישור ניתן **תחילה לאדם הנקוב בהם** (סעיף 14ב(ה)).
 
 סדר הקדימויות המשפחתי (סעיף 14ב(א)–(ד)): (1) **בן/בת זוג**, (2) **ילד בגיר**, (3) **הורה**, (4) **אח/אחות בגירים**; נדרשת הסכמה באותו מדרג ולסטייה מהסדר, ו**לא יינתן אישור אם המטופל מתנגד או יש מחלוקת במשפחה** (ואז פונים לבית המשפט).
 
@@ -327,13 +343,17 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 הודעה של המטופל, בן משפחה מנוי או היועץ המשפטי לממשלה על כוונה לפנות לבית המשפט **משהה ל־24 שעות**; הגשת בקשת אפוטרופסות, מינוי אפוטרופוס או כניסת ייפוי כוח מתמשך לתוקף **מפקיעים מיד** את האישור (סעיפים 14א(ז), 14ב(ו), 14ג).
 
-**עקרון המידתיות באפוטרופסות וחוזר 10/2006.** לפי סעיף **33א**, בית המשפט **לא ימנה אפוטרופוס** לבגיר אלא אם בלעדיו עלולים להיפגע זכויות או צרכים, לא הופקד ייפוי כוח מתמשך באותם עניינים, ולא ניתן להשיג את המטרה בדרך מגבילה פחות (לרבות **תומך בקבלת החלטות** לפי סעיף **67ב**); יש לצמצם היקף ומשך ולכבד הנחיות מקדימות לפי סעיף **35א**. אין לפנות לאפוטרופסות דחופה רק לסירוב לטיפול מאריך חיים כשחלים מנגנוני חוק החולה הנוטה למות.
+**עקרון המידתיות באפוטרופסות וחוזר 10/2006.** לפי סעיף **33א**, בית המשפט **לא ימנה אפוטרופוס** לבגיר אלא אם בלעדיו עלולים להיפגע זכויות או צרכים, לא הופקד ייפוי כוח מתמשך באותם עניינים, ולא ניתן להשיג את המטרה בדרך מגבילה פחות (לרבות **תומך בקבלת החלטות** לפי סעיף **67ב**); יש לצמצם היקף ומשך ולכבד הנחיות מקדימות לפי סעיף **35א**.
+
+אין לפנות לאפוטרופסות דחופה רק לסירוב לטיפול מאריך חיים כשחלים מנגנוני חוק החולה הנוטה למות.
 
 באשפוז ממושך (חוזר **10/2006**), העו״ס מרכז את התיק (תעודת מומחה, דוח סוציאלי, הסכמות ותצהיר; בהעדר משפחה פונים לבא־כוח היועץ המשפטי לממשלה במשרד הרווחה); תעודת המומחה נערכת בידי **מומחה בגריאטריה, בפסיכיאטריה, בנוירולוגיה, ברפואת משפחה או ברפואה פנימית** בעברית פשוטה וברורה (אבחנה באנגלית ובעברית), כולל בדיקה קוגניטיבית והתנהגותית, דחיפות, תובנה ומשך מומלץ (חוזר 15.02.2024 מציין שהסדר מקבל ההחלטות הזמני יוטמע בעדכון חוזר 10/2006).
 
 ### תמיכה בקבלת החלטות (סעיף 67ב ותקנות תשפ״ד–2024)
 
-בית המשפט לענייני משפחה רשאי למנות בצו **תומך בקבלת החלטות** לבגיר **המסוגל לקבל החלטות בעצמו עם תמיכה** — חלופה המשמרת עצמאות וכשרות משפטית מלאה (סעיף 67ב(ד); ראו גם [פרק 7](?chapter=7s) ו[שירות משרד המשפטים](https://www.gov.il/he/service/supported_decision_making)). התומך רשאי לקבל מידע מכל גוף (כולל מוסדות רפואיים), להסביר חלופות וסיכונים בשפה פשוטה, להציע פנייה לבעל מקצוע, ללוות לפגישות וטיפולים (בכפוף לסעיף **6א** לחוק זכויות החולה), ולסייע בביטוי רצון האדם (סעיף 67ב(א)–(ב); תקנה 10).
+בית המשפט לענייני משפחה רשאי למנות בצו **תומך בקבלת החלטות** לבגיר **המסוגל לקבל החלטות בעצמו עם תמיכה** — חלופה המשמרת עצמאות וכשרות משפטית מלאה (סעיף 67ב(ד); ראו גם [פרק 7](?chapter=7s) ו[שירות משרד המשפטים](https://www.gov.il/he/service/supported_decision_making)).
+
+התומך רשאי לקבל מידע מכל גוף (כולל מוסדות רפואיים), להסביר חלופות וסיכונים בשפה פשוטה, להציע פנייה לבעל מקצוע, ללוות לפגישות וטיפולים (בכפוף לסעיף **6א** לחוק זכויות החולה), ולסייע בביטוי רצון האדם (סעיף 67ב(א)–(ב); תקנה 10).
 
 **הקו האדום המוחלט (סעיף 67ב(ג)):** **התומך לעולם אינו מקבל החלטות במקום האדם** — אינו רשאי לחתום על הסכמה לניתוח, על הנחיות רפואיות מקדימות או לנהל חשבון בנק באופן כללי; מימוש פעולה קונקרטית להחלטה שהאדם כבר קיבל מותר רק בבקשה מפורשת ובייפוי כוח מתועד לפי חוק השליחות לאותו עניין (תקנות 10(ב)(7), 11–12).
 

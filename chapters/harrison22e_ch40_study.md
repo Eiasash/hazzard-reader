@@ -68,9 +68,9 @@ Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classicall
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Peak intrathoracic pressure during cough | Up to 300 mmHg | p. 272 |
-| Cough duration classification | Acute <3 wk; subacute 3–8 wk; chronic >8 wk | p. 272 |
+| Cough duration classification | Acute cough lasts less than 3 weeks. Subacute cough lasts 3–8 weeks. Chronic cough lasts more than 8 weeks. | <span class="study-source-link">p. 272</span> |
 | Postbronchitic cough duration | >2 months following respiratory infection | p. 272 |
-| ACE inhibitor–induced cough incidence & washout trial | 5–30% (not dose-dependent); 1-month trial off drug | p. 273 |
+| ACE inhibitor–induced cough incidence & washout trial | It occurs in 5–30% of patients and is not dose-dependent. No improvement after 1 month off the drug argues strongly against it. | <span class="study-source-link">p. 273</span> |
 | Eosinophilic bronchitis sputum diagnostic threshold | >3% sputum eosinophils (without obstruction/hyperresponsiveness) | p. 273 |
 | Esophageal pH probe monitoring duration for GERD cough | 24 h | p. 273 |
 

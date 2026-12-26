@@ -142,7 +142,7 @@ Most patients with AKI are **older than 65 years**. Preexisting CKD, polypharmac
 
 Care setting shapes the likely cause. Inpatient AKI usually reflects acute illness causing acute interstitial nephritis (AIN) or acute tubular necrosis (ATN). Outpatient geriatric AKI more often stems from urinary obstruction and polypharmacy. Older patients with AKI on CKD more often have ischemic heart disease and recover less reliably.
 
-### Anatomic classification and exam traps
+### Where the lesion sits
 
 Localizing AKI into prerenal, intrinsic, and postrenal mechanisms directs urgent therapy. It also prevents common classification traps on exams.
 
@@ -216,13 +216,13 @@ Discuss dialysis goals early in severe AKI. Older adults starting dialysis in an
 **Acute kidney injury evaluation and management**
 
 ```flow
-Rapid creatinine rise: compare prior values, volume status, and urine output (p. 1283)
+Creatinine has risen quickly: compare it with earlier values, and check volume and urine output.
 Bladder distention or outlet obstruction suspected?
-yes: place bladder catheter or relieve ureteral block with stent or nephrostomy (p. 1283)
-no: check renal ultrasound, Doppler, and urinalysis for ATN casts or cells (p. 1283)
+yes: Place a bladder catheter, or relieve a ureteral block with a stent or a nephrostomy.
+no: Order a renal ultrasound, a Doppler and a urinalysis, to look for tubular casts or cells.
 Prerenal volume depletion present?
-yes: give isotonic fluids while monitoring respiratory status and urine output (p. 1283)
-no: monitor volume and electrolytes; dialyze for refractory overload, hyperkalemia, acidosis, or uremia (p. 1283)
+yes: Give isotonic fluids, and watch the breathing and the urine output.
+no: Follow volume and electrolytes. Dialyze for overload, hyperkalemia or acidosis that does not yield to drugs, or for uremia.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard p. 1280–1283</a>, <a href="?chapter=83#book-table-83-1">Table 83-1</a></p>
@@ -472,10 +472,10 @@ Conduct advance care planning in **CKD stages 4 to 5**, reviewing options, progn
 **Dialysis initiation, trial, and withdrawal flow**
 
 ```flow
-eGFR below 20 mL/min/1.73 m²: begin shared dialysis vs conservative care talks, document advance directives and surrogate in stages 4–5, and defer early dialysis if asymptomatic at GFR 10–15 (no benefit over starting at GFR 7) (pp. 1280, 1291, 1297)
-Symptomatic uremia develops: does the patient choose dialysis (or a time-limited trial when uremic delirium vs progressive dementia is uncertain) rather than conservative care (pp. 1291, 1294, 1296)?
-yes: Start dialysis (uremia takes 3–4 weeks to clear in a time-limited trial) -> if the patient later requests stopping dialysis, exclude depression and remediable burdens before honoring refusal (pp. 1291, 1296)
-no: Deliver comprehensive conservative kidney care with symptom relief and palliative support; nutritional therapy may add 6 to 12 dialysis-free months (p. 1294)
+When eGFR falls below 20 mL/min/1.73 m2, start to talk about dialysis or conservative care. Without symptoms, starting dialysis early, at a GFR of 10 to 15, brings no significant benefit over starting at 7. Put the advance directives in writing, with the family or surrogate.
+Uremic symptoms appear. Does the patient choose dialysis, or a trial of it?
+yes: Start dialysis. Uremic symptoms may take 3 to 4 weeks to clear. If the patient later asks to stop, first exclude depression and burdens that can be eased.
+no: Give full conservative kidney care, with relief of symptoms and palliative support. A diet can add 6 to 12 months without dialysis.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; DermNet, Asteatotic eczema, 2014</p>
@@ -495,26 +495,37 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Alendronate cutoff | Estimated glomerular filtration rate (eGFR) <35 mL/min | [Ch. 51, p. 774](?chapter=51#p774) · 2025 |
-| Adult nephrotic syndrome | Diabetic nephropathy may lead clinically; older biopsies (~60%): membranous 30%–40%, minimal change ~15% (>50 y peak), amyloidosis ~10% (most often primary) | [p. 1285](?chapter=83#p1285) · 2024 |
-| Nonsteroidal anti-inflammatory drug (NSAID) acute kidney injury (AKI) risk (>65 y) | Doubles (2×) AKI risk | [p. 1282](?chapter=83#p1282) · 2022 |
-| Urgent AKI dialysis | Refractory overload, hyperkalemia, acidosis, or uremia — indications, not a creatinine number | [p. 1283](?chapter=83#p1283) · 2021 |
-| Chronic kidney disease (CKD) | >3 mo: eGFR <60 mL/min/1.73 m², albumin-to-creatinine ratio (ACR) >30 mg/g, or damage markers; symptoms usually <~15–20; even <30% eGFR drop in 2 y associated with end-stage kidney disease (ESKD) or death | [p. 1278](?chapter=83#p1278) |
+| Alendronate in kidney disease | Do not give it when the estimated glomerular filtration rate (eGFR) is below 35 mL/min. | <span class="study-source-link"><a href="?chapter=51#p774">Ch. 51, p. 774</a></span> · <span class="exam-chip">2025</span> |
+| Nephrotic syndrome in older adults | Diabetic nephropathy may be the commonest cause in the clinic. On biopsy, membranous nephropathy is found in 30% to 40% and minimal change disease in about 15%. About 10% have amyloidosis, mostly of the primary type. | <span class="study-source-link"><a href="?chapter=83#p1285">p. 1285</a></span> · <span class="exam-chip">2024</span> |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | After age 65 they double the risk of acute kidney injury (AKI). | <span class="study-source-link"><a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2022</span> |
+| When to start dialysis in AKI | For overload, hyperkalemia or acidosis that threatens life and does not yield to drugs, and for uremic symptoms. The creatinine number does not decide. | <span class="study-source-link"><a href="?chapter=83#p1283">p. 1283</a></span> · <span class="exam-chip">2021</span> |
+| Chronic kidney disease (CKD) | An eGFR below 60 mL/min/1.73 m2, an albumin-to-creatinine ratio above 30 mg/g, or another marker of damage. It must last more than 3 months. Symptoms usually begin only below 15 to 20 mL/min/1.73 m2. Even a fall in eGFR of less than 30% over 2 years goes with more kidney failure and death. | <span class="study-source-link"><a href="?chapter=83#p1278">p. 1278</a></span> |
 | CKD stages (G1–G5, A1–A3) | G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1.73 m²; A1 <30, A2 30–300, A3 >300 mg/g | [p. 1279](?chapter=83#p1279) |
-| CKD prevalence & referral | ~10%–13% estimated (adults in North America, Europe, Asia); historical untreated loss ~7–10 mL/min/y; refer eGFR <30 mL/min/1.73 m² | [p. 1290](?chapter=83#p1290) |
-| Planning, ACP & metformin | Discuss dialysis below eGFR ~20 mL/min/1.73 m²; advance care planning (ACP) stages 4–5; stop metformin eGFR <30 mL/min/1.73 m² | [p. 1280](?chapter=83#p1280), [p. 1297](?chapter=83#p1297), [Ch. 99, p. 1577](?chapter=99#p1577) |
-| CKD blood pressure (BP), statins & protein | 120–130/<90 mm Hg (avoid an angiotensin-converting enzyme inhibitor plus an angiotensin receptor blocker). Statin if eGFR <60 mL/min/1.73 m². Stages 4–5: 0.5–0.6 or 0.3–0.4 g/kg/day may slow ESKD. Now: 0.8 g/kg/day in G3–G5 | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a>, <a href="?chapter=83#p1280">p. 1280</a>; KDIGO 2024</span> |
-| AKI urine & mild rise | Nonoliguric >400 mL/day (better), oliguric 100–400, anuric <100; most >65 y; even <50% creatinine rise associated with higher CKD risk | [p. 1280](?chapter=83#p1280) |
-| Immunoglobulin A (IgA) nephropathy | ~30%–40% ESKD in 20 y; ESKD incidence almost 2× higher >50 y | [p. 1283](?chapter=83#p1283) |
-| Postinfectious glomerulonephritis | 10–14 days post-infection; >70% low complement; ~50% dialysis; ~20% complete recovery, ~50% persistent, ~30% ESKD | [p. 1283](?chapter=83#p1283) |
-| Nephrotic & diabetic kidney | Proteinuria >3 g/day; sodium <2 g/day; diabetic ~30% (eGFR <45 mL/min/1.73 m² often faster, BP <130/80 mm Hg, biopsy <5 y onset) | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) |
-| Acute interstitial nephritis | 80% of older patients achieve partial or complete recovery within 6 mo (studies). Fractional excretion of sodium (FENa) >1% may occur. Steroids improve outcomes if started ≤14 days after first symptoms | [[p. 1287](?chapter=83#p1287)] |
-| Renovascular clues & duplex | 2%–3% hypertension (up to 40% refractory); ~90% atherosclerosis; onset >50 y; pulmonary edema 23% (some series); proteinuria <1 g/day; duplex low-to-mid 90% | [p. 1287](?chapter=83#p1287), [p. 1288](?chapter=83#p1288) |
-| Renovascular repair & CORAL | Renin ratio ≥1.5; up to 50% progress (up to 5%/y); CORAL (Cardiovascular Outcomes in Renal Atherosclerotic Lesions) trial: no stent benefit; bilateral surgery helps 75%–89% (unless creatinine >4 mg/dL [354 µmol/L]); occlusion >9 cm (nearly half >20% drop if creatinine <3 mg/dL [265 µmol/L]) | [p. 1289](?chapter=83#p1289) |
-| Dialysis start, hemodialysis & trial | Early (glomerular filtration rate [GFR] 10–15 vs 7 mL/min/1.73 m²) no benefit; hemodialysis 3×/wk (~4 h), fistula ~3 mo; trial 4–6 wk (uremia clears 3–4 wk) | [p. 1291](?chapter=83#p1291), [p. 1292](?chapter=83#p1292), [p. 1293](?chapter=83#p1293) |
-| Diet, anemia, iron & cardiovascular | Diet may add 6–12 mo; anemia ~GFR 35 mL/min, hemoglobin ~11.5 g/dL (115 g/L); intravenous iron ferritin <500 ng/mL or iron saturation <30%; dialysis cardiovascular death 10–100× | [p. 1294](?chapter=83#p1294) |
-| PTH & malnutrition B6 | Parathyroid hormone (PTH) can rise at GFR ~40 mL/min; pyridoxine 50 mg/day may help | [p. 1295](?chapter=83#p1295) |
-| Pruritus, survival & stopping | Pruritus up to 40%; 1-y survival 54% (≥80 y), 87% nursing-home decline/death; surprise question 6 mo; up to 1/3 stop yearly | [p. 1296](?chapter=83#p1296) |
+| How common CKD is, and when to refer | About 10% to 13% of adults in North America, Europe and Asia have it. Untreated, about 7 to 10 mL/min/year used to be lost. Refer to a nephrologist when eGFR is below 30 mL/min/1.73 m2. | <span class="study-source-link"><a href="?chapter=83#p1290">p. 1290</a></span> |
+| Planning ahead in CKD | Talk about dialysis when eGFR falls below about 20 mL/min/1.73 m2. Advance care planning belongs to stages 4 and 5. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a>, <a href="?chapter=83#p1297">p. 1297</a></span> |
+| Metformin in CKD | Stop it when eGFR is below 30 mL/min/1.73 m2. | <span class="study-source-link"><a href="?chapter=99#p1577">Ch. 99, p. 1577</a></span> |
+| Blood pressure in CKD | Systolic 120 to 130 and diastolic below 90 mm Hg. Do not combine an angiotensin-converting enzyme inhibitor with an angiotensin receptor blocker. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a></span> |
+| Protein in CKD | In stages 4 and 5, a diet of 0.5–0.6 g per kg per day, or even 0.3–0.4 g per kg per day, may delay kidney failure. Current practice in stages 3 to 5 is 0.8 g/kg per day. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a>; KDIGO 2024</span> |
+| Statins in CKD | Give one when eGFR is below 60 mL/min/1.73 m2. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a></span> |
+| Urine output in AKI | Nonoliguric means over 400 mL/day, oliguric 100–400 and anuric under 100. Nonoliguric AKI has the better outcome. Even a rise in creatinine of under 50% goes with more CKD later. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a></span> |
+| Immunoglobulin A (IgA) nephropathy | About 30% to 40% reach end-stage kidney disease (ESKD) within 20 years. After age 50 this happens almost two times as often. | <span class="study-source-link"><a href="?chapter=83#p1283">p. 1283</a></span> |
+| Postinfectious glomerulonephritis | It comes 10 to 14 days after an infection. Complement is low in more than 70%, and almost half need dialysis. Only about 20% recover completely, half keep renal dysfunction, and about 30% reach ESKD. | <span class="study-source-link"><a href="?chapter=83#p1283">p. 1283</a></span> |
+| Nephrotic syndrome | Proteinuria above 3 g/day. Limit sodium to under 2 g/day. | <span class="study-source-link"><a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1286">p. 1286</a></span> |
+| Diabetic nephropathy | About 30% of people with diabetes develop it. Keep blood pressure below 130/80 mm Hg. Consider a biopsy when nephrotic syndrome comes fewer than 5 years after diabetes. Loss is often faster once eGFR is below 45 mL/min/1.73 m2. | <span class="study-source-link"><a href="?chapter=83#p1286">p. 1286</a></span> |
+| Acute interstitial nephritis | In studies, 80% of older patients recovered partly or fully within 6 months. Corticosteroids improve the outcome if started within 14 days of the first symptoms. The fractional excretion of sodium may exceed 1%. | <span class="study-source-link"><a href="?chapter=83#p1287">p. 1287</a></span> |
+| Renovascular disease: how common | It causes 2% to 3% of hypertension, and perhaps 40% of refractory hypertension. Atherosclerosis accounts for almost 90%. | <span class="study-source-link"><a href="?chapter=83#p1287">p. 1287</a></span> |
+| Renovascular disease: clues | Hypertension that begins after the age of 50. Recurrent pulmonary edema, in 23% in some series. Unexplained azotemia with proteinuria below 1 g/day. Duplex ultrasound has a sensitivity and specificity in the low- to mid-90% range. | <span class="study-source-link"><a href="?chapter=83#p1288">p. 1288</a></span> |
+| Stenting a renal artery stenosis | In the CORAL trial (947 patients) it was no better than drugs. | <span class="study-source-link"><a href="?chapter=83#p1289">p. 1289</a></span> |
+| Surgery to save the kidney | In stenosis of both arteries it improves function in 75% to 89%. It is not worthwhile when creatinine is above 4 mg/dL. In a full occlusion, a kidney longer than 9 cm may still be saved. When creatinine is below 3 mg/dL, kidney function improves in nearly half of the patients after the artery is opened. A renal vein renin ratio of 1.5 or more predicts that blood pressure will respond. | <span class="study-source-link"><a href="?chapter=83#p1289">p. 1289</a></span> |
+| When to start chronic dialysis | An early start, at a GFR of 10–15 mL/min/1.73 m2, is no better than waiting until 7 mL/min/1.73 m2. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a></span> |
+| Hemodialysis | Three treatments a week, about 4 hours each. A fistula needs about 3 months to mature. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1292">p. 1292</a></span> |
+| A trial of dialysis | Agree on a period, usually 4–6 weeks. Uremic symptoms may take 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
+| Diet instead of dialysis | It can give another 6 to 12 months without dialysis. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Anemia of CKD | It develops at a GFR of around 35 mL/min. The hemoglobin target is conservative, near 11.5 g/dL. On dialysis, iron is absorbed poorly by mouth, and it is lacking when ferritin is below 500 ng/mL or iron saturation below 30%. It is usually given into a vein. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Heart risk on dialysis | Death from cardiovascular disease is 10 to 100 times as likely as in the general population. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Bone and nutrition in CKD | Parathyroid hormone can rise already at a GFR of 40 mL/min. In malnutrition, pyridoxine 50 mg/day may help. | <span class="study-source-link"><a href="?chapter=83#p1295">p. 1295</a></span> |
+| Itching | It troubles up to 40% of patients with kidney failure. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
+| Survival on dialysis | Of patients in their eighties and nineties, 54% are alive after 1 year. Of nursing home residents, 87% died or lost function within 1 year. Ask yourself whether you would be surprised if the patient died within the next 6 months. Up to one-third stop dialysis every year. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

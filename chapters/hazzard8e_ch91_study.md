@@ -2,7 +2,9 @@
 
 # Lung Cancer
 
-Lung cancer is predominantly a disease of older adults (median age at diagnosis **71 years**, <a href="?chapter=91#p1421">p. 1421</a>) and remains the leading cause of cancer-related death worldwide, with roughly **75%** of cases diagnosed at locally advanced (stage III) or metastatic (stage IV) stages. Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
+Lung cancer is predominantly a disease of older adults (median age at diagnosis **71 years**, <a href="?chapter=91#p1421">p. 1421</a>) and remains the leading cause of cancer-related death worldwide, with roughly **75%** of cases diagnosed at locally advanced (stage III) or metastatic (stage IV) stages.
+
+Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
 
 ## Epidemiology, risk factors, and screening
 
@@ -105,7 +107,9 @@ Surgeons perform either wedge resection or lobectomy. Otherwise, choose the leas
 
 ### Anatomic staging and brain imaging
 
-Staging begins with chest and abdominal CT covering the liver and adrenal glands. **Positron emission tomography/computed tomography (PET/CT)** mainly evaluates mediastinal (N2) nodes in potentially resectable early NSCLC. It covers stages I–II and select IIIA disease, rarely helping if CT already shows metastases. Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SCLC, stage III–IV NSCLC, or neurologic symptoms.
+Staging begins with chest and abdominal CT covering the liver and adrenal glands. **Positron emission tomography/computed tomography (PET/CT)** mainly evaluates mediastinal (N2) nodes in potentially resectable early NSCLC. It covers stages I–II and select IIIA disease, rarely helping if CT already shows metastases.
+
+Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SCLC, stage III–IV NSCLC, or neurologic symptoms.
 
 ### Eighth-edition tumor, node, metastasis (TNM) staging and physiologic evaluation
 
@@ -164,10 +168,10 @@ Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75`
 **Algorithm — early-stage (I–II) NSCLC curative management (pp. 1425–1426)**
 
 ```flow
-Confirm stage I–II NSCLC with PET/CT and pathologic mediastinal staging (p. 1425)
-Medically operable based on comorbidities and pulmonary function (p. 1425)?
-yes: Surgical lobectomy (VATS preferred), add adjuvant chemotherapy for stage II (p. 1426)
-no: Stereotactic body radiotherapy (SBRT) achieving over 92% local control (p. 1425)
+Confirm stage I–II NSCLC with PET/CT and with tissue from the mediastinum
+Do the other diseases and the lung function allow an operation?
+yes: Do a lobectomy, preferably by VATS. In stage II, add adjuvant chemotherapy
+no: Give stereotactic body radiotherapy (SBRT), which controls the tumor locally in over 92%
 ```
 
 > Current practice (not the book): Exam: in resectable stage II, operate first, then give cisplatin-based chemotherapy. Now: at stages II to IIIA without an *EGFR* or *ALK* change, nivolumab or pembrolizumab with chemotherapy before surgery. <span class="study-source-link">— Harrison 22e, p. 625, 2025; CheckMate 816, 2025; KEYNOTE-671, 2024</span>
@@ -228,11 +232,11 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 **Algorithm — first-line metastatic NSCLC systemic therapy selection (pp. 1425, 1427–1429)**
 
 ```flow
-Perform multigene NGS molecular testing and PD-L1 TPS on tumor tissue (p. 1425)
-Actionable driver mutation detected such as EGFR, ALK, ROS1, BRAF, RET, MET, or NTRK (p. 1425)?
-yes: Start matched oral targeted TKI, e.g. osimertinib for EGFR (p. 1427)
-no: Pembrolizumab if PD-L1 at least 50%, platinum-ICI doublet if lower, or chemo if ICI contraindicated (p. 1429)
-Integrate early palliative care and geriatric assessment to guide therapy trade-offs (p. 1433)
+Test the tumor tissue for many genes at once (NGS) and for PD-L1
+Is there a driver mutation that a drug can target, such as EGFR, ALK, ROS1, BRAF, RET, MET or NTRK?
+yes: Start the oral drug that fits it, such as osimertinib for EGFR
+no: Give pembrolizumab alone if PD-L1 is at least 50%. If it is lower, give platinum chemotherapy with immunotherapy. If immunotherapy is contraindicated, give chemotherapy
+Start palliative care early, and use a geriatric assessment to weigh the treatment
 ```
 
 ### Immune-related adverse events and contraindications
@@ -274,7 +278,9 @@ In LS-SCLC that has not progressed after concurrent chemoradiation, add durvalum
 
 ### Prophylactic cranial irradiation (PCI) and relapse
 
-In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. Adults aged 70–80 may still gain survival but have more adverse events, and late neurocognitive decline is a major concern. Risk may be higher with baseline mild cognitive impairment. In ES-SCLC followed with brain imaging, one study linked PCI to worse survival, making its role controversial.
+In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. Adults aged 70–80 may still gain survival but have more adverse events, and late neurocognitive decline is a major concern.
+
+Risk may be higher with baseline mild cognitive impairment. In ES-SCLC followed with brain imaging, one study linked PCI to worse survival, making its role controversial.
 
 Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus etoposide**. Resistant relapse (`<3 months`) relies on topotecan (ORR 15%–30%, OS 4–8 months, high toxicity) or lurbinectedin. In phase II (*N* = 105), lurbinectedin achieved a 35.2% ORR; its toxicity can be managed with granulocyte colony-stimulating factor (G-CSF) prophylaxis. Toxicities include:
 - Cytopenias, transaminitis, and elevated creatinine
@@ -288,7 +294,9 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 
 ### Early palliative care in metastatic NSCLC
 
-In the Temel trial (*n* = 151), **early palliative care** at diagnosis improved quality of life. Functional Assessment of Cancer Therapy–Lung (FACT-L) scores reached 98.0 vs 91.5, and depression halved (16% vs 38%). Aggressive end-of-life care fell (33% vs 54%). Accurate prognosis understanding rose (83% vs 60%), and median OS was longer (11.6 vs 8.9 months). Within early palliative care, patients with an accurate view of their prognosis less often received intravenous (IV) chemotherapy near death (9.4% vs 50%).
+In the Temel trial (*n* = 151), **early palliative care** at diagnosis improved quality of life. Functional Assessment of Cancer Therapy–Lung (FACT-L) scores reached 98.0 vs 91.5, and depression halved (16% vs 38%). Aggressive end-of-life care fell (33% vs 54%).
+
+Accurate prognosis understanding rose (83% vs 60%), and median OS was longer (11.6 vs 8.9 months). Within early palliative care, patients with an accurate view of their prognosis less often received intravenous (IV) chemotherapy near death (9.4% vs 50%).
 
 Discuss chemotherapy intent explicitly because patient expectations often diverge from reality. In the Weeks cohort (*n* = 710 receiving palliative chemotherapy), 69% misunderstood that chemotherapy was unlikely to cure. This misunderstanding was unrelated to education or functional status. A trend toward higher misunderstanding appeared at ages 70–79 (odds ratio [OR] 1.68).
 
@@ -348,9 +356,9 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~85% | P/Q-type calcium-channel antibodies in Lambert–Eaton myasthenic syndrome (LEMS); virtually all paraneoplastic cases (Harrison 22e, Chap. 459) | 2026 |
+| About 85% | The share of Lambert–Eaton myasthenic syndrome (LEMS) patients with P/Q-type calcium-channel antibodies. In paraneoplastic cases it is virtually all<span class="study-source-link"> (Harrison 22e, Chap. 459)</span>. |
 | 20% / 24% | Lung cancer deaths cut by low-dose computed tomography (LDCT) screening: National Lung Screening Trial (NLST) / NELSON (men) | — |
-| 25% / <1% | NLST participants aged 65–74 / ≥75 years | — |
+| 25% / <1% | The share of NLST participants aged 65 to 74, and aged 75 or older. |
 | 71 years / 75% | Median age at diagnosis / share diagnosed at stage III or IV | — |
 | 55–80 yr; 30 pack-years; yearly | Hazzard: LDCT screening for current smokers or those who quit ≤15 years ago | — |
 | 60–74 yr; ≥20 pack-years; every two years | Israel: LDCT screening in the health basket for current smokers or those who quit ≤15 years ago | — |
@@ -358,7 +366,7 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 | 10 mg/kg every 2 weeks × 12 months | Consolidation durvalumab after concurrent chemoradiation, unresectable stage III NSCLC (PACIFIC) | — |
 | PD-L1 ≥50% | Programmed death-ligand 1 level for single-agent pembrolizumab in driver-negative metastatic NSCLC | — |
 | ≥70 yr | Subgroups: concurrent chemoradiation still helps select fit patients; weekly nab-paclitaxel with carboplatin gave longer survival (19.9 vs 10.4 months) | — |
-| >3 / <3 months | Small-cell lung cancer relapse: sensitive (repeat platinum–etoposide) / resistant | — |
+| >3 / <3 months | Small-cell lung cancer that comes back after more than 3 months is sensitive, and before 3 months it is resistant. A sensitive relapse gets platinum and etoposide again. |
 | 5.4% | 3-year survival gain from prophylactic cranial irradiation in limited-stage small-cell lung cancer | — |
 | 11.6 vs 8.9 months | Median survival, early palliative care vs standard care (Temel) | — |
 | 69% | Patients on palliative chemotherapy who did not understand it was very unlikely to cure | — |
@@ -368,7 +376,9 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 
 ## Israeli context
 
-**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**. בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים.
+**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**.
+
+בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים.
 
 בעקבות ממצאי הפיילוט אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
 

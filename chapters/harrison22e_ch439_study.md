@@ -75,7 +75,7 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 | Acute SBP target / CPP target (if ICP monitored) | SBP 130–150 mmHg (initial SBP 150–220 mmHg) / CPP 60 to ≥70 mmHg | pp. 3453, 3456 |
 | Coagulopathy reversal window / platelet threshold | Ideally within 1 h / transfuse platelets if <50,000/µL | pp. 3453, 3456 |
 | ICH Score cutoffs (0–6 points) | Age ≥80 yr (1), volume ≥30 cc (1), IVH (1), infratentorial (1), GCS 5–12 (1) / 3–4 (2) | p. 3455 |
-| Cerebellar close-observation size / ENRICH lobar criteria | >1 cm diameter / lobar 30–80 mL, GCS 5–14, <24 h, prior independence | p. 3456 |
+| Cerebellar hematoma, and surgery for a lobar one | Watch a cerebellar hematoma over 1 cm closely. In ENRICH, surgery within 24 hours helped with a lobar hematoma of 30–80 mL, a GCS of 5–14 and an independent life before. The AHA/ASA guideline gives the window as 24 to 48 hours. | <span class="study-source-link">p. 3456; AHA/ASA, 2026</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 439, pp. 3452–3456.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-67b58c64de5c252f84b040af">Asked 1x · 2026</a></p>

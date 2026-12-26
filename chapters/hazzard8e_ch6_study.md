@@ -83,7 +83,9 @@ Segregated and restricted neighborhoods carry disproportionate environmental and
 
 Some patients hesitate to share sensitive history. Explain why you ask, who sees the answers, and how the information helps.
 
-Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes, rising to 19.9% among older people living alone versus 8.5% among those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29). Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
+Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes, rising to 19.9% among older people living alone versus 8.5% among those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29).
+
+Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
 
 ## Developmental timing, cumulative exposure and resilience
 
@@ -94,7 +96,7 @@ The structural perspective asks why housing insecurity, dangerous work, and rest
 **Timeline — life-course social determinants and health disparities pathway (p. 97, 100–101)**
 
 ```flow
-Fetal and infant critical developmental windows: early adversity can leave lasting health effects (p. 100–101) -> Childhood and adulthood: cumulative structural exposures across environmental, sociocultural, behavioral, and biological domains (p. 97, 100–101) -> Weathering and chronic stress accumulation: disproportionate chronic disease burden across groups (p. 100) -> Late-life care: assess both cumulative barriers and protective coping strengths without treating race as biology (p. 98, 101–102)
+Before birth and in infancy, early hardship can leave a lasting mark on health -> In childhood and adult life, unequal exposures add up: environmental, sociocultural, behavioral and biological -> Weathering: chronic stress and disadvantage wear the body down, so some groups carry more chronic disease -> Help is possible at every level: public policy, organizations, relationships and the individual patient. Weigh the risks together with the strengths and coping of the patient
 ```
 
 ## Population-specific barriers require individual questions
@@ -138,10 +140,10 @@ Identifying unmet social needs without a clinic workflow limits real-world impac
 **Algorithm — clinic social determinants screening and verified referral workflow (p. 102–104)**
 
 ```flow
-Use open-ended life-story prompts across visits in the patient's preferred language, pronouns, and chosen support network (p. 102–103) -> Avoid assuming social identity, withholding standard therapy, or committing attribution error (p. 103)
-Unmet social, economic, housing, transport, or trauma-related need identified (p. 102–103)?
-yes: Match patient priorities with vetted community-based services or integrated mental health care, check waitlists and access, document, and verify follow-up (p. 103–104)
-no: Document protective coping strengths and revisit social context as health or support needs change (p. 102)
+Ask open questions about the life story over several visits. Use the patient's language and pronouns, and the people whom the patient chose as support -> Do not assume an identity, hold back standard treatment or blame the illness on identity
+Is there an unmet need: social, financial, housing, transport or trauma?
+yes: Match what the patient wants with a community service you have checked, or with mental health care in the clinic. Look at waiting lists and access, write it down, and make sure it happened
+no: Note the strengths that help the patient cope, and ask again when health or support changes
 ```
 
 ## Community-based services: match the service to the actual bottleneck
@@ -189,7 +191,7 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 | --- | --- | --- |
 | 80% | Estimated share of health outcomes in which social determinants of health (SDOH) play a role | — |
 | 5 domains; 5 levels | SDOH domains and Social Ecological Model action levels | — |
-| Age ≥50 years | Often-cited incarcerated older-adult cutoff; incarceration may accelerate aging by 10–15 years | — |
+| Age 50 or older | Often-cited cutoff for an older incarcerated adult. Incarceration may accelerate aging by 10 to 15 years. | — |
 | 14.8%; 19.9% | Israel 2023: poor families headed by someone aged 65+ after transfers and taxes; 65+ living alone (Myers-JDC-Brookdale Institute yearbook 2025) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29</p>

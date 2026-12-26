@@ -284,20 +284,20 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≥65 y | High-risk influenza threshold; treat promptly (hospitalized or severe illness regardless of duration) | — |
-| >95% vs 20% | Reverse transcriptase polymerase chain reaction (RT-PCR) sensitivity vs rapid antigen floor (a negative rapid test does not rule out influenza) | — |
-| 1–4 d; 1 d pre; 5–6 d | Influenza incubation; contagious pre-symptom; shedding duration | — |
-| 3–5 d; 3–6 d | Respiratory syncytial virus (RSV) incubation and adult viral shedding duration | — |
-| ~5 d (~7 d elderly) | SARS-CoV-2 incubation; upper-airway shedding peaks at onset | — |
-| 7 d | Clinical Frailty Scale (CFS) predicted 7-day mortality in hospitalized COVID-19 (one study) | — |
+| 65 years or older | From this age the risk of severe or fatal influenza is higher. So treat without waiting for the test result. Someone admitted with influenza gets oseltamivir as soon as possible. | — |
+| Over 95% | Sensitivity of reverse transcriptase polymerase chain reaction (RT-PCR) for influenza. In older adults a rapid antigen test may catch as few as 20%. So a negative rapid test does not rule out influenza. | — |
+| 1 to 4 days | Incubation of influenza, typically 2 days. The patient is contagious from 1 day before the symptoms. Adults shed the virus for 5 or 6 days. | — |
+| 3 to 5 days | Incubation of respiratory syncytial virus (RSV). Adults shed it for 3 to 6 days. | — |
+| About 5 days | Incubation of COVID. In older adults it is typically 7 days. Shedding from the throat is highest at the start of infection. | — |
+| 7 days | Frailty on the Clinical Frailty Scale (CFS) was linked to death within this time in adults hospitalized with COVID. | — |
 | ≤48 h; 7 d | Ideal oseltamivir treatment window; post-exposure prophylaxis duration | — |
-| 75 mg twice daily × 5 d / once daily | Oseltamivir adult treatment vs prophylaxis dose | — |
+| 75 mg | Adult dose of oseltamivir. Give it twice a day for 5 days to treat, or once a day to prevent. | — |
 | CrCl >30–60; >10–30 mL/min | Oseltamivir treatment by creatinine clearance (CrCl): 30 mg twice daily (>30–60) or once daily (>10–30) | — |
 | 40 mg (20–<80 kg) / 80 mg (≥80 kg) | Single oral baloxavir dose for influenza (≤48 h, age ≥5 y) | — |
 | ≤5 d; 300/100 mg twice daily × 5 d | Nirmatrelvir–ritonavir COVID-19 dose (strong cytochrome P450 3A inhibitor) | — |
 | eGFR 30–<60; <30 mL/min | Nirmatrelvir–ritonavir by estimated glomerular filtration rate (eGFR): 150/100 mg twice daily; 300/100 day 1 then 150/100 once daily | — |
 | ≤7 d; 200 mg d1, 100 mg/d | Remdesivir IV COVID-19 (3 d outpatient; no renal adjustment) | — |
-| 4× antigen (≥65 y) | High-dose annual influenza vaccine improves outcomes in older adults | — |
+| 4 times the antigen | High-dose influenza vaccine compared with the standard dose. It improves outcomes in older adults. | — |
 | ≥60 y (1 dose); ≥75 y (2/y) | Israel: single RSV vaccine dose from 60 by shared decision (18–59 if at risk); COVID-19 2 doses a year, 6 months apart, from 75 (also ≥65 in institutions) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>

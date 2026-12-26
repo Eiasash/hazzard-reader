@@ -34,7 +34,9 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 
 Socioemotional selectivity theory starts from a person's perception of remaining time. When time feels limited, emotionally meaningful ties and present-oriented goals take priority over new contacts. A smaller network can reflect deliberate selection rather than distressing loss. Ask whether the person has the relationships they want and someone to turn to for help.
 
-**Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. In the Women's Health and Aging Study I (WHAS-I), 13% of women with moderate limitations had depressed mood. Depressed mood rose to 29% among women receiving personal assistance for activities of daily living (ADL) difficulty. These patterns prompt mood and support screening without assuming how any individual feels.
+**Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. In the Women's Health and Aging Study I (WHAS-I), 13% of women with moderate limitations had depressed mood.
+
+Depressed mood rose to 29% among women receiving personal assistance for activities of daily living (ADL) difficulty. These patterns prompt mood and support screening without assuming how any individual feels.
 
 **Dignity therapy** lets a person with life-limiting illness recount meaningful accomplishments and experiences. The resulting narrative is edited with the person and shared as they wish. It fosters meaning near the end of life. That goal differs from selecting medical treatments in advance care planning.
 
@@ -78,10 +80,10 @@ Ask who listens, who helps in a crisis, and whom the patient supports. Also chec
 **Algorithm — evaluating a shrinking social network and loneliness (p. 68)**
 
 ```flow
-Assess social network size, contact frequency, and reciprocity of support (p. 68) -> Ask whether current relationships feel emotionally satisfying and dependable (p. 68)
-Perceived social isolation or unmet support needs (p. 68)?
-yes: Address sensory or mobility barriers, expand social support, and consider cognitive behavioral therapy for maladaptive social cognition (p. 68)
-no: Recognize adaptive socioemotional selectivity prioritizing close familiar ties (p. 68)
+Ask how large the social network is, how often they meet, and whether support goes both ways -> Ask whether the relationships feel satisfying and reliable
+Does the patient feel isolated, or lack support?
+yes: Remove barriers of senses or mobility and widen the support. If the patient sees relationships in a distorted way, consider cognitive behavioral therapy
+no: A smaller circle of close ties is normal and healthy (socioemotional selectivity)
 ```
 
 ## Network size and family support
@@ -137,7 +139,9 @@ Hot emotions also decline with age. In cross-sectional surveys, fewer older than
 | Latin America | 50 years | 43 years |
 | Asia | 47 years | 39 years |
 
-Tables 4-2 and 4-3 examine the Women's Health and Aging Study I. It followed over 1,000 women aged 65 or older in the most disabled third of the community. A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severity rather than a clinical diagnosis. Depressive symptoms varied little with age but rose sharply with disability, while purpose and meaning stayed near 76%.
+Tables 4-2 and 4-3 examine the Women's Health and Aging Study I. It followed over 1,000 women aged 65 or older in the most disabled third of the community.
+
+A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severity rather than a clinical diagnosis. Depressive symptoms varied little with age but rose sharply with disability, while purpose and meaning stayed near 76%.
 
 **Depression, resilience, and helplessness across older adult subgroups**
 
@@ -164,7 +168,9 @@ These findings guide clinical conversations without assuming a patient's inner s
 
 Figures 4-5 and 4-6 pair housing and transport with outdoor access, participation, information, respect, and service links. A community may offer programs an older adult cannot reach, or accessible transport to spaces where they feel unwelcome. Ask what the patient wants to do, whether they can reach it, and whether social conditions allow participation.
 
-Figure 4-7 separates home skilled nursing from homemaking, personal care, meal delivery, and social visits. Most patients need a tailored mix, and aging in place lowers family and public long-term care costs. Still, skilled nursing facilities can be cost-effective when 24-hour care or advanced medical technology is needed. Assess who delivers each task, its affordability, and backup plans if a caregiver becomes unavailable.
+Figure 4-7 separates home skilled nursing from homemaking, personal care, meal delivery, and social visits. Most patients need a tailored mix, and aging in place lowers family and public long-term care costs.
+
+Still, skilled nursing facilities can be cost-effective when 24-hour care or advanced medical technology is needed. Assess who delivers each task, its affordability, and backup plans if a caregiver becomes unavailable.
 
 Villages and naturally occurring retirement communities illustrate two models of coordinated support. Villages organize members across a neighborhood, whereas naturally occurring retirement communities form as residents age together in place. Neither label guarantees affordability, accessible transport, or comfort asking for help. Evaluate actual local supports and connect patients to community aging services as needed.
 
@@ -180,7 +186,9 @@ Retirement alters income, daily structure, identity, and relationships. Outcomes
 
 Widowhood similarly involves losing a companion, driver, shared income, and social bridge. Grief does not equal depressive disorder, yet severe persistent distress or functional decline warrants specific care.
 
-Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred. Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
+Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred.
+
+Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
 
 ## Decisions, valuation of life and the comprehensive assessment
 
@@ -193,10 +201,10 @@ Advance planning clarifies values, surrogate decision-makers, preferred care set
 **Algorithm — supporting medical decision-making and goals of care (p. 78–80)**
 
 ```flow
-Check sensory, physical, and cognitive barriers to understanding health information (p. 78) -> Confirm the patient feels informed and clarify desired level of participation (p. 78)
-Severe distress or wish to hasten dying present (p. 79)?
-yes: Separate treatable depression from impaired valuation of life and existential distress, and consider dignity therapy in life-limiting illness (p. 80)
-no: Align care with health-related quality of life, valuation of life, and advance care planning preferences (p. 80)
+Check for sensory, physical and cognitive barriers to understanding -> Make sure that the patient feels informed, and ask how much the patient wants to take part
+Is there severe distress or a wish to hasten death?
+yes: Tell a depression that can be treated from a low valuation of life and from existential distress. In a life-limiting illness, consider dignity therapy
+no: Fit the care to the quality of life, the valuation of life and the wishes in advance care planning
 ```
 
 During comprehensive geriatric assessment, link psychosocial history directly to the presenting problem. Document reliable helpers, caregiver limits, and patient priorities so findings guide usable interventions. Use the presenting problem to focus targeted questions:

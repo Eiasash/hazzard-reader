@@ -18,7 +18,7 @@ Lifespan and mortality depend on many factors beyond aging. Showing that a gene,
 - Muscle loss and lower aerobic capacity
 - Memory trouble and higher infection risk
 
-Unlike development, aging is not molded directly by natural selection. Selection weakens at ages rarely reached in the wild. Wild mice typically live 6 months, so selection spares genes causing cataracts at 2 years.
+Unlike development, aging is not molded directly by natural selection. Selection weakens at ages rarely reached in the wild. Wild mice typically live only 6 months or so. So there is little or no selection against genes that delay cataracts for only 2 years.
 
 By contrast, wolves keep clear lenses for a decade. In ancestral humans, survival to age 55 was uncommon. Natural selection therefore left alleles that postpone major late-life diseases for roughly 50 to 60 years.
 
@@ -39,7 +39,9 @@ Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolacti
 - Mammalian aging rate can slow.
 - Age-related disease pace tracks the aging rate.
 
-Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabditis elegans*), and fruit flies (*Drosophila melanogaster*) found conserved longevity pathways. To judge a geroscience claim, separate higher median survival from extended late-life survival. Higher median survival may reflect only less cancer, a common cause of death in inbred mice, whereas true slowed aging delays multi-organ pathology. The key comparison is between young or middle-aged adults known to age at different rates, not between young and old donors.
+Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabditis elegans*), and fruit flies (*Drosophila melanogaster*) found conserved longevity pathways. To judge a geroscience claim, separate higher median survival from extended late-life survival. Higher median survival may reflect only less cancer, a common cause of death in inbred mice, whereas true slowed aging delays multi-organ pathology.
+
+The key comparison is between young or middle-aged adults known to age at different rates, not between young and old donors.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–5</a>, <a href="?chapter=1#p15">15</a></p>
 
@@ -47,7 +49,7 @@ Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabdit
 
 Mice or rats fed 30% to 40% less food live up to 40% longer than freely fed controls. Restricted animals stay physically, sensorially, and cognitively active when most controls have died. This longevity response is conserved across daphnia, worms, flies, spiders, and rodents.
 
-In mice (median lifespan ~28 months), restriction works when started at weaning or 6 months. Starting past half the median lifespan remains controversial.
+In mice (median lifespan about 28 months), restriction works when started at weaning or 6 months. Starting past half the median lifespan remains controversial.
 
 ### Primates and human evidence
 
@@ -69,9 +71,11 @@ DR delays structural and functional decline across nearly all organs. It also te
 
 ## Macronutrient balance and methionine restriction
 
-Early restriction studies cut all food together and credited fewer calories. Dietary-landscape studies in flies and mice suggest that **macronutrient balance**, not calories, primarily drives lifespan (<a href="?chapter=1#book-figure-1-1">Figure 1-1</a>). Across 25 sugar-yeast diets in flies, isocaloric diets yielded widely different lifespans, and imbalance shortened life. Low-protein diets relative to other macronutrients commonly produce the longest animal lifespan, so the term DR largely replaced caloric restriction.
+Early restriction studies cut all food together and credited fewer calories. Dietary-landscape studies in flies and mice suggest that **macronutrient balance**, not calories, primarily drives lifespan (<a href="?chapter=1#book-figure-1-1">Figure 1-1</a>). Across 25 sugar-yeast diets in flies, isocaloric diets yielded widely different lifespans, and imbalance shortened life.
 
-**Methionine restriction (MR)** extends rat lifespan by 40%, with a smaller gain in mice. In mice it works even when started well into adulthood, roughly a 35-year-old human. MR rats are not calorically restricted and eat more calories per gram of lean mass than controls. Pair-fed controls eating calorie-matched standard chow gain far less extra lifespan.
+Low-protein diets relative to other macronutrients commonly produce the longest animal lifespan, so the term DR largely replaced caloric restriction.
+
+**Methionine restriction (MR)** extends rat lifespan by 40%, with a smaller gain in mice. In mice it works even when started well into adulthood, roughly the equivalent of a 35-year-old person. MR rats are not calorically restricted and eat more calories per gram of lean mass than controls. Pair-fed controls eating calorie-matched standard chow gain far less extra lifespan.
 
 Brief food or protein restriction before ischemia, surgery, or chemotherapy also improves rodent outcomes. Whether these short-term benefits share the pathways of long-term DR is not yet clear. Proposed MR mechanisms include:
 
@@ -93,7 +97,7 @@ Inside the cell (<a href="?chapter=1#book-figure-1-5">Figure 1-5</a>), insulin a
 
 ### Mammalian GH and IGF-1 mutants
 
-Long-lived **GH and IGF-1 mutants** include Ames dwarf and Snell dwarf mice. They also include growth hormone receptor knockout (GHR-KO) and growth hormone-releasing hormone (GHRH)-deficient mice. These mutants delay aging across T cells, collagen, kidney, lens, cognition, and neoplasia.
+Long-lived **GH and IGF-1 mutants** include Ames dwarf and Snell dwarf mice. They also include growth hormone receptor knockout (GHR-KO) and growth hormone-releasing hormone (GHRH)-deficient mice. In these mice, age-related changes in T cells, skin collagen, the kidney, the lens and cognition come later or more slowly, and so does neoplasia.
 
 Snell dwarf mice (<a href="?chapter=1#book-figure-1-3">Figure 1-3</a>) are one-third normal size, live 40% longer, and resist Huntington-mutation motor deficits. They also develop milder glomerular basement-membrane kidney lesions at death.
 
@@ -101,7 +105,7 @@ Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain
 
 ### Early-life hormonal and nutritional programming
 
-**Early-life hormonal and nutritional programming** permanently shapes adult aging (<a href="?chapter=1#book-figure-1-4">Figure 1-4</a>). Daily GH injections given to Ames dwarf mice starting at 2 weeks abolish their longevity. These injections also erase cellular stress resistance and low hypothalamic inflammation.
+**Early-life hormonal and nutritional programming** permanently shapes adult aging (<a href="?chapter=1#book-figure-1-4">Figure 1-4</a>). Daily GH injections given to Ames dwarf mice starting at 2 weeks abolish their longevity. After these injections, they also lose their cellular stress resistance and their low level of hypothalamic inflammation.
 
 By contrast, GH started at 4 weeks leaves longevity intact. Conversely, normal mice in crowded litters deprived of milk for 3 weeks have lower weaning IGF-1. They can live 10% to 20% longer, suggesting early-life nutrients and hormones may set lasting late-life mortality risk.
 
@@ -118,10 +122,10 @@ Mammalian TOR (mTOR) forms two complexes. Normally, mTOR complex 1 (mTORC1) bloc
 **Pathway — insulin/IGF and mTOR regulation of stress resistance and autophagy (p. 11)**
 
 ```flow
-Insulin/IGF and nutrient signals activate receptor -> AKT phosphorylates FoxO and mTORC1 promotes translation while inhibiting autophagy (p. 11)
-Is insulin/IGF or mTORC1 signaling downregulated by mutation, dietary restriction, or rapamycin (p. 11)?
-yes: Nuclear FoxO activates >100 stress-resistance and DNA-repair genes, autophagy rises, and multi-organ aging slows across species (p. 10)
-no: FoxO is exported from the nucleus and autophagy remains suppressed, favoring growth and rapid reproduction over longevity (p. 11)
+Insulin, IGF and nutrients activate their receptors -> AKT phosphorylates FoxO. mTORC1 promotes translation and inhibits autophagy
+Is this signaling turned down, by a mutation, dietary restriction or rapamycin?
+yes: FoxO stays in the nucleus and activates more than 100 genes for stress resistance and DNA repair. Autophagy rises, and many organs age more slowly
+no: FoxO leaves the nucleus and autophagy stays low. The animal grows and reproduces fast, but does not live longer
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=1#p8">Hazzard pp. 8–9</a>, <a href="?chapter=1#p11">11</a>.</p>
@@ -180,10 +184,10 @@ Critically shortened, uncapped telomeres trigger two distinct pathways (<a href=
 **Pathway — fate of critically shortened telomeres by checkpoint status (p. 14)**
 
 ```flow
-Serial mitosis without telomerase or ROS damage (p. 14) -> TTAGGG telomere repeats erode to critical uncapping threshold (p. 14)
-Are checkpoint proteins such as p53 intact (p. 14)?
-yes: DNA damage response triggers permanent cell-cycle arrest (senescence) and mitochondrial dysfunction, promoting marrow failure, pulmonary fibrosis, atherosclerosis, and cirrhosis (p. 14)
-no: Uncapped telomeres undergo end-to-end chromosomal fusions, driving genomic instability and malignant transformation (p. 14)
+Cells divide again and again without telomerase, or are damaged by ROS -> The telomeres, made of TTAGGG repeats, become critically short
+Is p53 intact?
+yes: The cell stops dividing for good (senescence), and its mitochondria fail. This promotes marrow failure, pulmonary fibrosis, atherosclerosis and cirrhosis
+no: The bare chromosome ends fuse with each other. The genome becomes unstable, and the cell can turn malignant
 ```
 
 Rodent telomere biology diverges from humans. Mice carry much longer telomeres that shorten faster across shorter lives. Telomerase-deficient mice develop skin ulcers, infertility, and lethal gut lesions rather than normal aging. Telomere attrition is unlikely to drive normal aging in rodents.
@@ -245,7 +249,9 @@ Acarbose, males (smaller female gain) | 22% | p. 17
 Canagliflozin, males median only | 14% | p. 17
 ```
 
-Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
+Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Diabetes is quite rare in the ITP mice, and most of them die of cancer. The acarbose and canagliflozin results should therefore prompt study of how brief glucose surges affect aging.
+
+In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
 
@@ -270,7 +276,7 @@ Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stro
 
 Rare "accelerated aging" disorders mimic selected aging traits early while sparing or diverging from others. The main examples are **Hutchinson-Gilford progeria syndrome (HGPS) and Werner syndrome (WS)**. HGPS usually results from mutations in lamin A, a nuclear-membrane structural protein. WS usually results from mutations in WRN, a DNA helicase and endonuclease.
 
-In **Werner syndrome**, rare mesenchymal tumors occur ~100-fold more often, while typical epithelial and blood cancers are rarer. Patients avoid Alzheimer disease, hypertension, and immune failure, yet develop distinct features:
+In **Werner syndrome**, rare mesenchymal tumors occur about 100-fold more often, while typical epithelial and blood cancers are rarer. Patients avoid Alzheimer disease, hypertension, and immune failure, yet develop distinct features:
 
 - Cataracts and graying, plus early-thirties osteoporosis, diabetes, and atherosclerosis
 - Subcutaneous calcifications, altered fat distribution, and vocal changes
@@ -331,11 +337,11 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 |---|---|---|
 | 15%–20% | Human lifespan variation explained by genetics (of the candidate loci FOXO3A, APOE and SIRT3, only APOE replicates in genome-wide screens) | — |
 | ~50–60 years | Delay of major late-life diseases by evolved human genome alleles | — |
-| 5–10 years | Possible follow-up for agents active in already-old adults (disease/marker endpoints; lifespan trials take decades) | — |
-| ~10-fold | Larger life-expectancy gain from rodent-scale aging delay than from eliminating cancer or myocardial infarction (model at age 50) | — |
-| ~100-fold | Increased mesenchymal tumor risk in Werner syndrome | — |
-| 60% intake, ~40% longer | Rodent caloric restriction lifespan gain; human effect unknown | — |
-| ~90% | Cancers with active telomerase | — |
+| 5–10 years | A trial of an agent that works in people who are already old could be this short. It could measure age-associated diseases or markers of aging rate instead of lifespan. | — |
+| About 10-fold | Delaying aging as much as in rodents would gain this much more mean life expectancy than eliminating cancer or myocardial infarction. | — |
+| About 100-fold | Mesenchymal tumors are this much more frequent in Werner syndrome. | — |
+| 60% of usual intake, about 40% longer life | Rodents on caloric restriction live this much longer. The effect in humans is unknown. | — |
+| About 90% | Share of human malignant tumors with telomerase turned on. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f365a90a91b0e154885b1034,mcq-b50ef7b89d34aea2228e11f4">Asked 2x · 2022</a></p>

@@ -145,7 +145,7 @@ Neoadjuvant therapy can shrink large tumors to permit breast conservation. It ma
 
 Clinically suspicious axillary nodes require preoperative biopsy. A clinically negative axilla typically receives SLNB at surgery. With one or two positive sentinel nodes, ALND can be omitted without harming survival or local control. Three or more positive sentinel nodes still indicate axillary dissection.
 
-If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size. Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors ≤2 cm treated with at least 5 years of endocrine therapy.
+If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size. Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors of 2 cm or less treated with at least 5 years of endocrine therapy.
 
 > Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is grade 1–2 and HER2-negative. <span class="study-source-link">— ASCO, 2025</span>
 
@@ -159,7 +159,7 @@ If adjuvant chemotherapy will not be given, axillary dissection is not worth its
 
 Selected older women taking adjuvant endocrine therapy may omit radiation after lumpectomy. Eligible tumors are hormone receptor-positive, node-negative, and 3 cm or smaller. Ten-year in-breast recurrence is about 10% without radiation versus 2%–3% with it, while overall survival stays similar.
 
-In clinical trials, 10-year freedom from locoregional recurrence was 98% versus 90% in women aged 70 and older (CALGB 9343). In women aged 65 and older, 10-year local recurrence was 0.9% versus 9.5% (PRIME II). Partial-breast techniques such as brachytherapy take days to weeks and may match whole-breast radiation.
+One trial studied women aged 70 and older on tamoxifen<span class="study-source-link"> (CALGB 9343)</span>. At 10 years, 98% with radiation and 90% without it were free of local and regional recurrence. PRIME II studied women aged 65 and older. There, 10-year local recurrence was 9.5% without radiation and 0.9% with it. Partial-breast techniques such as brachytherapy take days to weeks and may match whole-breast radiation.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1400">Hazzard p. 1400</a>; Hughes et al. CALGB 9343 (J Clin Oncol 2013); Kunkler et al. PRIME II (N Engl J Med 2023).</p>
 
@@ -213,7 +213,7 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 | Planned treatment longer than 3 months (12 weeks) | 4 |
 | One or more falls in the past 6 months | 4 |
 | Stage II or III disease | 3 |
-| Hemoglobin ≤12 g/dL (women) or ≤13 g/dL (men) | 3 |
+| Hemoglobin of 12 g/dL or less (women) or 13 g/dL or less (men) | 3 |
 | Abnormal liver function tests | 3 |
 | Health somewhat or very limiting walking >1.6 km | 3 |
 | Crisis advice available none, a little, or some of the time | 3 |
@@ -226,15 +226,13 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 - **Clinical takeaway:** CARG-BC outperforms general toxicity scores and physician-rated performance status alone.
 - **Memory hook:** CARG-BC's two **4-point** items are "**Long** treatment and a **Fall**" (over 3 months of chemotherapy, any fall in 6 months); bands break at **6** and **12**.
 
-Total scores classify toxicity risk as low (0–5), intermediate (6–11), or high (12 or more). This score outperforms general toxicity models and physician-rated performance status.
-
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395</a>, <a href="?chapter=89#p1401">1401–1403</a> (Figure 89-5, Tables 89-2 and 89-3); Magnuson et al. J Clin Oncol 2021.</p>
 
 ## Adjuvant and primary endocrine therapy
 
 **Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women.
 
-Coordinate care with primary or geriatric clinicians to weigh thrombosis, stroke, osteoporosis, or fractures. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
+If she has had thrombosis, cerebrovascular disease, osteoporosis or fractures, decide together with her medical team. Coordinate care between oncology and her primary care clinician or geriatrician. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
 
 **Surgery remains preferred when operable and life expectancy allows.** Primary endocrine therapy suits hormone receptor-positive locally advanced tumors (T3–T4) or patients unfit for anesthesia. It shrinks tumors in 40% to 70% of patients and controls disease for 18 to 24 months.
 
@@ -298,7 +296,7 @@ Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity p
 | Drug | Characteristic toxicities |
 | --- | --- |
 | Docetaxel | Myelosuppression, neuropathy, fluid retention, rash, alopecia, rare hypersensitivity |
-| Nab-paclitaxel, ixabepilone | Myelosuppression, neuropathy, arthralgia/myalgia, alopecia |
+| Nab-paclitaxel, ixabepilone | Myelosuppression, neuropathy, joint or muscle pain, alopecia |
 | Eribulin | Myelosuppression, fatigue, neuropathy |
 | Vinorelbine | Peripheral neuropathy, alopecia, vesication, rare myelosuppression |
 | Capecitabine, tucatinib | Hand-foot syndrome; capecitabine also diarrhea, tucatinib also hepatotoxicity and fatigue |
@@ -341,7 +339,7 @@ Hazzard reserves preventive medication for select high-risk older women with at 
 | Follow-up component | Recommended schedule |
 | --- | --- |
 | History and physical examination | Every 3–6 months (years 1–3), every 6–12 months (years 3–5), then yearly |
-| Mammography (remaining breast) | Every 1–2 years while life expectancy ≥5–10 years |
+| Mammography (remaining breast) | Every 1–2 years while life expectancy is at least 5 to 10 years |
 | Clinical breast examination | Yearly, even after mammography stops |
 | Gynecologic examination | Yearly if taking tamoxifen with an intact uterus |
 | Breast MRI | Reserved for genetic predisposition or high-risk conditions |
@@ -393,21 +391,21 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 | --- | --- | --- |
 | >75 yr | No trial mortality benefit from routine screening mammography | 2020 |
 | 50–74 yr | Biennial screening mammography age range (Israel Ministry of Health) | — |
-| ≥10 yr | Life expectancy needed to consider screening at ≥75 yr | — |
-| Up to 15% | Palpable cancers mammogram-negative; biopsy every new postmenopausal mass | — |
-| <2.5 cm; >1 cm | DCIS excision alone may be appropriate when margins >1 cm | — |
-| <1% | Axillary node positivity in DCIS; staging usually omitted | — |
-| >5 cm; ≥2 quadrants | Breast-conserving surgery contraindicated (relative to breast size) | — |
-| 1–2 vs ≥3 nodes | Positive sentinel nodes: can omit dissection if 1–2; dissect if ≥3 | — |
-| ≥70 yr; ≤2 cm | May omit axillary staging if clinically node-negative, ER+, ≥5 yr endocrine therapy | — |
+| 10 years or more | Life expectancy needed to consider screening from age 75. | — |
+| Up to 15% | Palpable breast cancers that a mammogram may miss. Biopsy every new mass after menopause. | — |
+| Under 2.5 cm, margins over 1 cm | DCIS of this size with these margins may be treated by excision alone. | — |
+| Under 1% | Share of DCIS with positive axillary nodes, so staging is usually omitted. | — |
+| Over 5 cm, or 2 or more quadrants | Either one rules out breast-conserving surgery, and tumor size is judged against breast size. | — |
+| 1 to 2, or 3 or more nodes | With 1 or 2 positive sentinel nodes, axillary dissection can be omitted. With 3 or more, it is indicated. | — |
+| Age 70 or older, 2 cm or less | Axillary staging may be omitted for a clinically node-negative, ER-positive tumor if she will take endocrine therapy for at least 5 years. | — |
 | ≥65–70 yr; ≤3 cm | May omit post-lumpectomy radiation if node-negative, ER+, on endocrine therapy | — |
-| >5 cm or ≥4 nodes | Standard post-mastectomy radiation indication (cuts local recurrence 70%) | — |
+| Over 5 cm, or 4 or more nodes | Radiation after mastectomy is generally recommended here. It cuts local recurrence by 70%. | — |
 | >70 yr | Screen with G8 or VES-13 before geriatric assessment | — |
-| 0–5 / 6–11 / ≥12 | CARG-BC chemo toxicity risk (low / intermediate / high; ≥65 yr) | — |
-| 18–24 mo | Usual disease control with primary endocrine therapy (40%–70% shrinkage) | — |
-| Every 1–2 yr | Follow-up mammography if life expectancy ≥5–10 yr | — |
+| 0 to 5, 6 to 11, 12 or more | Low, intermediate and high CARG-BC risk of chemotherapy toxicity. The score is for age 65 and older. | — |
+| 18 to 24 months | How long primary endocrine therapy usually controls the tumor, which shrinks in 40% to 70% of patients. | — |
+| Every 1 to 2 years | Follow-up mammography while life expectancy is at least 5 to 10 years. | — |
 | Yearly | Gynecologic exam on tamoxifen with an intact uterus | — |
-| Cyclophosphamide | Causes myelosuppression, nausea/vomiting, and cystitis. Its metabolite acrolein causes chemical cystitis, so maintain excellent hydration. Mesna may prevent severe cystitis. | 2025 |
+| Cyclophosphamide | Causes myelosuppression, nausea and vomiting, and cystitis. Its metabolite acrolein causes chemical cystitis, so maintain excellent hydration. Mesna may prevent severe cystitis. | <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c,mcq-e761fdbaf9a3e692c91a5d37,mcq-754300e4e14e133ec8506c3d">Asked 4x · 2026, 2025, 2024, 2020</a></p>

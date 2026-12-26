@@ -10,7 +10,7 @@ Unhealthy substance use spans **hazardous (at-risk) use**, harmful use, and subs
 
 A standard drink holds 14 g (about 18 mL) of pure ethanol. This equals 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits. Cannabis potency is rising, and the at-risk amount for adults is unclear. Any cannabis use could therefore be considered at-risk in older adults.
 
-Older benchmarks for healthy adults aged ≥65 taking no medications advised ≤3 drinks daily and ≤7 weekly. The 2020–2025 Dietary Guidelines replaced this with ≤2 drinks a day for men and ≤1 for women, for all adults, on drinking days.
+Older benchmarks for healthy adults aged 65 or older taking no medications advised no more than 3 drinks a day and 7 a week. The 2020–2025 Dietary Guidelines replaced this with 2 drinks or less a day for men and 1 or less for women, for all adults, on drinking days.
 
 > Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
 
@@ -26,9 +26,9 @@ Complete abstinence remains advised whenever alcohol poses heightened risk, as i
 | Alcohol benchmark | Threshold |
 |---|---|
 | Standard drink (14 g ethanol) | 355 mL beer, 148 mL table wine, or 44 mL distilled spirits |
-| Earlier older-adult limit (healthy, no medications) | ≤3 drinks/day and ≤7/week |
-| 2020–2025 Dietary Guidelines (all adults) | ≤2 drinks/day (men) or ≤1 drink/day (women) |
-| Binge drinking | ≥5 drinks (men) or ≥4 drinks (women) on one occasion |
+| Earlier older-adult limit (healthy, no medications) | No more than 3 drinks a day and 7 a week. |
+| 2020–2025 Dietary Guidelines (all adults) | Up to 2 drinks a day for men, and up to 1 for women. |
+| Binge drinking | At least 5 drinks for men, or 4 for women, on a single occasion. |
 
 ### Epidemiology and prescription misuse
 Alcohol and tobacco (mainly cigarettes) are the two most common substances used in later life. **Alcohol use disorder (AUD)** is frequently underdiagnosed. Smoking rates have stayed stable in older adults while falling in the general adult population.
@@ -90,10 +90,10 @@ Co-prescribing multiplies adverse events, compounded by multiple prescribers, bo
 
 | Substance–drug combination | Clinical effect |
 |---|---|
-| Alcohol + niacin | Flushing and itching |
-| Alcohol + nitrates | Hypotension |
-| Opioids + sedatives | Excessive sedation and respiratory depression |
-| Alcohol + benzodiazepines | Magnified injury and cognitive impairment |
+| Alcohol and niacin | Flushing and itching. |
+| Alcohol and nitrates | Hypotension. |
+| Opioids and sedatives | Excessive sedation and respiratory depression. |
+| Alcohol and benzodiazepines | Magnified injury and cognitive impairment. |
 | Smoking + cytochrome P450 (CYP450) 1A2 substrates (clozapine, olanzapine, theophylline) | Smoking lowers drug levels; stopping, including during a hospital stay, raises them. Watch for toxicity and review the dose |
 
 ### Benzodiazepines and physical dependence
@@ -104,9 +104,11 @@ Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzo
 - Severe generalized anxiety disorder
 - Periprocedural anesthesia
 
-Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam also represent ≥3 CNS-active drugs, an avoid combination for falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
+Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam are also 3 or more CNS-active drugs, a combination to avoid because of falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
 
-Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>. Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
+Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>.
+
+Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
@@ -190,11 +192,11 @@ Problem-solving therapy (PST) defines one problem, selects a feasible solution, 
 **Algorithm — SBIRT screening, assessment, and referral pathway (p. 321–324, 326)**
 
 ```flow
-Screen with nonstigmatizing language using age-adjusted tools such as AUDIT, AUDIT-C, MAST-G, or CARET (p. 321–323) -> Complete DSM-5 SUD assessment, medication reconciliation, comorbidity review, and cognitive plus fall-risk exam (p. 323)
-Suspected SUD or acute alcohol or benzodiazepine withdrawal risk (p. 323–324)?
-yes: Arrange inpatient or closely monitored care for withdrawal, refer to age-tailored specialty SUD care, and offer pharmacotherapy (p. 324)
-no: Deliver nonjudgmental brief advice or brief intervention (15 minutes to four 1-hour sessions) using MI, adapted CBT, or PST (p. 323–324)
-Maintain longitudinal nonjudgmental follow-up, treating return to use as a prompt to adjust care and re-engage (p. 324, 326)
+Screen in words that do not shame, with a tool adjusted for age such as AUDIT, AUDIT-C, MAST-G or CARET -> Then do a full assessment by the DSM-5. Go through the drugs and other diseases, and test cognition and the risk of falls
+Do you suspect a disorder, or a risk of acute withdrawal from alcohol or benzodiazepines?
+yes: Arrange inpatient or closely monitored care for the withdrawal, refer to specialist care for older adults, and offer drug treatment
+no: Give brief advice without judging, or a brief intervention of 15 minutes to four 1-hour sessions, with MI, adapted CBT or PST
+Stay in touch over time. If the patient returns to use, adjust the care and bring the patient back in
 ```
 
 ### Acute withdrawal care
@@ -207,20 +209,20 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 
 | AUD medication | Dose | Key profile and contraindications |
 |---|---|---|
-| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly | Only AUD drug tested in short-term older-adult RCTs; can start while still drinking; safe with HIV therapy. Requires ≥7–10 opioid-free days; avoid in decompensated cirrhosis, acute hepatitis, or liver failure, and use with caution in hepatitis or compensated cirrhosis. Side effects: nausea, vomiting, headache, fatigue, somnolence, injection-site reactions. |
-| Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min) | Eases protracted withdrawal and craving after initial abstinence; safe in liver disease and with opioids; combinable with naltrexone. Avoid if CrCl <30 mL/min; three-times-daily dosing challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
-| Disulfiram | 250 mg orally daily (range 125–500 mg) | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. Requires ≥12 hours abstinence and full consent; the reaction can still occur up to 14 days after the last dose; avoid in liver or cardiovascular disease; generally avoid in older adults. |
+| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly. | It is the only AUD drug tested in short-term older-adult RCTs. It can be started while the patient still drinks. It is safe with HIV medicines. It needs at least 7 to 10 opioid-free days.<br><br>Avoid it in decompensated cirrhosis, acute hepatitis or liver failure, and use it with caution in hepatitis or compensated cirrhosis. Side effects: nausea, vomiting, headache, fatigue, somnolence. It can also cause injection-site reactions. |
+| Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min). | It eases protracted withdrawal. It works best after initial abstinence. Like naltrexone, it can reduce craving. It is safe in liver disease and with opioids. It can be combined with naltrexone. Avoid it if CrCl is under 30 mL/min. Taking it three times a day challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
+| Disulfiram | 250 mg orally daily (range 125–500 mg). | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. It requires at least 12 hours of abstinence and full consent. The reaction can still occur up to 14 days after the last dose. Avoid it in liver or cardiovascular disease. It is generally not recommended in older adults. |
 
 > Current practice (not the book): Exam: naltrexone needs 7 to 10 opioid-free days. Now: that interval is for short-acting opioids; wait up to 14 days after methadone or buprenorphine. <span class="study-source-link">— naltrexone label, 2026</span>
 
 **Algorithm — selecting pharmacotherapy for alcohol use disorder (p. 324–325)**
 
 ```flow
-Confirm moderate-to-severe AUD and assess liver status, renal function, and prescribed opioid need (p. 324–325)
-Acute hepatitis, liver failure, or concurrent prescribed opioid use present (p. 324–325)?
-yes: Avoid naltrexone and consider acamprosate after initial abstinence, reducing dose in renal insufficiency and avoiding in severe renal impairment (p. 324–325)
-no: Offer naltrexone orally (can start while drinking) or monthly IM injection as first-line therapy (p. 324–325)
-Generally avoid disulfiram in older adults because acetaldehyde reactions endanger cardiovascular and hepatic comorbidities (p. 324–325)
+Confirm a moderate-to-severe AUD. Check the liver, the kidneys, and whether the patient needs an opioid
+Does the patient have acute hepatitis or liver failure, or take a prescribed opioid?
+yes: Avoid naltrexone. Consider acamprosate after the patient has stopped drinking. Lower its dose in renal insufficiency, and avoid it in severe renal impairment
+no: Offer naltrexone first, by mouth or as a monthly injection into the muscle. The oral drug can start while the patient still drinks
+In general avoid disulfiram in older adults, because its reaction is dangerous in heart and liver disease
 ```
 
 **Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes, and in Israel the health basket covers inpatient and home detoxification, outpatient clinics, and methadone or buprenorphine<span class="study-source-link"> (National Health Insurance Law, 2026)</span>.
@@ -230,8 +232,8 @@ Generally avoid disulfiram in older adults because acetaldehyde reactions endang
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
-| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1. Typical buprenorphine maintenance is 16 to 24 mg daily. The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk. Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias. It needs no renal dose adjustment. Naloxone deters injection misuse. The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>. The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. The combination is not recommended in severe hepatic impairment. |
-| Extended-release naltrexone | 380 mg deep gluteal IM monthly | Full antagonist requiring ≥7–10 opioid-free days; suits co-occurring AUD + OUD; contraindicated when opioids are needed for pain. Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
+| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1. Typical buprenorphine maintenance is 16 to 24 mg daily. The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk. Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias. It needs no renal dose adjustment. Naloxone deters injection misuse.<br><br>The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>. The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. The combination is not recommended in severe hepatic impairment. |
+| Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist. It needs at least 7 to 10 opioid-free days. It suits patients with both AUD and opioid use disorder (OUD). It is contraindicated when opioids are needed for pain. Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
@@ -276,15 +278,15 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | Number | What it means | Asked? |
 |---|---|---|
 | 14 g (18 mL) ethanol | 1 standard drink (355 mL beer, 148 mL wine, 44 mL spirits) | — |
-| ≥5 (men), ≥4 (women) | Binge drinking: drinks per single occasion | — |
+| At least 5 for men, 4 for women | Binge drinking, counted as drinks on a single occasion. | — |
 | ≥2 of 11 criteria (12 mo) | Diagnostic and Statistical Manual (DSM-5) substance use disorder (SUD): 2–3 mild, 4–5 moderate, ≥6 severe | — |
 | AUDIT ≥5 (AUDIT-C ≥3) | Alcohol Use Disorders Identification Test (AUDIT): older-adult unhealthy drinking (≥8 adult disorder) | — |
 | MAST-G ≥5 (Short ≥2) | Michigan Alcohol Screening Test–Geriatric (MAST-G) positive (95% sensitivity, 78% specificity) | — |
 | CAGE ≥1 | Cut down, Annoyed, Guilty, Eye-opener: positive in older adults and women (86% sensitivity for lifetime disorder; poor for binge use) | — |
 | 50–100 mg/day | Oral thiamine in alcohol withdrawal | — |
-| ≥3 CNS-active drugs | Avoid combining three or more central nervous system (CNS) drugs from the Beers interaction list because of falls and fractures | — |
-| 50–100 mg/day orally; 380 mg monthly intramuscular | Naltrexone; needs ≥7–10 opioid-free days | — |
-| 666 mg three times daily | Acamprosate; 333 mg if creatinine clearance 30–50 mL/min, avoid below 30 | — |
+| 3 or more CNS-active drugs | Avoid combining them, from the Beers list of central nervous system drugs, because of falls and fractures. | — |
+| 50 to 100 mg a day by mouth, or 380 mg monthly intramuscularly | Naltrexone. It needs at least 7 to 10 opioid-free days. | — |
+| 666 mg three times daily | Acamprosate. With a creatinine clearance of 30 to 50 mL/min, give 333 mg. Avoid it below 30. | — |
 | 250 mg/day (≥12 h abstinent) | Disulfiram (avoid in liver or heart disease and generally in older adults) | — |
 | 16–24 mg/day | Buprenorphine–naloxone (4:1) maintenance; start 4/1 mg, total 8/2 mg on day 1 | — |
 | 1 mg twice daily from day 8 (12 wk total) | Varenicline after 0.5 mg once daily on days 1–3 and 0.5 mg twice daily on days 4–7. Start 1 week before the quit date | — |
@@ -307,7 +309,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **Benzodiazepine use prevalence** | Estimated **13%** among older adults (up to one-third long term) | Approximately **9%** of adults aged **65–80** use benzodiazepines (higher than in younger adults) |
 
 - **Alcohol and binge drinking:** **10%–15%** of adults over age 65 report problematic drinking behaviors, and in survey data **12.8%** of older adults reported binge drinking (≥4 drinks on one occasion for women or ≥5 for men on ≥1 day) in the past 30 days.
-- **Cannabis trends and motives:** Reported older-adult cannabis use rose nearly **50%** between 2016 and 2018, and one analysis found a **1,804%** relative increase in cannabis-related ED visits among adults aged ≥65. In one survey (Yang et al., 2020), **15%** of older adults used cannabis in the past 3 years—half regularly and mostly for medical purposes (pain control, anxiety or depression, and insomnia), with many starting for the first time after age 60.
+- **Cannabis trends and motives:** Reported older-adult cannabis use rose nearly **50%** between 2016 and 2018, and one analysis found a **1,804%** relative increase in cannabis-related ED visits among adults aged ≥65.
+- In one survey (Yang et al., 2020), **15%** of older adults used cannabis in the past 3 years—half regularly and mostly for medical purposes (pain control, anxiety or depression, and insomnia), with many starting for the first time after age 60.
 
 <figure><img src="hams8e_ch35_figure-35-1_192746c9.webp" alt="Figure 35.1"><figcaption>Continuum of substance use, misuse, and substance use disorder (Ham's 8e, Fig. 35.1, p. 372)</figcaption></figure>
 
@@ -333,7 +336,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **AUDIT-C positive cutoff** | Single cutoff of **≥3** | **≥4** in men and **≥3** in women on a **0–12** scale (0 reflects no alcohol use) |
 
 - **Communication and cognitive impairment:** Older adults rarely view their alcohol use as problematic or raise it unprompted. Ask **permission** before discussing tobacco use, and approach substance use with open-ended, curious, nonjudgmental questions. In patients with **dementia**, collaborate with the healthcare proxy, next of kin, or caregiver, and obtain collateral history with the patient's permission.
-- **Brief alcohol screens:** Both the **Single Alcohol Screening Question (SASQ)** and **AUDIT-C** take ≤1 minute. A response of **≥1** on the SASQ prompts follow-up with the 11-item **Alcohol Symptom Checklist**; ask average drinking days per week and drinks per drinking day to clarify weekly intake. The **AUDIT-C** is the only alcohol screen specifically designed for international use; follow positive scores with the 10-item AUDIT, DSM-5-TR criteria, or the Alcohol Symptom Checklist.
+- **Brief alcohol screens:** Both the **Single Alcohol Screening Question (SASQ)** and **AUDIT-C** take ≤1 minute. A response of **≥1** on the SASQ prompts follow-up with the 11-item **Alcohol Symptom Checklist**; ask average drinking days per week and drinks per drinking day to clarify weekly intake.
+- The **AUDIT-C** is the only alcohol screen specifically designed for international use; follow positive scores with the 10-item AUDIT, DSM-5-TR criteria, or the Alcohol Symptom Checklist.
 
 **AUDIT-C (Alcohol Use Disorders Identification Test–Consumption)**
 
@@ -435,7 +439,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **Buprenorphine** | Partial opioid agonist | Historically limited by specialized training and licensing requirements (barriers removed since 2023); available in primary care |
 | **Naltrexone** | Opioid antagonist | Requires abstinence from all opioids for **≥7 days** before initiation |
 
-- **Smoking cessation dosing and quit schedules:** Reported NRT failure often reflects inadequate dosing—patients smoking **>10 cigarettes/day** may start at a **21 mg/day** transdermal patch and, if still smoking, escalate to **35 mg/day** (21 + 14 mg patches) or **42 mg/day** (two 21 mg patches). Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12).
+- **Smoking cessation dosing and quit schedules:** Reported NRT failure often reflects inadequate dosing—patients smoking **>10 cigarettes/day** may start at a **21 mg/day** transdermal patch and, if still smoking, escalate to **35 mg/day** (21 + 14 mg patches) or **42 mg/day** (two 21 mg patches).
+- Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12).
 - **Stimulant / cocaine use disorder:** No approved pharmacotherapies exist; **contingency management**—including **voucher-based reinforcement therapy (VBRT)** (escalating vouchers redeemed for goods/services on meeting goals) and equally effective **cash-based reinforcement therapy (CBRT)**—is an evidence-based psychosocial treatment.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 373–374, 376–377</p>
@@ -460,9 +465,13 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Israeli context
 
-**גמילה מעישון במסגרת סל הבריאות (משרד הבריאות וקופות החולים).** שירותי הגמילה מעישון כלולים בסל שירותי הבריאות **ללא עלות**: סדנאות גמילה קבוצתיות בקופות החולים וכן **המוקד הטלפוני הלאומי לגמילה מעישון של משרד הבריאות (`*6800`)**, המעניק ליווי וייעוץ אישי טלפוני ללא צורך בהפניה. משתתפים בתוכניות גמילה מוסדרות זכאים ל**הנחה של 85%** על תרופות מרשם ותחליפי ניקוטין לגמילה מעישון במסגרת הסל, בתיאום עם רופא המשפחה.
+**גמילה מעישון במסגרת סל הבריאות (משרד הבריאות וקופות החולים).** שירותי הגמילה מעישון כלולים בסל שירותי הבריאות **ללא עלות**: סדנאות גמילה קבוצתיות בקופות החולים וכן **המוקד הטלפוני הלאומי לגמילה מעישון של משרד הבריאות (`*6800`)**, המעניק ליווי וייעוץ אישי טלפוני ללא צורך בהפניה.
 
-**מסגרות טיפול בהתמכרויות (המחלקה לטיפול בהתמכרויות, משרד הבריאות).** טיפול תרופתי אחזקתי לנפגעי אופיאטים מנוהל בפיקוח משרד הבריאות: **מתדון (אדולן)** ניתן בלעדית במרכזי טיפול ציבוריים מפוקחים, בעוד **בופרנורפין/נלוקסון תת-לשוני** וכן **בופרנורפין בזריקה תת-עורית מושהית** (בופרנורפין בלבד, ללא נלוקסון) ניתנים במסגרות הציבוריות או במרפאות אמבולטוריות מורשות בליווי רפואי ופסיכוסוציאלי. לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות בכפוף להשתתפות עצמית חד-פעמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
+משתתפים בתוכניות גמילה מוסדרות זכאים ל**הנחה של 85%** על תרופות מרשם ותחליפי ניקוטין לגמילה מעישון במסגרת הסל, בתיאום עם רופא המשפחה.
+
+**מסגרות טיפול בהתמכרויות (המחלקה לטיפול בהתמכרויות, משרד הבריאות).** טיפול תרופתי אחזקתי לנפגעי אופיאטים מנוהל בפיקוח משרד הבריאות: **מתדון (אדולן)** ניתן בלעדית במרכזי טיפול ציבוריים מפוקחים, בעוד **בופרנורפין/נלוקסון תת-לשוני** וכן **בופרנורפין בזריקה תת-עורית מושהית** (בופרנורפין בלבד, ללא נלוקסון) ניתנים במסגרות הציבוריות או במרפאות אמבולטוריות מורשות בליווי רפואי ופסיכוסוציאלי.
+
+לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות בכפוף להשתתפות עצמית חד-פעמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
 
 ## Test yourself
 

@@ -16,7 +16,7 @@ In older adults, baseline oral temperature drops by **0.02°C per decade**, seri
 | :--- | :--- | :--- |
 | **Hypothalamic set point** | **Elevated** (e.g., 37°C → 39°C); typical rise **1–2°C** | **Unchanged** |
 | **Pyrogenic molecules** | Involved (exogenous pyrogens + pyrogenic cytokines) | **Not involved** |
-| **Mechanism** | Heat conservation (**vasoconstriction**) + production (**shivering**, hepatic nonshivering thermogenesis) + behavioral bundling | Uncontrolled heat gain (exogenous heat exposure or excess endogenous production) exceeding heat-loss capacity |
+| **Mechanism** | Heat conservation (**vasoconstriction**), heat production (**shivering**, hepatic nonshivering thermogenesis), and behavioral bundling | Uncontrolled heat gain (exogenous heat exposure or excess endogenous production) exceeding heat-loss capacity |
 | **Skin examination** | Often **cold** peripherally (vasoconstriction) during rise; warm/sweating when set point falls | **Hot and dry** (in heat stroke or drugs blocking sweating) |
 | **Response to antipyretics** | **Yes**—adequate aspirin or acetaminophen usually lowers temperature (even in hyperpyrexia) | **None**—rapidly fatal without physical cooling and trigger removal |
 
@@ -81,12 +81,12 @@ In older adults, baseline oral temperature drops by **0.02°C per decade**, seri
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Normal core range (neutral environment) & mean oral temp | Core 36.5–37.5°C; mean oral 36.6°C (95% CI 35.7–37.3°C) | pp. 133–134 |
-| Fever definition (99th percentile) & hyperpyrexia cutoff | Fever >37.7°C (>99.9°F); hyperpyrexia >41.5°C (>106.7°F) | p. 134 |
-| Age effect on baseline temp & mortality correlation | −0.02°C per 10-year age rise; +0.15°C baseline → +0.52% 1-y mortality | p. 134 |
-| Site offsets (rectal vs oral; unadjusted tympanic vs rectal) | Rectal +0.4°C (+0.7°F) vs oral; unadjusted tympanic −0.8°C (−1.6°F) vs rectal | p. 134 |
+| Fever definition (99th percentile) & hyperpyrexia cutoff | A temperature above 37.7°C (99.9°F), the 99th percentile in healthy people, is fever. Above 41.5°C (106.7°F) it is hyperpyrexia. | <span class="study-source-link">p. 134</span> |
+| Age effect on baseline temp & mortality correlation | Baseline temperature is 0.02°C lower for every 10 years of age. A baseline 0.15°C higher goes with 0.52% more 1-year mortality. | <span class="study-source-link">p. 134</span> |
+| Site offsets (rectal vs oral; unadjusted tympanic vs rectal) | Rectal readings are generally 0.4°C (0.7°F) higher than oral. Unadjusted tympanic readings are 0.8°C (1.6°F) lower than rectal. | <span class="study-source-link">p. 134</span> |
 | Ovulation temperature rise | ~0.6°C (~1°F) rise at ovulation, sustained through luteal phase | p. 134 |
 | Pyrogenic IV doses in humans (endotoxin, IL-1/TNF, IL-6) | Endotoxin 2–3 ng/kg; IL-1/TNF 10–100 ng/kg; IL-6 1–10 μg/kg | pp. 134–135 |
-| Periodic fever intervals (Pel-Ebstein; cyclic neutropenia) | Pel-Ebstein 3–10 d on/off; cyclic neutropenia every 21 d | p. 136 |
+| Periodic fever intervals (Pel-Ebstein; cyclic neutropenia) | Pel-Ebstein fever lasts 3–10 days, then 3–10 days without fever. Cyclic neutropenia brings fever every 21 days. | <span class="study-source-link">p. 136</span> |
 | Metabolic oxygen demand of fever | +13% oxygen consumption per 1°C rise above 37°C | pp. 136–137 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 20, pp. 133–137.</p>

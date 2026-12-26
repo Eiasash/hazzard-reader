@@ -55,7 +55,7 @@ IVIg and plasma exchange (PLEX) work in GBS, CIDP and myasthenia gravis. **Stero
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 458, pp. 3617, 3620–3622; Ch. 459, pp. 3626, 3630–3631.</p>
 
-- **First-line equal therapies:** **IVIg** (**2 g/kg** total over 5 daily infusions; often chosen first for ease and safety) or **plasmapheresis (PLEX)** (**40–50 mL/kg** exchange 4–6 times over 7–12 days; not simple plasma infusion). Meta-analysis shows therapy cuts mechanical ventilation nearly in half (**27% -> 14%** with PLEX) and increases 1-year full recovery (**55% -> 68%**) (pp. 3620–3621).
+- **First-line equal therapies:** **IVIg** (**2 g/kg** total over 5 daily infusions; often chosen first for ease and safety) or **plasmapheresis (PLEX)** (**40–50 mL/kg** exchange 4–6 times over 7–12 days; not simple plasma infusion). Meta-analysis shows that treatment cuts the need for mechanical ventilation nearly in half (**from 27% to 14%** with PLEX) and raises full recovery at 1 year (**from 55% to 68%**) <span class="study-source-link">(pp. 3620–3621)</span>.
 - **Critical do-nots:**
   - **Never give glucocorticoids**—steroids are ineffective in GBS (unlike CIDP) (p. 3621).
   - **Do not combine IVIg and PLEX**—combination therapy is no better than either alone (p. 3620).
@@ -111,7 +111,7 @@ Older adults with chronic or subacute progressive neuropathy require targeted sc
 | CSF cytoalbuminologic dissociation | Protein 1–10 g/L (100–1000 mg/dL); Brighton WBC <50 cells/μL; often normal ≤48 h | pp. 3619, 3621 |
 | Brighton onset-to-nadir window | 12 h to 28 days (plateau almost always ≤4 weeks) | pp. 3617, 3621 |
 | GBS immunotherapy dosing & window | Start ASAP (uncertain >2 wk): IVIg 2 g/kg over 5 d OR PLEX 40–50 mL/kg × 4–6 over 7–12 d | pp. 3620–3621 · 2025, 2024, 2023 |
-| GBS recovery & mortality | ~85% full functional recovery (1-yr full recovery 55% -> 68% with therapy); mortality <5%; 5–10% late relapse | pp. 3621–3622 |
+| GBS recovery & mortality | About 85% of patients regain full function. Treatment raises full recovery at 1 year from 55% to 68%. Mortality is under 5%. Between 5 and 10% relapse late. | <span class="study-source-link">pp. 3621–3622</span> |
 | Acute-onset CIDP thresholds | Deterioration >9 weeks after onset OR ≥3 relapses | p. 3622 |
 | CIDP IVIg trial & MGUS frequency | 3 monthly IVIg courses before declaring failure; up to 25% have MGUS | p. 3622 |
 | MGUS malignant transformation / Vasculitis survival | 30% of MGUS -> malignancy at 10 yr; >80% 5-yr survival in treated vasculitic neuropathy | pp. 3623–3624 |

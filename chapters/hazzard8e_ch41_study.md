@@ -52,7 +52,9 @@ title: Depression prevalence in adults aged 50 to 74 by physical condition count
 
 In high-income countries, **socioeconomic status (SES)** affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
 
-This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 82.9% in the most affluent decile versus 80.6% in the most deprived by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
+This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age.
+
+All groups show a **steep rise at age 50**, reaching 82.9% in the most affluent decile versus 80.6% in the most deprived by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
 
 ### Global socioeconomic patterns
 
@@ -133,7 +135,9 @@ The schedule shows the workload and is not a prescription to copy: in older adul
 
 ### Polypharmacy, potentially inappropriate medications, and deprescribing
 
-MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications. Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
+MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications.
+
+Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
 
 Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
 
@@ -157,15 +161,17 @@ In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxa
 | Adverse drug events | Side effects outweigh therapeutic value |
 | Medication cost | Financial burden affecting adherence or well-being |
 
-Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop, and begin with the drug that has the least benefit for its harm and the lowest risk of withdrawal or rebound<span class="study-source-link"> (JAMA Internal Medicine, 2015)</span>. Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
+Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop, and begin with the drug that has the least benefit for its harm and the lowest risk of withdrawal or rebound<span class="study-source-link"> (JAMA Internal Medicine, 2015)</span>.
+
+Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
 
 **Algorithm — systematic deprescribing in multiple chronic conditions (p. 610–611)**
 
 ```flow
-Review every medication using explicit criteria (Beers, STOPP/START) and implicit judgment (10-question MAI) (p. 610–611)
-Any deprescribing trigger present: no valid indication, duplication, organ impairment, interaction, lack of time to benefit, low effect, adverse event, or high cost (p. 611)?
-yes: Incorporate patient and family goals, plan tapering or stopping, and monitor for clinical effects (p. 611)
-no: Continue evidence-based therapy and reassess when organ function or health trajectory changes (p. 610–611)
+Review every drug with explicit criteria (Beers, STOPP/START) and with judgment (the 10 questions of the MAI)
+Is there a reason to stop: no valid indication, a duplicate, weak kidneys or liver, an interaction, no time to benefit, a small effect, a side effect or a high cost?
+yes: Ask about the goals of the patient and the family, plan how to taper or stop, and watch what happens
+no: Go on with the drug, and check again when the function of an organ or the general health changes
 ```
 
 ### Appraising limited clinical trial evidence
@@ -188,7 +194,9 @@ Primary care clinicians face time and administrative limits when coordinating sp
 
 Most daily care for older adults with MCC comes from **informal caregivers**, meaning unpaid family or friends. Almost half of caregivers also assist with health tasks like coordinating visits and managing medications. Because help is often bidirectional with active recipient involvement, clinicians increasingly use the term "care partners."
 
-Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient. Almost half of caregivers were not asked during routine visits whether they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
+Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient.
+
+Almost half of caregivers were not asked during routine visits whether they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
 
 Follow three practical steps to partner effectively with caregivers:
 
@@ -220,7 +228,9 @@ Validated tools guide these conversations across care settings. The **Patient Pr
 
 **Treatment burden** is the negative effect of managing treatments and health tasks on quality of life. Approximately 40% of older adults report treatment burden. Patients and caregivers average 2 hours per day on health tasks, such as checking blood sugar. They also spend an average of 2 hours per health care visit.
 
-Heavy burden triggers a **self-reinforcing cycle**: workload increases the risk of nonadherence, which may lead to poor control (eg, high BP), and clinicians then further intensify therapy. Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
+Heavy burden triggers a **self-reinforcing cycle**: workload increases the risk of nonadherence, which may lead to poor control (eg, high BP), and clinicians then further intensify therapy.
+
+Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
 
 ### Refining and aligning the treatment plan
 
@@ -236,10 +246,10 @@ Guided by priorities, trajectory, and time to benefit, **periodically review all
 **Algorithm — stepwise patient-centered care for multiple chronic conditions (p. 612–613)**
 
 ```flow
-Elicit, document, and share patient health goals and priorities across the care team (p. 612–613) -> Ask permission to discuss health trajectory over 1–2, 2–5, 6–10, or 10+ year horizons (p. 613) -> Evaluate treatment burden (approximately 40% affected, average 2 hours/day on tasks) and compare time to benefit against trajectory (p. 613)
-Care harmful, overly burdensome, or misaligned with priorities and time to benefit (p. 613)?
-yes: Stop or simplify misaligned care, align clinicians around shared priorities, and respect informed patient choices (p. 613)
-no: Continue goal-concordant care and revisit priorities after major health or life transitions (p. 613)
+Ask the patient about goals and priorities, write them down, and share them with the team -> Ask for permission to talk about the next 1–2, 2–5, 6–10 or 10+ years -> Ask about the burden of treatment, which affects about 40%, with 2 hours a day on average. Compare the time to benefit with the life expectancy
+Is the care harmful or too heavy, or does it not fit the priorities and the time to benefit?
+yes: Stop or simplify it, agree with the other clinicians on the shared priorities, and respect the choice of an informed patient
+no: Go on, and ask about the priorities again after a major change in health or life
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=41#p612">Hazzard p. 612–613</a></p>
@@ -269,18 +279,18 @@ Programs succeed best when integrated into existing health systems and targeted 
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | 1 in 3 | Adults worldwide with more than one chronic condition | — |
-| ≥ 1 year | Minimum duration defining a chronic condition (ongoing care or ADL limit) | — |
+| 1 year or more | How long a condition must last to count as chronic, while it needs ongoing care or limits daily activities. |
 | ≥ 2 conditions | Diagnostic threshold defining multiple chronic conditions (MCC) | — |
 | > 4 drugs | Medication count threshold where injurious fall risk increases | — |
-| > 5 / ≥ 5 drugs | Polypharmacy (~50% of adults ≥ 65 take > 5; up to 91% in long-term care take ≥ 5) | — |
+| 5 or more drugs | Polypharmacy. About 50% of adults 65 or older take more than 5 regular medicines. In long-term care, up to 91% take 5 or more. |
 | 20%–79% | Older adults taking at least one potentially inappropriate medication | — |
-| 10 questions | Medication Appropriateness Index (MAI) structured review items | — |
-| 12 drugs / 19 doses | Regimen from applying single-disease guidelines to 5 chronic conditions | — |
-| 2–3 years | Antihypertensive treatment lag time to clinical benefit | — |
-| ~10 years | Estimated lag time to clinical benefit for many cancer screenings | — |
+| 10 questions | What the Medication Appropriateness Index (MAI) asks about each medicine. |
+| 12 drugs / 19 doses | The daily regimen that single-disease guidelines gave one woman with 5 chronic conditions. |
+| 2–3 years | How long blood pressure treatment takes to give clinical benefit. |
+| About 10 years | How long many cancer screenings take to give clinical benefit. |
 | 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
-| 1% ARR (50% RRR) | 2% to 1% risk drop; use ARR over RRR in decisions | — |
-| ~40%; 2 hours | Older adults reporting treatment burden; daily hours on health tasks (and per visit) | — |
+| 1% ARR (50% RRR) | A fall in risk from 2% to 1%. Base decisions on the absolute risk reduction (ARR), not the relative one (RRR). |
+| About 40% | The share of older adults who report some treatment burden. Health tasks take about 2 hours a day, and each health care visit another 2. |
 
 <p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard pp. 605–614</a></p>
 
@@ -289,10 +299,10 @@ Programs succeed best when integrated into existing health systems and targeted 
 <div lang="he" dir="rtl">
 <p dir="rtl"><strong>תפקוד ותמיכה בבית.</strong> בשנת 2025 כ־24% מבני 65 ומעלה בישראל גרו לבדם. יש לברר אילו פעולות האדם מסוגל לבצע ומי יכול לעזור כשהוא זקוק לכך. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=2">למ״ס, 2026</a></p>
 <p dir="rtl"><strong>שימוש בשירותי אשפוז.</strong> בני 65 ומעלה היוו 38.8% מהאשפוזים במחלקות הכלליות בישראל ב־2023. שיעור האשפוזים לאלף נפש עלה מ־283 בגילי 65–74 ל־588 בגיל 85 ומעלה. <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל, 2025, לוחות 2.22–2.26</a></p>
-<p><strong>ניהול הטיפול התרופתי במטופל עם מחלות כרוניות (חוזר מינהל הרפואה 3/2013).</strong> החוזר קובע שלושה עקרונות מחייבים בעת רישום תכשיר: פירוט הקשר בין התכשיר לאבחנה הקלינית ברשומה הרפואית, בדיקת מכלול הטיפול התרופתי (לרבות תוספי תזונה, תכשירים ללא מרשם, אורחות חיים, תרופות ממטפלים אחרים ותיעוד ניפוק בפועל) והתאמתו למצב הבריאותי העדכני, ומתן תמצית עדכנית כתובה של כלל התרופות והוראות הנטילה למטופל (בעברית עם שמות התכשירים באותיות לטיניות, ומומלץ גם בשפה המותאמת למטופל).</p>
+<p><strong>ניהול הטיפול התרופתי במטופל עם מחלות כרוניות (חוזר מינהל הרפואה 3/2013).</strong><br><br>החוזר קובע שלושה עקרונות מחייבים בעת רישום תכשיר: פירוט הקשר בין התכשיר לאבחנה הקלינית ברשומה הרפואית, בדיקת מכלול הטיפול התרופתי (לרבות תוספי תזונה, תכשירים ללא מרשם, אורחות חיים, תרופות ממטפלים אחרים ותיעוד ניפוק בפועל) והתאמתו למצב הבריאותי העדכני, ומתן תמצית עדכנית כתובה של כלל התרופות והוראות הנטילה למטופל (בעברית עם שמות התכשירים באותיות לטיניות, ומומלץ גם בשפה המותאמת למטופל).</p>
 
-<p>בדיקת מכלול הטיפול היא <strong>חובה</strong> בעת מתן מרשם חדש או חידוש מרשם לתכשיר כרוני וכן סמוך לשחרור מאשפוז (חובה במחלקה המאשפזת טרם השחרור, ואם ניתן גם בקהילה לאחריו), ו<strong>מומלצת</strong> באופן ייעודי אחת לשנה. כאשר רושם המרשם אינו הרופא המטפל העיקרי (למשל רופא המשפחה בקהילה), עליו לשקול שינוי מיידי מול המלצה והפניה לרופא העיקרי ולהעביר אליו מידע בכתב על כל שינוי. (משרד הבריאות, חוזר מינהל הרפואה מס׳ 3/2013, 13 בינואר 2013; תחילה אפריל 2013.)</p>
-<p><strong>ייעוץ גריאטרי והערכה גריאטרית מקיפה בסל הבריאות.</strong> ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית (בראשות רופא מומחה בגריאטריה, עם אחות גריאטרית, עובד/ת סוציאלי/ת ולפי הצורך רוקח קליני ומקצועות בריאות נוספים) כלולים בסל הבריאות ובאחריות קופות החולים בהפניית רופא המשפחה. השירות מיועד במיוחד למבוגרים הנוטלים בקביעות <strong>שש תרופות או יותר</strong>, הסובלים מ<strong>אשפוזים חוזרים</strong>, או המתמודדים עם <strong>תחלואה המצריכה פניות מרובות לרופאים מומחים</strong> (וכן למטופלים בסיכון גבוה להידרדרות או עם תסמונות גריאטריות שלא טופלו).</p>
+<p>בדיקת מכלול הטיפול היא <strong>חובה</strong> בעת מתן מרשם חדש או חידוש מרשם לתכשיר כרוני וכן סמוך לשחרור מאשפוז (חובה במחלקה המאשפזת טרם השחרור, ואם ניתן גם בקהילה לאחריו), ו<strong>מומלצת</strong> באופן ייעודי אחת לשנה.<br><br>כאשר רושם המרשם אינו הרופא המטפל העיקרי (למשל רופא המשפחה בקהילה), עליו לשקול שינוי מיידי מול המלצה והפניה לרופא העיקרי ולהעביר אליו מידע בכתב על כל שינוי. (משרד הבריאות, חוזר מינהל הרפואה מס׳ 3/2013, 13 בינואר 2013; תחילה אפריל 2013.)</p>
+<p><strong>ייעוץ גריאטרי והערכה גריאטרית מקיפה בסל הבריאות.</strong> ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית (בראשות רופא מומחה בגריאטריה, עם אחות גריאטרית, עובד/ת סוציאלי/ת ולפי הצורך רוקח קליני ומקצועות בריאות נוספים) כלולים בסל הבריאות ובאחריות קופות החולים בהפניית רופא המשפחה.<br><br>השירות מיועד במיוחד למבוגרים הנוטלים בקביעות <strong>שש תרופות או יותר</strong>, הסובלים מ<strong>אשפוזים חוזרים</strong>, או המתמודדים עם <strong>תחלואה המצריכה פניות מרובות לרופאים מומחים</strong> (וכן למטופלים בסיכון גבוה להידרדרות או עם תסמונות גריאטריות שלא טופלו).</p>
 
 <p>מומלץ שבן משפחה שמכיר היטב את המטופל יצטרף לבדיקה; ההערכה כוללת סקירת תרופות ותוספים לשלילת אינטראקציות, המלצות אילו תרופות להתחיל או להפסיק, והעברת הסיכום לרופא המשפחה המרכז את הטיפול. (משרד הבריאות, דף ״ייעוץ רפואי גריאטרי״, 18 בדצמבר 2023.)</p>
 </div>

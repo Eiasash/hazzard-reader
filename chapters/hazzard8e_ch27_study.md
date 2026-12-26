@@ -44,7 +44,7 @@ Slow **gait speed** alone predicts in-hospital death, major complications, and f
 | --- | --- | --- |
 | Frailty phenotype | 5 physical domains | Research use, postoperative delirium |
 | FRAIL Scale | Fatigue, resistance, ambulation, illnesses, weight loss | Delirium, emergency-surgery risk |
-| Edmonton Frail Scale | 9 domains, score 0–17. Printed table says "17 deficits" | Postoperative complications |
+| Edmonton Frail Scale | 9 domains, score 0–17 | Postoperative complications |
 | Clinical Frailty Scale (CFS) | 9-point judgment scale | Mortality, nonhome discharge |
 | Risk Analysis Index | 14 items (age, sex, cancer, comorbidities, residence, function) | Outcomes up to 1 year |
 | Frailty Index | At least 30 health variables | Mortality, sensitive to change |
@@ -132,11 +132,11 @@ Provide clear anticipatory guidance on pain and anesthesia. Pair this guidance w
 **Algorithm — preoperative geriatric vulnerability screening (pp. 372–377)**
 
 ```flow
-Assess baseline frailty and gait speed rather than excluding surgery by chronologic age alone (pp. 372–373) -> Screen nutrition (weight loss > 10% in 6 mo or > 5% in 1 mo) and fall history in prior 6 months (pp. 373–374)
-Complete 4-question Short Simple Screening Test, Mini-Cog, and mood or substance screening (p. 374)
+Judge frailty and gait speed, not age alone. -> Ask about weight loss of more than 10% in 6 months or 5% in 1 month, and about even one fall in the last 6 months.
+Do the four-question Short Simple Screening Test, a Mini-Cog, and a screen for mood and substance use.
 Are any frailty, nutritional, functional, fall, cognitive, or mood vulnerabilities detected (p. 374)?
-yes: Perform full ADL and instrumental activities of daily living (IADL), MNA, cognitive, and fall-risk workup, align goals with surrogates, plan prehabilitation and recovery support, and complete organ-specific cardiac and pulmonary risk stratification (pp. 374, 377)
-no: Proceed to organ-specific cardiac and pulmonary risk stratification and interdisciplinary care coordination (p. 377)
+yes: Do the full assessment of daily activities, nutrition, cognition and falls. Agree on goals with the patient and the surrogate, and plan prehabilitation and recovery support. Then assess the cardiac and pulmonary risk.
+no: Go on to the cardiac and pulmonary risk, and coordinate the care with the team.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=27#p373">Hazzard pp. 373–374</a></p>
@@ -389,11 +389,11 @@ In practice, omit the DOAC for 1 day before a low-bleeding-risk procedure and 2 
 **Algorithm — perioperative warfarin and DOAC interruption (p. 380)**
 
 ```flow
-Assess surgical bleeding risk, thrombotic risk, renal function, and delay elective surgery at least 3 months after DVT or PE (p. 380)
-Is the patient taking chronic warfarin rather than a DOAC (p. 380)?
-yes: Hold 4 doses for INR goal 2.0-3.0 to reach INR under 1.5, check day-of-surgery INR, and bridge urgent VTE cases with LMWH stopped 24 hours preoperatively (p. 380)
-no: Hold DOAC 1 to 4 days preoperatively based on bleeding risk, thrombotic risk, and renal function without heparin bridging (p. 380)
-Confirm postoperative hemostasis before resuming anticoagulation (p. 380)
+Weigh the bleeding risk, the risk of thrombosis and the renal function. Put off elective surgery for at least 3 months after a DVT or PE.
+Is the patient on warfarin, and not on a DOAC?
+yes: If the INR goal is 2.0 to 3.0, hold four doses, so that the INR falls below 1.5. With a goal above 3.0, it may take longer. Measure the INR on the day of surgery. After a recent clot, bridge with LMWH and stop it 24 hours before surgery.
+no: Stop the DOAC 1 to 4 days before surgery. No heparin bridge is needed.
+Make sure that the bleeding has stopped before you restart the anticoagulant.
 ```
 
 ### Antiplatelets and coronary stents
@@ -455,31 +455,36 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Direct oral anticoagulant (DOAC) | Stop **1–4 days** preoperatively by bleeding, thrombosis, and renal risk (no heparin bridging) | [p. 380](?chapter=27#p380) · 2024 |
-| DVT or PE surgery timing | Wait **≥3 months** after deep vein thrombosis (DVT) or pulmonary embolism (PE), or bridge urgent warfarin with low-molecular-weight heparin (LMWH) at international normalized ratio (INR) <2.0 (stop 24 h, consider restart 24–48 h) | [p. 380](?chapter=27#p380) · 2024 |
-| Left ventricular ejection fraction (LVEF) | **<40%** raises death risk, while preserved-LVEF heart failure (2/3 of cases) also raises major adverse cardiac events (MACE) | [p. 375](?chapter=27#p375) · 2023 |
+| Stopping a direct oral anticoagulant (DOAC) | Stop it 1 to 4 days before surgery, by the bleeding risk, the risk of thrombosis and the renal function. No bridging is needed. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Surgery after a deep vein thrombosis (DVT) or pulmonary embolism (PE) | Put off elective surgery for at least 3 months. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| When it cannot wait | On warfarin, bridge with low-molecular-weight heparin (LMWH) while the INR is below 2.0. Stop LMWH 24 hours before surgery, and consider it again 24 to 48 hours after. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Left ventricular ejection fraction (LVEF) | Below 40% the risk of death rises. Heart failure with a preserved LVEF raises the risk of cardiac events too. It makes up two-thirds of heart failure in older adults. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2023</span> |
 | Clopidogrel hold | After coronary stenting: stop **5–7 days** if interrupted (or continue in selected patients), intravenous antiplatelet bridge only for selected high-risk patients, keep aspirin unless catastrophic bleeding | [AHA/ACC guideline](?chapter=27#ch27-clopidogrel) · <span class="exam-chip">2022</span> |
 | Stress-testing cutoff | **<4 metabolic equivalents (METs)** or unknown + elevated risk: pharmacologic imaging only if altering care (<1% MACE or ≥4 METs proceeds) | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
 | Revised Cardiac Risk Index (RCRI) | Creatinine **>2.0 mg/dL** (≈ 177 µmol/L, calculated) = 1 of 6 points, prediabetes and isolated right bundle-branch block = 0 | [Lee et al., Circulation, 1999](?chapter=27#ch27-rcri) · 2021 |
-| Padua venous thromboembolism (VTE) score | **≥4** = high risk (32-fold VTE) in hospitalized medical patients: cancer, prior VTE, immobility ≥3 d, thrombophilia (**3**), trauma or surgery ≤1 mo (**2**), age ≥70, cardiorespiratory failure, myocardial infarction or stroke, infection or rheumatologic, body mass index ≥30 (printed >30), hormones (**1**) | [p. 1522](?chapter=96#p1522) · 2021 |
-| Cardiac deaths | Estimated **25%–30%** of perioperative deaths | [p. 375](?chapter=27#p375) · 2020 |
-| Adverse-event timing | Half occur within **3 weeks** of surgery | [p. 376](?chapter=27#p376) · 2020 |
-| Age >80 y mortality | **26%** 30-day all-cause mortality after major noncardiac surgery with any complication vs 4% without | [p. 372](?chapter=27#p372) |
+| Padua score for venous thromboembolism (VTE) in hospitalized medical patients | A score of 4 or more is high risk, with 32-fold more VTE. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Padua: 3 points each | An earlier VTE. Immobility for 3 days or more. Thrombophilia. Active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> |
+| Padua: 2 points or 1 point | Trauma or surgery in the last month gives 2. One point each: age 70 or more, heart or lung failure, myocardial infarction or stroke, infection or rheumatologic disease, obesity and hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> |
+| Cardiac deaths | The heart causes an estimated 25% to 30% of all perioperative deaths. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2020</span> |
+| When complications come | Half of them come within 3 weeks of surgery. | <span class="study-source-link"><a href="?chapter=27#p376">p. 376</a></span> · <span class="exam-chip">2020</span> |
+| Death after age 80 | After major noncardiac surgery, 26% of patients with a complication died within 30 days, against 4% without one. | <span class="study-source-link"><a href="?chapter=27#p372">p. 372</a></span> |
 | Fried frailty | **≥3 of 5** criteria (prefrail: 1–2 criteria [<a href="?chapter=42#p621">p. 621</a>]). Text counts 2 of 5 criteria as prefrail [<a href="?chapter=42#p619">p. 619</a>]. Unintentional weight loss >10 lb [<a href="?chapter=42#p620">p. 620</a>] | [<a href="?chapter=27#p372">p. 372</a>], [<a href="?chapter=42#p619">pp. 619–621</a>] |
-| Frailty scales | Edmonton max **17**, Clinical Frailty Scale 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 items | [p. 373](?chapter=27#p373) |
-| Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient malnourished or at risk) | [p. 373](?chapter=27#p373) |
-| Functional dependency | **1 basic activity of daily living (ADL)** associated with 75% greater postoperative death odds, 4-item Short Simple Screening Test | [pp. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
-| Preoperative fall | **≥1 fall** in 6 mo (elective colorectal or cardiac) associated with ≥1 complication, higher 30-day readmission, facility discharge | [p. 374](?chapter=27#p374) |
-| Mini-Cog dementia | Predicts complications, longer stay, facility discharge, mortality **up to 4.5 yr** | [p. 374](?chapter=27#p374) |
-| Stroke age risk | Age **>65 years** independently predicts perioperative stroke | [p. 375](?chapter=27#p375) |
-| Pulmonary risk | Estimated **14%** major complications, 15%–20% pneumonia mortality | [p. 375](?chapter=27#p375) |
-| 7-day mortality | Preoperative risk outweighs anesthesia duration, experience, or type | [p. 376](?chapter=27#p376) |
-| Urinary catheter | Remove next morning, avoid **>48 h** unless unmanageable retention (no chronic antibiotic prophylaxis) | [p. 379](?chapter=27#p379) |
-| Postoperative delirium | 10%–15% general, 30% cardiac, **up to 50%** (one study) hip fracture | [p. 379](?chapter=27#p379) |
-| Arrhythmias | Atrial fibrillation ~**25%**, ventricular ectopy or nonsustained ventricular tachycardia may occur in >1/3 high-risk | [p. 380](?chapter=27#p380) |
-| Transfusion cutoff | Reserve for symptoms or possibly hemoglobin **<7 g/dL** (70 g/L) | [p. 380](?chapter=27#p380) |
-| Cognitive decline | **26%** (>60 y) at 1 wk (abdominal/orthopedic), off-pump bypass seems lower early (21% vs 29%) but similar at 6 mo (31% vs 38%) | [p. 380](?chapter=27#p380) |
-| Warfarin hold & reversal | Goal INR 2.0–3.0: hold **4 doses** to INR <1.5, vitamin K **1 mg** intravenous or 2.5 mg oral (24 h), urgent fresh frozen plasma or four-factor prothrombin complex concentrate | [p. 380](?chapter=27#p380), [p. 1522](?chapter=96#p1522) |
+| Frailty scales | The Edmonton scale goes up to 17. The Clinical Frailty Scale has 9 points. The Risk Analysis Index has 14 items and predicts up to 1 year. The Frailty Index needs at least 30 health variables. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a></span> |
+| Weight loss before surgery | More than 10% in 6 months or 5% in 1 month calls for a full nutritional assessment. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a></span> |
+| How common malnutrition is | Of older adults living in the community, about a third are malnourished or at risk. In hospital it is 86%. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a></span> |
+| One lost activity of daily living (ADL) | Dependence in just one goes with 75% greater odds of death after surgery. Screen with the four questions of the Short Simple Screening Test. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p374">p. 374</a></span> |
+| One fall in the 6 months before surgery | Before elective colorectal or cardiac surgery it goes with more complications, more readmissions within 30 days, and discharge to an institution. | <span class="study-source-link"><a href="?chapter=27#p374">p. 374</a></span> |
+| A Mini-Cog that suggests dementia | It goes with more complications, a longer stay, discharge to an institution, and higher mortality for up to 4.5 years. | <span class="study-source-link"><a href="?chapter=27#p374">p. 374</a></span> |
+| Stroke | Age above 65 is an independent risk factor for perioperative stroke. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> |
+| Lungs after surgery | An estimated 14% of older patients have a major pulmonary complication. Postoperative pneumonia kills 15% to 20%. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> |
+| Death within 7 days | The risk factors before surgery predict it better than the length of the anesthesia or the experience of the anesthesiologist. The type of anesthesia does not predict it. | <span class="study-source-link"><a href="?chapter=27#p376">p. 376</a></span> |
+| Urinary catheter | Take it out by the morning after surgery. Avoid more than 48 hours, unless retention cannot be managed in another way. Give no prophylactic antibiotics with a long-term catheter. | <span class="study-source-link"><a href="?chapter=27#p379">p. 379</a></span> |
+| Postoperative delirium | 10% to 15% after general surgery, 30% after cardiac surgery, and up to 50% after a hip fracture in one study. | <span class="study-source-link"><a href="?chapter=27#p379">p. 379</a></span> |
+| Arrhythmias | About 25% of older patients develop atrial fibrillation. Ventricular ectopy or nonsustained ventricular tachycardia may occur in more than one-third of high-risk patients. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Transfusion | Keep it for patients with symptoms, and possibly for a hemoglobin below 7 g/dL. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Cognitive decline after surgery | After abdominal or orthopedic surgery, 26% of patients over 60 had declined at 1 week. Off-pump bypass seems better early on (21% against 29%), but similar at 6 months (31% against 38%). | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Stopping warfarin | With an INR goal of 2.0 to 3.0, hold four doses, so that the INR falls below 1.5. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Reversing warfarin | Vitamin K, 1 mg intravenously or 2.5 mg by mouth, works within 24 hours. When it is urgent, the exam gives fresh frozen plasma. Current practice is four-factor prothrombin complex concentrate. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · <a href="?chapter=42#p619">pp. 619–621</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -56,7 +56,11 @@ With aging, human SERCA content declines and SR calcium reuptake slows. Spontane
 
 ### Fibrosis and cardiac amyloid
 
-Healthy aging causes **diffuse delicate interstitial fibrosis**, distinct from focal post-myocardial infarction (MI) scars. Interstitial collagen roughly doubles on magnetic resonance imaging (MRI). A shifted matrix metalloproteinase (MMP) balance may favor matrix accumulation; thicker, cross-linked collagen stiffens the myocardium and may partly underlie the diastolic changes, while atrial fibrosis might lower the threshold for atrial arrhythmias. Fibrosis does not appear to require ischemia or hypertension (both accelerate it), though cardiac MRI extracellular volume (ECV) studies remain mixed.
+Healthy aging causes **diffuse delicate interstitial fibrosis**, distinct from focal post-myocardial infarction (MI) scars. Interstitial collagen roughly doubles on magnetic resonance imaging (MRI).
+
+A shifted matrix metalloproteinase (MMP) balance may favor matrix accumulation; thicker, cross-linked collagen stiffens the myocardium and may partly underlie the diastolic changes, while atrial fibrosis might lower the threshold for atrial arrhythmias.
+
+Fibrosis does not appear to require ischemia or hypertension (both accelerate it), though cardiac MRI extracellular volume (ECV) studies remain mixed.
 
 Amyloid deposits appear in over 90% of hearts past age 90. They are rare before age 60 and favor the left atrial (LA) endocardium. Heavy infiltration causes progressive heart failure (HF), termed systemic senile amyloidosis (SSA), today wild-type transthyretin amyloid cardiomyopathy. This infiltration represents pathology rather than normal aging.
 
@@ -91,11 +95,15 @@ Mild thickening affects both the ventricular septum and LV free wall. Relative w
 
 ![Figure 73-3: Normal 18-year-old versus 84-year-old heart showing chamber shortening, aortic dilation, sigmoid septum, and left atrial dilation (p. 1121)](hazzard8e_ch73_figure-73-3_p1121.webp)
 
+A is the heart of an 18-year-old. B is the heart of an 84-year-old man.
+
 ### Cardiac valves and annular dilation
 
 Valve leaflets thicken along closure margins from collagen degeneration, lipid deposition, and dystrophic calcium. All four valve annuli dilate with age, especially the semilunar valves. By age 80, **90%** of healthy adults show multivalvular regurgitation, earliest and greatest at the aortic valve.
 
-Normal aging regurgitation is always trivial or mild, central, and paired with age-normal leaflets. By contrast, isolated severe aortic regurgitation is disease; age is its strongest risk factor, and idiopathic annular dilation is its most common surgical cause. Statins fail to slow calcific aortic stenosis, and gross mitral annular calcification (MAC) is likely a disease process. Gross MAC is often associated with AV block, bundle-branch block, and modest mitral regurgitation but rarely with significant stenosis.
+Normal aging regurgitation is always trivial or mild, central, and paired with age-normal leaflets. By contrast, isolated severe aortic regurgitation is disease; age is its strongest risk factor, and idiopathic annular dilation is its most common surgical cause.
+
+Statins fail to slow calcific aortic stenosis, and gross mitral annular calcification (MAC) is likely a disease process. Gross MAC is often associated with AV block, bundle-branch block, and modest mitral regurgitation but rarely with significant stenosis.
 
 **Valvular heart findings distinguishing normal aging from disease**
 
@@ -138,6 +146,8 @@ Older studies reported stable resting cardiac output (CO) and stroke volume (SV)
 
 ![Figure 73-5: Resting oxygen uptake, cardiac index, and stroke volume index decline with age while A-V O2 extraction rises (p. 1124)](hazzard8e_ch73_figure-73-5_p1124.webp)
 
+A is oxygen uptake, B the cardiac index, C the stroke volume index and D the oxygen that the tissues take out.
+
 ### Autonomic tone and benign ectopy
 
 Resting HR stays unchanged despite higher plasma norepinephrine. Maximum exercise HR falls predictably as **`208 − (0.7 × age)`**. Under propranolol and atropine blockade, intrinsic HR declines 5 to 6 beats/min per decade. By age 80, resting vagal tone is minimal and atropine response is blunted.
@@ -169,14 +179,18 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 
 ```flow
 Evaluate echocardiography, ECG, and exercise responses against age-expected norms (p. 1120–1124)
-Regional wall-motion abnormality, pseudonormal or restrictive filling, or thin hypermobile atrial septum present (p. 1120, 1123–1124)?
-yes: Treat as true pathology; evaluate for coronary disease, heart failure, or atrial septal aneurysm and PFO with agitated saline contrast (p. 1120, 1123–1124)
-no: Delayed relaxation, S4 past age 75, trivial-to-mild central regurgitation, benign APBs or isolated exercise PVCs, and flat (men) or mildly lower (women) exercise LVEF can reflect normal aging (p. 1120, 1122–1123, 1127)
+Is there a regional wall-motion abnormality, pseudonormal or restrictive filling, or a thin, very mobile atrial septum?
+yes: Treat it as disease, and look for coronary disease, for heart failure, or for an atrial septal aneurysm and a PFO with agitated saline
+no: It can be normal aging: delayed relaxation, an S4 past age 75, trivial or mild central regurgitation, benign APBs, or isolated PVCs during exercise. In exercise the LVEF stays flat in men and falls slightly in women
 ```
 
 ### Homeostenosis and clinical vulnerability
 
-Depleted reserve (**homeostenosis**) raises mortality and heart failure after acute MI, and acute hypertension is poorly tolerated. In old rats, ventricular atrial natriuretic peptide (ANP) is already elevated at baseline and cannot rise further under pressure overload. Ischemic preconditioning is lost in old hearts, though exercise training, caloric restriction, or certain growth factors may restore it. In young hearts it works through:
+Depleted reserve (**homeostenosis**) raises mortality and heart failure after acute MI, and acute hypertension is poorly tolerated.
+
+In old rats, ventricular atrial natriuretic peptide (ANP) is already elevated at baseline and cannot rise further under pressure overload.
+
+Ischemic preconditioning is lost in old hearts, though exercise training, caloric restriction, or certain growth factors may restore it. In young hearts it works through:
 
 - Heat-shock proteins
 - ATP-gated potassium channels
@@ -329,30 +343,30 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Myocardial interstitial collagen | Approximately doubles on magnetic resonance imaging (MRI) (some studies mixed) | [p. 1117](?chapter=73#p1117) · 2026, 2023 |
+| Myocardial interstitial collagen | It about doubles in the old heart on magnetic resonance imaging (MRI). The link with healthy aging is still debated. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026, 2023</span> |
 | Sinoatrial (SA) node pacemaker cells | 75% to 90% lost by age 70, fat-replaced; atrioventricular (AV) node shows modest loss and fibrosis | [p. 1116](?chapter=73#p1116), [p. 1117](?chapter=73#p1117) · 2026 |
-| Cardiomyocyte count | May fall 50% across lifespan; surviving cells enlarge heterogeneously | [p. 1116](?chapter=73#p1116) · 2026 |
-| Sarcoplasmic reticulum (SR) Ca²⁺ | 10- to 20-fold release; 90% cycles via SR young; reuptake falls almost 50% in old rodents (lower human Ca²⁺-ATPase) | [p. 1117](?chapter=73#p1117) · 2026 |
-| Left atrial (LA) enlargement | Increases ages 30–70; frank dilation <70 years may reflect disease, >70 years may reflect aging | [p. 1118](?chapter=73#p1118) · 2024 |
-| Senile cardiac amyloid | >90% of hearts >90 years (uncommon <60 years); heavy infiltration causes heart failure (HF) | [p. 1117](?chapter=73#p1117) · 2023 |
-| Physiologic valvular regurgitation | 90% of apparently healthy adults by age 80 (aortic earliest, greatest); trivial or mild, central, age-normal leaflets | [p. 1120](?chapter=73#p1120) · 2022, 2021 |
+| Cardiomyocyte count | The number may fall by 50% across the lifespan. The cells that remain are larger and more variable in size. | <span class="study-source-link"><a href="?chapter=73#p1116">p. 1116</a></span> · <span class="exam-chip">2026</span> |
+| Sarcoplasmic reticulum (SR) calcium | Calcium entry releases 10- to 20-fold more calcium from the SR. In the young heart, 90% of calcium cycles in and out of the SR. Reuptake falls almost 50% in old rats and mice, and old human hearts have less SERCA. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026</span> |
+| Left atrial (LA) enlargement | LA size increases between ages 30 and 70. A frankly large LA before 70 may reflect disease, and after 70 it can be age alone. | <span class="study-source-link"><a href="?chapter=73#p1118">p. 1118</a></span> · <span class="exam-chip">2024</span> |
+| Senile cardiac amyloid | It is found in more than 90% of hearts over 90 and is uncommon before 60. Heavy deposits can progress to heart failure (HF). | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2023</span> |
+| Physiologic valvular regurgitation | By age 80, 90% of apparently healthy people had regurgitation of several valves, the aortic earliest and most. Normal aging causes only trivial or mild, central regurgitation, with leaflets normal for age. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021</span> |
 | Myocyte lipofuscin | Up to 10% of very old myocyte volume | [p. 1116](?chapter=73#p1116) |
-| Body and epicardial fat | Total fat typically peaks ages 60–75; right ventricular (RV)/AV-groove fat superficially mimics pericardial effusion | [p. 1117](?chapter=73#p1117), [p. 1118](?chapter=73#p1118) |
+| Body and epicardial fat | Fat mass typically peaks at age 60 to 75. Epicardial fat stripes can superficially mimic pericardial effusion on echocardiography. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a>, <a href="?chapter=73#p1118">p. 1118</a></span> |
 | Sigmoid basal septum | May reflect hypertension; confounds hypertrophic cardiomyopathy | [p. 1119](?chapter=73#p1119) |
-| Aortic valve sclerosis | 26% in one older-adult cohort; 1.5-fold cardiovascular mortality (no significant obstruction) | [p. 1119](?chapter=73#p1119) |
+| Aortic valve sclerosis | It is valve thickening without significant hemodynamic dysfunction. It was found in 26% of one older cohort. Even so, it carries a 1.5-fold higher cardiovascular mortality. | <span class="study-source-link"><a href="?chapter=73#p1119">p. 1119</a></span> |
 | Calcific aortic stenosis and severe aortic regurgitation (AR) | Statins do not slow stenosis; age is strongest risk for isolated severe AR (both disease) | [p. 1119](?chapter=73#p1119), [p. 1120](?chapter=73#p1120) |
-| Gross mitral annular calcification (MAC) | Up to 40% of women >90 years (4:1 female); likely disease, often with AV/bundle-branch block, modest mitral regurgitation | [p. 1119](?chapter=73#p1119) |
-| Patent foramen ovale (PFO) | ~35% (<30 years) to 20% (age 80); larger size keeps stroke risk >55 years | [p. 1120](?chapter=73#p1120) |
-| Coronary calcium-score specificity | May fall >75 years (senile calcification triad: aortic cusps, mitral annulus, coronaries) | [p. 1120](?chapter=73#p1120) |
+| Gross mitral annular calcification (MAC) | It is present in up to 40% of hearts from women over 90, with a 4 to 1 female predominance. It is likely a disease process. It often comes with AV block, bundle-branch block, and modest mitral regurgitation. | <span class="study-source-link"><a href="?chapter=73#p1119">p. 1119</a></span> |
+| Patent foramen ovale (PFO) | A PFO is seen in about 35% of normal hearts under 30 and in 20% at age 80. In older people it is larger. Paradoxical embolism can still contribute to strokes in older adults. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> |
+| Coronary calcium-score specificity | These changes may lower the specificity of the score after age 75. The senile calcification triad is the aortic cusps, mitral annulus, and coronary arteries. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> |
 | Resting heart rate (HR) and left ventricular ejection fraction (LVEF) | Unchanged in health; flat (men) or mildly lower (women) exercise LVEF can be normal | [p. 1121](?chapter=73#p1121), [p. 1123](?chapter=73#p1123), [p. 1127](?chapter=73#p1127) |
-| Max and intrinsic HR | Max HR 208 − (0.7 × age) beats/min; intrinsic falls 5–6 beats/min/decade (nears resting by age 80) | [p. 1121](?chapter=73#p1121) |
-| Sympathomimetic HR surge | +25 beats/min in young males vs ≤10 beats/min older | [p. 1122](?chapter=73#p1122) |
-| Benign ectopy (screened healthy) | Atrial premature beats up to 88% (24 hours, no 10-year risk); isolated exercise ventricular ectopy >50% (>80 years) | [p. 1122](?chapter=73#p1122) |
+| Max and intrinsic HR | Maximum heart rate is predicted by 208 − (0.7 × age). Intrinsic heart rate falls by 5 to 6 beats/min each decade. At 80, the resting rate is not much slower than the intrinsic rate. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> |
+| Sympathomimetic HR surge | A dose that raised heart rate by 25 beats/min in young men raised it by 10 beats/min or less in older adults. | <span class="study-source-link"><a href="?chapter=73#p1122">p. 1122</a></span> |
+| Benign ectopy (screened healthy) | Atrial premature beats reach 88% on 24-hour monitoring. They carry no extra cardiac risk over the next decade. On exercise testing, isolated ventricular ectopy occurred in more than half of adults over 80. | <span class="study-source-link"><a href="?chapter=73#p1122">p. 1122</a></span> |
 | Diastolic filling and fourth heart sound (S4) | Delayed relaxation and S4 (>75 years) can be normal; pseudonormal or restrictive is more specific for disease | [p. 1123](?chapter=73#p1123) |
-| Diastolic lifestyle modification | Caloric restriction (5 years) aids diastole; intentional weight loss cuts filling pressure ~20%; up to 2 years of intense training aids middle-aged (not older) stiffness | [p. 1123](?chapter=73#p1123) |
-| Wall-motion abnormalities | Always abnormal (unexpected in only 0.4% of women, 0.5% of men without coronary heart disease in one cohort) | [p. 1124](?chapter=73#p1124) |
+| Diastolic lifestyle modification | As little as 5 years of caloric restriction can improve diastolic function. Intentional weight loss lowers left-sided filling pressure by about 20%. Intense training for up to 2 years improved diastolic stiffness in middle-aged but not older adults. | <span class="study-source-link"><a href="?chapter=73#p1123">p. 1123</a></span> |
+| Wall-motion abnormalities | They are always abnormal. In one cohort without coronary symptoms, unexpected ones occurred in 0.4% of women and 0.5% of men. | <span class="study-source-link"><a href="?chapter=73#p1124">p. 1124</a></span> |
 | HF prevalence | >10% in older adults; HF with preserved ejection fraction (HFpEF) predominates | [p. 1125](?chapter=73#p1125) |
-| Maximal oxygen consumption (VO₂max) | Falls ~3%–8%/decade (3%–6% to age 40, >20% >70 years; ~40% ages 20–76) | [p. 1125](?chapter=73#p1125) |
+| Maximal oxygen consumption (VO₂max) | The fall speeds up from 3% to 6% per decade until age 40 to more than 20% after 70. On average it is about 3% to 8% per decade. From age 20 to 76, one screened group showed a 40% decline. | <span class="study-source-link"><a href="?chapter=73#p1125">p. 1125</a></span> |
 | Aortic impedance & pulse pressure | Aortic impedance rises and pulse pressure widens with arterial stiffening; PR, QRS, and QT prolong | [p. 1121](?chapter=73#p1121), [p. 1131](?chapter=73#p1131) · 2025, 2022, 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>.</p>
@@ -360,7 +374,9 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 ## Israeli context
 
-**פעילות גופנית מותאמת אישית לשימור רזרבה קרדיווסקולרית ולמניעת שבריריות.** משרד הבריאות מדגיש כי חולשה, עייפות, ירידה בכוח או חוסר יציבות עם הגיל מאפיינים שבריריות, וכי פעילות גופנית מותאמת יכולה להפחית את הסיכון להופעתה ואף לשפר את התפקוד. ההנחיה ממליצה להתאים את משך האימון ועצימותו לכושר, לתפקוד וליכולת האישית, להתחיל בהדרגה ולהגביר קצב או תדירות בהתאם לסבילות, ולבחור פעילות נגישה ומהנה—כולל אימון ביתי.
+**פעילות גופנית מותאמת אישית לשימור רזרבה קרדיווסקולרית ולמניעת שבריריות.** משרד הבריאות מדגיש כי חולשה, עייפות, ירידה בכוח או חוסר יציבות עם הגיל מאפיינים שבריריות, וכי פעילות גופנית מותאמת יכולה להפחית את הסיכון להופעתה ואף לשפר את התפקוד.
+
+ההנחיה ממליצה להתאים את משך האימון ועצימותו לכושר, לתפקוד וליכולת האישית, להתחיל בהדרגה ולהגביר קצב או תדירות בהתאם לסבילות, ולבחור פעילות נגישה ומהנה—כולל אימון ביתי.
 
 <p class="section-sources">מקור: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/physical-exercise/personal-exercise/">משרד הבריאות, ״פעילות גופנית שמותאמת אליי״</a>.</p>
 

@@ -44,9 +44,9 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
 
 | Endocrine axis | Paired basal pattern | Interpretation (p. 2980) |
 | :--- | :--- | :--- |
-| **Thyroid (first-line: TSH)** | ↑ TSH + ↓ free T₄ / ↓ TSH + ↑ free T₄ / **↓ TSH + ↓ free T₄** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
-| **Male gonadal** | ↓ Testosterone + **↑ LH** vs ↓ Testosterone + **↓ LH** | **Primary gonadal disease** vs **hypothalamic–pituitary disorder** |
-| **Calcium–PTH** | ↑ Ca²⁺ + **↑ PTH** vs ↑ Ca²⁺ + **suppressed PTH** | **Hyperparathyroidism** vs **malignancy or granulomatous disease** |
+| **Thyroid (first-line: TSH)** | High TSH with low free thyroxine / low TSH with high free thyroxine / **low TSH with low free thyroxine** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
+| **Male gonadal** | Low testosterone with **high LH**, or low testosterone with **low LH** | **Primary gonadal disease** vs **hypothalamic–pituitary disorder** |
+| **Calcium–PTH** | High calcium with **high PTH**, or high calcium with **suppressed PTH** | **Hyperparathyroidism** vs **malignancy or granulomatous disease** |
 | **Adrenal–ACTH** | ↑ Cortisol (or ↑ 24-h UFC) + **suppressed ACTH** | **Hyperfunctioning adrenal adenoma** (ACTH-independent) |
 
 - **Dynamic testing when basal values overlap normal (p. 2980):** Grounded in **feedback regulation**:
@@ -79,7 +79,7 @@ High-impact endocrine disorders warrant vigilance on routine exams and targeted 
 | :--- | :--- | :--- |
 | *MEN1* tumor-suppressor locus | Chromosome 11q13 (encodes menin; two-hit inactivation) | p. 2977 |
 | Adult obesity / overweight BMI cutoffs | Overweight BMI ≥25; obese BMI ≥30 | p. 2979 |
-| T2DM screening schedule & glucose cutoffs | Start age 45, q3y (earlier if high-risk); FPG >126 mg/dL, random >200 mg/dL, or ↑ HbA₁c | p. 2979 |
+| T2DM screening schedule & glucose cutoffs | Screen every 3 years from age 45, or earlier in high-risk groups. Positive tests are FPG above 126 mg/dL, random glucose above 200 mg/dL, or a raised HbA₁c. | <span class="study-source-link">p. 2979</span> |
 | Cholesterol screening interval | At least every 5 years (more often in high-risk groups) | p. 2979 |
 | Osteoporosis routine BMD age cutoff | Women >65 years (or younger postmenopausal women/men at risk) | p. 2979 |
 | Median age at menopause | 51 years | p. 2979 |

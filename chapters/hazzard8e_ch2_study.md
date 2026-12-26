@@ -38,7 +38,9 @@ Measure function at the exact level where difficulty occurs. Impaired balance or
 
 Begin with the denominator when interpreting demographic change. An older population can grow in absolute numbers without increasing its share of the total population. **Population aging** means the age distribution itself shifts upward as fertility falls and survival improves.
 
-In Israel, people aged 65+ were about 4% of residents at the state's founding, and their share has since more than tripled (Central Bureau of Statistics (CBS) 2026; current figures in the Israel section). Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within one or two generations. This leaves less time to build long-term care (LTC) services.
+In Israel, people aged 65+ were about 4% of residents at the state's founding, and their share has since more than tripled (Central Bureau of Statistics (CBS) 2026; current figures in the Israel section).
+
+Always separate observed past counts from projections built on demographic assumptions. Rapid drops in mortality and fertility can age a country within one or two generations. This leaves less time to build long-term care (LTC) services.
 
 Global aging varies widely by region (Figure 2-1). Europe holds 9 of the 10 oldest countries, while Japan ranks first. Europe's share aged 65+ will rise from 16.3% in 2010 to 27.9% in 2050. Europe also has the lowest fertility at 1.6 children per woman.
 
@@ -52,7 +54,9 @@ Figure 2-2 illustrates **rectangularization of the survival curve**. Combined ea
 
 Several forces threaten these survival gains. Obesity, health inequities, and coronavirus disease 2019 (COVID-19) all slow progress. Living longer also does not guarantee fewer years lived with disease.
 
-Life expectancy at a given age is conditional on surviving to that age (Table 2-2). Subtracting 85 from life expectancy at birth gives a nonsensical answer. An 85-year-old has already survived earlier mortality risks, so survivors to old age have a higher expected age at death than newborns of the same year. These figures are population averages that vary widely with health and social conditions.
+Life expectancy at a given age is conditional on surviving to that age (Table 2-2). Subtracting 85 from life expectancy at birth gives a nonsensical answer.
+
+An 85-year-old has already survived earlier mortality risks, so survivors to old age have a higher expected age at death than newborns of the same year. These figures are population averages that vary widely with health and social conditions.
 
 ## Extreme longevity and compression of morbidity
 
@@ -71,13 +75,15 @@ Comparing 40-year-olds and 80-year-olds at one point in time cannot isolate biol
 **Workflow — separating age, period, and birth-cohort effects in epidemiology (p. 26–27)**
 
 ```flow
-Observe higher disease rates in older adults at a single calendar time (p. 26–27) -> Collect repeated observations across ages, calendar dates, and birth years rather than a single cross-section (p. 26–27)
-Does the event rate spike simultaneously across all birth cohorts in one calendar year (p. 26)?
-yes: Identify a period effect driven by a calendar-time event such as a pandemic (p. 26)
-no: Distinguish an age effect (rising with growing older in every cohort) from a birth-cohort effect (differing by birth year and shared early-life exposures) (p. 26–27)
+Older adults have more disease when you look only once in time -> Do not stop at such a cross-section. Repeat the observations over ages, dates and birth years
+Does the rate jump in one calendar year in all birth cohorts at once?
+yes: This is a period effect, caused by an event of that time, such as a pandemic
+no: An age effect rises in every cohort as people grow older. A cohort effect differs by birth year and by what the group met early in life
 ```
 
-Figure 2-4 shows shifting sex patterns in older populations. Older men are far more likely to be married. Older women are more likely to be widowed and living alone, and women outnumber men more with each older age band. In Israel, women are 55.4% of those aged 65+, 57.6% of those 75+ and 61.6% of those 85+ (CBS, end-2025). Remember that a group's population share never measures individual disease risk.
+Figure 2-4 shows shifting sex patterns in older populations. Older men are far more likely to be married. Older women are more likely to be widowed and living alone, and women outnumber men more with each older age band.
+
+In Israel, women are 55.4% of those aged 65+, 57.6% of those 75+ and 61.6% of those 85+ (CBS, end-2025). Remember that a group's population share never measures individual disease risk.
 
 The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged 15 to 64. It ignores older workers and wealth. In Organization for Economic Cooperation and Development (OECD) countries, male working life also shifted. Men averaged 46 working and 1 retired year in 1960, versus 36 and 14 in 2005.
 
@@ -85,7 +91,9 @@ The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged
 
 Cause-of-death statistics separate mortality rates from proportional mortality. A rate uses the full population at risk as its denominator. Proportional mortality uses only total deaths. Thus, one cause can gain a larger share simply because another cause declined.
 
-Figure 2-6 separates age-specific mortality rates, and Figure 2-7 shows cancer mortality by time and sex. Mortality rates fell over the past century, most of all in older adults; in Israel, 83.3% of all deaths in 2025 were at age 65+ (CBS 2026). **Alzheimer disease** mortality shows the steepest rise with age, from very low rates before 65. Accidents are the only leading cause without a consistent age gradient, shifting from midlife vehicle crashes to falls in the oldest-old.
+Figure 2-6 separates age-specific mortality rates, and Figure 2-7 shows cancer mortality by time and sex. Mortality rates fell over the past century, most of all in older adults; in Israel, 83.3% of all deaths in 2025 were at age 65+ (CBS 2026).
+
+**Alzheimer disease** mortality shows the steepest rise with age, from very low rates before 65. Accidents are the only leading cause without a consistent age gradient, shifting from midlife vehicle crashes to falls in the oldest-old.
 
 For chronic disease, distinguish incidence from prevalence and survival duration. Effective treatment prolongs survival and raises prevalence even when incidence falls. Conversely, underdiagnosis or institutional exclusion lowers recorded rates. Hypertension remains the most common chronic condition in claims-based surveys.
 
@@ -135,10 +143,10 @@ The **Verbrugge and Jette disablement process model** traces how pathology progr
 **Algorithm — disablement process and dynamic disability transitions (p. 33–34, 36–40)**
 
 ```flow
-Pathology or chronic disease (p. 36) -> Body-system impairment (p. 36) -> Functional limitation such as slow gait or difficulty kneeling (p. 33–34, 36)
-Modified by personal and environmental factors, does ADL or IADL disability develop (p. 36–37)?
-yes: Reassess longitudinally across dynamic transitions of recovery, persistent impairment, further decline, or death (p. 36–37)
-no: Sustain independence with physical activity, risk-factor control, and supportive environments (p. 36, 38–40)
+A disease -> An impairment of a body system -> A functional limitation, such as slow walking or trouble kneeling
+Does a disability in ADL or IADL follow? Personal and environmental factors change this
+yes: Follow the patient over time. The disability can recover, stay, get worse or end in death
+no: Keep the independence with physical activity, control of risk factors and a supportive environment
 ```
 
 **Functional decline trajectories in the last year of life**
@@ -221,8 +229,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
 | 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
 | 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
-| <0.6 m/s (or unable to walk 400 m) | Proposed dismobility cutoff (some experts); the Short Physical Performance Battery (SPPB) uses a 4 m walk | — |
-| ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial) | — |
+| Under 0.6 m/s, or unable to walk 400 m | Dismobility as some experts define it. The Short Physical Performance Battery (SPPB) uses a 4 m walk. | — |
+| About 20% over 2.6 years | Fall in the risk of major mobility disability with structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial). | — |
 | 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
