@@ -253564,7 +253564,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Executive dysfunction impairs planning and problem solving. A patient can recall instructions and still be unable to apply them when a diabetes regimen requires adjustments.**\n\n**A. Impaired language comprehension.** Repeating a rule does not prove comprehension. Ask him to explain it in his own words and then plan what to do if lunch is late.\n**B. Impaired executive function.** Organizing several steps and adapting to changes require planning and problem solving, both executive skills.\n**C. Impaired delayed recall.** He recalls the rule word for word. His difficulty arises when he must apply it to a changed day.\n**D. Impaired visual acuity.** Good sight is needed to set a dose and read a plan. Poor sight does not explain an injection at the wrong time.\n\nTrap: Impaired delayed recall could lead to missed doses, but his preserved recall of the rule contrasts with difficulty applying it.\n\nReference · Hazzard 8e, Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function.",
+    "explanation": "**Executive dysfunction impairs planning and problem solving. A patient can recall instructions and still be unable to apply them when a diabetes regimen requires adjustments.**\n\n**A. Impaired language comprehension.** Difficulty understanding simple spoken questions would suggest impaired comprehension. He answers with the correct rule but cannot apply it when lunch is late.\n**B. Impaired executive function.** Organizing several steps and adapting to changes require planning and problem solving, both executive skills.\n**C. Impaired delayed recall.** He recalls the rule word for word. His difficulty arises when he must apply it to a changed day.\n**D. Impaired visual acuity.** Good sight is needed to set a dose and read a plan. Poor sight does not explain an injection at the wrong time.\n\nTrap: Impaired delayed recall could lead to missed doses, but his preserved recall of the rule contrasts with difficulty applying it.\n\nReference · Hazzard 8e, Ch. 57, p. 855 and Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function.",
     "ref": "Hazzard 8e, Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function",
     "images": [],
     "topic": 22,
@@ -253588,7 +253588,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired language comprehension.** Repeating a rule does not prove comprehension. Ask him to explain it in his own words and then plan what to do if lunch is late."
+          "body": ". Impaired language comprehension.** Difficulty understanding simple spoken questions would suggest impaired comprehension. He answers with the correct rule but cannot apply it when lunch is late."
         }
       ],
       [
@@ -253638,7 +253638,7 @@
         ]
       },
       {
-        "text": "\nTrap: Impaired delayed recall could lead to missed doses, but his preserved recall of the rule contrasts with difficulty applying it.\n\nReference · Hazzard 8e, Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function."
+        "text": "\nTrap: Impaired delayed recall could lead to missed doses, but his preserved recall of the rule contrasts with difficulty applying it.\n\nReference · Hazzard 8e, Ch. 57, p. 855 and Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function."
       }
     ],
     "content_changed": true,
