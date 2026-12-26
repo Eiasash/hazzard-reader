@@ -151,7 +151,7 @@ def steps(page, url):
     go('?home=1')
     control('#homeStudy [data-review-link]').wait_for()
     yield ('Every day, tap Today',
-           'Today mixes new questions with the ones that are due for review. Stop whenever you like and tap Today again to go on. A new day starts at 04:00, so an evening that runs past midnight stays one day.',
+           'Today mixes new questions with the ones that are due for review, and brings back up to five that you last got wrong. Stop whenever you like and tap Today again to go on. A new day starts at 04:00, so an evening that runs past midnight stays one day. Have reviews piled up? In Practice, tap Spread them out: they come back a few a day.',
            400, [control('#homeStudy [data-review-link]')])
 
     go('?home=1')
@@ -201,7 +201,7 @@ def steps(page, url):
     go('?stats=1')
     control('#statsViewport a[href*="simulation=1"]').wait_for()
     yield ('Sit a past exam',
-           'In Questions & progress, tap Past papers and choose one. The clock runs as in the real exam. Create a test, beside it, makes a shorter one from the topics you choose.',
+           'In Questions & progress, tap Past papers and choose one. The list shows how many questions of each paper you have already seen. The clock runs as in the real exam. Create a test, beside it, makes a shorter one from the topics you choose.',
            HEIGHT, [control('#statsViewport a[href*="simulation=1"]')])
 
     go('?stats=1')

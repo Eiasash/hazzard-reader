@@ -443,8 +443,8 @@ function tableTitle(table,wrap,scan,above,chapter){
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
-const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PSA PSP REM SD SOAP SPECT SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
-const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
+const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
+const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Clostridium Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
 tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
@@ -453,16 +453,21 @@ for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQ
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
-const upperHeaderWord=/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?![\p{L}\p{N}])/gu;
+const upperHeaderWord=/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?:[’']S)?(?![\p{L}\p{N}])/gu;
+// Names of more than one word keep their capitals.
+const tableCaptionPhrases=['Hartford Hospital','Women’s Health and Aging Study','Diagnostic and Statistical Manual of Mental Disorders','International Society for the Study of Vulvovaginal Disease','CASES approach','who insist'].map(name=>[new RegExp(name,'iu'),name]);
 function sentenceCaseHeading(text){
   const firstAt=text.search(/\p{L}/u);
-  return text.replace(upperHeaderWord,(word,offset)=>{
-    const keep=tableCaptionInitials.has(word)||/\d/.test(word)||
-      word.length<=2&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
+  const plain=text.replace(upperHeaderWord,(printed,offset)=>{
+    const own=/[’']S$/.exec(printed)?.[0].toLowerCase()||'',word=own?printed.slice(0,-2):printed;
+    const longName=/^[A-Z]{8,}-\d+$/.test(word);
+    const keep=tableCaptionInitials.has(word)||/\d/.test(word)&&!longName||
+      word.length<=2&&!own&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE|VS)$/u.test(word);
     const prefix=word.split('-')[0];
     const value=tableCaptionNames.get(word)||(keep?word:word.includes('-')&&tableCaptionInitials.has(prefix)?prefix+word.slice(prefix.length).toLowerCase():word.toLowerCase());
-    return offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value;
-  });
+    return (offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value)+own;
+  }).replace(/(?<=\d)(?:ST|ND|RD|TH)(?![\p{L}\p{N}])/gu,end=>end.toLowerCase());
+  return tableCaptionPhrases.reduce((line,[found,name])=>line.replace(found,name),plain);
 }
 function columnFootnote(cell){
   return [...cell.querySelectorAll('sup')].map(s=>s.textContent).join(',');
@@ -520,14 +525,27 @@ function formatTableCaption(value){
     title=title.slice(repeat[0].length).replace(divider,'').trim();
   }
   const locator=/(\s*(?:\(p{1,2}\.\s*\d+[\d\s.–—-]*\)|,\s*p\d+))$/iu.exec(title);
-  const words=locator?title.slice(0,locator.index):title;
-  if(/[A-Z]{2}/u.test(words)&&!/[a-z]/u.test(words)){
-    const plain=sentenceCaseHeading(words);
+  // The letter of a footnote and a sample size stay small beside a name in capitals.
+  const words=(locator?title.slice(0,locator.index):title).replace(/(?<=[A-Z]{2}|[0-9)])(?=[a-z](?!\p{L}))/gu,'\u200b');
+  if(/[A-Z]{2}/u.test(words)&&!/[a-z]/u.test(words.replace(/\u200b[a-z]|\(n\s*=[^)]*\)/gu,''))){
+    const plain=sentenceCaseHeading(words).replace(/\u200b/g,'');
     title=plain.replace(/^[\p{P}\s]*\p{L}/u,first=>first.toUpperCase())+(locator?.[0]||'');
   }
   if(!label)return title;
   const prefix=(label[1]==='טבלה'?'טבלה':'Table')+' '+normalized(label[2]);
   return prefix+(title?': '+title:'');
+}
+// The printed name of a table can carry the letter of its footnote.
+function raiseNoteLetter(subject,source){
+  for(const note of source?.querySelectorAll('sup')||[]){
+    const letter=note.textContent,word=/(\S+)$/u.exec(note.previousSibling?.textContent||'')?.[1];
+    if(!word||!/^[a-z]$/i.test(letter))continue;
+    const line=subject.lastChild,text=line?.data||'',at=text.toLowerCase().indexOf((word+letter).toLowerCase());
+    if(at<0||/^\p{L}/u.test(text.slice(at+word.length+1)))continue;
+    const raised=document.createElement('sup');raised.textContent=letter;
+    line.data=text.slice(0,at+word.length);
+    subject.append(raised,text.slice(at+word.length+1));
+  }
 }
 // One heading and action strip for a table, a plate, a chart or a figure.
 function readingTableFrame(item,wrap,bar,caption,source,he=false){
@@ -541,11 +559,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   if(subject!==source){
     subject.textContent=display;
     subject.dataset.readerMetadata='table-title';
-    const foot=source?.querySelector('sup:last-child');
-    if(foot&&/^[a-z]$/i.test(foot.textContent)&&display.endsWith(foot.textContent)){
-      subject.textContent=display.slice(0,-foot.textContent.length);
-      const raised=document.createElement('sup');raised.textContent=foot.textContent;subject.append(raised);
-    }
+    raiseNoteLetter(subject,source);
   }
   if(source){
     source.classList.remove('caption-in-image','sr-only');
