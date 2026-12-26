@@ -8,15 +8,15 @@ To tell these diseases apart, ask for the **earliest symptom**, whether in think
 
 **The first symptom**
 
-| Think of | What came first | What separates it |
-|---|---|---|
-| **Dementia with Lewy bodies (DLB)** | Visual hallucinations, swings in alertness, or acting out dreams | Parkinsonism is rarely the only early sign. |
-| **Behavioral variant frontotemporal dementia (bvFTD)** | Disinhibition, apathy, loss of empathy, or craving for sweets | Memory is relatively kept, but memory loss does not exclude it. |
-| **Primary progressive aphasia** | Trouble with language alone | Memory and behavior are intact at first. |
-| **Alzheimer disease** | Loss of short-term memory | Rudeness or craving for sweets years later does not by itself change the diagnosis. |
-| **Vascular dementia** | Often a stroke or sudden start, then stepwise decline | Many patients have no steps, so <a href="?chapter=59s&amp;focus=full">look for infarcts and white matter disease</a>. |
-| **Creutzfeldt-Jakob disease** | Vague trouble with memory, concentration and mood. | It gets worse within months, while DLB swings from day to day over years.<br>Later come stiffness and jerks (myoclonus), often set off by a startle. |
-| **Normal pressure hydrocephalus** | Trouble with gait and bladder control | Thinking often fails later, mostly executive function. |
+| What came first | Think of |
+|---|---|
+| Visual hallucinations, swings in alertness, or acting out dreams | **Dementia with Lewy bodies (DLB)**<br>Parkinsonism is rarely the only early sign. |
+| Disinhibition, apathy, loss of empathy, or craving for sweets | **Behavioral variant frontotemporal dementia (bvFTD)**<br>Memory is relatively kept, but memory loss does not exclude it. |
+| Trouble with language alone | **Primary progressive aphasia**<br>Memory and behavior are intact at first. |
+| Loss of short-term memory | **Alzheimer disease**<br>Rudeness or craving for sweets years later does not by itself change the diagnosis. |
+| Often a stroke or sudden start, then stepwise decline | **Vascular dementia**<br>Many patients have no steps, so <a href="?chapter=59s&amp;focus=full">look for infarcts and white matter disease</a>. |
+| Vague trouble with memory, concentration and mood, worse within months. | **Creutzfeldt-Jakob disease**<br>Later come stiffness and jerks (myoclonus), often set off by a startle. DLB swings from day to day over years. |
+| Trouble with gait and bladder control | **Normal pressure hydrocephalus**<br>Thinking often fails later, mostly executive function. |
 
 <a href="?chapter=57s&amp;focus=full">Work-up and treatment of the last two</a>.
 
@@ -24,20 +24,19 @@ If falls, stiffness or autonomic failure came first, see the look-alikes of Park
 
 **What the scan shows**
 
-| The scan | Think of | Keep in mind |
-|---|---|---|
-| **Frontal lobes low or shrunken** | Frontotemporal lobar degeneration: bvFTD, nonfluent and semantic aphasia | **Fluorodeoxyglucose PET (FDG-PET)** shows low metabolism in both frontal lobes.<br>On MRI the frontal and anterior temporal lobes shrink, often unevenly, sometimes to a **"knife edge"**. The back of the brain is generally spared. |
-| **Dorsal midbrain shrunken** | Progressive supranuclear palsy | **"Hummingbird sign"** on sagittal MRI. |
-| **Hippocampus and precuneus shrunken** | Alzheimer disease | On FDG-PET the temporoparietal and posterior cingulate areas are low. |
-| **Occipital lobes low** | DLB | The posterior cingulate is relatively spared (**cingulate island sign**). |
-| **Large ventricles, crowded sulci** | Normal pressure hydrocephalus | The crowding is at the vertex. The cortex has shrunk little. |
-| **Cortex and striatum bright** | Creutzfeldt-Jakob disease | Seen best on diffusion MRI. |
-| **"Hot cross bun" in the pons** | Multiple system atrophy | It is thought to come from degenerating pontocerebellar fibers.<br>A slit beside the putamen is another sign. Neither is sensitive or specific. |
+- **Both frontal lobes low** on fluorodeoxyglucose PET (FDG-PET): frontotemporal dementia.
+- **Frontal and anterior temporal lobes shrunken** on MRI, often unevenly, sometimes to a **"knife edge"**: frontotemporal lobar degeneration (bvFTD, nonfluent or semantic aphasia). The back of the brain is generally spared.
+- **Dorsal midbrain shrunken**, the **"hummingbird sign"** on sagittal MRI: progressive supranuclear palsy.
+- **Hippocampus and precuneus shrunken**, temporoparietal and posterior cingulate areas low on FDG-PET: Alzheimer disease.
+- **Occipital lobes low**, with the posterior cingulate relatively spared (**cingulate island sign**): DLB.
+- **Large ventricles**, with sulci crowded at the vertex and a cortex that has shrunk little: normal pressure hydrocephalus.
+- **Cortex and striatum bright**, seen best on diffusion MRI: Creutzfeldt-Jakob disease.
+- **"Hot cross bun" in the pons**, or a slit beside the putamen: multiple system atrophy. Neither is sensitive or specific.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–984</a>, <a href="?chapter=63#p986">986–987</a>, <a href="?chapter=63#p989">989</a>, <a href="?chapter=63#p991">991</a>, <a href="?chapter=63#p993">993</a>, <a href="?chapter=57#p862">Ch. 57 p. 862</a>, <a href="?chapter=57#p873">873</a>, <a href="?chapter=57#p876">876</a>, <a href="?chapter=59#p908">Ch. 59 p. 908</a>; Harrison 22e, pp. 196–197, 3497, 3530–3531</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-67b7012b2c6b8397c06e1497,mcq-7892555b8057c689d6d7f8d4">Asked 2x · 2025, 2021</a></p>
 
-## Good days and bad days, and he sees people: is it Lewy body dementia
+## He sees people, has good and bad days: Lewy body dementia
 
 In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and executive function often suffer early. Memory is at first better kept than in Alzheimer disease.
 
@@ -49,18 +48,22 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 
 **What counts**
 
-| Weight | Exam: book table, 2005 | Now: 2017 consensus |
+| Feature | Exam: 2005 | Now: 2017 |
 |---|---|---|
-| **Core** | Fluctuating attention and alertness<br>Recurrent visual hallucinations<br>Spontaneous parkinsonism | The same three<br>RBD |
-| **Suggestive** | RBD (core in the book's text)<br>Sensitivity to antipsychotics<br>Low dopamine transporter uptake | No longer used |
-| **Indicative biomarker** | – | Low dopamine transporter uptake (**78%** sensitive, **90%** specific against Alzheimer disease)<br>Low cardiac MIBG uptake<br>REM sleep without atonia on polysomnography |
-| **Supportive signs** | Repeated falls<br>Unexplained syncope<br>Severe autonomic failure, such as orthostatic hypotension<br>Systematized delusions<br>Depression<br>Hallucinations of other senses | The same<br>Severe sensitivity to antipsychotics |
-| **Supportive tests** | Medial temporal lobes relatively kept<br>Low occipital uptake<br>Prominent slow waves with temporal sharp waves on EEG<br>Low cardiac MIBG uptake | The first two<br>Posterior slow waves on EEG |
+| **Fluctuating attention, recurrent visual hallucinations, spontaneous parkinsonism** | Core | Core |
+| **Acting out dreams (RBD)** | Suggestive (core in the book's text) | Core |
+| **Sensitivity to antipsychotics** | Suggestive | Supportive, if severe |
+| **Low dopamine transporter uptake** | Suggestive | Indicative biomarker |
+| **Low cardiac MIBG uptake** | Supportive | Indicative biomarker |
+| REM sleep without atonia on polysomnography | – | Indicative biomarker |
+| **Slow waves on EEG** | Supportive, with temporal sharp waves | Supportive, if posterior |
+
+**Supportive in both:** repeated falls, unexplained syncope, severe autonomic failure such as orthostatic hypotension, systematized delusions, depression, hallucinations of other senses, medial temporal lobes relatively kept, low occipital uptake.
 
 - **Probable** DLB is dementia with two core features, or one core and at least one suggestive feature. Two core features are enough, without MRI, PET or sleep study.
 - **Possible** DLB is one core feature alone, or only suggestive features.
 
-**Now:** an indicative biomarker replaces the suggestive feature.
+**Now:** read "indicative biomarker" for "suggestive feature" in both lines. Low dopamine transporter uptake is **78%** sensitive and **90%** specific against Alzheimer disease.
 
 **Exam:** orthostatic hypotension was credited, not slow temporal waves on EEG.
 
@@ -71,12 +74,12 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 
 **Drug by complaint**
 
-| He has | Give | Take care |
-|---|---|---|
-| **Poor thinking, hallucinations** | Start with a **cholinesterase inhibitor (donepezil or rivastigmine)**<span class="study-source-link"> (NICE NG97, 2018)</span>. It often reduces or stops hallucinations. | Do not start with an antipsychotic. |
-| **Troublesome parkinsonism** | Levodopa, once the cholinesterase inhibitor controls fluctuations and hallucinations. | It helps less often than in Parkinson disease and may bring hallucinations back. |
-| **Severe acting out of dreams** | Melatonin first, then clonazepam. | Clonazepam may worsen thinking, gait and falls. Mirtazapine and SSRIs can <a href="?chapter=44s&amp;focus=full">bring the dreams on</a>. |
-| **Intolerable behavior** | Only then an <a href="?chapter=60s&amp;focus=full">atypical antipsychotic</a>, cautiously. | He may react severely. |
+| He has | Give |
+|---|---|
+| Poor thinking, hallucinations | Start with a **cholinesterase inhibitor (donepezil or rivastigmine)**<span class="study-source-link"> (NICE NG97, 2018)</span>. It often reduces or stops hallucinations. Do not start with an antipsychotic. |
+| Troublesome parkinsonism | **Levodopa**, once the cholinesterase inhibitor controls fluctuations and hallucinations. It helps less often than in Parkinson disease and may bring hallucinations back. |
+| Severe acting out of dreams | **Melatonin** first, then clonazepam. Clonazepam may worsen thinking, gait and falls. Mirtazapine and SSRIs can <a href="?chapter=44s&amp;focus=full">bring the dreams on</a>. |
+| Intolerable behavior | Only then an <a href="?chapter=60s&amp;focus=full">atypical antipsychotic</a>, cautiously. He may react severely. |
 
 **What can harm him**
 
@@ -98,30 +101,31 @@ Dementia before the motor signs, or within 1 year of them, is DLB. Dementia **mo
 
 About one-third of older patients with Parkinson disease get it. The share reaches about 50% within 10 years of diagnosis, and over 80% in those alive after 20 years.
 
-**Possible predictors**
-
-- **older age when the motor signs began**
-- **bradykinesia** (**Exam:** the credited predictor, in two papers)
-- onset on **both sides**
-- tremor that is **not prominent**
-- a **fading response to levodopa**
-- perhaps depression and visual hallucinations
+**Possible predictors:** **bradykinesia** (**Exam:** the credited predictor, in two papers), older age when the motor signs began, onset on both sides, tremor that is not prominent, and a fading response to levodopa. Perhaps also depression and visual hallucinations.
 
 Donepezil or rivastigmine helps thinking in <a href="?chapter=61s&amp;focus=full">Parkinson disease</a>, with limited effect. If he hallucinates, review anticholinergic and dopaminergic drugs.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard pp. 984–985</a>, <a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p942">942</a>, <a href="?chapter=61#p948">948</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-127a926990dd25ce35544cb7,mcq-98b49863a810b2eb913c19a8">Asked 2x · 2024, 2022</a></p>
 
-## Stiff, slow and falling: is it a look-alike of Parkinson disease
+## Stiff, slow, falling: Parkinson disease or a look-alike
 
-Test **saccades in all four directions**.
+In **Parkinson disease** the tremor is at rest, the start is often one-sided, and [levodopa](?chapter=61s&focus=full) helps well. Test **saccades in all four directions**.
 
-| Think of | The patient has | What separates it |
-|---|---|---|
-| **Parkinson disease** | Rest tremor, often a one-sided start. | [Levodopa](?chapter=61s&focus=full) helps well. |
-| **Multiple system atrophy (MSA)** | **Early, severe autonomic failure**: [orthostatic hypotension](?chapter=45s&focus=full), [urinary incontinence or retention](?chapter=38s&focus=full), erectile dysfunction, constipation.<br>Parkinsonism (80%) or ataxia with slurred speech (about 20%) usually comes later. | The tremor is postural, not at rest.<br>Brisk reflexes, stridor at night.<br>Thinking is relatively spared early.<br>Up to 60% act out dreams.<br>Levodopa helps about **one-third**, only early on. |
-| **Progressive supranuclear palsy (PSP)** | Falls, often backward, are the first sign in 60%.<br>The trunk is stiffer than the limbs.<br>He is apathetic and thinks slowly, but memory is usually kept. | **Abnormal eye movements are the hallmark**: vertical saccades are slow or incomplete.<br>**Exam:** dementia with "fast" saccadic movements was also PSP.<br>Failing to look **down** is more specific than up.<br>Early on the **vertical gaze palsy** spares the oculocephalic (doll's-eye) reflex.<br>Levodopa helps some, for a time. |
-| **Corticobasal degeneration (CBD)** | A stiff, dystonic arm, often on one side.<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**.<br>Apraxia, commonly on both sides (Harrison: asymmetric). | Saccades start late but run at normal speed, often horizontal.<br>Levodopa helps a minority. |
+**The look-alikes**
+
+| What you see | Think of |
+|---|---|
+| Early, severe autonomic failure. | **Multiple system atrophy (MSA)**<br>[Orthostatic hypotension](?chapter=45s&focus=full), [urinary incontinence or retention](?chapter=38s&focus=full), erectile dysfunction, constipation. Parkinsonism (80%) or ataxia with slurred speech (about 20%) usually comes later. |
+| Falls, often backward. Vertical saccades slow or incomplete. | **Progressive supranuclear palsy (PSP)**<br>Falls are the first sign in 60%. Abnormal eye movements are the **hallmark**. Failing to look **down** is more specific than up. |
+| A stiff, dystonic arm, often on one side. | **Corticobasal degeneration (CBD)**<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**. Saccades start late but run at normal speed, often horizontal. |
+
+- **MSA:** the tremor is postural, not at rest. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
+- **PSP:** the trunk is stiffer than the limbs. He is apathetic and thinks slowly, but memory is usually kept. Early on the vertical gaze palsy spares the oculocephalic (doll's-eye) reflex.
+- **CBD:** apraxia, commonly on both sides (Harrison: asymmetric).
+- **Levodopa** helps about **one-third** in MSA, only early on. In PSP it helps some, for a time, and in CBD a minority.
+
+**Exam:** dementia with "fast" saccadic movements was also PSP.
 
 ### MSA: pressure and stridor
 
@@ -150,7 +154,7 @@ Survival is typically **6 to 10 years** in MSA, and in PSP from diagnosis.
 <p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p985">985–986</a>, <a href="?chapter=63#p991">991–993</a>, <a href="?chapter=61#p939">Ch. 61 pp. 939–941</a>; Harrison 22e, pp. 3487–3488, 3492, 3533, 3537, 3547; Wenning et al., MDS diagnostic criteria for MSA, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-300e85c3df241e45f364fa87,mcq-09dd973c12abe37ee635c2e7,mcq-4856c7ff9699788b6989204c">Asked 4x · 2026, 2024, 2023, 2020</a></p>
 
-## Rude, craving sweets, and the MMSE is normal: frontotemporal dementia
+## Rude, craving sweets, normal MMSE: frontotemporal dementia
 
 **Behavioral variant frontotemporal dementia (bvFTD)** begins with a change in personality and is the **most common dementia before age 60**.
 
@@ -183,13 +187,11 @@ Depression is uncommon. Delusions can be grandiose.
 
 ## He loses words: which aphasia
 
-**Primary progressive aphasias**
+Three **primary progressive aphasias**:
 
-| Think of | The patient | What follows |
-|---|---|---|
-| **Nonfluent aphasia** | Halting speech with distorted sounds and agrammatism, spared single-word comprehension. | Left inferior frontal atrophy.<br>Watch for supranuclear palsy or corticobasal degeneration. |
-| **Semantic aphasia** | Speech is fluent, and he repeats well.<br>Words and objects lose their meaning.<br>He mispronounces irregularly spelled words. | Anterior temporal atrophy, usually left.<br>A right-sided start brings lost empathy or failure to recognize familiar people. |
-| **Logopenic aphasia** | He searches for words and loses parts of long phrases when repeating. | Test for Alzheimer biomarkers. If positive, a cholinesterase inhibitor may help. |
+- **Nonfluent aphasia:** halting speech with distorted sounds and agrammatism, spared single-word comprehension. Left inferior frontal atrophy. Watch for supranuclear palsy or corticobasal degeneration.
+- **Semantic aphasia:** speech is fluent, and he repeats well, but words and objects lose their meaning. He mispronounces irregularly spelled words. Anterior temporal atrophy, usually left. A right-sided start brings lost empathy or failure to recognize familiar people.
+- **Logopenic aphasia:** he searches for words and loses parts of long phrases when repeating. Test for Alzheimer biomarkers. If positive, a cholinesterase inhibitor may help.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p987">Hazzard pp. 987–988</a>, <a href="?chapter=63#p993">993</a></p>
 
@@ -216,12 +218,9 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 **Three causes**
 
-| Think of | The patient has | Do |
-|---|---|---|
-| **Postconcussive syndrome** | **Irritability, anxiety, depression, even subtle personality change**.<br>Headache, dizziness, poor sleep, fatigue, poor memory. | Reassure, lighten his tasks for now, treat the headache.<br>It usually settles, sometimes after many months, but may stay. |
-| **Subdural hematoma** | Confusion or drowsiness over days to weeks, even after a slight blow. | Urgent [CT](?chapter=64s&focus=full) or MRI. |
-
-| **Pituitary failure** | Fatigue, weight loss, low pressure, low sodium, even after a mild injury. | Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span> |
+- **Postconcussive syndrome:** **irritability, anxiety, depression, even subtle personality change**, with headache, dizziness, poor sleep, fatigue and poor memory. Reassure, lighten his tasks for now, treat the headache. It usually settles, sometimes after many months, but may stay.
+- **Subdural hematoma:** confusion or drowsiness over days to weeks, even after a slight blow. Urgent [CT](?chapter=64s&focus=full) or MRI.
+- **Pituitary failure:** fatigue, weight loss, low pressure, low sodium, even after a mild injury. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 **Exam:** Postconcussive syndrome is common (**30% to 80%**). Injury severity does not directly predict it, though the paper also accepted the opposite.
 
@@ -234,13 +233,11 @@ Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs u
 
 Causes include tumors (mostly metastases), infection and these:
 
-| The patient has | Think of | Keep in mind |
-|---|---|---|
-| **Thinking or behavior worse for weeks** | Autoimmune or paraneoplastic encephalitis | Test for antibodies even with a normal MRI.<br>Add immunosuppression and look for a tumor. |
-| **A stroke, old or new** | Leading cause after 65, perhaps in half | A seizure at onset usually means hemorrhage. |
-| **A cortical hemorrhage** | Cerebral amyloid angiopathy | Hypertension usually bleeds deep. |
-| **Alzheimer disease** | Epilepsy in 10% to 22%, more than in other dementias | It can start in mild disease, with faster decline.<br>In a seizure he may be awake but unresponsive. |
-| **Unexplained delirium** | Nonconvulsive status or repeated seizures | Obtain an EEG. |
+- **Thinking or behavior worse for weeks:** autoimmune or paraneoplastic encephalitis. Test for antibodies even with a normal MRI. Add immunosuppression and look for a tumor.
+- **A stroke, old or new:** the leading cause after 65, perhaps in half. A seizure at onset usually means hemorrhage.
+- **A cortical hemorrhage:** cerebral amyloid angiopathy. Hypertension usually bleeds deep.
+- **Alzheimer disease:** epilepsy in 10% to 22%, more than in other dementias. It can start in mild disease, with faster decline. In a seizure he may be awake but unresponsive.
+- **Unexplained delirium:** nonconvulsive status or repeated seizures. Obtain an EEG.
 
 Choose a drug with few interactions, not phenytoin, phenobarbital, carbamazepine or valproic acid:
 
@@ -259,12 +256,10 @@ Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**
 
 **Exam:** the answer for bvFTD was **tau**.
 
-| The protein | Found in |
-|---|---|
-| **Tau alone** | Some bvFTD<br>Most nonfluent aphasia<br>Pick disease<br>Supranuclear palsy<br>Corticobasal degeneration |
-| **TDP-43** | Often semantic aphasia<br>Some bvFTD<br>ALS |
-| **Amyloid with tau** | Alzheimer disease<br>Usually logopenic aphasia |
-| **Alpha-synuclein** | Parkinson disease<br>Lewy body disease (cortical bodies lack dense core and pale halo)<br>Multiple system atrophy |
+- **Tau alone:** some bvFTD, most nonfluent aphasia, Pick disease, supranuclear palsy, corticobasal degeneration.
+- **TDP-43:** often semantic aphasia, some bvFTD, ALS.
+- **Amyloid with tau:** Alzheimer disease, usually logopenic aphasia.
+- **Alpha-synuclein:** Parkinson disease, Lewy body disease (cortical bodies lack dense core and pale halo), multiple system atrophy.
 
 - ***C9orf72***, a hexanucleotide repeat, is the major familial cause of frontotemporal dementia, ALS or both.
 - Also familial: ***MAPT*** (tau, mean about age 52) and ***GRN*** (progranulin). ***GRN*** usually begins later, sometimes with one hemisphere massively shrunken.
