@@ -282,6 +282,8 @@ Pair a macrolide or respiratory fluoroquinolone with the β-lactam when *Legione
 
 Adjust doses for body mass index (BMI), renal function, and drug interactions without underdosing. Azithromycin, linezolid, and moxifloxacin need no renal adjustment. Above 10 mL/min, ceftriaxone needs no adjustment. Below that threshold, cap ceftriaxone at 2 g per 24 hours.
 
+For Mycoplasma pneumonia with a prolonged QT interval, consider doxycycline for atypical coverage. Azithromycin can further prolong the QT interval, especially with sotalol<span class="study-source-link"> (Harrison 22e, pp. 1172, 1176–1177)</span>.
+
 ![Table 105-11: Dosage of the main antibiotics used in pneumonia (p. 1689)](hazzard8e_ch105_table105-11_p1689.webp)
 
 > Current practice (not the book): Exam: ertapenem for ESBL; for Pseudomonas, a β-lactam plus a fluoroquinolone or aminoglycoside. Now: for ESBL in critical illness or hypoalbuminemia, meropenem or imipenem. For Pseudomonas proven susceptible, a single β-lactam, preferably not a carbapenem. <span class="study-source-link">— IDSA, 2026; Harrison 22e, p. 1309, 2025</span>
@@ -441,7 +443,7 @@ Give preventive therapy for recent conversion within 2 years or radiographic cha
 
 Active TB uses four first-line drugs: isoniazid, rifampin, pyrazinamide, and ethambutol. Take doses fasting if tolerated, or with food rather than splitting doses. Give all four drugs for 2 months, dropping ethambutol once susceptibility is proven. Then give 4 months of isoniazid and rifampin for a **6-month total course**.
 
-Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Also extend to 9 months for cavitary disease with a positive month-2 culture (10% of cases). Add pyridoxine 10 to 50 mg/day for neuropathy risk:
+Stop pyrazinamide if gout develops, but an isolated rise in uric acid usually allows treatment to continue. Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Also extend to 9 months for cavitary disease with a positive month-2 culture (10% of cases). Add pyridoxine 10 to 50 mg/day for neuropathy risk:
 
 - Alcoholism or malnutrition
 - Diabetes or renal failure

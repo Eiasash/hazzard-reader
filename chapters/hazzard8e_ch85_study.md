@@ -198,7 +198,7 @@ PPIs are widely prescribed for prolonged periods. Figure 85-10 diagrams plausibl
 ### What the reported associations are
 
 - **Barrett esophagus, gastric cancer, polyps.** Long-term PPIs do not accelerate Barrett progression and associate with lower adenocarcinoma or high-grade dysplasia risk. Gastric cancer data conflict. Fundic gland polyps are common on acid suppression but carry no neoplastic risk.
-- **Hypergastrinemia.** PPIs bind parietal-cell hydrogen-potassium adenosine triphosphatase (H+/K+-ATPase) irreversibly. This elevates serum gastrin and induces enterochromaffin-like (ECL) cell hyperplasia of uncertain significance.
+- **Hypergastrinemia.** PPIs bind parietal-cell hydrogen-potassium adenosine triphosphatase (H+/K+-ATPase) irreversibly. This elevates serum gastrin and induces enterochromaffin-like (ECL) cell hyperplasia of uncertain significance. To repeat fasting gastrin when evaluating possible gastrinoma, stop the proton pump inhibitor for at least 7 days under supervision. Use famotidine during the break and stop it 24 hours before testing<span class="study-source-link"> (Harrison 22e, p. 2535)</span>.
 - **Iron, vitamin B12, and magnesium.** Chronic PPI effects on iron deficiency remain uncertain. Long-term use associates with vitamin B12 deficiency in older or malnourished patients and subclinical hypomagnesemia in hospitalized adults. Monitor both when clinically indicated.
 - **Fractures.** Impaired calcium absorption may contribute to hip, wrist, and spine fractures. Risk is higher with multiple daily doses and therapy lasting 1 year or longer, especially in older women.
 - **Enteric infections.** In a large population study, acid suppression tripled bacterial diarrhea risk (notably *Salmonella* and *Campylobacter*). Across 56 studies (356,683 patients), PPIs roughly doubled *Clostridioides difficile* risk above and below age 65.
@@ -225,6 +225,10 @@ Figure 85-10 (p. 1323): possible mechanisms behind the adverse events linked to 
 ## Peptic ulcer disease
 
 A **peptic ulcer** is a mucosal defect deeper than a superficial erosion in the stomach or duodenum. Gastric ulcers occur in the fundus, body, or antrum. Prepyloric ulcers lie within 3 cm of the pyloric ring, and pyloric ulcers occur in the ring. Duodenal ulcers occur in the duodenal bulb or second portion. After partial gastrectomy, a recurrent ulcer often forms where the stomach joins the intestine (a marginal ulcer)<span class="study-source-link"> (Harrison 22e, p. 2533)</span>.
+
+After partial gastrectomy with gastrojejunostomy, bloating and diarrhea after meals with poor fat absorption suggest bacterial overgrowth in a stagnant afferent limb. Bacterial overgrowth can also cause vitamin B12 deficiency<span class="study-source-link"> (Harrison 22e, p. 2533 and Hazzard 8e, p. 419, Table 30-6)</span>.
+
+With partial obstruction of the afferent limb after gastrojejunostomy, pain and bloating 20 to 60 minutes after meals can ease after vomiting bile. Bile and pancreatic juice collect behind the obstruction<span class="study-source-link"> (Harrison 22e, p. 2533)</span>.
 
 Worldwide prevalence is 0.1%–4.7% and annual incidence is 0.19%–0.3%. Duodenal ulcers are more common in Western populations, whereas gastric ulcers predominate in Asia. Although overall rates are falling, ulcer incidence and severe complications rise steeply with age, especially in men. Hospitalization and mortality peak in adults aged 65 and older, rising sharply above age 75.
 

@@ -138,6 +138,8 @@ Israeli Ministry of Health guidance includes CGA in the health basket. Eligible 
 
 Traditional **Eastern Cooperative Oncology Group (ECOG)** performance status (0 = perfect health to 5 = death) alone is insufficient. CGA uncovers falls, cognitive impairment, malnutrition, polypharmacy, comorbidities, and social gaps despite good ECOG scores.
 
+Limited self-care and spending more than half the waking day in bed or a chair indicate ECOG 3. When cure is not possible, this generally favors supportive care over chemotherapy<span class="study-source-link"> (Harrison 22e, pp. 557–558)</span>.
+
 In Cancer and Leukemia Group B (CALGB) 360401, a mostly self-reported CGA with 3 clinician items took a median of 22 minutes. Notably, 87% completed self-report unassisted.
 
 A complete evaluation spans eight core CGA domains. These cover:
@@ -233,7 +235,7 @@ Emergency surgery sharply increases complications. Preventive elective surgery, 
 
 Oral and pharyngeal RT causes taste loss, mucosal dryness, and salivary gland involution that threaten nutrition. Nausea or weakness also risks missed fractions. Severe **radiation pneumonitis** occurs more often in older lung-cancer patients. Whole-brain RT risks depression, fatigue, and cognitive decline. Radiation to the head and neck can damage the retina and cause blindness<span class="study-source-link"> (Harrison 22e, p. 554)</span>.
 
-Chest irradiation can cause pneumonitis followed by pulmonary fibrosis<span class="study-source-link"> (Harrison 22e, pp. 596 and 754)</span>.
+Chest irradiation can cause pneumonitis followed by pulmonary fibrosis<span class="study-source-link"> (Harrison 22e, pp. 596 and 754)</span>. Whole-brain irradiation can cause progressive brain injury beginning 9 months to 10 years later<span class="study-source-link"> (Harrison 22e, p. 756)</span>.
 
 **Tailored radiotherapy approaches for older adults by site**
 
@@ -254,6 +256,8 @@ Chest irradiation can cause pneumonitis followed by pulmonary fibrosis<span clas
 Organ decline, reduced DNA repair, fewer mucosal stem cells, and smaller marrow reserve raise **cytotoxic chemotherapy** toxicity. Prospective data above age 80 years remain scarce. Oral absorption stays adequate, though concomitant histamine-2 (H₂) blockers, antacids, and proton pump inhibitors (PPIs) require review.
 
 Adjust renally cleared agents by **creatinine clearance** rather than serum creatinine alone, per SIOG guidance. These drugs include methotrexate, bleomycin, cisplatin, and ifosfamide. Monitor concomitant nonsteroidal anti-inflammatory drugs (NSAIDs) closely. Even mild emesis can rapidly cause dehydration and acute kidney injury.
+
+Methotrexate can collect in ascites and slowly return to the blood, prolonging marrow suppression even with normal kidney function<span class="study-source-link"> (Harrison 22e, p. 564)</span>.
 
 Certain organ toxicities are more severe in older adults. Watch closely for:
 
@@ -290,7 +294,13 @@ Polypharmacy creates substantial **cytochrome P450 (CYP450)** interaction risks.
 
 **Immune checkpoint inhibitors (ICIs)** reactivate antitumor T-cell killing and can achieve durable survival in some patients. Common agents include pembrolizumab, nivolumab, ipilimumab, and atezolizumab. Immune-related adverse events (irAEs) can involve almost any organ. Examples include colitis, pneumonitis, hepatitis, rash, thyroiditis, arthritis, myocarditis, and hypophysitis.
 
+In an unresectable or metastatic solid tumor, deficient DNA mismatch repair can make pembrolizumab an option after progression on prior treatment when no satisfactory alternative remains<span class="study-source-link"> (Harrison 22e, p. 560 and Keytruda Qlex prescribing information, section 1.6, 2026)</span>.
+
 Severe irAEs require high-dose systemic corticosteroids and often hospitalization. Older adults have equivalent grade ≥3 irAE rates. However, they show worse **overall survival (OS)** after severe events, possibly from poor tolerance of high-dose steroids and hospitalization.
+
+For checkpoint inhibitor myocarditis, stop the drug immediately and do not restart it after recovery. Give high-dose glucocorticoids promptly<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
+
+Suddenly worsening handwriting during blinatumomab infusion can signal neurotoxicity. Pause the infusion and assess urgently whether glucocorticoids are needed<span class="study-source-link"> (Harrison 22e, p. 559)</span>.
 
 Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically restricted to patients under age 50. By contrast, autologous HSCT for lymphoma and myeloma fits selected adults older than 70 years.
 

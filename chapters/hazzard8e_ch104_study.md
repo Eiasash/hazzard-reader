@@ -179,6 +179,18 @@ Leukocytosis, younger adults | 60% | p. 1671
 
 > Current practice (not the book): Exam: vancomycin plus gentamicin for any prosthetic valve. Now: vancomycin, gentamicin and cefepime in the valve's first year; after that vancomycin and ceftriaxone, which a past basic question also keys. <span class="study-source-link">— Harrison 22e, p. 1045, 2025</span>
 
+### Infection in a native joint
+
+Bacterial infection can mimic a rheumatoid flare in several joints. Fever may be absent in a patient taking immunosuppressants. Joint fluid with around 100,000 white cells/µL and over 90% neutrophils favors bacterial infection<span class="study-source-link"> (Harrison 22e, pp. 1055–1056)</span>.
+
+When swelling persists in a single joint, consider mycobacteria or fungi. If joint fluid cultures are negative, synovial biopsy with tissue cultures may reveal the infection<span class="study-source-link"> (Harrison 22e, pp. 1055, 1058–1059)</span>.
+
+If native joint fluid shows gram-negative rods, assess the risk of Pseudomonas. Without risk factors, ceftriaxone 2 g intravenously every 24 hours is an initial option<span class="study-source-link"> (Harrison 22e, p. 1057)</span>.
+
+An infected knee can often be drained by repeated needle aspiration. Consider arthroscopic drainage if pain, fluid volume and cell count fail to improve or bacteria persist<span class="study-source-link"> (Harrison 22e, p. 1057)</span>.
+
+Treat staphylococcal infection of a native joint for 4 weeks. If the patient improves and has no endocarditis, oral therapy can complete the course after 7 to 14 days of intravenous treatment<span class="study-source-link"> (Harrison 22e, p. 1057)</span>.
+
 ### Prosthetic device and prosthetic joint infections
 
 Implanted hardware fosters bacterial biofilms that shield pathogens from host immunity and antibiotics. Early device infections (<60 days) reflect skin flora from surgical or catheter contamination. Late infections (>60 days) reflect hematogenous seeding across gastrointestinal and genitourinary flora, though staphylococci still predominate. Early skin contaminants include coagulase-negative staphylococci, *Staphylococcus aureus*, and diphtheroids.
@@ -229,11 +241,21 @@ In Hazzard, recently hospitalized patients with severe pneumonia and prior CDI w
 
 Special adjustments guide empiric coverage across major syndromes. Cover *Pseudomonas aeruginosa* during inpatient CAP in structural lung disease or severe COPD. Severe chronic obstructive pulmonary disease (COPD) means forced expiratory volume in 1 second (FEV₁) <30% predicted. Add ampicillin for *Listeria* in meningitis after age 50.
 
+After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam. Meropenem covers susceptible Pseudomonas, whereas ertapenem has poor activity against it<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
+
 Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic uremic syndrome (HUS) or thrombotic thrombocytopenic purpura (TTP).
 
 Neuropathic ulcers without inflammation need no antibiotics. Uncomplicated mild-to-moderate cellulitis can receive single-dose dalbavancin or oritavancin without admission.
 
 *Staphylococcus aureus* is the usual cause of localized folliculitis<span class="study-source-link"> (Harrison 22e, p. 1051)</span>.
+
+Cellulitis after a fish-bone puncture suggests **Erysipelothrix rhusiopathiae**. It is sensitive to penicillin but resistant to vancomycin and sulfonamides<span class="study-source-link"> (Harrison 22e, p. 1052)</span>.
+
+In erysipelas, swelling may spread despite penicillin even as fever, pain and redness improve. Flaccid blisters may appear on the second or third day<span class="study-source-link"> (Harrison 22e, p. 1052)</span>.
+
+Fever and deep pain after a minor bruise can signal streptococcal necrotizing fasciitis despite normal-looking skin. Kidney injury can precede shock. Seek urgent surgical exploration even if imaging shows no gas<span class="study-source-link"> (Harrison 22e, p. 1053)</span>.
+
+Gas gangrene without a penetrating wound suggests **Clostridium septicum**. Look for neutropenia or underlying bowel disease, including cancer<span class="study-source-link"> (Harrison 22e, p. 1053)</span>.
 
 For cystitis, fosfomycin and pivmecillinam are further options, and nitrofurantoin is avoided when creatinine clearance is below 30 mL/min; none of the three treats pyelonephritis<span class="study-source-link"> (Harrison 22e, pp. 1093–1094, 2025)</span>. Reduce the TMP-SMX dose at a creatinine clearance of 15 to 29 mL/min and avoid it below that<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 

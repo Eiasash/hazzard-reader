@@ -30,7 +30,7 @@ The cause is often hard to distinguish at presentation, and unlabeled iodide in 
 
 ### Drug interactions across the thyroid axis
 
-Many drugs alter thyroid tests at distinct steps along the hypothalamic-pituitary-thyroid axis. **Tyrosine kinase inhibitors (TKIs)** such as sunitinib and checkpoint inhibitors such as pembrolizumab can cause hypothyroidism. This hypothyroidism may follow destructive thyroiditis, and thalidomide also causes hypothyroidism.
+Many drugs alter thyroid tests at distinct steps along the hypothalamic-pituitary-thyroid axis. **Tyrosine kinase inhibitors (TKIs)** such as sunitinib and checkpoint inhibitors such as pembrolizumab can cause hypothyroidism. This hypothyroidism may follow destructive thyroiditis, and thalidomide also causes hypothyroidism. For troublesome palpitations during the thyrotoxic phase of painless thyroiditis after checkpoint inhibition, a short course of propranolol can help.
 
 High-dose dopamine or glucocorticoids suppress pituitary TSH without causing true hypothyroidism. For transport-protein shifts, a normal gland compensates so free T4 stays stable.
 

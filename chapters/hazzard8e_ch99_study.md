@@ -52,6 +52,10 @@ Confirm asymptomatic diabetes with two abnormal results: two tests such as A1C a
 
 Age 65 does **not** end diabetes screening. The American Diabetes Association (ADA) and Endocrine Society screen adults older than 65 every 2 to 3 years. They use FPG or A1C, adding a 2-hour OGTT in prediabetes to uncover IPH.
 
+After an organ transplant, screen for diabetes with an oral glucose tolerance test rather than A1C<span class="study-source-link"> (Harrison 22e, p. 3198)</span>.
+
+With impaired fasting glucose (100 to 125 mg/dL), test annually even if A1C is normal<span class="study-source-link"> (Harrison 22e, pp. 3197–3198)</span>.
+
 **Risk groups and criteria for annual diabetes screening**
 
 | Risk group | Criteria for annual screening |
@@ -120,6 +124,8 @@ Second, **β-cells fail to compensate** for insulin resistance. Circulating insu
 ### Glucotoxicity, acute illness, and tissue injury
 
 Chronic hyperglycemia worsens both insulin action and β-cell secretion through **glucotoxicity**. Acute illness adds stress-hormone resistance and α-adrenergic suppression of insulin release, often triggering functional decline. Hyperglycemia injures tissues through four main mechanisms:
+
+During glucocorticoid therapy, fasting glucose above 200 mg/dL usually requires insulin because oral drugs alone are unlikely to suffice<span class="study-source-link"> (Harrison 22e, p. 3220)</span>.
 
 - Advanced glycosylation end (AGE) products in collagen
 - Sorbitol accumulation inside tissues
@@ -293,6 +299,8 @@ Lowering very high systolic blood pressure (SBP) reduces cardiovascular risk, bu
 | Hypertension | <140/90 mm Hg (<130/80 high risk) | First-line angiotensin-converting enzyme (ACE) inhibitor or angiotensin receptor blocker (ARB) in nephropathy |
 | Secondary CVD | Aspirin 75–162 mg/day | Assess bleeding risk first |
 
+For severe hypertriglyceridemia with gallstones, favor concentrated omega-3 fatty acids over a fibrate. Fibrates increase gallstone risk<span class="study-source-link"> (Harrison 22e, p. 3250)</span>.
+
 > Current practice (not the book): Exam: below 140/90 mm Hg for most, lower after stroke or with progressing CKD. Now: below 130/80 mm Hg when safe, below 140/90 in poor health. In Israel: systolic about 140 from age 80. <span class="study-source-link">— ADA, 2027; Israeli Medical Association, 2026</span>
 
 > Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: about 2.5 years in primary prevention. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
@@ -423,6 +431,10 @@ In patients with type 2 diabetes at high cardiovascular risk, semaglutide reduce
 
 Avoid **glyburide** and all sulfonylureas in renal or liver failure, watching thiazide hyponatremia. Never combine repaglinide with gemfibrozil, or thiazolidinediones with HF.
 
+Repaglinide just before meals can limit postmeal glucose rises. Use it cautiously in chronic kidney disease<span class="study-source-link"> (Harrison 22e, p. 3213)</span>.
+
+For diabetes with steatohepatitis, consider pioglitazone or a GLP-1 agonist. Prior pancreatitis weighs against an incretin drug. Avoid pioglitazone in hepatic insufficiency or advanced heart failure<span class="study-source-link"> (Harrison 22e, pp. 3213–3215)</span>.
+
 Fixed insulin/GLP-1 combinations also exist. α-Glucosidase inhibitors (contraindicated in cirrhosis) may suit fairly well-controlled older adults, whereas colesevelam, bromocriptine, and pramlintide are rarely used.
 
 Avoid sulfonylureas as first- or second-line treatment unless safer drugs are out of reach, and then choose glipizide<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
@@ -517,6 +529,8 @@ In HHS, **intravenous volume and sodium replacement** comes first. Treat the pre
 > Current practice (not the book): Exam: initial 0.9% saline. The credited regimen included an intravenous insulin bolus. Now: for HHS without acidosis and with at most mild or moderate ketonemia, start an insulin infusion at 0.05 units/kg/h without a routine bolus<span class="study-source-link"> (Harrison 22e, p. 3219 and hyperglycemic crises consensus, 2024)</span>.
 
 Diagnose DKA with glucose ≥200 mg/dL (or known diabetes), β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. Diagnose HHS with glucose ≥600 mg/dL, effective osmolality >300 or total osmolality >320 mOsm/kg, β-hydroxybutyrate <3.0 mmol/L, pH ≥7.3, and bicarbonate ≥15 mmol/L<span class="study-source-link"> (ADA/EASD consensus, 2024)</span>.
+
+In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>); Umpierrez et al., hyperglycemic crises consensus, 2024; ADA Standards of Care 2027, sections 6 and 16</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-120672035ba2e91f922d8ff3,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-eab9b27c6d0193e1d23c6a83">Asked 5x · 2026, 2025, 2023, 2021</a></p>

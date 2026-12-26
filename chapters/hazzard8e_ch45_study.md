@@ -136,6 +136,8 @@ PPH affects **24% to 36%** of nursing home residents and 23% of older adults adm
 
 Low preload and vigorous contraction of an underfilled ventricle trigger the **Bezold-Jarisch reflex**. Serotonin, endorphins, and vasopressin may blunt central sympathetic tone, producing cardioinhibitory, vasodepressor, or mixed vasovagal syncope. Triggers include pain, emotional stress, heat, prolonged standing, micturition, defecation, and coughing. Unlike younger patients, older adults often lack a prodrome of diaphoresis, nausea, or pallor.
 
+Counterpressure maneuvers need enough warning before a reflex faint. If fainting recurs despite salt and fluids, consider midodrine<span class="study-source-link"> (Harrison 22e, pp. 158–159)</span>.
+
 **Carotid sinus hypersensitivity (CSH)** reflects exaggerated baroreceptor firing in older men. Risk factors include coronary artery disease (CAD), hypertension, neck radiotherapy, digoxin, beta-blockers, and alpha-methyldopa. Head turning or tight collars trigger episodes.
 
 Diagnose CSH with monitored sequential unilateral carotid sinus massage for 5 to 10 seconds. Avoid massage with carotid bruits, occlusion or heart block. Also avoid it after a transient ischemic attack, stroke or myocardial infarction in the past 3 months. Routine carotid Doppler ultrasound is unnecessary.

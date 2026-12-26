@@ -107,7 +107,7 @@ Always exclude reversible triggers before pacing. Pace symptomatic irreversible 
 
 ### Atrioventricular conduction block
 
-Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace symptomatic acquired **Mobitz type II**, high-grade, or complete AVB, including AVB caused by a required medication. Use VVI pacing only when expected ventricular pacing is infrequent.
+Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace symptomatic acquired **Mobitz type II**, high-grade, or complete AVB, including AVB caused by a required medication. Use VVI pacing only when expected ventricular pacing is infrequent. AV block that worsens with exercise suggests disease below the AV node and warrants permanent pacing if irreversible.
 
 **Atrioventricular block ECG patterns and pacing indications**
 
@@ -197,6 +197,8 @@ Deactivation needs a written request plus a do-not-resuscitate (DNR) order; the 
 
 ## Atrial fibrillation: rate, rhythm, and ablation
 
+An early P wave followed by a ventricular complex marks a conducted premature atrial beat. In atrial fibrillation, organized P waves are absent<span class="study-source-link"> (Harrison 22e, pp. 1932, 1947)</span>.
+
 Atrial fibrillation (AF) is the most common arrhythmia in older adults. Its prevalence and incidence rise steadily with age. For people over 80 the exam accepted a prevalence of about 10%. Harrison puts it closer to 20%<span class="study-source-link"> (June 2022 Basic Q149, answer A. Harrison 22e, p. 1947)</span>. Management combines rate or rhythm control, stroke prevention, and risk-factor modification:
 
 - Symptoms: palpitations, fatigue, lightheadedness, dyspnea, chest discomfort, HF, or syncope
@@ -225,11 +227,15 @@ For refractory severe symptoms, AV-node ablation plus a PPM controls ventricular
 
 ### Rhythm control drugs
 
+If rapid atrial fibrillation causes shock or pulmonary edema, perform emergency synchronized cardioversion without waiting for elective anticoagulation or imaging<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
+
 Acutely, intravenous (IV) or oral AADs restore sinus rhythm in 30% to 75% of patients. Direct-current cardioversion (DCCV) succeeds in 75% to 90%. Long-term drug choice depends on underlying heart structure.
 
 In reduced ejection fraction or HF (including NYHA class IV), **amiodarone or dofetilide** (not marketed in Israel) can be used; dronedarone and class Ic drugs are contraindicated, and dronedarone is also avoided in permanent AF<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 Monitor QT intervals inpatient when starting dofetilide or sotalol. Avoid dofetilide below creatinine clearance (CrCl) 20 mL/min for corrected QT (QTc) risk.
+
+With a markedly prolonged QT and prominent U waves, withhold sotalol and check potassium urgently.
 
 Watch for thyroid, lung, liver, or skin toxicity on amiodarone.
 
@@ -326,6 +332,10 @@ no: Do not start routine anticoagulation. Control the cardiovascular risks and c
 
 Across four pivotal randomized controlled trials (RCTs), DOACs matched or beat warfarin with **less intracranial bleeding**. At age ≥75, apixaban and edoxaban especially lowered major bleeding. By contrast, full-dose dabigatran and rivaroxaban raised gastrointestinal (GI) bleeding.
 
+Use the same laboratory for INR monitoring when possible because differences in reagents and instruments can change the result<span class="study-source-link"> (Harrison 22e, p. 951)</span>.
+
+In a patient taking warfarin for atrial fibrillation without bleeding, hold warfarin for an INR between 3.5 and 10 until it returns to target. Above 10, consider oral vitamin K<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
+
 Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. Continuing stable warfarin with time in therapeutic range (TTR) above 70% is reasonable. In FRAIL-AF, switching frail elders ≥75 from stable VKA to a DOAC increased bleeding. Avoid combining warfarin with high-risk interacting drugs:
 
 - Amiodarone, ciprofloxacin, non-azithromycin macrolides, and trimethoprim-sulfamethoxazole
@@ -346,6 +356,8 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 > Current practice (not the book): Exam: warfarin or apixaban when CrCl is below 15 mL/min. Now: in Israel apixaban is not recommended below 15 mL/min or on dialysis. <span class="study-source-link">— Israeli apixaban physician guide, 2026</span>
 
 ### Reversal, occlusion, and occult AF
+
+A prolonged aPTT without measurable anti-Xa activity after a recent oral anticoagulant dose suggests dabigatran. Idarucizumab is its specific reversal agent for urgent surgery<span class="study-source-link"> (Harrison 22e, p. 953)</span>.
 
 Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex concentrate (PCC). For factor Xa inhibitors, use andexanet alfa for life-threatening bleeds or four-factor PCC (25–50 units/kg) if unavailable (or activated PCC). AstraZeneca ended US commercial sales of andexanet alfa on December 22, 2025 following serious thromboembolic events, while Ondexxya remains authorized in the European Union.
 
@@ -394,6 +406,8 @@ Electrophysiologic study (EPS) with ablation succeeds in 85% to >95% across all 
 ### Ventricular arrhythmias and defibrillators
 
 Incidental asymptomatic nonsustained ventricular tachycardia (NSVT) warrants checking for occult CAD, structural disease, and LV dysfunction. Premature ventricular contractions (PVCs) and NSVT carry a benign prognosis in structurally normal hearts. However, SCD risk rises when LVEF falls.
+
+For recurrent torsades de pointes, give intravenous magnesium sulfate 1 to 2 g while stopping QT-prolonging drugs and correcting electrolyte abnormalities.
 
 **Implantable cardioverter-defibrillator (ICD) indications by prevention type, timing, and LVEF**
 

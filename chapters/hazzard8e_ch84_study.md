@@ -240,6 +240,8 @@ UC causes continuous mucosal inflammation extending proximally from the rectum. 
 
 Bloody diarrhea, tenesmus, urgency, and incontinence are typical. Always exclude ischemic colitis, radiation proctocolitis, diverticulitis, infection, and cancer. In active ulcerative colitis, platelets and inflammatory markers may rise as hemoglobin falls<span class="study-source-link"> (Harrison 22e, p. 2557)</span>.
 
+Branched crypts and basal plasma cells favor chronic ulcerative colitis over acute infectious colitis even if symptoms started recently<span class="study-source-link"> (Harrison 22e, p. 2556)</span>.
+
 Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?chapter=84#book-figure-84-4">Figure 84-4</a>), whereas complete colonoscopy waits until inflammation resolves. **Toxic megacolon** is more common in older adults. Suspect it when diarrhea paradoxically improves alongside abdominal distention, tympany, fever, and leukocytosis. Diagnose it by plain radiograph or CT, and never attempt colonoscopy due to perforation risk.
 
 ### Drugs and their limits in older adults
@@ -258,6 +260,8 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; irreversible neuropathy (metronidazole), tendon rupture and diarrhea (ciprofloxacin) |
 
 Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
+
+Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>.
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
@@ -295,6 +299,10 @@ With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repea
 Small bowel ischemia is uncommon and typically results from superior mesenteric artery (SMA) occlusion. Acute thromboembolic occlusion causes catastrophic pan-intestinal ischemia with hemodynamic instability and a very poor prognosis in older adults.
 
 Progressive atherosclerotic narrowing produces **intestinal angina** (postprandial cramping pain), postprandial diarrhea, and weight loss from food fear. Early symptoms are nonspecific and this condition is often overlooked. CT angiography is increasingly used instead of conventional angiography as it is safer and less invasive. Endovascular angioplasty is safer than open vascular surgery in older patients.
+
+If a technically adequate fasting duplex scan shows normal flow in the celiac and superior mesenteric arteries, obstructive mesenteric disease is unlikely. Investigate other causes of the pain and weight loss, including gastrointestinal cancer, with upper and lower endoscopy<span class="study-source-link"> (Harrison 22e, p. 2587)</span>.
+
+Abrupt severe pain after months of cramps following meals and weight loss suggests acute thrombosis on chronic mesenteric arterial narrowing<span class="study-source-link"> (Harrison 22e, pp. 2587–2588)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309</a>.</p>
 

@@ -207,6 +207,10 @@ Asciminib is a further first-line choice where available, and with a T315I mutat
 
 About half of patients with **essential thrombocythemia** have a JAK2 mutation<span class="study-source-link"> (Harrison 22e, p. 823)</span>.
 
+In **polycythemia vera**, burning red feet with extreme thrombocytosis and active bleeding call for lowering the platelet count. Aspirin can worsen bleeding<span class="study-source-link"> (Harrison 22e, pp. 820–821)</span>.
+
+If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider ruxolitinib. It can shrink an enlarged spleen and relieve night sweats and itching<span class="study-source-link"> (Harrison 22e, p. 821)</span>.
+
 ## Chronic lymphocytic leukemia
 
 ### Diagnosis, immunophenotype, and Rai staging
@@ -335,9 +339,9 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 - **Transformation alert:** rapid nodal growth, new B symptoms, hypercalcemia, or jumping LDH/SUV signals transformation to DLBCL (~3%/yr) and requires DLBCL-directed therapy.
 - **Memory hook:** "**three threes or one seven**": 3 sites of 3 cm, or one site of 7 cm, starts treatment.
 
-**Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
+**Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Even advanced Hodgkin lymphoma can be cured with chemotherapy. Poor function caused by the lymphoma itself need not exclude treatment<span class="study-source-link"> (Harrison 22e, p. 558, Table 78-3)</span>. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
 
-Bleomycin pneumonitis may progress to pulmonary fibrosis. A dry cough can be an early sign<span class="study-source-link"> (Harrison 22e, p. 754 and bleomycin prescribing information)</span>.
+Bleomycin pneumonitis may progress to pulmonary fibrosis. A dry cough can be an early sign<span class="study-source-link"> (Harrison 22e, p. 754 and bleomycin prescribing information)</span>. Track lung diffusing capacity during bleomycin treatment. Harrison advises stopping bleomycin if it falls by at least 25% from baseline<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
 
 > Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with fewer side effects than brentuximab vedotin plus AVD. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
 
@@ -365,9 +369,11 @@ Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival 
 
 ### Monoclonal protein testing and IMWG diagnostic boundaries
 
-Plasma cell disorders produce a clonal **monoclonal protein (M-protein)**, most often an intact immunoglobulin. About 20% of myelomas produce light chains only, and rarely heavy chains only. Serum protein electrophoresis (SPEP) quantifies an M-spike but can miss light-chain myeloma. Serum free light-chain assays and urine immunofixation detect light-chain myeloma when SPEP misses an M-spike.
+Plasma cell disorders produce a clonal **monoclonal protein (M-protein)**, most often an intact immunoglobulin. About 20% of myelomas produce light chains only, and rarely heavy chains only. Rouleaux are red cells stacked like coins on a blood film and suggest excess serum proteins. Serum protein electrophoresis (SPEP) quantifies an M-spike but can miss light-chain myeloma. Serum free light-chain assays and urine immunofixation detect light-chain myeloma when SPEP misses an M-spike.
 
 Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class. Obtain 24-hour urine electrophoresis and immunofixation because urine dipsticks miss Bence Jones protein. The serum free light chain (FLC) assay measures excess kappa or lambda chains. A normal κ/λ ratio is 0.26–1.65, and renal impairment raises both light-chain levels similarly.
+
+Arrange urgent plasma exchange for symptomatic IgM hyperviscosity with altered consciousness or visual changes.
 
 **Diagnostic criteria and progression risk in plasma cell disorders**
 
@@ -412,9 +418,9 @@ no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6
 
 ### Active multiple myeloma, solitary plasmacytoma, and AL amyloidosis
 
-Multiple myeloma is the second most common hematologic malignancy and is virtually always preceded by MGUS. Global MGUS prevalence is 1%–5%, rising with age, male sex, African ancestry, and family history. **Bone pain** occurs in 3 of 5 patients, and fatigue affects one-third. New leg weakness with back pain signals spinal cord compression, an emergency that may need surgical decompression followed by radiation.
+Multiple myeloma is the second most common hematologic malignancy and is virtually always preceded by MGUS. Global MGUS prevalence is 1%–5%, rising with age, male sex, African ancestry, and family history. **Bone pain** occurs in 3 of 5 patients, and fatigue affects one-third. New leg weakness with back pain signals spinal cord compression, an emergency that may need surgical decompression followed by radiation. Excess filtered light chains can injure the proximal tubules and cause Fanconi syndrome, with urinary loss of glucose and amino acids despite normal blood glucose.
 
-Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults, generally younger than 75 years, remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT), after induction that now often adds daratumumab as a fourth drug<span class="study-source-link"> (Harrison 22e, p. 891, 2025)</span>.
+Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults, generally younger than 75 years, remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT), after induction that now often adds daratumumab as a fourth drug<span class="study-source-link"> (Harrison 22e, p. 891, 2025)</span>.
 
 The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cytogenetics. High-risk cytogenetics include `t(4;14)`, `t(14;16)`, and `del(17p)`. The IMWG frailty score evaluates age above 80 years, ADLs, IADLs, and comorbidities.
 
@@ -428,6 +434,8 @@ The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cyto
 | Carfilzomib / daratumumab | Daratumumab (intravenous/subcutaneous) used in transplant-ineligible older adults | Carfilzomib: cardiotoxicity; daratumumab: infusion reactions, zoster prophylaxis |
 | Bisphosphonates | Zoledronic acid 4 mg or pamidronate 90 mg monthly (12–24 mo, then every 2–3 mo) | Prevents skeletal events even with normocalcemia; monitor creatinine and jaw osteonecrosis |
 | Denosumab | **120 mg subcutaneously every 4 weeks** (not osteoporosis 60 mg every 6 mo dose) | Alternative in renal impairment; calcium/vitamin D alone unproven; calcitonin tachyphylaxis in 24–48 h |
+
+Late diarrhea on lenalidomide may reflect bile acid malabsorption and respond to a bile acid sequestrant<span class="study-source-link"> (Harrison 22e, p. 757)</span>.
 
 Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to all patients with multiple myeloma. Give **acyclovir or valacyclovir** prophylaxis with bortezomib or anti-CD38 antibodies to prevent herpes zoster.
 

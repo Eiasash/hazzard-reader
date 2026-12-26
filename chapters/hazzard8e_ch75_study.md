@@ -137,7 +137,7 @@ Severe AS average (5-yr) | 50% | p. 1151
 
 ### What it is and how it shows
 
-Aortic insufficiency (AI), or aortic regurgitation (AR), occurs when the aortic valve fails to close in diastole. Blood then returns from the aorta into the LV. **Acute AR is a surgical emergency**, whereas chronic AI affects 20% to 30% of adults >65 years. Acute AR presents in cardiogenic shock, usually from acute aortic dissection or infective endocarditis (IE).
+Aortic insufficiency (AI), or aortic regurgitation (AR), occurs when the aortic valve fails to close in diastole. Blood then returns from the aorta into the LV. **Acute AR is a surgical emergency**, whereas chronic AI affects 20% to 30% of adults >65 years. Acute AR presents in cardiogenic shock, usually from acute aortic dissection or infective endocarditis (IE). In acute severe AR the early diastolic murmur can be soft and short, and bounding pulses may be absent.
 
 Intravenous (IV) opiate use causes IE far less often in older than in younger adults. In older adults, IE more often comes from dental infections, abscesses, sepsis, pneumonia, or infected foreign bodies. Culprit foreign bodies include dialysis access, catheters, and IV pacing leads.
 
@@ -293,7 +293,7 @@ Surgical mortality reaches 20% in older comorbid patients with pulmonary hyperte
 
 Mitral regurgitation (MR) is systolic backflow from the LV into the LA. Primary MR involves organic leaflet or chordal disease, whereas secondary MR reflects functional LV dysfunction and annular dilation. Significant MR affects about 2% of the population equally in men and women. Other primary causes include rheumatic disease, endocarditis, and CAD.
 
-**Mitral valve prolapse (MVP)** affects 1% to 2.5% of people and is the most common cause. Familial MVP carries a low but significant sudden-death risk, likely from ventricular arrhythmias. Acute MR follows leaflet perforation, chordal rupture, or papillary muscle rupture, often post-MI or with endocarditis. Acute MR presents abruptly with shock or respiratory distress.
+**Mitral valve prolapse (MVP)** affects 1% to 2.5% of people and is the most common cause. Standing lengthens the murmur of prolapse, but the beat after a premature beat can shorten it without making it louder. Familial MVP carries a low but significant sudden-death risk, likely from ventricular arrhythmias. Acute MR follows leaflet perforation, chordal rupture, or papillary muscle rupture, often post-MI or with endocarditis. Acute MR presents abruptly with shock or respiratory distress.
 
 ### Symptoms and physical exam
 
@@ -321,7 +321,11 @@ TTE confirms and quantifies MR, though TEE is often superior for mitral anatomy.
 
 ### Medical therapy and surgical indications
 
+When breathlessness on exertion seems out of proportion to mitral regurgitation at rest, exercise echocardiography can show whether the leak worsens with effort<span class="study-source-link"> (Harrison 22e, p. 2053)</span>.
+
 Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 years (moderate). Repeat TTE every 6 to 12 months for severe MR after exercise testing confirms absent symptoms. Patients with normal ejection fraction (EF), normal LV size, and no pulmonary hypertension may exercise unrestricted. Vasodilators and diuretics control BP, whereas normotensive asymptomatic patients with normal LV function need no drugs.
+
+In heart failure, secondary mitral regurgitation may improve with optimal medical therapy. For reduced ejection fraction, check whether treatment includes an SGLT-2 inhibitor such as dapagliflozin before considering catheter repair<span class="study-source-link"> (Harrison 22e, pp. 1988, 2054–2055)</span>.
 
 **Mitral valve repair is strongly preferred over replacement** because it preserves ventricular geometry and annular motion. Repair also improves survival and LV function while avoiding lifelong anticoagulation. Isolated posterior leaflet disease yields greatest durability, and replacement should preserve subvalvular apparatus whenever possible.
 
@@ -455,7 +459,7 @@ For temporary surgical interruption of a low-risk mechanical aortic valve, Hazza
 
 Unless anticoagulation is contraindicated, **valve choice belongs to the patient**. Patients trade lifelong warfarin and mechanical durability against finite bioprosthetic lifespan. Bileaflet mechanical designs replaced older ball-caged valves. Mechanical valves suit AF, multiple valves, prior mechanical valves, prior surgery, or small annuli.
 
-Bioprosthetic degeneration slows with age, showing 90% freedom from deterioration at 15 to 20 years at age 70. Above age 75, freedom from reoperation reaches 90% to 95%. Stentless valves lower gradients without improving older-adult survival. Biological aortic valves outlast mitral valves; because deterioration slows with age, many surgeons recommend bioprostheses past age 65 (aortic) and 70 (mitral).
+Bioprosthetic degeneration slows with age, showing 90% freedom from deterioration at 15 to 20 years at age 70. Above age 75, freedom from reoperation reaches 90% to 95%. Stentless valves lower gradients without improving older-adult survival. Biological aortic valves outlast mitral valves; because deterioration slows with age, many surgeons recommend bioprostheses past age 65 (aortic) and 70 (mitral). With a mitral tissue valve, a holosystolic murmur at the apex suggests a leak and warrants prompt noninvasive imaging.
 
 Specialized surgical and transcatheter valve options fit selected older patients. In the book, no approved transcutaneous mitral valve exists.
 
