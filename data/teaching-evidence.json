@@ -106210,198 +106210,6 @@
       "sha256": "a04d5eac0a075ec4c863ef0f2db7b6ab414af518f8edf5807e733031eae3082d",
       "source": "Hazzard 8e"
     },
-    "study/106s/row/8c159cdc201d35cfd96a@27fe922f2dd2e0f726fb9454d3de3ecdb0a8bb20d08785f1f38a8029aa3c9e1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For frail older adults with an",
-      "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63"
-    },
-    "study/106s/row/8c159cdc201d35cfd96a@768b87d300029f97b9b2bc4d0534f643b9ad2a6666b495aeaa80298b506db075": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For frail older adults without an",
-      "sha256": "87df05ab3f1bc36ad4c3eaadbc7dbfaeb38af7f6358e8919a2e21f0d0bf591bc"
-    },
-    "study/106s/row/f63032564771e9a0d4cb@16d04db08dd28d1fd23fd8e3184044a250e91fb74666fd7d8c4e94cad456383d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "Fevera or leukocytosisb and 1 of",
-      "sha256": "caa04bc03e5de6090837d57aa1cabfec141e9ce32e714e683ae9200f9820a335"
-    },
-    "study/106s/row/f63032564771e9a0d4cb@c424ec476c9b4cdc8eea5c92de5afffc8dbce85dbeb08edb984039b006979487": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "The 2012 SHEA surveillance definitions for",
-      "sha256": "cc15a1263aa377a9b81c4bfa32b4c6109e078fc4593efd59523d732fbd5d7ab8"
-    },
-    "study/106s/row/f63032564771e9a0d4cb@d8f54dae6645be93409e70c15850c2d2206851498e32245b9325a0798187741b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "New or marked increase in frequency",
-      "sha256": "ee259a4839c3972e214a4656879003cbf64f6e2af00ec48b87c75e0afbaf8281"
-    },
-    "study/106s/sentence/035f87469eed2cfd12ae@035f87469eed2cfd12aec2c86ceca917524498f7f28d0920ffb759f5826f0a2b": {
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-      "locator": "section: Recommendations (Abridged)",
-      "firstSix": "In older patients with functional and/or",
-      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98"
-    },
-    "study/106s/sentence/03b44db5ddb936efc798@03b44db5ddb936efc798960683a5cec9dc04ddd077a0b8fa151525dd818f7bd3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "These consensus-based criteria/guidance include the Agency",
-      "sha256": "f93a0328fa03a9793021c73218c4181399b41898c3a0782b37bd107ef8752c61"
-    },
-    "study/106s/sentence/17b1bb349f74be9172f5@17b1bb349f74be9172f52bb8642c4b12b3fd6889480fe9d49e458adfdcf96395": {
-      "firstSix": "For CBP a 4 to 6-week",
-      "locator": "p. 1094",
-      "sha256": "2867c97ba0db79f74a7c7fca0b137a7ebe9f3a2abb19fb03a493cb99b12ac6e9",
-      "source": "Harrison 22e"
-    },
-    "study/106s/sentence/249e02af750404cecd47@249e02af750404cecd4740e83c403ce618567d24213200d7546e9e08e15bcdeb": {
-      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Suggested Approach Aminoglycosides as a single",
-      "sha256": "0a46776add13c8a6dc6b08581df51e2df1e1cf20a684d30995153b608c8fa370"
-    },
-    "study/106s/sentence/2d0b06922335327935f9@2d0b06922335327935f9d37a34d938fbd1d9c01cd4da28cbcfbb93600e150e77": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "These consensus-based criteria/guidance include the Agency",
-      "sha256": "f93a0328fa03a9793021c73218c4181399b41898c3a0782b37bd107ef8752c61"
-    },
-    "study/106s/sentence/2d0b5fa4b7ea00cc2ad1@2d0b5fa4b7ea00cc2ad188d6324d4445931901b4980ee2f04b7e6047e711ae03": {
-      "source": "Harrison 22e",
-      "locator": "p. 1094",
-      "firstSix": "Options for parenteral therapy for uncomplicated",
-      "sha256": "b27104e35273f848e5f87a983bdc313a5b6b8f1a1b8fd2bd905ff642ed1eee78"
-    },
-    "study/106s/sentence/2f9a3422bfc015ab667a@2f9a3422bfc015ab667aa27bb55619bed7343f169620bb0c5449c04d96f84e99": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
-      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
-    },
-    "study/106s/sentence/3b2f6e66a6968f9e9bd5@3b2f6e66a6968f9e9bd50a87a9c90b493a288bb35fc167ca606309923764cd12": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Nitrofurantoin and fosfomycin should not be",
-      "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c"
-    },
-    "study/106s/sentence/4777f54dfe5cf42cbf54@4777f54dfe5cf42cbf541ae6f34e038990d4adb80f6135e8ce1ac009576201d3": {
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-      "locator": "section: Recommendations (Abridged)",
-      "firstSix": "Remarks For the bacteriuric patient with",
-      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85"
-    },
-    "study/106s/sentence/5f000a773542dc80383c@5f000a773542dc80383cd7d8d76434a65f000a8fb84d3fc253fafa00be077161": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1712",
-      "firstSix": "If delirium has been excluded further",
-      "sha256": "f21e688d5db12f655abe8a71b207999f49f19321d79eb448d037710e354051a7"
-    },
-    "study/106s/sentence/6f3adeaf476f29ab1c1d@6f3adeaf476f29ab1c1da0383fb28f452b5420f164de689de6825fe063b5f31d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1704",
-      "firstSix": "If appropriate antibiotic therapy did not",
-      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
-    },
-    "study/106s/sentence/7dd465dcad59804d5719@7dd465dcad59804d57199701d80964dd5d6a211d20614f7b92049a16e851b636": {
-      "source": "Harrison 22e",
-      "locator": "p. 1094",
-      "firstSix": "Nitrofurantoin pivmecillinam and fosfomycin should not",
-      "sha256": "ca7d892b260c2511b618f0a369458264a1ff5e81b0a5db608f7628173c18b87a"
-    },
-    "study/106s/sentence/880a03e898b561b16353@880a03e898b561b1635367d869bf679cf9451e5f7bd591f564cc85242f66e100": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1712",
-      "firstSix": "For example when treating complicated UTI",
-      "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c"
-    },
-    "study/106s/sentence/891aa7c3c63d479eacbf@891aa7c3c63d479eacbf4ed19ab2d0d967eb3560ed33a971231928429cd64395": {
-      "firstSix": "Therefore careful evaluation is always needed",
-      "locator": "p. 1710",
-      "sha256": "de81ccc68d53e5f063f5e16a48f82787d3b8bfa045a8a0a6ba053a964798f5be",
-      "source": "Hazzard 8e"
-    },
-    "study/106s/sentence/91d92224bbacb3e8c7db@91d92224bbacb3e8c7db1796458e51248766cf6633b0eae71e40e966b2b8175a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "Loeb minimum criteria were specifically developed",
-      "sha256": "0f5692dff47c7a0f400bc089b2d6a4897620a519b1127ce5efe996720a13a06d"
-    },
-    "study/106s/sentence/a2312c7b1022967f4e91@a2312c7b1022967f4e9117e218eac5f55b4b2da3269f6a582b859a51801b493a": {
-      "source": "guidelines/PMC12963180-CIRSE-2026-nephrostomy-ureteric-stent-standards-of-practice-fulltext.xml",
-      "locator": "section: Patient Preparation",
-      "firstSix": "Blood urea nitrogen creatinine haematocrit and",
-      "sha256": "d6d8ea0104a0fc037747ad325c1ed06485c6b537c84dc00c400360fec018c50c"
-    },
-    "study/106s/sentence/a7270fe74489699bc570@a7270fe74489699bc5702e69b6d328b24fac8fc354ed4afb014b1f133a0364d8": {
-      "firstSix": "The first-line antimicrobial agents for treatment",
-      "locator": "p. 1710",
-      "sha256": "4c8b34cf2d29020f718203f7c4f325889c81b8bb69a5f03b060dae82dc732cd5",
-      "source": "Hazzard 8e"
-    },
-    "study/106s/sentence/a8b4581588bf14ecf892@a8b4581588bf14ecf892193c294df896df68dfe2047d3391a10720aacf9c7221": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "TABLE 106-2 SUMMARY OF RECOMMENDATIONS FOR",
-      "sha256": "e55e91ead2ca05da23f8fb124b938326e0c3c8fac7f2c768d519c1e98274848f"
-    },
-    "study/106s/sentence/afcd29be1dc3f8d7dfc1@afcd29be1dc3f8d7dfc14d7f9e4fc520e849e57c04223212abb620163bbe0386": {
-      "source": "Harrison 22e",
-      "locator": "p. 1095",
-      "firstSix": "The choice between methenamine and cranberry",
-      "sha256": "c81eb093ea950c1a2b813063419f2a81a4c769bb5be3ded28e7ef4418cc89409"
-    },
-    "study/106s/sentence/b9b2ec7fd9bae01fcdc0@b9b2ec7fd9bae01fcdc0ab3ef390d0e43e04680c824786f4d23a4372fb73031a": {
-      "firstSix": "For ABP at least 2 weeks",
-      "locator": "p. 1094",
-      "sha256": "208916cd2e485d53eba63d29157af26566e4e65504aa29fc328e778b9d773e02",
-      "source": "Harrison 22e"
-    },
-    "study/106s/sentence/cd04015baf844e822ab8@cd04015baf844e822ab85c1c03d0d01577dbf2335d8517851e980c25ad3ddb74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1699",
-      "firstSix": "Clinicians should NOT screen older adults",
-      "sha256": "cdf51f831ce0495053e879204c31be68fffb964668dcb89e820de91f696aa1e3"
-    },
-    "study/106s/sentence/d747c70a6e417f287aef@d747c70a6e417f287aef772a165582824b530d1bcc3dc22d81b753e2d6f8d52b": {
-      "source": "guidelines/PubMed-41419213-IDSA-2025-cUTI-empiric-abstract.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "The steps are 1 assess the",
-      "sha256": "b6f85171f0bccaf8f6a678a4b39d97cd42d2f3fdb8525cba1e0c5103199531fa"
-    },
-    "study/106s/sentence/dd378cdecb168a77693d@dd378cdecb168a77693d81c9b24ecd96f972c9ddc7b6b5a17d4a9bf42d8a5329": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1714",
-      "firstSix": "A structured review published in 2019",
-      "sha256": "95cd2dd9c8b4d4c79c0f11b74e7046aa3a80dbd199675960f63a7d15bc986b42"
-    },
-    "study/106s/sentence/f13694ca3cdc85e92ef0@f13694ca3cdc85e92ef039643bc9bad1c27a09903a666ea2ddf93dce8e366de8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1708",
-      "firstSix": "Therefore current recommendations are to use",
-      "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc"
-    },
-    "study/106s/sentence/f20e302d98735b8f0cfe@f20e302d98735b8f0cfe0bbf3df158ebb6fcd6fa16100985a078c769bec291b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "Similar to residents without a catheter",
-      "sha256": "62ce6779b48ed21c68230fe50f76de4e5e39b279fab2a12a92b334072e338d7b"
-    },
-    "study/106s/sentence/f31e6b5219c0ef2ba734@f31e6b5219c0ef2ba7341ce4bad47ae45311099ff623bd8c385a115d006abdc9": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Reduce dosage if CrCl is 15",
-      "sha256": "e9635d4d36856a8761f0d911e40fee36257f9ad5dba0f7e608609afc7a07d22b"
-    },
-    "study/106s/sentence/f7822bd501760f6cd210@f7822bd501760f6cd21040e28a6100df4f2015abb107f27e76fd062a2bbbe960": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Use with caution Moderate Strong Trimethoprimsulfamethoxazole",
-      "sha256": "90d0051bde9b3286ed43fca9f38dc5da12cc1dcbc142293fa99f8b6af0845366"
-    },
     "study/107s/diagram/18aa327d25e9b2b6da90@18aa327d25e9b2b6da90da0efb544b8f2d265f825eac2d77dbf570ad093b0d6f": {
       "firstSix": "If there is any concern for",
       "locator": "p. 1720",
@@ -142243,90 +142051,6 @@
       "firstSix": "If the goal is comfort then",
       "sha256": "54ffb4e234438a2893d15018d463f26536b89a51597665e156ddd5bbc7e55ce2"
     },
-    "study/106s/diagram/ff116108afb5806306c1@ff116108afb5806306c1b307dcbe0ff1099c1175705e0198400bd618db5e5b98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1714",
-      "firstSix": "The catheter should only be replaced",
-      "sha256": "a3d927ee4e97916fde1b7296d3ef7af28f5b866561e65f3bdd03986b5015127c"
-    },
-    "study/106s/diagram/796dc2ba632a5560c5f6@796dc2ba632a5560c5f619a08c0a017cc30943b26465a440add1ec745027f906": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "According to the guidelines CAUTI is",
-      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@49bdaebbe77ff3f8ceb3500325ba1e6d9fd9b0127caff654d0f7c1993475c425": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1714",
-      "firstSix": "The catheter should only be replaced",
-      "sha256": "a3d927ee4e97916fde1b7296d3ef7af28f5b866561e65f3bdd03986b5015127c"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@179325a4720f0ac7009e9706a06b18c905f846e40595820a3b4b7e719f2ae608": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1704",
-      "firstSix": "If UA positive for pyuria 10",
-      "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@9bd6340f6d2b4c53106f459065bccf9ad9e8d10ebc2aa7be142c803085373b00": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "According to the guidelines CAUTI is",
-      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@e1f71fc5182cdedf8fb0a5d3d8618259191eb43a432636ae60e82c9c799d31ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Urine culture results should always help",
-      "sha256": "319b09e0a453f123344801805b42b4a95d3b8e27c76e2e5283736d20158e7a83"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@26e9ada7b9e28e741e9c1a79be549625d59298a644dea3046d1e4f2a75acd56d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1712",
-      "firstSix": "For most of these residents 7",
-      "sha256": "1abc99256fc5c33203e0a85bf1b5a61ce2463d64b8e2f569728eff10642f61a9"
-    },
-    "study/106s/diagram/cbbf4e3a0fc8e6f620ef@777055836d2b53cfc5b364ea46b6486fa40753bf428e38bd508f9745fde00e8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1712",
-      "firstSix": "Longer 10 14 days durations are",
-      "sha256": "557284cf4a351e13ff4e7242581d54b7c622b4ee29bfcca6429dd3e8b0b7b5f5"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@f0e58cc75b2d88f1cffeddd911511dfb56cfd52877c6c550f47d4d2aaaaa3b49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Although age more than 60 years",
-      "sha256": "107ed0a4d54748225680897525f20555f01dcce20e274a73a702e6e118abf3f2"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@79a1469d9033ccca3946de9c087bb32cb7a5cde2efb8402560cd913af3da9d46": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Experts do not recommend empiric FQ",
-      "sha256": "c9fb7cfc789f65b32a945a270c151d1d03e72c1c8ed36fb35466ed91a1544bf5"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@b5b4db269e2c0b85b5efb39067ff3401f1086ad71deaf2a069ec00f36d425dd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1712",
-      "firstSix": "For example when treating complicated UTI",
-      "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@8c4c90b8ea36194321693a7ed975b214623b0f0f1da994840b7182cdd9fe2fb2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "If FQ is being used for",
-      "sha256": "f188f9d0eb2b036399236f8d5fc562ac6d909c9575e6c703431daabf8bd66f7e"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@83eb519c71242b8a34562a72272a70ab9589bad45a3fe89c9376ae2a3f3ba9fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Similarly if using any other oral",
-      "sha256": "9c59622bd0cbb1f3b58fa006db75005926fcb3be81c2a5fadfe300c2a219bdc8"
-    },
-    "study/106s/diagram/79e0adbb4b375289948a@5218bd051847301461288cd73d67af83476c998e0e0a42891359ae8813b0a10b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Urine culture results should always help",
-      "sha256": "319b09e0a453f123344801805b42b4a95d3b8e27c76e2e5283736d20158e7a83"
-    },
     "study/106s/row/283beff82e07fdef8970@f51934d69ce86a4bff61783d6c43bf7a45aff9c9792fee502e4f56b247469f77": {
       "source": "Hazzard 8e",
       "locator": "p. 1708",
@@ -142398,30 +142122,6 @@
       "locator": "p. 1151",
       "firstSix": "Monitoring by echocardiography should include annual",
       "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
-    },
-    "study/106s/diagram/8ce5204df2c368ffdd6a@8ce5204df2c368ffdd6a7e0dd6b07ff9e1ba60578e50cb60cc1101dfda896716": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for and treatment of ASB",
-      "sha256": "cec7a40e5b2a74b80e1e39f043f03bdbbfe370691bbb2ade79da0cc8f0e2a8a8"
-    },
-    "study/106s/diagram/25a5860ecbb4ce7c56d5@f411639b76e77570c8e4d7df90794ce8facd541f715aa9f372db960d091799d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Older adults with complicated UTI including",
-      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
-    },
-    "study/106s/diagram/25a5860ecbb4ce7c56d5@952573dba21c2487e7429aeff8cfd5e61097a51f77a2a70273de9061dee9c653": {
-      "source": "Harrison 22e",
-      "locator": "p. 2456",
-      "firstSix": "TREATMENT Urinary Tract Obstruction UTO complicated",
-      "sha256": "bf1b7e6dd60cd8cb8c35bb2092a3047ac2dd96b7a8e3293392ef2a15531dd615"
-    },
-    "study/106s/diagram/25a5860ecbb4ce7c56d5@1678f906acf90510d08b8efc9727b83d1107d9eb9ceddc795d5522a0df3961b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Clinicians may consider continuing parenteral treatment",
-      "sha256": "da0668d5a73562ef2a5c69e2d40e783e39a3e879f083a4f688ee44edf5d3a997"
     },
     "study/60s/sentence/15836dcb250a0ffd1ded@15836dcb250a0ffd1ded801d2a756ed570fddba48466fdc1918f7347fe35f9a9": {
       "source": "Hazzard 8e",
@@ -152858,54 +152558,6 @@
       "locator": "p. 1686",
       "firstSix": "Score 0 or 1 2 3",
       "sha256": "3792368b59387d62c64d745c1621f501bbb35e9463ace16f916d9028af0e5f40"
-    },
-    "study/106s/sentence/8cfd5ddab315d1538e6f@8cfd5ddab315d1538e6fde3bf40c79d29469f6541659bc4ce8023443eaa9c738": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid when possible if used together",
-      "sha256": "1e934e6cba48aa049a69ab8260adb4f438d894b64fbcd13a3dbd80f4e629bd8c"
-    },
-    "study/106s/sentence/5500ba5f067276912bbc@5500ba5f067276912bbc0702cda00f2be59ea52b9d1e0db3021cd116db6548d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Third older adults in these settings",
-      "sha256": "26e6b6f3a37d5ca419564202ddec59edc8b99505d917f00cb201f233572f5e36"
-    },
-    "study/106s/sentence/0dc5e6a5957a386eb794@0dc5e6a5957a386eb794bc1ca8c09cb5c92735565471d377d08b9dae207b1144": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "For instance TMP/SMX along with many",
-      "sha256": "135c45fc2340c7d6559cf92c5b5deb8564632351abb4a97eda36d3582976f918"
-    },
-    "study/106s/sentence/f7b8f183768ec47838d2@f7b8f183768ec47838d2ac76de9a2b1ad64e9d66bae9bc19247979d7f0a2544b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "For instance TMP/SMX along with many",
-      "sha256": "135c45fc2340c7d6559cf92c5b5deb8564632351abb4a97eda36d3582976f918"
-    },
-    "study/106s/sentence/e73c925760e7e01700f2@e73c925760e7e01700f2c0a4899d813d315defd508388983b8ace796e6a9e48c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Therefore for most older men with",
-      "sha256": "ec092866074771ed2df6e6c22abee7e96282d3deb4ee80052b685ba364a3da56"
-    },
-    "study/106s/sentence/c94558f219fe2b0f80e5@c94558f219fe2b0f80e5432a1e9affdbbeb0c4689be4e2f25c3f224fbf1a5cc4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1710",
-      "firstSix": "One of the double blinded RCT",
-      "sha256": "001ab1539a26c29238df56fe63cffd54876b7a5ce0c8ec830fb103aef468caa4"
-    },
-    "study/106s/sentence/5b37a5ec7025880c0adf@5b37a5ec7025880c0adf0b1452091721934e0f4a58797354a8dae336e3d21d1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1709",
-      "firstSix": "Complicated UTI 800 160 mg orally",
-      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
-    },
-    "study/106s/sentence/caf285deb8577c8678cf@caf285deb8577c8678cf543703f62a1c3281f7ee84b757519157b82c17b3b491": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "In most cases warfarin dosages will",
-      "sha256": "ec022904b50f0c29e5c805ea209e6501c58520672d86700d367d2982eba63a0f"
     },
     "study/47s/sentence/c59c196f88ef1f36b152@3a89051e48a3c63f7092aaa577839d8c3bd3e912791ac8db746dd2b644da4b20": {
       "source": "hams/Hams8e-ch37-Urinary-Incontinence.pdf",
@@ -405910,50 +405562,6 @@
       "firstSix": "Therefore the two-step tuberculin test is",
       "sha256": "6bbd8de6a004f81b2d27571832591a410f069b7228388968340641d436998b9e"
     },
-    "study/106s/row/97fa17852229ebf02b89@97fa17852229ebf02b897bd07087e78535af3bbc505214f9aa82e5df7d8b2288": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1706",
-      "firstSix": "For residents without an indwelling urinary",
-      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1706",
-          "firstSix": "For residents with an indwelling urinary",
-          "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "100 °F",
-          "to": "37.8 °C"
-        },
-        {
-          "from": "+2.4 °F",
-          "to": "+1.3 °C"
-        }
-      ]
-    },
-    "study/106s/sentence/3e510f368f6c66d7b6af@3e510f368f6c66d7b6afab592c889d099f0084bd20b6f40269a424ad2329f458": {
-      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
-      "locator": "section: Remarks",
-      "firstSix": "In patients with complicated UTI including",
-      "sha256": "ec54a96e001d491172be05c20f4b74042b638eea136d77271540d546f8c24feb"
-    },
-    "study/106s/sentence/996cf305556c10515c3e@996cf305556c10515c3eb89c5678b384b9f3cc74cc2c3a62e02890e8fbc7104a": {
-      "source": "guidelines/PubMed-41419448-IDSA-2025-cUTI-duration-abstract.xml",
-      "locator": "section: RESULTS",
-      "firstSix": "The guidelines panel suggests that patients",
-      "sha256": "cf7a8394dee9f4b7647e66acd2fb0987fad535d86af8f1f635c79a31cb920b04",
-      "also": [
-        {
-          "source": "guidelines/PubMed-41419448-IDSA-2025-cUTI-duration-abstract.xml",
-          "locator": "section: RESULTS",
-          "firstSix": "However men with febrile UTI in",
-          "sha256": "84600ab6d0b39564b11ad723dd8cb2a2dce2f728486a2275f359ab6f68eec774"
-        }
-      ]
-    },
     "study/106s/sentence/b229bfa0c21b72c8a974@b229bfa0c21b72c8a9743fe9d184a0c90be651ec4ffcf7f81b43de84c246d865": {
       "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
       "locator": "section: Definitions",
@@ -464157,6 +463765,3058 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/106s/sentence/d98ca221aa0cb6228d88@d98ca221aa0cb6228d883dacd20ddaf260ed785e8eaa401f98c721292e8f2e5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "ASB is highly prevalent in long-term",
+      "sha256": "e53c3d96c09614154c87c1217f27265e9b5e9004d830c7675af0fb9d71d5d8e6"
+    },
+    "study/106s/sentence/96da848148352f223842@96da848148352f223842c24a22c5788e79c4fc38a49aecf7e5d2b90c8bcc658e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "In healthy older adult women ASB",
+      "sha256": "46aabddd5d4b09f2fd3a2ab17136181016c8dad7d975083d949f4622227671ac"
+    },
+    "study/106s/sentence/9df41ecc4fdfc2f7a90f@9df41ecc4fdfc2f7a90fe5677dff0d4e674f8b1e698e86dbe0b3fda3d5f4b379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Therefore for most older men with",
+      "sha256": "ec092866074771ed2df6e6c22abee7e96282d3deb4ee80052b685ba364a3da56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "Older male patients have been historically",
+          "sha256": "cc064ede96f1d16e25b3f0b6d3be7812902f1b5f69d8a27e775ba29c3bc3c21c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "More recent evidence indicates that 7",
+          "sha256": "af3955c887dc51802c32f30c55ca921d13f64ad7c951842b8d48634e17d52633"
+        }
+      ]
+    },
+    "study/106s/sentence/4767e7162e6b21d8fcba@4767e7162e6b21d8fcbad3a164e80a8984d93fc0276b082ae2080e8bdabcc082": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "These guidelines include patients with indwelling",
+      "sha256": "1f2538b0e59b59a20412175b402e1c0af7c4dd59dcf9c27fc52ebca80948e199"
+    },
+    "study/106s/sentence/451e34786b825c675a79@451e34786b825c675a793c80e0588ad0c77ed1b6fdbff7f4cf482db5fb5bfb2a": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "B Examples of Inappropriate Uses of",
+      "sha256": "d86c28bef7d474bfea0aaf55e2d2cbcca8c3ca0e3e51b5da455b50587120437b"
+    },
+    "study/106s/sentence/99f513679ffb2e1b65f9@99f513679ffb2e1b65f90d218f8929ed0814616f27a2385d4651abc07d941cbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "study/106s/sentence/dbec55597a4ef10f2bae@dbec55597a4ef10f2baef6029dda8c0ac3180e6ccc5e92cc582635f774adb514": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "However having a high postvoid residual",
+      "sha256": "079052d7af9f9b6a5bfdb8a57291111294d83f8a2c36c72959d60ee477575d4e"
+    },
+    "study/106s/sentence/95c718433e9616a5097e@95c718433e9616a5097eb62014186a5f8dadf7c24ea64f23b7b111419e908e42": {
+      "source": "Harrison 22e",
+      "locator": "p. 1091",
+      "firstSix": "First nitrites could be positive in",
+      "sha256": "105d456134199663d5952ae4764d0d327bd1df986e87fa052aed015c0c4a4ef0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1091",
+          "firstSix": "Second nitrites would be negative in",
+          "sha256": "a5cf3df7fb2d75fd04e9bd360dca6c9c8e4574f77d41e36ac15ee3dfae36caa3"
+        }
+      ]
+    },
+    "study/106s/sentence/6839a6a959912cf34716@6839a6a959912cf34716b682b3f6a9c827084a9626676b969b20df4c0a261756": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Although age more than 60 years",
+      "sha256": "107ed0a4d54748225680897525f20555f01dcce20e274a73a702e6e118abf3f2"
+    },
+    "study/106s/sentence/6e85c5753c5ac8366620@d73da2b1add6e8950f6be1ea33999213f36db614c6cb8d6525f4fca7eeaf5a96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "AMDA UTI consensus statement describes some",
+      "sha256": "1d60592ecc23325916779ffcab4cfd5e79ca165924fc366a4593a124924921ff"
+    },
+    "study/106s/sentence/7da5ea20eae49e49cb65@7da5ea20eae49e49cb6568d06122db1bdb61a02f35159093690f793a90aade17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Among E coli fluoroquinolone FQs and",
+      "sha256": "56386db73c865def34a6f064d8f678cc61a99e7cce316db443e4a51ae9ce6514",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1715",
+          "firstSix": "E coli isolates were highly sensitive",
+          "sha256": "7b257cad26e6fede443bffe96b574df7d72d1a6c746de9768e57469bd972215c"
+        }
+      ]
+    },
+    "study/106s/sentence/872dcf6cbe209397ba49@872dcf6cbe209397ba49efc0b846b296d24f804452fd6b38b47b67b19cf1de2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "aAn active monitoring protocol usually consists",
+      "sha256": "3e9d0a109a5a00224ff8398270cdf17358029c37cb2cfda87fb108f669369728"
+    },
+    "study/106s/sentence/ab8c329f9a128cdd1f07@ab8c329f9a128cdd1f079f76daa61687b1d126b3813bafaf130832a71e72a85a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/08c44344e1ce2305bf9c@08c44344e1ce2305bf9cb963fb46c5d0dfc0c69b3e5c497c0348a8689957bceb": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Recommendations",
+      "firstSix": "I In patients with complicated UTI",
+      "sha256": "93e6876f9b21c7d31f8c4709841aeef530c9a8677f2cfea512b2f1d8b686432f"
+    },
+    "study/106s/sentence/48aa05416858452485a3@48aa05416858452485a3d81057b888e435bb70b3e9b2643f1532d4d49aa591e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "As benefits of vaginal estrogens appear",
+      "sha256": "266226734e7f4d17c9b91acf1b841fecceb289b6b70d32c22da8f64cf9925e6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1713",
+          "firstSix": "Both RCTs included in this study",
+          "sha256": "43979c2ce2e478c772503e0334c2f133aec0062694b198c8872c5bd7e3bad269"
+        }
+      ]
+    },
+    "study/106s/sentence/c0b8164ab56b39e36843@c0b8164ab56b39e368437a7d0798fffa7e49bc15c00f5328de28afdd5cf22273": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "If a catheter was removed in",
+      "sha256": "8c62e7588d73fe8c79d7582856662f14b503998280cbb3660abeaaed58e27e95"
+    },
+    "study/106s/sentence/f61e72d9cf74bd9ddbb2@f61e72d9cf74bd9ddbb274a66e9873b02d9f6841b448d3f12c04ce8d94f5ff1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1715",
+      "firstSix": "Adults who receive an antibiotic for",
+      "sha256": "288124f6c3c4788ffde39b70fad39bf289d235610ebcea01162d9ead6b550dfc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1715",
+          "firstSix": "Although the risk is greatest at",
+          "sha256": "531c597bdbedb21e939533dbb979efc130d86af9d90d6f1ac702b6d94c98af3e"
+        }
+      ]
+    },
+    "study/106s/sentence/c9fea43fc1070dd268bb@c9fea43fc1070dd268bbf2e87004e5a3ac506c0ca95949323a83f4f205462fb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Test of Cure by performing UA",
+      "sha256": "23b68959d0838c4e7d37268f86c75fc422e2c7b4958582a34c45d15e01290d16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "Clinical resolution of symptoms should be",
+          "sha256": "038494942694686b0c4a56b47c1bd74a8112cd21646afce222931c8fcb596415"
+        }
+      ]
+    },
+    "study/106s/sentence/6fb73958cadbaae565ad@6fb73958cadbaae565adf7e46a248af176729ef75713226a927b3a8e378f219e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "When choosing parenteral agent for the",
+      "sha256": "a5b4b7a45061714f6b1159f5fefb259e0a5d5a4bffce1f5c4c1357a0273ca56d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1275",
+          "firstSix": "Great care should be taken to",
+          "sha256": "6fe79c9a8ad0924192faccc4c71334a9b78bced987281e2d7044ba7e18b657c5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 491",
+          "firstSix": "Additional major environmental risk factors include",
+          "sha256": "08d80863ee012bb7e8e398eb3e6c21628906456bd879e8401d2d7982fd74236a"
+        }
+      ]
+    },
+    "study/106s/sentence/b3e3fcd66d0a7bbcfb18@b3e3fcd66d0a7bbcfb1850e9c72a97c9daf5f34609ac7cdc31ca34c0e5803658": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "The most common risk factor associated",
+      "sha256": "5cb961a7a0881e0ee574a639865f615770bb7d273a546f3baaef8fc9e71b91fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1702",
+          "firstSix": "Hospitalization often leads to genitourinary instrumentation",
+          "sha256": "319c3f4e3392f1cc6b7c533ece1151a998bed9897af89eb3e76875806b2d2f39"
+        }
+      ]
+    },
+    "study/106s/sentence/bca9728140d18a7c5ed6@bca9728140d18a7c5ed6640f5d7be743188f6b88bfe20d47ed82a6090aa2b380": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Oral beta-lactam agents are usually less",
+      "sha256": "f15925d4cd8b5281c6a06a9261e958c08a9e9699f602a9eab8b9a9e7abe2edc2"
+    },
+    "study/106s/sentence/db5caf3c1cca6e9c38ce@db5caf3c1cca6e9c38cefee2aa71fb8caeb9e861f046c3466ccf181c76484181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "For example when treating complicated UTI",
+      "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "Longer 10 14 days durations are",
+          "sha256": "557284cf4a351e13ff4e7242581d54b7c622b4ee29bfcca6429dd3e8b0b7b5f5"
+        }
+      ]
+    },
+    "study/106s/sentence/646386c18983fbafe9ef@646386c18983fbafe9ef1194857c1dc8192dc5a69b2e4409dc6ad102771205aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/sentence/44501bbed30e4011f66a@44501bbed30e4011f66a6b68391ad30f870d3e9f97740a61bac2c8e2aaf26756": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "Use of antimicrobial-coated catheters has been",
+      "sha256": "a301c4d1aa996b71122b24b738ccb5dbe59847143ea7ab48e6abec9e69f620ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1714",
+          "firstSix": "However an RCT evaluating the use",
+          "sha256": "f9a6aba2338f839d1c5f0e8a5abd36385faaaab4272698dfee6b577ec4cea967"
+        }
+      ]
+    },
+    "study/106s/sentence/6edb0203d9a5a1dbeb19@6edb0203d9a5a1dbeb1956b3c6e1bb657f4a825eec51478e6aff9912cde1acba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "ASB is broadly defined as the",
+      "sha256": "387ff194e724254957ccd580ea6cb70904ee656b24c12cbc2dce15a875515eff"
+    },
+    "study/106s/sentence/29e4c84e7c432dac4afe@29e4c84e7c432dac4afe72069a2a5dc339f1c1a31a05c5e1c87b40afbd4aab5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "A large cohort study evaluating the",
+      "sha256": "ad784d6f1c370056f758f4a1a7c3f7d08c1b138d4595de2d5a2e283836781ac0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1701",
+          "firstSix": "ASB often resolves spontaneously without antibiotic",
+          "sha256": "a907f1af165cdc8d56c22ea6870d74f0bd47fb557f245107d0aa6e4160bf3665"
+        }
+      ]
+    },
+    "study/106s/sentence/d4cb6c9ad7ee3924c035@d4cb6c9ad7ee3924c035421827c2ca5692444fd2b9a15374c18c669482aaba25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "FQs are the only oral antibiotic",
+      "sha256": "58e20be0d3b7cbfe3bc5fb54cd0c51b57cb8262f340b56de2e44e34093e1dab4"
+    },
+    "study/106s/sentence/1965f277c4a623faa926@1965f277c4a623faa926c848ca10ac2a3757dd7384872997d1604956d8c76dce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Risk factors for non-E coli UTIs",
+      "sha256": "8d13d18e8d86c62f796db8de587c2824d7efd2606ba64da8dedf15997ec56659"
+    },
+    "study/106s/sentence/35a75d34ef54d6fab056@35a75d34ef54d6fab05672580346604de04583ec04a59357b079701066481786": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "Suppressive Antibiotics In general prolonged suppressive",
+      "sha256": "d6548b55b572ff5c155c287e5bebf0ac93b7a7216dd0f6c67e4e0504442ac181"
+    },
+    "study/106s/sentence/6746b0f95d30fcd7a9c6@6746b0f95d30fcd7a9c6add19c4f8a61d573f2a9dcff861bac809149f420f062": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "ASB in Older Adults The prevalence",
+      "sha256": "08001f9fb9e1219daa243e9d85eb0885c0f1d8cee6992b9ad33dd0295e4c1b68"
+    },
+    "study/106s/row/0289606572a6d77bc1b6@0289606572a6d77bc1b696a97aebd0a1d57d4ac5ae7a57545603484bccd895a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1092",
+      "firstSix": "Specifically a urine culture does not",
+      "sha256": "a04ba81ebccfc29f7f2add7d8eb99dca3391d90676e59223fe93f1fcb4c09d53",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Evidence Summary",
+          "firstSix": "Diagnostic or other urological procedures that",
+          "sha256": "b0aa8db3964bbe7ef4ac1985c91775c2312c3f82a242d765befafa24c12d27ed"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1092",
+          "firstSix": "In all other populations screening for",
+          "sha256": "391b3b8516aa1b95c3ceecef0d7cddcb88ee37f5f29941d8e250c6548851020b"
+        }
+      ]
+    },
+    "study/106s/sentence/8b7a93acdc265e9efd78@8b7a93acdc265e9efd782dffbe90e3d4dd45171f35456f91cba5d1e2993e0cb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "However complicated UTI including acute pyelonephritis",
+      "sha256": "5d65a2b169e4397523d7af7466ee007fa9be49a38526502707ca688035410ecc"
+    },
+    "study/106s/sentence/eb86c8c0de024ad31c78@eb86c8c0de024ad31c7890464bc0ed90602208dbd0f9bd885a46dbc2125a9c96": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: clinical_pharmacology",
+      "firstSix": "Elimination Excretion Nitrofurantoin is rapidly excreted",
+      "sha256": "dd5fd64bbc23c3a73caf1f26ccb8ea5314358c1943465194b21f945c70ff4060"
+    },
+    "study/106s/sentence/b70ad2fab63e106889d4@b70ad2fab63e106889d417156f4cee81768c7d31299e5ded73b2aef67aff3c8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "study/106s/sentence/f62734e522e60f08a0cf@f62734e522e60f08a0cf535ceefdce37597935f19ff5ce052fe287275fe6cfb9": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Results",
+      "firstSix": "Patients needing ISC more than every",
+      "sha256": "f5ab9b1dd496732f3d31b9d9e3511481016a653cbd1009bdca0682be50653628",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1714",
+          "firstSix": "Prevention of Catheter-Associated UTI The most",
+          "sha256": "c65d440aedc609d748e1d76e7abd68af5076a23d94e74f07e96f10fb3ae5c0b4"
+        }
+      ]
+    },
+    "study/106s/sentence/e26b2d7b9713ee732215@e26b2d7b9713ee732215a34d9f081aafca4a482b0560bd3f0ed73d1d81662cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "Instead it is suggested to change",
+      "sha256": "7ca389d4c50d51d26a6858279350dd4c44f395fe9a6c8777fc09a63ca4499a14",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1714",
+          "firstSix": "The guidelines also recommend against changing",
+          "sha256": "717302f1d8fd06e8359e06655be639e1ca0cd4bfe593b0cdcfe7383124384402"
+        }
+      ]
+    },
+    "study/106s/sentence/1385a5e02ff086e32e68@1385a5e02ff086e32e689f42bb97b3cea225c720130efe86b4588e6ba83e2910": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Second alterations in antimicrobial pharmacokinetics such",
+      "sha256": "0ed09ee3b9b729c53529f009de61de86d435f201eb48efe908422954891e5a3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "Therefore nitrofurantoin remains a good option",
+          "sha256": "fe14c3ab6687ffbb71f5fd409cded7f7dfe052103fdd99404001913c72319b38"
+        }
+      ]
+    },
+    "study/106s/sentence/97287bebe8cc57f1fafa@97287bebe8cc57f1fafa4703bca278bbe18466641c6c0ca654bb50c6e02efc64": {
+      "source": "guidelines/PubMed-35264408-Harding-2022-ALTAR-methenamine-hippurate-RCT-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "Non-antibiotic prophylactic treatment with methenamine hippurate",
+      "sha256": "4bfe9d034637c2682c397d43db1b1c428d62ee9e05c2edb1367d01151e7ac239",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1713",
+          "firstSix": "Deciding whether to use antibiotic prophylaxis",
+          "sha256": "1401e9d5434b2f63c39d4c44b555038a4f665dd403d91364e895873fe6223079"
+        }
+      ]
+    },
+    "study/106s/sentence/2e0f1d5c1f13c4b620bd@2e0f1d5c1f13c4b620bdd419c63e358a8b7028efb7a13df44b982e0d05057aff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Furthermore change in character of the",
+      "sha256": "3053f35e2f805fdc857792d472629b4e34a6eee2a3135b59efc36525fa2b7f74",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1701",
+          "firstSix": "For example a prospective population-based study",
+          "sha256": "b474a556c3f37359a621fe65f41d418605b50ac6b777a5fb51eb9b377fdfe7ab"
+        }
+      ]
+    },
+    "study/106s/sentence/4785d6ef3063a0765ad9@4785d6ef3063a0765ad9ea972b8178dbb375fbbd6be99e4f4d49ff3dcf955f7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "The presence or absence of odorous",
+      "sha256": "a0f3129ca94914009111d088bb0791a3c0c0af2b9e11a928620cbbee815e4ce3"
+    },
+    "study/106s/sentence/6c7b90433a8c8a54faa1@6c7b90433a8c8a54faa11b519e98b6cc9bc93d697e020ee1703c80028869f425": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Every attempt to obtain a clean",
+      "sha256": "607d6e9d7fdf8e5ab66e87080e43b18bbbd1d56a0eacae1f17a3d05ebbdc8804",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1705",
+          "firstSix": "Attempts should be made to collect",
+          "sha256": "e5bd8e7a65999eabcc874a30c8b4dc0640e9333158630145c19d24d5fabce613"
+        }
+      ]
+    },
+    "study/106s/sentence/f280fdb03d28a5e56276@f280fdb03d28a5e562767b665ca43e66a41d9cb5e54236d35bb42c92aa9bf27a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "It may be considered when there",
+      "sha256": "ee81c2434ea08fc6d7ec00eaf1cc935385c34391dfaae93b96e9cba9b574dd3a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1713",
+          "firstSix": "Such circumstances are uncommon but might",
+          "sha256": "cb173e1998d7c11b73278f38fb2b6a9eb4048ade735138cfc7d3bf6e0fa9c2c2"
+        }
+      ]
+    },
+    "study/106s/sentence/70f5aafbf57a8b3753b3@70f5aafbf57a8b3753b3b1198ec6ebfd374f1d3e17261984ae52ac4ee3088e53": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If hepatitis occurs discontinue nitrofurantoin immediately",
+      "sha256": "983ad9dadf61bb4f3025c1be99b97850a1067ada1d955ed74c2d31ec2e2e51bb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 320",
+          "firstSix": "Another sensitive indicator of increased serum",
+          "sha256": "443541826d61b05dac0f29e25f15f53912bc90eb4f48fe89eebf465d78e026ae"
+        }
+      ]
+    },
+    "study/106s/sentence/7d2551b0f77493745234@7d2551b0f7749374523462564e5d6aac9ffacc6530f36e76f632764dfa87dc01": {
+      "source": "guidelines/PubMed-37947276-Williams-2023-Cochrane-cranberry-UTI-abstract.xml",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "When studies were divided into groups",
+      "sha256": "7e27002d602df6948c01ac7394909d633599df4d42ba3f1fa82a0ef9569c3f84"
+    },
+    "study/106s/sentence/5cd45552a126ba23ac06@5cd45552a126ba23ac06ce815ef6dc6ea1cb54c87e8429fb048c13b210c56f43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "It recommends avoiding using nitrofurantoin in",
+      "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Dosages used to treat common infections",
+          "sha256": "c2b053bfe032dc2e6972bd556a37d2f919337e9e88d1b9477d13a811b42e8ecb"
+        }
+      ]
+    },
+    "study/106s/row/d0bbc80506e0713d958a@d0bbc80506e0713d958aef5d703bcfc919a2aa7f0117e728789609517e7d9988": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "Diagnostic or other urological procedures that",
+      "sha256": "b0aa8db3964bbe7ef4ac1985c91775c2312c3f82a242d765befafa24c12d27ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1092",
+          "firstSix": "In all other populations screening for",
+          "sha256": "391b3b8516aa1b95c3ceecef0d7cddcb88ee37f5f29941d8e250c6548851020b"
+        }
+      ]
+    },
+    "study/106s/sentence/d94847c4e188bead04f6@d94847c4e188bead04f627eca36fc7bc1cce5455c6f5262b5eee0c4f45162c1a": {
+      "source": "guidelines/PubMed-38587819-Hayward-2024-D-mannose-recurrent-UTI-RCT-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "In this randomized clinical trial daily",
+      "sha256": "59cadafe211ee8db3022a306a939ec61e25b24d258a743b4340df497f076bb9d"
+    },
+    "study/106s/sentence/36edc8003fbc29224310@36edc8003fbc29224310cfc524ace3fd248a095b619d6ae4e11e7b32ef1562da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "On the other hand it is",
+      "sha256": "cbc6e9da9367a9c1ce9996290fcab50902ea44d8431208c280744b8c54201824",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Patients with upper tract disease eg",
+          "sha256": "c4b65465c46629cf8e59086ba796779bcfb205d4333343bc24f8d705864150c1"
+        }
+      ]
+    },
+    "study/106s/sentence/e80367eceda1de67cea3@e80367eceda1de67cea3dcacd0eeba446dcfd23c2ad4cf2f0d536561be65bd43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "TABLE 106-6 COMMONLY USED ORAL ANTIBIOTICS",
+      "sha256": "887fc593b02fea5e9022efa2b0aa777ced05e12c892f63b81d029268524bd6c3"
+    },
+    "study/106s/sentence/0274677b1040e1dce18c@65a72c26a1dddf176e9324264aa8635985f3412e3f64817f1e72d610e93d8c37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
+      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1700",
+          "firstSix": "A single catheterized urine specimen with",
+          "sha256": "ff21150f2a8435833faf8ce1d4ee72435f0865699cd9b638a6a325bc7492897c"
+        }
+      ]
+    },
+    "study/106s/sentence/92eb0818358300064394@92eb08183583000643944e770c03922886ad25e353e67f9d188da03cd9f9fbd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "MANAGEMENT Microbiology of UTI The most",
+      "sha256": "a1a9094fa6b665a82096da278b796c551dbaf1df4b8f350a2eec67efc29c0ad8"
+    },
+    "study/106s/sentence/69955537c18ae1139b54@69955537c18ae1139b54421e0661014da1224161d1dc5e7ec5f2eb991a1f8437": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "The most common risk factor associated",
+      "sha256": "5cb961a7a0881e0ee574a639865f615770bb7d273a546f3baaef8fc9e71b91fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents without an indwelling urinary",
+          "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201"
+        }
+      ]
+    },
+    "study/106s/row/4143bf8a5fec4eeb1287@4143bf8a5fec4eeb1287334e266151566ccb326aea6ab3df0e9eeb212de34e56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Rationale",
+          "firstSix": "It is very uncertain whether antimicrobial",
+          "sha256": "5d18def0608149b9b164e33cd3fc368e581b3cba6b42f84f8d8a7390342e5cc1"
+        }
+      ]
+    },
+    "study/106s/sentence/b1bee0fcedaf4d369ffa@b1bee0fcedaf4d369ffab246b866c878551e987b30612befa4b9b2e5f97c4b5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents with an indwelling urinary",
+      "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+    },
+    "study/106s/sentence/0d7f4bffc7516f781b5b@0d7f4bffc7516f781b5b959e65c22e7c2900aef2410d0d7edeba2a3af7673805": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "For example when treating complicated UTI",
+      "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c"
+    },
+    "study/106s/sentence/5c1c9ea2b5b1137d9576@5c1c9ea2b5b1137d9576cfd91918da29aae6b06230947d983028f7350f7e02a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "A structured review published in 2019",
+      "sha256": "95cd2dd9c8b4d4c79c0f11b74e7046aa3a80dbd199675960f63a7d15bc986b42"
+    },
+    "study/106s/sentence/cb2cbf4cc9d2e6bb9fe4@cb2cbf4cc9d2e6bb9fe489b8a9550b6ab6f4605c15460be375e2dd58d2470312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Therefore current recommendations are to use",
+      "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc"
+    },
+    "study/106s/sentence/d334ea1c3e06f2c27d70@d334ea1c3e06f2c27d70696022d3a24eb2f181241e8a80d4db9a11429598af16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "Furthermore almost all adults with a",
+          "sha256": "797b7f0517ed1550840e1700d816e2489aca6d640092c602a315d3547446283e"
+        }
+      ]
+    },
+    "study/106s/sentence/899794b8847cda9bb4dd@899794b8847cda9bb4dd7d1a6eb6c6af8a0911216845b859a7f3ff3da88e44ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "1710 CHAPTER 106 URINARY TRACT INFECTIONS",
+      "sha256": "ced3856a9c49c1bda647be9e1629f07547c6339f8c846021c983c4a9192c64f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "Further longer antibiotic course may be",
+          "sha256": "6ddb862e951823f810b0cb654d14f638832a72c292d361a7ab015ac1621bdcfb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "In general evidence supports that for",
+          "sha256": "5824eef8bf2be2dd41ccb69fda6bcb666225430c666db505dad7263aaf0f42b6"
+        }
+      ]
+    },
+    "study/106s/sentence/bdff4f2563004683ebe3@bdff4f2563004683ebe3c5b88c7456916e4860f5d26b1ab834866704b4a27a3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "Before settling on this diagnosis in",
+      "sha256": "d918159517cfd81fe7e1e0ca61ac3969876b63346c0cde5fb94ff0a1082dc24a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "Therefore careful evaluation is always needed",
+          "sha256": "de81ccc68d53e5f063f5e16a48f82787d3b8bfa045a8a0a6ba053a964798f5be"
+        }
+      ]
+    },
+    "study/106s/sentence/9df533267fcbc09bf649@9df533267fcbc09bf6492ab5ced51aeb6bcd23a4a41c5e641c01364c4272d0ad": {
+      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Oral fosfomycin as a single dose",
+      "sha256": "21c6f8be9f1ec91ec3956721d9458f4658491ada8fdbb03cef850fb28c94cbe6",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Oral fosfomycin is not suggested for",
+          "sha256": "2ce018a95ebe515a2ae38862c64ebcdadd686161c5ba91ad2092b1e132bfc54d"
+        }
+      ]
+    },
+    "study/106s/sentence/f56b276aca9f521d0fae@f56b276aca9f521d0fae9d1a1ddb8e5b40586750c7e9b6a4e215ad83dc1940d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Longer 10 to 14-day durations are",
+      "sha256": "bf17a0de83436ab95fa551a0f17f33e2853532302fb44d2a7c845c90caf6c39f"
+    },
+    "study/106s/sentence/805a85b7be3a34169a3e@805a85b7be3a34169a3e088e6eb7483f2c597bba7ac5efe01bf3580e33e70b04": {
+      "source": "Harrison 22e",
+      "locator": "p. 1095",
+      "firstSix": "Studies of mannose products for UTI",
+      "sha256": "b878adfd20ca85dad98c9ecd15a1e3a735713767296234f69f4020ee4d4377e7"
+    },
+    "study/106s/sentence/0a933c07bad2151431f1@0a933c07bad2151431f106e2f0f25d41cfc318ce10f05c4fbe2b23497b61e895": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1715",
+      "firstSix": "Primary care providers are responsible for",
+      "sha256": "714ff1daf04db377d8dfcec0af509e3401fc85929541da9441ecd0fc6fe880b8"
+    },
+    "study/106s/sentence/60a34a5ebf94c5272342@60a34a5ebf94c5272342810c3205d7796919bd6178a8f6f903dd899861e0d55c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "In older adults that require catheter",
+      "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f"
+    },
+    "study/106s/sentence/d8e6a2eb5eb838a70936@d8e6a2eb5eb838a70936765d2867c051e932d757a44a808c9fdcd502db43eb05": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Comments",
+      "firstSix": "Men with febrile UTI in whom",
+      "sha256": "44061db9c0cb21d82977361ee7f751c727995cdbc02d88577322ea053b2a2331"
+    },
+    "study/106s/sentence/7655159edef781942aab@7655159edef781942aab1287bd5efbb9e4768c274cdf3f70ae2837ae3237b511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If symptoms have not resolved by",
+      "sha256": "d134a10695d4fbbff3acb9be4ac26e5dd30eb4f48480c5f77a2f6aacb6636c76",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "If symptoms have resolved without antibiotic",
+          "sha256": "3163a2f8e2cd6f55245f886e037a6aa4c0836f3858a678f655b2badaa44bf450"
+        }
+      ]
+    },
+    "study/106s/sentence/7d0e5a2660d3bfae0668@7d0e5a2660d3bfae06685923724be82d532f6fb440939013037e1bbf26d46cd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Therefore current recommendations are to use",
+      "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "It recommends avoiding using nitrofurantoin in",
+          "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+        }
+      ]
+    },
+    "study/106s/sentence/852dd88acf276e79b360@852dd88acf276e79b360645680d106113e39d82f358b8563723923017d2cbfab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If dipstick is positive positive to",
+      "sha256": "9fbd7a9ffaed2cf2ef6afe85eed7bd1bdf08a0d7d83a91c1bac47341a217edf9"
+    },
+    "study/106s/sentence/605750e9dba0e7ab65b0@605750e9dba0e7ab65b06eee21af4fc9936b9d2752b9d5ae4526e768b29bb60c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "if clinical presentation consistent with UTI",
+      "sha256": "7fb213a1b89a6a6e2c9e62e61be2a6fd35b092d0cdd2369942b672c55385c187"
+    },
+    "study/106s/sentence/dbf5f962f1c26bb186b7@dbf5f962f1c26bb186b7e66c958e6e8a7674df61da57407f40fb58dac2424eb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If dipstick is negative negative to",
+      "sha256": "7e9b8cc01478edac14b56c18aaa996fea09b3acae537e45a82a6d92a9aa3a0cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "In patients with nonspecific symptoms and",
+          "sha256": "fe7101ff5ece4a26c1647fadf89515949d8bd9103b28f97742cea26a7f81a3d0"
+        }
+      ]
+    },
+    "study/106s/sentence/83eaea3b9f1535912340@83eaea3b9f1535912340a2004cb9a63ea01a2942969b342c683b48326e2f79f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1717",
+      "firstSix": "If a UTI is suspected it",
+      "sha256": "f68810834c2bb30e858c6cf1f10ec018576c9dd4f7f28faa3446995439076e32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1717",
+          "firstSix": "Patients or their surrogate decision-makers may",
+          "sha256": "50281e306656758837994ef777e6bca6607b127527fbcde1309598045a7e120e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1717",
+          "firstSix": "If the goal is comfort then",
+          "sha256": "54ffb4e234438a2893d15018d463f26536b89a51597665e156ddd5bbc7e55ce2"
+        }
+      ]
+    },
+    "study/106s/sentence/91b9433ad01cba2baaa8@91b9433ad01cba2baaa860403787a98c98273acf1015a0524797b16e1ec53f76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Providers should consider holding medications such",
+      "sha256": "e581ddd6e2ff94cc7dd8f030e9435e7faacad4b395d6eda2d38572560ee9f075"
+    },
+    "study/106s/sentence/b9d245a31d719bfdba7b@b9d245a31d719bfdba7b8c8334f024eec9671b48fbb80d13dbfdd11a9c4554ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1716",
+      "firstSix": "If a patient is able to",
+      "sha256": "2faa2cf070de52e66a201f259b7b038432bfc37aa6859feb0857311288a85f7a"
+    },
+    "study/106s/sentence/ca92f64173e728cfee69@ca92f64173e728cfee69447b6d7a45be2c401d911beadb034a222128d6c109a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Antibiotic treatment can be deferred for",
+      "sha256": "95669a8a37a8dd03fe99792fb182d373304e883bb4806fabb23be78090fa53ca"
+    },
+    "study/106s/sentence/2342e4e1572b242d547b@2342e4e1572b242d547bb0b8ac467cdd0ee8f067b57e7b14630fbd3d273d04db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Clinicians may consider continuing parenteral treatment",
+      "sha256": "da0668d5a73562ef2a5c69e2d40e783e39a3e879f083a4f688ee44edf5d3a997"
+    },
+    "study/106s/sentence/1254de2fa220ba9bd7a0@1254de2fa220ba9bd7a0c09dc63289a279228311fd9b9b769b1409ec7d7f8a1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "Prevention of Catheter-Associated UTI The most",
+      "sha256": "c65d440aedc609d748e1d76e7abd68af5076a23d94e74f07e96f10fb3ae5c0b4"
+    },
+    "study/106s/sentence/dc60838aa453ec21e56d@dc60838aa453ec21e56d34d3a35c35255677549feef41d937f01412132d68064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA positive for pyuria 10",
+      "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "If discontinuation of catheter is not",
+          "sha256": "8990c84e49f793a4d4d630034547ecba4d16956ed10dcd564b3a17968af3c92e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "Discontinuation of catheter and obtaining a",
+          "sha256": "cc9c3850f22e8469248e26e093540f59b376147311a137de1d1ff4d2f09ad107"
+        }
+      ]
+    },
+    "study/106s/sentence/836dc1a0c590a662bcb3@836dc1a0c590a662bcb38a0e9e566f062d0b7b4e4745bfcb26c926de8eb0cc74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "If urinary testing results suggestive of",
+      "sha256": "4fdffcb81aed0713f4f65028f9b69e728536a442a330ec1964b5b2c25a78d538"
+    },
+    "study/106s/sentence/b3d3ebb2ee9371426fc4@b3d3ebb2ee9371426fc45517d281005877e31f5a2bf22e1f015cec39d32ac17c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Management of obstruction is also a",
+      "sha256": "98e47f3f0297b9cbd395fbcbcf1536a21ca3f0e57c830af20fa86c8abd13050b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1714",
+          "firstSix": "Prevention of Catheter-Associated UTI The most",
+          "sha256": "c65d440aedc609d748e1d76e7abd68af5076a23d94e74f07e96f10fb3ae5c0b4"
+        }
+      ]
+    },
+    "study/106s/sentence/48a8868d988fa72f45fb@48a8868d988fa72f45fbdefb1cf17f637643637ce283c97875c5eef9e370e862": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "In patients with ASB who will",
+      "sha256": "91007ab9a63c01897b45f606254fc1a568625251dd74dffec4326c391043913d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "The antibiotic course should be targeted",
+          "sha256": "339ec8cadb1fa13aa87e9abcc4b21ea6335dcf4c03e4e5360c5532f77b2c80d8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "However screening for ASB along with",
+          "sha256": "4de4225c6be54f45a7285101fbfb253e64349b5fbf3af8ab86da80b63f1031db"
+        }
+      ]
+    },
+    "study/106s/sentence/0ad1c099636f47c0927b@0ad1c099636f47c0927bc1010b1d279b8974fe3f569da80c7f0311bc5e761ef8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If UA and urine culture negative",
+      "sha256": "be482de87013b07c506d1067bb03d8fff63babb429e40066ad3883acf5cc5d2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "If UA positive for pyuria 10",
+          "sha256": "249e1228a92acf96d41ef951ce59071fdaf1370f2c7195398c7ae9d079aa73a3"
+        }
+      ]
+    },
+    "study/106s/row/e9dd637a262d2c2dcfd7@e9dd637a262d2c2dcfd7e84acb9fc3f310548ef02befe831992a84fad926e65a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/a1b53e638ad3b468d958@a1b53e638ad3b468d958fb29e23cf633eb06329e26445d3a258d047f8a8b6c53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Signs and symptoms localizing to genitourinary",
+      "sha256": "0e2bb66316014b0d7ce430fe1d2e9447d01765fa54fba86c27f7f5f2179ad01e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "testes epididymis or prostate in men",
+          "sha256": "04e5d94e19c9ac2042d949d13022ada8286c4d5b7dc16950a8e7f8d008097d43"
+        }
+      ]
+    },
+    "study/106s/sentence/f53247b53832d5006fb9@f53247b53832d5006fb94ee5ebcee8c0e2f458f96c390e601bae844f00178f70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Community-Dwelling Older Adults Presentation In older",
+      "sha256": "cbc7db9c44b3f5a3b482adae209af55cc444c14ba60b103bfdf4b8a7b43f7336"
+    },
+    "study/106s/sentence/6fc4bd7177510e0023da@6fc4bd7177510e0023da6f46442276f071f3efed1baba5cfecc8145b0c2fb7d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "Four prospective randomized studies evaluating treatment",
+      "sha256": "65d17eee04d7d79c523de363961270bb559f06b535d0f0bb8960728111ba722a"
+    },
+    "study/106s/sentence/1d1c45850fb3320520dd@1d1c45850fb3320520dd33eb1aa07b688f1ffe48d0d885f35f92e02d0b7aa608": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1715",
+      "firstSix": "CAUTI was associated with a significantly",
+      "sha256": "e195d097b1449afb364226e5ac92bb8653e5d014b42eb669efe51c1613e9087f"
+    },
+    "study/106s/sentence/f5e47c66323665b8016f@f5e47c66323665b8016f905a6227b79b739fd5e7ea5a787dad6b4af8ca853c0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "While the presence of bacteria in",
+      "sha256": "2208566e01679f2aecb784950f3b0185bb01ad8bfebca9f9e61f4b8367bace78"
+    },
+    "study/106s/sentence/34c6a5d1e0756bf88be5@34c6a5d1e0756bf88be51d3259ff0572031a4de3de5de459636d7b7775eea419": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: I.B. Consider using alternatives to indwelling urethral catheterization in selected patients when appropriate.",
+      "firstSix": "Intermittent catheterization is preferable to indwelling",
+      "sha256": "85e9ecd447902e1467e3543e3eaaf79deaa478d90152141a6017218544ed2c94",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 715",
+          "firstSix": "Studies conducted largely among younger paraplegic",
+          "sha256": "7a4108d10069e97724602bf627d4a9e2837b00d12d6043efbd68ecb4f370e162"
+        }
+      ]
+    },
+    "study/106s/sentence/14af60725de4f4d08368@14af60725de4f4d083689dd6655281d3f89811f745d7e515581aa897bee69d0b": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Recommendations",
+      "firstSix": "a For patients with sepsis due",
+      "sha256": "59fafc97ecb95cad38ce3c4e4da97b30942659d47e99b817fbc05029bba1e332"
+    },
+    "study/106s/sentence/acbb922c343d37e1b3bd@acbb922c343d37e1b3bde69dc7cda56fec09c0ad4a0c0bc3206392cd4d6170fe": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "Remarks For the bacteriuric patient with",
+      "sha256": "bbcb55aed9652dc91b8366804fedadaae5b4fa6770d4659ab9447c382c838b85"
+    },
+    "study/106s/sentence/86229dff1ec0dd1f5940@86229dff1ec0dd1f59409afe25b814cf65152441828aa957839b00d236c06f40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Similar to community-dwelling older adults E",
+      "sha256": "185d56778723d510a9179cbda81ec8d94ae614631a4bac580c563958563b5cac"
+    },
+    "study/106s/sentence/e780e9f7166adfbfd4cd@e780e9f7166adfbfd4cdc30bae414570efa91e06c72bc816c7de22fa40f1f940": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/106s/sentence/ff2ad8032222fb984753@ff2ad8032222fb9847539621ab6936389488dd6db04b12456d248f5323f1c6a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "In older adults that require catheter",
+      "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f"
+    },
+    "study/106s/sentence/d68489abf0b83cf87d3a@d68489abf0b83cf87d3a19269e639a5a34f5b9e7d84129dea3b351cc2ec1fe00": {
+      "source": "Harrison 22e",
+      "locator": "p. 1094",
+      "firstSix": "When possible this should be done",
+      "sha256": "b4f8de2b2d8234652a602ca300a5dc9acd3aabd561579945e43cd8932ff1a3a9"
+    },
+    "study/106s/sentence/eb0e63014034e3ef169d@eb0e63014034e3ef169db8ab5b392746ad6d7be47bdbb507620cfa461c48d6c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Prostatitis which requires longer length of",
+      "sha256": "77ce7b33160ccdb65bf6dc2745f3297636812dbe78d5a56f917b623cb0497808"
+    },
+    "study/106s/sentence/998d8bb6ac0ae35d13e0@998d8bb6ac0ae35d13e019e2efa3fa2f370cb6eb1bdd05791af07f3b5bdf9e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "In older adults that require catheter",
+      "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f"
+    },
+    "study/106s/sentence/4648025e039320198a59@d4ee8b7167f4a530017a0da2384e8e4323575c2cdaf09cc84f8a0d08e6567ee7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "bNeutrophilia 14 000 leukocytes/mm3 or left",
+      "sha256": "6c376467ee06b8fb9e31772dde60468f25d35078a4feb7befdc1f934d6ea512e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1705",
+          "firstSix": "Fevera or leukocytosisb and 1 of",
+          "sha256": "caa04bc03e5de6090837d57aa1cabfec141e9ce32e714e683ae9200f9820a335"
+        }
+      ]
+    },
+    "study/106s/sentence/651ad32802ea51b61ef2@651ad32802ea51b61ef229cedc02a0a47f421eb7282aa1b5384d161502ccf1f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "the catheter or increased pain it",
+      "sha256": "1e80faaa2d26e2c004d1c530fad5b9f365cf0b796be0f3506c8df1494a41f149"
+    },
+    "study/106s/sentence/246980e0c6eb900648e7@246980e0c6eb900648e707c6d6efa238002025007aba4105474717753e6e2215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "The 2010 guidelines recommend avoiding using",
+      "sha256": "47f13bd854a505f4887378ea4ed88da65bb85726e3b22136e0ee5d329b2dc69b"
+    },
+    "study/106s/sentence/237ae9744994316d32c7@237ae9744994316d32c7f1002557dffc53e2a13d56584355281d08ce8b819463": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Nitrofurantoin is listed on the American",
+      "sha256": "a817c0b4c51b09626feded988a3c57ff3d90a08a161746c63ebb31c143acc3e4"
+    },
+    "study/106s/sentence/9d4f9e3baa7bed1e9185@9d4f9e3baa7bed1e9185d808237353ca14a2d8ca969b725ef840a09845e09c7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Management of obstruction is also a",
+      "sha256": "98e47f3f0297b9cbd395fbcbcf1536a21ca3f0e57c830af20fa86c8abd13050b"
+    },
+    "study/106s/sentence/caf8a6e43ec316453903@caf8a6e43ec316453903024ed074c74d6198c7be4c9221b5fa3d1bbb8c2a9774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Instead providers should encourage hydration review",
+      "sha256": "c2317fdac25f2860760fcea2a1e4f1e5e8d37614c5b9dc91cff133f9c5f9be8a"
+    },
+    "study/106s/sentence/5e30fd071d98fbb379f5@5e30fd071d98fbb379f5915cb139086187dac8b83e6ad0474ea4500ccf7b7cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
+      "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "In older adults with MRSA detected",
+          "sha256": "9316d40d8c4e599507ae84aea5a3cf64c49e8264d389364ca17c8a55e3f37251"
+        }
+      ]
+    },
+    "study/106s/sentence/69ca43bddff6fe10946e@f18f79c40e2b7ec3bca3fe8c82ad6c03ec60b78e51be528c38113333cd65c046": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "In older women Two consecutive clean-catch",
+      "sha256": "6bc63b1cde5ef33be6babd9e35f6c0748f7beadd98861b163be0f205d044c48b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1701",
+          "firstSix": "In older men One clean-catch midstream",
+          "sha256": "76d2def33e0382506b87460ac4902e0303e39f9d9619559eaf917e2f5a09a67a"
+        }
+      ]
+    },
+    "study/106s/sentence/66ec4a45ea15750aba8d@66ec4a45ea15750aba8db07b7eaf4bc177b9c52523acd8d3fc9acc0aabaaf2b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1095",
+      "firstSix": "Two recent clinical trials found that",
+      "sha256": "746229d4cba09fe58687231b534fffc35ac5798f3d982da4c6f9a3bb2695d37a",
+      "also": [
+        {
+          "source": "guidelines/PubMed-35264408-Harding-2022-ALTAR-methenamine-hippurate-RCT-abstract.txt",
+          "locator": "section: CONCLUSION",
+          "firstSix": "Non-antibiotic prophylactic treatment with methenamine hippurate",
+          "sha256": "4bfe9d034637c2682c397d43db1b1c428d62ee9e05c2edb1367d01151e7ac239"
+        }
+      ]
+    },
+    "study/106s/sentence/5baa2c77b965dcdcea93@5baa2c77b965dcdcea93723a711d09f21bcdcbb35684012c613d41941f72c0bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
+    },
+    "study/106s/sentence/797b8f2b3cd3858ae8c3@797b8f2b3cd3858ae8c305e3dc77766aa301b2d1eb2f41376aa955c8e029eb6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "SPECIAL ISSUES Outcomes Most healthy older",
+      "sha256": "68cfe195d4ef5d608ab8f8e22c5a043aba2ccfd7ef5517cf80a57b997a6fa30b"
+    },
+    "study/106s/sentence/edcd38c511a5380d6234@edcd38c511a5380d62347a89f6634c4ded21b9d2ca824dd65df0f3f9bac43627": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Comments",
+      "firstSix": "Figure 1.2 Stepwise assessment of IV",
+      "sha256": "e640f2a53586dae3862a03f9f60f1dacd03c642e10ad771129255eb8819b4649"
+    },
+    "study/106s/sentence/9928b62174be2490c73a@9928b62174be2490c73abc324fd5fe8c5ad7f3428c02c8403c4c504a93efa383": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Comments",
+      "firstSix": "Figure 1.2 Stepwise assessment of IV",
+      "sha256": "e640f2a53586dae3862a03f9f60f1dacd03c642e10ad771129255eb8819b4649"
+    },
+    "study/106s/sentence/ff51e6b016f703382657@ff51e6b016f7033826579985f23723fb61422f13781fce7e3dba6e72c1e50f4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1716",
+      "firstSix": "Enrollment in hospice alone should not",
+      "sha256": "3830c99c289c61424325b7a9d46985151d2922c3b026177be818ab523b557fe3"
+    },
+    "study/106s/sentence/0133d141ac8f3edceba2@0133d141ac8f3edceba2173fab3aa1334650bddccb185326ef02ed09b5225665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Nitrofurantoin and fosfomycin should not be",
+      "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1094",
+          "firstSix": "Nitrofurantoin pivmecillinam and fosfomycin should not",
+          "sha256": "ca7d892b260c2511b618f0a369458264a1ff5e81b0a5db608f7628173c18b87a"
+        }
+      ]
+    },
+    "study/106s/sentence/d937dbddea0e16bd09d8@d937dbddea0e16bd09d88b0e4b9318e7481050693f2c84700a5d9e56610b3d9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/52bee338752fa5489cd7@52bee338752fa5489cd7d9ba00ebfff7302eea4d6f02fbf647540fefcbdfaafb": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Remarks",
+      "firstSix": "In patients with complicated UTI including",
+      "sha256": "ec54a96e001d491172be05c20f4b74042b638eea136d77271540d546f8c24feb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Similarly FQ use should also be",
+          "sha256": "f2853c25ca3a810e40dcf3d127aa096c7dc974876f81e8525fb78d097d3716b9"
+        },
+        {
+          "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Avoid fluoroquinolones including ciprofloxacin in patients",
+          "sha256": "c65650c26a42c3972975c53178a251c6d19a70bf08475843193d69fb6c281193"
+        }
+      ]
+    },
+    "study/106s/sentence/6b7f8358925d3460ca4b@6b7f8358925d3460ca4b13c2dc6c798fde3ed3b79754c7ddc151c7b89fa57f54": {
+      "source": "Harrison 22e",
+      "locator": "p. 1091",
+      "firstSix": "Therefore presence of pyuria and bacteriuria",
+      "sha256": "6e993558acab460be6f4cc098021d9594ebc8a6d3787c216e06a3124caa1ee84"
+    },
+    "study/106s/sentence/d9693b58c3ad90bf3142@d9693b58c3ad90bf314287dedf925f73bea648be2f3e20e8f5efa9cc249b15c4": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: I. Appropriate Urinary Catheter Use",
+      "firstSix": "Avoid use of urinary catheters in",
+      "sha256": "d9c6cdb1a1f139647b24ee1362b2ffeef9bfc0b55dbc201bc784e7d7cd1329bb",
+      "also": [
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: Table 2.",
+          "firstSix": "B Examples of Inappropriate Uses of",
+          "sha256": "d86c28bef7d474bfea0aaf55e2d2cbcca8c3ca0e3e51b5da455b50587120437b"
+        },
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: Table 2.",
+          "firstSix": "Need for accurate measurements of urinary",
+          "sha256": "de4700bfcdb5172ffc131c8714085d3ac5f994a1a333aead366ad2cfc4321bbb"
+        }
+      ]
+    },
+    "study/106s/sentence/8ad259f3f65e50122c0a@8ad259f3f65e50122c0ada4e7933e61e6f1d98309da5ddb24e8700d5c8ec3044": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "In older patients with functional and/or",
+      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98"
+    },
+    "study/106s/sentence/0124f6bd2ebb1e350316@0124f6bd2ebb1e3503169c7d20707ec55502336f1f961b01abd7343f7ce0942e": {
+      "source": "guidelines/PMC12963180-CIRSE-2026-nephrostomy-ureteric-stent-standards-of-practice-fulltext.xml",
+      "locator": "section: Laboratory Work-up",
+      "firstSix": "Blood urea nitrogen creatinine haematocrit and",
+      "sha256": "d6d8ea0104a0fc037747ad325c1ed06485c6b537c84dc00c400360fec018c50c"
+    },
+    "study/106s/sentence/6eeb5cb614b160558927@6eeb5cb614b16055892785067b20965102283854928053e79335f1be2ebfaab8": {
+      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Suggested Approach Aminoglycosides as a single",
+      "sha256": "0a46776add13c8a6dc6b08581df51e2df1e1cf20a684d30995153b608c8fa370"
+    },
+    "study/106s/sentence/83b80ece149f574ccd1b@83b80ece149f574ccd1b2b00dd3dc3a2ad1d6fd26ef470dafbd4b3642e3565b1": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Recommendations",
+      "firstSix": "I In patients with complicated UTI",
+      "sha256": "127651dfc2f2f64f4f653b7320ed80c16c554ccfef9c81158d8f56433f2189a2"
+    },
+    "study/106s/sentence/f67440c7db1e1540c377@f67440c7db1e1540c377a680d15f3a96981d4a95ade262fd7912c5d63fe8f792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Both original McGeer and revised McGeer",
+      "sha256": "a168ab668c3f45b96b8cef403cfa90dfe941400fefd17c7c23784a8c327b78cd"
+    },
+    "study/106s/sentence/85a43f5653b29a9494c6@85a43f5653b29a9494c6e770a6075fbac744e40f4a0cd667b0e5ac653da4434f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "Furthermore persistent asymptomatic colonization of the",
+      "sha256": "650090ee6adfff3b5368e31fab6ad138acb68a6f2326bebce752951157729475"
+    },
+    "study/106s/sentence/4c480a11a8303acc1b78@4c480a11a8303acc1b782c459d51286d0ebee328cb6c1d74f3c67da2845f2028": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "Preferred agents for treatment of acute",
+      "sha256": "268173a80a8e6c59cd87447384f5ccabe92e8ac1e739e1d69f70a33446afb407",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1094",
+          "firstSix": "Nitrofurantoin pivmecillinam and fosfomycin should not",
+          "sha256": "ca7d892b260c2511b618f0a369458264a1ff5e81b0a5db608f7628173c18b87a"
+        }
+      ]
+    },
+    "study/106s/sentence/e0c901b6f92892e2e047@e0c901b6f92892e2e0476f6757628e8d1c6996aedcfcba8ad0f708e045ae0bfd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "However importantly most Proteus Providencia Morganella",
+      "sha256": "669595f6370160ea7e13d41dc7af32777e670a3730907f6e3e33f38b59eaefc1"
+    },
+    "study/106s/sentence/9fff12feb9f1b0b4201f@9fff12feb9f1b0b4201fb46ed150077c398f38eec47c626bffb1ea2ccf548c75": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "A Examples of Appropriate Indications for",
+      "sha256": "9c5eaab98aedf2605014332afc84fc05200915ed75a3c2ac9a67364dd03d5a05"
+    },
+    "study/106s/sentence/82ba6bfdabd3ceace946@82ba6bfdabd3ceace946e1e783b913f62de0fb63cd62f5068da03b5a1e254702": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Recurrent UTI is defined as three",
+      "sha256": "cf90d82466bd734bb7778358cee2b460c14ebebb97e1348fba2ab2950d3508f8"
+    },
+    "study/106s/sentence/80646e0db1aa1d15a939@80646e0db1aa1d15a939a6446a9c0069736dcca0e7af2089e89504358a9fa2fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For frail older adults with an",
+      "sha256": "3a89e41b621f5a0dfb3ef12af5768402bfd7d901ad9e3197f38997a93d50ed63",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 716",
+          "firstSix": "In these situations it is often",
+          "sha256": "aabca2445f48c6277bf9b02044a59d25838ff620ec9811b10737ed131cdba242"
+        }
+      ]
+    },
+    "study/106s/row/11745ddba7998e26dfef@11745ddba7998e26dfef3e13788da82a51d1b1f6758b87832a2cf0bbe7d5d55d": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "Diagnostic or other urological procedures that",
+      "sha256": "b0aa8db3964bbe7ef4ac1985c91775c2312c3f82a242d765befafa24c12d27ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1092",
+          "firstSix": "In all other populations screening for",
+          "sha256": "391b3b8516aa1b95c3ceecef0d7cddcb88ee37f5f29941d8e250c6548851020b"
+        }
+      ]
+    },
+    "study/106s/row/64ddccb23a54d4ab2158@64ddccb23a54d4ab2158807f325b4f70c11ed69cf4d9f41a7e29bf8302efda91": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "The risk for infectious complications is",
+      "sha256": "3b988c54ac9c53ed498a2187b34f8f843ceecdb61f25c58c81a35869ba8b586a",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In patients who will undergo endoscopic",
+          "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
+        },
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In patients with ASB who will",
+          "sha256": "91007ab9a63c01897b45f606254fc1a568625251dd74dffec4326c391043913d"
+        }
+      ]
+    },
+    "study/106s/sentence/18d1dea3f9c8e0fe9734@18d1dea3f9c8e0fe97344c88a881196fab9e3d759c2cfe0c69a44a4358a8b54b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 715",
+      "firstSix": "Intermittent catheterization can help in the",
+      "sha256": "93ad396459c24ed7a3c6654647b012a77d4906bd7d5179ea626db8826bbe3c73"
+    },
+    "study/106s/sentence/5f4a401fc2a337c8d2cd@5f4a401fc2a337c8d2cdddc1587d252027add232f506ddbafa7ca5606e594e19": {
+      "source": "Harrison 22e",
+      "locator": "p. 1088",
+      "firstSix": "However hematogenous spread only accounts for",
+      "sha256": "60147f9f78e11cff9d760c11788e74cf3f4cdf12b34e6f0b93c14bd4744af1ce",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1088",
+          "firstSix": "The isolation of either of these",
+          "sha256": "298ae6618bf05558ccb8a080bf24d3ae0eba115ea9e189da92cbd8897fa1be10"
+        }
+      ]
+    },
+    "study/106s/sentence/3c04e72ef08dd83bac54@3c04e72ef08dd83bac5483da283a73a33c95272e16f144108dc08074aa2b4d69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "However a urine culture should be",
+      "sha256": "06f72502b42673281a54fe497ba51d3cc7233ddec2433d748684c9bad1fd1f38"
+    },
+    "study/106s/sentence/de273124f20167128d85@de273124f20167128d8546ffeadcd5b30727fdfcbb756dc8e1304e943918bb2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "No need to perform dipstick urinalysis",
+      "sha256": "0d5f0458fd0ef0bf48a3c1e365fc9d2c0f9d1ee04cf96af31af9bff6c385fe71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "Instead providers should encourage hydration review",
+          "sha256": "c2317fdac25f2860760fcea2a1e4f1e5e8d37614c5b9dc91cff133f9c5f9be8a"
+        }
+      ]
+    },
+    "study/106s/sentence/71c768a8233717672940@71c768a82337176729401f8893a289b1c28c244393027880d470d67f385918d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "On the other hand it is",
+      "sha256": "cbc6e9da9367a9c1ce9996290fcab50902ea44d8431208c280744b8c54201824"
+    },
+    "study/106s/sentence/96cd8fdeabc46d13d2bd@96cd8fdeabc46d13d2bdc2dec3f413fc7b62b49b1ae2838d3e10239670b39b90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "Start empiric antibiotics based on previously",
+      "sha256": "9bb684ddd782c42a7dab19dda395132d023e8b04f384d7235d33486624bb3d39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "Adjust treatment when urine culture results",
+          "sha256": "e942136a047cca2db3ced590a62296c7fa31e29c6e1a90188d28a55b96b17795"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "Send urinalysis and urine cultures",
+          "sha256": "51d795f8932f77da24625e99dd95cceb541a5a388677d58dc6482238dc038fbb"
+        }
+      ]
+    },
+    "study/106s/sentence/59e086ff34d3dd32dbfd@59e086ff34d3dd32dbfd20fb32d82f6e9680df5701d2c4b34642f744cf090d4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "It is recommended that in the",
+      "sha256": "490f973ca610149d2129130a2109af2cc5624d731dfbe79c68f8a442667e0f6a"
+    },
+    "study/106s/sentence/b2db7e614e6fda48ff77@b2db7e614e6fda48ff77ce84e34b491e31b4f134453bc7f6a0c2a8274c595a4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "In older adults with MRSA detected",
+      "sha256": "9316d40d8c4e599507ae84aea5a3cf64c49e8264d389364ca17c8a55e3f37251",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1702",
+          "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
+          "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1088",
+          "firstSix": "However hematogenous spread only accounts for",
+          "sha256": "60147f9f78e11cff9d760c11788e74cf3f4cdf12b34e6f0b93c14bd4744af1ce"
+        }
+      ]
+    },
+    "study/106s/sentence/2849c6fbfd81141372f4@2849c6fbfd81141372f49e6cd526fb2741be4ddf66ed9d734cc793065a5252f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "The therapy should be initiated 30",
+      "sha256": "68c4ba2b314e4609df771a22649bbfe94685707ca119ff66f7e31dbee8ec2d68"
+    },
+    "study/106s/sentence/89ef6751dc483fbf6230@89ef6751dc483fbf623056782d37075d221762e39565b7278c13c12f655d1e69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "The signs and symptoms that usually",
+      "sha256": "03c1236e0108d18d96be09e20784a421cefb67ce442521fd9c91b683bfe654ad"
+    },
+    "study/106s/sentence/04670d280c1012af936f@04670d280c1012af936f799d26efe257b9654dbec76cfc847e7849249b4439e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Risk factors for non-E coli UTIs",
+      "sha256": "8d13d18e8d86c62f796db8de587c2824d7efd2606ba64da8dedf15997ec56659"
+    },
+    "study/106s/sentence/1d9ff9a536c2a0880040@1d9ff9a536c2a08800409e54bbba5146756aa0d7e6363fa4e881c76b614c398d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/sentence/d1efaedee62e3258c7f0@d1efaedee62e3258c7f0f01d89e2f6f4f52014c9ef9d537b2d55c4187b67a0d8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Reduce dosage if CrCl is 15",
+      "sha256": "e9635d4d36856a8761f0d911e40fee36257f9ad5dba0f7e608609afc7a07d22b",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Avoid if CrCl 15 mL min",
+          "sha256": "754d3045c30f6582c263b36a24a3cd576c0fbcdd426586752a9832ddbafc73b9"
+        }
+      ]
+    },
+    "study/106s/sentence/d8f1de231a90c3306f6c@d8f1de231a90c3306f6c2cd712a6a265c987816eeb9b9adcdc80be9b5edfbf87": {
+      "source": "Harrison 22e",
+      "locator": "p. 1094",
+      "firstSix": "For ABP at least 2 weeks",
+      "sha256": "208916cd2e485d53eba63d29157af26566e4e65504aa29fc328e778b9d773e02",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1094",
+          "firstSix": "For CBP a 4 to 6-week",
+          "sha256": "2867c97ba0db79f74a7c7fca0b137a7ebe9f3a2abb19fb03a493cb99b12ac6e9"
+        }
+      ]
+    },
+    "study/106s/sentence/8953b5400f9beeb79e33@8953b5400f9beeb79e33a52e0a3fd7a9a100f903f4333115e73e5ccb0cfdad9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "Prevention of Catheter-Associated UTI The most",
+      "sha256": "c65d440aedc609d748e1d76e7abd68af5076a23d94e74f07e96f10fb3ae5c0b4"
+    },
+    "study/106s/sentence/ffbea5d2085b32657c37@ffbea5d2085b32657c377bacffbe50ede99f4c1a02de99a6ff2946dbac94bb6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "These guidelines include patients with indwelling",
+      "sha256": "1f2538b0e59b59a20412175b402e1c0af7c4dd59dcf9c27fc52ebca80948e199",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "According to the guidelines CAUTI is",
+          "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+        }
+      ]
+    },
+    "study/106s/sentence/a693f64468b19acc680f@a693f64468b19acc680ff334aeb929c66b69ef87033574628a2ebad2bab7abc8": {
+      "source": "guidelines/PubMed-37947276-Williams-2023-Cochrane-cranberry-UTI-abstract.xml",
+      "locator": "section: AUTHORS' CONCLUSIONS",
+      "firstSix": "The evidence currently available does not",
+      "sha256": "9af6a5b9b18845ea7aa972ebda00623d2a43cfd69d4d3f7a445819d76ac7d62d",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37947276-Williams-2023-Cochrane-cranberry-UTI-abstract.xml",
+          "locator": "section: MAIN RESULTS",
+          "firstSix": "However there may be little or",
+          "sha256": "8a7d11191d4e1b52733ae960fdc29f8985008b2131dfdb5d5930d60579129206"
+        }
+      ]
+    },
+    "study/106s/sentence/8fe7107bbb7d70f25ac6@8fe7107bbb7d70f25ac677367daed65ab51d603facf4655b9319b344ceafe807": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "CIPROFLOXACIN למשך 7 ימים ב",
+      "sha256": "92e6b0234bf89a95a45c3221946465894cae68008fa6aa57ff315e7ab8ee2aed",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "TRIMETOPRIM/SULPHAMETHOXAZOLE רספרים 7 ימים ד",
+          "sha256": "fdc2ced02a2e55a145080e5bd4d509e51173b9d2a99ba8ce5d6e12339b780ab3"
+        },
+        {
+          "source": "subspecialty/2020_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/106s/sentence/421e6814c71302552526@421e6814c71302552526a940825cd4101c402bf71f1ef6bf6b6527dfe93bdaed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
+      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1707",
+          "firstSix": "According to the guidelines CAUTI is",
+          "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+        }
+      ]
+    },
+    "study/106s/sentence/32a2c7903fd3e4aeccca@32a2c7903fd3e4aecccac444492890a6cea40801cd2e5799466b603b3f60dfc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "When choosing parenteral agent for the",
+      "sha256": "a5b4b7a45061714f6b1159f5fefb259e0a5d5a4bffce1f5c4c1357a0273ca56d"
+    },
+    "study/106s/sentence/e4c235c9437c694b9f15@e4c235c9437c694b9f1571901af23d781d15858d1b293b2eb6898086a8fcc5c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Nitrofurantoin and fosfomycin should not be",
+      "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "It recommends avoiding using nitrofurantoin in",
+          "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "However a urine culture should be",
+          "sha256": "06f72502b42673281a54fe497ba51d3cc7233ddec2433d748684c9bad1fd1f38"
+        }
+      ]
+    },
+    "study/106s/sentence/8a91cf96569ae07b1ffc@8a91cf96569ae07b1ffcff03ce079e04f4942ad71404f7bc37cd2abdbabc6a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "ASB in Older Adults The prevalence",
+      "sha256": "08001f9fb9e1219daa243e9d85eb0885c0f1d8cee6992b9ad33dd0295e4c1b68"
+    },
+    "study/106s/sentence/3e5d7aeb62209c31c0c8@3e5d7aeb62209c31c0c828757ea5a5a9be671140477715dbf2200436c40e3a9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "aSingle oral temperature 37.8 C or",
+      "sha256": "f41649d4213c3967ca82e4acac1a615184b6ebc64e9b845edb0a12c374ec5971"
+    },
+    "study/106s/sentence/d4c49fe08332af640f34@d4c49fe08332af640f341dbc57b26c208cbfc79aee5b4be5e6d3e117678657a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1089",
+      "firstSix": "In the setting of pyuria presence",
+      "sha256": "2ff4d1c8355149724148a5c79fd02bb0d9c9a1161861dce24ae528f2e9fb8979",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Presence of warning signs such as",
+          "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc"
+        }
+      ]
+    },
+    "study/106s/sentence/442c64c11578eec0edc1@442c64c11578eec0edc1bdd64d5876986e045c2e0c0aaad8fc54e78e7e71ffd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "However evidence is building that unless",
+      "sha256": "6013c50494c80e294eb401a59cd92f82bc310318f2a59190e24aa09b29b46ef1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Older adults are often suspected for",
+          "sha256": "ef84d21ea8b6c59b679542090e3f573b163eaba33ca89f13e6c7d1d4e5215d75"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Delirium should be carefully distinguished from",
+          "sha256": "6555a6629a70d81352834e1bae79489d772f585d6e0a2277e34688c84b927a09"
+        }
+      ]
+    },
+    "study/106s/sentence/0d16aba57b6a3543115a@0d16aba57b6a3543115a22c71582329f7446cd04505d8c9b03828f5746f90cee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "In older adults that require catheter",
+      "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f",
+      "also": [
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: II. Proper Techniques for Urinary Catheter Insertion",
+          "firstSix": "IB II.F Unless otherwise clinically indicated",
+          "sha256": "e6a01ca4840bf6457c2da85cde43924778d8b1df4176e27bee924d8fc993b86d"
+        }
+      ]
+    },
+    "study/106s/sentence/c3aaa453f2320f503ec3@c3aaa453f2320f503ec3b0bd7d421eac7f267a1be43586a0bc7f58ed91a2c634": {
+      "source": "Harrison 22e",
+      "locator": "p. 1094",
+      "firstSix": "Most clinicians treat CAUTI for 7-14",
+      "sha256": "4ab40003c87d87a6719cbb19ffad5b81c9baa82a08e6e5f6825a724c736528f5"
+    },
+    "study/106s/sentence/b62a889faf3e2d3c86b8@b62a889faf3e2d3c86b88c0f3689d56ec098de204b816c2f23e1281cc9bffd85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "It is important to consider prior",
+      "sha256": "7e2f6ba361deb2c64c9818ac5cdc288643b7508c5ed61e11cc95c6bded8d28f7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "When previous culture results are not",
+          "sha256": "d7e073bb610e0e350865db8faf18eba6011015f01fd52dd11f525cc6f4932b32"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "First antibiotic resistance is generally much",
+          "sha256": "2c72b13639b3153abd58e0c0cd8a5fcc81a2e9d39e14778c92617d85b5a8c0ce"
+        }
+      ]
+    },
+    "study/106s/sentence/c2e51f49ffc4ab697260@c2e51f49ffc4ab697260f6282a9b8a4bb75eea7db793f46d574154e5a4927950": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "In older adults this is problematic",
+      "sha256": "1e66c2a57a09adcdb94c2c48645121478fe3e8bbc5e004af6f41dd0f1ea7f895",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Diagnosing and treating UTI with antibiotics",
+          "sha256": "7c70536845e9fba2e29145b3e218b24b5245f820ea4420eb48f0c02e86013b8a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Community-Dwelling Older Adults Presentation In older",
+          "sha256": "cbc7db9c44b3f5a3b482adae209af55cc444c14ba60b103bfdf4b8a7b43f7336"
+        }
+      ]
+    },
+    "study/106s/sentence/ea05a7f08723c8d285a5@ea05a7f08723c8d285a5bddf67c06965ce30f21df2e3d0d9d31e2bb52c2663b4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Avoid when possible if used together",
+          "sha256": "1e934e6cba48aa049a69ab8260adb4f438d894b64fbcd13a3dbd80f4e629bd8c"
+        }
+      ]
+    },
+    "study/106s/sentence/38536aa20062140379c6@38536aa20062140379c68381e0806f8d71e2eb63426c4918d960bf0dc8ee06b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1714",
+      "firstSix": "In older adults that require catheter",
+      "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f"
+    },
+    "study/106s/sentence/dc2155d7ea8e1f98b1c0@dc2155d7ea8e1f98b1c07422844260d23f7927e036a293de098384ad96652209": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Metabolic abnormalities Nephrocalcinosis Medullary sponge kidney",
+      "sha256": "31801dd0ec18ffe7973c036ffbb46d93375a366c7df6b026773b23b5050eb5c2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "In general evidence supports that for",
+          "sha256": "5824eef8bf2be2dd41ccb69fda6bcb666225430c666db505dad7263aaf0f42b6"
+        }
+      ]
+    },
+    "study/106s/sentence/4c0ccbe1fe9fa097d361@4c0ccbe1fe9fa097d361afcb4def1d6fbbbcd24464f9df2c37a021a1cf101b04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201"
+    },
+    "study/106s/sentence/f41923e32e23908d4075@f41923e32e23908d4075518fd98ac6953ccd5fb788a49736a24ea96cd700e66a": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Recommendations",
+      "firstSix": "I In patients with complicated UTI",
+      "sha256": "127651dfc2f2f64f4f653b7320ed80c16c554ccfef9c81158d8f56433f2189a2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1094",
+          "firstSix": "For susceptible isolates clinical trial data",
+          "sha256": "4f1c06986bad3b522f1d1cecef586bd29004296057e32a3451cf26186a475693"
+        }
+      ]
+    },
+    "study/106s/sentence/103aa16be048529fe3c8@103aa16be048529fe3c88ab91f58785c150f0434a939b52d0e148a60557ed391": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Experts do not recommend empiric FQ",
+      "sha256": "c9fb7cfc789f65b32a945a270c151d1d03e72c1c8ed36fb35466ed91a1544bf5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "If FQ is being used for",
+          "sha256": "f188f9d0eb2b036399236f8d5fc562ac6d909c9575e6c703431daabf8bd66f7e"
+        }
+      ]
+    },
+    "study/106s/sentence/bbda0f28b7ad07829372@bbda0f28b7ad07829372232be20260e2bb5fcd6447ed7defad652e94803fabcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+    },
+    "study/106s/sentence/c97b1b18347fd07e2466@c97b1b18347fd07e24661c4b4903f7eb8bd351e823150251aaf3bf219d39cac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Loeb minimum criteria describe the clinical",
+      "sha256": "cba83c9ebe2f0f74f74c93f0e8a06bfeec22e2c4e509d8bbe1a6204dcd843421"
+    },
+    "study/106s/sentence/9e527fc5e1571d87e20d@9e527fc5e1571d87e20d52c7b8bb94387fa3bd686301e08b8cf93a01e8d0f545": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "It recommends avoiding using nitrofurantoin in",
+      "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+    },
+    "study/106s/sentence/6a4886d0a8dda5f45e08@6a4886d0a8dda5f45e08a2b3bb9d93d515a17a214ac6d0dfa4932e9aad91fdd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1177",
+      "firstSix": "TMP-SMX can also cause nephrotoxicity hyperkalemia",
+      "sha256": "3f4af58725d79983acf442c0ad91680064276c0d459fda6efffcc94daca0c350"
+    },
+    "study/106s/sentence/92d8581223b28bf17fc4@92d8581223b28bf17fc421b88da1b54086045b9521c74f8af227acc3daf68989": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "However clinicians are recommended to coordinate",
+      "sha256": "a6a4d3256aa9be80ff977dad371c69a20e9d1d0b42d23dccefce92eb07fa6a69"
+    },
+    "study/106s/sentence/c457aea00fc1176a0a53@c457aea00fc1176a0a535dfb5714694e3a0345442f7ac75e67023fc429567aa6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Furthermore almost all adults with a",
+      "sha256": "797b7f0517ed1550840e1700d816e2489aca6d640092c602a315d3547446283e"
+    },
+    "study/106s/sentence/923efbbb8e5faacbebf4@923efbbb8e5faacbebf4c6c4602511e214dbc3f05c2ea5978bbfd85139b531c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1715",
+      "firstSix": "The mortality in patients with bacteremic",
+      "sha256": "2528ad4d25ccf70f6feeabb35385c816511af08f0be85db4a222deb6d56dc881",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1715",
+          "firstSix": "However adults with bacteremia as a",
+          "sha256": "f1626f92694a4308e778bdef9bb0fc8cf174e25321742832e34dee12f8cc06df"
+        }
+      ]
+    },
+    "study/106s/sentence/5557b63b46f6857f8780@5557b63b46f6857f8780c7cb9a4e3273fdf91384b0240fc1c9bb0bd3f86327a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "The signs and symptoms that usually",
+      "sha256": "03c1236e0108d18d96be09e20784a421cefb67ce442521fd9c91b683bfe654ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1700",
+          "firstSix": "Usually signs and symptoms of systemic",
+          "sha256": "ef6d6b3870c7409fb7a726a6cc3c55bf55d0232a7f78866d515ff51e945751af"
+        }
+      ]
+    },
+    "study/106s/sentence/31120596146ae9424143@31120596146ae942414388e85ed77ea1a5756d9e40aab09a7197f332f7a22d5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1094",
+      "firstSix": "For hospitalized patients we recommend empirical",
+      "sha256": "c4eb85d8426fcda173c1e24bb479779506d6b557eaed0cf5b842450cf6638b23",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1094",
+          "firstSix": "Options for parenteral therapy for uncomplicated",
+          "sha256": "170beb09872a2af34bee71a5d9a261c1074170df6bb778bfcd44390c6ecf5f70"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "If FQ is being used for",
+          "sha256": "f188f9d0eb2b036399236f8d5fc562ac6d909c9575e6c703431daabf8bd66f7e"
+        }
+      ]
+    },
+    "study/106s/sentence/095fcbe7a5df3eeecf27@095fcbe7a5df3eeecf2791d3497169e10720342b67824c7f70404d199743803d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Presence of warning signs such as",
+      "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "According to this guidance clinicians should",
+          "sha256": "678bb94b82ba99672f7f8d907901b57b3203feceb44c836bd7b7cd75a15f1aee"
+        }
+      ]
+    },
+    "study/106s/sentence/95e3a79565fb7fd7957c@95e3a79565fb7fd7957c955260580933d87ea2f31fd2691c79e4c1d1c2a01597": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Comments",
+      "firstSix": "In patients presenting with complicated UTI",
+      "sha256": "0aa51469c0f71509005403f57fe50d22b4e342e97b03eeb28512ad91a5e51b87"
+    },
+    "study/106s/sentence/a482dc12c9431530280e@a482dc12c9431530280edf392179d98a142422185aa71cd29a65635e961aae16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Second-line antibiotics for empiric treatment of",
+      "sha256": "0aa3a47539b1a5db0fb458c0d2d0377d4cf8ce0af390916da5a6dcaf06eb7f61"
+    },
+    "study/106s/sentence/39cb0fc14e05df967e41@39cb0fc14e05df967e4105bded04fd0c82522e497c9d8854817d96917a4ea9df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "However evidence is building that unless",
+      "sha256": "6013c50494c80e294eb401a59cd92f82bc310318f2a59190e24aa09b29b46ef1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Presence of warning signs such as",
+          "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc"
+        }
+      ]
+    },
+    "study/106s/sentence/eb00bb81e8831fd01599@eb00bb81e8831fd01599978536bc56273dee8f73004b373c091f67bc1aedf0c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/c8994ff54143ccf398b2@c8994ff54143ccf398b21b7791b134c1f41c9df34804b9863f7812125a2bc6ee": {
+      "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+      "locator": "section: Comments",
+      "firstSix": "b For patients with suspected complicated",
+      "sha256": "8edeeab329ea58a3eb5d96efba183c866343310ad7665cb3ee147f1425f3d6b9",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2025-complicated-UTI-guideline-page-idsociety.html",
+          "locator": "section: Recommendations",
+          "firstSix": "a For patients with sepsis due",
+          "sha256": "59fafc97ecb95cad38ce3c4e4da97b30942659d47e99b817fbc05029bba1e332"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "catheter 3rd gen cephalosporin or FQ",
+          "sha256": "be39cf860bc3ab0e7a19b2d8560e4fb9fb11f268ed11bf2efd1df7b3d0a8b732"
+        }
+      ]
+    },
+    "study/106s/sentence/71e608820db0d77b8f53@71e608820db0d77b8f5386742fb9026e761b88ed7377fd7be30c2f1d27c5657f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/61fb3b511d57caaaec93@61fb3b511d57caaaec93d992ad083e985b77a73c3929b0636a2c0d049aca819a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
+      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85"
+    },
+    "study/106s/sentence/f1d8de34b3082e160668@f1d8de34b3082e16066828bfbe7e4f2e865fd5364f4628f713f171eac2805ca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 715",
+      "firstSix": "Given these risks it seems appropriate",
+      "sha256": "7f8abeef41c8b6868029dfa06884fecb81d8d4de62aee239a17d9591c7f53567"
+    },
+    "study/106s/sentence/1fea028f5956b8bc1873@1fea028f5956b8bc18735703a5c0bdc3f9ddbc53a2907507379a5d49d7377589": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/27ff2fcf77871a3886b8@27ff2fcf77871a3886b846f4475be31ed0fa6a667fe1a7a420f47724eb0a2cd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/150e800c830274fdbf3e@150e800c830274fdbf3e064774b85745ec424dbdd4dfae4a17327108839ae3b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/479b4d2f3177c0472a9c@479b4d2f3177c0472a9cb43c6b4e7b319a37c2de53964a7d59d2d6978d0eacd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/e4ab8dde0009946be658@e4ab8dde0009946be658e75244a7f99e8cc79c86e0bdff4e608384cf5b747491": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Test of Cure by performing UA",
+      "sha256": "23b68959d0838c4e7d37268f86c75fc422e2c7b4958582a34c45d15e01290d16"
+    },
+    "study/106s/sentence/13261f2f0c545121a601@13261f2f0c545121a60198829bbbc0d907d817b277feaa7878ac2dc9896f19cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/519fa3a80295ee1828bb@519fa3a80295ee1828bb16a9a4e16609890f3e08db080ca191788f66d1b4418b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/d351ca3a7045ccae2ab0@d351ca3a7045ccae2ab0a4577b512fe7524284f458815bfc283fde63ceb40920": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/106s/sentence/79a11448c8aa4a6e1830@79a11448c8aa4a6e1830c95ba652716210d32608650b115fbc6ab33e94f3ed21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "In asymptomatic women the accepted definition",
+      "sha256": "0d20dc0783391781d9cc5475fcc91bd3aa2d9076282680a83fb2bac7cb8ab260"
+    },
+    "study/106s/sentence/3b8f565964f76c6ed4a6@3b8f565964f76c6ed4a63b9b2c28417207f5df4b562ad4afd4ff3508c978fcc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "The rate of ASB is approximately",
+      "sha256": "dec0f3066c63621de426b8f9149c9975f0f94b632c8aff272959a8bc40ea9140"
+    },
+    "study/106s/sentence/d28a9e9701d5e10fd90e@d28a9e9701d5e10fd90ecec12114efe66339b04adbb61376024ce5a4beccad8c": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "A Examples of Appropriate Indications for",
+      "sha256": "9c5eaab98aedf2605014332afc84fc05200915ed75a3c2ac9a67364dd03d5a05"
+    },
+    "study/106s/sentence/449d5ae8ed146ff9081d@449d5ae8ed146ff9081d33fdbb8feaca27604128aca15a14ec725c928d20ce3d": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "To assist in healing of open",
+      "sha256": "690fa81b3b975f7d8d50894877218a9ef0a755dd62fcac34794e82dc111be49e",
+      "also": [
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: I. Appropriate Urinary Catheter Use",
+          "firstSix": "Recommendation Category I.A Insert catheters only",
+          "sha256": "a01988906f8bffa156e54f06d89a15741d70fc8df7215b6364e3207ec47664b2"
+        }
+      ]
+    },
+    "study/106s/sentence/aafd7a049cffe5b08377@aafd7a049cffe5b083772ae82e6c8905ba776d2063d4b38314290c2654f0435f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1091",
+      "firstSix": "Therefore presence of pyuria and bacteriuria",
+      "sha256": "6e993558acab460be6f4cc098021d9594ebc8a6d3787c216e06a3124caa1ee84",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1091",
+          "firstSix": "Urine culture another diagnostic tool can",
+          "sha256": "f033c22d60ee4e323b806fd10fa3fe5db36173a8f99391351a631f55df153c11"
+        }
+      ]
+    },
+    "study/106s/sentence/dabbef23a2b1bbb91bf5@dabbef23a2b1bbb91bf58ad274112fc9fbf2f44452664e854161a4f96468c6aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/6af02a756098b5f7596a@6af02a756098b5f7596af2da39877fc76022ce89fa73f5445bb3049164f087be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Test of Cure by performing UA",
+      "sha256": "23b68959d0838c4e7d37268f86c75fc422e2c7b4958582a34c45d15e01290d16",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1702",
+          "firstSix": "PRESENTATION AND EVALUATION Asymptomatic Bacteriuria It",
+          "sha256": "5271e30047ea43af83d5ecce80db8e29db4883522dd4c603ded72a005c40d459"
+        }
+      ]
+    },
+    "study/106s/sentence/e5c66bbd3663376a8d8e@e5c66bbd3663376a8d8e43785d8f226e79401ad6854327be7ee9e2eb713ab2ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Management of obstruction is also a",
+      "sha256": "98e47f3f0297b9cbd395fbcbcf1536a21ca3f0e57c830af20fa86c8abd13050b"
+    },
+    "study/106s/sentence/b98c359fbeb47966f2b6@b98c359fbeb47966f2b64631f2cfbb5df7785a72c1d3344ac67cbb57545def9e": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "To improve comfort for end of",
+      "sha256": "de090c4a16c7db6c69d7f12aded12d4f191fa772e0e51a1a718c3fe59e00f93b"
+    },
+    "study/106s/sentence/624f96772f59cf9235f6@624f96772f59cf9235f6110d1443be64c723a92bc1068fcd99717e7288c03c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Metabolic abnormalities Nephrocalcinosis Medullary sponge kidney",
+      "sha256": "31801dd0ec18ffe7973c036ffbb46d93375a366c7df6b026773b23b5050eb5c2"
+    },
+    "study/106s/sentence/78a5239103a1c33b4230@78a5239103a1c33b4230f1aa5eff47e2ce05d64efea592a66e155bcdedaed113": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Risk factors for non-E coli UTIs",
+      "sha256": "8d13d18e8d86c62f796db8de587c2824d7efd2606ba64da8dedf15997ec56659"
+    },
+    "study/106s/sentence/efebadcd9a8b0e465832@efebadcd9a8b0e4658326f161eddde84c855561c367a7af642b493fb49fc61a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Metabolic abnormalities Nephrocalcinosis Medullary sponge kidney",
+      "sha256": "31801dd0ec18ffe7973c036ffbb46d93375a366c7df6b026773b23b5050eb5c2"
+    },
+    "study/106s/sentence/2e9089fefc7aaa5c45a2@2e9089fefc7aaa5c45a2bb971e07f119c408f758b1b8f09cdf9c4210a0780376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/2f80e97567ceca3254d2@2f80e97567ceca3254d2deb39f8d67b8d7183b82729e3963b773a58bb93ca819": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "Such circumstances are uncommon but might",
+      "sha256": "cb173e1998d7c11b73278f38fb2b6a9eb4048ade735138cfc7d3bf6e0fa9c2c2"
+    },
+    "study/106s/sentence/7a3fd93f7c1f80f02786@7a3fd93f7c1f80f027865806164cd38874e4d4774f5db7ec9db7b09b905efc3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Impaired voiding Neurogenic bladder Cystocele Vesicoureteral",
+      "sha256": "0a80611631c76f78c0a7cbc5191930da18ddc23561a9adfa969c3b6e68b358e6"
+    },
+    "study/106s/sentence/019757fcff73077968a4@019757fcff73077968a4c59b579646da77842df281192956e0a62f2d9ea84012": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/d45b66dd21b0073090d9@d45b66dd21b0073090d9613e6136bcee08b20ecc6ebe75fe1ca0c20305255fc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "Such circumstances are uncommon but might",
+      "sha256": "cb173e1998d7c11b73278f38fb2b6a9eb4048ade735138cfc7d3bf6e0fa9c2c2"
+    },
+    "study/106s/sentence/61114d45fc2ec0a55ee8@61114d45fc2ec0a55ee828a013372457e12020eb51954b92564e092fe4850c17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "Such circumstances are uncommon but might",
+      "sha256": "cb173e1998d7c11b73278f38fb2b6a9eb4048ade735138cfc7d3bf6e0fa9c2c2"
+    },
+    "study/106s/sentence/ed7c45a1a2290ad5ec98@ed7c45a1a2290ad5ec984935dbdb6b7ad59864875f3e5c4f90624dc5e89b746c": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Patient requires prolonged immobilization e.g potentially",
+      "sha256": "a8947ec25064b843d16e5a57988c8986c146bd91fd42cdd28ca15db34e77ccad"
+    },
+    "study/106s/sentence/93e40f5554bc19fb4401@93e40f5554bc19fb4401b7b1ae84575a46999c9dfa93e1760f362e9f6dc26411": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Risk factors for non-E coli UTIs",
+      "sha256": "8d13d18e8d86c62f796db8de587c2824d7efd2606ba64da8dedf15997ec56659"
+    },
+    "study/106s/sentence/13786b24b1bb4d9ad5de@13786b24b1bb4d9ad5de1d58a133f8da5ba85145bf086f6962df6bf5388d80ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 1089",
+      "firstSix": "Critically the degree of pyuria in",
+      "sha256": "3aaccf3629a3e6a77425062a8ad295f4d718b8e69d4097ece9b3db92ebb59978"
+    },
+    "study/106s/sentence/9619e73229813e2c2650@9619e73229813e2c26506032484f52f07ee88eab01c5725fd8211f534353ab2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "TABLE 106-7 FACTORS THAT MAY PREDISPOSE",
+      "sha256": "ec0eb4dcf37271cd9325ccdb0fad6cfac02390cb0d530a6607477135a2d51ee0"
+    },
+    "study/106s/sentence/b0652f5606c1fbc5f913@b0652f5606c1fbc5f913608e33deaa554673a757c0562d0db1a4999ec3a7def6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/aa42db6b131c494d7950@aa42db6b131c494d795078e1d60b7822a0f2df9cdc3248375641fddb3192d262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "of chronically catheterized older adults develop",
+      "sha256": "5028b0c71e925151df268bb38046a10ce64ce2f706d7943bd41aa39a07d51f5b"
+    },
+    "study/106s/sentence/31c852e5aaeb7cd66718@31c852e5aaeb7cd66718017f019a8fce4a6e9fd7a34320d1f0d138436a6641e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/b777d73448bb865e34e9@b777d73448bb865e34e9ea6dd363df1f67848216c4c9e3a4c4a91247327cd7e7": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Perioperative use for selected surgical procedures",
+      "sha256": "6fee13de378912bd182782f8e650a8f4dcec35f7042ccc926315ca4f3d89c7b1",
+      "also": [
+        {
+          "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+          "locator": "section: I. Appropriate Urinary Catheter Use",
+          "firstSix": "For operative patients who have an",
+          "sha256": "98a69445b932207a444207d8ca03e060240c3725f1b74b6871642f52afc4a69f"
+        }
+      ]
+    },
+    "study/106s/sentence/6e134261ff731768e2c8@6e134261ff731768e2c8df3ea61e5acc292800732b54107a07605de08a9aea14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/b0eadba7d7ff09d29bd7@b0eadba7d7ff09d29bd7d4843e33d6420ab4d58041dd92d12b6f1dffc456572c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/0f6410ecc96bc42949b4@0f6410ecc96bc42949b49e010207b0b71d484af9a6802e99d7f5572bb27278a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Risk factors for non-E coli UTIs",
+      "sha256": "8d13d18e8d86c62f796db8de587c2824d7efd2606ba64da8dedf15997ec56659"
+    },
+    "study/106s/sentence/135c433b872f5364351b@135c433b872f5364351bfc0deead9fe1bcf6cd6baeb6494b8226f764f6f3fd9b": {
+      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
+      "locator": "section: Table 2.",
+      "firstSix": "Need for accurate measurements of urinary",
+      "sha256": "de4700bfcdb5172ffc131c8714085d3ac5f994a1a333aead366ad2cfc4321bbb"
+    },
+    "study/106s/sentence/1e20ee48c617b17417b6@1e20ee48c617b17417b61181bbda75a2e612513fc5510326f6212adebb607a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "Immunocompromised Renal transplant Reproduced with permission",
+      "sha256": "064ac36dc70e5531fd25e978e74eda6ce61a21edfc1e7cd9f81b45e08409d39f"
+    },
+    "study/106s/sentence/b68aadd9eb8f334acbd4@b68aadd9eb8f334acbd4a42c9a01696277885c7e7320de989449354e67c936bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/aaf9c256fe53832a9308@aaf9c256fe53832a93089d409fca3020e7eeb6b56b2dedb17f71935e20e03ee2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/sentence/77ec56583d6ceb9f5b52@77ec56583d6ceb9f5b5243ebc7f2654abc19edb2422ba04c1cbabe8f15cb3c31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "If appropriate antibiotic therapy did not",
+      "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/46d4c77e8a3fa83ed572@46d4c77e8a3fa83ed5726ed184ae5d6d6ce926e38034a0c0931b8f88517fd454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Acute pyelonephritis refers to infection involving",
+      "sha256": "db96f57a6d87ad5da77a10ced31826ddc2be630431ac2488ce3aa2302b444a13"
+    },
+    "study/106s/sentence/6b887d41acae46cb6de2@6b887d41acae46cb6de2f7d55431629c958c824e8a298ab0534071306faa5e4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "Diabetes mellitus appears to have the",
+      "sha256": "6bd2f3b9f5ac4fb4e722ca85a0a251ccbe693eddd14e84f94218bd4bc0200a0b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1702",
+          "firstSix": "Older adults with diabetes are also",
+          "sha256": "9cba4f6914957c42345503b3c18d8a67f4a1f6db9c04cc1da7330c7944a44d6e"
+        }
+      ]
+    },
+    "study/106s/sentence/79ef0f9cfac0b26a5c18@79ef0f9cfac0b26a5c1805a82fc4725497a1ff72660a097a15f24369fdfa1932": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "The first-line antimicrobial agents for treatment",
+      "sha256": "4c8b34cf2d29020f718203f7c4f325889c81b8bb69a5f03b060dae82dc732cd5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "In men all UTI episodes have",
+          "sha256": "58f7843e872243e13f9a5ea3ac99f612c90f237b7c8db416c03f80b2f9fe53ca"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1093",
+          "firstSix": "True uncomplicated cystitis in afebrile men",
+          "sha256": "66410fa8b42c35abd51d44d73debb263460c2a4d420256e061b942dcba130d4c"
+        }
+      ]
+    },
+    "study/106s/sentence/adb304a2a55dab16aa8c@adb304a2a55dab16aa8c5784a2bc1f6d7d1587ddfeee8dcf60d8a52a9ad124dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Similarly if using any other oral",
+      "sha256": "9c59622bd0cbb1f3b58fa006db75005926fcb3be81c2a5fadfe300c2a219bdc8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "If FQ is being used for",
+          "sha256": "f188f9d0eb2b036399236f8d5fc562ac6d909c9575e6c703431daabf8bd66f7e"
+        }
+      ]
+    },
+    "study/106s/sentence/3ae88a87a2759c3af823@3ae88a87a2759c3af823078a17b50121f42e274f08681b7ff1f5f3b55bca283b": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "The risk for infectious complications is",
+      "sha256": "3b988c54ac9c53ed498a2187b34f8f843ceecdb61f25c58c81a35869ba8b586a",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "In patients who will undergo endoscopic",
+          "sha256": "54b8ea975ab8944b294c85f6675be63b6335b813dcedb4a3dd87b11b3749590b"
+        }
+      ]
+    },
+    "study/106s/sentence/dd89050a1c3b70534ddf@dd89050a1c3b70534ddf7f6bc3a0c5b1de9afc3dc361714ffa8399b6b9842c49": {
+      "source": "basic/2024-05/questions.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "תרופות קבועות Mirtazapine Amiodarone Apixaban Risperidone",
+      "sha256": "0696a05de04b18d17515b00bde98d48b9126711b34f5b060417d83039b4523b0",
+      "also": [
+        {
+          "source": "basic/2024-05/questions.pdf",
+          "locator": "PDF p. 43",
+          "firstSix": "CIPROFLOXACIN ב",
+          "sha256": "6dc48f97d0da1b4e2187676ddfe6c7236269558538e41cad6d0513262bad9b5a"
+        },
+        {
+          "source": "basic/2024-05/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "143א",
+          "sha256": "31be153b09aaeb2d752c4bee4bbcf9a2afb39fd2b9e0cdaa649c9d897c37454e"
+        }
+      ]
+    },
+    "study/106s/sentence/48c9d393987acbbce1ce@48c9d393987acbbce1ce0e157d97561e15e2fb06f4806c57d555e6969acdf16f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "Drug-induced acquired prolongation of QT interval",
+      "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+    },
+    "study/106s/sentence/c0e3ff05e49349419e27@c0e3ff05e49349419e2725f1a50aa3ba59a9cd12b346f10c17ec6b6e132f71e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "More recently a matched cohort study",
+      "sha256": "a4cc6ce2e7bce4e7a2bc7ff5199ba4ec620c064b603a8600b2b3f8c208a69a2e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1713",
+          "firstSix": "Antibiotic prophylaxis recipients were at higher",
+          "sha256": "35aa0af18960fc6494869726fc217a0d98387060a490124239f440e445f7e95e"
+        }
+      ]
+    },
+    "study/106s/sentence/f2ef86cf102d5eda41d0@f2ef86cf102d5eda41d0d8ed0622aaa179a06fa1ff65d23a1d6468161f102bff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1716",
+      "firstSix": "One of the recent studies conducted",
+      "sha256": "8943742117a1c375fc78320072417cfba1d03049e3f60d2646d327b96b391761",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1716",
+          "firstSix": "Overall antibiotic use was lower and",
+          "sha256": "c92b510eb49c8802a4f2ab4d7f1896c1e7c2f0289cafc9499f172d13c91bcc39"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1716",
+          "firstSix": "Furthermore C difficile infection rates were",
+          "sha256": "2beb1322d484b555d6b0bd70b4701f9a95d4ff733be3fd043075e4c74907862b"
+        }
+      ]
+    },
+    "study/106s/sentence/4b9eda94cdf3d8d938d3@4b9eda94cdf3d8d938d33ef7a496ad344c2706702a1060daf793ae0947505b3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1713",
+      "firstSix": "In one of the study that",
+      "sha256": "40197565d61777c2ac57d8900a05dd7f91363654a4e810b17d5c05b50532cf7e"
+    },
+    "study/106s/sentence/5e79abf71dbb95a61488@5e79abf71dbb95a61488ee7de4262f4c844601a97e1288e4cfe643a45db88066": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Residents in these settings often do",
+      "sha256": "b20a5936b7891aa36a001f1fa8ac29ad50ed8be58dc78bba89d6fcead4dc6a17",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1705",
+          "firstSix": "Furthermore residents in PALTC settings often",
+          "sha256": "206dee5906964e5d902e387b3ee30816023cce236f79aac6c0a627f4e7123249"
+        }
+      ]
+    },
+    "study/106s/sentence/fccfd55de3eb00467c84@fccfd55de3eb00467c8410b757b6d5067d23ca53033cd34ce17579f9e511c277": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Complicated UTI is diagnosed when pyuria",
+      "sha256": "009e3dee6394051b0c23a7d8efb5e351d9f2f354355bea425129c48306e4355a"
+    },
+    "study/106s/sentence/f5c9987e2bcfc65d9eaa@f5c9987e2bcfc65d9eaaf39d47dc14c804670e9bc234945a8120aad2bc229cb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "For those residents who are at",
+      "sha256": "0e3396b2bb825705c722d97c01642c8863b572f18478ac6b882ff55405253c24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "For most of these residents 7",
+          "sha256": "1abc99256fc5c33203e0a85bf1b5a61ce2463d64b8e2f569728eff10642f61a9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "Longer 10 14 days durations are",
+          "sha256": "557284cf4a351e13ff4e7242581d54b7c622b4ee29bfcca6429dd3e8b0b7b5f5"
+        }
+      ]
+    },
+    "study/106s/sentence/e376fd9fbfd428b54d85@a4c049e7fce627ffde6a9ad127be6376c72a878228820eb03e0e018273a39de0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "According to the guidelines CAUTI is",
+      "sha256": "38563150da0cd49002e72052fed71c0257835bff86ce17b7d25906418319c78c"
+    },
+    "study/106s/sentence/b41cb01b7b85e82627a9@b41cb01b7b85e82627a99c37adbff5a6488a685301766b16b56bb52168bccdf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "However having a high postvoid residual",
+      "sha256": "079052d7af9f9b6a5bfdb8a57291111294d83f8a2c36c72959d60ee477575d4e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1705",
+          "firstSix": "Furthermore change in character of the",
+          "sha256": "3053f35e2f805fdc857792d472629b4e34a6eee2a3135b59efc36525fa2b7f74"
+        }
+      ]
+    },
+    "study/106s/sentence/d9ef12b7b2271c518146@d9ef12b7b2271c51814676ee4e4db6e1cc00d45214f54067b4f4783611ceef61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "For most of these patients 7",
+      "sha256": "73450f7c2e9bc68c83a5df40997133c4ac8b5f9eb9758550f999931411afd5b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1710",
+          "firstSix": "There are several underlying factors that",
+          "sha256": "f8feba732e1310077e03fe572d309cbd6a9fb6f8b0c7d15a95b78dbc07d2871a"
+        }
+      ]
+    },
+    "study/106s/sentence/45d13cbdc4d2d74c3184@45d13cbdc4d2d74c31849beb857de0c4e91d806846c9519cfc51c5b340f40a47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations (Abridged)",
+          "firstSix": "Remarks There is insufficient evidence to",
+          "sha256": "baa65456968e896aafad22da4a6a184bb22b745641b5053f7135403f10ee54df"
+        }
+      ]
+    },
+    "study/106s/sentence/9d23a517fabcc4e36b07@9d23a517fabcc4e36b07aa460392046fd11ec20596a114836736ae896f81f99c": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "בן85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית",
+      "sha256": "37658454a3182e12bcb1973f060daa5ea57686b5c942793d54182e4ae1154e2e",
+      "also": [
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "16א",
+          "sha256": "c217af23558a8743abbff5e7486855e2cc925e5771954dbfdb13252c5a095042"
+        }
+      ]
+    },
+    "study/106s/sentence/877d9a7da05b1598c224@877d9a7da05b1598c2249d18822cd319a2336b77bf2fddabdb8cdf9bde72696f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "In patients with nonspecific symptoms and",
+      "sha256": "fe7101ff5ece4a26c1647fadf89515949d8bd9103b28f97742cea26a7f81a3d0"
+    },
+    "study/106s/sentence/73512d0e42f26634940d@73512d0e42f26634940d370172cb5ec549b0ac6f33a4760fa1552d8a9b4a820c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201"
+    },
+    "study/106s/sentence/496e33e2212859dc5121@496e33e2212859dc512128d7719c2b468e84ac5a384c2a7307008bb572e0a6fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "Catheter-associated UTI CAUTI refers to patients",
+      "sha256": "3aa3d4febced669ffab4ffea9cebd5f36c4c36a4ae881ad3c7629ee3e2916f85"
+    },
+    "study/106s/sentence/09af5350700df2ec74d3@09af5350700df2ec74d3e95e776b9830cac8608b281b2dc65ae88a6e6ce48616": {
+      "source": "Harrison 22e",
+      "locator": "p. 1095",
+      "firstSix": "Two recent clinical trials found that",
+      "sha256": "746229d4cba09fe58687231b534fffc35ac5798f3d982da4c6f9a3bb2695d37a"
+    },
+    "study/106s/row/8716df8527229ac694a3@8e042acc6e2373a6e9266cc6578cbcdc8d4785eeb3d616377f231d26ac65d9ac": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
+    },
+    "study/106s/row/a09d9b02e7c8bfb3ac7d@af978257c8747375f862c2c422b6d2a084fb12f4c99c3f2f70e5ecb125fb793c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid when possible if used together",
+      "sha256": "1e934e6cba48aa049a69ab8260adb4f438d894b64fbcd13a3dbd80f4e629bd8c"
+    },
+    "study/106s/row/f7de754083f80146a999@2a07e6358a873c0e81c85aecdc93c9444d5789721af9c7acb50ecf8400ba076b": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Table 11 Drugs That are Affected",
+      "sha256": "12a89acf46bbda145f8bcf036e2f2653f5c2f4d5120973778244d1866ae6a757"
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@06ce3a2b29e241a7b28bfb93fda06dcd5814418614e0a80e044dd88ff71c9aa3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@0b3601868eb42b93fa6de0d92c890799ea96b64d5face5830dad0815839d30a6": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Commonly seen adverse reactions include tendinitis",
+      "sha256": "cc3ad62ec1eb908e7fab27aa1d767bc010a80cfd6cc03c21643a2c974cb079c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "These side effects include prolongation of",
+          "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875"
+        }
+      ]
+    },
+    "study/106s/row/bf1448a9b1862641ba0a@5891399d839e8dd1183b9554c0fcfd53a1e55c67282cada7b40566da789c113f": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Avoid ciprofloxacin in patients with known",
+      "sha256": "406774603d421ac35deddbd46d2118849c6a2c42026d0ca2586140f4e31d201e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1171",
+          "firstSix": "Risk of arrhythmia increases when these",
+          "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
+        }
+      ]
+    },
+    "study/106s/row/25378703a55785cf85b8@ea5f0be3a88ba186ed2b4a6e62253abfd40f024885bfb4ac2e948f36dfacc035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "In older women Two consecutive clean-catch",
+      "sha256": "6bc63b1cde5ef33be6babd9e35f6c0748f7beadd98861b163be0f205d044c48b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1701",
+          "firstSix": "In older men One clean-catch midstream",
+          "sha256": "76d2def33e0382506b87460ac4902e0303e39f9d9619559eaf917e2f5a09a67a"
+        }
+      ]
+    },
+    "study/106s/row/bff9d32cb7f42fcff4d3@7a4cba4c2e9763dc669f8a52402695509f7f2baddadf90c7f664db384b8069df": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "בבדיקתה סטורציה נמוכה בהאזנה לריאות קרפיטציות",
+      "sha256": "d4355bf2f8b99e0410bd8e65fba82db516938b316e2437a6ddf03a64046ab9d2",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "NITOFURANTOIN",
+          "sha256": "20c7a8aec7fbe5ac720159e7bbcf2847a3bf232d3df4ff9c2ca2e3f8d608b6bd"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "88ד",
+          "sha256": "cddef93ad6db66fee880393f210b0ae592879331d4892786a9b71354624c1096"
+        }
+      ]
+    },
+    "study/106s/row/bf1448a9b1862641ba0a@8f6d4ee004668e70b4ffe3899745bcfdf2c7560f83374bd24cce94a02d217e2d": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.12 Prolongation of the QT Interval",
+      "sha256": "13cfdb53ed19e4f2c5fb47cae573cbcb2549b4a5e1c57c6dd5f7e186a702a54a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1969",
+          "firstSix": "Patients typically present with near-syncope syncope",
+          "sha256": "43840bf7b607bb77fe567324094bbd0b94be8a7a74c373995b039b2ea17fee7c"
+        }
+      ]
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@db606df616671b6d8120d1b70ec00f29b5fc821ba2eab213b59f38b86332f870": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/ed4fea4259092c568d5d@f1ab5d86883e934bf40fe687e1b9f9c42b6781d7f9c06f5724591c9101247f8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1092",
+      "firstSix": "As such the cutoff of 10",
+      "sha256": "54bc943a6fe4958aa6ab2fb662f50b5411e0b92a5e51b005a3e2b17e8caeec30",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1092",
+          "firstSix": "Modern data indicate that at least",
+          "sha256": "3bce148a410623e05b9e894bdd7c9dc55eef01a51714d368c628c34a1ae0387f"
+        }
+      ]
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@1b4b141acb473680164d4136ab2d154d4967e0d71aed4abb69bfa9507f8e7b2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "Fluoroquinolones are highly effective for treating",
+      "sha256": "94b01e96116b9c880ed122152d32cc0cffd6e204d3760acf3fd72ebc62727006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "FQs are no longer considered first-line",
+          "sha256": "0476cf2c27f72e2f492760f2eaaa58cce00040db8038c13c0a61878d986363e8"
+        }
+      ]
+    },
+    "study/106s/row/bff9d32cb7f42fcff4d3@42c2610c72cdcaff5d1fe5792444fd94e4443b120cfc0f5e0c746a63e024745b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Nitrofurantoin is listed on the American",
+      "sha256": "a817c0b4c51b09626feded988a3c57ff3d90a08a161746c63ebb31c143acc3e4"
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@dcb77d1e3a239aa72b30eb4a92f282680a3f5ffe188019ce5238943bf41a2d2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/cbea6aa573507960ec8c@004ed7e6571f2e07d0fdb1d91e5cae064ad14c1facc26068096bb6afa2f153f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3236",
+      "firstSix": "RECOGNITION AND DOCUMENTATION Hypoglycemia is suspected",
+      "sha256": "95cb176bd0530d2aafd02582dbd274f57d72e16b3e6c02adcbbdb307e0a840de",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3230",
+          "firstSix": "Hypoglycemia may be documented by Whipple",
+          "sha256": "55094130fec71919c2f079bcb9e06b355e2f206cbbd17238c242c6d71a57c5ab"
+        }
+      ]
+    },
+    "study/106s/row/cbea6aa573507960ec8c@197353caa787ea44531b6cfa9c6958f102f15b51bc0f4cf8576d8b422081e72a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1583",
+      "firstSix": "In the absence of a sulfonylurea",
+      "sha256": "5451c5129f23bb83f3b7487d31414f0dadceb06c83ab7f532ba3014573840a90",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1576",
+          "firstSix": "Metformin is contraindicated in patients with",
+          "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
+        }
+      ]
+    },
+    "study/106s/row/bff9d32cb7f42fcff4d3@067786628ae9e90151aac6cbfb9294c856d9d8bef10f0f422a2236aa133b6a84": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Malaise dyspnea on exertion cough and",
+      "sha256": "82bfef5845e049543b991764524af12284f7ebdfc0e68073e1b6f507949fb011",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "Chronic pulmonary reactions have occurred generally",
+          "sha256": "a16d9133ab4b104e22237040baea77321cc5b780b321fdd005cb9eb49d9fbfcb"
+        }
+      ]
+    },
+    "study/106s/row/bff9d32cb7f42fcff4d3@08f427f3dd8639ee6e5a5b691987ec38c9401ccbc9d560f57066f5ed468e0040": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Chronic pulmonary reactions diffuse interstitial pneumonitis",
+      "sha256": "0f0a8909354bbc8d6650bb474422a4ae31ccd400c0e2df11d4424e6b703e10ca",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "These reactions occur generally in patients",
+          "sha256": "95d4347e2c607044ff7db88af460788c42bea07c8f7b8206030fe4700f44837b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "It recommends avoiding using nitrofurantoin in",
+          "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+        }
+      ]
+    },
+    "study/106s/row/4f6c2747d6e2a4d23b21@6dfd8d4686f5fecd688df415b7d2607b3d5924f3ead2693f6f8c5c9fe170b879": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "These side effects include prolongation of",
+      "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "Complicated UTI 800 160 mg orally",
+          "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+        }
+      ]
+    },
+    "study/106s/row/cbea6aa573507960ec8c@2cc8e1a48567091ad724a3daa04a7dc331abde2a39f38b2a332b04f638e7b475": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "Sulfonylureas interact with some antibiotics such",
+      "sha256": "bb76a5db1c268b05f3855e2d8e0eeb4879fefea4cc4bdd90be7ed71251d41579"
+    },
+    "study/106s/row/f7de754083f80146a999@4aab131c9a3077e62212e4d0c8bcff9872e94545829d94af959c8da0d1dca933": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4.2 Tizanidine Concomitant administration with tizanidine",
+      "sha256": "822fba7e05af4fc149f36c42375baeb77202b94d6a32f6447c28bba29410ce2b"
+    },
+    "study/106s/row/bff9d32cb7f42fcff4d3@87ecd13a3e85398b15a890910a4cbcf9ce94002f72a98161e032dd25a034a1ce": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If these reactions occur discontinue nitrofurantoin",
+      "sha256": "ca68665ae3bf1a85a0c0c6e7c940ba7bd768297a12c697361c2424f197432748"
+    },
+    "study/106s/row/cc02087cdd6a88d39cca@168a6223a018aafb041a5bb0ef883547d5a86f75a66f3fa85a6a32d239bbe447": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Use with caution in patients on",
+      "sha256": "b1d128bacecb4f76673ab0c8d256e2a8f6d65868dc1df57434e758328dbd6854",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Use with caution Moderate Strong Trimethoprimsulfamethoxazole",
+          "sha256": "90d0051bde9b3286ed43fca9f38dc5da12cc1dcbc142293fa99f8b6af0845366"
+        }
+      ]
+    },
+    "study/106s/row/a09d9b02e7c8bfb3ac7d@fbdf2a6bdd70dae3eeba0f9dd3766d42eca60070b01b06750a419634613de943": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "In most cases warfarin dosages will",
+      "sha256": "ec022904b50f0c29e5c805ea209e6501c58520672d86700d367d2982eba63a0f"
+    },
+    "study/106s/sentence/fa7726ece392037a05ac@fa7726ece392037a05acaad35e3d943eae46215e2490e697f010d70440229831": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling catheter",
+      "sha256": "158edf3042482691780d4716faacfc7aea06fc1e0f164c4aec0fd74e89e35d71"
+    },
+    "study/106s/row/cbea6aa573507960ec8c@ba54d04b51f693695fc6c1ab8be083ca1988f4198ddb80d2fcbf7157fdc03f09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1583",
+          "firstSix": "The initial symptoms are caused by",
+          "sha256": "f966937acf9c62ef62ceb0abe101e61d7dcce1b5d137f70852eb79e09527eb11"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1583",
+          "firstSix": "However as glucose levels fall lower",
+          "sha256": "80e6195137ba9c8f3c1bc91a83a19fe223c222025fd86386a19820ba748e5389"
+        }
+      ]
+    },
+    "study/106s/row/f53dee79c3fb3536c435@c4537d69833a125cdba2919086ee2d261218757e32f759d2a6355af4dc4fdb74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/cc02087cdd6a88d39cca@077074ede3b4ab9e42444899c2680bed3b563d52d6ab3325e5e5d72ca299fa06": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Use with caution Moderate Strong Trimethoprimsulfamethoxazole",
+      "sha256": "90d0051bde9b3286ed43fca9f38dc5da12cc1dcbc142293fa99f8b6af0845366"
+    },
+    "study/106s/row/39c93fe21660f0d60fdc@ec5e609b7dbe45c558236b92055efd1a454b4723a9c762221a2c75676dafd083": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Clinicians should NOT screen older adults",
+      "sha256": "cdf51f831ce0495053e879204c31be68fffb964668dcb89e820de91f696aa1e3"
+    },
+    "study/106s/row/45ec41ae1054c4f67b09@0e68d5548b3d845175b2f778007fcaebfa9cf1c681f8a41bb614223b6849ed57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "For example when treating complicated UTI",
+      "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "Complicated UTI 800 160 mg orally",
+          "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+        }
+      ]
+    },
+    "study/106s/row/f53dee79c3fb3536c435@5b35bfef280c2549712f4282bc9dff1b2b614e771c9a263dd3baafd2143dd146": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/3edf23e5fa7b6aad3e0d@3d8b2d800bc77b03e720194cead888556f7db7306aac266ea6f2c654480b1cc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Nitrofurantoin and fosfomycin should not be",
+          "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c"
+        }
+      ]
+    },
+    "study/106s/row/e7cf368a916aad735fbf@3d8b2d800bc77b03e720194cead888556f7db7306aac266ea6f2c654480b1cc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Nitrofurantoin and fosfomycin should not be",
+          "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c"
+        }
+      ]
+    },
+    "study/106s/row/1f1db6430f3789db1a6f@9d7ee1b0b9e3114402e87b016a5905b42c0828908f8534216d3da5cbba33e77a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Second-line antibiotics for empiric treatment of",
+      "sha256": "0aa3a47539b1a5db0fb458c0d2d0377d4cf8ce0af390916da5a6dcaf06eb7f61"
+    },
+    "study/106s/row/200d73c07c61295edb8a@de7b046e49729b532e2faab664543901b9c15a75209525ff87f95f98dcd84885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "FQs are no longer considered first-line",
+          "sha256": "0476cf2c27f72e2f492760f2eaaa58cce00040db8038c13c0a61878d986363e8"
+        }
+      ]
+    },
+    "study/106s/sentence/75a285cd491a97a194c1@75a285cd491a97a194c13113106d984a9ba43db51593945f0df249d6d5bf3099": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents with an indwelling urinary",
+      "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+    },
+    "study/106s/row/1f1db6430f3789db1a6f@fdcc89954a27e58dd92951d759a67629ef9627d33b10745aed6a4351037a31aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Second-line antibiotics for empiric treatment of",
+      "sha256": "0aa3a47539b1a5db0fb458c0d2d0377d4cf8ce0af390916da5a6dcaf06eb7f61"
+    },
+    "study/106s/row/200d73c07c61295edb8a@0bf5ccb97f10ccca7f38bb0c2654169781e7de51aee31a9731f4d740aed669b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "FQs are no longer considered first-line",
+          "sha256": "0476cf2c27f72e2f492760f2eaaa58cce00040db8038c13c0a61878d986363e8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 716",
+          "firstSix": "the catheter or increased pain it",
+          "sha256": "1e80faaa2d26e2c004d1c530fad5b9f365cf0b796be0f3506c8df1494a41f149"
+        }
+      ]
+    },
+    "study/106s/row/e7cf368a916aad735fbf@88f72dc11dae0f8880bd3b40104067e444a2c077064d309ba5a851e959a182a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Fosfomycin 3 g as a single",
+      "sha256": "560b6a9ac9ad7231e0a8085b35bbbadbb12ba25c6d117f8695705ed8959bcc23",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "Therefore current recommendations are to use",
+          "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Nitrofurantoin and fosfomycin should not be",
+          "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c"
+        }
+      ]
+    },
+    "study/106s/sentence/f7caa14e1644b664d523@f7caa14e1644b664d523255d2d1ae072c4129e30bf72cc8b6b07cd04cfa17c35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "These side effects include prolongation of",
+      "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "Nitrofurantoin is listed on the American",
+          "sha256": "a817c0b4c51b09626feded988a3c57ff3d90a08a161746c63ebb31c143acc3e4"
+        }
+      ]
+    },
+    "study/106s/row/e0849fa53ee0220d18d2@c4d783640a550b037ed682697ea78aef28dc5b74a2767e232c16c6727cc52644": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "ASB is broadly defined as the",
+      "sha256": "387ff194e724254957ccd580ea6cb70904ee656b24c12cbc2dce15a875515eff"
+    },
+    "study/106s/row/f53dee79c3fb3536c435@ede24b1682efb6bb0f59dbdb7faf55956ebb6a298d398cbf6f9b07f7661dbd65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+    },
+    "study/106s/row/25378703a55785cf85b8@40e3e0e38aee36f2042cf034b06f1a7621d111af7eb47add80854cbc3a8777b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "fFor patients with UTI without indwelling",
+      "sha256": "901f140f7fe976626607042d2d5694edca23e461699978d189e5eb0e02e6c157"
+    },
+    "study/106s/row/e0849fa53ee0220d18d2@a29e75d44c51c3273de3ba6f64d976f2a5a911895f7d36dcb11b554e982aaa9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Community-Dwelling Older Adults Presentation In older",
+      "sha256": "cbc7db9c44b3f5a3b482adae209af55cc444c14ba60b103bfdf4b8a7b43f7336",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1700",
+          "firstSix": "The signs and symptoms that usually",
+          "sha256": "03c1236e0108d18d96be09e20784a421cefb67ce442521fd9c91b683bfe654ad"
+        }
+      ]
+    },
+    "study/106s/row/4e0d3f6a167c92a291d3@9939ebf9e591b3ae9671ea75bbfa7c1ecc5fec9724990cd41a68919394f5c3cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "fFor patients with UTI without indwelling",
+      "sha256": "901f140f7fe976626607042d2d5694edca23e461699978d189e5eb0e02e6c157"
+    },
+    "study/106s/row/ed4fea4259092c568d5d@c74d26ed205af17009a01196a7012ac0de9a842aa7f1149ab21c56605622d7e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1092",
+      "firstSix": "Urine microscopy reveals pyuria in nearly",
+      "sha256": "53dd0acef801d5848ffd5b77465e0c6b91b0a38dca9bb4428d6103836be09352",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1699",
+          "firstSix": "Pyuria is generally defined by the",
+          "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8"
+        }
+      ]
+    },
+    "study/106s/row/39c93fe21660f0d60fdc@f6334bc84c345ffe73972c8f65f5dfe608abe1b6efc88c9909ea247b6c8a2e7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "On the other hand it is",
+      "sha256": "cbc6e9da9367a9c1ce9996290fcab50902ea44d8431208c280744b8c54201824"
+    },
+    "study/106s/row/3edf23e5fa7b6aad3e0d@eee8ae882626ac8abfa5947e5be0e805df29fe7984e5fee79f8472724e0936e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Nitrofurantoin and fosfomycin should not be",
+          "sha256": "27975dd9c8218a07704e9954885176a39a24dedf41f937803fea7a915a94d12c"
+        }
+      ]
+    },
+    "study/106s/row/8716df8527229ac694a3@8779600ef0fdba87f3c1d330e9b34d9c48defa58e594d25955c2749a6a361cc5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
+    },
+    "study/106s/row/ed4fea4259092c568d5d@c5b39795e103053024c1a655a0c398cd937f7052b57dcd71392b24a1437d3d99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Pyuria is generally defined by the",
+      "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1699",
+          "firstSix": "ASB is broadly defined as the",
+          "sha256": "387ff194e724254957ccd580ea6cb70904ee656b24c12cbc2dce15a875515eff"
+        }
+      ]
+    },
+    "study/106s/sentence/457db67630747346e71f@457db67630747346e71feb930159243b8fe031505b407c23e7cd64924f7ec30c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Presence of warning signs such as",
+      "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling urinary",
+          "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "If dipstick is negative negative to",
+          "sha256": "7e9b8cc01478edac14b56c18aaa996fea09b3acae537e45a82a6d92a9aa3a0cb"
+        }
+      ]
+    },
+    "study/106s/sentence/d6eb2043a8d105f81bdf@d6eb2043a8d105f81bdf700ab4165be2782d4b0ef22e8dd20a4251abef4fbcb4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "Complicated UTI 800 160 mg orally",
+          "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+        }
+      ]
+    },
+    "study/106s/row/45ec41ae1054c4f67b09@84513e4c0159239108e02da3b9e62f26de24a9258cdb460694145da39418e6c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "For example when treating complicated UTI",
+          "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Similarly if using any other oral",
+          "sha256": "9c59622bd0cbb1f3b58fa006db75005926fcb3be81c2a5fadfe300c2a219bdc8"
+        }
+      ]
+    },
+    "study/106s/row/4e0d3f6a167c92a291d3@b96dc113636be1b80308b40056ef0904d0adeac81be65ea68c639e6185c0085c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1700",
+      "firstSix": "A single catheterized urine specimen with",
+      "sha256": "ff21150f2a8435833faf8ce1d4ee72435f0865699cd9b638a6a325bc7492897c"
+    },
+    "study/106s/row/25378703a55785cf85b8@93221ce05a9f4515caf07f63a21a17503b1d101be2793ee80acd656d10d3d0e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1701",
+      "firstSix": "In older women Two consecutive clean-catch",
+      "sha256": "6bc63b1cde5ef33be6babd9e35f6c0748f7beadd98861b163be0f205d044c48b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1701",
+          "firstSix": "In older men One clean-catch midstream",
+          "sha256": "76d2def33e0382506b87460ac4902e0303e39f9d9619559eaf917e2f5a09a67a"
+        }
+      ]
+    },
+    "study/106s/row/a09d9b02e7c8bfb3ac7d@8d2fab51e3555b1dfd49b2e6c0af3e973e922802e2108deff9915ad113d59fdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Complicated UTI 800 160 mg orally",
+      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+          "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
+        }
+      ]
+    },
+    "study/106s/row/e7cf368a916aad735fbf@5126e85e60703a85f625c6ff8d9937be8936325d1064dda346ddfbed230e364e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Fosfomycin 3 g as a single",
+      "sha256": "560b6a9ac9ad7231e0a8085b35bbbadbb12ba25c6d117f8695705ed8959bcc23"
+    },
+    "study/106s/sentence/47dc55af51e8097c12bb@47dc55af51e8097c12bbd53fbce52458e6df179d0ab06138d84342772c464fba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents with an indwelling urinary",
+      "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+    },
+    "study/106s/sentence/25c26593a28737a6bbb1@25c26593a28737a6bbb18a19d5e6c166f4316252fe59ffb89b430c89f18c4a4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201"
+    },
+    "study/106s/row/45ec41ae1054c4f67b09@650ab1e5f7fc7dc8591cbfa3cb3334cf9940d8e5b232be6f721999d79c5e5d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "For acute simple cystitis the International",
+      "sha256": "a3cd65fcc4b0b36e8a57df8ce485b1bea0c4c2a838cdc2fe1b179e2132f14313",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1712",
+          "firstSix": "For example when treating complicated UTI",
+          "sha256": "c9a58dc14278b7a23b0fe8de8287de78aa55f2022cb525b75efc77620020907c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1711",
+          "firstSix": "Similarly if using any other oral",
+          "sha256": "9c59622bd0cbb1f3b58fa006db75005926fcb3be81c2a5fadfe300c2a219bdc8"
+        }
+      ]
+    },
+    "study/106s/sentence/4cf6b545a4607920297e@4cf6b545a4607920297e14e45916ab28a6315f576fadc5bd2e696394c0c7689a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling urinary",
+          "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+        }
+      ]
+    },
+    "study/106s/sentence/cf10074c313729ab2f5a@cf10074c313729ab2f5aa76a6d90af44b661c9be992783c3179a241f5c57cff2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents without an indwelling urinary",
+      "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201",
+      "conversions": [
+        {
+          "from": "100 °F",
+          "to": "37.8 °C"
+        },
+        {
+          "from": "+2.4 °F",
+          "to": "+1.3 °C"
+        }
+      ]
     }
   },
   "corrections": {
@@ -495853,8 +498513,8 @@
       "change": "ac39de95e0c64b845e1c124fb2ede5b25f94bbf927de10011ad266d6ac6bf618"
     },
     "study/106s": {
-      "issue": "lost-facts-2612/106s",
-      "change": "9bf925aa67a83663875165871cfa6a42f35826dde8bcec3d4b881f3dac1706e1"
+      "issue": "law-2612/s106/106s",
+      "change": "0c481962fc706a2831dfccd830265237cd518a7d544dba18e3b545e4291c566e"
     },
     "study/107s": {
       "issue": "lost-facts-2612/107s",
