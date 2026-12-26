@@ -164,7 +164,7 @@ def steps(page, url):
     cross=page.locator('#mcqViewport [data-cross]').nth(2)
     cross.wait_for()
     yield ('Answer a question',
-           'Tap the crossed circle to rule out a choice, and tap your answer. The top line tells you if you were right, and the explanation starts with the choice you made.',
+           'Tap the crossed circle to rule out a choice, and tap your answer. The top line tells you if you were right. The explanation then goes through the choices from A to D, with yours and the right one named. On a computer, press A to D or 1 to 4 to answer, and Enter to go on.',
            546, [cross])
 
     go('?chapter=bank&q=mcq-8eb8a18021db101dfe15cbd9')
@@ -334,7 +334,7 @@ def webp(png, crop_height, top, boxes):
 
 
 PAGE = '''<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="google" content="notranslate">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Learn how to study chapters, answer exam questions, review flashcards and back up your Hazzard Reader notebook.">
