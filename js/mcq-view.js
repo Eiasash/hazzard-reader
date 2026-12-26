@@ -1279,7 +1279,18 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const showExplanation=shown||savedArrival&&!arrivalMark.prompt;
       syncCompanionMetadata(shown?q:null);
       const resultClass=mockUnscored||!state.checked?'':correct?'correct':'wrong';
-      const resultMessage=mockUnscored?'Not scored':!state.checked?'Unanswered':correct?(questionScript({q:q.explanation}).lang==='he'?'נכון':'Right'):(questionScript({q:q.explanation}).lang==='he'?'שגוי. בחרת '+(letters[order.indexOf(state.selected)]||'')+', התשובה היא '+accepted.map(i=>letters[order.indexOf(i)]).join(', '):'Wrong. You chose '+(letters[order.indexOf(state.selected)]||'')+', the answer is '+accepted.map(i=>letters[order.indexOf(i)]).join(', '));
+      // Read the accepted letters in the order of the visible rows after shuffling.
+      function resultText(){
+        if(mockUnscored)return 'Not scored';
+        if(!state.checked)return 'Unanswered';
+        const he=questionScript({q:q.explanation}).lang==='he';
+        if(correct)return he?'נכון':'Right';
+        const choice=letters[order.indexOf(state.selected)]||'';
+        const right=order.flatMap((index,i)=>accepted.includes(index)?[letters[i]]:[]);
+        const label=he?(right.length>1?'התשובות הן':'התשובה היא'):(right.length>1?'the answers are':'the answer is');
+        return (he?'שגוי. בחרת':'Wrong. You chose')+'\u00a0'+choice+', '+label+'\u00a0'+right.join(', ');
+      }
+      const resultMessage=shown?resultText():'';
        const fixedSession=mockMode||directoryRun||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
        const numerator=(position+1).toLocaleString('en-GB'),denominator=list.length.toLocaleString('en-GB');
        const navigatorLabel=HazzardIcon('list')+'List'+(fixedSession?' · '+numerator+' / '+denominator:'');

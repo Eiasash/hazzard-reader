@@ -449,7 +449,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // Keep the displayed order of Hebrew option letters in an English sentence.
   // The rich text renderer may already have isolated the final letter with its period.
   function isolateAnswerLabels(p,text){
-    const list=text.match(/(?:^\s*Key note:\s*The key accepts |Accepted answers: |^Options shuffled\. Official paper order: answer )[א-י](?:,\s*[א-י])+(?=\.|$)/u);
+    const list=text.match(/(?:^\s*Key note:\s*The key accepts |Accepted answers: |the answers are\s|^Options shuffled\. Official paper order: answer )[א-י](?:,\s*[א-י])+(?=\.|$)/u);
     if(!list)return;
     // Keep the result sentence in one flex item so the letters wrap with their punctuation.
     if(p.matches('.mcq-result')&&!p.firstElementChild){
@@ -1436,6 +1436,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     if(verdict){
       const title=section.querySelector('.mcq-explanation-title');
       title.textContent=verdict.text;
+      isolateAnswerLabels(title,verdict.text);
       title.dir=section.lang==='he'?'rtl':'ltr';title.lang=section.lang;
       title.classList.add(verdict.correct?'correct':'wrong');
       title.insertAdjacentHTML('afterbegin',HazzardIcon(verdict.correct?'check':'close'));
