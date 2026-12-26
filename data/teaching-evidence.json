@@ -15285,12 +15285,6 @@
       "firstSix": "The risk is increased with concomitant",
       "sha256": "6d23ffa75f407c3cc847259e28ff26b885b5d6a0b089937e4d748159a5e6e838"
     },
-    "question/mcq-05456f388b60d0b72b35923e/option/0@002198cc245f2ebbf034798685ff77b98d3cd9d7217d9ece5c6fe44263a32fd4": {
-      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
-      "locator": "section: WARNING",
-      "firstSix": "Dosage decrease may be necessary when",
-      "sha256": "298284e18393714d47472d39ea1e552ee76c5284b03c1e1066e5c6f67c940d22"
-    },
     "question/mcq-05456f388b60d0b72b35923e/option/0@67ce824b038e01466bb21e76663d35035fd395661568bf0647c74830335f8c83": {
       "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
       "locator": "section: WARNING",
@@ -15315,12 +15309,6 @@
       "firstSix": "The risk is increased with concomitant",
       "sha256": "6d23ffa75f407c3cc847259e28ff26b885b5d6a0b089937e4d748159a5e6e838"
     },
-    "question/mcq-05456f388b60d0b72b35923e/option/2@cb92daf7a4d3c063fcf6f1ad2d0e2c2a7bb9743fe80e6d4771dea4a22726ad80": {
-      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "5.9 Serotonin Syndrome Risk Cases of",
-      "sha256": "d50b2ffed21389dc49e0c696a085f5ae274708888385c908c600d3bb478e2e46"
-    },
     "question/mcq-05456f388b60d0b72b35923e/option/3@8a0a0ac29ad1c5b6faf8bfa723d9ad817a66bf63644ae8fd3bd2065718539fed": {
       "source": "Hazzard 8e",
       "locator": "p. 1014",
@@ -15344,12 +15332,6 @@
       "locator": "section: WARNING",
       "firstSix": "Dosage decrease may be necessary when",
       "sha256": "298284e18393714d47472d39ea1e552ee76c5284b03c1e1066e5c6f67c940d22"
-    },
-    "question/mcq-05456f388b60d0b72b35923e/trap@8ad1a209bf5bbbe0678d2bad43720a490335a1d277f760c07cbf8e31565ae595": {
-      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt",
-      "locator": "section: WARNING",
-      "firstSix": "The risk is increased with concomitant",
-      "sha256": "6d23ffa75f407c3cc847259e28ff26b885b5d6a0b089937e4d748159a5e6e838"
     },
     "question/mcq-0555bb344e1fffd2ce927fff/key-note@8fdca87a4c603477d9617058eec9f10ce331c9ea5c2312f4253551acdc4fc284": {
       "firstSix": "Patients with HF on optimal GDMT",
@@ -32061,18 +32043,6 @@
       "firstSix": "Especially if symptoms remain mild it",
       "sha256": "7e12481db86dfb0dad617e0f3a2e27e15d189475ab72787aa5f85d9e9b6eaec0"
     },
-    "question/mcq-123a51b4e2d7eb28e0c34004/option/3@8ddf5b6b2c59b6b2af62ed44fac6cd03ed7f07691f43a50ac7b8d116a2e1ae3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Although it does not appear that",
-      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
-    },
-    "question/mcq-123a51b4e2d7eb28e0c34004/trap@b6f799fdd558aeffffdd1e6fdc11768aec99971403fb0c2e396f3eab2cb704d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Although it does not appear that",
-      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
-    },
     "question/mcq-125cbe852f9fa44d57dadc49/key-note@7e031a0ff0c39e231a7877441aabdac2750b8048bde8eb7d0e9de5c044f4ddb8": {
       "source": "Harrison 22e",
       "locator": "p. 2331",
@@ -33322,12 +33292,6 @@
       "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
     },
     "question/mcq-132cf18f1b0acaa5173922fa/option/0@4642c5e0c9fdbed86c8513faf9c1fd46d3cdb9a65df44e29ff9e4dfee2ecff9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1019",
-      "firstSix": "Medically complex or cognitively impaired patients",
-      "sha256": "0853a010163c1de1e3f6cfec09fd4fd7ebc15ee732dba7ed9d4c5473e8dd8a2f"
-    },
-    "question/mcq-132cf18f1b0acaa5173922fa/option/0@9efee6a7f31b9f60967f81cd9b825712d2ec847e1626eb735adf0627288f5762": {
       "source": "Hazzard 8e",
       "locator": "p. 1019",
       "firstSix": "Medically complex or cognitively impaired patients",
@@ -52277,12 +52241,6 @@
       "locator": "p. 1016",
       "firstSix": "If someone has had a single",
       "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33"
-    },
-    "question/mcq-2419e9bcce99015e8481ad2e/option/1@1f2e89ec6b6b240db9f1d3bae91b1ce8b4d72eeff556100ee5326c80277ab8ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1016",
-      "firstSix": "If withdrawal symptoms happen even with",
-      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
     },
     "question/mcq-2419e9bcce99015e8481ad2e/option/1@4b22c6bedbaf65cf74397a46edbd0c6f120b7369b4e078ea1313f4e92467301b": {
       "source": "Hazzard 8e",
@@ -97522,18 +97480,6 @@
       "firstSix": "Venlafaxine IR 37.5 25 50 225",
       "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
     },
-    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@058bc9e8afc15c1abf864768c1b89e6f375613a37779a87c0518e4aeebbacad3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 861",
-      "firstSix": "Factors that are useful in discriminating",
-      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7"
-    },
-    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@d72569cc7678031ea34b7705d9898b0dafe4c2cc1013ef76ac7035eea121a48c": {
-      "source": "subspecialty/2022_Q19_official_plate.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "תמונה 3 שאלה 19 ציון סופי",
-      "sha256": "8ec1ef48df6331e6de7e154ebd9c02266354ffe0c5e92bd49ea9d3c3745dea73"
-    },
     "question/mcq-4b2eecbd346cf984c3b9e3ed/option/1@3599332e42629c2079f03f8075ae0ba3d874c4fa7f5038110e24d1b13480b165": {
       "firstSix": "As depression is a potentially reversible",
       "locator": "p. 861",
@@ -104246,12 +104192,6 @@
       "firstSix": "The typical effects include sweating chills",
       "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd"
     },
-    "question/mcq-50ec9e1a09b76ec99af22266/option/0@d2d0eccce0378523f649c831ad1d96ab0f37d4a5767ad6d8a00750ef28b09868": {
-      "source": "Harrison 22e",
-      "locator": "p. 3517",
-      "firstSix": "NMS is characterized by the acute",
-      "sha256": "4c3fc582bc13dfdc1e53c0547afbe088f0854ef78c6f28762c50f61923380e43"
-    },
     "question/mcq-50ec9e1a09b76ec99af22266/option/1@5be0e60c0debe62fa9225f18bf68e657b6dd281956f0e039a1b32c7031a9bf34": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
@@ -104269,12 +104209,6 @@
       "locator": "p. 703",
       "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
       "sha256": "b54e217185ed9f77c0ae57cf0d7882870d2e878f95a674cfe5986debe2b7c60b"
-    },
-    "question/mcq-50ec9e1a09b76ec99af22266/option/3@403d9a481c228f9086cc59c74ec57d697fe6a4471a61ab329ed2f204fb942bc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "The typical effects include sweating chills",
-      "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd"
     },
     "question/mcq-50ec9e1a09b76ec99af22266/trap@23b7296dac1d7667917b396f2098c1a76ae1f4914936ccf844670b21f5a87d28": {
       "source": "Hazzard 8e",
@@ -177366,18 +177300,6 @@
       "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
       "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
     },
-    "question/mcq-8d11851067332e73d676c0a9/opening@36304c145ebf00dc32e9a55a1b9ea6947cb108878de64723cb0cfd7dd3b32c1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "question/mcq-8d11851067332e73d676c0a9/opening@9be09974cb4db044369ae8c349467cc91d1fb8650cf1fe422885a49caccae25e": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "57ב ג",
-      "sha256": "d32afc947a8187e92eddb75a8243a11e31bbef6ba4b2b1f83ac07422c27a58df"
-    },
     "question/mcq-8d11851067332e73d676c0a9/option/0@9db8da6c55b1fedd6cef27e9f5005981377f09aa376b887fe3ab7c312073ceba": {
       "source": "Hazzard 8e",
       "locator": "p. 1012",
@@ -177385,18 +177307,6 @@
       "sha256": "4694d4a7fee1465b71dffb02d8b3c8aadfb2f50de8e0b6a653fc62b615e1d846"
     },
     "question/mcq-8d11851067332e73d676c0a9/option/0@d4dc6f76b70c8627abdfaf812e1971c3e9981d08072960f22a70f81f2f4ca075": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "plus question 2 mood with symptoms",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
-    },
-    "question/mcq-8d11851067332e73d676c0a9/option/1@1466a4ed5f186d36cf77d89c39bbb97afa8d153f1c6bf1e38516da181ade7a2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "question/mcq-8d11851067332e73d676c0a9/option/1@52e2239b01b4b7375615a7981751879511d51552b558f12b252007aa00e41a28": {
       "source": "Hazzard 8e",
       "locator": "p. 1011",
       "firstSix": "plus question 2 mood with symptoms",
@@ -184165,18 +184075,6 @@
       "locator": "p. 988",
       "firstSix": "When it starts on the left",
       "sha256": "8752643672f547fdd0e5d047eb1b29f1d7c5d6615346a8144fd815d0a3e29405"
-    },
-    "question/mcq-92a6c079601ca0714a4342c5/opening@7afe47e196cd8e8b0f004469db49ef69640a234f8ad08951159f11c14c89c603": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1011",
-      "firstSix": "PHQ-9 Instructions for Use Using the",
-      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
-    },
-    "question/mcq-92a6c079601ca0714a4342c5/opening@eb754f7b585ad5ebaa715ace964371f299e6d314d775855a81942710be644f04": {
-      "source": "subspecialty/2024a_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "16ב ד",
-      "sha256": "0ad10e3a29c614c4c33cde0e8291c5f9fe7a021914595e78e91eb1cada8bbf82"
     },
     "question/mcq-92a6c079601ca0714a4342c5/option/0@12ce8fc2a5b71ee3f392958b5efbf93fdfad4d444acdceb01fb7a041d0b81483": {
       "source": "Hazzard 8e",
@@ -214473,12 +214371,6 @@
       "firstSix": "In this background the only settings",
       "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
     },
-    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/1@240f7a2a5bb6d98fa8e059fa789447b04bfd7ccf107804563ac31056b620e791": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Paroxetine CR 10 12.5 40 50",
-      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc"
-    },
     "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/2@dda7e748ba6465d299dff61785ce2dc9a53e03c579b72df6f5cfc67ad75f8164": {
       "source": "Hazzard 8e",
       "locator": "p. 1016",
@@ -235265,12 +235157,6 @@
       "firstSix": "Appreciating this point is especially important",
       "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
     },
-    "question/mcq-bdc70f6f36da28ebbe06ec78/option/0@1a0bde2e10e87f0c694a33e563e7b2f8af446f6a4f0f33481310d3dce392a9cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "Appreciating this point is especially important",
-      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
-    },
     "question/mcq-bdc70f6f36da28ebbe06ec78/option/1@0b33137722b637fd17e6b62b99c22343ebe5fb1abbd26b625422dc9df504a007": {
       "source": "Hazzard 8e",
       "locator": "p. 1014",
@@ -243670,12 +243556,6 @@
       "locator": "p. 1014",
       "firstSix": "It remains by far the most",
       "sha256": "e19d298401797561d7a38ef59fae23e37ac719b3f416e315fbd08677257cc71d"
-    },
-    "question/mcq-c58814aafe2a948f65c12bd7/option/0@83f54682fc50a914b79a9ea1a0bf69cc57210ac45ecd432b82fef37493229321": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "The average initial course involves three",
-      "sha256": "dde1f75afedfea0c6becc3fb84600b78ead50d2d1005375700436add53d1f41a"
     },
     "question/mcq-c58814aafe2a948f65c12bd7/option/1@b2afb85367db83282ad0663158c07fe171e605ba41f5a3b737cc4ba5c4c359ab": {
       "source": "Hazzard 8e",
@@ -304016,18 +303896,6 @@
       "firstSix": "At minimum this should entail evaluation",
       "sha256": "edcc9d3e504f61491035fb65dd5a7075784354d154f30e0f56b4842c17143526"
     },
-    "question/mcq-fa5101711f10f297a625ec0b/option/1@01da9aaa9ccc90814ccb4d950acf7728adf93674c00810f9686956ca735cc0cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Some patients may need to be",
-      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
-    },
-    "question/mcq-fa5101711f10f297a625ec0b/option/1@c915d880fe6656ab5cfc9b02228bc910513f77d68f51873ee3794bda06e20de1": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.16.12",
-      "firstSix": "Consider inpatient treatment for people with",
-      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
-    },
     "question/mcq-fa5101711f10f297a625ec0b/option/2@0a6ba3f79c7da6c624eeada9ba7d42ac5c5ec7691fb58842599bc356fec18d39": {
       "source": "Hazzard 8e",
       "locator": "p. 1008",
@@ -304051,18 +303919,6 @@
       "locator": "p. 1018",
       "firstSix": "This may involve contacting someone in",
       "sha256": "0a36d0265365fa581073af5146bd5890d72b15f99b710583abb27fa6c157980e"
-    },
-    "question/mcq-fa5101711f10f297a625ec0b/trap@0e51d96f62e2a65a61ed59e48e06deae10ab0c401da4a05a591cfc4d70bed1f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "Some patients may need to be",
-      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
-    },
-    "question/mcq-fa5101711f10f297a625ec0b/trap@7bd18aa6deb115074127ef29d69e2bbe00a77534ac0acfd55ebb95183ba8cc05": {
-      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
-      "locator": "section: 1.16.12",
-      "firstSix": "Consider inpatient treatment for people with",
-      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
     },
     "question/mcq-fa543b51c6508ed6e31669ab/opening@2157f9e6c440cebd4bde83ba512295c0fd226ffb78ca5c1065051337d56cc33a": {
       "source": "Harrison 22e",
@@ -488068,12 +487924,6 @@
       "firstSix": "plus question 2 mood with symptoms",
       "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
     },
-    "study/65s/row/7d5b6217667f8a791c87@7d5b6217667f8a791c87137647040c8c020676246a16074705871f4912301359": {
-      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
-      "locator": "section: Table 3.5.",
-      "firstSix": "Based on studies where sexual dysfunction",
-      "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
-    },
     "study/65s/sentence/d790a9a96548d0393a33@d790a9a96548d0393a33d04ec70c5b3b512ae669cf2af0649f9e33c6c6a6450d": {
       "source": "Hazzard 8e",
       "locator": "p. 1014",
@@ -488169,20 +488019,6 @@
           "locator": "p. 1011",
           "firstSix": "plus question 2 mood with symptoms",
           "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
-        }
-      ]
-    },
-    "study/65s/row/ce39a09844594c89e067@ce39a09844594c89e067a8bc674cd6b5bc6e49bf674313b7f55b31782e199946": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1653",
-      "firstSix": "Max dose 1800 mg daily 150",
-      "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1061",
-          "firstSix": "Avoid in patients with other serotonergic",
-          "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
         }
       ]
     },
@@ -489638,31 +489474,553 @@
         }
       ]
     },
-    "study/65s/row/93bb9ca0910565f9afa3@1d4a4f168974be24028b99b1d539f77f07f0ee295f5704b7ae75074b2f8c04c6": {
+    "study/65s/sentence/bac03cc9a0b11acd4012@bac03cc9a0b11acd4012f8af827e484d50a71be5a5fe79627c8bb2502fc2c024": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1013",
+      "firstSix": "Behavior Firearm Form Status AUDIT C",
+      "sha256": "627f9771a08cdc5e77129f67b72f0d697c09a88b2d2ca76bab51b165470b6a2c"
+    },
+    "question/mcq-d06be14df3b5c357b755243d/trap@034fcec000d2d9b6218c24c0641ec5c6d07491b70e7d46001cedc972c3bf02f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Slow up-titration may have benefits Older",
+      "sha256": "1153db525adebb3063d0293cef934266771b2b6984a2acb28f52e06f4541b7ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "Antidepressants treat major not minor depression",
+          "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
+        }
+      ]
+    },
+    "question/mcq-bdc70f6f36da28ebbe06ec78/option/0@a61e93d2f1b656690a486afe3495e91369dfe0a35eede961ba2928f7057c57e1": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.7.d. When and how Should Antidepressants be Switched?",
+      "firstSix": "At that point the decision should",
+      "sha256": "9ba8a58edc479d325a42b61a4ad122fb24bdffdbe857b7fbe84e369561806028"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/1@b8ced7f5e4dfbbffc2cc3b9786de78ccc2615ec13351f55a29dab62eb48aa114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Some patients may need to be",
+      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
+    },
+    "question/mcq-132cf18f1b0acaa5173922fa/option/0@94274f29b2676d14aca63de0a43625f79095c9c115c444ec19e854730f342331": {
+      "source": "Harrison 22e",
+      "locator": "p. 3668",
+      "firstSix": "Antidepressant medications are sometimes required for",
+      "sha256": "cb58afc9379cfdb228911daee4a82378cf62843cfccba7dc3211c18f3501edc3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3668",
+          "firstSix": "Recognizing a bipolar diathesis in an",
+          "sha256": "d6062bccbf36e2ef054c5c2de6efeea50fe2f84436a0a2513856889d552f0bda"
+        }
+      ]
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@4a748ae7c206c86ef109c01e87222e83ec82b74f2635a6f923b51ae14baa206a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Factors that are useful in discriminating",
+      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 861",
+          "firstSix": "As depression is a potentially reversible",
+          "sha256": "61e4b170d4aa7f7ff6e448bfb482e3393a789c5b4d3c55252f349d6648c080aa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Treating depression and anxiety may lead",
+          "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26"
+        }
+      ]
+    },
+    "question/mcq-80f153dd89506d38a83cdd6b/trap@2641e2adc20ee7dbf24c9adff022a38fe59309db6499f94b0ba7baa18965fab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "There is no standard dosage for",
+      "sha256": "380fd6eda26aed0fd7ef50f9a1dd26b6e92472093add0210110b61c10c778e69",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "Therefore the best dosage is not",
+          "sha256": "d3e6c1597e37c0e29e49fcf78b2f553f4b6cfc8f6cbfd880e4412bf2008fb52f"
+        }
+      ]
+    },
+    "question/mcq-123a51b4e2d7eb28e0c34004/trap@0e4c4626b7468f7def1a12acf7c49dd14ef09b37b71f0af910231d71466e4108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Although it does not appear that",
+      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
+    },
+    "question/mcq-123a51b4e2d7eb28e0c34004/option/3@2500f09b0e529006ed5c268cd52d91dd7a7e0df72932a33fb7e862fa40eee7f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Although it does not appear that",
+      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
+    },
+    "question/mcq-50ec9e1a09b76ec99af22266/option/0@54d698a61ce37a83a3c966c30aa8eeea58d2a9629a04ef11ab9bbde2daf0edef": {
+      "source": "Harrison 22e",
+      "locator": "p. 3517",
+      "firstSix": "NMS is characterized by the acute",
+      "sha256": "4c3fc582bc13dfdc1e53c0547afbe088f0854ef78c6f28762c50f61923380e43",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3517",
+          "firstSix": "Neuroleptic medications can also be associated",
+          "sha256": "e5be449c0ef84e0e3725545657ac5a09d493cbcc19e90a0a0825acc10551be89"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3517",
+          "firstSix": "NMS can also be precipitated by",
+          "sha256": "b2d2e26e6cb60fd1127213a7d16ebc08bacf996268323aa87a192797d41c9058"
+        }
+      ]
+    },
+    "question/mcq-2419e9bcce99015e8481ad2e/option/1@c15a9c5f3987e4350514c8df59c76bf25f3adf2e542953b66c60550147095def": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.21",
+      "firstSix": "If a person has more severe",
+      "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
+    },
+    "question/mcq-2419e9bcce99015e8481ad2e/key-note@e10b22da7f2d4af3b46647196a80a48dc55c509759061ab00b51ea9471c427df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "If withdrawal symptoms happen even with",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.21",
+          "firstSix": "If a person has more severe",
+          "sha256": "ba656b21b21e8dc3565dc0f67510af80a2d64d26ca45cb3ea161386243938d00"
+        }
+      ]
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/1@2cd9a25f4c4e6dd82024466d2394b02b23c16a7c50f5aa23d1a58a7bc634110d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "This may involve contacting someone in",
+      "sha256": "0a36d0265365fa581073af5146bd5890d72b15f99b710583abb27fa6c157980e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1018",
+          "firstSix": "Finding out if the patient has",
+          "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
+        }
+      ]
+    },
+    "question/mcq-8d11851067332e73d676c0a9/opening@cfbfc5e0844797a55d7537c1448ddbb1ce29436529e058e472cdc8ce8ccfbb4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Other Depressive Syndrome if 2a or",
+          "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488"
+        }
+      ]
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/1@b3863932cf8710073438736a74db622bc6d4bfd11a2d4b03d142cc10e1795401": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.14",
+      "firstSix": "Explain to people taking antidepressant medication",
+      "sha256": "bb8d8fa7a00e2f1e09e4d605eaf708849dc8ecca465a24a6110b2869afea850e"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/trap@1e2f5ee648525b90fc616f15f3bda54c7c288d28c2b5114e89be3fd61299f736": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Finding out if the patient has",
+      "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
+    },
+    "question/mcq-92a6c079601ca0714a4342c5/opening@6fcd49f8ec68a544d79ee21206e628c3d6845cba437ddd48fcc40f2235cf0e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Other Depressive Syndrome if 2a or",
+          "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488"
+        }
+      ]
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/trap@234f6307403e21f4745c65903a6c0676eebedef0bb4f95271f6235728f8843cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Some patients may need to be",
+      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.16.12",
+          "firstSix": "Consider inpatient treatment for people with",
+          "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+        }
+      ]
+    },
+    "question/mcq-50ec9e1a09b76ec99af22266/option/3@fe4f6bb12c033748b67a296416d0785879df0176d579e17bfade07deeeb1ae8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "The typical effects include sweating chills",
+      "sha256": "da67a4d7704826ddfbb4466db9b4a69b78119116b3ccf01b30345dd65242edfd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1016",
+          "firstSix": "and shock-like sensations",
+          "sha256": "fb4b3c6380e8d14388e2400473e3174a2c3680d1d5e65914f8b6d452a3c5c340"
+        }
+      ]
+    },
+    "question/mcq-c58814aafe2a948f65c12bd7/option/0@dd17753941036d902e01f25cc2ba033f34c6be4d4d0dd989eebcad3c7249c8a0": {
+      "source": "guidelines/APA-ECT-patients-families-current-page.html",
+      "locator": "section: What are the Steps Involved When Getting ECT?",
+      "firstSix": "An acute course often consists of",
+      "sha256": "ff0392a9654519460a4a3aa12022d5760334232cf7eaa03a07c5baa3fdb7128b",
+      "also": [
+        {
+          "source": "guidelines/APA-ECT-patients-families-current-page.html",
+          "locator": "section: What are the Steps Involved When Getting ECT?",
+          "firstSix": "ECT is typically given two or",
+          "sha256": "61b0a13b2febc33efe2f615d112825efdf744ab9750e7a22a4ac1fbb50627bc6"
+        }
+      ]
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/trap@2483be2a5afee1129af9477f1fc248d8b6b71ccd18f8f515d07297ec64d3c480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Some patients may need to be",
+      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4"
+    },
+    "question/mcq-80f153dd89506d38a83cdd6b/trap@1509802c99ad57d2d533b26323fb31fd30db287f6915485fddaf3db819ee2fbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 3666",
+      "firstSix": "Evaluate response after 6 weeks at",
+      "sha256": "6495e60a5e57a9070bf6b1ecf633e1300c00773ca255e139421d92a06b5d836e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3666",
+          "firstSix": "If inadequate response after maximal dose",
+          "sha256": "a649bcfe28a4f6322482318fa39b4129ad06ce62e826f69cfef03d6cbb98f089"
+        }
+      ]
+    },
+    "question/mcq-d06be14df3b5c357b755243d/trap@5b9e649ef8ec7bdc3b25bb78039c444a0f992d6f62947ed7a1def585077bf32a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "Slow up-titration may have benefits Older",
+          "sha256": "1153db525adebb3063d0293cef934266771b2b6984a2acb28f52e06f4541b7ac"
+        }
+      ]
+    },
+    "question/mcq-123a51b4e2d7eb28e0c34004/trap@ab1bf04604eb6eccafecdcaccfcd3b0b211f3076fca0ff6db13d43aa78beab14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Although it does not appear that",
+      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/1@fb711f2a481a756aaa490f3d7bbcc41ce97b2a81cc3086bc55b6c7a7f6f8be00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Some patients may need to be",
+      "sha256": "2204dcef09f5a0ef4a5104d2d135de2ceb71186e25b63ad67c180b0967ac6fa4",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.16.12",
+          "firstSix": "Consider inpatient treatment for people with",
+          "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+        }
+      ]
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/trap@052d7f7653778fa6ca81b98d70ac53bbef3ee8d780c81f668473a71a584f690a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Continued monitoring of the cognitive status",
+      "sha256": "808d48e9140e46e01087d8dac0e347e813126b691c5e32100ca6728ab89a13fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 861",
+          "firstSix": "Late-onset depression is also an independent",
+          "sha256": "df3cf2fe2aa9af5d01690b32c051f4eb25a70003828cc566bf29977aa63e7201"
+        }
+      ]
+    },
+    "question/mcq-e7a9b86ecadd6d67e6f524b1/option/2@13b5a20e48106e2f74904b3e5ec354fac152485f0e91306d955fed58dc0b4bb9": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 8.1.",
+      "firstSix": "While there is potential for long-term",
+      "sha256": "bb9c650069fe8d58d28fe04f7d0ec0125b744cf5e6fba476843dcc90b61042c6"
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/0@ba986300a1cf8a4a2b1789bf181b30611c7b06a1a47e7f60c4c66fdcbf577816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "Psychiatric research has shown that depression",
+      "sha256": "9b0d54e66d0632cb2a9d34770b51fc140ea29bd2e2bed6d4f030d9f5a359a69a"
+    },
+    "question/mcq-8d11851067332e73d676c0a9/option/1@cd3ee3050366b3d35f32e519ade6a0c7a86a1b2b35f0f554ef518350ac285f70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Other Depressive Syndrome if 2a or",
+          "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488"
+        }
+      ]
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/opening@61056809dd8eb532743c909991febc6bef6a2002680cc09d25fb7e93762348f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 861",
+      "firstSix": "Factors that are useful in discriminating",
+      "sha256": "cc47deeadb214c6d503d57e91a1fc21363d59dda2b3af4e73134928cae48e9b7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 861",
+          "firstSix": "As depression is a potentially reversible",
+          "sha256": "61e4b170d4aa7f7ff6e448bfb482e3393a789c5b4d3c55252f349d6648c080aa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Treating depression and anxiety may lead",
+          "sha256": "7fcaa156d0328834d62322d31521f7798acae0df7f13d490b89ae84d34ae9f26"
+        }
+      ]
+    },
+    "question/mcq-8d11851067332e73d676c0a9/option/1@0cc86c805bae70c06c5911714bf5b70cb14a9d72fc2224edd17024ce48c6fbb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37"
+    },
+    "question/mcq-8d11851067332e73d676c0a9/opening@7c827891897359b4ca3b73376bc174e3462847155bfd550bfb04216ce702292c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Other Depressive Syndrome if 2a or",
+          "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488"
+        }
+      ]
+    },
+    "question/mcq-92a6c079601ca0714a4342c5/opening@52722755d25f0c1441aee771d3f91812eb4a4979a459752f4b85d00766f5e1b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Other Depressive Syndrome if 2a or",
+          "sha256": "4bf749a2e4a8cc46485b0d872f00a4303b3674157f653af74cd4cd83a2617488"
+        }
+      ]
+    },
+    "question/mcq-b6f33164f0ecb1de363bd848/option/2@479c57c4e87b87f4c5f3492a14124278f369042cde5fe3fa85f22fecee7e0573": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1031",
+      "firstSix": "Write prescriptions for no more than",
+      "sha256": "c62905fcee73a63923ff4d92ab475e9ad08a7104c235be0e65017ada5e64254b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1031",
+          "firstSix": "Meet with the patient weekly at",
+          "sha256": "1c7badbde687d950ef15615cb3d6dd685b7500feba213c20748cac9b1505f135"
+        }
+      ]
+    },
+    "question/mcq-123a51b4e2d7eb28e0c34004/option/3@560607281b21fd55f01d853a17fb54c13eb72376d923bc2e1e03b37b5d804809": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Although it does not appear that",
+      "sha256": "783e0ada9798e4241e37e99d8f488c598e4994a108cf8c61bedd8f2cdeac45f9"
+    },
+    "question/mcq-05456f388b60d0b72b35923e/option/2@8ff41d0b58d9fd2d62ec914162ec375ed109b5bd8eb907a88f8e4ccfe082a476": {
       "source": "Hazzard 8e",
       "locator": "p. 1653",
       "firstSix": "Max dose 1800 mg daily 150",
       "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd",
       "also": [
         {
-          "source": "Hazzard 8e",
-          "locator": "p. 1061",
-          "firstSix": "Avoid in patients with other serotonergic",
-          "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
-        },
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 18",
-          "firstSix": "טיפול ב Venlafaxine בשילוב עםTramadol יכול",
-          "sha256": "f78f8ab316b86d73502187baa271043a77556ed8bb4d26d2a0a254445ad2062e"
+          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "The risk is increased with concomitant",
+          "sha256": "5ec6f55285ba823fb7885d5ba27c7220d6c46b4c84824c332c7b8ebe64d8e174"
         }
       ]
     },
-    "study/65s/sentence/bac03cc9a0b11acd4012@bac03cc9a0b11acd4012f8af827e484d50a71be5a5fe79627c8bb2502fc2c024": {
+    "question/mcq-50ec9e1a09b76ec99af22266/option/0@0752cef087b309127e96d55ffce7327d47e4ce2bdad4516bf5c6f32e1ae43cf9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3517",
+      "firstSix": "Drugs that have serotonin-like activity tryptophan",
+      "sha256": "37525f360135e56c725c541d9dcf5d6a2a262fbcc3e6f826da9d9e6f5b45711c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3517",
+          "firstSix": "Myoclonus is often a prominent feature",
+          "sha256": "0c70c0414f628b79e4699735b9bd1a7b2478929e6eac3def4f427e1396340543"
+        }
+      ]
+    },
+    "study/65s/row/5d30ae3bf6ea88e9d14a@5d30ae3bf6ea88e9d14a8c012af9e6e9625576618308fd7739f7ddc24cd41957": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Table 3.5.",
+      "firstSix": "Based on studies where sexual dysfunction",
+      "sha256": "a571ac0c587b663e7f7b304a64d0d9624a92c8fdb1e721d3f6a721ba69ad9775"
+    },
+    "question/mcq-2419e9bcce99015e8481ad2e/option/1@be7f4e4a146d2afa5338832a79c825471d37db63dddc18657c9792e729422be3": {
       "source": "Hazzard 8e",
-      "locator": "p. 1013",
-      "firstSix": "Behavior Firearm Form Status AUDIT C",
-      "sha256": "627f9771a08cdc5e77129f67b72f0d697c09a88b2d2ca76bab51b165470b6a2c"
+      "locator": "p. 1016",
+      "firstSix": "The time frames are not exact",
+      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf"
+    },
+    "question/mcq-123a51b4e2d7eb28e0c34004/current-practice@d3eeb1ffa9f24793edf76df8cfa70b8fcc3b6b9d5f1fba8851ece02c7babdb2f": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.5.2",
+      "firstSix": "Discuss treatment options with people with",
+      "sha256": "e5e0e70ad1a9aa12da1a9b6270651bb0e1aa68d83203eb7053d283b8cf716580",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: Less severe depression",
+          "firstSix": "Less severe depression encompasses subthreshold and",
+          "sha256": "682c58939d76b9dc8f21b8e8a3b76a18c730e3fdae65bdcb17f8238ff77eec40"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: Table 1",
+          "firstSix": "Group exercise A group physical activity",
+          "sha256": "b04dd09fba675442aacf72a3288bc1ad572cec250409a7d012d7fc0b4cb1ca93"
+        }
+      ]
+    },
+    "question/mcq-bdc70f6f36da28ebbe06ec78/option/0@9b9b4d24c0c9e6c1ec09403a03be40ac3390b906c2308bd51e96e17972cc321c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1014",
+      "firstSix": "Appreciating this point is especially important",
+      "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
+    },
+    "question/mcq-4b2eecbd346cf984c3b9e3ed/option/1@d72569cc7678031ea34b7705d9898b0dafe4c2cc1013ef76ac7035eea121a48c": {
+      "source": "subspecialty/2022_Q19_official_plate.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "תמונה 3 שאלה 19 ציון סופי",
+      "sha256": "8ec1ef48df6331e6de7e154ebd9c02266354ffe0c5e92bd49ea9d3c3745dea73"
+    },
+    "question/mcq-05456f388b60d0b72b35923e/option/0@c0e97c8385213e85c94759396b09e24561b75eb613e3fcb826fd0158dcdc8b9d": {
+      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "Dosage decrease may be necessary when",
+      "sha256": "298284e18393714d47472d39ea1e552ee76c5284b03c1e1066e5c6f67c940d22"
+    },
+    "study/65s/row/4608282444aacd6e4be7@605d3c12d319451141eb810c733f2febb6ae7730ffbc4815a68d228ebf6378df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1653",
+          "firstSix": "Max dose 1800 mg daily 150",
+          "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd"
+        },
+        {
+          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "The risk is increased with concomitant",
+          "sha256": "5ec6f55285ba823fb7885d5ba27c7220d6c46b4c84824c332c7b8ebe64d8e174"
+        }
+      ]
+    },
+    "study/65s/row/e3171c2230eb3927a29f@e3171c2230eb3927a29f69b09ceadee118495d719b9d2af2a0f02d962de6d742": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1653",
+          "firstSix": "Max dose 1800 mg daily 150",
+          "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd"
+        },
+        {
+          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "The risk is increased with concomitant",
+          "sha256": "5ec6f55285ba823fb7885d5ba27c7220d6c46b4c84824c332c7b8ebe64d8e174"
+        }
+      ]
+    },
+    "question/mcq-05456f388b60d0b72b35923e/option/0@c9224e55c87653ebca5c4ee507d1e96b963613e52b408b4d475c7a95f80a4e35": {
+      "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+      "locator": "section: WARNING",
+      "firstSix": "The risk is increased with concomitant",
+      "sha256": "5ec6f55285ba823fb7885d5ba27c7220d6c46b4c84824c332c7b8ebe64d8e174"
+    },
+    "question/mcq-05456f388b60d0b72b35923e/trap@da29988163f6bd55ad52159092f111ed9750e6db160831ee4a52a612e508d4f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1653",
+      "firstSix": "Max dose 1800 mg daily 150",
+      "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Remeron-mirtazapine-Organon-2025-openFDA.txt",
+          "locator": "section: WARNING",
+          "firstSix": "The risk is increased with concomitant",
+          "sha256": "5ec6f55285ba823fb7885d5ba27c7220d6c46b4c84824c332c7b8ebe64d8e174"
+        }
+      ]
+    },
+    "question/mcq-ac8e5de5cb0fd4c6ba85f75e/option/1@b53eaa779aafa10bd83c775d88d48eea00fd810a231724de3a7ee2fea3613873": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.14",
+      "firstSix": "Explain to people taking antidepressant medication",
+      "sha256": "bb8d8fa7a00e2f1e09e4d605eaf708849dc8ecca465a24a6110b2869afea850e",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.4.18",
+          "firstSix": "When reducing a person's dose of",
+          "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+        }
+      ]
     }
   },
   "corrections": {
@@ -492863,8 +493221,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-05456f388b60d0b72b35923e": {
-      "change": "7f2dd17bdbead3f9aaab8963c43b851ee36703640cfa76e2c0df82a32d2e64c8",
-      "issue": "EX003"
+      "issue": "t2-2612/s65/mcq-05456f388b60d0b72b35923e",
+      "change": "0c8d5bec7a5150e9f1509b9016139bdf1982fba12ea3d229676c1f1ae9ffcd1a"
     },
     "question/mcq-0555bb344e1fffd2ce927fff": {
       "issue": "agyaudit-v862-part1-1",
@@ -494371,8 +494729,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-123a51b4e2d7eb28e0c34004": {
-      "issue": "explanation-contrast",
-      "change": "4a86db583c9d9b79ef893862d3b2885b724320eddd2e58c1a09146df313a93e3"
+      "issue": "t2-2612/s65/mcq-123a51b4e2d7eb28e0c34004",
+      "change": "759c082417e4fefa10e5675d8262d7f389cb0e5a42c232ff3db3a27d168da8ad"
     },
     "question/mcq-124040914d2712ac47b96f03": {
       "issue": "parked-unchecked-16.12.2026",
@@ -494487,8 +494845,8 @@
       "change": "a92ca48968722d56bb1479f16686a3dcfd3494f9f0c47f36cd1f55f83121875b"
     },
     "question/mcq-132cf18f1b0acaa5173922fa": {
-      "change": "d1e734a7dd91269b78342d0ec4f853228c2c1f62b0c0ef51d743ad8b2a13bd2d",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s65/mcq-132cf18f1b0acaa5173922fa",
+      "change": "82d39e0ff05beed3eecf0a8a240d1bc25b95967c8981d44ea0642922aec8ac9d"
     },
     "question/mcq-1331fd07f1fc13df98d19946": {
       "change": "efbfa7de8adf1a576bc123c842dc68bdb35e022848ae47c44c301a00b546ad85",
@@ -496307,8 +496665,8 @@
       "issue": "fix-agy-2412/mcq-2419bd5ba0b534032b695c72"
     },
     "question/mcq-2419e9bcce99015e8481ad2e": {
-      "issue": "lost-facts-2612/mcq-2419e9bcce99015e8481ad2e",
-      "change": "58c2cdf5dec9f4ab07c811c01a6e99c946577480addef19bf5c6db39911b5456"
+      "issue": "t2-2612/s65/mcq-2419e9bcce99015e8481ad2e",
+      "change": "0e308759f87fe3d361cc0bbbc0aa4fb1179f243bd6b7b872c00a8ff839a3fa8e"
     },
     "question/mcq-241c1cb19b4b6b6c654dd8ed": {
       "issue": "explanation-contrast",
@@ -500535,8 +500893,8 @@
       "change": "f65f5fda53fbcc4b6d150f88ae68b97677f716d1478b773c17d1b89abc2d6f1c"
     },
     "question/mcq-4b2eecbd346cf984c3b9e3ed": {
-      "issue": "C43",
-      "change": "a91d259c07cec09a10538de53d247e79b5dab2958a53da2158dfffd2b1affc38"
+      "issue": "t2-2612/s65/mcq-4b2eecbd346cf984c3b9e3ed",
+      "change": "85e1c4a871d1342c0eb9dcd3eaca96dae509d692630c145c70accc32b80db52b"
     },
     "question/mcq-4b355a2a4e2a3664bc72e956": {
       "issue": "lane-A/over-coverage-later",
@@ -501159,8 +501517,8 @@
       "change": "023d3c713cb090322275bc064468a3d48a53324239eb546a551a63bd8c44f75c"
     },
     "question/mcq-50ec9e1a09b76ec99af22266": {
-      "issue": "lost-facts-2612/mcq-50ec9e1a09b76ec99af22266",
-      "change": "4ac3b9e26667954f12bcaa83dce6e10c364f326f1b02c8050328d94bbc44d745"
+      "issue": "t2-2612/s65/mcq-50ec9e1a09b76ec99af22266",
+      "change": "3fddd3b1a5158ab61e8043e118495aa4a9e89f838179ab6aa7bff3011fa14100"
     },
     "question/mcq-50eca0edbdce850bb2db3648": {
       "issue": "polypharmacy-over-coverage-mcq-50eca0edbdce850bb2db3648",
@@ -506431,8 +506789,8 @@
       "change": "4225f425646149d4e69ab5f357437c154c18f9f5bab489858962d82ca0951d7f"
     },
     "question/mcq-80f153dd89506d38a83cdd6b": {
-      "issue": "C40",
-      "change": "3cb11f518dd78a3c2174ed602262375483ea01ade29031e57ada0d40f81874c6"
+      "issue": "t2-2612/s65/mcq-80f153dd89506d38a83cdd6b",
+      "change": "cdecccd8392a9833e2902530e8c2fea16e532181b2d06fa5ca263e3446c12597"
     },
     "question/mcq-80f164b47a6cb8c4a9f846ca": {
       "issue": "parked-unchecked-16.12.2026",
@@ -507655,8 +508013,8 @@
       "change": "c4e6e35a302a83581cca2a06fb2382268a025f2cf2fb96448a04b961bd30eaaf"
     },
     "question/mcq-8d11851067332e73d676c0a9": {
-      "issue": "explanation-contrast",
-      "change": "ab58ca2f7ae0f22dc758aaf0cd86a75a260381a87efeb4b1a6ad107b4faaa9e3"
+      "issue": "t2-2612/s65/mcq-8d11851067332e73d676c0a9",
+      "change": "1e33127dcb1469c4f9b01a95ff47aac95fa55376960da5a6e16642aadaa9bf82"
     },
     "question/mcq-8d1a7850573270b81b628a40": {
       "issue": "explanation-contrast",
@@ -508275,8 +508633,8 @@
       "change": "8ef85c21719b49d9b5ef9d6d0a839a5910cc239187876913461f6a466aa90310"
     },
     "question/mcq-92a6c079601ca0714a4342c5": {
-      "issue": "lost-facts-2612/mcq-92a6c079601ca0714a4342c5",
-      "change": "cc982be31a93ec0c011f683fba278181b2b88ed0cdec6c5caf42ad23d2e4e223"
+      "issue": "t2-2612/s65/mcq-92a6c079601ca0714a4342c5",
+      "change": "e73ec76429417ea4db89ab62f206a082af344decc0445248866f837f5f757418"
     },
     "question/mcq-92c9326671fede2d66dc4660": {
       "issue": "explanation-contrast",
@@ -511059,8 +511417,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ac8e5de5cb0fd4c6ba85f75e": {
-      "issue": "explanation-contrast",
-      "change": "285a168b614e1d3a8fdfefac7972635da09296b77e33c199371b1aee731bba85"
+      "issue": "t2-2612/s65/mcq-ac8e5de5cb0fd4c6ba85f75e",
+      "change": "4bb8c0ef626274f7718150234a7165c575f029a2914fc29c74843205cff5a45e"
     },
     "question/mcq-ac91a63190f0d0d4bdba2a3f": {
       "issue": "lost-facts-2612/mcq-ac91a63190f0d0d4bdba2a3f",
@@ -512135,8 +512493,8 @@
       "change": "234c784bc2798b98de478c3199f51fe78b77dca678f26e6d07b6d404a6a787b8"
     },
     "question/mcq-b6f33164f0ecb1de363bd848": {
-      "issue": "explanation-contrast",
-      "change": "e4576d0eae9d642ede3df7a6baf4ed10ae0c34d8094f3bef27b0af5b67735f42"
+      "issue": "t2-2612/s65/mcq-b6f33164f0ecb1de363bd848",
+      "change": "41eb37e3c3b3b2e4f601dcd28e1d122991b985e17a9af721e36467fe56b0911f"
     },
     "question/mcq-b6f41cad8235bede4cb3d302": {
       "issue": "parked-unchecked-16.12.2026",
@@ -512899,8 +513257,8 @@
       "change": "e49d7e21b7250f5328521ab4b437b8ff196203f397b01256c2c0c3ef55d872db"
     },
     "question/mcq-bdc70f6f36da28ebbe06ec78": {
-      "change": "68dc8d2e62444d4d1cf53d2853e67fcfdb080c17767a619e2d5ef4af78dee465",
-      "issue": "explanation-contrast"
+      "issue": "t2-2612/s65/mcq-bdc70f6f36da28ebbe06ec78",
+      "change": "bec43db22e443b1c47af569f0a83d9798c9223cd9f03c559a4dbb62ef208bba7"
     },
     "question/mcq-bdc90ebe3c1c31ceaf06284d": {
       "issue": "explanation-contrast",
@@ -513687,8 +514045,8 @@
       "change": "80c05f2f477aead77111b7bee93b26570886cae536120324062c297f41fb91e6"
     },
     "question/mcq-c58814aafe2a948f65c12bd7": {
-      "issue": "explanation-contrast",
-      "change": "976bd942b9dfbce7df654ae5db2447392be80fe154f0d0f52d61be79030b482a"
+      "issue": "t2-2612/s65/mcq-c58814aafe2a948f65c12bd7",
+      "change": "354bd5b52420960f19fe1c3c15cf98b9fad9c60c24998d6a772e12f91ecdc238"
     },
     "question/mcq-c5a00bbe977c93453b987289": {
       "issue": "lost-facts-2612/mcq-c5a00bbe977c93453b987289",
@@ -514743,8 +515101,8 @@
       "change": "824838e68bbef62cc3b58fc59d22939ac6885ddc60ec9a47e6432e234cfc9c39"
     },
     "question/mcq-d06be14df3b5c357b755243d": {
-      "issue": "official-explanation",
-      "change": "8391f63211743bb4ee4d3ed9143154bfe0dcbf7239728167f0a34738c20a55a9"
+      "issue": "t2-2612/s65/mcq-d06be14df3b5c357b755243d",
+      "change": "e93515b2d70b1b9260e73292ca91971c059fac510ce3146ae545fc694cb1923a"
     },
     "question/mcq-d06e285df0048bcdb6e98522": {
       "issue": "explanation-contrast",
@@ -517279,8 +517637,8 @@
       "change": "cdd58fbd66296c9b1c4c083368278e2f3584eaf32d7fd06b5f70fa77e9165f2b"
     },
     "question/mcq-e7a9b86ecadd6d67e6f524b1": {
-      "issue": "official-explanation",
-      "change": "e93f1065cd2767d8214e08a0c67d25a95d217e59ef3e80c5ab27f607c9119280"
+      "issue": "t2-2612/s65/mcq-e7a9b86ecadd6d67e6f524b1",
+      "change": "9d765adfa6afbe28e95c4e6d90227d84c6fb721ef5cdeadfa98bfe087ad21113"
     },
     "question/mcq-e7ac8258c9ea03300adec483": {
       "issue": "lane-A/over-coverage-infections",
@@ -519287,8 +519645,8 @@
       "change": "bacd2add269d50db5c8a77bda60efeb439d2905c919a0a4d83b77b5df72f2a9e"
     },
     "question/mcq-fa5101711f10f297a625ec0b": {
-      "change": "53747c9b7b2e67c4c129318dda64095adaf9f977922867cd4d1f182d0d1ceb00",
-      "issue": "CL039"
+      "issue": "t2-2612/s65/mcq-fa5101711f10f297a625ec0b",
+      "change": "9e4f405407ac798c0d1c5f1ff42b47d1e29f12c143dbeb3aa44a3ce5e21dcf02"
     },
     "question/mcq-fa543b51c6508ed6e31669ab": {
       "issue": "explain-2612",
@@ -526151,8 +526509,8 @@
       "change": "139b32329dc8f89acf36c28a4209df11b64cc461d10c07da0a658b1f72b73d9d"
     },
     "study/65s": {
-      "issue": "law-2612/s65/65s",
-      "change": "a235650a66a5d502fcf0349b7b08162eccdc74c34fe948b795d94d0e39007f18"
+      "issue": "t2-2612/s65/65s",
+      "change": "3623b6ee1e721690ba51e4ef4275c8ec749166c85ecd64f5384d360cd5885edf"
     },
     "study/66s": {
       "issue": "lost-facts-2612/66s",
