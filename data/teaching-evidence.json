@@ -11691,12 +11691,6 @@
       "firstSix": "as generic 2.5 5.0 mg tid",
       "sha256": "11b125f5279869986e68b73b100d47dc3e5c26e0d08d840ed4fd41ae92270b8f"
     },
-    "question/mcq-01cdc59c55369cf2a42ea5c5/trap@b10eea487ae63bac3a3b167b78d006d7d5f74b9422a3fe6b369465d2d77a3808": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
     "question/mcq-01e5bcbd23cbdd830e31b724/opening@54605c4412d5acf5013e5b9d44941894cc6ebb9e6532f2a57a079115c712aa5e": {
       "source": "Hazzard 8e",
       "locator": "p. 1610",
@@ -69616,18 +69610,6 @@
       "firstSix": "5α-Reductase Inhibitors The 5αRIs finasteride and",
       "sha256": "c02003514afc247cde22a42778ebf11dc0bd22937f97a9bfdfd464d8d1f79985"
     },
-    "question/mcq-3452f8f6cfd764cc9e8162f6/option/0@676125455940dc41e264d015a4392f20ca61367c67892d49ccfc8f1ff3166e89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 557",
-      "firstSix": "The trophic androgen for prostate growth",
-      "sha256": "ffb9af9c2e08896979cf6908b8bcd3bcb83e37a8080a0968113a4bede9cc1c03"
-    },
-    "question/mcq-3452f8f6cfd764cc9e8162f6/option/0@95bf9426b1e381a4dab5944037a6531330c4dec5e62471647c3cd40a5d943e0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 557",
-      "firstSix": "The trophic androgen for prostate growth",
-      "sha256": "ffb9af9c2e08896979cf6908b8bcd3bcb83e37a8080a0968113a4bede9cc1c03"
-    },
     "question/mcq-3452f8f6cfd764cc9e8162f6/option/1@7b14035f66c29969cf677d7219458658111eae44c164ec53432215c91135529f": {
       "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
       "locator": "p. 713",
@@ -85762,18 +85744,6 @@
       "firstSix": "To assess for voiding dysfunction or",
       "sha256": "3b59a9fc2033c5a2b36b86060ae714ce4862c1b08e39472c275858b300b3ee57"
     },
-    "question/mcq-426f4be5da0b79e0f434eeba/option/0@885378a284c278345473e4a379b7e99c690787b08b3fbcb7db625b6c3b8d9f29": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "If a patient has a history",
-      "sha256": "0de0e18137d5c49fc11d634408bfad39098f72c693a3ab943bf1a743dbdc7ca4"
-    },
-    "question/mcq-426f4be5da0b79e0f434eeba/option/1@605470d6e357bd559f85a7fc7149bc91d9b53aac6342a1e789e2ebb54cee2149": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "Expert Opinion The Panel recommends that",
-      "sha256": "5e90f5bfc6887efa4388b8d0a92a800bd58f9a51fd1ba0a3f9aced740301aa93"
-    },
     "question/mcq-426f4be5da0b79e0f434eeba/option/2@49a5a97a38ebf0c55165003933cb9564cf4da63a11053147951c53bdae011425": {
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
       "locator": "PDF p. 28",
@@ -85785,12 +85755,6 @@
       "locator": "p. 705",
       "firstSix": "Bladder diary records such as the",
       "sha256": "21da36e14dad382c1ea732f2226ba3a7c42fce89b38d757a18cd517c4d3e30c6"
-    },
-    "question/mcq-426f4be5da0b79e0f434eeba/option/3@0d3194fcb9eb77583ca7045bb42eeb4d40085a7c04deef65dcc3906ff7f88e25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 714",
-      "firstSix": "Bladder relaxants may rarely precipitate urinary",
-      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
     },
     "question/mcq-426f4be5da0b79e0f434eeba/trap@4578f9a4510bb2d287d4a27e9a40dc6a9b889bffdbcfb03d48dfbdd92f3ed53e": {
       "source": "Hazzard 8e",
@@ -115724,18 +115688,6 @@
       "firstSix": "Patients with nocturia or nocturnal incontinence",
       "sha256": "5bd26c42b3787c5fa628f68bd08696e57fbcc3fcd585f2d3121aa5f5bcb0243e"
     },
-    "question/mcq-5b275bc867b8a347d10f1fe4/option/0@10b5f9f1026cd203c03be5515d62a6a0944d0c158a141875479d69a13da98a4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 705",
-      "firstSix": "condition and/or hospitalization the potentially reversible",
-      "sha256": "2acf10bedecfc14848d6272b11cee30d556830402775fc61ecc0cda0af1d10c1"
-    },
-    "question/mcq-5b275bc867b8a347d10f1fe4/option/0@9b9467c4808b713692b51754ab6fb64b02d5c746653ec75e8195440c59c9abdf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 705",
-      "firstSix": "condition and/or hospitalization the potentially reversible",
-      "sha256": "2acf10bedecfc14848d6272b11cee30d556830402775fc61ecc0cda0af1d10c1"
-    },
     "question/mcq-5b275bc867b8a347d10f1fe4/option/1@efd02d5ce555aec01e044a412fa2fd5ece6680c8de879d5d41fdbc2911570c10": {
       "source": "Hazzard 8e",
       "locator": "p. 705",
@@ -123799,12 +123751,6 @@
       "locator": "p. 711",
       "firstSix": "Prompted voiding is a behavioral protocol",
       "sha256": "0967aeb6d0ef8e610633e0a580a0370fb1b42c124477bc87c4c8e2e368fcf229"
-    },
-    "question/mcq-61c8511a2a9924fa6177eb13/option/0@7d8dd07ab9a53d6a35acbf8f6a54acff9824def8865324012b65c4dae328329a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "Scheduled toileting involves assisting the patient",
-      "sha256": "be6267ab318373a0bfd3dd22746f2af00f0f9a61cdf451d7cd36204a8d95722c"
     },
     "question/mcq-61c8511a2a9924fa6177eb13/option/1@215b9103c7bc30b3df3e1f5fdfa656bde096c5aeb1e8bfba9852f12728e4d4fe": {
       "source": "Hazzard 8e",
@@ -156107,12 +156053,6 @@
       "firstSix": "The symptoms of stress incontinence are",
       "sha256": "5f90db986e6c426a60733bd1659685aa9594eb9b747c8583d69acee6921a2d77"
     },
-    "question/mcq-7c2dad0adf8d1917ff506524/option/2@03059c6388310e4eaaeabb480a31129a761a0721d354193ea2c650d979420e0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 703",
-      "firstSix": "A high PVR can result from",
-      "sha256": "cc42c5a4b570afc0044ffe623f47d846d6d486f10fdb7803a0a1fcf17101a61b"
-    },
     "question/mcq-7c2dad0adf8d1917ff506524/option/3@8af2b82d3494fb6ff6b63ef8a26c852649d25e89a22205f726680d2c1347fdbc": {
       "source": "Hazzard 8e",
       "locator": "p. 704",
@@ -156431,12 +156371,6 @@
       "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328",
       "source": "Hazzard 8e"
     },
-    "question/mcq-7c7246cbe128d6b450a2a858/option/2@c5256b200534cfc4a8e07485633f86e4c65417d02145ed765fba655e10f41d71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 700",
-      "firstSix": "Sympathetic tone closes the bladder neck",
-      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
-    },
     "question/mcq-7c7246cbe128d6b450a2a858/option/3@318b5b7a32b19e773af7c741187c1e5d2570e27e5a788ba2c7502efc2bd394be": {
       "firstSix": "The brain stem facilitates urination and",
       "locator": "p. 699",
@@ -156448,18 +156382,6 @@
       "locator": "p. 699",
       "sha256": "bce31935017208f9c4affbab78c54bdf431bfcc6e6c8469c91fb493c482d3e6e",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-7c7246cbe128d6b450a2a858/trap@1c66d302082f90b01ea46e6e8956665fcb1f30e1cb56e292a50b0ea7658a70c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 703",
-      "firstSix": "Urgency incontinence is most often but",
-      "sha256": "27c0a7ee45647e29e8079461f667eb2f355a88339ab41b828d8667e7e1c13784"
-    },
-    "question/mcq-7c7246cbe128d6b450a2a858/trap@6064a148e8e4e5743607d6c63fae20485f6dc8f994aae17a03de5172330308a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 703",
-      "firstSix": "Urgency incontinence is most often but",
-      "sha256": "27c0a7ee45647e29e8079461f667eb2f355a88339ab41b828d8667e7e1c13784"
     },
     "question/mcq-7c772cf687bd9546bc0448a3/opening@761d973e7d9b7ed99d4f880e61b5ba5e6dd7b4d85ca2dff2186430499cc98ef7": {
       "source": "Hazzard 8e",
@@ -160187,24 +160109,6 @@
       "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
       "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
     },
-    "question/mcq-7fdc07afc2be6fd590641b66/opening@4714077da4bc38ace850881b2991bdcca70892509a910b6f4e034321986097c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 701",
-      "firstSix": "Involuntary bladder contractions are found in",
-      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
-    },
-    "question/mcq-7fdc07afc2be6fd590641b66/opening@d2e68a778c66f5d0e1d4c55c56d0fbe1bca20e96cf483374f890438d922fbcca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 701",
-      "firstSix": "Involuntary bladder contractions are found in",
-      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
-    },
-    "question/mcq-7fdc07afc2be6fd590641b66/option/0@b754515a67677cfa89661f1b34f8e2398cde5ebbd704b0f491d884b6dc9e9dcf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 701",
-      "firstSix": "Involuntary bladder contractions are found in",
-      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
-    },
     "question/mcq-7fdc07afc2be6fd590641b66/option/1@57b49347f0840a192ffede6599003e7e79e913a7d58509e2c3060e2dbaa0b913": {
       "firstSix": "A high PVR can result from",
       "locator": "p. 703",
@@ -160234,12 +160138,6 @@
       "locator": "p. 703",
       "firstSix": "Among women it is most often",
       "sha256": "197f139d4ae14058f5e4c47956a4e50cc181ed857dbb483f854da51e7f74471a"
-    },
-    "question/mcq-7fdc07afc2be6fd590641b66/trap@9a6695ffd3541df3df9529745acb9e0d706486cb8fa9e0eb6e699d569b0ab906": {
-      "source": "Hazzard 8e",
-      "locator": "p. 701",
-      "firstSix": "While prior childbirths either via vaginal",
-      "sha256": "4765de0e4cfe2577f7abab37c2f0bb40845159779f8758e2924e416deba28c91"
     },
     "question/mcq-7ff5e87e900c75388d3c70d9/opening@54b2d9cc0f04c0e1d8de97aa020d3722270bde89b9f4f9745dfe147208c05219": {
       "source": "Hazzard 8e",
@@ -176232,78 +176130,6 @@
       "firstSix": "Both 0.03 and 0.08 topical capsaicin",
       "sha256": "e879ae65c8e0d872376c967c5dbf4c232def47d3545d7ccb9716dba747e1e408"
     },
-    "question/mcq-8e209a121eb90b127a3a3025/opening@25997d4148f630857240ee6cee3a0ae7f6a338c745bb93d2b7ee7f437fb3a822": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
-      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/opening@eeae551edbe41dbb7e61d8a7c52a28becc9af8b558caf1eb0821b1a49a6a50bd": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/0@ae2e84a56d82ae5c163086672c80daf848980898dbb32853391e344afbff3f84": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
-      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/0@eb9b1ed1080b498ec491da5ecb52e7f4af8b87ed95742663a86f82f652026c73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 714",
-      "firstSix": "Beta-3agonists could potentially lead to elevated",
-      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/1@a82f9100ac46b26ed5fb9b5ed9628015e171f7d50d29a56e074f7f7b40dddbfe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
-      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/1@bf61c38fd6be341903ea6acb2449ccf6b299e63c72fc9b04b4656dccc757e025": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
-      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/2@5671eae8f92c136ca5b2f88d5e1e699c4a603c2c55dc85397bbb1b0ae88fecd9": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/2@b94b8c585d41a081a547a9cedbdfd689f4a1a3c2bfcdd97ab26b1e1bdccd16c1": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "Clinicians should discontinue oral medications in",
-      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/3@0f90c5fb1e54d76288fd57f77843098806371459a05074b67851e03d2a15e9eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
-      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/option/3@a7c40fd029fa0c0e0a817cc855923e148c0d2d9d51262362c8ad766bf810b38f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 714",
-      "firstSix": "Bladder relaxants may also be used",
-      "sha256": "5bf6585d9a331b8e0506b07f5f273e788f21d54a38369944133a973dbb6a935e"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/trap@9973135f860671d23c7070f41847004ca536eac1d828f4ee268f43ccbaae92e1": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "The Panel recommends that if a",
-      "sha256": "bb9363f3cabea4cfb210ea0b9d396c7f0c213048c35976351378459c7697e7f8"
-    },
-    "question/mcq-8e209a121eb90b127a3a3025/trap@e5e42f090caae90a0c6e9019e49d830bb8f2c79305f0d961ef0a0be4e7137e47": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "The Panel recommends that if a",
-      "sha256": "bb9363f3cabea4cfb210ea0b9d396c7f0c213048c35976351378459c7697e7f8"
-    },
     "question/mcq-8e246efc229d1fc7fcf4b861/opening@60d44c2e4d8049ef5695e209576ed6d3e884bbed3426e28cdcefd44d31337796": {
       "source": "Hazzard 8e",
       "locator": "p. 1152",
@@ -177341,12 +177167,6 @@
       "locator": "p. 707",
       "firstSix": "PVR values of less than 100",
       "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@d65b4a033038c53bc9e5915b26dd391afd6a39ad75f3c432457628494a8f8f36": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "Clinical Principle Clinicians should prescribe antimuscarinic",
-      "sha256": "7681bcc93ba374774d5eb65a8d5c1783f01f7e78ca4e6ac1b7c85426e9e6de12"
     },
     "question/mcq-8ef998b3c87a0ca6df11d3e1/trap@5c5e3f72164c170d3642f7c7a4e46464ef059b53079bca1e72b0a6d27eb4df41": {
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
@@ -180054,12 +179874,6 @@
       "firstSix": "Intermittent catheterization can help in the",
       "sha256": "93ad396459c24ed7a3c6654647b012a77d4906bd7d5179ea626db8826bbe3c73"
     },
-    "question/mcq-91774f31cea353009ae41738/trap@b2d128a973988e1d060a6f4a92bdd03571a8fcc76253a2d72239a589c7d0e82e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 707",
-      "firstSix": "PVR values of less than 100",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
-    },
     "question/mcq-9193f825b16346613d312256/opening@90a6c0096b20ff8084614c2d20b4969c5e0b6fc40d02b0af7a43c40e7b6410dc": {
       "source": "Harrison 22e",
       "locator": "p. 281",
@@ -182015,18 +181829,6 @@
       "locator": "p. 711",
       "sha256": "9580682d8145332b8f12501028d526cdfafe436090783570bdfe759b84dae8db",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-93174381fd654b82b0cca672/option/2@88d8422350f29b4572218ab254f9d03c79f88d5d8eb4317b6e2e8e4f35d5f6a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 715",
-      "firstSix": "External catheters should be used only",
-      "sha256": "bd2977127334ada7510d2d06ad824b811a207b8003f11be24ba8266b87577b91"
-    },
-    "question/mcq-93174381fd654b82b0cca672/option/2@e204a2e230d97a1e34424ecc8d123813acfbf830d857876073ffa92a053fe945": {
-      "source": "Hazzard 8e",
-      "locator": "p. 715",
-      "firstSix": "Existing data suggest that patients with",
-      "sha256": "3f81e14b3587d2641869fa14725090c1610c1a8d8e302aa4fd1fb312b71d9a2f"
     },
     "question/mcq-93174381fd654b82b0cca672/option/3@3ece4f9fc35a84f5634ae928388dce831000459e4ec29af4e4b8fd7b3f5cbfdb": {
       "source": "Hazzard 8e",
@@ -205509,18 +205311,6 @@
       "locator": "p. 700",
       "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
       "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@3cb709fbba5336ad364d92ca63a4549d7dbf5207a04c86c67246397b8a9db63a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 700",
-      "firstSix": "During normal bladder filling afferent pathways",
-      "sha256": "a72df252a131e0f848aa005e93c4e6bf0a3b1553e14bac31302cb21974d2cc27"
-    },
-    "question/mcq-a77459f28aa5bea68b87e0b9/trap@74f4344af2767869b6f07a1219a52034a81861e2233a1c9e05d82e954adbea2a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 700",
-      "firstSix": "For bladder emptying sympathetic and somatic",
-      "sha256": "f3bd46e7606e28f496b14ec203d9148beb35026612bf025f178a07d6fbdfca46"
     },
     "question/mcq-a7798f290b31f35764fbf6d8/opening@0af590a623910a0a6aa7477b216abfa6d019bb94f285fbbb50cd39d2a0fc0d20": {
       "source": "Harrison 22e",
@@ -239931,12 +239721,6 @@
       "sha256": "11b125f5279869986e68b73b100d47dc3e5c26e0d08d840ed4fd41ae92270b8f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c5345b7ff1fe72dfb2afcbb8/trap@fd58372fc35a4374890cc2de760513a6673aa60faea5485bd98421e5ebe68c00": {
-      "source": "subspecialty/2024b_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
     "question/mcq-c537533f0494e7f51908936f/opening@ebe84669870d94ba0fd455fb637489f3ea95c386a4f22ebba788ab82140eef45": {
       "source": "guidelines/NICE-NG240-2024-meningitis-recommendations.html",
       "locator": "section: 1.4.8",
@@ -240704,12 +240488,6 @@
       "locator": "p. 1573",
       "sha256": "fd1f2a838f803aee7edb26928bdf829bca6185657ec648c28e038e6dfec40559",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-c5e270ceb54bf301674f278f/option/1@b2718b477b9c528e38fdc7b25e02b0e4ff10179d38d96e8173983ee7d5fab893": {
-      "source": "Hazzard 8e",
-      "locator": "p. 716",
-      "firstSix": "Hard stool in a fecal impaction",
-      "sha256": "426e70ef9ae392a1d47b219df4ab251fe0c2ef15aeea18055ccb19e5111bfb6f"
     },
     "question/mcq-c5e270ceb54bf301674f278f/option/2@5abe69ef6f16d1802bb34ac381cbd278ab4d94d6706d26350b1807912718915b": {
       "source": "Hazzard 8e",
@@ -253790,18 +253568,6 @@
       "locator": "p. 709",
       "firstSix": "To be successful patient-dependent interventions require",
       "sha256": "313545f4923564788022d5953d30186827f40b2e0f2b628b5cb97855474e38a0"
-    },
-    "question/mcq-d332a08b6fe7baa4d221260c/option/1@21288503351aa80b3035b98cd890dda412b7835e806bef6cfa4729b42e280dc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "For urgency incontinence drugs with bladder",
-      "sha256": "db40bffffd2ab63574146a0fbe5dcd89b97712856ff33e7aff18e6767b768698"
-    },
-    "question/mcq-d332a08b6fe7baa4d221260c/option/1@acdfee8e0228536b36275e814e8bbbbec67c677334c8a8e878dddeb7abf0b5c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Patients with Alzheimer disease and other",
-      "sha256": "139aa6a11a1bb9d8d806d1df4d611913b9311967c4e9fe7b12adb06d4edd0675"
     },
     "question/mcq-d332a08b6fe7baa4d221260c/option/2@4004566205c572010d940c13f38ab3d445ccc06b682297c085df76cf965c78b2": {
       "source": "Hazzard 8e",
@@ -271811,18 +271577,6 @@
       "firstSix": "The bladder volume at first urge",
       "sha256": "3dd589ecafb5cf524b7fe83d9ed191ee727a57c839a41a4e3cd49ea5702639a9"
     },
-    "question/mcq-e2d127b4b2b341b7154a9425/option/3@03b338ecc20edf107dc9c3d9b938bed37cf39896419113e0a317257cfddb9c01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Duloxetine Cymbalta 30 60 mg daily",
-      "sha256": "ba1d3f110ef6f14a3aa948021dbf4ff5901ad2aea2c40299f402c79c272b1c7e"
-    },
-    "question/mcq-e2d127b4b2b341b7154a9425/option/3@9a88f28395352b5a6216d8b9b67f247a5b81720a613b5ba50c48521d93f4d125": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Duloxetine Cymbalta 30 60 mg daily",
-      "sha256": "ba1d3f110ef6f14a3aa948021dbf4ff5901ad2aea2c40299f402c79c272b1c7e"
-    },
     "question/mcq-e2d127b4b2b341b7154a9425/trap@0a499a01b4ad8ce9b5e066055ffe8b1a552a2ee21da2b99e13c4cdde605732b2": {
       "source": "Hazzard 8e",
       "locator": "p. 562",
@@ -277510,12 +277264,6 @@
       "locator": "PDF p. 28",
       "firstSix": "In patients with OAB who do",
       "sha256": "067b490fedeb8f7691dca8305a6112121277beca546bc36240fdb6a915d3a660"
-    },
-    "question/mcq-e726ffefaa45d63c3554e902/option/2@26b3eed33a6bc4529224b99ed3716b06ad8fd13593ff3c523de8f0b85bc065bb": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "Expert Opinion The Panel recommends that",
-      "sha256": "5e90f5bfc6887efa4388b8d0a92a800bd58f9a51fd1ba0a3f9aced740301aa93"
     },
     "question/mcq-e726ffefaa45d63c3554e902/option/2@8053a2efe55241309054a8c508a6f248e1aae0109e88980021f79c10a597261c": {
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
@@ -354422,24 +354170,6 @@
       "firstSix": "Under normal circumstances as the bladder",
       "sha256": "25fed81708be623f0c7d6e2c0ca2b33edbfe6a0df3eea88055d63f69b8f5a21d"
     },
-    "study/47s/row/24f8ac9797eec602cc3c@86996046a9fd0c0c0d42613c3feea2d224afbaa67fa0e43989958c7e46cd9b0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Trospium chloride Sanctura 20 mg bid",
-      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
-    },
-    "study/47s/row/24f8ac9797eec602cc3c@93b5d029c7fbb0d4338be0d0444ffe232e7ac56123ff6dcc071b03d88f423e7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Trospium chloride Sanctura 20 mg bid",
-      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
-    },
-    "study/47s/row/24f8ac9797eec602cc3c@de8f4c987cefa337afdf57fde5e10a71652200f1dd385104db8ca52426a12c9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Trospium chloride Sanctura 20 mg bid",
-      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
-    },
     "study/47s/row/259887f57710ce22c9e9@84c157960d33a2260795479e03c5b2e0535e4d14aa445ece9f2b4360cbb5603d": {
       "source": "Hazzard 8e",
       "locator": "p. 711",
@@ -356053,20 +355783,6 @@
         {
           "from": "64 fl oz",
           "to": "1900 mL"
-        }
-      ]
-    },
-    "study/47s/sentence/3e46dbd886d7c6d999ae@3e46dbd886d7c6d999ae88aceb9098085d9192caca49bb493967800116ddd8e6": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "Clinical Principle Clinicians should prescribe antimuscarinic",
-      "sha256": "7681bcc93ba374774d5eb65a8d5c1783f01f7e78ca4e6ac1b7c85426e9e6de12",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 713",
-          "firstSix": "They should be used carefully in",
-          "sha256": "d3408aeda9a3bc5eb23c5b418f81f2dbf270f74694b5fb7bc152e89e7967d0bc"
         }
       ]
     },
@@ -477141,6 +476857,514 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/3@be29bd48570d0cd8f847832a49a88ab806677884585d3c5b6411cc914f43f5af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may rarely precipitate urinary",
+      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
+    },
+    "question/mcq-93174381fd654b82b0cca672/option/2@6311401342352a40e97e94cf629134a07aa53297653e7768d5c4849af7d6a1c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 715",
+      "firstSix": "External catheters should be used only",
+      "sha256": "bd2977127334ada7510d2d06ad824b811a207b8003f11be24ba8266b87577b91"
+    },
+    "question/mcq-e726ffefaa45d63c3554e902/option/2@98a1a6cf9fe288fde8e7a996dfec68d7b42c646c211f4ceeb946f61899ac06d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Some patients may not respond for",
+      "sha256": "fa9e3594dc11c9a516d5d67b2bc49853e2971a9d8adcaa540e56bab7ed18d56d"
+    },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/1@85d34de2358276191808dc63393c0157e43cd0b2274c833093a837d2959b0bf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may rarely precipitate urinary",
+      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
+    },
+    "study/47s/row/5069e010b9c68374ce1f@93b5d029c7fbb0d4338be0d0444ffe232e7ac56123ff6dcc071b03d88f423e7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Trospium chloride Sanctura 20 mg bid",
+      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/trap@a8a8e8be0872e15174be3d95906f2d8369d47efb08eb684f95aa1aefbc82f690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "While prior childbirths either via vaginal",
+      "sha256": "4765de0e4cfe2577f7abab37c2f0bb40845159779f8758e2924e416deba28c91"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/2@7e84886aac2ede5b9abf859b8e454286f2be0ac5347c7a52ffb4870626a5014d": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "The Panel recommends that if a",
+      "sha256": "bb9363f3cabea4cfb210ea0b9d396c7f0c213048c35976351378459c7697e7f8"
+    },
+    "question/mcq-e2d127b4b2b341b7154a9425/option/3@d0a2b044eb5302bf599a55cb6dfe2b2e0e0bac45135ca557b6c72eeba63f9454": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Duloxetine Cymbalta 30 60 mg daily",
+      "sha256": "ba1d3f110ef6f14a3aa948021dbf4ff5901ad2aea2c40299f402c79c272b1c7e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 703",
+          "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+          "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa"
+        }
+      ]
+    },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/0@b3222aa1ce538cd221f1c835122a47433bb35c22a8e3688995f82da4d123fb8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may rarely precipitate urinary",
+      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
+    },
+    "question/mcq-7c2dad0adf8d1917ff506524/option/2@c8917467645e84ceb357adaf79a03cffbd29bbca04a4d8522ddea8418fff7df4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TYPE DEFINITION COMMON CAUSES High postvoid",
+      "sha256": "f0c95c68581829237928e9d01d82397c2c5b846eda5ee527f19a3fd9cc48d954"
+    },
+    "question/mcq-d332a08b6fe7baa4d221260c/option/1@e309335addb03e3e021a6d2f37391a70e514d84076d077882c2ac304b12b4ed3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Patients with Alzheimer disease and other",
+      "sha256": "139aa6a11a1bb9d8d806d1df4d611913b9311967c4e9fe7b12adb06d4edd0675"
+    },
+    "question/mcq-91774f31cea353009ae41738/trap@238e026c683dd810b18fbff71d9848162f3cb99cbd4b016fa387da1bc0a5a155": {
+      "source": "guidelines/EMA-Betmiga-mirabegron-EPAR-product-information.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Severe uncontrolled hypertension defined as systolic",
+      "sha256": "e99358d9391039a87ae63159198bab7a715ecf6a2311af8dd904b2e684329e9c"
+    },
+    "question/mcq-f9e01c5c473afd5df4957617/option/2@c6430f2ab87cbdbe359f55683140213dd43eeb9f403fe5a1acf3736480ad9030": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.11",
+      "firstSix": "Offer bladder training lasting for a",
+      "sha256": "3f3c73c70443495f0609cdfefbfb0a7749504cef448a4af954019a2af271b3a2"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/trap@779fea8318191d7312127efa664fe9611324d5ac0c234fa3175d8f642b24dd1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "question/mcq-c5345b7ff1fe72dfb2afcbb8/trap@779fea8318191d7312127efa664fe9611324d5ac0c234fa3175d8f642b24dd1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/option/0@274e7147898b6e761ae18f183f604eaa74fe59ddeea1a7e293d96b343bdcd5ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "Involuntary bladder contractions are found in",
+      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
+    },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/1@73a8ec99f9fc5491869fcc21e4971dcf75514f0c996f6013072d618f6c2ab93b": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Expert Opinion The Panel recommends that",
+      "sha256": "5e90f5bfc6887efa4388b8d0a92a800bd58f9a51fd1ba0a3f9aced740301aa93"
+    },
+    "question/mcq-7c2dad0adf8d1917ff506524/option/2@529a6d41b11ed89e939c92dfb883ba8155026028c3f24bc59a35ee5fe1a27bd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "The incontinence should be characterized in",
+      "sha256": "147e350d27df0b6c240a95e29bdeed9157731b3e4ba1473b11b94d550febf997"
+    },
+    "question/mcq-3452f8f6cfd764cc9e8162f6/option/0@3a5cb9b8a6c8eea8b2cf4d03eec6e772fb86bd4c29f8b1c98da87bf3dad06737": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5α-Reductase Inhibitors The 5αRIs finasteride and",
+      "sha256": "c02003514afc247cde22a42778ebf11dc0bd22937f97a9bfdfd464d8d1f79985"
+    },
+    "question/mcq-61c8511a2a9924fa6177eb13/option/0@46760a87155be6fd5dee73a57322beeb407f80eb1843c654fd1a7f14d1f84f89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Scheduled toileting involves assisting the patient",
+      "sha256": "be6267ab318373a0bfd3dd22746f2af00f0f9a61cdf451d7cd36204a8d95722c"
+    },
+    "question/mcq-5b275bc867b8a347d10f1fe4/option/0@0cf3f414479b00367edab85a27ff4d08dc352dd28521c6521bf2a7385860ac67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "TABLE 47-6 COMPONENTS OF THE DIAGNOSTIC",
+      "sha256": "0ed75ee8991df53312c779a0dee8b61004be2c57ee3d8b07fd59ae46c57dfc77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 702",
+          "firstSix": "Diuretics especially rapid-acting loop diuretics and",
+          "sha256": "b301b9d3cc80bc6d3b7f5d9708ee83f572a00cb2056e4ae59ef35a19f8f17c45"
+        }
+      ]
+    },
+    "question/mcq-c5e270ceb54bf301674f278f/option/1@40cf40074c9ef6df81a7c9b8344da8f1d86315a81da7ea7104940b84991a04fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "Hard stool in a fecal impaction",
+      "sha256": "426e70ef9ae392a1d47b219df4ab251fe0c2ef15aeea18055ccb19e5111bfb6f"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/key-note@42b6c359867d0b6d26c484abb2956ba7b3a29abf31fd2e73342ac08cfff08285": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "Involuntary bladder contractions are found in",
+      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
+    },
+    "question/mcq-7c7246cbe128d6b450a2a858/option/2@c6eb0356e9a1643d58a416757e10199e4e07f2f4791e457edd6b053941899771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Sympathetic tone closes the bladder neck",
+      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
+    },
+    "question/mcq-93174381fd654b82b0cca672/option/2@b479d17d43b589b8aebb409f499a79f94981c2d95a6b873842021c6db099a872": {
+      "source": "Hazzard 8e",
+      "locator": "p. 715",
+      "firstSix": "External catheters should be used only",
+      "sha256": "bd2977127334ada7510d2d06ad824b811a207b8003f11be24ba8266b87577b91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 710",
+          "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+          "sha256": "4e2a042bb6c2a66c34667550ae514b9114d8d1953e886cdac8832ebf82426593"
+        }
+      ]
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/2@6e69db242bb7b22c06ae1f25d121c5644b636162cdad183464ba95c7d89c4467": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-5b275bc867b8a347d10f1fe4/option/0@8a1ee5be8c862ab704f0417c9f85409c2f7f46e3c33b954301cf7f32a5421eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "Patients with nocturia or nocturnal incontinence",
+      "sha256": "5bd26c42b3787c5fa628f68bd08696e57fbcc3fcd585f2d3121aa5f5bcb0243e"
+    },
+    "question/mcq-7c7246cbe128d6b450a2a858/trap@264a6027d5e268e2adc01591dfb1f0b76df8fba758410333523e1777b5f4c8ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
+    },
+    "question/mcq-c5e270ceb54bf301674f278f/option/1@2c2a49cd329444344039de0f2edc0ef555652ec057d657bbcba4ae6c6b7fc67a": {
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "firstSix": "Advanced disease may be associated with",
+      "sha256": "e659aad96004ff6c000606c1f62c6c4fdbd113d768c3eaea31e0e01dfe52d26d"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/opening@86dbe208c0332bf5093240cd752861ea15aa46865ff5fd5c48a9a023a222c320": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "Involuntary bladder contractions are found in",
+      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/option/0@9a7223d54880ad5bff7e673c566ddded3be96c19a013d31a5384cc3bb8e94e7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "Urgency incontinence is most often but",
+      "sha256": "27c0a7ee45647e29e8079461f667eb2f355a88339ab41b828d8667e7e1c13784"
+    },
+    "question/mcq-93174381fd654b82b0cca672/option/2@ff86e4160775ad6cb1fca58b4d87f5642042e934c11d5a3d0f91952c44b9fbd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 715",
+      "firstSix": "Existing data suggest that patients with",
+      "sha256": "3f81e14b3587d2641869fa14725090c1610c1a8d8e302aa4fd1fb312b71d9a2f"
+    },
+    "question/mcq-7c7246cbe128d6b450a2a858/trap@4d1b0cbf17f823e402dbda77a8e9beef86b4bad1fb2cb01a0cf42f2418234386": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "A high PVR can result from",
+      "sha256": "cc42c5a4b570afc0044ffe623f47d846d6d486f10fdb7803a0a1fcf17101a61b"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/trap@904e9635db92e4fd2ee1c97ce13e6fbfb026391aa6367d842c62b78dadd22543": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 712",
+          "firstSix": "as generic 2.5 5.0 mg tid",
+          "sha256": "11b125f5279869986e68b73b100d47dc3e5c26e0d08d840ed4fd41ae92270b8f"
+        }
+      ]
+    },
+    "question/mcq-c5345b7ff1fe72dfb2afcbb8/trap@904e9635db92e4fd2ee1c97ce13e6fbfb026391aa6367d842c62b78dadd22543": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 712",
+          "firstSix": "as generic 2.5 5.0 mg tid",
+          "sha256": "11b125f5279869986e68b73b100d47dc3e5c26e0d08d840ed4fd41ae92270b8f"
+        }
+      ]
+    },
+    "question/mcq-91774f31cea353009ae41738/trap@68472550cdd19902e63ce77aceaab24b505085b8c6010575e956f1af77bc3b88": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "Because β3 agonists appear to have",
+      "sha256": "8be0953dc65fd282339178e325f5bbeb45601d497e8a6ac0f34f377486dec464"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/trap@a61afe25a1a140ad72f072cb215d025edbb7b5db3a9cf4f7bc3f22ea81c0209c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "While prior childbirths either via vaginal",
+      "sha256": "4765de0e4cfe2577f7abab37c2f0bb40845159779f8758e2924e416deba28c91"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/trap@ab76b8853681fef4618215f297fc358295f91fe601d1fe028d88a47be4df55f9": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/trap@994a2ffbe504481249ae2ee90ba7876284b24c7987c482b2d35a8d2c867ebb7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/0@47436be56816cd3983da37eff2fe334b77aea2401ba51a74a6a0277f1a28353e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "study/47s/row/5069e010b9c68374ce1f@faeabe8a662e79c42b8d76c2a6a07ee95dc829a08a19e3c03aaed454fd09473a": {
+      "source": "guidelines/DailyMed-trospium-d5c837a4.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In geriatric patients greater than or",
+      "sha256": "e9ddca140f07615c0e072ee6bd534aed9c16e51ca40d86e51cba4d46359bf64a"
+    },
+    "question/mcq-7c2dad0adf8d1917ff506524/option/2@56b08f0eaa918ef943a394df188b317f3eb664d3d02fde57d076ac21998c85df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TYPE DEFINITION COMMON CAUSES High postvoid",
+      "sha256": "f0c95c68581829237928e9d01d82397c2c5b846eda5ee527f19a3fd9cc48d954",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 703",
+          "firstSix": "A high PVR can result from",
+          "sha256": "cc42c5a4b570afc0044ffe623f47d846d6d486f10fdb7803a0a1fcf17101a61b"
+        }
+      ]
+    },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/3@d9832f9f6f10a0a1ef65027642111be78b9c9310f59e0fcf63e7adb024941e9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/1@ada35784ea08d6e303cd6728b11f144feb599771e556036adf5f7431309ad4da": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-7c7246cbe128d6b450a2a858/option/2@0a29e66373eb0dfae09139efc2393c648adcc26d4b432b3cc81378f94c6ee776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Sympathetic tone closes the bladder neck",
+      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@d977988300e6b2cbff8a075e673486790fa9fe749150ea7ea748833de7bd9f85": {
+      "source": "guidelines/EMC-Vesicare-solifenacin-5mg-SmPC-5559.html",
+      "locator": "section: 4.3 Contraindications",
+      "firstSix": "Solifenacin is contraindicated in patients with",
+      "sha256": "4c8b0b17b016f88168ad7498ac26baf958db2b2617c3d1092fbb3d359aa4f424"
+    },
+    "study/47s/sentence/94735a5674f738b80449@94735a5674f738b804490f4848e43c0881469e641bea144360e7500e34744cc0": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Clinical Principle Clinicians should prescribe antimuscarinic",
+      "sha256": "7681bcc93ba374774d5eb65a8d5c1783f01f7e78ca4e6ac1b7c85426e9e6de12",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-trospium-d5c837a4.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "5.4 Controlled Narrow-angle Glaucoma In patients",
+          "sha256": "085b137b209bebffd34690cba8f5654f6de249c93a913666a752bbf375e9a717"
+        }
+      ]
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/key-note@823ff4d854a0d6a99ea2be1018c982ea2ac4cbc88cdf74cc35092b4ae42298e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "Involuntary bladder contractions are found in",
+      "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 701",
+          "firstSix": "In general postvoid residual PVR urine",
+          "sha256": "88d9f232020c20cdb9d69b3bc0ed2641150d2ec372d8309bf6445766de710bd3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 701",
+          "firstSix": "Reduced functional bladder capacity has been",
+          "sha256": "4c8d7c34dc5b28bf302625d3c599d68e398555cf50de6352dee0f15d62163c5c"
+        }
+      ]
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/trap@166ad8c8ef3954424864151b8a656cf5698b7faccb809398ce0b36bd9534f5cd": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-61c8511a2a9924fa6177eb13/option/0@bf0211af90698a54fdfd65cfe3a59e41788024d35a78e9157792f82bbd75b424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "Prompted voiding is a behavioral protocol",
+      "sha256": "0967aeb6d0ef8e610633e0a580a0370fb1b42c124477bc87c4c8e2e368fcf229"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/1@14c3064c4dcfa0375b94bdc9f989792004200b347bb06641d66914effe484b57": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "The Panel recommends that if a",
+      "sha256": "bb9363f3cabea4cfb210ea0b9d396c7f0c213048c35976351378459c7697e7f8"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/opening@9e797fe8b22def8e11c6d4d14f368cbea8b9eba69fde7a3be32c6faaa2317f08": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/0@6df22835fff011386bcb3722813c7c8ae09f22eb5a004a7478c31901a6dd75bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@b5bb82b0b0a825ada8198e08485b180b02539197cfe0e061aef70a8973e74a40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Sympathetic tone closes the bladder neck",
+      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
+    },
+    "question/mcq-426f4be5da0b79e0f434eeba/option/0@634274fd72c6589ad6b786aaaefee5fa42a327739faf1118cd88d0354c3b90a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "While different drugs are likely equivalent",
+      "sha256": "d1aa9357f8715b78cd25956ea11395c968f8a04866fddc8a41dcd88ca4e0282a"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/option/3@e81aad7a79a2a51372236d49d7db261c710cf0f007050e80fa599f9f0bd7d360": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "During normal bladder filling afferent pathways",
+      "sha256": "a72df252a131e0f848aa005e93c4e6bf0a3b1553e14bac31302cb21974d2cc27"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/3@a75ac8e6e48b3112e5e0d6f84c2045e611388ec22d6259a53324600f4439a70f": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "The Panel recommends that if a",
+      "sha256": "bb9363f3cabea4cfb210ea0b9d396c7f0c213048c35976351378459c7697e7f8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 713",
+          "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+          "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+        }
+      ]
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/opening@dc440121c5bb7638f4fdd557b70cda742706a9bae6ed2239fd474fb87d27c98b": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Clinicians should discontinue oral medications in",
+      "sha256": "d264861484c1a9ba07c79c57bc440c5d76402c56d0856de6d17897b01747d62d"
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/trap@f7a73fa80214f906a0cb6d76bd9051f35b2f7ec9284d0a49cf038fd83c7d0b70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Sympathetic tone closes the bladder neck",
+      "sha256": "c35b687fb01b731b29eba677a1b73345fce36e567048380281dab4463fdc237e"
+    },
+    "question/mcq-e2d127b4b2b341b7154a9425/option/3@12129a47d215bd9064dfdd10b88cba13aba908e6f7182d45e5d58abf874749cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Urodynamics may also be considered in",
+      "sha256": "f42f077003a356447abf2d7445e11b94c8307cff1731c077c46b55ad5a0eed5c"
+    },
+    "study/47s/sentence/85251baa28374be0c207@85251baa28374be0c207590efff7aec1b758b4c51ab3e891677f8796fc0adbe1": {
+      "source": "guidelines/EMC-Vesicare-solifenacin-5mg-SmPC-5559.html",
+      "locator": "section: 4.3 Contraindications",
+      "firstSix": "Solifenacin is contraindicated in patients with",
+      "sha256": "4c8b0b17b016f88168ad7498ac26baf958db2b2617c3d1092fbb3d359aa4f424",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-oxybutynin-Oxytrol-patch-2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "3 DOSAGE FORMS AND STRENGTHS Transdermal",
+          "sha256": "5c5a680b6ef51a10db9b38b7866cee8c9e9b7e4f563d233a5e2b9cec49ade6c0"
+        },
+        {
+          "source": "guidelines/DailyMed-trospium-d5c837a4.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "urinary retention gastric retention uncontrolled narrow-angle",
+          "sha256": "02d35fe583eee8f324ecf320d4987813c744483ddcb3a9f046ee9537732c52eb"
+        }
+      ]
+    },
+    "question/mcq-a77459f28aa5bea68b87e0b9/trap@469956336e771668300509e37cbafea96064fd2e827909999bae7a5784bed439": {
+      "source": "Hazzard 8e",
+      "locator": "p. 700",
+      "firstSix": "Parasympathetic S2 S4 Bladder contraction through",
+      "sha256": "93c85645db553205ebbf54809b4aa851dfd2a07f2f4930426d6b77268e4eabf6"
+    },
+    "question/mcq-3452f8f6cfd764cc9e8162f6/option/0@dc75749a949fe47527ea9b5e8baea9641d5e47e8846a2a4891b5c54242334dd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5α-Reductase Inhibitors The 5αRIs finasteride and",
+      "sha256": "c02003514afc247cde22a42778ebf11dc0bd22937f97a9bfdfd464d8d1f79985"
+    },
+    "question/mcq-d332a08b6fe7baa4d221260c/option/1@495f3395864aa5325b62718a91bab70639f34175fec17c6d6c0894e707d52021": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "For urgency incontinence drugs with bladder",
+      "sha256": "db40bffffd2ab63574146a0fbe5dcd89b97712856ff33e7aff18e6767b768698"
+    },
+    "study/47s/row/5069e010b9c68374ce1f@de8f4c987cefa337afdf57fde5e10a71652200f1dd385104db8ca52426a12c9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Trospium chloride Sanctura 20 mg bid",
+      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
+    },
+    "question/mcq-8e209a121eb90b127a3a3025/option/3@62157b45c5ff10ec3b8b7c168e1beb017557d89fd1735561e126d7566767e319": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "In patients with OAB who do",
+      "sha256": "067b490fedeb8f7691dca8305a6112121277beca546bc36240fdb6a915d3a660"
+    },
+    "question/mcq-7fdc07afc2be6fd590641b66/opening@f59ef92c917b68c657f0145ebf0574eabbea4505fa455ac1981136c250a2d79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 701",
+      "firstSix": "In general postvoid residual PVR urine",
+      "sha256": "88d9f232020c20cdb9d69b3bc0ed2641150d2ec372d8309bf6445766de710bd3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 701",
+          "firstSix": "Reduced functional bladder capacity has been",
+          "sha256": "4c8d7c34dc5b28bf302625d3c599d68e398555cf50de6352dee0f15d62163c5c"
+        }
+      ]
+    },
+    "study/47s/row/5069e010b9c68374ce1f@86996046a9fd0c0c0d42613c3feea2d224afbaa67fa0e43989958c7e46cd9b0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Trospium chloride Sanctura 20 mg bid",
+      "sha256": "68590516424daaad477496bb0194fef19d6165f205da63c802f9694f8754b9bd"
+    },
     "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@44cffb25856867d657a6a70a65e9564d2e81950865b36f847e81bc66c1d0cb95": {
       "source": "Harrison 22e",
       "locator": "p. 130",
@@ -522168,8 +522392,8 @@
       "change": "c13dc4fcfa04f0242221fce2433fd933379e48560faee61c659893ebf53a1c42"
     },
     "question/mcq-01cdc59c55369cf2a42ea5c5": {
-      "issue": "C40",
-      "change": "75ad81e47d00cc4def948a78c27ab2cefeaa1b5bbe54983943763898b24fadea"
+      "issue": "t1-2612/s47/mcq-01cdc59c55369cf2a42ea5c5",
+      "change": "069079159e1e3ccf6026b5976721b241fbb3907fd17d94e517088fcc3b39cf5b"
     },
     "question/mcq-01e5bcbd23cbdd830e31b724": {
       "issue": "explanation-contrast",
@@ -527712,8 +527936,8 @@
       "change": "7dd67c3577b9f509879f73c7fe60cd2d94e7b0fcaf2f69368c87a98478b838f8"
     },
     "question/mcq-3452f8f6cfd764cc9e8162f6": {
-      "issue": "explanation-contrast",
-      "change": "113decd0af73386bbd9db97d53190fd7c8d5d3c2e678b6c72857d5b1abef5692"
+      "issue": "t1-2612/s47/mcq-3452f8f6cfd764cc9e8162f6",
+      "change": "83375cd1bd73b4fd5816cdd0e44a7f7c3927137d4ad3967a71475d02bee842a2"
     },
     "question/mcq-34555027cbb77fa331778a7c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -529208,8 +529432,8 @@
       "change": "bdfe21984af57cd4aa17d7e229253423a57d8b7cdbdf90f5a0b964a52df68343"
     },
     "question/mcq-426f4be5da0b79e0f434eeba": {
-      "issue": "explanation-contrast",
-      "change": "f169dd99cce445ee2aeaf7191ba6f3e7c0cc322413bcf0fd6f1f735a9568fa46"
+      "issue": "t1-2612/s47/mcq-426f4be5da0b79e0f434eeba",
+      "change": "ace33ee7dff60c18fe4bff1db844b068a18a740418b07ab452d614156685f462"
     },
     "question/mcq-4271c5ffacb53f38c3b5f4a0": {
       "change": "4d6a8c288c90c79f80ca10017e42ce1640e627518323e65f35a169d68e4d7d30",
@@ -532008,8 +532232,8 @@
       "change": "385f0e1611c91deee9f5217a93335e634931c445c853048fcea806fde17ead69"
     },
     "question/mcq-5b275bc867b8a347d10f1fe4": {
-      "change": "26bc8110c929d042adcd688c906d6d17939982a1e9721b0f0c63d092251135a0",
-      "issue": "explanation-contrast"
+      "issue": "t1-2612/s47/mcq-5b275bc867b8a347d10f1fe4",
+      "change": "be3823ce2ecf455bb47d17417f7e0388220b7b33614425b2b86593ee08e7b3dc"
     },
     "question/mcq-5b2ba402fe98c73372ba1cd2": {
       "change": "c7744663a9531df3894df4b061be02091bd3808621c913fdb8f37f2808aa8eec",
@@ -532712,8 +532936,8 @@
       "change": "80b53e2f727acf2894a9bf884886be26abaecbde6c680af9f29f8e2f33358ece"
     },
     "question/mcq-61c8511a2a9924fa6177eb13": {
-      "issue": "explanation-contrast",
-      "change": "2673c2d5da84f9f4b2c2073c5969869e223ea5c306cab26bb7908456793cb5d9"
+      "issue": "t1-2612/s47/mcq-61c8511a2a9924fa6177eb13",
+      "change": "54638caf0625b1d1e12b6ed03556ad9348d9ca4a4849e54befd1d42ea1506faf"
     },
     "question/mcq-61d765bd35176cb394ea1d4c": {
       "issue": "explanation-contrast",
@@ -535596,8 +535820,8 @@
       "change": "1d0ce3a12b5c6df29eb73357dbe463a9cde75822f996996593222bd9d740f0b8"
     },
     "question/mcq-7c2dad0adf8d1917ff506524": {
-      "issue": "explanation-contrast",
-      "change": "5dbaa7101496f6bb6ced64f4da5f6e6ed0cdf7c22cb74707b747e43cd0054087"
+      "issue": "t1-2612/s47/mcq-7c2dad0adf8d1917ff506524",
+      "change": "6a8d923d810b08473d13b8b2b50e8941106018dcf40f6513cde3f91ee84f2805"
     },
     "question/mcq-7c30267a9c9e3b7125ff3690": {
       "issue": "explanation-contrast",
@@ -535620,8 +535844,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-7c7246cbe128d6b450a2a858": {
-      "issue": "explanation-contrast",
-      "change": "89bfe9d4b6b620bbbf4ac7f6a39f9970912b7316970789e2ce64cd501a7acf8f"
+      "issue": "t1-2612/s47/mcq-7c7246cbe128d6b450a2a858",
+      "change": "176bc841f79384a3548af16a32fdf5e74894d215c5bf778f2bfa7d876f91444c"
     },
     "question/mcq-7c772cf687bd9546bc0448a3": {
       "issue": "lost-facts-2612/mcq-7c772cf687bd9546bc0448a3",
@@ -535980,8 +536204,8 @@
       "change": "0e3e17636e21020882fe1341ba22e7926000faa983f2487aece161b3d36f3b03"
     },
     "question/mcq-7fdc07afc2be6fd590641b66": {
-      "issue": "explanation-contrast",
-      "change": "103233d3613545ea45f6879ece00fbd5de01486cf00184bc7759e4c08a51d50e"
+      "issue": "t1-2612/s47/mcq-7fdc07afc2be6fd590641b66",
+      "change": "1ea8273625df311aef4939f2ebc63c10b404c0e66d2685853e80c01be4303b2e"
     },
     "question/mcq-7ff5e87e900c75388d3c70d9": {
       "issue": "explanation-contrast",
@@ -537444,8 +537668,8 @@
       "change": "3376b445b570f88a94399cb6764486e4d1f34f351eccdcb7491ab07d79d7b972"
     },
     "question/mcq-8e209a121eb90b127a3a3025": {
-      "change": "9fbafcac25045db0fd5a52b3a364fd55d523ccaacf084a9ef51cbb81d739e169",
-      "issue": "explanation-contrast"
+      "issue": "t1-2612/s47/mcq-8e209a121eb90b127a3a3025",
+      "change": "10c3e863f8644a33d14a83e1b7258dae5f2b47b00d22265a1faf402b5f95e586"
     },
     "question/mcq-8e246efc229d1fc7fcf4b861": {
       "change": "354f80181ad0132855df63bb4ec8c7f974d434e92f8f5654a124b64dfae09030",
@@ -537544,8 +537768,8 @@
       "change": "06558c5802007ef68aede20e8e6bf9e72d5dda0b817267d27232b4306daec42f"
     },
     "question/mcq-8ef998b3c87a0ca6df11d3e1": {
-      "issue": "explanation-contrast",
-      "change": "31bc29a6e42f8d8b1d589a70610a8ef397093418b023326d6981e9c78058fb22"
+      "issue": "t1-2612/s47/mcq-8ef998b3c87a0ca6df11d3e1",
+      "change": "a972d58f8eb1eb60bf38ef167c26e670f6904613373c8f7332c2923c9a2d529e"
     },
     "question/mcq-8f17dcaf82076af1d15cd089": {
       "change": "d2cc17976f1242ee88e6edb94d4a5b3da1ec0de6a1b2363f14fc005421ef1b24",
@@ -537824,8 +538048,8 @@
       "change": "0a12937dee3cadc22db7d45e0b3cb64114fc61a2b55d06ff89f83258fd98b6f1"
     },
     "question/mcq-91774f31cea353009ae41738": {
-      "issue": "explanation-contrast",
-      "change": "6729650fb6267caa5a3d3de505dac87d1769bc913a30684fecc2b6e30b2d0743"
+      "issue": "t1-2612/s47/mcq-91774f31cea353009ae41738",
+      "change": "7682bab7952aac658a5abcaf2b6e585aff21213e2b3bba87b514a1f2630b7b1f"
     },
     "question/mcq-917cb670b6d0ac659bd96143": {
       "issue": "parked-unchecked-16.12.2026",
@@ -537984,8 +538208,8 @@
       "change": "038bcc7ed7c1125b56b406c2d1dcfbc95a173b2561e0f5e851e92d8367a3af10"
     },
     "question/mcq-93174381fd654b82b0cca672": {
-      "issue": "official-explanation",
-      "change": "7242550378ea68001068703d2862fb4961fe74ee35fe1e34988572faca003648"
+      "issue": "t1-2612/s47/mcq-93174381fd654b82b0cca672",
+      "change": "1e57206d5d988d6ba570792e4a15c7730e5b1d7a1bcdb626365f045f9d9e978b"
     },
     "question/mcq-931ef31dad6f26ea675e52e5": {
       "issue": "editions-2512/mcq-931ef31dad6f26ea675e52e5",
@@ -540196,8 +540420,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-a77459f28aa5bea68b87e0b9": {
-      "issue": "official-explanation",
-      "change": "3deafe816bc4e31769521004b5d5e6eb01ad4d6ff8e7336735e46a46277773bc"
+      "issue": "t1-2612/s47/mcq-a77459f28aa5bea68b87e0b9",
+      "change": "a0052b23d8e7cad0c59dd897d1621d6804cb1d5a963d3a8aa17cd9c117ce713f"
     },
     "question/mcq-a77905de6832eacd158d1d89": {
       "issue": "weakfix-batch02-mcq-a77905de6832eacd158d1d89",
@@ -543324,8 +543548,8 @@
       "change": "f5ecf5e63fde0c9af95d84599d28938cbd8917be6d09124c5a75193edff99323"
     },
     "question/mcq-c5345b7ff1fe72dfb2afcbb8": {
-      "issue": "C40",
-      "change": "5d4f6bae03e40a18126b9182d29a8f954863cb340a6ad76d17deb3fda9d2d5dd"
+      "issue": "t1-2612/s47/mcq-c5345b7ff1fe72dfb2afcbb8",
+      "change": "c06fce03f0cb68a30633e56420d1041526cd4dc687d8aef430a958c45fa84f78"
     },
     "question/mcq-c5381e8148eef525ce5f1ed3": {
       "issue": "explanation-contrast",
@@ -543376,8 +543600,8 @@
       "change": "10b3863da15dd07309f1b57d5b6ccf325229a8b8de48fc6750979f6e99a6136b"
     },
     "question/mcq-c5e270ceb54bf301674f278f": {
-      "issue": "explanation-contrast",
-      "change": "0cc9f705b813ea8721dbbb8942130ce62a6785215a5d32f59caa77dfbfa6469c"
+      "issue": "t1-2612/s47/mcq-c5e270ceb54bf301674f278f",
+      "change": "ceb8bfca146657c612c1cea49376267d4096e33d6fd97d5159fbf33601a8b778"
     },
     "question/mcq-c622f6dc6695bd6f14ccb4fc": {
       "issue": "explanation-contrast",
@@ -544684,8 +544908,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d332a08b6fe7baa4d221260c": {
-      "issue": "explanation-contrast",
-      "change": "2f7b57bb46eba6c0ea6eb0164c2209fd53c826ef2d4de4817664d3f6e542da82"
+      "issue": "t1-2612/s47/mcq-d332a08b6fe7baa4d221260c",
+      "change": "0645525171708075a6e1ed2e5fd5f522c8b7aecdd394122fef16cd356102a119"
     },
     "question/mcq-d3390289fc2a7b07d4824f8f": {
       "issue": "explanation-contrast",
@@ -546324,8 +546548,8 @@
       "change": "1a416554d6288db75f1fdd5ddf72b806b0d69b9f0d01dfabb1153fa3f7badd0e"
     },
     "question/mcq-e2d127b4b2b341b7154a9425": {
-      "issue": "lost-facts-2612/mcq-e2d127b4b2b341b7154a9425",
-      "change": "88e59605707560fb49baa982cd01b46a2f05c80ef7fa68f558e75b8d6384284e"
+      "issue": "t1-2612/s47/mcq-e2d127b4b2b341b7154a9425",
+      "change": "0441721a411deca0eb54ef6a7d41e640623dc9a3bdfd66e96e7b5adaac03321f"
     },
     "question/mcq-e2e71d69cd20be7479a1343f": {
       "issue": "lost-facts-2612/mcq-e2e71d69cd20be7479a1343f",
@@ -546860,8 +547084,8 @@
       "change": "833c1dcb2eb8ea794f9344e30ef6e4d9972392a5b81de963349f430e0dd2b6a1"
     },
     "question/mcq-e726ffefaa45d63c3554e902": {
-      "issue": "lost-facts-2612/mcq-e726ffefaa45d63c3554e902",
-      "change": "e29f5d4396ca30f00162d19b15832a37c8b74aafc2e154a44539d90379911dd9"
+      "issue": "t1-2612/s47/mcq-e726ffefaa45d63c3554e902",
+      "change": "5b0f5256a230b071c47dcbb006a9e7ae5532b59338387ac7b895f3a712193a00"
     },
     "question/mcq-e72e8a76b8db84bd613defc5": {
       "issue": "law-2612/slaw2/mcq-e72e8a76b8db84bd613defc5",
@@ -548908,8 +549132,8 @@
       "change": "9e66776c214b4ca60d4cc0956d336ab18b05b192989d436bc3610d1ec0f97495"
     },
     "question/mcq-f9e01c5c473afd5df4957617": {
-      "issue": "explanation-contrast",
-      "change": "673146abbe718a50e40b9492d9fe58a6e042c96647c330b27d2647aa73f67136"
+      "issue": "t1-2612/s47/mcq-f9e01c5c473afd5df4957617",
+      "change": "21b457fa6b01a4d25ebee4b3bf6828427d19a01472052a1e5993cb774189c319"
     },
     "question/mcq-f9e69ba839597c6b7706aa53": {
       "issue": "explanation-contrast",
@@ -555728,8 +555952,8 @@
       "change": "7bb102694575d0502ef1e819e58c42514bb9dc0a1f907565b0b0ede0cdd299b7"
     },
     "study/47s": {
-      "issue": "summary2-2612/s47/47s",
-      "change": "d08cea334fea9aee41db455be1bac70ff6a5644edad0bccbc13b73ee20bf83a7"
+      "issue": "t1-2612/s47/47s",
+      "change": "690c8c3d7d7d23dc0d80e5ff179338b58128a43ecf83923aa511ba7c7d10eccb"
     },
     "study/48s": {
       "issue": "revision-2612/r13/48s",
