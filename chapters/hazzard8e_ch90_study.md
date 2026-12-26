@@ -333,9 +333,9 @@ ADT causes vasomotor, sexual, metabolic, musculoskeletal, and neurocognitive adv
 
 Antiandrogens require liver function monitoring at 1 month and every 3 months thereafter. Estrogens fell out of favor due to thromboembolism and myocardial infarction.
 
-ADT accelerates bone loss by 2% to 3% yearly at the hip and spine during initial therapy and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. Hazzard advises daily calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also advises considering oral bisphosphonates for osteopenia or osteoporosis; judge fracture risk with the Fracture Risk Assessment Tool (FRAX) as well, and when it is high denosumab 60 mg every 6 months is an alternative<span class="study-source-link"> (Harrison 22e, p. 701, 2025; Prolia label, 2026)</span>.
+ADT accelerates bone loss by 2% to 3% yearly at the hip and spine during initial therapy and raises fracture risk. Separate osteoporosis prevention from metastatic skeletal-event therapy. During androgen deprivation, Hazzard advises daily supplements of calcium 500 mg, vitamin D 400 international units (IU), and bone mineral density (BMD) testing. Hazzard also advises considering oral bisphosphonates for osteopenia or osteoporosis; judge fracture risk with the Fracture Risk Assessment Tool (FRAX) as well, and when it is high denosumab 60 mg every 6 months is an alternative<span class="study-source-link"> (Harrison 22e, p. 701, 2025; Prolia label, 2026)</span>. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>.
 
-> Current practice (not the book): Exam: calcium 500 mg and vitamin D 400 IU daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
+> Current practice (not the book): Exam: during androgen deprivation, supplement with 500 mg of calcium and 400 IU of vitamin D daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1418</a></p>
 
@@ -427,7 +427,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | Biochemical recurrence | After prostatectomy: PSA 0.2 ng/mL or more, rising on 2 or more tests.<br>After external radiation: 2 ng/mL or more above the nadir. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, <a href="?chapter=90#p1416">p. 1416</a></span> |
 | Fast PSA doubling after recurrence | A doubling time of 3 months or less predicts death from prostate cancer. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a></span> |
 | Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a>, AUA/ASTRO, 2022</span> |
-| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>Book: calcium 500 mg and vitamin D 400 IU a day.<br>Now: calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
 | Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>

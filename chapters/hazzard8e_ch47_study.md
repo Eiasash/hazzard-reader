@@ -121,7 +121,15 @@ Measure the **PVR** by ultrasound in neuropathy, with obstructive symptoms, afte
 
 **Standing cough stress test:** with a comfortably full bladder (200 mL), the patient coughs hard once, and three more times if nothing leaks.
 
-**Postvoid residual (PVR):** Below **100 mL** without straining, the bladder empties well; above **200 mL** is abnormal. Between **100 and 200 mL**, read it together with the symptoms. Urodynamics are not needed at the start. **Refer to urology** for:
+<span id="pvr-purpose"></span>**What does the postvoid residual (PVR) decide?**
+
+- **Emptying:** below 100 mL without straining generally means adequate emptying. Interpret 100 to 200 mL with the symptoms. Above 200 mL is abnormal.
+- **Referral for incontinence:** refer from 200 mL.
+- **Men with prostate symptoms:** a residual above 250 to 300 mL warrants prompt urology referral.
+- **Men taking bladder antimuscarinics:** the EAU advises against these drugs when PVR exceeds 150 mL.
+- **Study definitions:** over 100 mL defined retention in a constipation study of hospitalized older women. Above 350 mL was a treatment failure measure in a trial of watchful waiting for prostate symptoms.
+
+Urodynamics are not needed at the start. **Refer to urology** for:
 - **PVR ≥200 mL** or difficulty passing a 14-French straight catheter.
 - Unexplained hematuria (**≥3 red blood cells per high-power field** without infection) or **≥2 symptomatic UTIs/12 mo**.
 - Pelvic/lower-tract surgery or radiation within 6–12 mo, full-height cystocele, marked/suspicious prostate (induration/asymmetry), or refractory symptoms.
@@ -256,7 +264,7 @@ On rectal examination, check the tone of the sphincter. Endoanal ultrasound show
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Postvoid residual (PVR) | Below 100 mL without straining is normal.<br>From 100 to 200 mL, read it with the symptoms. From 200 mL, refer.<br>In a man with prostate symptoms, above 250 to 300 mL, refer promptly. | <span class="study-source-link"><a href="?chapter=47#p703">p. 703</a>, <a href="?chapter=47#p707">p. 707</a>, <a href="?chapter=47#p708">p. 708</a>, <a href="?chapter=38#p565">Ch. 38, p. 565</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Postvoid residual (PVR) | **Emptying:** below 100 mL without straining is usually adequate.<br>Interpret 100 to 200 mL with symptoms.<br>**Incontinence:** refer from 200 mL.<br>**Men with prostate symptoms:** above 250 to 300 mL calls for prompt referral. | <span class="study-source-link"><a href="?chapter=47#p703">p. 703</a>, <a href="?chapter=47#p707">p. 707</a>, <a href="?chapter=47#p708">p. 708</a>, <a href="?chapter=38#p565">Ch. 38, p. 565</a></span> · <span class="exam-chip">2026, 2021</span> |
 | Nerves of the bladder | Sympathetic (T11 to L2): it stores.<br>Somatic (S2 to S4): it holds the pelvic floor.<br>Parasympathetic (S2 to S4): it empties. | <span class="study-source-link"><a href="?chapter=47#p700">p. 700</a>, <a href="?chapter=47#p701">p. 701</a></span> |
 | Pelvic floor (Kegel) exercises | Three sets of 15 a day.<br>Hold each for 3 seconds at first, later for 10. | <span class="study-source-link"><a href="?chapter=47#p709">p. 709</a></span> · <span class="exam-chip">2021</span> |
 | Toileting by the clock | Scheduled: every 2 to 3 hours by day.<br>Prompted: every 2 hours by day. It works well in 25% to 40% of nursing home residents. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a></span> · <span class="exam-chip">2023, 2020</span> |

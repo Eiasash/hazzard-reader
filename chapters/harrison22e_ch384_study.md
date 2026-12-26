@@ -57,7 +57,7 @@ Acute therapy suppresses crystal-induced inflammation (with ice and joint rest a
 | **Full-dose NSAIDs** | Indomethacin 25–50 mg tid;<br>naproxen 500 mg bid; ibuprofen 800 mg tid;<br>celecoxib 800 mg then 400 mg at 12 h, then 400 mg bid | Reserve for patients **without complicating comorbidities** (avoid in CKD, GI bleeding risk, or CV disease) |
 | **IL-1β antagonists** | **Anakinra** or **canakinumab** | Useful when colchicine, NSAIDs, and glucocorticoids are contraindicated or fail |
 
-**Urate-lowering therapy (ULT)** aims to keep serum urate below saturation (about 300–360 µmol/L or 5–6 mg/dL) to prevent flares and dissolve tophi. Consider attack frequency (for example, two or more per year), severity, duration, impact on quality of life and willingness to continue treatment. Subcutaneous tophi, chronic gouty arthritis or uric acid stones are indications even without frequent attacks (p. 2959).
+**Urate-lowering therapy (ULT)** keeps urate below saturation to prevent flares and dissolve tophi. Harrison gives a target below **6 mg/dL**, or below **5 mg/dL** with tophi. Consider attack frequency (for example, two or more per year), severity, duration, impact on quality of life and willingness to continue treatment. Subcutaneous tophi, chronic gouty arthritis or uric acid stones are indications even without frequent attacks (p. 2959).
 
 - **Timing & prophylaxis:** Generally **do not start ULT during an active ongoing flare** (acute urate lowering can worsen or trigger flares via crystal shedding from synovial tophi). Start during resolution or afterward alongside anti-inflammatory prophylaxis (**colchicine 0.6 mg 1–2×/d** or **naproxen 250 mg bid**) until normouricemic and flare-free for **3–6 months** or tophi resolve (p. 2960).
 - **Allopurinol (first-line xanthine oxidase inhibitor):** Single morning dose, start **≤100 mg/d** (in CKD with **eGFR <30 mL/min**, start **50 mg/d**) and titrate slowly up to **800 mg/d** to reach target urate (pp. 2959–2960). Mild rash occurs in **~2%**; rare life-threatening **SCARs (SJS/TEN)** are driven by **CKD**, higher initial doses (**>100 mg/d in CKD**), and **HLA-B\*5801** carriage—screen before starting in **Southeast Asian (except Japanese), Pacific Islander/Native Hawaiian, and Black** patients and choose an alternative if positive (p. 2960).
@@ -121,7 +121,7 @@ Both non-urate calcium crystals typically produce **noninflammatory synovial flu
 | Acute flare drop in serum urate (uricosuric IL-6) | ~2 mg/dL | p. 2959 · 2025 |
 | Low-dose acute oral colchicine regimen | 1.2 mg at onset, then 0.6 mg 1 h later | p. 2959 · 2026, 2025, 2024, 2022 |
 | Oral prednisone initial dose for acute gout | 30–50 mg/d, tapered with resolution | p. 2959 · 2022 |
-| Target serum urate on ULT | <300–360 μmol/L (<5.0–6.0 mg/dL) | p. 2959 |
+| Serum urate during urate-lowering therapy | **Below 6 mg/dL** in general, **below 5 mg/dL** with tophi.<br>The corresponding thresholds are approximately 360 and 300 µmol/L. | <span class="study-source-link">pp. 2945 and 2959</span> |
 | Allopurinol starting dose (standard vs eGFR <30 mL/min) | ≤100 mg/d vs 50 mg/d (max 800 mg/d; mild rash ~2%) | pp. 2959–2960 · 2026, 2024 |
 | Probenecid renal inefficacy cutoff | Serum creatinine >177 μmol/L (>2 mg/dL) | p. 2960 · 2024 |
 | Flare prophylaxis duration during ULT initiation | Until normouricemic & flare-free 3–6 months (or tophi gone) | p. 2960 |

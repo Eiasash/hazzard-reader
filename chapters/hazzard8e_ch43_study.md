@@ -133,13 +133,13 @@ Ask community-dwelling adults about falls in the **past 12 months**. Also check 
 
 > Current practice (not the book): Exam: full assessment for those whose past-year falls, balance and mobility show risk. Now: full assessment after 2 or more falls, an injury, frailty, an hour on the floor or fainting; one mild fall with poor balance needs exercise. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
-Guidelines recommend the **Timed Up and Go (TUG)** test. Time the patient rising, walking 3 m, turning, returning and sitting down. Also note how well they walk.
+Guidelines recommend the **Timed Up and Go (TUG)** test. Time the patient rising, walking 3 m, turning, returning and sitting down. Also note how well they walk. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
 In a systematic review of 25 studies its power to predict falls in the community was limited, and no cut-point could be recommended.
 
 Mobility screens are not disability scales (Barthel index, Functional Independence Measure) or frailty scores (Fried phenotype).
 
-> Current practice (not the book): Exam: no cut-point for the Timed Up and Go. Now: gait speed below 0.8 m/s marks a raised fall risk. The alternative is a Timed Up and Go of more than 15 seconds. <span class="study-source-link">— World Falls Guidelines, 2022</span>
+> Current practice (not the book): Exam: the Timed Up and Go alone cannot reliably predict who will fall in the community. Now: gait speed below 0.8 m/s marks a raised fall risk. The alternative is a Timed Up and Go of more than 15 seconds. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
 Simple tests measure stepping, chair rises, gait, and standing balance. The table compares four validated community screens alongside the bedside Romberg test.
 
@@ -156,7 +156,7 @@ Simple tests measure stepping, chair rises, gait, and standing balance. The tabl
 **How to read mobility and fall-risk screening tests (Table 43-2)**
 
 - **Timed balance/strength cutoffs:** **Alternate Step >10 s** (17 s clearly flags impairment), **Sit to Stand >12 s**, and **SPPB** scores 0–4 per task (total 0–12).
-- **TUG & World Falls rule:** Hazzard sets **no TUG cut-point** (record time and gait quality); World Falls Guidelines (2022) stratify fall risk using **gait speed <0.8 m/s** (preferred) or **TUG >15 s**.
+- **Falls assessment:** record the time and watch the gait. Over 12 seconds prompts further assessment.
 - **Exam trap:** mobility screens are distinct from disability scales (Barthel, Functional Independence Measure), frailty scores (Fried), and osteoporosis T-scores (fracture fragility, not fall risk).
 
 An Alternate Step Test of **17 seconds** signals balance impairment and future fall risk. By contrast, a low bone-density T-score (−2.7) reflects fracture fragility rather than fall risk. Moreover, the validation study behind these cutoffs showed only poor-to-fair accuracy and omitted the SPPB. With a cut-off of 10 seconds for the Alternate Step Test, sensitivity for multiple falls was 0.69 and specificity 0.56<span class="study-source-link"> (Tiedemann, 2008)</span>. With a cut-off of 12 seconds for the Sit to Stand Test, they were 0.66 and 0.55.
@@ -309,7 +309,7 @@ Table 43-3 (p. 638): what the four exercise programs that prevent falls consist 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Timed Up and Go (TUG) | In the community no cut-point predicts falls.<br>In a geriatric assessment, over 12 seconds calls for evaluation.<br>Now more than 15 seconds marks a raised risk. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2026, 2023</span> |
+| Timed Up and Go (TUG) | **Prediction:** no single cutoff reliably predicts community falls.<br>**Assessment:** over 12 seconds prompts evaluation.<br>**World Falls Guidelines:** over 15 seconds flags higher risk. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2026, 2023</span> |
 | Exercise in the community | It cuts falls by 23%.<br>It works best with a strong challenge to balance and three or more hours a week.<br>Rapid stepping training cut falls by 52%. | <span class="study-source-link"><a href="?chapter=43#p638">p. 638</a></span> · <span class="exam-chip">2023</span> |
 | Home safety by an occupational therapist | Intensive visits can cut falls by 21%.<br>In high-risk groups they can cut them by 39%. | <span class="study-source-link"><a href="?chapter=43#p640">p. 640</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Cataract surgery | On the first eye it cuts falls by 34%.<br>On the second eye the reduction was similar (32%) but not significant. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025, 2021</span> |

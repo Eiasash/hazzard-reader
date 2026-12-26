@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1069",
+      "date": "2026-12-26",
+      "changes": [
+        "Numbers that seemed to contradict each other now say what each one decides: walking tests (Mobility), residual urine (Incontinence), blood pressure by condition (Hypertension), HbA1c and blood pressure (Diabetes), protein, calcium and vitamin D (Nutrition), sick-day steroids (Endocrine disorders).",
+        "117 practice questions have a new explanation: it starts from the patient in front of you, and each wrong choice says why it fails here and when it would be right.",
+        "73 crowded table cells are broken into short lines."
+      ]
+    },
+    {
       "version": "v1068",
       "date": "2026-12-26",
       "changes": [

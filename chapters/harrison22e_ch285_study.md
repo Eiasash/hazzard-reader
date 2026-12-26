@@ -106,7 +106,7 @@ Coronary angiography timing is driven strictly by hemodynamic/clinical stability
 
 | Invasive strategy (Fig. 285-4, p. 2111) | Qualifying criteria | Next procedural step |
 | :--- | :--- | :--- |
-| **Immediate invasive (<2 hours)** | **≥1 Very High Risk feature:** (1) cardiogenic shock or **hemodynamic instability**, (2) acute HF from ongoing ischemia, (3) cardiac arrest post-presentation, (4) life-threatening arrhythmias, (5) mechanical MI complications, (6) refractory angina despite medical therapy, (7) recurrent dynamic ischemic ECG changes | Emergency angiography + culprit PCI (CABG if unfavorable anatomy) |
+| **Immediate invasive (<2 hours)** | **≥1 Very High Risk feature:**<br>(1) cardiogenic shock or **hemodynamic instability**,<br>(2) acute HF from ongoing ischemia,<br>(3) cardiac arrest post-presentation,<br>(4) life-threatening arrhythmias,<br>(5) mechanical MI complications,<br>(6) refractory angina despite medical therapy,<br>(7) recurrent dynamic ischemic ECG changes | Emergency angiography + culprit PCI (CABG if unfavorable anatomy) |
 | **Early invasive (<24 hours)** | **≥1 High Risk feature** (hemodynamically stable): (1) **confirmed NSTEMI**, (2) **GRACE score >140**, (3) **transient ST elevation**, (4) dynamic ST or T-wave changes | Early angiography + culprit PCI (single-stage complete multivessel PCI unless shock, AKI/severe comorbidities, or complex anatomy → staged PCI or Heart Team CABG) |
 | **Selective invasive** | **Non-high risk** (none of the above) | Clinical & noninvasive testing (stress test or coronary CTA); catheterize if epicardial stenosis, recurrent rest pain/ST changes, positive cTn, or severe stress ischemia (pp. 2111–2112) |
 

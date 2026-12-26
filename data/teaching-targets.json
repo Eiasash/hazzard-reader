@@ -12608,7 +12608,7 @@
     "study-target": [
       "99s",
       "full",
-      "a1c 7 5 to 8 0 fasting 100"
+      "hba1c 7 5 to 8 0 fasting 100"
     ]
   },
   "mcq-94bdb2ba9372fef80bfd3783": {
@@ -14869,7 +14869,7 @@
     "study-target": [
       "99s",
       "full",
-      "a1c 7 5 to 8 0 fasting"
+      "hba1c 7 5 to 8 0 fasting 100"
     ]
   },
   "mcq-6334045bcaf8296d2a9bfc3f": {
