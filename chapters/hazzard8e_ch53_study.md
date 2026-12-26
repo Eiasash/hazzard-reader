@@ -358,6 +358,7 @@ Most of these cannot be changed, but other illnesses can be stabilized before su
 
 - Hazzard prints contralateral femoral-neck bone loss of more than 4.5% versus 0.5% expected as 12.5 times higher, whereas the underlying study reported 4.9% versus 0.4% (an adjusted 11.8-fold difference) on p. 796.
 - Hazzard states that one of three arrangements must be ready before discharging a patient to a multistory home, then lists four options on p. 798.
+- Figure 53-2 on p. 795 gives the colour of the femoral head to "femoral neck fracture" and the colour of the neck to "intertrochanteric fracture". The neck fracture lies in the neck, inside the capsule.
 
 ## Key numbers
 
