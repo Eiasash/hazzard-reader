@@ -463864,20 +463864,6 @@
       "firstSix": "The authors propose that RS diagnostic",
       "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
     },
-    "study/30s/sentence/fcec29752f257978da1c@fcec29752f257978da1ce22a61d73338af75cd359d66644598ed544ecbe091fb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 416",
-      "firstSix": "Since fats have twice the energy",
-      "sha256": "957b040a3837e623286db45befc2b1d4fd422aa4dc7bfe930704dce065093c32",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 416",
-          "firstSix": "However this approach may not be",
-          "sha256": "cd15b8139ef75cb053af3d3c5b8e1eb859b9599d7dfc56442df4cb30bdd8e98d"
-        }
-      ]
-    },
     "study/30s/sentence/2b4f54c1772bbb528205@2b4f54c1772bbb528205185d763ae54877e8fb2cbb936d8c1eff71779870e4e8": {
       "source": "Hazzard 8e",
       "locator": "p. 420",

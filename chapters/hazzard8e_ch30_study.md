@@ -327,8 +327,6 @@ This risk is particularly high in bed-bound patients with injury, infection or a
 
 Because micronutrient needs drop less than energy needs, meals must be nutrient dense.
 
-A frail patient who is losing weight may need a high-fat diet.
-
 ### Protein
 
 <span id="protein-purpose"></span>**Which protein target applies?**
