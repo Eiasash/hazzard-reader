@@ -373210,18 +373210,6 @@
       "firstSix": "7 Severely Frail Completely dependent for",
       "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630"
     },
-    "question/mcq-2f9b0a4a271f750ea9bfb769/opening@37dd3c1e5f8ae8e3104002a958b90bc259648627ab74236b3a5742e517dd6e45": {
-      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "7 Severely Frail Completely dependent for",
-      "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630"
-    },
-    "question/mcq-2f9b0a4a271f750ea9bfb769/opening@28035ae41d88f0a38eba93d5cb468c4bb1b7de8dfb17825de47cff4fcc0e3364": {
-      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "7 Severely Frail Completely dependent for",
-      "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630"
-    },
     "question/mcq-2f9b0a4a271f750ea9bfb769/trap@475abcb6227d7a98874638c97442881ee14ffd57d8026ffaf93484805fa5e49b": {
       "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
       "locator": "PDF p. 1",
@@ -373845,18 +373833,6 @@
       "locator": "p. 1480",
       "firstSix": "Evaluation of Anemia Initial work-up for",
       "sha256": "8811951e7fff6489885cbcbb4337a28168e5432f58a06689f299d03fb39a3fb7"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/opening@3b430e4c882873b2eece79b5442dfb6f445aa3bb1476f005f6280d485d39d233": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1294",
-      "firstSix": "The bone marrow is hypoproliferative while",
-      "sha256": "440a09a1213f3ff3469b79ca2c21f654f80ce57cf6bcc4ae30404c8899cc6a44"
-    },
-    "question/mcq-5967f5970f29d909cde6fe19/opening@afbcbab8fc2b8d432c6ae380af68f2b5bc666a235c1efc6bb2dbcaf76c131947": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1294",
-      "firstSix": "The cause of anemia may be",
-      "sha256": "77f71d74bb6e33e0e6a0a30409e64be52d74ec50c60cd873a6f734439115c51c"
     },
     "question/mcq-5967f5970f29d909cde6fe19/trap@6451c6b42cee05db574cb34f9316c2167acd867460ae55f53e429004885d7ad6": {
       "source": "Harrison 22e",
@@ -375292,54 +375268,6 @@
       "firstSix": "This is a 19-item clinician-administered instrument",
       "sha256": "a8280a806f1830d3bd6dd04b910190d5f55315203a5273e59c49425232b4386f"
     },
-    "question/mcq-3aba7262732834f847c78921/option/1@6071d172c20d972489116909da7c995921121f870e7c5d8ad52817cb247376d6": {
-      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Marked mydriasis rather than miosis may",
-      "sha256": "b59f383db3b12fbc5b5f02bd3e7dbde2219dd4c109ee3716637a01ec44eec0cd"
-    },
-    "question/mcq-3aba7262732834f847c78921/option/1@7f853097bc6f54bceadf9c4414f75d873113c41ef7a06c1e826ac8364d20e2e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
-    "question/mcq-3aba7262732834f847c78921/opening@df736b386e7825352a86331c6a7a856c55911e8d8a6bde8420b539984d8e6be7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
-    "question/mcq-3aba7262732834f847c78921/opening@34ff0f64fd9e196d2b1b11ca59bded8f199adb7bb55de6ca8c799f12e31c6407": {
-      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Meperidine causes miosis even in total",
-      "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd"
-    },
-    "question/mcq-3aba7262732834f847c78921/trap@82e69476380cedbfe209839db819de29bc1fb8984fb6081fef7e4db274894852": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
-    "question/mcq-3aba7262732834f847c78921/trap@89128c5b4fdc2c87d2edf95a941ff9a952b0aa3580459cc99f1b8d56befd224b": {
-      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Marked mydriasis rather than miosis may",
-      "sha256": "b59f383db3b12fbc5b5f02bd3e7dbde2219dd4c109ee3716637a01ec44eec0cd"
-    },
-    "question/mcq-3aba7262732834f847c78921/key-note@da1b6c44182432c71d994f5c108593fbb179eccdfcab64658a007d186f3da1b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 143",
-      "firstSix": "TABLE 9-5 CAUSES OF PUPILLARY CHANGES",
-      "sha256": "dde52bd539df7afc3edda1760e19de6f2038a61c1f311a7d7898611d8fc350c1"
-    },
-    "question/mcq-3aba7262732834f847c78921/key-note@72e9e415470f5dd8ce29b4aee044ee12c03505fcbf43c8e8cbdd6caba45de908": {
-      "source": "guidelines/DailyMed-Demerol-b31d1308.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "Meperidine causes miosis even in total",
-      "sha256": "4e1c2a5e108bcd39d92dedec60f6f64189795f50e9375ce75143b4f311499dfd"
-    },
     "question/mcq-07f28315122babbb543388c7/option/0@92b983c99e7d26c89031a7d8ce8f556daa80c356292330cd4bc1157a3aafb7eb": {
       "source": "Hazzard 8e",
       "locator": "p. 315",
@@ -375945,18 +375873,6 @@
       "locator": "section: The Clinical Problem",
       "firstSix": "Given the challenge of predicting life",
       "sha256": "a761f9821a5a957b1381c812342e58033e1b09a9fa80c1898cc359b8fa2f08ac"
-    },
-    "question/mcq-7f8661f001992e760b345025/opening@dce830d7937aa5543343f1aef0e0c2bcb572073fae0046f9573b7e1d57c27c19": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
-      "locator": "section: References",
-      "firstSix": "The patient must have had at",
-      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
-    },
-    "question/mcq-7f8661f001992e760b345025/opening@4a754593d2e2f745fa0f406c64febe15f51353e07b4d12ecd2d03da431bc8c80": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
-      "locator": "section: References",
-      "firstSix": "The patient must have had at",
-      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
     },
     "question/mcq-7f8661f001992e760b345025/option/1@1e4e713259b9884152849e189afb0cf75d254b87f952761d6aada8dfba2ad4fb": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
@@ -406692,7 +406608,7 @@
     },
     "question/mcq-3d60e8389cee84e29759c6f2": {
       "issue": "C30",
-      "change": "36917877f4ad586e5067e5a7664a1b130d0f2ea510bdcc2636ce8571db1c6350"
+      "change": "b8273b0dd197cf38a0df385d4c9fe019b135af56d377d894ffe562ffd03317f4"
     },
     "question/mcq-3d61a14b4b507a2f39b1f914": {
       "issue": "closeout2212/mcq-3d61a14b4b507a2f39b1f914",
@@ -417364,7 +417280,7 @@
     },
     "question/mcq-b31e127c805d6ecf0a4eff18": {
       "issue": "C30",
-      "change": "1a15c546f8950b1c440def0000caf64f92efb00a93931c2816203c6752ad0dff"
+      "change": "69f3e2caf3989eaca8ee642dda639dfd83aa78cfead76c025608bcf85ffdd2ff"
     },
     "question/mcq-b31f74bd706d5a94f93a8823": {
       "change": "79b92e748aa55456ea6833a1588128ae8fdc8ece541a16458f65878287f54bde",
@@ -423444,7 +423360,7 @@
     },
     "question/mcq-f7735918f08e6078d520ac33": {
       "issue": "C30",
-      "change": "d8af3cb03127c7142d517d701b40211a61a98dcefef260d65030d7f0a0b294fe"
+      "change": "20de4b7ae5d2707b6f3ea4947732c04db922ba3b304133ff4db152402609d980"
     },
     "question/mcq-f779540fe0e0a119768488df": {
       "issue": "parked-unchecked-16.12.2026",
