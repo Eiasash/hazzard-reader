@@ -520729,12 +520729,6 @@
         }
       ]
     },
-    "study/106s/row/f7de754083f80146a999@2a07e6358a873c0e81c85aecdc93c9444d5789721af9c7acb50ecf8400ba076b": {
-      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
-      "locator": "section: drug_interactions",
-      "firstSix": "Table 11 Drugs That are Affected",
-      "sha256": "12a89acf46bbda145f8bcf036e2f2653f5c2f4d5120973778244d1866ae6a757"
-    },
     "study/106s/row/200d73c07c61295edb8a@0bf5ccb97f10ccca7f38bb0c2654169781e7de51aee31a9731f4d740aed669b1": {
       "source": "Hazzard 8e",
       "locator": "p. 1709",
@@ -520775,12 +520769,6 @@
       "firstSix": "The presence or absence of odorous",
       "sha256": "a0f3129ca94914009111d088bb0791a3c0c0af2b9e11a928620cbbee815e4ce3"
     },
-    "study/106s/row/4f6c2747d6e2a4d23b21@06ce3a2b29e241a7b28bfb93fda06dcd5814418614e0a80e044dd88ff71c9aa3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1709",
-      "firstSix": "Complicated UTI 800 160 mg orally",
-      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
-    },
     "study/106s/sentence/6c7b90433a8c8a54faa1@6c7b90433a8c8a54faa11b519e98b6cc9bc93d697e020ee1703c80028869f425": {
       "source": "Hazzard 8e",
       "locator": "p. 1707",
@@ -520792,20 +520780,6 @@
           "locator": "p. 1705",
           "firstSix": "Attempts should be made to collect",
           "sha256": "e5bd8e7a65999eabcc874a30c8b4dc0640e9333158630145c19d24d5fabce613"
-        }
-      ]
-    },
-    "study/106s/row/4f6c2747d6e2a4d23b21@0b3601868eb42b93fa6de0d92c890799ea96b64d5face5830dad0815839d30a6": {
-      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Commonly seen adverse reactions include tendinitis",
-      "sha256": "cc3ad62ec1eb908e7fab27aa1d767bc010a80cfd6cc03c21643a2c974cb079c1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1709",
-          "firstSix": "These side effects include prolongation of",
-          "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875"
         }
       ]
     },
@@ -520890,20 +520864,6 @@
       "locator": "section: CONCLUSIONS AND RELEVANCE",
       "firstSix": "In this randomized clinical trial daily",
       "sha256": "59cadafe211ee8db3022a306a939ec61e25b24d258a743b4340df497f076bb9d"
-    },
-    "study/106s/row/bf1448a9b1862641ba0a@5891399d839e8dd1183b9554c0fcfd53a1e55c67282cada7b40566da789c113f": {
-      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Avoid ciprofloxacin in patients with known",
-      "sha256": "406774603d421ac35deddbd46d2118849c6a2c42026d0ca2586140f4e31d201e",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1171",
-          "firstSix": "Risk of arrhythmia increases when these",
-          "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
-        }
-      ]
     },
     "study/106s/sentence/36edc8003fbc29224310@36edc8003fbc29224310cfc524ace3fd248a095b619d6ae4e11e7b32ef1562da": {
       "source": "Hazzard 8e",
@@ -521051,26 +521011,6 @@
       "firstSix": "Therefore current recommendations are to use",
       "sha256": "1dd63c8edf4cab7c03dcf8694f0204b996f2fe822fadefc7864b3838d22336dc"
     },
-    "study/106s/row/bff9d32cb7f42fcff4d3@7a4cba4c2e9763dc669f8a52402695509f7f2baddadf90c7f664db384b8069df": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "בבדיקתה סטורציה נמוכה בהאזנה לריאות קרפיטציות",
-      "sha256": "d4355bf2f8b99e0410bd8e65fba82db516938b316e2437a6ddf03a64046ab9d2",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "NITOFURANTOIN",
-          "sha256": "20c7a8aec7fbe5ac720159e7bbcf2847a3bf232d3df4ff9c2ca2e3f8d608b6bd"
-        },
-        {
-          "source": "subspecialty/2021_key.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "88ד",
-          "sha256": "cddef93ad6db66fee880393f210b0ae592879331d4892786a9b71354624c1096"
-        }
-      ]
-    },
     "study/106s/sentence/73512d0e42f26634940d@73512d0e42f26634940d370172cb5ec549b0ac6f33a4760fa1552d8a9b4a820c": {
       "source": "Hazzard 8e",
       "locator": "p. 1706",
@@ -521130,26 +521070,6 @@
           "sha256": "de81ccc68d53e5f063f5e16a48f82787d3b8bfa045a8a0a6ba053a964798f5be"
         }
       ]
-    },
-    "study/106s/row/bf1448a9b1862641ba0a@8f6d4ee004668e70b4ffe3899745bcfdf2c7560f83374bd24cce94a02d217e2d": {
-      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "5.12 Prolongation of the QT Interval",
-      "sha256": "13cfdb53ed19e4f2c5fb47cae573cbcb2549b4a5e1c57c6dd5f7e186a702a54a",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1969",
-          "firstSix": "Patients typically present with near-syncope syncope",
-          "sha256": "43840bf7b607bb77fe567324094bbd0b94be8a7a74c373995b039b2ea17fee7c"
-        }
-      ]
-    },
-    "study/106s/row/4f6c2747d6e2a4d23b21@db606df616671b6d8120d1b70ec00f29b5fc821ba2eab213b59f38b86332f870": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1709",
-      "firstSix": "Complicated UTI 800 160 mg orally",
-      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
     },
     "study/106s/sentence/9df533267fcbc09bf649@9df533267fcbc09bf6492ab5ced51aeb6bcd23a4a41c5e641c01364c4272d0ad": {
       "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
@@ -521543,20 +521463,6 @@
       "firstSix": "a For patients with sepsis due",
       "sha256": "59fafc97ecb95cad38ce3c4e4da97b30942659d47e99b817fbc05029bba1e332"
     },
-    "study/106s/row/4f6c2747d6e2a4d23b21@1b4b141acb473680164d4136ab2d154d4967e0d71aed4abb69bfa9507f8e7b2d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1093",
-      "firstSix": "Fluoroquinolones are highly effective for treating",
-      "sha256": "94b01e96116b9c880ed122152d32cc0cffd6e204d3760acf3fd72ebc62727006",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1709",
-          "firstSix": "FQs are no longer considered first-line",
-          "sha256": "0476cf2c27f72e2f492760f2eaaa58cce00040db8038c13c0a61878d986363e8"
-        }
-      ]
-    },
     "study/106s/sentence/acbb922c343d37e1b3bd@acbb922c343d37e1b3bde69dc7cda56fec09c0ad4a0c0bc3206392cd4d6170fe": {
       "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
       "locator": "section: Recommendations",
@@ -521641,12 +521547,6 @@
       "firstSix": "In older adults that require catheter",
       "sha256": "7b8d5c9be1cc6bc63c34a07f49a671557dc688850f907453835e3068b131b00f"
     },
-    "study/106s/row/bff9d32cb7f42fcff4d3@42c2610c72cdcaff5d1fe5792444fd94e4443b120cfc0f5e0c746a63e024745b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1708",
-      "firstSix": "Nitrofurantoin is listed on the American",
-      "sha256": "a817c0b4c51b09626feded988a3c57ff3d90a08a161746c63ebb31c143acc3e4"
-    },
     "study/106s/sentence/d68489abf0b83cf87d3a@d68489abf0b83cf87d3a19269e639a5a34f5b9e7d84129dea3b351cc2ec1fe00": {
       "source": "Harrison 22e",
       "locator": "p. 1094",
@@ -521722,12 +521622,6 @@
           "sha256": "9316d40d8c4e599507ae84aea5a3cf64c49e8264d389364ca17c8a55e3f37251"
         }
       ]
-    },
-    "study/106s/row/4f6c2747d6e2a4d23b21@dcb77d1e3a239aa72b30eb4a92f282680a3f5ffe188019ce5238943bf41a2d2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1709",
-      "firstSix": "Complicated UTI 800 160 mg orally",
-      "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
     },
     "study/106s/row/cbea6aa573507960ec8c@004ed7e6571f2e07d0fdb1d91e5cae064ad14c1facc26068096bb6afa2f153f6": {
       "source": "Harrison 22e",
@@ -521834,20 +521728,6 @@
       "locator": "p. 1704",
       "firstSix": "If appropriate antibiotic therapy did not",
       "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
-    },
-    "study/106s/row/bff9d32cb7f42fcff4d3@067786628ae9e90151aac6cbfb9294c856d9d8bef10f0f422a2236aa133b6a84": {
-      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "Malaise dyspnea on exertion cough and",
-      "sha256": "82bfef5845e049543b991764524af12284f7ebdfc0e68073e1b6f507949fb011",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
-          "locator": "section: adverse_reactions",
-          "firstSix": "Chronic pulmonary reactions have occurred generally",
-          "sha256": "a16d9133ab4b104e22237040baea77321cc5b780b321fdd005cb9eb49d9fbfcb"
-        }
-      ]
     },
     "study/106s/row/3edf23e5fa7b6aad3e0d@eee8ae882626ac8abfa5947e5be0e805df29fe7984e5fee79f8472724e0936e9": {
       "source": "Hazzard 8e",
@@ -521971,26 +521851,6 @@
         }
       ]
     },
-    "study/106s/row/bff9d32cb7f42fcff4d3@08f427f3dd8639ee6e5a5b691987ec38c9401ccbc9d560f57066f5ed468e0040": {
-      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Chronic pulmonary reactions diffuse interstitial pneumonitis",
-      "sha256": "0f0a8909354bbc8d6650bb474422a4ae31ccd400c0e2df11d4424e6b703e10ca",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "These reactions occur generally in patients",
-          "sha256": "95d4347e2c607044ff7db88af460788c42bea07c8f7b8206030fe4700f44837b"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1708",
-          "firstSix": "It recommends avoiding using nitrofurantoin in",
-          "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
-        }
-      ]
-    },
     "study/106s/sentence/e0c901b6f92892e2e047@e0c901b6f92892e2e0476f6757628e8d1c6996aedcfcba8ad0f708e045ae0bfd": {
       "source": "Harrison 22e",
       "locator": "p. 1093",
@@ -522094,20 +521954,6 @@
           "locator": "p. 1704",
           "firstSix": "If dipstick is negative negative to",
           "sha256": "7e9b8cc01478edac14b56c18aaa996fea09b3acae537e45a82a6d92a9aa3a0cb"
-        }
-      ]
-    },
-    "study/106s/row/4f6c2747d6e2a4d23b21@6dfd8d4686f5fecd688df415b7d2607b3d5924f3ead2693f6f8c5c9fe170b879": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1709",
-      "firstSix": "These side effects include prolongation of",
-      "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1709",
-          "firstSix": "Complicated UTI 800 160 mg orally",
-          "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
         }
       ]
     },
@@ -522395,12 +522241,6 @@
         }
       ]
     },
-    "study/106s/row/f7de754083f80146a999@4aab131c9a3077e62212e4d0c8bcff9872e94545829d94af959c8da0d1dca933": {
-      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "4.2 Tizanidine Concomitant administration with tizanidine",
-      "sha256": "822fba7e05af4fc149f36c42375baeb77202b94d6a32f6447c28bba29410ce2b"
-    },
     "study/106s/sentence/8a91cf96569ae07b1ffc@8a91cf96569ae07b1ffcff03ce079e04f4942ad71404f7bc37cd2abdbabc6a1a": {
       "source": "Hazzard 8e",
       "locator": "p. 1700",
@@ -522426,12 +522266,6 @@
           "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc"
         }
       ]
-    },
-    "study/106s/row/bff9d32cb7f42fcff4d3@87ecd13a3e85398b15a890910a4cbcf9ce94002f72a98161e032dd25a034a1ce": {
-      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "If these reactions occur discontinue nitrofurantoin",
-      "sha256": "ca68665ae3bf1a85a0c0c6e7c940ba7bd768297a12c697361c2424f197432748"
     },
     "study/106s/sentence/442c64c11578eec0edc1@442c64c11578eec0edc1bdd64d5876986e045c2e0c0aaad8fc54e78e7e71ffd8": {
       "source": "Hazzard 8e",
@@ -523216,6 +523050,146 @@
       "locator": "p. 1704",
       "firstSix": "If appropriate antibiotic therapy did not",
       "sha256": "b53b00aa7d5dab5cbc77b633f059058c0e61b4e21db4a0146c3cfc663b7d4e01"
+    },
+    "study/106s/sentence/5891399d839e8dd1183b@5891399d839e8dd1183b9554c0fcfd53a1e55c67282cada7b40566da789c113f": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Avoid ciprofloxacin in patients with known",
+      "sha256": "406774603d421ac35deddbd46d2118849c6a2c42026d0ca2586140f4e31d201e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1171",
+          "firstSix": "Risk of arrhythmia increases when these",
+          "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
+        }
+      ]
+    },
+    "study/106s/sentence/7a4cba4c2e9763dc669f@7a4cba4c2e9763dc669f8a52402695509f7f2baddadf90c7f664db384b8069df": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "בבדיקתה סטורציה נמוכה בהאזנה לריאות קרפיטציות",
+      "sha256": "d4355bf2f8b99e0410bd8e65fba82db516938b316e2437a6ddf03a64046ab9d2",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "NITOFURANTOIN",
+          "sha256": "20c7a8aec7fbe5ac720159e7bbcf2847a3bf232d3df4ff9c2ca2e3f8d608b6bd"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "88ד",
+          "sha256": "cddef93ad6db66fee880393f210b0ae592879331d4892786a9b71354624c1096"
+        }
+      ]
+    },
+    "study/106s/sentence/1b4b141acb473680164d@1b4b141acb473680164d4136ab2d154d4967e0d71aed4abb69bfa9507f8e7b2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1093",
+      "firstSix": "Fluoroquinolones are highly effective for treating",
+      "sha256": "94b01e96116b9c880ed122152d32cc0cffd6e204d3760acf3fd72ebc62727006",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "FQs are no longer considered first-line",
+          "sha256": "0476cf2c27f72e2f492760f2eaaa58cce00040db8038c13c0a61878d986363e8"
+        }
+      ]
+    },
+    "study/106s/sentence/42c2610c72cdcaff5d1f@42c2610c72cdcaff5d1fe5792444fd94e4443b120cfc0f5e0c746a63e024745b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "Nitrofurantoin is listed on the American",
+      "sha256": "a817c0b4c51b09626feded988a3c57ff3d90a08a161746c63ebb31c143acc3e4"
+    },
+    "study/106s/sentence/08f427f3dd8639ee6e5a@08f427f3dd8639ee6e5a5b691987ec38c9401ccbc9d560f57066f5ed468e0040": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Chronic pulmonary reactions diffuse interstitial pneumonitis",
+      "sha256": "0f0a8909354bbc8d6650bb474422a4ae31ccd400c0e2df11d4424e6b703e10ca",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "These reactions occur generally in patients",
+          "sha256": "95d4347e2c607044ff7db88af460788c42bea07c8f7b8206030fe4700f44837b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "It recommends avoiding using nitrofurantoin in",
+          "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+        }
+      ]
+    },
+    "study/106s/sentence/4aab131c9a3077e62212@4aab131c9a3077e62212e4d0c8bcff9872e94545829d94af959c8da0d1dca933": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4.2 Tizanidine Concomitant administration with tizanidine",
+      "sha256": "822fba7e05af4fc149f36c42375baeb77202b94d6a32f6447c28bba29410ce2b"
+    },
+    "study/106s/sentence/87ecd13a3e85398b15a8@87ecd13a3e85398b15a890910a4cbcf9ce94002f72a98161e032dd25a034a1ce": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If these reactions occur discontinue nitrofurantoin",
+      "sha256": "ca68665ae3bf1a85a0c0c6e7c940ba7bd768297a12c697361c2424f197432748"
+    },
+    "study/106s/sentence/32b33c7b100d945e9d99@32b33c7b100d945e9d99e67304c76a3485591d490bf968c0dc0a931fa443091c": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Table 11 Drugs That are Affected",
+      "sha256": "12a89acf46bbda145f8bcf036e2f2653f5c2f4d5120973778244d1866ae6a757"
+    },
+    "study/106s/sentence/fe13bc94837d40f25daa@fe13bc94837d40f25daa3ced2104aa855d0974d039357978d2066a435f3e21e5": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.12 Prolongation of the QT Interval",
+      "sha256": "13cfdb53ed19e4f2c5fb47cae573cbcb2549b4a5e1c57c6dd5f7e186a702a54a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1969",
+          "firstSix": "Patients typically present with near-syncope syncope",
+          "sha256": "43840bf7b607bb77fe567324094bbd0b94be8a7a74c373995b039b2ea17fee7c"
+        }
+      ]
+    },
+    "study/106s/sentence/ffa2e9a1751f04f2d0d5@ffa2e9a1751f04f2d0d55011af10f09c9302b5e18f072df6dc24fc118a9b1b8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "These side effects include prolongation of",
+      "sha256": "21d0c86326099f066891712f3314edd13670612f37e2a0391224e95cf1452875",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1709",
+          "firstSix": "Complicated UTI 800 160 mg orally",
+          "sha256": "cf42e24468b2448ae4c60fc67b13bafff240d056f41721456f971145b8342aa9"
+        },
+        {
+          "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Commonly seen adverse reactions include tendinitis",
+          "sha256": "cc3ad62ec1eb908e7fab27aa1d767bc010a80cfd6cc03c21643a2c974cb079c1"
+        }
+      ]
+    },
+    "study/106s/sentence/d63b23a12b39f1d7f243@d63b23a12b39f1d7f24365558e943bc32853bfaead5bf306269f412bb864b71d": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Malaise dyspnea on exertion cough and",
+      "sha256": "82bfef5845e049543b991764524af12284f7ebdfc0e68073e1b6f507949fb011",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+          "locator": "section: adverse_reactions",
+          "firstSix": "Chronic pulmonary reactions have occurred generally",
+          "sha256": "a16d9133ab4b104e22237040baea77321cc5b780b321fdd005cb9eb49d9fbfcb"
+        }
+      ]
     }
   },
   "corrections": {

@@ -253,12 +253,10 @@ Most of these studies left out catheters, severe sepsis, a weak immune system, a
 
 **Harm from nitrofurantoin and fluoroquinolones**
 
-| The drug | What you see, and what to do |
-|---|---|
-| **Nitrofurantoin for months** | Breathlessness grows slowly, with a cough. **Exam:** low saturation, fine crackles on both sides (2021).<br>It can also harm liver and nerves.<br>Think of the drug and stop it. Prolonged use risks pulmonary fibrosis, so avoid it as long-term prevention. |
-| **Fluoroquinolone and the QT interval** | She faints, and the ECG shows a long QT.<br>Do not add it to amiodarone, an antipsychotic or another QT-prolonging drug. |
-| **Fluoroquinolone, other harms** | Tendon pain or a ruptured tendon. Rupture or dissection of the aorta. Low or high blood sugar. Confusion, hallucinations or anxiety; peripheral neuropathy. Colitis from *Clostridioides difficile*.<br>In simple cystitis, use it only when nothing else fits. |
-| **Ciprofloxacin with tizanidine** | Her blood pressure falls and she is drowsy. The two are contraindicated together. |
+- **Nitrofurantoin for months:** breathlessness grows slowly, with a cough. **Exam:** low saturation, fine crackles on both sides (2021). It can also harm liver and nerves. Think of the drug and stop it. Prolonged use risks pulmonary fibrosis, so avoid it as long-term prevention.
+- **Fluoroquinolone and the QT interval:** she faints, and the ECG shows a long QT. Do not add it to amiodarone, an antipsychotic or another QT-prolonging drug.
+- **Fluoroquinolone, other harms:** tendon pain or a ruptured tendon; rupture or dissection of the aorta; low or high blood sugar; confusion, hallucinations or anxiety; peripheral neuropathy; colitis from *Clostridioides difficile*. In simple cystitis, use it only when nothing else fits.
+- **Ciprofloxacin with tizanidine:** her blood pressure falls and she is drowsy. The two are contraindicated together.
 
 **Trimethoprim-sulfamethoxazole (TMP-SMX) beside another drug**
 
