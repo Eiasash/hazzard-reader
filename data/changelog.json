@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1083",
+      "date": "2026-12-27",
+      "changes": [
+        "If the phone or the installed app crashes in the middle of a set, the answers you gave just before it are brought back when you open it again."
+      ]
+    },
+    {
       "version": "v1082",
       "date": "2026-12-27",
       "changes": [
