@@ -2,7 +2,9 @@
 
 # Applied Clinical Geroscience
 
-Geroscience investigates how fundamental biological mechanisms of aging drive susceptibility to multiple chronic diseases and geriatric syndromes, with the clinical goal of extending **healthspan**—years lived in active health before functional limitation and dependence—rather than merely prolonging survival. For clinicians caring for older adults, mastering applied clinical geroscience serves two daily purposes: understanding how future aging-directed clinical trials are designed and interpreted, and counseling patients safely about repurposed drugs, dietary regimens, and commercial "anti-aging" therapies ahead of rigorous human proof.
+Geroscience investigates how fundamental biological mechanisms of aging drive susceptibility to multiple chronic diseases and geriatric syndromes, with the clinical goal of extending **healthspan**—years lived in active health before functional limitation and dependence—rather than merely prolonging survival.
+
+For clinicians caring for older adults, mastering applied clinical geroscience serves two daily purposes: understanding how future aging-directed clinical trials are designed and interpreted, and counseling patients safely about repurposed drugs, dietary regimens, and commercial "anti-aging" therapies ahead of rigorous human proof.
 
 ## The geroscience hypothesis and hallmarks of aging
 
@@ -160,11 +162,11 @@ Enrollment must balance futility or harm in severely impaired patients against l
 **Algorithm — designing a translational geroscience clinical trial (p. 599–601)**
 
 ```flow
-Strong preclinical animal data or pleiotropic human single-disease data -> human pilot study for safety, dosing, and target engagement (p. 599)
-Target functional rebound after an acute physiologic stressor such as surgery, trauma, or myocardial infarction (p. 600)?
-yes: Resilience trial measuring short-term recovery, 30-day survival, or length of stay; watch for stressor heterogeneity and acute-illness harm (p. 600)
-no: Healthspan trial measuring time to new chronic diseases across diverse disease families, plus functional outcomes and aging biomarkers (p. 600)
-Enroll diverse geriatric-centric cohorts, stratifying by function, comorbidities, or biomarkers while avoiding severe futility or ultra-healthy low-event extremes (pp. 600–601)
+Strong data from animals, or from a human disease where the drug acts in many ways -> A small human study for safety, dose and whether the drug reaches its target
+Is the aim to recover from an acute stress such as surgery, trauma or myocardial infarction?
+yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. The stressors differ, and acute illness can bring harm
+no: Do a healthspan trial, which measures the time to new chronic diseases from different families, and also function and biomarkers of aging
+Take in different kinds of older people, and group them by function, comorbidities or biomarkers. Leave out those whom no treatment can help, and the very healthy, who have few events
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=40#p598">Hazzard pp. 598–601</a></p>
@@ -197,9 +199,9 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 **Pathway — progressive validation of an aging trial biomarker (p. 602)**
 
 ```flow
-Demonstrate association with chronologic age -> confirm association with long-term mortality (p. 602)
-Confirm association with multiple age-related conditions and outcomes -> show longitudinal sensitivity to change (p. 602)
-Link biomarker change to change in clinical outcome risk -> prove mediation within an effective intervention using an accepted geroscience outcome (p. 602)
+The marker goes with age -> It also goes with long-term mortality
+It goes with several conditions and outcomes of age -> It changes over time
+When it changes, the risk of the clinical outcome changes too -> In a treatment that works, the marker explains the effect on an accepted geroscience outcome
 ```
 
 ### Candidate biomarker classes
@@ -230,10 +232,10 @@ Aging commands major commercial attention. Early geroscience candidates include 
 **Algorithm — counseling older patients about anti-aging therapies (p. 593, 602–603)**
 
 ```flow
-Patient asks about repurposed drugs, supplements, or commercial anti-aging clinic regimens (p. 593, 602)
-Supported by rigorous controlled human clinical trials and regulatory approval for clinical endpoints (p. 593, 602)?
-yes: Review clinically meaningful healthspan or disease benefits and individualized risks with the patient (p. 599, 602)
-no: Advise against unproven use; explain that mechanistic plausibility or animal survival is not proof, some age changes may be adaptive, and older adults face heightened harm (p. 593, 602–603)
+The patient asks about old drugs for a new use, supplements or an anti-aging clinic
+Is there support from rigorous controlled human trials, and an approval for clinical endpoints?
+yes: Go over the benefits that matter and the patient's own risks
+no: Advise against it, and explain that a good theory or longer life in animals is not proof, that some changes of age may be helpful, and that older adults are harmed more easily
 ```
 
 ### Barriers to clinical translation
@@ -263,9 +265,9 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 | 8 / 12 | Aging pillars in Hazzard (8) vs. the 2023 canonical hallmarks (12) | — |
 | Up to 40% | Rodent lifespan gain from food restriction without malnutrition, first seen in the 1930s | — |
 | 7 of 26 | Drugs that significantly extended mouse lifespan in the Interventions Testing Program (plus rapamycin + metformin) | — |
-| 4 → 3 | Four shared predisposing factors predict three syndromes: urinary incontinence, falls, functional dependence | — |
-| 2 models | Geroscience trial designs: healthspan (slow decline) vs. resilience (acute stressor) | — |
-| 25% | CALERIE prescribed calorie restriction for 2 years in nonobese adults; 11.7% was achieved | — |
+| 4 and 3 | Four shared predisposing factors predict three syndromes: urinary incontinence, falls, and functional dependence. |
+| 2 models | Geroscience trials test healthspan (slow decline) or resilience (an acute stressor). |
+| 25% | The calorie restriction that CALERIE prescribed for 2 years in nonobese adults. The restriction achieved was 11.7%. |
 | 30 days | Resilience-trial endpoint example: survival after myocardial infarction | — |
 | 6 criteria | Progressive steps to validate an aging biomarker (Table 40-5) | — |
 | 2 prerequisites | Step 6 (mediation) needs an accepted geroscience outcome and an intervention proven to change it | — |

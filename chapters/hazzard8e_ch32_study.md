@@ -2,7 +2,9 @@
 
 # Oral Health
 
-The oral cavity coordinates eating, speech, sensation, host defense, and social interaction, so oral disease directly threatens nutrition, airway safety, and quality of life in older adults. Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are not inevitable results of healthy aging; they reflect dental disease, systemic illness, medications, and barriers to daily hygiene and care. Routine oral screening—always removing dentures first—prompt biopsy of nonhealing lesions, adaptive daily hygiene, and evidence-based coordination with dental teams prevent pain, aspiration, and late-stage oral cancer.
+The oral cavity coordinates eating, speech, sensation, host defense, and social interaction, so oral disease directly threatens nutrition, airway safety, and quality of life in older adults.
+
+Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are not inevitable results of healthy aging; they reflect dental disease, systemic illness, medications, and barriers to daily hygiene and care. Routine oral screening—always removing dentures first—prompt biopsy of nonhealing lesions, adaptive daily hygiene, and evidence-based coordination with dental teams prevent pain, aspiration, and late-stage oral cancer.
 
 ## Essential functions of the oral cavity and local infections
 
@@ -14,7 +16,7 @@ Salivary glands support seven oral functions. They protect teeth and soft tissue
 - Antimicrobial activity
 - Mediating taste and repairing mucosa
 
-Saliva carries antiviral, antibacterial, and antifungal proteins; it also contains biomarkers of systemic inflammation such as C-reactive protein and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries. Healthy older adults retain intact salivary output and food enjoyment. They experience only slight chewing and swallowing slowing, reduced smell, and modest, quality-specific taste changes.
+Saliva carries antiviral, antibacterial, and antifungal proteins; it also contains biomarkers of systemic inflammation such as C-reactive protein and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries. Healthy older adults retain intact salivary output and food enjoyment. Chewing and swallowing slow only slightly, smell declines, and taste changes are modest and limited to some qualities.
 
 By contrast, medically complex older adults decline across all six oral-pharyngeal processes. When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
 - Holding food in the mouth or pain on biting
@@ -91,7 +93,7 @@ Periodontal disease is more common in older adults and destroys tissue in episod
 
 Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
 
-Untreated periodontitis has been reported to interfere with glycemic control in diabetes. It also associates with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
+Untreated periodontitis has been reported to interfere with glycemic control in diabetes. It is also associated with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
 
 Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** risk. Risk rises sharply in vulnerable patients with these factors:
 - Older age, immunocompromise, or deteriorating health
@@ -128,7 +130,7 @@ Whole saliva comes from three major gland pairs: parotid, submandibular, and sub
 
 **Salivary hypofunction** is objective flow loss, while xerostomia is subjective dry mouth. Neither condition is a normal consequence of aging. Reduced functional reserve instead makes older glands vulnerable to medications and systemic disease.
 
-Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands and milk duct orifices for patency. Apply mild citric acid or lemon juice to test gustatory output.
+Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands. Watch the duct openings while you milk the glands, to check that they are open. Apply mild citric acid or lemon juice to test gustatory output.
 
 Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (<a href="?chapter=32#p457">p. 457</a>).
 
@@ -157,11 +159,11 @@ Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 3
 **Algorithm — evaluation and management of salivary hypofunction (p. 457–458)**
 
 ```flow
-Palpate major glands, milk ducts for patency, and apply mild citric acid or lemon juice for gustatory output (p. 457–458) -> Stop, reduce, switch, or split doses of xerogenic medications (p. 458)
-Residual functional salivary gland tissue present (p. 458)?
-yes: Trial gustatory (sugar-free mints or candies) or masticatory (sugar-free gum) stimulation first, or prescribe a sialogogue (pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily) (p. 458)
-no: Provide saliva substitutes, rinses, moisturizing gels, and frequent sugar-free noncarbonated fluids (p. 458)
-Protect teeth and mucosa with topical fluoride, at least twice-daily hygiene, lip lubrication, and overnight denture removal (p. 458)
+Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop, lower, switch or split the drugs that dry the mouth
+Does the salivary gland still work?
+yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID
+no: Give saliva substitutes, rinses and moisturizing gels, and frequent sugar-free drinks without gas
+Protect the teeth and the mucosa: topical fluoride, brushing at least twice daily, a balm for the lips, and dentures out overnight
 ```
 
 Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower in hepatic impairment<span class="study-source-link"> (US label, 2024)</span>. In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
@@ -193,7 +195,7 @@ Aging epithelium thins and renews more slowly, sometimes forming lingual varicos
 
 ### Lichenoid reactions and jaw osteonecrosis
 
-Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers include arthritis, antihypertensive, antiarrhythmic, antiseizure, and dementia agents.
+Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers are drugs for arthritis, hypertension, arrhythmias, seizures, and dementia.
 
 Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous ones, are associated with a higher risk of jaw osteonecrosis, a severe destruction of oral mucosa and bone. Weigh this rare event against preventing common osteoporotic fractures. The risk is very low with osteoporosis doses and highest with high cancer doses, especially after a tooth extraction<span class="study-source-link"> (European Calcified Tissue Society, 2022; Harrison 22e, p. 3304, 2025)</span>.
 
@@ -213,10 +215,10 @@ Erosive oral disorders fall into three clinical patterns. Distinguish them by on
 **Algorithm — evaluation and biopsy of oral mucosal lesions (p. 459–461, 465)**
 
 ```flow
-Remove all removable dentures and inspect all oral mucosa with bright light, mirror or blade, and dry gauze retraction (p. 459, 465) -> Eliminate suspected trauma such as ill-fitting dentures or culprit medications (p. 460–461)
-Lesion completely healed within 2 to 3 weeks (p. 460–461)?
-yes: Continue preventive hygiene and routine dental follow-up (p. 456, 466)
-no: Perform tissue biopsy to rule out oral squamous cell carcinoma, adding direct immunofluorescence if autoimmune disease is suspected (p. 460–461)
+Take out all dentures, and look at the whole mucosa with a bright light, a mirror or blade, and dry gauze to hold the tongue -> Remove what may cause it, such as a denture that does not fit or a drug
+Has the lesion healed completely within 2 to 3 weeks?
+yes: Go on with preventive hygiene and regular visits to the dentist
+no: Take a biopsy to rule out squamous cell carcinoma of the mouth. If you suspect an autoimmune disease, add direct immunofluorescence
 ```
 
 ### Bullous and mucous membrane pemphigoid
@@ -339,17 +341,17 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 | :--- | :--- | :--- |
 | 20 teeth | Minimum threshold for a functional dentition | — |
 | 2–3 weeks | Biopsy any unhealed oral mucosal lesion | — |
-| > 8 weeks | Exposed jawbone duration defining medication-related osteonecrosis | — |
-| < 40 mm | Painful incisor opening suggesting temporomandibular disorder | — |
+| Over 8 weeks | Jawbone that stays exposed for longer than this defines medication-related osteonecrosis of the jaw. |
+| Under 40 mm | A painful mouth opening narrower than this, measured between the incisors, suggests a temporomandibular disorder. |
 | ≤ 0.1 mL/min | Unstimulated salivary flow item (1 point) in the 2016 Sjögren classification criteria | — |
-| 2 min, 2×/day | Recommended toothbrushing duration and frequency (plus daily flossing) | — |
-| ≥ 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
+| 2 min, 2×/day | How long and how often to brush, with daily flossing. |
+| At least twice a day | The least mouth care for a long-term care resident who has help. Dentures stay out of the mouth overnight. |
 | 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
-| 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days, or miconazole 50 mg/day | — |
+| 10 mg, 5×/day | The clotrimazole dose for mild oral candidiasis, for 7–14 days. Miconazole 50 mg once daily is the other choice. |
 | 100–200 mg/day | Fluconazole for moderate-to-severe oral candidiasis, 7–14 days | — |
 | 5 mg, 3×/day + bedtime | Pilocarpine when residual gland function remains (or cevimeline 30 mg 3×/day) | — |
-| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk cardiac conditions; clindamycin not recommended | — |
-| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (not after anaphylaxis, angioedema, or urticaria) | — |
+| 2 g, 30–60 min prior | Amoxicillin to prevent endocarditis, only for the highest-risk heart conditions. Clindamycin is not recommended. |
+| 500 mg / 100 mg / 2 g | With penicillin allergy: azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g. Do not use cephalexin after anaphylaxis, angioedema, or urticaria with penicillin or ampicillin. |
 | 17.1% mucosal | Bullous pemphigoid with mucosal lesions, northern Israeli cohort of 328 (oral 13.7%, laryngeal 4.9%, genital 3.0%); ocular involvement is rare | 2024, 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
@@ -360,9 +362,12 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 **זכאות לטיפולי שיניים בסל הבריאות למבוטחים שמלאו להם 72 שנים.** מבוטחים שמלאו להם **72 שנים** זכאים דרך קופות החולים למערך רחב של טיפולי שיניים מונעים, משמרים ומשקמים (פרותטיקה):
 - **בלא השתתפות עצמית (פטור מלא):** בדיקה תקופתית שנתית בידי רופא (כולל ייעוץ והכנת תוכנית טיפול), זוג צילומי נשך במסגרת בדיקה, הסרת אבנית (**פעם בחצי שנה**), ו**ארבעה מפגשים ראשונים** להתאמת תותבות והסרת נקודות לחץ.
 - **טיפולים משמרים ומונעים בהשתתפות עצמית מופחתת:** עזרה ראשונה דחופה, צילומי סטטוס או צילום פנורמי (פעם בשנתיים), הקצעת שורשים (רבע פה, עד ארבעה טיפולים בשנתיים), אפליקציה מקומית של פלואוריד או לקה פלואוריד (פעם בשנה), שחזורים (שרף מורכב ואמלגם), עקירות (לרבות כירורגיות) וטיפולי שורש.
-- **שיקום פרותטי ומרפאות ניידות:** תותבות מיידיות, התייעצות מומחים, **תותבות שלמות** (פעם ב-7 שנים לכל לסת, כולל עד 9 מפגשי התאמה והתקנת **עד ארבעה שתלים** לתמיכה בתותבת תחתונה), ו**תותבות חלקיות** (פעם ב-4 שנים לכל לסת, כולל עד 3 כתרים לאחיזה ו-9 מפגשי התאמה). סעיף 31(ג) מקנה שירותי **מרפאות שיניים ניידות** לכלל טיפולי הסל למבוטחים השוהים במרכזים שבהם **150 קשישים או יותר**.
+- **שיקום פרותטי ומרפאות ניידות:** תותבות מיידיות, התייעצות מומחים, **תותבות שלמות** (פעם ב-7 שנים לכל לסת, כולל עד 9 מפגשי התאמה והתקנת **עד ארבעה שתלים** לתמיכה בתותבת תחתונה), ו**תותבות חלקיות** (פעם ב-4 שנים לכל לסת, כולל עד 3 כתרים לאחיזה ו-9 מפגשי התאמה).
+- סעיף 31(ג) מקנה שירותי **מרפאות שיניים ניידות** לכלל טיפולי הסל למבוטחים השוהים במרכזים שבהם **150 קשישים או יותר**.
 
-**טיפולי שיניים לחולים אונקולוגיים ולמקבלי ביספוספונטים או Denosumab.** חולים אונקולוגיים זכאים להשתתפות קופה ב-**50%** בטיפול משמר ומשקם לפני כימותרפיה או הקרנה, ול**כיסוי מלא** לאחר כימותרפיה/הקרנה (ובטיפול לראש-צוואר — כיסוי מלא בלא הגבלת זמן לטיפול תומך, משמר ומשקם) וכן לפני ואחרי כריתת גידול בלסתות. בנוסף, חולים אונקולוגיים המקבלים **ביספוספונטים או Denosumab** בשל מיאלומה נפוצה או גרורות לעצמות זכאים לטיפולי שיניים מונעים, משמרים ומשקמים (**טיפול מקדים בלבד**) בהשתתפות עצמית של **50%** להפחתת הסיכון לנמק לסת תרופתי (MRONJ).
+**טיפולי שיניים לחולים אונקולוגיים ולמקבלי ביספוספונטים או Denosumab.** חולים אונקולוגיים זכאים להשתתפות קופה ב-**50%** בטיפול משמר ומשקם לפני כימותרפיה או הקרנה, ול**כיסוי מלא** לאחר כימותרפיה/הקרנה (ובטיפול לראש-צוואר — כיסוי מלא בלא הגבלת זמן לטיפול תומך, משמר ומשקם) וכן לפני ואחרי כריתת גידול בלסתות.
+
+בנוסף, חולים אונקולוגיים המקבלים **ביספוספונטים או Denosumab** בשל מיאלומה נפוצה או גרורות לעצמות זכאים לטיפולי שיניים מונעים, משמרים ומשקמים (**טיפול מקדים בלבד**) בהשתתפות עצמית של **50%** להפחתת הסיכון לנמק לסת תרופתי (MRONJ).
 
 מקור: חוק ביטוח בריאות ממלכתי (התשנ״ד-1994), התוספת השנייה, חלק ראשון סעיף 31 וחלק שני סעיפים 11 ו-17 (תיקון ק״ת תשפ״ב).
 

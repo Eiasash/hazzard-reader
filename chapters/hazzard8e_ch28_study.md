@@ -92,7 +92,9 @@ Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reve
 
 Regional anesthesia targets peripheral nerves (axillary, femoral, interscalene, intercostal) or the spinal and epidural spaces. Sodium-channel blockade can last **8 to 12 hours**, depending on the dose, or continuously via catheter. It improves pain control while reducing opioid nausea, ileus, and respiratory depression. Incremental IV fentanyl or remifentanil eases positioning, paired with low-dose propofol or dexmedetomidine.
 
-Hip fracture data, now including large randomized trials, show no clear mortality or delirium advantage for regional anesthesia over GA<span class="study-source-link"> (Neuman, N Engl J Med, 2021; Li, JAMA, 2022)</span>. Support comes from the International Fragility Fracture Network, a 2018 meta-analysis, and a >56,000-patient cohort aged ≥50 years. Tailor the modality to patient comorbidities and preferences.
+Hip fracture data, now including large randomized trials, show no clear mortality or delirium advantage for regional anesthesia over GA<span class="study-source-link"> (Neuman, N Engl J Med, 2021; Li, JAMA, 2022)</span>. The International Fragility Fracture Network has no preference for general or neuraxial anesthesia.
+
+A 2018 meta-analysis found no difference in 30-day mortality or serious events. A cohort of over 56,000 patients aged 50 or older found no difference in 30-day mortality. Tailor the modality to patient comorbidities and preferences.
 
 ### Anticoagulation and neuraxial blocks
 
@@ -112,7 +114,7 @@ Match airway management to procedure length and patient tolerance. GA may be the
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
-Cognitive morbidity is the most common postoperative complication in older adults, with overlapping incidences shown below. **Perioperative neurocognitive disorders (PND)** were established in 2018 to align with DSM-5. This Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition framework defines four categories.
+Cognitive morbidity is the most common postoperative complication in older adults, with overlapping incidences shown below. The term **perioperative neurocognitive disorders (PND)** was established in 2018 to match DSM-5. This Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition framework defines four categories.
 
 **Approximate incidence of common postoperative complications**
 
@@ -134,8 +136,8 @@ Cognitive morbidity is the most common postoperative complication in older adult
 | --- | --- |
 | Preexisting neurocognitive disorder | Baseline mild cognitive impairment (MCI) or Alzheimer disease |
 | Postoperative delirium (POD) | Acute fluctuating disturbance of attention and awareness arising within 1 week postoperatively or until discharge (distinct from brief emergence delirium) |
-| Delayed neurocognitive recovery | New cognitive decline ≤30 days after surgery without acute delirium (aligns with mild or major neurocognitive disorder) |
-| Postoperative neurocognitive disorder | Decline persisting or newly diagnosed >30 days and ≤12 months postoperatively (interchangeable with postoperative cognitive dysfunction, or POCD) |
+| Delayed neurocognitive recovery | New cognitive decline within 30 days after surgery, without acute delirium (aligns with mild or major neurocognitive disorder). |
+| Postoperative neurocognitive disorder | Decline persisting or newly diagnosed more than 30 days and up to 12 months after surgery. It is also called postoperative cognitive dysfunction (POCD). |
 
 **How to read perioperative neurocognitive disorder (PND) timing**
 
@@ -151,30 +153,32 @@ Noncardiac POD spans 5%–52% across older studies. A 2020 meta-analysis reporte
 - Falls, hospital readmissions, and posttraumatic stress disorder (PTSD)
 - Caregiver distress
 
-Document baseline cognition before surgery. Positive screening prompts patient disclosure, multicomponent prevention, and caregiver education rather than surgical cancellation. Major POD risk factors include:
+Document baseline cognition before surgery. After a positive screen, surgery is not canceled. Instead, the patient is told that the risk of delirium is higher, and the team acts early to lower it. Teach family and caregivers what to watch for. Major POD risk factors include:
 - Older age and preexisting cognitive impairment
 - Comorbidity or higher American Society of Anesthesiologists (ASA) physical status
 - Emergent surgery and **frailty**
 
-One elective cohort aged ≥70 years had 38%–54% prefrail and 35%–41% frail patients. Separately, preoperative frailty and cognitive screening (FRAIL scale and Animal Verbal Fluency) identified older elective spine-surgery patients at high risk of POD.
+In one study of elective surgical patients aged 70 or older, 38% to 54% were prefrail and 35% to 41% frail. Separately, preoperative frailty and cognitive screening (FRAIL scale and Animal Verbal Fluency) identified older elective spine-surgery patients at high risk of POD.
 
 **Algorithm — perioperative neurocognitive risk and prevention pathway (p. 385, 388–392)**
 
 ```flow
-Screen preoperatively for cognitive impairment and frailty (p. 389)
-Preexisting impairment or frailty detected (p. 389)?
-yes: Inform patient and family of higher POD risk, consider less extensive surgery, consider pEEG monitoring (p. 389–391)
-no: Apply age-adjusted dosing and standard multicomponent delirium prevention bundle (p. 385, 390)
-Keep BP within 20% of baseline, maintain normothermia, and avoid Beers Criteria high-risk drugs (p. 388, 390–392) -> Monitor postoperatively for POD within 1 week, delayed recovery up to 30 days, and POCD up to 12 months (p. 389)
+Before the operation, look for cognitive impairment and frailty
+Is there already impairment or frailty?
+yes: Tell the patient and the family that the risk of POD is higher. Consider a smaller operation, and pEEG monitoring
+no: Give doses that fit the age, and the usual bundle against delirium
+Keep the blood pressure within 20% of baseline and the body temperature normal, and avoid the high-risk drugs of the Beers Criteria -> Look for POD within 1 week, delayed recovery up to 30 days, and POCD up to 12 months
 ```
 
 ### Prevention trials and delirium versus cognitive dysfunction
 
 TIVA versus volatile agents (including xenon) made no difference to POD, and the effect of regional versus GA on POD remains inconclusive. Adjuvant gabapentin or ketamine also fails to prevent POD. Intraoperative **dexmedetomidine** lowered POD in three noncardiac meta-analyses, with potential bradycardia. Evidence for dexmedetomidine in cardiac surgery remains insufficient.
 
-Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested cognitively vulnerable older patients may benefit from less time in burst suppression. Thus, pEEG is practical in preexisting PND or rapid emergence rather than routine prevention.
+Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested cognitively vulnerable older patients may benefit from less time in burst suppression. So pEEG is worth considering with preexisting PND, or when rapid emergence is the goal, but not for routine prevention.
 
-Counsel patients that POD and long-term POCD appear to be **distinct entities**. One cohort showed earlier cognitive crossing after delirium (12 vs 36 months). Another cohort (n = 560; 24% POD) tracked POCD falling from 47% at 1 month to 23% at 2 months. By 6 months, POCD reached 16%, and POCD can occur without prior delirium.
+Counsel patients that POD and long-term POCD appear to be **distinct entities**. In one study, cognitive decline set in at 12 months after surgery in patients with delirium, and at 36 months in those without it.
+
+In another cohort of 560 patients, 24% had POD. Among those with delirium, POCD was found in 47% at 1 month, 23% at 2 months, and 16% at 6 months. POCD can also occur without prior delirium.
 
 ```chart
 type: line
@@ -186,15 +190,17 @@ title: POCD among patients with postoperative delirium over time (%)
 
 ### Long-term dementia risk and surgical extent
 
-Surgical admissions carry no higher cognitive risk than medical admissions: in Whitehall II, major surgical admissions brought only modest cognitive reductions, whereas medical admissions were strongly associated with decline. The Mayo Clinic Study of Aging (n = 1,819) found a small cognitive decline after surgery versus no surgery in the prior 20 years. A Korean cohort (~45,000 aged ≥50 years vs 175,000 controls) showed a 12-year dementia hazard ratio (HR) of 1.28. Matched GA versus regional pairs (7,500 aged ≥66 years) showed no 5-year dementia difference.
+Surgical admissions carry no higher cognitive risk than medical admissions: in Whitehall II, major surgical admissions brought only modest cognitive reductions, whereas medical admissions were strongly associated with decline. The Mayo Clinic Study of Aging (n = 1,819) found a small cognitive decline after surgery versus no surgery in the prior 20 years.
 
-Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neurofilament light (NF-L), or glial fibrillary acidic protein (GFAP). Instead, those neuronal injury markers fell by 5 hours.
+In a Korean cohort of nearly 45,000 surgical patients aged 50 or older, the dementia hazard ratio (HR) over 12 years was 1.28, against 175,000 controls. A study matched 7,500 patients aged 66 or older with GA to as many with regional anesthesia. It found no difference in dementia up to 5 years after surgery.
+
+Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neurofilament light (NF-L), or glial fibrillary acidic protein (GFAP). Instead, these markers of neuronal injury were lower 5 hours after anesthesia.
 
 **Surgical extent** drove dementia risk in a large cohort (~64,000 vs 203,000 controls). Total gastrectomy raised dementia 1.3-fold, whereas partial gastrectomy showed no increase. In patients at increased risk (for example, preexisting dementia), consider minimally invasive or less extensive procedures, or surgery linked to functional improvement (cataract surgery) or to lower dementia risk (carotid endarterectomy, abdominal aortic aneurysm repair).
 
 ### Consensus guidelines and perioperative medication precautions
 
-No drug prevents POD across the **major guidelines**. These panels are the American Geriatrics Society (AGS), the American College of Surgeons (ACS), and the European Society of Anesthesiologists (ESA). They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
+None of the **major guidelines** recommends a drug to prevent POD. These panels are the American Geriatrics Society (AGS), the American College of Surgeons (ACS), and the European Society of Anesthesiologists (ESA). They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
 
 **Guideline panel consensus on postoperative delirium prevention interventions**
 
@@ -223,7 +229,7 @@ Cardiac structural and electrical diseases are common past age 75. A cardiac ane
 
 ### Coronary artery bypass grafting
 
-Clinically significant coronary artery disease (CAD) affects an estimated **30%** of adults >75 years versus 8% <65 years. Superiority of coronary artery bypass grafting (CABG) over percutaneous coronary intervention (PCI) remains unclear. Standard CABG uses GA, intubation, an arterial line, and central venous access, sometimes adding a pulmonary artery catheter.
+Clinically significant coronary artery disease (CAD) affects an estimated **30%** of adults over 75, against 8% under 65. Superiority of coronary artery bypass grafting (CABG) over percutaneous coronary intervention (PCI) remains unclear. Standard CABG uses GA, intubation, an arterial line, and central venous access, sometimes adding a pulmonary artery catheter.
 
 Off-pump CABG (OPCAB) avoids cardiopulmonary bypass (CPB) and aortic manipulation. This may benefit older subgroups despite no proved overall superiority. Minimally invasive left-thoracotomy OPCAB often has higher pain scores and requires one-lung ventilation. Hybrid revascularization pairs off-pump grafting with PCI to shorten GA.
 
@@ -233,7 +239,9 @@ Aortic stenosis (AS) affects **2%–10%** of adults past age 75. Surgical aortic
 
 > Current practice (not the book): Exam: this chapter also replaces the aortic valve in moderate stenosis with symptoms. Now: in moderate stenosis only during bypass, ascending aorta or other valve surgery, as the book's valve chapter also says. <span class="study-source-link">— ESC/EACTS, 2025; Hazzard p. 1152</span>
 
-From age 70, TAVR is the recommended choice when a tricuspid aortic valve has suitable anatomy<span class="study-source-link"> (ESC/EACTS, 2025)</span>. TAVR now extends to the youngest-old (65–74 years) and to low-risk patients. Surgical arterial cutdown requires GA and intubation. Conversion from sedation to GA is common for motion, inability to lie flat, TEE guidance, or complications. Patients lie supine for hours and often avoid ICU (**1- to 2-day** discharge).
+From age 70, TAVR is the recommended choice when a tricuspid aortic valve has suitable anatomy<span class="study-source-link"> (ESC/EACTS, 2025)</span>. TAVR now extends to the youngest-old (65–74 years) and to low-risk patients. Surgical arterial cutdown requires GA and intubation.
+
+Conversion from sedation to GA is common for motion, inability to lie flat, TEE guidance, or complications. Patients lie supine for hours and often avoid ICU (**1- to 2-day** discharge).
 
 Despite rapid discharge, TAVR complications reach 20%. Major events include 2% stroke, 3.6% paravalvular leak, and 6% major bleeding.
 
@@ -256,7 +264,9 @@ MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients a
 
 ### Atrial fibrillation and cardiac rhythm devices
 
-Atrial fibrillation (AF) has a **75-year** median age and likely causes >20% of strokes. Prevalence rises with age: 2.3% >40, 5.9% >65, and 10% >80 years. Ablation lowers recurrence (<50% vs 80% on antiarrhythmics) using GA, arterial access, and possible TEE for left atrial thrombus. Heparin maintains an activated clotting time (ACT) of 250 seconds.
+Atrial fibrillation (AF) has a **75-year** median age. It likely causes more than 20% of strokes. Prevalence rises with age: 2.3% over 40, 5.9% over 65, and 10% over 80 years.
+
+After ablation, AF recurs in less than 50%, against 80% on antiarrhythmic drugs. Ablation uses GA and arterial access, with TEE possible to check for left atrial thrombus. Heparin maintains an activated clotting time (ACT) of 250 seconds.
 
 Left atrial appendage (LAA) occluders target the site where **90%** of left atrial thrombi arise. They require similar GA, TEE, and arterial monitoring. Cardiac implantable electrical devices (CIEDs) are commonly placed for sinus node dysfunction. Use sedation if patients lie still, or GA for anxiety, obstructive sleep apnea, pain, or dyspnea.
 
@@ -306,15 +316,15 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| Within 20% | Target intraoperative blood pressure (BP) range relative to baseline | — |
-| MAP ≥65 mm Hg | Mean arterial pressure (MAP) floor. Aim well above 65 mm Hg in older patients, particularly with preexisting hypertension | — |
+| Within 20% | How close to the baseline blood pressure (BP) to stay during surgery. |
+| MAP ≥65 mm Hg | The lowest mean arterial pressure (MAP) to accept. In older patients, particularly with preexisting hypertension, aim well above 65 mm Hg. |
 | SBP ≥100 mm Hg | Minimum intraoperative systolic blood pressure (SBP) | — |
-| ≥10 minutes | Hypotension below BP floors is associated with adverse cardiac events | — |
+| ≥10 minutes | Even this short a time with blood pressure below these limits goes with adverse cardiac events. |
 | 50% dose cut | Recommended opioid reduction at age ≥80 years | — |
 | 100× morphine | Relative potency of fentanyl for opioid conversion | — |
 | >4 mg | Dexamethasone dose to especially avoid (steroids are associated with delirium risk) | — |
 | TOF ratio ≥0.9 | Train-of-four (TOF) ratio, measured quantitatively at the adductor pollicis, required before extubation | — |
-| 30%–70% renal | Pancuronium excretion; avoid in renal disease (use cisatracurium) | — |
+| 30%–70% renal | The share of pancuronium that the kidneys excrete unchanged. Avoid it in renal disease, and use cisatracurium. |
 | ≥72 h / ≥36 h | Apixaban hold before a neuraxial block: high dose / low-dose prophylaxis | — |
 | 5–7 days | Clopidogrel hold before a neuraxial block | — |
 | 8–12 hours | Expected duration of regional nerve block | — |
@@ -332,9 +342,13 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 ## Israeli context
 
-בישראל גובשו בדצמבר 2024 הנחיות קליניות משותפות להערכה ולהכנה של המטופל המבוגר לקראת ניתוח אלקטיבי מטעם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ו**איגוד הרופאים המרדימים בישראל**. אוכלוסיית היעד לאיתור סיכון מוגבר כוללת מטופלים בני **75 ומעלה** עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית או דמנציה (אבחנה קיימת או מבחן סקר כגון **Mini-Cog**), ירידה תפקודית או בניידות משמעותית, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח גדול (major surgery), או לפי שיקול דעת הרופא המפנה; לאיתור שבריריות ניתן להיעזר גם בכלים כגון **FRAIL Scale** או **Clinical Frailty Scale (CFS)**.
+בישראל גובשו בדצמבר 2024 הנחיות קליניות משותפות להערכה ולהכנה של המטופל המבוגר לקראת ניתוח אלקטיבי מטעם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ו**איגוד הרופאים המרדימים בישראל**.
 
-מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית בת **7 תחומים**: מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications), הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט), איתור חרדה ודיכאון, תפקוד/ניידות ונפילות, תזונה, תמיכה סוציאלית, ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**. בסיום ההערכה מומלץ **דיון רב-צוותי** בהשתתפות מומחים מכירורגיה, גריאטריה, **הרדמה**, אונקולוגיה ותחומים נוספים לפי הצורך.
+אוכלוסיית היעד לאיתור סיכון מוגבר כוללת מטופלים בני **75 ומעלה** עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית או דמנציה (אבחנה קיימת או מבחן סקר כגון **Mini-Cog**), ירידה תפקודית או בניידות משמעותית, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח גדול (major surgery), או לפי שיקול דעת הרופא המפנה; לאיתור שבריריות ניתן להיעזר גם בכלים כגון **FRAIL Scale** או **Clinical Frailty Scale (CFS)**.
+
+מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית בת **7 תחומים**: מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications), הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט), איתור חרדה ודיכאון, תפקוד/ניידות ונפילות, תזונה, תמיכה סוציאלית, ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**.
+
+בסיום ההערכה מומלץ **דיון רב-צוותי** בהשתתפות מומחים מכירורגיה, גריאטריה, **הרדמה**, אונקולוגיה ותחומים נוספים לפי הצורך.
 
 תכנית ההכנה לניתוח כוללת צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן, השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12), שיחה מוקדמת עם המטופל והמשפחה על הסיכון לדליריום, ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
 
