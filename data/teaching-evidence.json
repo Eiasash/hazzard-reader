@@ -419472,23 +419472,9 @@
     },
     "question/mcq-beb097c831ad72e5aa36d24b/key-note@3ba8e75a8ca831d492fdc8159508e6ccb348e9786d255a3f5dc347ea3c26d1b8": {
       "source": "Harrison 22e",
-      "locator": "p. 3218",
-      "firstSix": "A bolus of IV 0.1 units/kg",
-      "sha256": "c17129ab867c92ca67f8c8983eb197e2eb1ced994b42ae0e2c185d9ddc48faae"
-    },
-    "question/mcq-beb097c831ad72e5aa36d24b/option/3@a4219afde8b175374969974567c7061d9ceb60f8acb0fbac10c636d9fcd089a9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3218",
-      "firstSix": "Replace fluids 2 3 L of",
-      "sha256": "49222ead8de22f46b1635d291737ad6e9ad3e735c2c61fed3dcb0406d0a5bdea",
-      "also": [
-        {
-          "firstSix": "Older adults with DKA or HHS",
-          "locator": "section: Fluid Therapy",
-          "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d",
-          "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
-        }
-      ]
+      "locator": "p. 3219",
+      "firstSix": "A reasonable regimen for HHS begins",
+      "sha256": "a2290f3342b39775b4b8f03bbd7b13aa5d84fb60e38046d7a1266ef75b934d2f"
     },
     "question/mcq-c422e711b9b76e815a130a7a/option/2@411c1fbf19950257d2472960cb37d94ab8653ef4ca02f09ce9bcca02387d5bc0": {
       "source": "Hazzard 8e",
@@ -419815,6 +419801,20 @@
       "locator": "p. 1124",
       "firstSix": "The total CSF cell count in",
       "sha256": "1d6d8e8245d08340731d2d04a6dd55e586366c318cbc6415c96ba508dede5cd0"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b/option/3@6289a58cecdd93dfc1a981cef7d46b6a0761070e15ae0cc2180df27bbbde94ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "Fluid replacement should initially stabilize the",
+      "sha256": "14b9cced5842e6c7ad896619070ea2796fa712e9bdf080ad1394d21491416e25",
+      "also": [
+        {
+          "firstSix": "Older adults with DKA or HHS",
+          "locator": "section: Fluid Therapy",
+          "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d",
+          "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+        }
+      ]
     }
   },
   "corrections": {
@@ -439739,8 +439739,8 @@
       "change": "1c1ed4035e7878888a730ebd10796b49046084e7de17e2dd44c22ff6a53a4028"
     },
     "question/mcq-beb097c831ad72e5aa36d24b": {
-      "issue": "lost-facts-2612/mcq-beb097c831ad72e5aa36d24b",
-      "change": "5754d7ff06b1fc4a498a623962e6c87538c132790dc58c30e905f00e4c4bae66"
+      "issue": "lost-facts-2612/hhs-fluids",
+      "change": "6b0b28f4b295ade0a587c71ab1435e79442ea33fbc99008daa7804676d44b882"
     },
     "question/mcq-beb6eeb9a6b97998b481179e": {
       "issue": "explanation-contrast",
