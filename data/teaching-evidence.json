@@ -377566,41 +377566,11 @@
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
-    "study/51s/row/15aa73dfbfccf2b15a1e@f58493dc855344c0839e94297f6bfdef5c3139874ad1c29f557e994b355ba6b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
-      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@3a5a67ee19305581938e4e4a10720ac1f135fec5b811167bab409ee2e752e207": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Denosumab 60 μg given subcutaneously every",
-      "sha256": "b033e3e7f8f263dcbd138cf6a2f02d674b92a858f499252072d86133766f679d"
-    },
     "study/51s/diagram/f16d367fd51ba5b2a420@0c1645bb68e1130c3589030fcf2f77727e84783bd84e40fc69f99759a7f52c1c": {
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
       "locator": "PDF p. 25",
       "firstSix": "If denosumab therapy is stopped intravenous",
       "sha256": "dcf2703dd5efe3f9b0c56ca3988c3a04b3eb896facb45a69e31eda8350afffee"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@dc809493e5771c49ef454b3d56ca546b685ff31326bdacade56b607b606fcf7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Denosumab also decreased the risk of",
-      "sha256": "b25f9de3d65c71576462e1560f57bed99c47e1c72ff320c450e348c99423dd82"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@fe245fcfed00582b208ce99c42ef9cc089a635dc1f6dbf8c0c56fcf28616cbcf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Although bisphosphonate therapy in frequent and",
-      "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@aec8cf0c31fb6260d36841c64d39bdc0b2f296d6cc9c637b6efc5d921f341508": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Patients should be transitioned to another",
-      "sha256": "879b749393ffa23432406cc43588a92599bbbcb753812db64ef5ae08cfc88835"
     },
     "study/51s/diagram/f16d367fd51ba5b2a420@fda2ea67fc3f2b5eb32e89a788b760fa34b849a6817a27e932ee44ff818d7286": {
       "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
@@ -377613,18 +377583,6 @@
       "locator": "p. 776",
       "firstSix": "The antifracture effect declines to pretreatment",
       "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@f355f057be0be7db62c4070e9fd85e41e2a8b12f3d821870d6653b5345d14151": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
-    "study/51s/row/15aa73dfbfccf2b15a1e@0f008919362a45084dfdb6a6fb802f7e5f062caa6e97592c9175a5684d15164d": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "New vertebral fractures occurred as early",
-      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
     },
     "study/51s/diagram/f16d367fd51ba5b2a420@197b8860ae4a331dedef30f1605f38726109d68d6e0dfe0bc39bc0a879decd2f": {
       "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
@@ -380349,6 +380307,42 @@
       "locator": "p. 3451",
       "firstSix": "In summary a patient with recent",
       "sha256": "bc4ff87c3e726642250434d9e25ffbdff3db04b05829df1b9916a5a7e2a2849b"
+    },
+    "study/51s/row/a863481971ed07a33155@dc809493e5771c49ef454b3d56ca546b685ff31326bdacade56b607b606fcf7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Denosumab also decreased the risk of",
+      "sha256": "b25f9de3d65c71576462e1560f57bed99c47e1c72ff320c450e348c99423dd82"
+    },
+    "study/51s/row/a863481971ed07a33155@fe245fcfed00582b208ce99c42ef9cc089a635dc1f6dbf8c0c56fcf28616cbcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Although bisphosphonate therapy in frequent and",
+      "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
+    },
+    "study/51s/row/a863481971ed07a33155@47cc15be34d81890d49e41ce1c87a2c2cfe09627ff3f2dc46f1323345eacaf5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effect declines to pretreatment",
+      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
+    },
+    "study/51s/row/a863481971ed07a33155@3a5a67ee19305581938e4e4a10720ac1f135fec5b811167bab409ee2e752e207": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Denosumab 60 μg given subcutaneously every",
+      "sha256": "b033e3e7f8f263dcbd138cf6a2f02d674b92a858f499252072d86133766f679d"
+    },
+    "study/51s/row/a863481971ed07a33155@f58493dc855344c0839e94297f6bfdef5c3139874ad1c29f557e994b355ba6b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
+      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
+    },
+    "study/51s/row/a863481971ed07a33155@d3db2d6ca52ad11968e4c9ef8d3db648b19e34bc7618abebbae9f350e647facb": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Avoid unplanned cessation of denosumab because",
+      "sha256": "f568c92f5721ab75ba320a6488d38d6db0233399f3e0843b246c9cd9f25091c1"
     }
   },
   "corrections": {
