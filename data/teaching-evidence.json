@@ -488246,20 +488246,6 @@
         }
       ]
     },
-    "study/100s/sentence/bbc430b13909f05dba3d@bbc430b13909f05dba3de5a251a06043bb0311f4a7a91b537ea9445e0e90078c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1595",
-      "firstSix": "Malignancies were directly responsible for six",
-      "sha256": "13b1f66942028d4b2dc4f2bb4b20a49e56a7bcb118b2ad2f27a0b449e438a465",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1595",
-          "firstSix": "As the development of aspiration and",
-          "sha256": "89333b694f6a2e8d85894bd2ba9ec14e397dd7d80bb42b87e5b18d7e4de8d4fc"
-        }
-      ]
-    },
     "study/100s/sentence/2accab06b44a2fd54089@2accab06b44a2fd5408947e30c34bf14236fb69073e81c5329d434a563a5a45a": {
       "source": "Hazzard 8e",
       "locator": "p. 1593",
@@ -488735,12 +488721,6 @@
       "locator": "p. 1605",
       "firstSix": "Biopsy of the contralateral artery infrequently",
       "sha256": "4a86ecf992f3d789761f99c364f24f7411348085a8fcf04895d7b9ca85013b26"
-    },
-    "study/100s/sentence/4113d2d65f3cea9ec516@4113d2d65f3cea9ec516e0a471ca2b4682fb3be71b470c10cd32bdcd32c20a4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1602",
-      "firstSix": "Patients should be evaluated for signs",
-      "sha256": "5088202d26ec1038a5bbc80ebf51111a3eb023ea4aabd2be311ada0cd0ef6493"
     },
     "study/100s/sentence/f191d611af175c724bb8@f191d611af175c724bb88a1675f7eb6e921366104ccb06ef636aa2ba07580c5f": {
       "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
@@ -490432,20 +490412,6 @@
         }
       ]
     },
-    "study/100s/sentence/1d0978a2a76edf0be0d0@1d0978a2a76edf0be0d00a3043217f207a903282f7831b6d24bba3ecc78ed679": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1603",
-      "firstSix": "The most prevalent symptoms include headache",
-      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1604",
-          "firstSix": "Visual loss occurs in 10 to",
-          "sha256": "27b19db5dff0a182cddc00c9c4b2f5706bd4735a0f640be3bcab61699458ec10"
-        }
-      ]
-    },
     "study/100s/sentence/b21d366b3409e1fa65b3@b21d366b3409e1fa65b36edcb20aa33aaad6a3e0809935c2d9fb33b83a2932d2": {
       "source": "Hazzard 8e",
       "locator": "p. 1604",
@@ -490653,6 +490619,86 @@
       "locator": "p. 1597",
       "firstSix": "First a subclinical form is manifested",
       "sha256": "80803dd36598732e718959afdc4c26a9a295bf9efad7797765ea4a2f51eb984a"
+    },
+    "study/100s/row/51fb09c5374014abdf78@51fb09c5374014abdf785bc4c8b9d8c1bdc3619cc20c0d0de8e757c959966c24": {
+      "source": "guidelines/PubMed-37550004-2023-EULAR-Imaging-LVV-Update-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Compared to the 2018 version ultrasound",
+      "sha256": "3bc39e0873521e4e0b41898355a4119ea6c5c8cf11d6c701308d507eb85a2ea9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1604",
+          "firstSix": "Doppler ultrasonography US of the temporal",
+          "sha256": "e9e5b5d7e95d62756808b0ece1ab8af6d869b44398afbf9eea73788b1f5dc6d4"
+        }
+      ]
+    },
+    "study/100s/sentence/babbd0ab6218576d6d0c@babbd0ab6218576d6d0c29e2d7f8f61fb173ce0fdf3ae34aaf96248587588520": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1595",
+      "firstSix": "Malignancies were directly responsible for six",
+      "sha256": "13b1f66942028d4b2dc4f2bb4b20a49e56a7bcb118b2ad2f27a0b449e438a465",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1595",
+          "firstSix": "As the development of aspiration and",
+          "sha256": "89333b694f6a2e8d85894bd2ba9ec14e397dd7d80bb42b87e5b18d7e4de8d4fc"
+        }
+      ]
+    },
+    "study/100s/sentence/9fdae24963a89f4191d2@9fdae24963a89f4191d20b912d7182b179d09e106a13efc2583303e906ad88df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1599",
+      "firstSix": "Muscle histopathology shows a myopathy with",
+      "sha256": "1104c2ed50f913120060508eb985584645846a20da0d1f0c358509bc0ff4790d"
+    },
+    "study/100s/sentence/a0479021412f0af025c3@a0479021412f0af025c394e7e052eef95edfd755fbaf40de7aff6fbb3d32d7ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1602",
+      "firstSix": "Patients should be evaluated for signs",
+      "sha256": "5088202d26ec1038a5bbc80ebf51111a3eb023ea4aabd2be311ada0cd0ef6493",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1605",
+          "firstSix": "Treatment The risk of acute visual",
+          "sha256": "8272f8db6567ed43614f220542a95dbd7d9b9e444ba84bd41fdd88322edb6da9"
+        }
+      ]
+    },
+    "study/100s/sentence/3848c09c3185f56ceaaf@3848c09c3185f56ceaaf491d80d4a00b97dd7bf600f9d2c348808bda57107faa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2914",
+      "firstSix": "Importantly rimmed vacuoles may not be",
+      "sha256": "cb652e03ea015ab98967047de674f7b3b1c30c9e1fb165895b2b6c1d58e3ae6c"
+    },
+    "study/100s/sentence/5c614546ad890e06d850@5c614546ad890e06d850e505b029d25c01905ae5302c90ff0231207819d0dc5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "A data-driven assessment of these patient",
+      "sha256": "304ab45867fe982c23bcc4b21bd1b98d640dcd1d3076d89c61a90581ab7caaca"
+    },
+    "study/100s/sentence/70f7fa70a0fe25cb6d21@70f7fa70a0fe25cb6d21e59ec18b3b88f8bff97e92ed9cc35f0860b123489458": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "The most prevalent symptoms include headache",
+      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1604",
+          "firstSix": "Visual loss occurs in 10 to",
+          "sha256": "27b19db5dff0a182cddc00c9c4b2f5706bd4735a0f640be3bcab61699458ec10"
+        }
+      ]
+    },
+    "study/100s/sentence/e2e34b38ae18f1535fad@e2e34b38ae18f1535fad39a12e546d7c7b755d37aafd4e86926899b2ee7cd3a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1596",
+      "firstSix": "A data-driven assessment of these patient",
+      "sha256": "304ab45867fe982c23bcc4b21bd1b98d640dcd1d3076d89c61a90581ab7caaca"
     }
   },
   "corrections": {
@@ -526865,8 +526911,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "study/100s": {
-      "issue": "summary2-2612/s100/100s",
-      "change": "ab8524c624bb6dd3904947922f811b2d92a30fa81a8da99f4037acb3a9b231bd"
+      "issue": "t2-2612/s100/100s",
+      "change": "f9c3b67a6a1ecdb19075066578117504619c1ed300d25b9fc9f3af5d10015d8e"
     },
     "study/101s": {
       "issue": "revision-2612/r5/101s",
