@@ -463934,18 +463934,6 @@
       "firstSix": "TABLE 96-5 WELLS DVT MODEL A",
       "sha256": "7eafeebf556c70477e373290222b7f052d64d8c48cfb32dffed357461ae9b282"
     },
-    "study/96s/sentence/9e5563202449cdeb269b@cc804f114f7c0ce09a76f4067244017506362ca0df546fe5c4f6ea70180c9434": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "Although bleeding risk scoring systems to",
-      "sha256": "c305df7400b5c620f15422d4b357e33f30ec9e6cf03665c380218b17e6cd89ca",
-      "conversions": [
-        {
-          "from": "50 k/μL",
-          "to": "50 × 10⁹/L"
-        }
-      ]
-    },
     "study/96s/sentence/f4a1f9d6a590356e0220@f4a1f9d6a590356e02203a53c20ad5e50a457a0a30f08059ef16b1fd1be37234": {
       "source": "Harrison 22e",
       "locator": "p. 953",
@@ -464623,32 +464611,6 @@
       "locator": "PDF p. 54",
       "firstSix": "בתשובת מיפוי של סבירות גבוהה הסיכון",
       "sha256": "7908e4e221528a284c1083fa6e769454f88d8a6423afe5730f038f55fac31207"
-    },
-    "study/96s/sentence/a8697a243a2227e2abe0@d1fb150ad72c1a423f4e532b7f2326b0c8267fa2166f88e58d3b8afc781f0653": {
-      "source": "basic/2026/questions.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "בן65 ללא מחלות רקע ידועות פעיל",
-      "sha256": "604ed978849a1d94da05727966d2110ab31308b7c410f349e0be249af7228edf",
-      "also": [
-        {
-          "source": "basic/2026/questions.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "מתאשפז עם אירוע מוחי איסכמי השני",
-          "sha256": "9653fbea22fbeb01c19e66c85838847c5e192802fac733c0292904fb768c625d"
-        },
-        {
-          "source": "basic/2026/questions.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "טרומבוציטופניה בשנה האחרונה סביבmL 6 100",
-          "sha256": "abb493dd2fdddd0e1f1e6a196fedb60cf628e7142ea83f954f723286ef203a3a"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "100 x 10⁶/mL",
-          "to": "100 × 10⁹/L"
-        }
-      ]
     },
     "study/96s/sentence/d121d06ad5f49ad60e96@d121d06ad5f49ad60e96013d47e27d8d260726807a00c8423f669b21df0fe34e": {
       "source": "subspecialty/2021_paper.pdf",
@@ -465816,18 +465778,6 @@
       "firstSix": "TABLE 96-9 MODIFIABLE BLEEDING RISK FACTORS",
       "sha256": "330d97f1d10bb4b783503565db0b29261a8565cbf7ca0747a861f7029ef2e96a"
     },
-    "study/96s/sentence/d14ac4b3170031916abe@bc83d82b4a480d39713cea9d6931d8c4a901ba0515bcc9f2c533a0ab3331db88": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "A platelet count 100 000/μL or",
-      "sha256": "7637b3a6a9f3bb08156b8c76a3872f7a23a19553b6ef9126473b76e0834188b0",
-      "conversions": [
-        {
-          "from": "100,000/μL",
-          "to": "100 × 10⁹/L"
-        }
-      ]
-    },
     "study/96s/sentence/ffa130174f205123d01d@ffa130174f205123d01dbfa8cc6024bdb87fbedde359e9f6a73639166128a7a9": {
       "source": "Hazzard 8e",
       "locator": "p. 1512",
@@ -466503,6 +466453,52 @@
       "locator": "section: Discussion",
       "firstSix": "Until confirmed better and efficient assessment",
       "sha256": "3bf6ac4e0c2e0e15fb80795d9dd7abc869aba72af2dcbcb8f5538a73247aecb5"
+    },
+    "study/96s/sentence/01bae795511d4cf7517c@80c3e2311faeff1080eda88abd08fa62bd0eaa93304937017ebea374ae812830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Although bleeding risk scoring systems to",
+      "sha256": "c305df7400b5c620f15422d4b357e33f30ec9e6cf03665c380218b17e6cd89ca"
+    },
+    "study/96s/sentence/2048f80abb2f977e3926@2048f80abb2f977e392696c0076fad138359af00869261e7f7fff17dc68ad556": {
+      "source": "basic/2026/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "בן65 ללא מחלות רקע ידועות פעיל",
+      "sha256": "604ed978849a1d94da05727966d2110ab31308b7c410f349e0be249af7228edf",
+      "also": [
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "מתאשפז עם אירוע מוחי איסכמי השני",
+          "sha256": "9653fbea22fbeb01c19e66c85838847c5e192802fac733c0292904fb768c625d"
+        },
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "טרומבוציטופניה בשנה האחרונה סביבmL 6 100",
+          "sha256": "abb493dd2fdddd0e1f1e6a196fedb60cf628e7142ea83f954f723286ef203a3a"
+        }
+      ]
+    },
+    "study/96s/sentence/8456074f9016f636093e@26a92ec4c8de32ee228afd52c646cf4aa97ecaa711ab76d08c1126ee0603733c": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "A platelet count 100 000/μL or",
+      "sha256": "7637b3a6a9f3bb08156b8c76a3872f7a23a19553b6ef9126473b76e0834188b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "1 The thrombocytopenia is not usually",
+          "sha256": "2ba3a13f18d43acc05bc637a09632cb0223a1de0e40d0393e1aa97edbeb3bb1c"
+        }
+      ]
+    },
+    "study/96s/sentence/cfc5342b351a1df41b76@ff4da2ec310c7873c4e3a99a7b5dd0682c334cc67d048890c8a49f61d537f5c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "1 The thrombocytopenia is not usually",
+      "sha256": "2ba3a13f18d43acc05bc637a09632cb0223a1de0e40d0393e1aa97edbeb3bb1c"
     }
   },
   "corrections": {

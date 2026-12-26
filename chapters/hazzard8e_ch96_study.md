@@ -57,7 +57,7 @@ Heparin-induced thrombocytopenia (HIT) makes clots, more often venous than arter
 
 Antibodies against platelet factor 4 with heparin activate platelets: clots form and the count falls.
 
-Suspect HIT when the platelets fall by half or below 100 × 10⁹/L. They rarely drop below 20 × 10⁹/L.
+Suspect HIT when the platelets fall by half or below 100,000/µL. They rarely drop below 20,000/µL.
 
 HIT typically appears **5 to 14 days** after starting heparin. It can come earlier after heparin in the past 3 months. The risk is higher with unfractionated than with low-molecular-weight heparin, and after surgery.
 
@@ -171,7 +171,7 @@ SSRIs may cause bleeding instead.
 
 Think of it when a clot, or a stroke before 55, comes with unexplained low platelets, 20 to 130 × 10⁹/L in the criteria<span class="study-source-link"> (Harrison 22e, p. 2838)</span>.
 
-**Exam:** At 65, a second ischemic stroke with platelets of about 100 × 10⁹/L calls for the tests. Palpitations point to atrial fibrillation. On-and-off fever and a father's heart attack at 80 point to neither.
+**Exam:** At 65, a second ischemic stroke with low platelets calls for the tests. Palpitations point to atrial fibrillation. On-and-off fever and a father's heart attack at 80 point to neither.
 
 Test for lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I. Repeat a positive test after at least 12 weeks: an acute clot can make it transiently positive. Do not screen older adults routinely.
 
@@ -207,7 +207,7 @@ In hospitalized medical patients, a **Padua Prediction Score of 4 or more** indi
 
 A man of 89, bedridden for a year, has 4: immobility 3, age 1. A man of 75 in day hospital has 2: heart failure 1, age 1.
 
-A high score alone does not order a drug. Active peptic ulcer disease, platelets below **50 × 10⁹/L** or age over **85** may rule it out. Then use pneumatic compression or graduated stockings alone.
+A high score alone does not order a drug. Active peptic ulcer disease, platelets below **50 K/µL** or age over **85** may rule it out. Then use pneumatic compression or graduated stockings alone.
 
 Otherwise a drug generally works better: low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban or aspirin.
 
