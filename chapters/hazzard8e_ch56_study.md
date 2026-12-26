@@ -416,22 +416,16 @@ Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| After age 60 | Most normal cognitive decline appears after this age. It is minimal or nonexistent from 20 to 60. | — |
-| Over 100 million | Dementia cases projected worldwide by 2040. There were over 20 million in 2000. | — |
-| 5 million a year | Average number of new dementia cases worldwide. | — |
-| 10% to 15% a year | Conversion from mild cognitive impairment to dementia. | — |
-| MMSE 30 | Mini-Mental State Examination (MMSE) score of a healthy 80-year-old despite cortical atrophy on magnetic resonance imaging (MRI) | — |
-| About 60 years | Mean lifespan in Down syndrome (trisomy 21). | — |
-| >40 yr | Age when Alzheimer disease pathology is consistently present in Down syndrome (extra amyloid precursor protein gene, `APP`) | — |
-| About 45 to 50 years | Typical lifespan in Werner syndrome (WRN, autosomal recessive). | — |
-| About 40 years | Typical lifespan in Berardinelli–Seip syndrome (autosomal recessive). | — |
-| About 20 years | Typical lifespan in Cockayne syndrome, which is autosomal recessive. Its genes are ERCC8 and ERCC6. | — |
-| About 10 to 15 years | Typical lifespan in Hutchinson–Gilford progeria (LMNA, autosomal dominant). | — |
-| About 10 years | Typical lifespan in trichothiodystrophy (autosomal recessive). | — |
-| 2% growth | In one trial, aerobic training grew the anterior hippocampus by 2%. This reversed 1 to 2 years of age-related loss. Exercise reduces brain volume loss. | <span class="exam-chip">2020</span> |
-| About 85% to 90% | Mean sensitivity and specificity of the cerebrospinal fluid (CSF) amyloid-β (Aβ) 42/40 ratio for Alzheimer disease. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aerobic training and the brain | In one trial it grew the anterior hippocampus by 2%, reversing 1 to 2 years of loss.<br>Exercise reduces brain volume loss. | <span class="exam-chip">2020</span> |
+| Conversion to dementia | With mild cognitive impairment, 10% to 15% a year convert to dementia. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
+| When normal decline appears | Mostly after age 60. From 20 to 60 it is minimal or nonexistent. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
+| CSF amyloid-β 42/40 ratio | Mean sensitivity and specificity of 85% to 90% for Alzheimer disease.<br>It resolves the nonspecific features of Aβ42 alone. | <span class="study-source-link"><a href="?chapter=56#p850">p. 850</a></span> |
+| Blood test for Alzheimer disease | A plasma test stands alone only with at least 90% accuracy.<br>Some p-tau217 assays reach that of approved spinal fluid tests.<br>It is not a screening test. | <span class="study-source-link">NIA-AA 2024</span> |
+| Normal test despite atrophy | A healthy 80-year-old can score 30 on the Mini-Mental State Examination despite cortical atrophy on MRI. | <span class="study-source-link"><a href="?chapter=56#p837">p. 837</a></span> |
+| Down syndrome and Alzheimer disease | They have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
+| Lifespan in progeroid syndromes | Werner 45 to 50 years, Berardinelli–Seip 40, Cockayne 20.<br>Hutchinson–Gilford progeria 10 to 15 years, trichothiodystrophy 10. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (+2%); Harrison 22e, p. 3479 (&gt;40 yr)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>

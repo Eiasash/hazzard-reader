@@ -384,26 +384,19 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 20–60 yr | Pancreatic computed tomography (CT) volume plateau before it declines (Saisho 2007 CT study) | 2022 |
-| After 7th decade | Pancreas develops fat, fibrosis, and reduced gland weight | 2022 |
-| After 4th / 5th decade | Stimulated bicarbonate (4th) and juice volume (5th) decline | 2022 |
-| 30%–40% | Starting dose reduction for drugs heavily metabolized by the liver | — |
-| About 35% to 40% | Normal aging reduction in liver blood flow. | — |
-| Up to 50% | Aging drop in phase I cytochrome P450 drug metabolism | — |
-| 15–25 g | Fatal acetaminophen dose | — |
-| Within 12 hours | Thiol antidote window that often prevents serious acetaminophen toxicity. | — |
-| Annual | Magnetic resonance imaging or cholangiopancreatography (MRI/MRCP) for cholangiocarcinoma in primary sclerosing cholangitis: a good option, no established guideline | — |
-| Over age 70 | Comorbidities often preclude liver transplant. Transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | — |
-| CBD stone sensitivity | Ultrasound has 20% to 38% sensitivity for common bile duct (CBD) stones. Endoscopic ultrasound has 94%. | — |
-| 57%–100% | MRCP sensitivity for CBD stones | — |
-| Over age 80 | Endoscopic retrograde cholangiopancreatography (ERCP) complications were 6.8% in one study, against 5.1% below 80. Symptomatic CBD stones recurred in 20%, against 4% at age 50 or younger. | — |
-| 3 times ULN or more | Amylase or lipase level typical of acute pancreatitis (ULN, upper limit of normal). | — |
-| Under 250 U/L | Cyst amylase for serous cystadenoma (SCN), mucinous cystic neoplasm (MCN) and intraductal papillary mucinous neoplasm (IPMN)<span class="study-source-link"> (Table 86-9)</span>. Pseudocysts are above 250 U/L. | — |
-| Under 10 ng/mL | Cyst carcinoembryonic antigen (CEA) favoring SCN. | — |
-| Above 192 ng/mL | Cyst CEA suggesting MCN or IPMN. | — |
-| Cyst malignancy risk | It is up to 20% for MCN, 50% for main-duct IPMN and 10% for branch-duct IPMN. | — |
+| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> · <span class="exam-chip">2021</span> |
+| The aging pancreas | Fat, fibrosis and reduced weight after the seventh decade.<br>Bicarbonate decreases steadily after the fourth decade. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
+| Drugs and the old liver | Liver blood flow falls about 35% to 40%. Phase I metabolism falls by up to 50%.<br>Drugs cleared mainly by the liver: start 30% to 40% lower. | <span class="study-source-link"><a href="?chapter=86#p1338">p. 1338</a></span> |
+| Acetaminophen overdose | The fatal dose is 15 to 25 g.<br>The antidote is acetylcysteine. Given within 12 hours, it often prevents serious toxicity. | <span class="study-source-link"><a href="?chapter=86#p1339">p. 1339</a></span> |
+| Tests for bile duct stones | Ultrasound sensitivity for common bile duct stones is 20% to 38%.<br>Endoscopic ultrasound has 94%.<br>Magnetic resonance duct imaging (MRCP) has 57% to 100%. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
+| Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1347">p. 1347</a></span> |
+| Cancer watch in liver disease | Cirrhosis: ultrasound and alpha-fetoprotein every 6 months, although the interval is controversial.<br>Primary sclerosing cholangitis: yearly magnetic resonance imaging is a good option. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a>, <a href="?chapter=86#p1343">p. 1343</a></span> |
+| Liver transplant and shunt after 70 | Other diseases often preclude a transplant.<br>A transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a></span> |
+| Bile duct endoscopy after 80 | ERCP complications were 6.8%, against 5.1% below 80, in one study.<br>Symptomatic duct stones recurred in 20%, against 4% at age 50 or younger. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
+| Pancreatic cyst fluid | Amylase above 250 U/L: pseudocyst.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
+| Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm.<br>Up to 50% for a main-duct papillary mucinous neoplasm, and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7d142f5429d687f80e6f9eef,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2022, 2021</a></p>

@@ -377,27 +377,19 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Clinical Frailty Scale (CFS) 6 | Moderately frail: help is needed with all outside activities and with keeping house. Bathing needs help too, and dressing may need minimal help. | <span class="exam-chip">2026</span> |
-| 9.5 years or more | Life expectancy at which mammography every other year stays cost-effective, by modeling<span class="study-source-link"> (ch. 11)</span>. | <span class="exam-chip">2024</span> |
-| More than 10 years | Life expectancy at which colorectal cancer screening may be most appropriate. The same holds for screening mammography in women<span class="study-source-link"> (ch. 11)</span>. | <span class="exam-chip">2024</span> |
-| 65 years or older | The age from which comprehensive geriatric assessment (CGA) identifies a higher risk of chemotherapy toxicity<span class="study-source-link"> (ch. 88)</span>. | <span class="exam-chip">2022</span> |
-| 6 m; 20/40 | Snellen vision screen at 6 m (with glasses); fail if unable to read all 20/40 letters | — |
-| 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
-| More than 4% in a year | Weight loss that needs further evaluation. | — |
-| 5% in 30 days, or 10% in 180 days | At least this much weight loss or gain triggers a malnutrition evaluation in a nursing home. | — |
-| At least 6 days a year | Urine leakage this often counts toward a positive incontinence screen. | — |
-| 2 or more falls a year | Ask about this at the first visit and every year. It best predicts injury from a fall. | — |
-| More than 12 seconds | Timed Up and Go result that needs further evaluation. At more than 15 seconds it has 88% sensitivity and 94% specificity. For predicting falls, a systematic review could recommend no cut-point<span class="study-source-link"> [Ch. 43]</span>. Osteoporosis screen: >14 s<span class="study-source-link"> [Ch. 51]</span> | — |
-| Slower than 0.8 meters a second | Gait speed that predicts recurrent falls: more than 13 seconds for 10 meters. | — |
-| < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 | — |
-| 10 or more | Patient Health Questionnaire-9 (PHQ-9) score with 88% sensitivity and 88% specificity for major depression. | — |
-| 6 or more | Cornell Scale score for depression in dementia. | — |
-| 3 or more of 5 | Frail on the physical frailty phenotype. With 1 or 2 the patient is prefrail. | — |
-| ≥ 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
-| CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
-| RR 1.06 and RR 0.80 | With inpatient CGA units, patients are slightly more likely to be living at home (1.06) and less likely to enter a nursing home (0.80). | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Clinical Frailty Scale: two scores | 6, moderately frail: help with all outside activities and keeping house. Bathing needs help too.<br>9: terminally ill, under 6 months to live, without severe frailty. | <span class="study-source-link"><a href="?chapter=8#p124">p. 124</a>, CFS guidance, 2020</span> |
+| Cancer screening and life expectancy | Breast and colorectal screening may be most appropriate above 10 years of expected survival.<br>Mammography every other year stays cost-effective from 9.5 years. | <span class="study-source-link"><a href="?chapter=8#p161">p. 161</a></span> · <span class="exam-chip">2024</span> |
+| Timed chair stands | Count full stands with the arms crossed. The count runs for 30 seconds.<br>Low at ages 80 to 84: under 10 for men, under 9 for women. | <span class="study-source-link">NEJM, 2021</span> · <span class="exam-chip">2023</span> |
+| Geriatric assessment before chemotherapy | From age 65, comprehensive geriatric assessment (CGA) identifies a higher risk of toxicity. | <span class="study-source-link"><a href="?chapter=88#p1388">Ch. 88, p. 1388</a></span> · <span class="exam-chip">2022</span> |
+| Falls question that predicts injury | Two or more falls in a year. Ask at the first visit and every year. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
+| Walking tests | Timed Up and Go: more than 12 seconds needs further evaluation.<br>Gait slower than 0.8 meters a second predicts recurrent falls. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
+| Frailty cutoffs | Physical phenotype: 3 or more of 5 is frail. 1 or 2 is prefrail.<br>Vulnerable Elders Survey: a score of 3 or more means vulnerable. | <span class="study-source-link"><a href="?chapter=8#p125">p. 125</a>, <a href="?chapter=8#p126">p. 126</a></span> |
+| Weight loss that needs evaluation | More than 4% in a year.<br>Nursing home: 5% in 30 days, or 10% in 180 days, gain or loss. | <span class="study-source-link"><a href="?chapter=8#p119">p. 119</a>, <a href="?chapter=8#p120">p. 120</a></span> |
+| Depression scales | Patient Health Questionnaire-9 (PHQ-9): 10 or more, with 88% sensitivity and 88% specificity.<br>In dementia: a Cornell Scale score of 6 or more. | <span class="study-source-link"><a href="?chapter=8#p123">p. 123</a></span> |
+| Vision and hearing screens | Snellen chart, with glasses: failing to read all the 20/40 letters needs evaluation.<br>AudioScope at 40 dB: missing 1,000 or 2,000 Hz fails. Refer for audiometry. | <span class="study-source-link"><a href="?chapter=8#p119">p. 119</a></span> |
+| Positive incontinence screen | Any leak in the past year, and leakage on at least 6 separate days. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=88#p1388">p. 1388</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>

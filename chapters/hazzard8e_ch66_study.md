@@ -414,21 +414,19 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 6 or 12 months (exam), at least 12 months (now) | Persistent grief lasts 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. Now: ≥12 months in adults<span class="study-source-link"> (DSM-5-TR)</span>. International criteria: ≥6 months<span class="study-source-link"> (ICD-11)</span> | — |
-| Up to 34% | Behavioral hospital admissions to which undetected medical illness may contribute (consider delirium first) | — |
-| 25% to 50% | Starting antipsychotic dose in older adults for any condition, as a share of a younger patient's dose. | — |
-| 1 week at most | Longest gap between visits, and longest prescription supply, while suicidal ideation persists. | — |
-| Half the usual dose | Starting dose of an SSRI or SNRI in late-life anxiety, compared with a younger adult. | — |
-| 2–4 weeks | Time buspirone generally requires for maximal efficacy in generalized anxiety | — |
-| ≤20 mg/day | Maximum daily citalopram dose >60 y (QTc prolongation >20 mg<span class="study-source-link">, Ch. 60, Table 60-9</span>). Now: limit applies >65 y (Israel/UK) | <span class="exam-chip">2020</span> |
-| 10 mg/day | Maximum daily escitalopram dose >60 y<span class="study-source-link"> (Ch. 60, Table 60-9)</span>. Now: limit applies >65 y (Israel/UK) | — |
-| At least 3 nights a week for at least 3 months | Frequency and duration needed for insomnia disorder<span class="study-source-link"> (DSM-5)</span>. | — |
-| More than 5 to 10 an hour | Apneas plus hypopneas per hour defining sleep-disordered breathing. | — |
-| AHI ≥5/h (or ≥15/h) | Current obstructive sleep apnea cutoff: with symptoms (≥5) or without (≥15) | — |
-| At least 15 an hour | Periodic limb movement disorder diagnostic threshold<span class="study-source-link"> [<a href="?chapter=44#p651">p. 651</a>]</span>. | — |
-| 19:00–21:00 | Evening bright-light timing for advanced sleep phase | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Anxiety in mild dementia: first drug | A selective serotonin reuptake inhibitor (SSRI) such as citalopram, when psychotherapy is not enough.<br>Start an SSRI or SNRI at about half the usual dose. | <span class="study-source-link"><a href="?chapter=66#p1033">p. 1033</a></span> · <span class="exam-chip">2020</span> |
+| Citalopram and escitalopram maximum | Above age 60: citalopram 20 mg a day, escitalopram 10 mg a day.<br>Now these limits apply after age 65, because of QT prolongation. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> · <span class="exam-chip">2020</span> |
+| Suicidal thoughts that persist | Meet at least weekly.<br>Prescribe at most a 1-week supply. | <span class="study-source-link"><a href="?chapter=66#p1031">p. 1031</a></span> |
+| Antipsychotic starting dose | 25% to 50% of a younger adult's dose, for any condition. | <span class="study-source-link"><a href="?chapter=66#p1028">p. 1028</a></span> |
+| Persistent grief | Book: 6 or 12 months after the death. Now at least 12 months in adults (DSM-5-TR), or 6 months (ICD-11).<br>Complex grief affects up to 7% of geriatric patients. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>, <a href="?chapter=66#p1024">p. 1024</a></span> |
+| Medical illness behind behavior | Undetected illness may contribute to up to 34% of behavioral hospital admissions. Exclude delirium first. | <span class="study-source-link"><a href="?chapter=66#p1027">p. 1027</a></span> |
+| Buspirone for generalized anxiety | It takes 2 to 4 weeks for its full effect. It is not a rescue drug. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a></span> |
+| Insomnia disorder | Sleep complaints with distress at least 3 nights a week for at least 3 months. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a></span> |
+| Apnea-hypopnea index cutoff | Book: more than 5 to 10 events an hour.<br>Now: more than 15, or more than 5 with symptoms. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a>, <a href="?chapter=44#p645">Ch. 44, p. 645</a></span> |
+| Periodic limb movements | The disorder: at least 15 an hour, with disturbed sleep or daytime function. | <span class="study-source-link"><a href="?chapter=44#p651">Ch. 44, p. 651</a></span> |
+| Evening light for early sleepers | Bright light from 7:00 PM to 9:00 PM for advanced sleep phase. | <span class="study-source-link"><a href="?chapter=66#p1035">p. 1035</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard pp. 1022–1041</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a> and APA prolonged grief disorder patient page (DSM-5-TR), 2026 (grief duration); Harrison 22e, p. 2277 (obstructive sleep apnea AHI); <a href="?chapter=44#p651">Ch 44 p. 651</a> and AASM RLS and PLMD guideline, 2025 (PLMD threshold)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>

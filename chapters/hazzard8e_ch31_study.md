@@ -366,28 +366,17 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| Up to a third | Silent aspiration in poststroke dysphagia. | <span class="exam-chip">2020</span> |
-| ~1/3 | Advanced dementia patients developing swallowing disorders (Israel Ministry of Health estimate: up to 90%) | 2020 |
-| Within 24 hours of admission, 72 at most | Specialist swallowing assessment in acute stroke, when the admission screen suggests a problem. The screen comes before any food, fluid or medicine by mouth. | — |
-| ≈ 90 mL (calculated) | Bedside water swallow screening test volume | — |
-| 2 seconds or less | Duration of a normal swallow. | — |
-| Over 65 years | Age when the late swallow timing of old age appears. | — |
-| 70 years or older | Dysphagia independently predicts pneumonia readmission after discharge from an acute geriatric unit at this age. | — |
-| About 15% in the community. Over 40% in institutions. | Dysphagia prevalence in older adults. | — |
-| 55%–86% | Dysphagia prevalence in older adults hospitalized for pneumonia | — |
-| 50%–75% | Eating or swallowing problems after acute stroke | — |
-| 45 degrees | Chin-tuck posture angle for oral-pharyngeal uncoupling | — |
-| Levels 0–7 | International Dysphagia Diet Standardisation Initiative (IDDSI) scale: drinks 0–4, foods 3–7 | — |
-| 5–8 weeks | Swallowing rehab (expiratory 5, head-lift 6, tongue 8) | — |
-| 12 vs 23 | Megestrol vs placebo: 1 more patient gains weight per 12 treated; 1 more death per 23 treated | — |
-| 85% generalized, 50% ocular | Sensitivity of the anti-acetylcholine receptor (AChR) antibody in myasthenia gravis (MG). | — |
-| >10% at 3 Hz | MG repetitive stimulation decrement (stop cholinesterase inhibitors 12–24 hours before) | — |
-| 2 mm in 2 min | MG ice-pack test positive lid elevation threshold | — |
-| 10%–15% | Thymoma prevalence in myasthenia gravis | — |
-| ~2/3 for ≥6 months | Achalasia dysphagia response to botulinum toxin | — |
-| Hiatal hernia | Raises perioperative aspiration risk alongside weaker airway reflexes and lower esophageal sphincter tone | 2026 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, p. 3625</span> · <span class="exam-chip">2025, 2023</span> |
+| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
+| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>With low lower esophageal sphincter tone, this may raise the risk. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+| Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
+| Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
+| Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link"><a href="?chapter=31#p451">p. 451</a></span> |
+| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third. | <span class="exam-chip">2020</span> |
+| Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
+| Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3628 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>
