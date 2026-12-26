@@ -99,7 +99,7 @@ Frailty is not disability: he may still be independent. Sarcopenia or multimorbi
 | **Dialysis ahead** | More admissions and deaths in the frail. Frailty may or may not come from uremia. | The frail start earlier on average, at a **higher** eGFR, without proven benefit. |
 | **Cardiovascular disease** | Frailty is about **three times** more common. The frail more often have **subclinical** disease. | Assess frailty before a procedure. |
 | **Diabetes** | More common in the frail and prefrail, but which causes which is unknown. Insulin resistance predicts later frailty. The frail have **higher** glucose and insulin on a tolerance test. | Expect faster loss of strength. |
-| **Cancer** | Tolerance of aggressive treatment is hard to predict. | Estimate side-effect risk with the Fried phenotype before choosing. |
+| **Cancer** | Tolerance of aggressive treatment is hard to predict. | Do a comprehensive geriatric assessment. In a very old patient who looks fit, the Fried phenotype helps to estimate the risk of side effects. |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p627">627–628</a>; Fried et al., frailty phenotype, 2001</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-672a2233d40478f8ffec6636,mcq-709d9ab5d0c401eb1452d6ac,mcq-bbf366bf4045abbb79de704d">Asked 3x · 2026, 2022, 2020</a></p>
