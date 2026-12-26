@@ -505,7 +505,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 | I don't always have enough money to buy the food I need | 4 |
 | I eat alone most of the time | 1 |
 | I take three or more different prescribed or over-the-counter drugs a day | 1 |
-| Without wanting to, I have lost or gained 10 pounds in the last 6 months | 2 |
+| Without wanting to, I have lost or gained 4.5 kg (10 lb) in the last 6 months | 2 |
 | I am not always physically able to shop, cook, and/or feed myself | 2 |
 
 - **DETERMINE score interpretation:** **0–2** = good (recheck in 6 months); **3–5** = moderate nutrition risk (recheck in 3 months); **≥6** = high nutritional risk (review with healthcare clinician).

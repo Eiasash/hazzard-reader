@@ -184,7 +184,7 @@ Preventive planning begins before contrast exposure. Risk factors for **contrast
 
 Confirm the imaging study's benefit before ordering contrast. Stop nephrotoxins when possible, hydrate with isotonic saline, and choose a low- or iso-osmolar contrast agent.
 
-> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case slightly above 30. <span class="study-source-link">— ACR–NKF, 2020</span>
+> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case at 30 to 44. <span class="study-source-link">— ACR–NKF, 2020</span>
 
 ### Presentation and diagnostic evaluation
 
@@ -422,9 +422,9 @@ On peripheral smear, uremia produces **burr cells (echinocytes)** with numerous 
 
 Recombinant erythropoietin and darbepoetin treat renal anemia; oral hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs) are noninferior for raising hemoglobin, with mixed cardiovascular results. Correcting anemia has been associated with fewer transfusions and better quality of life, cognition, and left ventricular hypertrophy. Adverse effects include **iron depletion**, hypertension, cardiovascular events, and vascular thrombosis. Keep a conservative hemoglobin target near 11.5 g/dL (115 g/L), and below it on these drugs<span class="study-source-link"> (KDIGO, 2026)</span>.
 
-Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. Iron deficiency is functional when ferritin falls below 500 ng/mL or transferrin saturation (TSAT) below 30%.
+Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. Hazzard describes **functional iron deficiency** in kidney failure as ferritin below 500 ng/mL **or** transferrin saturation (TSAT) below 30%.
 
-> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: start iron on hemodialysis only when both hold: ferritin 500 ng/mL or less and TSAT 30% or less. <span class="study-source-link">— KDIGO, 2026</span>
+> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: for anemia on hemodialysis, Kidney Disease: Improving Global Outcomes (KDIGO) suggests starting iron when ferritin is 500 ng/mL or less **and** TSAT is 30% or less. <a href="?chapter=94s&amp;focus=full#kidney-anemia">Iron thresholds by dialysis status</a>. <span class="study-source-link">— KDIGO, 2026</span>
 
 ### Cardiovascular, mineral, and bone complications
 
@@ -521,7 +521,7 @@ no: Give full conservative kidney care, with relief of symptoms and palliative s
 | When to refer and to talk about dialysis | Refer to a nephrologist when eGFR is below 30.<br>Talk about dialysis below about 20.<br>Advance care planning belongs to stages 4 and 5. | <span class="study-source-link"><a href="?chapter=83#p1290">p. 1290</a>, <a href="?chapter=83#p1280">p. 1280</a>, <a href="?chapter=83#p1297">p. 1297</a></span> |
 | Starting or trying chronic dialysis | An early start, at a GFR of 10 to 15, is no better than waiting until 7.<br>A trial usually lasts 4 to 6 weeks.<br>Uremic symptoms may take 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
 | Survival on dialysis in advanced age | Octogenarians and nonagenarians: 54% are alive after 1 year.<br>Nursing home residents: 87% die or lose function within 1 year. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
-| Anemia of chronic kidney disease | It develops around a GFR of 35. On an erythropoietin drug keep the hemoglobin below 11.5 g/dL.<br>On dialysis: IV iron if ferritin is below 500 ng/mL or saturation below 30%. Now both must be low. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>On an ESA, aim below 11.5 g/dL.<br>**Exam:** functional iron deficiency in kidney failure means ferritin below 500 ng/mL or TSAT below 30%.<br>**Now:** in anemia on hemodialysis, consider iron when ferritin is 500 ng/mL or less and TSAT is 30% or less. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

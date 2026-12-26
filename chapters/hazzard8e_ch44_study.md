@@ -146,7 +146,7 @@ Because no objective test exists, RLS is a **clinical diagnosis**. Patients may 
 
 Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption; in end-stage renal disease, use IV iron sucrose when ferritin is below 200 µg/L and transferrin saturation below 20%<span class="study-source-link"> (AASM, 2025)</span>.
 
-> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. If iron is indicated and ferritin is >75 to 100 µg/L, use IV iron only. <span class="study-source-link">— AASM, 2025</span>
+> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. With ferritin above 75 and up to 100 µg/L, offer IV iron only. <span class="study-source-link">— AASM, 2025</span>
 
 ### Pharmacologic therapy
 
@@ -181,8 +181,8 @@ Address reversible triggers before escalating drugs. Follow these nonpharmacolog
 
 ```flow
 An evening urge to move the legs that improves with movement suggests RLS. Check ferritin and transferrin saturation.
-Is ferritin ≤75 µg/L or transferrin saturation <20%?
-yes: Offer iron. At ferritin ≤75 µg/L use oral or IV iron. For ferritin >75 to 100 µg/L use IV iron only.
+Is ferritin 100 µg/L or less, or transferrin saturation below 20%?
+yes: Offer iron, oral or IV. With ferritin above 75 and up to 100 µg/L use IV iron only.
 no: Address triggers such as caffeine and medicines that worsen symptoms.
 If symptoms still need medication, prefer gabapentin or pregabalin (α2δ ligands). Limit dopamine agonists because of augmentation.
 Augmentation on dopamine agonist (earlier onset or upper-body spread)? (p. 652)
@@ -450,7 +450,7 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
 | Blood pressure drug that disturbs sleep | With insomnia on several antihypertensives, review the beta-blocker first. | <span class="study-source-link"><a href="?chapter=44#p657">p. 657</a></span> · <span class="exam-chip">2022</span> |
 | Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
-| Insomnia drugs if CBT-I fails | For a short trial, these may be safer: doxepin 3 or 6 mg, ramelteon, or an orexin antagonist. | <span class="study-source-link"><a href="?chapter=44#p660">p. 660</a>, <a href="?chapter=44#p661">p. 661</a></span> |
+| Insomnia drugs if CBT-I fails | For a short trial, these may be safer: doxepin 3 or 6 mg, ramelteon 8 mg, or an orexin antagonist. | <span class="study-source-link"><a href="?chapter=44#p660">p. 660</a>, <a href="?chapter=44#p661">p. 661</a></span> |
 | Continuous positive airway pressure (CPAP) | Well tolerated over 80 and in mild to moderate dementia. Cost effective over 65.<br>5 to 20 cm H2O. Only 50% to 70% still adhere at 1 year. | <span class="study-source-link"><a href="?chapter=44#p649">p. 649</a></span> |
 | Central sleep apnea in heart failure | An estimated 50% or more of stable heart failure patients have some form of SDB.<br>No adaptive servo-ventilation (ASV) if the ejection fraction is below 45%. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a>, <a href="?chapter=44#p649">p. 649</a></span> |
 | Hypoglossal nerve stimulation | For patients who cannot tolerate CPAP, with a body mass index (BMI) under 32 kg/m².<br>Now: BMI up to 40, if the airway anatomy is suitable. | <span class="study-source-link"><a href="?chapter=44#p650">p. 650</a></span> |
@@ -618,7 +618,7 @@ Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect tak
 | **Antihistamine** | Diphenhydramine | 12.5–25 mg | Not specified | Approved (occasional use) | H1 antagonist; drowsiness, confusion, memory loss, rapid tolerance; **Beers avoid** |
 | **Antihistamine** | Doxylamine | 25 mg | Sleep onset or maintenance | Approved | H1 antagonist; drowsiness, confusion, memory loss, rapid tolerance; **Beers avoid** |
 | **Melatonin receptor agonist** | Ramelteon | 8 mg | Sleep onset | Approved | MT1/MT2 agonist; well tolerated, minimal adverse effects |
-| **Melatonin receptor agonist** | Melatonin | 0.5–2 mg | Sleep onset | Off-label | MT1/MT2 agonist; well tolerated, OTC quality and purity vary |
+| **Melatonin receptor agonist** | Melatonin | Ham’s: 0.5 to 2 mg. | Sleep onset. <a href="?chapter=24s&amp;focus=full#sleep-melatonin">Compare the immediate-release starting dose</a>. | Off-label | MT1/MT2 agonist; well tolerated, OTC quality and purity vary |
 | **Antipsychotic** | Quetiapine | 25–75 mg | Not specified | Off-label | D2, 5-HT, H1, α1 antagonist; suicidal ideation, arrhythmias, weight gain, **black-box mortality warning in dementia** |
 
 *Reduced dosages are typically recommended in older adults; use the lowest effective dose.

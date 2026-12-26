@@ -345,7 +345,7 @@ Vaccination against influenza and pneumococcus is recommended for all adults age
 
 Hazzard describes sequential pneumococcal vaccination. Give 13-valent pneumococcal conjugate vaccine (PCV13) first. Follow at least 8 weeks later with 23-valent pneumococcal polysaccharide vaccine (PPSV23).
 
-> Current practice (not the book): Exam: PCV13 first, then the polysaccharide vaccine at least 8 weeks later. Now: in Israel, a single dose of PCV20, at least 1 year after any earlier PCV13 or PPSV23. <span class="study-source-link">— Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>
+> Current practice (not the book): Exam: PCV13 first, then PPSV23 at least 8 weeks later. Now: in Israel, a single dose of PCV20, at least 1 year after any earlier PCV13 or PPSV23. <span class="study-source-link">— Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>
 
 ### Aspiration prevention, oral hygiene, and medication review
 
@@ -516,7 +516,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 | Measure | Value | Page / Asked |
 |---|---|---|
 | CURB-65: the points | One point each: confusion, urea above 44 mg/dL (blood urea nitrogen above 20), 30 breaths/min.<br>Age 65 or more. Systolic below 90 or diastolic 60 mmHg or less. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
-| CURB score: death risk and where to treat | 0 or 1 point. 0.7% to 2.1% die. Home.<br>2 points. 9.2% die. Consider hospital.<br>3 points. 15% die. Admit.<br>4 or 5 points. Over 40% die. Consider intensive care. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a>, <a href="?chapter=105#p1687">p. 1687</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
+| CURB-65: death risk and where to treat | 0 or 1 point. 0.7% to 2.1% die. Home.<br>2 points. 9.2% die. Consider hospital.<br>3 points. 15% die. Admit.<br>4 or 5 points. Over 40% die. Consider intensive care. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a>, <a href="?chapter=105#p1687">p. 1687</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
 | Antibiotics for a non-frail outpatient | Amoxicillin-clavulanate or a second-generation cephalosporin, plus azithromycin or a fluoroquinolone.<br>Now: amoxicillin or doxycycline alone if healthy. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2022</span> |
 | Preventing aspiration pneumonia | Oral hygiene may reduce it, but a good trial in nursing homes did not show this.<br>Starting a proton pump inhibitor raises the risk. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a>, <a href="?chapter=105#p1690">p. 1690</a></span> · <span class="exam-chip">2025, 2020</span> |
 | Risk of Pseudomonas | Chronic obstructive pulmonary disease (COPD) with a FEV1 below 35%, or bronchiectasis.<br>More than 4 antibiotic courses in a year, nasogastric feeding, or intensive care. | <span class="study-source-link"><a href="?chapter=105#p1682">p. 1682</a></span> · <span class="exam-chip">2021</span> |
@@ -665,8 +665,8 @@ Dyspnea alone | 40% | Nursing-home residents</code></pre>
 
 | Clinical presentation | Minimum criteria for starting antibiotics |
 | --- | --- |
-| **High fever** (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min or productive cough |
-| **Fever** (≤38.9 °C / ≤102 °F, defined as >37.9 °C / >100 °F or >1.5 °C / >2.4 °F over baseline) | Cough plus ≥1 of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
+| **High fever** (>38.9 °C) | Respiratory rate >25 breaths/min or productive cough |
+| **Fever** (≤38.9 °C).<br>Count a single reading >37.9 °C or a rise >1.5 °C above baseline. | Cough plus at least one of the following: heart rate >100/min, delirium, rigors or respiratory rate >25/min. |
 | **Afebrile with COPD** | New or increased cough and purulent sputum production |
 | **Afebrile without COPD** | New cough with purulent sputum plus respiratory rate >25 breaths/min or delirium |
 

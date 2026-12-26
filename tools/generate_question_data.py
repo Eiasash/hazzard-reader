@@ -209,6 +209,12 @@ def decision_groups(questions):
         records[key] = stem, tokens, numbers
         for w in tokens:
             index[w].append(key)
+    # With sertraline, avoiding tramadol and recognizing its toxicity test
+    # the same interaction. The correct answers use different drug names.
+    avoid, recognize = 'mcq-418181d0d42e11ba5022305b', 'mcq-9473f585c05227b480d76ac8'
+    if avoid in records and recognize in records and root(avoid) != root(recognize):
+        parent[root(avoid)] = root(recognize)
+
     groups = defaultdict(list)
     for k in records:
         groups[root(k)].append(k)

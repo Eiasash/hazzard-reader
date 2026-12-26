@@ -5658,7 +5658,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: fasting glucose up to 150 and pressure 140/80 earned credit. Her independence and preserved cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The glycated hemoglobin goal below 7.5% matches her health group. The fasting and pressure values do not.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower glycated hemoglobin goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and glycated hemoglobin below 7.5%.\n\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155.",
+    "explanation": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n\n**A. גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not.\n**B. גלוקוז בצום עד 180, איזון לחצי דם של 150/90, HBA1C של מתחת ל- 8.5.** Fasting glucose up to 180 was intended for very complex or poor health.\n**C. גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden.\n**D. גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%.\n\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9.",
     "ref": "Standards of Medical Care in Diabetes—2020",
     "images": [],
     "topic": 22,
@@ -5687,7 +5687,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The glycated hemoglobin goal below 7.5% matches her health group. The fasting and pressure values do not."
+          "body": ". גלוקוז בצום עד 150, איזון לחצי דם של 140/80, HBA1C של מתחת ל- 7.5.** The HbA1c goal below 7.5% matches her health group. The fasting and pressure values do not."
         }
       ],
       [
@@ -5701,20 +5701,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower glycated hemoglobin goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
+          "body": ". גלוקוז בצום עד 100, איזון לחצי דם של 120/80, HBA1C של מתחת ל- 7.** A lower HbA1c goal may suit someone who can reach it without severe or recurrent hypoglycemia or undue treatment burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and glycated hemoglobin below 7.5%."
+          "body": ". גלוקוז בצום עד 130, איזון לחצי דם של 140/90, HBA1C של מתחת ל- 7.5.** The matching 2020 targets were fasting glucose 90 to 130 mg/dL, pressure below 140/90 and HbA1c below 7.5%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: fasting glucose up to 150 and pressure 140/80 earned credit. Her independence and preserved cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n"
+        "text": "**Exam: fasting glucose up to 150 mg/dL and pressure 140/80 mm Hg earned credit. Her independent function and intact cognition fit the healthy 2020 targets of fasting glucose up to 130 and pressure below 140/90.**\n"
       },
       {
         "options": [
@@ -5737,7 +5737,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155."
+        "text": "\nTrap: Check the time of measurement. In that same healthy group, 150 mg/dL was the bedtime upper limit.\n\nKey note: The 2020 Standards' healthy row gives fasting glucose 90 to 130 mg/dL and blood pressure below 140/90, which matches the 130 and 140/90 option, whereas the exam credited the 150 and 140/80 option.\n\nCurrent practice: The 2020 blood pressure goal for a healthy older adult was below 140/90 mm Hg. The 2027 American Diabetes Association goal for most older adults with diabetes is below 130/80 mm Hg if safe. A goal below 140/90 mm Hg may suit poor health, limited life expectancy or a high risk of adverse effects from treatment.\n\nReference · Hazzard 8e, ch. 99, pp. 1570–1571, Table 99-6; American Diabetes Association, Standards of Medical Care in Diabetes 2020, section 12, p. S154 and Table 12.1, p. S155. American Diabetes Association, Standards of Care in Diabetes 2027, p. S317, recommendation 13.9."
       }
     ]
   },
@@ -13134,7 +13134,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**In advanced dementia with pneumonia, antibiotics were associated with longer survival and greater discomfort. Ask whether the primary goal is comfort or prolonging life.**\n\n**A. על פי מחקרים אקראיים כפולי סמיות, טיפול אנטיביוטי הוא בעל ערך בהורדת נטל סימפטומים בחולים אלו.** The evidence came from observational studies. A randomized trial has not established that antibiotics relieve symptoms in advanced dementia.\n**B. טיפול אנטיביוטי בדלקת ריאות יעיל בהארכת חיים במטופלים אלו, אולם גם הגביר את הסבל מסימפטומים גופניים.** Treated residents lived an average of 273 days longer in the cohort. Nurses rated their comfort lower than that of untreated residents.\n**C. טיפול אנטיביוטי הוכח כמקל על סימפטומים רק בזיהומים בדרכי השתן.** There is no proven symptom-relief advantage for urinary infections either. Consider what can be achieved with palliative measures.\n**D. מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** If prolonging life is the priority and clinical findings support treatment, choose the least burdensome effective route.\n\nTrap: Declining antibiotics need not mean leaving symptoms untreated. Offer active palliation when the patient’s priority is comfort.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015;372, pp. 2533–2540, section on infections.",
+    "explanation": "**In advanced dementia with pneumonia, antibiotics were associated with longer survival and greater discomfort. Ask whether the primary goal is comfort or prolonging life.**\n\n**A. על פי מחקרים אקראיים כפולי סמיות, טיפול אנטיביוטי הוא בעל ערך בהורדת נטל סימפטומים בחולים אלו.** The evidence came from observational studies. A randomized trial has not established that antibiotics relieve symptoms in advanced dementia.\n**B. טיפול אנטיביוטי בדלקת ריאות יעיל בהארכת חיים במטופלים אלו, אולם גם הגביר את הסבל מסימפטומים גופניים.** Treated residents lived an average of 273 days longer in the cohort. Nurses rated their comfort lower than that of untreated residents.\n**C. טיפול אנטיביוטי הוכח כמקל על סימפטומים רק בזיהומים בדרכי השתן.** There is no proven symptom-relief advantage for urinary infections either. Consider what can be achieved with palliative measures.\n**D. מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** Infections are common, but antibiotics may add discomfort and do not reliably relieve symptoms. If prolonging life is the goal and the clinical findings support treatment, use the least burdensome effective route.\n\nTrap: Declining antibiotics need not mean leaving symptoms untreated. Offer active palliation when the patient’s priority is comfort.\n\nReference · Mitchell SL, Advanced Dementia, N Engl J Med 2015;372, pp. 2533–2540, section on infections.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -13181,7 +13181,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** If prolonging life is the priority and clinical findings support treatment, choose the least burdensome effective route."
+          "body": ". מחלה זיהומית היא הסיבה השכיחה ביותר לסימפטומים גופניים בחולי דמנציה סופנית ולכן יש לתת טיפול אנטיביוטי אצלם מוקדם ככל האפשר.** Infections are common, but antibiotics may add discomfort and do not reliably relieve symptoms. If prolonging life is the goal and the clinical findings support treatment, use the least burdensome effective route."
         }
       ]
     ],
@@ -66069,13 +66069,13 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Measured memory decline with independence kept is mild cognitive impairment (MCI) and not dementia. He still runs his own bills and medications, and doing them more slowly still counts as independent.**\n\n**A. Mild cognitive impairment.** His scores are 1.5 standard deviations below age norms, so the decline is measured and not only a complaint. The diagnosis allows for taking more time, being less efficient and making more errors, as long as he does the tasks himself.\n**B. Mild-stage dementia.** Dementia needs a decline that takes away independence in everyday activities, and he still handles his bills and medications alone. It would be the diagnosis once somebody else has to pay the bills or set out the tablets.\n**C. Subjective cognitive decline.** Subjective cognitive decline is a complaint with test scores in the normal range. His scores are 1.5 standard deviations below age norms, so this label would fit only if testing had been normal.\n**D. Hypoactive delirium.** Delirium begins acutely, fluctuates and impairs attention. His forgetfulness has grown over a year and his attention stayed steady through the visit.\n\nTrap: It is tempting to call this dementia because the memory scores are clearly abnormal. But abnormal scores do not separate the two diagnoses, and what does is whether he still manages his daily affairs without help.\n\nReference · Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations.",
-    "ref": "Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations",
+    "explanation": "**Objective memory decline with preserved independence is mild cognitive impairment (MCI). He still pays his bills and manages his own medication, even though both take longer.**\n\n**A. Mild cognitive impairment.** His scores are 1.5 standard deviations below age norms, so the decline is measured and not only a complaint. The diagnosis allows for taking more time, being less efficient and making more errors, as long as he does the tasks himself.\n**B. Mild-stage dementia.** Dementia needs a decline that takes away independence in everyday activities, and he still handles his bills and medications alone. It would be the diagnosis once somebody else has to pay the bills or set out the tablets.\n**C. Subjective cognitive decline.** Subjective cognitive decline is a complaint with test scores in the normal range. His scores are 1.5 standard deviations below age norms, so this label would fit only if testing had been normal.\n**D. Hypoactive delirium.** Delirium begins acutely, fluctuates and impairs attention. His forgetfulness has grown over a year and his attention stayed steady through the visit.\n\nTrap: A low memory score alone cannot distinguish MCI from dementia. Ask whether someone else has had to take over his bills or medicines.\n\nReference · Hazzard 8e, Ch. 59, p. 896.",
+    "ref": "Hazzard 8e, Ch. 59, p. 896",
     "images": [],
-    "topic": 1,
+    "topic": 6,
     "law": false,
-    "chapter": "2",
-    "chapterTitle": "DEMOGRAPHY AND EPIDEMIOLOGY",
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "optionRationales": [
       [
@@ -66109,7 +66109,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Measured memory decline with independence kept is mild cognitive impairment (MCI) and not dementia. He still runs his own bills and medications, and doing them more slowly still counts as independent.**\n"
+        "text": "**Objective memory decline with preserved independence is mild cognitive impairment (MCI). He still pays his bills and manages his own medication, even though both take longer.**\n"
       },
       {
         "options": [
@@ -66132,12 +66132,12 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to call this dementia because the memory scores are clearly abnormal. But abnormal scores do not separate the two diagnoses, and what does is whether he still manages his daily affairs without help.\n\nReference · Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations."
+        "text": "\nTrap: A low memory score alone cannot distinguish MCI from dementia. Ask whether someone else has had to take over his bills or medicines.\n\nReference · Hazzard 8e, Ch. 59, p. 896."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 2, pp. 39, 40 and Petersen et al., Practice guideline update summary: mild cognitive impairment, Neurology 2018, Definition and Recommendations",
+      "locator": "Hazzard 8e, Ch. 59, p. 896",
       "outcome": "VERIFIED",
       "release": "practice-cover-B6",
       "route": "practice-cover",
@@ -175138,7 +175138,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce bortezomib because the neuropathy now prevents cooking and telephone use despite preserved independence in basic self-care.**\n\n**A. Lower the bortezomib dose.** Her neuropathy limits cooking and telephone use but not self-care. A lower dose at this stage protects the nerves and keeps the response.\n**B. Give both drugs unchanged.** Unchanged treatment suits tingling without pain or loss of function. It would be right if she could still cook.\n**C. Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils were very low.\n**D. Stop bortezomib permanently.** Permanent discontinuation is for life-threatening or disabling neuropathy. Loss of self-feeding or dressing would call for a pause and then a reduced dose after recovery.\n\nTrap: Before leaving both drugs unchanged, ask what she can still do with her hands, even without pain.\n\nReference · Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5.",
+    "explanation": "**Reduce bortezomib because the neuropathy now prevents cooking and telephone use despite preserved independence in basic self-care.**\n\n**A. Lower the bortezomib dose.** Her neuropathy limits cooking and telephone use but not self-care. A lower dose at this stage protects the nerves and keeps the response.\n**B. Give both drugs unchanged.** Unchanged treatment suits tingling without pain or loss of function. It would be right if she could still cook.\n**C. Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils had fallen below 1,000 per microliter.\n**D. Stop bortezomib permanently.** Permanent discontinuation is for life-threatening or disabling neuropathy. Loss of self-feeding or dressing would call for a pause and then a reduced dose after recovery.\n\nTrap: Before leaving both drugs unchanged, ask what she can still do with her hands, even without pain.\n\nReference · Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5.",
     "ref": "Hazzard 8e, Ch. 95, p. 1505. Velcade prescribing information, sections 2.7 and 8.6, Table 5",
     "images": [],
     "topic": 26,
@@ -175174,7 +175174,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils were very low."
+          "body": ". Lower the lenalidomide dose.** Lenalidomide is lowered for low blood counts or impaired kidney function. It would fit if her neutrophils had fallen below 1,000 per microliter."
         }
       ],
       [
@@ -180703,7 +180703,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Choose activities that use her stronger skills. She copied the cube and drew the clock successfully despite striking difficulty with delayed recall.**\n\n**A. מומלץ לבצע תרגול קוגניטיבי בתחומים שהיו לקויים באבחון כמו הזיכרון והריכוז.** Making recall drills the center of the activity could turn her weakest skill into a source of frustration.\n**B. מומלץ לבצע תרגול קוגניטיבי בתחומים שנמצאו שמורים באבחון, לדוגמא בתחום השפתי ובתחום התפיסה החזותית מרחבית.** Her naming and drawing results suggest she could enjoy activities using those abilities.\n**C. מומלץ להימנע מתרגול קוגניטיבי מאחר ואינו יעל והוא עשוי להוביל לתסכול ולדיכאון.** Cognitive stimulation can still benefit someone with mild Alzheimer disease, so avoiding all such activity goes too far.\n**D. מומלץ להמשיך ולהשתתף בפעילות לגירוי קוגניטיבי לצורך עניין והנאה בלבד.** An enjoyable activity can also provide cognitive benefits for someone with mild Alzheimer disease.\n\nTrap: Distinguish group cognitive stimulation, recommended for mild to moderate dementia, from formal cognitive training. Do not prescribe the latter as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7.",
+    "explanation": "**Choose activities that draw on her preserved naming and visuospatial skills. On the MoCA she named the animals, copied the cube and drew the clock despite poor delayed recall.**\n\n**A. מומלץ לבצע תרגול קוגניטיבי בתחומים שהיו לקויים באבחון כמו הזיכרון והריכוז.** Making recall drills the center of the activity could turn her weakest skill into a source of frustration.\n**B. מומלץ לבצע תרגול קוגניטיבי בתחומים שנמצאו שמורים באבחון, לדוגמא בתחום השפתי ובתחום התפיסה החזותית מרחבית.** Her naming and drawing results suggest she could enjoy activities using those abilities.\n**C. מומלץ להימנע מתרגול קוגניטיבי מאחר ואינו יעל והוא עשוי להוביל לתסכול ולדיכאון.** Cognitive stimulation can still benefit someone with mild Alzheimer disease, so avoiding all such activity goes too far.\n**D. מומלץ להמשיך ולהשתתף בפעילות לגירוי קוגניטיבי לצורך עניין והנאה בלבד.** An enjoyable activity can also provide cognitive benefits for someone with mild Alzheimer disease.\n\nTrap: It is easy to choose memory drills because recall was her worst MoCA score. Repeating the task she struggles with can leave her frustrated.\n\nCurrent practice: The exam credits training in preserved abilities. NICE NG97 (2018) recommends group cognitive stimulation for mild to moderate dementia and advises against formal cognitive training as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7.",
     "ref": "Hazzard 7e · p. 1041",
     "images": [
       "data/mcq/images/0f85e9efb8ece23f9dc2.png"
@@ -180755,7 +180755,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Choose activities that use her stronger skills. She copied the cube and drew the clock successfully despite striking difficulty with delayed recall.**\n"
+        "text": "**Choose activities that draw on her preserved naming and visuospatial skills. On the MoCA she named the animals, copied the cube and drew the clock despite poor delayed recall.**\n"
       },
       {
         "options": [
@@ -180778,7 +180778,7 @@
         ]
       },
       {
-        "text": "\nTrap: Distinguish group cognitive stimulation, recommended for mild to moderate dementia, from formal cognitive training. Do not prescribe the latter as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7."
+        "text": "\nTrap: It is easy to choose memory drills because recall was her worst MoCA score. Repeating the task she struggles with can leave her frustrated.\n\nCurrent practice: The exam credits training in preserved abilities. NICE NG97 (2018) recommends group cognitive stimulation for mild to moderate dementia and advises against formal cognitive training as treatment for mild to moderate Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 915–916. NICE NG97, Dementia, recommendations 1.4.2 and 1.4.7."
       }
     ]
   },
@@ -203362,7 +203362,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Osteoporosis is a concern because high doses of inhaled corticosteroids can accelerate bone loss and increase fracture risk.**\n\n**A. Contact Dermatitis בכפות הידיים.** Localized deposition of 60% to 90% of an inhaled dose in the oropharynx can cause dysphonia, oral candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes rather than the hands.\n**B. אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but high doses of inhaled corticosteroids appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users.\n**C. אאוזינופיליה.** Eosinophilia can accompany chronic obstructive pulmonary disease even without asthma or allergy.\n**D. כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with nonsteroidal anti-inflammatory drugs, where concomitant use of glucocorticoids is an established risk factor for serious complications.\n\nTrap: The blood eosinophil count can help predict who benefits from inhaled steroids rather than identifying a complication.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168.",
+    "explanation": "**Osteoporosis is a concern because high doses of inhaled corticosteroids can accelerate bone loss and increase fracture risk.**\n\n**A. Contact Dermatitis בכפות הידיים.** Localized deposition of 60% to 90% of an inhaled dose in the oropharynx can cause dysphonia, oral candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes rather than the hands.\n**B. אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but doses above 1,000 micrograms a day of fluticasone or its equivalent appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users.\n**C. אאוזינופיליה.** Eosinophilia can accompany chronic obstructive pulmonary disease even without asthma or allergy.\n**D. כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with nonsteroidal anti-inflammatory drugs, where concomitant use of glucocorticoids is an established risk factor for serious complications.\n\nTrap: The blood eosinophil count can help predict who benefits from inhaled steroids rather than identifying a complication.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168.",
     "ref": "Hazzard 8e · p. 1253 · Table 81-10",
     "images": [],
     "topic": 21,
@@ -203387,7 +203387,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but high doses of inhaled corticosteroids appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users."
+          "body": ". אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but doses above 1,000 micrograms a day of fluticasone or its equivalent appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users."
         }
       ],
       [
@@ -222061,7 +222061,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Age is his only point on this pneumonia severity score. With low predicted mortality, outpatient treatment is reasonable if clinical assessment and home support permit.**\n\n**A. סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** Mortality in the group with 0 or 1 point was 1.5%. His preserved cognition and reassuring vital signs support considering home care.\n**B. סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** A score of 2 carried about 9% mortality. He has no confusion, no evidence of blood urea nitrogen above 20 mg/dL and fewer than 30 breaths per minute.\n**C. סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** The high-risk group had at least 3 points. His pressure meets neither cutoff, systolic below 90 mm Hg or diastolic at most 60 mm Hg.\n**D. סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** Assess the need for intensive care especially at scores of 4 or 5. His only point is for age 65 or older.\n\nTrap: Fever and leukocytosis can suggest serious infection, but neither earns a point on this score. Age alone does not require a ward admission.\n\nKey note: The key credits outpatient care with a mortality estimate below 2%. Hazzard gives the low-risk range as 0.7% to 2.1%, so its upper end is slightly higher.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4; Lim et al., Thorax 2003;58:377–382, p. 380, Figure 2.",
+    "explanation": "**Age is his only CURB-65 point. With low predicted mortality, outpatient treatment is reasonable if clinical assessment and home support permit.**\n\n**A. סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** Mortality in the group with 0 or 1 point was 1.5%. His preserved cognition and reassuring vital signs support considering home care.\n**B. סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** A score of 2 carried about 9% mortality. He has no confusion, no evidence of blood urea nitrogen above 20 mg/dL and fewer than 30 breaths per minute.\n**C. סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** The high-risk group had at least 3 points. His pressure meets neither cutoff, systolic below 90 mm Hg or diastolic at most 60 mm Hg.\n**D. סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** Assess the need for intensive care especially at scores of 4 or 5. His only point is for age 65 or older.\n\nTrap: Fever and leukocytosis can suggest serious infection, but neither earns a point on this score. Age alone does not require a ward admission.\n\nKey note: The key credits outpatient care with a mortality estimate below 2%. Hazzard gives the low-risk range as 0.7% to 2.1%, so its upper end is slightly higher.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4; Lim et al., Thorax 2003;58:377–382, p. 380, Figure 2.",
     "ref": "Hazzard 8e · p. 1686-1687 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -222106,7 +222106,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Age is his only point on this pneumonia severity score. With low predicted mortality, outpatient treatment is reasonable if clinical assessment and home support permit.**\n"
+        "text": "**Age is his only CURB-65 point. With low predicted mortality, outpatient treatment is reasonable if clinical assessment and home support permit.**\n"
       },
       {
         "options": [
@@ -522781,7 +522781,7 @@
     "q": "A 77-year-old woman with mild Alzheimer disease has had six infusions of lecanemab. Surveillance magnetic resonance imaging shows one new 4 cm area of parenchymal edema without microhemorrhage. She is well, with no headache, dizziness or confusion. What is the best plan?",
     "o": [
       "Discontinue lecanemab permanently",
-      "Continue with scheduled surveillance imaging",
+      "Continue with scheduled surveillance only",
       "Suspend dosing until the edema resolves",
       "Continue and repeat imaging in 1 to 2 months"
     ],
@@ -522790,7 +522790,7 @@
       3
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**A single area of amyloid-related edema under 5 cm without symptoms is mild. Dosing may continue, with repeat magnetic resonance imaging in 1 to 2 months.**\n\n**A. Discontinue lecanemab permanently.** Lecanemab should be permanently discontinued if an intracerebral hemorrhage greater than 1 cm in diameter occurs. She has edema alone.\n**B. Continue with scheduled surveillance imaging.** Routine surveillance is enough when the planned scan is clear. New edema needs an extra scan to show that it is resolving.\n**C. Suspend dosing until the edema resolves.** Suspend treatment if symptoms emerge or imaging shows moderate or severe edema.\n**D. Continue and repeat imaging in 1 to 2 months.** The small solitary area and absence of symptoms allow dosing to continue with closer follow-up.\n\nTrap: Do not wait for scheduled surveillance imaging if headache or confusion appears. Symptoms should bring the repeat scan forward.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, N Engl J Med 2023, pp. 17–19, Safety and Discussion. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 4, 6, Table 1.",
+    "explanation": "**A single area of amyloid-related edema under 5 cm without symptoms is mild. Dosing may continue, with repeat magnetic resonance imaging in 1 to 2 months.**\n\n**A. Discontinue lecanemab permanently.** Lecanemab should be permanently discontinued if an intracerebral hemorrhage greater than 1 cm in diameter occurs. She has edema alone.\n**B. Continue with scheduled surveillance only.** Routine surveillance is enough when the planned scan is clear. New edema needs an extra scan to show that it is resolving.\n**C. Suspend dosing until the edema resolves.** Suspend treatment if symptoms emerge or imaging shows moderate or severe edema.\n**D. Continue and repeat imaging in 1 to 2 months.** The small solitary area and absence of symptoms allow dosing to continue with closer follow-up.\n\nTrap: Do not wait for scheduled surveillance imaging if headache or confusion appears. Symptoms should bring the repeat scan forward.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer's Disease, N Engl J Med 2023, pp. 17–19, Safety and Discussion. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 4, 6, Table 1.",
     "ref": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, N Engl J Med 2023, pp. 17–19, Safety and Discussion. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 4, 6, Table 1",
     "images": [],
     "topic": 6,
@@ -522801,12 +522801,12 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "v932",
+      "release": "v1070",
       "route": "meaning",
       "source": "Van Dyck et al.",
       "locator": "Van Dyck et al., Lecanemab in Early Alzheimer's Disease, N Engl J Med 2023, pp. 17–19, Safety and Discussion. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 6, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-20T12:43:32+00:00",
+      "changedAt": "2026-12-26T17:21:07+02:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -522821,7 +522821,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue with scheduled surveillance imaging.** Routine surveillance is enough when the planned scan is clear. New edema needs an extra scan to show that it is resolving."
+          "body": ". Continue with scheduled surveillance only.** Routine surveillance is enough when the planned scan is clear. New edema needs an extra scan to show that it is resolving."
         }
       ],
       [
@@ -522872,7 +522872,7 @@
       "q": "בת 77 עם מחלת אלצהיימר קלה, קיבלה שישה עירויים של Lecanemab. ב-MRI מעקב אזור חדש אחד של בצקת בפרנכימת המוח, בגודל 4 ס\"מ, ללא מיקרו-דימום. היא חשה בטוב, ללא כאב ראש, סחרחורת או בלבול. מה הגישה המתאימה ביותר?",
       "o": [
         "הפסקת Lecanemab לצמיתות",
-        "המשך הטיפול עם הדמיות מעקב כמתוכנן",
+        "המשך הטיפול עם הדמיות המעקב המתוכננות בלבד",
         "השהיית הטיפול עד להיעלמות הבצקת",
         "המשך הטיפול והדמיה חוזרת בעוד 1-2 חודשים"
       ]
@@ -571030,7 +571030,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider left atrial appendage occlusion because recurrent bleeding prevents long-term anticoagulation but he can tolerate a short course of warfarin.**\n\n**A. Long-term apixaban.** Apixaban still requires prolonged anticoagulation despite the repeated episodes of intestinal bleeding.\n**B. Left atrial appendage occlusion.** The device allows a limited course of warfarin when long-term anticoagulation is unsafe.\n**C. Atrioventricular node ablation.** Ablation treats an uncontrolled ventricular rate, whereas his rate is already controlled.\n**D. Long-term warfarin.** He can tolerate warfarin briefly, but recurrent bleeding rules out continued use.\n\nTrap: Atrioventricular node ablation addresses a rate problem, whereas this patient needs stroke prevention despite already having a controlled rate.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203.",
+    "explanation": "**Consider left atrial appendage occlusion because recurrent bleeding prevents long-term anticoagulation but he can tolerate a short course of warfarin.**\n\n**A. Long-term apixaban.** Apixaban still requires prolonged anticoagulation despite the repeated episodes of intestinal bleeding.\n**B. Left atrial appendage occlusion.** After the device is placed, warfarin is needed for only 45 days, so it suits a patient who cannot take an anticoagulant for life.\n**C. Atrioventricular node ablation.** Ablation treats an uncontrolled ventricular rate, whereas his rate is already controlled.\n**D. Long-term warfarin.** He can tolerate warfarin briefly, but recurrent bleeding rules out continued use.\n\nTrap: Atrioventricular node ablation addresses a rate problem, whereas this patient needs stroke prevention despite already having a controlled rate.\n\nReference · Hazzard 8e, ch. 77, pp. 1201–1203.",
     "ref": "Hazzard 8e, ch. 77, pp. 1201–1203",
     "images": [],
     "topic": 20,
@@ -571050,7 +571050,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left atrial appendage occlusion.** The device allows a limited course of warfarin when long-term anticoagulation is unsafe."
+          "body": ". Left atrial appendage occlusion.** After the device is placed, warfarin is needed for only 45 days, so it suits a patient who cannot take an anticoagulant for life."
         }
       ],
       [
@@ -597887,7 +597887,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Consider low-dose methadone for refractory restless legs syndrome. She has had adequate trials of both pramipexole and pregabalin without relief.**\n\n**A. Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist.\n**B. Oral gabapentin.** It belongs to the same calcium channel ligand class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Evidence for benzodiazepines in intermittent symptoms is limited. Her symptoms are nightly and older adults are vulnerable to cognitive adverse effects.\n\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653",
+    "explanation": "**Consider low-dose methadone for refractory restless legs syndrome. She has had adequate trials of both pramipexole and pregabalin without relief.**\n\n**A. Ropinirole at full dose.** It belongs to the same class as pramipexole, which has already failed, and higher doses and longer therapy raise the risk of augmentation. It would be right if she had never received a dopamine agonist.\n**B. Oral gabapentin.** It is an α2δ ligand like pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried.\n**C. Low-dose methadone.** Low-dose opiates including methadone can treat refractory restless legs syndrome, and both first-line classes have failed here. Use needs caution because of adverse cognitive effects in older patients.\n**D. Clonazepam each night.** Evidence for benzodiazepines in intermittent symptoms is limited. Her symptoms are nightly and older adults are vulnerable to cognitive adverse effects.\n\nTrap: Oral gabapentin acts through the same class of calcium channel targets as pregabalin. She has already had an adequate trial of that class.\n\nReference · Hazzard 8e, ch. 44, pp. 652–653",
     "ref": "Hazzard 8e, ch. 44, pp. 652–653",
     "images": [],
     "topic": 13,
@@ -597907,7 +597907,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral gabapentin.** It belongs to the same calcium channel ligand class as pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried."
+          "body": ". Oral gabapentin.** It is an α2δ ligand like pregabalin, which has already failed. It would be right if no calcium channel ligand had yet been tried."
         }
       ],
       [
@@ -635167,7 +635167,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Three minor severity criteria warrant intensive care. Pneumonia in two lobes, temperature below 36°C and platelets below 100,000 per microliter meet this threshold despite reassuring blood pressure and mental state.**\n\n**A. In a medical intensive care unit.** She has multilobar disease, hypothermia and thrombocytopenia, which together meet the threshold of three minor criteria. She also wants full treatment.\n**B. In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a confusion, urea, respiratory rate, blood pressure and age score (CURB-65) of 2. Her three minor criteria call for a higher level of care.\n**C. At home with oral antibiotic treatment.** Her CURB-65 score is only 1, but this score is not very useful for judging the need for intensive care. Home treatment could suit that score if she lacked these severity findings.\n**D. On a general internal medicine ward.** Ward care would be reasonable with only two minor criteria, for example if her platelet count were normal. Her count of 84,000 supplies the third.\n\nTrap: Before choosing a general medical ward, add the platelet count to the lung distribution and temperature. Blood pressure and alertness alone can miss severe pneumonia.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7.",
+    "explanation": "**Three minor severity criteria warrant intensive care. Pneumonia in two lobes, temperature below 36°C and platelets below 100,000 per microliter meet this threshold despite reassuring blood pressure and mental state.**\n\n**A. In a medical intensive care unit.** She has multilobar disease, hypothermia and thrombocytopenia, which together meet the threshold of three minor criteria. She also wants full treatment.\n**B. In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a CURB-65 score of 2. Her three minor criteria call for a higher level of care.\n**C. At home with oral antibiotic treatment.** Her CURB-65 score is only 1, but this score is not very useful for judging the need for intensive care. Home treatment could suit that score if she lacked these severity findings.\n**D. On a general internal medicine ward.** Ward care would be reasonable with only two minor criteria, for example if her platelet count were normal. Her count of 84,000 supplies the third.\n\nTrap: Before choosing a general medical ward, add the platelet count to the lung distribution and temperature. Blood pressure and alertness alone can miss severe pneumonia.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1685–1687, Tables 105-4 and 105-7",
     "images": [],
     "topic": 27,
@@ -635193,7 +635193,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a confusion, urea, respiratory rate, blood pressure and age score (CURB-65) of 2. Her three minor criteria call for a higher level of care."
+          "body": ". In a short stay observation unit.** Such a unit can replace conventional admission at intermediate risk, such as a CURB-65 score of 2. Her three minor criteria call for a higher level of care."
         }
       ],
       [
@@ -646680,10 +646680,10 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Give the prescribed oral morphine ahead of each turn because repositioning predictably causes pain.**\n\n**A. Thirty minutes before each turn.** Giving pain relief 30 to 40 minutes before repositioning allows time for it to work.\n**B. Thirty minutes before each dressing change.** Time a dose before dressing changes only when that procedure causes pain. She tolerates it comfortably.\n**C. Every four hours around the clock.** Regular around-the-clock opioid doses are for continuous pain. She is comfortable at rest, so her pain is not continuous.\n**D. As needed once pain begins.** Rescue morphine suits breakthrough pain. Her pain is predictable with each turn, so waiting for it means the dose comes too late to prevent it.\n\nTrap: Before scheduling a dose for dressing changes, ask which part of care actually hurts. In her case it is movement.\n\nReference · Hazzard 8e, Ch. 46, pp. 697, 698 and Harrison 22e, Ch. 13, p. 81.",
+    "explanation": "**Give the prescribed oral morphine 30 minutes before each turn, because repositioning predictably causes pain.**\n\n**A. Thirty minutes before each turn.** Giving pain relief 30 to 40 minutes before repositioning allows time for it to work.\n**B. Thirty minutes before each dressing change.** Time a dose before dressing changes only when that procedure causes pain. She tolerates it comfortably.\n**C. Every four hours around the clock.** Regular around-the-clock opioid doses are for continuous pain. She is comfortable at rest, so her pain is not continuous.\n**D. As needed once pain begins.** Rescue morphine suits breakthrough pain. Her pain is predictable with each turn, so waiting for it means the dose comes too late to prevent it.\n\nTrap: Before scheduling a dose for dressing changes, ask which part of care actually hurts. In her case it is movement.\n\nReference · Hazzard 8e, Ch. 46, pp. 697, 698 and Harrison 22e, Ch. 13, p. 81.",
     "explanationParts": [
       {
-        "text": "**Give the prescribed oral morphine ahead of each turn because repositioning predictably causes pain.**\n"
+        "text": "**Give the prescribed oral morphine 30 minutes before each turn, because repositioning predictably causes pain.**\n"
       },
       {
         "options": [
@@ -650863,7 +650863,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Intrapulmonary shunting from hepatopulmonary syndrome fits her cirrhosis. The fall in oxygen saturation on sitting upright is called orthodeoxia.**\n\n**A. Her ascites is pushing up her diaphragm and restricting her lungs.** Tense ascites can restrict diaphragmatic movement. Her moderate ascites does not readily explain oxygenation worsening upright.\n**B. Blood is being shunted past gas exchange within her lungs.** Blood bypasses effective gas exchange within the lungs. Liver disease, hypoxemia and pulmonary arteriovenous shunting define this syndrome.\n**C. An inherited emphysema is destroying the air spaces in her lungs.** A family history of emphysema would prompt measurement of serum antitrypsin levels. Her positional change suggests a different mechanism.\n**D. A pleural collection of fluid is compressing one of her lungs.** Hepatic hydrothorax can complicate cirrhosis. No evidence of a pleural effusion is provided.\n\nTrap: Before blaming the ascites, compare oxygen saturation lying down and sitting up. The direction of change helps distinguish these mechanisms.\n\nReference · Harrison 22e, Ch. 347, pp. 2629, 2630.",
+    "explanation": "**Intrapulmonary shunting from hepatopulmonary syndrome fits her cirrhosis. The fall in oxygen saturation on sitting upright is called orthodeoxia.**\n\n**A. Her ascites is pushing up her diaphragm and restricting her lungs.** Tense ascites can restrict diaphragmatic movement. Her moderate ascites does not readily explain oxygenation worsening upright.\n**B. Blood is being shunted past gas exchange within her lungs.** Blood bypasses effective gas exchange within the lungs. Liver disease, hypoxemia and pulmonary arteriovenous shunting define this syndrome.\n**C. An inherited emphysema is destroying the air spaces in her lungs.** A family history of emphysema would prompt measurement of serum alpha-1 antitrypsin. Her positional change suggests a different mechanism.\n**D. A pleural collection of fluid is compressing one of her lungs.** Hepatic hydrothorax can complicate cirrhosis. No evidence of a pleural effusion is provided.\n\nTrap: Before blaming the ascites, compare oxygen saturation lying down and sitting up. The direction of change helps distinguish these mechanisms.\n\nReference · Harrison 22e, Ch. 347, pp. 2629, 2630.",
     "ref": "Harrison 22e, Ch. 347, pp. 2629, 2630",
     "images": [],
     "topic": 57,
@@ -650896,7 +650896,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An inherited emphysema is destroying the air spaces in her lungs.** A family history of emphysema would prompt measurement of serum antitrypsin levels. Her positional change suggests a different mechanism."
+          "body": ". An inherited emphysema is destroying the air spaces in her lungs.** A family history of emphysema would prompt measurement of serum alpha-1 antitrypsin. Her positional change suggests a different mechanism."
         }
       ],
       [
@@ -653343,7 +653343,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Use serial large-volume paracentesis with albumin. A portosystemic shunt could worsen his recurrent hepatic encephalopathy.**\n\n**A. Transjugular intrahepatic portosystemic shunt placement.** A shunt can control refractory ascites. His two admissions for encephalopathy make the risk of further episodes especially important.\n**B. Serial large-volume paracentesis with albumin replacement.** Ascites persists despite maximal diuretics and confirmed dietary adherence. After large-volume drainage, give intravenous albumin at 6 to 8 g per liter removed to protect the circulation.\n**C. Higher doses of both diuretics with laboratory monitoring.** Spironolactone 400 mg and furosemide 160 mg are already the maximum daily doses. Stepwise increases would fit persistent ascites on lower doses once adherence was confirmed.\n**D. Stricter dietary sodium limits with renewed counseling.** A dietitian has confirmed that he keeps to the recommended 2 g of sodium daily. Renewed counseling would come first if he were still eating canned or processed foods.\n\nTrap: Before increasing diuretics, check the daily doses against their ceilings. Persistent fluid at both ceilings calls for a different strategy.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715.",
+    "explanation": "**Use serial large-volume paracentesis with albumin. A portosystemic shunt could worsen his recurrent hepatic encephalopathy.**\n\n**A. Transjugular intrahepatic portosystemic shunt placement.** A shunt can control refractory ascites. His two admissions for encephalopathy make the risk of further episodes especially important.\n**B. Serial large-volume paracentesis with albumin replacement.** Ascites persists despite maximal diuretics and confirmed dietary adherence. After drainage of 5 L or more, give intravenous albumin at 6 to 8 g per liter removed to protect the circulation.\n**C. Higher doses of both diuretics with laboratory monitoring.** Spironolactone 400 mg and furosemide 160 mg are already the maximum daily doses. Stepwise increases would fit persistent ascites on lower doses once adherence was confirmed.\n**D. Stricter dietary sodium limits with renewed counseling.** A dietitian has confirmed that he keeps to the recommended 2 g of sodium daily. Renewed counseling would come first if he were still eating canned or processed foods.\n\nTrap: Before increasing diuretics, check the daily doses against their ceilings. Persistent fluid at both ceilings calls for a different strategy.\n\nReference · Harrison 22e, Ch. 355, pp. 2714, 2715.",
     "ref": "Harrison 22e, Ch. 355, pp. 2714, 2715",
     "images": [],
     "topic": 57,
@@ -653369,7 +653369,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serial large-volume paracentesis with albumin replacement.** Ascites persists despite maximal diuretics and confirmed dietary adherence. After large-volume drainage, give intravenous albumin at 6 to 8 g per liter removed to protect the circulation."
+          "body": ". Serial large-volume paracentesis with albumin replacement.** Ascites persists despite maximal diuretics and confirmed dietary adherence. After drainage of 5 L or more, give intravenous albumin at 6 to 8 g per liter removed to protect the circulation."
         }
       ],
       [
@@ -686227,7 +686227,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In an older adult with pneumonia, serum lactate of at least 2 mmol/L predicts death within 30 days. Her value gives that warning although her pneumonia severity score (CURB-65) is low.**\n\n**A. Her lactate.** Age alone gives her a pneumonia severity score of 1. The lactate measurement adds information outside the score.\n**B. Her respiratory rate.** CURB-65 counts a rate of at least 30 per minute. Hers is 26.\n**C. Her blood urea.** CURB-65 counts urea above 44 mg/dL. Hers is 40 mg/dL.\n**D. Her oxygen saturation.** A saturation below 90% would be concerning even though the score omits oxygenation. Her room-air value is 95%.\n\nTrap: A respiratory rate below the scoring cutoff does not settle prognosis. Look for additional evidence of risk outside the score.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686.",
+    "explanation": "**In an older adult with pneumonia, serum lactate of at least 2 mmol/L predicts death within 30 days. Her value gives that warning although her pneumonia severity score (CURB-65) is low.**\n\n**A. Her lactate.** Age alone gives her a CURB-65 score of 1. The lactate measurement adds information outside the score.\n**B. Her respiratory rate.** CURB-65 counts a rate of at least 30 per minute. Hers is 26.\n**C. Her blood urea.** CURB-65 counts urea above 44 mg/dL. Hers is 40 mg/dL.\n**D. Her oxygen saturation.** A saturation below 90% would be concerning even though the score omits oxygenation. Her room-air value is 95%.\n\nTrap: A respiratory rate below the scoring cutoff does not settle prognosis. Look for additional evidence of risk outside the score.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1686.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1685–1686",
     "images": [],
     "topic": 27,
@@ -686249,7 +686249,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her lactate.** Age alone gives her a pneumonia severity score of 1. The lactate measurement adds information outside the score."
+          "body": ". Her lactate.** Age alone gives her a CURB-65 score of 1. The lactate measurement adds information outside the score."
         }
       ],
       [
@@ -687029,14 +687029,14 @@
       "Supportive care alone, since he is active less than half of the day",
       "Chemotherapy once he is active for at least half of the day",
       "Chemotherapy with curative intent",
-      "Single-agent chemotherapy aimed at symptom control"
+      "Single-agent chemotherapy for symptom control only"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Harrison",
-    "explanation": "**Discuss chemotherapy with curative intent because advanced Hodgkin lymphoma may still be curable. Limited activity need not exclude treatment when the lymphoma drives his symptoms.**\n\n**A. Supportive care alone, since he is active less than half of the day.** Performance status 0 to 2 is generally preferred for palliative chemotherapy, but this lymphoma may be curable.\n**B. Chemotherapy once he is active for at least half of the day.** A fixed activity threshold could delay treatment of the illness causing his debility.\n**C. Chemotherapy with curative intent.** A cancer that may respond to treatment can justify chemotherapy even with poor functional status.\n**D. Single-agent chemotherapy aimed at symptom control.** Restricting treatment to symptom control would overlook the potential to cure his lymphoma.\n\nTrap: Before choosing supportive care alone, ask whether a curable tumor itself explains the loss of function.\n\nReference · Harrison 22e, Ch. 78, pp. 557–558.",
+    "explanation": "**Discuss chemotherapy with curative intent because advanced Hodgkin lymphoma may still be curable. Limited activity need not exclude treatment when the lymphoma drives his symptoms.**\n\n**A. Supportive care alone, since he is active less than half of the day.** Performance status 0 to 2 is generally preferred for palliative chemotherapy, but this lymphoma may be curable.\n**B. Chemotherapy once he is active for at least half of the day.** A fixed activity threshold could delay treatment of the illness causing his debility.\n**C. Chemotherapy with curative intent.** A cancer that may respond to treatment can justify chemotherapy even with poor functional status.\n**D. Single-agent chemotherapy for symptom control only.** Restricting treatment to symptom control would overlook the potential to cure his lymphoma.\n\nTrap: Before choosing supportive care alone, ask whether a curable tumor itself explains the loss of function.\n\nReference · Harrison 22e, Ch. 78, pp. 557–558.",
     "ref": "Harrison 22e, Ch. 78, pp. 557–558",
     "images": [],
     "topic": 26,
@@ -687048,10 +687048,10 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 78, pp. 557–558",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v1070",
       "route": "meaning2",
       "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T14:14:37+00:00"
+      "changedAt": "2026-12-26T17:21:07+02:00"
     },
     "optionRationales": [
       [
@@ -687079,7 +687079,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Single-agent chemotherapy aimed at symptom control.** Restricting treatment to symptom control would overlook the potential to cure his lymphoma."
+          "body": ". Single-agent chemotherapy for symptom control only.** Restricting treatment to symptom control would overlook the potential to cure his lymphoma."
         }
       ]
     ],
@@ -724778,7 +724778,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Triple oral hydrocortisone to 60 mg daily for 3 days because his fever reaches the sick-day threshold and he can swallow.**\n\n**A. Keep 20 mg daily for 3 days.** His 38.9°C fever calls for extra replacement despite preserved oral intake. The exception for prednisone above 10 mg daily does not apply.\n**B. Inject 100 mg into muscle now.** Intramuscular hydrocortisone is for illness that stops him taking tablets, such as severe vomiting. He is eating and drinking normally.\n**C. Admit for high-dose stress cover.** Hospital stress dosing fits major surgery or severe illness requiring intensive care.\n**D. Take 60 mg daily for 3 days.** He should seek medical review if he is not substantially better after this course.\n\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532.",
+    "explanation": "**Triple oral hydrocortisone to 60 mg daily for 3 days because his fever reaches the sick-day threshold and he can swallow.**\n\n**A. Keep 20 mg daily for 3 days.** A fever of 38.6°C or more calls for triple the daily dose, and his is 38.9°C. The exception for prednisone above 10 mg daily does not apply.\n**B. Inject 100 mg into muscle now.** Intramuscular hydrocortisone is for illness that stops him taking tablets, such as severe vomiting. He is eating and drinking normally.\n**C. Admit for high-dose stress cover.** Hospital stress dosing fits major surgery or severe illness requiring intensive care.\n**D. Take 60 mg daily for 3 days.** He should seek medical review if he is not substantially better after this course.\n\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1529, 1531–1532",
     "images": [],
     "topic": 71,
@@ -724797,7 +724797,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep 20 mg daily for 3 days.** His 38.9°C fever calls for extra replacement despite preserved oral intake. The exception for prednisone above 10 mg daily does not apply."
+          "body": ". Keep 20 mg daily for 3 days.** A fever of 38.6°C or more calls for triple the daily dose, and his is 38.9°C. The exception for prednisone above 10 mg daily does not apply."
         }
       ],
       [
@@ -753192,7 +753192,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Breathlessness with exercise wedge pressure rising to 29 mm Hg despite normal systolic function suggests heart failure with preserved ejection fraction.**\n\n**A. Expected loss of cardiac reserve with normal aging.** In healthy older adults, mean wedge pressure at peak exercise was about 8 mm Hg.\n**B. Chronotropic incompetence limiting cardiac output.** Her pulse reached 146 beats per minute, close to the healthy older group average of 148.\n**C. Heart failure with preserved ejection fraction.** Exercise reveals elevated left-sided filling pressures that were not evident at rest.\n**D. Myocardial ischemia brought on by the exertion.** Preserved wall thickening argues against a new regional contraction abnormality during exertion.\n\nTrap: Normal aging can reduce exercise capacity without causing this marked rise in wedge pressure.\n\nReference · Hazzard 8e, Ch. 73, pp. 1123–1127.",
+    "explanation": "**Breathlessness with exercise wedge pressure rising to 29 mm Hg despite normal systolic function suggests heart failure with preserved ejection fraction.**\n\n**A. Expected loss of cardiac reserve with normal aging.** In healthy adults over 60, mean wedge pressure at peak exercise was about 8 mm Hg.\n**B. Chronotropic incompetence limiting cardiac output.** Her pulse reached 146 beats per minute, close to the healthy older group average of 148.\n**C. Heart failure with preserved ejection fraction.** Exercise reveals elevated left-sided filling pressures that were not evident at rest.\n**D. Myocardial ischemia brought on by the exertion.** Preserved wall thickening argues against a new regional contraction abnormality during exertion.\n\nTrap: Normal aging can reduce exercise capacity without causing this marked rise in wedge pressure.\n\nReference · Hazzard 8e, Ch. 73, pp. 1123–1127.",
     "ref": "Hazzard 8e, Ch. 73, pp. 1123–1127",
     "images": [],
     "topic": 81,
@@ -753211,7 +753211,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Expected loss of cardiac reserve with normal aging.** In healthy older adults, mean wedge pressure at peak exercise was about 8 mm Hg."
+          "body": ". Expected loss of cardiac reserve with normal aging.** In healthy adults over 60, mean wedge pressure at peak exercise was about 8 mm Hg."
         }
       ],
       [
@@ -758564,7 +758564,7 @@
     "id": "mcq-bf50aeffad4c088410509ea1",
     "sourceIndex": 45044,
     "kind": "practice",
-    "q": "A 77-year-old woman has had urinary frequency, unchanged for years. For two months she has also had daily bloating and early fullness. Urine dipstick results are normal. Colonoscopy two years ago was normal, and her bowel habit is as before. Which test should come next?",
+    "q": "A 77-year-old woman has had urinary frequency, unchanged for years. For two months she has also had daily bloating and early fullness. Urine dipstick results are normal. Gastroscopy and colonoscopy last month were normal. Her bowel habit is unchanged. Which test should come next?",
     "o": [
       "Upper gastrointestinal endoscopy",
       "Repeat colonoscopy",
@@ -758576,8 +758576,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**New daily bloating with early fullness in an older woman can be ovarian cancer, so imaging of the pelvis is considered early. Long-standing urinary frequency does not explain them.**\n\n**A. Upper gastrointestinal endoscopy.** Early fullness can come from the stomach, and endoscopy is the next step if the pelvis is normal. It would move forward with vomiting, anemia or weight loss.\n**B. Repeat colonoscopy.** Her last colonoscopy was normal and her bowel habit is as before, so the colon is not the first place to look. A new change in bowel habit would make repeating it reasonable.\n**C. Post-void residual measurement.** Her frequency has not changed in years, so checking bladder emptying would not address the new abdominal symptoms. This measurement would come first for new hesitancy with a sense of incomplete emptying.\n**D. Pelvic ultrasound.** Her new bloating and early fullness may signal ovarian cancer, so the pelvis should be imaged now. Screening is ineffective in low-risk women, but her suspicious symptoms make this a diagnostic test.\n\nTrap: Upper gastrointestinal endoscopy is tempting because she feels full early, but the new bloating that came with it calls for pelvic imaging first.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528.",
-    "ref": "Hazzard 8e, Ch. 36, pp. 527–528",
+    "explanation": "**New persistent bloating and early satiety in an older woman warrant pelvic ultrasound to look for an ovarian mass. Her urinary frequency predates these symptoms by years.**\n\n**A. Upper gastrointestinal endoscopy.** Early satiety can arise from the stomach, but gastroscopy was normal last month. New vomiting, weight loss or anemia would prompt reassessment.\n**B. Repeat colonoscopy.** Her bowel habit is unchanged and colonoscopy last month was normal. A new change in bowel habit would give a reason to reassess the colon.\n**C. Post-void residual measurement.** Her frequency has not changed in years, so checking bladder emptying would not address the new abdominal symptoms. This measurement would come first for new hesitancy with a sense of incomplete emptying.\n**D. Pelvic ultrasound.** Her new bloating and early fullness may signal ovarian cancer, so the pelvis should be imaged now. Screening is ineffective in low-risk women, but her suspicious symptoms make this a diagnostic test.\n\nTrap: A normal gastroscopy and colonoscopy leave the ovaries unevaluated. Imaging for new symptoms is diagnostic, even when routine screening is ineffective.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528, 539. NICE NG12, Suspected cancer, recommendations 1.2.9 and 1.5.2.",
+    "ref": "Hazzard 8e, Ch. 36, pp. 527–528, 539",
     "images": [],
     "topic": 26,
     "law": false,
@@ -758586,23 +758586,24 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 36, pp. 527–528",
+      "locator": "Ch. 36, pp. 527–528, 539",
       "outcome": "VERIFIED",
-      "release": "v930"
+      "release": "audit-C-2612",
+      "changedAt": "2026-12-26T15:26:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Upper gastrointestinal endoscopy.** Early fullness can come from the stomach, and endoscopy is the next step if the pelvis is normal. It would move forward with vomiting, anemia or weight loss."
+          "body": ". Upper gastrointestinal endoscopy.** Early satiety can arise from the stomach, but gastroscopy was normal last month. New vomiting, weight loss or anemia would prompt reassessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat colonoscopy.** Her last colonoscopy was normal and her bowel habit is as before, so the colon is not the first place to look. A new change in bowel habit would make repeating it reasonable."
+          "body": ". Repeat colonoscopy.** Her bowel habit is unchanged and colonoscopy last month was normal. A new change in bowel habit would give a reason to reassess the colon."
         }
       ],
       [
@@ -758622,7 +758623,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**New daily bloating with early fullness in an older woman can be ovarian cancer, so imaging of the pelvis is considered early. Long-standing urinary frequency does not explain them.**\n"
+        "text": "**New persistent bloating and early satiety in an older woman warrant pelvic ultrasound to look for an ovarian mass. Her urinary frequency predates these symptoms by years.**\n"
       },
       {
         "options": [
@@ -758645,9 +758646,10 @@
         ]
       },
       {
-        "text": "\nTrap: Upper gastrointestinal endoscopy is tempting because she feels full early, but the new bloating that came with it calls for pelvic imaging first.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528."
+        "text": "\nTrap: A normal gastroscopy and colonoscopy leave the ovaries unevaluated. Imaging for new symptoms is diagnostic, even when routine screening is ineffective.\n\nReference · Hazzard 8e, Ch. 36, pp. 527–528, 539. NICE NG12, Suspected cancer, recommendations 1.2.9 and 1.5.2."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-d803cc145b8594deb7c8dde0",
@@ -765831,7 +765833,7 @@
     "kind": "practice",
     "q": "A 79-year-old man living alone has pneumonia. He is alert; respiratory rate 22/min, blood pressure 128/72 mm Hg, room-air saturation 94%, urea 36 mg/dL. His daughter visits weekly and has found months of prescribed tablets unopened, although he reports taking them. Which statement best describes where to treat him?",
     "o": [
-      "His pneumonia severity score supports home treatment",
+      "His CURB-65 score supports home treatment",
       "His handling of medicines favors hospital care",
       "His daughter's involvement supports home treatment",
       "His oxygen saturation favors hospital care"
@@ -765841,7 +765843,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider hospital care because months of unopened tablets suggest he cannot reliably complete treatment alone.**\n\n**A. His pneumonia severity score supports home treatment.** Only age scores a point on the confusion, urea, respiratory rate, blood pressure and age scale.\n**B. His handling of medicines favors hospital care.** His account conflicts with the unopened tablets, so check who could supervise each dose.\n**C. His daughter's involvement supports home treatment.** Weekly visits identified the problem but cannot ensure daily treatment between visits.\n**D. His oxygen saturation favors hospital care.** His saturation of 94% exceeds the stability threshold of 90% and does not itself require admission.\n\nTrap: A low pneumonia severity score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687.",
+    "explanation": "**Consider hospital care because months of unopened tablets suggest he cannot reliably complete treatment alone.**\n\n**A. His CURB-65 score supports home treatment.** Only age scores a CURB-65 point.\n**B. His handling of medicines favors hospital care.** His account conflicts with the unopened tablets, so check who could supervise each dose.\n**C. His daughter's involvement supports home treatment.** Weekly visits identified the problem but cannot ensure daily treatment between visits.\n**D. His oxygen saturation favors hospital care.** His saturation of 94% exceeds the stability threshold of 90% and does not itself require admission.\n\nTrap: A low CURB-65 score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1685–1687",
     "images": [],
     "topic": 27,
@@ -765853,14 +765855,15 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 105, pp. 1685–1687",
       "outcome": "VERIFIED",
-      "release": "v932"
+      "release": "v1070",
+      "changedAt": "2026-12-26T17:21:07+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His pneumonia severity score supports home treatment.** Only age scores a point on the confusion, urea, respiratory rate, blood pressure and age scale."
+          "body": ". His CURB-65 score supports home treatment.** Only age scores a CURB-65 point."
         }
       ],
       [
@@ -765910,9 +765913,10 @@
         ]
       },
       {
-        "text": "\nTrap: A low pneumonia severity score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687."
+        "text": "\nTrap: A low CURB-65 score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2490e4a83fd1ed15c5287669",
@@ -778341,7 +778345,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever is prolonged or septic pulmonary emboli are multiple.**\n\n**A. Oxacillin for 4 to 6 weeks.** Prolonged fever during therapy or multiple septic pulmonary emboli mandate standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed.\n**B. Vancomycin for 4 to 6 weeks.** Vancomycin is for patients with immediate (urticarial) or severe penicillin allergy, and the 2-week course applies to oxacillin or nafcillin, not vancomycin. She has no drug allergy.\n**C. Oxacillin for 2 weeks.** Her MSSA infection is uncomplicated and limited to the tricuspid valve, so 2 weeks of oxacillin can suffice. Her fever resolved by day 2 and she has no septic pulmonary emboli.\n**D. Oxacillin, gentamicin and rifampin for 6 to 8 weeks.** This three-drug regimen is for MSSA infecting prosthetic valves. Her valve is native, and addition of gentamicin is not recommended.\n\nTrap: Oxacillin for 4 to 6 weeks, the standard native-valve course, is ruled out because her fever resolved on day 2 and she has no septic pulmonary emboli.\n\nReference · Harrison 22e, Ch. 133, pp. 1043–1044.",
+    "explanation": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever lasts 5 days or more or septic pulmonary emboli are multiple.**\n\n**A. Oxacillin for 4 to 6 weeks.** Fever of 5 days or more during therapy, or multiple septic pulmonary emboli, mandates standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed.\n**B. Vancomycin for 4 to 6 weeks.** Vancomycin is for patients with immediate (urticarial) or severe penicillin allergy, and the 2-week course applies to oxacillin or nafcillin, not vancomycin. She has no drug allergy.\n**C. Oxacillin for 2 weeks.** Her MSSA infection is uncomplicated and limited to the tricuspid valve, so 2 weeks of oxacillin can suffice. Her fever resolved by day 2 and she has no septic pulmonary emboli.\n**D. Oxacillin, gentamicin and rifampin for 6 to 8 weeks.** This three-drug regimen is for MSSA infecting prosthetic valves. Her valve is native, and addition of gentamicin is not recommended.\n\nTrap: Oxacillin for 4 to 6 weeks, the standard native-valve course, is ruled out because her fever resolved on day 2 and she has no septic pulmonary emboli.\n\nReference · Harrison 22e, Ch. 133, pp. 1043–1044.",
     "ref": "Harrison 22e, Ch. 133, pp. 1043–1044",
     "images": [],
     "topic": 27,
@@ -778360,7 +778364,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxacillin for 4 to 6 weeks.** Prolonged fever during therapy or multiple septic pulmonary emboli mandate standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed."
+          "body": ". Oxacillin for 4 to 6 weeks.** Fever of 5 days or more during therapy, or multiple septic pulmonary emboli, mandates standard-duration therapy. She defervesced on day 2 and has no septic pulmonary emboli, so the longer course is not needed."
         }
       ],
       [
@@ -778387,7 +778391,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever is prolonged or septic pulmonary emboli are multiple.**\n"
+        "text": "**Uncomplicated methicillin-susceptible Staphylococcus aureus (MSSA) endocarditis limited to the tricuspid valve can often be treated with 2 weeks of oxacillin or nafcillin, unless fever lasts 5 days or more or septic pulmonary emboli are multiple.**\n"
       },
       {
         "options": [
@@ -778430,7 +778434,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Coxiella burnetii endocarditis is treated with doxycycline plus hydroxychloroquine for at least 18 months on a native valve and at least 24 months on a prosthetic valve.**\n\n**A. Doxycycline plus hydroxychloroquine for at least 18 months.** This is the duration for a native valve. His valve is prosthetic, and Coxiella burnetii has a predilection for prosthetic valves.\n**B. Doxycycline plus hydroxychloroquine for at least 24 months.** A phase I immunoglobulin G (IgG) titer of 1:800 or higher identifies Coxiella burnetii as a major criterion. The valve is prosthetic, so treatment lasts at least 24 months.\n**C. Doxycycline for 6 weeks plus gentamicin for 2 weeks.** This is the regimen for Bartonella species. It would be right if indirect immunofluorescence showed IgG to Bartonella henselae or Bartonella quintana at 1:800 or higher.\n**D. Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms grouped with Haemophilus. It would be right if blood cultures had grown one; his cultures are sterile.\n\nTrap: The 18 months of doxycycline plus hydroxychloroquine apply to a native valve. His prosthetic valve needs longer treatment.\n\nReference · Harrison 22e, Ch. 133, pp. 1038–1044.",
+    "explanation": "**Coxiella burnetii endocarditis is treated with doxycycline plus hydroxychloroquine for at least 18 months on a native valve and at least 24 months on a prosthetic valve.**\n\n**A. Doxycycline plus hydroxychloroquine for at least 18 months.** This is the duration for a native valve. His valve is prosthetic, and Coxiella burnetii has a predilection for prosthetic valves.\n**B. Doxycycline plus hydroxychloroquine for at least 24 months.** A phase I immunoglobulin G (IgG) titer of 1:800 or higher identifies Coxiella burnetii as a major criterion. The valve is prosthetic, so treatment lasts at least 24 months.\n**C. Doxycycline for 6 weeks plus gentamicin for 2 weeks.** This is the regimen for Bartonella species. It would be right if indirect immunofluorescence showed IgG to Bartonella henselae or Bartonella quintana at 1:800 or higher.\n**D. Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms of the Haemophilus group (HACEK) on a native valve. For a prosthetic valve, 6 weeks are preferred, and his cultures are sterile.\n\nTrap: The 18 months of doxycycline plus hydroxychloroquine apply to a native valve. His prosthetic valve needs longer treatment.\n\nReference · Harrison 22e, Ch. 133, pp. 1038–1044.",
     "ref": "Harrison 22e, Ch. 133, pp. 1038–1044",
     "images": [],
     "topic": 27,
@@ -778470,7 +778474,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms grouped with Haemophilus. It would be right if blood cultures had grown one; his cultures are sterile."
+          "body": ". Ceftriaxone for 4 weeks.** This is a regimen for the fastidious gram-negative organisms of the Haemophilus group (HACEK) on a native valve. For a prosthetic valve, 6 weeks are preferred, and his cultures are sterile."
         }
       ]
     ],
@@ -784300,7 +784304,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The Clinical Frailty Scale helps predict death within 30 days of an emergency visit. Its ability to predict a return visit or loss of function remains uncertain.**\n\n**A. 30-day mortality.** In older emergency patients the scale appears feasible, accurate and reliable for estimating this risk.\n**B. 30-day return visits.** The Identification of Seniors at Risk screen was studied for return visits at this interval.\n**C. 90-day functional decline.** A different screening tool was studied for this combined outcome of functional decline or death.\n**D. 90-day hospital readmission.** The interRAI instrument was studied for readmission at this interval. The frailty study tracked initial hospitalization, intensive care admission and mortality.\n\nTrap: Frailty can make loss of independence a concern. That does not establish how accurately this scale predicts it after an emergency visit.\n\nReference · Hazzard 8e, Ch. 15, p. 217.",
+    "explanation": "**The Clinical Frailty Scale helps predict death within 30 days of an emergency visit. Its ability to predict a return visit or loss of function remains uncertain.**\n\n**A. 30-day mortality.** In older emergency patients the scale appears feasible, accurate and reliable for estimating this risk.\n**B. 30-day return visits.** The Identification of Seniors at Risk screen was studied for return visits at this interval.\n**C. 90-day functional decline.** The Acutely Presenting Older Patient (APOP) screen was studied for this combined outcome of functional decline or death.\n**D. 90-day hospital readmission.** The interRAI instrument was studied for readmission at this interval. The frailty study tracked initial hospitalization, intensive care admission and mortality.\n\nTrap: Frailty can make loss of independence a concern. That does not establish how accurately this scale predicts it after an emergency visit.\n\nReference · Hazzard 8e, Ch. 15, p. 217.",
     "ref": "Hazzard 8e, Ch. 15, p. 217",
     "images": [],
     "topic": 39,
@@ -784333,7 +784337,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 90-day functional decline.** A different screening tool was studied for this combined outcome of functional decline or death."
+          "body": ". 90-day functional decline.** The Acutely Presenting Older Patient (APOP) screen was studied for this combined outcome of functional decline or death."
         }
       ],
       [
@@ -807389,7 +807393,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For this question, the low diffusing capacity is the exclusion in homogeneous emphysema. The original trial also required very severe airflow obstruction.**\n\n**A. Residual volume of 200% of predicted.** A large residual volume shows the hyperinflation the operation aims to reduce.\n**B. Diffusing capacity of 15% of predicted.** The value falls below the textbook threshold of 20% of predicted in homogeneous disease.\n**C. Forced expiratory volume in one second of 40% of predicted.** A value below 50% of predicted indicates severe obstruction but does not by itself exclude surgery.\n**D. Low exercise tolerance despite pulmonary rehabilitation.** Persistent limitation despite rehabilitation is a reason to consider surgery in an otherwise suitable candidate.\n\nTrap: Do not use the forced expiratory volume threshold for selecting candidates as the threshold for excluding them.\n\nKey note: Hazzard lists either measure below its cutoff in homogeneous disease. By contrast, the trial required forced expiratory volume in one second at or below 20% of predicted plus either homogeneous emphysema or diffusing capacity at or below 20% of predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results.",
+    "explanation": "**In homogeneous emphysema, a DLCO of 15% predicted falls below the 20% cutoff for excess mortality after surgery. The original trial also required very severe airflow obstruction.**\n\n**A. Residual volume of 200% of predicted.** A large residual volume shows the hyperinflation the operation aims to reduce.\n**B. Diffusing capacity of 15% of predicted.** With homogeneous disease, a DLCO of 15% predicted is below the 20% threshold for avoiding surgery. The risk is higher postoperative mortality.\n**C. Forced expiratory volume in one second of 40% of predicted.** A value below 50% of predicted indicates severe obstruction but does not by itself exclude surgery.\n**D. Low exercise tolerance despite pulmonary rehabilitation.** Persistent limitation despite rehabilitation is a reason to consider surgery in an otherwise suitable candidate.\n\nTrap: An FEV1 below 50% predicted can support referral for assessment. The high-risk threshold in the trial was 20% or less, with another risk feature.\n\nKey note: Hazzard excludes patients with homogeneous emphysema when either FEV1 or DLCO is below 20% predicted. The trial required FEV1 at or below 20% predicted plus either homogeneous emphysema or DLCO at or below 20% predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results.",
     "ref": "Hazzard 8e, Ch. 81, p. 1258",
     "images": [],
     "topic": 21,
@@ -807415,7 +807419,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diffusing capacity of 15% of predicted.** The value falls below the textbook threshold of 20% of predicted in homogeneous disease."
+          "body": ". Diffusing capacity of 15% of predicted.** With homogeneous disease, a DLCO of 15% predicted is below the 20% threshold for avoiding surgery. The risk is higher postoperative mortality."
         }
       ],
       [
@@ -807435,7 +807439,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For this question, the low diffusing capacity is the exclusion in homogeneous emphysema. The original trial also required very severe airflow obstruction.**\n"
+        "text": "**In homogeneous emphysema, a DLCO of 15% predicted falls below the 20% cutoff for excess mortality after surgery. The original trial also required very severe airflow obstruction.**\n"
       },
       {
         "options": [
@@ -807458,7 +807462,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not use the forced expiratory volume threshold for selecting candidates as the threshold for excluding them.\n\nKey note: Hazzard lists either measure below its cutoff in homogeneous disease. By contrast, the trial required forced expiratory volume in one second at or below 20% of predicted plus either homogeneous emphysema or diffusing capacity at or below 20% of predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results."
+        "text": "\nTrap: An FEV1 below 50% predicted can support referral for assessment. The high-risk threshold in the trial was 20% or less, with another risk feature.\n\nKey note: Hazzard excludes patients with homogeneous emphysema when either FEV1 or DLCO is below 20% predicted. The trial required FEV1 at or below 20% predicted plus either homogeneous emphysema or DLCO at or below 20% predicted.\n\nReference · Hazzard 8e, Ch. 81, p. 1258. National Emphysema Treatment Trial Research Group, N Engl J Med 2001, 345, 1075–1083, Results."
       }
     ],
     "examForm": "fact",
@@ -812179,7 +812183,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Medullary thyroid carcinoma requires total thyroidectomy. Offer germline testing to every patient.**\n\n**A. It arises from C cells and responds to radioactive iodine.** C cells lack the sodium-iodide symporter, so radioactive iodine cannot treat this tumor.\n**B. It is followed with carcinoembryonic antigen and treated with lobectomy.** Carcinoembryonic antigen can monitor residual disease, but lobectomy is insufficient for this tumor.\n**C. It is followed with calcitonin and arises from follicular cells.** Calcitonin is a useful marker, but the tumor arises from C cells rather than follicular cells.\n**D. It is treated surgically and warrants germline genetic testing.** Testing for an inherited mutation is indicated even without a known family history.\n\nTrap: Do not assume radioactive iodine works for every thyroid cancer just because it arises in the thyroid gland.\n\nReference · Hazzard 8e, Ch. 98, p. 1556.",
+    "explanation": "**Medullary thyroid carcinoma requires total thyroidectomy. Offer germline testing to every patient.**\n\n**A. It arises from C cells and responds to radioactive iodine.** C cells lack the sodium-iodide symporter, so radioactive iodine cannot treat this tumor.\n**B. It is followed with carcinoembryonic antigen and treated with lobectomy.** Carcinoembryonic antigen can monitor residual disease, but lobectomy is insufficient for this tumor.\n**C. It is followed with calcitonin and arises from follicular cells.** Calcitonin is a useful marker, but the tumor arises from C cells rather than follicular cells.\n**D. It is treated surgically and warrants germline genetic testing.** Testing for an inherited mutation (RET) is indicated even without a known family history.\n\nTrap: Do not assume radioactive iodine works for every thyroid cancer just because it arises in the thyroid gland.\n\nReference · Hazzard 8e, Ch. 98, p. 1556.",
     "ref": "Hazzard 8e, Ch. 98, p. 1556",
     "images": [],
     "topic": 23,
@@ -812219,7 +812223,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It is treated surgically and warrants germline genetic testing.** Testing for an inherited mutation is indicated even without a known family history."
+          "body": ". It is treated surgically and warrants germline genetic testing.** Testing for an inherited mutation (RET) is indicated even without a known family history."
         }
       ]
     ],
@@ -831581,7 +831585,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Warfarin-induced skin necrosis occurs in patients with congenital or acquired deficiency of protein C or protein S, whose levels fall precipitously when warfarin is started.**\n\n**A. Antithrombin.** Antithrombin deficiency leads to a lifelong predisposition to venous thromboembolism, not to skin necrosis on warfarin. Antithrombin is the protein whose activity heparin accelerates.\n**B. Protein C.** Its rapid fall removes a natural anticoagulant before warfarin has lowered factor X and prothrombin. The result is thrombosis in the skin, usually 2 to 5 days after the first dose.\n**C. Factor XI.** Deficiency of this factor causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews.\n**D. Factor XII.** Deficiency of this factor prolongs the activated partial thromboplastin time but causes no bleeding or necrosis.\n\nTrap: Antithrombin deficiency also causes thrombosis, but in the veins and for life, while the skin lesions follow a sudden fall in protein C or S.\n\nReference · Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162.",
+    "explanation": "**Warfarin-induced skin necrosis occurs in patients with congenital or acquired deficiency of protein C or protein S, whose levels fall precipitously when warfarin is started.**\n\n**A. Antithrombin.** Antithrombin deficiency leads to a lifelong predisposition to venous thromboembolism, not to skin necrosis on warfarin. Antithrombin is the protein whose activity heparin accelerates.\n**B. Protein C.** Its rapid fall removes a natural anticoagulant before warfarin has lowered factor X and prothrombin. The result is thrombosis in the skin, usually 2 to 5 days after the first dose.\n**C. Factor XI.** Factor XI deficiency causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews.\n**D. Factor XII.** Factor XII deficiency prolongs the activated partial thromboplastin time but causes no bleeding or necrosis.\n\nTrap: Antithrombin deficiency also causes thrombosis, but in the veins and for life, while the skin lesions follow a sudden fall in protein C or S.\n\nReference · Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162.",
     "ref": "Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162",
     "images": [],
     "topic": 58,
@@ -831616,14 +831620,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Factor XI.** Deficiency of this factor causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews."
+          "body": ". Factor XI.** Factor XI deficiency causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Factor XII.** Deficiency of this factor prolongs the activated partial thromboplastin time but causes no bleeding or necrosis."
+          "body": ". Factor XII.** Factor XII deficiency prolongs the activated partial thromboplastin time but causes no bleeding or necrosis."
         }
       ]
     ],
@@ -833669,7 +833673,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**About 80% of dabigatran is excreted by the kidneys, more than any other direct oral anticoagulant.**\n\n**A. Apixaban.** Apixaban has the lowest renal excretion of these drugs, 25%. It is therefore the one named when the question asks for the least dependence on the kidney.\n**B. Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although reduced kidney function still lowers its dose.\n**C. Dabigatran.** If the kidneys fail it accumulates, so its dose is reduced or it is avoided.\n**D. Warfarin.** Warfarin is metabolized in the liver by the enzyme CYP2C9.\n\nTrap: Rivaroxaban also needs a lower dose in kidney disease, but only 33% of it leaves through the kidneys.\n\nReference · Harrison 22e, Ch. 123, pp. 951, 952–953.",
+    "explanation": "**About 80% of dabigatran is excreted by the kidneys, more than any other direct oral anticoagulant.**\n\n**A. Apixaban.** Apixaban has the lowest renal excretion of these drugs, 25%. It is therefore the one named when the question asks for the least dependence on the kidney.\n**B. Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although at a creatinine clearance of 15 to 49 mL/min its dose for atrial fibrillation falls from 20 to 15 mg a day.\n**C. Dabigatran.** If the kidneys fail it accumulates, so its dose is reduced or it is avoided.\n**D. Warfarin.** Warfarin is metabolized in the liver by the enzyme CYP2C9.\n\nTrap: Rivaroxaban also needs a lower dose in kidney disease, but only 33% of it leaves through the kidneys.\n\nReference · Harrison 22e, Ch. 123, pp. 951, 952–953.",
     "ref": "Harrison 22e, Ch. 123, pp. 951, 952–953",
     "images": [],
     "topic": 58,
@@ -833697,7 +833701,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although reduced kidney function still lowers its dose."
+          "body": ". Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although at a creatinine clearance of 15 to 49 mL/min its dose for atrial fibrillation falls from 20 to 15 mg a day."
         }
       ],
       [

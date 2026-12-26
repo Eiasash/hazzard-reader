@@ -353,7 +353,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 |---|---|---|
 | Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
 | Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
-| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=33#p639">p. 639</a></span> |
+| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
 | Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
 | Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
 | Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
@@ -449,7 +449,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 | Condition | Signs and symptoms | Primary-care management |
 | --- | --- | --- |
-| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 min BID;<br>lid scrubs (2 drops baby shampoo in 2 oz water) BID if oily;<br>preservative-free lubricating drops BID–TID |
+| **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 minutes twice daily.<br>For oily lids, scrub twice daily with 2 drops of baby shampoo in about 60 mL of water.<br>Use preservative-free lubricating drops BID–TID. |
 | **Subconjunctival hemorrhage** | Very localized redness, completely asymptomatic | No treatment necessary; monitor for change or worsening |
 | **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses or oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
 | **Chalazion** | Painless, freely mobile, solid eyelid lump | Warm compresses BID–QID; refer to ophthalmology if no improvement after **4–8 weeks** |
