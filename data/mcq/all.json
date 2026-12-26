@@ -635612,7 +635612,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**A susceptible, high-risk person with significant exposure to zoster should receive varicella-zoster immune globulin, preferably within 72 hours and no later than 96 hours.**\n\n**A. Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure.\n**B. Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin.\n**C. Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared.\n**D. Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window.\n\nTrap: Intravenous acyclovir for seven days tempts because she is severely immunocompromised, but she has no rash to treat and is still in time for passive protection.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507.",
+    "explanation": "**Give varicella-zoster immune globulin now because she is susceptible, immunocompromised and recently exposed. Aim for 96 hours or less, preferably within 72 hours, but it can still help up to 10 days after exposure.**\n\n**A. Varicella vaccine, two doses a month apart.** Two doses at least 1 month apart are advised for seronegative people older than 13 years, but this exposed, high-risk woman needs protection now. The series would suit routine prevention in a seronegative adult without a current exposure.\n**B. Observation, with treatment if rash appears.** Waiting would suit a contact who is already immune. Her negative antibody test marks her as susceptible, and delay would lose the window for immune globulin.\n**C. Intravenous acyclovir for seven days.** This treats chickenpox or zoster at the outset in a severely immunocompromised host, but her skin is clear. It would be right if a vesicular rash had appeared.\n**D. Varicella-zoster immune globulin without delay.** Zoster can transmit chickenpox to her because she lacks antibodies, and lymphoma places her at high risk. Contact began two days ago, so she is still within the preferred window.\n\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507.",
     "ref": "Harrison 22e, Ch. 198, pp. 1506–1507",
     "images": [],
     "topic": 27,
@@ -635658,7 +635658,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A susceptible, high-risk person with significant exposure to zoster should receive varicella-zoster immune globulin, preferably within 72 hours and no later than 96 hours.**\n"
+        "text": "**Give varicella-zoster immune globulin now because she is susceptible, immunocompromised and recently exposed. Aim for 96 hours or less, preferably within 72 hours, but it can still help up to 10 days after exposure.**\n"
       },
       {
         "options": [
@@ -635681,7 +635681,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous acyclovir for seven days tempts because she is severely immunocompromised, but she has no rash to treat and is still in time for passive protection.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507."
+        "text": "\nTrap: Intravenous acyclovir treats active zoster in severe immunosuppression. She has no rash and needs protection after exposure.\n\nReference · Harrison 22e, Ch. 198, pp. 1506–1507."
       }
     ]
   },

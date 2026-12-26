@@ -589,7 +589,7 @@
   ],
   "clopidogrel": [
     ["74s", "line", "", "In non-ST-elevation ACS at age", null, "Non-ST-elevation ACS"],
-    ["27s", "line", "", "Stop clopidogrel 5 to 7", "the P2Y12 inhibitor promptly.", "After coronary stenting"]
+    ["27s", "line", "", "For elective knee replacement long", "the P2Y12 inhibitor promptly.", "After coronary stenting"]
   ],
   "clozapine": [
     ["61s", "key", "Drugs for psychosis in Parkinson disease", "First lower the dopaminergic dose.", null, null],

@@ -64,6 +64,8 @@ Daytime sleepiness causing motor vehicle crashes is the most immediate danger of
 
 The classic picture of an obese man who snores fits older adults poorly. Never let absent snoring or mild prostate enlargement explain away nocturia with morning headaches. Refer for sleep testing, especially when bladder therapy fails.
 
+Witnessed gasping during sleep and daytime fatigue despite adequate sleep suggest obstructive apnea even at normal weight<span class="study-source-link"> (Harrison 22e, pp. 2277–2278)</span>.
+
 Quantify sleepiness using the Epworth Sleepiness Scale and interview bed partners. Screen for orthopnea, paroxysmal nocturnal dyspnea, and opioid use. Suspect OSA with difficult-to-control hypertension, obesity, or these symptoms:
 
 - **Nocturia** or morning headaches
@@ -92,7 +94,7 @@ CPAP is cost-effective over age 65 and well tolerated past age 80. Mild-to-moder
 
 - Early follow-up and desensitization
 - Mask comfort and humidification. For nasal congestion with CPAP, try heated humidification or a saline nasal spray<span class="study-source-link"> (Harrison 22e, Table 308-3)</span>.
-- Expiratory pressure relief
+- For difficulty breathing out against CPAP, consider bilevel pressure for expiratory pressure relief<span class="study-source-link"> (Harrison 22e, p. 2281)</span>.
 
 Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients; the American Academy of Sleep Medicine (AASM) still allows it, but only in experienced centers with close follow-up<span class="study-source-link"> (AASM, 2025)</span>.
 
@@ -110,6 +112,8 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 | Uvulopalatopharyngoplasty (UPPP) | Most common airway surgery | Variable success, scar recurrence |
 | Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
 | Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
+
+When obstructive events occur mostly on the back, a vibrating device can prompt the patient to turn onto the side<span class="study-source-link"> (Harrison 22e, p. 2282)</span>.
 
 > Current practice (not the book): Exam: hypoglossal nerve stimulation for CPAP-intolerant patients with BMI below 32 kg/m². Now: BMI up to 40 kg/m² and AHI up to 100 events/hour, if the airway anatomy is suitable. <span class="study-source-link">— FDA, 2023</span>
 

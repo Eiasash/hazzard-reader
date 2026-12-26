@@ -335,6 +335,8 @@ Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overl
 
 **Monitor electrolytes and tolerance closely.** When restarting nutrition in depleted patients, increase it gradually over the first 3 days while checking serum phosphate, magnesium, potassium, and thiamine, and replace even a mild deficiency<span class="study-source-link"> (ESPEN, 2022)</span>. Follow glucose, daily weight, fluid balance, and gastrointestinal tolerance until stable.
 
+When heart failure appears soon after feeding resumes following prolonged starvation, check phosphate and replace it if low<span class="study-source-link"> (Harrison 22e, p. 2018)</span>.
+
 Cardiac or renal impairment magnifies fluid-retention risk. Refeeding risk follows the depth of malnutrition, whichever feeding route is used. Refeeding lowers rather than raises calcium; hypercalcemia in bed-bound patients suggests immobilization or excess parenteral calcium.
 
 **Timeline — refeeding syndrome after restarting nutrition (p. 432)**

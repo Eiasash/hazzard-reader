@@ -208,7 +208,9 @@ Hazzard structures anemia evaluation into two laboratory tiers. Bone marrow samp
 | Tier 2 (further) | EPO level, copper, zinc, CRP, lactate dehydrogenase (LDH), haptoglobin, serum protein electrophoresis | Targets rarer causes when Tier 1 is nonrevealing |
 | Bone marrow aspiration and biopsy | Morphology, cytogenetics, molecular testing | Mandatory whenever MDS or leukemia is suspected |
 
-Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV often stays normal in early iron deficiency, acute bleeding, inflammation, or CKD.
+Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV often stays normal in early iron deficiency, acute bleeding, inflammation, or CKD. Check iron stores and vitamin B12. When both are deficient, the mixture of small and large red cells can leave the MCV normal.
+
+Teardrop cells together with nucleated red cells suggest myelofibrosis with blood formation outside the marrow.
 
 **CKD does not exempt a patient from Tier 1 nutritional testing.** Check MMA and homocysteine when vitamin B12 levels are borderline. Note that MMA is also elevated in renal failure.
 
