@@ -129955,48 +129955,6 @@
       "firstSix": "Controversy exists regarding whether selective serotonin",
       "sha256": "76883c638e1e0d3ba7018c4d06eac070e72b6c9fa5b4799cff02c78d374160ea"
     },
-    "study/H438s/sentence/ca1df27b4e3a39798324@ca1df27b4e3a39798324e887e1d7c147eaaae1cc81901f98778531af71d8d253": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "In the rtPA group there was",
-      "sha256": "5e6f3536ccc7347e1cb14a0cc63854d0ffe7d784513a50aa224031a059130371"
-    },
-    "study/H438s/sentence/4004291a66701732fc30@4004291a66701732fc30ae1cf0a5c1d50d9203d47cc44fb055c810a2cf2db37d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Symptomatic intracranial hemorrhage occurred in 6.4",
-      "sha256": "9ee47ece22376b990537a572f57d89aff05ade46243640c7f26897a5ef12627c"
-    },
-    "study/H438s/sentence/1df1b98ea494f2177706@1df1b98ea494f217770634099e72d657bd511acb872b0221302e0c72cef626bf": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Based on these combined results the",
-      "sha256": "b8a4c356090637ae5703743f6fbfa03b2e05668f717099e37ae58a9fa8be4896"
-    },
-    "study/H438s/sentence/5f191943c8c2765a4ec9@5f191943c8c2765a4ec96ba3dfd54c8f96e97ed0f3873de54ab5bf1ca19c69ae": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "Unlike the NINDS study patients aged",
-      "sha256": "5c8a5d2d44a63fb0c6e832b4dff62b469c2d436a7e2e499dd67a856c9d711efa"
-    },
-    "study/H438s/sentence/56d25d61276f5a055a66@56d25d61276f5a055a66031d39637f707b6dbd15aa30fcbe54a13093a81abec2": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "In the rtPA group 52.4 of",
-      "sha256": "70ee4fe21e1440cf5d5535d1966d6294af8ce59e3f2b9a7a86b2645c7647caf2"
-    },
-    "study/H438s/sentence/75dd3d4d254535657c9d@75dd3d4d254535657c9dfa41af60dad8b8c116b7eea6fa5df3d8fad933b7eb8a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "The symptomatic intracranial hemorrhage rate was",
-      "sha256": "0e44f1aed6d61111c20e47baa665b33e7f2581a03cebf53c1dde7182bc2b9b52"
-    },
-    "study/H438s/sentence/7131b7992ab0ee336613@7131b7992ab0ee3366132c9eefd8eb0ba36aabbc658f74e83c79907eabd79a9b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
-      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
     "study/H438s/sentence/18f7a4fb726b2c05f19d@18f7a4fb726b2c05f19d04bf23c4237b99b2a974a408e5fff896e4496b26302a": {
       "source": "Harrison 22e",
       "locator": "p. 3441",
@@ -130249,12 +130207,6 @@
       "firstSix": "Intracranial dissections conversely may produce SAH",
       "sha256": "207a089f751449c3f0f31e09fbb038dcdd7ca33b4a7ef0c2a8212f9628078e09"
     },
-    "study/H438s/sentence/213d037dccc5134c7914@213d037dccc5134c791485ad81a50ebca68ed3ecce81a354e43d4b3d2dd08a0d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3446",
-      "firstSix": "Small-vessel strokes account for il LESS",
-      "sha256": "c66fc876be6324384144c0999f97c1e63f3137c287e17832bf4415be342f7fcf"
-    },
     "study/H438s/sentence/684260cdc9ed594bf5f9@684260cdc9ed594bf5f95e55890e11229c377a8dfef567bc4112ea8b650c9a96": {
       "source": "Harrison 22e",
       "locator": "p. 3446",
@@ -130357,54 +130309,6 @@
       "firstSix": "Approximately 40 of patients have migraine",
       "sha256": "5fb95d02fd9ff081b303797731f17cda80a797585490a01c03828efa70a915fe"
     },
-    "study/H438s/sentence/7211a71bda23ea90f9a1@7211a71bda23ea90f9a1e776a81b2ea24135fec6ef477601c48e6f278c382d3d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3448",
-      "firstSix": "TREATMENT Transient Ischemic Attack The improvement",
-      "sha256": "1e1bba43071cf13a1b42d4a234ff00bbf6f5a5e0d9aae990641c56a0fc4fd504"
-    },
-    "study/H438s/sentence/c055fa25dd2e9703628e@c055fa25dd2e9703628e3a635b1b293538aef09d66e0a5663a41778a8327b4c5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3448",
-      "firstSix": "However because the risk of subsequent",
-      "sha256": "6532b04bbfa2e35017f05bffb356f9fee9fac1988015226c884ed1598bf7ad79"
-    },
-    "study/H438s/sentence/4ffdaca49bb23023ad45@4ffdaca49bb23023ad45fa240aa0d3cea294e0267c295155f09792fd08cf7357": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "We add either clopidogrel 600-mg load",
-      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
-    },
-    "study/H438s/sentence/846f19fbe2175c41ea2c@846f19fbe2175c41ea2ca69f19adb92e1bb8ca112beac9eac7cea7d72212ee50": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "We add either clopidogrel 600-mg load",
-      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
-    },
-    "study/H438s/sentence/81400374a1e8a88de992@81400374a1e8a88de9926caeef3e55e487e9d40bb41e53553a0f0d841e938992": {
-      "source": "Harrison 22e",
-      "locator": "p. 3449",
-      "firstSix": "A large trial of Chi nese",
-      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba"
-    },
-    "study/H438s/sentence/41013c3be780a27ce6b9@41013c3be780a27ce6b9f8e7afd989dee0bea37053b6ddb6e68c0230130ba239": {
-      "source": "Harrison 22e",
-      "locator": "p. 3449",
-      "firstSix": "This benefit was limited to those",
-      "sha256": "e3ee2f5d3849e8be6be38b29645e597510ac7d54084b051f6fd4cbef4354c461"
-    },
-    "study/H438s/sentence/ab1eb93937f6f4b375ca@ab1eb93937f6f4b375caa8c00e1ce9f09c582213c142c48b26e748b2eb4d81a6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "We add either clopidogrel 600-mg load",
-      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
-    },
-    "study/H438s/sentence/8afd92b51cfce17197f9@8afd92b51cfce17197f957dd2d3bd87211292635c238a2c6ca1b2b645a611327": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Ticagrelor has the advantage of not",
-      "sha256": "3d18df4ffe947531bf142947d7b8ed12d102d3ca63e11a9c16508121d928f5c3"
-    },
     "study/H438s/sentence/0fe21bcdcb42f2cf1ea9@0fe21bcdcb42f2cf1ea9246b67ad362883508c2f22de9eba594fa84f2bca5ded": {
       "source": "Harrison 22e",
       "locator": "p. 3448",
@@ -130459,24 +130363,6 @@
       "firstSix": "Data are particularly strong in support",
       "sha256": "58b4e8dd4a36cec9b4f4c79c21ae47e41b2bccd3ea2ca7b209afd7fa4be71991"
     },
-    "study/H438s/sentence/79aceac861015e849011@79aceac861015e849011cf3d6c2d5043c3231efc392907fb9460cc8dbca924f7": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Unless contraindicated all patients receive a",
-      "sha256": "a6e5edd337d9a1f5e78283b14ee6de23c322aaaf90f0ab5a1a910892c3623c45"
-    },
-    "study/H438s/sentence/720b9e12223d45fe0087@720b9e12223d45fe0087c20e748355ce91ff81cd2a407fffc34710732700db75": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Unless contraindicated all patients receive a",
-      "sha256": "a6e5edd337d9a1f5e78283b14ee6de23c322aaaf90f0ab5a1a910892c3623c45"
-    },
-    "study/H438s/sentence/9e3483fd0a8a7de87a12@9e3483fd0a8a7de87a125bf4ae91e73f799a80f89822170c43bb02ef4742ffab": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Patients who are statin intolerant can",
-      "sha256": "821b1688c67a9d9567d587f089dcfd0d1e62c5c52a728dcdc6ab9c59910b7c23"
-    },
     "study/H438s/sentence/cfbf0619419d91062754@cfbf0619419d91062754055405d66df9329822ee52edc549e77f3ee1f967b0bd": {
       "source": "Harrison 22e",
       "locator": "p. 3446",
@@ -130506,24 +130392,6 @@
       "locator": "p. 3449",
       "firstSix": "The overall relative reduction in risk",
       "sha256": "b2493b28a4344d88f2f09723c2ec9e4f7dba513ab5e8ef4315aa1ece687b6ca6"
-    },
-    "study/H438s/sentence/30c3a537b74ae0bfad20@30c3a537b74ae0bfad20137f430f7373fb834d12ad08a188b065133eca676e0d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3449",
-      "firstSix": "This effect is permanent and lasts",
-      "sha256": "40564a5c0dcc50c3f3444f5155f88b22e3761ff382e0b968fdff120042ca4225"
-    },
-    "study/H438s/sentence/a17e81d2eeb270c6b1f8@a17e81d2eeb270c6b1f800b942c048e7217fec82dd0911ab05f415408a70dae8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3449",
-      "firstSix": "Higher doses of aspirin have not",
-      "sha256": "f874cd489050542b7bb3d3902bbb15296bb43ee43a184d89950f8018f0d0823d"
-    },
-    "study/H438s/sentence/ca62f7b13b9941f4f4c9@ca62f7b13b9941f4f4c9cd5f70d982e9621a1c53da7d2d64f6349fd1be54b31c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "In our practices when considering antithrombotic",
-      "sha256": "3fc03a315edb50f231d4cf6935c41f2f64d5b05dd2033b692d2ea13e1e39924c"
     },
     "study/H438s/sentence/d5f9cad5ab8b9ddb48e3@d5f9cad5ab8b9ddb48e3d1b787ac59114a248ee313be408bb1893994f4eb0f5d": {
       "source": "Harrison 22e",
@@ -130560,96 +130428,6 @@
       "locator": "p. 3449",
       "firstSix": "Lastly the SPS3 trial looked at",
       "sha256": "5627cdbf6c23ac69c868d266c54ea20f43e88ebb25c4a1786364c281637b2ea0"
-    },
-    "study/H438s/sentence/de060296490215c51b52@de060296490215c51b526c932e2c295a76c2b959e107208e1a3aa7f2e81fe438": {
-      "source": "Harrison 22e",
-      "locator": "p. 3445",
-      "firstSix": "TABLE 438-3 Recommendations on Chronic Use",
-      "sha256": "707c90bb2f0d5717db881750dd4ed2dac1abb064920afc62f877f980d5b01244"
-    },
-    "study/H438s/sentence/7aff2466f956c00dae8e@7aff2466f956c00dae8ed4fd65bfad87daab6881d4093a5657605a819cb13731": {
-      "source": "Harrison 22e",
-      "locator": "p. 3445",
-      "firstSix": "Aspirin or no antithrombotic e CHA",
-      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
-    },
-    "study/H438s/sentence/fa5040adf8ca574f3c62@fa5040adf8ca574f3c625567ac0410155a5dc4d2bcf7dcafa07dbfdb0999e5a6": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "For primary prevention and for patients",
-      "sha256": "801e3edc7ac4f440b59d769fd93446baea5f9e91bb52cf188d542416115905f5"
-    },
-    "study/H438s/sentence/5508cd9ccf2bd33b8d54@5508cd9ccf2bd33b8d54c2a0e7e17efd60b3cc2e483f64bdf0fa621b3ee6f9b7": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "It is our practice to prescribe",
-      "sha256": "22594f064451ec83d9e2e78ce7beba5484ce9dcdb433e38bee70079791050887"
-    },
-    "study/H438s/sentence/d8295ded55ff4e36d6ee@d8295ded55ff4e36d6ee3c2fe89b6eeb32e698f9a15241967f1396b185e40eec": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "The combined endpoint of ischemic or",
-      "sha256": "6166149c3443886ec9c9e0464374473d85858be344714896e1cdf040802752ff"
-    },
-    "study/H438s/sentence/691f7030f139d7dbe022@691f7030f139d7dbe022ae24adaffcdf1bebd54cbef9b56dd87911291f39b126": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Both dose tiers of dabigatran were",
-      "sha256": "2fcbc9e6ddd29e7bd68ef85bab648c087c0b20516a0f48f0f5e0d13dd2f81256"
-    },
-    "study/H438s/sentence/6b15afe6f482d110a558@6b15afe6f482d110a558f6b99672ebf7ae91c8c533165766422f41f2c1b55aaa": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Idarucizumab has been available for reversal",
-      "sha256": "6a1bdcb769763863737514bcc4315945d30ff55a969b37e141aa436d038542e7"
-    },
-    "study/H438s/sentence/9ad1ae713a26decf1210@9ad1ae713a26decf121063121ceae48204f52b373b473002932855031d002b86": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Recent FDA approval of a reversal",
-      "sha256": "5e32e96b19fad4e034653bb087cc01882efb3d108021ef0d3a738361851aacc0"
-    },
-    "study/H438s/sentence/3df764ff887c508a746b@3df764ff887c508a746b5de7d591043e3647d88652aa98c4abe7011c130775d8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Clopidogrel combined with aspirin was more",
-      "sha256": "c2b87e7c1ac88caf4d6a0f20625c0f149c9c24d2c30203ddaf25252896989671"
-    },
-    "study/H438s/sentence/4ee64bcd002e3cf38c2e@4ee64bcd002e3cf38c2ec1ae3b862434e88c298074ad132c3dfd6179059cc7bc": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Left atrial appendage occlusion followed by",
-      "sha256": "779ad9135546e2a64100bfd2f11f2ca0ed5bd69213c45b82dfc5b283e6b40f2a"
-    },
-    "study/H438s/sentence/903b80152838d68c9a44@903b80152838d68c9a4424cd0b6b76762720ee672391822febb75f7a46ecae37": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Most clinicians recommend a 3-month course",
-      "sha256": "373b187d72267a82ecdc8ec9af2455a1531ad9a8be059772eaeabde1e126642f"
-    },
-    "study/H438s/sentence/9dab37f15b82bed67be6@9dab37f15b82bed67be645f03018dd40028d634c063120825dff29a6b3ad47a1": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Oral anticoagulants are recommended long term",
-      "sha256": "aa4b4bbb19b661c94c39729741512480f9c4224a4a34ef356e2d90e6bc4a1f1e"
-    },
-    "study/H438s/sentence/3d27ad3c501be916361e@3d27ad3c501be916361eb0c364290906495b0ca22b48eaf38302306b1308cbc4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "It is our practice to prescribe",
-      "sha256": "45685a2162c8167e901cc8e203db0066d53b5802daaba11e58e721dec469e7e6"
-    },
-    "study/H438s/sentence/2f1c6cabf5f981837f03@2f1c6cabf5f981837f031f667373562e5b3a6bd1ca93561cb2ee1f792e4cca82": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "The Warfarin-Aspirin Recurrent Stroke Study WARSS",
-      "sha256": "7a98d688193ef2ed52332dc8f6ddd48853bb523ba8ca28a0f36be89c931cce7e"
-    },
-    "study/H438s/sentence/3ea75aa7cf19adca2b62@3ea75aa7cf19adca2b62870afea0569edde13377285b587e5842ab50945a3f40": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "Two trials testing factor Xa medications",
-      "sha256": "ea3454640940378f89560203802557899831bc65c872ae2935ed7f379ef3cd8c"
     },
     "study/H438s/row/f145505bd61874095192@83be110976c59b1a2a66a0361ff1463f28c2a26afa396e2d587ab8187a880551": {
       "source": "Harrison 22e",
@@ -130806,18 +130584,6 @@
       "locator": "p. 3439",
       "firstSix": "A decrease in cerebral blood flow",
       "sha256": "a552d2d0245ef25954ebce53e7761b6f31d728ee61f4d4a379a915d5e3c60d64"
-    },
-    "study/H438s/row/0dac0b14ab0800c5f142@94a252176c1b8a858c19bd62615b97a64f3d24cca766a15e3f29cdd57d1ef207": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "288 or concomitant myocardial ischemia or",
-      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
-    },
-    "study/H438s/row/0dac0b14ab0800c5f142@558686c6a2689fb911dc8019d9ff6ca29b56e1c9388caabdeba084372efab160": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "Blood pressure should be reduced if",
-      "sha256": "e71bfe9c2f0a0bd5038dd04062c28a0d65c0108c797625e5ed00539ca1e74782"
     },
     "study/H438s/row/b23b172a71e0bf7ae229@b39344b670662e33ee205edadffe6ab94f1c20acf0ae28db35b08a8d32f49414": {
       "source": "Harrison 22e",
@@ -159153,12 +158919,6 @@
       "firstSix": "Ehlers-Danlos type IV Marfan's disease and",
       "sha256": "48f99471a6e8a466475b6be2240c2140e2e5970b94d0a72cb81ce438aa60c1c1"
     },
-    "study/H438s/sentence/e83470c7e84cf7e7f440@e83470c7e84cf7e7f440f7200ff14cbbd17f3e30dc261e4d471095f74cc11ea9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3446",
-      "firstSix": "Clinical Manifestations The most common small-vessel",
-      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
-    },
     "study/H438s/sentence/53718991f966c582d08d@53718991f966c582d08d0dcda80db0beb2ccbe1e31dfc0f5ce90caba42295e0b": {
       "source": "Harrison 22e",
       "locator": "p. 3447",
@@ -159212,12 +158972,6 @@
       "locator": "p. 3440",
       "firstSix": "If the CTA revealed significant intracranial",
       "sha256": "8d013876f462f130160b8088e29732c2974bed3fe3d9b79fade1dafdb23ed3a8"
-    },
-    "study/H438s/sentence/78a577c33ab3e8ffa6ba@78a577c33ab3e8ffa6bae9d9bf6db295224ea30d7ea461f4225825498c8ffba5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3450",
-      "firstSix": "Dabigatran requires no blood monitoring to",
-      "sha256": "513fa5aefc0a1e7dc70be1afa730578caea2c69de9377d4f2c8ce2ef54090140"
     },
     "study/H438s/row/196801ffdfa50ae026f4@f71cd48378d1e410ae2e8b205036ac269ce72d73ad50323b40fb4fbbeaeaa14f": {
       "source": "Harrison 22e",
@@ -421531,6 +421285,832 @@
           "sha256": "529e7db760aa5db4f325fb389de64f47a3cd26f37d604ef57cae1ff03583b027"
         }
       ]
+    },
+    "study/H438s/sentence/f3ddb500dedf32a0afbe@f3ddb500dedf32a0afbea044e561dc921daf7f9be819a6d3a3e43185daa131e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "Of all these studies only brain",
+      "sha256": "8dd8627119d9baee8660bc6c086778a1548369df6e6a1d3f07f007736d69d89a"
+    },
+    "study/H438s/sentence/d5612de2813529548551@d5612de28135295485511cab74620be2921f077a887a9352dd3f5b71fc50834f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Attend to the patient's airway breathing",
+      "sha256": "9b38693b4696fc31bbf1e8bb7661c61beb8c132465ec520784957078861c2778"
+    },
+    "study/H438s/sentence/c66d35136f2c1131885e@c66d35136f2c1131885ed52df440f298d97470cfd00164049bb9d0fd117baff3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Priorities of Acute Stroke Consultation Once",
+      "sha256": "86c6fbce2d5920042dc6fead10b8e9130c53fa582bfd9acc33f29f5b58795044"
+    },
+    "study/H438s/sentence/ffd47585064c9571ab54@ffd47585064c9571ab54d0bc2ed7dd5e223f38617b13c7c6748fd9f2bb8dc5b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Attend to the patient's airway breathing",
+      "sha256": "9b38693b4696fc31bbf1e8bb7661c61beb8c132465ec520784957078861c2778",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3440",
+          "firstSix": "Perform an emergency noncontrast head CT",
+          "sha256": "c292bbdb0e50c633fbae1081d47ce499e23836d9cb6f0c0022f3606783122cb7"
+        }
+      ]
+    },
+    "study/H438s/sentence/4c9f1aa0f37bb3f744c4@4c9f1aa0f37bb3f744c4cf21a4d13d31c616ebaaaa255f27d48cdd7b845a25d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "Of all these studies only brain",
+      "sha256": "8dd8627119d9baee8660bc6c086778a1548369df6e6a1d3f07f007736d69d89a"
+    },
+    "study/H438s/sentence/296058af841a7e6a0378@296058af841a7e6a0378353ed55e3e8efb5e45fa1e4ad0141dd06f663793e6a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "A chest x-ray electrocardiogram ECG urinalysis",
+      "sha256": "98704687bdf9dd281a37f0c48f0b605ebae64a2a71907391096fe687d41c71b9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3444",
+          "firstSix": "Of all these studies only brain",
+          "sha256": "8dd8627119d9baee8660bc6c086778a1548369df6e6a1d3f07f007736d69d89a"
+        }
+      ]
+    },
+    "study/H438s/sentence/191b61a9c412f219d3e1@191b61a9c412f219d3e107a904b87faf7c0460b20a8ad50f5e104eba12b6ac57": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Because collateral blood flow within the",
+      "sha256": "f1b53ccbb710f89336753f4c552d46ae7eba68aa7feb772f13bfd848e465f852"
+    },
+    "study/H438s/sentence/c58342ff6fe7143d2a99@c58342ff6fe7143d2a991c11b2ff8a40d6d22bc6f868928503cc37d467753926": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "288 or concomitant myocardial ischemia or",
+      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+          "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+        }
+      ]
+    },
+    "study/H438s/sentence/3baae12065376ce48d08@3baae12065376ce48d0804a587049e88e8cab45529c8f4e8761f4385145243f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "288 or concomitant myocardial ischemia or",
+      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+          "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+        }
+      ]
+    },
+    "study/H438s/sentence/486ddd616c2f0f3808b4@486ddd616c2f0f3808b4f1d3492944ba7d632d4d038443856a02add877c4689e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Because collateral blood flow within the",
+      "sha256": "f1b53ccbb710f89336753f4c552d46ae7eba68aa7feb772f13bfd848e465f852"
+    },
+    "study/H438s/sentence/7684a709e13101d9b378@7684a709e13101d9b378e315fbe8dd369699e753899c3eaef13a50a8f7e6d439": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Blood pressure should be reduced if",
+      "sha256": "e71bfe9c2f0a0bd5038dd04062c28a0d65c0108c797625e5ed00539ca1e74782",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3440",
+          "firstSix": "288 or concomitant myocardial ischemia or",
+          "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
+        }
+      ]
+    },
+    "study/H438s/sentence/6c4df4f1fc006a70c67a@6c4df4f1fc006a70c67a544a499b0bf8803d1fc51b9589edce7053094eb353c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Routine lowering of blood pres sure",
+      "sha256": "ea43229c5f27461178377984630219707b3e643dc194ac42ff85ed2209872aa1"
+    },
+    "study/H438s/sentence/6fac335890c4fd94c3a2@6fac335890c4fd94c3a2202ea75be811039359b5d19fc2613cbda5b953821873": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "When faced with the competing demands",
+      "sha256": "f31b07bf7c262de0bc6061a7a22a274ede8daa0556f1db06738a824131ca75db"
+    },
+    "study/H438s/sentence/a41e2f1adb99b7ce8842@a41e2f1adb99b7ce8842612774ae44e92896206601ad4518cc7efeae39b4e77a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3439",
+      "firstSix": "Fever dramatically worsens brain injury during",
+      "sha256": "d260a943d2f77878db79597fbeedfd26613804fd72bb6bd37fc55427215dadc8"
+    },
+    "study/H438s/sentence/137e72a711de7c80ac96@137e72a711de7c80ac9623964996e9983e1b6ea7c3463b91e274fbd5b95721b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Fever is detrimental and should be",
+      "sha256": "110ce13ed7d17939f741cfd9611d2c12cc151d85e71bd84484ecd653857c240a"
+    },
+    "study/H438s/sentence/cf19fce5eb3cdf60ce0c@cf19fce5eb3cdf60ce0ce3f8b90c0a4d9cc869098f45ad1f34ee4bef5cf378b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Serum glucose should be monitored and",
+      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
+    },
+    "study/H438s/sentence/18cfc120fd2cdf1af60a@18cfc120fd2cdf1af60a2453b557baa46441c02e72e7e7545250a4134a3f0f9a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Serum glucose should be monitored and",
+      "sha256": "3427968e3317dec9bf9ed717cd69999e4e76a2db2d76dc33899a534d1e42dbf2"
+    },
+    "study/H438s/sentence/1b775ba9195edb8d9b96@1b775ba9195edb8d9b961caccd3c811c80aa9ca551d6e05e4174f79484eac23f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The NINDS study used IV rtPA",
+      "sha256": "73d0cb4b131f8bb950fd8032aa623c41afc5680a03dc0db8d1b479245ac8e4e6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "In the rtPA group there was",
+          "sha256": "5e6f3536ccc7347e1cb14a0cc63854d0ffe7d784513a50aa224031a059130371"
+        }
+      ]
+    },
+    "study/H438s/sentence/f9838b5b28746f25205e@f9838b5b28746f25205edc40c9161d37bdaa423f310f8b6631f9974ba2333b53": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Symptomatic intracranial hemorrhage occurred in 6.4",
+      "sha256": "9ee47ece22376b990537a572f57d89aff05ade46243640c7f26897a5ef12627c"
+    },
+    "study/H438s/sentence/884e5519b3ec30964e02@884e5519b3ec30964e02b33a07507bbd8cf1622f1d342634382cc8b76c1678de": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Based on these combined results the",
+      "sha256": "b8a4c356090637ae5703743f6fbfa03b2e05668f717099e37ae58a9fa8be4896",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "Unlike the NINDS study patients aged",
+          "sha256": "5c8a5d2d44a63fb0c6e832b4dff62b469c2d436a7e2e499dd67a856c9d711efa"
+        }
+      ]
+    },
+    "study/H438s/sentence/6f8fde08549fcbab1103@6f8fde08549fcbab1103ff10fe4dff52ffc5624ae326c66ad6e0b7f528d018c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "In the rtPA group 52.4 of",
+      "sha256": "70ee4fe21e1440cf5d5535d1966d6294af8ce59e3f2b9a7a86b2645c7647caf2"
+    },
+    "study/H438s/sentence/060266b6090c146abf19@060266b6090c146abf19edfa571519dee41565d9d5a64de2ad664dcd7237ac6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The symptomatic intracranial hemorrhage rate was",
+      "sha256": "0e44f1aed6d61111c20e47baa665b33e7f2581a03cebf53c1dde7182bc2b9b52"
+    },
+    "study/H438s/sentence/1c8a83a6bfb8cc86e010@1c8a83a6bfb8cc86e0106f18873975e81c787285ef85d9523c5f7ae271e9bade": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Patients with minor stroke nondisabling deficit",
+      "sha256": "5b6147215de5bd3119987496cd5f8b60d4d36928b64af6fb953cb340b45d3c04"
+    },
+    "study/H438s/sentence/9d3e4e2713ca70036bc8@9d3e4e2713ca70036bc8fcdeaf946006ca436732518bc955558646a07d2cdbb5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "study/H438s/sentence/298dbf8abaa4bc1b37d2@298dbf8abaa4bc1b37d2d83205f02b20824fdcdc4b0f91970837c9eb143d3cf4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The NINDS study used IV rtPA",
+      "sha256": "73d0cb4b131f8bb950fd8032aa623c41afc5680a03dc0db8d1b479245ac8e4e6"
+    },
+    "study/H438s/sentence/f15448c725428175349d@f15448c725428175349d3a4e08f6ce822363500acc0067ef0c22d1c9d9715c58": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The NINDS study used IV rtPA",
+      "sha256": "73d0cb4b131f8bb950fd8032aa623c41afc5680a03dc0db8d1b479245ac8e4e6"
+    },
+    "study/H438s/sentence/7fcb205cea9d011079d9@7fcb205cea9d011079d95e5530e910cb981e00a0e68891a333c6ff03765d29c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "An rtPA dose of 0.6 mg/kg",
+      "sha256": "7118d03a48091b1a8e07bcf13d4588e7b0909f2be2ac1eb4c2919e45c39a6c82"
+    },
+    "study/H438s/sentence/07a9c7625724ea0e70c7@07a9c7625724ea0e70c7793f68daa880d9ecb8410657119d0aeb3dee25a30334": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "An rtPA dose of 0.6 mg/kg",
+      "sha256": "7118d03a48091b1a8e07bcf13d4588e7b0909f2be2ac1eb4c2919e45c39a6c82"
+    },
+    "study/H438s/sentence/a6e070c9459c34f40c15@a6e070c9459c34f40c1532d4d2b7b50fdd43e31ede329f1b869ac83ed1fd8287": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The plasminogen activator tenecteplase 0.25 mg/kg",
+      "sha256": "95d86cde8811ec6d87e3b641994df99e8aebf2ed8bd970582ea6401faf9491e9"
+    },
+    "study/H438s/sentence/50cbc2046d5f92a31839@50cbc2046d5f92a318396868a90de45dfe17f0f0262aff33a2d15aa41f6a35a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "The plasminogen activator tenecteplase 0.25 mg/kg",
+      "sha256": "95d86cde8811ec6d87e3b641994df99e8aebf2ed8bd970582ea6401faf9491e9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "This improves the effi ciency of",
+          "sha256": "9b3aeb3281e1043e1b2a3c993ec37dbfb6ce833892d6196a551eaa1eeb8e233c"
+        }
+      ]
+    },
+    "study/H438s/sentence/5e6e3b9f8815887a12cc@5e6e3b9f8815887a12cc140dd512a24db37f49bb516cfa8ebbdf073496f44732": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "Use of tenecteplase for acute ischemic",
+      "sha256": "fb9d8c0f561b092a9235ac4631b8e09ffc21dfb2bbc5d1b0f959ea94b3f4d812"
+    },
+    "study/H438s/sentence/7a32191d37fc0f2df89b@7a32191d37fc0f2df89b391b1eee953c30e4a3530ce75415d37f58c42ffb6173": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "study/H438s/sentence/26fefd3960d7a06f0086@26fefd3960d7a06f00869081bf4c2623a6c281851961cfd608fc33c174039c04": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "study/H438s/sentence/f04ba3215db468291c48@f04ba3215db468291c48517921d372665dedec46cf1a537fbdd7911eb4895863": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "study/H438s/sentence/c4d95e00c80c642b7469@c4d95e00c80c642b746981579978482873e98f595ea856ac0f18694a7628e605": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+    },
+    "study/H438s/sentence/b3ccd9faca400a951b1f@b3ccd9faca400a951b1f446e3099a00625abeef968c0143930b1fcf2fe5658d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3444",
+      "firstSix": "Emboli large enough to occlude the",
+      "sha256": "f5eec789bbfb2ca631f2521fd069b13ccb9bb8c6db5944e21e0bd7ddf54b314f"
+    },
+    "study/H438s/sentence/161b936cd64de4faecd5@161b936cd64de4faecd54530703724b1c3ed24f60c14d204e9bc1b1514b3a0ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Small-vessel strokes account for il LESS",
+      "sha256": "c66fc876be6324384144c0999f97c1e63f3137c287e17832bf4415be342f7fcf"
+    },
+    "study/H438s/sentence/7b6da1c8899bb31fb964@7b6da1c8899bb31fb96471a68677dd8fa3f0d8aae35b6ca2c9f1dd5aa58cf532": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "term small-vessel stroke denotes occlusion of",
+      "sha256": "4ae17b9e3b4abc914e40e3dc079de4738070b7c467bd195e1a1d751033ed7de5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3446",
+          "firstSix": "Each of these small branches can",
+          "sha256": "3591fa8836d2542e5bb857ea890f93569b24f1a600f60513b215918d8a251c3d"
+        }
+      ]
+    },
+    "study/H438s/sentence/95e4c1ee6958bdcc7ff4@95e4c1ee6958bdcc7ff451fa883c1a45df89421240c4daa75a7917a6c7345898": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "infarcts range in size from 3",
+      "sha256": "2f86745d46a9e41dde007dc985bb04d5a98b09b691941c745d92c56a7d2bb621"
+    },
+    "study/H438s/sentence/40b83827327236a6dd90@40b83827327236a6dd9030423a5729764df03a159db389f6c63d22302555c0f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Clinical Manifestations The most common small-vessel",
+      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
+    },
+    "study/H438s/sentence/66575681a2fb793c6f4d@66575681a2fb793c6f4d5e33584bf486beb83f746f3652cda820c7c7c334296e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Clinical Manifestations The most common small-vessel",
+      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
+    },
+    "study/H438s/sentence/16d03865047830e377a5@16d03865047830e377a5974551aa4c32fb85864e2e6214944c2625979487d46f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Clinical Manifestations The most common small-vessel",
+      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
+    },
+    "study/H438s/sentence/21c3bfb6d934bd039854@21c3bfb6d934bd039854897c6db9b1cb443890719499eeec961f8b24208f8759": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Clinical Manifestations The most common small-vessel",
+      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
+    },
+    "study/H438s/sentence/44a13e6dec7870efcc63@44a13e6dec7870efcc630b49e077ddc9795d84ec05052c6f8feb481b4a7a1dc9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "Clinical Manifestations The most common small-vessel",
+      "sha256": "e1dd11615a942e567e2a7ad84dd89c4dbabf923493a4fcbc4c895bb97b85a061"
+    },
+    "study/H438s/sentence/b851421869aeb0c953b4@b851421869aeb0c953b46468d5c0da1830ef6875df11a91a2dcb2c7a0d3d219f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "Ifa rel evant brain infarction is",
+      "sha256": "7cb41c73ce7a46f5e7c3d420a463d66c93ba420e49da79023a3d4f4e6b0c7a6d"
+    },
+    "study/H438s/sentence/0919bdaac8cfdf1fa9ec@0919bdaac8cfdf1fa9ec82e99572ac41fbccc67452e7c4767d2fb86788eb9ae4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "E TRANSIENT ISCHEMIC ATTACKS TIAs are",
+      "sha256": "278ab6877721582f72d2e08f76255ba0050a4f107239c6848adb594a658faeb3"
+    },
+    "study/H438s/sentence/6e15ff004dc92a447f88@6e15ff004dc92a447f882c22437cb1e7dd17319b6ccdc1a6a5cd2ea42fc47e1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "A normal brain imaging study following",
+      "sha256": "2f04c62f992e19bc2994b657b8b8961e38304ec21e3d2b35457fc2325beb9452"
+    },
+    "study/H438s/sentence/58733341fac7efcd5e9a@58733341fac7efcd5e9ac5100f864d4a69f5f90de758787aef9f0d8749915bd8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "Therefore urgent evaluation and treatment are",
+      "sha256": "fd777a67de6cffc1e2bc8cac02de3144d1f3d45ed9e3d7dfdf897c607e26c4fc"
+    },
+    "study/H438s/sentence/75ca0abadf8e3244cd95@75ca0abadf8e3244cd95972e592891a66b2ebe4ecceef6e142ad032db0ba32e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "The risk of stroke after a",
+      "sha256": "0157572de417202afa52fb589f428c986a3bfe55035f6edffd91bde75a6ecc65"
+    },
+    "study/H438s/sentence/00b5dc1919cddc5864c9@00b5dc1919cddc5864c9820260acf836f26fec95d1470459f477c885f1ac0dd0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "Therefore urgent evaluation and treatment are",
+      "sha256": "fd777a67de6cffc1e2bc8cac02de3144d1f3d45ed9e3d7dfdf897c607e26c4fc"
+    },
+    "study/H438s/sentence/9a28da8354f3041084ee@9a28da8354f3041084eea18242ce874b22fa418cacecd7935ca666e40f94dc7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TREATMENT Transient Ischemic Attack The improvement",
+      "sha256": "1e1bba43071cf13a1b42d4a234ff00bbf6f5a5e0d9aae990641c56a0fc4fd504"
+    },
+    "study/H438s/sentence/e56367368656e3eeed3d@e56367368656e3eeed3deeb6fcbc35966baf42a3fedb8c1bd7e7e187e872bc99": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "However because the risk of subsequent",
+      "sha256": "6532b04bbfa2e35017f05bffb356f9fee9fac1988015226c884ed1598bf7ad79"
+    },
+    "study/H438s/sentence/ac18a744dc33439bfcc6@ac18a744dc33439bfcc6ce9aaa2a7c3024d955d313e6844251827a89beb1cf6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "A large trial of Chi nese",
+      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "We add either clopidogrel 600-mg load",
+          "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+        }
+      ]
+    },
+    "study/H438s/sentence/4574414e6f69befcd09e@4574414e6f69befcd09eadeea45fc75600bedbdf28eafebeecd592e321d738a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "A large trial of Chi nese",
+      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba"
+    },
+    "study/H438s/sentence/74c375cafb8f16830860@74c375cafb8f16830860061f68576ff687bb5b4ef965e5d62543715f2ac2f72f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "A large trial of Chi nese",
+      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba"
+    },
+    "study/H438s/sentence/c17b186ad26a64ed9291@c17b186ad26a64ed92918c9795b761d20d67a4f96c7ac96ac0d10af1570ee9d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "A large trial of Chi nese",
+      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba"
+    },
+    "study/H438s/sentence/45cdb9d6335dc193b8d5@45cdb9d6335dc193b8d5dec27900f3c41c6960ad3a168a629458dbcec6ac0e38": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "A large trial of Chi nese",
+      "sha256": "30286f5e1fbe3b80739b03c9b8d3a2f392bfa143d345f13e62b039ca5de59aba"
+    },
+    "study/H438s/sentence/e34fcc61bc622c70b0c6@e34fcc61bc622c70b0c6a587b21813cf34778137d7bed4dafec892dc8d76511a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "This benefit was limited to those",
+      "sha256": "e3ee2f5d3849e8be6be38b29645e597510ac7d54084b051f6fd4cbef4354c461"
+    },
+    "study/H438s/sentence/e721b1990494ec68955c@25344d0ccbf7e5161eb86468dd73ef97d1e7d7416ca6fb2b5502cc06c1ec92d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "We add either clopidogrel 600-mg load",
+      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+    },
+    "study/H438s/sentence/0960f43f060406905fe8@0960f43f060406905fe86efdd549eefe3f4280ad6a910c858735cc491cd75d74": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "In our practices when considering antithrombotic",
+      "sha256": "3fc03a315edb50f231d4cf6935c41f2f64d5b05dd2033b692d2ea13e1e39924c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "We add either clopidogrel 600-mg load",
+          "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+        }
+      ]
+    },
+    "study/H438s/sentence/d2a4a660bd93d39ecec5@d2a4a660bd93d39ecec558650fa22fd25db3f1272e35f76051ace762d759ed5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "We add either clopidogrel 600-mg load",
+      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+    },
+    "study/H438s/sentence/a2c8a74473c0b1c9bb45@a2c8a74473c0b1c9bb4558bb45196b775b8f79a5a6a683eed0fa5969a2d1a0d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Ticagrelor has the advantage of not",
+      "sha256": "3d18df4ffe947531bf142947d7b8ed12d102d3ca63e11a9c16508121d928f5c3"
+    },
+    "study/H438s/sentence/5945461a65f1e0c014ff@5945461a65f1e0c014ffdd82ed4c4ee2de8bc70e33cb8f12f9b1d4a6d26b1a60": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "We add either clopidogrel 600-mg load",
+      "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
+    },
+    "study/H438s/sentence/42c2a2018bef319e7d04@42c2a2018bef319e7d04c48ceb32534942e13bec3ea328b2f0056e6b943e42d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Unless contraindicated all patients receive a",
+      "sha256": "a6e5edd337d9a1f5e78283b14ee6de23c322aaaf90f0ab5a1a910892c3623c45"
+    },
+    "study/H438s/sentence/ca635f3a219ffc4de4cc@ca635f3a219ffc4de4ccd5f49dfe98f4a6a585771513984a708a808e141cb97f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Unless contraindicated all patients receive a",
+      "sha256": "a6e5edd337d9a1f5e78283b14ee6de23c322aaaf90f0ab5a1a910892c3623c45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3449",
+          "firstSix": "A serum LDL 70 mg/dL lowers",
+          "sha256": "92d1a33be5a5d119d39bac942ea1c866bd2cf49dab0232144590c83f6f19bb6c"
+        }
+      ]
+    },
+    "study/H438s/sentence/1cfdbb859480102bac4a@1cfdbb859480102bac4aa527c779abb9fb5a655c4d107437b4acceff8c5379cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Patients who are statin intolerant can",
+      "sha256": "821b1688c67a9d9567d587f089dcfd0d1e62c5c52a728dcdc6ab9c59910b7c23"
+    },
+    "study/H438s/sentence/7e1781f8d6f267fa40d8@7e1781f8d6f267fa40d8039f43c010f649fd4e894532cbe932f8111024a83f82": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "The primary prevention trial Justification for",
+      "sha256": "50f6cf6ea85b02ef8124209e0af7388cfa37263b7448bb6ef843721f491308f1"
+    },
+    "study/H438s/sentence/794bf85cc50ac6487b1a@794bf85cc50ac6487b1aa144c4fc718745aa8e4f286ecea78818847f424f6ea6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "The primary prevention trial Justification for",
+      "sha256": "50f6cf6ea85b02ef8124209e0af7388cfa37263b7448bb6ef843721f491308f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3449",
+          "firstSix": "Primary stroke occurrence was reduced by",
+          "sha256": "b8a0b8679eb3cf98676695cd4d13f85ed248636f2ea7d5e691a034010435c085"
+        }
+      ]
+    },
+    "study/H438s/sentence/92f3eeb66d6530e78ada@92f3eeb66d6530e78adaf7758c0c566e83aa6d5dc6d63eb51d3f5e1f16ca2afe": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Note Dose of aspirin is 50-325",
+      "sha256": "fa9e803da9ca4629c0378cf284728366961e13071f1ed94b5fe1df9d258a3e08"
+    },
+    "study/H438s/sentence/6432dd7a3dc9c014acec@6432dd7a3dc9c014acecced035cfebcbf292315b39111a79b5d97536cec5180b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "In our practices when considering antithrombotic",
+      "sha256": "3fc03a315edb50f231d4cf6935c41f2f64d5b05dd2033b692d2ea13e1e39924c"
+    },
+    "study/H438s/sentence/3d151f5eb5be55c04968@3d151f5eb5be55c049683c805fc207060e44d221dbb4fd200a0e3f902dca1a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "This effect is permanent and lasts",
+      "sha256": "40564a5c0dcc50c3f3444f5155f88b22e3761ff382e0b968fdff120042ca4225"
+    },
+    "study/H438s/sentence/692636756a7306c12a7c@692636756a7306c12a7c22c2d61e76263024c12d5477d1a8b39d9f1deb997bec": {
+      "source": "Harrison 22e",
+      "locator": "p. 3449",
+      "firstSix": "Higher doses of aspirin have not",
+      "sha256": "f874cd489050542b7bb3d3902bbb15296bb43ee43a184d89950f8018f0d0823d"
+    },
+    "study/H438s/sentence/07770d801e24d6d85d19@07770d801e24d6d85d193147259a5b687938671d3aadbdcf5d9686933668ee46": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "TABLE 438-3 Recommendations on Chronic Use",
+      "sha256": "707c90bb2f0d5717db881750dd4ed2dac1abb064920afc62f877f980d5b01244"
+    },
+    "study/H438s/sentence/185aa40b846d6911d3c2@2f158af6b361ea5c35bce5c8b82a67feea45d535ce6425ca6f1ed54063fb50ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Aspirin or no antithrombotic e CHA",
+      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
+    },
+    "study/H438s/sentence/40a944f80bce058dc232@40a944f80bce058dc232ddc08891b449a8ca6cf743dd6c3f5f2fcecaef15b0f4": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "The CHA2DS2-VASc score assigns points as",
+      "sha256": "33c9989cfb13064ffcbf7c66787775a337eb59a4cc6111e62fe91e82f68d2e91"
+    },
+    "study/H438s/sentence/b0066ba6b70ace048046@b0066ba6b70ace04804673d663922b0c8e65eefce3ef6a3a7f97f3e5d849b7a7": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "The CHA2DS2-VASc score assigns points as",
+      "sha256": "33c9989cfb13064ffcbf7c66787775a337eb59a4cc6111e62fe91e82f68d2e91"
+    },
+    "study/H438s/sentence/9dd2cebb47e4c277b092@9dd2cebb47e4c277b09252348fa5871ea95ea47946d7583736617b445ed5d8bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "For primary prevention and for patients",
+      "sha256": "801e3edc7ac4f440b59d769fd93446baea5f9e91bb52cf188d542416115905f5"
+    },
+    "study/H438s/sentence/8bb28b8418a437ac3952@8bb28b8418a437ac395225707c24ba00bf5bd1e641db955391f75aa590b0e45a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "For primary prevention and for patients",
+      "sha256": "801e3edc7ac4f440b59d769fd93446baea5f9e91bb52cf188d542416115905f5"
+    },
+    "study/H438s/sentence/817b14f985ac5be35bec@817b14f985ac5be35becb9548d51bc3e538aae92ba9060a00ef20bca476ddc0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "TABLE 438-3 Recommendations on Chronic Use",
+      "sha256": "707c90bb2f0d5717db881750dd4ed2dac1abb064920afc62f877f980d5b01244",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3445",
+          "firstSix": "Aspirin or no antithrombotic e CHA",
+          "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
+        }
+      ]
+    },
+    "study/H438s/sentence/c5a636e5bd7dcdcb930e@c5a636e5bd7dcdcb930e698cc76e16bdac3d51eb05ae9351213c2038c4bf113d": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antithrombotic Therapy",
+      "firstSix": "In patients with AF who are",
+      "sha256": "fef5f2c55b7307cd9a0a8c14b4059a12b981202dec20aa3acab050fa2b879c84"
+    },
+    "study/H438s/sentence/7867e3b808a99cdbb7a2@7867e3b808a99cdbb7a29b91450eea4ff4271f34c28d350deb9e7030e08a0f9b": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antithrombotic Therapy",
+      "firstSix": "For patients with AF and an",
+      "sha256": "13d5f36fecd9d75e190eab6de00f3c424ad238be1f01d3e02b1ab9a9077882e4"
+    },
+    "study/H438s/sentence/11ce0972e85dbd6c8a32@11ce0972e85dbd6c8a32fd294f153674e5ee7b389b55c3f7dad651f193610538": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antithrombotic Therapy",
+      "firstSix": "For patients with AF and an",
+      "sha256": "cab9f3a19d6063ff8d414d6ac530a835ad97805a078e97df5b8de3c3342ec791"
+    },
+    "study/H438s/sentence/70dc07abb0922e123648@70dc07abb0922e123648cdb9fdbb286fa7e12ce012d0375414f3fe02e5234210": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antithrombotic Therapy",
+      "firstSix": "In patients with AF who do",
+      "sha256": "eceb70b4cbfd35eb5ef9ca6918c081aa69c43a3e8275a90069499ce40dac3a3f"
+    },
+    "study/H438s/sentence/36b4b2d3dfdd5e085e5a@36b4b2d3dfdd5e085e5acd2286fca0006b9fbadeaaec3284384b380afe3bb71b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Both dose tiers of dabigatran were",
+      "sha256": "2fcbc9e6ddd29e7bd68ef85bab648c087c0b20516a0f48f0f5e0d13dd2f81256",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "In the Apixaban for Reduction in",
+          "sha256": "f9e904b3bc4f440c7d38460ff6291fb21a09c2940d1cc074474e10fb3b337c4f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "Major bleeding was 1 less favoring",
+          "sha256": "a7bdeb43e8621e8194c57577f18f37924980d2680d700bee9a7682ff7afe0754"
+        }
+      ]
+    },
+    "study/H438s/sentence/70ce5dd54336b3e25360@70ce5dd54336b3e2536072b9516c97ad2fcedb1ccab188216a768d102d95f97e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Dabigatran requires no blood monitoring to",
+      "sha256": "513fa5aefc0a1e7dc70be1afa730578caea2c69de9377d4f2c8ce2ef54090140"
+    },
+    "study/H438s/sentence/3f370735a26c353cf7d4@3f370735a26c353cf7d4278dbf30dbbef56e9692f0544338162f5bcfaaf9856d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "It is our practice to prescribe",
+      "sha256": "22594f064451ec83d9e2e78ce7beba5484ce9dcdb433e38bee70079791050887"
+    },
+    "study/H438s/sentence/8c5aed96d5277230eafc@8c5aed96d5277230eafceb5b83ece23b1e893af52028dca65c3de792363050c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "It is our practice to prescribe",
+      "sha256": "22594f064451ec83d9e2e78ce7beba5484ce9dcdb433e38bee70079791050887",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+          "locator": "section: results[0].dosage_and_administration",
+          "firstSix": "The recommended dose of ELIQUIS is",
+          "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9"
+        }
+      ]
+    },
+    "study/H438s/sentence/2cc196f80b937a4a2bd6@2cc196f80b937a4a2bd6784e6c478820e2b8e1939eb243ff8de209df7da1085b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "In the Apixaban for Reduction in",
+      "sha256": "f9e904b3bc4f440c7d38460ff6291fb21a09c2940d1cc074474e10fb3b337c4f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "The combined endpoint of ischemic or",
+          "sha256": "6166149c3443886ec9c9e0464374473d85858be344714896e1cdf040802752ff"
+        }
+      ]
+    },
+    "study/H438s/sentence/2793b0497aeafe2917c3@2793b0497aeafe2917c3f46435084b009c17879ac0f44213dae02f210b7af268": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Major bleeding was 1 less favoring",
+      "sha256": "a7bdeb43e8621e8194c57577f18f37924980d2680d700bee9a7682ff7afe0754"
+    },
+    "study/H438s/sentence/44581957e3ce3d474648@44581957e3ce3d474648700b253c895c0fd3eebac2bb9648f5d6b76cb9b2804c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Idarucizumab has been available for reversal",
+      "sha256": "6a1bdcb769763863737514bcc4315945d30ff55a969b37e141aa436d038542e7"
+    },
+    "study/H438s/sentence/ce037dd16fa75a5dfaa0@ce037dd16fa75a5dfaa0667067eae17b21deefe30d9e9f580a80565f1e1910d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Recent FDA approval of a reversal",
+      "sha256": "5e32e96b19fad4e034653bb087cc01882efb3d108021ef0d3a738361851aacc0"
+    },
+    "study/H438s/sentence/92fb29a8af47e833ba24@92fb29a8af47e833ba245d18f8e598fa63dae294b830a395ddf0058ba7d2ec47": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "For patients who cannot take anticoagulant",
+      "sha256": "fb101cbe981c71b560e636d041b31552ec294bb3818ae72ae899c2aba4a2f5cf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3450",
+          "firstSix": "Clopidogrel combined with aspirin was more",
+          "sha256": "c2b87e7c1ac88caf4d6a0f20625c0f149c9c24d2c30203ddaf25252896989671"
+        }
+      ]
+    },
+    "study/H438s/sentence/ba07f449d34c57e97e18@ba07f449d34c57e97e1829638736365cc3113c6c9ce6a418730183f841f7a219": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Left atrial appendage occlusion followed by",
+      "sha256": "779ad9135546e2a64100bfd2f11f2ca0ed5bd69213c45b82dfc5b283e6b40f2a"
+    },
+    "study/H438s/sentence/c1eaa53e2e4724d162e6@c1eaa53e2e4724d162e63ad35f43347cb8eb03e1c371e56b6261fb049835a1f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Aspirin or no antithrombotic e CHA",
+      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3451",
+          "firstSix": "It is our practice to prescribe",
+          "sha256": "22594f064451ec83d9e2e78ce7beba5484ce9dcdb433e38bee70079791050887"
+        }
+      ]
+    },
+    "study/H438s/sentence/96357f89eebe3465cc9a@96357f89eebe3465cc9a5266c727acfed621552eee514a51406adca427d7ffba": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antithrombotic Therapy",
+      "firstSix": "In patients with AF who do",
+      "sha256": "eceb70b4cbfd35eb5ef9ca6918c081aa69c43a3e8275a90069499ce40dac3a3f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3451",
+          "firstSix": "It is our practice to prescribe",
+          "sha256": "22594f064451ec83d9e2e78ce7beba5484ce9dcdb433e38bee70079791050887"
+        }
+      ]
+    },
+    "study/H438s/sentence/ebaf0b2cd0b83f30b795@ebaf0b2cd0b83f30b795eda71e098b3c866ed250940c8dbd4249dcc6aaf4d86b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Aspirin or no antithrombotic e CHA",
+      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
+    },
+    "study/H438s/sentence/fe48627b2d0ac2717b19@fe48627b2d0ac2717b1972d4dd2b9a5d5c1b73f6e926af3af78cc723158bd811": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Aspirin or no antithrombotic e CHA",
+      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
+    },
+    "study/H438s/sentence/48c0649715c905c585ab@48c0649715c905c585ab9656573e221cdef1cd44a33e21bb08db7a82562d1a35": {
+      "source": "Harrison 22e",
+      "locator": "p. 3445",
+      "firstSix": "Aspirin or no antithrombotic e CHA",
+      "sha256": "ea0dc45da12d2854531e526c780b45585373083b74839167845bf0999a9538f3"
+    },
+    "study/H438s/sentence/d5ec72c82b6ac6bb394f@d5ec72c82b6ac6bb394ff88c7af29ca118d8506cc7ee5ba4c1500ad755bff338": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "It is our practice to prescribe",
+      "sha256": "45685a2162c8167e901cc8e203db0066d53b5802daaba11e58e721dec469e7e6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3445",
+          "firstSix": "Note Dose of aspirin is 50-325",
+          "sha256": "fa9e803da9ca4629c0378cf284728366961e13071f1ed94b5fe1df9d258a3e08"
+        }
+      ]
+    },
+    "study/H438s/sentence/ed8e5935f154bb8ed0c2@ed8e5935f154bb8ed0c2ced0216b68da71bb1d64cffe1b8f1efcbd274bf4e89c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Most clinicians recommend a 3-month course",
+      "sha256": "373b187d72267a82ecdc8ec9af2455a1531ad9a8be059772eaeabde1e126642f"
+    },
+    "study/H438s/sentence/a513e673edd1036a136a@a513e673edd1036a136a8d3e2b4b9084d797b058716d80f0ed5ee5c538ccf371": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Oral anticoagulants are recommended long term",
+      "sha256": "aa4b4bbb19b661c94c39729741512480f9c4224a4a34ef356e2d90e6bc4a1f1e"
+    },
+    "study/H438s/sentence/594290383bc36af06ad1@594290383bc36af06ad1f41688f99d4e758257eeec22f8aadb825d87a4defa3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "It is our practice to prescribe",
+      "sha256": "45685a2162c8167e901cc8e203db0066d53b5802daaba11e58e721dec469e7e6"
+    },
+    "study/H438s/sentence/8b1b8244dd259c5db5b2@8b1b8244dd259c5db5b22aab463b6e81e598366830ecfafd5c2513c0a42b955e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "The Warfarin-Aspirin Recurrent Stroke Study WARSS",
+      "sha256": "7a98d688193ef2ed52332dc8f6ddd48853bb523ba8ca28a0f36be89c931cce7e"
+    },
+    "study/H438s/sentence/17fc012cc99796d6f49e@17fc012cc99796d6f49e9c6033ce12603cd4dec1d348e605fed17609802f4e40": {
+      "source": "Harrison 22e",
+      "locator": "p. 3450",
+      "firstSix": "Randomized trials have not demonstrated the",
+      "sha256": "48db35effb03eb6f3eb5e4efcc7923ee41ebbda8a6b8ffd23562097bd8c0726b"
+    },
+    "study/H438s/row/2478bbb9862fb7503cff@1bfdcdea97477b9abeb3543a1f3d8252a7dcc7c08dcd31e0d5a37b0aed000940": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "288 or concomitant myocardial ischemia or",
+      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3441",
+          "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+          "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
+        }
+      ]
+    },
+    "study/H438s/row/2478bbb9862fb7503cff@d229fe9d03ad6bab212eedd1612249fd288ef71644631078646ddc90c609a5c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Blood pressure should be reduced if",
+      "sha256": "e71bfe9c2f0a0bd5038dd04062c28a0d65c0108c797625e5ed00539ca1e74782",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3440",
+          "firstSix": "288 or concomitant myocardial ischemia or",
+          "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
+        }
+      ]
     }
   },
   "corrections": {
@@ -453675,8 +454255,8 @@
       "change": "d48cfc6d23a657680e98ef82d86d85dcd787828364a3ff8fb3680dc2b6b29d25"
     },
     "study/H438s": {
-      "issue": "U1",
-      "change": "0c0aeebc27ec33d00874033a9adc20c8052ecf815999ca8cc496ee0bb1918094"
+      "issue": "U2-H438s",
+      "change": "8ce6c3f68589aa8ec1baf719ae551a4767dd6f1dce0ccd3bd6d60c9f6ff6f127"
     },
     "study/H439s": {
       "issue": "prose-2512/s23/H439s",
