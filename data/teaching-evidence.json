@@ -456976,6 +456976,56 @@
         }
       ]
     },
+    "study/99s/sentence/04ceae98ee9a496c4492@04ceae98ee9a496c4492c46d4cd41ceee77ad57310680d9bc2992eeba6984b34": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
+    },
+    "study/99s/sentence/c002dcc26a5513e35b1e@c002dcc26a5513e35b1e9ef5f7f7ca6d324273eea2ebf815afefa33414c390d2": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
+    },
+    "study/99s/sentence/f91efa953e65f2b76c3a@f91efa953e65f2b76c3aa699de1bf62f829cbaf6ee7e818988adbc4872f34256": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "If the serum sodium is 150",
+      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@ce2cc48f118712f9bc01d738af8d5e37db874f6cdc65f1fe5e0e91f93d12f7aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-07260844643f477f7ea9f8b6/option/3@6721217bf8f8eeaecc075aff94512a17aeba6326362ef369412fd671434631a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 755",
+      "firstSix": "Two types of secondary leukemia have",
+      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 755",
+          "firstSix": "The other type of acute myeloid",
+          "sha256": "a90a158cb0b4334aa9697a8724cd0707bf49aacbaf2c239c6604264c82680612"
+        }
+      ]
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@bf4a9fe5b82ea809559558403c9165336bbf38552589467521e446846fee723a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@1e67243cf6f2c1ead362739b57b4290d2dcf2693dd2d3a2466f958e2d7569f40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
     "study/82s/row/0454b22e134892c0c3db@d009b77c8b88289f678748945474139e4c45101b61b4077b2567ef59e2db88ba": {
       "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
       "locator": "PDF p. 14",
@@ -488707,56 +488757,6 @@
       "locator": "PDF p. 2",
       "firstSix": "3 מטופל חוזר מי שחוזר למחלקה",
       "sha256": "d61d1e033e4634254e02390d6c75a8e03284db2890d6810fe85a3e81dc3b6388"
-    },
-    "study/99s/sentence/04ceae98ee9a496c4492@04ceae98ee9a496c4492c46d4cd41ceee77ad57310680d9bc2992eeba6984b34": {
-      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
-      "locator": "section: Fluid Therapy",
-      "firstSix": "The initial rise in serum sodium",
-      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
-    },
-    "study/99s/sentence/c002dcc26a5513e35b1e@c002dcc26a5513e35b1e9ef5f7f7ca6d324273eea2ebf815afefa33414c390d2": {
-      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
-      "locator": "section: Fluid Therapy",
-      "firstSix": "The initial rise in serum sodium",
-      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
-    },
-    "study/99s/sentence/f91efa953e65f2b76c3a@f91efa953e65f2b76c3aa699de1bf62f829cbaf6ee7e818988adbc4872f34256": {
-      "source": "Harrison 22e",
-      "locator": "p. 3219",
-      "firstSix": "If the serum sodium is 150",
-      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@ce2cc48f118712f9bc01d738af8d5e37db874f6cdc65f1fe5e0e91f93d12f7aa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
-    },
-    "question/mcq-07260844643f477f7ea9f8b6/option/3@6721217bf8f8eeaecc075aff94512a17aeba6326362ef369412fd671434631a7": {
-      "source": "Harrison 22e",
-      "locator": "p. 755",
-      "firstSix": "Two types of secondary leukemia have",
-      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 755",
-          "firstSix": "The other type of acute myeloid",
-          "sha256": "a90a158cb0b4334aa9697a8724cd0707bf49aacbaf2c239c6604264c82680612"
-        }
-      ]
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@bf4a9fe5b82ea809559558403c9165336bbf38552589467521e446846fee723a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@1e67243cf6f2c1ead362739b57b4290d2dcf2693dd2d3a2466f958e2d7569f40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     }
   },
   "corrections": {
