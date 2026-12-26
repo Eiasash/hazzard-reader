@@ -40,13 +40,13 @@ In nonambulatory patients, bed mobility, self-transfer skills, and wheelchair us
 
 ## Classification tools, performance cutoffs, and psychological scales
 
-Mobility assessment uses three complementary approaches that trade population ease against quantitative precision. Performance-based tests measure **clinic capability** rather than actual daily home mobility.
+Mobility can be assessed by self-report, professional observation or performance tests. Self-report is the easiest in large groups. Performance tests give finer, continuous scores. Performance-based tests measure **clinic capability** rather than actual daily home mobility.
 
 **Strengths and limitations of mobility assessment methods**
 
 | Assessment type | Strengths | Limitations |
 | --- | --- | --- |
-| Self-report measures | Easy for large populations; captures weeks-to-months fluctuations | Limited accuracy; nonresponse; ordinal scales miss small changes |
+| Self-report measures | Easy for large populations; captures weeks-to-months fluctuations | Limited accuracy and nonresponse. Ordinal scales may miss small differences. |
 | Professional observation | Useful when patients cannot cooperate, such as severe dementia | Requires training; inter-rater variability; usually ordinal |
 | Performance-based tests | Continuous quantitative scores; detects subclinical change | Needs direct observation and strict protocol; misses short-term shifts |
 
@@ -78,16 +78,18 @@ Always check metric units and score direction across tools. Longer time is worse
 
 ### Core performance-based mobility tests
 
-Standardized timing, distance, instructions, and start protocols are essential when tracking change over time. The Short Physical Performance Battery (SPPB) also helps define and grade **sarcopenia**. The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: gait ≤0.8 m/s, SPPB ≤8, TUG ≥20 s, and 400 m ≥6 min or non-completion.
+Standardized timing, distance, instructions, and start protocols are essential when tracking change over time. The Short Physical Performance Battery (SPPB) also helps define and grade **sarcopenia**.
+
+The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: gait speed 0.8 m/s or less, SPPB 8 or less, TUG 20 s or more, and 400 m that takes 6 min or more or is not completed.
 
 **Performance-based mobility tests, meaningful change, and cutoffs**
 
 | Test | Protocol and meaningful change | Clinical cutoffs |
 | --- | --- | --- |
 | Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 / 1.0 | `<10` predicts disability risk |
-| Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | `>1.2 m/s` desired; `≥1.0` normal; `<1.0` disability/death risk; `<0.6` slow; `<0.4` very slow |
+| Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal. Under 1.0 means risk of disability and death. Under 0.6 is slow, and under 0.4 very slow. |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
-| Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | `≥300 m` community ambulation |
+| Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |
 | Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | Each extra minute is associated with a 52% higher rate of mobility disability |
 
 **How to read performance-based mobility cutoffs**
@@ -111,9 +113,9 @@ Use caution in orthostatic hypotension, and avoid testing in three situations:
 - A prescribed assistive device is absent
 - Acute coronary syndrome is suspected
 
-1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s. Fall risk rises below `<12` men / `<11` women (65–69), `<11` / `<10` (75–79), and `<8` / `<8` (85–89).
+1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s. A low count means a risk of falls: fewer than 12 stands in men and 11 in women at 65–69, 11 and 10 at 75–79, and 8 in both at 85–89.
 2. **Four-Stage Balance Test:** Hold side-by-side, semi-tandem, tandem, and single-leg stances for 10 s each. Stop if a stage fails. Failing the tandem stance or any stage indicates increased fall risk.
-3. **4-m Usual Gait Speed:** Walk uninterrupted across a 2-m acceleration zone, 4-m timed zone, and 2-m deceleration zone. Speed `<0.8 m/s` is considered slow.
+3. **4-m Usual Gait Speed:** Walk uninterrupted across a 2-m acceleration zone, 4-m timed zone, and 2-m deceleration zone. A speed under 0.8 m/s is considered slow.
 
 Detecting mobility impairment is only the first step in an age-friendly health system. Responding with targeted diagnostic evaluation and evidence-based treatment is **equally important**.
 
@@ -125,7 +127,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 | Scale | Scoring and threshold | Score direction |
 | --- | --- | --- |
-| Falls Efficacy Scale (FES) | 10 items rated 1–10; total `>80` signals fall risk | **Higher = worse** |
+| Falls Efficacy Scale (FES) | 10 items rated 1–10; a total over 80 signals fall risk | **Higher is worse** |
 | Activities-Specific Balance and Confidence Scale (ABC) | 16 items rated 0–100 (100 = full confidence) | **Higher = better** |
 | Modified Gait Efficacy Scale (mGES) | 10 items rated 1–10 (total 10–100) | **Higher = better** |
 | Digit Symbol Substitution Test (DSST) | Attention and processing speed (0–100) | **Higher = better** |
@@ -162,7 +164,7 @@ Over the past decade, basic mobility disability declined in adults aged >85. Art
 
 ### Prognosis and gait speed
 
-Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed `<1.0 m/s` increases mortality risk.
+Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed under 1.0 m/s increases mortality risk.
 
 A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
 
@@ -170,7 +172,7 @@ Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="
 
 **Studenski and colleagues (JAMA, external).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
 
-Poor performance in nondisabled adults >70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
+Poor performance in nondisabled adults older than 70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
 
 - Dementia
 - Pressure ulcer
@@ -224,7 +226,7 @@ Physiologic mobility requires neurologic balance control, cardiopulmonary and mu
 - Bones and joints
 - Energy production
 
-Clinically, these subsystems map onto an **input → central processing → effector** sequence. Impairment at any stage can disrupt safe walking.
+Clinically, these subsystems map onto a sequence of **sensory input, central processing and effector** action. Impairment at any stage can disrupt safe walking.
 
 1. **Sensory inputs:** vision, vestibular function, and peripheral sensation.
 2. **Central processing:** attention, rapid sensorimotor integration, coordinated segmental timing, and postural reflexes.
@@ -250,7 +252,7 @@ Personal and environmental obstacles also limit daily walking. Common activity b
 
 **Person–environment fit** cuts both ways. Overly challenging environments, such as stairs without a ramp, restrict access. Conversely, unnecessary simplification or excessive social support can cause disuse and muscle loss. For example, an unneeded power lift chair can start muscle loss in a person with intact leg strength.
 
-Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk `>360 m`, cadence `>2 steps/s` (`>120 steps/min`), and step length `~0.5 m`. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
+Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk of more than 360 m. The normal cadence is a little more than two steps a second, over 120 a minute. A step is about 0.5 m long. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
 
 **Gait speed, 6-minute walk distance, and functional METs**
 
@@ -277,7 +279,7 @@ Groceries/yard (3.0 METs) | 1.1 | p. 750
 Stairs (3.5 METs) | 1.3 | p. 750
 ```
 
-An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for ≥30 min (`>4 METs`). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
+An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
 
 <p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
 
@@ -288,17 +290,17 @@ An energy-based seven-level scale spans from vigorous function to total transfer
 Start every encounter by sorting the patient into **nonambulatory, ambulatory, or vigorous** tiers. Use this four-step triage sequence to guide evaluation:
 
 1. **Nonambulatory:** Screen ability to stand or walk with assistance.
-2. **Ambulatory:** Observe gait. Flag abnormal for gait-aid use, speed `<1.0 m/s`, step length `<2×` foot length, or step asymmetry.
-3. **Normal gait:** Challenge fitness with a 30-s single-foot stand, tandem walk, or `>450–500 m` in 6 min. If unable, prescribe well-elder exercise or evaluate recent symptoms.
+2. **Ambulatory:** Observe gait. Flag abnormal for gait-aid use, speed under 1.0 m/s, a step shorter than 2 foot lengths, or step asymmetry.
+3. **Normal gait:** Challenge fitness with a 30-s single-foot stand, tandem walk, or more than 450 to 500 m in 6 min. If unable, prescribe well-elder exercise or evaluate recent symptoms.
 4. **Nonambulatory or abnormal gait:** Assess barriers such as prolonged duration, irreversible impairment, severe dementia, or patient preferences. Severe barriers favor compensation via care level, caregiver training, equipment, and environmental adaptation. Absent severe barriers favor improvement through medical care, rehabilitation, and psychosocial support.
 
 **Algorithm — clinical mobility triage: improvement vs compensation (p. 751–752)**
 
 ```flow
-Sort patient into nonambulatory, ambulatory, or vigorous mobility tier (p. 751) -> Screen standing or assisted walking if nonambulatory, or observe gait for aid use, speed <1.0 m/s, step length <2x foot length, or asymmetry (p. 751)
-Normal ambulatory gait without abnormalities (p. 751)?
-yes: Challenge reserve (30-s single-foot stand, tandem walk, or >450-500 m in 6 min), then offer well-elder exercise or evaluate recent decline (p. 751)
-no: Assess barriers (severe dementia, irreversible loss, prolonged course, goals) to choose compensation (caregiver training, equipment, home adaptation) vs improvement (organ-system screen and rehabilitation) (p. 751, p. 752)
+Sort the patient: nonambulatory, ambulatory or vigorous -> If nonambulatory, screen standing and assisted walking. If ambulatory, look for a walking aid, a speed below 1.0 m/s, a step shorter than 2 foot lengths, or asymmetry
+Is the gait normal?
+yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then offer exercise for well elders, or look for the cause of a recent decline
+no: Look for barriers to improvement: severe dementia, an irreversible loss, a long course, or other goals. With barriers, compensate with caregiver training, equipment and home adaptation. Without them, screen the organ systems and start rehabilitation
 ```
 
 A **primary-care quick screen** targets three organ systems. Refer to a multidisciplinary mobility team when causes are unclear or multifactorial.
@@ -335,13 +337,15 @@ Match specific gait abnormalities to plausible causes before prescribing an orth
 
 | Region or pattern | Gait observation | Likely cause |
 | --- | --- | --- |
-| Ankle and foot | Foot slap at contact; foot drop/drag in swing | Weak ankle dorsiflexors; decreased proprioception |
-| Ankle and foot | Forefoot initial contact; simultaneous heel-toe lift | Leg-length discrepancy, plantar-flexion contracture, heel pain; fixed ankle, weak plantar flexors, forefoot pain |
+| Ankle and foot | Foot slap at contact, or foot drop and drag in swing | Weak ankle dorsiflexors. Foot slap also points to decreased proprioception. |
+| Ankle and foot | Forefoot strikes first, or heel and toe leave together | A first contact by the forefoot suggests leg-length discrepancy, plantar-flexion contracture or a painful heel. When heel and toe leave together, think of a fixed ankle, weak plantar flexors or a painful forefoot. |
 | Ankle and foot | Plantar-to-medial roll | Weak lateral stabilizers, varus knee |
-| Knee | Flexed at contact; hyperextension in stance | Knee pain, weak extensors, leg-length discrepancy, flexion contracture; weak knee extensors |
-| Hip | Steppage gait; circumduction | Foot drop compensation; weak hip flexors |
-| Hip | Contralateral pelvic drop; ipsilateral hip hiking; decreased late extension | Contralateral gluteus/abductor weakness; poor flexion or excess plantar flexion; hip flexion contracture |
-| Gait pattern | Initiation hesitation; wide stance; weaving; scissoring; high variability | Parkinson disease, frontal lobe disease, normal pressure hydrocephalus (NPH); cerebellar or neuropathy; vestibular; central nervous system (CNS) lesions (white matter hyperintensities, lacunar infarcts) |
+| Knee | Flexed at contact, or hyperextended in stance | A knee flexed at contact suggests pain, weak extensors, leg-length discrepancy or flexion contracture. Hyperextension suggests weak knee extensors. |
+| Hip | Steppage gait, or circumduction | Steppage compensates for foot drop. Circumduction suggests weak hip flexors. |
+| Hip | The pelvis drops on one side | The hip abductors (gluteus) are weak on the other side, in the standing leg |
+| Hip | The pelvis hikes up on the side of the swinging leg | Too little hip or knee flexion, or too much plantar flexion, of that leg |
+| Hip | The hip extends too little late in the step | Hip flexion contracture |
+| Gait pattern | Hesitation at the start, wide stance, weaving, scissoring or high variability | Hesitation suggests Parkinson disease, frontal lobe disease or normal pressure hydrocephalus (NPH). A wide stance suggests cerebellar disease or neuropathy. Weaving suggests a vestibular disorder. Scissoring and high variability suggest central nervous system (CNS) disease, such as white matter lesions or lacunar infarcts. |
 
 ### Sensory evaluation
 
@@ -377,7 +381,11 @@ Always pair pharmacotherapy with rehabilitation. In Parkinson disease, dopaminer
 
 Treat depression and foster group support to reduce avoidance. Balance, strength, Tai chi, or dance exercise may lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
 
-Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6). Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). Discharge requires community assessment within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
+Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6).
+
+Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2).
+
+Discharge requires community assessment within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
 
 ### Care for the immobile person
 
@@ -405,28 +413,34 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | TUG <10 s / <20 s / >30 s | Normal / able to move in the community / needs help (rise, walk 3 m, turn, return, sit) | 2025 |
 | SPPB 0–12 | Short Physical Performance Battery (SPPB: 4-m walk, 5 chair rises, 3 balance stances) grades sarcopenia | 2024 |
 | 30 s; <2 min | Bedside screen (NEJM 2021): 30-second chair stand, 4-stage balance, 4-m gait speed, each under 2 min | 2023 |
-| Gait <1.0 m/s | Predicts disability and death; >1.2 m/s desired; <0.6 slow, <0.4 very slow | — |
+| Gait speed under 1.0 m/s | It predicts disability and death. Over 1.2 m/s is desired, under 0.6 is slow and under 0.4 very slow. | — |
 | Gait <0.8 m/s; TUG >15 s | Fall-risk cutoffs (World Falls Guidelines 2022) | — |
-| 0.1 m/s in 1 yr | Decline doubles 5-year mortality; gain cuts 8-year mortality 40% | — |
-| SPPB <10 / ≤8 | Disability risk / low performance (sarcopenia severity, EWGSOP2); meaningful change 0.5 small, 1.0 substantial | — |
+| 0.1 m/s in 1 year | A decline of this size doubles 5-year mortality, and a gain cuts 8-year mortality by 40%. | — |
+| SPPB under 10 | A score under 10 means disability risk. A score of 8 or less is low performance, a mark of severe sarcopenia in EWGSOP2. | — |
 | 6-min walk ≥300 m | Community ambulation (>450–500 m tests vigorous reserve); meaningful change 20 / 50 m | — |
 | 400 m: +1 min | Each extra minute on the long-distance corridor walk: 52% higher rate of mobility disability | — |
 | 1.0 m/s = 360 m | Normal speed, 2.7 metabolic equivalents (METs); 0.67 m/s self-care (<2 METs) up to 1.3 m/s stairs (3.5 METs) | — |
 | Barthel 0–100 | Basic (not instrumental) activities of daily living; minimal clinically important difference 9.8 | — |
 | FIM <75 / Barthel <16 | Israel: post-stroke or neurologic patient goes to inpatient rehabilitation (Functional Independence Measure; Ministry of Health Circular 4/2009) | — |
 | FES >80 | Falls Efficacy Scale: higher = more fear; FES-International high concern 28–64 | — |
-| ABC 0–100 / mGES 10–100 | Activities-specific Balance Confidence and Modified Gait Efficacy Scale: higher = better | — |
-| 1%–5% / day | Muscle strength that can be lost on enforced bed rest | — |
-| ≥14 days (ortho). ≥25 days (neuro). 2 / 5 working days | Israel: community assessment within 2 working days of discharge, plan and setting within 5 working days of the referral. Minimum inpatient orthopedic rehabilitation is ≥14 days. Minimum inpatient neurologic rehabilitation is ≥25 days | — |
+| ABC 0–100 and mGES 10–100 | On the Activities-specific Balance Confidence scale and the Modified Gait Efficacy Scale, a higher score is better. | — |
+| 1% to 5% a day | Muscle strength that can be lost on enforced bed rest. | — |
+| Minimum stays and time limits | Israel: inpatient orthopedic rehabilitation lasts at least 14 days. Inpatient neurologic rehabilitation lasts at least 25 days. After discharge, community assessment is due within 2 working days, and plan and setting within 5 working days of the referral. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a>; Israeli MoH Circular 4/2009</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Israeli context
 
-**זכאות לשיקום גריאטרי ומדדי תפקוד (חוזר מינהל הרפואה 4/2009 — "אמות מידה למתן טיפול שיקומי לקשישים").** האחריות למתן שיקום תפקודי לקשישים בישראל מעוגנת בחוק ביטוח בריאות ממלכתי (תשנ"ד-1994) וחלה על קופות החולים (סעיף 4.1). החוזר כולל התוויה מפורשת ל**שיקום עקב ירידה תפקודית (Deconditioning)** בכושר ההליכה ובעצמאות במעברים ובקימה לאחר ריתוק ממושך למיטה, מחלה חריפה או אשפוז (סעיף 5.1.4), לצד שיקום אורתופדי ונוירולוגי.
+**זכאות לשיקום גריאטרי ומדדי תפקוד (חוזר מינהל הרפואה 4/2009 — "אמות מידה למתן טיפול שיקומי לקשישים").** האחריות למתן שיקום תפקודי לקשישים בישראל מעוגנת בחוק ביטוח בריאות ממלכתי (תשנ"ד-1994) וחלה על קופות החולים (סעיף 4.1).
 
-**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2). נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2). מטופל המופנה מבית חולים לשיקום בקהילה זכאי להערכה תוך **2 ימי עבודה** מהשחרור ולהתאמת תכנית ומסגרת שיקומית לא יאוחר מ-**5 ימי עבודה** ממועד ההפניה (סעיף 10.3).
+החוזר כולל התוויה מפורשת ל**שיקום עקב ירידה תפקודית (Deconditioning)** בכושר ההליכה ובעצמאות במעברים ובקימה לאחר ריתוק ממושך למיטה, מחלה חריפה או אשפוז (סעיף 5.1.4), לצד שיקום אורתופדי ונוירולוגי.
+
+**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
+
+נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2).
+
+מטופל המופנה מבית חולים לשיקום בקהילה זכאי להערכה תוך **2 ימי עבודה** מהשחרור ולהתאמת תכנית ומסגרת שיקומית לא יאוחר מ-**5 ימי עבודה** ממועד ההפניה (סעיף 10.3).
 
 ## Test yourself
 

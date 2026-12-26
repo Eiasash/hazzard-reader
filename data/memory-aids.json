@@ -2621,15 +2621,15 @@
     "15s": [
       {
         "title": "Geriatric ED model",
-        "mnemonic": "People beat plaster: aisle lights cut falls, skylights cut delirium.",
+        "mnemonic": "Teaching the staff does more than rebuilding the ward.",
         "page": "207–209",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric continuing education, matched staffing, and syndrome protocols outweigh remodeling; generic device talks or age-neutral catheter rules alone do not necessarily count as geriatric.",
+              "Training in geriatric care, the right staff and protocols that fit local resources matter more than the building.",
               "Geriatric Emergency Department Accreditation (GEDA) requires hospital-wide quality improvement; the geriatric model adds seven psychosocial domains to rapid single-complaint emergency care.",
-              "Non-skid floors, handrails, aisle lighting, and commodes aim to reduce fall risk; soundproof curtains, large clocks, signs, and diurnal skylights aim to curb delirium risk."
+              "Non-skid floors, handrails, aisle lighting and commodes aim to prevent falls. Soundproof curtains, large clocks, signs and skylights that show day and night aim to prevent delirium."
             ]
           }
         ],
@@ -2645,14 +2645,14 @@
       },
       {
         "title": "ED delirium overview",
-        "mnemonic": "Hypoactive hides, hyperactive hollers; missed delirium boomerangs back.",
+        "mnemonic": "Hypoactive delirium is quiet, so it is missed.",
         "page": "209–212",
         "groups": [
           {
             "title": "",
             "items": [
-              "Between 6% and 38% of emergency department (ED) adults over 65 present with or develop delirium; hypoactive predominates yet is missed far more.",
-              "Vulnerabilities include male sex, dementia, immobility, sensory loss, and psychoactive drugs; ED delirium associates with longer stays, decline, depression, and returns if untreated.",
+              "Between 6% and 38% of adults over 65 in the emergency department (ED) have delirium on arrival or develop it there. The hypoactive form is more common than the hyperactive form, but it is recognized far less often.",
+              "Male sex, dementia, immobility, sensory loss and psychoactive drugs make a patient vulnerable. ED delirium goes with longer stays, decline and depression, and a patient sent home untreated comes back.",
               "Clinical judgment misses cases, unfamiliar inpatient scales hinder handoffs, and antipsychotics are kept for significant distress or risk of harm after de-escalation fails (American Psychiatric Association 2025, not the book)."
             ]
           }
@@ -2669,15 +2669,15 @@
       },
       {
         "title": "ED delirium screening",
-        "mnemonic": "4AT puts fours on the ends; sedation splits light from drowsy at ten.",
+        "mnemonic": "In the 4AT, clearly abnormal alertness alone scores 4. Drowsy means eye contact for over 10 seconds.",
         "page": "210–211",
         "groups": [
           {
             "title": "",
             "items": [
-              "4 'A's Test (4AT): Alertness and Acute change score 4, orientation and attention up to 2; ≥4 possible delirium, 1–3 possible cognitive impairment.",
+              "In the 4 'A's Test (4AT), abnormal alertness scores 4, and so does an acute change. Orientation and attention score up to 2 each. A total of 4 or more means possible delirium, and 1 to 3 means possible cognitive impairment.",
               "Delirium Triage Screen rules out; brief Confusion Assessment Method (bCAM) requires acute fluctuation (collateral history) plus inattention, then abnormal arousal or disorganized thinking.",
-              "Richmond Agitation-Sedation Scale (RASS) spans −5 to +4; −1 drowsy holds eye contact ≥10 seconds, −2 light sedation <10 seconds."
+              "On the Richmond Agitation-Sedation Scale (RASS), a drowsy patient (–1) keeps eye contact for more than 10 seconds. In light sedation (–2) it lasts less than 10 seconds."
             ]
           }
         ],
@@ -2698,15 +2698,15 @@
       },
       {
         "title": "AMT4 orientation items",
-        "mnemonic": "Age, Birth, Building, Year, never Name; ask the partner when degrees hide decline.",
+        "mnemonic": "AMT4 asks age, date of birth, place, and current year, not the name.",
         "page": "211–214",
         "groups": [
           {
             "title": "",
             "items": [
               "Abbreviated Mental Test-4 (AMT4) asks age, birthday, place, and year—never name; used in 4AT, dementia, and abuse screens, not depression.",
-              "Excluding delirium, roughly 31% of ED patients over 65 show dementia concern; caregiver Alzheimer's Disease-8 (cAD8 ≥2) avoids education bias unlike AMT4 and Ottawa 3DY.",
-              "Positive screens are not diagnostic and probably do not warrant reflexive admission; adapt discharge instructions, medication review, and outpatient follow-up."
+              "When delirium is excluded, about 31% of ED patients over 65 still give concern for dementia. On the caregiver's questionnaire, a score of 2 or more means a high risk of dementia. This questionnaire, the caregiver Alzheimer's Disease-8 (cAD8), works at every level of education, while the AMT4 and the Ottawa 3DY often miss dementia in highly educated people.",
+              "A positive screen is not a diagnosis, and it probably does not call for an automatic admission. Check that the patient understands the discharge instructions, the drugs and the follow-up."
             ]
           }
         ],
@@ -2732,14 +2732,14 @@
       },
       {
         "title": "ED elder abuse screening",
-        "mnemonic": "Silent behind fear: Senior Aid inspects whenever confidence shakes.",
+        "mnemonic": "Elder abuse is a hidden epidemic, usually unrecognized.",
         "page": "213–214",
         "groups": [
           {
             "title": "",
             "items": [
               "Elder abuse is often hidden and underreported due to fear of retribution; interview privately and coordinate multidisciplinary teams.",
-              "Senior Aid checks Abbreviated Mental Test-4, asks 6 questions covering 6 months, and requires physical exam if reporting confidence is absent or uncertain.",
+              "After a short memory test, the Senior Aid tool asks 6 questions about the last 6 months. If you are not confident that the patient can report abuse, do the physical examination.",
               "Israeli rules mandate prompt welfare or police reporting, at least 24-hour admission when needed for harm, and welfare-consulted discharge despite guardian refusal."
             ]
           }
@@ -2756,14 +2756,14 @@
       },
       {
         "title": "ED falls prevention",
-        "mnemonic": "Therapy plus pharmacy beats deprescribing alone; stiff necks bruise the center.",
+        "mnemonic": "A visit that added physical therapy and pharmacy cut fall revisits.",
         "page": "213–216",
         "groups": [
           {
             "title": "",
             "items": [
-              "Adults >65 are 25% of trauma admissions; a third community elders (50% >80) fall yearly; 36–50% refall, revisit, or die within 1 year.",
-              "The STRIDE primary-care trial and an ED deprescribing trial failed to cut injurious falls or 1-year falls; one emergency department (ED) physical therapy plus pharmacy trial cut 6-month fall and all-cause revisits.",
+              "Adults over 65 make up one-fourth of trauma admissions. A third of community elders fall each year, rising to 50% over age 80. Yet 36% to 50% of them fall again, return to the ED, or die within 1 year of the first fall.",
+              "The STRIDE trial in primary care did not prevent the first injurious fall. An ED trial that cut risky drugs did not reduce falls at 1 year. Another ED program, with physical therapy and pharmacy, did cut return visits at 6 months, both for falls and overall.",
               "Degenerative cervical stenosis with hyperextension causes central cord syndrome, not anterior cord syndrome; anticoagulants, osteoporosis, and brain atrophy amplify ground-level fall injuries."
             ]
           }
@@ -2774,15 +2774,15 @@
       },
       {
         "title": "ED frailty and meds",
-        "mnemonic": "Vulnerability flops, Frailty spots thirty days; EQUiPPED trims pills, observation stands in for admission.",
+        "mnemonic": "The Clinical Frailty Scale appears to predict 30-day death. Observation can be an option to admission.",
         "page": "214, 217–219",
         "groups": [
           {
             "title": "",
             "items": [
-              "Generic vulnerability screens fail to separate high- or low-risk subsets; Clinical Frailty Scale (≥5 in one cohort) appears to predict 30-day mortality.",
-              "Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED) combines education, feedback, and decision support to cut risky prescribing.",
-              "Observation units give time for treatment response, tests, and transitions as an option to admission; in observational studies, transitional nurses cut admissions but raised 72-hour returns."
+              "General vulnerability screens do not separate high risk from low risk. The Clinical Frailty Scale appears to predict death within 30 days.",
+              "The EQUiPPED program (Enhancing Quality of Provider Practices for Older Adults in the Emergency Department) makes prescribing safer by education, feedback and computer decision support.",
+              "An observation unit can replace an admission, because it gives time to see the response to treatment, to finish tests and to plan the transition. In two observational studies, transitional care nurses cut admissions but raised return visits within 72 hours."
             ]
           }
         ],
@@ -8735,14 +8735,14 @@
     "45s": [
       {
         "title": "Syncope pathophysiology",
-        "mnemonic": "Syncope paradox: resting sympathetic drive Surges while standing response Shrinks.",
+        "mnemonic": "Sympathetic drive rises with age, yet heart and vessels answer less.",
         "page": "665–668",
         "groups": [
           {
             "title": "",
             "items": [
-              "Syncope is transient cerebral hypoperfusion with spontaneous recovery (often lacking prodrome or recall in older adults), and standing pools 500 to 1,000 milliliters while blunted baroreflex and beta-adrenergic signaling make postural heart rate unreliable for hypovolemia.",
-              "Hypertension paradox: chronic hypertension shifts cerebral autoregulation upward, so sudden drops within normal pressures can cause ischemia, yet chronic treatment may lower orthostatic hypotension risk."
+              "Syncope is a brief loss of consciousness from low brain blood flow, with full, spontaneous recovery. Older adults often have no warning and no memory of it. Standing pools 500 to 1,000 milliliters of blood in the legs and gut. The older heart answers sympathetic drive less, because beta-receptor signaling is faulty. A postural rise in heart rate therefore does not reliably show low volume.",
+              "In long-standing hypertension the autoregulation of the brain is set to a higher pressure, so even a modest fall can cause ischemic symptoms. Even so, long-term treatment of hypertension may lower the risk of orthostatic hypotension."
             ]
           }
         ],
@@ -8758,16 +8758,16 @@
       },
       {
         "title": "Reflex and orthostatic syncope",
-        "mnemonic": "Stand, Supper, and Shirt-collar: standing drops systolic or diastolic, supper pools the gut, neck squeeze stalls the sinus.",
+        "mnemonic": "Supper pools blood in the gut. A tight collar can press the carotid sinus.",
         "page": "667–669",
         "groups": [
           {
             "title": "",
             "items": [
-              "Alpha-1 blockers such as terazosin or tamsulosin on age-blunted baroreflexes can precipitate orthostatic syncope; alpha- plus beta-blockade is especially dangerous.",
-              "Exam (2024, 2026): postprandial hypotension stems from splanchnic pooling with failure to raise sympathetic activity, heart rate, and vascular resistance; standing is not needed for the diagnosis.",
-              "Exam (2023): post-event muscle soreness and prolonged confusion favour seizure; syncope jerks never last more than 15 seconds (Harrison 22e, Table 436-7).",
-              "Exam (2022): syncope on ibuprofen with blood urea nitrogen high out of proportion to creatinine suggests upper gastrointestinal bleeding; examine the rectum for melena."
+              "An alpha blocker such as terazosin or tamsulosin can bring on orthostatic syncope, because the baroreflex of an older patient is already weak. Together with a beta-blocker it is especially dangerous.",
+              "After a meal, blood pools in the gut, and sympathetic activity, heart rate and vascular resistance do not rise to meet it. The patient does not have to stand up for the diagnosis.",
+              "Sore muscles after the event and a long confusion point to a seizure. In syncope the jerks never last more than 15 seconds.",
+              "A patient on ibuprofen who faints, with a blood urea nitrogen that is high out of proportion to the creatinine, may be bleeding from the upper gut. Look for melena with a rectal examination."
             ]
           }
         ],
@@ -8798,13 +8798,13 @@
       },
       {
         "title": "Syncope evaluation and admission",
-        "mnemonic": "Standing cuff beats Holter; slow pulse, long QT, or acute bleed stays in.",
+        "mnemonic": "Postural pressure is the highest-yield test. Admit for a long QT or a very slow rhythm.",
         "page": "669–673",
         "groups": [
           {
             "title": "",
             "items": [
-              "Favour an early implantable loop recorder over a 24-hour Holter in unexplained syncope, and measure postural blood pressure during the activities that preceded the event.",
+              "In unexplained syncope, choose an implantable loop recorder early because it finds the cause more often. The 24-hour Holter has a low yield. Measure the postural blood pressure during the activities that came before the event.",
               "Exam (2021): amiodarone, levofloxacin, and escitalopram prolong the QT interval; rivaroxaban does not."
             ]
           }
@@ -8826,13 +8826,13 @@
       },
       {
         "title": "Vestibular dizziness subtypes",
-        "mnemonic": "Brief spin is positional; Ménière muffles Lows; acoustic steals Highs and the corneal blink.",
+        "mnemonic": "Ménière disease takes low tones, and acoustic neuroma takes high tones.",
         "page": "670, 673–674",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2021): Ménière disease brings low-frequency hearing loss, recurrent vestibulopathy spares hearing, and acoustic neuroma causes often-unilateral high-frequency loss and may abolish the corneal reflex.",
+              "Ménière disease takes the low frequencies, and acoustic neuroma the high ones, often unilaterally. In recurrent vestibulopathy the hearing stays normal. Acoustic neuroma may abolish the corneal reflex.",
               "Reserve the Head Impulse, Nystagmus, and Test of Skew exam for acute continuous vertigo with spontaneous nystagmus, and obtain magnetic resonance imaging because it is more sensitive than computed tomography for posterior strokes (HINTS: current guidance)."
             ]
           }
@@ -8849,13 +8849,13 @@
       },
       {
         "title": "Syncope and dizziness management",
-        "mnemonic": "Stop culprits first, suppressants stall adaptation — rehab and Epley set balance free.",
+        "mnemonic": "Stopping the culprit drug is often all it needs. Long-term suppressants prolong the dizziness.",
         "page": "675–676",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam (2024): first review and reduce culprit drugs; head-up sleeping at 30 to 45 degrees (cautiously in frailty) helps orthostatic hypotension; reserve drugs for severe orthostatic or postprandial hypotension.",
+              "First review the drugs and stop the culprit. Sleeping with the head raised by 30 to 45 degrees helps in orthostatic hypotension. Be careful with it in frail patients. Keep drugs for severe orthostatic or postprandial hypotension.",
               "Replace walking bifocals with separate glasses, avoid prolonged vestibular suppressants, and use supervised vestibular rehabilitation and Epley repositioning (no postural restriction afterwards in current practice)."
             ]
           }
@@ -9841,7 +9841,7 @@
     "50s": [
       {
         "title": "Disablement framework and mobility tiers",
-        "mnemonic": "NAVigate Three Tiers: Nonambulatory Transfers, Ambulatory Walks, Vigorous Holds Reserve.",
+        "mnemonic": "Three tiers: those who transfer, those who walk, and those with reserve.",
         "page": "741–742",
         "groups": [
           {
@@ -9857,14 +9857,14 @@
       },
       {
         "title": "Self-report and clinician-rated mobility tools",
-        "mnemonic": "Self-Report Tracks Weeks, Observation Serves Dementia, Performance Gauges Clinic Capability (Not Home).",
+        "mnemonic": "Self-report follows weeks of change. Timed tests show the clinic, not home.",
         "page": "742–745",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2024: SPPB grades sarcopenia; Barthel scores basic, not instrumental, daily activities; FIM scores rehabilitation disability, not fall risk; TUG measures mobility, not basic activities (pp. 735, 743–744).",
-              "Earliest warning: ask whether they changed how they walk 800 m or climb stairs (preclinical limitation) (p. 743)."
+              "The Barthel index scores basic daily activities, not instrumental ones. The FIM scores disability in rehabilitation, not the risk of falls. The TUG measures mobility, not basic daily activities.",
+              "The earliest warning is a change in the way the patient walks a distance or climbs stairs, so ask about it."
             ]
           }
         ],
@@ -9880,15 +9880,15 @@
       },
       {
         "title": "Performance-based mobility tests and cutoffs",
-        "mnemonic": "TUG Ticks: <10 Normal, <20 Community, >30 Help; SPPB <10 Flags Disability Risk (≤8 Low Performance).",
+        "mnemonic": "TUG under 10 seconds is normal, over 30 needs help. SPPB under 10 flags disability.",
         "page": "743–744, 746, 750",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2025: a 25-s TUG flags mobility disability; 300 m in 2 minutes, 400 m in 6 minutes and SPPB 12 are all good results (pp. 743–744).",
-              "Direction trap: longer time is worse; longer distance and a higher SPPB are better.",
-              "Record the protocol (rolling or standing start, distance, instructions); a changed protocol fakes change (p. 744)."
+              "A TUG of 25 seconds points to a mobility disability.",
+              "In a timed test, a longer time is worse. For a walking distance or the SPPB, more is better.",
+              "Write down how the test was done: a rolling or a standing start, the distance and the instructions. If the protocol changes, the result can seem to change too."
             ]
           }
         ],
@@ -9904,14 +9904,14 @@
       },
       {
         "title": "Bedside mobility screen and psychological scales",
-        "mnemonic": "Rise, Balance, Stroll at the bedside; FES = Fear (higher is worse), confidence scales climb (higher is better).",
+        "mnemonic": "A higher fear score is worse. A higher confidence score is better.",
         "page": "744–745",
         "groups": [
           {
             "title": "",
             "items": [
               "Exam 2023 (picture): arms crossed, repeated stands for 30 seconds = 30-second chair stand test (bedside screen, NEJM 2021); one rise then a 3-m walk and turn = TUG.",
-              "Fear of falling can worsen disability even with intact strength; one yes/no question screens it (p. 745)."
+              "Fear of falling can make disability worse even when strength is intact. One yes-or-no question is enough to screen for it."
             ]
           }
         ],
@@ -9927,7 +9927,7 @@
       },
       {
         "title": "Mobility epidemiology, prognosis, and bed-rest harm",
-        "mnemonic": "Walk slower, live shorter; lie still, lose strength.",
+        "mnemonic": "Slow walkers die earlier. Bed rest takes strength away.",
         "page": "745–746",
         "groups": [
           {
@@ -9935,7 +9935,7 @@
             "items": [
               "Indoor dependence: 5% at 65–74, 30% at ≥85, about 80% in institutions (pp. 745–746).",
               "Slow or abnormal gait can precede cognitive decline, especially vascular dementia (p. 746).",
-              "Poor performance doubled 4-year hospitalization in nondisabled older adults: dementia, pressure ulcer, fracture, pneumonia, dehydration (p. 746)."
+              "In older adults without disability, poor performance doubled the hospital admissions over 4 years, independent of their health at the start. Most of these were for dementia, pressure ulcers, fractures, pneumonia and dehydration."
             ]
           }
         ],
@@ -9944,14 +9944,14 @@
       },
       {
         "title": "Aging gait biomechanics and energy cost",
-        "mnemonic": "Ankle Initiates, Hip Flexes to Compensate, Feet Flare Out — Aging Trades Speed for Double Support.",
+        "mnemonic": "With age the hip flexes more to compensate. Double support gets longer.",
         "page": "747–748, 750",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2023: longer double support is normal aging; the traps are internal foot rotation and knee compensation (aging uses hip flexion and external rotation) (p. 747).",
-              "Bedside eyeball: about two shoe-lengths per step; an irregularly irregular gait (variability) predicts falls, unlike a regular limp (pp. 747, 750)."
+              "Longer double support is normal aging. The ankle pushes off with less power, so the hip flexes more to make up for it. The foot turns outward, not inward.",
+              "A normal step is about two shoe lengths long. A gait whose steps keep changing without any pattern predicts falls, unlike a regular limp."
             ]
           }
         ],
@@ -9967,13 +9967,13 @@
       },
       {
         "title": "Biomedical reserve and biopsychosocial fit",
-        "mnemonic": "Sensory → Central → Effector Chain; Challenge Reserve With Dual Tasks, Never Over-Help Into Disuse.",
+        "mnemonic": "Test the reserve with obstacles. Too much help breeds disuse.",
         "page": "748–750",
         "groups": [
           {
             "title": "",
             "items": [
-              "Reserve hides losses: normal in the corridor, falling on ice at night; test with walk-and-talk, obstacles or gait variability (p. 749).",
+              "Reserve hides losses. A patient can look normal in the corridor and fall on ice at night, so test while the patient walks and talks, or with obstacles.",
               "Trap: a power lift chair for someone with strong legs can start muscle loss (p. 750)."
             ]
           }
@@ -9983,15 +9983,15 @@
       },
       {
         "title": "Clinical mobility triage and biomechanical differential",
-        "mnemonic": "Foot Drop = Dorsiflexors, Pelvic Drop = Opposite Abductors; Improve vs Compensate by Barriers.",
+        "mnemonic": "Foot drop means weak dorsiflexors. Pelvic drop means weak abductors opposite.",
         "page": "751–755",
         "groups": [
           {
             "title": "",
             "items": [
-              "Abnormal gait at a glance: walking aid, speed <1.0 m/s, step shorter than 2 foot lengths, or asymmetry (p. 751).",
+              "A gait is abnormal when the patient needs a walking aid, walks slower than 1.0 m/s, takes steps shorter than 2 foot lengths, or walks asymmetrically.",
               "Severe dementia or irreversible paralysis favors compensation (care level, caregiver training, equipment, home adaptation) over improvement (p. 751).",
-              "Hesitation: Parkinson, frontal disease or normal pressure hydrocephalus; wide base: cerebellum or neuropathy; weaving: vestibular (p. 753)."
+              "Hesitation points to Parkinson disease, frontal disease or normal pressure hydrocephalus. A wide base points to the cerebellum or a neuropathy, and weaving points to the vestibular system."
             ]
           }
         ],
@@ -10000,13 +10000,13 @@
       },
       {
         "title": "Mobility rehabilitation and care of the immobile patient",
-        "mnemonic": "Haptic Light Touch Steadies Sway; Pair Pills With Rehab; Bed Rest Almost Never Indicated.",
+        "mnemonic": "A light touch steadies sway. Bed rest is almost never indicated.",
         "page": "755–756",
         "groups": [
           {
             "title": "",
             "items": [
-              "Parkinson trap: medication speeds gait but not balance, so injurious falls can rise without rehabilitation (p. 755).",
+              "In Parkinson disease, drugs speed up the gait but do not improve the balance, so without rehabilitation injurious falls can rise.",
               "Avoid multifocal lenses while walking (p. 754).",
               "Israel: rehabilitation for deconditioning after bed rest, acute illness or admission is a listed indication (Ministry of Health Circular 4/2009, section 5.1.4)."
             ]
@@ -10329,9 +10329,9 @@
           {
             "title": "",
             "items": [
-              "Age is top osteoarthritis (OA) risk: one in two lifetime symptomatic knee risk, and twenty percent excess mortality with hip or knee OA.",
-              "Obesity raises knee, hand, and foot OA (hip data inconsistent); dropping from obese to normal weight cuts estimated knee incidence 21% men, 33% women.",
-              "Injury, varus alignment, and weak quadriceps promote knee OA, whereas recreational walking or jogging seem safe; 90 genetic loci each have small effects."
+              "Age is the strongest risk factor for osteoarthritis (OA). Over a lifetime, 1 in 2 people get symptomatic knee OA. OA of the hip or knee goes with a 20% higher mortality, partly because these people move less.",
+              "Obesity raises the risk of OA in the knee, and also in the hand and foot, while the data for the hip are less consistent. Losing weight from obese to normal would cut new knee OA by an estimated 21% in men and 33% in women.",
+              "Joint injury, varus (bow-legged) alignment and a weak quadriceps promote knee OA, but walking or jogging for pleasure does not seem to. Genes matter too: 90 sites are known, each with a small effect."
             ]
           }
         ],
@@ -10347,15 +10347,15 @@
       },
       {
         "title": "OA classification and pathophysiology",
-        "mnemonic": "Osteoarthritis is Failed Repair, Not Plain Wear.",
+        "mnemonic": "Osteoarthritis is failed repair of joint damage, not simple wear.",
         "page": "780–781",
         "groups": [
           {
             "title": "",
             "items": [
-              "Primary osteoarthritis (OA) includes nodal hand disease in middle-aged women and erosive finger OA; secondary causes include trauma, crystals, hemochromatosis, and hyperparathyroidism.",
-              "Study classification criteria (not diagnostic) use symptomatic primary disease, age over fifty, morning stiffness under thirty minutes, osteophytes, and negative rheumatoid factor.",
-              "Failed repair raises matrix metalloproteinases and catabolic interleukin-1 while anabolic growth factors fall, causing cartilage loss, synovial hypertrophy, dense subchondral bone, and osteophytes."
+              "Primary osteoarthritis (OA) includes nodal hand OA, which is common in middle-aged women with a family history, and erosive OA of the fingers. Secondary OA follows another disease, such as trauma, crystals, hemochromatosis or hyperparathyroidism.",
+              "The classification criteria are for studies, not for diagnosis, and they leave out secondary OA. They use age over 50, morning stiffness under 30 minutes, osteophytes and normal inflammatory tests.",
+              "When repair fails, the enzymes that digest cartilage, the matrix metalloproteinases, take over. Interleukin-1 rises as well, while the growth factors that build cartilage fall. Cartilage is lost, the bone under it becomes denser, the synovium thickens and osteophytes form."
             ]
           }
         ],
@@ -10365,15 +10365,15 @@
       },
       {
         "title": "OA clinical exam",
-        "mnemonic": "Gel in thirty, cool not hot; over an hour means it's not.",
+        "mnemonic": "Osteoarthritis stiffness usually clears within 30 minutes. More than an hour points to inflammation.",
         "page": "781–782",
         "groups": [
           {
             "title": "",
             "items": [
-              "Osteoarthritis (OA) worsens with use, eases at rest, and resolves stiffness within thirty minutes; stiffness over one hour or activity relief flags inflammation.",
-              "Hands show distal (Heberden) and proximal (Bouchard) interphalangeal nodes and squared thumb base; knees form Baker cysts; hips limit internal rotation with antalgic gait.",
-              "Foot osteoarthritis most often hits the first metatarsophalangeal joint; cervical disease can cause arm radiculopathy, while lumbar stenosis eases leaning forward, worsens bending backward."
+              "The pain of osteoarthritis (OA) gets worse with use and better with rest. Stiffness for more than an hour, or pain that improves with activity, suggests an inflammatory arthritis instead.",
+              "In the hand, look for Heberden nodes (distal finger joints) and Bouchard nodes (proximal finger joints), and for a squared thumb base. A knee with OA can form a Baker cyst. In the hip, internal rotation is limited early, and the gait becomes antalgic.",
+              "In the foot, the joint at the base of the big toe is hit most often. OA of the neck can send pain down the arm. Lumbar stenosis eases when the patient leans forward and gets worse when the patient bends backward."
             ]
           }
         ],
@@ -10389,15 +10389,15 @@
       },
       {
         "title": "OA imaging and labs",
-        "mnemonic": "Diagnose by exam: past two knuckles or two thousand cells, look beyond osteoarthritis.",
+        "mnemonic": "Pain in more than two finger-base knuckles is not plain osteoarthritis.",
         "page": "782–784",
         "groups": [
           {
             "title": "",
             "items": [
-              "Usually diagnose osteoarthritis (OA) clinically after excluding mimics and bursitis; radiographs are optional (joint-space narrowing, osteophytes, sclerosis, cysts), and magnetic resonance imaging is unneeded.",
-              "Over two metacarpophalangeal joints points away from OA; erosive OA shows gull-wing erosions, and computed tomography best shows spinal foraminal narrowing.",
-              "Skip routine inflammatory or autoimmune blood panels unless suspected; OA synovial fluid often has under 2,000 white blood cells per cubic millimeter and zero crystals."
+              "Osteoarthritis (OA) is usually a clinical diagnosis, once other arthritis, referred pain and bursitis are excluded. An X-ray can show a narrowed joint space, osteophytes, sclerosis and cysts, but it is not needed for the diagnosis, and neither is an MRI.",
+              "When more than two metacarpophalangeal joints are involved, think of another arthritis. Erosive OA shows the \"gull-wing\" deformity on an X-ray of the hand. Narrowing of the spinal foramina is seen best on computed tomography (CT).",
+              "Do not order inflammatory or autoimmune blood tests routinely, only when the picture suggests such a disease. The joint fluid in OA often has fewer than 2000 white cells/mm3, and it has no crystals."
             ]
           }
         ],
@@ -10418,15 +10418,15 @@
       },
       {
         "title": "Nonpharmacologic OA care",
-        "mnemonic": "Cane is Contralateral; TENS is Turned Off.",
+        "mnemonic": "The cane goes in the hand opposite the bad knee or hip.",
         "page": "784–787",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aerobic and resistance exercise equally aid knee and hip osteoarthritis (OA), plus tai chi; if overweight, target over 5% weight loss within 20 weeks.",
-              "Hold a cane contralaterally at roughly greater trochanter height with 15–20 degrees elbow bend; tibiofemoral braces and thumb-base orthoses help, and rocker soles offload the big-toe joint.",
-              "Limit heat or cold to twenty minutes for hand, knee, and hip; guidelines advise against wedged insoles and transcutaneous electrical nerve stimulation (TENS)."
+              "Aerobic exercise and strength training help osteoarthritis (OA) of the knee and hip equally well, and tai chi helps too. An overweight patient should aim to lose more than 5% of body weight within 20 weeks.",
+              "The cane goes in the hand opposite the bad joint. It reaches about the greater trochanter, so that the elbow bends 15 to 20 degrees. A tibiofemoral brace helps an unstable knee, an orthosis helps the thumb base, and a rocker sole takes pressure off the big-toe joint.",
+              "Limit heat or cold to 20 minutes at a time. Wedged insoles have shown no clear benefit, and the guideline advises against transcutaneous electrical nerve stimulation (TENS)."
             ]
           }
         ],
@@ -10447,15 +10447,15 @@
       },
       {
         "title": "Pharmacologic OA therapies",
-        "mnemonic": "Topical skips the hip; stomach shields skip kidney and heart.",
+        "mnemonic": "Topical drugs do not reach the hip. A stomach pill protects only the stomach.",
         "page": "785–789",
         "groups": [
           {
             "title": "",
             "items": [
-              "Topical nonsteroidal anti-inflammatory drugs (NSAIDs) lead for hand, knee, and foot osteoarthritis (OA), skipping deep hips; acetaminophen adds little benefit. Chapter 52 uses 3 g/day for OA. The general adult ceiling across products is 4 g/day, with lower limits for liver disease or alcohol use.",
-              "Oral NSAIDs are first-line pills; gastroprotection cuts stomach bleeding only, leaving heart and kidney risk (avoid systemic NSAIDs if estimated glomerular filtration rate <30 mL/min/1.73 m²).",
-              "Duloxetine helps moderately; tramadol risks mortality; joint steroids typically last up to 2 months (≤3 per 6 months), unlike unbacked glucosamine or hyaluronic acid.",
+              "Start with a topical nonsteroidal anti-inflammatory drug (NSAID) in osteoarthritis (OA) of the hand and knee, and also of the foot, but not of the hip, because that joint lies too deep. Acetaminophen adds little. Chapter 52 uses 3 g/day for OA. The general adult ceiling across products is 4 g/day, with lower limits for liver disease or alcohol use.",
+              "If that is not enough, an oral NSAID comes first among the pills. A proton pump inhibitor lowers only the stomach risk, so the risk to the kidney and the heart remains. Avoid NSAIDs when the estimated glomerular filtration rate is below 30.",
+              "Duloxetine has moderate efficacy, and tramadol is linked with a higher mortality. A steroid injection into the joint works for up to 2 months. Do not give more than three in 6 months. Glucosamine is no better than placebo, and hyaluronic acid has shown no clear benefit.",
               "Trap: diclofenac gel is not for anyone who has ever had an allergic reaction to another pain reliever. Tramadol should be avoided in patients with a history of seizures."
             ]
           }
@@ -10482,15 +10482,15 @@
       },
       {
         "title": "OA surgery and prevention",
-        "mnemonic": "Scope is sham; Thumb takes trapeziectomy; Pointer and tips fuse.",
+        "mnemonic": "Knee arthroscopy is no better than placebo. The thumb base gets trapeziectomy.",
         "page": "789–790",
         "groups": [
           {
             "title": "",
             "items": [
-              "Arthroscopy mostly equals placebo; varus tibial osteotomy fails ~25% at 10 years, while unicompartmental arthroplasty heals faster than total replacement yet revises more.",
-              "Total replacement usually peaks at 3–6 months, plateaus at 9–12, and implants typically last 15+ years (20%–30% unsatisfied); age, obesity, or comorbidities alone should not bar surgery.",
-              "Trapeziectomy treats thumb base; silicone treats proximal interphalangeal joints except fused second and distal; prevention targets include normal weight and at least 150 moderate weekly minutes."
+              "In most studies arthroscopic debridement of the knee is no better than placebo. A tibial osteotomy suits a bow-legged knee when the other knee is healthy. It can delay a joint replacement, although about 25% fail within 10 years. After a partial (unicompartmental) knee replacement the patient recovers faster than after a total replacement, but the new joint lasts less long and needs revision more often.",
+              "After a joint replacement most of the gain comes in 3 to 6 months, and it levels off after 9 to 12 months. The implant typically lasts 15 years or more. Even so, 20% to 30% of patients are not satisfied. Age, obesity or other diseases alone should not rule out surgery.",
+              "Trapeziectomy is the operation for the thumb base. A silicone implant is used in the proximal finger joints, except in the second finger, where the joint is fused, as are the distal joints. To prevent OA, aim for a normal weight and at least 150 minutes of moderate activity a week."
             ]
           }
         ],
@@ -15347,7 +15347,7 @@
     "73s": [
       {
         "title": "Cardiovascular aging criteria and confounders",
-        "mnemonic": "Four True-Aging Rules: Absent Young, Climbs with Age, Universal Old, Zero Disease — Screen Coronaries and blood pressure.",
+        "mnemonic": "A true age change is absent in the young and universal in the very old.",
         "page": "1115–1116, 1132",
         "groups": [
           {
@@ -15363,13 +15363,13 @@
       },
       {
         "title": "Myocytes, pacemaker dropout, and calcium cycling",
-        "mnemonic": "Sinoatrial = Swapped for Fat, Atrioventricular = Fibrosis; Myocytes Halve; the sarcoplasmic reticulum calcium pump (SERCA) Slows.",
+        "mnemonic": "The sinoatrial node fills with fat. The AV node gets fibrosis.",
         "page": "1116–1117",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap (2026): the big pacemaker dropout is in the sinoatrial node, not the atrioventricular node, and sarcoplasmic reticulum calcium reuptake falls rather than rises.",
+              "Exam trap: The big loss of pacemaker cells is in the sinoatrial node, not in the AV node. Calcium reuptake into the sarcoplasmic reticulum falls; it does not rise.",
               "Trap: the old sinoatrial node appears more sensitive to calcium-channel blockers (shown in guinea pigs)."
             ]
           }
@@ -15386,7 +15386,7 @@
       },
       {
         "title": "Myocardial fibrosis, amyloid, and epicardial fat",
-        "mnemonic": "Diffuse Collagen, not Infarct Scar; Amyloid in the Very Old (Scintigraphy after Light Chains); Fat Stripes fake Effusion.",
+        "mnemonic": "Aging scatters fine fibrosis, unlike the patches after an infarct.",
         "page": "1117–1118, 1131",
         "groups": [
           {
@@ -15409,7 +15409,7 @@
       },
       {
         "title": "Chamber geometry, left atrium, and sigmoid septum",
-        "mnemonic": "Shrunk Left-Ventricular Cavity, Stable Mass, Stretched Atrium, Sigmoid Septum mimics hypertrophic cardiomyopathy.",
+        "mnemonic": "The heart's cavity shrinks while its mass stays. A sigmoid septum can mimic hypertrophic cardiomyopathy.",
         "page": "1118–1119, 1121",
         "groups": [
           {
@@ -15432,13 +15432,13 @@
       },
       {
         "title": "Valves, atrial septum, and coronary aging vs disease",
-        "mnemonic": "Mild Central Leak = Age; Stenosis, Atheroma, Gross mitral annular calcification, or Thin Mobile Septum = Disease.",
+        "mnemonic": "Normal aging leaks are mild and central. Gross annular calcification is likely disease.",
         "page": "1119–1120, 1131",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam links (2020, 2021, 2022): mild multivalvular regurgitation is normal aging; coronary atheroma is always disease; Mönckeberg medial calcification likely reflects aging.",
+              "Mild leaks of several valves are normal aging. Coronary atheroma, in contrast, is always disease. Mönckeberg calcification of the media probably reflects aging.",
               "Trap: aortic sclerosis only simulates disease, yet carries excess cardiovascular mortality.",
               "Trap: a thin, hypermobile atrial septum in an older adult is abnormal: look for an aneurysm, patent foramen ovale or atrial septal defect with agitated saline."
             ]
@@ -15466,7 +15466,7 @@
       },
       {
         "title": "Resting hemodynamics, heart rate, and ectopy",
-        "mnemonic": "Rest Holds, Peak Folds; electrocardiogram (ECG) Intervals Stretch Left; Benign Ectopy climbs.",
+        "mnemonic": "Rest holds, peak folds. Extra beats become common.",
         "page": "1121–1124",
         "groups": [
           {
@@ -15489,7 +15489,7 @@
       },
       {
         "title": "Diastolic filling, right ventricle, and homeostenosis",
-        "mnemonic": "Delayed + S4 = Age; Pseudonormal, Restrictive, or Wall-Motion = Disease; Preconditioning Vanishes.",
+        "mnemonic": "Call delayed relaxation normal for age. Restrictive filling points to disease.",
         "page": "1122–1125",
         "groups": [
           {
@@ -15505,7 +15505,7 @@
       },
       {
         "title": "Exercise oxygen uptake, Fick principle, and training",
-        "mnemonic": "Fick Falls from Output, not Peak Extraction — Heart Rate Leads, Leg Flow Rebounds.",
+        "mnemonic": "Peak output and heart rate fall. Peak oxygen extraction does not.",
         "page": "1125–1129",
         "groups": [
           {
@@ -15521,7 +15521,7 @@
       },
       {
         "title": "Vascular stiffening, endothelium, and pulse wave",
-        "mnemonic": "Early Echoes, Empty Coronaries — Pulse Wave Doubles, Augmentation Quadruples, Systole Spikes.",
+        "mnemonic": "Pulse-wave velocity doubles from age 20 to 80. The augmentation index quadruples.",
         "page": "1129–1131",
         "groups": [
           {
@@ -16268,13 +16268,13 @@
       },
       {
         "title": "Bradycardia pacing indications",
-        "mnemonic": "Mobitz One widens the PR, Two keeps it true; a sick sinus node simply falls silent.",
+        "mnemonic": "Mobitz I widens the PR step by step. Mobitz II keeps it constant.",
         "page": "1193–1199",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2023: presyncope with a long pause after an irregular atrial rhythm = sinus node dysfunction (tachy-brady): pace.",
+              "A long pause after an irregular atrial rhythm, with near-fainting, points to the tachycardia-bradycardia syndrome of a diseased sinus node. It is often a reason for a pacemaker.",
               "Pacing sinus node dysfunction treats symptoms and quality of life; atrial-based pacing cuts AF and pacemaker syndrome but not mortality or stroke."
             ]
           }
@@ -16308,15 +16308,15 @@
       },
       {
         "title": "AF rate and rhythm",
-        "mnemonic": "Intact Takes Class Ic; Failing Hearts Keep Amiodarone or Dofetilide—Drop Dronedarone and Calcium Blockers.",
+        "mnemonic": "A normal heart can take a class Ic drug. A failing heart gets amiodarone or dofetilide.",
         "page": "1201–1202",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2024: beta-blockers and calcium channel blockers can cause conduction disturbances.",
-              "Exams 2024, 2026: heart failure (even NYHA IV) or ischemic cardiomyopathy with ejection fraction 35% → amiodarone or dofetilide for rhythm control.",
-              "Exam 2021: digoxin with worsening kidney function after a heart failure admission → stop digoxin for now and restart at a lower dose.",
+              "Beta-blockers and calcium channel blockers slow the AV node, so they can cause conduction disturbances, above all at higher doses.",
+              "In heart failure or with a low ejection fraction, choose amiodarone or dofetilide for rhythm control. Dronedarone and the class Ic drugs are contraindicated there.",
+              "Digoxin leaves the body mainly through the kidney. If kidney function worsens, for example after a heart failure admission, stop it for now and restart it at a lower dose.",
               "Trap: neither AV-node ablation nor catheter ablation changes the anticoagulation decision."
             ]
           }
@@ -16348,15 +16348,15 @@
       },
       {
         "title": "AF stroke and bleeding",
-        "mnemonic": "Moderate-to-severe Mitral Stenosis or Mechanical Mandates Warfarin; High Bleed Score: Fix Risks, Never Freeze.",
+        "mnemonic": "Valvular AF takes warfarin. For a high bleeding risk, fix what you can.",
         "page": "1202–1203",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam 2024: a woman of 73 with diabetes and hypertension scores CHA₂DS₂-VASc 4 → 4% a year.",
-              "Exam 2025: hypertension is a HAS-BLED item (and a CHA₂DS₂-VASc item).",
-              "Exams 2024, 2023: moderate rheumatic mitral stenosis with glomerular filtration rate 29 → warfarin; severe native aortic stenosis is nonvalvular → apixaban."
+              "A woman of 65 to 74 with diabetes and hypertension has a CHA₂DS₂-VASc score of 4, which means a stroke risk of about 4% a year.",
+              "Hypertension counts in both scores, HAS-BLED and CHA₂DS₂-VASc.",
+              "Valvular AF means moderate to severe mitral stenosis or a mechanical valve. It takes warfarin whatever the CHA₂DS₂-VASc score is. It does so also when kidney function is poor, because apixaban is only for nonvalvular AF. Severe native aortic stenosis does not count as valvular AF, so apixaban is allowed."
             ]
           }
         ],
@@ -16387,7 +16387,7 @@
       },
       {
         "title": "DOAC dosing and reversal",
-        "mnemonic": "Apixaban Needs Two, Edoxaban One; Retire Rivaroxaban, 4F-PCC Gets It Done.",
+        "mnemonic": "Apixaban needs two criteria for the low dose.",
         "page": "1202–1205",
         "groups": [
           {
@@ -16421,7 +16421,7 @@
       },
       {
         "title": "Appendage occlusion, cryptogenic stroke and device AF",
-        "mnemonic": "Watchman Waits with Warfarin; Unexplained Stroke Loops Before Leaping; Device Alerts Verify First.",
+        "mnemonic": "Look for AF with a loop recorder, then anticoagulate. Check a device alert on the tracing first.",
         "page": "1203",
         "groups": [
           {
@@ -16437,14 +16437,14 @@
       },
       {
         "title": "Flutter SVT and ICDs",
-        "mnemonic": "Flutter Cooks the Isthmus, Pre-excited Picks Procainamide; Primary ICDs Wait, Secondary ICDs Don't.",
+        "mnemonic": "For flutter, ablate the isthmus. For pre-excited SVT, give ibutilide or procainamide.",
         "page": "1206–1207",
         "groups": [
           {
             "title": "",
             "items": [
               "Trap: pre-excited tachycardia takes no AV-nodal blocker (beta-blocker, diltiazem, verapamil, amiodarone, digoxin); flutter keeps the AF anticoagulation rules.",
-              "Exam 2023: ejection fraction 35%, NYHA III, 6 months after MI → ICD; 2 weeks after MI or 1 month after bypass is too early.",
+              "After a heart attack, an implantable defibrillator (ICD) is for an ejection fraction of 35% or less with NYHA class II or III. Wait more than 40 days after the attack, or more than 90 days after revascularization.",
               "Israel (Israeli Medical Association, 2020): near death, an ICD's shocks may be switched off while pacing continues; this does not permit stopping continuous pacing in a dependent patient."
             ]
           }
@@ -19102,14 +19102,14 @@
     "88s": [
       {
         "title": "Aging and cancer biology",
-        "mnemonic": "Same coin, opposite spin: aging hits the brakes, then stale cells fuel the flame.",
+        "mnemonic": "The same damage makes cancer cells divide and aging cells stop.",
         "page": "1381–1384",
         "groups": [
           {
             "title": "",
             "items": [
               "Age is the top cancer risk; incidence dips slightly in the very oldest, while mortality rises and five-year survival falls for most cancers.",
-              "Aging and neoplasia share hallmarks in opposite directions; latency from mutated cell to detection is estimated at 10% to 30% of maximum lifespan.",
+              "Aging and cancer share their hallmarks, but the damage pulls them in opposite directions. From the first mutated cell to a tumor that can be found takes an estimated 10% to 30% of the maximum lifespan.",
               "Seven links: long exposure, altered carcinogen susceptibility, decreased deoxyribonucleic acid (DNA) repair, oncogene or suppressor hits, telomere shortening, immune decline, and senescence-associated secretory phenotype."
             ]
           }
@@ -19119,15 +19119,15 @@
       },
       {
         "title": "Lifespan cancer screening",
-        "mnemonic": "Deep melanoma, local lung, stubborn blasts: screen by lifespan, not by calendar.",
+        "mnemonic": "Screen by the years left, not by the age.",
         "page": "1384–1386",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older adults are both under- and overscreened; screening a nursing-home resident with severe disability risks net harm from work-ups and overtreatment.",
-              "In one study, 48% presented within 2 months and 19% delayed at least 12 weeks; avoid blaming weight loss or anemia on comorbidities.",
-              "Melanoma presents deeper, lung more localized, breast more estrogen receptor positive, and acute myelogenous leukemia carries adverse karyotypes, prior myelodysplasia, and reduced apoptosis."
+              "Screening is often missing where it would help, and common where it cannot. In a nursing-home resident with severe disability it can cause net harm through further tests and treatment.",
+              "In one study, 48% of the patients came within 2 months of the first symptom, but 19% waited at least 12 weeks. Do not put weight loss down to social or psychological causes, or anemia to an old disease.",
+              "In older patients melanoma has grown deeper by the time it is found, while lung cancer is more often still localized. Breast cancer is more often estrogen receptor–positive. Acute myelogenous leukemia more often has a poor karyotype and follows a myelodysplastic syndrome, and its cells are harder to kill."
             ]
           }
         ],
@@ -19148,13 +19148,13 @@
       },
       {
         "title": "Oncogeriatric assessment tools",
-        "mnemonic": "Score and act: assessment beats performance status; CARG combines, CRASH splits.",
+        "mnemonic": "Performance status alone misses deficits. Act on what the assessment finds.",
         "page": "1386–1389",
         "groups": [
           {
             "title": "",
             "items": [
-              "Performance status alone misses deficits and no biomarker measures physiologic age, so comprehensive geriatric assessment stays the gold standard.",
+              "No biomarker measures physiologic age well enough, so the clinical assessment stays the gold standard.",
               "Brief screens pick who needs the full assessment; Cancer and Aging Research Group (CARG) and Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scores predict chemotherapy toxicity instead.",
               "Handing over results is not enough: toxicity fell only when the team acted on the deficits (GAP70+ and GAIN trials)."
             ]
@@ -19165,7 +19165,7 @@
       },
       {
         "title": "Geriatric cancer modalities",
-        "mnemonic": "Elective beats emergency, clearance beats creatinine; hormones clot, thin, or cloud.",
+        "mnemonic": "Operate before it becomes an emergency. Dose by clearance, not by creatinine.",
         "page": "1388–1391",
         "groups": [
           {
@@ -19173,7 +19173,7 @@
             "items": [
               "Impaired healing favors elective over emergency surgery, with geriatric comanagement; severe radiation pneumonitis is commoner in older lung-cancer patients.",
               "Dose renally cleared cytotoxics by creatinine clearance, not creatinine; expect worse neurotoxicity, cardiotoxicity, mucositis, and cytochrome P450 interactions with oral targeted drugs.",
-              "Tamoxifen clots, aromatase inhibitors fracture, androgen deprivation clouds memory; severe checkpoint toxicity carries worse survival in older than in younger adults."
+              "Tamoxifen raises the risk of clots and stroke, and aromatase inhibitors raise the risk of fractures. Androgen deprivation often weakens memory. Severe toxicity from a checkpoint inhibitor is as common as in younger adults, but survival after it is worse."
             ]
           }
         ],
@@ -19189,7 +19189,7 @@
       },
       {
         "title": "Supportive and palliative oncology",
-        "mnemonic": "Routine symptom checks can add ~5 months in cancer care; exercise eases fatigue, swabs beat drips near death.",
+        "mnemonic": "Older patients say too little, so ask about symptoms every time. Near death, a swab helps a dry mouth.",
         "page": "1391–1393",
         "groups": [
           {
@@ -22495,7 +22495,7 @@
     "103s": [
       {
         "title": "Fibromyalgia vs myofascial pain",
-        "mnemonic": "Myofascial = Muscle spot; Fibromyalgia = Full-body fog",
+        "mnemonic": "Myofascial pain is a muscle spot. Fibromyalgia is a whole-body fog.",
         "page": "1643",
         "groups": [
           {
@@ -22513,15 +22513,15 @@
       },
       {
         "title": "Fibromyalgia diagnostic criteria",
-        "mnemonic": "Poke points in 1990; map pain and sleep since 2010",
+        "mnemonic": "Press tender points in 1990. Map pain and symptoms since 2010.",
         "page": "1643–1646, 1652",
         "groups": [
           {
             "title": "",
             "items": [
-              "Clinical diagnosis rules: the criteria only screen, an experienced clinician makes the diagnosis, and only 1990 needs a tender-point examination.",
-              "Widespread pain index counts painful places; symptom severity scores fatigue, unrefreshing sleep and thinking: many places with few symptoms, or few places with many.",
-              "2016 adds generalised pain and holds regardless of other diagnoses, so fibromyalgia can sit beside osteoarthritis or lupus; the 2019 taxonomy adds fatigue or sleep disturbance."
+              "The criteria are for screening, and the authors advise against using them to make the diagnosis. Only the 1990 criteria need a tender-point examination.",
+              "The widespread pain index counts the painful places. The symptom severity score rates fatigue, unrefreshing sleep and thinking. When there are fewer painful places, the symptoms must score higher.",
+              "The 2016 revision adds generalized pain and drops the rule that no other disorder explains it. So fibromyalgia can sit beside osteoarthritis or lupus. A new taxonomy followed in 2019. It requires fatigue or sleep disturbance."
             ]
           }
         ],
@@ -22531,15 +22531,15 @@
       },
       {
         "title": "Fibromyalgia epidemiology and overlap",
-        "mnemonic": "Drop the pokes, find more blokes",
+        "mnemonic": "Drop the tender points, and more men are found.",
         "page": "1644, 1646–1647",
         "groups": [
           {
             "title": "",
             "items": [
               "Estimated prevalence spans 1.7% (1990 criteria) to 5.4% (modified 2011 scale), peaking at 60 to 79 years under 1990 criteria.",
-              "Dropping tender points shifts female-to-male ratio from 4–7× (1990) to 1.8:1 overall, 3.4:1 at 60+.",
-              "Fibromyalgia carries estimated 2- to 7-fold comorbid risks and may coexist in 17% of osteoarthritis, 21% rheumatoid arthritis, and 37% systemic lupus erythematosus."
+              "With tender points, women had it 4 to 7 times as often as men. Without them, the ratio falls to 1.8:1 overall and 3.4:1 from age 60.",
+              "People with fibromyalgia have an estimated two- to sevenfold higher risk of other disorders, such as depression, headache and lupus. It coexists in 17% of patients with osteoarthritis, 21% with rheumatoid arthritis, and 37% with systemic lupus erythematosus."
             ]
           }
         ],
@@ -22549,14 +22549,14 @@
       },
       {
         "title": "Central sensitization mechanism",
-        "mnemonic": "Central Sensitization = Volume stuck HIGH, brakes worn LOW",
+        "mnemonic": "In fibromyalgia the pain is turned up and its brakes are weak.",
         "page": "1644, 1648",
         "groups": [
           {
             "title": "",
             "items": [
-              "Repeated stimuli cause pain windup while endogenous pain inhibition falls, amplifying signals in pain-processing brain regions.",
-              "Trauma, infections like Epstein-Barr or Lyme, and stress can trigger it, especially in a pain-prone phenotype.",
+              "Repeated stimuli make the pain grow (windup), while the body's own pain inhibition falls.",
+              "Trauma, stress and infections such as Epstein-Barr or Lyme disease can trigger it, above all in a person who is prone to pain.",
               "Siblings are 14 times as likely to develop fibromyalgia; stress cortisol response may be blunted, with nonspecific reduced epidermal nerve fibers."
             ]
           }
@@ -22567,13 +22567,13 @@
       },
       {
         "title": "Fibromyalgia clinical presentation",
-        "mnemonic": "Fibro Fog = Full-body ache, Fuzzy brain, Flat battery",
+        "mnemonic": "Fibro fog: a fuzzy brain and a flat battery.",
         "page": "1644, 1646",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pain feels all-over across both sides above and below the waist; seventy-five percent report stiffness and over half feel swelling.",
+              "Pain is felt all over: both sides, above and below the waist. Seventy-five percent report stiffness, and over half a feeling of swelling.",
               "Up to eighty percent experience debilitating fatigue and poor concentration (fibro fog), with objective memory and inhibitory control deficits.",
               "Sixty percent report psychological symptoms, thirty percent have current depression, and over half have a history of depression."
             ]
@@ -22585,14 +22585,14 @@
       },
       {
         "title": "Alpha wave sleep disruption",
-        "mnemonic": "Alpha waves crash the Deep-sleep party",
+        "mnemonic": "Light-sleep waves break into deep sleep.",
         "page": "1646, 1649",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sleep is nonrestorative with delayed onset, frequent awakenings, shorter total sleep time, and less rapid eye movement sleep.",
-              "Alpha intrusion puts light-sleep alpha waves into slow-wave deep sleep, linked to lower growth hormone and insulin growth factor.",
+              "Sleep starts late, breaks often and is shorter, with less rapid eye movement sleep.",
+              "Alpha waves, which belong to light sleep, appear in deep slow-wave sleep. This is linked to lower growth hormone and insulin-like growth factor.",
               "Screen for coexisting sleep apnea, restless legs syndrome, and periodic limb movements using polysomnography when needed."
             ]
           }
@@ -22609,14 +22609,14 @@
       },
       {
         "title": "Widespread pain differential",
-        "mnemonic": "No synovitis, brief stiffness — still sweep statins, thyroid, and D",
+        "mnemonic": "Stiffness is brief. Still check for statin myopathy.",
         "page": "1646, 1650–1651",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fibromyalgia is not a diagnosis of exclusion: diffuse axial pain, no synovitis, and brief morning stiffness (typically under thirty minutes).",
-              "Prolonged stiffness points to rheumatoid arthritis or polymyalgia rheumatica; check for gout, pseudogout, hypothyroidism, and vitamin D deficiency.",
+              "Fibromyalgia is not a diagnosis of exclusion. The pain is diffuse and axial, there is no synovitis, and morning stiffness is brief, typically under 30 minutes.",
+              "Long stiffness points to rheumatoid arthritis or polymyalgia rheumatica. Also check for gout, pseudogout, hypothyroidism and vitamin D deficiency.",
               "Review medications for painful myopathy from statins, high-dose steroids, zidovudine, or immunosuppressants, which typically resolves after stopping."
             ]
           }
@@ -22627,15 +22627,15 @@
       },
       {
         "title": "Fibromyalgia antidepressant therapy",
-        "mnemonic": "Tricyclics trip, dry, and QT-flip; duloxetine steps in safer",
+        "mnemonic": "Tricyclics can cause falls. SNRIs have fewer side effects.",
         "page": "1647, 1649, 1653",
         "groups": [
           {
             "title": "",
             "items": [
-              "Combine education and tailored drugs; serotonin-norepinephrine reuptake inhibitors have fewer side effects than tricyclics, while selective serotonin reuptake inhibitors may aid depression more.",
-              "Tricyclic antidepressants and cyclobenzaprine can cause anticholinergic confusion, falls, and QT prolongation; get a baseline electrocardiogram if used, though Beers criteria advise avoiding them.",
-              "For severe pain in an older adult, favor a serotonin-norepinephrine reuptake inhibitor such as duloxetine over amitriptyline; the authors avoid milnacipran for lack of data in older adults."
+              "Combine education with drugs that fit the patient. Serotonin-norepinephrine reuptake inhibitors have fewer side effects than tricyclics. Selective serotonin reuptake inhibitors may help depression more.",
+              "Tricyclic antidepressants and cyclobenzaprine can cause anticholinergic confusion, falls and QT prolongation, and the Beers criteria advise against them. If you use one, record an electrocardiogram first.",
+              "For severe pain in an older adult, favor a serotonin-norepinephrine reuptake inhibitor such as duloxetine over amitriptyline. The authors avoid milnacipran, because there are few data in older adults."
             ]
           }
         ],
@@ -22651,14 +22651,14 @@
       },
       {
         "title": "Gabapentinoids and tramadol",
-        "mnemonic": "Go low on Gabapentinoids (cut at sixty); Trim Tramadol (cut at thirty)",
+        "mnemonic": "Start gabapentinoids low. Reduce gabapentin below a creatinine clearance of 60.",
         "page": "1649, 1653",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pregabalin and low-dose gabapentin may cause sedation, dizziness and falls; start with a low bedtime dose and titrate slowly.",
-              "Tramadol is the only analgesic with trial evidence; avoid in seizures, watch antidepressant serotonin syndrome, and avoid combining gabapentinoids with opioids."
+              "Pregabalin and gabapentin may cause sedation, dizziness and falls, so start with a low dose at bedtime and increase it slowly.",
+              "Tramadol is the only analgesic with trial evidence. Avoid it in seizures, and watch for serotonin syndrome when the patient takes an antidepressant. Avoid combining gabapentinoids with opioids."
             ]
           }
         ],
@@ -22668,7 +22668,7 @@
       },
       {
         "title": "Fibromyalgia nonpharmacologic management",
-        "mnemonic": "Move first, modify flares — thirty percent relief is the test",
+        "mnemonic": "Keep moving through flares. Aim for at least 30% less pain.",
         "page": "1649, 1652–1655",
         "groups": [
           {
@@ -22686,15 +22686,15 @@
       },
       {
         "title": "Trigger point pathophysiology",
-        "mnemonic": "Cinderella fibers never clock out — leaving taut-band trigger knots",
+        "mnemonic": "Small muscle fibers that never rest can form trigger points.",
         "page": "1654, 1656–1657",
         "groups": [
           {
             "title": "",
             "items": [
               "Myofascial pain syndrome often causes regional pain from taut muscle bands that may contain palpable, hyperirritable nodules called myofascial trigger points.",
-              "In one study, prevalence reached ninety-five point five percent in adults over sixty with chronic low back pain.",
-              "Four hypotheses explain trigger knots: trauma energy crisis, neurogenic dorsal-horn bombardment, overworked small Cinderella fibers, and insufficient postural shift relaxation."
+              "In one study, prevalence reached 95.5% in adults over 60 with chronic low back pain.",
+              "Four hypotheses explain a trigger point: an energy crisis after trauma, bombardment of the dorsal horn, small \"Cinderella\" fibers that are overworked, and too few changes of posture."
             ]
           }
         ],
@@ -22704,15 +22704,15 @@
       },
       {
         "title": "Myofascial trigger exam",
-        "mnemonic": "Sound side first: Taut Band, Tender Knot, Familiar Pain",
+        "mnemonic": "Palpate the healthy side first. Then find a taut band, a tender knot and familiar pain.",
         "page": "1656–1658, 1663",
         "groups": [
           {
             "title": "",
             "items": [
-              "Examine the nonpainful side first, check reduced skin glide, then sweep perpendicular across fibers for taut bands and tender nodules.",
-              "Diagnosis requires a taut band, tender nodule, and reproduced spontaneous pain (plus painful stretch limit); watch for jump sign or local twitch.",
-              "Active trigger points hurt spontaneously, whereas latent ones hurt only on compression; routine imaging or electromyography is not used."
+              "Examine the side without pain first, and check how the skin glides. Then sweep across the fibers for taut bands and tender nodules.",
+              "The diagnosis needs a taut band, a tender nodule and pain that the patient recognizes, with a painful limit to stretching. A jump sign or a local twitch supports it.",
+              "An active trigger point hurts by itself, and a latent trigger point hurts only when it is pressed. Ultrasound and electromyography are not used routinely for the diagnosis."
             ]
           }
         ],
@@ -22722,15 +22722,15 @@
       },
       {
         "title": "Myofascial pain mimics",
-        "mnemonic": "Two great imposters: Piriformis fakes sciatica; Tensor fasciae latae fakes bursitis",
+        "mnemonic": "The piriformis can fake sciatica. The tensor fasciae latae can fake bursitis.",
         "page": "1658–1661",
         "groups": [
           {
             "title": "",
             "items": [
-              "Piriformis and gluteus minimus trigger points mimic sciatica without true radiculopathy; tensor fasciae latae causes lateral thigh pain mimicking trochanteric bursitis.",
-              "Cervicogenic headache is typically unilateral, nonpulsating neck-to-head pain triggered by neck extension; trapezius and levator scapulae refer pain to neck and shoulder (upper trapezius radiates up posterolateral neck to mastoid).",
-              "Paraspinal myofascial pain often relates to spondylosis or vertebral fractures, while postherpetic myofascial pain may form a nerve-entrapment feedback loop; latent triggers have been associated with dizziness or tinnitus."
+              "Trigger points in the piriformis or gluteus minimus mimic sciatica without a true radiculopathy. The tensor fasciae latae causes lateral thigh pain that mimics trochanteric bursitis.",
+              "Cervicogenic headache is usually unilateral and does not pulsate. It runs from the neck to the head, and neck extension triggers it. The trapezius and the levator scapulae send pain to the neck and shoulder.",
+              "Paraspinal myofascial pain often goes with spondylosis, and a vertebral compression fracture can start it. After zoster, taut muscle bands can trap a spinal nerve, and the pain then keeps itself going. Latent trigger points have been associated with dizziness or tinnitus."
             ]
           }
         ],
@@ -22740,15 +22740,15 @@
       },
       {
         "title": "Myofascial pain treatment",
-        "mnemonic": "Fix WHY, Free the KNOT, Fortify at HOME",
+        "mnemonic": "Fix what keeps it going. Free the knot.",
         "page": "1662–1664",
         "groups": [
           {
             "title": "",
             "items": [
-              "Three prongs: fix perpetuating factors (vitamins, posture, mood), deactivate trigger points, and maintain home aerobic and stretching exercise.",
-              "Two phases move from pain control to deep conditioning; generally avoid nonsteroidal anti-inflammatories, benzodiazepines, and tricyclic antidepressants.",
-              "Self-care and manual therapy precede deep dry needling for a local twitch; local anesthetic adds no benefit and botulinum toxin is not superior."
+              "Treatment has three prongs. Correct what keeps the pain going, such as posture, mood or a lack of vitamins. Then deactivate the trigger points, and keep up aerobic and stretching exercise at home.",
+              "Treatment moves from pain control to deep conditioning. Generally avoid nonsteroidal anti-inflammatory drugs, benzodiazepines and tricyclic antidepressants.",
+              "Self-care and manual therapy come before deep dry needling, which aims at a local twitch. A local anesthetic adds no benefit, and botulinum toxin is not superior."
             ]
           }
         ],
