@@ -347,31 +347,24 @@ Improving emergency care for older adults does not require building a dedicated 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| ≥24 h | Minimum admission for suspected abuse/neglect needing inpatient care (Israeli Ministry of Health) | 2026 |
-| ~2.5× | Emergency department (ED) visit rate at age ≥85 vs 65–74 (Israel) | 2026 |
-| 23.3% | Share of all ED visits by adults ≥65 (Israel) | 2026 |
-| 22.2% | ED visits (≥65) returning within 1 month (Israel) | 2026 |
-| <4 (≥1 error) | Abbreviated Mental Test-4 (AMT4) positive ED dementia screen (4 orientation items) | 2024, 2023 |
-| ≥4 (of 12) | 4 'A's Test (4AT) possible delirium; 1–3 possible cognitive impairment | 2024, 2023 |
-| <10 s | 4AT alertness: mild sleepiness clearing quickly scores 0 | 2024, 2023 |
-| 1–2 min | 4AT rapid delirium and cognitive screening duration | 2024, 2023 |
-| 6%–38% | Delirium prevalence or incidence in ED patients >65 | 2023 |
-| 6 items (>3 drugs) | Identification of Seniors at Risk (ISAR) screen and its polypharmacy item threshold | 2020 |
-| 2 wk / 24 h | 4AT item 4 window for acute change (scores 4) | — |
-| RASS ≠ 0 or >1 error | Delirium Triage Screen (DTS) positive (Richmond Agitation-Sedation Scale [RASS] ≠ 0 or >1 error on "LUNCH" backward); 98% sensitivity rules out delirium | — |
-| >1 error (Dec–Jul) | Brief Confusion Assessment Method (bCAM) Step II positive; 95.8%–96.9% specificity rules in | — |
-| −1 vs −2 (10 s) | RASS drowsy (eye contact ≥10 s) vs light sedation | — |
-| >+1 or <−1 | RASS ~99% specificity for delirium (≠0: 82%–84% sensitivity) | — |
-| ≥2 | Caregiver-administered Eight-Item Interview to Differentiate Aging and Dementia (cAD8) positive dementia screen | — |
-| 6 questions (6 mo) | Senior Aid Tool elder-abuse screen (+ AMT4); 94.1% sensitivity | — |
-| ≥2 (5 items, ≥5 drugs) | Triage Risk Screening Tool (TRST) risk cutoff; ISAR/TRST/Variables Indicative of Placement positive likelihood ratio only 0.98–1.40 | — |
-| CFS ≥5 | Clinical Frailty Scale frailty cutoff; CFS appears to predict 30-day mortality (area under the curve 0.81) | — |
-| 25% | Trauma admissions occurring in adults >65 | — |
-| 33% (>65); 50% (>80) | Annual fall incidence in community-dwelling older adults | — |
-| 36%–50% | 1-year recurrent fall, ED revisit, or death after an ED fall visit | — |
-| CAM (2 core + 1) | Confusion Assessment Method (CAM) requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Score on the 4AT | The 4 'A's Test (4AT): 4 or more, out of 12, is possible delirium.<br>1 to 3: possible cognitive impairment. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
+| How the 4AT scores | Clearly abnormal alertness: 4 points. Acute change in the last 2 weeks, still there in the last 24 hours: 4 points.<br>It takes 1 to 2 minutes. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Confusion Assessment Method (CAM) | Delirium needs an acute, fluctuating course and inattention. Disorientation alone cannot diagnose it. | <span class="study-source-link"><a href="?chapter=58#p884">Ch. 58, p. 884</a></span> · <span class="exam-chip">2024</span> |
+| AMT4 questions | The Abbreviated Mental Test-4 asks age, date of birth, place and current year, never the name.<br>Any error is a positive screen. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Suspected abuse or neglect | Admit for at least 24 hours when care or protection is needed.<br>Report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
+| Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
+| Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
+| Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
+| Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a></span> |
+| Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM rules delirium in, with 95.8% to 96.9% specificity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a></span> |
+| Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |
+| Senior Aid elder-abuse screen | It starts with the AMT4. Then 6 questions ask about the last 6 months.<br>Sensitivity 94.1%. | <span class="study-source-link">Platts-Mills et al., 2020</span> |
+| Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> |
+| Falls after age 65 | A third fall each year, and half of those over 80.<br>Within 1 year of an emergency visit for a fall, 36% to 50% fall again, return or die. | <span class="study-source-link"><a href="?chapter=15#p213">p. 213</a></span> |
+| General risk screens | Identification of Seniors at Risk (ISAR): 6 questions, one asks about more than 3 drugs a day.<br>ISAR and triage screens do not separate high-risk from low-risk patients well. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> · <span class="exam-chip">2020</span> |
+| Older people's share of visits | In Israel, 23.3% of emergency visits are by people 65 and older.<br>22.2% of their visits lead to a return within 1 month. | <span class="study-source-link">Brookdale 2024</span> · <span class="exam-chip">2026</span> |
 
 Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the Richmond Agitation-Sedation Scale levels, where a score other than 0 only raises suspicion of delirium.
 
