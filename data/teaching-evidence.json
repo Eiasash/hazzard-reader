@@ -2612,30 +2612,6 @@
       "firstSix": "The FI in particular is the",
       "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
     },
-    "flashcard/ch42-study-recall-8@0160794605aff1bb9a709824168a5be51985d8371688f7557ed15187f0d9a52f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@bae263b57c22f2c8615de8cb198f88c7f5338bb15a7d2cf2ffd296324e675f1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@e5b981ff20d0f7b79bb49440e7d7dab720cc0ef3e924e3d57615e49050177cea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@f1b88a51cb208f41a4336b29d31d3f5cec688beb930d10a26543262ce0d41a23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
     "flashcard/ch42-study-recall-9@72e06d9ba489a43b7910c0396809ffd29cd43b1a738f8638fda76b1dcfe5cce1": {
       "source": "Hazzard 8e",
       "locator": "p. 622",
@@ -109180,101 +109156,17 @@
       "firstSix": "Recent analysis of the specific STOPP",
       "sha256": "d9d5034e86cd771639ae784f4e6066f441cbe33c233108076909dc7c1aaa1c86"
     },
-    "study/42s/row/16046fb36fc0e8844057@16046fb36fc0e8844057c98d73b4e4bb33639f27960b66ef6a7c2abd4679a037": {
-      "source": "guidelines/PMC13871693-Fried-weight-loss-kg-lb-percent-fulltext.xml",
-      "locator": "section: Physical frailty",
-      "firstSix": "Weight loss was considered as unintentional",
-      "sha256": "3c8b33e3eaf8e3c444f31cf9d9162b76f2750c8ff380a40cf5aeb921d99e1d80"
-    },
-    "study/42s/row/26704759bf216abac318@26704759bf216abac3189b02713456096169ac8320ec4e3612330eb37eecbfa0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "study/42s/row/3027f2d96015363176c9@3027f2d96015363176c93f594c0b152c7c21767915efafd29094c2fb98852422": {
-      "source": "Hazzard 8e",
-      "locator": "p. 125",
-      "firstSix": "3 Most of the time 2",
-      "sha256": "30db2675c476f1f37c53184fd6e63853edee8d88cbe7cc68effd4bbd1075c726"
-    },
-    "study/42s/row/42a132cbeae34440adc0@42a132cbeae34440adc09477307362abfbaea8f84e274055a2049e87ccab7707": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The clinical version of the FI",
-      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
-    },
-    "study/42s/row/4485b9ae043dfa82ffc3@4485b9ae043dfa82ffc3a9a53cbf6cd73e8e66e14a091cda2901c41276182146": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The CFS mixes items such as",
-      "sha256": "ece539e4f7da205201259ecc36821877a648f9310707761185610238801471d9"
-    },
     "study/42s/row/c706b28876be4a3f5760@c706b28876be4a3f5760226094a161e5cb3c9bb91eb79ccb66e1d038bb5f1229": {
       "source": "Hazzard 8e",
       "locator": "p. 617",
       "firstSix": "The published report from the conference",
       "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     },
-    "study/42s/sentence/033740358c2766ab9359@033740358c2766ab9359bc3c7c923337c20cb2a9e5982085e0bb1bbb2e49f433": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "The published report from the conference",
-      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
-    },
-    "study/42s/sentence/0a459738ff9e695d361b@0a459738ff9e695d361b8f5c215bd28124cc5243f6ee0b8e413468dd305b83e6": {
-      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "If the person themself cannot tell",
-      "sha256": "f8db8ff584e489a99e3d28634c5438923f0863b3d559d6642ba1fb6665f56320"
-    },
     "study/42s/sentence/3502aacc3c964aabc0ce@3502aacc3c964aabc0ce75d900ed99c51e74069c524166c4a4d6ea6f7ca5293b": {
       "firstSix": "In the initial phase RMR may",
       "locator": "p. 626",
       "sha256": "31bf98435955eeb33a1b5b924b63167bd7adfd7d0e9d763aae30f85e6be43925",
       "source": "Hazzard 8e"
-    },
-    "study/42s/sentence/36b3a5d51a9fabd8a291@36b3a5d51a9fabd8a2917364b609c241be5c0238ef3927216b3a9dd49ecb44b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The clinical version of the FI",
-      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
-    },
-    "study/42s/sentence/38f41d324dce34ecd007@38f41d324dce34ecd007bbd3a3d294738e7d7b49a2892eeb1f55f39fb94c5c9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The CFS mixes items such as",
-      "sha256": "ece539e4f7da205201259ecc36821877a648f9310707761185610238801471d9"
-    },
-    "study/42s/sentence/8abecdafefa61ac45ef9@8abecdafefa61ac45ef93514cd3d3bebf3c4ffe653ef6c76e05dc1613cd423f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The most relevant operational definitions are",
-      "sha256": "2224dcd98ac09b07246c8a231bc59bb00bccf45253b36eb12fbcd2294706270f"
-    },
-    "study/42s/sentence/abc7c5bba983f8d78533@abc7c5bba983f8d7853358bfbf96ae3679260282a300b873b69b52ed4413cbb5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "Therefore Rockwood and collaborators developed a",
-      "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1"
-    },
-    "study/42s/sentence/cfd091398c30ba1a9523@cfd091398c30ba1a952316e1f2862021df24b7332a0221e21f446aeb3b87af40": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "First-line therapy for the management of",
-      "sha256": "992f6d8e3afc51503f03ceda10916697c912b151f25d86c2249c7a29713bad3c"
-    },
-    "study/42s/sentence/e1454a558809b6055733@e1454a558809b60557334073544d54157170e85265c1e03df8ec958987be35e3": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "Recommendations for Screening and Assessment The",
-      "sha256": "961cf178680683b08977ea0458612d8ec3f0f9571822fd253085fee76703608c"
-    },
-    "study/42s/sentence/f6371b0709a8b3048c16@f6371b0709a8b3048c16a1dc0e12fbdd8ff6b82d5bf8734d0d6e77646341d0a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "There was consensus that because frailty",
-      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
     },
     "study/43s/sentence/a62f399264c2e5d303f2@a62f399264c2e5d303f2f508fdbeb230a9ef8980ba9fc1f7c35fb315cab85d1d": {
       "source": "Hazzard 8e",
@@ -139987,209 +139879,17 @@
       "firstSix": "This bulk of knowledge created the",
       "sha256": "daeeb16fd2b8eb552eb0339933f970c68b4e59dd27aaadb1f34214e3c6357932"
     },
-    "study/42s/sentence/ec0ec0909dbc464f0dd8@ec0ec0909dbc464f0dd8af7bee033530e5b55c69f401f8a2e36e2339c498203e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "The clinical relevance of frailty is",
-      "sha256": "e3f78290f13f53b53ba94acb76fe3e7e0b4ab3c09d1d3d8bfdf8845f5981acac"
-    },
-    "study/42s/sentence/45c15f613d4311bc80da@45c15f613d4311bc80da4fc2cf2f4cf0e43e36fbd9155119cc32047004e1435f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
     "study/42s/sentence/131d32707e92c7d8f312@131d32707e92c7d8f312e273ae3f0de1b31192405b63cdad286e1120a223572a": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
       "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
       "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
     },
-    "study/42s/sentence/f603b5834fca6ab5e0d2@f603b5834fca6ab5e0d25e6e0c164b099ee0bdeb0495b047e04d9298ebba961b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "study/42s/sentence/440e3ee971e526107ab7@440e3ee971e526107ab775dfefd69b916ea747c4cc071e46cf41f96bb01c3203": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Using the CHS definition exhaustion seems",
-      "sha256": "6a0e4168af6c749d05c95601df1814d65d054bb28ac6716b26a0cea5a7a60a0b"
-    },
-    "study/42s/sentence/1049962b16bec8660183@1049962b16bec8660183388c2d6991159589462afb4a8652ea1a37163b9512bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "Therefore Rockwood and collaborators developed a",
-      "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1"
-    },
-    "study/42s/sentence/a2297f4ffd9ed8c40e57@a2297f4ffd9ed8c40e5758080f4c8e79ea9d70f64b623a9b21e66d9f827fc1ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/42s/sentence/c9406ad28f7917c87bcc@c9406ad28f7917c87bcc18b9ce1a8d8c6477c917cc0bd36f3244027dc0653147": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/42s/sentence/c7879f66c8f7416ff4fa@c7879f66c8f7416ff4faac61bd32d62f76bbd96b99c7ec6ace346a5d0d5017c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/42s/sentence/4966b1ac5b11b87da522@4966b1ac5b11b87da5226567f8b63cc3e925b0d2b00179e08d8d0f0ca3fac440": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/42s/sentence/c4576df1eb2edd83cf7c@c4576df1eb2edd83cf7cef21ae9e4cedee35bb3a67d7dfd7dada1483ee7634f2": {
-      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "8 Very Severely Frail Completely dependent",
-      "sha256": "7b628b57ca7baa3b03b8aa44581c47adea9e727996889ae187faffece4eb2bc1"
-    },
-    "study/42s/sentence/a6007c8eb47b9ac9125f@a6007c8eb47b9ac9125f3e2984dc9800330b3138303574898960d9264bdf10b7": {
-      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Level 9 Terminally Ill is the",
-      "sha256": "02294756193601294e16d71b50bf08af8b5015d7bd7815a32609a33af72d720d"
-    },
-    "study/42s/sentence/6cd08730765e77f0347a@6cd08730765e77f0347ae4014e109e837254900d7841eb914247edf710984ff0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "This approach conceptualizes frailty as a",
-      "sha256": "3e8dc6f0d8f0660cd765810988027a109d03310de352006d81f6745b5ae0d743"
-    },
-    "study/42s/sentence/2031f5fbcfd28b2d9b39@2031f5fbcfd28b2d9b39ca2f2e85fcdaf75e90bd87ea93aecf4dbe37928b79d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "This approach conceptualizes frailty as a",
-      "sha256": "3e8dc6f0d8f0660cd765810988027a109d03310de352006d81f6745b5ae0d743"
-    },
-    "study/42s/sentence/6e65040974ec07e0609b@6e65040974ec07e0609bc475d62528ad4b6af547297039fb0b78a3eee2602dbb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "While frailty incidence Negative Energy Balance",
-      "sha256": "12d0e26d33201fe6d1d5266004901cce896601de578755f7878df15d1511ea3d"
-    },
-    "study/42s/sentence/e45b3643108e756d9f33@e45b3643108e756d9f331b3f8ac9f1973de7f35933a19e97fc5ffe97e255b078": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "Frailty can be conceptualized as a",
-      "sha256": "64c5938cb18c1089d5ce83f7fceb8b20e295f1aee9e81b65b2c034303f10fd70"
-    },
-    "study/42s/sentence/7823fbff9d0317033022@7823fbff9d031703302216656948881e6a2005cdf076921c8a31185774040438": {
-      "source": "Hazzard 8e",
-      "locator": "p. 624",
-      "firstSix": "Signaling Networks That Maintain Homeostasis A",
-      "sha256": "f50c7dd353eae5887373b1b026bc3ecdf222ca2d990a9e15b722e38f5c58f20a"
-    },
-    "study/42s/sentence/368e694a442529654a8d@368e694a442529654a8d38612d6a8e15fc9169ef0f7c8b0475639b9e2fe8511d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 625",
-      "firstSix": "The accumulation of senescent cells in",
-      "sha256": "a9b14de32b72894e078260e47cc287451115d66f9f160605feb1763d934068b2"
-    },
-    "study/42s/sentence/53f86d0a832dfddd884d@53f86d0a832dfddd884d37c510e218cf02a16f3cc0408485a6d741ab5bc13fa9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 618",
-      "firstSix": "Damaged mitochondria not eliminated and recycled",
-      "sha256": "723be57ec9e452ae2bd99e6b0b0fc098b243fafee27c9c87f56dff56c4cf9830"
-    },
-    "study/42s/sentence/b117eb9bc78fca7bfc91@b117eb9bc78fca7bfc91b167f45a8263db0ebded8cdba44ce7d7890a5b0c3493": {
-      "source": "Hazzard 8e",
-      "locator": "p. 625",
-      "firstSix": "An additional and relevant characteristic of",
-      "sha256": "6bc3c6162f67de40bb40bb918f537cac5b8fdda69fc00913d2a976b02ca1082c"
-    },
-    "study/42s/sentence/d800ca47b77accad5b51@d800ca47b77accad5b516d455c9b1f2ac058bdc22a43de84bcf53e40ae3e48d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 625",
-      "firstSix": "Furthermore there is increased fat infiltration",
-      "sha256": "23828e02ee1586a8f184ed17ca6e6a674904093f0f24fd27c5e8644698bb7edd"
-    },
-    "study/42s/sentence/b69c75fb6778845d5fc0@b69c75fb6778845d5fc079385d502648ab6fe633e174bd409caf07684cc47219": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Among community-dwelling adults aged 65 and",
-      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3"
-    },
-    "study/42s/sentence/2bd9d239f18c078ea7d2@2bd9d239f18c078ea7d29450836730065c06752fa79d0d8a5a87d360f4b1f245": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Moreover prevalence of frailty increases with",
-      "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
-    },
     "study/42s/sentence/cf097d4c8aba7f0e0b13@cf097d4c8aba7f0e0b13c6e5e96eb82a8e2ef2b338fe1d36d1ee7be1d1fd2f5f": {
       "source": "Hazzard 8e",
       "locator": "p. 626",
       "firstSix": "Independent of the type of definition",
       "sha256": "71c67098d0e4154bd7ff2e6f9e916e9fa257c0ba1361d4b5ce6dae92f960dd2d"
-    },
-    "study/42s/sentence/40018a9423b8a592071f@40018a9423b8a592071f3c1b3b8153753b2df0e018aca8828dad6c4bc3aa15ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "The prevalence of frailty has varied",
-      "sha256": "5f11762c29e8ee0ce62bed91fada8dd78ba7df4139f9c7dc48b65aeaf9a6290d"
-    },
-    "study/42s/sentence/68730f637f6814e4468b@68730f637f6814e4468b30dc12f7d67aef6a4e564046cbfc77085bdc59c49e10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Finally using the Fried definition nearly",
-      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
-    },
-    "study/42s/sentence/fe7717bb22bf1f283bec@fe7717bb22bf1f283bec2f1c49c7a6968d9e98d945a2f1df0238dfd4155841a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Transitions to states of greater frailty",
-      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
-    },
-    "study/42s/sentence/06fb72e92bdb4c28b750@06fb72e92bdb4c28b750460076000c469599e3a2a6104afa081c861e977ab392": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Frailty is about three times more",
-      "sha256": "a33a1f9b83a883e731978542a15e64d7a8ddd78aad2ff230d79c36661cb5b1bc"
-    },
-    "study/42s/sentence/bd3cbc9d46b1843952f1@bd3cbc9d46b1843952f1a8f9af7b169a5be64a54f22c06f7139dbc5aab1ec1b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Prevalence of frailty in younger HIV-infected",
-      "sha256": "13f9b6920fc1a0a45d4435197a80d53debd66eaa7ff7cba39425d7d338c76712"
-    },
-    "study/42s/sentence/b92763189176e967719c@b92763189176e967719c91110ad7276e39745d2a1de562ffcd8d06d8dd406d8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Duration of HIV infection and other",
-      "sha256": "6487a5646f53a9f8612a9036ea1787c182caafce0c15178a05872859505eae07"
-    },
-    "study/42s/sentence/55ff7f1ba40dfa226fff@55ff7f1ba40dfa226ffff4087409adcef1b0efafce6874c9440cde6bdedb2f6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "The presence of clinical AIDS previous",
-      "sha256": "dddca7a71b5bdd81634296af246cf0c1d4423ac2119b3e6d61cec9796a511849"
-    },
-    "study/42s/sentence/eb41e7b94677a8a5d829@eb41e7b94677a8a5d829d3eca63973d5e44988dce508450f1d04cd1b505be34c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 629",
-      "firstSix": "for End-Stage Liver Disease MELD predicts",
-      "sha256": "1501000502d845713dbfbfe277fff0d6aa489eb2b0cf3514fb10c0654dda94a4"
-    },
-    "study/42s/sentence/de3716f22fcfdaced553@de3716f22fcfdaced5539a6a1449ac030dc1648bf5295b1d8b7c61c0abf49efb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 629",
-      "firstSix": "One prospective study of 487 patients",
-      "sha256": "303f475be7f6e72308f9a8f2f15e5b010554d8084cb1b2cb0d941ce1780d09eb"
-    },
-    "study/42s/sentence/27ddc6c986fa55080e2a@27ddc6c986fa55080e2a58e5b1187c3939345619b4e31dc616a5255d0ab48bbc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 627",
-      "firstSix": "In these cases the conceptual framework",
-      "sha256": "768d9e90b0b24b6b24d7a2b151b856df3846dba144c7a01c25fa260cf0758d3b"
     },
     "study/42s/row/9ecfb7a16367ad19a97f@3fde29994f8c3098754afec6e4f037bb44220ad819379158900f6601249580ea": {
       "source": "Hazzard 8e",
@@ -148760,12 +148460,6 @@
       "locator": "p. 587",
       "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
       "sha256": "aae5b489afec081176a94af7a0eb78942d81745697c01531c630d46a388db93c"
-    },
-    "study/42s/sentence/51b267d9be51d07ac53a@51b267d9be51d07ac53af674d8b61bd7a8987a91de6cdb51aba2783bbe7c5727": {
-      "source": "Hazzard 8e",
-      "locator": "p. 124",
-      "firstSix": "This category applies to people with",
-      "sha256": "2affb8c4e2478510138ac761393a7ea74983c251a2235aacdfd3eb91cd767dc5"
     },
     "study/45s/sentence/48476bf2259fe99b5ad2@48476bf2259fe99b5ad213c82ce20ab7042940801b030597eb746a3d6f03e54d": {
       "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml",
@@ -166716,6 +166410,12 @@
       "firstSix": "BASILAR ARTERY Branches of the basilar",
       "sha256": "d0dcd0fc4e38688ece86f3a1b572be6461e44c43ddbb020bc7d10c41837b5bff"
     },
+    "study/articles/sentence/74d5f813999052479d77@74d5f813999052479d77b9feb6ece235ea8d138690f4557f0bfc5ee6f675cf9c": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
     "question/mcq-7c8fa25ec27c548ea01bc678/option/1@ee49798f51679a41bd5d439ab2f8560d4b58ec991ea77bfcc47ffe26f3eb99e4": {
       "source": "guidelines/PMC10087740-2023-hip-precautions-arthroplasty-fulltext.xml",
       "locator": "section: Study characteristics",
@@ -166805,6 +166505,12 @@
       "locator": "p. 637",
       "firstSix": "Best practice guidelines recommend the Timed",
       "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
+    },
+    "study/articles/sentence/fbf61bf3adc8d546a11b@fbf61bf3adc8d546a11bdd9580af9f84e6011d2fe2249bc58abb322e01533707": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
     },
     "question/mcq-4bd44c1b63181235607f0841/option/1@69b0352f96d768d0d4b8909e02c4759bdfc1bc7d6b91d4d8adfd8c8ead50de3b": {
       "source": "Hazzard 8e",
@@ -168047,6 +167753,12 @@
       "locator": "p. 3493",
       "firstSix": "Patients with LBD are sensitive to",
       "sha256": "93338ec3377dce7ffbf1808df33d075c37e31fd0fe12a25f60da41e98a915a74"
+    },
+    "study/articles/sentence/e355fcdf662b91e24c1f@e355fcdf662b91e24c1f13c27d9f928afc07e11a75dcff537d18394938ee15ec": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
     },
     "question/mcq-8180581eed958ca16d78940c/trap@d8e71b41deec6e707ea324060105308b56998ceb1dcbc9392186d57c8658c764": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
@@ -172067,6 +171779,12 @@
       "locator": "p. 306",
       "firstSix": "Consider potential alternatives a dose reduction",
       "sha256": "85e92746d959623c863150dc854c2af9244d012b4c7ef90025a58a066bdc0295"
+    },
+    "study/articles/sentence/718d0c89637a6f9a1dc1@718d0c89637a6f9a1dc1a758416c98d0a507cdfe3f74de62a57057204ce09b3d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
     },
     "question/mcq-6391efa1061274125cfe4d1b/option/3@3a6fbd16ec03b79a106a3598e3677a06ba891e2c8a84f60572b8bef1889d6615": {
       "source": "Hazzard 8e",
@@ -179749,6 +179467,12 @@
       "locator": "p. 813",
       "firstSix": "In older patients with diabetes mellitus",
       "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "study/articles/sentence/cc285d969f2ec11c5697@cc285d969f2ec11c5697250c584f388043a5dac277b105a3bf10de2b01a48656": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "The six clinically defined stages are",
+      "sha256": "10b311db3ee809eca36e84aa375c72bb992aa833df286c963d8df472141dbc6f"
     },
     "question/mcq-7edc67e3460bd7dcaca620c0/trap@235747de51b411a39d48d2ef756ee3439939c98e15d3ccee99ccb4bd9e085436": {
       "source": "Hazzard 8e",
@@ -236938,23 +236662,11 @@
       "firstSix": "Even healthy older adults may exhibit",
       "sha256": "f6e47adb8684b6ced82624b5424c2823fb9231f42b7aa7cb28df27590d939281"
     },
-    "study/42s/row/65e8ea04f51dc4b90652@570463c693896706527685cce1a9c5b1449e4de7506d26edb08c0bc2b52ab1cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
     "study/42s/row/8bf72663b8b141e42ee6@8cd3fdd96ff95e2a13dc3f724bfa99dab57f3d0f0c75007da69431f8a0afe49f": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
       "firstSix": "Rolfson et al Age Ageing 2006",
       "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "study/42s/sentence/38a859f2b19a5894e238@38a859f2b19a5894e238ce73531082afc20fc33beb15ff2fdfa239b31f81aa5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Use of a broader definition of",
-      "sha256": "98900403e8f3ae5c8c2cc4f85c56d5d35172c36a6aa776ebc75f4a50f8312a9f"
     },
     "study/42s/sentence/f50711f7cf58b7826f57@f50711f7cf58b7826f57b3f17c86f9fd74a898f9981a9276cfa4c53e93b0472c": {
       "source": "Hazzard 8e",
@@ -237071,12 +236783,6 @@
       "firstSix": "ניתן לבצע מדדDeficit Accumulation Index or",
       "sha256": "646da9f6aefa7dcc3ea921a95ad8a63d7bb265f5437910c72df3b7a8e55bcc7a"
     },
-    "study/42s/row/65e8ea04f51dc4b90652@699cc9face94f08e0cd700015a4f3f134d111b84e42f9d2692de8d089e270683": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
     "study/42s/row/8bf72663b8b141e42ee6@0db84f16360dfccec7d681a1089005093010755f6dae236268e63d5c0d978f77": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
@@ -237113,12 +236819,6 @@
       "firstSix": "Frail patients are started on dialysis",
       "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
     },
-    "study/42s/row/dc284ea2c6140401dc95@ab43683a176886daab0f8c51926f90135675c2423c6579ea35e6c4a899c1a739": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The FI in particular is the",
-      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
-    },
     "study/42s/row/88234c1678d6a047debf@7cb8ed4f587ed4e5e2e0d4f655e3e73628f062431f8a47a446e063d3ea12f598": {
       "source": "Hazzard 8e",
       "locator": "p. 627",
@@ -237142,12 +236842,6 @@
       "locator": "p. 621",
       "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
       "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "study/42s/sentence/b7a7efbcb6117c37831e@b7a7efbcb6117c37831ee07fb16b39585e0d2b5ade21575953193b864a541a2e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "wood et al J Am Geriatr",
-      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155"
     },
     "study/42s/row/c7472a7a4acb33668a25@12df1824c589e4f3377ac269161df930f925bcd1ba7fb4107a9c5379e6b56b19": {
       "source": "Hazzard 8e",
@@ -237173,18 +236867,6 @@
       "firstSix": "Insulin resistance predicts incident frailty and",
       "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
     },
-    "study/42s/row/dc284ea2c6140401dc95@b19b7dc39a8ae69681a11ca687e9f4ba765bc013ec77268bb217b4789731c73f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The clinical version of the FI",
-      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
-    },
-    "study/42s/row/dc284ea2c6140401dc95@5075dda3eb35ef50e8f2a840217d60432e0394cd3b4efa3cf92d7e264da84c10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "This approach conceptualizes frailty as a",
-      "sha256": "3e8dc6f0d8f0660cd765810988027a109d03310de352006d81f6745b5ae0d743"
-    },
     "study/42s/sentence/e6b9c79f5402089f0119@e6b9c79f5402089f0119195eb01898c821afeaf3064da5ce85079181cac0b63b": {
       "source": "Hazzard 8e",
       "locator": "p. 620",
@@ -237196,12 +236878,6 @@
       "locator": "p. 124",
       "firstSix": "This category applies to people with",
       "sha256": "2affb8c4e2478510138ac761393a7ea74983c251a2235aacdfd3eb91cd767dc5"
-    },
-    "study/42s/row/dc284ea2c6140401dc95@e9a81b4b571c27cbb9e1dccd3bd093d06594f1725a2d2ab5d7a23b979805396f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The FI has a strong face",
-      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
     },
     "study/42s/row/c7472a7a4acb33668a25@00054151d0845811564e787edc1fa8ddc49fc9870e396adee7ba2d8d6c3a0134": {
       "source": "Hazzard 8e",
@@ -237251,18 +236927,6 @@
       "firstSix": "BMI 26 28 30 BMI 28",
       "sha256": "92d6cdc68bfe7c9d3f6584bba6ba3cb1e27c4595167cc4ad9b85a779290de4cf"
     },
-    "study/42s/row/9ce091d26d9258b1bdc6@72ac2c62fd54a8b98ab674316a554ee272db54377bfff3b22565acdd99de1dc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "Also no randomized controlled trial has",
-      "sha256": "195617a7eaa4657a8fb5652e5b89d8d09b44ba889ab7cd0633b4256872b31c2a"
-    },
-    "study/42s/row/9ce091d26d9258b1bdc6@8de7010799a4bf8ac380f22d6aa2ebdb21241390e7282420d50f2ab8ba542be4": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "Recommendations for Screening and Assessment The",
-      "sha256": "961cf178680683b08977ea0458612d8ec3f0f9571822fd253085fee76703608c"
-    },
     "study/42s/sentence/37dc25a481d5187e5cd0@37dc25a481d5187e5cd03964d9143e548a4512a1864cddece44b8e71f1269a9a": {
       "source": "subspecialty/2023_paper.pdf",
       "locator": "PDF p. 32",
@@ -237311,12 +236975,6 @@
       "firstSix": "Therefore Rockwood and collaborators developed a",
       "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1"
     },
-    "study/42s/sentence/f8f673dea96feb626810@f8f673dea96feb6268101954f2ddc4d6e0869bfe3c13ceede1a100397483a2d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "Indeed the FI is one of",
-      "sha256": "73e2ee5a87badc46cc34c4c68a2214a4f2cf01d1586566c7b15b71497cc2a963"
-    },
     "study/42s/sentence/6cfba517ca85d76dba8c@6cfba517ca85d76dba8cce55c0aa3917d4631f6f1a708b10235508b1e6f431ed": {
       "source": "Hazzard 8e",
       "locator": "p. 617",
@@ -237328,12 +236986,6 @@
       "locator": "PDF p. 1",
       "firstSix": "6 7 8 Terminally ill CFS",
       "sha256": "29434583dc6a3d489abcfa6ea90e6582d09c45fe0ffe5b2b2875a78c39d7816b"
-    },
-    "study/42s/sentence/806eba14f822e7c0302f@806eba14f822e7c0302f751ce6e9962b980e6d91513e0bcb5efe159318ae44df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "The relationship between frailty and body",
-      "sha256": "02798a0d3884a0676917e19148a72b97521f0520fdc877e023589f67c452cad7"
     },
     "study/42s/sentence/d36c602f86124ffa43f0@d36c602f86124ffa43f00f87a0a5615b7920de978f979d53ccea548cdd23a460": {
       "source": "Hazzard 8e",
@@ -237365,29 +237017,11 @@
       "firstSix": "Weakness Grip strength lowest 20 by",
       "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
     },
-    "study/42s/row/ba40bc95b1e617c3823a@7aef2d3cf2beeea4f9b1d3a243ae00cf0d15dc9e077a527b84b4a3afc279ceb7": {
-      "source": "guidelines/PMC13871693-Fried-weight-loss-kg-lb-percent-fulltext.xml",
-      "locator": "section: Physical frailty",
-      "firstSix": "Weight loss was considered as unintentional",
-      "sha256": "3c8b33e3eaf8e3c444f31cf9d9162b76f2750c8ff380a40cf5aeb921d99e1d80"
-    },
-    "study/42s/row/8f9eb77d1c36ef93221e@cb5b2cc6e66ddf571fec6d04da708baa01172f6170995d4b4847f2e1686f8fab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "In particular the phenotype of frailty",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
     "study/42s/sentence/426b3d5da014bdc34be3@426b3d5da014bdc34be313e36ad1a31c3c1183740f1209897f7184174b364c78": {
       "source": "subspecialty/2025_paper.pdf",
       "locator": "PDF p. 15",
       "firstSix": "ביצוע מדידתHAND GRIP ד",
       "sha256": "ad748b04806f9784a97fbabb207ba9afe3386e2f7ce0c464c44cc43c5716beed"
-    },
-    "study/42s/row/9ce091d26d9258b1bdc6@e59f15090f6ac5433ed8cf62ce779863dda9e5fdd49569e135fa09e473d15cd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "The published report from the conference",
-      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     },
     "study/42s/sentence/93c960a46086320bf039@93c960a46086320bf0396a5e13a0a0b4625b00045afcfa705708b63832702591": {
       "source": "Hazzard 8e",
@@ -395404,64 +395038,6 @@
       "firstSix": "למשל מזון חשמל טלפון וכד לוח3.24",
       "sha256": "89101a063716d1f8ad2725fc5d201fd08cb4ba2186d7ec7abf810e75f9414a9e"
     },
-    "study/42s/row/29b63cd443637587788a@f3aabc856f3096cb83bf945a8b7895ded5af5cb87861afb42d146a068781cb14": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "wood et al J Am Geriatr",
-      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155",
-      "conversions": [
-        {
-          "from": "10 ft",
-          "to": "3 m"
-        }
-      ]
-    },
-    "study/42s/row/29b63cd443637587788a@2b3cd5ec4c6a4f2bbed2c6da05b0686299946239fafb8c703371a1ec6ecf7428": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "6a78a99322b614d2da31d746838f9ec4d42e22cf8003abbd1cae7da77f376fa8"
-    },
-    "study/42s/row/29b63cd443637587788a@6f4e4a45d2f3b5389aaf480b9c9b01046a944bc3fbc3cac47fc176368ce2d997": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "wood et al J Am Geriatr",
-      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 622",
-          "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-          "sha256": "6a78a99322b614d2da31d746838f9ec4d42e22cf8003abbd1cae7da77f376fa8"
-        }
-      ]
-    },
-    "study/42s/sentence/68ff92ef1afc3a1e9455@68ff92ef1afc3a1e945549183ce1e3b18cfcaeaf71e11ba1d8a1122b59d65f0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Severely frail if meet both criteria",
-      "sha256": "681fd598e023559b039c882e06594a9c044d2708ba4b917b84e187129fc3f1c8",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 621",
-          "firstSix": "Rolfson et al Age Ageing 2006",
-          "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-        }
-      ]
-    },
-    "study/42s/sentence/d5ddf7f879666612d842@d5ddf7f879666612d842c93ac2d3cf55bd9e014cb07f95d63ecb4ece920e704e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "wood et al J Am Geriatr",
-      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155",
-      "conversions": [
-        {
-          "from": "10 ft",
-          "to": "3 m"
-        }
-      ]
-    },
     "study/43s/row/550a63b46fccfe9e9f24@e26b8c084ec54f7ebd2aabdb7d941ffb4e6a2257459325fd2fc3670d3e0934ec": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -455080,6 +454656,1360 @@
         }
       ]
     },
+    "study/42s/row/4c4a0e464d32e908b8e5@570463c693896706527685cce1a9c5b1449e4de7506d26edb08c0bc2b52ab1cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/42s/row/dc017700b8805ecae38d@120f71bf746e90e97d0fbbec3922f534aa45da4083d1451de14a9e537e35b8b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/42s/sentence/2a67a10c21cd7be7744c@2a67a10c21cd7be7744c93e21a886f477bbc304a12f3556edc19bc854ea93c08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "After the age of 70 fat-free",
+      "sha256": "97cba04dabcae57bff8f2c821e66e1a46866a98e38da3faace0bbbcba6c8cacf"
+    },
+    "study/42s/sentence/3d6e0e83968a181826e7@3d6e0e83968a181826e7c32a57f35cffc389013429044edf03f67a30276270b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Finally using the Fried definition nearly",
+      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
+    },
+    "study/42s/row/eba9cf040f11daf9348a@eba9cf040f11daf9348aadbf45eccdccfee9e2faf563354364c00872f318d3f7": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "6 Moderately Frail People need help",
+      "sha256": "46f45b7f333d1dec4a90a723d29bb3ec5e52efde379392aa612c264fefcdf5f9",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Inside they often have problems with",
+          "sha256": "b505812696e969fb4375a548be3e099eb21292c3c012277bd86e242366969e96"
+        }
+      ]
+    },
+    "study/42s/row/ee3fd0612ef72008cced@ee3fd0612ef72008ccedfc32e64fe46ae5d1764c8a54d49ae7d645d41558ecec": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "7 Severely Frail Completely dependent for",
+      "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Even so they seem stable and",
+          "sha256": "4aebaa3530e3db74b5d936c642bf1777c9f2ccef4bf5f57641ea919aab4dfd6e"
+        }
+      ]
+    },
+    "study/42s/row/5938a5a8ed2f0d3d507c@5938a5a8ed2f0d3d507c46c9323810675fdfa6049c8c33c6888ce16de1e6a4e5": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "8 Very Severely Frail Completely dependent",
+      "sha256": "7b628b57ca7baa3b03b8aa44581c47adea9e727996889ae187faffece4eb2bc1"
+    },
+    "study/42s/sentence/68753c4e2708bdfc6ba4@68753c4e2708bdfc6ba417cffde2ef26b2d6536a0ac4b9560715f3f2925ff7c1": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "For individuals screened as positive for",
+      "sha256": "948a37f9f60d9d7edebd2209810764feeddaa6ce45029bda43734fb254215015"
+    },
+    "study/42s/row/e9b4a4cc6056875794ab@cc182312bbee4cddae4daf4703d7b7522eb865443395947311ab67ce3c98cab9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Consequently it is difficult to predict",
+      "sha256": "7d25e39ffdcfbe5e18c6906fa004def316479938dd4f08f01c9988128c2e7612"
+    },
+    "study/42s/row/8a546ca3d4590edb0f88@472aaeccd1597647ea212f8dcef9dfd591d8436100e68385a976e3e1c26f4841": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Sarcopenia loss of muscle mass Weight",
+      "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Weakness Grip strength lowest 20 by",
+          "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+        }
+      ]
+    },
+    "study/42s/row/e740a960f27e7e44ad5d@6eb59553617b53919d08345949782c467ab80c87688e2e3cec6ab7ff789277e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frailty is about three times more",
+      "sha256": "a33a1f9b83a883e731978542a15e64d7a8ddd78aad2ff230d79c36661cb5b1bc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "In the CHS frail subjects were",
+          "sha256": "e0b49c0b1d0ffe1b3fd04d520814a370f0a57c1b4d1560a0be953c859cb8bad4"
+        }
+      ]
+    },
+    "study/42s/sentence/d6c3b275b5d2d500699a@d6c3b275b5d2d500699a1e9856f654c1844010debd7e5ef280c52581dd490c82": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Recommendations for Management A comprehensive care",
+      "sha256": "6c55a9447be8141d84f3048609829fe15f57d686c15bc35f1df0c838ed67820b"
+    },
+    "study/42s/sentence/e0fae50b78618cae1df9@e0fae50b78618cae1df9ba26f641d24ed75e38f958f7cf761c88aff758655014": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Recommendations for Management A comprehensive care",
+      "sha256": "6c55a9447be8141d84f3048609829fe15f57d686c15bc35f1df0c838ed67820b"
+    },
+    "study/42s/sentence/707b2fb1576569bdb7bc@707b2fb1576569bdb7bce9a950f8ec0ac9a02404cb3c9d4f60f63d9856b21673": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The most relevant operational definitions are",
+      "sha256": "2224dcd98ac09b07246c8a231bc59bb00bccf45253b36eb12fbcd2294706270f"
+    },
+    "study/42s/row/6a0cbd27fc905c8fa238@ba5d727ff44b2378b8635d845d8b16d805ba7d56f56af3ab61ca577be48ebb09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Individuals in the CHS population with",
+      "sha256": "6fa78b244cea27ae13d2fb3f712f10cb4db181bc528e288cf438e6eb9897aa8d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "CKD even at earlier stages has",
+          "sha256": "021bf4e39efbc7f698af6d0c468e25c8bc179700b0d4ef8fa78dfaae98e40cbe"
+        }
+      ]
+    },
+    "study/42s/sentence/086d5b44356ab1f20c42@086d5b44356ab1f20c42b47a1809006695e46e8e6715a218e91e6d5b3ac7f596": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "We then ask about four features",
+      "sha256": "d5e1cbaa0967cfe4d73cb00d3e37dd7ea6422f23a3a91b4b5a89cee7471a4550",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "It's all about the baseline If",
+          "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
+        },
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "The baseline health state is what",
+          "sha256": "171bcf72adb52723c52b1f17317d67e159c945d5f3e1595d34dc0f863966dab6"
+        }
+      ]
+    },
+    "study/42s/row/4c4a0e464d32e908b8e5@65aad21d6cf9103f5531b53d6cfc2b0b3838b826cefbdb6ca0234f7d5143d019": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "3 Managing Well People whose medical",
+      "sha256": "ee1b42344abb24891c413a6267a2fc4d03e055dadd85fbe1cf883b26f1025fca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 621",
+          "firstSix": "Rolfson et al Age Ageing 2006",
+          "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "LIVING Previously vulnerable this category WITH",
+          "sha256": "14ed20c871c85ae116e4e9c997ba7bb0ed3761e9241893ac58263df336defc3c"
+        }
+      ]
+    },
+    "study/42s/sentence/ea101265b90b8bbe978e@ea101265b90b8bbe978ee0924f6d6d68a356310c89b461267f2bfd64bf10ec1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "As a consequence the term cognitive",
+          "sha256": "4fc3a34a80ee295cff3d5d319384f2ea9c1e2f9476a3c1dda18a213f333f8438"
+        }
+      ]
+    },
+    "study/42s/sentence/8be2f8ef9510fe8b6186@8be2f8ef9510fe8b61862ec7fdd4c06d89dce0b33f5a7cf53247d7fefba1ead9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Walking time/15 ft slowest 20 by",
+          "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
+        }
+      ]
+    },
+    "study/42s/sentence/1bba13924bde46e9df6b@1bba13924bde46e9df6b155964979e5e5d5a51f4df22994b9e23d0917f281f93": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "study/42s/sentence/f9425e70e58c21cfc3bd@f9425e70e58c21cfc3bdd0edc5819cff3abcd221fe84905873ec88a16d17d15b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 617",
+          "firstSix": "However the rationale provided in support",
+          "sha256": "abf1afa46fe503d072963a2858cd77f81bd0807bf26626a9ea0b25d6514312c5"
+        }
+      ]
+    },
+    "study/42s/sentence/e0032ec7501f8325bcb9@e0032ec7501f8325bcb95f873028dd1e11f4c4b74ad8824ac25411f8a1ad8b12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Interestingly it is becoming clear that",
+      "sha256": "d96e3ad1fc54e22f4ea41c338cd99e15775cb9a87671e8a6df73d3be6d35815d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Indeed the subgroup of older patients",
+          "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+        }
+      ]
+    },
+    "study/42s/sentence/5872bcd1bf0be6446386@5872bcd1bf0be644638628753edf84810dfd49e00eae54d1793f646ae0fa0429": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "study/42s/row/2c349e57ea153a61d27d@98e356ebfbc2abe933d1f4cc6251be056b566c2e49709d769980405e1434b849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "In the CHS both frail and",
+      "sha256": "f8ffd7a3f86f21443a768c08517b5072b2078d55999592a738ea27b9f13f308e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Thus there is no doubt that",
+          "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Insulin resistance predicts incident frailty and",
+          "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+        }
+      ]
+    },
+    "study/42s/row/fce6ecf03fc3abdc5fb8@ee3d7d1a124947d00b5c38fb1bfa708bb82aa3fe8830e70c231237651781104e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frailty is also extremely common among",
+      "sha256": "0cdff7ed3e2ac101f0105095a5e2ef4ae90afecb4ab9df2f823b36675b9e1c32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "In these patients frailty may be",
+          "sha256": "03e41faa47f441ad8cd3605e4136856df93a6783c8bde684601a66c361f552ef"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Frail patients are started on dialysis",
+          "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
+        }
+      ]
+    },
+    "study/42s/row/117ed22c4d3d39f97ef7@117ed22c4d3d39f97ef7087903b1e2624b4e9653664a8091f56d87b975a8a472": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "While frailty incidence Negative Energy Balance",
+      "sha256": "12d0e26d33201fe6d1d5266004901cce896601de578755f7878df15d1511ea3d"
+    },
+    "study/42s/sentence/65cc7e122d41ca9c37a0@65cc7e122d41ca9c37a0f075b4dedd103fbb85fa7ad36734ff8244ef39ed8346": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "לפי ה CLINICAL FRAILTY SCALE איזה",
+      "sha256": "e5a46c106e84332343f304e289bf0c214e6e706c09d67d8ce1ab454bb734f769",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "ציון7 22",
+          "sha256": "a47681884267d4c9ca8250744781f968270d71ca9005e149d8600f0c384e183d"
+        },
+        {
+          "source": "subspecialty/2024b_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "21ד",
+          "sha256": "29e8643159c203985f07889aa3bfd506685640da4ae86b4d59ae2ac45aaad990"
+        }
+      ]
+    },
+    "study/42s/sentence/8ce07ebace4844213323@8ce07ebace48442133230fd7dd9390c417a0e62461c01aa96000cd3e8623d58e": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במרפאה קרדיולוגית מעוניינים להכניס בדיקה לאבחון",
+      "sha256": "faadb14d9e779eec46360b8a91c0babfe08623988dd074d2c33453699d879e82",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "ניתן לבצע מדדDeficit Accumulation Index or",
+          "sha256": "646da9f6aefa7dcc3ea921a95ad8a63d7bb265f5437910c72df3b7a8e55bcc7a"
+        },
+        {
+          "source": "subspecialty/2025_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "23ב",
+          "sha256": "adb9a190584dd1efb8113d0cfb5caa1be3d45fdc324f52dbd4a419ada99e2c00"
+        }
+      ]
+    },
+    "study/42s/sentence/b29f994c30435e4de14e@b29f994c30435e4de14ed9174f7936e520fb23f58b1523378d4d1609909c1c92": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Recommendations for Management A comprehensive care",
+      "sha256": "6c55a9447be8141d84f3048609829fe15f57d686c15bc35f1df0c838ed67820b"
+    },
+    "study/42s/sentence/f00fcf6bed823f9b1d01@f00fcf6bed823f9b1d017507b8fa144e44440fc17b975362ae5681c796ce814a": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Levels 5 to 7 relate to",
+      "sha256": "994a0a8f48d3ed1404e85da4517cfe54fde6c8498beaa557dcd44d452270ac51",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Varying degrees of dependence in instrumental",
+          "sha256": "e2e1817ecddfd3488a856a904d463a93cba7441d9f9e80542835fae050de99f7"
+        },
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In Level 7 Severely Frail there",
+          "sha256": "88dc0dde555bae46ecf42b30db2088e2390aaead75771ec90fb693e69942bee1"
+        }
+      ]
+    },
+    "study/42s/row/c6ba4b82570d8579a845@ab43683a176886daab0f8c51926f90135675c2423c6579ea35e6c4a899c1a739": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+    },
+    "study/42s/sentence/cb6f2610d99863d6620d@cb6f2610d99863d6620d345648485588d40bdcf3e1fe1ba4eeee1cb7d435317d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "FRAILTY IN THE CONTEXT OF SPECIFIC",
+      "sha256": "3e29c91452bb6801f869b0eb9dcdd43db209d7b56da4589c6a7d91e2accca69a"
+    },
+    "study/42s/sentence/1e7206344b9cb8b640cb@1e7206344b9cb8b640cb3a58518bd0491ac348a7c7d5de74d280ad4aa8542e5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a",
+      "also": [
+        {
+          "source": "guidelines/PubMed-11253156-Fried-2001-frailty-phenotype-original-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "Finally it provides evidence that frailty",
+          "sha256": "14248c06a63d4a3c449a3e72dc33a63c0870de7dc8798d32b364ff607b99c61b"
+        }
+      ]
+    },
+    "study/42s/sentence/b3c9fcd0580e4a7a3f9b@b3c9fcd0580e4a7a3f9b10dd689f20f3a445c4e572eda6087b1bce91be2b04d4": {
+      "source": "hams/Hams8e-ch26-Frailty.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "111 While reduction in frailty may",
+      "sha256": "b8cc124d9404dc92cd226b7a0a022b15d0636463c52894a7c0e0b60fab7d9b81"
+    },
+    "study/42s/row/fce6ecf03fc3abdc5fb8@6cbcf2282d317943da257c5b32bbcfda5d6ad146202ddc4d087535c717c3ca09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "In these patients frailty may be",
+      "sha256": "03e41faa47f441ad8cd3605e4136856df93a6783c8bde684601a66c361f552ef"
+    },
+    "study/42s/sentence/85817d8ceaf70bb36067@85817d8ceaf70bb360670ef107692159bb692c2fad5affbdbde3b84405a5a38c": {
+      "source": "guidelines/PubMed-11253156-Fried-2001-frailty-phenotype-original-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "This frailty phenotype was independently predictive",
+      "sha256": "7f8eab0f608980a339f7edcadf759c441bdda38366c2f9de88cce1e068106352"
+    },
+    "study/42s/sentence/83fb5db938618d269eff@83fb5db938618d269eff83d44e1820316fff012837d2a07acfa65ecbf0ef0ae9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Moreover frailty increases the risk of",
+      "sha256": "07a5a7d186b7b341cacf2a464b304b6b6342888bd9fc4d7154012b36b7290931",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "In particular the risk of dementia",
+          "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
+        }
+      ]
+    },
+    "study/42s/sentence/47fc2f4ff8c3bcfd33b2@47fc2f4ff8c3bcfd33b27534a13e93945cfd1bfbb07430d6424548f3b9dc768d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "study/42s/sentence/6374377abc7d8a9d31cc@6374377abc7d8a9d31cc28cbbd840a3c681f506270cd6d273b1da987495c7bb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "The first problem is the lack",
+      "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
+    },
+    "study/42s/sentence/d7165c3ade48688ddfaf@d7165c3ade48688ddfaf2334ed6c7c1b5236ca660f32b773ff40e8171bc89efc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 623",
+          "firstSix": "The FI in particular is the",
+          "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+        }
+      ]
+    },
+    "study/42s/sentence/b7b52ad6f96433577e8e@b7b52ad6f96433577e8e9a6ea8f389705794b365d906b4dd497df0f2c39d76ef": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "study/42s/row/8df9f04a0efc81a1c049@8df9f04a0efc81a1c049e0d7fd1acfd8cc1010409acced624b205b7f9c8a7f98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "An additional and relevant characteristic of",
+      "sha256": "6bc3c6162f67de40bb40bb918f537cac5b8fdda69fc00913d2a976b02ca1082c"
+    },
+    "study/42s/row/1982736b8bfb06e4e8e7@af1c2d22a88add545bd7505bc2d13033dca2687451cc2e170b4febb2a4af2d4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 624",
+      "firstSix": "Signaling Networks That Maintain Homeostasis A",
+      "sha256": "f50c7dd353eae5887373b1b026bc3ecdf222ca2d990a9e15b722e38f5c58f20a"
+    },
+    "study/42s/sentence/43281a16550ce6152135@43281a16550ce61521359c3717d33e34cc0a4aee5e487d4151898400f4a1c912": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "If the person themself cannot tell",
+      "sha256": "f8db8ff584e489a99e3d28634c5438923f0863b3d559d6642ba1fb6665f56320"
+    },
+    "study/42s/sentence/105002ff6e949d5426c4@105002ff6e949d5426c4faef9d88365342c96ca0365b29af1daf405b897afc81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Interfere with the ability to function",
+      "sha256": "8ccc13bcf4899e1e1628269f1d1a0a935f15cb0034ee98dfa8655742145dbd31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Represent a decline from previous levels",
+          "sha256": "dfaf1ce56282d1968d278bd254fe9d11b8dcb646280a25326646b763734d0b40"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient maintains preserved independence in",
+          "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+        }
+      ]
+    },
+    "study/42s/sentence/6614c2c943d4825cffb4@6614c2c943d4825cffb4a982ee7407f5935409714db41cea070bb5c7bc0f302b": {
+      "source": "hams/Hams8e-ch26-Frailty.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "110 A review of current literature",
+      "sha256": "076f0c4d7d7e8e575ed366e79607a5a9c00059a6e84cee519a62ca47342aa372"
+    },
+    "study/42s/sentence/6824cfd2b02a0161d15b@6824cfd2b02a0161d15b21d88ecb73b61883f61a9ac331972eee11c464cd6cf1": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The CFS is a judgementbased tool",
+      "sha256": "6857b19994c6478cfd720b7246549bc21cfed2ee983c0f50267b27a0396bd130",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "They can do personal care with",
+          "sha256": "e1f3ab845ad9b6f086916b0e8bff8d182b06316e106d5082a82301d34123ad5b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "In severe dementia they cannot do",
+          "sha256": "6445221181c9977870c49c4e2f4092ab33c6bc7a3229cc6da4f181b6ed45e84d"
+        }
+      ]
+    },
+    "study/42s/sentence/ad4e2c2342867f93f14e@ad4e2c2342867f93f14e736adad4bb9b441a5e672e9a5cb6958605c5101b427e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Among community-dwelling adults aged 65 and",
+      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 626",
+          "firstSix": "Moreover prevalence of frailty increases with",
+          "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
+        }
+      ]
+    },
+    "study/42s/row/1982736b8bfb06e4e8e7@e767685fcfba74ca118f2fdf5910c33546d86b63710c5f6c627eed5e41ad2562": {
+      "source": "Hazzard 8e",
+      "locator": "p. 624",
+      "firstSix": "Signaling Networks That Maintain Homeostasis A",
+      "sha256": "f50c7dd353eae5887373b1b026bc3ecdf222ca2d990a9e15b722e38f5c58f20a"
+    },
+    "study/42s/row/2c349e57ea153a61d27d@f42159799129365a5d2eb6249d209fb199d5b71565267e1cfa7c9fd282189775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "study/42s/sentence/af56fe0c876dfc73caa0@af56fe0c876dfc73caa0707caae60be50887ada25e0b26749c7612f9f154274b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "study/42s/sentence/6dfad92ec0f08b01b37e@6dfad92ec0f08b01b37e113e28bd2e87b821ec3becc45e98125c1603ee1d052c": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 617",
+          "firstSix": "Also no randomized controlled trial has",
+          "sha256": "195617a7eaa4657a8fb5652e5b89d8d09b44ba889ab7cd0633b4256872b31c2a"
+        }
+      ]
+    },
+    "study/42s/row/c6ba4b82570d8579a845@5075dda3eb35ef50e8f2a840217d60432e0394cd3b4efa3cf92d7e264da84c10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "This approach conceptualizes frailty as a",
+      "sha256": "3e8dc6f0d8f0660cd765810988027a109d03310de352006d81f6745b5ae0d743"
+    },
+    "study/42s/sentence/e18e94f94c4ae9bb6707@e18e94f94c4ae9bb670710cbf9deaf8e27afab1a7207f81b17847a7cbd3a3ebc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 623",
+          "firstSix": "Indeed the FI is one of",
+          "sha256": "73e2ee5a87badc46cc34c4c68a2214a4f2cf01d1586566c7b15b71497cc2a963"
+        }
+      ]
+    },
+    "study/42s/sentence/c272a3f2d9ad69d54920@c272a3f2d9ad69d54920f53231cfe02643fa5d7ab37cb8c90dc69a1eb6d8142b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 615",
+      "firstSix": "Although there are many operational definitions",
+      "sha256": "56ee2c002b7d606a8de339b8e1f3473e598aea03710104b71347506358547e00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 623",
+          "firstSix": "OTHER OPERATIONAL DEFINITIONS OF FRAILTY There",
+          "sha256": "b0e3ee253624d17abd76bf4a369221a721dad1b8d5d83684d42d8d3c5e0363d0"
+        }
+      ]
+    },
+    "study/42s/row/c7d3523d42d4647c1a49@6c64d8cdb1593a5251dfff8b012972f49c30180aeb8905e779e17e4bda2e12c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "In the initial phase RMR may",
+      "sha256": "31bf98435955eeb33a1b5b924b63167bd7adfd7d0e9d763aae30f85e6be43925"
+    },
+    "study/42s/row/c6ba4b82570d8579a845@e9a81b4b571c27cbb9e1dccd3bd093d06594f1725a2d2ab5d7a23b979805396f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "study/42s/sentence/7c5a0872ad567744e33b@7c5a0872ad567744e33b1093d78dfe4287576485f831ce33356522df71ebf566": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "However given the increasing prevalence of",
+      "sha256": "831a4d5205e6a6831ce38ad575669ed9fa265f4de379d6249762491091572bf3"
+    },
+    "flashcard/ch42-study-recall-8@df1d27001cecf0759e6a5cf3984758e9c907564895e139704307bc96550248b2": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "4 Vulnerable While not dependent on",
+      "sha256": "77d029d8df8a5c41e97dde7987b2d46af9e554b5f43676736e2531e00a79b473"
+    },
+    "flashcard/ch42-study-recall-8@08edc298ebf656ec2b4da73a80a6d3736da0f807b93ea61ccfaa98c71224f866": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "5 Mildly Frail These people often",
+      "sha256": "1aa311e7bf29ce1457fb166f38fa808dbf30e3430b60cd28d35cc0f539a90958"
+    },
+    "flashcard/ch42-study-recall-8@6683e07bb899c8e9cc1b4ddce054c1343cc866cc954ca816a81cf50d46975548": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "6 Moderately Frail People need help",
+      "sha256": "46f45b7f333d1dec4a90a723d29bb3ec5e52efde379392aa612c264fefcdf5f9",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Inside they often have problems with",
+          "sha256": "b505812696e969fb4375a548be3e099eb21292c3c012277bd86e242366969e96"
+        }
+      ]
+    },
+    "flashcard/ch42-study-recall-8@7a97929fb54442a14132cd91822728cc201fe7bb1ff8c2d5745440ee8f6096f5": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "7 Severely Frail Completely dependent for",
+      "sha256": "e89faa41b02b251195896b324a8e0406b762296469d3dc34bf18f0a32711f630",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Even so they seem stable and",
+          "sha256": "4aebaa3530e3db74b5d936c642bf1777c9f2ccef4bf5f57641ea919aab4dfd6e"
+        }
+      ]
+    },
+    "study/42s/row/f81c3172f20f210556c2@5d4c7e6abaa47cc03be9f7c31ae5118a3b6473eda80068608a0a32bcf08fa128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 623",
+          "firstSix": "The EFS was developed for clinicians",
+          "sha256": "886df6f9fa1bedcbdec824e59d78878501334950ba409331b43fea00d151b71a"
+        }
+      ]
+    },
+    "study/42s/row/e112484235391383058c@e112484235391383058c643f931c45810f81c7f6a9c95f0327ef8331c0e93dbb": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Weight loss unintentional sarcopenia loss of",
+          "sha256": "70f5f9493cbcdc7bd30f8f22a9cf703322bf45f50576b04d928a3065d988991c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        }
+      ]
+    },
+    "study/42s/row/cf54f432491480b052c7@cf54f432491480b052c7ae88328fd83e77f4249402997ba17672e715d4f3b730": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "5 Mildly Frail These people often",
+      "sha256": "1aa311e7bf29ce1457fb166f38fa808dbf30e3430b60cd28d35cc0f539a90958"
+    },
+    "study/42s/sentence/02e5b49b84384c7ded09@02e5b49b84384c7ded0935507f2dad7257301d8c1918915a9de53ae29680baa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "As a consequence motor units decrease",
+      "sha256": "10f13e3a2813b8b54570f9be75c63fc28af2f90332e3f97e29c08044bad13f97"
+    },
+    "study/42s/sentence/18784766166843a0d648@18784766166843a0d648bb39270186b15fbedcce8675c5679572e23c81511cc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "study/42s/row/f81c3172f20f210556c2@a2e7135f94493ea08932d4656732d8da3d5211c68dacd48f0f0419ff3d948e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The EFS assesses nine domains cognition",
+      "sha256": "2460f1515a0459e6427e56ff65599664d08f61a1d85a64cc7d4e773ccac52397",
+      "also": [
+        {
+          "source": "guidelines/PMC5955195-2006-Rolfson-Edmonton-Frail-Scale-fulltext.json",
+          "locator": "section: Methods",
+          "firstSix": "Two domains are tested using performance-based",
+          "sha256": "21ca794f9726a7088cbd91aeca3347e2dfc509f2987cf2384dec21e0a9e7b6ec"
+        }
+      ]
+    },
+    "study/42s/row/f335d007cabe4b11c954@f335d007cabe4b11c95443378b1213dfeb6fc22eeab67dc527344650fbe74b9c": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Kenneth Rockwood Sherri Fay Olga Theou",
+      "sha256": "929a8a904aa647f59f0c48378a51dc57d11657f4433b8d649417e7a1d65ca43b",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "3 Managing Well People whose medical",
+          "sha256": "ee1b42344abb24891c413a6267a2fc4d03e055dadd85fbe1cf883b26f1025fca"
+        },
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "For example consider a patient who",
+          "sha256": "881622d7c8bf98f120eed4c2c71c53e37037a689c48df38bccfa2e780f4fc93d"
+        }
+      ]
+    },
+    "study/42s/row/b55f0046e2bbd491562a@b55f0046e2bbd491562a985600e45909760856ff6c515b09e64fb940293de282": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "4 Vulnerable While not dependent on",
+      "sha256": "77d029d8df8a5c41e97dde7987b2d46af9e554b5f43676736e2531e00a79b473",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "LIVING Previously vulnerable this category WITH",
+          "sha256": "14ed20c871c85ae116e4e9c997ba7bb0ed3761e9241893ac58263df336defc3c"
+        }
+      ]
+    },
+    "study/42s/sentence/f02430beafd81f8a9c3f@f02430beafd81f8a9c3fdc495111f2c06e9f0cd2690cd8b549a04523c354172d": {
+      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "4 2 Over-65s only The CFS",
+      "sha256": "6d6aebce10c6ba527e6c9a079def267e3e58a9847673faacb098f2eabe1335e5"
+    },
+    "study/42s/sentence/3f325c3975e5d7edd87a@3f325c3975e5d7edd87a9d939c8924ec220c576a6543d38f1b16dd448ba70563": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "study/42s/sentence/e8298304219483e86cb0@e8298304219483e86cb05762f3f4a9bf40b0b2b6e0ea7ede45ce1aa2cfa1b864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Indeed at the current time there",
+      "sha256": "6eed2a0a89bebf0a5a6f14959ef9222f62fd54f898345ec5be46f7d73189328f"
+    },
+    "flashcard/ch42-study-recall-8@6bb90e3f2dee305c05a5cda5422c97fc6367098231c9f8745f6562a48901ff60": {
+      "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For levels 4 to 7 mobility",
+      "sha256": "d0eef530bf020ad6740cdd07126248c2190ac921e239d10aff06362aba006414",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Levels 5 to 7 relate to",
+          "sha256": "994a0a8f48d3ed1404e85da4517cfe54fde6c8498beaa557dcd44d452270ac51"
+        },
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "With Level 6 Moderately Frail dependence",
+          "sha256": "01d57924d44756b93438fe374cdf94b9362fa87ad8b368ace2f9b3bd2149535b"
+        }
+      ]
+    },
+    "study/42s/row/0ae6f4e063d942ccd6f4@0ae6f4e063d942ccd6f44a14642244412fc5daccd63b55c075f30f091c3a3818": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf",
+      "also": [
+        {
+          "source": "guidelines/PMC4515112-2012-Morley-FRAIL-scale-fulltext.json",
+          "locator": "section: Discussion",
+          "firstSix": "It is also easy to perform",
+          "sha256": "e23ac4b7cd8cdb6d19e49c7d25348bc9a062fa25b8a32681c4ac5b6fedaa8584"
+        }
+      ]
+    },
+    "study/42s/row/dc017700b8805ecae38d@1b7425025765b8d3a2ffeef0c4da1e417a986835d7c3c96e05835d95402deb9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 124",
+      "firstSix": "This category applies to people with",
+      "sha256": "2affb8c4e2478510138ac761393a7ea74983c251a2235aacdfd3eb91cd767dc5",
+      "also": [
+        {
+          "source": "guidelines/Dalhousie-CFS-Guidance-for-Use-2020-EN.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Level 9 Terminally Ill is the",
+          "sha256": "02294756193601294e16d71b50bf08af8b5015d7bd7815a32609a33af72d720d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "Many terminally ill people can still",
+          "sha256": "9067f76b9457ae3b9c3e2a72564d2e15033082812c8b72359ad6b03fbd9f4279"
+        }
+      ]
+    },
+    "study/42s/sentence/b4c9fd9db1f1e3188891@b4c9fd9db1f1e318889185c3695d2bbc2792ef53596508a231ac15f8eb0d9334": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Recommendations for Management A comprehensive care",
+      "sha256": "6c55a9447be8141d84f3048609829fe15f57d686c15bc35f1df0c838ed67820b"
+    },
+    "study/42s/sentence/a9169326ef3b26f5f324@a9169326ef3b26f5f32428c8b65c87ae52f7d7c9142892f6f5e1b82a1f030bef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Indeed at the current time there",
+      "sha256": "6eed2a0a89bebf0a5a6f14959ef9222f62fd54f898345ec5be46f7d73189328f"
+    },
+    "study/42s/row/c7d3523d42d4647c1a49@102ce1b742229a9fbcf23785fd4e812628bdf02d8f98b3f0a5874d903321b40d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "In the initial phase RMR may",
+      "sha256": "31bf98435955eeb33a1b5b924b63167bd7adfd7d0e9d763aae30f85e6be43925"
+    },
+    "study/42s/sentence/af505bcf01eb03e9ebf0@af505bcf01eb03e9ebf07dbd521ea3cf4ee28a487907b475cae2a109db450393": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "When frailty is identified it is",
+      "sha256": "cf80b24c14bf5600b42f85517e299eea03b18034b8b09b7b0d7753453527839f"
+    },
+    "study/42s/sentence/c42381df5f47cb36ea82@c42381df5f47cb36ea8268a13d9784bc76f2fa6df49c09eab2f59ddf62a91a92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
+    },
+    "study/42s/sentence/9ac1d8a8ffc61e113e4b@9ac1d8a8ffc61e113e4b351bf67112201f7ec6d98c2f3835f8db75fff3f44458": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Using this operational definition the severity",
+      "sha256": "a80142ffe840f63b1a4a991edaae11b522f30ffc3ae829ac2e4fd020e837c300",
+      "also": [
+        {
+          "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "All persons with frailty should receive",
+          "sha256": "dea6d2283b8a49556d8a91f0b84967edaf3c71bb1858072ea23a605f3dccb3b2"
+        }
+      ]
+    },
+    "study/42s/row/c6ba4b82570d8579a845@31c146542fbb213d0102f9ce0920a3deab89af0773e54708ff20808aa0a07886": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The clinical version of the FI",
+      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
+    },
+    "study/42s/row/68f18bed68bdc41aade6@b5da56f64df549857816e2fe248bf8c7ce755d7b140d77178dff619f55f6faf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The clinical version of the FI",
+      "sha256": "635c74ac72b1f86f406ad7d5e02094c6d333b913b6d264c54102858003e63ed6"
+    },
+    "study/42s/row/6a0cbd27fc905c8fa238@6234e9996f91e34fda3a725101aca47be67ffcd60698d85458d21f7fdfd2018a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "CKD even at earlier stages has",
+      "sha256": "021bf4e39efbc7f698af6d0c468e25c8bc179700b0d4ef8fa78dfaae98e40cbe"
+    },
+    "study/42s/row/87c47cc5c909af56d7bd@87c47cc5c909af56d7bd2927451c8d47175a93ce53fa56ff7789070c282a95b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
+    },
+    "study/42s/sentence/c92f0465d3522462f5d5@c92f0465d3522462f5d57e0424c195de845247f0e39ba0f44bd577f756c3bc47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "The decrease in muscle strength exceeds",
+      "sha256": "4dd978f9c9e41f0a1437c2291c825654af9d6267003d2909021bac8ae6c0f233"
+    },
+    "study/42s/row/b35056b4020fac3f2546@1787e76975375f9990542119b3ca889c94188536d1ce57499f98958c781c3629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Frailty status identifies individuals who are",
+      "sha256": "0a9a430a03b1a1af9207b2698a7e95d958c643d85946f9a2a2efca23117832bb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "Therefore assessing frailty has a particular",
+          "sha256": "ab7948f5abad5a008e44dd8648c92fd3d83155e582d6a78007b1d3bb070715b3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "This is in part because traditional",
+          "sha256": "5d219a5bbbe1eef7c1b43532234971d095c3c4079b7b158e94032bfba191b9c2"
+        }
+      ]
+    },
+    "study/42s/row/5bf71db08eb061c07d26@bac7534601bb22ace650d7c8df2ad9d1aa98c84c75749af50d8cb34220d3d79e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Aortic valve replacement transcutaneous mortality institutional",
+      "sha256": "f1cda34f687b1b001a315a347ca217396018866a53fcacfeeccab4e62dc06485",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "The assessment of frailty is particularly",
+          "sha256": "514c083c6a10f5d6887c1828bb4e6d7b04d6b88ed06607dc47580bbc7cfffd08"
+        }
+      ]
+    },
+    "study/42s/row/2002b8657472286d9199@2002b8657472286d91998b406714bb6e45c89e46cb001f4176f60ca5a16bce23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Frailty includes impairments across multiple physiologic",
+      "sha256": "4d4caa89a549aa1caf99f864e7ad146c91d28e150fe5da7d61dae964b2c332c6"
+    },
+    "study/42s/sentence/2820928c7929e973571f@adb7a0e247e70b8a5e6ea280034041a7b8c042099142d40c3c10dca519bd7292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Therefore Rockwood and collaborators developed a",
+      "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1"
+    },
+    "study/42s/sentence/950b6f4919e8816bdd88@950b6f4919e8816bdd8850667207210bbc504224d77cd6de43713b5617775918": {
+      "source": "guidelines/PMC3516240-Goldstein-2012-frailty-prehospital-ED-narrative-review-TRST-ISAR-items-fulltext.xml",
+      "locator": "section: DISCUSION",
+      "firstSix": "Jones et al 37 demonstrated the",
+      "sha256": "f1cc3db60bd9a4356854ece6e48b0aaf2a1a4917fe46051b1ec1139080e952a0"
+    },
+    "study/42s/row/8a546ca3d4590edb0f88@4f54abce87188deb0e15a9a702a5a7956efd86f2c18ef97a6a221cd5393b565c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Sarcopenia loss of muscle mass Weight",
+      "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+    },
+    "study/42s/sentence/850262c58908482a418a@850262c58908482a418ac8268bffabd187d88ec6c0e2ee66fa54b0277fd89fbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "study/42s/row/2c349e57ea153a61d27d@f5011440438394fdc07c868efb237b4573a1b0db67afd55a94c982cf75cd1ff3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Furthermore frail CHS participants were more",
+      "sha256": "c77f928703217d79cf29f47f13e9e1bbbed9d81c0fe6ca7fdd431c7dedd6ca57"
+    },
+    "study/42s/row/e740a960f27e7e44ad5d@10970d962db3241f76106fb4b90b3f4ffa23a6c2383b4c1a4606c725564254c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "In the CHS frail subjects were",
+      "sha256": "e0b49c0b1d0ffe1b3fd04d520814a370f0a57c1b4d1560a0be953c859cb8bad4"
+    },
+    "study/42s/sentence/25f8beed6132b4bee1a8@25f8beed6132b4bee1a84022d34524e8ee1c935f3f4d6735667ba941b7871d42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "There are nine levels of functionality",
+      "sha256": "f10c5a83d60c806b6810a514763039266eea1937fc7780b5a13684cf1cf23109",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 124",
+          "firstSix": "Clinical Frailty Scale 2005 2020 Rockwood",
+          "sha256": "b49080e8329dc708ec7bfadcb1e626889fd7d82649cde7072c9eecff617e80a1"
+        }
+      ]
+    },
+    "study/42s/sentence/ec7940ed0b70b0353002@ec7940ed0b70b03530024a4a9ca6e257124b8936bda4c28d04b7a8710de644ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "The relationship between frailty and body",
+      "sha256": "02798a0d3884a0676917e19148a72b97521f0520fdc877e023589f67c452cad7"
+    },
+    "study/42s/sentence/0751794766cd629c7302@0751794766cd629c730298b7b69afc1f7103c2d4cd487ab890c5e8a1f869c36f": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "First-line therapy for the management of",
+      "sha256": "992f6d8e3afc51503f03ceda10916697c912b151f25d86c2249c7a29713bad3c",
+      "also": [
+        {
+          "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+          "locator": "section: Frailty",
+          "firstSix": "These interventions including PRT gait retraining",
+          "sha256": "eb3b6b4e3dcdeb48d123b5fe1e7f5c9168d8ea718b71cd38527a3842faef0c43"
+        }
+      ]
+    },
+    "study/42s/sentence/29547041f6f4361ba8b4@29547041f6f4361ba8b49240e3ab9864b7559a3e46752a7f1b9c697722d55cd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "study/42s/row/a4c358c9411c93ce565e@a4c358c9411c93ce565edd685972785a30e03aab5800e8f31e474e4852ae0c7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Exhaustion Exhaustion Subjective patient report to",
+      "sha256": "560352367feab6a508628570be32aef4074ef2bcc7d216fdc86ee4f7eb09e2e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "3 Most of the time 2",
+          "sha256": "30db2675c476f1f37c53184fd6e63853edee8d88cbe7cc68effd4bbd1075c726"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "3 Most of the time 2",
+          "sha256": "2cf15d0d72b9b4807113980b93f49d210c7c8bffbda933bbfee68bc18db15334"
+        }
+      ]
+    },
+    "study/42s/row/5d8998fae14dc6b36610@5d8998fae14dc6b366100898a11a1df595e216429b10e1b3cacf8d0f34530b95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Walking time/15 ft slowest 20 by",
+      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918",
+      "also": [
+        {
+          "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+          "locator": "section: Geriatric syndromes",
+          "firstSix": "Elderly participants who scored on 3",
+          "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
+        }
+      ]
+    },
+    "study/42s/sentence/f21b8e158bf3a799cec4@f21b8e158bf3a799cec42fcc776480aa8115cea8b813d7c2eb1e0f1a13c948c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 123",
+      "firstSix": "Physical function can also be assessed",
+      "sha256": "4e341dad69ca927d558fed922bff0963715638f7a08f1523eee82ce0513fd234"
+    },
+    "study/42s/row/062187c175fbcc577d77@893e6bb3c7c3e90bfa52c0adfc0cae78683531f2ad401275a07fcd2391a76d20": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "Weight loss unintentional sarcopenia loss of",
+          "sha256": "70f5f9493cbcdc7bd30f8f22a9cf703322bf45f50576b04d928a3065d988991c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        }
+      ]
+    },
+    "study/42s/sentence/7c6d95e0a9403949e267@7c6d95e0a9403949e267dcbbbdcfed6a55e2cdfe8492358b0c5536536cd0f8f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "study/42s/row/123f95b2a6e3c99d399b@8d5436c05af646e4afcb53d45fcbfb90cb8017c67cd7a0550607c56ef01e9ca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "gender body mass index 3",
+          "sha256": "951ec4f72c36a2ad812c751429d1954cdf72f5e5ecbff07069cfe065255f5a58"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        }
+      ]
+    },
+    "study/42s/row/795f691d2aa4c28bb9d1@27aad5652dfbe4a7e8a30bee4efa17c3ecbd0bf7b50e85f2d05cacddd03e82e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The CFS mixes items such as",
+      "sha256": "ece539e4f7da205201259ecc36821877a648f9310707761185610238801471d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "The first problem is the lack",
+          "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
+        }
+      ]
+    },
+    "study/42s/sentence/08f04ad8c54466c41b67@08f04ad8c54466c41b674bc1f2fd6bd857f3032fe65f82616934d51a8ca26710": {
+      "source": "Hazzard 8e",
+      "locator": "p. 625",
+      "firstSix": "An additional and relevant characteristic of",
+      "sha256": "6bc3c6162f67de40bb40bb918f537cac5b8fdda69fc00913d2a976b02ca1082c"
+    },
+    "study/42s/row/c35dd1125db1483a4cf7@f150a8544fece4bd6daa4d2a118a3972b2912edc4cb57d8f9e5c6dff1199fa33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "study/42s/row/68f18bed68bdc41aade6@a2d2e22a0b48a4edc495e621444708265d89bbaf53bba9b8334f7b5604bd109f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Walking time/15 ft slowest 20 by",
+      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        }
+      ]
+    },
+    "study/42s/sentence/ecdbabd96c244dc867b4@dac735e846357f96d948ba93a356081de06b783f8609a8e7522dc6cfbc2c19ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "gender body mass index 3",
+          "sha256": "951ec4f72c36a2ad812c751429d1954cdf72f5e5ecbff07069cfe065255f5a58"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 125",
+          "firstSix": "Sarcopenia loss of muscle mass Weight",
+          "sha256": "e93bab80033990fafdec7a1626cf1fe4ffdb1e21add011bb6f581896210d8f1e"
+        }
+      ]
+    },
+    "study/42s/sentence/d3ea0969b2a7b0994fdd@d3ea0969b2a7b0994fddeb768fd206b2ca6de306c809c53175b54bf59a4f0eb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "study/42s/sentence/07520de284d7eadc3c3e@07520de284d7eadc3c3e76fa9308b84eab29d149612ad7ee92f9225e8ae03c33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 620",
+          "firstSix": "The first problem is the lack",
+          "sha256": "1ffb1b3efa6faeb8c8acc80c502601e900e543125311a8d9c22c39a3978482e8"
+        }
+      ]
+    },
+    "study/42s/sentence/30e5fa4d68fb60a61b20@30e5fa4d68fb60a61b2001b99c40533b2d4cd54e229169b5859a762d7fa39961": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 626",
+          "firstSix": "The clinical relevance of frailty is",
+          "sha256": "e3f78290f13f53b53ba94acb76fe3e7e0b4ab3c09d1d3d8bfdf8845f5981acac"
+        }
+      ]
+    },
+    "study/42s/row/e740a960f27e7e44ad5d@09665e8991a0f579e40ea14c22ff57cd0c0ae64e3325e6ed5234e9f64b5d8235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "The assessment of frailty is particularly",
+      "sha256": "514c083c6a10f5d6887c1828bb4e6d7b04d6b88ed06607dc47580bbc7cfffd08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Thus identifying frailty has important implications",
+          "sha256": "1c64048689435063daa42ff031beaba9c0988b130458bae6e142f72ec5ab0c8c"
+        }
+      ]
+    },
+    "study/42s/row/795f691d2aa4c28bb9d1@4c9ac4abb446f18ed2f14bd2e7145bf6d07ba81a7b22bad5a30cc686b3fe27ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "In this approach frailty is considered",
+      "sha256": "1258bdd693e149bb48087dcd08e40d8f831aa773a29fb4eb507c2b206dfeed36",
+      "also": [
+        {
+          "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+          "locator": "section: Selecting candidate deficits for the Frailty Index",
+          "firstSix": "Restricted activity disability in Activities Daily",
+          "sha256": "c002c4fad8a9a4e4439ba89a92ebaf2d7de8fd1688447d16ae712f68b6f30f42"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 623",
+          "firstSix": "This approach conceptualizes frailty as a",
+          "sha256": "3e8dc6f0d8f0660cd765810988027a109d03310de352006d81f6745b5ae0d743"
+        }
+      ]
+    },
+    "study/42s/row/e9b4a4cc6056875794ab@05c88d22cd8857392065fc3e07c62adf82d209cee8feee094198a996468bf729": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In these cases the conceptual framework",
+      "sha256": "768d9e90b0b24b6b24d7a2b151b856df3846dba144c7a01c25fa260cf0758d3b"
+    },
+    "study/42s/row/2c349e57ea153a61d27d@3ee2cac3d6ed2e64ef03c23b49061dc16820506905d0d3d1656b0dc89479bfaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "study/42s/row/6a0cbd27fc905c8fa238@6259dc9bcb3144f254f688499d2d0327ffe6040cf1ff0b2adc92c5193256fa4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Individuals in the CHS population with",
+      "sha256": "6fa78b244cea27ae13d2fb3f712f10cb4db181bc528e288cf438e6eb9897aa8d"
+    },
+    "study/42s/row/68f18bed68bdc41aade6@64c40a394a7aeb66c89fe0ef5651b496f3f9666e4a99749e195ccf01f3be4201": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "This approach is reproducible and highly",
+      "sha256": "2b9e2dd02fc7d5d17239250c0becbab11b5cd71b94f9c9571da3d913c6974018"
+    },
+    "study/42s/row/5bf71db08eb061c07d26@de65426ba077197344422782210b524f084fa3e54958e8d594d8b90a5af88179": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "The assessment of frailty is particularly",
+      "sha256": "514c083c6a10f5d6887c1828bb4e6d7b04d6b88ed06607dc47580bbc7cfffd08"
+    },
+    "study/42s/row/b35056b4020fac3f2546@f08bbecdad433411a5081f567ce2f7424ea8cb32e4de55550ede13b022a4a7c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Therefore assessing frailty has a particular",
+      "sha256": "ab7948f5abad5a008e44dd8648c92fd3d83155e582d6a78007b1d3bb070715b3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 627",
+          "firstSix": "This is in part because traditional",
+          "sha256": "5d219a5bbbe1eef7c1b43532234971d095c3c4079b7b158e94032bfba191b9c2"
+        }
+      ]
+    },
+    "study/42s/row/fce6ecf03fc3abdc5fb8@9b364f67f975d9a34087ef3d96e28c050e0a3f1a0b62a9476fc4b5587be46442": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Frail patients are started on dialysis",
+      "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
+    },
+    "study/42s/row/c35dd1125db1483a4cf7@9449c3bab931ff058a86096006bb64946a35d62ae76051874faa1c7f7b04fdc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d",
+      "also": [
+        {
+          "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+          "locator": "section: Selecting candidate deficits for the Frailty Index",
+          "firstSix": "Deficits should be added until there",
+          "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
+        }
+      ]
+    },
+    "study/42s/sentence/2ec9c46529f864aeee23@2ec9c46529f864aeee235f4555076b182ff792b6b3aadd524879799f6119b343": {
+      "source": "guidelines/Israel-HPR-15th-conference-book-2023.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "אצל הטרום48 ו34 19 אצל איתנים",
+      "sha256": "20a05abab6cadb6b3f9a4e8f38232076ed768e625b8cbd4f6379baf8c8fd61d0",
+      "also": [
+        {
+          "source": "guidelines/Israel-HPR-15th-conference-book-2023.pdf",
+          "locator": "PDF p. 58",
+          "firstSix": "התפלגות הקבוצות דומה לזו 4 חולקו",
+          "sha256": "e266dc257e6d517efeb0ce95098b2cffcec0a45ba31736331e7f60129cca4a63"
+        },
+        {
+          "source": "guidelines/Israel-HPR-15th-conference-book-2023.pdf",
+          "locator": "PDF p. 58",
+          "firstSix": "למדיניות הבריאות15-הכנס השנתי ה 58 ארגון",
+          "sha256": "57894f35ffe46f9e14c39594ef238105ecbff862e1769d2b97543127d12e9fd7"
+        }
+      ]
+    },
+    "study/42s/sentence/325e4cc42d5f9c97c8e8@325e4cc42d5f9c97c8e81a48869607ea6db2a132e3ee30381f23ddb11945aa82": {
+      "source": "guidelines/Brookdale-2015-frailty-among-older-adults.html",
+      "locator": "section: שבריריות בקרב זקנים",
+      "firstSix": "למי שלא היו שבריריים והפכו לשבריריים",
+      "sha256": "32421cc527be8ea11e1be4db52c9bb495bd1471329eb72865245185dc668a14e",
+      "also": [
+        {
+          "source": "guidelines/Brookdale-2015-frailty-among-older-adults.html",
+          "locator": "section: שבריריות בקרב זקנים",
+          "firstSix": "המחקר הנוכחי נועד לבדוק את מהלך",
+          "sha256": "7a6f600b488ed8cb2819132970a76f4799919687df5c914f61d6c79b7ca84365"
+        },
+        {
+          "source": "guidelines/Brookdale-2015-frailty-among-older-adults.html",
+          "locator": "section: שבריריות בקרב זקנים",
+          "firstSix": "המשתתפים בשני הסקרים רואיינו טלפונית בשאלון",
+          "sha256": "eb4963468a12a053e6d94f4b7922b8a930e7e04304478dd9c6e00c10d4e4bbc0"
+        }
+      ]
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@925a5a69644ec04a4c959ecbf883f58c2738a89c243dbd3e1f0a27b589aa700e": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Frailty",
+      "firstSix": "Several intervention studies have shown that",
+      "sha256": "1f8057e57275ed78604685c6d21a275c5bed5e71219a24915250d36732eba9cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 617",
+          "firstSix": "Also no randomized controlled trial has",
+          "sha256": "195617a7eaa4657a8fb5652e5b89d8d09b44ba889ab7cd0633b4256872b31c2a"
+        }
+      ]
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@1160f647c7f48744ff11d5e494cde585e99fdd1704718895db60bfcd20bb9ddb": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@e59f15090f6ac5433ed8cf62ce779863dda9e5fdd49569e135fa09e473d15cd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
     "study/99s/sentence/04ceae98ee9a496c4492@04ceae98ee9a496c4492c46d4cd41ceee77ad57310680d9bc2992eeba6984b34": {
       "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
       "locator": "section: Fluid Therapy",
@@ -462493,36 +463423,6 @@
       "locator": "PDF p. 5",
       "firstSix": "Because medications included in the criteria",
       "sha256": "5ba837e689969ed4b796cedbada2f9aa5513a7a1e558d1b562195254ad63855f"
-    },
-    "study/articles/sentence/74d5f813999052479d77@74d5f813999052479d77b9feb6ece235ea8d138690f4557f0bfc5ee6f675cf9c": {
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
-    },
-    "study/articles/sentence/fbf61bf3adc8d546a11b@fbf61bf3adc8d546a11bdd9580af9f84e6011d2fe2249bc58abb322e01533707": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "For the management of antithrombotic drugs",
-      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
-    },
-    "study/articles/sentence/e355fcdf662b91e24c1f@e355fcdf662b91e24c1f13c27d9f928afc07e11a75dcff537d18394938ee15ec": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Femoral-neck fracture 60 yr of age",
-      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
-    },
-    "study/articles/sentence/718d0c89637a6f9a1dc1@718d0c89637a6f9a1dc1a758416c98d0a507cdfe3f74de62a57057204ce09b3d": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid except in FDA-approved indications such",
-      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
-    },
-    "study/articles/sentence/cc285d969f2ec11c5697@cc285d969f2ec11c5697250c584f388043a5dac277b105a3bf10de2b01a48656": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "The six clinically defined stages are",
-      "sha256": "10b311db3ee809eca36e84aa375c72bb992aa833df286c963d8df472141dbc6f"
     },
     "study/articles/row/09766d3aafadefe83804@09766d3aafadefe83804acc9d24f2d7b662bdbca72d94e06e3ec15cc4cc13213": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
@@ -494845,8 +495745,8 @@
       "change": "2b9ff670eaeebc8e499cd90faefb535e48485923fb4955c0b85d27d6d3058fbe"
     },
     "flashcard/ch42-study-recall-8": {
-      "issue": "frailty-2412/answer/ch42-study-recall-8",
-      "change": "3f67367a83b05bb51b5fbe24667436fca7b7245e8a6ef05567191eec3506fd29"
+      "issue": "law-2612/s42/ch42-study-recall-8",
+      "change": "81d5270b55383a5e2c6b6e29b7374c60f619dcd17593c5f146a70ed7274fddb9"
     },
     "flashcard/ch42-study-recall-9": {
       "issue": "frailty-2412/answer/ch42-study-recall-9",
@@ -526325,8 +527225,8 @@
       "change": "14f6892e80b6ae9b40496b2a005b05e17e2e532d481bcf5cf71ae93f5998b8a1"
     },
     "study/42s": {
-      "issue": "lost-facts-2612/42s",
-      "change": "32942e28921da037366128a0d68d06d2aec399fda949b2b3c14a78ac30190a0e"
+      "issue": "law-2612/s42/42s",
+      "change": "6e29ab67d56962485cbad8480052b04e2a197aa89c37af46156a395d47e34460"
     },
     "study/43s": {
       "issue": "summary2-2612/s43/43s",
