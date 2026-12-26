@@ -1,4 +1,25 @@
 {
+  "mcq-009a564d8ad8ea131b6dd916": {
+    "study-target": [
+      "laws",
+      "full",
+      "6 עצמאי עם אביזר זמן נוסף"
+    ]
+  },
+  "mcq-0147c39573ff333a2a38b385": {
+    "study-target": [
+      "99s",
+      "full",
+      "contraindicated below egfr 30 due to rare lactic acidosis"
+    ]
+  },
+  "mcq-0170aa2aaf8181644a16cc60": {
+    "study-target": [
+      "laws",
+      "full",
+      "מעדיפים האכלה איטית דרך הפה בכמויות קטנות עם הערכת בליעה"
+    ]
+  },
   "mcq-018eecf946f6c4723e623f87": {
     "study-target": [
       "H69s",
@@ -20,11 +41,32 @@
       "asymmetry non mirror lesion halves"
     ]
   },
+  "mcq-0282c3a14ef305016ee631e2": {
+    "study-target": [
+      "55s",
+      "full",
+      "reliability response to change"
+    ]
+  },
   "mcq-02c78be8cd00ab0dea389f6c": {
     "study-target": [
       "H247s",
       "full",
       "citalopram is one example in older adults"
+    ]
+  },
+  "mcq-032a2c18787b874cc9ffbb4a": {
+    "study-target": [
+      "laws",
+      "full",
+      "כשאין הנחיה או החלטה כזאת הרופא האחראי מכריע בהתחשב בהצהרה"
+    ]
+  },
+  "mcq-0376e747a6acc4e87fb7d8ea": {
+    "study-target": [
+      "articles",
+      "full",
+      "major depression removed from exclusions"
     ]
   },
   "mcq-03e515ea1394f1b7d0176064": {
@@ -34,11 +76,25 @@
       "thickening of the glomerular basement membrane"
     ]
   },
+  "mcq-03f6dd740e3e68a98e2bbca4": {
+    "study-target": [
+      "51s",
+      "full",
+      "rare long term complications are osteonecrosis of the jaw onj and atypical femoral fracture"
+    ]
+  },
   "mcq-04182e576b08982e7e75a1af": {
     "study-target": [
       "99s",
       "full",
       "sglt 2 the transporter these drugs block"
+    ]
+  },
+  "mcq-04b367ed9fcdd3a6ac6e3aa7": {
+    "study-target": [
+      "laws",
+      "full",
+      "נדרשים הנשמה דרך טרכאוסטומיה חודש לפחות בבית חולים כללי ולפחות"
     ]
   },
   "mcq-05325a83dcf1494486f1b6d1": {
@@ -53,6 +109,41 @@
       "articles",
       "ima-harrison-22e-ch47",
       "severe cough during swallowing may indicate a tracheoesophageal"
+    ]
+  },
+  "mcq-05f45a8e8aa646d680352777": {
+    "study-target": [
+      "laws",
+      "full",
+      "ייפוי כוח בענייני בריאות מופעל כשהממנה אינו מסוגל עוד להבין"
+    ]
+  },
+  "mcq-061da3244caf57dfd08da354": {
+    "study-target": [
+      "laws",
+      "full",
+      "ירידה תפקודית אחרי ריתוק ממושך למיטה מחלה חריפה או אשפוז"
+    ]
+  },
+  "mcq-065f9c204e079388bf92898c": {
+    "study-target": [
+      "laws",
+      "full",
+      "מסמך שפג תוקפו אינו מחייב אך הרופא האחראי חייב לעיין"
+    ]
+  },
+  "mcq-066d55054e0b23318fd3b852": {
+    "study-target": [
+      "44s",
+      "full",
+      "dual orexin receptor antagonists doras include suvorexant"
+    ]
+  },
+  "mcq-069b0080652fe75918fce935": {
+    "study-target": [
+      "laws",
+      "full",
+      "רצונו המפורש כעת גובר על הנחיות קודמות"
     ]
   },
   "mcq-06bc1c4a093014e7bcb4f943": {
@@ -83,6 +174,13 @@
       "בהתחשב בהצהרה מפורשת של אדם קרוב"
     ]
   },
+  "mcq-096dbcbc56e225b6e08d0da6": {
+    "study-target": [
+      "79s",
+      "full",
+      "time to benefit for intensive blood pressure lowering"
+    ]
+  },
   "mcq-0971fea2ad0a50b32c98cc69": {
     "study-target": [
       "59s",
@@ -97,6 +195,27 @@
       "respiration pao2 fio2 mmhg kpa"
     ]
   },
+  "mcq-0bdd262fd2c715aef4c4020a": {
+    "study-target": [
+      "laws",
+      "full",
+      "ממשיכים טיפול נלווה מזון ונוזלים גם באמצעים מלאכותיים אפילו ביקש"
+    ]
+  },
+  "mcq-0e3f1a5ccb1e0c69beae84eb": {
+    "study-target": [
+      "laws",
+      "full",
+      "אינו כשיר ובשלב סופי"
+    ]
+  },
+  "mcq-0e69f36ce5a765e4d9a58617": {
+    "study-target": [
+      "laws",
+      "full",
+      "בחירום אפשר להסכים בעל פה"
+    ]
+  },
   "mcq-0ef5e6301b0ed69bac58a18d": {
     "study-target": [
       "H311s",
@@ -109,6 +228,13 @@
       "39s",
       "full",
       "hypovolemic release and renal responsiveness can weaken"
+    ]
+  },
+  "mcq-0f5bf3163ae7ca048878ab63": {
+    "study-target": [
+      "62s",
+      "full",
+      "anosognosia is unawareness of a deficit"
     ]
   },
   "mcq-0faa79575e1a3909f7fe1a45": {
@@ -174,11 +300,32 @@
       "nitroglycerin is contraindicated in right ventricular infarction"
     ]
   },
+  "mcq-1331fd07f1fc13df98d19946": {
+    "study-target": [
+      "articles",
+      "full",
+      "for distressing behavior identify triggers and help the caregiver adapt activities first"
+    ]
+  },
   "mcq-13523c30343d2366ceefd494": {
     "study-target": [
       "H43s",
       "full",
       "morning puffiness around the eyes suggests low albumin"
+    ]
+  },
+  "mcq-13629dd86cb32118a04a6dad": {
+    "study-target": [
+      "laws",
+      "full",
+      "דיאליזה קבועה"
+    ]
+  },
+  "mcq-138f1df2e5be3c80cb55da87": {
+    "study-target": [
+      "laws",
+      "full",
+      "נדרשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים"
     ]
   },
   "mcq-141fb224311d4c71ea10eacd": {
@@ -202,6 +349,13 @@
       "direct tubular toxicity high troughs or combined"
     ]
   },
+  "mcq-164d2c16ae284a801df88f42": {
+    "study-target": [
+      "laws",
+      "full",
+      "הכוונה או הכנת ציוד ללא מגע"
+    ]
+  },
   "mcq-16cdb9d2de9f736383dda397": {
     "study-target": [
       "61s",
@@ -209,11 +363,25 @@
       "impulse control disorders"
     ]
   },
+  "mcq-170a1e86faa4358c1c38b1b9": {
+    "study-target": [
+      "laws",
+      "full",
+      "כדי לקבוע שאינו רוצה בהארכת חייו בודקים הנחיות רפואיות מקדימות"
+    ]
+  },
   "mcq-179fc62f1a0fa33f6358d88b": {
     "study-target": [
       "58s",
       "full",
       "fails months backward loses thread"
+    ]
+  },
+  "mcq-17a08e9b59afdac951469d08": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם אין מיופה כוח פעיל או אפוטרופוס רפואי נותנים קדימות"
     ]
   },
   "mcq-17e66840ae11bd49e4b668cf": {
@@ -258,6 +426,20 @@
       "two acute diarrhea pitfalls 1 an older"
     ]
   },
+  "mcq-19e00d785e56c44ead88d84c": {
+    "study-target": [
+      "62s",
+      "full",
+      "central post stroke pain responds to tricyclics gabapentin"
+    ]
+  },
+  "mcq-1a5043271168d2731eaef882": {
+    "study-target": [
+      "laws",
+      "full",
+      "בהיעדר אדם כזה סדר הקדימות בין קרובים בגירים הוא בן"
+    ]
+  },
   "mcq-1ad50c81f4e5e743efca813b": {
     "study-target": [
       "58s",
@@ -265,11 +447,25 @@
       "look for hidden anticholinergics such as over"
     ]
   },
+  "mcq-1b29582500d4ee1182853621": {
+    "study-target": [
+      "articles",
+      "full",
+      "feed by hand for comfort and contact with caregivers"
+    ]
+  },
   "mcq-1b9947447ef263b529e44bd0": {
     "study-target": [
       "articles",
       "full",
       "note that the 2020 exam paired a1c"
+    ]
+  },
+  "mcq-1bf1380c0631972e43b35fdc": {
+    "study-target": [
+      "laws",
+      "full",
+      "3 מבצע 50 74"
     ]
   },
   "mcq-1c14df9a7f211b844a328592": {
@@ -286,6 +482,20 @@
       "broca"
     ]
   },
+  "mcq-1d59c2d12c713365c92a971a": {
+    "study-target": [
+      "laws",
+      "full",
+      "מכלל בני 85 ומעלה"
+    ]
+  },
+  "mcq-1dd920617995a1a6862791a7": {
+    "study-target": [
+      "laws",
+      "full",
+      "הוצאה מחזקת הכשרות מחייבת התייעצות והחלטה רפואית מנומקת ומתועדת של הרופא האחראי"
+    ]
+  },
   "mcq-1dfbf73e2dc873a06712d01b": {
     "study-target": [
       "45s",
@@ -300,11 +510,32 @@
       "viral testing obtain direct fluorescent antibody dfa"
     ]
   },
+  "mcq-1fb3a71cd2f59f040167dcde": {
+    "study-target": [
+      "31s",
+      "full",
+      "instrumental assessment uses videofluoroscopy or fiberoptic"
+    ]
+  },
   "mcq-1fde009618dd32afd7dc7b73": {
     "study-target": [
       "H384s",
       "full",
       "in an established gout flare treat inflammation"
+    ]
+  },
+  "mcq-202c9d1be1d71e51fa740ff4": {
+    "study-target": [
+      "79s",
+      "full",
+      "time to benefit for intensive blood pressure lowering"
+    ]
+  },
+  "mcq-205f2e055b214351f057a5f3": {
+    "study-target": [
+      "articles",
+      "full",
+      "monitor most closely during the first five months but investigate"
     ]
   },
   "mcq-20e54ddaf7f4529fefdbae47": {
@@ -321,11 +552,39 @@
       "asymmetric rigidity dystonia myoclonus alien limb unilateral"
     ]
   },
+  "mcq-2125164bf4974cd8e7f0ac23": {
+    "study-target": [
+      "laws",
+      "full",
+      "בודקים את היכולת להחליט בעניין המסוים"
+    ]
+  },
+  "mcq-212c8a36867291ad136fc1b9": {
+    "study-target": [
+      "laws",
+      "full",
+      "ייפוי כוח בענייני בריאות מופעל כשהממנה אינו מסוגל עוד להבין"
+    ]
+  },
   "mcq-21da5c61dfcebe5d355fab8f": {
     "study-target": [
       "52s",
       "full",
       "medial tibiofemoral and or patellofemoral narrowing lateral"
+    ]
+  },
+  "mcq-2220f27231743f86d3587344": {
+    "study-target": [
+      "79s",
+      "full",
+      "time to benefit for intensive blood pressure lowering"
+    ]
+  },
+  "mcq-227512ff3c37044dac5476d5": {
+    "study-target": [
+      "laws",
+      "full",
+      "תוקף עד חמש שנים בכל פעם"
     ]
   },
   "mcq-227a6daa38612e9f01223419": {
@@ -335,11 +594,46 @@
       "add a point for each item"
     ]
   },
+  "mcq-229bda334363647ed0270231": {
+    "study-target": [
+      "articles",
+      "full",
+      "asymptomatic at risk for ad"
+    ]
+  },
   "mcq-22e94436a9815853eed097a3": {
     "study-target": [
       "97s",
       "full",
       "1 mg dl above upper limit symptoms"
+    ]
+  },
+  "mcq-232e51e59fb72017078c355d": {
+    "study-target": [
+      "articles",
+      "full",
+      "presymptomatic ad"
+    ]
+  },
+  "mcq-2419bd5ba0b534032b695c72": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל יכול להסכים אך אינו יכול לחתום מקבלים הסכמה"
+    ]
+  },
+  "mcq-252cc03de46e60a166bf0af4": {
+    "study-target": [
+      "laws",
+      "full",
+      "גרים בקהילה מגיל 65"
+    ]
+  },
+  "mcq-25dca0781092474b7f6441ec": {
+    "study-target": [
+      "articles",
+      "full",
+      "high ldl cholesterol and untreated vision loss joined the list"
     ]
   },
   "mcq-25fade3bda9f47fba53505e6": {
@@ -375,6 +669,13 @@
       "on peripheral smear uremia produces burr cells"
     ]
   },
+  "mcq-28be1a814555faa576b30703": {
+    "study-target": [
+      "laws",
+      "full",
+      "במחלת לב או במגבלה במערכת העצבים בעצמות בראייה או בשמיעה"
+    ]
+  },
   "mcq-29b5d2cb0031081c25ada235": {
     "study-target": [
       "42s",
@@ -403,11 +704,32 @@
       "hearing loss largest single share"
     ]
   },
+  "mcq-2a98558ad5630e49964afd55": {
+    "study-target": [
+      "99s",
+      "full",
+      "protein a day together with resistance training"
+    ]
+  },
+  "mcq-2aaf17fbd514a0e5174e8e18": {
+    "study-target": [
+      "50s",
+      "full",
+      "four stage balance test hold side by side"
+    ]
+  },
   "mcq-2b3c688b819a97deb4fefcf6": {
     "study-target": [
       "H384s",
       "full",
       "after parathyroidectomy acute hypocalcemia with falling magnesium"
+    ]
+  },
+  "mcq-2b7f62383effeb37f964020a": {
+    "study-target": [
+      "laws",
+      "full",
+      "משתתפים בכוח העבודה מגיל 65"
     ]
   },
   "mcq-2c222ff05e233d6a6fe09f61": {
@@ -417,11 +739,39 @@
       "comprehension vocabulary rising through middle age and"
     ]
   },
+  "mcq-2c223c2f36036e7414b416d7": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם דרושה הזנה מלאכותית ממושכת והפעולה מתאימה מבחינה רפואית המותב"
+    ]
+  },
+  "mcq-2cb2c3a1b636506003d7e4fd": {
+    "study-target": [
+      "laws",
+      "full",
+      "הימנעות ממסירת מידע הנחוץ להסכמה מחשש לנזק גופני או נפשי"
+    ]
+  },
+  "mcq-2ce44007e1f88171018bfd66": {
+    "study-target": [
+      "laws",
+      "full",
+      "בודקים שהמועמד יפעל לטובת המטופל ושהמטופל לא התנגד לו"
+    ]
+  },
   "mcq-2cf219f745c2137c537e9179": {
     "study-target": [
       "H57s",
       "full",
       "ecg findings shortened qtc interval bradycardia av"
+    ]
+  },
+  "mcq-2d12f304278b7cb3f4bc7930": {
+    "study-target": [
+      "articles",
+      "full",
+      "after anti amyloid therapy converts"
     ]
   },
   "mcq-2d266bac558345e208370988": {
@@ -431,11 +781,25 @@
       "few lows lower weight and bp fewer"
     ]
   },
+  "mcq-2d9ee6c0729c4d62fc3e69d7": {
+    "study-target": [
+      "laws",
+      "full",
+      "יחס תמיכה בהורים בני 80 ומעלה לכל אלף בני 50 64"
+    ]
+  },
   "mcq-2da83a695fa3bbab96638b5c": {
     "study-target": [
       "H247s",
       "full",
       "hypercalcemia and digitalis can shorten the qt"
+    ]
+  },
+  "mcq-2daec6b183c150d047ebc1a0": {
+    "study-target": [
+      "laws",
+      "full",
+      "במצב חריף חולף מזהירים מפני נהיגה עד להתייצבות ומתעדים את"
     ]
   },
   "mcq-2dec739bd9d3b24028f380a4": {
@@ -473,11 +837,25 @@
       "smoother gait more stable than four wheels"
     ]
   },
+  "mcq-2f6b9ac1952da0a7c857e26d": {
+    "study-target": [
+      "articles",
+      "full",
+      "current goals when safe"
+    ]
+  },
   "mcq-2f8468da786ef8f8b77c15fe": {
     "study-target": [
       "104s",
       "full",
       "enteral vancomycin 500 mg every 6 hours"
+    ]
+  },
+  "mcq-2fd2e00cfbe34e92b1a69a72": {
+    "study-target": [
+      "laws",
+      "full",
+      "מתוכם בני 75 ומעלה"
     ]
   },
   "mcq-3000a3b52a1c7be7af13bd6b": {
@@ -487,11 +865,39 @@
       "the cockcroft gault equation estimates creatinine clearance"
     ]
   },
+  "mcq-302c0d07801c46afa4d22575": {
+    "study-target": [
+      "articles",
+      "full",
+      "sliding scale insulin"
+    ]
+  },
   "mcq-30a2e6835201b355520bb643": {
     "study-target": [
       "H305s",
       "full",
       "parapneumonic effusion ppe and empyema occurs in"
+    ]
+  },
+  "mcq-31cf372ff920e37552adfd1e": {
+    "study-target": [
+      "laws",
+      "full",
+      "העדים אינם מיופי הכוח ואין להם עניין כלכלי או אחר בנותן המסמך"
+    ]
+  },
+  "mcq-328ec4499bc9b0e5eada653c": {
+    "study-target": [
+      "laws",
+      "full",
+      "מנהל המוסד או מי שהסמיך חותם על האישור נספח ב"
+    ]
+  },
+  "mcq-32a7cc568e0752434aa12bbd": {
+    "study-target": [
+      "laws",
+      "full",
+      "בשיקום נוירולוגי נדרשים לפחות 25 יום"
     ]
   },
   "mcq-333c6cc4d497b022ec3bf4c1": {
@@ -511,6 +917,13 @@
       "entry requires at least 1 joint with"
     ]
   },
+  "mcq-34586eb54c92e78d40ca0e18": {
+    "study-target": [
+      "laws",
+      "full",
+      "לפי נוסח החוזר צו הגנה במשפחה ניתן לעד שלושה חודשים"
+    ]
+  },
   "mcq-348c8c04d2fba9a6387eecb4": {
     "study-target": [
       "H52s",
@@ -525,11 +938,32 @@
       "low dose gabapentin reduces uremic itch on"
     ]
   },
+  "mcq-3543840e328e2cd5c3b73618": {
+    "study-target": [
+      "articles",
+      "full",
+      "replace small mealtime doses with a suitable noninsulin agent"
+    ]
+  },
   "mcq-356253b1a4c51ce96b4853a6": {
     "study-target": [
       "95s",
       "full",
       "t 8 14 q24 q32"
+    ]
+  },
+  "mcq-35d8fb6576d610da5511921e": {
+    "study-target": [
+      "62s",
+      "full",
+      "over 33 after recurrent stroke"
+    ]
+  },
+  "mcq-363b32ce6e90f9331f871f69": {
+    "study-target": [
+      "laws",
+      "full",
+      "בגיל 75 נותרו 13 7 שנים לנשים ו 12 1"
     ]
   },
   "mcq-368d1c6ff706583ac2c3f156": {
@@ -553,6 +987,13 @@
       "it needs an acute onset with fluctuation"
     ]
   },
+  "mcq-36fa4436b87c178525feedb0": {
+    "study-target": [
+      "articles",
+      "full",
+      "stage d advanced"
+    ]
+  },
   "mcq-37b56e13ad45cb6e9d57eec9": {
     "study-target": [
       "99s",
@@ -565,6 +1006,13 @@
       "83s",
       "full",
       "advanced liver disease malnutrition and acute cardiac"
+    ]
+  },
+  "mcq-3853ca36e81712a2a817bf62": {
+    "study-target": [
+      "50s",
+      "full",
+      "four stage balance test hold side by side"
     ]
   },
   "mcq-3877d8bf6c827ba155cc74d5": {
@@ -595,6 +1043,20 @@
       "orphenadrine muscol is another"
     ]
   },
+  "mcq-394baac7227a7624ff7f86cf": {
+    "study-target": [
+      "articles",
+      "full",
+      "corresponds to primary age related tauopathy"
+    ]
+  },
+  "mcq-396c97aad9c833c90dca5a84": {
+    "study-target": [
+      "laws",
+      "full",
+      "ממשיכים טיפול נלווה מזון ונוזלים גם באמצעים מלאכותיים אפילו ביקש"
+    ]
+  },
   "mcq-3a4fe19958392ba99c0e9130": {
     "study-target": [
       "H30s",
@@ -602,11 +1064,32 @@
       "decorticate posturing elbow wrist flexion arm supination"
     ]
   },
+  "mcq-3c0c33108b39c507fcdbfd72": {
+    "study-target": [
+      "laws",
+      "full",
+      "פגיעה נפשית פחד אי נוחות ליד המטפל העיקרי או סירוב"
+    ]
+  },
   "mcq-3db8f79d6c1ea4dc3c778d48": {
     "study-target": [
       "H143s",
       "full",
       "the table uses glucose below 40 mg"
+    ]
+  },
+  "mcq-3dc2a69b905c9d9f2e459726": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם בעיה חריפה מונעת מאמץ חוזרים להעריך כשהיא חולפת"
+    ]
+  },
+  "mcq-3df5cb7b6908f625553110c5": {
+    "study-target": [
+      "laws",
+      "full",
+      "מדווחים בהקדם האפשרי לפקיד סעד או למשטרה כשעקב העבודה יש"
     ]
   },
   "mcq-3e123a9bd8bb77dc77805cf5": {
@@ -623,11 +1106,32 @@
       "june 2025 q113 awarded credit for all"
     ]
   },
+  "mcq-3f99c17a0288f5635d22445f": {
+    "study-target": [
+      "laws",
+      "full",
+      "רצונו המפורש כעת גובר על הנחיות קודמות"
+    ]
+  },
   "mcq-3fc00342c2b33b3faf8524fe": {
     "study-target": [
       "H316s",
       "full",
       "acute pulmonary edema presents with sudden rest"
+    ]
+  },
+  "mcq-3feb8cbfa558509982d1b811": {
+    "study-target": [
+      "articles",
+      "full",
+      "an intramedullary nail suits reverse obliquity or a large posteromedial fragment"
+    ]
+  },
+  "mcq-3ffe3f29746e517bee296144": {
+    "study-target": [
+      "laws",
+      "full",
+      "עליה להשתכנע שנמסר לו המידע הדרוש שצפוי שיפור ניכר ושיש"
     ]
   },
   "mcq-403fd909d8963b5766ac33df": {
@@ -637,6 +1141,34 @@
       "resting seat outdoor wheels requires hand brakes"
     ]
   },
+  "mcq-4046487b249c57bca45cd1f8": {
+    "study-target": [
+      "55s",
+      "full",
+      "alexia without agraphia memory loss nondominant"
+    ]
+  },
+  "mcq-406083880d7d78343ad5f96b": {
+    "study-target": [
+      "articles",
+      "full",
+      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
+    ]
+  },
+  "mcq-410c22c98cec45799063b8b7": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל יכול להסכים אך אינו יכול לחתום מקבלים הסכמה"
+    ]
+  },
+  "mcq-41a840b17c28ea089331fa78": {
+    "study-target": [
+      "laws",
+      "full",
+      "התוקף הוא שישה חודשים מיום האישור גם בקהילה"
+    ]
+  },
   "mcq-41b1a62b093c33f3da636fb4": {
     "study-target": [
       "H305s",
@@ -644,11 +1176,46 @@
       "pleural fluid protein serum protein 0 5"
     ]
   },
+  "mcq-425d09a14f7e1faf6015c7f3": {
+    "study-target": [
+      "58s",
+      "full",
+      "consider infection neuroleptic malignant syndrome"
+    ]
+  },
+  "mcq-4277d49611f597ee222b3159": {
+    "study-target": [
+      "laws",
+      "full",
+      "בהיעדר אדם כזה סדר הקדימות בין קרובים בגירים הוא בן"
+    ]
+  },
+  "mcq-4329469d273f6fae840602f5": {
+    "study-target": [
+      "laws",
+      "full",
+      "במחלת לב או במגבלה במערכת העצבים בעצמות בראייה או בשמיעה"
+    ]
+  },
+  "mcq-432bcc8980b51ee0fb1d9e38": {
+    "study-target": [
+      "articles",
+      "full",
+      "avoid routine diagnostic testing in cognitively normal people outside research"
+    ]
+  },
   "mcq-432e69e7294ba1333bbb87f6": {
     "study-target": [
       "59s",
       "full",
       "may be first line if achei intolerant"
+    ]
+  },
+  "mcq-44460bf756cebb943172c145": {
+    "study-target": [
+      "laws",
+      "full",
+      "תוקף ההסכמה לאשפוז כזה מוגבל ל 48 שעות"
     ]
   },
   "mcq-452a5972839367e2dbab3541": {
@@ -672,6 +1239,20 @@
       "a negative cerebrospinal fluid polymerase chain reaction"
     ]
   },
+  "mcq-45fb2d23f4ada7929592ed6a": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם מיופי הכוח פועלים במשותף נדרשות ההסכמה וההתחייבות של כולם"
+    ]
+  },
+  "mcq-4665d432f907f4d47cc149df": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם לא קבע ההנחיות קודמות אלא אם ייפוי הכוח מאוחר"
+    ]
+  },
   "mcq-46adf59b2d4bb0b09587a2b3": {
     "study-target": [
       "H17s",
@@ -686,11 +1267,25 @@
       "creatinine clearance 60 ml min urine calcium"
     ]
   },
+  "mcq-479b867f28a240a0e95cbc5b": {
+    "study-target": [
+      "laws",
+      "full",
+      "בהיעדר הצהרה הוא מתחשב בעמדת אפוטרופוס שהוא אדם קרוב אם יש כזה"
+    ]
+  },
   "mcq-482e5db0580ad7a0c6dcd21c": {
     "study-target": [
       "60s",
       "full",
       "nursing home placement"
+    ]
+  },
+  "mcq-485617b0a424bb59845ece93": {
+    "study-target": [
+      "articles",
+      "full",
+      "an early prominent movement disorder can suggest lewy body disease"
     ]
   },
   "mcq-4856c7ff9699788b6989204c": {
@@ -700,11 +1295,25 @@
       "msa early severe autonomic failure orthostatic hypotension"
     ]
   },
+  "mcq-4892f6efb4ed6af0a6b2d356": {
+    "study-target": [
+      "58s",
+      "full",
+      "multicomponent prevention evidence"
+    ]
+  },
   "mcq-494727bd6d0b833fa37bea32": {
     "ch72-il-triage": [
       "72",
       "full",
       "בתרחיש של מחסור קיצוני במנשמים"
+    ]
+  },
+  "mcq-494eb038903a01561a5e6383": {
+    "study-target": [
+      "articles",
+      "full",
+      "alzheimer disease ad"
     ]
   },
   "mcq-4951f5b9e67db85f0a9ae213": {
@@ -714,11 +1323,25 @@
       "prior abdominal surgery points to adhesions in"
     ]
   },
+  "mcq-495c3abfe18df41445f073a1": {
+    "study-target": [
+      "laws",
+      "full",
+      "נשים נשואות"
+    ]
+  },
   "mcq-49f4f88ebfc9a6a8c45bfc43": {
     "study-target": [
       "H66s",
       "full",
       "hypothyroidism can produce round macrocytes vitamin b12"
+    ]
+  },
+  "mcq-4a31aec84848c723a049cc01": {
+    "study-target": [
+      "laws",
+      "full",
+      "אין מתקינים peg בזמן מחלה חריפה או בשלב הסופי"
     ]
   },
   "mcq-4aa2c99dfcccf398fd3aa8c9": {
@@ -768,6 +1391,13 @@
       "dementia risk remains modifiable regardless of apoe"
     ]
   },
+  "mcq-4bee25b18e6fe3dde6fca6d6": {
+    "study-target": [
+      "articles",
+      "full",
+      "stage 2 requires a change from baseline within the past"
+    ]
+  },
   "mcq-4c5e3d0b0dc72c3a12baa7a7": {
     "study-target": [
       "45s",
@@ -792,6 +1422,13 @@
       "pure tone average pta4 of 70 decibels"
     ]
   },
+  "mcq-4cf4744ed294373ebf68c34b": {
+    "study-target": [
+      "laws",
+      "full",
+      "לב וכלי דם בגיל 65 74"
+    ]
+  },
   "mcq-4d0d80bd3f778a9252f39413": {
     "study-target": [
       "H384s",
@@ -806,6 +1443,13 @@
       "treatment start with a cholinesterase inhibitor donepezil"
     ]
   },
+  "mcq-4de6d9948dbcc3a296da4e47": {
+    "study-target": [
+      "articles",
+      "full",
+      "ask who now handles money and medicines"
+    ]
+  },
   "mcq-4dff765078655193f686e847": {
     "study-target": [
       "59s",
@@ -813,11 +1457,25 @@
       "insidious early behavioral or language loss"
     ]
   },
+  "mcq-4e25c3eff12e941516a70d35": {
+    "study-target": [
+      "60s",
+      "full",
+      "such as pain illness unmet needs or too much stimulation"
+    ]
+  },
   "mcq-4f72edde12c83ecaea816428": {
     "study-target": [
       "75s",
       "full",
       "three vessel disease needing cabg"
+    ]
+  },
+  "mcq-4fb36c33b42037afed189eea": {
+    "study-target": [
+      "articles",
+      "full",
+      "risperidone modest efficacy first pharmacologic option"
     ]
   },
   "mcq-50913261c9d08f2875dc46ce": {
@@ -830,6 +1488,48 @@
       "articles",
       "full",
       "plasma phosphorylated tau 217 is core 1"
+    ]
+  },
+  "mcq-510c4224c8a78930ad2a007f": {
+    "study-target": [
+      "laws",
+      "full",
+      "עירוי נוזלים או תרופות תוך ורידיות לאורך זמן"
+    ]
+  },
+  "mcq-515aa0c778d34552ff1af8e5": {
+    "study-target": [
+      "55s",
+      "full",
+      "caregiver proxies agree closely on motor and total scores"
+    ]
+  },
+  "mcq-51b0504c81f09a84645a6645": {
+    "study-target": [
+      "articles",
+      "full",
+      "high ldl cholesterol and untreated vision loss joined the list"
+    ]
+  },
+  "mcq-51b7504a2d15766e680ec720": {
+    "study-target": [
+      "laws",
+      "full",
+      "מפנים לאשפוז כשנדרשים השגחה וטיפול רפואי וסיעודי ממושכים"
+    ]
+  },
+  "mcq-51c9a81e9cc84dd3a41d4b2b": {
+    "study-target": [
+      "laws",
+      "full",
+      "קוד תזונה 2 מתאים למדד מסת גוף bmi מתחת ל 23"
+    ]
+  },
+  "mcq-5245fce4d0e63cdf82c219df": {
+    "study-target": [
+      "laws",
+      "full",
+      "חירום רפואי הוא סכנה מיידית לחיים או לנכות חמורה ובלתי"
     ]
   },
   "mcq-535b7272267f485ef68e8cac": {
@@ -867,6 +1567,13 @@
       "nutritional evidence carries only conditional or weak"
     ]
   },
+  "mcq-54d0d6948c269320e9fe7720": {
+    "study-target": [
+      "laws",
+      "full",
+      "אחרי שבץ או פגיעה נוירולוגית אחרת במטופל המתאים לשיקום מפנים"
+    ]
+  },
   "mcq-551b3101ea16a79edb40dc20": {
     "study-target": [
       "76s",
@@ -874,11 +1581,25 @@
       "s4 gallop reflects lv stiffness"
     ]
   },
+  "mcq-553fe001ba88c16bd58aa995": {
+    "study-target": [
+      "laws",
+      "full",
+      "עדיין מתהלך אך ירידה קוגניטיבית משמעותית מחייבת עזרה מלאה ברחצה"
+    ]
+  },
   "mcq-55806966640834d88ff96fbd": {
     "study-target": [
       "101s",
       "full",
       "drug induced lupus dil myopathy and vasculitis"
+    ]
+  },
+  "mcq-562985b1bbdf197d50d67d75": {
+    "study-target": [
+      "laws",
+      "full",
+      "בהיעדר אדם כזה סדר הקדימות בין קרובים בגירים הוא בן"
     ]
   },
   "mcq-57a3bb2bb945291877cd1880": {
@@ -895,6 +1616,13 @@
       "flicker or trace contraction no joint movement"
     ]
   },
+  "mcq-57cdb2efe7340e88c6c80a52": {
+    "study-target": [
+      "articles",
+      "full",
+      "do not treat asymptomatic bacteriuria with antibiotics in older adults"
+    ]
+  },
   "mcq-57e9758f76f4b86d937420c0": {
     "study-target": [
       "87s",
@@ -907,6 +1635,13 @@
       "61s",
       "full",
       "classic pd begins with asymmetric rest tremor"
+    ]
+  },
+  "mcq-58b6dd03522fd6e50c0981dd": {
+    "study-target": [
+      "articles",
+      "full",
+      "joint replacement is usually preferred in older adults"
     ]
   },
   "mcq-598f048abb98dabbd6c59fd5": {
@@ -930,8 +1665,36 @@
       "acute pwid health care nve vancomycin gentamicin"
     ]
   },
+  "mcq-5acee2d958c3195d8016f799": {
+    "study-target": [
+      "laws",
+      "full",
+      "תשוש זקוק לעזרה חלקית בפעולות היומיום המימון פרטי או באמצעות"
+    ]
+  },
+  "mcq-5afc5713bd6ed39ad202af7a": {
+    "study-target": [
+      "articles",
+      "full",
+      "certainty subtypes"
+    ]
+  },
+  "mcq-5b0997812c099f18e5670317": {
+    "study-target": [
+      "articles",
+      "full",
+      "a positive core 1 fluid assay establishes biological stage a"
+    ]
+  },
   "mcq-5b7cd8474f47b3387f03b012": {
     "study-target": null
+  },
+  "mcq-5b9ad15be7ab5cb56af55aa7": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל יכול להסכים אך אינו יכול לחתום מקבלים הסכמה"
+    ]
   },
   "mcq-5bd556826b1d81bb1416aceb": {
     "study-target": [
@@ -940,11 +1703,53 @@
       "cytopenias 45 interstitial pneumonitis 41"
     ]
   },
+  "mcq-5bfe846441430bd41da27788": {
+    "study-target": [
+      "articles",
+      "full",
+      "a single strategic lacune may suffice"
+    ]
+  },
+  "mcq-5c015ff511f043da1fc9ffa2": {
+    "study-target": [
+      "articles",
+      "full",
+      "non selective peripheral alpha 1 blockers doxazosin prazosin terazosin"
+    ]
+  },
+  "mcq-5c118406517fddfeb4ad9625": {
+    "study-target": [
+      "laws",
+      "full",
+      "בוועדה מוסדית משתתפים בדרך כלל לפחות חמישה חברים"
+    ]
+  },
+  "mcq-5cd7669bba4d4da52aa89d97": {
+    "study-target": [
+      "articles",
+      "full",
+      "deprescribe ineffective bpsd psychotropics"
+    ]
+  },
+  "mcq-5ce75442a433f281dcac28e1": {
+    "study-target": [
+      "laws",
+      "full",
+      "בית המשפט לענייני משפחה קובע בצו את התחומים ואת משך המינוי"
+    ]
+  },
   "mcq-5db8763148c6144657ed06fc": {
     "study-target": [
       "81s",
       "full",
       "at least 2 cardinal symptoms dyspnea sputum volume"
+    ]
+  },
+  "mcq-5dc3628b27aba20802051836": {
+    "study-target": [
+      "laws",
+      "full",
+      "התוקף הוא שישה חודשים מיום האישור גם בקהילה"
     ]
   },
   "mcq-5e0d865396bef443de4396cf": {
@@ -959,6 +1764,13 @@
       "articles",
       "full",
       "assess medical psychological functional and social circumstances"
+    ]
+  },
+  "mcq-5e5f55bf19cc80f1c05a891f": {
+    "study-target": [
+      "laws",
+      "full",
+      "מפנים לאשפוז כשאין תנאי טיפול בבית או תמיכה מספקת"
     ]
   },
   "mcq-5eb4f45ce8b5cd0fcedf42b4": {
@@ -996,6 +1808,41 @@
       "pleural glucose below 60 mg dl 3"
     ]
   },
+  "mcq-61a99e6f42bddc3544ec62f0": {
+    "study-target": [
+      "laws",
+      "full",
+      "מעריכים גם לאחר פגיעה בחוט השדרה בעצב היקפי בחיבור עצב"
+    ]
+  },
+  "mcq-61fafcc6f9248e2ea5117703": {
+    "study-target": [
+      "laws",
+      "full",
+      "השיקום והטיפול התת חריף באחריות קופת החולים"
+    ]
+  },
+  "mcq-62349cbe16a19eb0ff21199d": {
+    "study-target": [
+      "99s",
+      "full",
+      "semaglutide or tirzepatide is also used in obesity with symptomatic heart failure"
+    ]
+  },
+  "mcq-62d7eadb5a4ad0a1d9f23fa6": {
+    "study-target": [
+      "laws",
+      "full",
+      "ייפוי כוח רפואי בלבד שלא הופקד תקף לשנה ואם נכנס"
+    ]
+  },
+  "mcq-63697cf4ef138500d3ffdea8": {
+    "study-target": [
+      "laws",
+      "full",
+      "מניחים שהוא רוצה לחיות כל עוד לא הוכח אחרת"
+    ]
+  },
   "mcq-63bf3798074f1dec36283b45": {
     "study-target": [
       "60s",
@@ -1008,6 +1855,20 @@
       "108s",
       "full",
       "unvaccinated or not recently vaccinated high risk"
+    ]
+  },
+  "mcq-64f1451ca05f716a54ecf7ae": {
+    "study-target": [
+      "articles",
+      "full",
+      "certainty subtypes"
+    ]
+  },
+  "mcq-65787d0b3cf396198fbda2f4": {
+    "study-target": [
+      "laws",
+      "full",
+      "מסבירים את האבחנה והצפי מטרת הטיפול ומהלכו סיכויי התועלת סיכונים"
     ]
   },
   "mcq-65910adada8721d69854960e": {
@@ -1038,6 +1899,20 @@
       "hypercalcemia and digitalis can shorten the qt"
     ]
   },
+  "mcq-667630b4a8dc32073d5c4889": {
+    "study-target": [
+      "laws",
+      "full",
+      "עוני אצל בני 65 ומעלה הגרים לבד"
+    ]
+  },
+  "mcq-66da304773c7eb8e49c5af43": {
+    "study-target": [
+      "laws",
+      "full",
+      "בני 65 ומעלה בקרב ערבים"
+    ]
+  },
   "mcq-67b58c64de5c252f84b040af": {
     "study-target": [
       "H439s",
@@ -1052,11 +1927,46 @@
       "psp vertical supranuclear downgaze palsy early year"
     ]
   },
+  "mcq-68f203733ca2d4261622e4c6": {
+    "study-target": [
+      "laws",
+      "full",
+      "בקהילה זה הרופא המחוזי של הקופה או רופא שמינה"
+    ]
+  },
+  "mcq-696bb6e291a3192c80d204a4": {
+    "study-target": [
+      "laws",
+      "full",
+      "האישור פוקע גם עם מינוי אפוטרופוס רפואי או הפעלת ייפוי"
+    ]
+  },
+  "mcq-6a6bf921cbde78a163d8fa73": {
+    "study-target": [
+      "44s",
+      "full",
+      "dual orexin receptor antagonists doras include suvorexant"
+    ]
+  },
   "mcq-6a950d5f4736fd28245f3178": {
     "study-target": [
       "H305s",
       "full",
       "pleural fluid protein serum protein 0 5"
+    ]
+  },
+  "mcq-6aad259318f254e5efab54c9": {
+    "study-target": [
+      "articles",
+      "full",
+      "total replacement gave better function over 12 48 months in"
+    ]
+  },
+  "mcq-6acde459adab129140fef2e9": {
+    "study-target": [
+      "laws",
+      "full",
+      "ניצול כלכלי תנועה חריגה בחשבון או חתימה שהושגה בלחץ"
     ]
   },
   "mcq-6ae30a391bf09c01f274cc21": {
@@ -1066,11 +1976,46 @@
       "anemia and memory decline adt is also"
     ]
   },
+  "mcq-6bb7a472ee4fa80389615d51": {
+    "study-target": [
+      "laws",
+      "full",
+      "נדרשים גם כשל של כמה מערכות חיוניות וגם תוחלת חיים"
+    ]
+  },
+  "mcq-6bea1c707c30ab0082c1d807": {
+    "study-target": [
+      "laws",
+      "full",
+      "בודקים גם הכנסות של ילדים מגיל 21"
+    ]
+  },
+  "mcq-6c5e7fb57bcb951de0f439e2": {
+    "study-target": [
+      "laws",
+      "full",
+      "ייפוי כוח מתמשך אינו מסמיך לקבל החלטות לפי חוק החולה הנוטה למות"
+    ]
+  },
+  "mcq-6cd4a295b4a05f81052e93b3": {
+    "study-target": [
+      "articles",
+      "full",
+      "non ad copathologies"
+    ]
+  },
   "mcq-6cdbfa9491aed8865e110cf1": {
     "study-target": [
       "H247s",
       "full",
       "precordial sv1 rv5 or rv6 35 mm"
+    ]
+  },
+  "mcq-6cfc83a974ce198e6b184908": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם דרושה הזנה מלאכותית ממושכת והפעולה מתאימה מבחינה רפואית המותב"
     ]
   },
   "mcq-6d95836c1f971f2123c4f768": {
@@ -1087,6 +2032,48 @@
       "10 lb or 5 of body weight"
     ]
   },
+  "mcq-6e279e2937c60a1d96590833": {
+    "study-target": [
+      "laws",
+      "full",
+      "נדרשת מחלה חשוכת מרפא ותוחלת חיים של עד שישה חודשים"
+    ]
+  },
+  "mcq-6e4e715bd2f650748e2530ea": {
+    "study-target": [
+      "articles",
+      "full",
+      "aim for surgery within 48 hours of injury and mobilize early"
+    ]
+  },
+  "mcq-6e7c3a2df20fa0241706cd18": {
+    "study-target": [
+      "laws",
+      "full",
+      "במחלוקת על שיקום פונים להערכה שיקומית באשפוז או לחוות דעת"
+    ]
+  },
+  "mcq-6e7f140e450cf6489ae1859d": {
+    "study-target": [
+      "44s",
+      "full",
+      "mild to moderate dementia is no contraindication"
+    ]
+  },
+  "mcq-6efa24d560c4df1b871e045b": {
+    "study-target": [
+      "laws",
+      "full",
+      "הזנחה פעילה או פסיבית"
+    ]
+  },
+  "mcq-6f77bd6676cba9c546ea44c7": {
+    "study-target": [
+      "laws",
+      "full",
+      "לשיקום לסיעוד מורכב לטיפול תת חריף או להנשמה ממושכת נדרשת"
+    ]
+  },
   "mcq-7025f4162f1dd6a89f317d36": {
     "study-target": [
       "50s",
@@ -1094,11 +2081,81 @@
       "older adults walk slower with shorter steps"
     ]
   },
+  "mcq-70dbed860e68dd49602d092a": {
+    "study-target": [
+      "laws",
+      "full",
+      "גרים במוסד לטיפול ממושך מגיל 85"
+    ]
+  },
+  "mcq-70f9580f955a082f82f77134": {
+    "study-target": [
+      "laws",
+      "full",
+      "הרופא האחראי חייב לפעול להקלת כאב וסבל לפי רצון החולה"
+    ]
+  },
+  "mcq-71353dab8bc904319be1554f": {
+    "study-target": [
+      "laws",
+      "full",
+      "דמנציה מגיל 85"
+    ]
+  },
+  "mcq-717c751255de65e48cf82c95": {
+    "study-target": [
+      "laws",
+      "full",
+      "6 עצמאי עם אביזר זמן נוסף"
+    ]
+  },
+  "mcq-72a7b9df0d32babbf8fe01ba": {
+    "study-target": [
+      "laws",
+      "full",
+      "פצע לחץ בדרגה 3 או 4"
+    ]
+  },
   "mcq-72e3ae0b41e7da23ee8ad9df": {
     "study-target": [
       "80s",
       "full",
       "weaker inward elastic recoil shifts resting"
+    ]
+  },
+  "mcq-7319e79077ad4bac3d4ea2d6": {
+    "study-target": [
+      "62s",
+      "full",
+      "neglect may respond to computer visual scanning"
+    ]
+  },
+  "mcq-73bf59f76330e3f61b1678fe": {
+    "study-target": [
+      "laws",
+      "full",
+      "הוא חוזר ומעריך את המצב הכשרות והרצון"
+    ]
+  },
+  "mcq-74628953771900ca63df669a": {
+    "study-target": [
+      "articles",
+      "full",
+      "before adding medication review drugs already prescribed for behavior and"
+    ]
+  },
+  "mcq-74d2ba0bd4e5d0a997ad3533": {
+    "study-target": [
+      "articles",
+      "full",
+      "when memory is impaired in vcid it reflects inefficient encoding"
+    ]
+  },
+  "mcq-752de967e3f2e04e4bc03c12": {
+    "study-target": [
+      "articles",
+      "full",
+      "vascular mci vamci"
     ]
   },
   "mcq-754300e4e14e133ec8506c3d": {
@@ -1136,6 +2193,20 @@
       "definitive testing uses intramuscular im or intravenous"
     ]
   },
+  "mcq-76a99f041bf9e4f8719355c1": {
+    "study-target": [
+      "articles",
+      "full",
+      "confirm elevated brain amyloid and assess cognition apolipoprotein e genotype"
+    ]
+  },
+  "mcq-76ef27c0b80f3e395cea4759": {
+    "study-target": [
+      "laws",
+      "full",
+      "מוסרים מידע בהסכמה מכוח חובה בדין או למטפל אחר לצורך"
+    ]
+  },
   "mcq-777d91eb7840ca302219d066": {
     "study-target": [
       "76s",
@@ -1169,6 +2240,13 @@
       "63s",
       "full",
       "the mmse can stay quite high in"
+    ]
+  },
+  "mcq-78b9dd3c11a02a439fd6c18e": {
+    "study-target": [
+      "laws",
+      "full",
+      "תוקף עד חמש שנים בכל פעם"
     ]
   },
   "mcq-78e0bbcea65b6268cdc5f630": {
@@ -1225,6 +2303,34 @@
       "commission recommends making hearing aids accessible"
     ]
   },
+  "mcq-7c91e769b4cc7ec153925566": {
+    "study-target": [
+      "laws",
+      "full",
+      "נוסף לכך יש ריתוק למיטה או לכיסא גלגלים אי שליטה"
+    ]
+  },
+  "mcq-7cb5b9fb4ac9f4d4b43ce555": {
+    "study-target": [
+      "79s",
+      "full",
+      "time to benefit for intensive blood pressure lowering"
+    ]
+  },
+  "mcq-7e0921b0b1e890a45f22581a": {
+    "study-target": [
+      "laws",
+      "full",
+      "עושים מאמץ סביר לשכנעו לקבל חמצן מזון ונוזלים גם באמצעים"
+    ]
+  },
+  "mcq-7e1ecf73481f8b6dfdb566e0": {
+    "study-target": [
+      "55s",
+      "full",
+      "regaining 30 second sitting balance"
+    ]
+  },
   "mcq-7e475d72d1c6b9b8c726614b": {
     "study-target": [
       "83s",
@@ -1244,6 +2350,13 @@
       "98s",
       "full",
       "older adults show multisystem symptoms without a"
+    ]
+  },
+  "mcq-7f9940fce334df01e560b5ee": {
+    "study-target": [
+      "laws",
+      "full",
+      "הכוונה או הכנת ציוד ללא מגע"
     ]
   },
   "mcq-7faf3ea2990c59570295210c": {
@@ -1272,6 +2385,13 @@
       "local radiation therapy is primary for non"
     ]
   },
+  "mcq-80a2c96e90ddae880ce92af4": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם הטיפול נחוץ בהקדם ועדת האתיקה רשאית לאשרו לאחר ששמעה את המטופל"
+    ]
+  },
   "mcq-80eed129e94991d5ae264cf6": {
     "study-target": [
       "H133s",
@@ -1293,11 +2413,25 @@
       "leverage preserved abilities in mild dementia"
     ]
   },
+  "mcq-837f9818968d2dc7da0bc96e": {
+    "study-target": [
+      "laws",
+      "full",
+      "רצונו המפורש כעת גובר על הנחיות קודמות"
+    ]
+  },
   "mcq-84574748534649bfe7575675": {
     "study-target": [
       "57s",
       "full",
       "executive loss sparing memory and visuospatial skills"
+    ]
+  },
+  "mcq-84be3dd606952bbdfe5c689b": {
+    "study-target": [
+      "55s",
+      "full",
+      "bilateral parietal lesion where task sequencing fails"
     ]
   },
   "mcq-84d3d5742962924755e8f0b3": {
@@ -1314,6 +2448,13 @@
       "2 in men or 3 in women"
     ]
   },
+  "mcq-85b9fc66315558621cd7fe97": {
+    "study-target": [
+      "laws",
+      "full",
+      "בודקים מחדש אם המטופל מסוגל להסכים לפני כל טיפול ולפני השחרור"
+    ]
+  },
   "mcq-85ecd5f34b95bd4208559b25": {
     "study-target": [
       "articles",
@@ -1328,11 +2469,39 @@
       "match onset duration and exam findings precisely"
     ]
   },
+  "mcq-86a94c9168328a53c8066e7a": {
+    "study-target": [
+      "laws",
+      "full",
+      "בטיפול המנוי בתוספת הראשונה נדרשת הסכמת שלושה רופאים אלא אם"
+    ]
+  },
   "mcq-86d32add6a699a7f5fa6ff43": {
     "study-target": [
       "46s",
       "full",
       "flaminal hydro light forte heavy"
+    ]
+  },
+  "mcq-87253b9dc39f1eded533bd93": {
+    "study-target": [
+      "laws",
+      "full",
+      "אין לדחות הפניה בגלל עיכוב דריכה זמני"
+    ]
+  },
+  "mcq-8730c73c10a2ffac70674725": {
+    "study-target": [
+      "laws",
+      "full",
+      "מומחה מטעם הקופה משיב מיד ולכל המאוחר בתוך שני ימי"
+    ]
+  },
+  "mcq-87b4f76102ace0369cebc738": {
+    "study-target": [
+      "articles",
+      "full",
+      "use symptoms and glucose readings"
     ]
   },
   "mcq-87d97d9a7a60602c31a10797": {
@@ -1384,6 +2553,13 @@
       "highly lipid soluble drugs e g clonazepam"
     ]
   },
+  "mcq-8acdb2f245dc87771bb60339": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל קרוב המנוי בחוק היועץ המשפטי לממשלה או נציגו"
+    ]
+  },
   "mcq-8af38ea7cc6ef7cd16c20dde": {
     "study-target": [
       "H247s",
@@ -1405,11 +2581,25 @@
       "insomnia hopelessness caregiving strain"
     ]
   },
+  "mcq-8bc99a935852b0be449e0260": {
+    "study-target": [
+      "55s",
+      "full",
+      "18 13 motor 5 cognitive"
+    ]
+  },
   "mcq-8c2e249d7c54762ff2a08ac6": {
     "study-target": [
       "78s",
       "full",
       "exam endarterectomy for asymptomatic stenosis above 70"
+    ]
+  },
+  "mcq-8c99c4473d6d39f30536fd84": {
+    "study-target": [
+      "articles",
+      "full",
+      "fluent speech with good comprehension but poor repetition suggests conduction aphasia"
     ]
   },
   "mcq-8d11851067332e73d676c0a9": {
@@ -1419,11 +2609,67 @@
       "counting symptoms on the phq"
     ]
   },
+  "mcq-8d1a7850573270b81b628a40": {
+    "study-target": [
+      "laws",
+      "full",
+      "גריאטר קובע סיעודי תשוש נפש או סיעודי מורכב בבית החולים"
+    ]
+  },
+  "mcq-8dc6ad6e3dad26549ca6e5d3": {
+    "study-target": [
+      "laws",
+      "full",
+      "מדובר בהמשך ניטור וטיפול קצר אחרי השלב החריף של מחלה פנימית"
+    ]
+  },
+  "mcq-8dc74638def55747d6e44c4a": {
+    "study-target": [
+      "43s",
+      "full",
+      "full assessment after 2 or more falls an injury frailty an hour on the floor"
+    ]
+  },
+  "mcq-8dd0646eccf7a21e5c1d5ad6": {
+    "study-target": [
+      "laws",
+      "full",
+      "כשאין משפחה או שהיא אינה יכולה להגיש בקשה או אינה"
+    ]
+  },
+  "mcq-8de67b970bb8294ae6d6bd8c": {
+    "study-target": [
+      "laws",
+      "full",
+      "בדמנציה מעריכים את הסיכון בנהיגה ובאפילפסיה מציינים מתי היה הפרכוס האחרון"
+    ]
+  },
+  "mcq-8e359891e561228752d78922": {
+    "study-target": [
+      "laws",
+      "full",
+      "בית המשפט לענייני משפחה קובע בצו את התחומים ואת משך המינוי"
+    ]
+  },
+  "mcq-8ef0b07fdbb38b4543f69299": {
+    "study-target": [
+      "laws",
+      "full",
+      "מבקשים הסכמה ומסבירים קרוב משפחה ללא מינוי אינו מוסמך להסכים"
+    ]
+  },
   "mcq-8fc278ae8ded616197869d2e": {
     "study-target": [
       "H321s",
       "full",
       "freely filtered accumulate in renal cortex tubular"
+    ]
+  },
+  "mcq-90067097ec7b2645a9419da4": {
+    "study-target": [
+      "articles",
+      "full",
+      "criterion a clinical a 1 or a 2"
     ]
   },
   "mcq-904f270b9ec501a587e9861b": {
@@ -1433,11 +2679,25 @@
       "always compute saag first serum albumin minus"
     ]
   },
+  "mcq-90affc0029710751b06319f5": {
+    "study-target": [
+      "laws",
+      "full",
+      "החוזר עוסק במצב כרוני או קבוע"
+    ]
+  },
   "mcq-90d840a5077cb2840fbdba04": {
     "study-target": [
       "46s",
       "full",
       "it absorbs drainage from a cavity and"
+    ]
+  },
+  "mcq-90eb211969895f203daf145e": {
+    "study-target": [
+      "laws",
+      "full",
+      "אותו כלל חל על ייפוי כוח המתייחס למצבים או לטיפולים מסוימים"
     ]
   },
   "mcq-910c7b9e34f0328d4580d477": {
@@ -1461,11 +2721,25 @@
       "counting symptoms on the phq 9 items"
     ]
   },
+  "mcq-92f16c89e1580d869ecb67c6": {
+    "study-target": [
+      "laws",
+      "full",
+      "הזנחה פעילה או פסיבית"
+    ]
+  },
   "mcq-9314de1137fde9d2d0386670": {
     "study-target": [
       "104s",
       "full",
       "relapse occurs in 15 to 30 of"
+    ]
+  },
+  "mcq-931ef31dad6f26ea675e52e5": {
+    "study-target": [
+      "articles",
+      "full",
+      "sulfonylureas"
     ]
   },
   "mcq-9356163afe4cd0cf36ad01a6": {
@@ -1496,6 +2770,13 @@
       "most stable permits non weight bearing"
     ]
   },
+  "mcq-947a51a2e24cda2c8e1d83da": {
+    "study-target": [
+      "55s",
+      "full",
+      "scores above 2 usually require the full distance"
+    ]
+  },
   "mcq-9534df35cf56acbc6bcb3f35": {
     "study-target": [
       "83s",
@@ -1517,11 +2798,25 @@
       "uremia impairs platelet function and reduces red"
     ]
   },
+  "mcq-960ca99d3f3a6cd6cdf2bb46": {
+    "study-target": [
+      "62s",
+      "full",
+      "weber cn iii palsy contralateral hemiparesis"
+    ]
+  },
   "mcq-9643bbe4c185d5b5e3955d8b": {
     "study-target": [
       "63s",
       "full",
       "treatment start with a cholinesterase inhibitor donepezil"
+    ]
+  },
+  "mcq-96620c27d6364e998c22e33f": {
+    "study-target": [
+      "laws",
+      "full",
+      "1 מבצע 25 או שני מסייעים"
     ]
   },
   "mcq-96c14291d2e808ba8a7b3d45": {
@@ -1543,6 +2838,27 @@
       "H355s",
       "full",
       "32 stop day 7 if no bilirubin"
+    ]
+  },
+  "mcq-972ad99b7102d74b69ff7d96": {
+    "study-target": [
+      "laws",
+      "full",
+      "אין מתקינים peg בזמן מחלה חריפה או בשלב הסופי"
+    ]
+  },
+  "mcq-9782ccd8f8b6900f3dd015a6": {
+    "study-target": [
+      "31s",
+      "full",
+      "instrumental assessment uses videofluoroscopy or fiberoptic"
+    ]
+  },
+  "mcq-984f0179b0c73b772c9fc507": {
+    "study-target": [
+      "laws",
+      "full",
+      "בשלב הסופי מותר להימנע מטיפול מציל חיים אלא אם ידוע"
     ]
   },
   "mcq-985fc997b31032490b29395b": {
@@ -1573,6 +2889,20 @@
       "hypertension in heart failure suggests diastolic dysfunction"
     ]
   },
+  "mcq-9a1c8f56d9bae3f6755b3191": {
+    "study-target": [
+      "articles",
+      "full",
+      "osteoporosis therapy after fracture prompt bisphosphonate treatment reduces subsequent fractures"
+    ]
+  },
+  "mcq-9ae82351350592586955185b": {
+    "study-target": [
+      "laws",
+      "full",
+      "ממשיכים טיפול נלווה מזון ונוזלים גם באמצעים מלאכותיים אפילו ביקש"
+    ]
+  },
   "mcq-9af80dd50d3021366172470f": {
     "law-card-circular-8-2018": [
       "law",
@@ -1580,11 +2910,46 @@
       "מקורות ההשתתפות מנוצלים בסדר הזה"
     ]
   },
+  "mcq-9afeac760816cd9ed670d163": {
+    "study-target": [
+      "laws",
+      "full",
+      "להמשך טיפול תוך ורידי מחזירים למוסד הסיעודי רק אם יש"
+    ]
+  },
+  "mcq-9c34d596f0cc6ac08b138fbf": {
+    "study-target": [
+      "laws",
+      "full",
+      "לאחר שניתנה למטופל הזדמנות להשמיע את דבריו ועדת אתיקה רשאית"
+    ]
+  },
   "mcq-9c45c2dfe9afcd77d15bccc5": {
     "study-target": [
       "H316s",
       "full",
       "takotsubo syndrome acute reversible left sided heart"
+    ]
+  },
+  "mcq-9ca5cbaa265a3805e0e05017": {
+    "study-target": [
+      "articles",
+      "full",
+      "vascular mci vamci"
+    ]
+  },
+  "mcq-9cf0208915c85de257609aea": {
+    "study-target": [
+      "articles",
+      "full",
+      "aim for surgery within 48 hours of injury and mobilize early"
+    ]
+  },
+  "mcq-9dd01eb43b92c48747fd4409": {
+    "study-target": [
+      "laws",
+      "full",
+      "עדיין מתהלך אך ירידה קוגניטיבית משמעותית מחייבת עזרה מלאה ברחצה"
     ]
   },
   "mcq-9e6331f91eab9337062372ca": {
@@ -1601,6 +2966,13 @@
       "a negative cerebrospinal fluid polymerase chain reaction"
     ]
   },
+  "mcq-9ead2f2846b025fe39b7a024": {
+    "study-target": [
+      "articles",
+      "full",
+      "consider total replacement in a healthy person who walked independently"
+    ]
+  },
   "mcq-9f0c84ea3ff158eef97c2d8b": {
     "study-target": [
       "articles",
@@ -1613,6 +2985,13 @@
       "42s",
       "full",
       "clinical frailty scale cfs the clinician judges"
+    ]
+  },
+  "mcq-9faf4cff94d85c19fd6d485e": {
+    "study-target": [
+      "laws",
+      "full",
+      "השיקום והטיפול התת חריף באחריות קופת החולים"
     ]
   },
   "mcq-9fd9a6436651576bca84dab2": {
@@ -1657,6 +3036,13 @@
       "cardiac arrhythmias polyuria and fatigue"
     ]
   },
+  "mcq-a1c45e36244c0c0b6d7ad4e9": {
+    "study-target": [
+      "laws",
+      "full",
+      "מסבירים את האבחנה והצפי מטרת הטיפול ומהלכו סיכויי התועלת סיכונים"
+    ]
+  },
   "mcq-a1dae018a6c6f55cc5b317e8": {
     "study-target": [
       "articles",
@@ -1667,6 +3053,13 @@
       "articles",
       "full",
       "stage 2 requires a change from baseline"
+    ]
+  },
+  "mcq-a2709bbf9b5782fac6cb569b": {
+    "study-target": [
+      "laws",
+      "full",
+      "מתוך שנות החיים שנותרו בגיל 65 שנות החיים בבריאות טובה"
     ]
   },
   "mcq-a27bfbe9359d6d1da40dbdc6": {
@@ -1681,6 +3074,55 @@
       "focal signs"
     ]
   },
+  "mcq-a2b65349bee8e4ff3d6dce58": {
+    "study-target": [
+      "laws",
+      "full",
+      "כשהמטופל מסוגל להחליט בעזרת תמיכה הוא מחליט וחותם בעצמו"
+    ]
+  },
+  "mcq-a32ef3b8eff03c8f5f4109e8": {
+    "study-target": [
+      "laws",
+      "full",
+      "על התעודה חותם מומחה בגריאטריה בפסיכיאטריה בנוירולוגיה ברפואת משפחה או ברפואה פנימית"
+    ]
+  },
+  "mcq-a365d0ba98cfed40e81b4f77": {
+    "study-target": [
+      "laws",
+      "full",
+      "בכפוף לתנאי החוק מותר להימנע מחידוש מחזור או מחידוש טיפול"
+    ]
+  },
+  "mcq-a3ae86ca78bbde23da4b622d": {
+    "study-target": [
+      "articles",
+      "full",
+      "high ldl cholesterol and untreated vision loss joined the list"
+    ]
+  },
+  "mcq-a3cfe9f3981e5479008c5521": {
+    "study-target": [
+      "laws",
+      "full",
+      "למוסד ללא רישיון מתאים אין להחזיר את המטופל"
+    ]
+  },
+  "mcq-a3f6b4f5ff5afb2040a43458": {
+    "study-target": [
+      "laws",
+      "full",
+      "העדים אינם מיופי הכוח ואין להם עניין כלכלי או אחר בנותן המסמך"
+    ]
+  },
+  "mcq-a3fc0f589913a9a6bc022cc6": {
+    "study-target": [
+      "laws",
+      "full",
+      "מדובר בהמשך ניטור וטיפול קצר אחרי השלב החריף של מחלה פנימית"
+    ]
+  },
   "mcq-a41da8d2368fbd84594bf843": {
     "study-target": [
       "102s",
@@ -1688,11 +3130,25 @@
       "weight loss fever past cancer long steroid"
     ]
   },
+  "mcq-a456dee2902b03e165525156": {
+    "study-target": [
+      "55s",
+      "full",
+      "for stairs the irf pai manual gives 4 6 steps"
+    ]
+  },
   "mcq-a48ff09dba8d7490a501c290": {
     "study-target": [
       "75s",
       "full",
       "truly asymptomatic patients need no activity restriction"
+    ]
+  },
+  "mcq-a4ba25826c14557932e374a7": {
+    "study-target": [
+      "laws",
+      "full",
+      "אסור להפסיק טיפול רציף אם ההפסקה עלולה לגרום למוות"
     ]
   },
   "mcq-a542a3a627e208dabd1e6265": {
@@ -1730,6 +3186,13 @@
       "add a point for each item"
     ]
   },
+  "mcq-a75d518b1fafe0ce689a84ab": {
+    "study-target": [
+      "55s",
+      "full",
+      "upper pons dysarthria clumsy hand and ataxic hemiparesis"
+    ]
+  },
   "mcq-a7798f290b31f35764fbf6d8": {
     "study-target": [
       "104s",
@@ -1751,11 +3214,25 @@
       "25 lifetime serious infection risk 50 80"
     ]
   },
+  "mcq-a85900a8ae640cf22b6deb0f": {
+    "study-target": [
+      "laws",
+      "full",
+      "חלקה של כל מחלה מכלל הפטירות"
+    ]
+  },
   "mcq-a9564119e3f03b2dcc342926": {
     "study-target": [
       "98s",
       "full",
       "target tsh toward the upper limit of"
+    ]
+  },
+  "mcq-a990b8a54534867f4e3736c3": {
+    "study-target": [
+      "laws",
+      "full",
+      "נדרשים לפחות שלושה יועצים קבועים ובהם מומחה למחלות זיהומיות"
     ]
   },
   "mcq-aa5e3ea32669e116822f830b": {
@@ -1765,11 +3242,25 @@
       "because bone remodeling persists for 1 year"
     ]
   },
+  "mcq-ab57f9dc0ee7dab0af18cf4c": {
+    "study-target": [
+      "articles",
+      "full",
+      "for distressing behavior identify triggers and help the caregiver adapt activities first"
+    ]
+  },
   "mcq-ab8aa14b6cb35dc299bb7f20": {
     "study-target": [
       "99s",
       "full",
       "in hhs intravenous volume and sodium replacement"
+    ]
+  },
+  "mcq-ab90ebe37b728aa48236aac2": {
+    "study-target": [
+      "articles",
+      "full",
+      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
     ]
   },
   "mcq-ac1abd6998b64fa59be16762": {
@@ -1814,6 +3305,27 @@
       "aging lowers cardiac output and raises peripheral"
     ]
   },
+  "mcq-ae90f780e91f03da246ffd68": {
+    "study-target": [
+      "43s",
+      "full",
+      "one mild fall with poor balance needs exercise"
+    ]
+  },
+  "mcq-aed965e4e6e3c74ddcb245c9": {
+    "study-target": [
+      "laws",
+      "full",
+      "מכלל ההרוגים"
+    ]
+  },
+  "mcq-aeef1f41598bb8f5f7cd9e5c": {
+    "study-target": [
+      "laws",
+      "full",
+      "מתאמים שחרור עם פקיד הסעד והצוות המטפל"
+    ]
+  },
   "mcq-afc59f4904977cff5ceae519": {
     "study-target": [
       "articles",
@@ -1821,11 +3333,25 @@
       "antimicrobials for pneumonia were associated with longer"
     ]
   },
+  "mcq-b05da4df5691426eedd44d74": {
+    "study-target": [
+      "laws",
+      "full",
+      "מעדיפים האכלה איטית דרך הפה בכמויות קטנות עם הערכת בליעה"
+    ]
+  },
   "mcq-b0830837aa5b57c0f1e2f3e2": {
     "study-target": [
       "47s",
       "full",
       "in heart failure and in venous insufficiency"
+    ]
+  },
+  "mcq-b0d1008127188e7072edf47a": {
+    "study-target": [
+      "55s",
+      "full",
+      "intrinsic repair peaks at 1 to 3 months"
     ]
   },
   "mcq-b0d89d8a46116a81fe73db67": {
@@ -1849,6 +3375,13 @@
       "unlike those age based vaccines meningococcal vaccination"
     ]
   },
+  "mcq-b1932cbd7f4954f4c6417293": {
+    "study-target": [
+      "laws",
+      "full",
+      "אין לסווג מטופל כסיעודי קבוע על סמך ירידה תפקודית זמנית"
+    ]
+  },
   "mcq-b1a0508fd1512ba91b4e12d4": {
     "study-target": [
       "H70s",
@@ -1870,6 +3403,13 @@
       "in hypovolemic shock from ongoing hemorrhage e"
     ]
   },
+  "mcq-b237d85f9b1d41f400869315": {
+    "study-target": [
+      "laws",
+      "full",
+      "אבחנה התחלתית בלי פגיעה או סיכון ממשי אינה מספיקה"
+    ]
+  },
   "mcq-b27745db83833fabd6c33b85": {
     "study-target": [
       "H66s",
@@ -1884,11 +3424,46 @@
       "s4 gallop reflects lv stiffness"
     ]
   },
+  "mcq-b2d81896e3db9f5fc06b5711": {
+    "study-target": [
+      "laws",
+      "full",
+      "נוסף לכך יש ריתוק למיטה או לכיסא גלגלים אי שליטה"
+    ]
+  },
+  "mcq-b31f74bd706d5a94f93a8823": {
+    "study-target": [
+      "laws",
+      "full",
+      "לאדם ערירי שאי אפשר להמשיך לטפל בו בבית מחפשים מסגרת מתאימה"
+    ]
+  },
+  "mcq-b46dee1b712ef7233b180dfd": {
+    "study-target": [
+      "57s",
+      "full",
+      "word finding pauses poor sentence repetition intact single words"
+    ]
+  },
+  "mcq-b4e8015cb31d042fb248d48f": {
+    "study-target": [
+      "articles",
+      "full",
+      "impaired renal function head trauma and cardiac arrest can confound plasma p tau"
+    ]
+  },
   "mcq-b64b2a93425c5569d9a155e6": {
     "study-target": [
       "94s",
       "full",
       "conversely monitor an asymptomatic older man with"
+    ]
+  },
+  "mcq-b6f25a407c9568970b600ab7": {
+    "study-target": [
+      "laws",
+      "full",
+      "ממשיכים לתת נוזלים אפילו באמצעים מלאכותיים אלא אם הרופא האחראי"
     ]
   },
   "mcq-b779bb4d9377055ce33a959e": {
@@ -1898,11 +3473,39 @@
       "mod severe ad ir 10 mg bid"
     ]
   },
+  "mcq-b8332cff1974cd8dc3a6c141": {
+    "study-target": [
+      "laws",
+      "full",
+      "אילו סימנים מעוררים חשד"
+    ]
+  },
   "mcq-b89830e04e2015a654aedb5b": {
     "study-target": [
       "H315s",
       "full",
       "may 2024 q139 cites the 21st edition"
+    ]
+  },
+  "mcq-b95ae2c4ffdf3e880dc99ede": {
+    "study-target": [
+      "laws",
+      "full",
+      "בחשד להתעללות במסגרת המוצא מאשפזים מדווחים כדין ומארגנים בדחיפות חלופה בטוחה"
+    ]
+  },
+  "mcq-ba5241d69195f70c81883436": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם יש סבל משמעותי ונקבע שאינו רוצה בהארכת חייו נמנעים"
+    ]
+  },
+  "mcq-ba641966004d4a2428a8feea": {
+    "study-target": [
+      "articles",
+      "full",
+      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
     ]
   },
   "mcq-ba95508abaa2e8c6c5b63ba6": {
@@ -1912,6 +3515,20 @@
       "stage 2 hypertension almost always requires at"
     ]
   },
+  "mcq-bc768a5d238d5efa475692fb": {
+    "study-target": [
+      "articles",
+      "full",
+      "the review excludes a prior large hemorrhage or more than four microhemorrhages"
+    ]
+  },
+  "mcq-bc9292fdd3c5e90e2ce912f6": {
+    "study-target": [
+      "laws",
+      "full",
+      "אפשר לתת אותה בעל פה בכתב או בהתנהגות"
+    ]
+  },
   "mcq-bd1708e17c9f1da9803d8051": {
     "study-target": [
       "H458s",
@@ -1919,11 +3536,39 @@
       "first line equal therapies ivig 2 g"
     ]
   },
+  "mcq-be5bf5e10be4bec52716e6f2": {
+    "study-target": [
+      "laws",
+      "full",
+      "אפשר לשמש מיופה כוח של עד שלושה ממנים שאינם קרובים"
+    ]
+  },
   "mcq-beb6eeb9a6b97998b481179e": {
     "study-target": [
       "46s",
       "full",
       "treat odor with topical metronidazole and hide"
+    ]
+  },
+  "mcq-bee352ad51f7cc5c55f1db03": {
+    "study-target": [
+      "50s",
+      "full",
+      "berg balance scale"
+    ]
+  },
+  "mcq-beff9ebce0fc3f3e57355cdf": {
+    "study-target": [
+      "55s",
+      "full",
+      "cn xii tongue paralysis"
+    ]
+  },
+  "mcq-bfac50d2cb35fd308df41bc7": {
+    "study-target": [
+      "laws",
+      "full",
+      "המפנה בודק לפחות פעם בשבוע אם הטיפול מספק"
     ]
   },
   "mcq-c03b21422191034ebf49396f": {
@@ -1940,6 +3585,13 @@
       "non drug care comes first for almost"
     ]
   },
+  "mcq-c0d372680112ed21ad7e3a52": {
+    "study-target": [
+      "laws",
+      "full",
+      "עירויי דם חוזרים לתקופה ממושכת בתדירות העולה על פעם בחודש"
+    ]
+  },
   "mcq-c10d7a955fd917f1b3791c4b": {
     "study-target": [
       "H322s",
@@ -1947,11 +3599,39 @@
       "thromboembolism increased particularly with nephrotic range proteinuria"
     ]
   },
+  "mcq-c124165a3157317377af5fd9": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל יכול להסכים אך אינו יכול לחתום מקבלים הסכמה"
+    ]
+  },
   "mcq-c1a3dda929d99ddfdddc6b5c": {
     "study-target": [
       "61s",
       "full",
       "essential tremor et vs pd et is"
+    ]
+  },
+  "mcq-c1a8fd097fb099da9ed5856e": {
+    "study-target": [
+      "articles",
+      "full",
+      "use symptoms and glucose readings"
+    ]
+  },
+  "mcq-c1ccbb8fa3fae19de6db05d3": {
+    "study-target": [
+      "laws",
+      "full",
+      "תוקף עד חמש שנים בכל פעם"
+    ]
+  },
+  "mcq-c26e8b54a7e95e8eee3e43f6": {
+    "study-target": [
+      "articles",
+      "full",
+      "smoking alcohol 21 units wk"
     ]
   },
   "mcq-c2b13ae10a2de825c6655c6f": {
@@ -1968,6 +3648,27 @@
       "low to moderate"
     ]
   },
+  "mcq-c39c94ea52db700c271f6904": {
+    "study-target": [
+      "articles",
+      "full",
+      "monitor most closely during the first five months but investigate"
+    ]
+  },
+  "mcq-c3e8ce5ce669f0bc8e008946": {
+    "study-target": [
+      "laws",
+      "full",
+      "גרים לבד מגיל 65"
+    ]
+  },
+  "mcq-c41eb259799167a6221bb890": {
+    "study-target": [
+      "laws",
+      "full",
+      "קוד הוא סיוע משרד הבריאות במימון אשפוז סיעודי או לתשוש נפש"
+    ]
+  },
   "mcq-c42934955cd7ee9c0f7b5a69": {
     "study-target": [
       "46s",
@@ -1982,11 +3683,25 @@
       "20 low tubular flow medullary urea recycling"
     ]
   },
+  "mcq-c5e12fb0e1cea9748ceb1f2a": {
+    "study-target": [
+      "laws",
+      "full",
+      "בסתירה בין המסמכים פועלים לפי הוראת העדיפות שקבע האדם"
+    ]
+  },
   "mcq-c659381a9b8442881efcb5a1": {
     "study-target": [
       "H438s",
       "full",
       "do not award the abcd"
+    ]
+  },
+  "mcq-c683f6b6321774521ac19a3f": {
+    "study-target": [
+      "articles",
+      "full",
+      "brexpiprazole ad agitation same mortality risk"
     ]
   },
   "mcq-c6d5d418c0657e5ffa7923f3": {
@@ -2001,6 +3716,20 @@
       "H459s",
       "full",
       "proximal lower limb weakness ocular bulbar minor"
+    ]
+  },
+  "mcq-c8b8bd78ba431224f319d57f": {
+    "study-target": [
+      "laws",
+      "full",
+      "התעמרות במסגרת למשל צפיפות פגיעה בפרטיות או הגבלה שאינה לפי"
+    ]
+  },
+  "mcq-c8e3464276f6f558f1d59f98": {
+    "study-target": [
+      "71s",
+      "full",
+      "when directives do not resolve the choice bring the patient s voice in"
     ]
   },
   "mcq-c97d4d9e4b8d84832ba06d5f": {
@@ -2029,6 +3758,13 @@
       "smoking cessation lowers dementia risk compared"
     ]
   },
+  "mcq-cb0d50d3969668c66ebdbf99": {
+    "study-target": [
+      "laws",
+      "full",
+      "הרופא האחראי חייב לפעול להקלת כאב וסבל לפי רצון החולה"
+    ]
+  },
   "mcq-cb821058a8ec2093841fd0cb": {
     "study-target": [
       "55s",
@@ -2041,6 +3777,34 @@
       "98s",
       "full",
       "iodine amiodarone lithium interferon α interleukin 2"
+    ]
+  },
+  "mcq-cbd8494292b80a90f3292def": {
+    "study-target": [
+      "laws",
+      "full",
+      "4 מבצע 75"
+    ]
+  },
+  "mcq-cc7d94b5a8b9df97a06371d2": {
+    "study-target": [
+      "laws",
+      "full",
+      "מעל שבוע ברצף במוסד גריאטרי נדרשת הוראת חידוש אחת ל 48 שעות"
+    ]
+  },
+  "mcq-ccdea202780e9e5c713a30fa": {
+    "study-target": [
+      "laws",
+      "full",
+      "לפני מילוי הנחיות מקדימות מקבלים הסבר מרופא או מאחות מוסמכת"
+    ]
+  },
+  "mcq-cce424708f549f2899a22939": {
+    "study-target": [
+      "articles",
+      "full",
+      "in mixed dementia state which etiology is clinically more salient"
     ]
   },
   "mcq-ce0328117dbe2b4d9dd6b779": {
@@ -2057,6 +3821,20 @@
       "low voltage qrs hyperaeration diminished r waves"
     ]
   },
+  "mcq-d06e285df0048bcdb6e98522": {
+    "study-target": [
+      "laws",
+      "full",
+      "הימנעות ממסירת מידע הנחוץ להסכמה מחשש לנזק גופני או נפשי"
+    ]
+  },
+  "mcq-d0f16c346bd60cca46f1f29f": {
+    "study-target": [
+      "articles",
+      "full",
+      "red flags requiring ent referral"
+    ]
+  },
   "mcq-d174954cc165e4a4bf4cb9e3": {
     "law-card-cited-lancet-dementia-2024": [
       "articles",
@@ -2067,6 +3845,20 @@
       "articles",
       "full",
       "treating hypertension across midlife is recommended"
+    ]
+  },
+  "mcq-d27a1dbc4d4b6212a728f63f": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם בגלל החירום אי אפשר לקבל הסכמה מדעת נותנים את הטיפול הדחוף"
+    ]
+  },
+  "mcq-d309c52a91731eafe64b8b66": {
+    "study-target": [
+      "laws",
+      "full",
+      "הרופא המטפל חייב לדווח כשאבחן מחלה באדם שמלאו לו 16"
     ]
   },
   "mcq-d3d6c26e0d495cd5b61653e7": {
@@ -2095,6 +3887,13 @@
       "106",
       "full",
       "rarely infection may be hematogenous"
+    ]
+  },
+  "mcq-d4fd47aa770b9e610bf17b41": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם יש סבל משמעותי ונקבע שאינו רוצה בהארכת חייו נמנעים"
     ]
   },
   "mcq-d705e101701ec10430730317": {
@@ -2146,11 +3945,32 @@
       "tmp smx pjp severe t cell impairment"
     ]
   },
+  "mcq-d7ea04e2a8dd24387726073c": {
+    "study-target": [
+      "laws",
+      "full",
+      "הוא חוזר ומעריך את המצב הכשרות והרצון"
+    ]
+  },
   "mcq-d867a75a5001c634eaea9903": {
     "study-target": [
       "59s",
       "full",
       "take with food to ease gi upset"
+    ]
+  },
+  "mcq-d8f17719b6f86881747faa74": {
+    "study-target": [
+      "articles",
+      "full",
+      "biomarker cognitively normal person"
+    ]
+  },
+  "mcq-d90d68eb44160181577b011e": {
+    "study-target": [
+      "55s",
+      "full",
+      "it does not recommend antidepressants to prevent poststroke depression"
     ]
   },
   "mcq-d916d6ad3dc4260447e9cfc6": {
@@ -2209,6 +4029,13 @@
       "a moist occlusive dressing for limited necrosis"
     ]
   },
+  "mcq-db4630a3773d76c5e29e1ff8": {
+    "study-target": [
+      "articles",
+      "full",
+      "aim for surgery within 48 hours of injury and mobilize early"
+    ]
+  },
   "mcq-db4e8050ad93439ad1ce865f": {
     "study-target": [
       "H311s",
@@ -2228,6 +4055,13 @@
       "58s",
       "full",
       "simultaneously confirm delirium hunt life threatening triggers"
+    ]
+  },
+  "mcq-dc2493ff6fb55cbf9a4036c6": {
+    "study-target": [
+      "articles",
+      "full",
+      "alzheimer disease ad"
     ]
   },
   "mcq-dcd1c4f9584716e2e478c212": {
@@ -2258,6 +4092,13 @@
       "usable with cognitive decline"
     ]
   },
+  "mcq-ddd64aa1ef33a9a0ecab66a2": {
+    "study-target": [
+      "laws",
+      "full",
+      "מסבירים את הסכנה וממליצים להפסיק לנהוג עד לבדיקת המכון הרפואי"
+    ]
+  },
   "mcq-ddef9cf1f78256b78075c984": {
     "study-target": [
       "16s",
@@ -2284,6 +4125,20 @@
       "a tst induration of at least 5 mm"
     ]
   },
+  "mcq-de625b9e324bfea06a586c39": {
+    "study-target": [
+      "laws",
+      "full",
+      "כשאין הנחיה או החלטה כזאת הרופא האחראי מכריע בהתחשב בהצהרה"
+    ]
+  },
+  "mcq-de98b5852454cfa92dc30d29": {
+    "study-target": [
+      "articles",
+      "full",
+      "total tau removed from n"
+    ]
+  },
   "mcq-df621afa3901e0520fadaaf0": {
     "study-target": [
       "76s",
@@ -2296,6 +4151,13 @@
       "85s",
       "full",
       "enteric infections in a large population study"
+    ]
+  },
+  "mcq-dfa5277e8027e4e420d89abb": {
+    "study-target": [
+      "laws",
+      "full",
+      "3 מבצע 50 74"
     ]
   },
   "mcq-dfc6865b46f8f70ea32d00cb": {
@@ -2319,6 +4181,27 @@
       "june 2025 q124 also accepted vancomycin injury"
     ]
   },
+  "mcq-e015d220187c01e2ae21cf23": {
+    "study-target": [
+      "articles",
+      "full",
+      "red flags requiring ent referral"
+    ]
+  },
+  "mcq-e02dc3465b3c555272329b04": {
+    "study-target": [
+      "104s",
+      "full",
+      "prosthetic device and prosthetic joint infections"
+    ]
+  },
+  "mcq-e0442a2c3f110f17c5d83bf7": {
+    "study-target": [
+      "articles",
+      "full",
+      "for distressing behavior identify triggers and help the caregiver adapt activities first"
+    ]
+  },
   "mcq-e138ae4c54e9bc2b8f8c2a9d": {
     "study-target": [
       "H433s",
@@ -2333,6 +4216,13 @@
       "right ventricular rv infarction complicates one third"
     ]
   },
+  "mcq-e1fe50f3b66f8a0d41d1a999": {
+    "study-target": [
+      "laws",
+      "full",
+      "הוא זכאי גם לדעה נוספת ולמלווה שאינו מתערב"
+    ]
+  },
   "mcq-e21515dd83a262fc0568e173": {
     "study-target": null
   },
@@ -2343,11 +4233,25 @@
       "loss of elastic recoil causes early small airway closure"
     ]
   },
+  "mcq-e28e1422caebee408f6de4f0": {
+    "study-target": [
+      "articles",
+      "full",
+      "evaluation separates four components that can overlap the incoming speech"
+    ]
+  },
   "mcq-e2a9158c86980c885a07c5d2": {
     "study-target": [
       "102s",
       "full",
       "lumbar spinal stenosis lss narrows the central"
+    ]
+  },
+  "mcq-e2e71d69cd20be7479a1343f": {
+    "study-target": [
+      "articles",
+      "full",
+      "current goals when safe"
     ]
   },
   "mcq-e3641c7ad953ca3a3d403746": {
@@ -2420,6 +4324,13 @@
       "מטופל מתהלך הסובל מירידה משמעותית בתפקוד המוח"
     ]
   },
+  "mcq-e70e345fa5846e4e81c83f8c": {
+    "study-target": [
+      "articles",
+      "full",
+      "stage c intermediate"
+    ]
+  },
   "mcq-e7a9b86ecadd6d67e6f524b1": {
     "study-target": [
       "65s",
@@ -2432,6 +4343,34 @@
       "60s",
       "full",
       "citalopram stops at 20 mg because of"
+    ]
+  },
+  "mcq-e956b0b2db56538a49e9034e": {
+    "study-target": [
+      "67s",
+      "full",
+      "when self report fails score the pain assessment in advanced dementia"
+    ]
+  },
+  "mcq-e9c9947e6245929787c37f0f": {
+    "study-target": [
+      "articles",
+      "full",
+      "once daily basal insulin can be a manageable option"
+    ]
+  },
+  "mcq-e9da5f70fa5cc83eb35a5aa6": {
+    "study-target": [
+      "laws",
+      "full",
+      "תוקף עד חמש שנים בכל פעם"
+    ]
+  },
+  "mcq-e9f50d9717ad6d26c4585dcc": {
+    "study-target": [
+      "laws",
+      "full",
+      "גיל הפרישה לגבר 67 ולאישה 60 65 לפי חודש ושנת"
     ]
   },
   "mcq-ea5d2390c7896a41cfa7e3a6": {
@@ -2476,11 +4415,25 @@
       "give prophylaxis at presentation with upper gastrointestinal"
     ]
   },
+  "mcq-ee38f9fb0dd5ce1c6aee2144": {
+    "study-target": [
+      "laws",
+      "full",
+      "גרים לבד מגיל 65"
+    ]
+  },
   "mcq-ee73ea858c1d1c10cde961d1": {
     "study-target": [
       "H41s",
       "full",
       "age 40 years malignancy risk factors or"
+    ]
+  },
+  "mcq-eec1bed6f3ff84098e32d95e": {
+    "study-target": [
+      "articles",
+      "full",
+      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
     ]
   },
   "mcq-eed40e276ad22b382dff9e64": {
@@ -2490,6 +4443,13 @@
       "sinus bradycardia av block treat sinus bradycardia"
     ]
   },
+  "mcq-ef181ff7582c328aa21f57d9": {
+    "study-target": [
+      "laws",
+      "full",
+      "אפשר להסתפק בביקור מדי שעה רק אם המטופל בהכרה מלאה"
+    ]
+  },
   "mcq-ef2bb73ec06eb89fbd6291e8": {
     "study-target": [
       "77s",
@@ -2497,11 +4457,25 @@
       "a score of 4 carries a 4 0"
     ]
   },
+  "mcq-ef936370cfaff291fc708907": {
+    "study-target": [
+      "laws",
+      "full",
+      "מחלה ממארת המחייבת טיפול פעיל"
+    ]
+  },
   "mcq-efa1a6064be7ba2a539f8ad4": {
     "study-target": [
       "65s",
       "full",
       "cap 60 yr doses citalopram 20 mg"
+    ]
+  },
+  "mcq-f10a2bec4877e1920aecd0b6": {
+    "study-target": [
+      "31s",
+      "full",
+      "instrumental assessment uses videofluoroscopy or fiberoptic"
     ]
   },
   "mcq-f1b068fb860ad775dde65af8": {
@@ -2518,6 +4492,20 @@
       "prevent dressing pain with moist nonadherent dressings"
     ]
   },
+  "mcq-f2b2f0b759bc2f35930412a8": {
+    "study-target": [
+      "articles",
+      "full",
+      "offer appealing food company and help with meals and discuss goals"
+    ]
+  },
+  "mcq-f2cd0f318deb72ed8d76221f": {
+    "study-target": [
+      "laws",
+      "full",
+      "מיופה הכוח מגיש הצהרה על כניסה לתוקף לאפוטרופוס הכללי מאשר"
+    ]
+  },
   "mcq-f2e44734c8fb8cb63c290f7f": {
     "study-target": [
       "78s",
@@ -2525,11 +4513,88 @@
       "intervention for claudication is a lifestyle choice"
     ]
   },
+  "mcq-f2e7b17610f906e2bfcc60d2": {
+    "study-target": [
+      "laws",
+      "full",
+      "צורך בטיפול נשימתי קבוע למשל טיפול בטרכאוסטומיה או הנשמה בלחץ"
+    ]
+  },
   "mcq-f3014e4124339403b1e47209": {
     "study-target": [
       "105s",
       "full",
       "heart rate 100 beats min respiratory rate 24"
+    ]
+  },
+  "mcq-f327b9019a14d9c877dd0600": {
+    "study-target": [
+      "articles",
+      "full",
+      "do not use benzodiazepines or other sedative hypnotics as first"
+    ]
+  },
+  "mcq-f3820b86b088f8e43acf85a9": {
+    "study-target": [
+      "55s",
+      "full",
+      "bladder management uses the lower of the assistance and accident frequency scores"
+    ]
+  },
+  "mcq-f3dc0608cf97c975b3ce42a8": {
+    "study-target": [
+      "laws",
+      "full",
+      "בסיעוד מורכב הקופה מממנת ויש השתתפות עצמית"
+    ]
+  },
+  "mcq-f40b5e9cc34157632e3a7428": {
+    "study-target": [
+      "articles",
+      "full",
+      "avoid routine diagnostic testing in cognitively normal people outside research"
+    ]
+  },
+  "mcq-f497746ab10973941525d839": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם דרושה הזנה מלאכותית ממושכת והפעולה מתאימה מבחינה רפואית המותב"
+    ]
+  },
+  "mcq-f4e4911bec5767706d5b8a2f": {
+    "study-target": [
+      "articles",
+      "full",
+      "screen cognition from age 65 at the first visit annually"
+    ]
+  },
+  "mcq-f510caebdca49bb0007aa350": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם המטופל קרוב המנוי בחוק היועץ המשפטי לממשלה או נציגו"
+    ]
+  },
+  "mcq-f5983ec8de9e59b625670363": {
+    "study-target": [
+      "laws",
+      "full",
+      "בני 65 ומעלה היו 45 2 מהולכי הרגל שנהרגו בתאונות"
+    ]
+  },
+  "mcq-f5d03443d11d3e2c2259a235": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם יש סבל משמעותי ונקבע שאינו רוצה בהארכת חייו נמנעים"
+    ]
+  },
+  "mcq-f64dabba6322ececa983c15f": {
+    "study-target": [
+      "articles",
+      "full",
+      "do not recommend breast colorectal or prostate psa cancer screening"
     ]
   },
   "mcq-f6b1235fad552c0a632e1a78": {
@@ -2544,6 +4609,20 @@
       "H355s",
       "full",
       "1 1 g dl suggests portal hypertension"
+    ]
+  },
+  "mcq-f74cebb507bf6629e398c323": {
+    "study-target": [
+      "59s",
+      "full",
+      "34 mg 34 mg max 34 mg daily"
+    ]
+  },
+  "mcq-f7b0c0c682a4e7c0fe08d671": {
+    "study-target": [
+      "articles",
+      "full",
+      "can trigger gi distress or akathisia presenting as agitation"
     ]
   },
   "mcq-f7dd1def9d494cc738077131": {
@@ -2595,6 +4674,27 @@
       "isolated prolonged pt indicates factor vii fvii"
     ]
   },
+  "mcq-fc2252a620410d032fdb8cd8": {
+    "study-target": [
+      "laws",
+      "full",
+      "עושים מאמץ סביר לשכנעו לקבל חמצן מזון ונוזלים גם באמצעים"
+    ]
+  },
+  "mcq-fc9c0ddc4225c189503cb81a": {
+    "study-target": [
+      "61s",
+      "full",
+      "early multidisciplinary rehabilitation preserves mobility and independence"
+    ]
+  },
+  "mcq-fccaf2b555d1a00211be787b": {
+    "study-target": [
+      "laws",
+      "full",
+      "נותן המסמך חותם בפני שני עדים שחותמים גם הם"
+    ]
+  },
   "mcq-fd265aa00a76f0d393b73d2a": {
     "study-target": [
       "62s",
@@ -2614,6 +4714,20 @@
       "46s",
       "full",
       "reactive surfaces e g viscoelastic foam redistribute"
+    ]
+  },
+  "mcq-fe6e0f3cd5d219d35cb2228c": {
+    "study-target": [
+      "55s",
+      "full",
+      "botulinum toxin a which cleaves"
+    ]
+  },
+  "mcq-fe925c2381f6948c27cbe169": {
+    "study-target": [
+      "laws",
+      "full",
+      "אם יש סבל משמעותי ונקבע שאינו רוצה בהארכת חייו נמנעים"
     ]
   },
   "mcq-fedd8966ed942284ce8ca48d": {

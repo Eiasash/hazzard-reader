@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1044",
+      "date": "2026-12-26",
+      "changes": [
+        "Missed a practice question on Israeli law or a required article? Open Sources and tap Read the summary: for 302 of these questions it now opens the page at the passage that decides the answer.",
+        "The browser no longer offers to translate the pages. A machine translation moved your highlights.",
+        "How to use this site now tells the keys for a computer: A to D or 1 to 4 to answer, Enter to go on."
+      ]
+    },
+    {
       "version": "v1043",
       "date": "2026-12-26",
       "changes": [
