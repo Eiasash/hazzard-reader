@@ -111592,12 +111592,6 @@
       "sha256": "2fe25753e18b75b800bb7e1dde366dadcef8cb4f7e286693411eaea0eb9f8c60",
       "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf"
     },
-    "study/60s/sentence/e9bd9742dc3d1280765e@e9bd9742dc3d1280765ecef91eba1b52f363d6000c83b4b1e32c642d99c0de2c": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
     "study/61s/sentence/091b330d56813ce19bce@091b330d56813ce19bce0446eb70af9ab0fa14d08041abafee69e6bc760493ae": {
       "firstSix": "If quetiapine or pimavanserin are ineffective",
       "locator": "p. 946",
@@ -143941,24 +143935,6 @@
       "firstSix": "Careful history-taking is essential and exclusion",
       "sha256": "ff93feda3f94bcf67a1d57b522fa327c336ee8306cf6fceb87dabc6b47eee79a"
     },
-    "study/60s/sentence/5a2d49a9ba068236bfc7@5a2d49a9ba068236bfc7f7a1a0651859ff03efbffd5aa1ebcfaec367a72ad7f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 924",
-      "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
-      "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1"
-    },
-    "study/60s/sentence/08b05904a4bc772edeba@08b05904a4bc772edeba3bdf110fced33bf9ffc72ee21fd09ac5526665ad5b9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "Given these risks the American Psychiatric",
-      "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3"
-    },
-    "study/60s/sentence/e6109eaff98a539f2493@e6109eaff98a539f24931e1ecaf69758871156d76114a9f5e4bc705153df1beb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
     "study/60s/sentence/ab6702bd18415c4a6bee@ab6702bd18415c4a6bee599d1bdd769f7d9b0e973a1c5735df041d0af0aecc9b": {
       "source": "Hazzard 8e",
       "locator": "p. 919",
@@ -143970,24 +143946,6 @@
       "locator": "p. 919",
       "firstSix": "Late-life onset of NPS of any",
       "sha256": "15e1b2db6ba82fe489d81b9e501498513f4187bbac0d4690d45d48484601ec54"
-    },
-    "study/60s/sentence/9dbf057666f8f15d5b5d@9dbf057666f8f15d5b5de86e947edc4303a53fb890659cc1af236ff70e0c0521": {
-      "source": "Hazzard 8e",
-      "locator": "p. 919",
-      "firstSix": "NPS are broadly categorized into four",
-      "sha256": "880a9b5551125c8d092717330a8bfe978740d5c0f390439873a753b4f7d93330"
-    },
-    "study/60s/sentence/c0845753c7f4b1665b69@c0845753c7f4b1665b69cba45c761da841375d8e39e44967ae8c1ef44aa9ce26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 920",
-      "firstSix": "These neurological disruptions in combination with",
-      "sha256": "97287b6e70d22e4b96592e914ba5a1bd865ba0ce137fba04c0657133336572af"
-    },
-    "study/60s/sentence/51281fbf388202863fdb@51281fbf388202863fdbb10aa68cc72f84b15306d746ad7ab1b1ad96ed4d5353": {
-      "source": "Hazzard 8e",
-      "locator": "p. 920",
-      "firstSix": "Categories of stressors include patient factors",
-      "sha256": "a322146311c3ea313550eb030408c8551fe2122b00fd78e4bef16b9403afa0ae"
     },
     "study/60s/sentence/49510067c93302fe9f20@49510067c93302fe9f203d051467b9b893c4e1c02070ef8960d1255ee7fd4518": {
       "source": "Hazzard 8e",
@@ -144013,71 +143971,11 @@
       "firstSix": "It is therefore critical to involve",
       "sha256": "adede1e13485e353c5a7020fe70740679949353d86ec99419e9e1ba520575bea"
     },
-    "study/60s/sentence/8fc7bed98dff7fdafb3b@8fc7bed98dff7fdafb3b99c9e10505edf6c442fb49aa23630d4697c94ab4bf6f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 922",
-      "firstSix": "It is a self-administered informant-based instrument",
-      "sha256": "b5067b03609cdaa5b6606e8ffd00c501468cc480cd44960b08284687cc67e2a7"
-    },
-    "study/60s/sentence/d490ae64ddf3aed0da78@d490ae64ddf3aed0da78e85bc6e85f698e96334982d047fea4e038dd6f589826": {
-      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
-      "locator": "PDF p. 21",
-      "firstSix": "Alternatively for individuals who are agitated",
-      "sha256": "098d4dd7161e83a3c14d7b1f66e038e928ca871cc4dfb010edc885c13cb34a00"
-    },
-    "study/60s/sentence/8d15306c690dd3273b16@8d15306c690dd3273b16e4bde92f3c0433c4cff9875ccc58974bf5e62777bcfa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 920",
-      "firstSix": "Physical Examination Physical and neurological examination",
-      "sha256": "be19f82691478c9939bad0c4bb4516f805c55de6bb6f6c46569aefe65c2a00ef"
-    },
     "study/60s/sentence/f6126d341ddf6882a2e9@f6126d341ddf6882a2e9d6caa4deb9a254e7745f4475341a4962d9479ff65a9d": {
       "source": "Hazzard 8e",
       "locator": "p. 922",
       "firstSix": "TABLE 60-3 MEDICATIONS WITH ANTICHOLINERGIC ACTIVITY",
       "sha256": "8d7afdbaff2956a58b2b59951a04400e8b6dd89ed785e0f83785e6f309e08cbf"
-    },
-    "study/60s/sentence/e10810dc6cd527e26d79@e10810dc6cd527e26d79ee0bb6feb003d979198638f8c9847c1cd972426908e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Providers should rule out delirium first",
-      "sha256": "a371003d7b6eeeb437ad94290c62e5eb1eab52a93e8a8b47a8bcdfc301d6fb54"
-    },
-    "study/60s/sentence/59a8b71478f75fb609a2@59a8b71478f75fb609a20b7930af31dad90b3640dee82af7af01f7e15011d344": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Short-term low-dose use of oral or",
-      "sha256": "21d475f126f64300c775b1c67dacfc8ce66c7b71bf7eecf1cd9d77175ca30926"
-    },
-    "study/60s/sentence/172faa175a7330140f61@172faa175a7330140f619b9bedf58410f5a9d68d81b4b9ac65d0f1899ec17fae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Quetiapine 12.5 25 mg oral every",
-      "sha256": "2c0987ff6331293324ff11265b44e10124e33f7af64a64ac0d7293852724ada1"
-    },
-    "study/60s/sentence/e8fc6b46bc1932781f49@e8fc6b46bc1932781f49f0f5604fdadf6f11c5e73e5052959e8c966273a16f90": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Olanzapine 2.5 mg oral or 1.25",
-      "sha256": "9ac24365bdd8c4a8a9c6d9128681bf7cb913f72c863fc27492e1e9d32306e87b"
-    },
-    "study/60s/sentence/f3c4a97b48431671e555@f3c4a97b48431671e5558ca32bec3102aa1536c4c3c4ebec0e4f1f8b8ffdea70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Risperidone 0.25 0.5 mg oral or",
-      "sha256": "f7591298c7677332c4cf03e6aaa6c360202ffbe9c80cec590e0dc863eac9b2f7"
-    },
-    "study/60s/sentence/bb755459943777870779@bb755459943777870779a19530cee088b979334fe476d24a1ecdd5b93d872459": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Up to 50 of individuals with",
-      "sha256": "5845659a4015a7f083884b93817f2c745e83d68a8fbe137f215c43777f7e7e84"
-    },
-    "study/60s/sentence/df44f72e8d34ba3eba95@df44f72e8d34ba3eba95743c4a83fdd9ccbc4e3b08309a4a0b73952f4d9b2a31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "For example depression in dementia is",
-      "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
     },
     "study/60s/sentence/5f2312396c04376bb6d0@5f2312396c04376bb6d0d6ff4e9f9a94dc7f3ce2c78b3f2c6447756fd2e090da": {
       "source": "Hazzard 8e",
@@ -144085,29 +143983,11 @@
       "firstSix": "Validated scales such as the Cornell",
       "sha256": "708eba3de2d6d0862b7fddcd9cfd5bba98f49b18b1366edf4acb4660c61cab8f"
     },
-    "study/60s/sentence/4757c15aa9c8520d465a@4757c15aa9c8520d465a3eb4a8e0ff5a72199bfc5fcb110f00cdaa095dbd44d3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Similar to depression in dementia new",
-      "sha256": "222de00fae62eeece500d19e68bd8e5f9fa185a2b909aa918db4ac753a1e5389"
-    },
     "study/60s/sentence/62908f13064c09ded788@62908f13064c09ded78885d0f2b39e3b9d4c0e761a225be3611fa92120bc4f6f": {
       "source": "Hazzard 8e",
       "locator": "p. 923",
       "firstSix": "Psychotic Symptoms Psychotic symptoms such as",
       "sha256": "93ea8f122e6cdda03d686a9280f392c2775903bab30d40b27caf1b6d72c9c5ac"
-    },
-    "study/60s/sentence/6997a5a542d4547f530e@6997a5a542d4547f530edac4c7b7a62e8e0575507b05ab952c448288b2e3e85a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "For example memory deficits may lead",
-      "sha256": "eb5e13bd915b21daf5957e40b5da12a33eab2eacc62c44d686e05b59d4a210fe"
-    },
-    "study/60s/sentence/217b9d94f6d2be65e081@217b9d94f6d2be65e081b361159caf1a1cfda072d39a78891de6f26e4d8c307d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
     "study/60s/sentence/00e0fd3e1b95af59ff1d@00e0fd3e1b95af59ff1d9965833563446b59a6b7a736ed3e974bc305f3582c3d": {
       "source": "Hazzard 8e",
@@ -144120,30 +144000,6 @@
       "locator": "p. 919",
       "firstSix": "Nonpharmacologic interventions should be the first-line",
       "sha256": "b122150b46d5fcaf1598a8b9813e9268b8efc5b715a7e9b35e1596723a951dfe"
-    },
-    "study/60s/sentence/67d9019c20d39e9fb67a@67d9019c20d39e9fb67af1f838c6b5545842fc699a210b5099bd2b94f4fd5478": {
-      "source": "Hazzard 8e",
-      "locator": "p. 924",
-      "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
-      "sha256": "963472ac9a4ff21fc1098163080acb24fafdabdd286c37785f96f80b3a71756b"
-    },
-    "study/60s/sentence/63a0560cf0bb7f1ecbd6@63a0560cf0bb7f1ecbd638b123c8ee3cf4adfcca8b8e0e09e3fb2523fcdb6368": {
-      "source": "Hazzard 8e",
-      "locator": "p. 924",
-      "firstSix": "As described in the previous section",
-      "sha256": "7697235ebd0c498ff4d7cc58e3c6ccfc96b3db5d9a0d3ec6e25c4c527b768769"
-    },
-    "study/60s/sentence/fdf2e060e4847466796f@fdf2e060e4847466796fbc3e3fdd40e05e67883c55f998bbce2fb654718f34c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
-    },
-    "study/60s/sentence/baddb42497bffc24d5e9@baddb42497bffc24d5e91dd67980639c2d568c5a6db3f257fd9124b51a21110b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 924",
-      "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
-      "sha256": "963472ac9a4ff21fc1098163080acb24fafdabdd286c37785f96f80b3a71756b"
     },
     "study/60s/sentence/bd7cc094416a0bb6f64b@bd7cc094416a0bb6f64b6a19202ff8d226a63eed3e91ed7e4ad79c31da1df9c0": {
       "source": "Hazzard 8e",
@@ -144175,18 +144031,6 @@
       "firstSix": "If haloperidol is administered intravenously the",
       "sha256": "fd7ca8d500d4e624532331b08d8879b0a855c35c69919235f77447e3e9a02801"
     },
-    "study/60s/sentence/56c4e6b2a691f2c14d86@56c4e6b2a691f2c14d86f0de8cfd364a0822c3685158457f63c82ee0b85b282c": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid except in FDA-approved indications such",
-      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
-    },
-    "study/60s/sentence/d632802fa706b52cb4bd@d632802fa706b52cb4bd00639547e76e2009143acf784528cb065bf0dbb144a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "They also recommend that if there",
-      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
-    },
     "study/60s/sentence/85203439d3b6c9664290@85203439d3b6c966429063642c7afd46b7cc9afccfdd449699be6eab98931ea9": {
       "source": "Hazzard 8e",
       "locator": "p. 927",
@@ -144217,77 +144061,17 @@
       "firstSix": "There is growing evidence though for",
       "sha256": "fd69ebb7e376c305b00022191f2d4632c352c56318971d33829bac07baa12c8c"
     },
-    "study/60s/sentence/f71bb2fbaf8fbb82d428@f71bb2fbaf8fbb82d42803897566e9855fec2db444b2391e6d3bc5b6c59bfbeb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Sertraline 25 200 GI distress sexual",
-      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
-    },
-    "study/60s/sentence/e0d265f06358e9f990b3@e0d265f06358e9f990b3e7e8036f2e1d0b3252612cb0957fe9dda1bdbe92db6c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Escitalopram 5 10 GI distress sexual",
-      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
-    },
     "study/60s/sentence/662db2a990a29eae6390@662db2a990a29eae639064a81d1912ac61c09b74221be5edc44a70713b44a0bc": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
       "firstSix": "Citalopram 5 10 20 GI distress",
       "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
     },
-    "study/60s/sentence/895f10f068de775b2db6@895f10f068de775b2db6c18eb53fd0deba99ce5eeaec9a6ba7e272e6c5a6002e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "The Citalopram for Agitation in Alzheimer's",
-      "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361"
-    },
-    "study/60s/sentence/f594eb6edd7ad4331ec9@f594eb6edd7ad4331ec998fee42d6f3f298928d45c93bbaa931f7dec5d5ebba5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "However citalopram was associated with side",
-      "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
-    },
-    "study/60s/sentence/d02e4a2461609397e568@d02e4a2461609397e5685835f5fbe5be14f017f6d461dad152bbb25bfef6c408": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Some SSRIs such as paroxetine have",
-      "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
-    },
-    "study/60s/sentence/3305a798b854420bac50@3305a798b854420bac509d99713cec3c77e90f457266edebcb552545c00ecdcf": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Atrial fibrillation heart failure low Dosage",
-      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
-    },
-    "study/60s/sentence/56ffecc3565142bdd4d6@56ffecc3565142bdd4d6b07dcb63a544a0def11257536e44ee00b3bce5164cd8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "sha256": "804293f1d1b210e5fb1e128aeb8fba06114954c81007ee69770b438533916758"
-    },
-    "study/60s/sentence/478ebc2bf6dfd16de6f7@478ebc2bf6dfd16de6f7cbd03a2e01ca98eef1f0a6f3f26e0aeb6bd40d0dfd60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "In the Health Technology Assessment Study",
-      "sha256": "3f6dac357927c11f9ced04b9bafd83d7166e1d9643e4ff483cb39ec342c5fcf6"
-    },
     "study/60s/sentence/805b2035a452707b778d@805b2035a452707b778d726b68abf157ba7cf3d05843dee6d87a8472f8c61afb": {
       "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt",
       "locator": "section: INTERPRETATION",
       "firstSix": "This trial found no benefit of",
       "sha256": "7f4ad3bb0f1672f3233063ff0c7f9156ffd1c54eb6a989fb93b06eb460c93e5a"
-    },
-    "study/60s/sentence/010227c983c71fa4176a@010227c983c71fa4176a7f87cfd1ccb47db7d873ae43a348a08db2fe2c1d486d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "However a more recent randomized placebo-controlled",
-      "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5"
-    },
-    "study/60s/sentence/920482509bcc58d6b77d@920482509bcc58d6b77d226e22ede2552c76e37624e16d24d58455e4e7026ed7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "The group receiving mirtazapine experienced increased",
-      "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
     },
     "study/60s/sentence/132c29c70b09dfb46502@132c29c70b09dfb46502242e5e267a591c32a4054ef49f84068930b1b90dbf4f": {
       "source": "Hazzard 8e",
@@ -144300,30 +144084,6 @@
       "locator": "p. 930",
       "firstSix": "Furthermore valproic acid is poorly tolerated",
       "sha256": "3106ed25479dbac403f8d50b69f49bd6461401d38b52152e5a0dd42ec09f2b99"
-    },
-    "study/60s/sentence/cd101dd79a6743afdf6e@cd101dd79a6743afdf6e6f1945389c07530fa402e864d5a7ceaf2149b20463cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Further limiting its use in older",
-      "sha256": "dd0be1b9c91598e299036ae3b52159f1ea2922c28c9b6c80dea4be5dac6d4a1a"
-    },
-    "study/60s/sentence/e7237c49dd8279ff685c@e7237c49dd8279ff685c299b977f85568b77e3563b966b6a82a1eb3c9e9f9dbf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "Lithium The use of lithium an",
-      "sha256": "8ae641a406055e462bb2543597821f9ddd4e41a96c62658846ca2b36f86ecd35"
-    },
-    "study/60s/sentence/64083fa13b92bc126523@64083fa13b92bc12652382286a369d6e945715b935d508dc26488f1c41a08e38": {
-      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
-      "locator": "section: results[0].drug_interactions",
-      "firstSix": "7 DRUG INTERACTIONS Diuretics NSAID renin-angiotensin",
-      "sha256": "413014580ec21658954dc61e51f16bb3d2a33875a9ac37c84625fe548175d6cd"
-    },
-    "study/60s/sentence/d56beb81ef4d987e6ebd@d56beb81ef4d987e6ebd7bc9a0d9382a23ce78d8448160501fdc76c2947a3aac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "Meta-analyses of randomized controlled trials have",
-      "sha256": "50d904b5150a66fedf00dac32cb15ec76929c572b362ba14f001caf053b094b0"
     },
     "study/60s/sentence/e845e1b347fd81faa5e5@e845e1b347fd81faa5e58f1c040f8effa7487bef64e86678c049b2974af3185a": {
       "source": "Hazzard 8e",
@@ -144355,18 +144115,6 @@
       "firstSix": "As a result methylphenidate and other",
       "sha256": "23aa83aceb5cecf75409813f1aae684191555bb1df480cdc01b1cb306a19dea9"
     },
-    "study/60s/sentence/cb6a595e662c4e3d6d28@cb6a595e662c4e3d6d28b4742785249ecd0f062ed8170d2efc6b0d93cbb19946": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "Benzodiazepines Benzodiazepines are used in 8.5",
-      "sha256": "dbb863433ecf9fcf1763866b1eaa74c69f245dfdbd2e52af22388dae83cfbb6c"
-    },
-    "study/60s/sentence/c325521c36a2da9ec0ee@c325521c36a2da9ec0ee1c272584c92fdbde2befdadcbc1e7ab64321b566bee9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "They should be avoided due to",
-      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87"
-    },
     "study/60s/sentence/144c95cab08869a7c11a@144c95cab08869a7c11ab858554e0770428bb4148d1ff6b2c1e8fae56c3051f8": {
       "source": "Hazzard 8e",
       "locator": "p. 931",
@@ -144378,18 +144126,6 @@
       "locator": "p. 931",
       "firstSix": "If used benzodiazepines should be utilized",
       "sha256": "2542cf0e30e8857c004c2c7911d04755087560a02e17d54e1c844172cdcff3d9"
-    },
-    "study/60s/sentence/14fcff8a182f537b9928@14fcff8a182f537b9928507bd98a3d4ac6fc1ecd08c9e83855531e3ee82a7c71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "Many benzodiazepines are metabolized through the",
-      "sha256": "b475021ad8d0a008334b1cf64f150fd3737d26bdc9669a8e6547d579916608ac"
-    },
-    "study/60s/row/30a7912d53a4b1837023@8d79f85f7753adc7579fda185412b9c12ad9bc56b26302f67d55cf4812d33b9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 919",
-      "firstSix": "Late-life onset of NPS of any",
-      "sha256": "15e1b2db6ba82fe489d81b9e501498513f4187bbac0d4690d45d48484601ec54"
     },
     "study/99s/sentence/6c28228be9858dbea927@6c28228be9858dbea927e89c9b97883fb656be4c712f4a592e5a0b32b18bd1c5": {
       "source": "Hazzard 8e",
@@ -150547,12 +150283,6 @@
       "locator": "p. 870",
       "firstSix": "A patient with PD who develops",
       "sha256": "0b93cfe0b3242557d40a505deddcc4e28caf1cb78d31567840e7a45a9548f52a"
-    },
-    "study/60s/sentence/f22331a20e063562e1fa@f22331a20e063562e1fa2356cecae0f28b33729aaa10d260478ab0f5c3641984": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Delirium is characterized by acute onset",
-      "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f"
     },
     "study/63s/sentence/d913ee0168131b24348c@d913ee0168131b24348cce98218df7e257e34f9aff02d552e8761af010b317cc": {
       "source": "Hazzard 8e",
@@ -230398,12 +230128,6 @@
       "firstSix": "An exception is emergency situations in",
       "sha256": "c70b6f7f92ddeb110d564b31a30dd6f721dee0057fae9901b7ca0e98c4be6aa0"
     },
-    "study/60s/row/c8db6b09c7cabc493b69@9ed8648109a857f2fea798f3d1530c0dfc9bf928ab190824b0a1a05130dc56b7": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
     "study/60s/row/3be42230a53c658d0124@5bb874b97efb75c86f1a87e3df9220d06a7a80e9bb63ca3b4f93785a8e9c26ae": {
       "source": "Hazzard 8e",
       "locator": "p. 928",
@@ -230494,35 +230218,17 @@
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/60s/row/d29341ac921c34db0dd6@fe23a0c346ef86d7abc19398a8ea15b6aa99c999b039303eeca9d6c662d333fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "Patients with DLB should be tried",
-      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
-    },
     "study/60s/sentence/8d5354580ea1c4af5b01@8d5354580ea1c4af5b0123ffcb3973c438ff51d7b12d2e32f159ecc9edd43688": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 6",
       "firstSix": "טיפול במחלה ביפולרית ג",
       "sha256": "c0adb2d2c984e2f55b2b07d52b394b9ccedc9ca565e301ce0fdc651aad217c48"
     },
-    "study/60s/row/13591e4557fef000d39d@9e9272ec33d8cd5c0831029a00ec7ef7239fe6cc301a5322b53d4ee546772e1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 931",
-      "firstSix": "They should be avoided due to",
-      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87"
-    },
     "study/60s/row/672877402dc489abfbb3@6139a297d5540ce106d8bb09067115b1a289d15c30b163d3a872c9b03a92b080": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
       "firstSix": "Bupropion IR 150 100 75 450",
       "sha256": "00c7a1e3bda9d176d8f51a6e2b510f55f9ab49a2cf8940414883a885b750608e"
-    },
-    "study/60s/row/c8db6b09c7cabc493b69@bae8a0a733eba150335d1f8fb2519a873debf4134a2cb310c4ed255993c85d77": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
     },
     "study/60s/sentence/5f62718d2c09c16ca181@5f62718d2c09c16ca1817b1f265e32250403ca34d8f69b9794a499fbdf8cac0f": {
       "source": "Hazzard 8e",
@@ -230638,12 +230344,6 @@
       "firstSix": "Avoid arguing or trying to reason",
       "sha256": "49e7bf438f0adc47db71c7036b43f6249f31a2c211406d62abf9a9955438c6cb"
     },
-    "study/60s/row/d29341ac921c34db0dd6@76c3f7dcef03a55c690861b53096a7468f7250c9ad787f8c7659a5c19afc9c3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "Patients with DLB should be tried",
-      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
-    },
     "study/60s/row/d89630731079606e2b11@efcafb3f563a510e760b31a4c0d32acfdc6708e2ba3791b298a96ec2294fc85d": {
       "source": "Hazzard 8e",
       "locator": "p. 928",
@@ -230661,18 +230361,6 @@
       "locator": "p. 919",
       "firstSix": "Although cognitive deficits are the hallmark",
       "sha256": "a32869d571c466e9f1eb434fd346b665353187e555405390d800a87b69d7e535"
-    },
-    "study/60s/row/d29341ac921c34db0dd6@d84c8cb50a33873926708ae4e8fe3ef4f1874e29fefd8151af6f0bbb9a88b01b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 928",
-      "firstSix": "Oral tablet 6.25 75 mg Excessive",
-      "sha256": "f7e8ba9206367b7ae5429a661233ff377bb01b68cea1557410b8df66f4809828"
-    },
-    "study/60s/sentence/49f9b2be2faa23eb44ce@49f9b2be2faa23eb44ce6e0ed91194add91f810c6837afcae2d7540c549e9e48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 927",
-      "firstSix": "In a study of newly admitted",
-      "sha256": "c042ca0aa6dfd0c32d11f58a5842d1a5448619263d57228f0a4b8554a4d80117"
     },
     "study/60s/row/4af5464138bef9ec9bae@b748d598c652b0d931e45c4d55ce7ee345b77b3a65820644526936c59fec4bd6": {
       "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
@@ -230709,12 +230397,6 @@
       "locator": "section: results[0].drug_interactions",
       "firstSix": "7 DRUG INTERACTIONS Diuretics NSAID renin-angiotensin",
       "sha256": "413014580ec21658954dc61e51f16bb3d2a33875a9ac37c84625fe548175d6cd"
-    },
-    "study/60s/row/13591e4557fef000d39d@d4a0f1e054f438d66fec2d970cc6fcded3ad5a965511573badc0f9700132d76b": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "May be appropriate for seizure disorders",
-      "sha256": "a3a77625b23d4d393e9126dc99095447440866c4383a3aaaa1e41a276f426d8d"
     },
     "study/60s/row/672877402dc489abfbb3@cd770b536263ad7dc0cf230e1713be61c05d5fb26357e5779c1eb4dbc295bdd0": {
       "source": "Hazzard 8e",
@@ -407480,18 +407162,6 @@
       "firstSix": "The clinical end point should be",
       "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac"
     },
-    "study/60s/sentence/4f3384b48c43f76d09c9@4f3384b48c43f76d09c956929381af279eafac045411fbb514f7cd85af7d46ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "The recommended starting dose is 0.25",
-      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
-    },
-    "study/60s/sentence/aa163c56d27e0f16ae63@aa163c56d27e0f16ae632e9eeec4871a7c01b6785e48518459e533f89f2f970a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
-      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
-    },
     "study/68s/sentence/cea2fed9d7a545cea8b1@cea2fed9d7a545cea8b18c6ddd66391b44d3854c7dc154e819498f9a81128971": {
       "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
       "locator": "PDF p. 19",
@@ -430747,6 +430417,1880 @@
           "locator": "p. 598",
           "firstSix": "Candidate patients for desensitization include those",
           "sha256": "7c00329d63c91563d6225db8bc0b07823749435a4a607702d9b782d8d72f75c1"
+        }
+      ]
+    },
+    "study/60s/diagram/99c231cb113f596afac2@99c231cb113f596afac2af8aad5d5dea588bc1c8027705339ebe169c1ab90ec5": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Cognitive behavioral therapy and counseling may",
+      "sha256": "68380b9a2366783659aaf55473d29d8d351c4c188953b2faf8da614cc0a87fbf",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Exercise is effective for treating depressive",
+          "sha256": "ea3c913122566894421f1b1ffd4b0d3507b137a394f97ed30dea905b4c370506"
+        }
+      ]
+    },
+    "study/60s/row/04cb66be6ba1b981b8ea@3e4686b219bfabc03f446ed7c89d328bbb5059ca66e83aae494debcbb71a7e63": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 Recommended Dosage for Agitation Associated",
+      "sha256": "3a42b4f691c635ac507c718e44d84fa6b34f3823655621eab812ac53fa0c93b9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "The dosage can be increased to",
+          "sha256": "912de24dcc39e1da12223f7be182b4746f60b71283db42048885003da2d7b78e"
+        },
+        {
+          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.5 CrCl 60 mL/minute Maximum recommended",
+          "sha256": "90192ffe00c7b2ca32f405df7114153c327d8719846d68f46d1a44dc2c0c266f"
+        }
+      ]
+    },
+    "study/60s/row/04cb66be6ba1b981b8ea@77bf7be19d966fcdf1e17a3675d20ad586a1c3fbfa3915d25f4f5bc3f4d1653e": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.5 CrCl 60 mL/minute Maximum recommended",
+      "sha256": "90192ffe00c7b2ca32f405df7114153c327d8719846d68f46d1a44dc2c0c266f"
+    },
+    "study/60s/row/0781ddc5b482716933a0@07c082b7aa023fb1947b30939cd44d6170fa4a83d0a869a9518d00559ad69b2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+          "sha256": "000183a5f01b78f7b9ffe4228f1740fda0fbe48f82f623ccf2a308160660f9f3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Clozapine and quetiapine though not specifically",
+          "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+        }
+      ]
+    },
+    "study/60s/row/0781ddc5b482716933a0@165605ec3a435f60c3d5e19ba0f93535bc83350c4fcb6986c4317b406f771897": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+          "sha256": "000183a5f01b78f7b9ffe4228f1740fda0fbe48f82f623ccf2a308160660f9f3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Clozapine and quetiapine though not specifically",
+          "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+        }
+      ]
+    },
+    "study/60s/row/0781ddc5b482716933a0@b85ed7c7b35c567718b846f405a412dfa8e33ba3c23630804dafbba29328b2ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Clozapine and quetiapine though not specifically",
+      "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+    },
+    "study/60s/row/0a44fe9b80712985a053@1d4bd1c6d514ba51ece402ded1137723a5da2b526abb84194a40cf4d95a04dbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "For example depression in dementia is",
+      "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
+    },
+    "study/60s/row/0a44fe9b80712985a053@226dca2488422039a46c8b14d63e14769dd2fc633c1beee5162ccafea718486a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Depressive symptoms of poor concentration memory",
+      "sha256": "6b377f601212bcfd9845c8098f88237f32926eaa6ed6e6d24bdeacdd5bf357df"
+    },
+    "study/60s/row/0a44fe9b80712985a053@d69efd416ca5d98390a0c695188e0c1292587f0574c2dd41a703d3f81417599a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Symptoms include sleep disturbance reduced energy",
+      "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "For example depression in dementia is",
+          "sha256": "5aac26411151bd2fc9115d7002a96d8d6f736b66f8e56e77f54ab6d94ea85ecf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Depressive symptoms of poor concentration memory",
+          "sha256": "6b377f601212bcfd9845c8098f88237f32926eaa6ed6e6d24bdeacdd5bf357df"
+        }
+      ]
+    },
+    "study/60s/row/1471a1babc5fa372a9d2@1b8ebd2e283095b0aeaade032997f07d7a6b0c0b397c1f0007948ef16f169f78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/1471a1babc5fa372a9d2@5517ada44e1a6f0e1e30a68974d5b4fb727f9eccdcd95b261c849e930c2be440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/1b250027851336d30776@1b250027851336d3077623d390a8dccb7d6a1bdce16119d947555f5101747e5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Avoid arguing or trying to reason",
+      "sha256": "5aa3f7127d14307d41838a29f6be9aba4e605f123f4d596e996c4691649c3f37"
+    },
+    "study/60s/row/1b3a52c392120f2bd973@508d2ec865a41e614ecfb1a036e0666e735d11da954d78622bc223a7fd86f16f": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "איזו מהתרופות הבאות היא בעלת האפקט",
+      "sha256": "c9380f1cf39dd3f1ca1d6060e9509b10bbc0e4237438e40e99e4be3e55032eb2"
+    },
+    "study/60s/row/1b3a52c392120f2bd973@cd68410fdd5ffbfa4ca9beb545742f711e0bbaf92a99603327983c674ce3ef2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a",
+      "also": [
+        {
+          "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+          "locator": "section: Escitalopram",
+          "firstSix": "For escitalopram a dose-dependent increase in",
+          "sha256": "79adcd5dff893fd73038adb83056f981bada492b856814857b3159d173e73c58"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "איזו מהתרופות הבאות היא בעלת האפקט",
+          "sha256": "c9380f1cf39dd3f1ca1d6060e9509b10bbc0e4237438e40e99e4be3e55032eb2"
+        }
+      ]
+    },
+    "study/60s/row/1bb9628854d4f0edfddd@3915a028b5ce4c523c4eb3a3cf2f7b6cdacdd8d1d19ef4e1078104aaa6efaaaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Delirium has a wide range of",
+      "sha256": "a348f95ceea1bc50c1f0bb75604253e6999c0112ca3ca1f4c837dff67bd064c8"
+    },
+    "study/60s/row/1bb9628854d4f0edfddd@3e01e11958dfc1334d1a413c4ddc1fd8da008beaca60739e614e191eb9616738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Delirium is characterized by acute onset",
+      "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Cognitive deficits in delirium typically include",
+          "sha256": "7c6c7a87816a77a88324876e6a12ca9018d6a861225114c0f04abfcb6fd11771"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Delirium has a wide range of",
+          "sha256": "a348f95ceea1bc50c1f0bb75604253e6999c0112ca3ca1f4c837dff67bd064c8"
+        }
+      ]
+    },
+    "study/60s/row/1bb9628854d4f0edfddd@629a6491d35e7931769c05912f7a0caba6d0fac13bcf02e694e73c37d0ae7b19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Providers should rule out delirium first",
+      "sha256": "a371003d7b6eeeb437ad94290c62e5eb1eab52a93e8a8b47a8bcdfc301d6fb54"
+    },
+    "study/60s/row/1bb9628854d4f0edfddd@fbb8f38f847858fe252ec6a65f14718c49992ca4ba47cfdfd2b11d9b46d7328a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Cognitive deficits in delirium typically include",
+      "sha256": "7c6c7a87816a77a88324876e6a12ca9018d6a861225114c0f04abfcb6fd11771"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@111babf09103242691f51820e987a454e41b6bbb0d681409bedf5e709e99792a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3659",
+      "firstSix": "Duloxetine Cymbalta 40 60 Nausea dizziness",
+      "sha256": "4c12a908f0b2062e261e460cc2ef9fea6423f6416f27a38c455d41cf8ffbfdb6"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@2a0ac83e46393c185c9ec224032776474aa0ff6de3a92ae4750c2bb3f4f342ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Duloxetine 30 120 GI distress dry",
+      "sha256": "08a9cffc29db5e06c44fc6d2fc573b8a6faf5c780c6cc020cff9c2c99ece65fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Venlafaxine IR 37.5 25 50 225",
+          "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+        }
+      ]
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@2c2d975f6e208604952b19c928381c6633ba0b11dae0079ca68ab9d76b200aa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Venlafaxine IR 37.5 25 50 225",
+      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@75757e64073d97e206ddc0937da6e7c4d11bcb60e514995b2c040cfb60d5c97f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Venlafaxine IR 37.5 25 50 225",
+      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@8b19f814ced3ed8042204902a122ee5d61fe3760d7e84b834bda21276e334f9c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@ba3f63df93aaa2c5c352913619c44754fef9435a1ebf8e4e3efe453c73bedfa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "While they are used in late-life",
+      "sha256": "b5c6f4e690304f2454f884d2194fa0558e77d61c3265e2069e26f269bff26a5d"
+    },
+    "study/60s/row/1e5abc903f40126ca8a3@e0d8bf11737088d5745d588b14a0b934b589b3dd2decf3dafa4f521d3eb1a96d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Venlafaxine IR 37.5 25 50 225",
+      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+    },
+    "study/60s/row/22113393239f66464e66@5ce5601225a3f6a4854c4da67dc2f0681ff2497312a65cb2394fa3b1d628b300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 932",
+      "firstSix": "Although it has low risk of",
+      "sha256": "62918f8e8e600d70d61b4d87da04e29b9d2a19f69672961977d91e5f245fca69"
+    },
+    "study/60s/row/22113393239f66464e66@e9df2e57ee278a29ec28c18a634e8f61a5beac9f7e947eeb61efd8135dfaa493": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral tablet 34 mg Confusion peripheral",
+      "sha256": "148f5e7ec2a5be63fcb53ebb395447158777a5fac1f5cf539b8c47fb9f2fa8ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 932",
+          "firstSix": "Although it has low risk of",
+          "sha256": "62918f8e8e600d70d61b4d87da04e29b9d2a19f69672961977d91e5f245fca69"
+        }
+      ]
+    },
+    "study/60s/row/31b795383e7ad84904e7@14dabda577753bdbca1e6d95a6e20d398859040169d7ab3df940d8a4b9cfee31": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Among patients with probable Alzheimer disease",
+      "sha256": "11496f0dfa615c76fd7c8469e4137293a198309a394cea659ea001b7f5721cfc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "The Citalopram for Agitation in Alzheimer's",
+          "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "However citalopram was associated with side",
+          "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
+        }
+      ]
+    },
+    "study/60s/row/31b795383e7ad84904e7@d77c07a8d0fb65c915ee4b224191916c347a880da8d356866028a991d0ec067b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "The Citalopram for Agitation in Alzheimer's",
+          "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "However citalopram was associated with side",
+          "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
+        }
+      ]
+    },
+    "study/60s/row/321ec6a9357916722aa3@94781d7fcce6e17cb5a12906f856e37081b570d8c07689e88ad62adfb961be01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/321ec6a9357916722aa3@b5f89e75f7a1f8de1d0f3a38e4314cf7de48288250c386cf1528c61886b79ca2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/3864ad2cbaa8d868a377@273de3e48ab044ddf0f3cab73f7b3ad69fb7400ad145c8672952cb603081389f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/3864ad2cbaa8d868a377@6d187f78d376549c8c6347cba726209f4d1f1ebade836213cc85afc223c86580": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/386639c9b00976dfd1d6@76c3f7dcef03a55c690861b53096a7468f7250c9ad787f8c7659a5c19afc9c3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Due to its low risk for",
+          "sha256": "4348220df71e17370d419cafcef72c474d5500e4c5589b38bf82118fe94fb921"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Clozapine and quetiapine though not specifically",
+          "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+        }
+      ]
+    },
+    "study/60s/row/386639c9b00976dfd1d6@adb6bf63d6aaa68e676e774b1bc3bb8fa70859ee6b28bf3bee8ac7b227a039c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Due to its low risk for",
+          "sha256": "4348220df71e17370d419cafcef72c474d5500e4c5589b38bf82118fe94fb921"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Clozapine and quetiapine though not specifically",
+          "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+        }
+      ]
+    },
+    "study/60s/row/386639c9b00976dfd1d6@fe23a0c346ef86d7abc19398a8ea15b6aa99c999b039303eeca9d6c662d333fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+    },
+    "study/60s/row/3a073136eebb606a2621@0fbce7e06ed4650be5b05bb902092c56258922a707d8d9f93281490a3c49fee8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/3a073136eebb606a2621@85df85ba4000ff109a6631201537ff8bb341ad912ba7ae04cacf023adffd6578": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/45c156434eaa10cac761@45c156434eaa10cac761ae732b304d3121c98e519e39a84ddc34b21b2322548b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
+      "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb"
+    },
+    "study/60s/row/57cef56579783715de03@57cef56579783715de032f30698b5a2a9640c8f987bb531ec3888d01a216449b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Some SSRIs such as paroxetine have",
+          "sha256": "b62a08d99ce4ecb4f4fca2f225b38bb4ae79f16288e96bc9363f16f241ee0b4d"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Moderate Strong Kidney/urinary tract Urinary incontinence",
+          "sha256": "3fedbf1a29e19d81def4e321add96883d6eb178020b757e80720755aa4633a2e"
+        }
+      ]
+    },
+    "study/60s/row/5f82044f2c209a59a0d3@391a25ce80ef09eb7dd9f9121729b2217c1fe5798a6dbdc946835a85d101c32c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Similarly an Agency for Healthcare Research",
+          "sha256": "5cb340d7fc122db0167ad93a1f1667c2f184669f949f4fa94f152674fe8ea40c"
+        }
+      ]
+    },
+    "study/60s/row/5f82044f2c209a59a0d3@7f39479f1b8e0567c8fb24572d176c5bb7a7180ea0fc0253baf4501659ea02aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Similarly an Agency for Healthcare Research",
+          "sha256": "5cb340d7fc122db0167ad93a1f1667c2f184669f949f4fa94f152674fe8ea40c"
+        }
+      ]
+    },
+    "study/60s/row/5f82044f2c209a59a0d3@eba62ffb26096549260d8644dc9d9bd090c718a94866ebeacf21222ad0d011ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Similarly an Agency for Healthcare Research",
+          "sha256": "5cb340d7fc122db0167ad93a1f1667c2f184669f949f4fa94f152674fe8ea40c"
+        }
+      ]
+    },
+    "study/60s/row/670dd63764620dff757c@9ed8648109a857f2fea798f3d1530c0dfc9bf928ab190824b0a1a05130dc56b7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
+      "also": [
+        {
+          "source": "guidelines/PubMed-38403888-Gheysens-2024-antidepressant-hyponatremia-meta-analysis-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "Compared to SSRIs SNRIs were significantly",
+          "sha256": "5283ef8741f8005fe34b2b9f54b01a904ce6fb23c7f043b716ea1df4b6260e65"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "איז ו תרופה מהתרופות נוגדות הדיכאון",
+          "sha256": "66900c623603b00f539f8b621367bb354445dcac0166a67d20beb0a0cd717964"
+        }
+      ]
+    },
+    "study/60s/row/670dd63764620dff757c@c003b72251ce3a95a0add2b0569d08a30e32e5d65644709db7d2213bc4ad5892": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
+      "also": [
+        {
+          "source": "guidelines/PubMed-38403888-Gheysens-2024-antidepressant-hyponatremia-meta-analysis-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "Compared to SSRIs SNRIs were significantly",
+          "sha256": "5283ef8741f8005fe34b2b9f54b01a904ce6fb23c7f043b716ea1df4b6260e65"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "איז ו תרופה מהתרופות נוגדות הדיכאון",
+          "sha256": "66900c623603b00f539f8b621367bb354445dcac0166a67d20beb0a0cd717964"
+        }
+      ]
+    },
+    "study/60s/row/7730a3fe4cfcd73e18a9@0d5b1134033fbb56c2d95a3f2345f40946425357c1c5d22d151029c06ee01642": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/7730a3fe4cfcd73e18a9@154a6138058cc27e7a3fe8d97a28f5a99d48698e543cf73702857a1ea9000c6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/7730a3fe4cfcd73e18a9@535d71e4a6ceb3eac03ee39e5e3f9738cf0ec2bdf2c4287114400887f0ab548a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/79f930e12d3fe2ca8133@39e2a80ac08ee2f3225df0ce3158e668d57b09380eab69a6f7f63256dfd6f28b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+      "sha256": "000183a5f01b78f7b9ffe4228f1740fda0fbe48f82f623ccf2a308160660f9f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 5 10 mg",
+          "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
+        }
+      ]
+    },
+    "study/60s/row/79f930e12d3fe2ca8133@9ae06f7e65adcf8783dddc77a53693306295a0a638c1941f19b0bec59c20622c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+      "sha256": "000183a5f01b78f7b9ffe4228f1740fda0fbe48f82f623ccf2a308160660f9f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 5 10 mg",
+          "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
+        }
+      ]
+    },
+    "study/60s/row/8b5ec52bac5a52854a9d@8b5ec52bac5a52854a9dde7e314afdeb7b88c42e29d630442fc1943a53aa6ecc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "In DLB hallucinations tend to be",
+      "sha256": "96d05900857c88b6fbf04d4c562cdcc9f0de35fcd8575531c89801d2e69f2dab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLB",
+          "sha256": "8e5816dd90dec2dc4290b0a53388040354ca9d96f9d8a149974fcf8551f8cff5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "Patients with DLB should be tried",
+          "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+        }
+      ]
+    },
+    "study/60s/row/8e95306b6ae00e594a65@3049813a3536c40677f20eeade700f012f9a20cc02af876fd834889413b45a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "Late-life onset of NPS of any",
+      "sha256": "15e1b2db6ba82fe489d81b9e501498513f4187bbac0d4690d45d48484601ec54"
+    },
+    "study/60s/row/a36142d7069789d87564@53f0e04d4866cc914a00ee7c7635c6d256dbe74aaafb5f7c40f5e99217d8ed09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 926",
+          "firstSix": "Avoid arguing or trying to reason",
+          "sha256": "5aa3f7127d14307d41838a29f6be9aba4e605f123f4d596e996c4691649c3f37"
+        }
+      ]
+    },
+    "study/60s/row/a36142d7069789d87564@8494d0029656f1f25f20745b3911613ed06a5e71b5e7e5b53d0d7bdd22835d0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 926",
+          "firstSix": "Avoid arguing or trying to reason",
+          "sha256": "5aa3f7127d14307d41838a29f6be9aba4e605f123f4d596e996c4691649c3f37"
+        }
+      ]
+    },
+    "study/60s/row/b0dc64bd9411c40a9306@5707fd2b3b695402c8ee6e4ecdacf5c8136735a3daf5eade4d5d2205cd176127": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/b0dc64bd9411c40a9306@964a7ceaa1a606039617c26d070cbf4d4387e6ea6f480dac1ed246ce3d778113": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/row/b8906fee577d9eb260e0@b8906fee577d9eb260e045193c96c294e8faa4fe30d2284c0cee7aea810ac968": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בת75 הדרדרות קוגניטיבית בשלוש שנים האחרונות",
+      "sha256": "1e153185fabe13881529cd7466bd656e53430e5dfcce9a4ceb60576356df7043",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 921",
+          "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+          "sha256": "cb06fb920a040ffba5294e44303c9c60b862381d86c681d04de529307502485f"
+        }
+      ]
+    },
+    "study/60s/row/c0e648b7f8c04b2b0e3d@2b80aa3c62e8f19c558f58c9650002a68160057d0c112d4837650231019b99b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "For example memory deficits may lead",
+      "sha256": "eb5e13bd915b21daf5957e40b5da12a33eab2eacc62c44d686e05b59d4a210fe"
+    },
+    "study/60s/row/c0e648b7f8c04b2b0e3d@5ee83f3dc6afa0772351fd9afd65b4cafc5c22271a055183f685449f9fd4f9fb": {
+      "source": "guidelines/PMC7669601-psychosis-neurocognitive-criteria-fulltext.html",
+      "locator": "section: Table 3.",
+      "firstSix": "C Chronology of the onset of",
+      "sha256": "4dd26ad1fd8547c2813c0b78e2f8802969f8472d92d7a4742f97222f9b1fdd31"
+    },
+    "study/60s/row/c0e648b7f8c04b2b0e3d@fac0d506481cad289e4fa636197a651e6794a455d9a85748cb7e8bf5c32f7b0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "46d4aed45e258c8f7de569e837fa2c70713b23a06b14b6e91fa2d93ad530a67d"
+    },
+    "study/60s/row/c3f68781800c49a4d0b0@07c082b7aa023fb1947b30939cd44d6170fa4a83d0a869a9518d00559ad69b2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+      "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+          "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+        }
+      ]
+    },
+    "study/60s/row/c3f68781800c49a4d0b0@bf775da54d6e2ac5c6d144826b1297381caa9f5ad7fea37aec65d48b9a6a4715": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+      "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+          "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+        }
+      ]
+    },
+    "study/60s/row/caea6d0a28d55763d699@caea6d0a28d55763d69963598da2f4159d6d72395231c7eea0240f3009956873": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "ad4ede983187d5c2db80dbb8db7c392bab01c2932b6cd94eeda4771061fe492e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1392",
+          "firstSix": "For depression treatment selective serotonin reuptake",
+          "sha256": "90c7e9559f6b3b1622d59745eb1b548eea2133d5b6de5b370d255b23d54ce704"
+        }
+      ]
+    },
+    "study/60s/row/cb7815cd042a3f8ddb69@1a31da4cbaf3d2f769b3371af68c0343c28b650c6bb27e4f8644731d543250da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral tablet 6.25 75 mg Excessive",
+      "sha256": "f7e8ba9206367b7ae5429a661233ff377bb01b68cea1557410b8df66f4809828",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Requires weekly blood draws to monitor",
+          "sha256": "e529bfbc9adae44a4fa73db4e309eeb9bff8f4fb1730854ad0f239334eb51ee1"
+        }
+      ]
+    },
+    "study/60s/row/cb7815cd042a3f8ddb69@7619f2eb8367ee1b673996cdb661223e069cb52415360a281a330febf2500626": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral tablet 6.25 75 mg Excessive",
+      "sha256": "f7e8ba9206367b7ae5429a661233ff377bb01b68cea1557410b8df66f4809828",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Requires weekly blood draws to monitor",
+          "sha256": "e529bfbc9adae44a4fa73db4e309eeb9bff8f4fb1730854ad0f239334eb51ee1"
+        }
+      ]
+    },
+    "study/60s/row/e887678f466e0537d8cd@388bde6ef3f0779ed4d90cf84ff5b31a1f88bb7fd7333ac6ae33fc3aeaea8766": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "They should be avoided due to",
+      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "The exception is use in emergency",
+          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+        }
+      ]
+    },
+    "study/60s/row/e887678f466e0537d8cd@ae03694dbda97c933154e4a38239f5602f9ac2e1ef879b9cd62625a5a6438657": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "They should be avoided due to",
+      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "The exception is use in emergency",
+          "sha256": "2089343d3923d7a4db05794dbefb98a64cd76de44555fb3f09b4fcf039b058b8"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+          "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+        }
+      ]
+    },
+    "study/60s/row/e9dbdbad99cd938717a6@00b8802ed1b67e46b0880a26391749f17797473eb7c7e3aeb9cdfbe28709ecb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "Buproprion should be avoided in individuals",
+      "sha256": "5471fe8c1a43ed81b2311236750562f2584784eb855fa10004053061ac48062c"
+    },
+    "study/60s/row/e9dbdbad99cd938717a6@2a930087495192541d854deac9cb7dfea707b85d310ff108d12e700b449b5c73": {
+      "source": "Harrison 22e",
+      "locator": "p. 3666",
+      "firstSix": "It may however be associated with",
+      "sha256": "3deca289bc13f7ca3cde59ccffd9a0d726dc869b6df8591a6e597d86b3c1f17f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3666",
+          "firstSix": "It has no anticholinergic sedating or",
+          "sha256": "5c1523f93310fefb35a77c54f7c6f3518ae9617b9eb9d12eec13ece698e872a3"
+        }
+      ]
+    },
+    "study/60s/row/e9dbdbad99cd938717a6@39c7a4d2eb28d9a18388cc3049d10177f234401789978803980f73815552273d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3666",
+      "firstSix": "It has no anticholinergic sedating or",
+      "sha256": "5c1523f93310fefb35a77c54f7c6f3518ae9617b9eb9d12eec13ece698e872a3"
+    },
+    "study/60s/row/e9dbdbad99cd938717a6@c69cfabb1a02c365840849eb36e6df1fae4a7c1fd37eca2389b3efe8d5188d77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
+      "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Bupropion IR 150 100 75 450",
+          "sha256": "00c7a1e3bda9d176d8f51a6e2b510f55f9ab49a2cf8940414883a885b750608e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Buproprion should be avoided in individuals",
+          "sha256": "5471fe8c1a43ed81b2311236750562f2584784eb855fa10004053061ac48062c"
+        }
+      ]
+    },
+    "study/60s/row/f6685458a792d7ff5812@17ae186f21914fdf963d0e6ad22394434e4f3c1c78c4328f7c4858e9b6e8e06f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Bupropion IR 150 100 75 450",
+      "sha256": "00c7a1e3bda9d176d8f51a6e2b510f55f9ab49a2cf8940414883a885b750608e",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Atrial fibrillation heart failure low Dosage",
+          "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+        }
+      ]
+    },
+    "study/60s/row/f6685458a792d7ff5812@9df1930e93adffe0b5618e2bef2e9b88b0af9456b9491baf1f6644877ff606db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Nortriptyline 10 25 75 150 Therapeutic",
+          "sha256": "ef21cb04eb1dab54e830950428f247c72db557bdb1777c09570404d04528f110"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/60s/row/f6685458a792d7ff5812@f177b23564a1a600dccbb1bd25394b07cb120bcf03334a617a2797f0c882a622": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Nortriptyline 10 25 75 150 Therapeutic",
+      "sha256": "ef21cb04eb1dab54e830950428f247c72db557bdb1777c09570404d04528f110",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/60s/row/fea3a4fab04cadc1d21e@2673b8caaf3f173a9ca5adcf95a73bda3b52b329c34fb9c9385f332206ae37c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Retrospective cohort studies evaluating all-cause mortality",
+      "sha256": "7fdb197e88b9648b25d746632a0efd77b7036d389f9be6a7faf5d70ad8494cf1"
+    },
+    "study/60s/row/fea3a4fab04cadc1d21e@9c73e6e947be85c7aeacd75566cf2e06f2d03ea538db32efe01c300419dc9fda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 5 10 mg",
+      "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IV 0.5 5 High risk of",
+          "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "Retrospective cohort studies evaluating all-cause mortality",
+          "sha256": "7fdb197e88b9648b25d746632a0efd77b7036d389f9be6a7faf5d70ad8494cf1"
+        }
+      ]
+    },
+    "study/60s/sentence/00fb48bb8f8db887f352@00fb48bb8f8db887f3522948801aa0e7bfa690c1580b6dad177e1c7cec4c8fd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "In-home occupational therapy assessments using a",
+      "sha256": "52b6316a6b4fa3db5a9a8cfe7de3b3224e644f4344563b42d3f8e7b1e5e4086e"
+    },
+    "study/60s/sentence/0352399e1ff56a5e0af9@0352399e1ff56a5e0af9c86ff1f401d21ff90119966924e80be751aacb482070": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "study/60s/sentence/07f98990c64846ee3597@07f98990c64846ee35979d2a34d58da64e6bff49e806a8d21e58e111c6ba0823": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Among individuals with AD risk factors",
+      "sha256": "0c538393f88ec284e9d324bd20822a20ceeb159fd11e9ea214bef68d6ec5b69f"
+    },
+    "study/60s/sentence/0996ed12d76d80376933@0996ed12d76d80376933fb4318e4b91984b58528819b800ec81f6c82e4e17d13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to the elevated risk of",
+      "sha256": "2083f1e695780affd442a79ceb4328e98d8d85a41de0ff9aeaf2716d4054380b"
+    },
+    "study/60s/sentence/09eda11fd1f2be698ea5@09eda11fd1f2be698ea54b01c28d3b40841d9f042e25a28b13363c110e59f329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Define specific targets for intervention",
+      "sha256": "95b04b45bc727c74aa0c02acb8b48c9350458ef0923a22d2025033af2334d143",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 926",
+          "firstSix": "Clinicians should obtain informed consent for",
+          "sha256": "77aa17d4254b9bc5a432024793e3b648ca893fb9b5957e9dd11187e6b0a5be18"
+        }
+      ]
+    },
+    "study/60s/sentence/0a7bf8c43c587738fec4@0a7bf8c43c587738fec47c77aa17e3d5fcb86b57772d974560217d25a8de7ecf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Particular care should be taken when",
+      "sha256": "c105e5bd89066ce30fc768644077690154dcd8e6635d16e724a62a2469286613"
+    },
+    "study/60s/sentence/0b301a82f9c8888536e5@0b301a82f9c8888536e5ebec45683445c451e62ccd49dde3dc6c29182479c78a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "However the magnitude of improvement was",
+      "sha256": "96ac56f97d006dd68a321cd5d661f28ad6f99063f33a9ae21a9277d8b052743d"
+    },
+    "study/60s/sentence/0bf604868dfec3d42d7e@0bf604868dfec3d42d7e4773257e560636170f52ce2c9680ef87f91590ebebc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Laboratory testing typically consists of complete",
+      "sha256": "d259efba473cb26d03dfbc062f5f0c5bf7b19a37f8ff3b85def06fd686a10b5a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 922",
+          "firstSix": "Diagnostic Testing For acute new-onset NPS",
+          "sha256": "0b59a3d47a5a58e1f25edb53c739273dfe9f3b1ee754b408be52e8d171f079c7"
+        }
+      ]
+    },
+    "study/60s/sentence/0dad7b696fe713b46828@0dad7b696fe713b46828b5578a3a4115d60b68ae11de0d7951b05cffced203ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "Though SSRIs are generally well tolerated",
+      "sha256": "d6647174a9746843f1a0be7889ab0c09871e46cd991d2af2a5c64d546cbd610c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "These side effects usually improve after",
+          "sha256": "263d6ff9bd40d7935c0a253401ba09bbf571a125ef8c1ec2bddaac2454552a62"
+        }
+      ]
+    },
+    "study/60s/sentence/16e570176d6cd6d6ab03@16e570176d6cd6d6ab0355a643c70c043602febafc2f715433e135623a9684ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "study/60s/sentence/18d06a024040fc5f9580@18d06a024040fc5f95800d1e80015fbd91d361e3642e099215c7dcfadf3631fe": {
+      "source": "guidelines/FDA-label-escitalopram-oral-solution-Chartwell-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If it occurs discontinue escitalopram and",
+      "sha256": "e406f564ea2770a8cdbfd253d437dbfb05577770c122b4ff2a65c861c1af6d8d"
+    },
+    "study/60s/sentence/1d1e88c1b17a96986beb@1d1e88c1b17a96986bebae23b09deb713fadfefb9156639a5ce66a0cc4c16171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 920",
+      "firstSix": "Categories of stressors include patient factors",
+      "sha256": "a322146311c3ea313550eb030408c8551fe2122b00fd78e4bef16b9403afa0ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 924",
+          "firstSix": "As described in the previous section",
+          "sha256": "7697235ebd0c498ff4d7cc58e3c6ccfc96b3db5d9a0d3ec6e25c4c527b768769"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 924",
+          "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
+          "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5"
+        }
+      ]
+    },
+    "study/60s/sentence/1e3c5e318c84b69aa7c2@1e3c5e318c84b69aa7c2e3f19331699d6bb9d7a7e422bc5b6676703901071864": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "DIFFERENTIAL DIAGNOSIS Differential diagnosis for NPS",
+      "sha256": "b11b53a6ebbb7d5fab028f906666775e16167ccf0c5649bf89cc7a8980c92554",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 921",
+          "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+          "sha256": "cb06fb920a040ffba5294e44303c9c60b862381d86c681d04de529307502485f"
+        }
+      ]
+    },
+    "study/60s/sentence/1f03025ada340a863758@1f03025ada340a863758582ba0569e65cebd988f0d96cc40adf9478d212e0271": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Change one medication at a time",
+      "sha256": "f40ddf3cf954a0bd318566ff424803744e0c04ea194b34e1f11fdebb28c7bf8f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "Implement nonpharmacologic interventions concomitantly",
+          "sha256": "155c051c9d40a4455beaccd93f25c8eb99ca4a517b0c21af0c8986a934a8726d"
+        }
+      ]
+    },
+    "study/60s/sentence/205aed3d6e2bb8830bdf@205aed3d6e2bb8830bdfdfbffa9b6cd9e364ca249828ee0c7942948de9684968": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "Carbamezapine has been shown to improve",
+      "sha256": "fa3d9f94c97fffa118c4ae14cf24c8cd4dbe0320fd8756bbd18204d03b8d6aa2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "Further limiting its use in older",
+          "sha256": "dd0be1b9c91598e299036ae3b52159f1ea2922c28c9b6c80dea4be5dac6d4a1a"
+        }
+      ]
+    },
+    "study/60s/sentence/24207b742fe30bdac08f@24207b742fe30bdac08f9f558b32e650eca74a8a8d89a68a2f2c1f0372fda26c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 920",
+      "firstSix": "Appropriate indications for medications include failure",
+      "sha256": "08e15956c9980e3c39c7b360e19a277890cfcb15334d4a293c83bd85a00d8236"
+    },
+    "study/60s/sentence/24607275c7c53ad3b53b@24607275c7c53ad3b53bddbcaeb66ea22c4aae5f0ef9d03d6ffb48d42c1489d4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid concurrent use of 3 CNS-active",
+      "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277"
+    },
+    "study/60s/sentence/2644a0f3cc57e064520a@2644a0f3cc57e064520ab5250ebc1b2d909000bc08bbeba8b1800b1732278bcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "TABLE 60-2 COMMON CONTRIBUTING CAUSES OF",
+      "sha256": "725d333a23d4e8206f4157f76f0137ea9e9a7e44511a565f75f0a45e844feb01",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 920",
+          "firstSix": "Physical findings such as signs of",
+          "sha256": "269009ee9fe2af23b798e6b5d6400c4fc21170a2ebd4dce8d215082ad3f15fd9"
+        },
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "90 Constipation and urinary retention are",
+          "sha256": "a0d7985ff204941bf58904e39d4589c2b707892eb1e98ff0dbf458613cd2bc30"
+        }
+      ]
+    },
+    "study/60s/sentence/26c0d5133afaef7f51cd@26c0d5133afaef7f51cd2798cf5bdec98973d5e4cc9d57fdea32a70dea1317f3": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+    },
+    "study/60s/sentence/2a04222a97e8be060d8f@2a04222a97e8be060d8f5485c620b3b07bb2296f662900e98d7370840d36dc71": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Parkinson disease Antiemetics Metoclopramide Prochlorperazine Promethazine",
+      "sha256": "6cad77782db3ad73c4b80d99f9690fcba89b1b89f4a94750ababd9edb86c7d0b"
+    },
+    "study/60s/sentence/2a710611862dd5e7183a@2a710611862dd5e7183a72fe28d62d58ec34def654bd48cb76afcf4e1005ddcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Clinicians should routinely inquire about a",
+      "sha256": "67922e71b6dbb690e810f8dd29c17a116a32781d1c41504d46b2c3765ae458f1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Patients with posttraumatic stress disorder may",
+          "sha256": "46e8d112e86b1209134409db00c950e7618feab4d7b6df7dd585da8875416faa"
+        }
+      ]
+    },
+    "study/60s/sentence/3480e409e486b84799e7@3480e409e486b84799e73b9bc3c1f489191deaf5900dc90400c35ec79d002e8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Meta-analyses of randomized controlled trials have",
+      "sha256": "50d904b5150a66fedf00dac32cb15ec76929c572b362ba14f001caf053b094b0"
+    },
+    "study/60s/sentence/3756f04af5f06d773094@3756f04af5f06d7730944830c67cf4c00946306f9e85de2b7ccb9857f6cec9c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 923",
+          "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+          "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+        }
+      ]
+    },
+    "study/60s/sentence/39b2e70dd02c4ad7ea77@39b2e70dd02c4ad7ea776b674034847a7093694b69c2075c32041681264b8c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Particular care should be taken when",
+          "sha256": "c105e5bd89066ce30fc768644077690154dcd8e6635d16e724a62a2469286613"
+        }
+      ]
+    },
+    "study/60s/sentence/41a35d8f2651d3ec9c94@41a35d8f2651d3ec9c94ff078bd0c66f0b10aa3c722a00d284a29b935739c658": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Use medications sparingly starting at a",
+      "sha256": "c3454a4625ab58f5e3722120e1d45965f55608444b78c0a8c26638d6382730d4"
+    },
+    "study/60s/sentence/43274e386072ba0ce52f@43274e386072ba0ce52f016c7eadd8641bf3b0bc903569e080cbe2fd1af3c437": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 2. Defining Apathy in Alzheimer’s Disease",
+      "firstSix": "In the ISCTM 2021 diagnostic guidelines",
+      "sha256": "5e35e60509e9ae386d8435c82436ff91c5b3e80e896a9996c2a85e7b0248c0f2",
+      "also": [
+        {
+          "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+          "locator": "section: 2. Defining Apathy in Alzheimer’s Disease",
+          "firstSix": "However apathy is a distinct neuropsychiatric",
+          "sha256": "58651dd7c28676c241c4b4c8cd55ede0c90e179ade901b26f6392d0437a70b3e"
+        }
+      ]
+    },
+    "study/60s/sentence/48f2dd2d43de9a896631@48f2dd2d43de9a8966319386ae940e9d8606fe79dcde6d09274d8cacd2e851b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "They also recommend that if there",
+      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
+    },
+    "study/60s/sentence/49432fb94eb6d0892088@49432fb94eb6d08920882870aaa364bbf1d0d2aca8d29d6b63e9cbed4faf491b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "study/60s/sentence/4a637e6994c0d3ea99cc@4a637e6994c0d3ea99cc921f001d9980bb9001519b7618c0bae86da8b1be6b12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "study/60s/sentence/4de3854c33c37cf5eec1@4de3854c33c37cf5eec175190cd8f2e7784b26716e698031e4775f6614593470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "TABLE 60-7 GENERAL GUIDELINES FOR STARTING",
+      "sha256": "6109edca929f81fa6ecf5aa245fb29884acd5e2ea029a8931dde41efe1b43e23"
+    },
+    "study/60s/sentence/52dc8271921e74fba176@52dc8271921e74fba17603589f77d67c925650a7e6997636795123ff269a1cbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "study/60s/sentence/556a8a256dc35b816792@556a8a256dc35b8167920b9f716946731101c5a2ad9242a97fde0e6b60e6c2db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Lithium The use of lithium an",
+      "sha256": "8ae641a406055e462bb2543597821f9ddd4e41a96c62658846ca2b36f86ecd35"
+    },
+    "study/60s/sentence/559523e3bbad0e7ed566@559523e3bbad0e7ed566f0057cf71d95fb226e884d90d4251a1db3e53eb412b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3019",
+      "firstSix": "It important to be aware that",
+      "sha256": "acb8850446a3298846105f1223ba33df6caafc9ea30262e869f37e0893a3f78a",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "High Strong Lithium ACEIs ARBs ARNIs",
+          "sha256": "24f0dbcc6ff476abce0c877d921fead5832eb77c5577262b259b18e18a8ad19b"
+        },
+        {
+          "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "7 DRUG INTERACTIONS Diuretics NSAID renin-angiotensin",
+          "sha256": "413014580ec21658954dc61e51f16bb3d2a33875a9ac37c84625fe548175d6cd"
+        }
+      ]
+    },
+    "study/60s/sentence/59250d675a94413fb62f@59250d675a94413fb62f97f8f2ca80a541700509c438d28f64b1bfe78fc8498f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "In the Health Technology Assessment Study",
+      "sha256": "3f6dac357927c11f9ced04b9bafd83d7166e1d9643e4ff483cb39ec342c5fcf6"
+    },
+    "study/60s/sentence/5d2c834ab18a2d0d3a5e@5d2c834ab18a2d0d3a5e88c07517b955c38aecec907e0615976124a8f82a70e8": {
+      "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json",
+      "locator": "section: results[0].boxed_warning",
+      "firstSix": "Although the causes of death were",
+      "sha256": "b24daf09caec4a839e25d708a7d4fa353ecf0091c8b947fe22bbe58c8f906e16"
+    },
+    "study/60s/sentence/5d5591b37f47b134fe62@5d5591b37f47b134fe62bb49422e9796f8511c0d7ded8123e517ce56a34425be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "If the caregiver did not implement",
+      "sha256": "5bc0279a6f629f7529c5da2f1ddb0f4aea64d9136b0f72e970ad17a1e308f063"
+    },
+    "study/60s/sentence/6386914ffd8a157d83d5@6386914ffd8a157d83d5449a5f97f5597621e54a53491a7b955624f3d16b5beb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Factors that prolong phase 2 or",
+      "sha256": "f14ebde2d4fb0604aea8ee1e04c87c6b6bbad8dd1d586201b20d7bd39b3d14d1",
+      "also": [
+        {
+          "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+          "locator": "section: Escitalopram",
+          "firstSix": "For escitalopram a dose-dependent increase in",
+          "sha256": "79adcd5dff893fd73038adb83056f981bada492b856814857b3159d173e73c58"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1171",
+          "firstSix": "Risk of arrhythmia increases when these",
+          "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
+        }
+      ]
+    },
+    "study/60s/sentence/63c06fad3b52857034a6@63c06fad3b52857034a6841820a509020dc8dc8882fbd443d0dc4a1a714fb96c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Given these risks the American Psychiatric",
+      "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 920",
+          "firstSix": "Appropriate indications for medications include failure",
+          "sha256": "08e15956c9980e3c39c7b360e19a277890cfcb15334d4a293c83bd85a00d8236"
+        }
+      ]
+    },
+    "study/60s/sentence/67413cc141a665b9a2a1@67413cc141a665b9a2a1a78b3d037325615485b72dbb225c2e04058d31a9f7d8": {
+      "source": "guidelines/PMC6702465-BHRS-antipsychotics-QT-guideline-2019-fulltext.xml",
+      "locator": "section: Action to be Taken According to QTc",
+      "firstSix": "QTc 500 msStop suspected causative drug",
+      "sha256": "4decc6ee2cd85c19e19f009efc6a776939479cf46d9333f4ca6e4124ae9819d2"
+    },
+    "study/60s/sentence/68e1c13bb7aa6c3f873e@68e1c13bb7aa6c3f873efe4d52623e0b7ec009322d74d71cdade47b3c717d364": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Consider obtaining a home safety evaluation",
+      "sha256": "5026b869e5c556f2f797a605ac21d1ac4ff7b71148018f4e7b87c5d79c2f77ee"
+    },
+    "study/60s/sentence/69ff30c4548c98d39ecf@69ff30c4548c98d39ecf2450cf207ab84516f51afc6362787af79c5c3fcdec4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Clozapine and quetiapine though not specifically",
+      "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Due to its low risk for",
+          "sha256": "4348220df71e17370d419cafcef72c474d5500e4c5589b38bf82118fe94fb921"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Pimavanserin was approved by the FDA",
+          "sha256": "477da6218ab3a367ed165e5dc256efdd81e91b929d7af6664864141f76fc30f9"
+        }
+      ]
+    },
+    "study/60s/sentence/6c161c6e5b255cb98d79@6c161c6e5b255cb98d794b30f7aecd76889144664149cf07a2bb2e6bcf0d0840": {
+      "source": "guidelines/PubMed-38403888-Gheysens-2024-antidepressant-hyponatremia-meta-analysis-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Compared to SSRIs SNRIs were significantly",
+      "sha256": "5283ef8741f8005fe34b2b9f54b01a904ce6fb23c7f043b716ea1df4b6260e65",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+          "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+        }
+      ]
+    },
+    "study/60s/sentence/6d3676bcf7180cc4c3b4@6d3676bcf7180cc4c3b4e3a6212b411f4795dcebcf40b7247ddb57daaa82ffa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IV 0.5 5 High risk of",
+          "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6"
+        }
+      ]
+    },
+    "study/60s/sentence/6d7a820b2f3940bf1fb0@6d7a820b2f3940bf1fb014f54aba8fd2ee936e2c81decf95fcb781073de3ca27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Medication Review A careful review of",
+      "sha256": "53af3c32c65d2b81c80483f359baac3a0682880f23b4fce06f7df49a372bdcd8"
+    },
+    "study/60s/sentence/6edf02417354cb78eeb5@6edf02417354cb78eeb5cd6b9540f0c5cc1495c90cf95d8b193f1e36f56a8c35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Many benzodiazepines are metabolized through the",
+      "sha256": "b475021ad8d0a008334b1cf64f150fd3737d26bdc9669a8e6547d579916608ac"
+    },
+    "study/60s/sentence/71443787bc21956390ed@71443787bc21956390edef8409ce69f1f5fc0ba7f22380e01d76afaaeee52c56": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "firstSix": "The narrative notes risk/hazard ratios available",
+      "sha256": "b828dafab637817e15fceccebb1172dbfb8d3c7a18cde952fd2f147c1f04662a"
+    },
+    "study/60s/sentence/749e5a2c64616de4b64e@749e5a2c64616de4b64e1e9d73c695ea5f82651aea7de8f16518e7f14f99beac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "study/60s/sentence/7565278021087d495c04@7565278021087d495c04bec046870264d52f3037d0ba25bcc5e6f190ea34023f": {
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml",
+      "locator": "section: SUMMARY OF RECOMMENDATIONS",
+      "firstSix": "See Appendix B for BZD dose",
+      "sha256": "cd6337cfbcd8e801b0385126e7333cb6ab4c64ff3070aa2d969fdfd905b4da2a"
+    },
+    "study/60s/sentence/75e00f0a0eab0667082b@75e00f0a0eab0667082b61229948b081c9e55fa340c2c52b29db19d4347ec3a8": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "One study of nursing home residents",
+      "sha256": "975953bd7215ee91216f812ec9bae290ed3ccbc51453056706d0530a115f6031"
+    },
+    "study/60s/sentence/762fc67471e85dccf8da@762fc67471e85dccf8da2f4f79f0c022f3ea5fcd7430b372bc896b616a21261f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "However if new psychiatric symptoms emerge",
+      "sha256": "a8e69d4d0382592cbc81bf99fda0af977e2579eda80086fab8d9a4040e8b3288"
+    },
+    "study/60s/sentence/77b1b76be63a127319a6@77b1b76be63a127319a62b2990026da8b8b9a815425016c51b8c1e241ab61ef7": {
+      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Antipsychotic use compared with non-use in",
+      "sha256": "6c419682a2c096cd53e5d24054d234fb3752658a7ef624c404cc09b1fb521cea"
+    },
+    "study/60s/sentence/7a9adacf8b81f7245b3f@7a9adacf8b81f7245b3f66e9182d449989c3978370846c516f175f0948b7aac4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "The final step of the DICE",
+      "sha256": "53adf84e55e027253aad3c96c37389617fed10d10cc6077419854ba3187518e1"
+    },
+    "study/60s/sentence/7ba39a9063c18a4f2909@7ba39a9063c18a4f2909f182ce139879a77e630a2aecaab045379ffea55693cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Short-term low-dose use of oral or",
+      "sha256": "21d475f126f64300c775b1c67dacfc8ce66c7b71bf7eecf1cd9d77175ca30926"
+    },
+    "study/60s/sentence/7f5c7be40c8e812cc0b2@7f5c7be40c8e812cc0b2a55ee8be07b0a9dad9c7e7679794a364114348253a38": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
+    },
+    "study/60s/sentence/80e47f3f289930b64187@80e47f3f289930b641872aca1d01171469f464ca48a395cb531555d59d8aaa6f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+    },
+    "study/60s/sentence/80ed81ae8937cadb65b9@80ed81ae8937cadb65b97388a64721fafcdf50ef493e46af8f702dbee9019e3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "In the create phase the patient",
+      "sha256": "6399d5dcf03a96409e8b57465897a0431f43d15f9cf8a9ab39cc8caff7118145",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 924",
+          "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
+          "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5"
+        }
+      ]
+    },
+    "study/60s/sentence/811a82c49cf16da6e488@811a82c49cf16da6e488630089162e45bf5051983a37fe2ceb2ee8c2964c78f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Due to the elevated risk of",
+          "sha256": "2083f1e695780affd442a79ceb4328e98d8d85a41de0ff9aeaf2716d4054380b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "Psychotropic use particularly antipsychotics should be",
+          "sha256": "82c1c8b275351a24094ca9529096e3d19c8d85199bfe2e9f153341df1f52df28"
+        }
+      ]
+    },
+    "study/60s/sentence/82f81f5c27b29abc9321@82f81f5c27b29abc93219887f9f18b3448ba5a8e995ea24279a9cb0417c69433": {
+      "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In this CPG the TF provided",
+      "sha256": "83dfc031906a4831682094a3693830e0eabbee2d1cf2bc82382d066dede95409",
+      "also": [
+        {
+          "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "The TF discourages clinicians from using",
+          "sha256": "ddd6d48514daa3e9baf163a9c47797a66e38fd5f0529286009f083d61f6e349e"
+        }
+      ]
+    },
+    "study/60s/sentence/8869e540785f1c62b7d7@8869e540785f1c62b7d759722a24f93c7e04350c21052fc240f7a04b2250d232": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1392",
+      "firstSix": "Venlafaxine mirtazapine and bupropion are considered",
+      "sha256": "5e96cfdcf1d5cb773b25d56fcc1832e9363715622dc83d3cef70f02a30e3bbd2"
+    },
+    "study/60s/sentence/8b0dd9ae6f55e04cbf46@8b0dd9ae6f55e04cbf463ecf4de15b4bb3a73bd59786ec5050dff56db6aede26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Though generally well tolerated side effects",
+      "sha256": "90c1fccbec93fb4873651d9ecf26782d5b4c07cd305cbf650d50630c8da95bcf",
+      "also": [
+        {
+          "source": "guidelines/PMC8477302-ADMET2-fulltext.html",
+          "locator": "section: Intervention",
+          "firstSix": "Study physicians could reduce the dose",
+          "sha256": "32181ada13832b127147c1fbee0128bb3fa45919d7b943715e15709882795bea"
+        }
+      ]
+    },
+    "study/60s/sentence/8bb3d3f89f40d84b4a31@8bb3d3f89f40d84b4a316d5e4a187f68b15cec564b871e1d748d7ad6e8d8aaa9": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "טיפול קצר למניעת דליריום 20",
+          "sha256": "ac5368948bcc29c465d444c1868520088f28e6b716e8b98a7488e629d2f955b7"
+        }
+      ]
+    },
+    "study/60s/sentence/917cea48134ec370a4f6@917cea48134ec370a4f6109a140abbdf864a07bc88d19a34c8a6680cc2a3bb11": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "ESCITALOPRAM ב",
+      "sha256": "c54b5ad5e7752b54d553e32a62d9ca5a8ea437d74471e1e5c62e4e422b66d341",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "DONEPEZIL ג",
+          "sha256": "4cb2255cb7effd530e78194de5434e0cf67e93f4bd3f84309e55bbf89fdeb7d9"
+        }
+      ]
+    },
+    "study/60s/sentence/92a9530f3e3ec22cc06a@92a9530f3e3ec22cc06aa4a392e68b1f1116954438d9ca515163e44e404c7891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "They also recommend that if there",
+      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
+    },
+    "study/60s/sentence/97506f5df4ba1910e5b5@97506f5df4ba1910e5b5b185444e9ae1432f2268e6cbe836046d310f36e334bc": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "1.5.13 Consider memantine for people with",
+      "sha256": "91687c1e041bdc904cdb9436dad9b98803ba4a3e123de3dfcfe94d0c6a50f7dc",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "AChEIs cause bradycardia and should be",
+          "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d"
+        }
+      ]
+    },
+    "study/60s/sentence/97ce900aaac04b0aab51@97ce900aaac04b0aab51ac95a20e66b65681d595f93352552535dbb52a9d4914": {
+      "source": "Hazzard 8e",
+      "locator": "p. 921",
+      "firstSix": "TABLE 60-1 NEUROPSYCHIATRIC SYMPTOMS DOMAIN EXAMPLES",
+      "sha256": "cb06fb920a040ffba5294e44303c9c60b862381d86c681d04de529307502485f"
+    },
+    "study/60s/sentence/9900afc0fc6aed6d002e@9900afc0fc6aed6d002e858f10a84d03dababd29ba5f369086d723bf1b9e6358": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Alternatively for individuals who are agitated",
+      "sha256": "098d4dd7161e83a3c14d7b1f66e038e928ca871cc4dfb010edc885c13cb34a00"
+    },
+    "study/60s/sentence/9d0c88df7f3426c43400@9d0c88df7f3426c43400fc1b91aa9ea3976de409beeefccf48cdb6564ec2d0cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 919",
+      "firstSix": "While NPS are seen at all",
+      "sha256": "e9c6aa62ad9ed03fd315259d406edb163618ca3f3dfc7b33db95083dda260fe8"
+    },
+    "study/60s/sentence/9d5af1cb495e236e41a1@9d5af1cb495e236e41a13d75d30abf53750927a07de8352392e9aa1667efd235": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotherapy can be useful particularly for",
+      "sha256": "640716774daebbf885b5d37d0749955d86e421fe3f1c094286fdaae134a5e9b9"
+    },
+    "study/60s/sentence/9f3110cb0f134892807d@9f3110cb0f134892807d5bc248edfe0d48fbbcdb9b9cdb6314b92a080e2a85a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Long-acting injectable antipsychotics should not be",
+      "sha256": "b45b22aa466e9b74f47451f8f4f071fc6baf266991a43f05596448eab710e733"
+    },
+    "study/60s/sentence/9fcd9c9a03c26a324317@9fcd9c9a03c26a3243170bbefc297504a4dcc48673009d53110844d2f3c1ece3": {
+      "source": "guidelines/PMC6702465-BHRS-antipsychotics-QT-guideline-2019-fulltext.xml",
+      "locator": "section: Action to be Taken According to QTc",
+      "firstSix": "QTc 440 ms Men or 470",
+      "sha256": "ba2f3a054add57734956ca1b24f1cb6bc1fe729feb2ae5d85cd2ca8cb5e48e96"
+    },
+    "study/60s/sentence/9fe9f6996ec62d5414b9@9fe9f6996ec62d5414b99f644988b6721c0e5bfa2107ae2ef9dd0a536d921325": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "Brain imaging such as computed tomography",
+      "sha256": "8f2f7d04f4b8d9ae1473c4c8ce0311f346c9f23cabb81c5d8cc6cea5593bc053",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 922",
+          "firstSix": "Electroencephalogram EEG is indicated if seizures",
+          "sha256": "220c6560f5eb4b825af9eb618116709d06b6ddb8d7a9b292aa2cf54124cce289"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 922",
+          "firstSix": "Cerebrospinal fluid analysis is rarely needed",
+          "sha256": "bd2bdaae6da10fceb920b7bff68c7904ccd32f9c64d0bab2a78e781b18b33d71"
+        }
+      ]
+    },
+    "study/60s/sentence/a3a6afa133f65afcbf76@a3a6afa133f65afcbf76e00fea69b61784565b909236de46699220d78d691b8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "However a more recent randomized placebo-controlled",
+      "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 930",
+          "firstSix": "The group receiving mirtazapine experienced increased",
+          "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
+        }
+      ]
+    },
+    "study/60s/sentence/aa939f70a359622fdd73@aa939f70a359622fdd7351efd192d8c0b725b52ccb8a7572ee1dd9607f79725c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Consider timing doses around difficult behaviors",
+      "sha256": "3dd777d7cf0513016345f0b0b83ca53950a554ea6a1559f457d72d97ad7ccc1f"
+    },
+    "study/60s/sentence/abd49414974b12769354@abd49414974b1276935428ee9c30c37f2499c9bb2a664fbad16e7daf117dc19e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "TABLE 60-9 ANTIDEPRESSANT ORAL DOSAGES AND",
+      "sha256": "e9b3c4c682bce931a9cea1f03060b2c55abc9c0992e73349aeda442b8f8f650a"
+    },
+    "study/60s/sentence/ac980b0a42df69afefd9@ac980b0a42df69afefd9b9ac8ea59877f84099467ec979b1dc7989c96253882a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Up to 50 of individuals with",
+      "sha256": "5845659a4015a7f083884b93817f2c745e83d68a8fbe137f215c43777f7e7e84"
+    },
+    "study/60s/sentence/ad7aa64381bd9d8a88cd@ad7aa64381bd9d8a88cddca3b951b99e88e691de0888cd503af29d22d1634945": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "משתולל כשמנסים להכניס אותו למקלחת או",
+          "sha256": "79471f206f47d631c94abca0999c991c874eb251c3ae580622c78162bb38a0e7"
+        }
+      ]
+    },
+    "study/60s/sentence/adf47da4f4d746cbec8c@adf47da4f4d746cbec8c952db55c37484103a84f0d263276f0d4032a2e681a09": {
+      "source": "Harrison 22e",
+      "locator": "p. 3666",
+      "firstSix": "One concern is the risk of",
+      "sha256": "12fb75bc687782a1e3bceec3f4bac10ac0b56b6ba9641d5bc3699cc099390726",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3660",
+          "firstSix": "TABLE 463-3 Possible Drug Interactions with",
+          "sha256": "bcf6fba63c10e94abeb03ab603f8253e59cc80e30780e271cd173c3540c38a26"
+        }
+      ]
+    },
+    "study/60s/sentence/ba5954788ecdbe005a28@ba5954788ecdbe005a28d8379bd0c09dce09c20d36cee9a2d6f17b062c137d60": {
+      "source": "guidelines/PMC10363282-dementia-guidelines-tables-fulltext.html",
+      "locator": "section: 17. NIMH Provisional Diagnostic Criteria for Depression of AD",
+      "firstSix": "Three or more of the following",
+      "sha256": "db322cabca5fb587f5cface1684fcac6e081236c75e62e438bf7d733c30fb6bc"
+    },
+    "study/60s/sentence/bb747625497d7c864d14@bb747625497d7c864d141339400561a144117a3d4a452d755f322f859e233726": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "ברשימת התרופות הקבועות Venlafaxine 37.5 mg",
+      "sha256": "dddd9ececc9731804ef3cc5a7e41318228e7cc8efc56281a5fd2cf373da54c23"
+    },
+    "study/60s/sentence/bb9499d90eb09e0efa34@bb9499d90eb09e0efa34a8a4a89fbf5bd07404b663f28349efd81fc610f02607": {
+      "source": "Hazzard 8e",
+      "locator": "p. 920",
+      "firstSix": "Apathy is associated with dopamine and",
+      "sha256": "d3241aa79f22388d850e78eb70d896976e183735a92e38f8bcae0898fc598e44"
+    },
+    "study/60s/sentence/c1ca60c281ebbd920833@c1ca60c281ebbd920833851defb97a477f103957df0f280bba50c00fed7ad599": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1363",
+          "firstSix": "Fecal impaction must be ruled out",
+          "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1364",
+          "firstSix": "Digital Rectal Examination Digital rectal examination",
+          "sha256": "8ec06e2541a1b698170c7c2f233e6891a2fac27773768ef615601fa988cd546b"
+        }
+      ]
+    },
+    "study/60s/sentence/c2c00d2d6edfba5b417f@c2c00d2d6edfba5b417fc3717f3de006b842416d2f665e9251f82889e676779c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "The choice of antipsychotic should be",
+      "sha256": "493b8d9d8f8026bce9b11c306fc396e0a58b3289c5c59cbd0de68a7195c2a7ac"
+    },
+    "study/60s/sentence/c7c00f8453135ea23060@c7c00f8453135ea230604d9a2a8caffc0889a68e4bd555df0c88233f10783fe2": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "איז ו תרופה מהתרופות נוגדות הדיכאון",
+      "sha256": "66900c623603b00f539f8b621367bb354445dcac0166a67d20beb0a0cd717964",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Bupropion",
+          "sha256": "8fb446d756e5e037c85a164659e7d96ff40578f0d01db51f85c21e9ea97a7da1"
+        }
+      ]
+    },
+    "study/60s/sentence/cc9150c7ca7b1016fa63@cc9150c7ca7b1016fa63ef9e600ef05fd26d9821a18446d825d8239e62f00ae4": {
+      "source": "guidelines/FDA-label-Seroquel-quetiapine-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If hypotension occurs during titration to",
+      "sha256": "649ca312ed8baf4439cbbcdad4d10c5762f2932d8bda2d439ff565b7ce555b48"
+    },
+    "study/60s/sentence/ce0800c3ef678e7474b2@ce0800c3ef678e7474b20f04cf126d3d398019b2a90d07981e8c49a2e97c1214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 922",
+      "firstSix": "It is a self-administered informant-based instrument",
+      "sha256": "b5067b03609cdaa5b6606e8ffd00c501468cc480cd44960b08284687cc67e2a7"
+    },
+    "study/60s/sentence/cfec86d10445845bda2c@cfec86d10445845bda2c2387d8ba24231e4991de4441766efe3b772b38e6cdef": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "They should be avoided due to",
+          "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87"
+        }
+      ]
+    },
+    "study/60s/sentence/d0d0673175d5cc883157@d0d0673175d5cc883157eac8f1b67c22b4b276587b966f8924c8b3c150025905": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Organ system therapeutic category drug s",
+      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3"
+    },
+    "study/60s/sentence/d1014056aa2b3fca47f6@d1014056aa2b3fca47f6df0ee0612e66765f440e694b3df261abced08338f838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "TABLE 60-4 DESCRIBE INVESTIGATE CREATE AND",
+      "sha256": "73388f9093eb4f6ac50c0ac114e8c1041b641741e9b3bc815ed98edb777be8a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 924",
+          "firstSix": "The describe phase involves characterization of",
+          "sha256": "ad776fa8f0f66245d68d3bc2c4229bd93fc53d6a9482f39d3a89590c0393e317"
+        }
+      ]
+    },
+    "study/60s/sentence/d2ba9d54bfd0418d4a0f@d2ba9d54bfd0418d4a0fddca024aa3c96921a1d4adc2cedfefcd83226d65c73b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
+      "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 925",
+          "firstSix": "Due to the inherent risks of",
+          "sha256": "07734080f3ffc26b34c4d19638fa720269c417fff58975d4dfe2e71763fcc055"
+        }
+      ]
+    },
+    "study/60s/sentence/d2f63310dbb84a8f7a1b@d2f63310dbb84a8f7a1bd8dc4f1ec8944805605fb245723ee803f657aff10df3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Digitalis glycosides also shorten the QT",
+          "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
+        }
+      ]
+    },
+    "study/60s/sentence/d79d41fdc45552110fb4@d79d41fdc45552110fb4b4d54dd6cb1dab60c7ef6196c502a95b405245cb6e65": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+    },
+    "study/60s/sentence/d924ba6f2531fa1932b4@d924ba6f2531fa1932b40c074e465a9a0985d5ca836f19ab6de4a685aa2c1eea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "A 2020 Cochrane review of pharmacotherapies",
+      "sha256": "f9dffbc94fe049bdd1adfb0a6dd8bc2702e8edcbfdee1d998f9f83fb19e6198b"
+    },
+    "study/60s/sentence/d9b460bf1ca5d5a3b74a@d9b460bf1ca5d5a3b74a62c32bc07a56f04fdc53e5938a5629e79be062b2827a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3666",
+      "firstSix": "One concern is the risk of",
+      "sha256": "12fb75bc687782a1e3bceec3f4bac10ac0b56b6ba9641d5bc3699cc099390726"
+    },
+    "study/60s/sentence/dca67ea4c34185328a07@dca67ea4c34185328a07a6c01592c0c4f8ad2d2e0a2a10842af00636588f97cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "A recent meta-analysis examining different caregiver",
+      "sha256": "1da869d2e73acf912406f4a73d99f22be408661571d5cda6369b519d82b5a984"
+    },
+    "study/60s/sentence/dd2c7880a2215bad26a7@dd2c7880a2215bad26a7f5b8d526af0453901176e0c90448d249abed3961494a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Clinicians should obtain informed consent for",
+      "sha256": "77aa17d4254b9bc5a432024793e3b648ca893fb9b5957e9dd11187e6b0a5be18",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "Routinely review the risk benefit ratio",
+          "sha256": "e00ad7ab633303c37024a31ab64f9f392e501cea17ab0f0ef371508ab1b2c47a"
+        }
+      ]
+    },
+    "study/60s/sentence/e27e4f39034497499706@e27e4f39034497499706e5399b332290c4bbb58794224eabde8f7a9ef86eba5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "However the magnitude of improvement was",
+      "sha256": "96ac56f97d006dd68a321cd5d661f28ad6f99063f33a9ae21a9277d8b052743d"
+    },
+    "study/60s/sentence/e60c2454f38976fdff13@e60c2454f38976fdff131e36dacf133ab1e12e13d67e9a5eeab96434147a1847": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to its low risk for",
+      "sha256": "4348220df71e17370d419cafcef72c474d5500e4c5589b38bf82118fe94fb921"
+    },
+    "study/60s/sentence/e8b62298688d5c6b0da0@e8b62298688d5c6b0da09fd24bc4b10ebc049d224a03112fd4c6f08116702dac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "In AD hallucinations are more likely",
+      "sha256": "dea196f2fed8af6d98791cba073367e1d6c458667c6da43aeb2b13950cfd1a7c"
+    },
+    "study/60s/sentence/ed433c03a9efcc8cda0e@ed433c03a9efcc8cda0ece946a748b6be8566a8cca1f95b05bdaf1e60ac1b433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+    },
+    "study/60s/sentence/ee77830b0d212cb31256@ee77830b0d212cb312569467328a1b121fd2ff68c617462b05905f5032353610": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "TABLE 60-8 SELECT ANTIPSYCHOTIC DOSAGES AND",
+      "sha256": "5e978bd0a74806a7fe804e259a7e78dce8e962b1b6b314ba352b6b51c17dbd81"
+    },
+    "study/60s/sentence/eef71b4f94f46ecbdd65@eef71b4f94f46ecbdd65d353fc15aefd08352bde21afe3356d9a0248da549472": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Utilization of respite from caregiving as",
+      "sha256": "f3469838043ef387fd3e097ddf871428b954b2a7e7081d55609a6e86319deacb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 925",
+          "firstSix": "Support groups can provide caregivers with",
+          "sha256": "3bd738f3218c734418e48bedd8864b54a51e7cf5b5ead8bd32eac41335e9f549"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 925",
+          "firstSix": "Psychological interventions such as counseling and",
+          "sha256": "2fd985ddbb3a1c63b4c4e44bd0e70152ff0eac7db645dc3f4236bb841f15d59b"
+        }
+      ]
+    },
+    "study/60s/sentence/f094d0587c0267459bfc@f094d0587c0267459bfc3ba43e10674bdfcf40dc8d11e23d934324636ab38626": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8"
+    },
+    "study/60s/sentence/f13ae42e0743cc935307@f13ae42e0743cc9353076a3df39b7e523769058e7fe3f8447d99b983a92837e9": {
+      "source": "guidelines/FDA-label-lithium-carbonate-AmericanHealthPackaging-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Neurological signs of lithium toxicity range",
+      "sha256": "42513158e74e44b8c27f56ff08f9cbd3a8eaaaeb149c40d3b31fe038274ae88c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 931",
+          "firstSix": "Lithium The use of lithium an",
+          "sha256": "8ae641a406055e462bb2543597821f9ddd4e41a96c62658846ca2b36f86ecd35"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3019",
+          "firstSix": "It important to be aware that",
+          "sha256": "acb8850446a3298846105f1223ba33df6caafc9ea30262e869f37e0893a3f78a"
         }
       ]
     },
@@ -487765,8 +489309,8 @@
       "change": "1cba46aabcabbcd80fbfee5185e3a453c0fe8537e50ebf81184defa5f49284de"
     },
     "study/60s": {
-      "issue": "U1b-dose-CKD-oxygen",
-      "change": "12e554447b2eb1e6991d0fa2a7d6aa739f3fcf5585ed79b84f7e8d5126d156eb"
+      "issue": "summary-2612/60s",
+      "change": "7227a12b022253573dfcbba6ac17789c4e9b67730043ae6fb88699112549b190"
     },
     "study/61s": {
       "issue": "lost-facts-2612/61s",
