@@ -24,7 +24,7 @@ The treatment is **resistance exercise**, for arms and legs, at least twice a we
 
 Falls score 1 for 1 to 3 and 2 for 4 or more.
 
-A positive result is almost always right (specificity about 95%). A negative one does not exclude sarcopenia, because SARC-F finds mostly the severe cases. If you see the signs, measure the grip all the same.
+Few people without sarcopenia are positive (specificity about 95%). A positive result is a reason to measure the grip, not yet the diagnosis. A negative one does not exclude sarcopenia, because SARC-F finds mostly the severe cases. If you see the signs, measure the grip all the same.
 
 Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing home. It is not proved that screening everybody helps. One guideline advises it weakly, from age 65, once a year and after a major illness<span class="study-source-link"> (ICFSR, 2018)</span>.
 
