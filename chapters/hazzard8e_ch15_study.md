@@ -243,7 +243,7 @@ If withdrawal from a **benzodiazepine** stays intolerable although the taper was
 
 A patient on **acarbose** with low glucose, awake and able to swallow, gets pure glucose, because acarbose slows the breakdown of table sugar<span class="study-source-link"> (ADA, 2027; <a href="?chapter=99s&amp;focus=full#treating-a-low">treating a low: Diabetes</a>)</span>.
 
-In four hospitals, **EQUiPPED** (education, personal feedback and computer decision support) lowered unsuitable prescribing in four hospitals, and the effect held at 1 year.
+In four hospitals, **EQUiPPED** (education, personal feedback and computer decision support) lowered unsuitable prescribing, and the effect held at 1 year.
 
 The Beers list generally applies to longer prescriptions in clinics and long-term care. Short ED prescriptions may carry a unique, relatively untested risk-benefit balance<span class="study-source-link"> (<a href="?chapter=22s&amp;focus=full">safer alternatives: Prescribing</a>)</span>.
 

@@ -464892,20 +464892,6 @@
       "firstSix": "It's all about the baseline If",
       "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
     },
-    "study/15s/sentence/d1045b6608cd58dc6ba1@d1045b6608cd58dc6ba112a3f24004261900530be64a637128778445b3269e69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 218",
-      "firstSix": "Across four Veteran's Affairs hospitals EQUiPPED",
-      "sha256": "42fa9f2e8d630fb059848a88d3115be6b0f2e9d42cb3aea45808d939a52f1c35",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 218",
-          "firstSix": "The Enhancing Quality of Provider Practices",
-          "sha256": "1d47602e496bff327b8c906642ecfe0242340862e94fb57cc532d467ac0f90e0"
-        }
-      ]
-    },
     "study/15s/sentence/29c374004cf891bb1983@29c374004cf891bb1983ca0270363b8f6768a81a9d11f6b4e1c851ecf6448548": {
       "source": "guidelines/PubMed-32640131-Bhasin-2020-NEJM-STRIDE-multifactorial-serious-fall-injuries-abstract.txt",
       "locator": "section: CONCLUSIONS",
@@ -465775,6 +465761,20 @@
       "locator": "p. 210",
       "firstSix": "TABLE 15-3 RISK FACTORS FOR DELIRIUM",
       "sha256": "ef50388ab2116bf406908f84299eda7df033a0ca899825e0572fd89edf1a2365"
+    },
+    "study/15s/sentence/2758472a66b6ecbd15ea@2758472a66b6ecbd15ead01b43ff50c04211d9744a9a812ce9c27e2978d6865a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 218",
+      "firstSix": "Across four Veteran's Affairs hospitals EQUiPPED",
+      "sha256": "42fa9f2e8d630fb059848a88d3115be6b0f2e9d42cb3aea45808d939a52f1c35",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 218",
+          "firstSix": "The Enhancing Quality of Provider Practices",
+          "sha256": "1d47602e496bff327b8c906642ecfe0242340862e94fb57cc532d467ac0f90e0"
+        }
+      ]
     }
   },
   "corrections": {
