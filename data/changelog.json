@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1071",
+      "date": "2026-12-26",
+      "changes": [
+        "When you look back at earlier questions in a set, Next still goes one by one after a reload or a visit to another tab.",
+        "The pace line in Settings, Exam date, counts days off at the start of the last four weeks too.",
+        "Diagnostics shows how long you read the explanation after a right and after a wrong answer, and keeps the words of your last 50 searches that found nothing. They stay on this phone and in your own saved file."
+      ]
+    },
+    {
       "version": "v1070",
       "date": "2026-12-26",
       "changes": [
