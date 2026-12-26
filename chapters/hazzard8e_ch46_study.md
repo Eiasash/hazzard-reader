@@ -152,6 +152,8 @@ If food is not enough, add a high-energy, high-protein formula, best with argini
 
 Extra vitamins (A, C, E) or minerals (iron) are not proven to help without a deficiency. If you suspect one, give a daily multivitamin with minerals.
 
+He may need extra fluid if he has fever, prolonged vomiting, heavy sweating or diarrhea, or if the wound drains heavily.
+
 **Never diagnose malnutrition from albumin or prealbumin alone**, because they reflect inflammation.
 
 **Tube feeding has not consistently improved healing.** It often brings more major complications than eating by mouth:
@@ -185,11 +187,11 @@ If he will not stay off his wound, consider a better mattress or an overlay, and
 
 ### Turning
 
-Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress.
+Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference.
 
 Tilt them **30°** to the side, with the upper leg in front of the lower one and a pillow between the legs. In obesity 40° may be needed<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 
-The 30° is for the **body, not the bed**: keep the head of the bed as low as is safe, and raise it only briefly. Lift with a draw sheet, never drag.
+The 30° is for the **body, not the bed**: keep the head of the bed as low as is safe, and raise it only briefly. Lift with a draw sheet, never drag. A patient with strong arms can use a trapeze bar.
 
 **With a wound**
 
@@ -316,7 +318,7 @@ Ischemic muscle is more sensitive to deformation than skin, so irreversible dama
 | Sitting in a chair | Reposition every hour. Shift weight every 15 minutes.<br>Keep the hips at 90°. | <span class="study-source-link"><a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> |
 | Osteomyelitis under the wound | It is found in 32% of stage 4 injuries.<br>Bone that can be felt points to it. Confirm with magnetic resonance imaging (MRI) and a bone biopsy. | <span class="study-source-link"><a href="?chapter=46#p695">p. 695</a></span> · <span class="exam-chip">2024</span> |
 | Healing | No sign of it within 2 weeks: reconsider the treatment.<br>Within 60 days 75% of stage 2 injuries heal, but only 17% of stage 3 or 4. | <span class="study-source-link"><a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p680">p. 680</a></span> |
-| Deep tissue injury | It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a></span> |
+| Deep tissue injury | It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> |
 | Analgesia before a painful procedure | 30 minutes before it.<br>In palliative care, 30 to 40 minutes before turning. | <span class="study-source-link"><a href="?chapter=46#p697">p. 697</a></span> |
 | Moist dressings | Moist wounds re-epithelialize up to 40% faster than wounds left open to air.<br>Change hydrocolloids and foams every 3 to 5 days. | <span class="study-source-link"><a href="?chapter=46#p693">p. 693</a></span> |
 | Silicone foam | In intensive care it prevents one injury for every 10 patients treated. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> |

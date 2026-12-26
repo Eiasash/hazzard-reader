@@ -40735,18 +40735,6 @@
       "firstSix": "The wound bed is viable pink",
       "sha256": "7798c81a2d6833a657cf7d9fd882744375264fd8940ba6296e873677bbeb27c6"
     },
-    "question/mcq-1b9831890d95d3849fa8e62e/option/3@86e47281ad2bc302c3b902df2f7fb71ec0a0367bd66b3ab3f7476d968fa150d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Clinicians should institute systemic antibiotics for",
-      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b"
-    },
-    "question/mcq-1b9831890d95d3849fa8e62e/option/3@fda29c658b42e39499a8e4a26d07189858be151a9df3ef77173627e81202af3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 688",
-      "firstSix": "This injury results from intense and/or",
-      "sha256": "60bf2aa3d2c409991afad23600e3486568e3c8cd04beeb5ff08aead208f9ab6b"
-    },
     "question/mcq-1b9831890d95d3849fa8e62e/trap@a7db08579095e4dcb564ebcc3a29b85a4e1c63371682058f1dcb831041cb0260": {
       "source": "Hazzard 8e",
       "locator": "p. 688",
@@ -41616,12 +41604,6 @@
       "locator": "p. 689",
       "firstSix": "Improvement rates for stage 3 and",
       "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
-    },
-    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/3@6acc33fffc43404b4f09848b912060d244b141f1d4571559fb2ea561807039fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 689",
-      "firstSix": "if the wound does not show",
-      "sha256": "ead2c1d8746014c8ca0cd11d408a5020df3e11f47e698ee9a6938bbab0100c63"
     },
     "question/mcq-1c5c51979a3ce1b7c7e703b2/trap@56f92423f8c21bf706dfeb8372825f9f3830d84e9e8927601a540a16c61f1e3e": {
       "source": "Hazzard 8e",
@@ -43934,18 +43916,6 @@
       "locator": "p. 695",
       "firstSix": "Plain film x-ray is useful in",
       "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
-    },
-    "question/mcq-1e2f660a8f24dc47da64bfb1/option/3@65b789b94a6f519b6c9362988647aa2d92a75d8ec3cc27eb17775c6ece4d68d7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Flap surgery is considered when patients",
-      "sha256": "b333e47b2a06920e5fa2c171a1127fe387bf506c4c322c5dd4e34ecfa16ca3e9"
-    },
-    "question/mcq-1e2f660a8f24dc47da64bfb1/option/3@cf55dabad29777b35909ba400ed069a87bb663772d3fc2fa1bb0a405e56b5af7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Expectations of the operation and the",
-      "sha256": "9013051fa7791f2ef659771661f0a5820ce492f0f1c952f0879d869dd91f55be"
     },
     "question/mcq-1e2f660a8f24dc47da64bfb1/trap@7bbf7c20b686c1546a348a04f89c03ade35a6b0231288cac6da7571b2f1e9919": {
       "source": "Hazzard 8e",
@@ -66950,12 +66920,6 @@
       "firstSix": "Stage 4 Full-thickness skin and tissue",
       "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
     },
-    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/3@fb3a176ae524703b52f762eba0300b6112d4334315058c90487d28201aa30e0c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Deep tissue PI Initially appears as",
-      "sha256": "8d0ebd24fce797df7cb07a6f5c4a0263317ef64dde5f98d58e677436fb98360f"
-    },
     "question/mcq-31ffd5c95f21bfdd5a71b1dd/trap@9cbcedf9395c55733498adb9f7e801c2ef55582caa5835f52131416f99991dc6": {
       "source": "Hazzard 8e",
       "locator": "p. 687",
@@ -89014,18 +88978,6 @@
       "firstSix": "This process can be labeled Stand",
       "sha256": "f610842d1d63ec4505739db3e6a0e4137dd44bd073a860d2f60d75e94e0012bb"
     },
-    "question/mcq-44c394a12508a38bc52abbe3/option/1@5ebe2052d2971e266e41e7add17cf8368939ae3874c5a725f53e0f4da3f6ad1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "When possible individuals who are able",
-      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
-    },
-    "question/mcq-44c394a12508a38bc52abbe3/option/1@8eb83e8e78beb71b0010e8d83f0c0594374a82ba59a9cde394242d41f1c79f91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "When possible individuals who are able",
-      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
-    },
     "question/mcq-44c394a12508a38bc52abbe3/option/2@04aba7fd0eaa9e58b5e50977895efaba7f2f0738e0514cd1af832891a0f72a21": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
@@ -89037,18 +88989,6 @@
       "locator": "p. 684",
       "firstSix": "Patients who mobilize by wheelchair benefit",
       "sha256": "a1da3902e638c0f0c7bee6d44bd70592b2fae9ef02444a2e8c0059b77b9f8655"
-    },
-    "question/mcq-44c394a12508a38bc52abbe3/option/3@16c17a000527638c426192cacc19ec0c1e278d0ce24e4ebf7d10d4f292815c35": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Turning sheets draw sheets and pillows",
-      "sha256": "b7309a5516ef711a0a95ad4f0b1cb8053d939c694723bfc541b9afbd33bcc0fc"
-    },
-    "question/mcq-44c394a12508a38bc52abbe3/option/3@dc3d205c210df530878ce4de1d4b37f7f7ae9ded21e54dbf05704c4ba62d9d4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Turning sheets draw sheets and pillows",
-      "sha256": "b7309a5516ef711a0a95ad4f0b1cb8053d939c694723bfc541b9afbd33bcc0fc"
     },
     "question/mcq-44c394a12508a38bc52abbe3/trap@4e7c8d54e1f6ab607ed01d95b3622d5748cea77d1295d233d5576e8ac91dd309": {
       "source": "Hazzard 8e",
@@ -90115,18 +90055,6 @@
       "locator": "p. 692",
       "firstSix": "A daily multivitamin and mineral supplement",
       "sha256": "a111d55f6ded3f5bd308ee01fc5080be86238aa4dc81ea4ef67a7a2ffc8b79fd"
-    },
-    "question/mcq-45749d681803996f9d8c2392/trap@4319cd78d38749ce2e4d41d973970f476739f3121da7c4ce639f7d6ab6e0cf59": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
-      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
-    },
-    "question/mcq-45749d681803996f9d8c2392/trap@e0af065dc122ae914125c3a2a740e17cbc489f28913757cfc08a6aec45981aa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
-      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
     },
     "question/mcq-4582b05c2ea274a2e53ed846/opening@3081f392dee09d6ed7fe7ef1186b75f0728d9b8d2de0a670f29eaf900f0454ae": {
       "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml",
@@ -125198,18 +125126,6 @@
       "firstSix": "Anticholinergic agents used for urge incontinence",
       "sha256": "431cf8b5ba1d9b1ed2ecf304aa01788be272d9ca07fb2c61ca1a6fcd11c9040c"
     },
-    "question/mcq-62e56f371adcced9c24300a2/opening@1d49db28b775a9e1f6a8c24b137d471a884bc17f57c02d68b2d89a964cedede1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
-    },
-    "question/mcq-62e56f371adcced9c24300a2/opening@cd404bbfa9af3651f79e0e0ee015849706e1cbe0d2dcd16be646ae655df63aaa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
-    },
     "question/mcq-62e56f371adcced9c24300a2/option/0@867b6a023f2949befc5be6b9c9303ed2fcb9bea1bb3c0a4a34e6db329329d199": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -125251,24 +125167,6 @@
       "locator": "p. 692",
       "firstSix": "No evidence exists for use of",
       "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
-    },
-    "question/mcq-62e56f371adcced9c24300a2/option/3@9f82838050443445b3b4be0b9f48101a8a1359b414ca8b2a00bf6729158d3dd8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
-    },
-    "question/mcq-62e56f371adcced9c24300a2/trap@637bf86d81958e2fe88e471db24244a8541d4758abb7545d36ccdd0bc082336b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "No evidence exists for use of",
-      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
-    },
-    "question/mcq-62e56f371adcced9c24300a2/trap@96bbc8f96d4f0335fce1e0cea60087ec4c134a87a3b64212f2fb4278014b605f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "High energy high protein supplements are",
-      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
     },
     "question/mcq-62ea502c494c013bb9384b7b/opening@7e09188c6e38ef1892057591c6822bff58e81f586ab6758709353a62529fb58b": {
       "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
@@ -142555,12 +142453,6 @@
       "firstSix": "Levine's technique uses light pressure on",
       "sha256": "ae486b0ca3667fc22ba3b39fc3f44364a82f3af3e3291ea7013b903ae4299579"
     },
-    "question/mcq-717f7c02f5ae5ffcf92f0b9e/option/1@852dee965c7f5bc21fcd1065537afc6f2ff7bffad41158c877a8be6f9594eddd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "The strongest clinical indicator of osteomyelitis",
-      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
-    },
     "question/mcq-717f7c02f5ae5ffcf92f0b9e/option/2@6b86affc80ff14614499665850181e61197d2ffa07037b8aebc4b6cb5a925ade": {
       "source": "Hazzard 8e",
       "locator": "p. 695",
@@ -142572,12 +142464,6 @@
       "locator": "p. 695",
       "firstSix": "When exposure to fecal matter cannot",
       "sha256": "d1c310310cf8d2c4ab30bbca3acb699545fda3a709e3b36a029e515dccee0b99"
-    },
-    "question/mcq-717f7c02f5ae5ffcf92f0b9e/trap@34652a9b981a4d8d81bc6d6c0cc623dc5cbebf38cecc9f013af86fbd3f2a46a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "The strongest clinical indicator of osteomyelitis",
-      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
     },
     "question/mcq-71855a80aea5e215de9f0fbf/opening@7ddf50e2ec1b9286be3b17e89a5a91fe3f4439f2bfe8589b2e48d8502b959756": {
       "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
@@ -178824,18 +178710,6 @@
       "firstSix": "Topical cadexomer iodine silver honey or",
       "sha256": "611082be07be252c179c7473155422f5160ed2d2debd5b245a1e8ce032f6db30"
     },
-    "question/mcq-90d840a5077cb2840fbdba04/option/0@48946026261148cfe23171d331595d3c6d25e17eec0f69511260e57e09afe535": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI that has failed to improve",
-      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
-    },
-    "question/mcq-90d840a5077cb2840fbdba04/option/0@8f25614859785676a584c91ffc2030783d6d27dd04acb53cac25182b2f88ece4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI that has failed to improve",
-      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
-    },
     "question/mcq-90d840a5077cb2840fbdba04/option/1@45354d103c3aa081bee02bf5e857e107e65503f499194bf5b07fce7f672e43f4": {
       "source": "Hazzard 8e",
       "locator": "p. 693",
@@ -178871,18 +178745,6 @@
       "locator": "p. 693",
       "firstSix": "Randomized controlled trials as well as",
       "sha256": "62c1cc96b7a51eca014212bdb144ee34d595240855d90312f1ce4e19c9db1529"
-    },
-    "question/mcq-90d840a5077cb2840fbdba04/trap@b3338e8cfb36146c15a379f07f7066413972096781f4eede127d0dcd4d920adf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI that has failed to improve",
-      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
-    },
-    "question/mcq-90d840a5077cb2840fbdba04/trap@f38e9726d1afb62a96950446242ec7343720260c095d79bac1de7f182608aac2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Therefore NPWT therapy should begin after",
-      "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
     },
     "question/mcq-90eb211969895f203daf145e/opening@417bdd80c163572f85a5bcff3dd7f6d43027ff35f55995ef4272559340fde208": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -212083,12 +211945,6 @@
       "firstSix": "Massage can further impair the perfusion",
       "sha256": "d8dd11a3f46c496d6721ed06c9c9572a3ffcce60a7018fec0a6f4ac0fa9d4fa8"
     },
-    "question/mcq-ae05bab8ea557b70b092ef5c/option/0@09e08cbc9c38d01ed048c8e6c246ced031ab7ef1bd62c62e5ec07aa820fd1484": {
-      "source": "Hazzard 8e",
-      "locator": "p. 685",
-      "firstSix": "Massage can further impair the perfusion",
-      "sha256": "d8dd11a3f46c496d6721ed06c9c9572a3ffcce60a7018fec0a6f4ac0fa9d4fa8"
-    },
     "question/mcq-ae05bab8ea557b70b092ef5c/option/1@b4e21c760b166eea2832c7b0e4cc0df5b7c57dc8efe7b693b4e4832fc106f891": {
       "source": "Hazzard 8e",
       "locator": "p. 682",
@@ -231339,18 +231195,6 @@
       "firstSix": "No evidence exists for use of",
       "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
     },
-    "question/mcq-bda874582d05d3ff86418724/option/3@95c4573f2041cb156d74d9e6567b79ed445268e425c36f84f6b30a3c3b9b2d2c": {
-      "firstSix": "Systemic antibiotics should be initiated for",
-      "locator": "p. 697",
-      "sha256": "e2b5d8559f9292e5cbed3fb3bebb6f5bb86a91cbb64af1c6cff2403a1da295cb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-bda874582d05d3ff86418724/option/3@a3f00d3a3bb07f3a8cfbf67597cd464613ef2860022476084118a5848671fabc": {
-      "firstSix": "Clinicians should institute systemic antibiotics for",
-      "locator": "p. 697",
-      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-bda874582d05d3ff86418724/trap@6020f9f8dc890cb434878abdc0a641fba67c3dbabd23938014b274bb92cde895": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -236460,12 +236304,6 @@
       "locator": "p. 696",
       "firstSix": "A PI should be surgically debrided",
       "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
-    },
-    "question/mcq-c2f3239eca775e444df39c25/option/1@6dbcb8e330cd8b795ae52a378fc00c2e724f8bdb84463a2f2a7f234023d6816e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Clinicians should institute systemic antibiotics for",
-      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b"
     },
     "question/mcq-c2f3239eca775e444df39c25/option/1@edfd88ac61324dea207e873fce5fdbd0f9d08670113e6672fdd46e27549f5acb": {
       "source": "Hazzard 8e",
@@ -280461,12 +280299,6 @@
       "firstSix": "Antibiotics are not risk free and",
       "sha256": "cf8ffafd9a211e6c808b4bda89e168ee2323d1ffe38e6c7e3b502aa55870422f"
     },
-    "question/mcq-e99c70e470ddb1d38dea9c3e/option/3@adf2673a15fee415c269ba4feea3d05b047b2bfed9f7a75741c93ca247ebb52d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Clinicians should institute systemic antibiotics for",
-      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b"
-    },
     "question/mcq-e99c70e470ddb1d38dea9c3e/trap@190d30fe4e146f048d85174ee7ce0d395c5324d7d55540bbe687ae6bbd7d8487": {
       "source": "Hazzard 8e",
       "locator": "p. 717",
@@ -280930,18 +280762,6 @@
       "firstSix": "Clinical practice guidelines on PI treatment",
       "sha256": "248c6546f6454208699e93619746b0d0e3990c0eb1f650eb5b3a7d08121dee66",
       "continues": true
-    },
-    "question/mcq-ea02383bbc4243f1efda6af0/option/3@c4b328015fb7f984fefa7ad8b193c41d44166f0d57a6bc96bd19b1334c6ce021": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Patients with significant comorbid burden or",
-      "sha256": "53179b0fbb278375aed8041ae2322c0da7a9c1759968530331fc2ced4536dd71"
-    },
-    "question/mcq-ea02383bbc4243f1efda6af0/option/3@f5f9a47d178755945ed999d680b676418b6010b09d6e0ddb583fb61c4861d2af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "Patients with significant comorbid burden or",
-      "sha256": "53179b0fbb278375aed8041ae2322c0da7a9c1759968530331fc2ced4536dd71"
     },
     "question/mcq-ea02383bbc4243f1efda6af0/trap@2a766a8589b7b685736e2f4a01cec188f35deeb99bf785c13d3c30559085116b": {
       "source": "Hazzard 8e",
@@ -288025,18 +287845,6 @@
       "locator": "p. 693",
       "firstSix": "Moisture vapor transmission rates MVTR vary",
       "sha256": "8f3a85b4006d63de05789d8d0e48a5dfb10b43b93eb6714335d355582e76a9c4"
-    },
-    "question/mcq-efaf8828cf409170cbb125d6/option/2@4bfa74f978c684f83d9bd503e138f9c03c9bed244cfc2206e2926cf9abb1fed2": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: WOUND BED PREPARATION",
-      "firstSix": "Level I no change Principle Once",
-      "sha256": "3e46df3e7b3648ef77ece64f00f26f042281250a686f19884702c7f0e500f5ad"
-    },
-    "question/mcq-efaf8828cf409170cbb125d6/option/2@9f98c90ea6d2676a63e018726afb021464f8a1be40324cabd720f583d081690e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 693",
-      "firstSix": "For wounds with large amounts of",
-      "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae"
     },
     "question/mcq-efaf8828cf409170cbb125d6/option/3@56c56e93a77af67028c69eeca460bb9bf2892260248c626f5cc899f1987433ed": {
       "source": "Hazzard 8e",
@@ -476619,6 +476427,332 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "question/mcq-efaf8828cf409170cbb125d6/option/2@759f5b53a09ee59ac403147289b03bc937759672b285f48e759564df0bbe2010": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "For wounds with large amounts of",
+      "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae"
+    },
+    "question/mcq-44c394a12508a38bc52abbe3/option/3@5b4286a1b8335638d227de2941b7756356588e22918dd031da63c10756f8df79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Turning sheets draw sheets and pillows",
+      "sha256": "b7309a5516ef711a0a95ad4f0b1cb8053d939c694723bfc541b9afbd33bcc0fc"
+    },
+    "question/mcq-1e2f660a8f24dc47da64bfb1/option/3@436cbe5db96c6596c1a776659e1d0cb17243ebe261c22cdd1dca5e2819cdb40f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Flap surgery is considered when patients",
+      "sha256": "b333e47b2a06920e5fa2c171a1127fe387bf506c4c322c5dd4e34ecfa16ca3e9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Expectations of the operation and the",
+          "sha256": "9013051fa7791f2ef659771661f0a5820ce492f0f1c952f0879d869dd91f55be"
+        }
+      ]
+    },
+    "study/46s/sentence/012528a359b09c603f27@012528a359b09c603f27509ec475145a6ebeaed3a6c24ee4fa54975ace7eb7ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Friction and shearing Use of trapeze",
+      "sha256": "e2eef3a2a834e9dc5979a50727ce9ccd29de084103e7f2849affd79842b4be10"
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/3@3a4f148570aaaa70e4aa976263dfe9a197696831241a3e53b1eb3d3d19d862e6": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "question/mcq-90d840a5077cb2840fbdba04/trap@5ee118b7b45653aa3576b3814cc1123283f6961b257144d25529c21761269586": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI that has failed to improve",
+      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/3@898ebc731a429aeffe26413f234fda62d4fd4cc28c8fa5563ce720038492a5a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Partial-thickness pressure injuries stage 2 should",
+      "sha256": "c0d3ef603eae72f90b424aec4690497d74e9ce3068ac09e07303791248728314"
+    },
+    "question/mcq-ea02383bbc4243f1efda6af0/option/3@60888087c939dd37b971185af7f387550e068ac825843854285022ed951c13c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Debridement of wounds may be done",
+      "sha256": "2fcb1b0c97f04f26b3ca706fc8bd86eee0a4bf72616a4c8b85002343b5f5c194"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/3@84642ee7fed896372fc5db538619ab1b0baba552747190e287872bc88c2d87fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "question/mcq-ea02383bbc4243f1efda6af0/option/1@5c312419e6af35d715de0b91d6396ca7364b0c71429efa0e49de61434c9f0ff3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Unstable Eschar Wet tissue that is",
+      "sha256": "f04e660b36c635ddb147b139453ffc997be16ca3284d25fc103a67a8c91cc09b"
+    },
+    "question/mcq-45749d681803996f9d8c2392/trap@862cebb67e4612ac6d86f3c91e7c510024e7f0b09245d215fa0d65efbc595184": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Providing 30 to 35 kcal/kg of",
+          "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+        }
+      ]
+    },
+    "question/mcq-efaf8828cf409170cbb125d6/option/2@5283328283e170f81554bc3ea2d247992eb64077a36f5c13336407dfd9147d54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "For wounds with large amounts of",
+      "sha256": "9187de10ba2bd86971458fb21ab91ed0ebf5ebb06704a7c20b06598f37609eae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "Antiseptic cleansing solutions include hypochlorous acid",
+          "sha256": "40e64a5e8e2b90f3d1c52374fb6e86a793180866c5a6c0b63ae1debd9c442c07"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 692",
+          "firstSix": "The general time frame is to",
+          "sha256": "6cb14632b767210b3bac699b1591ef1c503e7d5a6045ec68112485669aea3405"
+        }
+      ]
+    },
+    "study/46s/sentence/14a9ac6dd3190b63eec9@14a9ac6dd3190b63eec9a292d7edca960c82adda086972723581776814a1d05f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Additional fluids may be needed for",
+      "sha256": "9fd05c8240a6c332f16aebf38cfd59cc0f1021d77e5a655e0f721a8bdf5e980a"
+    },
+    "question/mcq-717f7c02f5ae5ffcf92f0b9e/option/1@5fdbc9e0db025818e21f7bda2898d7c55624cb4b5b7410ec4ceb4fc75231f676": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Plain film x-ray is useful in",
+      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
+    },
+    "study/46s/sentence/c3d7efcee5bd43625c0a@c3d7efcee5bd43625c0a33fa466237b96ff45579e7d3572569e96220d260b856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Residents were placed on high-density foam",
+      "sha256": "760281a9437409a05f639c6b36ff15e2d2d8f56a1210b0aa92bf6effde986748",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 684",
+          "firstSix": "in PI incidence between the turning",
+          "sha256": "2be0df553a0a59f62474049a44d6ecfe3e3a45223db95b71d5c1439b403ac2bd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 683",
+          "firstSix": "A randomized clinical trial of PI",
+          "sha256": "1b542b39f5717c00d5f47e0b57f402275f3ad5f9ebb6e5ec091c71fdec186695"
+        }
+      ]
+    },
+    "question/mcq-44c394a12508a38bc52abbe3/option/1@20003ef2936068e4f347f6199da0f0bbd5f5787aaa726c7152c5b2c046932ff5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "question/mcq-ea02383bbc4243f1efda6af0/option/3@84b1327d22475e54e77b63ecc5a8bcca6cf5c1698acd633c341deaf25cc057ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Patients with significant comorbid burden or",
+      "sha256": "53179b0fbb278375aed8041ae2322c0da7a9c1759968530331fc2ced4536dd71"
+    },
+    "question/mcq-45749d681803996f9d8c2392/trap@b23b032d0878d6825bc3da295288c51d437b7b4b0f4adbd366e711cabb6bda2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/trap@70df870d8e400357f090d7cc821975b29526f88e68e6c2e681ef0fed83ee365d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3322",
+      "firstSix": "P4H1 requires ascorbic acid as an",
+      "sha256": "c58719d34ceae29676d4191fde5463d522b347ef54a214cccf0b945461ed75e9"
+    },
+    "question/mcq-90d840a5077cb2840fbdba04/trap@0386a6e24d7f6b23796728ef2d7ff4031a17356e596b1e2e44aac8c29aaf6c86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Therefore NPWT therapy should begin after",
+      "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
+    },
+    "question/mcq-717f7c02f5ae5ffcf92f0b9e/trap@c0bd9eeeba9d4d5878ad3310c2b211594473c3fa273971a23be441edff71c0ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Osteomyelitis is a common outcome when",
+      "sha256": "50c125ad6ae52bd64771f51d77d2bfaff479cdf5978264e2e39a44f5a3a575d9"
+    },
+    "question/mcq-717f7c02f5ae5ffcf92f0b9e/option/1@545337ca1ec8c7e6f3b5b018853c5fa742662c9ab65f383b6318d2afde3a3d14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "The strongest clinical indicator of osteomyelitis",
+      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81"
+    },
+    "question/mcq-90d840a5077cb2840fbdba04/option/0@9b0a3c9a1bb34531c3d38596bc8f088acd675549a3958070b8bc2b21b97eb22f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI that has failed to improve",
+      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "Therefore NPWT therapy should begin after",
+          "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
+        }
+      ]
+    },
+    "question/mcq-1b9831890d95d3849fa8e62e/option/3@95d5d35dcd354f5d0ae839ddae240b5cb79c2e47ecca8ac4452e105235255b15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "This injury results from intense and/or",
+      "sha256": "60bf2aa3d2c409991afad23600e3486568e3c8cd04beeb5ff08aead208f9ab6b"
+    },
+    "question/mcq-bda874582d05d3ff86418724/option/3@244ebd33e6fd9ec83f721132608a42b3a947da113611c9a47de2dde9771ada6a": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "question/mcq-717f7c02f5ae5ffcf92f0b9e/option/1@c0305ee79a0a002235aeccc01af376a8904f1c181208c929daec4ff30eeedd5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Osteomyelitis is a common outcome when",
+      "sha256": "50c125ad6ae52bd64771f51d77d2bfaff479cdf5978264e2e39a44f5a3a575d9"
+    },
+    "question/mcq-44c394a12508a38bc52abbe3/option/3@afc9dbf4668f8e405d3118770070b06e5386b1aed1289bfb512841e4dc22ba01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "This process can be labeled Stand",
+      "sha256": "f610842d1d63ec4505739db3e6a0e4137dd44bd073a860d2f60d75e94e0012bb"
+    },
+    "question/mcq-ae05bab8ea557b70b092ef5c/option/0@9a92673e7876bd37f9f08e906db13f883c31972855af25c467936e2765a83d8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Reddened areas should not be massaged",
+      "sha256": "fb256bd6555cdc8d9dedc27c7e307f240cb4e4de61d14ea6c0f97d94a583872a"
+    },
+    "question/mcq-ea02383bbc4243f1efda6af0/option/2@c854f5f36865fa8ac55d4f1addc4a7c45b0545f99dbf2b51474e62ba2d273361": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-c2f3239eca775e444df39c25/option/1@90c8938ff3e04214af744a10356684bf290e5214b4de0407991c567cef67eef4": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "question/mcq-e99c70e470ddb1d38dea9c3e/option/3@f9b08c1e3e954e46508cd3a22633375ab59541240fd49059f59f25c0b5519dec": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "question/mcq-bda874582d05d3ff86418724/option/3@021a4f7cf5b6270d2d77c14b2859fb45d614872616e307cc4accde9988a7fe12": {
+      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
+      "locator": "section: SURGICAL TREATMENT",
+      "firstSix": "Level I no change Principle revised",
+      "sha256": "59d858ed6e8a542113011c9fb4b0dae101a385a2602e2540e6fdb9cc27612289"
+    },
+    "question/mcq-44c394a12508a38bc52abbe3/option/1@4772527eb41adc74a9d4008648d120a9f7c4510324c761f7756339291712edf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/3@b5c7aa424c26d516873ec79edac9b4c5fa94124aca753ef845f0e934848a447b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "if the wound does not show",
+      "sha256": "ead2c1d8746014c8ca0cd11d408a5020df3e11f47e698ee9a6938bbab0100c63"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/3@c6c7c45b738f2c484040baa0e4791decafa39864dbd88221b958c43c46d781d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-ae05bab8ea557b70b092ef5c/option/0@855bcac51f226b41ead08b835c2d3c5e98f4a3eb818dfe3f9a646da11fdb2049": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Massage can further impair the perfusion",
+      "sha256": "d8dd11a3f46c496d6721ed06c9c9572a3ffcce60a7018fec0a6f4ac0fa9d4fa8"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/3@f6474415db071ea1082c0796b1e1590c59549bda100ecd46780b5fb179781727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/trap@d76d0933b845ee41400e6b05333f5541980cb99d95527d7e82b788f96eb84d15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-90d840a5077cb2840fbdba04/option/0@5d9074f96931bcecf9ac38873d28579a8ae75e118f800b068f9e5bd8da6ad1da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "PI that has failed to improve",
+      "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/opening@596e673c8f3e70d74950092237f1d9f5b83f051352a91e94cf16a3fc4988a90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-1e2f660a8f24dc47da64bfb1/option/3@c7249333a3ab54f59021a1a88017bacee3cc65a90d657a2a45c8b3f10b505464": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Expectations of the operation and the",
+      "sha256": "9013051fa7791f2ef659771661f0a5820ce492f0f1c952f0879d869dd91f55be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 697",
+          "firstSix": "PI that has failed to improve",
+          "sha256": "9002ffe31671d2d457b0ca5ac7eabaf27166b72951f8045d337a1b8d3332a5f1"
+        }
+      ]
+    },
+    "question/mcq-717f7c02f5ae5ffcf92f0b9e/trap@446b932342efd29bdda7b06a7628d67981da3719df136869eedb1a4ab12e149a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "The strongest clinical indicator of osteomyelitis",
+      "sha256": "cb2b5dc624519283a99676eb4871f4355793be9a9484ad16f72fcddc651ffe81",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 695",
+          "firstSix": "Tissue biopsy or quantitative swab technique",
+          "sha256": "4691f87392165054f6bb0f5ca4d709e8bce7fbe78225b0ef50c8274157cd42c8"
+        }
+      ]
+    },
+    "question/mcq-62e56f371adcced9c24300a2/opening@961f23cff1c7eb064a90fed5ae4cd3b9a8894ab437fb4d7b81fd2787e4c5d36a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
     "question/mcq-7e4990226f4077abd0308485/option/1@2d2a5fe10b5d9b38d485d9447c020701b287301e7431181123eed615a19a7fb0": {
       "source": "Hazzard 8e",
       "locator": "p. 1064",
@@ -525508,8 +525642,8 @@
       "change": "4328c58e64651132b22f34607ca12468cfdc3fcc044ec4fd9582f1d9378c4c5a"
     },
     "question/mcq-1b9831890d95d3849fa8e62e": {
-      "issue": "explain-2612",
-      "change": "7abda9b409c8a06df06703447e98d72cfe5a8ca84c8425818a6310f29f924477"
+      "issue": "t4-2612/s46/mcq-1b9831890d95d3849fa8e62e",
+      "change": "1d1761c8090b0f462836cbfb30b7ae7a00d0d2982e3130d814002200fbc8ae7c"
     },
     "question/mcq-1b9947447ef263b529e44bd0": {
       "issue": "past-2612/sarticles/mcq-1b9947447ef263b529e44bd0",
@@ -525592,8 +525726,8 @@
       "change": "8433823b439fee4489510d49a94b5c18e8dbeb6d11d4a1a903b3c075e1966ffb"
     },
     "question/mcq-1c5c51979a3ce1b7c7e703b2": {
-      "issue": "explanation-contrast",
-      "change": "2adbf187706d8a3f423e3e6ccba05001f6ba773df81752f3a0d6532667c162db"
+      "issue": "t4-2612/s46/mcq-1c5c51979a3ce1b7c7e703b2",
+      "change": "35b9a47d9863e073dad3da829d628d4a5a698229ebfa2b6dbca6bbf1aa4b00db"
     },
     "question/mcq-1c685beb5a151f2a77188d3d": {
       "issue": "explanation-contrast",
@@ -525824,8 +525958,8 @@
       "change": "ac5cd8d94ca3ef71584ecb769cbd2b8c71ff04c1cb45471421fc4ed6ba98b589"
     },
     "question/mcq-1e2f660a8f24dc47da64bfb1": {
-      "issue": "explanation-contrast",
-      "change": "505ce5957a5951735f8a52db7a4f27f600c5addeb3536880e502c16d7b1ba066"
+      "issue": "t4-2612/s46/mcq-1e2f660a8f24dc47da64bfb1",
+      "change": "33f55fe93839ebcffc3a3e169bdfcb753fb85dc4ae1cc152257a26af2dc51abd"
     },
     "question/mcq-1e32c92dceceb1b07220f0cc": {
       "change": "84fec72c0ec9f8474e5069fa94900b9cc2ffefab4de4435648f1e442361fc8e3",
@@ -528004,8 +528138,8 @@
       "change": "5bea2d01348d9975dec54221e14053a834f8564a8cc86d36dcd3d1de50831d48"
     },
     "question/mcq-31ffd5c95f21bfdd5a71b1dd": {
-      "change": "5b190a677cdb6d4bf490c79e758e1ec340f4a134c21cbf6fa8a1eb36c56a0f6a",
-      "issue": "explanation-contrast"
+      "issue": "t4-2612/s46/mcq-31ffd5c95f21bfdd5a71b1dd",
+      "change": "bc56357029c1452cf1d808dbb5a8e2fd7985de464ed60e1bd9878bc089ba5eed"
     },
     "question/mcq-3210a7de6f5b2be90512418e": {
       "change": "d8dff70fe4643919e4f56b0aa1a79f3a035b49497ec232894851a5d9aa757ccb",
@@ -530076,8 +530210,8 @@
       "change": "37b95506512bf283634958ec1c5bb8abdb064287832ac03b807a06aa65b60cac"
     },
     "question/mcq-44c394a12508a38bc52abbe3": {
-      "issue": "explanation-contrast",
-      "change": "1e472bae3bce7c398b5a1d283ea6b0cc5a5d7557efbc9bb08439ceca4ed2d537"
+      "issue": "t4-2612/s46/mcq-44c394a12508a38bc52abbe3",
+      "change": "caa14a751496d91bfd6397af7dd9f29dcc96157c5bc62e325db000e96f3df5e4"
     },
     "question/mcq-44c94bb5a8cdb17823c6cec5": {
       "issue": "lost-facts-2612/mcq-44c94bb5a8cdb17823c6cec5",
@@ -530176,8 +530310,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-45749d681803996f9d8c2392": {
-      "issue": "explanation-contrast",
-      "change": "40f489a10f8761315ccaaa9b41531b5fb28a752a418a90f8ad546c3ca65605e9"
+      "issue": "t4-2612/s46/mcq-45749d681803996f9d8c2392",
+      "change": "3d83397f4e08892c2485b6e7fc540a0f3aac570d69645e240a59b3faec4d75d4"
     },
     "question/mcq-457cc41a43e7f6668b933c42": {
       "issue": "parked-unchecked-16.12.2026",
@@ -533420,8 +533554,8 @@
       "change": "2dc6f85ce0022633614fc3fa9ea318d37511b88545df0dd10ab1260d36b7daee"
     },
     "question/mcq-62e56f371adcced9c24300a2": {
-      "issue": "explanation-contrast",
-      "change": "748205e68bee9fae66847ab7791e0bbaabff8a9b1b6498f5b16dea5844794b4b"
+      "issue": "t4-2612/s46/mcq-62e56f371adcced9c24300a2",
+      "change": "f77d30782f55a5fcbc2698c8797161b28fcd501a2a982bb9aed71c9e3a1e7c18"
     },
     "question/mcq-62ea502c494c013bb9384b7b": {
       "issue": "lost-facts-2612/mcq-62ea502c494c013bb9384b7b",
@@ -534984,8 +535118,8 @@
       "change": "5f7c14514fe2ddb5b547df4614bbd2574416560f31514b6a7f4dc4823c100f52"
     },
     "question/mcq-717f7c02f5ae5ffcf92f0b9e": {
-      "issue": "explanation-contrast",
-      "change": "0e155353016a94bf56720540b842eedf5db7ebabc918b8f7fffdae6a60455f68"
+      "issue": "t4-2612/s46/mcq-717f7c02f5ae5ffcf92f0b9e",
+      "change": "17e34d1495409911f9e25242bdbed419603cf9feb558ea4738d2ea7e67ac5512"
     },
     "question/mcq-71855a80aea5e215de9f0fbf": {
       "issue": "lost-facts-2612/mcq-71855a80aea5e215de9f0fbf",
@@ -538304,8 +538438,8 @@
       "change": "8485c8797c8fa50c6bc3ca37bb5f32e099f5fcff48f005a44ab4d2516927c5d9"
     },
     "question/mcq-90d840a5077cb2840fbdba04": {
-      "issue": "explanation-contrast",
-      "change": "1d96ff7122c9f9838f6207423f8f335cdd82dca7e5eb5f31933b6f1f419d9995"
+      "issue": "t4-2612/s46/mcq-90d840a5077cb2840fbdba04",
+      "change": "80e2658163c9388cb90304b6fe9a8b09e52c42787a94cf543274a4c920eb2c2a"
     },
     "question/mcq-90eb211969895f203daf145e": {
       "issue": "explanation-contrast",
@@ -541412,8 +541546,8 @@
       "change": "8928b1e49a4679f9b7c91cb4ea16af55d134ca720cd7e947a3e519e35c1d2b87"
     },
     "question/mcq-ae05bab8ea557b70b092ef5c": {
-      "change": "6c1137b70e249d9ac7db07c128dfaed919a839d8dd793338eb1e9a1b129b09d8",
-      "issue": "explanation-contrast"
+      "issue": "t4-2612/s46/mcq-ae05bab8ea557b70b092ef5c",
+      "change": "257960051687ea0c2736aa96e87ab9f648f0c51bfba09cca280f85b20da16d1b"
     },
     "question/mcq-ae0d624a5184f046705b0afe": {
       "issue": "explanation-contrast",
@@ -543108,8 +543242,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-bda874582d05d3ff86418724": {
-      "issue": "official-explanation",
-      "change": "bfab76cfee7c799cd149e07902654dfcaac2d526b80337f8b17f35e69a48bca1"
+      "issue": "t4-2612/s46/mcq-bda874582d05d3ff86418724",
+      "change": "67fb024e53a30f336c69c36d4b87eb78235ffc7fd785bbc7efd2d03851c15473"
     },
     "question/mcq-bdac807ba0803499904ccf9a": {
       "issue": "parked-unchecked-16.12.2026",
@@ -543596,8 +543730,8 @@
       "change": "6b13ab74e8ae8c078a373e7cf5dd493c958c1ff34eb1aa6e57f868b4704a7a00"
     },
     "question/mcq-c2f3239eca775e444df39c25": {
-      "issue": "explanation-contrast",
-      "change": "ea7ac161e5bd798b3b4675cddf0083108279ac8302794f1881e2207e265a0368"
+      "issue": "t4-2612/s46/mcq-c2f3239eca775e444df39c25",
+      "change": "dd54033198a68c44f1ea41376aaab915e077e0d55144c8eec2b878b031f7bfc4"
     },
     "question/mcq-c2f57e7777522d9743e16102": {
       "issue": "review-B7-mcq-c2f57e7777522d9743e16102",
@@ -547708,8 +547842,8 @@
       "change": "58a6f203d46e5a87868a29ff8c0416e0ceb3abd416e99105d50ca74f7476eb21"
     },
     "question/mcq-e99c70e470ddb1d38dea9c3e": {
-      "issue": "explain-2612",
-      "change": "92f74341c24cc7b1b35d5d632f5dd16ac83b896b3587f35f6424db34b7f4e7c6"
+      "issue": "t4-2612/s46/mcq-e99c70e470ddb1d38dea9c3e",
+      "change": "2506523e894c1e9ff0a8e379238c321c2b9cd39dd4a611cc0063c1daacfca242"
     },
     "question/mcq-e99c86220a4824ffde49858e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -547756,8 +547890,8 @@
       "change": "785e98592873e55ddc5384eacd951d0f1f8d2a171c96f5b32a4500e60e060c98"
     },
     "question/mcq-ea02383bbc4243f1efda6af0": {
-      "issue": "explanation-contrast",
-      "change": "d6b5a711ad0085a8b2bae83128ed029108552079adb1f1a38c86cb2137a4b376"
+      "issue": "t4-2612/s46/mcq-ea02383bbc4243f1efda6af0",
+      "change": "48f32e01d8697c22815939faeb3537ad44a67a4f0909e6d7ead4fc90dade79a3"
     },
     "question/mcq-ea0d0a4b90150b8dc14d7584": {
       "issue": "lost-facts-2612/mcq-ea0d0a4b90150b8dc14d7584",
@@ -548428,8 +548562,8 @@
       "change": "15209a95dd01d06cc6e07504cb68ca9adff41102157d0b5095ef019f5620a00b"
     },
     "question/mcq-efaf8828cf409170cbb125d6": {
-      "issue": "C30",
-      "change": "cdb99bf47c07352f0eca810883b7f23839609d68bd0e18eb7bf8813bafca446a"
+      "issue": "t4-2612/s46/mcq-efaf8828cf409170cbb125d6",
+      "change": "0b390ffec96d31860258ca64a2ba7c271cc91493a2895e6133b94a090cb8514f"
     },
     "question/mcq-efb2165a67b659aa508edeff": {
       "issue": "explanation-contrast",
