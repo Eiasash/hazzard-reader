@@ -2,7 +2,7 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v1053",
+      "version": "v1054",
       "date": "2026-12-26",
       "changes": [
         "Search in Hebrew for a symptom and condition together. Chapters brings the explanation up before the questions.",
