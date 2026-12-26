@@ -270,7 +270,7 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Suspected abuse or neglect | A dependent person (חסר ישע), harmed by the person responsible: report to the welfare officer or the police. Consent is not needed. | <span class="study-source-link">MoH circular 22/03, s. 9, Penal Law §368D</span> · <span class="exam-chip">2026, 2023</span> |
+| Suspected abuse or neglect | A dependent person (חסר ישע), harmed by the person responsible: report to the welfare officer or the police. Consent is not needed. | <span class="study-source-link">MoH circular 22/03, s. 9, Penal Law §368D</span> · <span class="exam-chip">2026, 2023</span> |
 | Suspected abuse: ward or home | If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9</span> · <span class="exam-chip">2026, 2023</span> |
 | Silence with the caregiver present | Refusing to answer while the caregiver is there points to psychological mistreatment. Interview the patient alone. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> · <span class="exam-chip">2022</span> |
 | Abuse or fall: where the injury is | Left cheek or zygoma: 22% in abuse, 3% in falls.<br>Neck 15% against 0%, ear 6% against 0%.<br>Bruises are more often over 5 cm. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |

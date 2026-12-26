@@ -387864,13 +387864,13 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/7s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/7s/sentence/107b78dc5f4ccb5764d1~4@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/7s/sentence/107b78dc5f4ccb5764d1~4@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/7s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
@@ -389286,12 +389286,6 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/15s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
     "study/15s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
@@ -389299,6 +389293,12 @@
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
     "study/15s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
+    "study/15s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -389598,13 +389598,13 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/17s/sentence/adb05fe5b375d66bd13d@adb05fe5b375d66bd13db785445c746a2f5e1853070e2307bba9ea84c46dcc34": {
+    "study/17s/sentence/adb05fe5b375d66bd13d~2@adb05fe5b375d66bd13db785445c746a2f5e1853070e2307bba9ea84c46dcc34": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/17s/sentence/adb05fe5b375d66bd13d~2@adb05fe5b375d66bd13db785445c746a2f5e1853070e2307bba9ea84c46dcc34": {
+    "study/17s/sentence/adb05fe5b375d66bd13d@adb05fe5b375d66bd13db785445c746a2f5e1853070e2307bba9ea84c46dcc34": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -390504,25 +390504,25 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/22s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
     "study/22s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/22s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/22s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/22s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/22s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/22s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -390534,13 +390534,13 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/22s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/22s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/22s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/22s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -391813,6 +391813,12 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
+    "study/26s/sentence/d248ccbb4bafca8f32b2~2@d248ccbb4bafca8f32b2b5cc20dd1c5b844daf8e729965b187a516cab853ef4b": {
+      "source": "subspecialty/2026_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2026",
+      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
+    },
     "study/26s/sentence/d248ccbb4bafca8f32b2~3@d248ccbb4bafca8f32b2b5cc20dd1c5b844daf8e729965b187a516cab853ef4b": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
@@ -391820,12 +391826,6 @@
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
     "study/26s/sentence/d248ccbb4bafca8f32b2@d248ccbb4bafca8f32b2b5cc20dd1c5b844daf8e729965b187a516cab853ef4b": {
-      "source": "subspecialty/2026_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2026",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
-    },
-    "study/26s/sentence/d248ccbb4bafca8f32b2~2@d248ccbb4bafca8f32b2b5cc20dd1c5b844daf8e729965b187a516cab853ef4b": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -391891,7 +391891,7 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/27s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/27s/sentence/9c6aabb6398fa85c2b54~3@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -391903,7 +391903,7 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/27s/sentence/9c6aabb6398fa85c2b54~3@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/27s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -392863,13 +392863,13 @@
       "firstSix": "Avoid using prescription appetite stimulants or",
       "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
     },
-    "study/30s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/30s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/30s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/30s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
@@ -394753,13 +394753,13 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/38s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/38s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/38s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/38s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -395877,23 +395877,17 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/42s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
     "study/42s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/42s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
+    "study/42s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
     "study/42s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -395901,7 +395895,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/42s/sentence/a20a3b38bd9dd4062667~3@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/42s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/42s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
@@ -395913,19 +395913,19 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/42s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/42s/sentence/a20a3b38bd9dd4062667~3@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/42s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/42s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/42s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/42s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -396555,13 +396555,13 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/51s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+    "study/51s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/51s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+    "study/51s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
@@ -396585,7 +396585,7 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/51s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/51s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -396597,7 +396597,7 @@
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/51s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/51s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -397077,17 +397077,23 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
+    "study/52s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
     "study/52s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/52s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
+    "study/52s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/52s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -397102,12 +397108,6 @@
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/52s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/52s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -397749,13 +397749,13 @@
       "firstSix": "בירידה במדרגות יש לרדת קודם עם",
       "sha256": "da115d8311494a0fca9046366dfd4a07363c2699b7ec4d127eee1dca068c5afa"
     },
-    "study/55s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+    "study/55s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/55s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+    "study/55s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -397797,19 +397797,13 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/55s/sentence/107b78dc5f4ccb5764d1~3@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/55s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
     "study/55s/sentence/107b78dc5f4ccb5764d1~5@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/107b78dc5f4ccb5764d1~3@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
@@ -397821,13 +397815,19 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/55s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/55s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/55s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/55s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/55s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -397839,25 +397839,25 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/55s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
     "study/55s/sentence/b063c8309a9403c16f56~3@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/55s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/55s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/55s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/55s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/55s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -397869,7 +397869,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/55s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/55s/sentence/a1e3bd919fd224564c41~6@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -397881,7 +397881,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/55s/sentence/a1e3bd919fd224564c41~6@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/55s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -398691,13 +398691,13 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/58s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+    "study/58s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/58s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+    "study/58s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2022",
@@ -398708,6 +398708,18 @@
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/58s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/58s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/58s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -398721,25 +398733,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/58s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/58s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/58s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/58s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/58s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/58s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
@@ -399153,13 +399153,13 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/59s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+    "study/59s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/59s/sentence/dac3d7cdde0a9eab43fe~2@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
+    "study/59s/sentence/dac3d7cdde0a9eab43fe@dac3d7cdde0a9eab43fe82d2cec83766b248c8e0ed5c9517ca3bc6eaefc86019": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -399189,13 +399189,13 @@
       "firstSix": "It is for use in people",
       "sha256": "be6479e142ce336528c27f2962bff1465d562c618de46c93b851d3197456d582"
     },
-    "study/59s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/59s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/59s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/59s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
@@ -399207,23 +399207,17 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/59s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
     "study/59s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/59s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
-      "source": "subspecialty/2022_key.pdf",
+    "study/59s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
     "study/59s/sentence/b063c8309a9403c16f56~2@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
       "source": "subspecialty/2022_key.pdf",
@@ -399231,7 +399225,19 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/59s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/59s/sentence/b063c8309a9403c16f56@b063c8309a9403c16f5623cb1efa4622cf6147eed1acc6ff0471a414062e11bd": {
+      "source": "subspecialty/2022_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2022",
+      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/59s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/59s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -399243,13 +399249,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/59s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/59s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/59s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -399723,6 +399723,12 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
+    "study/62s/sentence/9c6aabb6398fa85c2b54~4@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+      "source": "subspecialty/2021_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2021",
+      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
+    },
     "study/62s/sentence/9c6aabb6398fa85c2b54~3@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
@@ -399730,12 +399736,6 @@
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
     "study/62s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
-      "source": "subspecialty/2021_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2021",
-      "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
-    },
-    "study/62s/sentence/9c6aabb6398fa85c2b54~4@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -399753,7 +399753,7 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/62s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/62s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -399765,13 +399765,13 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/62s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/62s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/62s/sentence/a1e3bd919fd224564c41~4@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/62s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -400191,13 +400191,13 @@
       "firstSix": "A more comprehensive assessment of fatigue",
       "sha256": "bd5f4e72cb026c142d7c617df131175a9e2bb138381cdfb91f9f58212c2c347d"
     },
-    "study/69s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/69s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/69s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/69s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -400911,25 +400911,25 @@
       "firstSix": "The recommended starting dose of valsartan",
       "sha256": "b14b4f6f14107e728e67bbaeb7613b26ca9f348cebabc5aee68bf5ee22a91d2f"
     },
-    "study/76s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
     "study/76s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/76s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/76s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "בחינת שלב א בגריאטריה2020 1",
+      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
+    },
+    "study/76s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/76s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/76s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -400959,12 +400959,6 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/76s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
     "study/76s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
@@ -400976,6 +400970,24 @@
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/76s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/76s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/76s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/76s/sentence/bcc9c2784eb33a68f105~5@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -400989,25 +401001,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/76s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/76s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/76s/sentence/bcc9c2784eb33a68f105~6@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/76s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/76s/sentence/bcc9c2784eb33a68f105~6@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -401529,13 +401529,13 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/77s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/77s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/77s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/77s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -401547,13 +401547,13 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/77s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/77s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/77s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/77s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -401565,13 +401565,13 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/77s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/77s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/77s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/77s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -401973,13 +401973,13 @@
       "firstSix": "bSevere exacerbations are accompanied by at",
       "sha256": "ca88327e4146ebb3baf02b872dd5786ef8a2ec3bb4366327549ed1fc5080122a"
     },
-    "study/81s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/81s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/81s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
+    "study/81s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
@@ -401991,7 +401991,7 @@
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/81s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/81s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -402003,13 +402003,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/81s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/81s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+    "study/81s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
@@ -402021,11 +402015,11 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/81s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
+    "study/81s/sentence/a1e3bd919fd224564c41~5@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
     "study/81s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
@@ -402034,6 +402028,12 @@
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
     "study/81s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/81s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -402657,13 +402657,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/82s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/82s/sentence/bcc9c2784eb33a68f105~5@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/82s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -402675,7 +402669,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/82s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/82s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
+    "study/82s/sentence/bcc9c2784eb33a68f105~5@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -403203,7 +403203,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/83s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/83s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -403215,7 +403215,7 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/83s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/83s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -403227,13 +403227,13 @@
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/83s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/83s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/83s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/83s/sentence/7472c043f301e37fa52a~2@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -403653,13 +403653,13 @@
       "firstSix": "0 0 2 2 0 1",
       "sha256": "9895643b4219cd41921a5caeb4c8feb4a57f7e70530165086505b45087c407ac"
     },
-    "study/85s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/85s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/85s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/85s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -405671,13 +405671,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/99s/sentence/209c1bb5195b4d068b5f~2@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
+    "study/99s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/99s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
+    "study/99s/sentence/209c1bb5195b4d068b5f~2@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
@@ -405713,13 +405713,13 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/99s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/99s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/99s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/99s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -405730,6 +405730,12 @@
       "locator": "PDF p. 1",
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
+    },
+    "study/99s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
     "study/99s/sentence/a1e3bd919fd224564c41~3@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
@@ -405743,19 +405749,7 @@
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/99s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
     "study/99s/sentence/bcc9c2784eb33a68f105~3@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
-      "source": "subspecialty/2024a_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2024",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
-    },
-    "study/99s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -405773,19 +405767,25 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
+    "study/99s/sentence/bcc9c2784eb33a68f105~4@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+      "source": "subspecialty/2024a_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2024",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
+    },
     "study/99s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/99s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/99s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/99s/sentence/7472c043f301e37fa52a@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
+    "study/99s/sentence/7472c043f301e37fa52a~3@7472c043f301e37fa52aba57afe48448cf8f529cf1488d3c8c4090994ba07306": {
       "source": "subspecialty/2026_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2026",
@@ -406691,25 +406691,25 @@
       "firstSix": "2022",
       "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
     },
-    "study/102s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
     "study/102s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2023",
       "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
     },
-    "study/102s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/102s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
+      "source": "subspecialty/2023_key.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2023",
+      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
+    },
+    "study/102s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/102s/sentence/bcc9c2784eb33a68f105@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
+    "study/102s/sentence/bcc9c2784eb33a68f105~2@bcc9c2784eb33a68f105d5afae6c09e38c9e986c2eb8214de865ff941ac8ac7c": {
       "source": "subspecialty/2024a_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2024",
@@ -407538,13 +407538,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/104s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/104s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/104s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/104s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
@@ -407982,13 +407982,13 @@
       "firstSix": "בחינת שלב א בגריאטריה2020 1",
       "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
     },
-    "study/105s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/105s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
       "sha256": "1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9"
     },
-    "study/105s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
+    "study/105s/sentence/9c6aabb6398fa85c2b54~2@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2021",
@@ -408024,13 +408024,13 @@
       "firstSix": "2024",
       "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b"
     },
-    "study/105s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/105s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
-    "study/105s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
+    "study/105s/sentence/a20a3b38bd9dd4062667~2@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
       "firstSix": "2025",
