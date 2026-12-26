@@ -2,20 +2,47 @@
 
 # Fluid and Electrolyte Disturbances
 
-**Plasma sodium reflects total-body water balance rather than volume status, whereas extracellular fluid volume reflects total-body sodium content**—a distinction that is critical in older adults, where blunted thirst drives high-mortality hypernatremia, chronic "asymptomatic" hyponatremia precipitates gait instability, falls, and fractures, and overlapping urine electrolytes plus RAAS-blocking drugs complicate both sodium and potassium management (pp. 347, 349–350, 352, 358–359).
+**Plasma sodium tells you about water balance.** Total body sodium determines extracellular fluid volume. A patient can therefore have low serum sodium and still be volume depleted.
+
+In older adults, reduced thirst increases the risk of severe hypernatremia. Even apparently asymptomatic chronic hyponatremia can impair gait and increase falls and fractures. Read urine electrolytes in context and check for drugs that block the renin–angiotensin–aldosterone system.
 
 ## Water balance, AVP physiology, and hypovolemia
 
-Water makes up **~50% of body weight in women** and **60% in men** (**55–75% ICF**, **25–45% ECF**; intravascular-to-interstitial ratio **1:3**) (p. 344). Effective osmoles—**Na+, Cl-, HCO3-** in ECF and **K+** plus organic phosphate esters in ICF—determine compartment tonicity, whereas **urea** crosses membranes freely as an ineffective osmole (p. 344).
+Water accounts for about **50% of body weight in women and 60% in men**. Of this water, 55% to 75% is intracellular and 25% to 45% extracellular. Intravascular and interstitial fluid are present in a ratio of 1 to 3.
 
-- **AVP and osmoregulation:** Hypothalamic magnocellular osmoreceptors defend serum osmolality between **280 and 295 mOsm/kg**; both **AVP release** (posterior pituitary; plasma half-life **10–20 min**) and **thirst** activate linearly above **~285 mOsm/kg** (p. 344; Fig. 56-1). **Hypovolemia** lowers the osmotic threshold and steepens the AVP slope, whereas **hypervolemia** raises the threshold and blunts sensitivity; potent nonosmotic triggers include **nausea**, intracerebral angiotensin II, serotonin, pain, stress, and drugs (pp. 344–345).
-- **Renal concentrating mechanism:** AVP binds **V2 receptors** in the **thick ascending limb of Henle (TALH)**—activating PKA-dependent **NKCC2** transport to build the medullary osmotic gradient—and on **collecting duct principal cells**, inserting luminal **aquaporin-2 (AQP2)** water channels (with basolateral AQP3/AQP4) to concentrate urine up to **1200 mOsm/kg** (vs **30–50 mOsm/kg** when AVP is absent) (p. 345; Figs. 56-2, 56-3).
-- **Tubular Na+ handling:** Of ~25,200 mmol/d filtered Na+ (99.6% reabsorbed), ~2/3 is reabsorbed proximally, **25–30%** in the TALH (furosemide-sensitive **NKCC2**), **5–10%** in the DCT (thiazide-sensitive **NCC**), and the remainder in the aldosterone-sensitive CNT/CD via **ENaC** (generating a lumen-negative voltage driving K+ exit via **ROMK** and flow-sensitive **BK** channels) paired with β-intercalated cell Cl- uptake via **SLC26A4 (pendrin)** (pp. 345–346; Fig. 56-4).
-- **Hypovolemia assessment and resuscitation (pp. 346–347):**
+Sodium, chloride and bicarbonate determine extracellular tonicity. Potassium and organic phosphate esters do so inside cells. **Urea crosses membranes freely**, so it contributes to osmolality but has little effect on tonicity.
+
+**When is vasopressin released?** Hypothalamic osmoreceptors help keep osmolality between 280 and 295 mOsm/kg. Above about 285 mOsm/kg, both thirst and release of vasopressin (AVP) rise linearly. The posterior pituitary releases AVP, which has a plasma half-life of 10 to 20 minutes.
+
+- **Hypovolemia** lowers the threshold and steepens the AVP response. Hypervolemia raises the threshold and blunts the response.
+- Nausea, pain, stress, drugs, serotonin and angiotensin II in the brain can also stimulate AVP release.
+
+**How does AVP concentrate the urine?** AVP acts at V2 receptors at two sites.
+
+- **Thick ascending limb of Henle:** protein kinase A activates NKCC2 transport and builds the medullary osmotic gradient.
+- **Collecting duct:** principal cells insert aquaporin-2 (AQP2) channels into the luminal membrane. Water leaves through basolateral AQP3 and AQP4 channels.
+
+With AVP, urine osmolality can reach **1,200 mOsm/kg**. Without it, urine can be as dilute as **30 to 50 mOsm/kg**.
+
+**Where do diuretics act?** The kidneys filter about 25,200 mmol of sodium daily and reabsorb 99.6%.
+
+- **Proximal tubule:** about two-thirds of the filtered load returns here.
+- **Thick ascending limb:** NKCC2 reabsorbs 25% to 30%. Furosemide blocks this transporter.
+- **Distal convoluted tubule:** NCC reabsorbs 5% to 10%. Thiazides block NCC.
+- **Connecting tubule and collecting duct:** aldosterone regulates the remaining sodium uptake through ENaC. The negative luminal potential drives potassium secretion through ROMK and flow-sensitive BK channels. Adjacent beta intercalated cells take up chloride through pendrin (SLC26A4).
+
+**How do you recognize and treat hypovolemia?**
+
   - **Causes of hypovolemia.** Renal losses include osmotic diuresis from glucose, urea or mannitol, diuretics including acetazolamide, blockade of epithelial sodium channels by trimethoprim or pentamidine, mineralocorticoid deficiency, tubulointerstitial injury and diabetes insipidus. The gut normally reabsorbs about 98% of the 9 L entering it daily. Vomiting often causes metabolic alkalosis and diarrhea often causes metabolic acidosis. Other losses include evaporation from skin and airways (500–650 mL/day), hemorrhage and fluid shifts into tissues or body cavities in sepsis, burns, pancreatitis or hypoalbuminemia (p. 346).
-  - **Bedside signs:** Skin turgor and dry mucosa are unreliable in adults; prioritize **decreased JVP**, **orthostatic tachycardia (>15–20 beats/min)**, and **orthostatic hypotension (>10–20 mmHg drop)** (p. 347).
-  - **Urine clues:** Extrarenal hypovolemia yields **UNa <20 mM** and **UOsm >450 mOsm/kg**; renal hypovolemia typically yields **UNa >20 mM** (p. 347).
-  - **Fluid choice:** Give **0.9% isotonic saline (154 mM Na+)** for severe normo-/hyponatremic hypovolemia (colloids/albumin are not superior); **D5W** (pure water loss) or **1/2–1/4 NS** (salt + water loss) for hypernatremia; **isotonic NaHCO3 (150 mEq in D5W)** for diarrheal acidosis; transfuse RBCs for severe hemorrhage without raising hematocrit above **35%** (p. 347).
+  - **Look for orthostatic changes.** A low JVP, a pulse rise of more than 15 to 20 beats/min or a BP fall of more than 10 to 20 mm Hg suggests volume depletion. Skin turgor and dry mucosa are unreliable in adults.
+  - **Check the urine.** With extrarenal losses, urine sodium is usually below 20 mM and urine osmolality above 450 mOsm/kg. Renal losses usually give urine sodium above 20 mM.
+
+**Match the fluid to the loss**
+
+- **Severe hypovolemia with normal or low sodium:** give 0.9% saline, containing 154 mM sodium. Colloids such as albumin have no proven advantage.
+- **Hypernatremia:** for pure water loss, use 5% dextrose in water (D5W). For combined salt and water loss, use half-normal or quarter-normal saline.
+- **Diarrhea with bicarbonate loss and acidosis:** an isotonic option is 150 mEq of sodium bicarbonate in D5W.
+- **Severe hemorrhage:** transfuse red cells. Harrison advises keeping the hematocrit at or below 35%.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In hypovolemia with <strong>hypochloremic metabolic alkalosis</strong> (vomiting or diuretics), filtered HCO3- pulls Na+ into the urine, raising <strong>UNa &gt;20 mM</strong> and urine pH <strong>&gt;7.0</strong>—check <strong>urine Cl- (&lt;25 mM)</strong> to confirm volume depletion. Also remember AVP acts on <strong>V2 receptors in the TALH and collecting duct</strong>, never the proximal tubule, and increases the medullary osmotic gradient (pp. 345, 347).</p></div>
 
@@ -23,9 +50,14 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
 
 ## Hyponatremia: classification, geriatric traps, and safe correction
 
-**Hyponatremia (plasma Na+ <135 mM)** affects up to **22% of hospitalized patients** and almost always reflects excess AVP (or renal AVP sensitivity) plus free-water intake, except in low solute intake or primary polydipsia (p. 347). In older adults, even "asymptomatic" **chronic hyponatremia (>48 h)** causes subtle gait and cognitive impairment, increases **falls**, reduces **bone mineral density**, and raises **fracture risk**—warranting safe correction (pp. 349–350).
+**Hyponatremia means plasma sodium below 135 mM.** It affects up to 22% of hospital patients. Most patients drink free water while AVP is high or the kidney is unusually sensitive to it. Low solute intake and primary polydipsia are exceptions.
 
-**Step 1 — Verify true hypotonicity (<275 mOsm/kg):** Measure serum osmolality (subtract **BUN/2.8** for tonicity) to exclude **pseudohyponatremia** from extreme hyperlipidemia or hyperproteinemia (diluted ion-sensitive electrodes assume plasma is **93% water**) (p. 350). Always measure **serum glucose**: plasma Na+ falls by **~1.6–2.4 mM for every 100 mg/dL increase in glucose** from osmotic water efflux, so correct measured Na+ upward in hyperglycemia (p. 350).
+Chronic hyponatremia lasts more than 48 hours. Even when older patients report no symptoms, gait and cognition may suffer. Falls and reduced bone density raise fracture risk. Correct the sodium carefully.
+
+**Is the plasma really hypotonic?** Measure serum osmolality. Subtract BUN in mg/dL divided by 2.8 to estimate tonicity. A value below 275 mOsm/kg indicates hypotonicity.
+
+- **Pseudohyponatremia:** a diluted sample assay assumes plasma is 93% water. Very high lipid or protein levels invalidate that assumption.
+- **Hyperglycemia** draws water into the extracellular space. Each 100 mg/dL increase in glucose lowers measured sodium by about 1.6 to 2.4 mM. Measure glucose and correct the sodium upward.
 
 In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to about **150–152 mmol/L**. For total calcium, add 0.8 mg/dL per 1 g/dL that albumin falls below 4 g/dL. With calcium 7.8 mg/dL and albumin 2.1 g/dL, the estimate is **9.32 mg/dL**. The closest pair offered was 151 and 9.4 (pp. 350, 364).
 
@@ -40,12 +72,40 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 | **Euvolemic** (TBW ↑, TBNa ↔) | **UNa >20–30 mM**; UOsm >100 (>400 if AVP-dominant) | **SIAD** (most common; subclinically volume expanded, **serum uric acid <4 mg/dL** vs high in hypovolemia; **small-cell lung cancer** = **75%** of malignant SIAD—consider chest CT in smokers; **SSRIs** most common drug; Table 56-1),<br>**hypothyroidism**,<br>**secondary adrenal insufficiency** (glucocorticoid deficiency; hydrocortisone rapidly suppresses AVP) |
 | **Euvolemic** (suppressed AVP / low solute) | Low solute: **UNa <10–20 mM**, UOsm **<100–200 mOsm/kg**. Polydipsia: UOsm **<100 mOsm/kg**. | **Primary/psychogenic polydipsia** (suppressed AVP; common in schizophrenia) and **low dietary solute intake** (**beer potomania** [beer ~1–2 mM Na+] or malnourished/cachectic older adults on restricted solute diets; very high ODS risk with rapid saline correction) |
 
-<p data-content-block="how-to-read"><strong>How to treat acute vs chronic hyponatremia without causing ODS</strong></p>
+### How quickly should you correct hyponatremia?
 
-- **Acute hyponatremia** is less than 48 hours old. Women before menopause carry the highest risk of brain damage, after surgery and in other acute causes. Seizures, brainstem herniation, coma and death can come fast. The lungs can fill too: this is **neurogenic pulmonary edema** with a normal wedge pressure. With **symptoms** this is an emergency that needs salt at once. Give **hypertonic 3% saline (513 mM)**—a **100 mL bolus** (more effective than infusion) to raise Na+ by **1–2 mM/h** to a total of **4–6 mM**, monitoring Na+ every **2–4 h** (Na+ deficit = `0.6 × weight × [target Na+ − starting Na+]`); add O2/ventilation and IV loop diuretic if pulmonary edema occurs; **vaptans have no role in acute hyponatremia** (p. 351).
-- **Chronic (>48 h) rate limits & ODS:** Brain osmolyte efflux completes within **48 h**; overcorrection (**>8–10 mM in 24 h** or **>18 mM in 48 h**) causes **osmotic demyelination syndrome (ODS)**—classically **central pontine myelinolysis** (paraparesis/quadriparesis, dysphagia, dysarthria, diplopia, locked-in syndrome ≥1 day later) plus extrapontine sites (pp. 349–350). Target **<6–8 mM in the first 24 h** and **<6 mM each subsequent 24 h**—even slower with ODS risk factors (**alcoholism, malnutrition, hypokalemia, liver transplantation**) (pp. 350–351). Hyponatremia rise is limited to ≤8 mEq/L in the first 24 hours<span class="study-source-link"> [Hazzard Ch. 39]</span>.
-- **Chronic SIAD escalation:** Guide fluid restriction by the **urine-to-plasma electrolyte ratio** `(UNa + UK)/PNa`: restrict to `<500 mL/d` if the ratio is **>1**, to `500–700 mL/d` if it is **~1**, and to `<1 L/d` if it is **<1**. Replete **K+** cautiously (K+ repletion raises plasma Na+ and can overcorrect Na+ alone!). Second-line options: **oral salt tablets + furosemide 20 mg bid**, **oral urea** (efficacy comparable to vaptans), **demeclocycline** (avoid in cirrhosis—nephrotoxic), or **vaptans** (**tolvaptan** oral V2 antagonist, limit to **<1–2 months** due to LFT toxicity; **conivaptan** IV V1A/V2; start inpatient with liberalized fluids >2 L/d; ~10% overcorrect; never use in hypovolemic or acute hyponatremia) (p. 351).
-- **Overcorrection rescue:** When saline in hypovolemic hyponatremia, diet/saline in low-solute states, or hydrocortisone in secondary AI switches off AVP and triggers brisk dilute water diuresis, immediately give **desmopressin (DDAVP) and/or IV D5W** to stabilize or relower Na+ and prevent or attenuate ODS (or proactively pair DDAVP bid + hypertonic saline) (pp. 350–352).
+**Acute symptomatic hyponatremia is an emergency.** Acute means less than 48 hours. Premenopausal women are particularly vulnerable to brain injury after surgery and in other acute cases. Seizures, brainstem herniation, coma and death can develop rapidly.
+
+- **Harrison:** give a **100 mL bolus of 3% saline** (513 mM). A bolus improves symptoms faster than an infusion. Aim for a rise of 1 to 2 mM per hour until sodium has risen by **4 to 6 mM in total**. Check sodium every 2 to 4 hours during treatment.
+- **European guideline:** for severe symptoms, the initial dose is **150 mL of 3% saline over 20 minutes**. This is an alternative protocol.
+- **Sodium deficit:** the traditional calculation is 0.6 × weight in kg × (target sodium minus starting sodium).
+- **Neurogenic pulmonary edema** can occur with a normal wedge pressure. Provide oxygen and ventilatory support and give an IV loop diuretic for pulmonary edema.
+- **Vaptans have no role in acute hyponatremia.**
+
+**Chronic hyponatremia.** After about 48 hours the brain has shed most of its excess osmolytes. Correct too fast and the patient risks osmotic demyelination syndrome (ODS).
+
+- **Target:** Harrison advises a rise below 6 to 8 mM in the first 24 hours and below 6 mM in each subsequent 24 hours. Hazzard sets a first-day ceiling of 8 mEq/L.
+- **Higher risk:** correct even more slowly with alcohol use disorder, malnutrition, hypokalemia or a liver transplant.
+- **Danger:** a rise greater than 8 to 10 mM in 24 hours or 18 mM in 48 hours can cause ODS.
+- **Recognition:** central pontine myelinolysis can appear a day or more later with paraparesis or quadriparesis, dysphagia, dysarthria, diplopia or locked-in syndrome. Extrapontine lesions also occur.
+
+**Chronic SIAD.** Calculate the urine-to-plasma electrolyte ratio: (urine sodium + urine potassium) / plasma sodium. Harrison uses it to guide fluid restriction.
+
+- **Above 1:** below 500 mL/day if feasible.
+- **Around 1:** 500 to 700 mL/day.
+- **Below 1:** less than 1 L/day.
+
+**Replace potassium carefully.** It raises plasma sodium and can cause overcorrection on its own.
+
+If restriction fails, options include oral salt with furosemide 20 mg twice daily or oral urea. Urea can be as effective as vaptans. Avoid demeclocycline in cirrhosis because of renal toxicity.
+
+- **Tolvaptan** is an oral V2 antagonist. Harrison limits treatment to less than 1 to 2 months because of liver toxicity.
+- **Conivaptan** is an IV V1A and V2 antagonist.
+- **Vaptans:** start in hospital, allow more than 2 L of fluid daily and monitor sodium closely. About 10% overcorrect. Never use vaptans in acute or hypovolemic hyponatremia.
+
+**What if sodium rises too fast?** A sudden diuresis of very dilute urine can follow saline for hypovolemia, food or saline after low solute intake, or hydrocortisone for secondary adrenal insufficiency. Each can switch off AVP release.
+
+Promptly give **desmopressin (DDAVP), IV D5W or both** to stabilize or lower sodium again and reduce the risk of ODS. Another approach in marked hyponatremia is to start twice-daily DDAVP with hypertonic saline to control the rise from the outset.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not mistake <strong>low solute intake</strong> (cachectic older adult eating poorly, UNa &lt;10–20 mM, UOsm &lt;100–200 mOsm/kg) or <strong>primary polydipsia</strong> (UOsm &lt;100 mOsm/kg) for SIAD—and if saline triggers brisk dilute polyuria with a &gt;8 mM rise in chronic hyponatremia, <strong>stopping saline is not enough; give DDAVP + D5W to relower Na+</strong> (pp. 348–351).</p></div>
 
@@ -56,19 +116,36 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 
 ## Hypernatremia: geriatric risk, DI workup, and water-deficit math
 
-**Hypernatremia (plasma Na+ >145 mM)** is less common than hyponatremia but carries **40–60% mortality**, mainly from severe underlying illness; **older adults with reduced thirst and limited access to fluids are at the highest risk** (p. 352). Neurologic symptoms (confusion, lethargy, coma) stem from cellular shrinkage, with brain osmolyte accumulation occurring over **>48 h**; hypernatremic rhabdomyolysis and rare acute ODS can occur (p. 352).
+**Who is most at risk of hypernatremia?** An older person who feels little thirst or cannot reach water. Plasma sodium above 145 mM is less common than hyponatremia. Reported mortality of 40% to 60% largely reflects severe underlying illness.
+
+Cell shrinkage can cause confusion, lethargy or coma. Over more than 48 hours, brain cells adapt by accumulating osmolytes. Rhabdomyolysis can occur. Acute hypernatremia rarely causes osmotic demyelination.
 
 - **Diagnostic pathway (Fig. 56-6, pp. 352–353):**
   1. **Increased ECF volume:** iatrogenic hypertonic NaCl or NaHCO3 administration.
   2. **Without volume expansion, look at urine volume and concentration together.** Less than 500 mL/day at more than 800 mOsm/kg suggests an appropriate renal response. Check water intake, insensible losses (fever, burns, ventilation), viral or osmotic diarrhea and earlier renal losses (p. 352, Figure 56-6).
-  3. **Polyuria with urine osmole excretion >750–1000 mOsm/d (>15 mOsm/kg body water/d):** **osmotic diuresis** (hyperglycemia, urea, postobstructive diuresis, mannitol) or diuretics.
-  4. **Hypotonic polyuria (water diuresis) → DDAVP challenge + AVP/copeptin** (**water deprivation testing is absolutely contraindicated** once hypernatremia is present!):
-     - **Central DI:** low AVP/copeptin; UOsm rises sharply after DDAVP. (Rare **gestational DI** from placental vasopressinase responds to vasopressinase-resistant DDAVP.)
-     - **Nephrogenic DI (NDI):** high AVP/copeptin; UOsm rises **<50%** or **<150 mOsm/kg** after DDAVP. Causes include X-linked V2R or AQP2 mutations, **hypercalcemia** (CaSR downregulates TALH Na+-K+-2Cl- and principal cell water transport), **hypokalemia** (downregulates AQP2), and drugs—especially **lithium** (enters principal cells via **ENaC**, inhibits **GSK3**; prolonged therapy causes tubulointerstitial CKD with persistent NDI), ifosfamide, and antivirals (pp. 352–353).
-- **Water-deficit math and therapy (Table 56-3, pp. 351, 353):**
+  3. **Polyuria with high solute excretion:** above 750 to 1,000 mOsm/day, or over 15 mOsm/kg of body water daily, look for osmotic diuresis. Check for hyperglycemia, excess urea, postobstructive diuresis, mannitol or diuretic use.
+  4. **Very dilute urine with polyuria:** check AVP or copeptin and the response to desmopressin (DDAVP). **Never perform a water deprivation test in a hypernatremic patient.**
+     - **Central diabetes insipidus (DI):** AVP and copeptin are low. Urine osmolality rises sharply after DDAVP. In rare gestational DI, placental vasopressinase degrades AVP but spares DDAVP, so treatment works.
+     - **Nephrogenic DI:** AVP and copeptin are high. After DDAVP, urine osmolality rises by less than 50% or less than 150 mOsm/kg.
+
+**Why does the kidney resist AVP?**
+
+- **Inherited causes** include an X-linked V2 receptor defect and AQP2 mutations.
+- **Hypercalcemia** activates the calcium-sensing receptor, reducing sodium transport in the thick ascending limb and water transport in principal cells. **Hypokalemia** reduces AQP2 expression.
+- **Lithium** enters principal cells through ENaC and inhibits GSK3. Prolonged use can cause chronic tubulointerstitial damage and persistent nephrogenic DI. Also check for ifosfamide and antiviral drugs.
+
+**How much water is missing?** <span class="study-source-link">(Table 56-3, pp. 351, 353)</span>
+
   - **Free-water deficit** = `[(Na+ − 140) / 140] × TBW` (TBW = **50% weight in women**, **60% in men**).
-  - **Ongoing urinary free-water loss** = `CeH2O = V × [1 − (UNa + UK) / PNa]`; **insensible loss** ≈ **10 mL/kg/d** (less if ventilated, more if febrile).
-  - **Correction rate & fluids:** Replace deficit over **48–72 h** (longer if Na+ >160 mM), lowering Na+ by **≤10 mM/24 h** (do *not* reinduce hypernatremia in adults if exceeded). Give **oral/NG water** preferentially, or **IV D5W** (monitor glucose) / **1/4–1/2 NS** (avoid 0.9% NS unless frankly hypotensive or extreme hypernatremia). Treat central DI with DDAVP; chronic NDI polyuria (not acute hypernatremia) can be reduced with **amiloride 2.5–10 mg/d** (for lithium NDI), thiazides, or rarely NSAIDs (p. 353).
+  - **Ongoing urinary water loss:** electrolyte-free water clearance = V × [1 − (urine sodium + urine potassium) / plasma sodium]. V is urine flow.
+  - **Insensible loss:** allow about 10 mL/kg daily, less during ventilation and more with fever.
+
+**How fast should you replace water?**
+
+- Replace the deficit over **48 to 72 hours**. Allow longer if sodium exceeds 160 mM. Aim to lower sodium by **no more than 10 mM in 24 hours**. If correction is faster in an adult, do not reinduce hypernatremia.
+- **Route:** give water by mouth or nasogastric tube when possible. If using IV D5W, monitor glucose. Other options are quarter-normal or half-normal saline. Avoid 0.9% saline unless there is frank hypotension or extreme hypernatremia.
+- **Central DI:** give DDAVP.
+- **Chronic nephrogenic DI:** amiloride 2.5 to 10 mg daily can reduce lithium-induced polyuria. Thiazides and, rarely, NSAIDs can also reduce polyuria. These drugs are for chronic management and have no role in treating acute hypernatremia.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> A patient on lithium with sodium of 155 mmol/L and urine osmolality of 700 mOsm/kg can still concentrate urine. In June 2023 Q147, inadequate water intake was the best answer. A single urine sample cannot exclude a partial concentrating defect. Check daily intake and urine output. <strong>Hypotonic polyuria</strong> would support diabetes insipidus (pp. 352–353).</p></div>
 
@@ -77,15 +154,52 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 
 ## Hypokalemia: mechanisms, diagnostic pathways, and safe repletion
 
-**Hypokalemia (plasma K+ <3.5 mM)** occurs in up to **20% of hospitalized patients** and carries a **10-fold increase in in-hospital mortality** via cardiac arrhythmias and cardiovascular morbidity (p. 354). Because **>98% of body K+ is intracellular** (chiefly muscle) and ~90% of daily intake is excreted renally, both transcellular shifts and renal/GI losses matter (p. 353).
+**Potassium below 3.5 mM** occurs in up to 20% of hospital patients. Hypokalemia is associated with a tenfold increase in hospital mortality, in part through arrhythmias and other cardiovascular complications.
 
-- **High-yield mechanisms (Table 56-4, pp. 354–356):**
-  - **Intracellular shift:** insulin (DKA therapy, refeeding/carbohydrate load), β2-agonists (bronchodilators, tocolytics, hidden sympathomimetics), sympathetic surges (MI, head injury, alcohol withdrawal), metabolic alkalosis, **thyrotoxic periodic paralysis (TPP)** (1–6 a.m. limb/girdle paralysis with hypophosphatemia/hypomagnesemia; Kir2.6/*KCNJ2*; rapidly reversed by **propranolol 3 mg/kg** without rebound hyperkalemia), theophylline/caffeine, barium toxicity, B12/folate/GM-CSF anabolism, **pseudohypokalemia** (extreme leukocytosis in acute leukemia).
-  - **Nonrenal vs renal losses:** Diarrhea causes direct GI loss (upregulated colonic BK channels in villous adenoma/Ogilvie/laxatives); **vomiting/NG suction** causes **renal** K+ loss via secondary hyperaldosteronism and bicarbonaturia (p. 354). **Thiazides** deplete K+ more than loop diuretics (direct Na+ delivery to ENaC + hypocalciuria vs loop hypercalciuria inhibiting ENaC) (p. 355). Nonreabsorbable anions (high-dose penicillins, DKA, proximal RTA, toluene) and tubular toxins (aminoglycosides, amphotericin B, foscarnet, cisplatin, ifosfamide) also waste K+ (p. 355).
-  - **Too much aldosterone:** Primary hyperaldosteronism is an adenoma in close to 60% and bilateral hyperplasia in close to 40%. An **aldosterone to renin ratio above 50** suggests it. Only verapamil, alpha blockers, hydralazine and low-dose amiloride do not disturb this test. <br><br>**Too much cortisol:** With ectopic ACTH, 60% to 100% have hypokalemia, but only 10% in pituitary Cushing. <br><br>**SAME (apparent mineralocorticoid excess):** the kidney lacks the enzyme that breaks cortisol down, so cortisol acts like aldosterone. Renin and aldosterone are both low. Licorice blocks the enzyme, and so do itraconazole and posaconazole. **Spironolactone** helps. <br><br>**Liddle syndrome** is the opposite: **amiloride** helps, and spironolactone does not. <br><br>**Distal (type 1) renal tubular acidosis** is another cause of low potassium, with acidosis and a urine that stays alkaline. <br><br>**Bartter:** the urine calcium may be high, and 20% have low magnesium. **Gitelman:** all have low magnesium, and the urine calcium is low. They may get chondrocalcinosis.
-  - **Hypomagnesemia:** Inhibits muscle Na+/K+-ATPase and lifts intracellular Mg2+ block of **ROMK**, rendering hypokalemia **refractory until Mg2+ is repleted** (p. 356).
-- **Clinical/ECG clues & urinary cutoffs (pp. 356–357; Fig. 56-7):** Triggers atrial/ventricular arrhythmias, **digoxin toxicity**, **ECG changes (most marked at K+ <2.7 mM): broad flat T waves, ST depression, QT prolongation**, weakness/paralysis, rhabdomyolysis, ileus, and NDI/polyuria. Urine K+ **<15 mmol/day** (or **<15 mmol/g Cr**) indicates extrarenal/remote renal loss; **>15 mmol/day** confirms renal loss, where **TTKG >4** reflects increased distal K+ secretion and **TTKG <2** reflects increased tubular flow (osmotic diuresis). In hypokalemic alkalosis: **UCl <10 mM** = vomiting; **UCl >20 mM** separates loop/Bartter (**UCa/Cr >0.20**) from thiazide/Gitelman (**UCa/Cr <0.15**) (pp. 356–357; Fig. 56-7).
-- **Repletion rules (pp. 356–357):** Serum K+ drops **~0.27 mM per 100 mmol** total-body deficit (**400–800 mmol** lost per ~2.0 mM drop); replace gradually over **24–48 h** using **oral KCl** (K-phosphate if hypophosphatemic; K-bicarbonate/citrate if acidotic) plus **Mg2+**. Limit IV KCl to NPO patients or severe complications (paralysis, arrhythmia, **K+ <2.5 mM**): peripheral **20–40 mmol/L** (avoid higher concentrations causing phlebitis); central ICU telemetry **10–20 mmol/h** (restrict bag volume, e.g., 20 mmol/100 mL saline). **ALWAYS infuse IV KCl in saline, NEVER in dextrose** (p. 357).
+Ask whether potassium shifted into cells or was lost through the kidneys or gut. More than 98% of body potassium is intracellular, mainly in muscle. The kidneys excrete about 90% of daily intake.
+
+**What moved potassium into cells?**
+
+- **Insulin:** look for treatment of diabetic ketoacidosis, refeeding or a large carbohydrate load.
+- **Adrenergic stimulation:** check for beta agonists in bronchodilators and tocolytics, hidden sympathomimetics, myocardial infarction, head injury or alcohol withdrawal.
+- Other causes include metabolic alkalosis, theophylline, caffeine and barium toxicity. Also consider rapid cell production after B12, folate or GM-CSF treatment.
+- **Pseudohypokalemia:** with extreme leukocytosis in acute leukemia, cells can take up potassium after the blood is drawn.
+
+**Thyrotoxic periodic paralysis** often affects the limbs and girdle muscles between 1 a.m. and 6 a.m. Severe hypokalemia is usually accompanied by low phosphate and magnesium. Susceptibility involves Kir2.6 and variants in KCNJ2. Harrison describes rapid reversal with propranolol 3 mg/kg without rebound hyperkalemia.
+
+**Where is the potassium being lost?**
+
+- **Diarrhea** causes direct gastrointestinal loss. Colonic BK channels can increase potassium secretion in patients with a villous adenoma, Ogilvie syndrome or laxative use.
+- **Vomiting or nasogastric suction** mainly causes renal potassium loss through secondary hyperaldosteronism and bicarbonaturia.
+- **Thiazides** lower potassium more than loop diuretics. Thiazides deliver more sodium directly to ENaC and reduce urinary calcium. The higher urine calcium with loop diuretics can inhibit ENaC.
+- **Nonreabsorbable anions** increase urinary potassium loss. Look for high-dose penicillins, diabetic ketoacidosis, proximal renal tubular acidosis or toluene exposure.
+- **Tubular toxins** include aminoglycosides, amphotericin B, foscarnet, cisplatin and ifosfamide.
+- **Too much aldosterone:** Primary hyperaldosteronism is an adenoma in close to 60% and bilateral hyperplasia in close to 40%. An **aldosterone to renin ratio above 50** suggests it. Only verapamil, alpha blockers, hydralazine and low-dose amiloride do not disturb this test.
+- **Too much cortisol:** With ectopic ACTH, 60% to 100% have hypokalemia, but only 10% in pituitary Cushing.
+- **SAME (apparent mineralocorticoid excess):** the kidney lacks the enzyme that breaks cortisol down, so cortisol acts like aldosterone. Renin and aldosterone are both low. Licorice blocks the enzyme, and so do itraconazole and posaconazole. **Spironolactone** helps.
+- **Liddle syndrome** is the opposite: **amiloride** helps, and spironolactone does not.
+- **Distal (type 1) renal tubular acidosis** is another cause of low potassium, with acidosis and a urine that stays alkaline.
+- **Bartter:** the urine calcium may be high, and 20% have low magnesium. **Gitelman:** all have low magnesium, and the urine calcium is low. They may get chondrocalcinosis.
+- **Low magnesium makes hypokalemia refractory to potassium alone.** It inhibits the muscle sodium-potassium pump and releases the magnesium block on renal ROMK channels. Replace the magnesium as well.
+
+**Look for complications**
+
+- Hypokalemia predisposes to atrial and ventricular arrhythmias and to digoxin toxicity. Broad flat T waves, ST depression and QT prolongation are most pronounced below **2.7 mmol/L**.
+- Look for weakness or paralysis, rhabdomyolysis, ileus and polyuria from nephrogenic DI.
+
+**Is the kidney still wasting potassium?**
+
+- Urine potassium **below 15 mmol/day** or **below 15 mmol/g of creatinine** suggests a loss outside the kidney or an earlier renal loss. Above 15 mmol/day, look for ongoing renal loss.
+- A transtubular potassium gradient (TTKG) above 4 suggests increased distal secretion. Below 2, look for high tubular flow from osmotic diuresis.
+- **With metabolic alkalosis**, urine chloride below 10 mM suggests vomiting. Above 20 mM, check the urine calcium-to-creatinine molar ratio. A ratio above 0.20 favors a loop diuretic or Bartter syndrome. Below 0.15 favors a thiazide or Gitelman syndrome.
+
+**How should you replace potassium?**
+
+- **Estimate the deficit only after excluding redistribution.** A deficit of 100 mmol lowers serum potassium by about 0.27 mM. A fall of about 2 mM suggests a loss of 400 to 800 mmol. Replace gradually over 24 to 48 hours with frequent measurements.
+- **Oral KCl** is first choice. Consider potassium phosphate with hypophosphatemia, or potassium bicarbonate or citrate with metabolic acidosis. Correct magnesium deficiency.
+- **IV KCl** is for patients unable to take it enterally or with severe hypokalemia or complications such as paralysis or arrhythmia. **Use saline, never dextrose.**
+- **Peripheral line:** usually 20 to 40 mmol/L. More concentrated solutions can cause phlebitis.
+- **Severe hypokalemia below 2.5 mmol/L:** in intensive care Harrison describes 10 to 20 mmol/h through a central line with continuous cardiac monitoring. Limit the amount in each bag, for example 20 mmol in 100 mL of saline.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Never mix intravenous KCl into a dextrose-containing solution</strong> (e.g., 0.45% saline + KCl + D5W)—dextrose stimulates endogenous insulin release, driving K+ into cells and acutely worsening hypokalemia. Always use a dextrose-free saline carrier (p. 357).</p></div>
 
@@ -94,21 +208,30 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 
 ## Hyperkalemia: causes, ECG progression, and three-stage emergency protocol
 
-**Hyperkalemia (plasma K+ ≥5.5 mM)** occurs in up to **10% of hospitalized patients** (**>6.0 mM** in ~1%, with high mortality) and most commonly reflects **impaired renal excretion**—especially **hyporeninemic hypoaldosteronism** in **older adults, diabetics, and CKD** (~50% have hyperkalemic non-anion gap acidosis, positive UAG, urine pH <5.5) (pp. 358–359).
+**Hyperkalemia starts at 5.5 mM** and affects up to 10% of hospital patients. Potassium exceeds 6.0 mM in about 1%, a group with high mortality.
 
-- **Causes to rule out systematically (Table 56-5, pp. 358–359; Fig. 56-8):**
+Look first for impaired renal excretion. **Hyporeninemic hypoaldosteronism** is common in older adults and in patients with diabetes or CKD. About 50% of affected patients have normal anion gap acidosis, a positive urine anion gap and a urine pH below 5.5.
+
+**What explains the high potassium?**
   - **Pseudohyperkalemia (p. 358).** Consider fist clenching during sampling, thrombocytosis, leukocytosis, erythrocytosis, hemolysis in the tube, sample cooling and inherited red cell potassium leakage such as that caused by an *SLC4A1* variant.
-  - **Transcellular shift:** **non-anion gap metabolic acidosis** (and respiratory acidosis—*not* lactic acidosis or ketoacidosis), hyperosmolality (mannitol, hypertonic saline/dextrose without insulin, IVIG), nonselective β-blockers, **digoxin** overdose, **succinylcholine** (contraindicated in burns, neuromuscular injury, disuse atrophy, prolonged immobilization), lysine/arginine/ε-aminocaproic acid, tumor lysis/rhabdomyolysis, massive transfusion, familial HYPP (*SCN4A*).
+  - **Acidosis:** potassium can leave cells in normal anion gap metabolic acidosis and, to a lesser extent, respiratory acidosis. Lactic acidosis and ketoacidosis do not directly cause this shift.
+  - **Hyperosmolality:** ask about mannitol, hypertonic saline, IV immunoglobulin or hypertonic dextrose without insulin.
+  - **Drugs:** look for nonselective beta blockers, digoxin overdose, lysine, arginine and aminocaproic acid. Avoid succinylcholine after burns, neuromuscular injury, disuse atrophy or prolonged immobilization.
+  - **Other causes** include tumor lysis, rhabdomyolysis, massive transfusion and familial hyperkalemic periodic paralysis due to SCN4A.
   - **Impaired potassium excretion (pp. 358–359).** Review inhibitors of the renin–angiotensin–aldosterone system, especially combinations. Examples include angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, aliskiren, **spironolactone, eplerenone and drospirenone**. Other causes include epithelial sodium channel blockers (amiloride, triamterene, trimethoprim, pentamidine and nafamostat), nonsteroidal anti-inflammatory drugs, cyclosporine, tacrolimus and heparins. Also consider adrenal insufficiency, advanced or acute kidney disease, reduced distal sodium delivery in heart failure or volume depletion and types I and II pseudohypoaldosteronism. Type II can respond to thiazides.
-- **ECG and TTKG** <span class="study-source-link">(pp. 359–360; Fig. 56-8)</span>: The classic order is **peaked T waves** at 5.5 to 6.5 mM, **loss of P waves** at 6.5 to 7.5, a **wide QRS** at 7.0 to 8.0, and a **sine wave** above 8.0. It can also look like a type I Brugada pattern, or bring an ascending paralysis. <br><br>**The ECG often misses hyperkalemia**, above all in chronic kidney disease. So any ECG change is an emergency. A potassium of **6.5 mmol/L or more** needs action at once, even when the ECG is normal. <br><br>In hyperkalemia the TTKG should be **above 7 to 8**. Below 5, too little potassium is secreted, so test with fludrocortisone. If the TTKG stays below 8, the tubule resists. If it reaches 8, aldosterone was low.
+- **ECG and TTKG** <span class="study-source-link">(pp. 359–360, Fig. 56-8)</span>: The classic order is **peaked T waves** at 5.5 to 6.5 mM, **loss of P waves** at 6.5 to 7.5, a **wide QRS** at 7.0 to 8.0, and a **sine wave** above 8.0. It can also look like a type I Brugada pattern, or bring an ascending paralysis.
+- **The ECG often misses hyperkalemia**, above all in chronic kidney disease. So any ECG change is an emergency. A potassium of **6.5 mmol/L or more** needs action at once, even when the ECG is normal.
+- In hyperkalemia the TTKG should be **above 7 to 8**. Below 5, too little potassium is secreted, so test with fludrocortisone. If the TTKG stays below 8, the tubule resists. If it reaches 8, aldosterone was low.
 
 **Hyperkalemia: steps of treatment**
 
 | Stage | Intervention & dose (pp. 360–361) | Onset / duration & key caveats |
 | :--- | :--- | :--- |
-| **1. Cardiac membrane stabilization** | **IV 10% calcium gluconate 10 mL** (or 3–4 mL CaCl2) over **2–3 min** with telemetry | Onset **1–3 min**, lasts **30–60 min**;<br>raises action potential threshold (repeat if ECG persists/recurs).<br>Caution with **digoxin** (if required, infuse 10 mL in 100 mL D5W over 20–30 min) |
-| **2. Rapid intracellular shift** | **IV regular insulin 10 U** + **50 mL D50W (25 g glucose)**; **nebulized albuterol 10–20 mg** in 4 mL NS over 10 min | **Insulin:** onset **10–20 min**, peak **30–60 min**, lasts **4–6 h** (follow with D10W 50–75 mL/h; omit D50W if glucose ≥200–250 mg/dL; **never give D50W without insulin**).<br>**Albuterol:** onset **30 min**, peak **90 min**, lasts **2–6 h** (**~20% of ESRD resistant**—never use alone; tachycardia/cardiac caution) |
-| **3. Potassium removal** | **Patiromer** (Ca2+ exchange) or **sodium zirconium cyclosilicate** (Na+/H+ exchange); **IV furosemide** (± 0.9% NS if hypovolemic); **hemodialysis** | Newer binders lack **SPS** risk of fatal **intestinal necrosis** (avoid SPS 15–30 g + sorbitol when alternatives exist; patiromer causes **hypomagnesemia**). **Hemodialysis** is the most effective/reliable removal method (peritoneal dialysis far less effective) |
+| **1. Protect the heart** | **Harrison, with cardiac monitoring:** give one of the following IV over 2 to 3 minutes.<br>**Calcium gluconate 10%:** 10 mL.<br>**Calcium chloride:** 3 to 4 mL. | The effect begins in 1 to 3 minutes and lasts 30 to 60 minutes. Repeat if ECG changes persist or recur.<br>**Digoxin:** use extreme caution. If calcium is necessary, Harrison describes 10 mL of 10% calcium gluconate in 100 mL of D5W over 20 to 30 minutes. |
+| **2. Shift potassium into cells** | **Insulin:** 10 units of regular insulin IV, then 50 mL of 50% dextrose (25 g).<br>**Albuterol:** nebulize 10 to 20 mg in 4 mL of saline over 10 minutes. | **Insulin:** starts in 10 to 20 minutes, peaks at 30 to 60 minutes and lasts 4 to 6 hours.<br>Monitor glucose closely. Harrison follows the bolus with 10% dextrose at 50 to 75 mL/h.<br>When glucose is already at or above 200 to 250 mg/dL, Harrison gives insulin without glucose.<br>**Never give the dextrose bolus alone.**<br>**Albuterol:** starts at 30 minutes, peaks at 90 minutes and lasts 2 to 6 hours.<br>Never use it alone. About 20% of patients with end-stage kidney disease do not respond. Watch for tachycardia and use caution in cardiac disease. |
+| **3. Remove potassium** | Patiromer exchanges calcium for potassium. Sodium zirconium cyclosilicate exchanges sodium and hydrogen for potassium.<br>Consider IV furosemide in a volume-replete patient. Correct hypovolemia with 0.9% saline if appropriate.<br>Hemodialysis removes potassium most reliably. | Prefer the newer binders to sodium polystyrene sulfonate (SPS) when available. **Patiromer can cause hypomagnesemia.**<br>SPS at 15 to 30 g with sorbitol carries a risk of fatal intestinal necrosis.<br>Peritoneal dialysis removes potassium less effectively than hemodialysis. |
+
+> Current practice (not the book): Exam: Harrison gives 10 mL of 10% calcium gluconate or 3 to 4 mL of calcium chloride with cardiac monitoring. Now: the UK Kidney Association gives different doses for hyperkalemic ECG changes.<br>**Outside resuscitation:** 30 mL of 10% calcium gluconate IV over 10 minutes.<br>**Peri-arrest:** 10 mL of 10% calcium chloride IV over 5 minutes. <span class="study-source-link">UK Kidney Association, July 2026, recommendations 16.2a and 16.2b.</span>
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Intravenous sodium bicarbonate has NO role in acute hyperkalemia</strong>—never give hypertonic undiluted NaHCO3 boluses (e.g., 50 mL over 5 min), which risk hypernatremia/hypertonicity; even in metabolic acidosis, an isotonic infusion (150 mEq in 1 L D5W) requires <strong>4–6 hours</strong> to lower K+ (p. 361). Also distinguish electrolyte ECG patterns: hyperkalemia causes <strong>peaked T waves/wide QRS</strong>, hypokalemia causes <strong>flat T waves/prolonged QT</strong>, whereas hypercalcemia causes neuropsychiatric/GI symptoms with a shortened QT (pp. 356, 359).</p></div>
 
