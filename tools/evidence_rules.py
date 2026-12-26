@@ -125,7 +125,7 @@ def value(number):
 # Common written cardinals must not evade the numeral check ("two weeks").
 _EN = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
        "fifteen sixteen seventeen eighteen nineteen").split()
-_HE = ("אפס אחד|אחת שניים|שתיים|שני|שתי שלוש|שלושה ארבע|ארבעה חמש|חמישה שש|שישה "
+_HE = ("אפס אחד|אחת שניים|שתיים|שני|שתי|שעתיים|יומיים|שבועיים|חודשיים|שנתיים|פעמיים שלוש|שלושה ארבע|ארבעה חמש|חמישה שש|שישה "
        "שבע|שבעה שמונה תשע|תשעה עשר|עשרה").split()
 CARDINAL = {word: i for names in (_EN, _HE) for i, forms in enumerate(names) for word in forms.split("|")}
 TENS = {word: i * 10 for names in ("twenty thirty forty fifty sixty seventy eighty ninety",
@@ -202,7 +202,8 @@ def acuity(pair, claim, source):
 
 def beside(text, number, units):
     """Does this number stand in the text with one of these units, also as the lower end of a range (10 to 20 lb)?"""
-    text = normalized(text).casefold()
+    text = re.sub(r"(?:(\d+) )?([13])[\u2044/]([24])(?!\d)", lambda m: str(int(m[1] or 0) + int(m[2]) / int(m[3])),
+                  normalized(text)).casefold()
     return any(value(match[0]) == number and re.match(
         r"(?:\s*(?:[-–—−]|to|or|and)\s*[\d.,]+)?[\s-]*(?:" + "|".join(map(re.escape, sorted(units, key=len, reverse=True)))
         + r")(?![^\W\d_])", text[match.end():]) for match in NUMBER.finditer(text))
@@ -217,6 +218,10 @@ US.update({"fl oz": ("ml", Decimal("29.57353")), "fluid ounces": ("ml", Decimal(
 METRIC = {"kg": {"kg", "kilogram", "kilograms"}, "g": {"g", "gram", "grams"}, "m": {"m", "meter", "meters", "metre", "metres"},
           "cm": {"cm", "centimeters", "centimetres"}, "km": {"km", "kilometers", "kilometres"}, "ml": {"ml", "milliliters"},
           "l": {"l", "liter", "liters", "litre", "litres"}, "kpa": {"kpa"}, "°c": {"°c", "° c", "degrees celsius"}}
+
+
+KIND = {"km": ("length", 1000), "m": ("length", 1), "cm": ("length", Decimal("0.01")), "kg": ("mass", 1000),
+        "g": ("mass", 1), "l": ("volume", 1000), "ml": ("volume", 1)}
 
 
 def metric(pair, claim, text, source):
@@ -237,6 +242,10 @@ def metric(pair, claim, text, source):
         exact, printed = amount * size, {name for name, row in US.items() if row == (wanted, size)}
         # Drinks are printed in plain ounces, pressures in pounds per square inch.
         printed |= {"ml": {"oz", "ounce", "ounces"}, "kpa": {"lb per square inch", "pounds per square inch"}}.get(wanted, set())
+    # Half a mile is 800 m on the page, a foot 30 cm: another unit of the same kind.
+    given = next((name for name, words in METRIC.items() if unit in words), wanted)
+    if given != wanted and KIND.get(given, (0,))[0] == KIND.get(wanted, (1,))[0]:
+        exact, wanted = exact * KIND[wanted][1] / KIND[given][1], given
     step = Decimal(1).scaleb(result.as_tuple().exponent)
     near = exact.quantize(step, rounding=ROUND_HALF_UP) == result or wanted != "°c" and abs(exact - result) <= exact / 50
     tokens = {token for token in claim if token[0] == result and token[1] in METRIC[wanted] | {""}}
