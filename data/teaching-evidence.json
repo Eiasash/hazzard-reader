@@ -501951,12 +501951,6 @@
       "firstSix": "AF is diagnosed by electrocardiogram ECG",
       "sha256": "23800869519e4071b791cb355204db91d3a278809e9331a7ba3adc39e9e70702"
     },
-    "study/77s/sentence/0d32e4624e4020cdd246@0d32e4624e4020cdd2468aee0cdd70c24564d186688d563e9f8b301a720e4f14": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
-      "locator": "PDF p. 39",
-      "firstSix": "Recommendation Table 6 Recommendations for implan",
-      "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
-    },
     "study/77s/sentence/0ee06587d0d15085d680@0ee06587d0d15085d68003592dbc20dceb9178302b660bf0e1e810a20321a633": {
       "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
       "locator": "section: Goals of Therapy With Rhythm Control",
@@ -502466,20 +502460,6 @@
       "locator": "section: Conduction system pacing for atrioventricular block in reduced left ventricular ejection fraction (≤40%)",
       "firstSix": "Current ESC pacing guidelines state based",
       "sha256": "bb0cb59b1de0b91cafbcd9d99b42e8bef77af52b2e8123285aa6b17da8c1c37c"
-    },
-    "study/77s/sentence/93a0f26a0e1f6deafce7@93a0f26a0e1f6deafce73ffc2022de7b21f84bcad6a0a02533a67ba41fb0c45b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1195",
-      "firstSix": "The benefit of PPM is to",
-      "sha256": "41704d45e50aec86e74f2e27693f5fbd9842385be59ed787163a69d0b9098f35",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1194",
-          "firstSix": "Compared with single-chamber ventricular pacing dual-chamber",
-          "sha256": "e9ad2800afeb8cb14f4148023f2c36a8ca42edba9fc4bc726fc402557fe79447"
-        }
-      ]
     },
     "study/77s/sentence/9414e8e58e7007bb9a15@9414e8e58e7007bb9a153edb89d39071e418ca83391435ef8e73e85fe330a193": {
       "source": "Hazzard 8e",
@@ -520530,6 +520510,52 @@
           "sha256": "520dea80d2a3212a3abc6ec83334cccd42762f24484db9af980e24dec141524e"
         }
       ]
+    },
+    "study/77s/sentence/4e48b71d8be063668132@4e48b71d8be0636681320611483a9a6e107c82bc65832254202d5ecdf4be67af": {
+      "source": "Harrison 22e",
+      "locator": "p. 1949",
+      "firstSix": "If thrombus is absent electrical or",
+      "sha256": "e542ddc3c280941f266436a827927409f670e2bc7a846d44c3ab446d8b6ba957",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1949",
+          "firstSix": "One option is to anticoagulate continuously",
+          "sha256": "c31dbd1be66b232fe06fcc026968b1cef3ddeced30f6300f1420936862b0a0bf"
+        }
+      ]
+    },
+    "study/77s/sentence/7c5f21e88c5bb1f879c9@7c5f21e88c5bb1f879c992bf69ed8c22fb0df21891e75288eb5141f767895a71": {
+      "source": "Harrison 22e",
+      "locator": "p. 1949",
+      "firstSix": "One option is to anticoagulate continuously",
+      "sha256": "c31dbd1be66b232fe06fcc026968b1cef3ddeced30f6300f1420936862b0a0bf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1949",
+          "firstSix": "If the duration of AF exceeds",
+          "sha256": "ab161a490ad6094fe4a025eafc5e1b0d0cc36b2af33ab1d0c887f8996038f437"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1949",
+          "firstSix": "A second more frequently used approach",
+          "sha256": "b5a4ab22d8df1c7b50f5e068b2933dfb315ebe3488709b4cec400176057666d2"
+        }
+      ]
+    },
+    "study/77s/sentence/ce21bb6928f1c9b71f50@ce21bb6928f1c9b71f504333dc5269c8f4d9e11733bc43f763762894f7f7c2aa": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "Timing of implantable cardioverter-defibrillator therapy Two",
+      "sha256": "097c112c92bf6b96b3416b5b7e145ef7fea408b8dd93ec044a1eac3aefe18036"
+    },
+    "study/77s/sentence/eb0656259e45edb2e875@eb0656259e45edb2e875b64cce52609234c209387660fd81e032c0bce093eaa3": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "Recommendation Table 6 Recommendations for implan",
+      "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
     }
   },
   "corrections": {

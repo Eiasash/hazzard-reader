@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1082",
+      "date": "2026-12-27",
+      "changes": [
+        "Required articles: the page is rewritten by what you need to decide, with what the exam credited beside what is true today.",
+        "Ten Summaries are rewritten in the order you meet the patient: Frailty, Major Depression, Hip Fractures, Cardiac Arrhythmias, Osteoporosis, Cancer and Aging, Muscle Aging and Sarcopenia, Other Neurodegenerative Disorders, Cognitive Changes, Thyroid Diseases.",
+        "Twelve whole topics are matched, so that the page, the past questions and the practice questions give the same rule: Dementia, Pressure Injuries, Incontinence, Diabetes Mellitus, Falls, Rehabilitation, Major Depression, Frailty, Pain Management, Cognitive Changes, Constipation, Other Neurodegenerative Disorders.",
+        "Major Depression: with tramadol, mirtazapine is now named beside the SSRIs and venlafaxine as a drug to avoid.",
+        "Dementia, the required articles and Israeli law: 90 past questions have a clearer explanation that says why the wrong choice does not fit this patient.",
+        "One practice question on Incontinence has a corrected answer: after a bladder procedure that worked, both tablets are stopped."
+      ]
+    },
+    {
       "version": "v1081",
       "date": "2026-12-26",
       "changes": [
