@@ -409984,20 +409984,6 @@
       "firstSix": "After successful endoscopic hemostasis continuous intravenous",
       "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7"
     },
-    "question/mcq-07260844643f477f7ea9f8b6/option/3@ca0c66bed63e74d4b5c6bdfce6e1df106adbafefa0f6d1a72dcf3bd13cb38081": {
-      "source": "Harrison 22e",
-      "locator": "p. 755",
-      "firstSix": "Two types of secondary leukemia have",
-      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 755",
-          "firstSix": "The other type of acute myeloid",
-          "sha256": "942111fc51ffd73dad79a386d7ccf27bb4b53cdb42178d07555edf9ff5e2d598"
-        }
-      ]
-    },
     "question/mcq-116b6d95fc7148bc9c1ae24b/option/1@2474e77eb11501e71f640657bbeb151991e6ed263c838c953426ebdda048e275": {
       "source": "Harrison 22e",
       "locator": "p. 2714",
@@ -410651,18 +410637,6 @@
       "locator": "p. 1702",
       "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
       "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@6a72e0edb00c534813c135fa9071855ba9724ba225580be508fb38c986d7fb9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@6a7ac3ac4790a01d770323cda0b94f294a4ce6a3bcccce380edb9d9d0cc56ae4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     },
     "question/mcq-d7ff82fae1e71a1c17a2a0fe/opening@cd91cf284e5610ea418c27432cc2fe424fb031f1eb2497411deea568662a3fc6": {
       "source": "Harrison 22e",
@@ -444692,12 +444666,6 @@
       "firstSix": "If 2 doses of rapid-acting insulin",
       "sha256": "25c05f8e164ddd31066b966f05eacbefa3f6a2df498992233118cfc847f5af8c"
     },
-    "study/99s/sentence/8ca12db1dded591d309c@8ca12db1dded591d309cae01203ad2a1598fad2ed41470b8f8ae127e16ee1158": {
-      "source": "Harrison 22e",
-      "locator": "p. 3219",
-      "firstSix": "If the serum sodium is 150",
-      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
-    },
     "study/99s/sentence/561e75dbec388c43c429@561e75dbec388c43c429dd2b6a366ad2fe7669637d756fa120427da7bc4ccbce": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -451843,6 +451811,50 @@
       "locator": "p. 1180",
       "firstSix": "ARNi therapy increases the risk of",
       "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "study/99s/sentence/04ceae98ee9a496c4492@04ceae98ee9a496c4492c46d4cd41ceee77ad57310680d9bc2992eeba6984b34": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
+    },
+    "study/99s/sentence/c002dcc26a5513e35b1e@c002dcc26a5513e35b1e9ef5f7f7ca6d324273eea2ebf815afefa33414c390d2": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
+    },
+    "study/99s/sentence/f91efa953e65f2b76c3a@f91efa953e65f2b76c3aa699de1bf62f829cbaf6ee7e818988adbc4872f34256": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "If the serum sodium is 150",
+      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@ce2cc48f118712f9bc01d738af8d5e37db874f6cdc65f1fe5e0e91f93d12f7aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-07260844643f477f7ea9f8b6/option/3@6721217bf8f8eeaecc075aff94512a17aeba6326362ef369412fd671434631a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 755",
+      "firstSix": "Two types of secondary leukemia have",
+      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 755",
+          "firstSix": "The other type of acute myeloid",
+          "sha256": "a90a158cb0b4334aa9697a8724cd0707bf49aacbaf2c239c6604264c82680612"
+        }
+      ]
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@b2d121b6d0c7c851b1bfb82b70c25ae1b6917acffa571d7acda3dd1d8a5a777d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     }
   },
   "corrections": {
@@ -455107,8 +455119,8 @@
       "change": "55de73ebd9cf7da5b7b1868a653e481933398c06735ef441ee25b3be1ca9056a"
     },
     "question/mcq-07260844643f477f7ea9f8b6": {
-      "issue": "lost-facts-2612/mcq-07260844643f477f7ea9f8b6",
-      "change": "9b16739d37b4bbb722dac42e3563c14409e718e3e7a0313e2a110f10bf9869a9"
+      "issue": "summary2-2612/s99/mcq-07260844643f477f7ea9f8b6",
+      "change": "5fa9802ae41a090e89e81ec902b6216e22e9b9aea013c8018e439d0d420d3864"
     },
     "question/mcq-072729c764414d1d0f52d12b": {
       "issue": "C40",
@@ -473555,8 +473567,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d4b7c6cbda3fa63a7b531e1f": {
-      "issue": "lost-facts-2612/mcq-d4b7c6cbda3fa63a7b531e1f",
-      "change": "51bbf02a2f88a0e7606d58d703280dfe5074ca79d1792c5a98f426a0325dade2"
+      "issue": "summary2-2612/s99/mcq-d4b7c6cbda3fa63a7b531e1f",
+      "change": "66a6188322b8041744eee9fc57997f74bd1d988b99c9afaf2e97a1e6d9d8f4e7"
     },
     "question/mcq-d4e9d290fa4b5a771020595c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -484432,7 +484444,7 @@
     },
     "study/99s": {
       "issue": "summary2-2612/s99/99s",
-      "change": "d19a31d1fce5aab337f8bb42e101fb0d224ea0fae2f9c0534a5f468fb5be6ae3"
+      "change": "b42797fb21ba8da02fd95d87e991191ec34ef845cd78c7c3f34a412b08695eaf"
     },
     "question/mcq-8189ba5dc91eed96d307ed2b": {
       "issue": "retired-twin/mcq-8189ba5dc91eed96d307ed2b",

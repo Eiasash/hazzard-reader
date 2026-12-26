@@ -286358,7 +286358,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Bleomycin can cause pneumonitis and later pulmonary fibrosis. This dose-related lung toxicity can limit treatment.**\n\n**A. נזק לאחר קרינה למוח מופיע לאחר מספר ימים והוא בדרך כלל פרוגרסיבי.** Progressive brain injury after radiation is a delayed complication. Radiation necrosis and white matter injury are important late forms.\n**B. טיפול ב- BLEOMYCIN מעלה סיכון ל- PULMONARY FIBROSIS.** Pulmonary fibrosis is the characteristic late toxicity of bleomycin. Older age, previous lung disease, lung irradiation and high concentrations of inspired oxygen add to the risk.\n**C. נזק מיוקרדיאלי של ADRIAMYCIN מופיע כחודש לאחר הטיפול הראשון ומשתפר עם סיום הכימותרפיה.** Doxorubicin cardiomyopathy relates to cumulative exposure and may persist after treatment. Reversible cardiac dysfunction is more characteristic of trastuzumab.\n**D. הגידול המשני השכיח לאחר טיפול קרינתי הוא ACUTE MYELOID LEUKEMIA.** Common radiation-related second cancers include solid tumors in the treated field. Acute myeloid leukemia follows chemotherapy instead: alkylating agents and topoisomerase inhibitors.\n\nTrap: A dry cough can precede obvious pulmonary fibrosis. Compare gas transfer with the pretreatment measurement instead of waiting for advanced scarring.\n\nReference · Harrison 22e, Ch. 100, pp. 753–756; Harrison 22e, Ch. 95, pp. 725–726.",
+    "explanation": "**Bleomycin can cause pneumonitis and later pulmonary fibrosis. This dose-related lung toxicity can limit treatment.**\n\n**A. נזק לאחר קרינה למוח מופיע לאחר מספר ימים והוא בדרך כלל פרוגרסיבי.** Progressive brain injury after radiation is a delayed complication. Radiation necrosis and white matter injury are important late forms.\n**B. טיפול ב- BLEOMYCIN מעלה סיכון ל- PULMONARY FIBROSIS.** Pulmonary fibrosis is the characteristic late toxicity of bleomycin. Older age, previous lung disease, lung irradiation and high concentrations of inspired oxygen add to the risk.\n**C. נזק מיוקרדיאלי של ADRIAMYCIN מופיע כחודש לאחר הטיפול הראשון ומשתפר עם סיום הכימותרפיה.** Doxorubicin cardiomyopathy relates to cumulative exposure and may persist after treatment. Reversible cardiac dysfunction is more characteristic of trastuzumab.\n**D. הגידול המשני השכיח לאחר טיפול קרינתי הוא ACUTE MYELOID LEUKEMIA.** Common radiation-related second cancers include solid tumors in the treated field. Therapy-related acute myeloid leukemia is linked above all to chemotherapy: alkylating agents and topoisomerase inhibitors.\n\nTrap: A dry cough can precede obvious pulmonary fibrosis. Compare gas transfer with the pretreatment measurement instead of waiting for advanced scarring.\n\nReference · Harrison 22e, Ch. 100, pp. 753–756; Harrison 22e, Ch. 95, pp. 725–726.",
     "optionRationales": [
       [
         {
@@ -286385,7 +286385,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הגידול המשני השכיח לאחר טיפול קרינתי הוא ACUTE MYELOID LEUKEMIA.** Common radiation-related second cancers include solid tumors in the treated field. Acute myeloid leukemia follows chemotherapy instead: alkylating agents and topoisomerase inhibitors."
+          "body": ". הגידול המשני השכיח לאחר טיפול קרינתי הוא ACUTE MYELOID LEUKEMIA.** Common radiation-related second cancers include solid tumors in the treated field. Therapy-related acute myeloid leukemia is linked above all to chemotherapy: alkylating agents and topoisomerase inhibitors."
         }
       ]
     ],
@@ -292495,7 +292495,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**MRSA in urine can reflect spread through the bloodstream from another infection. This matters particularly without an indwelling catheter.**\n\n**A. בנשים עצמאיות עם בקטריאוריה אסימפטומטית תהיה ברוב המקרים צמיחה מעורבת.** Mixed growth in a voided sample often reflects contamination unless specific risk factors are present.\n**B. בקשישים במוסדות הגורם השכיח ביותר לזיהום בדרכי השתן הוא Enterococcus.** Escherichia coli remains more common than Enterococcus in cultures from long-term care residents.\n**C. זיהום בדרכי השתן על ידי methicillin-resistant S aureus (MRSA) יכול להיות משני לבקטרמיה ממקור אחר.** Consider bacteremia from outside the urinary tract before assuming that the organism ascended from the bladder.\n**D. בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters, but it is found in only 10% to 25% of residents with bacteriuria. So most are not polymicrobial.\n\nTrap: With a chronic catheter, even bacteria plus white cells in urine do not reliably separate colonization from symptomatic infection.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1707; Hazzard 8e, p. 1672; Harrison 22e, p. 1092.",
+    "explanation": "**MRSA in urine can reflect spread through the bloodstream from another infection. This matters particularly without an indwelling catheter.**\n\n**A. בנשים עצמאיות עם בקטריאוריה אסימפטומטית תהיה ברוב המקרים צמיחה מעורבת.** Mixed growth in a voided sample often reflects contamination unless specific risk factors are present.\n**B. בקשישים במוסדות הגורם השכיח ביותר לזיהום בדרכי השתן הוא Enterococcus.** Escherichia coli remains more common than Enterococcus in cultures from long-term care residents.\n**C. זיהום בדרכי השתן על ידי methicillin-resistant S aureus (MRSA) יכול להיות משני לבקטרמיה ממקור אחר.** Consider bacteremia from outside the urinary tract before assuming that the organism ascended from the bladder.\n**D. בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. The 10% to 25% in Hazzard counts all residents with bacteriuria, so it does not say how many infections in catheter users are mixed.\n\nTrap: With a chronic catheter, even bacteria plus white cells in urine do not reliably separate colonization from symptomatic infection.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1707; Hazzard 8e, p. 1672; Harrison 22e, p. 1092.",
     "optionRationales": [
       [
         {
@@ -292522,7 +292522,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters, but it is found in only 10% to 25% of residents with bacteriuria. So most are not polymicrobial."
+          "body": ". בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. The 10% to 25% in Hazzard counts all residents with bacteriuria, so it does not say how many infections in catheter users are mixed."
         }
       ]
     ],
