@@ -156,10 +156,10 @@ _INSPECT = r"""([view, retiredLabels]) => {
   const sameRow = els => els.length && els.every(e => visible(e) &&
       Math.abs(e.getBoundingClientRect().top - els[0].getBoundingClientRect().top) <= 1);
   const text = e => e.textContent.trim();
-  // Every question list has the same head: four choices on one row and one Filter line.
+  // Every question list has the same head: All, Not answered and Weak on one row, and one Filter line.
   const listHead = root => {
     const modes = all(root + ' [data-mode]').filter(visible);
-    return modes.map(e => e.dataset.mode).join() === 'all,unanswered,wrong,saved' && sameRow(modes) &&
+    return ['all,unanswered,weak','all,unanswered,wrong,saved'].includes(modes.map(e => e.dataset.mode).join()) && sameRow(modes) &&
       modes.filter(e => e.ariaPressed === 'true').length === 1 &&
       all(root + ' .directory-filter-trigger').filter(visible).length === 1;
   };
@@ -199,7 +199,7 @@ _INSPECT = r"""([view, retiredLabels]) => {
   }
   if (view === 'Progress' && !split) {
     check(all('#questions').length === 1 && !all('#weak-spots,#saved,#stats-weak').length && listHead('#questions'),
-          'ROUTES one questions panel with All, Not answered, Wrong, Saved and one Filter line in Progress');
+          'ROUTES one questions panel with All, Not answered, Weak and one Filter line in Progress');
     if (!separate) {
       const parts = all('#statsViewport :is(#stats-overview,#questions,#stats-reading)');
       check(parts.map(e => e.id).join() === 'stats-overview,questions,stats-reading',
@@ -297,7 +297,7 @@ _INSPECT = r"""([view, retiredLabels]) => {
         check(all(sheet + '[open] ' + selector).some(visible), 'ROUTES missing bank filter ' + selector);
       }
     } else {
-      check(listHead(root), 'ROUTES All, Not answered, Wrong, Saved and one Filter line above the list');
+      check(listHead(root), 'ROUTES All, Not answered, Weak and one Filter line above the list');
       check(all(root + ' .directory-start').filter(visible).length === 1, 'ROUTES one Start questions link');
     }
     if (view === 'Directory') {
@@ -350,7 +350,8 @@ def _views(page, size):
     if not page.evaluate("""card => HazzardRelease.version === 'v781' ||
             card === document.querySelector('#statsViewport .home-progress-card')""", shared):
         faults.append(f"ROUTES Home and Progress must reuse the same score card ({size})")
-    visit("Saved", "?chapter=bank#changed", "#questions [data-filter-list=saved][aria-pressed=true]")
+    visit("Saved", "?chapter=bank#changed",
+          "#questions :is(.directory-filter-trigger[data-saved],.question-modes [data-filter-list=saved][aria-pressed=true])")
     if page.evaluate("location.hash") != "#saved":
         faults.append("ROUTES legacy changed route must resolve to Saved")
     visit("Chapters", "?tab=chapters", "#chapterRows .chapter-name")
