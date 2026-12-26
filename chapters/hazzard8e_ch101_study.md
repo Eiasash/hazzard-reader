@@ -106,7 +106,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg.
 
-**Already on rituximab.** Give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
+**On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
 
 **A dirty wound after rituximab.** Within 24 weeks give tetanus immunoglobulin. Later, a [booster](?chapter=16s&focus=full) if the last was 5 or more years ago<span class="study-source-link"> (CDC, 2026)</span>.
 

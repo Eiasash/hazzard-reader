@@ -521155,12 +521155,6 @@
       "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
       "sha256": "aa656d1fb70daeb00f6a1d4f6a99a55c66771a5ae896b84c8f4e12004d692b96"
     },
-    "study/101s/sentence/eae8df8056de2ad4599a@eae8df8056de2ad4599a5c9b018abecbee886270bd439de1cf656325e32f32c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1621",
-      "firstSix": "Patients with LOL may be more",
-      "sha256": "d1f88f819667eef3c14999e5be6fa7e081a949fbd89b65300011e8107ec81d59"
-    },
     "study/101s/sentence/3d69bc617ec6109dbf6d@3d69bc617ec6109dbf6daecda7ad0ba831dc2ef3247ebada3a76ca8bf7463b68": {
       "source": "Hazzard 8e",
       "locator": "p. 1616",
@@ -523143,12 +523137,6 @@
       "firstSix": "Epidemiology Depending on the definition and",
       "sha256": "b91100d4efd0812c2de57763a0fe27e2b5af3b97314d47781447fc813ff89839"
     },
-    "study/101s/sentence/fe3fa5ed24477d35797c@fe3fa5ed24477d35797cbccbc7af2c1a27ea982f01b3a41e7aaf766ae7c3fd18": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1621",
-      "firstSix": "Patients with LOL may be more",
-      "sha256": "d1f88f819667eef3c14999e5be6fa7e081a949fbd89b65300011e8107ec81d59"
-    },
     "study/101s/sentence/99fe02146e9210be913e@99fe02146e9210be913e8c2a627209f3b1b514c81f9824346621dd4f1ffc4e3a": {
       "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
       "locator": "section: RESULTS",
@@ -523178,20 +523166,6 @@
           "locator": "p. 2851",
           "firstSix": "Abatacept has been shown in clinical",
           "sha256": "13eb392de54a07581ae5dfab29ba2935af84d8765a1075573fb616dc9c166a8f"
-        }
-      ]
-    },
-    "study/101s/sentence/8e3d17c07da09846fb54@8e3d17c07da09846fb54426baf8d8c7c04da6ec9c18841a84a462969830fe169": {
-      "source": "basic/2024-05/key_after_appeal.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "112ב ד",
-      "sha256": "15a1b3495777e409bba84f3b98b2fe40da4b043535b8e6982b94d3c30f46dd6a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1608",
-          "firstSix": "Anti-CCP antibodies are as sensitive 70",
-          "sha256": "d252020c17c64ee7a0cdb5ecfb81ead3b69da2fc718d4e0785e8306d3efb1596"
         }
       ]
     },
@@ -523282,6 +523256,44 @@
           "sha256": "af7d9531527da5392038b6ebd24e58631345d9b1efda252594bf3125003f36ef"
         }
       ]
+    },
+    "study/101s/sentence/53041f74cbcefbfe7fcc@53041f74cbcefbfe7fcc9e13e287b82645af5d821ec89536571fd6f62c4bccab": {
+      "source": "basic/2024-05/key_after_appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "112ב ד",
+      "sha256": "15a1b3495777e409bba84f3b98b2fe40da4b043535b8e6982b94d3c30f46dd6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1608",
+          "firstSix": "Anti-CCP antibodies are as sensitive 70",
+          "sha256": "d252020c17c64ee7a0cdb5ecfb81ead3b69da2fc718d4e0785e8306d3efb1596"
+        }
+      ]
+    },
+    "study/101s/sentence/adbba979e643864f0e39@adbba979e643864f0e396ce4c1e5d0d9f5251ede9eaa9e5518286ffaf7f439a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1621",
+      "firstSix": "Patients with LOL may be more",
+      "sha256": "d1f88f819667eef3c14999e5be6fa7e081a949fbd89b65300011e8107ec81d59"
+    },
+    "study/101s/sentence/7525093768be0a6f663d@7525093768be0a6f663d944eba379639b89a6d0daed331d0b23b0a67a8d59e06": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Rituximab",
+      "firstSix": "For patients with RMD receiving rituximab",
+      "sha256": "404e3882a7fd2b0bca439a6467844c03cb3694fc4be83fae82aaa6c55b645535"
+    },
+    "study/101s/sentence/b35ea30b6c06f4fdfa7d@b35ea30b6c06f4fdfa7d1962e95cb719811a87585379429e7724c79d7b2b35c8": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Rituximab",
+      "firstSix": "For patients with RMD receiving rituximab",
+      "sha256": "7de46f780d2bc06fb712fd1bbc056ebc82c59a1c94015e7c2f962ef01bc75434"
+    },
+    "study/101s/sentence/8e4d039265b90845066e@8e4d039265b90845066ea1054d2ac25eec1014297a6877df659aeba8b02847e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1621",
+      "firstSix": "Intravenous pulse methylprednisolone in doses of",
+      "sha256": "75b75eb4a66cbf237ac890bfefc4abd97de181676d87d10f265e90ec59983e06"
     }
   },
   "corrections": {
