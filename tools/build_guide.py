@@ -263,11 +263,11 @@ def steps(page, url):
            (38,HEIGHT), [marked])
 
     go('?tab=chapters')
-    page.locator('#chapterSearch').fill('Falls')
+    page.locator('#chapterSearch').fill('הזיות פרקינסון')
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const status=document.querySelector('#chapterSearchStatus');return status.textContent.includes('matches')&&!status.textContent.includes('Searching')}")
     yield ('Search',
-           'In Chapters, type a chapter, a word or an abbreviation such as Falls or CAM. The brand of a medicine works too, such as Elatrol or Clexane. Tap a result to open the passage.',
+           'In Chapters, search in Hebrew or English. Try a symptom with a condition, such as hallucinations in Parkinson disease. You can also use CAM or a medicine brand such as Clexane. Tap a result to open the passage.',
            420, [control('#chapterSearch')])
 
     go('?practice=1')
