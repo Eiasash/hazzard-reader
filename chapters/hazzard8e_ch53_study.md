@@ -2,40 +2,346 @@
 
 # Hip Fractures
 
-Hip fracture management begins by matching surgical repair to fracture location, displacement, and femoral-head blood supply. Rapid preoperative stabilization, **orthogeriatric comanagement**, and early mobilization then limit postoperative delirium, immobility complications, and mortality. Over the following year, structured rehabilitation and secondary fracture prevention aim to restore function.
+Where the bone broke and whether it is **displaced** decide the operation, together with the patient's health, mind and walking. Operate early, and get him out of bed by the day after surgery. Care shared with a geriatrician goes with fewer deaths. Treat the bone, to prevent the next fracture.
 
-## Epidemiology and prognosis
+## The film is normal but the hip hurts: is it broken
 
-### Global burden and risk factors
+A hip fracture typically follows a fall onto the affected hip. Classically the leg is painful, short and turned outward, and most patients cannot stand on it. With a nondisplaced fracture the patient may still walk, with pain. Walking does not exclude a hip fracture.
 
-Hip fractures present a major global burden, rising from 1.7 million cases each year. Annual cases will likely surpass 6 million by mid-century.
+If gently rolling the leg hurts after trauma, start with a plain film. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
 
-Incidence rises exponentially with age in both sexes, averaging 82 years at presentation. Most patients are women, yet 25% to 30% of fractures occur in men.
+Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement. For a nondisplaced neck fracture, fixation is preferred.
 
-Two prominent risk factors underlie hip fracture: **osteoporosis** with weak bone quality and propensity to fall. Medical, psychosocial, and environmental factors all contribute to fall propensity.
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; NICE CG124 hip fracture guideline, 2023</p>
 
-![Figure 53-1: Age-specific hip fracture incidence per 1,000 person-years rises steeply in women and men (p. 794)](hazzard8e_ch53_figure-53-1_p794.webp)
+## Where is the break, and which operation
 
-### Mortality and excess multi-organ risk
+About half of hip fractures are in the femoral neck, inside the capsule. The other half are outside it. On the film before surgery:
 
-First-year mortality is high and twice as deadly in men as in women. About 18% of women and **36% of men** die within year 1. Overall mortality across both sexes reaches 20% to 25% at 1 year.
+- **Neck, very little gap:** not displaced
+- **Neck, wider gap:** displaced
+- **Between the trochanters:** intertrochanteric. A large posteromedial fragment makes it unstable.
+- **Within 5 cm below the lesser trochanter:** subtrochanteric, less common
 
-Deaths peak in the first few months among patients in poorest health, approaching 10% at 1 month. Compared with similarly impaired peers, hip fracture adds nine extra deaths per 100 women over 4 years. This excess risk persists even among the healthiest women.
+Intertrochanteric fracture patients are typically older with more comorbidities than femoral-neck patients.
 
-Excess deaths span multiple organ systems rather than surgical injury alone. Heart disease, cerebrovascular disease, and chronic obstructive pulmonary disease (COPD) deaths climb in both sexes. In one study, men also faced markedly higher deaths from septicemia and pneumonia during the first 2 years.
+The main arteries of the femoral head come from the **medial circumflex femoral artery** and run along the neck. A displaced neck fracture is more likely to tear them. Then the bone may not unite, or the head may die (osteonecrosis).
 
-**Mortality and functional outcomes after hip fracture**
+Between the trochanters the blood supply is plentiful, so both are less common and the bone can heal well after fixation.
 
-| Postfracture outcome | Rate or excess risk | Clinical scope |
+In trials, after fixation of a displaced neck from age 65, 10.0% to 48.8% needed another operation. Replacement, total or partial, brought fewer repeat operations but more infections.
+
+**The break, the operation, the film afterwards**
+
+| Where it broke | What is done | The film afterwards |
 |---|---|---|
-| Heart disease deaths | 4× higher | Both sexes vs. nonfracture peers |
-| Cerebrovascular & COPD deaths | 3× higher | Both sexes vs. nonfracture peers |
-| 1-year community survivors | 11% bedridden, 16% long-term care | 80% require a walking aid |
-| Postoperative reoperation | 10.0% to 48.8% | Internal fixation of displaced femoral-neck fractures (trial range). Arthroplasty lowers reoperation risk in age ≥65 yr (RR 0.23) |
+| **Femoral neck, not displaced** | Garden I or II, also when impacted: several screws or a sliding hip screw.<br>At the base of the neck, or for a vertical line: the sliding hip screw. | Several screws, or one large screw with a side plate |
+| **Femoral neck, displaced** | Garden III or IV, over age 60: usually **replacement**, with a cemented stem<span class="study-source-link"> (AAOS, 2021)</span>.<br>At 60 or younger: usually fixation. | A metal head and stem |
+| **Between the trochanters, stable** | The **sliding hip screw** is more cost-effective. A nail gives similar function and is accepted too<span class="study-source-link"> (AAOS, 2021)</span>. | One large screw with a side plate, or a nail |
+| **Between the trochanters, unstable** | **Nail**, also for a reverse oblique line. In some trials patients walked better than with a sliding hip screw. | A nail in the shaft, with a screw into the head |
+| **Below the lesser trochanter** | **Nail**. Nonunion and repeat operations are fewer than with plates and screws. Deaths and function at 1 year are similar. | The same nail and screw |
 
-### Predictors of poor survival
+### Reading the film
 
-Six nonmodifiable traits predict higher short- and intermediate-term mortality. Identify these baseline risk factors early on admission:
+After the operation, a displaced neck (inside the capsule) usually shows a metal head and stem.
+
+A break between the trochanters usually shows a large screw into his own head, with a side plate or a nail of any length. Other breaks can show this too.
+
+**Total or partial replacement**
+
+| Compare | Total (adds a cup) | Partial (hemiarthroplasty) |
+|---|---|---|
+| **For whom** | Healthy, no cognitive impairment, walks independently.<br>NICE (2023) adds: walked outdoors with no more than a stick, and expected to stay independent **beyond 2 years**. | Cognitive impairment or limited walking |
+| **Dislocation** | 9% | 3% |
+
+**Exam:** Total replacement gives better hip function than partial, without more repeat operations<span class="study-source-link"> (NEJM, 2017)</span>.
+
+**Now:** Over 24 months the gain was too small to matter to the patient<span class="study-source-link"> (HEALTH, 2019)</span>.
+
+### Weight bearing and precautions
+
+These repairs allow immediate weight bearing as tolerated, unless the surgeon limits it for an unstable fracture.
+
+After a replacement, precautions against dislocation may be needed (<a href="?chapter=55s&amp;focus=full">Rehabilitation</a>), but not after a nail and screw between the trochanters<span class="study-source-link"> (Ham's 8e, pp. 140–141)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=55#p832">Ch. 55 p. 832</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; AAOS hip fracture guideline 2021; NICE CG124 hip fracture guideline, 2023; <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a>; Ham's 8e, p. 141</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d59bcda0cc381a35cc3134db,mcq-78b3359272a717f584c23b2c,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-75d3bab7b0cbdfbc7293b06a">Asked 5x · 2024, 2023, 2021, 2020</a></p>
+
+## Operate or not, and how soon
+
+Most hip fracture patients undergo surgery to restore anatomic alignment and preserve walking. Surgery may be left out in these situations:
+
+- Unable to walk before the fall
+- Advanced dementia with contractures
+- Minimal fracture pain
+- Very high operative risk
+- Very short life expectancy
+
+A patient who walked with a walker before injury still warrants surgery. **Exam:** at 87, with heart disease and a displaced neck fracture, conservative care was a wrong choice.
+
+### When there is no surgery
+
+Get him out of bed all the same. In a retrospective study, 73% died within 30 days on bed rest without surgery, 3.8 times the risk with early mobilization<span class="study-source-link"> (NEJM, 2017)</span>.
+
+For pain, follow NICE's steps for patients awaiting surgery: paracetamol every 6 hours unless contraindicated, an opioid if that is not enough, then consider a nerve block<span class="study-source-link"> (NICE CG124, 2023)</span>.
+
+The geriatrician can lead the talk about the choices and refer to palliative care.
+
+### How soon
+
+<span id="hip-timing"></span>**Exam:** Operate **within 48 hours of the fracture**. Surgery within 24 hours of admission was associated with lower mortality, in observational studies. Sicker patients waited longer, so timing alone may not explain it.
+
+**Now:** Operate on the day of admission or the day after<span class="study-source-link"> (NICE CG124, 2023)</span>. Surgery about 6 hours after the diagnosis, against about 24, did not lower deaths or major complications<span class="study-source-link"> (HIP ATTACK, 2020)</span>.
+
+Do not use traction routinely before surgery, and give tranexamic acid to reduce blood loss and transfusion<span class="study-source-link"> (AAOS, 2021)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; NICE CG124 hip fracture guideline, 2023; HIP ATTACK, <em>Lancet</em> 2020; AAOS hip fracture guideline 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5b0c5d8693a2a6b69ff477c9,mcq-85ecd5f34b95bd4208559b25">Asked 2x · 2022, 2020</a></p>
+
+## Before the operation: what to put right, the block, the anesthesia
+
+Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. Comprehensive geriatric assessment also reduces discharge to a higher level of care<span class="study-source-link"> (Cochrane, 2018)</span>.
+
+Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>.
+
+**What to put right first, and what to leave alone**
+
+| The patient has | What you do |
+|---|---|
+| **Fast atrial fibrillation**, stable, no symptoms | Slow it to between 80 and 110 a minute. |
+| **Another illness you can correct** | <a href="?chapter=27s&amp;focus=full">Treat it at once</a>, so surgery is not delayed, for example:<br>uncontrolled heart failure<br>lack of fluid, electrolytes<br>uncontrolled diabetes<br>anticoagulation<br>acute chest infection |
+| **Bacteria in the urine**, no symptoms | <a href="?chapter=106s&amp;focus=full">Do not treat</a>. |
+| **Hemoglobin of 8 g/dL or more**, no symptoms | You need not transfuse. |
+
+Learn how he walked and thought before the fracture, what he values and which drugs he takes.
+
+### The block and the anesthesia
+
+A nerve block before surgery lowers the pain, and may make a catheter unnecessary. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
+
+General and spinal anesthesia do not differ in deaths or in delirium<span class="study-source-link"> (REGAIN, 2021; RAGA, 2022)</span>. Regional techniques are linked to less opioid use.
+
+Before a spinal or epidural, <a href="?chapter=28s&amp;focus=full">apixaban</a> taken for atrial fibrillation, also 2.5 mg twice a day, is stopped for **at least 72 hours**<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>. General anesthesia avoids that wait. Experts find surgery reasonable within 36 hours of the last dose, and general anesthesia too if the eGFR is above 60<span class="study-source-link"> (expert consensus, 2024)</span>. The exam question was cancelled: all answers were accepted.
+
+### Delirium
+
+Delirium develops in up to **60%** of patients after hip fracture repair. It goes with more deaths in the next year and a poorer recovery. Most at risk are patients with dementia or heart failure, and those from a nursing home (<a href="?chapter=58s&amp;focus=full">other risk factors</a>).
+
+Proactive geriatric consultation cuts overall delirium by one-third and halved severe delirium in one randomized trial. It sees to:
+
+- enough pain relief, and no unnecessary drugs
+- oxygen and fluids
+- bowel, bladder and food
+- getting out of bed
+
+Give him his glasses and hearing aids. Prepare him and the family early: delirium frightens the unprepared.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard pp. 795–797</a>, <a href="?chapter=28#p388">Ch. 28 p. 388</a>, <a href="?chapter=58#p887">Ch. 58 p. 887</a>, <a href="?chapter=77#p1201">Ch. 77 p. 1201</a>, <a href="?chapter=106#p1703">Ch. 106 p. 1703</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; Eamer, Cochrane 2018; NICE CG124 hip fracture guideline, 2023; AABB red cell transfusion guideline, 2023; REGAIN, <em>N Engl J Med</em> 2021; RAGA, <em>JAMA</em> 2022; ASRA, fifth edition, 2026; international consensus on hip fracture and direct oral anticoagulants, <em>Anaesthesia</em> 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-863c990591ff2eedbfe5e922">Asked 2x · 2025, 2021</a></p>
+
+## The first days: out of bed, catheter out, pain, clots
+
+- **Out of bed.** Mobilize patients on the day of surgery if possible and certainly by **postoperative day 1**. It lowers the risk of complications such as delirium, constipation, pneumonia, clots and pressure ulcers.
+- **Catheter.** Remove any indwelling urinary catheter the morning after surgery.
+- **Pain.** After a block, intravenous drugs are often not needed. Aim at steady relief with little sedation. Plan ahead for pain that comes with therapy, for example with an extra dose **before the session**.
+- **Bowel.** Start a proactive bowel regimen: a regular laxative, not one on request. Opioids and lying still both cause constipation.
+- **Lungs.** Give deep breathing exercises. Lung complications are among the most lethal.
+- **Skin.** Look at it every day, in rehabilitation too. **Exam:** about 5% have an ulcer of stage II or more within 21 days of the fracture. In a cohort examined every second day, 36.1% had a new one by day 32. The rate was highest in the acute hospital, also on readmission.
+
+### Preventing clots
+
+Continue for **21 to 31 days after the operation**, not for the whole rehabilitation and not until he walks freely.
+
+Use drugs, physical means or both. If the risk of a clot outweighs the risk of bleeding, start low-molecular-weight heparin 6 to 12 hours after surgery. Fondaparinux from 6 hours is the other choice, if the bleeding risk is low<span class="study-source-link"> (NICE, 2018)</span>.
+
+### Transfusion
+
+**Hazzard:** After major surgery, transfuse for symptoms and possibly below 7 g/dL<span class="study-source-link"> (<a href="?chapter=27#p380">Ch. 27</a>)</span>.
+
+**Now:** After hip fracture surgery, guidelines suggest no transfusion above 8 g/dL without symptoms<span class="study-source-link"> (AAOS, 2021; AABB, 2023)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797</a>, <a href="?chapter=53#p801">801</a>, <a href="?chapter=27#p380">Ch. 27 p. 380</a>, <a href="?chapter=46#p685">Ch. 46 p. 685</a>, <a href="?chapter=69#p1075">Ch. 69 p. 1075</a>; Baumgarten, <em>J Am Geriatr Soc</em> 2009; NICE NG89 2018; AAOS hip fracture guideline 2021; AABB red cell transfusion guideline, 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a6c338a57828b765465f7cbf">Asked 1x · 2024</a></p>
+
+## He gets worse after the operation: what is it
+
+**The sign and its cause**
+
+| What you see | Think of | What you do |
+|---|---|---|
+| **New confusion, even slight** | Pulmonary embolism, urinary tract infection or pneumonia, for example | Look for the cause. |
+| **Breathless, with a new third heart sound** | <a href="?chapter=76s&amp;focus=full">Heart failure</a>. This sound is highly specific in old age. | Treat it. It often gets worse after discharge, so watch for it in rehabilitation. |
+| **Pain above the pubis, small voids** | Urinary retention, after the catheter is out | Scan the bladder after he voids. Drain with a single catheter from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (expert panel, 2024)</span>. If that drains under 500 mL, no indwelling catheter. Opioids can cause retention.<br><a href="?chapter=47s&amp;focus=full#pvr-purpose">Other residual limits</a> |
+| **One leg swollen and tender** | <a href="?chapter=96s&amp;focus=full">Deep vein thrombosis</a> | If a clot is likely, do an ultrasound. If it is normal but the D-dimer is raised, repeat it in a week. |
+| **Weak legs, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. |
+| **Groin or buttock pain, months later** | Osteonecrosis, after a fixed femoral neck fracture | X-ray: has the femoral head collapsed? |
+
+Over 75% had at least four chronic conditions before the fracture; keep managing them. Follow weight, nutrition, mood and cognition.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=53#p797">797</a>, <a href="?chapter=53#p801">801</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>, <a href="?chapter=76#p1173">Ch. 76 p. 1173</a>, <a href="?chapter=76#p1176">1176</a>, <a href="?chapter=96#p1518">Ch. 96 p. 1518</a>; Chrouser et al., urinary retention and catheterization algorithm, 2024; Lovenox (enoxaparin) label (FDA), 2026; AAOS OrthoInfo, osteonecrosis of the hip, 2022</p>
+
+## Will he walk again, and what comes back when
+
+### Death and walking
+
+About 18% of women and **36% of men** die within the first year. Together, it is 20% to 25%. Nearly 10% die within a month of the operation.
+
+**Exam:** **up to 50%** of previously independent adults need a cane or a walker at 1 year.
+
+A review article counts more, among those who lived in the community before the fracture: at 1 year 80% use a walking aid, 11% are bedridden and 16% are in long-term care<span class="study-source-link"> (Bhandari and Swiontkowski, 2017)</span>.
+
+Of those who managed alone before, 40% need help or equipment a year later to walk across a small room, 66% to use the toilet and 90% to climb five stairs.
+
+Tell the patient and the family that the legs will probably improve much in the first few months, but many patients do not get back to what they could do before. Over the age of 85 rehabilitation takes longer, the legs recover less well, and long-term care and lasting pain are more likely.
+
+### The timetable
+
+- **About 4 months:** Depressive symptoms, upper-extremity activities, and cognition reach maximal recovery.
+- **About 9 months:** Balance and gait reach their plateau.
+- **About a year:** Social function, leg activities such as climbing stairs, and instrumental tasks recover.
+
+Most patients level off by 6 months, but many go on gaining after that.
+
+When recovery lags behind this sequence, look for what may be slowing it, such as:
+
+- Persistent delirium
+- Depression
+- Polypharmacy
+- Vitamin D or nutritional deficiency
+- Social isolation
+
+### Depression
+
+**Exam:** depression slows rehabilitation. Patients with even brief depressive symptoms tend to recover less well than those with none.
+
+Depressive symptoms and cognitive problems often clear within 2 months with limited help. But depressive symptoms may be felt in hospital and for up to 6 months. **Exam:** depression is expected to improve within about half a year.
+
+Suspect depression, and not delirium, when he drops therapy and no longer enjoys what he used to like, but his attention is clear.
+
+Treat it also when it began as a reaction to the fracture: treating mild depression often helps avoid lingering anxiety or depression. An <a href="?chapter=65s&amp;focus=full">antidepressant</a> is for major depression, and shows no benefit in minor depression.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a>, <a href="?chapter=53#p799">799–802</a>, <a href="?chapter=51#p760">Ch. 51 p. 760</a>, <a href="?chapter=58#p880">Ch. 58 p. 880</a>, <a href="?chapter=65#p1007">Ch. 65 p. 1007</a>, <a href="?chapter=65#p1015">1015</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-72e468cf141dda15964157c9,mcq-6c76daed1c0fae0916954643,mcq-aef3c629ece2ab30b9a741de">Asked 3x · 2024, 2022, 2020</a></p>
+
+## Where does he go from here: home or rehabilitation
+
+The whole team decides before discharge, with the social worker and the therapists. Home and social support count as much as diagnoses and earlier function. Social support often decides how long he stays in rehabilitation.
+
+**Which patient goes where**
+
+| The patient | What else must be true | Where he goes |
+|---|---|---|
+| **Functions very well** | Capable family, good social support | Home, if possible |
+| **Complex needs, good endurance** | Can do at least 3 hours of therapy a day, in at least two disciplines | Inpatient acute rehabilitation |
+| **Cannot do 3 hours a day** | Less complex needs, would benefit from rehabilitation, cannot go home | Subacute unit, with less intense therapy |
+| **Cannot leave the house** | Would benefit from rehabilitation, has enough caregiver support, needs no heavy equipment | Home, and the therapists come to him |
+| **Can travel to a clinic** | Less complex needs | Outpatient clinic |
+| **Lives in a nursing home** | Stable, able to take part, transfers and walks short distances, can still gain | Rehabilitation too: consider early return to the residence, with the fracture team still involved<span class="study-source-link"> (NICE CG124, 1.8.4 and 1.8.6)</span> |
+
+These settings and the 3 hours are the book's. It asks for both a loss of function and the ability to take part. These patients may not qualify for standard rehabilitation and may need another approach:
+
+- severe cognitive impairment or unresolved delirium that interferes with taking part
+- severe disability before the fracture, for example bedbound
+- terminal illness
+
+**In Israel**, earlier limits do not exclude a patient who the doctor judges can regain his earlier function or improve significantly. Cognitive decline does not exclude one who can cooperate enough<span class="study-source-link"> (circular 4/2009, section 5.2)</span>. The rest is in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>.
+
+By the same circular, a temporary order not to bear weight is no reason to withhold the referral. He goes to an inpatient ward, unless he or his proxy agreed to rehabilitation in the community and its services give the best answer<span class="study-source-link"> (sections 5.3 and 7.5)</span>.
+
+The circular also sets inpatient orthopedic rehabilitation at 14 days or more. A shorter stay needs a reason in the record and the discharge letter, based on a full functional assessment<span class="study-source-link"> (section 9.2)</span>.
+
+### Bedroom and toilet upstairs
+
+If he lived independently with the bedroom and toilet upstairs, one of **four arrangements** must be ready before he goes home:
+
+- **Stairs:** he climbs a full flight independently and safely.
+- **One floor:** the home is rearranged for life on the ground floor, where he transfers and walks short distances on the level, independently and safely.
+- **Caregiver:** a responsible person helps with daily tasks.
+- **Family:** he stays with a relative on one floor.
+
+An occupational or physical therapist assesses the home. Family caregivers are usually unpaid and may have to take time off work, so prepare them for what he will need.
+
+### The transfer
+
+A transfer can bring medical errors. The receiving doctor may rarely see him and may not know his history. So just before the transfer write a detailed note: the illnesses you manage and the plan of care.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p798">Hazzard p. 798</a>, <a href="?chapter=53#p800">800–801</a>; NICE CG124 hip fracture guideline, 2023; <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a></p>
+
+## Reading the FIM sheet
+
+The Functional Independence Measure (FIM) shows how much help he needs. It has 18 items, 13 motor and 5 cognitive, each scored 1 to 7. When his function differs by place or time of day, the lowest score is recorded.
+
+**Exam:** a man with dementia scored 6 for walking and 2 for problem solving. The answer: he **needs supervision**, because of the gap between his motor and cognitive ability. At 2 he needs direction more than half the time, even for simple daily activities.
+
+Two traps:
+
+- **Exam:** calling him a nursing patient by the total was a wrong choice.
+- A low cognitive score does not by itself decide whether rehabilitation goes on.
+
+**What the score of an item means**
+
+| Score | How much he does | In words |
+|---|---|---|
+| **7** | All of it, alone | Complete independence: safely, in reasonable time, without a device |
+| **6** | All of it, alone | Modified independence: with a device, extra time or a safety concern |
+| **5** | Nobody touches him | Supervision or setup: someone stands by, cues him or sets up what he needs |
+| **4** | 75% or more | Minimal assistance: no more than touching |
+| **3** | 50% to 74% | Moderate assistance: more than touching |
+| **2** | 25% to 49% | Maximal assistance |
+| **1** | Under 25% | Total assistance, also whenever two helpers are needed |
+
+Consider writing the distance he walks beside the score, because the FIM does not show everything he can do. Its other rules and the Barthel Index are in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>.
+
+<p class="section-sources">Sources: Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>); FIM training manual (IRF-PAI) 2012, pp. III-3, III-5–6, III-9, III-53; <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d77dd3b1ab1dbb492058f5df">Asked 1x · 2021</a></p>
+
+## So that it does not break again
+
+### The bone drug
+
+After a hip fracture consider an osteoporosis drug in women and men alike.
+
+Vitamin D deficiency is very common. Check the level in hospital if it was not measured recently, and **replete vitamin D** before starting a bisphosphonate.
+
+**Zoledronic acid** 5 mg is given into a vein once a year. In its trial it was started within 90 days of the repair, with vitamin D and calcium. Against placebo, new fractures fell by 35% and deaths by 28%<span class="study-source-link"> (Lyles et al., 2007)</span>.
+
+Before each infusion correct dehydration and low calcium. Do not give it when creatinine clearance is **below 35 mL/min** or in acute renal impairment<span class="study-source-link"> (Reclast label)</span>.
+
+Starting a bisphosphonate early has not been shown to harm the healing of the fracture or to raise mortality.
+
+A previous hip fracture, also an intertrochanteric one, is a reason to continue an oral bisphosphonate for at least 10 years<span class="study-source-link"> (NOGG, 2024)</span>. Another guide considers up to 10 years by mouth, if the risk stays high (<a href="?chapter=51s&amp;focus=full">Osteoporosis</a>).
+
+### Loss of bone and muscle
+
+Older women lose nearly 3% of total hip bone mineral density (BMD) in year 1. Loss at the contralateral femoral neck exceeds 4.5%, versus 0.5% in matched peers. In men too the other hip loses bone faster.
+
+In the first 2 months, the average woman loses **3% to 6%** of muscle mass. She also gains 3% to 4% fat mass during year 1. Pain and drugs, among other things, take away the appetite.
+
+### Falls and exercise
+
+Take a careful history of both the fracture fall and prior falls. Correct what can be corrected before he goes home.
+
+Multidisciplinary fall-risk assessment with targeted interventions can reduce <a href="?chapter=43s&amp;focus=full">falls</a> in patients at risk of falling again. Check:
+
+- the home
+- the drugs
+- vision
+- blood pressure on standing
+- gait and balance
+
+Exercise that includes **progressive-resistance training** appears most effective for function and quality of life after rehabilitation ends. Exercise at home helps modestly.
+
+Hip protectors gave little or no benefit in trials and do not replace fall prevention or treatment of the bone. In nursing homes they probably lower hip fractures slightly<span class="study-source-link"> (Cochrane, 2014)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=53#p796">796–798</a>, <a href="?chapter=53#p801">801–802</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; HORIZON-RFT, <em>N Engl J Med</em> 2007; Reclast (zoledronic acid) label (FDA), 2026; NOGG osteoporosis guideline, 2024; BHOF Clinician's Guide, 2022; hip protectors, Cochrane 2014</p>
+
+## How common it is, and what the patients die of
+
+The average age is 82, and 25% to 30% of the fractures occur in men. The main risk factors are osteoporosis, with its weak bone, and a tendency to fall.
+
+Heart disease kills about 4 times as often as in people without a fracture, and stroke and COPD each 3 times as often. In one study men also died far more often of infections such as pneumonia, in the first 2 years, than men without a fracture.
+
+Death is more likely with:
 
 - Advancing age
 - Male sex
@@ -44,367 +350,9 @@ Six nonmodifiable traits predict higher short- and intermediate-term mortality. 
 - Dementia
 - Nursing-home residency
 
-```chart
-type: bar
-title: Hip fracture risk and 1-year mortality by sex (%)
-Fracture risk by age 85 (women) | 19% | p. 793
-Fracture risk by age 85 (men) | 12% | p. 793
-Fracture risk by age 90 (women) | 30% | p. 793
-Fracture risk by age 90 (men) | 20% | p. 793
-First-year mortality (women) | 18% | p. 793
-First-year mortality (men) | 36% | p. 793
-```
+Most of these cannot be changed, but other illnesses can be stabilized before surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793–794</a> · <a href="?chapter=53#book-figure-53-1">Figure 53-1</a> · overall 1-year mortality: <a href="?chapter=51#p760">Ch. 51, p. 760</a> · 1-month mortality: <a href="https://pubmed.ncbi.nlm.nih.gov/16299013/">Roche et al., <em>BMJ</em> 2005</a> · predictors: <a href="https://pubmed.ncbi.nlm.nih.gov/24895018/">Smith et al., <em>Age Ageing</em> 2014</a>; deprivation: <a href="https://pubmed.ncbi.nlm.nih.gov/27098537/">Thorne et al., <em>Osteoporos Int</em> 2016</a> · function and reoperation at 1 year: <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-aef3c629ece2ab30b9a741de">Asked 1x · 2020</a></p>
-
-## Fracture patterns and surgical repair
-
-### Presentation and occult fracture imaging
-
-A hip fracture typically follows a fall onto the affected hip. Suspect fracture whenever patients present with these four classic findings:
-
-- Hip pain
-- Limb shortening
-- External rotation
-- Inability to bear weight
-
-However, a small percentage of fractures are nondisplaced, letting patients walk with pain. Walking does not exclude a hip fracture. Unrecognized nondisplaced fractures can propagate into displaced ones.
-
-Suspect an occult fracture when gentle leg rolling provokes pain after trauma. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI detects bone marrow edema more sensitively than computed tomography (CT). Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement.
-
-### Vascular anatomy and fracture classification
-
-Half of hip fractures occur in the intracapsular femoral neck. The other half are extracapsular intertrochanteric fractures between the greater and lesser trochanters. Less common subtrochanteric fractures are extracapsular and lie within **5 cm** below the lesser trochanter.
-
-Intertrochanteric fracture patients are typically older with more comorbidities than femoral-neck patients. Roughly one-third of femoral-neck fractures are nondisplaced. The Garden system classifies femoral-neck fractures as nondisplaced or impacted (types I–II) versus displaced (types III–IV).
-
-Fine retinacular arteries from the **medial circumflex femoral artery** supply the femoral head. These vessels hug the femoral neck closely. Displaced femoral-neck fractures disrupt them, causing high rates of nonunion and avascular necrosis. Therefore, displaced neck fractures usually require arthroplasty.
-
-![Figure 53-2: Hip fracture regions and retinacular arterial blood supply from the medial circumflex femoral artery (p. 795)](hazzard8e_ch53_figure-53-2_p795.webp)
-
-Postoperative radiographs distinguish intracapsular from extracapsular repairs at a glance. A prosthetic femoral head and stem identifies a displaced intracapsular femoral-neck repair.
-
-By contrast, the intertrochanteric region has plentiful, redundant blood supply and heals reliably with internal fixation. A large lag screw enters the preserved native femoral head. It joins a short proximal nail or side plate.
-
-### Implant selection and postoperative weight bearing
-
-Hemiarthroplasty replaces only the femoral head, whereas **total hip arthroplasty (THA)** also resurfaces the acetabulum. Total replacement may offer better long-term function and less pain for active patients. Following arthroplasty or internal fixation, standard protocols allow immediate weight bearing as tolerated.
-
-**Hip fracture repair choices and clinical pearls**
-
-| Fracture pattern | Recommended surgical repair | Key clinical rule or exam trap |
-|---|---|---|
-| Nondisplaced neck (Garden I–II) or age ≤60 yr | Multiple cancellous screws or sliding hip screw | Sliding hip screw needed if basicervical or vertical |
-| Displaced neck (Garden III–IV), age >60 yr | Arthroplasty (THA if fit/intact; hemi if impaired) | THA may give a small functional gain, with more dislocation |
-| Stable intertrochanteric | Sliding hip screw or cephalomedullary nail | Sliding screw matches nail function at lower cost |
-| Unstable intertrochanteric or reverse-oblique | Intramedullary (cephalomedullary) nail | Better postoperative walking than a sliding hip screw in some trials |
-| Subtrochanteric (within 5 cm below lesser trochanter) | Intramedullary nail | Fewer complications than an extramedullary device in one trial |
-
-For arthroplasty after a femoral-neck fracture, a cemented stem is recommended<span class="study-source-link"> (AAOS, 2021)</span>.
-
-**Occult fracture evaluation and surgical repair flow**
-
-```flow
-After a fall on the hip, look for pain, a short leg turned outward, and a patient who cannot stand on it. Pain when the leg is gently rolled also points to a fracture. Some with a nondisplaced fracture still walk.
-Take a plain X-ray. If it is normal but the pain goes on, do an MRI, which finds more than CT.
-Is the fracture in the femoral neck, inside the capsule?
-yes: A nondisplaced fracture is fixed in place, or treated without weight bearing. When the bone is displaced, the joint is usually replaced. In an active patient a total hip replacement gives better results.
-no: Between the trochanters the blood supply is plentiful, and the bone heals well after internal fixation. Most often this is a hip plate and screw, or an intramedullary hip screw.
-After the repair, let the patient put full weight on the leg as tolerated.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (repair choice, Figure 3; nondisplaced share, Figure 1) · AAOS hip fracture guideline 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d59bcda0cc381a35cc3134db,mcq-78b3359272a717f584c23b2c,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-75d3bab7b0cbdfbc7293b06a">Asked 5x · 2024, 2023, 2021, 2020</a></p>
-
-## Physiology, delirium and nutrition
-
-### Homeostenosis and physiologic reserve
-
-Aging reduces organ resilience to physiological stress, a state called homeostenosis. Older patients may have lower lung volumes and impaired mucociliary clearance.
-
-This respiratory decline raises postoperative atelectasis and pneumonia risk. Reduced reserve also leaves patients vulnerable to iatrogenic complications and slows recovery.
-
-### Delirium incidence and prevention
-
-Dementia strongly predisposes patients to falls, so many arrive with baseline cognitive impairment. Delirium develops at presentation or postoperatively in up to **60%** of older patients. It raises 1-year mortality, disrupts rehabilitation, and worsens functional recovery. Prepare patients and families emotionally for this risk early.
-
-Beyond dementia, delirium risk rises with multiple clinical and hospital factors. In hip fracture patients, institutional admission and congestive heart failure (CHF) add substantial risk:
-
-- **Patient factors:** Advanced age, male sex, sensory impairment, psychiatric illness
-- **Medications:** Polypharmacy, psychoactive drugs, narcotic analgesics
-- **Acute stressors:** Infection, physical restraints, sleep deprivation, undertreated pain
-
-Multicomponent, nonpharmacologic interdisciplinary care can prevent delirium and is cost-effective. Proactive geriatric consultation cuts overall delirium by one-third and halved severe delirium in one randomized trial.
-
-**Bedside delirium prevention actions after hip fracture**
-
-| Consultation target | Bedside delirium-prevention action |
-|---|---|
-| Physiologic stability | Optimize oxygenation, fluid balance, and complication prevention |
-| Symptom & drug control | Ensure adequate analgesia, deprescribe, and manage agitation |
-| Function & orientation | Regulate bowel and bladder care, nutrition, early mobilization, and sensory orientation |
-
-### Nutrition, body composition, and accelerated bone loss
-
-Pain and medications blunt appetite during hospitalization and rehabilitation, worsening preexisting undernutrition. In the first 2 months, the average woman loses **3% to 6%** of muscle mass. She also gains 3% to 4% fat mass during year 1.
-
-Contralateral bone loss accelerates sharply after a hip fracture. Older women lose nearly 3% of total hip bone mineral density (BMD) in year 1. Loss at the contralateral femoral neck exceeds 4.5%, versus 0.5% in matched peers.
-
-Older men also show accelerated contralateral hip BMD loss, so both sexes warrant secondary fracture prevention. Check for prevalent vitamin D deficiency, which contributes to bone loss, muscle weakness, and fall and fracture risk.
-
-![Figure 53-3: Observed vs. expected 12-month loss in total hip (A) and femoral neck (B) bone mineral density after hip fracture (p. 796)](hazzard8e_ch53_figure-53-3_p796.webp)
-
-<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–796</a> · <a href="?chapter=53#book-figure-53-3">Figure 53-3</a></p>
-
-## Operative timing, anesthesia and orthogeriatric care
-
-### Surgical candidacy and operative timing
-
-Most hip fracture patients undergo surgery to restore anatomic alignment and preserve walking. A patient who walked with a walker before injury still warrants surgery. Nonsurgical care may be considered in five clinical situations:
-
-- Unable to walk before the fall
-- Advanced dementia with contractures
-- Minimal fracture pain
-- Prohibitive operative risk
-- Very short life expectancy
-
-Geriatricians weigh baseline function, cognition, comorbidities, and patient goals to guide shared decisions. When surgery is inappropriate, they lead palliative care.
-
-Among patients too ill for surgery, bed rest carried 3.8 times the odds of death at 30 days compared with early mobilization (73% died with bed rest). Even when surgery is impossible, early mobilization lowers death rates compared with bed rest.
-
-<span id="hip-timing"></span>**Aim to operate within 48 hours of the fracture** when feasible. The 24-hour figure comes from observational data linking surgery within 24 hours of admission to lower mortality. Medical instability can both delay surgery and raise mortality, so timing alone is unproven. Accelerated surgery, within hours of the diagnosis, does not lower mortality or major complications<span class="study-source-link"> (HIP ATTACK, 2020)</span>. Do not use traction routinely before surgery, and give tranexamic acid to reduce blood loss and transfusion<span class="study-source-link"> (AAOS, 2021)</span>.
-
-### Orthogeriatric comanagement and preoperative preparation
-
-Geriatric assessment starts on admission to stabilize medical conditions and lower cardiac and pulmonary risks. Reconcile medications using pharmacy or primary care records. Verify baseline mobility and cognition with someone who knows the patient. Set clear recovery expectations with the family.
-
-Orthogeriatric care follows three main hospital models. Programs coordinate acute fracture management through one of these inpatient structures:
-
-- Geriatric consultation or liaison service
-- Geriatric ward with orthopedic consultation
-- Integrated orthogeriatric unit
-
-Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. In some trials, interdisciplinary care also improved mobility, activities of daily living (ADLs), and quality of life. However, one geriatric-ward trial improved 4-month mobility without lowering in-hospital delirium. Comprehensive geriatric assessment also reduces discharge to a higher level of care<span class="study-source-link"> (Cochrane, 2018)</span>.
-
-### Anesthesia, regional nerve block, and anticoagulants
-
-No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and may avoid an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
-
-**Trials comparing spinal versus general anesthesia in hip fracture**
-
-| Evidence or guideline | Comparison or rule | Outcome or cutoff |
-|---|---|---|
-| REGAIN trial (1,600 patients) | Spinal vs. general anesthesia | 60-day death or unable to walk 3 m: 18.5% vs. 18.0% |
-| REGAIN secondary endpoints | Delirium and long-term mortality | Delirium 20.5% vs. 19.7%. 365-day death HR 1.08, spinal vs. general (95% CI 0.81–1.44, no difference) |
-| RAGA trial (950 patients) | Unsedated regional vs. general | 7-day delirium 6.2% vs. 5.1% |
-| Apixaban (atrial fibrillation) | Hold before neuraxial block | **At least 72 hours** <span class="study-source-link">(ASRA, fifth edition, 2026)</span> |
-
-<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (timing) · <a href="https://pubmed.ncbi.nlm.nih.gov/12582802/">Jain et al., <em>Int Orthop</em> 2003</a> (bed rest) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA, fifth edition, 2026 · AAOS hip fracture guideline 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-5b0c5d8693a2a6b69ff477c9,mcq-863c990591ff2eedbfe5e922,mcq-85ecd5f34b95bd4208559b25">Asked 4x · 2025, 2022, 2021, 2020</a></p>
-
-## Postoperative care and secondary prevention
-
-### Early mobilization and analgesia
-
-Mobilize patients on the day of surgery if possible and certainly by **postoperative day 1**. Remove any indwelling urinary catheter the morning after surgery. Early mobilization limits deconditioning and lowers risk across these five complications:
-
-- Delirium
-- Constipation
-- Pneumonia
-- Thromboembolism
-- Pressure ulcers
-
-Effective analgesia enables physical therapy participation, though no single optimal drug regimen exists. A preoperative nerve block often prevents postoperative intravenous (IV) analgesic need. Tailor pain control for sustained baseline relief, minimal sedation, and episodic therapy pain coverage.
-
-### Complication surveillance
-
-Vigilant surveillance catches lethal complications early after surgery. Subtle delirium may be the first sign of pulmonary embolism (PE), urinary tract infection (UTI), or pneumonia. Monitor closely for atrial fibrillation and congestive heart failure (CHF), which often worsen after discharge.
-
-**Postoperative complication prevention after hip fracture**
-
-| Postoperative target | Preventive or monitoring action |
-|---|---|
-| Lethal pulmonary events | Deep breathing exercises (with or without incentive spirometer) and early mobility |
-| Deep venous thrombosis (DVT) | Pharmacologic and physical prophylaxis alongside early mobilization; start low-molecular-weight heparin 6 to 12 hours after surgery unless bleeding risk outweighs thrombosis risk<span class="study-source-link"> (NICE, 2018)</span> |
-| Geriatric ward safety | Reduce polypharmacy, protect skin integrity, and maximize sensory input |
-
-> Current practice (not the book): Exam: after major surgery, transfuse for symptoms and possibly below 7 g/dL. Now: after hip fracture surgery the threshold is 8 g/dL, even without symptoms. <span class="study-source-link">— AAOS, 2021; AABB, 2023</span>
-
-### Falls evaluation and osteoporosis treatment
-
-Take a careful history of both the fracture fall and prior falls. Address modifiable hazards before discharge. Coordinate bone-health follow-up with the patient, family, and outpatient clinicians. Fracture liaison services such as Capture the Fracture help align multidisciplinary follow-up.
-
-Check serum vitamin D during the acute admission if unmeasured recently, and when antiresorptive therapy is planned, **replete vitamin D** before starting a bisphosphonate. Zoledronic acid 5 mg intravenously once a year after a hip fracture lowers new fractures and deaths<span class="study-source-link"> (Lyles et al., 2007)</span>. Give the first infusion within 90 days of the repair<span class="study-source-link"> (Lyles et al., 2007)</span>.
-
-**Postoperative mobilization, surveillance, and prevention flow**
-
-```flow
-A nerve block before surgery lowers the pain, and may make a catheter unnecessary.
-Get the patient up on the day of surgery, or by day 1 after it.
-If there is a catheter, remove it the morning after surgery.
-Watch for subtle delirium. It may be the sign of a pulmonary embolus, a urinary infection or pneumonia.
-Follow atrial fibrillation and heart failure. Heart failure often gets worse after discharge.
-Check vitamin D in hospital, and correct it before starting a bisphosphonate.
-Prevent clots for 21 to 31 days after the surgery.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797–798</a>, <a href="?chapter=53#p801">801–802</a> · AAOS hip fracture guideline 2021 · HORIZON-RFT, <em>N Engl J Med</em> 2007</p>
-
-## Discharge planning and transitions of care
-
-### Multidisciplinary discharge assessment
-
-Before hospital discharge, the clinical team assesses readiness together. The group includes the geriatrician, orthopedic surgeon, nursing, social work, physical therapy (PT), and occupational therapy (OT).
-
-Home environment and caregiver support weigh as heavily as medical diagnoses and baseline function. Together, they determine safe discharge destination and rehabilitation duration.
-
-**Discharge planning domains after hip fracture**
-
-| Assessment focus | Specific discharge factors reviewed |
-|---|---|
-| Patient function | Current mobility and postoperative skilled nursing needs |
-| Home and support | Home layout, social support, and financial resources |
-| Caregiver impact | Unpaid burden and potential missed work |
-
-For a previously independent patient with upstairs bedroom and bathroom, check home layout early. One of **four arrangements** must be ready before discharge:
-
-- **Independent stairs:** The patient climbs a full flight of stairs safely and independently.
-- **One-floor setup:** Living spaces move downstairs with safe transfers and short level-surface walking.
-- **In-home caregiver:** A reliable caregiver assists with daily tasks.
-- **Family stay:** The patient temporarily lives with a relative on one floor.
-
-An occupational or physical therapy home evaluation provides essential planning details. Family caregiving is usually unpaid and may disrupt work. Proactively prepare caregivers for upcoming needs.
-
-### Care transitions and destination planning
-
-Discharge highly functional patients with strong support directly home whenever possible. Route other patients to short-term inpatient or subacute rehabilitation.
-
-Every care transition increases error risk because receiving clinicians do not know the patient. Therapy intensity also varies across facilities.
-
-Ideally, the same geriatrician continues care or performs a direct handoff. Write a detailed consultation note just before transfer detailing the comorbidities managed by the geriatrician and the plan of care (organized below across key domains):
-
-- Mobility goals
-- Chronic illnesses
-- Pain control
-- Thromboprophylaxis
-- Secondary fracture prevention
-
-During coronavirus disease 2019 (COVID-19), patients with active respiratory symptoms had poor surgical outcomes. Asymptomatic patients likely still warrant usual early surgery. Telemedicine replaced curtailed clinic visits, and facility reluctance reinforced home discharge when feasible.
-
-**Multidisciplinary discharge and care-transition flow**
-
-```flow
-Before discharge the whole team assesses the patient. It looks at walking, medical needs and the layout of the home.
-Is the patient very functional, with a capable family and good support?
-yes: Discharge home. Prepare the caregivers for what is needed.
-no: Transfer to rehabilitation or to a skilled nursing facility. Send a detailed note of the geriatrician just before the transfer, because transitions are full of errors.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=53#p798">Hazzard p. 798–799</a>, <a href="?chapter=53#p801">801–802</a></p>
-
-## Recovery, rehabilitation and complications
-
-### One-year disability, mood, and the domain-specific recovery timeline
-
-Hip fracture ranks among the top 10 global causes of disability. Many survivors never return to their prefracture baseline function.
-
-**One-year assistance rates for functional tasks after hip fracture**
-
-| Functional task at 1 year | Newly needing help (or equipment), among those independent before fracture |
-|---|---|
-| Walking across a 3 m room | 40% |
-| Using the toilet | 66% |
-| Climbing five stairs | 90% |
-| Instrumental activities of daily living (IADLs): shopping, travel, housecleaning | 42% to 62% |
-
-![Figure 53-4: New impairment in lower-extremity daily activities 12 months after hip fracture (p. 799)](hazzard8e_ch53_figure-53-4_p799.webp)
-
-Psychological stress is substantial after hip fracture, and **depression slows rehabilitation**. Even transient depressive symptoms worsen overall recovery. Patients endorse depressive symptoms during hospitalization and for up to 6 months postfracture.
-
-Reassuringly, mild mood and cognitive symptoms often resolve within 2 months with brief intervention. Treating mild depression often helps avoid lingering anxiety or depression. Functional domains recover in a predictable sequence over year 1:
-
-- **Early (~4 months):** Depressive symptoms, upper-extremity activities, and cognition reach maximal recovery. Most global function plateaus by 6 months.
-- **Intermediate (~9 months):** Balance and gait reach their plateau.
-- **Late (~1 year):** Social function, lower-extremity activities, and instrumental tasks recover over about a full year.
-
-![Figure 53-5: Recuperation timeline across eight functional domains after hip fracture (p. 800)](hazzard8e_ch53_figure-53-5_p800.webp)
-
-When recovery lags behind this sequence, investigate reversible barriers promptly. Evaluate patients for five common causes of delayed progress:
-
-- Persistent delirium
-- Depression
-- Polypharmacy
-- Vitamin D or nutritional deficiency
-- Social isolation
-
-### Rehabilitation eligibility, clinical settings, and complications
-
-Standard rehabilitation requires both a functional loss and the ability to participate in therapy. Settings span acute inpatient, subacute, home, and outpatient programs. Match the setting to endurance, medical complexity, and social support.
-
-Some patients cannot meet standard therapy demands. Three clinical situations may require alternative approaches:
-
-- Severe dementia or unresolved delirium blocking participation
-- Prior bedbound status
-- Terminal illness
-
-Under Israeli Ministry of Health (MoH) policy, inpatient orthopedic rehabilitation lasts at least 14 days. Shortening that stay requires a documented functional rationale. Temporary non–weight bearing does not exclude referral and favors inpatient care. Community care applies only if the patient or proxy agrees to optimal community care.
-
-Immobility complications persist despite daily therapy and require active prevention. Address thrombosis, skin integrity, constipation, and chronic diseases continuously:
-
-- **Venous thromboembolism (VTE) prophylaxis:** Continue prophylaxis for **21 to 31 days** after surgery, counted from the operation date. Document the agent, stop date, and bleeding risk at every transfer.
-- **Pressure ulcers:** Hazzard cites an incidence rate of about 5% for stage II or greater ulcers within 21 days of fracture. In one cohort examined on alternate days, 36.1% (roughly one-third) developed a new stage 2 or higher ulcer by day 32, at the highest rate during the acute hospital stay.
-- **Constipation and comorbidities:** Start a proactive bowel regimen for narcotic constipation, and monitor nutrition and mood. Over 75% had at least four chronic conditions before the fracture; keep managing them.
-
-### Prognosis counseling and long-term follow-up
-
-Counsel families realistically that early lower-extremity gains are likely, yet limitations often persist. Up to 50% of previously independent adults rely on a cane or walker at 1 year. Hip fracture increases nursing-facility admission tenfold. Patients over 85 years face longer stays, poorer recovery, more long-term care, and more persistent pain.
-
-Reevaluate recovery at rehabilitation discharge and again after home physical therapy. Multidisciplinary fall-risk assessment with targeted interventions reduces falls cost-effectively. Exercise that includes **progressive-resistance training** appears most effective for function and quality of life after rehabilitation ends. Hip protectors offer little or no trial benefit and should not replace fall prevention or bone-strengthening therapy.
-
-![Table 53-1: Focus of the geriatrician across four stages of hip fracture care (p. 802)](hazzard8e_ch53_table-53-1_p802.webp)
-
-Across care settings, the geriatrician's priorities evolve by stage. Match clinical focus to each phase of recovery:
-
-- **Preoperative:** Clarify surgical goals and lower cardiac, pulmonary, and delirium risks. Prevent anemia and clots, and determine why the patient fell.
-- **Postoperative:** Control pain, detect delirium, and prevent complications. Check serum vitamin D, plan osteoporosis treatment, and ensure safe transitions.
-- **Rehabilitation:** Manage pain, depression, nutrition, constipation, and skin integrity. Prevent falls and prepare a safe home discharge.
-- **Primary care:** Sustain fall prevention and home safety. Verify recovery milestones, confirm pain resolution, and maintain long-term exercise.
-
-### Inpatient Functional Independence Measure (FIM) scoring (Cournan 2011 and IRF-PAI 2012)
-
-The Barthel Index has 10 items scored 0 to 100 and captures what a patient can do. By contrast, the **Functional Independence Measure (FIM)** measures actual burden of care across shifts.
-
-FIM contains 18 items scored 1 to 7, giving a total range of 18 to 126. It splits into 13 motor items (13 to 91) and 5 cognitive items (5 to 35). Always interpret motor and cognitive subscores separately. High motor scores with poor problem solving or memory still require supervision for safety.
-
-**Hazzard Table 50-2** compares mobility measures. Its FIM row prints **0–7** per item. [<a href="?chapter=50#p743">p. 743</a>]
-
-FIM outperforms the Barthel and Katz indices in responsiveness and shows high interrater reliability across disciplines. It predicts length of stay and care hours. Caregiver proxies agree less closely on cognitive than motor items.
-
-**Functional Independence Measure scores in inpatient rehabilitation (IRF-PAI manual, external)**
-
-| FIM score | Patient effort | Clinical meaning and scoring pitfall |
-|---|---|---|
-| **7** | 100% | Complete independence with timely, safe execution |
-| **6** | 100% | Modified independence (assistive device, extra time, or safety concern) |
-| **5** | Setup only | Supervision or setup (household distance exception for walking or stairs) |
-| **4** | ≥75% | Minimal contact assistance |
-| **3** | 50%–74% | Moderate assistance |
-| **2** | 25%–49% | Maximal assistance. Short distances usually limit the score to 2. Check the household exception at level 5. |
-| **1** | <25% | Total assistance (patient performs under 25% of bladder tasks over 3 days) |
-
-**How to read FIM item scores (1–7)**
-
-- **No helper (6–7):** **7** = complete timely independence; **6** = modified independence (assistive device, extra time, or safety concern).
-- **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–6 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
-- **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night.
-
-Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
-
-The full walking distance is **50 m (150 ft)**. A full flight is **12–14 stairs**. Scores above 2 usually require the full distance. **Level 5** has two meanings. The patient may need supervision for the full distance or be independent over a shorter household distance. The walking minimum for the household exception is **15 m**. The household stair requirement is **4–6 steps**. Record actual distances alongside FIM totals when comparing facilities.
-
-<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a> · Baumgarten, <em>J Am Geriatr Soc</em> 2009 · NICE NG89 2018 · FIM training manual (IRF-PAI) 2012, pp. III-25–28, III-41, III-45 · <a href="?chapter=50#p743">Ch. 50, p. 743</a> (Table 50-2)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-6c76daed1c0fae0916954643,mcq-d77dd3b1ab1dbb492058f5df">Asked 4x · 2024, 2022, 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard pp. 793–794</a>, <a href="?chapter=53#p796">796</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
 
 ## Book quirks
 
@@ -415,11 +363,11 @@ The full walking distance is **50 m (150 ft)**. A full flight is **12–14 stair
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Apixaban and spinal anesthesia | Stop apixaban 72 hours before a neuraxial block. General anesthesia needs no such wait, and mortality is the same. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a>; hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
+| Apixaban and spinal anesthesia | For atrial fibrillation, at any dose: stop apixaban at least 72 hours before a neuraxial block. General anesthesia avoids that wait, and mortality is the same. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a>; hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
 | Preventing clots after surgery | Continue for 21 to 31 days after hip fracture surgery, counted from the operation. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024</span> |
 | The order of recovery | Mood, arm activities and cognition peak at about 4 months.<br>Balance and gait level off at about 9 months.<br>Leg activities and instrumental activities take about a year. | <span class="study-source-link"><a href="?chapter=53#p800">p. 800</a></span> · <span class="exam-chip">2024</span> |
 | Depression after a hip fracture | It may appear for up to 6 months. It often resolves within 2 months with limited help. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a>, <a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Hip fracture surgery | **Exam:** operate within 48 hours of the fracture if feasible.<br>**Observational evidence:** surgery within 24 hours of admission was associated with lower mortality.<br>Using a walker before the fracture does not exclude surgery. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a>, <a href="?chapter=53#p797">p. 797</a>; hours: Bhandari 2017</span> · <span class="exam-chip">2022, 2020</span> |
+| Hip fracture surgery | **Exam:** operate within 48 hours of the fracture if feasible.<br>**Observational evidence:** surgery within 24 hours of admission was associated with lower mortality.<br>**Now:** operate on the day of admission or the day after<span class="study-source-link"> (NICE CG124, 2023)</span>.<br>Using a walker before the fracture does not exclude surgery. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a>, <a href="?chapter=53#p797">p. 797</a>; hours: Bhandari 2017</span> · <span class="exam-chip">2022, 2020</span> |
 | Functional Independence Measure (FIM) scoring | It has 18 items, 13 motor and 5 cognitive.<br>Each item is scored 1 to 7, so the total runs from 18 to 126. | <span class="study-source-link">Cournan 2011 / FIM manual</span> · <span class="exam-chip">2021</span> |
 | First steps and catheter | Get the patient up on the day of surgery if possible, and by day 1 at the latest. Remove the urinary catheter the morning after surgery. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a></span> · <span class="exam-chip">2020</span> |
 | Death in the first year | About 18% of women and 36% of men. Overall it is 20% to 25%. | <span class="study-source-link"><a href="?chapter=53#p793">p. 793</a>, <a href="?chapter=51#p760">Ch. 51, p. 760</a></span> · <span class="exam-chip">2020</span> |
@@ -429,16 +377,16 @@ The full walking distance is **50 m (150 ft)**. A full flight is **12–14 stair
 | What patients die of | Heart disease kills about four times as often as in people without a fracture.<br>Stroke and chronic obstructive pulmonary disease kill three times as often. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
 | Extra deaths from the fracture itself | In women it brings nine extra deaths per 100 in the first 4 years. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
 | Where the bone breaks | About half are in the femoral neck, inside the capsule. The other half are between the trochanters, outside it. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a></span> |
-| Delirium after repair | It affects up to 60% of patients. A proactive geriatric consultation cut it by a third, and severe delirium by half, in one study. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a></span> |
+| Delirium after repair | It affects up to 60% of patients. Proactive geriatric consultation cut it by a third and, in one study, severe delirium by half. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a></span> |
 | Body composition in women | Within 2 months they lose 3% to 6% of their muscle. Over the year fat mass rises by 3% to 4%. | <span class="study-source-link"><a href="?chapter=53#p796">p. 796</a></span> |
 | Bone loss in the other hip | In a year women lose nearly 3% of total hip density and more than 4.5% in the femoral neck.<br>Men lose bone faster too. | <span class="study-source-link"><a href="?chapter=53#p796">p. 796</a></span> |
-| Going home to a house with stairs | The patient climbs the stairs, or lives on one floor, or has a caregiver, or stays with family on one floor. | <span class="study-source-link"><a href="?chapter=53#p798">p. 798</a></span> |
+| Going home to a house with stairs | The patient climbs a full flight alone and safely, or lives on one floor and moves about there alone and safely, or has a responsible caregiver, or stays with family on one floor. | <span class="study-source-link"><a href="?chapter=53#p798">p. 798</a></span> |
 | Help needed after 1 year | Among patients who were independent, 20% cannot put on their pants alone. To cross a small room 40% need help or equipment, to use the toilet 66%, and to climb five stairs 90%. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a></span> |
 | Housework, travel and shopping after 1 year | Of those who managed before, 62% need help with housecleaning, 53% with transport and 42% with shopping. | <span class="study-source-link"><a href="?chapter=53#p799">p. 799</a></span> |
-| Walking after 1 year | Up to 50% of those who were independent need a cane or a walker.<br>Most reach a plateau by 6 months.<br>The risk of admission to a nursing facility is 10 times higher. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
+| Walking after 1 year | Up to 50% of those who were independent need a cane or a walker.<br>Most reach a plateau by 6 months, but many go on gaining. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
 | Other illnesses | More than 75% have at least four other conditions. Above age 85, rehabilitation takes longer, the legs recover less, and persistent pain and long-term care are more likely. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
 | Pressure ulcers | Stage II or more in about 5% within 21 days of the fracture. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
-| Inpatient orthopedic rehabilitation | It lasts at least 14 days. A shorter stay needs a functional reason. A patient who may not bear weight qualifies. | <span class="study-source-link">Israeli Ministry of Health circular 4/2009</span> |
+| Inpatient orthopedic rehabilitation | It lasts at least 14 days. A shorter stay needs a functional reason. A temporary order not to bear weight is no reason to withhold the referral. | <span class="study-source-link">Israeli Ministry of Health circular 4/2009</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · <a href="?chapter=51#p760">Ch. 51 p. 760</a> · Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-d59bcda0cc381a35cc3134db,mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-78b3359272a717f584c23b2c,mcq-6c76daed1c0fae0916954643,mcq-5b0c5d8693a2a6b69ff477c9,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-d77dd3b1ab1dbb492058f5df,mcq-863c990591ff2eedbfe5e922,mcq-75d3bab7b0cbdfbc7293b06a,mcq-aef3c629ece2ab30b9a741de,mcq-85ecd5f34b95bd4208559b25">Asked 14x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -447,7 +395,7 @@ The full walking distance is **50 m (150 ft)**. A full flight is **12–14 stair
 
 **כשהמנתח מורה להימנע מדריכה.** בחוזר משרד הבריאות, ירידה בניידות ובעצמאות אחרי שבר במפרק הירך היא התוויה להערכת שיקום אורתופדי. הגבלת דריכה זמנית אינה מצדיקה דחיית הפניה. למטופל שמתאים לשיקום ואסור לו עדיין לדרוך, החוזר מייעד מסגרת אשפוזית, למעט מצב שבו המטופל או מיופה כוחו מסכימים לשיקום בקהילה והקהילה יכולה לספק מענה מיטבי.
 
-**לפני השחרור מאורתופדיה.** מומחה בגריאטריה או בשיקום קובע את יעדי השיקום בהתייעצות עם נציג הצוות הרב־מקצועי. ההמלצה מתועדת במכתב השחרור. קופת החולים המבטחת מתאמת ומממנת את השיקום. בחירת המסגרת מתחשבת בצורך הרפואי והתפקודי, בהעדפות ובתנאי הבית. כאשר הקופה סוטה מהמלצת בית החולים, עליה לתעד נימוק ותוכנית חלופית.
+**לפני השחרור מאורתופדיה.** מומחה בגריאטריה או בשיקום קובע את יעדי השיקום בהתייעצות עם נציג הצוות הרב־מקצועי. ההחלטה מנומקת ומתועדת, ונמסרת לקופת החולים, למטופל ולמשפחתו לפחות 2 ימי עבודה לפני השחרור מהמחלקה. קופת החולים המבטחת מתאמת ומממנת את השיקום. בחירת המסגרת מתחשבת בצורך הרפואי והתפקודי, בהעדפות ובתנאי הבית. כאשר הקופה סוטה מהמלצת בית החולים, עליה לתעד נימוק ותוכנית חלופית.
 
 **משך השיקום והערכת התקדמות.** חוזר מינהל רפואה 4/2009 קובע משך שיקום אורתופדי באשפוז של 14 יום לפחות. קיצור האשפוז מחייב נימוק המבוסס על הערכה תפקודית כוללנית, ברשומה ובמכתב השחרור. את התפקוד מעריכים בקבלה ולקראת השחרור בכלים המאפשרים להשוות בין המדידות.
 

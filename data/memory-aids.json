@@ -10698,7 +10698,7 @@
             "title": "",
             "items": [
               "Walking with a walker before the fall is not a reason to avoid surgery. Asked in 2020.",
-              "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the odds of death at 30 days. Asked in 2022.",
+              "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the risk of death at 30 days compared with early mobilization. Asked in 2022.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
@@ -10720,14 +10720,14 @@
       },
       {
         "title": "Orthogeriatric care and anesthesia",
-        "mnemonic": "A geriatrician beside the surgeon saves lives. Spinal is no safer than general anesthesia.",
+        "mnemonic": "A geriatrician beside the surgeon goes with fewer deaths. Spinal is no safer than general anesthesia.",
         "page": "796–797",
         "groups": [
           {
             "title": "",
             "items": [
-              "Orthogeriatric collaboration shortens the stay and lowers in-hospital and long-term mortality. Asked in 2021.",
-              "On apixaban, general anesthesia lets surgery go ahead now; neither technique lowers mortality or delirium. Asked in 2025."
+              "Orthogeriatric collaboration goes with a shorter stay and lower in-hospital and long-term mortality. Asked in 2021.",
+              "On apixaban, general anesthesia avoids the wait before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
             ]
           }
         ],

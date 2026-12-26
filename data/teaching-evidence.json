@@ -110860,131 +110860,11 @@
       "firstSix": "Conditional Low In people with knee",
       "sha256": "632e408c6a3ab1368c06c34d11f022ea685df49b2a3f889e94c56eaadde2a4f9"
     },
-    "study/53s/row/5fbfc5f22a91bcc2c85b@5fbfc5f22a91bcc2c85b5d0a1b6fc548d8308950f1282e69fb975c6eff94058c": {
-      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
-      "locator": "section: 1.11.2",
-      "firstSix": "Choose either LMWH starting 6 to12",
-      "sha256": "0ef79ff65dc27a056c4bc5a356027c28d4209975a008232dea48f184849d6036"
-    },
-    "study/53s/row/c0f2398b7832a67f4cfd@46a4015272ddf48e9c8fe463dff800d96ad6d17c2b35230516dd3ad1b8aecee7": {
-      "firstSix": "Delirium occurred in 130 of 633",
-      "locator": "section: RESULTS",
-      "sha256": "b5d37f96c35a621d215e71b4d1ac26caa90f47a148f2d365a89f97bd88c626e0",
-      "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt"
-    },
-    "study/53s/row/c0f2398b7832a67f4cfd@8b0211a8998972004610b22b74c6cc5bee5a383fe2bde9d7916c08cb9706b1c1": {
-      "firstSix": "Survival did not differ by treatment",
-      "locator": "section: RESULTS",
-      "sha256": "730bc2e20697e36483374c8a5c7892e17ce606f305af15b3038ddf29805de28d",
-      "source": "guidelines/PubMed-37831596-Vail-2024-Anesthesiology-REGAIN-1-year-outcomes-abstract.txt"
-    },
-    "study/53s/row/de088b48cdbf260aa339@9dd5c116194546180e7939ce540d0bafcd4f839c2931bc116c6c4608601be234": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "study/53s/row/de088b48cdbf260aa339@ae18129b1eccaaaa9676a99e100572c1569e674f79edb315913cbd051104c55f": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "study/53s/row/e4315b224e9cb2b9e95e@e4315b224e9cb2b9e95e3b3e46b8cb32ea99a27b6e6747306d3474e7d6e03894": {
-      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
-      "locator": "PDF p. 8",
-      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
-      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
-    },
-    "study/53s/row/ea2862324b0aff2471ce@ea2862324b0aff2471ce47a50a645b49a920ac331eadf3d1d358fa56146e1bff": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 63",
-      "firstSix": "1 Total Assistance Patient performs less",
-      "sha256": "fca1a219065696ce58aca214a669dfc5dbbd702e527b1acddb89d1e6ebd04e00"
-    },
-    "study/53s/sentence/143ee92fea3a41c47977@143ee92fea3a41c4797721422d94b12af362070e5b53b4f8d08b1087f71b0e5d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "If antiresorptive therapy is being considered",
-      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
-    },
-    "study/53s/sentence/163c228462393d369f5a@163c228462393d369f5afb8982e99d2755f9135e5b10dcdefffbd63c236d2d80": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 65",
-      "firstSix": "Scoring Item 39G Bladder Enter into",
-      "sha256": "7c5c5f41bf228d6e26d809cc236f2743154f0bf693eb7b9fa20605fc4cb0d2d8"
-    },
-    "study/53s/sentence/1da8dfaa047fea4f405c@1da8dfaa047fea4f405c17dce82ad64d7992d103cfe0af18e9c990b36d5334cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
-    },
-    "study/53s/sentence/1e3356b7a730e5533e27@1e3356b7a730e5533e27ee67d29170ceb913c19726d5a9691ad7ddae21311c6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Transfusions should be reserved for patients",
-      "sha256": "c8cbcc90371fc5f4cce501db6d24ac4ee84946d894525bc68aede1d476668280"
-    },
-    "study/53s/sentence/2611fa1963798e1aaa35@2611fa1963798e1aaa3504562a6a825e06da7e1204b7a2f25f4b112190130349": {
-      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "8 View background material via the",
-      "sha256": "71fcd2aa6f2db0c5795f52e5bdbd918a89792bb8ca266142f4daa97d902881a6"
-    },
-    "study/53s/sentence/48892f87cfb18ebf3224@48892f87cfb18ebf32240f49e35c1d9fbec3cbf6304c5f825286f3955621f19e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 743",
-      "firstSix": "Minimal clinically important difference 9.8 points",
-      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
-    },
-    "study/53s/sentence/63aeeddcd1192ca06de1@63aeeddcd1192ca06de1435fa39aea81ba83c131b79c6ad36884bd18eacb942b": {
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "In this randomized double-blind placebo-controlled trial",
-      "sha256": "345a3e99d4e27780b5cc401455c15817ad450329850fc32c501a2641fc821466"
-    },
-    "study/53s/sentence/84b125d3c47c2f329abb@84b125d3c47c2f329abb2f7b769b1222fa5ebe4d936619d22e488f10f624a483": {
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "The infusions were first administered within",
-      "sha256": "434518c63545c2add13704639a1730e490fa406f25924e5ce53665a62592ca37"
-    },
     "study/53s/sentence/8e3347bb47177f52390e@8e3347bb47177f52390ead26bb275f259dfab4915727cbf999ee3c39d1ab6c4a": {
       "source": "guidelines/PubMed-29385235-Eamer-2018-Cochrane-CGA-surgical-service-hip-fracture-abstract.txt",
       "locator": "section: MAIN RESULTS",
       "firstSix": "The intervention reduces discharge to an",
       "sha256": "3f6b264e45a7896c78a9d9b4164e1e28f75f3d2f0977ea9f79a82274be2a24f2"
-    },
-    "study/53s/sentence/931bf916745f70c46042@931bf916745f70c4604266b32b7761f7fa534471b56a4ae416306b2682cb5ba2": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "In 1996 Version 5 of the",
-      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
-    },
-    "study/53s/sentence/a36d7ce332b42acdffc0@a36d7ce332b42acdffc0a4883bd64caee7c11b80a93916b29336270eaf458cfd": {
-      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "TRANSFUSION A blood transfusion threshold of",
-      "sha256": "4eb4ff18bb37c65b543e3403025e53c3d0092e6a70f503ca3e8dff961a3b6987"
-    },
-    "study/53s/sentence/be19b3594c39a01fbcc2@be19b3594c39a01fbcc2d9a73cc5845bd93b98059f6377405dec336e5af99a2e": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 65",
-      "firstSix": "HELPER 5 One 1 bladder accident",
-      "sha256": "434be4b59f7a73e9c084f8585e90be4e269cf1fb4b14f1524898fc2b52ccd357"
-    },
-    "study/53s/sentence/c3521ec628b8d03dc166@c3521ec628b8d03dc166682ac5c66e48cb7d5fc7ab7780a2a0a99693ab6677e7": {
-      "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "Among patients with a hip fracture",
-      "sha256": "d3a897ec4569d04842a5822878fbe789e0e40418d2e4571d9e9122aace558024"
-    },
-    "study/53s/sentence/cdac80e0177bf3a2cd53@cdac80e0177bf3a2cd53b39e30bfee30dcc0e73e430a63a105fda98a9a79f863": {
-      "firstSix": "orthopedic ward without geriatrics consultation did",
-      "locator": "p. 797",
-      "sha256": "6b477313a7cd5a45226bb1911e44a8f0807829ed1a56d63a64edc1e3f1da1e94",
-      "source": "Hazzard 8e"
     },
     "study/53s/sentence/cec0c10f95ac8a73ecd2@cec0c10f95ac8a73ecd2f048b5f7bffebb2700e112b276732024ef74875e2c5a": {
       "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
@@ -141451,144 +141331,6 @@
       "firstSix": "Based on current recommendations DVT prophylaxis",
       "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
     },
-    "study/53s/diagram/65e80ef244d9d244ba4f@7d60dcc80c4e8911d23d5d7627ff07b76166677e40dd9282e7dbe829863a0ec1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "If plain radiographs are negative magnetic",
-      "sha256": "1b050ca71e90e0ba35cfb2b25173ce98ee51aff7cb4b325e6cff72fc38d5d2c8"
-    },
-    "study/53s/diagram/65e80ef244d9d244ba4f@c65ee05f4c952b2ecae07ff37492683be52b8eeeda6a891172202f16465657ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "If plain radiographs are negative magnetic",
-      "sha256": "1b050ca71e90e0ba35cfb2b25173ce98ee51aff7cb4b325e6cff72fc38d5d2c8"
-    },
-    "study/53s/diagram/207e7b365dfd7992a997@207e7b365dfd7992a9978fb187da9cd46668b40e6ef653311ea9d6acbb68dd71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Approximately half of all hip fractures",
-      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
-    },
-    "study/53s/diagram/3af0febcbc3b8142cbf3@3df2cf60a1aa01b2011bc73142cb40abcf06abd0b284c4a6478cc78d93184cc5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "If a nondisplaced fracture is found",
-      "sha256": "358651596aa6d73f0901229af2513de7da5b1a4eb022d055bb7c2fe2099bb24f"
-    },
-    "study/53s/diagram/3af0febcbc3b8142cbf3@471e9d345da3791a8cd286e5e5b8cfed7d2dd94dca840c9a6668097d8e47d106": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Thus fractures in the femoral neck",
-      "sha256": "1308e0ace85735f67fec285c8103d1b350013dc232d1f525e3596cc350606434"
-    },
-    "study/53s/diagram/3af0febcbc3b8142cbf3@eaeea30c4ed1edba71f1dffbe1fe89c8bfd1c42fe8c555ed57bc32d29a2e0a27": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Total hip replacement is thought to",
-      "sha256": "c211110d1d57a962ea92b0288aafc972bd74f5da0991b71d6e1efd20c5dd58d4"
-    },
-    "study/53s/diagram/5c8a8f0abc08ebaed102@5c8a8f0abc08ebaed102b677ad76e9eccff2986b5d66e073f1049181a173423a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "All of these procedures allow the",
-      "sha256": "135d329028ffc4e3e786c66dd7e800f92825a79ae24412c7456bac62a73f8a08"
-    },
-    "study/53s/diagram/71f72c9d1ed2d94dc128@71f72c9d1ed2d94dc1280886f59450b76f125c97e1c377ac2c87eb1317bea005": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "Preoperative regional anesthetic with a nerve",
-      "sha256": "dee37dd7788888e23075663d13fb2ad9ab21e558d3a69c164b0623e8a098418d"
-    },
-    "study/53s/diagram/c670299f817721ad6723@c670299f817721ad672307e7cc02379013609f86a9cf3d690238e1f388efed76": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "Patients should be mobilized the day",
-      "sha256": "962ea623aab3e9ed4ef20aff61fe8298ad8853498b1146a747d5d9de9157171f"
-    },
-    "study/53s/diagram/36c7295235afc530b983@36c7295235afc530b983f2e9674478f317c59175a91dabcfbe1ee6904e400bc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "If a catheter was placed this",
-      "sha256": "880594f30f77511942ea6c12c4a494c442ba6b3e87d13d07e74f3121736171fb"
-    },
-    "study/53s/diagram/20d04c4ba3d1f9456099@90c88281749b8d0ddc15e922949ce3e10de575ea1a8489a8410840f08aeedfb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "The geriatrician must monitor the patient",
-      "sha256": "eea1642598f9a8b46aa30705e92c3b1e52d29849e411712f9e6acd07bd8ef437"
-    },
-    "study/53s/diagram/20d04c4ba3d1f9456099@228887f334a37e1ef6db9889e19add7fc1d3b82494989bc7531e920c18d0810d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "The geriatrician must monitor the patient",
-      "sha256": "eea1642598f9a8b46aa30705e92c3b1e52d29849e411712f9e6acd07bd8ef437"
-    },
-    "study/53s/diagram/a80065df884cf9a1eff6@c931339b99c7da94731b75669c782333934f70e7d91a5a0eaa3d85778cd399cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "Atrial fibrillation and CHF are other",
-      "sha256": "615184875afc727d16b2d4bab4961a975c93cf8ec2ec2c5bc2f5a5c17d4819f5"
-    },
-    "study/53s/diagram/a80065df884cf9a1eff6@c8df9e9ff08fca13053ffcacad2976ee74ef6e5cef477d38ae97098aa1561cca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 797",
-      "firstSix": "Worsening of CHF often happens after",
-      "sha256": "756c546d00a64d8c425479a3ebe7713246f1e867e7651367d383129992255da0"
-    },
-    "study/53s/diagram/0e1f42c7eac5b78f4bc0@0e1f42c7eac5b78f4bc0f0a5ae525070a90efcf8bd7f2b376d9bd2ef53e40d54": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Therefore if not performed recently a",
-      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e"
-    },
-    "study/53s/diagram/4a447b1b217c42cf646c@4a447b1b217c42cf646c970e77351266e0dcd569f92d2cc36ed4a9a54506d23c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 801",
-      "firstSix": "Based on current recommendations DVT prophylaxis",
-      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
-    },
-    "study/53s/diagram/4086c38f9a6304005339@dfd52ead54dfe4d240c644f339f3f46e571b1e2f5def8ddefd12e94432b40066": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Discharge Planning Prior to discharge from",
-      "sha256": "149211e06a775fab16fa717ec34311bc1b53d16b66030b1425ed445166c4e8d5"
-    },
-    "study/53s/diagram/4086c38f9a6304005339@634c95d13b6c6f07427e000bb46dd78e3f29443d38e526b1c1d2f43b24fb7a67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "An assessment of the home environment",
-      "sha256": "08dbde5ba18fc36211c9b107ee70e1b91b2b787bb1f4954b6af2c4964bf624b8"
-    },
-    "study/53s/diagram/32a9ebd6897731641287@32a9ebd68977316412875d2836915422f9b88d934b0dd4e26abfeeb006d84164": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Very functional patients with capable families",
-      "sha256": "28e089c3072836c5a6c2b0e2124d071f64c52d7d4ffe651aefa7fd51b6ee7b25"
-    },
-    "study/53s/diagram/0f557866788a1daa2775@2c3b51b6dc8596382f590458130e7e4e08060b562780bc2af17538625cc2aff3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Very functional patients with capable families",
-      "sha256": "28e089c3072836c5a6c2b0e2124d071f64c52d7d4ffe651aefa7fd51b6ee7b25"
-    },
-    "study/53s/diagram/0f557866788a1daa2775@b70f6f13a2f702abf5fc1cdf4358ddb2903d31928dddf8725f13e6543eb7e5ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "In collaboration with the interdisciplinary team",
-      "sha256": "fb0ae96a19287f389c25270f63a4105b2c0b52f6f0e711bb312dfaa025168b09"
-    },
-    "study/53s/diagram/d6aae0e1d82ee76b3a2a@5f76645cc537ac70430f6eb2a7281fb656f59d5b61dfbb7c119b155f85637c1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "Those who cannot return home upon",
-      "sha256": "3abf16fd7eb4a450aa9de80ea3df950d04411c1f1952c476da618316c9d51a7f"
-    },
-    "study/53s/diagram/d6aae0e1d82ee76b3a2a@5a01632da2350cf6628d8c0bd7889c799580976df7301a2443fcd6a172fa1ad9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 798",
-      "firstSix": "A detailed consultation note immediately prior",
-      "sha256": "95a6ce658f7c0014045805f1534e4fb60dcd78af5d8497bbb07ef5640c9c8e8a"
-    },
     "study/53s/row/6d7dfb942ffcce3f9ea7@aff37cfed45ab2d1a575b713911444e7621a634094a0ff1bb2c5b3cd3fa4c872": {
       "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf",
       "locator": "PDF p. 17",
@@ -151280,36 +151022,6 @@
       "firstSix": "LMWH should be stopped 24 hours",
       "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
     },
-    "study/53s/diagram/2f0ad04776b6853c3637@2b37fe9eafa5454bd942c2e2bdf5b185a18b2092a30203146246c9d65b5dcd98": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "WHAT TO EXPECT WHEN SEEING PATIENTS",
-      "sha256": "49951c693e96aed674829ce51f55bc0cd1ac62fd391a152c0289ba6fd1239f7e"
-    },
-    "study/53s/diagram/2f0ad04776b6853c3637@495af12dcd0380a60fa2326cb0c0e3f30c3f19121c76f63db011d663883131f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Patients having pain with gentle rolling",
-      "sha256": "8b36b18ed3cce3eff246bd687af009f0f7ac90a74ee6bc5303c2869ee381bf52"
-    },
-    "study/53s/diagram/2f0ad04776b6853c3637@e3b13bf0417b1dd85121612c56a22b1dc2970b73d011b2434bde7e30a54edb38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "A small percentage of fractures are",
-      "sha256": "d27230b5f72b2ceac9a361f3bf42bfcf32729b838023e582312c17450d7d535f"
-    },
-    "study/53s/diagram/6d097972a486540e58f5@8d924e948a46f6e55ec97aab550411eb3987179435da2c930d165385d7c0eb90": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "In contrast the blood supply to",
-      "sha256": "b97d3a8ac204e3bfa01dd50fad47b889c795ebf996165d1480d783187d5f7194"
-    },
-    "study/53s/diagram/6d097972a486540e58f5@15069ac71d4bb187a7544f9d384d8ca2a38e5514bee792c0af4dc5f796b09536": {
-      "source": "Hazzard 8e",
-      "locator": "p. 794",
-      "firstSix": "Internal fixation is most commonly performed",
-      "sha256": "4b5e7abbbbdc4097be07db2dc1baa766307bf6cce5af149ed6404e75e543d6dd"
-    },
     "study/97s/sentence/87903454b5e627df12af@87903454b5e627df12afec08941f493a66e8b38c96b3586d4e4677604f3f0671": {
       "source": "Hazzard 8e",
       "locator": "p. 1539",
@@ -157251,24 +156963,6 @@
       "firstSix": "The CaHFRis items are MMSE less",
       "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1"
     },
-    "study/53s/sentence/1c2a584e106edf7b71db@1c2a584e106edf7b71db34099fcd71c6b8f64d1018c14ddd8068adc3d3c68f4f": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 83",
-      "firstSix": "III 45 LOCOMOTION STAIRS Locomotion Stairs",
-      "sha256": "8205b8728402052c1a73063a7705ee95a4d83842c0a7a84bd69624444d103960"
-    },
-    "study/53s/sentence/250546dcd0a5afb57e88@250546dcd0a5afb57e88418fd451068fcc7239cbc12e3fb199536d47b13a8539": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "This clinical judgment limits a patient's",
-      "sha256": "977364a812be55255a786330f80aad93c7bf30614b821325c69ac86eba06ff12"
-    },
-    "study/53s/sentence/de7e4070a373f9257a71@de7e4070a373f9257a7145298e8998aa7b3fbb2fb613bea39e08aabde584b628": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "When analyzing FIM data for outcomes",
-      "sha256": "2d993a15a3ddf224628b69f488dd4c6731e4e2b46f22ccca915e8b9daa54513a"
-    },
     "study/55s/sentence/10f45dd19f63bd6b0caf@10f45dd19f63bd6b0caf3d8b50913355df9ff8a9f594541ca89688ff1a028783": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
       "locator": "PDF p. 79",
@@ -157316,36 +157010,6 @@
       "locator": "PDF p. 83",
       "firstSix": "III 45 LOCOMOTION STAIRS Locomotion Stairs",
       "sha256": "8205b8728402052c1a73063a7705ee95a4d83842c0a7a84bd69624444d103960"
-    },
-    "study/53s/row/1b581fe45aa0a83f1fcd@65d7d33cde60f96433b6dfc5828e42dbf45d76760a0f5bf7ea1e2c02e681b7e6": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "2 Maximal Assistance The patient performs",
-      "sha256": "d86ba6982d4f2ab67ee1d7e3466f5a09db9549695bc5f21c18ba587ca74279af"
-    },
-    "study/53s/row/1b581fe45aa0a83f1fcd@a931713323811917cf7c3c3bddfaaac74dc326872c36901ba0a81f82e9eea223": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "For example to score walk any",
-      "sha256": "29134173d1dc57081bd91dbe5677b1e9e712fa0f7e6c22ae23253432c8b34c79"
-    },
-    "study/53s/row/1b581fe45aa0a83f1fcd@fc5c1b58113c0018a7308ba938197f7914dbda90f2b10897c164309d62454690": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Scoring is further complicated by the",
-      "sha256": "9c5b13119334f1b49b5ae5989f6a22bd6951479fe61c32dca9dbf92ead1aca65"
-    },
-    "study/53s/sentence/1b97bf7fdca2bd1ae939@1b97bf7fdca2bd1ae93950f39c07a71522aca233fd6134509df6e3a8b287c414": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "When analyzing FIM data for outcomes",
-      "sha256": "2d993a15a3ddf224628b69f488dd4c6731e4e2b46f22ccca915e8b9daa54513a"
-    },
-    "study/53s/sentence/cdddd240c2fc663bd99b@cdddd240c2fc663bd99bbd1aba87b6370b143527ce6c411089e76aaac57caa2d": {
-      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "So for the FIM items of",
-      "sha256": "18067cbaace236a0571705e3e52a5266ccf7bb5be921dc7c6fde8e482ead6108"
     },
     "study/55s/sentence/250546dcd0a5afb57e88@250546dcd0a5afb57e88418fd451068fcc7239cbc12e3fb199536d47b13a8539": {
       "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
@@ -157526,24 +157190,6 @@
       "locator": "p. 3451",
       "firstSix": "A recent meta-analysis of the NASCET",
       "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230"
-    },
-    "study/53s/sentence/4e25c4b8676919fcfb52@4e25c4b8676919fcfb5216c2330bac63fd80f4607ed2f015dd9d956c7d109eab": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 83",
-      "firstSix": "5 Exception Household Ambulation The patient",
-      "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8"
-    },
-    "study/53s/sentence/78d0882d6c088b89e87f@78d0882d6c088b89e87f9cdb8e50bd76c6c3add2f0e2b8e955d2b100bd953232": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "HELPER 5 Supervision The patient requires",
-      "sha256": "6d159403d0b0187a5c042059b1bd37dde86073c1a18070187e3ee09e44b58d1b"
-    },
-    "study/53s/sentence/93c6ecad6ac1fecdeea6@93c6ecad6ac1fecdeea6b692c191a0f98672eb44de00893ba1f1d9a41df547d6": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "5 Exception Household Locomotion The patient",
-      "sha256": "cc685f41754883c7b89227fe957ba3d7ab428da72a13da15aace0474692ddb01"
     },
     "study/55s/sentence/78d0882d6c088b89e87f@78d0882d6c088b89e87f9cdb8e50bd76c6c3add2f0e2b8e955d2b100bd953232": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
@@ -403410,18 +403056,6 @@
       "firstSix": "The importance of a PFO as",
       "sha256": "dc8c75ad7860d81891c268444e7db4ba412928dde413459e1d78eb1cb0084e87"
     },
-    "study/53s/sentence/58caf12ff002675b0daf@58caf12ff002675b0daf792c7fc01d56ae0ccd89198931ccac20cddf42dda0c3": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Time to Surgery Guidelines recommend that",
-      "sha256": "960c70259f999a3f74cf81fb5f00793ec0558affc6a3bc701f8bc62377680944"
-    },
-    "study/53s/sentence/5177ded8ccf1d44ab86d@5177ded8ccf1d44ab86d12042825fad771ab1f72fd2c045106988a0bedd987d9": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Recent evidence suggests that minimizing the",
-      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214"
-    },
     "study/53s/row/5af4275c91944ab8a3f4@87e8336c7c238467b88c18397bf384200598314e5ff1e3ed17c531a9025d5103": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 5",
@@ -451843,6 +451477,2076 @@
       "locator": "p. 1180",
       "firstSix": "ARNi therapy increases the risk of",
       "sha256": "b2b0ff4f199d2c019f8cf35b85332192daa9569193ac3a234482287928caaa7b"
+    },
+    "study/53s/row/d67f9488c9a2b2229511@d67f9488c9a2b2229511aa3d6d8e37d2cd6b2eb0ca38dcc77fe9188bf0e96931": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "1 Total Assistance The patient expends",
+      "sha256": "5cf11bef07ca70358ee9d345b2e4f553714b75115c43d393ad3a63f7b6b3c5d4",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 44",
+          "firstSix": "When the assistance of two helpers",
+          "sha256": "d25ee9077a4312938d8ba079a0d00b6aedc56e702cb728ca906c5450c36015cf"
+        }
+      ]
+    },
+    "study/53s/row/700fb33a589baf09b871@700fb33a589baf09b871be35ecf532d023ad2c82fc27558fea699ceb392c5acf": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "2 Maximal Assistance The patient expends",
+      "sha256": "a1be737549a1f22a22e83c0ad8d95c9188217fe4b2be04b79b4d2f7323143693"
+    },
+    "study/53s/row/ec69ea1d5ba356e2dba0@ec69ea1d5ba356e2dba053b16ea6afd99dff0e23d545554f694f750efae11189": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
+    },
+    "study/53s/row/54b3a746a2a48dffbe3c@54b3a746a2a48dffbe3ca0a27b596988e41f444dfa37482c3525cc562d6e4ff4": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7"
+    },
+    "study/53s/row/f8a2ada8add916d2804b@f8a2ada8add916d2804b6ad850cecd360fd9da3895788054236380aa573544d9": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "study/53s/row/f04b9f058b583bbdb8a7@f04b9f058b583bbdb8a7b0cdc64f2bee1ff02095a2aad582f6f1c31ac64fe425": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "6 Modified Independence One or more",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4"
+    },
+    "study/53s/row/2f9fd1f8da534d17746c@2f9fd1f8da534d17746cf00f00398bbdee9124e6be7a3f967b61cf7c81198ec7": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "7 Complete Independence The patient safely",
+      "sha256": "fed87c5e1dc3316fa52ac8f0634ce2f5a674f53580a898a75e162d076f0155b2"
+    },
+    "study/53s/sentence/dd300dabc3ded5f1d9a5@dd300dabc3ded5f1d9a5ab1494d75062fe989ed5477d4bc507c47b7552538679": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "A greater degree of fracture displacement",
+      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "A fracture in the femoral neck",
+          "sha256": "7fe0292c25d514dee0600f21e69ec768838c81f856c83085098203df531ce613"
+        }
+      ]
+    },
+    "study/53s/sentence/f0c130af3910726e3b62@f0c130af3910726e3b62957786be4e3e5c7094a4c7ce2863003f993bfd60f969": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Inadequate fracture reduction is a risk",
+      "sha256": "ab5287d93e285132fd5f5d03b3fba6c3144fe0af79df8cf6bee5b8396e48dd08",
+      "also": [
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "CEPHALOMEDULLARY DEVICE PERTROCHANTERIC FRACTURES In patients",
+          "sha256": "a94f34fb7465b678fcaa314bc87429f6603a775c19b47a480d01e046c4333cd2"
+        }
+      ]
+    },
+    "study/53s/sentence/9c0bc1cb766990762750@9c0bc1cb76699076275041764646289f9260e0d5fea547ecffde201db7a5d377": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "study/53s/sentence/5a491d0c3b4c2b0879aa@5a491d0c3b4c2b0879aabf6b3cd6ffee1923a21453cc573bfee81eab71b6c491": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Panel C shows a hemiarthroplasty and",
+      "sha256": "ffdc0a1f0bdf4e37ea81d11c26b1a1c394ac327adbf7b488a6995d50faabe625"
+    },
+    "study/53s/row/5b4a98f257b7c06fc2a9@c5beec7373a2e752de2162b468a3cfa520dcb7f5ace180f0c6dbb24b80283bf1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d",
+      "also": [
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
+          "sha256": "691e38accbedbc1b0c226f96ad71e019f10a97c993de76b6182379da318ed030"
+        }
+      ]
+    },
+    "study/53s/sentence/71f72c9d1ed2d94dc128@71f72c9d1ed2d94dc1280886f59450b76f125c97e1c377ac2c87eb1317bea005": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Preoperative regional anesthetic with a nerve",
+      "sha256": "dee37dd7788888e23075663d13fb2ad9ab21e558d3a69c164b0623e8a098418d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "The pain relief from the nerve",
+          "sha256": "2e19f15976cc830fcc3a2e302b5afd6e445ed9243af490433656dd3515ae2317"
+        }
+      ]
+    },
+    "study/53s/sentence/f1f96e10383825abc7ab@f1f96e10383825abc7ab28c82dca15168ac41ee1ff8c4369180c04ba91629caa": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "6 Modified Independence One or more",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 91",
+          "firstSix": "2 Maximal Direction The patient solves",
+          "sha256": "45ecb155b205f604d38c75e7ed0336150d2baaaa140144a75b9faf25ba116239"
+        }
+      ]
+    },
+    "study/53s/sentence/64dc2934b857e65b5b57@64dc2934b857e65b5b57a0b91e795d22f9a264f44bc5b1fabd168b44c2cd0ef3": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Plan to prescribe oral bisphosphonates alendronate",
+          "sha256": "03d29bbfee2a16fc1cf4e364fea2a665f232bccefe26674e169f8bf956ebfab0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "Approximately half of all hip fractures",
+          "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
+        }
+      ]
+    },
+    "study/53s/sentence/ae820cf2c4c964bc149e@ae820cf2c4c964bc149ee18edd8ceba9084edbcdfb5a165c1ce60c3b7f06cc6b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Even among patients who were community-dwelling",
+      "sha256": "756a5033fcd57c6dd6719e564093d34d6305eca38f74e05f3370ecd399377264"
+    },
+    "study/53s/sentence/7b18e8223cdd6b038c1f@7b18e8223cdd6b038c1f2f5b009a1f625ec0b3f18d05565007eaec3af5b5f0eb": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "אםJנקבעJמשךJזמןJקצרJיותר J ישJלנמקוJברשומהJהרפואיתJו במכתבJ השחרורJעלJסמךJממצאיJהערכהJתפקודיתJכוללנית",
+      "sha256": "3454e7bde0b07753b58d64819d7bdfbde2564dc26574ceae1d5f2b861ef6ccfe"
+    },
+    "study/53s/sentence/42b37321667d833baf87@42b37321667d833baf87beb81e7862d9606e8ce34b44814433766f9b409bd017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 793",
+      "firstSix": "Key Clinical Points Among those who",
+      "sha256": "549d5953c2b1a95ff3e8f34e82f3a3961c9642caf698c2ff3e4648f3213bf542"
+    },
+    "study/53s/sentence/ade84717ab40d6d31057@ade84717ab40d6d310574c0d5d323c9540b0c7c7e7e2dcdeca4eb611f4fdf316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+    },
+    "study/53s/sentence/a08dace33c8d4f699b56@a08dace33c8d4f699b567b5396247fa35daf99d50990fc67aae55f6e4fdf775f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+    },
+    "study/53s/sentence/0860bcfcbc2744619d68@0860bcfcbc2744619d680804e0527d12d82f719b23899ba94ad67fad1c37ccd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Interestingly the more complex tasks that",
+      "sha256": "39df7f7911288074a667ecb8a1d8a92a8c94542d9bdad0c4f719c032380b369c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "0 Depression Upper extremity ADL Cognition",
+          "sha256": "4af80330c4fe5e9977969638a6eb10fcc5ca0c5c2c73138469c9b4b856e88d0e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "Instrumental tasks also are affected with",
+          "sha256": "9985aa5a5e1317cb93086de26a1f81af40757c7326f41d0409e7a638a427ebcb"
+        }
+      ]
+    },
+    "study/53s/sentence/113d5102e0b0ce917cca@113d5102e0b0ce917ccaf5ef223cdf3cf3cfd92c6ff1fd9c49b38d22aa8b7b8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Approximately half of all hip fractures",
+      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
+    },
+    "study/53s/sentence/b0c7014f49d501244cd4@b0c7014f49d501244cd4814c1885e6545f8ad13e6b7247fa06c2587e39389acb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "The preoperative nerve block often helps",
+      "sha256": "85e4c98f12c755fcc03e71b06e3f8e5ba5c6d1bb03756eed5865ac43b6afdd58"
+    },
+    "study/53s/sentence/bd30b4566e4c4b31ca82@bd30b4566e4c4b31ca8245908b7beed9983cb4db094d30bebcef2e9a9c585d20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "Pharmacologic interventions to prevent secondary fractures",
+      "sha256": "83c25171bd4dfbefe0de5d36218b87ca6481728cb66c11d7d0c342d1979d2255",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "The geriatrician should discuss with the",
+          "sha256": "2885345674b55ffa57e4e38ed03f7f39f51cee83ec1755de1c604ddddce49b0f"
+        }
+      ]
+    },
+    "study/53s/sentence/b40078b399688c425d93@b40078b399688c425d936b5b32c5a114897026693b720c683471a39c986b362d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Precautions to reduce the risk of",
+      "sha256": "1e055c1ca86d6491db93fca0d86df13f552a4425db16ed37ba2589c459c29054",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "In contrast a patient with an",
+          "sha256": "fee3e0f70ccbad3a7c319f532841c56333ef55427d113ddd3e37c565f1a62b7f"
+        },
+        {
+          "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "The hip joint capsule is not",
+          "sha256": "a6361f15f909c2f4ee32e605d0909be25862cc07ed2089f6741edff6b67747d6"
+        }
+      ]
+    },
+    "study/53s/sentence/1d04e690797db33b790a@1d04e690797db33b790a845bc81c847ff155f7afa54f7ae887e056f778372bfe": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff"
+    },
+    "study/53s/sentence/3c1d0b456edf3d94bc00@3c1d0b456edf3d94bc00f322b59964605a724e6b3113ec571537cdcacb856835": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Unless the patient's health status is",
+      "sha256": "91917582725f6173924b88d9e95082c2e9a9ed10f671938d9755257259abb952",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "n engl j med 377 21",
+          "sha256": "0bba256d41849d36578e811acfcf478b777545cf3dc0232ab2e4056556f56825"
+        }
+      ]
+    },
+    "study/53s/sentence/dd5c1f9536bd9d823b10@dd5c1f9536bd9d823b10464c125146e4498ab59b1f5e2274c9a1234952a424d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Care should be taken to prescribe",
+      "sha256": "a746c0edf68766f700035e6ac190a51d6b90a5c5562adad31947902ff35571b5"
+    },
+    "study/53s/sentence/1a3f24800ca93679093d@1a3f24800ca93679093d552421376daadbd6eba460c0395653921223e3d2d815": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
+    },
+    "study/53s/sentence/ee06cebd0374c00f57d1@ee06cebd0374c00f57d1d59f7fc78c72c8ada3c76f4ae7a02524f997c678d0be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "An assessment of the home environment",
+      "sha256": "08dbde5ba18fc36211c9b107ee70e1b91b2b787bb1f4954b6af2c4964bf624b8"
+    },
+    "study/53s/row/33bd922580432696c311@33bd922580432696c31175f006177ad15bd5a4389a35e7cc0725b0556e14d8e3": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.2",
+      "firstSix": "Identify and treat correctable comorbidities immediately",
+      "sha256": "0913dbd3d054f66a96a5267a2289b65b84a8c4f8e0d0dcd95b682f1f5d93d49d"
+    },
+    "study/53s/row/38a5f9a3f7d94b38e1f0@a7c53bea582b6cbc4ec97114d3423205bfd506298abb59f15e6901cffcddd21e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/53s/sentence/8eee98a0d152bf416522@8eee98a0d152bf416522fac8f42ec47330d412466b0f66dda9d27c363570895f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "In the best situation a trained",
+      "sha256": "7ae876f81ee6151fae408cca0c367cacb49302d5f5cb8470ce48b3cab1014473"
+    },
+    "study/53s/row/73bda5e080f641d77d18@59093ee05947d7480e044c2f9586138abb762ff976565128cc9fec9f6dcc2f5c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/53s/row/90414f1d08a21c06ba0d@90414f1d08a21c06ba0d0711dd01d087f26b1ae16217f9aa6bb7d8b9b5f865d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "study/53s/sentence/08aca2a29303a1822bfb@08aca2a29303a1822bfb933944db0839b3d6b8822aa0b489585d97e41fd3d075": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The updated recommendations are clearly denoted",
+          "sha256": "a917b0e81429ea531e96244811516d33aea9e8c2a56c5288b235d94c48e8add5"
+        }
+      ]
+    },
+    "study/53s/sentence/888c7c7a2f576f56ea56@888c7c7a2f576f56ea56f9b15f8c4935722ce221e9bd6d0c24ee85b7823ccdbe": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If history or physical signs suggest",
+      "sha256": "b400240c007f6e07ec03936fee2a3fa2079f4a7cc40a162a58dc6a0c9beef328",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "5.2 Hypocalcemia and Mineral Metabolism Preexisting",
+          "sha256": "2df0d839a8e6461a2d578a6a393f30e6796f0878ebea0dc4519857a9c7ce6826"
+        }
+      ]
+    },
+    "study/53s/row/bfa7a6d951694277fd44@01418ee035b8e8d09b78f959d854b37b5b7912252fe1710fe15b5416e3355ee4": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+          "locator": "section: 1.6.10",
+          "firstSix": "Use an intramedullary nail to treat",
+          "sha256": "104f7f3ab05f51376d56bbd3615353b88c6804a45664f672d4838a4d197d304c"
+        }
+      ]
+    },
+    "study/53s/sentence/d0d9f537e950a1f4d02d@d0d9f537e950a1f4d02de504efe7fabec5e660b0db485a08f806dda99438dbbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "In contrast the blood supply to",
+      "sha256": "b97d3a8ac204e3bfa01dd50fad47b889c795ebf996165d1480d783187d5f7194"
+    },
+    "study/53s/row/5b4a98f257b7c06fc2a9@c6df1347de6476575f731f10833e74bc223adb5dc98a0e171ab8135bf9572389": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "study/53s/row/15ea11b7029ed88a0139@7100b8af5432d696f7e7df67e21302f323e01e3d0795c9c544c2b58aef6e31bd": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "study/53s/row/def7d43007970357438f@82f4337ecfcfbb6c71de3df561bd697f41179b008a8546903a5473166bef7f98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "While physical signs may be unreliable",
+      "sha256": "5613dcaf2522268bdfc0155798b3197ab8d6f560422d162c2515d0558fa7534e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "Worsening of CHF often happens after",
+          "sha256": "756c546d00a64d8c425479a3ebe7713246f1e867e7651367d383129992255da0"
+        }
+      ]
+    },
+    "study/53s/sentence/d2257aacdb8553a6393a@d2257aacdb8553a6393ac3a1d247c721e9fd8599f4704cad5f3057f512e03a20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Individuals with severe cognitive impairment or",
+      "sha256": "6d1e7c7e862335be17a02f5bfc6a27a4dd903e11a2102361f99ca2fa0f606053",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "Alternative approaches may be required",
+          "sha256": "e59d701259602d412b7881055986107637f451626928e484478d1181cd68f09e"
+        }
+      ]
+    },
+    "study/53s/sentence/20fe1b57d7c879e36b0f@20fe1b57d7c879e36b0f7689f934eaf33d5a24c7b8cd53732f287dd01d4750c6": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
+      "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9"
+    },
+    "study/53s/row/f446436f5e9d96f2ebd7@f446436f5e9d96f2ebd7e260ffb436d840f6ff3eb23a0425122ab52d0ce966e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "For individuals with less complex rehabilitation",
+      "sha256": "73576d95da2dbb2faea2e060db3da1e752ff0797171f3530042c6131e3418b40",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "In order to qualify for home",
+          "sha256": "34884ec9f628f712638487f04913f0cdc668b880523a47d5d00c1f9d6d6fc051"
+        }
+      ]
+    },
+    "study/53s/row/a5b8a624d2e9079945e2@a5b8a624d2e9079945e26b00c7d62604827eb4123cde2ffddd633190e4bd9605": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Patients with less complex medical or",
+      "sha256": "c6866dd9513a698b729bd30675adc69bd0cbe7a5232744ec384843a50473c921",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "These patients typically receive interventions from",
+          "sha256": "773b2aa6e0f80e1cc75196b80fe6676712efc7f83795e1c1eaa450ac23f37a75"
+        }
+      ]
+    },
+    "study/53s/row/652630649bba9f4a5ca5@652630649bba9f4a5ca5f46366c4571914f3f174820b2cad249a8d6965ef1c78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "In order to qualify for home",
+      "sha256": "34884ec9f628f712638487f04913f0cdc668b880523a47d5d00c1f9d6d6fc051",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "Since rehabilitation will be delivered by",
+          "sha256": "a7939c1db364c37e56f4f0539afabc096dfdc9a2d0e0c126518d026605d98369"
+        }
+      ]
+    },
+    "study/53s/sentence/d06eb72357470611d83f@d06eb72357470611d83f605847b3f86f92164e8c8807d1cdcf112caa3bb039e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "A systematic review and meta-analysis of",
+      "sha256": "1f9804315996fbade6c7c9a1c0f9baa166942f699c78e532a37ceccfb40147cd"
+    },
+    "study/53s/sentence/a8e20b931ab075b67799@a8e20b931ab075b677996daff4e23bce133d842131b0df6a553bd4f42470f644": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "For example if a patient had",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f"
+    },
+    "study/53s/sentence/492bfaa95eabe532e6d2@492bfaa95eabe532e6d20c668c7caa317bb98378da16d79eb73e64aaea7757f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Therefore if not performed recently a",
+      "sha256": "ff0a650778c4cba94ebc51e1a6313339c2f3d6876af7cf3756872c0dbeac234e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 798",
+          "firstSix": "If antiresorptive therapy is being considered",
+          "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+        }
+      ]
+    },
+    "study/53s/sentence/e00f42e49dda4b65cf2b@e00f42e49dda4b65cf2b547e95b07a6dd717ef0af5d4e35c8952c44433a91da1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/sentence/edaaa1a3138df3dbf550@edaaa1a3138df3dbf550cebcc5a59503aac7ee61979e4346b958facc22e9fd51": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
+      "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
+    },
+    "study/53s/row/d53626b0e914758f172d@d53626b0e914758f172de6f7801796ecb63cdd3ba5c486191cac348b654ab176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Patients with complex medical or rehabilitation",
+      "sha256": "bd5eea30ac94f3e3f25c561e921142847ced7d39593ba2dbb1878b00fe8d1f67",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "The requirements for acute rehabilitation are",
+          "sha256": "09e7e5c91138d9566e2c829f42717dda2c250eb1d324f1de28a82965d857ae56"
+        }
+      ]
+    },
+    "study/53s/sentence/49e75349ddbcaa18443e@49e75349ddbcaa18443e5ec925f14ff89564444e2c63f2e4beaecfc5b2fce41c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Based on current recommendations DVT prophylaxis",
+      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
+    },
+    "study/53s/sentence/eb9aa6a346ad4652795e@eb9aa6a346ad4652795e31effb98500e323efbb2a5e8c73f6c9cbf13b0273e54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "A falls history should be obtained",
+      "sha256": "e009350714628094d254c2f2a00f913fb6deb6eb30520c11b05d279f92845aa8"
+    },
+    "study/53s/sentence/8e640b3623ecf8f539ea@8e640b3623ecf8f539eafe5216db691f17e821563bd9faf70d87f8fa4c47ba7d": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Observational studies have identified several risk",
+      "sha256": "51e83125c8fcc7d56385e611e1b65296003783b40fb4844e468213092adc575c"
+    },
+    "study/53s/row/bfa7a6d951694277fd44@6b6855a96f73017d680ffd23191ecc9b7a6cf77486cb2e7953e71dc1329fe1cf": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+    },
+    "study/53s/sentence/ac71d6ca5450fdc138f8@ac71d6ca5450fdc138f8a65f589eb0e5f4c06062d4418f5a09fe31f4094e2d99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Delirium is a common occurrence both",
+      "sha256": "f5218d6fd878cad5f02d6a03ee3eb42a21bf5cde7e238fe59b6679004fca60c3"
+    },
+    "study/53s/sentence/3cc7688601fcbb2f1246@3cc7688601fcbb2f1246f71f8722980b6d77bf272be4fa616bad24a818a7d8be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "They should also be informed that",
+      "sha256": "a7017eeeb3d1693028a2fe37dc7c98708d45bae56cec0da6f60fe39ea408af0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "Depression upper extremity ADL and cognitive",
+          "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "Patients may endorse depressive symptoms during",
+          "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
+        }
+      ]
+    },
+    "study/53s/row/da4f29cf63476d033b5b@da4f29cf63476d033b5bfe6ed1b55669c42e7167fb243938a9a94cbbe4bd660f": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "study/53s/sentence/7aeb907ad126850a91e4@7aeb907ad126850a91e4608042d7535f7d13c1a2b99c59ab1d19e074890642c3": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Reclast is contraindicated in patients with",
+      "sha256": "568fdc635997371fec6635ed297731e8dc0469d595bbbe26f5ce4a719c0e2feb"
+    },
+    "study/53s/sentence/6c9fb5d53765d3ce4dcf@6c9fb5d53765d3ce4dcfa6d8cf4135dac5748ebe9a630d3e0e9e895b2a8f46d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Transfusions should be reserved for patients",
+      "sha256": "c8cbcc90371fc5f4cce501db6d24ac4ee84946d894525bc68aede1d476668280"
+    },
+    "study/53s/sentence/f053a1e25cc8bc3cbab8@f053a1e25cc8bc3cbab8494f7086131b53dd4d6ac88aaa681b5eaa76c56a746a": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Time to Surgery Guidelines recommend that",
+      "sha256": "960c70259f999a3f74cf81fb5f00793ec0558affc6a3bc701f8bc62377680944"
+    },
+    "study/53s/sentence/78376baa15a95f01cce9@78376baa15a95f01cce9c8c0559eb8927ad8d7c043205a286268904d6d82d424": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "study/53s/sentence/e2d2e4847744adacdd82@e2d2e4847744adacdd825c196aff2091ba20a03c5d02112b266efb832c359326": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Pressure ulcers are common after hip",
+      "sha256": "34329cd8d9248c9af7dc53537da230a2417c4fdaaaaf5ec2f271995381e78d44"
+    },
+    "study/53s/sentence/52fb2e9cac32afb6202f@52fb2e9cac32afb6202fa9e4426825ba20a4408a593fa68fd8b902b25182573d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 802",
+      "firstSix": "Are there signs of active depression",
+      "sha256": "6f5ca30daa33bbcdd80966aff441b5d7a91ce28a6a9e1e32cb6f183fdfef111e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "Patients may endorse depressive symptoms during",
+          "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
+        }
+      ]
+    },
+    "study/53s/sentence/1708b96b0ac1e8a2fd11@1708b96b0ac1e8a2fd11816125e893976835042bbf0432d76253f630f209e3bd": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This lack of responsiveness indicates FIM",
+      "sha256": "b268a412b62e2713cc675803cbeb344c11aa2b4610a7cb29fdd5b02059364dca"
+    },
+    "study/53s/sentence/5a2136290dcf9eed8163@5a2136290dcf9eed816391fa1cf68b40f9cf5b91f0433f15b6175023eebd5cec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Up to 50 of older adults",
+      "sha256": "71be56b4cae18a239fd6d4b3dbfc540ffdef3bc5676ae7e31b4b4368497618d0"
+    },
+    "study/53s/sentence/66645b69ae912ee52c18@66645b69ae912ee52c1849981e85bf65e004ac132f4d4f8ff83a0f9cd8e9d76e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 802",
+      "firstSix": "However home-based exercise programs for hip",
+      "sha256": "d2cc1f1b70881bac0ef122c2c2a3fc8b85e4cf5291753dc563765edc07dccdb8"
+    },
+    "study/53s/sentence/18f78b1efa07ef3c43b2@18f78b1efa07ef3c43b2aff717b13a0dd4bce536beb073181cabd2f059d7f168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Not all patients have access to",
+      "sha256": "389bed8a2bbdd4f43b61fec2b982c0577b2494163704396b736de3cbb82fdda9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 798",
+          "firstSix": "This can also be a major",
+          "sha256": "5b4c04991928189a8d587c25e411e3bf51d01d46106dbebac9e8766b696747fa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 798",
+          "firstSix": "In collaboration with the interdisciplinary team",
+          "sha256": "fb0ae96a19287f389c25270f63a4105b2c0b52f6f0e711bb312dfaa025168b09"
+        }
+      ]
+    },
+    "study/53s/sentence/8d9d60a02e3bad0a9f0e@8d9d60a02e3bad0a9f0e369c463b88e1e5b9e97e96ebac369ebff362592e28ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "For example if a patient had",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f"
+    },
+    "study/53s/row/ad1f040e8f0abb4e8967@ad1f040e8f0abb4e8967c38ffbfab4177650c58beb2062f90c2c584e93989e3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "The optimal heart rate goal is",
+      "sha256": "44acef42257fca324d21d7088a7b419bae7111b0112ac1356f7b4bfe085030a0",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+          "locator": "section: 1.2.2",
+          "firstSix": "Identify and treat correctable comorbidities immediately",
+          "sha256": "0913dbd3d054f66a96a5267a2289b65b84a8c4f8e0d0dcd95b682f1f5d93d49d"
+        }
+      ]
+    },
+    "study/53s/row/38a5f9a3f7d94b38e1f0@46240b619153792a5ea122b4d8a70a36645e59e009e6e73d158a9fee162c3cfb": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "By convention fractures of the femoral",
+          "sha256": "6e6ca0eab97d9347664c95be0f460d43ffc9b98527cc22bd06afaf9a32d17a1a"
+        },
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "8 View background material via the",
+          "sha256": "71fcd2aa6f2db0c5795f52e5bdbd918a89792bb8ca266142f4daa97d902881a6"
+        }
+      ]
+    },
+    "study/53s/row/73bda5e080f641d77d18@2c6933dc0fd1fb9bdb636f5f28bba85d120f3a4211b91d0897fc405b524ed4e0": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "By convention fractures of the femoral",
+      "sha256": "6e6ca0eab97d9347664c95be0f460d43ffc9b98527cc22bd06afaf9a32d17a1a",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Femoral-neck fracture 60 yr of age",
+          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+        }
+      ]
+    },
+    "study/53s/sentence/df857ef71cf457bdd267@df857ef71cf457bdd2672e8b626d80585a3fb72823db17a41ffa55f5ec965e02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Continued monitoring by the geriatrician of",
+      "sha256": "2fc08f89246c8d74901e12d49c49e28dec4e85968cd51d92e04071494bdd46c9"
+    },
+    "study/53s/sentence/7324b3725d302eaa66ba@7324b3725d302eaa66bad86acccf50d7ac506745e5d1d4c365a757b35035bb2b": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.11.2",
+      "firstSix": "Choose either LMWH starting 6 to12",
+      "sha256": "0ef79ff65dc27a056c4bc5a356027c28d4209975a008232dea48f184849d6036"
+    },
+    "study/53s/sentence/bbc921e6d0cf11688bcb@bbc921e6d0cf11688bcb8d1e307c465fac528d7025174708594743e4b28700bb": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.3.4",
+      "firstSix": "Offer paracetamol every 6 hours preoperatively",
+      "sha256": "0f5ec662875df635ca073125ee77c2a20069f0c0db6c1933e8cf0657d578682e"
+    },
+    "study/53s/row/0ec03a369e27803b4888@eaa541c98b6a01caf738ca70f7aea0cc5536932b4998b166dde032b5dc4ad807": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/53s/row/caeadde91219c164469c@caeadde91219c164469cb6f70abae7a3ceb7de16e0ca17ceb92b79c066f0ded0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Very functional patients with capable families",
+      "sha256": "28e089c3072836c5a6c2b0e2124d071f64c52d7d4ffe651aefa7fd51b6ee7b25"
+    },
+    "study/53s/sentence/48a2a2cf56f184f96944@48a2a2cf56f184f969441545fb18dec651020076441638b6ce94431ce1aa9d28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "No differences have been found in",
+      "sha256": "582858b6b44f353f13cb2a84acb8fe3436fee2202a0fd4dc08d7ae2c35683ba0",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "The incidence of postoperative delirium was",
+          "sha256": "3164e06dcef684aaa4c221982403b8c5f0917b774d1092ea5b0f1b87082f428d"
+        },
+        {
+          "source": "guidelines/PubMed-34928310-Li-2022-JAMA-RAGA-regional-vs-general-hip-fracture-delirium-abstract.txt",
+          "locator": "section: CONCLUSIONS AND RELEVANCE",
+          "firstSix": "In patients aged 65 years and",
+          "sha256": "37308bc47f6bd7b90e5ced62780e82b39b8e85f4c323c781e3bf7368419df34d"
+        }
+      ]
+    },
+    "study/53s/sentence/7a285fd69d5efa3932a8@7a285fd69d5efa3932a848f598899a465d8f7266aba2582da23f88a50dc5112f": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "also": [
+        {
+          "source": "guidelines/PubMed-38319797-2024-hip-fracture-DOAC-consensus-abstract.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Four consensus statements were achieved peripheral",
+          "sha256": "ef87e16e1179ca6749b98839924e3475e4c0312b38f97a307179f243727623c9"
+        }
+      ]
+    },
+    "study/53s/sentence/e9156825ec366d0e0db9@e9156825ec366d0e0db9f230df358adf874f898684bca7f4a01867a6a2fc4d71": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "study/53s/sentence/8504fc049a6e0022e8d2@8504fc049a6e0022e8d2ec6f2672b13bb01cc6e4a489d882d8605cb13e39ddc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Deep breathing exercises with or without",
+      "sha256": "9f19e565b9564b8b683862535d11c41d75fe69a6481410a66cad7e142a602127"
+    },
+    "study/53s/row/8bc10cf7f149cf4a6962@8bc10cf7f149cf4a6962caac03b91bd1fb0d4bab722d0910f0eb8d2866d7b8e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "A fracture in the femoral neck",
+      "sha256": "7fe0292c25d514dee0600f21e69ec768838c81f856c83085098203df531ce613",
+      "also": [
+        {
+          "source": "guidelines/AAOS-OrthoInfo-Osteonecrosis-of-the-Hip.html",
+          "locator": "section: Symptoms",
+          "firstSix": "This may lead to a dull",
+          "sha256": "bb840313dfa5e96e113381691da240f7e8ca0988aab536269806d2b4e8dc87ff"
+        },
+        {
+          "source": "guidelines/AAOS-OrthoInfo-Osteonecrosis-of-the-Hip.html",
+          "locator": "section: Imaging Tests",
+          "firstSix": "X-rays are used to determine whether",
+          "sha256": "86c7f923237bd777e539a2c94d3818b25a750026026dd3b76e2bba50808c6e02"
+        }
+      ]
+    },
+    "study/53s/sentence/fe250a97850f56ba7cbe@fe250a97850f56ba7cbe5345c9fd3dc8ee834ed6d11c6b2e2e4c483e6edecebd": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
+      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248"
+    },
+    "study/53s/sentence/c4d1304737ec05c4221d@c4d1304737ec05c4221d8b5b7b470ece0469b6464c7f238b0e3f7f6ed9232309": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 91",
+      "firstSix": "2 Maximal Direction The patient solves",
+      "sha256": "45ecb155b205f604d38c75e7ed0336150d2baaaa140144a75b9faf25ba116239",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 91",
+          "firstSix": "The patient needs direction more than",
+          "sha256": "f5e95f241e8df3f7fa3112df1fadec1b2fe3580bdb255f25f3cfe96bbaedbad5"
+        },
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 47",
+          "firstSix": "III 9 DESCRIPTION OF THE LEVELS",
+          "sha256": "ed80139331f89e01f4acd612318eb2c793149192c4ef2789ac0929ced82a0f0f"
+        }
+      ]
+    },
+    "study/53s/sentence/e2156ad0a142dd58865a@e2156ad0a142dd58865a662cd6e4aeedd920075bf706ac8b2005759670e2757e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Causes of death in women and",
+      "sha256": "0b45e5615ac42b5b1e1a9320661aa5c37c3d534a0fca1720c35667d1ba2ccbdf"
+    },
+    "study/53s/row/518f07273556d816206c@518f07273556d816206cf2b9d8545959f6611e504eb5b545a5e5374334e458e5": {
+      "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In accordance with the restrictive strategy",
+      "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+    },
+    "study/53s/sentence/5c5750a0e6b9c51385b1@5c5750a0e6b9c51385b1334ed999eb67f87acb7380f2a742d351b1d24e20e676": {
+      "source": "Hazzard 8e",
+      "locator": "p. 802",
+      "firstSix": "Although hip protectors have received attention",
+      "sha256": "7b26dddc2c153f78208d22926f5fb592b8d5d9cfec9b0668854084dec8a4c109",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 802",
+          "firstSix": "As a result these devices should",
+          "sha256": "d70adebcee7f91374906e517615b53bdd2058a5f70cc4b6b03a84f0fe80ae168"
+        }
+      ]
+    },
+    "study/53s/sentence/926594428bb79dfcfa7f@926594428bb79dfcfa7f101d67f8a68c8915010384113296de35337ee3c6d551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "While a patient's medical diagnoses and",
+      "sha256": "51a907b572ed9929fc7648b111c41e422bb10fe68cf38f25db9bf9a67abdd2db"
+    },
+    "study/53s/sentence/287a875b1488b6678341@287a875b1488b66783418630c0cdcd086cddf93cd8fbdec300a12b0bc73c59e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Patients having pain with gentle rolling",
+      "sha256": "8b36b18ed3cce3eff246bd687af009f0f7ac90a74ee6bc5303c2869ee381bf52",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "If plain radiographs are negative magnetic",
+          "sha256": "1b050ca71e90e0ba35cfb2b25173ce98ee51aff7cb4b325e6cff72fc38d5d2c8"
+        }
+      ]
+    },
+    "study/53s/sentence/3c835d991d9dd5c0c499@3c835d991d9dd5c0c499db68234e5e1d78588f672d2ef6605fc180e3497c0214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Care should be taken to prescribe",
+      "sha256": "a746c0edf68766f700035e6ac190a51d6b90a5c5562adad31947902ff35571b5"
+    },
+    "study/53s/sentence/1a15e64d0586439b52dd@1a15e64d0586439b52dd2d3ec7e6a6df6546cddbc8753591fca2ded8d0673159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "For example if a patient had",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f"
+    },
+    "study/53s/sentence/6f29a093d7c12fc8653b@6f29a093d7c12fc8653b13bb5a3bc36e43f806ad7a29e579941ef9d0394b72d9": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.1.1",
+      "firstSix": "If MRI is not available within",
+      "sha256": "11da019c61e5e980360aa43f12890d5d83d7c0fae55797ec11fc7dbd815830aa"
+    },
+    "study/53s/sentence/755ff952565f7081b845@755ff952565f7081b845af199b3e19292ec7b58f0cf2a0202d2906a2744ac2c0": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.3.5",
+      "firstSix": "Offer additional opioids if paracetamol alone",
+      "sha256": "43c0048b9cf77d64dab485c3eed1a7748f181a8ed983218c248002a05949815d",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+          "locator": "section: 1.3.6",
+          "firstSix": "Consider adding nerve blocks if paracetamol",
+          "sha256": "c81fd4f6df4d511f551ffa0ccb769663bd7ad7bcb0af9e496c73e6f5779d0b3b"
+        }
+      ]
+    },
+    "study/53s/sentence/075203556e693397cb4b@075203556e693397cb4baa7952f7d4793d8edc4787f72a7c6187976fd5c4de73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "The patient may not have an",
+      "sha256": "d19def9093ea93bacebd813ab211a00dfb4f43edc7acb9284ec9af6dbce5b9d4"
+    },
+    "study/53s/sentence/891caad709ab71785f50@891caad709ab71785f50d079405d026696c9a29c186f38fb8f6e89afdc9f39ab": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.11.2",
+      "firstSix": "Offer VTE prophylaxis for a month",
+      "sha256": "f3931102887866044b10be40a616890016eee668bff9ea02ecc3dec805523d66",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+          "locator": "section: 1.11.2",
+          "firstSix": "Choose either LMWH starting 6 to12",
+          "sha256": "0ef79ff65dc27a056c4bc5a356027c28d4209975a008232dea48f184849d6036"
+        }
+      ]
+    },
+    "study/53s/sentence/cc8acfbf367996d9bfeb@cc8acfbf367996d9bfeb4e7c68803ba1f34b92a5dab5550ff09b8ae24c4afd8f": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ב דרגתJהתיפקודJהגופניJוהקוגנטיביJלפניJהארועJ JקיומןJשלJמגבל ותJקודמותJ בתפקודJJאינוJמהווהJהתוויתJנגדJלשיקום JJ",
+      "sha256": "f8763761cdcfce4ee280672562fcf0d70df636e6b5958c6ad0399d2873c59c46"
+    },
+    "study/53s/sentence/a49c6bb4e79320f4aa2a@a49c6bb4e79320f4aa2a3bbe564f617e3ed5fe301ad4eb4a97b925e14e0b464a": {
+      "source": "guidelines/PubMed-19484841-Baumgarten-2009-JAGS-pressure-ulcers-hip-fracture-continuum-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In 658 study participants the APU",
+      "sha256": "19874100fc298b48fce44cc5212e57213f4fc5386d35bfb4073f2a00183cffa8",
+      "also": [
+        {
+          "source": "guidelines/PubMed-19484841-Baumgarten-2009-JAGS-pressure-ulcers-hip-fracture-continuum-abstract.txt",
+          "locator": "section: MEASUREMENTS",
+          "firstSix": "A full-body skin examination was conducted",
+          "sha256": "f9a96135d69263cf07f01b878584e259ebad5bb5974784612cd82239e1ce91a9"
+        }
+      ]
+    },
+    "study/53s/sentence/753a6b7be49cf89f7edf@753a6b7be49cf89f7edf9c8ec20f11fb65546c0ce1d805b75f792fde3248b9b0": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "study/53s/sentence/f2fdc31ff07120d5e599@f2fdc31ff07120d5e599b1f09b7594a43edb3a4521ccdbdd0bf39e365ca49797": {
+      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "The infusions were first administered within",
+      "sha256": "434518c63545c2add13704639a1730e490fa406f25924e5ce53665a62592ca37",
+      "also": [
+        {
+          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "All patients mean age 74.5 years",
+          "sha256": "bc7b5c50bd7c5e95f30d5b01251d167b7db962aed6ea9336c0efe6c7bab27386"
+        }
+      ]
+    },
+    "study/53s/sentence/0990fce1538c2dff5a9d@0990fce1538c2dff5a9d417c270208758137a18f22a6491e5fa76ac61c853006": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "Older men with hip fracture also",
+      "sha256": "7b73c5e1b95fa6c85d99560e1d1d1d4611b692fe30a5e5482e22f49f7cff8115"
+    },
+    "study/53s/sentence/e2fe8b3742563ae5a32a@e2fe8b3742563ae5a32ae1d1aa84b9c0b9f68a66b74b60b4e5d2df3c7a04c058": {
+      "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "Trials tested hard or soft hip",
+      "sha256": "00accf65dc4ee28845025ecaaf256dc45000835ccc781db03e645303d2944f05",
+      "also": [
+        {
+          "source": "guidelines/PubMed-24687239-hip-protectors-Cochrane-abstract.txt",
+          "locator": "section: MAIN RESULTS",
+          "firstSix": "AUTHORS CONCLUSIONS Hip protectors probably reduce",
+          "sha256": "eb6c8f53e3d2a9ad0a6242e3a6c61137c4a86f5a9d3c1f142d08d8dfa726ce06"
+        }
+      ]
+    },
+    "study/53s/sentence/72f3c5f43d0518d39286@72f3c5f43d0518d39286453f3fcde7d9d6188e6cfa745825462128dcc7c9135a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Interestingly one study showed that men",
+      "sha256": "b4958815a99b48e0b08ab8ce972260ac2f576d1b2735a02e6155b825544b429b"
+    },
+    "study/53s/row/15ea11b7029ed88a0139@b55dd191d66f6fa4c506c3a6ba41b5e325ce7f347cc9d0cdaf68a44af6d8e026": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Another moderate strength study Hardy 1998",
+      "sha256": "2749b2c06dbd101f8b22aeb753d494dcfc837ac2ab6dd32b5a184b97a4072d45",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "A meta-analysis of eight randomized trials",
+          "sha256": "5a0da54ffa86b797a226f32cff49bce81c6b950644bc0cd362c4cea384bedac5"
+        }
+      ]
+    },
+    "study/53s/sentence/bc8d3aea9ba4667b9067@bc8d3aea9ba4667b9067c74e9409185f114851946832cac668e7dd21b88a43d1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Surgical decision making must account for",
+      "sha256": "bfcd4d5d46cd63ff87e42ef9c7b864a3f6432d6afe1f5ba0fb9530e830aaa1c2"
+    },
+    "study/53s/sentence/488e816a39450bcfadf5@488e816a39450bcfadf52f8ca290d75751cefc87bb3d069de31585d46404af27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "This complication not only increases the",
+      "sha256": "538b72a465bbe841015e3ca3d1ba3ef1522d04a18267bd54c847e2e7bc5c974b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 795",
+          "firstSix": "The presence of delirium and cognitive",
+          "sha256": "41ab6083f1eb8ffaca7f7995f9ff3a58df12c41afcded1dbc7dd123af9a2dffc"
+        }
+      ]
+    },
+    "study/53s/sentence/bf8fe9928438f52c69e2@bf8fe9928438f52c69e2a0c08f5907c287c2935463fa5397e4bd4b21f8fe447b": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "III 3 PROCEDURES FOR SCORING THE",
+      "sha256": "3605c027357791adc60cf097428676d48596f2a4c496f0374ed3494692ca1e92",
+      "also": [
+        {
+          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+          "locator": "PDF p. 41",
+          "firstSix": "A score of one 1 indicates",
+          "sha256": "957ef6865701534b5b0b96bc2fe88dc3733cddb473b61779d409a718d50f109b"
+        },
+        {
+          "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "18 Functional Independence Measure Items Motor",
+          "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+        }
+      ]
+    },
+    "study/53s/sentence/56d94fa94b427b4db5b4@56d94fa94b427b4db5b4096ddc948a9086742ee420121e8efe10ac45c6119b8e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Panel B shows internal fixation with",
+      "sha256": "a1d4bf4cda1b62efdf88629053596b39a5766bbb1a10930bb3656e67e329e4fa",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "The same fixation is recommended for",
+          "sha256": "42fb1e98090fa55b6d43de84f7dff4d4ffe18a318b422e9a1860f2a1e7323447"
+        },
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Failure rates of the resultant fixation",
+          "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+        }
+      ]
+    },
+    "study/53s/sentence/7b46b311b47db97fdc83@7b46b311b47db97fdc8356545a2c79f9059581df43956af5348b7a204c2ea7ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Early mobilization has been shown to",
+      "sha256": "47c21cfe94d736906427d52b011621d5d9beea299b27a2806a28d89fa8bed222"
+    },
+    "study/53s/sentence/8770da8f735d65312e73@8770da8f735d65312e73eaf9aab6a3c03829ea4171864ecfd7723916003ac2a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Studies of proactive geriatric consultation with",
+      "sha256": "9ca2b4bc43f59aa3c8f39d2a5d26f87a0a4f19a4fcee95d344d286086f597ff4"
+    },
+    "study/53s/sentence/cd55c43537bbfbe58c24@cd55c43537bbfbe58c245f65104bdf61b4dca4b6b3e60a3585ccb89972ce2e33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "The determination of what may be",
+      "sha256": "b70041ea04a30cff77405e7bd547c303ee3d24263238434262d2ce06cbecc539"
+    },
+    "study/53s/row/df8337be1d5a9676fb8d@df8337be1d5a9676fb8d8e412291deecb3dc8a74ae919aef937dd162c4639e29": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.8.4",
+      "firstSix": "Consider early supported discharge as part",
+      "sha256": "06dc19812deaaf732dd6edffcf7655cd3c78d190209fdad96e61517496d32cc9",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+          "locator": "section: 1.8.6",
+          "firstSix": "People admitted from care or nursing",
+          "sha256": "ae9aa28b98830a22b32d024adca52b1153f1e983f63cace19bd756ddb7cc2864"
+        }
+      ]
+    },
+    "study/53s/sentence/d1640b2eede615d5be86@d1640b2eede615d5be86990f88c650d631602ca6dfd9668024a7f8ab6c221d86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 685",
+      "firstSix": "Routine skin inspection should occur daily",
+      "sha256": "9feda2216ca49a54cbfefe0032f183c7b75df6075157118a827341be130a6c77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 801",
+          "firstSix": "Despite ongoing therapy by rehabilitation professionals",
+          "sha256": "f12d7d3f245109dadf72521f316d6afd4ff677a5ca6517a8e5b5252c78a14d63"
+        }
+      ]
+    },
+    "study/53s/sentence/f3d63d35d5dbdc255384@f3d63d35d5dbdc255384062b0ceeeaa0582f54f3e6b771a8694dba9fa08c57dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Postoperative pulmonary complications are among the",
+      "sha256": "9d95e1e87175c149e492b4b69347ccba752a885f5c1ae6cb3e27b8b8be68bec5"
+    },
+    "study/53s/sentence/b2a0d2ada8773462f7e1@b2a0d2ada8773462f7e11568ea4b3781885e4c2c7ebb232562d7dbf9472dc0a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "MRI is more sensitive than computed",
+      "sha256": "fa56f5d5636aa3b248900ec4195b1c51a08d04f24917013cb7bb96733c8a74fd"
+    },
+    "study/53s/sentence/84dd222e80d32fbf4585@84dd222e80d32fbf4585c80cd3e32fd0c029b97367cd6bb59baff9e291655dfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Underlying dementia is a major risk",
+      "sha256": "867ef6f44a9acd9553be1cb1130ee083e166ca085f857e4d497a0d09e133b2ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 795",
+          "firstSix": "Among hip fracture patients admission from",
+          "sha256": "63a4e7955d784e1370825de52856a001f4ca278d2b5885553def723e6e554f66"
+        }
+      ]
+    },
+    "study/53s/sentence/8d9d35bfe6fec90541f4@8d9d35bfe6fec90541f4d72c02c59105b4c084daeeada6bc0d68ab64c625e3f6": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Unfortunately most risk factors are not",
+      "sha256": "a6425bf05e697a9e997afce7aa8fa51c235e620e1ada0a7a2ff840899652927a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 796",
+          "firstSix": "The Geriatrician's Role in Preoperative Care",
+          "sha256": "8cfe2eb2ab28e1616f75806fce54b239a2f1e2a35238706440e9660af44c6c87"
+        }
+      ]
+    },
+    "study/53s/sentence/0a96268c9cb8a0390c6b@0a96268c9cb8a0390c6bf5dba5d3c383f775710686f4f9a496e1f3840b503518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Most hip fracture patients plateau in",
+      "sha256": "37854a13ed5a48b81b86589d7a09d149c153266c62bb3d601450948f4ecb7a7d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 801",
+          "firstSix": "The occurrence of complications may alter",
+          "sha256": "6e1e3dd37b1e4148804d7671beba74491f78f930bdce13f9166b3de5fad41dfd"
+        }
+      ]
+    },
+    "study/53s/sentence/9f0883939b342fe0a6f4@9f0883939b342fe0a6f4670b724fa18cec49730881f75a63696ec606d47356ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/row/0ec03a369e27803b4888@d926dfee5514a7e9c28ef9b5fb88ce45c0ab465b1dc8c32b88ebdaa48dc293eb": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.6.3",
+      "firstSix": "Consider total hip replacement rather than",
+      "sha256": "75efb198a25143f08657bfc950a04e49bf3fbbb8de94db7b9a7698334dab56a4"
+    },
+    "study/53s/sentence/66ce014559265e41aa62@66ce014559265e41aa62208b281895ebc49d1a0b7cf3974262bc4cdb26e04dfc": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "n engl j med 377 21",
+      "sha256": "ce71e1115e54a3482b8783f152ee092686be94a152a361ae29d7b493648bf9d8"
+    },
+    "study/53s/row/e2a3f1e3e3dcb757c532@e2a3f1e3e3dcb757c532771f239fc1c00daaa5f83fb4b14eac163baba82bd130": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "The geriatrician must monitor the patient",
+      "sha256": "eea1642598f9a8b46aa30705e92c3b1e52d29849e411712f9e6acd07bd8ef437"
+    },
+    "study/53s/row/bfa7a6d951694277fd44@d4e714fe54d312e7cb8eba4b9fff8c88ca27a6ad6e6119dec033ba5a7c073050": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+    },
+    "study/53s/sentence/3dc865135ef162561d1a@3dc865135ef162561d1a0614c4bbd990d831ce669832687d9cc6b9cc97aed56f": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "TRANSFUSION A blood transfusion threshold of",
+      "sha256": "4eb4ff18bb37c65b543e3403025e53c3d0092e6a70f503ca3e8dff961a3b6987",
+      "also": [
+        {
+          "source": "guidelines/AABB-2023-Carson-red-cell-transfusion-guideline-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "In accordance with the restrictive strategy",
+          "sha256": "09821ec44a02ad59af5e81e4d1702234f2821c102fba596702f1d5d1919b7a72"
+        }
+      ]
+    },
+    "study/53s/sentence/78a7e5141eb247c2ccc8@78a7e5141eb247c2ccc84bd03e876e16936e3a11ae2d3b54beaef2622abca8fa": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Perform surgery on the day of",
+      "sha256": "ddfce6e1e93cc8f6880ba313fae4b58d825a05be5fba3461e9926b05f1a679b5"
+    },
+    "study/53s/sentence/bb749f7fd7156d678f57@bb749f7fd7156d678f57b0ea972216adce54beeac4a0d5aede6708d22a0a770a": {
+      "source": "guidelines/PubMed-31557429-HEALTH-2019-NEJM-total-hip-arthroplasty-vs-hemiarthroplasty-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Among independently ambulating patients with displaced",
+      "sha256": "5e953436fa4b235447f292d8c7f5f5dbd99609529939a0fcd5b3a9661947f5c0"
+    },
+    "study/53s/sentence/cb48e7d277e27348e204@cb48e7d277e27348e20404d15f6f24a6838df375eaab0f8fc511a87ad6f2c670": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "More striking is the proportion of",
+      "sha256": "87e87c7140130bc653b4ff0c58441239c8a1f3c98dc44890a117b5aed61233aa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "Figure 53-4 shows the proportion of",
+          "sha256": "4b8c7318de3902babb80860046a00b39ba1a2441cde589f037624a04af6199b8"
+        }
+      ]
+    },
+    "study/53s/sentence/3d88bce4ed6e2296da06@3d88bce4ed6e2296da066dc10b1bd64ef175c86d4521fa6b55ec1ae546bb0534": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Perioperative Care Comprehensive interdisciplinary care in",
+      "sha256": "c9ce192c4b96def95caa9494d902fc86252422e10aed620379c035b55347e843"
+    },
+    "study/53s/sentence/9761569d9a0d649aa8f2@9761569d9a0d649aa8f2ae91a23fd0015c2d69ed29bbcda82ea59f158b1b4253": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "For example if a patient had",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f"
+    },
+    "study/53s/row/4c799e97623761cbc266@a8a19b00879b3c15cb7b4433c72b55fe0f40860089c896e6a67f5de3b34b3080": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "probability DVT likely should initially undergo",
+      "sha256": "9fb315b57011123114ce0721caf7c3ba879c5c86a2aa5b2a7fe9315ad97441dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1518",
+          "firstSix": "If the d-dimer result is negative",
+          "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+        }
+      ]
+    },
+    "study/53s/sentence/06fc86d2eaefc0a170ac@06fc86d2eaefc0a170ac29f4059d27a40a87f5e33e16e39a26686374f51dceb6": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.1",
+      "firstSix": "Perform surgery on the day of",
+      "sha256": "ddfce6e1e93cc8f6880ba313fae4b58d825a05be5fba3461e9926b05f1a679b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "Patients should be mobilized the day",
+          "sha256": "962ea623aab3e9ed4ef20aff61fe8298ad8853498b1146a747d5d9de9157171f"
+        }
+      ]
+    },
+    "study/53s/sentence/e1bcf10e82e16abae2cf@e1bcf10e82e16abae2cf77eed03671754140b2f9cb7d1b92d79fc76042ef9764": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
+    },
+    "study/53s/sentence/851b71253fe2aae421ee@851b71253fe2aae421eead672d3faccb34d58a8316c42b12ab9cc38dad1cfbea": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82"
+    },
+    "study/53s/sentence/04c2cd4f96b02210e130@04c2cd4f96b02210e13030ff5efd8406d02fee89f186fba3e8dad92d8958d7d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Compared to younger patients those who",
+      "sha256": "f486b9f69b7a6c3a30e9c746f0fd330f8584529f9c6b50bc677cc3ef0e0b92df"
+    },
+    "study/53s/row/a3e2d73c8270205f358f@9fbc1fb379b1483bc9ba9d187f51e718bc66b5005b723adc6399e7b2006ceabb": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "Appropriateness Ratings for Treatment of Urinary",
+      "sha256": "fbcd3791fd18f30645ada74c76bc70877a49e1be04df90b9a2d10c59602bc48e",
+      "also": [
+        {
+          "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+          "locator": "section: Bladder Scanner Volumes to Catheterize",
+          "firstSix": "In asymptomatic patients with bladder volumes",
+          "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
+        },
+        {
+          "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+          "locator": "section: Transitioning From ISC to IUC",
+          "firstSix": "The panelists considered it inappropriate to",
+          "sha256": "8b4829a0f46f68a6146da3d726f47c8e8a0c6a3b72410d35f2f4ca3557fc0cd2"
+        }
+      ]
+    },
+    "study/53s/sentence/8e40cae9b929b64648a6@8e40cae9b929b64648a630f5540c19b9677a65637e6e768e77a38532fad6e738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "Nutritional Status and Physiologic Changes after",
+      "sha256": "7cb714c266c80e430a2647cc98d59f0b80eb8c23aecbdb83e5bc91f4bd29a85f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 796",
+          "firstSix": "Many hip fracture patients are undernourished",
+          "sha256": "2f9f188670be91c90862401f047e191b839d642a6387b82486c042ec521eb75c"
+        }
+      ]
+    },
+    "study/53s/sentence/eb1a998fcd9cfdca4307@eb1a998fcd9cfdca4307014577705dd80a0988d6e9f1b37447d77c12a4e02c5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 799",
+      "firstSix": "Patients may endorse depressive symptoms during",
+      "sha256": "28227f0ef79159e7f9cef9b6a3ab575e870a7a77abe2b3c8fcffe8a8f95be934"
+    },
+    "study/53s/sentence/fb13e93898162daada50@fb13e93898162daada508547feb1e5d1c7b46d20c10ef4ad24c2cc09a00a95b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Given the high risk of delirium",
+      "sha256": "33869c017a4eee8430293034d80b8f4bc5d77bc72ebca28176d0d5c1a9c29718"
+    },
+    "study/53s/sentence/db820de1626a12289f3c@db820de1626a12289f3c6a52c6eef6f228a5f619ebeb75f987f3f0dbeb78b4fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "As RA has been linked to",
+      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
+    },
+    "study/53s/sentence/717411c5aa8baab45591@717411c5aa8baab45591236be77b27b68561be9638abcce6742cdd47cc020980": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "A meta-analysis showed a higher risk",
+          "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+        },
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Femoral-Neck Fracture Surgical options for femoral-neck",
+          "sha256": "a0db1d8afd0b215170b484ae1ada78cf4ed19c8ce6a40efd9bea343371c6b99f"
+        }
+      ]
+    },
+    "study/53s/sentence/1d39662bb9c7c84b4a18@1d39662bb9c7c84b4a188102f26948e365f54244cf2c831f532df16b3f6eb56c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recent evidence suggests that minimizing the",
+      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214"
+    },
+    "study/53s/sentence/94af813e0c188e444914@94af813e0c188e44491446db32f7ce8df3f0a6f7042c7a1de54f5a1a965da75f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "A detailed consultation note immediately prior",
+      "sha256": "95a6ce658f7c0014045805f1534e4fb60dcd78af5d8497bbb07ef5640c9c8e8a"
+    },
+    "study/53s/sentence/4512e2811e8f09dd851c@4512e2811e8f09dd851c4cfcddb2583594ef5f1626c9378cd78f8f7dcedee4de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Social support will often dictate how",
+      "sha256": "deb7e3e73c67374e5f01d1f3ab01e1c375743713d5ee66fc5295e831d367c6ad"
+    },
+    "study/53s/sentence/382253e340cdca8a216a@382253e340cdca8a216a8d75f577a6f97625dbab2f7a2b42eac5719b82190e37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "For example if a patient had",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f"
+    },
+    "study/53s/sentence/cfe0d3c009455222ba0a@cfe0d3c009455222ba0a6d5dcd9754e28e1029f5ab47a444cb554e27b184a15f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "In the case of opioids patients",
+          "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82"
+        }
+      ]
+    },
+    "study/53s/sentence/37b1e9f772364776f51b@37b1e9f772364776f51be5477fcac5c625ce8ef3398898ea9a9fb4446650bc8b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13",
+      "also": [
+        {
+          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "In the safety analysis 101 of",
+          "sha256": "3afb446f73250ee1ad91874e6a817a95207179835e6d173d161ecd087f373665"
+        }
+      ]
+    },
+    "study/53s/sentence/2b057853b28ae97056ee@2b057853b28ae97056ee0bff450a93e0c465a3b8a34b183a40d37754238be7f8": {
+      "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Among patients with a hip fracture",
+      "sha256": "d3a897ec4569d04842a5822878fbe789e0e40418d2e4571d9e9122aace558024",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "The median time from hip fracture",
+          "sha256": "20b8eb91c27f825733078ee25e25fe8b1fa9bf2962c585ac9a93c79df4d72e4e"
+        }
+      ]
+    },
+    "study/53s/sentence/0e78b9bd885db68624fc@0e78b9bd885db68624fcc57d7cef528bf137e45afa8a853acc420a11da9831b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Nonsurgical approaches may be considered in",
+      "sha256": "0bd30328c6bd608deea920f8ac1874368c4073da75a1192f940618ca267b01ae"
+    },
+    "study/53s/sentence/8eb467f27cd3bdfdf3df@8eb467f27cd3bdfdf3dff11a47cde62514372cff3fcabca29d7cc3aa6d013ec7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recent evidence suggests that minimizing the",
+      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214"
+    },
+    "study/53s/sentence/904ca903b7bc4fb687b0@904ca903b7bc4fb687b0248a421451f543a5124828ce67d52e78ce98b93278f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1007",
+      "firstSix": "The presence of anhedonia lack of",
+      "sha256": "818c60fbef2d6bf80baed1cc0fd693431921fd765c89fca51138e8d9df30623e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 802",
+          "firstSix": "Are there signs of active depression",
+          "sha256": "6f5ca30daa33bbcdd80966aff441b5d7a91ce28a6a9e1e32cb6f183fdfef111e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 880",
+          "firstSix": "Acute onset varying levels of alertness",
+          "sha256": "93d09484032f5c67a398dc075cc76ed148e13f26ec4676348505f7e97fd7839d"
+        }
+      ]
+    },
+    "study/53s/sentence/e71f4385c5093558a73d@e71f4385c5093558a73deded35c9c796c9b9c71bc546203a86861546b831449c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "The geriatrician is well positioned to",
+      "sha256": "84ac8ec4e24f7572f7d28c02b3800081b6fae02526ae4f2b49a958d2154a3531"
+    },
+    "study/53s/sentence/094d842363e8784b26f9@094d842363e8784b26f9174e75425efe0064b6e97549351d16a782136fa90390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Patients and their families can be",
+      "sha256": "2cbbaeb1e28a50930945fe077f8d573695e053fd2e71a48cd7dad82524873eae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "FUNCTIONAL RECOVERY POSTHIP FRACTURE Recovery in",
+          "sha256": "3b6b60b1ffda89f2ef51265efc10a419a68e654bbbc91be5a9998674aa1dc0de"
+        }
+      ]
+    },
+    "study/53s/sentence/3b13be3da4afa6778a93@3b13be3da4afa6778a93bb92bd53a41211fc0d1a09de4db33c92b699f8d8f9f1": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "study/53s/sentence/7886825f0eb00a82adf3@7886825f0eb00a82adf3a034d3e06f7dbc7d51100f6dab3772f516d84730f243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "As demonstrated in the schematic the",
+      "sha256": "8a3848af0f1dab83e6f687a73f441c2d7e343496f11088008927424a1f3776fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "These delicate vessels are closely apposed",
+          "sha256": "64d933a347d17266d0b38f6fcfeeefa370e86b8c388ebc6f122e0bdd2a7f7359"
+        }
+      ]
+    },
+    "study/53s/sentence/bba75af192957e5a0378@bba75af192957e5a0378dbfc0425077ab90ed8028978455b7df5093e032a5821": {
+      "source": "Hazzard 8e",
+      "locator": "p. 793",
+      "firstSix": "The average age of a patient",
+      "sha256": "2072c3a193508605882bcced5c70f3ccaac234582e0e300e0f010ba4bece4afa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 793",
+          "firstSix": "Although the majority of hip fractures",
+          "sha256": "1ae97894f51877cc5ebf25b0f85c1f2b6cff476560f4ab0ec8a2c595930244a7"
+        }
+      ]
+    },
+    "study/53s/sentence/f96564407a9e1487659d@f96564407a9e1487659d7472f7d40f9c2d7522a2980e035d029ec1d54229e165": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
+      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
+    },
+    "study/53s/sentence/efd4d65abf6647ba9998@efd4d65abf6647ba9998baf829d81b93ae8e5b749589302f148ea42a5ed79ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Discussion of options for those not",
+      "sha256": "7622f48c9c3578cda0b01d48abb56a43487e30513d56a02f9a1496d868a4c879",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "If it is determined that the",
+          "sha256": "94b6cecadb8b33fd2a0a1ffb9c04d1e28aca5234599d1410d6c868bd792eceee"
+        }
+      ]
+    },
+    "study/53s/sentence/f072405351d4b1839f36@f072405351d4b1839f36e7ed07a8f53c288662374e1fdeabc1823780decf5b38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "WHAT TO EXPECT WHEN SEEING PATIENTS",
+      "sha256": "49951c693e96aed674829ce51f55bc0cd1ac62fd391a152c0289ba6fd1239f7e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "Most patients are unable to weight",
+          "sha256": "e905cf93e0eef13a0667d0be52d1c87972171daf8c525a1cd15fc9bc3f51c9a7"
+        }
+      ]
+    },
+    "study/53s/sentence/8146868f9532ca7a4a5d@8146868f9532ca7a4a5dea873cf8a5ec90ed260348837d537de7766fc5f2d3c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 793",
+      "firstSix": "Prominent risk factors for hip fracture",
+      "sha256": "d2a6f75758f9c056ea58b1aeecc89ec7884b916a73c75b801dfca843a17c3d5c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 793",
+          "firstSix": "Underlying these essential conditions for having",
+          "sha256": "7dff87d91c231c49ebb45f4f1ac1070e0116be208d2517f46364082eaf31f303"
+        }
+      ]
+    },
+    "study/53s/sentence/2e03017fb1dd92ee3ead@2e03017fb1dd92ee3ead3e15f37773ca7dbfcc0647a318b0f0b980fce69e4aee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Approximately half of all hip fractures",
+      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 794",
+          "firstSix": "Less common are fractures that occur",
+          "sha256": "3331c88bf69b749c7e9474d460bf629ca540549e518ec18e28cdf0d00dc70f30"
+        },
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Hip fractures are anatomically classified in",
+          "sha256": "25e4ff67974a3d2f8ffef52728f9d6324a432c857192cfc7076df731c5cf5f2e"
+        }
+      ]
+    },
+    "study/53s/sentence/8678eda18998bb4ee918@8678eda18998bb4ee918e25168f644d1dec0825ec210f7f269cc8475b3ed8946": {
+      "source": "guidelines/PubMed-19484841-Baumgarten-2009-JAGS-pressure-ulcers-hip-fracture-continuum-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The adjusted APU incidence rate was",
+      "sha256": "f140b5b66397d0d430ceccf432b0655acd6016ef227913111dec8696adb421a4"
+    },
+    "study/53s/sentence/cd4081da10830ded4a0c@cd4081da10830ded4a0c0a88cba138d14cfeb264c20e0230815c7ec7bab35423": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "The accepting physician may rarely see",
+      "sha256": "36ebd9113969eaeb365fff4aa6542a353853e954c37d1e2b1d1b40daad65505c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 801",
+          "firstSix": "Many patients with hip fracture in",
+          "sha256": "b664dd9743b592ac3c2d343a634f162e43d83928264bc5cc5f0aedadb10322c4"
+        }
+      ]
+    },
+    "study/53s/sentence/32862a6474362c2d9ce7@32862a6474362c2d9ce7351f8e9566c88f1413b88d81ff627cd02605e1e58f58": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab",
+      "also": [
+        {
+          "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "This lack of responsiveness indicates FIM",
+          "sha256": "b268a412b62e2713cc675803cbeb344c11aa2b4610a7cb29fdd5b02059364dca"
+        }
+      ]
+    },
+    "study/53s/sentence/29d6320241832328515a@29d6320241832328515abb08f50fb967be5f22d89621a33e17efbde45c09df40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "Discharge Planning Prior to discharge from",
+      "sha256": "149211e06a775fab16fa717ec34311bc1b53d16b66030b1425ed445166c4e8d5"
+    },
+    "study/53s/sentence/bd2aff67e591dff0c21b@bd2aff67e591dff0c21b42f78b0bd87e75ac08c7685247d8452af5d59ae1cbe4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "A fracture in the femoral neck",
+      "sha256": "7fe0292c25d514dee0600f21e69ec768838c81f856c83085098203df531ce613"
+    },
+    "study/53s/sentence/6a7780f0506aee79cf9b@6a7780f0506aee79cf9b4a9d9b05013fed451d544fa19d4d4e8220c78ff183dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "All of these procedures allow the",
+      "sha256": "135d329028ffc4e3e786c66dd7e800f92825a79ae24412c7456bac62a73f8a08",
+      "also": [
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "WEIGHT BEARING Following surgical treatment of",
+          "sha256": "feb6ab84e083773972cbebda46b502ade6b017ff9c0e6a102c474b7dd4dd9f21"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 832",
+          "firstSix": "The amount of weight that can",
+          "sha256": "119a0ea8b189d9678c0a3611906c8f3cca9992c9d0dd81df6b55b975efee6637"
+        }
+      ]
+    },
+    "study/53s/sentence/6f48146ee03d9f8c196c@6f48146ee03d9f8c196c33d9fcd47c678e3776d1a5094646b0c40be233e8c9b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "The requirements for acute rehabilitation are",
+      "sha256": "09e7e5c91138d9566e2c829f42717dda2c250eb1d324f1de28a82965d857ae56",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "Rehabilitation services can be provided in",
+          "sha256": "10b43c04dc347e69e93cfde4a3c991fe6922c65e042628625e05c2e3ac693669"
+        }
+      ]
+    },
+    "study/53s/sentence/0c73f1731301c105e8de@0c73f1731301c105e8defe71b4df8c3c83b6985d0a77c892038b41c8d08a24b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "They should also be informed that",
+      "sha256": "a7017eeeb3d1693028a2fe37dc7c98708d45bae56cec0da6f60fe39ea408af0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 799",
+          "firstSix": "These psychological stressors may contribute to",
+          "sha256": "2d511d75f37cbe106e401eee3d55ad53a8d726f040736f58b941595213216eed"
+        }
+      ]
+    },
+    "study/53s/sentence/954d853e7d388f26857e@954d853e7d388f26857e7ae072c4f22c4e982edc0137ddd4e1a6a78f2ccfe2b5": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "A multidisciplinary approach to that patient's",
+      "sha256": "4506a9b8655da45146bcae699947992ba0ba90708b1f8aa38f9256d3616711a8"
+    },
+    "study/53s/sentence/521072dc002ed5954735@521072dc002ed595473527a71045d18f5266616f17096fc6528d8c6acaab3817": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Deep breathing exercises with or without",
+      "sha256": "9f19e565b9564b8b683862535d11c41d75fe69a6481410a66cad7e142a602127"
+    },
+    "study/53s/sentence/0d939b7620169dfbb1a5@0d939b7620169dfbb1a5f99e1e649589908304f876c380f04a7a7b3728536e85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Nonsurgical approaches may be considered in",
+      "sha256": "0bd30328c6bd608deea920f8ac1874368c4073da75a1192f940618ca267b01ae"
+    },
+    "study/53s/sentence/99aac057f0226076f09e@99aac057f0226076f09eb36988aec834e0ed8ca59ef75cd4b89d27412eb8445b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 796",
+      "firstSix": "In addition the prevalence of vitamin",
+      "sha256": "daeb91fc0eed6e3a43a49075d07a273bd7e58e8085ecf1dd8e0233d2f333589f"
+    },
+    "study/53s/row/64ab92b94b39d5c7dbff@64ab92b94b39d5c7dbff8be40cc9a4137d68bb8e8881c4bfbaa70bec2041c818": {
+      "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Should the physician decide to administer",
+      "sha256": "9bbedfcf29c4db0735ca7896a811634fabc7d07bb814099f8ecb5bc3ec8536d0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "If signs or symptoms of spinal",
+          "sha256": "dd80cb7ab5dc1c713aad7229c6d9552ca23a701fd6fe71a17d7cb71bb15bf27f"
+        },
+        {
+          "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
+          "locator": "section: boxed_warning",
+          "firstSix": "These hematomas may result in long-term",
+          "sha256": "92ea60a2d370ecc7456225f4a9609740737fefa5692dfc90c89fd5f7f6e6ae0b"
+        }
+      ]
+    },
+    "study/53s/sentence/4a006f6f7352cd622469@4a006f6f7352cd622469fbbeaaf08c73d59c0dd5d747a96e52b494a8f32a727b": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "If differences in function occur in",
+      "sha256": "b3a80c56ad1b3b469408ea3494fb895f3e27cdf3ecfd0d42cdf9779da65600c6"
+    },
+    "study/53s/sentence/e03597b35ecc29eeca42@e03597b35ecc29eeca42e34bcc5df4bc85852e852c93545980ace1be7ad07497": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Patients who recover more slowly than",
+      "sha256": "f08eca464865dec7590b30a787db1a4ff378e63d7e74c182410d3caca83b7d82"
+    },
+    "study/53s/sentence/f6be1610b0c8b9f43605@f6be1610b0c8b9f43605af60c8b0acf806bfdb0f557694f9966c9d0d1bd2edc0": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "If so how quickly can it",
+      "sha256": "6c4ec741532f405fc4097093f54b44172283159272ec7edc311302656868a514",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Femoral-neck fracture 60 yr of age",
+          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+        }
+      ]
+    },
+    "study/53s/sentence/ef8f7313d149cd1cf040@ef8f7313d149cd1cf040cfdef3b65d23a03e8efe422aadecbfdf2bc474b8605e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "A small percentage of fractures are",
+      "sha256": "d27230b5f72b2ceac9a361f3bf42bfcf32729b838023e582312c17450d7d535f"
+    },
+    "study/53s/sentence/4d52bd3f04d228cb0aaf@4d52bd3f04d228cb0aaf8bae6835d8a62a2554c3ededf3bd64698934e69da2f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Approximately 50 of women do not",
+      "sha256": "defbae7f385a6845f954edaac9388725600eefa661cc82cfbdff318e490198a5"
+    },
+    "study/53s/sentence/68ef80f653d18657d1c3@68ef80f653d18657d1c3037bad2ebe2e3788e4045e1fb6b0592cbfffb13204ee": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Rehabilitation professionals must consider that the",
+      "sha256": "cdbf0038526155858b215c1851ce1544f90397d2e0cb220fc2859d64bbc925ee"
+    },
+    "study/53s/sentence/6a77928bb629fbd4185f@6a77928bb629fbd4185f5562a0e5faf0e216b38a4159fa0ba31115dbcfd60cf1": {
+      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "In this randomized double-blind placebo-controlled trial",
+      "sha256": "345a3e99d4e27780b5cc401455c15817ad450329850fc32c501a2641fc821466"
+    },
+    "study/53s/sentence/7a76c74cd3d1e63828ee@7a76c74cd3d1e63828eee2afb4c2abad97d6cf0e5a2463534f6e56c313012c5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/sentence/e6a102a5d87d434a2af8@e6a102a5d87d434a2af82eb59580ca301a908aa58e16a08c3461b49cd8ded9f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Studies of proactive geriatric consultation with",
+      "sha256": "9ca2b4bc43f59aa3c8f39d2a5d26f87a0a4f19a4fcee95d344d286086f597ff4"
+    },
+    "study/53s/sentence/34018b31dd02e8b298c5@34018b31dd02e8b298c5b71d233e6e18d9075d81e45f78307ef1b90dfa3040e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Studies of proactive geriatric consultation with",
+      "sha256": "9ca2b4bc43f59aa3c8f39d2a5d26f87a0a4f19a4fcee95d344d286086f597ff4"
+    },
+    "study/53s/sentence/8f2e0593497686d19bab@8f2e0593497686d19baba76a3802003efd31f598d555ace5dc05fa35bdaf2d21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/sentence/faffeb20175a114a6df6@faffeb20175a114a6df685edac871d02d095228b7de50ff2c89d22dff059d4a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Studies of proactive geriatric consultation with",
+      "sha256": "9ca2b4bc43f59aa3c8f39d2a5d26f87a0a4f19a4fcee95d344d286086f597ff4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 797",
+          "firstSix": "Other important postoperative medical considerations the",
+          "sha256": "4458f101b77b0ad1743190f2a086c2d56ede6b1f22fa23f2837d8e5e4d5bd326"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 887",
+          "firstSix": "Use of eyeglasses and hearing aides",
+          "sha256": "fb77270d446f99c78570ed9cce6464a878906095e8c162d9b25edd6d669fb030"
+        }
+      ]
+    },
+    "study/53s/sentence/68eacfec5815fadd5014@68eacfec5815fadd5014a13f81bd8b4ec03867f84b9d58b64918b72212ef4640": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Studies of proactive geriatric consultation with",
+      "sha256": "9ca2b4bc43f59aa3c8f39d2a5d26f87a0a4f19a4fcee95d344d286086f597ff4"
+    },
+    "study/53s/sentence/0ba59bef54afc8a395c3@0ba59bef54afc8a395c3f4faa2bf126566c504baa94b51136e486c78c722c7e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Individuals with severe cognitive impairment or",
+      "sha256": "6d1e7c7e862335be17a02f5bfc6a27a4dd903e11a2102361f99ca2fa0f606053",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 800",
+          "firstSix": "Rehabilitation services are provided only if",
+          "sha256": "3fa4ef85cb9423f3ab1d0a201ebf9e0f09fa30365f6adc4063fd8d249a5c8e62"
+        }
+      ]
+    },
+    "study/53s/sentence/d68a41b0f341e3a98981@d68a41b0f341e3a98981124f1171ef6d39e3588052d303a87c45a81be157ca8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Individuals with severe cognitive impairment or",
+      "sha256": "6d1e7c7e862335be17a02f5bfc6a27a4dd903e11a2102361f99ca2fa0f606053"
+    },
+    "study/53s/sentence/a19840a5adec504fca48@a19840a5adec504fca48428d407e982f55c743c7e4c05042f3f956b6b84ae053": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Individuals with severe cognitive impairment or",
+      "sha256": "6d1e7c7e862335be17a02f5bfc6a27a4dd903e11a2102361f99ca2fa0f606053"
+    },
+    "study/53s/sentence/bf05434471533cc3c70e@bf05434471533cc3c70eaf2e988dd747099fef7271c6897392de93ad42b9f510": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/sentence/b1817464770d0fb6a5d1@b1817464770d0fb6a5d1336a44fac979ce246633a99440b8d8f80497359f5e52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/sentence/5944ae849448011ca08c@5944ae849448011ca08c3785f1de1a54c8a96d6c23f787f9d962b624edd4151d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Multidisciplinary fall risk assessment eg home",
+      "sha256": "2e979e55dad1d9361014d71b4818fc27245a7eb0e2ba38353a296a9691faf98a"
+    },
+    "study/53s/row/15ea11b7029ed88a0139@2d1b4eaeb0d7a0d1e789cf00e705524abcfa6ec4234b9c80af1ebd5d696a4c72": {
+      "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "In contrast a patient with an",
+      "sha256": "fee3e0f70ccbad3a7c319f532841c56333ef55427d113ddd3e37c565f1a62b7f",
+      "also": [
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "9 CEPHALOMEDULLARY DEVICE UNSTABLE INTERTROCHANTERIC FRACTURES",
+          "sha256": "80fd3365f6e9e7d27e8e15e0ab1ad4322c829ddbd1802c9fd7cd921f3fbe57d4"
+        }
+      ]
+    },
+    "study/53s/row/0ec03a369e27803b4888@370a8e5f04d01740778ff5ae3907814fc316a3157e990b681e174e46d3fe5807": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/53s/row/5b4a98f257b7c06fc2a9@2f186a8aecb8f0ab0589b43bc4b5a268d9a8555268ce050f997378e310a2f904": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Femoral-Neck Fracture Surgical options for femoral-neck",
+      "sha256": "a0db1d8afd0b215170b484ae1ada78cf4ed19c8ce6a40efd9bea343371c6b99f",
+      "also": [
+        {
+          "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
+          "sha256": "691e38accbedbc1b0c226f96ad71e019f10a97c993de76b6182379da318ed030"
+        }
+      ]
+    },
+    "study/53s/row/73bda5e080f641d77d18@3e60b5c5249bfd5732fcfddb7adb9e33b3533afcbfb3e285b4e8ae884f8f6467": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Femoral-Neck Fracture Surgical options for femoral-neck",
+      "sha256": "a0db1d8afd0b215170b484ae1ada78cf4ed19c8ce6a40efd9bea343371c6b99f"
+    },
+    "study/53s/row/bfa7a6d951694277fd44@5fc5fadda6c9cd555f06ba122aa1653d5d92570f449db1c847139376b36d7d16": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "CEPHALOMEDULLARY DEVICE SUBTROCHANTERIC/REVERSE OBLIQUITY FRACTURES In",
+      "sha256": "ba9b39c33b932ff73d8fd8deffade6f01bfd184b7a59dc2cc09389f63a402ef9"
+    },
+    "study/53s/sentence/d161f39b7278c0ae40ab@d161f39b7278c0ae40abc19caa9703c0b6df083528ddcf5f73350ca7131ce703": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Given the decreased mobility and frequency",
+      "sha256": "6f7503e431cb600320b62d131c1c67defe31ef46b082dd60caa2419c2607d617"
+    },
+    "study/53s/sentence/072b5a9b3270f44908d3@072b5a9b3270f44908d3635b512a67f04cf96c32a4ad5aeb861c0c52cc00d7b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "If a catheter was placed this",
+      "sha256": "880594f30f77511942ea6c12c4a494c442ba6b3e87d13d07e74f3121736171fb"
+    },
+    "study/53s/row/a3e2d73c8270205f358f@e0fa3112fbe951f42697ee9dfc194c0acda3ad1fc13cffd0053aa7268aeeb51b": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "Appropriateness Ratings for Treatment of Urinary",
+      "sha256": "fbcd3791fd18f30645ada74c76bc70877a49e1be04df90b9a2d10c59602bc48e",
+      "also": [
+        {
+          "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+          "locator": "section: Bladder Scanner Volumes to Catheterize",
+          "firstSix": "In asymptomatic patients with bladder volumes",
+          "sha256": "11f002ed78f92e0b01c668c6af9bdd5f0ccb4945ae1f70149e53aaaef2c8c2c9"
+        }
+      ]
+    },
+    "study/53s/row/4c799e97623761cbc266@bf616265472f82229a842bc2d7bd9a79999a8dbb4c6c55e24cb034f45e3fd23c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1518",
+      "firstSix": "If the d-dimer result is negative",
+      "sha256": "e3b96e8ced849d8f9349f40cb7c93a18b682ea04175e636aee2b636e31b29bc1"
+    },
+    "study/53s/sentence/07b49a5fed4f00758293@07b49a5fed4f0075829306cd685167c952e9d8c70d79df9d579f42cf2d852700": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Panel C shows a hemiarthroplasty and",
+      "sha256": "ffdc0a1f0bdf4e37ea81d11c26b1a1c394ac327adbf7b488a6995d50faabe625"
+    },
+    "study/53s/row/def7d43007970357438f@cadd1b63777d454ecd1696d21555204285aae4f2acdd3b8b5bb4d1bc1911d1b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Worsening of CHF often happens after",
+      "sha256": "756c546d00a64d8c425479a3ebe7713246f1e867e7651367d383129992255da0"
+    },
+    "study/53s/sentence/19520491b4ab0dd8423d@19520491b4ab0dd8423d58fcb9e53270ab425b231c79dbc330f2011ba15b62ca": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index Mahoney Barthel 1965",
+      "sha256": "f161b6b8af5893dd142e744d196cf8fce76e42ee7b1b1a8b0ea337cf89210321"
+    },
+    "study/53s/sentence/bf3ddd3d655e51a1b24c@bf3ddd3d655e51a1b24c63c639e299fc72a989795d727b1183c06b907d53fa2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Postoperative pulmonary complications are among the",
+      "sha256": "9d95e1e87175c149e492b4b69347ccba752a885f5c1ae6cb3e27b8b8be68bec5"
+    },
+    "study/53s/row/a3e2d73c8270205f358f@64d170874ea7e6d44015e7304e77368ef7d514186668469b1461fbb60a223c3d": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Transitioning From ISC to IUC",
+      "firstSix": "The panelists considered it inappropriate to",
+      "sha256": "8b4829a0f46f68a6146da3d726f47c8e8a0c6a3b72410d35f2f4ca3557fc0cd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 703",
+          "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+          "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa"
+        }
+      ]
+    },
+    "study/53s/row/a3e2d73c8270205f358f@1a30d1f36164cacb8cbf2958a8d75ac3d0a7757d75a7873048e6d8acb5fe428f": {
+      "source": "guidelines/PMC11252892-2024-urinary-retention-algorithm-fulltext.xml",
+      "locator": "section: Bladder Scanner Volumes to Catheterize",
+      "firstSix": "Panel members determined that treatment was",
+      "sha256": "5da81514293be9ca8580925170f134d58111f54d7aabf7699a38ea8cd553740f"
+    },
+    "study/53s/sentence/dde44b405bb33fda4ef3@dde44b405bb33fda4ef3b7c7097d9abdeb816fc8656abc0a4272d99f763f29b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Patients should be mobilized the day",
+      "sha256": "962ea623aab3e9ed4ef20aff61fe8298ad8853498b1146a747d5d9de9157171f"
+    },
+    "study/53s/sentence/398f2ee2fe77bea865a3@398f2ee2fe77bea865a36d3b1d3fde3c5bbb2ce73f1dfbf9b883f473fb19f382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Adequate treatment of postoperative pain is",
+      "sha256": "0c6f55f91f2fd6be1efd5ca5a05ed7e1ea4cbbf59150c513ac055e852eb4258f"
+    },
+    "study/53s/sentence/b818f9673b43deb4f959@b818f9673b43deb4f959ca95816aaa0fa3bbc2b34156c4cf6b1e885924e70bf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Pressure ulcers are common after hip",
+      "sha256": "34329cd8d9248c9af7dc53537da230a2417c4fdaaaaf5ec2f271995381e78d44"
+    },
+    "study/53s/sentence/1bec7e9d18e761a2580d@1bec7e9d18e761a2580d99a1acbdd1b9008fd3d706160bac12981e4daeab6f5e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Recommended Management of Hip Fracture Depending",
+      "sha256": "be19b53fef3cfae672ecd45dfa3743bf12b7427726215f0734fe095d0f813ad8"
+    },
+    "study/53s/sentence/2dd1881c34667c8308cc@2dd1881c34667c8308cc5c9572d41cdd3698a1d994242656ca3913e36a032cf2": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "60א ב ג ד כל התשובות",
+      "sha256": "f62cf42be23ab15b75ea37eb3545c68406002c6684ae7cf04bc840c9a6791b13"
+    },
+    "study/53s/sentence/83e9905b18b76a0912e8@83e9905b18b76a0912e8b24bf80573cfbc8a5621c6423e22b1b702911b1b3bdf": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ב דרגתJהתיפקודJהגופניJוהקוגנטיביJלפניJהארועJ JקיומןJשלJמגבל ותJקודמותJ בתפקודJJאינוJמהווהJהתוויתJנגדJלשיקום JJ",
+      "sha256": "f8763761cdcfce4ee280672562fcf0d70df636e6b5958c6ad0399d2873c59c46"
+    },
+    "study/53s/sentence/103d805aaf6b6af6e004@103d805aaf6b6af6e004fddaf31f0081ef14da53993ca8a4bc6de95078445424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "The geriatrician must monitor the patient",
+      "sha256": "eea1642598f9a8b46aa30705e92c3b1e52d29849e411712f9e6acd07bd8ef437"
+    },
+    "study/53s/row/def7d43007970357438f@fbe99a4e4543cfdecaae36ca661d9095eb023d86d3bae2843f2cece9d47997a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "While physical signs may be unreliable",
+      "sha256": "5613dcaf2522268bdfc0155798b3197ab8d6f560422d162c2515d0558fa7534e"
+    },
+    "study/53s/sentence/b3f726e6a723c29c683f@b3f726e6a723c29c683fb67bc092fda27f097a915e4270ba96633e6333520b1c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Femoral-Neck Fracture Surgical options for femoral-neck",
+      "sha256": "a0db1d8afd0b215170b484ae1ada78cf4ed19c8ce6a40efd9bea343371c6b99f"
+    },
+    "study/53s/sentence/c23e893d594c4e03d3a5@c23e893d594c4e03d3a5a81bb574218fe63b438256e3d81ac0a1914acbe3bc7f": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This lack of responsiveness indicates FIM",
+      "sha256": "b268a412b62e2713cc675803cbeb344c11aa2b4610a7cb29fdd5b02059364dca"
+    },
+    "study/53s/sentence/6f0cfd91139828984673@6f0cfd911398289846735d02afd67b8760532c6bdf66893150230bd320adafe2": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "III 9 DESCRIPTION OF THE LEVELS",
+      "sha256": "ed80139331f89e01f4acd612318eb2c793149192c4ef2789ac0929ced82a0f0f"
+    },
+    "study/53s/sentence/027eee132fc629cd6cfb@027eee132fc629cd6cfb7ebdf24b170e03db106d63c8d1b08cce6520b8721161": {
+      "source": "guidelines/NICE-CG124-hip-fracture-management-2023-recommendations.html",
+      "locator": "section: 1.2.2",
+      "firstSix": "Identify and treat correctable comorbidities immediately",
+      "sha256": "0913dbd3d054f66a96a5267a2289b65b84a8c4f8e0d0dcd95b682f1f5d93d49d"
+    },
+    "study/53s/sentence/4d2fa8a2e4be620d56c1@4d2fa8a2e4be620d56c147e619f8a40333ae0ad486703d119d339349dbca6588": {
+      "source": "Hazzard 8e",
+      "locator": "p. 800",
+      "firstSix": "Rehabilitation services can be provided in",
+      "sha256": "10b43c04dc347e69e93cfde4a3c991fe6922c65e042628625e05c2e3ac693669"
+    },
+    "study/53s/row/38a5f9a3f7d94b38e1f0@df189167cd58107615dc55672efc3ecc01884f2734fd7e2f37d8188e6042ae08": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "A C B Internal Fixation for",
+      "sha256": "f923a756d1ae15133f84ab2b0eb4d05b808a2a38e40bb06f1b8393a09197b5ac"
+    },
+    "study/53s/row/def7d43007970357438f@bbde3bba4c2a824a91aca58dfd8879349a37e0302aacf2c706ce8d1d59e6570d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1176",
+      "firstSix": "MANAGEMENT The primary goals of heart",
+      "sha256": "61c45adb881214d3848d00768efcc9c95b73854caab441098ee4ff5f8d3ab459"
     }
   },
   "corrections": {
@@ -484115,8 +485819,8 @@
       "change": "47389371a05a1d088141e99b0e8f0cd356ac36c26b346d955e3858f635ab2c1e"
     },
     "study/53s": {
-      "issue": "lost-facts-2612/53s",
-      "change": "d9083fc469313e9ad07e9039308b01081d6b0dc72d910bd8502262961e3d8943"
+      "issue": "law-2612/s53/53s",
+      "change": "0fe34cc96e645ea1a330277c627571345f061f32e0576adee0a22791ea363b23"
     },
     "study/55s": {
       "issue": "summary-2612/s1/55s",
