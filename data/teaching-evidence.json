@@ -113500,6 +113500,54 @@
       "firstSix": "The resting ABI should be reported",
       "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
     },
+    "study/79s/diagram/2141b5b0e29a45bccbac@2bb3d9d79e7501a131d5ad2c8e9dc810f338d886d4addb9961428ae6f5c4c9b2": {
+      "firstSix": "SPRINT included 2636 community living subjects",
+      "locator": "p. 1223",
+      "sha256": "8ff8d7cb06cf4b9a90b54ad4d10c9b746d7623770da69516dc77787fc89ad46e",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/diagram/2141b5b0e29a45bccbac@ab682ae2ee5b5c418fd2774b9747fc8d2781b20008f6faf300a18a5022489c69": {
+      "firstSix": "In the group of older subjects",
+      "locator": "p. 1223",
+      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/diagram/322fa8801308ac8213d9@c67215ce485ff978afcaf92a260b0fecb9db042e8795c4ec9089ed5991f42db1": {
+      "firstSix": "This study provides Class II evidence",
+      "locator": "section: CLASSIFICATION OF EVIDENCE",
+      "sha256": "34afe9dcb843f9e5178ac871e2e0a1a31ea6bc1d371803e43ceabff9d0ea3127",
+      "source": "guidelines/PubMed-39819096-SPRINT-MIND-2025-Neurology-extended-followup-and-36223105-Jaeger-2022-JAMACardiol-SPRINT-longer-term-mortality-abstracts.txt"
+    },
+    "study/79s/diagram/322fa8801308ac8213d9@dd87da7c199cc2ababfea8ea4e3c97f3f2340c4f16c1c83eb8e8d310b4e3bd58": {
+      "firstSix": "Although the 17 reduction in adjudicated",
+      "locator": "p. 1223",
+      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/diagram/a94f608a9e388551a174@c4076e2282faaad2064925e22c20046b762e287f2c639b4f0d7dbe8b34a7ee5f": {
+      "firstSix": "This study provides Class II evidence",
+      "locator": "section: CLASSIFICATION OF EVIDENCE",
+      "sha256": "34afe9dcb843f9e5178ac871e2e0a1a31ea6bc1d371803e43ceabff9d0ea3127",
+      "source": "guidelines/PubMed-39819096-SPRINT-MIND-2025-Neurology-extended-followup-and-36223105-Jaeger-2022-JAMACardiol-SPRINT-longer-term-mortality-abstracts.txt"
+    },
+    "study/79s/diagram/a94f608a9e388551a174@cefd9ce7527f19dafa40660f6d07e32df86a10b97a08d51a570bb98c91cf758d": {
+      "firstSix": "Although the 17 reduction in adjudicated",
+      "locator": "p. 1223",
+      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/diagram/ea42ea4ac2aa70211e03@88f93fa0bdb3669238a52704f0ba69e6720242234d128530cef5bc2688f1952a": {
+      "firstSix": "In the group of older subjects",
+      "locator": "p. 1223",
+      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/diagram/ea42ea4ac2aa70211e03@cff0f33b305efa384c4c6ce3ab25ce9206fc106a0837c254b0c356ce5acd418f": {
+      "firstSix": "SPRINT included 2636 community living subjects",
+      "locator": "p. 1223",
+      "sha256": "8ff8d7cb06cf4b9a90b54ad4d10c9b746d7623770da69516dc77787fc89ad46e",
+      "source": "Hazzard 8e"
+    },
     "study/79s/row/009fa262589271288532@218c2d44a2ad27d1eaf07875f9de9569c09e620f26226c5c6c3b2f5fd62e512a": {
       "firstSix": "A final fifth point concerning blood",
       "locator": "p. 1222",
@@ -113530,11 +113578,47 @@
       "sha256": "9ba2f05ee55e12e7565a465ba35229ec32a9e657bde55f549448dfbc95fc2f4a",
       "source": "hams/Hams8e-ch48-Hypertension.pdf"
     },
+    "study/79s/sentence/0ac378526c28ffccd631@0ac378526c28ffccd6315db8a7846db9e45587bf337fb117752fb75a17b5a8ed": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/sentence/0ed9bbc1c5aa95963a83@0ed9bbc1c5aa95963a8335c7ea693bd2349699ffb8c435ba6772051f1521963f": {
+      "source": "guidelines/PubMed-40658480-Adler-2025-Endocrine-Society-primary-aldosteronism-guideline-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "We suggest that all individuals with",
+      "sha256": "a381ec5bb34066c333659df189d729b31574141ec6140e420829d5ecfdaae193"
+    },
+    "study/79s/sentence/0f5a4b8ec40b8b1d1a24@0f5a4b8ec40b8b1d1a240c303c046ad3d1ff0aa3b051e8a55cbc0db6425e3037": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "65 לפי ההגדרה האוכלוסייה הגריאטרית כוללת",
+      "sha256": "5095d320eda56071fc6ebe67be0ff27fc4d528917b33bdc626665b691f9a6de1"
+    },
+    "study/79s/sentence/1473a359ec6bc3949d52@1473a359ec6bc3949d5259bb5c10ab85b882a059b90273cdb089884b42b34b86": {
+      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
+      "locator": "p. 1143",
+      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/sentence/1b6da5a103f48091ed5c@1b6da5a103f48091ed5ccdd14f81951d9d9577e627727902714aea272042d4ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1220",
+      "firstSix": "Applying benefit-based therapy to the majority",
+      "sha256": "9644bbe593b395919e48c740fdc53be7c4c0a6f6189310276238d2f5d869dcb5"
+    },
     "study/79s/sentence/1ea3614ccb22c13c3e13@1ea3614ccb22c13c3e13ca4e7d0c9070b13bab0057438f0008de37f5d3c0e899": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
       "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
       "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/sentence/25d76187e44444226101@25d76187e44444226101066e466a496e2c372450fe88415cadb8879b838465d4": {
+      "source": "guidelines/ACC-AHA-2024-PAD-guideline-Gornik-fulltext.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "caused by PAD and worsen limb",
+      "sha256": "a3affb19828ea667386fb13665f3dedd680d34565007fb3192f0dbc3dd783236"
     },
     "study/79s/sentence/26018be27cf6e1296d04@26018be27cf6e1296d0454288170ba03f64ceb45c5f47f976d2afa1a5067cc5b": {
       "source": "Hazzard 8e",
@@ -113542,11 +113626,59 @@
       "firstSix": "Patients who present with stage 2",
       "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
     },
+    "study/79s/sentence/26cc5a208c41cfd854dc@26cc5a208c41cfd854dc5d95d4f2af5207ab57ba8a15631a6c938efb2c50084a": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שכיחות יתר לחץ 100 היו מעל",
+      "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
+    },
+    "study/79s/sentence/2e4864e83cf20115e74d@2e4864e83cf20115e74d491254d97a7f058ac08d4c0dea54ea8cca0d4cbf6421": {
+      "firstSix": "Current guidelines suggest consideration of ACE",
+      "locator": "p. 1143",
+      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/sentence/2e5591eb04426ca8a449@2e5591eb04426ca8a44944b7819ceee7a23ceeebb70dada2826a1916d2530252": {
+      "firstSix": "If BP elevated reduce MAP by",
+      "locator": "section: Hypertensive encephalopathy",
+      "sha256": "a4f89aa615dae706ca3b72710a9cb53a5cd68daddb9eb00caa2df9d520e23bdf",
+      "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml"
+    },
     "study/79s/sentence/42ad7758fb60f156db15@42ad7758fb60f156db153efba523dbe0511af2391983fc8a11af2c142f04b4e5": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 3",
       "firstSix": "שכיחות יתר לחץ 100 היו מעל",
       "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
+    },
+    "study/79s/sentence/4717773d0a9df3ffefa4@4717773d0a9df3ffefa4080d9c9a84f35594b57e1b8356a07ce6f10786ede6e3": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שנה79 65 גיל ממ כ 135",
+      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/sentence/542271c76ccd6a889317@542271c76ccd6a889317b188b0bf5aff36656e7db0efb1abf1201ffddc259fc8": {
+      "source": "guidelines/ACC-AHA-2024-PAD-guideline-Gornik-fulltext.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "No association was noted with MALE",
+      "sha256": "76f47b3d9f41883fc31df76f72c030562967a15a99a03fd8adbf3963a445ca6f"
+    },
+    "study/79s/sentence/54b5b2911d0beab356e0@54b5b2911d0beab356e08eebf4bd87f6d48039c8b9912c93a9cb1d676f507051": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Although the 17 reduction in adjudicated",
+      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4"
+    },
+    "study/79s/sentence/57c62ae4e8a539bc3f12@57c62ae4e8a539bc3f120484a90ba1db8b9fb650b3c531756bfc26cea8747b84": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
+    },
+    "study/79s/sentence/6d554e04543a4d578013@6d554e04543a4d578013710ead429e2a86d0856aeba50d9bf7b84eb283d8d045": {
+      "source": "Harrison 22e",
+      "locator": "p. 3074",
+      "firstSix": "TABLE 399-2 Biochemical and Imaging Methods",
+      "sha256": "8a66ad564d29922c877159ae8b34230cea8dcb0aff64308d8d0042ae6b873183"
     },
     "study/79s/sentence/84afb5182289889f8404@84afb5182289889f8404359d151a94aa23024a8d76ab6c9343602a26ac0002a2": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
@@ -113554,17 +113686,65 @@
       "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
       "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
     },
+    "study/79s/sentence/ad66197c99559b42c8e0@ad66197c99559b42c8e045f90470add7eb4be344e7653079fc38fac8743de61c": {
+      "firstSix": "Owing to the similarities observed between",
+      "locator": "p. 1225",
+      "sha256": "f66e073e99c7f94da3c4d7cb57e183360ff6dcb2622ce26527609db15460f25b",
+      "source": "Hazzard 8e"
+    },
     "study/79s/sentence/b3a08d31f288c4a40643@b3a08d31f288c4a40643068c1144dd20b5baf477f294fb9d9c750db595774cf5": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 3",
       "firstSix": "שכיחות יתר לחץ 100 היו מעל",
       "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
     },
+    "study/79s/sentence/ccbdb6f7799194d52c7a@ccbdb6f7799194d52c7a0ea9d0e94c9869f8d701bc6ad41e91e960577ac262c6": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שנה79 65 גיל ממ כ 135",
+      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/sentence/d04c44b903eae8ee67fe@d04c44b903eae8ee67fe1447e1480c8e972a5ace9810d1a2bc74bc4158483805": {
+      "firstSix": "Another patient factor is the likelihood",
+      "locator": "p. 1227",
+      "sha256": "cd0b0711bce008fd2de79e7e572c647ae65f934e909b6853db471f6ceef76d4e",
+      "source": "Hazzard 8e"
+    },
+    "study/79s/sentence/d31bf6191f4fbb25f8ec@d31bf6191f4fbb25f8ecaf722db966ea3d65e2bdbf0be59f531c97e21d387cba": {
+      "firstSix": "The combined outcome measure was less",
+      "locator": "section: RESULTS",
+      "sha256": "14cbfbd9bd711d6152e9ebc67f2fdc9fc45fb326e475711c20ccac5b0da26d78",
+      "source": "guidelines/PubMed-9515998-Whelton-1998-JAMA-TONE-sodium-reduction-weight-loss-older-abstract.txt"
+    },
+    "study/79s/sentence/dfe903784821206e4321@dfe903784821206e4321b2470242b0043a150f91b76f8d3a3b55be03cff63429": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: Resistant Hypertension and Renal Denervation",
+      "firstSix": "PATHWAY-2 established spironolactone as the most",
+      "sha256": "6b700b4d9efc4027bd2870522a70469d72961f0c6969cbf2a3cc4e3cc93b9cdd"
+    },
+    "study/79s/sentence/e6791a498a5265204087@e6791a498a5265204087529106cb2799a6481b45d6f623051a367dd6b7f48977": {
+      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
+      "locator": "section: Beta blockers",
+      "firstSix": "7 Ongoing beta blocker therapy is",
+      "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
+    },
     "study/79s/sentence/e6ccd9bb5daf982305bf@e6ccd9bb5daf982305bfd59239c542db374c49d735a5f98c0c807fa27ea1d954": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 3",
       "firstSix": "שנה79 65 גיל ממ כ 135",
       "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/sentence/ead67cf6e9e89360fa01@ead67cf6e9e89360fa01f290432b54d0298c296c5a92f4ecebb3191ddb234640": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "Patients who present with stage 2",
+      "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
+    },
+    "study/79s/sentence/fc7fbb3efd860449ea2f@fc7fbb3efd860449ea2f6d24cb4aa294c793dfe3255abd7f3fc2babc4d16f5f0": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
     "study/7s/sentence/0e960dc00d7e5a963b5b@0e960dc00d7e5a963b5b4153601f3f0267ffde1b3763e7a6faf190f4a2c8e002": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
@@ -144685,6 +144865,12 @@
       "firstSix": "In addition to their predilection to",
       "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
     },
+    "study/79s/sentence/2867dc5d8481a66d7bd7@2867dc5d8481a66d7bd7004c15574ea14f377e5bf4637d00bc1e9da9b79fb1c9": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "במטופלים בתפקוד עצמאי16 15 2 טבלהADL",
+      "sha256": "6e461372dc0e4c3cf787ed2b24601d96749940f8e86981903609cf638ae50cd0"
+    },
     "study/79s/sentence/5dc0cc3c38db9352b29f@5dc0cc3c38db9352b29ff07b07e22970ee5b5ceb202f4c444f29764eca6cbb29": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 5",
@@ -144703,6 +144889,90 @@
       "firstSix": "במטופלים במצב אובדן משמעותי בתפקוד אוטונומי",
       "sha256": "495f4a49fe0bcba960afde523ecaef0349c637627f5e3233f141fc195f8a401b"
     },
+    "study/79s/row/9228d7c0da4262e2c04d@f8bfea63df8e7c7585f82ae2a681598814518c475c458dbba9912eb8418cd35a": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "We randomly assigned 3845 patients from",
+      "sha256": "c0f9f98c7468844100609d0c69a61f27274d52575256741af30fdaf4fdc1041c"
+    },
+    "study/79s/row/9228d7c0da4262e2c04d@45c06328e004ebf5f8fcb1406520efb66d64e194de1ca60d0177aa2441879f7f": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "The angiotensin-converting-enzyme inhibitor perindopril 2 or",
+      "sha256": "e03ec21b14fc91c6cf1bf0da1bc4f29cf088f500b20b52495cba824e90b5ff37"
+    },
+    "study/79s/row/9228d7c0da4262e2c04d@6aec89de2a9aed8dd961ee703bc7080d5c3013174df6c969d9ea440a9a0cc9e1": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In an intention-to-treat analysis active treatment",
+      "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
+    },
+    "study/79s/row/9228d7c0da4262e2c04d@21499a435744fcd30db6a02e50a50cdf14748ff4ca0b2f778b55bbae15210b5d": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In an intention-to-treat analysis active treatment",
+      "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@13eb308ab5e616797d3644daee8ec167eb069cfc216c88ab5f71d25b66998e75": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שנה79 65 גיל ממ כ 135",
+      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@db5e140ce50f531e908e238f6058cd22f20ed91ea87efa2a3af043de9de5d4a5": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "שכיחות השבריריות עולה עם הגיל 14",
+      "sha256": "ea88081282d252b9978e40528f2113fac84181bd81e4c4f58033f204398a3c8d"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@2a458d63ff36dc9d0b35435d923130ae8fb5f62e0b899861a9c655da832bcef6": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@6893b0436f4f11f909cc5727c8e2799533da0f41f355e14eab9ea20fd95a44b8": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@38b31c9da4e44ec3a35d94f3b032119cfc659f827f16275b2151f6dbba20b326": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
+      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
+    },
+    "study/79s/row/1bf1a082cf18fc11436e@c8384ffc769d5138d9d607c7af6f6f33e022aedca669f6e63de37e4aa60b772e": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שכיחות יתר לחץ 100 היו מעל",
+      "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
+    },
+    "study/79s/row/be41578782dffcaed562@2252e0941a862830fba2faa8702daca4c1b99b8a956497a95d79f931a2ddc24b": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "במטופלים במצב אובדן משמעותי בתפקוד אוטונומי",
+      "sha256": "495f4a49fe0bcba960afde523ecaef0349c637627f5e3233f141fc195f8a401b"
+    },
+    "study/79s/row/be41578782dffcaed562@df30c97fa2a4962775245d572345746e1af17d42d8e3a34211e7748bca7d96ea": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
+      "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d"
+    },
+    "study/79s/row/be41578782dffcaed562@d3bfa00268e7e06ef926134fcd9293f5d3ad4ccc5a16b4ab5dca2c253608d545": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
+      "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d"
+    },
+    "study/79s/row/be41578782dffcaed562@e27b58a1ec4de9bca92bc3cdccf193a01ffb57b1a29dec3b533aca7023a7e6be": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "7 על טיפול היא פרטנית בהתאם",
+      "sha256": "c68adf4ba776ff22479fcbdc7d2866ddf6af64a870004c031c309dad3d33cee8"
+    },
     "study/79s/sentence/7931201d39073406a88b@7931201d39073406a88b2201dfa6ac20e00c6b9555ebd6242dd02243e277a233": {
       "source": "Hazzard 8e",
       "locator": "p. 1223",
@@ -144714,6 +144984,42 @@
       "locator": "p. 1223",
       "firstSix": "Patients may present with atypical symptoms",
       "sha256": "6c7280a2a4b29c91b5183cb19a4a25bc4467148808e521764cf15e77c303ec1a"
+    },
+    "study/79s/sentence/45d30b7863dfa47eaf87@45d30b7863dfa47eaf878b339f8fc91bd789e36f9e6cc1537ccc89ab3f2ef4e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Third while not directly related to",
+      "sha256": "27649da6756749045f64f961018abc39b2963713c47d0eb3921cdb048a5c48f1"
+    },
+    "study/79s/sentence/1a559e6b98771484be6b@1a559e6b98771484be6b4d7097be8a73e6ec074c169f4c669d131e2629e1e3d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "If a patient's seated SBP cannot",
+      "sha256": "22f3ee88355bc85863080e247243f1cf1ea55143f56c4d4888d597e204893856"
+    },
+    "study/79s/sentence/2c6dbf818a2a422e84e7@2c6dbf818a2a422e84e7da49fa8e87ab014d23e774d86f9312b96c1d64403c51": {
+      "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
+      "locator": "section: DESIGN, SETTING, AND PARTICIPANTS",
+      "firstSix": "Participants whose primary care physician considered",
+      "sha256": "61bc0466afd55fa6d3f1d5671d2e296a19e33d1c88d4a8310ebe356add18f458"
+    },
+    "study/79s/sentence/c05682ef8a26d750c1fa@c05682ef8a26d750c1fa0f757049f0c514d95e0fc1b057813ec40a1f33791e6f": {
+      "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Overall 229 86.4 patients in the",
+      "sha256": "2142a6cc981ae588cf73e0d6f04f078965332882a4b65c9215742af24ef263d3"
+    },
+    "study/79s/sentence/9d42e48702ce4697ef41@9d42e48702ce4697ef417258ede3d9475d414013dedaa832a5192d088a90dd74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "In addition to evidence of its",
+      "sha256": "6ab548317c19033e70bcac6801efd8ef19adbac991f593ca2ebab92079cd7c5b"
+    },
+    "study/79s/sentence/3b80e808694273db3ab6@3b80e808694273db3ab661e7fda7dcd242f316ba67efc57a8e1df196002e744b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "When equipotent doses are compared the",
+      "sha256": "0b9aacd09c40f8db5bc90cc4fd99b3dd0f0a124757c6c881d1c74bcadc320573"
     },
     "study/22s/sentence/1aa568691235d123b42d@1aa568691235d123b42d52e19513403bb4deba177bb8d891e84e7bd8944426de": {
       "source": "Hazzard 8e",
@@ -148723,6 +149029,54 @@
       "locator": "p. 1222",
       "firstSix": "A final fifth point concerning blood",
       "sha256": "b161d1ecb7c95b790c126949164da65bf011c929aaad57e8104ac77c78694220"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@b88fa29015bf203872f9815cdabf0feddc6fb5e586057fa843fedb1789406c90": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@d2e74612d859ceb2031dff81c49fad56123424840f5e22ef876083792260d3c4": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ומעלה בקשישים כדאי 2 אף על",
+      "sha256": "7fdbdef2f1125dd2be3f6379e6c7dbdb79aa2788c8d99c8936cd5e0f02940cdf"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@6893b0436f4f11f909cc5727c8e2799533da0f41f355e14eab9ea20fd95a44b8": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@53699b6a63f4deba96c9764fd5bec5e73f160ee045afed9f3355882fcb484578": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
+      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@433713577a55c9764e8f1e01cce93dc77591ffb490b8714e0846a3748f7fc134": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
+      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@8344609d2f0c4e53131c350fd570a63139bb67989f32d8c54e8458c3b5fb714e": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
+      "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@0ca794b63b138f57c7304658ff1bf6f1a7b206c1d32dc06b79c993a025e89f8a": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
+      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@376b34767037ddef20028cad94bf68b949ba8f4ea31c8971c2a940eff5416352": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
     "study/80s/sentence/5ac34525f2ea5aff95c3@5ac34525f2ea5aff95c327d555ce765f82a4503cde63e1961a66ba408141f810": {
       "source": "Hazzard 8e",
@@ -232589,6 +232943,12 @@
       "firstSix": "Finally there is good synergy with",
       "sha256": "ff376898bee7b1769a584e51ab8bbc7201eaa4a89d536ab8b03fe7069c4fe704"
     },
+    "study/79s/sentence/b17d51ae0f9608205fd2@b17d51ae0f9608205fd2e6c7a9b36844c6411859ddf6d1ccf94fa39d1cda97d1": {
+      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
+      "locator": "p. 1143",
+      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149",
+      "source": "Hazzard 8e"
+    },
     "study/79s/sentence/209c1bb5195b4d068b5f@209c1bb5195b4d068b5fdb7a74a205724d67de3c81f8ad40d05a775e689ee662": {
       "source": "subspecialty/2025_key.pdf",
       "locator": "PDF p. 1",
@@ -232655,11 +233015,23 @@
       "firstSix": "Peripheral edema constipation heart block",
       "sha256": "22c31a45e04a32d5beb0de1d1ee5685efaef0b52207cca9151c7c3d53e030502"
     },
+    "study/79s/row/551fc88101a2341507bb@9dadc8f171fb47540948729a32b267b19fcfc916bdf8a237c8efc966e9a5535b": {
+      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
+      "locator": "section: Conclusions",
+      "firstSix": "In this analysis we found that",
+      "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
+    },
     "study/79s/row/7e0008d4231ee95358b4@03bda20f7b8e4e0838e583f68e417042870e6654afa11c4f2a77ccf3a037156c": {
       "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
       "locator": "section: BP Classification, Confirmation, and Measurement",
       "firstSix": "The 2017 BP categories remain unchanged",
       "sha256": "cac2b55a5d8a5e8ccbaf763a9d60593c44f2c5a099d968269b29ce9c26e946c0"
+    },
+    "study/79s/row/c6041eb14586e15fb054@f5342a3feab1a030e6ccd886750a48f419b297646e44dda46a918c1b7028215d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1225",
+      "firstSix": "Focus treatment goal on systolic blood",
+      "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
     },
     "study/79s/sentence/10c4afef83527e67ab08@10c4afef83527e67ab0815042f93917c9e839a14abf9161746fa0bbab6c74da9": {
       "source": "Hazzard 8e",
@@ -232691,11 +233063,29 @@
       "firstSix": "Elevated 120 129 mm Hg and",
       "sha256": "0290bb351cac5b3b7f10a86aa3b8a5c4ab9646d5a4c8a7e6b686d296b4cea888"
     },
+    "study/79s/row/9e14268a5f2be06aaca3@494827b7326e2a520ca106ea62f0615dd45ed4c55faada04a42ddaa299ab6352": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "הגיעה לבירור עקב מדידות חוזרות של",
+      "sha256": "2a491bfb3904ef029a5adff1cdc4045d7f84fb11943bd71e97acaccfa3ba7dda"
+    },
     "study/79s/sentence/78978198bc96bc7edd97@78978198bc96bc7edd97d60f483a56f0b61d9bf1833107c14e6c69a7b97d9a9b": {
       "source": "subspecialty/2025_paper.pdf",
       "locator": "PDF p. 16",
       "firstSix": "ככל הנראה תזדקק לשתי תרופות להורדת",
       "sha256": "cdc4160d557a930d7dfd5593b7a33c0776a900d8c8d599a9c6d20c6e6f238847"
+    },
+    "study/79s/row/c01769aa21895b708441@23fcf01f7af758fb5b0181b6755b5e42d39bb58c1f99c21a05c2244d9b6ca81f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1143",
+      "firstSix": "The Heart Outcomes Prevention Evaluation HOPE",
+      "sha256": "bed8ee7b28819c47a8ccf6f09a4552c627c770d76b5118c5971710ca0b79a0ed"
+    },
+    "study/79s/row/56ec7b62d4607299276f@399a87ba58e6dd8ba2dd9e01bbde63a6ef3c042a677d40d20f3d8c040ee3de04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1224",
+      "firstSix": "For patients with stage 1 hypertension",
+      "sha256": "af8a70fe4682162c4ee69903a9623c8a79d2710841e64989a463f3d95338c652"
     },
     "study/79s/sentence/b8281111dca1f0ab8652@b8281111dca1f0ab8652e1c6b3dac002101d4b40457c0f38853ea051ad8c4ede": {
       "source": "hams/Hams8e-ch48-Hypertension.pdf",
@@ -232721,11 +233111,29 @@
       "firstSix": "If a patient's seated SBP cannot",
       "sha256": "22f3ee88355bc85863080e247243f1cf1ea55143f56c4d4888d597e204893856"
     },
+    "study/79s/row/551fc88101a2341507bb@5f237ee7d5f628a71dc1158da96657c495a015d7e6531940e55fcfe9460c66af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "In the group of older subjects",
+      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899"
+    },
     "study/79s/sentence/34d19b005ed1d12171c7@34d19b005ed1d12171c78f49954042e1af0340a51a24135da9d3970aae794eb0": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 5",
       "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
       "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d"
+    },
+    "study/79s/sentence/d6297bb98a7d4aa551c4@d6297bb98a7d4aa551c4d7f837cad98b2b6dd9b516b4e58d0cb3933672b0222f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1224",
+      "firstSix": "In this study the intervention led",
+      "sha256": "eb06523b05ca930bef46b9e68caa3f1d353584f8174ed17b86020b388220d850"
+    },
+    "study/79s/row/c6041eb14586e15fb054@d4ed6128c529b27336ea4b7f0d8e7c4dddb930173c903463d4de0934dc131162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "The inherent complexity and heterogeneity of",
+      "sha256": "5fd98fe920fee8a054d38444f59c94569187073a4c2ddd9f9a5095cd56b5b667"
     },
     "study/79s/sentence/1451ad3742285dcb7625@1451ad3742285dcb76257850df94e1f14b0264a365dab35b6c1589a90b4b96df": {
       "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
@@ -232750,6 +233158,12 @@
       "locator": "PDF p. 3",
       "firstSix": "שנה79 65 גיל ממ כ 135",
       "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
+    },
+    "study/79s/row/9e14268a5f2be06aaca3@c3392ada8c92ef7d080064d467356ca7c44d27a644a48495701af337acbfb0ca": {
+      "firstSix": "הגיעה לבירור עקב מדידות חוזרות של",
+      "locator": "PDF p. 40",
+      "sha256": "2a491bfb3904ef029a5adff1cdc4045d7f84fb11943bd71e97acaccfa3ba7dda",
+      "source": "basic/2023/questions.pdf"
     },
     "study/79s/sentence/6a4925d5006be5400d51@6a4925d5006be5400d51c69db1375f08631daee9193731c0508d909474e4edaf": {
       "source": "Hazzard 8e",
@@ -232781,11 +233195,23 @@
       "firstSix": "If a patient's seated SBP cannot",
       "sha256": "22f3ee88355bc85863080e247243f1cf1ea55143f56c4d4888d597e204893856"
     },
+    "study/79s/row/c01769aa21895b708441@5a927ff2e107a6a7af084d657f87b49bc44bce6af7d445c0d0b6ce613522c094": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "TABLE 79-4 ADVANTAGES AND DISADVANTAGES OF",
+      "sha256": "3e428b047da49f7b44ae2fc5a7ccd613cca059adf8236e7a2391a6b371a0d7bd"
+    },
     "study/79s/sentence/d919cc418702d2d79732@d919cc418702d2d79732bc8b14a175feaffa30e31d06b725a88ac7344476dfcb": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
       "firstSix": "TABLE 79-4 ADVANTAGES AND DISADVANTAGES OF",
       "sha256": "1634e7a82637f100a51b2bd2f0178b6624e7238aa5457bc188587eb784817aa3"
+    },
+    "study/79s/row/7e2c222167bfe5416a28@69545d901591bf1818f6fd3653991bad41d744493214d0ba5accbf0b6ae571cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Evaluation Similar to younger patients more",
+      "sha256": "44df2a40c82d08cf0d5b108617fb7ec8605e9709b210d5862269f40e51b8e99d"
     },
     "study/79s/sentence/53e04d96c41619395de3@53e04d96c41619395de3db14d45876e84e039c13e77438431286758ca010be0b": {
       "source": "basic/2023/questions.pdf",
@@ -232806,6 +233232,12 @@
       "sha256": "a381ec5bb34066c333659df189d729b31574141ec6140e420829d5ecfdaae193"
     },
     "study/79s/row/7e0008d4231ee95358b4@13bc6ff0149a0cfd1e63a4e9c4f408e087dab0613589185b3ddf19ad5acad8fb": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: BP Classification, Confirmation, and Measurement",
+      "firstSix": "The 2017 BP categories remain unchanged",
+      "sha256": "cac2b55a5d8a5e8ccbaf763a9d60593c44f2c5a099d968269b29ce9c26e946c0"
+    },
+    "study/79s/row/56ec7b62d4607299276f@96a4f959bb55560470c0d573e85723b4eb8741a148d54e2f21c166dce6fa2c8f": {
       "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
       "locator": "section: BP Classification, Confirmation, and Measurement",
       "firstSix": "The 2017 BP categories remain unchanged",
@@ -232876,6 +233308,18 @@
       "locator": "p. 1226",
       "firstSix": "Peripheral edema constipation heart block",
       "sha256": "22c31a45e04a32d5beb0de1d1ee5685efaef0b52207cca9151c7c3d53e030502"
+    },
+    "study/79s/row/7e2c222167bfe5416a28@4a383c011c74527de41edf121fe0fa10fe05b5db88e49d5783905b8856712931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Active treatment leads on average to",
+      "sha256": "6a0c2e522bd9fea59c49e0852e7dc2fef5d4b5b618af1f44247b9477279eb933"
+    },
+    "study/79s/row/9e14268a5f2be06aaca3@52a76ef74b4d7087ce59df37d9166f9953f758af857be6ee896e8493b4379e97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "First since the majority of hypertension",
+      "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d"
     },
     "study/79s/sentence/8cf16b503b66d076ac4c@8cf16b503b66d076ac4cb1f133f7ed04f5e6224d40a31f45a7116fc3b9c5e65f": {
       "source": "Hazzard 8e",
@@ -373828,11 +374272,35 @@
       "firstSix": "The rub typically disappears as the",
       "sha256": "5f9da0adfe3b795cb94ceb35e9dce36b7bef4bcdbd4b8c06072dea76550a89d9"
     },
+    "study/79s/sentence/9512a96df839db134940@9512a96df839db134940dcad61ee0196b426de23e7936b8be100c15f3b03c8cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2148",
+      "firstSix": "Intravenous administration of the beta blocker",
+      "sha256": "d8a5836a2b8decac91c59420b68cda8035498dbc6f4f7f2dc6659019ab029bac"
+    },
     "study/79s/sentence/e2a9816edb01f741c37e@e2a9816edb01f741c37ef6cd7d8a0d0d82ceef0fbae1a62aa3393b8cff5f59a6": {
       "source": "Harrison 22e",
       "locator": "p. 2148",
       "firstSix": "No dose adjustment is required for",
       "sha256": "4e15f328449a405744b59a2f1449fc692bbb66cf69d446136386951ad6c09cab"
+    },
+    "study/79s/sentence/370de38cea5eb5a8c4ad@370de38cea5eb5a8c4adbdd3aab70597e69bbec6690f2c92096f7ec211ddc5d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2147",
+      "firstSix": "Confirm resistant hypertension diagnosis SBP/DBP 2130/80",
+      "sha256": "99347f871c8d194c18caf43ad32bd6d299a82fe0568715420fc690056de67da2"
+    },
+    "study/79s/sentence/a6165991c4f4f32b5f37@a6165991c4f4f32b5f370cbcefd15af5907ae6610e7dcae55d6db7f3ada9d242": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "In con trast adults with masked",
+      "sha256": "edada73f970da349b252411e2550e5d3e8ac94455089bef4ca56341d295b916f"
+    },
+    "study/79s/sentence/7ff8596bacf0177f14e6@7ff8596bacf0177f14e68e286c228e09437c5ee03b7bcd269fe54a8f44da1761": {
+      "source": "Harrison 22e",
+      "locator": "p. 2142",
+      "firstSix": "Potassium supplementation is contraindicated in patients",
+      "sha256": "f4747fd953633846c15a40d3a6494c73b263d43ee5790a2ffaf754820bc5622b"
     },
     "study/79s/sentence/90abdb67a99cb4da6690@90abdb67a99cb4da6690e30df507bab134f7d852114d289c88c16e3dabfc95c7": {
       "source": "Harrison 22e",
@@ -399576,11 +400044,119 @@
       "firstSix": "Therapeutic Goals and Monitoring In accordance",
       "sha256": "4c84be5e469b70a526883d84c5fc6c7517f15b11f5a0602b0839f13ad2e032e9"
     },
+    "study/79s/sentence/72c0caaef74f6e697113@72c0caaef74f6e6971136a8304e827a7d6558d935572c438bae7b4b5d5af1ae9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Its recommendation for ambulatory community-living older",
+      "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958"
+    },
     "study/79s/sentence/ea38dcdd97310c8fb5c1@ea38dcdd97310c8fb5c1c888422126e1d43c04777d00c99553579d79169b1886": {
       "source": "Hazzard 8e",
       "locator": "p. 1223",
       "firstSix": "Its recommendation for those with a",
       "sha256": "f56c2db4616261d2964d7ed5a8a09668dd99484cf32db46158939be7136034af"
+    },
+    "study/79s/sentence/60abe44e6571a170efa5@60abe44e6571a170efa57660cd8876b52a3bb754a65d45122c72eeaa86ebc10d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Results published from the Systolic Blood",
+      "sha256": "4f46a14afde3493a3301be524eb73e3c09baf2f2a9b78e99f64bbb2dd1bd1423"
+    },
+    "study/79s/sentence/37e9ad899c7d818d8c84@37e9ad899c7d818d8c84b7e2925affe960fc9535e91c074c31436a453b6d227f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "Although there is limited data on",
+      "sha256": "22e385869b98e51724df2b12ab30f8a06dab59e87ad8f2b5893778f4fb234ba1"
+    },
+    "study/79s/sentence/27fe61b3ae1dfd3769ae@27fe61b3ae1dfd3769aec281cb46a65ec697f1206ce441560f54c1ad65252407": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1186",
+      "firstSix": "This target should be personalized on",
+      "sha256": "a755166ad0c234bfb11aa5623a93ab2830df28b8fc2d4689f9449fc5ac76264f"
+    },
+    "study/79s/sentence/c4a028f861e743e4828f@c4a028f861e743e4828fd3aac27f338e53dc22688652a41ef34186c1cd0627ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "There are a number of guidelines",
+      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
+    },
+    "study/79s/sentence/db03ece8503b042f0b48@db03ece8503b042f0b4842047322e228f4c3110628b3cf11027ee5f3c4041903": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1286",
+      "firstSix": "The blood pressure goal for patient",
+      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
+    },
+    "study/79s/sentence/43adafe703664165228e@43adafe703664165228e01cd29a7637b55573824ccd31a648702a36bf89de3ec": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "3.4 Blood pressure control The Work",
+      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
+    },
+    "study/79s/sentence/96f3e4762a26f73c22e6@96f3e4762a26f73c22e6c01af1d1b541cfad3054f835e8c70f4e6444600fab57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Hypertension A target BP of 140/90",
+      "sha256": "9620e2d1ba906f3d0a759a457be29276554ae75d3b6b745e9759ae5a3990607f"
+    },
+    "study/79s/sentence/93356b66f962120c8f33@93356b66f962120c8f33c0ea553aec21894f4624d5fdebbc45d6d9b2f1c20c10": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "study/79s/sentence/da2828b3e7b7568f69fd@da2828b3e7b7568f69fd9f5130aef8bac0afa25a1c2a552adc3931069199784f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Conversely some high-risk patients eg previous",
+      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d"
+    },
+    "study/79s/row/8e3772937f3d5d7d39a7@e4a4e7b9a200f4bd2b6980079f16be0e6ca0c42661048db5c0064fb9016b6e3f": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "We randomly assigned 3845 patients from",
+      "sha256": "c0f9f98c7468844100609d0c69a61f27274d52575256741af30fdaf4fdc1041c"
+    },
+    "study/79s/row/8e3772937f3d5d7d39a7@1e74b438fa44a4dc6dafe4f89132acf0bda8ec49b06075aff7ea7f25a1b2348d": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "The angiotensin-converting-enzyme inhibitor perindopril 2 or",
+      "sha256": "e03ec21b14fc91c6cf1bf0da1bc4f29cf088f500b20b52495cba824e90b5ff37"
+    },
+    "study/79s/row/8e3772937f3d5d7d39a7@a86f62f6c84b3ef4849ac6aa5863f2e04f7b2b092015b64776285368319dafcb": {
+      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In an intention-to-treat analysis active treatment",
+      "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@d0247656e6295274aa9fd5b776cbb45b833ca06ec1a585e4f322966a347c072d": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@1b9e8517e5791ae9e12fc0e4f71dab6441226bf1a4fa88aa98e2b742f96a221f": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
+      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@23d5b3c0163faffc7320a66a099f5873ad69a6cec07d6a61f93e222c074d0d44": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
+      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@6f0fe5b5e82477b7d41a8527ffb1fb838744b6e35205cfd8ff6c221fc7b48b78": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
     "study/76s/sentence/2da029cebd4bd8b08d21@2da029cebd4bd8b08d218d57753f09f0d9f07801ee52a613abd029491bee1e7a": {
       "source": "Hazzard 8e",
@@ -406286,20 +406862,6 @@
       "firstSix": "After successful endoscopic hemostasis continuous intravenous",
       "sha256": "8b06fc27f203f289694dc9c5567d2d75610e961549f5787a34760040ebe35fc7"
     },
-    "question/mcq-07260844643f477f7ea9f8b6/option/3@ca0c66bed63e74d4b5c6bdfce6e1df106adbafefa0f6d1a72dcf3bd13cb38081": {
-      "source": "Harrison 22e",
-      "locator": "p. 755",
-      "firstSix": "Two types of secondary leukemia have",
-      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 755",
-          "firstSix": "The other type of acute myeloid",
-          "sha256": "942111fc51ffd73dad79a386d7ccf27bb4b53cdb42178d07555edf9ff5e2d598"
-        }
-      ]
-    },
     "question/mcq-116b6d95fc7148bc9c1ae24b/option/1@2474e77eb11501e71f640657bbeb151991e6ed263c838c953426ebdda048e275": {
       "source": "Harrison 22e",
       "locator": "p. 2714",
@@ -406953,18 +407515,6 @@
       "locator": "p. 1702",
       "firstSix": "1702 CHAPTER 106 URINARY TRACT INFECTIONS",
       "sha256": "4248c5fa495e7549843eb6be68228e712ac41d5db369ca141855d60a883322c3"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@6a72e0edb00c534813c135fa9071855ba9724ba225580be508fb38c986d7fb9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
-    },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@6a7ac3ac4790a01d770323cda0b94f294a4ce6a3bcccce380edb9d9d0cc56ae4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "LTC residents especially those with a",
-      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     },
     "question/mcq-d7ff82fae1e71a1c17a2a0fe/opening@cd91cf284e5610ea418c27432cc2fe424fb031f1eb2497411deea568662a3fc6": {
       "source": "Harrison 22e",
@@ -440976,12 +441526,6 @@
       "firstSix": "If 2 doses of rapid-acting insulin",
       "sha256": "25c05f8e164ddd31066b966f05eacbefa3f6a2df498992233118cfc847f5af8c"
     },
-    "study/99s/sentence/8ca12db1dded591d309c@8ca12db1dded591d309cae01203ad2a1598fad2ed41470b8f8ae127e16ee1158": {
-      "source": "Harrison 22e",
-      "locator": "p. 3219",
-      "firstSix": "If the serum sodium is 150",
-      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
-    },
     "study/99s/sentence/561e75dbec388c43c429@561e75dbec388c43c429dd2b6a366ad2fe7669637d756fa120427da7bc4ccbce": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -463564,2753 +464108,55 @@
         }
       ]
     },
-    "study/79s/sentence/7ac04471da7c9d1eecc3@7ac04471da7c9d1eecc33aa1cbbc402b264bdac6b8d813eefc1b5cbe2a98421f": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "Adults with BP of 130 139/80",
-      "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5"
+    "study/99s/sentence/04ceae98ee9a496c4492@04ceae98ee9a496c4492c46d4cd41ceee77ad57310680d9bc2992eeba6984b34": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
     },
-    "study/79s/sentence/d27d1246aa57b453bf3f@d27d1246aa57b453bf3f1615c84e6422b10faeabedde8bd34eae78c22f09a9e0": {
+    "study/99s/sentence/c002dcc26a5513e35b1e@c002dcc26a5513e35b1e9ef5f7f7ca6d324273eea2ebf815afefa33414c390d2": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "The initial rise in serum sodium",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99"
+    },
+    "study/99s/sentence/f91efa953e65f2b76c3a@f91efa953e65f2b76c3aa699de1bf62f829cbaf6ee7e818988adbc4872f34256": {
       "source": "Harrison 22e",
-      "locator": "p. 3061",
-      "firstSix": "The remaining antihypertensive drugs may also",
-      "sha256": "49269115f1a5b0c96a2dbd88d9f0b6a7864b323acc4bd9931f9822fdb919047f"
+      "locator": "p. 3219",
+      "firstSix": "If the serum sodium is 150",
+      "sha256": "e111562ca24c39dc78cee868a6cec3547627289b2f94c80f38a76946b23c7120"
     },
-    "study/79s/row/f24ca548f33e848228e1@67b2840541e1c6e767515de63ee04ba0171c6d0b53de380875486ee0c1e6204d": {
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@ce2cc48f118712f9bc01d738af8d5e37db874f6cdc65f1fe5e0e91f93d12f7aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-07260844643f477f7ea9f8b6/option/3@6721217bf8f8eeaecc075aff94512a17aeba6326362ef369412fd671434631a7": {
       "source": "Harrison 22e",
-      "locator": "p. 2137",
-      "firstSix": "Medication and Other Substances Prescription and",
-      "sha256": "e82cc67fcf8d60135fa188603982db821b1375176644bbea73694adb1bc23633",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "A complete medication review is warranted",
-          "sha256": "fddd0587f7817e54b6e7b9af0a46a330038b8b90ba0cc27e39ef3c27c633e7b8"
-        }
-      ]
-    },
-    "study/79s/sentence/4475e367d271bd63ae23@4475e367d271bd63ae232c94f5683c0cd1d9ce9341a652195bc09df480a34209": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "בקשיש במצב טוב וערכי לחץ דם",
-      "sha256": "eee6e8fe2a7322bfa3cef5d47fb83fb77cba5b3c1a8af833299608556b2062db"
-    },
-    "study/79s/sentence/4723b18beb2ea0c27d07@4723b18beb2ea0c27d07f730b761c76d264922f6493757b3045880ea36e4600a": {
-      "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
-      "locator": "section: Abstract",
-      "firstSix": "Here we tested the effectiveness of",
-      "sha256": "85c8a93acce40dbf7a667bc49faaeeddf945c1739e8c0877b8e8589569e19135",
-      "also": [
-        {
-          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
-          "locator": "section: Abstract",
-          "firstSix": "The primary outcome of all-cause dementia",
-          "sha256": "66d2c8e9d00d00fda733c325b8badd417769d7083cbe297fd775069727e8eadc"
-        }
-      ]
-    },
-    "study/79s/sentence/e1eecebec88e8fe94e43@e1eecebec88e8fe94e43a8c8426f714a0211e58532a9b87816a018895f84eea0": {
-      "source": "guidelines/BPROAD-2025-NEJM-intensive-BP-type2-diabetes-fulltext.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "METHODS We enrolled patients 50 years",
-      "sha256": "8dffd67e8360c4ae1a0adc5bc9494e42588a4cdb690be9157f11a1d6ce011ba9",
-      "also": [
-        {
-          "source": "guidelines/BPROAD-2025-NEJM-intensive-BP-type2-diabetes-fulltext.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "Patients were randomly assigned to receive",
-          "sha256": "26cd35943530c3022a73f0fd818ee62bbacc16c22154b760de5f8aaf8c4d82d0"
-        }
-      ]
-    },
-    "study/79s/sentence/f70344e674b10c66309a@f70344e674b10c66309aedb93a55857e95a59c4b98224911dc4ce78860d44ac6": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "In nonpregnant adults severe hypertension is",
-      "sha256": "13aa8d5e8404f54097cfc6752b4172774537f693c97fa50c5747f231cdeeedfc",
-      "also": [
-        {
-          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-          "locator": "section: Severe Hypertension and Acute-Care Settings",
-          "firstSix": "The replacement of hypertensive urgency with",
-          "sha256": "9bcd37e989477c5d33f6a75b229580eae1383082fd2617c12468e24be4ec879e"
-        }
-      ]
-    },
-    "study/79s/sentence/277fed43b8130d51138a@277fed43b8130d51138a4bbca37b8e117a5061eb8d267964d944166dca1d06e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
-      "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
-    },
-    "study/79s/sentence/ff574886e15ec4993095@ff574886e15ec499309538a062e0a0bd0053ffa3e3db4894615d03535f300d72": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בגילה היעד להורדת לחץ הדם הסיסטולי",
-      "sha256": "f80cff2c5d1b8fecc9abbcb6112e0fdd7ae6d6835020ebc35f5a15a394df0f38"
-    },
-    "study/79s/sentence/ffdc8666f2d17b342fe0@ffdc8666f2d17b342fe01c1a5c002d57fe36ebe5527631931344fbfa9cafe03e": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Simpler, Earlier Pharmacotherapy",
-      "firstSix": "The principal first-line classes remain an",
-      "sha256": "bb3392776c81837314e1a918cfe8da91723ea68e84e2e7f0ccb7c4c7e103a71a"
-    },
-    "study/79s/row/61d111434082018079b5@e8d283277133a051e29fae8fed52d7610c6819e799a0b113e683f467389f19d3": {
-      "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-      "locator": "section: Treatment Targets",
-      "firstSix": "The ESC recommends a range of",
-      "sha256": "4fb4cb59b6f7ad160a650cb12156ee6af89626fbac0e00b3b3b6ba93c511632f"
-    },
-    "study/79s/sentence/e55812e1f918ec93f9be@e55812e1f918ec93f9bef2f267c37be1b61246dd736cf8f69e272adc15c2b486": {
-      "source": "Harrison 22e",
-      "locator": "p. 2148",
-      "firstSix": "Hypertensive Urgencies and Emergencies Adults present",
-      "sha256": "1535136b65ae406249052232e71e0e32e5be0481675bf2ba34ef4cb3f3f7028f"
-    },
-    "study/79s/sentence/f6a4433ce66ac52d1b7e@f6a4433ce66ac52d1b7ee34a0c016a1104d17da72180a49c2a865a5207544071": {
-      "source": "Harrison 22e",
-      "locator": "p. 2142",
-      "firstSix": "Potassium supplementation is contraindicated in patients",
-      "sha256": "f4747fd953633846c15a40d3a6494c73b263d43ee5790a2ffaf754820bc5622b"
-    },
-    "study/79s/row/51915fc2550f786651c5@13eb308ab5e616797d3644daee8ec167eb069cfc216c88ab5f71d25b66998e75": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "שנה79 65 גיל ממ כ 135",
-      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
-    },
-    "study/79s/row/a355970afbdca265b318@53699b6a63f4deba96c9764fd5bec5e73f160ee045afed9f3355882fcb484578": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
-      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
-    },
-    "study/79s/sentence/efd7486b419232e0916c@efd7486b419232e0916ca557971046742e53972853e72f2749a9960335dcdfb3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Based on these observations α1-receptor antagonist",
-      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106"
-    },
-    "study/79s/sentence/7bb1fb5ecf6b1d6fb805@7bb1fb5ecf6b1d6fb805c049cc46740b1b0d5001f61d1a6509af51bdcb95e5d2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2148",
-      "firstSix": "In contrast a hypertensive emergency requires",
-      "sha256": "deb91382ac2db2e43bdd09ebb718ce3faa0ffabbb26f7e01168057316f0d28d0"
-    },
-    "study/79s/sentence/0637f1826155e9f8df92@0637f1826155e9f8df920345dad75b3f627e897790dec8c401069d6201475124": {
-      "source": "Harrison 22e",
-      "locator": "p. 2134",
-      "firstSix": "The patient's feet should be flat",
-      "sha256": "e5a1e01d3e4ee3776cf436d6b4505a4983f43ea1e4ea891e1b092a009c3df454"
-    },
-    "study/79s/row/f24ca548f33e848228e1@f25196b35f13a6df48ca0bf930b94b0cf861654f9ae78b6fc17b3a2b666c57e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "A complete medication review is warranted",
-      "sha256": "fddd0587f7817e54b6e7b9af0a46a330038b8b90ba0cc27e39ef3c27c633e7b8"
-    },
-    "study/79s/sentence/5549f53ecaa7370606e2@5549f53ecaa7370606e24fd0511771d7beff29ad0677684f2ada77eedb966c5a": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "All adults with an average BP",
-      "sha256": "9e2808a691e6f3c6f6dc38bdd2b1ab69e1d64fc98ea30a8a45efe5ce5bab3587"
-    },
-    "study/79s/sentence/2a06fd9438eae8449069@2a06fd9438eae8449069028b6a5a53e35d20ecaeec9202080d6cb1e509716f12": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1219",
-      "firstSix": "A reduction of 10 mm Hg",
-      "sha256": "95c5a07bb45e4e359663a8874de9bad671d5e7d5474deefa8c092d05618216e2"
-    },
-    "study/79s/sentence/fcabb36450686083c21c@fcabb36450686083c21ca2c71d2f1b45affca030a1cdf50ae64fd1bba4d662c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "In addition to the standard measurement",
-      "sha256": "909bde50e6709657d55acb8d6a07e5704e0da87a41d287e06b2d360a6cccadae"
-    },
-    "study/79s/sentence/b39a5004a6c4cdf4a54e@b39a5004a6c4cdf4a54ef255cc5b69fcc762bc4f850da9f7f9040b4201be06a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "For this reason as a general",
-      "sha256": "6fb5780570bfa99f3ffab47540a06843ea0f3fd2c06e372ff480d883fc714bdc",
+      "locator": "p. 755",
+      "firstSix": "Two types of secondary leukemia have",
+      "sha256": "9fdee64e49eee210438801eff8b2cb0085d49b81b4e8cd29bb06f81364119457",
       "also": [
         {
           "source": "Harrison 22e",
-          "locator": "p. 2145",
-          "firstSix": "Methyldopa 0.1 0.8 0.1 0.3 0.5",
-          "sha256": "e2428ee3362e34ea90c4aa8c301b4b07689764737500057d7c4f39cfc683a98b"
+          "locator": "p. 755",
+          "firstSix": "The other type of acute myeloid",
+          "sha256": "a90a158cb0b4334aa9697a8724cd0707bf49aacbaf2c239c6604264c82680612"
         }
       ]
     },
-    "study/79s/sentence/b7d2cd5a907c04e0c0c2@b7d2cd5a907c04e0c0c2fd3111d21ec132efdb5b952d8e13aace54dc2a2158c4": {
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@bf4a9fe5b82ea809559558403c9165336bbf38552589467521e446846fee723a": {
       "source": "Hazzard 8e",
-      "locator": "p. 1219",
-      "firstSix": "In addition to the well-ascribed hypertension",
-      "sha256": "c33ab65a965f5bd74f7a7f87596696edd19d1924349a3ba63560fe238a94ea50"
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     },
-    "study/79s/sentence/2c88a6f9c85058746b77@2c88a6f9c85058746b771a46e90444ccf766aea6854c000ff368cc44fb99cd82": {
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@1e67243cf6f2c1ead362739b57b4290d2dcf2693dd2d3a2466f958e2d7569f40": {
       "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "As a result of the observation",
-      "sha256": "4dc2ab9359dbcc11e7fe9f6e7908886046a51267c4d41cfbde891e698cb26492"
-    },
-    "study/79s/sentence/348b3e7243632ecc916a@348b3e7243632ecc916ac2212f9925508a72f5be3dde45edbc67b3da2cb7040a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "When used in older patients one",
-      "sha256": "7dc7bd2407b9d2dbc0e4630d43d6340cbc2e7102932f7446938fda5cf5a62b54",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Renal insufficiency or renal artery stenosis",
-          "sha256": "9b0e590982a8fddbb0b8c04f59011561e9ddbb8814459ecb383113bc4fdab1d8"
-        }
-      ]
-    },
-    "study/79s/sentence/ddde03d3150431e23325@ddde03d3150431e23325008f6eb620cfd78d2e8434151b57b0e8f18c5f24715e": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: BP Classification, Confirmation, and Measurement",
-      "firstSix": "Home or ambulatory monitoring should confirm",
-      "sha256": "f31379938723eae8eb78a80b613195a941bd964ce8c23b3c4b09c86e98ecff6c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "For these individuals it is worth",
-          "sha256": "e3aa6f3357bf062a3965e4aece62f353fed8737a7914d81aaf6c3bfc543fbf6d"
-        }
-      ]
-    },
-    "study/79s/sentence/98ce5e31d868e849df26@98ce5e31d868e849df2639d2cea852cc250ae7bf8fe376d1059f13cadab2afdb": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
-    "study/79s/row/cdb1144913da3db40965@4242450fa83f7e92ceb824ebe918139f276232757082cde9262c03f2f7a0acb0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1279",
-      "firstSix": "There are a number of guidelines",
-      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
-    },
-    "study/79s/sentence/72633e81c1784ecf7eca@72633e81c1784ecf7eca16c4b90266f835c3b1b15cdc683d5ef84946ab1a8f3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Age-related changes in the pharmacokinetics of",
-      "sha256": "4594a4e4deca05f9e1893abc853b6d0e745dfc21741edfd6856a3e5b8c5a75cb"
-    },
-    "study/79s/sentence/ba0f00ef4cadb6418fb5@ba0f00ef4cadb6418fb5e8799afa40d1b0e099dc079045ea52ce96b383c7d08b": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Moderate Strong Central alpha-agonists for the",
-      "sha256": "aa2648cbb31bebc6342927c2744315ff6261d63719839f012e8dfdbb8535e6b8",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Avoid clonidine as first-line treatment for",
-          "sha256": "e1b909c82d99ff6d34c7670bc8faee4d721440e4c55002a5fc6c55841303fe36"
-        }
-      ]
-    },
-    "study/79s/sentence/5b200ab8dc28b8e1165a@5b200ab8dc28b8e1165a4a16f1da6705916811fb6226caac5ca409f73b9839ba": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "In con trast adults with masked",
-      "sha256": "edada73f970da349b252411e2550e5d3e8ac94455089bef4ca56341d295b916f"
-    },
-    "study/79s/row/2df1bab27900c79dc18b@c7e3e9a4cb2482acdffc37be9f5cb18ff2120a02c863d7f1ab7c3642b8349808": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Current guidelines suggest consideration of ACE",
-      "sha256": "34e6e18be1e6d5c25823368de6e2a9c53a24539929b9cee84db189b6a1d96ca5"
-    },
-    "study/79s/sentence/730b5a5857b01c5194d1@730b5a5857b01c5194d109634bc81cb511f63aa6cd21c19445086ab3e77294ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1227",
-      "firstSix": "The most effective strategies in this",
-      "sha256": "e2c4bd9ec2a8fd456b303938b04f87425e8287f913705ec44a7da255705cca58"
-    },
-    "study/79s/sentence/585e5f1ae1f205d132f5@585e5f1ae1f205d132f5a387ba0c2350af999840124cfe1e2bf01d43008f589c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3061",
-      "firstSix": "The accepted screening test is concurrent",
-      "sha256": "31f0422483469a46d6ceb849eb466af0a3d0952021add28d0e8be5a06302b49e"
-    },
-    "study/79s/sentence/6cc4f36e6c3b635aef26@6cc4f36e6c3b635aef268baa8cfa77665873ad827a355d68cf64409d906722c3": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "Intermittent intravenous medication or short-acting oral",
-      "sha256": "2302ffafafd47c0dde1e03879b09cc068217975c5d113218383e4a753435d681"
-    },
-    "study/79s/sentence/42903aa6c44593959153@42903aa6c44593959153fc2791ee13ad512ac9928e3c64e95865928de9b4d82e": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "טיפול ב DOXAZOCIN CADEX כקו ראשון",
-      "sha256": "fb0b77de4e11d91d3bff0b725d422c24d84e0827d51fe39b9ab255949b51e2df"
-    },
-    "study/79s/row/61d111434082018079b5@cf5ba72424495c78d52dbcb4c1c73d4416cf4de2678e3a65e5310dc4b0aa790d": {
-      "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-      "locator": "section: Treatment Targets",
-      "firstSix": "The ESC recommends a range of",
-      "sha256": "4fb4cb59b6f7ad160a650cb12156ee6af89626fbac0e00b3b3b6ba93c511632f"
-    },
-    "study/79s/sentence/30fbfb1cd6e71d0bdbe9@30fbfb1cd6e71d0bdbe9eb2ad9cc7a220c4eaba571f3a5723ab2f96dde960243": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1219",
-      "firstSix": "EPIDEMIOLOGY Although high blood pressure should",
-      "sha256": "7d32a24eaeb5dc47c8dc16bc87fe4202709340faa5a617d2fc118a98674bb9e0"
-    },
-    "study/79s/sentence/1ba4e7ee50e0653c027e@1ba4e7ee50e0653c027ea1b7c85d802abd495809908426d515608a8974f43dc1": {
-      "source": "basic/2022/questions.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "בקבלתה נמדד לחץ דם210/115 mm/Hg",
-      "sha256": "d269b04dacf37e0c894e32ec9c3d711c85db6df8f52d70aae94dd08a8c3c0067",
-      "also": [
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "הורדת ערך לחץ הדם לטווח של160/110",
-          "sha256": "b3a3f917c0aeffb74db1fd2ee4420056e22be32f5f422cffee16485473ad6389"
-        },
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "בבדיקה נצפה בבלבול איטיות פסיכומוטורית וחוסר",
-          "sha256": "bbbdc7c1251942c2e3794f95826aed0c018d197e21f793d31dcd57b7c2157716"
-        }
-      ]
-    },
-    "study/79s/sentence/b369d6479a8419917e33@b369d6479a8419917e3392b30ccff47c8ac4bd3163f8ec3e4a01c32df8ed435e": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "יכולה למלא טופס הנחיות רפואיות מקדימות",
-      "sha256": "9122245b363633cd2789fae3d0b77873f26ace99cbd9f7bcb167ca2ed12e313a",
-      "also": [
-        {
-          "source": "subspecialty/2025_paper.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "ככל הנראה תזדקק לשתי תרופות להורדת",
-          "sha256": "cdc4160d557a930d7dfd5593b7a33c0776a900d8c8d599a9c6d20c6e6f238847"
-        },
-        {
-          "source": "subspecialty/2025_key-after-appeal.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "53ד",
-          "sha256": "372807af041ce52ef3358370a6c6b0edc182a7f2b4775cfc2d989cb62cf7670e"
-        }
-      ]
-    },
-    "study/79s/sentence/a322a22b99f7902e328f@a322a22b99f7902e328f7e041edf9e984b4cc61ce59d842595b306aed06218cc": {
-      "source": "basic/2023/questions.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "הגיעה לבירור עקב מדידות חוזרות של",
-      "sha256": "2a491bfb3904ef029a5adff1cdc4045d7f84fb11943bd71e97acaccfa3ba7dda",
-      "also": [
-        {
-          "source": "basic/2023/questions.pdf",
-          "locator": "PDF p. 40",
-          "firstSix": "בת85 בדרך כלל בריאה ולא נוטלת",
-          "sha256": "1758bde6440b708b0d8522f94b1d7da02842b5b30135fe95eeace27d4be162e4"
-        },
-        {
-          "source": "basic/2023/key_after_appeal.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "127א ב ג ד כל התשובות",
-          "sha256": "24ac79a44a42fdd8e9025562f4f3ae8f14554176d28d17021c7f28e110514c27"
-        }
-      ]
-    },
-    "study/79s/sentence/8c79e50a95526dd4b6fd@8c79e50a95526dd4b6fd451cb148b42769f6947a466bab613df3bda06180ecd2": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בת 85 עצמאית ב BADL וללא",
-      "sha256": "7044f4bc94825b079d1ede3bbea78eec4a0dd00215e711498004ef27935e050a",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "טיפול ב AMLODIPINE AMLO כקו ראשון",
-          "sha256": "c2a87466b1b23db918332d55a9db49de0d7b46005e7000d05fb2d16765de0e02"
-        },
-        {
-          "source": "subspecialty/2020_key.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "1ד",
-          "sha256": "239312678ec3fae941095ce499c22b6b67222c3616db43de50691d371c5911f7"
-        }
-      ]
-    },
-    "study/79s/sentence/47413b705b328382e3f6@47413b705b328382e3f6ef8a659770dabce2a3cf3d7fade43333617bd35467ef": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "גבר בן79 עם יתר לחץ דם",
-      "sha256": "62bfbf346f8937acf085b5f00a4e69a461671c4412d48864acc11c56ef0d6411",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 27",
-          "firstSix": "תרופותיו כוללותLisinopril Hydrochlorothiazide ו Clonidine",
-          "sha256": "1a2d63c62c9928f3f0149f2254ff759fb32560779b7400028869c3b37a4aebd2"
-        },
-        {
-          "source": "subspecialty/2026_key-after-appeal.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "76ג",
-          "sha256": "4fa6aab5c62f04e57349eec89ae8ac3ab968140b9590796274f314b2d73975f4"
-        }
-      ]
-    },
-    "study/79s/sentence/f842979299ecd3ea376f@f842979299ecd3ea376f2e3e6a3a3f0b1c89c6481c13fe9f5575d17e4848b1bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "encephalopathy intracranial hemorrhage acute heart failure",
-      "sha256": "f31ee1fcdb143384b4f44b731ef8306a3614153d34596cf7577cff2e009105b2"
-    },
-    "study/79s/sentence/da69a320a9d7e534922a@da69a320a9d7e534922ad5279b6c8b84012d4c3ebc1302596bf60c2931c6d92a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Pharmacologic treatment for severe forms of",
-      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
-    },
-    "study/79s/sentence/a0327426accaa8abea81@a0327426accaa8abea8100571142ddec4d939fa73c1304763021a57e4bab10e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "Applying benefit-based therapy to the majority",
-      "sha256": "9644bbe593b395919e48c740fdc53be7c4c0a6f6189310276238d2f5d869dcb5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "Its recommendation for ambulatory community-living older",
-          "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Focus treatment goal on systolic blood",
-          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
-        }
-      ]
-    },
-    "study/79s/sentence/9b7ce6f0ef41900bfe75@9b7ce6f0ef41900bfe75d65c325958c9f72a1b013b2a99e2ea2c51d4814eb4ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "For patients with stage 1 hypertension",
-      "sha256": "af8a70fe4682162c4ee69903a9623c8a79d2710841e64989a463f3d95338c652",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Begin with nonpharmacologic lifestyle modifications weight",
-          "sha256": "ba67b38154166adce47f078894b21e5bc3684668b9c8258abbc2bad0e64fd866"
-        }
-      ]
-    },
-    "study/79s/sentence/149e78e91f3c3c62bb33@149e78e91f3c3c62bb33c287ea3e272d91ad5b91453992f73567a6d9569072b8": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Simpler, Earlier Pharmacotherapy",
-      "firstSix": "The principal first-line classes remain an",
-      "sha256": "bb3392776c81837314e1a918cfe8da91723ea68e84e2e7f0ccb7c4c7e103a71a"
-    },
-    "study/79s/sentence/685c2e1d47e5a3f97951@685c2e1d47e5a3f97951e437df959057762f1d7e17c658062c3d214bd0a20cf5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "In the group of older subjects",
-      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "Results published from the Systolic Blood",
-          "sha256": "4f46a14afde3493a3301be524eb73e3c09baf2f2a9b78e99f64bbb2dd1bd1423"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "SPRINT included 2636 community living subjects",
-          "sha256": "8ff8d7cb06cf4b9a90b54ad4d10c9b746d7623770da69516dc77787fc89ad46e"
-        }
-      ]
-    },
-    "study/79s/sentence/3fa09760e9e7d90f7f7e@3fa09760e9e7d90f7f7e1a38804f45a8375a6e227e0838d7c8cb35e52e645db6": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "אולם אם הטיפול נסבל היטב וגם",
-      "sha256": "38e3f923198da9ba775cb0a0fa4124e0274174a07068a90b4eafdde62760d0d6",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "רק 80אין צורך להפסיקו או להפחית",
-          "sha256": "d6b7aaec27941da7704e78ada95abbc5d706ec4195642a5f76ff163f7e239bbd"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
-          "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
-        }
-      ]
-    },
-    "study/79s/sentence/9cbd8c11a7ebcc4a05c1@9cbd8c11a7ebcc4a05c1515041f58bb9d491c8c0ccb22b5d20d53a9b2f2cb041": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Hyponatremia",
-      "sha256": "25706deef971d1fff54e5c251e9294fc14e9c4c01c2100192a836b5b915c0a1a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Gout ACE inhibitors and angiotensin receptor",
-          "sha256": "00a832fbc8357d0c0a44aef02e595fc7638db3b252cfbb41f9acddd261a76321"
-        }
-      ]
-    },
-    "study/79s/sentence/4349b17ebfd20af495ce@4349b17ebfd20af495ce5b3ce87b39b388bb3560b08e3288d64e4dee98ad12f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "There are several reasons why thiazide-type",
-      "sha256": "eb8150d8e6088637337f895a79d3454dd36e1d95d5ad89e3b6cbe5c74f505d3a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "The primary pathophysiologic explanation is that",
-          "sha256": "c8f6e2ce13f6971579b39450a1f4cddb9c2b3740ee4ac846de68f64db35fef3c"
-        }
-      ]
-    },
-    "study/79s/sentence/8ba67bc569ed50eda07b@8ba67bc569ed50eda07b6d32ee44eb01ad566576284672a030f3a2eda076ddac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Within the thiazide diuretic class chlorthalidone",
-      "sha256": "db4da92084715772fbee4b5192ae7b142e750c5a3ec850b4a870250507e2bdae",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "In addition to evidence of its",
-          "sha256": "6ab548317c19033e70bcac6801efd8ef19adbac991f593ca2ebab92079cd7c5b"
-        }
-      ]
-    },
-    "study/79s/sentence/52506c7d62711e906357@52506c7d62711e9063571bf05a89711a2380a91c3dc0f9523f8203e9a4e616b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "COPD peripheral vascular disease heart block",
-      "sha256": "040d74c251c6d839f1eaaec2567c38ea5963d1817068dd4f9730bf305451378b"
-    },
-    "study/79s/sentence/b402032f8576e5444901@b402032f8576e544490162a46d849d6cb7166f7c4a2f2c8ca479a2d5b8a5a3da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1219",
-      "firstSix": "INTRODUCTION High blood pressure has the",
-      "sha256": "5df0261c478280fe176159bc7c914560b31e7ac2670dd6247e8dddff5b8386e7"
-    },
-    "study/79s/sentence/11744d57e9dc5213a8d5@11744d57e9dc5213a8d5e5f6e4194962c536e7b326730c61da561b7b515afee5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "In addition to the standard measurement",
-      "sha256": "909bde50e6709657d55acb8d6a07e5704e0da87a41d287e06b2d360a6cccadae"
-    },
-    "study/79s/sentence/6b59db9dd81f92b24937@6b59db9dd81f92b249371b435e23cb3c3578215f7c5230196ede3e26e3d34b57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1219",
-      "firstSix": "The prevalence of hypertension increases steadily",
-      "sha256": "9369ad972ced94c9ccc55bd3b108638db0fdd20830ac24539190bbb1a5734796",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1219",
-          "firstSix": "Older people develop systolic hypertension due",
-          "sha256": "eb0eac437f0916c449ea26e086ca136abfbc06cd40389142675e84fb9c67d8b4"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1219",
-          "firstSix": "EPIDEMIOLOGY Although high blood pressure should",
-          "sha256": "7d32a24eaeb5dc47c8dc16bc87fe4202709340faa5a617d2fc118a98674bb9e0"
-        }
-      ]
-    },
-    "study/79s/row/61d111434082018079b5@86d4ebd47e9e0a24f4d20aba7abb98688d6c29247c87d740577a0bdbf8cfda70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "Applying benefit-based therapy to the majority",
-      "sha256": "9644bbe593b395919e48c740fdc53be7c4c0a6f6189310276238d2f5d869dcb5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Focus treatment goal on systolic blood",
-          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
-        }
-      ]
-    },
-    "study/79s/sentence/f1d4df7995c883e44597@f1d4df7995c883e44597b55e9f5329717322534c64aae2e57e827e027da077dd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2146",
-      "firstSix": "Resistant Hypertension Failure to control SBP/DBP",
-      "sha256": "b289460d30f3867f581afbbaf60a4db46fbb1310b6c75b26d79fe55bab5921e6"
-    },
-    "study/79s/sentence/c96b86fb93c089076ba2@c96b86fb93c089076ba2548a71fa318f83dc16ec6184a406a6ddd0d04dfe6543": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "יש לוודא היעדר תת זילוח כלילי",
-      "sha256": "76a5254624ffd4cafa2567132440033cbc2d788891393065df5e3610973f2108",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-        }
-      ]
-    },
-    "study/79s/sentence/d7aaaa64ca15e3d83b4f@d7aaaa64ca15e3d83b4f595d9ee6c3acaf1abe8dba36eddfb12ef967fed53005": {
-      "source": "guidelines/PubMed-10789664-ALLHAT-2000-JAMA-doxazosin-vs-chlorthalidone-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Considered separately CHF risk was doubled",
-      "sha256": "fa960036350d83a1e28d627ae8198a5fe49e0e2ff77f207a7997f747fd25147e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "In addition to their predilection to",
-          "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
-        }
-      ]
-    },
-    "study/79s/sentence/cb0c99f04a7cc82f6b67@cb0c99f04a7cc82f6b676ea510b68d05f5cacb9ce08cf40f268f2f5adc298d63": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מומלץ לשקול הקטנת טיפול או הפסקה",
-      "sha256": "c3b415fefb146f36c63619390c4a292b39c7231fcaa6f1bcdd1b3e63aed33eee",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "130 פחות מ SBP כאשר הטיפול",
-          "sha256": "8ea47a8a0ff608abfbb4587fb2d0deccb93f0420f83ba28ec85d8c708f2ee124"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "מטופלים אלו נוטים לסבול מנפילות חוזרות",
-          "sha256": "5fe62b0abb0e95ecce21985ad0a621708078e3297f12d66688eca5dacf4a9967"
-        }
-      ]
-    },
-    "study/79s/sentence/48d99f918db7ff8f423c@48d99f918db7ff8f423c54186aeb1081a1f96005891fd9dcd73c00168465aeab": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Activities ההמלצות על ערכי מטרה ללחץ",
-      "sha256": "3edbe855a44868e96c9a5d3bf767acfc00d7bc2b1320c56e688d0da072a11ea2",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "מוגבלות פיזית או קוגניטיבית או שתיהן",
-          "sha256": "8cc352b356c67a5f199aec1bec4333ce9554750b1844556b947cdf792b38dacd"
-        }
-      ]
-    },
-    "study/79s/sentence/0b5d4a1d27d52b9e21bf@0b5d4a1d27d52b9e21bfff7340a0cc75f1fbd1b86d8e23fb1732e4e4877e8f4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Although the 17 reduction in adjudicated",
-      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4"
-    },
-    "study/79s/sentence/d54ed03fc2db12b37d3d@d54ed03fc2db12b37d3d1f071aabbdb433519390d16d7654c2fc96fad9c23561": {
-      "source": "guidelines/PubMed-36516076-Ishani-2022-NEJM-Diuretic-Comparison-Project-chlorthalidone-vs-HCTZ-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "In this large pragmatic trial of",
-      "sha256": "029aee5fb4728e6453b6c371e4de0fc8d56815fb36c5a039b71b3f2bbc2ace15",
-      "also": [
-        {
-          "source": "guidelines/PubMed-36516076-Ishani-2022-NEJM-Diuretic-Comparison-Project-chlorthalidone-vs-HCTZ-abstract.txt",
-          "locator": "section: RESULTS",
-          "firstSix": "The incidence of hypokalemia was higher",
-          "sha256": "0e6a6343e4dfe1cec3e52f3e22d22e6372ffb62df5cfc764009e231ca6a73d1c"
-        },
-        {
-          "source": "guidelines/PubMed-36516076-Ishani-2022-NEJM-Diuretic-Comparison-Project-chlorthalidone-vs-HCTZ-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "In a pragmatic trial we randomly",
-          "sha256": "1ad02eecca7929bcc82f99c834e3e4f3d2630d673b2376c570929b69966e03aa"
-        }
-      ]
-    },
-    "study/79s/sentence/34475d952170fca27d2f@34475d952170fca27d2f09d802a3d0dc6d6c43451ddff246d62603ba7259e708": {
-      "source": "guidelines/PubMed-9515998-Whelton-1998-JAMA-TONE-sodium-reduction-weight-loss-older-abstract.txt",
-      "locator": "section: PARTICIPANTS",
-      "firstSix": "A total of 975 corrected men",
-      "sha256": "4c437b620e2a3fc2daf240719ff77830b58a2987c5f1cdec77b62bb99d5bac7d",
-      "also": [
-        {
-          "source": "guidelines/PubMed-9515998-Whelton-1998-JAMA-TONE-sodium-reduction-weight-loss-older-abstract.txt",
-          "locator": "section: INTERVENTION",
-          "firstSix": "Withdrawal of antihypertensive medication was attempted",
-          "sha256": "be7e8d6256432a68771fe6bd890e278df86ff9aae8ef19356dfaea8b61e84875"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "In this study the intervention led",
-          "sha256": "eb06523b05ca930bef46b9e68caa3f1d353584f8174ed17b86020b388220d850"
-        }
-      ]
-    },
-    "study/79s/sentence/d7cc91e1cbc4e64ee486@d7cc91e1cbc4e64ee486a59219a9cf5783bdab27517f354dc0bc9a600458c8e5": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "Adults with BP of 130 139/80",
-      "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5"
-    },
-    "study/79s/sentence/3ecfc1bce1066dbd08c4@3ecfc1bce1066dbd08c4eac9701719e23963c4ad79a2f41a5f20bd8d4c7c1553": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Introduction",
-      "firstSix": "Thus clinicians need to individually weigh",
-      "sha256": "dfb37f37b72f1f3239efaa0fe1725cb81ab244d18294f47240dfcfafaa0fd181"
-    },
-    "study/79s/sentence/8ced27e61e576b33173e@8ced27e61e576b33173e7df4f737aa5932b81b1d3ba7d80604bc01b094ae379a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2148",
-      "firstSix": "Intravenous administration of the beta blocker",
-      "sha256": "ea036b986142d3d94bb81b1503007c00cd7fccf25a912970650a5e4ebff2574c"
-    },
-    "study/79s/sentence/abf23fb8ad33754ac9b4@abf23fb8ad33754ac9b463d53d78a84da60b85aec7077dffaa33b0e69dc6fd92": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Active treatment leads on average to",
-      "sha256": "6a0c2e522bd9fea59c49e0852e7dc2fef5d4b5b618af1f44247b9477279eb933"
-    },
-    "study/79s/sentence/5b9f24c5130395cd136c@5b9f24c5130395cd136c59e7961b6117b2e7bf982cb48f47e2710c54f173066c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2148",
-      "firstSix": "Intravenous sodium nitroprusside is a potent",
-      "sha256": "b16e9ea0a6134437bda012cedf30b7c99a30c02400e1f6d8f817e927b88e306d"
-    },
-    "study/79s/sentence/e8b512a8bee5bb65b856@e8b512a8bee5bb65b856f968dea057be479e7c3490ad4e6eed43f23cca810adf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "When initiating drug therapy begin at",
-      "sha256": "2f2b4565286a3652bf5e3db6d0b90a9b2739ed952c7cd6490b8098a8dd545886",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "Additional reasons to focus attention on",
-          "sha256": "11b6a45dde22151c4ffa9d47cc63ac7356db04ce0af62637898f51d156691ac0"
-        }
-      ]
-    },
-    "study/79s/row/366e9ed0bca72b60a616@1f042bf7683243dc986255d945927ce99f1279899612ad0d78bfe892cda6bf7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "Third the prevalence of sleep apnea",
-      "sha256": "cd6c9937e8888e61302a4f868b8084a5870bf36c6c0c31d6184d56d285e481ff"
-    },
-    "study/79s/sentence/167e0ecf6d4cb4b4a66d@167e0ecf6d4cb4b4a66d3cfba7682f3380a56eb855b432934be5feeb20f018e0": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "The replacement of hypertensive urgency with",
-      "sha256": "9bcd37e989477c5d33f6a75b229580eae1383082fd2617c12468e24be4ec879e"
-    },
-    "study/79s/row/792fd2a6b4c06f1ab52e@4c6df04447873b8a3dd6a42068cd37515ebc2a09d4ee4a7fddd27d1720cd5b7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "Fourth although the incidence of pheochromocytoma",
-      "sha256": "40d2af50bc45a904cfe9d17271c8aa66c918b4260ccfe3849408eeaf4665c926"
-    },
-    "study/79s/sentence/2c70afa1eac012cf556b@2c70afa1eac012cf556ba9ff986e2b7ff422ed2c64262070240a762ce089374d": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Importance",
-      "firstSix": "However harms from intensive BP treatments",
-      "sha256": "119fd2bb7a80eb8e3c59090487238f282a8b743503e8f5b299d5758d184a7eef"
-    },
-    "study/79s/sentence/3632a03d81342fc8e6e8@3632a03d81342fc8e6e82cdcb0116a5184051675e30ac91bdeaa57534c50c8e2": {
-      "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml",
-      "locator": "section: Hypertensive encephalopathy",
-      "firstSix": "Subsequently transition to oral medications to",
-      "sha256": "776d333c530ef237044f8fd45291ee5419810fab4802ae96e7ad0e62d2992f0b"
-    },
-    "study/79s/sentence/e7710e25c4510cc33dde@e7710e25c4510cc33dde6c1ac8d7f75a726d14207456a787ae40b06f3221b173": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "The TTB to specific ARR thresholds",
-      "sha256": "0b4c36fc6eb0756bb61cfb1c515d4e0786d13c436707a003c085442cf3e8732a",
-      "also": [
-        {
-          "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-          "locator": "section: Results",
-          "firstSix": "Time to Benefit Months in the",
-          "sha256": "0c5100ae524ee267e10b3c95dab770e3b2c3b946b78c8338110c8476d19c0a38"
-        }
-      ]
-    },
-    "study/79s/sentence/620c55578b0616cf6a3c@620c55578b0616cf6a3c121c3625f4b7d6a20dd6eccbdc8e620ef018318ef923": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Conclusions and Relevance",
-      "firstSix": "In this analysis findings suggest that",
-      "sha256": "96c1cbf631ea7458f0b56be4a97c6f03e545f4e36eadc68583dde08dbc04c493",
-      "also": [
-        {
-          "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-          "locator": "section: Discussion",
-          "firstSix": "Based on our analysis among populations",
-          "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b"
-        }
-      ]
-    },
-    "study/79s/sentence/2fe116226e5bfaac2d25@2fe116226e5bfaac2d25959e355d2fe71d2d4a8f60038c4fee272e4debb293b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "The longer-acting agents in the dihydropyridine",
-      "sha256": "a675b48c34313fb480a74d54aba738e06649e70b54d01956c874bb4eb76beece",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2144",
-          "firstSix": "to Ang receptors 12 Hyperkalemia in",
-          "sha256": "ec40d0f76fd39235d5b0af8b869a8c56308a45508d2280693815c6d974d02a9b"
-        }
-      ]
-    },
-    "study/79s/sentence/7fd68895a568c59f96c6@7fd68895a568c59f96c641da0b821d02853e1aa1f6f8cce349fc360cf2230a55": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "Clinicians should address pain anxiety medication",
-      "sha256": "2960a2f065ca8626510c1c16c982fd713e33eb9df654b8f244bca514088737fd"
-    },
-    "study/79s/sentence/bbb47d6046e8b8b18b36@bbb47d6046e8b8b18b3677fab277f4344be85764bffbf6f18241177817a144e3": {
-      "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml",
-      "locator": "section: Hypertensive encephalopathy",
-      "firstSix": "The aim of treatment is to",
-      "sha256": "150e7964364f94fcc66b39b529e26b0466c261d38a572bd972e9fe8d9e8e7cd8"
-    },
-    "study/79s/sentence/4440be1c1ebda4b84e58@4440be1c1ebda4b84e5848df97835a7f069984e06113d338b8035f1aafed1269": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Evidence for More Intensive SBP Lowering",
-      "firstSix": "BPROAD subsequently randomized 12 821 high-risk",
-      "sha256": "48892488ae0fbfc0dff8485bc0bf842c10c5aa699d475ab8ed65cc62b8a870b2",
-      "also": [
-        {
-          "source": "guidelines/BPROAD-2025-NEJM-intensive-BP-type2-diabetes-fulltext.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "CONCLUSIONS Among patients with type 2",
-          "sha256": "2270d34fb9dc1e375865b523555e8aa5099f4f63ca8570a7f0f792c7f1921196"
-        },
-        {
-          "source": "guidelines/BPROAD-2025-NEJM-intensive-BP-type2-diabetes-fulltext.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "However symptomatic hypotension and hyperkalemia occurred",
-          "sha256": "f1e9dd85eb2a8a5330db3949e9b6b721f7d6eab90c061e9cd5aae4858b1bc933"
-        }
-      ]
-    },
-    "study/79s/row/a7129d2d0b4c4da3f2f7@4d71f83679cd417d239f1f7c933e856302dff5bc65984a57f22c9d787a5049e0": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "במטופלים במצב אובדן משמעותי בתפקוד אוטונומי",
-      "sha256": "495f4a49fe0bcba960afde523ecaef0349c637627f5e3233f141fc195f8a401b",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "7 על טיפול היא פרטנית בהתאם",
-          "sha256": "c68adf4ba776ff22479fcbdc7d2866ddf6af64a870004c031c309dad3d33cee8"
-        }
-      ]
-    },
-    "study/79s/sentence/00a9991658affae6e15c@00a9991658affae6e15ce87301b1dfa68377b54a1c1ac295031feae0ae34fb15": {
-      "source": "Harrison 22e",
-      "locator": "p. 2146",
-      "firstSix": "Management of resistant hypertension starts with",
-      "sha256": "c5e47490bb04c537c14f99c930437bca0c5099788ea54c90896817b342224a0f"
-    },
-    "study/79s/sentence/3a1b7b67cb5f43ee50c5@3a1b7b67cb5f43ee50c5544b670e06d391f9425349379b03f2c2f39db9e5e3ef": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Conclusions and Relevance",
-      "firstSix": "In this analysis findings suggest that",
-      "sha256": "96c1cbf631ea7458f0b56be4a97c6f03e545f4e36eadc68583dde08dbc04c493"
-    },
-    "study/79s/sentence/697384dbc00420f2ad88@697384dbc00420f2ad88fb28ac889e3fcae1f083979f2052664d8b08f62c0af7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "Evaluation Similar to younger patients more",
-      "sha256": "44df2a40c82d08cf0d5b108617fb7ec8605e9709b210d5862269f40e51b8e99d"
-    },
-    "study/79s/sentence/b304e33f0701fdff0650@b304e33f0701fdff0650cc34f4597ac7bf14cd304a8adcab99a4c98a9d5b05c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "Applying benefit-based therapy to the majority",
-      "sha256": "9644bbe593b395919e48c740fdc53be7c4c0a6f6189310276238d2f5d869dcb5"
-    },
-    "study/79s/sentence/9cd18eed4cc376d5614a@9cd18eed4cc376d5614aabb193336de7265ed8051ad1f39b06aa40448a962a28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Most often one of these two",
-      "sha256": "0a6e2d8588ea61b6d08335949c671199d338d12245d2ebc30f4f754afd0de0a6"
-    },
-    "study/79s/sentence/2d0af54dfa77153cb203@2d0af54dfa77153cb2035ea5f5419a97816c05ea2976132c69d46a2893e0ea17": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "The presence of postural hypotension is",
-      "sha256": "92e43da337f15dfa80a4d7d9df24169f9afd362a6c5c65e06c5d141cb89ef809"
-    },
-    "study/79s/sentence/54962018c72d96353d94@54962018c72d96353d94b76c84cf3aa07a897c802fcbd526ff4cb943345ec2a2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2144",
-      "firstSix": "Similar to placebo Do not use",
-      "sha256": "093a719e686906543b620f4508d1b8c2eb034bf428bd4b062032be137da78256"
-    },
-    "study/79s/sentence/5c81bb6b7972a2faf956@5c81bb6b7972a2faf9565d5122c54b066db1a607626ce3de054cd61db878f166": {
-      "source": "Harrison 22e",
-      "locator": "p. 2134",
-      "firstSix": "e Instruct the patient to rest",
-      "sha256": "4bb00f4c3be2dbbb08da076d46ad5d2a3e887130f1d7ea1ec1f97843f15691c4"
-    },
-    "study/79s/sentence/620ac9df49b937f6146e@620ac9df49b937f6146ef6d981a7f938cc6c1259db7e9dda319112455d0e6beb": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "אוסטאופורוזיס הינו התוויית נגד לטיפול ב",
-      "sha256": "99266aebc2f64ea00fc528a6e50048e7955605dfd097c3c2220028b149f14539",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "הימנעות מטיפול ב HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס",
-          "sha256": "86158fd31e1f8678416f23280b2020797d583c28548b5a13c4bbc54f58433156"
-        }
-      ]
-    },
-    "study/79s/sentence/708a8ad20eaa9b21685f@708a8ad20eaa9b21685fcb52f3f825b2f1640391591888fe09450e7ea40d9535": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך ולכן",
-      "sha256": "a1a5f83fa8f242038d2027a9fcb8429f8feafa363f490abae8047a798b6c82ad",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך אין",
-          "sha256": "44f18c746b32a61dc85b93a55c3776a7d3ba19e2f596c77390b3977af2c8b8b4"
-        }
-      ]
-    },
-    "study/79s/sentence/d36eb16956fb4063b1e1@d36eb16956fb4063b1e171a2fe86bde0fb90bac89a939c7115b8258d052eff98": {
-      "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml",
-      "locator": "section: Hypertensive encephalopathy",
-      "firstSix": "IV Labetalol is used frequently to",
-      "sha256": "cea155b5093c7a7e925b2775972170e22ff3871138c2184df9d657616464830e"
-    },
-    "study/79s/sentence/3db499a8b5cc2a5c4f63@3db499a8b5cc2a5c4f6353b84957078a9e1a073d01c6beec9c9dd5ae59e5db56": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: Antihypertensive Therapy for PAD",
-      "firstSix": "In patients with PAD and hypertension",
-      "sha256": "91fcdfbf17271b802f05ab3a624835bea368b7624dfc9422baf4aa0005c7e5f5"
-    },
-    "study/79s/sentence/9f44d4f7673d039d2932@9f44d4f7673d039d2932afc7bee5d749ec609417512e64be8bf8991cf69c5752": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "Lifestyle Modifications Based on the physiologic",
-      "sha256": "436bd8574edb08b5aa055085a4b7736285c64e59ca06c169eea9ab852f873fd4"
-    },
-    "study/79s/sentence/8053681940e1a771eff3@8053681940e1a771eff3e737da4f0cd544cd4a82dbda6176ba59134556122f42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1227",
-      "firstSix": "health literacy level clear instructions for",
-      "sha256": "936cd53a4b296de3eee34593f0c6cfcd4812e9ed3a7d3aa8a03363a7aeb0b487"
-    },
-    "study/79s/row/9fb6dd38a64bf448851c@105787e1911ddad6e590b4b812f2b5d79c1961b4d80efabd16e6df9f3f713d63": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-      "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "מוגבלות פיזית או קוגניטיבית או שתיהן",
-          "sha256": "8cc352b356c67a5f199aec1bec4333ce9554750b1844556b947cdf792b38dacd"
-        }
-      ]
-    },
-    "study/79s/sentence/9d0dbf8fc423dcec0c37@9d0dbf8fc423dcec0c379c3e7d6f3808b1032fd38ab259a596e3075e37396e37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "For example thiazide diuretics are considered",
-      "sha256": "a8fbd7be51742d3d4223fcda15c10e4964f124571b12e0130be12480dbc8f705"
-    },
-    "study/79s/row/792fd2a6b4c06f1ab52e@faa529e8fb06d8967fdc5d7f5f1dc4efad5290388a1de0b64bca72c408a1916e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3074",
-      "firstSix": "Among the presenting manifestations episodes of",
-      "sha256": "cce8a44a621a7416d0abffb3a831e90fd51e46938d5924a88672dd4253373a58",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3074",
-          "firstSix": "SPECIFICITY 24-h urinary tests Catecholamines Fractionated",
-          "sha256": "d3710ff65e9999ad5451773a70a5081aa3519d49a32a5a8c917e843144752304"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "Fourth although the incidence of pheochromocytoma",
-          "sha256": "40d2af50bc45a904cfe9d17271c8aa66c918b4260ccfe3849408eeaf4665c926"
-        }
-      ]
-    },
-    "study/79s/row/4b79270421e581ca2737@e638847c67040bd2fe7bccf6d7cd19f4659ed2f901252fb4aeeacd184cdea995": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Kidney Assessment and Secondary Hypertension",
-      "firstSix": "Screening is recommended in patients with",
-      "sha256": "0813895203f10dd1248e339c4f92d32d9bf46f2e337442aba499359af4372f95",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2139",
-          "firstSix": "However in some patients with more",
-          "sha256": "edbc8842b300dbfaf6440b272ce0f74de37dcce9209f2637378d87b1a434fbdf"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3061",
-          "firstSix": "The accepted screening test is concurrent",
-          "sha256": "31f0422483469a46d6ceb849eb466af0a3d0952021add28d0e8be5a06302b49e"
-        }
-      ]
-    },
-    "study/79s/row/68271eb9c73a363b3a20@327dc2aacb00b1437721199538c0c37f6743b0c5d0b7a286ba59dcd7d27cbc4e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2138",
-      "firstSix": "Early abrupt-onset hypertension consider fibromuscular disease",
-      "sha256": "52fc0f38baa13c5a1316a57eee881c22b10348e17e11ad4ce477ff141bddf3ab",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2139",
-          "firstSix": "Patients with atherosclerotic renovascular disease tend",
-          "sha256": "1f51a37bc8e06232c3f1737f54dbf946857338edd8962b786114527b56a89cb6"
-        }
-      ]
-    },
-    "study/79s/sentence/4a6ff04a7efcf9c79486@4a6ff04a7efcf9c79486642cc0452c01ac8e86fe56343913fc7de24bf2414e6a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "Similarly once patients have reached their",
-      "sha256": "f1434d90cde90e953e473aa8bb0f68261b1460525e5bbbe8656674d887e5b25e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "Many patients will tolerate a dosage",
-          "sha256": "38db086c930ae70fba6784b5886c5f998794ced4661e81011c05e18bb5259d00"
-        }
-      ]
-    },
-    "study/79s/row/68271eb9c73a363b3a20@0a07f3729ee763532ac7ec1c0db94e13f980b065d383ba73a9a8f40aa96ea342": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "First since the majority of hypertension",
-      "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "This is especially true for those",
-          "sha256": "9c278ff42bfcb2f26884c870590c6d99c932eb5358130e8b8d8aa3b0d0876b10"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2138",
-          "firstSix": "Early abrupt-onset hypertension consider fibromuscular disease",
-          "sha256": "52fc0f38baa13c5a1316a57eee881c22b10348e17e11ad4ce477ff141bddf3ab"
-        }
-      ]
-    },
-    "study/79s/sentence/aedd8208f8ca9e3553be@aedd8208f8ca9e3553be7777a7ad83a9858c766b63e38aac7612d9fb534ffeeb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "β-Receptor antagonists should be reserved for",
-      "sha256": "23d80c427926c82cdcbc68fceb98fb8fbec4b8e7c544ed7cae6a3246399d8c6e"
-    },
-    "study/79s/row/4b79270421e581ca2737@a00ce713ecc0663cd528b66f4b84c951bfe298fcd8d830e788351f38d64d608c": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Kidney Assessment and Secondary Hypertension",
-      "firstSix": "Screening is recommended in patients with",
-      "sha256": "0813895203f10dd1248e339c4f92d32d9bf46f2e337442aba499359af4372f95"
-    },
-    "study/79s/sentence/d360468b7759f6f39b25@d360468b7759f6f39b25bff4f9ca2cff737b27150551286f72fe4a45c8013d2a": {
-      "source": "guidelines/PMC4988796-Williamson-2016-JAMA-SPRINT-75-and-older-fulltext.xml",
-      "locator": "section: Population",
-      "firstSix": "A person was excluded if he",
-      "sha256": "88b22e4a9347585181f1950aaf9075efba80550b46628a1d5211e1e84fb1d23d"
-    },
-    "study/79s/sentence/d15a000bedf6f6ddd327@d15a000bedf6f6ddd327f09f44b2edc9e7ed7d20572f9842379df283a66af6b5": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Kidney Assessment and Secondary Hypertension",
-      "firstSix": "Screening is recommended in patients with",
-      "sha256": "0813895203f10dd1248e339c4f92d32d9bf46f2e337442aba499359af4372f95",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3061",
-          "firstSix": "The accepted screening test is concurrent",
-          "sha256": "31f0422483469a46d6ceb849eb466af0a3d0952021add28d0e8be5a06302b49e"
-        }
-      ]
-    },
-    "study/79s/row/366e9ed0bca72b60a616@88506ef9a510924e882f737f779ef1bb1a4648432200ea14001ba2659e49a59a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2138",
-      "firstSix": "Resistant hypertension snoring poor quality sleep",
-      "sha256": "9a025d4c52e22c5deb9e2416535b9170f1ade0c6c2fb78580ca658d9464a14b8",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "Third the prevalence of sleep apnea",
-          "sha256": "cd6c9937e8888e61302a4f868b8084a5870bf36c6c0c31d6184d56d285e481ff"
-        }
-      ]
-    },
-    "study/79s/sentence/ff6848834dcbc4bae259@ff6848834dcbc4bae2592942e1334677565272eeb8e452d21325b891a2c95555": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Conclusions and Relevance",
-      "firstSix": "In this analysis findings suggest that",
-      "sha256": "96c1cbf631ea7458f0b56be4a97c6f03e545f4e36eadc68583dde08dbc04c493"
-    },
-    "study/79s/sentence/25b3787eed885a0c55dc@25b3787eed885a0c55dcae63194bb05ceea4b829d67aa425fc6b8b9af5db991a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Patients who present with stage 2",
-      "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
-    },
-    "study/79s/row/e68726930e3eed727c57@e68726930e3eed727c57ef9dd3a1d795f12c89844074dab09aa9ccff5b292d3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "or 80 89 mm Hg Stage",
-      "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Patients who present with stage 2",
-          "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
-        }
-      ]
-    },
-    "study/79s/row/d68f39d93ae461113681@d68f39d93ae46111368106567c0655025688323651553519be41adfad8fcfd8b": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "שערכי לחץ הדם שלהם מאוזנים לא",
-      "sha256": "01f3f0c79423db34bbbe524e0db16cd8eafdba6ab0213ed689753c0816a5f7b4",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "יתר לחץ דם לא היה קשור",
-          "sha256": "7af77b3862123bd7a072a10e17c70376c61e9179c38504179c07b766aa6ee601"
-        }
-      ]
-    },
-    "study/79s/sentence/b647cc313bb89cdce7db@b647cc313bb89cdce7db7c47a4e1524aff01233589884c8ee84b0e1b7f4440f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "It should be noted that regardless",
-      "sha256": "fa3a52ecfa104201f6c0384745dfbc536f19f3e0a44f90a8ffb537b98c7fa43b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "When initiating drug therapy begin at",
-          "sha256": "2f2b4565286a3652bf5e3db6d0b90a9b2739ed952c7cd6490b8098a8dd545886"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "General treatment recommendations for stage 1",
-          "sha256": "1fe3115f9087b235cb3daa3672e04b7c566e3dcdf1e19664859926416e299912"
-        }
-      ]
-    },
-    "study/79s/sentence/aa68c3d53a00de6ca4a8@aa68c3d53a00de6ca4a8f32044b191caf5b5baf79f04ee049483746fe1a755bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "The age-related increase in arterial stiffness",
-      "sha256": "6228b75c41b51912d371f2ada0b9339ca99e678a09011542c50b76e1e2dd653f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "Arterial stiffness especially in the large",
-          "sha256": "d24458c629a2ddd1427b0e91309a2bcfdfb9c3f38070ecc4b531cf7e2c867d23"
-        }
-      ]
-    },
-    "study/79s/sentence/dad68cd413df699bfd65@dad68cd413df699bfd6502547805a21bcdc8f2340582093725304e31f26318da": {
-      "source": "Harrison 22e",
-      "locator": "p. 2145",
-      "firstSix": "6 20 Infrequently used due to",
-      "sha256": "ea90ca4eedc1b0bf901cda06b0d52c864b4b55988c5c2d2fcbe6068596b8f181"
-    },
-    "study/79s/sentence/67115cec66262e17e05b@67115cec66262e17e05b630a2d4b6ba21ef31366445a8e6235b65921b7245e71": {
-      "source": "guidelines/PMC4988796-Williamson-2016-JAMA-SPRINT-75-and-older-fulltext.xml",
-      "locator": "section: Population",
-      "firstSix": "A person was excluded if he",
-      "sha256": "88b22e4a9347585181f1950aaf9075efba80550b46628a1d5211e1e84fb1d23d"
-    },
-    "study/79s/sentence/d656cdd81e2a4dd61599@d656cdd81e2a4dd615995f025f578fbedf8d1271c4d95a25b458e4f1dd0adfdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "The definitions also emphasize that SBP",
-      "sha256": "ea039d3691f8dcead931703c3d4f95d176d83155d2250f19a2419d260e84dd69"
-    },
-    "study/79s/sentence/0da752a703a355685ce5@0da752a703a355685ce51ae6f61127469ed26fbdc079646b69c119d5e0c47e1d": {
-      "source": "guidelines/PubMed-40658480-ES-2025-primary-aldosteronism-guideline-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "We suggest that all individuals with",
-      "sha256": "a381ec5bb34066c333659df189d729b31574141ec6140e420829d5ecfdaae193"
-    },
-    "study/79s/sentence/68e9c49ed4f2ddacaeab@68e9c49ed4f2ddacaeabb2b00f76dc38a3d9fa0c0784c9b00b02234d4f5ed4ed": {
-      "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-      "locator": "section: Diagnostic Thresholds and BP Categories",
-      "firstSix": "In contrast both ESC and ESH",
-      "sha256": "e489c2d6c747c3ae691bf6a96f8b6ce1fab3e1fe839a5c470d7c0ebc44e1dca3"
-    },
-    "study/79s/sentence/2e6d83b58986ef629a8c@2e6d83b58986ef629a8c4fc0a1ff43ab074d363b2d94d678ad36cc1d6f42bb02": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "The replacement of hypertensive urgency with",
-      "sha256": "9bcd37e989477c5d33f6a75b229580eae1383082fd2617c12468e24be4ec879e"
-    },
-    "study/79s/sentence/f76cc8f10a26492b4ba7@f76cc8f10a26492b4ba76f95cd51ddbd28b23c7b10126b6213f2dde1bd1cb3d8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "288 or concomitant myocardial ischemia or",
-      "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620",
-      "also": [
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "הורדת ערך לחץ הדם הסיסטולי לטווח",
-          "sha256": "c15909e2809474e164bb274f9549df8cedeea3bc1432e5c18d4a44ab695ba88b"
-        }
-      ]
-    },
-    "study/79s/sentence/60223dbb6a8c6ca9323a@60223dbb6a8c6ca9323ab2b0a516a50e78754ee0242012a0957f9239b5eceeae": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "Time to Benefit Months in the",
-      "sha256": "0c5100ae524ee267e10b3c95dab770e3b2c3b946b78c8338110c8476d19c0a38"
-    },
-    "study/79s/sentence/e9131faa739b11c06883@e9131faa739b11c06883e0aeacfe9026fcb12f1158741b421d93a27227dd876f": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "ב חודשים האחרונים מדידות חוזרות של",
-      "sha256": "e93d225c25798cc6397e3b87fd84201824add4d7b50bae45f9e8e17ee0e005d6",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "בת 85 עצמאית ב BADL וללא",
-          "sha256": "7044f4bc94825b079d1ede3bbea78eec4a0dd00215e711498004ef27935e050a"
-        },
-        {
-          "source": "subspecialty/2025_paper.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "בשבועות האחרונים מספר מדידות של לחץ",
-          "sha256": "4e92b9b56778f992749d22030d94c4a087140295d9a31c341f146af716f11be6"
-        }
-      ]
-    },
-    "study/79s/sentence/b57d47cac2a0bad07c15@b57d47cac2a0bad07c15049e571d58055179a6968b3c47d20bd48632487f0e8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Most often one of these two",
-      "sha256": "0a6e2d8588ea61b6d08335949c671199d338d12245d2ebc30f4f754afd0de0a6"
-    },
-    "study/79s/row/a355970afbdca265b318@b88fa29015bf203872f9815cdabf0feddc6fb5e586057fa843fedb1789406c90": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/sentence/6fb2952822611502893e@6fb2952822611502893eaefa7a4599ff0d38d5fe5556b0b4c867171275e7311c": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Resistant Hypertension and Renal Denervation",
-      "firstSix": "PATHWAY-2 established spironolactone as the most",
-      "sha256": "6b700b4d9efc4027bd2870522a70469d72961f0c6969cbf2a3cc4e3cc93b9cdd",
-      "also": [
-        {
-          "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-          "locator": "section: Resistant Hypertension (RHTN)",
-          "firstSix": "Management aligns across all three guidelines",
-          "sha256": "b134a2904eda4c172e9e86ad9f6e9e17d08324cfafed2d8071eb9b864fca4d20"
-        }
-      ]
-    },
-    "study/79s/row/a355970afbdca265b318@376b34767037ddef20028cad94bf68b949ba8f4ea31c8971c2a940eff5416352": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/sentence/2cdbec64f8547b6551a0@2cdbec64f8547b6551a08c4318bb9379fa15d2a51ad9f1df20e940e91f33448f": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "Those presenting from the outpatient setting",
-      "sha256": "05d5c987d8a0d920ade15e6513b62e21b817ad100dc9e6b89d9ceab0985c5c3f"
-    },
-    "study/79s/sentence/9b6124d4b08f47a9251f@9b6124d4b08f47a9251ff0a649bee36a8995919e4059f71b82ff07e0832f9661": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "For this reason as a general",
-      "sha256": "6fb5780570bfa99f3ffab47540a06843ea0f3fd2c06e372ff480d883fc714bdc",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2145",
-          "firstSix": "Minoxidil 100 200 5 100 2",
-          "sha256": "16c68e99184bbf53ab503ff50f125e70dc6f4dadda9e4c2542676799dc077fa4"
-        }
-      ]
-    },
-    "study/79s/sentence/b7e9d1cf5275af4bcd9e@b7e9d1cf5275af4bcd9e6faf83d6f1f07dd5b6496ff2ba26d12d5e66de82c71e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Their advantages include the absence of",
-      "sha256": "56f78d22b3fdf582c6cd3bb740ed06b3b64a1a5574d1024ed198cb28573e23d9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Hyperkalemia cough",
-          "sha256": "c3e5913d2e35f6b3f450d65d4aead1437a737a95f8a23f578ebf60cc18013e1c"
-        }
-      ]
-    },
-    "study/79s/sentence/0079c662ea7e223ab071@0079c662ea7e223ab0714d2eb832547952a78291c8ad21a6aa38e1af4ffde0a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "In this study the intervention led",
-      "sha256": "eb06523b05ca930bef46b9e68caa3f1d353584f8174ed17b86020b388220d850"
-    },
-    "study/79s/sentence/e5b2044d2ccb08681b32@e5b2044d2ccb08681b3289e6c8b5b5550e464f631fbb1c51e45ff751ddd4b2b2": {
-      "source": "Harrison 22e",
-      "locator": "p. 2143",
-      "firstSix": "However in head-to-head RCTs beta blockers",
-      "sha256": "e4dbac338b43fd899831dfd31a1572656cd57857e43868b9d7a6a506fbb0ff50"
-    },
-    "study/79s/sentence/6cdbc266a211c0de3e3b@6cdbc266a211c0de3e3b100827d4a423cc2a6d2fb10519a923c26a69fc44ca1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Improve bone mineral density",
-      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
-    },
-    "study/79s/sentence/5bb14d3ba97c6d013a30@5bb14d3ba97c6d013a30e2fcf1598225bf4aeb4af78eee8fc972e888ab229055": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "The commonly used definition of postural",
-      "sha256": "1215d61fe1606fee5504951081b25cf541191694c91692ac0359cf9142f2f60d"
-    },
-    "study/79s/row/a355970afbdca265b318@433713577a55c9764e8f1e01cce93dc77591ffb490b8714e0846a3748f7fc134": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
-      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
-    },
-    "study/79s/sentence/420007aa2bdc7f76e21a@420007aa2bdc7f76e21a7f7b78ef275d7cfe8c89344247324147b07a389c2c4c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2143",
-      "firstSix": "ACEIs and ARBs should not be",
-      "sha256": "d00850f8c5bc29e409a974fcc645bd05aa0e6ca2c0b6ff01d19a97fe3b2a5f01"
-    },
-    "study/79s/sentence/658cd0a50cb08e527ffd@658cd0a50cb08e527ffd988447903241f04fb33beebfd3dbf0b9148e0f6155c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "For OH any offending medication should",
-      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3"
-    },
-    "study/79s/sentence/5203df008471bf409ab5@5203df008471bf409ab5e3d92f0d7d8b63edaebf8f40088a58cef8e2857747d2": {
-      "source": "basic/2022/questions.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "הורדת ערך לחץ הדם לערכי הבסיס",
-      "sha256": "7004d16f6c86bb66c5d092c954426886380045262861e4ce67c83fe8fd5d41e5",
-      "also": [
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "הורדת ערך לחץ הדם ב 30",
-          "sha256": "63764bbf89d544f2f8f078eeec13e9ff655065c83efc3d927369fd8ab75ce300"
-        }
-      ]
-    },
-    "study/79s/sentence/61c1f39f7acb6f62ed35@61c1f39f7acb6f62ed35278275c6ec2c0f5a1982a0814f2f147ff919361880de": {
-      "source": "guidelines/PMC4988796-Williamson-2016-JAMA-SPRINT-75-and-older-fulltext.xml",
-      "locator": "section: Population",
-      "firstSix": "A person was excluded if he",
-      "sha256": "88b22e4a9347585181f1950aaf9075efba80550b46628a1d5211e1e84fb1d23d"
-    },
-    "study/79s/sentence/89563f93c105160f0ff7@89563f93c105160f0ff712bf26515fc3536eca4135319b33b2c8945088a58b0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "The most common adverse drug events",
-      "sha256": "ba633f26a9f1a32fb5fbe5519dee53f1968e0d6a065c9151ba75236cacf5eb25",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2144",
-          "firstSix": "convoluted tubule 12 Hyponatremia Hypokalemia Hypercalcemia",
-          "sha256": "455f97085e6f41fd372a02d93b19d25e9fe753f7599c464438dd3db00274c67f"
-        }
-      ]
-    },
-    "study/79s/sentence/1ad1ce98ae8cb3f858d9@1ad1ce98ae8cb3f858d911ee732de3c35b549333c81eda3bf6d2964429739e50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "The presence of a coexisting condition",
-      "sha256": "7380d5aa21c809b81b3de764ae23a3242efcdc2b1d88d218c9b2289ba83f21e4"
-    },
-    "study/79s/sentence/98d40d65cf5b9cc71b58@98d40d65cf5b9cc71b589d1eb930a8a164da60b68b0f054b7f0d2c07fd55d960": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: BP Classification, Confirmation, and Measurement",
-      "firstSix": "When SBP and DBP fall into",
-      "sha256": "887e2f02697b285032fdfc691bfb54d0c6f62386c0f95336438597aae7d8eb51"
-    },
-    "study/79s/sentence/9d4e84625d9c57349aaa@9d4e84625d9c57349aaa4c7ba5ffcfe242bae807efc62afc70fdf45d28665fa6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "General treatment recommendations for stage 1",
-      "sha256": "1fe3115f9087b235cb3daa3672e04b7c566e3dcdf1e19664859926416e299912",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Patients who present with stage 2",
-          "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f"
-        }
-      ]
-    },
-    "study/79s/sentence/f10ef70105570cea97d9@f10ef70105570cea97d9d4deb7da963b58216570e6c8d04c5f260248067facf7": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך אין",
-      "sha256": "44f18c746b32a61dc85b93a55c3776a7d3ba19e2f596c77390b3977af2c8b8b4",
-      "also": [
-        {
-          "source": "subspecialty/2025_paper.pdf",
-          "locator": "PDF p. 16",
-          "firstSix": "המטופלת עם סיכון קרדיו-וסקולרי נמוך ולכן",
-          "sha256": "a1a5f83fa8f242038d2027a9fcb8429f8feafa363f490abae8047a798b6c82ad"
-        }
-      ]
-    },
-    "study/79s/sentence/ebf0bab6486fbeebefe9@ebf0bab6486fbeebefe9cb8f0ae86dd2cdaf2089e520a81bbc0698a605b95f16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "There is an age-associated decline in",
-      "sha256": "e7454eca6c46745d3254ec1a23987a2ed9dac2aafecc92f6aa4bb73dd7f18bd9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "This contributes to the age-related increase",
-          "sha256": "1536708d0407f2afcd058e9c88e4f0a551429f019e0431365f0cb1032e1c53f1"
-        }
-      ]
-    },
-    "study/79s/row/cdb1144913da3db40965@a32cc6ee62dfb5a962d60f27879001956f66d3505f5f2b7b81d9dd2a3ae24362": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1286",
-      "firstSix": "The blood pressure goal for patient",
-      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
-    },
-    "study/79s/sentence/58b61ba56b44e12b1cdf@58b61ba56b44e12b1cdf7ae8c2f4dee7a5a8833c0f459a5214503b48a829026b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "This study identified that among men",
-      "sha256": "6a8aa5b6020509ecfeb367925ccf03efc61dde68580147843f5eb3c6e5443073"
-    },
-    "study/79s/row/61d111434082018079b5@63b9a4709c73180accd7c730a5b45cd31a3fa8a4d4c9d4518759f94f28980867": {
-      "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-      "locator": "section: Treatment Targets",
-      "firstSix": "The AHA/ACC uses a uniform target",
-      "sha256": "11a2a05c5ccd21a8f363b20e7df12a632350b736fe829b6de66f9bc3cbe5fe64"
-    },
-    "study/79s/row/51915fc2550f786651c5@2a458d63ff36dc9d0b35435d923130ae8fb5f62e0b899861a9c655da832bcef6": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
-      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
-    },
-    "study/79s/row/a355970afbdca265b318@79a158b2ba5fa133c058d493604f2c6445b3db0f4afc5c6407c44d94cdcc77a0": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
-      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-        }
-      ]
-    },
-    "study/79s/row/9fb6dd38a64bf448851c@6bf68e43a9aa256734ebe1c44b0e7bc30093297483a51f63d3ff5e86fecfb2ac": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-      "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "במטופלים במצב אובדן משמעותי בתפקוד אוטונומי",
-          "sha256": "495f4a49fe0bcba960afde523ecaef0349c637627f5e3233f141fc195f8a401b"
-        }
-      ]
-    },
-    "study/79s/row/4b79270421e581ca2737@06f4583de82ab39ddb60b545aaff5e827a8ef4e87d40b650f020497539ee9315": {
-      "source": "Harrison 22e",
-      "locator": "p. 3061",
-      "firstSix": "The accepted screening test is concurrent",
-      "sha256": "31f0422483469a46d6ceb849eb466af0a3d0952021add28d0e8be5a06302b49e"
-    },
-    "study/79s/row/a7129d2d0b4c4da3f2f7@f66af8caf379911a4078b3d0c2c2fb00abc0446a30f85b91e86d9829f646988b": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "במטופלים במצב אובדן משמעותי בתפקוד אוטונומי",
-      "sha256": "495f4a49fe0bcba960afde523ecaef0349c637627f5e3233f141fc195f8a401b",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "7 על טיפול היא פרטנית בהתאם",
-          "sha256": "c68adf4ba776ff22479fcbdc7d2866ddf6af64a870004c031c309dad3d33cee8"
-        }
-      ]
-    },
-    "study/79s/row/cdb1144913da3db40965@e7daae31ac03a0f2be17a4da7ac655f409d4bd1366f811de735731d46c7d8111": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 97",
-      "firstSix": "3.4 Blood pressure control The Work",
-      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
-    },
-    "study/79s/row/2df1bab27900c79dc18b@f264c962bef1ba42317b4315a31fffa1594debb72b0d1f7585489f48916a4724": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "β-Receptor antagonists should be reserved for",
-      "sha256": "23d80c427926c82cdcbc68fceb98fb8fbec4b8e7c544ed7cae6a3246399d8c6e",
-      "also": [
-        {
-          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-          "locator": "section: Beta blockers",
-          "firstSix": "7 Ongoing beta blocker therapy is",
-          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
-        }
-      ]
-    },
-    "study/79s/row/f24ca548f33e848228e1@9683b27363f48e49f63ed379ac47638a1a95d0434b7e9386cec9bd3facbf1e97": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "A complete medication review is warranted",
-      "sha256": "fddd0587f7817e54b6e7b9af0a46a330038b8b90ba0cc27e39ef3c27c633e7b8"
-    },
-    "study/79s/row/792fd2a6b4c06f1ab52e@a3e30af2e3dffd58a2b8539acc5d44e3c524ea25962176289bc687263857e3be": {
-      "source": "Harrison 22e",
-      "locator": "p. 3074",
-      "firstSix": "SPECIFICITY 24-h urinary tests Catecholamines Fractionated",
-      "sha256": "d3710ff65e9999ad5451773a70a5081aa3519d49a32a5a8c917e843144752304",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3074",
-          "firstSix": "Urinary tests for metanephrines total or",
-          "sha256": "48ea80872c92c77de59e19a338a184a40798c7702c6d77afd18bf20b8807355a"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3074",
-          "firstSix": "Plasma tests are more convenient and",
-          "sha256": "6972cdbb99258788e774ec1fef1e702b38c863888850189a33cf0f2ac8b9ab55"
-        }
-      ]
-    },
-    "study/79s/row/68271eb9c73a363b3a20@2dbebda9811bd95427f8ceae46b5a410d4699ce5c1bc246262e926f4b632fa4d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2138",
-      "firstSix": "Early abrupt-onset hypertension consider fibromuscular disease",
-      "sha256": "52fc0f38baa13c5a1316a57eee881c22b10348e17e11ad4ce477ff141bddf3ab"
-    },
-    "study/79s/row/366e9ed0bca72b60a616@caf02b03c2eb1cb63baf4bab8e6ce08ce30c270924b0c4c1687b45060dd45ddf": {
-      "source": "Harrison 22e",
-      "locator": "p. 2138",
-      "firstSix": "Resistant hypertension snoring poor quality sleep",
-      "sha256": "9a025d4c52e22c5deb9e2416535b9170f1ade0c6c2fb78580ca658d9464a14b8"
-    },
-    "study/79s/sentence/203b5e507143d43f5a85@203b5e507143d43f5a8596ba4e60f9e4788e25e3d63014a1b87ef6cf1ea18c26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "In addition to their predilection to",
-      "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
-          "sha256": "60f1a1b10efa90bb1569785c8bea6e9792a6941a1990b8cd3bed328c94370376"
-        }
-      ]
-    },
-    "study/79s/row/f639d6e29e5f2924c7f3@f639d6e29e5f2924c7f3e56b17dcade0ad9ad259b69e342f6681002f5dea955d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Gout ACE inhibitors and angiotensin receptor",
-      "sha256": "00a832fbc8357d0c0a44aef02e595fc7638db3b252cfbb41f9acddd261a76321",
-      "also": [
-        {
-          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-          "locator": "section: Simpler, Earlier Pharmacotherapy",
-          "firstSix": "The principal first-line classes remain an",
-          "sha256": "bb3392776c81837314e1a918cfe8da91723ea68e84e2e7f0ccb7c4c7e103a71a"
-        }
-      ]
-    },
-    "study/79s/row/0ed94d72b0443e78d630@0ed94d72b0443e78d6302873cf8bd7311cb4031662c9bd1786f1c3d74583680a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Absence of CNS or metabolic effects",
-      "sha256": "5c4e905e8a08243d8f8e9544695007bab966238e0b69126ab181e14cd1029a5a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Hyperkalemia cough",
-          "sha256": "c3e5913d2e35f6b3f450d65d4aead1437a737a95f8a23f578ebf60cc18013e1c"
-        }
-      ]
-    },
-    "study/79s/sentence/469b2f6df608e4cee8fe@469b2f6df608e4cee8fe8e15315b2057b38ea272d9361dbed06391a34afd3d7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "A diagnostic evaluation for secondary and",
-      "sha256": "13e2b09d7a23c1df8a61188e459a3b33dbea7c3b9d922d9af091b01b9d6ac492"
-    },
-    "study/79s/row/b7bab2e918ab7060af17@b7bab2e918ab7060af1755f293085af388a237af87273c7788462dbe04e35f72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Preservation of renal function",
-      "sha256": "3d3488893b99dc3922671862650c562d1f98aca37c8472aae97835a66a30fca4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Decrease proteinuria",
-          "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1143",
-          "firstSix": "When used in older patients one",
-          "sha256": "7dc7bd2407b9d2dbc0e4630d43d6340cbc2e7102932f7446938fda5cf5a62b54"
-        }
-      ]
-    },
-    "study/79s/row/2df1bab27900c79dc18b@002bffb4da961ccb8b3d8cbd28ae5bb885af6a99dba4e8f08a8c930c6cf0b533": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
-      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149"
-    },
-    "study/79s/row/3e3d6fcf2b678dbcc500@3e3d6fcf2b678dbcc50081df2e9d3e1405d8f0df9f3347d75368030836c33feb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Improve bone mineral density",
-      "sha256": "a29e6b364363104b8bf467a85d40c37f83b82fc849709a0fa53978e2266f8896"
-    },
-    "study/79s/row/f874d1118367bbcfb518@f874d1118367bbcfb518ac05ff7f9d27891285ec3f2df875dc50d8e30b9b380a": {
-      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
-      "locator": "section: Antihypertensive Therapy for PAD",
-      "firstSix": "No association was noted with MALE",
-      "sha256": "76f47b3d9f41883fc31df76f72c030562967a15a99a03fd8adbf3963a445ca6f"
-    },
-    "study/79s/row/90219775854764ad0ca8@90219775854764ad0ca83da1d91da5a6c324f6d6d5510184326f3c365dccedf1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Based on these observations α1-receptor antagonist",
-      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Prostatism",
-          "sha256": "06cb6e7660ee8e087da484c1c7dcec165c4f4fb9cc914072369d6ec8a81f40d1"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Left ventricular dysfunction ACE angiotensin-converting enzyme",
-          "sha256": "78960b30bcde128b626ea5beede9354b6b76021c4c41315c43d95bf888bfc36b"
-        }
-      ]
-    },
-    "study/79s/row/8f2b62ab1a1f5a62c7f0@8f2b62ab1a1f5a62c7f0f5ec7294800ab03a90ca54bed7ea9870e3257f32d7fe": {
-      "source": "Harrison 22e",
-      "locator": "p. 2143",
-      "firstSix": "Peripheral edema occurs in 10 of",
-      "sha256": "63b77e3c5aba69a9492e1d717a2522bc328b1a8d7a179356a8d719c7c2f28c57"
-    },
-    "study/79s/row/46a3e0407c8a0ce52473@46a3e0407c8a0ce524731aafc8875c1469dbef4049395f68627463aa63336df8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "They are also often used owing",
-      "sha256": "f97edff7f565c39e5ed2d5e465288965bbd1ddf778e1b7c81187395b69f45f6c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "COPD peripheral vascular disease heart block",
-          "sha256": "040d74c251c6d839f1eaaec2567c38ea5963d1817068dd4f9730bf305451378b"
-        }
-      ]
-    },
-    "study/79s/sentence/62a7954ae913b8655430@62a7954ae913b86554301d7243685d968e1d9a64fc2675f646f7614b368bb44b": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "However the TTB was consistently higher",
-      "sha256": "4a9d214d232e22ba4d00a065fdfed64c09fb3f43b7d0845b1df6b9737885be73",
-      "also": [
-        {
-          "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-          "locator": "section: Results",
-          "firstSix": "Time to Benefit Months in the",
-          "sha256": "0c5100ae524ee267e10b3c95dab770e3b2c3b946b78c8338110c8476d19c0a38"
-        }
-      ]
-    },
-    "study/79s/sentence/18c708edb46232fda6e2@18c708edb46232fda6e2dce0cbf0153b48b46976ea8675871c7aac3f95194404": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "The commonly used definition of postural",
-      "sha256": "1215d61fe1606fee5504951081b25cf541191694c91692ac0359cf9142f2f60d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1194",
-          "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
-          "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
-        }
-      ]
-    },
-    "study/79s/sentence/e0dfdd2cec672b438af9@e0dfdd2cec672b438af9918a01a85cfd7861fe6bc6b5ba51ee20f6dc1df8490e": {
-      "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
-      "locator": "section: DESIGN, SETTING, AND PARTICIPANTS",
-      "firstSix": "Participants whose primary care physician considered",
-      "sha256": "61bc0466afd55fa6d3f1d5671d2e296a19e33d1c88d4a8310ebe356add18f458"
-    },
-    "study/79s/sentence/fca5f31dc624fce5e021@fca5f31dc624fce5e02180bcb6099e4605fa6ae7b4b87480030f90d8fbbfaf6a": {
-      "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-      "locator": "section: Beta blockers",
-      "firstSix": "However a major shift in the",
-      "sha256": "10eac199218db10ac67d4df8346371400725e2a550f2a585d9b97cd66fc0c8aa",
-      "also": [
-        {
-          "source": "guidelines/PMC11103637-Khorsandi-2024-ClinCardiol-ABCs-2023-AHA-ACC-chronic-coronary-disease-guideline-fulltext.xml",
-          "locator": "section: Beta blockers",
-          "firstSix": "7 Ongoing beta blocker therapy is",
-          "sha256": "91753a6bf78b7f3de4e67b07fb11167606cec3c4411cb8b91bffec000d7c5ce2"
-        }
-      ]
-    },
-    "study/79s/sentence/ea2aa4ea26beb24faf39@ea2aa4ea26beb24faf39878f71ad24d928e1de30c36d6665794894b1a6389e05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "If a patient's seated SBP cannot",
-      "sha256": "22f3ee88355bc85863080e247243f1cf1ea55143f56c4d4888d597e204893856"
-    },
-    "study/79s/row/4933ebe6e8eaa38378f8@27fe61b3ae1dfd3769aec281cb46a65ec697f1206ce441560f54c1ad65252407": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1186",
-      "firstSix": "This target should be personalized on",
-      "sha256": "a755166ad0c234bfb11aa5623a93ab2830df28b8fc2d4689f9449fc5ac76264f"
-    },
-    "study/79s/sentence/01f067701e0434f33408@01f067701e0434f33408ace8bbf7cda08d436184b4a1c99c744b5e22369818b6": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 21",
-      "firstSix": "מצב לאחר אוטם שריר הלב ANGIOTENSIN",
-      "sha256": "a250ceb858c213feb967a2ba25e91215eeedb95f9782e385bce876b8fd2359a8",
-      "also": [
-        {
-          "source": "subspecialty/2022_key.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "56ד",
-          "sha256": "1a7491335914082105537dbc30c8956eb73db12bc921f64787cfb144562fae89"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1143",
-          "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
-          "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149"
-        }
-      ]
-    },
-    "study/79s/row/f50e7b4340b029f98b04@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
-      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-          "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-        }
-      ]
-    },
-    "study/79s/row/92d437697d15bb3ef8f4@92d437697d15bb3ef8f4b1e73654a93943a7bf6e76b3244f6e4c3771d634adda": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Based on these observations α1-receptor antagonist",
-      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "In addition to their predilection to",
-          "sha256": "8243079d771f70baeba885c96dae0b957303391944cad591ff9a989bab9f7932"
-        },
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "The Antihypertensive and Lipid-Lowering Treatment to",
-          "sha256": "aa8fff2f0cd0bbaf79213a2afa6d736154643c861547cfd73b825937f5efba72"
-        }
-      ]
-    },
-    "study/79s/sentence/629cfe8b1448c16a6ccc@629cfe8b1448c16a6ccc556a7caeabcbc432f9a74c2c19776ec4afa8337ff493": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "For OH any offending medication should",
-      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3"
-    },
-    "study/79s/sentence/e2ea4fb1558daef21a0c@e2ea4fb1558daef21a0cf3e174690b8a99548ae6699934b899e9701e1b1c1efd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "An assessment of overall cardiovascular risk",
-      "sha256": "3f981b982fe741250b9d92a71adaf4b779a350ba057f2c69d7a405053dbb41b3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "Finally the presence of other comorbid",
-          "sha256": "936f8f3a2e318222a0ec0eb2263cab620008e894a936371a1f9d8bf411c07e13"
-        }
-      ]
-    },
-    "study/79s/row/04f18d3ba0a8615c90b1@734d8f7dabb02693fe6c0d436ae711a64101592e167efc2396fccb216ff58234": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
-    "study/79s/row/28e580440c80f1e442f9@9dadc8f171fb47540948729a32b267b19fcfc916bdf8a237c8efc966e9a5535b": {
-      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
-      "locator": "section: Conclusions",
-      "firstSix": "In this analysis we found that",
-      "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
-    },
-    "study/79s/sentence/b638f3533a807aead155@b638f3533a807aead1555402c7cf9395220a3488d2130f29e3fa2f715e529d28": {
-      "source": "basic/2022/questions.pdf",
-      "locator": "PDF p. 52",
-      "firstSix": "בדיקתcortisol בדם ג",
-      "sha256": "34a8054b1ad7304eedd33218e533e31b3ed34580be409d1f9921f1e1054912f0",
-      "also": [
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 52",
-          "firstSix": "בדיקת אולטרסאונד כליות ודרכי השתן",
-          "sha256": "1ded70dbe28a1c6952dd5a29c2bddaa9c97bc2010016f252bc1c4fbbaa02dd1c"
-        }
-      ]
-    },
-    "study/79s/row/870958df115065eae503@e2d78c121b393cf537ccdeff921f302f11fbf921d81839238ba62b7049b5be47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Its recommendation for ambulatory community-living older",
-      "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Focus treatment goal on systolic blood",
-          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
-        }
-      ]
-    },
-    "study/79s/row/da870c87e5683df4a197@f04bfc69eabb1cb3c500a4b54f3463ba4a0ffb72587db2dc9e5803ca4ef3ebb2": {
-      "source": "Harrison 22e",
-      "locator": "p. 3011",
-      "firstSix": "Typical features of chronic cortisol excess",
-      "sha256": "44fce3dea7169c09414075bdba9096a871cde075295911f5f6b154b65ac7d8b7",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3057",
-          "firstSix": "These tests may include increased 24-h",
-          "sha256": "094ea1c716e74320b9b58c227c216f2dc41b334ee7ff2178be6033df3e5da2fd"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2140",
-          "firstSix": "Screening and diagnosis are usually based",
-          "sha256": "8f994393293eb158593398b965e6ed60e9489bc2519bae5f63de8e3d89dcdf14"
-        }
-      ]
-    },
-    "study/79s/sentence/c93d22be9bbaa54dea63@c93d22be9bbaa54dea6341703ac504c11b22d99f7703d429baf2618e090edbc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "COPD peripheral vascular disease heart block",
-      "sha256": "040d74c251c6d839f1eaaec2567c38ea5963d1817068dd4f9730bf305451378b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Left ventricular dysfunction β-Adrenergic receptor antagonists",
-          "sha256": "15a0eacc10572435ddd182bc011f7a23cdf897e87ef79738a1d75ff9e7c18bd9"
-        }
-      ]
-    },
-    "study/79s/row/a4a692c7ec418121b66a@a9dcc312696ece1ea1aadeeb6fd3633c886f8d95c127aa7b34a9eb8e42aa4398": {
-      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "In an intention-to-treat analysis active treatment",
-      "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
-    },
-    "study/79s/row/2af99ecfea09673f1380@ccfe2cb85727aec40c54f656ea8e7b2cc12f0e301b0cce474194b1eb073edd7a": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
-      "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "במטופלים בתפקוד עצמאי16 15 2 טבלהADL",
-          "sha256": "6e461372dc0e4c3cf787ed2b24601d96749940f8e86981903609cf638ae50cd0"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-          "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
-        }
-      ]
-    },
-    "study/79s/row/04f18d3ba0a8615c90b1@da2828b3e7b7568f69fd9f5130aef8bac0afa25a1c2a552adc3931069199784f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "Conversely some high-risk patients eg previous",
-      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d"
-    },
-    "study/79s/row/04f18d3ba0a8615c90b1@d524ee3240719588a493bb6437178ddf6424cbaff5085d7cb5a2e66e44388ef0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "However both the 2021 ADA and",
-      "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef"
-    },
-    "study/79s/sentence/f201dc8cfa6935860c4e@f201dc8cfa6935860c4e1e9cb6fa3bd0c78167165f68f19479ed04015cede780": {
-      "source": "hams/Hams8e-ch48-Hypertension.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "25 However tight control of SBP",
-      "sha256": "08eb825305ebb4258d6bbcc2727818e180e7fefc84abd9da43a8ff67e00051f0",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "Because patients with diabetes are already",
-          "sha256": "e2a6dfa88d81a93fa1484a198772924857048a44ef816e848c170389372b7377"
-        },
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "87 JNC 8 recommended a treatment",
-          "sha256": "9ba4f7a3ccec98d81fb669c706c2dd00b32a4ee47c49cf30670633827798a001"
-        }
-      ]
-    },
-    "study/79s/row/127db2b19e016f88619f@ce69cf50ba7ca06884366badb7ae60966fccb93a1fc50432bfad8266d4ec6a9f": {
-      "source": "basic/2023/questions.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "הגיעה לבירור עקב מדידות חוזרות של",
-      "sha256": "2a491bfb3904ef029a5adff1cdc4045d7f84fb11943bd71e97acaccfa3ba7dda"
-    },
-    "study/79s/sentence/423777688634d485a3b8@423777688634d485a3b8be41fd0858efbb6fff7544a665a6f1eb5972b4c9fe97": {
-      "source": "basic/2022/questions.pdf",
-      "locator": "PDF p. 52",
-      "firstSix": "מתלונן על חולשה כללית וחוסר תיאבון",
-      "sha256": "8ee15869d7dc2858765693f5c774cd66cae4c2efed62c1264cb35efe7a27c9e4",
-      "also": [
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 52",
-          "firstSix": "בדיקתAldosterone-renin ratio ד",
-          "sha256": "0a637d4a3fdf6ece6729d33d04a8203fc5d5c1bd31c1c47cb0b43d5363565ff2"
-        },
-        {
-          "source": "basic/2022/questions.pdf",
-          "locator": "PDF p. 52",
-          "firstSix": "כעת מטופל ב Ramipril Amlodipine Atenolol",
-          "sha256": "e2ac88496c432f90f6eeea68da02c11d09b839e7aa560411e061b8aba72a7586"
-        }
-      ]
-    },
-    "study/79s/row/7d65f372b93f275a94f8@f8793283085100efc6a2504179fcd06fa8908d8bab60eb347d9e923093d1bdb4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1143",
-      "firstSix": "Angiotensinconverting enzyme ACE inhibitors have strong",
-      "sha256": "1cf3d240db1d7d81571fe9930c1e2465f6d9bc4eb2957c8997b21746921fb149"
-    },
-    "study/79s/row/bb1ea7fa4996ace9589a@c15e92368b45f9a67c219906cd88fc4b82599748d5657349c1b36f81fcff0050": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "For patients with stage 1 hypertension",
-      "sha256": "af8a70fe4682162c4ee69903a9623c8a79d2710841e64989a463f3d95338c652"
-    },
-    "study/79s/row/f682d64d003b86885703@f682d64d003b86885703b52261998788a86c352b373e7a4e95b80f04a3c3be70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "There are several reasons why thiazide-type",
-      "sha256": "eb8150d8e6088637337f895a79d3454dd36e1d95d5ad89e3b6cbe5c74f505d3a",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "24 For adults 60 years of",
-          "sha256": "7ed2838bc1b8ab7472cb35a2aeae4ba39170b777be67ff71601f63c1371f4869"
-        },
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "If the target BP is not",
-          "sha256": "0378c19fb8ec5733b30e16293bfb3cdc7389a92d9fe271a6f4e72b176bcb965d"
-        }
-      ]
-    },
-    "study/79s/sentence/c7b1d0137d2ad57903af@c7b1d0137d2ad57903af14206f64893edb6c7a6d0781026293c727c800118aef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "The focus of therapy should be",
-      "sha256": "3b563ca8fae8591361463aaf0958f4536a61f1a26f97bc54af488de341ebe65b"
-    },
-    "study/79s/sentence/dc5690deeff09cb11346@dc5690deeff09cb113460276aeba8f5fb1e392d338e7e28e65317ecfc1593057": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1220",
-      "firstSix": "Applying benefit-based therapy to the majority",
-      "sha256": "9644bbe593b395919e48c740fdc53be7c4c0a6f6189310276238d2f5d869dcb5"
-    },
-    "study/79s/sentence/7a088f5327711b0fe818@7a088f5327711b0fe81846e7ed79d2fc118ddc820b20232e0d5435237917f8b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Finally the presence of other comorbid",
-      "sha256": "936f8f3a2e318222a0ec0eb2263cab620008e894a936371a1f9d8bf411c07e13"
-    },
-    "study/79s/sentence/17cb8021f78101589b6d@17cb8021f78101589b6d7c627ca5e6a63357380cd145f204749ee91b24ff039b": {
-      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "We randomly assigned 3845 patients from",
-      "sha256": "c0f9f98c7468844100609d0c69a61f27274d52575256741af30fdaf4fdc1041c",
-      "also": [
-        {
-          "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
-          "locator": "section: RESULTS",
-          "firstSix": "In an intention-to-treat analysis active treatment",
-          "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
-        }
-      ]
-    },
-    "study/79s/sentence/e960f4a50432402264cc@e960f4a50432402264ccc3d54e28e6a1ceae6ae5358d671c2c37d3eb90fa9592": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Activities ההמלצות על ערכי מטרה ללחץ",
-      "sha256": "3edbe855a44868e96c9a5d3bf767acfc00d7bc2b1320c56e688d0da072a11ea2",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-          "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
-        }
-      ]
-    },
-    "study/79s/row/f50e7b4340b029f98b04@23d5b3c0163faffc7320a66a099f5873ad69a6cec07d6a61f93e222c074d0d44": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/row/a4a692c7ec418121b66a@9d1f51849e1931e58e862609ae0529be9f6577ffc447219f9b105c82a8e029d6": {
-      "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "The angiotensin-converting-enzyme inhibitor perindopril 2 or",
-      "sha256": "e03ec21b14fc91c6cf1bf0da1bc4f29cf088f500b20b52495cba824e90b5ff37",
-      "also": [
-        {
-          "source": "guidelines/PubMed-18378519-Beckett-2008-HYVET-hypertension-80-plus-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "We randomly assigned 3845 patients from",
-          "sha256": "c0f9f98c7468844100609d0c69a61f27274d52575256741af30fdaf4fdc1041c"
-        }
-      ]
-    },
-    "study/79s/sentence/e7980f74ca48876e0606@e7980f74ca48876e06067550c4f0963c37048e4132c8110d692ddcdbe800a91d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "pressure categorizations make no adjustment for",
-      "sha256": "4981368b1ce1ed13631a8a4f2d74d75a59673f1f03f4c5ffa92ff195b2852563",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "or 80 89 mm Hg Stage",
-          "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b"
-        }
-      ]
-    },
-    "study/79s/row/4933ebe6e8eaa38378f8@adbccdfe8314001f044c00ccd440081e0271d969707889476d3fbb96967f3de7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1186",
-      "firstSix": "Although there is limited data on",
-      "sha256": "22e385869b98e51724df2b12ab30f8a06dab59e87ad8f2b5893778f4fb234ba1"
-    },
-    "study/79s/row/92063b76add46e7d0542@92063b76add46e7d054221e1984ac6695b348073056e4532c685e65a16da6c5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "They are also often used owing",
-      "sha256": "f97edff7f565c39e5ed2d5e465288965bbd1ddf778e1b7c81187395b69f45f6c",
-      "also": [
-        {
-          "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-          "locator": "PDF p. 41",
-          "firstSix": "In patients with HFrEF nondihydropyridine calcium",
-          "sha256": "a21310724a3d59e3284ff6617afbe0612907d981e29e5f1d47b4198ba72d39e6"
-        },
-        {
-          "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-          "locator": "PDF p. 41",
-          "firstSix": "In patients with HFrEF dihydropyridine calcium",
-          "sha256": "8de38cf129f78284496b94219aade5e9695404d0daf098699e680fc9f26d0cc6"
-        }
-      ]
-    },
-    "study/79s/row/098debeecb2081f219b3@a2595ae26049ae7f903cf590f5c92faab8f28d9df1989b7a3937c07ebd3b6271": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Focus treatment goal on systolic blood",
-      "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "If target blood pressure is not",
-          "sha256": "8bab672bef3c524598048f500eb9d12da5227839b834a4134c73aefe64b9499d"
-        }
-      ]
-    },
-    "study/79s/sentence/d684973ba628290aa34d@d684973ba628290aa34d5bc0df60db94b5c7fcae1bd193e00d804e6fd74cc942": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "As a result of the observation",
-      "sha256": "4dc2ab9359dbcc11e7fe9f6e7908886046a51267c4d41cfbde891e698cb26492",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "Similarly once patients have reached their",
-          "sha256": "f1434d90cde90e953e473aa8bb0f68261b1460525e5bbbe8656674d887e5b25e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "Many patients will tolerate a dosage",
-          "sha256": "38db086c930ae70fba6784b5886c5f998794ced4661e81011c05e18bb5259d00"
-        }
-      ]
-    },
-    "study/79s/sentence/7b4a87e8e1cf1258badc@7b4a87e8e1cf1258badca4a5de7c2c3423370a70c819fdc99e296f4bf72f569c": {
-      "source": "hams/Hams8e-ch48-Hypertension.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "24 For those with chronic kidney",
-      "sha256": "7f9e51c6ab0313ae1a5b9d887b03e3706d48b509ad1b66f6ef476ae4c4015ff7"
-    },
-    "study/79s/row/bb1ea7fa4996ace9589a@4b437d068031b371be6cb27daf435c9323643aeb9766b36e33ed5315ca59ea54": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "שערכי לחץ הדם שלהם מאוזנים לא",
-      "sha256": "01f3f0c79423db34bbbe524e0db16cd8eafdba6ab0213ed689753c0816a5f7b4",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "יתר לחץ דם לא היה קשור",
-          "sha256": "7af77b3862123bd7a072a10e17c70376c61e9179c38504179c07b766aa6ee601"
-        }
-      ]
-    },
-    "study/79s/sentence/9c800419a243329fa55d@9c800419a243329fa55d1a22661e8687589ac6166810dc114ba94e391e8203b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "These results did not differ for",
-      "sha256": "c17275a9b9ff21ee93db5c0bc2cd7755fe0e2c4cd751e41540fe99ebfda3d543"
-    },
-    "study/79s/row/28e580440c80f1e442f9@a67e98bf83c270a7f9091b386e4fd8e23f48bdf9cc79babd7258141a787025a7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "In the group of older subjects",
-      "sha256": "de6731524a918dea2456391478338ad21c51820ab0809b2fdf060e323ef3b899",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "SPRINT included 2636 community living subjects",
-          "sha256": "8ff8d7cb06cf4b9a90b54ad4d10c9b746d7623770da69516dc77787fc89ad46e"
-        }
-      ]
-    },
-    "study/79s/sentence/43b8008c831da5d6b1fe@43b8008c831da5d6b1fe4b2970e527488d7e3b92c2d303a14a96218214c14a1f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "For example up to one-third of",
-      "sha256": "b8a027ff1f9e4a42d4973d7439d4f0161e10f3eaebc4da24943023d35c9febb7"
-    },
-    "study/79s/sentence/743324daf13a4de39a03@743324daf13a4de39a03b9c627ce53417030afe96f66ffdab409c8fc8687745c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "In this study the intervention led",
-      "sha256": "eb06523b05ca930bef46b9e68caa3f1d353584f8174ed17b86020b388220d850",
-      "also": [
-        {
-          "source": "guidelines/PubMed-9515998-Whelton-1998-JAMA-TONE-sodium-reduction-weight-loss-older-abstract.txt",
-          "locator": "section: RESULTS",
-          "firstSix": "The combined outcome measure was less",
-          "sha256": "14cbfbd9bd711d6152e9ebc67f2fdc9fc45fb326e475711c20ccac5b0da26d78"
-        }
-      ]
-    },
-    "study/79s/row/870958df115065eae503@d6f925332f22b250ab78fe798eef149c32e94bc7d303de1ce7d813566d6e4298": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Its recommendation for those with a",
-      "sha256": "f56c2db4616261d2964d7ed5a8a09668dd99484cf32db46158939be7136034af",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "Finally the presence of other comorbid",
-          "sha256": "936f8f3a2e318222a0ec0eb2263cab620008e894a936371a1f9d8bf411c07e13"
-        }
-      ]
-    },
-    "study/79s/row/f50e7b4340b029f98b04@d0247656e6295274aa9fd5b776cbb45b833ca06ec1a585e4f322966a347c072d": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/row/6790c557480caebdc1aa@6790c557480caebdc1aaa20fd768feee990cc5d06f1bbc612a07ea34457b3e86": {
-      "source": "Hazzard 8e",
-      "locator": "p. 703",
-      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
-      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "The most common adverse drug events",
-          "sha256": "ba633f26a9f1a32fb5fbe5519dee53f1968e0d6a065c9151ba75236cacf5eb25"
-        }
-      ]
-    },
-    "study/79s/row/d6c22172e918d9dcf9e6@d6c22172e918d9dcf9e6b07660bda76f2c0b5a4b038bfa50f01b6def56202a81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "TABLE 79-4 ADVANTAGES AND DISADVANTAGES OF",
-      "sha256": "3e428b047da49f7b44ae2fc5a7ccd613cca059adf8236e7a2391a6b371a0d7bd",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1226",
-          "firstSix": "Hyponatremia",
-          "sha256": "25706deef971d1fff54e5c251e9294fc14e9c4c01c2100192a836b5b915c0a1a"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2144",
-          "firstSix": "TABLE 288-4 Summary Information for the",
-          "sha256": "37a322801ff1e2b74207000586aedc063b55c904ee04346d7ba01d894d0cc51d"
-        }
-      ]
-    },
-    "study/79s/sentence/e3931bbc8e6cbbe2ae27@e3931bbc8e6cbbe2ae27d0f35a430ee6118e765477d0f2d509b338884ee7705f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2143",
-      "firstSix": "Recognizing these differences in antihypertensive drug",
-      "sha256": "e6a47ca0eea759f248d576fe2819c85dbeacc13f16011ea1574ee8527c9ec0f4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1224",
-          "firstSix": "Pharmacologic Therapies Overview Currently available evidence",
-          "sha256": "8db8063af397baf6d14c970ed51a03e4515f1d9a113c98e919d5587d39bab8e2"
-        }
-      ]
-    },
-    "study/79s/sentence/484e4c489509403eec27@484e4c489509403eec27f3485ca77926da27eeefca327670aa15b1fb411ae733": {
-      "source": "guidelines/PMC10539169-BIHS-2023-hypertensive-crisis-position-document-JHumHypertens-fulltext.xml",
-      "locator": "section: Which medications should be employed?",
-      "firstSix": "Nitroprusside may be considered as a",
-      "sha256": "7f0b860c6e1b66b1d5dcfd83b4c1de8a616bfd27f6a0cbb3a1a08d55d0b08271",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 228",
-          "firstSix": "Papilledema This connotes bilateral optic disc",
-          "sha256": "0a633ead5295663f5a22287302d3eef1e30f8dea905dcfaae84d13e8eb8fbdf6"
-        }
-      ]
-    },
-    "study/79s/row/060a9d4591bef7c52069@e8a8d63c43f7439ef3dd5979e2963164b69cff5c2471244918b7dec4d5b70a79": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "שכיחות השבריריות עולה עם הגיל 14",
-      "sha256": "ea88081282d252b9978e40528f2113fac84181bd81e4c4f58033f204398a3c8d",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "במטופלים בתפקוד עצמאי16 15 2 טבלהADL",
-          "sha256": "6e461372dc0e4c3cf787ed2b24601d96749940f8e86981903609cf638ae50cd0"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-          "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
-        }
-      ]
-    },
-    "study/79s/sentence/b51b411df62cbd2d62f2@b51b411df62cbd2d62f26fb81b76937b8b69d14faa9c2cf22ea2c3afe2a7b254": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "Although there was no statistically significant",
-      "sha256": "4bb5dafe0a5068072a5e8505c5182b040326728fa16c90e9e5022182ac4fd303"
-    },
-    "study/79s/row/7d65f372b93f275a94f8@5a927ff2e107a6a7af084d657f87b49bc44bce6af7d445c0d0b6ce613522c094": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "TABLE 79-4 ADVANTAGES AND DISADVANTAGES OF",
-      "sha256": "3e428b047da49f7b44ae2fc5a7ccd613cca059adf8236e7a2391a6b371a0d7bd"
-    },
-    "study/79s/row/d8c509a29a1710232abf@10287d0e0e4cbdda25041bb75a46abc785195535d263fb240edad2c7e520eea8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "Evaluation Similar to younger patients more",
-      "sha256": "44df2a40c82d08cf0d5b108617fb7ec8605e9709b210d5862269f40e51b8e99d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "First since the majority of hypertension",
-          "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d"
-        }
-      ]
-    },
-    "study/79s/sentence/7ddd21610f74073faf24@7ddd21610f74073faf2490e1a7e29da04c777148a979dbf2fe9972015e51c9cb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "A complete medication review is warranted",
-      "sha256": "fddd0587f7817e54b6e7b9af0a46a330038b8b90ba0cc27e39ef3c27c633e7b8",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "A diagnostic evaluation for secondary and",
-          "sha256": "13e2b09d7a23c1df8a61188e459a3b33dbea7c3b9d922d9af091b01b9d6ac492"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "There are several factors that deserve",
-          "sha256": "4910fa8d5d591cb46f0628f694367f2880bae6e50012ec6b30d3f843204f8023"
-        }
-      ]
-    },
-    "study/79s/sentence/a5151d4ce93b6587203b@a5151d4ce93b6587203b9e75ab93f40dce39986da0526a3cd520552c522d8592": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Results published from the Systolic Blood",
-      "sha256": "4f46a14afde3493a3301be524eb73e3c09baf2f2a9b78e99f64bbb2dd1bd1423",
-      "also": [
-        {
-          "source": "guidelines/PMC4988796-Williamson-2016-JAMA-SPRINT-75-and-older-fulltext.xml",
-          "locator": "section: Population",
-          "firstSix": "Study participants signed written informed consent",
-          "sha256": "13e9b8728a12c1ba25a80803e437fd074cd6917453dfe67ee2f43b2a787b6c22"
-        }
-      ]
-    },
-    "study/79s/sentence/123b4e1b65e63ac5acc7@123b4e1b65e63ac5acc7ed332471c6f32bcc3e8034d3014d3c02885fc45ae027": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "While some adverse events were higher",
-      "sha256": "b08f2c2180a6bd893a74d368b81e8d90c4cd5959a8ea0dc604e8fa72094c6153"
-    },
-    "study/79s/row/4f7bc392d2c72b9c6759@4f7bc392d2c72b9c6759a68a74bcafc9dd78f8d9e812c3d9b9b00a9d1e69f29c": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: Severe Hypertension and Acute-Care Settings",
-      "firstSix": "In nonpregnant adults severe hypertension is",
-      "sha256": "13aa8d5e8404f54097cfc6752b4172774537f693c97fa50c5747f231cdeeedfc",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch48-Hypertension.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "Markedly Elevated Blood Pressures Severe asymptomatic",
-          "sha256": "952abd5377fde12aca2a27b78d36dcbf33408c07df58bd91d37982ffe0083382"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1223",
-          "firstSix": "When patients present with markedly elevated",
-          "sha256": "1504d319bb15d42c658b05fac2e39ec87f3ade08d19b4f9fc58c00f13bcda83e"
-        }
-      ]
-    },
-    "study/79s/sentence/de2be1ab1b3516c09de7@de2be1ab1b3516c09de72cf2115e1a2241b728c72c73c4b8801504a834a4debd": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "Six trials original data from 2",
-      "sha256": "afd6b651e963866b4fc9ecb468a37d45c9cf4dac5494e07b5978c636ae2edb8c",
-      "also": [
-        {
-          "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-          "locator": "section: Methods",
-          "firstSix": "We adopted the search terms used",
-          "sha256": "bfc3de0121d7f363988886de6ae49f0fe6a159a00a35e29c58df92cb9d954df1"
-        },
-        {
-          "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-          "locator": "section: Results",
-          "firstSix": "Although there was no statistically significant",
-          "sha256": "4bb5dafe0a5068072a5e8505c5182b040326728fa16c90e9e5022182ac4fd303"
-        }
-      ]
-    },
-    "study/79s/row/0cce5810f487054ec5e3@0cce5810f487054ec5e3d6e0280e65210f55fe0d47913f242883f72b9f02c25f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2143",
-      "firstSix": "In contrast to the other antihypertensive",
-      "sha256": "c14329fefe407fa9ba89eafcf468dfb6cb21e54aabdcf69e8f8327d2e7f14a1c",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2144",
-          "firstSix": "3 convoluted tubule long half-life and",
-          "sha256": "f469939b16b1ca62e7868019931da00323551fcc68138f276f8bec65d50b8ebf"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 2",
-          "firstSix": "Moderate Strong Central alpha-agonists for the",
-          "sha256": "aa2648cbb31bebc6342927c2744315ff6261d63719839f012e8dfdbb8535e6b8"
-        }
-      ]
-    },
-    "study/79s/row/84e8406350c0ebb1a60b@84e8406350c0ebb1a60bc75a7b554c1e1a1c5cd440af7ce5899c4a468cffe5ba": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "Adults with BP of 130 139/80",
-      "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "optimal medication eg an ACE inhibitor",
-          "sha256": "59043ec9f118341ed6394f17754a10e73633a3b6754adb3f0e397af98dfef033"
-        }
-      ]
-    },
-    "study/79s/row/098debeecb2081f219b3@b16d622a9b37958371ba72d88944f110f87ce5fcd2b8e7970455350c083827d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1224",
-      "firstSix": "For patients with stage 1 hypertension",
-      "sha256": "af8a70fe4682162c4ee69903a9623c8a79d2710841e64989a463f3d95338c652",
-      "also": [
-        {
-          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-          "locator": "section: When to Start Medication and How Low to Aim",
-          "firstSix": "Adults with BP of 130 139/80",
-          "sha256": "d745d6486572cce5bbe66ce8b423c1d29dc36129c4db23d5bbcebe6e280cb9d5"
-        },
-        {
-          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-          "locator": "section: When to Start Medication and How Low to Aim",
-          "firstSix": "Lower-risk adults should initially receive a",
-          "sha256": "af00f043088936b5e53aa73201a3e41fa565026c31fc4d2346e4677f657913b2"
-        }
-      ]
-    },
-    "study/79s/row/bb1ea7fa4996ace9589a@f309e139be41872fa54714be9454b4aed9c44efa0b74648c4c93e3df94501db3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "Patients who present with stage 2",
-      "sha256": "97d2af648b1659c5cc6d06e2a0f3d5f422ed3a99edaacd6e515681aab739c23f",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "It should be noted that regardless",
-          "sha256": "fa3a52ecfa104201f6c0384745dfbc536f19f3e0a44f90a8ffb537b98c7fa43b"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1221",
-          "firstSix": "or 80 89 mm Hg Stage",
-          "sha256": "1e04b381d15e757e937042199a2bcb70588f92f424aa60592e08226f8892a56b"
-        }
-      ]
-    },
-    "study/79s/sentence/5c8ea2edf62bc64fee6a@5c8ea2edf62bc64fee6a0f876587366d2853014c8060e053012228845d6150e3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "Masked hypertension should be suspected especially",
-      "sha256": "e63f9f377aa187d0250caa40c6871371cce0d9441e846f4d58f9587b159758d6"
-    },
-    "study/79s/sentence/3c6197ad2d2b8e2d61a0@3c6197ad2d2b8e2d61a0e4bcc3ea05adbac7dc14662ddeed1b1511621a74d2e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Its recommendation for ambulatory community-living older",
-      "sha256": "18b9146350ede50b165ddb01d7f004c8928f299f5a0881231ec7e2de5efae958",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "Focus treatment goal on systolic blood",
-          "sha256": "8e3d8f3c0803b512575178ef0783cc9a2ed2908c40779db9b6775c11d54a800b"
-        }
-      ]
-    },
-    "study/79s/sentence/1c680b8204b40dde1c63@1c680b8204b40dde1c638468d8d67f2c63dc3f08f2278c2cb0475891ca03ed6f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "The BP for recognition of hypertension",
-      "sha256": "ced9ef09213a7e744862221c02f06742ac6aff38726c88e318181d436eb715c9",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2135",
-          "firstSix": "Likewise the BP control is defined",
-          "sha256": "c431e2c9a3898477b1fd9493c8e2e38243cae1a09d091a4e8114d5c47cdb4dc6"
-        }
-      ]
-    },
-    "study/79s/sentence/af590d268e3e559d1c9e@af590d268e3e559d1c9e5835a4c4ac2920b5c84bde8001dd64d1462a36aa4b33": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
-      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
-          "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
-        },
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "שנה79 65 גיל ממ כ 135",
-          "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
-        }
-      ]
-    },
-    "study/79s/row/f50e7b4340b029f98b04@39eaeb5303f98c5d6c4137910829901aa6c8bbe89463bd9d469caa183c64cd50": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/sentence/6c4bf14e7403f0df1c36@6c4bf14e7403f0df1c36525bbc36df3054e295998ebfc3862b9f6239e71324b8": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Results",
-      "firstSix": "Intensive BP treatment with a systolic",
-      "sha256": "8e13fc9a49a3458fa2c5be9fc2275c18e57413061c51940d88235385a50bc15c"
-    },
-    "study/79s/sentence/09213f6e4e396f723bf6@09213f6e4e396f723bf65d11677de461c533a29564d5815a95406b84183af30b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1221",
-      "firstSix": "This likely plays a part in",
-      "sha256": "2ae6f03ea99812910d076b4c6f2e8b7ffdc0b284c23a69d4906a90a3f3141b15"
-    },
-    "study/79s/sentence/3533c4c88ef81540516a@3533c4c88ef81540516a2eb64a9ea69071513532b635541a3055020704599308": {
-      "source": "Harrison 22e",
-      "locator": "p. 2147",
-      "firstSix": "Electrolyte levels should be monitored carefully",
-      "sha256": "b55ab73a5d44b70565266c1fd78fc8241a0fa301c35ada7c722436194a5759f5",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2146",
-          "firstSix": "Most patients tolerate spironolactone but in",
-          "sha256": "818daeb2c930500db959d3d37db7c5cedd339b742ea51c9c95cb150f516df01a"
-        }
-      ]
-    },
-    "study/79s/sentence/6780b187684dcd24d0a5@6780b187684dcd24d0a5f0867a66aa11423c374fae46a38f6693f246330c4d37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "For OH any offending medication should",
-      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3"
-    },
-    "study/79s/row/d8c509a29a1710232abf@4a383c011c74527de41edf121fe0fa10fe05b5db88e49d5783905b8856712931": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1223",
-      "firstSix": "Active treatment leads on average to",
-      "sha256": "6a0c2e522bd9fea59c49e0852e7dc2fef5d4b5b618af1f44247b9477279eb933"
-    },
-    "study/79s/sentence/74736d304fe1a074d930@74736d304fe1a074d930d7741d2546085214d77d2896ae261e6a7209d74e9028": {
-      "source": "guidelines/PMC13627832-2026-managing-hyponatremia-fulltext.xml",
-      "locator": "section: Design of therapy for patients with chronic or uncertain duration of hyponatremia",
-      "firstSix": "Management includes discontinuation of medications associated",
-      "sha256": "93509b55201d012cab4887f8b057f0ef89228f6450fc4916aaf9b9426bd7b252"
-    },
-    "study/79s/row/127db2b19e016f88619f@3b6f41478ad1290d45d8c6faba41b5f3a5c9dcc2dc2130c3c9326e64344aaee2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "First since the majority of hypertension",
-      "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1222",
-          "firstSix": "This is especially true for those",
-          "sha256": "9c278ff42bfcb2f26884c870590c6d99c932eb5358130e8b8d8aa3b0d0876b10"
-        }
-      ]
-    },
-    "study/79s/sentence/8289272a22a4abe660dd@8289272a22a4abe660dddc8126df1d5b3b864924bf2fa8d3c01c5b63e662cb3f": {
-      "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Overall 229 86.4 patients in the",
-      "sha256": "2142a6cc981ae588cf73e0d6f04f078965332882a4b65c9215742af24ef263d3",
-      "also": [
-        {
-          "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
-          "locator": "section: INTERVENTIONS",
-          "firstSix": "Participants were randomized 1 1 ratio",
-          "sha256": "507bc84ee7a18e52b33d428f0a82f1548f2eeda0ef8a62bc944c9e9d451298fb"
-        }
-      ]
-    },
-    "study/79s/row/f50e7b4340b029f98b04@1b9e8517e5791ae9e12fc0e4f71dab6441226bf1a4fa88aa98e2b742f96a221f": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
-      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
-    },
-    "study/79s/sentence/2a36a7115f5d645bb468@2a36a7115f5d645bb468486272c7480d140e9c0c33859ca45f8bb556c22f9064": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: When to Start Medication and How Low to Aim",
-      "firstSix": "If their average BP remains 130/80",
-      "sha256": "538bb4e5d5b6ce042615fa534cc661ba8e6ec2a563165b875401494a4fbad738",
-      "also": [
-        {
-          "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-          "locator": "section: When to Start Medication and How Low to Aim",
-          "firstSix": "Lower-risk adults should initially receive a",
-          "sha256": "af00f043088936b5e53aa73201a3e41fa565026c31fc4d2346e4677f657913b2"
-        }
-      ]
-    },
-    "study/79s/sentence/7dacf9567781ddc84e25@7dacf9567781ddc84e2545bb0b8b84c6d378933ba210ad237bef7e30bdb43769": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Based on these observations α1-receptor antagonist",
-      "sha256": "7d828ad27dec538bd0f52406f487f3192ce375b7af3d84dd1978361c0e75c106",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1225",
-          "firstSix": "There are several reasons why thiazide-type",
-          "sha256": "eb8150d8e6088637337f895a79d3454dd36e1d95d5ad89e3b6cbe5c74f505d3a"
-        }
-      ]
-    },
-    "study/79s/row/04f18d3ba0a8615c90b1@928bbd36c565bc106c6cc29ca288218dbd7f055208a6638e29d5871d2f11acd1": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
-    "study/79s/row/4933ebe6e8eaa38378f8@00dce383dd818b25884ecc98e0e44f58899058584f53655a5ec191103854faa4": {
-      "source": "guidelines/PMC12356496-Azizi-Juraschek-2025-transatlantic-perspective-2025-AHA-ACC-vs-ESC-2024-ESH-2023-BP-guidelines-fulltext.xml",
-      "locator": "section: Treatment Targets",
-      "firstSix": "The AHA/ACC uses a uniform target",
-      "sha256": "11a2a05c5ccd21a8f363b20e7df12a632350b736fe829b6de66f9bc3cbe5fe64"
-    },
-    "study/79s/row/2af99ecfea09673f1380@0cc7fea815ae54be6f7f2108f4586c5b4366bf26370c942be8809991f628da64": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
-      "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d"
-    },
-    "study/79s/row/da870c87e5683df4a197@d488a9ed7b1de432a3efbf157329b6eb98f83a295500f7cba86b6f29aa8bf32e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2140",
-      "firstSix": "Screening and diagnosis are usually based",
-      "sha256": "8f994393293eb158593398b965e6ed60e9489bc2519bae5f63de8e3d89dcdf14",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3057",
-          "firstSix": "These tests may include increased 24-h",
-          "sha256": "094ea1c716e74320b9b58c227c216f2dc41b334ee7ff2178be6033df3e5da2fd"
-        }
-      ]
-    },
-    "study/79s/row/060a9d4591bef7c52069@4bf7e2a07dc864a996d66f0ace38d9d6c163521ffd2652fd28f85e1663dc4354": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "במטופלים בתפקוד עצמאי16 15 2 טבלהADL",
-      "sha256": "6e461372dc0e4c3cf787ed2b24601d96749940f8e86981903609cf638ae50cd0",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-          "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
-        }
-      ]
-    },
-    "study/79s/sentence/a43103092d31b9e4e03b@a43103092d31b9e4e03b341952a1d75bfed612cbd7b25321bb67e9aeff5f9de7": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "יש להתחשב בתופעות אלו בעת החלטה",
-      "sha256": "07e999544e0764fc07f82e36f1699307be62468bbbf248efd0287298f5851742",
-      "also": [
-        {
-          "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "ומעלה בקשישים כדאי 2 אף על",
-          "sha256": "7fdbdef2f1125dd2be3f6379e6c7dbdb79aa2788c8d99c8936cd5e0f02940cdf"
-        }
-      ]
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
     }
   },
   "corrections": {
@@ -469575,8 +467421,8 @@
       "change": "55de73ebd9cf7da5b7b1868a653e481933398c06735ef441ee25b3be1ca9056a"
     },
     "question/mcq-07260844643f477f7ea9f8b6": {
-      "issue": "lost-facts-2612/mcq-07260844643f477f7ea9f8b6",
-      "change": "9b16739d37b4bbb722dac42e3563c14409e718e3e7a0313e2a110f10bf9869a9"
+      "issue": "summary2-2612/s99/mcq-07260844643f477f7ea9f8b6",
+      "change": "5fa9802ae41a090e89e81ec902b6216e22e9b9aea013c8018e439d0d420d3864"
     },
     "question/mcq-072729c764414d1d0f52d12b": {
       "issue": "C40",
@@ -488023,8 +485869,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-d4b7c6cbda3fa63a7b531e1f": {
-      "issue": "lost-facts-2612/mcq-d4b7c6cbda3fa63a7b531e1f",
-      "change": "51bbf02a2f88a0e7606d58d703280dfe5074ca79d1792c5a98f426a0325dade2"
+      "issue": "summary2-2612/s99/mcq-d4b7c6cbda3fa63a7b531e1f",
+      "change": "216eef11e5289c1c0ca2dff62915e9a07b9ef97dbe0d98f079f7dc591497fb77"
     },
     "question/mcq-d4e9d290fa4b5a771020595c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -498891,8 +496737,8 @@
       "change": "ab5b5e1c2a8743e05d7bf0bcd7c32272af15f55d1b46b9323ae3e988efd0cec1"
     },
     "study/79s": {
-      "issue": "summary2-2612/s79/79s",
-      "change": "54d08727dece5dcb39a1be463bcb43ea48d46b3968a68f5df0d97a8476475026"
+      "issue": "lost-facts-2612/79s",
+      "change": "be6b61e7c6efb2d497f894b929dad7b835ad9e1b26f33c507a1fe495a023537c"
     },
     "study/89s": {
       "issue": "lost-facts-2612/89s",
@@ -498900,7 +496746,7 @@
     },
     "study/99s": {
       "issue": "summary2-2612/s99/99s",
-      "change": "d19a31d1fce5aab337f8bb42e101fb0d224ea0fae2f9c0534a5f468fb5be6ae3"
+      "change": "b42797fb21ba8da02fd95d87e991191ec34ef845cd78c7c3f34a412b08695eaf"
     },
     "question/mcq-8189ba5dc91eed96d307ed2b": {
       "issue": "retired-twin/mcq-8189ba5dc91eed96d307ed2b",
