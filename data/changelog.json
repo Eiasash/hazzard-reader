@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1066",
+      "date": "2026-12-26",
+      "changes": [
+        "Hebrew practice questions now use the clinical terms and abbreviations found in past papers.",
+        "Six new picture questions cover pressure injuries, a nail lesion, a hand X-ray, pacing leads, brain MRI and hearing tests."
+      ]
+    },
+    {
       "version": "v1065",
       "date": "2026-12-26",
       "changes": [

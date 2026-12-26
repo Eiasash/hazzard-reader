@@ -15441,9 +15441,9 @@
   },
   "pq-0d055d58ed3e0ff0": {
     "study-target": [
-      "32s",
+      "93s",
       "full",
-      "bullous pemphigoid causes absent to severe pruritus and tense blisters"
+      "bullous pemphigoid with pruritic tense bullae"
     ]
   },
   "pq-0f6c5e7761f3187b": {
@@ -17051,9 +17051,9 @@
   },
   "pq-fad5fac6b43fec34": {
     "study-target": [
-      "47s",
+      "H40s",
       "full",
-      "angiotensin converting enzyme ace inhibitors e g enalapril"
+      "ace inhibitor induced cough"
     ]
   },
   "pq-fc7ee585337cd8f9": {
@@ -17089,6 +17089,48 @@
       "H70s",
       "full",
       "chronic smear hallmarks are anisocytosis poikilocytosis howell jolly bodies"
+    ]
+  },
+  "mcq-d9d68c1c16d4094c239375b3": {
+    "study-target": [
+      "46s",
+      "full",
+      "photographs of epithelium granulation slough and eschar"
+    ]
+  },
+  "mcq-4c1ed97e45dbe6a9aa7216d5": {
+    "study-target": [
+      "93s",
+      "full",
+      "subungual melanoma forms an irregular longitudinal nail streak"
+    ]
+  },
+  "mcq-024479086ca1bbe2df5c998f": {
+    "study-target": [
+      "52s",
+      "full",
+      "heberden nodes dip bouchard nodes pip"
+    ]
+  },
+  "mcq-7e61acc2eae85e7f74c86eca": {
+    "study-target": [
+      "77s",
+      "full",
+      "crt pacemaker leads in right atrium right ventricle and coronary sinus"
+    ]
+  },
+  "mcq-3eee29037488dc9ec1efe54d": {
+    "study-target": [
+      "63s",
+      "full",
+      "in frontotemporal lobar degeneration ftld the frontal and anterior temporal lobes shrink"
+    ]
+  },
+  "mcq-84661c272973f1cbb829d1a1": {
+    "study-target": [
+      "34s",
+      "full",
+      "panel b shows a flat loss"
     ]
   }
 }

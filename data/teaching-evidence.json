@@ -411720,6 +411720,390 @@
       "locator": "p. 122",
       "firstSix": "Informant component useful",
       "sha256": "c511c6ad3f669f579ac0f5b576cb2282ebf3161baaf9909d6e5ea1f21a85317a"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/0@4757465a3b4369dd05b9285e092fb7cc18599bce4638abcd1931b40315858b30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/0@d226d3ae3df8042618ccd38834b40441434bf90fb4d4cb2b9f424ac1ba933364": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Granulation Tissue Thin Yellow Slough The",
+      "sha256": "86cb064a1f9e35bfcee8fccc86a05debda7eeb607b3c30716398028cc3494788"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/1@f7877c1421d299c98d7b580ec3b6f2e90eb9684f7c2205b8e80b0c84ee29782c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "1 Epithelial Tissue for superficial ulcers",
+      "sha256": "c507e52aacae801f96b58c1af7c469ebc12b415dfbf8c211d76d1f0ea8ab5aa4"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/1@8324f4773826edf4cb9489c6364d919120b88780b1ee0d4fd8272d2cb98ed0ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "4 Necrotic Tissue Eschar black brown",
+      "sha256": "bc15813ba11e037d9d90a2e7911a17f1938cf47918a0eae3c5148f02f624697f"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/2@c24507ad4e5d677ad0774548b65f936a12abddd47f4218b76e28e2a76a9101f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "1 Epithelial Tissue for superficial ulcers",
+      "sha256": "c507e52aacae801f96b58c1af7c469ebc12b415dfbf8c211d76d1f0ea8ab5aa4"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/option/3@1861649a93a7278e4f8682bad9a5ce913bde7c57989868a372078ff4da78aa49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "3 Slough yellow or white tissue",
+      "sha256": "8ebe48be395b0197f1fd0dcc99a18d03ba13a131f81dbcd4ce87cd34f99f1bf6"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/opening@e50054ac251c872c58101401d9a41707b9fa23d752fbbaf93c3a02ee63cc9982": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "2 Granulation Tissue pink or beefy",
+      "sha256": "45b0cf2c63942cf8940d424488c7719985234ddf468c3e8d35ee52e5bb4d6079"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/opening@7db60c4eabd383f34b82f564e5e7ce825bef32571ea2aa3d8026b9f22eb4bea1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Granulation Tissue Thin Yellow Slough The",
+      "sha256": "86cb064a1f9e35bfcee8fccc86a05debda7eeb607b3c30716398028cc3494788"
+    },
+    "question/mcq-d9d68c1c16d4094c239375b3/trap@10268ed010e4fe4c19576fc76f5e2d4ad0c0e141b494584c57dda7d9f1cfee23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Tissue type is rated as closed",
+      "sha256": "1d77951de8a1dc3e72d5310694fb7da48bd3c8f373e972e2b0525ad6fa76e282"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/0@e8051ca965db746bcdd529684c973a40ad09049f5eec3ac1ab568eff822016ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1466",
+      "firstSix": "Unfortunately given this presentation subungual melanomas",
+      "sha256": "010d0867e6d8559bd564adc5dcc2b9f6164dda05a302a7aa937d038868252b69"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/0@7d019ba673e248feba3c72a636e4cbb18f9a0569275a9e28675a427ce943f98d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "Longitudinal dark brown streak along nail",
+      "sha256": "5539d6a163303aa23040d59e326deff48c5062f0761de097aca62d67a923a8e9"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/1@befdc14e2089333bfe54a4c2cde484aa819c0ae4635ed49aaab634be48f86015": {
+      "source": "Harrison 22e",
+      "locator": "p. 389",
+      "firstSix": "Infection of the nails tinea unguium",
+      "sha256": "16629a5aed7b0d3afe2b588f44979d8ac0644fffc248d0e1b5f1a4b6db0fad72"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/2@7a72857ec60f33f3816f02cfce8a7af77e47b97af1d24869d4186e3724b4a281": {
+      "source": "Harrison 22e",
+      "locator": "p. 386",
+      "firstSix": "Fingernail involvement appearing as punctate pitting",
+      "sha256": "850a4976944dca867efc0d5f16c7c35c84b33c8e83d1b8ed256257bba1a4614b"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/3@9c81b028a263215b7c62cdaa4e867c11cacf5f057228f9b4bb101f3b36184d4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1466",
+      "firstSix": "It is generally under the proximal",
+      "sha256": "1871c36e77ea0fb2a16b4afbd181bbefb1bee62e0b8bcc1a86ad1429c72104d6"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/option/3@4c7b8ae3ad6363126b7fc456cdc1069c109a916cb4bb004050942e2d2550c5f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1466",
+      "firstSix": "Subungual melanoma may present as an",
+      "sha256": "f943bba07712f14bc07e7fc33aa16ade47f94540d11a5b2f97fd1bffc9e7b133"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/opening@3be443de3da9ee6db9995c2cf76da80562cdd46c00d0b8f9cbcc2e80c3e9e86a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "Longitudinal dark brown streak along nail",
+      "sha256": "5539d6a163303aa23040d59e326deff48c5062f0761de097aca62d67a923a8e9"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/trap@858fa2d7423c757f5da1053768be4717ad142988239603575af43192829264a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "Suture identifies biopsy site of the",
+      "sha256": "920e2b4068b25477ae4161e222554d0843d51729aac1a8ed382c6a2817d428b8"
+    },
+    "question/mcq-4c1ed97e45dbe6a9aa7216d5/trap@01ef3e661c9195084a231af8cf9c0c8d0d67af9b723217854f1555d3330c6dd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "Longitudinal dark brown streak along nail",
+      "sha256": "5539d6a163303aa23040d59e326deff48c5062f0761de097aca62d67a923a8e9"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/0@5cf12feeb7dcde5692297fc41d07f21b8522e5c978f28435d6238fcc91da669b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/0@7d73a21d502a581bfcad3229cb12b6599431dd5477155d5a152a4d2d69cbb4a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/1@bb9119d49ec5c53d905b1f8e93cab8bc28dcc84c3f99debeed75de965b048ac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/1@28a2010568a232051d73a655536484a106f03f55c83dd89fd7b037cba66bbb52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/2@8e9ba12eaa483a93cdc3bef97c85d9f27903ce9e3513881e69b5286bf92eca58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/2@2cb1d9cf9d96ac35f0aa389250d00dd85c633fc03f6bcdb7e81c92a599e9511c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/3@35aca9c01c7289b0af56e47b3506c142430ecade5e9fefaf27187e8d51678d12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/option/3@078dae22f58f3c93a304c31757c3737d0d5e2a887a4968b2c3c8c3b349972b8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/opening@47271d89850cd43c78187865887dfeebdf0996120fc9ad7ecf03f0991d500bdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/opening@d3286669da2cf56211cfe81b0af12b53546d390a6ef4638f08bb040f09601d3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/trap@98b4f906b67b18d38a1733cf87c37fd0523ed01e82e792e32cd003c03da35228": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Hand x-ray showing joint space narrowing",
+      "sha256": "1d23a705740b1bb42c202924d4368a1381994b48fd5588264b4ff5392c0a8cfc"
+    },
+    "question/mcq-024479086ca1bbe2df5c998f/trap@b46b762a443548462384a649c4547a20bd474aa1ad7f3c2ef99a2b614e9108ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Prominent bony enlargements of the DIP",
+      "sha256": "cd8568ee81b6c1b4a3d06aed2376698dbc269e42778c8fdf676374497d95fd36"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/0@e8df19e8db18b828d64fd8fc37d8ed179e16e2cd5ffb3f23767d26974291e836": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/0@1a837fcee68849117f95550fd1deb31c968ee31aaff32cebd23d97387f98d6f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/1@326d38b6c90a499b412868cd3f3592cc81b2c8763c3e16f9dda9a5852b8bf53f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Chest X-ray AP view showing dual-chamber",
+      "sha256": "0a5fa0c158543fbf9785581c389b7159d2b9e1b96b15012fcc3760198e8f2cee"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/1@f50c12c195b5e0c22bd240b561db7c18fadc78899e8e6deeb7101aaf9cc97c1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/2@5ad154c99eadded86133836ce4332f11e51ca68bfc3ca77f886688e4c1506479": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/3@a9e7fc1249433a09f610885d291fbd584442b1e0b225d929d6bf15d71630e9af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/option/3@71a3217484743262593d06f6548ea2432abee5b8a5fb346f908d35bf3c2cc012": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/opening@911730172e90ea820bddf14a932ac6abf03fe526cb89de849438321c2f2ba099": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/opening@c1d10059bbcfbb26af59a0c15e39b31b6aed6cbb74935796a6c5c091e5679518": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/trap@5c7c9ae70d0c24f634b722bc8bc43173dea7264d313ac0c86f7c20e0c42be5a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Chest X-ray AP view showing dual-chamber",
+      "sha256": "0a5fa0c158543fbf9785581c389b7159d2b9e1b96b15012fcc3760198e8f2cee"
+    },
+    "question/mcq-7e61acc2eae85e7f74c86eca/trap@49e690fe56bf2b94e7ab51aee833e83972fded2257a890dd41d097caff7eacda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray AP view showing CRT",
+      "sha256": "a2aacf41aa45cb977322b8024dbf5e22f7e30181513ad2beb2cc610b869d6a45"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/0@979e6b49f3c9f8716a41e4d34068f6c2cd5122bc7290429475e98685138cf4a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Support for the diagnosis of AD",
+      "sha256": "e0185ffa07af78a6225a69f058261f9e8cd29b5cd8194c69179a530fbe13b45c"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/1@efb129a10f08eafa7f73f66e6b30c1e5ea1538c5975741541d2457521932ce02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The resultant brain atrophy can be",
+      "sha256": "fc8c35bfad97a3433722171f7d16cb26449692bfaef037a8d2d1d0fe044d53ad"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/1@5b383daed47aa9c80727ea8b651c88896909ddf159dce8e2c1c0824d8112668a": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Communicating hydrocephalus with vertex efface ment",
+      "sha256": "7cae2214c652ac632f369bdb61682b22323654fba3efcdc8fbe0830e0ec6fd89"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/2@44ebb49746c2a2f77ea129821836337b327d436c36d87e7a8b467ee190668915": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The resultant brain atrophy can be",
+      "sha256": "fc8c35bfad97a3433722171f7d16cb26449692bfaef037a8d2d1d0fe044d53ad"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/2@6573e6a1fb1256de6c45a7eda73688b3affaf97433e4864e3eaca152655eb1ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Patients with bvFTD will typically have",
+      "sha256": "61a712ca6431e8ea0df5e69800fe977efabecd8fd3b3214a9225914f88e0132e"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/3@32ed7ad5cdbe7f46a109ff48a54748838723c8fc720bbd804c03b065d8b8bceb": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Extensive multifocal white matter abnormalities suggest",
+      "sha256": "69680d3afde71af0a3f7fc64ed994ebf986bb2a238e96dba8b3b598c144935b8"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/option/3@0a9f30ab37d0e594fb4c7bfac685b729e1c0ee8a1ddb46f0981e02740984f780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The core anatomic feature of FTLD",
+      "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/opening@adea6b5e433a880850cdad9245b0c1a0510a225641d2e37f388095f28e92971b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The core anatomic feature of FTLD",
+      "sha256": "a3d7bc737cb6fa21a90935de108d5041fa614012b5f0141dd6d62ffac57af844"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/opening@ac03cfd4a7a9f9b0b122886ce4b2052c774b23d00af7e95dc9df15d97e2749e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "Focal frontal insular and/or anterior temporal",
+      "sha256": "3cc84ba3cef90373abaad4bae8d571494c0cd577dbf0b78c0e1999e302150307"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/trap@0364f8da066c5e7c9f31c197b31036d38e8e53a96c0baee0e416d7c1d1717b3d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3483",
+      "firstSix": "Neuroimaging reveals enlarged lateral ventricles hydrocepha",
+      "sha256": "2e0d10bec80d979e2e95cb6b00944d6379884007b485654ee49bdb8e04a8a627"
+    },
+    "question/mcq-3eee29037488dc9ec1efe54d/trap@f6066a9e2dd17567bbc21588f46544ebd4ebf3b884954fc4017337896adbfaca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 986",
+      "firstSix": "The resultant brain atrophy can be",
+      "sha256": "fc8c35bfad97a3433722171f7d16cb26449692bfaef037a8d2d1d0fe044d53ad"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/0@b1e6748f14027dc81f9d87ee0b27ad5828d02e7c4fdd827b5a54f70deb264d13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Typical audiograms cover the range from",
+      "sha256": "2eb76b78fde9a78a3fc8ecce22e54f5885e32356866c21e86e1534b39f572ed6"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/0@541980cdeb1a0373cddd3bf49f4968a3dab14a9604d6da8e3a4cfdfc629d6f8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Lower speech frequencies are within normal",
+      "sha256": "b6e6b9932c2ed613fd683378a804d15c23d77a871f5fe7cff68737748831ea7a"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/1@c3e584784b91c31b77aa4cb63273f5869c08be17065ec191bb06c5101b66355e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 495",
+      "firstSix": "However broad categories of ARHL are",
+      "sha256": "fb60a9f97bc6f888a5a0035adef18689f2fa2e7f52e1b9d76de683e93287a572"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/1@af188e59f42c44228926c8e6e6a956e9296255c8fa9e8004072ed8748347de7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Lower speech frequencies are within normal",
+      "sha256": "b6e6b9932c2ed613fd683378a804d15c23d77a871f5fe7cff68737748831ea7a"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/2@626385a63682ab359ccff7fd792c9003a309b2d7171100b6e3fff72dfd73fc7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 495",
+      "firstSix": "Noiseinduced hearing loss usually differs in",
+      "sha256": "f44bb89e66534a144bcf35741c3f09488ffe4e64a3990904d327350bf83c4c39"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/2@18ccbf6b05b592e51a31634557a08e5675385d2ad80e8299f6df28d022cde801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Lower speech frequencies are within normal",
+      "sha256": "b6e6b9932c2ed613fd683378a804d15c23d77a871f5fe7cff68737748831ea7a"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/3@10706acee444a62d148964ca3372d18070546a18811b18af347951562a3d9207": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "C The audiogram from a 32-year-old",
+      "sha256": "20ccec65f400602ef83a34402c9f9d27c3be8ef095a1d78e048435b8c28a47b5"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/option/3@3a0558b9d501f73a1fd7e72330d2af3cd5f964e300b9d2bc284a86f0c4a713e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Lower speech frequencies are within normal",
+      "sha256": "b6e6b9932c2ed613fd683378a804d15c23d77a871f5fe7cff68737748831ea7a"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/opening@e1bc6e6b800965656aaf49ea208810de72aecf0d86430716303d1dae6812af0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 495",
+      "firstSix": "2 A flat configuration or metabolic",
+      "sha256": "333e9bff532d0aa55529b975db4f68533cd2602d8a14297a9423dad3a6b81ea8"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/opening@bc33f47c0761a58926c021cc5907d9b6a2afb84fd8032f00afcd26f4f1406567": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "Lower speech frequencies are within normal",
+      "sha256": "b6e6b9932c2ed613fd683378a804d15c23d77a871f5fe7cff68737748831ea7a"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/trap@98d6a324ebfc6b5fe30c73efefd3096eb1be6fec786e75fff63351eab343b983": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "A normal ear Figure 34-5C right",
+      "sha256": "3b1f560da8e94ee6b347ad4de5d74ae7cf097bac99c1193107b630af53ce00e0"
+    },
+    "question/mcq-84661c272973f1cbb829d1a1/trap@eebf27ba9c6efd23b4e137f7886d7753c709de6fdf4c1787c6f51daebb3c9030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "A normal ear Figure 34-5C right",
+      "sha256": "3b1f560da8e94ee6b347ad4de5d74ae7cf097bac99c1193107b630af53ce00e0"
     }
   },
   "corrections": {

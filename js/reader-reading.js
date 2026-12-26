@@ -399,10 +399,10 @@ function teachingMatch(record,id,medicine=false){
   if(!root)return null;
   const needle=cue.split(' ');
   const tokens=/[\p{L}\p{Nd}]+/gu;
-  for(const block of root.querySelectorAll('p,li,td,th,h2,h3,h4,figcaption,.memory-aid-cue,.hook-heading strong,dt,dd')){
+  for(const block of root.querySelectorAll('p,li,td,th,h2,h3,h4,figcaption,figure>.reading-table-title,.memory-aid-cue,.hook-heading strong,dt,dd')){
     if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.read-inline-question,.memory-aid-source')||
         block.querySelector('p,li,td,th')&&!(review&&block.matches('li')))continue;
-    const map=blockTextMap(block);
+    const map=blockTextMap(block,block.matches("figure>.reading-table-title"));
     if(rowName){
       const cell=block.closest('tr')?.cells[0];
       if(!cell)continue;
