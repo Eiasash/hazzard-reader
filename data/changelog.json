@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1034",
+      "date": "2026-12-26",
+      "changes": [
+        "A full past paper that you left open is no longer handed in when its time runs out while the reader is closed. It waits under Today in Practice, with the time you had left.",
+        "In the explanations of the Hebrew questions the full stop no longer stands in front of the choice."
+      ]
+    },
+    {
       "version": "v1033",
       "date": "2026-12-26",
       "changes": [

@@ -287,6 +287,8 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0}
 #mcqViewport .mcq-explanation :is(.mcq-option-lead,[data-reader-metadata="option-punctuation"]){font-weight:700}
 #mcqViewport .mcq-explanation .mcq-option-letter:not(:has([data-answer-highlight])){font-size:0;line-height:0}
+/* A Hebrew choice stands on its own line inside an English paragraph: its full stop would open the line. */
+#mcqViewport .mcq-explanation .mcq-option-lead[dir=rtl]+[data-reader-metadata="option-punctuation"]{font-size:0;line-height:0}
 #mcqViewport .mcq-explanation .mcq-explanation-icon{
   display:grid;place-items:center;inline-size:25px;block-size:25px;border-radius:50%;
   background:var(--status-bg,var(--stripe));color:var(--status,var(--muted));font:700 12px/1 var(--ui)
