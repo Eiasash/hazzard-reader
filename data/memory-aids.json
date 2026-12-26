@@ -8211,7 +8211,7 @@
             "items": [
               "Before a valve implantation through a catheter, use a Frailty Index after a comprehensive geriatric assessment. Asked in 2025.",
               "Fried needs a grip test and a timed walk. The Clinical Frailty Scale is the clinician's overall impression.",
-              "Edmonton was built for busy clinicians who may lack geriatric training. Gill is moderate if the walk or the chair stand fails, severe if both fail."
+              "Edmonton was built for busy clinicians who may lack geriatric training."
             ]
           }
         ],
@@ -10698,7 +10698,7 @@
             "title": "",
             "items": [
               "Walking with a walker before the fall is not a reason to avoid surgery. Asked in 2020.",
-              "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the odds of death at 30 days. Asked in 2022.",
+              "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the risk of death at 30 days compared with early mobilization. Asked in 2022.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
@@ -10720,14 +10720,14 @@
       },
       {
         "title": "Orthogeriatric care and anesthesia",
-        "mnemonic": "A geriatrician beside the surgeon saves lives. Spinal is no safer than general anesthesia.",
+        "mnemonic": "A geriatrician beside the surgeon goes with fewer deaths. Spinal is no safer than general anesthesia.",
         "page": "796–797",
         "groups": [
           {
             "title": "",
             "items": [
-              "Orthogeriatric collaboration shortens the stay and lowers in-hospital and long-term mortality. Asked in 2021.",
-              "On apixaban, general anesthesia lets surgery go ahead now; neither technique lowers mortality or delirium. Asked in 2025."
+              "Orthogeriatric collaboration goes with a shorter stay and lower in-hospital and long-term mortality. Asked in 2021.",
+              "On apixaban, general anesthesia avoids the wait before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
             ]
           }
         ],
@@ -11533,7 +11533,7 @@
             "title": "",
             "items": [
               "Semantic memory is what stays in normal aging. Asked in 2026.",
-              "Impaired syntax is not normal aging. It warrants evaluation, as does pronounced inattention. Asked in 2024.",
+              "Pronounced inattention warrants evaluation. Impaired syntax is not normal aging. Asked in 2024.",
               "Word-finding trouble and slow reactions with full independence: both normal aging and MCI were accepted. Asked in 2020."
             ]
           }
@@ -11571,7 +11571,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 57-2, p856–860; Lancet Commission 2024",
+        "source": "Hazzard 8e, Table 57-2, p856–860",
         "revisionGroup": "Medical contributors"
       },
       {
@@ -11592,7 +11592,7 @@
       },
       {
         "title": "Alzheimer criteria and biomarkers",
-        "mnemonic": "Alzheimer disease is silent for 20 years or more. Now one Core 1 test is enough to name it.",
+        "mnemonic": "Alzheimer disease is silent for 20 years or more. Now, in a person with symptoms, one Core 1 test is enough to name it.",
         "page": "861–862",
         "groups": [
           {
@@ -11654,7 +11654,7 @@
             "title": "",
             "items": [
               "Lecanemab and donanemab need confirmed amyloid. Magnetic resonance imaging (MRI) watches for brain edema and hemorrhage.",
-              "Test for apolipoprotein E (APOE) ε4 before starting. The Israeli label limits donanemab to noncarriers and heterozygotes."
+              "Test for apolipoprotein E (APOE) ε4 before starting. The European label limits donanemab to noncarriers and heterozygotes."
             ]
           }
         ],
@@ -11765,7 +11765,7 @@
             "title": "",
             "items": [
               "SNAP, suspected non-Alzheimer pathophysiology, means signs of neurodegeneration without significant amyloid.",
-              "LATE is limbic-predominant age-related TDP-43 encephalopathy. It is found in 5% to 50% of autopsies past age 80. The LATE consensus says over 20%, up to 50%."
+              "LATE is limbic-predominant age-related TDP-43 encephalopathy. It is found in 5% to 50% of autopsies at age 80 and older. The LATE consensus says over 20%, up to 50%."
             ]
           }
         ],
@@ -11826,7 +11826,7 @@
             "items": [
               "Gradual decline with falls and new incontinence, and an MRI to match: put in a ventriculoperitoneal shunt. Asked in 2020.",
               "Syphilitic dementia can bring hallucinations, delusions, ataxia and cognitive decline. Asked in 2025.",
-              "Trap: syphilitic dementia improves little with penicillin."
+              "Trap: evidence that penicillin improves thinking in syphilitic dementia is limited."
             ]
           }
         ],
@@ -12219,19 +12219,21 @@
       },
       {
         "title": "Modifiable risk factors",
-        "mnemonic": "Ears and LDL top the list; blood pressure is the lever with trial support.",
+        "mnemonic": "Ears and LDL top the list; blood pressure is the drug treatment the exam credits.",
         "groups": [
           {
             "title": "",
             "items": [
               "Hearing loss in midlife weighs most. The exam credits hearing aids, unproven in a 3-year trial. Asked in 2021. Again in 2023.",
-              "Treating hypertension lowers the risk. Statins, aspirin or a cholinesterase inhibitor do not. Asked in 2023.",
-              "The ApoE4 allele is a major risk factor that no intervention can change. Asked in 2025."
+              "By the 2020 Lancet report, treating hypertension is the only drug treatment known to prevent dementia. Asked in 2023.",
+              "The ApoE4 allele is a major risk factor that no outside intervention can lower. By the 2024 Lancet report, a carrier's overall risk can still be lowered. Asked in 2025.",
+              "By the 2024 JAMA Internal Medicine review, no single intervention has conclusive trial proof. Asked in 2026.",
+              "Trap: statins in older people at vascular risk, aspirin in healthy people over 65 and a cholinesterase inhibitor in MCI did not prevent dementia."
             ]
           }
         ],
         "page": "896, 915",
-        "source": "Hazzard 8e, p896, 915; Lancet Commission 2024; Lee et al., JAGS 2020",
+        "source": "Hazzard 8e, p896, 911, 915; Lancet Commission 2020 and 2024; Reuben et al., JAMA Intern Med 2024; Lee et al., JAGS 2020",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -12279,13 +12281,13 @@
             "title": "",
             "items": [
               "A measurable decline with daily independence kept is MCI. Asked in 2026.",
-              "For MCI, prescribe exercise and a change of habits, not a drug. Asked in 2021.",
+              "For MCI, prescribe exercise and a change of habits, not a cholinesterase inhibitor or memantine. Now lecanemab is an option if amyloid is confirmed and he does not carry two ε4 copies. Asked in 2021.",
               "Reversible DEMENTIA: Drugs, Eyes and ears, Metabolic, Emotion, Normal pressure hydrocephalus, Tumor, Infection, Anemia. Add alcohol and sleep apnea."
             ]
           }
         ],
         "page": "895–896, 901–907, 911",
-        "source": "Hazzard 8e, p895–896, 901–907, 911; Hazzard 8e ch. 9, p140 (MoCA abstraction)",
+        "source": "Hazzard 8e, p895–896, 901–907, 911; Hazzard 8e ch. 9, p140 (MoCA abstraction); European Medicines Agency, Leqembi (lecanemab) 2026",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -13508,7 +13510,7 @@
             "title": "",
             "items": [
               "With a normal MMSE, expect the Montreal Cognitive Assessment to show impaired abstract thinking. Asked in 2022.",
-              "The glucose scan (FDG-PET) shows low metabolism in both frontal lobes. Asked in 2021.",
+              "The glucose scan (FDG-PET) shows low metabolism in both frontal lobes. Asked in 2021. Amyloid imaging helps greatly to tell it from Alzheimer disease, above all under age 70.",
               "Trap: new behavior in an established dementia is no quick reason to rename it. The first symptom decides."
             ]
           }
@@ -13555,7 +13557,7 @@
             "title": "",
             "items": [
               "For disinhibition with nonstop eating of sweets, give a selective serotonin reuptake inhibitor. Asked in 2020.",
-              "New disinhibition and compulsive eating with a high MMSE: expect tau deposits in the brain. Asked in 2024.",
+              "New disinhibition and compulsive eating with a high MMSE: tau deposits in the exam, tau or TDP-43 in the book. Asked in 2024.",
               "A cholinesterase inhibitor fits Lewy body and Alzheimer dementia, even when severe. Asked in 2023."
             ]
           }
@@ -13858,7 +13860,7 @@
       },
       {
         "title": "Antidepressant discontinuation symptoms",
-        "mnemonic": "Flu, shocks, and vivid dreams mean withdrawal, not relapse; fluoxetine tapers itself.",
+        "mnemonic": "Flu, shocks, and vivid dreams mean withdrawal, not relapse; fluoxetine 20 mg tapers itself.",
         "page": "1015–1016; Ch. 60 pp. 929–930; Ch. 68 p. 1061",
         "groups": [
           {
@@ -13866,7 +13868,7 @@
             "items": [
               "Stopping an SSRI at once brings bad dreams and poor sleep, not fever, dry mouth or urinary retention. Asked in 2024.",
               "Calling withdrawal a relapse leads to needless tests and treatment.",
-              "Trap: paroxetine and venlafaxine carry the worst withdrawal."
+              "Trap: paroxetine and venlafaxine cause withdrawal more often."
             ]
           }
         ],
@@ -19216,7 +19218,7 @@
             "items": [
               "At 72 with diabetes, breast screening still helps. With end-stage heart failure at 77, colon screening does not. Asked in 2022.",
               "In older adults AML often follows a myelodysplastic syndrome, which makes the prognosis poor. Asked in 2025.",
-              "Trap: do not put weight loss down to social or psychological causes, or anemia to an old disease."
+              "Trap: do not put weight loss down to social or psychological causes, or accept anemia because it is common."
             ]
           }
         ],
@@ -19245,7 +19247,7 @@
             "items": [
               "No biomarker measures physiologic age well enough, so the clinical assessment stays the gold standard.",
               "Brief screens pick who needs the full assessment. The CARG and CRASH scores predict chemotherapy toxicity instead.",
-              "Handing over the results is not enough. Toxicity fell only when the team acted on the deficits."
+              "Handing over the results is not enough. Toxicity fell when the deficits were acted on."
             ]
           }
         ],
@@ -21556,7 +21558,7 @@
       },
       {
         "title": "Overt and subclinical hyperthyroidism",
-        "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation replace sweat and tremor.",
+        "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation rise, sweat and tremor fade.",
         "page": "1550–1551",
         "groups": [
           {
@@ -21586,7 +21588,7 @@
           {
             "title": "",
             "items": [
-              "Clear hypothyroidism in old age: start levothyroxine and aim for a TSH of 4 to 6. Asked in 2025.",
+              "Clear hypothyroidism in old age: start levothyroxine. Past 80, aim for a TSH of up to 4 to 6. Asked in 2025.",
               "Calcium, iron and proton pump inhibitors cut absorption. Carbamazepine, phenytoin and rifampin speed clearance.",
               "Trap: do not use T3 or desiccated thyroid in older adults, because of the cardiac risk."
             ]

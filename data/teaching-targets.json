@@ -66,7 +66,7 @@
     "study-target": [
       "articles",
       "full",
-      "major depression removed from exclusions"
+      "major depression no longer excludes the diagnosis"
     ]
   },
   "mcq-03e515ea1394f1b7d0176064": {
@@ -80,7 +80,7 @@
     "study-target": [
       "51s",
       "full",
-      "rare long term complications are osteonecrosis of the jaw onj and atypical femoral fracture"
+      "x ray both femurs then mri or a bone scan"
     ]
   },
   "mcq-04182e576b08982e7e75a1af": {
@@ -304,7 +304,7 @@
     "study-target": [
       "articles",
       "full",
-      "for distressing behavior identify triggers and help the caregiver adapt activities first"
+      "several components fitted to both partners at home with regular follow up"
     ]
   },
   "mcq-13523c30343d2366ceefd494": {
@@ -463,7 +463,7 @@
     "study-target": [
       "articles",
       "full",
-      "the exam paired a1c below 7 5"
+      "hba1c below 7 5 fasting glucose up to 150"
     ]
   },
   "mcq-1bf1380c0631972e43b35fdc": {
@@ -477,14 +477,14 @@
     "study-target": [
       "63s",
       "full",
-      "management selective serotonin reuptake inhibitors ssris may"
+      "ssris may ease the behavior including carbohydrate craving and compulsions"
     ]
   },
   "mcq-1c216c76c7ca78a420618afe": {
     "study-target": [
       "articles",
       "full",
-      "broca"
+      "halting speech good comprehension broca if he cannot repeat"
     ]
   },
   "mcq-1d59c2d12c713365c92a971a": {
@@ -554,7 +554,7 @@
     "study-target": [
       "57s",
       "full",
-      "asymmetric rigidity dystonia myoclonus alien limb unilateral"
+      "rigidity dystonia myoclonus alien limb unilateral apraxia slowly progressive"
     ]
   },
   "mcq-2125164bf4974cd8e7f0ac23": {
@@ -617,7 +617,7 @@
     "study-target": [
       "articles",
       "full",
-      "presymptomatic ad"
+      "or a highly penetrant app psen1 or psen2 variant"
     ]
   },
   "mcq-2419bd5ba0b534032b695c72": {
@@ -652,7 +652,7 @@
     "study-target": [
       "49s",
       "full",
-      "finding low muscle mass should prompt reviewing"
+      "low mass with normal function points to malnutrition first"
     ]
   },
   "mcq-26ba0a6e4969ec4edfbd0987": {
@@ -685,7 +685,7 @@
     "study-target": [
       "42s",
       "full",
-      "unintentional weight loss"
+      "age falls fear of falling unsteady gait"
     ]
   },
   "mcq-29cea06ed47e0ce87e53113e": {
@@ -706,7 +706,7 @@
     "study-target": [
       "articles",
       "full",
-      "hearing loss largest single share"
+      "hearing loss 8 2 of dementia cases"
     ]
   },
   "mcq-2a98558ad5630e49964afd55": {
@@ -741,7 +741,7 @@
     "study-target": [
       "57s",
       "full",
-      "comprehension vocabulary rising through middle age and"
+      "loss of grammar is not normal aging"
     ]
   },
   "mcq-2c223c2f36036e7414b416d7": {
@@ -776,7 +776,7 @@
     "study-target": [
       "articles",
       "full",
-      "after anti amyloid therapy converts"
+      "a negative amyloid pet is not a cure"
     ]
   },
   "mcq-2d266bac558345e208370988": {
@@ -846,7 +846,7 @@
     "study-target": [
       "articles",
       "full",
-      "current goals when safe"
+      "least three treated illnesses or mild to moderate cognitive"
     ]
   },
   "mcq-2f8468da786ef8f8b77c15fe": {
@@ -913,7 +913,11 @@
     ]
   },
   "mcq-337fb16dd9a502a6454e5030": {
-    "study-target": null
+    "study-target": [
+      "57s",
+      "full",
+      "influenced by a first impression was credited as normal aging"
+    ]
   },
   "mcq-345208681a53f5565b36e6b5": {
     "study-target": [
@@ -996,7 +1000,7 @@
     "study-target": [
       "articles",
       "full",
-      "stage d advanced"
+      "abnormal tau pet suggests that ad is a main cause"
     ]
   },
   "mcq-37b56e13ad45cb6e9d57eec9": {
@@ -1129,7 +1133,7 @@
     "study-target": [
       "articles",
       "full",
-      "an intramedullary nail suits reverse obliquity or a large posteromedial fragment"
+      "subtrochanteric below the lesser trochanter also gets a nail"
     ]
   },
   "mcq-3ffe3f29746e517bee296144": {
@@ -1157,7 +1161,7 @@
     "study-target": [
       "articles",
       "full",
-      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
+      "larger multiple or symptomatic edema"
     ]
   },
   "mcq-410c22c98cec45799063b8b7": {
@@ -1213,7 +1217,7 @@
     "study-target": [
       "59s",
       "full",
-      "the chapter allows memantine as the initial agent"
+      "memantine may be the first drug when gastrointestinal effects or bradycardia"
     ]
   },
   "mcq-44460bf756cebb943172c145": {
@@ -1318,7 +1322,7 @@
     "study-target": [
       "articles",
       "full",
-      "alzheimer disease ad"
+      "the common clinical pictures are amnestic syndrome of the hippocampal"
     ]
   },
   "mcq-4951f5b9e67db85f0a9ae213": {
@@ -1360,14 +1364,14 @@
     "study-target": [
       "65s",
       "full",
-      "differentials traps rule out delirium acute fluctuating"
+      "new forgetfulness after a loss may be depression pseudodementia"
     ]
   },
   "mcq-4b4661426332a286351b76b3": {
     "study-target": [
       "51s",
       "full",
-      "hyperthyroidism or excess thyroid replacement"
+      "hyperthyroidism is such a disease"
     ]
   },
   "mcq-4b717572a8eb2c78eaf31d00": {
@@ -1388,19 +1392,19 @@
     "study-target": [
       "articles",
       "full",
-      "dementia risk remains modifiable regardless of apoe"
+      "no intervention lowers the apoe ε4 risk"
     ],
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "dementia risk remains modifiable regardless of apoe"
+      "no intervention lowers the apoe ε4 risk"
     ]
   },
   "mcq-4bee25b18e6fe3dde6fca6d6": {
     "study-target": [
       "articles",
       "full",
-      "stage 2 requires a change from baseline within the past"
+      "anxiety or motivation if life events do not explain it"
     ]
   },
   "mcq-4c5e3d0b0dc72c3a12baa7a7": {
@@ -1445,14 +1449,14 @@
     "study-target": [
       "63s",
       "full",
-      "treatment start with a cholinesterase inhibitor donepezil"
+      "lewy body dementia with worse hallucinations was credited after appeal"
     ]
   },
   "mcq-4de6d9948dbcc3a296da4e47": {
     "study-target": [
       "articles",
       "full",
-      "ask who now handles money and medicines"
+      "help needed only because of weakness does not count"
     ]
   },
   "mcq-4dff765078655193f686e847": {
@@ -1480,7 +1484,7 @@
     "study-target": [
       "articles",
       "full",
-      "risperidone modest efficacy first pharmacologic option"
+      "if behavioral approaches fail and symptoms are dangerous is short term risperidone"
     ]
   },
   "mcq-50913261c9d08f2875dc46ce": {
@@ -1569,7 +1573,7 @@
     "study-target": [
       "49s",
       "full",
-      "nutritional evidence carries only conditional or weak"
+      "protein 1 0 to 1 2 g kg a day for a healthy old person"
     ]
   },
   "mcq-54d0d6948c269320e9fe7720": {
@@ -1646,7 +1650,7 @@
     "study-target": [
       "articles",
       "full",
-      "joint replacement is usually preferred in older adults"
+      "displacement risks avascular necrosis and nonunion"
     ]
   },
   "mcq-598f048abb98dabbd6c59fd5": {
@@ -1681,7 +1685,7 @@
     "study-target": [
       "articles",
       "full",
-      "certainty subtypes"
+      "the clinical criteria are supported by the scan"
     ]
   },
   "mcq-5b0997812c099f18e5670317": {
@@ -1692,7 +1696,11 @@
     ]
   },
   "mcq-5b7cd8474f47b3387f03b012": {
-    "study-target": null
+    "study-target": [
+      "65s",
+      "full",
+      "more likely in women older or less educated people"
+    ]
   },
   "mcq-5b9ad15be7ab5cb56af55aa7": {
     "study-target": [
@@ -1733,7 +1741,7 @@
     "study-target": [
       "articles",
       "full",
-      "deprescribe ineffective bpsd psychotropics"
+      "no effect possibly more deaths"
     ]
   },
   "mcq-5ce75442a433f281dcac28e1": {
@@ -1866,7 +1874,7 @@
     "study-target": [
       "articles",
       "full",
-      "certainty subtypes"
+      "by a proven genetic vessel disease such as cadasil"
     ]
   },
   "mcq-65787d0b3cf396198fbda2f4": {
@@ -1964,7 +1972,7 @@
     "study-target": [
       "articles",
       "full",
-      "total replacement gave better function over 12 48 months in"
+      "dislocations were commoner 9 against 3"
     ]
   },
   "mcq-6acde459adab129140fef2e9": {
@@ -2006,7 +2014,7 @@
     "study-target": [
       "articles",
       "full",
-      "non ad copathologies"
+      "severe hippocampal atrophy amyloid positive tau scan normal"
     ]
   },
   "mcq-6cdbfa9491aed8865e110cf1": {
@@ -2153,14 +2161,14 @@
     "study-target": [
       "articles",
       "full",
-      "when memory is impaired in vcid it reflects inefficient encoding"
+      "a patient who cannot recall the words but recognizes them"
     ]
   },
   "mcq-752de967e3f2e04e4bc03c12": {
     "study-target": [
       "articles",
       "full",
-      "vascular mci vamci"
+      "naming word finding and fluency test language"
     ]
   },
   "mcq-754300e4e14e133ec8506c3d": {
@@ -2188,7 +2196,7 @@
     "study-target": [
       "63s",
       "full",
-      "spontaneous parkinsonism eventually occurs in up to"
+      "fluctuating attention recurrent visual hallucinations spontaneous parkinsonism"
     ]
   },
   "mcq-76624b03e2c62f9093ab0142": {
@@ -2202,7 +2210,7 @@
     "study-target": [
       "articles",
       "full",
-      "confirm elevated brain amyloid and assess cognition apolipoprotein e genotype"
+      "patient s own apolipoprotein e genotype two ε4 copies exclude"
     ]
   },
   "mcq-76ef27c0b80f3e395cea4759": {
@@ -2244,7 +2252,7 @@
     "study-target": [
       "63s",
       "full",
-      "the mmse can stay quite high in"
+      "both frontal lobes low on fluorodeoxyglucose pet"
     ]
   },
   "mcq-78b9dd3c11a02a439fd6c18e": {
@@ -2300,12 +2308,12 @@
     "study-target": [
       "articles",
       "full",
-      "commission recommends making hearing aids accessible"
+      "hearing aids were credited as lowering his risk"
     ],
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "commission recommends making hearing aids accessible"
+      "hearing aids were credited as lowering his risk"
     ]
   },
   "mcq-7c91e769b4cc7ec153925566": {
@@ -2354,7 +2362,7 @@
     "study-target": [
       "98s",
       "full",
-      "older adults show multisystem symptoms without a"
+      "confusion in the old only"
     ]
   },
   "mcq-7f9940fce334df01e560b5ee": {
@@ -2450,7 +2458,7 @@
     "study-target": [
       "77s",
       "full",
-      "2 in men or 3 in women"
+      "stop aspirin and give apixaban 5 mg twice a day"
     ]
   },
   "mcq-85b9fc66315558621cd7fe97": {
@@ -2506,14 +2514,14 @@
     "study-target": [
       "articles",
       "full",
-      "use symptoms and glucose readings"
+      "hba1c misleads in kidney failure after transfusion or blood loss"
     ]
   },
   "mcq-87d97d9a7a60602c31a10797": {
     "study-target": [
       "articles",
       "full",
-      "leg more than the arm"
+      "affects the opposite leg more than the arm"
     ]
   },
   "mcq-87e574345e234de9dc82baf0": {
@@ -2583,7 +2591,7 @@
     "study-target": [
       "65s",
       "full",
-      "insomnia hopelessness caregiving strain"
+      "insomnia and caring for a dependent husband were both accepted"
     ]
   },
   "mcq-8bc99a935852b0be449e0260": {
@@ -2604,14 +2612,14 @@
     "study-target": [
       "articles",
       "full",
-      "fluent speech with good comprehension but poor repetition suggests conduction aphasia"
+      "fluent good comprehension conduction if he cannot repeat"
     ]
   },
   "mcq-8d11851067332e73d676c0a9": {
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq"
+      "minor depression with follow up only was accepted too"
     ]
   },
   "mcq-8d1a7850573270b81b628a40": {
@@ -2674,7 +2682,7 @@
     "study-target": [
       "articles",
       "full",
-      "criterion a clinical a 1 or a 2"
+      "the deficits are still there beyond 3 months"
     ]
   },
   "mcq-904f270b9ec501a587e9861b": {
@@ -2723,7 +2731,7 @@
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq 9 items"
+      "minor depression with follow up only was accepted too"
     ]
   },
   "mcq-92f16c89e1580d869ecb67c6": {
@@ -2744,7 +2752,7 @@
     "study-target": [
       "articles",
       "full",
-      "sulfonylureas"
+      "if one is used choose a short acting one such"
     ]
   },
   "mcq-9356163afe4cd0cf36ad01a6": {
@@ -2758,7 +2766,7 @@
     "study-target": [
       "77s",
       "full",
-      "give warfarin a vitamin k antagonist"
+      "with moderate or severe mitral stenosis or a mechanical valve he gets warfarin"
     ]
   },
   "mcq-93ed9b58f5e9451decd9ae85": {
@@ -2814,7 +2822,7 @@
     "study-target": [
       "63s",
       "full",
-      "treatment start with a cholinesterase inhibitor donepezil"
+      "start with a cholinesterase inhibitor donepezil or rivastigmine"
     ]
   },
   "mcq-96620c27d6364e998c22e33f": {
@@ -2898,7 +2906,7 @@
     "study-target": [
       "articles",
       "full",
-      "osteoporosis therapy after fracture prompt bisphosphonate treatment reduces subsequent fractures"
+      "start a bisphosphonate promptly whatever the bone density"
     ]
   },
   "mcq-9ae82351350592586955185b": {
@@ -2945,7 +2953,7 @@
     "study-target": [
       "articles",
       "full",
-      "vascular mci vamci"
+      "compare with people of similar age sex education"
     ]
   },
   "mcq-9cf0208915c85de257609aea": {
@@ -2994,7 +3002,7 @@
     "study-target": [
       "42s",
       "full",
-      "clinical frailty scale cfs the clinician judges"
+      "6 moderate perhaps a little help to dress"
     ]
   },
   "mcq-9faf4cff94d85c19fd6d485e": {
@@ -3057,12 +3065,12 @@
     "study-target": [
       "articles",
       "full",
-      "stage 2 requires a change from baseline"
+      "the test result separates them still in the expected range"
     ],
     "law-card-ima-article-aa-2024": [
       "articles",
       "full",
-      "stage 2 requires a change from baseline"
+      "the test result separates them still in the expected range"
     ]
   },
   "mcq-a2709bbf9b5782fac6cb569b": {
@@ -3076,12 +3084,12 @@
     "study-target": [
       "articles",
       "full",
-      "focal signs"
+      "focal signs count as evidence of stroke"
     ],
     "law-card-ima-article-vascog-2-wso-2025": [
       "articles",
       "full",
-      "focal signs"
+      "focal signs count as evidence of stroke"
     ]
   },
   "mcq-a2b65349bee8e4ff3d6dce58": {
@@ -3165,7 +3173,7 @@
     "study-target": [
       "articles",
       "full",
-      "clonazepam"
+      "avoid benzodiazepines they raise the risk of cognitive impairment delirium"
     ]
   },
   "mcq-a68f3e9d6b27e3350372761f": {
@@ -3179,7 +3187,7 @@
     "study-target": [
       "65s",
       "full",
-      "start low and titrate over several visits"
+      "raise the dose gradually before you switch or add"
     ]
   },
   "mcq-a71b7ae51235fd1aa80e4961": {
@@ -3270,7 +3278,7 @@
     "study-target": [
       "articles",
       "full",
-      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
+      "hemorrhage over 1 cm"
     ]
   },
   "mcq-ac1abd6998b64fa59be16762": {
@@ -3445,14 +3453,14 @@
     "study-target": [
       "57s",
       "full",
-      "word finding pauses poor sentence repetition intact single words"
+      "lecanemab was tested only in people with poor episodic memory"
     ]
   },
   "mcq-b4e8015cb31d042fb248d48f": {
     "study-target": [
       "articles",
       "full",
-      "impaired renal function head trauma and cardiac arrest can confound plasma p tau"
+      "head trauma or cardiac arrest may raise p tau"
     ]
   },
   "mcq-b64b2a93425c5569d9a155e6": {
@@ -3515,7 +3523,7 @@
     "study-target": [
       "articles",
       "full",
-      "the review excludes a prior large hemorrhage or more than four microhemorrhages"
+      "any earlier intracerebral hemorrhage more than 4 microhemorrhages superficial siderosis"
     ]
   },
   "mcq-bc9292fdd3c5e90e2ce912f6": {
@@ -3606,7 +3614,7 @@
     "study-target": [
       "articles",
       "full",
-      "use symptoms and glucose readings"
+      "eating little reduce basal insulin never stop it"
     ]
   },
   "mcq-c1ccbb8fa3fae19de6db05d3": {
@@ -3620,7 +3628,7 @@
     "study-target": [
       "articles",
       "full",
-      "smoking alcohol 21 units wk"
+      "alcohol above 21 uk units 168 g a week"
     ]
   },
   "mcq-c2b13ae10a2de825c6655c6f": {
@@ -3641,7 +3649,7 @@
     "study-target": [
       "articles",
       "full",
-      "monitor most closely during the first five months but investigate"
+      "edema can mimic a stroke consider it before thrombolysis"
     ]
   },
   "mcq-c41eb259799167a6221bb890": {
@@ -3683,7 +3691,7 @@
     "study-target": [
       "articles",
       "full",
-      "brexpiprazole ad agitation same mortality risk"
+      "longer qt stop if qtc stays above 500"
     ]
   },
   "mcq-c6d5d418c0657e5ffa7923f3": {
@@ -3732,12 +3740,12 @@
     "study-target": [
       "articles",
       "full",
-      "smoking cessation lowers dementia risk compared"
+      "stopping smoking lowers dementia risk even later in life"
     ],
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "smoking cessation lowers dementia risk compared"
+      "stopping smoking lowers dementia risk even later in life"
     ]
   },
   "mcq-cb0d50d3969668c66ebdbf99": {
@@ -3758,7 +3766,7 @@
     "study-target": [
       "98s",
       "full",
-      "iodine amiodarone lithium interferon α interleukin 2"
+      "high dose prednisone other corticosteroids or dopamine"
     ]
   },
   "mcq-cbd8494292b80a90f3292def": {
@@ -3814,19 +3822,19 @@
     "study-target": [
       "articles",
       "full",
-      "red flags requiring ent referral"
+      "sensorineural loss one ear worse by at least 15"
     ]
   },
   "mcq-d174954cc165e4a4bf4cb9e3": {
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "treating hypertension across midlife is recommended"
+      "treating hypertension lowers dementia risk"
     ],
     "study-target": [
       "articles",
       "full",
-      "treating hypertension across midlife is recommended"
+      "treating hypertension lowers dementia risk"
     ]
   },
   "mcq-d27a1dbc4d4b6212a728f63f": {
@@ -3945,7 +3953,7 @@
     "study-target": [
       "articles",
       "full",
-      "biomarker cognitively normal person"
+      "because one abnormal core 1 biomarker such as amyloid pet"
     ]
   },
   "mcq-d90d68eb44160181577b011e": {
@@ -3959,7 +3967,7 @@
     "study-target": [
       "57s",
       "full",
-      "care centers on hospice"
+      "disease progresses within months to hyperreflexia incoordination abnormal eye movements"
     ]
   },
   "mcq-d9237aba5608ead24fbab02e": {
@@ -3973,7 +3981,7 @@
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq"
+      "10 or more suspect major depression and examine him"
     ]
   },
   "mcq-d99b606239fb4820b0b484db": {
@@ -4015,7 +4023,7 @@
     "study-target": [
       "articles",
       "full",
-      "aim for surgery within 48 hours of injury and mobilize early"
+      "if surgery is too dangerous mobilize early"
     ]
   },
   "mcq-db4e8050ad93439ad1ce865f": {
@@ -4043,7 +4051,7 @@
     "study-target": [
       "articles",
       "full",
-      "alzheimer disease ad"
+      "in logopenic aphasia the patient cannot repeat a long phrase"
     ]
   },
   "mcq-dcd1c4f9584716e2e478c212": {
@@ -4118,7 +4126,7 @@
     "study-target": [
       "articles",
       "full",
-      "total tau removed from n"
+      "brain infarct head trauma or anoxia raises total tau"
     ]
   },
   "mcq-df621afa3901e0520fadaaf0": {
@@ -4167,7 +4175,7 @@
     "study-target": [
       "articles",
       "full",
-      "red flags requiring ent referral"
+      "red flags requiring ent"
     ]
   },
   "mcq-e02dc3465b3c555272329b04": {
@@ -4181,7 +4189,7 @@
     "study-target": [
       "articles",
       "full",
-      "for distressing behavior identify triggers and help the caregiver adapt activities first"
+      "care mapping watch the patient during care note what brings distress"
     ]
   },
   "mcq-e138ae4c54e9bc2b8f8c2a9d": {
@@ -4223,7 +4231,7 @@
     "study-target": [
       "articles",
       "full",
-      "evaluation separates four components that can overlap the incoming speech"
+      "speech lost in a quiet room with a high ceiling"
     ]
   },
   "mcq-e2a9158c86980c885a07c5d2": {
@@ -4237,7 +4245,7 @@
     "study-target": [
       "articles",
       "full",
-      "current goals when safe"
+      "at least 50 of the time at 70 180 mg dl"
     ]
   },
   "mcq-e3641c7ad953ca3a3d403746": {
@@ -4293,7 +4301,7 @@
     "study-target": [
       "63s",
       "full",
-      "visual hallucinations fluctuations rapid eye movement rem"
+      "acting out dreams rem sleep behavior disorder rbd occurs in"
     ]
   },
   "mcq-e5e171a0f9f64094a50ab544": {
@@ -4319,14 +4327,14 @@
     "study-target": [
       "articles",
       "full",
-      "stage c intermediate"
+      "medial temporal lobe may be spared the neocortex still sets"
     ]
   },
   "mcq-e7a9b86ecadd6d67e6f524b1": {
     "study-target": [
       "65s",
       "full",
-      "consider it early in severe or psychotic"
+      "it is safe with few side effects"
     ]
   },
   "mcq-e912594a9fb26110b2414061": {
@@ -4347,7 +4355,7 @@
     "study-target": [
       "articles",
       "full",
-      "once daily basal insulin can be a manageable option"
+      "give only morning basal insulin 70 of the total dose"
     ]
   },
   "mcq-e9da5f70fa5cc83eb35a5aa6": {
@@ -4424,7 +4432,7 @@
     "study-target": [
       "articles",
       "full",
-      "amyloid related imaging abnormalities include edema bleeding and superficial siderosis"
+      "suspend until symptoms resolve and mri is stable even if spots remain"
     ]
   },
   "mcq-eed40e276ad22b382dff9e64": {
@@ -4445,7 +4453,7 @@
     "study-target": [
       "77s",
       "full",
-      "a score of 4 carries a 4 0"
+      "a woman of 73 with diabetes and high blood pressure has 4 points"
     ]
   },
   "mcq-ef936370cfaff291fc708907": {
@@ -4459,7 +4467,7 @@
     "study-target": [
       "65s",
       "full",
-      "cap 60 yr doses citalopram 20 mg"
+      "escitalopram goes from 5 to 10 mg"
     ]
   },
   "mcq-f10a2bec4877e1920aecd0b6": {
@@ -4543,7 +4551,7 @@
     "study-target": [
       "articles",
       "full",
-      "avoid routine diagnostic testing in cognitively normal people outside research"
+      "when a healthy person buys a test that was validated"
     ]
   },
   "mcq-f497746ab10973941525d839": {
@@ -7581,7 +7589,7 @@
     "study-target": [
       "77s",
       "full",
-      "avoid routine single chamber ventricular pacing vvi"
+      "otherwise it brings more af and the pacemaker syndrome"
     ]
   },
   "mcq-1a9d746c85f2f6e522c167b7": {
@@ -7833,7 +7841,7 @@
     "study-target": [
       "49s",
       "full",
-      "estimates mass at the bedside from electrical conductivity"
+      "bia works at the bedside"
     ]
   },
   "mcq-9cfb182152a9ee9ee850f670": {
@@ -7847,7 +7855,7 @@
     "study-target": [
       "53s",
       "full",
-      "when recovery lags behind this sequence investigate reversible barriers promptly"
+      "when recovery lags behind this sequence look for what may"
     ]
   },
   "mcq-a4b242f199e009217750d17d": {
@@ -7875,7 +7883,7 @@
     "study-target": [
       "53s",
       "full",
-      "even transient depressive symptoms worsen overall recovery"
+      "suspect depression and not delirium when he drops therapy"
     ]
   },
   "mcq-c8af447766a21054560e3817": {
@@ -7889,7 +7897,7 @@
     "study-target": [
       "51s",
       "full",
-      "blocks sclerostin to increase formation and curb resorption"
+      "it builds bone and also slows its loss"
     ]
   },
   "mcq-d9cd6b686d35b5d23bcfc8e9": {
@@ -8022,7 +8030,7 @@
     "study-target": [
       "51s",
       "full",
-      "that fracture alone can mandate drug therapy regardless of bone density"
+      "a drug at once she needs no scan first"
     ]
   },
   "mcq-3457a58116e6e12cbdc0331b": {
@@ -8113,14 +8121,14 @@
     "study-target": [
       "49s",
       "full",
-      "gait speed and the short physical performance battery sppb test performance"
+      "sppb of 8 or less gait of 0 8 m s or slower"
     ]
   },
   "mcq-67088690f11bae0070a29f5f": {
     "study-target": [
       "53s",
       "full",
-      "start a proactive bowel regimen for narcotic constipation"
+      "a regular laxative not one on request"
     ]
   },
   "mcq-6b1bfeb62a3892d683f3a5d8": {
@@ -8225,7 +8233,7 @@
     "study-target": [
       "51s",
       "full",
-      "obtain a bone scan or magnetic resonance imaging mri if findings remain unclear"
+      "pain in the thigh or groin mostly after more than 5 years"
     ]
   },
   "mcq-b329b8c24e70b99a5e3193bf": {
@@ -8246,7 +8254,7 @@
     "study-target": [
       "63s",
       "full",
-      "both share early severe autonomic failure"
+      "orthostatic hypotension urinary incontinence or retention erectile dysfunction constipation"
     ]
   },
   "mcq-c4d648b922b878081003fed6": {
@@ -8295,7 +8303,7 @@
     "study-target": [
       "53s",
       "full",
-      "congestive heart failure chf which often worsen after discharge"
+      "heart failure this sound is highly specific in old age"
     ]
   },
   "mcq-ed2896ec96f921a89a3f02dd": {
@@ -8393,7 +8401,7 @@
     "study-target": [
       "42s",
       "full",
-      "universal ceiling 0 7"
+      "universal ceiling of about 0 7 review advance care planning"
     ]
   },
   "mcq-57d364e0820b25ee86c9c306": {
@@ -8533,7 +8541,7 @@
     "study-target": [
       "53s",
       "full",
-      "multidisciplinary fall risk assessment with targeted interventions reduces falls"
+      "multidisciplinary fall risk assessment with targeted interventions can reduce falls"
     ]
   },
   "mcq-b0cb681ac3ecf1a4a1f45d76": {
@@ -8568,7 +8576,7 @@
     "study-target": [
       "63s",
       "full",
-      "early backward falls vertical downgaze palsy"
+      "failing to look down is more specific than up"
     ]
   },
   "mcq-bcf27ca7410b351944da698f": {
@@ -8715,7 +8723,7 @@
     "study-target": [
       "63s",
       "full",
-      "the exception is logopenic aphasia that biomarkers prove"
+      "test for alzheimer biomarkers if positive a cholinesterase inhibitor"
     ]
   },
   "mcq-2cf222f861a418e2598df22f": {
@@ -8736,7 +8744,7 @@
     "study-target": [
       "51s",
       "full",
-      "high risk patients may benefit from treatment beyond 5 years"
+      "or lower or a fresh fracture go on up to 10 years with tablets"
     ]
   },
   "mcq-37f272592e5f5e3ecf5d567d": {
@@ -8806,14 +8814,14 @@
     "study-target": [
       "53s",
       "full",
-      "displaced femoral neck fractures disrupt them causing high rates of nonunion and avascular necrosis"
+      "osteonecrosis after a fixed femoral neck fracture"
     ]
   },
   "mcq-6dce0a323206853cad760389": {
     "study-target": [
       "51s",
       "full",
-      "denosumab can cause severe hypocalcemia check intact"
+      "measure pth calcium and 25 oh d first"
     ]
   },
   "mcq-6e39609830c55795461c7278": {
@@ -8848,7 +8856,7 @@
     "study-target": [
       "53s",
       "full",
-      "standard protocols allow immediate weight bearing as tolerated"
+      "these repairs allow immediate weight bearing as tolerated"
     ]
   },
   "mcq-95d90103995305ae519c4834": {
@@ -9065,7 +9073,7 @@
     "study-target": [
       "88s",
       "full",
-      "monitor concomitant nonsteroidal anti inflammatory drugs"
+      "an nsaid slows methotrexate clearance so the same dose"
     ]
   },
   "mcq-9a5521c0b305a823a1c95ef5": {
@@ -9149,14 +9157,14 @@
     "study-target": [
       "57s",
       "full",
-      "because real world executive functions stay intact"
+      "bills or multistep errands fail dysexecutive syndrome"
     ]
   },
   "mcq-153d22f77559f1a9972b4330": {
     "study-target": [
       "77s",
       "full",
-      "risk targets control blood pressure diabetes alcohol and obstructive sleep apnea"
+      "treat what feeds it blood pressure diabetes alcohol and sleep apnea"
     ]
   },
   "mcq-19a7130cc9580f1811e77ce5": {
@@ -9303,7 +9311,7 @@
     "study-target": [
       "65s",
       "full",
-      "start low and titrate over several visits"
+      "fewer side effects more personal attention better adherence"
     ]
   },
   "mcq-a55f0eda8da762142a2f7708": {
@@ -10359,7 +10367,7 @@
     "study-target": [
       "articles",
       "full",
-      "finger extension and shoulder abduction on day 2 predicted a 98 chance of at least some dexterity at 6 months"
+      "if both move even slightly 98 have some dexterity"
     ]
   },
   "mcq-1f3d575732789f07238370da": {
@@ -10387,7 +10395,7 @@
     "study-target": [
       "articles",
       "full",
-      "trunk restraint during supervised reaching practice"
+      "trunk restraint during reaching practice reduces leaning forward"
     ]
   },
   "mcq-282773ae37a35e73746c4224": {
@@ -10464,7 +10472,7 @@
     "study-target": [
       "articles",
       "full",
-      "assess cognition when longer sleep accompanies new trouble managing daily tasks"
+      "do not cut long sleep to prevent dementia"
     ]
   },
   "mcq-37d1f2edd35d2d25f28ba507": {
@@ -10534,7 +10542,7 @@
     "study-target": [
       "articles",
       "full",
-      "consider electroconvulsive therapy if emergency drugs fail"
+      "if they fail or harm electroconvulsive therapy evidence case series"
     ]
   },
   "mcq-5694c38fb949496efb4aa5f4": {
@@ -10548,7 +10556,7 @@
     "study-target": [
       "articles",
       "full",
-      "hemorrhagic stroke tend to start with lower functional scores but gain more"
+      "hemorrhagic against ischemic stroke in rehabilitation start lower"
     ]
   },
   "mcq-5cf5361dc6aaba24f36d89c5": {
@@ -10569,7 +10577,7 @@
     "study-target": [
       "articles",
       "full",
-      "if antipsychotics fail discuss prazosin"
+      "carbamazepine or gabapentin prazosin is the alternative"
     ]
   },
   "mcq-65e0853a12fc85d69cdf9915": {
@@ -10583,7 +10591,7 @@
     "study-target": [
       "articles",
       "full",
-      "resume the previous regimen if it controlled glucose and is still safe"
+      "resume the earlier regimen if admission made it more complex"
     ]
   },
   "mcq-6e416f49b0bc632f7678c3ea": {
@@ -10660,7 +10668,7 @@
     "study-target": [
       "articles",
       "full",
-      "pneumonia with a goal of full life support including ventilation start antibiotics in the nursing home when safe"
+      "for pneumonia antibiotics there first transfer if he deteriorates"
     ]
   },
   "mcq-8b0b41ba8889f806cc828038": {
@@ -10681,7 +10689,7 @@
     "study-target": [
       "articles",
       "full",
-      "constructional apraxia disrupts spatial arrangement"
+      "constructional apraxia parts do not form a picture"
     ]
   },
   "mcq-9e16902fd3cc4b10ab872329": {
@@ -10737,7 +10745,7 @@
     "study-target": [
       "articles",
       "full",
-      "best daily function by 12 5 weeks"
+      "best daily function 95 of survivors within 12 5 weeks"
     ]
   },
   "mcq-b23d2a07dc43b186a4325a68": {
@@ -10751,7 +10759,7 @@
     "study-target": [
       "articles",
       "full",
-      "tactile extinction appears when the patient feels touch on either side alone but misses the affected side when both are touched together"
+      "he feels touch on either side alone but misses"
     ]
   },
   "mcq-b86f079ee3d8171ba49a9a0f": {
@@ -10772,7 +10780,7 @@
     "study-target": [
       "articles",
       "full",
-      "one site under 5 cm is mild on mri without symptoms dosing may continue repeat mri in 1 to 2 months"
+      "edema at one site under 5 cm no symptoms"
     ]
   },
   "mcq-bc09123f810a458fdf6bce2a": {
@@ -10793,14 +10801,14 @@
     "study-target": [
       "articles",
       "full",
-      "a score below 45 suggests impaired balance or fall risk"
+      "berg balance scale below 45 of 56 suggests impaired balance"
     ]
   },
   "mcq-c27e7a31e944deedbcd0750e": {
     "study-target": [
       "articles",
       "full",
-      "pneumonia with a goal of full life support including ventilation start antibiotics in the nursing home when safe"
+      "for pneumonia antibiotics there first transfer if he deteriorates"
     ]
   },
   "mcq-c3e8ce5ce669f0bc8e008946": {
@@ -10814,7 +10822,7 @@
     "study-target": [
       "articles",
       "full",
-      "train both legs against resistance"
+      "resistance training of both legs not the better leg alone"
     ]
   },
   "mcq-c7b12ce5bf56c825b3907ffb": {
@@ -10863,7 +10871,7 @@
     "study-target": [
       "articles",
       "full",
-      "consider an atypical antipsychotic such as olanzapine"
+      "an atypical antipsychotic such as olanzapine risperidone aripiprazole or brexpiprazole"
     ]
   },
   "mcq-e0ce5bb1476d0756e84c5f83": {
@@ -10891,7 +10899,7 @@
     "study-target": [
       "articles",
       "full",
-      "better conversation and social participation can justify continuing cognitive stimulation"
+      "cognitive stimulation improves communication and social interaction"
     ]
   },
   "mcq-ea8f5269c97d6b96aeee7a74": {
@@ -10912,7 +10920,7 @@
     "study-target": [
       "articles",
       "full",
-      "hospital transfer for a painful hip fracture"
+      "transfer rarely as for hip fracture or unavailable palliative care"
     ]
   },
   "mcq-ede243a9ac371de617feac44": {
@@ -10975,7 +10983,7 @@
     "study-target": [
       "49s",
       "full",
-      "improved mobility first followed by domestic tasks"
+      "is to move better then to manage at home"
     ]
   },
   "mcq-2ce24811e139fa79fc07e5b8": {
@@ -11115,7 +11123,7 @@
     "study-target": [
       "63s",
       "full",
-      "repetitive or compulsive behavior hyperorality"
+      "bvftd requires 3 of 6 features the first five early"
     ]
   },
   "mcq-00a04588bead99d2debe4a86": {
@@ -11143,14 +11151,14 @@
     "study-target": [
       "77s",
       "full",
-      "bradycardia from an essential drug"
+      "if he cannot live without the drug he gets the pacemaker"
     ]
   },
   "mcq-0f36a5a2c1f30c2502074463": {
     "study-target": [
       "57s",
       "full",
-      "sustained attention stays stable once reaction time"
+      "he clearly cannot stay with one task vigilance"
     ]
   },
   "mcq-1eff23df984fabb21e2a1e36": {
@@ -11185,7 +11193,7 @@
     "study-target": [
       "49s",
       "full",
-      "low physical performance grades severity"
+      "sppb of 8 or less gait of 0 8 m s or slower"
     ]
   },
   "mcq-3b7d14ac82ee6f768e65eb80": {
@@ -11262,7 +11270,7 @@
     "study-target": [
       "59s",
       "full",
-      "the chapter allows memantine as the initial agent"
+      "memantine may be the first drug when gastrointestinal effects or bradycardia"
     ]
   },
   "mcq-9cf893d7697e83365cb95931": {
@@ -11332,7 +11340,7 @@
     "study-target": [
       "51s",
       "full",
-      "follow osteopenia for further bone loss"
+      "follow the bone loss with exercise and without a drug"
     ]
   },
   "mcq-e7b6216d6e19d3db870dc833": {
@@ -11353,7 +11361,7 @@
     "study-target": [
       "65s",
       "full",
-      "minor depression watch and give supportive counseling"
+      "none has shown a benefit offer support guided self help"
     ]
   },
   "mcq-ee14c2f3ea08767bd504318c": {
@@ -11381,14 +11389,14 @@
     "study-target": [
       "42s",
       "full",
-      "dependent the patient was at baseline"
+      "at baseline in acute illness 2 weeks before it"
     ]
   },
   "mcq-0689d2ccd8efb6a3add776e0": {
     "study-target": [
       "57s",
       "full",
-      "early speed late visuospatial language"
+      "early stage speed and"
     ]
   },
   "mcq-1ef8d0b36f84ead111f8b161": {
@@ -11402,7 +11410,7 @@
     "study-target": [
       "63s",
       "full",
-      "als is a hexanucleotide repeat in c9orf72"
+      "c9orf72 a hexanucleotide repeat is the major familial cause of"
     ]
   },
   "mcq-476829026c423ba8077e589d": {
@@ -11871,7 +11879,7 @@
     "study-target": [
       "51s",
       "full",
-      "bioavailable testosterone and prolactin"
+      "bioavailable testosterone prolactin"
     ]
   },
   "mcq-7042dfc087b90de510b5baee": {
@@ -11948,7 +11956,7 @@
     "study-target": [
       "57s",
       "full",
-      "rapid forgetting from failed storage of new information"
+      "recognition fails regularly only in ad and wernicke korsakoff syndrome"
     ]
   },
   "mcq-ce705429ab436fbc8829206e": {
@@ -12172,7 +12180,7 @@
     "study-target": [
       "77s",
       "full",
-      "always exclude reversible triggers before pacing"
+      "first take away the cause a drug ischemia a disturbed potassium"
     ]
   },
   "mcq-bdc70f6f36da28ebbe06ec78": {
@@ -12214,7 +12222,7 @@
     "study-target": [
       "51s",
       "full",
-      "senile osteoporosis affects both sexes"
+      "too few osteoblasts are left turnover is slow"
     ]
   },
   "mcq-fb2e6ab4bc516c4e52c1001d": {
@@ -12228,7 +12236,7 @@
     "study-target": [
       "51s",
       "full",
-      "start bone protection when initiating chronic steroids"
+      "protect the bone from the first day a bisphosphonate"
     ]
   },
   "mcq-005ee8f87adc36c891e43a8b": {
@@ -12410,7 +12418,7 @@
     "study-target": [
       "51s",
       "full",
-      "it also suits patients who still fracture or lose"
+      "also when she still breaks or loses bone after 2 years of a bisphosphonate"
     ]
   },
   "mcq-aea8e8560da00e1606d6e0b1": {
@@ -12445,7 +12453,7 @@
     "study-target": [
       "98s",
       "full",
-      "in healthy aging without autoimmunity tsh rises gradually"
+      "high tsh low free t4"
     ]
   },
   "mcq-e8fbf59e92a0a0a40cd5bae1": {
@@ -12508,7 +12516,7 @@
     "study-target": [
       "63s",
       "full",
-      "and post traumatic amnesia 24 h"
+      "post traumatic amnesia under 24 hours"
     ]
   },
   "mcq-20ad1e3d0b5659914646203e": {
@@ -12522,7 +12530,7 @@
     "study-target": [
       "42s",
       "full",
-      "most of these moves are for the worse"
+      "a return from frail to not frail is very rare"
     ]
   },
   "mcq-34e6d798a68009fec4b4d5f8": {
@@ -12543,7 +12551,7 @@
     "study-target": [
       "77s",
       "full",
-      "is the leading pacing indication in older adults"
+      "sinus node disease is the most common reason for a pacemaker"
     ]
   },
   "mcq-528bcc9401b7da148470b0ec": {
@@ -12697,7 +12705,7 @@
     "study-target": [
       "63s",
       "full",
-      "left right anterior temporal atrophy usually tdp 43"
+      "tdp 43 often semantic aphasia some bvftd als"
     ]
   },
   "mcq-f875adb95b1e6ca850b6426b": {
@@ -12767,7 +12775,7 @@
     "study-target": [
       "63s",
       "full",
-      "rivastigmine or donepezil and avoid anticholinergics"
+      "avoid anticholinergics including many over the counter cold remedies"
     ]
   },
   "mcq-43761011f77f560c94410e12": {
@@ -12788,7 +12796,7 @@
     "study-target": [
       "49s",
       "full",
-      "in healthy older adults"
+      "normal food first with a dietitian"
     ]
   },
   "mcq-574121c3342f4b71645e55b3": {
@@ -12879,7 +12887,7 @@
     "study-target": [
       "65s",
       "full",
-      "late life ego integrity wisdom"
+      "later life sets ego integrity against despair wisdom"
     ]
   },
   "mcq-dd3161132f04586c684ae231": {
@@ -12970,7 +12978,7 @@
     "study-target": [
       "49s",
       "full",
-      "allow nearly 3 months for objective gain"
+      "allow close to 3 months before you judge the result"
     ]
   },
   "mcq-421adf780ad350977cfd36db": {
@@ -12998,7 +13006,7 @@
     "study-target": [
       "98s",
       "full",
-      "low risk disease targets the lower half"
+      "low risk disease tsh in the lower half of the"
     ]
   },
   "mcq-86b4aab3131f75e1e2a4cdd4": {
@@ -13054,7 +13062,7 @@
     "study-target": [
       "57s",
       "full",
-      "age related word finding pauses improve markedly with cues"
+      "teach him to group items by category it narrows the age gap in recall"
     ]
   },
   "mcq-d61e6fe1c1bc600517cf3e1b": {
@@ -13201,7 +13209,7 @@
     "study-target": [
       "51s",
       "full",
-      "plus rare jaw osteonecrosis or atypical femoral fracture"
+      "a dead jaw is a possible harm of denosumab too"
     ]
   },
   "mcq-5a3f7ae1a23329873b4b243a": {
@@ -13341,7 +13349,7 @@
     "study-target": [
       "77s",
       "full",
-      "total av dissociation with independent atrial and ventricular rates"
+      "p waves and qrs each regular but not related"
     ]
   },
   "mcq-bcbe84b9e53edf0334e59617": {
@@ -13369,7 +13377,7 @@
     "study-target": [
       "77s",
       "full",
-      "for people over 80 the exam accepted a prevalence"
+      "about 10 of people over 80"
     ]
   },
   "mcq-d1c3b66dd4f9220043887b20": {
@@ -13460,7 +13468,7 @@
     "study-target": [
       "51s",
       "full",
-      "even a painless vertebral fracture raises the risk of"
+      "an earlier vertebral fracture is a risk factor for the next one"
     ]
   },
   "mcq-fd62ae6e9175c023e5245b39": {
@@ -13502,7 +13510,7 @@
     "study-target": [
       "51s",
       "full",
-      "needs teriparatide"
+      "do not change directly because the hip loses bone"
     ]
   },
   "mcq-0cf0ad381210e9006e4db6ab": {
@@ -13551,7 +13559,7 @@
     "study-target": [
       "77s",
       "full",
-      "hold warfarin for an inr"
+      "hold it at an inr of 3 5 to 10"
     ]
   },
   "mcq-172f48e565d2d7dd659ad27d": {
@@ -13628,7 +13636,7 @@
     "study-target": [
       "77s",
       "full",
-      "withhold sotalol and check potassium"
+      "stop it and check potassium at once"
     ]
   },
   "mcq-2366bdbedb1f213792952392": {
@@ -13768,7 +13776,7 @@
     "study-target": [
       "51s",
       "full",
-      "image the spine when height loss reaches 4 cm"
+      "from 4 cm of height loss take a picture of the spine"
     ]
   },
   "mcq-3d6902bee353e4f5255bdc9f": {
@@ -13789,7 +13797,7 @@
     "study-target": [
       "51s",
       "full",
-      "urine calcium over 300 mg in 24 hours"
+      "more than 300 mg of calcium in the urine of 24 hours"
     ]
   },
   "mcq-3feac1973af52539c898abb3": {
@@ -13845,7 +13853,7 @@
     "study-target": [
       "77s",
       "full",
-      "rapid atrial fibrillation causes shock"
+      "shock or lung edema from fast af"
     ]
   },
   "mcq-490de1f41671bd445e88c899": {
@@ -13866,7 +13874,7 @@
     "study-target": [
       "77s",
       "full",
-      "vagal maneuvers adenosine iv beta blocker"
+      "vagal maneuver then adenosine then a beta blocker"
     ]
   },
   "mcq-4bb5f890cf3c57ccf346b0d8": {
@@ -13880,14 +13888,14 @@
     "study-target": [
       "77s",
       "full",
-      "early p wave followed by a ventricular complex"
+      "an early p wave with its own qrs"
     ]
   },
   "mcq-5316c5d3bae989b166a7a544": {
     "study-target": [
       "77s",
       "full",
-      "progressive pr prolongation before one dropped beat"
+      "the pr grows then one beat drops"
     ]
   },
   "mcq-53e2057fa8e20833f278d093": {
@@ -13915,7 +13923,7 @@
     "study-target": [
       "77s",
       "full",
-      "prolonged aptt without measurable anti xa activity"
+      "a long aptt without anti xa activity means dabigatran"
     ]
   },
   "mcq-54b48315082be5b5e8963dba": {
@@ -14083,7 +14091,7 @@
     "study-target": [
       "77s",
       "full",
-      "av block that worsens with exercise"
+      "a block that gets worse on exercise"
     ]
   },
   "mcq-7815813d045f3e5ad7fd7634": {
@@ -14160,7 +14168,7 @@
     "study-target": [
       "77s",
       "full",
-      "same laboratory for inr monitoring"
+      "measure the inr in the same laboratory"
     ]
   },
   "mcq-89b5b07103ba5e1261e21dac": {
@@ -14188,7 +14196,7 @@
     "study-target": [
       "77s",
       "full",
-      "dropped beat with constant pr before and after"
+      "the pr stays the same then one beat drops"
     ]
   },
   "mcq-94af15f428053ea61c8cc647": {
@@ -14489,7 +14497,7 @@
     "study-target": [
       "51s",
       "full",
-      "after a wrist fracture"
+      "now scan first give a drug when the density is low"
     ]
   },
   "mcq-cf1347b064f3836148429090": {
@@ -14552,7 +14560,7 @@
     "study-target": [
       "51s",
       "full",
-      "when stopping denosumab"
+      "repeat it after 3 months when the turnover markers stay high"
     ]
   },
   "mcq-df9b9e34e5430cadd79fa429": {
@@ -14629,7 +14637,7 @@
     "study-target": [
       "77s",
       "full",
-      "intravenous magnesium sulfate 1 to 2 g"
+      "magnesium 1 to 2 g into a vein"
     ]
   },
   "mcq-f6207d68539193ecb96cea35": {
@@ -14776,7 +14784,7 @@
     "study-target": [
       "57s",
       "full",
-      "sustained attention vigilance primary span"
+      "he clearly cannot stay with one task"
     ]
   },
   "mcq-b1ccf1a62d92466fde968093": {
@@ -14832,7 +14840,7 @@
     "study-target": [
       "65s",
       "full",
-      "and a tca over several months"
+      "2 to 4 weeks and tricyclics over several months"
     ]
   },
   "mcq-f63ee6f470a294e257ad3c07": {
@@ -14860,7 +14868,7 @@
     "study-target": [
       "77s",
       "full",
-      "20 mg daily 15 mg if crcl"
+      "20 mg a day 15 mg at a clearance of 15 to 49"
     ]
   },
   "mcq-1976c84dd1a3af6620ef7128": {
@@ -15105,7 +15113,7 @@
     "study-target": [
       "77s",
       "full",
-      "avoid rivaroxaban in child pugh class b cirrhosis"
+      "not below 15 ml min and not in moderate or severe cirrhosis child pugh b or c"
     ]
   },
   "mcq-840fa471ba44c3c4c8a1d0a5": {
@@ -15140,14 +15148,14 @@
     "study-target": [
       "49s",
       "full",
-      "handgrip measures strength dxa and bioelectrical"
+      "then measure his grip"
     ]
   },
   "mcq-a9e3bdc94d9872a12003666c": {
     "study-target": [
       "77s",
       "full",
-      "iv ibutilide or procainamide"
+      "ibutilide or procainamide into a vein"
     ]
   },
   "mcq-c914a5992a307ac5275ded42": {
@@ -15175,7 +15183,7 @@
     "study-target": [
       "49s",
       "full",
-      "a timed protein boost immediately after exercise"
+      "right after exercise seems best"
     ]
   },
   "mcq-fb0f26276f380f11afc951c9": {
@@ -15315,7 +15323,7 @@
     "study-target": [
       "77s",
       "full",
-      "valvular af means strictly moderate to severe mitral stenosis"
+      "with moderate or severe mitral stenosis or a mechanical valve he gets warfarin"
     ]
   },
   "mcq-8e2d985df28ce6189893f062": {
@@ -15329,7 +15337,7 @@
     "study-target": [
       "77s",
       "full",
-      "pace symptomatic irreversible snd"
+      "a fast atrial rhythm stops then a long pause without p waves"
     ]
   },
   "mcq-ae86b347f3e0b410ccbd4ae6": {
@@ -15392,7 +15400,7 @@
     "study-target": [
       "77s",
       "full",
-      "digoxin is less effective not a first line drug"
+      "the second choice and weaker"
     ]
   },
   "mcq-f7cc05d441b8d1735d351b99": {
@@ -15434,7 +15442,7 @@
     "study-target": [
       "77s",
       "full",
-      "pace symptomatic irreversible snd"
+      "a fast atrial rhythm stops then a long pause without p waves"
     ]
   },
   "pq-04cd5c748cc79864": {
@@ -15469,7 +15477,7 @@
     "study-target": [
       "77s",
       "full",
-      "pace symptomatic irreversible snd"
+      "a fast atrial rhythm stops then a long pause without p waves"
     ]
   },
   "pq-10cd2697079498c4": {
@@ -15511,7 +15519,7 @@
     "study-target": [
       "98s",
       "full",
-      "draw cortisol then start iv hydrocortisone before or with thyroid hormone"
+      "draw cortisol then give iv hydrocortisone first before any thyroid hormone"
     ]
   },
   "pq-16abb55cbfc1b78c": {
@@ -15553,7 +15561,7 @@
     "study-target": [
       "63s",
       "full",
-      "possible bvftd requires 3 of 6 early features"
+      "frontotemporal dementia bvftd begins with a change in personality"
     ]
   },
   "pq-1c17200921cc8b7b": {
@@ -15609,7 +15617,7 @@
     "study-target": [
       "77s",
       "full",
-      "pace symptomatic acquired mobitz type ii"
+      "the pr stays the same then one beat drops"
     ]
   },
   "pq-23abe77085e0962a": {
@@ -15721,7 +15729,7 @@
     "study-target": [
       "51s",
       "full",
-      "zoledronic acid 5 mg iv yearly"
+      "5 mg into a vein once a year"
     ]
   },
   "pq-31d932fb17fbb5e1": {
@@ -15735,7 +15743,7 @@
     "study-target": [
       "51s",
       "full",
-      "anabolic agents build new bone"
+      "a bone builder first teriparatide or romosozumab"
     ]
   },
   "pq-36a81e9d25c8bd00": {
@@ -15952,7 +15960,7 @@
     "study-target": [
       "63s",
       "full",
-      "possible bvftd requires 3 of 6 early features"
+      "bvftd requires 3 of 6 features the first five early"
     ]
   },
   "pq-534c7f882799b480": {
@@ -16043,7 +16051,7 @@
     "study-target": [
       "51s",
       "full",
-      "rankl binds rank on osteoclasts to drive bone resorption"
+      "rankl switches it on and osteoprotegerin catches rankl"
     ]
   },
   "pq-5f3d6b389a80d972": {
@@ -16442,7 +16450,7 @@
     "study-target": [
       "63s",
       "full",
-      "management selective serotonin reuptake inhibitors ssris may"
+      "ssris may ease the behavior including carbohydrate craving and compulsions"
     ]
   },
   "pq-a0f98862a27091bf": {
@@ -16512,7 +16520,7 @@
     "study-target": [
       "63s",
       "full",
-      "dementia with lewy bodies dlb is a progressive dementia"
+      "dementia with lewy bodies dlb attention visuospatial skills and executive function often suffer early"
     ]
   },
   "pq-b05fdd2ec4f46493": {
@@ -16575,14 +16583,14 @@
     "study-target": [
       "77s",
       "full",
-      "moderate to severe mitral stenosis ms or a mechanical heart valve"
+      "with moderate or severe mitral stenosis or a mechanical valve he gets warfarin"
     ]
   },
   "pq-b80336d2525441e3": {
     "study-target": [
       "51s",
       "full",
-      "this monoclonal antibody to rankl blocks osteoclast formation"
+      "denosumab is an antibody against rankl and does not stay in the bone"
     ]
   },
   "pq-b868916bb9b6ebf6": {
@@ -16680,7 +16688,7 @@
     "study-target": [
       "77s",
       "full",
-      "always exclude reversible triggers before pacing"
+      "first take away the cause a drug ischemia a disturbed potassium"
     ]
   },
   "pq-c95cc995ea9eab78": {
@@ -16771,7 +16779,7 @@
     "study-target": [
       "77s",
       "full",
-      "2 in men or 3 in women"
+      "give an anticoagulant from 2 points in a man and 3 in a woman"
     ]
   },
   "pq-d64f8cc47ddcb050": {
@@ -17009,7 +17017,7 @@
     "study-target": [
       "77s",
       "full",
-      "avoid starting warfarin in nvaf when doacs are feasible"
+      "a doac before warfarin because it bleeds less into the brain"
     ]
   },
   "pq-ee4b40f9157c83db": {
@@ -17135,14 +17143,14 @@
     "study-target": [
       "77s",
       "full",
-      "crt pacemaker leads in right atrium right ventricle and coronary sinus"
+      "on the x ray it has three leads right atrium right ventricle and coronary sinus"
     ]
   },
   "mcq-3eee29037488dc9ec1efe54d": {
     "study-target": [
       "63s",
       "full",
-      "in frontotemporal lobar degeneration ftld the frontal and anterior temporal lobes shrink"
+      "frontal and anterior temporal lobes shrunken on mri often unevenly"
     ]
   },
   "mcq-84661c272973f1cbb829d1a1": {
@@ -18788,7 +18796,7 @@
     "study-target": [
       "59s",
       "full",
-      "if strongly indicated never crush it"
+      "if strongly indicated never split crush or chew it"
     ]
   },
   "mcq-1e32c92dceceb1b07220f0cc": {
@@ -18802,7 +18810,7 @@
     "study-target": [
       "59s",
       "full",
-      "the chapter allows memantine as the initial agent"
+      "memantine may be the first drug when gastrointestinal effects or bradycardia"
     ]
   },
   "mcq-c49e46d5b6c9a9f16a4c3b25": {
@@ -20427,6 +20435,699 @@
       "H18s",
       "full",
       "acute phase of radicular pain from a herniated disk"
+    ]
+  },
+  "mcq-2bf17228f99344b4887b156b": {
+    "study-target": [
+      "articles",
+      "full",
+      "in some patients neglect after a right middle cerebral artery"
+    ]
+  },
+  "mcq-56a18f5157de81e337b3769d": {
+    "study-target": [
+      "articles",
+      "full",
+      "fasting 100 180 mg dl hba1c below 8 5 in advanced dementia"
+    ]
+  },
+  "mcq-7df358e819f02b4a8d3dd0d7": {
+    "study-target": [
+      "articles",
+      "full",
+      "long acting insulin titrated until symptoms improve"
+    ]
+  },
+  "mcq-0763892c4fe5cc16609cece1": {
+    "study-target": [
+      "articles",
+      "full",
+      "tube feeding sometimes requires physical or chemical restraint"
+    ]
+  },
+  "mcq-672a2233d40478f8ffec6636": {
+    "study-target": [
+      "42s",
+      "full",
+      "pneumonia delirium urinary tract infection a long stay"
+    ]
+  },
+  "mcq-709d9ab5d0c401eb1452d6ac": {
+    "study-target": [
+      "42s",
+      "full",
+      "more admissions and deaths in the frail"
+    ]
+  },
+  "mcq-04ea2ac93db30b1025979f93": {
+    "study-target": [
+      "42s",
+      "full",
+      "sits most of the day"
+    ]
+  },
+  "mcq-7269ecbc837c5195db734120": {
+    "study-target": [
+      "42s",
+      "full",
+      "age falls fear of falling unsteady gait"
+    ]
+  },
+  "mcq-d50163430af0b0650aca37fe": {
+    "study-target": [
+      "42s",
+      "full",
+      "cognitive frailty is physical frailty with mild cognitive impairment"
+    ]
+  },
+  "mcq-441ff6c6aea9f3c3b5d0348a": {
+    "study-target": [
+      "42s",
+      "full",
+      "low bmi alone bmi only sets the grip cutoff"
+    ]
+  },
+  "mcq-7444d692ff82667f2d542ca2": {
+    "study-target": [
+      "42s",
+      "full",
+      "scores 5 criteria 3 or more is frail"
+    ]
+  },
+  "mcq-2f9b0a4a271f750ea9bfb769": {
+    "study-target": [
+      "42s",
+      "full",
+      "a patient confined to a wheelchair is level 7"
+    ]
+  },
+  "mcq-427dd5d1617e80e5e1500067": {
+    "study-target": [
+      "42s",
+      "full",
+      "frailty index can be scored after a comprehensive geriatric assessment"
+    ]
+  },
+  "mcq-5243aa556e0d2320e60b280e": {
+    "study-target": [
+      "42s",
+      "full",
+      "the score needs a grip meter and a timed walk"
+    ]
+  },
+  "mcq-c248e85aeb9a0ac89190125f": {
+    "study-target": [
+      "42s",
+      "full",
+      "falls as frailty develops it may be higher at first"
+    ]
+  },
+  "mcq-0e6d84b15f6cc59dec2289b4": {
+    "study-target": [
+      "42s",
+      "full",
+      "scores 5 criteria 3 or more is frail"
+    ]
+  },
+  "mcq-e1593b4c91f0875d66348128": {
+    "study-target": [
+      "42s",
+      "full",
+      "no very frail tier and weight loss is not required"
+    ]
+  },
+  "mcq-bbf366bf4045abbb79de704d": {
+    "study-target": [
+      "42s",
+      "full",
+      "frailty predicts falls disability hospital admission and death independently"
+    ]
+  },
+  "mcq-05456f388b60d0b72b35923e": {
+    "study-target": [
+      "65s",
+      "full",
+      "avoid ssris venlafaxine and mirtazapine"
+    ]
+  },
+  "mcq-6592a4a2447a4a4222a125e5": {
+    "study-target": [
+      "65s",
+      "full",
+      "have depression strongly tied to pain ask about both"
+    ]
+  },
+  "mcq-c58814aafe2a948f65c12bd7": {
+    "study-target": [
+      "65s",
+      "full",
+      "over 60 reach remission in most studies"
+    ]
+  },
+  "mcq-853f055b351088b453cad3a1": {
+    "study-target": [
+      "65s",
+      "full",
+      "the benefit is doubtful drugs generally do not work"
+    ]
+  },
+  "mcq-50ec9e1a09b76ec99af22266": {
+    "study-target": [
+      "65s",
+      "full",
+      "shock like sensations vivid dreams insomnia sweating low mood"
+    ]
+  },
+  "mcq-80f153dd89506d38a83cdd6b": {
+    "study-target": [
+      "65s",
+      "full",
+      "the placebo response is large especially in milder depression"
+    ]
+  },
+  "mcq-2375b0f8bb50a6874cdcb40d": {
+    "study-target": [
+      "65s",
+      "full",
+      "none has shown a benefit offer support guided self help"
+    ]
+  },
+  "mcq-d06be14df3b5c357b755243d": {
+    "study-target": [
+      "65s",
+      "full",
+      "the placebo response is large especially in milder depression"
+    ]
+  },
+  "mcq-aef3c629ece2ab30b9a741de": {
+    "study-target": [
+      "53s",
+      "full",
+      "about 18 of women and 36 of men die"
+    ]
+  },
+  "mcq-75d3bab7b0cbdfbc7293b06a": {
+    "study-target": [
+      "53s",
+      "full",
+      "nail nonunion and repeat operations are fewer than with plates"
+    ]
+  },
+  "mcq-863c990591ff2eedbfe5e922": {
+    "study-target": [
+      "53s",
+      "full",
+      "orthogeriatric collaboration was associated with lower in hospital mortality"
+    ]
+  },
+  "mcq-5b3939c33f45491551d8ea87": {
+    "study-target": [
+      "53s",
+      "full",
+      "total replacement gives better hip function than partial without more"
+    ]
+  },
+  "mcq-03f2d251e63e4dd9a8c4925b": {
+    "study-target": [
+      "53s",
+      "full",
+      "garden i or ii also when impacted several screws or"
+    ]
+  },
+  "mcq-5b0c5d8693a2a6b69ff477c9": {
+    "study-target": [
+      "53s",
+      "full",
+      "of admission was associated with lower mortality in observational studies"
+    ]
+  },
+  "mcq-6c76daed1c0fae0916954643": {
+    "study-target": [
+      "53s",
+      "full",
+      "depression slows rehabilitation patients with even brief depressive symptoms"
+    ]
+  },
+  "mcq-78b3359272a717f584c23b2c": {
+    "study-target": [
+      "53s",
+      "full",
+      "displaced neck inside the capsule usually shows a metal head"
+    ]
+  },
+  "mcq-a6c338a57828b765465f7cbf": {
+    "study-target": [
+      "53s",
+      "full",
+      "21 to 31 days after the operation not for the"
+    ]
+  },
+  "mcq-72e468cf141dda15964157c9": {
+    "study-target": [
+      "53s",
+      "full",
+      "depression is expected to improve within about half a year"
+    ]
+  },
+  "mcq-d59bcda0cc381a35cc3134db": {
+    "study-target": [
+      "53s",
+      "full",
+      "between the trochanters usually shows a large screw into his"
+    ]
+  },
+  "mcq-0cd20cd280f46d0acf25449c": {
+    "study-target": [
+      "77s",
+      "full",
+      "stop aspirin and give apixaban 5 mg twice a day"
+    ]
+  },
+  "mcq-80487577b314a49f9eb9ccb2": {
+    "study-target": [
+      "77s",
+      "full",
+      "a fast atrial rhythm stops then a long pause without p waves"
+    ]
+  },
+  "mcq-52e0e246a50af6e23d65cdc9": {
+    "study-target": [
+      "77s",
+      "full",
+      "severe aortic stenosis or a tissue valve does not count"
+    ]
+  },
+  "mcq-eea29e0984ea5088b834d159": {
+    "study-target": [
+      "77s",
+      "full",
+      "half a year after an infarction nyha iii and 35 is right"
+    ]
+  },
+  "mcq-f2071d46927ab12d9f43632b": {
+    "study-target": [
+      "77s",
+      "full",
+      "raise it slowly low pressure and av block"
+    ]
+  },
+  "mcq-cdc9bd78706bb7538460a9ec": {
+    "study-target": [
+      "77s",
+      "full",
+      "amiodarone or dofetilide not marketed in israel"
+    ]
+  },
+  "mcq-9cf3a3d46c26e13809d224e1": {
+    "study-target": [
+      "77s",
+      "full",
+      "1 point each for high blood pressure systolic above 160 mm hg"
+    ]
+  },
+  "mcq-2f108a771e027a49d0986f2e": {
+    "study-target": [
+      "77s",
+      "full",
+      "amiodarone or dofetilide not marketed in israel"
+    ]
+  },
+  "mcq-102e4ab82b9fd8d644e4dbbb": {
+    "study-target": [
+      "77s",
+      "full",
+      "apixaban before rivaroxaban because it bleeds less at all"
+    ]
+  },
+  "mcq-3bde7ff46a9992e97fc59c24": {
+    "study-target": [
+      "51s",
+      "full",
+      "give a bisphosphonate calcium and vitamin d alone are not enough"
+    ]
+  },
+  "mcq-d445375f0e6d51ddd11cf38f": {
+    "study-target": [
+      "51s",
+      "full",
+      "a healthy woman of 75 has osteoporosis on the scan alendronate 70 mg once a week"
+    ]
+  },
+  "mcq-0dd3353be9d7e981544cb1cf": {
+    "study-target": [
+      "51s",
+      "full",
+      "she must take more during a fever"
+    ]
+  },
+  "mcq-8d483913bdc5a9afe5b428bb": {
+    "study-target": [
+      "51s",
+      "full",
+      "teriparatide stops after 2 years because of the fear of osteosarcoma"
+    ]
+  },
+  "mcq-b9e9379a1932f5609365e505": {
+    "study-target": [
+      "51s",
+      "full",
+      "gets injections for osteoporosis and misses two doses"
+    ]
+  },
+  "mcq-4f755479112a3e00ce0716a7": {
+    "study-target": [
+      "51s",
+      "full",
+      "a woman of 80 has taken alendronate for 7 years"
+    ]
+  },
+  "mcq-50371b2acb85b22aca082547": {
+    "study-target": [
+      "51s",
+      "full",
+      "after 7 years of alendronate the possible harm is an atypical fracture of the femur"
+    ]
+  },
+  "mcq-ad6d7a87fc32ca548731a09f": {
+    "study-target": [
+      "88s",
+      "full",
+      "no brca mutation is needed judge the years she has left"
+    ]
+  },
+  "mcq-d197b64bdd5cccc4cb77d9b4": {
+    "study-target": [
+      "88s",
+      "full",
+      "next comes a cga before treatment is chosen"
+    ]
+  },
+  "mcq-765f7737231c2578f2a85a38": {
+    "study-target": [
+      "88s",
+      "full",
+      "nausea despite ondansetron and metoclopramide answer haloperidol"
+    ]
+  },
+  "mcq-3f018bbcbb31f1f29b15dfb4": {
+    "study-target": [
+      "88s",
+      "full",
+      "give an ssri such as sertraline above all with ischemic"
+    ]
+  },
+  "mcq-68050a5cca6b5c86ca5a1754": {
+    "study-target": [
+      "88s",
+      "full",
+      "preceding myelodysplastic syndrome mds or another blood disorder"
+    ]
+  },
+  "mcq-1d48795cfd7c82a0d2603459": {
+    "study-target": [
+      "88s",
+      "full",
+      "reasonable for a depressed lung cancer patient who eats little"
+    ]
+  },
+  "mcq-31782ec7576d24363ccf2c35": {
+    "study-target": [
+      "49s",
+      "full",
+      "a man of 93 walked with a walker"
+    ]
+  },
+  "mcq-f6ef6ea91e391566fe18e81f": {
+    "study-target": [
+      "49s",
+      "full",
+      "a weak grip together with low lean mass defines sarcopenia"
+    ]
+  },
+  "mcq-a476927383fb7c173d729ef2": {
+    "study-target": [
+      "49s",
+      "full",
+      "dxa and bia measure mass not strength"
+    ]
+  },
+  "mcq-e04066f84a3a95a8b9aab699": {
+    "study-target": [
+      "49s",
+      "full",
+      "the sppb is a test for sarcopenia"
+    ]
+  },
+  "mcq-59f85952926fe582c920abfa": {
+    "study-target": [
+      "49s",
+      "full",
+      "falls in the past year"
+    ]
+  },
+  "mcq-e8a56f26a86525647deb9581": {
+    "study-target": [
+      "49s",
+      "full",
+      "it is the only treatment with a strong recommendation"
+    ]
+  },
+  "mcq-11cd4c7df5f06368806ea398": {
+    "study-target": [
+      "63s",
+      "full",
+      "orthostatic hypotension was credited not slow temporal waves on eeg"
+    ]
+  },
+  "mcq-5bf331fde8ae2c6f9f86f24b": {
+    "study-target": [
+      "63s",
+      "full",
+      "two core features are enough without mri pet or sleep study"
+    ]
+  },
+  "mcq-39daaaaa01ff78a8a4d73bcf": {
+    "study-target": [
+      "63s",
+      "full",
+      "the moca shows impaired abstract thinking"
+    ]
+  },
+  "mcq-98b49863a810b2eb913c19a8": {
+    "study-target": [
+      "63s",
+      "full",
+      "the credited predictor in two papers"
+    ]
+  },
+  "mcq-09dd973c12abe37ee635c2e7": {
+    "study-target": [
+      "63s",
+      "full",
+      "or ataxia with slurred speech about 20 usually comes later"
+    ]
+  },
+  "mcq-703cfc1d9afec925dcee40fd": {
+    "study-target": [
+      "63s",
+      "full",
+      "the mmse can swing by up to 50"
+    ]
+  },
+  "mcq-8ebd24e88685391b550381e3": {
+    "study-target": [
+      "63s",
+      "full",
+      "fluctuating attention recurrent visual hallucinations spontaneous parkinsonism"
+    ]
+  },
+  "mcq-14a74b272deb47e84ad4ed44": {
+    "study-target": [
+      "63s",
+      "full",
+      "irritability anxiety depression even subtle personality change"
+    ]
+  },
+  "mcq-300e85c3df241e45f364fa87": {
+    "study-target": [
+      "63s",
+      "full",
+      "or ataxia with slurred speech about 20 usually comes later"
+    ]
+  },
+  "mcq-127a926990dd25ce35544cb7": {
+    "study-target": [
+      "63s",
+      "full",
+      "the credited predictor in two papers"
+    ]
+  },
+  "mcq-b6e0367710cf1836980a73db": {
+    "study-target": [
+      "63s",
+      "full",
+      "start with a cholinesterase inhibitor donepezil or rivastigmine"
+    ]
+  },
+  "mcq-220af0ce42a5a8e6b5aa8ccc": {
+    "study-target": [
+      "63s",
+      "full",
+      "probable dlb is dementia with two core features or one core"
+    ]
+  },
+  "mcq-547eebb19117759411a47609": {
+    "study-target": [
+      "63s",
+      "full",
+      "exam dementia with fast saccadic movements was also psp"
+    ]
+  },
+  "mcq-de043ba5e122226b81f19afc": {
+    "study-target": [
+      "57s",
+      "full",
+      "normal aging and mci were both accepted not dementia"
+    ]
+  },
+  "mcq-4f1b671f9d13f1ba7f55b9b9": {
+    "study-target": [
+      "57s",
+      "full",
+      "consider a ventriculoperitoneal shunt it works best with the full"
+    ]
+  },
+  "mcq-7b2b812163373e9d00543031": {
+    "study-target": [
+      "57s",
+      "full",
+      "is independent but may need some help with complex tasks"
+    ]
+  },
+  "mcq-6e959b7192d8e122edb0cdea": {
+    "study-target": [
+      "57s",
+      "full",
+      "he understands simple but not complex sentences"
+    ]
+  },
+  "mcq-bdc90ebe3c1c31ceaf06284d": {
+    "study-target": [
+      "57s",
+      "full",
+      "exam tau found in almost half of the group"
+    ]
+  },
+  "mcq-fd46d1f8dfade18bbb3c4376": {
+    "study-target": [
+      "57s",
+      "full",
+      "no treatment changes the course so care centers on hospice"
+    ]
+  },
+  "mcq-2a3ea14e94c9dbd28fcf1c08": {
+    "study-target": [
+      "57s",
+      "full",
+      "he may have hallucinations delusions personality or mood change ataxia"
+    ]
+  },
+  "mcq-8e48e83c0431ef1068a73da5": {
+    "study-target": [
+      "57s",
+      "full",
+      "semantic vocabulary general knowledge until very late"
+    ]
+  },
+  "mcq-766aecb1c1359ae07b51af4b": {
+    "study-target": [
+      "98s",
+      "full",
+      "then give iv hydrocortisone first before any thyroid hormone"
+    ]
+  },
+  "mcq-efb2165a67b659aa508edeff": {
+    "study-target": [
+      "98s",
+      "full",
+      "repeat the tests in a few weeks or a couple of months"
+    ]
+  },
+  "mcq-b9a15ea73b528886155ee992": {
+    "study-target": [
+      "98s",
+      "full",
+      "tsh may rise for the first 3 months free t4"
+    ]
+  },
+  "mcq-453eb1451ecfa285a10933de": {
+    "study-target": [
+      "98s",
+      "full",
+      "the solid 2 cm nodule with microcalcifications needs fna"
+    ]
+  },
+  "mcq-73208d3bcb5312abed0b44aa": {
+    "study-target": [
+      "98s",
+      "full",
+      "iron also in multivitamins calcium carbonate aluminum hydroxide"
+    ]
+  },
+  "mcq-02bd4d5ac321fb03ca1d5e62": {
+    "study-target": [
+      "98s",
+      "full",
+      "in 8 to 14 weeks in a small trial"
+    ]
+  },
+  "mcq-af57ecd77b2b3894df010e23": {
+    "study-target": [
+      "98s",
+      "full",
+      "tsh rises gradually while free t4 stays stable"
+    ]
+  },
+  "mcq-9bddccff96cb66a3829e208c": {
+    "study-target": [
+      "98s",
+      "full",
+      "if he is tired cold or constipated check tsh first"
+    ]
+  },
+  "mcq-b2542a05496f3c5c65789a5f": {
+    "study-target": [
+      "98s",
+      "full",
+      "then give iv hydrocortisone first before any thyroid hormone"
+    ]
+  },
+  "mcq-6593d3a8fd894eded1a95488": {
+    "study-target": [
+      "98s",
+      "full",
+      "microcalcifications on ultrasound a high risk sign"
+    ]
+  },
+  "mcq-7400870fc10d03a49c2e9070": {
+    "study-target": [
+      "98s",
+      "full",
+      "limit of tsh is 7 5 miu l at 80"
+    ]
+  },
+  "mcq-614440aa6ac525d6d42ed6f2": {
+    "study-target": [
+      "98s",
+      "full",
+      "corticosteroid methimazole and a beta blocker were all accepted"
+    ]
+  },
+  "mcq-804b6ad2cccaa569c0b6acaf": {
+    "study-target": [
+      "98s",
+      "full",
+      "repeat the tests in a few weeks or a couple of months"
     ]
   }
 }

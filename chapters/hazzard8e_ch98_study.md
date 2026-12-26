@@ -2,321 +2,348 @@
 
 # Thyroid Diseases
 
-Thyroid disorders become more common with age, yet older adults often show blunted or atypical signs. Drugs and acute illness frequently confound thyroid tests, so **measuring thyroid-stimulating hormone (TSH) first** guides diagnosis. Geriatric care separates normal aging from true disease and avoids levothyroxine overtreatment. Ultrasound risk features guide thyroid nodule evaluation across all ages.
+Thyroid disease becomes more common with age, but its symptoms are often weaker or unusual. An abnormal **TSH** is not yet thyroid disease: age, severe illness or a drug can change it too, so read it with free T4 and the patient. Too much levothyroxine also does harm.
 
-## Changes in thyroid function with age
+## The TSH is abnormal: is it thyroid disease
 
-### Thyroid physiology and normal aging changes
+Measure **TSH first**, then free T4 if TSH is abnormal. A normal TSH means normal function, but in suspected central disease measure free T4 too. If TSH is low and free T4 is normal, **check T3**.
 
-The thyroid gland secretes thyroxine (T4) and triiodothyronine (T3), differing only in iodine atom count. Peripheral 5'-deiodination in liver, kidney, and brain makes active T3, while 5-deiodination makes inactive reverse T3. Most T4 binds thyroxine-binding globulin (TBG), prealbumin, and albumin, making free T4 preferred over total T4.
+**Memory hook:** The pituitary is the thermostat. It sends more TSH when thyroid hormone is low.
 
-![Figure 98-1: Peripheral deiodination of T4 into active T3 and inactive reverse T3 (p. 1546)](hazzard8e_ch98_figure98-1.webp)
+**The tests give the name, symptoms play no part**
 
-Hypothalamic thyrotropin-releasing hormone (TRH) drives pituitary thyroid-stimulating hormone (TSH) under negative feedback. This feedback loop makes **TSH the preferred screening test**. In healthy aging without autoimmunity, TSH rises gradually while free T4 stays stable.
+| The tests show | The name | What you do |
+|---|---|---|
+| High TSH, low free T4 | **Overt hypothyroidism** | Treat. |
+| High TSH, normal free T4 | **Subclinical hypothyroidism**<br>From age 80, see “Normal aging”. | Repeat first: see “Treat or wait”. |
+| Low TSH, high free T4 or T3 | **Overt hyperthyroidism** | Find the cause and treat. High T3 alone suggests autonomous nodules. |
+| Low TSH, normal free T4 and T3 | **Subclinical hyperthyroidism** | Repeat first: see “Treat or wait”. |
+| Low or normal TSH, low free T4 | **Severe illness** or **central hypothyroidism** (the pituitary fails) | See “Acute illness”. |
 
-![Figure 98-2: Feedback regulation of the hypothalamic-pituitary-thyroid axis (p. 1546)](hazzard8e_ch98_figure98-2.webp)
+### Normal aging
 
-Slower clearance balances lower hormone secretion, TBG stays unchanged, and healthy centenarians have lower T3. The disease-free upper TSH limit rises from 3.6 mIU/L at ages 20 to 29. By age 80 and older, that upper limit reaches **7.5 mIU/L**. Thyroid autoantibodies increase with age, especially in women, so abnormalities beyond mild TSH elevation require evaluation.
+In healthy aging without autoimmunity, TSH rises gradually while free T4 stays stable. Without thyroid disease, the upper limit of TSH is **7.5 mIU/L** at 80 and older.
 
-### Iodine and amiodarone effects
+Slower clearance balances lower hormone secretion, so T4 does not fall. Thyroxine-binding globulin (TBG) does not change. Thyroid antibodies become more common. Any further change is not aging: look for a drug, an illness or thyroid disease.
 
-The optimal iodide intake stays 150 μg/day in older adults. The sodium-iodide symporter (NIS) adapts thyroid uptake to changes in dietary supply. After a contrast iodine load, a normal gland pauses briefly and recovers via the **Wolff-Chaikoff effect**. In contrast, an abnormal thyroid gland may decompensate after radiographic contrast.
+**Exam:** A well woman of 82, TSH 6.1, normal free T4, no antibodies: normal aging (Basic, 2026).
 
-Amiodarone is 37% organic iodide by weight and inhibits T4 5'-deiodinase. Euthyroid patients show transient early TSH elevation, then chronically higher free T4 and lower T3 requiring **no intervention**. Amiodarone can also trigger reversible hypothyroidism in underlying Hashimoto thyroiditis. When hypothyroidism is suspected, always check TSH first rather than free T4 alone.
+### Acute illness
 
-Amiodarone causes thyrotoxicosis by two distinct mechanisms that dictate therapy. Direct **destructive thyroiditis** releases preformed hormone from a previously normal gland and responds acutely to corticosteroids. Iodine-driven synthesis in nodular or Graves disease requires methimazole, while β-blockers control hyperadrenergic symptoms.
+A severe illness can change the tests of a healthy thyroid: nonthyroidal illness, or euthyroid sick syndrome. With the full set of changes, mortality is **80%**.
 
-The cause is often hard to distinguish at presentation, and unlabeled iodide in amiodarone makes radioiodine scanning impossible. Patients may therefore start both corticosteroids and methimazole, and amiodarone usually continues given its long tissue persistence; decide this together with cardiology<span class="study-source-link"> (ETA, 2018)</span>. If methimazole was started alone, add a corticosteroid when tests do not improve within 4 to 6 weeks<span class="study-source-link"> (ETA, 2018)</span>. If surgery is safe, near-total thyroidectomy can rapidly lower thyroid hormone levels and provide lasting control of amiodarone-induced thyrotoxicosis.
+**Only the illness, or true hypothyroidism**
 
-### Drug interactions across the thyroid axis
+| Look at | Only the illness | True hypothyroidism |
+|---|---|---|
+| T3 | Falls first. Reverse T3 rises, do not measure it. | Not useful |
+| Free T4 | Normal at first, later low | Low |
+| TSH | Normal at first, a little low in the most critical illness.<br>High-dose corticosteroids or dopamine may suppress it fully.<br>In recovery it rises for a time, even above 20 mIU/L, and can mimic hypothyroidism. | High<br>Central disease: low, normal or even slightly high |
+| The patient | Acutely ill, no sign of pituitary disease. | Symptoms, thyroid surgery or missed tablets.<br>Central: pituitary tumor, surgery or radiation. |
+| What you do | No T4 and no T3, they bring no benefit.<br>Repeat the tests as an outpatient, once he improves. | Symptoms or thyroid history, high TSH, low free T4: treat.<br>**Exam:** Also after a hip fracture (2025).<br>Pituitary history: <a href="?chapter=97s&amp;focus=full">test for central disease</a>. |
 
-Many drugs alter thyroid tests at distinct steps along the hypothalamic-pituitary-thyroid axis. **Tyrosine kinase inhibitors (TKIs)** such as sunitinib and checkpoint inhibitors such as pembrolizumab can cause hypothyroidism. This hypothyroidism may follow destructive thyroiditis, and thalidomide also causes hypothyroidism. For troublesome palpitations during the thyrotoxic phase of painless thyroiditis after checkpoint inhibition, a short course of propranolol can help.
+**Exam:** In recovery, repeat the tests in a few weeks or a couple of months (2020, 2026).
 
-High-dose dopamine or glucocorticoids suppress pituitary TSH without causing true hypothyroidism. For transport-protein shifts, a normal gland compensates so free T4 stays stable.
+Central disease is rare and comes with other pituitary or hypothalamic signs. If the picture fits the illness, no further workup is needed.
 
-**Drugs and conditions affecting thyroid axis hormone levels**
+### Drugs
 
-| Axis step | Key drugs or conditions | Test or clinical effect |
+**What changes the test**
+
+| What changes | Drug or state | Meaning |
+|---|---|---|
+| Less TSH | High-dose prednisone, other corticosteroids or dopamine | The thyroid is healthy. |
+| Less TSH, perhaps disease | Octreotide, bexarotene | They can cause true central hypothyroidism. |
+| The gland itself | Lithium | It releases more hormone or less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic, 2025). |
+| More TBG | Estrogens, tamoxifen, acute hepatitis | Total T4 is high, free T4 and TSH normal. |
+| Less TBG | Androgens, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
+| Looser binding to TBG | High-dose furosemide or aspirin, heparin | Free T4 stays normal. |
+| False result | High-dose biotin | Tests read falsely high or low. If they do not fit the patient, repeat with a test biotin does not disturb, if available. |
+
+When TBG or its binding changes, a healthy gland keeps free T4 normal. So measure free T4, not total T4.
+
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard pp. 1545–1554</a>; Harrison 22e, pp. 3031, 3039; Eltroxin (levothyroxine) label (New Zealand), 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-af57ecd77b2b3894df010e23,mcq-7400870fc10d03a49c2e9070,mcq-efb2165a67b659aa508edeff,mcq-804b6ad2cccaa569c0b6acaf,mcq-cb89f90016ad0e9c97dcff99">Asked 5x · 2026, 2025, 2024, 2020</a></p>
+
+## He takes amiodarone, or had contrast or immunotherapy
+
+### Amiodarone
+
+With a normal gland, TSH may rise for the first 3 months; free T4 stays higher and T3 lower<span class="study-source-link"> (ETA, 2018)</span>. Only follow up: in thyrotoxicosis TSH is low.
+
+If he is tired, cold or constipated, check **TSH first**. If it is high and free T4 low, continue amiodarone and add levothyroxine.
+
+**Thyrotoxic on amiodarone: two types**
+
+| Feature | Type 1: overproduction | Type 2: leak |
 | --- | --- | --- |
-| Pituitary TSH secretion | Dopamine, glucocorticoids, octreotide, bexarotene | Lower TSH directly |
-| Gland hormone increase | Iodine, amiodarone, lithium, interferon-α, interleukin 2 (IL-2), checkpoint inhibitors | Raise thyroid hormone, lower TSH |
-| Gland hormone decrease | Propylthiouracil (PTU), methimazole, lithium, iodine, amiodarone, thalidomide, interferon-α, IL-2, aminoglutethimide | Cause hypothyroidism |
-| Gut T4 absorption | Calcium, iron, proton pump inhibitors (PPIs), sucralfate, aluminum hydroxide, sevelamer, cholestyramine, colestipol, raloxifene | Raise levothyroxine requirement |
-| Raise binding globulin (TBG) | Estrogens, tamoxifen, raloxifene, fluorouracil, capecitabine, clofibrate, mitotane, heroin, methadone, acute hepatitis | Raise total T4, free T4 stable |
-| Lower binding globulin (TBG) | Androgens, danazol, glucocorticoids, chronic liver disease, nephrotic syndrome, severe illness | Lower total T4, free T4 stable |
-| Displace protein binding | Phenytoin, carbamazepine, high-dose furosemide, heparin, high-dose salicylates, sulfonylureas, fenclofenac, meclofenamate | Transient shift, free T4 normalizes |
-| Deiodination or clearance | PTU, amiodarone, glucocorticoids (5'-deiodinase), phenobarbital, rifampin, phenytoin, carbamazepine, sertraline, TKIs | Lower T3 or speed T4/T3 clearance |
+| Gland | Nodules or Graves disease | Usually normal |
+| Cause | Iodine feeds new hormone | Destructive thyroiditis releases preformed hormone |
+| Median start | 3 months | 30 months |
+| Doppler | More blood flow | No increase |
+| Treatment | **Methimazole**, which often fails | **Corticosteroid**<br>Normal in 8 to 14 weeks in a small trial |
+| Symptoms | Beta blocker | Beta blocker |
 
-### Nonthyroidal illness syndrome
+Amiodarone blocks radioiodine uptake, so low uptake does not show the type, and radioiodine treatment must wait.
 
-Severe illness causes **nonthyroidal illness syndrome** (euthyroid sick syndrome), an adaptive metabolic slowing. T3 falls first with high reverse T3, then free T4 drops, and TSH falls mildly in severe illness. High-dose glucocorticoids or dopamine can suppress TSH, mimicking central hypothyroidism. Do not measure reverse T3 or give thyroid hormone; repeat tests as an outpatient after recovery.
+**Exam:** With no known thyroid disease, a corticosteroid, methimazole and a beta blocker were all accepted as first treatment, thyroidectomy was not (2026).
 
-Patients with the full set of abnormal thyroid tests face a mortality rate of **80%**. During recovery, TSH rises transiently to restart hormone synthesis and can mimic hypothyroidism. Repeat thyroid tests once improved rather than starting levothyroxine.
+**Now:** If the type is unclear, starting with methimazole is suggested. A corticosteroid may be added at once, or after 4 to 6 weeks if the tests are no better<span class="study-source-link"> (ETA, 2018)</span>.
 
-```chart
-type: bar
-title: Daily T4 and T3 production with aging (μg/day)
-Younger adult T4 production | 80 | p. 1546
-Older adult T4 production | 60 | p. 1546
-Younger adult T3 production | 30 | p. 1546
-Older adult T3 production | 20 | p. 1546
-```
+Stopping amiodarone brings no early improvement: it stays in fat for months.
 
-**Nonthyroidal illness progression and recovery timeline**
+**Exam:** Usually it is not stopped.
 
-```flow
-In a severe acute illness T3 falls first. Reverse T3 rises. In the most critical illness free T4 falls too, and then TSH falls a little.
-Is the patient on high-dose corticosteroids or dopamine?
-yes: These drugs can suppress TSH completely. The result looks like central hypothyroidism.
-no: When all the thyroid tests are low, about 80% of patients die.
-Do not measure reverse T3. Do not give T4 or T3 either; it brings no benefit. During recovery TSH rises, which may be read as hypothyroidism. Repeat the tests as an outpatient instead of treating.
-```
+**Now:** Decide with the cardiologist and endocrinologist. Continuing is suggested in life-threatening arrhythmia<span class="study-source-link"> (ETA, 2018)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545–1548</a>, <a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1552">p. 1552</a>, <a href="?chapter=98#p1554">p. 1554</a>, <a href="?chapter=98#book-figure-98-1">Figure 98-1</a>, <a href="?chapter=98#book-figure-98-2">Figure 98-2</a>, <a href="?chapter=98#book-table-98-1">Table 98-1</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-9bddccff96cb66a3829e208c,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff">Asked 9x · 2026, 2025, 2024, 2021, 2020</a></p>
+If surgery is safe, near-total thyroidectomy can rapidly lower thyroid hormone levels and give lasting control<span class="study-source-link"> (Harrison 22e)</span>. Normal thyroid function first is suggested, but operate without delay when heart function worsens, heart disease is severe or drugs fail<span class="study-source-link"> (ETA, 2018)</span>.
 
-## Thyroid dysfunction
+### Iodine contrast
 
-Suspected thyroid disease is classified biochemically regardless of symptom severity. Measure **TSH first**, then free T4 if TSH is abnormal. If TSH is low and free T4 is normal, **check T3**. High T3 alone can mean overt thyrotoxicosis. Overt thyroid dysfunction requires treatment.
+A normal gland pauses and recovers (**Wolff-Chaikoff effect**). With Hashimoto thyroiditis he may become hypothyroid (if overt, treat), with autonomous nodules thyrotoxic.
 
-![Figure 98-3: Classification of thyroid dysfunction using TSH and free T4 testing (p. 1548)](hazzard8e_ch98_figure98-3.webp)
+### Cancer drugs
 
-**How to read the classification of thyroid dysfunction**
+Checkpoint inhibitors (pembrolizumab, nivolumab) and tyrosine kinase inhibitors (sunitinib) can cause painless thyroiditis. He is thyrotoxic for weeks, then sometimes hypothyroid. Repeat the tests; he may need levothyroxine.
 
-- **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
-- **Step 1, thyroid-stimulating hormone (TSH):** low points to hyperthyroidism (the pituitary is trying to slow the gland), normal means euthyroid, high points to hypothyroidism (the pituitary is pushing the gland).
-- **If TSH is abnormal, check free thyroxine (free T4).** With high TSH, low free T4 indicates overt primary hypothyroidism. High TSH with normal free T4 indicates subclinical hypothyroidism. With low TSH, high free T4 or high T3 indicates overt hyperthyroidism.
-- **Exam trap:** with low TSH, call it subclinical hyperthyroidism only if both free T4 and T3 are normal. Symptoms alone do not decide.
-- **Memory hook:** TSH is the thermostat. Low TSH suggests a hot thyroid, high TSH a cold one. On the hot side, remember T3.
+For severe thyrotoxic symptoms give a short course of propranolol, 20 to 40 mg three or four times daily<span class="study-source-link"> (Harrison 22e)</span>, not methimazole.
 
-### Hyperthyroidism: presentation and diagnosis
+<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1547">1547–1552</a>; Harrison 22e, pp. 3039–3040; ETA amiodarone thyroid dysfunction guideline (Bartalena et al.), 2018</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9a15ea73b528886155ee992,mcq-9bddccff96cb66a3829e208c,mcq-02bd4d5ac321fb03ca1d5e62,mcq-614440aa6ac525d6d42ed6f2,mcq-0a415167188590e1dbe27db6">Asked 5x · 2026, 2025, 2024, 2022, 2021</a></p>
 
-Overt hyperthyroidism (low TSH with high free T4 or T3) affects 1% to 2% of older adults. Female predominance narrows with age. **Graves disease** predominates in younger adults, whereas multinodular toxic goiter becomes more common later in life. An iodine load can precipitate thyrotoxicosis in autonomous nodules, while thyroiditis causes transient hormone leakage.
+## TSH off, free T4 normal: treat or wait
 
-Older adults show multisystem symptoms without a single pathognomonic sign. **Apathetic hyperthyroidism** lacks hyperadrenergic symptoms because physiologic response falls or β-blockers mask them, and goiter or eye disease is often absent.
+**Two subclinical states**
 
-- **Cardiovascular:** atrial fibrillation (AF) and heart failure often dominate.
-- **Other domains:** neuropsychiatric, gastrointestinal (GI), and proximal muscle symptoms.
-- **Classic ≥50% features:** tachycardia, fatigue, and weight loss.
-- **More common in older adults:** apathy, anorexia, confusion, and constipation.
-- **Thyroid storm:** extreme disease with delirium, heart failure, or coma requiring hospitalization and endocrinology co-management.
+| Compare | TSH high, free T4 normal | TSH low, free T4 and T3 normal |
+|---|---|---|
+| **Repeat before treatment** | It may be transient. Repeat with free T4.<br>TSH 4.5 to 14.9 mU/L: in 1 to 3 months.<br>15 or higher: in 1 to 2 weeks. | In 3 to 6 months. More than half stay low. |
+| **What it goes with** | TSH 7 or higher: cardiovascular death.<br>10 or higher: also coronary disease and heart failure.<br>Not fractures, dementia or depression. | Higher risk of atrial fibrillation, heart failure and cardiovascular death.<br>Fracture and dementia are associated. |
+| **Age 65 and over** | Persistently 10 or higher: treat, starting with 25 to 50 μg levothyroxine a day.<br>7.0 to 9.9: consider treatment.<br>Below 7: do not treat, test yearly. | Treat as overt disease, until the tests are normal.<br>For a hot nodule: radioiodine. |
 
-![Table 98-3: Clinical features of hyperthyroidism in older versus young patients (p. 1549)](hazzard8e_ch98_table98-3_p1549.webp)
+> Current practice (not the book): Exam: Hazzard treats subclinical hyperthyroidism in older people and gives no TSH limit. Now: below 0.1 mU/L, treat over age 65. At 0.1 to 0.39 mU/L, treatment may be considered over age 65, also without symptoms, especially with heart disease, diabetes, kidney failure or previous stroke. <span class="study-source-link">— European Thyroid Association (ETA), 2015</span>
 
-Diagnosis requires only one elevated hormone. Isolated high T3 (T3 toxicosis) suggests autonomous nodules, whereas isolated high free T4 occurs with nonthyroidal illness. Proptosis, pretibial myxedema, and thyroid bruit point specifically to Graves disease.
+From age 80, TSH up to 7.5 mIU/L is normal without thyroid disease, although the book considers treatment from 7.0.
 
-**Thyroid receptor antibodies (TRAb)** confirm Graves disease. Radioiodine scanning separates high-uptake hormone overproduction from low-uptake thyroiditis unless recent iodine interferes.
+In subclinical hypothyroidism, levothyroxine did not relieve tiredness or other symptoms in older patients. No randomized trial has tested clinical endpoints.
 
-### Hyperthyroidism: treatment
+When TSH is high, consider thyroid peroxidase (TPO) antibodies once, at any adult age. Raised antibodies suggest thyroid disease: weigh them before treating<span class="study-source-link"> (NICE, 2023)</span>.
 
-With endocrinology collaboration, β-blockers relieve adrenergic symptoms of any cause. Subacute or silent thyroiditis leaks preformed hormone, so antithyroid drugs do not work. Use nonsteroidal anti-inflammatory drugs (NSAIDs) instead, adding prednisone if they fail.
+**Under 65**, treat from TSH 7.0 mU/L. At 4.5 to 6.9, consider it with multiple symptoms, positive TPO antibodies, rising TSH, goiter or planned pregnancy. Without symptoms, test yearly.
 
-For Graves disease or toxic nodules, **methimazole** is preferred over propylthiouracil (PTU), which risks fulminant hepatic failure. Graves recurrence exceeds 60% after drug withdrawal. Both antithyroid drugs carry important adverse effects:
+Evidence is insufficient to recommend routine screening<span class="study-source-link"> (USPSTF, 2015)</span>, but one symptom is enough to test TSH.
 
-- **Rash:** 4% to 6%
-- **Agranulocytosis:** 0.1% to 0.5%
-- **Vasculitis:** antineutrophil cytoplasmic antibody (ANCA)-positive vasculitis
-- **Joint and liver:** severe polyarthritis or rare methimazole cholestasis
+<p class="section-sources">Sources: <a href="?chapter=98#p1550">Hazzard pp. 1550–1551</a>, <a href="?chapter=98#p1553">1553–1554</a>; NICE guideline NG145, 2023; ETA subclinical hyperthyroidism guideline (Biondi et al.), 2015; USPSTF thyroid dysfunction screening, 2015</p>
 
-**Radioactive iodine** (¹³¹I) is the preferred definitive therapy, sometimes preceded by methimazole. Stop antithyroid drugs 3 to 5 days before treatment, continue β-blockers, and use 5-day contact precautions. Recheck labs every 4 to 6 weeks after ablation. Ablating a toxic nodule leaves the rest of the gland unaffected. In Graves disease the goal is to ablate all working thyroid tissue, which leaves hypothyroidism. It may also worsen the eye disease.
+## Underactive thyroid: start low, recheck late
 
-Surgery is reserved for thyroid cancer or severe ophthalmopathy. Operative risks include vocal-cord nerve palsy and hypoparathyroidism.
+Fatigue (68%) and weakness (53%) are the only signs found in more than half of older patients. Others are dry skin, cold intolerance, high cholesterol, slow pulse and muscle disease. Cognitive decline comes late. The main cause is **Hashimoto thyroiditis**. Other causes: thyroid surgery, radioiodine, radiation for head and neck cancer, and drugs.
 
-### Subclinical hyperthyroidism
+- **Start** levothyroxine at 25 to 50 μg a day in older patients. With known coronary disease: 12.5 to 25 μg a day<span class="study-source-link"> (Harrison 22e, p. 3032, 2025)</span>.
+- **Recheck** TSH 6 weeks after the start or a dose change, up or down. Older patients may need 7 to 8 weeks. An earlier TSH has not settled yet.
+- **Step up** by at most 25 μg; above a dose of 75 to 100 μg, by 12 μg.
+- Target TSH toward the upper limit of normal, up to **4 to 6 mU/L** above age 80.
+- Once stable, check TSH yearly.
 
-Subclinical hyperthyroidism means low TSH with normal free T4 and T3. It affects 1% to 6% of older adults on initial testing. Repeat testing in **3 to 6 months** confirms persistence in over half of patients.
+The intravenous (IV) dose is 75% of the oral dose. Do not use T3 or desiccated thyroid in older people: they can harm the heart.
 
-Untreated persistent disease increases five major geriatric complications. Hazzard therefore recommends treating older adults to euthyroidism.
+**Too much:** up to 40% of older patients on replacement may have a low TSH, risking atrial fibrillation and bone loss.
 
-- Atrial fibrillation and heart failure
-- Cardiovascular mortality
-- Fracture
-- Dementia
+**Ischemia when the dose goes up**, with TSH still high: treat the coronary disease before the next step<span class="study-source-link"> (ATA, 2014)</span>.
 
-> Current practice (not the book): Exam: treat older adults with persistent subclinical hyperthyroidism; no TSH limit is given. Now: over age 65 treat when TSH is below 0.1 mU/L; at 0.1 to 0.39 mU/L only consider it. <span class="study-source-link">— European Thyroid Association (ETA), 2015</span>
+**Taking the tablet:** always 60 minutes before breakfast, or always at bedtime, 3 hours or more after the evening meal<span class="study-source-link"> (ATA, 2014)</span>. Keep calcium, iron and other binders at least 4 hours away<span class="study-source-link"> (Eltroxin data sheet)</span>.
 
-### Overt hypothyroidism: causes and presentation
+When TSH rises or swings on an unchanged dose, **check adherence first**. Missing one 112-μg tablet weekly lowers average daily intake to 96 μg/day. Then use the table; worsening thyroid failure comes last.
 
-Overt hypothyroidism combines high TSH with low free T4 and affects 1% to 2% of older adults. Almost all cases stem from primary thyroid failure led by **Hashimoto thyroiditis**. Other primary causes include ablative therapy and the medications listed below.
+**What moves TSH on the same dose**
 
-- **Ablative:** thyroid radiation or thyroidectomy
-- **Iodine and antithyroid drugs:** amiodarone, iodinated contrast, thionamides, lithium
-- **Biologic and targeted agents:** interferon-α, IL-2, TKIs, checkpoint inhibitors, thalidomide
-- **Rare central causes:** pituitary or hypothalamic disease, bexarotene, or octreotide
+| What happens | Drugs and diseases | Remember |
+|---|---|---|
+| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis. |
+| **Faster liver breakdown: TSH rises** | Phenobarbital, rifampin, phenytoin, carbamazepine, sertraline | He may need a higher dose. |
+| **More binding globulin (TBG): TSH rises** | Estrogens, tamoxifen, hepatitis | Without a working gland he may need a higher dose. |
+| **Less TBG: TSH falls** | Androgens, progressive liver failure, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation. |
 
-Onset is insidious with multisystem slowing, while classic symptoms diminish in older adults. Only fatigue and weakness were found in more than 50% of older patients. Disorientation can also occur. Measure **TSH first**, adding free T4 for suspected central disease, without ordering T3 or thyroid antibodies.
+<p class="section-sources">Sources: <a href="?chapter=98#p1547">Hazzard pp. 1547–1548</a>, <a href="?chapter=98#p1551">1551–1553</a>; <a href="?chapter=85#p1335">Ch. 85 p. 1335</a>; Harrison 22e, p. 3032; ATA hypothyroidism guideline, 2014; Eltroxin (levothyroxine) label (New Zealand), 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a9564119e3f03b2dcc342926,mcq-73208d3bcb5312abed0b44aa">Asked 2x · 2025, 2024</a></p>
 
-- **Skin and metabolism:** dry skin, cold intolerance, dyslipidemia
-- **Cardiovascular and muscle:** bradycardia, myopathy
-- **Neurologic:** late cognitive decline or disorientation
+## Myxedema coma: the first hour
 
-![Table 98-5: Clinical features of overt hypothyroidism in older versus young patients (p. 1551)](hazzard8e_ch98_table98-5_p1551.webp)
+**Myxedema coma** is life-threatening, decompensated hypothyroidism, usually long untreated, almost always in an older patient. Coma itself is not required.
 
-### Levothyroxine therapy and monitoring
-
-Lifelong **levothyroxine** monotherapy replaces T4 safely, whereas T3 or desiccated thyroid risks cardiac toxicity. In patients aged 65 or older, above all with cardiac disease, Hazzard starts low, with 25- or 50-μg tablets. Recheck TSH at 6 weeks, or 7 to 8 weeks in older adults. Titrate by up to 25 μg initially, switching to 12-μg steps above 75 to 100 μg. With known coronary disease, start at 12.5 to 25 μg a day<span class="study-source-link"> (Harrison 22e, p. 3032, 2025)</span>.
-
-Target TSH toward the upper limit of normal, up to **4 to 6 mU/L** above age 80. The usual full replacement dose in older adults is below 1.6 μg/kg/day by mouth. The intravenous (IV) dose is 75% of the oral dose. Once stable, check TSH yearly. Up to 40% of older adults taking replacement may have a low TSH from overtreatment, risking AF and bone loss.
-
-When previously stable TSH rises, **check adherence first** before blaming worsening thyroid failure. Missing one 112-μg tablet weekly lowers average daily intake to 96 μg/day. Exclude the interacting drugs and conditions listed below.
-
-**Drugs and conditions altering TSH on stable levothyroxine**
-
-| TSH change on stable dose | Mechanism | Key drugs or conditions |
-| --- | --- | --- |
-| TSH rises | Decreased gut absorption | Iron, calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, proton pump inhibitors (PPIs), celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel |
-| TSH rises | Increased hepatic metabolism | Carbamazepine, phenytoin, phenobarbital, rifampin |
-| TSH rises | Increased binding globulin (TBG) | Estrogens, hepatitis |
-| TSH falls | Decreased binding globulin (TBG) | Androgens, progressive liver failure, nephrotic syndrome, severe systemic illness |
-
-### Myxedema coma
-
-**Myxedema coma** is life-threatening decompensated hypothyroidism occurring almost exclusively in older adults. Coma itself is not required for diagnosis. Confusion with hypothermia suggests more than low sodium alone.
+**Exam:** It followed months without levothyroxine (2020), or total thyroidectomy (Basic, 2025).
 
 - **Precipitants:** infection, cold, alcoholism, narcotics, sedatives, or antipsychotics.
 - **Core features:** altered mental status, hypothermia needing a low-reading thermometer, bradycardia, and hypoventilation.
 - **Laboratory clues:** hyponatremia, hypoglycemia, and elevated muscle creatine kinase (CK).
-- **Impending-coma warnings:** headaches, erratic behavior, ataxia, nystagmus, or muscle spasms.
 
-Support ventilation and treat precipitants alongside hormone therapy. Draw cortisol, then start **IV hydrocortisone** before or with thyroid hormone to prevent adrenal crisis.
+**What to do**
 
-Stop hydrocortisone if cortisol proves adequate. Hazzard loads 200 to 400 μg levothyroxine, then gives 75 to 100 μg daily; choose the low end of the load in older patients and in coronary disease or arrhythmia<span class="study-source-link"> (American Thyroid Association, 2014)</span>. Discourage T3 and strictly avoid sedatives.
+1. **Do not wait for the thyroid results**: treat on suspicion<span class="study-source-link"> (ATA, 2014)</span>. Support breathing and treat the precipitant.
+2. **Draw cortisol, then give IV hydrocortisone first**, before any thyroid hormone<span class="study-source-link"> (ATA, 2014)</span>. Thyroid hormone without it can precipitate adrenal crisis.
+3. **Levothyroxine IV:** 200 to 400 μg once, then 75 to 100 μg a day. Choose a lower load in older or smaller patients and in coronary disease or arrhythmia<span class="study-source-link"> (ATA, 2014)</span>.
+4. **Avoid sedatives.** T3 is discouraged in an older patient: it can harm the heart acutely.
+5. **Only as support:** hypertonic saline for severe hyponatremia, no hypotonic fluids. Warm from outside only below 30 °C: it can cause cardiovascular collapse<span class="study-source-link"> (Harrison 22e, p. 3032, 2025)</span>.
+6. **Later**, hydrocortisone may be stopped if cortisol is adequate. When he is clinically better, change to tablets. TSH recovers more slowly than free T4, so a high but falling TSH is no reason to add T3<span class="study-source-link"> (ATA, 2014)</span>.
 
-### Subclinical hypothyroidism and screening
+<p class="section-sources">Sources: <a href="?chapter=98#p1552">Hazzard pp. 1552–1553</a>; Harrison 22e, p. 3032; ATA hypothyroidism guideline, 2014</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-766aecb1c1359ae07b51af4b,mcq-b2542a05496f3c5c65789a5f">Asked 2x · 2025, 2020</a></p>
 
-Subclinical hypothyroidism means high TSH with normal free T4, affecting 4% overall and 10% at age ≥65. Because elevations may be transient, recheck TSH and free T4 before starting therapy. TSH **≥10 mIU/L** predicts heart failure and coronary heart disease (CHD), while ≥7 mIU/L predicts cardiovascular mortality. Fractures, dementia, and depression do not increase, and the TRUST trial found no symptom relief.
+## Overactive thyroid in the old
 
-![Figure 98-4: Therapeutic approach to subclinical hypothyroidism in nonpregnant adults (p. 1554)](hazzard8e_ch98_figure98-4.webp)
+It can look like a wasting illness: apathy, few adrenergic signs (weaker response or a beta blocker), often no goiter or eye disease. Look for proximal muscle weakness, atrial fibrillation and heart failure.
 
-**Elevated TSH recheck timing and levothyroxine management**
+**Signs: the first four rise with age**
 
-| Patient group or TSH | Recheck timing | Management and dose |
+| Sign | 70 and over | 50 and under |
 | --- | --- | --- |
-| TSH 4.5 to 14.9 mU/L | 1 to 3 months | Recheck TSH and free T4 |
-| TSH ≥15.0 mU/L | 1 to 2 weeks | Recheck TSH and free T4 |
-| Age ≥65: TSH ≥10.0 mU/L | 6 weeks, then yearly | Treat with 25 to 50 μg/day (average 1 μg/kg/day) |
-| Age ≥65: TSH 7.0 to 9.9 mU/L | Yearly if untreated | Consider treatment |
-| Age ≥65: TSH <7.0 mU/L | Yearly | Observe without treatment |
-| Age <65 | 6 weeks, then yearly | Treat ≥7.0 mU/L; at 4.5 to 6.9 mU/L, check thyroid peroxidase (TPO) antibodies and consider treatment with symptoms, positive TPO antibodies, rising TSH, or goiter |
+| Confusion, in the old only | 16% | 0% |
+| Constipation | 15% | 0% |
+| Anorexia | 32% | 4% |
+| Apathy | 41% | 25% |
+| Tachycardia | 71% | 96% |
+| Fatigue | 56% | 84% |
+| Sweating | 24% | 95% |
+| Diarrhea | 18% | 43% |
 
-At age 65 or older, treat persistent TSH **≥10.0 mU/L** with 25 to 50 μg daily. Recheck treated patients at 6 weeks and then annually to prevent overreplacement. Routine screening lacks proven benefit: trials do not support managing the subclinical dysfunction it finds, and the TSH reference range rises with age, so test when symptoms suggest thyroid disease.
+Weight loss is as common as in the young (50% and 51%).
 
-**Myxedema coma emergency management flow**
+**Thyroid storm** (delirium, psychosis, coma, extreme tachycardia or heart failure) usually needs hospital and an endocrinologist.
 
-```flow
-Hypothermia, bradycardia, hypoventilation, or altered mental status: suspect myxedema coma (p. 1552)
-Treat precipitants, support ventilation, and draw baseline serum cortisol first (p. 1553)
-Start IV hydrocortisone before thyroid hormone to prevent adrenal crisis (p. 1553)
-Give IV levothyroxine 200–400 μg loading dose, then 75–100 μg daily (avoid T3 and sedatives) (p. 1553)
-Is the cortisol level adequate?
-yes: Stop hydrocortisone. Go on with levothyroxine and supportive care.
-no: Continue hydrocortisone together with levothyroxine.
-```
+**Treatment by cause**
 
-<p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard p. 1545</a>, <a href="?chapter=98#p1548">p. 1548–1554</a>, <a href="?chapter=98#book-figure-98-3">Figure 98-3</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>, <a href="?chapter=98#book-table-98-2">Table 98-2</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-4">Table 98-4</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-6">Table 98-6</a>, <a href="?chapter=98#book-table-98-7">Table 98-7</a>; NICE guideline NG145 (2023, rec 1.3.7); ATA hypothyroidism guideline (2014, 12.5–25 μg/day in CAD)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b2542a05496f3c5c65789a5f,mcq-a9564119e3f03b2dcc342926,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-766aecb1c1359ae07b51af4b">Asked 5x · 2025, 2024, 2023, 2020</a></p>
+| Cause | How you know it | Treatment |
+| --- | --- | --- |
+| Graves disease | Proptosis, pretibial myxedema, thyroid bruit.<br>Receptor antibodies (TRAb).<br>High, diffuse uptake. | Methimazole or radioiodine |
+| Toxic nodules | More common with age.<br>High, focal uptake. | Radioiodine (definitive) or methimazole |
+| Thyroiditis | Low uptake.<br>Passes within weeks. | NSAIDs, adding prednisone if they fail.<br>Not methimazole: stored hormone is leaking. |
 
-## Nodular thyroid disease and thyroid cancer
+Graves disease and toxic nodules are usually permanent. The scan is definitive, except after recent iodine: then measure TRAb. A beta blocker helps symptoms of any cause.
 
-### Thyroid anatomy and nodule evaluation
+**Methimazole** is preferred: propylthiouracil risks fulminant hepatic failure. Graves disease recurs after it in over 60%, even in good candidates. Both drugs can cause:
 
-Thyroid volume tracks body weight rather than age, while aging increases fibrosis and lymphocyte infiltration. Kyphosis or lung disease can hinder gland palpation in older adults. Both nodules and thyroid cancer rise with age; nodules appear in 50% of glands at autopsy. Childhood neck or ionizing radiation increases cancer risk, which begins declining four decades after exposure.
+- **Rash:** 4% to 6%, the most common
+- **Agranulocytosis:** 0.1% to 0.5%, the most serious
+- **Rare:** vasculitis, severe polyarthritis, cholestasis (methimazole)
 
-**Nodule evaluation does not differ by age**; malignancy affects 7% to 9% of nodules, higher in men. Incidental nonpalpable nodules and multiple nodules carry the same risk as solitary palpable lesions of equal size. Dedicated ultrasound documents 3D dimensions, cervical nodes, and low-risk spongiform or noncalcified mixed patterns. Five high-risk features increase suspicion, though Thyroid Imaging Reporting and Data System (TI-RADS) omits Doppler vascularity:
+For fever, sore throat or mouth ulcers, stop it and take an urgent blood count. After a major reaction never restart either drug<span class="study-source-link"> (Harrison 22e)</span>. Radioiodine is then an option<span class="study-source-link"> (ETA, 2015)</span>.
 
+**Radioiodine** is preferred when overproduction persists.
+
+- **Before:** methimazole may help the old, also before surgery. Stop it 3 to 5 days before radioiodine; continue the beta blocker.
+- **For 5 days:** contact precautions. Plan the disposal of incontinence pads.
+- **After:** test every 4 to 6 weeks until the replacement dose is stable.
+- **Still overactive:** full effect can take 2 to 3 months<span class="study-source-link"> (Harrison 22e)</span>. Consider methimazole until 6 months, then consider further treatment<span class="study-source-link"> (NICE, 2023)</span>.
+- **Result:** normal function after a toxic nodule; after Graves disease, hypothyroidism and possibly worse eye disease.
+
+**Surgery**, fastest but riskier in the old, is for cases such as thyroid cancer or severe eye disease.
+
+<p class="section-sources">Sources: <a href="?chapter=98#p1549">Hazzard pp. 1549–1550</a>; Harrison 22e, p. 3036; NICE guideline NG145, 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7f4a3ed0b5c9a81e1780006a">Asked 1x · 2023</a></p>
+
+## A nodule in the thyroid: who needs the needle
+
+Every nodule, felt or found by chance, gets a **TSH** and a thyroid ultrasound, at every age. Dedicated ultrasound documents 3D dimensions, cervical nodes, and the high-risk signs:
+
+- Microcalcifications on ultrasound: a high-risk sign
 - Hypoechogenicity
 - Irregular margins
 - Taller-than-wide shape
-- Microcalcifications
 - Intranodular vascularity
 
-![Table 98-8: Indications and criteria for fine-needle aspiration of a thyroid nodule (p. 1555)](hazzard8e_ch98_table98-8_p1555.webp)
+Cancer is found in 7% to 9% of nodules, more often in men. Neck radiation or other ionizing radiation in childhood raises the risk of nodules. Most are benign, but their cancer risk is increased.
 
-Always measure **TSH** first when evaluating a thyroid nodule. If TSH is low, obtain a radionuclide scan because hot nodules rarely harbor cancer and skip biopsy. Otherwise perform ultrasound-guided fine-needle aspiration (FNA) for qualifying lesions, including within multinodular goiters.
+**What does not raise the risk:** a patient with many nodules has the same risk as a patient with one. A nodule found by chance has the same risk as a palpable one of the same size.
 
-Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (mRNA) molecular testing. Follicular lesion of undetermined significance (FLUS) follows the same approach. Follicular neoplasm (FN) requires scanning if TSH is low, or else further workup.
+If TSH is **low**, order a radionuclide scan before any needle. A hot nodule is rarely cancer and needs no fine-needle aspiration (FNA). Every other nodule goes by the table. FNA is ultrasound-guided.
 
-**Thyroid nodule ultrasound suspicion criteria and FNA actions**
+**Which nodule needs FNA**
 
-| Finding or cytology | Criteria or feature | Recommended action |
-| --- | --- | --- |
-| High-suspicion ultrasound | Abnormal nodes, solid hypoechoic ≥1 cm | Perform FNA |
-| Moderate-suspicion ultrasound | Isoechoic or hyperechoic solid ≥1.5 cm | Perform FNA |
-| Low-suspicion ultrasound | Mixed cystic-solid or spongiform ≥2 cm | Perform FNA or observe |
-| Very low risk | Purely cystic or <1 cm | No FNA required |
-| Nondiagnostic cytology | Inadequate specimen | Repeat ultrasound-guided FNA |
-| Malignant or suspicious | Confirmed or suspected cancer | Proceed to surgery |
-| AUS or FLUS | Indeterminate cytology | Repeat FNA or molecular testing |
-| FN or suspicious for FN | Indeterminate follicular pattern | Do a radionuclide scan of the thyroid if TSH is low or borderline low.<br>A functioning nodule is benign;<br>for a nonfunctioning one, repeat FNA, molecular testing, or both.<br>Lobectomy or thyroidectomy if suspicious for malignancy. |
+| What the ultrasound shows | FNA |
+|---|---|
+| Abnormal neck nodes | Yes |
+| Solid hypoechoic ≥1 cm | Yes |
+| Solid isoechoic or hyperechoic ≥1.5 cm | Yes |
+| Mixed cystic-solid or spongiform ≥2 cm | FNA or observation |
+| Purely cystic | No |
+| Under 1 cm | No, if the neck nodes are normal |
 
-**How to read thyroid nodule FNA size cutoffs and cytology (Table 98-8)**
+In a multinodular goiter, each nodule that meets the criteria is sampled, not the goiter as such. Other nodules stay under ultrasound follow-up.
 
-- **Ultrasound size cutoffs for FNA:** **≥1 cm** if high suspicion (solid hypoechoic, abnormal nodes); **≥1.5 cm** if moderate suspicion (isoechoic/hyperechoic solid); **≥2 cm** if low suspicion (mixed cystic-solid/spongiform); **no FNA** if purely cystic or <1 cm.
-- **Cytology pathways:** nondiagnostic → repeat ultrasound-guided FNA; AUS/FLUS → repeat FNA or molecular testing; FN → scan if low/borderline TSH (functioning = benign; nonfunctioning = repeat FNA and/or molecular testing, surgery if suspicious for malignancy); malignant/suspicious → surgery.
-- **First-step trap:** always check **TSH first** — if TSH is low, do a radionuclide scan because hot nodules rarely harbor cancer and skip FNA; no further aspiration after **two benign aspirates**.
-- **Memory hook:** the darker and more solid the nodule, the smaller the size you needle: **D**ark at **1**, **B**right at **1.5**, **B**ubbly (spongiform) at **2**, pure cysts never.
+**Memory hook:** **D**ark at 1, not dark at 1.5, **b**ubbly at 2 or watch, pure cysts never, bad neck nodes always.
 
-![Figure 98-5: Management algorithm for nodular thyroid disease based on FNA results (p. 1555)](hazzard8e_ch98_figure98-5.webp)
+**Exam:** On a chance CT, the solid 2 cm nodule with microcalcifications needs FNA (2021).
 
-### Benign nodular disease and compressive goiter
-
-Benign nodules do not turn malignant, though false-negative aspirates occur. Hazzard repeats ultrasound at 12 to 18 months and then every 2 to 5 years. Repeat FNA for growth or suspicious changes, and a nodule with **two benign aspirates** needs no further aspiration. Large nodules still require monitoring for pressure symptoms.
-
-> Current practice (not the book): Exam: after a benign aspirate, repeat ultrasound at 12 to 18 months, then every 2 to 5 years. Now: the European ultrasound class (EU-TIRADS) decides. Class 3 over 20 mm, or class 4 over 15 mm: ultrasound again at 3 to 5 years. Class 5 over 10 mm: repeat the aspiration. <span class="study-source-link">— European Thyroid Association (ETA), 2023</span>
-
-Large, often substernal goiters can narrow the trachea, causing dyspnea or wheezing. Esophageal compression from a large goiter produces dysphagia. Evaluate with neck computed tomography (CT), flow-volume loop, and barium swallow. **Surgery for mass effect** may be indicated even when the goiter is benign.
-
-### Differentiated thyroid cancer
-
-Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise mainly from follicular cells (papillary, follicular, anaplastic) or C-cells (medullary). Papillary carcinoma predominates, though older adults show more multicentric disease and recurrence.
-
-**Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75 (p. 1556).
-
-**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement.
-
-High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range; do not keep TSH suppressed after an excellent response to treatment<span class="study-source-link"> (ATA, 2025)</span>.
-
-Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
-
-> Current practice (not the book): Exam: surgery at any age; at 1 to 4 cm lobectomy may replace total thyroidectomy. Now: up to 2 cm lobectomy is the first choice, and the smallest papillary cancers may be watched without surgery. <span class="study-source-link">— American Thyroid Association (ATA), 2025</span>
-
-### Medullary, anaplastic, and thyroid lymphoma
-
-**Medullary thyroid carcinoma** arises from C-cells and lacks the sodium-iodide symporter, so it resists radioactive iodine. Primary treatment requires total thyroidectomy, plus universal *RET* genetic testing. Monitor calcitonin and carcinoembryonic antigen (CEA), and use radiation or TKIs for progressive disease.
-
-**Anaplastic thyroid carcinoma** is an undifferentiated tumor peaking at mean age 65. It often follows multinodular goiter or papillary carcinoma and presents as a rapidly enlarging neck mass. Median survival is 5 months with minimal treatment response, requiring early palliative care.
-
-**Thyroid lymphoma** typically arises in Hashimoto thyroiditis as a rapidly growing mass. Ultrasound characteristically shows an asymmetrical pseudocystic pattern. Diagnose by large-needle or surgical biopsy and avoid thyroidectomy. Treat with radiation and chemotherapy like other non-Hodgkin lymphomas.
-
-**Thyroid cancer types, diagnostic features, and primary management**
-
-| Tumor type | Cell or background | Key diagnostics | Primary management |
-| --- | --- | --- | --- |
-| Differentiated (papillary, follicular) | Follicular cells | FNA; excellent prognosis | Lobectomy or thyroidectomy, selective ¹³¹I |
-| Medullary | C-cells | Calcitonin, CEA, *RET* testing | Total thyroidectomy; radiation or TKIs if progressive |
-| Anaplastic | Undifferentiated (mean age 65) | Rapid neck mass; 5-month median survival | Early palliative care |
-| Thyroid lymphoma | Hashimoto thyroiditis | Pseudocystic ultrasound pattern; core or surgical biopsy | Radiation and chemotherapy; avoid thyroidectomy |
-
-**Thyroid nodule workup and benign surveillance**
-
-```flow
-Palpable or incidental thyroid nodule: check serum TSH and dedicated thyroid ultrasound (p. 1555)
-Serum TSH low (p. 1555)?
-yes: Order a radionuclide scan. A hot nodule is rarely cancer and needs no FNA.
-no: Take an FNA under ultrasound guidance if the nodule meets the criteria. After a benign result, or when the nodule does not meet the criteria, keep it under ultrasound follow-up. Repeat the ultrasound at 12 to 18 months and then every 2 to 5 years. After two benign aspirates, the nodule needs no further FNA. If it presses on the tissues around it, surgery may still be needed.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); ATA 2015 (high suspicion &lt;12 mo, low-intermediate 12–24 mo, very low ≥24 mo); NICE guideline NG230 (2022, recs 1.3.1, 1.3.4, 1.4.1–1.4.5); ATA 2025 (<2 cm lobectomy)</p>
+<p class="section-sources">Sources: <a href="?chapter=98#p1555">Hazzard pp. 1555–1556</a>; Harrison 22e, p. 3049</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6593d3a8fd894eded1a95488,mcq-453eb1451ecfa285a10933de">Asked 2x · 2025, 2021</a></p>
+
+## After the needle, big goiter, cancer
+
+**What to do with the FNA result**
+
+| The result | What you do |
+|---|---|
+| Nondiagnostic | Repeat ultrasound-guided FNA. |
+| Benign | Ultrasound follow-up. |
+| AUS or FLUS | Atypia or follicular lesion of undetermined significance.<br>Repeat FNA, molecular testing, or both.<br>Lobectomy or thyroidectomy if suspicious for malignancy. |
+| Follicular neoplasm, or suspicious for it | TSH low or borderline low: radionuclide scan.<br>Functioning: benign.<br>Nonfunctioning: as for AUS or FLUS.<br>TSH normal or high: consider molecular testing<span class="study-source-link"> (Harrison 22e)</span>. |
+| Malignant or suspicious | Surgery, usually total thyroidectomy (small cancer: see below). |
+
+### The benign nodule
+
+Benign nodules are thought not to turn malignant. They are followed because an aspirate can be falsely negative.
+
+Repeat FNA when the nodule turns suspicious on ultrasound, even without growth, or grows significantly. After **two benign aspirates** it needs no more.
+
+**Exam:** After a benign aspirate, repeat ultrasound at 12 to 18 months, then every 2 to 5 years.
+
+**Now:** After a benign aspirate, the European ultrasound class (EU-TIRADS) decides. Class 3 (isoechoic or hyperechoic) over 20 mm, or class 4 (mildly hypoechoic) over 15 mm: re-evaluate in 3 to 5 years. Class 5 (irregular shape or margins, microcalcifications, or marked hypoechogenicity) over 10 mm: repeat FNA<span class="study-source-link"> (ETA, 2023)</span>.
+
+### The goiter that presses
+
+A large goiter, often partly behind the sternum, can narrow the trachea and cause dyspnea or wheezing. Pressure on the esophagus disturbs swallowing.
+
+If you suspect compression by an untreated benign goiter, repeat ultrasound and TSH<span class="study-source-link"> (NICE NG145, 2023)</span>. Choose other tests by the question: neck CT for the part behind the sternum, a flow-volume loop for the airway, a barium swallow for the esophagus. **Surgery for mass effect** may be indicated even when the goiter is benign.
+
+### Thyroid cancer
+
+Most thyroid cancers are papillary. In older patients the disease is more often aggressive and multicentric, and it recurs more. Still, 5-year survival is 98% at ages 50 to 64, 97% at 65 to 74, and 88% from 75.
+
+**Types of thyroid cancer**
+
+| Type | How you recognize it | Treatment |
+|---|---|---|
+| Papillary or follicular | Most take up radioactive iodine. | Surgery at any age, by an experienced surgeon. |
+| Medullary | It comes from C-cells. They lack the sodium-iodide symporter, so radioactive iodine has no effect.<br>Calcitonin and carcinoembryonic antigen (CEA) follow residual disease. | Total thyroidectomy, and *RET* germline testing for every patient.<br>External radiation can be considered for extensive nodal or local disease in the neck.<br>Tyrosine kinase inhibitors are for progressive systemic disease. |
+| Anaplastic | A neck mass that grows fast, at a mean age of 65.<br>Often there is a multinodular goiter or a past papillary cancer. | Surgery, radiation and chemotherapy have limited benefit. Median survival is 5 months.<br>Palliative care joins the team. |
+| Lymphoma | It also grows fast, usually in Hashimoto thyroiditis.<br>Ultrasound shows an asymmetrical pseudocystic pattern. | Diagnose by large-needle or surgical biopsy, not FNA.<br>Radiation and chemotherapy work better than in anaplastic cancer.<br>No thyroidectomy. |
+
+**Exam:** In papillary or follicular cancer of 1 to 4 cm, without extrathyroidal extension or lymph node involvement, lobectomy may replace total thyroidectomy.
+
+**Now:** Up to 2 cm, on one side only and under the same conditions, lobectomy is the first choice. Some papillary cancers of 1 cm or less, without nodes, may be watched instead<span class="study-source-link"> (ATA, 2025)</span>.
+
+After surgery, high-dose levothyroxine to suppress TSH is recommended in high-risk disease. Beta blockers can soften its effect on the heart, and bisphosphonates its effect on bone. In low-risk disease, TSH in the lower half of the normal range is acceptable. Long-term suppression is not suggested in low- or intermediate-risk disease with no sign of recurrence<span class="study-source-link"> (ATA, 2025)</span>.
+
+Some patients need radioactive iodine for residual disease in the neck or spread outside it. Kinase inhibitors are for metastases that do not respond to it.
+
+<p class="section-sources">Sources: <a href="?chapter=98#p1555">Hazzard pp. 1555–1556</a>; Harrison 22e, p. 3049; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); NICE guideline NG145, 2023; ATA differentiated thyroid cancer guideline (Ringel et al.), 2025</p>
+
+## How common it is, and what age does to the gland
+
+Overt hyperthyroidism and overt hypothyroidism each affect 1% to 2% of older people. Subclinical hypothyroidism affects about 10% from age 65, subclinical hyperthyroidism 1% to 6% on a single test. Overt hyperthyroidism is twofold more common in women in old age, 10-fold in the young.
+
+Nodules and thyroid cancer become more frequent with age. At autopsy, half of all glands have a nodule. Under the microscope the old gland has more lymphocytes and fibrosis, less colloid and smaller follicles.
+
+<p class="section-sources">Sources: <a href="?chapter=98#p1549">Hazzard p. 1549</a>, <a href="?chapter=98#p1551">1551</a>, <a href="?chapter=98#p1553">1553–1555</a></p>
 
 ## Book quirks
 
 - Hazzard states that three of 19 hyperthyroid signs were found in more than 50% of older patients, whereas the hyperthyroid-signs table lists weight loss at exactly 50% [p. 1549].
 - Hazzard misprints 'Overt hyperthyroidism' directly under the Hypothyroidism heading on p. 1551.
-- Hazzard mistakenly groups lithium inside 'All compounds containing iodine, including amiodarone and lithium,' whereas lithium contains no iodine and Table 98-1 lists them separately on p. 1552.
+- Hazzard mistakenly groups lithium inside 'All compounds containing iodine, including amiodarone and lithium,'<span class="study-source-link"> (p. 1552)</span> whereas lithium contains no iodine and Table 98-1 lists them separately<span class="study-source-link"> (p. 1547)</span>.
 - Hazzard misprints creatine kinase as 'creatinine phosphokinase' on p. 1553.
 - Hazzard misprints increased systemic vascular resistance as 'decreased systemic vascular resistance' in subclinical hypothyroidism on p. 1553.
-- Hazzard prose prints subclinical hypothyroidism TSH cutoffs as mIU/mL and mU/mL instead of mU/L as shown in Figure 98-4 on p. 1553.
+- Hazzard prose<span class="study-source-link"> (p. 1553)</span> prints subclinical hypothyroidism TSH cutoffs as mIU/mL and mU/mL instead of mU/L as shown in Figure 98-4<span class="study-source-link"> (p. 1554)</span>.
 - Hazzard cites the TRUST trial as enrolling adults aged 60 or older, whereas TRUST enrolled adults aged 65 or older on p. 1553.
 - Hazzard refers to the 95% population reference interval (97.5th percentile) for disease-free TSH as a '95% confidence interval' on p. 1554.
 
@@ -326,23 +353,23 @@ no: Take an FNA under ultrasound guidance if the nodule meets the criteria. Afte
 |---|---|---|
 | Normal TSH in old age | The disease-free upper limit of thyroid-stimulating hormone (TSH) is 3.6 mIU/L at ages 20 to 29, and 7.5 mIU/L at 80 and older.<br>Free thyroxine (T4) stays unchanged. | <span class="study-source-link"><a href="?chapter=98#p1554">p. 1554</a>, <a href="?chapter=98#p1546">p. 1546</a></span> · <span class="exam-chip">2026, 2024</span> |
 | TSH target past 80 | Toward the upper limit of normal, up to 4 to 6 mU/L. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> · <span class="exam-chip">2025</span> |
-| Myxedema coma | Intravenous hydrocortisone before levothyroxine.<br>Load 200 to 400 μg, then 75 to 100 μg daily.<br>Older or coronary disease: low end of the load.<br>Avoid sedatives. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a></span> · <span class="exam-chip">2025, 2020</span> |
-| Amiodarone thyrotoxicosis | Destructive thyroiditis: corticosteroids.<br>Excess synthesis: methimazole.<br>Unclear: both may be started.<br>Amiodarone usually continues. | <span class="study-source-link"><a href="?chapter=98#p1547">p. 1547</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Myxedema coma | Draw blood for cortisol, then give intravenous hydrocortisone before levothyroxine.<br>Load 200 to 400 μg, then 75 to 100 μg daily.<br>Older or coronary disease: a lower load<span class="study-source-link"> (ATA, 2014)</span>.<br>Avoid sedatives. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a></span> · <span class="exam-chip">2025, 2020</span> |
+| Amiodarone thyrotoxicosis | Destructive thyroiditis: corticosteroids.<br>Excess synthesis: methimazole.<br>Unclear: both may be started.<br>Amiodarone usually continues. | <span class="study-source-link"><a href="?chapter=98#p1547">p. 1547</a>, <a href="?chapter=98#p1548">p. 1548</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Thyroid tests in severe illness | Triiodothyronine (T3) falls first.<br>Give no thyroid hormone. Repeat after recovery.<br>With the full set abnormal, mortality is 80%. | <span class="study-source-link"><a href="?chapter=98#p1548">p. 1548</a></span> · <span class="exam-chip">2026, 2020</span> |
 | Thyroid nodule: aspiration indicated | Abnormal neck nodes, or a solid hypoechoic nodule of 1 cm or more: fine-needle aspiration (FNA).<br>Solid isoechoic or hyperechoic: 1.5 cm or more. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
-| Levothyroxine dose in old age | At 65 or older, above all with heart disease, start with 25 to 50 μg tablets.<br>Step up by up to 25 μg, then 12 μg above 75 to 100 μg.<br>Full dose is under 1.6 μg/kg/day. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> · <span class="exam-chip">2025</span> |
+| Levothyroxine dose in old age | Start with 25 to 50 μg daily.<br>Known coronary disease: 12.5 to 25 μg<span class="study-source-link"> (Harrison 22e)</span>.<br>Step up by up to 25 μg, then 12 μg above 75 to 100 μg.<br>Full dose is under 1.6 μg/kg/day. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> · <span class="exam-chip">2025</span> |
 | TSH recheck on levothyroxine | At 6 weeks. Older adults may need 7 to 8 weeks.<br>Once stable, check yearly. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> · <span class="exam-chip">2025</span> |
-| Thyroid tests on amiodarone | Early, TSH rises for a while. Later, free T4 stays higher and T3 lower: no treatment needed.<br>With hypothyroid symptoms, check TSH first. | <span class="study-source-link"><a href="?chapter=98#p1547">p. 1547</a></span> · <span class="exam-chip">2025, 2021</span> |
+| Thyroid tests on amiodarone | With a normal gland, TSH may rise early; free T4 stays higher, T3 lower: no treatment needed.<br>With hypothyroid symptoms, check TSH first. | <span class="study-source-link"><a href="?chapter=98#p1547">p. 1547</a></span> · <span class="exam-chip">2025, 2021</span> |
 | Hyperthyroid signs commoner in the old | Apathy 41% versus 25%, old versus young.<br>Anorexia 32% versus 4%.<br>Confusion 16% versus 0%.<br>Constipation 15% versus 0%. | <span class="study-source-link"><a href="?chapter=98#p1549">p. 1549</a></span> · <span class="exam-chip">2023</span> |
 | Hyperthyroid signs that fade with age | Sweating 24% versus 95%, old versus young.<br>Heat intolerance 15% versus 92%.<br>Tachycardia 71% versus 96%.<br>Old means 70 and over, young 50 and under. | <span class="study-source-link"><a href="?chapter=98#p1549">p. 1549</a></span> · <span class="exam-chip">2023</span> |
-| Thyroid nodule: aspiration optional or not needed | Mixed cystic-solid or spongiform, 2 cm or more: FNA or observation.<br>Purely cystic, or under 1 cm: not required. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
+| Thyroid nodule: aspiration optional or not needed | Mixed cystic-solid or spongiform, 2 cm or more: FNA or observation.<br>Purely cystic, or under 1 cm with normal neck nodes: not required. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2021</span> |
 | Ultrasound signs of a risky nodule | Low echogenicity, irregular margins, taller than wide, microcalcifications, or vessels inside. | <span class="study-source-link"><a href="?chapter=98#p1555">p. 1555</a></span> · <span class="exam-chip">2025</span> |
-| Subclinical hypothyroidism at 65 or older | Persistent TSH 10 mU/L or higher: treat with 25 to 50 μg/day.<br>TSH 7.0 to 9.9: consider treatment. Below 7: test once a year. | <span class="study-source-link"><a href="?chapter=98#p1554">p. 1554</a></span> |
-| Repeating a high TSH before treating | TSH 4.5 to 14.9 mU/L: repeat in 1 to 3 months.<br>TSH 15 mU/L or higher: repeat in 1 to 2 weeks. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a>, <a href="?chapter=98#p1554">p. 1554</a></span> |
+| Subclinical hypothyroidism at 65 or older | Persistent TSH 10 mU/L or higher: treat with 25 to 50 μg/day.<br>TSH 7.0 to 9.9: consider treatment. Below 7: test once a year. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a>, <a href="?chapter=98#p1554">p. 1554</a></span> |
+| Repeating a high TSH before treating | TSH 4.5 to 14.9 mU/L: in 1 to 3 months.<br>TSH 15 or higher: in 1 to 2 weeks. | <span class="study-source-link"><a href="?chapter=98#p1553">p. 1553</a>, <a href="?chapter=98#p1554">p. 1554</a></span> |
 | Too much or too little levothyroxine | As many as 40% on replacement may have a low TSH: atrial fibrillation and bone loss.<br>Missing one 112 μg tablet a week averages 96 μg a day. | <span class="study-source-link"><a href="?chapter=98#p1552">p. 1552</a></span> |
-| Low TSH: overt or subclinical | Subclinical means normal free T4 and normal T3. A high T3 alone is overt disease.<br>Subclinical disease that persists is linked to atrial fibrillation, fracture and dementia. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1551">p. 1551</a></span> |
-| Treating subclinical hyperthyroidism | Repeat in 3 to 6 months. More than 50% persist.<br>Hazzard treats persistent cases.<br>Now: over 65, treat below TSH 0.1 mU/L. | <span class="study-source-link"><a href="?chapter=98#p1551">p. 1551</a></span> |
-| Antithyroid drugs | Methimazole is preferred: propylthiouracil risks liver failure.<br>Rash occurs in 4% to 6%.<br>Agranulocytosis occurs in 0.1% to 0.5%.<br>Graves disease recurs in over 60%. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a></span> |
+| Low TSH: overt or subclinical | Subclinical means normal free T4 and normal T3. A high T3 alone is overt disease.<br>Subclinical disease raises the risk of atrial fibrillation, heart failure and cardiovascular death. It is linked to fracture and dementia. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a>, <a href="?chapter=98#p1551">p. 1551</a></span> |
+| Treating subclinical hyperthyroidism | Repeat in 3 to 6 months. More than 50% persist.<br>Hazzard treats persistent cases.<br>Now, over 65: treat below 0.1 mU/L, consider at 0.1 to 0.39<span class="study-source-link"> (ETA, 2015)</span>. | <span class="study-source-link"><a href="?chapter=98#p1551">p. 1551</a></span> |
+| Antithyroid drugs | Methimazole is preferred: propylthiouracil risks liver failure.<br>Rash: 4% to 6%.<br>Agranulocytosis: 0.1% to 0.5%.<br>Graves disease recurs after the drug in over 60%. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a></span> |
 
 Figure 98-3 (p. 1548): reading thyroid-stimulating hormone (TSH) and free thyroxine (T4) together.
 
@@ -420,7 +447,7 @@ no: In high coronary risk, consider stress testing before starting levothyroxine
   - Do **not** routinely screen asymptomatic surgical patients without prior thyroid disease; in patients with known thyroid disease, check a **preoperative TSH** and consider postponing elective surgery until euthyroid.
   - **Hypothyroidism:** Optimal preparation before elective surgery is **2–4 weeks**. Missing levothyroxine on the day of surgery rarely causes clinical harm given its long half-life; if oral intake is not possible for **>5 days** postoperatively, give **IV levothyroxine at 60%–80%** of the oral dose.
   - **Hyperthyroidism (non-thyroidectomy surgery):** Continue antithyroid drugs pre- and postoperatively and continue β-blockers with close cardiac monitoring.
-  - **Thyroidectomy:** Stop thionamides at surgery, resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
+  - **Thyroidectomy:** Discontinue thionamides (Ham's does not say when), resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 626–630</p>
 
@@ -443,9 +470,9 @@ no: In high coronary risk, consider stress testing before starting levothyroxine
 
 ## Israeli context
 
-לפי העלון הישראלי לאלטרוקסין, נוטלים את הטבלייה על קיבה ריקה עם כוס מים, רצוי לפני ארוחת הבוקר. כשערכי TSH משתנים, כדאי לברר אם המטופל נוטל גם ברזל, סידן או תרופה להפחתת חומציות הקיבה. העלון מציין שאזומפרזול ותרופות נוספות מקבוצת מעכבי משאבת הפרוטונים עלולים להפחית את ספיגת הלבותירוקסין, ומנחה לעקוב אחר תפקודי התריס ולשקול התאמת מינון.
+לפי העלון הישראלי לאלטרוקסין, נוטלים את הטבלייה על קיבה ריקה עם כוס מים, רצוי לפני ארוחת הבוקר. לפי העלון, תכשירי ברזל, תוספי סידן וסותרי חומצה יכולים להשפיע על ספיגת אלטרוקסין. הוא מבקש להפריד ככל האפשר בין נטילתם לבין נטילת אלטרוקסין. העלון מציין שאזומפרזול ותרופות נוספות מקבוצת מעכבי משאבת הפרוטונים עלולים להפחית את ספיגת הלבותירוקסין, ומנחה לעקוב אחר תפקודי התריס ולשקול התאמת מינון.
 
-אם הוחלף תכשיר הלבותירוקסין, העלון מנחה לבצע את ההחלפה בייעוץ רפואי אישי ולעקוב אחר המצב הקליני ובדיקות הדם בתקופת המעבר. לפני שינוי מינון על סמך תוצאה מפתיעה, מבררים גם על נטילת ביוטין, כולל תוספים לשיער ולציפורניים. הביוטין עלול לשבש את בדיקת המעבדה ולגרום לתוצאה גבוהה או נמוכה, בהתאם לשיטת הבדיקה.
+אם הוחלף תכשיר הלבותירוקסין, העלון מנחה לבצע את ההחלפה בייעוץ רפואי אישי ולעקוב אחר המצב הקליני ובדיקות הדם בתקופת המעבר. לפני בדיקת דם של הורמון בלוטת התריס, העלון מבקש מהמטופל לספר לרופא או לצוות המעבדה אם הוא נוטל או נטל לאחרונה ביוטין, גם בתוספים לשיער, לעור ולציפורניים. הביוטין עלול לשבש את בדיקת המעבדה ולגרום לתוצאה גבוהה או נמוכה, בהתאם לשיטת הבדיקה.
 
 <p class="section-sources">מקורות: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_14_102267524.pdf">מאגר התרופות של משרד הבריאות, עלון אלטרוקסין 50 ו־100 מק״ג, ינואר 2024, סעיפים 2 ו־3</a>.</p>
 
