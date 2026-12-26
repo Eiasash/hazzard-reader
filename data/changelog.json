@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1074",
+      "date": "2026-12-26",
+      "changes": [
+        "Seven Harrison lessons read in the order in which you need them: Ischemic Stroke, ST-Elevation Myocardial Infarction, Acute Kidney Injury, Fluid and Electrolyte Disturbances, Infective Endocarditis, Electrocardiography and Oncologic Emergencies.",
+        "New there: how much calcium to give for a high potassium, by Harrison and by today's guideline; the 300 mg and the 600 mg clopidogrel loading dose, each with its patients; the shock and the amiodarone dose with and without a pulse.",
+        "Harrison prints a wrong unit for magnesium after a myocardial infarction. The lesson says so and gives the right one: above 2.0 mg/dL, about 0.8 mmol/L.",
+        "122 facts are back in the explanations of 110 past exam and practice questions: the limit that decides, with this patient's number beside it.",
+        "Rivaroxaban 15 mg has one range everywhere: a creatinine clearance of 15 to 49 mL/min.",
+        "Tables: when the first cell lists several drugs or findings, all of them stand as the title of the row, not only the first."
+      ]
+    },
+    {
       "version": "v1073",
       "date": "2026-12-26",
       "changes": [
