@@ -105,7 +105,7 @@ def receipt(source, locator, sentence, continues=False):
 
 # Numeric tokens are compared as exact values. Never accept a substring of
 # another magnitude, an arbitrary multiplier, or a new unit without its value.
-NUMBER = re.compile(r"(?<![\d.])(?:(?<!\d)[−-])?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<!\d)\.\d+")
+NUMBER = re.compile(r"(?<![\d.])(?:(?<!\w)[−-])?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<!\d)\.\d+")
 SCALES = {
     "kg": ("mass", 10**9), "g": ("mass", 10**6), "mg": ("mass", 1000),
     "mcg": ("mass", 1), "μg": ("mass", 1), "ng": ("mass", Decimal("0.001")),
@@ -136,6 +136,40 @@ WRITTEN = re.compile(r"\b(" + "|".join(TENS) + r")(?:[- ]ו?(" +
                       r"))?\b|\b(" + "|".join(CARDINAL) + r")\b", re.I)
 
 
+# What a claim has to prove. A digit inside a name (COVID-19, VES-13, V4, HbA1c), the year of a named source and a
+# number word that counts nothing measurable ("one of them", "the two drugs") are words: a writer who had to prove
+# them took the name or the number off the page.
+YEAR = re.compile(r"19[5-9]\d|20[0-3]\d")
+AMOUNT = re.compile(r"\s*(?:IU|units?|kcal|calories|steps|patients|people|women|men|adults|participants|residents)\b", re.I)
+LIMIT = re.compile(r"\b(?:about|over|under|above|below|than|to|least|most|of|or|nearly|almost)\s*$", re.I)
+COUNTED = re.compile(
+    r"(?:[ -](?:or|to|and)[ -][\w-]+)?[ -](?:[^\W\d_]+[ -])?"
+    r"(?:days?|weeks?|months?|years?|hours?|minutes?|seconds?|doses?|tablets?|grams?|milligrams?|kilograms?|percent|"
+    r"points?|criteria|items?|thirds?|quarters?|half|halves|fold|times|sessions?|episodes?|visits?|injections?|"
+    r"met(?:er|re)s?|lit(?:er|re)s?|ימים|יום|שבועות|שבוע|חודשים|חודש|שנים|שנה|שעות|שעה|דקות|דקה|פעמים|מנות|נקודות|"
+    r"אחוזים|אחוז|קריטריונים)\b|\s+(?:or more\s+)?(?:out\s+)?(?:of\s+(?:the\s+|these\s+|those\s+)?|מתוך\s+)"
+    r"(?:\d|(?:two|three|four|five|six|seven|eight|nine|ten)\b)", re.I)
+
+
+def demanded(text):
+    """The quantities of a claim that need a source."""
+    text = normalized(text)
+    for match in NUMBER.finditer(text):
+        start = match.start() + (match[0][0] in "-−")
+        if re.search(r"[A-Z]", re.search(r"[\w/-]*$", text[:start])[0]):
+            continue
+        unit = UNIT.match(text, match.end())
+        if (YEAR.fullmatch(match[0]) and not unit and not AMOUNT.match(text, match.end())
+                and not LIMIT.search(text[:match.start()])):
+            continue
+        yield value(match[0]), unit[0].strip().casefold() if unit else ""
+    text = text.casefold()
+    for match in WRITTEN.finditer(text):
+        if match[3] and not COUNTED.match(text, match.end()):
+            continue
+        yield Decimal(CARDINAL[match[3]] if match[3] else TENS[match[1]] + CARDINAL.get(match[2], 0)), ""
+
+
 def quantities(text):
     text = normalized(text)
     for match in NUMBER.finditer(text):
@@ -157,6 +191,35 @@ def acuity(pair, claim, source):
     if a == c or a * d != c * b or not {(a, ""), (b, "")} <= set(source) or not {(c, ""), (d, "")} <= set(claim):
         raise ValueError("invalid acuity conversion")
     return {(c, ""), (d, "")}
+
+
+US = {name: (unit, Decimal(size)) for names, unit, size in (
+    ("lb lbs pound pounds", "kg", "0.45359237"), ("oz ounce ounces", "g", "28.349523"),
+    ("ft foot feet", "m", "0.3048"), ("in inch inches", "cm", "2.54"), ("yard yards", "m", "0.9144"),
+    ("mile miles", "km", "1.609344"), ("pint pints", "ml", "473.176"), ("quart quarts", "ml", "946.353"),
+    ("gallon gallons", "l", "3.785412"), ("psi", "kpa", "6.894757")) for name in names.split()}
+US.update({"fl oz": ("ml", Decimal("29.57353")), "fluid ounces": ("ml", Decimal("29.57353"))})
+
+
+def metric(pair, claim, source):
+    """A unit of the American source in the metric unit of the page: 10 lb is 4.5 kg, 101.5 °F is 38.6 °C."""
+    if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
+        return None
+    sides = [re.fullmatch(r"([\d.,]+)\s*-?(\D+)", normalized(str(pair[name])).casefold()) for name in ("from", "to")]
+    if not all(sides) or not (sides[0][2] in US or sides[0][2] == "°f"):
+        return None
+    amount, result, unit = value(sides[0][1]), value(sides[1][1]), sides[1][2]
+    if sides[0][2] == "°f":
+        exact, wanted = (amount - 32) * 5 / 9, "°c"
+    else:
+        wanted, size = US[sides[0][2]]
+        exact = amount * size
+    step = Decimal(1).scaleb(result.as_tuple().exponent)
+    near = exact.quantize(step, rounding=ROUND_HALF_UP) == result or wanted != "°c" and abs(exact - result) <= exact / 50
+    tokens = {token for token in claim if token[0] == result}
+    if unit != wanted or not near or not tokens or not any(number == amount for number, _ in source):
+        raise ValueError("invalid conversion to metric units")
+    return tokens
 
 
 def converted(pair, claim, source):
@@ -213,26 +276,34 @@ def _one_step(number, unit, inputs):
 
 def verify_claim(claim, evidence, lookup, question_inputs=()):
     fields = {"source", "locator", "firstSix", "sha256"}
-    if not isinstance(evidence, dict) or not fields <= evidence.keys() <= fields | {"continues", "conversions"}:
-        raise ValueError("use source, locator, firstSix, sha256 and optional continues or conversions only")
-    if any(not isinstance(evidence[k], str) or not evidence[k].strip() for k in fields):
-        raise ValueError("missing evidence field")
-    if not HASH.fullmatch(evidence["sha256"]) or len(evidence["firstSix"].split()) > 6:
-        raise ValueError("invalid sentence locator")
-    continues = evidence.get("continues", False)
-    if type(continues) is not bool or not isinstance(evidence.get("conversions", []), list):
+    if not isinstance(evidence, dict) or not fields <= evidence.keys() <= fields | {"continues", "conversions", "also"}:
+        raise ValueError("use source, locator, firstSix, sha256 and optional continues, conversions or also only")
+    also = evidence.get("also", [])
+    if not isinstance(also, list) or len(also) > 2 or not isinstance(evidence.get("conversions", []), list):
         raise ValueError("invalid evidence metadata")
-    source, locator = evidence["source"], evidence["locator"]
-    sentence = lookup(source, locator, continues).get(evidence["sha256"])
-    if not sentence or receipt(source, locator, sentence)["firstSix"] != evidence["firstSix"]:
-        raise ValueError("sentence or first six words do not match this locator")
+    # One claim may rest on up to three source sentences: the rule on one page, its number on another.
+    cited = set()
+    for row in (evidence, *also):
+        if row is not evidence and (not isinstance(row, dict) or not fields <= row.keys() <= fields | {"continues"}):
+            raise ValueError("a further receipt holds source, locator, firstSix, sha256 and optional continues only")
+        if any(not isinstance(row[k], str) or not row[k].strip() for k in fields):
+            raise ValueError("missing evidence field")
+        if not HASH.fullmatch(row["sha256"]) or len(row["firstSix"].split()) > 6:
+            raise ValueError("invalid sentence locator")
+        continues = row.get("continues", False)
+        if type(continues) is not bool:
+            raise ValueError("invalid evidence metadata")
+        sentence = lookup(row["source"], row["locator"], continues).get(row["sha256"])
+        if not sentence or receipt(row["source"], row["locator"], sentence)["firstSix"] != row["firstSix"]:
+            raise ValueError("sentence or first six words do not match this locator")
+        cited |= set(quantities(sentence))
     # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
-    facts, cited = list(quantities(claim)), set(quantities(sentence))
-    supplied = {token for pair in evidence.get("conversions", [])
-                for token in acuity(pair, facts, cited) or {converted(pair, facts, cited)}}
+    facts = list(quantities(claim))
+    supplied = {token for pair in evidence.get("conversions", []) for token in
+                acuity(pair, facts, cited) or metric(pair, facts, cited) or {converted(pair, facts, cited)}}
     # Only direct inputs may be operands. Never feed a result back into the pool.
     inputs = cited.union(*(quantities(text) for text in question_inputs))
-    for number, unit in facts:
+    for number, unit in demanded(claim):
         if (number, unit) in supplied or any(n == number and _compatible(unit, u) for n, u in inputs):
             continue
         if not _one_step(number, unit, inputs):
@@ -262,8 +333,10 @@ def claim_map(key, text):
     return {key + "@" + sentence_hash(s): s for line in text.splitlines() for s in sentences(line)}
 
 
-def changes(base, root, *, question_inputs=None):
+def changes(base, root, *, question_inputs=None, texts=None):
     after, new_items = evidence_units.snapshot(root, question_inputs=question_inputs)
+    if texts is not None:
+        texts.update(after)
     # Only complete published records approved on main have a source of
     # their own. Keep the addition and correction checks for those records.
     approved = read_object(base / APPROVALS, {"additions": {}})["additions"]
@@ -309,8 +382,8 @@ def changes(base, root, *, question_inputs=None):
 
 def check(root, base, reader):
     """Check only new teaching against the local sources and the base's approvals."""
-    question_inputs = {}
-    required, expired, additions, fixes = changes(base, root, question_inputs=question_inputs)
+    question_inputs, texts = {}, {}
+    required, expired, additions, fixes = changes(base, root, question_inputs=question_inputs, texts=texts)
     previous = read_object(base / LEDGER, {"claims": {}, "corrections": {}})
     data = read_object(root / LEDGER)
     allowed = read_object(base / APPROVALS, {"additions": {}, "unreadable": {}})
@@ -339,9 +412,13 @@ def check(root, base, reader):
     for key in current.keys() | prior.keys():
         if key in expired and key in current:
             issues.append(f"{key}: remove superseded evidence")
-        elif key not in required and key not in expired and (
-                key not in current or key not in prior or current[key] != prior[key]):
-            issues.append(f"{key}: unrelated evidence change")
+        elif key not in required and key not in expired and current.get(key) != prior.get(key):
+            # A better receipt for a sentence that stays is welcome, if it proves the sentence as a new one would.
+            sentence = claim_map(key.split("@")[0], texts.get(key.split("@")[0], "")).get(key)
+            if key in current and key in prior and sentence:
+                required[key] = sentence
+            else:
+                issues.append(f"{key}: unrelated evidence change")
     for key, text in sorted(required.items()):
         if key not in current:
             issues.append(f"{key}: missing sentence evidence")
