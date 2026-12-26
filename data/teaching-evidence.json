@@ -111790,12 +111790,6 @@
       "firstSix": "Cardiac cachexia Table 264-6 defined partially",
       "sha256": "933df1c6ad0b5a006ed7ba9bb571ea8b5effe8cd72a0b508c8dc194ff0a523d1"
     },
-    "study/77s/row/16b2710f3d075eb974b2@16b2710f3d075eb974b2e6fc6bac7da97958a005cc1fc14d2568c0f957cd8106": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Indications for implantation of an ICD",
-      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
-    },
     "study/77s/row/2f940ea1a16c133049c5@0d052731f5111308afc5c26466838cfd2a5b8b8376768b56cbac85b13224c0f5": {
       "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
       "locator": "p. 1161",
@@ -111813,42 +111807,6 @@
       "locator": "p. 1203",
       "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
       "source": "Hazzard 8e"
-    },
-    "study/77s/row/317138aa4caff8d9375d@317138aa4caff8d9375dd993bd9bb5d21224fc254034226ff2ca25a550d72bb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1204",
-      "firstSix": "20 mg daily vs warfarin 0.2",
-      "sha256": "fc4593f17793e7f1e7e87031fa62f7c51c1a600648046477863ca237f34f2e4d"
-    },
-    "study/77s/row/6667b4ef582fc793ac57@6667b4ef582fc793ac57e5e57d4d8299f297d9fcce091fe6d9145fdf06aff840": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1195",
-      "firstSix": "It is defined as greater than",
-      "sha256": "9f4173d14edabac76a07f3bd4ae8a65519263b8181c3a2c9c113d3cf1c0b9278"
-    },
-    "study/77s/row/97be033fabf8e658d0b1@4e4226a289250e583f494f43e6b0ec0e485d9bed06f9ea9c1f7cb55dd8b9b201": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
-    },
-    "study/77s/row/97be033fabf8e658d0b1@6ca5f4e7e0e24fa3654c5c9bbf316811692df29032e07d9f2379d32c32aa5649": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Switch to DOAC if unable to",
-      "sha256": "121480ef11d80696af873fea446d05dd599ad13f85ad58423d3742775944be9f"
-    },
-    "study/77s/row/97be033fabf8e658d0b1@6d6c415862edb211ca602ec30ffee914153bbc74ba6147bef671fde7cbc80d72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Valvular AF refers to AF in",
-      "sha256": "6ba3fc51b909804d83ba77b697e094156b7dd1f1424b8d85938b01de7dc6088d"
-    },
-    "study/77s/row/97be033fabf8e658d0b1@ea72b3fd12734ee1d2d7f13ecae1024121e67b1e8a3186a652880ef0c75b13e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
     },
     "study/77s/row/b2d864e3738371e5fafa@4822ae03fc53dcb99f891c3905fa21e187cabe93852f91d7753e591be0c7b24d": {
       "firstSix": "Anticoagulant therapy reduces stroke risk and",
@@ -111868,221 +111826,11 @@
       "sha256": "dde787d2804edf38dc4a6944dd32488e14164172ea75da2a3462ad690c572797",
       "source": "Harrison 22e"
     },
-    "study/77s/row/ee408e61351800aefb3d@8178ec795cb039e8da53ad2a88509ac912e142d1b62737400f0a13f930be3242": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "TABLE 77-5 INDICATIONS FOR CARDIAC RESYNCHRONIZATION",
-      "sha256": "c5ac626adbba9402d85e6fa754f7bb0451acccb8b068259b17f5a0d24a06c5c7"
-    },
-    "study/77s/row/ee408e61351800aefb3d@ff2dd9ae49d3593d9cbb32f7ba506fa72f4f378131412123fcfe82bb575745b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "The Mode Selection Trial showed that",
-      "sha256": "00c382f450cb0e5fc5317d8e898c3c248c1218cdf57615302467f8a7cf392f94"
-    },
-    "study/77s/row/f3c7ffaac2f96f2594c8@34769ea79fc32b23c06dba6a87bb58b1b965fbf4a87a627558dd9020928b86f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "TABLE 77-2 THREE TYPES OF VASOVAGAL",
-      "sha256": "f2a4b42032cff3960b5951b6b599d2e0e60defcb9dd5d937a05255242efab726"
-    },
-    "study/77s/row/f3c7ffaac2f96f2594c8@68c9781d2205df65d766f8200b438ec4354a92af934eef10ac770fb702dd57b5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "Conservative nonpharmacologic management such as counterpressure",
-      "sha256": "57b9717ae9c8a987e4846cb1dc17a832bdda53ae8438bff76e76744711d7e08a"
-    },
-    "study/77s/row/f3c7ffaac2f96f2594c8@dbfc75c7010e9385a826f7fd1f3b3f0a47ab872f8f7df06422d9d6d8b7a4414b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "TABLE 77-2 THREE TYPES OF VASOVAGAL",
-      "sha256": "f2a4b42032cff3960b5951b6b599d2e0e60defcb9dd5d937a05255242efab726"
-    },
-    "study/77s/sentence/067df652e405514cbfeb@067df652e405514cbfeba5003c4994c31b453f254987b59a23ec29612e952c4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Warfarin or apixaban only for nonvalvular",
-      "sha256": "76dde90f41ef83fd8e6c20852b2e0e1b60a6a0b2389acf68230ee1c0ba231344"
-    },
-    "study/77s/sentence/0cf17afefec5393b7b07@0cf17afefec5393b7b071e0a1338f7e8cfc324b463d8c1690dd278579f042b6c": {
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "locator": "p. 1161",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
-      "source": "Hazzard 8e"
-    },
-    "study/77s/sentence/1200c43048734cccd27a@92e0c76837ca0d538aacd2de5080d7b6ecfa59eac75db43d3b68f1fe609816ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "CHA2DS2-VASc 2 in men or 3",
-      "sha256": "71622cbfe52a95d8ca040e38a7e2626dfa52f934a1d6b2fd5ca3e94064a58ff3"
-    },
-    "study/77s/sentence/17b1e9b57b31757a022a@17b1e9b57b31757a022aa04c66e6017fbd3f1af52b480ffda60824533cb8ed2e": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The recommendation for rivaroxaban has changed",
-      "sha256": "3431569e32f663594079475789add8110a5a9b1d1bd6747f7e6409c9a1df9ba6"
-    },
-    "study/77s/sentence/248bc204819a54468a71@248bc204819a54468a71f4ca4da43f87258395766cdfa7456c0c308202b94e9a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "If ventricular pacing is expected to",
-      "sha256": "615494caa60b82a800ddd70c95837c659741e45304efeea7870ea90c91db2b71"
-    },
-    "study/77s/sentence/31280b2c2282a76a8378@31280b2c2282a76a8378b369eae21d5486061c5f34b298708733d9d6f926577d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In patients with acquired Mobitz type",
-      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
-    },
-    "study/77s/sentence/361dfa541a67c019e6b0@361dfa541a67c019e6b0f3f3280bed8a94ec6708dec7b4b1f7be4a2e0f4d6259": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1201",
-      "firstSix": "CCB are related to higher mortality",
-      "sha256": "023a2596025a2177b79065138585d390dcff7cffe0f7c57867c42d1b33a570a0"
-    },
-    "study/77s/sentence/36e9e6969a1e759c7240@36e9e6969a1e759c7240087744f5b508a86cb96a78564ec84c49beb1b0735d5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1200",
-      "firstSix": "Indications for pacing in patients with",
-      "sha256": "c6b1e35583551466458e5c7f37299e471ef037d9a5e96427367404c897bef3fd"
-    },
-    "study/77s/sentence/4184f7259b84891eacc4@4184f7259b84891eacc4c8845f491cc4636a81abc5153ce24d2ee163760f6647": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
-      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
-    },
-    "study/77s/sentence/451337d7ba231ff3cc0c@451337d7ba231ff3cc0c0eabc534b4423147f78bf81e94788a7c16cd503cda42": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "CrCl לא מומלץ לשימוש במטופלים עם",
-      "sha256": "92b97267c7d4b6804e8b9fe8d6205c6d187ae22c1c556f697549c0d8a047a61a"
-    },
-    "study/77s/sentence/4594a98c0a6d73d01dd3@4594a98c0a6d73d01dd373647a57a18f943ca8f33de04c8cd675b4fb27d95660": {
-      "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Renal impairment Treatment with dabigatran etexilate",
-      "sha256": "d7f6f88a7ab1c613c28be005674d2feedb4c3e146e220264ac282bd21080b478"
-    },
-    "study/77s/sentence/4e885699108d39cfef13@4e885699108d39cfef13ba0e36e303d98f69ea05f5e90f6f58f06f7763aad046": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Long-Term Rate Control",
-      "firstSix": "For patients with AF in whom",
-      "sha256": "95e7d82262cee736ab31281979d94dbbbb6da7face03da7376935016e387e1a3"
-    },
-    "study/77s/sentence/575d8a7e61121e84c07f@575d8a7e61121e84c07ffe805082a11110b2f01ae75b197ad0be0cd3c5364c92": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In patients with acquired Mobitz type",
-      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
-    },
-    "study/77s/sentence/65da18a45ea630be9221@65da18a45ea630be92212657ae3bccaf81ca49ee482bfa15552462a365545b91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "ACC/AHA/HRS guidelines on bradycardia 2018 suggest",
-      "sha256": "a476c0d516ad92484fe50959a0232657bd6fe3b4c8584d0777f30749c932cc8e"
-    },
-    "study/77s/sentence/67f5c224ec23e400ef64@22ac437c291da1ed76d1d6e410151b400e70ff480921545558040dbdde801474": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "A CHA2DS2-VA score of 2 or",
-      "sha256": "70bb37875557a825052f3b6246e29800fa7438294b68168cdbd609e7023055d8"
-    },
-    "study/77s/sentence/6a4136bad9ce95c22c7f@6a4136bad9ce95c22c7f8984b471b7257020052dcd649f2e04c4492fedbf91ef": {
-      "source": "Harrison 22e",
-      "locator": "p. 1950",
-      "firstSix": "In patients with subclinical AF lasting",
-      "sha256": "6d41d2e1af829155f3e03cd6e7b2693f2aab4d31646907057dc332845f789b5e"
-    },
-    "study/77s/sentence/707bbb64dafa88ec242e@466e54a29ca2d94f4b10764be2564d7fe8a1fdd326de882b7dcb5110d31974d0": {
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "locator": "p. 1203",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
-      "source": "Hazzard 8e"
-    },
-    "study/77s/sentence/86e22683310913cb1f77@86e22683310913cb1f7726960ee2f4ac690d18437e130976b0c5a85984065cb2": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Goals of Therapy With Rhythm Control",
-      "firstSix": "In patients with a recent diagnosis",
-      "sha256": "231c913540cc998103e1b7bd40ceba403d68497e60f52d3a3842f3d9319e5d0a"
-    },
-    "study/77s/sentence/8eab8fc20e6930f45452@8eab8fc20e6930f45452594e6767d896f2378dc5d8ae3485c34013b8bdce89e1": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
-      "locator": "PDF p. 39",
-      "firstSix": "Recommendation Table 6 Recommendations for implan",
-      "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
-    },
-    "study/77s/sentence/9ae2fb3abd11a0366c94@9ae2fb3abd11a0366c94e99d1d7a99ae7a64cf67c0c941f7c9a9ba4cd60cc5b0": {
-      "firstSix": "If andexanet is unavailable the results",
-      "locator": "p. 954",
-      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
-      "source": "Harrison 22e"
-    },
-    "study/77s/sentence/a25c8934fea1852f70f9@a25c8934fea1852f70f9da3bb094cdba0b0a53ad8b1f205393cb879318265ea5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1199",
-      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
-      "sha256": "6c03b73a4f67f347c3b9b3dca57fc24ce1b14039e4276ab764745ce91eebd692"
-    },
-    "study/77s/sentence/a5d698bce04cb1dc24c9@a5d698bce04cb1dc24c9a8bd9db820a75a64d2476e49ae56f0cc35bee81d8b34": {
-      "source": "guidelines/PMC11957271-ESC-2025-conduction-system-pacing-consensus-Glikson-Europace-fulltext.xml",
-      "locator": "section: Conduction system pacing for atrioventricular block in reduced left ventricular ejection fraction (≤40%)",
-      "firstSix": "Current ESC pacing guidelines state based",
-      "sha256": "bb0cb59b1de0b91cafbcd9d99b42e8bef77af52b2e8123285aa6b17da8c1c37c"
-    },
-    "study/77s/sentence/a94c47eecabc981b1fd7@a94c47eecabc981b1fd7c83e85574fd6d8d715f7197db655400c23eb5802abdd": {
-      "firstSix": "Additionally the company has confirmed that",
-      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
-      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
-      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
-    },
-    "study/77s/sentence/ab3e25528a804d8093c0@ab3e25528a804d8093c0e74254ac51a69250f6e11d7db13f4b774c1c9b677586": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: PREVENTION OF THROMBOEMBOLISM",
-      "firstSix": "For patients with ICH deemed at",
-      "sha256": "1bd3eff60f713ada017d0df2152c9ece3e320ab1cc6ba291c2d44deab1faf13d"
-    },
-    "study/77s/sentence/b0eacb3f8d854c795532@b0eacb3f8d854c7955324b130a0d417e0f94128d10cd9910743c6d5ef070ca1a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
-      "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3"
-    },
-    "study/77s/sentence/b8e8c38cf315b2161c41@b8e8c38cf315b2161c418c66cc55c24c1c95d7438ab5cd1424133069b3cde49e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/sentence/bd2abf287f8f71aadf20@bd2abf287f8f71aadf204bae2b23740c13e734b2b319008c6adc95d8790e152a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1201",
-      "firstSix": "The optimal heart rate goal is",
-      "sha256": "44acef42257fca324d21d7088a7b419bae7111b0112ac1356f7b4bfe085030a0"
-    },
-    "study/77s/sentence/c48322760670d03377d8@c48322760670d03377d8eb6c7179c6db0f33bfb69da9aa598c0983ba42185f21": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: RHYTHM CONTROL",
-      "firstSix": "In selected patients generally younger with",
-      "sha256": "47f28f709b7e2ea7d6dcc178a8ade89be019600a77ee387130f1ac3d77ec9686"
-    },
     "study/77s/sentence/c6c249c640fb5e873b0e@dc6620a64ff4ed3510f2bb3cb2490cc6c08cbefb14bf64156ae973c102ffd3b7": {
       "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
       "locator": "p. 1203",
       "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
       "source": "Hazzard 8e"
-    },
-    "study/77s/sentence/e4a38799a674a7210be4@e4a38799a674a7210be48efe8e869712590fad01cd24958b86d9450d0fb079bf": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "High Strong Dronedarone Worse outcomes in",
-      "sha256": "a040841c77f19dd2ba242873fbb1c72bc7a87e46eb6a6fe41e56d265379c6ea7"
-    },
-    "study/77s/sentence/fd29ab8aee994e42b60a@fd29ab8aee994e42b60a88aa0fc3b9c0b0946f37a7080a38da37fdbfe7cd4a1e": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "If used for atrial fibrillation or",
-      "sha256": "8d82657892a964ec96d24b210dd67718f9d76c8fc0f68d95dcc03478338a2e68"
     },
     "study/78s/sentence/23aba2a18405782959ff@23aba2a18405782959ff7865d62033a32e627a8e26d99245e9d8b460084a8489": {
       "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
@@ -134563,78 +134311,6 @@
       "firstSix": "Ablation of cava-tricuspid isthmus is effective",
       "sha256": "faa7844cf8a52a8409fdb4b947e81d6e271b6ffeec98489e526c08126bae0708"
     },
-    "study/77s/sentence/0436ce786a9cf4770838@0436ce786a9cf4770838afc236125c9e50bfd5d83d273470f5e710165c36fbf4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
-      "sha256": "6128e141fd9b9b83442b7b14c85101783de52d0da15c669a80927a8c1862926d"
-    },
-    "study/77s/sentence/4b0ad9333cf4fb8ccab1@4b0ad9333cf4fb8ccab1f7f612c9abb1b3dd509e9bfe3f9be3383f1bbc8a961b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "Treatments include withdrawing offending medications liberalization",
-      "sha256": "7f393d280c499a9dceac71d08a2d625b804dccd643a7a6aad11417fa494842de"
-    },
-    "study/77s/sentence/25b28a2e84bfcb93838a@25b28a2e84bfcb93838a05673a956100e8fe1a2423bbc4737cce32e5d15b3ea1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1194",
-      "firstSix": "Pharmacologic therapy includes midodrine or fludrocortisone",
-      "sha256": "e9b8ba785e5e7d65e97ad34cbb24b2aac3f479ed65b30eca09610795bec3db59"
-    },
-    "study/77s/sentence/99b220185918a46e04b4@1004f70baa884864c7a9940014859848b9203b461d668f6220ea3f8b35ea9d57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/sentence/113fa0727f37c427b10e@113fa0727f37c427b10e1e98321e5030f8a277b5858a94de9d783b9c5202308b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/sentence/f28ae69ec880640c82eb@f28ae69ec880640c82ebbb9592e73e69522b727670d8949a0f5afc186035fc5f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/diagram/9df0913e1bb1abaf96d3@88a484348542afeb515cabf51e36b7ef881d2586b8fdc7bc12cb616d19b60716": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/diagram/9df0913e1bb1abaf96d3@bf06e34566fefb6a8c1ac6b1c6b003e6fc7236279c9b6da74cd08643908a781a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Before initiation of anticoagulation a thorough",
-      "sha256": "19180635bea409e58fa0d11415f20932ed85206943226bac62895d3153e850d0"
-    },
-    "study/77s/diagram/faaf5becfc2466c547c8@faaf5becfc2466c547c8e62689b7a4fcc8a34b3351cd5d884343f50348793c68": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
-    },
-    "study/77s/diagram/478112b21a294578a2a3@134c815a517e361f1019d9052a0e27fd16445f17336ca22ff664aaa749bb607b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "TABLE 77-7 SCORING SYSTEMS FOR STRATIFICATION",
-      "sha256": "5225218a90c510abd0195040c4a37d2a82301595d444801d0db2aa34117a4c0b"
-    },
-    "study/77s/diagram/478112b21a294578a2a3@3fdb0e6907d7c561fd53c77dfd5031da30fed7bcb2b4397d30e30f978b18cba9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "A bleeding risk assessment using the",
-      "sha256": "1588276f85b02e8a739e9cbfec866788f2b07bd48cbad9df26b1da9a78db7261"
-    },
-    "study/77s/sentence/dd3a18e3bb245825a794@79a8be7a82f173aa3c0cacbb598e470dc5abe470000270fc2e75f2c97ffb88ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "At this time it is generally",
-      "sha256": "384cd95ff22dd6b0c26754f03d677f900e5319eae80efaf79a743ee8b5ea6936"
-    },
     "study/88s/sentence/dd4f48896ae707ea3718@dd4f48896ae707ea371884d18f81f4f5defaa84b59f80658057a46468b4a433f": {
       "source": "Hazzard 8e",
       "locator": "p. 1382",
@@ -135619,24 +135295,6 @@
       "firstSix": "Episodic dizziness less than 1 minute",
       "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
     },
-    "study/77s/diagram/d680418c98340628af81@eec9960e4574c87029da869ca67f031471ed2aa7ebea852a340bc491634a330a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "Warfarin for valvular AF regardless of",
-      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9"
-    },
-    "study/77s/diagram/d680418c98340628af81@59fdcd42f0cb0e68b836d1a29d44dde4310f041a1a0df631318eebcfcc51a93c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
-      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626"
-    },
-    "study/77s/diagram/d680418c98340628af81@e845bfe42ab2fa43acdf897a49270917909463ec937476c831bfab0b0cb8b74f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "used in patients with Child-Pugh class",
-      "sha256": "9789f390dae1a8416de12e51a9594e4c5036a667f433873387fa2f8ef43ecd24"
-    },
     "study/52s/diagram/2f43546b11d99d973916@211b1359bc2c4e97bbd7fcc2bc3a0377fc5316d7f9e2e04e7f0beddecba7e2e8": {
       "source": "Hazzard 8e",
       "locator": "p. 787",
@@ -135684,18 +135342,6 @@
       "locator": "p. 1127",
       "firstSix": "In fact a flat response in",
       "sha256": "518f9f88e3bc3eca34fbd89c5bc538b3aa0aab021dbc4fcfb18c7540645be412"
-    },
-    "study/77s/sentence/e5400dcb7865a4817cbf@e5400dcb7865a4817cbfe72b567e23c97b69e6ed2d0335cf21732cf38b7e2020": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "Patients with mechanical mitral valves should",
-      "sha256": "892b3d0bf518b3fb6afed626515920bac9b90ea8648c781f91e9a5f0d2ed97de"
-    },
-    "study/77s/sentence/d666bfaef7e9799077dd@d666bfaef7e9799077dd604d38955469bfe0fab5d5d79a64c797eac68912755c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "However if the patient has a",
-      "sha256": "e022c9be7b6147bd3bf9c9b7aaa2af2ef157c84877c927cf72e943095900ca94"
     },
     "study/101s/sentence/ca874b849c288c9653ec@ca874b849c288c9653ec249a7ab8a016ec514b9908d5f19bb53414f20689c988": {
       "source": "Hazzard 8e",
@@ -148226,66 +147872,6 @@
       "locator": "p. 1140",
       "firstSix": "Low-molecular-weight heparin also improves clinical outcomes",
       "sha256": "61b7967ccbc6091ef6cdbb241c9e92d3cf945464968140e12e8d716959ad3cb4"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@13a1e66bace3d25bccf51540e5ac3cb73ac23823527c009241e45f0a47e11456": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2 DOSAGE AND ADMINISTRATION Reduction of",
-      "sha256": "bc396041891229c1fd4d2fba9a96aeb7ad17c63d16f8a4349c34564ccb97e5d6"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@04daeed038c03e13bc67273de04fbdf487a4c448ee9b03a2b43b81b160c78152": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "2 מיקרומול/ל ומעלה איור133 מ ג/דצ",
-      "sha256": "a3e5cdde7697d64a52c69b36321dfb9ffd9ac9bd4f1cd3a29204fa0b35d9ac94"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@33c133387cbdc23138231305729f54e858843b89a7f1e321873f0839cf9020ce": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "2 מיקרומול/ל ומעלה איור133 מ ג/דצ",
-      "sha256": "a3e5cdde7697d64a52c69b36321dfb9ffd9ac9bd4f1cd3a29204fa0b35d9ac94"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@97d696586f018705a02ba7d5dcb8aad4679baa988da6f6d35d31f62cce2e3057": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
-      "sha256": "0a4282c2199a738abf8eb03aecea282b965d63c1a096f41d41d345742833109f"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@49e651b38bcf685970d6de27611e2cbc2d4b73e9c829048df07f7b149cd98514": {
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
-      "locator": "section: Chronic Kidney Disease (CKD)/Kidney Failure",
-      "firstSix": "For patients with AF at elevated",
-      "sha256": "ebbc3335a51657c6d0160824ca469eec9d9885af3a907bc5012e8e444910c92c"
-    },
-    "study/77s/row/fbd5266adc1b3488af0a@73f778ca889e6c914a757d0590a26c3c42ffdd8a45b895b1b7d5022cf67cca39": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "High Strong Rivaroxaban for long-term treatment",
-      "sha256": "fe6d0c41ac3f251f432caecaf213421ce7cc429791ca85dda7534d8b5a51d375"
-    },
-    "study/77s/sentence/9cff52c796cb63b64c8c@9135b010e5b4e0446b789fb2c68a5295007bafef121f5a68ba73ce848140550d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1205",
-      "firstSix": "Apixaban reduced the rate of stroke",
-      "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e"
-    },
-    "study/77s/sentence/0259723ce6fa806c49a5@0259723ce6fa806c49a5113ed871fd176c92f6d2f4b41cbed59ff624d4fc20e3": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.1 In patients with at least",
-      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
-    },
-    "study/77s/sentence/fd4c39c5fd4b727513ca@fd4c39c5fd4b727513ca11da68baf50acc0af32a57af5a262abd9f37cce948bc": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "2 מיקרומול/ל ומעלה איור133 מ ג/דצ",
-      "sha256": "a3e5cdde7697d64a52c69b36321dfb9ffd9ac9bd4f1cd3a29204fa0b35d9ac94"
-    },
-    "study/77s/sentence/6b57db37d57e456664ef@6b57db37d57e456664efe44b31671b9d6c6b8624e3e684f945b6af1dda6f4e74": {
-      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "מטופלים עם פגיעה כלייתית פגיעה כלייתית",
-      "sha256": "0a4282c2199a738abf8eb03aecea282b965d63c1a096f41d41d345742833109f"
     },
     "study/83s/sentence/6ed9bb1b7c0e83278bb3@6cdf30f1eb5fe8556fa1aa68be24ad74a84fff483ccc25206315a1612b3677c4": {
       "source": "Hazzard 8e",
@@ -363052,18 +362638,6 @@
       "firstSix": "Ulcers that recur after partial gastric",
       "sha256": "91734f68c139a814ae99ff5db1f6639e71bf16a925784e96d96f4aa0379705a7"
     },
-    "study/77s/sentence/343e95a1ffcc36fe5669@343e95a1ffcc36fe566933ff76073a9c0a363c8cd6adcead60533611e328c1d1": {
-      "source": "basic/2022/questions.pdf",
-      "locator": "PDF p. 58",
-      "firstSix": "השכיחות באנשים מעל גיל80 הוא סביב10",
-      "sha256": "40070d4923cf821e63aef3c8fc19e8685dc08c9057e00406a749658025ac45df"
-    },
-    "study/77s/sentence/d8670f904ec6ad867ea1@d8670f904ec6ad867ea1224a550169137007238e87d1901b93971ac6f793973a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "The prevalence in humans over age",
-      "sha256": "0762ad96bf71a4f43de66a422b28e052d0b4b0f9e257da85eba9c47611d7129a"
-    },
     "study/101s/sentence/492af94962cde6097b82@492af94962cde6097b82ab964968d7b3e07c0f3356959c7beba10e6fcf5a48ee": {
       "source": "Harrison 22e",
       "locator": "p. 2841",
@@ -363280,12 +362854,6 @@
       "firstSix": "1.6 Microsatellite Instability-High or Mismatch Repair",
       "sha256": "55683bd16ee555439acdc55763ebb258250b33868f265aa41c8ee6a8cfc39217"
     },
-    "study/77s/sentence/e175100e49cc45e249ab@e175100e49cc45e249ab3674069a37bc680b88abe0f0b80bcd14e964f476a875": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "AF is diagnosed by electrocardiogram ECG",
-      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
-    },
     "study/88s/sentence/2120d8bd217f306f490b@2120d8bd217f306f490b9afa9a421ba5267e633a8e28d91aa5d14b7bb84ebaa7": {
       "source": "Harrison 22e",
       "locator": "p. 559",
@@ -363303,12 +362871,6 @@
       "locator": "p. 3299",
       "firstSix": "A low urine calcium 50 mg/24",
       "sha256": "b2a84dd3f9a7902a1f7a3a888ce3c33b112da729bfe0b895e023b69b2cd56b13"
-    },
-    "study/77s/sentence/e6ef70aea30cda8e0a26@e6ef70aea30cda8e0a2650732542458a2c482295169fc80f8efa08cac36063ae": {
-      "source": "Harrison 22e",
-      "locator": "p. 951",
-      "firstSix": "The precision of INR determination varies",
-      "sha256": "afaccda58eea2a0d276604c18074f6d8f961926d19cf81d27fd17a5e622ce351"
     },
     "study/88s/sentence/f87df34215bbfa4b083d@f87df34215bbfa4b083d0baf020a22eca1e853e92b0569421fe2a53ad692d30d": {
       "source": "Harrison 22e",
@@ -363351,12 +362913,6 @@
       "locator": "p. 2265",
       "firstSix": "Mycophenolate has recently been shown to",
       "sha256": "10221b98a75144c30f996424ad25b7c03e2f5076e53322a79e47115d9e7d0fcf"
-    },
-    "study/77s/sentence/d6951d8e22455c5cc1d1@d6951d8e22455c5cc1d1e8002842fbeb04b341d6aabd174bcb24ff1b4c4da283": {
-      "source": "Harrison 22e",
-      "locator": "p. 953",
-      "firstSix": "For qualitative assessment of anticoagulant activity",
-      "sha256": "2ce51f847be54862f28b0d3f05088a935a8f115adaeb4f78b19dbe650d87c119"
     },
     "study/107s/sentence/164869f6ba3e9283cc68@164869f6ba3e9283cc68215031acac18bf5e24d0a890064628a21738dacf6b52": {
       "source": "Harrison 22e",
@@ -363405,18 +362961,6 @@
       "locator": "p. 2265",
       "firstSix": "Treatment Corticosteroids can result in substantial",
       "sha256": "e24012efb639dda061f60c61c8d4bfe92d970ba24a5eb8d32ac9f12f91310eb3"
-    },
-    "study/77s/sentence/049b72145d06117d06f2@049b72145d06117d06f21c29ff635e25b4977b04a6fed91e6422b830fe0e77c9": {
-      "source": "Harrison 22e",
-      "locator": "p. 953",
-      "firstSix": "Idarucizumab is licensed for dabigatran reversal",
-      "sha256": "de88c9c77ec0f5c89d5eabf71d79ddb3e53195ce6416379cfeb6166021fc061f"
-    },
-    "study/77s/sentence/95c2260491ca06e2f6b6@95c2260491ca06e2f6b6a459c6da46e5f1db36fcb4c0a4da6001855952f96cf5": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "If the INR is over 10",
-      "sha256": "3fc16f311eb38ace4e93063bfd82e81fc1b9a82fdfb6e3fcbc497bcadbfeeaaa"
     },
     "study/51s/sentence/083d58900fce806d9088@083d58900fce806d9088d19460ce2247ad0ec0f55912b94b2ec10ef065e846f8": {
       "source": "Harrison 22e",
@@ -363472,12 +363016,6 @@
       "firstSix": "Prompt diagnostic investigation is necessary to",
       "sha256": "e9307a2406754af26f87710f790cdff5299cdb9fdf1b4fe47793406c2a5b1f9d"
     },
-    "study/77s/sentence/b76c1164428a2de05def@b76c1164428a2de05def457ea9a8625b3f8d58c24c9509cdb7ca19397535e2b7": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "In asymptomatic patients whose INR is",
-      "sha256": "c3605704c0be7595283eead7b291eee24361005ae2ea088a58f0bb2019e9dd7a"
-    },
     "study/80s/sentence/ca42239815b5a5f59b3a@ca42239815b5a5f59b3a04da1010c6cfdddaf719d18ba0218f3b8fdca2b01fc2": {
       "source": "Harrison 22e",
       "locator": "p. 2264",
@@ -363496,12 +363034,6 @@
       "firstSix": "Following the first thrombotic event APS",
       "sha256": "08439145a43d87dddf738a97272c80c9d15fd3ef77dc4b7a5522d507b276eadb"
     },
-    "study/77s/sentence/29b7625f4c8ef4f268c9@29b7625f4c8ef4f268c9b7f79f91d560e6a4049f37c4d6e03244ce924911f2d9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1932",
-      "firstSix": "Atrial tachycardia or flutter with preexcitation",
-      "sha256": "174495dc95918c72ebb5dc30bc2de8436355ffcf379558fd38db2a08ac4fc185"
-    },
     "study/91s/sentence/b97693b884a091a1190e@b97693b884a091a1190e766cd5bd6ef4dc28d4343c16ad0e928223ae3dd7ae6c": {
       "source": "Harrison 22e",
       "locator": "p. 555",
@@ -363519,12 +363051,6 @@
       "locator": "p. 2535",
       "firstSix": "The effect of the PPI on",
       "sha256": "879989f80b86aa99c02ce9296954b3f504df1cd6e05a6679f8f75a27813fb2e7"
-    },
-    "study/77s/sentence/15017b98edbe21206621@15017b98edbe21206621589377bf1fdacf2a5b2dfb25c6516ed98c526d35ee9a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1949",
-      "firstSix": "TREATMENT Atrial Fibrillation The treatment and",
-      "sha256": "9ac23cf0a566235f51918f4e3f5d865ec79707cb565c37b3e6389e1061cd14a7"
     },
     "study/96s/sentence/313c324a9b84199bc0df@313c324a9b84199bc0dfa21932f0a7bf7e36f99515bef7a258ed635ab7982f0b": {
       "source": "Harrison 22e",
@@ -363621,24 +363147,6 @@
       "locator": "p. 1173",
       "firstSix": "The classic signs of heart failure",
       "sha256": "12b9c8cad5ef0241c377024257451d53c32d83c973b3d616fb060812295630ca"
-    },
-    "study/77s/sentence/344070ce9d7260a8da63@344070ce9d7260a8da63c5cbf333bd6fef7c54e5a679de57f1cd3abca6204849": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Intravenous administration of 1-2 g of",
-      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
-    },
-    "study/77s/sentence/943d64980cdf02a7912d@943d64980cdf02a7912dabd6f36408ce86a2fa67aa9b8c59eb8eab390fd6a3cc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1927",
-      "firstSix": "Conversely atropine isoproterenol and exercise improve",
-      "sha256": "17006ae3e61d0f1885d63158da63209b47e7afe1d51b85a5f6148dd4fe938880"
-    },
-    "study/77s/sentence/ea923a0e3769c6ab5575@ea923a0e3769c6ab5575b9a6b6d1c892048a5215b0cb0e28d919d4e199338aad": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Causes of QT prolongation include electrolyte",
-      "sha256": "ec18e621c6a74d0208c9f3d92c089e33852747b77cb18a032f24e6760a0859fd"
     },
     "study/80s/sentence/002dcab79df55dbf5d62@002dcab79df55dbf5d629c232ccf8b59ba232161c476c003bf74613601d07b0c": {
       "source": "Harrison 22e",
@@ -395573,26 +395081,6 @@
       "locator": "PDF p. 65",
       "firstSix": "For patients who experience a second",
       "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
-    },
-    "study/77s/row/e8a4b6c76786ab5a1a4f@e8a4b6c76786ab5a1a4ff6bfbb8e7687bf9e916d3d9c098cae32aaff1af08986": {
-      "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
-      "locator": "section: use_in_specific_populations",
-      "firstSix": "Avoid the use of XARELTO in",
-      "sha256": "a2f6ec30e3acb3bc5541dc2e44c6c54feebb10a6e2386c989205b1b1282c28dc",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 952",
-          "firstSix": "DOSING For prevention of stroke in",
-          "sha256": "2e72d3684067163beda1260a3a189c66490406d7acbed3da5460f37355a28e08"
-        },
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: RESULTS",
-          "firstSix": "The recommendation for rivaroxaban has changed",
-          "sha256": "3431569e32f663594079475789add8110a5a9b1d1bd6747f7e6409c9a1df9ba6"
-        }
-      ]
     },
     "study/81s/sentence/f293f7ab531a143570b0@f293f7ab531a143570b039a17e9fcef1c972639c3cbe430b6611c31ca5efa60f": {
       "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
@@ -453167,6 +452655,1556 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/77s/row/01437c38d20a8af31e03@007f5b158e933767de1aead29e1f557af1070024e5a6aa1afea75e136e0261bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Management for stroke prevention in patients",
+      "sha256": "3a2f449ff94361db79a3d33c5ca0a3286317fe063ba48168b51ae52ae21cc594"
+    },
+    "study/77s/row/01437c38d20a8af31e03@705307a20f16101b0b48bc551732fbb9fa339abe3d3d56505fdd5e7a48972360": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Ablation of cava-tricuspid isthmus is effective",
+      "sha256": "faa7844cf8a52a8409fdb4b947e81d6e271b6ffeec98489e526c08126bae0708"
+    },
+    "study/77s/row/166a7a622b4d6bd15216@166a7a622b4d6bd152164c028a956b98457aab01310063a0ac904bf8e2c440f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "study/77s/row/16758f942614ca8a43a4@047e2f16dd050488b28f03bd832cb01e4110a8deb8c043a447f486c3b3261ea8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Ibutilide or procainamide IV for pre-excited",
+      "sha256": "7374ab87b65bd1030563c6ca7269304e71c374317ed93241ece6e72a90d40789"
+    },
+    "study/77s/row/16758f942614ca8a43a4@c944ec76933091cd001bc9010bc1c7546ef3ed2889fd6f24e6359f500abd3b7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+    },
+    "study/77s/row/16db218f87a32a544934@16db218f87a32a5449346b5e1fb79ae6eb152ae5a2395bd8dd72be09573c9142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "study/77s/row/24bbce0d1584642a3384@1f56feb5bd292d987043f2f407e017ff9d3f9e083ff56009b48e026296d25699": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "study/77s/row/24bbce0d1584642a3384@f8f5b0e2f54434b066fa6a92926ff04932df2de5868285ac8575c970d160a8b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "study/77s/row/2bc8f4669901c6ec6208@3b56411de0e2adbc080747d1e9ca5b4a9fabfd9201f508f064a498bba97020fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "When symptomatic or infranodal AV block",
+      "sha256": "9d7d6dfdcef0150741d40db2c3bab767cb0da530ca44d0e5ac86bf0861d2eaf5"
+    },
+    "study/77s/row/2bc8f4669901c6ec6208@543e2cc01a431aec3fc84c597a606dfe4ccf5878f9a961c94465491103ec0214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz 1 AVB P waves with",
+      "sha256": "d4a3d459df38f3b107f41a0e3eddd5b230e4b973825aa8a659aed2e5c6471a0e"
+    },
+    "study/77s/row/2eb2bc7ab2a636161f3b@1ce7d6423363f81e0c77bedca6bc8650b62fb74c0a34de84ba368e500511c9dc": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 In patients with at least",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
+    },
+    "study/77s/row/2eb2bc7ab2a636161f3b@6ae86d8f43516e3dd35a55724fd8e82acc67cd933ee193f88868cd22e34d229b": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "על מטופלים עם פגיעה כלייתית חמורה",
+      "sha256": "032e49e29f48826788af6de248e02de0185fb3a407d5e6f61b9fe1c691089b74"
+    },
+    "study/77s/row/2eb2bc7ab2a636161f3b@e43508b77527ff5145d6b8dbb21007f09d044e7e7ec75499a62c1243f5778802": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "DOSING For prevention of stroke in",
+      "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2 DOSAGE AND ADMINISTRATION Reduction of",
+          "sha256": "bc396041891229c1fd4d2fba9a96aeb7ad17c63d16f8a4349c34564ccb97e5d6"
+        }
+      ]
+    },
+    "study/77s/row/321305e553eee9d7b3fd@382f3e280579212b3557d1aced81b204e9706b62f6dce643607608aecf0eb0d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+    },
+    "study/77s/row/321305e553eee9d7b3fd@ca93f9d281604e435a000878d58e57edcfb3a0e2ac04c81c526534f4c8902cdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz type II AVB P waves",
+      "sha256": "b863b53f2ec0ea9696f3fa4b7d10e9b4708e57f3606029286064e19221193c11"
+    },
+    "study/77s/row/3b0631e8b4edf40099d5@6a185b053507bf9a0b8f4c6861eb483394699e6cb586f3768f9d89e90a80b5da": {
+      "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "Avoid the use of XARELTO in",
+      "sha256": "a2f6ec30e3acb3bc5541dc2e44c6c54feebb10a6e2386c989205b1b1282c28dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "used in patients with Child-Pugh class",
+          "sha256": "9789f390dae1a8416de12e51a9594e4c5036a667f433873387fa2f8ef43ecd24"
+        }
+      ]
+    },
+    "study/77s/row/3b0631e8b4edf40099d5@a74224da867debbe4e54b29ae79833e0e0e9ada1d9c4ec95f75f16ebcfc26f2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "However full-dose dabigatran and rivaroxaban are",
+      "sha256": "48bfee846a39676de32a498ecccc4f5ed14a7585268b9b1dfbaca7139cd32287"
+    },
+    "study/77s/row/3b0631e8b4edf40099d5@f671ca49f1400f749522fe3b9364ddfade5b61578c9f1bcc9685e511cca9cf8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "DOSING For prevention of stroke in",
+      "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
+    },
+    "study/77s/row/3b0631e8b4edf40099d5@fcc7f14fc3cc5a6c249f5b9f6dad55595f7f69866e80675647248bb05c1b5c06": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "DOSING For prevention of stroke in",
+      "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
+    },
+    "study/77s/row/3ba11517d8c5c571e590@3ba11517d8c5c571e59046e52d2f826ceb92a7dfd2f15728321d2d920e1982b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Amiodarone and dofetilide can be used",
+      "sha256": "72e457c2b3478a246e8e485de248c42c251404eb87c8cdad1e6659e8c8788262",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Amiodarone Procor ד",
+          "sha256": "a7c101ecd93f163f2278ea7887edfc36836583b43e09dccf08e725a2e2cd3b2f"
+        },
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 48",
+          "firstSix": "Dofetilide ג",
+          "sha256": "a1e8061daf7bdec885ec6a4d73ebe202bc78e59b63c21024038a48bbea51c8cc"
+        }
+      ]
+    },
+    "study/77s/row/49dda9631b17f285cd41@49dda9631b17f285cd41c21ed4ddc60fc7b7090f26308d5e59ad26d2ec41dd48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "מטופל עםEF 35 NIHA III חצי",
+          "sha256": "f526287c408b611fd7bdf5da0067865c77a2e257260daa4a80fd57104e9d9d12"
+        }
+      ]
+    },
+    "study/77s/row/4d75070b64472d76e93c@9345122f5ed3b6dfab3a1a14184ec7c820ec5f01b297c21cca0ad2ba3040500d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "First-degree AVB P waves associated with",
+      "sha256": "f47dfaa0d539f84ff6db2d5ddeef73b5db169ce7f7c47404a2f5d0e7ca112146"
+    },
+    "study/77s/row/4d75070b64472d76e93c@c6a33d81600b7539aa10b9ed5c2bf34a89ffb90c357bd31fd7a1d975aff46098": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In first-degree AV block permanent pacing",
+      "sha256": "58a911b95cf41a34b30acb3efd9cefef0927a614eae04482dd509bebe4701818"
+    },
+    "study/77s/row/4ee835e10478df3c2057@4ee835e10478df3c205735c18714e507f30dbc3e44d82c3dbbdf83a3dcd86da8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Synchronized cardioversion for acute SVT with",
+      "sha256": "d89882434fb402d3ad5764ddedde5610dca3d54151d4b03d5835efc3c8d7f0af"
+    },
+    "study/77s/row/56637f645163bed32db0@63ee5fe39d732fd82126b7df422baac60ce70611db8fdd47e9a9602cb2d4b432": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2 DOSAGE AND ADMINISTRATION Treatment of",
+      "sha256": "e427586be54cf1d0f1aa13be0228e137453ac9c1f6cc61aff3abf97193534101"
+    },
+    "study/77s/row/56637f645163bed32db0@965752eb7a114983e5cf4c2c05255914a70f1eebe24a0c907d5ddb9c378d9dbb": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1 INDICATIONS AND USAGE SAVAYSA is",
+      "sha256": "34fd403eeb42d3cd137c4b4249b7b2f842fb6023515e90f0b026475286e85287"
+    },
+    "study/77s/row/56637f645163bed32db0@b0f8703396deaa1ee6c1c49f866234be8692a466db42d20714383b9edb3f22b9": {
+      "source": "guidelines/FDA-label-Savaysa-edoxaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Do not use SAVAYSA in patients",
+      "sha256": "3f9fbbb98549dbde58cb302e7a930d52ef0c88dd28425448ca52dd9ef44798a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 952",
+          "firstSix": "DOSING For prevention of stroke in",
+          "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
+        }
+      ]
+    },
+    "study/77s/row/674e3caeace10ef24bbf@674e3caeace10ef24bbf19e4b1082df7eb4ab372b19488511b93cac47a2d77a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6",
+      "also": [
+        {
+          "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "Table 18 Updated definitions for the",
+          "sha256": "a24c1e00a96d89404abc869b323699b303f656432e0ec22a98668daad3e7f1ad"
+        }
+      ]
+    },
+    "study/77s/row/7b57c64262dbdf77fcff@382f3e280579212b3557d1aced81b204e9706b62f6dce643607608aecf0eb0d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+    },
+    "study/77s/row/7b57c64262dbdf77fcff@5b6190360e4518a2436a639b22d31ba62777dcf60bab1fb448b8fffcca7f686c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Complete AVB P waves with constant",
+      "sha256": "2c01879aeec159017caeb38adfe2f08124ad37c7f8a4f5a983efd5325a5074a8",
+      "also": [
+        {
+          "source": "basic/2022/questions.pdf",
+          "locator": "PDF p. 55",
+          "firstSix": "מדובר בthird degree AV block ולכן",
+          "sha256": "a511fb3337b6d7a804a60e9effcf6fe93e8c9c6adcc68f05ae46c6e9203862bb"
+        }
+      ]
+    },
+    "study/77s/row/858221255378a4fe3262@20e39e5d9da1874735dc8013016dc434d535a7958760a5a4e327ac873c497f7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "In most older patients with relatively",
+      "sha256": "64b9a14232dd9087b4e408bc1bf3bfa6cf1182c9326f01a09cc9ccff36cc5b58",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "If used for atrial fibrillation or",
+          "sha256": "8d82657892a964ec96d24b210dd67718f9d76c8fc0f68d95dcc03478338a2e68"
+        }
+      ]
+    },
+    "study/77s/row/858221255378a4fe3262@5c110314fd5688982bc96867cec335221200c9354f55bc3830fb9bf62ea635b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Although less effective digoxin can also",
+      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
+    },
+    "study/77s/row/858221255378a4fe3262@75846de390b522d37443a2900842e2d062218c245f082e916ff0c32f6150e120": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Long-Term Rate Control",
+      "firstSix": "For patients with AF in whom",
+      "sha256": "95e7d82262cee736ab31281979d94dbbbb6da7face03da7376935016e387e1a3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "Subsequent analyses based on data from",
+          "sha256": "78f79ae57a526ee3b154896c615c69b94f6d1ab3115ab4af47bd591e6ea9a82c"
+        }
+      ]
+    },
+    "study/77s/row/858221255378a4fe3262@c3485c980918f578df479a3d7f09021cd7acd0535eff337095077866ba8f1551": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Although less effective digoxin can also",
+      "sha256": "5adb5d19961305643619a4bb3bc949ed22de9c25bd60d453e64627f3aa9a6514"
+    },
+    "study/77s/row/88c425993868947febe4@382f3e280579212b3557d1aced81b204e9706b62f6dce643607608aecf0eb0d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+    },
+    "study/77s/row/88c425993868947febe4@e5252662236d17bc5068c6691b5fce9ec09409ed123e4cf82533a040d2c20127": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "Holter monitoring tracing showing high-grade AVB",
+      "sha256": "bad0b0a86cd5ee889f2c5fa3aeecf7882754c9d3f8515f252d334cdbc3f838c7"
+    },
+    "study/77s/row/89497ddf88d1281749b5@89497ddf88d1281749b52d6c16da7ce8cf1e6e2d88a11537e3a564e21f9cd638": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Class Ic AAD are contraindicated flecainide",
+      "sha256": "3c57470091156e18bde81504f9f56f3bcec5ff1dbdecc8224e1b650b9c6bb710",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Class III AAD can be used",
+          "sha256": "26bcf611e3990a53821d4129658281e2595464008850d7e962b68675aa6e9ea7"
+        }
+      ]
+    },
+    "study/77s/row/9305c9ff856ba37d6d36@742c8932bec679217543284a2f5b3d1c958b898ac7c30ac025d06a2b4a09f82b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Vagal maneuver for acute SVT education",
+      "sha256": "face31a86e52e5c9aa8d8d8f063de1c8962add88196aed9e38366b864dcc93df",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "IV β-blocker or diltiazem channel blocker",
+          "sha256": "5d80d37d98dc59edf152e2f5d250b701d68f91186227178341b85ce795eeb770"
+        }
+      ]
+    },
+    "study/77s/row/9305c9ff856ba37d6d36@9bfdb50750033e5544e02c82993b657d8ea0f340659b534c7d50648b0848239c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "AV nodal reentrant tachycardia AVNRT localized",
+      "sha256": "c422a057d403eb447c29ae5f2ff4fe804844b042fef5e8693c67c59a9787d9ed"
+    },
+    "study/77s/row/96605a724ec34be28894@2b4cdea94ec29a3e278b1ee20f7fad498c83fcb4cac47da567e5ed14a3f48574": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Premature ventricular contractions and NSVT are",
+      "sha256": "cb6a246e2c4c6ffdde0ec97cdd06a47f34aa602c6406dc1b09405633c3dd2524"
+    },
+    "study/77s/row/96605a724ec34be28894@33bc46dc98c888b13b84cd264138307e6b5b4e6df9705587fbf4ff4303e15883": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "In patients with asymptomatic nonsustained ventricular",
+      "sha256": "c6b3179c37811cff784c9ea5e36efe9bba7bd716fdb531c1b81e4004dda6efb0"
+    },
+    "study/77s/row/a699a92a5c2f547521de@62406029cf6e70e7fbfba59952cf34b4793c7c8db2814ebe60fa0896de42fe80": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1 2 g",
+      "sha256": "a3095d0676169e5757747d4ea3e4154a00b28c43cdfb1f1ee8a3c24aa2dea0bd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1969",
+          "firstSix": "Causes of QT prolongation include electrolyte",
+          "sha256": "fbc08ce4713ab52c31d5eb2a704ab4600bb5d98e17f4349a81c2ef57de8ac8a2"
+        }
+      ]
+    },
+    "study/77s/row/a699a92a5c2f547521de@9bd9f89731881367b32eef0623f5e797beb27daec3cef8aa4a7dc7280c6a390d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1 2 g",
+      "sha256": "a3095d0676169e5757747d4ea3e4154a00b28c43cdfb1f1ee8a3c24aa2dea0bd"
+    },
+    "study/77s/row/a85e778cdf2396ea2adc@a85e778cdf2396ea2adcae1a9b71a4f483b8f2efeee434e9e72863c21ac45bff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "study/77s/row/af7f36a11b40b83e936f@1d0ac18f6659d36ac2a9047c743e2767a6fb047631196f84365be2f60604ccc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Warfarin for valvular AF regardless of",
+      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9"
+    },
+    "study/77s/row/af7f36a11b40b83e936f@63602f5028669603d383198d59c5326ad679e1e129ba91dac4fd257dd473159e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/77s/row/b105ffd8b6a584bb3113@3b56411de0e2adbc080747d1e9ca5b4a9fabfd9201f508f064a498bba97020fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "When symptomatic or infranodal AV block",
+      "sha256": "9d7d6dfdcef0150741d40db2c3bab767cb0da530ca44d0e5ac86bf0861d2eaf5"
+    },
+    "study/77s/row/b105ffd8b6a584bb3113@97d272c45abd4dd04bb248b4fb95e4ff9c4cb540cb0f613584debb6c9e7374ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "2 1 AVB P waves with",
+      "sha256": "a9d6de0f203bb2a56c28f6c0513455604483c3426a66012426517103fe15a45d"
+    },
+    "study/77s/row/bd1d649f45153284798c@02be6a61e91fdcddbc10cae16546efd87b004645859122f9f4976841a948b74d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "study/77s/row/bd1d649f45153284798c@b9094bed4d147a5dde6d805daf329d06012f159a81c2d5d52214e486e34d0b89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "CCB are related to higher mortality",
+      "sha256": "023a2596025a2177b79065138585d390dcff7cffe0f7c57867c42d1b33a570a0"
+    },
+    "study/77s/row/c678504a7fc0cab1d2bc@bd28c3d71a1bc30b3a5550f1a2ad24495b82b341b383de1fb1312ca3dcd604fa": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: RHYTHM CONTROL",
+      "firstSix": "For patients with AF and normal",
+      "sha256": "280519ce8d6a35dd6489e522eccb32c35b7b8b6b91b548afc7f03514a84762e7"
+    },
+    "study/77s/row/c678504a7fc0cab1d2bc@c5b2349d373aa43a9ac6d446e46082ff96feb25bc5d8e54f3ad936e57e6662ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Patients without heart disease a",
+      "sha256": "35775a0cdc2b65f496ff0820b48b5353d0b16b7d05a4d202b1412a694254b5db"
+    },
+    "study/77s/row/c7e056fac6edbc9ca913@590a35142a4a047470370494e727f55ec15a1f362b6b58c80e5d79ab9ebba281": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "study/77s/row/c7e056fac6edbc9ca913@b74c33ac76bf275b625b2741c0020aa9513eec1fa7b0f7c5a896e75e64ce176e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rapid up-titration or use of higher",
+      "sha256": "36b5bf7b4b9d0f6102e2e8ec2ca7edbe7a404b1b8405959361361f63fb176028",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "הטיפול בחוסמי בטא יכול לגרום להפרעות",
+          "sha256": "5f37e5705c8ff056647e572408bc640783d66194d9e1a29638ad7948b24d6dab"
+        }
+      ]
+    },
+    "study/77s/row/d2137fc81fec4f61b4e8@317dc2f85fdd96bbfb5b53ac2a4d66ccd251ca5f094d72c74808316673efab6b": {
+      "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Renal impairment Treatment with dabigatran etexilate",
+      "sha256": "d7f6f88a7ab1c613c28be005674d2feedb4c3e146e220264ac282bd21080b478"
+    },
+    "study/77s/row/d2137fc81fec4f61b4e8@a0302d3c48e1187100530a1adb1db655fd6d4d09799603226e72c8fb7d4b9761": {
+      "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Pradaxa 150 Prescribing Information Boehringer Ingelheim",
+      "sha256": "a717873fe6ca1699d5cf1957f508cc8d448e08aa80b74487f55f5a116c518376",
+      "also": [
+        {
+          "source": "guidelines/MoH-IL-Pradaxa-dabigatran-physician-leaflet-2022-01-Rishum01_2_303937322.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "However for patients with high risk",
+          "sha256": "bd25760b14951cd24a7572f3b13a2c1afc86ac3e3d5da9e942d1053ffdd9b407"
+        }
+      ]
+    },
+    "study/77s/row/d2137fc81fec4f61b4e8@a74224da867debbe4e54b29ae79833e0e0e9ada1d9c4ec95f75f16ebcfc26f2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "However full-dose dabigatran and rivaroxaban are",
+      "sha256": "48bfee846a39676de32a498ecccc4f5ed14a7585268b9b1dfbaca7139cd32287"
+    },
+    "study/77s/row/d2137fc81fec4f61b4e8@f3faf175901b4224c0ec81df47f3a80eb63d72e5ecd61af73e65b2862bd38884": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "DOSING For prevention of stroke in",
+      "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
+    },
+    "study/77s/row/d2137fc81fec4f61b4e8@f7c3e106978d2b18cf614df24972f93ac40d23cc3d3fd47f01d440f178563dd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
+      "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3"
+    },
+    "study/77s/row/f1e84524381844a1b21f@f1e84524381844a1b21fb64f3e68a0985546f29f930dadd063a7ab95edf3573c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
+      "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1206",
+          "firstSix": "Success rates for catheter ablation of",
+          "sha256": "c3d7dd3e6a74980e33012727fed5f9237f52aae35a83d4e86e50491681dcbfb2"
+        }
+      ]
+    },
+    "study/77s/row/ffacfa253b6fda707f6e@31ddd55383d724a483a2e9dcba9d7c7673f672426f23ca580472d71a87e0ed37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "PPM for symptomatic SND not attributable",
+      "sha256": "cd3481a2ec1c7a081f605d703ec22f8d9ee415b5ab1789cfca2c41cb8b4b0174"
+    },
+    "study/77s/row/ffacfa253b6fda707f6e@9ce6ef30ebbefe2d0955cd40d9a8553734c2e849c11f57fad52adb7b647250b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "In older patients with SND paroxysmal",
+      "sha256": "aa715ae0606143eb92d1143aa1f919e09dcfa10a65676befd3144ab83886a78d",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "Sinus node dysfunction SND",
+          "sha256": "fc94f7e69ecb95d966d391861c49dd9557f836605dd3087b4d9a442d3d4eaf1b"
+        }
+      ]
+    },
+    "study/77s/sentence/001735f5ce9a56c8aee2@001735f5ce9a56c8aee21cf0d0a0321e24572af956d9c36a0c63426c26956935": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Role of Ablation It has been",
+      "sha256": "5c1bd026ab053d049be7fe5d52126185e7b337956f03009dd0c1a34d99a84744",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Guidelines derived from clinical evidence recommend",
+          "sha256": "e21e9e4ee36fcf8b5205abffb66e2549ad2808d528e169c5d8118058335c6063"
+        }
+      ]
+    },
+    "study/77s/sentence/02dc9a6e2a267a73f28e@02dc9a6e2a267a73f28e82f47811dbcd355265daaf1a2bed92ac81b83ca7c252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1204",
+      "firstSix": "Increased risk of GI bleeding The",
+      "sha256": "cc65b7dca7384b20500d7ff086d927f8b2366bf8fa9eaa9734a6c4c244a39b42"
+    },
+    "study/77s/sentence/058dbd3596a2ec188606@058dbd3596a2ec188606084b79f3a879727adf0799e92d9b49c939e0d320579f": {
+      "source": "guidelines/IMA-2020-position-paper-ICD-deactivation-Ne158_Defibrillator.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מחדשICD-ניתן להפעיל את ה שכן פעולת",
+      "sha256": "27ae0c23d40235ac851eaaba0f540f776341be7defd8c9c76e02fef7f7eb1854"
+    },
+    "study/77s/sentence/07fa626d5b402c978c52@07fa626d5b402c978c5220fc3b5a6673f09eedf57da37efbb4d0029c7476d8b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "study/77s/sentence/08a2ed6798ee1736edd0@08a2ed6798ee1736edd0a686c3cf816777a002b35fe4da6f16ea1a398734e62d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+    },
+    "study/77s/sentence/0ad84b48c8f52c9f4ee9@0ad84b48c8f52c9f4ee9e49fbef4af336ef015b93351b0509122c02aabdb0622": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "טיפול בחוסמי סידן מקבוצתdihydropyridine מהווה קו",
+      "sha256": "2ad5d88884f2b710a2b47dd6b1f28101774249e91c22b53356df5d74a0ff9768",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+          "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+        }
+      ]
+    },
+    "study/77s/sentence/0b9f0823d7a7a0263944@0b9f0823d7a7a0263944ee0eeb2d06da674a19a609f60c8f4f01327c08dc0c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Studies have shown in up to",
+      "sha256": "03b1a39bc773837c369837b8922cf788bfd958ba598f28669ead92cb727e6de9"
+    },
+    "study/77s/sentence/0c29efd70c7721667cc5@0c29efd70c7721667cc54a4c6b2714377b41baf88593d48093c61ecf6049cbac": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "CrCl לא מומלץ לשימוש במטופלים עם",
+      "sha256": "92b97267c7d4b6804e8b9fe8d6205c6d187ae22c1c556f697549c0d8a047a61a"
+    },
+    "study/77s/sentence/0c2a2974f429aed096e4@0c2a2974f429aed096e40bb96b31fb94415f3dc070dd7baf0e102b627160ea76": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "AF is diagnosed by electrocardiogram ECG",
+      "sha256": "23800869519e4071b791cb355204db91d3a278809e9331a7ba3adc39e9e70702"
+    },
+    "study/77s/sentence/0d32e4624e4020cdd246@0d32e4624e4020cdd2468aee0cdd70c24564d186688d563e9f8b301a720e4f14": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "Recommendation Table 6 Recommendations for implan",
+      "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
+    },
+    "study/77s/sentence/0ee06587d0d15085d680@0ee06587d0d15085d68003592dbc20dceb9178302b660bf0e1e810a20321a633": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Goals of Therapy With Rhythm Control",
+      "firstSix": "In patients with a recent diagnosis",
+      "sha256": "231c913540cc998103e1b7bd40ceba403d68497e60f52d3a3842f3d9319e5d0a"
+    },
+    "study/77s/sentence/14491f14c6bac4ec8a4a@14491f14c6bac4ec8a4a50e662cdff967ec4d2c40991c8a4bb496b877f0036e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Based on randomized studies comparing atrial-based",
+      "sha256": "402f320fcd1b260d8757fd14d4fa6709ddb167eb9c11141a493112477c64cd14",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1197",
+          "firstSix": "The ventricular-based pacing causes pacemaker syndrome",
+          "sha256": "6cf61c91a829cef6a8f13ef46112b145e1fed07804169134e6d1b24183f2a023"
+        }
+      ]
+    },
+    "study/77s/sentence/16779199368d42830166@16779199368d4283016684ceffdbe25713c4e5d8ef510a3bd19aa85e8807aa7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "The prevalence in humans over age",
+      "sha256": "0762ad96bf71a4f43de66a422b28e052d0b4b0f9e257da85eba9c47611d7129a"
+    },
+    "study/77s/sentence/1b867d57f37b2e44b0c1@1b867d57f37b2e44b0c117384e404598d66e8a386185518a0d59a8e4f0cf1644": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Death may immediately follow PPM deactivation",
+      "sha256": "96a7416f8d1fcf294a8075b5da3a265451cc612d43a24bb76d93c242df9a4a23"
+    },
+    "study/77s/sentence/1ea90cc50412e5f1c31d@1ea90cc50412e5f1c31d2fcd9f963e73f3ec588fc8d67cdda2cdecac736c918f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1949",
+      "firstSix": "TREATMENT Atrial Fibrillation The treatment and",
+      "sha256": "9ac23cf0a566235f51918f4e3f5d865ec79707cb565c37b3e6389e1061cd14a7"
+    },
+    "study/77s/sentence/1f8411ca2e68bf7fc2e7@1f8411ca2e68bf7fc2e738b885b5fa8c04162bab5dffc0a58626bda745379975": {
+      "source": "guidelines/AHA-ACC-2023-AF-guideline-Joglar-heartorg.pdf",
+      "locator": "PDF p. 39",
+      "firstSix": "HAS-BLED scoring low risk score 0",
+      "sha256": "9ac624c08fff8982a256b3e58b106b1a5da9f9ddce43b3d372f809de2553c1fd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1202",
+          "firstSix": "TABLE 77-7 SCORING SYSTEMS FOR STRATIFICATION",
+          "sha256": "dba0acb419dc6041de11c134f5ab2282d2fd06374ad2047872eb26a690ebaf46"
+        },
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "איזה מהבאים מהווה רכיב ב HAS-BLED",
+          "sha256": "80add0913b4b8c9c23a7de05d0abee56b496c2aa9ed52708fbc917a1fcf2a5a4"
+        }
+      ]
+    },
+    "study/77s/sentence/20a90c536d14872e2715@20a90c536d14872e27155bf4fff3862c215962ac58b67d272014d9361c789061": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+    },
+    "study/77s/sentence/279dc9901ee05b3e1739@279dc9901ee05b3e1739f4fa368cf6fc9c74939de1e23eabb9e29bd35417e2fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "For those who have indication for",
+      "sha256": "a317e050cd8c350ac2d5e3c063289a0e2fc8dd6065797c77fc70694325853d6d"
+    },
+    "study/77s/sentence/299317f475fc977f7fec@299317f475fc977f7fec0ae06c2d32a747933a6ee5a755f5a18013782e1a05e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1927",
+      "firstSix": "Conversely atropine isoproterenol and exercise improve",
+      "sha256": "17006ae3e61d0f1885d63158da63209b47e7afe1d51b85a5f6148dd4fe938880"
+    },
+    "study/77s/sentence/29f0cee3f7f31c61b090@29f0cee3f7f31c61b0903bbc2689373c90ee9e4c58c932973a69aab7738e77a7": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הפסקת טיפול ב ASPIRIN התחלת טיפול",
+      "sha256": "39b8e8d20ee37b6db3697c6e4feffdc29a082af49eb45dd7f42a3568ba1841ad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1202",
+          "firstSix": "Although stroke and bleeding risk coexist",
+          "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+        }
+      ]
+    },
+    "study/77s/sentence/2e494030e7cae18e798c@2e494030e7cae18e798c35180ad85cace72b34e87b419a3fd53f5003cb9b3b9f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The recommendation for rivaroxaban has changed",
+      "sha256": "3431569e32f663594079475789add8110a5a9b1d1bd6747f7e6409c9a1df9ba6",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "עדיפות לטיפול ב Apixaban במקוםRivaroxaban בגלל",
+          "sha256": "a06c5de421d5908877b300fa11f7ef71e252444a6eea0b3c8637611a23635ebe"
+        }
+      ]
+    },
+    "study/77s/sentence/2ebafe42cdd931199982@2ebafe42cdd93119998239efd99ecfa8ef03e2e648b8c6bb3b2054d30a952fbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "A proton pump inhibitor is recommended",
+      "sha256": "20dac6b3ebc6af2ae0c4bf0efd9acf0d373f71cee4349a10db819b870c45ce72"
+    },
+    "study/77s/sentence/2ee21f21dc8f44976205@2ee21f21dc8f449762053f52f63a7f868ae2535701503932d08a2635d9245dc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Incidence of new LBBB is 19",
+      "sha256": "1ec2a4eb0d0134d45ca1aee88553404f64f4ac5b8e7725b12ed691bb84ffe61e"
+    },
+    "study/77s/sentence/3306931e0d233c7d1a67@eebfe35e6422abd94a4d6d4ea44ff3bd8c0bdc7685bdcb1b7431c9a85497f7e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "TABLE 77-7 SCORING SYSTEMS FOR STRATIFICATION",
+      "sha256": "dba0acb419dc6041de11c134f5ab2282d2fd06374ad2047872eb26a690ebaf46"
+    },
+    "study/77s/sentence/371aba65413bfa1fffe2@371aba65413bfa1fffe2fe1aab543b7d9af7cfc9f650a526b47512af42dfbcf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "study/77s/sentence/3fdcf9ddd5029f38388d@3fdcf9ddd5029f38388d97b894b23602e2aaf362b16a2790f45b86cefc7b6937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "However for patients with symptomatic SND",
+      "sha256": "e4088dbe30df58edebb7b0634b24df11299ed82ed193620a4d8df5f51149d145",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1197",
+          "firstSix": "When single ventricular pacing is deemed",
+          "sha256": "5ff351a067c7a246de844a5159e9ef72ff54e86097f6a163c6d860f3523d70d0"
+        }
+      ]
+    },
+    "study/77s/sentence/417e924b1934245ab9e7@417e924b1934245ab9e77b5d05dd108a0b90215bbe331737a9d825ae6e957ee3": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Weight Loss in Individuals Who Are Overweight or Obese",
+      "firstSix": "In patients with AF who are",
+      "sha256": "99bc36018e3b5cec6ddf34882a54bde47106b4a807853cc7c59a1aa11838b860"
+    },
+    "study/77s/sentence/4199d88029dafb31a67f@4199d88029dafb31a67f3ac56d921ac074aeccbd27c337b346af68d8614da593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Diagnostic studies involve ECG and echocardiogram",
+      "sha256": "7f36104934d509b93dc97625344a34f6ac07a06814bc33c30003bb4b57ef8082"
+    },
+    "study/77s/sentence/42bb8a0eab7167528542@42bb8a0eab71675285422740d9541f403f176516ea80d510033ac18a35bcb9a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "The benefit of PPM is to",
+      "sha256": "41704d45e50aec86e74f2e27693f5fbd9842385be59ed787163a69d0b9098f35"
+    },
+    "study/77s/sentence/4350eb4c97854c159256@4350eb4c97854c159256b1065214ff8f132d8eed98eb850a0291e65838239fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "LVEF 35 sinus rhythm LBBB QRS",
+      "sha256": "d31284dabda11866288fbcb17a14d2b1d157f8573c91deaa7803a3041e7a409a"
+    },
+    "study/77s/sentence/46efb603ade76cb07309@46efb603ade76cb073095f72f4172c381d567ee35d1bfe8d3094cddf8bedf128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "Orthostatic Hypotension Orthostatic hypotension OH is",
+      "sha256": "d74393bd60974d0f53213fb52acd70f00cb86ecb17b90ba80b8d70b0e94607be"
+    },
+    "study/77s/sentence/47a07a3f78c1d593f4ee@47a07a3f78c1d593f4eef131c42d772dcbe9d619c724a96c4cd61455b20ec3ea": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Antiarrhythmic Drugs for Maintenance of Sinus Rhythm",
+      "firstSix": "Patients undergoing initiation or reloading of",
+      "sha256": "eb55ce62ae88302e9b8e211919b13b3cfae461f7f00340560aacc78b61518eee"
+    },
+    "study/77s/sentence/47a6dc0e15f051f7ce37@47a6dc0e15f051f7ce3788db8351e3a36ee2bffcd49fd1c7ec9aa826d2726d57": {
+      "source": "Harrison 22e",
+      "locator": "p. 1950",
+      "firstSix": "In patients with permanent atrial fibrillation",
+      "sha256": "612f8ef38736a99adad82701a2f3388cd174a1ffedf6647bd176e129398be60d"
+    },
+    "study/77s/sentence/4accd65429c223f6c7bd@4accd65429c223f6c7bd5b303a103da9b3ef0abfcef9287e0dee512b26285808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "A recent metanalysis reported that catheter",
+      "sha256": "8001e5cbe79b018c04227c24142d6f29d7b2b450f675ee6bc3e5ed6306e3b4d1"
+    },
+    "study/77s/sentence/4c176e01f38eb6cf72b0@4c176e01f38eb6cf72b0b5c24d01e314fc7bff465e25fdc11cf2c83619495fe2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "NYHA I-II non-LBBB QRS 150 msec",
+      "sha256": "54448bd0a45212c2612ab0858392f8cc318cbfc9062d1789711ff9e4c09c1fd3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1199",
+          "firstSix": "Comorbidities and frailty that limit survival",
+          "sha256": "ca9755f1c31acb343bb064038b0dbe48012073410161838c5c4bb89983a20907"
+        }
+      ]
+    },
+    "study/77s/sentence/4f10695572cca1fb2dfe@4f10695572cca1fb2dfe73bb2bbff9a5eee68a8e90681853a29dba039b539a0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1207",
+      "firstSix": "ICD Management Near End of Life",
+      "sha256": "b3a66e5eacb215e2a9a7939b10958e687de61b66eccc08d19fc72fc88f33ad30",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1207",
+          "firstSix": "Each patient or legal surrogate should",
+          "sha256": "6cb4bee0a1eee9c54d4d6a5b797f41adf0896cb2336f09bd9ab1eebf9adb8824"
+        }
+      ]
+    },
+    "study/77s/sentence/4f444e5c921cc3bc2e35@4f444e5c921cc3bc2e35e175e9718dd6f64af791c639c1abcf53533a604ac311": {
+      "source": "Harrison 22e",
+      "locator": "p. 951",
+      "firstSix": "The precision of INR determination varies",
+      "sha256": "fbdd1f807c7fdc0b2913cef2ccaaa6dbf6937d13d5d21b6a89cd8bc84607ef0d"
+    },
+    "study/77s/sentence/50b2d73f5bc62082e175@50b2d73f5bc62082e1754070d652af60848a59d6651fc54adf4cf68738f82b9f": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "מטופל עםEF 35 NIHA III חצי",
+      "sha256": "f526287c408b611fd7bdf5da0067865c77a2e257260daa4a80fd57104e9d9d12",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "מטופל עם EF 30 NIHA IV",
+          "sha256": "fe2a7bb3514d0d92909d743ad18cd96ffd8246eb06eda14dde1f1f78e2a9ca74"
+        }
+      ]
+    },
+    "study/77s/sentence/536f13072b7b23e1913b@536f13072b7b23e1913b5644406e547c6e6af42c3cbe0c9016db14a3e9fe12b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "To reduce the bleeding risk modifiable",
+      "sha256": "9cb5f7683c3690d38a357882436e3e06fc5d531373af20ca546ba31f796f7241"
+    },
+    "study/77s/sentence/5476428ccc3b8920d258@5476428ccc3b8920d2583e392f2a3e47b3c3265df8ea97c6638d430fe3269d09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Indications for implantation of an ICD",
+      "sha256": "cb7af282af6ee3d2707176cdd5276590614beee622e85bd2661bed5af4117bde"
+    },
+    "study/77s/sentence/569a6b89643f526d3c42@569a6b89643f526d3c424ac0ddbf988efd688e472e3eea3e07c225f8123d448d": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "DOSING For prevention of stroke in",
+      "sha256": "25b65b62bb14da868c0f7b702f95927d91f4cc0a11d0d2dd9935c20621ec0566"
+    },
+    "study/77s/sentence/58542544d5585a61ec06@58542544d5585a61ec06f34887877550cff6d42bbc10dbd1ee004259611a245c": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Chronic Coronary Disease (CCD)",
+      "firstSix": "In patients with AF and CCD",
+      "sha256": "9a2d295cd306895a512bac5edfd2a779a22b9ca56439ddce524fa8af44f8a283"
+    },
+    "study/77s/sentence/5a843f64b0fad0c5198d@5a843f64b0fad0c5198d832b7a43cb604b3be88b4f73fc05da76abab7ecc39f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "External DCCV can restore sinus rhythm",
+      "sha256": "7397d5bede2d23043a18592bf7e31b05ae08dc7ebef0169620b9185d74b02117",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "In the acute setting the efficacy",
+          "sha256": "4ac499c252bf8100e250fe7b5d56ec8b36e3e2219e7bb5435ca01a94994866b2"
+        }
+      ]
+    },
+    "study/77s/sentence/5b7c858c76c051589adb@5b7c858c76c051589adb2f8270833b2d2e28527798b30430d8bbb1ccc4d09f97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "Observational and randomized studies have shown",
+      "sha256": "f5c77925fea5ceb9bc7d34303d2d7bab316d64195adfb84adda95d8e80322454",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1195",
+          "firstSix": "Dual-chamber pacing is recommended although data",
+          "sha256": "d69ceac8cd45acddbe0cbf74dc15e9926473b2d6d6861d8863741fee475c3d84"
+        }
+      ]
+    },
+    "study/77s/sentence/5cef7b9034042faa34a7@5cef7b9034042faa34a74e507c058e4eb58902d23205b4faa6fe16fbe1675714": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "Characteristics associated with increased probability of",
+      "sha256": "0e8c0fd0ce824a410fb86fb8167d87383b2aa0049ef0fa7e543b756d16a89527"
+    },
+    "study/77s/sentence/5f5404d64a4f325a8ff9@5f5404d64a4f325a8ff9370e29699eaf12fce80b1ea2340f4cb681d413e1804a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798"
+    },
+    "study/77s/sentence/60064654caea3d6284c2@60064654caea3d6284c24dfdfbc0681ae792f2a40269d82a96cd873c564d6ecb": {
+      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+      "locator": "section: Acute Medical Illness or Surgery (Including AF in Critical Care)",
+      "firstSix": "In patients with AF who are",
+      "sha256": "f46438edb8c705d597aa36a096af0469c34de2052473fbc437cdf77991630945"
+    },
+    "study/77s/sentence/601359dede5823ba96f8@601359dede5823ba96f8dc38ad44d6bd61cf9d832d220d969d182f85a6fd727e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "In patients with severe thrombocytopenia 50000/μL",
+      "sha256": "2598452774c247fa2b9ee0a23f5afad01337b8c83811a9888780d0da2769af36"
+    },
+    "study/77s/sentence/601d2d2238fd6d4e82cc@601d2d2238fd6d4e82cc8d99c15d07a801309d3f409504d9cde03b5fa725a1cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Warfarin or apixaban only for nonvalvular",
+      "sha256": "76dde90f41ef83fd8e6c20852b2e0e1b60a6a0b2389acf68230ee1c0ba231344"
+    },
+    "study/77s/sentence/6090ebf55127817fdc81@6090ebf55127817fdc814e9655cf71c8f986a5c48052161f1322b48912abd5ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "No dabigatran rivaroxaban or edoxaban in",
+      "sha256": "b217064fd42a4a64322eb1acb35c604d4624fbccacf9d517decd6ec1a83ecbc4",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "15 mg once daily Take with",
+          "sha256": "53275bdfb863289196e4b5b7bb6fa02942542dcd38b7d9db00e788c7ca2d3931"
+        }
+      ]
+    },
+    "study/77s/sentence/66ef2a45d66da172d19f@66ef2a45d66da172d19fd59b0de1e73ede5575dccef073cc007757eea706a30c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "The optimal heart rate goal is",
+      "sha256": "44acef42257fca324d21d7088a7b419bae7111b0112ac1356f7b4bfe085030a0"
+    },
+    "study/77s/sentence/66f0ca740aae85ca4d38@66f0ca740aae85ca4d3845f0f945488bfad24d101c4e611f64cc82fd33e26cb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1950",
+      "firstSix": "In patients with subclinical AF lasting",
+      "sha256": "6d41d2e1af829155f3e03cd6e7b2693f2aab4d31646907057dc332845f789b5e"
+    },
+    "study/77s/sentence/67fe3bd7e19f564b50c6@67fe3bd7e19f564b50c605fa420a14c457300197782c9e434e9226583d767cc4": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "Idarucizumab is licensed for dabigatran reversal",
+      "sha256": "5faef5b7caedca3a31bd26d0407249539d7e1fe843dfeb9a6ad1d631b8dbee33"
+    },
+    "study/77s/sentence/6938ab156b6b8683ada9@6938ab156b6b8683ada905e44b6e7f5d543e5a457ed0b1e594fa75f0848bae39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "6128e141fd9b9b83442b7b14c85101783de52d0da15c669a80927a8c1862926d"
+    },
+    "study/77s/sentence/6e26e41e8e83ca06153e@6e26e41e8e83ca06153e7ea9d332e9b4c3d2c4d53475ea6c9c73794f0a42e3bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "Treatments include withdrawing offending medications liberalization",
+      "sha256": "7f393d280c499a9dceac71d08a2d625b804dccd643a7a6aad11417fa494842de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1194",
+          "firstSix": "Pharmacologic therapy includes midodrine or fludrocortisone",
+          "sha256": "e9b8ba785e5e7d65e97ad34cbb24b2aac3f479ed65b30eca09610795bec3db59"
+        }
+      ]
+    },
+    "study/77s/sentence/6e9d45edeb4d610ed8b3@6e9d45edeb4d610ed8b3b040d2e5a639153d9c18e44115ba82e4f5078621f343": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "For older adults who have been",
+      "sha256": "6d02362ce54522864307964131e21c13d74aa44ec63496020809a83c90b0d8cb"
+    },
+    "study/77s/sentence/6edbe7e6022274a52a1f@6edbe7e6022274a52a1f9bebe447dca9332df5245a638f4be7c2bb2d082d10ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "There was consistent evidence of at",
+      "sha256": "6a3fffd5d3fb479c19d007ed177a1672429c6049b340c5958b0f9b88c72ac013",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "DOACs over warfarin for nonvalvular AF",
+          "sha256": "5e4b0cb885bad1e4d791bb97fd90480579da77d631b824de086eaab22b7573db"
+        }
+      ]
+    },
+    "study/77s/sentence/70b1a619d9fe8434df69@70b1a619d9fe8434df6936371da5faed4f5ca2821431661f68517cc07f8c149c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "CSM should be a routine part",
+      "sha256": "705594bf6aa2264490c154865ec9801ed34969cb951518b7f852b6767bc5e6fe"
+    },
+    "study/77s/sentence/73f2ce567ea64e7ddf6f@73f2ce567ea64e7ddf6f5ef8f7d770d3d14dc361f82eef399861d2bddead2ad0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "The surgical LAA amputation can also",
+      "sha256": "8b86a0e3420fe792ea272289bfe16da04808e430fe44e270dab5463113d19260"
+    },
+    "study/77s/sentence/75d19edcd363bbf638c6@75d19edcd363bbf638c6bfdf2e8e52bda28a066a381d02b26b9f8961c0ced9e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "It is defined as greater than",
+      "sha256": "9f4173d14edabac76a07f3bd4ae8a65519263b8181c3a2c9c113d3cf1c0b9278"
+    },
+    "study/77s/sentence/76410c8de2c840237119@76410c8de2c8402371190158c214c3e61b284efd733c23c6189fa98a737cc37b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Management of AF includes rate or",
+      "sha256": "bac94a9d246d4f121314b95af41073081ae41b46792141a921507a82f81eeeec"
+    },
+    "study/77s/sentence/76984ec9a295662ef609@76984ec9a295662ef609d0ce31e324db9785df6c2357856fe8c5448f511809a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Empirical anticoagulation in patients with cryptogenic",
+      "sha256": "20a3197dad16103bde2c51080864f9cc54efecf8decb844a54dbbd110e64bd8b"
+    },
+    "study/77s/sentence/78c54687c7d4507a6a2c@78c54687c7d4507a6a2c9c2e170d636d6d86ba503e26fce3e558d8e9a1bb7bf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 954",
+      "firstSix": "If andexanet is unavailable the results",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
+    },
+    "study/77s/sentence/7a84d7bb74515908bc76@7a84d7bb74515908bc76eed266ec15b2ab43d50e20ca59779f89123528950682": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "6128e141fd9b9b83442b7b14c85101783de52d0da15c669a80927a8c1862926d"
+    },
+    "study/77s/sentence/85136f78c7c401b4c74c@85136f78c7c401b4c74c7eb9c83e726dd0e2f1d70a93c604cb728ec7ab2d2107": {
+      "source": "Harrison 22e",
+      "locator": "p. 1950",
+      "firstSix": "Antiplatelet agents alone are generally not",
+      "sha256": "213448cf758ee198ef9a0caeb177d9789e6648ca8595e0561114ac30e746c572"
+    },
+    "study/77s/sentence/85c39337d640cbf6377e@85c39337d640cbf6377e8763f4b142bd9618a9452d7c01d4d95db41c3725d727": {
+      "source": "Harrison 22e",
+      "locator": "p. 1932",
+      "firstSix": "Atrial tachycardia or flutter with preexcitation",
+      "sha256": "174495dc95918c72ebb5dc30bc2de8436355ffcf379558fd38db2a08ac4fc185"
+    },
+    "study/77s/sentence/8a08d64a9c8dbe63a98b@8a08d64a9c8dbe63a98b0167f99750a7560067755e0d33ecd6318f404d901382": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "used in patients with Child-Pugh class",
+      "sha256": "9789f390dae1a8416de12e51a9594e4c5036a667f433873387fa2f8ef43ecd24"
+    },
+    "study/77s/sentence/8d22ec3767cb9dacd24b@8d22ec3767cb9dacd24bd9be354e6a0121b73ccb40ba96827d53d43bb2d64d90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "DOACs should not be used in",
+      "sha256": "e1812098456507156b9e9a994a5206ddb8045585d4c22343c0945b6d4ddba28e"
+    },
+    "study/77s/sentence/8e05f0b0c9d27a0205f9@8e05f0b0c9d27a0205f917c82f654ff2a941d1db9c14ce8540060dca11d89d91": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "איזה מהבאים מהווה רכיב ב HAS-BLED",
+      "sha256": "80add0913b4b8c9c23a7de05d0abee56b496c2aa9ed52708fbc917a1fcf2a5a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1950",
+          "firstSix": "Among patients with rheumatic heart disease",
+          "sha256": "e99be8054761190e5e4270c4a0b5bc72ac3613c38d2f8bc76c61a97d2cd09234"
+        }
+      ]
+    },
+    "study/77s/sentence/901137fbcfa88f8e8aa0@901137fbcfa88f8e8aa0969d56f482e95eed9c51f42ce5b22ebca8b327654725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Dual-chamber PPM when there is evidence",
+      "sha256": "ee733ac9047bfad441a981090a6d5ae25d1a2539ab5dfcf80a9730a8acdb0f57"
+    },
+    "study/77s/sentence/911d0f061a4497cac6f0@911d0f061a4497cac6f01cf9815356c5e9d09a0c71e4d5163a23b99babb38409": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Stroke Prevention The risk of stroke",
+      "sha256": "9b146b82e5fbd714df412ee1589a7c7b0619870a403eacd93ac8189178076779",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1950",
+          "firstSix": "In nonvalvular AF warfarin reduces the",
+          "sha256": "dd8f8d4e45609166c3612ae34dd3df2b2f20cfab49d7b8098845af57c27a10a8"
+        }
+      ]
+    },
+    "study/77s/sentence/9146836bd6e3fbe9f369@9146836bd6e3fbe9f3697cbe9ce50c2e350c1f25268957581a0b6370611fe889": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "בן 75 ברקע מחלת לב יא",
+      "sha256": "a69a37114f644430dd05a8f22999de8b16c3846666fbbea46c71f33896b51b76"
+    },
+    "study/77s/sentence/9207dc8cc49841c10b88@9207dc8cc49841c10b882fc0ffdee671e1392d8fb77c8712a9b9d3125c128841": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "study/77s/sentence/934f6502476282b021a8@934f6502476282b021a8a16a48590eade7e546928f2ccd1f94044238d612b5db": {
+      "source": "guidelines/PMC11957271-ESC-2025-conduction-system-pacing-consensus-Glikson-Europace-fulltext.xml",
+      "locator": "section: Conduction system pacing for atrioventricular block in reduced left ventricular ejection fraction (≤40%)",
+      "firstSix": "Current ESC pacing guidelines state based",
+      "sha256": "bb0cb59b1de0b91cafbcd9d99b42e8bef77af52b2e8123285aa6b17da8c1c37c"
+    },
+    "study/77s/sentence/93a0f26a0e1f6deafce7@93a0f26a0e1f6deafce73ffc2022de7b21f84bcad6a0a02533a67ba41fb0c45b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "The benefit of PPM is to",
+      "sha256": "41704d45e50aec86e74f2e27693f5fbd9842385be59ed787163a69d0b9098f35",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1194",
+          "firstSix": "Compared with single-chamber ventricular pacing dual-chamber",
+          "sha256": "e9ad2800afeb8cb14f4148023f2c36a8ca42edba9fc4bc726fc402557fe79447"
+        }
+      ]
+    },
+    "study/77s/sentence/9414e8e58e7007bb9a15@9414e8e58e7007bb9a153edb89d39071e418ca83391435ef8e73e85fe330a193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Risk of bleeding on anticoagulation is",
+      "sha256": "f571460c6bed51cad6e24d7bdf2129b9e736bf2a92be1b92c5f3789b9c6b0bb1"
+    },
+    "study/77s/sentence/96830b7f4a09b2a38c4c@96830b7f4a09b2a38c4cbdc83d6ad7138eaa20155a78ed3b7ea087871607a3be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Such benefit was not evident in",
+      "sha256": "c2be69d2bc7821b3a6c8936cd9721219196393486a4b4e752cab33406739cbae"
+    },
+    "study/77s/sentence/97a4ef1d1a8a074ff07d@97a4ef1d1a8a074ff07df618bd2301d6554767ee0a71892443202ae02939dc8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Incidence of new LBBB is 19",
+      "sha256": "1ec2a4eb0d0134d45ca1aee88553404f64f4ac5b8e7725b12ed691bb84ffe61e"
+    },
+    "study/77s/sentence/97b8f4758ccdb3730cdf@97b8f4758ccdb3730cdfb62da18ef84ca40b71c777fcd7ec51c646d290c63aef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "The ECG characteristics of AVB are",
+      "sha256": "b33f02b63baedec04530bccfe6fe1728776b149aefff48ec126e2d84eb09c0b6"
+    },
+    "study/77s/sentence/98dab2682984d0b02340@98dab2682984d0b023406c0ad3e87e050f555a7d659fa00f273a08a929f1eeec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "ACC/AHA/HRS guidelines on bradycardia 2018 suggest",
+      "sha256": "a476c0d516ad92484fe50959a0232657bd6fe3b4c8584d0777f30749c932cc8e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1199",
+          "firstSix": "Physiologic Pacing Cardiac Resynchronization Therapy RV",
+          "sha256": "c732bfb94b3f9139b74c02e9954d3d821836dac5c2f8abdfb74399f5bb7c385d"
+        }
+      ]
+    },
+    "study/77s/sentence/9c64d60d22a5b5f9cd2c@9c64d60d22a5b5f9cd2c6bf287784115cfcb9a9114b0d54330c489accfd24731": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1207",
+      "firstSix": "Advanced age alone should not be",
+      "sha256": "6209b2f6455d4a84caca70c19767db69eca9abcc6063e720db0ed50676ae6c43"
+    },
+    "study/77s/sentence/9f0dd3d422f78ec40edb@9f0dd3d422f78ec40edb5169175ae520b1a3bb019b74e4e074fc7828b4f6f2bf": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "מטופל עם EF 30 NIHA IV",
+      "sha256": "fe2a7bb3514d0d92909d743ad18cd96ffd8246eb06eda14dde1f1f78e2a9ca74",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "מטופל עם-EF 25 II NIHA חודש",
+          "sha256": "fe6cb900445953e1bd502713140c4ddb80430013143b889d0923919a4ff257b3"
+        }
+      ]
+    },
+    "study/77s/sentence/a46db58183e2dc681779@a46db58183e2dc681779886b5daec9c3c6414951a82e92231000a0d69ee5727f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1207",
+      "firstSix": "comparing AAD therapy to ICD have",
+      "sha256": "188c5130ee0a0da5f92942aa1d92d299080cba4f3dec92f581f8d86c8beb2ad6"
+    },
+    "study/77s/sentence/a4e6ef7e8832cd9c03e7@a4e6ef7e8832cd9c03e721b63ffd883896b4de8285630e687524c6b5590ad1de": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "בן 75 ברקע מחלת לב יא",
+      "sha256": "a69a37114f644430dd05a8f22999de8b16c3846666fbbea46c71f33896b51b76",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "הפסקת טיפול ב ASPIRIN התחלת טיפול",
+          "sha256": "39b8e8d20ee37b6db3697c6e4feffdc29a082af49eb45dd7f42a3568ba1841ad"
+        }
+      ]
+    },
+    "study/77s/sentence/a50b9840d60be26577b9@a50b9840d60be26577b9c025662974f99c19550d78de2289ee307521d8e211eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Causes of QT prolongation include electrolyte",
+      "sha256": "fbc08ce4713ab52c31d5eb2a704ab4600bb5d98e17f4349a81c2ef57de8ac8a2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+          "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+        }
+      ]
+    },
+    "study/77s/sentence/aa0490b8115df51d48dd@aa0490b8115df51d48dd4459e9cf87fe4bd99632a36edfedffde3c96cab17ebe": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "השכיחות באנשים מעל גיל80 הוא סביב10",
+      "sha256": "40070d4923cf821e63aef3c8fc19e8685dc08c9057e00406a749658025ac45df"
+    },
+    "study/77s/sentence/aabd15af52365f882d44@aabd15af52365f882d44867c5c1e77317f81c274131c2ae1c66a3d95524a128e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Management of AF includes rate or",
+      "sha256": "bac94a9d246d4f121314b95af41073081ae41b46792141a921507a82f81eeeec"
+    },
+    "study/77s/sentence/abc1e1c869f25683aebe@abc1e1c869f25683aebee844c65c0ee76452d169dbe406ba8290db9c186f9069": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "If the INR is over 10",
+      "sha256": "38f570222745fcb931b0e8b002e91d630102e1f1641162b6ea7eb718051b1586"
+    },
+    "study/77s/sentence/b058ee03626dc0b23173@b058ee03626dc0b23173377a91a3b3ab9dc788f166a9272614eb3cc6aa762faf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "AHREs should prompt a careful review",
+      "sha256": "efecbbe14a8ee05fa8b1c1a9c5db2ffe38cf3f92bbd3b192aaf962c5c347c1ff"
+    },
+    "study/77s/sentence/b096537c89f34b674f42@b096537c89f34b674f4224fab8c5cc0a4c2d7e5712994b950303b24cee58e951": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "In patients with severe symptoms and",
+      "sha256": "6392bb7a1caa1b21035b14331ecbdfb94c09469911a8ef3d2a9922bb90655a2c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1201",
+          "firstSix": "Although ablation of the AVN does",
+          "sha256": "188fdb46c0cfb3d69660770f04507758f50a77a67615d6c835e7e5f000ba8e3a"
+        }
+      ]
+    },
+    "study/77s/sentence/b25dd341d3833b340930@b25dd341d3833b3409301daec8629ec8b5f1a97c3a203f736a98b28ca36e71d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 953",
+      "firstSix": "For qualitative assessment of anticoagulant activity",
+      "sha256": "2ce51f847be54862f28b0d3f05088a935a8f115adaeb4f78b19dbe650d87c119"
+    },
+    "study/77s/sentence/b3d6e1c5db0eddca1cf0@b3d6e1c5db0eddca1cf07ba5cfde664801f89f624121a110d07cb08d6788d908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Before initiation of anticoagulation a thorough",
+      "sha256": "19180635bea409e58fa0d11415f20932ed85206943226bac62895d3153e850d0"
+    },
+    "study/77s/sentence/b42bef44ce7dd377cb8b@b42bef44ce7dd377cb8b1804caa75f2755213c55f0d269bb77a77f83456f0b4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "TACHYARRHYTHMIA Atrial Fibrillation Atrial fibrillation AF",
+      "sha256": "01c501da7807dfee076672f007a8aec8a9a742947a600bf7681b5469e9ee8d92"
+    },
+    "study/77s/sentence/b5cbafe7e166d7e63824@b5cbafe7e166d7e63824957cb92ff73bfd8cbe7b431b1595442a89cf3d81a239": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate control is generally preferred in",
+      "sha256": "4506854d5c803a7a6e6aba4c4f284e1386ef4d029a00a2b1cf59f7ccd7d0b244"
+    },
+    "study/77s/sentence/bda1d949aa06789098bf@bda1d949aa06789098bfd6712b7a898fca768d669879f15d2a4326f83ec758ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "These studies found that empiric anticoagulation",
+      "sha256": "abb90790cddd8a20e7da7213e3a0b7f7bd36c3cdbf649014ecbad9a423b03317",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "Bleeding complications were higher with anticoagulation",
+          "sha256": "59cd6854689892c986c49f3f8b74ab48f5b71b4ee0bb78fecfafce0a6d6c48a4"
+        }
+      ]
+    },
+    "study/77s/sentence/be016553f2482d955ef6@be016553f2482d955ef67958589663bfb6e39672780d8e8d21f238fd4726c254": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rhythm control is preferred in older",
+      "sha256": "f503c993b60994c936206bd411f68cde611ceb77549a16879213cb5afeba941c"
+    },
+    "study/77s/sentence/c08eac5faaefa3ad1356@c08eac5faaefa3ad13562ddb6d1128926b523c2f9e809a10a6ecef7313f8acd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Chest X-ray lateral view showing CRT",
+      "sha256": "8f0dbb215019fd0f017bee570ff4d2db686d99f4474e3e99f43189581c6f936a"
+    },
+    "study/77s/sentence/c1d6c09b8b4d1d97d7b6@c1d6c09b8b4d1d97d7b6117965e56ccae8658711f16373a7c4290a2e13a0194f": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "In asymptomatic patients whose INR is",
+      "sha256": "c3605704c0be7595283eead7b291eee24361005ae2ea088a58f0bb2019e9dd7a"
+    },
+    "study/77s/sentence/c47fe6820e66300ea4b0@c47fe6820e66300ea4b023d4ab2ab762616613bf4daea5a54016f3515e02562d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "There are currently no compelling data",
+      "sha256": "9043c683c769d67a34e732ecaed59957fbf2473688549e180cb55caa76862016"
+    },
+    "study/77s/sentence/c64d51ba3a6d19c16088@c64d51ba3a6d19c16088e5ca4ccd05d8e34cce4e823aeb6a7aef69f7ba747f37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "The 2017 ACC/AHA/HRS Guideline for the",
+      "sha256": "a9e7952b0242e8dcf144b4041156566ae916199cb9e99a3705a7f7332ad3ec1a"
+    },
+    "study/77s/sentence/cab9c748b20ed25c57b3@cab9c748b20ed25c57b34916f5b4e555fc4a90d219e1df203743cc0a626648a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Single-chamber atrial-based PPM when there is",
+      "sha256": "817c5bf5771015e5f6c3bbf3cbbe445cdb533b4efed2df38731a3fbed6576112"
+    },
+    "study/77s/sentence/cc1f71675cd0879c416d@cc1f71675cd0879c416df5e4f145d8431f1a161ab6ad86702e6b45a446c90786": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "Predictors of PPM implantation are preexisting",
+      "sha256": "1724e546fc23c08378742c693f56d1839eb43d69bd51ebb29671fcc5636cd568"
+    },
+    "study/77s/sentence/cc278db8c7b295321a8f@cc278db8c7b295321a8fe41e32f04602aa9a7901d459ca0b5b2af4eb112fd0e8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprim-sulfamethoxazole Increased risk",
+      "sha256": "04d99c8c3e2b16090f71270649c8f6c19f5635a0ab569ccf8a9cf285a05d2f57"
+    },
+    "study/77s/sentence/d0e3bb2235dcb0821fdc@d0e3bb2235dcb0821fdc4444206e88e152f77e763824a741335d15f738ad482b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Before PPM is considered transient reversible",
+      "sha256": "695bc4c48ee5f1c9837132e587bc1ea0f91088228e2d8c02969c0090ae8f7430",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1198",
+          "firstSix": "The ECG characteristics of AVB are",
+          "sha256": "b33f02b63baedec04530bccfe6fe1728776b149aefff48ec126e2d84eb09c0b6"
+        }
+      ]
+    },
+    "study/77s/sentence/d8462408290bd78691f3@d8462408290bd78691f3350e2a105324283afc0f3e6e6e4c44654c759cdcf8e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "More than 80 of permanent PPMs",
+      "sha256": "5fd89589541875b64c3ab9555e1d07401531a593269b947ff111cd7d98e25d37"
+    },
+    "study/77s/sentence/d84b46c058be315c53c2@d84b46c058be315c53c22239717029f598de6b4dd155bfd57cfcdc6cb347864e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "PPM for symptomatic SND as a",
+      "sha256": "60a49355a864c8aa0fc0466873495946aba73aa580fb8f8ef83b525befe38f56"
+    },
+    "study/77s/sentence/d865a5c9cb3fc415285a@d865a5c9cb3fc415285a2fcfd6d56a5ae29d14365ca59c1be563ba23e4d56844": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "LVEF 35 sinus rhythm LBBB QRS",
+      "sha256": "790ef39f46850f70932f41b433e908179c1ad31035d40a645e23c46d39c3e2d7"
+    },
+    "study/77s/sentence/dd941b72664765b58722@dd941b72664765b587224e8d488a1c13966c6b06a2ae5ad561013189cc87cc48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Although stroke and bleeding risk coexist",
+      "sha256": "97468256106752dca3fd35ad4461041333303c1c70e43a112be43bb6bb473dc0"
+    },
+    "study/77s/sentence/de47da66d954db8a9b92@de47da66d954db8a9b9263592ece5c71fdb90fb36e794abb90e9a9700080d89f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "TABLE 77-6 SUMMARY OF ANTIARRHYTHMIC DRUG",
+      "sha256": "3c8d37eb05ed6c1db054ee9903c6223e116072b158484bb3cf8eca22459a6b9f"
+    },
+    "study/77s/sentence/df51e43ddaa3e89df1ac@df51e43ddaa3e89df1ac775232f563081dcfd98a3005b6fcdac81e2e3aa7edfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "With the use of DOAC renal",
+      "sha256": "d9639f34452a3a9ae59499343150f00b820e893b86c76050d68a0cd619c1e5c1"
+    },
+    "study/77s/sentence/e260c1aa1d1ce49abc9f@e260c1aa1d1ce49abc9f6125d61d1d815411b026f839fe2d9de6473d73b4726c": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הפסקת טיפול ב ASPIRIN התחלת טיפול",
+      "sha256": "39b8e8d20ee37b6db3697c6e4feffdc29a082af49eb45dd7f42a3568ba1841ad",
+      "also": [
+        {
+          "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml",
+          "locator": "section: Chronic Coronary Disease (CCD)",
+          "firstSix": "In patients with AF and CCD",
+          "sha256": "9a2d295cd306895a512bac5edfd2a779a22b9ca56439ddce524fa8af44f8a283"
+        }
+      ]
+    },
+    "study/77s/sentence/e4e990591833ff88191b@e4e990591833ff88191b1094ed9e7e83a5c0fc2efd1aa09a8cf29328e48e241a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Warfarin for valvular AF regardless of",
+      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "טיפול אנטיקואגולנטי ב WARFARIN COUMADIN ומעקב",
+          "sha256": "428f87de3f3d6a6d8a17190086d0560893c21541cc7809602a39fa91e9c2d01a"
+        }
+      ]
+    },
+    "study/77s/sentence/e73dd21b4e1e96b5053f@e73dd21b4e1e96b5053f6808954a1a7e63b222620f52a1bf256a4f43b181a949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "In patients with CS and ESUS",
+      "sha256": "e511fcd8988b33d168e25a6d21180ec7a7f1138b3897cc3c7e166446b36a9cb4"
+    },
+    "study/77s/sentence/e7f83f4063b0211df64e@e7f83f4063b0211df64e3b416f4fcfdbed00fd949e1b1efd4426da1e3986c1aa": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בת73 ברקע סוכרת ויתר לחץ דם",
+      "sha256": "0593c44a64872568c86098d28f0a466a03f2cfa75a8f016feb244e4160f1daec",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "4 לשנה ב",
+          "sha256": "779245a8c0a3a2cd19e8f6ebab3903dd9556afaa0d09418fcfad5c55b136a56b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1202",
+          "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+          "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+        }
+      ]
+    },
+    "study/77s/sentence/ef3480f9830cd8bfb4e5@ef3480f9830cd8bfb4e5db6bce32defba0c8d41a8a8fe3131775e151eeccfb2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Switch to DOAC if unable to",
+      "sha256": "121480ef11d80696af873fea446d05dd599ad13f85ad58423d3742775944be9f"
+    },
+    "study/77s/sentence/efa36431b92f63ffe8e1@efa36431b92f63ffe8e1a3270a76ba3b8208a5e1928e49574c45cc6f8385ca63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "At this time it is generally",
+      "sha256": "384cd95ff22dd6b0c26754f03d677f900e5319eae80efaf79a743ee8b5ea6936"
+    },
+    "study/77s/sentence/f0be6216dc21311a4737@f0be6216dc21311a4737890861fd27c3288177bc90eba48bd0bd6e1032091c2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1200",
+      "firstSix": "PPM is indicated before discharge for",
+      "sha256": "d8bd757d769589b338398b6177df9fe743f3e2c4ad32eabcb19d101966c4595a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1930",
+          "firstSix": "In patients with acquired Mobitz type",
+          "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+        }
+      ]
+    },
+    "study/77s/sentence/f2468d6a6949186a773a@f2468d6a6949186a773ac96eab14b2ac8735f7c7d39ee7f307d3de049553fcc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "study/77s/sentence/f256df74650e17d5cdf6@f256df74650e17d5cdf6b879b4e298759e8820627248a1a3f13004be96696bed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "CHA2DS2-VASc 2 in men or 3",
+      "sha256": "71622cbfe52a95d8ca040e38a7e2626dfa52f934a1d6b2fd5ca3e94064a58ff3"
+    },
+    "study/77s/sentence/f3937b929d1c340fb127@f3937b929d1c340fb127494cdc3056f2c5151b579a349b2aac5fea1deb4e28d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "TABLE 77-7 SCORING SYSTEMS FOR STRATIFICATION",
+      "sha256": "5225218a90c510abd0195040c4a37d2a82301595d444801d0db2aa34117a4c0b"
+    },
+    "study/77s/sentence/f47f1edc44ed92664871@f47f1edc44ed92664871471b0cf8f463813788468c23680c12f52a36c2827e26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "TABLE 77-10 TREATMENT RECOMMENDATIONS FOR SUPRAVENTRICULAR",
+      "sha256": "fd339c6d81ef75a5bf3eb332135d02b76f1888957c117ba2c74545f61f0c08d6"
+    },
+    "study/77s/sentence/f96e117a4eb1f0f8eb0b@f96e117a4eb1f0f8eb0b563e3897a77389889e9c1d30fd6f5cd6f7f3c94eff0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "TABLE 77-3 INDICATIONS AND SELECTION OF",
+      "sha256": "062d78485639a4f9fa35abea6f2169788a2f5a7d40925c419b154946e586ab91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1199",
+          "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+          "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+        }
+      ]
+    },
+    "study/77s/sentence/f99cc503c444d76ce263@f99cc503c444d76ce26357de713d9d7f13c4c60faebe9f5b6a3f192c0e662299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "In many instances syncope is multifactorial",
+      "sha256": "21a6188496a6ef212c44d34910e8be81fcfb60e02387f74afc9c7f7c1059036d"
+    },
+    "study/77s/sentence/f9b90b892fde05379904@ce70e43e7f7376b5e2b06ab6fe820c6577324a572b3fe3066196c32953134ef8": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 18 Updated definitions for the",
+      "sha256": "a24c1e00a96d89404abc869b323699b303f656432e0ec22a98668daad3e7f1ad"
+    },
+    "study/77s/sentence/f9e75b9f0e6e19d3282f@f9e75b9f0e6e19d3282f42d616c42c0fd39bcfcc228a0365bfdc7544545af4b9": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "APIXABAN לבן85 עם סוכרת והיצרות קשה",
+      "sha256": "402c00f072c84b917113adb02ce3077ee95d945eb37df85b12c2ab0f0e4083b5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "Nonvalvular AF Nonvalvular AF is an",
+          "sha256": "73027dc5623f14e3f0cf36846cdf7304cc2e1cee5d99ecf28c7bb2379e1b5bbb"
+        }
+      ]
+    },
+    "study/77s/sentence/ff35987c6b6e4a9121ac@ff35987c6b6e4a9121ac70bb97088e9375fa053efc81831dab563132de5c2150": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1203",
+      "firstSix": "Anticoagulation with warfarin to target INR",
+      "sha256": "81e195667ca666a844fed32f3cf90c2b5dd810d393dd86050c83ee907f01a50b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1203",
+          "firstSix": "After warfarin aspirin and clopidogrel are",
+          "sha256": "19ce5605b64ee3a2811de1f6fc16f694ab108cd325cc93991bfe2086adf837f5"
+        }
+      ]
+    },
+    "study/77s/sentence/ff75010f27b6720c0ad5@ff75010f27b6720c0ad58cd7177ad4c5c63ea3b7e8ebd1a2c58c883088867072": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "A CHA2DS2-VA score of 2 or",
+      "sha256": "70bb37875557a825052f3b6246e29800fa7438294b68168cdbd609e7023055d8",
+      "also": [
+        {
+          "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "A CHA2DS2-VA score of 1 should",
+          "sha256": "8d6cb76a2a072c9ff10267dae5803db970fa000be7aac19db72e9e1f1f730e85"
+        }
+      ]
+    },
+    "study/77s/sentence/ffd210dce842fe70264d@ffd210dce842fe70264da8f4a59f584fbd07f21e9024acca9baaa4ae62267860": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "In the AFFIRM study subgroup analysis",
+      "sha256": "1a30560a94534ed06903fabc41306a95b3723392dbf202f3ee7dd31a1d5a9331"
     },
     "question/mcq-09467962fb342d44fd6b55fc/key-note@b535cf080a84ca8092ef1e105ca5f1b6c9b34d54c2b7c5a1c6728cfe37f7cf02": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -533795,8 +534833,8 @@
       "change": "1f38fe3cf9e012b379ed4b890c918d36f8ab86291cd06bec5b2507ea56cc316c"
     },
     "study/77s": {
-      "issue": "lost-facts-2612/77s",
-      "change": "ab5b5e1c2a8743e05d7bf0bcd7c32272af15f55d1b46b9323ae3e988efd0cec1"
+      "issue": "summary-2612/77s",
+      "change": "742b3497cfefd0948ba114f003735df64163a7a2dde91aa5c6920bd8dc87a296"
     },
     "study/79s": {
       "issue": "lost-facts-2612/79s",
