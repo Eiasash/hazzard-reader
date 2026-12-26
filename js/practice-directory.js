@@ -763,7 +763,7 @@ window.HazzardPracticeDirectory = (() => {
       const number=n=>n.toLocaleString('en-GB');
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
       start.href=setURL(chapter,selection);
-      start.hidden=false;start.textContent='Start '+number(shown.length)+' questions';
+      start.hidden=false;start.textContent=shown.length>200?'Start questions':'Start '+number(shown.length)+' questions';
       const fresh=selection.mode==='all'?HazzardMCQ.unanswered(shown,answers).length:0;
       status.textContent=line(selection.mode==='all'?countLabel+' · '+number(fresh)+' not answered yet':countLabel);
     }
