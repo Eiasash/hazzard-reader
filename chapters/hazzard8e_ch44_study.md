@@ -45,11 +45,9 @@ Count insomnia under 3 months as short term. Chronic means at least 3 months, at
 
 **Which drug keeps him awake**
 
-| The drug | Which ones | His sleep |
-|---|---|---|
-| Alerting drugs | Caffeine, nicotine, stimulants<br>Bronchodilators, corticosteroids<br>Thyroid hormone<br>Beta-blockers, calcium channel blockers | Taken near bedtime, they can disturb sleep. |
-| Sedating drugs | Sleeping pills, antihistamines<br>Antipsychotics, antidepressants<br>Other antihypertensives | He sleeps by day, and then often cannot at night. |
-| Alcohol (late-night fragmentation) | Before bed | He falls asleep faster, but often wakes 2 to 3 hours later. |
+- **Alerting drugs near bedtime** can disturb sleep: caffeine, nicotine, stimulants, bronchodilators, corticosteroids, thyroid hormone, beta-blockers and calcium channel blockers.
+- **Sedating drugs** make him sleep by day, and then he often cannot at night: sleeping pills, antihistamines, antipsychotics, antidepressants and other antihypertensives.
+- **Alcohol (late-night fragmentation):** taken before bed, it makes him fall asleep faster, but he often wakes 2 to 3 hours later.
 
 **A sleep study is not necessary** unless you suspect another sleep disorder, such as apnea. Use a 1- to 2-week sleep diary, with actigraphy (a wrist recorder) if it may be inaccurate.
 
@@ -61,13 +59,13 @@ In one model, three Ps feed insomnia. They are predisposing (anxiety), precipita
 
 **Which part for whom**
 
-| His problem | Choose | The rule |
-|---|---|---|
-| Lies awake in bed | Stimulus control | Bed only when sleepy, only for sleep and sex.<br>After about 20 minutes awake, get up and do something quiet until sleepy. Repeat.<br>Fixed wake time, no naps. |
-| In bed far longer than asleep | Sleep restriction | Limit time in bed to diary sleep duration plus 15 minutes. Fixed wake time, no naps.<br>At 80% to 85% sleep efficiency, go to bed 15 minutes earlier.<br>Repeat up to 8 hours, or what he needs. |
-| Fears harm from a bad night | Cognitive therapy | Challenge dysfunctional sleep worries to support adherence. |
-| The same trauma nightmare | Imagery rehearsal for PTSD nightmares | It may help. |
-| Bad sleep habits | Sleep hygiene | No caffeine, alcohol or cigarettes after lunch.<br>Few fluids in the evening.<br>Regular hours.<br>No nap, or one a day of up to 30 minutes.<br>Exercise, not just before bed. |
+| His problem | The part, and how |
+|---|---|
+| Lies awake in bed | **Stimulus control**<br>Bed only when sleepy, only for sleep and sex.<br>After about 20 minutes awake, get up and do something quiet until sleepy. Repeat.<br>Fixed wake time, no naps. |
+| In bed far longer than asleep | **Sleep restriction**<br>Limit time in bed to diary sleep duration plus 15 minutes. Fixed wake time, no naps.<br>At 80% to 85% sleep efficiency, go to bed 15 minutes earlier.<br>Repeat up to 8 hours, or what he needs. |
+| Fears harm from a bad night | **Cognitive therapy**<br>Challenge dysfunctional sleep worries to support adherence. |
+| The same trauma nightmare | **Imagery rehearsal for PTSD nightmares**<br>It may help. |
+| Bad sleep habits | **Sleep hygiene**<br>No caffeine, alcohol or cigarettes after lunch.<br>Few fluids in the evening.<br>Regular hours.<br>No nap, or one a day of up to 30 minutes.<br>Exercise, not just before bed. |
 
 He may be sleepier at first, so warn about driving and falls. With epilepsy, sleep restriction may be contraindicated<span class="study-source-link"> (Brazilian guideline, 2023)</span>. In older adults, cutting time in bed gradually may be safer<span class="study-source-link"> (Ham's 8e)</span>.
 
@@ -94,13 +92,13 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 
 **Which pill for whom**
 
-| His problem | Drug and dose | Take care |
-|---|---|---|
-| Cannot fall asleep | Ramelteon 8 mg | Dizziness, but no significant withdrawal. |
-| Wakes and lies awake | Low-dose doxepin 3 mg, at most 6 mg | Not within 3 hours of a meal.<br>Not with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks.<br>Above 6 mg/day, strongly anticholinergic.<br>Half-life 15.3 hours, metabolite 31. |
-| Either problem | Dual orexin receptor antagonists (DORAs) include suvorexant (5 mg, then 10 to 20 mg), lemborexant (5 to 10 mg) and daridorexant (25 to 50 mg). | Drowsy next day: half-life 12 hours (suvorexant), 17 to 19 (lemborexant).<br>CYP3A4 interactions. |
-| Depression | Trazodone from 25 mg after food | Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |
-| Depression, weight gain welcome | Mirtazapine from 7.5 mg | More appetite and weight.<br>Half-life 31 to 39 hours: drowsy by day. |
+| His problem | The drug, and what to watch |
+|---|---|
+| Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal. |
+| Wakes and lies awake | **Low-dose doxepin 3 mg, at most 6 mg**<br>Not within 3 hours of a meal.<br>Not with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks.<br>Above 6 mg/day, strongly anticholinergic.<br>Half-life 15.3 hours, metabolite 31. |
+| Either problem | **Dual orexin receptor antagonists (DORAs)** include suvorexant (5 mg, then 10 to 20 mg), lemborexant (5 to 10 mg) and daridorexant (25 to 50 mg).<br>Drowsy next day: half-life 12 hours (suvorexant), 17 to 19 (lemborexant).<br>CYP3A4 interactions. |
+| Depression | **Trazodone from 25 mg after food**<br>Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |
+| Depression, weight gain welcome | **Mirtazapine from 7.5 mg**<br>More appetite and weight.<br>Half-life 31 to 39 hours: drowsy by day. |
 
 In mild-to-moderate Alzheimer dementia, suvorexant added about half an hour of sleep and shortened the time awake, but patients woke just as often<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
@@ -152,17 +150,22 @@ Zolpidem has a half-life of 3 hours in older adults, eszopiclone 6, temazepam 8.
 
 ## Kicking, hitting, walking at night: which is it
 
-**What moves at night**
+**He is awake, or just falling asleep**
 
-| Think of | What you are told | What settles it |
-| --- | --- | --- |
-| **Restless legs syndrome** | Awake in the evening, he must move his legs, and walking helps. | The history alone. Leg movements on a sleep study neither prove nor exclude it. |
-| **Hypnic jerk** | One jolt of the whole body as he falls asleep, often with a feeling of falling. | It is very common and generally harmless. |
-| **Periodic leg movements** | Asleep, he bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | A sleep study. Up to 45% of older people have them, often without harm. |
-| **REM sleep behavior disorder** | He shouts, hits or falls out of bed, more often late in the night. Easy to wake, he can often tell a matching dream. | A sleep study that shows REM sleep without the normal paralysis. |
-| **Sleepwalking and its like** | Early in the night he walks about, is hard to wake and remembers neither event nor dream. | NREM parasomnias include sleepwalking, confusional arousals, and sleep terrors. They mainly affect the young and rarely begin in old age. |
-| **Drug-induced complex sleep behaviors** | After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | The drug list. This is rare but can be dangerous: stop the drug. |
-| **Sleep apnea that mimics dreams** | He snores or stops breathing, and lashes out as breathing starts again. | If REM sleep keeps its normal paralysis, it is not REM sleep behavior disorder. Treating the apnea usually stops the movements. |
+| What he tells you | Think of |
+|---|---|
+| He must move his legs in the evening, and walking helps. | **Restless legs syndrome**<br>The history alone settles it. Leg movements on a sleep study neither prove nor exclude it. |
+| One jolt of the whole body as he falls asleep, often with a feeling of falling. | **Hypnic jerk**<br>It is very common and generally harmless. |
+
+**He is asleep**
+
+| What was seen | Think of |
+|---|---|
+| He shouts, hits or falls out of bed, more often late in the night. Easy to wake, he can often tell a matching dream. | **REM sleep behavior disorder**<br>A sleep study shows REM sleep without the normal paralysis. |
+| He snores or stops breathing, and lashes out as breathing starts again. | **Sleep apnea that mimics dreams**<br>If REM sleep keeps its normal paralysis, it is not REM sleep behavior disorder. Treating the apnea usually stops the movements. |
+| Early in the night he walks about, is hard to wake and remembers neither event nor dream. | **Sleepwalking and its like**<br>NREM parasomnias include sleepwalking, confusional arousals, and sleep terrors. They mainly affect the young and rarely begin in old age. |
+| After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
+| He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
 
 **Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024). It is not normal aging or dementia behavior, so an antipsychotic is wrong.
 
@@ -171,6 +174,7 @@ Zolpidem has a half-life of 3 hours in older adults, eszopiclone 6, temazepam 8.
 Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–652</a>, <a href="?chapter=44#p654">654–655</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM 2025 RLS/PLMD guideline; FDA warning on complex sleep behaviors, 2019</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eebcff8ec2efad1443c4bb06">Asked 1x · 2024</a></p>
 
 ## He acts out his dreams: make it safe, then melatonin
 
@@ -213,7 +217,7 @@ SSRIs, venlafaxine and mirtazapine can provoke RBD, so consider tapering them of
 The guideline suggests clonazepam too<span class="study-source-link"> (AASM, 2023)</span>. Melatonin products may be less tightly regulated for quality and strength.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p654">Hazzard pp. 654–655</a>, <a href="?chapter=44#p659">659</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM RBD guideline (Howell et al.), 2023; Gilat et al., <em>Mov Disord</em> 2020; Brazilian Sleep Association insomnia guideline, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eebcff8ec2efad1443c4bb06,mcq-4c92bbd3cca86626e195a256,mcq-0e047bf953f0e6f426a35fb0">Asked 3x · 2025, 2024</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92bbd3cca86626e195a256,mcq-0e047bf953f0e6f426a35fb0">Asked 2x · 2025, 2024</a></p>
 
 ## The legs must move in the evening: restless legs
 
@@ -248,14 +252,14 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 
 **Which drug for restless legs**
 
-| Drug group | Drugs and dose | When, and what to watch |
-| --- | --- | --- |
-| **Alpha-2-delta (α2δ) ligands** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin 300 mg | **First**, above all with neuropathy. Lower the dose in kidney disease. Watch for dizziness, sleepiness and suicidal thoughts. |
-| **Dopamine agonists** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> | **The older first choice.** Augmentation in 2% to 15% a year, more with higher doses and longer use. |
-| **Levodopa** | Carbidopa/levodopa 25/100 to 25/200 mg | **Only as needed**, for infrequent symptoms. Much more augmentation than with dopamine agonists. |
-| **Low-dose opioids** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg | **Refractory, moderate to severe disease**: first drugs failed or brought augmentation. Not with other drugs that sedate. They may cloud thinking. |
-| **Benzodiazepines** | Clonazepam, temazepam | Little evidence. The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>. |
-| **Magnesium** | Often suggested, as for leg cramps | **Not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>. It is the exam's answer for the drug that does not fit (2024). |
+| Drug group | Dose, when, and what to watch |
+|---|---|
+| **Alpha-2-delta (α2δ) ligands: first** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin 300 mg<br>Particularly useful with neuropathy. Lower the dose in kidney disease. Watch for dizziness, sleepiness and suicidal thoughts. |
+| **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span><br>Augmentation in 2% to 15% a year, more with higher doses and longer use. |
+| **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms<br>Much more augmentation than with dopamine agonists. |
+| **Low-dose opioids: refractory, moderate to severe disease** | First drugs failed or brought augmentation.<br>Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg<br>Not with other drugs that sedate. They may cloud thinking. |
+| **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>. |
+| **Magnesium: not a treatment** | Often suggested, as for leg cramps, but **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>. It is the exam's answer for the drug that does not fit (2024). |
 
 > Current practice (not the book): Exam: dopamine agonists and α2δ ligands are both accepted first-line. Now: gabapentin, gabapentin enacarbil or pregabalin first; avoid routine pramipexole, ropinirole, rotigotine and levodopa because of augmentation. <span class="study-source-link">— AASM, 2025</span>
 
@@ -365,12 +369,12 @@ When he follows his own hours he sleeps soundly, and this separates a shifted cl
 
 **Which rhythm, and what to do**
 
-| His sleep | Think of | Do |
-|---|---|---|
-| Comes and ends too early | **Advanced phase**, more likely with age | Evening light may help. He wears sunglasses in the morning and spends late afternoons outdoors without them. |
-| Comes and ends too late | **Delayed phase**, mostly in the young. In later life, ask about family and psychiatric illness. | Morning light may help. |
-| Short pieces, day and night | **Irregular rhythm**, with no main sleep and usually under 4 hours at a time. It is common in Alzheimer, Parkinson and Huntington disease. | Build a strong routine: daylight and activity by day, dark and quiet nights. |
-| One sleep, later every day | **Non-24-hour rhythm**, mostly in complete blindness | Tasimelteon is approved for it in adults. |
+| His sleep | Think of, and do |
+|---|---|
+| Comes and ends too early | **Advanced phase**, more likely with age.<br>Evening light may help. He wears sunglasses in the morning and spends late afternoons outdoors without them. |
+| Comes and ends too late | **Delayed phase**, mostly in the young. In later life, ask about family and psychiatric illness.<br>Morning light may help. |
+| Short pieces, day and night | **Irregular rhythm**, with no main sleep and usually under 4 hours at a time. It is common in Alzheimer, Parkinson and Huntington disease.<br>Build a strong routine: daylight and activity by day, dark and quiet nights. |
+| One sleep, later every day | **Non-24-hour rhythm**, mostly in complete blindness.<br>Tasimelteon is approved for it in adults. |
 
 ![Figure 44-9: Actigraphy of irregular sleep-wake disorder showing fragmented activity across 24 hours (p. 656)](hazzard8e_ch44_figure44-9.webp)
 
