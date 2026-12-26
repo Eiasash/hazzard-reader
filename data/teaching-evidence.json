@@ -111958,155 +111958,11 @@
       "sha256": "6d9d2037c3e7b002fd48126fa3a24cddc0ec949f2b954bf4fa665908abfcdd80",
       "source": "hams/Hams8e-ch32-Persistent-Pain.pdf"
     },
-    "study/68s/diagram/4e700940e2d1f517cfda@4e700940e2d1f517cfdac1b55e42e0ceb4e30ffd9bea440302a44a69484ef469": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1059",
-      "firstSix": "Requires visual acuity Faces Pain Scale-revised",
-      "sha256": "af6270acfe54ad7f6171419cfcc1e5c4132d4039302987337efd3e80a73dc8e4"
-    },
-    "study/68s/row/5eb85e4d9335eb262cee@35c8a22c3a700efaf348b30c70ab6db9bbe4919a13afdacbf117c5fd4501581c": {
-      "firstSix": "Blood Pressure Increases Monitor blood pressure",
-      "locator": "PDF p. 1",
-      "sha256": "e076791cb52c36c3de9040993d4240e7e0ec955fa028dc669486b6fa15dad2ba",
-      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
-    },
-    "study/68s/row/5eb85e4d9335eb262cee@58e9d019ebc44288b8bd2db0bcaa090e6d5205854f4e717a9b000ee0ed5fb0d3": {
-      "firstSix": "Begin treatment at 30 mg once",
-      "locator": "PDF p. 4",
-      "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
-      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
-    },
-    "study/68s/row/5eb85e4d9335eb262cee@db2a579b8fa230e2d8b6121086084729b0f8a69d01c728db50d09555c126b6a6": {
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "locator": "section: TABLE 6",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "study/68s/row/5eb85e4d9335eb262cee@ed6358cff7f03b0254f5f0273477de3659f0125fb052cec827f71a58987aa1ef": {
-      "firstSix": "Duloxetine Cymbalta 37.5 75 mg QD",
-      "locator": "p. 1063",
-      "sha256": "0ecb852e33c9e9f7dacf175cb60741e71e5fc6a61e63b985e909358f3c38b4f5",
-      "source": "Hazzard 8e"
-    },
-    "study/68s/row/ce3b6e3848f6ee002cc0@2a49328f04617743e7eee59b3ebe099ef7bf5788049bf9a7c7411a599d6b3a52": {
-      "firstSix": "Avoid baclofen in older adults with",
-      "locator": "section: TABLE 6",
-      "sha256": "88db422e8188a23f1f8c72dbd2ca4853a50788bd7e9a7864ef47d3b9c0bf6b61",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "study/68s/row/ce3b6e3848f6ee002cc0@3767c0f642d883878a9797401dfa8ae87417a4735933feb3d2240be863701760": {
-      "firstSix": "Baclofen Lioresal 5 10 mg up",
-      "locator": "p. 1064",
-      "sha256": "92ead2edf4a1fe0ab1d7561a89e6d8e7955763a9823c806d7ed0c0dc33dc9f35",
-      "source": "Hazzard 8e"
-    },
-    "study/68s/row/ce3b6e3848f6ee002cc0@42b5a237491b922c200a7888c572d2b179c4817ebfb4dc7bbe4394fb80c0faaf": {
-      "firstSix": "Tizanidine Zanaflex 2 4 mg up",
-      "locator": "p. 1064",
-      "sha256": "5658c2d2bdaf1a8e8ed9b60d6532e5f9de94bc58aef6097e902238eca701da39",
-      "source": "Hazzard 8e"
-    },
-    "study/68s/sentence/0724152c0c85405dd71f@0724152c0c85405dd71f8fdbf192ced775c5bed4a250e5cfe5a20b81d0cb2505": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "50859131a0ebfe96b7c766f903bf5dbc364a38698c35c3bd7c7771443922d88e"
-    },
-    "study/68s/sentence/1747d5c122a17d712317@1747d5c122a17d712317722d9b24f8f9a2df0373cffec4e732e0f131e3872fe5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid exceptions are when transitioning from",
-      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
-    "study/68s/sentence/1f2a12153fe7d4f8db21@1f2a12153fe7d4f8db212faa012d3f79b1d00157f356d7a558fe009ba54ee5a7": {
-      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dosage Modification in Patients with Renal",
-      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e"
-    },
-    "study/68s/sentence/2b432beacfcb36be4561@2b432beacfcb36be4561523641cb54b2ac97a174dbba2d57882c131f47cf99af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "Utilization of NSAIDs that selectively target",
-      "sha256": "08bb5da682521e9fd72c703f392791f8d8fa48e72083729d2a6171306f17ee94"
-    },
-    "study/68s/sentence/5899841a597ba45811b0@5899841a597ba45811b0dc14a758d93366054f92c468d4c833b99aaba3b2f3f2": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Strong Low In people with hip",
-      "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733"
-    },
-    "study/68s/sentence/59cad6d024eeed1e93b6@59cad6d024eeed1e93b6aecc8ec520885b970f3d05e5c94b4bbcb96affeb8d55": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
     "study/68s/sentence/61814f1d1fd5875e142d@61814f1d1fd5875e142d282ff9797507545bbeefe71b0d8a371b6379894d7498": {
       "firstSix": "ה חשון תש פ 03 נובמבר2019",
       "locator": "PDF p. 1",
       "sha256": "103c29712d42588e404a79d16a8665de3f6fec84009324e76f08ce7ddf675db6",
       "source": "guidelines/MOH-nursing-circular-155-2019-pain-assessment.pdf"
-    },
-    "study/68s/sentence/65991474d03b23f3bd81@65991474d03b23f3bd81cc1978825b652e537c7d65388b6f164fa67731871ec3": {
-      "firstSix": "Begin treatment at 30 mg once",
-      "locator": "PDF p. 4",
-      "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
-      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
-    },
-    "study/68s/sentence/7636523cfaa9b04365c6@7636523cfaa9b04365c649bb3d028bd73a8a2e2ce5099cdb54393f3b3ff9cec0": {
-      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Blood Pressure Increases Monitor blood pressure",
-      "sha256": "e076791cb52c36c3de9040993d4240e7e0ec955fa028dc669486b6fa15dad2ba"
-    },
-    "study/68s/sentence/8ea9a2e118de0958fdf7@8ea9a2e118de0958fdf746533e9781731e698e4a0ffb002dee001cfaddd83fc1": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Vertebroplasty/kyphoplasty Not generally recommended Little benefit",
-      "sha256": "dbef3f133832dd2877b887061fd195f68a8733873102c558368585e5b99818c7"
-    },
-    "study/68s/sentence/9693eb8a83b619b1f6bf@9693eb8a83b619b1f6bfc838af6624b43d9322635bcc970babe893a07d5bd812": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
-    "study/68s/sentence/99028a4ef988a7ee1a58@99028a4ef988a7ee1a589d5b9e081a6616a32f6387dcab98309008b5d892500b": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.4.10",
-      "firstSix": "Explain to the person that these",
-      "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f"
-    },
-    "study/68s/sentence/a29b253166d6fb02f8b9@a29b253166d6fb02f8b90d13a45a70e74b439d07ebc0f4039c13812c72850a76": {
-      "firstSix": "1 Patients considered opioid-tolerant are those",
-      "locator": "section: results[0].indications_and_usage",
-      "sha256": "abbf889eb2eb190292e6e1828dfa521be8b3339863142c4999a5608b4a601b09",
-      "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json"
-    },
-    "study/68s/sentence/add68c837f2d5f477187@add68c837f2d5f477187f8dcdbae2b6e7e889df3ceac13817f1afaaa47332799": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Contraindicated in those with renal impairment",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
-    },
-    "study/68s/sentence/af693a1fe30af1320484@af693a1fe30af1320484707ff81f9b564227ccbebbc1d696668abf67f9955af2": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/68s/sentence/c0c591e2ee59d0b9d174@c0c591e2ee59d0b9d174686a9b731799afe7602e8f56d427485336557a054ab3": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
-    },
-    "study/68s/sentence/ca74b16f13471fe31891@ca74b16f13471fe318910ace984fdf7b1ce714dadd4fda0d326cc0876d1acb64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1066",
-      "firstSix": "Two minimally invasive procedures vertebroplasty VP",
-      "sha256": "f69adf11fbd862d66644534abddadc2030b668bc7c153de188f082537875da91"
     },
     "study/68s/sentence/d229d17cddbf01e8be8f@d229d17cddbf01e8be8f06c60e2167a0235f6f927e2d7b8b3faa356ab1207144": {
       "firstSix": "Individuals with persistent pain are five",
@@ -112114,47 +111970,11 @@
       "sha256": "893547a6283b3bd8a7c18b5a450b76cceb85f6515933497f3bcefc36afe88fc1",
       "source": "hams/Hams8e-ch32-Persistent-Pain.pdf"
     },
-    "study/68s/sentence/d333133aacc36dbc7ea6@d333133aacc36dbc7ea6010df89d840eb7b13c7cf020668a943986f9bc1c9435": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "100 to 300 100 QD 125",
-      "sha256": "c03817b63ce889989a3b2e19420bca90144f020abd6a6a8e57a111cb55091129"
-    },
-    "study/68s/sentence/d829c1b4ae21859edfaa@d829c1b4ae21859edfaae61442867023cf18a6e42d5ac87d6d9648008514cf1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1067",
-      "firstSix": "Corticosteroid viscosupplementation and PRP may be",
-      "sha256": "36115fcb3b2a1d16ca94c0db0c2143641347e022b2b0edf06178eb54edb9cd65"
-    },
     "study/68s/sentence/dc02d75764dede4ed226@dc02d75764dede4ed226413f43fa924ce6ceda1ef7715abcd10d9c173a48e98e": {
       "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
       "locator": "PDF p. 13",
       "firstSix": "יש לבצע הערכה רפואית וניטור הדוק",
       "sha256": "978f948b88dbc07795c39feaa314d6e6f1505f3bf7eba7c4c373094ae7e7144f"
-    },
-    "study/68s/sentence/df03962b850453f4ecf2@df03962b850453f4ecf23117602151b87efe5b5dbec6eb1423a8bc60e10c682d": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/68s/sentence/e42eea2660c5147962e7@e42eea2660c5147962e72c1357022d34f64a20d511bb935ff7c05defb30c3c76": {
-      "source": "guidelines/FDA-label-tramadol-ER-tablets-Lupin-2026-openFDA.json",
-      "locator": "section: use_in_specific_populations",
-      "firstSix": "Therefore tramadol hydrochloride extended-release tablets should",
-      "sha256": "221d1aec371936361e8c01b58752bdd227bbd972bf7eede0249826238d4f6d26"
-    },
-    "study/68s/sentence/e82cdf7f397da73981b1@e82cdf7f397da73981b1b2997c2829e87d70ef246a0e454a2740f99a8f0ad642": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
-      "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
-    },
-    "study/68s/sentence/fdf1b39c631cfd9c6694@fdf1b39c631cfd9c6694dbdefa8da50c33c3b5256124dda922597efb62c206b8": {
-      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
-      "locator": "PDF p. 24",
-      "firstSix": "conditional recommendation against use low certainty",
-      "sha256": "12c79a2f2cecb7db3ccea23dc6b8445ba98cc9ab5da3da0b88260e56f6aa2f43"
     },
     "study/69s/row/1237707ce4d90e7e5a8c@367c49109642226986a0042b7576b5ea4f0f323a724da96c312e4f09cccf9e04": {
       "firstSix": "Early studies of oral sustainedrelease morphine",
@@ -153212,78 +153032,6 @@
       "locator": "section: Adults with RLS:",
       "firstSix": "Remarks pramipexole may be used to",
       "sha256": "be46ec8c53cac7a6b10f2daa9088d84a6b359b5fb8193726cb9a601a34cde622"
-    },
-    "study/68s/sentence/29cc5a61e1d524898531@29cc5a61e1d52489853148b2417b0e634eb927e508bb743063596435bfa90dc7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "TABLE 68-8 NONOPIOID COANALGESIC MEDICATIONS DRUG",
-      "sha256": "299716f24db59cced4a3c85d9388758724cf1b9ba4078f2398df59d1bc0362cc"
-    },
-    "study/68s/row/4315dd9f446e6feaf649@3be748dbc37140060bd44d439a2bc148bdd7e824c7f193e9335e37311930ca4c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
-      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
-    },
-    "study/68s/row/4315dd9f446e6feaf649@5df270980a4c93c523fbde37f14bf65a7a98cc55ea546945faae76d43a3f5940": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Contraindicated in those with renal impairment",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
-    },
-    "study/68s/row/4315dd9f446e6feaf649@2cec3a071dcafe862d853c7161d272b95273a852ff723de0ad0cb0401f72049a": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/68s/row/4315dd9f446e6feaf649@8a9a1b8b1f7ac7d0cb27d1e95275f65ad9d25ac3b37c37face69fc8f42a5e726": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid exceptions are when transitioning from",
-      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
-    "study/68s/row/c0870e6e18e628854ad0@223d60642a1e5e4d481c96b4fc88f7603b9dbf416ac528df85a730d812532733": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
-      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
-    },
-    "study/68s/row/c0870e6e18e628854ad0@5df270980a4c93c523fbde37f14bf65a7a98cc55ea546945faae76d43a3f5940": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Contraindicated in those with renal impairment",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
-    },
-    "study/68s/row/c0870e6e18e628854ad0@2cec3a071dcafe862d853c7161d272b95273a852ff723de0ad0cb0401f72049a": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/68s/row/c0870e6e18e628854ad0@02b89c8a300306767cd492509ff555a9e8b19c3e863a0bc4f79ec36df3485da1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "These medications have a high risk",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
-    },
-    "study/68s/row/581194db168d3c33c48c@8f802ea9f5b6ef00f1fba2fe6f34f31a787f54cc4b19fabb6211827e14f85bdd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
-      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
-    },
-    "study/68s/row/581194db168d3c33c48c@02cf8835c4b035a4e83a0fc4c9ea7e9ee0872c7e76e579b40fc8654d6c640899": {
-      "source": "guidelines/FDA-label-Tegretol-carbamazepine-Novartis-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Trigeminal Neuralgia see INDICATIONS AND USAGE",
-      "sha256": "d77e1ff18d894d5cd5bb355c72a24ede4d463c5c80ad9055cfe388dd26ead216"
-    },
-    "study/68s/row/581194db168d3c33c48c@009b7c35560d1d0de8c607df53e8bee81926ea87eab98e80c7af851f5e1b623b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "Due to these drugs effect on",
-      "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97"
     },
     "study/74s/row/9012c6b35e677f95e155@396f8f2e7162c720191e15b07bb86a2a49a12af18bb271b05367dd204877d596": {
       "source": "guidelines/FDA-label-Lovenox-periop-openFDA.json",
@@ -356206,12 +355954,6 @@
       "sha256": "dfd2b01862e04bf0e1439ffd7c6f9110825bc98fa8e07aca95c310f57074cc33",
       "source": "Hazzard 8e"
     },
-    "study/68s/sentence/f2e91fb8d278692d425a@f2e91fb8d278692d425a2730264ed9bd4cb3a630dcb75b12e3d7a4073cb9bd75": {
-      "firstSix": "These medications are available in tablet",
-      "locator": "p. 1062",
-      "sha256": "43119696f57e6727fa449427c41b460ebec253c09eabbb9f08b6bf0eb77f6d98",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-005672e3540ae987934cb10e/opening@318a7e588da4c52c6cae38966800309d88a57399fbf6884f024d22c3e17796cf": {
       "source": "Hazzard 8e",
       "locator": "p. 769",
@@ -405299,72 +405041,6 @@
       "locator": "p. 889",
       "firstSix": "The clinical end point should be",
       "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac"
-    },
-    "study/68s/sentence/cea2fed9d7a545cea8b1@cea2fed9d7a545cea8b18c6ddd66391b44d3854c7dc154e819498f9a81128971": {
-      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
-      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202"
-    },
-    "study/68s/sentence/f6e693f066977ce63ffb@f6e693f066977ce63ffbb41ec0588da5288caf2ab42313c542f949aeb5410390": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Exalgo 1 2 mg every 3",
-      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
-    },
-    "study/68s/sentence/ef9033a234161790c05d@ef9033a234161790c05d7affa2d1e79cf99d6990dccc2be648fba64ae5a02a71": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "In frail older patients opioids should",
-      "sha256": "7315a03a33824de1ab4e4430375069264c29f8e08fd1115854374d4317943c38"
-    },
-    "study/68s/row/61f801b2b12c23c7fd77@df7296236ce68f8dece6def8d69d758277add335961f0cad301bac5c57e314df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Exalgo 1 2 mg every 3",
-      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
-    },
-    "study/68s/row/61f801b2b12c23c7fd77@1ce18232a0cc0c3b4278d99f4fd84351f023e303ca7ba830cef9a93a8074fa55": {
-      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
-      "locator": "section: Guideline Recommendations and Explanations",
-      "firstSix": "In frail older patients opioids should",
-      "sha256": "7315a03a33824de1ab4e4430375069264c29f8e08fd1115854374d4317943c38"
-    },
-    "study/68s/row/61f801b2b12c23c7fd77@4975ce32ae2eeaebf2456b65bb04738bd593bcc10b7b8bda4c02d7bf655d115e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "release Roxicodone 5 10 mg every",
-      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
-    },
-    "study/68s/row/03f3c045659dfedb83ef@b520b2ab62b1f6b460388bd6627871959a6c5d4d54b884737c96227e83e21afb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1060",
-      "firstSix": "Because of the increased risk of",
-      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
-    },
-    "study/68s/row/03f3c045659dfedb83ef@8ffa852153acb4ffbb1d4792a8b31b4608f97b2a77e7c850866766614d1f743b": {
-      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
-      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202"
-    },
-    "study/68s/row/03f3c045659dfedb83ef@553a43725cf06ce54c6f5ea51b64effcfe4fd0522de53b0778ec06fa884ddbfc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Exalgo 1 2 mg every 3",
-      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
-    },
-    "study/68s/row/03f3c045659dfedb83ef@e89875c98a7347677ac7b3a4d9c2ff45b4e8b48e92c892cc952d8b185b1d51b7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Exalgo 1 2 mg every 3",
-      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
-    },
-    "study/68s/row/03f3c045659dfedb83ef@61b42408eb9113be4186f99ebae165146512c2a9adb4dc1f829e6f9139e035e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "release Roxicodone 5 10 mg every",
-      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
     },
     "study/24s/sentence/f83e78aeed3cf66e2deb@f83e78aeed3cf66e2deb65821163d68b554d42d6e6a6a0f7a6fee061c2284476": {
       "source": "Hazzard 8e",
@@ -464139,6 +463815,2040 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/68s/diagram/e6daf78c82ac53cfe758@e6daf78c82ac53cfe758cb07240dab6fb39bb1ff8f88c50b19082129ff288dc0": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Meperidine Demerol Do not use due",
+      "sha256": "02885c90d8786321a727bca123bd7ee9118f41339f23415956cbf81f3a57955d",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "A prophylactic bowel regimen should be",
+          "sha256": "43c11e74044b8bb2e030bbee7f946e0280aeb3d33857c50a3d58de701c0778ca"
+        },
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Ensure those on more than 50",
+          "sha256": "a0295cc7572cdb34fe6a2d6898eddcfb4636c7bec940347efdea03c7a0c5cbb6"
+        }
+      ]
+    },
+    "study/68s/diagram/e9e68cc6d4668d878a47@e9e68cc6d4668d878a47c214240dc1aa8d9e18fb10fbf0a18fc7d20783c93ab7": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "47 48 Given the pharmacokinetic changes",
+      "sha256": "103486d23440a4aae91219dc99f8d422dd62db4fdc9a96806cdfce11d9fcafd0",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Buprenorphine is a unique opioid primarily",
+          "sha256": "02e12eb42df0a53729e0daf80328ac5b0453ede15b0a33e8d6d69a6626c9c452"
+        }
+      ]
+    },
+    "study/68s/row/11f491811715a999b5c8@61b42408eb9113be4186f99ebae165146512c2a9adb4dc1f829e6f9139e035e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/row/11f491811715a999b5c8@8ffa852153acb4ffbb1d4792a8b31b4608f97b2a77e7c850866766614d1f743b": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
+      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202"
+    },
+    "study/68s/row/11f491811715a999b5c8@b520b2ab62b1f6b460388bd6627871959a6c5d4d54b884737c96227e83e21afb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Because of the increased risk of",
+      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
+    },
+    "study/68s/row/11f491811715a999b5c8@c653d1495ef81b71e4cf7d6dc92b2cc99ea3bf4676370fb5a00518c81262c9b7": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "הזמן להשגת רמת שיא בפלזמה של",
+      "sha256": "b9c03c1c362fd35da5c20a4a84315d542dcb3c4ed5c909f39baa59b1742c43ca",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "בקשישים מומלץ מרווח של3-4 דקות ונמשכת",
+          "sha256": "54e2890a6751dfa9b171bd6278562a5e2f45fb5ef9d19c9d15c8072d882c4716"
+        }
+      ]
+    },
+    "study/68s/row/11f491811715a999b5c8@e89875c98a7347677ac7b3a4d9c2ff45b4e8b48e92c892cc952d8b185b1d51b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Exalgo 1 2 mg every 3",
+      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
+    },
+    "study/68s/row/16c15a305029ab740482@16c15a305029ab740482935c41670ea68294963979f8483388edc41febcb4b67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Typical examination findings include pain with",
+      "sha256": "fafdcb9f3b1a39154331570468ad7cf126953dc5c01fa5b66e4597602342c14d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1066",
+          "firstSix": "In addition an 80 reduction in",
+          "sha256": "3a580b6240f0aa24e83f80229b87de570e1583393dbd2a928d6e928348becceb"
+        }
+      ]
+    },
+    "study/68s/row/179d51ad28ce8bb3a305@b5f840260258816d5cf8321c3a055caf4cb53b7308e03f61c7dbebf815a14392": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These adverse effects can include memory",
+      "sha256": "f96ea9431585da369fb03fcb96db571b703f1f209c15283ab9a9e15f98170e0c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "study/68s/row/179d51ad28ce8bb3a305@c8143087e171b2a01a545c48a5e0b1e1db536af17fddd4496a0a62faa72eb750": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Nortriptyline Pamelor 10 50 mg QHS",
+          "sha256": "c22399a63904ab3925b9b20764b3e509cd9c8efebfcdd493856bccc90a281f2c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "study/68s/row/186a0331d26fa2030d96@1aa94425ec9c7da778eecd5c001a4ed5af1044cfc9c045201ede7ce3e1f485b1": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.10",
+      "firstSix": "Explain to the person that these",
+      "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.10",
+          "firstSix": "Consider intra-articular corticosteroid injections when other",
+          "sha256": "6fefda74b1a3d76deabd6ca3c1bfb54aab2fd7bfcd5627023ba5f53e6e6157cf"
+        }
+      ]
+    },
+    "study/68s/row/186a0331d26fa2030d96@4892a67cb00f58db811d7fba87133920ed656f65456f223d351ff18dc1ec32f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Interventional pain management for knee and",
+      "sha256": "80c791338fc298495d245966202572e2d7934a72b11fa81d1cf303ae9f536844",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1067",
+          "firstSix": "Corticosteroid in combination with a local",
+          "sha256": "22798af08933b47dc5f9bb9bcb53e99a2e0eb7f75f44118ff77656cedc1e85e4"
+        }
+      ]
+    },
+    "study/68s/row/186a0331d26fa2030d96@aad8a98d2b974c32bbf63b42b8d0a46992d4bbc9befd5ad157188ff2c03c7cfe": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Strong Low In people with hip",
+      "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.10",
+          "firstSix": "Explain to the person that these",
+          "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f"
+        },
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.10",
+          "firstSix": "Consider intra-articular corticosteroid injections when other",
+          "sha256": "6fefda74b1a3d76deabd6ca3c1bfb54aab2fd7bfcd5627023ba5f53e6e6157cf"
+        }
+      ]
+    },
+    "study/68s/row/1c019203dfbaeee1a7f7@1c019203dfbaeee1a7f7eccac90b67731c2fd4c8326cd857d7f134fc45f083d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "May be helpful in treating patients",
+      "sha256": "66988beac2d5437297cc08cbc7efd0edbafb31d3121c6b77487bc38012c04122",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Buprenorphine is a partial agonist at",
+          "sha256": "babf78e268f5428ee296e24cf62cf0c48b5c8c2009e7aadfb6956cfab9743da9"
+        },
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Buprenorphine has a ceiling effect on",
+          "sha256": "478b3255080b0aff31391530d666be61449f5d4f6fb8fb5a13227d2e1ab6a078"
+        }
+      ]
+    },
+    "study/68s/row/1d597c1b497c7f919438@1fa73a6c8d238f0e65f5d21c5240846f7e66b6ce84073ccbe16b7e28970d8352": {
+      "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
+      "locator": "section: Recommendation 5",
+      "firstSix": "For patients who have taken opioids",
+      "sha256": "7daa8e62996f4fbf300d428d0d32473d4b1387520cd5774d3908eeb88893e336"
+    },
+    "study/68s/row/1d597c1b497c7f919438@897022dfa6c423fe20bb644838e71c7452bc07fda2769dbdd84baa2b06fde99c": {
+      "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
+      "locator": "section: Recommendation 5",
+      "firstSix": "Team members e.g nurses pharmacists and",
+      "sha256": "a9cd8f81ae0b038543c2bb9c9113426cd47f434bc04e2fff1c241687b628b3bf"
+    },
+    "study/68s/row/1fc2b4b8b900c4393321@3fa934dc70546fc3198ab12f2485e12b7a1f60ed4a47a2e62659187a9a46e3e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Risk for hyponatremia monitor Na and",
+      "sha256": "6fbb3ece797e3a245a3c6ef58d335991d2ec4a0106be22e9e99dede3f459630d"
+    },
+    "study/68s/row/1fc2b4b8b900c4393321@4e7b2e98a8807fedf9ad7c802fb83e46685a66a4504068a1f2103dddaac1aa36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+    },
+    "study/68s/row/1fc2b4b8b900c4393321@67af10905d7c90456698aa47b48c152d143e5b88889dc6bc8ced2670a496d986": {
+      "source": "guidelines/FDA-label-Tegretol-carbamazepine-Novartis-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Trigeminal Neuralgia see INDICATIONS AND USAGE",
+      "sha256": "d77e1ff18d894d5cd5bb355c72a24ede4d463c5c80ad9055cfe388dd26ead216",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+          "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+        }
+      ]
+    },
+    "study/68s/row/1fc2b4b8b900c4393321@9d7a56c45d39ebab8e1c2b6bbb27ff9d482a9325acdb281bbc5f8a01ca76cab8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Due to these drugs effect on",
+      "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97"
+    },
+    "study/68s/row/1fc2b4b8b900c4393321@dc93ba1d0a3b3127a1c61439b134a0a9876767a768d833b1cc25fa99ff74e6ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "While sodium channel blockers like carbamazepine",
+      "sha256": "b3fbd4e2ce4c7a2eea6eeaa25547b0b86687d1961c9220727d4c8a8589c4b5fa"
+    },
+    "study/68s/row/287fb42850e0c7296534@287fb42850e0c7296534d2f0f314af183ea58af34c163e18076956da9cd758fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Examples include trauma burns infection arthritis",
+      "sha256": "2ab1c1b332f7c76cbffe5de1c28aaf375a212751eb13e91dfe93ef5451d7b6a0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "Neuropathic pain conditions commonly seen in",
+          "sha256": "fe371dd2364bcbfd54a701684115907eda1ce74266e1027185ba09ae8f40cd41"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 80",
+          "firstSix": "The classic example is bone metastases",
+          "sha256": "9e53e957ddc5a22f85fdc5792570b0cd87e8fe6cfac592dc465058fc14a37bf6"
+        }
+      ]
+    },
+    "study/68s/row/2b55822088ec93ac360c@2b55822088ec93ac360c9c1a0038c3bc19e1d4d1bf8b010a6fdd9136fd8384da": {
+      "source": "guidelines/PubMed-2710565-Weissman-1989-pseudoaddiction.xml",
+      "locator": "section: Abstract",
+      "firstSix": "The term pseudoaddiction is introduced to",
+      "sha256": "9d43bf0f9e634970dbe51b33d3bb0f588e08eb9609248f7d838fa38c379bfa45"
+    },
+    "study/68s/row/31a178294c03fbf1865c@08bb67d830d917ac66c8d40943118518e59074e9986c4a4600964dfbc90eeb59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Beers Criteria AGS 2019 avoid SNRIs",
+      "sha256": "1f3f296c22e7f3063e839da4c22212f7157455512064adab2b3587d7c7c4943e"
+    },
+    "study/68s/row/31a178294c03fbf1865c@23805d26c6a497395191e91b97349cc7e1d56ba77e76f940ba1192c4acd61418": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have been shown to",
+      "sha256": "f06636160c814d5a8aba109c6e78903e9903babb15a361dce5a238cc16834acf",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Chronic musculoskeletal pain in adults 1",
+          "sha256": "b7f17bdd76b743413d318a3a48c7f5680db03a6570b0b2c540033da6f06a9ab4"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Duloxetine Cymbalta 30 מ ג ליום",
+          "sha256": "5a7f4c3300edaa19522f3ee7bfe67798b655b54221dd44f6c0c06186fd57120d"
+        }
+      ]
+    },
+    "study/68s/row/31a178294c03fbf1865c@45a90d2222fe7569089abd539e5b3868f014016a3f9a1612fcc66a342044d3e1": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/row/31a178294c03fbf1865c@62fdc86398fa2354061e709a76142ec3f6db49fe7cfce3ee12bf908b29f0c8b2": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Begin treatment at 30 mg once",
+      "sha256": "dd3bfbd20862e177e00037b3f21c15cc9988819c3597bf78af39c49c21f46f58"
+    },
+    "study/68s/row/31a178294c03fbf1865c@fd95e7cc3116b5245540ed2214f8b7423c668b4cb6ac1bd48ebd2c4febe1dbec": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Blood pressure should be measured prior",
+      "sha256": "6ed4c7e496ec678a3bdc21c0691a8873dbb5c00997787a0633d5800d7b2fa1f6"
+    },
+    "study/68s/row/364d1c7e85411ddb7bd6@0c1dab25101d76d321bbd4fe23cb6544703958149e1c30b3c0dda902dbf0037a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Contraindications to ESIs include coagulopathy current",
+      "sha256": "7d6668ef7762ca4257650e2751c7bb2c8ef7481dc7f18ccffc3dca8ab9619aea"
+    },
+    "study/68s/row/364d1c7e85411ddb7bd6@4fa9cc3f64948c27a0d9537825595af833e423251d0d0b3b267d74283aa357cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Low back pain Lumbar epidural steroid",
+      "sha256": "1083d1328595afc9033de4d242ad6ffc3037d10c54bd3fbbe84dfed4ea31567b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "Nonetheless there is general consensus that",
+          "sha256": "e830cffbb889c50118ca456845a3835ec4526a8a342828de6581f71b0b00b2ae"
+        }
+      ]
+    },
+    "study/68s/row/3905639462bb033d97ae@3905639462bb033d97ae9d1b7dacd502d16a091ddea84419f6547832ca7cee0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Exalgo 1 2 mg every 3",
+      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1060",
+          "firstSix": "Of note in opioids combined with",
+          "sha256": "e9b576058de363329db258ab5724344cf2c7c23a0b21a7390b71c18537e9751f"
+        }
+      ]
+    },
+    "study/68s/row/3cf0179dde4001f59561@3cf0179dde4001f59561635c170c47ea40c750f2758d29635902029d589c9a48": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.13",
+      "firstSix": "Consider initiating subcutaneous opioids with the",
+      "sha256": "7bff9b4fa0d1be5dfbb4e789cae4f826b5bc9fb9c7efd964381b09545dee1f0e"
+    },
+    "study/68s/row/416f59900ee993e31cf2@416f59900ee993e31cf2d86b579dad95b9302f02791ba15ed545391bf4256907": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Older adults at risk for CNS",
+          "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+        }
+      ]
+    },
+    "study/68s/row/44f8a69e4494a3a19f2b@44f8a69e4494a3a19f2be6241ff8b3640f716a6cfa20c9bf0fc5c35b5063449a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Older adults at risk for CNS",
+      "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Older adults at risk for CNS",
+          "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+        }
+      ]
+    },
+    "study/68s/row/484fa554f722f739bc19@6c5646a00b2ad01df740e00f8f973065210f573908deb4874cf10c8955ed6ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Combination therapy with nonopioid analgesics opioids",
+      "sha256": "dae303cb6fc5ff729fe77b0c583233d41fa1df5f7211bce13dc2653cbf7f7035"
+    },
+    "study/68s/row/484fa554f722f739bc19@a8a05767219e944562d0987a30723de7732b6c0680d3feee64859ea080839074": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "However in contrast to patients with",
+      "sha256": "8686fae456e071dc9ee239007d070aac2c9be242209cde9502182f6767dc0694",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Management of patients with opioid-induced hyperalgesia",
+          "sha256": "a70aa7ffcfed0c55b32efab90ae90e7e4ea94b5faaac1b3692a10588db37c156"
+        }
+      ]
+    },
+    "study/68s/row/49187b3723a862d32449@835d5773e7ca97f7e9d28dd8a934d37b48730e1fbbe771182b4a4f10d9ebece8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.11",
+          "firstSix": "Consider initiating transdermal patches with the",
+          "sha256": "4dba32cf44d2ad93f47fbf154fc142866182339cd0f75198476eb1c47f4ab8e9"
+        },
+        {
+          "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json",
+          "locator": "section: results[0].indications_and_usage",
+          "firstSix": "1 Patients considered opioid-tolerant are those",
+          "sha256": "abbf889eb2eb190292e6e1828dfa521be8b3339863142c4999a5608b4a601b09"
+        }
+      ]
+    },
+    "study/68s/row/49187b3723a862d32449@ab14015ec68350a80687dcce8872a4f4fb9572f5a97ca811dca0afc82dbeb027": {
+      "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.8 Risk of Increased Fentanyl Absorption",
+      "sha256": "7bb2e79f867cc49e43333157c2dadee48d18bc3a20d20820e66a18e29ff91ba7"
+    },
+    "study/68s/row/4bf83bdf79a45e5b01f1@4bf83bdf79a45e5b01f1ebff78db8b866ef65c43d48c984f984f141efbaad795": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The Pain Assessment in Advanced Dementia",
+      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b",
+      "also": [
+        {
+          "source": "guidelines/PubMed-18580131-Warden-2003-PAINAD-scale-abstract.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The Pain Assessment in Advanced Dementia",
+          "sha256": "8590e7a8f3152f7d25db0d1bbe86c26716ee8e32676808c5821a6bb471ceecfe"
+        }
+      ]
+    },
+    "study/68s/row/5df315de6af504d253ea@5396384db2db298616bf15e5f191684ffb9b1d45b4e60249589ae6e2a80accf5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/row/5df315de6af504d253ea@58aa21edbccd9f2bf478e5bfc73820e56d9ae432882e5a790cab7f5457cf65af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "For patients with chronic neuropathic pain",
+      "sha256": "05c398ad00d73eff1d5f2e4c35d557069286cdf922c64328a631fb4458b2f68a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "These include gabapentinoids such as gabapentin",
+          "sha256": "659c4e15d2980db65ec33921d5ca6e0464596e089efbd960754ce5ead46d08cc"
+        }
+      ]
+    },
+    "study/68s/row/5df315de6af504d253ea@7ded5c304917f1f52b6f1348dd6aef4e8a00cc98173211636f82e4c6e7ea05d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
+    },
+    "study/68s/row/5df315de6af504d253ea@9e3ba5c526bb8f061ba8a2e936c507be37d6519dc7de9951b472115545c96a4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
+    },
+    "study/68s/row/5df315de6af504d253ea@c75aa9753283a2e8aec08d958b9652ede14a1be061e1a46ba831ce15a70f7f6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3604",
+          "firstSix": "PO 300 1200 mg tid Cognitive",
+          "sha256": "1e748809c051a57cb5b39238d9095a509a651572672dd881f39a117899df8f07"
+        }
+      ]
+    },
+    "study/68s/row/5df315de6af504d253ea@e637a769e0a8c30083593296bd2e23924e50e47ef212fee94f3288e13066075c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Due to these drugs effect on",
+      "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Initiate at lowest dose and gradually",
+          "sha256": "6c2daf09730abd55c53e471e71c08b5671c91a9f6e357b4d76f020260945b1c2"
+        }
+      ]
+    },
+    "study/68s/row/5fc12f19d5712d0b09a5@5fc12f19d5712d0b09a58b2dd3e995a2a9e7ed2be4549ac55ae9da8f467c5d3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Pain that results from the stimulation",
+      "sha256": "00af575e46422690c763f5cc816cfcc00908d8701ea7a41640fd62d414dbee68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "Nociceptive pain may arise from tissue",
+          "sha256": "270ad0ce8d80a357d4363db31706cc5848639b6cd3974898fd5312ff8fc36aac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "Neuropathic pain on the other hand",
+          "sha256": "b296ca87523594e483964d22c8cadd4a0233996a60f2b8471ef3ec8bab8b4205"
+        }
+      ]
+    },
+    "study/68s/row/5fe042c4f4dd496f9150@5fe042c4f4dd496f9150aa12af5bd947709dafbfbf124566a51ccb6f098b51ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "The SIJ can refer pain to",
+      "sha256": "4fd8be8475a6c00f39a19c99cc5feadba2b5de1d8d3b2f4a842a30b07c169e46",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1066",
+          "firstSix": "If 80 relief from the nerve",
+          "sha256": "19438bf523760b219ca3ef99313bc904376c88c69b300bb6eadb5c5e5f5e6769"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1066",
+          "firstSix": "Physical examination findings may include tenderness",
+          "sha256": "1b00917b24109ff4ffe91c068f2b5f2349761cd8033c902eb7951074402257e9"
+        }
+      ]
+    },
+    "study/68s/row/73dd3b80d52c56d137cd@31b0eda12c12a52897ed746361d980b009650ba6807bc0197cffb71614fc4a37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Contraindications to VP and KP include",
+      "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "Vertebroplasty/kyphoplasty Not generally recommended Little benefit",
+          "sha256": "dbef3f133832dd2877b887061fd195f68a8733873102c558368585e5b99818c7"
+        }
+      ]
+    },
+    "study/68s/row/73dd3b80d52c56d137cd@4d3d99133e8f5aed702352f60bd2138013d74d1f3d8f4be135ccdc47d81be653": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Symptomatic patients may benefit from conservative",
+      "sha256": "2e307861beff74bcc8e8dc173e861743c8d2477dd58f6e1554afbd0906ee2f65"
+    },
+    "study/68s/row/73dd3b80d52c56d137cd@bd6ea245efe020f3f2de4b7dc8c7cafdc3517ef7fae5210cfb2a3aab9ef77140": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "In patients admitted to hospital salmon",
+      "sha256": "6797d4c7260d7d6dd259a06d4f69131615d91f97d2c53f68954cedf0eff5fbfd"
+    },
+    "study/68s/row/7a46554fbc2c326d6131@7a46554fbc2c326d6131b82f9efb43b420f0c47f60cce1514c195e35a0c9782a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+    },
+    "study/68s/row/8065d7701a68882717d3@40533f219e08cef8e576ee4c724902b8dcaf749b4695b55ba407446fc10a01a7": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "50859131a0ebfe96b7c766f903bf5dbc364a38698c35c3bd7c7771443922d88e"
+    },
+    "study/68s/row/8065d7701a68882717d3@c813c84fe53f1a2ff21470450a0ecd375ac7dff43e8df28d2b74a859ba626fa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "For older adults at risk for",
+          "sha256": "5b4c97ee505f95126bfa73eb68eff09734d1c815f0ceed214084be9b81ea74fe"
+        }
+      ]
+    },
+    "study/68s/row/87c17eb854cebc6a1cc6@399844fd2ffb6273234ba326f82696bf23f6edc86795921d03b9211e88735905": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2"
+    },
+    "study/68s/row/87c17eb854cebc6a1cc6@6e4970061e8c539fb698fc9a364cb8212d5e2ce7f3f53f46346149205c643369": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "However COX-2-selective NSAIDs are not risk-free",
+      "sha256": "7d34fcd0258f8057a53ce9543465d2143c625ddf3a6749dfa40ec3829f188569"
+    },
+    "study/68s/row/8ba826a1b1d9be075443@8ba826a1b1d9be075443daf1ce44d592ca02a882ea7719b0e3f39759557a27d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "Avoid in older adults Colored Analog",
+      "sha256": "f888ecdd9a9519f64fa9bf1995d25a3bb49b63daacec85a1d318db4c7e941ab9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1059",
+          "firstSix": "Requires visual acuity Iowa Pain Thermometers",
+          "sha256": "01feb995d6eeb56a9569c1c07bf87ec0355d03fb90a7245056f500f1a96e5942"
+        }
+      ]
+    },
+    "study/68s/row/9d5b203cea84338b2faf@4b0269b911a9c2f7989b2d9dfaec3ceb5f36bd8293d7371b08050f1e823e9395": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+    },
+    "study/68s/row/9d5b203cea84338b2faf@5abacde204a8a482c025f8e145414327ecd6d74d75b41b34332173a3c7bce026": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Tramadol Ultram 25 50 mg every",
+      "sha256": "aaa869bb3ff4d78fc66c32bae5a01f72b6385c039a51394d0d065a109d2ea983",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 4",
+          "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+          "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+        }
+      ]
+    },
+    "study/68s/row/9d5b203cea84338b2faf@6a437373f5b8891fc6ece62c7da4db2479a96073a773ac5f95aac7d7f84c2c9c": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e"
+    },
+    "study/68s/row/9ecbe301211c063fd204@9ecbe301211c063fd2040ed581de2779bb3aa21fbfe51bf30664490d87cfc985": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "Requires visual acuity Faces Pain Scale-revised",
+      "sha256": "af6270acfe54ad7f6171419cfcc1e5c4132d4039302987337efd3e80a73dc8e4"
+    },
+    "study/68s/row/a3f5ddc039386ca19b6b@05ef7688190335eaa2f4e43702d8408a6ea6eb0985ba03fb5c9e2e3ff3a49de1": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Capsaicin 0.025 or 0.075 gel applied",
+      "sha256": "27106aafb61bd6ce1b28b258ca7f9c366cdd2d2a884409d3b94211d4abc2d326"
+    },
+    "study/68s/row/a3f5ddc039386ca19b6b@23947452ebe7c6d05fab6077def729013cc404a82e040db4d646e339da8fb69f": {
+      "source": "guidelines/NICE-CG173-neuropathic-pain-recommendations.html",
+      "locator": "section: 1.1.11",
+      "firstSix": "Consider capsaicin cream for people with",
+      "sha256": "a62e0bf199c7f549a8c7172e9dcbf2da3bd1fce327dc6c45d1e962071805d01d",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Lidoderm-5-percent-patch-db0092f5-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "It should be applied only to",
+          "sha256": "ffb75881cc95837b4b0612b6e306c3dcd2d0f8ca48d691397c3e44e27523556a"
+        },
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Capsaicin 0.025 or 0.075 gel applied",
+          "sha256": "27106aafb61bd6ce1b28b258ca7f9c366cdd2d2a884409d3b94211d4abc2d326"
+        }
+      ]
+    },
+    "study/68s/row/b79e7c4d93bc66e21006@b79e7c4d93bc66e2100603fcad95280801e5b02b63a2158f9021c50b005dce5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Opana 5 10 mg every",
+      "sha256": "50dbdbbf24a6746bcc9ea9a8aba2a6047c1755da2d5d4280aba1c2f15dab4baf",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hydromorphone a semisynthetic opioid that is",
+          "sha256": "5703fd7121996f0cc03d3a775c9f08022d1a2d6e8ab5598e58fbcbf10105631b"
+        }
+      ]
+    },
+    "study/68s/row/b8ba471e17f1c536e54c@254f990610659b680b9cbd11b8dd90304f6b6ffeeb1d90b0001cbdd452983e83": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
+      "sha256": "61ac11295b47fe7048e0b6ce81e8c042ece417ace9618f6a112f18205e79a432"
+    },
+    "study/68s/row/b8ba471e17f1c536e54c@575ad1b0f224d55c552f7c78909d214c955cea7b77d992cc80c41fe0e9a16796": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Avoid baclofen in older adults with",
+      "sha256": "88db422e8188a23f1f8c72dbd2ca4853a50788bd7e9a7864ef47d3b9c0bf6b61"
+    },
+    "study/68s/row/b8ba471e17f1c536e54c@bd9bf7d46e9e6cbd9ee85a7c68150a80b1ff46ab2597106666a283486926a93d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Tizanidine Zanaflex 2 4 mg up",
+      "sha256": "5658c2d2bdaf1a8e8ed9b60d6532e5f9de94bc58aef6097e902238eca701da39",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However all muscle relaxants carry potential",
+          "sha256": "18ad7f1d899e0db15aeadd902308b2564f56f2556adc7b4d0722c1feee87e7fa"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "While these medications are typically indicated",
+          "sha256": "151af78850ebb53c5373a7d70ca5cdd89903475041126fde43a50281fb5016d9"
+        }
+      ]
+    },
+    "study/68s/row/bcabf2c0d6de97fa62e6@bcabf2c0d6de97fa62e61a14308154ce08209b74f6c4c09aac57f25df787f6ec": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.14",
+      "firstSix": "Offer oral immediate-release morphine for the",
+      "sha256": "9531b1fe2000ef53cd0bdc1f0de784be9117ad8bf665a017781abf6b23b96cb6"
+    },
+    "study/68s/row/c28442cd20ce06518110@c28442cd20ce0651811070c4e16f8526f73906c7d5d73474d5ccd658a8442ebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Tylenol 3 15 60 mg every",
+      "sha256": "0036f6a6bfdfed0e6cded9285916f173e9188552357e4bdb07dad3418ba36431",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-codeine-sulfate-tablets-Hikma-2025-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "The concomitant use of Codeine Sulfate",
+          "sha256": "b90307de066fcb2beb57a66f9633bea8359e0866ce8ecea81221ff82256031bf"
+        },
+        {
+          "source": "guidelines/FDA-label-codeine-sulfate-tablets-Hikma-2025-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "Examples Paroxetine fluoxetine bupropion quinidine",
+          "sha256": "43d3f1770f2b1d6700b3675ee204b783a649c34e46bb20011c32a612a2847343"
+        }
+      ]
+    },
+    "study/68s/row/c35cc9e93939389c61d3@bb225f9046084ec38b767dc49f61dd9b6fa1701f1f20fa11eee29c38dc0665f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Older adults taking daily benzodiazepines for",
+      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d"
+    },
+    "study/68s/row/c35cc9e93939389c61d3@c0621eae8a15a4c61f43e8b328c4740abffa82315921de6d7f1add2b41514ad6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Diazepam Valium 0.5 mg QHS 2",
+      "sha256": "18409ba765628333ebe7ca4bd89740e129635720a3af3d96db043c6353c6c37d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "Clonazepam is a benzodiazepine that may",
+          "sha256": "d7304c85b4b4efc946a6bf60dfd6ee44f55d3d821abc8bbb1613b72f60e7ddcc"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "However benzodiazepines must be prescribed with",
+          "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+        }
+      ]
+    },
+    "study/68s/row/c3ffafc657dc04f8bcce@3258f3cf02e34e103ebb048c0a215af4df223ee0092302fdeab74a205b5236ca": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.23",
+      "firstSix": "If nausea persists prescribe and optimise",
+      "sha256": "23a494cbc39a7de551186a251324541b5880d4d2aa4bac87385dd24b5b6e2aba"
+    },
+    "study/68s/row/c3ffafc657dc04f8bcce@cab82e0dcba7c008d4827e8185624e91f89cafff0dfe8ae8a280c8c18cdcf034": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.23",
+      "firstSix": "If nausea persists prescribe and optimise",
+      "sha256": "23a494cbc39a7de551186a251324541b5880d4d2aa4bac87385dd24b5b6e2aba"
+    },
+    "study/68s/row/ce1481a324ce7a62916c@22cb0432ccbb93c08eb84eb7a31cff99ef873192e8dacbba43f075dd8245f415": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications are often categorized as",
+      "sha256": "32935ce74ef05d957a9b0a85832afd74c659f279c6c41fbc6f123b3cdfe6ccc5"
+    },
+    "study/68s/row/ce1481a324ce7a62916c@726ea6b8dc886bcaf61cd0bbfbbbde91bb1719c2470590136b70d116f2ceeb8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Pain from nociception usually responds well",
+      "sha256": "9c13e720669c7820965f12c5f0ad1d3fb524708aa7d82146bf2d7516dca4f649",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1057",
+          "firstSix": "However it is important to begin",
+          "sha256": "dd49fe5d64931e0be1bdbbddd8147c4a81e942e1dc328d847c441f12b499c8a5"
+        }
+      ]
+    },
+    "study/68s/row/ce1481a324ce7a62916c@e404acb9736da2fef77887abadc80c4f30ec673a11e6983125e152d199aaad7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Pain from nociception usually responds well",
+      "sha256": "9c13e720669c7820965f12c5f0ad1d3fb524708aa7d82146bf2d7516dca4f649",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1057",
+          "firstSix": "However it is important to begin",
+          "sha256": "dd49fe5d64931e0be1bdbbddd8147c4a81e942e1dc328d847c441f12b499c8a5"
+        }
+      ]
+    },
+    "study/68s/row/e880571a8cc3daa4ef73@e880571a8cc3daa4ef73e9022ca7f5e2044740263f154adf8e5f45d0ee8445fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Older adults at risk for CNS",
+          "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+        }
+      ]
+    },
+    "study/68s/row/ec8b77ff232b7b775644@ec8b77ff232b7b77564417d04c584329f090de1433d618d5dd716f1d717b3b68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "TABLE 68-3 UNIDIMENSIONAL SCALES FOR PAIN",
+      "sha256": "6c705691a59151b7158587606e9933f8be48d45ef58983bbc61e6170b512d930",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1059",
+          "firstSix": "represents no pain and 5 10",
+          "sha256": "4b496a702cd1b0faccda0162ca2d56beeb015527835ec3f0d00b79402a516e85"
+        }
+      ]
+    },
+    "study/68s/row/edc09462c01b6a63d176@edc09462c01b6a63d176434c30778bfdb2376aab878dc3bce24e63a629717b65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "TABLE 68-6 COMMONLY PRESCRIBED ORAL OPIOID",
+      "sha256": "3fa574f9f75a97a6ec85a4fcca0ad33962c7218214fae986918e63290d20d8d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "release 10 mg every 4 6",
+          "sha256": "b77fc530c12671e144c1e1a22860289bdc2b36d87ab8bf8fb9e4692cd4d73991"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Morphine-3-glucoronide builds up in renal insufficiency",
+          "sha256": "6261d88e34ad4cf434fc721d53386be6bcc58ece8ccc67963cd7e5581b6f8cda"
+        }
+      ]
+    },
+    "study/68s/row/f19a24aa71a60e57763f@14c10e9e4561d39628aec9c72790c054463bca78a06041869dafce623e7f08e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Nerve blocks represent a safe minimally",
+      "sha256": "f0353bbfa251f32b21856689e7ea98323858a1ebbb82d92e7dadd4a03e4a3dbd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1067",
+          "firstSix": "For patients with suspected neuropathic pain",
+          "sha256": "7d9a9c0d5d4ad53f9c368dccf68e16b306f112b609fe214ec193e289ee392301"
+        }
+      ]
+    },
+    "study/68s/row/f19a24aa71a60e57763f@f9a8d8d910a175b63f25843b9c914b9a67ec0ce4f05642b4004090318b0c4879": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "For older adults with persistent refractory",
+      "sha256": "5fdd2688bb04dc9705d77bd31c2ee233cd5616c565e6a5507767493bfa1c01e2"
+    },
+    "study/68s/row/f8e732b2a0cd45542da1@f8e732b2a0cd45542da1a964b7d90cd428a482d7aad69c64cdf39e982ba873bc": {
+      "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
+      "locator": "section: Recommendation 6",
+      "firstSix": "If patients already receiving long-term opioids",
+      "sha256": "955263659f2e7e0e3673d28eb856d7074880baf88f2b8331946bb691c8c6082d"
+    },
+    "study/68s/row/f8fe77dd13388b879666@f8fe77dd13388b879666fe3d0f6baee5102ea896690097cc8c3edcb278753488": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.25",
+      "firstSix": "In patients with either persistent or",
+      "sha256": "6cb91eab591651b7987300c1bddffb10d825a2e8661d231316ab3264347529af"
+    },
+    "study/68s/sentence/020afbfec13c480e4836@020afbfec13c480e4836850a99acd3ec74b027cad57877c15baddcbda44eb66b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "The Pain Assessment in Advanced Dementia",
+      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "Notably a cluster randomized trial of",
+          "sha256": "e8661a39d03a3eb06ca243e3cbf9262bbf34b31a6847ad2ce7035f7393333e06"
+        }
+      ]
+    },
+    "study/68s/sentence/0295dce32391b28693e4@0295dce32391b28693e4d4a471ccfced29c4aa1a261b877001802c35f91ed726": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "15 הטיפול בכאב בקשישים Position Paper",
+      "sha256": "b9a9fc7424edf5b530e39efc6cebd9c60fbabdc4bf39d2d844ed2464491e6e25",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "15 הטיפול בכאב בקשישים Position Paper",
+          "sha256": "b9a9fc7424edf5b530e39efc6cebd9c60fbabdc4bf39d2d844ed2464491e6e25"
+        }
+      ]
+    },
+    "study/68s/sentence/0348e9656d0ef25c39e6@b91fe549a961653ea7b0a9f3226630ef40855e97c613bdf900b377819759b4d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "For example asking Does this hurt",
+      "sha256": "ddaf2d6882d6b56a9d3c7916ae20e45f947b402425de10ae750e69743144c23a"
+    },
+    "study/68s/sentence/04049c3a86b1b1366da5@04049c3a86b1b1366da5052c709b01cc266e247d469959df72a55304c693ea47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "For similar reasons benzodiazepines and opioid",
+      "sha256": "510e342cc950455ea9bdbeccc72b7aee5f984e09cf4cc45242bf58cb563775e3"
+    },
+    "study/68s/sentence/05ea2d1958556de49adf@05ea2d1958556de49adf775160088348991d5245326c7ebde2f7712a5a1a3fd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Avoid abrupt discontinuation slow taper over",
+      "sha256": "17069fb1a45174dec76f2cda9c8035d6c5f511d0af5bfbe8a990485fd097d626",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "During marketing of other SSRIs and",
+          "sha256": "7a0875c803d61d7fdd5b900885742b309d73d224c3c111f089060a1f662a41d9"
+        }
+      ]
+    },
+    "study/68s/sentence/0efed926920067d7dcc4@0efed926920067d7dcc485065ebd3457b7dc6684366a2438752f7f25f8430ed9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Nociceptive Versus Neuropathic Pain For treatment",
+      "sha256": "3256d1945ddd1964bc12f38e222443bcbd23b37b4dd2516482744a53e4cef737"
+    },
+    "study/68s/sentence/1313dd348203e220aaa2@1313dd348203e220aaa24e1d574e3bb9a4039652e148fd97e8266815d05700b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Pain with internal rotation of the",
+      "sha256": "2d0f415147c5902b16392ef10dbbd1571d960eb46036941b8c54eceb1dcc5644",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1067",
+          "firstSix": "OA-related hip pain commonly travels to",
+          "sha256": "c41feab2577027798d6d6455c762ffc97774bac8613f9cedf4e0be73520ca113"
+        }
+      ]
+    },
+    "study/68s/sentence/14176311f4d044eb764c@14176311f4d044eb764c03d0710d645f2b6a3863777206cbfed5fc7d8d23aba4": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.24",
+      "firstSix": "Warn patients that impaired concentration may",
+      "sha256": "70a93b11e1feb4caeb5b5f4aa878947f21ff236cdc65abccbd5709b47c858f2f"
+    },
+    "study/68s/sentence/164296d8c74122c20f4f@164296d8c74122c20f4f414c3b5342690ccbf0926de6c94eb94ecba8915e9a44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1210",
+      "firstSix": "In contrast to vasculogenic disease neurogenic",
+      "sha256": "5b8e5e9732204e3cc89df935990f01a8b1cd34173e39c14a9b9a42ea674e98f1"
+    },
+    "study/68s/sentence/164df4e7b06e06c1f1b1@164df4e7b06e06c1f1b1b7298f0f9de49ca70d2c64802b9753c179093f546f66": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Vertebroplasty/kyphoplasty Not generally recommended Little benefit",
+      "sha256": "dbef3f133832dd2877b887061fd195f68a8733873102c558368585e5b99818c7",
+      "also": [
+        {
+          "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Conditional Low In people with knee",
+          "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
+        },
+        {
+          "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+          "locator": "section: 1.4.9",
+          "firstSix": "Do not offer intra-articular hyaluronan injections",
+          "sha256": "91bae02a06377ed47f61a30332cdf4e9ba8e094407ac71776c1ec199b38867d4"
+        }
+      ]
+    },
+    "study/68s/sentence/17d619de584d18e5b6be@17d619de584d18e5b6be550bb7927f5f15d69f1da6fb50270fe6a11dd31a5891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Hyperalgesia is defined as an increased",
+      "sha256": "cbc9551173eaa86016695e165d4216811a353610872406b18886f787c3746c71",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "Hyperalgesia occurs when the threshold of",
+          "sha256": "087df5c0dee50aef89ac61ebfc7e62bf97a047f3cbfea584d37ab21e61e8be7d"
+        }
+      ]
+    },
+    "study/68s/sentence/199b40138dde708d6fd4@199b40138dde708d6fd433b9e267dbd177d4b017b3827b00d0d67f84ea999971": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "NSAIDs that act as nonselective COX",
+      "sha256": "ea0f37ffbe501e7139bb68b2eb810c87bf10e1bad9e0e00b326dfa77f4a2bacd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Thus patients on NSAIDs for any",
+          "sha256": "c6e90bfff8d90a34b743ce8a2dd9eaef2e8d4017f96a0f5682f54780dfe25520"
+        }
+      ]
+    },
+    "study/68s/sentence/1bcbbae3f83a52316652@1bcbbae3f83a523166528430b7952b58dc4e4dfa09ca8106b94327ca54f96987": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
+      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "הזמן להשגת רמת שיא בפלזמה של",
+          "sha256": "b9c03c1c362fd35da5c20a4a84315d542dcb3c4ed5c909f39baa59b1742c43ca"
+        }
+      ]
+    },
+    "study/68s/sentence/1e4bab5e6bfdcb43fd45@1e4bab5e6bfdcb43fd45ab650b4744be1f946eeb2950770ca008857020da589e": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "In frail older patients opioids should",
+      "sha256": "7315a03a33824de1ab4e4430375069264c29f8e08fd1115854374d4317943c38"
+    },
+    "study/68s/sentence/1fecfa3c646efa336cb7@1fecfa3c646efa336cb75bd2902afd7d23e51c5dc89e89f1d7c4ae8130ed4ea0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2"
+    },
+    "study/68s/sentence/201f64d245a851b19605@201f64d245a851b1960546b3f30a506642375df444d41c2b533ec169e5c6bfaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Frequently reported symptoms are pain with",
+      "sha256": "825528df86622914cec0e2daefd7151c9d031036b80838a93ecd097cc4468838"
+    },
+    "study/68s/sentence/202aae7b23975744742e@202aae7b23975744742ea24a79823ae11dbb2ebfc5bc0361c9118a3c58ecc725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Thus patients with risk factors for",
+      "sha256": "768124b75b2984cd45dd68bd4db7df1b5ae436078c9e77fc8b6a2d5f26f70358"
+    },
+    "study/68s/sentence/210eecb8cc9c818233e1@210eecb8cc9c818233e131414c23cf176f3e5e1d168dee841677c81007b4adfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1068",
+      "firstSix": "Evidence-based psychological interventions for patients with",
+      "sha256": "c9ce66ec478e02f5c38b11081c3a1397191aceb01e78098ed8af8ac42ff58913",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1068",
+          "firstSix": "The goal of this treatment is",
+          "sha256": "718ab5edc2bee804e934a5a0ca6acbbbe95d7596b501de228fc769dbf25f6758"
+        }
+      ]
+    },
+    "study/68s/sentence/2110531a32f90788ad0c@2110531a32f90788ad0c694f9c968333663756bc6f3d24f7af15d0bbd210e9df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "In patients with cognitive impairment or",
+      "sha256": "6117f5796bc8bca04e2ba3d9fb80d25bf401e6bf072afda30618ad38d42373dd"
+    },
+    "study/68s/sentence/2292f1512120dce599a0@2292f1512120dce599a0e828f042d3b7a711b227dd0ca273a2af636139abfd3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2938",
+      "firstSix": "Articular disorders are distinguished by deep",
+      "sha256": "607972eb7717e6031706bb41404abf7a8ce8eb3ac8767c6c49c6e546dd4a2eae"
+    },
+    "study/68s/sentence/22c1ff58dee319d4883e@22c1ff58dee319d4883e409a3512346cf00e92da8a9308e7323b9453c70f96d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "COX-1 is present throughout the body",
+      "sha256": "547b1c854f3a1a1b5e6a284b39b2b673548bf5d8e40ff58e408ca8a3a4a9132d"
+    },
+    "study/68s/sentence/231a75df03d28019bbdb@231a75df03d28019bbdbe325282e11618c10ae79ea8a7a40b232c67dbd6c2f3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Pain that is deemed a disease",
+      "sha256": "61880d934cd8cabcf5102088ecaf7d5d4a2526edc675377ba822c608fca83f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "TABLE 68-2 UPDATED CHRONIC PAIN CLASSIFICATIONS",
+          "sha256": "e8a83e173d842b6aeceeee8024d55da0952a9cc4be064d339584d24a9111958a"
+        }
+      ]
+    },
+    "study/68s/sentence/26c3845d3d835d3a820a@26c3845d3d835d3a820abb03316e67299499f30b3293a8ec3f0062fcfa3dda68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "A neurologic examination for signs of",
+      "sha256": "d4bd2d52511f1a35f7ff561da74c98249ecb05901ff4bf329448a77fface2682"
+    },
+    "study/68s/sentence/274a36759801267be4b8@274a36759801267be4b80cd75663f599ad191f985e1468877ce6d5763753d217": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Prescribing providers should pay particular attention",
+      "sha256": "6cdd4cce19e56a70ba2f27796ba355295c9b49c5585eb1e801e64f31fe91bb7f"
+    },
+    "study/68s/sentence/287cebefe135a8af193f@287cebefe135a8af193f3af658fba4ee0d1c72e7ecf60a19bb55822b9d394ea6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "However in contrast to patients with",
+      "sha256": "8686fae456e071dc9ee239007d070aac2c9be242209cde9502182f6767dc0694",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 81",
+          "firstSix": "Tolerance describes the need to increase",
+          "sha256": "28353fd765edd52f8c1b6ee14a390f2602eab48e43d9a7f014db16ff9084587d"
+        }
+      ]
+    },
+    "study/68s/sentence/28fd92f162a572ba8fcc@28fd92f162a572ba8fcccd573e672326578b4df0cfddee32237ca3df5258ed8a": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "תופעות הלוואי של אופיואידים כגון בחילות",
+      "sha256": "fa61791aa977f8ca6ed72e7dacb11cd1ea8fe1e85d1cb91510de2871217f0b76",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "הטיפול גורם לבחילות אך יש סבילותtolerance",
+          "sha256": "713ee2b30725b83e84f05c92c6198433bd780a1fd39311381444e4a18c6ecb50"
+        }
+      ]
+    },
+    "study/68s/sentence/3238ccbb1b8b55c22de7@3238ccbb1b8b55c22de7c9a0f69cfda42c36904385bdff8c02dbb320a160deda": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בהפסקה פתאומית של הטיפול יכולים להיות",
+      "sha256": "f144256486d664dc4e623615d3f4bf0abec44f758e012d4c96b2d97584fc3533",
+      "also": [
+        {
+          "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
+          "locator": "section: Recommendation 5",
+          "firstSix": "Unless there are indications of a",
+          "sha256": "7d72f0de0b67e2ba1357f4810c81dd0cb4a2ad04a1594b2d2bcba8d47982a5a0"
+        }
+      ]
+    },
+    "study/68s/sentence/38f6b2774032e6578a7d@38f6b2774032e6578a7d0a162b11675bf2a299312c18b4e9badb270ab7341ed0": {
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "100 to 300 100 QD 125",
+      "sha256": "c03817b63ce889989a3b2e19420bca90144f020abd6a6a8e57a111cb55091129"
+    },
+    "study/68s/sentence/3a5a2092ddd237043820@3a5a2092ddd237043820b9a0e7f47b0993e8af5995a9a5788237995c9da18130": {
+      "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json",
+      "locator": "section: results[0].indications_and_usage",
+      "firstSix": "Patients considered opioid-tolerant are those who",
+      "sha256": "e4536330cb9964a5be5a92ffc911a9eba59ff1c031e69cde1a07831de0f63067"
+    },
+    "study/68s/sentence/3cde5d8a34a454e5f312@3cde5d8a34a454e5f312fc21ad08ea7bb39361ddaea257e74af23a50d556dac3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "COX-2 on the other hand is",
+      "sha256": "5b2cf0ee01a784ef87a7415de6007ab7f3a81d52c2e47cdb2f0043519e45a02a"
+    },
+    "study/68s/sentence/3fca8ff401acaf1d2d24@3fca8ff401acaf1d2d24ff864482ca6749a1afc1456a56ac65406aae6f78420b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Poorly controlled and undertreated pain is",
+      "sha256": "5b866f705176dc3ac79ebc303f9662085d8c9d6b04bbc09cee3a53db87062283",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "In addition one of the most",
+          "sha256": "676a43ee4a905e0b7e6dc99ed3934cfb4ec9c75c7de473ff3fb32f693a1eb13b"
+        }
+      ]
+    },
+    "study/68s/sentence/442543de6b4c21d50055@442543de6b4c21d50055ee0087004520e7cc748e80a558b662d5e8f27002f5bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Utilization of NSAIDs that selectively target",
+      "sha256": "08bb5da682521e9fd72c703f392791f8d8fa48e72083729d2a6171306f17ee94",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "However COX-2-selective NSAIDs are not risk-free",
+          "sha256": "7d34fcd0258f8057a53ce9543465d2143c625ddf3a6749dfa40ec3829f188569"
+        }
+      ]
+    },
+    "study/68s/sentence/4c267c05f0b77f5b141d@4c267c05f0b77f5b141d1f197028a7ee36167fad30635ce3f7c2f60a37a82eb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1068",
+      "firstSix": "There are various complementary and alternative",
+      "sha256": "afaab971bfcc630892489db9f8cc1f9e53de82ba8945a9dc3f9c09f6344e01c1",
+      "also": [
+        {
+          "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "conditional recommendation against use low certainty",
+          "sha256": "12c79a2f2cecb7db3ccea23dc6b8445ba98cc9ab5da3da0b88260e56f6aa2f43"
+        }
+      ]
+    },
+    "study/68s/sentence/4ce74180d49b19742ca6@4ce74180d49b19742ca692e0c48c7ae72c832e4e04a09880ac11697f516a8f45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "In the other six subgroups pain",
+      "sha256": "f186761cc10bb3390b4d51f791a6463d1e997aa480553bad03bdb7f81a50fdf7"
+    },
+    "study/68s/sentence/507522ea6ffa66738d5a@507522ea6ffa66738d5aedf12d70d42677b7f9bdae7ba5f8f5cfedea0ab5bdb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Only a quarter of VCFs result",
+      "sha256": "59b93ef039c8f4af22f51ecad4051d531df429938c6806aa935b75df4c1c4cbe"
+    },
+    "study/68s/sentence/549bc2ca480aa3571663@549bc2ca480aa35716638b9acf686cf7310f50233245e54fbece609d8e66edef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release 10 mg every 4 6",
+      "sha256": "b77fc530c12671e144c1e1a22860289bdc2b36d87ab8bf8fb9e4692cd4d73991"
+    },
+    "study/68s/sentence/57a6948ea22e31c9f1c9@57a6948ea22e31c9f1c9ddeea92117b30fb3a6f77c72e6805819dbb4184649e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Clinicians should also consider instituting bowel",
+      "sha256": "d65ceacfe84e2f3cf9316604ba66cbb4f4d573624b6cad52162d2fa3270a3ba9"
+    },
+    "study/68s/sentence/59476683338f2520d005@59476683338f2520d00584d8ad9a6f6fc2722fd7b725219bd0eb06ee0ba1a0c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Studies have shown that feeding tubes",
+      "sha256": "e26bae0f43e834c132a73294b6e08a75ce3db4ec4be8cc4ab31ea5b5bb79ce89",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In fact feeding tube usage has",
+          "sha256": "9c5a3f9809fc20ab52dde1e8a7aef8d44f2bde7422ea3e89cc9b94e6d2bccb75"
+        }
+      ]
+    },
+    "study/68s/sentence/5abdfe94719938843dd5@5abdfe94719938843dd551dcc2675d26f5337c00be0e4c3cf06a3842000a2c82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "In older adults initial dosing is",
+      "sha256": "268701a7a6743355aa49509ecaf7a733851d0757e023a7a7125c62295ca0a48f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "The maximum total daily dose of",
+          "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Given the availability of acetaminophen as",
+          "sha256": "c353481b486c95eebd134856fafd83af24e12ffe5a994bf6b0e4a254592f0103"
+        }
+      ]
+    },
+    "study/68s/sentence/5d4185fca9040d9cc1a3@5d4185fca9040d9cc1a3099f33246a0cd42611fc7d154511bfceb406b58652b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Contraindicated in those with renal impairment",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
+    },
+    "study/68s/sentence/5ef84e21251868c40af9@5ef84e21251868c40af9f977842588ff7602a2c9185f7896a56813240bd8ca7a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/sentence/5f8c6395c8ee05ce45c5@5f8c6395c8ee05ce45c5b44b7787601ebdffc1087016c146c64dc92a3f46ce35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "For patients with chronic musculoskeletal pain",
+      "sha256": "5886f48240f0700f73714227976dcbc3401e8712c241b15ff510d3d8724675e3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1068",
+          "firstSix": "For example in older patients with",
+          "sha256": "dd808de565b530761e9ee7778b621209e33d6eb1bae85ecebe245ec8a645b0c3"
+        }
+      ]
+    },
+    "study/68s/sentence/6031880fa53880224d4c@6031880fa53880224d4cc530206d060d686c507c9216728e3680ec0280b5ee8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Carbamazepine is also a potent cytochrome",
+      "sha256": "578275e2dd3ce09ca38df5d5922dea8fb3b397502a8b3afd64d9fc771d154b18"
+    },
+    "study/68s/sentence/61a0ba97c33d36e92942@61a0ba97c33d36e929426823c3744fa70943ea240f313257d54098dfe3bc23fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Commonly Used Opioid Medications For patients",
+      "sha256": "868e20969f96b821e1b424a03e6cbf534d400c1ee0654ff10bb9b85ef36f153f"
+    },
+    "study/68s/sentence/62cfdf2716a176c2ab56@62cfdf2716a176c2ab56237cd8c0bc0907abc05d061628c416a1ec50d7784da9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "Other pertinent questions in the assessment",
+      "sha256": "b4ad18ac69af2778e24b8e30889d1cff36613541dd8c428fd37a31f181c95644",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "Sleep quality should also be assessed",
+          "sha256": "0758d1e7a08d7c53cdd9b9f5d706027bcc45967411c618ed9fe0a602cab58925"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "With the patient's permission a discussion",
+          "sha256": "042f180b04160889006a259987aab854d19d37edf1b8a4406b89c11d0575cec6"
+        }
+      ]
+    },
+    "study/68s/sentence/642f53616256095f7ee0@642f53616256095f7ee0bfad363125306c4412a4a4c98b1b9cfee5b7c60c9d69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Caution should be given when prescribing",
+      "sha256": "db8789a35c0a83f052deb57099cc232e8f8b7af1da7eb014d0b91da236658011",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Other complications of long-term NSAID use",
+          "sha256": "ae7060ddbe0ccc82e66e37ec677bba585b9f9df445ed61eac26072cb7506d950"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Older adults at risk for CNS",
+          "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+        }
+      ]
+    },
+    "study/68s/sentence/65e98003da7f816dcf11@65e98003da7f816dcf1165b176451952e52a2987ad2651a5bd5d8b9672b8453f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1057",
+      "firstSix": "A number of biological factors are",
+      "sha256": "aeb370d919ebe18b122b12e0b4d7080c8daa1f445990ea7d0cc369ed238d37e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "Psychological considerations include depression anxiety stress",
+          "sha256": "226665ca5433d2586a58cd4e703c0deefeef1b99780e42d223da1f97d72a3825"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1058",
+          "firstSix": "Social influences include race/ethnicity culture socioeconomic",
+          "sha256": "2b6d1eb58136bec1d6d884a88e7dcbf2202dc926028866db3443f1b1a358b282"
+        }
+      ]
+    },
+    "study/68s/sentence/68997445914a82cd0a83@68997445914a82cd0a836c3f2631ab3dbf538fa74f19aa9ade54f874ad242247": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "While supplemental oxygen is commonly used",
+      "sha256": "9b5f57bcf48f1e4c40c3dd2b75adf9583aa5c84ee7e89c9b2619e9046b2fad9e"
+    },
+    "study/68s/sentence/6c0d2ac19a80216a4150@6c0d2ac19a80216a415076ca550e2ce67dc1ca68167572ef1447a765b3d4d8d5": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "25 42 63 Individuals never develop",
+      "sha256": "8e421e26995aae6fb256c08438c83eb4b7c6139af340b9da7b7978239f2eb513",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.18",
+          "firstSix": "Prescribe laxative treatment to be taken",
+          "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
+        }
+      ]
+    },
+    "study/68s/sentence/6e329d94d96a4150f13c@6e329d94d96a4150f13cac182a28cf86b547341de879a9ce8a4b07387d7f15fc": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid short-term scheduled use in combination",
+      "sha256": "12bfe3fcc8d95134afb60b4f64ec2e267bcc1f3e71e006444840d573f2018af2",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid short-term scheduled use in combination",
+          "sha256": "12bfe3fcc8d95134afb60b4f64ec2e267bcc1f3e71e006444840d573f2018af2"
+        }
+      ]
+    },
+    "study/68s/sentence/71e844f48f752e2cabd7@71e844f48f752e2cabd727457e8dcc134c7ebb3784767c6d9ae48be6cff20a6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Interventions such as opioids fans and",
+      "sha256": "99ef0487f66b3750730ff82a8679d79dad856c8fcd6be6676199924dc56cc3d7"
+    },
+    "study/68s/sentence/731e57d6b1ab3c49557c@731e57d6b1ab3c49557c4dcb3ccc4a36848321024bf791164c05ccfd679c6e6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 81",
+      "firstSix": "Unlike NSAIDs opioids have no ceiling",
+      "sha256": "ab5b0ebed2bb995e4a3005139d00f5066dfdfd0163062f3dafe8b718377c9022"
+    },
+    "study/68s/sentence/75fbe4cbad5a33117e24@75fbe4cbad5a33117e242cbcb92a4223fbaa1ca1c448c8fad986bc19fb53ccfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-8 NONOPIOID COANALGESIC MEDICATIONS DRUG",
+      "sha256": "299716f24db59cced4a3c85d9388758724cf1b9ba4078f2398df59d1bc0362cc"
+    },
+    "study/68s/sentence/76ad0ee08f038481fd8c@76ad0ee08f038481fd8c474dac5b5e33fcf3e5f7a2650adeaea69c2150927825": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "In patients with chronic pain the",
+      "sha256": "723600de874364c9c5fe6a6dfd8680737b6ade6be2bab0c192bdd36f3a58a6a6"
+    },
+    "study/68s/sentence/78ae9a3047966841e046@78ae9a3047966841e046898c041aced256f9fa3df34654bd3beb333cd8cd6874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1057",
+      "firstSix": "These studies reveal that aging may",
+      "sha256": "8f1d70a2d47065fad7662ecc0b85c4272f67d99e50043be08fb3a47cd6e5b689"
+    },
+    "study/68s/sentence/78da2fced4858d9b34ad@78da2fced4858d9b34ad78ae9757ff8dfe866c86453d2833a232b9ab90a73578": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "In addition patients with either a",
+      "sha256": "98f9714c0b03e944b8ad50e1130ebd0a5a14ad9b58c76dca2631eaffd3c050f9",
+      "also": [
+        {
+          "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The variant allele HLA-B 15 02",
+          "sha256": "b4377cf2afac185399178bf93d2d0397610e280cfd6cc16d0de1014001838fa2"
+        },
+        {
+          "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
+          "locator": "section: INTRODUCTION",
+          "firstSix": "The purpose of this guideline is",
+          "sha256": "706edd2dc146dd2269ae806b466b0405d3b6ac111e0c1efb0e87893d83c48135"
+        }
+      ]
+    },
+    "study/68s/sentence/7bde395c591bbbed9ccf@7bde395c591bbbed9ccf8bf8c00c6a47a578e10fa64ea728ac0de2e92be977be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Of note in opioids combined with",
+      "sha256": "e9b576058de363329db258ab5724344cf2c7c23a0b21a7390b71c18537e9751f"
+    },
+    "study/68s/sentence/802421e983bc882a7340@802421e983bc882a734048eff64ae03681db3d4454f872c454c6412f21cf49c3": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.22",
+      "firstSix": "Advise patients that nausea may occur",
+      "sha256": "8deb460c445d8eb7eef025d88d76ef6a56a39dd0c028780f68f9357acdfe23b5",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.17",
+          "firstSix": "Inform patients that constipation affects nearly",
+          "sha256": "5031bc283a3f485d3ca1763dded528e354fd9de95cd7eadd1cffb297a60796be"
+        }
+      ]
+    },
+    "study/68s/sentence/80772d82bdd6babaeb53@80772d82bdd6babaeb538d1362fe246b81abf9ca2552e8e005a4f1c2c8247741": {
+      "source": "Harrison 22e",
+      "locator": "p. 97",
+      "firstSix": "The use of COX-2-selective drugs does",
+      "sha256": "3b2ba31c68609b10bbf0a91e492d4b24c6d73bd996588815da6dd49aa359ad16"
+    },
+    "study/68s/sentence/8473ebeaa15b03c210ee@8473ebeaa15b03c210ee1c7dfb5ae920a9d89be17b157e9135a30ac138d8eeaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "TABLE 68-7 COMMONLY PRESCRIBED NONSTEROIDAL ANTI-INFLAMMATORY",
+      "sha256": "70bbad6499cb42713dfb72537ba6ffb8f84925f3e3974790107ed0d9884f12a2"
+    },
+    "study/68s/sentence/86c5558f1bed2aa72674@86c5558f1bed2aa7267471a358a29a9aa4f7124ad4e056b2808187eff15b81f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "In patients with hepatic impairment or",
+      "sha256": "ae889179f93a3935c625e670a4592def0177786205ffeffbeb8f9a2a9a35f837"
+    },
+    "study/68s/sentence/86e843bf8728872dfd1f@86e843bf8728872dfd1f93e99e863e73f91bc2acbb0eab53a0e2143d823ac397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "Long difficult to score Brief Pain",
+      "sha256": "228c4ad03f821eb2027f72318270c9ac82539f72884a9ba3d6835baee7565342",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1059",
+          "firstSix": "Helpful for assessing fall risk Geriatric",
+          "sha256": "84daa83872db93dd4a50ba5abd44921ddd634dfb3957c205639922faad958f5a"
+        }
+      ]
+    },
+    "study/68s/sentence/8739ce9631b981f28a4b@8739ce9631b981f28a4befdc654e82d4fd93e6fff027faad60ada3cde2dc4f7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 100",
+      "firstSix": "The selective serotonin reuptake inhibitors such",
+      "sha256": "50145971095264b3344f1218ec7778d4842c307a423eca4f367f6558f89b9a9b"
+    },
+    "study/68s/sentence/89765e38df652bc91078@89765e38df652bc910781c3ab6c169ad20e1e08b10216bdafca4b1de4c5e5518": {
+      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+      "locator": "section: 1.1.23",
+      "firstSix": "If nausea persists prescribe and optimise",
+      "sha256": "23a494cbc39a7de551186a251324541b5880d4d2aa4bac87385dd24b5b6e2aba"
+    },
+    "study/68s/sentence/89acf6092298df8cf543@89acf6092298df8cf543eaac6b824251914d35c5f2d235a10f646fa4afba117b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Because of the increased risk of",
+      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.18",
+          "firstSix": "Prescribe laxative treatment to be taken",
+          "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
+        }
+      ]
+    },
+    "study/68s/sentence/8add6b0e21db01a3d75d@8add6b0e21db01a3d75d8ebd8e358816d6b9e31490cead8d8b27a39f154dfa05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "However in contrast to patients with",
+      "sha256": "8686fae456e071dc9ee239007d070aac2c9be242209cde9502182f6767dc0694",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Patients may also report symptoms such",
+          "sha256": "88c69ed5e0ced1f4afa334fed4e0921eef5aa32554d269434dd9d6508b7ce6a0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Clinical signs of opioid-induced hyperalgesia include",
+          "sha256": "7674ac34be431bd5155b340f9f2e458c852a0b04eef8a8419fb1388cfcf6bf45"
+        }
+      ]
+    },
+    "study/68s/sentence/8bff17f1ad2706fc5886@8bff17f1ad2706fc5886639584e65710f7dde01a2d37fc0fedd122f1b6405f83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "If using opioid medications for acute",
+      "sha256": "8c47234668dedd860a8f867ae639a1ce7281cc696a0425ebd2e4354128f9b3fe",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "בן88 ברקע ידוע עלCOPD ונעזר בחמצן",
+          "sha256": "8996cb7d35e10401f0852a20c05bae29de53c208dd563b595dda6eca66521669"
+        }
+      ]
+    },
+    "study/68s/sentence/8cb053f704107fa6597a@8cb053f704107fa6597a17ea1004d77c129c0a2b9660b99a3e15284fabfc209e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Older adults at risk for CNS",
+      "sha256": "2c39882d31171bcbf817d0886adbfde06b3120b2cbd3c573b3dd46e07685b33f"
+    },
+    "study/68s/sentence/8efc72fba88a06335bee@8efc72fba88a06335bee75d91c5f326d1f4b62b125e3d40a3d96a853c4bf3c0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Furthermore people who have had one",
+      "sha256": "8830d07db3c881e740d3860d5d2fd72ec0c08c65551a0a126e2f86e4e109853d"
+    },
+    "study/68s/sentence/910ec3abc6d94b3f9f45@910ec3abc6d94b3f9f4581a7768fbe67e3b33f3ad4214e8d4d74aaeb435e8d9e": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "25 32 Corticosteroids and NSAIDs used",
+      "sha256": "5c1478dc1ab4004e40cbf5cc5c08e0550502d7fbb289a3bfa1d3bcf2f7cd9e13"
+    },
+    "study/68s/sentence/92b8e76933a271e7fc58@92b8e76933a271e7fc58ad99e1040e2e03a0da1c55cba87c5597d487595c5a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "In addition any history of drug",
+      "sha256": "ff7a5f964774393e02c94b46d932fe97405a124b323d6c35a692192c782570f3"
+    },
+    "study/68s/sentence/9318a5ddc231a5bec233@9318a5ddc231a5bec23317a174e6cea07eb0916de5603537048240f699117252": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "For patients with dysphagia several organizations",
+      "sha256": "90368b9603198ef73975ca50df5c09a63fccc7408516a874b956d7d3beaf79cc"
+    },
+    "study/68s/sentence/95ad475641f91e9bd449@95ad475641f91e9bd449c0e37415e6fa50d2a55e99995643f44ed8177d6b1a9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Weight loss may be secondary to",
+      "sha256": "cf45a78826f1b6cec0090d74af5e20b704f5e67a6dfcb17002a369404b4332c0"
+    },
+    "study/68s/sentence/97a8d6152ca9a7133469@97a8d6152ca9a71334691709091e289225111c3145f498b8c14d22cdd0cfdfbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1068",
+      "firstSix": "There are various complementary and alternative",
+      "sha256": "afaab971bfcc630892489db9f8cc1f9e53de82ba8945a9dc3f9c09f6344e01c1"
+    },
+    "study/68s/sentence/9db8ac3cf9c0a1d402f0@9db8ac3cf9c0a1d402f03bbfc9c28f71329e3937176c9112114b14125b760fb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "The prevalence of chronic persistent pain",
+      "sha256": "e4b12a540d415003f89d4aa5f5bd7960305a8130d3c630002680854a8a8c22a0"
+    },
+    "study/68s/sentence/a053f6e74aae6d722d34@a053f6e74aae6d722d348b994ca925c491673be1d1424da793b2aa001b1b6d80": {
+      "source": "guidelines/FDA-label-acetaminophen-injection-Hikma-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Adults and Adolescents Weighing Under",
+      "sha256": "9134bef7767fcbbc09f74b2a900b64a5816d3531e1d9e98ea3d767d1390fdb83"
+    },
+    "study/68s/sentence/a066a980f519d64acd4a@a066a980f519d64acd4a284fd651750ce5eb31f8568595e93f16bc311f1242dc": {
+      "source": "guidelines/FDA-label-tramadol-ER-tablets-Lupin-2026-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "Therefore tramadol hydrochloride extended-release tablets should",
+      "sha256": "221d1aec371936361e8c01b58752bdd227bbd972bf7eede0249826238d4f6d26",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-tramadol-ER-tablets-Lupin-2026-openFDA.json",
+          "locator": "section: use_in_specific_populations",
+          "firstSix": "Tramadol hydrochloride extended-release tablet has not",
+          "sha256": "7e089c3362cb513f4c0e2ab307ce047a28fbd5492786100fb6fb593f5705e548"
+        }
+      ]
+    },
+    "study/68s/sentence/a08ccfc7fbeb8c2b7aca@a08ccfc7fbeb8c2b7aca3603fefe6c4af49af88fd9014fed9f6d9a5ee664f18a": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "המטופל מתלונן מאד על כאב למרות",
+      "sha256": "7f534e65c3a40f91528fd6c25c53a4cf6f525ec2ffea177acfe5273093870d33",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "The maximum total daily dose of",
+          "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0"
+        }
+      ]
+    },
+    "study/68s/sentence/a23ee692c99d6704f598@a23ee692c99d6704f5986893cf6c5ba215b000809e412d02031349c42cc1458f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+      "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "study/68s/sentence/a35c54db0956593dba77@a35c54db0956593dba77dd28a6f6099ea63281e5ff4a34cf6bfa9b1991e24b67": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Due to the side effects of",
+      "sha256": "2216a8701a40025af72a689505a37c61b026745a6248927d53f8b058811152a0"
+    },
+    "study/68s/sentence/a54f08b98a0cd9a56050@a54f08b98a0cd9a560502f276d63fe568b3914372ee47d8ad098665d4fdf1440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "The CDC recommends carefully evaluating a",
+      "sha256": "2b8e70981272ec22d49d0ce5375cd49b6693ea2daa97c90c0df53cb78ff67782"
+    },
+    "study/68s/sentence/a8276ee8c919ddefcb9f@a8276ee8c919ddefcb9fa2e994c01395b3704c59d4243f2660aa49032bec57ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "TABLE 68-3 UNIDIMENSIONAL SCALES FOR PAIN",
+      "sha256": "6c705691a59151b7158587606e9933f8be48d45ef58983bbc61e6170b512d930"
+    },
+    "study/68s/sentence/a9330151bfb69ceac502@a9330151bfb69ceac502ec2dbe824c08abca826a5af490c0d42f43069266d77f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Pain prevalence increases with age and",
+      "sha256": "660c157bb09a9a19d5c812b35199197f678fceb7e59fc9bb3b99f9e3a44f817b"
+    },
+    "study/68s/sentence/aabbbd1d7733cc9c62de@aabbbd1d7733cc9c62de290f24a365939c46de1a1f2d1235f0ba66f78adb98bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Chronic Pain Chronic persistent pain is",
+      "sha256": "59e50a15bb3434227c9a66352892b99f20fdb70217b1983f7c5e9ec7d612af90"
+    },
+    "study/68s/sentence/af00a3b1dbe2c381f355@af00a3b1dbe2c381f3553c8d31c1399ab6f6f6c0843679b3c7347cfcccb194f4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid exceptions are when transitioning from",
+      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
+    },
+    "study/68s/sentence/b41c557c54db9499b3ea@b41c557c54db9499b3eae45439a24629381a5afa0fe0e5570b933a5ac6f9267c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "If using opioid medications for acute",
+      "sha256": "8c47234668dedd860a8f867ae639a1ce7281cc696a0425ebd2e4354128f9b3fe"
+    },
+    "study/68s/sentence/b5798cb5e9f327e8b058@b5798cb5e9f327e8b0580a9978f34c9320a3701a935219c82d1d02048fbe9528": {
+      "source": "Harrison 22e",
+      "locator": "p. 2938",
+      "firstSix": "These red flag diagnoses include septic",
+      "sha256": "8a78e0d809ea514b03218d4a60c8a7be67fd24770b4c8dad69bfc327216efc3e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2938",
+          "firstSix": "Articular disorders are distinguished by deep",
+          "sha256": "607972eb7717e6031706bb41404abf7a8ce8eb3ac8767c6c49c6e546dd4a2eae"
+        }
+      ]
+    },
+    "study/68s/sentence/c01366337095200b810c@c01366337095200b810c481e023e3f14d4f21e0ff8c64ad2010a4f5c51c886db": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid exceptions are when transitioning from",
+      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+          "sha256": "8c0c8eda9f4688dc38d4c49992eca85fcc3062c1790a31786f95efcf313a826f"
+        }
+      ]
+    },
+    "study/68s/sentence/c285a163fae518df8fc4@c285a163fae518df8fc4d08332991258a171ceaa271fba03d00031c39822b291": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "Vertical orientation preferred over horizontal Visual",
+      "sha256": "2c8fa21dcca2f0e56319b450d5b0e08afa78b2344e9a6b5c136bf7929ab40622",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1059",
+          "firstSix": "vertical 100 mm line with one",
+          "sha256": "65532ab94fb65f861e322dfa8efd65d97b0d4a7b2ac38c2a9816a436215264ab"
+        }
+      ]
+    },
+    "study/68s/sentence/c74d794b67f5ea895c68@c74d794b67f5ea895c6868c6776ad08f48e7b74390ff21b81c5ff2742906d4b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 81",
+      "firstSix": "Physical dependence is indicated by symptoms",
+      "sha256": "a31aa34f9a8418576d69714bb3ac874533b9d6e3a70f2ecd4a3dae5ad1580140",
+      "also": [
+        {
+          "source": "guidelines/PMC9639433-CDC-2022-opioid-prescribing-guideline-MMWR-fulltext.xml",
+          "locator": "section: Recommendation 5",
+          "firstSix": "Team members e.g nurses pharmacists and",
+          "sha256": "a9cd8f81ae0b038543c2bb9c9113426cd47f434bc04e2fff1c241687b628b3bf"
+        }
+      ]
+    },
+    "study/68s/sentence/c78cd373274ec903ffb1@c78cd373274ec903ffb182a278a50aae519eeca690a2d418dce0663e8eb873e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "When inquiring about pain intensity it",
+      "sha256": "dfcd869d1ffd504be387531cb279b20f48eaa17d6ca3a054073a511944a0b5f1"
+    },
+    "study/68s/sentence/c8c8c7b7bae19f760630@c8c8c7b7bae19f760630647157b02985db8d0a9f02c93ea695e5ad62f7e58c13": {
+      "source": "guidelines/FDA-label-ketorolac-tromethamine-injection-Asclemed-2022-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Doses of ketorolac tromethamine injection are",
+      "sha256": "ba415db22ae50c178877cdff4d73fb255988e79c338d1826878ace58ae1fbaa0",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-ketorolac-tromethamine-injection-Asclemed-2022-openFDA.json",
+          "locator": "section: boxed_warning",
+          "firstSix": "SPECIAL POPULATIONS Dosage should be adjusted",
+          "sha256": "766cc1a273ef1fd8070e26551e95eeb00a103ac53f6f154b26e49a5d77cd18c1"
+        }
+      ]
+    },
+    "study/68s/sentence/cb33f09879acc15c12d8@cb33f09879acc15c12d8224f90299da56b4f8c1953c301f6a1783541ddc29595": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+          "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+        }
+      ]
+    },
+    "study/68s/sentence/cb709054bb876396fefe@cb709054bb876396fefe80386e931cc26d9636325d7b09913fdaefe5b3e66f1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1048",
+      "firstSix": "Antibiotic therapy for aspiration pneumonia in",
+      "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1048",
+          "firstSix": "In addition to using the minimal",
+          "sha256": "0fbdac30d9455a31bcc4a3e57548fbe8cbf1d74b9ac4b256e85761f7e6398e0b"
+        }
+      ]
+    },
+    "study/68s/sentence/ce2c7e73b505be8a3f52@ce2c7e73b505be8a3f522ccf640572c1ddced074e34355034e33144acf07ab1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "An estimated 40 to 50 of",
+      "sha256": "ae310a8b3cd4ba6d0c2533da64647f48bf6c343a85022e3d1a5fb909c9894ba6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1066",
+          "firstSix": "VCFs most frequently occur at the",
+          "sha256": "f09d789d95c3a80e3f00699d5269f0d1a6dad34098b01fc54a47e36b3108d174"
+        }
+      ]
+    },
+    "study/68s/sentence/cff5b23ed3eeffa1a5b6@cff5b23ed3eeffa1a5b67685af88dfdc4624444b8be7a2fcb6660381c2129372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1055",
+      "firstSix": "Pain in older adults is often",
+      "sha256": "052ed07ef35ee777432689290d6c5d067472c213ee45a17ddcd5e37db159695d"
+    },
+    "study/68s/sentence/d43c33132ca01a2f8763@d43c33132ca01a2f876322ce056d3bf840a2041ef47432a7e42a72fd1c794284": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Nociceptive Versus Neuropathic Pain For treatment",
+      "sha256": "3256d1945ddd1964bc12f38e222443bcbd23b37b4dd2516482744a53e4cef737"
+    },
+    "study/68s/sentence/d9fd643fc3a8092743f8@190a128c36962de6e259e653949ab97594fbe032f8760f1e8d721dc1e0628bbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Synovial fluid findings in OA often",
+      "sha256": "410674ab868b37ef76dfdebb1b3f395db7812b96655ad8e10f3287a680f42f00",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 783",
+          "firstSix": "Counts that are greater than 2000",
+          "sha256": "4f10b6114795555de22ee2aae016d5a884e0b8c4432479ec55e987f8bce3dd12"
+        }
+      ]
+    },
+    "study/68s/sentence/e2781d68e3c6f54f93f7@e2781d68e3c6f54f93f7e73926359d0963826489796a50c552c4fff5ff9376c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1058",
+      "firstSix": "Diagnosis of Pain in Older Adults",
+      "sha256": "53eab6c0e1d4a2ac8610d852330b9a2dbb0a23b9e7aeba023378bac6ed093f79"
+    },
+    "study/68s/sentence/e3e7da6115bd75c6e2fd@e3e7da6115bd75c6e2fd0acdba773eea77ba16dc92403bfc4979c12423f9cdf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "TABLE 68-6 COMMONLY PRESCRIBED ORAL OPIOID",
+      "sha256": "3fa574f9f75a97a6ec85a4fcca0ad33962c7218214fae986918e63290d20d8d6"
+    },
+    "study/68s/sentence/e5cb005f7f3a64af9c26@e5cb005f7f3a64af9c2618c38308f9da10c67b7ef87ceb9527d77a1d6ea6dcb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "In addition the increased adipose tissue",
+      "sha256": "8129583153b2c8a48d1ae82fa05e9c85472b87dafc412bbdfd8f17f0dfb56701",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1060",
+          "firstSix": "First given reduced renal function and",
+          "sha256": "e1941f0594623a1525e76bf74f9c4187ada0d2d86c47a010202d96651ee13f0e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1059",
+          "firstSix": "Hepatic blood volume and blood flow",
+          "sha256": "7caa10bbbf81cf9041df9698351ed03f5c769fc27a4a3848596024ca57826086"
+        }
+      ]
+    },
+    "study/68s/sentence/e71873a6e1269079894d@e71873a6e1269079894d5669946ace8b5b35624b802a830eca9804c6534c5cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Interventional pain management is defined as",
+      "sha256": "53412111c360e89c80ed3d30353c4048951ca5f5ae619689c50e90a953ce43d4"
+    },
+    "study/68s/sentence/e7fb633957f98acd1618@e7fb633957f98acd1618f00c9d1a78a51c73b7e0bd3d612981a61b5c9ff6b519": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1105",
+      "firstSix": "Palliative sedation should be used as",
+      "sha256": "3d51734b6fa23ffb1de2d9df7ee1ea03525305ae597cf66f89fb9f6786e1f2d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1105",
+          "firstSix": "The American Medical Association the American",
+          "sha256": "214e0566b9eb1ef10d24f4e7b015da607667688e5d00fd8f54671e4854f9943f"
+        }
+      ]
+    },
+    "study/68s/sentence/e864be6ef44957f442fe@e864be6ef44957f442feebf784d93b474027c2dc33be4c4cd1ca8dc17982863c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Two minimally invasive procedures vertebroplasty VP",
+      "sha256": "f69adf11fbd862d66644534abddadc2030b668bc7c153de188f082537875da91",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1067",
+          "firstSix": "Corticosteroid viscosupplementation and PRP may be",
+          "sha256": "36115fcb3b2a1d16ca94c0db0c2143641347e022b2b0edf06178eb54edb9cd65"
+        }
+      ]
+    },
+    "study/68s/sentence/e93a860a224f42aed5a9@e93a860a224f42aed5a90920ae7e0b2b0b660081642e6e1f81c4eb21aaecbc60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Because of the increased risk of",
+      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1060",
+          "firstSix": "Prescribing providers should pay particular attention",
+          "sha256": "6cdd4cce19e56a70ba2f27796ba355295c9b49c5585eb1e801e64f31fe91bb7f"
+        }
+      ]
+    },
+    "study/68s/sentence/f15904d49b5d2b8b8d5e@f15904d49b5d2b8b8d5ed0d2fe437c439e5173f872f8b1926a3228ae7399d36c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Subsequently allodynia may ensue nonpainful touch",
+      "sha256": "4fdebf6226269a6cab051476c026956cea8c5a22d29e1335d4abedae252bc142",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1056",
+          "firstSix": "Patients may also report their pain",
+          "sha256": "288d92e2dd07e0c9aeb0bcf905b186551765846c8a975feb65fac85d9e3c858e"
+        }
+      ]
+    },
+    "study/68s/sentence/f4150b3ce954e1460ffe@f4150b3ce954e1460ffe9e75365f1e6b7117d6fdf6f09dce80cb3e828954fefe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2938",
+      "firstSix": "By contrast nonarticular disorders tend to",
+      "sha256": "c3af3ba15338738668ac03a821717f6082e0964b32e7f67ede912b6cc4119104",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2938",
+          "firstSix": "Periarticular conditions often demonstrate point or",
+          "sha256": "f3ca5f596e8e3f017ee5f003188acbe816861e1d372f95a086a8e9aa2cd78508"
+        }
+      ]
+    },
+    "study/68s/sentence/f4aaa99be80a4c3e4b84@f4aaa99be80a4c3e4b84d5a0590041b95eb4c0bd2be67c3fcaa3c3031ac36e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "ERAS protocols attempt to minimize the",
+      "sha256": "9fe6db172d4b29cfe01d800b34ce10dc811f015b026beeba429177a10ec5bf08"
+    },
+    "study/68s/sentence/f4c4380a5c57a24dfb76@f4c4380a5c57a24dfb76f577b8588ee8114c9a5170e2fb131a53ec19ae693f95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "The maximum total daily dose of",
+      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Management of Chronic Pain For patients",
+          "sha256": "312d120032126e6bc8abf5158086f11a1a308fcceaf43614c6057001011bb01c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Given the availability of acetaminophen as",
+          "sha256": "c353481b486c95eebd134856fafd83af24e12ffe5a994bf6b0e4a254592f0103"
+        }
+      ]
+    },
+    "study/68s/sentence/f8cc7a1bc6f03a61b5e8@f8cc7a1bc6f03a61b5e885de6d66b89e3751cd14711e5af032df741eb7816cd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "Involves more simple yes or no",
+      "sha256": "dc3df10f3ef7100f13804839094458a5c06234e9b1707ab7076762dc55373024"
+    },
+    "study/68s/sentence/fc509aeba08832e77d07@fc509aeba08832e77d072dfd63b1f4e4c38c09feb81f3652bff460e325c8208d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Often if one particular type of",
+      "sha256": "e474055383786c8c6e0159b02889444981bcadaa590f0ff669c10f7285407954"
+    },
+    "study/68s/sentence/fd240f2b3fc82fa1d21a@fd240f2b3fc82fa1d21a4aa225a6b1e426582e527aef3af331c6cebacbbb088b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Duloxetine Cymbalta 37.5 75 mg QD",
+      "sha256": "0ecb852e33c9e9f7dacf175cb60741e71e5fc6a61e63b985e909358f3c38b4f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Low sedation and anticholinergic effects compared",
+          "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
+        }
+      ]
+    },
+    "study/68s/sentence/fdf080bbfcc27193c43c@fdf080bbfcc27193c43cb12b9818442e6d3fdc07b3edbc0f4d9b5795446ae37e": {
+      "source": "guidelines/FDA-label-ketorolac-tromethamine-tablets-RemedyRepack-2026-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "Increasing the dose of ketorolac tromethamine",
+      "sha256": "fd1771d4dc3ec07af4503f7eef7bb274c1c516a5ee9b7cfd2679fab28c14a7a4"
+    },
+    "study/68s/sentence/fec6c452b902a6b0c352@fec6c452b902a6b0c352a0f819cd3526cdfaf0742e423dd1c36abe57aed1517c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "While all patients receiving opioids are",
+      "sha256": "2c84639bc02ea51903d28f87af722cbb333750682606b290e626e7e945ee3021"
     }
   },
   "corrections": {
@@ -496431,8 +498141,8 @@
       "change": "b0ce74530e867e5062ed7a243e64f344c508e5699330825e2e5ec5be9974f3dc"
     },
     "study/68s": {
-      "issue": "U1b-dose-CKD-oxygen",
-      "change": "050de9d21b3b5f9b71d70555f59e22dfe7a603dc36b4695c52275f011116ffce"
+      "issue": "summary-2612/68s",
+      "change": "eb9b0efb34049b7c07c8c9f72c6bc22143add73cc3130874caa9a60d7884e3e6"
     },
     "study/76s": {
       "issue": "summary2-2612/s76/76s",
