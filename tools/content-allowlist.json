@@ -12354,15 +12354,35 @@
       "locator": "PDF p. 2",
       "record": "d9c0bcdbd31c095a589f1115807cdfa915f42afbb9f3c166817a5acdb8387b35"
     },
+    "question/mcq-34586eb54c92e78d40ca0e18/opening@28c17ef0a917d3843d5d04b908258a7436a40177152ed8a6a0e8f8765b9cbc66": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
     "question/mcq-34586eb54c92e78d40ca0e18/opening@75fca6d5f34aed498c0709e3821e1aab8a7ec2317589b1122acfaf0abc09edda": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2c345140818a2a418ed1ff5a6d3efe20896cb415e2b2165fae0a320dcb9cef9b"
     },
+    "question/mcq-34586eb54c92e78d40ca0e18/opening@c7287877735d7205005e4952c78d9b948590f982076e963a21b4a84fcb864d60": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/0@a789706a2f73b90a36c97d8284be712f89e75f43e893b4150561cc5ce7eea72f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "ead3193f76c458e1372d991669b590b33cb39fe61ab9991ebe8c2e91d2c6ab7c"
+    },
     "question/mcq-34586eb54c92e78d40ca0e18/option/0@c6d41402e7c38dfaddeeec9a849b6cf3c5d31deaa485f96bbb6880656f1184c1": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/0@d0acb56030a025678686835c620dc92f783076b52e584a9b16631cc564900bf9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "ead3193f76c458e1372d991669b590b33cb39fe61ab9991ebe8c2e91d2c6ab7c"
     },
     "question/mcq-34586eb54c92e78d40ca0e18/option/0@f1ee433663ca020aef165d1d5b2da1a3e8888632785ad557d5c67972bf6ea558": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12374,20 +12394,40 @@
       "locator": "PDF p. 3",
       "record": "6590316b75148216f7ea2bebd0dd441c82a0b8d14d8aa9c00c0a145a185065a4"
     },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/1@0bb421f6ab6bd59c46ce2ac7aa6a60d610a9deca38acd44723dc9151657cb306": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
+    },
     "question/mcq-34586eb54c92e78d40ca0e18/option/1@5588233e4e77fb31de0740fb3cea8d9aeb84cba0811bbfc37c3e43707b2bb113": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "6590316b75148216f7ea2bebd0dd441c82a0b8d14d8aa9c00c0a145a185065a4"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/1@faf2f93d5aa0792f6934fcd12b31054d219de8f9f302b8c86340c0cd2d5d5ec3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
     },
     "question/mcq-34586eb54c92e78d40ca0e18/option/2@071bdd12aeb2c0c3cdfa8709a118db9e26721666663c83d405a618e237f12524": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2fb5e6442e62ee505b06edddb41533f0a475c00ebb48b97d2d3887ad6509fd58"
     },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/2@365a242b26593ff43f45bf60c51ae8dc34b76814d237ea447fad591dd76926f4": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
     "question/mcq-34586eb54c92e78d40ca0e18/option/2@c7f984d41a963ba3983f14e1042fa1184bb4530aa124056bc24a70ee2b25af48": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2c345140818a2a418ed1ff5a6d3efe20896cb415e2b2165fae0a320dcb9cef9b"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/3@4c81608450931a8aa0087f53c8094823b8aee36525645ec52dfec4aa945777ac": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "5fbbd74c1e82474f40bde9c855b63992fa0df0206abb4625ba10f1c3655adf62"
     },
     "question/mcq-34586eb54c92e78d40ca0e18/option/3@c2483b26d29d80d2f2194eb1171e4c2ca841adca4c3eafffe8ffabdd5b3d9715": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12399,10 +12439,35 @@
       "locator": "PDF p. 6",
       "record": "bb5968b4225906b107312d3588d8a613a27760502ae373544ccc885382688360"
     },
+    "question/mcq-34586eb54c92e78d40ca0e18/option/3@f841c7acc2b02adc26808e2e4e27b540b3e32d5ced523c7fa85c833449af218b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "5fbbd74c1e82474f40bde9c855b63992fa0df0206abb4625ba10f1c3655adf62"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/trap@1fcca5c606473d7e23f7e542809d1e0178f033adbe4dfb57aace1e9a5159736c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/trap@84c1567dc3660d732b9e2177cf76415cb820380aa45bd85ba2193e9ca77ace66": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
+    },
     "question/mcq-34586eb54c92e78d40ca0e18/trap@bf78b7b88512a5f9eef3a5fcdef918bf5db9edb84e6ce606d80d047e0639554b": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2c345140818a2a418ed1ff5a6d3efe20896cb415e2b2165fae0a320dcb9cef9b"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/opening@278128f5c03358adb7a12ef8154fe84b9ea6565ddf973e5903d69099bfe13736": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "a70e83e7195dc1e9601c014de650f72327642599184184de5ca31ff5103852d9"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/opening@646df107d09e0f7cf55e3789b0465be327d7c03b815141e444d073880aed702b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "a70e83e7195dc1e9601c014de650f72327642599184184de5ca31ff5103852d9"
     },
     "question/mcq-37d1f2edd35d2d25f28ba507/opening@e3b70d40dd3fa0f5d05946388eb6471a44bd71e0f454b727b696dbb150a2b3e4": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12413,6 +12478,16 @@
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2c345140818a2a418ed1ff5a6d3efe20896cb415e2b2165fae0a320dcb9cef9b"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/0@5c81abc8ff505a1294616fdae58d88e1c24b11862c48095f9bf31a1b1e264ab2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/0@8c5beb0d93291d92ebf1e18b1533d5c6afea91e50ecd47fe62fc3921e41f6a1c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
     },
     "question/mcq-37d1f2edd35d2d25f28ba507/option/0@c8b26a4df6dfbfa6c21e08c0a8f342a243208107b4dfcde9a5c19cd17528ed81": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12429,10 +12504,20 @@
       "locator": "PDF p. 3",
       "record": "6590316b75148216f7ea2bebd0dd441c82a0b8d14d8aa9c00c0a145a185065a4"
     },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/2@4d2f22eda42ccf81eacdc5cb214bef6f4fd02b214e4009c0350b475436894741": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
+    },
     "question/mcq-37d1f2edd35d2d25f28ba507/option/2@69d0b5cb1cb6ed9b475e2b27545d9c31793a9466bb370bb4c9fb3ff2dc9c1460": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "6590316b75148216f7ea2bebd0dd441c82a0b8d14d8aa9c00c0a145a185065a4"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/2@e7d3e4ccd7354e5c80a837d33114ee2b509b967922815141aae1aac27e133f45": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
     },
     "question/mcq-37d1f2edd35d2d25f28ba507/option/3@475e7ad9926d1ca4754293797f64672977ebd5296ae55cb81d3907e6523602b7": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12444,10 +12529,30 @@
       "locator": "PDF p. 2",
       "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
     },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/3@723fbda6c76171833ab2d68adbc9e035c31c4778ad960ac1da3b8e1f26358ec2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "60c9391170bfec1d313cb2f886a30a511f07e2690bdfadab0bea87a8d4074c2b"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/option/3@ef3b2f7ae78f08e734912848432cb58a8ca97a7727e61093c7c5a6acd7089974": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "60c9391170bfec1d313cb2f886a30a511f07e2690bdfadab0bea87a8d4074c2b"
+    },
     "question/mcq-37d1f2edd35d2d25f28ba507/trap@d108e4e6d927e2ebd1c014f17b80576fd68c8b972e2ffd49bd648c2f322d0443": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 2",
       "record": "2dcd125a8f6046acb72c1c300ad75ecef0fa34b675807c0f37078238754bb751"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/trap@fb0d9c906638f2156d2414ef97a5d4d6db805e5ff4d857aea544f1873455bcef": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "60c9391170bfec1d313cb2f886a30a511f07e2690bdfadab0bea87a8d4074c2b"
+    },
+    "question/mcq-37d1f2edd35d2d25f28ba507/trap@fb73a721e32fa42de936929f951744f2cbb4d8d799bff85a202b5b83b26acf39": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "a70e83e7195dc1e9601c014de650f72327642599184184de5ca31ff5103852d9"
     },
     "question/mcq-3c0c33108b39c507fcdbfd72/opening@294bbd076fe60aa7cd594fd34ef5e889e424d8e850e07e1a04401dda249a7afc": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12729,6 +12834,16 @@
       "locator": "PDF p. 9",
       "record": "0694cfe9d863136096cc64a9d3a077951326f650288dba83fd186e16476a499c"
     },
+    "question/mcq-6efa24d560c4df1b871e045b/option/0@3923957eb7342b9c7b82fc93e840baca274ecf3c6175524049491ebf8fe8f9a8": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "120ea05011aaaf71189ce4d8439378f00f32952ca44baeb3d7aec27b6337eb39"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/0@5a0ac13cb9df27c562f773fe1ac0a988b706da4d76abeb88ff85b172e920a5c2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "120ea05011aaaf71189ce4d8439378f00f32952ca44baeb3d7aec27b6337eb39"
+    },
     "question/mcq-6efa24d560c4df1b871e045b/option/0@f15cfa17699aa35eaeac18c831b161a89d9a12bebddd87b0b2fc2a70c0f8846a": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 9",
@@ -12744,6 +12859,21 @@
       "locator": "PDF p. 8",
       "record": "44414adbcd3fdc52d99591e7244923a7ac328e34861b80b90e231ff5112d3fc9"
     },
+    "question/mcq-6efa24d560c4df1b871e045b/option/1@7461d6de1006954ca20470a2aac19e05aa2c225b9670bd74618f80dcc97d1aa0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "6763eacede78f294a1cc773e669661fdb21a315f37a380fb6f822131972fd7bc"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/1@dcf0a200a395f309026bb90cca10d58b2928725d522e6e06a7d93dde0f47abf7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "6763eacede78f294a1cc773e669661fdb21a315f37a380fb6f822131972fd7bc"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/2@1fb0f6d69371c19f217622d2dbf0f33fb213628c00c9100aadf604b34e732f9c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "120ea05011aaaf71189ce4d8439378f00f32952ca44baeb3d7aec27b6337eb39"
+    },
     "question/mcq-6efa24d560c4df1b871e045b/option/2@38e1d1fb683b6154fb29f5465b276016c0d9a7a59719a87c6015b3c3a4ed8274": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 9",
@@ -12754,15 +12884,40 @@
       "locator": "PDF p. 9",
       "record": "23d7ec0502312a568c5f0c42195616144b7347659ef1efab4f7d0883d2b30e64"
     },
+    "question/mcq-6efa24d560c4df1b871e045b/option/2@d7412f3db33b4cb3a1b6681dd4e01c55d6ea8ae8b778e9f00616343c20964394": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "23d7ec0502312a568c5f0c42195616144b7347659ef1efab4f7d0883d2b30e64"
+    },
     "question/mcq-6efa24d560c4df1b871e045b/option/3@3c6377e337c7472e0cea5a97b4e972e443aa7cbfa9bea38966bbdba55dd7f6b7": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 8",
       "record": "eb8365e2a412aacf51b13058fe942cf487ec500dc9eaac4782861932c8b010e2"
     },
+    "question/mcq-6efa24d560c4df1b871e045b/option/3@67851ff9704e557b06bb65affbf5b3760c1b387d227bb62d14de5203c34f163b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "record": "8e4a0aeb6b8ab723f4bcdd5262c741de2e23a91d29d1386a9bbff4d8d68bbef3"
+    },
     "question/mcq-6efa24d560c4df1b871e045b/option/3@7350c670bef5ab3950cc5fd7204f897ab134d119e062639c298e8f8cd6234b48": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 4",
       "record": "540c5489f1b5c55f039966af1435bbd95ad9c97144dee82a4150b04257498d15"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/option/3@9310e1dd3953f02962c485fd4097bf664cd417e3a6d2756eea3d65b87225b5fe": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 4",
+      "record": "8e4a0aeb6b8ab723f4bcdd5262c741de2e23a91d29d1386a9bbff4d8d68bbef3"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/trap@01ffe24c2fde877a0b4f3a79396e4a8c575142152dc4abeeedea69338aaccd24": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "120ea05011aaaf71189ce4d8439378f00f32952ca44baeb3d7aec27b6337eb39"
+    },
+    "question/mcq-6efa24d560c4df1b871e045b/trap@244a87546b368caf002b4500d5d8e9090696a09902351490de290084382f09c2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "120ea05011aaaf71189ce4d8439378f00f32952ca44baeb3d7aec27b6337eb39"
     },
     "question/mcq-6efa24d560c4df1b871e045b/trap@a738536808bc0836ff0e764cea3adc68151c7a394718545c175cd92bbfdd4cc8": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -12984,6 +13139,21 @@
       "locator": "PDF p. 6",
       "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
     },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/opening@c5d26a53fedb89588483c5368a05d3fda92225b389d9ffedc594458bc39ee784": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/opening@f765e7087affd5ce8d73cb4fecc34dea0a07b5724c7a1cd7a4f5a87ddd4bf5a8": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/0@08d642bddda1911adbd3015ef5a024d703a9eac9d90e2751fc9dee56a33dfecc": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
+    },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/0@41b12b2efe412b00457de135398d657239f32243f05e4c40695c096bc9cda24f": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
@@ -12994,20 +13164,40 @@
       "locator": "PDF p. 6",
       "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
     },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/0@98cd621bba8f3a48ca5064f3ac250646881cf5bb79903a389e39422d95e8df77": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
+    },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/1@8739d1f7d8987076031037a9b2c68ae6933f64ac2bc1596fefa730cb1cc52829": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/1@af594cfdf6c72c4c14d8ef59bee392e3173489aabc3c606d5750499eba7a6023": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
     },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/1@cca5bc8a76ad35e39c7b1a82c0b118e79542c53acdfda12d6a74d7fceea37f07": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
     },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@03a83f423999096991c47034c4f260c3cb4b25e1ed732ce0254ee6e20adb173b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "5fbbd74c1e82474f40bde9c855b63992fa0df0206abb4625ba10f1c3655adf62"
+    },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@678d2e2e76c6f799d60e8dd8d34eff03b6334048156847b9c49232c88c950c71": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@e0a68aebfd95d08282d109c2d0d7e3409c56def0d10192bdd7515c6c3835153e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "5fbbd74c1e82474f40bde9c855b63992fa0df0206abb4625ba10f1c3655adf62"
     },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/2@ff38bfe68948db1015a5a556f07391a792e2e9f5a9298cb7c2ecc368d4454a06": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -13023,6 +13213,21 @@
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "2c345140818a2a418ed1ff5a6d3efe20896cb415e2b2165fae0a320dcb9cef9b"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/3@d21df27994000f0a9b7d12129dfc70667f82d8c305d13e7c996f290b1260929b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/option/3@fb0e02b8a9beab305c002f8d6e2b18ddb4adac8ec0db15ac1dcc21bec1ebda13": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "f7da97d96a089c178a17a6170315675deb3771dc498d25815c1b28caa875d28f"
+    },
+    "question/mcq-aeef1f41598bb8f5f7cd9e5c/trap@5caa53eab6734e1668a3db8bb708bd4a1a2dac5eca612707f1d91544da271435": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "e9286165a6729188fa7c465b045bb08c50d527fd4f8903a58bd0d0018c6ec48c"
     },
     "question/mcq-aeef1f41598bb8f5f7cd9e5c/trap@c5a97148e6e42b860908673ad9e2ecff400d7c3fe2ae6ab2af5c63598af7ccf3": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
