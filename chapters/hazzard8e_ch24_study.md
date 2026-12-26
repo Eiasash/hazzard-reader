@@ -242,7 +242,7 @@ Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours 
 
 ### Melatonin dosing and safety
 
-For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
+<span id="sleep-melatonin"></span>**Sleep onset:** Hazzard starts immediate-release melatonin at 0.3 to 2 mg an hour before bed. Ham’s lists 0.5 to 2 mg for sleep onset. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
 
 Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
 

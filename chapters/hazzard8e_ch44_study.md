@@ -618,7 +618,7 @@ Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect tak
 | **Antihistamine** | Diphenhydramine | 12.5–25 mg | Not specified | Approved (occasional use) | H1 antagonist; drowsiness, confusion, memory loss, rapid tolerance; **Beers avoid** |
 | **Antihistamine** | Doxylamine | 25 mg | Sleep onset or maintenance | Approved | H1 antagonist; drowsiness, confusion, memory loss, rapid tolerance; **Beers avoid** |
 | **Melatonin receptor agonist** | Ramelteon | 8 mg | Sleep onset | Approved | MT1/MT2 agonist; well tolerated, minimal adverse effects |
-| **Melatonin receptor agonist** | Melatonin | 0.5–2 mg | Sleep onset | Off-label | MT1/MT2 agonist; well tolerated, OTC quality and purity vary |
+| **Melatonin receptor agonist** | Melatonin | Ham’s: 0.5 to 2 mg. | Sleep onset. <a href="?chapter=24s&amp;focus=full#sleep-melatonin">Compare the immediate-release starting dose</a>. | Off-label | MT1/MT2 agonist; well tolerated, OTC quality and purity vary |
 | **Antipsychotic** | Quetiapine | 25–75 mg | Not specified | Off-label | D2, 5-HT, H1, α1 antagonist; suicidal ideation, arrhythmias, weight gain, **black-box mortality warning in dementia** |
 
 *Reduced dosages are typically recommended in older adults; use the lowest effective dose.

@@ -117448,18 +117448,6 @@
       "sha256": "734e0dff04c742b8037d80d80317f6fa3608cc5e792c7a1c6785b9b748820fcb",
       "source": "Hazzard 8e"
     },
-    "study/28s/row/cc713634dfb3914a7d15@26619fd8838c514f51f0f8fcab5fb1c4d5e07b184d35795b27ed3d322ec0c970": {
-      "source": "Hazzard 8e",
-      "locator": "p. 392",
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
-    },
-    "study/28s/row/cc713634dfb3914a7d15@a9f9ce01e9af999b177ac14734d4722bdc2543262b9beb546bc0a710fc9c79c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 392",
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
-    },
     "study/28s/sentence/0346af04211d1fd6aee3@0346af04211d1fd6aee384d4c02961f775caac26e23e30a100500377480b4926": {
       "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json",
       "locator": "section: results[0].warnings",
@@ -120728,12 +120716,6 @@
       "firstSix": "Lorazepam starting dose 0.5 1.0 mg",
       "locator": "p. 890",
       "sha256": "a79f91b9f4c448be71f8ee5aeb22b0fb0054c89ca2db02f38e5208c2b9398219",
-      "source": "Hazzard 8e"
-    },
-    "study/58s/sentence/f697a04a90d865c52d81@f697a04a90d865c52d81a6fff612f14bc959324c0adfd45e384c192c4321d293": {
-      "firstSix": "In selected cases such strategies must",
-      "locator": "p. 888",
-      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495",
       "source": "Hazzard 8e"
     },
     "study/59s/row/0bad596afb90f8fe030b@4226ccb233cbfe36e5143e2f8510c18d089973fe33c684433e87a51fc6d7deb0": {
@@ -162795,12 +162777,6 @@
       "firstSix": "Delirium is characterized by acute onset",
       "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f"
     },
-    "study/60s/sentence/e8b6408bac87b9c74173@e8b6408bac87b9c74173faea10c2940d204bd4c21cf099b9e91497d813c9b1c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 923",
-      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
-      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
-    },
     "study/63s/sentence/d913ee0168131b24348c@d913ee0168131b24348cce98218df7e257e34f9aff02d552e8761af010b317cc": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -167247,48 +167223,6 @@
       "locator": "p. 777",
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@feaa0256644227d941848f0367b21529160dd7b457f47d95018cce5ad611c3d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "If proceeding with antipsychotic administration the",
-      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@51ea14a75f00925662c56b25d83ef9c2f78d66d6f4d234b788688a6a52e216ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "A subsequent maintenance dose consisting of",
-      "sha256": "9c6552f91652d8813925aba0221d52012dea338c3c873d4bed9de000280968b1"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@74c565a760d441c6433bbd1a72e8106b452fec15ddda2af9f3b3590684046d2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 887",
-      "firstSix": "Haloperidol 0.25 mg PO/IM/IV",
-      "sha256": "11273df5487f2eb58bab9352810ea6e3821bad185fdf14fff11b32684faff0a4"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@cbd24f6dbde7843dd879095da25ce5781b49d9edef6d6302141a62b42197ea89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Haloperidol is the agent with the",
-      "sha256": "75e10562408e5dfd9b58faee2eff00aa7d6c3f272531a233767e8120ec56b3ee"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@10d0684f4208e94c938aa5144f83ad35ea0443c5132786e1b5bcc3d191d96913": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "The dose may be repeated every",
-      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@ac0d75a47e173acff60cb4289f93dc810acc7c9606dea2887240353941094a10": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "The clinical end point should be",
-      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac"
-    },
-    "study/58s/row/00367ac23f90a1f2ac47@ee056c29b84fa393e072607f5963017f522b3ad63de5894bed26dd8cc329b571": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Most older patients naïve to prior",
-      "sha256": "19904de1ffd2bca00032bf8989522b01d93c23fe09ba6996cf3b33b3ec8619f9"
     },
     "study/59s/row/7288489cf13a591aceb3@272563c524b761cfd9ee3dda8ed9e8da6b56836db01a88c50e8a8db722943b67": {
       "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
@@ -247481,12 +247415,6 @@
       "firstSix": "Subsequently allodynia may ensue nonpainful touch",
       "sha256": "4fdebf6226269a6cab051476c026956cea8c5a22d29e1335d4abedae252bc142"
     },
-    "study/68s/row/8249e2dec2be0da43357@e6accd25feaefe4c78410675c9725691920ae7ec791b9404ce334b412bcab97d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Exalgo 1 2 mg every 3",
-      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
-    },
     "study/68s/row/08e3decd0b5a1983ca9c@9e5db12399a7b46e46df060824cbede3d701ed2aa116cddd52a69d53445038d9": {
       "source": "Hazzard 8e",
       "locator": "p. 1063",
@@ -247901,12 +247829,6 @@
       "locator": "PDF p. 6",
       "firstSix": "A prophylactic bowel regimen should be",
       "sha256": "43c11e74044b8bb2e030bbee7f946e0280aeb3d33857c50a3d58de701c0778ca"
-    },
-    "study/68s/row/8249e2dec2be0da43357@8e8796db5d28e3d57c78b77cee5113796e9a08731be13da65b4d4989dad2d497": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1060",
-      "firstSix": "Because of the increased risk of",
-      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
     },
     "study/68s/row/57a8a2d8fb74cbc1794b@78d545cfb13a6ba226a4fd76cc0b6cb1df65561f19feaa85c8606cb090bdf7f5": {
       "source": "Hazzard 8e",
@@ -258748,12 +258670,6 @@
       "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
       "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
     },
-    "study/28s/row/dde91c454e0e060d7130@df76c51697001ff189f104b444760439354bf3187c956ee536a6fe1aa0a65465": {
-      "source": "Hazzard 8e",
-      "locator": "p. 392",
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
-    },
     "study/28s/row/df299382f040ca79c486@7e8b881a8e11de27b4d529bcdec778ae4dbb217030904912d6880d6c8d6aa8df": {
       "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
       "locator": "PDF p. 8",
@@ -258862,18 +258778,6 @@
       "firstSix": "Until the completion of two large-scale",
       "sha256": "6664446182399466df83f1a14daa534b3675fbfb1b5de88d3f833ee349dbfa38"
     },
-    "study/28s/row/dde91c454e0e060d7130@3b307475a6e4afae9cc950cb6901f94bb493ea19d99cecf683a2531a1eb39f0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 392",
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
-    },
-    "study/28s/row/dde91c454e0e060d7130@2321e55f1e149ee88b6e1c7e00c8bc46cd4b700ba1a2f0ce0549793095e457d1": {
-      "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
-      "locator": "section: Reminder of neurological and cardiac side effects of haloperidol",
-      "firstSix": "A baseline ECG is recommended before",
-      "sha256": "189dfdbec89aeccaeb0c40c848010c5285d15d4506f08dd2b845b677f5acf49c"
-    },
     "study/28s/sentence/aa4b7ccb86af2cd166e3@aa4b7ccb86af2cd166e37b455a2fb51177ce2e09543c1509712fed5f40db3b66": {
       "source": "Hazzard 8e",
       "locator": "p. 388",
@@ -258927,12 +258831,6 @@
       "locator": "PDF p. 1",
       "firstSix": "Grade 1A 1 The ESAIC recommends",
       "sha256": "d769040afc42ae34e9dc5011505fb2c2624a31b86082e45feea612343ddb9206"
-    },
-    "study/28s/row/dde91c454e0e060d7130@8cfe776cc78e4355c31eb6ff7ee42e986c99e073b4df30708048709033420c0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 392",
-      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
-      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
     },
     "study/28s/row/a6a944aefaef0dbe1ec2@20866be322f58765f9ea43bcd0929574d06c8c06c09470f87893b39c1338eed4": {
       "source": "Hazzard 8e",
@@ -263100,12 +262998,6 @@
       "firstSix": "Patients with proliferative retinopathy should avoid",
       "sha256": "049e523ae4bb70d70b114c8083c88c0fbb81894bc4c350a67ac47354815d7679"
     },
-    "study/58s/row/128f7fdd83ddd77aa0eb@1fa1dbac5c828c659f9020c12c12dc16b00b7a8143b93e383dac7452c06f81ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 887",
-      "firstSix": "Haloperidol 0.25 mg PO/IM/IV",
-      "sha256": "11273df5487f2eb58bab9352810ea6e3821bad185fdf14fff11b32684faff0a4"
-    },
     "study/58s/row/cfd5b458825531e070aa@a5c0b00863ba1035a10364bb8879523ab4c7104bdd3e9dccd4c5ceb029cac4d4": {
       "source": "Hazzard 8e",
       "locator": "p. 211",
@@ -263369,12 +263261,6 @@
       "locator": "p. 923",
       "firstSix": "Risperidone 0.25 0.5 mg oral or",
       "sha256": "f7591298c7677332c4cf03e6aaa6c360202ffbe9c80cec590e0dc863eac9b2f7"
-    },
-    "study/58s/row/128f7fdd83ddd77aa0eb@14a4ebb85808ade568ac9611aa5cba567f14148f77dd53e9663864f32c0ab2dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 880",
-      "firstSix": "Nonpharmacologic strategies are the preferred treatment",
-      "sha256": "e8b1acab9e1019ba1390e9582d6640ed4868d9481686715da776cf473a129995"
     },
     "study/58s/row/49e53e5a0677ecb17869@1972a44caf892ddc1806248293ec1107340512004925caf21615725d068030a5": {
       "source": "Hazzard 8e",
@@ -412693,25 +412579,31 @@
       "firstSix": "In an intention-to-treat analysis active treatment",
       "sha256": "bb2fb761324a28b47c7f245e4559f430233f97b35d8f5be41fe6b4c189d78c3d"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@faeb63d68368c5b5acf9af0cbce45a79eaa4306c6e4c74b0aa91d1029e72544a": {
+    "study/79s/row/be9e8603a3ca45e79262@d0247656e6295274aa9fd5b776cbb45b833ca06ec1a585e4f322966a347c072d": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
-      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@90611aa275e78adfae4e1a4b508bef850b7e15119663bd9d774166c9ea0872ce": {
+    "study/79s/row/be9e8603a3ca45e79262@1b9e8517e5791ae9e12fc0e4f71dab6441226bf1a4fa88aa98e2b742f96a221f": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 4",
       "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
       "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
+    "study/79s/row/be9e8603a3ca45e79262@23d5b3c0163faffc7320a66a099f5873ad69a6cec07d6a61f93e222c074d0d44": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/be9e8603a3ca45e79262@54fb79659bd27aaafa0c89cefc5746cb73b460c42c1f1338b8aa26aa0434a01b": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 4",
       "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
       "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
     },
-    "study/79s/row/9ff736219cb0dbd64d48@c0e4355edca2bd891d4cf5f19307878e815d6871abcc97f19184eeb4e1c126ca": {
+    "study/79s/row/be9e8603a3ca45e79262@6f0fe5b5e82477b7d41a8527ffb1fb838744b6e35205cfd8ff6c221fc7b48b78": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
       "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
@@ -413005,7 +412897,7 @@
       "firstSix": "DAWN enrolled 207 patients and showed",
       "sha256": "1212cd838bac4af918d43956bc90854ced3a229ad0320575feec25178ae800a8"
     },
-    "study/62s/sentence/bb50487748ca24da0349@bb50487748ca24da0349f8affbca2b05ef0d3b5617af8af7cb1e3e6c2cea8d9f": {
+    "study/62s/sentence/bd6ef66a7d2934bae6c7@bd6ef66a7d2934bae6c7be538aa40fc2e3f6470f24a6c2927b133d39116e7855": {
       "source": "Hazzard 8e",
       "locator": "p. 969",
       "firstSix": "Similarly in DEFUSE enrollment was terminated",
@@ -413784,6 +413676,258 @@
       "locator": "p. 2310",
       "firstSix": "The CaO is composed of oxygen",
       "sha256": "c10f75ca9f7f2a346aa18deba763e244f32410dc29c56e065519e3f0622a0d07"
+    },
+    "study/28s/row/97be54a13784b64c8340@e17c858c772e41ea8411771c237c8ec378d45e401f2a4504cf735a5f6221c6b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/row/97be54a13784b64c8340@26619fd8838c514f51f0f8fcab5fb1c4d5e07b184d35795b27ed3d322ec0c970": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/sentence/f67db0546cbd034f80cf@f67db0546cbd034f80cfecfc1e2d4d8d28a3ce905294d8802cb90da1b6e5c470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "study/28s/row/57599a9d6b88260b5c12@8cfe776cc78e4355c31eb6ff7ee42e986c99e073b4df30708048709033420c0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/row/57599a9d6b88260b5c12@6833cbdb385be2baf90b4a9819bba5d8e890512475d13ed896fa8f8a8ce8578a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/28s/row/57599a9d6b88260b5c12@86d924d1d9b028ddc2a1b04a9c324f7bb7b24528edcb34523ed3410f2fdc671a": {
+      "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
+      "locator": "section: Reminder of neurological and cardiac side effects of haloperidol",
+      "firstSix": "A baseline ECG is recommended before",
+      "sha256": "189dfdbec89aeccaeb0c40c848010c5285d15d4506f08dd2b845b677f5acf49c"
+    },
+    "study/28s/row/57599a9d6b88260b5c12@6a649f8793e01373045c74e3836c4c34277d8ce066be170930da8a272300bc93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/58s/sentence/7d1e59e26303980d2fe9@7d1e59e26303980d2fe97360f1fc4c6db02dd02934407647718bfa9860d3fe1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "Nonpharmacologic strategies are the preferred treatment",
+      "sha256": "e8b1acab9e1019ba1390e9582d6640ed4868d9481686715da776cf473a129995"
+    },
+    "study/58s/sentence/0494909554f8590d6a52@0494909554f8590d6a528eade3ed4901e9848abebb8415be9e5d8b9868c666df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "study/58s/sentence/23c03cdb2702d7813d32@23c03cdb2702d7813d3274efe3e4e501d3da5effe69defc861161a3b97ded3eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The dose may be repeated every",
+      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1"
+    },
+    "study/58s/sentence/ac0d75a47e173acff60c@ac0d75a47e173acff60cb4289f93dc810acc7c9606dea2887240353941094a10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The clinical end point should be",
+      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac"
+    },
+    "study/58s/sentence/8df1995cee1f986c98b2@8df1995cee1f986c98b270d2b837ea92922642ea25ac3530ddcaf6d9805e36f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "study/58s/sentence/2dc46e68b97191ca5d85@2dc46e68b97191ca5d85fbeb37531da149d647a86f629ff404a913ae2fe37f5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 392",
+      "firstSix": "TABLE 28-4 PERIOPERATIVE MEDICAL MANAGEMENT AND",
+      "sha256": "fe4f0c31a2f5bf615a29d588594652e42b3492d6cde390de3690d9f80f72728e"
+    },
+    "study/58s/row/462e5710b46f39931cda@74c565a760d441c6433bbd1a72e8106b452fec15ddda2af9f3b3590684046d2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 887",
+      "firstSix": "Haloperidol 0.25 mg PO/IM/IV",
+      "sha256": "11273df5487f2eb58bab9352810ea6e3821bad185fdf14fff11b32684faff0a4"
+    },
+    "study/58s/row/462e5710b46f39931cda@98e5c02b462d3720e3ef67e48a631d4444adeb67e480958059a6115f3e1391a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The dose may be repeated every",
+      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1"
+    },
+    "study/58s/row/462e5710b46f39931cda@ac0d75a47e173acff60cb4289f93dc810acc7c9606dea2887240353941094a10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The clinical end point should be",
+      "sha256": "48e22500fa57bc167e9d6c9626f9ae14f7ea99ba7cceddcdcac87f098becd4ac"
+    },
+    "study/58s/row/462e5710b46f39931cda@ee056c29b84fa393e072607f5963017f522b3ad63de5894bed26dd8cc329b571": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Most older patients naïve to prior",
+      "sha256": "19904de1ffd2bca00032bf8989522b01d93c23fe09ba6996cf3b33b3ec8619f9"
+    },
+    "study/58s/row/462e5710b46f39931cda@51ea14a75f00925662c56b25d83ef9c2f78d66d6f4d234b788688a6a52e216ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "A subsequent maintenance dose consisting of",
+      "sha256": "9c6552f91652d8813925aba0221d52012dea338c3c873d4bed9de000280968b1"
+    },
+    "study/58s/row/462e5710b46f39931cda@feaa0256644227d941848f0367b21529160dd7b457f47d95018cce5ad611c3d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "If proceeding with antipsychotic administration the",
+      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3"
+    },
+    "study/58s/row/462e5710b46f39931cda@cbd24f6dbde7843dd879095da25ce5781b49d9edef6d6302141a62b42197ea89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Haloperidol is the agent with the",
+      "sha256": "75e10562408e5dfd9b58faee2eff00aa7d6c3f272531a233767e8120ec56b3ee"
+    },
+    "study/58s/row/c71e6f228204e5d3e466@4579dfedbf388eebef3571d12ffa2a12a1b45cf7d6948d5b2e55143496f5862b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "Nonpharmacologic strategies are the preferred treatment",
+      "sha256": "e8b1acab9e1019ba1390e9582d6640ed4868d9481686715da776cf473a129995"
+    },
+    "study/58s/row/c71e6f228204e5d3e466@b15f3de0056f32546df6237599d50f9248a624f4e5627746dc07525f8439df97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 887",
+      "firstSix": "Haloperidol 0.25 mg PO/IM/IV",
+      "sha256": "11273df5487f2eb58bab9352810ea6e3821bad185fdf14fff11b32684faff0a4"
+    },
+    "study/58s/row/c71e6f228204e5d3e466@f9a8aa32bb54760684e29fbeea7cf1660c9a496755f5640f4242b22f76c628dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "If proceeding with antipsychotic administration the",
+      "sha256": "b94cae4c9db9ae024276a4a419f43da23059d7edccecc41c9cd1f190f541bce3"
+    },
+    "study/60s/sentence/4f3384b48c43f76d09c9@4f3384b48c43f76d09c956929381af279eafac045411fbb514f7cd85af7d46ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "study/60s/sentence/aa163c56d27e0f16ae63@aa163c56d27e0f16ae632e9eeec4871a7c01b6785e48518459e533f89f2f970a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "study/68s/sentence/cea2fed9d7a545cea8b1@cea2fed9d7a545cea8b18c6ddd66391b44d3854c7dc154e819498f9a81128971": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
+      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202"
+    },
+    "study/68s/sentence/8c9042dcd6b7e46ad19d@8c9042dcd6b7e46ad19de09b1c3642ad831767c5c7e963e4fa40d3a5093cc946": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/sentence/ef9033a234161790c05d@ef9033a234161790c05d7affa2d1e79cf99d6990dccc2be648fba64ae5a02a71": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "In frail older patients opioids should",
+      "sha256": "7315a03a33824de1ab4e4430375069264c29f8e08fd1115854374d4317943c38"
+    },
+    "study/68s/row/61f801b2b12c23c7fd77@df7296236ce68f8dece6def8d69d758277add335961f0cad301bac5c57e314df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/row/61f801b2b12c23c7fd77@1ce18232a0cc0c3b4278d99f4fd84351f023e303ca7ba830cef9a93a8074fa55": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "In frail older patients opioids should",
+      "sha256": "7315a03a33824de1ab4e4430375069264c29f8e08fd1115854374d4317943c38"
+    },
+    "study/68s/row/61f801b2b12c23c7fd77@4975ce32ae2eeaebf2456b65bb04738bd593bcc10b7b8bda4c02d7bf655d115e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/row/f94192dbfaf80cd330a3@b520b2ab62b1f6b460388bd6627871959a6c5d4d54b884737c96227e83e21afb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Because of the increased risk of",
+      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
+    },
+    "study/68s/row/f94192dbfaf80cd330a3@8ffa852153acb4ffbb1d4792a8b31b4608f97b2a77e7c850866766614d1f743b": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "איס כ אי ספיקה כבדית Buprenorphine",
+      "sha256": "22b121e9db43ef210736239d240d4b38b8bb71c74ee55fa384e7d2bec5878202"
+    },
+    "study/68s/row/f94192dbfaf80cd330a3@6527565de333599ee7f32b0f12ba3f0e2c2a5a96d062ea9acf9a1db14e3ff180": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/row/f94192dbfaf80cd330a3@e89875c98a7347677ac7b3a4d9c2ff45b4e8b48e92c892cc952d8b185b1d51b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/68s/row/f94192dbfaf80cd330a3@61b42408eb9113be4186f99ebae165146512c2a9adb4dc1f829e6f9139e035e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "study/24s/sentence/f83e78aeed3cf66e2deb@f83e78aeed3cf66e2deb65821163d68b554d42d6e6a6a0f7a6fee061c2284476": {
+      "source": "Hazzard 8e",
+      "locator": "p. 336",
+      "firstSix": "Initial recommended starting doses of melatonin",
+      "sha256": "cb6ffa21e6bc33c62b65aca5ed747ac5e525090b37c7a6d14f90f1187f3b01d6"
+    },
+    "study/24s/sentence/c4b7cb021ec509807327@e0d800fc37f9bc3faa9571efb08fe1509718af25c4fd0c1cde4e4e00a96c4ee2": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Melatonin 0.5 2 mg Ramelteon 1",
+      "sha256": "fb3f7ada2e95f9511f9e95e94edc68badcab6682c8aa02795eda8aad162c25af"
+    },
+    "study/44s/row/0e720e6b9c083205ca7a@e37287e9b94163f3953a3a6e9f73eacb83f412b26982f54e5c537d027ef01453": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Melatonin 0.5 2 mg Ramelteon 1",
+      "sha256": "fb3f7ada2e95f9511f9e95e94edc68badcab6682c8aa02795eda8aad162c25af"
+    },
+    "study/44s/row/0e720e6b9c083205ca7a@632e13d3a12a10e841adcdb059732793ba9a04251c7914c59e2f5459aab34d1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 336",
+      "firstSix": "Initial recommended starting doses of melatonin",
+      "sha256": "cb6ffa21e6bc33c62b65aca5ed747ac5e525090b37c7a6d14f90f1187f3b01d6"
+    },
+    "study/44s/row/0e720e6b9c083205ca7a@ecbd31897f1dacb196ca4487d0cb71d981a1d86e4e646b5b7702e9febb12ef16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 336",
+      "firstSix": "Initial recommended starting doses of melatonin",
+      "sha256": "cb6ffa21e6bc33c62b65aca5ed747ac5e525090b37c7a6d14f90f1187f3b01d6"
+    },
+    "study/44s/row/0e720e6b9c083205ca7a@f4cfd38f112d2d6772d8489189609e4b469f088ad54be82bc267c5803e045441": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Melatonin 0.5 2 mg Ramelteon 1",
+      "sha256": "fb3f7ada2e95f9511f9e95e94edc68badcab6682c8aa02795eda8aad162c25af"
     }
   },
   "corrections": {
@@ -445552,8 +445696,8 @@
       "change": "a63ee2841200eb5f5b003d0fd6f507a7c5f331b8e00d1b33114b29a52406093e"
     },
     "study/28s": {
-      "issue": "revision-2612/r13/28s",
-      "change": "e2bd8c5fab4ab0fedd7e474058201f4537a32136e3f0ca87064d2fca15021ad6"
+      "issue": "U1-CKD",
+      "change": "a07468064f66e4730424b7ca6638af28d858f65389a74e4062546eece03924d1"
     },
     "study/29s": {
       "issue": "revision-2612/r12/29s",
@@ -445620,8 +445764,8 @@
       "change": "1cba46aabcabbcd80fbfee5185e3a453c0fe8537e50ebf81184defa5f49284de"
     },
     "study/60s": {
-      "issue": "revision-2612/r3/60s",
-      "change": "d0d968c768594be7704100b47625cd5be85128f5cbefff6aa955a29620b4cb94"
+      "issue": "U1-CKD",
+      "change": "12e554447b2eb1e6991d0fa2a7d6aa739f3fcf5585ed79b84f7e8d5126d156eb"
     },
     "study/61s": {
       "issue": "revision-2612/r2/61s",
@@ -446036,8 +446180,8 @@
       "change": "de8d687784a2b49e8ce41a08e6a0a95433d66d7af2701e3d83682766c071ad92"
     },
     "study/44s": {
-      "issue": "U1",
-      "change": "8f3e39e4e5e8442bea0b62aa1a5522848b4b3f8f3b99ced4585ba698452bf984"
+      "issue": "U1-CKD",
+      "change": "da1d30ae8b3b8442a61e7e33d80acdad6a2804b914d36461c114ef4a215761b8"
     },
     "study/45s": {
       "issue": "revision-2612/r1/45s",
@@ -446064,8 +446208,8 @@
       "change": "efee5c7aad7af4087bbe302d6b9cbd71514f4cf25d3e37a6eeb59c6238102507"
     },
     "study/58s": {
-      "issue": "revision-2612/r2/58s",
-      "change": "74c352e4c45ffdb130cbe227c5cb246207dfbb9ca066169b7b94111bf706455c"
+      "issue": "U1-CKD",
+      "change": "56298c324dc5e4ebfec257fcaf368ccea4699ef8cc728f2f46fd4614479390d9"
     },
     "study/59s": {
       "issue": "revision-2612/r2/59s",
@@ -446076,8 +446220,8 @@
       "change": "97be6f16eb6e2abd76087a2678ded576f4a340e9f1fda21715574a1887974453"
     },
     "study/68s": {
-      "issue": "revision-2612/r4/68s",
-      "change": "dccb516509d9b682da5ff5a3c8cbb12ea1c967a169f7cf4c349655ae249116c6"
+      "issue": "U1-CKD",
+      "change": "a1e1948949633d386f116b97f04f72bbc5e22395774b90abcadc5db0ddff4159"
     },
     "study/76s": {
       "issue": "U1",
@@ -446365,7 +446509,7 @@
     },
     "study/79s": {
       "issue": "U1",
-      "change": "219949f4c17fc2c8f9267bca7ae7cb816af86fef3eee6b661ad8a84501969a8d"
+      "change": "397cb23c25c84e19d83cae490251283b9997621e41686e64017a33f10e47cf7c"
     },
     "study/89s": {
       "issue": "revision-2612/r9/89s",
@@ -446416,8 +446560,8 @@
       "change": "89acd4c7027dcdedee84e373c6bd9b5e7acfad0b3e851b872801e4ef62561258"
     },
     "study/24s": {
-      "issue": "revision-2612/r12/24s",
-      "change": "37917c2c583c623309a75dc1511cc6bb25b3f7ba98dcac3046c29d32b0e09083"
+      "issue": "U1-CKD",
+      "change": "fbfb6aecef83d79743bc7e0f5dc746b1b71c907fc4657a6e2fe152a01c686bd5"
     },
     "study/2s": {
       "issue": "revision-2612/r13/2s",
