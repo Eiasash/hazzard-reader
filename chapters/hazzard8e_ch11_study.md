@@ -326,16 +326,16 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | ≥9.5 years | Life expectancy where modeling suggests cost-effective biennial mammography | 2024 |
 | 40 decibels (dB) | Handheld audioscope tone level for office hearing screening | 2024 |
 | >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
-| ≥65 years | Continue diabetes screening; routine pneumococcal and tetanus-diphtheria-pertussis (Tdap) age cutoff | 2024, 2023 |
+| Over 65 | Go on screening for diabetes with a fasting glucose or an A1C. Nearly everyone this age should have the pneumococcal vaccine. Give one dose of Tdap (tetanus, diphtheria and pertussis) if none was given after age 19. | <span class="exam-chip">2024, 2023</span> |
 | 6–12 months | Book interval from 13-valent conjugate (PCV13) to 23-valent polysaccharide (PPSV23) pneumococcal vaccine at ≥65. Minimum interval is 8 weeks [p. 1690] | <span class="exam-chip">2023</span> |
-| 1 / 5 / 10 years | Colorectal screening: yearly stool blood test (guaiac or immunochemical), sigmoidoscopy every 5, colonoscopy every 10 | — |
-| Age 65 (3 negative / 10 years) | Stop cervical screening after 3 consecutive negative cytologies or 2 consecutive negative human papillomavirus co-tests within 10 years, latest within 5 years | — |
+| 1, 5 or 10 years | Colorectal screening: a stool blood test every year, or sigmoidoscopy every 5 years, or colonoscopy every 10 years. | — |
+| Age 65 | After this age stop Pap smears if screening was adequate: three negative cytologies in a row, or two negative papillomavirus co-tests, within 10 years and the last within 5. | — |
 | Hazzard lists annual low-dose CT for ages 55–74 (up to 80), ≥30 pack-years and current smoking or quitting within 15 years [p. 164]. | Mortality benefit emerged after 6 years [p. 163]. Israel uses ages 60–74 and ≥20 pack-years with the same smoking or quit criteria. | — |
 | 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
-| 2.5 years (<3 months after infarction) | Time to benefit for statins (primary prevention vs after myocardial infarction) | — |
+| 2.5 years | Time before a statin helps in primary prevention. After a recent myocardial infarction it helps within 3 months. | — |
 | 8–15 years | Time to benefit for intensive glycemic control | — |
 | 6–8 weeks | Time to benefit for antidepressant therapy | — |
-| 2 doses, 2–6 months | Recombinant zoster vaccine schedule (91% zoster, 89% postherpetic neuralgia efficacy at ≥70) | — |
+| 2 doses, 2 to 6 months apart | The recombinant zoster vaccine. From age 70 it prevents 91% of zoster cases. It cuts postherpetic neuralgia by 89%. | — |
 | 24.2% | Higher efficacy of high-dose influenza vaccine at age ≥65 | — |
 | Every 10 years | Tetanus-diphtheria (Td) booster interval after a single Tdap at age ≥65 | — |
 | ≥5% in 6–12 months | Unintentional weight loss warranting clinical evaluation | — |

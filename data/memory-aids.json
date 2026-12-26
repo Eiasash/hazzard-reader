@@ -1427,7 +1427,7 @@
       },
       {
         "title": "Level of arousal",
-        "mnemonic": "Alertness before answers: Lethargic listens, Obtunded drifts, Stuporous needs vigor, Comatose stays unresponsive.",
+        "mnemonic": "Obtunded patients drift off unless stimulated. Stupor needs vigorous stimulation.",
         "page": "133, 135–136",
         "groups": [
           {
@@ -1443,7 +1443,7 @@
       },
       {
         "title": "Frontal and tremor signs",
-        "mnemonic": "Orbits overstep, Dorsals drift, Medials stall; rest rolls slow, intention hits coarse.",
+        "mnemonic": "Orbitofrontal damage alters social judgment. Medial frontal damage causes apathy.",
         "page": "136–137",
         "groups": [
           {
@@ -1466,7 +1466,7 @@
       },
       {
         "title": "Aphasias and mutism",
-        "mnemonic": "Broca is Broken, Wernicke is Word-salad, Conduction Can't Copy, Transcortical Transfers intact.",
+        "mnemonic": "Broca and Wernicke aphasia fail repetition; transcortical aphasias keep it.",
         "page": "137–140",
         "groups": [
           {
@@ -1510,7 +1510,7 @@
       },
       {
         "title": "Attention and memory testing",
-        "mnemonic": "Clues rescue retrieval, never storage; fail below five forward, three backward, or five recalled.",
+        "mnemonic": "Cues help retrieval, never storage.",
         "page": "139–141",
         "groups": [
           {
@@ -1526,7 +1526,7 @@
       },
       {
         "title": "Executive and informant screens",
-        "mnemonic": "Eighteen animals keep a healthy zoo, under fourteen warns you; two informant changes trigger workup.",
+        "mnemonic": "Eighteen animals is normal; under fourteen warns you.",
         "page": "140–141",
         "groups": [
           {
@@ -1573,7 +1573,7 @@
       },
       {
         "title": "Cranial nerves I–VI",
-        "mnemonic": "Five-one feels, both facials blink; sixth warns of pressure; meperidine breaks the opioid pinpoint rule.",
+        "mnemonic": "A sixth-nerve palsy can warn of raised intracranial pressure.",
         "page": "142–143",
         "groups": [
           {
@@ -1597,7 +1597,7 @@
       },
       {
         "title": "Cranial nerves VII–XII",
-        "mnemonic": "Forehead spared is central seven; Weber hears the conductive plug; tongue points toward its lesion.",
+        "mnemonic": "Forehead spared means a central lesion. The tongue points to its lesion.",
         "page": "143–146",
         "groups": [
           {
@@ -1626,7 +1626,7 @@
       },
       {
         "title": "Motor exam and Hoover",
-        "mnemonic": "Hoover helps automatically; nerves weaken distally, muscles proximally, and grade three beats gravity alone.",
+        "mnemonic": "Nerves weaken distally, muscles proximally.",
         "page": "146",
         "groups": [
           {
@@ -1654,13 +1654,13 @@
       },
       {
         "title": "Romberg and gait exam",
-        "mnemonic": "Eyes rescue Romberg's sensory sway; hydrocephalus nails wet, wobbly, wacky feet to the floor.",
+        "mnemonic": "Eyes rescue a proprioceptive Romberg sway.",
         "page": "146–148",
         "groups": [
           {
             "title": "",
             "items": [
-              "Small fibers carry pain and temperature; large fibers carry vibration; proprioceptive Romberg sway corrects when eyes open.",
+              "Small fibers carry pain and temperature. Large fibers carry vibration. A proprioceptive Romberg sway corrects when the eyes are open.",
               "Cerebellar lesions cause dysmetria, dysdiadochokinesia, hypotonia, wide-based ataxia, and coarse irregular intention tremor worsening in the terminal third of a movement.",
               "Parkinson festinates, sensory ataxia slaps high, spastic circumducts."
             ]
@@ -1678,14 +1678,14 @@
       },
       {
         "title": "Frontal release signs",
-        "mnemonic": "Medial frontal grasps, Parkinson keeps blinking, palmomental matters only if one-sided or relentless.",
+        "mnemonic": "Parkinson keeps blinking when the glabella is tapped.",
         "page": "147–148",
         "groups": [
           {
             "title": "",
             "items": [
               "Lateralized hyperreflexia, spasticity, and Babinski signal contralateral pyramidal upper motor neuron disease; spondylosis turns from early hyperreflexia to late root loss.",
-              "Sucking reflects frontal or diffuse dysfunction; palmomental may be normal unless unilateral or nonfatiguing; persistent glabellar blinking marks Parkinson and basal ganglia disease.",
+              "Sucking reflects frontal or diffuse dysfunction. The palmomental reflex may be normal unless it is unilateral or does not fatigue. Persistent glabellar blinking marks Parkinson and other basal ganglia disease.",
               "Two-point discrimination, graphesthesia, and stereognosis localize to the contralateral parietal lobe once primary sensation is intact; finish with bruits, pulses, and postural pressures."
             ]
           }
@@ -1702,7 +1702,7 @@
       },
       {
         "title": "Dementia vs delirium",
-        "mnemonic": "Dementia keeps the Daylight sensorium clear; Delirium Dims consciousness and Derails at dusk.",
+        "mnemonic": "Dementia keeps the sensorium clear. Delirium is often worse at night.",
         "page": "148–149",
         "groups": [
           {
@@ -1907,7 +1907,7 @@
     "11s": [
       {
         "title": "Life expectancy vs lag",
-        "mnemonic": "Life beats Lag: Outlive the lag, or leave the test.",
+        "mnemonic": "Screen only when life expectancy exceeds the time to benefit.",
         "page": "157–160",
         "groups": [
           {
@@ -1931,7 +1931,7 @@
       },
       {
         "title": "Breast cancer screening",
-        "mnemonic": "Mammography: Outlive the decade's wait, or false alarms frustrate.",
+        "mnemonic": "Mammography takes about 11 years to prevent a breast cancer death.",
         "page": "158, 160–162",
         "groups": [
           {
@@ -1960,7 +1960,7 @@
       },
       {
         "title": "Colorectal cancer screening",
-        "mnemonic": "Colon check: Wait a decade, and stool still leads to scope.",
+        "mnemonic": "Stool testing takes about 10 years to prevent a death.",
         "page": "161–163",
         "groups": [
           {
@@ -1989,7 +1989,7 @@
       },
       {
         "title": "Hearing and diabetes screening",
-        "mnemonic": "Whisper first, Audiogram on referral; Sugar screens in older age.",
+        "mnemonic": "Refer a positive hearing screen to an audiologist.",
         "page": "119, 1561",
         "groups": [
           {
@@ -2013,7 +2013,7 @@
       },
       {
         "title": "Cervical lung prostate screening",
-        "mnemonic": "Cervix Stops, Smoke Scans, Prostate Skips.",
+        "mnemonic": "Stop Pap smears past 65 after adequate screening.",
         "page": "162–164",
         "groups": [
           {
@@ -2030,7 +2030,7 @@
       },
       {
         "title": "Preventive therapy benefit lag",
-        "mnemonic": "Harms hit first: Sugars crawl, Pressure walks, Statins sprint.",
+        "mnemonic": "Tight glucose control takes 8 to 15 years to help. Statins help fast after infarction.",
         "page": "157, 164–165",
         "groups": [
           {
@@ -2054,7 +2054,7 @@
       },
       {
         "title": "Pneumococcal vaccine schedules",
-        "mnemonic": "Pneumococcal: Book pairs Thirteen then Twenty-Three; Today one Twenty sets you free.",
+        "mnemonic": "The book gives PCV13 first, then PPSV23.",
         "page": "165",
         "groups": [
           {
@@ -2088,7 +2088,7 @@
       },
       {
         "title": "Influenza zoster RSV vaccines",
-        "mnemonic": "Influenza Yearly, Tetanus Ten, Zoster Two, Respiratory Syncytial Once.",
+        "mnemonic": "Give older adults influenza vaccine annually. Boost tetanus every 10 years.",
         "page": "165",
         "groups": [
           {
@@ -2134,7 +2134,7 @@
       },
       {
         "title": "Adverse health behaviors",
-        "mnemonic": "Smoke, Sip, Skinny, Scripts: Quit late, Cap low, Fear thin, Taper slow.",
+        "mnemonic": "After 70, underweight is deadlier than obesity.",
         "page": "168–169",
         "groups": [
           {
@@ -2158,7 +2158,7 @@
       },
       {
         "title": "Nursing home preventive care",
-        "mnemonic": "Frail and Palliative: Don't test what you won't treat—weigh, deprescribe, guide.",
+        "mnemonic": "Do not screen people who would refuse the work-up.",
         "page": "169–170",
         "groups": [
           {
@@ -5622,7 +5622,7 @@
             "title": "",
             "items": [
               "Vitamin B12 below 200 pg/mL (200–350 borderline) usually reflects food-cobalamin malabsorption; neuropathy can occur without anemia, so check before folate.",
-              "Asymptomatic: oral 1 mg daily; symptomatic: intramuscular 1000 µg several times within days to weeks, then monthly.",
+              "Without symptoms, give it by mouth, 1 mg daily. With symptoms, give it intramuscularly, 1000 µg several times over days to weeks, then monthly.",
               "Prefer food calcium (~300 mg per cup of milk); dietary calcium also lowers oxalate stone risk."
             ]
           }
@@ -5639,7 +5639,7 @@
           {
             "title": "",
             "items": [
-              "A single BMI hides recent loss: ask the usual weight (≥5% in 3 months or ≥10% in 6 months–3 years).",
+              "A single body mass index hides recent loss, so ask the usual weight. A loss of 5% or more within 3 months, or 10% or more within 6 months to 3 years, is a warning.",
               "Albumin (~20 days) and prealbumin (2–3 days) fall with inflammation; prealbumin should rise ≥20 mg/L a week on adequate feeding without inflammation.",
               "In one study, inpatients eating under half their needs had sevenfold mortality; measure intake daily."
             ]
@@ -5664,7 +5664,7 @@
             "title": "",
             "items": [
               "Two of six criteria diagnose malnutrition: low intake, weight loss, muscle loss, fat loss, fluid accumulation, weak grip.",
-              "Starvation often reverses while cachexia may resist food; depression, gut disease, and cancer lead, and ~25% stay unexplained, so watch actively."
+              "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding. Depression, gastrointestinal disease and cancer are the most common causes. About 25% of cases stay unexplained at first, so watch actively."
             ]
           }
         ],
@@ -5686,7 +5686,7 @@
           {
             "title": "",
             "items": [
-              "First verify the loss, then check intake: low intake points to access, mouth, mood, or drugs; normal intake to malabsorption or catabolic disease.",
+              "First verify the loss, then check whether intake is adequate. Low intake points to access, mouth, mood or drugs. Normal intake points to malabsorption or catabolic disease.",
               "Honor goals, lift diet restrictions, fortify favorite foods, add company; tube-feed only when oral intake fails."
             ]
           }
@@ -5757,7 +5757,7 @@
             "title": "",
             "items": [
               "Confirm position by x-ray; check residuals only with symptoms (investigate >250 mL, hold >500 mL).",
-              "Formulas are ≤70%–80% water: add 300–400 mL per °C of fever; flush with warm water, not cola; hold feeds 15 minutes around ciprofloxacin."
+              "Formulas are at most 70% to 80% water. Add 300 to 400 mL of water per °C of fever. Flush with warm water, not cola, and hold feeds for 15 minutes around ciprofloxacin."
             ]
           }
         ],
@@ -5803,7 +5803,7 @@
             "title": "",
             "items": [
               "Well-nourished intensive care patients wait a week for parenteral nutrition (sooner if severely malnourished); stop once oral or enteral intake exceeds 60%.",
-              "Use a peripherally inserted central catheter short-term or tunneled line long-term (x-ray first); start 25–50 mL/h; insulin intravenously."
+              "Use a peripherally inserted central catheter short-term, or a tunneled line long-term. Confirm the position by x-ray first. Start at 25 to 50 mL/h. Give insulin intravenously."
             ]
           }
         ],
@@ -13001,7 +13001,7 @@
     "62s": [
       {
         "title": "Hyperacute stroke and ABCD2",
-        "mnemonic": "See Red First, Hunt Clot Next; Four Points Means Act Fast.",
+        "mnemonic": "Scan first to exclude bleeding. Recurrence risk peaks within 48 hours.",
         "page": "953–965",
         "groups": [
           {
@@ -13030,7 +13030,7 @@
       },
       {
         "title": "Stroke vascular localization",
-        "mnemonic": "Leg and bladder stay anterior; face and speech go middle; brainstem crosses face to limb.",
+        "mnemonic": "Anterior artery strokes mainly weaken the leg. Brainstem strokes give crossed face and limb signs.",
         "page": "955–961",
         "groups": [
           {
@@ -13079,7 +13079,7 @@
       },
       {
         "title": "Aphasias and neglect syndromes",
-        "mnemonic": "Broca Breaks, Wernicke Word-Salads, Conduction Can't Copy; Right Neglects Left.",
+        "mnemonic": "Broca and conduction aphasia both fail repetition. Nondominant strokes cause neglect.",
         "source": "Teasell R, Hussein N, Viana R, et al. Stroke Rehabilitation Clinician Handbook 2020, Ch. 1 (Clinical Consequences of Stroke), pp. 1–24; Hazzard 8e, Chapter 9, Table 9-4, p138",
         "groups": [
           {
@@ -13138,14 +13138,14 @@
       },
       {
         "title": "Acute stroke reperfusion",
-        "mnemonic": "Lyse Early, Pull Late, Guard the Gate: Penumbra Saves While Pressure Waits.",
+        "mnemonic": "Start alteplase within 4.5 hours. Late thrombectomy depends on salvageable tissue.",
         "page": "966–970",
         "groups": [
           {
             "title": "",
             "items": [
               "Intravenous alteplase (0.9 milligrams per kilogram: 10% bolus, remainder over 1 hour) treats disabling ischemic stroke within 4.5 hours, including older adults.",
-              "Mechanical thrombectomy for anterior large-vessel occlusion treats within 8 hours (number needed to treat 2.6) or selected 6-to-24-hour strokes with salvageable penumbra.",
+              "For disabling anterior large-vessel occlusion within 8 hours, thrombectomy has a number needed to treat of 2.6 to reduce disability. Imaging can also select patients for thrombectomy 6 to 24 hours out.",
               "After thrombolysis keep pressure under 180/105 millimeters of mercury for ≥24 hours; without reperfusion permit 220 systolic (24–48 hours), and screen swallowing."
             ]
           }
@@ -13156,13 +13156,13 @@
       },
       {
         "title": "Stroke secondary prevention",
-        "mnemonic": "Three weeks dual, no chronic lacunes; Don't stent inside, cut carotids past seventy.",
+        "mnemonic": "Long dual antiplatelets fail in lacunes. Past about 70, favor carotid surgery.",
         "page": "970–975, 978–979",
         "groups": [
           {
             "title": "",
             "items": [
-              "Give 21 days dual antiplatelet therapy (DAPT) for high-risk transient ischemic attack or minor stroke; avoid chronic lacunar DAPT and routine undetermined-source anticoagulation.",
+              "Give 21 days of dual antiplatelet therapy (DAPT) after a high-risk TIA or minor stroke. Avoid DAPT in lacunar stroke. Avoid routine anticoagulation for undetermined source.",
               "Symptomatic 70%–99% carotid stenosis favors endarterectomy past age 70; severe (>70%) symptomatic intracranial stenosis avoids stenting, targeting low-density lipoprotein under 70 milligrams per deciliter.",
               "Control hypertension first; skip routine fluoxetine for motor recovery; prefer nortriptyline over amitriptyline for pain, and trial nasogastric feeding up to 2–3 weeks."
             ]
@@ -13185,7 +13185,7 @@
       },
       {
         "title": "Intracerebral hemorrhage",
-        "mnemonic": "Deep Blames Pressure, Lobar Blames Amyloid; Cut Cerebellar Bleeds Over Three.",
+        "mnemonic": "Hypertension causes most bleeds; amyloid leads lobar bleeds in older adults.",
         "page": "975–977",
         "groups": [
           {
@@ -13214,7 +13214,7 @@
       },
       {
         "title": "Aneurysmal SAH complications",
-        "mnemonic": "Pinpoint eye pain warns before the thunderclap; Rebleed early, Spasm mid-fortnight, Water backs up.",
+        "mnemonic": "Rebleeding peaks within 72 hours. Vasospasm follows on days 4 to 14.",
         "page": "977–978",
         "groups": [
           {
@@ -13238,7 +13238,7 @@
       },
       {
         "title": "Stroke rehabilitation timeline",
-        "mnemonic": "Stroke units save, months one-to-three mend; Pump legs, skip stockings, delay gastrostomy.",
+        "mnemonic": "Stroke units get better outcomes. Try a nasogastric tube before gastrostomy.",
         "source": "Teasell R, Hussein N, Saikaley M, Longval M, Iruthayarajah J, et al. Stroke Rehabilitation Clinician Handbook 2020, Chs. 2–7",
         "groups": [
           {
@@ -13255,7 +13255,7 @@
       },
       {
         "title": "VasCog-2 VCI criteria",
-        "mnemonic": "Mild keeps chores, Dementia needs aid; Pair clinic and scan, two alleles flag mixed.",
+        "mnemonic": "Mild impairment spares daily tasks. Dementia needs help with them.",
         "source": "Sachdev PS, Bentvelzen AC, et al; VasCog-2-WSO Criteria Consortium. JAMA Neurol. 2025;82(11):1103–1112",
         "groups": [
           {
@@ -14094,14 +14094,14 @@
       },
       {
         "title": "Early palliative care outcomes",
-        "mnemonic": "Early cancer care adds months; hospice past thirty keeps home",
+        "mnemonic": "Early palliative care adds months. Hospice works best past 30 days.",
         "page": "1047",
         "groups": [
           {
             "title": "",
             "items": [
               "Metastatic non-small-cell lung cancer: early care was associated with better quality of life, less depression, and longer survival.",
-              "Many outcomes needed four months; immediate vs 3-month delay raised 1-year survival (63% vs 48%); noncancer trials were associated with fewer hospitalizations and lower symptom burden, least promising in dementia.",
+              "Many outcomes reached significance only in the fourth month. Starting at diagnosis, not 3 months later, raised 1-year survival (63% against 48%). Noncancer trials saw fewer hospitalizations and symptoms. Dementia results were least promising.",
               "In nursing-home dementia, last-month hospice is associated with fewer hospital deaths and more opioid treatment of pain."
             ]
           }
@@ -14193,7 +14193,7 @@
       },
       {
         "title": "Inclusive palliative care",
-        "mnemonic": "Trained voices, lavender choices, surrogates past death",
+        "mnemonic": "Family interpreters risk incomplete translation. A health care proxy ends at death.",
         "page": "1050–1051",
         "groups": [
           {
@@ -14235,7 +14235,7 @@
             "items": [
               "Advance care planning is ongoing at any stage; it reduces surrogate distress without losing hope.",
               "Three roles: a proxy names who decides, a living will states future wishes, and portable clinician orders direct current life-sustaining care across settings.",
-              "Match stage: healthy adults choose a proxy; predictable progressive illness covers tracheostomy or dialysis; serious illness weighs actual options and defibrillator deactivation near death."
+              "Healthy adults focus on choosing a proxy. With predictable decline, discuss tracheostomy or dialysis. Serious illness may need actual decisions. Near death, consider deactivating defibrillators."
             ]
           }
         ],
@@ -14267,7 +14267,7 @@
             "title": "",
             "items": [
               "Gauge dyspnea by self-report rather than oximetry; pair a fan and pursed-lip breathing with cause-directed therapy, and start a laxative with every opioid.",
-              "Oxygen extends survival in hypoxic chronic obstructive pulmonary disease yet equals air for nonhypoxic dyspnea relief; in renal failure, morphine-3-glucuronide causes neurotoxicity.",
+              "Long-term oxygen prolongs survival in hypoxic chronic obstructive pulmonary disease. Without hypoxia, air relieves dyspnea as well as oxygen. In renal failure, morphine-3-glucuronide causes neurotoxicity.",
               "Noisy breathing near death rarely troubles the patient: reassure family, reposition, and trial an antimuscarinic only if it distresses the patient (NICE NG31, not the book)."
             ]
           }
@@ -15539,7 +15539,7 @@
     "74s": [
       {
         "title": "Coronary epidemiology, aging lipids, and MI types",
-        "mnemonic": "Type 1 = Thrombus (plaque rupture or erosion); Type 2 = Two-sided mismatch (supply against demand).",
+        "mnemonic": "Type 1 is thrombosis on atherosclerosis; type 2 is oxygen supply-demand mismatch.",
         "page": "1133–1136, 1139",
         "groups": [
           {
@@ -15556,7 +15556,7 @@
       },
       {
         "title": "Atypical presentation and delayed infarction care",
-        "mnemonic": "GRACE gap: anginal equivalents get fewer treatments and more deaths; past 70 the angina alarm rings twice as late.",
+        "mnemonic": "Older patients often report dyspnea or fatigue instead of angina.",
         "page": "1133, 1135–1136",
         "groups": [
           {
@@ -15572,7 +15572,7 @@
       },
       {
         "title": "Stable coronary pretest probability and stress testing",
-        "mnemonic": "Middle Bayes (20%–70%) tests best; a clean trace walks the treadmill, a paced or scarred trace gets pictures.",
+        "mnemonic": "With a normal ECG, start with exercise testing.",
         "page": "1137–1139",
         "groups": [
           {
@@ -15601,7 +15601,7 @@
       },
       {
         "title": "Antiplatelet and antithrombotic coronary therapy",
-        "mnemonic": "Prasugrel's three Ps: Past stroke, Past 75, Puny weight; ticagrelor seems safe past 75.",
+        "mnemonic": "Prasugrel is warned against at 75 or older, after stroke or at low weight.",
         "page": "1139–1140",
         "groups": [
           {
@@ -15654,7 +15654,7 @@
       },
       {
         "title": "Statins and nonstatin lipid-lowering therapy",
-        "mnemonic": "Secondary prevention: Stay on the statin; primary prevention past 75: Pause and weigh time to benefit.",
+        "mnemonic": "Weigh time to benefit before starting or stopping statins.",
         "page": "1141–1143",
         "groups": [
           {
@@ -15670,7 +15670,7 @@
       },
       {
         "title": "NSTEMI and stable coronary revascularization",
-        "mnemonic": "NSTEMI: go early, the old gain more. Stable angina: pills first; bypass for Left main, Low ejection fraction, Lots of diabetes.",
+        "mnemonic": "Early invasive care cuts events in older NSTEMI patients.",
         "page": "1138, 1143–1145",
         "groups": [
           {
@@ -15687,7 +15687,7 @@
       },
       {
         "title": "STEMI reperfusion: primary PCI versus fibrinolysis",
-        "mnemonic": "Time is muscle: PCI first; lytics' brain-bleed four are Light weight, Lofty pressure, Lumped head, Lost memory.",
+        "mnemonic": "Past 70, fibrinolysis nearly triples the relative risk of brain bleeding.",
         "page": "1145–1146",
         "groups": [
           {
@@ -15703,7 +15703,7 @@
       },
       {
         "title": "Frailty, radial access, renal dosing, and care goals",
-        "mnemonic": "Kidneys age 10-for-10; the frail still gain from PCI: go radial, choose drug-eluting.",
+        "mnemonic": "Radial access bleeds less and should come first.",
         "page": "1146–1148",
         "groups": [
           {
@@ -16463,7 +16463,7 @@
     "78s": [
       {
         "title": "Peripheral arterial disease presentation and prognosis",
-        "mnemonic": "Claudication Clocks a Fixed Distance: Stand 10 Minutes to Soothe; Spine Needs a Seat.",
+        "mnemonic": "Vascular claudication eases within 10 minutes of stopping.",
         "page": "1209–1211",
         "groups": [
           {
@@ -16480,7 +16480,7 @@
       },
       {
         "title": "Peripheral arterial exam, ABI, and imaging",
-        "mnemonic": "Ankle-Brachial Index (ABI) ≤0.90 Diagnoses; Above 1.40 Means Calcified — Turn to Toes (≤0.70).",
+        "mnemonic": "An ankle-brachial index of 0.90 or less is abnormal.",
         "page": "1210–1211",
         "groups": [
           {
@@ -16497,7 +16497,7 @@
       },
       {
         "title": "Peripheral arterial exercise and medical therapy",
-        "mnemonic": "Cilostazol Opens Calves Yet Clashes With Congestive Failure; Walk Past Pain to Win.",
+        "mnemonic": "Walking through the pain does the legs no harm.",
         "page": "1211",
         "groups": [
           {
@@ -16526,7 +16526,7 @@
       },
       {
         "title": "Peripheral arterial revascularization and bypass",
-        "mnemonic": "Endovascular Enters First (Repeatable 2–3×); Open Bypass Builds Durability for Ulcer or Gangrene.",
+        "mnemonic": "Endovascular treatment is preferred first.",
         "page": "1209, 1212",
         "groups": [
           {
@@ -16550,7 +16550,7 @@
       },
       {
         "title": "Carotid stenosis diagnosis and selection",
-        "mnemonic": "Carotid Clues = Contralateral Limb, Ipsilateral Eye (Amaurosis); Five-Year Future Before Fixing.",
+        "mnemonic": "Vertigo, ataxia and diplopia usually do not come from the carotid.",
         "page": "1212–1214",
         "groups": [
           {
@@ -16575,7 +16575,7 @@
       },
       {
         "title": "Carotid revascularization and outcomes",
-        "mnemonic": "Endarterectomy Fits Elders (80+ / 70+); Scalpels Scar Nerves and Heart, Stents Send Stroke.",
+        "mnemonic": "Endarterectomy risks more heart attacks, transfemoral stenting more strokes.",
         "page": "1209–1210, 1213–1214",
         "groups": [
           {
@@ -16616,7 +16616,7 @@
       },
       {
         "title": "Abdominal aortic aneurysm rupture and repair",
-        "mnemonic": "Five-Five Men, Five-Zero Women, Half-a-Centimeter Half-a-Year — Endovascular First, Open for Awkward Anatomy.",
+        "mnemonic": "Repair aneurysms over 5.5 cm in men or 5 cm in women.",
         "page": "1210, 1215–1216",
         "groups": [
           {
@@ -16633,7 +16633,7 @@
       },
       {
         "title": "Chronic venous insufficiency diagnosis and care",
-        "mnemonic": "Chronic venous insufficiency: dawn relief, brown gaiter, forefoot spared; duplex for reflux, check pulses, compress, seal early.",
+        "mnemonic": "Compression heals most venous ulcers when arterial flow is normal.",
         "page": "1210, 1216–1217",
         "groups": [
           {
@@ -21879,7 +21879,7 @@
     "100s": [
       {
         "title": "Evaluating muscle weakness in older adults",
-        "mnemonic": "Myopathy = Mini Motor Units (Short & Small); Aging Prolongs Potentials but Never Fibrillates.",
+        "mnemonic": "Myopathy shrinks the motor unit potentials. Aging alone never fibrillates.",
         "page": "1589–1591, 1594",
         "groups": [
           {
@@ -21895,7 +21895,7 @@
       },
       {
         "title": "Dermatomyositis and autoantibody phenotypes",
-        "mnemonic": "Gottron on Knuckles, Heliotrope on Lids; Anti-TIF1-gamma = Tumor, Anti-MDA5 = Ulcer-Lung Storm, Anti-Mi-2 = Mild.",
+        "mnemonic": "Gottron on the knuckles, heliotrope on the lids.",
         "page": "1592–1595",
         "groups": [
           {
@@ -21919,7 +21919,7 @@
       },
       {
         "title": "Necrotizing, antisynthetase, and inclusion body myositis",
-        "mnemonic": "Signal Recognition = Heart, Statin Enzyme = Cancer; Jo-1 = Muscle, PL-7/12 = Lungs; Inclusion Body = Immune-Proof.",
+        "mnemonic": "Screen anti-SRP myositis for myocarditis. Screen anti-HMGCR myositis for cancer.",
         "page": "1592–1596",
         "groups": [
           {
@@ -21936,7 +21936,7 @@
       },
       {
         "title": "Endocrine, metabolic, and amyloid myopathies",
-        "mnemonic": "Hypo-Thyroid Hikes Kinase & Slows Relaxation; Hyper-Thyroid & Osteomalacia Spare It; Amyloid Feels Woody.",
+        "mnemonic": "Low thyroid raises CK. Amyloid muscle feels woody.",
         "page": "1596–1597",
         "groups": [
           {
@@ -21952,7 +21952,7 @@
       },
       {
         "title": "Steroid, alcohol, colchicine, and statin myopathies",
-        "mnemonic": "Steroids Spare Kinase (>6% Urine Creatinuria), Colchicine Clobbers Tubulin, Statins Stop at 10× Kinase.",
+        "mnemonic": "Steroid myopathy keeps CK normal. Stop a statin when CK is above 10 times normal.",
         "page": "1597–1599",
         "groups": [
           {
@@ -21976,7 +21976,7 @@
       },
       {
         "title": "Late-onset dystrophies, mitochondrial, and axial myopathies",
-        "mnemonic": "Oculopharyngeal = Old-Age Ptosis & Dysphagia; Facioscapulohumeral Spares Extraocular & Throat; Bent Spine Straightens Supine.",
+        "mnemonic": "Oculopharyngeal dystrophy starts late. A bent spine straightens lying down.",
         "page": "1599–1600",
         "groups": [
           {
@@ -21992,7 +21992,7 @@
       },
       {
         "title": "Polymyalgia rheumatica diagnosis and management",
-        "mnemonic": "PMR = Painful Morning Rigidity (>45 min), Preserved Power, Shoulders Over Hips, Prednisone 12.5–25 mg.",
+        "mnemonic": "Mornings are stiff, but true strength is preserved.",
         "page": "1600–1602",
         "groups": [
           {
@@ -22027,7 +22027,7 @@
       },
       {
         "title": "Giant cell arteritis presentation and diagnosis",
-        "mnemonic": "Jaw + Vision = Likelihood Ratio 44; Halo or 2-cm Biopsy Within 1 Week — A Negative Third Doesn't Rule Out.",
+        "mnemonic": "Jaw claudication with poor vision: a likelihood ratio of 44.",
         "page": "1603–1605",
         "groups": [
           {
@@ -22057,7 +22057,7 @@
       },
       {
         "title": "Giant cell arteritis urgent therapy and tapering",
-        "mnemonic": "Steroids First Before Biopsy: 40–60 Oral, 1,000 Intravenous for Sight — Tocilizumab Spares Yet Masks Inflammation Labs.",
+        "mnemonic": "Start steroids without delay. Tocilizumab then masks the labs.",
         "page": "1605–1606",
         "groups": [
           {
@@ -23820,7 +23820,7 @@
     "108s": [
       {
         "title": "Influenza drift and shift",
-        "mnemonic": "HA Hooks in, NA Nips out; Drift tweaks, Shift swaps.",
+        "mnemonic": "Hemagglutinin lets the virus in. Neuraminidase helps release it.",
         "page": "1733–1734",
         "groups": [
           {
@@ -23837,7 +23837,7 @@
       },
       {
         "title": "Influenza presentation and complications",
-        "mnemonic": "Same catch, steeper crash: subtle cough and flare-up, then Strep or Staph.",
+        "mnemonic": "Older adults may show only cough and temperature change.",
         "page": "1733–1734",
         "tested": [
           {
@@ -23861,7 +23861,7 @@
       },
       {
         "title": "Influenza testing and isolation",
-        "mnemonic": "Rapid antigen flops, RT-PCR tops; contagious a day early, droplets need masks.",
+        "mnemonic": "A negative rapid antigen test does not rule out influenza.",
         "page": "1733–1735",
         "groups": [
           {
@@ -23878,7 +23878,7 @@
       },
       {
         "title": "Enhanced influenza vaccines",
-        "mnemonic": "High-dose, Helper-adjuvanted, or Recombinant: enhanced shots beat standard in seniors.",
+        "mnemonic": "Enhanced vaccines beat standard dose in seniors.",
         "page": "1733, 1735",
         "groups": [
           {
@@ -23895,7 +23895,7 @@
       },
       {
         "title": "LTC influenza outbreaks",
-        "mnemonic": "Explosive yet missed: scrub hands, give antivirals, jab staff to save residents.",
+        "mnemonic": "Staff vaccination lowers resident deaths.",
         "page": "1734–1735",
         "groups": [
           {
@@ -23912,7 +23912,7 @@
       },
       {
         "title": "Influenza antivirals and PEP",
-        "mnemonic": "Drop adamantanes; Zanamivir wheezes, Oseltamivir minds kidneys, Peramivir drips, Baloxavir resists.",
+        "mnemonic": "Skip adamantanes; influenza A mostly resists them.",
         "page": "1736",
         "tested": [
           {
@@ -23936,7 +23936,7 @@
       },
       {
         "title": "Pediatric flu herd immunity",
-        "mnemonic": "Jab the schoolkid, spare the grandparent: strong observational clues, scarce randomized trials.",
+        "mnemonic": "Proof that vaccinating children protects older adults is limited.",
         "page": "1736",
         "groups": [
           {
@@ -23953,7 +23953,7 @@
       },
       {
         "title": "RSV virology and burden",
-        "mnemonic": "RSV: Reinfects for life, Sheds lightly in adults, Very labile; often precedes flu.",
+        "mnemonic": "RSV reinfects people throughout life.",
         "page": "1736–1737",
         "tested": [
           {
@@ -23977,7 +23977,7 @@
       },
       {
         "title": "RSV diagnosis and management",
-        "mnemonic": "Milder fever, more wheeze: test by RT-PCR, treat supportively, gown and glove.",
+        "mnemonic": "RSV brings less fever and more wheeze than influenza.",
         "page": "1733, 1735, 1737",
         "tested": [
           {
@@ -24023,7 +24023,7 @@
       },
       {
         "title": "Coronavirus ACE2 entry",
-        "mnemonic": "Corona's crown unlocks ACE2; shedding peaks before symptoms, so mask and shield eyes.",
+        "mnemonic": "SARS-CoV-2 sheds most at the start of infection.",
         "page": "1733, 1737–1738",
         "tested": [
           {
@@ -24047,7 +24047,7 @@
       },
       {
         "title": "COVID-19 and frailty",
-        "mnemonic": "Slower start, sneaky signs: frailty beats age, while isolation hits like smoking.",
+        "mnemonic": "Frailty predicts outcome better than age or comorbidity.",
         "page": "1733, 1738–1739",
         "groups": [
           {
@@ -24064,7 +24064,7 @@
       },
       {
         "title": "COVID diagnosis and treatment",
-        "mnemonic": "Swab RT-PCR first, skip serology; dexamethasone demands oxygen, early antivirals protect seniors.",
+        "mnemonic": "Test with nasopharyngeal RT-PCR. Dexamethasone helps only those needing oxygen or ventilation.",
         "page": "1739–1740",
         "groups": [
           {
