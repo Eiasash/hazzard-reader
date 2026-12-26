@@ -340,6 +340,11 @@
       "96",
       "full",
       "ongoing treatment or within previous 6 mo"
+    ],
+    "study-target": [
+      "27s",
+      "full",
+      "a patient of 71 one day after an operation for colon cancer"
     ]
   },
   "mcq-15ddfa8d760efc194c98842e": {
@@ -970,7 +975,7 @@
     "study-target": [
       "27s",
       "full",
-      "a history of stroke is itself a risk factor"
+      "a stroke 5 years ago raises his risk of a cardiac event"
     ]
   },
   "mcq-36b2081a17bce603a66607e3": {
@@ -2225,7 +2230,7 @@
     "study-target": [
       "27s",
       "full",
-      "hazzard defers formal cardiac workup to american"
+      "creatinine above 2 0 mg dl"
     ]
   },
   "mcq-785a4230600c05c8a0444ab0": {
@@ -2286,9 +2291,9 @@
   },
   "mcq-7b6cc300fca7b2feb736490d": {
     "study-target": [
-      "74s",
+      "27s",
       "full",
-      "pharmacologic stress imaging"
+      "so choose dobutamine echo and not a treadmill"
     ]
   },
   "mcq-7c85e40d5ccc8aaa1481c211": {
@@ -8154,7 +8159,7 @@
     "study-target": [
       "27s",
       "full",
-      "bleeding or third spacing drops preload and systolic pressure sharply"
+      "bleeding makes the pressure fall sharply"
     ]
   },
   "mcq-9f7821e2bc6a19fdd737c515": {
@@ -8413,7 +8418,7 @@
     "study-target": [
       "27s",
       "full",
-      "neurologic events such as stroke impair swallowing"
+      "a stroke makes aspiration more likely too"
     ]
   },
   "mcq-6ba1fa0672c6449eb407bfb3": {
@@ -9036,7 +9041,7 @@
     "study-target": [
       "27s",
       "full",
-      "acute fluid loading risks pulmonary congestion"
+      "much fluid fills the lungs behind the stiff ventricle"
     ]
   },
   "mcq-701477a36afb30576d212665": {
@@ -9330,7 +9335,7 @@
     "study-target": [
       "27s",
       "full",
-      "screen for alcohol dependence and audit actual use"
+      "he takes more than the file says"
     ]
   },
   "mcq-e29889e995b85eb6a36e9721": {
@@ -11009,7 +11014,7 @@
     "study-target": [
       "27s",
       "full",
-      "align goals and expectations with realistic surgical outcomes"
+      "recovery takes longer than in the young"
     ]
   },
   "mcq-59d0e70be4f74886dc33c5aa": {
@@ -11331,7 +11336,7 @@
     "study-target": [
       "27s",
       "full",
-      "posttraumatic stress disorder ptsd predisposes to emergence delirium"
+      "ptsd a wild awakening"
     ]
   },
   "mcq-ea8a079d7b5651afe99f16ee": {
@@ -13123,7 +13128,7 @@
     "study-target": [
       "27s",
       "full",
-      "stenting continuing clopidogrel can be reasonable if bleeding risk"
+      "to stop clopidogrel 5 to 7 days before or to go on with it"
     ]
   },
   "mcq-0cb5ebbfdf9b6fcfbc2a7d24": {
@@ -17563,6 +17568,55 @@
       "99s",
       "full",
       "the kidney clears part of the insulin so the dose must often be cut substantially"
+    ]
+  },
+  "mcq-c69b8e39936a3e480b518b24": {
+    "study-target": [
+      "27s",
+      "full",
+      "heart disease causes 25 to 30 of all deaths around surgery"
+    ]
+  },
+  "mcq-79233eb27b6824ea7b609f8d": {
+    "study-target": [
+      "27s",
+      "full",
+      "a woman of 92 with advanced dementia"
+    ]
+  },
+  "mcq-14024c36301bd94117cfdcb6": {
+    "study-target": [
+      "27s",
+      "full",
+      "no heparin bridge book stop 1 to 4 days before"
+    ]
+  },
+  "mcq-db66212cedd8f17c624ba1ed": {
+    "study-target": [
+      "27s",
+      "full",
+      "fewer vessels and new skin grows slowly"
+    ]
+  },
+  "mcq-18b0ad7f9e472a626caf7cbe": {
+    "study-target": [
+      "27s",
+      "full",
+      "a stiff chest and air and blood match less well"
+    ]
+  },
+  "mcq-10f0de0773043fed8129feaf": {
+    "study-target": [
+      "27s",
+      "full",
+      "a painful stiff shoulder months after heart surgery is adhesive capsulitis"
+    ]
+  },
+  "mcq-f065ded45c3214b7bc02b061": {
+    "study-target": [
+      "27s",
+      "full",
+      "weak waves a loose sphincter slow emptying a hiatal hernia"
     ]
   }
 }
