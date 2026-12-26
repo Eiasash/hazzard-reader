@@ -81,7 +81,7 @@ Low voltage and electrical alternans on the ECG suggest a pericardial effusion w
 
 ## Too many drugs on the brain: which goes first
 
-**Exam:** The **benzodiazepine** goes first, even when the patient is alert. The Beers list avoids them all: older people are more sensitive, and they bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
+**Exam:** The **benzodiazepine** goes first, even when the patient is alert (2026). The Beers list avoids them all: older people are more sensitive, and they bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
 
 The others go first only with a reason:
 
@@ -189,7 +189,7 @@ Otherwise try to stop, and warn of passing rebound acid. If he stays on it, twic
 - acute interstitial nephritis, even kidney failure
 - low magnesium and vitamin B12: check B12 in long use
 
-**Exam:** It does not worsen COPD.
+**Exam:** It does not worsen COPD (2022).
 
 Beers adds pneumonia and gastrointestinal cancer; in the book, pneumonia admissions did not rise.
 
@@ -222,7 +222,7 @@ With normal systolic function digoxin brings risk with limited or no benefit. De
 - **A lower dose** is for a patient who still needs digoxin.
 - **A beta-blocker** is for the rate in atrial fibrillation.
 
-**Exam:** consider stopping gradually. Wrong choices: a lower dose, a beta-blocker instead, or waiting for signs of toxicity.
+**Exam:** consider stopping gradually. Wrong choices: a lower dose, a beta-blocker instead, or waiting for signs of toxicity (2026).
 
 **Check the ejection fraction first.** With impaired systolic function, stopping can harm, so use caution when withdrawing **digoxin**<span class="study-source-link"> (Beers, 2023)</span>.
 
@@ -388,7 +388,7 @@ Intensifying treatment in hospital can lead to syncope and falls.
 | **Moderately ill** | **7.5% to 8%**<br>Moderate comorbidity and a life expectancy below 10 years | **Below 8.0%.**<br>At least three chronic illnesses, more than two ADL impairments, or mild to moderate cognitive impairment |
 | **Very ill** | **8% to 9%**<br>Multiple illnesses and a shorter life expectancy | **No number:** avoid hypoglycemia and symptomatic hyperglycemia<br>End-stage illness, moderate to severe cognitive impairment, or long-term care |
 
-**Exam:** with advanced dementia and full care needs, below **8.5%** ([Diabetes](?chapter=99s&focus=full)).
+**Exam:** with advanced dementia and full care needs, below **8.5%** (2022, 2025). See [Diabetes](?chapter=99s&focus=full).
 
 In most older adults, use no drug other than metformin to bring HbA1c below 7.5%<span class="study-source-link"> (AGS, 2015)</span>: tight control has no proven benefit and brings more hypoglycemia.
 
