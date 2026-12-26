@@ -293,7 +293,7 @@
           const opened=new Set(days.filter(row=>!row.d.startsWith('W')&&Date.parse(today)-Date.parse(row.d)<30*86400000)
             .flatMap(row=>Object.keys(row.r||{}).map(place=>place.split('/')[0])));
           const yieldByChapter={};
-          for(const q of m.questions)if(q.kind==='past')add(yieldByChapter,q.chapter,1);
+          for(const q of m.questions)if(q.kind==='past'&&!q.t.endsWith('-Basic'))add(yieldByChapter,q.chapter,1);
           index.highYieldNotOpened30d=entries(yieldByChapter).filter(([id,n])=>n>=10&&!opened.has(id))
             .sort((a,b)=>b[1]-a[1]).map(([id])=>window.HazzardChapterLabel?.(id)||id);
         }
