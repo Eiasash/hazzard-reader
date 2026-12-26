@@ -2,29 +2,354 @@
 
 # Constipation
 
-Constipation in older adults stems from **difficult rectal evacuation**, comorbidities, immobility, and medications. Normal aging alone is rarely the cause. Care starts with objective assessment to separate slow transit from outlet delay and catch emergencies early. Treatment pairs lifestyle measures with stepwise laxatives targeting regular, comfortable evacuation.
+Constipation in older adults is not primarily due to age: a primary cause is **difficult emptying of the rectum**, beside low fluid and fiber, immobility, other diseases and drugs. In many patients, advice on food, fluids, exercise and toilet habits is enough. Stepwise laxatives are for those at higher risk.
 
-## Definitions and epidemiology
+## Watery stool, or none for days: examine the rectum first
 
-### What constipation means and how to classify it
+Frequent passive leakage of watery stool may be **overflow** around retained stool, although it looks like diarrhea. Every patient who reports constipation, soils or is incontinent needs a **rectal examination**.
 
-Constipation is difficult or infrequent stool passage, hard stool, or incomplete evacuation. It may be primary or secondary, and patients and clinicians define it differently. Trust patient reports and use the Bristol Stool Form Scale.
+**Exam:** In dementia with a month of watery stool, not helped by loperamide, the **rectal examination** comes first, before a film or stool tests.
 
-**Types 1 and 2** mark hard stool and slow transit better than frequency. Type 1 shows hard separate lumps, and type 2 forms a lumpy sausage. Types 6 and 7 are loose stools.
+Loperamide is not for hard or infrequent stool<span class="study-source-link"> (NICE CG49)</span>.
+
+### What the finger tells
+
+- **The rectum is full.** The impacted stool may be soft, as in patients on laxatives who do not empty well.
+- **The rectum is empty.** An empty rectum does not exclude stool higher up. If you still suspect it, take a plain abdominal film.
+- **It is empty, but loose stool leaks.** Consider too high a laxative dose (lower it), a side effect of another drug, or undiagnosed bowel disease.
+- **The patient cannot report.** Much stool in the rectum or a loaded colon on the film is enough for the diagnosis.
+
+In the frail, an impaction may show as:
+
+- Anorexia, vomiting or abdominal pain
+- Delirium
+- Fever and leukocytosis, thought to come from microscopic stercoral ulcers
+- Arrhythmias or tachypnea
+
+### How to clear it
+
+Emptying the bowel can set off a vasovagal reaction, with fainting, vomiting and aspiration.
+
+**What to do first**
+
+| What you find | First | Then |
+| --- | --- | --- |
+| **Large, firm mass in the rectum** | Clear it **by hand**, with local anesthetic gel if needed. | Enema |
+| **Loaded colon with obstruction** | Daily **oil retention enemas**, such as arachis oil. No laxative by mouth yet. | Obstruction gone: tap-water enemas, as below. |
+| **Loaded colon, toilet in reach** | No obstruction: daily tap-water enemas until no more stool comes, **together with** polyethylene glycol, 0.5 to 2 L or 2 to 3 sachets a day.<br>Use it with caution if he may aspirate<span class="study-source-link"> (GoLYTELY label)</span>. | Maintenance laxative |
+| **Loaded colon, stairs to toilet** | No obstruction: slowly, with higher-dose senna plus lactulose or sorbitol. | Maintenance laxative |
+
+**The book:** A phosphate enema after clearing by hand. In renal impairment use tap water, not regular phosphate enemas.
+
+**Now:** No sodium phosphate enemas in older adults<span class="study-source-link"> (Ham's 8e, 2027)</span>.
+
+### Keep it clear
+
+After overflow he needs all of these:
+
+- regular toileting, ideally every 2 hours
+- a stool chart **and repeated rectal examination**, to adjust the laxative
+- at least 2 weeks of treatment
+- then a maintenance laxative, as for high-risk patients
+
+In one study enemas, then lactulose, stopped the leakage in 94% with full adherence. If impaction returns despite regular laxatives and suppositories, add a **weekly enema**.
+
+### Check the bladder
+
+In one case-control study of hospitalized older women, constipation raised the risk of urinary retention fourfold. Difficult voiding was not a reliable sign of it. So measure residual urine in these women, above all with a urinary infection.
+
+That study defined retention as a **postvoid residual (PVR) over 100 mL**. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>.
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1354</a>, <a href="?chapter=87#p1361">1361–1365</a>, <a href="?chapter=87#p1376">1376</a>, <a href="?chapter=87#p1378">1378–1379</a>; Ham's 8e, p. 206; NICE CG49 on faecal incontinence, 2007; GoLYTELY label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175">Asked 1x · 2020</a></p>
+
+## The belly is swollen: Ogilvie syndrome, or something else
+
+Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional colonic dilatation. Excessive sympathetic tone drives it in acutely ill or postoperative frail adults. It is most common after abdominal surgery or orthopedic procedures on the pelvis, hips or knees.
+
+Expect severe distension and failure to pass flatus or stool, though some have only mild distension. On the film the **cecum measures 10 cm or more**. Air in the rectum implies that nothing blocks the colon, but a plain film cannot always tell a blockage from Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>. Peritoneal signs mean a complication.
+
+Constipation, Parkinson disease, long-term neuroleptics and low potassium also go with sigmoid volvulus. So imaging decides. A plain film shows sigmoid volvulus in only 60% of patients: **CT** is preferred. Before you call it Ogilvie syndrome, exclude a blockage: a plain film cannot always do that<span class="study-source-link"> (ASGE, 2020)</span>.
+
+**Exam:** sudden severe pain and vomiting after a hip replacement, without peritoneal signs, was **Ogilvie syndrome**, not volvulus. The film showed a widely gassy colon, not one huge loop.
+
+**Which swollen belly is it**
+
+| Think of | What you find | First treatment |
+| --- | --- | --- |
+| **Ogilvie syndrome** | The colon is wide, above all the cecum, after surgery or in acute illness. | The steps below |
+| **Sigmoid volvulus** | One huge loop, folded like a "bent inner tube" or coffee bean, points to the upper abdomen. | Sigmoidoscopic deflation |
+| **Impaction with obstruction** | Stool in the colon or rectum.<br>Fluid levels when advanced. | Clear it (see above) |
+| **Diverticulitis** | Pain low on the left, fever, leukocytosis and rebound tenderness.<br>In the old, rebound may be weak and leukocytosis absent. | CT of the abdomen and pelvis, then medical treatment<span class="study-source-link"> (<a href="?chapter=84#p1303">Chapter 84</a>)</span>. |
+| **Stercoral perforation** | Chronic constipation, then sudden abdominal pain and peritonitis. | Prompt surgery, and treat the peritonitis |
+
+### Potassium
+
+<span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>**Low potassium** weakens the effect of acetylcholine on the gut muscle and slows the bowel. Look for it in Ogilvie syndrome and in sigmoid volvulus. Low sodium can add to an ileus, but potassium and magnesium matter most.
+
+**Exam:** with a swollen belly after a hip replacement, the common disturbance was **low potassium**. Low calcium, sodium and glucose were wrong.
+
+### Treating Ogilvie syndrome step by step
+
+For an uncomplicated case: no ischemia, peritonitis or significant pain, and a cecum not over 12 cm<span class="study-source-link"> (ASGE, 2020)</span>.
+
+1. **Rectal tube**, nothing by mouth and intravenous fluids. Stop the drugs that slow the gut, such as opioids.
+2. **Potassium and magnesium**, corrected at the start.
+3. **Neostigmine**, if the dilatation has not settled after at most 72 hours.
+4. **Endoscopic decompression**, if the dilatation persists or neostigmine is contraindicated.
+5. **Polyethylene glycol**, after the dilatation has resolved, against recurrence.
+
+Until then he takes nothing by mouth, so no laxative tablets.
+
+### Neostigmine
+
+**The book:** 1 to 2 mg intravenously or subcutaneously.
+
+**Now:** 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
+
+With partial or no response a second dose may be tried.
+
+**When neostigmine is contraindicated**
+
+| Contraindication | The patient has |
+| --- | --- |
+| **Absolute** | Mechanical obstruction of the bowel or urinary tract<br>Hypersensitivity to neostigmine |
+| **Relative** | Recent myocardial infarction<br>Acidosis<br>Asthma<br>Bradycardia<br>Peptic ulcer disease<br>Treatment with beta-blockers |
+
+**Exam:** beside electrolytes and a rectal tube, the credited drug was printed "Neostigmine (Mestinon)". Polyethylene glycol and bisacodyl, tablets or suppositories, were wrong. Mestinon is in fact oral pyridostigmine, for myasthenia gravis.
+
+### When to call the surgeon
+
+In Ogilvie syndrome refer for surgery with any of these<span class="study-source-link"> (ASGE, 2020)</span>:
+
+- ischemia, perforation or peritonitis
+- clinical deterioration
+- a cecum **over 12 cm**
+- failure of drug and endoscopic treatment
+
+> Current practice (not the book): Exam: sigmoid volvulus goes to surgery, usually partial colectomy, when deflation fails. Now: also after successful deflation, sigmoid colectomy in the same admission or soon after, if fit for surgery. <span class="study-source-link">— ASGE, 2020; WSES, 2023</span>
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1361">Hazzard pp. 1361–1362</a>, <a href="?chapter=87#p1378">1378</a>, <a href="?chapter=84#p1303">Ch. 84 p. 1303</a>, <a href="?chapter=84#p1310">1310–1311</a>; Harrison 22e, pp. 2493, 2590; ASGE guideline on acute colonic pseudo-obstruction and volvulus, 2020; WSES sigmoid volvulus consensus, 2023; Mestinon label (FDA), 2020</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4aa2c99dfcccf398fd3aa8c9,mcq-e4acb3e9acd387f3ab55774a,mcq-98debcd301b2d91929e937da,mcq-811bbe2e4f19b983c1f44c2d">Asked 4x · 2025, 2024, 2023, 2022</a></p>
+
+## He strains and does not empty
+
+Long straining and incomplete emptying suggest **rectal outlet delay**.
+
+**Why the rectum does not empty**
+
+| Think of | What is wrong | What you find |
+| --- | --- | --- |
+| **Rectal dysmotility** (the commonest) | The rectum contracts weakly.<br>One postulated cause is **less parasympathetic outflow** from the sacral cord. Another is an urge that is repeatedly suppressed, as in dementia. | The rectum is wide and slack, over 4 cm on the film.<br>The urge is dull. He may not feel the hard or soft stool inside. It stretches the rectum, the internal sphincter relaxes, and he soils. |
+| **Pelvic floor dyssynergia** | The **abdominal, rectoanal and pelvic floor muscles do not work together**.<br>It is commoner in younger women, but can affect older people too. | Straining is severe and long-standing, or he has Parkinson disease.<br>On manometry the anal pressure rises on straining, or falls by less than 20%. |
+| **Weak push** | The abdominal muscles are weak, as often in old age or after a stroke. | The pressure in the abdomen rises only a little on straining, as in Parkinson disease.<br>This can be the only fault: the anus may relax well. |
+| **Sacral cord or cauda equina** | Nerve damage, for example by lumbar stenosis, weakens the rectum. The outlet delay may be severe. | The anal reflex is absent, or the skin around the anus is numb. |
+| **Rectocele** | The back wall of the vagina bulges and probably blocks the outlet. | She helps with a finger, or presses on the back wall of the vagina. |
+| **Rectal prolapse** | Long straining can cause it. Consider surgery if it is full-thickness. | He soils. A small prolapse may show only when he strains on a toilet. |
+
+**Exam:** A man of 85 strained long at every stool, without urgency or leakage. The paper credited less parasympathetic outflow, and muscles that do not work together. A stiff rectum and fecal incontinence were wrong choices.
+
+With age alone the rectum may become stiffer and add to **urgency**, the opposite of dysmotility.
+
+![Figure 87-2: Normal pelvic floor anatomy at rest and defecation with key evacuation disorders (p. 1358)](hazzard8e_ch87_figure87-2.webp)
+
+### The examination
+
+- **Squeeze:** his squeeze around your finger tests the external sphincter.
+- **Easy entry, or gaping on gentle traction,** means a weak internal sphincter. Dose laxatives carefully, because soft stool may leak.
+- **Anal reflex:** scratch the edge of the anus gently, and the sphincter should visibly contract.
+- **Bearing down, lying on the side:** the perineum normally descends less than 4 cm.
+- **Rectocele:** look for one in every woman with constipation.
+
+### Suppositories first
+
+- **Regular treatment:** a **glycerin suppository** after breakfast, usually three times a week (the book's table: at least once).
+- **Glycerin fails:** change to bisacodyl suppositories.
+- **Stool also hard or infrequent:** add a laxative by mouth.
+- **Impacted rectum:** clear it by hand where necessary, then give a phosphate enema (limits above).
+- **High risk of impaction**, as in rectal dysmotility or neurologic disease: a suppository daily and an enema, usually once a week.
+- **Lower spinal injury:** if the rectum still does not empty, consider regular removal by hand<span class="study-source-link"> (NICE CG49, 1.7.9)</span>.
+
+### Biofeedback and exercises
+
+**Biofeedback** retrains pelvic coordination in dyssynergic defecation, with home training matching office care. In one study 80% of the patients reported improvement at 6 and 12 months, against 22% on laxatives.
+
+Soiling or a **weak but intact** sphincter is treated with exercises and biofeedback. A torn one on endoanal ultrasound may need repair.
+
+**Sphincter exercises, the whole set at least 5 times a day**
+
+- Squeeze hard for at least 5 seconds, relax for at least 10, and repeat at least 5 times.
+- Do the same at half strength, holding as long as possible.
+- Do at least 5 quick pull-ups, at least 10 times a day.
+
+**Exam trap: Biofeedback and pelvic floor exercises are not feasible in significant cognitive impairment.** Take the patient to the toilet after meals instead, when the gastrocolic reflex helps.
+
+### Which test, when
+
+- **Manometry and balloon expulsion** come first when outlet delay persists despite fiber, with or without laxatives, or when formed stool still leaks after disimpaction. They diagnose dyssynergia, which biofeedback treats better than laxatives.
+- **Defecography** is for inconclusive manometry or suspected structural disease, such as rectocele.
+- **A transit study** follows when these are normal. Normally 5 or fewer of the 24 swallowed markers are left on day 5. Slow transit never excludes an outlet problem.
+
+> Current practice (not the book): Exam: a rectal balloon is normally expelled in 1 to 5 minutes. Now: within 1 minute; longer suggests an evacuation disorder. <span class="study-source-link">— Harrison 22e, p. 313, 2025</span>
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard pp. 1357–1358</a>, <a href="?chapter=87#p1360">1360–1362</a>, <a href="?chapter=87#p1364">1364–1366</a>, <a href="?chapter=87#p1368">1368</a>, <a href="?chapter=87#p1370">1370–1371</a>, <a href="?chapter=87#p1377">1377–1378</a>, <a href="?chapter=87#p1380">1380</a>, <a href="?chapter=84#p1304">Ch. 84 p. 1304</a>; Harrison 22e, p. 313; Ham's 8e, p. 204; NICE CG49 on faecal incontinence, 2007; Rao et al., ANMS-ESNM biofeedback for anorectal disorders, 2015</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a106c2e93b7ced5d12e16004">Asked 1x · 2026</a></p>
+
+## What is slowing the bowel: go through the drugs first
+
+Go through the drug list and ask **which drug was added last**: the more drugs, the higher the risk. Blurred vision, a dry mouth or difficulty passing urine beside the constipation points to an anticholinergic.
+
+**Drugs that constipate**
+
+| The drug | What to know and do |
+| --- | --- |
+| Anticholinergic drugs | **The only drug class with Level 1 evidence**: tricyclics such as amitriptyline (Elatrol), antipsychotics, antihistamines, antiemetics and bladder drugs.<br>Avoid strongly anticholinergic antidepressants such as amitriptyline, and first-generation antihistamines such as promethazine. Avoid combining anticholinergic drugs<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
+| Quetiapine | Its metabolite norquetiapine blocks muscarinic receptors. The constipation is a risk factor for intestinal obstruction<span class="study-source-link"> (Seroquel label, 2025)</span>. |
+| Opioids | All sustained-release oral opioids carry the same risk.<br>Patches such as fentanyl carry a lower risk than oral opioids. |
+| Verapamil and nifedipine | The two calcium channel blockers that slow the gut most.<br>Verapamil also slows the pulse and lengthens the PR interval<span class="study-source-link"> (ACC/AHA, 2023)</span>. |
+| Calcium supplements | In older women 13% were constipated, against 9.1% on placebo. |
+| Aluminum antacids | They too are linked to constipation. |
+| Oral iron | More than 325 mg of iron sulfate a day hardly improves absorption and may add side effects.<br>**Intravenous iron does not constipate** and may be an alternative in chronic anemia when oral iron constipates. |
+| Potassium-binding resin | Polystyrene sulfonate (Kayexalate) can lead to fecal impaction in older inpatients. |
+| NSAIDs | They constipate, and in chronic constipation they are implicated in stercoral perforation. |
+
+**Exam:** A woman with dementia, confined to bed, is full of stool on the scan. She takes quetiapine; her TSH is high, her ferritin low and her potassium slightly high. The drug change that helps is to **taper quetiapine**.
+
+Less levothyroxine was a wrong choice: hypothyroidism itself constipates. Kayexalate and oral iron would constipate her more.
+
+### Diseases behind it
+
+- **Parkinson disease:** 59% were constipated in one clinic, against 21% of controls of the same age. It can come 10 to 20 years before the motor signs.
+- **Diabetes:** autonomic neuropathy and acute high glucose slow the colon and blunt the gastrocolic reflex. A third of constipated diabetic patients have no neuropathic symptoms, so look for other causes too, such as drugs.
+- **Spinal cord disease, stroke and dementia.** In dementia the patient may ignore the urge.
+- **Immobility, dialysis and hypothyroidism.**
+- **High calcium:** he may also be thirsty. If a repeat test confirms it, measure <a href="?chapter=97s&amp;focus=full">parathyroid hormone (PTH)</a> next.
+- **Low potassium:** see the swollen belly, above.
+- **A blockage,** such as a tumor or a rectocele.
+
+### Coffee and tube feeding
+
+**Black coffee** stimulates the rectosigmoid within 4 minutes in young healthy volunteers. In older people the effect of caffeine on constipation is not documented.
+
+**In Israel**, the Ministry of Health advises older adults not to overdo caffeine, but the exam credits coffee with moving the colon.
+
+**Tube feeding:** constipation is a recognized complication, and constipation exceeded diarrhea in a home enteral nutrition cohort. Weight loss, aspiration pneumonia and death <a href="?chapter=30s&amp;focus=full">are also reported</a>.
+
+**Exam:** A question asked which of constipation, death, pneumonia and weight loss is not a complication of tube feeding. Every answer was accepted: all of them are complications.
+
+### Metoclopramide in diabetes
+
+When a slow gut leads to bacterial overgrowth and explosive diarrhea, consider erythromycin and a motility drug such as metoclopramide. Because of tardive dyskinesia, a 2-week holiday or a lower dose is encouraged whenever possible.
+
+> Current practice (not the book): Exam: avoid continuous metoclopramide for longer than 12 weeks. Now: avoid it in older adults except for gastroparesis, and there too not beyond 12 weeks except in rare cases; in Israel the limit for other uses is usually 5 days. <span class="study-source-link">— AGS Beers Criteria, 2023; Ministry of Health, Pramin label, 2024</span>
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1358">Hazzard pp. 1358–1361</a>, <a href="?chapter=87#p1370">1370</a>, <a href="?chapter=46#p692">Ch. 46 p. 692</a>, <a href="?chapter=68#p1064">Ch. 68 p. 1064</a>, <a href="?chapter=97#p1537">Ch. 97 pp. 1537–1538</a>; Harrison 22e, p. 2383; AGS Beers Criteria, 2023; ACC/AHA atrial fibrillation guideline, 2023; Seroquel label (FDA), 2025; Pramin label (Israel), 2024; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/digestive-issues/">Ministry of Health, constipation in older adults, 2023</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-da57058ee45d9336a52750e4,mcq-c35e64bb9f1ba0dc91fc878d,mcq-57e9758f76f4b86d937420c0">Asked 3x · 2025, 2024</a></p>
+
+## Which laxative: how it works, what it harms, how good the evidence is
+
+In adults, **polyethylene glycol has Level 1 evidence**. Lactulose and psyllium are Level 2. For senna, bisacodyl, magnesium hydroxide and stool softeners the published evidence is poor. Ham's gives Grade A to senna and bisacodyl too (closed part below).
+
+**Exam:** polyethylene glycol was credited with the highest quality of evidence, over psyllium, lactulose and bisacodyl.
+
+Treatment still starts with the cheaper laxatives.
+
+**The laxatives one by one**
+
+| The laxative | How it works, dose and onset | Typical harm |
+|---|---|---|
+| **Psyllium** | Adds bulk; the only fiber supplement that appears effective<span class="study-source-link"> (AGA/ACG, 2023)</span>.<br>1 teaspoon up to 3 times a day, at least 2 hours apart from other drugs<span class="study-source-link"> (Metamucil label)</span>. | Bloating and gas.<br>Impaction if he drinks little. |
+| **Other bulk fibers** | Calcium polycarbophil: 2 to 4 tablets once a day.<br>Methylcellulose: 1 teaspoon up to 3 times a day, with less bloating. | Bran tablets may reduce the absorption of iron and calcium.<br>Impaction with any bulk laxative if he drinks little. |
+| **Lactulose or sorbitol** | Lactulose is a sugar (disaccharide) that is not absorbed. Colonic bacteria ferment it, and the products draw water.<br>Sorbitol is equally effective and cheaper.<br>15 to 30 mL once or twice a day, acting in 24 to 48 hours. | Sweet taste, gas, cramps that pass. |
+| **Polyethylene glycol** | Osmotic, not a fiber: it draws water into the bowel. | Leakage, because it is potent. |
+| **Senna** | Stimulates the nerve plexus of the bowel wall (myenteric plexus).<br>At bedtime, acting in 8 to 12 hours. | **Melanosis coli**, cramps. |
+| **Bisacodyl** | A stimulant activated by brush border enzymes, not through cholecystokinin. Bacteria activate its relative, sodium picosulfate.<br>The tablet acts overnight, in 6 to 12 hours<span class="study-source-link"> (Dulcolax label)</span>. | Cramps, leakage.<br>Rectal burning with daily suppositories. |
+| **Glycerin suppository** | Stimulates the rectum locally, in 5 to 45 minutes. | Rectal irritation. |
+| **Magnesium hydroxide** | Milk of magnesia draws water into the bowel and stimulates **cholecystokinin**. | Magnesium can rise even with a normal creatinine: monitor it.<br>**Long-term use is contraindicated in chronic kidney disease.** |
+| **Mineral oil by mouth** | Paraffin oil lubricates the stool.<br>Avoid it in older adults<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>; stop it if he takes it. | **Lipoid pneumonia** when aspirated, malabsorption of fat-soluble vitamins, leakage. |
+| **Docusate** | Little or no laxative effect, even at 300 mg/day. | Discourage it: impaction may follow. |
+| **Phosphate enema** | Fleet, the ready 118 mL “saline” enema.<br>Never more than one in 24 hours<span class="study-source-link"> (Fleet label)</span>. | **Raises phosphate**: no regular use in renal impairment.<br>Repeated use damages the rectal mucosa. |
+| **Tap-water enema** | 500 mL. The safest for regular use. | Mechanical trauma. |
+
+The book gives bisacodyl 5 to 10 mg by mouth up to 3 times a week. The guideline gives bisacodyl or picosulfate daily for 4 weeks or less, or as rescue<span class="study-source-link"> (AGA/ACG, 2023)</span>.
+
+Do not give an older patient phenolphthalein, castor oil, soapsuds enemas or magnesium citrate, which can promote pseudo-obstruction.
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard pp. 1372–1377</a>; Ham's 8e, p. 205; AGA/ACG chronic idiopathic constipation guideline, 2023; AGS Beers Criteria, 2023; Metamucil label (FDA), 2026; Dulcolax label (FDA), 2026; Fleet label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a7ce378a3066d828eaecb394,mcq-0b0784b75b4373eb612a632d,mcq-0b3a1e91eb40ee076419243b,mcq-9ae66d685bd288df1e1dae42">Asked 4x · 2024, 2023, 2021</a></p>
+
+## The plan for this patient
+
+The goal is a **comfortable stool at least 3 times a week**, not every day. Encourage a patient with no or mild symptoms to stop his regular laxatives.
+
+Repeated purging leaves no stool to fill the rectum, so the urge disappears. That is no reason for more laxative.
+
+**Before the tablets, and beside them**
+
+- **Restore the fluids** first if he drinks less to control urine leakage, because that itself can constipate.
+- **Raise fiber slowly**, from 3 to 4 g to 20 to 35 g a day, and only if he drinks enough. In constipated adults aged 18 to 50, drinking 1.5 to 2 L a day made the extra fiber work better. The frail often cannot drink that much.
+- **Prunes, whole grains, and fruit and vegetables with their skin** soften the stool. In one trial, from age 60, so did a daily kiwi. Milk products, white bread, white rice and chocolate bind.
+- **Unhurried toilet time after breakfast** uses the gastrocolic reflex. He should not put off the urge. A footstool helps if he strains.
+- **Let him use the toilet itself**, directly or on a shower chair, rather than a bedside commode. If he cannot hold his trunk, the chair needs back and arm support, and a footstool if his feet hang. Avoid the bedpan.
+
+**Which laxative first, and the next step**
+
+| The patient | Start with | If that is not enough |
+|---|---|---|
+| **Walks and drinks well** | Psyllium 1 to 3 times a day. | Add senna 1 to 3 tablets at bedtime, then lactulose or sorbitol 15 mL a day. |
+| **Drinks little or tolerates no fiber** | Senna 1 to 2 tablets at bedtime. | Add lactulose or sorbitol 15 mL a day. |
+| **High risk of impaction** | He is bedridden, has neurologic disease or had an impaction.<br>Bedtime senna 2 to 3 tablets **plus** lactulose or sorbitol 30 mL a day, raised as needed. | Polyethylene glycol, half to 2 sachets a day. |
+| **Weak anal sphincter** | Senna alone may be enough. | Stool that gets too soft may leak. |
+
+Clear an impacted rectum first. If he strains and soft stool does not come out, begin with a suppository (both above).
+
+**How to adjust**
+
+- Stool still hard on senna: add lactulose or sorbitol.
+- Stool too rare: raise the senna.
+- Goal reached but cramps: lower the senna.
+- Cramps on the first day of lactulose: wait, it needs 24 to 48 hours.
+
+> Current practice (not the book): Exam: for regular use, polyethylene glycol only in high-risk people whose constipation resists milder, cheaper laxatives. Now: strongly recommended in adults with chronic constipation, and it can come earlier, after or together with fiber. <span class="study-source-link">— AGA/ACG, 2023</span>
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1360">Hazzard pp. 1360</a>, <a href="?chapter=87#p1366">1366</a>, <a href="?chapter=87#p1369">1369–1372</a>, <a href="?chapter=87#p1376">1376</a>, <a href="?chapter=87#p1378">1378–1380</a>; AGA/ACG chronic idiopathic constipation guideline, 2023; lactulose label (FDA), 2025</p>
+
+## Constipation from an opioid, and the newer drugs
+
+Suspect the opioid when constipation is **new or worse after an opioid was started or its dose raised**. Two signs, such as hard stools and straining, on more than 25% of occasions are enough. Rare stools are only one of the possible signs, so he may still go every day<span class="study-source-link"> (Rome V, 2026)</span>.
+
+Recurrent belly pain that worsens as the opioid dose rises, with no other explanation, suggests **narcotic bowel syndrome**<span class="study-source-link"> (Rome V, 2026)</span>. Constipation is not among its criteria.
+
+Diet and laxatives come first, with a suppository where needed. If they fail, a drug that blocks the opioid receptors of the gut is added.
+
+> Current practice (not the book): Exam: for opioid constipation that resists laxatives, naldemedine, naloxegol, alvimopan or methylnaltrexone; now: naldemedine or naloxegol, then methylnaltrexone; alvimopan is for ileus after abdominal surgery. <span class="study-source-link">— AGA, 2019; Harrison 22e, p. 98, 2025</span>
+
+**The newer drugs**
+
+| The drug | How it works | What to watch |
+| --- | --- | --- |
+| Naloxegol | Blocks gut opioid receptors | Creatinine clearance below 60 mL/min: start with 12.5 mg once daily.<br>**Never with clarithromycin** or another strong CYP3A4 inhibitor: risk of opioid withdrawal<span class="study-source-link"> (Movantik label, 2026)</span>. |
+| Methylnaltrexone | Blocks gut opioid receptors | Creatinine clearance below 60 mL/min: tablets, 150 mg once daily<span class="study-source-link"> (Relistor label, 2024)</span>. |
+| Lubiprostone | Opens type-2 chloride channels | 24 micrograms twice daily.<br>Nausea and diarrhea.<br>**Chest tightness** within 30 to 60 minutes of the first dose, which may recur with the next<span class="study-source-link"> (Amitiza label, 2026)</span>. |
+| Linaclotide and plecanatide | Activate guanylate cyclase C | Diarrhea.<br>Plecanatide: 3 mg by mouth once daily<span class="study-source-link"> (Trulance label, §2.1)</span>.<br>Linaclotide lacks trials in older people. |
+| Prucalopride | Stimulates 5-HT4 receptors | **Stop at once if mood or behavior changes.**<br>Creatinine clearance below 30 mL/min: 1 mg once daily<span class="study-source-link"> (Motegrity label, 2025)</span>. |
+| Tenapanor | Blocks the sodium-hydrogen exchanger NHE3 | Its effect in older people is unknown. |
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1358">Hazzard pp. 1358</a>, <a href="?chapter=87#p1375">1375</a>, <a href="?chapter=87#p1377">1377–1378</a>; Harrison 22e, p. 98; AGA opioid-induced constipation guideline, 2019; Rome Foundation, Rome V criteria, 2026; Movantik label (FDA), 2026; Relistor label (FDA), 2024; Amitiza label (FDA), 2026; Trulance label (FDA), 2024; Motegrity label (FDA), 2025</p>
+
+## What to ask, and when to test further
+
+### What to ask
+
+Ask about straining, hard stool and incomplete emptying, not only how often he goes. **More than half** of older people at home who complain go every day. Two or fewer stools a week tend to mean slow transit.
+
+Generally believe him, but people who complain often underestimate how often they go. So a **stool chart for a week** may help: it records how often he goes, the form of the stool and the symptoms.
+
+Bristol types 1 and 2, hard or lumpy stool, may show slow transit better than frequency.
 
 ![Figure 87-1: Bristol Stool Form Scale linking stool form to intestinal transit time (p. 1354)](hazzard8e_ch87_figure87-1.webp)
 
-**How to read the Bristol Stool Form Scale**
-
-- **What it is for:** a picture scale that lets the patient name the stool form; form tracks how fast stool moves through the colon (Lewis and Heaton, Scandinavian Journal of Gastroenterology 1997).
-- **The 7 types:** type 1 separate hard lumps; 2 lumpy sausage; 3 sausage with cracks; 4 smooth soft sausage or snake; 5 soft blobs with clear edges; 6 fluffy, mushy pieces; 7 watery, no solid pieces.
-- **What the types mean:** types 1–2 mean slow transit and count as hard stools in the Rome IV constipation criteria (Table 87-1); 3–4 are normal; 6–7 mean fast transit (diarrhoea).
-- **Exam trap:** watery stool in a constipated older adult can be overflow around a fecal impaction, not diarrhoea; check the rectum before treating it as diarrhoea.
-- **Memory hook:** **1** is a **pebble**, **4** is the **perfect snake**, **7** is a **puddle**: the higher the number, the faster the transit.
-
-### Diagnostic criteria and subtypes
-
-Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and Level 3 (poor). Hazzard's table requires two or more features on over 25% of occasions for at least 12 weeks in 12 months. Criteria for irritable bowel syndrome (IBS) must not be met, and loose stools are rarely present without laxatives. The features are:
+**The criteria: two or more, on over 25% of occasions**
 
 - Two or fewer stools weekly
 - Straining
@@ -33,502 +358,88 @@ Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and
 - Sensation of blockage
 - Manual maneuvers
 
+It must not be irritable bowel syndrome (IBS), and loose stools are rare without laxatives.
+
 > Current practice (not the book): Exam: symptoms for at least 12 weeks in the last 12 months. Now: symptoms in the last 3 months that began at least 6 months before diagnosis. <span class="study-source-link">— Rome Foundation, Rome V criteria, 2026</span>
 
-**Clinical constipation** captures noncommunicative patients. It means a large hard or soft rectal fecal mass on exam, or colonic loading on radiograph.
+**IBS with constipation needs pain** at least 1 day a week for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome V criteria, 2026</span>), with two or more of these: a link to defecation, rarer stools, harder stools.
 
-Constipation-predominant irritable bowel syndrome (IBS-C) requires recurrent abdominal pain at least 1 day weekly for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome Foundation, Rome V criteria, 2026</span>). The pain comes with two or more of these: a link to defecation, a change in stool frequency, or a change in stool form. It also needs over 25% Bristol types 1–2 and under 25% types 6–7. In older adults, IBS-C is a diagnosis of exclusion needing a many-year history.
+Over 25% of stools are types 1 and 2, under 25% types 6 and 7. In older people, diagnose it only by exclusion and after many years of symptoms.
 
-### Epidemiology and screening triggers
+### The film
 
-Primary care visits and daily laxative use rise sharply after age 60. In one community study of adults aged 65 and older, self-reported prevalence was 26% in women and 16% in men. In those aged 84 and older, it was 34% in women and 26% in men.
+Take a plain film when:
 
-After age 80 the gap between women and men tends to even out. In long-term care, 50% to 74% of residents take daily laxatives.
+- the rectum is empty but you suspect constipation
+- you suspect a fecal impaction
+- leakage persists after rectal clearing
+- complaints persist despite more laxatives
+- the belly is distended or painful (always)
 
-**Constipation screening recommendations in older and high-risk adults**
+For volvulus CT is preferred, because a film can miss it<span class="study-source-link"> (ASGE, 2020)</span>.
 
-| Screening group | Recommended action | Evidence |
+**What the film shows**
+
+| On the film | It means | What to do |
 | --- | --- | --- |
-| Adults aged 65 years and older | Ask routinely about bowel habits | Level 2 |
-| Eighth decade onward | Screen regularly for constipation | Level 2 |
-| Parkinson disease or diabetes | Assess regularly for constipation | Level 2 |
-| Nursing-home residents | Objective review every 1–3 months | Level 2–3 |
-| Cognitive or speech impairment | Target for objective assessment | Level 3 |
-| Daily laxative users | Review need and evacuation ease | Level 3 |
-
-### What to ask about
-
-**Weekly stool frequency does not change with normal aging.** Only 1% to 7% of community adults pass two or fewer stools weekly. That few is below normal and tends to signify slow-transit constipation. Among community-dwelling older adults reporting constipation, over half go daily and under 10% pass two or fewer stools weekly.
-
-Asking only about frequency misses most cases because difficult evacuation dominates complaints. Always ask directly about straining, stool consistency, and rectal outlet delay. Review daily laxative users objectively.
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard p. 1353–1355</a>, <a href="?chapter=87#p1363">p. 1363</a>, <a href="?chapter=87#p1380">p. 1380</a>; <a href="?chapter=87#book-figure-87-1">Figure 87-1</a>; <a href="?chapter=87#book-table-87-1">Table 87-1</a>; <a href="?chapter=87#book-table-87-2">Table 87-2</a></p>
-
-## Colonic and anorectal pathophysiology
-
-### Colonic transit and age-related gut changes
-
-Constipation in older adults is **not primarily due to aging**. Comorbidity, immobility, diet, and medications dominate. Normal total gut transit takes under 72 hours. The postprandial gastrocolic reflex stays intact in healthy aging.
-
-In constipated older adults, transit slows to 4 to 9 days. It reaches 6 to over 14 days in bedridden patients. Slow transit dries stool below its normal 75% water content, shrinking bulk and intraluminal pressure.
-
-### Age-related cellular and neural changes
-
-Age-related changes include fewer enteric **acetylcholine** and nitric-oxide neurons. Left-colonic collagen deposition increases, and circular-muscle inhibitory junction potentials shrink earlier in women. After age 60, plasma beta-endorphin is higher and binds more to opiate receptors in the gut wall. This relaxes colonic tone and slows motility.
-
-Beta-endorphin binding also blunts the gastrocolic reflex. Aging reduces colonic crypts and nongoblet secretory cells, lowering epithelial fluid secretion. In constipated older adults, sigmoid motor responses to intraluminal bisacodyl are blunted. Myenteric neuron loss occurs independently of melanosis coli, and constipation associates with nonulcer dyspepsia.
-
-![Table 87-4: Pathophysiological mechanisms for constipation in older adults (p. 1356)](hazzard8e_ch87_table87-4_p1356.webp)
-
-### Normal defecation versus anorectal disorders
-
-Rectal filling relaxes the smooth-muscle **internal anal sphincter (IAS)**. It also reflexly contracts the skeletal external anal sphincter (EAS) and pelvic floor, which the pudendal nerve supplies. At voluntary evacuation the external sphincter and puborectalis relax. The anorectal angle opens while the diaphragm, abdominal wall, and rectum contract.
-
-![Figure 87-2: Normal pelvic floor anatomy at rest and defecation with key evacuation disorders (p. 1358)](hazzard8e_ch87_figure87-2.webp)
-
-With normal aging, internal sphincter tone tends to fall, particularly from the eighth decade. External sphincter strength also declines, especially in women. Prolonged straining may compress the pudendal nerve.
-
-Rectal motility and compliance also decline in the oldest age groups. Yet **rectal sensation does not change with normal aging**. Still, in simulated defecation, 37% of non-constipated older adults cannot push out a small solid sphere.
-
-**Anorectal motility disorders: mechanisms and clinical features**
-
-| Condition | Mechanism | Clinical picture |
-| --- | --- | --- |
-| Rectal dysmotility | Low motility, high compliance, blunted urge | Straining, unnoticed retention, soiling once distension relaxes the IAS |
-| Pelvic floor dyssynergia | Paradoxical squeeze (<20% relaxation) | Long-standing outlet delay, Parkinson disease |
-| Fecal incontinence | Weak sphincters, low rectal capacity | Urgency or loose-stool leakage |
-
-### Recognizing evacuation disorders
-
-**Rectal dysmotility** is the commonest older-adult anorectal dysfunction. In one study, rectal contractions could be elicited in only 14% of older people with prior rectal impaction. Low motility, high compliance, and blunted sensation let stool accumulate until distension causes soiling.
-
-Causes include diminished sacral parasympathetic outflow from cord ischemia or spinal stenosis. Habitual urge suppression and weak abdominal muscles also contribute. Other outlet-delay factors include rectal dyschezia, sacral cord dysfunction, and pelvic floor descent.
-
-Pelvic floor dyssynergia, though commoner in younger women, can also cause outlet delay. Pelvic floor dyssynergia shows paradoxical anal-canal pressure increases on manometry and these features:
-
-- Paradoxical pelvic-floor contraction
-- Discoordinated abdominal-rectoanal push
-- Rectal hyposensitivity
-- Slow colonic transit
-
-Confirm the diagnosis with a targeted physical examination. For refractory cases, order anorectal manometry and a balloon expulsion test.
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356–1358</a>, <a href="?chapter=87#p1364">p. 1364–1365</a>; <a href="?chapter=84#p1301">Ch. 84 p. 1301</a>, <a href="?chapter=84#p1304">p. 1304</a>; <a href="?chapter=87#book-table-87-4">Table 87-4</a>; <a href="?chapter=87#book-figure-87-2">Figure 87-2</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894">Asked 3x · 2026, 2024</a></p>
-
-## Risk factors
-
-### Evidence levels, immobility, and medications
-
-Most risk factors carry one of three evidence levels, shown in the table. Reduced mobility is the strongest independent correlate of heavy nursing-home laxative use. Transit takes 3 days in ambulant older adults versus 3 weeks in bedridden patients. Because nursing-home residents average 6 to 9 daily prescriptions, review every medication first.
-
-**Constipation risk factors ranked by evidence level**
-
-| Evidence level | Key risk factors |
-| --- | --- |
-| **Level 1** | Anticholinergic drugs, Parkinson disease, diabetes mellitus, spinal cord injury or disease |
-| Level 2 | Polypharmacy (≥5 drugs), opiates, calcium channel antagonists, calcium supplements, nonsteroidal anti-inflammatory drugs (NSAIDs), immobility, institutionalization, dementia, autonomic neuropathy, dehydration |
-| Level 3 | Iron, stroke, depression, low fiber, renal dialysis, poor toilet access |
-| No level given | Hypothyroidism, hypercalcemia, hypokalemia, uremia, mechanical obstruction (tumor, rectocele), lack of privacy or comfort |
-
-**Medications causing constipation: culprits, effects, and management**
-
-| Medication class | Key culprits and effects | Management approach |
-| --- | --- | --- |
-| Anticholinergics (Level 1) | Tricyclics, quetiapine, antihistamines, antiemetics, detrusor drugs. | Taper the culprit drug. Sedatives without anticholinergic action did not constipate. |
-| Opioids (Level 2) | Oral sustained-release agents (> fentanyl patch) | Co-prescribe laxatives and treat pain |
-| Calcium channel antagonists | Verapamil and nifedipine slow the rectosigmoid | Switch antihypertensive when feasible |
-| Oral iron (Level 3) | Iron sulfate >325 mg/day may add gastrointestinal toxicity | Use lowest dose or intravenous iron |
-| Calcium and antacids | Calcium supplements caused constipation in 13% versus 9.1% on placebo. Aluminum antacids are also linked to it | Review indication and bowel regimen |
-| NSAIDs | Prostaglandin blockade and stercoral perforation | Review need; stop if constipation, straining or bleeding |
-| Potassium-binding resins | Resins given to avoid hyperkalemia cause fecal impaction | Watch for impaction in inpatients and dialysis patients |
-
-### Anticholinergics, opioids, and iron
-
-**Anticholinergic drugs** are the only Level 1 constipating medication class. Avoid strongly anticholinergic drugs in older adults<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>; chronic neuroleptics can also cause megacolon. Quetiapine generates norquetiapine with strong antimuscarinic activity linked to intestinal obstruction.
-
-In a 6-month study of nursing-home residents with persistent nonmalignant pain, chronic opioid users had no excess constipation, and their function and social engagement improved. Diet and laxative or suppository co-prescription managed their constipation.
-
-Oral iron salts constipate in proportion to absorbed elemental iron. Slow-release forms have less impact on the large bowel only because they carry iron past the proximal duodenum where absorption is poorer. Intravenous (IV) iron avoids constipation entirely.
-
-### Diet, fluids, and black coffee
-
-Low intake of calories, fruit, vegetables, and fiber predisposes to constipation. Older Europeans eating a Mediterranean diet showed only 4.4% prevalence. Malnutrition and constipation reinforce each other, and constipation exceeded diarrhea in a home enteral nutrition cohort.
-
-Dehydration slows transit. Common causes include blunted thirst, poor drink access, and voluntary fluid restriction for urinary incontinence.
-
-**Black coffee** stimulates rectosigmoid motility within 4 minutes in young healthy adults, unlike hot water. Its effect in frail older adults remains undocumented. Caffeinated coffee stimulated the colon 23% more than decaffeinated coffee (Rao et al.; not in Hazzard). Alcohol looked protective in Japanese men, whereas chocolate, white bread, and bananas seem stool-hardening.
-
-### Neurologic disorders
-
-**Parkinson disease** leaves 59% of clinic patients constipated, versus 21% of controls. Loss of dopaminergic neurons in the myenteric plexus prolongs colorectal transit. Pelvic dyssynergia affects 60% of patients. Their abdominal pressure also rises only a little on straining. Constipation can become prominent 10 to 20 years before motor symptoms. In a 24-year study, men with less than one bowel movement a day had a threefold risk of later Parkinson disease. Botulinum toxin injected into the puborectalis muscle improves emptying, and is repeated every 3 months. Psyllium increases stool frequency but does not change transit time.
-
-Dementia causes urge suppression and rectal dysmotility. Non-Alzheimer dementias (Parkinson, Lewy body, vascular) show more autonomic constipation than Alzheimer disease. Constipation affects 60% of stroke rehabilitation patients.
-
-Spinal cord injury causes acquired megacolon in over half of cases. Degenerative lumbar stenosis can damage the cauda equina and cause severe rectal outlet delay. In one study of younger people with cauda equina syndromes, each defecation emptied 27% of the rectosigmoid, versus 81% in healthy controls. Depression elevates subjective constipation complaints.
-
-### Diabetes, metabolic disorders, and structural causes
-
-In one study, 56% of outpatients with type 2 diabetes reported constipation versus 30% of controls, and one-third of constipated diabetic patients lack neuropathic symptoms. Acute hyperglycemia blunts the gastrocolic reflex. In immobile older people with diabetes, colonic transit is extremely long, at 200 ± 144 hours. Acarbose can shorten it significantly in long-term care residents. Glycemic control may matter, and a 2-week holiday from **metoclopramide** or a lower dose is encouraged where possible to curb tardive dyskinesia.
-
-> Current practice (not the book): Exam: avoid continuous metoclopramide for longer than 12 weeks. Now: avoid it in older adults except for gastroparesis; in Israel the limit for other uses is usually 5 days. <span class="study-source-link">— AGS Beers Criteria, 2023; Ministry of Health, Pramin label, 2024</span>
-
-**Hypokalemia** blunts neuronal acetylcholine stimulation of smooth muscle. Exclude hypokalemia in pseudo-obstruction or volvulus. Hypercalcemia slows neural conduction, myxedema causes gut-wall edema, and 63% of hemodialysis patients reported constipation in one survey. Posterior vaginal wall prolapse (rectocele), not anterior prolapse, raises outlet-delay risk, presumably by mechanical obstruction.
-
-In one study, fewer than three bowel movements a week went with a more than twofold risk of colon cancer. Yet constipation alone does not warrant colonoscopy.
-
-**Exam trap:** In a bedbound patient with fecal loading, think of the antipsychotic first, even when thyroid-stimulating hormone (TSH) is high or ferritin is low. Taper **quetiapine** first. Avoid adding oral iron, giving a potassium-binding resin, or cutting levothyroxine.
-
-```chart
-type: bar
-title: Constipation prevalence across clinical groups (%)
-Mediterranean diet (age 50+) | 4.4% | p. 1359
-Controls without neurologic disease | 21% | p. 1360
-Type 2 diabetes outpatients | 56% | p. 1360
-Parkinson disease clinic | 59% | p. 1360
-Stroke rehabilitation patients | 60% | p. 1360
-Hemodialysis patients | 63% | p. 1361
-```
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998; Rome IV (2016) and Rome V chronic constipation criteria; AGS Beers Criteria, 2023; Israeli Pramin label, 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c35e64bb9f1ba0dc91fc878d,mcq-da57058ee45d9336a52750e4,mcq-e4acb3e9acd387f3ab55774a">Asked 3x · 2025, 2024, 2023</a></p>
-
-## Complications and acute colonic emergencies
-
-### Chronic complications
-
-Complications of chronic constipation span three evidence levels. Overflow incontinence and impaction carry the strongest evidence, while urinary and colonic harms follow closely.
-
-**Constipation complications ranked by evidence level**
-
-| Evidence level | Complications |
-| --- | --- |
-| **Level 1** | Fecal incontinence, fecal impaction |
-| Level 2 | Urinary retention, volvulus, megacolon, diverticular disease |
-| Level 3 | Stercoral perforation, rectal prolapse, reduced quality of life, dementia agitation |
-
-**Overflow fecal incontinence** is passive watery leakage around retained stool. In one study it was behind 52% of long-standing fecal incontinence in frail nursing home residents. Only 4% of residents with such incontinence had been referred for further assessment. In a large nursing home study, 38% of older people who complained of constipation reported soiled undergarments. Patients and caregivers sometimes mistake this passive watery leakage for diarrhea rather than constipation.
-
-Clear the rectum with enemas, then give lactulose. With full adherence, incontinence resolved completely in 94%. Maintain 2-hourly toileting, bowel charts, and at least 2 weeks of therapy. In another study, daily lactulose and suppositories plus weekly enemas resolved overflow only when complete rectal emptying was sustained over 2 months. Fecal impaction caused 27% of acute United Kingdom (UK) geriatric admissions in one survey.
-
-Impaction evacuation risks vasovagal syncope. Frail patients with fecal impaction often show these atypical features:
-
-- Anorexia or vomiting
-- Delirium
-- Fever and leukocytosis, thought to come from microscopic stercoral ulcers
-- Arrhythmias or tachypnea
-
-### Urinary retention, prolapse, and quality of life
-
-In one case-control study of hospitalized older women, constipation raised the risk of urinary retention fourfold. Difficult voiding was not a reliable sign of it. That study defined retention as a **postvoid residual (PVR) over 100 mL**. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>. In a cohort (mean age 72), 4 months of constipation treatment cut mean residual from 85 mL to 30 mL. Case reports describe bilateral hydronephrosis resolving after disimpaction.
-
-Prolonged straining can cause rectal prolapse; consider surgery for full-thickness prolapse. Left-sided diverticulosis affects 30% to 60% of adults over age 60. In one study of acute diverticulitis, 74% had slow transit and 59% had small-intestinal bacterial overgrowth (SIBO). Constipation has also been linked to physical aggression in dementia.
-
-Constipation is independently associated with low morale on the Philadelphia Geriatric Morale Scale and with low Short Form-36 (SF-36) scores. Scores on the Patient Assessment of Constipation Quality of Life questionnaire also track with abdominal pain and constipation severity.
-
-### Acute colonic emergencies
-
-Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional colonic dilatation. Excessive sympathetic tone drives it in acutely ill or postoperative frail adults. It is most common after abdominal surgery or orthopedic procedures on the pelvis, hips or knees. In-hospital mortality approaches 30%, mainly from the underlying illness; perforation occurred in 3% in one series.
-
-Expect severe distension and failure to pass flatus or stool, though some have only mild distension. Look for **cecal diameter ≥10 cm** with rectal air. By comparison, mechanical megacolon reaches ≥12 cm and chronic megacolon exceeds 6.5 cm.
-
-<span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>Rectal gas suggests **pseudo-obstruction**. It cannot exclude a mechanical blockage. Use imaging, usually CT, to check for a blockage. Correct **potassium** and magnesium early.
-
-**Easily confused: pseudo-obstruction, fecal impaction or sigmoid volvulus**
-
-| Deciding feature | Pseudo-obstruction | Fecal impaction | Sigmoid volvulus |
-| --- | --- | --- | --- |
-| **Typical patient** | After surgery or in acute illness | Frail and constipated | Constipated, with Parkinson disease or long-term neuroleptics |
-| **What blocks the colon** | Nothing, excess sympathetic tone stops it | Impacted stool | The twisted sigmoid |
-| **X-ray** | Cecum 10 cm or more, air in the rectum | Stool in the colon or rectum | "Bent inner tube" |
-| **Low potassium** | Look for it and correct it, with magnesium | Slows the gut | Look for it |
-| **First treatment** | Uncomplicated cases: nothing by mouth, flatus tube and electrolyte replacement. Reserve neostigmine for persistent dilatation if safe. | Manual disimpaction first for firm rectal impaction (followed by phosphate enema); daily oil retention enemas if obstructing colonic impaction, or tap-water enemas then PEG if unobstructed | Sigmoidoscopic deflation, colectomy if it fails |
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1361">Hazzard pp. 1361–1362</a>, <a href="?chapter=87#p1378">p. 1378</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310</a>; Harrison 22e, p. 2493</p>
-
-### Treating Ogilvie syndrome and ischemic emergencies
-
-Treat Ogilvie syndrome in stages, starting with conservative decompression. First-line supportive care includes these steps:
-
-- Nothing by mouth (NPO) and intravenous fluids
-- **Rectal flatus tube** and nasogastric decompression
-- Opioid cessation
-- Potassium and magnesium repletion
-
-Second, give neostigmine (1–2 mg intravenously or subcutaneously) after excluding mechanical obstruction. Check for these relative contraindications:
-
-- Recent myocardial infarction
-- Acidosis or asthma
-- Bradycardia or beta-blockers
-- Active peptic ulcer
-
-Move to neostigmine after at most 72 hours of failed conservative care, and give 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>. If the cecum exceeds 12 cm or the patient deteriorates, seek urgent surgical assessment. A large diameter alone does not mandate surgery. Ischemia, peritonitis or perforation requires urgent surgical management<span class="study-source-link"> (ASGE, 2020)</span>.
-
-Third, perform endoscopic decompression if medical therapy fails, and follow it with polyethylene glycol (PEG) to prevent recurrence.
-
-Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic colon, and hypokalemia. **Stercoral perforation**, where pressure from a hard fecaloma ulcerates the colon wall, causes sudden pain and needs prompt surgery and treatment of peritonitis. In 700 colon ischemia cases, constipating drugs were the leading risk factor. They appeared in one in three cases versus one in nine controls.
-
-> Current practice (not the book): Exam: sigmoid volvulus goes to surgery, usually partial colectomy, when deflation fails. Now: also after successful deflation, sigmoid colectomy in the same admission or soon after, if fit for surgery. <span class="study-source-link">— ASGE, 2020; WSES, 2023</span>
-
-**Exam trap:** Never prescribe antidiarrheals for watery leakage in dementia until a **digital rectal examination** excludes overflow impaction. In Ogilvie syndrome, always check potassium and magnesium before giving neostigmine. Do not confuse neostigmine with Mestinon, which is oral pyridostigmine bromide for myasthenia gravis.
-
-**Ogilvie syndrome stepwise management**
-
-```flow
-Distension after surgery or in acute illness, with a cecum of 10 cm or more: suspect Ogilvie syndrome.
-Ischemia, peritonitis or perforation requires urgent surgical management.
-If the cecum exceeds 12 cm or the patient deteriorates, get urgent surgical assessment. Diameter alone does not mandate an operation.
-Exclude mechanical obstruction by imaging. If present, treat the cause and stop here.
-In uncomplicated pseudo-obstruction, give nothing by mouth, place a rectal tube and correct potassium and magnesium.
-Does dilatation persist despite supportive care?
-yes: Give neostigmine with cardiac monitoring unless contraindicated. If contraindicated or ineffective, consider colonoscopic decompression. If these measures fail, proceed to surgery.
-no: No further decompression is needed.
-After resolution, give PEG to reduce recurrence.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a>; ASGE guideline on acute colonic pseudo-obstruction and volvulus (Naveed et al., <em>Gastrointest Endosc</em> 2020); WSES sigmoid volvulus consensus (PMC10186802, 2023)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-811bbe2e4f19b983c1f44c2d,mcq-98debcd301b2d91929e937da,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-9569f2b9b5070fcbd3eb7175">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
-
-## Evaluation
-
-### History and physical examination
-
-Begin with a focused history using a 1-week stool chart. When indicated, check complete blood count, electrolytes, calcium, glucose, liver, and thyroid tests. Assess these areas in every constipated older adult:
-
-- Bowel pattern and urinary symptoms
-- Over-the-counter (OTC) and prescription drugs
-- Diet, fluids, and physical mobility
-- Toilet access, cognition, and mood
-
-Rectal pain during defecation should make you think of rectal ischemia as well as commoner anorectal conditions. Evaluate promptly for a colonic neoplasm if any alarm feature appears:
-
-- Recent unexplained habit change
-- Abdominal or rectal pain
-- Rectal bleeding or anemia
-- Unintentional weight loss
-
-![Figure 87-3: Practical stepwise approach to assessing constipation in older adults (p. 1364)](hazzard8e_ch87_figure87-3.webp)
-
-### Digital rectal and pelvic examination
-
-**Digital rectal examination (DRE) is required in every patient** reporting constipation. Loose stools also require ruling out fecal impaction first. Impaction may feel soft in laxative users with outlet delay. An empty rectum never excludes proximal colonic loading.
-
-Check external sphincter squeeze tone. Easy insertion of the finger, or gaping of the anus on gentle traction, marks low internal sphincter tone. An absent cutaneous-anal reflex with perianal anesthesia signals sacral cord dysfunction. Inspect prolapse seated on a toilet if needed.
-
-Perform proctoscopy for internal hemorrhoids or mucosal lesions. Assess perineal descent in the lateral position on bearing down, which is normally under 4 cm. Examine women for posterior vaginal wall prolapse (rectocele).
-
-### Abdominal radiography and specialized testing
-
-Order a plain abdominal radiograph when findings conflict or therapy fails. It excludes sigmoid volvulus or obstruction in abdominal pain and directly guides therapy. Obtain a radiograph in these situations:
-
-- Empty rectum contradicts clinical suspicion
-- Suspected fecal impaction
-- Incontinence continues after rectal clearance
-- Standard laxatives fail
+| No stool | Nothing to clear. | Teach what is normal. Do not increase laxatives, perhaps reduce them. |
+| Loaded rectum, clear colon | Rectal outlet delay. | Give suppositories or enemas. Do not increase laxatives, perhaps reduce them. |
+| Rectal air, loading in the descending colon | Picture A, with air in the cecum. It may be normal transit or an evacuation disorder. | If outlet delay is severe or persists, consider manometry. |
+| Stool throughout the colon | Picture B, without obstruction: **slow transit**, also when stool replaces air in the cecum. | Lifestyle advice, and another laxative or a higher dose. |
+| Colon wider than 6.5 cm | Picture C: **megacolon**. | Exclude acute obstruction first. |
+| Rectum wider than 4 cm | **Rectal dysmotility**, poor emptying. | Treat as outlet delay. |
 
 ![Figure 87-4: Plain abdominal radiographs showing rectal loading and diffuse fecal retention (p. 1367)](hazzard8e_ch87_figure87-4.webp)
 
-A shows stool held in the colon or rectum, with air in the rectum and cecum. B shows much stool in the whole colon, without obstruction. C shows a megacolon: wider than 6.5 cm, without acute obstruction.
+### Blood tests and colonoscopy
 
-**Abdominal radiograph patterns in constipation and management**
+When indicated, check blood count, electrolytes, calcium, glucose, liver and thyroid tests.
 
-| Radiograph pattern | Clinical meaning | Action |
+**Colonoscopy is not indicated for chronic constipation alone**. Ask about colorectal cancer in the family. Look for a tumor when he has:
+
+- an unexplained recent change in bowel habit
+- weight loss
+- anemia
+- rectal bleeding
+- abdominal pain
+
+Bright red blood clearly from a fissure or hemorrhoids is the exception, but **new anemia still needs a colonoscopy**.
+
+With pain on defecation, think of rectal ischemia too.
+
+Avoid sodium phosphate bowel preparation in renal impairment.
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1354">Hazzard pp. 1354–1355</a>, <a href="?chapter=87#p1363">1363–1365</a>, <a href="?chapter=87#p1367">1367–1368</a>; Harrison 22e, p. 312; ASGE guideline on acute colonic pseudo-obstruction and volvulus, 2020; Rome Foundation, Rome V criteria, 2026</p>
+
+## Does age itself constipate
+
+Constipation in older adults is **not primarily due to aging**. Total gut transit, normally under 72 hours, and the gastrocolic reflex after meals show **no difference** between healthy older and younger people. Rectal sensation does not change either.
+
+In chronic constipation, transit tends to take 4 to 9 days. In constipated patients who are bedridden or in an institution, it takes 6 to more than 14 days.
+
+**What changes in the colon with age**
+
+| What changes | Direction | What it does |
 | --- | --- | --- |
-| No stool seen | No fecal loading | Educate and reduce oral laxatives |
-| Rectal loading, clear colon | Rectal outlet delay | Give suppositories or enemas |
-| Rectal air, loading in the descending colon | Normal transit or outlet delay | Assess evacuation without stepping up oral laxatives |
-| Ascending or cecal feces | Slow-transit constipation | Optimize lifestyle and escalate laxative |
-| Colon >6.5 cm or rectum >4 cm | Chronic megacolon or dysmotility | Applies only once acute obstruction is excluded |
+| **Collagen in the left colon** | Up | It could change how the wall stretches and moves. |
+| **Inhibitory nerve input** | Down | The circular muscle may lose its coordination and slow transit. |
+| **Beta-endorphin binding** | Up | It relaxes and slows the colon. |
+| **Neurons of the gut** | Down | Fewer that make **acetylcholine** may weaken the colon's push and so constipate. |
 
-### Anorectal physiology and transit studies
+In the brain acetylcholine serves learning and memory (<a href="?chapter=59s&amp;focus=full">Dementia</a>). Its **lack**, not its excess, goes with delirium, which anticholinergic drugs can bring on (<a href="?chapter=58s&amp;focus=full">Delirium</a>).
 
-Trial fiber with or without laxatives before specialized physiology testing. For refractory outlet delay, or incontinence of formed stool that persists after disimpaction, order **anorectal manometry and balloon expulsion** first. Endoanal ultrasound checks sphincter integrity. Abnormal results indicate a defecatory disorder suited to biofeedback.
+With age the external anal sphincter weakens, and the internal one tends to weaken too.
 
-> Current practice (not the book): Exam: a rectal balloon is normally expelled in 1 to 5 minutes. Now: within 1 minute; longer suggests an evacuation disorder. <span class="study-source-link">— Harrison 22e, p. 313, 2025</span>
+<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard pp. 1356–1357</a>, <a href="?chapter=56#p842">Ch. 56 p. 842</a>, <a href="?chapter=58#p881">Ch. 58 p. 881</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4e388b7f6e0adb26bcb83894,mcq-6830feff40ac5bbc0903e834">Asked 2x · 2024</a></p>
 
-Order barium, scintigraphic, or magnetic resonance (MR) defecography for inconclusive manometry or suspected structural disease. It detects prolapse, rectocele, intussusception, or solitary rectal ulcer. If manometry is normal, measure transit via 48-hour scintigraphy, wireless capsule, or the **Hinton radiopaque-marker study**. Normal marker transit leaves ≤5 of 24 markers on day 5, and delayed transit never excludes an evacuation disorder.
+## How common it is
 
-![Figure 87-5: Colonic scintiscans at 6, 24, and 48 hours comparing evacuation delay and slow transit (p. 1368)](hazzard8e_ch87_figure87-5.webp)
+In one community study of adults aged 65 and older, self-reported prevalence was 26% in women and 16% in men. After age 80 the gap between women and men tends to even out.
 
-In an evacuation disorder the isotope stays in the left colon. In slow-transit constipation it is still held up at 48 hours.
+In long-term care, 50% to 74% of residents take daily laxatives. In residents with dementia who cannot communicate, constipation has been linked to physical aggression.
 
-### Colonoscopy
-
-**Colonoscopy is not indicated for chronic constipation alone**. Alarm features such as weight loss, anemia, rectal bleeding, or recent unexplained habit change require it. In 400 adults aged 80 and older, cancer yield was 2% without bleeding versus 12% with bleeding. Colonoscopy outperforms barium enema.
-
-Age, dementia, stroke, and tricyclics can impair bowel cleansing. Split-dose prep with written, visual, or phone reminders improves completion. Avoid **sodium phosphate** prep in renal impairment due to tubular toxicity, and use magnesium citrate cautiously. Note that bisacodyl prep may raise ischemic colitis risk in cardiovascular disease.
-
-Never skip a digital rectal examination in dementia with apparent diarrhea. Always remember that an empty rectum never excludes proximal colonic loading.
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1363">Hazzard p. 1363–1368</a>; <a href="?chapter=87#book-table-87-6">Table 87-6</a>; <a href="?chapter=87#book-figure-87-3">Figure 87-3</a>; <a href="?chapter=87#book-figure-87-4">Figure 87-4</a>; <a href="?chapter=87#book-figure-87-5">Figure 87-5</a>; Harrison 22e (2025), p. 313</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175">Asked 1x · 2020</a></p>
-
-## Nonpharmacologic management
-
-### Education, dietary fiber, and fluids
-
-Nonpharmacologic care works both first-line and alongside laxatives. Stop chronic laxatives in asymptomatic users, and target **regular, comfortable evacuation** rather than daily movements. Involve caregivers early in dementia.
-
-Written booklets improved stroke bowel function at 6 months. A community whole-grain campaign cut laxative sales by 49%.
-
-Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. In a review of 6 RCTs (4 of soluble, 2 of insoluble fiber), soluble fiber improved global symptoms. Mixed fiber matched psyllium with less gas; for a single supplement choose psyllium, taken with enough fluid<span class="study-source-link"> (AGA/ACG, 2023)</span>.
-
-### Food choices, fluids, and physical stimulation
-
-Choose unpeeled fruit, prunes, whole grains, beans, and vegetables over binding dairy, white bread, white rice, and chocolate. Coarse bran adds bulk but causes bloating, whereas oat bran lowers cholesterol. Daily kiwi fruit softens stools in adults aged 60 and older.
-
-Note that aloe vera and rhubarb contain senna-like anthraquinones. In adults aged 18 to 50, raising fluids to 1.5 to 2 L daily (8 to 10 glasses) enhanced the effect of added fiber, though frail older patients often cannot manage this. Offering two extra 240-mL drinks daily for 5 weeks cut nursing-home laxative use.
-
-Brisk daily 30-minute walking plus 11-minute exercises speed transit in middle-aged adults. However, 6-month nursing-home exercise or 2-hourly prompted toileting did not alter stool frequency. A gentle 10-minute right-to-left abdominal massage aids spinal cord and home care. A vibrating kneading device used 20 minutes daily for 12 weeks cut nursing-home transit time by 47%.
-
-### Biofeedback and toileting dignity
-
-**Biofeedback** retrains pelvic coordination in dyssynergic defecation, with home training matching office care. A Cochrane review of 17 mostly low-quality studies could not pool results. In a larger trial, biofeedback improved 70% versus 23% with diazepam at 3 months (RR 3.00, 95% CI 1.51 to 5.98). In a 52-patient study, manometric biofeedback gave 4.6 complete spontaneous bowel movements (CSBMs) weekly versus 2.8 with sham or standard therapy at 3 months.
-
-Electromyography (EMG) biofeedback beat laxatives 80% versus 22% at 6 and 12 months. Its RR was 3.65 with a 95% CI of 2.17 to 6.13. Use pelvic strengthening exercises when outlet delay or persistent straining comes with excessive pelvic floor descent. Greater perineal descent predicts a poorer response.
-
-**Nonpharmacologic constipation interventions, target groups, and protocols**
-
-| Intervention | Target group | Practical protocol |
-| --- | --- | --- |
-| Biofeedback (EMG or manometric) | Pelvic floor dyssynergia | Retrain coordination; home training works as well as office training |
-| Sphincter exercises | Soiling or weak sphincter | Squeeze for at least 5 seconds, then relax for at least 10; add half-holds and pull-ups |
-| Abdominal massage | Neurogenic or home care | 10 min right-to-left, knees supported |
-| Timed toileting | All older adults | Toilet after breakfast to use the gastrocolic reflex, with a footstool |
-| Accessible seating | Frail and institutionalized adults | Real toilet or sani-chair, never bedpan |
-
-Osteopathic visceral manipulation may follow failed biofeedback, improving frequency and emptying in stroke survivors. For soiling, teach sphincter exercises: ≥5-second squeezes and half-holds at least 5 times daily, plus quick pull-ups at least 10 times daily.
-
-Schedule post-breakfast toileting with a footstool. Provide supported seating on a real toilet or sani-chair, or a chemical toilet when commodes sit unemptied. Always **avoid bedpans**.
-
-**Exam trap: Biofeedback and pelvic floor exercises are not feasible in significant cognitive impairment.** Executive dysfunction impairs learning new motor coordination, and memory deficits prevent regular practice. Rely on timed toileting, caregiver cues, and pharmacotherapy instead.
-
-```chart
-type: bar
-title: Clinical improvement, biofeedback versus control (%)
-Biofeedback (3 months) | 70% | p. 1371
-Diazepam control (3 months) | 23% | p. 1371
-EMG biofeedback (6–12 months) | 80% | p. 1371
-Laxative control (6–12 months) | 22% | p. 1371
-```
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1366">Hazzard p. 1366–1371</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-8">Table 87-8</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656)</p>
-
-## Pharmacologic management and stepwise regimens
-
-### Prescribing context and evidence hierarchy
-
-Laxatives rank second only to analgesics among over-the-counter older-adult drugs. Habitual purging eliminates normal bowel urge. In hospitals, 76% of older patients are prescribed at least one laxative. In long-term care, 50% to 74% of residents use them daily.
-
-In adult meta-analyses, **polyethylene glycol (PEG)** holds Level 1 (good) evidence. Lactulose and psyllium follow at Level 2 (fair) evidence. Published older-adult evidence is poor for senna, magnesium hydroxide, bisacodyl, and stool softeners. Yet two long-term care trials found senna plus bulk beat lactulose, and in ambulatory adults senna plus psyllium beat psyllium alone.
-
-### Traditional laxatives, enemas, and suppositories
-
-**Laxatives, enemas and suppositories**
-
-| Agent | Dosing and onset | Mechanism and key harms |
-| --- | --- | --- |
-| Polyethylene glycol | 0.5–2 sachets/d (disimpaction 1 L/d for 3 d) | Holds luminal water (89% disimpaction) |
-| Lactulose or sorbitol | 15–30 mL 1–2×/d, 24–48 h | Bacterial fermentation (+1.9/wk, cramps, gas) |
-| Psyllium or methylcellulose | 5 mL up to 3×/d (polycarbophil 2–4 tablets/d) | Bulk forming (+1.4/wk, impaction if dry) |
-| Senna | Bedtime (20 mg/d safe >80 yr), 8–12 h | Myenteric stimulant (melanosis coli, cramps) |
-| Bisacodyl or picosulfate | 5–10 mg oral ≤3×/wk or 10 mg rectal (0.25–1 h) | Prodrug metabolite (cramps, rectal burning) |
-| Docusate sodium | 100 mg twice daily, 12–72 h | Discourage (ineffective even at 300 mg/d) |
-| Magnesium hydroxide | 15–30 mL 1–2×/d, 1–3 h | Avoid in chronic kidney disease (CKD) |
-| Oral mineral oil | 15–45 mL, 6–8 h | Avoid (lipoid pneumonia, vitamin malabsorption) |
-| Suppositories and enemas | Glycerin/bisacodyl (5–45 min), tap water 500 mL | Outlet delay (never soapsuds enemas) |
-
-**Senna** increases luminal fluid and stimulates the myenteric plexus; mouse studies show no myenteric nerve damage. It proved safe at 20 mg daily for 6 months over age 80. It does cause melanosis coli. With weak anal sphincters, senna alone may be enough, without causing or worsening fecal incontinence through too much stool softening. Cascara, a similar plant stimulant, added 2.6 bowel movements a week over placebo in older inpatients.
-
-Bisacodyl (brush-border activation) and sodium picosulfate (bacterial activation) share the same active metabolite; use them daily for 4 weeks or less, or as rescue<span class="study-source-link"> (AGA/ACG, 2023)</span>. Avoid phenolphthalein and castor oil. Bulk laxatives (psyllium, less-bloating methylcellulose, calcium polycarbophil) ease irritable bowel syndrome abdominal pain, limit diverticulitis flare-ups, and ease painful defecation with hemorrhoids. Bran tablets risk iron and calcium malabsorption, and all bulk agents risk impaction when fluids are low.
-
-**Discourage docusate sodium**, which lacks colonic motility effects even at 300 mg daily. Combined with danthron, it also increased incontinence.
-
-### Osmotics, magnesium salts, and mineral oil
-
-**Lactulose** is a nonabsorbable disaccharide that colonic bacteria ferment into acetic acid and other short-chain fatty acids. Sorbitol is an equally effective, cheaper sugar alcohol fermented alongside lactulose into osmotic organic acids. Both osmotics cause sweet taste, cramps, and gas.
-
-Polyethylene glycol needs no bacterial activation. It resolved impaction in 89% using 1 L (8 sachets) daily for 3 days. Magnesium salts have no clear chronic role, and magnesium citrate risks pseudo-obstruction. Monitor serum magnesium even with normal creatinine, and contraindicate long-term magnesium hydroxide in chronic kidney disease.
-
-Oral mineral oil lubricates stool. However, it risks **lipoid pneumonia** on aspiration and fat-soluble vitamin loss, so avoid it in older adults<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
-> Current practice (not the book): Exam: for regular use, polyethylene glycol only in high-risk people whose constipation resists milder, cheaper laxatives. Now: use it early, after a trial of fiber or together with fiber. <span class="study-source-link">— AGA/ACG, 2023</span>
-
-### Rectal disimpaction and enemas
-
-For large firm rectal impactions, perform gentle manual evacuation first using local anesthetic gel. **Tap-water enemas** (500 mL) are safest regularly, whereas soapsuds enemas (1,500 mL) are forbidden. Regular phosphate enemas risk hyperphosphatemia and mucosal injury in renal impairment.
-
-Give arachis or mineral-oil retention enemas for colonic impactions. For outlet delay, use glycerin (first-line) or bisacodyl (second-line) suppositories post-breakfast.
-
-### Newer agents, opioid-induced constipation, and refractory options
-
-**Secretagogues** are barely absorbed and do not prolong the corrected QT interval (QTc). Their main side effect is diarrhea. Lubiprostone (24 μg twice daily) activates type-2 chloride channels (ClC-2) and improved symptoms in older-adult secondary analyses, with good tolerance. Linaclotide lacks geriatric trials. Plecanatide trials compared 3 mg and 6 mg with placebo. Of 451 participants over 65, 287 received plecanatide. Stool consistency improved with treatment.
-
-Linaclotide and plecanatide activate guanylate cyclase C, raising cyclic guanosine monophosphate (cGMP). This stimulates cystic fibrosis transmembrane conductance regulator (CFTR) secretion. The selective 5-hydroxytryptamine type 4 (5-HT4) enterokinetic **prucalopride** uses non-cytochrome P450 3A4 (CYP3A4) pathways. In a 13-trial meta-analysis, 5-HT4 agonists beat placebo on all outcomes, and prucalopride beat placebo in the two older-adult studies. It has no major cardiovascular events or QTc prolongation.
-
-Tenapanor is a selective sodium/hydrogen exchanger isoform 3 (NHE3) inhibitor. The mean age in its trial was 45 years, and its effect in older people is unknown. Opioid-induced constipation affects 41% to 94% of users via μ-opioid receptors. Start laxatives first after ruling out impaction. For refractory cases, Hazzard recommends **peripherally acting μ-opioid receptor antagonists (PAMORAs)**.
-
-Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs 29%, RR 1.43), and methylnaltrexone. Transanal irrigation (50.4% response), colectomy, and bilateral transcutaneous tibial nerve stimulation (44 adults ≥65) lack broad geriatric trial evidence.
-
-**Newer prescription agents for constipation: mechanisms and geriatric evidence**
-
-| Drug or class | Mechanism | Geriatric dose and evidence |
-| --- | --- | --- |
-| Lubiprostone | Activates ClC-2 chloride channels | 24 μg twice daily; effective and well tolerated in older adults |
-| Plecanatide | Activates guanylate cyclase C (cGMP/CFTR). | Adult dose: 3 mg by mouth once daily<span class="study-source-link"> (Trulance label, §2.1)</span>. The 6 mg dose was a trial arm. Stool consistency improved in the older subgroup. |
-| Linaclotide | Activates guanylate cyclase C (cGMP/CFTR) | Lacks geriatric trials |
-| Prucalopride | Selective 5-HT4 agonist (non-CYP3A4) | Beat placebo in two older-adult trials; no QTc risk |
-| Tenapanor | Inhibits NHE3 exchanger | Studied in younger adults (mean age 45) |
-| Naldemedine / naloxegol | PAMORAs for opioid constipation | RR 1.51 (52% vs 35%) / RR 1.43 (42% vs 29%) |
-| Methylnaltrexone | PAMORA for opioid constipation | Option for refractory opioid-induced constipation |
-
-> Current practice (not the book): Exam: for opioid constipation that resists laxatives, naldemedine, naloxegol, alvimopan or methylnaltrexone; now: naldemedine or naloxegol, then methylnaltrexone; alvimopan is for ileus after abdominal surgery. <span class="study-source-link">— AGA, 2019; Harrison 22e, p. 98, 2025</span>
-
-### Stepwise treatment regimens
-
-![Figure 87-6: Treatment algorithm for managing chronic constipation in older adults (p. 1379)](hazzard8e_ch87_figure87-6.webp)
-
-**Stepwise laxative regimens by clinical constipation scenario**
-
-| Clinical scenario | Initial steps | Escalation and goal |
-| --- | --- | --- |
-| Ambulant chronic constipation | Psyllium 1–3×/d with fluids, or bedtime senna 1–2 tabs | Step to senna 1–3 tabs, then sorbitol or lactulose 15 mL/d (≥3/wk) |
-| High-risk patients | Bedtime senna 2–3 tabs plus sorbitol or lactulose 30 mL/d | Add polyethylene glycol 0.5–2 sachets/d if persistent |
-| Colonic impaction with obstruction | Daily arachis oil retention enemas until clear | Give oral laxatives only after obstruction resolves |
-| Colonic impaction without obstruction | Daily tap-water enemas plus PEG 0.5–2 L/d or 2–3 sachets | Clear slowly with senna plus sorbitol/lactulose if stairs limit access |
-| Outlet delay | Manual clearance plus phosphate or tap-water enemas | Glycerin then bisacodyl suppositories; oral agents only for hard or infrequent stool |
-
-Pair every regimen with unhurried post-breakfast toileting. For **ambulant chronic constipation**, start psyllium 1–3 times daily with fluids. Use bedtime senna (1–2 tablets) when fluid intake is poor. Step up to senna (1–3 tablets) then sorbitol or lactulose 15 mL daily, targeting ≥3 comfortable stools weekly.
-
-High-risk patients need bedtime senna (2–3 tablets) paired with sorbitol or lactulose 30 mL daily. Add polyethylene glycol (0.5–2 sachets daily) if persistent. For colonic impaction with obstruction, give daily oil retention enemas (arachis oil) **before any oral laxative**. Continue until obstruction clears.
-
-### Disimpaction nuances and algorithm differences
-
-Without obstruction, combine daily tap-water enemas with polyethylene glycol 0.5–2 L daily or 2–3 Movicol sachets. Use this regimen only when toilet access is easy. When stairs limit toilet access, clear gradually with higher-dose senna plus sorbitol or lactulose before high-risk maintenance.
-
-For outlet delay, clear manually plus phosphate (or tap-water) enemas, then move from glycerin to bisacodyl suppositories. Save oral agents in outlet delay for hard or infrequent stool.
-
-Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and optimizes lifestyle. It then trials laxatives before polyethylene glycol, lubiprostone, or biofeedback. The text favors 20 to 35 g of fiber a day. It sees no clear role for magnesium salts. However, Figure 87-6 prints 20–30 g/day and lists milk of magnesia.
-
-**Impaction and outlet-delay stepwise flow**
-
-```flow
-Suspect impaction or outlet delay? Examine the rectum first. Clear a large firm rectal impaction by hand before any enema or suppository.
-If obstruction is due to confirmed colonic fecal impaction, give daily oil retention enemas until signs of obstruction resolve. Only then start an oral laxative.
-For any other cause of obstruction, stop here and treat the cause.
-Is it outlet delay, without hard stool?
-yes: Give a glycerin suppository first, at best after breakfast. If it does not work, change to bisacodyl suppositories.
-no: Tap water enemas are the safest for regular use. Never give soapsuds. Once obstruction is excluded or resolved, an impaction higher up is cleared with PEG, 0.5 to 2 L a day, if the toilet is easy to reach. Senna plus an osmotic laxative then keeps the bowel open.
-```
-
-Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every laxative, suppository and enema.
-
-![Table 87-9: Medications used in older people with constipation (p. 1373)](hazzard8e_ch87_table87-9_p1373.webp)
-
-![Table 87-9: Medications used in older people with constipation (continued) (p. 1374)](hazzard8e_ch87_table87-9_p1374.webp)
-
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1354">Hazzard pp. 1354–1355</a>, <a href="?chapter=87#p1363">1363</a></p>
 
 ## Book quirks
 
@@ -536,7 +447,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 - Text states that weekly bowel movement frequency 'does alter with aging,' contradicting its preceding sentence and epidemiology on the prior page (p. 1356).
 - Table 87-4 prints 'irritable bowel disease' instead of irritable bowel syndrome under causes of outlet delay (p. 1356).
 - Text infers caffeine explains coffee's gastrocolic effect, whereas the cited study also found increased motility with decaffeinated coffee (p. 1360).
-- Text omits the percent sign when reporting 27% rectal emptying versus 81% in controls for degenerative lumbar stenosis (p. 1360).
+- Text omits the percent sign when reporting 27% rectosigmoid emptying in younger people with cauda equina syndromes, versus 81% in controls<span class="study-source-link"> (<a href="?chapter=87#p1360">p. 1360</a>)</span>.
 - Text misprints 'Table 87-4' when referring to Table 87-3 on complications of constipation (p. 1361).
 - Text recommends 20 to 35 g/day of dietary fiber, whereas Figure 87-6 prints 20 to 30 g/day (p. 1379).
 - Text prints 'failed feedback' instead of failed biofeedback before considering osteopathic visceral manipulation (p. 1371).
@@ -547,7 +458,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 - Table 87-10 [p. 1375] and text [p. 1377] misspell lubiprostone ('Lubioprostone'/'Lubriprostone') and tenapanor ('tenepanor').
 - Text states pivotal PAMORA trials counted complete spontaneous bowel movements, whereas those trials counted spontaneous bowel movements (p. 1378).
 - Text abbreviates bilateral transcutaneous tibial nerve stimulation as 'TENS' (p. 1378).
-- Figure 87-6 includes milk of magnesia and alvimopan in the treatment algorithm, conflicting with text finding no clear role for magnesium salts in older adults (p. 1379).
+- Figure 87-6 includes milk of magnesia in the treatment algorithm, conflicting with text finding no clear role for magnesium salts in older adults<span class="study-source-link"> (<a href="?chapter=87#p1379">p. 1379</a>, <a href="?chapter=87#p1376">p. 1376</a>)</span>.
 
 ## Key numbers
 
@@ -559,16 +470,16 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | Ogilvie syndrome on x-ray | Cecum of 10 cm or more. Air in the rectum suggests it.<br>Imaging, usually CT, must still exclude a blockage.<br>Ischemia and perforation risk rises beyond 10 to 12 cm or 6 days. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2024</span> |
 | Ogilvie syndrome: order of steps | First nothing by mouth, a flatus tube, and potassium and magnesium.<br>Then neostigmine, then endoscopic decompression. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2023, 2022</span> |
 | Laxative side effects | Senna: melanosis coli.<br>Oral mineral oil: lipoid pneumonia.<br>Phosphate enema: high phosphate in renal impairment.<br>Magnesium hydroxide: high magnesium. | <span class="study-source-link"><a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously, atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
-| When to hold neostigmine | Recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> |
+| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
+| When to hold neostigmine | Absolute: mechanical obstruction of the bowel or urinary tract, or hypersensitivity to it.<br>Relative: recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> |
 | Rectal outlet delay | Straining and incomplete emptying.<br>Rectal dysmotility is the commonest cause. Pelvic floor dyssynergia is another. | <span class="study-source-link"><a href="?chapter=87#p1357">p. 1357</a>, <a href="?chapter=87#p1358">p. 1358</a></span> · <span class="exam-chip">2026</span> |
 | The aging colon | Fewer gut neurons make acetylcholine.<br>Collagen increases in the left colon. | <span class="study-source-link"><a href="?chapter=87#p1356">p. 1356</a></span> · <span class="exam-chip">2024</span> |
 | Black coffee | It raises rectosigmoid motility within 4 minutes in young healthy volunteers. | <span class="study-source-link"><a href="?chapter=87#p1360">p. 1360</a></span> · <span class="exam-chip">2024</span> |
 | Lactulose and sorbitol | Sugars that are not absorbed. Colonic bacteria split lactulose.<br>15 to 30 mL once or twice daily. They act in 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> · <span class="exam-chip">2021</span> |
-| Polyethylene glycol dose | Maintenance is half to two sachets a day.<br>Disimpaction: 1 L (8 sachets) a day for 3 days resolved it in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Polyethylene glycol dose | Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets a day.<br>In one trial 1 L (8 sachets) a day for 3 days resolved it in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
 | Suppositories and enemas | Suppository: push it in far enough to stay. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
 | Impaction: what comes first | Large and hard in the rectum: clear it by hand.<br>Higher up and confirmed to obstruct: oil retention enemas, before any laxative by mouth. | <span class="study-source-link"><a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=87#p1378">p. 1378</a>, <a href="?chapter=87#p1379">p. 1379</a></span> |
-| Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
+| Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week.<br>Now: bisacodyl daily for 4 weeks or less, or as rescue. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
 | Fiber and psyllium | Raise fiber slowly to 20 to 35 g a day, from 3 to 4 g.<br>Psyllium: 5 mL up to 3 times a day. It may impact if fluids are low. | <span class="study-source-link"><a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1375">p. 1375</a></span> |
 | Biofeedback for dyssynergia | In a single trial, 80% improved, versus 22% on laxatives.<br>It is not feasible in significant cognitive impairment. | <span class="study-source-link"><a href="?chapter=87#p1371">p. 1371</a></span> |
 | Constipation criteria | At least 2 of 6 features, more than 25% of the time, for at least 12 weeks in 12 months.<br>Now: the last 3 months, with onset at least 6 months before. | <span class="study-source-link"><a href="?chapter=87#p1354">p. 1354</a></span> |
