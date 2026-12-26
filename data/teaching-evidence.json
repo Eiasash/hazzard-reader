@@ -53820,12 +53820,6 @@
       "firstSix": "and 1 IADL impairment 3 or",
       "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
     },
-    "question/mcq-25bc482e2e15dfa244621080/option/0@52f52b581de1df354a721f55c25257250cec4cd54509be48dd73d9364bb04264": {
-      "firstSix": "Note that among the 12 classes",
-      "locator": "p. 1576",
-      "sha256": "b7d50e5043b7dfe6ee49294e1ee1c1330fdc71757c10a14d5e58a03398ec90ac",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-25bc482e2e15dfa244621080/option/0@93d67988bac91ffc01ade4f33ce6647942d1632ef47a9b95ab8b1dc3fbc47988": {
       "firstSix": "and 1 IADL impairment 3 or",
       "locator": "p. 1571",
@@ -103832,24 +103826,6 @@
       "firstSix": "In addition alternative etiologies for delirium",
       "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360"
     },
-    "question/mcq-506e603df42606b11ba523b4/key-note@9740e7d5d913558e4c709697b751778aca471367448156b977dc51bdf1ce2d45": {
-      "firstSix": "TABLE 416-6 Agents Used for Treatment",
-      "locator": "p. 3211",
-      "sha256": "7e55fa4c2f84ce566d573da967670761de87e8ede9697a88bc788355777b9765",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-506e603df42606b11ba523b4/opening@6f073f5cb8bebc61e71aa527e7bf960910be5b2d559186c81fd028dcb74a631d": {
-      "firstSix": "Both repaglinide and nateglinide act directly",
-      "locator": "p. 1580",
-      "sha256": "4a829b5ffa1a010782e6813a2b317417f207209bf5a3b64d72882c97262e66e0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-506e603df42606b11ba523b4/opening@6fd8167fdf7ddc3132fd04da40c9345f67ad7d0218f38be54927e285e85c628b": {
-      "firstSix": "Nateglinide has no known drug interactions",
-      "locator": "p. 1580",
-      "sha256": "e9c70a5be788b4fad99138e44de38cdab4fdab297bb2be61d2a926fe81448876",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-506e603df42606b11ba523b4/option/0@6b832b0fbea9265af0ece50faa8583e2dd7666295d452cb29a335ad5b8ecbe2c": {
       "source": "Hazzard 8e",
       "locator": "p. 1580",
@@ -103861,12 +103837,6 @@
       "locator": "p. 1580",
       "firstSix": "However they can cause fluid retention",
       "sha256": "ea6d20e8f7e9794c659cf061b12b4d292f6f12ab3f3b784d213ce06abcad8839"
-    },
-    "question/mcq-506e603df42606b11ba523b4/option/2@35514ab5b292aa25d3d0981f3f4177b8de2abaac60b6ac3b35997a6ba67e5794": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Both drugs were designed to be",
-      "sha256": "d1c3d652eaa55e297636d6d92eabf3f008845af7e1da9ca6f0ef57b4fb696403"
     },
     "question/mcq-506e603df42606b11ba523b4/option/3@161bcbd8fc8cd047ca00e519828c0d4fd34bbf7f5da23ffbbc804469f2511574": {
       "source": "Harrison 22e",
@@ -126625,24 +126595,6 @@
       "locator": "PDF p. 8",
       "firstSix": "יש אולם מטופלים שפיתחו מחלת כליות",
       "sha256": "27b599b8a54f0ef220fc56190e92521718fd309c93aeae70a44e1a81c6f9248f"
-    },
-    "question/mcq-627ff19f2b46bf76ced241ee/option/1@8aea028a8d4b0a0f85ecb2918e47e630b3b4ece764060eeaf173bd1519e5ccbe": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "מטפורמין ותרופות המשולבות עם מטפורמין בנוכחות",
-      "sha256": "5eed2f53d152e1528c604f9bbea959cf7206a12bd5dd9d0dbb858dcbb4588632"
-    },
-    "question/mcq-627ff19f2b46bf76ced241ee/option/1@e8e2a82e441c9369a3c24694ef15bb948517d2d17be5b069e5c82ab767e9ea98": {
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Metformin may be used safely in",
-      "sha256": "f244017bb630ed1145d459bf61a8fca37d62e7cda9ce534cb4d4a2d258c449ea"
-    },
-    "question/mcq-627ff19f2b46bf76ced241ee/option/2@65402830476072acc33ccf8871a5d4f8173c3cdd52dd708be3920eb2cced2b4b": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "מטפורמין ותרופות המשולבות עם מטפורמין בנוכחות",
-      "sha256": "5eed2f53d152e1528c604f9bbea959cf7206a12bd5dd9d0dbb858dcbb4588632"
     },
     "question/mcq-627ff19f2b46bf76ced241ee/option/2@dae818ab9a46f5b1ff72106b4bee8d242ac78858422ebf3c62c110b93b095b0b": {
       "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
@@ -156579,12 +156531,6 @@
       "firstSix": "The pattern of low TSH and",
       "sha256": "4347ff8ea1cad93f59d8945858ef4b1b1aa5e33c4652c8e897bd29824ef137cb"
     },
-    "question/mcq-7a421c319a4935b3a99c6611/key-note@1e86d6448234c813eb7a7374b6c93320ba7af4da407cbfcf5a2cb41efeb15298": {
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389"
-    },
     "question/mcq-7a421c319a4935b3a99c6611/key-note@27b91fcf8303185a8cc14e87df4f2f47bfdac704a151bdc8629293f18035230d": {
       "source": "Hazzard 8e",
       "locator": "p. 1572",
@@ -156638,18 +156584,6 @@
       "locator": "PDF p. 6",
       "firstSix": "C 13.9 The on-treatment blood pres",
       "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389"
-    },
-    "question/mcq-7a421c319a4935b3a99c6611/option/3@5d19a6eac0d4917fe3b924412e1878555502fd4d388684e01b799fc0a27d52c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "If a lower BP target is",
-      "sha256": "13378876be58c2afa8f30d5e1bda8744d3e33797bd6e102703d34060c5f92561"
-    },
-    "question/mcq-7a421c319a4935b3a99c6611/option/3@979f26956ebcd5f5520f692d4a445997ba0643327c5540ab63f6a4622ee8d889": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "If a lower BP target is",
-      "sha256": "13378876be58c2afa8f30d5e1bda8744d3e33797bd6e102703d34060c5f92561"
     },
     "question/mcq-7a421c319a4935b3a99c6611/trap@048c362d0a817a2782710a827516841a390fd42f68b35fd1c3a82e802cf7acfe": {
       "source": "Hazzard 8e",
@@ -163180,18 +163114,6 @@
       "locator": "p. 1586",
       "firstSix": "Stage B Unstable/advanced disease with months",
       "sha256": "30229cfe69367ad4f64f131c8265382ad39be5e98ab07dc5ab173346ab0779ec"
-    },
-    "question/mcq-803bd75b3c3a8ecbbb228d97/option/0@7065c0de2b29fe61d4f6df327778497bddbcc3ec3e7a65385986a2da2041c2bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1586",
-      "firstSix": "Avoiding symptomatic clinical volume depletion Tailoring",
-      "sha256": "b117d0f4346e010ec9341527d7af11a37057f305ec63da06f4591a4e9fa6fda4"
-    },
-    "question/mcq-803bd75b3c3a8ecbbb228d97/option/0@c8a313a986b7dd70b1231a0546493e6709316848df288bcabb5adcedec8c9e29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1586",
-      "firstSix": "The panel recognized that no published",
-      "sha256": "9a9a7c8e1ce54b210dcddd2c1d545f4d22d56b71c7f1712305e736cf97c06e54"
     },
     "question/mcq-803bd75b3c3a8ecbbb228d97/option/1@c9adadee121607df74ae891b6335ec5539adcb7f48f65a07d3e5bb6663421b8b": {
       "source": "Hazzard 8e",
@@ -171568,12 +171490,6 @@
       "locator": "p. 1574",
       "firstSix": "The ADA recommends that all adults",
       "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24"
-    },
-    "question/mcq-87ee94c65515bba488aa91ae/option/1@b90477a752450a77579b4372e2553a959f29597fba342129bc25e3937ec9a7c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1574",
-      "firstSix": "Given the high prevalence of CHD",
-      "sha256": "e425b1a367959cd55ec5477d9d889f34b8a12e8e5a4610120296a3387b0d73b5"
     },
     "question/mcq-87ee94c65515bba488aa91ae/option/2@71b186d4783fbe1929288b1d53dc3c53101acc5bacc6495f8237eceb181ad04a": {
       "source": "Hazzard 8e",
@@ -272173,12 +272089,6 @@
       "firstSix": "and 1 IADL impairment 3 or",
       "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
     },
-    "question/mcq-dfd19ed053a8fd2e83f6dd49/trap@baa995eacb7b6e3c39e4d1e2c2ea004e4627b36f0fde8cd889209656d3ba9fef": {
-      "source": "subspecialty/2022_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2022",
-      "sha256": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
-    },
     "question/mcq-dfe37bb79dbb60008ac1ddf5/opening@a07df80770ad59e4caffe445d381a3a4af175cfa97590fe0c8ae7e51ded2ee41": {
       "source": "Hazzard 8e",
       "locator": "p. 1049",
@@ -276246,30 +276156,6 @@
       "locator": "p. 1580",
       "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e3682940da67f696841ee7d2/opening@0fd3badea2a82e6460fd21ed10d77e21666b13a979ba06741c637a7021b3290f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Given the clinically significant cardiovascular and",
-      "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
-    },
-    "question/mcq-e3682940da67f696841ee7d2/opening@4362396f9bbce0650f5e4051484e7cdfe213f2e0d5bfff134103b5edbb00406e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "These agents have cardiovascular benefits in",
-      "sha256": "27cb560942d6d93bb7c72c7d6cd064681d03adc521e7196e763429d7fa91937e"
-    },
-    "question/mcq-e3682940da67f696841ee7d2/option/0@a4d6e718483c89a72b764b806bf4c8b9bb31475ed80ac091ecf49df41b63b2d4": {
-      "source": "subspecialty/2023_key-after-appeal.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "68א ב",
-      "sha256": "5d59e042a08402a37f3166b11d8f517cea2ede04559e7ccd1e7a25e490372423"
-    },
-    "question/mcq-e3682940da67f696841ee7d2/option/0@def4e362f3b546a993bb406e2392a33200d9f2a8ab24f46e52038498cac18f8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Given the clinically significant cardiovascular and",
-      "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
     },
     "question/mcq-e3682940da67f696841ee7d2/option/1@4e003c3d795fe0839361b80155c34400f1cbbc65c30d4f21d86670e82459e935": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -299064,18 +298950,6 @@
       "firstSix": "3 years of active treatment in",
       "sha256": "cb88775512f7fffbfb38a40059fb5dd41026d3bd11f3bb2c5a66ae67c614df3b"
     },
-    "question/mcq-f603c1f000f2b50035e3edce/option/0@16633417073f5740c28d147d0ea96a6da86494c1300098fa7fd2042f10c87eaf": {
-      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "1 5 In the three-year Diabetes",
-      "sha256": "c3520746ec94eabc059f9f19e33693f9b16037b3ecf4022db23673571d96da9f"
-    },
-    "question/mcq-f603c1f000f2b50035e3edce/option/0@bc94c8e5fadb2b49dbf909fb2eff8cbd189118441b9579ed7da6042b87770013": {
-      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
-      "locator": "section: INTRODUCTION",
-      "firstSix": "1 5 In the three-year Diabetes",
-      "sha256": "c3520746ec94eabc059f9f19e33693f9b16037b3ecf4022db23673571d96da9f"
-    },
     "question/mcq-f603c1f000f2b50035e3edce/option/1@6f323d1642d08508e2e6653337e57ab97723dfeeecb2c4577c661c95720b634f": {
       "source": "Hazzard 8e",
       "locator": "p. 1566",
@@ -299105,18 +298979,6 @@
       "locator": "p. 1566",
       "firstSix": "Metformin was also used in the",
       "sha256": "81b70ad74c17e45f403ba36b27c55264f1194ccb8d60c2bbf5f5f51bcfdc25c4"
-    },
-    "question/mcq-f603c1f000f2b50035e3edce/trap@2d938c82731be1b8a580272ba9cffc304d94e322cc86eeb333a6a33b45aadedd": {
-      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
-      "locator": "section: Findings",
-      "firstSix": "During 22 years of follow-up compared",
-      "sha256": "88109218ad8a7d648e959a88c6bf0a34f05d640bc15a3158efb3d5059dcc2734"
-    },
-    "question/mcq-f603c1f000f2b50035e3edce/trap@c4b5f3ddd609354b5557ad750653ebbee51e1975786bbe5649012f8a2035a4c6": {
-      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
-      "locator": "section: Findings",
-      "firstSix": "During 22 years of follow-up compared",
-      "sha256": "88109218ad8a7d648e959a88c6bf0a34f05d640bc15a3158efb3d5059dcc2734"
     },
     "question/mcq-f60675b46fe23330a9170065/opening@30c7f7cfb6c2f7e9c3552d691048514daf45dde5aa987974f99af1db1ed13f11": {
       "source": "Hazzard 8e",
@@ -299609,12 +299471,6 @@
       "locator": "p. 1576",
       "firstSix": "Metformin is contraindicated in patients with",
       "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
-    },
-    "question/mcq-f652eb6a3548098be707cdd0/option/1@99640f2317c62786ad9bfe0675f9110be8665e0a587a131ac44973c4ee54012b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1576",
-      "firstSix": "Monitoring of renal function and perhaps",
-      "sha256": "f2cd3339a6567cd63105aef7af596c6a2e98c0e22bc8336bafbca8d4587671b3"
     },
     "question/mcq-f652eb6a3548098be707cdd0/option/2@b61262bcc32dc9b8ab98500be5b8f988f828c12e0691896a7234bbd159dc1ac3": {
       "source": "Hazzard 8e",
@@ -300617,18 +300473,6 @@
       "locator": "p. 1563",
       "firstSix": "An age-related impairment of intracellular insulin",
       "sha256": "38e2e4a927a2497c4b038bb5b0b0cc3a49ba02e47ff87f2d4e18c1dcf69b5a6f"
-    },
-    "question/mcq-f705217fdbb945bd5ee28a3c/option/1@1342b6ecddb36bcf4bff822747b460477e66f9471d4d702af7734ee9dcf13ced": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1564",
-      "firstSix": "An absolute or relative increase of",
-      "sha256": "a1dbd484344b8dd3effcb9d373d735bd7d111f3dcf534030d4807776c1cd95d2"
-    },
-    "question/mcq-f705217fdbb945bd5ee28a3c/option/1@ea5c9463aff98b3e802804922b06d82f03f23339de59a4a32e7b46b92519c7a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1564",
-      "firstSix": "An absolute or relative increase of",
-      "sha256": "a1dbd484344b8dd3effcb9d373d735bd7d111f3dcf534030d4807776c1cd95d2"
     },
     "question/mcq-f705217fdbb945bd5ee28a3c/option/2@89e54fb416912fc63e976f00eab57813bd5073a8fee557eaad8a7c8c1499f1c9": {
       "source": "Hazzard 8e",
@@ -487813,6 +487657,280 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "question/mcq-7a421c319a4935b3a99c6611/option/3@5de3e374d7df6fc5b2ee574394c68f766d32b2944e8fa3db8a27f8ed89baf432": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "If a lower BP target is",
+      "sha256": "13378876be58c2afa8f30d5e1bda8744d3e33797bd6e102703d34060c5f92561"
+    },
+    "question/mcq-803bd75b3c3a8ecbbb228d97/option/0@0d26784b13191430c7982223e0d15ab27357f54aad98d5e5bfcb60cf7ee59250": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-f652eb6a3548098be707cdd0/option/1@44690b513fff47a12ca66e9a1140cea005a49ff625e2529fee54d207f1f15605": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "GFR ml/min Metformin other monocomponent 60-89",
+      "sha256": "2a75020b742101bc09f55db52d9af0123dcfbd5e8f4ff6ec47f79327412f9099"
+    },
+    "question/mcq-627ff19f2b46bf76ced241ee/option/1@20a36bfd1367785f38fb6b7f4f89d47777083bfe386ff349f40bb1775a9ccada": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מטפורמין ותרופות המשולבות עם מטפורמין בנוכחות",
+      "sha256": "5eed2f53d152e1528c604f9bbea959cf7206a12bd5dd9d0dbb858dcbb4588632",
+      "also": [
+        {
+          "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "30-44 Maximum daily dose is 1000",
+          "sha256": "e4b3db12f01344ccf2cb3d9ed530f66fd637910aa681481775479fe054183b36"
+        }
+      ]
+    },
+    "question/mcq-f603c1f000f2b50035e3edce/trap@4ddafdc630dbb508bc747de7d56725b6a447d616f14e14dc1caa605b30216379": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1566",
+      "firstSix": "3 years of active treatment in",
+      "sha256": "cb88775512f7fffbfb38a40059fb5dd41026d3bd11f3bb2c5a66ae67c614df3b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1566",
+          "firstSix": "Metformin was also used in the",
+          "sha256": "81b70ad74c17e45f403ba36b27c55264f1194ccb8d60c2bbf5f5f51bcfdc25c4"
+        }
+      ]
+    },
+    "question/mcq-803bd75b3c3a8ecbbb228d97/option/0@6772da192a51048035367edd38cc871cc1b561bb255688ed1c4aca6a331dbd0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "These agents increase urine volume and",
+      "sha256": "24e5eb85be8760dd15dfe35dbe0fdee20aff5f2014959de82cbd7d875dbca092",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1586",
+          "firstSix": "Avoiding symptomatic clinical volume depletion Tailoring",
+          "sha256": "b117d0f4346e010ec9341527d7af11a37057f305ec63da06f4591a4e9fa6fda4"
+        }
+      ]
+    },
+    "question/mcq-e3682940da67f696841ee7d2/opening@e6d193423a3272feb7d9514ce7a35f47b44f30080ba889138084174ae3267e73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "These agents have cardiovascular benefits in",
+      "sha256": "27cb560942d6d93bb7c72c7d6cd064681d03adc521e7196e763429d7fa91937e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1580",
+          "firstSix": "Given the clinically significant cardiovascular and",
+          "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
+        }
+      ]
+    },
+    "question/mcq-f652eb6a3548098be707cdd0/option/1@17d693c11d77d08ecee36de98be6791b22e3d821e82313e77e0cea30d3844dae": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "30-44 Maximum daily dose is 1000",
+      "sha256": "e4b3db12f01344ccf2cb3d9ed530f66fd637910aa681481775479fe054183b36"
+    },
+    "question/mcq-627ff19f2b46bf76ced241ee/option/1@01350f0a2a4e044d5b959fc5d0609db95282546bd389d7a1333164615a06d554": {
+      "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "30-44 Maximum daily dose is 1000",
+      "sha256": "e4b3db12f01344ccf2cb3d9ed530f66fd637910aa681481775479fe054183b36"
+    },
+    "question/mcq-7a421c319a4935b3a99c6611/key-note@255e1729e318a69c6138d145479891aaba5576c9c103ec05afb847bf0914fce9": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "B 10.4 If it can be",
+          "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1"
+        }
+      ]
+    },
+    "question/mcq-e3682940da67f696841ee7d2/key-note@37d3aa06e8a4a00655b435dad154933c8cfb4ff41ab43d9e10c160ccd24cae25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Given the clinically significant cardiovascular and",
+      "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
+    },
+    "question/mcq-803bd75b3c3a8ecbbb228d97/option/0@7c8f42d05b92f3cc27912115092dca313ea2c19f02830a0906cdd8bb6156ed10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "The panel recognized that no published",
+      "sha256": "9a9a7c8e1ce54b210dcddd2c1d545f4d22d56b71c7f1712305e736cf97c06e54"
+    },
+    "question/mcq-506e603df42606b11ba523b4/key-note@3a972f8a4632a179a0d09288ac2bcc5046b8b4e4b0712f7bd0f978b351b31921": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Nateglinide has no known drug interactions",
+      "sha256": "e9c70a5be788b4fad99138e44de38cdab4fdab297bb2be61d2a926fe81448876",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3211",
+          "firstSix": "TABLE 416-6 Agents Used for Treatment",
+          "sha256": "7e55fa4c2f84ce566d573da967670761de87e8ede9697a88bc788355777b9765"
+        }
+      ]
+    },
+    "question/mcq-506e603df42606b11ba523b4/option/2@5d52a40712b8da9020d0444670f9897072c4fe56c0f0dcdfb4c416e4396e1bb0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "For patients with chronic kidney disease",
+      "sha256": "d5399cf04707fd095b7c894382175de9a998f134613dfb8e862e392556c1e9fb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3213",
+          "firstSix": "Most sulfonylureas are metabolized in the",
+          "sha256": "0e5bb873a3a5dfb3ece903655a11b8da2f9a893e4ab10b56c92da5ff8ca86973"
+        }
+      ]
+    },
+    "question/mcq-f603c1f000f2b50035e3edce/option/1@d4ed14a6dbd63a733df5abebf48ccb4ec2da676c25f21e60f1d817cccae7dfbc": {
+      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
+      "locator": "section: DISCUSSION",
+      "firstSix": "During the DPP ILS was much",
+      "sha256": "849354e45024787dac19f0030f78ed21b858fd1c1ae8f5ccb5ad49bb0f6101dd",
+      "also": [
+        {
+          "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
+          "locator": "section: DISCUSSION",
+          "firstSix": "Metformin was ineffective in those 60",
+          "sha256": "604e5de3a6f8e285838bdda1dc1ba8005ab1a133be50ee4e2ecff3e3fe9a1623"
+        }
+      ]
+    },
+    "question/mcq-f603c1f000f2b50035e3edce/option/0@3fcd0d3326308e13d82f8a69dfbfcac1b1cd4920d8b89b9bc1d86b9701524c82": {
+      "source": "guidelines/PMC12414453-Knowler-2025-DPP-DPPOS-21-year-lifestyle-metformin-fulltext.html",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "1 5 In the three-year Diabetes",
+      "sha256": "c3520746ec94eabc059f9f19e33693f9b16037b3ecf4022db23673571d96da9f"
+    },
+    "question/mcq-25bc482e2e15dfa244621080/option/0@d6655452293d3ce715467937a065d0c765b684089e947f3e7b481dfdd25a2a4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Note that among the 12 classes",
+      "sha256": "b7d50e5043b7dfe6ee49294e1ee1c1330fdc71757c10a14d5e58a03398ec90ac",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1571",
+          "firstSix": "and 1 IADL impairment 3 or",
+          "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+        }
+      ]
+    },
+    "question/mcq-dfd19ed053a8fd2e83f6dd49/trap@fdcfad92721a2bf22a9aacb49cddd9d2311c2fb951c189fe981ca9822168d427": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-f603c1f000f2b50035e3edce/trap@10abd51de752eef1876b43227ff59f83d13e9199ff0994fdbf45343f477053fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1566",
+      "firstSix": "Metformin was also used in the",
+      "sha256": "81b70ad74c17e45f403ba36b27c55264f1194ccb8d60c2bbf5f5f51bcfdc25c4"
+    },
+    "question/mcq-87ee94c65515bba488aa91ae/option/1@516b6c359123823a7cab7fa6ba95d93935fa938d494caba2fb44db669a5bb702": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "The ADA recommends that all adults",
+      "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24"
+    },
+    "question/mcq-e3682940da67f696841ee7d2/opening@3cf07b00ecef8c9c5ed83e4f8984ce72b0188e093b8114b26f072c3480a2ff6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin is widely recommended as the",
+      "sha256": "4b858c45909333418410cd3cf00ac32e9dc09138181d71a1ac32c43f0a414c6d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1579",
+          "firstSix": "These agents are used once daily",
+          "sha256": "04cb2c980d794db9d0213b470a28cc01580a5b496e1f3644e07d2d166eddce5c"
+        }
+      ]
+    },
+    "question/mcq-f705217fdbb945bd5ee28a3c/option/1@beae9f4cb8a30e1bb4a55b9aec3bd1445d6c0292309f7da60759dead87b2a421": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1564",
+      "firstSix": "An absolute or relative increase of",
+      "sha256": "a1dbd484344b8dd3effcb9d373d735bd7d111f3dcf534030d4807776c1cd95d2"
+    },
+    "question/mcq-506e603df42606b11ba523b4/option/2@bdf6c0614e723cd75f62896b8476ed55442028c3a5fc30496d61f83238948129": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "Because of their short half-life these",
+      "sha256": "d482fb1b0bdf04f2dd29c861bcb2a92e758926e335c62a8389fb1894f27449bc"
+    },
+    "question/mcq-506e603df42606b11ba523b4/opening@69ce71d42337048e6ef30755f71e11e4337d6209c31d214f69658c1ef9d6852d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Both repaglinide and nateglinide act directly",
+      "sha256": "4a829b5ffa1a010782e6813a2b317417f207209bf5a3b64d72882c97262e66e0"
+    },
+    "question/mcq-e3682940da67f696841ee7d2/option/0@ef84689264c5448c4f520fb4839c3a7f00dc2f6225d0437715081cd3cca24444": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Given the clinically significant cardiovascular and",
+      "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
+    },
+    "question/mcq-7a421c319a4935b3a99c6611/option/3@6fdcbe4e2c7cedea03486efad8b1d21b39f5f6067b664ebfea23494e091a1cd6": {
+      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "B 10.4 If it can be",
+      "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1"
+    },
+    "question/mcq-f705217fdbb945bd5ee28a3c/option/1@10dc34527bb1a08d91e7dca1bc36355384cd5666b5d1fceac1ff7de683600ecf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1564",
+      "firstSix": "However both basal and stimulated insulin",
+      "sha256": "832377e7d663f0e84de1c1d480aa3c1400fc774258503aaeff9a761641f609a9"
+    },
+    "question/mcq-627ff19f2b46bf76ced241ee/option/2@e8b95efac84435c8d286cf72eb025431710e109a656a0ed291faf6d410ce543b": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מטפורמין ותרופות המשולבות עם מטפורמין בנוכחות",
+      "sha256": "5eed2f53d152e1528c604f9bbea959cf7206a12bd5dd9d0dbb858dcbb4588632",
+      "also": [
+        {
+          "source": "guidelines/EMA-metformin-Article31-referral-AnnexIII.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "30-44 Maximum daily dose is 1000",
+          "sha256": "e4b3db12f01344ccf2cb3d9ed530f66fd637910aa681481775479fe054183b36"
+        }
+      ]
+    },
+    "question/mcq-dfd19ed053a8fd2e83f6dd49/trap@785bc8429fbd64e09f5de65aa3e6e309879c27fdd297a19e4463a94a7f583a91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-506e603df42606b11ba523b4/opening@6defd70fac25efbe39ee4fa39dc5bf26445901c10c4871422bee4e8848d1b92f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Both drugs were designed to be",
+      "sha256": "d1c3d652eaa55e297636d6d92eabf3f008845af7e1da9ca6f0ef57b4fb696403"
+    },
+    "question/mcq-e3682940da67f696841ee7d2/option/0@a62855c6dcf12025d851074e4189b18e28e882b8b71aeda98ec85506083fe948": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Given the clinically significant cardiovascular and",
+      "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
     }
   },
   "corrections": {
@@ -494617,8 +494735,8 @@
       "change": "ab02f8921ef62ef4577305f896cb18692d323bdf82657069de2ac94b6559e264"
     },
     "question/mcq-25bc482e2e15dfa244621080": {
-      "issue": "lost-facts-2612/mcq-25bc482e2e15dfa244621080",
-      "change": "a93d044707ca55995bde02d30f640b3ebcb0a90cb781ab529989a17982d565fd"
+      "issue": "t1-2612/s99/mcq-25bc482e2e15dfa244621080",
+      "change": "ae1f97bad671b19780f090adad6fd15a9408b04a4ca61fe58b659b8e2cca606b"
     },
     "question/mcq-25be8a09e0e5ec5cad8871f3": {
       "change": "d7cba067fe7b79bafcf746bd406a4cb4d6105d612a53969eb01b1063cda5d9b3",
@@ -499265,8 +499383,8 @@
       "change": "a6f9be5d51717e2414953fd3feb76dee37423faf2a604eec1dddc74b69e34c59"
     },
     "question/mcq-506e603df42606b11ba523b4": {
-      "issue": "lost-facts-2612/mcq-506e603df42606b11ba523b4",
-      "change": "74a133120768318e8423fdf26a4030e634c1234c83b6a8e6076d7b7c6b9d8648"
+      "issue": "t1-2612/s99/mcq-506e603df42606b11ba523b4",
+      "change": "f783d0a75d03ea45899cf7cef886238b048d5f9f93a597cbc895e55e23d2c5c4"
     },
     "question/mcq-507c54fb85aeb729c39d7f8e": {
       "issue": "parked-unchecked-16.12.2026",
@@ -501293,8 +501411,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-627ff19f2b46bf76ced241ee": {
-      "issue": "C45",
-      "change": "2fbec9f2a6d3176d01bb3641cfef2c253c5de490885b39fe66d1471294acb2c8"
+      "issue": "t1-2612/s99/mcq-627ff19f2b46bf76ced241ee",
+      "change": "88f61491b1654663e2dcedb9d239c4fe90c692e5e93487bbcafe875e10ae9e5b"
     },
     "question/mcq-628243869b61e797288d9b73": {
       "issue": "lost-facts-2612/mcq-628243869b61e797288d9b73",
@@ -503897,8 +504015,8 @@
       "change": "a3147a058692303983eaee3cb321d4d8dd7cc9a538e89ecc713787ab11d97130"
     },
     "question/mcq-7a421c319a4935b3a99c6611": {
-      "issue": "C30",
-      "change": "9004016e016a62da9e263ff3ddd5ab1042c588aafe64f3e199d5250ac7bed158"
+      "issue": "t1-2612/s99/mcq-7a421c319a4935b3a99c6611",
+      "change": "969acee90cf49ee148dc6f6899ba663702831b93c65876ddb6913be935b6c476"
     },
     "question/mcq-7a43b53f7420d79c79da89af": {
       "issue": "polypharmacy-over-coverage-mcq-7a43b53f7420d79c79da89af",
@@ -504513,8 +504631,8 @@
       "change": "ce4b5e11e6dadfe35bb9bba5fc96aae3868d8ac612976901af9ed4ae7cdfb5fd"
     },
     "question/mcq-803bd75b3c3a8ecbbb228d97": {
-      "issue": "explanation-contrast",
-      "change": "30684ed9f7927ad0187918f714e6a41ab78837d289a433c61879fe4aeca0039a"
+      "issue": "t1-2612/s99/mcq-803bd75b3c3a8ecbbb228d97",
+      "change": "3d2db4023945cde8c3d90e5fbfba2b14eb4102e51ced614ac43e90e698116239"
     },
     "question/mcq-80487577b314a49f9eb9ccb2": {
       "issue": "explanation-contrast",
@@ -504705,8 +504823,8 @@
       "change": "a140cafec51c1dd7180db0cf1c83dbfe45cbe92fef7141cd704631a29ebd6770"
     },
     "question/mcq-820fe7bdb9acec3704437bc4": {
-      "change": "dedb7273059e0e2cbfc1ecc2d7342077a08632b8ce97d671859ed750bad477a2",
-      "issue": "explanation-contrast"
+      "issue": "t1-2612/s99/mcq-820fe7bdb9acec3704437bc4",
+      "change": "8f4bd305cd487df10fdd4fe6acd86d5fd5a2712b6e463d3400d232111dc4b228"
     },
     "question/mcq-82255963e94d29c8e38c29db": {
       "change": "2994b99a1d9316b1ad386429a06c2049a6544278e3a659959e08eb7312df1148",
@@ -505257,8 +505375,8 @@
       "change": "d729d340d733f7b76c07ef3b794e3df4049ce12eb9cecff1b1e232815c7518ec"
     },
     "question/mcq-87ee94c65515bba488aa91ae": {
-      "change": "1f5412e03ecef5825dac927ee16511d6b8cfda804e100d3b357eb462877e007f",
-      "issue": "explanation-contrast"
+      "issue": "t1-2612/s99/mcq-87ee94c65515bba488aa91ae",
+      "change": "8001ad7227337b4ebb5ea3cf3d97ff3913b26eca70e3f109c90f0f94f55feba8"
     },
     "question/mcq-87f221efa3f09f65bf3d1d7a": {
       "issue": "explanation-contrast",
@@ -514525,8 +514643,8 @@
       "change": "41b72997503250dffcde64c8ea0785d278644d4283a50108c5de1cbd02de750a"
     },
     "question/mcq-dfd19ed053a8fd2e83f6dd49": {
-      "issue": "lost-facts-2612/mcq-dfd19ed053a8fd2e83f6dd49",
-      "change": "38726976117ae86fe239c9b4e1c477d025f5b104d432c7190684bb7ac0c0c69a"
+      "issue": "t1-2612/s99/mcq-dfd19ed053a8fd2e83f6dd49",
+      "change": "11456b3107c03c78f56e24c9f6ac1406f816d58072142900aa757bfca4080e2f"
     },
     "question/mcq-dfe37bb79dbb60008ac1ddf5": {
       "issue": "explanation-contrast",
@@ -514885,8 +515003,8 @@
       "change": "a9c23ad6261391ca230eeb79bfe468d45146b17f10284fe9fb0f401b4c0877b5"
     },
     "question/mcq-e3682940da67f696841ee7d2": {
-      "issue": "official-explanation",
-      "change": "94ecb54f8a2de3658e05fa51ad16335869b013a811ad297430a3e31ebc6a9c4f"
+      "issue": "t1-2612/s99/mcq-e3682940da67f696841ee7d2",
+      "change": "e1ae59f8ef3e43539b5becf0307015a767447fb437fc46b3d4d89da03f57de62"
     },
     "question/mcq-e36b10b18cd188dd8dbf191d": {
       "change": "f907d8bed403a1fa9b59ceeced7b8ad74824da2ac4fb57a4cf83a2bac3e2db16",
@@ -516993,8 +517111,8 @@
       "issue": "blocks-2412/mcq-f6037bb44c106e74b484397a"
     },
     "question/mcq-f603c1f000f2b50035e3edce": {
-      "issue": "explanation-contrast",
-      "change": "6eb626ffe1aacd3d914cf521e0f2dac17df5e0b7ee71f0d950404c1161414074"
+      "issue": "t1-2612/s99/mcq-f603c1f000f2b50035e3edce",
+      "change": "4dba7d79b9d14b20f0dded2eb8ae41845bbd193a04a50352bd7946a56dc8d783"
     },
     "question/mcq-f60675b46fe23330a9170065": {
       "issue": "rewrite-28/interpreting-prognosis",
@@ -517037,8 +517155,8 @@
       "issue": "AR046"
     },
     "question/mcq-f652eb6a3548098be707cdd0": {
-      "issue": "lost-facts-2612/mcq-f652eb6a3548098be707cdd0",
-      "change": "3383ac9bb2ab8534515ac41298b4e4ca6d11b0cc0d40fd0a95886e39c06a901c"
+      "issue": "t1-2612/s99/mcq-f652eb6a3548098be707cdd0",
+      "change": "55c30a00de7928812e0126ac86d53680a21b018eb8d5d9ad25239fd685a51dec"
     },
     "question/mcq-f6553076861d31c331326ffb": {
       "change": "230fe628dc99ef6517c161609ce6ea8d07ab509c29d765328d73764697ac6768",
@@ -517121,8 +517239,8 @@
       "change": "9c67f167d84db91b559acad55211cf8257537f41f94b3a1d96152283cbd0b7dd"
     },
     "question/mcq-f705217fdbb945bd5ee28a3c": {
-      "issue": "explanation-contrast",
-      "change": "d6934d1d3149e2ec5065f85a27eeff0560dc5a0b293c4f91b47bf131a455146a"
+      "issue": "t1-2612/s99/mcq-f705217fdbb945bd5ee28a3c",
+      "change": "1378f2ff7722aac93a6be3899a365d4e1e7093f081bd484c06a28a0803db4a05"
     },
     "question/mcq-f70ada06f759e9a7ba9f6514": {
       "issue": "lost-facts-2612/mcq-f70ada06f759e9a7ba9f6514",
