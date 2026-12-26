@@ -275,21 +275,19 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 14 g (18 mL) ethanol | 1 standard drink (355 mL beer, 148 mL wine, 44 mL spirits) | — |
-| At least 5 for men, 4 for women | Binge drinking, counted as drinks on a single occasion. | — |
-| ≥2 of 11 criteria (12 mo) | Diagnostic and Statistical Manual (DSM-5) substance use disorder (SUD): 2–3 mild, 4–5 moderate, ≥6 severe | — |
-| AUDIT ≥5 (AUDIT-C ≥3) | Alcohol Use Disorders Identification Test (AUDIT): older-adult unhealthy drinking (≥8 adult disorder) | — |
-| MAST-G ≥5 (Short ≥2) | Michigan Alcohol Screening Test–Geriatric (MAST-G) positive (95% sensitivity, 78% specificity) | — |
-| CAGE ≥1 | Cut down, Annoyed, Guilty, Eye-opener: positive in older adults and women (86% sensitivity for lifetime disorder; poor for binge use) | — |
-| 50–100 mg/day | Oral thiamine in alcohol withdrawal | — |
-| 3 or more CNS-active drugs | Avoid combining them, from the Beers list of central nervous system drugs, because of falls and fractures. | — |
-| 50 to 100 mg a day by mouth, or 380 mg monthly intramuscularly | Naltrexone. It needs at least 7 to 10 opioid-free days. | — |
-| 666 mg three times daily | Acamprosate. With a creatinine clearance of 30 to 50 mL/min, give 333 mg. Avoid it below 30. | — |
-| 250 mg/day (≥12 h abstinent) | Disulfiram (avoid in liver or heart disease and generally in older adults) | — |
-| 16–24 mg/day | Buprenorphine–naloxone (4:1) maintenance; start 4/1 mg, total 8/2 mg on day 1 | — |
-| 1 mg twice daily from day 8 (12 wk total) | Varenicline after 0.5 mg once daily on days 1–3 and 0.5 mg twice daily on days 4–7. Start 1 week before the quit date | — |
+| Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
+| Alcohol withdrawal | Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a></span> |
+| Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
+| Substance use disorder: criteria | Two or more criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
+| Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Acamprosate | 666 mg three times daily. With creatinine clearance 30 to 50 mL/min, give 333 mg. Avoid below 30. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Disulfiram | Generally avoid in older adults, and avoid with liver or heart disease. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
+| Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all. | <span class="study-source-link">FDA label</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; US varenicline product label (FDA); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>

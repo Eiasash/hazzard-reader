@@ -524,9 +524,9 @@
           {
             "title": "",
             "items": [
-              "Baseline inflammation rises while acute innate and adaptive responses falter, often impairing naive antigen responses more than memory and raising severe infection risk.",
-              "Bone marrow hematopoietic stem cells appear to increase in number, yet lose repopulation capacity and skew toward myeloid over lymphoid progenitors.",
-              "Inflammaging raises interleukin-6, tumor necrosis factor-alpha, C-reactive protein and clotting factors. The suspected causes are chronic viruses, debris of cells, the secretions of senescent cells and falling sex hormones."
+              "Baseline inflammation rises, while the answer to a new infection falters. Naive responses suffer more than memory.",
+              "Marrow stem cells appear to increase in number, yet they lose repopulation capacity and skew toward myeloid cells.",
+              "The suspected causes are chronic viruses, debris of cells, the secretions of senescent cells and falling sex hormones."
             ]
           }
         ],
@@ -556,9 +556,9 @@
           {
             "title": "",
             "items": [
-              "Neutrophils live about five days. With age they move, engulf, kill and form extracellular traps less well, and they answer less to survival signals. In macrophages, more p38 mitogen-activated protein kinase disturbs the removal of dead cells.",
-              "Natural killer cells shift toward cytotoxic CD56-low over CD56-high subsets, yet per-cell killing drops, likely partly from reduced perforin recruitment.",
-              "Dendritic cells make high basal cytokines without further Toll-like receptor boosting; monocytes lose surface Toll-like receptor-1, while tissue context modifies macrophage responses."
+              "In the aging immune system, neutrophil chemotaxis falls. Asked in 2021.",
+              "Neutrophils also engulf, kill and form extracellular traps less well.",
+              "Natural killer cells shift toward cytotoxic CD56-low over CD56-high subsets, yet per-cell killing drops, likely partly from reduced perforin recruitment."
             ]
           }
         ],
@@ -579,9 +579,9 @@
           {
             "title": "",
             "items": [
-              "Recombinase activating genes cut and nonhomologous end joining repairs receptor DNA; positive selection keeps major histocompatibility recognition while negative selection deletes self-reactive clones.",
-              "When the thymus shrinks and fat replaces its epithelium, fewer new T cells leave it, and the excision circles fall. The pool shifts from naive CD45RA cells to memory CD45RO cells.",
-              "Latent cytomegalovirus drives oligoclonal expansions that shrink T cell receptor diversity (linked to shorter lifespan), while CD8 cells lose CD28 and downstream signaling."
+              "When the thymus shrinks and fat replaces its epithelium, fewer new T cells leave it.",
+              "The pool shifts from naive CD45RA cells to memory CD45RO cells.",
+              "Latent cytomegalovirus drives clonal expansions that shrink T cell receptor diversity, which is linked to a shorter lifespan."
             ]
           }
         ],
@@ -602,9 +602,8 @@
           {
             "title": "",
             "items": [
-              "Bone marrow B cells rearrange heavy then light chains for surface immunoglobulin M; activation-induced cytidine deaminase (AID) drives class switching and somatic hypermutation.",
-              "Human marrow B lymphopoiesis appears generally preserved, yet blood B cells, class-switched memory cells, day-seven plasmablasts, and AID (via lower E47) decline.",
-              "Monoclonal gammopathy affects up to 3% of people aged 50 or older and 5% of those aged 70 or older. Autoantibodies are more common too, and in frailty the repertoire of B cells is smaller."
+              "Human marrow seems to keep making B cells. Yet blood B cells, class-switched memory cells and plasmablasts decline.",
+              "Autoantibodies are more common, and in frailty the repertoire of B cells is smaller."
             ]
           }
         ],
@@ -618,9 +617,9 @@
           {
             "title": "",
             "items": [
-              "For influenza, the high-dose vaccine with four times the hemagglutinin and the vaccine with the adjuvant MF59 are better than the standard dose. The recombinant zoster vaccine with adjuvant loses no efficacy with age, unlike the live vaccine.",
-              "The 23-valent polysaccharide vaccine works without T cells, and no benefit against noninvasive pneumonia is proven. When the polysaccharide is linked to a carrier protein (CRM197, a nontoxic diphtheria toxin), T cells form a memory. The conjugate vaccine lowers both invasive and noninvasive disease from its strains.",
-              "The first messenger RNA vaccines against the coronavirus had an excellent initial efficacy at age 65 and over: 92% for BNT162b2 and 86% for mRNA-1273. Low-dose inhibition of the mechanistic target of rapamycin (mTOR) improves the antibody response to influenza vaccine."
+              "Influenza: the high-dose vaccine (four times the hemagglutinin) and the one with the adjuvant MF59 are better than the standard dose.",
+              "The recombinant zoster vaccine keeps protecting in old age, unlike the live vaccine.",
+              "A pneumococcal sugar linked to a carrier protein lets T cells form a memory. The 23-valent polysaccharide vaccine works without T cells."
             ]
           }
         ],
@@ -1126,10 +1125,9 @@
           {
             "title": "",
             "items": [
-              "Specs on: the Snellen chart is read in the patient's own glasses.",
-              "Half on a whisper: fewer than half repeated fails; a pass nearly excludes loss (negative likelihood ratio 0.03).",
-              "The patient fails the AudioScope by missing 1,000 or 2,000 hertz in both ears, or both tones in one ear.",
-              "Exam 2024: diabetes screening continues after 65; the first hearing screen is an office test, not audiometry."
+              "Hearing screening starts with a brief office test, not with a full audiologist's test. Asked in 2024.",
+              "Whisper test: repeating fewer than half fails. A pass nearly excludes a loss (negative likelihood ratio 0.03).",
+              "The patient fails the AudioScope by missing 1,000 or 2,000 hertz in both ears, or both tones in one ear."
             ]
           }
         ],
@@ -1151,8 +1149,8 @@
           {
             "title": "",
             "items": [
-              "Weigh every visit; measure height once.",
-              "Meals, not blood. In hospital, nurses report every day the percentage of the diet eaten. Albumin has a long half-life, about 18 days. It can drop acutely with inflammation. Prealbumin, with a half-life of about 2 days, may track the response. Neither test diagnoses malnutrition."
+              "In hospital, nurses report every day the percentage of the diet eaten.",
+              "Albumin has a long half-life, about 18 days, and can drop acutely with inflammation. Neither albumin nor prealbumin diagnoses malnutrition."
             ]
           }
         ],
@@ -1168,8 +1166,9 @@
           {
             "title": "",
             "items": [
-              "Spot: two yeses (any leak this year; leaks on several separate days).",
-              "Type: the Three Incontinence Questions (3IQ) are for women. They ask about the last 3 months. The commonest trigger names the type. Leaking most often with physical activity is stress. Leaking most often with the urge, before reaching the toilet, is urge. About equally with both is mixed."
+              "A leak: any leak this year, and leaks on several separate days.",
+              "The type: the Three Incontinence Questions (3IQ) are for women and ask about the last 3 months.",
+              "Leaking mostly with physical activity is stress, mostly with the urge is urge, and about equally with both is mixed."
             ]
           }
         ],
@@ -1185,8 +1184,8 @@
           {
             "title": "",
             "items": [
-              "Ask yearly: injurious fall, two or more falls, fear of falling; \"twice fallen\" best predicts injury.",
-              "Watch: hands-free rise from an armless chair, three 10-second stances, a nudge, a 360-degree turn."
+              "Ask every year about an injurious fall, two or more falls, and fear of falling.",
+              "Watch a rise from an armless chair without hands, three 10-second stances, a nudge and a 360-degree turn."
             ]
           }
         ],
@@ -1207,7 +1206,7 @@
           {
             "title": "",
             "items": [
-              "Cross arms and count (asked 2023, photo): the 30-second chair stand counts full rises with arms crossed; one rise then a 3-meter walk is the Timed Up and Go.",
+              "Full rises counted with the arms crossed: this is the chair stand test. Asked in 2023.",
               "Hold all four: feet together, semitandem, tandem, one leg, 10 seconds each.",
               "Faster pace: each 0.1 meters/second gained links to 12% lower mortality (observational)."
             ]
@@ -1231,8 +1230,8 @@
           {
             "title": "",
             "items": [
-              "A new symptom may be a side effect: trial off the suspect before adding a drug.",
-              "Screening Tool of Older Persons' Prescriptions (STOPP) flags harmful drugs; Screening Tool to Alert to Right Treatment (START) flags missing ones."
+              "The STOPP tool (Screening Tool of Older Persons' Prescriptions) flags harmful drugs.",
+              "The START tool (Screening Tool to Alert to Right Treatment) flags missing ones."
             ]
           }
         ],
@@ -1248,9 +1247,9 @@
           {
             "title": "",
             "items": [
-              "Shift the odds: a normal result lowers the probability of dementia, and an abnormal result raises it. An abnormal screen needs full testing.",
-              "Quick clock: Mini-Cog is 3 words plus a clock. Mild check: the Montreal Cognitive Assessment targets mild cognitive impairment; the Brief Alzheimer Screen misses it.",
-              "In hospital, screen on admission and then periodically. Use the Confusion Assessment Method. Recheck cognition several weeks after delirium."
+              "A normal result lowers the probability of dementia. An abnormal result raises it and needs full testing.",
+              "The Mini-Cog is 3 words plus a clock. The Montreal Cognitive Assessment targets mild cognitive impairment, which the Brief Alzheimer Screen misses.",
+              "In hospital, use the Confusion Assessment Method on admission and then periodically. Recheck cognition several weeks after delirium."
             ]
           }
         ],
@@ -1300,9 +1299,9 @@
           {
             "title": "",
             "items": [
-              "At 4 the person is slowed but needs no daily help. At 5 the help is with finances, transport and heavy housework. At 6 it covers all outside activities and keeping house. Bathing needs help too. At 7 all personal care is done by others. Even so, the person seems stable. At 8 the person is completely dependent and nearing death.",
-              "Nine means time left: under 6 months without severe frailty.",
-              "Exam 2026: lives alone, rollator, help with bathing, housework and outings is 6, not 4; age and living alone do not set the score."
+              "Living alone, needing escort outdoors and help with housework, shopping and cooking scores 6. Asked in 2026.",
+              "At 4 the person is slowed but needs no daily help. At 5 help is with finances, transport and heavy housework.",
+              "At 7 all personal care is done by others. At 8 the person is completely dependent and nearing death."
             ]
           }
         ],
@@ -1325,7 +1324,8 @@
             "title": "",
             "items": [
               "Fried's five: shrinking, weakness (grip), exhaustion, slowness (timed walk), low activity.",
-              "Vulnerable Elders Survey trap: any health-related difficulty with shopping, money, crossing a room, light housework or bathing scores 4, and age 85 or more scores 3; either alone flags vulnerability."
+              "Vulnerable Elders Survey: age 85 or more scores 3, so age alone can flag vulnerability.",
+              "Any health-related difficulty with shopping, money, crossing a room, light housework or bathing scores 4."
             ]
           }
         ],
@@ -1341,8 +1341,9 @@
           {
             "title": "",
             "items": [
-              "Support: who helps, paid or voluntary; watch for mistreatment. Expenses: may show as nonadherence, weight loss or self-neglect.",
-              "Environment: home safety, services, driving. Spirit: simply ask if it matters."
+              "Support: who helps, paid or voluntary. Watch for mistreatment.",
+              "Expenses may show as nonadherence, weight loss or self-neglect.",
+              "Environment: home safety, services and driving. Spirit: simply ask if it matters."
             ]
           }
         ],
@@ -1358,8 +1359,9 @@
           {
             "title": "",
             "items": [
-              "Goals: patient-set, measurable aims. Directives: wishes for serious illness and a named proxy; raise them early and before surgery.",
-              "Telehealth suits follow-up; examination and gait need a visit."
+              "Goals are measurable aims that the patient sets.",
+              "Directives hold the wishes for serious illness and name a proxy. Raise them early and before surgery.",
+              "When the diagnosis needs an examination, a telehealth visit is not enough."
             ]
           }
         ],
@@ -1393,10 +1395,9 @@
           {
             "title": "",
             "items": [
-              "Wards keep home: more living at home, fewer nursing-home admissions, little or no mortality effect.",
-              "Young-old visits save: home visits cut mortality at ages 73 to 78. With a clinical examination they also reduce functional decline. Outpatient CGA gives no survival gain.",
-              "Hip teams spare care: hip-fracture comanagement cuts discharge to a higher level of care.",
-              "Exam 2022: new cancer staged after a fall and lost independence: CGA next, not chemotherapy by protocol."
+              "New cancer after a fall and lost independence: after staging, do a comprehensive geriatric assessment. Asked in 2022.",
+              "Hospital geriatric wards: more patients living at home, fewer in nursing homes, and little or no effect on mortality.",
+              "Home visits cut mortality at ages 73 to 78. Outpatient assessment gives no survival gain."
             ]
           }
         ],
@@ -2066,7 +2067,7 @@
           {
             "title": "",
             "items": [
-              "A very old patient with COPD needs influenza vaccine, and the 13-valent and the 23-valent vaccine once each. Asked in 2023.",
+              "Besides the influenza vaccine, an older patient needs the 13-valent and the 23-valent pneumococcal vaccine, once each. Asked in 2023.",
               "When an earlier dose is in doubt, vaccinating again is allowed. Asked in 2020.",
               "Now in Israel: one 20-valent dose from age 65 (or 18 at risk), at least 1 year after earlier pneumococcal shots."
             ]
@@ -2100,7 +2101,7 @@
           {
             "title": "",
             "items": [
-              "Vaccinate the wife of a zoster patient too: it lowers her risk of postherpetic neuralgia. Asked in 2020.",
+              "Vaccinate a healthy older woman against zoster: it also lowers her risk of postherpetic neuralgia. Asked in 2020.",
               "Meningococcal vaccine is for older adults with risk factors, not for all of them. Asked in 2022.",
               "Influenza vaccine every year. High-dose or adjuvanted vaccine may boost the response from 65. Guillain–Barré syndrome adds an estimated 1 to 2 cases per million."
             ]
@@ -2742,7 +2743,7 @@
           {
             "title": "",
             "items": [
-              "Suspected neglect by the son who is guardian: admit for at least 24 hours and report it. Asked in 2026.",
+              "Suspected neglect, even by a legal guardian: admit for at least 24 hours and report it. Asked in 2026.",
               "Trap: dehydration, poor medical control or malnutrition may point to neglect, even without injury."
             ]
           }
@@ -2830,9 +2831,9 @@
           {
             "title": "",
             "items": [
-              "The goals of care balance safety, autonomy, function and dignity. They differ between short-stay patients and long-stay residents, because the groups are so different.",
-              "Mental and functional status count at least as much as the medical diagnoses. The daily observations of nursing assistants are vital for an individual care plan.",
-              "Weigh the risks first. Imaging may need sedation. Nitrates can cause falls with postural hypotension. Sugar is hard to control when intake fluctuates. Tight targets can harm the very old."
+              "The goals of care balance safety, autonomy, function and dignity. They differ between short-stay patients and long-stay residents.",
+              "Mental and functional status count at least as much as the medical diagnoses.",
+              "Nitrates can cause falls with postural hypotension. Sugar is hard to control when intake fluctuates, and tight targets can harm the very old."
             ]
           }
         ],
@@ -2847,9 +2848,8 @@
           {
             "title": "",
             "items": [
-              "See the resident within 72 hours, or 1 week at most. Then visit every month for 90 days. The care plan is made within 2 weeks and reviewed every quarter.",
-              "In an acute change, a physician, nurse practitioner or physician assistant at the bedside is better than a phone call. First think of infection, dehydration and side effects of drugs.",
-              "Send the clinical face sheet with every transfer. Write notes in the SOAP form (subjective, objective, assessment and plan), and bring the direct-care staff into quality improvement."
+              "In an acute change, a clinician at the bedside is better than a phone call. First think of infection, dehydration and side effects of drugs.",
+              "Write notes in the SOAP form: subjective, objective, assessment and plan. Send the clinical face sheet with every transfer."
             ]
           }
         ],
@@ -2864,9 +2864,9 @@
           {
             "title": "",
             "items": [
-              "Leave out a yearly screening test if its benefit comes later than the life expectancy. Weigh long-stay residents every month. Review physical, sensory, dental and mental status every year.",
-              "Give influenza vaccine yearly to residents and staff. Start antivirals within 24 to 48 hours of a suspected outbreak. Give a tetanus booster every 10 years, or every 5 with a tetanus-prone wound.",
-              "Never give continuous preventive antibiotics for a chronic catheter. Avoid routine urine cultures without symptoms and fixed monthly changes. Where it is practical, prefer intermittent catheterization."
+              "For a neurogenic bladder after paraplegia, the preventive step is intermittent catheterization. Asked in 2025.",
+              "Skip a yearly screening test if its benefit comes later than the life expectancy. Never give continuous preventive antibiotics for a chronic catheter.",
+              "Give influenza vaccine yearly to residents and staff. Start antivirals within 24 to 48 hours of a suspected outbreak."
             ]
           }
         ],
@@ -2888,9 +2888,9 @@
           {
             "title": "",
             "items": [
-              "Adverse events cluster in the first 1–2 months after admission, and early readmissions are common. Every transfer to hospital brings a risk of delirium and deconditioning.",
-              "The INTERACT program (Interventions to Reduce Acute Care Transfers) covers 10 conditions. It works by early detection, care on site, advance planning, documentation, communication and a fit into the daily work.",
-              "Respiratory alert: temp >38.1 °C, apical HR >100 or <50/min, RR >28 or <10/min, systolic BP <90 or >200 mm Hg, SpO2 <90%, glucose <70 or >300 mg/dL, or unable to eat/drink."
+              "Adverse events cluster in the first 1–2 months after admission. Every transfer to hospital brings a risk of delirium and deconditioning.",
+              "The INTERACT program (Interventions to Reduce Acute Care Transfers) works by early detection, care on site and advance planning.",
+              "A resident who becomes unable to eat or drink is an alert sign, like abnormal vital signs."
             ]
           }
         ],
@@ -2905,9 +2905,9 @@
           {
             "title": "",
             "items": [
-              "Ethical dilemmas come up every day, also with capable residents. They concern autonomy, the capacity to decide, the surrogate's decisions, quality of life and how intensive treatment should be.",
-              "There is no standard test of capacity for these residents. A facility should have or join an ethics committee, which guides policy and difficult cases.",
-              "Following early COVID-19 pandemic staffing shortages (when positive viral tests or close exposure required ≥14-day staff work quarantines), eight preparedness priorities include an infection preventionist, telemedicine, deprescribing, Do Not Hospitalize orders, and smaller homelike units."
+              "Ethical dilemmas come up every day, also with capable residents: autonomy, capacity, surrogate decisions, quality of life and intensity of treatment.",
+              "There is no standard test of capacity for these residents. A facility should have or join an ethics committee.",
+              "Outbreak priorities: an infection preventionist in each home, telemedicine, deprescribing, Do Not Hospitalize orders and smaller homelike units."
             ]
           }
         ],
@@ -2922,9 +2922,9 @@
           {
             "title": "",
             "items": [
-              "Nursing needs chronic medical follow-up plus immobility, incontinence, or pathologic gait; Cognitively Frail means ambulatory dementia needing full daily help and 24-hour supervision.",
-              "Never assign permanent Nursing or Cognitively Frail labels during acute illness or delirium; hospital geriatricians set Complex Nursing, while only District Geriatricians approve Codes.",
-              "Rehabilitation needs geriatrics or rehabilitation specialists; chronic ventilation needs pulmonology or respiratory intensive care (never geriatrics alone); emergency returns halt for abuse or unlicensed homes."
+              "Only the district geriatrician approves a status for a Health Ministry Code. Asked in 2023. Again in 2021. Again in 2020.",
+              "Cognitively frail means a patient who walks, needs full help and needs supervision at all hours. Asked in 2022. Again in 2020.",
+              "A man with schizophrenia from youth who needs guidance in daily tasks counts as mentally disabled. Asked in 2024."
             ]
           }
         ],
@@ -2980,9 +2980,9 @@
           {
             "title": "",
             "items": [
-              "Complex nursing requires permanent Nursing or Cognitively Frail status plus one of seven: instability, stage 3–4 pressure ulcer, prolonged intravenous therapy, or dialysis.",
-              "The other conditions are actively treated cancer, transfusions more than once a month, and a tracheostomy, bilevel positive airway pressure, or suction more than once a day. Rehabilitation potential excludes complex nursing.",
-              "Pressure ulcers or feeding tubes (unless preventing therapy) and temporary non-weight-bearing do not delay rehabilitation; inpatient minimums are 14 orthopedic or 25 neurological days (neurological inpatient threshold: Barthel Index <16)."
+              "A patient who can cooperate goes to rehabilitation despite deep pressure ulcers. Asked in 2025.",
+              "A dependent patient with a tracheostomy, weaned and needing no suction, goes to complex nursing. Asked in 2024.",
+              "Partly dependent after rehabilitation: frail, apply to the Welfare Ministry. Dialysis alone does not make it complex nursing. Asked in 2026."
             ]
           }
         ],
@@ -3028,9 +3028,9 @@
           {
             "title": "",
             "items": [
-              "In Israel, 95% of dependent elders stay home (4% of 65+ live in institutions); Welfare places Frail, Ministry Code subsidizes Nursing and Cognitively Frail.",
-              "Code means-testing draws income, vacant real estate (5-year gift lookback), assets, then adult children; 2018 abolished entrance fees and guarantors (37% pension minimum).",
-              "Health maintenance organizations fund rehabilitation (no daily copayment), subacute, complex nursing, ventilation, and residents' basket drugs, tests, specialists, hearing aids, and positive-airway devices."
+              "For a ward resident, the health fund pays the drugs, urine bags, specialist visits and hearing aids. Asked in 2023. Again in 2022.",
+              "Funding of a nursing ward depends on the income of the patient and of the children. Asked in 2020.",
+              "Welfare places the frail. A Health Ministry Code subsidizes the nursing and the cognitively frail patient."
             ]
           }
         ],
@@ -4074,9 +4074,9 @@
           {
             "title": "",
             "items": [
-              "Limits shrank: healthy older adults on no medications, ≤3 drinks a day and ≤7 a week; then ≤2 (men) and ≤1 (women) for all adults; Israel's Ministry of Health now advises older adults to avoid alcohol.",
+              "The old limit for a healthy older adult on no drugs was 3 drinks a day and 7 a week. Now the advice is that less is better.",
               "Alcohol is out before driving, with drugs that interact, in an illness that forbids it, in recovery, or when the patient cannot control the intake.",
-              "Older adults who misuse prescription drugs rely on their own physicians much more than younger adults do. The misuse is often unintentional: overprescription, dosing errors and mix-ups."
+              "The misuse of prescription drugs is often unintentional: overprescription, dosing errors and mix-ups."
             ]
           }
         ],
@@ -4085,15 +4085,15 @@
       },
       {
         "title": "Risk factors, pharmacokinetics, and drug interactions",
-        "mnemonic": "Sick quitters skew the data: sick people stop drinking, so drinkers look healthier than they are.",
+        "mnemonic": "Less water, more fat: the drink hits harder, and diazepam stays longer.",
         "page": "319–321",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ill people stop drinking (\"sick quitters\"), so drinkers look healthier in observational studies.",
-              "An older body holds less water, so each drink gives a higher blood alcohol. It holds more fat, so diazepam sedates longer. The result is lower tolerance, and the patient notices the impairment less.",
-              "Pairs to remember: alcohol with niacin flushes, and alcohol with nitrates drops the pressure. Opioids with sedatives oversedate. Alcohol with benzodiazepines adds injury and cognitive harm."
+              "An older body holds less water, so each drink gives a higher blood alcohol.",
+              "It holds more fat, so diazepam sedates longer.",
+              "Alcohol with benzodiazepines adds injury and cognitive harm."
             ]
           }
         ],
@@ -4108,8 +4108,7 @@
           {
             "title": "",
             "items": [
-              "Exam 2026: alert 90-year-old on venlafaxine, mirtazapine, quetiapine and scheduled clonazepam: clonazepam goes first; intact cognition does not excuse a benzodiazepine (American Geriatrics Society Beers 2023).",
-              "Beers exceptions: seizures, rapid eye movement sleep behavior disorder, benzodiazepine or alcohol withdrawal, severe generalized anxiety, periprocedural anesthesia; quetiapine is allowed as an adjunct in major depression.",
+              "An alert, very old woman on several sedating drugs: reduce clonazepam first. Intact cognition does not excuse it. Asked in 2026.",
               "Physical dependence is not addiction. Regular use can cause it without a substance use disorder, so taper and never stop abruptly."
             ]
           }
@@ -4133,7 +4132,7 @@
             "title": "",
             "items": [
               "Speak about it as about diabetes, a chronic, relapsing disease. Avoid \"abuse\", \"addict\", \"junkie\" and \"clean\" or \"dirty\".",
-              "CAGE misses binge drinking and cannot tell past use from current use. CAGE-AID, which includes drugs, has not been tested in older adults.",
+              "CAGE misses binge drinking and cannot tell past use from current use.",
               "A positive screen is not a diagnosis. The next step is a full assessment, which includes cognition and the risk of falls."
             ]
           }
@@ -4150,7 +4149,7 @@
             "title": "",
             "items": [
               "A patient with one criterion does not reach the threshold (a \"diagnostic orphan\"), but a brief intervention is still worthwhile.",
-              "The criteria miss older adults. Their tolerance falls instead of rising, retirement hides failure at work, problems are blamed on aging, and withdrawal is subtle and long."
+              "Trap: the criteria miss older adults. Their tolerance falls instead of rising, and withdrawal is subtle and long."
             ]
           }
         ],
@@ -4165,9 +4164,9 @@
           {
             "title": "",
             "items": [
-              "Brief interventions, from 15 minutes to four 1-hour sessions, suit unhealthy use without a disorder. When you suspect a disorder, refer the patient.",
-              "Cognitive-behavioral therapy (CBT) for older adults goes more slowly, with notes and summaries. Motivational interviewing is harder when drinking is \"one last pleasure\".",
-              "An older adult in alcohol or benzodiazepine withdrawal needs inpatient or closely monitored care. Alcohol withdrawal starts within 5 to 10 hours and peaks on day 2 or 3. Treat it with benzodiazepines. Add thiamine. Avoid antipsychotics, which may raise the risk of seizures."
+              "An older adult in alcohol or benzodiazepine withdrawal needs inpatient or closely monitored care.",
+              "Alcohol withdrawal starts within 5 to 10 hours and peaks on day 2 or 3.",
+              "Brief interventions suit unhealthy use without a disorder. When you suspect a disorder, refer the patient."
             ]
           }
         ],
@@ -4182,9 +4181,9 @@
           {
             "title": "",
             "items": [
-              "Naltrexone now: it is the only AUD drug tested in older adults, in short-term trials. It can be started while the patient still drinks. It needs 7 to 10 opioid-free days. Do not give it with prescribed opioids, acute hepatitis or liver failure.",
-              "Acamprosate after: it works best after initial abstinence. It eases protracted withdrawal. It needs dosing three times a day and a lower dose in renal insufficiency. It can be used in liver disease and with opioids. Adherence may be hard.",
-              "Avoid disulfiram. Its reaction with alcohol (flushing, tachycardia, swings of blood pressure) is dangerous for an older heart and liver."
+              "Naltrexone can be started while the patient still drinks. Do not give it with prescribed opioids, acute hepatitis or liver failure.",
+              "Acamprosate works best after initial abstinence. It can be used in liver disease and with opioids.",
+              "Avoid disulfiram. Its reaction with alcohol is dangerous for an older heart and liver."
             ]
           }
         ],
@@ -4199,9 +4198,9 @@
           {
             "title": "",
             "items": [
-              "Medications for opioid use disorder come before counseling alone. They cut mortality. Buprenorphine's ceiling effect makes respiratory depression and overdose less likely than with methadone. It is likely safer with ventricular arrhythmias. It needs no renal dose adjustment.",
-              "Give a naloxone kit and training from 50 morphine milligram equivalents (MME) a day, or when the patient also takes a benzodiazepine. The family and caregivers can be trained too.",
-              "Tobacco (adult data): varenicline is the best single drug, varenicline plus nicotine replacement therapy (NRT) the best combination, two NRTs beat one."
+              "Medications for opioid use disorder come before counseling alone. They cut mortality.",
+              "Buprenorphine needs no renal dose adjustment, and it is likely safer with ventricular arrhythmias.",
+              "Tobacco (adult data): varenicline is the best single drug."
             ]
           }
         ],
@@ -4216,8 +4215,8 @@
           {
             "title": "",
             "items": [
-              "Some studies suggest older adults do better than younger ones in specialized, age-tailored treatment.",
-              "Return to use is common. Adjust the treatment and bring the patient back in, without judgment."
+              "Return to use is common. Adjust the treatment and bring the patient back in, without judgment.",
+              "Some studies suggest older adults do better than younger ones in specialized, age-tailored treatment."
             ]
           }
         ],
@@ -5865,8 +5864,9 @@
           {
             "title": "",
             "items": [
-              "Presbyphagia is the slower swallow of a healthy older person, and globus is the feeling of a lump. Calling either of them dysphagia can lead to overtreatment.",
-              "In silent aspiration, material passes below the true vocal folds without a cough or throat clearing. A quiet meal therefore does not rule it out."
+              "About 30% of patients with dysphagia after a stroke can have silent aspiration. Asked in 2020.",
+              "Silent aspiration passes below the true vocal folds without a cough, so a quiet meal does not rule it out.",
+              "Presbyphagia and globus are not dysphagia. Calling them so can lead to overtreatment."
             ]
           }
         ],
@@ -5906,7 +5906,7 @@
             "title": "",
             "items": [
               "The older swallow is slower but not unsafe. The pharynx starts later, so the bolus can pool beside an open airway.",
-              "The reserve is the gap between the maximal pressure of the tongue, which falls with age, and the pressure of a swallow, which stays the same. Drugs that act on the brain, a nasogastric tube, a tracheostomy or frailty use it up.",
+              "Drugs that act on the brain, a nasogastric tube, a tracheostomy or frailty use up the swallowing reserve.",
               "Thin liquids such as water and tea run ahead of the slow swallow."
             ]
           }
@@ -5922,9 +5922,9 @@
           {
             "title": "",
             "items": [
-              "The pressure of the tongue goes with the strength of the hand grip, so sarcopenia and frailty predict dysphagia.",
-              "Older adults swallow more often while they breathe in, so material can enter the airway when the breathing starts again.",
-              "Vertebral osteophytes alone rarely cause dysphagia. Feeding a delirious patient can be a disaster."
+              "A hiatal hernia raises the risk of aspiration after surgery. Asked in 2026.",
+              "Tongue pressure goes with hand-grip strength, so sarcopenia and frailty predict dysphagia.",
+              "Older adults swallow more often while they breathe in, so material can enter the airway."
             ]
           }
         ],
@@ -5956,8 +5956,9 @@
           {
             "title": "",
             "items": [
-              "Fatigable chewing, ptosis and diplopia that worsen late in the day and improve with rest; reflexes and sensation are spared.",
-              "Order acetylcholine receptor antibodies first; if negative, muscle-specific kinase, then LRP4 (lipoprotein receptor-related protein 4); image the chest for thymoma."
+              "Difficulty swallowing with ptosis or diplopia calls for anti-acetylcholine receptor antibodies. Asked in 2023. Again in 2025.",
+              "Chewing that tires, ptosis and diplopia worsen late in the day and improve with rest. Reflexes and sensation are spared.",
+              "If they are negative, test muscle-specific kinase, then LRP4 (lipoprotein receptor-related protein 4)."
             ]
           }
         ],
@@ -6008,8 +6009,8 @@
           {
             "title": "",
             "items": [
-              "When the problem is in the mouth, the swallow cannot start. In the throat, the patient chokes at once or a little later. In the chest, food sticks behind the sternum seconds after the swallow.",
-              "Trouble with solids only means a mechanical cause. If it comes and goes, think of a ring, and if it gets worse, of a stricture or cancer. Trouble with solids and liquids means a motility disorder.",
+              "Mouth: the swallow cannot start. Throat: choking at once or a little later. Chest: food sticks behind the sternum seconds later.",
+              "Solids only means a mechanical cause: a ring if it comes and goes, a stricture or cancer if it gets worse.",
               "In a frail patient, depression or early parkinsonism can look the same: only weight loss and slow eating."
             ]
           }
@@ -6025,8 +6026,8 @@
           {
             "title": "",
             "items": [
-              "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing, choking.",
-              "The evidence does not support routine bedside screening of all inpatients aged 65 or older without stroke or Parkinson disease. Such a test can be falsely normal, and it does not show what is wrong with the swallow."
+              "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing and choking.",
+              "Routine bedside screening is not supported for all inpatients aged 65 or older without stroke or Parkinson disease."
             ]
           }
         ],
@@ -6042,7 +6043,7 @@
             "title": "",
             "items": [
               "The bedside examination only raises a suspicion, because silent aspiration gives no cough.",
-              "Videofluoroscopy (modified barium swallow) is used most, and it tests postures and textures. Fiberoptic endoscopic evaluation of swallowing (FEES) is portable and uses real food, but during the swallow itself the view is lost."
+              "Videofluoroscopy is used most, and it tests postures and textures. Endoscopic evaluation (FEES) is portable and uses real food."
             ]
           }
         ],
@@ -6057,8 +6058,9 @@
           {
             "title": "",
             "items": [
-              "Turn the head toward the weak side. Tuck the chin when the parts of the swallow are not coordinated. Do not tip the head back, and use a cut-out cup or a straw.",
-              "Exercise builds the reserve and does not drain it. It includes tongue strengthening, expiratory muscle training and head lifts."
+              "Turn the head toward the weak side. Tuck the chin when the parts of the swallow are not coordinated.",
+              "Do not tip the head back, and use a cut-out cup or a straw.",
+              "Exercise builds the reserve: tongue strengthening, expiratory muscle training and head lifts."
             ]
           }
         ],
@@ -6073,8 +6075,9 @@
           {
             "title": "",
             "items": [
-              "On the screen, honey-thick liquid stopped aspiration best. Yet pneumonia over 3 months was the same as with the chin-down posture, and thickened liquids caused more dehydration.",
-              "Free water between meals, after mouth care, was tested only in small groups in rehabilitation who could walk and had intact cognition."
+              "On the screen, honey-thick liquid stopped aspiration best. Yet pneumonia over 3 months was the same as with the chin-down posture.",
+              "Thickened liquids caused more dehydration.",
+              "Free water between meals, after mouth care, was tested only in small groups who could walk and had intact cognition."
             ]
           }
         ],
@@ -6089,9 +6092,9 @@
           {
             "title": "",
             "items": [
-              "Take pills sitting up, with plenty of water. Check which tablets may be crushed.",
-              "Clean the mouth several times daily, although a nursing-home brushing-plus-chlorhexidine trial did not lower pneumonia.",
-              "Trap: antipsychotics, sedatives and unneeded proton pump inhibitors raise risk; angiotensin-converting enzyme inhibitors may protect by boosting cough."
+              "Starting omeprazole does not help to prevent aspiration pneumonia. Asked in 2020.",
+              "With poor oral hygiene after strokes, careful mouth care may lower the risk of aspiration pneumonia. Asked in 2025.",
+              "Take pills sitting up, with plenty of water. Angiotensin-converting enzyme inhibitors may protect by boosting cough."
             ]
           }
         ],
@@ -6118,8 +6121,9 @@
           {
             "title": "",
             "items": [
-              "The swallow test alone does not decide. Weigh autonomy, dignity and quality of life. The wishes of a competent patient come before those of the family.",
-              "There is no evidence that a tube prolongs survival in dementia, or that placing it early helps recovery after a stroke. It still carries a risk of diarrhea and pressure ulcers."
+              "In advanced dementia, tube feeding raises the risk of pressure ulcers. Asked in 2025.",
+              "There is no evidence that a tube prolongs survival in dementia, or that early placement helps recovery after a stroke.",
+              "The swallow test alone does not decide. The wishes of a competent patient come before those of the family."
             ]
           }
         ],
@@ -6146,7 +6150,8 @@
           {
             "title": "",
             "items": [
-              "American Geriatrics Society: offer careful hand feeding, not percutaneous tubes, in advanced dementia; tubes are associated with agitation, restraints and new pressure ulcers.",
+              "Tube feeding sometimes requires chemical or physical restraint. Asked in 2020.",
+              "Offer careful hand feeding, not percutaneous tubes, in advanced dementia.",
               "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated."
             ]
           }
@@ -6414,9 +6419,8 @@
           {
             "title": "",
             "items": [
-              "Among the reasons that people need help with activities of daily living (ADLs), vision loss is third, after arthritis and heart disease.",
-              "Compared with sighted peers, they are twice as likely to have difficulty walking, and three times as likely to struggle to get outside or make a meal.",
-              "About 60% of visually impaired adults who live in the community have another impairment too: hearing, falls, stamina or cognition.",
+              "Among the reasons for needing help with daily activities, vision loss is third, after arthritis and heart disease.",
+              "Compared with sighted peers, they are twice as likely to have difficulty walking, and three times as likely to struggle to get outside.",
               "Most keep some useful vision, so rehabilitation is worth the effort."
             ]
           }
@@ -6432,10 +6436,9 @@
           {
             "title": "",
             "items": [
-              "Slower focusing, confusion of dark colors and slow adaptation to the dark are normal aging. A clear drop in corrected high-contrast acuity is disease.",
-              "Spectacles do not fix most changes of aging, such as clouded media, scattered light and a small pupil.",
-              "Pale pill colors are hard to tell apart. So are navy, black and brown. Ask how she tells her tablets apart.",
-              "When going from bright light into a dim room, take the sunglasses off inside, and wait before walking."
+              "A fall in visual acuity is not normal aging. Asked in 2020.",
+              "Spectacles do not fix most changes of aging. Pale pill colors are hard to tell apart, so ask how the patient tells tablets apart.",
+              "Going from bright light into a dim room, take the sunglasses off inside, and wait before walking."
             ]
           }
         ],
@@ -6474,10 +6477,9 @@
           {
             "title": "",
             "items": [
-              "Patients with age-related macular degeneration (AMD) who lost the center in both eyes usually look with another spot of the retina, the preferred retinal locus (PRL). Some patients do not even know that a scotoma exists.",
-              "In diabetic retinopathy, sudden \"smoky vision\", a \"dropped veil\" or \"black or red strings\" mean a hemorrhage.",
-              "Operate on a cataract when it interferes with the patient's life. In most patients an intraocular lens restores normal acuity.",
-              "Glaucoma takes the peripheral field. The patient may bump into things that lie in the lost part. People who suddenly pop into view can startle the patient."
+              "Macular disease: after losing the center in both eyes, patients usually look with another spot of the retina, sometimes unaware of the scotoma.",
+              "Diabetic retinopathy: sudden smoky vision, a dropped veil or black or red strings mean a hemorrhage.",
+              "Glaucoma takes the peripheral field. Operate on a cataract when it interferes with the patient's life."
             ]
           }
         ],
@@ -6493,9 +6495,8 @@
             "title": "",
             "items": [
               "Patients often do not know that a part of the field is missing, and only perimetry finds it.",
-              "Hemianopsia is the commonest field loss, then quadranopsia, then paracentral scotoma.",
               "Neglect shows as a half-shaved face or a half-dressed body.",
-              "After a traumatic brain injury (TBI), a visual deficit that nobody noticed makes cognitive and motor tests look worse than they are."
+              "After a traumatic brain injury, a visual deficit that nobody noticed makes cognitive and motor tests look worse than they are."
             ]
           }
         ],
@@ -6504,15 +6505,14 @@
       },
       {
         "title": "Geriatrician screening, dual referral, and functional exam",
-        "mnemonic": "Use logarithmic acuity and the Pelli-Robson chart. Refer to an eye specialist and a rehabilitation professional.",
+        "mnemonic": "Refer to an eye specialist and to a rehabilitation professional. In the room, speak, do not point.",
         "page": "474–478",
         "groups": [
           {
             "title": "",
             "items": [
-              "Refer even with good acuity when field loss, low contrast, glare, slow adaptation or TBI limit function. A patient with macular disease who is waiting for cataract surgery may benefit from training before it.",
-              "In clinic, face her and speak directly to her. Say your name on coming in, and tell her when you leave. Never leave her standing without a wall or furniture near to touch. Instead of pointing, say \"the red chair against the white wall to your right\".",
-              "In nursing homes, one study estimated that only 25% of eligible residents were referred. Another found that complaining about vision made no difference to the referral rate.",
+              "Say your name on coming in, tell the patient when you leave, and replace pointing with concrete words.",
+              "Never leave the patient standing without a wall or furniture near to touch.",
               "Israel: blind certificate = total blindness, better-eye acuity 3/60 or worse, or a field of 20° or less (Welfare Ministry directive 6.3)."
             ]
           }
@@ -6522,7 +6522,7 @@
       },
       {
         "title": "Low-vision devices, safety, and reading rehabilitation",
-        "mnemonic": "Stand magnifiers need bifocals. A reverse telescope shrinks the image to widen the field.",
+        "mnemonic": "Train, do not just prescribe. Never walk while looking through a telescope.",
         "page": "478–482",
         "groups": [
           {
@@ -6530,8 +6530,7 @@
             "items": [
               "Guided training works better than a prescription alone. Lend the device for a trial at home first.",
               "Never walk while looking through a monocular or binoculars. With a severe tremor, aids mounted on spectacles are better.",
-              "Closed-circuit television (CCTV) gives the most magnification and the widest field.",
-              "Reading is the main goal. A patient reads faster with a PRL below the scotoma. The size of the macular atrophy limits the speed, but not the understanding."
+              "Closed-circuit television (CCTV) gives the most magnification and the widest field."
             ]
           }
         ],
@@ -6540,7 +6539,7 @@
       },
       {
         "title": "Accessible lighting, contrast, safety, and room orientation",
-        "mnemonic": "Light grows weaker with distance, so bring the lamp close.",
+        "mnemonic": "Lost the center? Make it bigger. Lost the edges? Step back. And shut the half-open door.",
         "page": "482–484",
         "groups": [
           {
@@ -6548,8 +6547,7 @@
             "items": [
               "For central vision loss, make things larger or move closer. For peripheral loss with good acuity, make the image smaller or move farther away.",
               "Keep doors fully open or fully closed. A narrow visual field can miss a half-open door.",
-              "Let her preference decide the bulb type. A study found no difference in objective reading performance between types of light.",
-              "To learn a room, start at the door and name each wall by what is on it, such as \"bed wall\". Do not rush."
+              "To learn a room, start at the door and name each wall by what is on it. Do not rush."
             ]
           }
         ],
@@ -6558,15 +6556,14 @@
       },
       {
         "title": "Psychosocial adaptation, family support, and palliative care",
-        "mnemonic": "Family keeps the magnifier in use.",
+        "mnemonic": "Leave every aid where it always lies. A patient who finds the coin and hits the door is not pretending.",
         "page": "479, 484–487",
         "groups": [
           {
             "title": "",
             "items": [
-              "Loss theory says she must grieve first and only then start rehabilitation. Confidence theory says that successful rehabilitation itself lowers depression.",
               "A patient who picks up a coin but walks into a half-open door has lost the peripheral field and is not pretending.",
-              "At the bedside in palliative care, keep spectacles, magnifiers and other aids within reach and always in the same place. The same is true for the phone and the call bell. Do not move them.",
+              "In palliative care, keep spectacles, magnifiers, the phone and the call bell within reach, always in the same place.",
               "To guide a patient, offer your elbow and walk one step ahead, at the patient's pace."
             ]
           }
@@ -6701,9 +6698,9 @@
           {
             "title": "",
             "items": [
-              "In the interactive biopsychosocial model (IBM), illness and drugs can harm sexual life, while intimacy, and even aging, may help health. Always ask about the partner's health too.",
-              "Trap: an inactive heterosexual couple most often blames the man's health, not hers.",
-              "Older women expect the physician to raise sex. They worry that doctors assume they are asexual, that the exam will hurt, or that their sexual orientation will harm the relationship with the doctor."
+              "Always ask about the partner's health too.",
+              "Older women expect the physician to raise sex.",
+              "Trap: an inactive heterosexual couple most often blames the man's health, not hers."
             ]
           }
         ],
@@ -6718,7 +6715,6 @@
           {
             "title": "",
             "items": [
-              "Among people with cognitive impairment, men more often have a partner than women. Many who have a partner stay sexually active, and some have sex only because they feel obliged.",
               "In long-term care, homes that respect rights give private rooms and train their staff. Cognitive impairment raises the risk of exploitation.",
               "In palliative care, sex hormones may be offered even after an estrogen-sensitive cancer. Give the breakthrough analgesic before sex."
             ]
@@ -6735,9 +6731,9 @@
           {
             "title": "",
             "items": [
-              "Check the denominator: partnered women stay active, but overall rates fall because partners die first (Israel: about 70% of women aged ≥85 are widowed).",
-              "Viral sexually transmitted infections (herpes simplex virus 2, human papillomavirus, human immunodeficiency virus [HIV]) are more common than bacterial ones. An atrophic mucosa tears easily, which lets HIV in.",
-              "Skip spermicide condoms after menopause (shorter shelf-life; linked to urinary tract infection in younger women); barriers are single-use."
+              "Viral infections (herpes simplex virus 2, human papillomavirus, HIV) are more common than bacterial ones.",
+              "An atrophic mucosa tears easily, which lets HIV in.",
+              "Skip spermicide condoms after menopause."
             ]
           }
         ],
@@ -6752,9 +6748,8 @@
           {
             "title": "",
             "items": [
-              "Intimate partner violence (IPV) is more likely without a partner, with cognitive impairment or in an institution. Trauma can lead to vaginismus, dyspareunia and anorgasmia.",
               "In acute care, suspect abuse when an injury has no explanation, when visits are repeated and vague, in acute confusion, or when a companion interferes.",
-              "Israel: a physician must report suspected abuse of a helpless person by a carer to a social worker or the police (Penal Law §368d); state this limit before she discloses."
+              "Israel: a physician must report suspected abuse of a helpless person by a carer to a social worker or the police. State this limit before the patient discloses."
             ]
           }
         ],
@@ -6763,16 +6758,15 @@
       },
       {
         "title": "Sexual response cycles and systemic disease links",
-        "mnemonic": "Basson bends the line: desire may follow arousal. Aging men need more touch and time.",
+        "mnemonic": "After a heart attack, a word from her doctor brings sex back. Blood pressure pills are rarely to blame.",
         "page": "511–515",
         "groups": [
           {
             "title": "",
             "items": [
-              "Serotonin slows desire, orgasm and genital congestion. Dopamine, oxytocin and nitric oxide speed them up.",
               "After a heart attack, the best single predictor that a woman resumes sex is the advice of her physician.",
               "No class of antihypertensive drugs is consistently linked to sexual dysfunction in women, so treat the blood pressure.",
-              "With hip or spine disease, suggest lying on the side or sex without penetration. After a long break from sex, ask about leakage of stool or urine."
+              "With hip or spine disease, suggest lying on the side or sex without penetration."
             ]
           }
         ],
@@ -6787,10 +6781,9 @@
           {
             "title": "",
             "items": [
-              "Exam 2021: skin collagen loss tracks years since menopause, not chronological age, and estrogen restores it.",
+              "Skin collagen is lost markedly in the first 5 years after menopause. Asked in 2021.",
               "In the genitourinary syndrome of menopause (GSM) there is less glycogen and there are fewer lactobacilli, so the pH rises and vaginitis becomes more likely.",
-              "When symptoms persist, or there is bleeding after sex, examine the patient. Lichen sclerosus, an infection or cancer can look like GSM.",
-              "Serum androgen levels do not predict sexual function."
+              "When symptoms persist, or there is bleeding after sex, examine the patient. Lichen sclerosus, an infection or cancer can look like GSM."
             ]
           }
         ],
@@ -6812,9 +6805,7 @@
           {
             "title": "",
             "items": [
-              "The extended model (Ex-PLISSIT) gives permission again at every step.",
               "For the diagnosis, the distress of the woman herself counts. A dissatisfied partner or infrequent sex alone does not.",
-              "DSM-5 joined dyspareunia and vaginismus into genito-pelvic pain/penetration disorder, the only one without a generalized or situational specifier. It also joined desire and arousal into interest/arousal disorder.",
               "First treat incontinence, atrophy, poor sleep and depression. This can make up for the side effects of drugs."
             ]
           }
@@ -6831,8 +6822,6 @@
             "title": "",
             "items": [
               "First talk with her alone, and with the partner only if she allows it.",
-              "The Derogatis distress scale is not validated in older women, so use the measures of the Patient-Reported Outcomes Measurement Information System (PROMIS).",
-              "For orgasmic disorder, teach masturbation (\"sexual skills training\"). Remember that women aged 75 or older often report little experience with it.",
               "Vaginal lasers are not approved for vulvovaginal atrophy and belong only in a randomized trial. A warning in 2018 reported injuries."
             ]
           }
@@ -6849,9 +6838,7 @@
             "title": "",
             "items": [
               "Low-dose vaginal estrogen needs no routine progestogen, but any postmenopausal bleeding needs evaluation (endometrial trials go only to 1 year).",
-              "Breast cancer history: nonhormonal first; avoid ospemifene; prasterone is unstudied.",
-              "Three approved options for postmenopausal dyspareunia (distinct from flibanserin for hypoactive sexual desire disorder): conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
-              "Testosterone: off-label; its only evidence-based female use is postmenopausal hypoactive sexual desire disorder; rare irreversible voice deepening and facial hair."
+              "Testosterone is off-label. Its only evidence-based female use is postmenopausal hypoactive sexual desire disorder."
             ]
           }
         ],
@@ -11314,8 +11301,9 @@
           {
             "title": "",
             "items": [
-              "Trap: mild cognitive impairment (MCI) keeps daily independence; lost daily function means dementia.",
-              "Aged impaired rats show lower hippocampal long-term potentiation (LTP) than resilient rats. They are also more susceptible to long-term depression (LTD). Resilient brains keep cognition despite the same lesions at autopsy."
+              "Aged impaired rats show less hippocampal long-term potentiation than resilient rats.",
+              "Resilient brains keep cognition despite the same lesions at autopsy.",
+              "Trap: mild cognitive impairment (MCI) keeps daily independence. Lost daily function means dementia."
             ]
           }
         ],
@@ -11330,9 +11318,9 @@
           {
             "title": "",
             "items": [
-              "On magnetic resonance imaging (MRI), gray matter falls linearly and white matter nonlinearly; healthy-aging atrophy does not indicate disease.",
-              "Older brains show lower within-network and higher between-network connectivity plus bilateral activation, but the data are almost all cross-sectional.",
-              "Apolipoprotein E4 (APOE4) raises both atherosclerosis and Alzheimer disease risk; reduced perfusion may impair cognition without overt stroke."
+              "The shrinking of healthy aging does not indicate disease.",
+              "Older brains connect less within networks and more between them, and use both sides. The data are almost all cross-sectional.",
+              "Apolipoprotein E4 (APOE4) raises the risk of both atherosclerosis and Alzheimer disease."
             ]
           }
         ],
@@ -11347,9 +11335,8 @@
           {
             "title": "",
             "items": [
-              "Most unbiased counts show no substantial neuron loss in memory areas; hippocampal synapse loss tracks learning impairment.",
-              "Filaments thin to thick: actin 6 nanometers, intermediate filaments 10 to 15, microtubules 25.",
-              "Microtubule-associated protein 2 (MAP-2) stays in dendrites, tau in axons; hyperphosphorylated tau detaches to form neurofibrillary tangles (NFTs)."
+              "Most unbiased counts show no substantial neuron loss in memory areas. Loss of hippocampal synapses goes with learning impairment.",
+              "Tau stays in axons. Hyperphosphorylated tau detaches to form neurofibrillary tangles."
             ]
           }
         ],
@@ -11364,9 +11351,9 @@
           {
             "title": "",
             "items": [
-              "Amyloid β-peptide (Aβ) 40 favors vessels, Aβ42 parenchyma; intracellular Aβ appears more pathogenic than plaques.",
-              "Trap: plaques track cognition poorly. Synaptic loss and NFTs appear to predict memory deficits better. Loss of neurons and synapses in the entorhinal cortex and hippocampus appears to be the only feature that separates normal aging from MCI and early Alzheimer disease.",
-              "Microglia come from the yolk sac. They do not arise from the neural tube. Senescent microglia hold iron and secrete inflammatory molecules. Risk variants include TREM2 and CD33 (Alzheimer disease), and TLR2 and LRRK2 (Parkinson disease)."
+              "Amyloid β-peptide (Aβ) 40 favors vessels, Aβ42 brain tissue. Intracellular Aβ appears more harmful than plaques.",
+              "Senescent microglia hold iron and secrete inflammatory molecules.",
+              "Trap: plaques track cognition poorly. Synaptic loss and neurofibrillary tangles appear to predict memory deficits better."
             ]
           }
         ],
@@ -11381,9 +11368,9 @@
           {
             "title": "",
             "items": [
-              "Alzheimer disease cuts cytochrome c oxidase and the α-ketoglutarate and pyruvate dehydrogenases. Parkinson disease cuts complex I and α-ketoglutarate dehydrogenase.",
+              "Alzheimer disease cuts cytochrome c oxidase and α-ketoglutarate dehydrogenase. Parkinson disease cuts complex I.",
               "Normal aging changes brain energy metabolism only modestly, yet older adults are much more vulnerable to metabolic encephalopathy.",
-              "L-type calcium channels sit in the cell body, N-type in the dendrites and T-type in the presynaptic terminals. In aged cornu ammonis area 1 (CA1), L-type calcium currents are larger. They lengthen after-hyperpolarization and slow firing."
+              "In the aged hippocampus, larger L-type calcium currents slow firing."
             ]
           }
         ],
@@ -11398,9 +11385,9 @@
           {
             "title": "",
             "items": [
-              "Cholinergic deficits are far more severe in Alzheimer disease than in normal aging, and differ in quality. In Alzheimer disease, muscarinic agonists activate guanosine triphosphate (GTP)-binding proteins poorly.",
-              "Striatal dopamine, transporters and D2 sites fall with age, likely explaining older adults' extrapyramidal sensitivity to dopamine blockers.",
-              "Norepinephrine may rise while serotonin may fall; gamma-aminobutyric acid (GABA) interneurons are typically spared in Alzheimer disease."
+              "Cholinergic deficits are far more severe in Alzheimer disease than in normal aging.",
+              "Striatal dopamine and its D2 sites fall with age. This likely explains why older adults get extrapyramidal effects from dopamine blockers.",
+              "Gamma-aminobutyric acid (GABA) interneurons are typically spared in Alzheimer disease."
             ]
           }
         ],
@@ -11415,10 +11402,9 @@
           {
             "title": "",
             "items": [
-              "Glucocorticoids rise with age and can sensitize the hippocampus to ischemic and excitotoxic injury.",
-              "Trap: estrogen looks protective in observational and animal data, but clinical findings show no convincing benefit.",
-              "Aged choroid plexus shows a type I interferon signature; blocking it improved memory in aged mice.",
-              "Nerve growth factor (NGF) stays flat while tyrosine-kinase receptor A (TrkA) falls and the p75 neurotrophin receptor and pro-NGF rise."
+              "Glucocorticoids rise with age and can sensitize the hippocampus to injury.",
+              "In aged mice, blocking the interferon signal of the choroid plexus improved memory.",
+              "Trap: estrogen looks protective in observational and animal data, but clinical findings show no convincing benefit."
             ]
           }
         ],
@@ -11433,8 +11419,8 @@
           {
             "title": "",
             "items": [
-              "Stimulating autophagy extends lifespan 20% to 80% in model organisms; blocking it accelerates aging.",
-              "Excess endoplasmic reticulum acetylation (AT-1 transporter overexpression) causes mouse progeria; acetyltransferase (ATase) inhibition rescues it and delays Alzheimer disease in mice.",
+              "Stimulating autophagy extends lifespan by 20% to 80% in model organisms. Blocking it accelerates aging.",
+              "Too much acetylation in the endoplasmic reticulum causes progeria in mice, and an inhibitor rescues it.",
               "Trap: autophagy is compartment-specific, so no single autophagy drug fits all neurodegenerative diseases."
             ]
           }
@@ -11451,8 +11437,8 @@
             "title": "",
             "items": [
               "Brain aging alters only about 3% to 5% of brain-expressed genes. Inflammation and stress genes go up, and plasticity and neurogenesis genes go down.",
-              "Longevity: lower insulin-like growth factor 1 receptor (IGF-1R) signaling, more klotho, apolipoprotein E2 and cholesteryl ester transfer protein (CETP) variants; Delta40p53 overexpression causes mouse progeria.",
-              "Ames and Snell dwarf mice gain 40% to 60% lifespan; growth hormone–deficient or receptor-knockout mice gain 25% to 55%."
+              "Lower insulin-like growth factor 1 signaling, more klotho and apolipoprotein E2 go with longevity.",
+              "Ames and Snell dwarf mice gain 40% to 60% in lifespan."
             ]
           }
         ],
@@ -11467,9 +11453,9 @@
           {
             "title": "",
             "items": [
-              "Progerias are diseases, not true accelerated aging; only Hutchinson-Gilford (LMNA, nuclear lamin) is autosomal dominant, while Werner, Bloom, Rothmund-Thomson and Cockayne are recessive.",
-              "Familial early-onset Alzheimer disease: amyloid precursor protein (APP), presenilin 1 (PSEN1) or presenilin 2 (PSEN2) mutations.",
-              "Glymphatic drainage runs through astrocyte aquaporin 4 channels and clears part of Aβ and tau, but is characterized almost only in rodents."
+              "Hutchinson-Gilford progeria (LMNA) is autosomal dominant. Werner, Bloom, Rothmund-Thomson and Cockayne syndromes are recessive.",
+              "Familial early-onset Alzheimer disease comes from mutations in amyloid precursor protein (APP), presenilin 1 or presenilin 2.",
+              "Glymphatic drainage clears part of amyloid and tau, but it is known almost only from rodents."
             ]
           }
         ],
@@ -11484,9 +11470,9 @@
           {
             "title": "",
             "items": [
-              "Five protective pillars: exercise, outdoor intellectual engagement, modest-calorie produce-rich diet (not high-protein), vascular risk control, and low stress.",
-              "Calorie restriction extends rodent and primate lifespan up to 40%; folic acid supplementation shows no convincing dementia or vascular benefit.",
-              "Physical training appears stronger for hippocampal-frontal effects, spatial and speed memory; cognitive training for problem solving and multitasking."
+              "Physical activity reduces brain volume loss and improves neurogenesis. Asked in 2020.",
+              "Physical training appears stronger for hippocampal-frontal effects, spatial and speed memory. Cognitive training helps problem solving and multitasking.",
+              "Five protective pillars: exercise, outdoor intellectual engagement, modest-calorie produce-rich diet (not high-protein), vascular risk control, and low stress."
             ]
           }
         ],
@@ -11508,9 +11494,9 @@
           {
             "title": "",
             "items": [
-              "Trajectories may beat snapshots: visit-to-visit blood pressure swings at ages 70 to 75 appear to outpredict stable moderate hypertension.",
-              "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia; the Aβ42/Aβ40 ratio resolves it.",
-              "CSF phosphorylated tau is quite specific for Alzheimer disease. Total tau only grades neurodegeneration. The book rates blood markers low, but raised plasma p-tau217 now counts as proof of Alzheimer pathology."
+              "CSF phosphorylated tau is quite specific for Alzheimer disease. Total tau only grades neurodegeneration.",
+              "Now a raised plasma p-tau217 on an accurate assay counts as proof of Alzheimer pathology in a cognitively impaired patient.",
+              "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia. The Aβ42/Aβ40 ratio resolves it."
             ]
           }
         ],
@@ -13651,7 +13637,7 @@
     "64s": [
       {
         "title": "TBI and dementia risk",
-        "mnemonic": "After brain injury, total dementia rises, typical Alzheimer does not.",
+        "mnemonic": "Head injury raises dementia. The exam counts Alzheimer too, the autopsies do not.",
         "page": "997–999",
         "groups": [
           {
@@ -14893,9 +14879,9 @@
           {
             "title": "",
             "items": [
-              "Palliative care relieves physical, psychological and spiritual distress in patients and caregivers. Start it at the diagnosis or when frailty advances, together with treatment of the disease and rehabilitation. It is not only comfort care at the end of life.",
-              "Frail older adults decline slowly and unevenly. They move back and forth between home, hospital, rehabilitation and nursing home, often without a talk about goals.",
-              "Five things carry it: early advance care planning (ACP), care of pain and delirium after surgery, one team across all settings, training of the caregiver, and a functional assessment with changes in the home."
+              "Start it at the diagnosis or when frailty advances, together with treatment of the disease and rehabilitation. It is not only comfort care at the end of life.",
+              "Frail older adults decline slowly and unevenly, often without a talk about goals.",
+              "Early advance care planning, one team across settings and training of the caregiver carry it."
             ]
           }
         ],
@@ -14911,7 +14897,7 @@
             "title": "",
             "items": [
               "Give geriatric and palliative care at the same time, not one after the other, and turn each up or down as the needs change.",
-              "Specialist palliative care is found in hospitals and hospices, but most patients spend their last months at home. In frailty, deprescribing helps early: keep the drugs that give comfort, and taper preventive ones that no longer help."
+              "In frailty, keep the drugs that give comfort, and taper preventive ones that no longer help."
             ]
           }
         ],
@@ -14926,8 +14912,9 @@
           {
             "title": "",
             "items": [
-              "Hospital teams of physicians, nurses, social workers and chaplains improve quality, satisfaction and the transition out of the hospital. They also lower the cost of tests, ICU admissions and ICU days, especially in patients who die in hospital.",
-              "Older inpatients are referred earlier, more often for an illness other than cancer and for goals of care. Many already have a do-not-resuscitate (DNR) order, and they get fewer treatments for symptoms. At 80 or older, more are referred with dementia, fewer take part in the talk about goals, and more go to a nursing home."
+              "Hospital teams improve quality, satisfaction and the transition out of the hospital.",
+              "Older inpatients are referred more often for an illness other than cancer and for goals of care.",
+              "At 80 or older, more are referred with dementia, and fewer take part in the talk about goals."
             ]
           }
         ],
@@ -14942,9 +14929,8 @@
           {
             "title": "",
             "items": [
-              "Screen inpatients with a life-threatening or life-limiting illness in two stages. Age alone is not a trigger. A trigger does not mean that death is near or that treatment has to stop.",
-              "Every day, ask the surprise question: would you be surprised if the patient died within 12 months? If the answer is \"no\", ask for a consult. Do the same for a physical or psychological symptom that is hard to control, such as pain that needs opioids, or delirium.",
-              "On day 1 only, look for a repeat admission for the same reason, a complex home or transition, and failure to thrive (functional decline, anorexia, weight loss). On later days, look for a long ICU stay, unclear goals or resuscitation status, and a need for help with the prognosis."
+              "At admission, pain that needs opioids, delirium or readmission for the same problem calls for a consult. Asked in 2024.",
+              "Age alone is not a trigger. A trigger does not mean that death is near or that treatment has to stop."
             ]
           }
         ],
@@ -14966,9 +14952,8 @@
           {
             "title": "",
             "items": [
-              "What stands in the way are late consults, changing teams, clinicians who hold on to cure or see palliative care differently, and complex medical problems.",
-              "In the emergency department (ED), what helps are champions, routine screening, pathways to palliative care and consults in the ED. In surgery and in geriatric EDs, joint care adds the assessment of frailty and cognition to palliative decision support.",
-              "Older ICU patients often die in hospital, and those who survive face distress, readmission and a high mortality within 6 months. The ICU bundle (Improving Palliative Care in the ICU, IPAL-ICU) asks for the surrogate and the directives in writing, checks symptoms, brings in social work and spiritual care, and holds family meetings."
+              "Late consults, changing teams, clinicians who hold on to cure and complex medical problems stand in the way.",
+              "In surgery and in geriatric emergency departments, joint care adds the assessment of frailty and cognition."
             ]
           }
         ],
@@ -14983,9 +14968,8 @@
           {
             "title": "",
             "items": [
-              "In Israel about 24% of people 65+ live alone, women about 32% (Central Bureau of Statistics [CBS] 2026, data 2025); homebound older adults tend to be older, female, and poorer, with dementia, frequent admissions, and poor clinic access, and people with dementia at home have more pain, dyspnea, and mood symptoms than those in facilities.",
-              "In the community, palliative care reaches patients through bridge programs at home, consults in skilled nursing or assisted living, and outpatient clinics.",
-              "Outpatient clinics (Improving Outpatient Palliative Care, IPAL) differ in their affiliation. Some are part of another clinic and some stand alone, some advise and some share the care, and not all reach homebound patients. Clinic patients spend fewer days in hospital and nursing homes and use hospice more."
+              "Homebound older adults tend to be older, female and poorer, with dementia, frequent admissions and poor clinic access.",
+              "Clinic patients spend fewer days in hospital and nursing homes and use hospice more."
             ]
           }
         ],
@@ -15000,8 +14984,8 @@
           {
             "title": "",
             "items": [
-              "Most clinics still serve patients with cancer. In a randomized trial at three centers in Parkinson disease and related disorders, quality of life, symptoms and advance directives improved. Caregivers seemed to benefit only by 1 year.",
-              "Clinics have limits. Patients decline until they cannot come, and then they need a bridge program at home or in a facility. There is no 24-hour cover for a crisis, staff are few, and the clinic depends on referrals."
+              "Most clinics still serve patients with cancer.",
+              "There is no 24-hour cover for a crisis, staff are few, and the clinic depends on referrals."
             ]
           }
         ],
@@ -15016,9 +15000,8 @@
           {
             "title": "",
             "items": [
-              "Among older adults who never leave home, mortality within 2 years is high. They need much care for symptoms and planning before they qualify for hospice.",
-              "The best model at home is a team like that of a hospice: physician, nurse, social worker, chaplain, home health aide and pharmacist. It works with primary or geriatric care at home, and a clinician can be reached at any hour.",
-              "In cancer and in other illnesses, it eases depression, dyspnea and anxiety, and more patients die at home and use hospice. It cuts emergency visits, admissions and cost, and survival does not change. Scattered providers, too little money and staff, and missing quality measures hold it back."
+              "The best model at home is a team like that of a hospice, with a clinician who can be reached at any hour.",
+              "Scattered providers, too little money and staff, and missing quality measures hold it back."
             ]
           }
         ],
@@ -15033,9 +15016,8 @@
           {
             "title": "",
             "items": [
-              "In Israel about 4% of people 65+ (about 54,000) live in institutions (CBS 2026, data 2025); residents carry uncontrolled symptoms, depression, and existential distress, and hospice is often their only specialty palliative care.",
-              "Residents who have a palliative consult are admitted less often at the end of life. An earlier consult goes with almost 50% fewer burdensome transitions, meaning an emergency visit in the last 30 days or hospice admission in the last 3 days.",
-              "What stands in the way are an uncertain prognosis in illnesses other than cancer, unknown wishes about transfer, changing staff, and a pull toward intravenous fluids and feeding tubes. The guidelines of the National Consensus Project (NCP) let palliative care run together with curative treatment, rehabilitation and hospital care."
+              "Residents who have a palliative consult are admitted less often at the end of life. An earlier consult goes with almost 50% fewer burdensome transitions.",
+              "Uncertain prognosis, unknown wishes about transfer and changing staff stand in the way."
             ]
           }
         ],
@@ -15050,9 +15032,9 @@
           {
             "title": "",
             "items": [
-              "When palliative care is confused with hospice, the referral comes only when death is near, and hospice stays are short. If access depends on need, together with treatment of the disease, the support may last longer.",
-              "Israel's Dying Patient Law (2005): 'final stage' means several vital systems have failed; section 23 requires relief of pain and suffering even at reasonable risk to life; the law forbids active killing, assisted suicide, and stopping continuous treatment, but allows not renewing cyclic treatment; directives and proxy are renewable.",
-              "Ministry of Health circular 30/2009: health funds must run a dedicated home palliative service available 24 hours a day, for cancer and for end-stage organ failure, severe stroke, advanced neurodegenerative disease, or unconsciousness."
+              "Israel's Dying Patient Law requires relief of pain and suffering even at reasonable risk to life.",
+              "The law forbids active killing, assisted suicide and stopping continuous treatment. A cyclic treatment may be left unrenewed.",
+              "If access depends on need, together with treatment of the disease, the support may last longer."
             ]
           }
         ],
@@ -15207,9 +15189,9 @@
           {
             "title": "",
             "items": [
-              "SPIKES stands for Setting, Perception, Invitation, Knowledge (with a warning sentence first), an Empathic answer to Emotions, and Strategy and Summary.",
-              "In one review, 91% of people without cognitive impairment and 85% of those with it wanted to be told about dementia. Another review found no rise in depression or anxiety.",
-              "When the family asks you to hide a diagnosis, first ask why. Then ask the patient directly, with SPIKES. In advanced dementia, do not repeat the news again and again."
+              "SPIKES covers Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary. Asked in 2024.",
+              "Most people want to hear a diagnosis of dementia: 91% without cognitive impairment and 85% with it, in one review.",
+              "When the family asks you to hide it, first ask why. Then ask the patient directly. In advanced dementia, do not repeat the news."
             ]
           }
         ],
@@ -15231,14 +15213,21 @@
           {
             "title": "",
             "items": [
-              "CASES stands for Clarify the conflict of values, Assemble the facts and preferences, Synthesize the options, Explain them to everyone involved, and Support with follow-up.",
-              "A patient with capacity may refuse care. When the wishes of the patient are known, substituted judgment comes before best interest. In ethics, withholding a treatment equals withdrawing it, even if stopping feels harder.",
-              "Avoid saying \"futile\". Feeding tubes are discouraged in advanced dementia. Starting dialysis over age 85 with poor function and multimorbidity may not extend life."
+              "Capacity has four elements: understanding, appreciation, reasoning and expressing a choice. Asked in 2024.",
+              "A patient with capacity may refuse care. Known wishes come before best interest. Withholding and withdrawing are ethically equal.",
+              "CASES: Clarify the conflict, Assemble the facts, Synthesize the options, Explain them, and Support with follow-up."
             ]
           }
         ],
         "source": "Hazzard 8e, Table 72-1 and text, pp. 1097–1099, 1102–1103; Ch. 83, pp. 1294, 1296–1297",
-        "revisionGroup": "Recognizing ethical conflict"
+        "revisionGroup": "Recognizing ethical conflict",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 77,
+            "questionId": "mcq-3cb7ddba4d5a84d56620fbae"
+          }
+        ]
       },
       {
         "title": "Moral distress and residue",
@@ -15248,9 +15237,9 @@
           {
             "title": "",
             "items": [
-              "In moral distress, clinicians know what is right but feel forced to act against their core values. In the same case, different members of the team feel it about different things.",
-              "The causes can lie in the case (unnecessary treatment, poor pain relief), in the person (powerlessness, self-doubt), or in the system (hierarchy, poor communication, staff turnover, pressure on costs).",
-              "Patients suffer because staff avoid them, clinicians burn out and resign, and organizations lose staff and quality. The answer is to talk as a team, to build moral resilience and to push for changes in the system."
+              "In moral distress, clinicians know what is right but feel forced to act against their core values.",
+              "The causes lie in the case, in the person or in the system.",
+              "The answer is to talk as a team, build moral resilience and push for changes in the system."
             ]
           }
         ],
@@ -15265,9 +15254,9 @@
           {
             "title": "",
             "items": [
-              "Palliative sedation is a last resort for physical suffering that nothing else relieves. The sedative is titrated to the need. Its intention, monitoring and titrated dose set it apart from euthanasia.",
-              "Voluntary stopping of eating and drinking (VSED) requires capacity when it begins. In dementia, an advance directive to stop feeding conflicts with comfort feeding, which goes on as long as the patient tolerates it.",
-              "In physician aid in dying (PAD) the patient takes the drug, and in euthanasia the clinician gives it. Behind any request for PAD, look for unbearable suffering and fears."
+              "Palliative sedation is a last resort for physical suffering that nothing else relieves. The sedative is titrated to the need.",
+              "Voluntary stopping of eating and drinking requires capacity when it begins. In advanced dementia, comfort feeding goes on as long as it is tolerated.",
+              "Behind any request for aid in dying, look for unbearable suffering and fears."
             ]
           }
         ],
@@ -15282,9 +15271,9 @@
           {
             "title": "",
             "items": [
-              "Give an unsafe driver written advice, and report as the law requires. About guns, ask the five Ls: Loaded, Locked, Little children, feeling Low, and Learned.",
-              "Nobody can consent to sex for another person. Check whether the patient knows who the partner is, which acts are acceptable, whether the patient can refuse or stop, how the patient would react if it ended, and what the patient believed before.",
-              "When resources are scarce, justice leads. Separate triage committees decide, not the clinician at the bedside, and they set no age limits. For the rare tie, tools that do not use age, such as the Clinical Frailty Scale, are gaining acceptance."
+              "Nobody can consent to sex for another person. Check that the patient knows the partner and can refuse or stop.",
+              "About guns, ask the five Ls: Loaded, Locked, Little children, feeling Low, and Learned.",
+              "In scarcity a separate triage committee decides, not the bedside clinician, and it sets no age limit."
             ]
           }
         ],
@@ -15298,9 +15287,9 @@
           {
             "title": "",
             "items": [
-              "Only during overwhelming ventilator shortages does an arm's-length team triage using premorbid basic activities of daily living (ADLs) and severe comorbidities first.",
-              "Chronological age alone never disqualifies; biological age is merely advisory for ties with equal function and comorbidity, unlike Hazzard's zero-age rule.",
-              "Prioritize severely ill patients needing ventilation to survive with good prognosis; those not offered intensive care unit (ICU) admission receive active palliative care."
+              "Priority rests on function, comorbidity and biological age. Asked in 2020.",
+              "Only during overwhelming ventilator shortages does an arm's-length team triage. Those not offered intensive care receive active palliative care.",
+              "Chronological age alone never disqualifies. Biological age counts only between people who are otherwise similar."
             ]
           }
         ],
@@ -15321,9 +15310,9 @@
           {
             "title": "",
             "items": [
-              "נוטה למות: בעיה חשוכת מרפא ותוחלת חיים קצרה אף בטיפול; שלב סופי: נוסף כשל של כמה מערכות חיוניות, ובחירום הכלל מתהפך.",
-              "חזקת הרצון לחיות נשברת בהנחיות מקדימות, בייפוי כוח או בהחלטת ועדה, ובהיעדרם בהחלטת הרופא האחראי בהתחשב בהצהרת אדם קרוב.",
-              "אסורה המתה או הפסקת טיפול רציף העלולה להמית; מותר להימנע מחידוש מחזורי או שוקים עתידיים בדפיברילטור מושתל (ICD), וחובה לשכך סבל."
+              "נוטה למות: בעיה חשוכת מרפא ותוחלת חיים קצרה אף בטיפול. שלב סופי: נוסף כשל של כמה מערכות חיוניות.",
+              "חזקת הרצון לחיות נשברת בהנחיות מקדימות, בייפוי כוח או בהחלטת ועדה. בהיעדרם מחליט הרופא האחראי, בהתחשב בהצהרת אדם קרוב.",
+              "אסור להפסיק טיפול רציף אם ההפסקה עלולה להמית. מותר לא לחדש טיפול מחזורי. חובה לשכך סבל."
             ]
           }
         ],
@@ -15372,11 +15361,6 @@
         ],
         "source": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962 (נוסח עדכני 2026); חוזר מינהל רפואה 10/2006; הנחיית משה״ב והאפוטרופוס הכללי 7.8.2023; חוזר חטיבת הרפואה 15.2.2024 (תיקון 16 לחוק זכויות החולה) — not from Hazzard",
         "tested": [
-          {
-            "sitting": "2024-Sep",
-            "number": 77,
-            "questionId": "mcq-3cb7ddba4d5a84d56620fbae"
-          },
           {
             "sitting": "2023-Jun",
             "number": 87,
@@ -15679,7 +15663,7 @@
           {
             "title": "",
             "items": [
-              "On discharge after a heart attack with a slow pulse, add ramipril. Asked in 2020.",
+              "After a heart attack with a mildly reduced ejection fraction, add ramipril. The slow pulse speaks against a beta-blocker. Asked in 2020.",
               "Calcified conduction tissue makes older hearts sensitive to beta-blockers, with profound bradycardia.",
               "Israel: cardiac rehabilitation after MI, PCI or bypass is in the health basket, with telerehabilitation for those who cannot attend (Ministry of Health)."
             ]
@@ -16438,7 +16422,7 @@
           {
             "title": "",
             "items": [
-              "Fibrillation in pneumonia, an old infarction and one trip: stop aspirin, start apixaban 5 mg twice daily. Asked in 2025. Again in 2020.",
+              "Fibrillation that came with pneumonia still needs an anticoagulant at 75 with coronary disease. Stop the aspirin and start apixaban 5 mg twice daily. Asked in 2025. Again in 2020.",
               "For long-term treatment the Beers Criteria prefer apixaban to rivaroxaban, which bleeds more. Asked in 2026.",
               "Israel: lower the apixaban dose at a clearance of 15 to 29. It is not recommended below 15 or on dialysis."
             ]
@@ -16577,7 +16561,7 @@
           {
             "title": "",
             "items": [
-              "Angioplasty of a short occlusion suits a heavy smoker only when conservative care has failed. Asked in 2021.",
+              "Angioplasty of a short occlusion comes only after conservative care has failed. Asked in 2021.",
               "Short focal lesions stent well, and long occlusions fail early.",
               "Age over 80, renal failure, home oxygen and heart failure raise surgical risk. Primary amputation may treat pain and infection better."
             ]
@@ -16899,7 +16883,7 @@
           {
             "title": "",
             "items": [
-              "In advanced age with osteoporosis and pressures around 165/90, the first drug was amlodipine. Asked in 2020.",
+              "In advanced age, 165/90 in spite of diet and exercise needs a drug. Amlodipine is a right first choice. Osteoporosis is no reason to avoid a thiazide. Asked in 2020.",
               "The fall in pressure matters more than the drug, unless there is a compelling indication. From age 60, no first-line beta-blocker, central agent or direct vasodilator.",
               "A second drug on top of a thiazide works well. In Israel, in the very old start with one drug and raise it slowly."
             ]
@@ -19284,7 +19268,7 @@
             "title": "",
             "items": [
               "In a worn-out patient with lung cancer who eats little, mirtazapine is reasonable if there is depression. Asked in 2025.",
-              "Depression with normal sleep and appetite in bladder cancer: start an SSRI first. Asked in 2024.",
+              "Depression with normal sleep and appetite in a patient with cancer: start an SSRI first. Asked in 2024.",
               "Nausea not helped by ondansetron or metoclopramide: haloperidol. Asked in 2024."
             ]
           }
@@ -19835,7 +19819,7 @@
           {
             "title": "",
             "items": [
-              "A very old man with painful bone metastases is treated with an LHRH agonist. Asked in 2023.",
+              "Painful bone metastases are treated with an LHRH agonist, even at a very old age. Asked in 2023.",
               "Agonist flare can worsen pain, obstruction, or cord compression: start the antiandrogen 7 to 10 days before the agonist.",
               "Orchiectomy is an underused option, usually an outpatient procedure. In a cohort, men on agonists reported more sexual problems than men after it."
             ]
@@ -20583,9 +20567,9 @@
           {
             "title": "",
             "items": [
-              "Quiescent HSCs sit atop multipotent repopulating progenitors (MultiRPs), which self-renew and supply daily blood; the progenitors below them lose self-renewal.",
-              "Aging of the marrow has three marks. When the HSCs decline, blood formation answers poorly to stress. Clonal hematopoiesis raises the risk of myeloid malignancy. The shift toward myeloid cells weakens the immune system.",
-              "Marrow from an older donor engrafts normally, but aged HSCs do poorly when they compete with young ones. Cytopenia therefore probably shows only when the marrow is under stress from bleeding, infection or inflammation."
+              "When hematopoietic stem cells (HSCs) decline, blood formation answers poorly to stress.",
+              "Cytopenia therefore probably shows only under stress from bleeding, infection or inflammation.",
+              "Marrow from an older donor engrafts normally, but aged stem cells do poorly when they compete with young ones."
             ]
           }
         ],
@@ -20600,9 +20584,9 @@
           {
             "title": "",
             "items": [
-              "Driver mutations, mostly DNMT3A, TET2 and ASXL1 (epigenetic regulators), give a clone a 'first hit'; most CHIP never becomes MDS or AML.",
-              "CHIP is also associated with cardiovascular disease, chronic obstructive pulmonary disease, autoimmunity and death; add an unexplained cytopenia and it becomes clonal cytopenia of undetermined significance.",
-              "The aging marrow makes more myeloid cells, but they work less well, and fewer B cells and naïve T cells. The results are weaker vaccine responses, more infections, autoimmunity and reactivated viruses."
+              "Driver mutations, mostly DNMT3A, TET2 and ASXL1, give a clone a first hit. Most CHIP never becomes leukemia.",
+              "With an unexplained cytopenia it becomes clonal cytopenia of undetermined significance.",
+              "The aging marrow makes more myeloid cells that work less well, and fewer B cells and naïve T cells."
             ]
           }
         ],
@@ -20634,9 +20618,9 @@
           {
             "title": "",
             "items": [
-              "HSCs shelter in hypoxic niches because they are exquisitely sensitive to reactive oxygen species (ROS); mitochondrial DNA mutations and rising ROS impair aged HSCs.",
-              "Raised Wnt5a turns Wnt signaling noncanonical and activates Cdc42, so polarity is lost; the Cdc42 inhibitor CASIN reverses this experimentally.",
-              "AF1q peaks in early and aged HSCs and drives Notch and phosphatidylinositide 3-kinase (PI3K) signaling; SPEC1 shares its promoter. Hazzard warns against unproven anti-aging interventions."
+              "Stem cells shelter in niches with little oxygen, because they are very sensitive to reactive oxygen species (ROS).",
+              "Raised Wnt5a activates Cdc42, so polarity is lost. The Cdc42 inhibitor CASIN reverses this experimentally.",
+              "Hazzard warns against unproven anti-aging interventions."
             ]
           }
         ],
@@ -20651,9 +20635,9 @@
           {
             "title": "",
             "items": [
-              "The periendosteal arteriolar niche keeps HSCs dormant and lymphoid; the sympathetic-innervated sinusoidal niche is myeloid, and aged HSCs move there.",
-              "Aging mesenchymal stromal cells (MSCs) favor fat over bone (fatty marrow), and higher sympathetic noradrenaline can skew HSCs myeloid via β-adrenergic receptors.",
-              "Inflammaging (noxious stimuli, chronic viruses such as cytomegalovirus and HIV) acts through interleukin-1 (IL-1, myeloid skewing), interleukin-6 (IL-6, thrombosis) and nuclear factor-κB (HSC hyperproliferation)."
+              "The arteriolar niche keeps stem cells dormant and lymphoid. The sinusoidal niche is myeloid, and aged stem cells move there.",
+              "Aging stromal cells favor fat over bone, so the marrow turns fatty.",
+              "Inflammation of aging acts through interleukin-1 (myeloid skewing) and interleukin-6 (thrombosis)."
             ]
           }
         ],
@@ -20668,9 +20652,9 @@
           {
             "title": "",
             "items": [
-              "WHO kept its adult cutoffs in 2024, adding smoking and altitude adjustments.",
-              "Once iron deficiency, high creatinine and inflammation are excluded, hemoglobin does not fall with age; even mild anemia is associated with death, falls, hospitalization and decline.",
-              "Acute bleeding (Harrison): hypovolemia, hemodilution, then reticulocytosis; new normocytic anemia right after hip fixation with normal iron indices and other counts is blood loss."
+              "New normocytic anemia right after hip fixation, with normal iron studies, is postoperative anemia. Asked in 2022.",
+              "With iron deficiency, high creatinine and inflammation excluded, hemoglobin does not fall with age.",
+              "Even mild anemia is associated with death, falls, hospitalization and decline."
             ]
           }
         ],
@@ -20692,9 +20676,9 @@
           {
             "title": "",
             "items": [
-              "Behind unexplained anemia: iron deficiency (seek gastrointestinal bleeding), chronic inflammation, MDS (macrocytosis, dysplastic neutrophils), B12 or folate deficiency, CKD, hematologic malignancy.",
-              "Interleukin-6 induces hepcidin, which degrades ferroportin and traps iron; other cytokines blunt EPO. Low iron and transferrin with normal-to-high ferritin: treat the infection.",
-              "UAE is strictly exclusionary: many patients make too little EPO despite preserved kidney function, while clonal hematopoiesis explains little."
+              "Anemia of chronic disease with sepsis: only improving the infection will improve the anemia. Asked in 2020.",
+              "Interleukin-6 raises hepcidin, which makes macrophages hold on to iron.",
+              "Anemia is unexplained only when none of the causes can be found. Much of it may come from too little erythropoietin."
             ]
           }
         ],
@@ -20716,9 +20700,9 @@
           {
             "title": "",
             "items": [
-              "Tier 1: blood count with differential, reticulocytes, iron studies, creatinine, B12, red-cell folate, thyroid and liver tests, CKD or not; add methylmalonic acid if B12 is borderline.",
-              "The second tests are EPO, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin and electrophoresis. If you suspect MDS or leukemia, a marrow biopsy is mandatory.",
-              "Tailor to quality of life (weekly injections burden the frail); give intravenous iron if oral iron fails or is not tolerated, after checking adherence and bleeding, but not in active infection."
+              "First: blood count with differential, reticulocytes, iron studies, creatinine, B12, red-cell folate, thyroid and liver tests.",
+              "Next: erythropoietin, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin and electrophoresis. If you suspect leukemia or myelodysplasia, a marrow biopsy is mandatory.",
+              "Give intravenous iron if oral iron fails or is not tolerated. Hold iron during an active infection."
             ]
           }
         ],
@@ -20733,9 +20717,9 @@
           {
             "title": "",
             "items": [
-              "Pneumonia, raised creatinine, normal lactate dehydrogenase (no valve hemolysis), high ferritin: renal anemia; confirm CKD and clear the infection before an ESA. Stable CKD at Hb 11.1 g/dL, ferritin 354: monitor.",
-              "ESAs suit end-stage renal disease and MDS with moderate-to-severe anemia, with little evidence in unexplained anemia; luspatercept beat epoetin alfa in ESA-naive lower-risk MDS (COMMANDS).",
-              "Transfusion treats acute symptomatic anemia best, but individualize it; in adapted chronic hemolysis, a higher target only adds transfusions."
+              "Symptomatic anemia with a raised creatinine is renal anemia: advise erythropoietin. Asked in 2024.",
+              "Stable chronic kidney disease with mild anemia needs no drug treatment at this stage. Asked in 2022.",
+              "Transfusion treats acute symptomatic anemia best, but individualize it."
             ]
           }
         ],
@@ -21269,7 +21253,7 @@
             "title": "",
             "items": [
               "On prednisone 5 mg for months, raise the dose during a febrile illness. Asked in 2026.",
-              "After a fall, shock in a patient who takes prednisone calls for intravenous hydrocortisone. Asked in 2022.",
+              "Shock after an injury in a patient who takes prednisone calls for intravenous hydrocortisone. Asked in 2022.",
               "Trap: intensive care and major surgery need stress doses, whatever the maintenance dose."
             ]
           }
@@ -21787,7 +21771,7 @@
             "title": "",
             "items": [
               "One is enough for poor health: end-stage illness, moderate to severe dementia, 2 or more impaired daily activities, or long-term nursing care.",
-              "A nursing home resident with an A1C of 8.1% on empagliflozin: go on with the same treatment. Asked in 2026.",
+              "For a dependent nursing home resident with dementia an A1C of 8.1% is good enough: go on with the same treatment. Asked in 2026.",
               "An A1C of 8.5% is an average glucose of about 200 mg/dL. Above it come glycosuria, dehydration, hyperglycemic crisis and poor wound healing."
             ]
           }
@@ -22585,7 +22569,7 @@
           {
             "title": "",
             "items": [
-              "Severe COPD that depends on steroids is a red flag. Asked in 2022.",
+              "Dependence on steroids, as in severe COPD, makes back pain a red flag. Asked in 2022.",
               "Back pain for 2 weeks, by itself, is not a red flag. Asked in 2024.",
               "A bone scan and MRI without a fracture make a tiny hidden fracture unlikely. Asked in 2021."
             ]
@@ -23015,7 +22999,7 @@
             "title": "",
             "items": [
               "Fulminant disease with low blood pressure: oral vancomycin plus metronidazole into a vein. Asked in 2020.",
-              "A stable patient with a positive toxin after cefuroxime starts oral vancomycin. Asked in 2022.",
+              "A stable patient with diarrhea and a positive C. difficile toxin starts oral vancomycin. Asked in 2022.",
               "Relapse is more likely in old age. Before a later antibiotic, the exam accepted both vancomycin prophylaxis and none. Asked in 2025. Again in 2026."
             ]
           }
@@ -23960,7 +23944,7 @@
           {
             "title": "",
             "items": [
-              "Vaccinate the wife of a zoster patient too: it lowers her risk of postherpetic neuralgia. Asked in 2020.",
+              "Vaccinate a healthy older woman against zoster: it also lowers her risk of postherpetic neuralgia. Asked in 2020.",
               "Recombinant glycoprotein E plus the AS01B adjuvant: no live virus, so immune compromise is not a contraindication.",
               "Frail adults keep about 90% protection with fewer reactions."
             ]

@@ -278,24 +278,20 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² | Renal erythropoietin (EPO)-deficiency anemia almost always present (Harrison 22e) | 2024 |
-| Ferritin <100 ng/mL with transferrin saturation (TSAT) <40%, or 100–<300 with TSAT <25% | Kidney Disease: Improving Global Outcomes (KDIGO) 2026: start iron in nondialysis chronic kidney disease (CKD) | 2022 |
-| Hemoglobin (Hb) <13 g/dL (men); <12 g/dL (women) | World Health Organization (WHO) anemia cutoff, unchanged by healthy aging | — |
-| Ferritin <30 ng/mL | Iron deficiency threshold <span class="study-source-link">(Israeli Medical Association, IMA, 2025)</span>. In inflammation, ferritin <100 ng/mL with transferrin saturation (TSAT) <20% indicates iron deficiency. Treatment of the underlying disorder controls anemia of inflammation rather than giving iron <span class="study-source-link">(Harrison 22e)</span>. In men and postmenopausal women, gastrointestinal endoscopy helps identify the bleeding source <span class="study-source-link">(Harrison 22e)</span>. | <span class="exam-chip">2020</span> |
-| 30–80 mg/day | Elemental oral iron (IMA). Hepcidin stays raised for up to 24 h, so give iron salts every other day [<a href="?chapter=94#p1480">p. 1480</a>] | — |
-| Hb <7 g/dL; <8 g/dL | Transfusion threshold in Hazzard (Association for the Advancement of Blood & Biotherapies, AABB): general; end-organ ischemia | — |
-| 34%–44% | Older-adult anemia classified as unexplained anemia of the elderly (UAE) | — |
-| Variant allele fraction (VAF) ≥2% | Clonal hematopoiesis of indeterminate potential (CHIP), WHO 2022 (≥4% X-linked genes in males); 10-fold relative risk of myeloid malignancy | — |
-| 15% (70s); 20% (90s) | CHIP prevalence; ~25% of older adults are lymphopenic, an independent mortality risk | — |
-| 4; 5th | Lifetime self-renewal divisions of a hematopoietic stem cell (HSC); regenerative potential lost on the 5th | — |
-| 65; 70 years | Median diagnosis age: acute myeloid leukemia (AML); myelodysplastic syndrome (MDS) | — |
-| >10% (≥65 y); >20% (≥85 y) | Community anemia prevalence | — |
-| 2.8 ± 1.6 g/dL | Mean hemoglobin drop after hip-fracture surgery. At the postsurgery nadir, 93.0% are anemic <span class="study-source-link">(Halm 2004)</span>. Acute blood loss causes normocytic anemia as fluids lower hemoglobin acutely, whereas iron deficiency develops only if bleeding is protracted <span class="study-source-link">(Harrison 22e)</span>. | <span class="exam-chip">2022</span> |
-| 12–20%; 6–20%; 9–16%; 4–8% | Share of late-life anemia: iron deficiency; inflammation; MDS; CKD | — |
-| 8.5–10.0; <11.5 g/dL | KDIGO: Hb to start an erythropoiesis-stimulating agent (ESA); maintenance target | — |
-| <7.5; <8; <10 g/dL | AABB 2023: cardiac surgery; orthopedic surgery or cardiovascular disease. AABB 2025: acute myocardial infarction | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Kidney anemia | Below an eGFR of 30 mL/min, anemia from too little erythropoietin is almost always present. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+| Erythropoietin drug (ESA) in kidney disease | Without dialysis, start in most patients at hemoglobin 8.5 to 10.0 g/dL.<br>Keep hemoglobin below 11.5 g/dL, to avoid stroke and thrombosis. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+| Anemia after hip fracture surgery | Hemoglobin falls by 2.8 ± 1.6 g/dL on average.<br>Acute blood loss gives normocytic anemia. Iron runs out only if bleeding is protracted. | <span class="exam-chip">2022</span> |
+| Anemia of inflammation | Treating the underlying disease controls it, rather than giving iron. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
+| Transfusion thresholds | 7 g/dL in general. 8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery. 8 in orthopedic surgery or cardiovascular disease. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
+| Iron deficiency thresholds | Ferritin below 30 ng/mL.<br>In inflammation: below 100 with transferrin saturation (TSAT) below 20%.<br>Men and postmenopausal women: endoscopy. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
+| Anemia in the older adult | Hemoglobin below 13 g/dL in men and 12 g/dL in women.<br>Aging alone does not lower it. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
+| Iron in kidney disease | Without dialysis: start at ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 with TSAT below 25%. | <span class="study-source-link">KDIGO 2026</span> · <span class="exam-chip">2022</span> |
+| Oral iron dose | 30 to 80 mg of elemental iron. Give iron salts every other day. | <span class="study-source-link">IMA 2025, <a href="?chapter=94#p1480">p. 1480</a></span> |
+| Causes of anemia in late life | Unexplained in 34% to 44%.<br>Iron deficiency 12% to 20%, inflammation 6% to 20%, myelodysplasia 9% to 16%, kidney disease 4% to 8%. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a></span> |
+| Clonal hematopoiesis (CHIP) | A myeloid mutation in at least 2% of alleles with normal blood counts.<br>The risk of myeloid cancer is 10-fold. | <span class="study-source-link"><a href="?chapter=94#p1475">p. 1475</a></span> |
+| How common anemia is | Over 10% from age 65 and over 20% from age 85. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a>; Harrison 22e, pp. 765–769, 807; Halm et al. (2004); IMA (2025); KDIGO (2026); AABB (2023, 2025)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>

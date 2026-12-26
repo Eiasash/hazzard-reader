@@ -284,7 +284,6 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 | Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet or prothrombin concentrate.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
 | Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
 | Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
-| DICE model: the Investigate step | Look for reversible triggers of the behavior, such as constipation, pain and medications. | <span class="study-source-link"><a href="?chapter=60#p924">Ch. 60, p. 924</a></span> · <span class="exam-chip">2024</span> |
 | Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p1000">p. 1000</a></span> |
 | Loss of consciousness and pathology | 1 hour or less went with cortical Lewy bodies.<br>Over 1 hour went with microinfarcts and Parkinson disease. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
 | CTE low or high on tissue blocks | Low: fewer than 5 of 10 features, stages I and II.<br>High: 5 or more features, stages III and IV. | <span class="study-source-link"><a href="?chapter=64#p1005">p. 1005</a></span> |
