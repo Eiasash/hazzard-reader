@@ -262,7 +262,7 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 
 Benign nodules do not turn malignant, though false-negative aspirates occur. Hazzard repeats ultrasound at 12 to 18 months and then every 2 to 5 years. Repeat FNA for growth or suspicious changes, and a nodule with **two benign aspirates** needs no further aspiration. Large nodules still require monitoring for pressure symptoms.
 
-> Current practice (not the book): Exam: after a benign aspirate, repeat ultrasound at 12 to 18 months, then every 2 to 5 years. Now: at 3 to 5 years; repeat the aspiration if the nodule looks highly suspicious. <span class="study-source-link">— European Thyroid Association (ETA), 2023</span>
+> Current practice (not the book): Exam: after a benign aspirate, repeat ultrasound at 12 to 18 months, then every 2 to 5 years. Now: the European ultrasound class (EU-TIRADS) decides. Class 3 over 20 mm, or class 4 over 15 mm: ultrasound again at 3 to 5 years. Class 5 over 10 mm: repeat the aspiration. <span class="study-source-link">— European Thyroid Association (ETA), 2023</span>
 
 Large, often substernal goiters can narrow the trachea, causing dyspnea or wheezing. Esophageal compression from a large goiter produces dysphagia. Evaluate with neck computed tomography (CT), flow-volume loop, and barium swallow. **Surgery for mass effect** may be indicated even when the goiter is benign.
 

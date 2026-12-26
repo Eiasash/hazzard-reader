@@ -175,7 +175,7 @@ Standard replacement is oral hydrocortisone 15 to 20 mg daily. Give 20 mg once d
 
 For primary adrenal insufficiency, add fludrocortisone only if hypotension or hyperkalemia persists despite adequate glucocorticoid.
 
-> Current practice (not the book): Exam: in fever, triple hydrocortisone (60 mg a day) for 3 days; fludrocortisone only if hypotension or hyperkalemia persists. Now: double hydrocortisone is usually enough; fludrocortisone whenever aldosterone deficiency is confirmed. <span class="study-source-link">— Harrison 22e, p. 3069, 2025; ESE/Endocrine Society, 2024; Endocrine Society, 2016</span>
+> Current practice (not the book): Exam: in fever, triple hydrocortisone (60 mg a day) for 3 days; fludrocortisone only if hypotension or hyperkalemia persists. Now: double hydrocortisone is usually enough; fludrocortisone whenever aldosterone deficiency is confirmed, starting at 50 to 100 micrograms a day. <span class="study-source-link">— Harrison 22e, p. 3069, 2025; ESE/Endocrine Society, 2024; Endocrine Society, 2016</span>
 
 Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for example after surgery or trauma in a chronic steroid user, and give **hydrocortisone 100 mg IV or IM** at once with rapid isotonic saline, then 200 mg over 24 hours, without waiting for tests<span class="study-source-link"> (Harrison 22e, p. 3069, 2025; ESE/Endocrine Society, 2024)</span>.
 
@@ -308,7 +308,9 @@ Table 97-6 (p. 1534): what testosterone treatment improves in the short term and
 | Higher bone mineral density | Formulation-related adverse effect |
 | Higher hemoglobin | Obstructive sleep apnea (rare) |
 
-Most older men use short-acting IM testosterone esters or transdermal gels. Short-acting IM esters cause more erythrocytosis and level swings, whereas gels give steady levels with contact transfer risk. Avoid long-acting IM undecanoate or pellets because they cannot be withdrawn quickly if toxicity develops.
+Most older men use short-acting IM testosterone esters or transdermal gels. Short-acting IM esters, 150 to 200 mg every 2 weeks or 75 to 100 mg every week, cause more erythrocytosis and level swings, whereas gels give steady levels with contact transfer risk.
+
+Avoid long-acting IM undecanoate or pellets because they cannot be withdrawn quickly if toxicity develops.
 
 ![Table 97-7: Most used formulations for testosterone treatment in older men (p. 1535)](hazzard8e_ch97_table97-7_p1535.webp)
 

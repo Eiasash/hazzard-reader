@@ -202,7 +202,7 @@ Renal ultrasound checks hydronephrosis, size, and echogenicity, which rises in b
 
 Treatment reverses the primary cause while closely tracking volume, electrolytes, and acid-base status. Replete prerenal hypovolemia with isotonic fluid while monitoring respiratory status. Relieve postrenal obstruction promptly with a bladder catheter, ureteral stent, or nephrostomy.
 
-Diuretics help control intrinsic volume overload and prevent respiratory failure. However, maintaining urine output above oliguric thresholds does not improve AKI outcomes. Manage nonacute hyperkalemia with dietary potassium restriction and diuretics; in severe hyperkalemia give intravenous calcium gluconate if the electrocardiogram has changed, then insulin with glucose, checking blood glucose for hours afterwards, and consider patiromer or sodium zirconium cyclosilicate<span class="study-source-link"> (UKKA, 2026)</span>.
+Diuretics help control intrinsic volume overload and prevent respiratory failure. However, maintaining urine output above oliguric thresholds does not improve AKI outcomes. Manage nonacute hyperkalemia with dietary potassium restriction and diuretics; in severe hyperkalemia give intravenous calcium gluconate if the electrocardiogram has changed, then insulin with glucose, checking blood glucose for at least 6 hours afterwards, and consider patiromer or sodium zirconium cyclosilicate<span class="study-source-link"> (UKKA, 2026)</span>.
 
 Indications, not a creatinine number, decide dialysis. Start **urgent dialysis** for life-threatening complications that cannot be managed medically:
 

@@ -209,11 +209,11 @@ Original and revised McGeer criteria track facility surveillance. SHEA expanded 
 
 | Criteria tool | Without catheter | With catheter |
 | --- | --- | --- |
-| Loeb (clinical) | Acute dysuria, or fever plus ≥1 new urinary sign | Fever, rigors, new delirium, or costovertebral tenderness |
+| Loeb (clinical) | Acute dysuria, or fever (37.8 °C, or 1.3 °C above baseline) plus ≥1 new urinary sign | Fever, rigors, new delirium, or costovertebral tenderness |
 | AHRQ (clinical) | Loeb criteria, or ≥2 new urinary signs without fever | Fever, flank/acute pain, rigors, dramatic mental change, or hypotension |
 | IOU (clinical) | Dysuria plus hematuria, suprapubic pain, or urgency/frequency; or hematuria plus suprapubic pain | Catheter counts as a warning sign of complicated UTI |
 | International Delphi | Localizing sign plus systemic signs or CVA/suprapubic pain, ≥2 signs (or 1 very bothersome sign with no other cause), or CVA pain plus systemic signs; not if urinalysis shows negative nitrite and leukocyte esterase. | Fever ≥24 hours, rigors, or clear delirium without retention. |
-| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, fever/leukocytosis + 1 sign, or ≥2 signs. Requires voided culture ≥10⁵ cfu/mL of ≤2 species or in-and-out ≥10² cfu/mL of any number of organisms. | Surveillance only; requires catheter culture ≥10⁵ cfu/mL. |
+| Revised McGeer (surveillance) | Dysuria, testicular/prostate pain, <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a>/leukocytosis + 1 sign, or ≥2 signs. Requires voided culture ≥10⁵ cfu/mL of ≤2 species or in-and-out ≥10² cfu/mL of any number of organisms. | Surveillance only; requires catheter culture ≥10⁵ cfu/mL. |
 
 **How to read long-term care UTI criteria (Loeb, AHRQ, IOU, Delphi, McGeer)**
 
@@ -395,9 +395,9 @@ In severe illness or high MDRO risk, continue intravenous therapy until suscepti
 | TMP-SMX | 160/800 mg twice daily, 7–14 days | Requires initial parenteral dose if started empirically |
 | Amoxicillin-clavulanate | 875 mg twice daily, 10–14 days | Lower efficacy, use only after parenteral therapy |
 
-Choose the empiric drug by severity of illness, earlier urine cultures, and recent antibiotic use<span class="study-source-link"> (IDSA, 2025)</span>. A late-generation cephalosporin, piperacillin-tazobactam, or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier resistant culture<span class="study-source-link"> (IDSA, 2025; Harrison 22e, p. 1094, 2025)</span>.
+Choose the empiric drug by severity of illness, earlier urine cultures, and recent antibiotic use<span class="study-source-link"> (IDSA, 2025)</span>. Avoid a fluoroquinolone if the patient took one in the past 12 months<span class="study-source-link"> (IDSA, 2025)</span>. A late-generation cephalosporin, piperacillin-tazobactam, or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier resistant culture<span class="study-source-link"> (IDSA, 2025; Harrison 22e, p. 1094, 2025)</span>.
 
-> Current practice (not the book): Exam: complicated UTI is treated for 7 to 14 days with TMP-SMX and 10 to 14 days with an oral beta-lactam or bacteremia. Now: 5 to 7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone once improving, keeping 10 to 14 days if acute bacterial prostatitis is suspected. <span class="study-source-link">— IDSA, 2025</span>
+> Current practice (not the book): Exam: complicated UTI is treated for 7 to 14 days with TMP-SMX and 10 to 14 days with an oral beta-lactam or bacteremia. Now: in a patient who improves, 5 to 7 days of a fluoroquinolone or 7 days of another drug, also with gram-negative bacteremia; 10 to 14 days if acute bacterial prostatitis is suspected. Count the days from the first day of an effective drug. <span class="study-source-link">— IDSA, 2025</span>
 
 **Complicated UTI initial therapy and step-down**
 

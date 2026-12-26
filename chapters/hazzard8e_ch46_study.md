@@ -47,7 +47,7 @@ In the operating room, the risk is high when surgery takes more than 3 hours, th
 
 In the ICU, prophylactic silicone foam cut heel injuries from 12% to 3% and sacral injuries from 5% to 1% (number needed to treat, **NNT, 10**). It also reduces injuries under tracheostomy tubes and nasal continuous positive airway pressure (CPAP) devices.
 
-In obesity the side tilt may need to be 40°. A patient who cannot shift the weight while seated should sit out of bed as little as possible, and on a pressure-redistributing cushion. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
+In obesity the side tilt may need to be 40°. A patient who cannot shift the weight while seated should at first sit out of bed for **at most 2 hours at a time**, on a pressure-redistributing cushion. The same limit holds after surgery, on arrival in rehabilitation and at the first sitting after a long illness. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
 
 **Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Malnutrition carries a **fourfold** risk. Oral supplements may cut the incidence by 25%, on modest evidence. **Never diagnose malnutrition from albumin or prealbumin alone**, because they reflect inflammation.
 

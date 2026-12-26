@@ -104,7 +104,9 @@ Symptom relief cannot separate esophagitis from other acid-responsive diseases. 
 
 **Barium radiography** detects hiatus hernia, motility disorders, peptic strictures, rings, and webs. Pair a barium swallow with endoscopy in every older patient with dysphagia. Adding videofluoroscopic swallowing studies identifies Zenker diverticulum and cricopharyngeal dysfunction, which acid suppression cannot treat.
 
-Twenty-four-hour esophageal pH testing guides antireflux surgery and refractory symptoms. It separates ongoing acid reflux from functional disorders or drug-induced and biliary injury. In older patients, esophageal manometry mainly localizes the LES before pH testing and assesses peristalsis before surgery. In dysphagia, also look for eosinophilic esophagitis on biopsy; treat it first with a PPI, or with an elimination diet or a swallowed topical glucocorticoid<span class="study-source-link"> (Harrison 22e, p. 2512, 2025)</span>.
+Twenty-four-hour esophageal pH testing guides antireflux surgery and refractory symptoms. It separates ongoing acid reflux from functional disorders or drug-induced and biliary injury. In older patients, esophageal manometry mainly localizes the LES before pH testing and assesses peristalsis before surgery.
+
+In dysphagia, also look for eosinophilic esophagitis on biopsy (at least 15 eosinophils per high-power field); treat it first with a PPI, or with an elimination diet or a swallowed topical glucocorticoid<span class="study-source-link"> (Harrison 22e, p. 2512, 2025)</span>.
 
 ### Los Angeles grading
 
@@ -131,7 +133,9 @@ Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PP
 
 ### Prokinetics, H2-receptor antagonists and PPIs
 
-**Prokinetic drugs** include metoclopramide, clebopride, domperidone, and levosulpiride. They are only moderately effective and lack controlled trials in older adults. Older patients face higher risks of tardive dyskinesia (sometimes irreversible), confusion, drowsiness, and renal accumulation on these agents; the Israeli label usually limits metoclopramide to 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
+**Prokinetic drugs** include metoclopramide, clebopride, domperidone, and levosulpiride. They are only moderately effective and lack controlled trials in older adults. Older patients face higher risks of tardive dyskinesia (sometimes irreversible), confusion, drowsiness, and renal accumulation on these agents.
+
+**Metoclopramide:** 10 mg up to 3 times a day. The daily limit is 30 mg or 0.5 mg/kg, whichever is lower. The Israeli label usually limits it to 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 

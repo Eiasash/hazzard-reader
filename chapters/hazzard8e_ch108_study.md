@@ -165,7 +165,7 @@ Management in older adults is **mainly supportive**, because influenza antiviral
 
 Hazzard states there are **no licensed RSV vaccines**, so prevention in the textbook relies on isolation and hygiene. Now that vaccines exist, chronic lung, heart, liver, kidney, blood or neurologic disease, diabetes, immune suppression, frailty and institutional residence favor vaccination; in Israel it is not in the health basket<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
-> Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and for younger adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
+> Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
@@ -290,7 +290,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 | Influenza outbreak in a nursing home | Give oseltamivir or zanamivir to exposed residents, vaccinated or not.<br>At least 2 weeks, and until 1 week after the last case. | <span class="study-source-link">CDC, 2026</span> |
 | Testing for influenza | RT-PCR is over 95% sensitive.<br>A rapid antigen test may catch as few as 20%.<br>So a negative rapid test does not rule out influenza. | <span class="study-source-link">p. 1733, p. 1735</span> |
 | Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions. | <span class="study-source-link">Harrison 22e, p. 1542</span> |
-| RSV vaccine in Israel | One dose from age 60 by shared decision, and for younger adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
+| RSV vaccine in Israel | One dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
 | COVID vaccine in Israel | From age 75: two doses a year, 6 months apart. | <span class="study-source-link">MoH, November 2026</span> |
 | High-dose influenza vaccine | It has 4 times the antigen of the standard dose.<br>Enhanced vaccines work better in older adults. | <span class="study-source-link">p. 1734, p. 1735</span> |
 | Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days.<br>In older adults it is typically 7 days. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |

@@ -146,7 +146,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 - **Clinical role:** fear of falling and reduced attention independently worsen mobility disability even when strength is preserved.
 - **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
 
-To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form when time is short<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form when time is short<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. The short form runs from 7 to 28, and 14 or more is high concern<span class="study-source-link"> (Delbaere et al., 2010)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; bedside screen: James, Schwartz and Orkaby, <em>N Engl J Med</em> 2021 (mobility-assessment video); mGES: Newell et al. <em>Phys Ther</em> 2012; FIM scoring: IRF-PAI training manual, 2012.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>

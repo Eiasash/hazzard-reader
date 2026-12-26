@@ -34,7 +34,7 @@ The American Heart Association (AHA) sets murmur triggers for echocardiography. 
 
 Computed tomography (CT) angiography plans transcatheter aortic valve replacement (TAVR) rather than grading severity. Cardiac magnetic resonance imaging (MRI) helps occasionally. Preoperative cardiac catheterization routinely checks for CAD and verifies discordant gradients.
 
-**Echocardiographic grading of aortic stenosis severity**
+<span id="as-severity"></span>**Echocardiographic grading of aortic stenosis severity**
 
 | AS severity | Aortic valve area | Peak jet velocity | Mean gradient |
 | :--- | :--- | :--- | :--- |
@@ -439,7 +439,7 @@ Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembol
 
 
 
-> Current practice (not the book): Exam: mechanical valve, aspirin 75–325 mg daily added; bioprosthesis, warfarin for 3 months plus aspirin. Now: mechanical valve, no routine aspirin; TAVR, aspirin 75–100 mg/day alone, or only the anticoagulant if one is needed. <span class="study-source-link">— ESC/EACTS, 2025</span>
+> Current practice (not the book): Exam: mechanical valve, aspirin 75–325 mg daily added; bioprosthesis, warfarin for 3 months plus aspirin. Now: mechanical valve, no routine aspirin; TAVR, aspirin alone, 75–100 mg/day for 12 months, then consider going on; or only the anticoagulant if one is needed. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
 ![Table 75-15: Anticoagulation for prosthetic valves (p. 1161)](hazzard8e_ch75_table75-15_p1161.webp)
 

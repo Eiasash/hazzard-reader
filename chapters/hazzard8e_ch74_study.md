@@ -213,6 +213,8 @@ Older adults tolerate statins similarly to younger patients. In STOMP, high-dose
 
 After ACS, start high-dose statin in the hospital and aim for LDL-C **<1.4 mmol/L (<55 mg/dL)** with a fall of at least 50%; recheck after 4–6 weeks and add ezetimibe, then a PCSK9 inhibitor, if the goal is not reached<span class="study-source-link"> (ESC, 2023; ESC/EAS, 2025)</span>.
 
+After a second cardiovascular event within 2 years, a goal below 1.0 mmol/L (40 mg/dL) seems to add benefit<span class="study-source-link"> (ESC, 2023)</span>.
+
 > Current practice (not the book): Exam: only statins, alone or with ezetimibe or a PCSK9 inhibitor, are proven for secondary prevention; now: also bempedoic acid if statins are not tolerated, and icosapent ethyl if triglycerides stay high on a statin. <span class="study-source-link">— ESC/EAS, 2025; Harrison 22e, pp. 3250–3251, 2025</span>
 
 ### Lifestyle and cardiac rehabilitation

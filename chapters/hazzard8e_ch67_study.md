@@ -255,7 +255,7 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 | Intervention | Clinical setting | Evidence and role |
 | --- | --- | --- |
-| **Long-term oxygen** | COPD with chronic resting hypoxemia (oxygen saturation [SpO<sub>2</sub>] **≤88%**, or **≤89%** with pulmonary hypertension, heart failure or cor pulmonale, or erythrocytosis) | Improves quality of life and prolongs survival |
+| **Long-term oxygen** | COPD with chronic resting hypoxemia (oxygen saturation [SpO<sub>2</sub>] **≤88%**, or **≤89%** with pulmonary hypertension, heart failure or cor pulmonale, or <a href="?chapter=81s&amp;focus=full#home-oxygen">erythrocytosis</a>) | Improves quality of life and prolongs survival |
 | **Oxygen vs room air** | Non-hypoxemic refractory dyspnea | Nasal room air and oxygen relieve dyspnea equally; prefer less burdensome measures after a brief trial |
 | **Noninvasive ventilation (NIV)** | Selected COPD; advanced solid tumors with acute respiratory failure | Improves quality of life and survival in COPD; eased dyspnea and cut morphine use in cancer, though mask intolerance and anxiety increased dropout |
 
