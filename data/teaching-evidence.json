@@ -40261,18 +40261,6 @@
       "firstSix": "In patients with heart failure a",
       "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
     },
-    "question/mcq-1a9d746c85f2f6e522c167b7/current-practice@f7fce73c55d3a21dd73ec05344a474f5cc16979ff854658034bcf7cc55958d3f": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 81",
-      "firstSix": "Among those with FEV1 50 symptoms",
-      "sha256": "2001ccfa6be477cb463181f5d17d009650d1119029cc38207626a41b71b846dc"
-    },
-    "question/mcq-1a9d746c85f2f6e522c167b7/current-practice@fd0002ab5787321d6b3de48c9eebfc475d37d218dfe9db84a4f28da1e3a484f5": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2027 REPORT Global Strategy for the",
-      "sha256": "7412c98ddcc2f06803eba0c6c0011349776aaa72aa31b10866f08e5e727d0e86"
-    },
     "question/mcq-1a9d746c85f2f6e522c167b7/opening@34f75a121dbae4797e1d75217d36e3342938172ff16a0be0f0c5b4f5076631a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1254",
@@ -43400,12 +43388,6 @@
       "locator": "p. 1254",
       "firstSix": "Hence mucolytic use is limited to",
       "sha256": "5d944b824d49284d588c8c5ccfac9f8868aff87201c5b3c7a0ad14582a4593e8"
-    },
-    "question/mcq-1d7675d40164e88332093c6a/option/1@22b7b6494fd862af2b2ea5a4a09d0dfb1b8fee20f7f9a9ce0c3f2c52f879422f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1255",
-      "firstSix": "If used as a third or",
-      "sha256": "a828e2d51d092d96b9f4781853ef64d0f034a78a4b87012b19ff16b17e23d7b5"
     },
     "question/mcq-1d7675d40164e88332093c6a/option/2@03169b77c6323af326c46234a908efca684ef4e710673ebc948f352a15d949c5": {
       "source": "Hazzard 8e",
@@ -199796,23 +199778,11 @@
       "firstSix": "Therapy with immunosuppressive drugs is recommended",
       "sha256": "d8ef45efe133d7d69eab7d6d46945186071cdfdb7147bbe711fb7b823b64fd74"
     },
-    "question/mcq-9fabf4fff457ef64eef610e8/current-practice@00eb7195be9f2f2982671f58e597be54592b068d56b7f53eaac1e1b6cd5efd01": {
-      "firstSix": "i GLOBAL INITIATIVE FOR CHRONIC OBSTRUCTIVE",
-      "locator": "PDF p. 2",
-      "sha256": "97d40c7235992f2ea8f5953ae518757e20d0fd6dc995a8948b73d1eee5a7f730",
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf"
-    },
     "question/mcq-9fabf4fff457ef64eef610e8/current-practice@84cf54df456483f8def4f459522bf24deae505c2245a63cf812974845b0d2272": {
       "firstSix": "LAMA are typically used as the",
       "locator": "p. 1253",
       "sha256": "26f5088f5c09299cca3be2a7252294513d9cb7f54c54e6142b19ab44bad41605",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-9fabf4fff457ef64eef610e8/current-practice@ddaeda53112844aa25c2a07924a9ea0252648c3e46ee47d8be6dc2cf01fb98ea": {
-      "firstSix": "Patients in group B are likely",
-      "locator": "PDF p. 79",
-      "sha256": "dbe4fa43fd93f871fd9e457a1719b4bb3283fe1c1f2dcba66f268d518e72c432",
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf"
     },
     "question/mcq-9fabf4fff457ef64eef610e8/opening@862195e233f116289da938a6151b2ccf1f0939688229816aef7c557923a7b0e1": {
       "source": "Hazzard 8e",
@@ -307316,12 +307286,6 @@
       "firstSix": "Lastly chronic ICS use is associated",
       "sha256": "11ee1e46bd854af46a2c83081c970213161ae45693c35f7143562e8be8ba8cc3"
     },
-    "question/mcq-fdaadb8876ceebefd9e2dad4/option/0@2895750c3dbc0b49c9f567f12708ed9818e0ff8bd47e27fc65c7ae607b9ca363": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1254",
-      "firstSix": "Persons with severe airflow obstruction with",
-      "sha256": "d03434c95454c0015cacf8a335ebacdec4778a7b2d090819074798c39ab1ee2a"
-    },
     "question/mcq-fdaadb8876ceebefd9e2dad4/option/1@3b03dc7b1a4c88ef68c9188325f458bc7148b31aea5c35799c2b099e3506510c": {
       "source": "Hazzard 8e",
       "locator": "p. 1254",
@@ -307333,18 +307297,6 @@
       "locator": "p. 1254",
       "firstSix": "This can mimic symptoms and spirometric",
       "sha256": "93e7300568b0acc5987b0e598a106d32fae991a46082b41e273b195dfe5d5886"
-    },
-    "question/mcq-fdaadb8876ceebefd9e2dad4/option/3@256b2ab8d3d3d4ab467fbfeb818e1af54b85287b55477f4332e03bb7fe995ae9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1254",
-      "firstSix": "Importantly meta-analyses of RCT and a",
-      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
-    },
-    "question/mcq-fdaadb8876ceebefd9e2dad4/option/3@e18fa30f6b489afbeb2ab7ba34ab43779050773620fc1afa5bcf27ad3291fa5f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1254",
-      "firstSix": "Importantly meta-analyses of RCT and a",
-      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
     },
     "question/mcq-fdaadb8876ceebefd9e2dad4/trap@0f51546a92870f72b29d321d785fea0882a49e0aa7b29f2f13e410afec971bbe": {
       "source": "Hazzard 8e",
@@ -414565,44 +414517,6 @@
       "firstSix": "Pain 54 Acetaminophen NSAIDs opioids Monitor",
       "sha256": "ff2ab745e4d383270c409677e51ce72357828d19bc6f1fc5b874a1e7f33d5be8"
     },
-    "study/81s/row/3e53457ee6520f9db5c6@6222dd751a669791ed4cf58649320a264de978e0d2b003200273304f70cf5f16": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "Group A All patients in group",
-      "sha256": "69cacebec0733d0e8779989c8930fbf570dd9d10d89c2a2abfabfa173ecfd52c"
-    },
-    "study/81s/row/3e53457ee6520f9db5c6@aef1d520e6503e3e19916d066857ac74d751490095cd1b8d1c580114fc093609": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "It has been shown in a",
-      "sha256": "ceabce25ccde45341ff60d99da9b831422753feefb0e8f08352aa4e8eefd7052",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2256",
-          "firstSix": "2256 PART 7 Disorders of the",
-          "sha256": "7ccfdd767d4c63929ab94de3c152b60695f169136a79e97d2bfac87b52bcd2bd"
-        },
-        {
-          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-          "locator": "PDF p. 79",
-          "firstSix": "Patients in group B are likely",
-          "sha256": "dbe4fa43fd93f871fd9e457a1719b4bb3283fe1c1f2dcba66f268d518e72c432"
-        }
-      ]
-    },
-    "study/81s/row/3e53457ee6520f9db5c6@af7ff59f286b5e36342bcecb06425fead5e8ee90014322df7a26383f9ccd6015": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 79",
-      "firstSix": "If there is an indication for",
-      "sha256": "742823a2fcffc944d7be0cfe284c5f014bc33ae5aecc41ec1b66b19fcd75842e"
-    },
-    "study/81s/row/3e53457ee6520f9db5c6@cbbecbbda5b66a6fe1070c63204c43794600d96505919b750e3062e6d36601ab": {
-      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
-      "locator": "PDF p. 56",
-      "firstSix": "Observational studies 513 514 have shown",
-      "sha256": "025aab6236347d15f122fb15bdde497957499db86e52a3b382fcd5ae93d6c5ef"
-    },
     "study/81s/row/3eba8536d7cf01d7501a@3eba8536d7cf01d7501a92fca6ada6e1426858bb6ed2c14a3609938b2cad96b1": {
       "source": "Hazzard 8e",
       "locator": "p. 1254",
@@ -416613,12 +416527,6 @@
       "firstSix": "לחולה שלא מצליח למלא הוראות שאין",
       "sha256": "164615791819ddfb4588ea06d5bd476ea3c51c5ffe056e17fdffe852d8f3adc5"
     },
-    "study/81s/sentence/475f91e5256754ed6a4f@475f91e5256754ed6a4fb61188fba875c70ff3e4e55274deae741983efe700d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1253",
-      "firstSix": "LAMA are typically used as the",
-      "sha256": "26f5088f5c09299cca3be2a7252294513d9cb7f54c54e6142b19ab44bad41605"
-    },
     "study/81s/sentence/47d094f8266772992f42@47d094f8266772992f422e10abedf1d14353408eadfc0ee567e48e457e909afa": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 8",
@@ -417693,12 +417601,6 @@
       "firstSix": "במקרים אלה יש לתת מנת חיסון",
       "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d"
     },
-    "study/81s/sentence/a089447eefd171cdf0dc@a089447eefd171cdf0dcaf5e3a4cd3fd6da4b5be00f65506007795500c8f1d0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1259",
-      "firstSix": "The exceptions to this are influenza",
-      "sha256": "7c5fcf3292a63b0c04da2b61417e8ff0131cf8d40631de2255eabe5edaf675fa"
-    },
     "study/81s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
       "source": "subspecialty/2023_key.pdf",
       "locator": "PDF p. 1",
@@ -418732,20 +418634,6 @@
           "locator": "PDF p. 113",
           "firstSix": "o Systemic corticosteroids are recommended for",
           "sha256": "fb2b7b4b249e276349bf8926df12a91056442ddebe73f11b353e42d955792a30"
-        }
-      ]
-    },
-    "study/81s/sentence/f3885f4421cb592e515e@f3885f4421cb592e515e6ddbd064d49bfa6c1c9f5f38cef456ccf15643a050e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2256",
-      "firstSix": "The mMRC provides a single number",
-      "sha256": "09c15f5d613bf0f74d8d4b76685eb0d69f7e761fff6860f3555ff763a5775df3",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2256",
-          "firstSix": "2256 PART 7 Disorders of the",
-          "sha256": "7ccfdd767d4c63929ab94de3c152b60695f169136a79e97d2bfac87b52bcd2bd"
         }
       ]
     },
@@ -487813,6 +487701,300 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "study/81s/row/bb8b8c4cf49b38081eb4@af7ff59f286b5e36342bcecb06425fead5e8ee90014322df7a26383f9ccd6015": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "If there is an indication for",
+      "sha256": "742823a2fcffc944d7be0cfe284c5f014bc33ae5aecc41ec1b66b19fcd75842e"
+    },
+    "question/mcq-1d7675d40164e88332093c6a/option/1@82ab5b14d6aa1236c34fdf3a9e7561ded08c88085d65b48279788e6255f70120": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "If used as a third or",
+      "sha256": "a828e2d51d092d96b9f4781853ef64d0f034a78a4b87012b19ff16b17e23d7b5"
+    },
+    "study/81s/row/bb8b8c4cf49b38081eb4@8af897cf69b40a8a855ac0fca7035e5768c4ed092ea0dc834a28ae174dbfc1e8": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "It has been shown in a",
+      "sha256": "ceabce25ccde45341ff60d99da9b831422753feefb0e8f08352aa4e8eefd7052",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2256",
+          "firstSix": "2256 PART 7 Disorders of the",
+          "sha256": "7ccfdd767d4c63929ab94de3c152b60695f169136a79e97d2bfac87b52bcd2bd"
+        },
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 79",
+          "firstSix": "Patients in group B are likely",
+          "sha256": "dbe4fa43fd93f871fd9e457a1719b4bb3283fe1c1f2dcba66f268d518e72c432"
+        }
+      ]
+    },
+    "study/81s/sentence/d6db2828a6428c5fc3a6@d6db2828a6428c5fc3a6ecf3a1a1dc68e514efe4879c08c115d6d20687528512": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Assessment of the presence or absence",
+      "sha256": "e32456334f8b2dfa1c6fed05e97a1e1bf9dc4a8acd1abf4b68847277bbdeda96"
+    },
+    "question/mcq-e53fe32921107e7f9d4490f5/current-practice@3bcc411ff80a4836089f77ad21896ab3724894070b5bf67c7cd62268a643482d": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Assessment of the presence or absence",
+      "sha256": "e32456334f8b2dfa1c6fed05e97a1e1bf9dc4a8acd1abf4b68847277bbdeda96"
+    },
+    "question/mcq-0798a3cfc1e1166c2c6e7d8a/key-note@aec8c154ad4cd175a862d4c91b7087934811bdd81bb2420629a219d8280b8011": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html",
+          "locator": "section: 1.2.63",
+          "firstSix": "Advise people who are having long-term",
+          "sha256": "200d0726809e92c83662ffab694a3d1c183f7bbd17d2c59b2f1588366be20487"
+        }
+      ]
+    },
+    "question/mcq-fdaadb8876ceebefd9e2dad4/option/0@89df35661012ec91992b73a8ea545fa2c86fcedf690bddf54808b14c5de6b31b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1246",
+      "firstSix": "TABLE 81-7 COPD CLINICAL SUBGROUPS PHENOTYPES",
+      "sha256": "73a45aedf9b9baf5614cfc520d6e5bd8d1f65991e848bb31274bb2875d2650df",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2242",
+          "firstSix": "30 l Bronchiectasis Rebecca M Baron",
+          "sha256": "c01ab298dea0f86e1442c901ba85544c9961fab742376a939cd321167a962378"
+        }
+      ]
+    },
+    "study/81s/row/bb8b8c4cf49b38081eb4@cbbecbbda5b66a6fe1070c63204c43794600d96505919b750e3062e6d36601ab": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "Observational studies 513 514 have shown",
+      "sha256": "025aab6236347d15f122fb15bdde497957499db86e52a3b382fcd5ae93d6c5ef"
+    },
+    "study/81s/sentence/ea720e5cee3abc57b17b@ea720e5cee3abc57b17baa9667de452f3cf7ac13f027b8f889974307d7534d1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1253",
+      "firstSix": "LAMA are typically used as the",
+      "sha256": "26f5088f5c09299cca3be2a7252294513d9cb7f54c54e6142b19ab44bad41605"
+    },
+    "study/81s/row/bb8b8c4cf49b38081eb4@6222dd751a669791ed4cf58649320a264de978e0d2b003200273304f70cf5f16": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "Group A All patients in group",
+      "sha256": "69cacebec0733d0e8779989c8930fbf570dd9d10d89c2a2abfabfa173ecfd52c"
+    },
+    "study/81s/sentence/862663a3351838b1ab8b@862663a3351838b1ab8b4853998d8ac4037fbfc0aac679890b9ef83f49b01d2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1243",
+      "firstSix": "In particular an FEV1/FVC less than",
+      "sha256": "0d5e05f01a8f639d6f526dedb587de632e89b64cdd0c4fe03af691748a979664",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1236",
+          "firstSix": "Reductions in FVC related to kyphosis",
+          "sha256": "3d626638399fb91da52abec99ee68b33c87ab1dfed37a336eb9cc39b479ec842"
+        }
+      ]
+    },
+    "question/mcq-5db8763148c6144657ed06fc/current-practice@654d455c78e826b00e4476e8f234ad77dc7567f167bc5decaee858975c6de949": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 127",
+      "firstSix": "A meta-analysis demonstrated that 5 days",
+      "sha256": "ed837c7c6b613cf663ef0f4074d0df92871d79f7ecdbea116de6cc336df74790"
+    },
+    "question/mcq-e53fe32921107e7f9d4490f5/current-practice@fb413b90bd0d5dbea6b08730f3ca27fccb799fb39e2d6adb3c3611eefd3676f7": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "GOLD and GLI recommend that in",
+      "sha256": "77c1cc99cdaea190b15e7aed64786b21a30676421295b3f08d0e05895e209864",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 43",
+          "firstSix": "In 2026 GOLD and the Global",
+          "sha256": "3293de92640f89d8db80bc1f518d5b977f2f840e1cb418d8b49e38b558946569"
+        }
+      ]
+    },
+    "question/mcq-0798a3cfc1e1166c2c6e7d8a/key-note@2db5b8ee2b9a927c924d274eaefd5827b2b4e6b271c6fd2d11bc72f7e0083164": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html",
+          "locator": "section: 1.2.63",
+          "firstSix": "Advise people who are having long-term",
+          "sha256": "200d0726809e92c83662ffab694a3d1c183f7bbd17d2c59b2f1588366be20487"
+        }
+      ]
+    },
+    "study/81s/sentence/7eb1c362dcfaa7ba8274@7eb1c362dcfaa7ba8274f5e054fa952830ed36e4cbb061b719ea83af77cb182c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2256",
+      "firstSix": "The mMRC provides a single number",
+      "sha256": "09c15f5d613bf0f74d8d4b76685eb0d69f7e761fff6860f3555ff763a5775df3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2256",
+          "firstSix": "2256 PART 7 Disorders of the",
+          "sha256": "7ccfdd767d4c63929ab94de3c152b60695f169136a79e97d2bfac87b52bcd2bd"
+        },
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 53",
+          "firstSix": "To facilitate its use in other",
+          "sha256": "226c0b1b837a2b0b656eb62af24f91215a5104e7f0ee0e5da0545b04a5bff69b"
+        }
+      ]
+    },
+    "question/mcq-1a9d746c85f2f6e522c167b7/current-practice@974b63935b3619e45c87a383c23d78e458228e07a81780629d44a32d04ac556d": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 81",
+      "firstSix": "Among those with FEV1 50 symptoms",
+      "sha256": "2001ccfa6be477cb463181f5d17d009650d1119029cc38207626a41b71b846dc"
+    },
+    "question/mcq-1a9d746c85f2f6e522c167b7/current-practice@ad3b713299aadd4ee7e3c0af97a52c2f79889f2ec81fa753a9d7781b91610789": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 81",
+      "firstSix": "Among those with FEV1 50 symptoms",
+      "sha256": "2001ccfa6be477cb463181f5d17d009650d1119029cc38207626a41b71b846dc"
+    },
+    "question/mcq-9fabf4fff457ef64eef610e8/current-practice@2fdd66bcd475fda8705ab445ddc737aa48bd1ead6b3cf0b410d80e35c13075e5": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "It has been shown in a",
+      "sha256": "ceabce25ccde45341ff60d99da9b831422753feefb0e8f08352aa4e8eefd7052",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 79",
+          "firstSix": "Patients in group B are likely",
+          "sha256": "dbe4fa43fd93f871fd9e457a1719b4bb3283fe1c1f2dcba66f268d518e72c432"
+        },
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 56",
+          "firstSix": "Observational studies 513 514 have shown",
+          "sha256": "025aab6236347d15f122fb15bdde497957499db86e52a3b382fcd5ae93d6c5ef"
+        }
+      ]
+    },
+    "study/81s/sentence/e7f76331492764700957@e7f76331492764700957a6bb3eb4082fd4c9257c2037e4222ac1fd142511e4bf": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "Group A All patients in group",
+      "sha256": "69cacebec0733d0e8779989c8930fbf570dd9d10d89c2a2abfabfa173ecfd52c",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 79",
+          "firstSix": "Group B Treatment should be initiated",
+          "sha256": "fa3edbaabbcac828c8736b982dc24606a432c2597d0173ce5cb66de0a26af65e"
+        },
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 79",
+          "firstSix": "Patients in group B are likely",
+          "sha256": "dbe4fa43fd93f871fd9e457a1719b4bb3283fe1c1f2dcba66f268d518e72c432"
+        }
+      ]
+    },
+    "study/81s/sentence/55f104ad0bd49d7fd211@55f104ad0bd49d7fd21149caea1359af1f85972fd49a8d29300f60e6c6b33cfa": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "GOLD and GLI recommend that in",
+      "sha256": "77c1cc99cdaea190b15e7aed64786b21a30676421295b3f08d0e05895e209864",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1243",
+          "firstSix": "First GOLD defines a reduced FEV1/FVC",
+          "sha256": "3c69a562ecf4708a2d9b98fcb9ff3ae44e120b1a5ad837bc32c51a560449a54f"
+        }
+      ]
+    },
+    "question/mcq-2140fd51c70fee90983a117c/current-practice@a1befca6dae0a6c21f5bc8405d83e07e2aaaacbe695028d320dea150a7cc4ec5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1260",
+      "firstSix": "For those with severe exacerbations requiring",
+      "sha256": "e190ad5b08b1b385c037638dfc8324cdc9f7cd9cbc28e2c59c969d258a2c408e"
+    },
+    "question/mcq-fdaadb8876ceebefd9e2dad4/option/3@58a8e432dc2a42d967c3a3122c263cbe774bcb0b76ff117ef081065edbbfd82a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1254",
+      "firstSix": "Importantly meta-analyses of RCT and a",
+      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1254",
+          "firstSix": "This can mimic symptoms and spirometric",
+          "sha256": "93e7300568b0acc5987b0e598a106d32fae991a46082b41e273b195dfe5d5886"
+        }
+      ]
+    },
+    "question/mcq-fdaadb8876ceebefd9e2dad4/option/0@da04634814a9235f26ce4283d98c89ad8e75ef8fa2f794d455d6e0885c80d6ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1254",
+      "firstSix": "Lastly chronic ICS use is associated",
+      "sha256": "11ee1e46bd854af46a2c83081c970213161ae45693c35f7143562e8be8ba8cc3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1254",
+          "firstSix": "This can mimic symptoms and spirometric",
+          "sha256": "93e7300568b0acc5987b0e598a106d32fae991a46082b41e273b195dfe5d5886"
+        }
+      ]
+    },
+    "question/mcq-fdaadb8876ceebefd9e2dad4/option/3@0b121b6d827d2141b441e7f2662915a2ace32a547ffd3f14c80e081a01d224c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1254",
+      "firstSix": "Importantly meta-analyses of RCT and a",
+      "sha256": "1ec6d85036aa4a24b29467708f3372f8398d7c61a3cafeed9071aa404987804c"
+    },
+    "question/mcq-1d7675d40164e88332093c6a/option/1@900c206fa96f073df08a7f534fe1921514b41695e35361991508f7b857b6fa90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1255",
+      "firstSix": "for routine management of COPD or",
+      "sha256": "de33490515f8dba2099c57a6a73c97b82059e0ee144a99e7ce81bbd86b891c84"
+    },
+    "question/mcq-9fabf4fff457ef64eef610e8/current-practice@9060acb79fa6b95b1fab53c1e38dae2954fd1209541f2df3c08d9349bf5030a5": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 79",
+      "firstSix": "Group A All patients in group",
+      "sha256": "69cacebec0733d0e8779989c8930fbf570dd9d10d89c2a2abfabfa173ecfd52c"
+    },
+    "question/mcq-2140fd51c70fee90983a117c/current-practice@1b5bf58886610c36c968482509dde83a0eb1e1d1e390d148a9901bed3a8a32b6": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 125",
+      "firstSix": "Although there are limited clinical studies",
+      "sha256": "f5fea6c59dbfe0da99364f4754de7e96b3f00ac77c774d19efca712b76eb07d8"
+    },
+    "question/mcq-1a9d746c85f2f6e522c167b7/current-practice@d171980dfb38e1d7ba40b86e2898b198adb929a14e48393eb361e296c5ca4c78": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 81",
+      "firstSix": "Among those with FEV1 50 symptoms",
+      "sha256": "2001ccfa6be477cb463181f5d17d009650d1119029cc38207626a41b71b846dc"
+    },
+    "study/81s/sentence/3a201b69311e8fa3aff4@3a201b69311e8fa3aff4cdcb85f83bd4657f1be9ff67a871190c8304ea78a982": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1259",
+      "firstSix": "The exceptions to this are influenza",
+      "sha256": "7c5fcf3292a63b0c04da2b61417e8ff0131cf8d40631de2255eabe5edaf675fa"
     }
   },
   "corrections": {
@@ -491305,8 +491487,8 @@
       "change": "1ce40a091b31ee5f952e42957766e89e239af841ffda7bce409f48db131a724a"
     },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a": {
-      "issue": "lost-facts-2612/mcq-0798a3cfc1e1166c2c6e7d8a",
-      "change": "568379005587a1bded29b1a6d7c916ceb1a54d061238c53d07233b58132a0902"
+      "issue": "t3-2612/s81/mcq-0798a3cfc1e1166c2c6e7d8a",
+      "change": "8adc0300fa70af6855e0ad1571128ac34bdf5efcacd2860d243aac6b33b6d72f"
     },
     "question/mcq-079dc8ffb7d67640aa68d66a": {
       "issue": "explanation-contrast",
@@ -493329,8 +493511,8 @@
       "change": "de353e08441a56e0a6f12a48ed312839d93e28d94b0007fa5a893384708c2e6a"
     },
     "question/mcq-1a9d746c85f2f6e522c167b7": {
-      "issue": "lost-facts-2612/mcq-1a9d746c85f2f6e522c167b7",
-      "change": "7c523284a76ded410082bb4631e2ff0480babc8b9b639c52bbb67b6f9d62f3f5"
+      "issue": "t3-2612/s81/mcq-1a9d746c85f2f6e522c167b7",
+      "change": "003f35adfa3ec314687dbdae04c53d85df3951f65325097db86e943920155869"
     },
     "question/mcq-1aa1c72fb1e52f02bb95e515": {
       "issue": "parked-unchecked-16.12.2026",
@@ -493621,8 +493803,8 @@
       "change": "d37bdb1f9b5ce4a271d6115e55b441c578ae51aee4eef42f700023bda57b0f00"
     },
     "question/mcq-1d7675d40164e88332093c6a": {
-      "issue": "lost-facts-2612/mcq-1d7675d40164e88332093c6a",
-      "change": "0f85c4c80cfcecefaa1109ac6617b723223a7af7452ea915522f1ff2118eeb42"
+      "issue": "t3-2612/s81/mcq-1d7675d40164e88332093c6a",
+      "change": "2a51f8666c642db89c076a0358f8e816b3adc18667208df1960720063f835b2c"
     },
     "question/mcq-1d7c2af18bedc9ae42315752": {
       "issue": "B8-mcq-1d7c2af18bedc9ae42315752",
@@ -494105,8 +494287,8 @@
       "change": "4e662af3937ad44a3e816dad3965dfb2ff2196a9e31b0c3bd806fbe874bff5be"
     },
     "question/mcq-2140fd51c70fee90983a117c": {
-      "issue": "explanation-contrast",
-      "change": "c196ddffcb8dc65f317ba9be9457e8c0845d65637aa782ba9e34d1239775dd31"
+      "issue": "t3-2612/s81/mcq-2140fd51c70fee90983a117c",
+      "change": "949dbdcbc691261cad348916737102e11e74d8141c79bfdb5c098f4c2f00f930"
     },
     "question/mcq-214447d92b5fd3a1ce1f161c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -500793,8 +500975,8 @@
       "change": "e58d8662d5f1da552786b5f256d7f3df64c169da326e8be03d6bb2dff9ac17af"
     },
     "question/mcq-5db8763148c6144657ed06fc": {
-      "issue": "lost-facts-2612/mcq-5db8763148c6144657ed06fc",
-      "change": "dd0ff9432b567b8e780c0f4ae0be0d1c7f2bd2f08c2c13db8b8b183a9b05a6d8"
+      "issue": "t3-2612/s81/mcq-5db8763148c6144657ed06fc",
+      "change": "c94235d814bc4d482fae141f4f58566b485be8cb90c5aed53209ff534959d645"
     },
     "question/mcq-5dc3628b27aba20802051836": {
       "issue": "closeout2212/mcq-5dc3628b27aba20802051836",
@@ -507853,8 +508035,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-9fabf4fff457ef64eef610e8": {
-      "change": "7c3bf1a5fa055ca5c3336800c1066c39de62ae991c2fd21bd319a54139dbec57",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s81/mcq-9fabf4fff457ef64eef610e8",
+      "change": "e6719ab3e604871f0035bc0a7c45b622d31c4802b8b0b3e74e3eb351efbe98ad"
     },
     "question/mcq-9faf4cff94d85c19fd6d485e": {
       "issue": "explanation-contrast",
@@ -515129,8 +515311,8 @@
       "change": "d413ccee81a83274735b02d8607492a4eb4a913dd2de4c199db128017ce466a5"
     },
     "question/mcq-e53fe32921107e7f9d4490f5": {
-      "issue": "lost-facts-2612/mcq-e53fe32921107e7f9d4490f5",
-      "change": "3c06344c238f0c8a4bcfbfd0363a30100da553a0bcb9995a740ba6075d383281"
+      "issue": "t3-2612/s81/mcq-e53fe32921107e7f9d4490f5",
+      "change": "a87c85c93a73310d532d9321d973a46c3c0542005b15e994779dc09e88f2ac45"
     },
     "question/mcq-e54ce511a60b632ce52c5d9e": {
       "issue": "explanation-contrast",
@@ -517741,8 +517923,8 @@
       "change": "d6cc8c1f10cac936333de3a7c8aabd5738f91e6802c97c8984b3c52fc4e46034"
     },
     "question/mcq-fdaadb8876ceebefd9e2dad4": {
-      "issue": "lost-facts-2612/mcq-fdaadb8876ceebefd9e2dad4",
-      "change": "0e0f8de3cc73274df7175135a8257b877763fe328226c1c3fb0806df9618dd2e"
+      "issue": "t3-2612/s81/mcq-fdaadb8876ceebefd9e2dad4",
+      "change": "781baa58ac2ca2891e5e4537bb8068283323c2cc85838b1f3c50af788349f8ea"
     },
     "question/mcq-fdc8c662ef0d9ba8cca8ec07": {
       "issue": "lost-facts-2612/mcq-fdc8c662ef0d9ba8cca8ec07",
@@ -524373,8 +524555,8 @@
       "change": "0c3384b3ba8110358b7783ed20e0d0638f86eb3baf7b969c4cbb02bd34153ef0"
     },
     "study/81s": {
-      "issue": "summary2-2612/s81/81s",
-      "change": "8a3a37c16aa177fc3a5e93bc157bbfe197ded8a608ec7c26215b4efbbfb3f601"
+      "issue": "t3-2612/s81/81s",
+      "change": "009ef073643f19462aa1b69b60022bec96a79c8990c21233fa4286dbc8235ec8"
     },
     "study/82s": {
       "issue": "summary-2612/82s",

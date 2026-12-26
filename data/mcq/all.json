@@ -1264,7 +1264,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation within 90 days of hospitalization is associated with better survival.**\n\n**A. שימוש קבוע במכייחים למניעת הצטברות הפרשות.** A mucolytic may help selected patients with tenacious sputum. That problem is not described here.\n**B. מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline is a later option that requires blood level monitoring, especially in older adults.\n**C. מתן חמצן במשקפיים 2 ליטר/לדקה ללא קשר למצב ריווי החמצן בדם.** The usual resting limits for long-term oxygen are an arterial oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. Breathlessness during an exacerbation alone is insufficient.\n**D. הפניה לשיקום ריאות.** Rehabilitation targets the exercise limitation that brought him to hospital and can reduce subsequent admissions.\n\nTrap: Do not prescribe a fixed oxygen flow simply because he was hospitalized. Measure oxygenation again when he is stable.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1254–1258, Table 81-11.",
+    "explanation": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation within 90 days of hospitalization is associated with better survival.**\n\n**A. שימוש קבוע במכייחים למניעת הצטברות הפרשות.** A mucolytic may help selected patients with tenacious sputum. That problem is not described here.\n**B. מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline has little effect in COPD and easily does harm, such as tachyarrhythmia and seizures, so it is not recommended routinely. At most it is a third or fourth choice, with blood levels.\n**C. מתן חמצן במשקפיים 2 ליטר/לדקה ללא קשר למצב ריווי החמצן בדם.** The usual resting limits for long-term oxygen are an arterial oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. Breathlessness during an exacerbation alone is insufficient.\n**D. הפניה לשיקום ריאות.** Rehabilitation targets the exercise limitation that brought him to hospital and can reduce subsequent admissions.\n\nTrap: Do not prescribe a fixed oxygen flow simply because he was hospitalized. Measure oxygenation again when he is stable.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1254–1258, Table 81-11.",
     "ref": "Hazzard 7e · p. 1251-1259",
     "images": [],
     "topic": 21,
@@ -1289,7 +1289,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline is a later option that requires blood level monitoring, especially in older adults."
+          "body": ". מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline has little effect in COPD and easily does harm, such as tachyarrhythmia and seizures, so it is not recommended routinely. At most it is a third or fourth choice, with blood levels."
         }
       ],
       [
@@ -158658,7 +158658,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**His resting oxygen pressure of 58 mm Hg qualifies for home oxygen because he also has pulmonary hypertension. Prescribe it for at least 15 hours daily.**\n\n**A. No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension, heart failure or a hematocrit above 55% the limit rises to 59 mm Hg.\n**B. Daily oxygen for at least 15 hours.** Daily oxygen for at least 15 hours can improve survival in patients who qualify.\n**C. Oxygen during air travel.** Oxygen for reduced cabin pressure alone would leave his resting hypoxemia untreated.\n**D. Oxygen during exertion.** His low resting oxygen pressure requires coverage beyond periods of exertion.\n\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99.",
+    "explanation": "**His resting oxygen pressure of 58 mm Hg qualifies for home oxygen because he also has pulmonary hypertension. Prescribe it for at least 15 hours daily.**\n\n**A. No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension, heart failure or a hematocrit above 55% the limit rises to 59 mm Hg.\n**B. Daily oxygen for at least 15 hours.** Daily oxygen for at least 15 hours can improve survival in patients who qualify.\n**C. Oxygen during air travel.** Oxygen for reduced cabin pressure alone would leave his resting hypoxemia untreated.\n**D. Oxygen during exertion.** His low resting oxygen pressure requires coverage beyond periods of exertion.\n\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nKey note: Hazzard sets at least 16 hours a day, whereas the British guideline sets at least 15. Both mean oxygen through most of the day and night, not only on exertion.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99, and NICE NG115, recommendation 1.2.63.",
     "ref": "Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99",
     "images": [],
     "topic": 21,
@@ -158730,7 +158730,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99."
+        "text": "\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nKey note: Hazzard sets at least 16 hours a day, whereas the British guideline sets at least 15. Both mean oxygen through most of the day and night, not only on exertion.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99, and NICE NG115, recommendation 1.2.63."
       }
     ],
     "content_changed": true,
@@ -220603,7 +220603,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of COPD. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n\n**א. להתחיל טיפול בסטרואידים דרך הוריד ולהתחיל Noninvasive Positive Pressure Ventilation.** Noninvasive positive-pressure ventilation is indicated in an exacerbation with acute hypercarbia and respiratory acidosis, whereas this patient has no carbon dioxide retention.\n**ב. אשפוז, מתן חמצן ואנטיביוטיקה דרך הוריד.** Severe obstruction, inadequate home support or failure of initial treatment could favor admission. His room-air saturation of 91% is already above the 88% minimum used here.\n**ג. אינהלציות של מרחיבי סימפונות, פרדניזון 40 מ\"ג, אנטיביוטיקה דרך הפה.** Use prednisone 40 mg orally each day for 5 days. An uncomplicated exacerbation generally needs 3 to 7 days of antibiotics.\n**ד. להעלות מינון של משאף קבוע ולהוסיף משאף Tiotropium, מעקב רופא משפחה מחר.** He needs a short-acting inhaled bronchodilator for immediate relief. Revisit long-acting maintenance treatment as he recovers.\n\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13.",
+    "explanation": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of COPD. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n\n**א. להתחיל טיפול בסטרואידים דרך הוריד ולהתחיל Noninvasive Positive Pressure Ventilation.** Noninvasive positive-pressure ventilation is indicated in an exacerbation with acute hypercarbia and respiratory acidosis, whereas this patient has no carbon dioxide retention.\n**ב. אשפוז, מתן חמצן ואנטיביוטיקה דרך הוריד.** Severe obstruction, inadequate home support or failure of initial treatment could favor admission. His room-air saturation of 91% is already above the 88% minimum used here.\n**ג. אינהלציות של מרחיבי סימפונות, פרדניזון 40 מ\"ג, אנטיביוטיקה דרך הפה.** Use prednisone 40 mg orally each day for 5 days. An uncomplicated exacerbation generally needs 3 to 7 days of antibiotics.\n**ד. להעלות מינון של משאף קבוע ולהוסיף משאף Tiotropium, מעקב רופא משפחה מחר.** He needs a short-acting inhaled bronchodilator for immediate relief. Revisit long-acting maintenance treatment as he recovers.\n\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nCurrent practice: For a flare treated at home the antibiotic is now given for at most 5 days (2027).\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 127.",
     "ref": "Hazzard 8e · p. 1260 · Table 81-13",
     "images": [],
     "topic": 21,
@@ -220680,7 +220680,7 @@
         ]
       },
       {
-        "text": "\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13."
+        "text": "\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nCurrent practice: For a flare treated at home the antibiotic is now given for at most 5 days (2027).\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 127."
       }
     ]
   },
@@ -231518,7 +231518,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The ratio of forced expiratory volume in one second (FEV1) to forced vital capacity declines with age. A fixed cutoff of 0.70 can label a healthy older adult as having obstruction.**\n\n**A. משום שהיחס FEV₁/FVC יורד פיזיולוגית עם הגיל.** Even healthy never-smokers over 65 can fall below 0.70. The lower limit of normal uses the fifth percentile of an age-matched reference population.\n**B. מאחר ש- GOLD אינו כולל בדיקת DLCO כחלק מהאבחנה.** Low diffusing capacity can support emphysema when obstruction and hyperinflation are present. Spirometry determines whether airflow is obstructed.\n**C. משום ש- GOLD אינו מתוקנן לערכי BMI בזקנים.** Obesity and kyphosis lower the forced vital capacity and can mask the disease, which leads to missed cases rather than overdiagnosis.\n**D. מאחר ש- GOLD מתבסס על מדידות לפני מתן מרחיב סמפונות בלבד.** Spirometry is performed before and after a bronchodilator. The post-treatment value is used to assess persistent obstruction.\n\nTrap: Adding a diffusion test would not correct the age bias. The same fixed ratio is applied to younger and older adults.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1241–1243.",
+    "explanation": "**The ratio of forced expiratory volume in one second (FEV1) to forced vital capacity declines with age. A fixed cutoff of 0.70 can label a healthy older adult as having obstruction.**\n\n**A. משום שהיחס FEV₁/FVC יורד פיזיולוגית עם הגיל.** Even healthy never-smokers over 65 can fall below 0.70. The lower limit of normal uses the fifth percentile of an age-matched reference population.\n**B. מאחר ש- GOLD אינו כולל בדיקת DLCO כחלק מהאבחנה.** Low diffusing capacity can support emphysema when obstruction and hyperinflation are present. Spirometry determines whether airflow is obstructed.\n**C. משום ש- GOLD אינו מתוקנן לערכי BMI בזקנים.** Obesity and kyphosis lower the forced vital capacity and can mask the disease, which leads to missed cases rather than overdiagnosis.\n**D. מאחר ש- GOLD מתבסס על מדידות לפני מתן מרחיב סמפונות בלבד.** Spirometry is performed before and after a bronchodilator. The post-treatment value is used to assess persistent obstruction.\n\nTrap: Adding a diffusion test would not correct the age bias. The same fixed ratio is applied to younger and older adults.\n\nCurrent practice: GOLD and the Global Lung Initiative together now advise the fixed ratio of 0.7 in a patient with symptoms and a history of exposure (2026). Between 0.6 and 0.8 the spirometry is repeated on another day.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1241–1243. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 43–44.",
     "ref": "Hazzard 8e · p. 1236-1237",
     "images": [],
     "topic": 21,
@@ -231586,7 +231586,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding a diffusion test would not correct the age bias. The same fixed ratio is applied to younger and older adults.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1241–1243."
+        "text": "\nTrap: Adding a diffusion test would not correct the age bias. The same fixed ratio is applied to younger and older adults.\n\nCurrent practice: GOLD and the Global Lung Initiative together now advise the fixed ratio of 0.7 in a patient with symptoms and a history of exposure (2026). Between 0.6 and 0.8 the spirometry is repeated on another day.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1241–1243. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 43–44."
       }
     ]
   },
@@ -656773,7 +656773,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When a severe exacerbation needs frequent scheduled nebulized bronchodilators, it may be advisable to withhold long-acting bronchodilators for a time. Overlap can add tremor and arrhythmia.**\n\n**A. Temporarily withhold long-acting bronchodilators.** Temporary interruption limits overlapping bronchodilator effects while doses of short-acting drugs are frequent.\n**B. Continue usual baseline maintenance inhalers.** The advice to continue usual long-acting drugs applies particularly to mild exacerbations.\n**C. Escalate baseline maintenance inhaler classes.** Consider stepping up maintenance during recovery to help prevent further exacerbations.\n**D. Streamline devices into fewer inhalers.** A simpler device setup may improve adherence but does not prevent excessive bronchodilator exposure.\n\nTrap: Usual maintenance inhalers can continue during a mild exacerbation, unlike this severe episode requiring frequent nebulized drugs.\n\nReference · Hazzard 8e, Ch. 81, p. 1260.",
+    "explanation": "**When a severe exacerbation needs frequent scheduled nebulized bronchodilators, it may be advisable to withhold long-acting bronchodilators for a time. Overlap can add tremor and arrhythmia.**\n\n**A. Temporarily withhold long-acting bronchodilators.** Temporary interruption limits overlapping bronchodilator effects while doses of short-acting drugs are frequent.\n**B. Continue usual baseline maintenance inhalers.** The advice to continue usual long-acting drugs applies particularly to mild exacerbations.\n**C. Escalate baseline maintenance inhaler classes.** Consider stepping up maintenance during recovery to help prevent further exacerbations.\n**D. Streamline devices into fewer inhalers.** A simpler device setup may improve adherence but does not prevent excessive bronchodilator exposure.\n\nTrap: Usual maintenance inhalers can continue during a mild exacerbation, unlike this severe episode requiring frequent nebulized drugs.\n\nCurrent practice: Pausing them is the older advice. Today (2027) long-acting bronchodilators are continued during the flare, or started as soon as possible before discharge.\n\nReference · Hazzard 8e, Ch. 81, p. 1260. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 125.",
     "explanationParts": [
       {
         "text": "**When a severe exacerbation needs frequent scheduled nebulized bronchodilators, it may be advisable to withhold long-acting bronchodilators for a time. Overlap can add tremor and arrhythmia.**\n"
@@ -656799,7 +656799,7 @@
         ]
       },
       {
-        "text": "\nTrap: Usual maintenance inhalers can continue during a mild exacerbation, unlike this severe episode requiring frequent nebulized drugs.\n\nReference · Hazzard 8e, Ch. 81, p. 1260."
+        "text": "\nTrap: Usual maintenance inhalers can continue during a mild exacerbation, unlike this severe episode requiring frequent nebulized drugs.\n\nCurrent practice: Pausing them is the older advice. Today (2027) long-acting bronchodilators are continued during the flare, or started as soon as possible before discharge.\n\nReference · Hazzard 8e, Ch. 81, p. 1260. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 125."
       }
     ],
     "optionRationales": [
@@ -680871,7 +680871,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: Consider stepping down to dual bronchodilators. Her low eosinophils, recent pneumonia and prolonged period without exacerbations favor withdrawing the inhaled corticosteroid.**\n\n**A. Step down to dual bronchodilators.** She has been free of exacerbations for over a year. A count below 100 eosinophils per microliter predicts little steroid benefit.\n**B. Continue the triple inhaler.** Advanced age, frailty, low body mass and a high steroid dose all increase her pneumonia risk.\n**C. Step down to budesonide with formoterol.** This retains the steroid. Frequent exacerbations and eosinophils of at least 300 per microliter would favor steroid treatment.\n**D. Add azithromycin.** Maintenance azithromycin is considered for frequent exacerbations despite optimized inhaled therapy.\n\nTrap: Before continuing the triple inhaler, check how often she had exacerbations before treatment and whether adding the steroid helped.\n\nCurrent practice: Now: Apply the 2027 criteria for COPD. Consider withdrawal after inappropriate initiation, lack of response, significant adverse effects or severe or recurrent pneumonia.\n\nReference · Hazzard 8e, Ch. 81, pp. 1253–1254. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 81, follow-up pharmacological treatment.",
+    "explanation": "**Exam: Consider stepping down to dual bronchodilators. Her low eosinophils, recent pneumonia and prolonged period without exacerbations favor withdrawing the inhaled corticosteroid.**\n\n**A. Step down to dual bronchodilators.** She has been free of exacerbations for over a year. A count below 100 eosinophils per microliter predicts little steroid benefit.\n**B. Continue the triple inhaler.** Advanced age, frailty, low body mass and a high steroid dose all increase her pneumonia risk.\n**C. Step down to budesonide with formoterol.** This retains the steroid. Frequent exacerbations and eosinophils of at least 300 per microliter would favor steroid treatment.\n**D. Add azithromycin.** Maintenance azithromycin is considered for frequent exacerbations despite optimized inhaled therapy.\n\nTrap: Before continuing the triple inhaler, check how often she had exacerbations before treatment and whether adding the steroid helped.\n\nCurrent practice: Today (2027) the steroid stays in triple therapy unless it was wrongly started, does not help, or causes significant side effects or severe or recurrent pneumonia. Low eosinophils or a long time without flares are not on this list by themselves. In her, ask how severe the pneumonia was.\n\nReference · Hazzard 8e, Ch. 81, pp. 1253–1254. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 81, follow-up pharmacological treatment.",
     "explanationParts": [
       {
         "text": "**Exam: Consider stepping down to dual bronchodilators. Her low eosinophils, recent pneumonia and prolonged period without exacerbations favor withdrawing the inhaled corticosteroid.**\n"
@@ -680897,7 +680897,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before continuing the triple inhaler, check how often she had exacerbations before treatment and whether adding the steroid helped.\n\nCurrent practice: Now: Apply the 2027 criteria for COPD. Consider withdrawal after inappropriate initiation, lack of response, significant adverse effects or severe or recurrent pneumonia.\n\nReference · Hazzard 8e, Ch. 81, pp. 1253–1254. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 81, follow-up pharmacological treatment."
+        "text": "\nTrap: Before continuing the triple inhaler, check how often she had exacerbations before treatment and whether adding the steroid helped.\n\nCurrent practice: Today (2027) the steroid stays in triple therapy unless it was wrongly started, does not help, or causes significant side effects or severe or recurrent pneumonia. Low eosinophils or a long time without flares are not on this list by themselves. In her, ask how severe the pneumonia was.\n\nReference · Hazzard 8e, Ch. 81, pp. 1253–1254. Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF p. 81, follow-up pharmacological treatment."
       }
     ],
     "optionRationales": [
@@ -807213,7 +807213,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Think of tracheobronchomalacia when central airways collapse dynamically. It can mimic COPD on spirometry despite poor response to bronchodilators.**\n\n**A. Bronchiectasis.** Regular airway clearance may help if chronic mucus production accompanies dilated bronchi.\n**B. Atypical mycobacterial infection.** Airway inflammation and mucus plugging can worsen obstruction without dynamic central airway collapse.\n**C. Tracheobronchomalacia.** Noninvasive ventilation may be needed when bronchodilators fail to relieve the obstruction.\n**D. Pneumonia.** Risk increases about 1.2 to 1.6 times with inhaled steroids. Reassess the steroid if infection develops.\n\nTrap: Pneumonia is a familiar complication, but the clue here is mechanical collapse during breathing.\n\nReference · Hazzard 8e, Ch. 81, p. 1254.",
+    "explanation": "**Think of tracheobronchomalacia when central airways collapse dynamically. It can mimic COPD on spirometry despite poor response to bronchodilators.**\n\n**A. Bronchiectasis.** Bronchiectasis can come with airflow obstruction too, but it is an irreversible widening of the airways. The obstruction that looks like COPD here comes from central airways that collapse.\n**B. Atypical mycobacterial infection.** Airway inflammation and mucus plugging can worsen obstruction without dynamic central airway collapse.\n**C. Tracheobronchomalacia.** Noninvasive ventilation may be needed when bronchodilators fail to relieve the obstruction.\n**D. Pneumonia.** Pneumonia is a complication of inhaled steroids too, but it is an infection and does not mimic COPD on spirometry. The risk rises about 1.2 to 1.6 times, so reassess the steroid when pneumonia develops.\n\nTrap: Pneumonia is a familiar complication, but the clue here is mechanical collapse during breathing.\n\nReference · Hazzard 8e, Ch. 81, pp. 1246, 1254; Harrison 22e, p. 2242.",
     "ref": "Hazzard 8e, Ch. 81, p. 1254",
     "images": [],
     "topic": 21,
@@ -807232,7 +807232,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bronchiectasis.** Regular airway clearance may help if chronic mucus production accompanies dilated bronchi."
+          "body": ". Bronchiectasis.** Bronchiectasis can come with airflow obstruction too, but it is an irreversible widening of the airways. The obstruction that looks like COPD here comes from central airways that collapse."
         }
       ],
       [
@@ -807253,7 +807253,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pneumonia.** Risk increases about 1.2 to 1.6 times with inhaled steroids. Reassess the steroid if infection develops."
+          "body": ". Pneumonia.** Pneumonia is a complication of inhaled steroids too, but it is an infection and does not mimic COPD on spirometry. The risk rises about 1.2 to 1.6 times, so reassess the steroid when pneumonia develops."
         }
       ]
     ],
@@ -807282,7 +807282,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pneumonia is a familiar complication, but the clue here is mechanical collapse during breathing.\n\nReference · Hazzard 8e, Ch. 81, p. 1254."
+        "text": "\nTrap: Pneumonia is a familiar complication, but the clue here is mechanical collapse during breathing.\n\nReference · Hazzard 8e, Ch. 81, pp. 1246, 1254; Harrison 22e, p. 2242."
       }
     ],
     "examForm": "fact"
@@ -807674,7 +807674,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When comparing single agents, a long-acting anticholinergic prevents more exacerbations than a long-acting beta2-agonist.**\n\n**A. Dual therapy improves lung function but prevents fewer exacerbations than a single agent.** Combining the classes improves both lung function and flare prevention beyond either agent alone.\n**B. Long-acting anticholinergics reduce the risk of exacerbations more than long-acting beta2-agonists do.** The difference in flare prevention favors this class when choosing a single maintenance drug.\n**C. Long-acting agents control daily symptoms and replace the short-acting inhaler for acute symptoms.** Keep a short-acting beta2-agonist for rapid relief of acute symptoms even after starting maintenance treatment.\n**D. New use increases the risk of cardiovascular events, starting after the first six months.** The increase was shown within 30 days of starting, so close monitoring belongs to the first weeks.\n\nTrap: Ask about cardiovascular symptoms early after starting either class. Waiting six months would miss the observed risk window.\n\nCurrent practice: A long-acting anticholinergic was taught as the typical first-line long-acting bronchodilator. The current guidance is the Global Initiative for Chronic Obstructive Lung Disease 2027 report. For initial therapy in group E, the exacerbation group, it prefers a long-acting beta2-agonist combined with a long-acting anticholinergic, provided there are no issues of availability, cost or side effects.\n\nReference · Hazzard 8e, Ch. 81, p. 1253; Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 2, 79.",
+    "explanation": "**When comparing single agents, a long-acting anticholinergic prevents more exacerbations than a long-acting beta2-agonist.**\n\n**A. Dual therapy improves lung function but prevents fewer exacerbations than a single agent.** Combining the classes improves both lung function and flare prevention beyond either agent alone.\n**B. Long-acting anticholinergics reduce the risk of exacerbations more than long-acting beta2-agonists do.** The difference in flare prevention favors this class when choosing a single maintenance drug.\n**C. Long-acting agents control daily symptoms and replace the short-acting inhaler for acute symptoms.** Keep a short-acting beta2-agonist for rapid relief of acute symptoms even after starting maintenance treatment.\n**D. New use increases the risk of cardiovascular events, starting after the first six months.** The increase was shown within 30 days of starting, so close monitoring belongs to the first weeks.\n\nTrap: Ask about cardiovascular symptoms early after starting either class. Waiting six months would miss the observed risk window.\n\nCurrent practice: A long-acting anticholinergic was taught as the typical first-line long-acting bronchodilator. Today (2027) it is the first inhaler for few symptoms without flares. More symptoms, or a moderate or severe flare in the past year, call for both long-acting classes from the start, unless side effects, cost or availability speak against it.\n\nReference · Hazzard 8e, Ch. 81, p. 1253; Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 56, 79.",
     "ref": "Hazzard 8e, Ch. 81, p. 1253; Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 2, 79",
     "images": [],
     "topic": 21,
@@ -807743,7 +807743,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask about cardiovascular symptoms early after starting either class. Waiting six months would miss the observed risk window.\n\nCurrent practice: A long-acting anticholinergic was taught as the typical first-line long-acting bronchodilator. The current guidance is the Global Initiative for Chronic Obstructive Lung Disease 2027 report. For initial therapy in group E, the exacerbation group, it prefers a long-acting beta2-agonist combined with a long-acting anticholinergic, provided there are no issues of availability, cost or side effects.\n\nReference · Hazzard 8e, Ch. 81, p. 1253; Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 2, 79."
+        "text": "\nTrap: Ask about cardiovascular symptoms early after starting either class. Waiting six months would miss the observed risk window.\n\nCurrent practice: A long-acting anticholinergic was taught as the typical first-line long-acting bronchodilator. Today (2027) it is the first inhaler for few symptoms without flares. More symptoms, or a moderate or severe flare in the past year, call for both long-acting classes from the start, unless side effects, cost or availability speak against it.\n\nReference · Hazzard 8e, Ch. 81, p. 1253; Global Initiative for Chronic Obstructive Lung Disease 2027 report, PDF pp. 56, 79."
       }
     ],
     "examForm": "statement"
