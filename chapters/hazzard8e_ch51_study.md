@@ -183,7 +183,7 @@ Screen mobility and sarcopenia alongside BMD because most fractures follow falls
 | --- | --- | --- |
 | SARC-F questionnaire | Score ≥4 | Predicts sarcopenia with ~95% specificity |
 | Gait speed | Below 0.8 m/s | Predicts falls |
-| Timed Up and Go (TUG) | Not completed in 14 seconds | Identifies potential fallers |
+| Timed Up and Go (TUG) | Over 14 seconds | Osteoporosis clinic screen for possible fallers. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>. |
 
 **How to read osteosarcopenia screening cutoffs**
 

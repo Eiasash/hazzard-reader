@@ -254,12 +254,12 @@ The SPPB adds three standing balance stances and five chair rises to a 4-m walk.
 | SPPB | Balance, 5 chair rises, 4-m walk | Score <10 signals disability risk |
 | Barthel Index | Basic ADLs | Does not test instrumental activities of daily living (IADLs) |
 | Functional Independence Measure (FIM) | Inpatient rehabilitation disability | Does not screen fall risk |
-| Timed Up and Go (TUG) | Rising, 3-m walk, turn, sit | Falls work-up if >12 s (Ch. 8) or 14 s (Ch. 51) |
+| Timed Up and Go (TUG) | Rise, walk 3 m, turn, return and sit. | Over 12 seconds calls for further evaluation. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>. |
 | 6-minute and 400-m walks | Endurance walking alternatives | Used in research or severe grading: 400 m not completed or taking 6 min or more<span class="study-source-link"> (EWGSOP2, 2019)</span> |
 
 **How to read functional performance tools in sarcopenia**
 
-- **Core cutoffs:** **SPPB <10** signals disability risk (≤8 marks severe sarcopenia in EWGSOP2); **TUG >12–14 s** flags fall risk (Ch. 8, Ch. 51; ≥20 s marks severe sarcopenia in EWGSOP2); even a **0.1 m/s** drop in gait speed is clinically meaningful.
+- **Low performance in sarcopenia:** EWGSOP2 uses a Timed Up and Go of at least 20 seconds or an SPPB of 8 or less. An SPPB under 10 signals disability risk. A change in gait speed of 0.1 m/s is clinically meaningful.
 - **Exam trap:** **Barthel Index** measures basic ADLs (not IADLs) and **FIM** measures inpatient rehabilitation disability (not fall risk).
 
 ### Underlying causes: primary versus secondary sarcopenia
@@ -424,7 +424,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
 | Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
 | Fried frailty phenotype | Three or more of five criteria mean frail, 1 to 2 prefrail, 0 robust.<br>Weight loss, weak grip and slow walking are shared with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
-| Timed Up and Go test | Under 10 seconds is normal. Under 20: mobile in the community.<br>Over 30 seconds needs mobility assistance.<br>Evaluate for falls over 12 seconds. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
+| Timed Up and Go test | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
 | Asian and SDOC grip and gait cutoffs | Asian group (AWGS): grip below 28 kg in men, 18 in women, gait below 1.0 m/s.<br>Sarcopenia Definition and Outcomes Consortium (SDOC): below 35.5 and 20 kg. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
 | Muscle and strength loss with age | After 40, about 8% of mass is lost per decade.<br>After 50, strength falls faster, about 3% to 4% a year. | <span class="study-source-link"><a href="?chapter=49#p729">p. 729</a></span> |
 | How common sarcopenia is | Community, with function: about 10% to 15%.<br>By mass alone: up to 40%.<br>Over 20% in hospital and over 40% in nursing homes. | <span class="study-source-link"><a href="?chapter=49#p732">p. 732</a>, <a href="?chapter=49#p733">p. 733</a></span> |

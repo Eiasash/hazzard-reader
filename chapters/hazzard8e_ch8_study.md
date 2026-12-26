@@ -113,7 +113,7 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 **How to read gait and balance fall-risk tests**
 
-- **Timed Up and Go (TUG):** >12 seconds prompts further evaluation, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3).
+- **Timed Up and Go (TUG):** >12 seconds prompts further evaluation, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3). <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 - **Gait speed:** taking >13 seconds over 10 meters (<0.8 m/s) doubles recurrent fall odds (LR 2.0).
 - **SPPB (0–12):** combines chair stands, balance stances, and gait speed from 0 (worst) to 12 (best).
 - **Functional reach:** inability to reach carries 8.1× adjusted odds of >2 falls in 6 months, ≤15 cm carries 4.0× odds, and 15 to <25 cm carries 2.0× odds.

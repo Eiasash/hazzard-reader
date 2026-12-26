@@ -118732,12 +118732,6 @@
       "firstSix": "We found no evidence of a",
       "sha256": "ec9b2797fd46912c32a9cc464fa363e70b82fa43ee31c711d74469bb071eb3e2"
     },
-    "study/43s/sentence/b9426737b8922a8c56af@b9426737b8922a8c56af005baede453c8bc2cc7e3ea8cf4d31f4e77cea407c84": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
     "study/43s/sentence/c818c5b1063b4f9f9a65@c818c5b1063b4f9f9a654f31337a06dd3ed1602fa4c670ba825b89e77370ab74": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Falls risk stratification and algorithm",
@@ -119410,12 +119404,6 @@
       "firstSix": "Abnormalities of gait and slow gait",
       "sha256": "441c875d0bf7997d2986cc173fc626dbd066c471fc77d676f0d9094c9d1ffb3b"
     },
-    "study/50s/sentence/47f730dc72582ae3b827@47f730dc72582ae3b827fdd739ff8bac23fd0af6d1434336ddb952e32724bd57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "study/50s/sentence/4dd1010a1582b3f852c4@4dd1010a1582b3f852c499d2e307f8f430d14c99e245cff56a0d733c299af4dc": {
       "source": "Hazzard 8e",
       "locator": "p. 746",
@@ -119445,12 +119433,6 @@
       "locator": "PDF p. 8",
       "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597",
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
-    },
-    "study/50s/sentence/992b1706d95a8fbe0215@992b1706d95a8fbe02156aa7511a591479b9ecbbbb4778369690cdd1fdbfc0f2": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
     },
     "study/50s/sentence/b15afcd85a269c7e08d0@b15afcd85a269c7e08d0ca7ea2b7053a1cc633cd164e23961d2d92ff8ed02cbb": {
       "source": "Hazzard 8e",
@@ -127553,18 +127535,6 @@
       "sha256": "c3318a957137a1d98a9ff2b985d6c84418cb93793a8b8e3a2c488ee0ef09aaf4",
       "source": "hams/Hams8e-ch43-Diabetes-Mellitus.pdf"
     },
-    "study/99s/row/d899b444b5e5053a3593@d899b444b5e5053a3593da087967a02a4b84e9e58f16308336a909b10077854e": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "study/99s/sentence/095a9f20dfd731a33412@095a9f20dfd731a3341245fcb2c4913f968117f5c809bb2b3715c2b4c73f49c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
     "study/99s/sentence/09ae49acc82ac95d972e@09ae49acc82ac95d972eac45c4741cedd8eac73ef7aa038dfd93915103caf6ac": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
       "locator": "PDF p. 13",
@@ -127595,12 +127565,6 @@
       "sha256": "91fa52d31739421d5b109c68959e8b1cb36363917628f69a5cf46fb954e528f3",
       "source": "Hazzard 8e"
     },
-    "study/99s/sentence/20163613ba396c9a2b6e@20163613ba396c9a2b6e47e7aca807f6ca2b1e0a3240cb8bc86b8d5bb0320553": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
-    },
     "study/99s/sentence/21ea0a0683a9f2512645@21ea0a0683a9f25126457f3e9f0bcf2b3ddf7dd7434768d8ad15574ffaa1c1a5": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
       "locator": "PDF p. 13",
@@ -127618,18 +127582,6 @@
       "locator": "PDF p. 9",
       "firstSix": "SGLT2 Inhibitors in the Perioperative Period",
       "sha256": "8b7242c3c7074ebe3d70cdce26888ee4e5e47392ff5a9655144068e3bcb82822"
-    },
-    "study/99s/sentence/35020f2ef8d8d9d3dd3a@35020f2ef8d8d9d3dd3abe4ca374e99acc64dfc89a6041cc6541c8c30b14f681": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
-    "study/99s/sentence/3d73fdcd5d5258bbc399@3d73fdcd5d5258bbc399b101ffa21b8846c6111ddfe6be5b2a6253c8b5ecc33d": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
     },
     "study/99s/sentence/44cc32adb56bcd254e46@44cc32adb56bcd254e46519c3cfbc523a2452d281d0ccd6956de66013cb8047e": {
       "source": "guidelines/ADA-2027-S13-older-adults.pdf",
@@ -127654,12 +127606,6 @@
       "locator": "p. 1568",
       "firstSix": "Therefore both the ADA and Endocrine",
       "sha256": "155d4fb2bb41641f884799920ceed0dc393df1788a66e9a7a97885c95ece86a4"
-    },
-    "study/99s/sentence/5a1201928e91d37b064f@5a1201928e91d37b064fa284903d9982e168df3e398955308708c89baaadbfd4": {
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "locator": "PDF p. 8",
-      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
     },
     "study/99s/sentence/5c0331fa96e49edee2ce@5c0331fa96e49edee2ce6316ca5bc3cf48ec86cfc0699c66c60ead6f44904f18": {
       "source": "Hazzard 8e",
@@ -127709,12 +127655,6 @@
       "firstSix": "The ADA consensus re port Screening",
       "sha256": "e3da66e82f48a49d6df48d431f037125c8024bc8cc0ba2ff7b7ce4960e96ad46"
     },
-    "study/99s/sentence/7d08bf74443c7c114df3@7d08bf74443c7c114df32d3ccd9c72a750e9998fb4f747acd7aeef9fd123ca48": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
     "study/99s/sentence/7dedbcebcd2be82e3446@7dedbcebcd2be82e34461eebafad6a0c99ab9127b1355e859f20604b628fcf5f": {
       "source": "Hazzard 8e",
       "locator": "p. 1580",
@@ -127727,23 +127667,11 @@
       "sha256": "25c05f8e164ddd31066b966f05eacbefa3f6a2df498992233118cfc847f5af8c",
       "source": "Hazzard 8e"
     },
-    "study/99s/sentence/875af9e4ae25e16523db@875af9e4ae25e16523dbd0e13983cc38c01763db4af5074fb5e46c916875edb8": {
-      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "B 10.4 If it can be",
-      "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1"
-    },
     "study/99s/sentence/929a85a611b9a0f47590@929a85a611b9a0f47590d7657115c3af8f4a560a580f34ff88cd54952396752c": {
       "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf",
       "locator": "PDF p. 8",
       "firstSix": "Similar to other opioids risks likely",
       "sha256": "de740af50492385e02d9f3c0ca9d7db23d6dd73474bf34bb60895e0a16fc7c14"
-    },
-    "study/99s/sentence/92a197b3f73d2fc16d4c@92a197b3f73d2fc16d4c3d51bba332422e7bf2e78be733f5b2517ee1b873a1ec": {
-      "firstSix": "Framework for considering treatment goals for",
-      "locator": "section: Table 13.1.",
-      "sha256": "63a529674288e5fdd3d10f07b09b49ab57234bf751cf235a6bf619a736d2a4f1",
-      "source": "guidelines/PMC8935395-ADA-2022-Standards-section13-Older-Adults-fulltext.html"
     },
     "study/99s/sentence/9e2d543f1aa62a9994cf@9e2d543f1aa62a9994cf0c1c1a243bdc822b835f6647bca236f62227760c9806": {
       "source": "guidelines/ADA-2027-S16-hospital.pdf",
@@ -127757,23 +127685,11 @@
       "firstSix": "Higher protein intake of 1.2 1.5",
       "sha256": "c49a5a34ec2fac9a5680c92bbe99fa563ebdd83a8e07becc6eb5b2854e1c6b60"
     },
-    "study/99s/sentence/a751e3f7109fa69cbc5a@a751e3f7109fa69cbc5afb22524fe5f8efe6d510eedc99f3dc69db6082a3afce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "However the ACCORD-BP trial showed no",
-      "sha256": "9c74012b6b49fdceee42fd7000ab24b6f2b5c075560fbf0af4c7bbee63a34d55"
-    },
     "study/99s/sentence/aacdb73e8e0496d57661@aacdb73e8e0496d5766178f8dddd884a8af32dbc827d4602afb95a6ad138247d": {
       "source": "guidelines/ADA-2027-S13-older-adults.pdf",
       "locator": "PDF p. 6",
       "firstSix": "B 13.5 Use of continuous glucose",
       "sha256": "2aedf291ea369ab19ef927490bc9208e1e390e5a8841f7ad1c534de1747155fa"
-    },
-    "study/99s/sentence/ad46438e649e7a5de812@ad46438e649e7a5de81244188cc46c0a61d7fa157c1f2ad93faa1127a8fe3391": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
     "study/99s/sentence/afc0a8e3186091077936@afc0a8e31860910779360b96bc3d176522b85843f5ae9815d9dea29ecff4b25a": {
       "firstSix": "Check daily blood glucose after an",
@@ -127804,12 +127720,6 @@
       "locator": "PDF p. 7",
       "firstSix": "SGLT2 inhib itors should be initiated",
       "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9"
-    },
-    "study/99s/sentence/cf954752abe477ba3403@cf954752abe477ba34032b54b10d38d1391e37f352b70f1b5f0c969b8decf9b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "However both the 2021 ADA and",
-      "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef"
     },
     "study/99s/sentence/da7c2bd9fcef27f5480e@da7c2bd9fcef27f5480e23cbcc13e1b06ff37a276dd71283475bcbc4294ac83a": {
       "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
@@ -184519,12 +184429,6 @@
       "firstSix": "Pharmacologic Treatments At this time there",
       "sha256": "00831d644aed7e8be1e00db142b0f9cea54b44b7a8173403cf7416ed07ed8212"
     },
-    "study/49s/row/d22af24e6f7102f98081@373ddcfd72754c02823b42e19214d66430edd26e71449e91285d24f66699e0cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
     "study/49s/sentence/ea0367aa0bcda05dc536@ea0367aa0bcda05dc536a87c0045f3c763396b67e311c373bb01f29ce571f969": {
       "source": "Hazzard 8e",
       "locator": "p. 734",
@@ -184669,12 +184573,6 @@
       "firstSix": "However the prevalence may be higher",
       "sha256": "8c5b21472544f8e8c7571945e1886700bdc2a1c02e1435f4ce036c635220d827"
     },
-    "study/49s/row/d22af24e6f7102f98081@0d70cfd881a754ee4446e89169b43c40219ce5d7e02c4701ca1c9c6824aa4d42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "study/49s/row/db519dd8ac55df613e58@aa8238ac178c0b3c6ce06542887310d5398b8ade929ed8609d9d3b0af28c40ca": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
@@ -184807,12 +184705,6 @@
       "firstSix": "TABLE 8-3 SIMPLE TESTS OF LOWER",
       "sha256": "7e267ec3ba4a41049b1a2c0b17c771009840c839c5f524675d5f17ca35e89487"
     },
-    "study/49s/row/d22af24e6f7102f98081@4e5a484b2ec2dfbbd962aa6025d867cba183cb6ee7480a62bca08b33b27296d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "study/49s/sentence/59a425e932531f33867c@59a425e932531f33867ccda1271cb4fb819e050be1eb6d1a7d8dba424c536a33": {
       "source": "Hazzard 8e",
       "locator": "p. 732",
@@ -184854,12 +184746,6 @@
       "locator": "p. 730",
       "firstSix": "Type IIa fibers also fast-twitch are",
       "sha256": "6405faedc329a1ea182bf0d9e4ddcc28aed02146633100d2a393d488a55fba2c"
-    },
-    "study/49s/row/d22af24e6f7102f98081@4f14ed2a56a7c0e00bacdf3121e546f80640841995e85e64b9f4a020da3dd96a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
     "study/49s/row/86b47f3303a5952e80ff@ce176e07e48f2728d5cf46408e79195a7b6a4478fb9e06d287c73fe21a6d6cf5": {
       "source": "Hazzard 8e",
@@ -243567,12 +243453,6 @@
       "firstSix": "Prospective studies undertaken in community settings",
       "sha256": "803ed8e4e1d12000780c55b31667c42ab4ea30348a6117d8104b8b55962afa87"
     },
-    "study/43s/row/2090aa8ae08fe580e274@98cf1937d1741f2321497f827e66abcea2e11e3cbb2e0737e7c1f6fc394d74c8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
-    },
     "study/43s/sentence/677ee96d8befc1e46e32@677ee96d8befc1e46e32e73de06d38ce00ab76f54aa56540ca8bb33bfa6bcf00": {
       "source": "Hazzard 8e",
       "locator": "p. 636",
@@ -243626,12 +243506,6 @@
       "locator": "p. 637",
       "firstSix": "Both quality of the walk and",
       "sha256": "1433adf566b91164ec60769eb78401ebbad36d4b278c6f45e02f4cd1d2bd8ec2"
-    },
-    "study/43s/row/2090aa8ae08fe580e274@b77258c3d664de5c4b2afbf9d1ddfe172aee52ef421109096c036063c4c13c47": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
     },
     "study/43s/row/128cd80f681620eadb10@eac98b21c9e141eb907a56b7841fcbc020d8c6a69d9ac8b918d8932923bdbf06": {
       "source": "Hazzard 8e",
@@ -243728,12 +243602,6 @@
       "locator": "p. 634",
       "firstSix": "These studies indicate that use of",
       "sha256": "c787c4ddc2942354ea2e136d358f898c857ebfa85200b15d17430be3f65a55ff"
-    },
-    "study/43s/row/2090aa8ae08fe580e274@3d34dd7812bfe63a244c41732c2c17cc812db10e23729ff13621514b8ab71041": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
     },
     "study/43s/sentence/08169a30b404068efd91@08169a30b404068efd91158d46d4c064b1ab3fd7fd9ce6db7014f0aa95b21ea0": {
       "source": "Hazzard 8e",
@@ -244329,12 +244197,6 @@
       "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
       "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
     },
-    "study/50s/row/3ddd6b7f649299294ff7@27aad2491e556e583ecdeaec66a68174e065f4376ee7385ae50ee3259e347948": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Falls risk stratification and algorithm",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
-    },
     "study/50s/row/0913c74dae3e481a94c1@3630138a5cbf8d3c572e6a629cab89d2c4b821bbe22f53e882d4dd854b7c51bd": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Falls risk stratification and algorithm",
@@ -244352,12 +244214,6 @@
       "locator": "p. 744",
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
-    "study/50s/row/3ddd6b7f649299294ff7@70b38355922bed6def52b20f41befc4b3e2443e295ca6be99a20a8a349679074": {
-      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
-      "locator": "section: Identifying sarcopenia in clinical practice and in research",
-      "firstSix": "The chair stand test measures the",
-      "sha256": "9308b6e56a9985cdd03851f307b8d9418c4873f3535feccad368a2a946a80c50"
     },
     "study/50s/sentence/1ec58411a9299c66574b@1ec58411a9299c66574bf68d3870ff90efe54d22f0584bbad532da8b23c1e416": {
       "source": "Hazzard 8e",
@@ -244467,12 +244323,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
-    "study/50s/row/3ddd6b7f649299294ff7@376afc08c198f7f5be46cfeb8f6b68ae59606951c86e6211ecc9bb2566bb8fdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
     "study/50s/sentence/078698f068b7b0b8b82e@078698f068b7b0b8b82e2ba392047896ae35ed201c82c77f9195212e4cb4caa5": {
       "source": "Hazzard 8e",
       "locator": "p. 744",
@@ -244508,12 +244358,6 @@
       "locator": "p. 743",
       "firstSix": "Substantial meaningful change is 1.0 point",
       "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499"
-    },
-    "study/50s/row/3ddd6b7f649299294ff7@5e181ad19caf50285ecc67f37ad96282280e57a98e0ddcf5073a756649cac02e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
     "study/50s/row/0913c74dae3e481a94c1@863fa8e22a871b5491bf708ba3606eefcdff0c012e2fce918da67e86374638a9": {
       "source": "Hazzard 8e",
@@ -270332,18 +270176,6 @@
       "firstSix": "For example in the multicenter Diabetes",
       "sha256": "e7f88d341db04fa6871887e316430dbddbb17979aae733bd5c3ee670328b2fe5"
     },
-    "study/99s/row/4c9e010b331dd20110b7@26071e9ef7bea859b22526accc85abbe2f54c271a1fc4ddee72d3d5657ff7cc8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "study/99s/row/ee794464be5708194696@f883e09a6e0347e2e1438adfd9325fa66da0fb3bf34b537c5b378ed9ddfaebe5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
     "study/99s/sentence/abcab4a63816d5918cc1@abcab4a63816d5918cc13695e939ccf6a7ff8cab46bee8215d71873d1f2d70ec": {
       "source": "Hazzard 8e",
       "locator": "p. 1561",
@@ -270506,12 +270338,6 @@
       "firstSix": "For example individuals with hand arthritis",
       "sha256": "6b2618bd2afbe78fba82ea4c23ac5f3237a657fdc48f5a86672de970cada29ac"
     },
-    "study/99s/row/213d39195e6215ea6a02@a10cf27e941257dc69319cc50a672d03738b6a7bca36d72891226f6227beb123": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
     "study/99s/row/6cac0bb2150568386398@0e70df9608025e4ee73cc715828796c9cc59c1d0dbb94d0afe63a20f7a5c5ad5": {
       "source": "Hazzard 8e",
       "locator": "p. 1582",
@@ -270529,12 +270355,6 @@
       "locator": "PDF p. 25",
       "firstSix": "DAPAGLIFLOZIN FORXIGA ג",
       "sha256": "4de98081d803f0744b7fbd3dcb6ca3ac6f2f1fd1ff6ed6ac17e48cbbae6d35aa"
-    },
-    "study/99s/row/213d39195e6215ea6a02@57077d5e05b31240112efee6414536ae5b3b88e80ec920910493e0893d39ad01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1572",
-      "firstSix": "Conversely some high-risk patients eg previous",
-      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d"
     },
     "study/99s/sentence/c47dfd0d81bddfbcb9d3@c47dfd0d81bddfbcb9d3c239e443503e309672a300e78460e09bd1570e3e4abb": {
       "source": "basic/2023/questions.pdf",
@@ -270608,12 +270428,6 @@
       "firstSix": "The panel recommended glucose control target",
       "sha256": "72ea852b3939ee16c7e65359f70692092ea5800e0d3e41f6ef34d5f6257b5914"
     },
-    "study/99s/row/9245761da72055ec6297@5607d8b6187fa0588437e9b7114eebab1a2db92d3310cd59b68cbabba54c3dcf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
     "study/99s/sentence/1de1a7935be95ac3e5c4@1de1a7935be95ac3e5c4c1e0ffc630af8d62e7e780294fb5573dc1c37848999d": {
       "source": "subspecialty/2023_paper.pdf",
       "locator": "PDF p. 9",
@@ -270680,23 +270494,11 @@
       "firstSix": "The ADA recommends that all adults",
       "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24"
     },
-    "study/99s/row/213d39195e6215ea6a02@3c0c7c572f9df8f0259967ea2bdc8490c74c33d5f4ac72c65d4192df8951a013": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
     "study/99s/row/678dc2743b4da41ea1a5@d8d0ac8bf3ff35038a619d0659aed0c30bc5d382e75fd7a8da60f70a8e4f4a87": {
       "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
       "locator": "PDF p. 16",
       "firstSix": "Importantly metformin should not be started",
       "sha256": "632d8f092b617e24e526647d5df4c35918833b3c37a7ec16ca5cfdd2cf64e27c"
-    },
-    "study/99s/row/ee794464be5708194696@a675472895c262504cdbf556af3e200bb3cb35faf8409fec070f90c4ba2632c5": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Weight loss anorexia shortterm cognitive decline",
-      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
     },
     "study/99s/row/678dc2743b4da41ea1a5@45b54a501c79586ca7d47677450bdce0bae19ece49c59ad44ef09d7445fbbcc8": {
       "source": "guidelines/ADA-2027-S11-CKD.pdf",
@@ -270709,24 +270511,6 @@
       "locator": "p. 1142",
       "firstSix": "A recent meta-analysis of randomized clinical",
       "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243"
-    },
-    "study/99s/row/ee794464be5708194696@fdc6e9e0036ca58be697f883217d51a83a0bebe767377adeafc1d601e5383a67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "study/99s/row/9245761da72055ec6297@d07f66ff27cfe7b52d993c91c47e837826024aa7ef7002b8d8340ef2038b7bec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "study/99s/row/4c9e010b331dd20110b7@9db64b2d9c63d344f12841a41d51333fe70a0cbf70e84403eee22246944899b0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
     },
     "study/99s/row/597291b36b7fca009e17@736374134839b10fac8eede5b6ea39ee05d20618778ec27dba33062d58d0df94": {
       "source": "Hazzard 8e",
@@ -412104,6 +411888,534 @@
       "locator": "p. 496",
       "firstSix": "A normal ear Figure 34-5C right",
       "sha256": "3b1f560da8e94ee6b347ad4de5d74ae7cf097bac99c1193107b630af53ce00e0"
+    },
+    "study/99s/sentence/1b01e3b9b94df007dbba@1b01e3b9b94df007dbba16bcdcd61c573187bfb8223b480d7851f6f5390a03d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/a9d4c3e5cc7689e58983@a9d4c3e5cc7689e589837fd7fd6cfeb1aa57cb91e3a3a0bc62c935074095588c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/21bea4935cd5b6eefc14@21bea4935cd5b6eefc14ef722ce1ddf21afdfcb4a8f86ed06a43744741a90f57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/138cf83ed57b8a3a4307@138cf83ed57b8a3a430770191781d2424bec19cc7d71a5dec8855a9df3c313e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/c5a8708b639471d11115@c5a8708b639471d111155ab8abdfbc76bb14bac50fc24419d3ccf55626f6c505": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/511e546fec46b88eca8a@511e546fec46b88eca8afeb845f8870d28b4d4686a97c9cc91428f912064205d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "cAs long as achievable without clinically",
+      "sha256": "d3c2578c06b5a02e5cebbe9b521a1c055e9f31c690037fc026812d85bddbc0e9"
+    },
+    "study/99s/sentence/af7028d9c5fd82f5d214@af7028d9c5fd82f5d214fc899a136492195f6ba42fcf50ba6a3e4ded3b091a3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Note also that the lower HbA1C",
+      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc"
+    },
+    "study/99s/sentence/e6fbfbefcc9b8efa2b34@e6fbfbefcc9b8efa2b3481c0139d6f7b16d1684ae717f5b913d3568fcb69d102": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/fa57d93ad8b8a6c3e59a@fa57d93ad8b8a6c3e59ad5c9a20cd761e1e34c5f83f86e0d13b8d8f6a2b1cc5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/6caa0f719910b3779c71@6caa0f719910b3779c715d699451851f2269bb8ca7ac7866fd35bbf7444edc6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/3cee7aa75d4e25531ef1@3cee7aa75d4e25531ef18f624014825a20e9df7133339bb3b9ec985ecd8d1839": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Weight loss anorexia shortterm cognitive decline",
+      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+    },
+    "study/99s/sentence/69e54b60c719d5ec2730@69e54b60c719d5ec273073833e28cd8c696adb2f9257c82621d0463afac3332a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Weight loss anorexia shortterm cognitive decline",
+      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+    },
+    "study/99s/sentence/5da30e6fa490350b318c@5da30e6fa490350b318c055eb72502070a9fdd210fddaef54591eba5537e63ed": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/99s/row/e24ca90a0d80989fa2d9@e24ca90a0d80989fa2d923b02771a1a836767361327d52869409e9608cf7f420": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/99s/row/e2640b77588bb5fcb4ac@e2640b77588bb5fcb4acf0e0ac61590931e879d1c2ed10de2b3a852e055ea040": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/99s/row/9d352774a128e815d5ab@9d352774a128e815d5abe45753eec2f1e1a013eb9fb9a38f14b942ee38a37279": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/99s/sentence/11007d5efed58eb94668@11007d5efed58eb9466835985810f0b0cc1074ee675d962b383d99ec25d70d8a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/99s/sentence/065054f9a5f66ff32728@065054f9a5f66ff327289524fae89913ce6b3a3d67397bf2fa472230fed87bc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/0f01568afc596ae71a63@0f01568afc596ae71a634fcf77434f9b89e7681d305df8fb58cb90c2c3241fcd": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Weight loss anorexia shortterm cognitive decline",
+      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+    },
+    "study/99s/sentence/b492b756e8e0af464a15@b492b756e8e0af464a156c0fc0440287fc374cc582452f7bf5bf1da89771c9b7": {
+      "source": "guidelines/PMC8935395-ADA-2022-Standards-section13-Older-Adults-fulltext.html",
+      "locator": "section: Table 13.1.",
+      "firstSix": "Framework for considering treatment goals for",
+      "sha256": "63a529674288e5fdd3d10f07b09b49ab57234bf751cf235a6bf619a736d2a4f1"
+    },
+    "study/99s/sentence/ac6ee27c808d9a60da48@ac6ee27c808d9a60da48f7f206f77720e097d44f243d09b0ad3fd082d987df5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "If a lower BP target is",
+      "sha256": "13378876be58c2afa8f30d5e1bda8744d3e33797bd6e102703d34060c5f92561"
+    },
+    "study/99s/sentence/761f1197ed00a7b8b7d4@761f1197ed00a7b8b7d4776163e9f727a561e2d72ae494fdf316db362cd4d8d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Other studies found no benefit when",
+      "sha256": "de439505c93240207de02feb3a59c12ed060b046404fb636567474c3ea064517"
+    },
+    "study/99s/sentence/0086c15f6c685076f852@0086c15f6c685076f852ad0713408a1cc6f0991525883f1c517583a6dcf0f7df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "However the ACCORD-BP trial showed no",
+      "sha256": "9c74012b6b49fdceee42fd7000ab24b6f2b5c075560fbf0af4c7bbee63a34d55"
+    },
+    "study/99s/row/092cf44be08e3338f377@d0b59cfc2a8878328e83ec23636746b753a2931164df317af9a3ee9eedefc2d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Hypertension A target BP of 140/90",
+      "sha256": "9620e2d1ba906f3d0a759a457be29276554ae75d3b6b745e9759ae5a3990607f"
+    },
+    "study/99s/row/092cf44be08e3338f377@2cc9149cd73f8659b38668c4607c32f29daff7bab905a6cad4931bc1d142d5e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Conversely some high-risk patients eg previous",
+      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d"
+    },
+    "study/99s/row/092cf44be08e3338f377@d63b5c6f11da7852edc32204024970dc80b989d64c58187a1b704f633cc0ee0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "An angiotensin-converting enzyme inhibitor or an",
+      "sha256": "8c2fd1bce4fbd7eea747fe3ee002b5bd43a9d30bf2c5a66f265e22b4b35eca2b"
+    },
+    "study/99s/sentence/b3ab5bb8128321f81245@b3ab5bb8128321f812459bac7c12c02b3aa6e5a29fb0d37af0c52f18c08cd5e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "However both the 2021 ADA and",
+      "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef"
+    },
+    "study/99s/sentence/6fd9e0d2ad351e2bb005@6fd9e0d2ad351e2bb005be9355969bd1f8c16a0a1f4854befd451c8436b22176": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "study/99s/sentence/55081d701b13ddfbc6f4@55081d701b13ddfbc6f47e6c28e4974c055714447c849847c5556fe80d233694": {
+      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "B 10.4 If it can be",
+      "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1"
+    },
+    "study/99s/sentence/17224c3c6fcc530e1043@17224c3c6fcc530e1043b4136a07028a9dfc4e60d625d39ea7518b6abea9dedc": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/99s/sentence/8a90934bb262a3849ede@8a90934bb262a3849ede14c1fcaf93a8f505744aa3d670395dd481af920aaa37": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+    },
+    "study/99s/row/b9dc78526e56f0c4ce2f@69bffb6bf9666f7ffebf9ea14f9a166ac21fe738dd0ec97af750407ea4ccce34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/b9dc78526e56f0c4ce2f@c0cb785a8500099da2a21eb3815cb78c37f875cf357d9b474770f5457e73fa29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/b9dc78526e56f0c4ce2f@339de495bdfd1d86fca59a6f56ca818b04fdf4dcbdff48796419bf6362499a50": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/99s/row/733287676442224f6ef0@d21299c42772b3ee7221a351cf79c58bffce347f6121df275bad15a10a2c98d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/733287676442224f6ef0@59a8ab534ed11d769859a94c387af936a3e6820b65c4556fa2d2c29463ccc73b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/733287676442224f6ef0@434951303a1d12691397be2ba71c8657656e90e57456abf806e7c04690e7fa9d": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Weight loss anorexia shortterm cognitive decline",
+      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+    },
+    "study/99s/row/733287676442224f6ef0@69e54b60c719d5ec273073833e28cd8c696adb2f9257c82621d0463afac3332a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Weight loss anorexia shortterm cognitive decline",
+      "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+    },
+    "study/99s/row/0cfa4e6ea2d124a30288@f6b2396816b643b01a1d0c8aabc2500c895daedc78dbbca87ec6b20a0beab2fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/0cfa4e6ea2d124a30288@f8d5f04cb0a775cf4976e87de7841dfd5fa4f5abba682811c3fa41bf886edc8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/row/8797485e029d2622beea@292df34bd8a01bfb093f6c2020fd03178db6e5b61cd176297c6f88b8acb14a90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Hypertension A target BP of 140/90",
+      "sha256": "9620e2d1ba906f3d0a759a457be29276554ae75d3b6b745e9759ae5a3990607f"
+    },
+    "study/99s/row/8797485e029d2622beea@2cc9149cd73f8659b38668c4607c32f29daff7bab905a6cad4931bc1d142d5e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Conversely some high-risk patients eg previous",
+      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d"
+    },
+    "study/99s/row/8797485e029d2622beea@133e69d585da1e7f13158c7fa6c2527c8353f74062c47aea22224ecab28df6a1": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "study/99s/row/8797485e029d2622beea@d80bd003ea29ab83a8c23dd19702e486aba31a4204b7b06a36b3e63288a70bd0": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/99s/sentence/7d7943956b62d98a0e91@2563900a07e0354317ed7c04bbe035a6780044f9a4d16d197fd896dbf08fddee": {
+      "source": "hams/Hams8e-ch43-Diabetes-Mellitus.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Health Status/Function Implications for Survival Suggested",
+      "sha256": "21ec5eabb580230e8b89dc07761cd33fb7186fec4cac3872209ba4b1b3173266"
+    },
+    "study/99s/sentence/5f16fdae26a2035beab4@889d7935d4d844ebb49c5ee9bf5c551ce7a6a5e165146185ffff075140da6e6e": {
+      "source": "hams/Hams8e-ch43-Diabetes-Mellitus.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "A goal of 140/80 mm Hg",
+      "sha256": "effe12c95b8deb73dd79739f48ae095d04bb5c842e9b60ae9001e6968f94a382"
+    },
+    "study/50s/sentence/c8eb0ac39fa7a8a92bf8@c8eb0ac39fa7a8a92bf8537f6496200bb0fae49d178518284d6856338e026c71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/28d55a921f19416b2af1@28d55a921f19416b2af1400b9b9761d784636f0564a85e19ee3d163b4eb4facb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/50s/sentence/c3c55a890ea3837bacf9@c3c55a890ea3837bacf9a32dc9655ad042a6a9f0f1efd08579e562a664261335": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/50s/sentence/75a2bed1d243f547dc48@75a2bed1d243f547dc48c0391c57639f36b320f009bed663a77b434e00f00c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/df99f113c65160ed869e@df99f113c65160ed869efdf01e042b41a58f447762919a4a5818582b0d68ca88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/dc16cba85b857f3208f6@dc16cba85b857f3208f682ffba5b6041fbf8f7ca0aa25103c14b6bebadf3fa51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/e4aefa47e83b537a1810@e4aefa47e83b537a1810664f7dfc7b214d840418688fe79715674a9505120765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/e229b20b7b6f32357d25@e229b20b7b6f32357d25b369f50878b0c6ff0a9ca90ebec614ad351f0ae431ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/10c39c5ec4ff73779080@10c39c5ec4ff73779080606b2cf7717bbc63d1fb3f61bb7834a9f18f40cb9a81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/50s/sentence/dd783be3139a2a39972e@dd783be3139a2a39972ee794b95f6f9bc5b7b2fbb80574e77871c1bc0f9e0204": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Additional office-based screening tests that identify",
+      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
+    },
+    "study/50s/sentence/26d01e40a441cf6dd01f@26d01e40a441cf6dd01f21d96485d586ba46a03f09c66cb8baaeb68af3a1011a": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "For risk stratification we recommend use",
+      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
+    },
+    "study/50s/sentence/fc8546915193b0aaabcd@fc8546915193b0aaabcd72836f8b7884a17ba39afb225b3d2d6b179c29d3abcc": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/50s/sentence/83af1da6a7841965b149@83af1da6a7841965b14997c5cbe91cffd101b505d940920ecdf179ea8dd3f621": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "study/50s/sentence/1bda77b70be0aa095d74@1bda77b70be0aa095d74cd5da1d106e15463985d9ec78f96b7f0d0ef09382f7b": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Identifying sarcopenia in clinical practice and in research",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdfb31c5a9586fb41d30a8e5b1fbd3c906a55a24f3551d1b51bd989ec87c0e55"
+    },
+    "study/50s/sentence/0c51a8eaa6c4877b7a27@0c51a8eaa6c4877b7a273acbaa5819db777d36d22f935390599d068760459bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/36428e854619d638b006@36428e854619d638b00633c07a130a0a854fe6ec7c579f546052e0c4e6c07cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/31eddfde63803710e6b1@31eddfde63803710e6b1f4f3675446f727bf2f2775ea83a997aca96216176fc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/5db64133f31879dac880@5db64133f31879dac8806f6a7bb1ea0b52a3dd85bb8acd767d2ebbe6a129e422": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/50s/sentence/3c145766f32c77ee2355@3c145766f32c77ee2355719f4c17e95a6a536274da629bff6a01eb5265452f41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/7929ce585b7f17529192@7929ce585b7f17529192e564f0cab7da05e6bf28092c939338c79041e5929a71": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/50s/row/c2335170fd4f33f68ca3@f825337e9671e422cea330b3a5fac563a80cdb44dbf225037e0e87ee49dcda2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/row/c2335170fd4f33f68ca3@64a85820ca99c16e1658bd9290512631b75b64d9bdeb96bef9b1a58a88075515": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/row/c2335170fd4f33f68ca3@e229b20b7b6f32357d25b369f50878b0c6ff0a9ca90ebec614ad351f0ae431ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/row/c2335170fd4f33f68ca3@7304e7055bbc9b3bc14a239ff6a033431509cb0bb5368b647e91e026b81856e8": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/43s/sentence/7afee2e30b58c474ba1a@7afee2e30b58c474ba1ada6c41505a34f28b83a78f2ca961d4e40ccb91b82941": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "study/43s/sentence/fec001271867c7918538@fec001271867c79185382d35c332e95f428c8b1d4af2096209c106e955ae767f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "TABLE 43-2 EXAMPLES OF VALIDATED FALL-RISK",
+      "sha256": "c2e055fc77f5e9455c207f4bb5432968988156ca09e1bcbebe580ce799ab1fed"
+    },
+    "study/43s/sentence/469f0277ee9582c6f8e4@469f0277ee9582c6f8e4ec60190e114ad33222c1c67a564c5bf3b3d2bd2b6a17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/43s/sentence/10a117b101d7eac3038e@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/43s/row/42ab04293b032efed386@c81efa7cc2bfd779cd6f6b2df3f80996311fd3aed233f48bf3eff368aed7b2c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "study/43s/row/42ab04293b032efed386@9ddbea3d991ded534027b4ac42dd313e3611032e073754624813ccfa9e348f2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/43s/row/42ab04293b032efed386@6b449e97428ee562f5726f838029663ef879ada972606956f09ad08f874785da": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/49s/row/2b75dffb6b89c78fc040@3ad0179402e1c9ece6fbfdcb202bcddcc1824feb739811debe73fbd388dc02bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/49s/row/2b75dffb6b89c78fc040@de16121811a2626b517ef0e2542e814fdca12e2246fa6b49454ac21bd62c9b19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/49s/row/2b75dffb6b89c78fc040@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/49s/sentence/1f969ad1c519f5929ce7@1f969ad1c519f5929ce70da71534782b3b47b72acd968d9fb844e0595b5d937e": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Identifying sarcopenia in clinical practice and in research",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdfb31c5a9586fb41d30a8e5b1fbd3c906a55a24f3551d1b51bd989ec87c0e55"
+    },
+    "study/49s/sentence/8a06e8ec5ec3a4bc2f6a@8a06e8ec5ec3a4bc2f6afca3a5042c40a9968d4b5481515c4bf4b86bb2621f02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 743",
+      "firstSix": "Minimal clinically important difference 9.8 points",
+      "sha256": "083be07194bd21358d6dfc3dcc12b107c28c70b0a43e71bfd642e9f13b1596ba"
+    },
+    "study/49s/sentence/98741c4017edfcba7182@98741c4017edfcba71826dd69703ccd3c937ec6483bd82d8b623d68b11fa8d08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/49s/row/9af49ce4da47aa758dc0@45a4361cf5d174deaa8a953bd149e62d3f25ecdb185b79fc2f67fe619dc1b9ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/49s/row/9af49ce4da47aa758dc0@5f5d34f8eeda005f8fd3d0fb995db948491dafdab75e00e249265c6a4e2fd52f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "study/51s/row/aac5efdb1e1747192ef0@ed76e480bda91ae0f12c60e4cfce6fa61ceb8fc74e0ff54a1e2c3ea441b99792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Additional office-based screening tests that identify",
+      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
+    },
+    "study/51s/row/aac5efdb1e1747192ef0@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/8s/sentence/10a117b101d7eac3038e@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     }
   },
   "corrections": {
@@ -443912,16 +444224,16 @@
       "change": "7148b5e88ac70ad88a23e95808f17159feaa2b4fd967d7d4473d901ccb456b27"
     },
     "study/49s": {
-      "issue": "revision-2612/r5/49s",
-      "change": "2e0eb5352595faba54277d5ef218b747a3ff8a584f64f25cb6318f6b083aab63"
+      "issue": "U1",
+      "change": "d1e98542f9e3f350b0de397a9e72bdd992f5e8e8281aa2651bb8274c0dbbd7f3"
     },
     "study/4s": {
       "issue": "revision-2612/r11/4s",
       "change": "ca1d17de0df4aaabe86d379e9d395decf080d95589d9b5db446f56a477a0db6f"
     },
     "study/50s": {
-      "issue": "revision-2612/r2/50s",
-      "change": "8417a14f21ebb60e7a738ed28217e5c04b5a7e3f608b981a32760576d56ca91c"
+      "issue": "U1",
+      "change": "b8282271a2810b0073ad1a3440bca7d5b0b8805ed6dae53f3a45f5b868636cb7"
     },
     "study/52s": {
       "issue": "revision-2612/r6/52s",
@@ -444352,8 +444664,8 @@
       "change": "4f63faa917e8a05f065b0af15962696b2101600685a0100b4ed8c399ddae724e"
     },
     "study/43s": {
-      "issue": "revision-2612/r2/43s",
-      "change": "8a3ec6a8c691eec21604384f7a5a8ae550ba1a77b744b66b8e2b5a331e2a957b"
+      "issue": "U1",
+      "change": "de8d687784a2b49e8ce41a08e6a0a95433d66d7af2701e3d83682766c071ad92"
     },
     "study/44s": {
       "issue": "C58",
@@ -444372,8 +444684,8 @@
       "change": "4f032f5f13afcb01cccbb393cb5c7195632c380ca2983d56fb3fd4cbc4b78e20"
     },
     "study/51s": {
-      "issue": "revision-2612/r4/51s",
-      "change": "24bd4d1fbc4003acd5adae74b95c303832344153c61fed79518d8c24c9d87d70"
+      "issue": "U1",
+      "change": "3403e0d0dc392d272a02cb5009da31ee132e305f2ac4ba24c7ba8ab3529fd84c"
     },
     "study/53s": {
       "issue": "revision-2612/r2/53s",
@@ -444692,8 +445004,8 @@
       "change": "90daedc421c8bec6c12d80dae609efe43619d4b4688c55c7b9bf8c2ad6d72c6b"
     },
     "study/99s": {
-      "issue": "C58",
-      "change": "7a83cb5b16cb50bf6da9e8b9201115b52772fe54ad66bfa648ced4edd8492d27"
+      "issue": "U1",
+      "change": "9887236231ac2f7e68667e53bbf2dab6d8753657c241b41a42ec6f9e82a72f65"
     },
     "question/mcq-8189ba5dc91eed96d307ed2b": {
       "issue": "retired-twin/mcq-8189ba5dc91eed96d307ed2b",
