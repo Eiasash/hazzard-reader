@@ -12315,7 +12315,7 @@
       },
       {
         "title": "AD drugs and antibodies",
-        "mnemonic": "Give it with food, and stop it for a slow pulse. Antibodies slow the decline a little. They can swell the brain.",
+        "mnemonic": "Give a cholinesterase inhibitor with food, and stop it for a slow pulse. Antibodies slow the decline a little. They can swell the brain.",
         "groups": [
           {
             "title": "",
@@ -15939,7 +15939,7 @@
             "title": "",
             "items": [
               "Healthy aging leaves the resting ejection fraction and cardiac output as they were. The reserve fails under exercise, hypertension or ischemia.",
-              "The old heart answers less to beta stimulation: high catecholamines desensitize its receptors, which are not fewer. Its arteries are stiffer. It needs the atrial kick to fill. So it is volume-sensitive: a salty meal or intravenous fluids can tip it into failure. Atrial fibrillation can do the same."
+              "The old heart answers less to beta stimulation: high catecholamines desensitize its receptors, which are not fewer. Its arteries are stiffer. It needs the atrial kick to fill, and under stress its mitochondria cannot deliver enough energy. So it is volume-sensitive: a salty meal or intravenous fluids can tip it into failure. Atrial fibrillation can do the same."
             ]
           }
         ],
@@ -16171,7 +16171,7 @@
             "title": "",
             "items": [
               "Diurese gently, because these hearts are volume-sensitive. A blood pressure below 130/90 mm Hg may be reasonable. Adapt it to the risk of falls. Digoxin is only for controlling the rate in atrial fibrillation.",
-              "In Hazzard only SGLT2 inhibitors clearly helped. Current guidelines recommend a mineralocorticoid receptor antagonist as well.",
+              "In Hazzard only SGLT2 inhibitors clearly helped. Current guidelines strongly recommend an SGLT2 inhibitor and also a mineralocorticoid receptor antagonist.",
               "Find amyloid early: on tafamidis, patients already in class III had more cardiovascular admissions than on placebo."
             ]
           }
