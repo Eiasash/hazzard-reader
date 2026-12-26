@@ -860,6 +860,7 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
   }
 }
 #imageZoom .zoom-img{filter:none;background:var(--surface)}
+:root[data-theme="dark"] #imageZoom img.zoom-img{filter:brightness(.85)}
 #copy .book-section-notes{margin:.45em 0 .7em;border:0;border-top:1px solid var(--rule);background:transparent}
 #copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
 #copy .book-note-entry{margin:.5em 0}
@@ -1588,7 +1589,8 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
 #chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
 #chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
-#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
+/* For its seven seconds the arrow covers the end of a long title. The title keeps its size and place. */
+#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control));background:linear-gradient(90deg,transparent,var(--surface) 10px)}
 #chapterHeader :is(button,#navBack) svg {
   display:block;margin:auto;width:20px;height:20px;fill:none;stroke:currentColor;
   stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;

@@ -522,9 +522,25 @@ window.HazzardStorage = (() => {
     queueMicrotask(notify);
     return true;
   }
+  // A single, synchronous grade under the notebook lock can read the log
+  // through validation, scoring, the refreshed counts and the rollback guard.
+  // Never reuse that value after yielding, or after a repair or restore.
+  let gradeLog;
+  function withGradeLog(work){
+    if(gradeLog)return work();
+    gradeLog={};
+    try{return work();}finally{gradeLog=null;}
+  }
+  function storedValue(key){
+    if(!gradeLog||key!==HazzardMCQ.LOG_KEY)return localStorage.getItem(key);
+    if(gradeLog.raw!==undefined)return gradeLog.raw;
+    const raw=localStorage.getItem(key);
+    if(raw!==null&&validRaw(key,raw))gradeLog.raw=raw;
+    return raw;
+  }
   function protect(key){
     const spec=protectedStore(key);if(!spec)return false;
-    const raw=localStorage.getItem(key);
+    const raw=storedValue(key);
     if(validRaw(key,raw)){unreadable.delete(key);return false;}
     if(raw!==null&&practiceRecoveryReady&&recoverRecords(key,raw,spec))return unreadable.has(key);
     if(key===explanationFlagsKey&&raw!==null){
@@ -568,7 +584,7 @@ window.HazzardStorage = (() => {
   // cross-tab storage event has run.
   function readStudy(key,fallback,protectedRead=false){
     if(protect(key)&&(protectedRead||unreadable.get(key)?.partial))return structuredClone(unreadable.get(key).value);
-    const raw=localStorage.getItem(key)??putBack(key);
+    const raw=storedValue(key)??putBack(key);
     if(raw===null)return fallback();
     if(!validRaw(key,raw))throw Error(HazzardHealth.trouble.blockedStore);
     return studyValues.get(key).value;
@@ -751,7 +767,7 @@ window.HazzardStorage = (() => {
   // its disk flush. Only one full checkpoint is stored, as before.
   const GRADE_HISTORY=100;
   const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
-  const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
+  const gradeBytes=()=>gradeKeys.map(storedValue);
   const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
   // Opening Today materializes a dated batch before the first grade. A
   // rollback may retain yesterday's batch or regenerate today's with a
@@ -860,7 +876,7 @@ window.HazzardStorage = (() => {
     if(errors.archive)setError('archive','');
   }
   function capture(preserveInvalid=false,skip=new Set()){
-    const storage=archivedValues();for(const key of Object.keys(localStorage).filter(owns).sort()){if(skip.has(key))continue;const raw=localStorage.getItem(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.invalidStore);storage[key]=raw;}
+    const storage=archivedValues();for(const key of Object.keys(localStorage).filter(owns).sort()){if(skip.has(key))continue;const raw=storedValue(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.invalidStore);storage[key]=raw;}
     return storage;
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
@@ -900,7 +916,7 @@ window.HazzardStorage = (() => {
   let turnCapture=null,pendingSnapshots=[];
   function snapshot(options){
     if(options?.preserveInvalid)return snapshotNow(options);
-    return turnCapture ||= Promise.resolve().then(()=>{turnCapture=null;return snapshotNow();});
+    return turnCapture ||= Promise.resolve().then(()=>{turnCapture=null;return withGradeLog(()=>snapshotNow());});
   }
   function snapshotNow({preserveInvalid=false}={}){
     // Capture the whole reader state at the change, not at pagehide. Primary
@@ -1086,6 +1102,7 @@ window.HazzardStorage = (() => {
     const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
     if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else try{localStorage.setItem(REMOVALS_KEY,change);}catch(error){throw storageFull(error);}}
     try{localStorage.setItem(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)localStorage.removeItem(REMOVALS_KEY);else localStorage.setItem(REMOVALS_KEY,previous);}throw storageFull(error);}
+    if(gradeLog&&key===HazzardMCQ.LOG_KEY)gradeLog.raw=raw;
     removedKeys.delete(key);
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
     if(owns(key))snapshot();
@@ -1119,5 +1136,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
+  return {withGradeLog,storedValue,salvage,unreadableKey,get repairNotice(){return repairNotice()},explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();
