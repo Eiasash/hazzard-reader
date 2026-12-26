@@ -134,6 +134,7 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
   }
 }
 #imageZoom .zoom-img{filter:none;background:var(--surface)}
+:root[data-theme="dark"] #imageZoom img.zoom-img{filter:brightness(.85)}
 #copy .book-section-notes{margin:.45em 0 .7em;border:0;border-top:1px solid var(--rule);background:transparent}
 #copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
 #copy .book-note-entry{margin:.5em 0}

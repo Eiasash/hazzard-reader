@@ -36,7 +36,8 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
 #chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
 #chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
-#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
+/* For its seven seconds the arrow covers the end of a long title. The title keeps its size and place. */
+#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control));background:linear-gradient(90deg,transparent,var(--surface) 10px)}
 #chapterHeader :is(button,#navBack) svg {
   display:block;margin:auto;width:20px;height:20px;fill:none;stroke:currentColor;
   stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;

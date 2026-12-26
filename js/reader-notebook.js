@@ -247,7 +247,10 @@ window.HazzardCreateNotebook=reader=>{
   function description(q){
     if(q){
       const text=HazzardMCQ.displayQuestion(q)?.q;
-      if(text)return compact(text.replace(/\*\*/g,'')).slice(0,110);
+      if(text){
+        const line=compact(text.replace(/\*\*/g,''));
+        return line.length>110?line.slice(0,110).replace(/\s+\S*$/,'')+'…':line;
+      }
     }
     return q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice question';
   }

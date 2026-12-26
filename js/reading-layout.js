@@ -1422,6 +1422,7 @@ window.HazzardReading = (() => {
       const range=document.createRange();range.setStart(node,offset);range.setEnd(p,p.childNodes.length);
       if(!HazzardChapterContent.isProseRange(range))continue;
       const note=document.createElement('p');note.className='mistake-trap';note.append(range.extractContents());p.after(note);
+      if(p.dataset.readingFullOnly)note.dataset.readingFullOnly='1';
     }
     for(const el of root.querySelectorAll('.mistake-trap,.memory-hook li,p,li')){
       if(el.closest('.reading-guide,[hidden]')||el.querySelector('.trap-label,.hook-heading,p,li'))continue;
@@ -1444,6 +1445,7 @@ window.HazzardReading = (() => {
       if(trap&&/:\s*$/.test(el.textContent)&&el.nextElementSibling?.matches('ul,ol')){
         const list=el.nextElementSibling,box=document.createElement('div');
         box.className='mistake-trap';el.before(box);el.classList.remove('mistake-trap');box.append(el,list);
+        if(el.dataset.readingFullOnly)box.dataset.readingFullOnly='1';
       }
     }
     for(const box of root.querySelectorAll('.mistake-trap'))HazzardChapterContent.capitalizeBoxStart(box);
