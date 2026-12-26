@@ -368,7 +368,7 @@ Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if 
 
 Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) allows sampling to be deferred at 4 mm or less, but prefers biopsy in older women or with recurrent or persistent bleeding, regardless of imaging [p. 539].
 
-Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]. If bleeding persists or recurs after a negative workup, consider hysteroscopy with a repeat biopsy<span class="study-source-link"> (Irish guideline, 2023)</span>.
+Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]. A focal lesion on ultrasound calls for hysteroscopy<span class="study-source-link"> (Irish guideline, 2023)</span>. If bleeding persists or recurs after a negative workup, consider hysteroscopy with a repeat biopsy<span class="study-source-link"> (Irish guideline, 2023)</span>.
 
 > Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, at 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
 

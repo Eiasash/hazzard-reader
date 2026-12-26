@@ -102,7 +102,9 @@ Anticoagulants and antiplatelets raise **epidural hematoma** risk during neuraxi
 
 Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes.
 
-Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. Low-dose apixaban for prophylaxis needs only a 36-hour stop; any dose given for atrial fibrillation counts as high and keeps the full interval<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
+Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. 
+
+Low-dose apixaban for prophylaxis, 2.5 mg twice a day, needs only a 36-hour stop. Any dose given for atrial fibrillation counts as high, also 2.5 mg twice a day, and keeps the full 72 hours<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>. A block is possible sooner when the apixaban level is below 30 ng/mL or the anti-Xa activity is at most 0.1 IU/mL<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
 
 ### Monitored anesthesia care
 
@@ -260,7 +262,7 @@ Mitral regurgitation (MR) affects **up to 50%** of patients with left ventricula
 
 MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients at prohibitive surgical risk. MitraClip requires GA, an arterial line, continuous TEE, and hours supine. Patients who cannot tolerate lying flat may need to remain intubated with sedation.
 
-> Current practice (not the book): Exam: the mitral clip only at prohibitive surgical risk; now: also recommended in selected severe secondary regurgitation with ejection fraction below 50% and symptoms despite full heart failure treatment. <span class="study-source-link">— ESC/EACTS, 2025</span>
+> Current practice (not the book): Exam: the mitral clip only at prohibitive surgical risk; now: also recommended in selected severe secondary regurgitation with ejection fraction 20% to 50% and symptoms despite full heart failure treatment. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
 ### Atrial fibrillation and cardiac rhythm devices
 

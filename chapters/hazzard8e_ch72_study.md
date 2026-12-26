@@ -197,7 +197,9 @@ yes: Give a sedative at the lightest depth that works, for as long as the sympto
 no: Go on relieving symptoms without sedation. If the distress is only existential or spiritual, bring in mental health and spiritual care
 ```
 
-The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
+The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. If more than 10 mg an hour is needed, add levomepromazine or chlorpromazine. Propofol, best with an anesthesiologist, is the last step<span class="study-source-link"> (European Association for Palliative Care, 2024)</span>.
+
+In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
 
 The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions suggest palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
 

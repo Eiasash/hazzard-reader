@@ -2,6 +2,31 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1073",
+      "date": "2026-12-26",
+      "changes": [
+        "Cerebrovascular Disease has a new Summary in the order in which you meet the patient: which artery is it, the first hours, a TIA that has passed, the cause, preventing the next stroke, bleeding, recovery.",
+        "New there: tables that go from the sign to the artery, the aphasia or the brainstem level, what bars thrombolysis, and what reverses each anticoagulant, with the exam's answer beside today's.",
+        "The VasCog-2 criteria, asked in June 2026, stand whole at its end.",
+        "Lines the old page had wrong are corrected from their source, for example TIA (everyone is seen within 24 hours) and driving after a stroke.",
+        "Falls has a new Summary too, in the same order: the strong risk factors, which of his drugs is it, how he walks, the timed tests, what prevents the next fall at home, in hospital and in a care home.",
+        "65 facts are back in the explanations of 55 past exam questions: the number that decides, when a wrong choice would be right, what to do next. Short names (CSF, MRI, BUN, CRP) stand where long names stood.",
+        "Yellow boxes: every Exam and Now label is bold, and the empty line at the end is gone."
+      ]
+    },
+    {
+      "version": "v1072",
+      "date": "2026-12-26",
+      "changes": [
+        "70 more doses, cut-offs and drug orders are back on the study pages. Parkinson disease: which drug to cut first when the patient hallucinates. Kidney: how high a potassium is dangerous, and from which value each binder starts.",
+        "Infection: treatment days count from the first effective drug, and no fluoroquinolone if one was taken in the past 12 months. Pressure injuries: at first at most 2 hours of sitting at a time.",
+        "Metoclopramide, rivaroxaban, nystatin, fludrocortisone and trastuzumab show their dose or follow-up limits again.",
+        "The points of the 2022 giant cell arteritis criteria are listed, so that you can count them.",
+        "16 memory hooks say again how many members they have.",
+        "Text after a yellow or red box no longer touches the box."
+      ]
+    },
+    {
       "version": "v1071",
       "date": "2026-12-26",
       "changes": [

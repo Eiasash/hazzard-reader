@@ -158,6 +158,8 @@ Incomplete standard excision requires further treatment or MMS re-excision. Regi
 
 For advanced BCC, **vismodegib** and **sonidegib** (dosed daily, with sonidegib taken on an empty stomach; see Key numbers) are both indicated for metastatic or locally advanced inoperable disease when radiotherapy is unsuitable. Vismodegib's reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib yielded 15% metastatic and 43% locally advanced trial responses.
 
+> Current practice (not the book): Exam: vismodegib or sonidegib, for metastatic or locally advanced basal cell carcinoma. Now: sonidegib only for locally advanced disease; with metastases, vismodegib. <span class="study-source-link">— Odomzo and Erivedge labels</span>
+
 In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults showed similar efficacy but more serious adverse events. Common Hedgehog inhibitor toxicities include:
 - Muscle spasms, alopecia, and weight loss
 - Fatigue, dysgeusia, and gastrointestinal upset
@@ -258,7 +260,9 @@ Dabrafenib plus trametinib preserves efficacy in older adults. However, older pa
 
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
-Adjuvant use is often considered in stage II; after surgery for stage IIB or IIC, pembrolizumab or nivolumab for 1 year is standard<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>. In resectable stage III disease with clinically evident nodes, immunotherapy before surgery works better than surgery first<span class="study-source-link"> (NEJM, 2024)</span>.
+Adjuvant use is often considered in stage II; after surgery for stage IIB or IIC, pembrolizumab or nivolumab for 1 year is standard<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>. After surgery for stage III it is an option too, but not standard in stage IIIA with less than 1 mm of tumor in the sentinel node<span class="study-source-link"> (ESMO, 2025)</span>.
+
+In resectable stage III disease with clinically evident nodes, immunotherapy before surgery works better than surgery first<span class="study-source-link"> (NEJM, 2024)</span>.
 
 Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI). In stage II, use symptom-directed imaging.
 
@@ -303,7 +307,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 |---|---|---|
 | Melanoma warning signs | Asymmetry, border, color, diameter over 6 mm, evolution (ABCDE).<br>Size alone is insensitive. The ugly duckling mole and any change matter more. | <span class="study-source-link"><a href="?chapter=93#p1464">p. 1464</a></span> · <span class="exam-chip">2025</span> |
 | Suspicious skin lesion | Any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment. | <span class="study-source-link"><a href="?chapter=93#p1457">p. 1457</a></span> · <span class="exam-chip">2024</span> |
-| Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
+| Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks.<br>Now sonidegib only without metastases. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
 | Melanoma: biopsy and excision | Biopsy: full thickness, 2 mm margin, no superficial shave.<br>Excision margin in situ: 0.5 to 1.0 cm. Up to 1 mm thick: 1 cm.<br>Over 1.0 to 2.0 mm: 1 to 2 cm. Over 2.0 mm: 2 cm. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, Harrison 22e, p. 603</span> |
 | Sentinel node biopsy in melanoma | Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature.<br>Today, discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
 | High-risk size of keratinocyte cancer | Over 5 mm: mask areas, genitals, hands and feet.<br>Over 9 mm: cheek, neck and scalp. Over 19 mm: trunk and limbs. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
@@ -312,7 +316,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Radiation and life expectancy | Not ideal for keratinocyte cancer if life expectancy is over 15 years, because of second skin cancers. | <span class="study-source-link"><a href="?chapter=93#p1461">p. 1461</a></span> |
 | Follow-up after keratinocyte cancer | Squamous cell carcinoma recurs most often in the first 2 years.<br>Within 5 years, 30% to 50% develop another keratinocyte carcinoma. | <span class="study-source-link"><a href="?chapter=93#p1463">p. 1463</a></span> |
 | Merkel cell carcinoma spread | Even the smallest tumors have at least a 15% to 20% risk of occult nodal spread. | <span class="study-source-link"><a href="?chapter=93#p1470">p. 1470</a></span> |
-| Adjuvant immunotherapy for melanoma | After surgery for stage IIB or IIC: pembrolizumab or nivolumab for 1 year. | <span class="study-source-link">Harrison 22e, p. 603</span> |
+| Adjuvant immunotherapy for melanoma | After surgery for stage IIB or IIC: pembrolizumab or nivolumab for 1 year.<br>After surgery for stage III: an option too, except in IIIA with under 1 mm in the sentinel node. | <span class="study-source-link">Harrison 22e, p. 603; ESMO 2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1455">Hazzard pp. 1455–1471</a>; dosing: FDA labels (fluorouracil 5% cream, imiquimod 5% cream, Erivedge, Odomzo); melanoma staging and SLNB: Harrison 22e, pp. 603–606, AJCC 8th edition (Gershenwald et al., 2017), MSLT-II (Faries et al., 2017).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-02207f011b9ce911fa8d7efa,mcq-03212a29c6c5136df49162da,mcq-18c32735090147ca21409515">Asked 3x · 2025, 2024, 2023</a></p>

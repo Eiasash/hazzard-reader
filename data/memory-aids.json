@@ -2274,7 +2274,7 @@
       },
       {
         "title": "Mentation: Three Ds and person-centered dementia care",
-        "mnemonic": "The Ds differ by speed: Delirium darts, Dementia drifts, Depression drags on.",
+        "mnemonic": "The three Ds differ by speed: Delirium darts, Dementia drifts, Depression drags on.",
         "page": "175–176",
         "groups": [
           {
@@ -3303,7 +3303,7 @@
       },
       {
         "title": "Why transitions fail",
-        "mnemonic": "Told too much, told too late: the teaching comes too fast, and the summary too slowly.",
+        "mnemonic": "Three Ts break a transition: Trained only on acute wards, Told too much at once, Told too late in the summary.",
         "page": "252, 254, 256",
         "groups": [
           {
@@ -3422,7 +3422,7 @@
       },
       {
         "title": "Low-value care and Choosing Wisely in geriatrics",
-        "mnemonic": "Choosing Wisely bans the Bs: no Benzodiazepine as first choice. No antibiotic for silent Bugs in the urine. No Belts in delirium.",
+        "mnemonic": "Choosing Wisely bans four Bs: no Benzodiazepine as first choice, no antibiotic for silent Bugs in the urine, no Belts in delirium, no Belly tube in advanced dementia.",
         "page": "264",
         "groups": [
           {
@@ -3521,7 +3521,7 @@
       },
       {
         "title": "Geriatric quality gaps and CFIR implementation",
-        "mnemonic": "Quality measures miss the problems of old age, and their benefit may come too late.",
+        "mnemonic": "Three Ms spoil quality measures in old age: problems Missing from them, benefit Mistimed, Multiple diseases ignored.",
         "page": "273–274",
         "groups": [
           {
@@ -3692,7 +3692,7 @@
     "21s": [
       {
         "title": "Interpreting patient surveys",
-        "mnemonic": "The Ws that decode a poll: Who was asked, What exactly, and When.",
+        "mnemonic": "Four Ws decode a poll: Who was asked, What exactly, When, and the Whole group or a part.",
         "page": "287–289",
         "groups": [
           {
@@ -5400,7 +5400,7 @@
       },
       {
         "title": "Perioperative geriatric events and hospital volume",
-        "mnemonic": "After surgery, look also for dehydration, delirium, falls, failure to thrive and pressure ulcers.",
+        "mnemonic": "After surgery, look also for five things: dehydration, delirium, falls, failure to thrive and pressure ulcers.",
         "page": "399–400",
         "groups": [
           {
@@ -5416,7 +5416,7 @@
       },
       {
         "title": "Geriatric systems, co-management, and tailored enhanced recovery",
-        "mnemonic": "The geriatrician can advise, lead the ward or share the care.",
+        "mnemonic": "The geriatrician has three ways to help: advise, lead the ward, or share the care.",
         "page": "400–401, 403",
         "groups": [
           {
@@ -5466,7 +5466,7 @@
       },
       {
         "title": "Postoperative delirium and neurocognitive disorders",
-        "mnemonic": "Test the mind before the knife, and look for delirium after it.",
+        "mnemonic": "Test the mind before the knife, and look for delirium after it. Old and long spoil the memory: over 75, or over 210 minutes of anesthesia.",
         "page": "402",
         "groups": [
           {
@@ -7277,7 +7277,7 @@
             "title": "",
             "items": [
               "Dihydrotestosterone, made from testosterone by five-alpha-reductase, drives benign prostatic hyperplasia (BPH).",
-              "Vasectomy is no risk factor. Obesity, inactivity and a meat- and fat-rich diet are modifiable ones."
+              "Vasectomy is no risk factor. Obesity, inactivity, a meat- and fat-rich diet and antidepressants are modifiable ones."
             ]
           }
         ],
@@ -8203,7 +8203,7 @@
       },
       {
         "title": "Other frailty scales and tool choice",
-        "mnemonic": "FRAIL spells itself: Fatigue, Resistance, Ambulation, Illnesses, Loss of weight.",
+        "mnemonic": "FRAIL spells itself: Fatigue, Resistance (one flight of stairs), Ambulation (one block), Illnesses (more than 5), Loss of weight (over 5%).",
         "page": "621–623",
         "groups": [
           {
@@ -8692,7 +8692,7 @@
       },
       {
         "title": "Insomnia evaluation",
-        "mnemonic": "Diary beats sleep lab. The Ps feed insomnia: predisposing, precipitating, perpetuating.",
+        "mnemonic": "Diary beats sleep lab. Three Ps feed insomnia: predisposing, precipitating, perpetuating.",
         "page": "657–658",
         "groups": [
           {
@@ -10869,7 +10869,7 @@
       },
       {
         "title": "Cardiovascular disease exercise and seven cardiac stop signs",
-        "mnemonic": "The Uns and a recent SAD heart stop exercise: Unstable angina, Uncontrolled pressure, Uncontrolled rhythm; recent infarction; Stenosis of the aortic valve, Acute pericarditis, Decompensated failure.",
+        "mnemonic": "Three Uns and a recent SAD heart stop exercise: Unstable angina, Uncontrolled pressure, Uncontrolled rhythm; recent infarction; Stenosis of the aortic valve, Acute pericarditis, Decompensated failure.",
         "page": "807–809",
         "groups": [
           {
@@ -12828,7 +12828,7 @@
       },
       {
         "title": "Braak Parkinson stages (1–6)",
-        "mnemonic": "Nose and gut first, nigra next, neocortex last.",
+        "mnemonic": "Nose and gut first (stages 1 and 2), nigra next (from stage 3), neocortex last (5 and 6).",
         "page": "938–939",
         "groups": [
           {
@@ -15391,7 +15391,7 @@
     "73s": [
       {
         "title": "Cardiovascular aging criteria and confounders",
-        "mnemonic": "A true age change is absent in the young and universal in the very old.",
+        "mnemonic": "Four marks of a true age change: absent in the young, rising with age, universal in the very old, and no disease behind it.",
         "page": "1115–1116, 1132",
         "groups": [
           {
@@ -15646,7 +15646,7 @@
       },
       {
         "title": "Antiplatelet and antithrombotic coronary therapy",
-        "mnemonic": "Prasugrel, the Ps against it: Past stroke, 75 or Past it, Puny weight.",
+        "mnemonic": "Prasugrel has three Ps against it: Past stroke, 75 or Past it, Puny weight.",
         "page": "1139–1140",
         "groups": [
           {
@@ -15732,7 +15732,7 @@
       },
       {
         "title": "STEMI reperfusion: primary PCI versus fibrinolysis",
-        "mnemonic": "Lytics bleed into the brain with the Ls: Light weight, Lofty pressure, Lumped head (injury), Lost memory (dementia).",
+        "mnemonic": "Lytics bleed into the brain with four Ls: Light weight, Lofty pressure, Lumped head (injury), Lost memory (dementia).",
         "page": "1145–1146",
         "groups": [
           {

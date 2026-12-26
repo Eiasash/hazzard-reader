@@ -163,7 +163,7 @@ Additional risk factors separate into modifiable and nonmodifiable groups. Addre
 
 | Modifiable risk factors | Nonmodifiable risk factors |
 | --- | --- |
-| Early menopause, >2 drinks daily | Ancestry |
+| Menopause before age 45, >2 drinks daily | Ancestry |
 | Sedatives, poor vision, recurrent falls | Dementia, chronic seizure drugs |
 
 The **Fracture Risk Assessment Tool (FRAX)** estimates 10-year fracture probability. However, FRAX omits falls, so it may underestimate risk in frequent fallers; its add-on FRAXplus adjusts the result for falls in the past year<span class="study-source-link"> (FRAXplus website, 2026; UK National Osteoporosis Guideline Group, 2024)</span>. The Garvan calculator incorporates falls and reports both 5-year and 10-year probabilities.

@@ -132,6 +132,8 @@ Declining GFR brings nine major complications shown in Table 82-2:
 
 Refer to a nephrologist at stage 4 CKD. Nephrology manages acidosis, phosphorus retention, and anemia and plans replacement options; refer also for a urine albumin-to-creatinine ratio (ACR) above 700 mg/g (70 mg/mmol), refractory hypertension, or a persistently abnormal potassium<span class="study-source-link"> (KDIGO, 2024)</span>.
 
+A calculated 5-year risk of kidney failure that reaches 3% to 5% is also a reason to refer<span class="study-source-link"> (KDIGO, 2024)</span>.
+
 Exam trap: eGFR 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89). Repeat an isolated low eGFR to confirm the 3-month chronicity. Add the albuminuria category to the stage: A1 is an ACR below 30 mg/g (3 mg/mmol), A2 is 30–300 mg/g (3–30 mg/mmol), and A3 is above 300 mg/g (30 mg/mmol)<span class="study-source-link"> (KDIGO, 2024)</span>. Confirm a random ACR of 30 mg/g or more on a first-morning sample<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Proteinuria is not normal aging
@@ -151,7 +153,7 @@ Aging also impairs urine concentration and acid excretion. Whether impaired conc
 
 Declining glucose and amino acid transport parallels nephron loss rather than intrinsic tubular aging. Animal defects in atrial natriuretic peptide (ANP), acetylcholine, and beta-adrenergic cyclic adenosine monophosphate (cAMP) remain unconfirmed in humans. Clinically, select and dose antibiotics, nonsteroidal anti-inflammatory drugs (NSAIDs), and iodinated contrast carefully.
 
-> Current practice (not the book): Exam: with reduced kidney function, take great care to avoid radiocontrast. Now: IV contrast carries minimal risk at eGFR above 30; give saline first only in AKI or below 30 off dialysis. <span class="study-source-link">— ACR–NKF, 2020; Harrison 22e, p. 3386, 2025</span>
+> Current practice (not the book): Exam: with reduced kidney function, take great care to avoid radiocontrast. Now: IV contrast carries minimal risk at eGFR above 30; give saline first in AKI or below 30 off dialysis, and consider it at 30 to 44 in a high-risk patient. <span class="study-source-link">— ACR–NKF, 2020; Harrison 22e, p. 3386, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; normal limit and benign patterns: Harrison 22e, ch. 55 and p. 2414</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
@@ -160,7 +162,7 @@ Declining glucose and amino acid transport parallels nephron loss rather than in
 
 ### Physiologic regulation of potassium
 
-Potassium resides predominantly inside skeletal muscle cells. Serum levels therefore reflect total body stores imperfectly during stress. Levels depend on kidney excretion and transcellular shifts driven by five regulators:
+Potassium resides predominantly inside skeletal muscle cells. Serum levels therefore reflect total body stores imperfectly during stress. Levels depend on kidney excretion and transcellular shifts, driven by:
 
 - Insulin and glucagon
 - Adrenergic stimulation
@@ -198,7 +200,7 @@ Exam trap: severely malnourished patients (such as with alcoholism) may show dec
 
 ### Hyperkalemia: susceptibility and triggers
 
-Hazzard defines hyperkalemia as serum potassium **above 5.3 mEq/L (5.3 mmol/L)**. Today's cutoff is 5.5 mmol/L<span class="study-source-link"> (Harrison 22e, p. 358, 2025)</span>; hyperkalemia affects up to 10% of inpatients, and five factors predispose older adults:
+Hazzard defines hyperkalemia as serum potassium **above 5.3 mEq/L (5.3 mmol/L)**. Today's cutoff is 5.5 mmol/L<span class="study-source-link"> (Harrison 22e, p. 358, 2025)</span>. It is **mild from 5.5, moderate from 6.0 and severe from 6.5 mmol/L**<span class="study-source-link"> (UKKA, 2026)</span>. Hyperkalemia affects up to 10% of inpatients, and five factors predispose older adults:
 
 - Reduced GFR and lower muscle mass
 - Glucose intolerance
@@ -242,7 +244,7 @@ Second exam trap: **a normal ECG never excludes dangerous hyperkalemia**. Classi
 
 ### Treating hyperkalemia
 
-Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and reversing kidney insults. Severe hyperkalemia with conduction delay or bradycardia requires immediate three-stage treatment; from 6.5 mmol/L also give insulin, 10 units in 25 g of glucose, and monitor blood glucose<span class="study-source-link"> (UKKA, 2026)</span>.
+Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and reversing kidney insults. Severe hyperkalemia with conduction delay or bradycardia requires immediate three-stage treatment; from 6.5 mmol/L also give insulin, 10 units in 25 g of glucose, and check blood glucose for at least 6 hours afterwards<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **Stepwise emergency treatment of acute hyperkalemia**
 
@@ -257,6 +259,8 @@ Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and 
 > Current practice (not the book): Exam: IV bicarbonate shifts potassium into cells if there is also metabolic acidosis. Now: it has no role in acute treatment, because it acts over hours; a past basic question also excludes the bolus. <span class="study-source-link">— Harrison 22e, p. 361, 2025; UKKA, 2026</span>
 
 > Current practice (not the book): Exam: sodium polystyrene sulfonate (SPS) removes potassium. Now: sodium zirconium cyclosilicate (SZC) or patiromer instead of a resin; SPS can cause fatal intestinal necrosis. <span class="study-source-link">— UKKA, 2026; Harrison 22e, p. 361, 2025</span>
+
+**Start SZC from 5.5 mmol/L and patiromer from 6.0 mmol/L**, when the high potassium persists and is confirmed<span class="study-source-link"> (UKKA, 2026)</span>. Both are for heart failure, or CKD stage 3b to 5 not on dialysis, when the ACE inhibitor or ARB cannot reach its full dose<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **Hyperkalemia evaluation and urgent management flow**
 
@@ -312,7 +316,9 @@ In cohort data, family history strongly multiplies risk. Consider a patient of A
 
 Hypertension and diabetes are by far the commonest diseases accelerating glomerulosclerosis. In rodents, **restricting intake to two-thirds of ad libitum calories abolishes kidney aging**. Lifespan also rises by one-third. By contrast, isocaloric protein restriction and vitamin E offer little or disappointing protection.
 
-One observational study included adults up to age 80. Vegetarians eating 30 g/day of protein matched nonvegetarians eating 100 g/day in kidney function. Protein restriction eases uremia in established CKD, not normal aging; in stages G3–G5 aim for 0.8 g/kg of body weight a day, and consider more with frailty or sarcopenia<span class="study-source-link"> (KDIGO, 2024)</span>. Lipid control is reasonable when kidney function declines.
+One observational study included adults up to age 80. Vegetarians eating 30 g/day of protein matched nonvegetarians eating 100 g/day in kidney function.
+
+Protein restriction eases uremia in established CKD, not normal aging; in stages G3–G5 aim for 0.8 g/kg of body weight a day, and consider more with frailty or sarcopenia<span class="study-source-link"> (KDIGO, 2024)</span>. Avoid more than 1.3 g/kg a day when the kidney disease may progress<span class="study-source-link"> (KDIGO, 2024)</span>. Lipid control is reasonable when kidney function declines.
 
 **Hyperfiltration** (intraglomerular pressure injury) remains an injury hypothesis rather than normal aging. Living kidney donors followed over 20 years showed no accelerated decline despite compensatory hypertrophy. ACE inhibitors slow established CKD by dilating the efferent arteriole, though benefit in normal aging is unproven.
 
@@ -383,7 +389,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Kidney mass with age | It declines after the fourth decade, chiefly the cortex.<br>The medulla is relatively spared. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
 | Glomeruli on biopsy in old age | Basement membrane thickening and sclerosis.<br>By age 50, every autopsy without known kidney disease showed some sclerosis. | <span class="study-source-link"><a href="?chapter=82#p1272">p. 1272</a></span> · <span class="exam-chip">2023</span> |
 | Treating acute hyperkalemia | First calcium gluconate 10%, 10 mL IV over 2 to 3 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
-| Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
+| Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
 | Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
 | Hypokalemia: cutoff and frequency | Below 3.5 mmol/L in serum.<br>It is reported in 21% of hospital patients.<br>On diuretics or a low-potassium diet, up to 5% of older adults have it. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Chronic kidney disease: duration and stages | Damage or low function for 3 months or more.<br>Stage 1: 90 or more. Stage 2: 60 to 89. Both need kidney damage.<br>Stage 3A: 45 to 59. Stage 3B: 30 to 44. | <span class="study-source-link"><a href="?chapter=82#p1269">p. 1269</a></span> · <span class="exam-chip">2025</span> |
