@@ -132,7 +132,8 @@ window.HazzardPracticeDirectory = (() => {
     text.dir=script.dir;text.lang=script.lang;
     HazzardChapterContent.isolateMixedText(text,{stem:true});
     const meta=element('span','directory-meta');
-    meta.dir=script.dir;meta.lang=script.lang;
+    // The source and status line stays in English even under a Hebrew stem.
+    meta.dir='ltr';meta.lang='en';
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
       q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):
       // The checked reference can name the answer. It belongs to the explanation.
@@ -534,12 +535,16 @@ window.HazzardPracticeDirectory = (() => {
   function controls(rows,state,{topics=[],members,onChange,search=false,sittings=false,lists=false}){
     const form=element('div','question-filters');
     const topicList=topics.length?topicPicker(topics,state,onChange,members):null;
-    const exam=sittings?element('button','directory-topic-line directory-year-line','Exam year'):null;
+    const past=sittings&&rows.some(q=>q.kind==='past');
+    const examTitle=past?element('h3','','Exam'):null;
+    const narrowTitle=topicList||past?element('h3','','Narrow it down'):null;
+    const narrow=narrowTitle?element('div','directory-narrow'):null;
+    const exam=past?element('button','directory-topic-line directory-year-line','Exam year'):null;
     if(exam){exam.type='button';exam.setAttribute('aria-haspopup','dialog');}
-    const track=sittings?HazzardControls.filterPair(tracks,'track','Exam track',state,onChange,
+    const track=past?HazzardControls.filterPair(tracks,'track','Exam track',state,onChange,
       key=>rows.some(q=>q.kind==='past'&&trackOf(q)===key)):null;
     const sources=HazzardControls.sourceToggle(rows,state,()=>{
-      if(exam)track.hidden=exam.hidden=state.kind==='practice';
+      describe();
       topicList?.refresh();
       onChange();
     });
@@ -564,19 +569,30 @@ window.HazzardPracticeDirectory = (() => {
     const detail=element('small');
     trigger.append(element('span','','Filter'),detail);
     const done=element('button','primary directory-filter-done','Show questions');done.type='button';done.onclick=()=>sheet.close();
-    const describe=()=>{detail.textContent=(state.kind==='all'?'Past exams and practice':state.kind==='past'?'Past exams':'Practice')+' · '+(state.track==='Basic'?'Basic':state.track==='Subspec'?'Subspecialty':'All exams')+(state.picture?' · Pictures':'')+(state.saved?' · Saved':'')+(state.topics.length&&topicList?' · '+topicList.label():'')+(state.sitting?' · '+(/^\d{4}$/.test(state.sitting)?state.sitting:sittingName(state.sitting)):'');trigger.toggleAttribute('data-saved',!!state.saved);};
+    function describe(){
+      const showPast=past&&state.kind!=='practice';
+      if(exam)examTitle.hidden=track.hidden=exam.hidden=!showPast;
+      if(narrow)narrowTitle.hidden=narrow.hidden=!topicList&&!showPast;
+      const parts=[state.kind==='all'&&past?'Past exams and practice':state.kind==='past'?'Past exams':'Practice'];
+      if(showPast)parts.push(state.track==='Basic'?'Basic':state.track==='Subspec'?'Subspecialty':'All exams');
+      if(state.picture)parts.push('Pictures');
+      if(state.saved)parts.push('Saved');
+      if(state.topics.length&&topicList)parts.push(topicList.label());
+      if(showPast&&state.sitting)parts.push(/^\d{4}$/.test(state.sitting)?state.sitting:sittingName(state.sitting));
+      detail.textContent=parts.join(' · ');
+      trigger.toggleAttribute('data-saved',!!state.saved);
+    }
     trigger.onclick=()=>{describe();HazzardControls.show(sheet);};
     form.append(modeControl(state,onChange,true),trigger,sheet);
     filters.append(element('h3','','Questions from'),row);
     sheet.append(filters,done);describe();sheet.addEventListener('close',describe);
-    if(sittings){
+    if(past){
       const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
       exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));
       const years=[['','All years'],...[...new Set(exams.map(key=>key.slice(0,4)))].map(year=>[year,year]),...exams.map(sitting=>[sitting,sittingName(sitting)])];
       const selectedYear=element('span','directory-topic-selection');
       const paintYear=()=>selectedYear.textContent=years.find(([key])=>key===state.sitting)?.[1]||'All years';
       exam.append(selectedYear);paintYear();
-      track.hidden=exam.hidden=state.kind==='practice';
       const yearSheet=HazzardControls.sheet('Exam year','directory-year-sheet');
       const yearRows=element('div','sheet-list');
       for(const [key,label] of years){
@@ -590,15 +606,13 @@ window.HazzardPracticeDirectory = (() => {
         for(const button of yearRows.children)button.toggleAttribute('data-selected',button.dataset.year===state.sitting);
         HazzardControls.show(yearSheet);
       };
-      if(exams.length)filters.append(element('h3','','Exam'),track);
+      filters.append(examTitle,track);
     }
     filters.append(element('h3','','Pictures'),pictures.host,element('h3','','Saved questions'),kept.host);
-    if(topicList||exam&&rows.some(q=>q.kind==='past')){
-      filters.append(element('h3','','Narrow it down'));
-      const narrow=element('div','directory-narrow');
+    if(narrow){
       if(topicList)narrow.append(topicList.picker);
-      if(exam&&rows.some(q=>q.kind==='past'))narrow.append(exam);
-      filters.append(narrow);
+      if(exam)narrow.append(exam);
+      filters.append(narrowTitle,narrow);
     }
     const input=element('input','directory-search');
     if(search){
