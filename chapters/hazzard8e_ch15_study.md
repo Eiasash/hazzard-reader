@@ -19,10 +19,10 @@ Clinician judgment alone misses delirium. The chapter favors the **brief Confusi
 
 1. **Alertness:** clearly abnormal (markedly drowsy or agitated) scores **4**. Mild sleepiness for less than 10 seconds after waking, then normal, scores 0.
 2. **Abbreviated Mental Test-4 (AMT4):** 1 mistake scores 1. Two or more, or untestable, scores 2.
-3. **Months backward from December:** fewer than 7, or refusing to start, scores 1. Untestable (too unwell, drowsy or inattentive) scores 2.
+3. **Attention, the months backward from December:** fewer than 7, or refusing to start, scores 1. Untestable (too unwell, drowsy or inattentive) scores 2.
 4. **Acute change or fluctuation** in the past 2 weeks, still evident in the past 24 hours, scores **4**<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">full table: Delirium</a>)</span>.
 
-A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes delirium or severe cognitive impairment unlikely unless item [4] is incomplete.
+A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes both unlikely, unless nobody could tell you whether the change is acute.
 
 An acute change alone reaches 4, even when he is alert and answers everything right today. Look for the cause now.
 
@@ -42,7 +42,7 @@ The Ultra-Brief CAM starts with two questions, the day of the week and the month
 
 ### RASS and bCAM
 
-The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). One level below 0 is drowsy: to your voice he keeps eye contact for **more than 10 seconds**. The next level down is light sedation: less than 10 seconds.
+The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). **−1 is drowsy:** to your voice he keeps eye contact for **more than 10 seconds**. **−2 is light sedation:** less than 10 seconds.
 
 A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. A negative DTS makes delirium unlikely, and a positive one leads to bCAM.
 
@@ -66,7 +66,7 @@ A negative bCAM does not exclude delirium: its sensitivity was 78% to 84%<span c
 
 **Where it is used, and what a mistake means**
 
-- **4AT, for delirium:** it is item 2. It gives 1 or 2 points, too few on their own for possible delirium.
+- **4AT, for delirium:** it is the second of the four parts, after alertness. It gives 1 or 2 points, too few on their own for possible delirium.
 - **Dementia screening in the ED:** any error means high risk.
 - **Senior Aid Tool, for abuse:** it is the opening part, before the questions about abuse.
 
@@ -106,7 +106,7 @@ Diurnal lighting and frequent reorientation seem sensible, but are untested in t
 
 After admission, give at-risk patients a tailored multicomponent prevention package<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
-Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. It is given for a short time, usually 1 week or less. Avoid it in Parkinson disease and Lewy body dementia.
+Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less. Avoid it in Parkinson disease and Lewy body dementia.
 
 Evidence does not settle whether an older ED patient with delirium needs a routine head CT<span class="study-source-link"> (Geriatric ED Guidelines, 2026)</span>.
 
@@ -157,10 +157,13 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 ### In Israel: examine, report, protect
 
 - Examine privately in the patient's language, call social work immediately, document, and photograph injuries with consent.
-- Israeli Penal Law section 368ד(ב) and Ministry of Health circulars mandate reporting suspected offenses against helpless adults. This covers any responsible caregiver, including a guardian or cohabiting adult. Clinicians must **report promptly to a welfare officer or police**, as non-reporting carries a 6-month penalty<span class="study-source-link"> (<a href="?chapter=law#law-abuse-22-2003">circular 22/03</a>)</span>.
-- When mistreatment causes harm requiring hospitalization, **admit the patient for at least 24 hours** or enact immediate protection. Mandatory reporting applies alongside admission.
+- **Report as soon as possible to a welfare officer or the police** when you have reasonable grounds to suspect that the person responsible for a helpless patient (חסר ישע) harmed or neglected him<span class="study-source-link"> (<a href="?chapter=law#law-abuse-22-2003">Israeli law</a>)</span>. The duty comes before confidentiality and before his own objection. A doctor who does not report faces six months in prison.
+- The person responsible can be his guardian, an adult child, or an adult who lives with him and on whom he depends.
+- If he needs admission because of the harm, **admit him for at least 24 hours** or protect him at once in another way. Report as well.
 - Discharge only after consulting the welfare officer and treating team.
-- A guardian's refusal signature never overrides protection, and absent trauma never excludes neglect.
+- If the person responsible refuses the care he needs, a welfare officer can ask the court to order it.
+
+**Exam:** a man of 88 with dementia came thin and neglected and needed admission. His son, who is his guardian, wanted to take him home. Letting the son sign a refusal was wrong. So was discharge because no injury was found.
 
 <p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard pp. 213–214</a>, <a href="?chapter=48#p724">Ch. 48 p. 724</a>; Platts-Mills et al. 2018 (Senior Aid development); Platts-Mills et al. <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב); <a href="?chapter=law#law-abuse-22-2003">Ministry of Health circular 22/03</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-632ba530eb4611e16d60adfe">Asked 1x · 2026</a></p>
@@ -298,7 +301,7 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 | How the 4AT scores | Clearly abnormal alertness: 4 points. Acute change in the last 2 weeks, still there in the last 24 hours: 4 points.<br>It takes 1 to 2 minutes. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Confusion Assessment Method (CAM) | Acute, fluctuating course and inattention, plus disorganized thinking or altered consciousness.<br>Disorientation is not enough. | <span class="study-source-link"><a href="?chapter=58#p884">Ch. 58, p. 884</a></span> · <span class="exam-chip">2024</span> |
 | AMT4 questions | The Abbreviated Mental Test-4 asks age, date of birth, place and current year, never the name.<br>Any error: high dementia risk. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
-| Suspected abuse or neglect | Admit for at least 24 hours when care or protection is needed.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
+| Suspected abuse or neglect | If he needs admission because of the harm: at least 24 hours, or other immediate protection.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
 | Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
 | Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
 | Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
