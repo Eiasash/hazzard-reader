@@ -11533,7 +11533,7 @@
             "title": "",
             "items": [
               "Semantic memory is what stays in normal aging. Asked in 2026.",
-              "Impaired syntax is not normal aging. It warrants evaluation, as does pronounced inattention. Asked in 2024.",
+              "Pronounced inattention warrants evaluation. Impaired syntax is not normal aging. Asked in 2024.",
               "Word-finding trouble and slow reactions with full independence: both normal aging and MCI were accepted. Asked in 2020."
             ]
           }
@@ -11571,7 +11571,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 57-2, p856–860; Lancet Commission 2024",
+        "source": "Hazzard 8e, Table 57-2, p856–860",
         "revisionGroup": "Medical contributors"
       },
       {
@@ -11592,7 +11592,7 @@
       },
       {
         "title": "Alzheimer criteria and biomarkers",
-        "mnemonic": "Alzheimer disease is silent for 20 years or more. Now one Core 1 test is enough to name it.",
+        "mnemonic": "Alzheimer disease is silent for 20 years or more. Now, in a person with symptoms, one Core 1 test is enough to name it.",
         "page": "861–862",
         "groups": [
           {
@@ -11654,7 +11654,7 @@
             "title": "",
             "items": [
               "Lecanemab and donanemab need confirmed amyloid. Magnetic resonance imaging (MRI) watches for brain edema and hemorrhage.",
-              "Test for apolipoprotein E (APOE) ε4 before starting. The Israeli label limits donanemab to noncarriers and heterozygotes."
+              "Test for apolipoprotein E (APOE) ε4 before starting. The European label limits donanemab to noncarriers and heterozygotes."
             ]
           }
         ],
@@ -11765,7 +11765,7 @@
             "title": "",
             "items": [
               "SNAP, suspected non-Alzheimer pathophysiology, means signs of neurodegeneration without significant amyloid.",
-              "LATE is limbic-predominant age-related TDP-43 encephalopathy. It is found in 5% to 50% of autopsies past age 80. The LATE consensus says over 20%, up to 50%."
+              "LATE is limbic-predominant age-related TDP-43 encephalopathy. It is found in 5% to 50% of autopsies at age 80 and older. The LATE consensus says over 20%, up to 50%."
             ]
           }
         ],
@@ -11826,7 +11826,7 @@
             "items": [
               "Gradual decline with falls and new incontinence, and an MRI to match: put in a ventriculoperitoneal shunt. Asked in 2020.",
               "Syphilitic dementia can bring hallucinations, delusions, ataxia and cognitive decline. Asked in 2025.",
-              "Trap: syphilitic dementia improves little with penicillin."
+              "Trap: evidence that penicillin improves thinking in syphilitic dementia is limited."
             ]
           }
         ],
