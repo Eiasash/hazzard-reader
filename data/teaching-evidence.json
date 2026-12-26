@@ -426973,6 +426973,1340 @@
       "locator": "p. 1875",
       "firstSix": "This triad is highly suggestive of",
       "sha256": "51a1dbbd707cf45833b625e83bec13d1cdd52fb855e0c98f4b120c6240814811"
+    },
+    "study/H133s/sentence/05087b0e70a7e6e9731f@05087b0e70a7e6e9731f54ab187f20c17785730b9d117007f16ee0bd28ad466b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Fever may be blunted in patients",
+      "sha256": "2ed0bce245d7288fc75c132bb82550397e33297df232c8c6613e77bb09040bc0"
+    },
+    "study/H133s/sentence/3317d485cb13e61cacc0@3317d485cb13e61cacc0f9c07e4a76a76d6f7522ba9fda76aed55885c52af30d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "In developed countries 25 35 of",
+      "sha256": "744f73f2e756d9480769d8438aac99c2f9244d3e027b01ffd2cc2809645835c7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1037",
+          "firstSix": "The incidence and rate of decline",
+          "sha256": "f7f46ca8f76c6d5ffc2726b6c91b6c2efb773598aff7c68c607fac4c92f1acd6"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1037",
+          "firstSix": "IE involving cardiovascular implantable electronic devices",
+          "sha256": "46ab18671da6f09c8c4b453a910df8eec8c99978db8955df7913ea8983e29e68"
+        }
+      ]
+    },
+    "study/H133s/sentence/719fa4649761f020a763@719fa4649761f020a7639f4299f1d1c23d2d749d7306d5baa420788d241e8e96": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Now known as the Duke International",
+      "sha256": "eb83ab6dc6c79b24a25e9cb7a9375bcaefb7b6187e3d14761cd114862dc1aece"
+    },
+    "study/H133s/sentence/683124d2a05183c4ce63@683124d2a05183c4ce6330c39b31be588000e4b7f2cda947f422e086886eae38": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "The decision to initiate treatment empirically",
+      "sha256": "77d1d44cbe0542a73d9460df37b3df2400a8a3a46d1156496207cc2a640508d1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1046",
+          "firstSix": "TABLE 133-6 Indications for Cardiac Surgical",
+          "sha256": "9d340ac2cd5ee52eaeedfb1741e2accb5b50f87f8d0f590b4238db3e6b41150e"
+        }
+      ]
+    },
+    "study/H133s/sentence/38af1b8ca342cbf652a6@38af1b8ca342cbf652a6574f354916581bc113a9e179e56b7a50b52da7879e9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1036",
+      "firstSix": "Infective Endocarditis Sara E Cosgrove Michael",
+      "sha256": "b082dfc75eef54cf0b48281ab934c33f43721ccaab02a23aceb633deb00a296d"
+    },
+    "study/H133s/sentence/2866f27fdd6640da5da5@2866f27fdd6640da5da52fc4874dea8d6d82f992c79aaa1ee9c922e51116add7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1036",
+      "firstSix": "Infective Endocarditis Sara E Cosgrove Michael",
+      "sha256": "b082dfc75eef54cf0b48281ab934c33f43721ccaab02a23aceb633deb00a296d"
+    },
+    "study/H133s/sentence/62586b1a8f61c918b620@62586b1a8f61c918b62049d3278477968a0caf08ed58289c699c5271eda064e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1036",
+      "firstSix": "Infection most commonly involves heart valves",
+      "sha256": "c82e16d9e52390979719dfdeccaf20ee5257009484aed98e844354739330d5eb"
+    },
+    "study/H133s/sentence/7c9a6db94a67c74ba40c@7c9a6db94a67c74ba40cfd517edfcbd1b07df0af8c5381e5392cf53a24387829": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Endothelial injury e.g at the site",
+      "sha256": "a0766f6dc775309751fd473dd56bd5c87747c4fa5aba06f63653892087b25bfe"
+    },
+    "study/H133s/sentence/854f68ebaceb6f369ca2@854f68ebaceb6f369ca2fb5925b631b72c423790e3a8799baa4df11025164e5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "This thrombus serves as a site",
+      "sha256": "3d582cfef8a44695e3461b4036921c00a63ef54ee3894475a1246eb76a4f5edd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "The organisms that commonly cause IE",
+          "sha256": "971654270a3ff451439565e4a4de90b78823c046b631d33e72997364e50c06b4"
+        }
+      ]
+    },
+    "study/H133s/sentence/97d5e16865cd6e4c55d8@97d5e16865cd6e4c55d8e55ab3f66404e324e5e5641c4a855cdd500227cd34b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "The cardiac conditions most commonly resulting",
+      "sha256": "38d5cf1cf047cc508c21ca40967f7c1601279606de4e86cdd6dc70c1a54183ce"
+    },
+    "study/H133s/sentence/0aea98e4f5c2a5686c3e@0aea98e4f5c2a5686c3ef33ad0940e1f3341b295256894912f205d465d2af2be": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "NBTE also arises as a result",
+      "sha256": "89ed6af0d3e94d8d1555a3fbdd38e065d8c1666ef5f318320ce3b6163bc7c6ac"
+    },
+    "study/H133s/sentence/31d2bf9277939c7d49e7@31d2bf9277939c7d49e781e160341365ba350bee2b74f317d3329db602bef710": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Fibronectin-binding proteins are required for S",
+      "sha256": "f85313d254ff51a9ba8ac76e90df0b4ebf80bd399e9d25e1821dab8da2667391"
+    },
+    "study/H133s/sentence/5850a035c3d9c505f559@5850a035c3d9c505f5598bcdc622946643c9217904d7be8af21e93761dbcd4c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "S aureus adherence to intact endothelium",
+      "sha256": "c8e66f7a39f0493f510f529e225a371e6d9d8c82eaffffcf0a1ba398e8f5a775",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "Fibronectin-binding proteins are required for S",
+          "sha256": "f85313d254ff51a9ba8ac76e90df0b4ebf80bd399e9d25e1821dab8da2667391"
+        }
+      ]
+    },
+    "study/H133s/sentence/cb91941511253b9cac93@cb91941511253b9cac937a8798635bd437aa552d2731321b8e78a505885f63bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Organisms deep in vegetations are metabolically",
+      "sha256": "9beecca9fa6b8ab27ea3ea7efa4decc231b955a4c5890892fc38e63ae7d6b6ae"
+    },
+    "study/H133s/sentence/987d6b6b2d7d0f80b7f1@987d6b6b2d7d0f80b7f1987eeb830ba5e5ba0d1a13f65485b0c7b5877c44faa3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Organisms deep in vegetations are metabolically",
+      "sha256": "9beecca9fa6b8ab27ea3ea7efa4decc231b955a4c5890892fc38e63ae7d6b6ae",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1042",
+          "firstSix": "lasting 4 6 weeks",
+          "sha256": "ff63558a2c387d1a1101b28b10b3866487eb2003d8526283ccb15934843b53f1"
+        }
+      ]
+    },
+    "study/H133s/sentence/4c5686247b05fc14cf26@4c5686247b05fc14cf2661b5220e51c9c4b8815da375c6c57f50631d30e691e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "In developed countries 25 35 of",
+      "sha256": "744f73f2e756d9480769d8438aac99c2f9244d3e027b01ffd2cc2809645835c7"
+    },
+    "study/H133s/sentence/8fd94040656824cb91f2@8fd94040656824cb91f27b795d39c107bc7c7ec431c3eb33b2ee0636ee67be55": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "In developed countries 25 35 of",
+      "sha256": "744f73f2e756d9480769d8438aac99c2f9244d3e027b01ffd2cc2809645835c7"
+    },
+    "study/H133s/sentence/9e7ee0631bb198c9a944@9e7ee0631bb198c9a9445468a79fbf254f70503112d6d7a92569c7a815d34201": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "Health care associated IE most commonly",
+      "sha256": "1bc2978a4072fd3b6e41082718fb459267f8aa7d98dcad1a145a6dead18603dc"
+    },
+    "study/H133s/sentence/b4f5124081ccb2ea077f@b4f5124081ccb2ea077f8ebf147923ac57153c85d221c26acfe2af7981b17e32": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "In developed countries 25 35 of",
+      "sha256": "744f73f2e756d9480769d8438aac99c2f9244d3e027b01ffd2cc2809645835c7"
+    },
+    "study/H133s/sentence/7fedc9f5e02bfa60c663@7fedc9f5e02bfa60c66366ccdc1552df526a490e035b89398ce6cb76447cb72b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "The risk of PVE is greatest",
+      "sha256": "c48390acb77b34f91f8aa324602d1fa9d1896f0c9446012f9f0c16612566fcfa"
+    },
+    "study/H133s/sentence/37513a1aa1718be7bd2f@37513a1aa1718be7bd2ffcf3404fcdda161ef4da68aa03877b368b6a58268a81": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "The incidence and rate of decline",
+      "sha256": "f7f46ca8f76c6d5ffc2726b6c91b6c2efb773598aff7c68c607fac4c92f1acd6"
+    },
+    "study/H133s/sentence/42983946bc903817a250@42983946bc903817a250589affbbdb83ef0ba5239e438a7ed27062f10cd25078": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "IE involving cardiovascular implantable electronic devices",
+      "sha256": "46ab18671da6f09c8c4b453a910df8eec8c99978db8955df7913ea8983e29e68"
+    },
+    "study/H133s/sentence/8b41d0839628da9caa9f@8b41d0839628da9caa9f7a4243fcd4c391f70455ffc059c158ee3a6a3f4a25b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "IE involving cardiovascular implantable electronic devices",
+      "sha256": "46ab18671da6f09c8c4b453a910df8eec8c99978db8955df7913ea8983e29e68"
+    },
+    "study/H133s/sentence/13eb41498b9d87399895@13eb41498b9d8739989522814cd9d4e1931eb5d836188721a4a3e691d837f0f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "One-third of cases of CIED-IE present",
+      "sha256": "df0c262024e65b0f0b243aad29258e23b606f250b2bfd78bf3b7913628e17a68"
+    },
+    "study/H133s/sentence/9667334390ae3ab06af9@9667334390ae3ab06af984522f42fea8468a8cbf15dc7d057e7dd80f5d392af4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "About 5 15 of patients with",
+      "sha256": "1e8d5e9b871789a7edca43ca17c95cdadd33ac01eb36b55e49900c9afd42fa3a"
+    },
+    "study/H133s/sentence/b810551a1efea4ac9cb8@b810551a1efea4ac9cb8a13d4e7146f91d06e2e3afa470113b45984492c00de8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "About 5 15 of patients with",
+      "sha256": "1e8d5e9b871789a7edca43ca17c95cdadd33ac01eb36b55e49900c9afd42fa3a"
+    },
+    "study/H133s/sentence/7579893b8a175b4c664f@7579893b8a175b4c664fe3ba52a867fa873a357e5d4a4508785c56bc6915a2f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "About 5 15 of patients with",
+      "sha256": "1e8d5e9b871789a7edca43ca17c95cdadd33ac01eb36b55e49900c9afd42fa3a"
+    },
+    "study/H133s/sentence/d1df6a12ed23f32d842e@d1df6a12ed23f32d842ebd20fd806b58825bd065ab20dafbcebc9b7c20187465": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "The remainder are infected by fastidious",
+      "sha256": "af5ad29c70d5a99cc27cdc4f3d123a9141acbd8abb3d3bcc85f0e39d24219a32"
+    },
+    "study/H133s/sentence/b102b8e6282f6dd04cc3@b102b8e6282f6dd04cc322340ccc9d74e5d9a9f214060363fc8a348fa3b3afa7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "C burnetii has a predilection for",
+      "sha256": "afa01d1d17daed7a7cc7ca845dc0ad33a328c892e50db228e9778652eef5d385"
+    },
+    "study/H133s/sentence/d1dfd8517e698dad5a77@d1dfd8517e698dad5a772bdff6e460bff76c590bb2b14e923624fea950cfd070": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Tropheryma whipplei causes an indolent culture-negative",
+      "sha256": "cddf9f2ee7f93eada92bd58d5aaa3c14351a30a5853f8ea58115c4d30cfc0b97"
+    },
+    "study/H133s/sentence/fe54bc93b66b1f37d811@fe54bc93b66b1f37d81116232d7c4f00712859185fdc9cd24773167c1d4fba13": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Corynebacterium species and Cutibacterium acnes may",
+      "sha256": "6562f36d5b682d545f97030bf3becb7b1adccc9743cba77645499e39f84d3d6b"
+    },
+    "study/H133s/sentence/af9b6760b0aebe1695a7@af9b6760b0aebe1695a7b05eca71411be4ad781dbf4daf3c1c8e9609f7088753": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Mycobacterium chimaera which may be difficult",
+      "sha256": "4ef3efd85413644815c3e8243d0f5dbe93403cd8b29c034a336bf0a9a167e173"
+    },
+    "study/H133s/sentence/7e0c7cc122fbda20d527@7e0c7cc122fbda20d5271eb70d82d2e304b05d7ed731fb4019146562a0e51917": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Lastly atrial myxoma marantic endocarditis and",
+      "sha256": "0b5bf22486247bb71090005b18c027db0e230450b42b0f6c6acf1325620ac0db"
+    },
+    "study/H133s/sentence/2768f0060672eee5da7d@2768f0060672eee5da7d3a9e844ec1904a2f4c3690526ef5a78f5204b7376bfe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "CLINICAL MANIFESTATIONS The highly variable clinical",
+      "sha256": "bcb576209b59d04bfd50f67d3d8d6ec8a373e71523f6236052541662feeb9e52"
+    },
+    "study/H133s/sentence/009a81d6e9fe36536014@009a81d6e9fe36536014c879d9942e597b61cfffcddbc9e14b21051ec0ad5a9a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "Acute IE is a hectically febrile",
+      "sha256": "a1a371c2c00cbedec3f99e1f31cbb96b507ae6dad0d25cf40b79b7e8bf52465b"
+    },
+    "study/H133s/sentence/b79bc1befc32016411f6@b79bc1befc32016411f638f19efb87811632b9fc4e20d91ed527a373cbd1720a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "In patients with subacute presentations fever",
+      "sha256": "6bd6ec93f28d31c955e268bdb58ad6e214bb2941c92b1e131c58ec9db56e9323",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "β-Hemolytic streptococci S aureus and pneumococci",
+          "sha256": "aab68e0d710fe8f4e1c3dc231ecb62b68bc3118fd7f3569c4fa3a22314a6eccf"
+        }
+      ]
+    },
+    "study/H133s/sentence/ed8e96dad6dd746c32b5@ed8e96dad6dd746c32b548a5645c869ea97ca6d36f83c8f0a550d5484ee805e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "β-Hemolytic streptococci S aureus and pneumococci",
+      "sha256": "aab68e0d710fe8f4e1c3dc231ecb62b68bc3118fd7f3569c4fa3a22314a6eccf"
+    },
+    "study/H133s/sentence/ba0da0a23a5a6decd44d@ba0da0a23a5a6decd44dcb8c2d3f65909c4b1ba7bf2aa3259adb20312365dbc2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1037",
+      "firstSix": "Subacute IE follows an indolent course",
+      "sha256": "45c8f7f0e75d025ce39645bdf558e9f8960bc4b8c4f8507d19458e462b9a423f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "In patients with subacute presentations fever",
+          "sha256": "6bd6ec93f28d31c955e268bdb58ad6e214bb2941c92b1e131c58ec9db56e9323"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "Subacute IE is typically caused by",
+          "sha256": "9e2c772e54e9371ee10c3e13fd5dd7f2f4a263b983d87ab09d85255a3f87de67"
+        }
+      ]
+    },
+    "study/H133s/sentence/3858c8ab50602eb94827@3858c8ab50602eb94827564c2bc402f2600334b2425adf14cc6f1350a6187f88": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "The clinical manifestations of IE other",
+      "sha256": "8edf54a13bbc336e7babc4d1a4c51fb6c1fa5cfeddbe8b260498c6b0da6f02ca"
+    },
+    "study/H133s/sentence/f3b445ec30824874d0eb@f3b445ec30824874d0eb94edd83359dcb61e78279dcc61967a637ca3a5a1ba3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Fever 80 90",
+      "sha256": "e6426d7c17c28abb637f2416666c464d1c1264d33934b8bc7704c4c6b1d2fc77",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1038",
+          "firstSix": "Heart murmur 80 85",
+          "sha256": "aff23d338674ab35455d7506a9ed64b8759bb47aa56e8e237064c548c7a63648"
+        }
+      ]
+    },
+    "study/H133s/sentence/2826ea50a7235b823b16@2826ea50a7235b823b166b8cf4c691f1a4c675d18066ad59085ccb2ea5177cf7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "New/worsened regurgitant murmur 20 50",
+      "sha256": "9dc1257c6a6922aeb4f1f0091aaabcf81fdcc160ee7467422aafbbead38d9b33"
+    },
+    "study/H133s/sentence/84835124799117291739@84835124799117291739855ace1ac77e3b637bcb2972d223bf03a0e83de55f42": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Congestive heart failure CHF resulting from",
+      "sha256": "787c71f29c9c7f0a791f4d636b62ba85d030a23e22f65d08348bfb24e183560c"
+    },
+    "study/H133s/sentence/403baa9a0d460104ca86@403baa9a0d460104ca8659aa07cee9928bd3126de6736aa0b537df21b52e250d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Aortic paravalvular infection may burrow into",
+      "sha256": "1ab93e1bafea5afcb6ef596a70d777af58d57580e053c912d9f80fee9ba00a03"
+    },
+    "study/H133s/sentence/0800203aa3f24ae31b8f@0800203aa3f24ae31b8ff08f6696c24d41dc63443c2b1efb95190d833513cd1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Mitral paravalvular abscesses are more distant",
+      "sha256": "4ebdb499b7baea2fe05f5e4e6d54acd8f960318857fafd54c9a8ee885241994c"
+    },
+    "study/H133s/sentence/5bab4c2d540c9042cec5@5bab4c2d540c9042cec58e8d06c3af9dd383df6c280ab1f9d8c9f26294b56b8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Coronary artery emboli occur in 2",
+      "sha256": "492dbc7dd0d9d9bcce385afbcb3712570360bf82904ac3bdcf8dbe887487d2f4"
+    },
+    "study/H133s/sentence/5de7dad7c962cfb84ba7@5de7dad7c962cfb84ba7fc54aa661153b374bda25d0c43e2d363017b4fe6334e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Arterial emboli 20 50",
+      "sha256": "bc3b37597027c577ebed520078a36b826fc34267efc0752f90f5933f65f4768f"
+    },
+    "study/H133s/sentence/61c874fae812b137e691@61c874fae812b137e69146069b7fb5fbb7d54551e5887b8dc17cd6ba47bcb451": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Arterial emboli one-half of which precede",
+      "sha256": "772586ab7598ad1b352e7597c4f33841a05c7fb2ab0d9ae9f5f8a191533f2e20"
+    },
+    "study/H133s/sentence/dd0a61d9bdea7a323ece@dd0a61d9bdea7a323ece1bc04e2375e802fabb4ef08bc0c0fe1a3c90f6356941": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "S aureus IE mobile vegetations 10",
+      "sha256": "55a3f64b9175784f141df37fcd8133ce7b0a66b91ac82a8cc7fc6b57dd05f11d"
+    },
+    "study/H133s/sentence/ae620e2739bef639280a@ae620e2739bef639280af2ccd08239cf9fab7a4fcadde3b5183a9064054af23a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Cerebrovascular emboli presenting as strokes or",
+      "sha256": "acc9c11575ef2e997c436c63de4e3b79faf23b50c9458f0d04b227c15ab4a9be"
+    },
+    "study/H133s/sentence/fb50169ebe6385fbbcf7@fb50169ebe6385fbbcf70e8a292baca79bc22e8749c2666a5af3b8295106eef2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Cerebrovascular emboli presenting as strokes or",
+      "sha256": "acc9c11575ef2e997c436c63de4e3b79faf23b50c9458f0d04b227c15ab4a9be"
+    },
+    "study/H133s/sentence/051d3b48239f1f67fd8e@051d3b48239f1f67fd8e3d749fbf3fea5247de309878416d6f87592f60432a49": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "The frequency of stroke is 8",
+      "sha256": "4f998707d1852d7fc61e173b13f9e77b53abca2467205221d703a0c55cb3b4db"
+    },
+    "study/H133s/sentence/b8f98abcc82b37962d1d@b8f98abcc82b37962d1d5087d31cd1ed0ac91d8408f728b668c4b59a214b6336": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "The frequency of stroke is 8",
+      "sha256": "4f998707d1852d7fc61e173b13f9e77b53abca2467205221d703a0c55cb3b4db"
+    },
+    "study/H133s/sentence/1cca96a3ac32e9f969f5@1cca96a3ac32e9f969f5f77b7e3d86a852c191ea2c5fa4313cc24366128376af": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "The frequency of stroke is 8",
+      "sha256": "4f998707d1852d7fc61e173b13f9e77b53abca2467205221d703a0c55cb3b4db"
+    },
+    "study/H133s/sentence/7c2fb0f2f1ab511a6355@7c2fb0f2f1ab511a6355f9878c32aea186ef897f95b76eaf41db7d4164fcb762": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Only 3 of strokes occur after",
+      "sha256": "6ed87d755e8597d37dbecee07450c6c03b883ea9f1aa19547a3de28b550d8a70"
+    },
+    "study/H133s/sentence/71db6a826fcae43e7ffc@71db6a826fcae43e7ffced76f3f31853089fa46ac0ef77be0f492bdf05f16a2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Emboli occurring late during or after",
+      "sha256": "2c21bb9fbf425f9766a0df6b74e4120892d51a03665ee683ec17c4ed5dda8c9e"
+    },
+    "study/H133s/sentence/77782b98f0f0685660ec@77782b98f0f0685660ec2cc0f9072b0e262b01051bd22588d07fdb70f5d0f1b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "must be distinguished from focal metastatic",
+      "sha256": "574fdcdd5bb5b33885ab9a7f4dc6b2a4f99081c7c969d6a471bf36af4c135a83"
+    },
+    "study/H133s/sentence/4bd2ccd7da600a56ea39@4bd2ccd7da600a56ea3904c621ff44b2d8fcca05fd51932eebe9d16f83bd9097": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Immune complex deposition on the glomerular",
+      "sha256": "0cc600e3d0a6104beda57b6655c7446a6e2d26ffe51fc36dd4ba7e90440f885e"
+    },
+    "study/H133s/sentence/5c2e6447118c397dd9b4@5c2e6447118c397dd9b41abe083b1e4e2a74df94321cdd36ccb3e69bd4ab607d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Petechiae 10 40 Laboratory manifestations Anemia",
+      "sha256": "f1d4b4b7553aac4d764e81c81368ab7bf36e4c67967e1efffc04a5a880de8ee2"
+    },
+    "study/H133s/sentence/e49847d70475892f0d3d@e49847d70475892f0d3d025e66488b67b38be9c530ede0ff29ab94d34d5f929f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Petechiae 10 40 Laboratory manifestations Anemia",
+      "sha256": "f1d4b4b7553aac4d764e81c81368ab7bf36e4c67967e1efffc04a5a880de8ee2"
+    },
+    "study/H133s/sentence/f461266d855369c5aeb2@f461266d855369c5aeb2e09399f0e6662734f97bd31f7898916cf8db39aa50be": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Manifestations with Specific Predisposing Conditions Among",
+      "sha256": "e1173425ffb28fa1ae1bdc25968ac53a0b29189ddba6b2a9d51c99e8ab83cade"
+    },
+    "study/H133s/sentence/0c3d22ea16ad31b9c83d@0c3d22ea16ad31b9c83d18ec08d2aaaca1da1370375984cd8fd2da580486f4c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Manifestations with Specific Predisposing Conditions Among",
+      "sha256": "e1173425ffb28fa1ae1bdc25968ac53a0b29189ddba6b2a9d51c99e8ab83cade",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1039",
+          "firstSix": "Septic pulmonary emboli which are common",
+          "sha256": "b4dc3b2a12c8f9ddd3b53071a514dfe2741ad573677cb3ccaf7778262c9bf770"
+        }
+      ]
+    },
+    "study/H133s/sentence/21212403813f96f17041@21212403813f96f1704135d93d0713febab07f0f95407eeba9bf519ec06cc9f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Now known as the Duke International",
+      "sha256": "eb83ab6dc6c79b24a25e9cb7a9375bcaefb7b6187e3d14761cd114862dc1aece"
+    },
+    "study/H133s/sentence/9e7afcf0ecfe7f673c02@9e7afcf0ecfe7f673c02e1ab990057179dc9187f87a03e982de984c530de825a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Now known as the Duke International",
+      "sha256": "eb83ab6dc6c79b24a25e9cb7a9375bcaefb7b6187e3d14761cd114862dc1aece"
+    },
+    "study/H133s/sentence/f2fc0b7685379618d6ab@f2fc0b7685379618d6ab3ef6f3b482b91a30f343426e23e8aa229b90ad2869ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Now known as the Duke International",
+      "sha256": "eb83ab6dc6c79b24a25e9cb7a9375bcaefb7b6187e3d14761cd114862dc1aece"
+    },
+    "study/H133s/sentence/d091b0cdad239780f9a1@d091b0cdad239780f9a16d7f6e11d3797f6c9e394424ad58e59d53fad019a5c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Pathologic criteria microorganisms or active endocarditis",
+      "sha256": "ae5c9e34274cf44243614954c0085e860e40c6c8742eb6ae41509c5ee7a946ff",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1040",
+          "firstSix": "Clinical criteria 2 major or 1",
+          "sha256": "645e83294b414d7397cb7a3ef517910cd757ff098165900fc2c4b23d471b59ce"
+        }
+      ]
+    },
+    "study/H133s/sentence/2c3f1df70340b132a0ce@2c3f1df70340b132a0ce2b372a3e242a1fcccab98242611664ee627bcffe24e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Clinical criteria 2 major or 1",
+      "sha256": "645e83294b414d7397cb7a3ef517910cd757ff098165900fc2c4b23d471b59ce"
+    },
+    "study/H133s/sentence/6500e605cd679f96dcd7@6500e605cd679f96dcd78d82cbec6a8fcd6e00dd4f9a8b5eb07aa59cbb289b0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "IE is rejected if an alternative",
+      "sha256": "2b8c4c1746c4e647ca9eaa7a41ae04cae31b5578084deaf85b303a72cfeae06e"
+    },
+    "study/H133s/sentence/677e346887706ffd118d@677e346887706ffd118d7cfc80fcd9caa4d11d65d67ae974d0fb88014d0e096f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Clinical criteria 2 major or 1",
+      "sha256": "645e83294b414d7397cb7a3ef517910cd757ff098165900fc2c4b23d471b59ce"
+    },
+    "study/H133s/sentence/31c5b857a0e3301187c0@31c5b857a0e3301187c0162d6a041afd7fe2248365cd92c81337ae7f2d8bd29f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "Absent extenuating circumstances patients with definite",
+      "sha256": "4faa463c606271a6554ed476f6cca4f27d414d8c1f5fac465a68ebb3a0ce12ec"
+    },
+    "study/H133s/sentence/f98ff763e465d1a8b1a6@f98ff763e465d1a8b1a693a099fe51ddf9b372cb9e0fa4fe067d51c50b20cb66": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Pending culture results empirical antimicrobial therapy",
+      "sha256": "bcd75fbae172290c7c74e91145c27be63e52da26651e1fbfc169213d38a971c1"
+    },
+    "study/H133s/sentence/4b54822ca0145ba8e947@4b54822ca0145ba8e9471840c448cefcc3696d21761ad80b9221ea7d856b1f9c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "In patients with suspected NVE PVE",
+      "sha256": "44a0dfa7dcf4dc9e55f0ba7828e2f489524d5863a9aaecce3ec0c77d9d42cbd4"
+    },
+    "study/H133s/sentence/14f8824a7348933eda70@14f8824a7348933eda70fc3565b17ad14354cc414cccde6a6dfd6f2d5f9190ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "If the cultures remain negative after",
+      "sha256": "519df41c8239d27f3186b96634dc9e07e3094d040572f624b569264cfd20219a"
+    },
+    "study/H133s/sentence/869d3399c8e12de2cadc@869d3399c8e12de2cadcf41dc0ec7bb5781c0272c61f5569b3ed701b5259dfbc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Patients with sepsis or deteriorating hemodynamics",
+      "sha256": "aa3808a382b124c0d38625675c966f3aa299a5bea21fbe6d1031848557cc05b6"
+    },
+    "study/H133s/sentence/8034c6194d6b0a133a35@8034c6194d6b0a133a355aac378fe8f034e30cac28fac9ed11106131c18ed520": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Pending culture results empirical antimicrobial therapy",
+      "sha256": "bcd75fbae172290c7c74e91145c27be63e52da26651e1fbfc169213d38a971c1"
+    },
+    "study/H133s/sentence/8a03c4e452bfb4cf954b@8a03c4e452bfb4cf954bdb1b3c2dcd694a112848d39f7ddbf43eb767cf2903b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "When tissue is limited molecular testing",
+      "sha256": "9eb8877a63cf7cfa6518b37d81c45399ac9d2450b9f11c9e823c7fdc4a970565"
+    },
+    "study/H133s/sentence/9b78cddf3a9c080cfb1d@9b78cddf3a9c080cfb1d40dd1a1f5897b4905764891acef6f7291ab84488f30c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "A sample of the vegetation should",
+      "sha256": "2e7b0dff5cc3ff1260e9a94843b3e34982cc1bb76380c4770b25124b7abf979c"
+    },
+    "study/H133s/sentence/832608d57b7ca6813564@832608d57b7ca6813564de1e797a082ff5902dea9726af30d7e801a4edea7b8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Molecular testing is a useful diagnostic",
+      "sha256": "2c08c473cd35db3e59a24b219dcd73897d264eb513ded150280cfb305a6c2af5"
+    },
+    "study/H133s/sentence/920d2542c598bc6323b2@920d2542c598bc6323b2e01938a8ce4865001d20ea47ab31b48bc56470d48911": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "A negative TEE when IE is",
+      "sha256": "4a9e8712cb541a9624c496547c424a7144bc4392fe4087b855420cc0cf65479d"
+    },
+    "study/H133s/sentence/9aef2d5eb3f32cee8685@9aef2d5eb3f32cee86852a9b689cb87b9d895931d415de22cd0920ab7bd8d5da": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Transthoracic echocardiography TTE is exceptionally specific",
+      "sha256": "4e294e4b342257872b97ea40a8f3cca5bdf7f2db20aa1c0dea659a70759b28d0"
+    },
+    "study/H133s/sentence/28dd7adad38bd39173b4@28dd7adad38bd39173b45a3ac91cf263aeea18f714c988ec26ca11647402f7f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "TTE fails to detect vegetations in",
+      "sha256": "c6e7fa43ddaeb0d1a0f6f32e3d38d3d646a13159289f691753226f8426e7e924"
+    },
+    "study/H133s/sentence/1e12c4f65d8915205fd5@1e12c4f65d8915205fd5403ce88509c4b83888cd4d3283fbae3f8b68964202bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "TTE fails to detect vegetations in",
+      "sha256": "c6e7fa43ddaeb0d1a0f6f32e3d38d3d646a13159289f691753226f8426e7e924",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1040",
+          "firstSix": "It is not optimal for evaluating",
+          "sha256": "7ff526bb8a16fec05d3c283f601eaaccc1b506f511065a3c30a9fb186709db08"
+        }
+      ]
+    },
+    "study/H133s/sentence/18c402252fbff8468152@18c402252fbff846815216baba48744e4c5240d15d6a6f39bf21ab45718ecd6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "TEE detects vegetations in 90 of",
+      "sha256": "a541e3957bb911de0d32d76d50fe4b99dfb6e50f7b08a40d8614095005a01110"
+    },
+    "study/H133s/sentence/cc2860b4324f121ff761@cc2860b4324f121ff7616a0eb0a932eb82e2445fb3e15bf031d09a02f3ac2419": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "TEE detects vegetations in 90 of",
+      "sha256": "a541e3957bb911de0d32d76d50fe4b99dfb6e50f7b08a40d8614095005a01110"
+    },
+    "study/H133s/sentence/2e4016c3fd5c5e0982b6@2e4016c3fd5c5e0982b62d1c5619b34fd6eced9e9052e242a6171e7af2816e80": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "A negative TEE when IE is",
+      "sha256": "4a9e8712cb541a9624c496547c424a7144bc4392fe4087b855420cc0cf65479d"
+    },
+    "study/H133s/sentence/d0fe1ade4c7f7597a921@d0fe1ade4c7f7597a921b7c338288dff3dcbfcbae275ace9717e19ea9442f83d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Electrocardiographic-gated multislice cardiac CT angiogram CTA",
+      "sha256": "38af9adcd2b246b8d33a9f83fdde841df79b3d57fe376256a782b564cbd0a6e6"
+    },
+    "study/H133s/sentence/6899447d8b48c801e0fb@6899447d8b48c801e0fb1c4c08f8d8420c7e16f339fc677d7985573f0fab55e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Electrocardiographic-gated multislice cardiac CT angiogram CTA",
+      "sha256": "38af9adcd2b246b8d33a9f83fdde841df79b3d57fe376256a782b564cbd0a6e6"
+    },
+    "study/H133s/sentence/139ca654d9bda719959f@139ca654d9bda719959f194a9881d693b73b5709ebef3297c6e06e397333fbef": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Further it can be used in",
+      "sha256": "2bc7dae2f4d9ddf818296de867ff9df91571ded33c9e97b50bcde0972c026210"
+    },
+    "study/H133s/sentence/7b8399d46ad54adeea73@7b8399d46ad54adeea7387ff3765eb637f5a774b91dd1e960c3a11ae564ff0ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "18F-Fluorodeoxyglucose positron emission tomography FDG-PET CT",
+      "sha256": "1dc9172d8c49fe7a96b8b6008f31dff7d837e359af3fe97caf5bcad8d7f61d3f"
+    },
+    "study/H133s/sentence/0021c27833e07f868123@0021c27833e07f86812309a7008b531f7a4682fd170536e37f766cd7a6512182": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "As a whole-body image findings may",
+      "sha256": "2c5faa88b511dfed4d1a0ff44b7c733ff9b4968a82a7818b71413354e20293ab"
+    },
+    "study/H133s/sentence/bab7cd29f61d112f4ab9@bab7cd29f61d112f4ab9b1ea7486f99d73f12d830b7dce5391ef422dc7e8756c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "However FDG-PET/CT is costly requires preprocedure",
+      "sha256": "61b266f2dcea7a3e8fd64df31313ad841d8abad923d77bb8ddd8cc91cc4180b0"
+    },
+    "study/H133s/sentence/8752408476aad7a05709@8752408476aad7a057099799dab773140ca64231a1f0fb989facf771e21dee62": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Contrast-enhanced whole-body tomography to detect silent",
+      "sha256": "aea171a7a72456285ea0103e0c507f1f758e62e32741c9b5ab5287683cdb6c70"
+    },
+    "study/H133s/sentence/a31b17f03b4cb82fadb7@a31b17f03b4cb82fadb7ac827a3cb64588674745e2a822046488ce3c04810d66": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Contrast-enhanced whole-body tomography to detect silent",
+      "sha256": "aea171a7a72456285ea0103e0c507f1f758e62e32741c9b5ab5287683cdb6c70"
+    },
+    "study/H133s/sentence/45793a51ebb1a38ff269@45793a51ebb1a38ff269760ab3b4d2ec20d9afa3d6a4f825500fbad0ad8386a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Among patients with one or more",
+      "sha256": "12284abd48ccdf2dbc2ce41922949c092ecab5bdb69dc07070736b223cdf57c0"
+    },
+    "study/H133s/sentence/f8ab12a98da838c0430f@f8ab12a98da838c0430f94aa5f3136234a451cec7e77b020ced08a9cfc2fb4f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "For example 12 17 of patients",
+      "sha256": "a3b7d5b72142f8d681bd1373c7afe1b694c5c4ab2da71874db933a9af8a8213a"
+    },
+    "study/H133s/sentence/978bbd531397083dc129@978bbd531397083dc129b9b39e03646505a2b80eaba01ad32f7d8720cd0e643e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Because S aureus bacteremia is associated",
+      "sha256": "4b4eb2e2ef2bf028aafc66c6e276b1f6347369731fd8be1ce675c95bf355d0b7"
+    },
+    "study/H133s/sentence/8b92eb26bc43be4e6d63@8b92eb26bc43be4e6d637c4cdf40d31c8ffc6e6b1ac2f2c2bc188e38f9ff1e4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Prediction scores suggest that with S",
+      "sha256": "da8eb3ec940832078cad3807a1d483681f48b7e5760af6609f726adec4184044",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1041",
+          "firstSix": "Thus when present these findings are",
+          "sha256": "89e87c7657d019143f50d65a019b25f7e35b52a5e19ff05fab28cc30621e948d"
+        }
+      ]
+    },
+    "study/H133s/sentence/babe048d9d21badd4f78@babe048d9d21badd4f78ef44dd76a047ae1a45305ff3dda1b91ba00a0d0ac25a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "TABLE 133-4 Features Guiding the Need",
+      "sha256": "fefd4acb5a29af0d4ff97d2c6879d3056d5d62be39f2ad15496b556b12a5482e"
+    },
+    "study/H133s/sentence/e9bcd301eeada16240c6@e9bcd301eeada16240c6ca2adba8e6e7d394bd3cd27ba986d784caf16612ba16": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "TABLE 133-4 Features Guiding the Need",
+      "sha256": "fefd4acb5a29af0d4ff97d2c6879d3056d5d62be39f2ad15496b556b12a5482e"
+    },
+    "study/H133s/sentence/730187a26aecbbcff29c@730187a26aecbbcff29c4a15200613d3db3ede8f3f3b2844508cc0d9837db36d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "For example 12 17 of patients",
+      "sha256": "a3b7d5b72142f8d681bd1373c7afe1b694c5c4ab2da71874db933a9af8a8213a"
+    },
+    "study/H133s/sentence/cb5df5e211c39f5d5cbc@cb5df5e211c39f5d5cbcddcd38b4f73f1672949acd1671bd84bd4941425f867e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "For example 12 17 of patients",
+      "sha256": "a3b7d5b72142f8d681bd1373c7afe1b694c5c4ab2da71874db933a9af8a8213a"
+    },
+    "study/H133s/sentence/6473c8880b58bb27793a@6473c8880b58bb27793a7bcdd9a75b8df74e41ee75167b6c73a53ce310f386e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "TABLE 133-4 Features Guiding the Need",
+      "sha256": "fefd4acb5a29af0d4ff97d2c6879d3056d5d62be39f2ad15496b556b12a5482e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1041",
+          "firstSix": "Among patients with either monomicrobial E",
+          "sha256": "e6e1b1f0e912602662567bb29f4b5935b70fedf61fa5f2c182ee9a78cfd5b242"
+        }
+      ]
+    },
+    "study/H133s/sentence/0257ba17434b01501a91@0257ba17434b01501a91e8d1d3124b7a2a0f10f55632815049ead6686e4281a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "TABLE 133-4 Features Guiding the Need",
+      "sha256": "fefd4acb5a29af0d4ff97d2c6879d3056d5d62be39f2ad15496b556b12a5482e"
+    },
+    "study/H133s/sentence/bad2966171254acd9a43@bad2966171254acd9a43f048594c2e94152aad87f4679a46e38bc172b62fbce3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "TABLE 133-4 Features Guiding the Need",
+      "sha256": "fefd4acb5a29af0d4ff97d2c6879d3056d5d62be39f2ad15496b556b12a5482e"
+    },
+    "study/H133s/sentence/8092c7aafd5cd9e29e35@8092c7aafd5cd9e29e353b59b4fd2fff8a038a5c7f5af8ab18d78508a082320b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "For these patients the estimated number",
+      "sha256": "6631b077d7f9fb20e804cfcadbdd184ae5365bc12ea891829612174a85cb6ae6"
+    },
+    "study/H133s/sentence/90d9cd0e04af66a0a03b@90d9cd0e04af66a0a03b37f5f166634b6d4060ece76700cb088cc6b8eec9c132": {
+      "source": "Harrison 22e",
+      "locator": "p. 1041",
+      "firstSix": "Recommended antibiotic dosing and duration of",
+      "sha256": "4d2fcf60c28b48259e341d47daf32031b2b1817b55db87e75049e9771675283d"
+    },
+    "study/H133s/sentence/ac5206294c667446d413@ac5206294c667446d413fcb7622120a1f929ce0b9bb8f12e143adc7bdf080f74": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "Nafcillin oxacillin or flucloxacillin 2 g",
+      "sha256": "74e727c0a57512ba6996be6e54b63fbffe60479e18298183b93587d39161f16e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1043",
+          "firstSix": "Rifampinf 300 mg PO q8h for",
+          "sha256": "c436c6eb35cd779f2c7be802caf603547614655967887e57de973ecd2e0c8203"
+        }
+      ]
+    },
+    "study/H133s/sentence/82af20fb6fe5505e2adf@82af20fb6fe5505e2adf038931895ab8a55cc1ac32de33fef524b244c8b3a1df": {
+      "source": "Harrison 22e",
+      "locator": "p. 1042",
+      "firstSix": "Staphylococci Management of S aureus bacteremia",
+      "sha256": "d5ab477872175eacbcff1c8785de4e81f39fc23e10c57e08c4ccdb78bd1d4ebc"
+    },
+    "study/H133s/sentence/96b6a2f123a8d7fcaa44@96b6a2f123a8d7fcaa445706f558e5743609145989cd18ddea1c27ff8126b18e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1042",
+      "firstSix": "Staphylococci Management of S aureus bacteremia",
+      "sha256": "d5ab477872175eacbcff1c8785de4e81f39fc23e10c57e08c4ccdb78bd1d4ebc"
+    },
+    "study/H133s/sentence/5569f6892b15ee586e85@5569f6892b15ee586e85f0973be702207aa9b1d483ebe2b050f86fa3055f0563": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Blood cultures should be repeated daily",
+      "sha256": "ecd227195282e69d138cb6cbc64f64fc4d840193de41d61938f59bf515095458"
+    },
+    "study/H133s/sentence/cc2d2942afde7fed9c84@cc2d2942afde7fed9c84acdef5d777e7d0400c4516a6499673eedab7c2b1424e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Blood cultures should be repeated daily",
+      "sha256": "ecd227195282e69d138cb6cbc64f64fc4d840193de41d61938f59bf515095458"
+    },
+    "study/H133s/sentence/5e0f26ec1ba8536ce215@5e0f26ec1ba8536ce2151e74629edf0ef1f494bdbbc71c262c7dd648d04e652b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Blood cultures become sterile after 2",
+      "sha256": "0dc289dc9d3a5e990df493c98da89dfe8199e7c55b48969995a20009d8153e42"
+    },
+    "study/H133s/sentence/b62b201191f0191bc526@b62b201191f0191bc526fb3e55a31bba646019e21a8d86033f15b15446f985a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "In MSSA IE β-lactam therapy results",
+      "sha256": "7be393d9bfff1e0dd63cf920c8f10dfcd4f373d3a9a7071631997e22702d3e6f"
+    },
+    "study/H133s/sentence/5aef26652ddb8ddf8407@5aef26652ddb8ddf840734d54f6f187ad2944f2ba63cbcc49959f748d4879ddf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "In MSSA IE β-lactam therapy results",
+      "sha256": "7be393d9bfff1e0dd63cf920c8f10dfcd4f373d3a9a7071631997e22702d3e6f"
+    },
+    "study/H133s/sentence/c7f77c8eea74e8243f90@c7f77c8eea74e8243f902c246e7c4775ebe04588bce69c485377e03b1b40952f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "When fever persists for 7 days",
+      "sha256": "5c6273ec03e729c7d459acee7b3a06eab97441904349add05ffc58a92b8cfddf"
+    },
+    "study/H133s/sentence/db9c76c8875c7b479ed9@db9c76c8875c7b479ed9b8e1ae4d7cdd7b5b395dd3940b9d5198a0212622eddf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Monitoring Antimicrobial Therapy Antibiotic-related adverse events",
+      "sha256": "e90949bdc141afab1817e6139f200963adc624d9e9327aa6950c7541dd3ab77e"
+    },
+    "study/H133s/sentence/b106e50dc6a79e80baec@b106e50dc6a79e80baec70ec975a7721b17c580eac7dcb3f57eeebc79e2efd11": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Of note vegetations become smaller with",
+      "sha256": "13d7b118cc82d04677beb86dab08ddb9d8567a95ce9dc4ba84c219a010a87b28"
+    },
+    "study/H133s/sentence/3a25f10e8c87865f8623@3a25f10e8c87865f8623891b8e015c231875c3187fad533c120140492a54e14e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Of note vegetations become smaller with",
+      "sha256": "13d7b118cc82d04677beb86dab08ddb9d8567a95ce9dc4ba84c219a010a87b28"
+    },
+    "study/H133s/sentence/6762812f11c9c82e7591@6762812f11c9c82e7591cd22c7d7f6a5b506f58d1c2abe5b8fd8398f157c7f71": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Outpatient Parenteral Antimicrobial Therapy Fully compliant",
+      "sha256": "5cb99bf08b2a2fcd9aa3e1ff6fdc74cdcb000d7693d4137d6100d6c054e5e1e2"
+    },
+    "study/H133s/sentence/612fbcde7865ff077de8@612fbcde7865ff077de8b9faf396079522c0e7e10b7116041f0f5ae3ef0339d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "A noninferiority multicenter randomized study found",
+      "sha256": "1a4a243898f9ac261aa36eb178ecba038750101a58fbdcae155f44740cba8f27",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "Four hundred clinically stable patients 20",
+          "sha256": "b9414ce02a1174cb5efba660c2dc651b8c6bf6864d692db7dddf95917b7022ed"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "IE was caused by streptococci 49",
+          "sha256": "d2fe8422c687a4006935f89db8253372e10f74f109f065e96fcc305aae41febb"
+        }
+      ]
+    },
+    "study/H133s/sentence/4eb609a2882f37c6e9c4@4eb609a2882f37c6e9c4f16dceeffcea7c9d5dcd81aab9dbcc3943b52657d811": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "IE was caused by streptococci 49",
+      "sha256": "d2fe8422c687a4006935f89db8253372e10f74f109f065e96fcc305aae41febb"
+    },
+    "study/H133s/sentence/c3b571733b872d726927@c3b571733b872d72692759f2c83f387a3735464fe1543adc95a535f3aedddfe2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Four hundred clinically stable patients 20",
+      "sha256": "b9414ce02a1174cb5efba660c2dc651b8c6bf6864d692db7dddf95917b7022ed"
+    },
+    "study/H133s/sentence/f535e3d90d649ad51db0@f535e3d90d649ad51db01ac057de753728f5c2b4aa1eccc237f0fdd53e5fe92d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Of note the median duration of",
+      "sha256": "4d6c1ce446089e40f233de977e6ad51f605743714c5e7fec24a66ceeeeceb7a7"
+    },
+    "study/H133s/sentence/74a1d9a54394fb428f03@74a1d9a54394fb428f03dfbd10bbe498cdbba3128873cd58f0d146a292081964": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "A noninferiority multicenter randomized study found",
+      "sha256": "1a4a243898f9ac261aa36eb178ecba038750101a58fbdcae155f44740cba8f27"
+    },
+    "study/H133s/sentence/f319c9d1d78e219ce0ff@f319c9d1d78e219ce0ff7e40d1fb0621e4943dba04a53fd2e2c6b2d8c72fde4b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "If oral therapy is considered in",
+      "sha256": "e58e37b14ccc9373ae4dd0d88575f652cba4b2da8744e7b26056508ced3669bd"
+    },
+    "study/H133s/sentence/edd8c1edc8d1b0bd6bf5@edd8c1edc8d1b0bd6bf5eb7fee73481cd50d316fd40dda453ef642440a3fb2d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Consideration can be given to using",
+      "sha256": "a58939877a699c77e8e7c09a5e3b82339a552dde841f9f06058af79e9d347d45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "Outpatient Parenteral Antimicrobial Therapy Fully compliant",
+          "sha256": "5cb99bf08b2a2fcd9aa3e1ff6fdc74cdcb000d7693d4137d6100d6c054e5e1e2"
+        }
+      ]
+    },
+    "study/H133s/sentence/b365c383eedcdfb2c60c@b365c383eedcdfb2c60c92bfb7c34eb8bd1b777cac7cc7913efc70b0f4f20b55": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Only limited data are available supporting",
+      "sha256": "8ff41023b45a42612371957659ac5cfe7dacc5061db1177d32b1c9ce7f802cb3"
+    },
+    "study/H133s/sentence/2c6827aebf198edf549d@2c6827aebf198edf549dc2e4bdb1b2d22d0c5fa5d9beefef9d2256fc5bfa070f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "However patients with IE may have",
+      "sha256": "14f804ccde79e806af753846abfaf37091e28f71470540f68f6ab92c4fcb068f"
+    },
+    "study/H133s/sentence/867237a790fe47ac1e17@867237a790fe47ac1e174088a879f6d5d4f51e93a27a10b76b008bbed93d5f2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Neither anticoagulant nor antiplatelet therapy reduces",
+      "sha256": "26c70a079577cb5eea7c52256ccfaa7111c03d1d918808d1ebc60ca321eec7cd"
+    },
+    "study/H133s/sentence/92155279ad1332f5aa9e@92155279ad1332f5aa9ea1675fa45067cf28bb7d4724e1a60ce143833250203d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Neither anticoagulant nor antiplatelet therapy reduces",
+      "sha256": "26c70a079577cb5eea7c52256ccfaa7111c03d1d918808d1ebc60ca321eec7cd"
+    },
+    "study/H133s/sentence/0d6e98fde3f846869cad@0d6e98fde3f846869cad16b8f496b753143a9129b19c4224e42283cccc5430ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "However patients with IE may have",
+      "sha256": "14f804ccde79e806af753846abfaf37091e28f71470540f68f6ab92c4fcb068f"
+    },
+    "study/H133s/sentence/4fe088469329aa09365c@58f515e9ce4eeef4daa9a6e9cd50ad1bf0934e739b1758f0875f50604644685b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "16abf324173393b50e07dbf4914f36f50ef681c6143ba9ce2bfd0df0178aef73"
+    },
+    "study/H133s/sentence/501e257c79cddde82607@501e257c79cddde82607367d108896a87573214f5f8ba3ff80160e339283b3b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Most experts use unfractionated or low-molecular-weight",
+      "sha256": "68fff76efdcbb9c4e984e2cc33bae5e553a0451cf461d0476160cb9081e2f562"
+    },
+    "study/H133s/sentence/7792450be2add4d3dabc@7792450be2add4d3dabc26199ab77c6eadd0cd480e232c2bbcb8d4ea9bcb3d65": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Thus in the absence of a",
+      "sha256": "16abf324173393b50e07dbf4914f36f50ef681c6143ba9ce2bfd0df0178aef73"
+    },
+    "study/H133s/sentence/604b8d0c4b1a549e49e7@604b8d0c4b1a549e49e737bee671ddad92569096a4b46649a49bbeb2d09f8360": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "therapy should be reversed at least",
+      "sha256": "09b14eede02412fdf0f7313e1d6e81f1f80b734933da00d4bfebdba62094580d"
+    },
+    "study/H133s/sentence/6c8c75fb1b336716b608@6c8c75fb1b336716b6085a7dfaf972953bbc0e447aa33746a059f135c3f77ec4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Between 25 and 40 of patients",
+      "sha256": "455fa5f3a770112b540321577e320ff5da98af3c980d95e1f11fa1a208a031ff"
+    },
+    "study/H133s/sentence/a518786892a77c192c5b@a518786892a77c192c5bbc880c0d40c3d3b6590028b41ee823a30b2f65d92b66": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Although study results vary surgery for",
+      "sha256": "907aeb6e61c45569894428fe712b80b4aefdf660c2d56110dd93fd0e71f0cc0b"
+    },
+    "study/H133s/sentence/6f437f76132609fc1953@6f437f76132609fc1953325bfa182e4fb636ed89ec7184a775d07d49601f196d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Although study results vary surgery for",
+      "sha256": "907aeb6e61c45569894428fe712b80b4aefdf660c2d56110dd93fd0e71f0cc0b"
+    },
+    "study/H133s/sentence/af54142a5f250a881482@af54142a5f250a881482205b232b59fbbdf63cf6c751e7851a1ef5b431fa6c99": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Among patients with TAVR-PVE 50 80",
+      "sha256": "42ad8694dc037bfc95d842d872e201e80866c62e4e1dc39105a7022d5f0d29fc"
+    },
+    "study/H133s/sentence/9df0cd358e72070924a5@9df0cd358e72070924a5e38c2f3067c1d7b41318422777aa9ea27f310df5f961": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Among patients with TAVR-PVE 50 80",
+      "sha256": "42ad8694dc037bfc95d842d872e201e80866c62e4e1dc39105a7022d5f0d29fc"
+    },
+    "study/H133s/sentence/3e8b5bcd55e2e230eb65@3e8b5bcd55e2e230eb65df5426d4d78259d197d70a8327711ebca9db3d57bc59": {
+      "source": "Harrison 22e",
+      "locator": "p. 1038",
+      "firstSix": "Aortic paravalvular infection may burrow into",
+      "sha256": "1ab93e1bafea5afcb6ef596a70d777af58d57580e053c912d9f80fee9ba00a03",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1047",
+          "firstSix": "It is suggested clinically by persistent",
+          "sha256": "fc7d8694ab0c564d3d39fcb7b11adede6814998de408ff724b2bbaa4a684f88a"
+        }
+      ]
+    },
+    "study/H133s/sentence/14158de38ca767eff2be@14158de38ca767eff2be4d582566dd2e0a1aa7857bd3904fe3b070e4957b72e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "It is suggested clinically by persistent",
+      "sha256": "fc7d8694ab0c564d3d39fcb7b11adede6814998de408ff724b2bbaa4a684f88a"
+    },
+    "study/H133s/sentence/a0832b7c607292be2c47@a0832b7c607292be2c4769cd105a2bd083e2d05f757119b233380002bdce5fd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Paravalvular Infection This complication which is",
+      "sha256": "75eb59db614eeb9787dadee2dfbb93a79aa67f5b6421da4eb9fcb522cbb3a6c3"
+    },
+    "study/H133s/sentence/3bcf0840ed9a6969c05c@3bcf0840ed9a6969c05c8ceac0cb4ed230e737b09b5a5a9338353e6a34d65755": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "TEE with color Doppler is the",
+      "sha256": "86f0669126f2c5f64bb1ebec4c1e654f276e9f2d86e7407bfc0bdb7da75b2079"
+    },
+    "study/H133s/sentence/33d24a2860c3e6efda35@33d24a2860c3e6efda3565e0c9365a246cf633b72ebafb93c9c97a0070859500": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Isolated tricuspid-valve S aureus IE even",
+      "sha256": "e08639418e7a53f4cf03a0a8cac7222d3a0d9ebb81c07a168ba5904be0be1cac"
+    },
+    "study/H133s/sentence/b3bcae4698bafb874eee@b3bcae4698bafb874eeed4d6555508413a3c66067738ccdc927cc7354f31e0c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "In a nonobtunded patient with an",
+      "sha256": "244f18358963edba3064b33eea256d12dd65048617d72d79cd1d56e437006819"
+    },
+    "study/H133s/sentence/658f42828362fcf5d467@658f42828362fcf5d467f53ea77c4a868ca4131e972b93c7abff4d070d265567": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "In a nonobtunded patient with an",
+      "sha256": "244f18358963edba3064b33eea256d12dd65048617d72d79cd1d56e437006819"
+    },
+    "study/H133s/sentence/454cf8f6f36d767319c0@454cf8f6f36d767319c089720732e7ac3809c893950e7712e109a7f4d3523406": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "In patients with intracranial hemorrhage and",
+      "sha256": "52a9b23ab797305975bebf06478237e8e858f8d55ed479aa0358952cdf65f041"
+    },
+    "study/H133s/sentence/078f94a52e555bafa594@078f94a52e555bafa594e46ba2f896632d943c7347114513ad4324b888e53a23": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Nonurgent cardiac surgery should be delayed",
+      "sha256": "dfe333448132d46ea5e8333406afb14c36ee88434260a388cdf08017a18ab631"
+    },
+    "study/H133s/sentence/32008bc84ced16f4fc05@32008bc84ced16f4fc05464d483b6d9bf87fc011e20577e2a78c03e745a9035e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "A ruptured mycotic aneurysm should be",
+      "sha256": "1de82f238f2268ac186a6ea1a80ef193a3a5d966a69d862660f4d53609efacc5"
+    },
+    "study/H133s/sentence/0c290e7e90d2939b1d5f@0c290e7e90d2939b1d5f2b8330970c6f8d822b7f673a6ed56e04a04d44e8525d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Thus in uncomplicated NVE caused by",
+      "sha256": "29b91df78cc62ba3762e0defe7f79e8245feef05020c833e5c180c57be82c866"
+    },
+    "study/H133s/sentence/99ff76e4652f9c885712@99ff76e4652f9c8857128c8670b532034f6b70305a83ea79254c8ecdab99775d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Antibiotic Therapy after Cardiac Surgery Organisms",
+      "sha256": "6e9d633483e464c94737b29d75073afd35b393c3dbd2d9032188244ef0deb1f3"
+    },
+    "study/H133s/sentence/906b359d48f572ede64a@906b359d48f572ede64adee56b41f5e51a7fe259a0d4a732b0e35fdd57584b79": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Detection of organisms or their DNA",
+      "sha256": "dbad51a25c329014507a18e3adbbd8eb86a929be49000a7d5459714856b24d64"
+    },
+    "study/H133s/sentence/48893192f76fd00b0378@48893192f76fd00b03782035a206109ddd642dc8b0554873cd2955ff82faef5d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Thus in uncomplicated NVE caused by",
+      "sha256": "29b91df78cc62ba3762e0defe7f79e8245feef05020c833e5c180c57be82c866"
+    },
+    "study/H133s/sentence/0647f6a6fbbcd22d5fad@0647f6a6fbbcd22d5fadbb08d09ca97ae2ab0c7c658fc9a00c8d22d29cf8797d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "For IE complicated by perivalvular abscess",
+      "sha256": "2906b4cac61ae9d1b994b7a058221017e2f73e0416929a8f2245826441aeff28"
+    },
+    "study/H133s/sentence/7e170f9a70359d3e1efc@7e170f9a70359d3e1efc0b0f05e2a5a91e8ad5243b678507de2d0dc22fc42ba6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "CIED-IE Removal of all hardware is",
+      "sha256": "252daabe6baa0aaf680c3d20ac7f038d95d18fe86257a056e35fd3b1ed54b673"
+    },
+    "study/H133s/sentence/e39481ad1366166dd981@e39481ad1366166dd981cdd19bfef34838e0edb38afab25220ff7f7ce1bd9e3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "CIED-IE Removal of all hardware is",
+      "sha256": "252daabe6baa0aaf680c3d20ac7f038d95d18fe86257a056e35fd3b1ed54b673",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1047",
+          "firstSix": "Percutaneous lead extraction is preferred if",
+          "sha256": "0e4d48cd5130378b337ebf17f428845ded81fc713ececf206a2845085d5363d5"
+        }
+      ]
+    },
+    "study/H133s/sentence/ad804e956bad1aefbf15@ad804e956bad1aefbf15f913e211e050ddfd0ef9e011c77bb50971bfac0a9985": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Removal of the infected CIED during",
+      "sha256": "15c7a441b26701d19a9329088ebbc2b008c70c630d5aa6f58cd5316697049387"
+    },
+    "study/H133s/sentence/8e9184b2b9f9ba0bcdb1@8e9184b2b9f9ba0bcdb19fcdcd687f74854ddd089755f50033a1fa01475297ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "The antimicrobial selected is based on",
+      "sha256": "bbf3065f5ae8026b3216878799e917b8d1920bdbf0f4937b47dfb6b475567b6b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "A 4 to 6-week course of",
+          "sha256": "4ec4c0ff5b4f7f4dfc9f9cc9831421a3404334aca0e8aafbbf48d5a88cf148c2"
+        }
+      ]
+    },
+    "study/H133s/sentence/94187293b598dca22f32@94187293b598dca22f3235101ca7630b5c9a9d27b2e7f3fc5c62328ffd8ae48e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Generator pocket infection without bacteremia is",
+      "sha256": "e088294bfedb00276833a1a445e06ba962582eb6d42b28c5c13571fae3ff6304"
+    },
+    "study/H133s/sentence/304801c9725222b11ce3@304801c9725222b11ce37dd510bc8fbd644a4f29b6fa4b00d0acfde68ceea26d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "The CIED if needed can be",
+      "sha256": "4586e14fda802e1415dbb6f0e192c9269c95d5f5f2c60590f5edce8360e4da83"
+    },
+    "study/H133s/sentence/6f772fd05f8ca745ddd5@6f772fd05f8ca745ddd508caa0e69e8c1c58292682a56ec296d77a9a781cb7ae": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Extracardiac Complications Splenic abscess develops in",
+      "sha256": "956d4e28ae97818b50947810ebd903bc1f837992a283c64034c22772a6db8fb9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1047",
+          "firstSix": "Mycotic aneurysms occur in 2 15",
+          "sha256": "4750c92e4778e89c4a39d27201c686857ff46f64792a9556675f858a107191f5"
+        }
+      ]
+    },
+    "study/H133s/sentence/228eaf71a6577b994cf1@228eaf71a6577b994cf15c687d6d6298ec9dab4787edbacf1a7004e3c120e0eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Extracardiac Complications Splenic abscess develops in",
+      "sha256": "956d4e28ae97818b50947810ebd903bc1f837992a283c64034c22772a6db8fb9"
+    },
+    "study/H133s/sentence/0a624b3dfeef79af58f2@0a624b3dfeef79af58f218b752fe0d706b17efedb70f0d192baf172bee3e894c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Effective therapy requires either image-guided percutaneous",
+      "sha256": "12d6f8354223edca1454570b8c05200876d1e7ef3b79f1baaa852861bac80966"
+    },
+    "study/H133s/sentence/fc0c025176c9b310c17b@fc0c025176c9b310c17b3ae59d40b5cba628dda39465b9db1ee79b687baccb18": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Mycotic aneurysms occur in 2 15",
+      "sha256": "4750c92e4778e89c4a39d27201c686857ff46f64792a9556675f858a107191f5"
+    },
+    "study/H133s/sentence/cda63579840539d13664@cda63579840539d1366401772b22736dc1d2b2b32fcaeb97b7c6b315f00c0ec4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Mycotic aneurysms occur in 2 15",
+      "sha256": "4750c92e4778e89c4a39d27201c686857ff46f64792a9556675f858a107191f5"
+    },
+    "study/H133s/sentence/816793a15a0c767a413d@816793a15a0c767a413dee8b368f0247d0d38a8c38a83a70b596990a04b75a98": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Cerebral aneurysms should be monitored by",
+      "sha256": "c7c7fd11647326ae7b97c6d2081bf5d51a1602bb6daed4dfa9e781e303f80df5"
+    },
+    "study/H133s/sentence/82db6fb0674c0d817d35@82db6fb0674c0d817d35561b88eaaf1dd17c88c16292573f955aef1e350ac8dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Some will resolve with effective antimicrobial",
+      "sha256": "00d67a0ad25a3b36ba011327097c13186a6e513aacd05cbb73072f6b66ef1a06"
+    },
+    "study/H133s/sentence/ee56ac975de43f7194f7@ee56ac975de43f7194f71387dbbfdef861332608d2b9e17d40307ac5f33cf080": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Extracerebral aneurysms present as local pain",
+      "sha256": "27e61ed99ce6a8abb95f4589f7c96db7d66afb4ae28798b36f14f6c2f9fe4f9d"
+    },
+    "study/H133s/sentence/d51f77258d37b89ac220@d51f77258d37b89ac220a06d137efe2815fec21cc0983640c9c79c44c0ac4a72": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Additionally OUD must be recognized as",
+      "sha256": "e2c1e08322f7e8c93268e34b60918341cf95969e0ffaed126f437edfab518948"
+    },
+    "study/H133s/sentence/1acb4b6a30477e51ba96@1acb4b6a30477e51ba964548179c3632fba8ae75c0c599bf52ed8cf05d8f9c21": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Addressing OUD significantly increases completion of",
+      "sha256": "790f018a3fd9997a45900a9c8676ac836e77786f8a81cf3b373cca67bdabe083"
+    },
+    "study/H133s/sentence/daf3b3f5d2894b79306d@daf3b3f5d2894b79306d77c617498fc81dac141b3fae7b9b476fa118736ff924": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "The outcome for a given patient",
+      "sha256": "1bd4646cee00458ca3e368cf15423a3fd1a0e17a19fe98819ef75214dd0b61a8"
+    },
+    "study/H133s/sentence/9a1c0d9d27f7e3061b16@9a1c0d9d27f7e3061b165847e2ba9f48611cf1b86ebdae1ed8ddc6158cbfc32e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In developed countries overall survival rates",
+      "sha256": "b24af614617aa1454522f89f9c1477e1c28fc242d99b26d8cc336da2bcf5a4cb"
+    },
+    "study/H133s/sentence/73d24115f547123805f4@73d24115f547123805f41c35549e68932fd01e3deccbc8aea4ff12e4be3da7d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1047",
+      "firstSix": "Adverse outcomes are associated with older",
+      "sha256": "254dcf60df32f77822f6bcfc0c1ea01d1a6124c1e2de89f4cd1432a4b52a23ed",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1048",
+          "firstSix": "The outcome for a given patient",
+          "sha256": "1bd4646cee00458ca3e368cf15423a3fd1a0e17a19fe98819ef75214dd0b61a8"
+        }
+      ]
+    },
+    "study/H133s/sentence/7da57723a2f4d6a9681c@7da57723a2f4d6a9681cab27d4d6218b9d92c5570ab0362b56814fbba0d1e032": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Crude survival rates after successful treatment",
+      "sha256": "3245ffd965ee6de16521c9928ba4a6fd3493b6eda16a2e4569b5a57b3f50e27b"
+    },
+    "study/H133s/sentence/3818a7a02372c2a1b17d@3818a7a02372c2a1b17d5020704bad21ff302e4bb9f447b342c3cf7b74fa6e73": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "About 85 90 of patients with",
+      "sha256": "98fdfee596667b492593352eb3e92c4d8a388f949c6873358eaee8b0d6ed8974"
+    },
+    "study/H133s/sentence/f0aaf247d9ea3f392c83@f0aaf247d9ea3f392c838cd39579c101c964ac9aea6e8193fa17b5427f80cf05": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "For S aureus NVE in patients",
+      "sha256": "a0a360f7040be62e14e5c2f7999462201e976bf5381aa84150fe39663c6dd271"
+    },
+    "study/H133s/sentence/a643e30d38376e2b81a3@a643e30d38376e2b81a359e7b0202f2c7b87be0a3c2590ea9507109987a9f9cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "PVE beginning within 2 months after",
+      "sha256": "59bcb9d205c7ac4504465fcfafb4c7e1642b9d08b08ca1d1524593888ec6f2ef"
+    },
+    "study/H133s/sentence/bf9d516c6ce987c26426@bf9d516c6ce987c26426e151998c640ccd5d34dd092608fc5eba9e3a4d00c31f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In the elderly population with TAVR-PVE",
+      "sha256": "664cb7fef9e057bded8409dfb10f565a928ae86a85306c7439ee95ae3e71166c"
+    },
+    "study/H133s/sentence/f2b715f37c498d99c419@f2b715f37c498d99c4190f2f7523aca1381a83ecbc02a15a45d0d1fe15822ea0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In the elderly population with TAVR-PVE",
+      "sha256": "664cb7fef9e057bded8409dfb10f565a928ae86a85306c7439ee95ae3e71166c"
+    },
+    "study/H133s/sentence/05d6d8d149722acfd119@05d6d8d149722acfd119810bcc97e35a0b254013fb6ba6076d3a465a3df892b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/b3d109f571ca6269a9dd@b3d109f571ca6269a9dde4ffae818c369e48485329c11291b96a561f3b89d334": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1048",
+          "firstSix": "In at-risk patients maintaining good dental",
+          "sha256": "35e71ffffaa0a30505904d7449f99fcb50ca4f803d22f1e7ed4539e0b7b51343"
+        }
+      ]
+    },
+    "study/H133s/sentence/f218c7d876bffa96c44b@f218c7d876bffa96c44be09a62a40aec462b5fa679773b31c7b2c4e7976478fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In at-risk patients maintaining good dental",
+      "sha256": "35e71ffffaa0a30505904d7449f99fcb50ca4f803d22f1e7ed4539e0b7b51343"
+    },
+    "study/H133s/sentence/5e2ec5a389164a909104@5e2ec5a389164a90910443d7238566af50192539b470ad7193bdf26213fc70c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In at-risk patients maintaining good dental",
+      "sha256": "35e71ffffaa0a30505904d7449f99fcb50ca4f803d22f1e7ed4539e0b7b51343"
+    },
+    "study/H133s/sentence/cb87c2da8aaeebbc3ffe@cb87c2da8aaeebbc3ffe2be0a35f5f8d96149ef5bb2d74e7bd498bb486673131": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/177928b2727bfd58dedc@177928b2727bfd58dedc42bfd64ecc0a4cef53956e36914715445a1e25bd5d0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/7603042055250c404b52@7603042055250c404b522f75f8ecc6b6ac1e154759d8bbb4888813956c90808f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/6690d2f9d73467d6407e@6690d2f9d73467d6407e8cdb7482ee880b5ab96de7c0081c52747f71251d0e75": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/fd8fbbaa43eecc10afe9@fd8fbbaa43eecc10afe9c463095ac032a2317c2106f415438e5eadb51224087b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/e9578e1a69276fd59bc0@e9578e1a69276fd59bc0f940e5b97b2fee7d37e5d3b832a7b8a1d60038b8f0be": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "study/H133s/sentence/47b632ba7e676cd943ed@47b632ba7e676cd943ed17dfc780ce19969890d3eba14949f0d8c24e45ac7f80": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
     }
   },
   "corrections": {
@@ -458945,8 +460279,8 @@
       "change": "fd092ef73f2a50fb81a48d18ab350e35d5e2a92ec5afef7b4aac6edb7a49ac9d"
     },
     "study/H133s": {
-      "issue": "Audit-B-metric",
-      "change": "e63fb290248a6bd5435fc83fd5febaeaa6589b0fa935be1f8372b05243b4e4d5"
+      "issue": "U2-H133s",
+      "change": "f1ff42287236b434fdd97cbda64a958e42ccda86d44edb80d64d70d33ece02e7"
     },
     "study/H136s": {
       "issue": "r2-pg5#78/79/80",
