@@ -390,7 +390,7 @@ async function restoreChapterHighlights(stale){
 
 // A teaching cue selects a line within one reading mode. It never searches
 // another chapter, an exam list, or text belonging to a different tab.
-function teachingMatch(record){
+function teachingMatch(record,id){
   if(!record||record[0]!==host.copy.dataset.chapterId)return null;
   const [,mode,cue]=record;
   const root=mode.startsWith('ima-harrison-')?host.copy.querySelector('#law-card-'+CSS.escape(mode)):host.copy;
@@ -411,6 +411,19 @@ function teachingMatch(record){
       for(let d=block.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
       HazzardStudyPage.reveal(block);
       if(block.getClientRects().length)return {hit,block};
+    }
+  }
+  // A revised paper can replace the wording while retaining the question
+  // link directly above its answer. Never land on the question count.
+  if(record[0]==='articles'){
+    for(const link of root.querySelectorAll('.study-question-row a[href]')){
+      if(new URLSearchParams(link.search).get('q')!==id)continue;
+      const block=link.closest('.study-question-row').nextElementSibling;
+      if(!block?.matches('p:not(.study-question-row,.section-sources)'))continue;
+      const map=blockTextMap(block);
+      const first=map.text.match(/^.+?[.!?](?:\s|$)/)?.[0]||map.text;
+      const hit=mappedRange(map,0,first.trimEnd().length);
+      if(hit&&block.getClientRects().length)return {hit,block};
     }
   }
   return null;
@@ -1061,7 +1074,7 @@ const examFolds='.read-inline-question,.read-exam-key-reveal,.read-exam-source';
 function markDefaultDisclosures(root=host.copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
-    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.matches('.chapter-sources,.chapter-misprints,[data-reading-extra=hams],.reading-guide,.study-self-check,'+examFolds));
+    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.matches('.chapter-sources,.chapter-misprints,.law-source-index,[data-reading-extra=hams],.reading-guide,.study-self-check,'+examFolds));
     if(d.open)d.dataset.defaultOpen='1';
     else delete d.dataset.defaultOpen;
   }
@@ -1453,7 +1466,7 @@ async function landAtSource(url,state,back,snap,reload){
     const linkId=studyQ||url.searchParams.get('citationQ');
     const record=linkId?(await HazzardEvidence.teachingTargets())[linkId]?.[h]:null;
     if(location.href!==url.href)return;
-    const exact=teachingMatch(record);
+    const exact=teachingMatch(record,linkId);
     const t=exact?.block||(h==='study-target'||studyQ||studyP?HazzardStudyPage.findStudyTarget(host.copy,studyQ,studyP)
       :HazzardChapterContent.passageTarget(host.copy,h,card));
     if(t){

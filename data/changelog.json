@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1036",
+      "date": "2026-12-26",
+      "changes": [
+        "After a past paper question, the study link takes you to the sentence or table row that explains the choice.",
+        "New highlights on iPhone show up as soon as you lift your finger.",
+        "Harrison review questions now flag seven places where the printed explanation can mislead. Two questions accept both supported answers."
+      ]
+    },
+    {
       "version": "v1035",
       "date": "2026-12-26",
       "changes": [
