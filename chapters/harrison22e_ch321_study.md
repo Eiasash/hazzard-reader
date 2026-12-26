@@ -2,17 +2,21 @@
 
 # Acute Kidney Injury
 
-In older adults, **age-related loss of renal functional reserve and arteriolar hyalinosis** strip away the kidney's buffer against hypotension and nephrotoxins, while low muscle mass lowers baseline serum creatinine (SCr) so that a doubling from 0.4 to 0.8 mg/dL already constitutes **Stage 2 AKI** even within normal laboratory limits (pp. 2372–2374).
+**Creatinine rose from 0.4 to 0.8 mg/dL in 24 hours. That is stage 2 acute kidney injury (AKI).** The value doubled even though it still looks normal. Check the patient’s baseline, especially when low muscle mass keeps serum creatinine low.
+
+Older kidneys have less functional reserve. Arteriolar hyalinosis limits their response to a fall in blood pressure, and nephrotoxic drugs can further reduce filtration.
 
 ## Definition, KDIGO staging, and geriatric vulnerability
 
-**Acute kidney injury (AKI)** is a clinical—not structural—diagnosis defined by an acute decline in filtration and excretory function over days to weeks (generally within **7 days**), with or without parenchymal injury (p. 2372). AKI complicates **5–7%** of acute-care hospital admissions and up to **30%** of ICU admissions, where morbidity exceeds **50%** (p. 2372).
+AKI is a clinical diagnosis. Filtration and excretion decline over days to weeks, usually within **7 days**. Structural injury can be absent.
 
-Per **KDIGO criteria**, AKI is diagnosed by any one of the following (pp. 2372, 2378):
+AKI complicates **5% to 7% of acute hospital admissions** and up to **30% of ICU admissions**. In many ICU studies, morbidity among patients with AKI exceeds **50%**.
 
-- Increase in SCr **≥0.3 mg/dL (≥26.5 μmol/L)** within **48 h**
-- Increase in SCr **≥1.5× baseline** known or presumed within **7 days**
-- Urine output **<0.5 mL/kg per h** for **>6 h**
+**Any one of these KDIGO criteria establishes AKI.**
+
+- Serum creatinine rises by **at least 0.3 mg/dL** (26.5 μmol/L) within **48 hours**.
+- Creatinine reaches **at least 1.5 times baseline**. The rise is known or presumed to have occurred within **7 days**.
+- Urine output stays **below 0.5 mL/kg per hour for 6 hours**.
 
 **KDIGO stages of acute kidney injury**
 
@@ -24,17 +28,20 @@ Per **KDIGO criteria**, AKI is diagnosed by any one of the following (pp. 2372, 
 
 <p data-content-block="how-to-read"><strong>How to read the KDIGO stages of acute kidney injury</strong></p>
 
-- **What it is for:** Kidney Disease: Improving Global Outcomes (KDIGO) stages of acute kidney injury (AKI) by the rise in serum creatinine or the fall in urine output, whichever gives the higher stage.
-- **The stages:** stage 1: creatinine 1.5–1.9 times baseline or a rise of 0.3 mg/dL (26.5 µmol/L) or more, or urine under 0.5 mL/kg per hour for 6–12 hours; stage 2: 2.0–2.9 times baseline, or urine under 0.5 mL/kg per hour for 12 hours or more; stage 3: 3 times baseline, creatinine 4.0 mg/dL (353.6 µmol/L) or more, or start of kidney replacement therapy, or urine under 0.3 mL/kg per hour for 24 hours or more or anuria for 12 hours or more.
-- **What it means:** a higher stage carries higher risk; AKI evolves over up to 7 days, dysfunction lasting 7 days to 3 months is acute kidney disease, and 3 months or more is chronic kidney disease.
-- **Exam trap:** in a sarcopenic older adult creatinine can double while still inside the laboratory reference range, which is already stage 2: compare with the person's baseline, not the normal range.
-- **Memory hook:** KDIGO goes "**1.5, 2, 3** times" for stages **1, 2, 3**; urine "**6, 12, 24** hours" climbs with them.
+- **Which stage?** Kidney Disease: Improving Global Outcomes (KDIGO) uses both serum creatinine and urine output. If they give different stages, take the higher one.
+- **Read across the row.** Either the creatinine change or the duration of low urine output is enough. Starting kidney replacement therapy puts the patient in stage 3.
+- **Risk:** the higher the stage, the higher the risk of complications. Check how long the decline has lasted before calling it chronic.
+- **Exam trap:** in sarcopenia, creatinine can double and still look normal. A doubling within a week already meets stage 2.
+- **Memory hook:** creatinine reaches **1.5, 2 or 3 times baseline**. The corresponding urine output windows begin at **6, 12 and 24 hours**. In stage 3, the flow cutoff also falls, and 12 hours of anuria is enough.
 
 <p data-content-block="how-to-read"><strong>How to distinguish AKI, acute kidney disease, and CKD</strong></p>
 
-- **Timeline cutoffs:** **AKI** evolves over ≤7 days; persistent dysfunction lasting **>7 days to <3 months** is termed **acute kidney disease**; **CKD** requires eGFR **<60 mL/min per 1.73 m²** or albumin-to-creatinine ratio (ACR) **>30 mg/g** for **≥3 months** (p. 2378).
-- **Unknown baseline:** Small, shrunken kidneys with cortical thinning on ultrasound, normocytic anemia without bleeding, or secondary hyperparathyroidism (hyperphosphatemia, hypocalcemia) point toward CKD—but **no single test excludes AKI superimposed on CKD**, which is confirmed by serially rising SCr (p. 2378).
-- **Community vs hospital settings:** Community-acquired AKI usually stems from volume depletion, heart failure, medications, obstruction, or malignancy; hospital-acquired AKI most often follows sepsis, major surgery, critical illness (heart/liver failure), and nephrotoxins (p. 2373).
+- **Follow the time course.** AKI develops within 7 days. Persistent dysfunction beyond 7 days but short of 3 months is called acute kidney disease.
+- **When is it chronic?** Look for an eGFR below 60 mL/min per 1.73 m² or a urine albumin-to-creatinine ratio (ACR) above 30 mg/g for at least 3 months.
+- **No previous creatinine?** Small kidneys with thin cortices suggest CKD. So do normocytic anemia without bleeding and secondary hyperparathyroidism with high phosphate and low calcium.
+- **CKD does not exclude new AKI.** Repeat the creatinine. A substantial continued rise confirms an acute component.
+- **From home:** look for volume depletion, heart failure, adverse drug effects, urinary obstruction or malignancy.
+- **In hospital:** consider sepsis, major surgery, critical heart or liver failure and nephrotoxic drugs.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not wait for SCr to cross the upper laboratory reference limit—a rise from <strong>0.4 to 0.8 mg/dL</strong> in 24 h in a sarcopenic older patient is a 0.4 mg/dL jump and a 2× baseline doubling (Stage 2 AKI). Conversely, an isolated BUN rise, isolated albuminuria, or urine output ≥0.5 mL/kg per h (e.g., 400 mL over 6 h in a 70-kg patient = 0.95 mL/kg per h) does <strong>not</strong> meet KDIGO AKI criteria (p. 2372).</p></div>
 
@@ -43,40 +50,80 @@ Per **KDIGO criteria**, AKI is diagnosed by any one of the following (pp. 2372, 
 
 ## Prerenal azotemia, autoregulation, and postrenal obstruction
 
-**Prerenal azotemia**—the most common form of AKI—reflects inadequate renal plasma flow and intraglomerular hydrostatic pressure without structural parenchymal injury, reversing rapidly once hemodynamics are restored (p. 2373; Fig. 321-1). Prolonged hypoperfusion progresses along a continuum to ischemic acute tubular necrosis (ATN) (pp. 2373, 2376).
+**Prerenal azotemia is the most common cause of AKI.** Renal plasma flow and glomerular pressure fall too low to sustain filtration. Initially the renal tissue is intact, so restoring perfusion can reverse the fall in GFR rapidly. If hypoperfusion persists, ischemia can progress to **acute tubular necrosis (ATN)**.
 
-- **Autoregulation and geriatric risk (pp. 2373–2374; Fig. 321-2):** Under falling perfusion pressure, GFR is preserved by **afferent arteriolar vasodilation** (myogenic reflex, tubuloglomerular feedback via nitric oxide, and vasodilatory prostaglandins PGE₂/prostacyclin) plus **efferent arteriolar vasoconstriction** (angiotensin II). Even in healthy adults, autoregulation usually fails at **systolic BP <80 mmHg** (p. 2374). Older age, atherosclerosis, and chronic hypertension cause arteriolar hyalinosis and myointimal hyperplasia that blunt afferent dilation, while CKD already exhausts afferent vasodilatory reserve (p. 2374).
-- **Drug interference with autoregulation (pp. 2373–2374; Fig. 321-2):** **NSAIDs** block vasodilatory prostaglandins and raise afferent resistance (avoid in older adults with CKD/AKI risk). **ACE inhibitors and ARBs** block angiotensin II–mediated efferent constriction, precipitating steep GFR drops in **bilateral renal artery stenosis** or unilateral stenosis of a solitary functioning kidney; **combining NSAIDs with ACE-I/ARBs** poses an especially high prerenal AKI risk (p. 2374). By contrast, **SGLT-2 inhibitors** do not appear to increase AKI risk and may be protective (p. 2373).
-- **Hepatorenal syndrome (pp. 2374–2375, 2383):** Advanced cirrhosis causes marked splanchnic arterial vasodilation and effective hypovolemia despite total-body overload; AKI is frequently triggered by volume depletion or spontaneous bacterial peritonitis (SBP). It is a diagnosis of exclusion: **type 1** persists despite volume administration and stopping diuretics (poor prognosis), whereas **type 2** features mainly refractory ascites (p. 2375).
-- **Postrenal obstruction (pp. 2378, 2380–2381; Fig. 321-5):** Acute retrograde hydrostatic pressure triggers transient hyperemia followed by angiotensin II/thromboxane A₂–mediated vasoconstriction. In patients with two healthy kidneys, moderate-to-severe AKI requires **bilateral ureteral obstruction** (e.g., pelvic/cervical or retroperitoneal malignancy, retroperitoneal fibrosis, stones, clots) or **bladder outlet obstruction** (BPH, prostate cancer, neurogenic bladder, anticholinergics, obstructed Foley catheter), whereas unilateral obstruction causes AKI only with a solitary kidney, significant CKD, or rare reflex contralateral vasospasm (p. 2378).
+**How does the kidney maintain filtration as blood pressure falls?**
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Normal urine output does not exclude partial postrenal obstruction</strong>, because GFR is two orders of magnitude higher than urine flow rate (p. 2378). Also beware multifactorial hits in frail older patients—dehydration, bilateral renal artery stenosis, NSAIDs, and nephrotoxic antibiotics frequently act together to precipitate AKI (pp. 2374, 2377).</p></div>
+- The **afferent arteriole dilates** to let more blood in. The myogenic reflex and the vasodilator prostaglandins PGE₂ and prostacyclin help it dilate. Tubuloglomerular feedback also promotes dilation through nitric oxide.
+- Angiotensin II **constricts the efferent arteriole** to maintain pressure within the glomerulus.
+- Even in healthy adults, autoregulation usually fails below a **systolic pressure of 80 mm Hg**. In older patients, atherosclerosis and longstanding hypertension can impair afferent dilation through hyalinosis and myointimal hyperplasia. In CKD the afferent arteriole may already be fully dilated.
+
+**Which drugs interfere?**
+
+- **NSAIDs** block vasodilatory prostaglandins and raise afferent resistance. Avoid them in older adults with CKD or a high risk of AKI.
+- **ACE inhibitors and ARBs** reduce efferent constriction. GFR can fall sharply with bilateral renal artery stenosis or stenosis in a solitary functioning kidney.
+- Combining an NSAID with an ACE inhibitor or ARB poses a particularly high risk of prerenal AKI.
+- **SGLT2 inhibitors** do not appear to increase AKI risk and may be protective.
+
+**Hepatorenal syndrome.** In advanced cirrhosis, splanchnic arteries dilate. Effective circulating volume can fall despite total body fluid overload. Look for volume depletion or spontaneous bacterial peritonitis as a trigger, and exclude other causes of AKI.
+
+Harrison describes two patterns. In **type 1**, AKI persists despite volume replacement and withdrawal of diuretics, and prognosis is poor. **Type 2** presents mainly with refractory ascites.
+
+**Who can develop postrenal AKI?** With two healthy kidneys, moderate or severe AKI generally requires obstruction on both sides or at the bladder outlet.
+
+- **Bladder outlet:** check for a blocked Foley catheter, benign prostatic hyperplasia, prostate cancer, neurogenic bladder and anticholinergic drugs.
+- **Both ureters:** consider stones, clots, pelvic or retroperitoneal malignancy, including cervical cancer, and retroperitoneal fibrosis.
+- **One ureter:** unilateral obstruction causes AKI only with a solitary functioning kidney, substantial CKD or, rarely, reflex vasospasm in the other kidney.
+
+Obstruction raises pressure upstream and reduces filtration. Afferent dilation briefly increases renal blood flow. Angiotensin II and thromboxane A₂ then promote vasoconstriction.
+
+<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Normal urine output does not exclude partial obstruction.</strong> The kidneys normally filter about a hundred times as much fluid as they excrete. Flow can look adequate even after filtration falls.</p><p>In frail patients, look for several causes acting together. Dehydration, bilateral renal artery stenosis, NSAIDs and nephrotoxic antibiotics may all contribute.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 321, pp. 2373–2375, 2378, 2383; Figs. 321-1, 321-2, 321-5.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edb56cc276c9ff8b92f5efb3,mcq-952ebd403345094b6fb69606">Asked 2x · 2024, 2023</a></p>
 
 ## Intrinsic AKI: sepsis, ischemia, and nephrotoxins
 
-The three dominant drivers of intrinsic AKI are **sepsis, ischemia, and endogenous/exogenous nephrotoxins**, though glomerular, interstitial, and vascular compartments frequently overlap (p. 2375; Fig. 321-3).
+First consider **sepsis, ischemia and nephrotoxins**. Toxins may come from outside the body or arise within it. Glomerular, vascular, interstitial and tubular injury can overlap.
 
-- **Sepsis-associated AKI (pp. 2375–2376):** Complicates **>50%** of severe sepsis cases and can lower GFR **even without overt systemic hypotension**. Pathophysiology combines cytokine-induced iNOS vasodilation (efferent dilation early, vasoconstriction via SNS/RAAS/vasopressin/endothelin), endothelial injury, microvascular leukocyte adhesion/thrombosis, interstitial edema, mitochondrial dysfunction, and ROS—often without frank biopsy-proven necrosis (pp. 2375–2376). Viral infections (hantavirus, dengue, SARS-CoV-2 via cytokine storm and hypercoagulability) also cause AKI (p. 2376).
-- **Ischemia-associated AKI and surgery (p. 2376; Fig. 321-4):** Kidneys receive **20% of cardiac output** and consume **10% of resting O₂** despite comprising only **0.5% of body mass**, yet the **outer medulla (S3 segment of proximal tubule)** is profoundly hypoxic and vulnerable to ischemia (p. 2376). Ischemic ATN reflects interacting **microvascular** events (increased vasoconstriction to endothelin, adenosine, angiotensin II, thromboxane A₂; reduced vasodilation to NO, PGE₂, bradykinin; endothelial damage and leukocyte adhesion) and **tubular** events (mitochondrial injury, cytoskeletal breakdown, loss of polarity, apoptosis/necrosis, desquamation, **tubular obstruction**, and **filtrate backleak**) (Fig. 321-4, p. 2376).
-  - **Highest-risk surgeries:** **Cardiac surgery with cardiopulmonary bypass (CPB)** (especially combined valve + bypass), **vascular surgery with aortic cross-clamping**, and **major intraperitoneal procedures**; dialysis-requiring AKI occurs in **~1%** of cardiac/vascular surgeries (p. 2376). Risk factors include CKD, older age, diabetes, CHF, emergency surgery, and longer CPB duration.
-  - **CPB mechanisms (4):** sustained hypoperfusion/ischemia, extracorporeal circuit **leukocyte/inflammatory activation**, mechanical **hemolysis (pigment nephropathy)**, and aortic injury with **atheroembolism**—**not** renal vein thrombosis (p. 2376). Atheroemboli cause **subacute** decline over weeks via foreign-body giant-cell intimal proliferation, often with livedo reticularis, palpable purpura, retinal plaques, and hypocomplementemia (pp. 2376, 2379–2380).
-  - **Burns and pancreatitis:** AKI affects **25%** of burn patients with **>10% TBSA**; massive resuscitation risks **abdominal compartment syndrome** (intraabdominal pressure usually **>20 mmHg** compressing renal veins) (p. 2376).
+**Sepsis can lower GFR even when blood pressure looks normal.** AKI complicates more than 50% of severe sepsis cases. Kidney biopsy may show little frank tubular necrosis despite a marked fall in filtration.
+
+- **Blood flow:** cytokines induce nitric oxide synthase and cause vasodilation. The efferent arteriole may dilate early. Sympathetic activation, the renin–angiotensin–aldosterone system, vasopressin and endothelin can also cause renal vasoconstriction.
+- **Tissue injury:** damaged endothelium promotes leukocyte adhesion, microvascular thrombosis and interstitial edema. Impaired mitochondrial function and reactive oxygen species can damage tubular cells.
+- **Viral causes:** consider hantavirus, dengue and SARS-CoV-2. In COVID-19, intense cytokine release and hypercoagulability may reduce intrarenal blood flow.
+
+**Why is the outer medulla vulnerable to ischemia?** Healthy kidneys receive 20% of cardiac output and consume 10% of resting oxygen despite accounting for only 0.5% of body mass. The outer medulla has little oxygen to spare. The S3 segment of the proximal tubule depends on oxidative metabolism.
+
+- **Microvascular injury:** vessels constrict more in response to endothelin, adenosine, angiotensin II and thromboxane A₂. They dilate less in response to nitric oxide, PGE₂ and bradykinin. Endothelial damage and leukocyte adhesion further reduce flow.
+- **Tubular injury:** mitochondria and the cytoskeleton break down. Cells lose polarity and may undergo apoptosis or necrosis. Shed cells obstruct the tubule, and filtrate can leak back across the damaged epithelium.
+
+**Which operations carry the most risk?** Look for cardiac surgery with cardiopulmonary bypass (CPB), particularly combined valve surgery and bypass grafting. Also consider aortic cross-clamping during vascular surgery and major intraperitoneal surgery.
+
+About **1% of cardiac and vascular procedures** lead to AKI requiring dialysis. Risk rises with CKD, older age, diabetes, heart failure, emergency surgery and longer bypass time.
+
+**How can bypass injure the kidneys?**
+
+- Sustained hypoperfusion causes ischemia.
+- The extracorporeal circuit activates leukocytes and triggers inflammation.
+- Mechanical hemolysis causes pigment nephropathy.
+- Aortic injury releases cholesterol emboli.
+
+**Renal vein thrombosis** is outside this group. Suspect atheroembolism when renal function deteriorates over **weeks** with livedo reticularis, palpable purpura, retinal plaques or low complement. A foreign body reaction to the crystals produces giant cells and intimal proliferation that progressively narrow small arteries.
+
+**Burns and acute pancreatitis** can cause severe intravascular volume loss. About 25% of patients with burns covering more than 10% of body surface area develop AKI. After massive fluid resuscitation, consider **abdominal compartment syndrome**. Intra-abdominal pressure usually exceeds 20 mm Hg and can compress the renal veins and reduce GFR.
 
 **Kidney injury by nephrotoxin**
 
 | Nephrotoxin / etiology | Mechanism & timing | Key clinical / electrolyte signature (pp. 2377–2379; Table 321-2) |
 | :--- | :--- | :--- |
-| **Iodinated contrast (CI-AKI)** | Vasoconstriction <span class="study-source-link">(p. 2360)</span>; SCr rises **24–48 h**, peaks **3–5 d**, resolves within **1 week**. | Negligible risk with normal baseline function; highest with **CKD (especially diabetic), CHF, multiple myeloma**; FeNa often **<1%** |
-| **Aminoglycosides** | Freely filtered, accumulate in **renal cortex** → tubular necrosis; presents after **5–7 days** or **even after stopping therapy**. | **Nonoliguric** (>400 mL/d) in **10–30%** of courses **even with therapeutic plasma levels**;<br>**hypomagnesemia** [p. 2377] (and hypokalemia / treatment-resistant hypokalemia <span class="study-source-link">Ch. 56, pp. 354–355</span>);<br>granular/RTE casts |
-| **Vancomycin** | Direct tubular toxicity (high troughs or combined nephrotoxins) **AND** intratubular **crystal precipitation/obstruction** | Typically reverses rapidly once stopped |
-| **Amphotericin B** | Dose/duration-dependent; TGF vasoconstriction + ROS toxicity + tubular membrane cholesterol pores | Polyuria, **hypomagnesemia, hypocalcemia, nongap metabolic acidosis** |
-| **Acyclovir / chemo / ICIs** | Acyclovir: intratubular crystals (high-dose IV bolus, hypovolemia).<br>Cisplatin/carboplatin: proximal ATN (delayed 3–5 days to 2 weeks after first exposure) [p. 2381].<br>Ifosfamide: **Fanconi/type II RTA**.<br>Bevacizumab, gemcitabine, mitomycin C: **TMA**.<br>Checkpoint inhibitors: **AIN** | ICI-AIN risks: lower GFR, **PPI use**, extrarenal irAEs |
-| **Drug-induced AIN (~75% of biopsy-proven AIN)** | Allergic/inflammatory tubulointerstitial infiltrate from **antibiotics (β-lactams, quinolones, sulfonamides, rifampin), PPIs, NSAIDs, ICIs** | Often **nonoliguric**; sterile pyuria, WBC casts; **absence of fever, rash, or eosinophilia does NOT exclude AIN** (especially with PPIs) |
-| **Endogenous toxins** | **Rhabdomyolysis/hemolysis:** vasoconstriction, direct toxicity, myoglobin/Hb + uromodulin casts (favored by acid urine).<br>**TLS:** uric acid (often **>15 mg/dL**) tubular precipitation.<br>**Myeloma:** light-chain casts + uromodulin, hypercalcemia | Rhabdo/hemolysis: heme+ dipstick with few RBCs, pigmented supernatant, ↑CK/LDH, ↓haptoglobin, FeNa may be **<1%**. TLS: ↑K⁺, ↑PO₄³⁻, ↓Ca²⁺, ↑uric acid. Myeloma: age >60, **low anion gap**, dipstick misses light chains |
-| **Toxic ingestions & GN** | **Ethylene glycol:** ↑AG + ↑osmolal gap + oxalate crystals.<br>**Anticoagulant nephropathy:** glomerular hemorrhage + RBC casts.<br>**GN (~5% of AKI):** glomerular barrier/flow injury | Early GN/vasculitis recognition is critical for immunosuppression or plasmapheresis |
+| **Iodinated contrast (CI-AKI)** | Contrast can cause renal vasoconstriction.<br>**Creatinine rises within 24 to 48 hours, peaks in 3 to 5 days and usually recovers within a week.** | Risk is negligible with normal baseline kidney function.<br>Risk increases with CKD, especially diabetic kidney disease, heart failure or myeloma.<br>FeNa can be below 1%. |
+| **Aminoglycosides** | The kidney filters these drugs freely. They accumulate in the renal cortex and cause tubular necrosis.<br>**AKI usually appears after 5 to 7 days and can first appear after treatment stops.** | Nonoliguric AKI (over 400 mL of urine daily) occurs in 10% to 30% of courses, even at therapeutic levels.<br>Look for hypomagnesemia and hypokalemia that may resist replacement.<br>Urine may contain granular casts and renal tubular epithelial cell casts. |
+| **Vancomycin** | **Direct tubular injury** is more likely at high trough levels or with other nephrotoxic antibiotics.<br>**Crystals can also obstruct the tubules.** | The injury is usually reversible after withdrawal. Recovery has no fixed deadline. |
+| **Amphotericin B** | Risk rises with the dose and duration of treatment.<br>Tubuloglomerular feedback causes vasoconstriction. Reactive oxygen species damage tubular cells. The drug also binds to membrane cholesterol and forms pores. | Look for polyuria, low magnesium, low calcium and metabolic acidosis with a normal anion gap. |
+| **Acyclovir and cancer drugs** | **Acyclovir** can form obstructing crystals, especially after a high IV bolus or with hypovolemia.<br>**Cisplatin and carboplatin** injure proximal tubules and can cause ATN. Creatinine may rise 3 to 5 days to 2 weeks after the first exposure.<br>**Ifosfamide** can cause Fanconi syndrome with type II renal tubular acidosis.<br>**Bevacizumab, gemcitabine and mitomycin C** can cause thrombotic microangiopathy (TMA).<br>**Immune checkpoint inhibitors** can cause acute interstitial nephritis (AIN). | Lower GFR, PPI use and immune reactions outside the kidney increase the risk with checkpoint inhibitors. |
+| **Drug-induced AIN** | Drugs account for about **75% of biopsy-proven AIN**. They cause an allergic or inflammatory infiltrate in the tubules and interstitium.<br>Review β-lactams, quinolones, sulfonamides, rifampin, PPIs, NSAIDs and immune checkpoint inhibitors. | Urine output is often preserved.<br>Look for sterile pyuria and white cell casts.<br>**Absence of fever, rash or eosinophilia does not exclude AIN**, especially with a PPI. |
+| **Endogenous toxins** | **Rhabdomyolysis and hemolysis:** pigments constrict vessels and injure tubules. Myoglobin or hemoglobin can precipitate with uromodulin, especially in acidic urine.<br>**Tumor lysis syndrome (TLS):** uric acid often exceeds 15 mg/dL and precipitates in tubules.<br>**Myeloma:** light chains form casts with uromodulin. Hypercalcemia can also cause AKI. | **Pigment injury:** a heme-positive dipstick with few red cells and persistent color in the supernatant suggests pigment. FeNa can be below 1%.<br>High CK suggests rhabdomyolysis. High LDH with low haptoglobin suggests hemolysis.<br>**TLS:** potassium, phosphate and uric acid rise while calcium falls.<br>**Myeloma:** think of it after age 60 with a low anion gap. An albumin dipstick misses light chains. |
+| **Other causes** | **Ethylene glycol:** look for a high anion gap, an elevated osmolal gap and oxalate crystals.<br>**Anticoagulant nephropathy:** glomerular hemorrhage produces red cell casts.<br>**Glomerulonephritis (GN)** damages the filtration barrier or impairs glomerular flow. It accounts for about 5% of AKI. | Recognize GN and vasculitis early. The patient may need immunosuppression or plasma exchange. |
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Aminoglycoside injury is often nonoliguric with hypomagnesemia. It typically appears after 5–7 days of therapy and can first appear after treatment stops, even at therapeutic levels. <strong>Contrast-associated injury</strong> usually peaks at 3–5 days and resolves within a week. June 2025 Q124 also accepted vancomycin injury, but the one-week recovery pattern in Table 321-2 is specific to the contrast row. Vancomycin can injure tubules directly or form obstructing crystals (pp. 2377, 2379).</p></div>
 
@@ -87,29 +134,44 @@ The three dominant drivers of intrinsic AKI are **sepsis, ischemia, and endogeno
 
 ## Diagnostic workup: sediment, renal indices, imaging, and biopsy
 
-Always review medications first—both to identify nephrotoxins and to adjust drug doses, remembering that **eGFR equations assume steady state and overestimate true GFR** while SCr is rising (pp. 2380, 2383). **Oliguria (<400 mL/24 h)** predicts worse outcomes, while **complete early anuria** narrows the differential to complete obstruction, renal artery occlusion, overwhelming septic shock, cortical necrosis, or severe proliferative GN/vasculitis (p. 2380).
+**Review the medications first.** Look for nephrotoxins and adjust doses for the fall in filtration. Creatinine lags behind the change in kidney function. While creatinine is rising, **eGFR overestimates true GFR** because the equations assume a steady state.
+
+**Oliguria**, less than 400 mL in 24 hours, carries a worse prognosis. **Complete anuria early in AKI** suggests a shorter list. Check for complete urinary obstruction, renal artery occlusion, overwhelming septic shock, severe ischemia with cortical necrosis, severe proliferative GN or vasculitis.
 
 **Prerenal azotemia or tubular necrosis**
 
 | Finding / Index | Prerenal azotemia | Ischemic / toxic ATN | Key exam caveats (pp. 2379–2381; Fig. 321-6; Table 321-2) |
 | :--- | :--- | :--- | :--- |
-| **Urine sediment** | Normal, few cells, or **hyaline casts** | **Pigmented "muddy brown" granular casts** & **RTE cell casts** | Granular/RTE casts absent in **>20%** of ATN cases;<br>GN/vasculitis/malignant HTN → **dysmorphic RBCs/RBC casts**;<br>AIN/pyelo → **WBCs/WBC casts**;<br>**urine eosinophils** have limited diagnostic accuracy |
-| **BUN / SCr ratio** | **>20** (low tubular flow, medullary urea recycling) | 10–15 in oliguric acute renal failure, Harrison [p. 340] | Also elevated by **upper GI bleed**, glucocorticoids, catabolism, or hyperalimentation |
-| **FeNa** | **<1%** | Typically **>1%** | **FeNa <1% also occurs in early sepsis, rhabdomyolysis, hemolysis, contrast AKI, and early GN**; **diuretics and CKD falsely raise FeNa >1%** even during true prerenal azotemia |
-| **Urine osmolality / SG** | **>500 mOsm/kg** (SG **>1.018**) | Typically **<350 mOsm/kg** | **Unreliable in older adults and CKD** due to baseline concentrating defects; hemodynamic fluid response is most diagnostic |
-| **Proteinuria** | Mild | Mild (**<1 g/d**) without prior CKD. | Greater proteinuria suggests glomerular barrier damage or **myeloma light chains** (missed by albumin dipstick → use sulfosalicylic acid or immunoelectrophoresis). **>3.5 g/d** (nephrotic range) can occasionally be seen in GN, vasculitis, or NSAIDs |
+| **Urine sediment** | Normal sediment, few cells or hyaline casts | Look for **muddy brown granular casts** and renal tubular epithelial cell casts. | Both can be absent in **more than 20%** of ATN cases.<br>Dysmorphic red cells or red cell casts suggest GN, vasculitis or malignant hypertension.<br>White cells and white cell casts point to AIN or pyelonephritis.<br>Urine eosinophils have limited diagnostic accuracy. |
+| **BUN to creatinine ratio** | **Over 20.** Slow tubular flow and medullary urea recycling raise BUN disproportionately. | **10 to 15** in oliguric acute renal failure<span class="study-source-link"> (Harrison, p. 340)</span>. | Upper GI bleeding, glucocorticoids, catabolism and hyperalimentation can also raise the ratio. |
+| **Fractional excretion of sodium (FeNa)** | Usually below 1% | Usually above 1% | **Below 1%** can also occur in early sepsis, rhabdomyolysis, hemolysis, contrast injury or early GN.<br>**Above 1%** can occur in true prerenal azotemia with diuretic use or CKD. |
+| **Urine osmolality and specific gravity** | Osmolality above 500 mOsm/kg and specific gravity above 1.018 | Osmolality usually below 350 mOsm/kg | **Older adults and patients with CKD** may already have impaired concentrating ability.<br>Improvement after restoring perfusion is a better clue to prerenal azotemia. |
+| **Proteinuria** | Mild | Usually below 1 g/day without preexisting proteinuria from CKD. | Heavier proteinuria suggests glomerular injury or myeloma light chains.<br>A dipstick detects albumin and misses light chains. Use sulfosalicylic acid or immunoelectrophoresis.<br>Nephrotic range proteinuria, over 3.5 g/day, occasionally occurs with GN, vasculitis or NSAIDs. |
 
 <p data-content-block="how-to-read"><strong>How to read the urinary indices in acute kidney injury</strong></p>
 
-* **What it is for:** separates prerenal azotemia (kidney underperfused, tubules intact) from acute tubular necrosis (ATN, tubules injured) in acute kidney injury by urine sediment and indices.
-* **The indices:** prerenal: bland sediment or hyaline casts, blood urea nitrogen to creatinine ratio over 20, low fractional excretion of sodium (FeNa), urine osmolality over 500 mOsm/kg, little protein; ATN: muddy brown granular and tubular cell casts, ratio 10 to 15, usually high FeNa, osmolality under 350 mOsm/kg.
-* **What it means:** indices point to the mechanism, but the response to fluids is the most reliable test of a prerenal state.
-* **Exam trap:** in older adults and chronic kidney disease the concentrating ability is reduced, so urine osmolality is unreliable; diuretics raise FeNa in a true prerenal state, and sepsis, contrast or rhabdomyolysis can lower it in ATN.
-* **Memory hook:** prerenal is "**dry kidney, thrifty tubule**": low sodium out (FeNa under **1**), concentrated urine (over **500**), ratio over **20**.
+* **What failed?** In prerenal azotemia the kidney receives too little blood but the tubules still work. In ATN the tubules are injured.
+* **Read the sediment first.** A bland sediment or hyaline casts support prerenal azotemia. Muddy brown granular casts or renal tubular epithelial cell casts suggest ATN.
+* **Check the response.** Improvement after correcting hypoperfusion supports a prerenal cause more strongly than any single urine index.
+* **Exam trap:** older adults and patients with CKD may concentrate urine poorly. Diuretics can raise FeNa despite hypovolemia. Sepsis, contrast exposure and rhabdomyolysis can lower FeNa despite tubular injury.
+* **Memory hook:** an underperfused kidney with intact tubules holds on to sodium and water. Think FeNa below 1%, urine osmolality above 500 mOsm/kg and a BUN to creatinine ratio above 20.
 
-- **Blood clues (p. 2381):** **Thrombotic microangiopathy (TTP/HUS)** shows severe anemia without bleeding, thrombocytopenia, schistocytes, ↑LDH, and ↓haptoglobin (check **ADAMTS13** and Shiga toxin–producing *E. coli*; **60–70%** of adult "atypical HUS" cases carry alternative complement pathway regulatory mutations). **Low anion gap** suggests multiple myeloma; **high anion gap + osmolal gap + oxalate crystals** suggests ethylene glycol.
-- **Imaging (p. 2381):** Simple bladder catheterization excludes urethral obstruction; perform **renal ultrasound or CT** unless another cause is clear. Obstruction can be radiologically occult with **volume depletion, retroperitoneal fibrosis, tumor encasement, or early obstruction**—pursue antegrade/retrograde pyelography if clinical suspicion stays high. Normal-sized kidneys favor AKI; **enlarged kidneys** suggest AIN or infiltration; **small kidneys** suggest CKD (except DM, HIV, or infiltrative disease).
-- **Biopsy and novel risk tools (pp. 2381–2382):** Reserve **kidney biopsy** when prerenal, postrenal, and ischemic/nephrotoxic AKI are unlikely (e.g., suspected GN, vasculitis, unclear/nonrecovering AIN, myeloma, TMA, allograft dysfunction), weighing bleeding risk in thrombocytopenia/coagulopathy. For prognosis in oliguric AKI, the **furosemide stress test** (IV bolus **1.0–1.5 mg/kg**) with urine output **<200 mL over 2 h** predicts progression and RRT need (p. 2382). Investigational injury markers include **KIM-1**, **NGAL** (rises within 2 h of CPB), **suPAR**, urinary **IGFBP7 + TIMP-2**, and **CXCL9** (AIN) (p. 2382).
+**What does the blood count suggest?**
+
+- Think of **thrombotic microangiopathy** when severe anemia without bleeding accompanies thrombocytopenia, schistocytes, high LDH and low haptoglobin.
+- For suspected TTP or HUS, check ADAMTS13 activity and test for Shiga toxin-producing *E. coli*. In adults with atypical HUS, 60% to 70% have mutations affecting regulation of the alternative complement pathway.
+- A **low anion gap** suggests myeloma. A **high anion gap with a high osmolal gap and oxalate crystals** suggests ethylene glycol poisoning.
+
+**Could there still be obstruction?** Catheterize the bladder to rule out urethral obstruction. Obtain a renal ultrasound or CT unless the cause is already clear.
+
+- Imaging can look normal early in obstruction or with volume depletion, retroperitoneal fibrosis or tumor encasement. If suspicion remains high, consider antegrade or retrograde pyelography.
+- Normal kidney size favors AKI. Enlargement suggests AIN or infiltration. Small kidneys suggest CKD, but diabetic nephropathy, HIV nephropathy and infiltrative disease can preserve kidney size.
+
+**When will a biopsy help?** Consider kidney biopsy when prerenal, postrenal, ischemic and toxic causes are unlikely. It can identify GN, vasculitis, unexplained or persistent AIN, myeloma kidney, TMA or allograft dysfunction. Weigh the bleeding risk, especially with thrombocytopenia or coagulopathy.
+
+**Will oliguric AKI progress?** The furosemide stress test uses **1.0 to 1.5 mg/kg as an IV bolus**. Urine output **below 200 mL in 2 hours** signals a higher risk of progression and need for dialysis.
+
+**Markers under study** include KIM-1 and suPAR. NGAL can rise within 2 hours of bypass. Urinary IGFBP7 and TIMP-2 together help predict risk. CXCL9 is under study for AIN.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Never use FeNa >1% or urine osmolality ~340 mOsm/kg to "rule out" prerenal azotemia in an older adult taking <strong>furosemide</strong> or with baseline <strong>CKD</strong>; conversely, never assume <strong>FeNa <1%</strong> equals simple hypovolemia, because <strong>early sepsis, rhabdomyolysis, hemolysis, contrast AKI, and early GN</strong> all yield FeNa <1% (pp. 2379, 2381).</p></div>
 
@@ -120,17 +182,64 @@ Always review medications first—both to identify nephrotoxins and to adjust dr
 
 ## Complications, supportive management, and dialysis
 
-AKI disrupts volume, electrolyte, acid-base, hematologic, immune, and cardiac homeostasis—even mild AKI raises mortality, length of stay, future **CKD/ESKD** (up to **10%** of temporary-dialysis AKI survivors reach ESKD; post-AKI albuminuria stratifies risk), and future cardiovascular events (pp. 2382–2383, 2385).
+Even mild AKI is associated with longer hospital stays and higher mortality. Survivors have a greater risk of cardiovascular events and CKD. After temporary dialysis for AKI, up to **10%** of survivors develop end-stage kidney disease. Check albuminuria after AKI to assess the risk of further kidney disease.
 
-- **Classic complications (pp. 2382–2383):**
-  - **Electrolytes & acid-base:** **Hyponatremia** (excess hypotonic or dextrose fluids → seizures), **hyperkalemia** (especially severe in rhabdomyolysis, hemolysis, TLS → arrhythmias, muscle weakness), **high-anion-gap metabolic acidosis**, and **hyperphosphatemia with hypocalcemia** (calcium phosphate deposition + disrupted vitamin D–PTH–FGF-23 axis; monitor **ionized Ca²⁺** when hypoalbuminemic; mild asymptomatic hypocalcemia needs no treatment).
-  - **Bleeding and anemia (pp. 2382, 2384).** Uremia impairs platelet function and reduces red cell production. Also assess for sepsis, liver disease and disseminated intravascular coagulation. Anemia is often multifactorial and responds poorly to erythropoiesis-stimulating agents. Other complications include arrhythmias, pericarditis or effusion, fluid overload and pulmonary edema, infection, catabolic malnutrition, encephalopathy and asterixis. During recovery, osmotic diuresis can cause substantial fluid and electrolyte losses before tubular function returns.
-- **Supportive & etiology-specific therapy (pp. 2383–2384; Table 321-3):**
-  - **Hemodynamics & fluids:** Target **MAP >65 mmHg**; give fluids **only for intravascular hypovolemia—never for oliguria alone** (p. 2383). Favor **crystalloids** (0.9% saline or buffered crystalloids matched to electrolytes; avoid hydroxyethyl starch; albumin is reserved for liver failure/SBP prophylaxis).
-  - **Established ATN has NO proven specific drug therapy:** ANP, **low-dose dopamine** (risks arrhythmias and bowel ischemia), endothelin antagonists, loop diuretics, erythropoietin, prostaglandin analogs, antioxidants, anti-leukocyte adhesion antibodies, and growth factors all failed to improve outcomes (pp. 2383–2384).
-  - **Targeted causes:** For **drug-induced AIN**, immediately stop the culprit drug. Glucocorticoids are used if AKI persists or worsens. **Rhabdomyolysis** needs aggressive IV fluids, initially up to **10 L/d**. If enough fluid still does not bring **200–300 mL/h** of urine, diuretics may be used. Alkaline fluids (**75 mmol/L sodium bicarbonate in 0.45% saline**) may help but risk worsening hypocalcemia. **TLS** needs aggressive IV fluids and **allopurinol or rasburicase**. In **HRS**, liver transplant is definitive. Bridge with norepinephrine, terlipressin, or octreotide plus midodrine. Add IV albumin (**25–50 g**, max **100 g/d**). Treat **scleroderma renal crisis** with **ACE inhibitors**. **Idiopathic TTP** needs urgent **plasma exchange**. **Atypical HUS** may respond to complement blockade. In **postrenal** AKI, use bladder catheterization, or a nephrostomy tube or ureteral stent. Watch for post-obstructive polyuria <span class="study-source-link">(pp. 2383–2384)</span>.
-  - **Volume, electrolytes, nutrition, & bleeding:** Severe overload → salt/water restriction + **furosemide 200 mg IV bolus then 10–40 mg/h** ± thiazide (stepped diuretics preserved renal function better than ultrafiltration in decompensated HF). <br><br>**Hyperkalemia** → IV calcium gluconate/chloride (**1 g**), insulin + glucose, inhaled β-agonist, loop diuretic, K⁺ binders (sodium zirconium cyclosilicate, patiromer, polystyrene sulfonate). **Acidosis** → NaHCO₃ only when severe (**pH <7.20** and **HCO₃⁻ <15 mmol/L**). **Hyperphosphatemia** → dietary restriction + mealtime binders. <br><br>**Nutrition (KDIGO)** → **20–30 kcal/kg per day** (enteral preferred); protein **0.8–1.0 g/kg per d** (noncatabolic, no RRT), **1.0–1.5 g/kg per d** (dialysis), up to **1.7 g/kg per d** (hypercatabolic CRRT). <br><br>**Uremic bleeding** → desmopressin, estrogens, or dialysis; avoid **LMWH and factor Xa inhibitors** in severe AKI (pp. 2383–2384).
-- **Dialysis indications & modalities (pp. 2384–2385):** Initiate RRT for **medically refractory volume overload (e.g., furosemide-refractory pulmonary edema), refractory hyperkalemia, refractory acidosis**, selected dialyzable toxic ingestions, or **severe uremia** (asterixis, pericardial rub/effusion, encephalopathy, uremic bleeding); many initiate empirically when **BUN >100 mg/dL** without recovery signs, though RCTs show **earlier vs later initiation does not improve survival** (p. 2384). <br><br>**Intermittent hemodialysis** (3–4 h/d, 3–4×/wk) is most common but risks hypotension; **CRRT** (CVVH/CVVHD/CVVHDF) or **SLED/EDD** (≤12 h) is preferred for **severe hemodynamic instability, cerebral edema, or large volume overload** despite no proven overall survival advantage; **peritoneal dialysis** is hemodynamically gentle but inadequate for hypercatabolic AKI (pp. 2384–2385).
+**Which complications should you look for?**
+
+- **Hyponatremia** can follow excess hypotonic fluids or dextrose. Severe cases can cause seizures.
+- **Hyperkalemia** can cause muscle weakness or fatal arrhythmias. Expect particularly high potassium with rhabdomyolysis, hemolysis or tumor lysis.
+- **Metabolic acidosis** usually raises the anion gap.
+- **High phosphate and low calcium** often coexist. Calcium phosphate deposition and disruption of the vitamin D, PTH and FGF23 axis can lower calcium. Check ionized calcium in hypoalbuminemia. Mild asymptomatic hypocalcemia needs no treatment.
+- **Bleeding and anemia.** Uremia impairs platelet function and reduces red cell production. Look for sepsis, liver disease and disseminated intravascular coagulation as well. Anemia usually has several causes and responds poorly to erythropoiesis-stimulating agents.
+- **Heart and lungs.** Check for fluid overload, pulmonary edema, arrhythmias, pericarditis and pericardial effusion.
+- **Other complications** include infection, malnutrition from catabolism, encephalopathy and asterixis.
+
+**During recovery**, tubular function may lag behind filtration. An osmotic diuresis can then cause substantial fluid and electrolyte losses.
+
+**Which treatment fits the cause?**
+
+Aim for **mean arterial pressure above 65 mm Hg**. Give fluid **only for intravascular hypovolemia**. Oliguria alone is insufficient reason to give it.
+
+- Choose a crystalloid, either 0.9% saline or a buffered solution, according to the electrolyte pattern. Avoid hydroxyethyl starch.
+- Albumin has a specific role in liver failure. It can help prevent AKI in patients receiving antibiotics for spontaneous bacterial peritonitis.
+- **Established ATN:** no specific drug has improved outcomes. Low-dose dopamine can cause arrhythmias and bowel ischemia. Loop diuretics may relieve overload, but increasing urine output alone does not improve renal recovery.
+- Trials have also failed to show benefit from atrial natriuretic peptide, endothelin antagonists, erythropoietin, prostaglandin analogues, antioxidants, antibodies against leukocyte adhesion molecules or growth factors.
+- **Drug-induced AIN:** stop the culprit immediately. Clinicians sometimes use glucocorticoids if AKI persists or worsens after withdrawal.
+- **Rhabdomyolysis:** start aggressive IV volume replacement early. Harrison describes initial requirements as high as 10 L per day. Reassess the response to avoid fluid overload. The chapter discusses diuretics only after adequate fluids fail to achieve urine output of 200 to 300 mL/hour. It also describes possible benefit from 75 mmol/L sodium bicarbonate in 0.45% saline, with a risk of worsening hypocalcemia.
+- **Tumor lysis:** give IV fluids and either allopurinol or rasburicase.
+- **Hepatorenal syndrome:** liver transplantation is definitive. Bridge with norepinephrine, terlipressin or the combination of octreotide and midodrine. Add IV albumin, 25 to 50 g with a maximum of 100 g/day.
+- **Scleroderma renal crisis:** use an ACE inhibitor.
+- **Idiopathic TTP:** arrange urgent plasma exchange.
+- **Atypical HUS:** complement blockade may help.
+- **Postrenal AKI:** relieve obstruction with a bladder catheter, nephrostomy or ureteral stent, depending on the level. Watch for post-obstructive polyuria.
+
+**Manage volume and electrolytes**
+
+- **Severe volume overload:** restrict sodium and fluid. Harrison describes a 200 mg IV furosemide bolus followed by 10 to 40 mg/h, with or without a thiazide. In decompensated heart failure, stepped diuretic therapy preserved renal function better than ultrafiltration.
+- **Hyperkalemia:** IV calcium protects the heart. Insulin with glucose and an inhaled beta agonist shift potassium into cells. A loop diuretic promotes urinary potassium loss. Potassium binders include sodium zirconium cyclosilicate, patiromer and polystyrene sulfonate.
+- **Acidosis:** Harrison reserves bicarbonate for severe acidosis, with **both pH below 7.20 and serum bicarbonate below 15 mmol/L**.
+- **Hyperphosphatemia:** limit dietary phosphate and give binders with meals.
+
+> Current practice (not the book): Exam: for hyperkalemia, Harrison gives either salt IV over 2 to 3 minutes with cardiac monitoring.<br>**Calcium gluconate 10%:** 10 mL (1 g).<br>**Calcium chloride:** 3 to 4 mL.<br>Now: for hyperkalemic ECG changes, the UK Kidney Association distinguishes two settings.<br>**Outside resuscitation:** 30 mL of 10% calcium gluconate IV over 10 minutes.<br>**Peri-arrest:** 10 mL of 10% calcium chloride IV over 5 minutes. <span class="study-source-link">Harrison p. 361 and Table 321-3. UK Kidney Association, July 2026, recommendations 16.2a and 16.2b.</span>
+
+**Nutrition and bleeding**
+
+- **Energy:** KDIGO suggests 20 to 30 kcal/kg daily. Use enteral feeding when possible.
+- **Protein:** aim for 0.8 to 1.0 g/kg daily without dialysis if the patient is noncatabolic. During dialysis the target is 1.0 to 1.5 g/kg daily. In a hypercatabolic patient on continuous renal replacement therapy (CRRT), the target can reach 1.7 g/kg daily.
+- **Uremic bleeding:** desmopressin or estrogens may help. Dialysis may be necessary. Generally avoid low molecular weight heparin and factor Xa inhibitors in severe AKI because their pharmacokinetics are unpredictable.
+
+**When should dialysis start?**
+
+Start dialysis if medical treatment fails to control **volume overload, hyperkalemia or acidosis**. Pulmonary edema that persists despite furosemide is an example. Other indications include selected dialyzable poisons and severe uremia with asterixis, pericardial rub or effusion, encephalopathy or bleeding.
+
+Some nephrologists start empirically when BUN exceeds 100 mg/dL and kidney function shows no sign of recovery. Trials have shown no survival advantage from routinely starting earlier. Do not wait for a life-threatening complication.
+
+**Which form of dialysis?**
+
+- **Intermittent hemodialysis** is most common, usually 3 to 4 hours per session, 3 or 4 times weekly. Watch for hypotension.
+- **CRRT** is often preferred with severe hemodynamic instability, cerebral edema or major volume overload. Options include CVVH, CVVHD and CVVHDF. Continuous treatment has no proven overall survival advantage over intermittent treatment.
+- **SLED or extended daily dialysis (EDD)** offers an alternative with sessions under 12 hours.
+- **Peritoneal dialysis** may be better tolerated during hypotension but can provide insufficient clearance in hypercatabolic AKI.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Urgent dialysis is triggered by <strong>medically refractory</strong> pulmonary edema, hyperkalemia, acidosis, or overt uremic complications (encephalopathy, pericarditis, bleeding)—<strong>not</strong> by an isolated elevated SCr/BUN, chronic pruritus, or pH 7.20 before trying medical alkali therapy (p. 2384). Remember AKI causes <strong>bleeding (uremic platelet dysfunction), hypocalcemia, hyponatremia, and high-AG acidosis</strong>—not hypercalcemia or metabolic alkalosis (p. 2382).</p></div>
 
@@ -142,23 +251,23 @@ AKI disrupts volume, electrolyte, acid-base, hematologic, immune, and cardiac ho
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | KDIGO AKI SCr threshold | ≥0.3 mg/dL (≥26.5 μmol/L) in 48 h or ≥1.5× baseline in 7 d | p. 2372 · 2026 |
-| KDIGO AKI urine output threshold | <0.5 mL/kg per h for >6 h (Stage 3: <0.3 for ≥24 h or anuria ≥12 h) | p. 2372 · 2026 |
+| KDIGO urine output criteria | Below 0.5 mL/kg per hour for 6 hours.<br>Stage 3: below 0.3 mL/kg per hour for at least 24 hours or anuria for at least 12 hours | <span class="study-source-link">p. 2372</span> · 2026 |
 | KDIGO Stage 2 / Stage 3 SCr | 2.0–2.9× baseline / ≥3.0× baseline or ≥4.0 mg/dL (≥353.6 μmol/L) | p. 2372 · 2026 |
-| Hospital / ICU AKI prevalence (ICU morbidity) | 5–7% / up to 30% (>50% morbidity) | p. 2372 |
-| Autoregulation failure BP threshold (healthy) | Systolic BP <80 mmHg | p. 2374 |
+| How common is AKI? | Acute hospital admissions: 5% to 7%.<br>ICU admissions: up to 30%.<br>Among ICU patients with AKI, morbidity exceeds 50% in many studies. | <span class="study-source-link">p. 2372</span> |
+| Failure of autoregulation in healthy adults | Usually below a systolic pressure of 80 mm Hg. | <span class="study-source-link">p. 2374</span> |
 | Severe sepsis complicated by AKI | >50% | p. 2375 |
 | Dialysis-requiring AKI after cardiac/vascular surgery | ~1% | p. 2376 · 2024 |
 | Burns >10% TBSA complicated by AKI | 25% | p. 2376 |
-| Abdominal compartment syndrome pressure | Usually >20 mmHg | p. 2376 |
-| Contrast AKI timeline (rise / peak / recovery) | 24–48 h / 3–5 d / within 1 week | pp. 2377, 2379 · 2025 |
-| Aminoglycoside nonoliguric AKI incidence & onset | 10–30% of courses (>400 mL/d); after 5–7 d (or post-stop) | p. 2377 · 2024, 2022 |
+| Abdominal compartment syndrome | Intra-abdominal pressure is usually above 20 mm Hg. | <span class="study-source-link">p. 2376</span> |
+| Contrast-associated AKI | Creatinine rises within 24 to 48 hours.<br>It peaks at 3 to 5 days.<br>Usually back to baseline within a week. | <span class="study-source-link">pp. 2377, 2379</span> · 2025 |
+| Aminoglycosides | Nonoliguric AKI affects 10% to 30% of courses, with more than 400 mL of urine daily.<br>It usually appears after 5 to 7 days and may first appear after withdrawal | <span class="study-source-link">p. 2377</span> · 2024, 2022 |
 | Drug share of biopsy-proven AIN | ~75% | p. 2379 |
 | Oliguria definition | <400 mL/24 h | p. 2380 |
 | ATN cases lacking granular/RTE casts | >20% | p. 2381 · 2024 |
-| Prerenal indices (BUN/SCr, FeNa, Uosm, SG) | >20, <1%, >500 mOsm/kg, >1.018 | pp. 2379, 2381 · 2024, 2022 |
-| Furosemide stress test (dose / poor-prognosis UOP) | 1.0–1.5 mg/kg IV / <200 mL over 2 h | p. 2382 |
-| Target MAP / NaHCO₃ acidosis threshold | MAP >65 mmHg / pH <7.20 and HCO₃⁻ <15 mmol/L | pp. 2383–2384 · 2023 |
-| KDIGO energy / protein targets in AKI | 20–30 kcal/kg/d; 0.8–1.0 (no RRT), 1.0–1.5 (RRT), ≤1.7 g/kg/d (CRRT) | pp. 2383–2384 |
+| Prerenal azotemia | BUN to creatinine ratio over 20.<br>FeNa below 1%.<br>Urine osmolality above 500 mOsm/kg.<br>Specific gravity above 1.018. | <span class="study-source-link">pp. 2379, 2381</span> · 2024, 2022 |
+| Furosemide stress test | IV bolus of 1.0 to 1.5 mg/kg.<br>Less than 200 mL of urine in 2 hours predicts higher risk of progression. | <span class="study-source-link">p. 2382</span> |
+| Perfusion and acidosis | Maintain mean arterial pressure above 65 mm Hg.<br>Consider bicarbonate for severe acidosis when pH is below 7.20 and bicarbonate is below 15 mmol/L. | <span class="study-source-link">pp. 2383–2384</span> · 2023 |
+| KDIGO nutrition targets | **Energy:** 20 to 30 kcal/kg daily.<br>**Protein without dialysis, noncatabolic:** 0.8 to 1.0 g/kg daily.<br>**On dialysis:** 1.0 to 1.5 g/kg daily.<br>**Hypercatabolic on CRRT:** up to 1.7 g/kg daily. | <span class="study-source-link">pp. 2383–2384</span> |
 | Temporary-dialysis AKI survivors reaching ESKD | Up to 10% | p. 2385 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 321, pp. 2372–2385.</p>
