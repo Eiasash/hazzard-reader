@@ -163,7 +163,7 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 | General and skin | Hygiene, inappropriate dress, dehydration, lesions in multiple healing stages, pressure injuries, implement-shaped bruises, wrist or ankle restraint marks, stocking-glove immersion burns |
 | Head and trauma | Traumatic alopecia (non-male-pattern distribution), scalp hematomas, occult fractures, pain, abnormal gait |
 | Genitourinary and neurologic | Rectal or vaginal bleeding, infestations, focal neurologic deficits, depression, anxiety |
-| Cognition and labs | Formal cognitive testing (such as the Mini-Mental State Examination, MMSE) for delirium, dementia, and capacity; drug levels, toxicology, albumin, blood urea nitrogen, creatinine; social and financial review |
+| Cognition and labs | Formal cognitive testing (such as the Mini-Mental State Examination, MMSE) for delirium, dementia, and capacity;<br>drug levels, toxicology, albumin, blood urea nitrogen, creatinine;<br>social and financial review |
 
 **Algorithm — clinical evaluation of suspected elder mistreatment (p. 722–725)**
 
@@ -201,9 +201,9 @@ Mistreatment is associated with more ED visits, hospitalizations, dementia, depr
 
 | Phase | Key safety actions |
 |---|---|
-| Before an episode | Recognize triggers such as alcohol use; identify helpful neighbors or relatives; save local shelter numbers; pack cash, cards, keys, and identification; practice a mock emergency call and a danger code |
-| During an episode | Activate the plan quickly and discreetly; briefly appease the abuser if safe; use self-defense tools only with extreme caution |
-| After an episode | Family violence is a chronic problem that usually recurs and escalates. Change the locks as soon as possible. Strongly consider a protection order. Tell neighbors and the landlord that the abuser no longer lives there. |
+| Before an episode | Recognize triggers such as alcohol use;<br>identify helpful neighbors or relatives;<br>save local shelter numbers;<br>pack cash, cards, keys, and identification;<br>practice a mock emergency call and a danger code |
+| During an episode | Activate the plan quickly and discreetly;<br>briefly appease the abuser if safe;<br>use self-defense tools only with extreme caution |
+| After an episode | Family violence is a chronic problem that usually recurs and escalates.<br>Change the locks as soon as possible.<br>Strongly consider a protection order.<br>Tell neighbors and the landlord that the abuser no longer lives there. |
 
 ### Capacity decides the route
 
@@ -441,7 +441,7 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 | **Care coordination and home support** | Local aging services and case management; home care agencies; dementia care support |
 | **Medical and mental health** | Mental health supports; specialty clinics (memory care, pain, substance use, neurology); medical insurance assistance |
 | **Financial and fraud protection** | Bill payment assistance or financial advisors; consumer fraud intervention services |
-| **Legal and conflict resolution** | Elder law attorneys; advance directive assistance; guardianship services; family mediation; local government officials or prosecutors |
+| **Legal and conflict resolution** | Elder law attorneys; advance directive assistance;<br>guardianship services; family mediation;<br>local government officials or prosecutors |
 
 - **Forensic-quality medical documentation:** Document thoroughly with potential legal proceedings in mind: record each injury's **size, location, stage of healing**, and whether it is **consistent with the reported mechanism** (a body diagram helps); photograph significant findings with patient consent; describe hygiene, lab interpretation, functional status, living situation, and concerning caregiver interactions; **quote the patient's own words** and **avoid terms such as "alleges."**
 - **Managing the impaired caregiver:** Caregiver neglect increasingly arises from aging spouses or relatives who have cognitive, physical, psychiatric, or substance-use impairments and lack insight into their limitations. Because the caregiver is usually not your patient, uncover deficits through **teach-back** and **show-me** demonstrations (e.g., observing a wound dressing change) and noticing forgotten instructions across visits. <br><br>Hold a multidisciplinary **family meeting** (in clinic or during an acute hospitalization), encourage the caregiver's own medical evaluation, split care tasks across multiple supporters, and augment the home with equipment (e.g., **Hoyer lifts**), medical transportation, adult day programs, expanded home care, care coordination, and **blister-packed medications**.

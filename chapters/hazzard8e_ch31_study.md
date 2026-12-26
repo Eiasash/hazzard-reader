@@ -211,9 +211,9 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 | Domain | Assessment tool | Scope / scale |
 | :--- | :--- | :--- |
 | **Dietary intake** | Functional Oral Intake Scale (FOIS); International Dysphagia Diet Standardisation Initiative Functional Diet Scale (IDDSI-FDS) | FOIS scores **1** (tube dependent) to **7** (unrestricted oral); IDDSI-FDS maps texture restrictions |
-| **Patient-reported** | Eating Assessment Tool (EAT-10); Swallowing Quality of Life (SWAL-QOL); Sydney Swallow Questionnaire (SSQ); MD Anderson Dysphagia Inventory (MDADI) | EAT-10 (**10** items); SSQ (**17** questions); MDADI for head and neck cancer |
-| **Clinical screening** | **90 mL** water swallow test (WST); Yale Swallow Protocol; Toronto Bedside Swallow Screening Test (TOR-BSST); Timed Water Swallowing Test (TWST); Test of Mastication and Swallowing Solids (TOMASS) | Yale combines cognition, oral motor exam, and 90 mL WST; TOR-BSST for stroke; TWST for neurogenic dysphagia |
-| **Instrumental scales** | Penetration-Aspiration Scale (PAS); Modified Barium Swallow Impairment Profile (MBSImP); Dynamic Imaging Grade of Swallowing Toxicity (DIGEST); Yale Pharyngeal Residue Severity Rating Scale | MBSImP (**17** physiologic components); DIGEST grades safety and efficiency; Yale Residue used on FEES |
+| **Patient-reported** | Eating Assessment Tool (EAT-10);<br>Swallowing Quality of Life (SWAL-QOL);<br>Sydney Swallow Questionnaire (SSQ);<br>MD Anderson Dysphagia Inventory (MDADI) | EAT-10 (**10** items); SSQ (**17** questions); MDADI for head and neck cancer |
+| **Clinical screening** | **90 mL** water swallow test (WST);<br>Yale Swallow Protocol; Toronto Bedside Swallow Screening Test (TOR-BSST);<br>Timed Water Swallowing Test (TWST);<br>Test of Mastication and Swallowing Solids (TOMASS) | Yale combines cognition, oral motor exam, and 90 mL WST; TOR-BSST for stroke; TWST for neurogenic dysphagia |
+| **Instrumental scales** | Penetration-Aspiration Scale (PAS);<br>Modified Barium Swallow Impairment Profile (MBSImP);<br>Dynamic Imaging Grade of Swallowing Toxicity (DIGEST);<br>Yale Pharyngeal Residue Severity Rating Scale | MBSImP (**17** physiologic components); DIGEST grades safety and efficiency; Yale Residue used on FEES |
 | **Global function** | American Speech-Language-Hearing Association National Outcomes Measurement System Functional Communication Measure (ASHA NOMS FCM); Dysphagia Outcome and Severity Scale (DOSS) | Both use **7-point** global functional severity scales |
 
 **How to read swallowing assessment scales (Table 31-1)**
@@ -242,8 +242,8 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 
 | Instrumental study | Strengths & clinical utility | Limitations & risks |
 | :--- | :--- | :--- |
-| **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia; records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose); radiology setting can distract confused patients; barium lacks real-food taste and smell |
-| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients; repeatable; uses real food and liquid; supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction; uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
+| **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia; records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose);<br>radiology setting can distract confused patients;<br>barium lacks real-food taste and smell |
+| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients;<br>repeatable; uses real food and liquid;<br>supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction; uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
 
 **Algorithm — bedside and instrumental dysphagia evaluation (pp. 448–449)**
 

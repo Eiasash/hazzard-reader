@@ -204,7 +204,7 @@ no: Dilute urine reflects water excess or low solute intake and may self-correct
 | Volume status | Causes and diagnostic clues | Book management |
 |---|---|---|
 | Hypovolemic | Gastrointestinal losses, sweating, thiazides, salt-losing nephropathy; orthostasis, weight loss, urine sodium **<20–40 mmol/L** | **0.9% saline** (avoid over-rapid rise once dilute urine resumes) |
-| Euvolemic | SIADH (lung, CNS, malignancy, drugs, postoperative hypotonic fluids), endocrine deficits; European guideline (2014) SIADH criteria: serum osmolality <275 mOsm/kg, urine osmolality >100 mOsm/kg, urine sodium >30 mmol/L, no recent diuretic | Mild asymptomatic (130–135 mmol/L): stopping offending drugs or mild fluid restriction has unclear benefit; severe symptomatic with high urine osmolality: hypertonic saline ± loop diuretic (keep rise ≤8 mmol/L in 24 h); dilute urine may self-correct (p. 587) |
+| Euvolemic | SIADH (lung, CNS, malignancy, drugs, postoperative hypotonic fluids), endocrine deficits; European guideline (2014) SIADH criteria: serum osmolality <275 mOsm/kg, urine osmolality >100 mOsm/kg, urine sodium >30 mmol/L, no recent diuretic | Mild asymptomatic (130–135 mmol/L): stopping offending drugs or mild fluid restriction has unclear benefit;<br>severe symptomatic with high urine osmolality: hypertonic saline ± loop diuretic (keep rise ≤8 mmol/L in 24 h);<br>dilute urine may self-correct (p. 587) |
 | Hypervolemic | Heart failure, cirrhosis, nephrotic syndrome; hypertension, peripheral or pulmonary edema | High-dose loop diuretic plus water restriction |
 
 ### Emergency correction limits

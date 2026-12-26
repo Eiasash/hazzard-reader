@@ -22,8 +22,8 @@ Normal male aging slows response times across arousal, climax, and recovery. Thi
 
 | Relationship to testosterone | Classic age-related changes in the male sexual response cycle |
 | --- | --- |
-| **Unaffected by testosterone** (6 changes) | Longer excitement (plateau) phase; longer interval to ejaculation; fewer and less forceful urethral contractions; lower ejaculatory volume; faster post-orgasm detumescence; longer refractory period |
-| **Possibly affected by testosterone** (4 changes) | Decreased penile rigidity; less well-defined sense of impending orgasm; shorter ejaculatory event and orgasmic phase; increased resolution without ejaculation |
+| **Unaffected by testosterone** (6 changes) | Longer excitement (plateau) phase;<br>longer interval to ejaculation;<br>fewer and less forceful urethral contractions;<br>lower ejaculatory volume;<br>faster post-orgasm detumescence;<br>longer refractory period |
+| **Possibly affected by testosterone** (4 changes) | Decreased penile rigidity;<br>less well-defined sense of impending orgasm;<br>shorter ejaculatory event and orgasmic phase;<br>increased resolution without ejaculation |
 
 **How to read the age-related male sexual changes**
 
@@ -110,11 +110,11 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 | Etiology group | Specific causes and clinical rules |
 | --- | --- |
 | **Neurologic disorders** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>) | Peripheral neuropathy, spinal cord injury, stroke (frequently with ejaculatory problems), temporal lobe epilepsy, and Parkinson disease. About half of men developing multiple sclerosis (MS) present initially with ED, which may appear in exacerbations, resolve in remission, and recur at relapse. |
-| **Chronic renal failure** | Causes ED via vascular disease and autonomic neuropathy; many men with end-stage renal disease (ESRD) are severely hypogonadal. Neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure. |
+| **Chronic renal failure** | Causes ED via vascular disease and autonomic neuropathy;<br>many men with end-stage renal disease (ESRD) are severely hypogonadal.<br>Neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure. |
 | **Hypoxemic COPD** | Chronic obstructive pulmonary disease (COPD) with low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide; oxygen therapy may improve erectile function in some hypoxemic men. |
 | **Non-testosterone endocrine** | Hypercortisolemia, hypothyroidism (delayed ejaculation), and hyperthyroidism (premature ejaculation) are associated with low libido and ED. Normalizing thyroid status often improves function, taking up to 6 months after achieving a euthyroid state. |
-| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH); sildenafil improved both in one study. Transurethral resection of the prostate (TURP) seldom causes ED. Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED, whereas 2026 European Association of Urology (EAU) guidelines find no proof it raises unassisted recovery. Pelvic radiation causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
-| **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight. Smoking impairs smooth muscle and accelerates atherosclerosis; heavy alcohol (> 3 drinks/day) is linked to ED. |
+| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED, whereas 2026 European Association of Urology (EAU) guidelines find no proof it raises unassisted recovery. Pelvic radiation causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
+| **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight.<br>Smoking impairs smooth muscle and accelerates atherosclerosis;<br>heavy alcohol (> 3 drinks/day) is linked to ED. |
 | **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially SSRIs, venlafaxine, and tricyclics). |
 
 **How to read the causes of erectile dysfunction**
@@ -165,7 +165,7 @@ no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with al
 | --- | --- | --- |
 | **Intracavernous injection:** alprostadil (prostaglandin E1, PGE1) or papaverine ± phentolamine | 65%–90% (<a href="?chapter=37#book-table-37-3">Table 37-3</a>) | PGE1 relaxes smooth muscle via cyclic adenosine monophosphate and avoids the PDE-5 inhibitor and nitrate interaction in cardiac-cleared men still needing nitrates. Side effects include mild penile pain (10%–15%), penile fibrosis, and prolonged erections/priapism. |
 | **Transurethral alprostadil (PGE1)** | 45%–65% | Inserted into the urethra followed by vigorous penile massage. Side effects include mild pain, minor urethral bleeding, dizziness, and hypotension. |
-| **Vacuum erection devices (VEDs)** | 75%–90% erection (65%–70% satisfaction) | Negative pressure draws blood into the penis; the base constriction ring must not stay on for **> 30 minutes**. Only ~12% choose VEDs initially (pain, inconvenience, premature loss of rigidity); Hazzard advises caution with anticoagulants, whereas 2026 EAU guidelines consider anticoagulation and bleeding disorders a contraindication. |
+| **Vacuum erection devices (VEDs)** | 75%–90% erection (65%–70% satisfaction) | Negative pressure draws blood into the penis;<br>the base constriction ring must not stay on for **> 30 minutes**.<br>Only ~12% choose VEDs initially (pain, inconvenience, premature loss of rigidity);<br>Hazzard advises caution with anticoagulants, whereas 2026 EAU guidelines consider anticoagulation and bleeding disorders a contraindication. |
 | **Penile prosthetic implants** | Low 5-year inflatable failure | Semirigid (noninflatable) or inflatable designs. **Infection (< 1% to 16%)** is the most significant complication. |
 | **Oral alpha-adrenergic blockers** (yohimbine, phentolamine) | 10%–20% | Rarely used because of low efficacy. |
 

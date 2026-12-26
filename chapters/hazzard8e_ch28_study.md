@@ -209,13 +209,13 @@ None of the **major guidelines** recommends a drug to prevent POD. These panels 
 | Preoperative cognitive screening | Recommended by every panel | Universal consensus |
 | Multicomponent nonpharmacologic care | Recommended by AGS, ACS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
 | Medication avoidance | AGS, ACS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
-| Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI); regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI); cerebral perfusion: recommended (ESA, ASA) |
+| Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI);<br>regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI);<br>cerebral perfusion: recommended (ESA, ASA) |
 
 **Geriatric perioperative medication thresholds, precautions, and avoided drugs**
 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
-| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (especially >4 mg); avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
+| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours;<br>haloperidol 0.5–1 mg every 6 hours;<br>metoclopramide 5 mg IV once;<br>propofol or aprepitant | Avoid dexamethasone (especially >4 mg);<br>avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine.<br>Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
 | CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
 

@@ -64,7 +64,7 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
 
 | CS subtype / complication (pp. 2329–2330; Fig. 316-3) | Epidemiology & timing | Key diagnostic & management pearls |
 | :--- | :--- | :--- |
-| **Predominant RV infarction** | **~5%** of MI-CS (proximal RCA) | High RA pressure, RV dilation/dysfunction, mild/moderate LV depression. Optimize **RA pressure to 10–15 mmHg** with cautious fluids—**avoid excess fluid** (shifts septum into LV); add catecholamines, early reperfusion, ± right-sided MCS |
+| **Predominant RV infarction** | **~5%** of MI-CS (proximal RCA) | High RA pressure, RV dilation/dysfunction, mild/moderate LV depression.<br>Optimize **RA pressure to 10–15 mmHg** with cautious fluids—**avoid excess fluid** (shifts septum into LV);<br>add catecholamines, early reperfusion, ± right-sided MCS |
 | **Acute severe MR** | **~7%**; papillary muscle dysfunction/rupture (day 1 + second peak days later) | Systolic murmur + echo confirmation. **Afterload reduction (IABP ± vasodilators)** as bridge to **early mitral repair/replacement** (or percutaneous edge-to-edge repair) |
 | **Ventricular septal rupture (VSR)** | **0.2%** in reperfusion era (1–2% prior); median **24 h** (up to 2 wk); **>80% mortality** with CS | Echo shows L→R shunt/septal defect. Bridge with **IABP or active MCS** → **surgical or percutaneous umbrella closure** (heart-team decision) |
 | **Free wall rupture** | **~2%**; mostly **first week** post-MI | Sudden **PEA** (loss of pulse/BP with sinus rhythm) from tamponade, or subacute CS if temporarily sealed → emergent pericardiocentesis + **definitive surgical repair** |

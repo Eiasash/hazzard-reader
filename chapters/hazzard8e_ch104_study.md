@@ -224,7 +224,7 @@ In Hazzard, recently hospitalized patients with severe pneumonia and prior CDI w
 | Intraabdominal infection | Ampicillin-sulbactam + gentamicin, piperacillin-tazobactam, or carbapenem | Surgery needed for ischemia or abscess |
 | Outpatient bacterial diarrhea | Oral rehydration primary (fluoroquinolone if treated) | Never treat Shiga toxin |
 | Outpatient cellulitis / ulcer | Amoxicillin-clavulanate or cephalexin (+ TMP-SMX/minocycline if pus). Deep ulcer: amoxicillin-clavulanate + TMP-SMX, or fluoroquinolone + linezolid | About half of *S. aureus* is MRSA |
-| Inpatient cellulitis / foot | Cellulitis: ampicillin-sulbactam (+ clindamycin for group A *Streptococcus* or vancomycin for MRSA). Infected diabetic foot: ampicillin-sulbactam or ertapenem + vancomycin; septic foot: vancomycin + piperacillin-tazobactam or a carbapenem | No ulcer inflammation = no antibiotics |
+| Inpatient cellulitis / foot | Cellulitis: ampicillin-sulbactam (+ clindamycin for group A *Streptococcus* or vancomycin for MRSA).<br>Infected diabetic foot: ampicillin-sulbactam or ertapenem + vancomycin;<br>septic foot: vancomycin + piperacillin-tazobactam or a carbapenem | No ulcer inflammation = no antibiotics |
 | IV catheter / surgical wound | Catheter: vancomycin (+ cefepime if immunocompromised). Severe wound: vancomycin + piperacillin-tazobactam or carbapenem | Reopen wound and drain thrombophlebitis |
 
 Special adjustments guide empiric coverage across major syndromes. Cover *Pseudomonas aeruginosa* during inpatient CAP in structural lung disease or severe COPD. Severe chronic obstructive pulmonary disease (COPD) means forced expiratory volume in 1 second (FEV₁) <30% predicted. Add ampicillin for *Listeria* in meningitis after age 50.
@@ -533,7 +533,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **First-line CDI drug** | Lists oral vancomycin first-line (notes fidaxomicin is equivalent for cure with lower relapse, limited by cost) and gives no creatinine cutoff [[p. 1672](?chapter=104#p1672)]. | Explicitly prefers **fidaxomicin** 200 mg BID × 10 d (vancomycin if cost is an issue); defines severe CDI at **Cr >1.5 mg/dL**; lists **bezlotoxumab 10 mg/kg IV × 1** for recurrences |
+| **First-line CDI drug** | Lists oral vancomycin first-line (notes fidaxomicin is equivalent for cure with lower relapse, limited by cost) and gives no creatinine cutoff [[p. 1672](?chapter=104#p1672)]. | Explicitly prefers **fidaxomicin** 200 mg BID × 10 d (vancomycin if cost is an issue);<br>defines severe CDI at **Cr >1.5 mg/dL**;<br>lists **bezlotoxumab 10 mg/kg IV × 1** for recurrences |
 
 - **Diarrhea criteria, LTC spread, and lab clues:** Clinically significant diarrhea is **>3 watery, loose, or unformed stools/day for ≥48 hours**, and nearly **20%** of nursing-home deaths are associated with dehydration. **More than one-third** of nursing-home residents acquire *C. difficile* within **2 weeks** of antibiotic therapy (spores spread via hands and devices such as feeding tubes and thermometers). Peripheral **WBC >30,000/mm³** suggests (though is not specific for) CDI.
 - **Two-step CDI testing algorithm:** Test only new-onset loose stools conforming to the container (not laxative-induced). Begin with **NAAT** (a negative NAAT excludes CDI, whereas a positive NAAT cannot distinguish active disease from asymptomatic carriage), followed by a **toxin A/B antigen test**—a positive toxin supports active CDI, while a negative toxin suggests carriage, though antigen sensitivity is only **70%–80%** (monitor clinically if diarrhea persists). Endoscopy is not a substitute (pseudomembranes are frequently absent and right-sided disease may be missed).
@@ -546,8 +546,8 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 | **Initial episode, mild or moderate** | WBC <15,000/µL (printed /mL) and Cr <1.5 mg/dL | Fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue); metronidazole not recommended for older adults |
 | **Severe episode** | WBC ≥15,000/µL (printed /mL) or Cr >1.5 mg/dL | Consider transfer to monitored setting; fidaxomicin 200 mg BID × 10 days (preferred) or oral vancomycin 125 mg QID × 10 days (if cost is an issue) |
 | **Severe episode, complicated** | Hypotension, shock, ileus, or megacolon | Transfer to hospital immediately for ICU care and surgical consultation |
-| **First recurrence** | — | Consider subspecialty consult; preferred: fidaxomicin 200 mg BID × 10 days or 20-day fidaxomicin pulse; alternative: 20-day vancomycin pulse/taper; consider bezlotoxumab 10 mg/kg IV × 1 |
-| **Second recurrence** | — | Subspecialty consult recommended; preferred: fidaxomicin 200 mg BID × 10 days, 20-day fidaxomicin pulse, or 20-day vancomycin pulse/taper; consider fecal microbiota transplantation; alternative: consider bezlotoxumab 10 mg/kg IV × 1 |
+| **First recurrence** | — | Consider subspecialty consult;<br>preferred: fidaxomicin 200 mg BID × 10 days or 20-day fidaxomicin pulse;<br>alternative: 20-day vancomycin pulse/taper;<br>consider bezlotoxumab 10 mg/kg IV × 1 |
+| **Second recurrence** | — | Subspecialty consult recommended;<br>preferred: fidaxomicin 200 mg BID × 10 days, 20-day fidaxomicin pulse, or 20-day vancomycin pulse/taper;<br>consider fecal microbiota transplantation;<br>alternative: consider bezlotoxumab 10 mg/kg IV × 1 |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 549–551</p>
 

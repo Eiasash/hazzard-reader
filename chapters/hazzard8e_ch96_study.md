@@ -24,7 +24,7 @@ Alongside classic laboratory pathways, physiologic clotting occurs on cell surfa
 | Initiation | TF–FVIIa (extrinsic tenase) | Activates factor IX (FIX) and factor X (FX). Activated FX (FXa) then turns a little prothrombin (factor II [FII]) into thrombin (factor IIa [FIIa]). |
 | Amplification | Trace thrombin on platelets | Activates platelets, factor V (FV), factor VIII (FVIII), and factor XI (FXI) |
 | Propagation | Intrinsic tenase (FIXa:FVIIIa) and prothrombinase (FXa:FVa) | Together they make a large amount of FXa and a burst of thrombin. Activated factor XIII (FXIIIa) cross-links fibrin. |
-| Termination | Antithrombin (AT), protein C/S, tissue factor pathway inhibitor (TFPI) | AT inhibits thrombin and FXa. Activated protein C with protein S inactivates FVa and FVIIIa. TFPI blocks TF–FVIIa and FXa. |
+| Termination | Antithrombin (AT), protein C/S, tissue factor pathway inhibitor (TFPI) | AT inhibits thrombin and FXa.<br>Activated protein C with protein S inactivates FVa and FVIIIa.<br>TFPI blocks TF–FVIIa and FXa. |
 
 Endothelial **tissue plasminogen activator (tPA)** converts plasminogen to plasmin. Plasmin then cleaves cross-linked fibrin into soluble degradation products, including D-dimer. Plasminogen activator inhibitor-1 (PAI-1) blocks tPA, whereas α2-antiplasmin (α2AP) inhibits plasmin.
 
@@ -93,7 +93,7 @@ Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopen
 
 | Mechanism | Key causes |
 | :--- | :--- |
-| Decreased production | Vitamin B12 deficiency (up to 24%) and folate deficiency (up to 10%) in older adults. Myelodysplastic syndromes (MDS): the median age at diagnosis is over 65, and onset before 50 is very uncommon. Marrow failure (aplastic anemia, paroxysmal nocturnal hemoglobinuria [PNH]) or marrow infiltration, drugs, alcohol and infection. |
+| Decreased production | Vitamin B12 deficiency (up to 24%) and folate deficiency (up to 10%) in older adults.<br>Myelodysplastic syndromes (MDS): the median age at diagnosis is over 65, and onset before 50 is very uncommon.<br>Marrow failure (aplastic anemia, paroxysmal nocturnal hemoglobinuria [PNH]) or marrow infiltration, drugs, alcohol and infection. |
 | Increased destruction | Primary or secondary ITP, systemic lupus erythematosus (SLE), antiphospholipid syndrome (APS), heparin-induced thrombocytopenia (HIT), drug-induced thrombocytopenia (DITP), infection, DIC, mechanical valves, thrombotic thrombocytopenic purpura (TTP) |
 | Sequestration / other | Chronic liver disease, hypersplenism, spurious thrombocytopenia (pseudothrombocytopenia), dilutional thrombocytopenia after massive packed red blood cell resuscitation |
 
@@ -190,7 +190,7 @@ In patients with a **first VTE episode**, recent hospitalization is the most com
 | Factor V Leiden (FVL) | 5% unselected White; 3- to 5-fold risk | Arg506Gln mutation resists activated protein C; incomplete penetrance |
 | Prothrombin G20210A | ~2% unselected White; 3-fold risk | Raises prothrombin levels by 30% |
 | Protein C, protein S, AT deficiencies | 0.02%–0.3% prevalence | Uncommon inherited anticoagulant deficiencies |
-| Antiphospholipid syndrome (APS) | Arterial and venous thrombosis; can cause thrombocytopenia | Persistent lupus anticoagulant, immunoglobulin M (IgM) or IgG anticardiolipin, or anti-β2-glycoprotein I antibodies. Repeat a positive test after at least 12 weeks to confirm. Routine screening is not recommended. |
+| Antiphospholipid syndrome (APS) | Arterial and venous thrombosis; can cause thrombocytopenia | Persistent lupus anticoagulant, immunoglobulin M (IgM) or IgG anticardiolipin, or anti-β2-glycoprotein I antibodies.<br>Repeat a positive test after at least 12 weeks to confirm.<br>Routine screening is not recommended. |
 | Postmenopausal hormone replacement therapy (HRT) | Nearly 3-fold risk | Highest VTE risk in the first year |
 | Myeloproliferative neoplasms | Arterial and venous thrombosis | Janus kinase-2 (JAK2) V617F mutation favors splanchnic veins (hepatic, portal, splenic, mesenteric) |
 | Malignancy | A four- to sevenfold risk. Cancer patients account for up to 20% of all VTEs. | Prothrombotic drugs include lenalidomide, cisplatin and L-asparaginase. |
@@ -308,7 +308,7 @@ The **HAS-BLED** score estimates bleeding risk during anticoagulation. It assign
 
 | HAS-BLED points | Risk factors |
 | :--- | :--- |
-| 1 point each | Hypertension (`SBP >160 mm Hg`); stroke; bleeding history (hospitalization, hemoglobin drop `>2 g/dL` [`>20 g/L`], or transfusion); labile INR (time in therapeutic range [TTR] `<60%`); elder (`age >65`) |
+| 1 point each | Hypertension (`SBP >160 mm Hg`);<br>stroke; bleeding history (hospitalization, hemoglobin drop `>2 g/dL` [`>20 g/L`], or transfusion);<br>labile INR (time in therapeutic range [TTR] `<60%`); elder (`age >65`) |
 | 1–2 points each | Abnormal liver (cirrhosis, bilirubin `>2×` upper limit of normal [ULN], transaminases/alkaline phosphatase `>3× ULN`) or kidney function (dialysis, transplant, creatinine `≥2.26 mg/dL` [`≥200 µmol/L`]); drugs (antiplatelets/NSAIDs) or alcohol (`>8 drinks/week`) |
 
 **How to read the HAS-BLED bleeding risk score**
@@ -328,7 +328,7 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 | Anticoagulant | Reversal agent | Key clinical note |
 | :--- | :--- | :--- |
 | UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
-| Warfarin | Vitamin K and four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K takes about 24 hours to reverse it. In vitamin K deficiency, 10 mg of parenteral vitamin K restores clotting-factor levels within 8–10 h, as in Harrison [p. 935]. Treatment with vitamin K is supplemented with 4F-PCC. Serious bleeding needs 5–10 mg of vitamin K by slow IV infusion, as in Harrison [p. 952] |
+| Warfarin | Vitamin K and four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K takes about 24 hours to reverse it.<br>In vitamin K deficiency, 10 mg of parenteral vitamin K restores clotting-factor levels within 8–10 h, as in Harrison [p. 935].<br>Treatment with vitamin K is supplemented with 4F-PCC.<br>Serious bleeding needs 5–10 mg of vitamin K by slow IV infusion, as in Harrison [p. 952] |
 | Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
 | Factor Xa inhibitors | Andexanet alfa (or four-factor PCC if unavailable) | For life-threatening or uncontrolled bleeding on rivaroxaban or apixaban; see the line below |
 
@@ -344,7 +344,7 @@ Evaluate every hospitalized older adult individually for VTE prophylaxis. In hos
 | :--- | :--- |
 | 3 points each | Active malignancy (ongoing treatment or within 6 months); previous VTE; immobilization `≥3 days`; known thrombophilia |
 | 2 points | Recent trauma or surgery (`≤1 month`) |
-| 1 point each | Age `≥70 years`; cardiac or respiratory failure; acute ischemic stroke or myocardial infarction; acute infection or rheumatologic disease; obesity (body mass index [BMI] `>30 kg/m²`); active hormonal treatment |
+| 1 point each | Age `≥70 years`; cardiac or respiratory failure;<br>acute ischemic stroke or myocardial infarction;<br>acute infection or rheumatologic disease;<br>obesity (body mass index [BMI] `>30 kg/m²`);<br>active hormonal treatment |
 
 **How to read the Padua Prediction Score for VTE prophylaxis**
 

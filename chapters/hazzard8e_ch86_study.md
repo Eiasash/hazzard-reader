@@ -119,7 +119,7 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 | Drug | Injury pattern | Key clinical features |
 |---|---|---|
 | Acetaminophen | Zone 3 hepatocellular necrosis (Figure 86-1C) | Fatal at **15–25 g**; thiol therapy within **12 hours** often prevents major injury |
-| Isoniazid | Hepatocellular necrosis (Figure 86-1D) | Hepatitis occurs in 21 of 1000, and 5% to 10% of those cases are fatal. ALT rises in 10% to 36% during the first 10 weeks. It is second only to acetaminophen as a drug cause of liver transplantation (LT). |
+| Isoniazid | Hepatocellular necrosis (Figure 86-1D) | Hepatitis occurs in 21 of 1000, and 5% to 10% of those cases are fatal.<br>ALT rises in 10% to 36% during the first 10 weeks.<br>It is second only to acetaminophen as a drug cause of liver transplantation (LT). |
 | Methotrexate | Macrovesicular steatosis, periportal fibrosis (Figure 86-1A) | Requires regular LFT monitoring and alcohol avoidance |
 | Amiodarone | Phospholipidosis | Abnormal LFTs in **15%–80%**; injury can progress even after stopping |
 | Valproate, tetracyclines | Microvesicular steatosis (Figure 86-1B); tetracyclines also necrosis | Reflects mitochondrial injury; tetracycline toxicity rare with newer oral forms |
@@ -356,7 +356,7 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 | Cyst type | Cytology, amylase & CEA | Malignancy risk & management |
 |---|---|---|
 | Pseudocyst | Inflammatory cells; amylase **above 250 U/L**, CEA **below 192 ng/mL** | None; post-pancreatitis, drain only if symptomatic |
-| Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **below 250 U/L**, CEA **below 10 ng/mL** | The risk is extremely low. It is nearly 30% of cystic neoplasms and is commonest in women over 70. It has a central scar. |
+| Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **below 250 U/L**, CEA **below 10 ng/mL** | The risk is extremely low.<br>It is nearly 30% of cystic neoplasms and is commonest in women over 70.<br>It has a central scar. |
 | Mucinous cystic neoplasm (MCN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | The malignancy risk is **up to 20%**. It has peripheral calcification and no duct link. **Resect** it if the patient is fit. |
 | Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | Main-duct risk is **50%**, so **resect**. Branch-duct risk is **10%**, so resect or monitor. It communicates with the duct. |
 

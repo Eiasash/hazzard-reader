@@ -157,7 +157,7 @@ Off-label gabapentin and pregabalin are widely used and also treat comorbid neur
 | Drug class | Agents and daily doses | Clinical role and key cautions |
 | --- | --- | --- |
 | Alpha-2-delta ligands | Gabapentin enacarbil 600–1,200 mg, gabapentin 100–1,800 mg, pregabalin 300 mg | First-line option favored by recent guidelines, helps neuropathy, renal adjustment, drowsiness and suicidality |
-| Dopamine agonists | Ropinirole 0.25–4 mg or a rotigotine patch. For pramipexole, start 0.125 mg once daily, 2–3 hours before bed. For RLS the label stops at 0.5 mg. The 2 mg upper dose in the book is an error for RLS<span class="study-source-link"> (pramipexole label, §2.3)</span>. | Watch for augmentation and disinhibition. |
+| Dopamine agonists | Ropinirole 0.25–4 mg or a rotigotine patch.<br>For pramipexole, start 0.125 mg once daily, 2–3 hours before bed.<br>For RLS the label stops at 0.5 mg.<br>The 2 mg upper dose in the book is an error for RLS<span class="study-source-link"> (pramipexole label, §2.3)</span>. | Watch for augmentation and disinhibition. |
 | Levodopa | Carbidopa/levodopa 25/100 to 25/200 mg | Occasional use only, high augmentation |
 | Benzodiazepines | Clonazepam 0.25–2 mg, temazepam 15–30 mg | Limited evidence, falls and cognitive risk |
 | Low-dose opioids | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid with other central nervous system depressants |
@@ -583,9 +583,9 @@ Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect tak
 
 | Component | Therapy description and geriatric adaptations |
 | --- | --- |
-| **Sleep restriction therapy** | Limits time in bed to match actual sleep duration. In older adults, gradual adjustments (reducing time in bed by 15–30 min or extending total sleep time by 30 min) may be safer; restrict or schedule naps and consider safety (e.g., driving) |
+| **Sleep restriction therapy** | Limits time in bed to match actual sleep duration.<br>In older adults, gradual adjustments (reducing time in bed by 15–30 min or extending total sleep time by 30 min) may be safer;<br>restrict or schedule naps and consider safety (e.g., driving) |
 | **Stimulus control** | Rebuilds bed–sleep association by avoiding nonsleep activities in bed (TV, smartphones) and leaving bed if unable to sleep. Use counter-control alternatives (music, meditation) when mobility is limited |
-| **Sleep hygiene** | Avoid caffeine, alcohol, and heavy meals near bedtime; maintain a cool, dark, quiet room. Older adults may need to stop caffeine and alcohol earlier due to slower metabolism; rarely sufficient alone |
+| **Sleep hygiene** | Avoid caffeine, alcohol, and heavy meals near bedtime;<br>maintain a cool, dark, quiet room.<br>Older adults may need to stop caffeine and alcohol earlier due to slower metabolism;<br>rarely sufficient alone |
 | **Cognitive therapy** | Reframes unhelpful sleep thoughts to lower anxiety and support behavioral strategies. Flashcards with helpful thoughts can aid patients with cognitive impairment |
 | **Relaxation techniques** | Progressive muscle relaxation, guided imagery, diaphragmatic breathing, meditation, and biofeedback; adapt for physical limitations |
 

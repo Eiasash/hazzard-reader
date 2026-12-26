@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1053",
+      "date": "2026-12-26",
+      "changes": [
+        "In the tables of the Study pages a long cell now shows one thought a line, not a block of text.",
+        "About 450 more practice explanations are short: the reason for the answer first, then one or two sentences for each choice.",
+        "45 practice questions moved to the exam topic they belong to."
+      ]
+    },
+    {
       "version": "v1052",
       "date": "2026-12-26",
       "changes": [

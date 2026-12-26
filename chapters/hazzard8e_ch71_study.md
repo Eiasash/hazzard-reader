@@ -65,7 +65,7 @@ Priorities shift as serious illness evolves. Clinicians can adapt one flexible s
 | 2. Clarify understanding and preferences | Ask what the patient or incapacitated patient's surrogate has heard about the illness. Separately clarify information preference (detail level and recipient) and decision-making preference (independent, shared, or clinician-led), as a significant minority decline full detail. |
 | 3. Educate and explore values | Deliver short, jargon-free chunks using ASK–TELL–ASK. Before weighing interventions, explore psychosocial burden, what gives life meaning (including quantity-versus-quality trade-offs), and hopes and concerns about worsening illness. |
 | 4. Respond to emotions | Address emotional cues before returning to clinical facts. Pair nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements. |
-| 5. Guide decision-making | Present goal-concordant options; clinicians need not offer every technically possible option. Confirm goals, ask permission before recommending (such as home hospice or symptom control over CPR), and expect major transitions (hospice, nursing home) to span multiple visits. |
+| 5. Guide decision-making | Present goal-concordant options;<br>clinicians need not offer every technically possible option.<br>Confirm goals, ask permission before recommending (such as home hospice or symptom control over CPR), and expect major transitions (hospice, nursing home) to span multiple visits. |
 | 6. Summarize and plan | Review decisions, invite questions, and set concrete follow-up. Reaffirm nonabandonment regardless of chosen goals, thank the patient, and frame planning as an ongoing partnership. |
 
 **Workflow — six-step serious-illness communication pathway (p. 1090–1092)**
@@ -125,7 +125,7 @@ In the last 3 months of life, **proxies who understood the poor prognosis and ex
 | --- | --- |
 | 1. Background and advance directive | Review written ADs and prior patient–surrogate talks; honor applicable AD preferences in most situations. |
 | 2. Substituted judgment | When directives do not resolve the choice, bring the patient's voice in (*"Tell us about your mother"*, *"What would she choose if she could tell us?"*), easing surrogate guilt. |
-| 3. Best-interest standard | Only if no reasonable basis exists to infer wishes, weigh pain, suffering, benefit, and impairments within the patient's relationships, culture, and spirituality (*"What do you think is best?"*). Values-informed clinician recommendations are encouraged; escalate persistent ethical conflict to institutional ethics or medical center administration. |
+| 3. Best-interest standard | Only if no reasonable basis exists to infer wishes, weigh pain, suffering, benefit, and impairments within the patient's relationships, culture, and spirituality (*"What do you think is best?"*).<br>Values-informed clinician recommendations are encouraged;<br>escalate persistent ethical conflict to institutional ethics or medical center administration. |
 
 **Algorithm — surrogate decision-making hierarchy for an incapacitated patient (p. 1092–1093)**
 
@@ -146,7 +146,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 | --- | --- | --- |
 | Patient's Rights Law (1996). | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
-| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a)); final stage **≤2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). Without capacity: food may be withheld only in the final stage; fluids only if they cause suffering or harm (§§16–17). |
+| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage **≤2 weeks** (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding or non-renewal of cyclic treatment (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if they cause suffering or harm (§§16–17). |
 
 ### Discussing prognosis in multimorbidity
 
