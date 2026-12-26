@@ -108,6 +108,7 @@ Food, housing, safety and critical medicines usually come first: call the social
 | The patient has | What he gets |
 |---|---|
 | **PHQ-9 of 5 to 9, or minor depression** | **No drug**: none has shown a benefit. Offer support, guided self-help or behavioral activation. |
+| **An anxiety disorder as well** | That is its own reason for an antidepressant. |
 | **Moderate major depression** | **He chooses** psychotherapy, a drug or both. Drugs can cause falls and low sodium: psychotherapy alone is an option. |
 | **Severe major depression** | A drug, alone or with psychotherapy. |
 | **Dementia** | The benefit is doubtful: drugs generally do not work. You may try one in clear-cut major depression, but continue it only if the benefit is measurable. |
@@ -138,6 +139,7 @@ Start with an SSRI, but not **paroxetine**.
 | Confusion or large prostate | Avoid **paroxetine**<br>**Exam:** citalopram instead | Anticholinergic: delirium, urinary retention |
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
 | Tramadol | Avoid SSRIs and **venlafaxine** | Serotonin syndrome |
+| NSAID or anticoagulant | SSRIs with care | Can cause bleeding from the gut |
 | Seizures or psychosis | Avoid **bupropion** | Seizures, but no orthostatic hypotension |
 | High blood pressure | **Venlafaxine** with care | Rises with the dose |
 | Low sodium or falls | SSRIs and SNRIs with care | Can worsen both: check **everyone's** sodium at start and dose changes |
@@ -147,6 +149,11 @@ Start with an SSRI, but not **paroxetine**.
 Daily maximum above age 60: citalopram **20 mg**, escitalopram **10 mg**, sertraline **200 mg**. Now, UK and Israel: the citalopram and escitalopram limits apply above 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
 
 Any serotonergic antidepressant can cause **serotonin syndrome**, more often with a second serotonergic drug. It is fast and shaky, with clonus. Neuroleptic malignant syndrome is slow, with rigidity, fever and high CPK. **Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
+
+**When he starts a drug**
+
+- He should drive with extra caution until he knows how it affects him.
+- **New agitation**, also after a change of treatment: ask about suicidal thoughts. If it is marked or lasts, review the drug<span class="study-source-link"> (NICE, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=60#p929">Hazzard Ch. 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=103#p1653">Ch. 103 p. 1653</a>; Harrison 22e, pp. 1956, 3517, 3666; AGS Beers Criteria, 2023; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024; citalopram (Celexa) label (FDA), 2023; mirtazapine (Remeron) label (FDA), 2025; citalopram and escitalopram labels (Israel), 2021; MHRA, citalopram and escitalopram and the QT interval, 2011; Medsafe, neuroleptic malignant syndrome or serotonin syndrome, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 4x · 2024, 2022, 2020</a></p>
@@ -158,6 +165,8 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 3. If he tolerates it, **raise the dose** gradually before you switch or add. **Exam:** sertraline goes from 50 to 100 mg. Escitalopram goes from 5 to 10 mg.
 4. If he cannot bear it, change to another class.
 5. If two adequate trials failed, adding aripiprazole helps more than switching to bupropion.
+
+**Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
 
 Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.
 
@@ -210,6 +219,7 @@ Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**, and tricyclics ov
 |---|---|
 | **Not improving, or getting worse** | Consider a psychiatrist, also for ECT or complex drug combinations. |
 | **Cognitive impairment or complex illness** | Geriatric psychiatry may be best, as in bipolar or psychotic depression. |
+| **More severe, at significant risk of suicide or self-neglect** | Consider a crisis team that treats him at home, also for early discharge. If this support is not enough, consider admission<span class="study-source-link"> (NICE, 2022)</span>. |
 
 In a **nursing home**, offer choices, meaningful activity and company, and reduce noise. Reminiscence therapy works well there.
 
@@ -219,7 +229,7 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 
 About **5%** of older adults have major depression, fewer than in other age groups.
 
-Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling.
+Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling. If chronic depression limits his personal and social life, consider regular contact with a **trained volunteer**, added to his drug or psychotherapy<span class="study-source-link"> (NICE, 2022)</span>.
 
 Erikson: midlife sets generativity against stagnation (care). Later life sets ego integrity against despair (wisdom).
 
@@ -227,19 +237,20 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 
 ## Book quirks
 
-- Printed PHQ-9 diagnostic table labels major depression Moderate at 15–19 and Severe at 20, writes 5 instead of ≥5 symptoms, and allows drugs for minor depression whereas prose states no benefit.
+- Printed PHQ-9 diagnostic table labels major depression Moderate at 15–19 and Severe at 20, writes 5 instead of ≥5 symptoms, and allows drugs for minor depression after one or more months without improvement, whereas prose states no benefit.
 - ECT text prints 3–6 treatments/week for 2–4 weeks, whereas standard practice is 2–3/week for 6–12 total sessions.
 - Ch 8 (p. 123) prints the PHQ-9 cutoff as "more than 10"; the instrument's cutoff is ≥10.
+- The antidepressant table<span class="study-source-link"> (<a href="?chapter=60#p929">Ch. 60, p. 929</a>)</span> prints low blood pressure and high sedation for bupropion, but bupropion has no sedating or orthostatic side effects<span class="study-source-link"> (Harrison 22e, p. 3666)</span>.
 
 ## Key numbers
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Major or minor depression | Major: 5 or more symptoms on the Patient Health Questionnaire (PHQ-9).<br>Minor: 2 to 4. No drug.<br>Both need item 1 or 2. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Major or minor depression | Major: 5 or more symptoms on the Patient Health Questionnaire (PHQ-9).<br>Minor: 2 to 4. No drug.<br>Both need item 1 or 2. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Which PHQ-9 answers count | A symptom counts on more than half the days. Item 9, thoughts of self-harm, counts if present at all.<br>Function must be impaired too. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a></span> · <span class="exam-chip">2025, 2024</span> |
 | PHQ-9 total score | A score of 10 or more has a sensitivity of 88% and a specificity of 88% for major depression.<br>Mild from 5, moderate from 10, moderately severe from 15, severe from 20. | <span class="study-source-link">Kroenke, 2001, <a href="?chapter=65#p1012">p. 1012</a>; Kroenke, 2001</span> · <span class="exam-chip">2026, 2020</span> |
-| Selective serotonin reuptake inhibitor (SSRI): dose limits | Daily, over age 60.<br>Escitalopram: start with 5 mg, at most 10 mg.<br>Sertraline: start with 25 mg, at most 200 mg. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>; MHRA 2011</span> · <span class="exam-chip">2022</span> |
-| Citalopram and the QT interval | Start with 5 to 10 mg a day. Over age 60, at most 20 mg: more prolongs it.<br>UK and Israeli labels now: over 65, escitalopram too. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> · <span class="exam-chip">2022</span> |
+| Selective serotonin reuptake inhibitor (SSRI): dose limits | Daily, over age 60.<br>Escitalopram: start with 5 mg, at most 10 mg.<br>Sertraline: start with 25 mg, at most 200 mg. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> · <span class="exam-chip">2022</span> |
+| Citalopram and the QT interval | Start with 5 to 10 mg a day. Over age 60, at most 20 mg: more prolongs it.<br>UK and Israeli labels now: over 65, escitalopram too. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>; MHRA 2011; Israeli leaflets 2021</span> · <span class="exam-chip">2022</span> |
 | Response to ECT | With electroconvulsive therapy (ECT), over 80% respond and over 60% reach remission, in most studies.<br>ECT is safe, with few side effects. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Paroxetine in an older patient | Avoid it. It is anticholinergic and may cause delirium.<br>In the exam, citalopram was preferred over it. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>, <a href="?chapter=60#p930">Ch. 60, p. 930</a></span> · <span class="exam-chip">2024, 2022</span> |
 | When an antidepressant works | Most take 6 to 8 weeks to show a measurable effect.<br>The placebo response is large, especially in less severe depression. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2026, 2025</span> |
@@ -247,7 +258,7 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 | Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
 | Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
 | Tolerated drug, no full response | Sertraline: raise it gradually from 50 to 100 mg a day, judge after some weeks.<br>Escitalopram with a partial gain: from 5 to 10 mg. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2022, 2020</span> |
-| Tramadol with an antidepressant | With an SSRI or venlafaxine it can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2020</span> |
+| Tramadol with an antidepressant | Avoid it with an SSRI or venlafaxine: together they can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a>, <a href="?chapter=103#p1653">Ch. 103, p. 1653</a></span> · <span class="exam-chip">2020</span> |
 | Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death. Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
 | Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
 | How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
