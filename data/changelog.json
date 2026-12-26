@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1080",
+      "date": "2026-12-26",
+      "changes": [
+        "One count of the past exams now orders the whole site: all 800 subspecialty questions since 2020, each counted once. Chapters, Weak, Today, Key numbers, flashcards and search use it.",
+        "Israeli law: the page is rewritten in the order you need it, from the decision at the bedside to the numbers.",
+        "Nine Summaries are rewritten in the order you meet the patient: Incontinence, Parkinson Disease, Constipation, COPD, Pain Management, Pneumonia and Tuberculosis, Valvular Heart Disease, Perioperative Care, Aging of the Kidney.",
+        "From more practice questions, Read the Summary opens the line that answers them."
+      ]
+    },
+    {
       "version": "v1079",
       "date": "2026-12-26",
       "changes": [
