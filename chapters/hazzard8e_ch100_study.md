@@ -330,6 +330,13 @@ The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when a
 
 > Current practice (not the book): Exam: at least 3 of the 5 criteria. Now: a score of 6 points or more, in which an ultrasound halo counts as much as a positive biopsy and C-reactive protein also scores. <span class="study-source-link">— ACR/EULAR, 2022</span>
 
+The points, from age 50<span class="study-source-link"> (ACR/EULAR, 2022)</span>:
+
+- **5 points:** a positive biopsy or an ultrasound halo
+- **3 points:** ESR of 50 mm/h or more, or CRP of 10 mg/L or more
+- **3 points:** sudden visual loss
+- **2 points each:** morning stiffness of the shoulders or neck, jaw or tongue claudication, new temporal headache, tender scalp, an abnormal temporal artery, both axillary arteries affected on imaging, PET uptake along the whole aorta
+
 ### Treatment and steroid-sparing therapy
 
 **Start glucocorticoids immediately** upon suspicion without waiting for biopsy, and get a specialist assessment within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks. For active visual symptoms, give intravenous (IV) pulse methylprednisolone 15 mg/kg, such as 1,000 mg/day.

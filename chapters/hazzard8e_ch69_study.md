@@ -231,7 +231,9 @@ Ongoing benefit must outweigh mask distress during any NIV trial. In the tumor t
 
 **Treat the underlying cause first; reserve opioids for refractory dyspnea.** Use targeted therapy such as a β-agonist for COPD or a diuretic for heart failure. Refractory dyspnea persists at rest or minimal exertion despite optimal disease therapy.
 
-Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
+Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. In COPD with severe chronic breathlessness, extended-release morphine of 8 or 16 mg a day did no better than placebo after 1 week<span class="study-source-link"> (Ekström et al., 2022)</span>.
+
+No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
 
 **Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both of which accumulate in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
 
