@@ -1264,7 +1264,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation soon after hospitalization is associated with better survival.**\n\n**A. שימוש קבוע במכייחים למניעת הצטברות הפרשות.** A mucolytic may help selected patients with tenacious sputum. That problem is not described here.\n**B. מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline is a later option that requires blood level monitoring, especially in older adults.\n**C. מתן חמצן במשקפיים 2 ליטר/לדקה ללא קשר למצב ריווי החמצן בדם.** The usual resting limits for long-term oxygen are an arterial oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. Breathlessness during an exacerbation alone is insufficient.\n**D. הפניה לשיקום ריאות.** Rehabilitation targets the exercise limitation that brought him to hospital and can reduce subsequent admissions.\n\nTrap: Do not prescribe a fixed oxygen flow simply because he was hospitalized. Measure oxygenation again when he is stable.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1254–1258, Table 81-11.",
+    "explanation": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation within 90 days of hospitalization is associated with better survival.**\n\n**A. שימוש קבוע במכייחים למניעת הצטברות הפרשות.** A mucolytic may help selected patients with tenacious sputum. That problem is not described here.\n**B. מתן תוספת של טיפול ב- THEOPHYLLINE.** Theophylline is a later option that requires blood level monitoring, especially in older adults.\n**C. מתן חמצן במשקפיים 2 ליטר/לדקה ללא קשר למצב ריווי החמצן בדם.** The usual resting limits for long-term oxygen are an arterial oxygen pressure of 55 mm Hg or less or a saturation of 88% or less. Breathlessness during an exacerbation alone is insufficient.\n**D. הפניה לשיקום ריאות.** Rehabilitation targets the exercise limitation that brought him to hospital and can reduce subsequent admissions.\n\nTrap: Do not prescribe a fixed oxygen flow simply because he was hospitalized. Measure oxygenation again when he is stable.\n\nReference · Hazzard 8e, ch. 81, pp. 1236, 1254–1258, Table 81-11.",
     "ref": "Hazzard 7e · p. 1251-1259",
     "images": [],
     "topic": 21,
@@ -1309,7 +1309,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation soon after hospitalization is associated with better survival.**\n"
+        "text": "**Refer him for pulmonary rehabilitation after this exacerbation. It eases breathlessness and improves exercise tolerance, and participation within 90 days of hospitalization is associated with better survival.**\n"
       },
       {
         "options": [
@@ -5757,7 +5757,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Replace aspirin with apixaban 5 mg twice daily. His age and prior infarction confer substantial stroke risk after atrial fibrillation, despite the return to sinus rhythm.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Reduced dosing requires at least two criteria among age at least 80 years, weight at most 60 kg and creatinine at least 1.5 mg/dL.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** The infarction was years ago, with no new coronary indication given for continuing aspirin alongside the anticoagulant.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 30 to 49 mL/min, whereas his kidney function is normal.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation.\n\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3.",
+    "explanation": "**Replace aspirin with apixaban 5 mg twice daily. His age and prior infarction confer substantial stroke risk after atrial fibrillation, despite the return to sinus rhythm.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** Reduced dosing requires at least two criteria among age at least 80 years, weight at most 60 kg and creatinine at least 1.5 mg/dL.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** In a patient on an anticoagulant, aspirin stops 12 months after an infarction. His was 5 years ago, with no new coronary indication.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 15 to 49 mL/min, whereas his kidney function is normal.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation. His CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3.",
     "ref": "Hazzard 7e · p. 1209",
     "images": [],
     "topic": 41,
@@ -5782,21 +5782,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** The infarction was years ago, with no new coronary indication given for continuing aspirin alongside the anticoagulant."
+          "body": ". הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** In a patient on an anticoagulant, aspirin stops 12 months after an infarction. His was 5 years ago, with no new coronary indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 30 to 49 mL/min, whereas his kidney function is normal."
+          "body": ". הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** The reduced rivaroxaban dose offered here is used at a creatinine clearance of 15 to 49 mL/min, whereas his kidney function is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation."
+          "body": ". המשך טיפול ב ASPIRIN בלבד.** Aspirin alone would leave him without anticoagulation to lower the stroke risk from atrial fibrillation. His CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2."
         }
       ]
     ],
@@ -5825,7 +5825,7 @@
         ]
       },
       {
-        "text": "\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3."
+        "text": "\nTrap: The June 2025 paper also credited replacing aspirin with full-dose apixaban despite the previous fall and return to sinus rhythm.\n\nReference · Hazzard 8e, p. 1140; ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9; Harrison 22e, ch. 123, p. 952 and ch. 285, p. 2112; FDA Eliquis prescribing information, section 2.1. June 2025 subspecialty paper, Q74, PDF p. 21 and final key p. 3."
       }
     ]
   },
@@ -6117,7 +6117,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Offer energy-rich, high-protein oral nutrition if she can eat safely. This approach has evidence of benefit for healing pressure injuries.**\n\n**א. תוספת טיפול בויטמינים A,E,D ו-K.** Without a specific deficiency, these vitamins have no established healing benefit as a routine supplement.\n**ב. כלכלה פומית עשירת אנרגיה וחלבון.** Oral supplements can help reach daily intakes of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein.\n**ג. תוספת אבץ וויטמינים מקבוצה B.** Treat identified deficiencies, but a zinc and vitamin combination alone has no established advantage here.\n**ד. כלכלה אנטרלית בזונדה.** Feeding through a tube has not consistently improved healing in patients with pressure injuries.\n\nTrap: If she eats too little, discuss goals, risks and preferences before deciding on tube feeding. The wounds alone do not dictate the route.\n\nReference · Hazzard 8e, ch. 46, p. 692; NPIAP/EPUAP/PPPIA Pressure Injury Quick Reference Guide, 4th edition, 2026, p. 10.",
+    "explanation": "**Offer energy-rich, high-protein oral nutrition if she can eat safely. This approach has evidence of benefit for healing pressure injuries.**\n\n**א. תוספת טיפול בויטמינים A,E,D ו-K.** Without a specific deficiency, these vitamins have no established healing benefit as a routine supplement.\n**ב. כלכלה פומית עשירת אנרגיה וחלבון.** Oral supplements can help reach daily intakes of 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein.\n**ג. תוספת אבץ וויטמינים מקבוצה B.** Treat identified deficiencies, but a zinc and vitamin combination alone has no established advantage here. Zinc helps as part of a high-energy, high-protein supplement with arginine and antioxidants, given for more than 4 weeks.\n**ד. כלכלה אנטרלית בזונדה.** Feeding through a tube has not consistently improved healing in patients with pressure injuries.\n\nTrap: If she eats too little, discuss goals, risks and preferences before deciding on tube feeding. The wounds alone do not dictate the route.\n\nReference · Hazzard 8e, ch. 46, p. 692; NPIAP/EPUAP/PPPIA Pressure Injury Quick Reference Guide, 4th edition, 2026, p. 10.",
     "ref": "Hazzard 7e · p. 796",
     "images": [],
     "topic": 10,
@@ -6154,7 +6154,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". תוספת אבץ וויטמינים מקבוצה B.** Treat identified deficiencies, but a zinc and vitamin combination alone has no established advantage here."
+          "body": ". תוספת אבץ וויטמינים מקבוצה B.** Treat identified deficiencies, but a zinc and vitamin combination alone has no established advantage here. Zinc helps as part of a high-energy, high-protein supplement with arginine and antioxidants, given for more than 4 weeks."
         }
       ],
       [
@@ -6304,7 +6304,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Watch him use his inhaler. A Mini-Mental State Examination score of 23 suggests he may struggle to learn the technique.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** A body mass index of 28 alone is not a reason to recommend weight loss in chronic obstructive lung disease.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Below 24, assess how he handles the device before assuming he receives the intended dose.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** A positive depression screen calls for assessment and a treatment plan. The score does not ban antidepressants.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Older adults with substantial impairment can benefit from pulmonary rehabilitation despite mobility limitations.\n\nTrap: The slow walking test identifies a potential treatment goal. Pulmonary rehabilitation can improve balance and reduce falls.\n\nReference · Hazzard 8e, p. 176; Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637; GOLD 2027 report, Obesity, PDF p. 150.",
+    "explanation": "**Watch him use his inhaler. An MMSE score of 23 suggests he may struggle to learn the technique.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** A BMI of 28 alone is not a reason to recommend weight loss in chronic obstructive lung disease.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Below 24, assess how he handles the device before assuming he receives the intended dose.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** A positive depression screen calls for assessment and a treatment plan. The score does not ban antidepressants.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Older adults with substantial impairment can benefit from pulmonary rehabilitation despite mobility limitations. Those over 70 gain as much as younger people.\n\nTrap: The slow walking test identifies a potential treatment goal. Pulmonary rehabilitation can improve balance and reduce falls.\n\nReference · Hazzard 8e, p. 176; Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637; GOLD 2027 report, Obesity, PDF p. 150.",
     "ref": "Hazzard 7e · p. 1257",
     "images": [],
     "topic": 21,
@@ -6327,7 +6327,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** A body mass index of 28 alone is not a reason to recommend weight loss in chronic obstructive lung disease."
+          "body": ". עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** A BMI of 28 alone is not a reason to recommend weight loss in chronic obstructive lung disease."
         }
       ],
       [
@@ -6348,13 +6348,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Older adults with substantial impairment can benefit from pulmonary rehabilitation despite mobility limitations."
+          "body": ". עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Older adults with substantial impairment can benefit from pulmonary rehabilitation despite mobility limitations. Those over 70 gain as much as younger people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Watch him use his inhaler. A Mini-Mental State Examination score of 23 suggests he may struggle to learn the technique.**\n"
+        "text": "**Watch him use his inhaler. An MMSE score of 23 suggests he may struggle to learn the technique.**\n"
       },
       {
         "options": [
@@ -6485,7 +6485,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Suspect myxedema coma and give intravenous hydrocortisone before thyroid hormone. In severe hypothyroidism, replacement without steroid cover can precipitate adrenal crisis.**\n\n**A. הטיפול הראשוני יכלול גם טיפול ב- Hydrocortisone.** Draw blood for cortisol first, then cover possible impaired adrenal reserve immediately.\n**B. המתנה לתשובת בדיקות הדם לפני התחלת הטיפול ב-Levothyroxine.** Hypothermia, bradycardia and reduced consciousness after months without treatment warrant urgent replacement and supportive care.\n**C. מתן טיפול ב -T3 תוך ורידי.** Liothyronine can be considered alongside levothyroxine, but excess dosing may provoke arrhythmias.\n**D. התחלת טיפול במינון נמוך של levothyroxine, 50 מק\"ג.** A low oral starting dose suits stable older patients with heart disease. This emergency requires a loading regimen.\n\nTrap: The steroid is a precaution while adrenal reserve is uncertain. If cortisol proves adequate, hydrocortisone can be stopped.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1554; Harrison 22e, p. 3032.",
+    "explanation": "**Suspect myxedema coma and give intravenous hydrocortisone before thyroid hormone. In severe hypothyroidism, replacement without steroid cover can precipitate adrenal crisis.**\n\n**A. הטיפול הראשוני יכלול גם טיפול ב- Hydrocortisone.** Draw blood for cortisol first, then cover possible impaired adrenal reserve immediately.\n**B. המתנה לתשובת בדיקות הדם לפני התחלת הטיפול ב-Levothyroxine.** Hypothermia, bradycardia and reduced consciousness after months without treatment warrant urgent replacement and supportive care.\n**C. מתן טיפול ב -T3 תוך ורידי.** Liothyronine can be considered alongside levothyroxine, but excess dosing may provoke arrhythmias.\n**D. התחלת טיפול במינון נמוך של levothyroxine, 50 מק\"ג.** A low oral starting dose suits stable older patients with heart disease. This emergency requires a loading dose of 200 to 400 micrograms, then 75 to 100 micrograms a day.\n\nTrap: The steroid is a precaution while adrenal reserve is uncertain. If cortisol proves adequate, hydrocortisone can be stopped.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1554; Harrison 22e, p. 3032.",
     "ref": "Hazzard 7e · p. 1633-1634",
     "images": [],
     "topic": 23,
@@ -6524,7 +6524,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת טיפול במינון נמוך של levothyroxine, 50 מק\"ג.** A low oral starting dose suits stable older patients with heart disease. This emergency requires a loading regimen."
+          "body": ". התחלת טיפול במינון נמוך של levothyroxine, 50 מק\"ג.** A low oral starting dose suits stable older patients with heart disease. This emergency requires a loading dose of 200 to 400 micrograms, then 75 to 100 micrograms a day."
         }
       ]
     ],
@@ -7035,7 +7035,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**The Norton scale scores physical condition, mental condition, activity, mobility and continence. All can be assessed at the bedside.**\n\n**A. גיל, משקל, גובה ורמת חלבון בדם.** Neither age nor body measurements enter the scale, and no blood sample is required.\n**B. מצב פיזי, מצב מנטלי, פעילות יום יומית, ניידות ושליטה על הסוגרים.** Record activity and mobility separately. Being chair-bound and being unable to move are distinct observations.\n**C. גיל, משקל, חלבון ומצב תפקודי.** Weight and nutritional status matter for pressure injury prevention but cannot replace the bedside domains.\n**D. מחלות רקע, מצב קוגניטיבי ו- TOTAL LYMPHOCYTE COUNT.** Mental condition belongs on the scale. A lymphocyte count and a list of diagnoses do not.\n\nTrap: Watch the direction of the total. A lower score indicates greater risk, generally at 14 or less.\n\nReference · AHRQ Preventing Pressure Ulcers Toolkit, Tool 3E (Norton Scale); NICE CG179, Appendix O, Table 1, p. 9; Hazzard 8e, pp. 425, 685.",
+    "explanation": "**The Norton scale scores physical condition, mental condition, activity, mobility and continence. All can be assessed at the bedside.**\n\n**A. גיל, משקל, גובה ורמת חלבון בדם.** Neither age nor body measurements enter the scale, and no blood sample is required.\n**B. מצב פיזי, מצב מנטלי, פעילות יום יומית, ניידות ושליטה על הסוגרים.** Record activity and mobility separately. Being chair-bound and being unable to move are distinct observations.\n**C. גיל, משקל, חלבון ומצב תפקודי.** Weight and nutritional status matter for pressure injury prevention but cannot replace the bedside domains.\n**D. מחלות רקע, מצב קוגניטיבי ו- TOTAL LYMPHOCYTE COUNT.** Mental condition belongs on the scale. A lymphocyte count and a list of diagnoses do not.\n\nTrap: Watch the direction of the total, which runs from 5 to 20. A lower score indicates greater risk, generally at 14 or less.\n\nReference · AHRQ Preventing Pressure Ulcers Toolkit, Tool 3E (Norton Scale); NICE CG179, Appendix O, Table 1, p. 9; Hazzard 8e, pp. 425, 685.",
     "ref": "Hazzard 7e · p. 787",
     "images": [],
     "topic": 10,
@@ -7103,7 +7103,7 @@
         ]
       },
       {
-        "text": "\nTrap: Watch the direction of the total. A lower score indicates greater risk, generally at 14 or less.\n\nReference · AHRQ Preventing Pressure Ulcers Toolkit, Tool 3E (Norton Scale); NICE CG179, Appendix O, Table 1, p. 9; Hazzard 8e, pp. 425, 685."
+        "text": "\nTrap: Watch the direction of the total, which runs from 5 to 20. A lower score indicates greater risk, generally at 14 or less.\n\nReference · AHRQ Preventing Pressure Ulcers Toolkit, Tool 3E (Norton Scale); NICE CG179, Appendix O, Table 1, p. 9; Hazzard 8e, pp. 425, 685."
       }
     ]
   },
@@ -11800,7 +11800,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Her weight loss over the past year is the relevant finding. Confirm it was unintentional before counting it toward the physical frailty phenotype.**\n\n**A. ירידה במשקל.** Her 6 kg loss in a year exceeds the threshold of about 4.5 kg, so it counts when the loss is unintentional.\n**B. ירידה בזיכרון לטווח קצר.** Memory decline deserves assessment, but cognition belongs to other tools such as the Edmonton Frail Scale.\n**C. פחד מנפילות.** Fear can reduce her activity. The criterion measures how physically active she actually is, not how worried she feels about falling.\n**D. הליכה לא יציבה.** Walking with a cane indicates a need for support. Assess slowness with a timed walk interpreted for sex and height.\n\nTrap: Fear of falling and slower walking can go together. Ask how fast she walks before counting slowness.\n\nReference · Hazzard 8e, pp. 620–621, Table 42-2.",
+    "explanation": "**Her weight loss over the past year is the relevant finding. Confirm it was unintentional before counting it toward the physical frailty phenotype.**\n\n**A. ירידה במשקל.** Her 6 kg loss in a year exceeds the threshold of about 4.5 kg, so it counts when the loss is unintentional.\n**B. ירידה בזיכרון לטווח קצר.** Memory decline deserves assessment, but cognition belongs to other tools such as the Edmonton Frail Scale.\n**C. פחד מנפילות.** Fear can reduce her activity. The criterion measures how physically active she actually is, not how worried she feels about falling.\n**D. הליכה לא יציבה.** Unsteady is not slow. The criterion is a timed walk in the slowest 20% for her sex and height.\n\nTrap: Fear of falling and slower walking can go together. Ask how fast she walks before counting slowness.\n\nReference · Hazzard 8e, pp. 620–621, Table 42-2.",
     "ref": "Hazzard 7e · p. 696 · Table 46-2",
     "images": [],
     "topic": 3,
@@ -11839,7 +11839,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הליכה לא יציבה.** Walking with a cane indicates a need for support. Assess slowness with a timed walk interpreted for sex and height."
+          "body": ". הליכה לא יציבה.** Unsteady is not slow. The criterion is a timed walk in the slowest 20% for her sex and height."
         }
       ]
     ],
@@ -13687,7 +13687,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.**\n\n**A. דיכאון בחולי סרטן שכיח יותר בגברים.** Risk is higher in groups such as unmarried men, women with severe illness and patients with advanced cancer. Male sex alone misses those distinctions.\n**B. דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** A persistent dry cough is the characteristic concern with angiotensin-converting enzyme inhibitors. Depression is not a common class effect.\n**C. דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture often resolve within months. Balance and gait can take considerably longer to recover.\n**D. דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** More severe cancer pain is closely associated with depression. When assessing either problem, ask about the other.\n\nTrap: Depressive symptoms during a prolonged hip fracture recovery deserve reassessment. Their presence during admission cannot establish that they will persist.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1180, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
+    "explanation": "**Depression in patients with cancer correlates strongly with pain severity.**\n\n**A. דיכאון בחולי סרטן שכיח יותר בגברים.** Risk is higher in groups such as unmarried men, women with severe illness and patients with advanced cancer. Male sex alone misses those distinctions.\n**B. דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** A persistent dry cough is the characteristic concern with ACE inhibitors. The blood pressure drugs that can cause depression are beta-blockers, reserpine and clonidine.\n**C. דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture often resolve within 2 months with little treatment. Balance and gait can take considerably longer to recover.\n**D. דיכאון בחולי סרטן נמצא בקורלציה עם חומרת הכאב.** More severe cancer pain is closely associated with depression. When assessing either problem, ask about the other.\n\nTrap: Depressive symptoms during a prolonged hip fracture recovery deserve reassessment. Their presence during admission cannot establish that they will persist.\n\nReference · Hazzard 8e, pp. 136, 799–801, 1018, 1180, 1392, Table 9-2. Harrison 22e, pp. 3664–3665.",
     "ref": "Hazzard 7e · p. 1831,1438,1439",
     "images": [],
     "topic": 7,
@@ -13717,14 +13717,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** A persistent dry cough is the characteristic concern with angiotensin-converting enzyme inhibitors. Depression is not a common class effect."
+          "body": ". דיכאון יכול להיות תופעת לוואי שכיחה של טיפול ב- ACE INHIBITORS.** A persistent dry cough is the characteristic concern with ACE inhibitors. The blood pressure drugs that can cause depression are beta-blockers, reserpine and clonidine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture often resolve within months. Balance and gait can take considerably longer to recover."
+          "body": ". דיכאון משני לשבר בצוואר הירך נוטה להמשיך לטווח ארוך.** Depressive symptoms after hip fracture often resolve within 2 months with little treatment. Balance and gait can take considerably longer to recover."
         }
       ],
       [
@@ -181882,7 +181882,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Hold digoxin temporarily and restart at a lower dose. Her level of 1.4 ng/mL exceeds the preferred heart failure range of 0.5 to 0.9 ng/mL, and kidney impairment increases the risk of accumulation.**\n\n**A. להפסיק טיפול ב- SPIRONOLACTONE.** Her potassium is normal, and no severe renal impairment is documented. Monitor potassium and kidney function closely while she takes spironolactone.\n**B. להעלות מינון FUSID לפעמיים ביום.** More furosemide could help pulmonary congestion. Her lungs are clear and weight stable, so additional diuresis risks volume depletion and kidney injury.\n**C. להקטין מינון של VALSARTAN.** Symptomatic hypotension would prompt a review of valsartan. Her pressure is stable on standing and her daily dose is below the usual target of 160 mg twice daily as tolerated.\n**D. להפסיק זמנית DIGOXIN ולחדש במינון מופחת.** A level of 1.4 exceeds the 0.5 to 0.9 range, so the dose is reduced after a pause. Patients with renal impairment may require a lower dose, and her creatinine is 1.6 mg/dL.\n\nTrap: The printed laboratory range can be misleading for digoxin. Older patients can develop toxicity at concentrations reported as therapeutic.\n\nReference · Hazzard 8e, ch. 76, pp. 1180–1183.",
+    "explanation": "**Hold digoxin temporarily and restart at a lower dose. Her level of 1.4 ng/mL exceeds the preferred heart failure range of 0.5 to 0.9 ng/mL, and kidney impairment increases the risk of accumulation.**\n\n**A. להפסיק טיפול ב- SPIRONOLACTONE.** Spironolactone is contraindicated at a creatinine of 2.5 mg/dL or more or with a high potassium. Hers are 1.6 and 4.4, so go on and keep checking both.\n**B. להעלות מינון FUSID לפעמיים ביום.** More furosemide could help pulmonary congestion. Her lungs are clear and weight stable, so additional diuresis risks volume depletion and kidney injury.\n**C. להקטין מינון של VALSARTAN.** Symptomatic hypotension would prompt a review of valsartan. Her pressure is stable on standing and her daily dose is below the usual target of 160 mg twice daily as tolerated.\n**D. להפסיק זמנית DIGOXIN ולחדש במינון מופחת.** A level of 1.4 exceeds the 0.5 to 0.9 range, so the dose is reduced after a pause. Patients with renal impairment may require a lower dose, and her creatinine is 1.6 mg/dL.\n\nTrap: The printed laboratory range can be misleading for digoxin. Older patients can develop toxicity at concentrations reported as therapeutic.\n\nReference · Hazzard 8e, ch. 76, pp. 1180–1183.",
     "ref": "Hazzard 7e · p. 1196-1197",
     "images": [],
     "topic": 18,
@@ -181946,7 +181946,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". להפסיק טיפול ב- SPIRONOLACTONE.** Her potassium is normal, and no severe renal impairment is documented. Monitor potassium and kidney function closely while she takes spironolactone."
+          "body": ". להפסיק טיפול ב- SPIRONOLACTONE.** Spironolactone is contraindicated at a creatinine of 2.5 mg/dL or more or with a high potassium. Hers are 1.6 and 4.4, so go on and keep checking both."
         }
       ],
       [
@@ -195707,7 +195707,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A dynamic mattress can redistribute pressure for this dependent patient with sepsis when frequent repositioning is difficult. Its air cells alternate the areas bearing weight.**\n\n**A. הימנעות מהושבה של המטופל.** Support his feet and position his hips to prevent sliding. When seated, help him change position every hour.\n**B. שימוש במזרן דינמי.** Patients admitted with sepsis are at high risk, and active dynamic mattresses periodically inflate and deflate air cells to shift pressure sites. They are recommended for high-risk patients when frequent independent repositioning is not possible.\n**C. שינויי תנוחה פעם במשמרת.** Reposition him in bed about every 2 to 3 hours, adjusted for his risk and support surface. Reassessment of risk belongs on each shift.\n**D. הרמת ראש המיטה ל-45°.** Keep the head of the bed as low as his medical needs allow to reduce sacral shear. Raising it can serve a separate aim of limiting aspiration in an intubated patient.\n\nTrap: Avoiding the chair seems protective because sitting loads the pelvis, but remaining in bed still exposes bony prominences to prolonged pressure.\n\nReference · Hazzard 8e, pp. 679, 683–684. Harrison 22e, p. 1033. Wound Healing Society pressure ulcer guidelines, 2023 update, Guideline 1.2.",
+    "explanation": "**A dynamic mattress can redistribute pressure for this dependent patient with sepsis when frequent repositioning is difficult. Its air cells alternate the areas bearing weight.**\n\n**A. הימנעות מהושבה של המטופל.** Support his feet and keep his hips bent at 90 degrees, so that he does not slide. When seated, help him change position every hour.\n**B. שימוש במזרן דינמי.** Patients admitted with sepsis are at high risk, and active dynamic mattresses periodically inflate and deflate air cells to shift pressure sites. They are recommended for high-risk patients when frequent independent repositioning is not possible.\n**C. שינויי תנוחה פעם במשמרת.** Reposition him in bed about every 2 to 3 hours, adjusted for his risk and support surface. Reassessment of risk belongs on each shift.\n**D. הרמת ראש המיטה ל-45°.** Keep the head of the bed as low as his medical needs allow to reduce sacral shear. Raising it can serve a separate aim of limiting aspiration in an intubated patient.\n\nTrap: Avoiding the chair seems protective because sitting loads the pelvis, but remaining in bed still exposes bony prominences to prolonged pressure.\n\nReference · Hazzard 8e, pp. 679, 683–684. Harrison 22e, p. 1033. Wound Healing Society pressure ulcer guidelines, 2023 update, Guideline 1.2.",
     "ref": "GRS — Pressure Injuries and Wound Care",
     "images": [],
     "topic": 10,
@@ -195724,7 +195724,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הימנעות מהושבה של המטופל.** Support his feet and position his hips to prevent sliding. When seated, help him change position every hour."
+          "body": ". הימנעות מהושבה של המטופל.** Support his feet and keep his hips bent at 90 degrees, so that he does not slide. When seated, help him change position every hour."
         }
       ],
       [
@@ -197215,7 +197215,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Escitalopram can treat a confirmed depressive episode. Donepezil addresses the underlying Alzheimer symptoms, a separate treatment goal.**\n\n**A. ESCITALOPRAM.** First confirm a depressive episode rather than treating a screening result alone. If confirmed, a selective serotonin reuptake inhibitor such as escitalopram is a reasonable initial choice.\n**B. DONEPEZIL.** Donepezil can modestly slow worsening of Alzheimer symptoms. Treating cognition does not replace assessment and management of depression.\n**C. VENLAFAXINE.** Venlafaxine is a serotonin norepinephrine reuptake inhibitor, a class used in late-life depression but with limited evidence of efficacy in neuropsychiatric symptoms of dementia. Selective serotonin reuptake inhibitors are the class considered first-line for late-life depression.\n**D. MIRTAZAPINE.** Mirtazapine can be sedating at lower doses, and this man already sleeps a great deal and refuses to leave his bed. It is used for insomnia with depression, the opposite of his sleep pattern.\n\nTrap: Mirtazapine may add daytime sleepiness. First establish whether his persistent mood symptoms represent depression requiring treatment.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Escitalopram targets a depressive episode if confirmed. Donepezil treats Alzheimer symptoms and may help behavior, but it is not a substitute for treating depression. Hazzard notes that in dementia, systematic reviews and meta-analysis found little or no difference between selective serotonin reuptake inhibitors and placebo in depressive symptoms.\n\nReference · Hazzard 8e, pp. 660, 925, 929–931, Table 60-9. Hazzard 8e, p. 911.",
+    "explanation": "**Escitalopram can treat a confirmed depressive episode. Donepezil addresses the underlying Alzheimer symptoms, a separate treatment goal.**\n\n**A. ESCITALOPRAM.** First confirm a depressive episode rather than treating a screening result alone. If confirmed, an SSRI such as escitalopram is a reasonable initial choice.\n**B. DONEPEZIL.** Donepezil can modestly slow worsening of Alzheimer symptoms. Treating cognition does not replace assessment and management of depression.\n**C. VENLAFAXINE.** Venlafaxine is an SNRI, a class used in late-life depression but with limited evidence of efficacy in neuropsychiatric symptoms of dementia. SSRIs are the class considered first-line for late-life depression.\n**D. MIRTAZAPINE.** Mirtazapine can be sedating at lower doses, and this man already sleeps a great deal and refuses to leave his bed. It is used for insomnia with depression, the opposite of his sleep pattern.\n\nTrap: Mirtazapine may add daytime sleepiness. First establish whether his persistent mood symptoms represent depression requiring treatment.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Escitalopram targets a depressive episode if confirmed. Donepezil treats Alzheimer symptoms and may help behavior, but it is not a substitute for treating depression. Hazzard notes that in dementia, systematic reviews and meta-analysis found little or no difference between SSRIs and placebo in depressive symptoms.\n\nReference · Hazzard 8e, pp. 660, 925, 929–931, Table 60-9. Hazzard 8e, p. 911.",
     "ref": "Hazzard 8e · p. 928-930",
     "images": [],
     "topic": 7,
@@ -197247,7 +197247,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ESCITALOPRAM.** First confirm a depressive episode rather than treating a screening result alone. If confirmed, a selective serotonin reuptake inhibitor such as escitalopram is a reasonable initial choice."
+          "body": ". ESCITALOPRAM.** First confirm a depressive episode rather than treating a screening result alone. If confirmed, an SSRI such as escitalopram is a reasonable initial choice."
         }
       ],
       [
@@ -197261,7 +197261,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". VENLAFAXINE.** Venlafaxine is a serotonin norepinephrine reuptake inhibitor, a class used in late-life depression but with limited evidence of efficacy in neuropsychiatric symptoms of dementia. Selective serotonin reuptake inhibitors are the class considered first-line for late-life depression."
+          "body": ". VENLAFAXINE.** Venlafaxine is an SNRI, a class used in late-life depression but with limited evidence of efficacy in neuropsychiatric symptoms of dementia. SSRIs are the class considered first-line for late-life depression."
         }
       ],
       [
@@ -197297,7 +197297,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mirtazapine may add daytime sleepiness. First establish whether his persistent mood symptoms represent depression requiring treatment.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Escitalopram targets a depressive episode if confirmed. Donepezil treats Alzheimer symptoms and may help behavior, but it is not a substitute for treating depression. Hazzard notes that in dementia, systematic reviews and meta-analysis found little or no difference between selective serotonin reuptake inhibitors and placebo in depressive symptoms.\n\nReference · Hazzard 8e, pp. 660, 925, 929–931, Table 60-9. Hazzard 8e, p. 911."
+        "text": "\nTrap: Mirtazapine may add daytime sleepiness. First establish whether his persistent mood symptoms represent depression requiring treatment.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Escitalopram targets a depressive episode if confirmed. Donepezil treats Alzheimer symptoms and may help behavior, but it is not a substitute for treating depression. Hazzard notes that in dementia, systematic reviews and meta-analysis found little or no difference between SSRIs and placebo in depressive symptoms.\n\nReference · Hazzard 8e, pp. 660, 925, 929–931, Table 60-9. Hazzard 8e, p. 911."
       }
     ]
   },
@@ -199267,7 +199267,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**The rash over her knuckles and raised creatine kinase suggest dermatomyositis. Expect myopathic changes in proximal muscles on electromyography.**\n\n**A. בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised immunoglobulin E level. A raised serum immunoglobulin E level is among the immune abnormalities that atopic dermatitis may show.\n**B. בביופסיית שריר – תסנין פולימורפונוקלארי סביב כלי הדם.** Neutrophils infiltrating vessel walls and surrounding tissue would suggest acute polyarteritis nodosa instead.\n**C. ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic.\n**D. עליה ב- C3 ו- C4 בדם.** The complement change in dermatomyositis lies in the muscle, where the earliest abnormality is membrane attack complex deposited around small blood vessels, rather than a rise in blood C3 and C4. Increased levels of complement have been reported in giant cell arteritis.\n\nTrap: The rash is over the joints, but the proposed biopsy samples muscle, so look for damage at the edges of muscle bundles.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902.",
+    "explanation": "**The rash over her knuckles and raised CPK suggest dermatomyositis. Expect myopathic changes in proximal muscles on EMG.**\n\n**A. בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised IgE level. A raised serum IgE level is among the immune abnormalities that atopic dermatitis may show.\n**B. בביופסיית שריר – תסנין פולימורפונוקלארי סביב כלי הדם.** Neutrophils infiltrating vessel walls and surrounding tissue would suggest acute polyarteritis nodosa instead.\n**C. ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic. Her colon cancer fits too: about 15% of adults with dermatomyositis have a cancer or will get one, above all those over 40.\n**D. עליה ב- C3 ו- C4 בדם.** The complement change in dermatomyositis lies in the muscle, where the earliest abnormality is membrane attack complex deposited around small blood vessels, rather than a rise in blood C3 and C4. Increased levels of complement have been reported in giant cell arteritis.\n\nTrap: The rash is over the joints, but the proposed biopsy samples muscle, so look for damage at the edges of muscle bundles.\n\nReference · Hazzard 8e, pp. 1590–1593, Table 100-2; Harrison 22e, pp. 383, 2901–2902.",
     "ref": "Hazzard 8e · p. 1592-1593",
     "images": [
       "data/mcq/images/2023-jun-q29-ima.png"
@@ -199287,7 +199287,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised immunoglobulin E level. A raised serum immunoglobulin E level is among the immune abnormalities that atopic dermatitis may show."
+          "body": ". בבדיקת אימונוגלובולינים כמותית – IgE גבוה.** The antibodies that mark dermatomyositis are myositis-specific autoantibodies such as anti-Mi-2, not a raised IgE level. A raised serum IgE level is among the immune abnormalities that atopic dermatitis may show."
         }
       ],
       [
@@ -199301,7 +199301,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic."
+          "body": ". ב- EMG - שינויים מיופתים בשרירים פרוקסימלים.** Motor unit potentials become shorter with myopathy. They may also be small and polyphasic. Her colon cancer fits too: about 15% of adults with dermatomyositis have a cancer or will get one, above all those over 40."
         }
       ],
       [
@@ -199314,7 +199314,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The rash over her knuckles and raised creatine kinase suggest dermatomyositis. Expect myopathic changes in proximal muscles on electromyography.**\n"
+        "text": "**The rash over her knuckles and raised CPK suggest dermatomyositis. Expect myopathic changes in proximal muscles on EMG.**\n"
       },
       {
         "options": [
@@ -201683,7 +201683,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Blood counts may fall more often in late-onset systemic lupus erythematosus (SLE). Overall disease activity tends to be milder.**\n\n**א. השכיחות בגברים קשישים דומה לשכיחות בנשים.** Women still predominate in late-onset lupus, at about 4:1, although less than the 9:1 of the younger age group. A male to female ratio of about 1:1 is a feature of rheumatoid arthritis that begins after the age of 60.\n**ב. ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer antinuclear antibodies may be present in up to one-third of older adults, so age does not make a positive test more specific. High specificity for lupus belongs to antibodies against double-stranded deoxyribonucleic acid or the Smith antigen.\n**ג. התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder. Alopecia, malar rash, photosensitivity, oral or nasal ulceration, and lymphadenopathy are more likely when lupus begins at a younger age.\n**ד. השכיחות של מעורבות המטולוגית גבוהה יותר בקשישים.** Patients with late-onset lupus may be more prone to develop cytopenias than those whose disease begins at a younger age. Cytopenias are reported in 45% of late-onset patients.\n\nTrap: The sex difference narrows with later onset, but women still outnumber men by about four to one.\n\nReference · Hazzard 8e, ch. 101, pp. 1610, 1620–1621.",
+    "explanation": "**Blood counts may fall more often in late-onset systemic lupus erythematosus (SLE). Overall disease activity tends to be milder.**\n\n**א. השכיחות בגברים קשישים דומה לשכיחות בנשים.** Women still predominate in late-onset lupus, at about 4:1, although less than the 9:1 of the younger age group. A male to female ratio of about 1:1 is a feature of rheumatoid arthritis that begins after the age of 60.\n**ב. ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer ANA may be present in up to one-third of older adults, so age does not make a positive test more specific. High specificity for lupus belongs to antibodies against double-stranded DNA or the Smith antigen.\n**ג. התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder. Alopecia, malar rash, photosensitivity, oral or nasal ulceration, and lymphadenopathy are more likely when lupus begins at a younger age.\n**ד. השכיחות של מעורבות המטולוגית גבוהה יותר בקשישים.** Patients with late-onset lupus may be more prone to develop cytopenias than those whose disease begins at a younger age. Cytopenias are reported in 45% of late-onset patients.\n\nTrap: The sex difference narrows with later onset, but women still outnumber men by about four to one.\n\nReference · Hazzard 8e, ch. 101, pp. 1610, 1620–1621.",
     "ref": "Hazzard 8e · p. 1621",
     "images": [],
     "topic": 54,
@@ -201709,7 +201709,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer antinuclear antibodies may be present in up to one-third of older adults, so age does not make a positive test more specific. High specificity for lupus belongs to antibodies against double-stranded deoxyribonucleic acid or the Smith antigen."
+          "body": ". ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer ANA may be present in up to one-third of older adults, so age does not make a positive test more specific. High specificity for lupus belongs to antibodies against double-stranded DNA or the Smith antigen."
         }
       ],
       [
@@ -203362,7 +203362,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Osteoporosis is a concern because high doses of inhaled corticosteroids can accelerate bone loss and increase fracture risk.**\n\n**A. Contact Dermatitis בכפות הידיים.** Localized deposition of 60% to 90% of an inhaled dose in the oropharynx can cause dysphonia, oral candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes rather than the hands.\n**B. אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but doses above 1,000 micrograms a day of fluticasone or its equivalent appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users.\n**C. אאוזינופיליה.** Eosinophilia can accompany chronic obstructive pulmonary disease even without asthma or allergy.\n**D. כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with nonsteroidal anti-inflammatory drugs, where concomitant use of glucocorticoids is an established risk factor for serious complications.\n\nTrap: The blood eosinophil count can help predict who benefits from inhaled steroids rather than identifying a complication.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168.",
+    "explanation": "**Osteoporosis is a concern because high doses of inhaled corticosteroids can accelerate bone loss and increase fracture risk.**\n\n**A. Contact Dermatitis בכפות הידיים.** Localized deposition of 60% to 90% of an inhaled dose in the oropharynx can cause dysphonia, oral candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes rather than the hands.\n**B. אוסטאופורוזיס.** Studies of osteoporosis risk are mixed, but doses above 1,000 micrograms a day of fluticasone or its equivalent appear to be associated with accelerated loss of bone mineral density and increased risk of fracture. Osteoporosis prevention therapy should therefore be considered for chronic users.\n**C. אאוזינופיליה.** Eosinophilia can accompany COPD even without asthma or allergy.\n**D. כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with NSAIDs, where concomitant use of glucocorticoids is an established risk factor for serious complications.\n\nTrap: A blood eosinophil count of 300 or more per microliter helps to choose who gets an inhaled steroid. It is not a complication of it.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168.",
     "ref": "Hazzard 8e · p. 1253 · Table 81-10",
     "images": [],
     "topic": 21,
@@ -203394,14 +203394,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אאוזינופיליה.** Eosinophilia can accompany chronic obstructive pulmonary disease even without asthma or allergy."
+          "body": ". אאוזינופיליה.** Eosinophilia can accompany COPD even without asthma or allergy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with nonsteroidal anti-inflammatory drugs, where concomitant use of glucocorticoids is an established risk factor for serious complications."
+          "body": ". כיבים במערכת העיכול.** The swallowed part of an inhaled dose undergoes first-pass metabolism and most of it is inactivated, so ulcer is not the expected harm. Ulcer is the concern with NSAIDs, where concomitant use of glucocorticoids is an established risk factor for serious complications."
         }
       ]
     ],
@@ -203430,7 +203430,7 @@
         ]
       },
       {
-        "text": "\nTrap: The blood eosinophil count can help predict who benefits from inhaled steroids rather than identifying a complication.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168."
+        "text": "\nTrap: A blood eosinophil count of 300 or more per microliter helps to choose who gets an inhaled steroid. It is not a complication of it.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254; Harrison 22e, p. 2521; Global Initiative for Chronic Obstructive Lung Disease 2027 report, p. 168."
       }
     ]
   },
@@ -205231,7 +205231,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Atenolol lacks the heart failure evidence supporting carvedilol, bisoprolol and metoprolol succinate, even though all are beta blockers.**\n\n**A. SPIRONOLACTONE.** In patients with severe symptoms and an ejection fraction of 35% or less, spironolactone 12.5 to 50 mg daily reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. CANDESARTAN.** In patients intolerant of angiotensin-converting enzyme inhibitors, candesartan gave a 30% reduction in cardiovascular death or heart failure hospitalization over a median of 34 months.\n**C. ATENOLOL.** Evidence depends on the specific drug and preparation, as illustrated by long-acting metoprolol succinate.\n**D. EMPAGLIFLOZIN.** Sodium-glucose cotransporter-2 inhibitors such as empagliflozin reduce death and heart failure hospitalization with reduced ejection fraction, with similar efficacy above age 75 and with or without diabetes.\n\nTrap: Do not reject candesartan because its effect on death alone was less clear when the trial included heart failure admissions in its outcome.\n\nReference · Hazzard 8e, pp. 1179–1181.",
+    "explanation": "**Atenolol lacks the heart failure evidence supporting carvedilol, bisoprolol and metoprolol succinate, even though all are beta blockers.**\n\n**A. SPIRONOLACTONE.** In patients with severe symptoms and an ejection fraction of 35% or less, spironolactone 12.5 to 50 mg daily reduced mortality by 30% and heart failure hospitalizations by 35%.\n**B. CANDESARTAN.** In patients intolerant of ACE inhibitors, candesartan gave a 30% reduction in cardiovascular death or heart failure hospitalization over a median of 34 months.\n**C. ATENOLOL.** Evidence depends on the specific drug and preparation: long-acting metoprolol succinate, and from age 70 nebivolol.\n**D. EMPAGLIFLOZIN.** SGLT2 inhibitors such as empagliflozin reduce death and heart failure hospitalization with reduced ejection fraction, with similar efficacy above age 75 and with or without diabetes.\n\nTrap: Do not reject candesartan because its effect on death alone was less clear when the trial included heart failure admissions in its outcome.\n\nReference · Hazzard 8e, pp. 1179–1181.",
     "ref": "Hazzard 8e · p. 1179-1181",
     "images": [],
     "topic": 18,
@@ -205266,21 +205266,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CANDESARTAN.** In patients intolerant of angiotensin-converting enzyme inhibitors, candesartan gave a 30% reduction in cardiovascular death or heart failure hospitalization over a median of 34 months."
+          "body": ". CANDESARTAN.** In patients intolerant of ACE inhibitors, candesartan gave a 30% reduction in cardiovascular death or heart failure hospitalization over a median of 34 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ATENOLOL.** Evidence depends on the specific drug and preparation, as illustrated by long-acting metoprolol succinate."
+          "body": ". ATENOLOL.** Evidence depends on the specific drug and preparation: long-acting metoprolol succinate, and from age 70 nebivolol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". EMPAGLIFLOZIN.** Sodium-glucose cotransporter-2 inhibitors such as empagliflozin reduce death and heart failure hospitalization with reduced ejection fraction, with similar efficacy above age 75 and with or without diabetes."
+          "body": ". EMPAGLIFLOZIN.** SGLT2 inhibitors such as empagliflozin reduce death and heart failure hospitalization with reduced ejection fraction, with similar efficacy above age 75 and with or without diabetes."
         }
       ]
     ],
@@ -206986,7 +206986,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Minor depression and no depression both earned credit. The marked symptoms occur on only several days, so the frequency criteria favor no depressive syndrome on this screen.**\n\n**A. Major Depression.** Major depression requires five qualifying symptoms, including depressed mood or loss of interest. This response pattern does not meet that threshold.\n**B. Minor Depression.** Minor depression requires qualifying symptoms including low mood or loss of interest. His reduced interest occurred on several days, short of the required frequency of more than half the days.\n**C. דיסתימיה.** Persistent depressive symptoms over two years would suggest dysthymia. The history spans only two months.\n**D. ללא דיכאון.** The frequency threshold is not met. His reported difficulty functioning still deserves clinical assessment.\n\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2.",
+    "explanation": "**Minor depression and no depression both earned credit. The marked symptoms occur on only several days, so the frequency criteria favor no depressive syndrome on this screen.**\n\n**A. Major Depression.** Major depression requires five qualifying symptoms, including depressed mood or loss of interest. This response pattern does not meet that threshold.\n**B. Minor Depression.** Minor depression requires qualifying symptoms including low mood or loss of interest. His reduced interest occurred on several days, short of the required frequency of more than half the days.\n**C. דיסתימיה.** Persistent depressive symptoms over two years would suggest dysthymia. The history spans only two months.\n**D. ללא דיכאון.** The frequency threshold is not met. His reported difficulty functioning still deserves clinical assessment.\n\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2.",
     "ref": "Hazzard 8e · p. 1011",
     "images": [
       "data/mcq/images/2024-may-q16-source.png"
@@ -207069,7 +207069,7 @@
         ]
       },
       {
-        "text": "\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2."
+        "text": "\nTrap: The major depression threshold counts qualifying symptoms. Adding the numerical values in the boxes gives a severity score, a different measure. A total of 10 or more usually means major depression. His is 3.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. The three symptoms occurred on only several days, for a total score of 3. None reaches the frequency required for minor depression. The functional difficulty still calls for clinical assessment.\n\nReference · Hazzard 8e, pp. 1009–1012, Figure 65-2."
       }
     ]
   },
@@ -207380,7 +207380,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Choose warfarin with monitoring because her atrial fibrillation accompanies moderate rheumatic mitral stenosis. This indication does not depend on a stroke risk score.**\n\n**A. טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Apixaban may be preferred in eligible patients without significant mitral stenosis. Her valve disease changes that choice.\n**B. טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Adjusting rivaroxaban for kidney function does not resolve the separate restriction from mitral stenosis.\n**C. טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Adjust warfarin to an international normalized ratio of 2 to 3.\n**D. לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Moderate rheumatic mitral stenosis itself establishes the need for anticoagulation with atrial fibrillation.\n\nTrap: Renal impairment can draw attention to apixaban. First check whether the valve lesion permits a direct oral anticoagulant.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8.",
+    "explanation": "**Choose warfarin with monitoring because her atrial fibrillation accompanies moderate rheumatic mitral stenosis. This indication does not depend on a stroke risk score.**\n\n**A. טיפול אנטיקואגולנטי ב- ELIQUIS (APIXABAN) במינון של 5 מ״ג פעמיים ביום.** Apixaban may be preferred in eligible patients without significant mitral stenosis. Her valve disease changes that choice.\n**B. טיפול אנטיקואגולנטי ב- XARELTO (RIVAROXABAN) במינון של 15 מ״ג פעם ביום.** Adjusting rivaroxaban for kidney function does not resolve the separate restriction from mitral stenosis.\n**C. טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Adjust warfarin to an INR of 2 to 3.\n**D. לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Moderate rheumatic mitral stenosis itself establishes the need for anticoagulation with atrial fibrillation. Her score is not even below 3: age 65 to 74, hypertension and female sex give 1 point each. A woman needs an anticoagulant from 3.\n\nTrap: Renal impairment can draw attention to apixaban. First check whether the valve lesion permits a direct oral anticoagulant.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8.",
     "ref": "Hazzard 8e · p. 1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -207412,14 +207412,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Adjust warfarin to an international normalized ratio of 2 to 3."
+          "body": ". טיפול אנטיקואגולנטי ב- COUMADIN (WARFARIN) ומעקב ערכי INR.** Adjust warfarin to an INR of 2 to 3."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Moderate rheumatic mitral stenosis itself establishes the need for anticoagulation with atrial fibrillation."
+          "body": ". לאור CHA2DS2-VASc פחות מ- 3 מומלץ לא לתת טיפול אנטיקואגולנטי.** Moderate rheumatic mitral stenosis itself establishes the need for anticoagulation with atrial fibrillation. Her score is not even below 3: age 65 to 74, hypertension and female sex give 1 point each. A woman needs an anticoagulant from 3."
         }
       ]
     ],
@@ -209020,7 +209020,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Review medicines that lower her standing pressure. A fall of at least 20 mmHg systolic or 10 mmHg diastolic suggests orthostatic hypotension, and her readings meet both criteria.**\n\n**A. הולטר אק\"ג 24 שעות.** Rhythm monitoring helps when fainting suggests an arrhythmia. She describes dizziness immediately after standing.\n**B. אקו לב ויעוץ קרדיולוגי.** Cardiac evaluation can be useful when syncope remains unexplained. Her bedside pressure measurements already provide a plausible mechanism.\n**C. סקירה מחודשת והתאמה של הטיפול התרופתי הקבוע.** Check whether any medicine is aggravating the pressure drop and reduce or withdraw it when appropriate.\n**D. הפניה לפיזיותרפיה לתרגול מניעת נפילות וחיזוק שרירים.** Exercise can reduce future falls even at her age. It will not correct a current medication-related pressure drop.\n\nTrap: An irregular pulse is expected with her known atrial fibrillation. A monitor is useful when it can connect the symptoms to a rhythm disturbance.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668, 671–672, 675; Hazzard 8e, p. 638.",
+    "explanation": "**Review medicines that lower her standing pressure. A fall of at least 20 mmHg systolic or 10 mmHg diastolic suggests orthostatic hypotension, and her readings meet both criteria.**\n\n**A. הולטר אק\"ג 24 שעות.** Rhythm monitoring helps when fainting suggests an arrhythmia. She describes dizziness immediately after standing.\n**B. אקו לב ויעוץ קרדיולוגי.** Cardiac evaluation can be useful when syncope remains unexplained. Her bedside pressure measurements already provide a plausible mechanism.\n**C. סקירה מחודשת והתאמה של הטיפול התרופתי הקבוע.** Look for diuretics, beta-blockers, nitrates and alpha-blockers, and reduce or stop the one that makes her pressure drop.\n**D. הפניה לפיזיותרפיה לתרגול מניעת נפילות וחיזוק שרירים.** Exercise can reduce future falls even at her age. It will not correct a current medication-related pressure drop.\n\nTrap: An irregular pulse is expected with her known atrial fibrillation. A monitor is useful when it can connect the symptoms to a rhythm disturbance.\n\nReference · Hazzard 8e, ch. 45, pp. 667–668, 671–672, 675; Hazzard 8e, p. 638.",
     "ref": "Hazzard 8e · p. 675",
     "images": [],
     "topic": 4,
@@ -209055,7 +209055,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סקירה מחודשת והתאמה של הטיפול התרופתי הקבוע.** Check whether any medicine is aggravating the pressure drop and reduce or withdraw it when appropriate."
+          "body": ". סקירה מחודשת והתאמה של הטיפול התרופתי הקבוע.** Look for diuretics, beta-blockers, nitrates and alpha-blockers, and reduce or stop the one that makes her pressure drop."
         }
       ],
       [
@@ -211681,7 +211681,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Consider urodynamics before prostate surgery in a man with neurologic disease. Involuntary bladder contractions can coexist with poor emptying.**\n\n**A. בגברים עם פגיעה נוירולוגית לפני החלטה על PROSTATECTOMY.** Parkinson disease or spinal cord injury makes it especially important to check how well the bladder contracts before surgery.\n**B. בנשים שמתלוננות על STRESS URINARY INCONTINENCE.** Stress leakage alone without difficulty voiding does not usually require urodynamic testing.\n**C. בגברים שנותנים שתן בכמות גדולה 3 פעמים ביום בלבד.** Passing large volumes only a few times daily does not establish incomplete emptying during involuntary contractions.\n**D. בנשים לפני החלטה על טיפול ב- ALPHA ADRENERGIC BLOCKERS.** Alpha blockers relax outlet smooth muscle. The proposed use in women does not identify a need to assess bladder contractility.\n\nTrap: Low flow before prostate surgery may reflect outlet resistance or a weak bladder muscle. Do not infer obstruction from flow alone.\n\nReference · Hazzard 8e, ch. 38, p. 562, and ch. 47, pp. 701, 703, 707–708, 713–714; Hazzard 8e, ch. 38, p. 565.",
+    "explanation": "**Consider urodynamics before prostate surgery in a man with neurologic disease. Involuntary bladder contractions can coexist with poor emptying.**\n\n**A. בגברים עם פגיעה נוירולוגית לפני החלטה על PROSTATECTOMY.** Parkinson disease or spinal cord injury makes it especially important to check how well the bladder contracts before surgery.\n**B. בנשים שמתלוננות על STRESS URINARY INCONTINENCE.** Stress leakage alone without difficulty voiding does not usually require urodynamic testing.\n**C. בגברים שנותנים שתן בכמות גדולה 3 פעמים ביום בלבד.** A normal bladder holds 300 to 600 mL. So a few large voids a day do not point to poor emptying.\n**D. בנשים לפני החלטה על טיפול ב- ALPHA ADRENERGIC BLOCKERS.** Alpha blockers relax outlet smooth muscle. The proposed use in women does not identify a need to assess bladder contractility.\n\nTrap: Low flow before prostate surgery may reflect outlet resistance or a weak bladder muscle. Do not infer obstruction from flow alone.\n\nReference · Hazzard 8e, ch. 38, p. 562, and ch. 47, pp. 701, 703, 707–708, 713–714; Hazzard 8e, ch. 38, p. 565.",
     "ref": "Hazzard 8e · p. 701,562",
     "images": [],
     "topic": 11,
@@ -211724,7 +211724,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בגברים שנותנים שתן בכמות גדולה 3 פעמים ביום בלבד.** Passing large volumes only a few times daily does not establish incomplete emptying during involuntary contractions."
+          "body": ". בגברים שנותנים שתן בכמות גדולה 3 פעמים ביום בלבד.** A normal bladder holds 300 to 600 mL. So a few large voids a day do not point to poor emptying."
         }
       ],
       [
@@ -212221,7 +212221,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of a selective serotonin reuptake inhibitor.**\n\n**א. עליית חום ועלית CPK.** Fever with high creatine kinase suggests a different syndrome, particularly after exposure to dopamine blockers.\n**ב. יובש בפה ובריריות.** Dry mouth can occur during antidepressant treatment. It is not the characteristic withdrawal pattern.\n**ג. אצירת שתן.** Urinary retention suggests impaired bladder emptying from medicines with anticholinergic effects.\n**ד. חלומות רעים והפרעות שינה.** Ask about insomnia, unusually vivid dreams, dizziness and shock-like sensations after stopping the drug.\n\nTrap: Chills and sweating during withdrawal can resemble an acute illness. Fever with muscle injury needs a different explanation.\n\nReference · Hazzard 8e, pp. 703, 929, 1015–1016, Table 60-9; Harrison 22e, p. 3517.",
+    "explanation": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of an SSRI.**\n\n**א. עליית חום ועלית CPK.** Fever with a high CPK suggests a different syndrome, particularly after exposure to dopamine blockers.\n**ב. יובש בפה ובריריות.** Dry mouth can occur during antidepressant treatment. It is not the characteristic withdrawal pattern.\n**ג. אצירת שתן.** Urinary retention suggests impaired bladder emptying from medicines with anticholinergic effects.\n**ד. חלומות רעים והפרעות שינה.** Ask about insomnia, unusually vivid dreams, dizziness and shock-like sensations after stopping the drug.\n\nTrap: Chills and sweating during withdrawal can resemble an acute illness. Fever with muscle injury needs a different explanation.\n\nReference · Hazzard 8e, pp. 703, 929, 1015–1016, Table 60-9; Harrison 22e, p. 3517.",
     "ref": "Hazzard 8e · p. 1015",
     "images": [],
     "topic": 7,
@@ -212239,7 +212239,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". עליית חום ועלית CPK.** Fever with high creatine kinase suggests a different syndrome, particularly after exposure to dopamine blockers."
+          "body": ". עליית חום ועלית CPK.** Fever with a high CPK suggests a different syndrome, particularly after exposure to dopamine blockers."
         }
       ],
       [
@@ -212266,7 +212266,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of a selective serotonin reuptake inhibitor.**\n"
+        "text": "**Disturbed sleep and vivid dreams can follow abrupt withdrawal of an SSRI.**\n"
       },
       {
         "options": [
@@ -220603,7 +220603,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of chronic obstructive pulmonary disease. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n\n**א. להתחיל טיפול בסטרואידים דרך הוריד ולהתחיל Noninvasive Positive Pressure Ventilation.** Noninvasive positive-pressure ventilation is indicated in an exacerbation with acute hypercarbia and respiratory acidosis, whereas this patient has no carbon dioxide retention.\n**ב. אשפוז, מתן חמצן ואנטיביוטיקה דרך הוריד.** Severe obstruction, inadequate home support or failure of initial treatment could favor admission. His room-air saturation of 91% is already above the 88% minimum used here.\n**ג. אינהלציות של מרחיבי סימפונות, פרדניזון 40 מ\"ג, אנטיביוטיקה דרך הפה.** Use prednisone 40 mg orally each day for 5 days. An uncomplicated exacerbation generally needs 3 to 7 days of antibiotics.\n**ד. להעלות מינון של משאף קבוע ולהוסיף משאף Tiotropium, מעקב רופא משפחה מחר.** He needs a short-acting inhaled bronchodilator for immediate relief. Revisit long-acting maintenance treatment as he recovers.\n\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13.",
+    "explanation": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of COPD. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n\n**א. להתחיל טיפול בסטרואידים דרך הוריד ולהתחיל Noninvasive Positive Pressure Ventilation.** Noninvasive positive-pressure ventilation is indicated in an exacerbation with acute hypercarbia and respiratory acidosis, whereas this patient has no carbon dioxide retention.\n**ב. אשפוז, מתן חמצן ואנטיביוטיקה דרך הוריד.** Severe obstruction, inadequate home support or failure of initial treatment could favor admission. His room-air saturation of 91% is already above the 88% minimum used here.\n**ג. אינהלציות של מרחיבי סימפונות, פרדניזון 40 מ\"ג, אנטיביוטיקה דרך הפה.** Use prednisone 40 mg orally each day for 5 days. An uncomplicated exacerbation generally needs 3 to 7 days of antibiotics.\n**ד. להעלות מינון של משאף קבוע ולהוסיף משאף Tiotropium, מעקב רופא משפחה מחר.** He needs a short-acting inhaled bronchodilator for immediate relief. Revisit long-acting maintenance treatment as he recovers.\n\nTrap: Purulent sputum supports antibiotic treatment. It does not by itself establish that he needs intravenous treatment or admission.\n\nReference · Hazzard 8e, ch. 81, pp. 1257, 1260–1261, Table 81-13.",
     "ref": "Hazzard 8e · p. 1260 · Table 81-13",
     "images": [],
     "topic": 21,
@@ -220657,7 +220657,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of chronic obstructive pulmonary disease. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n"
+        "text": "**Increased breathlessness and purulent sputum without respiratory failure suggest a moderate exacerbation of COPD. Give short-acting inhaled bronchodilators, oral prednisone and an oral antibiotic.**\n"
       },
       {
         "options": [
@@ -221885,7 +221885,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Choose a selective serotonin reuptake inhibitor. His enlarged prostate and glaucoma make the anticholinergic effects of tricyclic antidepressants particularly undesirable.**\n\n**A. SSRI's.** Sertraline is a first-line option for depression in an older patient with cancer and ischemic heart disease.\n**B. SNRI’s.** Venlafaxine, a serotonin and norepinephrine reuptake inhibitor (SNRI), is a later option here. Concomitant pain could favor a drug such as duloxetine.\n**C. TCA's.** Urinary hesitancy and blurred vision are relevant concerns in this man with prostatic enlargement and glaucoma.\n**D. MAO-I.** Monoamine oxidase inhibitors may help atypical depression, but food and drug interactions can provoke hypertensive crises.\n\nTrap: The SNRI’s potential advantage for pain matters less here. His cardiac and urinary history favor starting with a selective serotonin reuptake inhibitor.\n\nReference · Hazzard 8e, pp. 930, 1392; Harrison 22e, pp. 3664, 3666–3667.",
+    "explanation": "**Choose an SSRI. His enlarged prostate and glaucoma make the anticholinergic effects of tricyclic antidepressants particularly undesirable.**\n\n**A. SSRI's.** Sertraline is a first-line option for depression in an older patient with cancer and ischemic heart disease. Among the SSRIs avoid paroxetine, which has anticholinergic effects.\n**B. SNRI’s.** Venlafaxine, an SNRI, is second-line here, like mirtazapine and bupropion. Concomitant pain could favor a drug such as duloxetine.\n**C. TCA's.** Urinary hesitancy and blurred vision are relevant concerns in this man with prostatic enlargement and glaucoma. Nortriptyline or desipramine come third, and for severe melancholic depression. He sleeps and eats well.\n**D. MAO-I.** Monoamine oxidase inhibitors may help atypical depression, but food and drug interactions can provoke hypertensive crises.\n\nTrap: The SNRI’s potential advantage for pain matters less here. His cardiac and urinary history favor starting with an SSRI.\n\nReference · Hazzard 8e, pp. 930, 1392; Harrison 22e, pp. 3664, 3666–3667.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 7,
@@ -221903,21 +221903,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". SSRI's.** Sertraline is a first-line option for depression in an older patient with cancer and ischemic heart disease."
+          "body": ". SSRI's.** Sertraline is a first-line option for depression in an older patient with cancer and ischemic heart disease. Among the SSRIs avoid paroxetine, which has anticholinergic effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". SNRI’s.** Venlafaxine, a serotonin and norepinephrine reuptake inhibitor (SNRI), is a later option here. Concomitant pain could favor a drug such as duloxetine."
+          "body": ". SNRI’s.** Venlafaxine, an SNRI, is second-line here, like mirtazapine and bupropion. Concomitant pain could favor a drug such as duloxetine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TCA's.** Urinary hesitancy and blurred vision are relevant concerns in this man with prostatic enlargement and glaucoma."
+          "body": ". TCA's.** Urinary hesitancy and blurred vision are relevant concerns in this man with prostatic enlargement and glaucoma. Nortriptyline or desipramine come third, and for severe melancholic depression. He sleeps and eats well."
         }
       ],
       [
@@ -221930,7 +221930,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Choose a selective serotonin reuptake inhibitor. His enlarged prostate and glaucoma make the anticholinergic effects of tricyclic antidepressants particularly undesirable.**\n"
+        "text": "**Choose an SSRI. His enlarged prostate and glaucoma make the anticholinergic effects of tricyclic antidepressants particularly undesirable.**\n"
       },
       {
         "options": [
@@ -221953,7 +221953,7 @@
         ]
       },
       {
-        "text": "\nTrap: The SNRI’s potential advantage for pain matters less here. His cardiac and urinary history favor starting with a selective serotonin reuptake inhibitor.\n\nReference · Hazzard 8e, pp. 930, 1392; Harrison 22e, pp. 3664, 3666–3667."
+        "text": "\nTrap: The SNRI’s potential advantage for pain matters less here. His cardiac and urinary history favor starting with an SSRI.\n\nReference · Hazzard 8e, pp. 930, 1392; Harrison 22e, pp. 3664, 3666–3667."
       }
     ]
   },
@@ -234523,7 +234523,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Sertraline is a first-line antidepressant in older adults and is especially suitable here because he has ischemic heart disease.**\n\n**A. Sertraline.** He wants medication and has major depression without psychosis. Sertraline is a usual first-line choice in older adults.\n**B. Quentapine.** Quetiapine may help selected patients with psychosis but adds sedation and postural hypotension in someone without psychosis.\n**C. Bopropion.** Bupropion is considered a second-line drug for depression in older adults, and nothing here rules out the first-line class. A switch to it could be considered when restless legs symptoms are present in a patient taking a selective serotonin reuptake inhibitor.\n**D. Amitriptyline.** Amitriptyline has substantial anticholinergic effects. Confusion and urinary retention are particular concerns at his age.\n\nTrap: Amitriptyline can cause troublesome anticholinergic effects even at low doses, so starting low does not remove that risk.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012; Hazzard 8e, pp. 653, 947, 978, 1064, 1392; Harrison 22e, p. 85.",
+    "explanation": "**Sertraline is a first-line antidepressant in older adults and is especially suitable here because he has ischemic heart disease.**\n\n**A. Sertraline.** He wants medication and has major depression without psychosis. Sertraline is a usual first-line choice in older adults.\n**B. Quentapine.** Quetiapine may help selected patients with psychosis but adds sedation and postural hypotension in someone without psychosis.\n**C. Bopropion.** Bupropion is considered a second-line drug for depression in older adults, and nothing here rules out the first-line class. A switch to it could be considered when restless legs symptoms are present in a patient taking an SSRI.\n**D. Amitriptyline.** Amitriptyline has substantial anticholinergic effects. Confusion and urinary retention are particular concerns at his age.\n\nTrap: Amitriptyline can cause troublesome anticholinergic effects even at low doses, so starting low does not remove that risk.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012; Hazzard 8e, pp. 653, 947, 978, 1064, 1392; Harrison 22e, p. 85.",
     "ref": "Hazzard 8e · p. 929",
     "images": [],
     "topic": 7,
@@ -234563,7 +234563,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bopropion.** Bupropion is considered a second-line drug for depression in older adults, and nothing here rules out the first-line class. A switch to it could be considered when restless legs symptoms are present in a patient taking a selective serotonin reuptake inhibitor."
+          "body": ". Bopropion.** Bupropion is considered a second-line drug for depression in older adults, and nothing here rules out the first-line class. A switch to it could be considered when restless legs symptoms are present in a patient taking an SSRI."
         }
       ],
       [
@@ -236939,7 +236939,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Increase daytime light exposure first. Too little daytime light and activity in a nursing ward can contribute to poor nighttime sleep.**\n\n**A. C-PAP.** Continuous positive airway pressure treats sleep apnea, which is not established by the report of poor sleep.\n**B. Cognitive Behavioural Treatment.** Cognitive behavioral treatment works for insomnia when patients can follow the program. His substantial cognitive impairment may limit participation.\n**C. חשיפה לאור בשעות היום.** Lack of exposure to light and alerting activities during the day can contribute to poor sleep at night, and this resident lives in a nursing ward. Increased daytime light exposure is therefore among the most promising approaches for this resident.\n**D. Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines recommend this drug class only for short-term insomnia, so its place is a patient without dementia whose insomnia is brief.\n\nTrap: Z-drugs may induce sleep quickly, but increase the risk of confusion, falls and fractures.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9.",
+    "explanation": "**Increase daytime light exposure first. Too little daytime light and activity in a nursing ward can contribute to poor nighttime sleep.**\n\n**A. C-PAP.** CPAP treats sleep apnea, which is not established by the report of poor sleep.\n**B. Cognitive Behavioural Treatment.** Cognitive behavioral treatment works for insomnia when patients can follow the program. His substantial cognitive impairment may limit participation.\n**C. חשיפה לאור בשעות היום.** Lack of exposure to light and alerting activities during the day can contribute to poor sleep at night, and this resident lives in a nursing ward. Increased daytime light exposure is therefore among the most promising approaches for this resident.\n**D. Z-Drugs.** Most drug treatments for insomnia are relatively contraindicated in significant dementia, which he has. Guidelines recommend this drug class only for short-term insomnia, so its place is a patient without dementia whose insomnia is brief.\n\nTrap: Z-drugs may induce sleep quickly, but increase the risk of confusion, falls and fractures.\n\nReference · Hazzard 8e, ch. 44, pp. 659, 662–663, Table 44-9.",
     "ref": "Hazzard 8e · p. 662-663",
     "images": [],
     "topic": 13,
@@ -236957,7 +236957,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". C-PAP.** Continuous positive airway pressure treats sleep apnea, which is not established by the report of poor sleep."
+          "body": ". C-PAP.** CPAP treats sleep apnea, which is not established by the report of poor sleep."
         }
       ],
       [
@@ -239428,7 +239428,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Raised thyroid-stimulating hormone (TSH) with low free thyroxine indicates overt hypothyroidism. Start levothyroxine cautiously and accept a target of 4 to 6 mU/L in this age group.**\n\n**A. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** At age 82 with chronic heart failure, initiating 100 mcg daily risks overreplacement, atrial fibrillation, and bone loss. Adults under 60 years old without evidence of heart disease may be started on 50 to 100 mcg daily.\n**B. ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** A low free thyroxine level argues against an isolated mild rise in thyroid-stimulating hormone. Her symptoms and abnormal results warrant treatment.\n**C. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** Two weeks is too soon to assess the full response. Repeat testing usually takes place after six weeks, but older adults may need seven to eight weeks to reach steady state.\n**D. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** After age 80 a target of 4 to 6 mU/L is reasonable. Avoiding excess replacement matters particularly with her cardiac history.\n\nTrap: Starting at 100 mcg because the result is very high risks overtreatment. Give a low starting dose time to reach steady state before adjusting it.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1553; Harrison 22e, p. 3031.",
+    "explanation": "**Raised TSH with low free T4 indicates overt hypothyroidism. Start levothyroxine cautiously and accept a target of 4 to 6 mU/L in this age group.**\n\n**A. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) במינון 100 מק''ג ליממה.** At age 82 with chronic heart failure, initiating 100 mcg daily risks overreplacement, atrial fibrillation, and bone loss. Adults under 60 years old without evidence of heart disease may be started on 50 to 100 mcg daily.\n**B. ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** A low free T4 argues against an isolated mild rise in TSH. Her symptoms and abnormal results warrant treatment.\n**C. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) ובדיקת מעקב חוזרת לאחר שבועיים.** Two weeks is too soon to assess the full response. Repeat testing usually takes place after six weeks, but older adults may need seven to eight weeks to reach steady state.\n**D. התחלת טיפול ב- LEVOTHYROXINE (ELTROXIN) עם יעד TSH של 4-6 mlU/L.** After age 80 a target of 4 to 6 mU/L is reasonable. Avoiding excess replacement matters particularly with her cardiac history.\n\nTrap: Starting at 100 mcg because the result is very high risks overtreatment. Start her at 25 or 50 mcg, and give that dose time to reach steady state before adjusting it.\n\nReference · Hazzard 8e, ch. 98, pp. 1551–1553; Harrison 22e, p. 3031.",
     "ref": "Hazzard 8e · p. 1552",
     "images": [],
     "topic": 23,
@@ -239453,7 +239453,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** A low free thyroxine level argues against an isolated mild rise in thyroid-stimulating hormone. Her symptoms and abnormal results warrant treatment."
+          "body": ". ממצא אופייני לאחר שבר בצוואר הירך, לא מצריך טיפול, מומלץ לחזור על הבדיקה לאחר השיקום.** A low free T4 argues against an isolated mild rise in TSH. Her symptoms and abnormal results warrant treatment."
         }
       ],
       [
@@ -239473,7 +239473,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Raised thyroid-stimulating hormone (TSH) with low free thyroxine indicates overt hypothyroidism. Start levothyroxine cautiously and accept a target of 4 to 6 mU/L in this age group.**\n"
+        "text": "**Raised TSH with low free T4 indicates overt hypothyroidism. Start levothyroxine cautiously and accept a target of 4 to 6 mU/L in this age group.**\n"
       },
       {
         "options": [
@@ -239496,7 +239496,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting at 100 mcg because the result is very high risks overtreatment. Give a low starting dose time to reach steady state before adjusting it.\n\nReference · Hazzard 8e, ch. 98, pp. 1552–1553; Harrison 22e, p. 3031."
+        "text": "\nTrap: Starting at 100 mcg because the result is very high risks overtreatment. Start her at 25 or 50 mcg, and give that dose time to reach steady state before adjusting it.\n\nReference · Hazzard 8e, ch. 98, pp. 1551–1553; Harrison 22e, p. 3031."
       }
     ]
   },
@@ -242662,7 +242662,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Escitalopram is the antidepressant on his list. This drug class is consistently associated with falls in both community and residential settings.**\n\n**A. ASPIRIN.** With aspirin, weigh cardiovascular benefit against bleeding risk. It is outside the psychoactive drug classes most consistently linked to falling.\n**B. ESCITALOPRAM (CIPRALEX).** Review escitalopram alongside other medicines that act on the brain, including sedatives and antipsychotics.\n**C. VALSARTAN (VECTOR).** Evidence varies by blood pressure drug class. Angiotensin system blockers have even been associated with fewer falls.\n**D. MIRABEGRON (BETMIGA).** Mirabegron treats his bladder symptoms. Monitor blood pressure and pulse because both can increase.\n\nTrap: Valsartan would deserve closer scrutiny after a recent dose increase. No such change is described.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140.",
+    "explanation": "**Escitalopram is the antidepressant on his list. This drug class is consistently associated with falls in both community and residential settings.**\n\n**A. ASPIRIN.** With aspirin, weigh cardiovascular benefit against bleeding risk. It is outside the psychoactive drug classes most consistently linked to falling.\n**B. ESCITALOPRAM (CIPRALEX).** Review escitalopram alongside other medicines that act on the brain, including sedatives and antipsychotics.\n**C. VALSARTAN (VECTOR).** Evidence varies by blood pressure drug class. Angiotensin system blockers have even been associated with fewer falls.\n**D. MIRABEGRON (BETMIGA).** Mirabegron treats his bladder symptoms. Monitor blood pressure and pulse because both can increase.\n\nTrap: Valsartan would count in the 24 hours after it is started or its dose is changed. He has taken it for years.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140.",
     "ref": "Hazzard 8e · p. 634-636",
     "images": [],
     "topic": 4,
@@ -242730,7 +242730,7 @@
         ]
       },
       {
-        "text": "\nTrap: Valsartan would deserve closer scrutiny after a recent dose increase. No such change is described.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140."
+        "text": "\nTrap: Valsartan would count in the 24 hours after it is started or its dose is changed. He has taken it for years.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140."
       }
     ]
   },
@@ -245529,7 +245529,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Start apixaban 5 mg twice daily for atrial fibrillation. Stop aspirin because his coronary disease is stable and he now needs long-term anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Reduce the dose when at least two apply. The thresholds are age 80 or older, weight 60 kg or less and serum creatinine 1.5 mg/dL or higher.\n**B. הפסקת טיפול ב- ASPIRIN התחלת טיפול ב- APIXABAN 5mg פעמיים ביום.** At 75 years and 70 kg with normal renal function, he meets none of the reduction criteria. Anticoagulation alone is preferred after a remote coronary event.\n**C. הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is a reduced regimen for impaired renal function. The usual dose with normal clearance is 20 mg daily.\n**D. המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. His age and atrial fibrillation now warrant anticoagulation.\n\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2.",
+    "explanation": "**Start apixaban 5 mg twice daily for atrial fibrillation. Stop aspirin because his coronary disease is stable and he now needs long-term anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg פעמיים ביום.** Reduce the dose when at least two apply. The thresholds are age 80 or older, weight 60 kg or less and serum creatinine 1.5 mg/dL or higher.\n**B. הפסקת טיפול ב- ASPIRIN התחלת טיפול ב- APIXABAN 5mg פעמיים ביום.** At 75 years and 70 kg with normal renal function, he meets none of the reduction criteria. Anticoagulation alone is preferred after a remote coronary event.\n**C. הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is for a creatinine clearance of 15 to 49 mL/min. With normal clearance the dose is 20 mg daily.\n**D. המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. Now he has atrial fibrillation, and his CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2.\n\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2.",
     "ref": "Hazzard 8e · p. 1202-1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -245561,14 +245561,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is a reduced regimen for impaired renal function. The usual dose with normal clearance is 20 mg daily."
+          "body": ". הוספת טיפול ב- RIVAROXABAN 15mg פעם ביום.** Rivaroxaban 15 mg daily is for a creatinine clearance of 15 to 49 mL/min. With normal clearance the dose is 20 mg daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. His age and atrial fibrillation now warrant anticoagulation."
+          "body": ". המשך טיפול ב- ASPIRIN בלבד.** Aspirin alone could suit his previous infarct in the absence of another indication. Now he has atrial fibrillation, and his CHA2DS2-VASc score is 3: 2 points for age 75 and 1 for the infarction. A man needs an anticoagulant from 2."
         }
       ]
     ],
@@ -245597,7 +245597,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2."
+        "text": "\nTrap: The 2020 paper also credited stopping aspirin and starting full-dose apixaban after atrial fibrillation during pneumonia.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1205, Tables 77-8, 77-9; Harrison 22e, ch. 123, p. 952; European Society of Cardiology, chronic coronary syndromes guideline, 2024, PDF pp. 52, 88; FDA Eliquis prescribing information, section 2.1. 2020 subspecialty paper, Q63, PDF p. 27 and final key p. 2."
       }
     ]
   },
@@ -247049,7 +247049,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Recurrent admissions and severe pump failure despite treatment warrant assessment for a left ventricular assist device. Selected patients can gain both quality of life and survival.**\n\n**A. השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is most useful when ventricular activation is delayed. Her tracing shows no conduction disorder despite her low ejection fraction.\n**B. מכשיר תומך בחדר שמאל - Left ventricular assisted device (LVAD).** The device improves symptoms, exercise tolerance, quality of life and survival in selected end-stage patients, including those in their 70s.\n**C. תיקון מסתם מיטראלי – Mitral Clip.** Clip repair can help selected patients with substantial secondary mitral regurgitation despite medical treatment. Her regurgitation is mild.\n**D. אין מה שיכול לשפר את מצבה, מומלץ להעבירה לטיפול פליאטיבי בלבד.** Patients in their seventies can still benefit from mechanical support. Advanced frailty or severe comorbidity may weigh against implantation after individual assessment.\n\nTrap: In the 2020 version, repeated admissions for advanced heart failure also pointed to a left ventricular assist device.\n\nReference · Hazzard 8e, pp. 1184, 1189. 2020 subspecialty paper, Q72, PDF p. 30 and final key p. 2.",
+    "explanation": "**Recurrent admissions and severe pump failure despite treatment warrant assessment for a left ventricular assist device. Selected patients can gain both quality of life and survival.**\n\n**A. השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is for a QRS of at least 150 ms with an ejection fraction of 35% or less. Her tracing shows no conduction disorder.\n**B. מכשיר תומך בחדר שמאל - Left ventricular assisted device (LVAD).** The device improves symptoms, exercise tolerance, quality of life and survival in selected end-stage patients, including those in their 70s.\n**C. תיקון מסתם מיטראלי – Mitral Clip.** Clip repair can help selected patients with substantial secondary mitral regurgitation despite medical treatment. Her regurgitation is mild.\n**D. אין מה שיכול לשפר את מצבה, מומלץ להעבירה לטיפול פליאטיבי בלבד.** Patients in their seventies can still benefit from mechanical support. Advanced frailty or severe comorbidity may weigh against implantation after individual assessment.\n\nTrap: In the 2020 version, repeated admissions for advanced heart failure also pointed to a left ventricular assist device.\n\nReference · Hazzard 8e, pp. 1184, 1189. 2020 subspecialty paper, Q72, PDF p. 30 and final key p. 2.",
     "ref": "Hazzard 8e · p. 1184,1189",
     "images": [],
     "topic": 18,
@@ -247067,7 +247067,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is most useful when ventricular activation is delayed. Her tracing shows no conduction disorder despite her low ejection fraction."
+          "body": ". השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is for a QRS of at least 150 ms with an ejection fraction of 35% or less. Her tracing shows no conduction disorder."
         }
       ],
       [
@@ -272822,7 +272822,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**A negative biopsy cannot exclude giant cell arteritis with jaw claudication and sudden visual loss. Consider contralateral biopsy if doubt persists, without delaying treatment.**\n\n**A. מומלץ להמתין עם הטיפול עד לאבחון על ידי ביופסיה.** Start glucocorticoids immediately on suspicion because vision is at risk while awaiting confirmation.\n**B. ביופסיה שלילית לא שוללת את האבחנה ומומלץ לחזור עליה.** Review the initial specimen first. Sampling the opposite side occasionally confirms the diagnosis.\n**C. הטיפול הראשוני המקובל במחלה הוא Tocilizumab (anti IL6).** Tocilizumab may be added early in selected patients but does not replace urgent glucocorticoids here.\n**D. עם העלאת החשד מומלץ להתחיל טיפול ב- Prednisone במינון 10-20 מ\"ג ליום.** Her acute visual loss warrants consideration of intravenous pulse glucocorticoids, well beyond the low dose offered.\n\nTrap: A low prednisone starting dose may fit polymyalgia rheumatica. New jaw claudication and visual symptoms change the urgency and dose.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1605, Table 100-4.",
+    "explanation": "**A negative biopsy cannot exclude giant cell arteritis with jaw claudication and sudden visual loss. Consider contralateral biopsy if doubt persists, without delaying treatment.**\n\n**A. מומלץ להמתין עם הטיפול עד לאבחון על ידי ביופסיה.** Start glucocorticoids immediately on suspicion because vision is at risk while awaiting confirmation.\n**B. ביופסיה שלילית לא שוללת את האבחנה ומומלץ לחזור עליה.** Review the initial specimen first. Sampling the opposite side occasionally confirms the diagnosis.\n**C. הטיפול הראשוני המקובל במחלה הוא Tocilizumab (anti IL6).** Tocilizumab may be added early in selected patients but does not replace urgent glucocorticoids here.\n**D. עם העלאת החשד מומלץ להתחיל טיפול ב- Prednisone במינון 10-20 מ\"ג ליום.** Giant cell arteritis starts with prednisone 1 mg/kg a day, 40 to 60 mg. With her acute visual loss consider intravenous pulse glucocorticoids first.\n\nTrap: A start with 12.5 to 25 mg of prednisone a day fits polymyalgia rheumatica. New jaw claudication and visual symptoms change the urgency and dose.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1605, Table 100-4.",
     "optionRationales": [
       [
         {
@@ -272849,7 +272849,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עם העלאת החשד מומלץ להתחיל טיפול ב- Prednisone במינון 10-20 מ\"ג ליום.** Her acute visual loss warrants consideration of intravenous pulse glucocorticoids, well beyond the low dose offered."
+          "body": ". עם העלאת החשד מומלץ להתחיל טיפול ב- Prednisone במינון 10-20 מ\"ג ליום.** Giant cell arteritis starts with prednisone 1 mg/kg a day, 40 to 60 mg. With her acute visual loss consider intravenous pulse glucocorticoids first."
         }
       ]
     ],
@@ -272878,7 +272878,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low prednisone starting dose may fit polymyalgia rheumatica. New jaw claudication and visual symptoms change the urgency and dose.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1605, Table 100-4."
+        "text": "\nTrap: A start with 12.5 to 25 mg of prednisone a day fits polymyalgia rheumatica. New jaw claudication and visual symptoms change the urgency and dose.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1605, Table 100-4."
       }
     ]
   },
@@ -273093,7 +273093,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**At 82, her thyroid-stimulating hormone (TSH) of 6.1 falls below the upper reference limit of 7.5 mIU/L for her age. Normal free thyroxine and negative antibodies support an age-related rise.**\n\n**A. SICK EUTHYROID SYNDOME.** Nonthyroidal illness would be more plausible during severe systemic illness than at a routine visit when she feels well.\n**B. SUBCLINICAL HYPERTHYROIDISM.** Normal free thyroxine fits a subclinical disorder, but her elevated result points away from thyroid overactivity.\n**C. שינוי פיזיולוגי הקשור להזדקנות.** Thyroid-stimulating hormone can rise with age even when free thyroxine remains stable and there is no thyroid autoimmunity.\n**D. היפותירואידיזם מרכזי.** Central hypothyroidism is rare, accompanied by other hypothalamic or pituitary features, and produces low or inappropriately normal thyroid-stimulating hormone alongside low free T4. Her normal free T4 excludes central hypothyroidism.\n\nTrap: Subclinical hyperthyroidism also has normal free thyroxine, but it requires a low thyroid-stimulating hormone level.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1548, 1554.",
+    "explanation": "**At 82, her TSH of 6.1 falls below the upper reference limit of 7.5 mIU/L for her age. Normal free T4 and negative antibodies support an age-related rise.**\n\n**A. SICK EUTHYROID SYNDOME.** Nonthyroidal illness would be more plausible during severe systemic illness than at a routine visit when she feels well.\n**B. SUBCLINICAL HYPERTHYROIDISM.** Normal free T4 fits a subclinical disorder, but her elevated result points away from thyroid overactivity.\n**C. שינוי פיזיולוגי הקשור להזדקנות.** The upper limit of TSH rises with age, from 3.6 mIU/L at 20 to 29 years to 7.5 from age 80. This happens without thyroid autoimmunity and with a stable free T4.\n**D. היפותירואידיזם מרכזי.** Central hypothyroidism is rare, accompanied by other hypothalamic or pituitary features, and produces low or inappropriately normal TSH alongside low free T4. Her normal free T4 excludes central hypothyroidism.\n\nTrap: Subclinical hyperthyroidism also has a normal free T4, but it requires a low TSH.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1548, 1554.",
     "optionRationales": [
       [
         {
@@ -273106,27 +273106,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". SUBCLINICAL HYPERTHYROIDISM.** Normal free thyroxine fits a subclinical disorder, but her elevated result points away from thyroid overactivity."
+          "body": ". SUBCLINICAL HYPERTHYROIDISM.** Normal free T4 fits a subclinical disorder, but her elevated result points away from thyroid overactivity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שינוי פיזיולוגי הקשור להזדקנות.** Thyroid-stimulating hormone can rise with age even when free thyroxine remains stable and there is no thyroid autoimmunity."
+          "body": ". שינוי פיזיולוגי הקשור להזדקנות.** The upper limit of TSH rises with age, from 3.6 mIU/L at 20 to 29 years to 7.5 from age 80. This happens without thyroid autoimmunity and with a stable free T4."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". היפותירואידיזם מרכזי.** Central hypothyroidism is rare, accompanied by other hypothalamic or pituitary features, and produces low or inappropriately normal thyroid-stimulating hormone alongside low free T4. Her normal free T4 excludes central hypothyroidism."
+          "body": ". היפותירואידיזם מרכזי.** Central hypothyroidism is rare, accompanied by other hypothalamic or pituitary features, and produces low or inappropriately normal TSH alongside low free T4. Her normal free T4 excludes central hypothyroidism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At 82, her thyroid-stimulating hormone (TSH) of 6.1 falls below the upper reference limit of 7.5 mIU/L for her age. Normal free thyroxine and negative antibodies support an age-related rise.**\n"
+        "text": "**At 82, her TSH of 6.1 falls below the upper reference limit of 7.5 mIU/L for her age. Normal free T4 and negative antibodies support an age-related rise.**\n"
       },
       {
         "options": [
@@ -273149,7 +273149,7 @@
         ]
       },
       {
-        "text": "\nTrap: Subclinical hyperthyroidism also has normal free thyroxine, but it requires a low thyroid-stimulating hormone level.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1548, 1554."
+        "text": "\nTrap: Subclinical hyperthyroidism also has a normal free T4, but it requires a low TSH.\n\nReference · Hazzard 8e, ch. 98, pp. 1546, 1548, 1554."
       }
     ]
   },
@@ -273543,7 +273543,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Creatinine doubled from 0.4 to 0.8 within 24 hours, enough to diagnose acute kidney injury even though the final value looks normal.**\n\n**A. עליה בקראטינין מ- 0.4 ל- 0.8 תוך 24 שעות.** The rise of 0.4 mg/dL exceeds the diagnostic threshold of at least 0.3 mg/dL within 48 hours.\n**B. קראטינין 0.9 עם אלבומינוריה של 300 mg/g.** Albuminuria can indicate kidney damage, but this isolated measurement does not show an acute loss of filtration.\n**C. מתן 400cc שתן ב 6 שעות.** At 70 kg, 0.5 mL/kg per hour sets an oliguria cutoff of 35 mL per hour, whereas 400 mL over six hours averages 66.7 mL per hour. An output below 0.5 mL/kg per hour for more than 6 hours would meet the definition.\n**D. עליה באוריאה מ- 50 ל- 80 תוך 3 ימים.** Urea is not part of the definition, which rests on the rise in serum creatinine or on urine output. A disproportionate rise in blood urea nitrogen can also come from upper gastrointestinal bleeding, hyperalimentation, increased tissue catabolism or glucocorticoid use.\n\nTrap: Before calling 400 mL oliguria, check the collection period because this volume was passed in six hours rather than a full day.\n\nReference · Harrison 22e, ch. 321, pp. 2372, 2378, 2380–2381, Table 321-1. KDIGO chronic kidney disease guideline 2024, PDF p. 22, Table 1.",
+    "explanation": "**Creatinine doubled from 0.4 to 0.8 within 24 hours, enough to diagnose AKI even though the final value looks normal.**\n\n**A. עליה בקראטינין מ- 0.4 ל- 0.8 תוך 24 שעות.** The rise of 0.4 mg/dL exceeds the diagnostic threshold of at least 0.3 mg/dL within 48 hours.\n**B. קראטינין 0.9 עם אלבומינוריה של 300 mg/g.** Albuminuria can indicate kidney damage, but this isolated measurement does not show an acute loss of filtration.\n**C. מתן 400cc שתן ב 6 שעות.** At 70 kg, 0.5 mL/kg per hour sets an oliguria cutoff of 35 mL per hour, whereas 400 mL over six hours averages 66.7 mL per hour. An output below 0.5 mL/kg per hour for more than 6 hours would meet the definition.\n**D. עליה באוריאה מ- 50 ל- 80 תוך 3 ימים.** Urea is not part of the definition, which rests on the rise in serum creatinine or on urine output. A disproportionate rise in BUN can also come from upper gastrointestinal bleeding, hyperalimentation, increased tissue catabolism or glucocorticoid use.\n\nTrap: Before calling 400 mL oliguria, check the collection period because this volume was passed in six hours rather than a full day.\n\nReference · Harrison 22e, ch. 321, pp. 2372, 2378, 2380–2381, Table 321-1. KDIGO chronic kidney disease guideline 2024, PDF p. 22, Table 1.",
     "optionRationales": [
       [
         {
@@ -273570,13 +273570,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עליה באוריאה מ- 50 ל- 80 תוך 3 ימים.** Urea is not part of the definition, which rests on the rise in serum creatinine or on urine output. A disproportionate rise in blood urea nitrogen can also come from upper gastrointestinal bleeding, hyperalimentation, increased tissue catabolism or glucocorticoid use."
+          "body": ". עליה באוריאה מ- 50 ל- 80 תוך 3 ימים.** Urea is not part of the definition, which rests on the rise in serum creatinine or on urine output. A disproportionate rise in BUN can also come from upper gastrointestinal bleeding, hyperalimentation, increased tissue catabolism or glucocorticoid use."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Creatinine doubled from 0.4 to 0.8 within 24 hours, enough to diagnose acute kidney injury even though the final value looks normal.**\n"
+        "text": "**Creatinine doubled from 0.4 to 0.8 within 24 hours, enough to diagnose AKI even though the final value looks normal.**\n"
       },
       {
         "options": [
@@ -273906,7 +273906,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Observe his asymptomatic hilar lymphadenopathy because this stage of sarcoidosis often resolves spontaneously.**\n\n**א. לאור גילו חשוב לבחור בטיפול שמרפא את המחלה.** There is no cure for sarcoidosis, so his age cannot make a curative treatment the right choice. When treatment is indicated, its goal is to suppress granulomatous inflammation, prevent irreversible organ fibrosis and alleviate debilitating symptoms.\n**ב. מומלץ להתחיל טיפול אגרסיבי עם גילוי המחלה למניעת Sudden Cardiac Death.** Isolated hilar adenopathy often resolves without treatment, so an incidental diagnosis alone does not justify aggressive therapy.\n**ג. מומלץ טיפול בסטרואידים במינון גבוה.** Reserve systemic immunosuppression for significant symptoms, disfigurement or impending damage to an important organ.\n**ד. בהיעדר תסמינים מומלץ מעקב בלבד.** Stage I asymptomatic disease carries a high rate of spontaneous resolution, making clinical monitoring and baseline organ-dysfunction screening the appropriate approach.\n\nTrap: Before starting high-dose corticosteroids, ask whether symptoms or threatened organ damage justify the risks of treatment.\n\nReference · Harrison 22e, ch. 379, pp. 2926, 2929, Table 379-3.",
+    "explanation": "**Observe his asymptomatic hilar lymphadenopathy because this stage of sarcoidosis often resolves spontaneously.**\n\n**א. לאור גילו חשוב לבחור בטיפול שמרפא את המחלה.** There is no cure for sarcoidosis, so his age cannot make a curative treatment the right choice. When treatment is indicated, its goal is to suppress granulomatous inflammation, prevent irreversible organ fibrosis and alleviate debilitating symptoms.\n**ב. מומלץ להתחיל טיפול אגרסיבי עם גילוי המחלה למניעת Sudden Cardiac Death.** Isolated hilar adenopathy often resolves without treatment, so an incidental diagnosis alone does not justify aggressive therapy.\n**ג. מומלץ טיפול בסטרואידים במינון גבוה.** Reserve systemic immunosuppression for significant symptoms, disfigurement or impending damage to an important organ. Even then prednisone starts at about 20 to 40 mg a day.\n**ד. בהיעדר תסמינים מומלץ מעקב בלבד.** Stage I asymptomatic disease carries a high rate of spontaneous resolution, making clinical monitoring and baseline organ-dysfunction screening the appropriate approach.\n\nTrap: Before starting high-dose corticosteroids, ask whether symptoms or threatened organ damage justify the risks of treatment.\n\nReference · Harrison 22e, ch. 379, pp. 2926, 2929, Table 379-3.",
     "optionRationales": [
       [
         {
@@ -273926,7 +273926,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". מומלץ טיפול בסטרואידים במינון גבוה.** Reserve systemic immunosuppression for significant symptoms, disfigurement or impending damage to an important organ."
+          "body": ". מומלץ טיפול בסטרואידים במינון גבוה.** Reserve systemic immunosuppression for significant symptoms, disfigurement or impending damage to an important organ. Even then prednisone starts at about 20 to 40 mg a day."
         }
       ],
       [
@@ -278473,7 +278473,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Creatinine of 1.7 mg/dL lies in the first abnormal renal band of the Sequential Organ Failure Assessment score. None of the other readings adds points.**\n\n**A. Glasgow Coma Scale = 15.** A Glasgow Coma Scale score of 15 is full consciousness and earns 0 points. Points begin at a score of 14.\n**B. (MAP) Mean Arterial Pressure > 70 mmHg.** A mean arterial pressure of 70 mm Hg or more earns 0 points. A pressure below 70, or a need for vasopressors, adds points.\n**C. Creatinine = 1.7 mg/dL.** Creatinine of 1.2 to 1.9 mg/dL earns 1 point in the renal category. It is the only abnormal value among the four, so it is the one that adds risk.\n**D. Platlets = 170 x 10³ /μL.** Points begin below 150,000, and his count is 170,000.\n\nTrap: His platelet count remains above the threshold for coagulation points on the organ failure scale.\n\nReference · Harrison 22e, Ch. 311, p. 2291, Table 311-1.",
+    "explanation": "**Creatinine of 1.7 mg/dL lies in the first abnormal renal band of the SOFA score. None of the other readings adds points.**\n\n**A. Glasgow Coma Scale = 15.** A Glasgow Coma Scale score of 15 is full consciousness and earns 0 points. Points begin at a score of 14.\n**B. (MAP) Mean Arterial Pressure > 70 mmHg.** A mean arterial pressure of 70 mm Hg or more earns 0 points. A pressure below 70, or a need for vasopressors, adds points.\n**C. Creatinine = 1.7 mg/dL.** Creatinine of 1.2 to 1.9 mg/dL earns 1 point in the renal category. It is the only abnormal value among the four, so it is the one that adds risk.\n**D. Platlets = 170 x 10³ /μL.** Points begin below 150,000, and his count is 170,000.\n\nTrap: His platelet count remains above the threshold for coagulation points on the organ failure scale.\n\nReference · Harrison 22e, Ch. 311, p. 2291, Table 311-1.",
     "optionRationales": [
       [
         {
@@ -278506,7 +278506,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Creatinine of 1.7 mg/dL lies in the first abnormal renal band of the Sequential Organ Failure Assessment score. None of the other readings adds points.**\n"
+        "text": "**Creatinine of 1.7 mg/dL lies in the first abnormal renal band of the SOFA score. None of the other readings adds points.**\n"
       },
       {
         "options": [
@@ -279454,7 +279454,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Low blood pressure, positional presyncope and flat neck veins suggest inadequate filling from hypovolemia. Give intravenous fluids and reassess his response.**\n\n**A. טיפול אנטיביוטי אמפירי באבחנת שוק ספטי.** Septic shock in its early phase usually gives high cardiac output, with warm limbs, bounding pulses and a wide pulse pressure. His limbs are cold.\n**B. צנתור דחוף באבחנת שוק קרדיוגני.** In cardiogenic shock the heart is full, so the neck veins are raised and the lungs crackle. His neck veins are flat.\n**C. מתן נוזלים באבחנת שוק היפוולמי.** Low output with an empty heart calls for intravenous fluids. Dizziness on moving from the stretcher to the bed supports volume loss.\n**D. מתן דם באבחנת שוק היפוולמי.** Packed red cells replace the oxygen-carrying capacity lost during a significant ongoing hemorrhage.\n\nTrap: Red cell replacement is appropriate for ongoing hemorrhage, but the history gives no evidence of active bleeding.\n\nReference · Harrison 22e, Ch. 311, p. 2293, Figure 311-2; Harrison 22e, Ch. 314, p. 2314.",
+    "explanation": "**Low blood pressure, positional presyncope and flat neck veins suggest inadequate filling from hypovolemia. Give intravenous fluids and reassess his response.**\n\n**A. טיפול אנטיביוטי אמפירי באבחנת שוק ספטי.** Septic shock in its early phase usually gives high cardiac output, with warm limbs, bounding pulses and a wide pulse pressure. His limbs are cold.\n**B. צנתור דחוף באבחנת שוק קרדיוגני.** In cardiogenic shock the heart is full, so the neck veins are raised and the lungs crackle. His neck veins are flat.\n**C. מתן נוזלים באבחנת שוק היפוולמי.** Low output with an empty heart calls for intravenous fluids. Dizziness on moving from the stretcher to the bed supports volume loss.\n**D. מתן דם באבחנת שוק היפוולמי.** Packed red cells replace the oxygen-carrying capacity lost during a significant ongoing hemorrhage. Without bleeding they may help when the hemoglobin is below 7 g/dL.\n\nTrap: Red cell replacement is appropriate for ongoing hemorrhage, but the history gives no evidence of active bleeding.\n\nReference · Harrison 22e, Ch. 311, p. 2293, Figure 311-2; Harrison 22e, Ch. 314, p. 2314.",
     "optionRationales": [
       [
         {
@@ -279481,7 +279481,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מתן דם באבחנת שוק היפוולמי.** Packed red cells replace the oxygen-carrying capacity lost during a significant ongoing hemorrhage."
+          "body": ". מתן דם באבחנת שוק היפוולמי.** Packed red cells replace the oxygen-carrying capacity lost during a significant ongoing hemorrhage. Without bleeding they may help when the hemoglobin is below 7 g/dL."
         }
       ]
     ],
@@ -279815,7 +279815,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**In suspected giant cell arteritis with substantial steroid toxicity risk, consider adding tocilizumab early alongside glucocorticoids. It can reduce steroid exposure.**\n\n**A. במידה וביופסיה מעורק טמפורלי שלילית, יש להמשיך בירור אודות סיבה אחרת לכאבים.** A negative temporal artery biopsy does not exclude arteritis when the clinical evidence remains strong.\n**B. יש סכנה משמעותית לפגיעה בראיה ולכן חשוב להתחיל טיפול בסטרואידים מיד לאחר הביופסיה.** The risk of acute visual loss requires corticosteroids in anyone suspected of having giant cell arteritis, even before the temporal artery biopsy. Holding them back fits a patient whose only indication is a raised erythrocyte sedimentation rate or C-reactive protein.\n**C. הטיפול הוא סטרואידים במינון גבוה, ובשל תופעות לוואי שלהם יש להקפיד על הפחתה מהירה יחסית במינון.** Maintain the initial glucocorticoid dose for 4 to 8 weeks to control symptoms and inflammatory activity, then taper slowly over months.\n**D. במטופלים עם סיכון משמעותי לתופעות לוואי של סטרואידים, מומלץ לשלב בתחילת הטיפול תכשיר TOCILIZUMAB (ACTEMRA).** Tocilizumab, an interleukin-6 receptor inhibitor, should be started early for new patients at increased risk of corticosteroid adverse effects, relapse or prolonged therapy.\n\nTrap: Do not wait for biopsy before starting steroids because a promptly obtained biopsy can remain informative after treatment begins.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1606; Harrison 22e, p. 2903.",
+    "explanation": "**In suspected giant cell arteritis with substantial steroid toxicity risk, consider adding tocilizumab early alongside glucocorticoids. It can reduce steroid exposure.**\n\n**A. במידה וביופסיה מעורק טמפורלי שלילית, יש להמשיך בירור אודות סיבה אחרת לכאבים.** A negative temporal artery biopsy does not exclude arteritis when the clinical evidence remains strong.\n**B. יש סכנה משמעותית לפגיעה בראיה ולכן חשוב להתחיל טיפול בסטרואידים מיד לאחר הביופסיה.** The risk of acute visual loss requires corticosteroids in anyone suspected of having giant cell arteritis, even before the temporal artery biopsy. Holding them back fits a patient whose only indication is a raised ESR or CRP.\n**C. הטיפול הוא סטרואידים במינון גבוה, ובשל תופעות לוואי שלהם יש להקפיד על הפחתה מהירה יחסית במינון.** Maintain the initial glucocorticoid dose for 4 to 8 weeks to control symptoms and inflammatory activity. Then taper slowly, by 10 mg every 2 to 4 weeks until 40 mg a day, then by 5 mg until 20 mg.\n**D. במטופלים עם סיכון משמעותי לתופעות לוואי של סטרואידים, מומלץ לשלב בתחילת הטיפול תכשיר TOCILIZUMAB (ACTEMRA).** Tocilizumab, an interleukin-6 receptor inhibitor, should be started early for new patients at increased risk of corticosteroid adverse effects, relapse or prolonged therapy.\n\nTrap: Do not wait for biopsy before starting steroids because a promptly obtained biopsy can remain informative after treatment begins.\n\nReference · Hazzard 8e, ch. 100, pp. 1601, 1604–1606; Harrison 22e, p. 2903.",
     "optionRationales": [
       [
         {
@@ -279828,14 +279828,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". יש סכנה משמעותית לפגיעה בראיה ולכן חשוב להתחיל טיפול בסטרואידים מיד לאחר הביופסיה.** The risk of acute visual loss requires corticosteroids in anyone suspected of having giant cell arteritis, even before the temporal artery biopsy. Holding them back fits a patient whose only indication is a raised erythrocyte sedimentation rate or C-reactive protein."
+          "body": ". יש סכנה משמעותית לפגיעה בראיה ולכן חשוב להתחיל טיפול בסטרואידים מיד לאחר הביופסיה.** The risk of acute visual loss requires corticosteroids in anyone suspected of having giant cell arteritis, even before the temporal artery biopsy. Holding them back fits a patient whose only indication is a raised ESR or CRP."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הטיפול הוא סטרואידים במינון גבוה, ובשל תופעות לוואי שלהם יש להקפיד על הפחתה מהירה יחסית במינון.** Maintain the initial glucocorticoid dose for 4 to 8 weeks to control symptoms and inflammatory activity, then taper slowly over months."
+          "body": ". הטיפול הוא סטרואידים במינון גבוה, ובשל תופעות לוואי שלהם יש להקפיד על הפחתה מהירה יחסית במינון.** Maintain the initial glucocorticoid dose for 4 to 8 weeks to control symptoms and inflammatory activity. Then taper slowly, by 10 mg every 2 to 4 weeks until 40 mg a day, then by 5 mg until 20 mg."
         }
       ],
       [
@@ -279997,7 +279997,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**A pressure of 80/40 with dehydration calls for 0.9% saline first to restore circulation despite the high sodium.**\n\n**A. 1 ליטר תמיסת 0.45% Sodium Chloride.** Hypotonic fluid replaces the water deficit once volume is secured, but with a pressure of 80/40 mm Hg isotonic saline comes first.\n**B. 1 ליטר תמיסת 0.9% Sodium Chloride.** With the circulation in jeopardy, 0.9% saline is the initial fluid of choice to ensure adequate intravascular volume.\n**C. 1 ליטר תמיסת 0.45% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The immediate threat is inadequate circulating volume, so a hypotonic infusion is a poor initial choice.\n**D. 1 ליטר תמיסת 0.9% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The saline is right, but hyperosmolar coma is characterized by marked hyperglycemia, and his glucose is 250 mg/dL. In hyperosmolar coma insulin is part of the initial therapy, although the focus stays on volume and sodium replacement.\n\nTrap: A more dilute saline solution may be useful later, once circulating volume has been restored.\n\nReference · Hazzard 8e, ch. 39, p. 588; ch. 99, p. 1585; Harrison 22e, Ch. 56, p. 344; Harrison 22e, Ch. 416, p. 3217, Table 416-7; Harrison 22e, p. 3219.",
+    "explanation": "**A pressure of 80/40 with dehydration calls for 0.9% saline first to restore circulation despite the high sodium.**\n\n**A. 1 ליטר תמיסת 0.45% Sodium Chloride.** Hypotonic fluid replaces the water deficit once volume is secured, but with a pressure of 80/40 mm Hg isotonic saline comes first.\n**B. 1 ליטר תמיסת 0.9% Sodium Chloride.** With the circulation in jeopardy, 0.9% saline is the initial fluid of choice to ensure adequate intravascular volume.\n**C. 1 ליטר תמיסת 0.45% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The immediate threat is inadequate circulating volume, so a hypotonic infusion is a poor initial choice.\n**D. 1 ליטר תמיסת 0.9% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The saline is right, but hyperosmolar coma comes with a glucose of 600 to 1200 mg/dL, and his is 250. In hyperosmolar coma insulin is part of the initial therapy, although the focus stays on volume and sodium replacement.\n\nTrap: A more dilute saline solution may be useful later, once circulating volume has been restored.\n\nReference · Hazzard 8e, ch. 39, p. 588; ch. 99, p. 1585; Harrison 22e, Ch. 56, p. 344; Harrison 22e, Ch. 416, p. 3217, Table 416-7; Harrison 22e, p. 3219.",
     "labTable": {
       "header": [
         "מדד ויחידות מידה",
@@ -280064,7 +280064,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 1 ליטר תמיסת 0.9% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The saline is right, but hyperosmolar coma is characterized by marked hyperglycemia, and his glucose is 250 mg/dL. In hyperosmolar coma insulin is part of the initial therapy, although the focus stays on volume and sodium replacement."
+          "body": ". 1 ליטר תמיסת 0.9% Sodium Chloride למשך שעה, בתוספת אינסולין תוך ורידי בקצב של 4 יחידות לשעה.** The saline is right, but hyperosmolar coma comes with a glucose of 600 to 1200 mg/dL, and his is 250. In hyperosmolar coma insulin is part of the initial therapy, although the focus stays on volume and sodium replacement."
         }
       ]
     ],
@@ -280127,7 +280127,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Begin crystalloid resuscitation for hypotension after major rectal bleeding. Prepare blood promptly if hemorrhage is continuing.**\n\n**A. להתחיל טיפול בווזופרסורים (Vasopressors), במידה ואין תגובה יש לתת נוזלים באיטיות.** Vasopressors are started when low pressure persists after volume has been restored. They do not replace lost blood, and slow fluid as a second step reverses the order.\n**B. לחשב ציון SOFA או APACHE, ובהתאם לציון החלטה לגבי מתן דם.** These scores describe the prognosis of groups of critically ill patients. They are not a guide to transfusion in one bleeding patient, and calculating them delays treatment.\n**C. להחליף APIXABAN ל- LOW MOLECULAR WEIGTH HEPARIN, ולחזור על בדיקות דם לאחר מספר שעות.** Changing anticoagulants and waiting for another blood count would delay urgent treatment of shock.\n**D. להתחיל טיפול בנוזלים מסוג קריסטלואידים (Crystalloid).** Volume resuscitation usually begins with a crystalloid bolus, with a set goal and reassessment. His weak heart calls for careful monitoring, not for withholding fluid, and ongoing hemorrhage warrants packed red cells.\n\nTrap: His low ejection fraction calls for reassessment after each bolus, but it is not a reason to rely on vasopressors before replacing lost volume.\n\nReference · Harrison 22e, Ch. 314, pp. 2314–2315; Harrison 22e, Ch. 51, p. 318; Harrison 22e, Ch. 311, p. 2291; Hazzard 8e, p. 1522.",
+    "explanation": "**Begin crystalloid resuscitation for hypotension after major rectal bleeding. Prepare blood promptly if hemorrhage is continuing.**\n\n**A. להתחיל טיפול בווזופרסורים (Vasopressors), במידה ואין תגובה יש לתת נוזלים באיטיות.** Vasopressors are started when low pressure persists after volume has been restored. They do not replace lost blood, and slow fluid as a second step reverses the order.\n**B. לחשב ציון SOFA או APACHE, ובהתאם לציון החלטה לגבי מתן דם.** These scores describe the prognosis of groups of critically ill patients. They are not a guide to transfusion in one bleeding patient, and calculating them delays treatment.\n**C. להחליף APIXABAN ל- LOW MOLECULAR WEIGTH HEPARIN, ולחזור על בדיקות דם לאחר מספר שעות.** Changing anticoagulants and waiting for another blood count would delay urgent treatment of shock. The hemoglobin can take up to 72 hours to show the full loss, so 9.5 does not reassure.\n**D. להתחיל טיפול בנוזלים מסוג קריסטלואידים (Crystalloid).** Volume resuscitation usually begins with a crystalloid bolus, with a set goal and reassessment. His weak heart calls for careful monitoring, not for withholding fluid, and ongoing hemorrhage warrants packed red cells.\n\nTrap: His low ejection fraction calls for reassessment after each bolus, but it is not a reason to rely on vasopressors before replacing lost volume.\n\nReference · Harrison 22e, Ch. 314, pp. 2314–2315; Harrison 22e, Ch. 51, p. 318; Harrison 22e, Ch. 311, p. 2291; Hazzard 8e, p. 1522.",
     "optionRationales": [
       [
         {
@@ -280147,7 +280147,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". להחליף APIXABAN ל- LOW MOLECULAR WEIGTH HEPARIN, ולחזור על בדיקות דם לאחר מספר שעות.** Changing anticoagulants and waiting for another blood count would delay urgent treatment of shock."
+          "body": ". להחליף APIXABAN ל- LOW MOLECULAR WEIGTH HEPARIN, ולחזור על בדיקות דם לאחר מספר שעות.** Changing anticoagulants and waiting for another blood count would delay urgent treatment of shock. The hemoglobin can take up to 72 hours to show the full loss, so 9.5 does not reassure."
         }
       ],
       [
@@ -284909,7 +284909,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**A rapid intravenous bicarbonate bolus is the exception in emergency treatment of hyperkalemia. Its potassium-lowering effect is too slow to rely on for immediate control.**\n\n**A. IV NaHCO3 50 ml over 5 minutes.** Bicarbonate lowers potassium only slowly, over hours of infusion. Repeated undiluted boluses can cause hypernatremia and hypertonicity.\n**B. IV Furosemide 40 mg – push.** Furosemide helps remove potassium in the urine when volume status and residual kidney function permit a response.\n**C. IV Insulin 10 U - push.** Ten units of regular insulin move potassium into cells within 10 to 20 minutes, with an effect lasting 4 to 6 hours. Glucose is given with it to prevent hypoglycemia.\n**D. IV Calcium gluconate 10% 10 ml over 2-3 minutes.** Intravenous calcium gluconate protects the heart during severe hyperkalemia. Follow it with treatment to shift or remove potassium.\n\nTrap: Furosemide will do little in an anuric patient. That limitation does not exclude it when the kidneys can still excrete potassium.\n\nKey note: The emergency protocol excludes a rapid bicarbonate bolus. Guidance on potassium redistribution also describes intravenous bicarbonate in patients with metabolic acidosis, but its effect can be slow.\n\nReference · Harrison 22e, Ch. 56, p. 361; Hazzard 8e, Ch. 82, p. 1271.",
+    "explanation": "**A rapid intravenous bicarbonate bolus is the exception in emergency treatment of hyperkalemia. Its potassium-lowering effect is too slow to rely on for immediate control.**\n\n**A. IV NaHCO3 50 ml over 5 minutes.** Bicarbonate lowers potassium only slowly, over hours of infusion. Repeated undiluted boluses can cause hypernatremia and hypertonicity.\n**B. IV Furosemide 40 mg – push.** Furosemide helps remove potassium in the urine when volume status and residual kidney function permit a response.\n**C. IV Insulin 10 U - push.** Ten units of regular insulin move potassium into cells within 10 to 20 minutes, with an effect lasting 4 to 6 hours. Glucose is given with it to prevent hypoglycemia.\n**D. IV Calcium gluconate 10% 10 ml over 2-3 minutes.** Intravenous calcium gluconate protects the heart within 1 to 3 minutes in severe hyperkalemia. Follow it with treatment to shift or remove potassium.\n\nTrap: Furosemide will do little in an anuric patient. That limitation does not exclude it when the kidneys can still excrete potassium.\n\nKey note: The emergency protocol excludes a rapid bicarbonate bolus. Guidance on potassium redistribution also describes intravenous bicarbonate in patients with metabolic acidosis, but its effect can be slow.\n\nReference · Harrison 22e, Ch. 56, p. 361; Hazzard 8e, Ch. 82, p. 1271.",
     "optionRationales": [
       [
         {
@@ -284936,7 +284936,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IV Calcium gluconate 10% 10 ml over 2-3 minutes.** Intravenous calcium gluconate protects the heart during severe hyperkalemia. Follow it with treatment to shift or remove potassium."
+          "body": ". IV Calcium gluconate 10% 10 ml over 2-3 minutes.** Intravenous calcium gluconate protects the heart within 1 to 3 minutes in severe hyperkalemia. Follow it with treatment to shift or remove potassium."
         }
       ]
     ],
@@ -286449,13 +286449,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Rheumatoid factor lacks specificity for rheumatoid arthritis. A low titer can occur in older adults without the disease, as well as in chronic infections.**\n\n**A. בעל סגוליות (ספציפיות) דומה ל- ANTI-CCP.** The tests have similar sensitivity. Antibodies to cyclic citrullinated peptide are more specific for rheumatoid arthritis.\n**B. בעל סגוליות (ספציפיות) נמוכה ולא טובה לאבחון RHEUMATOID ARTHRITIS.** Rheumatoid factor occurs in Sjögren syndrome, lupus, endocarditis and viral hepatitis, and in 1 to 5 percent of healthy people. A positive result without definite synovitis therefore does not make the diagnosis.\n**C. נמצא בטיטרים גבוהים במחלות זיהומיות כגון שחפת והפטיטיס זיהומית.** Tuberculosis and hepatitis can produce low titers. High titers in a patient with rheumatoid arthritis suggest greater risk of erosive disease.\n**D. ממצא נפוץ באוכלוסייה בריאה זקנה.** Low titers occur in up to 15% of older patients. Interpret the result together with the joint examination.\n\nTrap: Hepatitis C can affect small hand joints and produce a positive rheumatoid factor. That combination alone cannot establish rheumatoid arthritis.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Rheumatoid factor is less specific than anti-CCP. Low titers can occur in healthy older adults, so a positive result alone cannot diagnose rheumatoid arthritis.\n\nReference · Harrison 22e, Ch. 370, p. 2847; Harrison 22e, Ch. 382, pp. 2941, 2945.",
+    "explanation": "**Rheumatoid factor lacks specificity for rheumatoid arthritis. A low titer can occur in older adults without the disease, as well as in chronic infections.**\n\n**A. בעל סגוליות (ספציפיות) דומה ל- ANTI-CCP.** The tests have similar sensitivity, but the specificity of anti-CCP approaches 95%.\n**B. בעל סגוליות (ספציפיות) נמוכה ולא טובה לאבחון RHEUMATOID ARTHRITIS.** Rheumatoid factor occurs in Sjögren syndrome, lupus, endocarditis and viral hepatitis, and in 1 to 5 percent of healthy people. A positive result without definite synovitis therefore does not make the diagnosis.\n**C. נמצא בטיטרים גבוהים במחלות זיהומיות כגון שחפת והפטיטיס זיהומית.** Tuberculosis and hepatitis can produce low titers. High titers in a patient with rheumatoid arthritis suggest greater risk of erosive disease.\n**D. ממצא נפוץ באוכלוסייה בריאה זקנה.** Low titers occur in up to 15% of older patients. Interpret the result together with the joint examination.\n\nTrap: Hepatitis C can affect small hand joints and produce a positive rheumatoid factor. That combination alone cannot establish rheumatoid arthritis.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Rheumatoid factor is less specific than anti-CCP. Low titers can occur in healthy older adults, so a positive result alone cannot diagnose rheumatoid arthritis.\n\nReference · Harrison 22e, Ch. 370, p. 2847; Harrison 22e, Ch. 382, pp. 2941, 2945.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בעל סגוליות (ספציפיות) דומה ל- ANTI-CCP.** The tests have similar sensitivity. Antibodies to cyclic citrullinated peptide are more specific for rheumatoid arthritis."
+          "body": ". בעל סגוליות (ספציפיות) דומה ל- ANTI-CCP.** The tests have similar sensitivity, but the specificity of anti-CCP approaches 95%."
         }
       ],
       [
@@ -287712,7 +287712,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Expect low urine sodium in the cachectic woman who takes no medication. Very low dietary solute intake can lower urine sodium below 20 mmol/L.**\n\n**A. בת 90, מתגוררת לבד, ללא טיפול תרופתי קבוע. בבדיקה: אאוולמית וקחכטית.** Very low solute intake can give dilute urine with osmolality below 100 to the low 200s. Review her diet even when volume appears normal.\n**B. בן 69, עם אי ספיקת לב שהחל טיפול בפוסיד פומי לפני כשבוע. בבדיקה: בצקת בשוקיים.** Heart failure promotes sodium retention, but furosemide can increase sodium excretion and mask that pattern.\n**C. בת 72, עם ממאירות ריאה, תחת טיפול כימותרפי. בבדיקה: אאוולמית.** Cancer and its treatment can cause inappropriate antidiuresis. The volume is normal and urine sodium is typically above 30 mmol/L.\n**D. בן 75, היפותירואידיזם לא מטופל, מעורפל הכרה. בבדיקה: בצקת בשוקיים.** Hypothyroidism can impair water excretion and cause hyponatremia. It gives less reason to predict a low urine sodium than a diet very low in salt.\n\nTrap: Urine sodium alone is an unreliable guide to volume status in older adults. Check for a recent diuretic dose before interpreting it in the man with edema.\n\nReference · Harrison 22e, Ch. 56, pp. 348–350.",
+    "explanation": "**Expect low urine sodium in the cachectic woman who takes no medication. Very low dietary solute intake can lower urine sodium below 20 mmol/L.**\n\n**A. בת 90, מתגוררת לבד, ללא טיפול תרופתי קבוע. בבדיקה: אאוולמית וקחכטית.** Very low solute intake can give dilute urine with osmolality below 100 to the low 200s. Review her diet even when volume appears normal.\n**B. בן 69, עם אי ספיקת לב שהחל טיפול בפוסיד פומי לפני כשבוע. בבדיקה: בצקת בשוקיים.** Untreated heart failure too gives a urine sodium below 20 mmol/L, but his new furosemide can raise it and hide that.\n**C. בת 72, עם ממאירות ריאה, תחת טיפול כימותרפי. בבדיקה: אאוולמית.** Cancer and its treatment can cause SIADH. The volume is normal and urine sodium is typically above 30 mmol/L.\n**D. בן 75, היפותירואידיזם לא מטופל, מעורפל הכרה. בבדיקה: בצקת בשוקיים.** Hypothyroidism can impair water excretion and cause hyponatremia. It gives less reason to predict a low urine sodium than a diet very low in salt.\n\nTrap: Urine sodium alone is an unreliable guide to volume status in older adults. Check for a recent diuretic dose before interpreting it in the man with edema.\n\nReference · Harrison 22e, Ch. 56, pp. 348–350; Shared Health Manitoba, Hyponatremia Algorithm, 2016, PDF p. 5.",
     "optionRationales": [
       [
         {
@@ -287725,14 +287725,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בן 69, עם אי ספיקת לב שהחל טיפול בפוסיד פומי לפני כשבוע. בבדיקה: בצקת בשוקיים.** Heart failure promotes sodium retention, but furosemide can increase sodium excretion and mask that pattern."
+          "body": ". בן 69, עם אי ספיקת לב שהחל טיפול בפוסיד פומי לפני כשבוע. בבדיקה: בצקת בשוקיים.** Untreated heart failure too gives a urine sodium below 20 mmol/L, but his new furosemide can raise it and hide that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בת 72, עם ממאירות ריאה, תחת טיפול כימותרפי. בבדיקה: אאוולמית.** Cancer and its treatment can cause inappropriate antidiuresis. The volume is normal and urine sodium is typically above 30 mmol/L."
+          "body": ". בת 72, עם ממאירות ריאה, תחת טיפול כימותרפי. בבדיקה: אאוולמית.** Cancer and its treatment can cause SIADH. The volume is normal and urine sodium is typically above 30 mmol/L."
         }
       ],
       [
@@ -287768,7 +287768,7 @@
         ]
       },
       {
-        "text": "\nTrap: Urine sodium alone is an unreliable guide to volume status in older adults. Check for a recent diuretic dose before interpreting it in the man with edema.\n\nReference · Harrison 22e, Ch. 56, pp. 348–350."
+        "text": "\nTrap: Urine sodium alone is an unreliable guide to volume status in older adults. Check for a recent diuretic dose before interpreting it in the man with edema.\n\nReference · Harrison 22e, Ch. 56, pp. 348–350; Shared Health Manitoba, Hyponatremia Algorithm, 2016, PDF p. 5."
       }
     ]
   },
@@ -295198,14 +295198,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**A parathyroid hormone level of 4 pg/mL raises concern for malignancy. Suppression during hypercalcemia points to a cause outside the parathyroid glands.**\n\n**A. בתיקון לאלבומין 50 גרם/ד\"ל (הערך העליון של הנורמה) לא מדובר בהיפרקלצמיה אמיתית.** Even interpreting the high-normal albumin in conventional units, correction would lower calcium only modestly and leave it elevated.\n**B. רמת PTH=60pg/ml שוללת היפרפאראתירואידיזם.** A value of 60 is inappropriately normal when calcium is high and supports possible primary hyperparathyroidism.\n**C. אם מדובר בהיפרפאראתירואידיזם תהיה עליה גם בערכי סידן וגם בערכי פוספט.** Parathyroid hormone increases urinary phosphate loss, so blood phosphate tends to fall.\n**D. אם רמת PTH=4pg/ml יש חשד גבוה לממאירות.** A suppressed result directs the search toward hormone-independent causes, with malignancy high on the list.\n\nTrap: Low parathyroid hormone does not prove cancer. Granulomatous disease can also cause hypercalcemia by increasing calcitriol.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364.",
+    "explanation": "**A PTH of 4 pg/mL raises concern for malignancy. Suppression during hypercalcemia points to a cause outside the parathyroid glands.**\n\n**A. בתיקון לאלבומין 50 גרם/ד\"ל (הערך העליון של הנורמה) לא מדובר בהיפרקלצמיה אמיתית.** Subtract 0.8 mg/dL of calcium for each 1 g/dL of albumin above 4. With an albumin of 5 g/dL her calcium is still 11.5, which is high.\n**B. רמת PTH=60pg/ml שוללת היפרפאראתירואידיזם.** A value of 60 is inappropriately normal when calcium is high and supports possible primary hyperparathyroidism.\n**C. אם מדובר בהיפרפאראתירואידיזם תהיה עליה גם בערכי סידן וגם בערכי פוספט.** PTH increases urinary phosphate loss, so blood phosphate tends to fall.\n**D. אם רמת PTH=4pg/ml יש חשד גבוה לממאירות.** A suppressed result directs the search toward hormone-independent causes, with malignancy high on the list.\n\nTrap: A low PTH does not prove cancer. Granulomatous disease can also cause hypercalcemia by increasing calcitriol.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בתיקון לאלבומין 50 גרם/ד\"ל (הערך העליון של הנורמה) לא מדובר בהיפרקלצמיה אמיתית.** Even interpreting the high-normal albumin in conventional units, correction would lower calcium only modestly and leave it elevated."
+          "body": ". בתיקון לאלבומין 50 גרם/ד\"ל (הערך העליון של הנורמה) לא מדובר בהיפרקלצמיה אמיתית.** Subtract 0.8 mg/dL of calcium for each 1 g/dL of albumin above 4. With an albumin of 5 g/dL her calcium is still 11.5, which is high."
         }
       ],
       [
@@ -295219,7 +295219,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אם מדובר בהיפרפאראתירואידיזם תהיה עליה גם בערכי סידן וגם בערכי פוספט.** Parathyroid hormone increases urinary phosphate loss, so blood phosphate tends to fall."
+          "body": ". אם מדובר בהיפרפאראתירואידיזם תהיה עליה גם בערכי סידן וגם בערכי פוספט.** PTH increases urinary phosphate loss, so blood phosphate tends to fall."
         }
       ],
       [
@@ -295232,7 +295232,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A parathyroid hormone level of 4 pg/mL raises concern for malignancy. Suppression during hypercalcemia points to a cause outside the parathyroid glands.**\n"
+        "text": "**A PTH of 4 pg/mL raises concern for malignancy. Suppression during hypercalcemia points to a cause outside the parathyroid glands.**\n"
       },
       {
         "options": [
@@ -295255,7 +295255,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low parathyroid hormone does not prove cancer. Granulomatous disease can also cause hypercalcemia by increasing calcitriol.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364."
+        "text": "\nTrap: A low PTH does not prove cancer. Granulomatous disease can also cause hypercalcemia by increasing calcitriol.\n\nReference · Harrison 22e, Ch. 57, pp. 362–364."
       }
     ],
     "sourceOptionOrder": true
@@ -295712,7 +295712,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Near-total thyroidectomy can provide durable control of amiodarone-induced thyrotoxicosis when surgery is safe. It lowers thyroid hormone levels rapidly.**\n\n**A. הטיפול בסטרואידים מביא לשיפור ברוב החולים תוך חודש.** Glucocorticoids are effective mainly in the destructive form, known as type 2 disease.\n**B. טיפול בתרופות אנטי-תירואיד יעיל מאוד אך בעל סיכון לנויטרופניה.** Even high doses of antithyroid medication may fail to control type 1 disease.\n**C. הפסקת הטיפול ב- AMIODARONE משפרת את הפגיעה בתירואיד תוך מספר שבועות.** In type 2 disease, stopping amiodarone does not consistently shorten recovery.\n**D. ניתוח של Near-total thyroidectomy הוא בעל יעילות לטווח ארוך.** Consider operative risk when deciding whether definitive surgery is appropriate for this patient.\n\nTrap: Before withdrawing amiodarone, assess how dangerous the underlying rhythm disorder is and whether continued treatment is necessary.\n\nReference · Harrison 22e, Ch. 396, pp. 3036, 3039–3040.",
+    "explanation": "**Near-total thyroidectomy can provide durable control of amiodarone-induced thyrotoxicosis when surgery is safe. It lowers thyroid hormone levels rapidly.**\n\n**A. הטיפול בסטרואידים מביא לשיפור ברוב החולים תוך חודש.** Glucocorticoids are effective mainly in the destructive form, known as type 2 disease.\n**B. טיפול בתרופות אנטי-תירואיד יעיל מאוד אך בעל סיכון לנויטרופניה.** Even high doses of antithyroid medication may fail to control type 1 disease.\n**C. הפסקת הטיפול ב- AMIODARONE משפרת את הפגיעה בתירואיד תוך מספר שבועות.** Stopping brings no immediate benefit, because amiodarone has a long half-life and is stored in fat. In type 2 disease it does not consistently shorten recovery.\n**D. ניתוח של Near-total thyroidectomy הוא בעל יעילות לטווח ארוך.** Consider operative risk when deciding whether definitive surgery is appropriate for this patient.\n\nTrap: Before withdrawing amiodarone, assess how dangerous the underlying rhythm disorder is and whether continued treatment is necessary.\n\nReference · Harrison 22e, Ch. 396, pp. 3036, 3039–3040.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -295733,7 +295733,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפסקת הטיפול ב- AMIODARONE משפרת את הפגיעה בתירואיד תוך מספר שבועות.** In type 2 disease, stopping amiodarone does not consistently shorten recovery."
+          "body": ". הפסקת הטיפול ב- AMIODARONE משפרת את הפגיעה בתירואיד תוך מספר שבועות.** Stopping brings no immediate benefit, because amiodarone has a long half-life and is stored in fat. In type 2 disease it does not consistently shorten recovery."
         }
       ],
       [
@@ -295803,7 +295803,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Look for granular casts indicating tubular injury. The creatinine rise after about a week of amikacin fits aminoglycoside toxicity.**\n\n**A. יחס BUN/CREATININE מעל 20.** A urea nitrogen to creatinine ratio above 20 would favor reduced renal perfusion.\n**B. אוליגוריה.** His normal urine output is compatible with aminoglycoside injury despite the rise in creatinine.\n**C. GRANULAR CASTS בבדיקת שתן למיקרוסקופ.** Granular casts and renal tubular epithelial cells in the sediment support tubular damage.\n**D. היפרמגנזמיה.** Reduced filtration itself can raise magnesium, so the result would not identify which agent injured the kidney.\n\nTrap: Review when the antibiotic was started. Toxicity may emerge after several days even while the infection improves.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379, 2380, 2381; Harrison 22e, p. 3267.",
+    "explanation": "**Look for granular casts indicating tubular injury. The creatinine rise after about a week of amikacin fits aminoglycoside toxicity.**\n\n**A. יחס BUN/CREATININE מעל 20.** A urea nitrogen to creatinine ratio above 20 would favor reduced renal perfusion.\n**B. אוליגוריה.** His normal urine output is compatible with aminoglycoside injury despite the rise in creatinine.\n**C. GRANULAR CASTS בבדיקת שתן למיקרוסקופ.** Granular casts and renal tubular epithelial cells in the sediment support tubular damage.\n**D. היפרמגנזמיה.** Low magnesium, not high, is common with aminoglycosides. Reduced filtration itself can raise magnesium, so a high value would not point to the drug.\n\nTrap: Review when the antibiotic was started. Kidney injury shows after 5 to 7 days of treatment, even while the infection improves, and sometimes after the drug has been stopped.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379, 2380, 2381; Harrison 22e, p. 3267.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -295831,7 +295831,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". היפרמגנזמיה.** Reduced filtration itself can raise magnesium, so the result would not identify which agent injured the kidney."
+          "body": ". היפרמגנזמיה.** Low magnesium, not high, is common with aminoglycosides. Reduced filtration itself can raise magnesium, so a high value would not point to the drug."
         }
       ]
     ],
@@ -295860,7 +295860,7 @@
         ]
       },
       {
-        "text": "\nTrap: Review when the antibiotic was started. Toxicity may emerge after several days even while the infection improves.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379, 2380, 2381; Harrison 22e, p. 3267."
+        "text": "\nTrap: Review when the antibiotic was started. Kidney injury shows after 5 to 7 days of treatment, even while the infection improves, and sometimes after the drug has been stopped.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379, 2380, 2381; Harrison 22e, p. 3267."
       }
     ]
   },
@@ -296554,7 +296554,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Give intravenous iron. His ferritin of 30 ng/mL indicates iron deficiency in heart failure with reduced ejection fraction despite the laboratory reference range.**\n\n**A. תכשיר ברזל פומי.** Oral iron has shown little benefit for iron deficiency in this heart failure population.\n**B. אנלוג של אריתרופואטין במתן תת עורי.** Darbepoetin did not improve outcomes in systolic heart failure and increased thromboembolic events.\n**C. מתן עירוי של packed cells.** His stable outpatient presentation does not suggest a need for urgent red cell transfusion.\n**D. תכשיר ברזל תוך ורידי.** Intravenous iron can improve exercise tolerance and reduce symptoms in patients like him.\n\nTrap: Do not rely on ferritin alone at higher values. Between 100 and 300 ng/mL, transferrin saturation below 20% can still indicate deficiency.\n\nReference · Harrison 22e, Ch. 265, p. 1998; Harrison 22e, Ch. 264, p. 1985; Harrison 22e, Ch. 102, pp. 766, 769.",
+    "explanation": "**Give intravenous iron. His ferritin of 30 ng/mL indicates iron deficiency in heart failure with reduced ejection fraction despite the laboratory reference range.**\n\n**A. תכשיר ברזל פומי.** Oral iron has shown little benefit for iron deficiency in this heart failure population.\n**B. אנלוג של אריתרופואטין במתן תת עורי.** Darbepoetin did not improve outcomes in systolic heart failure and increased thromboembolic events.\n**C. מתן עירוי של packed cells.** In a stable patient with heart disease a transfusion is considered below 8 g/dL. His hemoglobin is 9.3.\n**D. תכשיר ברזל תוך ורידי.** Intravenous iron can improve exercise tolerance and reduce symptoms in patients like him.\n\nTrap: Do not rely on ferritin alone at higher values. Between 100 and 300 ng/mL, transferrin saturation below 20% can still indicate deficiency.\n\nReference · Harrison 22e, Ch. 265, p. 1998; Harrison 22e, Ch. 264, p. 1985; Harrison 22e, Ch. 102, pp. 766, 769; Carson et al., Red Blood Cell Transfusion guideline, JAMA 2023, PDF p. 1.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -296615,7 +296615,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מתן עירוי של packed cells.** His stable outpatient presentation does not suggest a need for urgent red cell transfusion."
+          "body": ". מתן עירוי של packed cells.** In a stable patient with heart disease a transfusion is considered below 8 g/dL. His hemoglobin is 9.3."
         }
       ],
       [
@@ -296651,7 +296651,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not rely on ferritin alone at higher values. Between 100 and 300 ng/mL, transferrin saturation below 20% can still indicate deficiency.\n\nReference · Harrison 22e, Ch. 265, p. 1998; Harrison 22e, Ch. 264, p. 1985; Harrison 22e, Ch. 102, pp. 766, 769."
+        "text": "\nTrap: Do not rely on ferritin alone at higher values. Between 100 and 300 ng/mL, transferrin saturation below 20% can still indicate deficiency.\n\nReference · Harrison 22e, Ch. 265, p. 1998; Harrison 22e, Ch. 264, p. 1985; Harrison 22e, Ch. 102, pp. 766, 769; Carson et al., Red Blood Cell Transfusion guideline, JAMA 2023, PDF p. 1."
       }
     ]
   },
@@ -298088,7 +298088,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Use intravenous furosemide for acute pulmonary edema. His chronic renal impairment may require a higher dose to produce effective diuresis.**\n\n**A. עקב אי ספיקה כלייתית בכדי להגיע לטיפול אפקטיבי יש לטפל במטופל זה ב- FUSID במינון גבוה.** With renal impairment, an initial intravenous furosemide dose around 1 mg/kg may be needed instead of 0.5 mg/kg or less. Venous congestion can improve before urine output increases.\n**B. טיפול ב- MORPHINE מומלץ היות והראה שיפור פרוגנוסטי בחולים אלה.** Morphine has no established survival benefit here. Observational studies have associated it with increased mortality.\n**C. יש לטפל במסכת חמצן במינימום הנדרש להשגת סטורציה מעל 90% למניעת צבירת CO2.** Aim for oxygen saturation of at least 92% while avoiding levels above 98%. Oxygen alone does not remove excess fluid.\n**D. עקב אי ספיקה כלייתית יש להעדיף טיפול משתן ב- DISOTHIASIDE.** Reduced kidney function may increase the need for a loop diuretic rather than favoring a thiazide.\n\nTrap: Do not wait for a diuretic response if oxygenation deteriorates. Escalate respiratory support if oxygen alone is inadequate.\n\nReference · Harrison 22e, Ch. 316, pp. 2330–2331; Harrison 22e, Ch. 265, p. 1996; Harrison 22e, Ch. 303, p. 2259; Harrison 22e, p. 2389.",
+    "explanation": "**Use intravenous furosemide for acute pulmonary edema. His chronic renal impairment may require a higher dose to produce effective diuresis.**\n\n**A. עקב אי ספיקה כלייתית בכדי להגיע לטיפול אפקטיבי יש לטפל במטופל זה ב- FUSID במינון גבוה.** With renal impairment, an initial intravenous furosemide dose around 1 mg/kg may be needed instead of 0.5 mg/kg or less. Venous congestion can improve before urine output increases.\n**B. טיפול ב- MORPHINE מומלץ היות והראה שיפור פרוגנוסטי בחולים אלה.** Morphine has no established survival benefit here. Observational studies have associated it with increased mortality.\n**C. יש לטפל במסכת חמצן במינימום הנדרש להשגת סטורציה מעל 90% למניעת צבירת CO2.** Aim for oxygen saturation of at least 92% while avoiding levels above 98%. A lower target, 88% to 92%, is for a COPD flare. Oxygen alone does not remove excess fluid.\n**D. עקב אי ספיקה כלייתית יש להעדיף טיפול משתן ב- DISOTHIASIDE.** Reduced kidney function may increase the need for a loop diuretic rather than favoring a thiazide.\n\nTrap: Do not wait for a diuretic response if oxygenation deteriorates. Escalate respiratory support if oxygen alone is inadequate.\n\nReference · Harrison 22e, Ch. 316, pp. 2330–2331; Harrison 22e, Ch. 265, p. 1996; Harrison 22e, Ch. 303, p. 2259; Harrison 22e, p. 2389.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -298109,7 +298109,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". יש לטפל במסכת חמצן במינימום הנדרש להשגת סטורציה מעל 90% למניעת צבירת CO2.** Aim for oxygen saturation of at least 92% while avoiding levels above 98%. Oxygen alone does not remove excess fluid."
+          "body": ". יש לטפל במסכת חמצן במינימום הנדרש להשגת סטורציה מעל 90% למניעת צבירת CO2.** Aim for oxygen saturation of at least 92% while avoiding levels above 98%. A lower target, 88% to 92%, is for a COPD flare. Oxygen alone does not remove excess fluid."
         }
       ],
       [
@@ -298821,7 +298821,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**With a reduced ejection fraction, sacubitril-valsartan improved survival compared with enalapril. The relative reduction in all-cause mortality was 16%.**\n\n**A. Calcium channel blockers מפחיתים תמותה רק בחולים עם HFpEF.** Calcium channel blockers have no established survival advantage in heart failure with preserved ejection fraction.\n**B. אלדוסטרון אנטגוניסט (Spironolactone) הפחית אשפוזים אך לא תמותה בחולים עם HFrEF.** Adding spironolactone can reduce mortality as well as illness burden in symptomatic heart failure with reduced ejection fraction.\n**C. השתלת CRTD הפחיתה תמותה בחולים עם ms130<QRS ו-RBBB באק\"ג.** The benefit of resynchronization is less certain in patients with a right bundle branch block pattern.\n**D. טיפול ב- sacubitril-valsartan (אנטרסטו) הראה שיפור בשרידות בהשוואה לטיפול ב- ACEI בלבד.** The combination also reduced the composite of cardiovascular death or heart failure hospitalization by 20%.\n\nTrap: Do not select a device on ejection fraction alone. A very wide complex with left bundle branch block predicts greater benefit.\n\nReference · Harrison 22e, Ch. 265, pp. 1988–1989, 1994–1996, 1999.",
+    "explanation": "**With a reduced ejection fraction, sacubitril-valsartan improved survival compared with enalapril. The relative reduction in all-cause mortality was 16%.**\n\n**A. Calcium channel blockers מפחיתים תמותה רק בחולים עם HFpEF.** Calcium channel blockers have no established survival advantage in heart failure with preserved ejection fraction.\n**B. אלדוסטרון אנטגוניסט (Spironolactone) הפחית אשפוזים אך לא תמותה בחולים עם HFrEF.** Adding spironolactone can reduce mortality as well as illness burden in symptomatic heart failure with reduced ejection fraction.\n**C. השתלת CRTD הפחיתה תמותה בחולים עם ms130<QRS ו-RBBB באק\"ג.** The benefit of resynchronization is less certain with right bundle branch block. It is greatest with left bundle branch block and a QRS of 150 ms or more.\n**D. טיפול ב- sacubitril-valsartan (אנטרסטו) הראה שיפור בשרידות בהשוואה לטיפול ב- ACEI בלבד.** The combination also reduced the composite of cardiovascular death or heart failure hospitalization by 20%.\n\nTrap: Do not select a device on ejection fraction alone. A very wide complex with left bundle branch block predicts greater benefit.\n\nReference · Harrison 22e, Ch. 265, pp. 1988–1989, 1994–1996, 1999; Hazzard 8e, p. 1184.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -298842,7 +298842,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". השתלת CRTD הפחיתה תמותה בחולים עם ms130<QRS ו-RBBB באק\"ג.** The benefit of resynchronization is less certain in patients with a right bundle branch block pattern."
+          "body": ". השתלת CRTD הפחיתה תמותה בחולים עם ms130<QRS ו-RBBB באק\"ג.** The benefit of resynchronization is less certain with right bundle branch block. It is greatest with left bundle branch block and a QRS of 150 ms or more."
         }
       ],
       [
@@ -298878,7 +298878,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not select a device on ejection fraction alone. A very wide complex with left bundle branch block predicts greater benefit.\n\nReference · Harrison 22e, Ch. 265, pp. 1988–1989, 1994–1996, 1999."
+        "text": "\nTrap: Do not select a device on ejection fraction alone. A very wide complex with left bundle branch block predicts greater benefit.\n\nReference · Harrison 22e, Ch. 265, pp. 1988–1989, 1994–1996, 1999; Hazzard 8e, p. 1184."
       }
     ],
     "sourceOptionOrder": true
@@ -298915,7 +298915,7 @@
     "images": [
       "data/mcq/images/geri_2022jun_basic_q142.webp"
     ],
-    "explanation": "**The tracing shows complete atrioventricular block. The atria and ventricles beat independently, and permanent pacing is indicated unless the block is reversible or physiologic.**\n\n**A. הממצא יכול להיות משני להיפוקלמיה ואז יש צורך במתן אשלגן.** Hypokalemia more typically produces flattened T waves and repolarization changes than this pattern of dissociation.\n**B. מדובר ב- third degree AV block ולכן יש אינדיקציה להשתיל קוצב לב.** Follow the atrial waves through the long rhythm strip. Their timing shifts relative to the ventricular complexes.\n**C. מדובר ב- Mobitz type 2 ולכן הטיפול הוא אטרופין דרך הוריד.** Mobitz type II shows a constant conduction interval for conducted beats before a dropped beat.\n**D. הממצא יכול להיות משני לטיפול ב- MIRTAZAPINE ויחלוף עם הפסק הטיפול.** Investigate reversible drug effects, but there is no basis to assume that stopping mirtazapine alone will restore conduction.\n\nTrap: Even persistent Mobitz type II block warrants permanent pacing when no reversible cause exists. Atropine would not be definitive treatment.\n\nReference · Harrison 22e, Ch. 252, pp. 1925–1926, 1929–1930; Harrison 22e, Ch. 56, pp. 356, 359.",
+    "explanation": "**The tracing shows complete AV block. The atria and ventricles beat independently, and permanent pacing is indicated unless the block is reversible or physiologic.**\n\n**A. הממצא יכול להיות משני להיפוקלמיה ואז יש צורך במתן אשלגן.** Hypokalemia more typically produces flattened T waves and repolarization changes than this pattern of dissociation.\n**B. מדובר ב- third degree AV block ולכן יש אינדיקציה להשתיל קוצב לב.** Follow the atrial waves through the long rhythm strip. Their timing shifts relative to the QRS complexes.\n**C. מדובר ב- Mobitz type 2 ולכן הטיפול הוא אטרופין דרך הוריד.** Mobitz type II shows a constant conduction interval for conducted beats before a dropped beat.\n**D. הממצא יכול להיות משני לטיפול ב- MIRTAZAPINE ויחלוף עם הפסק הטיפול.** The drugs that commonly cause AV block are beta-blockers, verapamil, diltiazem and digoxin. There is no basis to assume that stopping mirtazapine alone will restore conduction.\n\nTrap: Even persistent Mobitz type II block warrants permanent pacing when no reversible cause exists. Atropine would not be definitive treatment.\n\nReference · Harrison 22e, Ch. 252, pp. 1925–1926, 1929–1930; Harrison 22e, Ch. 56, pp. 356, 359.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -298929,7 +298929,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר ב- third degree AV block ולכן יש אינדיקציה להשתיל קוצב לב.** Follow the atrial waves through the long rhythm strip. Their timing shifts relative to the ventricular complexes."
+          "body": ". מדובר ב- third degree AV block ולכן יש אינדיקציה להשתיל קוצב לב.** Follow the atrial waves through the long rhythm strip. Their timing shifts relative to the QRS complexes."
         }
       ],
       [
@@ -298943,13 +298943,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הממצא יכול להיות משני לטיפול ב- MIRTAZAPINE ויחלוף עם הפסק הטיפול.** Investigate reversible drug effects, but there is no basis to assume that stopping mirtazapine alone will restore conduction."
+          "body": ". הממצא יכול להיות משני לטיפול ב- MIRTAZAPINE ויחלוף עם הפסק הטיפול.** The drugs that commonly cause AV block are beta-blockers, verapamil, diltiazem and digoxin. There is no basis to assume that stopping mirtazapine alone will restore conduction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The tracing shows complete atrioventricular block. The atria and ventricles beat independently, and permanent pacing is indicated unless the block is reversible or physiologic.**\n"
+        "text": "**The tracing shows complete AV block. The atria and ventricles beat independently, and permanent pacing is indicated unless the block is reversible or physiologic.**\n"
       },
       {
         "options": [
@@ -571213,7 +571213,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Concomitant verapamil calls for dabigatran 110 mg twice daily. His creatinine clearance of 70 mL/min lies above the ranges that reduce the rivaroxaban and edoxaban doses.**\n\n**A. Dabigatran 150 mg twice daily.** This usual dose is too high with verapamil, which calls for dose reduction.\n**B. Edoxaban 30 mg once daily.** The renal dose reduction applies at a creatinine clearance of 15 to 50 mL/min, below his measured clearance.\n**C. Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 30 to 49 mL/min, whereas his clearance supports 20 mg daily.\n**D. Dabigatran 110 mg twice daily.** Verapamil is the reason for reducing dabigatran despite his preserved kidney function.\n\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9.",
+    "explanation": "**Concomitant verapamil calls for dabigatran 110 mg twice daily. His creatinine clearance of 70 mL/min lies above the ranges that reduce the rivaroxaban and edoxaban doses.**\n\n**A. Dabigatran 150 mg twice daily.** This usual dose is too high with verapamil, which calls for dose reduction.\n**B. Edoxaban 30 mg once daily.** The renal dose reduction applies at a creatinine clearance of 15 to 50 mL/min, below his measured clearance.\n**C. Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 15 to 49 mL/min, whereas his clearance supports 20 mg daily.\n**D. Dabigatran 110 mg twice daily.** Verapamil is the reason for reducing dabigatran despite his preserved kidney function.\n\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952.",
     "ref": "Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9",
     "images": [],
     "topic": 20,
@@ -571240,7 +571240,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 30 to 49 mL/min, whereas his clearance supports 20 mg daily."
+          "body": ". Rivaroxaban 15 mg once daily.** The reduced dose is used at a creatinine clearance of 15 to 49 mL/min, whereas his clearance supports 20 mg daily."
         }
       ],
       [
@@ -571276,7 +571276,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9."
+        "text": "\nTrap: Before choosing dabigatran 150 mg twice daily from kidney function alone, check the rate-control prescription for interactions.\n\nReference · Hazzard 8e, ch. 77, pp. 1203–1204, Table 77-8 and Table 77-9; Harrison 22e, ch. 123, p. 952."
       }
     ],
     "sourceChecked": {
@@ -722136,7 +722136,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid rivaroxaban because exposure more than doubles in Child-Pugh class B cirrhosis. Consider apixaban if he remains a candidate for anticoagulation.**\n\n**A. Continue rivaroxaban at the present dose.** His kidney function allows the dose, but his liver disease changes the drug choice.\n**B. Replace rivaroxaban with apixaban.** First exclude significant liver-related coagulopathy or thrombocytopenia. This drug has a favorable major bleeding profile from age 75.\n**C. Lower rivaroxaban to 15 mg once daily.** This dose applies to creatinine clearance of 30 to 49 mL/min, whereas his is 64 mL/min. It also leaves him on a drug that class B cirrhosis excludes.\n**D. Replace rivaroxaban with warfarin.** Warfarin would be the choice with moderate to severe mitral stenosis or a mechanical valve. Mild mitral regurgitation leaves his atrial fibrillation nonvalvular, where direct oral anticoagulants are preferred.\n\nTrap: Before lowering rivaroxaban to 15 mg, check which organ limits therapy. A renal adjustment does not resolve the hepatic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1204. Joglar et al., 2023 atrial fibrillation guideline, anticoagulation in liver disease, PDF p. 110.",
+    "explanation": "**Avoid rivaroxaban because exposure more than doubles in Child-Pugh class B cirrhosis. Consider apixaban if he remains a candidate for anticoagulation.**\n\n**A. Continue rivaroxaban at the present dose.** His kidney function allows the dose, but his liver disease changes the drug choice.\n**B. Replace rivaroxaban with apixaban.** First exclude significant liver-related coagulopathy or thrombocytopenia. This drug has a favorable major bleeding profile from age 75.\n**C. Lower rivaroxaban to 15 mg once daily.** This dose applies to creatinine clearance of 15 to 49 mL/min, whereas his is 64 mL/min. It also leaves him on a drug that class B cirrhosis excludes.\n**D. Replace rivaroxaban with warfarin.** Warfarin would be the choice with moderate to severe mitral stenosis or a mechanical valve. Mild mitral regurgitation leaves his atrial fibrillation nonvalvular, where direct oral anticoagulants are preferred.\n\nTrap: Before lowering rivaroxaban to 15 mg, check which organ limits therapy. A renal adjustment does not resolve the hepatic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1204. Harrison 22e, Ch. 123, p. 952. Joglar et al., 2023 atrial fibrillation guideline, anticoagulation in liver disease, PDF p. 110.",
     "ref": "Hazzard 8e, Ch. 77, pp. 1202–1204",
     "images": [],
     "topic": 41,
@@ -722169,7 +722169,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower rivaroxaban to 15 mg once daily.** This dose applies to creatinine clearance of 30 to 49 mL/min, whereas his is 64 mL/min. It also leaves him on a drug that class B cirrhosis excludes."
+          "body": ". Lower rivaroxaban to 15 mg once daily.** This dose applies to creatinine clearance of 15 to 49 mL/min, whereas his is 64 mL/min. It also leaves him on a drug that class B cirrhosis excludes."
         }
       ],
       [
@@ -722205,7 +722205,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before lowering rivaroxaban to 15 mg, check which organ limits therapy. A renal adjustment does not resolve the hepatic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1204. Joglar et al., 2023 atrial fibrillation guideline, anticoagulation in liver disease, PDF p. 110."
+        "text": "\nTrap: Before lowering rivaroxaban to 15 mg, check which organ limits therapy. A renal adjustment does not resolve the hepatic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1204. Harrison 22e, Ch. 123, p. 952. Joglar et al., 2023 atrial fibrillation guideline, anticoagulation in liver disease, PDF p. 110."
       }
     ]
   },
@@ -759129,7 +759129,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Favor standard-dose apixaban after his gastrointestinal bleed on rivaroxaban. His age alone does not justify a lower dose.**\n\n**A. Apixaban at the standard dose.** At 75 or older, apixaban carries a lower risk of major bleeding, which matters after his bleed. His normal kidney function gives no reason to reduce the dose.\n**B. Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 50 mL/min or below, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed.\n**C. Rivaroxaban at the standard dose.** Full-dose rivaroxaban raises the risk of gastrointestinal bleeding, and he bled despite a proton pump inhibitor. Without that bleed, continuing it with stomach protection would be reasonable for someone who likes one daily tablet.\n**D. Apixaban at a reduced dose.** Dose reduction requires at least two findings among age 80 or older, weight 60 kg or less and creatinine 1.5 mg/dL or higher. Only age qualifies.\n\nTrap: The bleed gives a reason to reconsider rivaroxaban. It does not by itself justify a reduced dose of the replacement drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205.",
+    "explanation": "**Favor standard-dose apixaban after his gastrointestinal bleed on rivaroxaban. His age alone does not justify a lower dose.**\n\n**A. Apixaban at the standard dose.** At 75 or older, apixaban carries a lower risk of major bleeding, which matters after his bleed. His normal kidney function gives no reason to reduce the dose.\n**B. Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 15 to 49 mL/min, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed.\n**C. Rivaroxaban at the standard dose.** Full-dose rivaroxaban raises the risk of gastrointestinal bleeding, and he bled despite a proton pump inhibitor. Without that bleed, continuing it with stomach protection would be reasonable for someone who likes one daily tablet.\n**D. Apixaban at a reduced dose.** Dose reduction requires at least two findings among age 80 or older, weight 60 kg or less and creatinine 1.5 mg/dL or higher. Only age qualifies.\n\nTrap: The bleed gives a reason to reconsider rivaroxaban. It does not by itself justify a reduced dose of the replacement drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205. Harrison 22e, Ch. 123, p. 952.",
     "ref": "Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205",
     "images": [],
     "topic": 41,
@@ -759158,7 +759158,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 50 mL/min or below, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed."
+          "body": ". Rivaroxaban at a reduced dose.** The reduced dose is meant for a creatinine clearance of 15 to 49 mL/min, and his kidney function is normal. It would fit impaired clearance in a patient who had not had this bleed."
         }
       ],
       [
@@ -759201,7 +759201,7 @@
         ]
       },
       {
-        "text": "\nTrap: The bleed gives a reason to reconsider rivaroxaban. It does not by itself justify a reduced dose of the replacement drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205."
+        "text": "\nTrap: The bleed gives a reason to reconsider rivaroxaban. It does not by itself justify a reduced dose of the replacement drug.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202, 1203, 1205. Harrison 22e, Ch. 123, p. 952."
       }
     ],
     "content_changed": true
