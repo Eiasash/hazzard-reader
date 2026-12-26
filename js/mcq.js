@@ -265,13 +265,233 @@ window.HazzardMCQ = (() => {
   // Only automatic study draws use this rule. An official slot stays eligible
   // even when the reader assigns it to an off-syllabus chapter.
   const inSyllabusMix=q=>q.kind!=='practice'||!window.HazzardElectiveChapters?.has(String(studyChapter(q)));
+  // Each pair asks for the same decision in a different patient. Pairs
+  // are directional: sharing a topic or a third question is insufficient.
+  const alternatives=new Map([
+    ["mcq-00da325ec5a2980bb0d542ef",["mcq-fa12d74c7ad0a688dc6e7762"]],
+    ["mcq-00e8dfdf8adec2ded435f657",["mcq-cced8de75504ff464b30e5f6"]],
+    ["mcq-03f2d251e63e4dd9a8c4925b",["mcq-58d9e1a3c06f72b4e9a3d015"]],
+    ["mcq-041747d2188be93271d452d3",["mcq-88db767a3d22600681cc3403","mcq-87d329c905cb99a4f4653c4b"]],
+    ["mcq-0455ddd0fbd88a1d8794fc36",["mcq-6359c4dd0ed9339f7fc697bf"]],
+    ["mcq-067444b432d1ce3a5048282b",["mcq-57bb9d26280991fa5ff60b48"]],
+    ["mcq-0843216d1d80b289ce4c2fe0",["mcq-35c3397a609aedc40810e103"]],
+    ["mcq-08d1f5a8c0d9c28af969b1a0",["mcq-10a79c37fd7f79258a055ad6"]],
+    ["mcq-0920a748e0a91ab6130abe84",["mcq-9b2e57d04c18a3f6e7d90b15"]],
+    ["mcq-0981df60817848c93ee89b8b",["mcq-7e4a2cd9400c0e8231db7ab7"]],
+    ["mcq-09cca39e41aefaed9c1a48ed",["mcq-5e33c7b5c13de2899a3e7d37"]],
+    ["mcq-0a7aedd5886827aad9858504",["mcq-1cefbbe1c52a1fadf2b84188"]],
+    ["mcq-0b52c61d654f02debc281edf",["mcq-bd49b19d4774e71a74783922"]],
+    ["mcq-0e6d84b15f6cc59dec2289b4",["mcq-45a491901013de697b48b67e"]],
+    ["mcq-0fdff73e3a9bc14b8b0602a6",["mcq-1cefbbe1c52a1fadf2b84188"]],
+    ["mcq-1075f6c0fed2b86a8c672639",["mcq-a38a0960ff44d5f32d5124d7"]],
+    ["mcq-10be7c951b2f4755be8289f0",["mcq-ef261a098f8672c64662342c","mcq-ee71416e707d0535be5626cd"]],
+    ["mcq-10e482f34b0093040e469441",["mcq-b929b3d7a73967a0c1a1d05c"]],
+    ["mcq-164d2c16ae284a801df88f42",["mcq-7f9940fce334df01e560b5ee"]],
+    ["mcq-16901cf73d684c18a48a5302",["mcq-413d3e0dbdfd7b412154d731","mcq-c22fe3e92df4ec6916d47d2e"]],
+    ["mcq-1904407ac923c5e35093bc75",["mcq-63ebb23696fba0e2f17b3ab3","mcq-434fee2f9e18eb9201246bf4","mcq-bb672b5aa517a219e3da25e1"]],
+    ["mcq-1b935f088ea2d978eb27f125",["mcq-c802383ac537a5b8e7e6e92b"]],
+    ["mcq-1bbe7663ed422d20fc60e429",["mcq-061da3244caf57dfd08da354","mcq-5e5f55bf19cc80f1c05a891f"]],
+    ["mcq-1c1d22553b1e9359cd9cf5c0",["mcq-502221edae2596a969c86e65"]],
+    ["mcq-1c685beb5a151f2a77188d3d",["mcq-79476ca3236e86af5b00e399","mcq-5e5f55bf19cc80f1c05a891f"]],
+    ["mcq-1c6a8632e81d4eaae66344e3",["mcq-5bb18ba4065abd15e45db761"]],
+    ["mcq-1cefbbe1c52a1fadf2b84188",["mcq-0a7aedd5886827aad9858504","mcq-0fdff73e3a9bc14b8b0602a6"]],
+    ["mcq-1d7675d40164e88332093c6a",["mcq-622756065ee09c30f171397f","mcq-b5b99a3479fad89725e0ec1e"]],
+    ["mcq-1de979eb6f87a866165b9192",["mcq-b88c68466d63c59f4dc3543b"]],
+    ["mcq-1def02caa9a571a0e4cdf820",["mcq-75fdc00ca50225501fbce7d9"]],
+    ["mcq-20a89ae728bfd48aa37c408e",["mcq-ed9e0819482ca4fd571a30f7"]],
+    ["mcq-220259a17e8cb2c80db75649",["mcq-755516e250bdebb7ab0dc8a0","mcq-bf75aaaa17aee518bc3067d1"]],
+    ["mcq-24bedb4fc2743f9050842ceb",["mcq-fe30e2bbe8292ea2aec0b027"]],
+    ["mcq-2991933007833ce0da74037c",["mcq-d4ffcaf62406056cf53956ea"]],
+    ["mcq-2a8987c0f5a2335ad2472059",["mcq-53f3f3dfba6cba7bd697a2fb"]],
+    ["mcq-2b1c5d975fe4b5b68808179c",["mcq-300408a80b3f83981078959c"]],
+    ["mcq-2d1786892545587066d2aa36",["mcq-b6d72dfcfb409739ec7a3740"]],
+    ["mcq-2e8af180d92f33f1fe3d58cf",["mcq-8b37a9d45165857b790d42d1"]],
+    ["mcq-2f73a8a4d4704bd22e35f5be",["mcq-bcad2ae9ed5d8f6005ec7700"]],
+    ["mcq-300408a80b3f83981078959c",["mcq-2b1c5d975fe4b5b68808179c"]],
+    ["mcq-31782ec7576d24363ccf2c35",["mcq-d168e056be287bb33fdbd251"]],
+    ["mcq-31ffd5c95f21bfdd5a71b1dd",["mcq-3f5e94cfb742e5dbffbcb894"]],
+    ["mcq-3250fb29aa354afe8da672ef",["mcq-3da7ad5fdd4f04dc0a499390"]],
+    ["mcq-34a0bf614f4ba4b956e58736",["mcq-4c87a69fb6cfbb1ec43212e4"]],
+    ["mcq-35c3397a609aedc40810e103",["mcq-0843216d1d80b289ce4c2fe0"]],
+    ["mcq-37c5c16a83b774dcea48e938",["mcq-e330eb4e5f665a79b9e25542"]],
+    ["mcq-3da7ad5fdd4f04dc0a499390",["mcq-9a1c8f56d9bae3f6755b3191","mcq-3250fb29aa354afe8da672ef"]],
+    ["mcq-3f5e94cfb742e5dbffbcb894",["mcq-31ffd5c95f21bfdd5a71b1dd"]],
+    ["mcq-403fd909d8963b5766ac33df",["mcq-ff1bb9a8fb50801f49be7e43"]],
+    ["mcq-413d3e0dbdfd7b412154d731",["mcq-c22fe3e92df4ec6916d47d2e"]],
+    ["mcq-414e4a7d3115d25f06b0fe23",["mcq-debf2480d4ea96b45f0436ac","mcq-bc24e7f8e5a730eac8743b21"]],
+    ["mcq-427dd5d1617e80e5e1500067",["mcq-3b8faf6e64daca2d45b372a4"]],
+    ["mcq-434fee2f9e18eb9201246bf4",["mcq-63ebb23696fba0e2f17b3ab3","mcq-1904407ac923c5e35093bc75","mcq-bb672b5aa517a219e3da25e1"]],
+    ["mcq-452a5972839367e2dbab3541",["mcq-34ff75f3517ac7ad1aa32443"]],
+    ["mcq-465a1afd6cb544dfc2a096cf",["mcq-696d0992adfba82092b0fe89"]],
+    ["mcq-4810ef5eef58ab84ed1ebf5f",["mcq-c097a4ee0e4ce1d2692e5bb9"]],
+    ["mcq-483ba137e7521258bd3c1d68",["mcq-b1301f87c03da7628e080984"]],
+    ["mcq-4b4070c930367032e194dba4",["mcq-c1274914cba2d00a9f7a599b"]],
+    ["mcq-4bd44c1b63181235607f0841",["mcq-903556706471b53d9ce6af6a"]],
+    ["mcq-4c87a69fb6cfbb1ec43212e4",["mcq-34a0bf614f4ba4b956e58736"]],
+    ["mcq-502221edae2596a969c86e65",["mcq-1c1d22553b1e9359cd9cf5c0"]],
+    ["mcq-528bcc9401b7da148470b0ec",["mcq-9a5521c0b305a823a1c95ef5"]],
+    ["mcq-53f3f3dfba6cba7bd697a2fb",["mcq-2a8987c0f5a2335ad2472059"]],
+    ["mcq-54abfb3201d262c46e1c4f83",["mcq-4f1c8a27b39e60d5a2c71e84"]],
+    ["mcq-57bb9d26280991fa5ff60b48",["mcq-067444b432d1ce3a5048282b"]],
+    ["mcq-57c4cc79fa07a7e570f0a73b",["mcq-1216dd5c0559f27d9bddba59"]],
+    ["mcq-584efd4ae05bbe5c48d0409f",["mcq-3dc2a69b905c9d9f2e459726"]],
+    ["mcq-58b328e4cbe6658e1392e2ee",["mcq-75c8b91ee216b1bffa22c487","mcq-f1589279c5d1ec00eddda651"]],
+    ["mcq-5bb18ba4065abd15e45db761",["mcq-1c6a8632e81d4eaae66344e3"]],
+    ["mcq-5c015ff511f043da1fc9ffa2",["mcq-ef261a098f8672c64662342c"]],
+    ["mcq-5e33c7b5c13de2899a3e7d37",["mcq-09cca39e41aefaed9c1a48ed"]],
+    ["mcq-5e44f7b9b75a76f17420c999",["mcq-ae57d7e3dbf3fae93069f0a6"]],
+    ["mcq-5e5f55bf19cc80f1c05a891f",["mcq-1c685beb5a151f2a77188d3d"]],
+    ["mcq-603718e526c636243fd20352",["mcq-cd1e5b9e55753699940d9d75"]],
+    ["mcq-604adc4456ae05d5f323750d",["mcq-a3d289b01e0ebc03c9182d22"]],
+    ["mcq-616924f78920339a5d333846",["mcq-9eb504634160c4bce04a1d3a"]],
+    ["mcq-6359c4dd0ed9339f7fc697bf",["mcq-0455ddd0fbd88a1d8794fc36"]],
+    ["mcq-63ebb23696fba0e2f17b3ab3",["mcq-1904407ac923c5e35093bc75","mcq-434fee2f9e18eb9201246bf4"]],
+    ["mcq-6677f777758d2ad5db4e0aa7",["mcq-93ad66707395c98cc6dc232c"]],
+    ["mcq-696d0992adfba82092b0fe89",["mcq-465a1afd6cb544dfc2a096cf"]],
+    ["mcq-6ac81ad456229f54ada964e7",["mcq-7405c0b803d1747acc182777"]],
+    ["mcq-6c750e6f74bd836077090e32",["mcq-dc273bbcbd9d3932d110ec30"]],
+    ["mcq-6c76daed1c0fae0916954643",["mcq-c7b8aaa5f955c5b07624fa94"]],
+    ["mcq-6f8426ae4684b83a52880f44",["mcq-7405c0b803d1747acc182777"]],
+    ["mcq-7405c0b803d1747acc182777",["mcq-6f8426ae4684b83a52880f44","mcq-6ac81ad456229f54ada964e7"]],
+    ["mcq-755516e250bdebb7ab0dc8a0",["mcq-bf75aaaa17aee518bc3067d1","mcq-220259a17e8cb2c80db75649"]],
+    ["mcq-75c8b91ee216b1bffa22c487",["mcq-58b328e4cbe6658e1392e2ee"]],
+    ["mcq-75fdc00ca50225501fbce7d9",["mcq-1def02caa9a571a0e4cdf820"]],
+    ["mcq-76c3fe4d0034388d48825975",["mcq-e5af08b2b6e688438dff073e"]],
+    ["mcq-77e6ef73149271bca24a7601",["mcq-cb3ee2dcbc4281bbfe17752b"]],
+    ["mcq-79476ca3236e86af5b00e399",["mcq-1c685beb5a151f2a77188d3d"]],
+    ["mcq-7e4a2cd9400c0e8231db7ab7",["mcq-0981df60817848c93ee89b8b"]],
+    ["mcq-7f9940fce334df01e560b5ee",["mcq-164d2c16ae284a801df88f42"]],
+    ["mcq-850127ed700137db3455a85e",["mcq-e2a9f5ace31e635c39772ebc","mcq-b026c7f64739ce2d350498ce"]],
+    ["mcq-85ecd5f34b95bd4208559b25",["mcq-58b6dd03522fd6e50c0981dd"]],
+    ["mcq-87d97d9a7a60602c31a10797",["mcq-70b969d20330a195846a9108"]],
+    ["mcq-8b37a9d45165857b790d42d1",["mcq-2e8af180d92f33f1fe3d58cf"]],
+    ["mcq-903556706471b53d9ce6af6a",["mcq-be5c4a3f5dd7a38ef810e625"]],
+    ["mcq-911d970243b87dbe2fe1c675",["mcq-bcad2ae9ed5d8f6005ec7700","mcq-2f73a8a4d4704bd22e35f5be"]],
+    ["mcq-93174381fd654b82b0cca672",["mcq-2a8987c0f5a2335ad2472059","mcq-53f3f3dfba6cba7bd697a2fb"]],
+    ["mcq-93ad66707395c98cc6dc232c",["mcq-6677f777758d2ad5db4e0aa7"]],
+    ["mcq-94046bbc8c7e9ec313c279d7",["mcq-273e3161b622c7fe9ba93bab"]],
+    ["mcq-94d8d083a8c02aada8820fe9",["mcq-b6044b05ab6f0de0afb98f4d"]],
+    ["mcq-95d90103995305ae519c4834",["mcq-e0bdc251ee2d28c1c47b0686"]],
+    ["mcq-96ca17572f1dc65de0f78ebe",["mcq-aec133a95d9dc7c236ac727f","mcq-a6cde1a8daf57ef900597884"]],
+    ["mcq-9a1c8f56d9bae3f6755b3191",["mcq-3da7ad5fdd4f04dc0a499390"]],
+    ["mcq-9a5521c0b305a823a1c95ef5",["mcq-528bcc9401b7da148470b0ec"]],
+    ["mcq-9b2e57d04c18a3f6e7d90b15",["mcq-0920a748e0a91ab6130abe84"]],
+    ["mcq-9bbc0fdb792de2dfb28c9eb8",["mcq-58d8255747e7d138581228b9"]],
+    ["mcq-9dcabfcf87a03b3d498fce3d",["mcq-a3bda36f293f2ad9135fe261"]],
+    ["mcq-9e41920180218015f9a52e2c",["mcq-f90f16bbdf89988585d9f0a2"]],
+    ["mcq-9eb504634160c4bce04a1d3a",["mcq-616924f78920339a5d333846"]],
+    ["mcq-9f480bcc831187d54db7aa64",["mcq-2f065ad1b64332daa43c4d42"]],
+    ["mcq-9fe3a7a060ff40da4220ba8c",["mcq-a06a249f42d8488cf43481df"]],
+    ["mcq-a06a249f42d8488cf43481df",["mcq-9fe3a7a060ff40da4220ba8c","mcq-f1793b202accb3a87f8b4ffe"]],
+    ["mcq-a0f7f7618fd752661f8e48af",["mcq-c934f85740cf8a8c28af83b2"]],
+    ["mcq-a38a0960ff44d5f32d5124d7",["mcq-e6f8098d395ff99d1bd7f305"]],
+    ["mcq-a3d289b01e0ebc03c9182d22",["mcq-b5b99a3479fad89725e0ec1e","mcq-604adc4456ae05d5f323750d"]],
+    ["mcq-a476927383fb7c173d729ef2",["mcq-9b2e57d04c18a3f6e7d90b15"]],
+    ["mcq-aaaff8a7e448bd8cbc4f3b98",["mcq-cefbcfb0c1f9c2cc757da6d1"]],
+    ["mcq-ae0d624a5184f046705b0afe",["mcq-64c96c5c68a994e375e93fdc","mcq-9434c4a2307c199ddf5c5db3"]],
+    ["mcq-b026c7f64739ce2d350498ce",["mcq-850127ed700137db3455a85e"]],
+    ["mcq-b1301f87c03da7628e080984",["mcq-483ba137e7521258bd3c1d68"]],
+    ["mcq-b46cd8ffb128f21dac24b95e",["mcq-70b969d20330a195846a9108"]],
+    ["mcq-b5b99a3479fad89725e0ec1e",["mcq-a3d289b01e0ebc03c9182d22"]],
+    ["mcq-b6044b05ab6f0de0afb98f4d",["mcq-94d8d083a8c02aada8820fe9"]],
+    ["mcq-b636980ea067e5dc8b2d57c5",["mcq-45c428a96ead52c22f71bb35"]],
+    ["mcq-b6d72dfcfb409739ec7a3740",["mcq-2d1786892545587066d2aa36"]],
+    ["mcq-b83da14732e3306ed9970cce",["mcq-dd5a69f7afc8e268a8b06f00"]],
+    ["mcq-b88c68466d63c59f4dc3543b",["mcq-1de979eb6f87a866165b9192"]],
+    ["mcq-b929b3d7a73967a0c1a1d05c",["mcq-10e482f34b0093040e469441"]],
+    ["mcq-bb672b5aa517a219e3da25e1",["mcq-1904407ac923c5e35093bc75","mcq-434fee2f9e18eb9201246bf4"]],
+    ["mcq-bc24e7f8e5a730eac8743b21",["mcq-414e4a7d3115d25f06b0fe23"]],
+    ["mcq-bcad2ae9ed5d8f6005ec7700",["mcq-2f73a8a4d4704bd22e35f5be"]],
+    ["mcq-bd49b19d4774e71a74783922",["mcq-0b52c61d654f02debc281edf"]],
+    ["mcq-be5c4a3f5dd7a38ef810e625",["mcq-903556706471b53d9ce6af6a"]],
+    ["mcq-bf75aaaa17aee518bc3067d1",["mcq-755516e250bdebb7ab0dc8a0","mcq-220259a17e8cb2c80db75649"]],
+    ["mcq-c097a4ee0e4ce1d2692e5bb9",["mcq-4810ef5eef58ab84ed1ebf5f"]],
+    ["mcq-c22fe3e92df4ec6916d47d2e",["mcq-413d3e0dbdfd7b412154d731"]],
+    ["mcq-c24f583e2f83fe771a93990b",["mcq-6044b79c758751bd5fc2b0a1"]],
+    ["mcq-c6b6b0376463f87b97f47931",["mcq-cb3ee2dcbc4281bbfe17752b"]],
+    ["mcq-c802383ac537a5b8e7e6e92b",["mcq-1b935f088ea2d978eb27f125"]],
+    ["mcq-c934f85740cf8a8c28af83b2",["mcq-a0f7f7618fd752661f8e48af"]],
+    ["mcq-cb821058a8ec2093841fd0cb",["mcq-6ec400f9db9a3a7e95c14d1f"]],
+    ["mcq-cc5ed5c15c99b056ebeda566",["mcq-fe6e0f3cd5d219d35cb2228c"]],
+    ["mcq-cced8de75504ff464b30e5f6",["mcq-00e8dfdf8adec2ded435f657"]],
+    ["mcq-cd1e5b9e55753699940d9d75",["mcq-603718e526c636243fd20352"]],
+    ["mcq-cefbcfb0c1f9c2cc757da6d1",["mcq-aaaff8a7e448bd8cbc4f3b98"]],
+    ["mcq-d332a08b6fe7baa4d221260c",["mcq-afa8d1441e5d09c65dac0f44"]],
+    ["mcq-d395c70b56fb704455cf3e08",["mcq-ef261a098f8672c64662342c"]],
+    ["mcq-d4ffcaf62406056cf53956ea",["mcq-2991933007833ce0da74037c"]],
+    ["mcq-d62027de720f4bc81315d771",["mcq-238976b0d84f94072a9bf892","mcq-931333cc3fd23da0c84ed044"]],
+    ["mcq-dab406d7d1b72255c764472d",["mcq-f40497dce170d4c065ef636a"]],
+    ["mcq-dc273bbcbd9d3932d110ec30",["mcq-6c750e6f74bd836077090e32"]],
+    ["mcq-dc7ff82449b55e43a32f82c6",["mcq-38accf1cb04548c3a20d5b90"]],
+    ["mcq-debf2480d4ea96b45f0436ac",["mcq-414e4a7d3115d25f06b0fe23"]],
+    ["mcq-e04066f84a3a95a8b9aab699",["mcq-3671082063b153f4b63779c6"]],
+    ["mcq-e0bdc251ee2d28c1c47b0686",["mcq-95d90103995305ae519c4834"]],
+    ["mcq-e138ae4c54e9bc2b8f8c2a9d",["mcq-960ca99d3f3a6cd6cdf2bb46"]],
+    ["mcq-e1593b4c91f0875d66348128",["mcq-45a491901013de697b48b67e"]],
+    ["mcq-e2a9f5ace31e635c39772ebc",["mcq-850127ed700137db3455a85e"]],
+    ["mcq-e330eb4e5f665a79b9e25542",["mcq-37c5c16a83b774dcea48e938"]],
+    ["mcq-e494106a09620abcbc2a7e06",["mcq-502221edae2596a969c86e65","mcq-1c1d22553b1e9359cd9cf5c0"]],
+    ["mcq-e6f8098d395ff99d1bd7f305",["mcq-a38a0960ff44d5f32d5124d7"]],
+    ["mcq-e71329f82512960352dd33a0",["mcq-53f9cbaf7821f01a14a18c0d"]],
+    ["mcq-e8a56f26a86525647deb9581",["mcq-2a98558ad5630e49964afd55"]],
+    ["mcq-ed6e458181638ccce203d48a",["mcq-ed9e0819482ca4fd571a30f7"]],
+    ["mcq-ed9e0819482ca4fd571a30f7",["mcq-20a89ae728bfd48aa37c408e","mcq-ed6e458181638ccce203d48a"]],
+    ["mcq-ee71416e707d0535be5626cd",["mcq-ef261a098f8672c64662342c"]],
+    ["mcq-ef261a098f8672c64662342c",["mcq-d395c70b56fb704455cf3e08","mcq-ee71416e707d0535be5626cd","mcq-5c015ff511f043da1fc9ffa2"]],
+    ["mcq-f1589279c5d1ec00eddda651",["mcq-58b328e4cbe6658e1392e2ee"]],
+    ["mcq-f1793b202accb3a87f8b4ffe",["mcq-a06a249f42d8488cf43481df"]],
+    ["mcq-f2767b550997768d287f7738",["mcq-b3f79b5c49979f15875c9a71"]],
+    ["mcq-f40497dce170d4c065ef636a",["mcq-dab406d7d1b72255c764472d"]],
+    ["mcq-f6ef6ea91e391566fe18e81f",["mcq-0920a748e0a91ab6130abe84","mcq-9b2e57d04c18a3f6e7d90b15"]],
+    ["mcq-f7cdd68518d6671b51791c12",["mcq-061da3244caf57dfd08da354","mcq-79476ca3236e86af5b00e399"]],
+    ["mcq-fa12d74c7ad0a688dc6e7762",["mcq-00da325ec5a2980bb0d542ef"]],
+    ["mcq-fd5c824187f1c0a2dd0dfcf3",["mcq-20a89ae728bfd48aa37c408e","mcq-ed9e0819482ca4fd571a30f7","mcq-ed6e458181638ccce203d48a"]],
+    ["mcq-fd9d0f637d71d1ae1ad4cae6",["mcq-62145f451c81055626e2959c"]],
+    ["mcq-fda71abd73e488940f33d8a8",["mcq-1c685beb5a151f2a77188d3d","mcq-79476ca3236e86af5b00e399","mcq-5e5f55bf19cc80f1c05a891f"]],
+    ["mcq-fe30e2bbe8292ea2aec0b027",["mcq-24bedb4fc2743f9050842ceb"]],
+    ["mcq-fe6e0f3cd5d219d35cb2228c",["mcq-cc5ed5c15c99b056ebeda566"]],
+    ["mcq-ff953c4f5cde2966a8ac98cc",["mcq-6044b79c758751bd5fc2b0a1"]]
+  ]);
+  function returnMisses(pool,batch,session){
+    if(batch.returned||batch.extra||session?.run)return batch;
+    const review=HazzardReview.read(),available=servable(),answers=readStore().answers;
+    const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
+    const {today,attempted}=dayAttempts(batch.day);
+    const {pending,elsewhere}=attemptedElsewhere();
+    const eligible=pool.filter(available).filter(q=>q.kind!=='past'||!q.t.endsWith('-Basic'));
+    const wrong=pick('menu',{rows:eligible,lastWrong:true,answers});
+    const latest=id=>Math.max(answers[id]?.at||0,(log[id]?.findLast(e=>e[4]==='answer'&&!e[5])?.[0]||0)*60000);
+    const misses=wrong.map(q=>q.id).filter(id=>!today.has(id)&&!pending.has(id)&&
+      !HazzardReview.scheduledNow(review.items[id])&&!batch.ids.includes(id));
+    misses.sort((a,b)=>latest(a)-latest(b)||a.localeCompare(b));
+    // A set already begun on the previous reader keeps all its slots.
+    const keep=review.batch?.day===batch.day||session?.day===batch.day;
+    const limit=HazzardReview.dailySize(pool);
+    const slots=Math.min(5,keep?Math.max(0,limit-batch.ids.length):limit);
+    const returning=onePerDecision(misses.map(id=>({id})),null,batch.ids).slice(0,slots).map(q=>q.id);
+    const ids=[...returning,...batch.ids.slice(0,Math.max(limit-returning.length,keep?batch.ids.length:0))];
+    const returned=Object.fromEntries(returning.map(id=>[id,id]));
+    const byId=new Map(eligible.map(q=>[q.id,q])),wrongSet=new Set(wrong.map(q=>q.id));
+    const reserved=new Set([...ids,...(session?.newIds||[]),...(readCursors().next?.ids||[])]);
+    // An independent first try on a new case fills one review slot.
+    // Never take a pending case from a test, Next or another review.
+    for(const [i,id] of ids.entries()){
+      if(!alternatives.has(id)||!wrongSet.has(id)||today.has(id)||keep&&!returned[id])continue;
+      if((log[id]||[]).filter(e=>e[4]==='answer'&&!e[5]).length<3)continue;
+      const sibling=alternatives.get(id).find(k=>byId.has(k)&&!reserved.has(k)&&!elsewhere.has(k)&&
+        !attempted.has(k)&&!answers[k]?.checked&&answers[k]?.selected==null&&!decisionFor.has(k));
+      if(!sibling)continue;
+      reserved.add(sibling);delete returned[id];returned[sibling]=id;ids[i]=sibling;
+    }
+    return {...batch,ids,returned,totalDue:batch.totalDue+returning.length};
+  }
   function dailyReviewBatch(items,session=todaySession(null)){
     const pool=items.filter(dailyEligible);
     const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool);
     if(batch.extra)return {...batch,ids:[],position:0,extra:false};
     // A saved batch can predate a syllabus change. Keep its storage untouched.
     const live=new Set(HazzardReview.currentPool(pool).map(q=>q.id));
-    return {...batch,ids:batch.ids.filter(id=>live.has(currentId(id)))};
+    return returnMisses(pool,{...batch,ids:batch.ids.filter(id=>live.has(currentId(id)))},session);
   }
   function revisionMessage(message){
     revisionNotice=message;
@@ -1042,7 +1262,10 @@ window.HazzardMCQ = (() => {
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
     const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
     const available=servable();
-    const fullDue=HazzardReview.catalogDue(items),alreadyDue=new Set(fullDue.map(currentId));
+    const returned=batch.returned||{},replaced=new Set(Object.entries(returned).filter(([id,source])=>id!==source).map(([,source])=>source));
+    const fullDue=HazzardReview.catalogDue(items).filter(id=>!replaced.has(id)),alreadyDue=new Set([...fullDue,...Object.keys(returned)]);
+    const plan=HazzardReview.read().items;
+    const deferred=id=>plan[id]?.spread&&plan[id].due>batch.day;
     const ownedNew=new Set(),ownedDue=new Set();
     const oldSession=session?.day===batch.day?session:null;
     const run=oldSession?.run;
@@ -1054,7 +1277,7 @@ window.HazzardMCQ = (() => {
       const q=byId.get(currentId(id));
       return q&&!HazzardChanged.rewritten(q,answers[currentId(id)]);
     };
-    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds.filter(currentReview):null;
+    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?[...new Set([...oldSession.reviewIds,...Object.keys(returned)])].filter(id=>currentReview(id)&&!deferred(id)&&!replaced.has(id)):null;
     const scheduled=new Set((fixedReviews??batch.ids).map(currentId));
     // The device set fixes the slots. A matching grade from any screen fills its slot once.
     // After Start today again, earlier grades from today must not prefill the new run.
@@ -1253,7 +1476,10 @@ window.HazzardMCQ = (() => {
     if(redo)return rows;
     if(unansweredOnly)return unanswered(rows,answers);
     const grades=answers??readStore().answers,latest=latestGrades(grades);
-    if(lastWrong)return rows.filter(q=>latest(q)==='w');
+    if(lastWrong){
+      const items=HazzardReview.read().items;
+      return rows.filter(q=>latest(q)==='w'&&!HazzardReview.resolved(items[currentId(q.id)],grades instanceof Map?grades.get(q.id):grades[q.id]));
+    }
     const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
     return rows.filter(q=>{
       if(latest(q)!=='c')return true;
@@ -1381,6 +1607,31 @@ window.HazzardMCQ = (() => {
     }
     return attemptsCache={log,store,practice,day,aliases,today,attempted,undone,byDay,counts:byDay.get(day)||noAttempts()};
   }
+  // Repeated past cases with different answer choices count as seen in
+  // both papers. Each sitting still has its own question, key and grade.
+  const repeatedPapers=[
+    ["mcq-99459c812e2b52319571977f", "mcq-a048ac58a4684acecde15357"],
+    ["mcq-46770db589a259ce0b35d4b0", "mcq-30ca809d5327e7a3f40fa96f"],
+    ["mcq-658204486ccbe771d799fa34", "mcq-f121837cfb50e262575eef98"],
+    ["mcq-72e3ae0b41e7da23ee8ad9df", "mcq-5687d58f50abb0a5affaee3d"],
+    ["mcq-966284c984d29dce05cbf04e", "mcq-590fd27e073f24bf2d056d2b"],
+    ["mcq-dac12cb3fa30972172b47803", "mcq-ba95508abaa2e8c6c5b63ba6"],
+    ["mcq-98b49863a810b2eb913c19a8", "mcq-127a926990dd25ce35544cb7"],
+    ["mcq-eb4176cd70d5d177aafe8cc6", "mcq-34b4e39adec6e653936a4380"],
+    ["mcq-939ad01531aebac54aa5551e", "mcq-1c457e2c35edb938216dfc20"]
+  ];
+  function seenInPapers(all,history){
+    const {attempted}=dayAttempts(HazzardReview.day());
+    const seen=new Set(attempted),answers=readStore().answers;
+    for(const q of all)if(answered(q,answers[q.id]))seen.add(q.id);
+    for(const result of Object.values(history)){
+      for(const [id,choice] of Object.entries(result.answers||{}))if(Number.isInteger(choice))seen.add(currentId(id));
+    }
+    for(const pair of [...decisionGroups,...repeatedPapers]){
+      if(pair.some(id=>seen.has(id)))for(const id of pair)seen.add(id);
+    }
+    return seen;
+  }
   const answeredToday=(day=HazzardReview.day())=>dayAttempts(day,true).byDay.get(day)||noAttempts();
   function dailyScore(counts){
     // A damaged history should not prevent the completed set itself from opening.
@@ -1432,26 +1683,24 @@ window.HazzardMCQ = (() => {
     dispatchEvent(new CustomEvent('hazzard-today-progress',{detail:todayProgressValue}));
     return todayProgressValue;
   }
-  // Today's "Overdue reviews · N" line: the count opens them to work through, Clear them takes them all
-  // out of the reviews (HazzardReview.clearOverdue) after one confirm, with a short Undo; nothing when none is overdue.
+  // Spread the same overdue set the reader can open from this line.
   function overdueLine(n){
-    return n>0?'<p class="meta today-overdue" data-today-overdue="'+n+'"><a href="?chapter=bank&amp;review=1&amp;today=1&amp;bonus=1&amp;overdue=1">Overdue reviews · '+n+'</a> <button type="button" data-overdue-clear>Clear them</button></p>':'';
+    return n>0?'<p class="meta today-overdue" data-today-overdue="'+n+'"><a href="?chapter=bank&amp;review=1&amp;today=1&amp;bonus=1&amp;overdue=1">Overdue reviews · '+n+'</a> <button type="button" data-overdue-spread>Spread them out</button></p>':'';
   }
   let overdueUndo=null;
   function overdueUndone(){overdueUndo=null;document.querySelectorAll('[data-overdue-cleared]').forEach(node=>node.remove());}
   document.addEventListener('click',event=>{
-    const clear=event.target.closest('[data-overdue-clear]'),undo=event.target.closest('[data-overdue-undo]');
-    if(!clear&&!undo)return;
+    const spread=event.target.closest('[data-overdue-spread]'),undo=event.target.closest('[data-overdue-undo]');
+    if(!spread&&!undo)return;
     event.preventDefault();
-    const line=(clear||undo).closest('p');
+    const line=(spread||undo).closest('p');
     let message;
     try{
-      if(clear){
-        const n=Number(line.dataset.todayOverdue)||0;
-        if(!todayCatalog||!confirm('Clear all '+n+' overdue reviews? Your answers and scores are kept. Questions you last got wrong stay in Questions & progress, under Wrong.'))return;
-        overdueUndo=HazzardReview.clearOverdue(todayCatalog);
+      if(spread){
+        if(!todayCatalog)return;
+        overdueUndo=HazzardReview.spreadOverdue(todayCatalog);
         if(!overdueUndo)return;
-        message='Cleared '+overdueUndo.ids.length+' overdue '+(overdueUndo.ids.length===1?'review':'reviews')+'.';
+        message='Reviews spread out through '+overdueUndo.until+'.';
       }else{
         const restored=HazzardReview.restore(overdueUndo);overdueUndo=null;
         message=restored?'Overdue reviews restored.':HazzardHealth.trouble.changedReviews;
@@ -1462,7 +1711,7 @@ window.HazzardMCQ = (() => {
     status.innerHTML=escape(message)+(overdueUndo?' <button type="button" data-overdue-undo>Undo</button>':'');
     line.after(status);
     document.querySelectorAll('[data-overdue-cleared]').forEach(node=>{if(node!==status)node.remove();});
-    if(clear)line.remove();
+    if(spread)line.remove();
     HazzardTransient.arm('[data-overdue-cleared]',overdueUndone);
     publishTodayProgress();
   });
@@ -1643,7 +1892,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {portableLog,validTiming,attemptCode,explanationTime,escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,questionButton,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {seenInPapers,alternateFor:(source,id)=>alternatives.get(source)?.includes(id),portableLog,validTiming,attemptCode,explanationTime,escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,questionButton,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

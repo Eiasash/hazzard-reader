@@ -35,21 +35,56 @@ window.HazzardReview = (() => {
   const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
   const blank=()=>({active:false,unsure:false,step:0,due:null,at:0});
   const empty=()=>({version:1,items:{},seed:null,settings:{size:30,at:0},batch:null,batchAt:0});
+  function validReturns(batch){
+    return batch.returned===undefined||record(batch.returned)&&
+      Object.entries(batch.returned).every(([id,source])=>batch.ids.includes(id)&&idOK(source));
+  }
   function valid(v){
-    return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,r])=>idOK(id)&&record(r)&&typeof r.active==='boolean'&&typeof r.unsure==='boolean'&&Number.isInteger(r.step)&&r.step>=0&&r.step<STEPS.length&&(r.active?dateOK(r.due):r.due===null)&&stamp(r.at)&&(r.gradedAt===undefined||stamp(r.gradedAt))&&(r.removed===undefined||stamp(r.removed)))&&
+    return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,r])=>idOK(id)&&record(r)&&typeof r.active==='boolean'&&typeof r.unsure==='boolean'&&Number.isInteger(r.step)&&r.step>=0&&r.step<STEPS.length&&(r.active?dateOK(r.due):r.due===null)&&stamp(r.at)&&(r.gradedAt===undefined||stamp(r.gradedAt))&&(r.removed===undefined||stamp(r.removed))&&
+      (r.resolvedAt===undefined||stamp(r.resolvedAt))&&(r.spread===undefined||r.spread===true)&&(r.sixty===undefined||r.sixty===true))&&
       (v.seed===null||record(v.seed)&&stamp(v.seed.at)&&Number.isInteger(v.seed.count)&&v.seed.count>=0)&&record(v.settings)&&[10,30,50].includes(v.settings.size)&&stamp(v.settings.at)&&stamp(v.batchAt)&&
-      (v.batch===null||record(v.batch)&&dateOK(v.batch.day)&&Array.isArray(v.batch.ids)&&v.batch.ids.length<=50&&new Set(v.batch.ids).size===v.batch.ids.length&&v.batch.ids.every(idOK)&&Number.isInteger(v.batch.position)&&v.batch.position>=0&&v.batch.position<=v.batch.ids.length&&HazzardMCQ.validStore({version:1,answers:v.batch.answers})&&Object.keys(v.batch.answers).every(id=>v.batch.ids.includes(id)));
+      (v.batch===null||record(v.batch)&&dateOK(v.batch.day)&&Array.isArray(v.batch.ids)&&v.batch.ids.length<=50&&new Set(v.batch.ids).size===v.batch.ids.length&&v.batch.ids.every(idOK)&&validReturns(v.batch)&&Number.isInteger(v.batch.position)&&v.batch.position>=0&&v.batch.position<=v.batch.ids.length&&HazzardMCQ.validStore({version:1,answers:v.batch.answers})&&Object.keys(v.batch.answers).every(id=>v.batch.ids.includes(id)));
   }
   // Removed from reviews: the record keeps its schedule, grades and Unsure mark (first-try credit and
   // Saved read them) and gains `removed`, the time it left. Its newest change is the later of the two.
   const changed=r=>Math.max(r.at,r.removed??0);
+  // Older readers gave both the first and every later 60-day interval
+  // the same step. Replay actual graded attempts, never infer graduation
+  // just from the last correct answer or an elapsed 60 days.
+  function finishedBefore(entries,row){
+    let step=null,due,last;
+    for(const e of entries||[]){
+      if(e[4]!=='answer'||e[5])continue;
+      const at=e[0]*60000,today=day(at);
+      if(e[2]||e[1]==='u'){step=null;last=null;}
+      if(e[1]==='w'){
+        step=Math.max(0,(step??0)-1);due=plus(today,1);last=null;
+      }else if(step!==null&&e[1]==='c'&&(today>=due||e[3].startsWith('today:review:'))){
+        if(step===STEPS.length-1)last=at;
+        step=advance(step,true);
+        due=plus(today,STEPS[step]);
+      }
+    }
+    return last!=null&&Math.floor((row.gradedAt??row.at)/60000)===last/60000&&row.due===due;
+  }
+  function finishOld(items){
+    let log;
+    for(const [id,row] of Object.entries(items)){
+      if(!row.active||row.step!==STEPS.length-1||row.removed!==undefined||row.spread||row.sixty)continue;
+      log??=HazzardMCQ.mergeLog(HazzardMCQ.emptyLog(),HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog)).items;
+      if(finishedBefore(log[id],row))items[id]={...row,active:false,due:null};
+    }
+  }
   function canonical(v){
     const items={};
     for(const [id,r] of Object.entries(v.items).sort(([a],[b])=>Number(a===HazzardMCQ.currentId(a))-Number(b===HazzardMCQ.currentId(b)))){
       const target=HazzardMCQ.currentId(id);if(!items[target]||changed(r)>=changed(items[target]))items[target]=r;
     }
+    finishOld(items);
     let batch=v.batch;
     if(batch){const answers={};for(const [id,a]of Object.entries(batch.answers)){const target=HazzardMCQ.currentId(id);if(!answers[target]||a.at>=answers[target].at)answers[target]=a;}const ids=[...new Set(batch.ids.map(HazzardMCQ.currentId))];batch={...batch,ids,answers,position:Math.min(batch.position,ids.length)};}
+    if(batch?.returned)batch.returned=Object.fromEntries(Object.entries(batch.returned)
+      .map(([id,source])=>[HazzardMCQ.currentId(id),HazzardMCQ.currentId(source)]));
     return {...v,items,batch};
   }
   function scheduled(record){
@@ -60,6 +95,8 @@ window.HazzardReview = (() => {
       return {...record,active:true,step:4,due:plus(day(record.at),STEPS[4])};
     return record;
   }
+  const scheduledNow=r=>!!r&&scheduled(r).active;
+  const resolved=(r,a)=>!!r?.resolvedAt&&r.resolvedAt>=(a?.at||0);
   function advance(step,success,first=false){return success?Math.min(STEPS.length-1,first?1:step+1):Math.max(0,step-1);}
   function read(){return canonical(HazzardStorage.readStudy(KEY,empty,true));}
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
@@ -100,41 +137,54 @@ window.HazzardReview = (() => {
     const exam=window.HazzardPlan?.examDate(),answers=HazzardMCQ.readStore().answers,serve=HazzardMCQ.servable();
     return Object.entries(v.items).filter(([id])=>!window.HazzardChanged?.rewritten({id},answers[id])).map(([id,r])=>{
       const s=scheduled(r);
-      return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
+      return [id,s.active?{...s,due:s.spread?s.due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
     }).filter(([id,r])=>serve({id})&&r.active&&(overdue?r.due<today:r.due<=today))
       .sort((a,b)=>a[1].due.localeCompare(b[1].due)||
         (misses&&Number(misses.has(b[0]))-Number(misses.has(a[0])))||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
   }
   // A due question answered right outside Review counts as its review.
-  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&effectiveDue(r.due,r.at,today,r.gradedAt??0)<=today;}
+  function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&(r.spread?r.due:effectiveDue(r.due,r.at,today,r.gradedAt??0))<=today;}
   function result(previous,{correct,unsure,review=false},now=Date.now()){
     const counts=review||isDue(previous,day(now));
     const at=Math.max(now,(previous?changed(previous):0)+1);
-    // A removed question stays out after a right answer; a wrong one puts it back as a new miss.
-    if(previous?.removed!==undefined){
-      if(correct)return {...previous,unsure,gradedAt:now,at};
-      const {removed,...kept}=previous;previous=kept;
-    }
+    // Today's returned misses start at the first step. An ordinary
+    // correct answer to a manually removed item still leaves it out.
+    if(previous?.removed!==undefined&&correct&&!review)return {...previous,unsure,gradedAt:now,at};
+    const inactive=!previous||!scheduled(previous).active;
     const r={...scheduled(previous||blank()),unsure,gradedAt:now,at};
-    // Store the normal interval. The exam cap belongs to the current plan
-    // and must move with the exam date, including when it is cleared.
-    if(!correct)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
-    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
+    if(correct&&!counts)return r;
+    delete r.spread;delete r.removed;delete r.resolvedAt;
+    if(!correct)return {...r,active:true,step:inactive?0:advance(r.step,false),due:plus(day(now),1)};
+    if(!inactive&&r.step===STEPS.length-1)return {...r,active:false,due:null};
+    if(!inactive||review){
+      r.active=true;r.step=advance(inactive?0:r.step,true);r.due=plus(day(now),STEPS[r.step]);
+      if(r.step===STEPS.length-1)r.sixty=true;
+    }
     return r;
   }
   // The first action can be grading an overdue question or clearing the
   // backlog. Keep the day's allowance with that same write, before it shrinks.
   function keepDailyBatch(v,items){
     if(v.batch?.day===day())return;
-    const {day:date,ids}=HazzardMCQ.pick('todayBatch',{items,session:null});
+    const {day:date,ids,returned}=HazzardMCQ.pick('todayBatch',{items,session:null});
     if(!ids.length)return;
-    v.batch={day:date,ids,position:0,answers:{}};
+    v.batch={day:date,ids,position:0,answers:{},returned};
     v.batchAt=Math.max(Date.now(),v.batchAt+1);
   }
-  function set(id,value,batchAnswer=null,overdueItems=null){
+  function set(id,value,batchAnswer=null,overdueItems=null,correct=false){
     const v=read();id=HazzardMCQ.currentId(id);
     if(overdueItems&&batchAnswer)keepDailyBatch(v,overdueItems);
     v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?changed(v.items[id]):0)+1)};
+    // A different patient tests the original rule without inventing a
+    // second attempt. A miss leaves both patients due for another try.
+    const source=batchAnswer&&v.batch?.day===day()&&v.batch.returned?.[id];
+    if(source&&source!==id&&!v.batch.answers[id]?.checked&&HazzardMCQ.alternateFor(source,id)){
+      const original=v.items[source]||blank(),at=Math.max(Date.now(),changed(original)+1);
+      if(day(original.gradedAt||0)!==day()){
+        const prior={...blank(),at,unsure:original.unsure,gradedAt:original.gradedAt||0};
+        v.items[source]=correct?{...prior,resolvedAt:at}:{...prior,active:true,due:plus(day(),1)};
+      }
+    }
     if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id) && !v.batch.answers[id]?.checked){
       v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
     }
@@ -225,7 +275,7 @@ window.HazzardReview = (() => {
     if(ids.length)HazzardScreenResume.set('overdue-day',today);
     return {day:today,ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
   }
-  // The one place questions leave the reviews: Clear them (every overdue review) and Remove from reviews
+  // Remove from reviews applies to the question the reader chose.
   // (one question). Only this key changes; answers, the attempt log, Saved and Unsure marks stay as they are.
   // Returns the undo for restore(), or null when nothing was in the reviews.
   function remove(ids, all){
@@ -239,12 +289,54 @@ window.HazzardReview = (() => {
     write(v);
     return {ids,before,at};
   }
-  function clearOverdue(all){return remove(overdueSet(all),all);}
-  // Undo: each question still exactly as removed gets its record back.
+  // Give overdue work real dates. Count reviews already on each day,
+  // including the ones pulled forward by an approaching exam.
+  function spreadOverdue(all){
+    const original=HazzardStorage.storedValue(KEY);
+    const ids=overdueSet(all);
+    if(!ids.length)return null;
+    const today=day(),v=seeded(read(),all),moving=new Set(ids);
+    const available=HazzardMCQ.servable(),loads=new Map(),before={};
+    const answers=HazzardMCQ.readStore().answers;
+    for(const q of all){
+      if(moving.has(q.id)||!available(q)||!HazzardMCQ.dailyEligible(q))continue;
+      const r=withGradeTime(v.items[q.id],answers[q.id],q);
+      if(!r)continue;
+      const row=scheduled(r);
+      if(!row.active)continue;
+      const date=row.spread?row.due:effectiveDue(row.due,row.at,today,row.gradedAt);
+      loads.set(date,(loads.get(date)||0)+1);
+    }
+    const wrong=new Set(HazzardMCQ.pick('menu',{rows:all.filter(q=>moving.has(q.id)),lastWrong:true}).map(q=>q.id));
+    ids.sort((a,b)=>Number(wrong.has(b))-Number(wrong.has(a)));
+    const at=Math.max(Date.now(),...ids.map(id=>changed(v.items[id])+1));
+    let when=today,added=0;
+    for(const id of ids){
+      if(when===today||added>=5||(loads.get(when)||0)>=10){
+        do{when=plus(when,1);}while((loads.get(when)||0)>=10);
+        added=0;
+      }
+      before[id]=v.items[id];
+      const r=withGradeTime(before[id],answers[id]);
+      v.items[id]={...scheduled(r),due:when,at,spread:true};
+      loads.set(when,(loads.get(when)||0)+1);added++;
+    }
+    const until=when.slice(8)+'/'+when.slice(5,7);
+    if(!confirm('Spread out '+ids.length+' overdue '+(ids.length===1?'review':'reviews')+'? They will come back a few a day through '+until+'.'))return null;
+    if(day()!==today||HazzardStorage.storedValue(KEY)!==original)throw Error(HazzardHealth.trouble.changedReviews);
+    write(v);
+    return {ids,at,before,spread:true,until};
+  }
+  // Undo only untouched rows. A later grade or edit in another tab wins.
   function restore(undo){
     if(!undo)return 0;
     const v=read();let n=0;
-    for(const id of undo.ids)if(v.items[id]?.removed===undo.at){v.items[id]=undo.before[id];n++;}
+    for(const id of undo.ids){
+      const row=v.items[id];
+      if(undo.spread?row?.spread&&row.at===undo.at:row?.removed===undo.at){
+        v.items[id]=undo.before[id];n++;
+      }
+    }
     if(n)write(v);
     return n;
   }
@@ -283,7 +375,7 @@ window.HazzardReview = (() => {
     const rawPos=allDone?ids.length:saved.position;
     const position=Number.isInteger(rawPos)?Math.max(0,Math.min(rawPos,ids.length)):0;
     const completedNonDue=Object.keys(answers).filter(id=>answers[id]?.checked&&!remaining.has(id)).length;
-    return {day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,...(saved.extra===true?{extra:true}:{})};
+    return {day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,returned:saved.returned,...(saved.extra===true?{extra:true}:{})};
   }
   function rememberToday(batch){
     const {day:batchDay,ids:rawIds,position:rawPos,answers:rawAnswers}=batch;
@@ -298,7 +390,8 @@ window.HazzardReview = (() => {
       for(const [qid,ans] of Object.entries(incomingAns)){
         if(!mergedAns[qid]||(ans?.at??0)>=(mergedAns[qid]?.at??0))mergedAns[qid]=ans;
       }
-      const persisted={day:batchDay,ids,position,answers:mergedAns,...extra};
+      const returned=Object.fromEntries(Object.entries(batch.returned||{}).filter(([id])=>ids.includes(id)));
+      const persisted={day:batchDay,ids,position,answers:mergedAns,returned,...extra};
       if(!v.batch||JSON.stringify(v.batch)!==JSON.stringify(persisted)){
         v.batch=persisted;
         v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
@@ -318,10 +411,10 @@ window.HazzardReview = (() => {
       if(!live.has(id))continue;
       const s=scheduled(r);
       if(!s.active||typeof s.due!=='string')continue;
-      const eff=effectiveDue(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt);
+      const eff=s.spread?s.due:effectiveDue(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt);
       if(eff>today&&(!earliest||eff<earliest))earliest=eff;
     }
     return earliest;
   }
-  return {KEY,STEPS,dateOK,advance,day,date,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,scheduledNow,resolved,dateOK,advance,day,date,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,spreadOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

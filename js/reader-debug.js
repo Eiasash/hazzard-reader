@@ -359,7 +359,7 @@
     ['.answer-sources>summary','answer sources'],['[data-image]','question picture'],
     ['.mcq-question a:not(.set-complete *)[href*="chapter="]','chapter from answer'],['.mcq-question a:not(.set-complete *)[target=_blank]','outside reference'],
     ['.mcq-question a:not(.set-complete *)','answer link'],['#homeQuick','Quick 4'],['[data-review-link]','today'],['.today-overdue a','overdue reviews'],
-    ['[data-overdue-clear]','clear overdue'],['[data-overdue-undo]','undo clear overdue'],
+    ['[data-overdue-spread]','spread overdue'],['[data-overdue-undo]','undo spread overdue'],
     ['[data-revision=review]','remove from reviews'],['[data-revision=undo]','undo review removal'],
     ...byControl('mcq',{'try-again':'try again','next-unanswered':'next unanswered','today-reset':'start today again',
       'today-reset-confirm':'confirm restart','today-reset-cancel':'cancel restart','clear-filters':'clear filters',

@@ -1385,9 +1385,17 @@ function updateFind(index=0){
       .catch(()=>{const counter=$('#findCount');counter.hidden=false;counter.textContent=HazzardHealth.trouble.find;});
   }
   findLayout='';
-  function collect(word){
+  const blocks=typed?searchBlocks(copy):[];
+  // The copy behind a study table, the notes behind How to read and the column names of a table shown as cards are not on the page.
+  // Their words count only when the page itself has none.
+  const behind=block=>{
+    const box=block.closest('[hidden]');
+    return box?!box.matches('.study-answer'):!!block.closest('thead')&&!block.getClientRects().length;
+  };
+  function collect(word,hidden=false){
     const q=HazzardSearchTerms.fold(word);
-    if(q)for(const block of searchBlocks(copy)){
+    if(q)for(const block of blocks){
+      if(behind(block)!==hidden)continue;
       const map=blockTextMap(block),lower=HazzardSearchTerms.fold(map.text);let at=0;
       while((at=wordStart(lower,q,at))!==-1){
         const original=HazzardSearchTerms.originalRange(map.text,lower,at,q.length);
@@ -1399,6 +1407,7 @@ function updateFind(index=0){
   }
   if(typed){
     collect(typed);
+    if(!findMatches.length)collect(typed,true);
     if(!findMatches.length){
       findLayout=HazzardSearchTerms.otherLayout(typed);
       if(findLayout)collect(findLayout);
@@ -2104,7 +2113,7 @@ function paintTodayProgress(daily){
     const text=left>0?label+' · Stop anytime':label;
     if(count.textContent!==text)count.textContent=text;
     link.classList.toggle('nothing-due',done);
-    // Under the Practice Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
+    // Under the Practice Today card: "Overdue reviews · N" with Spread them out, gone when nothing is overdue.
     const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
     if(line&&line.dataset.todayOverdue!==String(daily?.overdue||0))line.remove();
     if(overdue&&!link.nextElementSibling?.matches('[data-today-overdue]'))link.insertAdjacentHTML('afterend',overdue);
