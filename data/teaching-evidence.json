@@ -105718,41 +105718,11 @@
       "sha256": "9751bd5e273b0f845758c2b0ab32bf0cae621d27b09a3d62c76d60938704005d",
       "source": "Hazzard 8e"
     },
-    "study/104s/row/437cfa541950615d1fcc@50a7806bbb87363d3ba5e57126022081de1975ebd02f4f2ba60f64074d84f7b9": {
-      "firstSix": "vancomycin 3rd gen ceph and clinda",
-      "locator": "p. 1673",
-      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7",
-      "source": "Hazzard 8e"
-    },
-    "study/104s/row/437cfa541950615d1fcc@8e07d3f69881024b3186e74bde02267d574a2eaee7cf6771bb1b3c17512bcb30": {
-      "firstSix": "vancomycin 3rd gen ceph and clinda",
-      "locator": "p. 1673",
-      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7",
-      "source": "Hazzard 8e"
-    },
-    "study/104s/row/532f9aa97d0d9621b894@532f9aa97d0d9621b89420b9ed7e94eb0f30cd71a1256d8f528f3f875a44ecbf": {
-      "source": "Harrison 22e",
-      "locator": "p. 1048",
-      "firstSix": "Consequently the American Heart Association now",
-      "sha256": "34e59521bf6bb3a790cb58e6c9dde68cd4f0a7d85aa6c9521a827f4ac78aefe1"
-    },
     "study/104s/row/5a4d12995c5c6ab5d4a1@5a4d12995c5c6ab5d4a199e4e1f37e3d7b3eb671914d5f84c1773d51c3bee164": {
       "source": "Hazzard 8e",
       "locator": "p. 1673",
       "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
       "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
-    },
-    "study/104s/row/84c105b05e877d26e1af@8e3f9fa5497a3a144a2483817d5d9d3d9601fb3a0025a99568334b9a4c3fcc04": {
-      "firstSix": "About half of all S aureus",
-      "locator": "p. 1672",
-      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e",
-      "source": "Hazzard 8e"
-    },
-    "study/104s/row/84c105b05e877d26e1af@ba88691a0254064c483e7ed61be981437d31d88c25e5ff52a2b0ee94bc800f95": {
-      "firstSix": "About half of all S aureus",
-      "locator": "p. 1672",
-      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e",
-      "source": "Hazzard 8e"
     },
     "study/104s/row/925681720d7a0a5a9b2c@ea5a45784a39b331e886737e18d876b0ea4262309ca734ce92b52081167e74a9": {
       "firstSix": "Common bacterial causes of IE in",
@@ -105766,42 +105736,6 @@
       "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
       "source": "Hazzard 8e"
     },
-    "study/104s/row/aa91250c30e476b87eb5@aa91250c30e476b87eb5447fce85d20eb1fdb9a243b734d31eafd09feefe899a": {
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-      "locator": "section: Recommendations (Abridged)",
-      "firstSix": "In older patients with functional and/or",
-      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98"
-    },
-    "study/104s/row/eacd8bb536b5aa0cdf83@12bb5e6e87f83c5d8c2cb55ffef21aaa40f61649473d070a69bd1d34e4ea79f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
-      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
-    },
-    "study/104s/row/eacd8bb536b5aa0cdf83@2106a4a8bc4ddabd652fc8ac100ae66d415e5acee2ba39b3b82511d6b3e2f084": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "Short course of oral corticosteroids 5",
-      "sha256": "11b89fbffd60f91c215534ee2906a3d6520457753486740082ac21d26fff22f1"
-    },
-    "study/104s/sentence/00c9de2b124a30d27516@00c9de2b124a30d27516e4e148f6470d7fba36ee806cc811864fc84c3a430bf2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1019",
-      "firstSix": "The authors preferred antibiotic regimen for",
-      "sha256": "6a7b8c7bc43108a7720783b6e680390c2579c7a2ebd3a003a1d7bead4a17539d"
-    },
-    "study/104s/sentence/0742ef90059419623b38@0742ef90059419623b38955af0068309ac5550c2d2c0ead28a6e1ee1bec43656": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
-    },
-    "study/104s/sentence/1180c664f059fc3cb7dd@1180c664f059fc3cb7dd1c5e1618a94830a73606e9dd2d1ffa6648694de932e7": {
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
-    },
     "study/104s/sentence/17466057f32c1ca21482@17466057f32c1ca2148207c1212cc7c57192ab97d6abb4bee5b694d5da216efb": {
       "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
       "locator": "PDF p. 18",
@@ -105814,23 +105748,11 @@
       "firstSix": "Fever 38.3 C 101 F on",
       "sha256": "75c5e17489bb44a7046cc557d367da92e282c3fe6036ce65af41ea074d924eb6"
     },
-    "study/104s/sentence/1d4199b9d8bda7b410ba@1d4199b9d8bda7b410bad3ef547cda574ca998e2ba77b5eb54678343e0ad20fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1676",
-      "firstSix": "Primary treatment consists of fluid and",
-      "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69"
-    },
     "study/104s/sentence/28e08efb140d787f253e@28e08efb140d787f253ebfe1208c35c1e8c6ffe9122ab18f2bf9356cc3fe0ac7": {
       "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
       "locator": "PDF p. 15",
       "firstSix": "Wherever possible blood cultures should be",
       "sha256": "5a823041659ed3eda53aac55a54ddc56f909409784ac3033095b110c66c328c0"
-    },
-    "study/104s/sentence/2e41c63ef62d0bb46895@2e41c63ef62d0bb46895fd5f44fd2ed1a0077f436d9f04fa5d7bcf92109a8f3e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1015",
-      "firstSix": "Booster doses of yellow fever vaccine",
-      "sha256": "0af51b8e0f24bdb1cb703fca84b924e236207e26c5f57d14e586ffab2d07360f"
     },
     "study/104s/sentence/2f14fed51837bc86a59c@2f14fed51837bc86a59cc5e962336509282c2c12c7def3ea0c660c58f9e62a95": {
       "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
@@ -105838,71 +105760,11 @@
       "firstSix": "Fidaxomicin 200 mg twice daily oral",
       "sha256": "4a52ca69f3d065b2349b1f52801c6f813d9ece6960b55b053b54daca4ba3ff99"
     },
-    "study/104s/sentence/30f14f2112be51957a05@30f14f2112be51957a05527e803f47b8f870babef2830b0b4ff1bca3491e746c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "While recommended for prosthetic heart valves",
-      "sha256": "928d468a89ee0445ee172a614e049ab271e01123f3d0275b7876dcfda03863d8"
-    },
     "study/104s/sentence/3fbb43c39a261944f9e9@3fbb43c39a261944f9e96e84716129fd481a784c5a99e450a4f690792cc2cd3f": {
       "source": "Harrison 22e",
       "locator": "p. 150",
       "firstSix": "150 z v SƏSLISI JO UOTJLJUASaIg",
       "sha256": "a590ebba3baa7fa5a87c4697d275484486ad14eac5b9ea591ccf5bf95528b835"
-    },
-    "study/104s/sentence/57ee30b68798a60dfdb3@57ee30b68798a60dfdb340e9615555fb8f69a51ddd112b6c825c75f869687355": {
-      "source": "Harrison 22e",
-      "locator": "p. 1045",
-      "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
-      "sha256": "3d177b8b5c94a9d24103e9b8e52ab32a236fe69fe97dbb1e0847c6937ab0e46a"
-    },
-    "study/104s/sentence/6cdd8d7b0b894a5ba91f@6cdd8d7b0b894a5ba91ffa478ec7cd4facc4d7f0836ba76529910e9d6fa452ff": {
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Recommendation 1 For adult outpatients with",
-      "sha256": "8ad8e002633ed77d5daf9d35e09f1972e7bf3b3a7944f3fc0b00b4db03af48e4"
-    },
-    "study/104s/sentence/80dee8d0629a2991240d@80dee8d0629a2991240d4995ea5670b84c988aeaaa3c714ec3379140b3ff9e11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "FMT using donated stool or oral",
-      "sha256": "225fddc890a7f444dcd636bc0c8e254dc4bfa8690e53a081ed35fee660692b1e"
-    },
-    "study/104s/sentence/82758c94578c6a89902d@82758c94578c6a89902d3ea12069b206eb06287af22427dc9ff00cee6633b14d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
-    },
-    "study/104s/sentence/8678879a9109984af90b@8678879a9109984af90b010ae034b347db132277f01071f6b509042886eaed22": {
-      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "For adults with possible sepsis without",
-      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
-    },
-    "study/104s/sentence/87565aa13e89539c9e3b@87565aa13e89539c9e3b8124cbf20fa3bb9996f896a8d5883abc744fb1c92bec": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Reduce dosage if CrCl is 15",
-      "sha256": "e9635d4d36856a8761f0d911e40fee36257f9ad5dba0f7e608609afc7a07d22b"
-    },
-    "study/104s/sentence/9ce11321b8606cde6856@9ce11321b8606cde6856844ed1ec97a976cd2b47a61295c455ef7c11bed058a7": {
-      "firstSix": "Vancomycin prophylaxis is also be effective",
-      "locator": "p. 1675",
-      "sha256": "0ceaff72d2bb3dd777fb98ea583f66d727d65d15d07d05aa7a1cd2e02ebde9f7",
-      "source": "Hazzard 8e"
-    },
-    "study/104s/sentence/9f68fd7439a5bf5e523c@9f68fd7439a5bf5e523c281912b67be0ba8e23c28f5a3652642bce24cc217dbc": {
-      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "For adults with probable or definite",
-      "sha256": "cb1e64dd3e9bd74bcd3d143169e2538f228adde141b53938f13798eba96c9aa5"
-    },
-    "study/104s/sentence/ac6e9b6b81c345840d76@ac6e9b6b81c345840d766ce4fa59835ed0bce23c1fdb53ed2b98d99461a710fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1676",
-      "firstSix": "This is particularly important in older",
-      "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
     },
     "study/104s/sentence/b1390624b4571087d568@b1390624b4571087d568bbafa82f1b347366941b6812dc29b80cd6e7b30b8e6d": {
       "source": "Hazzard 8e",
@@ -105910,41 +105772,11 @@
       "firstSix": "Laboratory blood tests of serum proteins",
       "sha256": "901a23e944f538f4c79de43388cd554b9fe26370ced7097e2fab3f583e040560"
     },
-    "study/104s/sentence/b2c8d28cd846d0f78a27@b2c8d28cd846d0f78a2795988596a1eab843f3ad4dba91b5161d808940e1237a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1673",
-      "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
-      "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
-    },
-    "study/104s/sentence/b883d577370fa4492540@b883d577370fa4492540eccea80e6b86a20f9116ace8c993072cd7262c887bdd": {
-      "source": "guidelines/ATS-2025-CAP-guideline-summary-for-clinicians-AnnalsATS-aaoag068.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Recommendation 1 For adult inpatients with",
-      "sha256": "761d7a43bdc3212248f059bea381ff75ddcde619e9650f6b8e22632048607e8b"
-    },
-    "study/104s/sentence/badb21a37e181b8fb2f7@badb21a37e181b8fb2f7ea476095a0fa2492b4111fc546798dd175c36c59e7af": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
-    },
     "study/104s/sentence/badb782e662665936173@badb782e662665936173b1b635211eec84a744632ae3483137b6356a7561ff5a": {
       "source": "Hazzard 8e",
       "locator": "p. 1675",
       "firstSix": "Fever of Unknown Origin FUO is",
       "sha256": "f2b0d7ff5b996e0ededab9108b68becb10a07eea64f660f4a6864b706f4d7d9c"
-    },
-    "study/104s/sentence/be5dae8a45f310427a13@be5dae8a45f310427a135acfe6373a198486d77fb3bde17230a91a5556be7b78": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
-    },
-    "study/104s/sentence/c305f00700109be2314d@c305f00700109be2314dadfe2733824518469533b7098b5d04de03ad763a94a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
     },
     "study/104s/sentence/c8b1fe1b9a816e7791d2@c8b1fe1b9a816e7791d2570624f4e7f770fa38fe00917696f9d494f18456a541": {
       "source": "guidelines/MoH-2026-08-RSV-vaccines-guide-380-Hebrew.pdf",
@@ -105952,41 +105784,11 @@
       "firstSix": "6.2 בני60 ומעלה ניתן לחסן בני60",
       "sha256": "ce6167866add5d02302faeac205c8377f3e9bfe9e1550c7aef3205829d05b12d"
     },
-    "study/104s/sentence/cc9e5e55ef3a3b73cfe2@778b24833dd014782969a6331f0669b80efe87def022dcbc38088e602e07e1f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1676",
-      "firstSix": "This is particularly important in older",
-      "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
-    },
-    "study/104s/sentence/d056b4bfde3ddf40039c@d056b4bfde3ddf40039c00d9b8b538b7db25ed55987d00b870c24dbe9283b24d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1048",
-      "firstSix": "Although prophylaxis is not advised for",
-      "sha256": "506097c566f7fd948d90841d98d21e6991751f456886303c82a06718c957faf9"
-    },
     "study/104s/sentence/d13832cd87d6bee89b66@d13832cd87d6bee89b6661b9fda3ca5e345f7951a50af5237d3558b582a9bef6": {
       "source": "Hazzard 8e",
       "locator": "p. 1672",
       "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
       "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f"
-    },
-    "study/104s/sentence/d93d7122f8efb64e8c42@d93d7122f8efb64e8c425c1a1c023096970bfd3ae2fab59ad7a3537557e65fd7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "Antimicrobial prophylaxis to reduce the risk",
-      "sha256": "a38287fc1c9da3a7ec1107f53ff8dfc6d31776b866c28180f46c75f2ed673b27"
-    },
-    "study/104s/sentence/dce2af4a4b17da8f5d69@dce2af4a4b17da8f5d69abbedd2ac5af5475ab6af11fe668e74dd1c621b61f74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1673",
-      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
-      "sha256": "f1624cab139f3d630b5578d68bbbdc1eafcd6246da5bdc629f2fec9ffc7c015f"
-    },
-    "study/104s/sentence/fae0b620ad1cc6764486@fae0b620ad1cc6764486ab83402d0dfb4be8420df040f38783a8ae3152c0de44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1705",
-      "firstSix": "aSingle oral temperature 37.8 C or",
-      "sha256": "f41649d4213c3967ca82e4acac1a615184b6ebc64e9b845edb0a12c374ec5971"
     },
     "study/105s/row/27c82b651f5c25dec051@848e87b887227726da8042fbcd3db5a9ec5487805d22ed9722da718e6c241051": {
       "firstSix": "TABLE 105-7 PROGNOSTIC SCALES ATS/IDSA MAJOR",
@@ -139063,12 +138865,6 @@
       "firstSix": "Almost universally cultures should NOT be",
       "sha256": "689348639c5b1d158d040c1fe6128ce5460102f51df6e95804c724dd88df7dc5"
     },
-    "study/104s/sentence/2acac8c6b0a8edbd3da5@2acac8c6b0a8edbd3da5b102cb52b9d15918160be3d09d8a7141e985596ed4bb": {
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-      "locator": "section: Recommendations (Abridged)",
-      "firstSix": "In older patients with functional and/or",
-      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98"
-    },
     "study/104s/sentence/3c801561ffbd91fc1c66@3c801561ffbd91fc1c669d856366243de26283d446c467f6ee1163d1aae43db2": {
       "source": "Hazzard 8e",
       "locator": "p. 1671",
@@ -139099,12 +138895,6 @@
       "firstSix": "CDI recurrence is sig nificantly lower",
       "sha256": "a9a76231e3a2733406fb9294eadee4a739e86f5e05b34bc69b8b95b2318107e9"
     },
-    "study/104s/sentence/33eea83521331356ace1@33eea83521331356ace1b2c4201543fe14b8808050b2eb1143782910f3deac90": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1675",
-      "firstSix": "However refractory relapse may require fecal",
-      "sha256": "0c185a20ce6b7e88e2e86c8c6ed9e699ea2a8933391b77392906124045fe1fff"
-    },
     "study/104s/sentence/bb7fdfebe23f87f4fb82@bb7fdfebe23f87f4fb8284720a2d650e70ca890b77e9b56d8e0ccb076c63586d": {
       "source": "Hazzard 8e",
       "locator": "p. 1675",
@@ -139122,12 +138912,6 @@
       "locator": "p. 1676",
       "firstSix": "In both 18F-FDG-PET/CT and temporal artery",
       "sha256": "1c05038dc6b35c60026e183c120048b446e44eb3fbe75c482eda53f5875af7f3"
-    },
-    "study/104s/sentence/deede2dc135597c5a73a@deede2dc135597c5a73a49680c3d5f3c096cb0ac9c953bb8a6d8c99643fd9bb0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1676",
-      "firstSix": "Primary treatment consists of fluid and",
-      "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69"
     },
     "study/104s/row/c71e6ad987d353da1b68@95e16cd8ba62606e527380fed209f243fcaada8abec9da4ad43365fe69b3e332": {
       "source": "Hazzard 8e",
@@ -253844,12 +253628,6 @@
       "firstSix": "חסר ויטמיןB12 גורם לירידה בתגובה לחיסון",
       "sha256": "806d07d4df7f52c4eb2146b1cb34cea6b66670287f798f8aa465dc2198a10dc4"
     },
-    "study/104s/sentence/535478ee3a78c5267808@535478ee3a78c5267808799914407789cae4cdc04acd50d3b3f34de0ad1325ef": {
-      "source": "Harrison 22e",
-      "locator": "p. 1045",
-      "firstSix": "Empirical therapy for late PVE valve",
-      "sha256": "8adf7a5a2ef8e9f7e98fdf82de8cf596946bbed6294eaa01f9aad40dcfb39300"
-    },
     "study/104s/sentence/8e06dd2183c0e723f4e8@8e06dd2183c0e723f4e89a3dacbabc0d8863f2cac07369ee2072824d8b69384a": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 27",
@@ -254090,12 +253868,6 @@
       "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
       "sha256": "3d177b8b5c94a9d24103e9b8e52ab32a236fe69fe97dbb1e0847c6937ab0e46a"
     },
-    "study/104s/row/df64fe10280262c502c0@8c01e4d16aaa035bdb7c75fa4c889fe4f596994eabc56bfad63c685f00a86ba8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
-    },
     "study/104s/row/c8cbd762fefb04598e30@804e8bf7c93793ac9fed46313f23c50b6aae7b991d4b52fd066bf424a313e734": {
       "source": "Hazzard 8e",
       "locator": "p. 1675",
@@ -254114,12 +253886,6 @@
       "firstSix": "Isoniazid causes hepatotoxicity in up to",
       "sha256": "271d3556aede8acd122ace7cb5416edef01c8d27fe0859d673e6dddbfdca1662"
     },
-    "study/104s/row/df64fe10280262c502c0@5eb42b0e9338e827080fea6ddde82a95c26ca2f1f488f5c71adae5e4519dc763": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
-    },
     "study/104s/sentence/6b982a1ee9d1d73edebb@6b982a1ee9d1d73edebb481cf248872aafbd7c24ecca149cc662836897009480": {
       "source": "Hazzard 8e",
       "locator": "p. 1668",
@@ -254131,12 +253897,6 @@
       "locator": "p. 1675",
       "firstSix": "Malignancy 19 Lymphoma/other hematologic 10 Solid",
       "sha256": "80819a5a512c3f4a57b56cc00c3a86ee8ab7e7ce1851b45a910c008b4f1ccb4a"
-    },
-    "study/104s/row/df64fe10280262c502c0@790523eee16ba7781d9b83bbe0b684863b3cc788d1eafea8a9df191b98e9fd5a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
     "study/104s/row/c8cbd762fefb04598e30@6690029c084821cafa5241d0f8c2760fc010822a83930d3b5ded428c8d9d5298": {
       "source": "Hazzard 8e",
@@ -254156,12 +253916,6 @@
       "firstSix": "Fidaxomicin 200 mg twice daily oral",
       "sha256": "4a52ca69f3d065b2349b1f52801c6f813d9ece6960b55b053b54daca4ba3ff99"
     },
-    "study/104s/row/2aa469c8ade39f03a31c@5d302eed72014ca59938dc8f19b99cbbb8634b88ccd9b933798b3084c7538146": {
-      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
-    },
     "study/104s/sentence/72d6ca089bc5426dda22@72d6ca089bc5426dda223df4073f3c81d2fa0032fc48e4b630a57a8e2ec7c52c": {
       "source": "basic/2023/questions.pdf",
       "locator": "PDF p. 36",
@@ -254173,12 +253927,6 @@
       "locator": "PDF p. 19",
       "firstSix": "For adults with possible sepsis without",
       "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
-    },
-    "study/104s/row/2aa469c8ade39f03a31c@d69333c58e7591fc5a91bee04b3f145b88a19292eedcd77a5fd2fa2665bb5136": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
-      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
     },
     "study/104s/sentence/018d61f7fa8f2cab7079@018d61f7fa8f2cab70794eccfb8099e9bd997e08b56332d89d0eb711364d0350": {
       "source": "Hazzard 8e",
@@ -254233,12 +253981,6 @@
       "locator": "p. 1693",
       "firstSix": "However the IGRA test is still",
       "sha256": "b9c312ef1f692909d4231effcc8e455e19acd410e886f3695bda7da20c5f2d22"
-    },
-    "study/104s/sentence/1283555ba05d3338c26c@1283555ba05d3338c26cd4530160e6a4b269cbdb122a66995492b82bac010bf9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1605",
-      "firstSix": "Treatment The risk of acute visual",
-      "sha256": "8272f8db6567ed43614f220542a95dbd7d9b9e444ba84bd41fdd88322edb6da9"
     },
     "study/104s/row/09e43357e891784646b5@b28081f4185211a6006281f8894f5287bccb532e9eeb0df9b6cc05c51c896726": {
       "source": "Hazzard 8e",
@@ -373618,12 +373360,6 @@
       "firstSix": "Gram stain is positive in about",
       "sha256": "09602547ab9d3ecf712c01ad1fdb3abfa211b48f8d1f8655a1a61c1181bf33ae"
     },
-    "study/104s/sentence/5f9504ceb6fee7eb7020@5f9504ceb6fee7eb7020824d71d26dd4f5bc8df6f45c8e3e63fb51d81f47ea9b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1051",
-      "firstSix": "FOLLICULITIS Table 134-1 Hair follicles serve",
-      "sha256": "26a9351d93a920ea2d19858a5ea712f4130c14c4154d78975f2144b2f55589f0"
-    },
     "study/84s/sentence/c72b697ed816259e42b6@c72b697ed816259e42b60ddce136e056d350cb089e4a829d7daf2b6ded303386": {
       "source": "Harrison 22e",
       "locator": "p. 2557",
@@ -374440,47 +374176,17 @@
       "firstSix": "Vibrotactile positional therapy devices that emit",
       "sha256": "fd3e7e8c93f1e949979dcc5fa8e7f4570b14e6a22a54ed8a9473ed1448217212"
     },
-    "study/104s/sentence/c3fd0af7f9a913725369@c3fd0af7f9a9137253697a457820bc42e6ceb6186076b8725dd41eee12aeeb71": {
-      "source": "Harrison 22e",
-      "locator": "p. 1057",
-      "firstSix": "In patients without evidence of endocarditis",
-      "sha256": "3b3baf1ffd6a0c9ab3f4d05ae445d8b95f3f25f960b112c74194b0ad8a9355fe"
-    },
     "study/104s/sentence/ed2a906872d308a00671@ed2a906872d308a00671985ee98e67ab0a5f60138f824b89e5c8cd620bffd603": {
       "source": "Harrison 22e",
       "locator": "p. 1057",
       "firstSix": "Arthroscopic drainage and lavage may be",
       "sha256": "d6074b5d787afa444a11d1b63fafab8f0b708ca1d9884a2a420b1297c01b5aff"
     },
-    "study/104s/sentence/72ef27eaacdab19ed8b3@72ef27eaacdab19ed8b35d7a898170018fe25d07ec121a0a0b65c083879fe937": {
-      "source": "Harrison 22e",
-      "locator": "p. 1053",
-      "firstSix": "Affected patients present with only severe",
-      "sha256": "f6872e9e8bd8464f9d086d76ec0ce2ae966ae3876087362a41c6817a28d2daff"
-    },
-    "study/104s/sentence/e97cde08bc54c306cc11@e97cde08bc54c306cc11bf0db7d40e2cc8dbb33bca2a81a23a8a887861aed2a0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1053",
-      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
-      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
-    },
-    "study/104s/sentence/1a1dc6277ecfba020b9a@1a1dc6277ecfba020b9a004efef35d326dc78e618f70204a1bc443ed1b4f8e69": {
-      "source": "Harrison 22e",
-      "locator": "p. 1052",
-      "firstSix": "The gram-positive aerobic rod Erysipelothrix rhusiopathiae",
-      "sha256": "d3eabd7b0445f29ca626ca63cb0ad6854a41b199d062452a4b6e951f2ed59db8"
-    },
     "study/104s/sentence/dd5a8280f380fc15bffa@dd5a8280f380fc15bffaf97538ff153299c50d08beef0afcb3260260ea9744b0": {
       "source": "Harrison 22e",
       "locator": "p. 1059",
       "firstSix": "Stained specimens and cultures of synovial",
       "sha256": "0035db9536c0077c4352712106db01c6ffa16f1e901598d6192bdc1de0b4a517"
-    },
-    "study/104s/sentence/f5eca51350c9e5c0faee@f5eca51350c9e5c0faeeab6bf45eb3b102b91751bcc511bf63eaca6e28f921e1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1052",
-      "firstSix": "Treatment with peni cillin is effective",
-      "sha256": "8a1781e48fdbc01ddd25bd9217a3ce44c09b56e511e8eeb2ac5aa43244072ffb"
     },
     "study/104s/sentence/55d1b5f617a27d1f38bc@55d1b5f617a27d1f38bc924d268a58f4e01d886cd289fce686494af7827f613c": {
       "source": "Harrison 22e",
@@ -374494,24 +374200,6 @@
       "firstSix": "If the patient does not have",
       "sha256": "d2583a6229f201717d18a7e62f5e800235455f80791ec78f54e34350d03f8b42"
     },
-    "study/104s/sentence/4fa3eb48c754615918ad@4fa3eb48c754615918ad7523474c914f262a64ee19ad9fc51f4b90371b528e27": {
-      "source": "Harrison 22e",
-      "locator": "p. 1052",
-      "firstSix": "Flaccid bullae may develop during the",
-      "sha256": "ba379b709e95db16e11a83112e5750b82cde0a3e44219b3db3a6729bd2530c67"
-    },
-    "study/104s/sentence/e4da10db825c8f099f14@e4da10db825c8f099f14fdc6f41fd5d2d127a1b9f221bfaab16a49a786ed9e1d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1056",
-      "firstSix": "Fever in the range of 38.3-38.9",
-      "sha256": "be3a630b168186e2dd0a8cc9dd6677eca36301e44a72a89bbd961057909229cd"
-    },
-    "study/104s/sentence/baf9f1d06237524ee3ee@baf9f1d06237524ee3ee708f1d16d58e1b7c5dec7c9829a52b9cd45f8238a8a2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1057",
-      "firstSix": "Needle aspiration of read ily accessible",
-      "sha256": "aaf9040c806a61ebd26ef45dd647c1c1005d8279dea0e72f57c04af8a2e6dcc0"
-    },
     "study/104s/sentence/dc23d699d2652b40ecab@983652a34bdb2614b157cbe3bb15a4737dd6127e801681a0f2c64cc3282b8eb1": {
       "source": "Harrison 22e",
       "locator": "p. 1055",
@@ -374524,53 +374212,11 @@
       "firstSix": "Infections due to staphylococci are treated",
       "sha256": "79084242746607bd98c91e842ad02d9ac71570b92a3ff88367836d8c3495edc2"
     },
-    "study/104s/sentence/48bec82173605028945e@48bec82173605028945e83ae5c09e8107312d2b5e56e9a1aadb963c6a45c2448": {
-      "source": "Harrison 22e",
-      "locator": "p. 1175",
-      "firstSix": "Ertapenem is the only car bapenem",
-      "sha256": "0b30fa8edf5482ba40ca05b908dd721d81d65006fa3c6c1a84b01832e4aba481"
-    },
-    "study/104s/sentence/d9da2af548e63f71c004@d9da2af548e63f71c00440ce891d9d7e5d9b0d701cbd80b0b01ea15df9eae0ba": {
-      "source": "Harrison 22e",
-      "locator": "p. 1056",
-      "firstSix": "Poly articular infection is most common",
-      "sha256": "7c8b0fc21e0b6cdcac7379c9a6714fcb6e43034c4e224aa5ce7e2a428fdb5759"
-    },
-    "study/104s/sentence/e9fe61c00edd55952c5d@e9fe61c00edd55952c5d5e2d481837f898f90fc72c06475a430bb21052bbd8b5": {
-      "source": "Harrison 22e",
-      "locator": "p. 1055",
-      "firstSix": "Subacute or chronic monoarthritis or oligoarthritis",
-      "sha256": "a17994f5520310e2149a10b8c3872f75bf93c12edd7b716e7bcd958ee255eef2"
-    },
     "study/104s/sentence/8e67c22169f44c8527c1@8e67c22169f44c8527c1712eaab16f661004dfa8320ccb2692762403a3120210": {
       "source": "Harrison 22e",
       "locator": "p. 1057",
       "firstSix": "If initial Gram's stain shows gram-negative",
       "sha256": "99ce3d1ed6df3e2f198be890b569d2b43f04bd99ec52e5f10546b571627efa28"
-    },
-    "study/104s/sentence/62128d880904ff20ab58@62128d880904ff20ab58e8c02cfa30cdb1ae000f57c8011aa11656fa55348c84": {
-      "source": "Harrison 22e",
-      "locator": "p. 1053",
-      "firstSix": "In either setting toxicity is severe",
-      "sha256": "b1c55a197188cbc69c89ae98d714989c1690c0cd0713c02708856df9a25dbe64"
-    },
-    "study/104s/sentence/4aaf96c4978be73f973d@4aaf96c4978be73f973dcee843dab2b43fd514a4009196ce34b932991a28c4a9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1052",
-      "firstSix": "E rhusiopathiae remains susceptible to most",
-      "sha256": "4fec6141ea86b8a507ee3f708b5557865315aaa2267ea1e52d31794f3902b5e4"
-    },
-    "study/104s/sentence/41b3ef360aea96d3cd21@41b3ef360aea96d3cd210dce1c1cc4086123726069ee17efde7c8bac31a53568": {
-      "source": "Harrison 22e",
-      "locator": "p. 1053",
-      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
-      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
-    },
-    "study/104s/sentence/ce49af575780649e9b9f@ce49af575780649e9b9f86668cb12aac2d72b72c3fad33f47696d6d51cc285f0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1053",
-      "firstSix": "Prompt surgical exploration down to the",
-      "sha256": "e50b89a75daf4c12942a77c4dae52b37a2731da311b9a0f09f409dd8bdec0b09"
     },
     "study/91s/sentence/a0db9ac3ac1acf64d0df@a0db9ac3ac1acf64d0df767dd4d27b568ca1bdbeeb6307f3ad879297f1368eaa": {
       "source": "Harrison 22e",
@@ -464157,6 +463803,2894 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/104s/sentence/7e90feed2561d2c0cb27@7e90feed2561d2c0cb27bfdd7a8e4ed9aed02725b87b164f7d5196494705539e": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "Diagnostic or other urological procedures that",
+      "sha256": "b0aa8db3964bbe7ef4ac1985c91775c2312c3f82a242d765befafa24c12d27ed",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Screening for or treatment of ASB",
+          "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+        }
+      ]
+    },
+    "study/104s/sentence/0ba6100feda0f88b2958@0ba6100feda0f88b29585022f6085158f85625bc47f4f9a930807c24bc5ae428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Finally antibiotics can only reach tissues",
+      "sha256": "5057363485efec946b32b240ed53c0b78a56d4f563629b6822801c0d1e69bbed",
+      "also": [
+        {
+          "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "In people with diabetes peripheral artery",
+          "sha256": "8bcdd6e910616c889408a4a8b5dc42be55f83d12202e53228a9d4e72696f945c"
+        }
+      ]
+    },
+    "study/104s/sentence/fcc5c341c34428b2a49a@fcc5c341c34428b2a49a23ba20f03dd6750843c456a95d7170becdc02f99c972": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "However three recently approved vaccines high-dose",
+      "sha256": "ee82c2961ad88474da33c2a19d035a142bc28924cfc795953148cbe160edf6c3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "Specific strategies for novel vaccines are",
+          "sha256": "8585eae2075e5bd872824846697027ea385ac9496c73f63e120f56fc1304733a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "These strategies result in greater efficacy",
+          "sha256": "35f778f24ae4ac8e1157609b9ce3d138e598d19804aa9dc4b2cc4e6a8017ed3d"
+        }
+      ]
+    },
+    "study/104s/sentence/6a5257c350a5b754d545@6a5257c350a5b754d545fd9a7e28c361e91f2a33a640bff392458566ba37bb39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/sentence/8ed1617e681ea3c72834@8ed1617e681ea3c728348df10ae9f7c28c311683bc0f251cf174ea2cd3134a3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "Empirical therapy for late PVE valve",
+      "sha256": "8adf7a5a2ef8e9f7e98fdf82de8cf596946bbed6294eaa01f9aad40dcfb39300",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "Pending the availability of diagnostic data",
+          "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+          "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+        }
+      ]
+    },
+    "study/104s/sentence/070c5e2e84d4394b567e@070c5e2e84d4394b567e93ec827d13ea429832c30f813510cb0a9e47359057d1": {
+      "source": "basic/2024-09/questions.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "ברקע מחלת לב איסכמית אי ספיקת",
+      "sha256": "37bb47148a23f44a7daadee255afb0fe1fc0c49e92bc94199e0334a8ab9a6045",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1048",
+          "firstSix": "Although prophylaxis is not advised for",
+          "sha256": "506097c566f7fd948d90841d98d21e6991751f456886303c82a06718c957faf9"
+        }
+      ]
+    },
+    "study/104s/sentence/f2295521de992cfb1543@f2295521de992cfb154386a0dc7ac987b1628fa796be5022b56d7ee9f7c7438a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1019",
+      "firstSix": "Quinolones and rifaximin may be considered",
+      "sha256": "f7d4d12524e3b2cb0327f8a253e9a1f11054f207c2d805edaf274a6639a3a784"
+    },
+    "study/104s/sentence/7b65e8ebed51bd9fa3c9@7b65e8ebed51bd9fa3c9a36cc9ab4dd73bf58cfae1630156a25c3e2dcf1b3b22": {
+      "source": "Harrison 22e",
+      "locator": "p. 1015",
+      "firstSix": "YEL-AVD is similar to yellow fever",
+      "sha256": "b4e247231574f7b85f521c97482c48647a0a8c67f29e389206be2eb76a9e4e72",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1015",
+          "firstSix": "Rare severe adverse events include anaphylaxis",
+          "sha256": "3a07a905dbac79ed132acbb62206e31469197f987c402ca2cd04b10aa6b18718"
+        }
+      ]
+    },
+    "study/104s/sentence/8780254fdb9b474446bd@8780254fdb9b474446bd292a22418de61f4c641c20246698a5eb458fe049832a": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מומלץ לחסן גם את מי שחוסן",
+      "sha256": "de2977996d56b066c7a7990b8b506b18c6c8342a5789efe1525c170a7bc7da3b",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "אם יש ספק בעניין חיסון קודם",
+          "sha256": "6ff8f756587cbdafa382838ddb348ce1557a17830db3b71441bc12e63e6209a3"
+        }
+      ]
+    },
+    "study/104s/sentence/33d174353ca8b37b2c86@33d174353ca8b37b2c86be4b768ca6e56985029d2bf8618cfc0a50712448f55c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Slowed gastric motility decreased absorption increased",
+      "sha256": "54d3ffe5c0131da1a1bcbbfc921b5c2f32b1675e8c6b50ebc5d1398d1f0b4aca"
+    },
+    "study/104s/sentence/b92f356e9f08820f9427@b92f356e9f08820f94276dbcd23facbd6c831e4d135ed169d1aa5b51ff12a857": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/row/49005fd7408828c29c15@49005fd7408828c29c1594f6e0e7d65c5112811b656281c71673b753bac4f5ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+      "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+    },
+    "study/104s/sentence/7a16824f4e47e5977d45@7a16824f4e47e5977d4528241c96af8a64f2e9a6c4cc26db7b2ff99df50e2cc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Symptomatic CDI occurs in about 15",
+      "sha256": "e2fa3854ffc3d678bed99c29528e3a95381d41d402bc633cd718aa2e36109717"
+    },
+    "study/104s/sentence/4b4bcf8fdb76dcabb1b1@4b4bcf8fdb76dcabb1b182d452e27187947a5494ba8d15cee1fa5b962435491a": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "9 12 Approximately half of infected",
+      "sha256": "a83d781a70553e4a8eb47f601b63162ac380e2930e2b9f6d19a07703700313f2"
+    },
+    "study/104s/row/f52ba0605339b474939e@9d209b076528c45518cc32fc197fa33b4ea548482f85453efd88e69fd7a4b922": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/row/25b5ca8b5ada63024da3@df2e4bc224e6c3e3bf36e512625738407f7406d6bc6752bf88a64340533c383b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "study/104s/sentence/6a4a4216ec575f34d6e1@6a4a4216ec575f34d6e13dc47142531f18a379eb1b257ef7c7aa6de8df5162a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Tuberculosis Advanced age is a long-established",
+      "sha256": "cb86bca3a367f3a519fd11b4d1ca0e0867da039bf5eb9b6490448a318a001164",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Fever night sweats cough and hemoptysis",
+          "sha256": "0e78cedd457648f4462e99b799f39a0127a15f242f6d76d6d932e200c946d280"
+        }
+      ]
+    },
+    "study/104s/row/479f6fcbbac63b191f9f@8714455c66ebea348c265611c4aa801d2c627b1b0de651f145db707ca8d65684": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Such cases of traumatic gangrene are",
+      "sha256": "1771d586ce4575a5a9e105042a4585cb2bc2063677e26dd4ec3444836fdded20",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Gas gangrene usually follows severe penetrating",
+          "sha256": "131ac46db02d99c00d66ea9af6a548d52e4a99ad367462bc3473624681092344"
+        }
+      ]
+    },
+    "study/104s/sentence/18e1ef4ee4d63c64c277@18e1ef4ee4d63c64c277efbb157a9b41c177e69d415b00b1b936e4a2b8f61090": {
+      "source": "guidelines/FDA-label-cefepime-injection-Apotex-2023-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2 DOSAGE AND ADMINISTRATION For Pseudomonas",
+      "sha256": "f5bf5e64a692c8cd0fb198c3091ca03e18c130c10709bba079e68968ec937407",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1689",
+          "firstSix": "Cefepime IV 2 g/8 h 30",
+          "sha256": "4b8e954bf2ed008c4bf45b6a28aed63edbfde7d2e39f6f97bcbd7b52afa69af9"
+        }
+      ]
+    },
+    "study/104s/sentence/d3f9edd4d99b316121ba@d3f9edd4d99b316121bae08da74591874a1728818e2cc14548cf354cc110978a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "IE prophylaxis recommendations do not differ",
+      "sha256": "4828d4c10259d95b495d21a6ff33a1449652ef8525c431b01e82d5ed23e00858"
+    },
+    "study/104s/sentence/0ab3ee66513ddd7bd001@0ab3ee66513ddd7bd0014b6f194baae11bf82a3eedb08ad8d26e83423194a28e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Guideline-driven therapy for CDI does not",
+      "sha256": "fd441a39c01205e4fbb587335a561830c6114f8dc6ddfc5d593385294d323ce3",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "BEST PRACTICE ADVICE 3 Clinicians should",
+          "sha256": "c6140f17335ecec6cd76be0cf511e633d0daca459062cc9e6da960fd5b644a46"
+        }
+      ]
+    },
+    "study/104s/sentence/26fd2b6fba719540bd33@26fd2b6fba719540bd33393789596938591b097a4c190e14c5c73a735717ecac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Tuberculin skin test TST sensitivity to",
+      "sha256": "538c85f972c024a435f3bdf0d1f26b66f577cf06d083fd7c17e155721a3568f9"
+    },
+    "study/104s/row/45a5a91d3115eea155ca@84e23b81ad0003e6979c2f6682a0633af12691be63586b8c90308244af4c5afc": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "בירידה ברמת אלבומין מתחת ל 3",
+      "sha256": "c1d97a296682710fe523b3eef279884ff0b03f6f6cc2d2c7888e61b0ea87e916"
+    },
+    "study/104s/sentence/7ee517776aea3f2cebef@7ee517776aea3f2cebef4fa422ac04ce9383e6e4bcaf1cd38aa8e5c9d40d7f77": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "Needle aspiration of readily accessible joints",
+      "sha256": "f63e6e5d7b2ccbf0a65f4921501052ee7f4df683549672b40d6e902cb0b5360c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1057",
+          "firstSix": "Arthroscopic drainage and lavage may be",
+          "sha256": "d6074b5d787afa444a11d1b63fafab8f0b708ca1d9884a2a420b1297c01b5aff"
+        }
+      ]
+    },
+    "study/104s/sentence/7f9fd44857df2c8dd5a2@7f9fd44857df2c8dd5a2a3631d8b749da0dd4ff78e930b68ed607041cdd5f453": {
+      "source": "Harrison 22e",
+      "locator": "p. 1067",
+      "firstSix": "As a rule antimicrobial therapy without",
+      "sha256": "9cd93cbb8282c417a89944943c12553d2414ea8d2405a746bd7e59ec4c624670"
+    },
+    "study/104s/sentence/d6620ef836a6fef8ce7d@d6620ef836a6fef8ce7d83134697be97557b8debb686b2c6eeb8163191b209f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "In addition if the patient has",
+      "sha256": "ba1bd0566f72afd76d4410f6a74d8bef267f2d6458d46775cb53c1bcd33a0c67"
+    },
+    "study/104s/row/864be948987f32bff848@3b29729ce00391ca2b9378b48911fd70525242458f7d00fc37a0889fc9a37660": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/6daa76d3f2c9b440279b@6daa76d3f2c9b440279bb30645fb627775209aa332cf7033852017447674e73e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "In contrast to young adults autoimmune",
+      "sha256": "62db148032fddda9cb9c2594c0b5e93faf142744441075445c15d30323979440"
+    },
+    "study/104s/sentence/9ed813ce412a82a5de91@9ed813ce412a82a5de91c8ec6262becaffc137bdc9c588b470fd39e880b8d8de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "A false positive TST occurs with",
+      "sha256": "3d418ff2b703a2845da2083542b770daa6322e65e6a34b021aafb022dd11bbed"
+    },
+    "study/104s/row/92526a273387044e3cbd@d7e931ae5b44c1007f04a63d0c9db4271a0f0950426945d280f6eb8c296d55ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "Early catheter exchange improves outcome Acute",
+      "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10"
+    },
+    "study/104s/sentence/194fb3e8f61d14fed6b2@194fb3e8f61d14fed6b216c0b1a1f7570f86ec5bdecc7714521012f06e352b94": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Evidence Summary",
+      "firstSix": "The risk for infectious complications is",
+      "sha256": "3b988c54ac9c53ed498a2187b34f8f843ceecdb61f25c58c81a35869ba8b586a",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations",
+          "firstSix": "In patients who will undergo endoscopic",
+          "sha256": "75c45f6986568ce9f2071e19ebcaab6bd127cec779247cd1fce97aa8f688a1e8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1703",
+          "firstSix": "Screening for and treatment of ASB",
+          "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+        }
+      ]
+    },
+    "study/104s/row/f52ba0605339b474939e@7b43427c023f9f5d08673af9e4411ea76b8bed0667fec04eadaaf582818cdc50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/sentence/be512e5bfbe3ae3040ba@be512e5bfbe3ae3040bae81dea506bdc64fd5e86198661d043264f9b6e423600": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "This is particularly true when MDRO",
+      "sha256": "bc7608194fa9b0094ed24e4f0ef93371183a15f4ef43e8e5cb58ac9c80dae221",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1671",
+          "firstSix": "In addition gram-negative bacilli usually from",
+          "sha256": "7a5a4de59b0f74ece6b7b430f2c6a407cb574b141195dee2248942c6ae33e892"
+        }
+      ]
+    },
+    "study/104s/sentence/119937f65074e0fcd2b2@119937f65074e0fcd2b2c19ef2f5229d808f431b9002ad758beba7dcd0335358": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "BEST PRACTICE ADVICE 3 Clinicians should",
+      "sha256": "c6140f17335ecec6cd76be0cf511e633d0daca459062cc9e6da960fd5b644a46"
+    },
+    "study/104s/sentence/642e923123c7c769ac25@642e923123c7c769ac252dd1ebdaa3244b2c2b82f15fa0e57779f3928a11d77d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Transthoracic echocardiography TTE sensitivity is lower",
+      "sha256": "bb9e678ab4f4a9cc17f4610deeb97f1af8748c7d5d6daa5cdd6997745ad8ead8"
+    },
+    "study/104s/sentence/32d6b2998218b9aa4289@32d6b2998218b9aa428953745a8e7144765adb8c7922dfd41714d7afa064fdaa": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Prompt surgical consultation is recommended for",
+      "sha256": "15d65d056c6505d57b6c110279d517a7df720c8214bf33559446e27548f52578",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "However features that suggest involvement of",
+          "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119"
+        }
+      ]
+    },
+    "study/104s/sentence/07a570f0465e4b2b7ab1@07a570f0465e4b2b7ab15d004ec946235ad974421a43e010854e7f5f6069eabe": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+      "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Patients who have not responded or",
+          "sha256": "53d9079ca129fae5e267bf854e83ee5ea260dae7d2059dd3f8be66067915747e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+          "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+        }
+      ]
+    },
+    "study/104s/row/0c0539525ad8369b1697@0c0539525ad8369b16975aa21d4f2ac8a83fa3dd8de98ef8809a64b9fece0352": {
+      "source": "Harrison 22e",
+      "locator": "p. 1052",
+      "firstSix": "The gram-positive aerobic rod Erysipelothrix rhusiopathiae",
+      "sha256": "d3eabd7b0445f29ca626ca63cb0ad6854a41b199d062452a4b6e951f2ed59db8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1052",
+          "firstSix": "E rhusiopathiae remains susceptible to most",
+          "sha256": "2b88ae4ee4128e93c6b8c1b8a25dbc9f97eca62e89fcc1473e17621b05f21bb7"
+        }
+      ]
+    },
+    "study/104s/row/a2a21bae6b49d45249b5@54b9cc0a69e442c1c63b324a37d06a93149288a0159909ebb96d915634dd16b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "Review and update immunization status Cellulitis",
+      "sha256": "d658e3999e67f3a56bc82cc3f09f912b7807b2f297bd9b2287f49d84e0ecd14b"
+    },
+    "study/104s/row/25b5ca8b5ada63024da3@eff5c78c3ee47ea9c66ed5370b5b8bec23d468f24f16ee404e64f65add225df8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "study/104s/sentence/3b46aa8091e2acad1b59@3b46aa8091e2acad1b59dbac6c00a606bc4ebfc8727690c4e3f46115d4d0ba51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "Close contact between residents and staff",
+      "sha256": "3eaf1c8dae720b69e867a97e31ee8f3306d99def1d237f2249785167c9dbefc2"
+    },
+    "study/104s/sentence/5efd2d7e692ffb5e30e3@5efd2d7e692ffb5e30e3b95a4bcce4c81cbb6d9884743811b0f1893a91a6ddc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "study/104s/row/adaa9e7e48e17bffa6b6@6ef64007a82b2b36c66febc86f364434b3a3a48df741ceaa4cb166d161b11f0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/f6aab7c4a6ab28a64f7f@e9db96ed49f8c47794bfabd5db3a1b1b7a30b8f78544e6d3636085146d39563d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "In both 18F-FDG-PET/CT and temporal artery",
+      "sha256": "1c05038dc6b35c60026e183c120048b446e44eb3fbe75c482eda53f5875af7f3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1676",
+          "firstSix": "This is particularly important in older",
+          "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 153",
+          "firstSix": "18F-FDG-PET/CT may be confounded in vasculitis",
+          "sha256": "f1736aab1745d2324d3455e9c44be5f6f3dce93d55ae93e85796dfb43365ab01"
+        }
+      ]
+    },
+    "study/104s/sentence/fdd97926f72b97b71782@fdd97926f72b97b71782626380df963e81f6f4a2e36d6c5ee7af8601f2582f1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Synovial cell counts averaging 100 000/μL",
+      "sha256": "dc98e5083b61da6c2a2dec42b1e46f939253616013eb4c14642184f6081c8336"
+    },
+    "study/104s/sentence/138f6d5700a58024880b@138f6d5700a58024880ba8bf70eb5153b9d34cb1265914d8e8a98d09c729bd9a": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "IV TAZOCIN IV VANCOMYCIN PO VANCOMYCIN",
+      "sha256": "3c1a0880b27c7a5d467ab6c0cd282c2cd56d9a8aec0e4ce1787ecf78823a171d",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "IV TAZOCIN IV VANCOMYCIN ד",
+          "sha256": "213a16803a2877ccf0accc5b05c3b36c69c670e83b6aff9683d40202b695dcd4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+          "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+        }
+      ]
+    },
+    "study/104s/sentence/0c8b07142af24e7ce600@0c8b07142af24e7ce6004d11a81cbc0b000c2d70543654621223589bf6d5b818": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "During debridement surgery at least three",
+      "sha256": "5e234428588670a4c14c59fe54d2e557340f28a838d23c72e0012851ae4f39be",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "In clinically stable patients there is",
+          "sha256": "f81a5fb887eabe3241fdaed8cc48779be10b21b15e8bc9be5ffdce6efdba1956"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1055",
+          "firstSix": "Definitive diagnosis of an infectious process",
+          "sha256": "9c35fff761c5186cf6f9f1121569fde19533d1b14c35fb3b0750b887a397d6b0"
+        }
+      ]
+    },
+    "study/104s/sentence/22e4963ea6b59a1b154f@22e4963ea6b59a1b154f70de394ee64207c7e682f6e450aaf490be1ebda75ca1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Primary treatment consists of fluid and",
+      "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1676",
+          "firstSix": "Antimotility agents are safe in this",
+          "sha256": "8387d1d944651ed1b9f1902236cac55466aec54ebba46ae654f41c431b41376d"
+        }
+      ]
+    },
+    "study/104s/sentence/092df2d3728df76e380d@092df2d3728df76e380d423fde2a365d004c1a65ac1e57b0a06389f253e71c69": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "יש לתת טיפול מניעתי ב VANCOMYCIN",
+      "sha256": "ca2b9f8a7a2549028de7e60999dd8c93a3355db6a654746e524b096fef04c340",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "לא מומלץ טיפול מניעתי השאלות הבאות",
+          "sha256": "a6b6631caae6cfff5d989aa500bef030c3447a12187570b7b0dd3caae2915e21"
+        },
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "97א ד",
+          "sha256": "80868b1be1c96fa8db995dcf909827ad9140d702687f733a4cc76570d5a119c7"
+        }
+      ]
+    },
+    "study/104s/sentence/cb0ac828a628b590a761@cb0ac828a628b590a7612ace938c152a8d965813d45e15843fc48e21b78f8fd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 165",
+      "firstSix": "The US Advisory Council on Immunization",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "also": [
+        {
+          "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
+          "locator": "section: Pneumococcal vaccine-naïve persons",
+          "firstSix": "The dose of PPSV23 should be",
+          "sha256": "d68b8fcdba90a11eb72d0ef81ee39a6b09510774aa8742722a2fa529c091c3bc"
+        }
+      ]
+    },
+    "study/104s/sentence/b199342c950b607eab46@b199342c950b607eab4673d3607ed89862af24da1183840db0aca1b5363f91d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+      "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996",
+      "also": [
+        {
+          "source": "basic/2024-05/questions.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "בן72 פנה בשל חום עד38.2 מזה",
+          "sha256": "1bf8186ee261a4c2582682c81d7061c53e806918c4a701fa48c15e0805e18b97"
+        },
+        {
+          "source": "basic/2024-05/questions.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "CEFTRIAXONE VANCOMYCIN 128",
+          "sha256": "f7617fbbaa3794ffe0ced879e91085b7da15162679b3b267d1e8c7e5343e4969"
+        }
+      ]
+    },
+    "study/104s/sentence/2fc4205495b5779e73f9@2fc4205495b5779e73f9d69a6a5c849006c1d6a51121744e2be95b8ecc258bd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "While recommended for prosthetic heart valves",
+      "sha256": "928d468a89ee0445ee172a614e049ab271e01123f3d0275b7876dcfda03863d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "at high risk defined as PJs",
+          "sha256": "6d00498743a40452bde41bfd3708f46d004247ceec3abac8cdee482186fb4dad"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "Antimicrobial prophylaxis to reduce the risk",
+          "sha256": "a38287fc1c9da3a7ec1107f53ff8dfc6d31776b866c28180f46c75f2ed673b27"
+        }
+      ]
+    },
+    "study/104s/row/3817aca7d106e3e9b4a8@2aeb8b6216a04d87e1693fa40dab1d6c6426602a15f5ac2e8c8fcfdf4fbee06d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/row/fe435c232605816ee465@8be0c4dcfb5cabdc8a337aacf56e7521ee853a52388f3eccb91e2589cf85d98c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "About half of all S aureus",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e"
+    },
+    "study/104s/sentence/96780b578beca5302f28@96780b578beca5302f28a3bf2619bd22c735d0719f7ab97ebe4ecda15dec0067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "1676 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "b4abe481ff8e981ec936ddad3e3cdd390560592503a420040d07a456131dc6e1"
+    },
+    "study/104s/sentence/6e03e48d3423a919464c@6e03e48d3423a919464c7d9697bb50b3ba2cb2a553e2e3cd7e6b19aa80bac829": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "Those positive cultures are assumed to",
+      "sha256": "f2db8ba27d9870950f82c4b3ea0d345c7eed0cc796c3535a9c6fd0457a99f3a1"
+    },
+    "study/104s/sentence/11ff94f4e580fd0b6d0b@11ff94f4e580fd0b6d0b78b27724e017275502aa13654cdecc1962348b54e1fe": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "In older patients with functional and/or",
+      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents with an indwelling urinary",
+          "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+        }
+      ]
+    },
+    "study/104s/row/92526a273387044e3cbd@1a1d139f963be21da8c27250af981db41ec9fe65346efda886da97282533147c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "Early catheter exchange improves outcome Acute",
+      "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10"
+    },
+    "study/104s/sentence/c7e517290e2a569ad7e4@c7e517290e2a569ad7e48bcd79be0a7f409f1ddb6f8eb852abff9034523fa2f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Finally antibiotics can only reach tissues",
+      "sha256": "5057363485efec946b32b240ed53c0b78a56d4f563629b6822801c0d1e69bbed"
+    },
+    "study/104s/sentence/3b9c146c44f38acafde4@3b9c146c44f38acafde41520f393cfca24223912f1d7332aa277e3fc6a11d50e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Fever night sweats cough and hemoptysis",
+      "sha256": "0e78cedd457648f4462e99b799f39a0127a15f242f6d76d6d932e200c946d280",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Older adults are more likely to",
+          "sha256": "198aaeab8fcf7f7ae726d71901dbe2bfcc85d6770f29fad0f06b7ace2968a018"
+        }
+      ]
+    },
+    "study/104s/sentence/6a34084bf0b224eef4b4@6a34084bf0b224eef4b49a4eb8c9b1b369cf648094c65fd4f1aab20dc1a88bc5": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "For adults with sepsis or septic",
+      "sha256": "006342a3315f750ac506fe6e221832ba0444e38650ab2f7fd34ed52505cd66a1"
+    },
+    "study/104s/sentence/411c235067a02ce6fa43@411c235067a02ce6fa43547780b303d0ccd3b6a17147afdcf24eaeb36dd4a3e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/sentence/6aae8b1eb7ec656919a0@6aae8b1eb7ec656919a0c7e1a84b3c8e116b1592ce0fcc0853b0abb8ecab18c3": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "If COVID 19 infection is diagnosed",
+      "sha256": "0e4efa7b8342153d10c76852c84572d63d24ae9f3bc24b45d7ed1913e9393d53"
+    },
+    "study/104s/row/80175077968c8eaad7f7@18cd634fea68bf34dd4ac907b8bc14a6683bc1c1f7c0b2fd3833e24eccece5d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1052",
+      "firstSix": "ERYSIPELAS Table 134-1 Erysipelas is due",
+      "sha256": "39e13494b5d7270c3885e50c4da027eaaa50333218316d8cf6fdaf512e97c3fe",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1052",
+          "firstSix": "Treatment with penicillin is effective swelling",
+          "sha256": "e16064b1eba3b9a1904125e81a53cf94593f59f4f6b50c06c8595348a89b60e1"
+        }
+      ]
+    },
+    "study/104s/sentence/271ead87e395a6ad8539@271ead87e395a6ad8539d438d9634c5a0510aef33212c821eeee01e409f2814e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Further such pathogens are commonly the",
+      "sha256": "d024a7b988fe198cc3df1e76f1ae629d5fd83353883f5c797143f9820414271c"
+    },
+    "study/104s/sentence/df8a95e7972e46d65057@df8a95e7972e46d65057465c5f7c8bb495278856f43d52f6ae9d20cbe3b81ae1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "For therapeutic decision-making see below it",
+      "sha256": "990077a0cbcf98bdc66340f3fc813f6b5b307898181dc3f01b1ca78f446ef108",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "Cure may be difficult with the",
+          "sha256": "603f0f4590dd247515a9477e6d7cede0ec1bd5935105a07513622bae971a92e1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+          "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+        }
+      ]
+    },
+    "study/104s/sentence/a66e5565946ab4528b3d@a66e5565946ab4528b3d93a4d7337bef23e75a8371ec27943ac9c3372fe5ab8a": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "שבועיים טרם אשפוזו שוחרר מאשפוז של",
+      "sha256": "ce5bb628d2303e101b1a093e221f0115e6d9ead9a503a6f9aa451e36a9a88d43",
+      "also": [
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "בן84 התקבל לאשפוז עקב דלקת ריאות",
+          "sha256": "b6bbfc2f5f54936440d87a445c7afe3f7fb1b695631164768ef0e0552d0621b8"
+        },
+        {
+          "source": "basic/2023/questions.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "כעת לא משלשל מה הטיפול האנטיביוטי",
+          "sha256": "5d951c3a163749557e405a00138c9c3b46f686de6e30dc7d5288cfd251d2ddfa"
+        }
+      ]
+    },
+    "study/104s/row/452d1c8035967847da0f@c7c7fa638f2d7802a4936c18045d33378b105e71270eedf33c47045e708f51b4": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "חסר ויטמיןB12 גורם לירידה בתגובה לחיסון",
+      "sha256": "806d07d4df7f52c4eb2146b1cb34cea6b66670287f798f8aa465dc2198a10dc4",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "בירידה ברמת אלבומין מתחת ל 3",
+          "sha256": "c1d97a296682710fe523b3eef279884ff0b03f6f6cc2d2c7888e61b0ea87e916"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "55א ג",
+          "sha256": "e21e73c6cb012af9cb50e07ecc9902a699b060d3c4a108abf955bee47b353586"
+        }
+      ]
+    },
+    "study/104s/sentence/bda23803ad99435ba7b3@bda23803ad99435ba7b3612318ece367be6734b2b2ed1d7d34cd5e19a23fe5b4": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "בזקניםFUO מוגדר כבר לאחר שבוע של",
+      "sha256": "9babfb297205f3a73679345da9ef0f5e4d3a0a762b524e2d5baec79aff9d61e2",
+      "also": [
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "81ד",
+          "sha256": "4fef63758d22835070ec9686b43b6d9964a042cca3dc47d7490d5c2197ae5722"
+        }
+      ]
+    },
+    "study/104s/sentence/c01db95dc7dca31cf484@c01db95dc7dca31cf4847d4124d2e0bd77b53ae31c239859014a025fc5150f01": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "באם סבל מדלקת ריאות ב 5",
+      "sha256": "1e9f61326d6a66adb96a9fe5ce2198d6096d79836f25e4110d29cdb5177dfa79"
+    },
+    "study/104s/sentence/56a3844070451f7f723c@56a3844070451f7f723c3e399c109c380de6d87c3f101673b154ffd4902d1518": {
+      "source": "Harrison 22e",
+      "locator": "p. 1056",
+      "firstSix": "Fever in the range of 38.3-38.9",
+      "sha256": "be3a630b168186e2dd0a8cc9dd6677eca36301e44a72a89bbd961057909229cd"
+    },
+    "study/104s/sentence/89e38af860024c4ad718@89e38af860024c4ad71899c519d912259e4c262216ebaaf5e4ba40d5f4f90309": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Fever of Unknown Origin FUO is",
+      "sha256": "f2b0d7ff5b996e0ededab9108b68becb10a07eea64f660f4a6864b706f4d7d9c"
+    },
+    "study/104s/sentence/96a641a5295b093a46f7@96a641a5295b093a46f7a8dbf947573f669a95d8a8a57fe6731b077f9b58a217": {
+      "source": "Harrison 22e",
+      "locator": "p. 1084",
+      "firstSix": "Two large clinical trials comparing vancomycin",
+      "sha256": "c9fbad14d96dd88f214408f6be4ea159efa238313bfd4c0c35cacc11f58becf3"
+    },
+    "study/104s/sentence/2d171244f5d7f633c3df@2d171244f5d7f633c3df98d26c1c1132ae1dd138ecd0dc8550a15a0f91ba7575": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+      "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+    },
+    "study/104s/row/80175077968c8eaad7f7@4fa3eb48c754615918ad7523474c914f262a64ee19ad9fc51f4b90371b528e27": {
+      "source": "Harrison 22e",
+      "locator": "p. 1052",
+      "firstSix": "Flaccid bullae may develop during the",
+      "sha256": "ba379b709e95db16e11a83112e5750b82cde0a3e44219b3db3a6729bd2530c67"
+    },
+    "study/104s/row/34d08728d0657f559f0b@97896c299d0c037dab0eff41017e73116242a751e345008ced3c341a60c91735": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/row/3ce6a7655ae6c98815a9@d1482fa7085e55af6ccd64fa7c5d85e42af68608b62e709eb558b8c2029421f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1051",
+      "firstSix": "FOLLICULITIS Table 134-1 Hair follicles serve",
+      "sha256": "26a9351d93a920ea2d19858a5ea712f4130c14c4154d78975f2144b2f55589f0"
+    },
+    "study/104s/sentence/60f05aee1fc96db10270@60f05aee1fc96db1027042ec77faee089278c453ebba2cf97a7f2e0b362375d4": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "So nirmatrelvir/ritonavir should be considered for",
+      "sha256": "a55821f3a0c34d6e46298f7c7023b0afc22249ff8588430cd73295a7cae89047",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Nirmatrelvir/ritonavir Paxlovid has been shown to",
+          "sha256": "9d776f157745288456e740036de339afb6c704c3c72d027ee7897e5b9d8e55c4"
+        },
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Both drugs must be given within",
+          "sha256": "85d6401aa0fc44d8d61c05aa1873daba5599df450f3cfd89b317dc2601c498e8"
+        }
+      ]
+    },
+    "study/104s/sentence/39e3b29269bbed8d8dcf@39e3b29269bbed8d8dcf06e884263396e41f2b9f48cb7f1b42fc357578243fbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "FMT using donated stool or oral",
+      "sha256": "225fddc890a7f444dcd636bc0c8e254dc4bfa8690e53a081ed35fee660692b1e",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+          "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76"
+        }
+      ]
+    },
+    "study/104s/sentence/ea6766c552400e5d1f04@ea6766c552400e5d1f0447293dd31d9a354017d01dba525cb7e973aad167471d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2513",
+      "firstSix": "If oral thrush is present empirical",
+      "sha256": "b20709b8c8428be6ecdb6270b76ef671ec25db42987c0e6a5a3942c519522c6a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1710",
+          "firstSix": "TABLE 222-3 Treatment of Mucocutaneous Candidal",
+          "sha256": "84c9327f44fcfe455e5a61850f980e091374db4ee4e8d0263af5abd43b73a5ab"
+        }
+      ]
+    },
+    "study/104s/sentence/55d08db2c12e63ebbba0@55d08db2c12e63ebbba0c41a6b288a0b4529c72dc628ddb83d135156a288ebd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "However temporal artery biopsy is still",
+      "sha256": "613fdebac9acc64cd764048285a73d966f15f4714ab8b3088ac87228a7e4a08b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 153",
+          "firstSix": "Giant cell arteritis often involves large",
+          "sha256": "66be0562b155e7512b8fbc8c2b75fff2c4089dd800f2e7c6e665bb8fa254edeb"
+        }
+      ]
+    },
+    "study/104s/row/192b1b9f02b2cb6ce1c4@590654a4ecf46658875214d7827b4d1c74f9e94487f3dd0f4794096f503aaa83": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+      "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1085",
+          "firstSix": "Initial episode fulminant Vancomycin 500 mg",
+          "sha256": "117b256c7974a5e260c4b6a1d05f8a65cd5088408c11c0c34ebc4959d5d7b58f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1085",
+          "firstSix": "Recurrent disease once thought to be",
+          "sha256": "0b7ee91390e2df8894282c88cc621a6433fca44ef8668fc8333b636d3467d909"
+        }
+      ]
+    },
+    "study/104s/sentence/dbd18382bde832519901@dbd18382bde832519901d626ba5ef351fd2f492027295e46357eb44494f549e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "Although many factors may mitigate enthusiasm",
+      "sha256": "14509b74636a274629c06d33fd9849a30b29845418af83084c447de95be488d9"
+    },
+    "study/104s/sentence/e777d7cd44ed4ab0eee3@e777d7cd44ed4ab0eee3df3c430d8e346c3fa64824a61b2b160ad8efaa4393d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Systemic lupus erythematosus SLE the most",
+      "sha256": "e025aa8ad3979df695c8748ee2ba0c5d134206f846c2347bbdcb4bf747da84c6"
+    },
+    "study/104s/row/479f6fcbbac63b191f9f@0e0c8cc23abf948d41802b95cfd9aff40abdcb456001356630d59f28dcffa7a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
+      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
+    },
+    "study/104s/row/3817aca7d106e3e9b4a8@102527ff6cb0eaa094ec920619285a28f0d9ef483ef87af04fe17e0c875dc6ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/sentence/72e07bf5793b0fd4fcb0@72e07bf5793b0fd4fcb0f5a07910ebcbc56be9b80f6044047414b976e173da54": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "In patients with ASB who will",
+      "sha256": "91007ab9a63c01897b45f606254fc1a568625251dd74dffec4326c391043913d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1708",
+          "firstSix": "The therapy should be initiated 30",
+          "sha256": "68c4ba2b314e4609df771a22649bbfe94685707ca119ff66f7e31dbee8ec2d68"
+        }
+      ]
+    },
+    "study/104s/sentence/817bf6f9aff92d9069b2@817bf6f9aff92d9069b2b1d49cf74f171569bd18dc14e62b3885a6c2c0ad9ea3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1667",
+      "firstSix": "Full initial dosing of antibiotics is",
+      "sha256": "bca24157a3ec0ef6f6ef712bcfd671c9a4dd10c29c7d4375fc2ff5a39a32e74f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1667",
+          "firstSix": "The adage of start low go",
+          "sha256": "ecde4f69c26a27f5a10257af34382b3c7d83bcabd5b23f473ff2d2819849a72a"
+        }
+      ]
+    },
+    "study/104s/sentence/b37cab69ff8a1a6f828a@b37cab69ff8a1a6f828a5b21c46d17fb39a05fda34dd97d59280be103f8cdcff": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 Important Administration Instructions With Multivalent",
+      "sha256": "ed1bd02100f61db624d3ec22795c70d194fd8cef3c4b7d8c8465e4626df7c814"
+    },
+    "study/104s/sentence/fb893f54b79362567fd0@fb893f54b79362567fd06cb6d16696ee9f85016955476d90e44940fd638e264e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f"
+    },
+    "study/104s/sentence/8622b2a92945b8010d3e@8622b2a92945b8010d3e6f3c9bb73a22126eca790797fa3f18045ba1a801a4b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1019",
+      "firstSix": "Antibiotic prophylaxis considered only for travelers",
+      "sha256": "ba66058ca9430da4a804355532b19ee1f75ac6dd596d50b3131f3ae293225178",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 307",
+          "firstSix": "In moderately severe nonfebrile and nonbloody",
+          "sha256": "b44e2160dde0fc2dab9899a08d2d741d417eda7a9f0c57f1cf073ce49358a938"
+        },
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Avoid administering antimotility agents with bloody",
+          "sha256": "1bd445ebaa81337f5cb50f84636ff9f06ed1f26b6395359fd753a5403450d8ae"
+        }
+      ]
+    },
+    "study/104s/row/b494abadf69a3bde114e@b494abadf69a3bde114ed7471990f3d9b44a9e3113afad39b4bf3f21945009ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 1050",
+      "firstSix": "TABLE 134-1 Skin and Soft Tissue",
+      "sha256": "0e72246a9f4e9302a59b1f22a5649d6cf01f18c6b3234af1dc63f4e7c61f3b2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1049",
+          "firstSix": "Coxsackievirus A16 characteristically causes vesicles on",
+          "sha256": "1ea0b0d0da395878bcbaa39eb9e2e9b2f2e100fb054459141d0cb936c9f2bd21"
+        }
+      ]
+    },
+    "study/104s/sentence/e1ee3148269e07a3c1a2@e1ee3148269e07a3c1a246a68c77ecd67cb178965d25ae58e6eb6fcdd6e43ca4": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "בדיקתClostridium Difficile toxin חיובית מהי הגישה",
+      "sha256": "48c4d27d1deb73046f4331e1f2809fe5253e3d6a665ad557cf08f1dcda71f609",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 37",
+          "firstSix": "בבדיקת צואה CLOSTRIDIUM DIFFICILE TOXIN חיובי",
+          "sha256": "8576e68dc8c8fd0202ff996234e32f9f954fd6ebf176fa01e3f0eee7575401ad"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "מה מאפייןFUO Fever of Unknown Origin",
+          "sha256": "88fbe7f4f773b85fcedd45e698c497791ad9e4d0d2afea5d256163e10a9715ad"
+        }
+      ]
+    },
+    "study/104s/sentence/f9fe2acb18d87f63b5db@f9fe2acb18d87f63b5db2a3e7bcbd7039d2f88f98baafe0893b8d1078cf0ac43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Despite this high protein/high calorie nutritional",
+      "sha256": "6cd1b46c6985eec1aa59ec881124a2369a79efedf3d9ee9122d3a79712317f70"
+    },
+    "study/104s/row/864be948987f32bff848@31cc9ccb49b322553f3fafce512f631d92b6e07382908896b9549310e7f8a5dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "The highest cure rates are achieved",
+          "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "However cure using these methods requires",
+          "sha256": "d13fbee7b16acac3f6d87c44aa4caeb4a89315837347dc4b42c1735a8a948a03"
+        }
+      ]
+    },
+    "study/104s/row/875abfa4e3369b3db17f@4a469a2d4db2f74f5f0f24ec02d18e6d4b7a66c341c40f6245d5c5476f813e05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/e577f5e9c26cc0fffb16@e577f5e9c26cc0fffb16bda37ef3aaf12e7d937f4574cc41704fdb5e491fac32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Newer diagnostic tests for tuberculosis eg",
+      "sha256": "c409bbaf34a15d9b6a91037178cc6594fbc0ae6a838054b87491fde7f700d4a9"
+    },
+    "study/104s/row/a2a21bae6b49d45249b5@f8c6a074c53e8cdc50028a3c646233b4937825ced3647bad97d71f371b52ef06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "About half of all S aureus",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e"
+    },
+    "study/104s/sentence/a1391612e44100940ba3@a1391612e44100940ba36a3d7981758c5ef3c5ab0ea461b8198afb9a44dd6e12": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Hospitalization is recommended if there is",
+      "sha256": "25b9b94067a3e15d796dac3cf4247e9afa1709d0b919a16c770ff526a9f8ad5f",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Severe infection patients who have failed",
+          "sha256": "7c10a6e90d134a59be9440854b55fd3ac80712c2ccf41864ee651d4c162cecbc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1054",
+          "firstSix": "Acyclovir 800 mg PO 5 times",
+          "sha256": "0556cb69f1acc76f71c35bba191e8366c9e43e2d76d56246315a2a93249430e4"
+        }
+      ]
+    },
+    "study/104s/sentence/b02e63837a1863e20fb7@b02e63837a1863e20fb73e6fbdc86347d50f0bd3c932825a61ca6aae3eaa1cc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Transesophageal echocardiography TEE is more sensitive",
+      "sha256": "69da8ef505b1ef9bb812813e41f546425d4ba4cc5b3159cbd1136683b933f3e1",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "TOE is strongly recommended in patients",
+          "sha256": "07044139b09b215d3543b7b5fda5b4d6beb412bbcb6b4cf8b8e4cdcbbd2515a3"
+        }
+      ]
+    },
+    "study/104s/sentence/d8353420333f13e171ff@d8353420333f13e171ff973e530c989d1de77986475be809bcbfc0dbe5e3c59a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "study/104s/sentence/d68a1ca7c8d77d5d1828@d68a1ca7c8d77d5d182838884f593062d5980916cb89d99de708eed75722536c": {
+      "source": "guidelines/PMC5779453-Tomczyk-2014-ACIP-PCV13-PPSV23-adults-65-MMWR-fulltext.xml",
+      "locator": "section: Pneumococcal vaccine-naïve persons",
+      "firstSix": "Adults aged 65 years who have",
+      "sha256": "b177eaf8b8bedb61ef8baadcdbf0b0e29ab83d5b071e24a4d181dcb8321b1455"
+    },
+    "study/104s/sentence/876880b26b6cd7627abb@876880b26b6cd7627abb6cb5336b09fac352787e76ccdc0d97d28da96f3c9749": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "If initial work-up does not provide",
+      "sha256": "45578a8d205dc75c32054d4e34d5404eef82525af2b6d5f4ec74419b2df11bda"
+    },
+    "study/104s/row/9fd6f866134b15d1609d@041e012270142a6a7291d8161cfec8e8c4df3d90ca9b4956a9ebcfbd6fc47ef6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "ID consult for MDRO Catheter-associated urosepsis",
+      "sha256": "3f6e0b0242ef3ba06151645949a58fdde9da977e267b1809dad3af15b5a8aa20"
+    },
+    "study/104s/sentence/6d6827633d61c7721c9c@6d6827633d61c7721c9cee77ad94087f6d3daac9da3e293eb777dd1f7b509464": {
+      "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "הנחיות כלליות לאבחון שחפת חביונית 6.1",
+      "sha256": "a4568114c1d278b76ba5b20f07a0c469be5fa0f91c98224038f5bfe555cf9ab2"
+    },
+    "study/104s/sentence/da7918762b1035b2d0de@da7918762b1035b2d0de3263608baf161a1ab0724d1311125cd6736565ff7fae": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "משרד הבריאות האגף לאפידמיולוגיה תדריך חיסונים",
+      "sha256": "401580ffd45ed3fa69588c9d4db5454f5bb7b4e226ea7908e7a09f2d6e290064",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "סוכרת ומחלות מטבוליות כרוניות אחרות",
+          "sha256": "69ccc40b51969502d3b6b3e29bedd6202ffff4214e3ee169cd5ef2b096674a7b"
+        },
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "מחלה כרונית של דרכי הנשימה כגון",
+          "sha256": "0c1bf7821c8abf71d879fa52f17ab8a43a5562e170fb07ef3aa87487b55122a9"
+        }
+      ]
+    },
+    "study/104s/sentence/35e4eee71e6c2ce54e64@35e4eee71e6c2ce54e6494eeef9976c789aad809926d81819037cba1902d4b2f": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "11 23 28 29 31 32",
+      "sha256": "e6d83ec0fc3cad7345f037c7c292fc731af2c372cc35e6a75c87431866b36456",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Of those that had altered mental",
+          "sha256": "9a2df863bcaaf30114c250bee3a9835a4e6880497be7e463f18deba05fe81775"
+        },
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "The greatest predictors of bacteremia from",
+          "sha256": "f91903002716791a8f3d038aad0a650e936fcad1f9d7e58a981de764f664f417"
+        }
+      ]
+    },
+    "study/104s/sentence/b117a9e5da72ce59f488@b117a9e5da72ce59f488df93314aa2423b1257f84da6250569652cacc6009a19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "For refractory symptoms culture warranted to",
+      "sha256": "876ee1de0a150a06912c965bc8cd1d5fcbf2816ee90925906b71d61439769d70"
+    },
+    "study/104s/sentence/788ed2f050177865bccb@788ed2f050177865bccb867dfd354df58a8197cba19713eaa2ecb2b8a0113c27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Infective Endocarditis Fever and leukocytosis in",
+      "sha256": "2d0b807eee77b2dbe3354e9b7c82d34ee94857fe96381c188092c1025aa64a1d"
+    },
+    "study/104s/sentence/817050ac6cf749752c0d@817050ac6cf749752c0d4f53e1fe8f6450962657055c1f5182f85aa4e82e6a41": {
+      "source": "guidelines/PMC3538836-Stone-2012-revised-McGeer-LTCF-infection-surveillance-definitions-fulltext.xml",
+      "locator": "section: Constitutional Criteria for Infection",
+      "firstSix": "The definition of fever was changed",
+      "sha256": "29d7fa478982ae25954eeb9f2aad1ca70c14259c1d39caa1c9b32b6c5b0b8726"
+    },
+    "study/104s/sentence/3206125915af127bf74a@3206125915af127bf74a20660d033ffe3ee8b8b632b5b8efe36b533edfdb6fab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Culture stewardship using preset criteria to",
+      "sha256": "40a7a071d9de5520dd7823a31e1df376a4973f028c0fc681d3fb144ed2f37051"
+    },
+    "study/104s/sentence/b597e3932d88b8939e07@b597e3932d88b8939e074d6e78a497b873d1bebb8ad7cf6e787765a8d7abda2d": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "In older patients with functional and/or",
+      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+          "locator": "section: Recommendations",
+          "firstSix": "In older patients with functional and/or",
+          "sha256": "2c32c03532462c63822f7cd05ad4425dd21b6ff3bc33767ab6706fe0a10f349f"
+        }
+      ]
+    },
+    "study/104s/sentence/7d8115828e8a699f9a3c@7d8115828e8a699f9a3c6d41899570711c1d13d641af12a26980b6e4973c37f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Those same patients also experienced a",
+      "sha256": "1f30967f59611a3cac838375dece5f6242f79a34a735582b846d9e938d4f1e54",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1671",
+          "firstSix": "In one study seniors surviving sepsis",
+          "sha256": "d13eb29c08cbd96f5638ac23496636f31b864c538722c160abd5401b0e633161"
+        }
+      ]
+    },
+    "study/104s/sentence/598c2bbf763f6c236a0f@598c2bbf763f6c236a0f31fd41d613dbb38c1a09dc61380416bcf90daffab98b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "However in otherwise healthy adults with",
+      "sha256": "70ca44e2eb2015f2b14ce4ca64f6c2c04c02c2926a7b9a7fb493e0a6c88140d6"
+    },
+    "study/104s/sentence/bc21065a3360b1577933@bc21065a3360b15779332a5be6303e1b57dbe02833f8e9ffd7c2f36c03f119e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Otherwise limiting diagnostic testing for infection",
+      "sha256": "158b68fae185c3a0d7228b67bd78a169b5f7e23e614018111f52d32eef376b22"
+    },
+    "study/104s/sentence/ea885b8bb73078173a9a@ea885b8bb73078173a9a6234ea788a3e69f8edced7fd84df02565da13a096212": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible sepsis without",
+      "sha256": "76f9b77001391e0f7ae4499d0278be7e7fac77dce3f93822eed74de16e171cb6"
+    },
+    "study/104s/sentence/c2b9fc0c48f30bd0597a@c2b9fc0c48f30bd0597a85195d4f6c5ac59d9275878bf74991c7f1008cb04639": {
+      "source": "Harrison 22e",
+      "locator": "p. 1056",
+      "firstSix": "Polyarticular infection is most common among",
+      "sha256": "b1b59b840b0e70275b55f3bd107ca5d8f5a0063beec73a68026040a745a2442b"
+    },
+    "study/104s/sentence/4c09f4cb5b83a3337b50@4c09f4cb5b83a3337b508dd58f1a63434d84062d6f7b06ce5ee25f48b68808b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "The predominant indicator of infection fever",
+      "sha256": "98823f28a93f06df7461212f778177932660a7e9a6771b52d2f81c5f3743a527"
+    },
+    "study/104s/sentence/20b6801cd7f42c453b22@20b6801cd7f42c453b223e0a6c28cb04935ea329801748126223a525e1dc5b21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "In addition oral regimens with high",
+      "sha256": "5fc91799701ab444f2f4e3bf85b46ca0ab0be759d3ccd2b7316435652ee70930"
+    },
+    "study/104s/sentence/6f139e65ba7014ce85be@6f139e65ba7014ce85bec78aee5bc569bab1950b68106a5f81ce95f6afdb40da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Skin flora coagulase-negative staphylococci S aureus",
+      "sha256": "b6128548501a3fd0d20a549e1a4a13a858e5d2c6e434ef16fbdc13fa98710a7b"
+    },
+    "study/104s/row/35ec50c0490c6d82fa8a@5eb9b19caa0942da04f546d98fe61b5bba9809d030fd3c0ab91e12d36d474477": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Infected diabetic foot ulcer Ampicillin/sulbactam or",
+      "sha256": "5bd464774e049dddcae42007d16ae622d4e7bc7582983410bbac639d0ed74301",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "vancomycin 3rd gen ceph and clinda",
+          "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+        }
+      ]
+    },
+    "study/104s/row/0ebbb5546e6083f365e6@8c793297cdba0ba4d4c4c74eeacffb8abb3bf5824fe613a294e8c728a4eaa257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/row/9fd6f866134b15d1609d@c13e820fc3fd660b2c1bb12cd44e25b93bbe2824782ae1035032c7743fd1634f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "ID consult for MDRO Catheter-associated urosepsis",
+      "sha256": "3f6e0b0242ef3ba06151645949a58fdde9da977e267b1809dad3af15b5a8aa20"
+    },
+    "study/104s/row/ac47d98f1749ddcb9289@ac47d98f1749ddcb928932e4f6d0a2a6d995a043a0c057e8e142734612d498fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Infections 35 Intraabdominal abscess 12 Tuberculosis",
+      "sha256": "7cfaad82b58f678cb47f1f015cc0b32491f0f662cbdd82633eef8cadd9246a08",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "The cause of FUO can be",
+          "sha256": "4308a533eaa0db26f5478a2e7ae29c0845b8aae7ff498b4b7d09187eb84bb87b"
+        }
+      ]
+    },
+    "study/104s/row/b91485e2982a0f025b71@b91485e2982a0f025b717f49699325f1e8acbdf404d74bc1d0a919ab84c8fefa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Inflammatory disorders 28 Temporal arteritis/polymyalgia rheumatica",
+      "sha256": "f8e987d4441e752ce6ff8ba6bb2d39012b783f5c574f9cdd05458f9c46523fe4"
+    },
+    "study/104s/row/d3e557af5bf4e0eb2401@cc9dd286b82fa8038af0452f618d5f1190648abec3292204ac241ca13db3e161": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "The most significant changes are alterations",
+      "sha256": "4b1209a647f6f70d9e702f0304c238b0210baa47035714c15f71ed2b29d68c97",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "עליה ביצורIL2 מתאיT גורמת לירידה בתגובה",
+          "sha256": "7f17932408cceaed03c1300d435ab4dedc5f920c93f7bd62b58f1d06a6575098"
+        }
+      ]
+    },
+    "study/104s/row/d3e557af5bf4e0eb2401@254b595ec722b1c0a7b8d17f1927c1961470d09497fbe68fefe078f28bc8e0e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "The most significant changes are alterations",
+      "sha256": "4b1209a647f6f70d9e702f0304c238b0210baa47035714c15f71ed2b29d68c97"
+    },
+    "study/104s/sentence/e827cb7f96f35be1a2c1@e827cb7f96f35be1a2c148c57a8c23bf342a379f83385151c4cd43e1582369fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1084",
+      "firstSix": "IV vancomycin is ineffective for CDI",
+      "sha256": "4480a961632998dc3a5660763cc8eff3ce50d8754c82dc95915cb5289f490c95",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "vancomycin 3rd gen ceph and clinda",
+          "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+        }
+      ]
+    },
+    "study/104s/sentence/836368598f363044264a@836368598f363044264a68dc214a00057cdf193ce3a23df4b27a45345858128e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Older adults are more likely to",
+      "sha256": "198aaeab8fcf7f7ae726d71901dbe2bfcc85d6770f29fad0f06b7ace2968a018"
+    },
+    "study/104s/sentence/5bfba12713302cf86d04@5bfba12713302cf86d04a870207ae7484ae5e3cdaec2ad17351677edc9c2f9f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f"
+    },
+    "study/104s/sentence/80cb4f603485634c9099@80cb4f603485634c9099307de2c794c1c29783c55f4fd059853cec3b4e436c11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "study/104s/sentence/9667071ca4931583c01b@9667071ca4931583c01b0b3a74cdfaee85883fc599bea1a22d9d2b63d8ffabb5": {
+      "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בדיקתIGRA אינה מושפעת מחיסוןBCG ובעבר ולכן",
+      "sha256": "99b93cc2bf771c33364815ec8607f53270b3cfcf791a4bafd1efa192b895c1b4"
+    },
+    "study/104s/sentence/e5f94342c6bd13594c28@e5f94342c6bd13594c286de19cb49f07bc66ca37314b044971a895d7845a010f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "The causes of FUO differ in",
+      "sha256": "abf9bae54aeff9eff168584cf442c2ac293494e4868da60284f7aaf434996d75"
+    },
+    "study/104s/sentence/bf83a40fa15405f66e66@bf83a40fa15405f66e6670ed52520cc7de1248a0993af0f91dfb0520029e2617": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Prevention of CDI in high risk",
+      "sha256": "18bbcada7726004c71c26efcc843d3fae73a2a6b09a291c2ac2a890685838a46",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1085",
+          "firstSix": "Patients at high risk of recurrent",
+          "sha256": "642f64cc7d42cd671e7a76346faa95c3300b67517c3ae379eb04aa17b8968f25"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1085",
+          "firstSix": "Risk factors include age 65 years",
+          "sha256": "bf38c596bad6d5197ab90e63c90c3eed176721abd599a41e66822708553e4c00"
+        }
+      ]
+    },
+    "study/104s/row/62e4b860e040411fe063@62128d880904ff20ab58e8c02cfa30cdb1ae000f57c8011aa11656fa55348c84": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "In either setting toxicity is severe",
+      "sha256": "b1c55a197188cbc69c89ae98d714989c1690c0cd0713c02708856df9a25dbe64"
+    },
+    "study/104s/sentence/d55645440f6a11e0b1ed@d55645440f6a11e0b1ed72ab22d56c2d861096368b399e6cff9b01b175b63629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1693",
+      "firstSix": "However the IGRA test is still",
+      "sha256": "b9c312ef1f692909d4231effcc8e455e19acd410e886f3695bda7da20c5f2d22",
+      "also": [
+        {
+          "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "שימוש ב IGRA כבדיקת קו ראשון",
+          "sha256": "233f8bd4a175275d7dac807bce13c208527b84bce68ee88c8d806dd133b7e6ec"
+        },
+        {
+          "source": "guidelines/MoH-Israel-495640526-diagnostic-tests-for-latent-TB-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הבדיקות מיועדות לאבחון שחפת חביונית ולא",
+          "sha256": "935b8eca1636c479554f2ead2197bdceced0bc4625928374364d9348d3d448e0"
+        }
+      ]
+    },
+    "study/104s/sentence/f1859862c0c3241988a5@f1859862c0c3241988a5ea642d79f91775e09dc0c07d35e9c1868aace5451e17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Late beyond day 60 postimplantation infections",
+      "sha256": "05dfe1c7b93e4e600ce22252953357209fc535b416c2c3cefd9172ce3090d295",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1066",
+          "firstSix": "In contrast acute hematogenous PJI is",
+          "sha256": "6e1036d1337c58c7fea68b9e110bf9129f62505500482befa20dc64694c75eaf"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1066",
+          "firstSix": "Fever is rare after the initial",
+          "sha256": "c3fcae6ace1f697816914926e5ce26b3b3c9afac9205fcfde6911036347a0d90"
+        }
+      ]
+    },
+    "study/104s/row/0ebbb5546e6083f365e6@5eb42b0e9338e827080fea6ddde82a95c26ca2f1f488f5c71adae5e4519dc763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/d5cc0f2d28ab5ffc5d28@6e42efd6ce7059925e0f5dd93958781ab87def45284a988eae5aaadbb2a12f5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/7bb443677d240404d937@7bb443677d240404d937c421cf063d01bb4c27c171533f1d277d70b964f50145": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "However features that suggest involvement of",
+      "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119",
+      "also": [
+        {
+          "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Hospitalization is recommended if there is",
+          "sha256": "25b9b94067a3e15d796dac3cf4247e9afa1709d0b919a16c770ff526a9f8ad5f"
+        }
+      ]
+    },
+    "study/104s/sentence/c14790ac1ad32da4e7e5@c14790ac1ad32da4e7e5a95ec2bdb4ca5949feef4c255aa96c0663c1f8ee2e9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Side effects are more common for",
+      "sha256": "c2af43c646d1190c3720fadba86940b0750dcf4669bbb952ac70682eeb1fade6"
+    },
+    "study/104s/sentence/4cb4365868e46d8daa12@4cb4365868e46d8daa129d8bd4cea7fd1674f4755a6aa9d218e8cac0b4a7284e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Neoplastic disease accounts for another 20",
+      "sha256": "a8622561ad4dbfd8d4967f7f01dfe09e7369e763388a53efc2b9be2ed930a515",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Malignancy 19 Lymphoma/other hematologic 10 Solid",
+          "sha256": "80819a5a512c3f4a57b56cc00c3a86ee8ab7e7ce1851b45a910c008b4f1ccb4a"
+        }
+      ]
+    },
+    "study/104s/row/36c67c6fb23d20e1b360@36c67c6fb23d20e1b36077de48da31e1c7c763f85cb39f21adcd3e65d7dbb36e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Malignancy 19 Lymphoma/other hematologic 10 Solid",
+      "sha256": "80819a5a512c3f4a57b56cc00c3a86ee8ab7e7ce1851b45a910c008b4f1ccb4a"
+    },
+    "study/104s/sentence/a5694e235534eee50f3d@a5694e235534eee50f3d2ca341ddd0dcf269f1e76df4369987dfd5d07945779f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1175",
+      "firstSix": "Ertapenem is the only carbapenem that",
+      "sha256": "1e71bd1b224caa306f4acff4f017af31a69568622cc1bfc9bc389078e188f920"
+    },
+    "study/104s/sentence/0831c1f7b6014d963e1a@0831c1f7b6014d963e1aece8d15472829d3744d0a32aae15ccac8fd2d763cbf8": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Metronidazole should not be used outside",
+      "sha256": "19423752b7b65d9c37ad78ddc68ce1ae70998e324527d1ee250eb8a58fc07bc1",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+          "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1"
+        }
+      ]
+    },
+    "study/104s/sentence/13780354a62fbb391232@13780354a62fbb3912326865574082c9872b4b350656b72bbe39747709cbd008": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Metronidazole should not be used outside",
+      "sha256": "19423752b7b65d9c37ad78ddc68ce1ae70998e324527d1ee250eb8a58fc07bc1",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+          "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76"
+        }
+      ]
+    },
+    "study/104s/sentence/016a918b5b252f41c443@016a918b5b252f41c44333d46cb4986117cc311814bbdd0f0a894d1cbaa95f04": {
+      "source": "Harrison 22e",
+      "locator": "p. 1085",
+      "firstSix": "TABLE 139-2 Recommendations for the Treatment",
+      "sha256": "2caa8decb82de12941743ca0892334c7e6093b235210a67ba83883a46a2dbe96",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Metronidazole was shown to be inferior",
+          "sha256": "64dc921d917a1732251a9a05ec71ea21935775d20504b462d8d4fc33719da27b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+          "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f"
+        }
+      ]
+    },
+    "study/104s/sentence/7f611c3ad2316edb9fad@7f611c3ad2316edb9fad5e33c4574a9388da5262f75ab1b4fa9c00349c0ce303": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Severe infection includes the presence of",
+      "sha256": "d3e8e666aa2346f79e985c09a1220e4607a12deb8977ceedec08fa52f220273b",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "For mild infection at least two",
+          "sha256": "20af9bc46f011160e35ccfc70e484ea82015f2d04f27160655e1aab47d668452"
+        },
+        {
+          "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "If the wound is large improving",
+          "sha256": "27df9a9191115de76f305f6507c63ac4a679f080d7f690b395aeae81cef340d9"
+        }
+      ]
+    },
+    "study/104s/row/25b5ca8b5ada63024da3@ec22638b986342feffa96885bf84c59db9eab305ac9a0858d24e4c3061e163c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "study/104s/sentence/a7f803ff96448961e006@a7f803ff96448961e0060915036417eee27b07a2e50a9f9a28ca5c1249731a0d": {
+      "source": "guidelines/FDA-label-ciprofloxacin-tablets-Umasuto-2025-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "Drug s Affecting Pharmacokinetics of Ciprofloxacin",
+      "sha256": "e0130e5000661a32ce308eeeb3f89dcee863467c4739f121f8972d9a2b11d0a6"
+    },
+    "study/104s/sentence/f1362fa104abe7e22022@f1362fa104abe7e22022653603c848aa359d03adf8280e62066b6d514ba10780": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Studies suggest that any regimen requiring",
+      "sha256": "9a0c21614963f01efffbe3fbd46178e822d07128d5a88744e13b5ceb3572afad"
+    },
+    "study/104s/sentence/bd69528ba22f6495d8c2@bd69528ba22f6495d8c2780dc30e44478e5b277eb4ec587e4d956dd383a5d52d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Decreases in naïve T-cell subsets with",
+      "sha256": "06707359a7a2cf23a391000aa9814ae6c7da2f45fb0c029a4785ffefe4eb5329",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "These changes are linked to the",
+          "sha256": "cb9f8dcc6b879497256e6cdae8b9c9d2e7e529b9288bb76240445adb5e6924de"
+        }
+      ]
+    },
+    "study/104s/row/62e4b860e040411fe063@847ad756e3ffec6cea640bde1dcd2b442b695a03c09cd822ccb04e0e79299acc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Necrotic tissue must be surgically removed",
+      "sha256": "ae2edb32ba1d2f8cebb3b162885ee9ecdcb930a95269a01f3f6c6e8522edfd30",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Necrotizing fasciitis due to mixed aerobic-anaerobic",
+          "sha256": "eecaaf366d5ae8ceb5affb90e4f080132a47a6732b6bde4c900b2307eeffacec"
+        }
+      ]
+    },
+    "study/104s/row/fe435c232605816ee465@a063f71e4e45d24188b1fa3f92e439e4c3886bd98a3f5c4bc2bf0af078c24d21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "About half of all S aureus",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e"
+    },
+    "study/104s/sentence/818143f0f0d1d67a54f1@818143f0f0d1d67a54f11cf7403d8595dc8acd414b4866717b2cf01cd8934493": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1667",
+      "firstSix": "The adage of start low go",
+      "sha256": "ecde4f69c26a27f5a10257af34382b3c7d83bcabd5b23f473ff2d2819849a72a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1670",
+          "firstSix": "However for antibiotics this is not",
+          "sha256": "8ad1f7847803950d099fd7236faac59867315f70c7087ffc95f3a758dbc66077"
+        }
+      ]
+    },
+    "study/104s/row/0ebbb5546e6083f365e6@8f3839f7c988fc3f401b5a9c306b6513ecc8dabf8a4e4f68d3f78fc27a6ac4ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/f095df7c5330c309056d@f095df7c5330c309056d5a5dc5d9f94a156defe7551a632e3dd5478cfaf1dd57": {
+      "source": "Harrison 22e",
+      "locator": "p. 1084",
+      "firstSix": "General treatment guidelines include hydra tion",
+      "sha256": "209eadcf24dcf506b88d3e280aee59b2b717c254ad8104d5f28f7174b12a4c0a"
+    },
+    "study/104s/row/906034b126d52a54e77b@906034b126d52a54e77b29313f814f59c3df16c7e5b03a0d43594af7f9b6b39f": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "BEST PRACTICE ADVICE 4 Fidaxomicin 200",
+      "sha256": "661ae4d31ab77fa0a57f959f5368b8c0e5d20e78a80a9037c2cf17d719038375",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "However given practical considerations vancomycin 125",
+          "sha256": "7d386a75f9586478141b6f24e83ab84031462ba5508fccf9e468d1dda25331ef"
+        },
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "BEST PRACTICE ADVICE 2 C difficile",
+          "sha256": "26e3b184639972744a7ced8b2fd2853d18a461b624c061c425e456ff81b0e9bb"
+        }
+      ]
+    },
+    "study/104s/row/62e4b860e040411fe063@8266ff8454275368008a9d44c1f5b8ac89ee9191e026d5b33c29bfd5c215ed74": {
+      "source": "Harrison 22e",
+      "locator": "p. 1052",
+      "firstSix": "P aeruginosa causes three types of",
+      "sha256": "84c4634b90c779577b38b21c617ea23d30a59d1cb113e34de108068a927919dc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Necrotic tissue must be surgically removed",
+          "sha256": "ae2edb32ba1d2f8cebb3b162885ee9ecdcb930a95269a01f3f6c6e8522edfd30"
+        }
+      ]
+    },
+    "study/104s/row/9a672d7c5f500485f3e5@2e6abd19c709721b8cfe7a60016c853ac3e09b97aeafb9adb889295c38bffa78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "study/104s/row/6dcff2a2ee606e48d7f7@5d302eed72014ca59938dc8f19b99cbbb8634b88ccd9b933798b3084c7538146": {
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
+    },
+    "study/104s/sentence/41ff19d57c48429ed2a8@41ff19d57c48429ed2a83418785e0bceef30f56c3cb2182df16b436b8f9633c3": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Recommendation",
+      "firstSix": "We recommend abandoning use of the",
+      "sha256": "a8f52e70b402f49cca40bcfc0dd898bf6b323aff254c79f7f5799d1b374b4641",
+      "also": [
+        {
+          "source": "guidelines/IDSA-ATS-2016-HAP-VAP-guideline-Kalil-IDSA-web-fulltext.html",
+          "locator": "section: Definitions",
+          "firstSix": "Furthermore in the 2005 document and",
+          "sha256": "32a5182ea97ba949d59feea234150d4c3ea6b875255bf8ca09fe0fd192ce0634"
+        }
+      ]
+    },
+    "study/104s/sentence/f8d232af0f6bcd78c04f@f8d232af0f6bcd78c04f72438add5c45a53ca072402b68e530309d6a41e0fcfe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1019",
+      "firstSix": "The authors preferred antibiotic regimen for",
+      "sha256": "6a7b8c7bc43108a7720783b6e680390c2579c7a2ebd3a003a1d7bead4a17539d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1019",
+          "firstSix": "Counsel travelers on g e Food",
+          "sha256": "6367fe048052c86ba23517bda5e2dda3f37f7696eeab9facb9109fb7b7a64614"
+        }
+      ]
+    },
+    "study/104s/sentence/a8299ed1e9e1b577a94a@a8299ed1e9e1b577a94a3edc408e09ce2c18ad91cc96685e8b39499bf0eaeea8": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "במקרים אלה יש לתת מנת חיסון",
+      "sha256": "e09297ac5aa728df6afd08e5c1a96ee6315c157b5ab4a5b8151a902872d7a53d",
+      "also": [
+        {
+          "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "1.2 החל מפברואר2025 החיסון הנ ל",
+          "sha256": "a928b986bda6667df4b6ce8256b2450ea6b48d4659f17340fce7c5dc9dff22ee"
+        }
+      ]
+    },
+    "study/104s/sentence/471527c49e7bee592de6@471527c49e7bee592de60d8a74587b96c5f0b06323892521aedb2a2442fbfa54": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Bezlotoxumab is no longer commercially available",
+          "sha256": "9dd27c563610f9054c800a235af61c1645af3cc399083ddb32a4908983e6fb29"
+        }
+      ]
+    },
+    "study/104s/sentence/dbefd8e735fc6dd5bf97@dbefd8e735fc6dd5bf9788bab081cdb91339e70c31070fe32670d0beede0b307": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In at-risk patients maintaining good dental",
+      "sha256": "35e71ffffaa0a30505904d7449f99fcb50ca4f803d22f1e7ed4539e0b7b51343",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1048",
+          "firstSix": "Consequently the American Heart Association now",
+          "sha256": "34e59521bf6bb3a790cb58e6c9dde68cd4f0a7d85aa6c9521a827f4ac78aefe1"
+        },
+        {
+          "source": "guidelines/PubMed-25569493-Sollecito-2015-ADA-prosthetic-joints-dental-antibiotic-prophylaxis-abstract.txt",
+          "locator": "section: PRACTICAL IMPLICATIONS AND CONCLUSIONS",
+          "firstSix": "The 2014 Panel made the following",
+          "sha256": "70ae59c7d7e74d22246a6c8d46761efb94f448ecd7d9c5766accb2b5476c5c84"
+        }
+      ]
+    },
+    "study/104s/sentence/cae9c4713f5b9b31e7a1@cae9c4713f5b9b31e7a141c3a0171fd83ba14ee64efd983f5e37d397caf98cba": {
+      "source": "Harrison 22e",
+      "locator": "p. 1045",
+      "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
+      "sha256": "3d177b8b5c94a9d24103e9b8e52ab32a236fe69fe97dbb1e0847c6937ab0e46a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "Empirical therapy for late PVE valve",
+          "sha256": "8adf7a5a2ef8e9f7e98fdf82de8cf596946bbed6294eaa01f9aad40dcfb39300"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1045",
+          "firstSix": "Pending the availability of diagnostic data",
+          "sha256": "dd2e6d5b1734c77249f25b2ef49a0edb6a9b9f2ba7e3bafc8c319d45ce2cc5e2"
+        }
+      ]
+    },
+    "study/104s/sentence/a81caab65c114a42843c@a81caab65c114a42843cb8b14813f04735449e775432930058659f4be90ef027": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Thirty to sixty percent of adults",
+      "sha256": "114e3bb3c60270d2cad92868d9f7411330d4c9c277a57c5b33e1cb96c6c35dfc"
+    },
+    "study/104s/sentence/aaf4fcc48ed62622d4d3@aaf4fcc48ed62622d4d39ca0b7cd8c43bb6acd6838af72e982d609add43f4248": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Older adults with CDI are more",
+      "sha256": "183c70b375422a6445195005acb84aa3acbf251fb857f2714e007a5d952b59c6"
+    },
+    "study/104s/sentence/af3eec82104c45f2d123@af3eec82104c45f2d123c05ef1442a08cc5058ea7c85efc165295f7a92a32b0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1015",
+      "firstSix": "Evidence indicates that a single dose",
+      "sha256": "e76ad66f8d045991183fa29c1d06a6eb16e95210b0f56661e75519e708b5624c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1015",
+          "firstSix": "Booster doses of yellow fever vaccine",
+          "sha256": "0af51b8e0f24bdb1cb703fca84b924e236207e26c5f57d14e586ffab2d07360f"
+        }
+      ]
+    },
+    "study/104s/sentence/6e849d1acf9d7e08911c@6e849d1acf9d7e08911c6ae06c599de0c4f7daa793562fb7cbf81a13efea6a6c": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 9 Prolonged low",
+      "sha256": "c56e16af9122fa9ec7b5555d777bf0f98f04f45393cd8b20c7da4e17aeb4a39b"
+    },
+    "study/104s/row/875abfa4e3369b3db17f@5fbb804c7304060e9b1eb533aa5dce86f71e5e4aeeff36f4e8424fe39f728323": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/128eca6c1bbee24f0769@128eca6c1bbee24f0769487767acd4d1cfe9eb923697fca880869a93cfef3f04": {
+      "source": "Harrison 22e",
+      "locator": "p. 1176",
+      "firstSix": "Oral vancomycin is not absorbed systemically",
+      "sha256": "361f9d99cc5ec775a6a924c0493f9737f25bd839e4ceb5e1b0926bf7b0f407e4"
+    },
+    "study/104s/row/256e22bcf5a3f52d6917@256e22bcf5a3f52d691708a38060c4933290740df7d2437ac6a9082b536c441a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Other pulmonary emboli drug fever 5",
+      "sha256": "b018cdb6f175b0f0aac3244390429bc9e2e8bf381095c84b792d986c3b6bec30"
+    },
+    "study/104s/sentence/7892bd8b4245ec7f8e2f@7892bd8b4245ec7f8e2f0e3e85485e49aadefd945b8070c3af0ce76313161eb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "The setting of frail older adults",
+      "sha256": "3ff6a559edef20193950f159fbd4fc94f4f7415befbda77cdb893d3f76593ac0"
+    },
+    "study/104s/sentence/a24c6401f791677f1fc3@a24c6401f791677f1fc38dad6f9b6708b4c72fce64864355e9144ed4310a0fb6": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "יש להתחסן ב PCV13 PREVENAR בלבד",
+      "sha256": "a23c9e89aa24f3e150198e5a96d1aedfa41d57b540f1da4834ba89f1f77d8b7b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 165",
+          "firstSix": "The US Advisory Council on Immunization",
+          "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4"
+        }
+      ]
+    },
+    "study/104s/sentence/ad3d23e5079ae6816a39@ad3d23e5079ae6816a39a587e070a661a44ea1d7bfe18507fddaeef7c9128e50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "Recent data suggest 18F-FDG-PET/CT can be",
+      "sha256": "edd24ad5312cfa77eefb4b43c4288427f894e0d233eb640092f8336fb1a63a99"
+    },
+    "study/104s/row/adaa9e7e48e17bffa6b6@e55a73b1127c77afaab5857c865771eecc05edb7632f49620b60fdc78c39ac23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/6dcff2a2ee606e48d7f7@425f178aaa275f76708909d8d2a68f7429679d490cd609dbbd14948cc27b5300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+          "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+        }
+      ]
+    },
+    "study/104s/sentence/235f4731aee77398efe5@235f4731aee77398efe520637c39e6220f1cffe8df74f1eca3b9d3e627ac34a1": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Probiotics are not advised to prevent",
+      "sha256": "56daf41c720deba3bf040525ed947ed205bcb72adf3cc8dc685a99c6706e8a65"
+    },
+    "study/104s/sentence/e7298545285fdfa41698@e7298545285fdfa41698ab1116c9e307ddf79052d1ac716b33711efae290dffc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Asymptomatic carriage of C difficile is",
+      "sha256": "ed3aa20f2458b29b63f5cad82a130b78a0ab9eeb04bc9ac5284bcd1ecbf29d8b"
+    },
+    "study/104s/row/f52ba0605339b474939e@a669719f4e62cbd6f66b2439a139b91632d4d83e055cfaae9007e82782627fb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/sentence/8a40c8f4063477fe1270@8a40c8f4063477fe1270eb05dc85bf8a3601855c30610b5b186d44b61736a752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "Discontinuation of catheter and obtaining a",
+      "sha256": "cc9c3850f22e8469248e26e093540f59b376147311a137de1d1ff4d2f09ad107",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "If discontinuation of catheter is not",
+          "sha256": "8990c84e49f793a4d4d630034547ecba4d16956ed10dcd564b3a17968af3c92e"
+        }
+      ]
+    },
+    "study/104s/sentence/9bfb62a1af4b858969bd@9bfb62a1af4b858969bd1cad44f5b24a2a536310fbe342d7fb597ba4b2147602": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "Acute exogenous PJI typically presents with",
+      "sha256": "c781826e992519157da477c7b64eb6a22439173eae75cb4d493f6fbadce5cdf7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1066",
+          "firstSix": "Key findings in chronic PJI are",
+          "sha256": "bdbca58a54080b95f4af39afcb69a4a24ca660427d5f434130dfe3bf1199d404"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1066",
+          "firstSix": "In contrast acute hematogenous PJI is",
+          "sha256": "6e1036d1337c58c7fea68b9e110bf9129f62505500482befa20dc64694c75eaf"
+        }
+      ]
+    },
+    "study/104s/sentence/62a824b1ee6a474b9558@62a824b1ee6a474b9558f23adc6623afb744f8d871d4f999a742058d8b39e76c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Patients with indwelling devices eg urinary",
+      "sha256": "141120a50ec1380bb3a106cedeef6f494f89331ceb63141e372be9837d4b4475",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1670",
+          "firstSix": "Antibiotic and Culture Stewardship Older adults",
+          "sha256": "e97e450f78b0a7ba1d3767b6915eba87330a1a7f3a3b6eda61536016ca122f2f"
+        }
+      ]
+    },
+    "study/104s/row/62e4b860e040411fe063@ce49af575780649e9b9f86668cb12aac2d72b72c3fad33f47696d6d51cc285f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Prompt surgical exploration down to the",
+      "sha256": "e50b89a75daf4c12942a77c4dae52b37a2731da311b9a0f09f409dd8bdec0b09",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Necrotizing fasciitis due to mixed aerobic-anaerobic",
+          "sha256": "eecaaf366d5ae8ceb5affb90e4f080132a47a6732b6bde4c900b2307eeffacec"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Unfortunately they may reveal only soft",
+          "sha256": "93e5a25664c02e137075bf6f2afed8b206f11996fd02def317b44314b33108ad"
+        }
+      ]
+    },
+    "study/104s/sentence/e0688fe92dab26fb14e2@e0688fe92dab26fb14e2b8e34f260af84a3e1f469a0f4837615b5688fc430342": {
+      "source": "Harrison 22e",
+      "locator": "p. 2450",
+      "firstSix": "A UTI in the setting of",
+      "sha256": "6e16d5255da917839370f8b6fc10895880130790b8ea616aa1ac63f19d8ed5cc",
+      "also": [
+        {
+          "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "For adults with sepsis or septic",
+          "sha256": "006342a3315f750ac506fe6e221832ba0444e38650ab2f7fd34ed52505cd66a1"
+        },
+        {
+          "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Common foci of infection that are",
+          "sha256": "2c88ae40e89f931d0663e5da96a6ee47d1ea2f7ff6139891ef771ce0895a97af"
+        }
+      ]
+    },
+    "study/104s/row/35ec50c0490c6d82fa8a@28b0654c90d7834ca73e19f08c73ee0cd706074d12561c3b9395e473b1976b84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "study/104s/row/9a672d7c5f500485f3e5@f1b921ffa4cc0bed68f0b3840000852789669b97e0e062ec8a4d3149a6e44ebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "Linezolid can substitute for vancomycin",
+          "sha256": "a0e0b20aebc8251664c97322f7442c548c305ca11867de93e4c9c210f759af1b"
+        }
+      ]
+    },
+    "study/104s/row/92526a273387044e3cbd@f0ee033bf8568f1168508a902ae4ef8e726c7cac9b41af8de3f42609be8d31d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "For severe penicillin allergy use vancomycin",
+      "sha256": "5c59fbad3e507cd8c16c00e1c425a090dd79cf4543663233169fe1d199c8ba6d"
+    },
+    "study/104s/row/8d0813fcbc28f906d19c@8d0813fcbc28f906d19c44e3d584b26d4220274f22bd9f48db84cd63af6e3c7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "ID consult for MDRO Catheter-associated urosepsis",
+      "sha256": "3f6e0b0242ef3ba06151645949a58fdde9da977e267b1809dad3af15b5a8aa20"
+    },
+    "study/104s/row/071d52f4dd735cde84b4@803ea859298c72f61b25cf18e04e3c0f5bcf1ac5dafe60bd5a08fb843b69868a": {
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Common bacterial causes of IE in",
+      "sha256": "ffe50fad9647fd1e16c3d23a3447230c8528d3e90db9a2deff8a108dfa920aaf",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "A white blood cell count 15",
+          "sha256": "3992b131a0e6585042e70197efeeb3d1c1ad8e2b2084c81497500f5297958e5d"
+        }
+      ]
+    },
+    "study/104s/row/34d08728d0657f559f0b@71f0c82a21906e5fd7d0d33a128b833c72f90c2986a87a2a09939726146366a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "Short course of oral corticosteroids 5",
+      "sha256": "11b89fbffd60f91c215534ee2906a3d6520457753486740082ac21d26fff22f1"
+    },
+    "study/104s/row/34d08728d0657f559f0b@10b38c9bed3c84ad46362e0d144d0a72e6a0462c018cccc49c61057c71f6dc2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/sentence/976301030926910ba8c5@976301030926910ba8c5b220075693829c1f07b7712ea208dcb1621b88d6a05d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Newer diagnostic tests for tuberculosis eg",
+      "sha256": "c409bbaf34a15d9b6a91037178cc6594fbc0ae6a838054b87491fde7f700d4a9"
+    },
+    "study/104s/row/3817aca7d106e3e9b4a8@131d9eebf27b77044ded22d74d162a521b6755728cae07866537db7395d6549b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/row/d5cc0f2d28ab5ffc5d28@131d9eebf27b77044ded22d74d162a521b6755728cae07866537db7395d6549b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/sentence/10b25eb357231f8a59f5@10b25eb357231f8a59f5a9c6d56229405841a2e6c078aecbe683257fd3985740": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "For adults with possible probable or",
+      "sha256": "16bfa06338db5369e5e03478a51d73ca8c6fad67cc4e455ef220ee269fe9ce73",
+      "also": [
+        {
+          "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "For adults with probable or definite",
+          "sha256": "cb1e64dd3e9bd74bcd3d143169e2538f228adde141b53938f13798eba96c9aa5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1671",
+          "firstSix": "In addition gram-negative bacilli usually from",
+          "sha256": "7a5a4de59b0f74ece6b7b430f2c6a407cb574b141195dee2248942c6ae33e892"
+        }
+      ]
+    },
+    "study/104s/sentence/14a5db58923b1d252e80@14a5db58923b1d252e80de4bfe1fd4c7c197161c2e575295af3eea3e79c12e99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Treatment The risk of acute visual",
+      "sha256": "8272f8db6567ed43614f220542a95dbd7d9b9e444ba84bd41fdd88322edb6da9"
+    },
+    "study/104s/sentence/c09f03c8da5c4c7ba5c5@c09f03c8da5c4c7ba5c5d0ac83bf23fc60c391d7da43cfc7d325e9438f6894bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "However IFGRA requires a single blood",
+      "sha256": "d2464d34f6692cfbb2375d46aeac36b3bf2f14267879f7fdbabe1e4f9a70c1c1"
+    },
+    "study/104s/sentence/1442cf5274c1aa381dc9@1442cf5274c1aa381dc92022f6771345f33a31f1648202752dd85856a611f4b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
+      "also": [
+        {
+          "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "BEST PRACTICE ADVICE 8 Fecal microbiota-based",
+          "sha256": "2aec6a8209f05cb981b0a519e9a74c2c3b71606fff1dd072136be132e2cb6b76"
+        }
+      ]
+    },
+    "study/104s/sentence/237613ff514aecf09a51@237613ff514aecf09a51baa219da8a739be0e520a2d2a35bf644f985038908c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1084",
+      "firstSix": "TREATMENT Clostridioides difficile Infection PRIMARY CDI",
+      "sha256": "97daae782d804205350ec844b719017fedddedf31a8f4fc97e87e22d3b89a125",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1084",
+          "firstSix": "However with the advent of the",
+          "sha256": "4f24c02311879e45b4ea118b0fd4aaefba59c50aac1f35c2ad2df026e52c684c"
+        }
+      ]
+    },
+    "study/104s/sentence/da2f0800392120ed8f3f@da2f0800392120ed8f3fa59d0d0de7f0bcfd29286dcad9eff860929810861eb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1084",
+      "firstSix": "Earlier studies indicated that 15-23 of",
+      "sha256": "919b58645f0686da55ff84dcf44ba05feb0bab70a7d2109e188a53d7e6d88f5d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1084",
+          "firstSix": "However with the advent of the",
+          "sha256": "4f24c02311879e45b4ea118b0fd4aaefba59c50aac1f35c2ad2df026e52c684c"
+        }
+      ]
+    },
+    "study/104s/sentence/0064c4d5ecb010563f07@0064c4d5ecb010563f079b0639f65f871334dd834e064c28adf15b94422124e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "Summary of management of prosthetic joint",
+      "sha256": "4435e4e45de54bd5ab8547788280d93755b2639042a234337bba036fc6172970"
+    },
+    "study/104s/row/fe435c232605816ee465@f9a76bc85f2d2d50735b579ba2de4c2bab2f9cc6c8a7e2d6fe669dae25cc14f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "About half of all S aureus",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e"
+    },
+    "study/104s/row/d5cc0f2d28ab5ffc5d28@28b864097825fd8a06f23d308c7f25724d55f30be301717db8dd2dbd4127d1c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/86aec057c3f2fb817d05@86aec057c3f2fb817d05c97102bcf3843203037425be054b214280c0dfa13266": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Side effects are more common for",
+      "sha256": "c2af43c646d1190c3720fadba86940b0750dcf4669bbb952ac70682eeb1fade6"
+    },
+    "study/104s/sentence/b522e55e4d2de58fb4c7@b522e55e4d2de58fb4c77973a4b08d9c55e1052a68e6dcc8e5a63f4b9f654ef3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1671",
+      "firstSix": "Bacteremia and Sepsis Early sepsis mortality",
+      "sha256": "ab5d7f1e8f7b041c617a70663e51ff65c966e59822cf4d01cee69e3d3d1abbc5"
+    },
+    "study/104s/sentence/d7abee16a8730742ad1e@d7abee16a8730742ad1ef6bf84963e01b1d785dbcb7f096911ab9789db155d1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "The diagnostic sensitivity of a temporal",
+      "sha256": "0b6d3c49b3957626e968797481e4177bc4c76d3bcf9fb62131e20a925a42fbb0"
+    },
+    "study/104s/sentence/94b324f0f19a40749ac7@94b324f0f19a40749ac7965e274185df332420e9bcb1e30ca505fca2363f2292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Finally antibiotics can only reach tissues",
+      "sha256": "5057363485efec946b32b240ed53c0b78a56d4f563629b6822801c0d1e69bbed"
+    },
+    "study/104s/sentence/1dd00c205cf8c92aee21@1dd00c205cf8c92aee2164d4e5789bcb70c8e56e1df121b27ec7b80fb89220d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Slowed gastric motility decreased absorption increased",
+      "sha256": "54d3ffe5c0131da1a1bcbbfc921b5c2f32b1675e8c6b50ebc5d1398d1f0b4aca"
+    },
+    "study/104s/sentence/603376ba6cd5de2cc97c@603376ba6cd5de2cc97c7854f777ddf298a4ef071ed9f66d7a0a6102ed7f5782": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1681",
+      "firstSix": "HAP occurs after more than 48",
+      "sha256": "77aa9d03ddfbde60f70423ee5487c4683a020dc3a68a522fbab30228fffb0bd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "vancomycin 3rd gen ceph and clinda",
+          "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+        }
+      ]
+    },
+    "study/104s/sentence/634896c8bc02ca68c744@634896c8bc02ca68c74454a8e1a3331a142a57925a580eec348f3c760062a9e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/sentence/72b77ddfddcc3be6e09a@72b77ddfddcc3be6e09af9fc10aafe5575b83580ab5b206bf4722f612e9d6fb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/sentence/1ec05f4868f34c7c5563@1ec05f4868f34c7c5563cf64fbca0887e435420d05f850b1aeb406814bc1eb0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Prevention of CDI in high risk",
+          "sha256": "18bbcada7726004c71c26efcc843d3fae73a2a6b09a291c2ac2a890685838a46"
+        }
+      ]
+    },
+    "study/104s/row/45a5a91d3115eea155ca@820d59634126a330ed7b36f970c31cd3df1524895d0beb3cbdfca636e5ac5e6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "In the outpatient setting even mild",
+      "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
+    },
+    "study/104s/sentence/b5a4890b6c4b8f69d240@b5a4890b6c4b8f69d2407a4a8844aae01dc47ba71cbe1411374c07ea9e8c78a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Inflammatory disorders 28 Temporal arteritis/polymyalgia rheumatica",
+      "sha256": "f8e987d4441e752ce6ff8ba6bb2d39012b783f5c574f9cdd05458f9c46523fe4"
+    },
+    "study/104s/sentence/2a7d5661adcb215f11fe@2a7d5661adcb215f11fe157b1d88669a049d7a73e5faa8b07d5d3b8bc8beb81d": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a person with suspected soft",
+      "sha256": "e6fb57f4771c8433f2c8c01ceb3dea44b3adafa5e9641c7c553eea807f0c007d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "Almost universally cultures should NOT be",
+          "sha256": "689348639c5b1d158d040c1fe6128ce5460102f51df6e95804c724dd88df7dc5"
+        }
+      ]
+    },
+    "study/104s/sentence/e394a61379d9b2ba5a3a@e394a61379d9b2ba5a3a847c4065fda7191dc58d9b3958739111f3f7d08ccd39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Even higher doses of 15 mg/kg",
+      "sha256": "b831e7f0dc2ece376723ee8ea74669d6c81aa639b533edf6d10f8be3b9bfc74b"
+    },
+    "study/104s/sentence/683bc140c1b9c5dfefc3@683bc140c1b9c5dfefc36fdaf01f8759be7b25f3e363365bc1bbdc2e1f648782": {
+      "source": "guidelines/PubMed-37550004-2023-EULAR-Imaging-LVV-Update-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "Compared to the 2018 version ultrasound",
+      "sha256": "3bc39e0873521e4e0b41898355a4119ea6c5c8cf11d6c701308d507eb85a2ea9",
+      "also": [
+        {
+          "source": "guidelines/PubMed-37550004-2023-EULAR-Imaging-LVV-Update-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "As an alternative to ultrasound cranial",
+          "sha256": "d3c43143ba8a6a65d39e3b779654c7d2cf90cc3a98a0c1c2c9f97e9cb30a53a5"
+        },
+        {
+          "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "The choice of the imaging modality",
+          "sha256": "bd59a47c3e51e169d38cc4f1a4680f30b70ab5480141ef97276dd5a4d206c860"
+        }
+      ]
+    },
+    "study/104s/sentence/9a444f2d2d2e3079e071@9a444f2d2d2e3079e07176ca89b2891911115aeaf8662a53c628bc3864173ac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/sentence/d94f4053d3ce276dc626@d94f4053d3ce276dc626b171cc59c90298120053ae9e18e7b46a9708bd89550b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "Infections 35 Intraabdominal abscess 12 Tuberculosis",
+      "sha256": "7cfaad82b58f678cb47f1f015cc0b32491f0f662cbdd82633eef8cadd9246a08"
+    },
+    "study/104s/sentence/26605bc1245b3d85148f@26605bc1245b3d85148f49871ebef199ee8a2101d1fab4ea73671308318d31e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "These changes are linked to the",
+      "sha256": "cb9f8dcc6b879497256e6cdae8b9c9d2e7e529b9288bb76240445adb5e6924de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "Decreases in naïve T-cell subsets with",
+          "sha256": "06707359a7a2cf23a391000aa9814ae6c7da2f45fb0c029a4785ffefe4eb5329"
+        }
+      ]
+    },
+    "study/104s/sentence/2538ae67908bac3ea2b4@2538ae67908bac3ea2b455ce6984f357c3b4dff4a856413fe4ee5ae6ba859a37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "Outcomes of serious infection in seniors",
+      "sha256": "3543531731ed5d3b952e4ee7bbb6a8672bc9c60ee9af021a693652e437299f85"
+    },
+    "study/104s/sentence/0fa162945f78b354fc12@0fa162945f78b354fc1289b19918bb904063049d0f53046ca658d96da74c1ff4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1050",
+      "firstSix": "TABLE 134-1 Skin and Soft Tissue",
+      "sha256": "0e72246a9f4e9302a59b1f22a5649d6cf01f18c6b3234af1dc63f4e7c61f3b2b"
+    },
+    "study/104s/sentence/2ed7a0a53bf037c07e69@2ed7a0a53bf037c07e69c45e1b82ac8a210419587f9cf040151d97e487c358c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "IMMUNIZATION AND TRAVEL RECOMMENDATIONS FOR OLDER",
+      "sha256": "63cb191bdaa5b5c0046bbfa82da9b0fec662219b11c682ba7bc077e18f8bf2da"
+    },
+    "study/104s/row/875abfa4e3369b3db17f@4ab9e5d2e4827ebe8545caca85dbda85300b8ea4becc911fc8856d7330caaa8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/3817aca7d106e3e9b4a8@5aac7287b19178d40d277a64f28407906b6e2ef7fac3cf0cca275c55ffc50ffb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/d5cc0f2d28ab5ffc5d28@306341bba672e56ddd68d9c21c5ecc6cd6e3c48cd026970dfa596f113a3d44bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "When future ambulation is not likely",
+          "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+        }
+      ]
+    },
+    "study/104s/sentence/0fe4c4ae4dd693dbd274@0fe4c4ae4dd693dbd274fa01b6236db80774362936808b7c995eb477fb987065": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "Short course of oral corticosteroids 5",
+          "sha256": "11b89fbffd60f91c215534ee2906a3d6520457753486740082ac21d26fff22f1"
+        }
+      ]
+    },
+    "study/104s/row/adaa9e7e48e17bffa6b6@b9944e20f3b2563c3e0b8659873bf4fd97008c72b377289c98249744d0e934f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/4af3bf2a400b609dab60@4af3bf2a400b609dab601e1bff24a8dc8486ee412d2bd36e8d5f033a7f5ed181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1066",
+          "firstSix": "For therapeutic decision-making see below it",
+          "sha256": "990077a0cbcf98bdc66340f3fc813f6b5b307898181dc3f01b1ca78f446ef108"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "Implant retention offers a good chance",
+          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
+        }
+      ]
+    },
+    "study/104s/sentence/a8602855fd11da223139@a8602855fd11da22313987a8a2dcf451a52ed4eb80ce09152779b8ac7e778cc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Treatment The risk of acute visual",
+      "sha256": "8272f8db6567ed43614f220542a95dbd7d9b9e444ba84bd41fdd88322edb6da9"
+    },
+    "study/104s/sentence/0e8a1ebabfccd0f10b69@0e8a1ebabfccd0f10b6945fc304fc01d69570f4f85ed108cbeb848b77025ce8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Primary treatment consists of fluid and",
+      "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69"
+    },
+    "study/104s/sentence/3edc3a3e5cd5f582c06e@3edc3a3e5cd5f582c06e306f7d0cd1f587010e10b490186b3395dc97885b793b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Patients identified with true micronutrient deficiencies",
+      "sha256": "f6c0e792a3e4fc2fc3a7552bf03355ca5c02015b8c38ad3bf53f3ca36c11faf8"
+    },
+    "study/104s/sentence/090b65fd7e6a6a51fdd3@090b65fd7e6a6a51fdd3d5e7164867cc3b0bc263890ef566f55208f8113133e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "The treatment of tuberculosis in older",
+      "sha256": "0f7e85373266032b1cabe57cdcb1f70921309607580aa26ad455cc4ffa999b77"
+    },
+    "study/104s/row/864be948987f32bff848@b81eb378f618db511ae01752fac958951a6e329e7d284b3d390f61be41dca9a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/sentence/4012ee6b339598b645b8@4012ee6b339598b645b853cbec5298ac1f2df83863a2902a38ccaa3bf0837908": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "In people with diabetes peripheral artery",
+      "sha256": "8bcdd6e910616c889408a4a8b5dc42be55f83d12202e53228a9d4e72696f945c",
+      "also": [
+        {
+          "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "While rarely the primary cause of",
+          "sha256": "b6a503dcf32de69c3a47fddd4276b6a114de5fb60d82a669296c63130528b30e"
+        },
+        {
+          "source": "guidelines/ACC-AHA-2024-PAD-guideline-Gornik-fulltext.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "In patients with CLTI duplex ultrasound",
+          "sha256": "138270651a8c293309a8b557c9720dec567ea6603d7ab53e32eebb80c738b8d6"
+        }
+      ]
+    },
+    "study/104s/sentence/acee9455b53e33512451@acee9455b53e33512451dc1c9e265571a23e08569a01adc735b1fc9bcc36e37c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "study/104s/row/d9528d5bddc49e0d5e90@d9528d5bddc49e0d5e90374ec3c9d797dcbad5a1ac126b5b84aa9a6f518a4c8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "source with catheter 3rd gen cephalosporin",
+      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "Early catheter exchange improves outcome Acute",
+          "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1175",
+          "firstSix": "These cephalosporins which include cefoperazone cefotaxime",
+          "sha256": "9df9d18316b03718c438bfe22a587ad13cd6e17f9740da1adb9cbea8e8392570"
+        }
+      ]
+    },
+    "study/104s/row/452d1c8035967847da0f@de9d27e87e55e39283fe6fc711962e856069b9a400cc87ac3f5c4577c5a11918": {
+      "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Patients with low vitamin B12 levels",
+      "sha256": "d8fa79c4bbaf9a83e241769aaf24bfc2b50ffc870ae8b5272200ee8e99037546",
+      "also": [
+        {
+          "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
+          "locator": "section: MEASUREMENTS",
+          "firstSix": "15 patients with low serum vitamin",
+          "sha256": "715408f733f288f6aa62c7404d4251fe6ee728d68397c3d22585acf4262cf4b5"
+        },
+        {
+          "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
+          "locator": "section: OBJECTIVE",
+          "firstSix": "To determine whether immunocompetent elderly patients",
+          "sha256": "e0c70751f42fa57f44835f33ae3c7c8298a993ad9091fad6171df86b42faf56b"
+        }
+      ]
+    },
+    "study/104s/row/48879a6048ef44598b9b@48879a6048ef44598b9b941b7aadb220f9fe9d0c87b3f4ea780d18b56a70af7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Specific micronutrient deficiencies in older adults",
+      "sha256": "803f388315fc5c53d179bd7eb0486e87de714b0fae6887da5aa1c325a1e5dce3"
+    },
+    "study/104s/sentence/f08f9d637201cb9bdbf9@f08f9d637201cb9bdbf94124571c14cba6307905cbf24a7d85ada7c3eb37ade2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "TABLE 104-2 FEVER OF UNKNOWN ORIGIN",
+      "sha256": "85e4d0abc1898b6994e678b0f4649a6543e68a558161ef791aff4251902722a4"
+    },
+    "study/104s/sentence/1dac85f612f28e91b07e@1dac85f612f28e91b07e2a2f5ebc91ef0698ba12a44fa90d1a41bd9c99e3d958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1668",
+      "firstSix": "Specific micronutrient deficiencies in older adults",
+      "sha256": "803f388315fc5c53d179bd7eb0486e87de714b0fae6887da5aa1c325a1e5dce3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "In the outpatient setting even mild",
+          "sha256": "bf2decdff0b10a811cb5b91d2be69cc7c6efbaf4dc144fdde0c241ac87985213"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1680",
+          "firstSix": "The most significant changes are alterations",
+          "sha256": "4b1209a647f6f70d9e702f0304c238b0210baa47035714c15f71ed2b29d68c97"
+        }
+      ]
+    },
+    "study/104s/sentence/1c50b5e4ac71356bf955@1c50b5e4ac71356bf955b9917e82848c31a5e031515e55565c712d6fd6d413c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+          "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "Intraabdominal infection Ampicillin/sulbactam gentamicin or ampicillin",
+          "sha256": "c1d8b83a2cb2b888e2b91ffb39de9c3620952a55c4fd2766b2b145a2f77fc996"
+        }
+      ]
+    },
+    "study/104s/sentence/05549b0b7a0da76ec95d@05549b0b7a0da76ec95d59922a39ca9dcaeeb8954a97b536da9f075666ca3b4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1704",
+      "firstSix": "Instead providers should encourage hydration review",
+      "sha256": "c2317fdac25f2860760fcea2a1e4f1e5e8d37614c5b9dc91cff133f9c5f9be8a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1704",
+          "firstSix": "Consider adjusting medication regimen eg discontinue",
+          "sha256": "43db593a613b19d61738e51786fddce9aa51b3750f1a11444cf0b71a6e45b745"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "Those positive cultures are assumed to",
+          "sha256": "f2db8ba27d9870950f82c4b3ea0d345c7eed0cc796c3535a9c6fd0457a99f3a1"
+        }
+      ]
+    },
+    "study/104s/sentence/8d04662ba07e7637ecbb@8d04662ba07e7637ecbb8a7eb527a98fac6b6b1149377185c747fe534aff7cde": {
+      "source": "Harrison 22e",
+      "locator": "p. 1079",
+      "firstSix": "Norovirus which is highly contagious and",
+      "sha256": "d6e5a958236c1f867e0a3ca71661518ccfef131ba1b4d3de743b3e9e8ed1dd32",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1629",
+          "firstSix": "Incubation period 1 3 days for",
+          "sha256": "bb5084204fa5351a81ef773230c224dfb548ac82f140b73e3151e84bf8a16f0d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1675",
+          "firstSix": "Further such pathogens are commonly the",
+          "sha256": "d024a7b988fe198cc3df1e76f1ae629d5fd83353883f5c797143f9820414271c"
+        }
+      ]
+    },
+    "study/104s/sentence/0ac737476ef87d6f45ba@0ac737476ef87d6f45bac4c97820a0ffafd5d70c08987bd63992ab7764fe511a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Subacute or chronic monoarthritis or oligoarthritis",
+      "sha256": "a17994f5520310e2149a10b8c3872f75bf93c12edd7b716e7bcd958ee255eef2"
+    },
+    "study/104s/sentence/9073c859aa70da83db4d@9073c859aa70da83db4d19c2b783674ac303cb60d9f19e0bbd7a1462fe277b2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1676",
+          "firstSix": "Primary treatment consists of fluid and",
+          "sha256": "efc81d71a311f846dcaaea23fbdf0ad9e4a086d08cdc62d10167f384d3906c69"
+        }
+      ]
+    },
+    "study/104s/sentence/13da501257b108d1e213@13da501257b108d1e213a1da094c18f609caab0747f792d26378d39b87480859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1706",
+      "firstSix": "For residents with an indwelling urinary",
+      "sha256": "580aa9cac2944e33bec232cbb3a27c9eb3bd1a2e78d567f8080a1cf9b04a8304"
+    },
+    "study/104s/sentence/62c5f81b994c1506956f@62c5f81b994c1506956fd46cac2a0a0e79dcd8672d5508f5ba0d3082450f6e2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1689",
+      "firstSix": "Cefepime IV 2 g/8 h 30",
+      "sha256": "4b8e954bf2ed008c4bf45b6a28aed63edbfde7d2e39f6f97bcbd7b52afa69af9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-cefepime-injection-Apotex-2023-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "The serum creatinine should represent a",
+          "sha256": "9cfb2f6754c5257f6ab7d874064b57af6538d816d3c6edef75265a12ebec4f12"
+        }
+      ]
+    },
+    "study/104s/sentence/c24e686abbae15f05bb8@c24e686abbae15f05bb87ba464e13576c70c10cebcb1f02765273447f11e42e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1670",
+      "firstSix": "OPAT is safe and effective therapy",
+      "sha256": "078a230a1d56a9f942238df802bd9a393edc83858932d8fe6d48da86e90842b2"
+    },
+    "study/104s/sentence/c217163bacf345d6b91b@c217163bacf345d6b91b6faf04ef0d175cf11f73c4ba55a7420120d9fc5ca627": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1667",
+      "firstSix": "The components of innate immunity that",
+      "sha256": "2925a54ce46d6e1cac1c4063521a516c84206ba1fcc8694a9f61a0dedb0ca04c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1668",
+          "firstSix": "The slower PMN response leads to",
+          "sha256": "af384cf5f7a7876a7038bc9baeec879e7c5a7c2ad14f9cc66ccb4a60dc7e0512"
+        }
+      ]
+    },
+    "study/104s/sentence/d63b169a1fc752647561@d63b169a1fc7526475618aec2d75e4d1b3e18b1b2e38cfe62944a629ca96f66a": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Recommendation",
+      "firstSix": "were hospitalized and received parenteral antibiotics",
+      "sha256": "25d83835eafc3999782b2874bcdd29d3131bd3ca1eeb93b86112018c2c03bfde",
+      "also": [
+        {
+          "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+          "locator": "section: Rationale for the recommendation",
+          "firstSix": "In patients with recent hospitalization and",
+          "sha256": "29275227f048c9561db295e5ca07fb8528966f80a32ee03570fde1e5d269dc50"
+        }
+      ]
+    },
+    "study/104s/sentence/123c193eb7dab0975fd6@123c193eb7dab0975fd6857187ba894597e4fe22320c3e276d644d97bfbab1e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1669",
+      "firstSix": "For example subtle symptoms often lead",
+      "sha256": "f1895d50d2705a23eb0903b5a7702d5b4fb2cea609f2bf8449cb8e0b5fefa948",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "While a high index of suspicion",
+          "sha256": "277f37f8cd2cf0f8ff6bde3b41846dd5f940084ea0778cdbe4e4211769e57a4c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1669",
+          "firstSix": "Cognitive impairment may also contribute to",
+          "sha256": "b17d4f48c110722e8f778de9d87105635ebe86703529fb586bc42601e1c2a913"
+        }
+      ]
+    },
+    "study/104s/row/192b1b9f02b2cb6ce1c4@38fa7c4b2fe59a5588f599771c38518604f17a51b7e30afeb6dfc966ff182181": {
+      "source": "guidelines/AGA-2026-Fischer-CPU-Cdifficile-adults-fulltext.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "BEST PRACTICE ADVICE 10 Fulminant C",
+      "sha256": "16e68b69ebdcb30ae2e58ec06b4e4b0d07c88c983d2b094d91f573581d5d38a1"
+    },
+    "study/104s/sentence/e29d1656d46edc7e029f@e29d1656d46edc7e029f9dd3ce082b987b21ab3676664db96da8dc1e854bc31a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "Empirical therapy of prosthetic device infections",
+      "sha256": "daf7cdce3b95ffb4070408b3c801559d938370357cab7dc5aa5907e18eca120c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1673",
+          "firstSix": "vancomycin 3rd gen ceph and clinda",
+          "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "In clinically stable patients there is",
+          "sha256": "f81a5fb887eabe3241fdaed8cc48779be10b21b15e8bc9be5ffdce6efdba1956"
+        }
+      ]
+    },
+    "study/104s/sentence/dbc18cf8411f508c73b3@dbc18cf8411f508c73b370f5adbbaf6ea1690c652b1882062f84503a144919c3": {
+      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Prolonged efforts at medical stabilization without",
+      "sha256": "6c8472a8cb7d08157b4564e79bd228db82a997692552adf2438224860fab7772",
+      "also": [
+        {
+          "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "Common foci of infection that are",
+          "sha256": "2c88ae40e89f931d0663e5da96a6ee47d1ea2f7ff6139891ef771ce0895a97af"
+        }
+      ]
+    },
+    "study/104s/sentence/1e96337ecc60fdb93f2b@1e96337ecc60fdb93f2b9def756714873534ecc71a26275d95dd3952f88d586a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "In patients without evidence of endocarditis",
+      "sha256": "3b3baf1ffd6a0c9ab3f4d05ae445d8b95f3f25f960b112c74194b0ad8a9355fe"
+    },
+    "study/104s/sentence/bbcfbcde51b86154415e@bbcfbcde51b86154415e4db11cca8857a0cb15727044a1a0fb8b53f7fa8e0342": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "However features that suggest involvement of",
+      "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Later in the course the classic",
+          "sha256": "1ed1b4848fa1e072217e8e7a2eff46cc6e4fd82b5197fc7afa236cc349bbb847"
+        }
+      ]
+    },
+    "study/104s/sentence/03a6b14835a1ae53f11b@03a6b14835a1ae53f11b262d6e1e26ce75e06a843c0ae0ec3377b1bec1601906": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/sentence/2d2d51d0e9a916563e2b@2d2d51d0e9a916563e2bc4c304c4d11b2ff3005c474b0483c45f18ceb58ac968": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "However features that suggest involvement of",
+      "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119"
+    },
+    "study/104s/sentence/6400eb7554407ad249d9@6400eb7554407ad249d9e9e66852f5f3bf08e3b4db4d344e59074037d9170498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/sentence/4ea43e3901d1549c8f51@4ea43e3901d1549c8f51917a2fa1a4ffa05a882d0321fbfdf8e1f69bbb480b9f": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "However features that suggest involvement of",
+      "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119"
+    },
+    "study/104s/sentence/e61c2bc23b46dc7824f7@e61c2bc23b46dc7824f77493d17c1380b210d0a01c788f3f1ae93394839efd8c": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Prompt surgical consultation is recommended for",
+      "sha256": "15d65d056c6505d57b6c110279d517a7df720c8214bf33559446e27548f52578"
+    },
+    "study/104s/sentence/914d31f864c882e7a938@914d31f864c882e7a93879080c9cf065579affb0604352f43eee731866d7154b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "A thorough history and physical examination",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45"
+    },
+    "study/104s/sentence/f7f2fdde2f2a442e32f3@f7f2fdde2f2a442e32f3859ac6123d32317cb8b15dc3e1f355dbe156eaa2fe6d": {
+      "source": "guidelines/IDSA-2014-SSTI-guideline-Stevens-CID-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "However features that suggest involvement of",
+      "sha256": "ff59241d4e46a14baea7885457876364b7ce1c414649ea7749644f4589637119"
+    },
+    "study/104s/row/875abfa4e3369b3db17f@9e8cc8e1fdff0c211680974752ed0f5f0e56112cb910978a9f2f2af19a8422fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/d5cc0f2d28ab5ffc5d28@9e8cc8e1fdff0c211680974752ed0f5f0e56112cb910978a9f2f2af19a8422fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/3817aca7d106e3e9b4a8@f767b0eae7d96761e6e6f9d555fc812cb81825dbfe610572aee8c726039d7af8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/864be948987f32bff848@a820d5759a4ebf8540e9f9117a3a8aa33a8e583101cb69080f47c8b5a6899804": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/3ce6a7655ae6c98815a9@a55a65cafc8546ecb0337ac9800768fd6f72a9f1ea893859a25352ef549f51b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1051",
+      "firstSix": "Hot-tub folliculitis is caused 1051 by",
+      "sha256": "ad658119c7560c9f3f183b771efeb73ec6f45fa05006204b29639b2d8da5bc7a"
+    },
+    "study/104s/row/92526a273387044e3cbd@af79839c075eeb6e8c2f6af63e2e8b7098466a4842774a42d1370a6f00c29d83": {
+      "source": "Harrison 22e",
+      "locator": "p. 991",
+      "firstSix": "If the patient is 50 years",
+      "sha256": "4d0e5d579c0505c7c0c09258a6315ae6bf977c42ae3a444afd8493870d3e4467"
+    },
+    "study/104s/row/62e4b860e040411fe063@cb140fa77b6c6100e10e2ba4c45cb39c968c39b9f13766e707a00870510e3cb1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Necrotizing fasciitis caused by S pyogenes",
+      "sha256": "34ecb51e6585369779ab243cd144069dc2c656c99ba1e597a98744a6a8a93723",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Infections in the first category often",
+          "sha256": "c6a32a77038640bb58cfc891e8110a5b5e69159f65521a648f8feb387977951f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1053",
+          "firstSix": "Affected patients present with only severe",
+          "sha256": "f6872e9e8bd8464f9d086d76ec0ce2ae966ae3876087362a41c6817a28d2daff"
+        }
+      ]
+    },
+    "study/104s/row/adaa9e7e48e17bffa6b6@7085174566c3572b13e5223a44be4923565042c71b18146b48210d214c18fd01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1067",
+          "firstSix": "However for patients with severe comorbidity",
+          "sha256": "61c546d1a65ced5e32d19026a777d3d755cbd72f29431d5b55c25e7e9793bd78"
+        }
+      ]
+    },
+    "study/104s/row/34d08728d0657f559f0b@d9cc7aaff5b1e90b25e3b9dfe8223dc84bcc6f66e9ff80dfb3e5a3f5987215f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/row/f52ba0605339b474939e@168c78f3e39028f3976aa0ebe1101e906e3a6fc975055d6609b60541e3c3dfee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "TABLE 104-1 SUGGESTED EMPIRIC ANTIMICROBIAL THERAPY",
+      "sha256": "32fbdf865a816763c006acfce3d66f9fa6f8375023a16c4de5c060e974d6b13f"
+    },
+    "study/104s/row/9fd6f866134b15d1609d@c03020ca6ff9d620c03cfc41b3a3e7f1cd30e543f0928149a4f3b3f04df21bca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "ID consult for MDRO Catheter-associated urosepsis",
+      "sha256": "3f6e0b0242ef3ba06151645949a58fdde9da977e267b1809dad3af15b5a8aa20"
+    },
+    "study/104s/row/479f6fcbbac63b191f9f@adf7858959b1a3aa76444cb16b70f6746104fbccc451a0d41b7ebf4ab18cc644": {
+      "source": "Harrison 22e",
+      "locator": "p. 1053",
+      "firstSix": "Spontaneous nontraumatic gangrene among patients with",
+      "sha256": "5e186a0240d997e12e5692f8c221c3730866e4b2bc055ce3d3b8e50353909477"
     }
   },
   "corrections": {
@@ -495849,8 +498383,8 @@
       "change": "c8cb34a78a444e48529edc5515819f92ea31e4de91f1b11990e5698e6fa53aab"
     },
     "study/104s": {
-      "issue": "Audit-B-metric",
-      "change": "ac39de95e0c64b845e1c124fb2ede5b25f94bbf927de10011ad266d6ac6bf618"
+      "issue": "summary2-2612/s104/104s",
+      "change": "495d6f5eaf5d15853c00fa8c1374b79edfa0636e7cceb2c44dfd3e6515d40f98"
     },
     "study/106s": {
       "issue": "lost-facts-2612/106s",
