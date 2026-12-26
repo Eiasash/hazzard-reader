@@ -463922,26 +463922,6 @@
         }
       ]
     },
-    "study/articles/row/2d4f44f8cc9685e1ba35@2d4f44f8cc9685e1ba35aa46757eed07541aedca31f2348c7a94cb011098bcde": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Table 13.2 Framework for considering treatment",
-          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
-        },
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Multiple means at least three but",
-          "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
-        }
-      ]
-    },
     "study/articles/sentence/bb4a4228b533f7869a6b@bb4a4228b533f7869a6bdfa609d73a122880a5a2cb69b056ba915fdfe7205a79": {
       "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
       "locator": "PDF p. 14",
@@ -469342,12 +469322,6 @@
       "firstSix": "Avoid except in FDA-approved indications such",
       "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
     },
-    "study/articles/sentence/ff51cbf48213a2a3cd76@ff51cbf48213a2a3cd7630065ba21b9b49777c4ba4865dbfb785c5b0413c7aa6": {
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "E 13.14c Simplify complex treatment plans",
-      "sha256": "cedb461a4ddef6bac701e03132de96cb060d786e43d7a17e4d44f920cacdb263"
-    },
     "study/articles/sentence/cc285d969f2ec11c5697@cc285d969f2ec11c5697250c584f388043a5dac277b105a3bf10de2b01a48656": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
@@ -470391,6 +470365,66 @@
       "locator": "section: BIOMARKER CATEGORIZATION",
       "firstSix": "We recommend as a minimum requirement",
       "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e"
+    },
+    "study/articles/row/b83af406369ba703e1fd@b83af406369ba703e1fddc44d6508eb487969f4e33145f57eba83a7d39f2e42e": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Table 13.2 Framework for considering treatment",
+          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+        },
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Multiple means at least three but",
+          "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
+        }
+      ]
+    },
+    "study/articles/sentence/5726203785a239b6d36b@5726203785a239b6d36be3294ad1b4d1a7ec4e1421ce0b65ef0af61d7f0fec9e": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A1C results may be inaccurate in",
+      "sha256": "9e427a37b825c523f6df55b8f59aafac54583eb2898c7106fec328c3dc4ce390",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Conditions affecting red blood cell turn",
+          "sha256": "785495c57bd898bfa251cdde0f6220b98b1e43ed7c5ca0209b927b0baf01e921"
+        },
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "In these instances blood glucose monitoring",
+          "sha256": "68dec8f5c99935248571c99143779741ab4ab6fa74e412b15b561696f29b24d6"
+        }
+      ]
+    },
+    "study/articles/sentence/f22538824a7587a950cc@f22538824a7587a950cc174bd84d50ed504e11a40d32f57e2af94f8bd05a5b2a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Table 13.2 Framework for considering treatment",
+          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+        },
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Multiple means at least three but",
+          "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
+        }
+      ]
     }
   },
   "corrections": {
@@ -502620,7 +502654,7 @@
     },
     "study/articles": {
       "issue": "law-2612/sarticle/articles",
-      "change": "21364ffa4550b06728a9778c753501e5f672e2a58fe0e371bf8745f42ec027c8"
+      "change": "1fbe88e3193c76676a0abfc1071ec8350f612d371f1553618115075e7d8d242a"
     },
     "study/law": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04",
