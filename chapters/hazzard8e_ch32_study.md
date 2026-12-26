@@ -159,7 +159,7 @@ Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 3
 **Algorithm — evaluation and management of salivary hypofunction (p. 457–458)**
 
 ```flow
-Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop, lower, switch or split the drugs that dry the mouth
+Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop or switch the drugs that dry the mouth, or lower or split their doses
 Does the salivary gland still work?
 yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID
 no: Give saliva substitutes, rinses and moisturizing gels, and frequent sugar-free drinks without gas
