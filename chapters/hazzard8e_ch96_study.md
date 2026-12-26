@@ -65,8 +65,8 @@ A fall at 48 hours is too early without recent heparin. A long aPTT fits heparin
 
 **The steps**
 
-1. Score with the 4Ts. A low score needs no laboratory test.
-2. At an intermediate or high score, stop all heparin, also low-molecular-weight. Start another anticoagulant if the bleeding risk does not outweigh the clotting risk.
+1. Score with the 4Ts: thrombocytopenia, timing of the fall, thrombosis, and no other cause. A low score, 3 or less, needs no laboratory test.
+2. At an intermediate or high score, 4 or more, stop **all heparin at once**, also low-molecular-weight, and do not wait for the test. Start another anticoagulant if the bleeding risk does not outweigh the clotting risk.
 3. Test for the antibody by immunoassay: sensitive, not specific. The **serotonin release assay** is the most specific.
 4. Give no platelets routinely.
 5. Give no warfarin until the platelets have recovered: alone it may cause venous gangrene.
@@ -146,9 +146,9 @@ Platelets may work poorly even when their count is normal.
 - **Nitrates, calcium channel blockers and SSRIs** may also inhibit platelets.
 - **Kidney disease** and chronic **liver disease** may impair platelets too.
 
-Clopidogrel raises the blood level of repaglinide 3.9 to 5.1 times, which can cause hypoglycemia. Avoid the pair.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1511">Hazzard pp. 1511–1513</a>, <a href="?chapter=96#p1515">p. 1515</a>; Harrison 22e, pp. 474–475, 932, 936; Plavix (clopidogrel) label (FDA), 2025; Repaglinide label (FDA), 2025</p>
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1511">Hazzard pp. 1511–1513</a>, <a href="?chapter=96#p1515">p. 1515</a>; Harrison 22e, pp. 474–475, 932, 936</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b80e76fc9d76538fb9789ac7">Asked 1x · 2023</a></p>
 
 ## Who will clot, and which cause is behind it
@@ -213,7 +213,7 @@ Otherwise a drug generally works better: low-dose unfractionated heparin, low-mo
 
 After hip or knee replacement or hip fracture surgery, use both<span class="study-source-link"> (duration: <a href="?chapter=14">chapter 14</a>)</span>.
 
-After a stroke, stockings do not prevent clots<span class="study-source-link"> (<a href="?chapter=62">chapter 62</a>)</span>. Compression stops once he is mobile, goes home or reaches day 30, whichever comes first<span class="study-source-link"> (NICE, 2018)</span>.
+After a stroke, stockings do not prevent clots<span class="study-source-link"> (<a href="?chapter=62">chapter 62</a>)</span>. For a stroke patient who is immobile, consider **intermittent pneumatic compression**. Stop it once he is mobile, goes home or reaches day 30, whichever comes first<span class="study-source-link"> (NICE, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1522">Hazzard p. 1522</a>; NICE guideline NG89 (venous thromboembolism), 2018; Teasell et al., Stroke Rehabilitation Clinician Handbook, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-15cb6cf6f024d61f71bb1c94">Asked 1x · 2021</a></p>
@@ -311,9 +311,13 @@ An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), 
 | Dabigatran | 150 mg twice daily, after 5 days of parenteral therapy. | Avoid if CrCl is below 30 mL/min. |
 | Edoxaban | 60 mg daily, after 5 days of parenteral therapy. | 30 mg daily if CrCl is 15 to 50 mL/min, weight is 60 kg or less, or with certain P-glycoprotein inhibitors.<br>Avoid below 15 mL/min. |
 
+**From age 75 a DOAC does better than warfarin for a clot**: fewer new clots and fewer major bleeds.
+
+Before an anticoagulant, and from time to time on it, check kidney and liver function, platelets and all his drugs.
+
 Only apixaban and rivaroxaban work **from the first tablet**.
 
-Apixaban 2.5 mg twice daily for at least two of age, weight and creatinine belongs to atrial fibrillation and does not treat a clot<span class="study-source-link"> (<a href="?chapter=77#p1205">chapter 77</a>)</span>.
+Apixaban 2.5 mg twice daily belongs to atrial fibrillation, with at least two of these: age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or more. It does not treat a clot<span class="study-source-link"> (<a href="?chapter=77#p1205">chapter 77</a>)</span>.
 
 After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice daily or rivaroxaban 10 mg once daily<span class="study-source-link"> (Harrison 22e, p. 953, 2025)</span>.
 
@@ -347,9 +351,9 @@ An unprovoked clot recurs in nearly 20% at 2 years and 30% at 8 years. Treat lon
 
 After stopping, under 3% a year recur if the trigger was major surgery or trauma. After minor surgery, a long flight or estrogen, or without a cause, 3% to 8% do.
 
-> Current practice (not the book): Exam: provoked, 3 months; unprovoked, longer if the bleeding risk allows. Now: these words are dropped. After a first PE, consider treatment without an end date also when the trigger was minor and passing, or persists. <span class="study-source-link">— Harrison 22e, p. 2163, 2025</span>
+> Current practice (not the book): Exam: provoked, 3 months; unprovoked, longer if the bleeding risk allows. Now: the words provoked and unprovoked are dropped. After a first PE, consider treatment without an end date also when the trigger was minor and passing, or persists. <span class="study-source-link">— Harrison 22e, p. 2163, 2025</span>
 
-**Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a leg clot. Chronic pulmonary hypertension follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
+**Post-thrombotic syndrome** affects 20% to 50%, 1 to 2 years after a leg clot. **Chronic thromboembolic pulmonary hypertension (CTEPH)** follows 0.4% to 6.2% of PEs and, untreated, can lead to right heart failure and death.
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1517">Hazzard p. 1517</a>, <a href="?chapter=96#p1519">pp. 1519–1521</a>; Harrison 22e, pp. 947, 949, 952–953, 2162–2163; ASH guideline on venous thromboembolism in cancer, 2021; Eliquis (apixaban) label (FDA), 2025; Israeli apixaban guide, 2026; Xarelto (rivaroxaban) label (FDA), 2026; Savaysa (edoxaban) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026</p>
 
@@ -373,7 +377,7 @@ The reversal agent depends on the drug he takes **now**: check it and the time o
 | UFH or LMWH | Protamine sulfate | It neutralizes UFH, but LMWH only partly. |
 | Warfarin | Four-factor prothrombin complex concentrate (PCC) plus vitamin K | In serious bleeding give PCC at once, with 5 to 10 mg of vitamin K by slow IV infusion.<br>Vitamin K alone takes about 24 hours.<br>Plasma is slower. Use it only when there is no PCC. |
 | Dabigatran | Idarucizumab | For life-threatening or uncontrolled bleeding, or before emergency surgery. |
-| Rivaroxaban or apixaban | Andexanet alfa, or four-factor PCC if unavailable | For life-threatening or uncontrolled bleeding. |
+| Rivaroxaban or apixaban | **Exam:** andexanet alfa, or four-factor PCC if unavailable.<br>**Now:** four-factor PCC. | For life-threatening or uncontrolled bleeding. |
 
 > Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
 
@@ -409,7 +413,7 @@ An injured vessel wall, slow flow and blood that clots too easily (Virchow's tri
 |---|---|---|
 | Platelet fall after a drug | Within 24 hours: antibody already there.<br>Day 3 to 10: immune recall, as with trimethoprim-sulfamethoxazole.<br>After 2 weeks: marrow, or a new antibody. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a></span> · <span class="exam-chip">2026</span> |
 | Antiphospholipid syndrome | An unexplained lowest platelet count of 20 to 130 G/L scores 2 points toward classification.<br>Repeat a positive antibody test after at least 12 weeks. | <span class="study-source-link">Harrison 22e, p. 2838, <a href="?chapter=96#p1516">p. 1516</a></span> · <span class="exam-chip">2026</span> |
-| Heparin-induced thrombocytopenia (HIT) | It typically starts 5 to 14 days after heparin, with clots rather than bleeding.<br>Stop all heparin and give another anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>, Harrison 22e, p. 948</span> · <span class="exam-chip">2022</span> |
+| Heparin-induced thrombocytopenia (HIT) | It typically starts 5 to 14 days after heparin, with clots rather than bleeding.<br>Stop all heparin at once and give another anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>, Harrison 22e, p. 948</span> · <span class="exam-chip">2022</span> |
 | Wells points for pulmonary embolism | 3 each: signs of a leg clot, embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> · <span class="exam-chip">2021</span> |
 | Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, active cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Wells score: likely or not | Deep vein thrombosis (DVT) is likely at 2 or more.<br>Pulmonary embolism (PE) is likely above 4. | <span class="study-source-link"><a href="?chapter=96#p1517">p. 1517</a>, <a href="?chapter=96#p1518">p. 1518</a></span> |

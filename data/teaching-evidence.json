@@ -438045,18 +438045,6 @@
       "firstSix": "For secondary VTE prevention after 6",
       "sha256": "4fad4715060df1efcce119960a5f3b69b9a37e728517f548d0ddd62137b0e4a2"
     },
-    "study/96s/row/8d81d5d131f7a71e36c9@be3972b61bf0671aaedc0022147f3cb01843eadb9c92771c232ea9223b03039f": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "Typically HIT occurs 5-14 days after",
-      "sha256": "9dc62ee17f9e3b69ac298324c419d25269d7532cab56a6da0fd78fb5c77d1c90"
-    },
-    "study/96s/row/8d81d5d131f7a71e36c9@bee8b8dffb0cde7ce81b9e4e30a95173260df235b7021f92fc344e2f17d0adbe": {
-      "source": "Harrison 22e",
-      "locator": "p. 948",
-      "firstSix": "Heparin should be stopped in patients",
-      "sha256": "43d30b3e1dd582204e12711848a752cb7592539b629204eede27cdaffe7ebf41"
-    },
     "study/96s/row/949bc6f3c641480de9ba@1468988275f8426cc8cc9b2fe1c7f81f5224f17fb337741fda15e91602b0409a": {
       "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
       "locator": "section: dosage_and_administration",
@@ -487452,12 +487440,6 @@
       "firstSix": "TABLE 96-2 PATTERNS AND EVALUATION OF",
       "sha256": "001f6512eeb8cc4bec93688b8803571408b182460845bdaa519e73ff8af98705"
     },
-    "study/96s/sentence/67d83b7f1a68b6accccd@67d83b7f1a68b6accccdb9ef2ed87753199ddeab1ae360e1a35f71c1df929241": {
-      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In patients with suspected HIT and",
-      "sha256": "e33853035e0b0e74f2b26a98c4526ac456cf1b591d4c3df341413b353b5da432"
-    },
     "study/96s/sentence/0ba3111059b95060a076@0ba3111059b95060a0765c9fc97a6042b7c358cb9301dbcd92fb39960a080360": {
       "source": "subspecialty/2021_paper.pdf",
       "locator": "PDF p. 9",
@@ -487814,20 +487796,6 @@
         }
       ]
     },
-    "study/96s/sentence/2a243dbe7a022331c3ec@2a243dbe7a022331c3ec7f965a0781752f01bba75232693fba1aab5ebedcfcc2": {
-      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-      "locator": "section: use_in_specific_populations",
-      "firstSix": "8.6 Renal Impairment Reduction of Risk",
-      "sha256": "06e49102084a7fa58e95a88a0b51600482fabec135177b4f021393391dddd013",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "2.1 Treatment of DVT and PE",
-          "sha256": "234800092bf4b97be2970c45599e148ce92410e55c66c26e51ced3ba965db336"
-        }
-      ]
-    },
     "study/96s/row/77c2aab88015ce8e3412@96e02fe49286346dc5a24c2d5c90183aaf62aad6078081a7772e27841122110b": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
@@ -487880,26 +487848,6 @@
       "firstSix": "When platelet counts are 20 to",
       "sha256": "d0294b3fe949b2b3fa576bb2c0e27c1907a62cb371ae8a1c26f0452bffdcf385"
     },
-    "study/96s/sentence/71b0c2385c12188731be@71b0c2385c12188731be2a89e8295a4ab15c2ee1ac1df95b4c4ae602f5c4a885": {
-      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In patients with suspected HIT and",
-      "sha256": "203a2aa914519c54d23f7b363cc79c01ff78a24568ba7c7a6855deaa66cfb4ec",
-      "also": [
-        {
-          "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "In patients with suspected HIT and",
-          "sha256": "70ef34fdab108eac95bef23c0e66ebb9f81b103a58b3522674e7025204520685"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 923",
-          "firstSix": "HIT antibodies cross-react with LMWH and",
-          "sha256": "e32fca74971a1da7520b3a5640b10d5354f8c91b6e2785f915e80170f5ef2a4a"
-        }
-      ]
-    },
     "study/96s/row/6490e87cdd797d5a9fe8@969e1d12ae570a7671d4fc382b308a0291db7517b721c277ee28d5b8826b055e": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
@@ -487913,12 +487861,6 @@
           "sha256": "d5108cc59abc0e173ce1d402a61ee1256b0377e121a351ea13b50b325c87c324"
         }
       ]
-    },
-    "study/96s/sentence/c594ec8dc496c88aaf28@c594ec8dc496c88aaf2877f61a7ab48deff648834dd33af67df60d5dc2f660c9": {
-      "source": "guidelines/FDA-label-Plavix-clopidogrel-Sanofi-2025-openFDA.json",
-      "locator": "section: drug_interactions",
-      "firstSix": "Avoid concomitant use of repaglinide with",
-      "sha256": "c49c31ec2387b0abb22d2827b28087b24d409f06e1bed42d07567fec12010eee"
     },
     "study/96s/sentence/1f570b9c9e6bdb8fa2cd@1f570b9c9e6bdb8fa2cdc310d6fbbe4314fe3b868ed56258e1c87ba66994d2c0": {
       "source": "Hazzard 8e",
@@ -488022,45 +487964,11 @@
       "firstSix": "Benefits of whole-leg CUS are the",
       "sha256": "c134e15ec810af9d4a9f0fa5ebf7bebf7b9b773ab803858de196fd781be17eb0"
     },
-    "study/96s/sentence/264839e16363c567373a@264839e16363c567373acf2086846f7fb0ec90f0b638949304d29257a08fe5e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1517",
-      "firstSix": "Chronic thromboembolic pulmonary hypertension CTEPH is",
-      "sha256": "6df9062f5a8f635f44684235b487d37ab72fb88cf1c9282b3c6ace15cabcec6b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1517",
-          "firstSix": "If left untreated it can lead",
-          "sha256": "1425b5246f7f6a6a6779ce3795afeaaf8c94a176c0c461f04d9191ad1de4a903"
-        }
-      ]
-    },
-    "study/96s/sentence/e3e8fe247d2a03ee3147@e3e8fe247d2a03ee3147f4e14ee1e2c853c5fbe1b548bf1ed82777198e480cc8": {
-      "source": "guidelines/FDA-label-Plavix-clopidogrel-Sanofi-2025-openFDA.json",
-      "locator": "section: drug_interactions",
-      "firstSix": "Plavix increased repaglinide exposures by 3.9-fold",
-      "sha256": "688a9887e47bb2fae4c0c9fc4905d4a32453654638bc8abc10c64686102b701d",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-repaglinide-polypharmacy-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "5 WARNINGS AND PRECAUTIONS Hypoglycemia Repaglinide",
-          "sha256": "f7bc29ccdd2e98295f08fa418ff529ddea6e93327f1a7c9202cbd9a112a58129"
-        }
-      ]
-    },
     "study/96s/sentence/147d3d034a26a00b8aca@147d3d034a26a00b8aca36e28054ca2d44f6731da9176145de641efa99d96cbd": {
       "source": "Hazzard 8e",
       "locator": "p. 1511",
       "firstSix": "Older adults with an acquired coagulation",
       "sha256": "fae8ced7327333e37b496744cbc4b71f0526ae1de0a9bc0a7c271e01992323f8"
-    },
-    "study/96s/sentence/d977d0b9626c7d1be406@d977d0b9626c7d1be4067440b5c6dd2f219a0b8d8052304f471d6316b19cf009": {
-      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
-      "locator": "section: 1.4.5",
-      "firstSix": "When using intermittent pneumatic compression for",
-      "sha256": "40397569ac662ea6ee0565d15f48bfdf385f9caeec7e9574cf9f5f7e0fd32241"
     },
     "study/96s/sentence/da8a2fef46c179a717b2@da8a2fef46c179a717b2e7f5be0eccd39b2589aa4f9e3a3eb2ce25c9ea90fbb3": {
       "source": "guidelines/FDA-label-Jantoven-warfarin-openFDA-2026.json",
@@ -488984,12 +488892,6 @@
         }
       ]
     },
-    "study/96s/sentence/532ad994fb65a25d8455@532ad994fb65a25d84552dd50f061f096eb6c50a93a06ccbf5fe5fce98869f8b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2163",
-      "firstSix": "We should no longer classify VTE",
-      "sha256": "fa3d18f27c1fcec8fabe8bf2489107a6e06800612d371a85c831209742417c5d"
-    },
     "study/96s/sentence/8af16607e1342e3562a2@8af16607e1342e3562a225dea5692524e443ebdaf6693e440cc22452521c7aca": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
@@ -489322,20 +489224,6 @@
         }
       ]
     },
-    "study/96s/row/aaaf2bd1078147b12c17@aaaf2bd1078147b12c1759538f3921da2c5eed60e7cad040ffc62a0348ca3a74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1522",
-      "firstSix": "Andexanet alfa a modified human factor",
-      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 954",
-          "firstSix": "If andexanet is unavailable the results",
-          "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
-        }
-      ]
-    },
     "study/96s/row/616b74ba96383b71799e@49615b6b686790817cd64001658e75ca5b7f1a66d4752f9e7b301bbd76c279f8": {
       "source": "Hazzard 8e",
       "locator": "p. 1520",
@@ -489369,12 +489257,6 @@
           "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
         }
       ]
-    },
-    "study/96s/sentence/23acde283fe202a8c499@23acde283fe202a8c499106cec63e35e159a86556eec16f9d4e1ece045a65aa6": {
-      "source": "Harrison 22e",
-      "locator": "p. 923",
-      "firstSix": "The 4Ts are recommended to be",
-      "sha256": "bfb662faa7461513c48a7382b0aa7d41f604a9a6308e1a5a554e13ed9ba7b66c"
     },
     "study/96s/row/fd5c19d1670679fa8522@fd5c19d1670679fa85224357255a86d1e20e0a0c8ee7ca1dbaa53d9fd456623a": {
       "source": "Hazzard 8e",
@@ -490155,6 +490037,142 @@
       "locator": "p. 923",
       "firstSix": "1 The thrombocytopenia is not usually",
       "sha256": "2ba3a13f18d43acc05bc637a09632cb0223a1de0e40d0393e1aa97edbeb3bb1c"
+    },
+    "study/96s/sentence/c4f3f02f21067edc6512@c4f3f02f21067edc6512b445bf80cd535f5b8d11a6d0179d1294d433ca313eb7": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962"
+    },
+    "study/96s/sentence/de2bd59976901dbb955b@de2bd59976901dbb955bd6cbf6ac74b294ee864920cc04861642291c0581c23e": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 In patients with at least",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1205",
+          "firstSix": "Apixaban reduced the rate of stroke",
+          "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e"
+        }
+      ]
+    },
+    "study/96s/sentence/8b7a4611679bee9c64c8@8b7a4611679bee9c64c89d6916ea6a5307c1cd2affbaad08ea919bc4c00aa568": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "However HIT remains a clinical diagnosis",
+          "sha256": "e900127bdc8355cb162499793c766703fab9fac43c494f243dd3a9a21331f0e0"
+        }
+      ]
+    },
+    "study/96s/sentence/53465d62ea8b406bc076@53465d62ea8b406bc076b4f0ad2c76999eece709bff71d924f80b4dbac71e0c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1521",
+      "firstSix": "As such a baseline assessment of",
+      "sha256": "3d4112e14228a32b0b06013c0ea54a7aec551a247f73ee293ec4505a05ccab33"
+    },
+    "study/96s/sentence/d5ee503ca8ca9b1bfb25@d5ee503ca8ca9b1bfb25a0c0778db0f7bf960cb91b90e4f321e01cecf62f08b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1517",
+      "firstSix": "Chronic thromboembolic pulmonary hypertension CTEPH is",
+      "sha256": "6df9062f5a8f635f44684235b487d37ab72fb88cf1c9282b3c6ace15cabcec6b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1517",
+          "firstSix": "CTEPH is characterized by chronically occluded",
+          "sha256": "e144e939433355484eef05c8e9528d99b7b12d9cb184f0c3b1ff963aa2b9e8b1"
+        }
+      ]
+    },
+    "study/96s/sentence/746cd260c1fba9897214@746cd260c1fba98972148b0fa767bc8c183b73ccf3409d51f33dd38146d2a7fb": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.4.3",
+      "firstSix": "Consider intermittent pneumatic compression for VTE",
+      "sha256": "e12c953bd2d58c714c812ee73c6f999111d5432c1f4146507b28f3234324188a"
+    },
+    "study/96s/sentence/1d768822c601034edbcb@1d768822c601034edbcb32344b528fbcd6cb813e31ba809b6a509f1c1ff1c128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Although there are no dedicated randomized",
+      "sha256": "2a59c65d9ded55c411a03703fd2ce521e3e4db04cead04e63979340c109fab69"
+    },
+    "study/96s/row/acbfee6d3a6a1cab6ea1@be3972b61bf0671aaedc0022147f3cb01843eadb9c92771c232ea9223b03039f": {
+      "source": "Harrison 22e",
+      "locator": "p. 948",
+      "firstSix": "Typically HIT occurs 5-14 days after",
+      "sha256": "9dc62ee17f9e3b69ac298324c419d25269d7532cab56a6da0fd78fb5c77d1c90"
+    },
+    "study/96s/sentence/93820cd3f2969707b894@93820cd3f2969707b8946ea88612c573a6b8dd96c14047048c5f34934a2a8d87": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 Treatment of DVT and PE",
+      "sha256": "234800092bf4b97be2970c45599e148ce92410e55c66c26e51ced3ba965db336"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@6dc2994ca6e72bbe3e7b757d3652fb198402484c619b92e0329d922249f12aeb": {
+      "source": "Harrison 22e",
+      "locator": "p. 954",
+      "firstSix": "If andexanet is unavailable the results",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000"
+    },
+    "study/96s/sentence/68ea1dd26ee7b4deecab@68ea1dd26ee7b4deecabe8ac1cb8925700e3b2df8082b330ba4d83ec5541570f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Terminology such as provoked versus unprovoked",
+      "sha256": "de9639967e92ef5ac7724dd7d280f127b21a22bf6797049553dbf7b60abc7b55"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@86103138d47b46b3962e1994349888e884fe8f5d52eb8f8dbc3efef40bdbf6e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Given the uncertainty of its clinical",
+          "sha256": "bf38a24fb1604dba07fb45523c51650b63cc70ac6aa7076dee974257575666b0"
+        }
+      ]
+    },
+    "study/96s/sentence/03996b168fe8a0fdf1fe@03996b168fe8a0fdf1fef739aeba221c6c280cb00ccc1ddb577a47d0bee240a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "The 4Ts are recommended to be",
+      "sha256": "bfb662faa7461513c48a7382b0aa7d41f604a9a6308e1a5a554e13ed9ba7b66c"
+    },
+    "study/96s/row/acbfee6d3a6a1cab6ea1@87ed321949dfe0cf09cb428e0592337a47b8985508f84e7bf4d1e4970ff69dab": {
+      "source": "guidelines/Cuker-2018-ASH-heparin-induced-thrombocytopenia-BloodAdvances.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Remarks The choice of agent may",
+      "sha256": "966fe87e5ece124850e0d85956f937590828cb55c3e5d8ef18539d2e9da48962",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 923",
+          "firstSix": "However HIT remains a clinical diagnosis",
+          "sha256": "e900127bdc8355cb162499793c766703fab9fac43c494f243dd3a9a21331f0e0"
+        }
+      ]
+    },
+    "study/96s/sentence/ac91bc294f315312d0f6@ac91bc294f315312d0f681b3fab0274397215f898e5559d692112996ef017810": {
+      "source": "guidelines/NICE-NG89-2018-VTE-over-16s-reducing-risk-recommendations.html",
+      "locator": "section: 1.4.5",
+      "firstSix": "When using intermittent pneumatic compression for",
+      "sha256": "40397569ac662ea6ee0565d15f48bfdf385f9caeec7e9574cf9f5f7e0fd32241"
+    },
+    "study/96s/row/37ff56600fd76e978c8b@39ed91fc89836b9bb0f3bb4c99a509988f16e8f512fdb10ac41f1bfa96171b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd"
     }
   },
   "corrections": {
@@ -526779,8 +526797,8 @@
       "change": "9939fa05e963a781912bbc14ca270ab3c47a7469b235553998085996e14a8d09"
     },
     "study/96s": {
-      "issue": "summary2-2612/s96/96s",
-      "change": "cd298b190ffa32426b0fa223d023d054a3e5956b239e47b7bf4f11017e72b7db"
+      "issue": "t1-2612/s96/96s",
+      "change": "c8a33370dd5ab5c5b859d56c9c7f56525b12714473888914fc65f6d17a6c5b7f"
     },
     "study/97s": {
       "issue": "lost-facts-2612/97s",
