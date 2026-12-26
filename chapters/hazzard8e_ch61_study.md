@@ -109,7 +109,7 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 | **Amantadine** | For dyskinesia: it blocks glutamate (NMDA) receptors | Confusion, hallucinations, ankle edema, livedo reticularis. Lower the dose from age 65 and in poor kidney function, and never stop it at once. |
 | **Anticholinergic** | Trihexyphenidyl or benztropine, for tremor in a younger patient, with limited effect | **Avoid it after 70.** It brings confusion, hallucinations, urinary retention and glaucoma, and is linked to freezing. |
 
-**Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone. **Vomiting in hospital:** give ondansetron. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
+**Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone. **Vomiting in hospital:** give ondansetron, **but not to a patient on apomorphine**: together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
 
 **Meals:** protein competes with levodopa for absorption, so he takes it before a meal rich in protein, not with it.
 
@@ -126,7 +126,7 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 | **Panic, pain, low mood or bloating before the next dose** | Wearing-off too, even if he still moves well | Shorten the interval. Do not start an antidepressant for it. |
 | **Dance-like movements when he moves best** | **Peak-dose dyskinesia** | **Make each dose smaller**, if needed at shorter intervals. Or add amantadine. |
 | **Leg movements when a dose starts and ends** | Diphasic dyskinesia | This is not a peak-dose dyskinesia: a higher dose can relieve it. |
-| **Stops moving within minutes, without warning** | A sudden "off" | Inhaled levodopa works in 10 to 30 minutes. Apomorphine works fast but can cause strong nausea. |
+| **Stops moving within minutes, without warning** | A sudden "off" | Inhaled levodopa works in 10 to 30 minutes. Apomorphine works fast but can cause strong nausea. **Ondansetron is contraindicated with it.** |
 | **Painful foot cramp on waking** | Early-morning dystonia | It responds to levodopa: give the extended-release form at bedtime. |
 | **Stiff at night, cannot turn in bed** | The evening dose has worn off | Add or raise a bedtime dose of levodopa. |
 | **One foot always twisted** | Dystonia in one place | Botulinum toxin into the muscle, which it can weaken |
