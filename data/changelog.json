@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1078",
+      "date": "2026-12-26",
+      "changes": [
+        "The highlight menu is one row: Number, Erase and More. More holds the colours, Underline, Note and Erase several. Select text is gone.",
+        "Undo now stands at the bottom, beside Done.",
+        "Numbers follow the page from top to bottom: a highlight added above number 1 becomes the new 1, and the others move up."
+      ]
+    },
+    {
       "version": "v1077",
       "date": "2026-12-26",
       "changes": [
