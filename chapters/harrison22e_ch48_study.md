@@ -95,7 +95,7 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
 | :--- | :--- | :--- |
 | Population prevalence of weekly nausea / nausea + vomiting | 1.9% nausea alone; 1.1% nausea + vomiting | p. 297 |
 | Idiopathic gastroparesis postviral fraction | ~15–20% | p. 297 |
-| Cyclic vomiting syndrome prevalence & CHS criteria | Cyclic vomiting syndrome (CVS) has a prevalence of 1.4%. Cannabinoid hyperemesis syndrome (CHS) follows more than 1 year of heavy cannabis use, at least 4 days weekly. It resolves after more than 6 months off. | <span class="study-source-link">p. 298</span> |
+| Cyclic vomiting syndrome prevalence & CHS criteria | Cyclic vomiting syndrome (CVS) has a prevalence of 1.4%. Cannabinoid hyperemesis syndrome (CHS) follows more than 1 year of heavy cannabis use, at least 4 days weekly. It resolves after at least 6 months without cannabis. | <span class="study-source-link">p. 298</span> |
 | Postoperative & 1st-trimester pregnancy nausea rates | 25% of surgeries; 70% of 1st-trimester pregnancies | p. 298 |
 | Gastroparesis vs pyloric obstruction vomiting timing | Within 1 hour of eating (days-old food if severe delay) | p. 298 |
 | Weekly heartburn/regurgitation prevalence & GERD accuracy | 18–28% weekly; 70% sensitivity and specificity | p. 300 |

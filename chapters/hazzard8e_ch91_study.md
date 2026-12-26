@@ -169,7 +169,7 @@ Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75`
 
 ```flow
 Confirm stage I–II NSCLC with PET/CT and with tissue from the mediastinum
-Can the patient have an operation, by the other diseases and the lung function?
+Do the other diseases and the lung function allow an operation?
 yes: Do a lobectomy, preferably by VATS. In stage II, add adjuvant chemotherapy
 no: Give stereotactic body radiotherapy (SBRT), which controls the tumor locally in over 92%
 ```
@@ -366,7 +366,7 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 | 10 mg/kg every 2 weeks × 12 months | Consolidation durvalumab after concurrent chemoradiation, unresectable stage III NSCLC (PACIFIC) | — |
 | PD-L1 ≥50% | Programmed death-ligand 1 level for single-agent pembrolizumab in driver-negative metastatic NSCLC | — |
 | ≥70 yr | Subgroups: concurrent chemoradiation still helps select fit patients; weekly nab-paclitaxel with carboplatin gave longer survival (19.9 vs 10.4 months) | — |
-| >3 / <3 months | A small-cell lung cancer relapse later than this is sensitive, and an earlier one is resistant. A sensitive relapse gets platinum and etoposide again. |
+| >3 / <3 months | Small-cell lung cancer that comes back after more than 3 months is sensitive, and before 3 months it is resistant. A sensitive relapse gets platinum and etoposide again. |
 | 5.4% | 3-year survival gain from prophylactic cranial irradiation in limited-stage small-cell lung cancer | — |
 | 11.6 vs 8.9 months | Median survival, early palliative care vs standard care (Temel) | — |
 | 69% | Patients on palliative chemotherapy who did not understand it was very unlikely to cure | — |

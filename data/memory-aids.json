@@ -64,7 +64,7 @@
       },
       {
         "title": "Insulin IGF GH signaling",
-        "mnemonic": "Dwarf mice live longer. Early growth hormone takes the gain away.",
+        "mnemonic": "Dwarf size, giant life: dwarf mice live longer. Early growth hormone takes the gain away.",
         "page": "7–11",
         "groups": [
           {
@@ -135,7 +135,7 @@
       },
       {
         "title": "Telomeres and cellular senescence",
-        "mnemonic": "Human cells stop dividing after about 50 doublings.",
+        "mnemonic": "Fifty splits, and human cells stop. Lose p53, and the bare chromosome ends fuse.",
         "page": "13–14",
         "groups": [
           {
@@ -152,7 +152,7 @@
       },
       {
         "title": "Body size and longevity",
-        "mnemonic": "Small animals of a species outlive the large ones.",
+        "mnemonic": "Ponies outlast steeds: small animals of a species outlive the large ones.",
         "page": "14–17",
         "groups": [
           {
@@ -169,7 +169,7 @@
       },
       {
         "title": "Mouse lifespan drugs",
-        "mnemonic": "Rapamycin extends life in both sexes of mice. Acarbose works best in males, and canagliflozin only in males.",
+        "mnemonic": "RACE for long-lived mice: Rapamycin, Acarbose, Canagliflozin, Estradiol (17-alpha). Acarbose works best in males, and canagliflozin only in males.",
         "page": "17–19, 21",
         "groups": [
           {
@@ -211,7 +211,7 @@
       },
       {
         "title": "Progeroid aging syndromes",
-        "mnemonic": "Progeria is a lamin fault. Werner is a helicase fault.",
+        "mnemonic": "Werner cannot unwind: a helicase fault. Progeria is a lamin fault.",
         "page": "20",
         "groups": [
           {
@@ -333,7 +333,7 @@
     "2s": [
       {
         "title": "Longevity and survival curves",
-        "mnemonic": "Most people now reach old age. Ideally, illness is pressed into the last years.",
+        "mnemonic": "Rectangular is robust: most people now reach old age. Compressed is cramped: ideally, illness is pressed into the last years.",
         "page": "23–27",
         "groups": [
           {
@@ -349,7 +349,7 @@
       },
       {
         "title": "Comorbidity vs multimorbidity",
-        "mnemonic": "Comorbidity has one main disease. Multimorbidity has none.",
+        "mnemonic": "Comorbidity has a captain, one main disease. Multimorbidity is a mob, with none.",
         "page": "28–32",
         "groups": [
           {
@@ -397,7 +397,7 @@
       },
       {
         "title": "Socioeconomic aging determinants",
-        "mnemonic": "Wealth says more than income. A warm tie says more than many contacts.",
+        "mnemonic": "Wealth beats income. Warmth beats headcount: a warm tie says more than many contacts.",
         "page": "42–44",
         "groups": [
           {
@@ -515,7 +515,7 @@
     "3s": [
       {
         "title": "Immunosenescence and inflammaging",
-        "mnemonic": "With age, inflammation is always a little on, but the answer to an infection is weak.",
+        "mnemonic": "Old immunity simmers at rest and stalls on attack: always a little inflammation, but a weak answer to an infection.",
         "page": "47–50",
         "groups": [
           {
@@ -531,7 +531,7 @@
       },
       {
         "title": "Pattern recognition receptors and the inflammasome",
-        "mnemonic": "Toll-like receptors on the surface see the coat of a microbe. Those inside the cell see its genes.",
+        "mnemonic": "Toll-like receptors: on the surface they see coats. Inside they read codes, the genes of the microbe.",
         "page": "49",
         "groups": [
           {
@@ -570,7 +570,7 @@
       },
       {
         "title": "Thymic T-cell aging",
-        "mnemonic": "The thymus turns to fat, so new T cells are few and memory cells take over.",
+        "mnemonic": "Few rookies, many veterans: the thymus turns to fat, so new T cells are few and memory cells take over.",
         "page": "52–58",
         "groups": [
           {
@@ -742,7 +742,7 @@
       },
       {
         "title": "Gender mortality gap trends",
-        "mnemonic": "Smoking and alcohol widen the gap between the sexes.",
+        "mnemonic": "Smoke and spirits stretch the gap between the sexes.",
         "page": "85–87",
         "groups": [
           {
@@ -776,7 +776,7 @@
       },
       {
         "title": "Health-survival sex paradox",
-        "mnemonic": "Women live longer but with more illness.",
+        "mnemonic": "Women outlive and out-ache: they live longer, but with more illness.",
         "page": "92–94",
         "groups": [
           {
@@ -827,7 +827,7 @@
       },
       {
         "title": "Weathering and equity interventions",
-        "mnemonic": "Years of disadvantage wear the body down. Help is possible at every level.",
+        "mnemonic": "Weathering: years of disadvantage wear the body down. Help is possible at every level.",
         "page": "100–102",
         "groups": [
           {
@@ -913,7 +913,7 @@
       },
       {
         "title": "Carotid stenosis imaging rules",
-        "mnemonic": "If the patient would not have the operation, do not order the scan.",
+        "mnemonic": "Won't cut? Don't scan: if the patient would not have the operation, do not order the test.",
         "page": "112–113",
         "groups": [
           {
@@ -931,7 +931,7 @@
       },
       {
         "title": "Shared decision outcome domains",
-        "mnemonic": "Share the decision: longer life, comfort, thinking or movement.",
+        "mnemonic": "Not boss, not buffet: share the decision between longer life, comfort, thinking and movement.",
         "page": "111, 113",
         "groups": [
           {
@@ -949,7 +949,7 @@
       },
       {
         "title": "Advance care planning steps",
-        "mnemonic": "Advance care planning in small steps: readiness, surrogate, values, a written record.",
+        "mnemonic": "RSVP for advance care planning: Readiness, Surrogate, Values, Put on record.",
         "page": "113–115",
         "groups": [
           {
@@ -1427,7 +1427,7 @@
       },
       {
         "title": "Level of arousal",
-        "mnemonic": "Obtunded patients drift off unless stimulated. Stupor needs vigorous stimulation.",
+        "mnemonic": "Lethargic still listens. Obtunded drifts off. Stuporous needs a strong stimulus. Comatose cannot be woken.",
         "page": "133, 135–136",
         "groups": [
           {
@@ -1443,7 +1443,7 @@
       },
       {
         "title": "Frontal and tremor signs",
-        "mnemonic": "Orbitofrontal damage alters social judgment. Medial frontal damage causes apathy.",
+        "mnemonic": "Orbitofrontal goes overboard: no social brakes. Medial frontal loses motivation: apathy.",
         "page": "136–137",
         "groups": [
           {
@@ -1466,7 +1466,7 @@
       },
       {
         "title": "Aphasias and mutism",
-        "mnemonic": "Broca and Wernicke aphasia fail repetition; transcortical aphasias keep it.",
+        "mnemonic": "Broca is broken speech. Wernicke is word salad, conduction can't copy, and transcortical can.",
         "page": "137–140",
         "groups": [
           {
@@ -1510,7 +1510,7 @@
       },
       {
         "title": "Attention and memory testing",
-        "mnemonic": "Cues help retrieval, never storage.",
+        "mnemonic": "Cues rescue retrieval, never storage.",
         "page": "139–141",
         "groups": [
           {
@@ -1526,7 +1526,7 @@
       },
       {
         "title": "Executive and informant screens",
-        "mnemonic": "Eighteen animals is normal; under fourteen warns you.",
+        "mnemonic": "Eighteen animals keep a healthy zoo. Under fourteen warns you.",
         "page": "140–141",
         "groups": [
           {
@@ -1597,7 +1597,7 @@
       },
       {
         "title": "Cranial nerves VII–XII",
-        "mnemonic": "Forehead spared means a central lesion. The tongue points to its lesion.",
+        "mnemonic": "Forehead spared means a central lesion. The tongue licks its wound: it points to the side of the lesion.",
         "page": "143–146",
         "groups": [
           {
@@ -1654,7 +1654,7 @@
       },
       {
         "title": "Romberg and gait exam",
-        "mnemonic": "Eyes rescue a proprioceptive Romberg sway.",
+        "mnemonic": "Eyes rescue Romberg when position sense is lost. Wet, wobbly and wacky is normal pressure hydrocephalus.",
         "page": "146–148",
         "groups": [
           {
@@ -1702,7 +1702,7 @@
       },
       {
         "title": "Dementia vs delirium",
-        "mnemonic": "Dementia keeps the sensorium clear. Delirium is often worse at night.",
+        "mnemonic": "Dementia keeps the daylight clear. Delirium dims it, and is often worse in the dark.",
         "page": "148–149",
         "groups": [
           {
@@ -1770,7 +1770,7 @@
       },
       {
         "title": "Task-specific capacity domains",
-        "mnemonic": "The ability to handle money goes before the ability to make a will.",
+        "mnemonic": "Bills go before wills: handling money is lost before the ability to make a will.",
         "page": "152–155",
         "groups": [
           {
@@ -1907,7 +1907,7 @@
     "11s": [
       {
         "title": "Life expectancy vs lag",
-        "mnemonic": "Screen only when life expectancy exceeds the time to benefit.",
+        "mnemonic": "Life must beat the lag: screen only when life expectancy is longer than the time to benefit.",
         "page": "157–160",
         "groups": [
           {
@@ -1960,7 +1960,7 @@
       },
       {
         "title": "Colorectal cancer screening",
-        "mnemonic": "Stool testing takes about 10 years to prevent a death.",
+        "mnemonic": "Stool takes ten: about 10 years to prevent a death.",
         "page": "161–163",
         "groups": [
           {
@@ -2013,7 +2013,7 @@
       },
       {
         "title": "Cervical lung prostate screening",
-        "mnemonic": "Stop Pap smears past 65 after adequate screening.",
+        "mnemonic": "Cervix stops: no Pap smear past 65 after clean tests. Smoke scans: low-dose CT for heavy smokers. Prostate skips: no routine PSA.",
         "page": "162–164",
         "groups": [
           {
@@ -2030,7 +2030,7 @@
       },
       {
         "title": "Preventive therapy benefit lag",
-        "mnemonic": "Tight glucose control takes 8 to 15 years to help. Statins help fast after infarction.",
+        "mnemonic": "Sugar crawls: tight glucose control takes 8 to 15 years to help. Statins sprint after an infarction.",
         "page": "157, 164–165",
         "groups": [
           {
@@ -2054,7 +2054,7 @@
       },
       {
         "title": "Pneumococcal vaccine schedules",
-        "mnemonic": "The book gives PCV13 first, then PPSV23.",
+        "mnemonic": "Thirteen before twenty-three: the book gives PCV13 first, then PPSV23.",
         "page": "165",
         "groups": [
           {
@@ -2088,7 +2088,7 @@
       },
       {
         "title": "Influenza zoster RSV vaccines",
-        "mnemonic": "Give older adults influenza vaccine annually. Boost tetanus every 10 years.",
+        "mnemonic": "Influenza every year. Tetanus every ten.",
         "page": "165",
         "groups": [
           {
@@ -2134,7 +2134,7 @@
       },
       {
         "title": "Adverse health behaviors",
-        "mnemonic": "After 70, underweight is deadlier than obesity.",
+        "mnemonic": "After 70, fear thin more than fat: underweight is deadlier than obesity.",
         "page": "168–169",
         "groups": [
           {
@@ -2158,7 +2158,7 @@
       },
       {
         "title": "Nursing home preventive care",
-        "mnemonic": "Do not screen people who would refuse the work-up.",
+        "mnemonic": "Don't test what you won't treat: do not screen people who would refuse the work-up.",
         "page": "169–170",
         "groups": [
           {
@@ -2268,7 +2268,7 @@
       },
       {
         "title": "Mentation: Three Ds and person-centered dementia care",
-        "mnemonic": "Delirium comes fast, dementia comes slowly, depression lasts.",
+        "mnemonic": "The Ds differ by speed: Delirium darts, Dementia drifts, Depression drags on.",
         "page": "175–176",
         "groups": [
           {
@@ -2336,7 +2336,7 @@
     "13s": [
       {
         "title": "Global population aging projections",
-        "mnemonic": "Older people tripled in 50 years, and they will more than triple again.",
+        "mnemonic": "Triple, then triple again: older people tripled in 50 years, and they will more than triple again.",
         "page": "179–180",
         "groups": [
           {
@@ -2621,7 +2621,7 @@
     "15s": [
       {
         "title": "Geriatric ED model",
-        "mnemonic": "Teaching the staff does more than rebuilding the ward.",
+        "mnemonic": "People beat plaster: teaching the staff does more than rebuilding the ward.",
         "page": "207–209",
         "groups": [
           {
@@ -2645,7 +2645,7 @@
       },
       {
         "title": "ED delirium overview",
-        "mnemonic": "Hypoactive delirium is quiet, so it is missed.",
+        "mnemonic": "Hypoactive hides, hyperactive hollers. So the quiet delirium is what you miss.",
         "page": "209–212",
         "groups": [
           {
@@ -2698,7 +2698,7 @@
       },
       {
         "title": "AMT4 orientation items",
-        "mnemonic": "AMT4 asks age, date of birth, place, and current year, not the name.",
+        "mnemonic": "AMT4: Age, Birth date, Building, Year, and never the name.",
         "page": "211–214",
         "groups": [
           {
@@ -2823,7 +2823,7 @@
     "16s": [
       {
         "title": "Nursing home resident subgroups",
-        "mnemonic": "Short-stay patients go home. For long-stay residents the facility is home.",
+        "mnemonic": "Patients pass: short-stay patients go home. Residents remain: the facility is their home.",
         "page": "221–224",
         "groups": [
           {
@@ -2857,7 +2857,7 @@
       },
       {
         "title": "Long-stay resident prevention",
-        "mnemonic": "Prevention depends on the prognosis, not on the calendar.",
+        "mnemonic": "Prevent by prognosis, not by calendar.",
         "page": "228, 231–232",
         "groups": [
           {
@@ -3074,7 +3074,7 @@
       },
       {
         "title": "Care continuum settings",
-        "mnemonic": "Medical day care also treats. Social day care keeps company.",
+        "mnemonic": "Medical day care monitors, and treats. Social day care shares company.",
         "page": "240–241",
         "groups": [
           {
@@ -3264,7 +3264,7 @@
     "18s": [
       {
         "title": "Who bounces back after discharge",
-        "mnemonic": "A patient who was admitted before is likely to come back.",
+        "mnemonic": "Who bounces back? Whoever can't do, can't think, can't afford, can't keep to the plan, or was here before.",
         "page": "252–253",
         "groups": [
           {
@@ -3280,7 +3280,7 @@
       },
       {
         "title": "Post-acute and long-term care continuum",
-        "mnemonic": "Too little care, and the patient comes back. Too much, and the patient must move again.",
+        "mnemonic": "Goldilocks placement: too little care, and the patient comes back. Too much, and the patient must move again.",
         "page": "251–252",
         "groups": [
           {
@@ -3296,7 +3296,7 @@
       },
       {
         "title": "Why transitions fail",
-        "mnemonic": "Discharge fails when teaching comes too fast and the summary comes too late.",
+        "mnemonic": "Told too much, told too late: the teaching comes too fast, and the summary too slowly.",
         "page": "252, 254, 256",
         "groups": [
           {
@@ -3313,7 +3313,7 @@
       },
       {
         "title": "Four pillars of a safe transition",
-        "mnemonic": "Plan together, teach early, hand over by voice, and compare the drug lists.",
+        "mnemonic": "The Ps of discharge: Plan together, Prepare early, Pass it on by voice, Pills compared.",
         "page": "255–257",
         "groups": [
           {
@@ -3363,7 +3363,7 @@
       },
       {
         "title": "Nursing-home transfer reduction (INTERACT)",
-        "mnemonic": "INTERACT gives the nursing home four tools to avoid a transfer.",
+        "mnemonic": "INTERACT gives the nursing home four S: Spot it early, Say it clearly, Study it afterwards, Send it with a form.",
         "page": "259",
         "groups": [
           {
@@ -3379,7 +3379,7 @@
       },
       {
         "title": "Cognitive impairment and end-of-life transitions",
-        "mnemonic": "In dementia, keep the same people and places, and plan early.",
+        "mnemonic": "In dementia: same faces, same places, and plan early.",
         "page": "259–261",
         "groups": [
           {
@@ -3414,7 +3414,7 @@
       },
       {
         "title": "Low-value care and Choosing Wisely in geriatrics",
-        "mnemonic": "Do not use a feeding tube in advanced dementia, or restraints in delirium.",
+        "mnemonic": "Choosing Wisely bans the Bs: no Benzodiazepine as first choice. No antibiotic for silent Bugs in the urine. No Belts in delirium.",
         "page": "264",
         "groups": [
           {
@@ -3495,7 +3495,7 @@
       },
       {
         "title": "Donabedian quality framework and outcomes",
-        "mnemonic": "Structure is what they have, process what they do, outcome what happens.",
+        "mnemonic": "SPO: Structure is what they have, Process is what they do, Outcome is what happens.",
         "page": "272–273",
         "groups": [
           {
@@ -3684,7 +3684,7 @@
     "21s": [
       {
         "title": "Interpreting patient surveys",
-        "mnemonic": "Before you use a survey, ask who was asked, what exactly, and when.",
+        "mnemonic": "The Ws that decode a poll: Who was asked, What exactly, and When.",
         "page": "287–289",
         "groups": [
           {
@@ -3701,7 +3701,7 @@
       },
       {
         "title": "Cognitive risk reduction",
-        "mnemonic": "No pill protects the memory. Exercise, blood pressure, sugar, hearing and not smoking do.",
+        "mnemonic": "Brain pills fail. Good habits prevail: exercise, blood pressure, sugar, hearing and not smoking.",
         "page": "287–288",
         "groups": [
           {
@@ -3786,7 +3786,7 @@
       },
       {
         "title": "Telehealth and digital equity",
-        "mnemonic": "A video visit cannot examine. Help with the portal, and keep the phone.",
+        "mnemonic": "Clicks can't palpate: a video visit cannot examine. Help with the portal, and keep the phone.",
         "page": "293–294",
         "groups": [
           {
@@ -3885,7 +3885,7 @@
       },
       {
         "title": "Beers and high-risk drugs",
-        "mnemonic": "Fear blood thinners, opioids and insulin most.",
+        "mnemonic": "Mad, dry and stuck: confusion, a dry mouth and constipation mean an anticholinergic. Yet blood thinners, opioids and insulin harm most.",
         "page": "303–304",
         "groups": [
           {
@@ -4085,7 +4085,7 @@
       },
       {
         "title": "Risk factors, pharmacokinetics, and drug interactions",
-        "mnemonic": "Sick people stop drinking, so drinkers look healthier than they are.",
+        "mnemonic": "Sick quitters skew the data: sick people stop drinking, so drinkers look healthier than they are.",
         "page": "319–321",
         "groups": [
           {
@@ -4126,7 +4126,7 @@
       },
       {
         "title": "Nonstigmatizing language and geriatric screening tools",
-        "mnemonic": "Never write \"addict\". Older drinkers have lower cutoffs.",
+        "mnemonic": "For older drinkers the bar drops: AUDIT five. MAST five. A single CAGE \"yes\". Never write \"addict\".",
         "page": "321–323",
         "groups": [
           {
@@ -4176,7 +4176,7 @@
       },
       {
         "title": "Pharmacotherapy for alcohol use disorder (AUD)",
-        "mnemonic": "For alcohol use disorder, start with naltrexone, but not with opioids or a failing liver. Acamprosate comes after the patient has stopped.",
+        "mnemonic": "Naltrexone now, but not with opioids or a failing liver. Acamprosate after the last drink. Disulfiram: don't, as a rule.",
         "page": "324–325",
         "groups": [
           {
@@ -4245,7 +4245,7 @@
       },
       {
         "title": "Supplement safety and oversight",
-        "mnemonic": "Natural does not mean safe. The more drugs, the more harm.",
+        "mnemonic": "Natural is not neutral. The more drugs, the more harm.",
         "page": "331–332",
         "groups": [
           {
@@ -4325,7 +4325,7 @@
       },
       {
         "title": "Melatonin, cohosh, saw palmetto",
-        "mnemonic": "Melatonin copies the night. Valerian takes weeks.",
+        "mnemonic": "Melatonin mimics the night. Valerian takes weeks.",
         "page": "336–337",
         "groups": [
           {
@@ -4342,7 +4342,7 @@
       },
       {
         "title": "Yoga and tai chi",
-        "mnemonic": "In yoga, avoid positions with the head down or a deep bend. Tai chi prevents falls.",
+        "mnemonic": "Yoga skips flips and folds: no head-down poses, no deep bends. Tai chi trims tumbles.",
         "page": "337–339",
         "groups": [
           {
@@ -4563,7 +4563,7 @@
       },
       {
         "title": "Patient Priorities Care",
-        "mnemonic": "Ask what matters to the patient, not only what the matter is.",
+        "mnemonic": "Ask \"What matters to you?\", not only \"What is the matter with you?\"",
         "page": "355–356, 358–359",
         "groups": [
           {
@@ -4894,7 +4894,7 @@
       },
       {
         "title": "Perioperative frailty scales",
-        "mnemonic": "Fried points to delirium, Edmonton to complications, the Clinical Frailty Scale to death or a nursing home.",
+        "mnemonic": "Fried fogs the mind, Edmonton flags events, and the Clinical Frailty Scale foretells death or a nursing home.",
         "page": "372–373, 375",
         "groups": [
           {
@@ -5218,7 +5218,7 @@
       },
       {
         "title": "Perioperative neurocognitive disorders",
-        "mnemonic": "Cognitive decline up to 30 days is delayed recovery. Up to 12 months it is a disorder.",
+        "mnemonic": "Thirty days is a delay, twelve months a disorder: so we name cognitive decline after surgery.",
         "page": "389",
         "groups": [
           {
@@ -5363,7 +5363,7 @@
       },
       {
         "title": "Traditional outcomes and frailty risk prediction",
-        "mnemonic": "Frailty predicts the risk of surgery better than age.",
+        "mnemonic": "Count frailty, not candles: it predicts the risk of surgery better than age.",
         "page": "399–400",
         "groups": [
           {
@@ -5414,7 +5414,7 @@
       },
       {
         "title": "Functional recovery and intercurrent readmissions",
-        "mnemonic": "Many fear disability more than death. Ask about function before consent.",
+        "mnemonic": "Disabled can scare more than dead. Ask about function before consent.",
         "page": "401",
         "groups": [
           {
@@ -5431,7 +5431,7 @@
       },
       {
         "title": "Loss of independence at hospital discharge",
-        "mnemonic": "Independence means self-care, walking and living without more help.",
+        "mnemonic": "Self-care, stride, no new support: lose any of them, and independence is lost.",
         "page": "401–402",
         "groups": [
           {
@@ -5878,7 +5878,7 @@
       },
       {
         "title": "Presbyphagia and swallowing reserve",
-        "mnemonic": "In normal aging the pharynx starts late, and food can pool.",
+        "mnemonic": "Presbyphagia: the pharynx pauses, and food pools in its pockets. In normal aging this happens too.",
         "page": "442–444",
         "groups": [
           {
@@ -6091,7 +6091,7 @@
       },
       {
         "title": "Feeding tube harm evidence",
-        "mnemonic": "Feeding tubes bring pressure ulcers, not a longer life.",
+        "mnemonic": "Tubes add sores, not survival.",
         "page": "444, 451",
         "groups": [
           {
@@ -6195,7 +6195,7 @@
       },
       {
         "title": "Periodontal disease links",
-        "mnemonic": "Swollen gums can come from nifedipine, phenytoin or cyclosporine.",
+        "mnemonic": "Puffy gums? Think NPC: Nifedipine, Phenytoin, Cyclosporine.",
         "page": "456–457",
         "groups": [
           {
@@ -6213,7 +6213,7 @@
       },
       {
         "title": "Salivary hypofunction and xerostomia",
-        "mnemonic": "A dry mouth is not from age. Look for the drug.",
+        "mnemonic": "A dry mouth is not the age. It is the drug.",
         "page": "457–458",
         "groups": [
           {
@@ -6247,7 +6247,7 @@
       },
       {
         "title": "Denture trauma and jaw osteonecrosis",
-        "mnemonic": "Take the dentures out before you look. Biopsy a sore that has not healed in three weeks.",
+        "mnemonic": "Pull the plates to peek: dentures out before you look. Biopsy a sore that has not healed in three weeks.",
         "page": "459–461",
         "groups": [
           {
@@ -6315,7 +6315,7 @@
       },
       {
         "title": "Functional dentition and barriers",
-        "mnemonic": "Twenty teeth are enough to chew.",
+        "mnemonic": "Twenty teeth to thrive: that is enough to chew.",
         "page": "453, 462–463",
         "groups": [
           {
@@ -6447,7 +6447,7 @@
       },
       {
         "title": "Leading ocular causes of low vision",
-        "mnemonic": "Macular disease takes the center, glaucoma takes the edges, and cataract brings glare.",
+        "mnemonic": "Macular disease takes the middle, glaucoma takes the edges, and cataract casts a glare.",
         "page": "473–474",
         "groups": [
           {
@@ -6619,7 +6619,7 @@
       },
       {
         "title": "Audiogram and central aging",
-        "mnemonic": "Strial loss gives a flat audiogram. Shooting notches it at 4 kHz.",
+        "mnemonic": "Strial is straight: a flat audiogram. Shooters notch it at 4 kHz.",
         "page": "495–497",
         "groups": [
           {
@@ -6744,7 +6744,7 @@
       },
       {
         "title": "Sexual response cycles and systemic disease links",
-        "mnemonic": "Desire may follow arousal. Aging men need more touch and time.",
+        "mnemonic": "Basson bends the line: desire may follow arousal. Aging men need more touch and time.",
         "page": "511–515",
         "groups": [
           {
@@ -6859,7 +6859,7 @@
       },
       {
         "title": "Benign breast symptoms",
-        "mnemonic": "Discharge from a single duct raises concern for cancer. Breast pain alone needs no mammogram.",
+        "mnemonic": "A single-duct drip is a cancer tip. Breast pain alone needs no mammogram.",
         "page": "529–530",
         "groups": [
           {
@@ -6907,7 +6907,7 @@
       },
       {
         "title": "Vulvar ulcers and neoplasia",
-        "mnemonic": "The viral lesion of younger women grows slowly. The one from lichen in older women is fast.",
+        "mnemonic": "Young and viral creeps, old and lichen leaps: the vulvar lesion of younger women grows slowly, the one from lichen fast.",
         "page": "532–533",
         "groups": [
           {
@@ -6939,7 +6939,7 @@
       },
       {
         "title": "Vaginal discharge workup",
-        "mnemonic": "In Trichomonas treat the partner too. Brown or red discharge needs a look at the endometrium.",
+        "mnemonic": "Gray discharge drops a clue: clue cells. Trich treats the partner too. Brown or red checks the uterus.",
         "page": "533–534",
         "groups": [
           {
@@ -6955,7 +6955,7 @@
       },
       {
         "title": "Genitourinary syndrome of menopause: local estrogen",
-        "mnemonic": "Vaginal estrogen: daily for two weeks, then twice a week. Estring acts locally, and Femring in the whole body.",
+        "mnemonic": "Daily for two weeks to build, twice weekly to keep. Estring stays local, Femring goes far.",
         "page": "534–536",
         "groups": [
           {
@@ -7019,7 +7019,7 @@
       },
       {
         "title": "Systemic hormone therapy",
-        "mnemonic": "Do not start systemic hormones after 65. Do not stop them suddenly.",
+        "mnemonic": "Start too late, vessels pay: no systemic hormones after 65. Stop too fast, flushes last: do not stop suddenly.",
         "page": "540",
         "groups": [
           {
@@ -7051,7 +7051,7 @@
       },
       {
         "title": "Pelvic organ prolapse",
-        "mnemonic": "A ring pessary holds a moderate prolapse, and a Gellhorn holds a severe prolapse. Colpocleisis closes the vagina.",
+        "mnemonic": "A ring holds a moderate prolapse, a Gellhorn holds a grave prolapse. Colpocleisis closes the vagina.",
         "page": "541–545",
         "groups": [
           {
@@ -7086,7 +7086,7 @@
       },
       {
         "title": "Long-term care consent and dementia sexuality",
-        "mnemonic": "Only the resident can consent to sex, and no proxy can.",
+        "mnemonic": "No proxy in the bedroom: only the resident can consent to sex.",
         "page": "548–549",
         "groups": [
           {
@@ -7103,7 +7103,7 @@
       },
       {
         "title": "Erectile dysfunction as a vascular sentinel",
-        "mnemonic": "Erectile dysfunction can be the first sign of heart disease or diabetes.",
+        "mnemonic": "ED means Endothelial Distress: it can be the first sign of heart disease or diabetes.",
         "page": "549–550",
         "groups": [
           {
@@ -7137,7 +7137,7 @@
       },
       {
         "title": "Lifestyle risks and medication-induced dysfunction",
-        "mnemonic": "A drug seldom causes erectile dysfunction by itself. It uncovers a problem that was there.",
+        "mnemonic": "Drugs unmask it, they rarely make it: the erection problem was there before the pill.",
         "page": "551",
         "groups": [
           {
@@ -7321,7 +7321,7 @@
       },
       {
         "title": "Watchful waiting and referrals",
-        "mnemonic": "Watchful waiting is active. Refer for blood, stones, repeated infection or retention.",
+        "mnemonic": "Watchful waiting is active. Refer for the Bs: Blood, Bugs that return, Bladder stones, Backup of urine.",
         "page": "559, 563–566",
         "groups": [
           {
@@ -7355,7 +7355,7 @@
       },
       {
         "title": "Alpha-blockers for BPH",
-        "mnemonic": "Fast relief and a floppy iris. No true guard against retention.",
+        "mnemonic": "Fast relief, floppy iris. False security: an alpha-blocker does not guard against retention.",
         "page": "564–566",
         "groups": [
           {
@@ -7468,7 +7468,7 @@
       },
       {
         "title": "Minimally invasive BPH options",
-        "mnemonic": "The lift saves sex. An incision suits a small gland. Stents are salvage.",
+        "mnemonic": "Lift saves sex. Slice suits a small gland. Stents are salvage.",
         "page": "569–570",
         "groups": [
           {
@@ -7762,7 +7762,7 @@
       },
       {
         "title": "Caloric restriction and malleable aging biology",
-        "mnemonic": "Rodents that ate less, without malnutrition, lived up to 40% longer.",
+        "mnemonic": "Forty from the thirties: in the 1930s, rodents that ate less, without malnutrition, lived up to 40% longer.",
         "page": "593–595",
         "groups": [
           {
@@ -7778,7 +7778,7 @@
       },
       {
         "title": "Multifactorial geriatric syndromes and upstream targeting",
-        "mnemonic": "Slow chair stands, weak arms, poor senses, and anxiety or low mood lead to several syndromes at once.",
+        "mnemonic": "The four S signals: Slow chair stands, Slack arms, Senses failing, Sad or anxious mood. They foretell falls, leaking urine and dependence.",
         "page": "595–597",
         "groups": [
           {
@@ -7812,7 +7812,7 @@
       },
       {
         "title": "Senotherapeutics and early human translational trials",
-        "mnemonic": "Senolytics kill senescent cells, and senomorphics only quiet them.",
+        "mnemonic": "Senolytics slay senescent cells. Senomorphics only silence them.",
         "page": "598–599, 602",
         "groups": [
           {
@@ -7829,7 +7829,7 @@
       },
       {
         "title": "Healthspan versus resilience trial designs and enrollment",
-        "mnemonic": "Healthspan trials follow the slow decline. Resilience trials test rebound from acute shock.",
+        "mnemonic": "Healthspan trials follow the slow slope. Resilience trials test the rebound.",
         "page": "598–601",
         "groups": [
           {
@@ -7882,7 +7882,7 @@
     "41s": [
       {
         "title": "Multiple chronic conditions versus comorbidity",
-        "mnemonic": "Comorbidity belongs to a main disease. Multiple chronic conditions have no main disease.",
+        "mnemonic": "Comorbidity circles a core disease. Multiple chronic conditions have no core.",
         "page": "605–606",
         "groups": [
           {
@@ -7950,7 +7950,7 @@
       },
       {
         "title": "Polypharmacy, explicit versus implicit tools, and deprescribing",
-        "mnemonic": "With more than four drugs, watch for falls.",
+        "mnemonic": "Over four, watch the floor: with more than four drugs, people fall more.",
         "page": "610–611",
         "groups": [
           {
@@ -8142,7 +8142,7 @@
       },
       {
         "title": "Frailty Index and Clinical Frailty Scale",
-        "mnemonic": "Five needs help with finances, six with the shower, seven with everything.",
+        "mnemonic": "By sound: five needs help with finances, six with the shower. Seven is severe yet stable, eight is near the end, and nine is not frail, just terminal.",
         "page": "621, 623; Ch. 8 p. 124",
         "groups": [
           {
@@ -8501,7 +8501,7 @@
       },
       {
         "title": "Sleep apnea mechanisms",
-        "mnemonic": "Effort goes on in obstructive apnea and stops in central. Obstructive plateaus at 70. Central keeps climbing.",
+        "mnemonic": "Central means the center is silent, so the effort stops. In obstructive apnea it goes on. Obstructive plateaus at 70. Central keeps climbing.",
         "page": "644–646",
         "groups": [
           {
@@ -8554,7 +8554,7 @@
       },
       {
         "title": "RLS and PLMD",
-        "mnemonic": "Restless legs hit while awake and ease with movement. Periodic limb movements: asleep, and diagnosed by exclusion.",
+        "mnemonic": "Restless legs hit while you are awake, and walking helps. Periodic legs kick in your sleep.",
         "page": "651–652",
         "groups": [
           {
@@ -8638,7 +8638,7 @@
       },
       {
         "title": "Insomnia evaluation",
-        "mnemonic": "Diary beats sleep lab. Beta-blockers keep you wired.",
+        "mnemonic": "Diary beats sleep lab. The Ps feed insomnia: predisposing, precipitating, perpetuating.",
         "page": "657–658",
         "groups": [
           {
@@ -8758,7 +8758,7 @@
       },
       {
         "title": "Reflex and orthostatic syncope",
-        "mnemonic": "Supper pools blood in the gut. A tight collar can press the carotid sinus.",
+        "mnemonic": "The S triggers of fainting: Supper pools blood in the gut. A tight Shirt collar can press the carotid sinus.",
         "page": "667–669",
         "groups": [
           {
@@ -8826,7 +8826,7 @@
       },
       {
         "title": "Vestibular dizziness subtypes",
-        "mnemonic": "Ménière disease takes low tones, and acoustic neuroma takes high tones.",
+        "mnemonic": "Ménière muffles the low tones. Acoustic neuroma attacks the high ones.",
         "page": "670, 673–674",
         "groups": [
           {
@@ -9300,7 +9300,7 @@
       },
       {
         "title": "UI drugs and procedures",
-        "mnemonic": "Mirabegron raises blood pressure. Trospium wants an empty stomach. Finasteride blocks type II.",
+        "mnemonic": "Mirabegron mounts the pressure. Trospium takes an empty tummy. Finasteride fights 5-alpha reductase, type II.",
         "groups": [
           {
             "title": "",
@@ -9348,7 +9348,7 @@
     "48s": [
       {
         "title": "Elder mistreatment forms",
-        "mnemonic": "Abuse harms, neglect withholds, abandonment leaves. All of them break trust.",
+        "mnemonic": "Abuse acts, neglect lacks, abandonment walks away. All of them break trust.",
         "page": "719–720",
         "groups": [
           {
@@ -9366,7 +9366,7 @@
       },
       {
         "title": "Prevalence and underdetection",
-        "mnemonic": "Mistreatment happens at home, and most of it is never reported.",
+        "mnemonic": "Hurt at home, hushed from help: most of it is never reported.",
         "page": "720",
         "groups": [
           {
@@ -9384,7 +9384,7 @@
       },
       {
         "title": "Perpetrators and abuse theories",
-        "mnemonic": "The abuser often depends on the older person for housing and money.",
+        "mnemonic": "The taker leans on the elder: the abuser often depends on the older person for housing and money.",
         "page": "720–722",
         "groups": [
           {
@@ -9402,7 +9402,7 @@
       },
       {
         "title": "Abuse injury patterns",
-        "mnemonic": "Falls injure the limbs. Abuse injures the face, the neck and the ears, with large bruises.",
+        "mnemonic": "Abuse aims high: at the cheek, the neck and the ears. Its bruises are large, and often on the face.",
         "page": "722",
         "groups": [
           {
@@ -9420,7 +9420,7 @@
       },
       {
         "title": "EASI screening and interview",
-        "mnemonic": "The EASI misses half of the cases. Talk to the patient alone.",
+        "mnemonic": "EASI is too easy: it misses half of the cases. Talk to the patient alone.",
         "page": "722–724",
         "groups": [
           {
@@ -9543,7 +9543,7 @@
     "49s": [
       {
         "title": "Motor unit aging",
-        "mnemonic": "Strength goes faster than mass, and the fast fibers go first.",
+        "mnemonic": "Force falls faster than flesh. The fast fibers fade first.",
         "page": "729–731",
         "groups": [
           {
@@ -9665,7 +9665,7 @@
       },
       {
         "title": "Muscle mass assessment",
-        "mnemonic": "Mass is flesh, not force.",
+        "mnemonic": "Mass measures the meat, not the might.",
         "page": "735",
         "groups": [
           {
@@ -9715,7 +9715,7 @@
       },
       {
         "title": "Primary vs secondary",
-        "mnemonic": "No cause found: primary sarcopenia. Otherwise look for disease, inactivity, poor nutrition or treatment.",
+        "mnemonic": "Primary is pure age: no cause is found. Secondary is DANI: Disease, Activity too low, Nutrition, Iatrogenic.",
         "page": "736",
         "groups": [
           {
@@ -9760,7 +9760,7 @@
       },
       {
         "title": "Resistance exercise",
-        "mnemonic": "Lift weights. Walking alone does not treat sarcopenia.",
+        "mnemonic": "Resist to rebuild: lift weights. Walking alone won't work.",
         "page": "737",
         "groups": [
           {
@@ -9841,7 +9841,7 @@
     "50s": [
       {
         "title": "Disablement framework and mobility tiers",
-        "mnemonic": "Three tiers: those who transfer, those who walk, and those with reserve.",
+        "mnemonic": "NAV: Nonambulatory transfers, Ambulatory walks, Vigorous has reserve.",
         "page": "741–742",
         "groups": [
           {
@@ -9904,7 +9904,7 @@
       },
       {
         "title": "Bedside mobility screen and psychological scales",
-        "mnemonic": "A higher fear score is worse. A higher confidence score is better.",
+        "mnemonic": "FES is Fear: a higher score is worse. In confidence scales, higher is better.",
         "page": "744–745",
         "groups": [
           {
@@ -9927,7 +9927,7 @@
       },
       {
         "title": "Mobility epidemiology, prognosis, and bed-rest harm",
-        "mnemonic": "Slow walkers die earlier. Bed rest takes strength away.",
+        "mnemonic": "Walk slower, live shorter. Lie still, lose strength.",
         "page": "745–746",
         "groups": [
           {
@@ -10172,7 +10172,7 @@
       },
       {
         "title": "DXA and turnover markers",
-        "mnemonic": "Repeat DXA waits 2 years. Markers check treatment from 6 weeks, not diagnosis.",
+        "mnemonic": "DXA is delayed 2 years. Markers monitor from 6 weeks, but do not diagnose.",
         "page": "771–772",
         "groups": [
           {
@@ -10215,7 +10215,7 @@
       },
       {
         "title": "Bisphosphonates and SERMs",
-        "mnemonic": "No bisphosphonate below an eGFR of 35. Yearly zoledronate cuts death after hip fracture.",
+        "mnemonic": "Bisphosphonates bow out below an eGFR of 35. Yearly zoledronate cuts death after hip fracture.",
         "page": "773–775",
         "groups": [
           {
@@ -10242,7 +10242,7 @@
       },
       {
         "title": "Denosumab and anabolics",
-        "mnemonic": "Never delay denosumab. Lock in anabolic gains with an antiresorptive.",
+        "mnemonic": "Denosumab: don't delay it. Anabolics: always lock in the gain with an antiresorptive.",
         "page": "776–777",
         "groups": [
           {
@@ -10365,7 +10365,7 @@
       },
       {
         "title": "OA clinical exam",
-        "mnemonic": "Osteoarthritis stiffness usually clears within 30 minutes. More than an hour points to inflammation.",
+        "mnemonic": "Gel in thirty, cool, not hot: that is osteoarthritis. Over an hour, it's not: that is inflammation.",
         "page": "781–782",
         "groups": [
           {
@@ -10418,7 +10418,7 @@
       },
       {
         "title": "Nonpharmacologic OA care",
-        "mnemonic": "The cane goes in the hand opposite the bad knee or hip.",
+        "mnemonic": "Cane is contralateral: in the hand opposite the bad knee or hip. TENS is turned off.",
         "page": "784–787",
         "groups": [
           {
@@ -10482,7 +10482,7 @@
       },
       {
         "title": "OA surgery and prevention",
-        "mnemonic": "Knee arthroscopy is no better than placebo. The thumb base gets trapeziectomy.",
+        "mnemonic": "The scope is a sham: knee arthroscopy is no better than placebo. The thumb takes trapeziectomy.",
         "page": "789–790",
         "groups": [
           {
@@ -10508,7 +10508,7 @@
     "53s": [
       {
         "title": "Hip fracture mortality",
-        "mnemonic": "After a hip fracture, men die about twice as often as women.",
+        "mnemonic": "After a hip fracture, men die times two: about twice as often as women.",
         "page": "793–794",
         "groups": [
           {
@@ -10546,7 +10546,7 @@
       },
       {
         "title": "Hip fracture surgical repair",
-        "mnemonic": "The femoral neck loses its blood, so replace the head. The trochanter keeps it, so fix the bone.",
+        "mnemonic": "The neck loses its thread of blood, so replace the head. The trochanter stays fed, so fix the bone.",
         "page": "794–795",
         "groups": [
           {
@@ -10678,7 +10678,7 @@
       },
       {
         "title": "Postoperative hip care",
-        "mnemonic": "Out of bed by day one. Catheter out the next morning. Vitamin D before the bisphosphonate.",
+        "mnemonic": "Out of bed by day one. Catheter out the next morning. D before B: vitamin D before the bisphosphonate.",
         "page": "797–798",
         "groups": [
           {
@@ -10772,7 +10772,7 @@
             "title": "",
             "items": [
               "Every mortality figure in Key numbers is an association from cohorts and meta-analyses, not a trial result.",
-              "Sedentary means that a person is awake but uses little energy. More breaks in sitting go with better function, whether or not the person also exercises.",
+              "Sedentary means sitting, reclining or lying down while awake, with little use of energy. More breaks in sitting go with better function, whether or not the person also exercises.",
               "Most people over 60 do less than recommended, so begin with the message that any activity is better than none."
             ]
           }
@@ -10799,7 +10799,7 @@
       },
       {
         "title": "Cardiovascular disease exercise and seven cardiac stop signs",
-        "mnemonic": "With an unstable heart, do not start exercise.",
+        "mnemonic": "The Uns and a recent SAD heart stop exercise: Unstable angina, Uncontrolled pressure, Uncontrolled rhythm; recent infarction; Stenosis of the aortic valve, Acute pericarditis, Decompensated failure.",
         "page": "807–809",
         "groups": [
           {
@@ -11551,7 +11551,7 @@
       },
       {
         "title": "MCI due to Alzheimer",
-        "mnemonic": "In mild cognitive impairment something slips, but daily life stands.",
+        "mnemonic": "Mild means maintained: something slips, but daily life stands.",
         "page": "868–870",
         "groups": [
           {
@@ -11680,7 +11680,7 @@
       },
       {
         "title": "SNAP and LATE syndromes",
-        "mnemonic": "SNAP is shrinkage without amyloid. LATE looks like Alzheimer after 80.",
+        "mnemonic": "SNAP is Shrinkage with No Amyloid. LATE comes late, after 80, and looks like Alzheimer.",
         "page": "874–875",
         "groups": [
           {
@@ -11695,7 +11695,7 @@
       },
       {
         "title": "Alcohol and Wernicke-Korsakoff",
-        "mnemonic": "Confusion, nystagmus and ataxia in a drinker: give thiamine now.",
+        "mnemonic": "Wernicke: Woolly mind, Wandering eyes, Wobbly walk. Give thiamine now.",
         "page": "865, 875–876",
         "groups": [
           {
@@ -11710,7 +11710,7 @@
       },
       {
         "title": "Creutzfeldt-Jakob prion disease",
-        "mnemonic": "Prion disease runs its course in months, and the care is hospice care.",
+        "mnemonic": "Prion starts with the psyche. It runs its course in months.",
         "page": "865, 876",
         "groups": [
           {
@@ -11737,7 +11737,7 @@
       },
       {
         "title": "NPH and infectious dementias",
-        "mnemonic": "Walking and bladder fail before thinking: suspect hydrocephalus. The shunt helps walking most.",
+        "mnemonic": "Wobbly, wet, wacky is normal pressure hydrocephalus. The shunt helps the wobble most.",
         "page": "866, 876–877",
         "groups": [
           {
@@ -11872,7 +11872,7 @@
       },
       {
         "title": "Delirium motor subtypes",
-        "mnemonic": "The quiet kind is commoner, gets missed and does worse. The agitated kind gets noticed. The mixed kind swings between both.",
+        "mnemonic": "Hypoactive hides and harms: it is quiet, gets missed and does worse. Hyperactive hollers, so it gets noticed. Mixed swings between both.",
         "page": "883, 887",
         "groups": [
           {
@@ -13001,7 +13001,7 @@
     "62s": [
       {
         "title": "Hyperacute stroke and ABCD2",
-        "mnemonic": "Scan first to exclude bleeding. Recurrence risk peaks within 48 hours.",
+        "mnemonic": "See red first, hunt the clot next: a scan excludes bleeding before anything else. Another stroke is likeliest within 48 hours.",
         "page": "953–965",
         "groups": [
           {
@@ -13030,7 +13030,7 @@
       },
       {
         "title": "Stroke vascular localization",
-        "mnemonic": "Anterior artery strokes mainly weaken the leg. Brainstem strokes give crossed face and limb signs.",
+        "mnemonic": "Anterior takes the leg. Middle takes the face or the arm. Brainstem crosses: the face on this side, the limbs on the other.",
         "page": "955–961",
         "groups": [
           {
@@ -13079,7 +13079,7 @@
       },
       {
         "title": "Aphasias and neglect syndromes",
-        "mnemonic": "Broca and conduction aphasia both fail repetition. Nondominant strokes cause neglect.",
+        "mnemonic": "Broca breaks speech, Wernicke tosses word salad, conduction can't copy. The nondominant side neglects.",
         "source": "Teasell R, Hussein N, Viana R, et al. Stroke Rehabilitation Clinician Handbook 2020, Ch. 1 (Clinical Consequences of Stroke), pp. 1–24; Hazzard 8e, Chapter 9, Table 9-4, p138",
         "groups": [
           {
@@ -13138,7 +13138,7 @@
       },
       {
         "title": "Acute stroke reperfusion",
-        "mnemonic": "Start alteplase within 4.5 hours. Late thrombectomy depends on salvageable tissue.",
+        "mnemonic": "Lyse early, pull late: alteplase within 4.5 hours. Later, pull the clot if tissue can still be saved.",
         "page": "966–970",
         "groups": [
           {
@@ -13185,7 +13185,7 @@
       },
       {
         "title": "Intracerebral hemorrhage",
-        "mnemonic": "Hypertension causes most bleeds; amyloid leads lobar bleeds in older adults.",
+        "mnemonic": "Deep blames pressure, lobar blames amyloid.",
         "page": "975–977",
         "groups": [
           {
@@ -13214,7 +13214,7 @@
       },
       {
         "title": "Aneurysmal SAH complications",
-        "mnemonic": "Rebleeding peaks within 72 hours. Vasospasm follows on days 4 to 14.",
+        "mnemonic": "After the thunderclap comes a rebleed, mostly within 72 hours. Then comes spasm, on days 4 to 14.",
         "page": "977–978",
         "groups": [
           {
@@ -13302,7 +13302,7 @@
       },
       {
         "title": "DLB features and criteria",
-        "mnemonic": "Lewy body dementia: alertness swings, clear visions, stiffness, dreams acted out.",
+        "mnemonic": "Lewy has the Ls: Lost-and-lucid swings, Live visions, Limb stiffness, Lashing out in sleep.",
         "groups": [
           {
             "title": "",
@@ -13357,7 +13357,7 @@
       },
       {
         "title": "DLB treatment and PDD",
-        "mnemonic": "In Lewy body dementia, give a cholinesterase inhibitor first and levodopa only later.",
+        "mnemonic": "Lewy: choline first, levodopa later. Start with a cholinesterase inhibitor.",
         "groups": [
           {
             "title": "",
@@ -13395,7 +13395,7 @@
       },
       {
         "title": "Multiple system atrophy",
-        "mnemonic": "Multiple system atrophy: early fainting, night stridor, and a mind that stays fairly clear.",
+        "mnemonic": "MSA: Mind mostly clear. Stridor at night. Autonomic failure first.",
         "groups": [
           {
             "title": "",
@@ -13430,7 +13430,7 @@
       },
       {
         "title": "Behavioral variant frontotemporal dementia",
-        "mnemonic": "In frontotemporal dementia behavior goes first, while the memory score can stay high.",
+        "mnemonic": "Behavioral means bold and blunted, while the memory score can stay high.",
         "groups": [
           {
             "title": "",
@@ -13460,7 +13460,7 @@
       },
       {
         "title": "Primary progressive aphasias",
-        "mnemonic": "Nonfluent loses grammar, semantic loses meaning, logopenic loses repetition.",
+        "mnemonic": "Nonfluent has no grammar. Semantic has no sense. Logopenic looks for words and cannot repeat.",
         "groups": [
           {
             "title": "",
@@ -13478,7 +13478,7 @@
       },
       {
         "title": "FTLD pathology and therapy",
-        "mnemonic": "A serotonin drug may calm frontotemporal behavior. A cholinesterase inhibitor can stir it up.",
+        "mnemonic": "In frontotemporal dementia, serotonin soothes. A cholinesterase inhibitor stirs.",
         "groups": [
           {
             "title": "",
@@ -13513,7 +13513,7 @@
       },
       {
         "title": "Amyotrophic lateral sclerosis",
-        "mnemonic": "ALS brings wasting and stiffness together.",
+        "mnemonic": "Amyotrophic is wasting below. Lateral sclerosis is stiffness above. ALS has both.",
         "groups": [
           {
             "title": "",
@@ -13587,7 +13587,7 @@
     "64s": [
       {
         "title": "TBI and dementia risk",
-        "mnemonic": "Brain injury raises all-cause dementia, not typical Alzheimer disease.",
+        "mnemonic": "After brain injury, total dementia rises, typical Alzheimer does not.",
         "page": "997–999",
         "groups": [
           {
@@ -13662,7 +13662,7 @@
       },
       {
         "title": "CTE McKee staging",
-        "mnemonic": "The four stages go from a spot, to a spread, to the hippocampus, to the whole brain.",
+        "mnemonic": "The four S stages: a Spot, a Spread, the Seahorse (hippocampus), and down to the Spine.",
         "page": "1000–1005",
         "groups": [
           {
@@ -13679,7 +13679,7 @@
       },
       {
         "title": "CTE progression predictors",
-        "mnemonic": "The stage rises with the years of play, not with the number of concussions.",
+        "mnemonic": "The stage follows the clock, not the count: the years of play, not the number of concussions.",
         "page": "1000, 1004–1005",
         "groups": [
           {
@@ -13696,7 +13696,7 @@
       },
       {
         "title": "Older-adult head trauma",
-        "mnemonic": "After a head injury in old age, scan early, reverse the anticoagulant and give no steroids.",
+        "mnemonic": "After a head injury in old age: Scan early, Switch off the anticoagulant, Skip steroids.",
         "groups": [
           {
             "title": "",
@@ -13891,7 +13891,7 @@
       },
       {
         "title": "Late-life psychosis patterns",
-        "mnemonic": "Late-onset schizophrenia is mostly in women, and milder. Lewy body disease can react even to quetiapine.",
+        "mnemonic": "Late-onset schizophrenia: Ladies, and Lighter. Lewy lashes back, even at quetiapine.",
         "page": "1026–1028",
         "groups": [
           {
@@ -14324,7 +14324,7 @@
     "68s": [
       {
         "title": "Chronic pain classification and sensitization",
-        "mnemonic": "Hyperalgesia is too much pain from a pinprick. Allodynia is pain from a touch.",
+        "mnemonic": "Hyperalgesia: a pinprick hurts too much. Allodynia: all touch hurts.",
         "page": "1055–1058",
         "groups": [
           {
@@ -14918,7 +14918,7 @@
       },
       {
         "title": "Acute barriers and upstream ED, surgical, and ICU models",
-        "mnemonic": "The ICU bundle: surrogates, symptoms, social and spiritual care, family meetings.",
+        "mnemonic": "The ICU bundle is all S: Surrogates, Symptoms, Social and spiritual care, Sit-down family meetings.",
         "page": "1081–1082",
         "groups": [
           {
@@ -15037,7 +15037,7 @@
       },
       {
         "title": "Preparing, clarifying preferences, and ASK–TELL–ASK education",
-        "mnemonic": "Ask, tell, ask. First ask what the patient knows, then tell, then ask what the patient understood.",
+        "mnemonic": "Ask, tell, ask is a sandwich, with the facts in the middle. First ask what the patient knows, then tell, then ask what the patient understood.",
         "page": "1090–1091",
         "groups": [
           {
@@ -15054,7 +15054,7 @@
       },
       {
         "title": "NURSE empathy, goal-concordant decisions, and closing",
-        "mnemonic": "Answer the feeling first and the facts later. Promise that you will not leave the patient.",
+        "mnemonic": "NURSE the heart before the chart: Name the feeling, Understand, Respect, Support, Explore. Promise that you will not leave the patient.",
         "page": "1091–1092",
         "groups": [
           {
@@ -15106,7 +15106,7 @@
       },
       {
         "title": "Navigating prognostic uncertainty in multimorbidity",
-        "mnemonic": "When the prognosis is uncertain, give a range of time and not a date.",
+        "mnemonic": "Forecast like the weather: a range of time, not a date.",
         "page": "1093–1094",
         "groups": [
           {
@@ -15122,13 +15122,13 @@
       },
       {
         "title": "Delivering difficult news with SPIKES and GUIDE",
-        "mnemonic": "Before bad news, ask what the patient knows and wants to know. Then tell it, and stay silent.",
+        "mnemonic": "SPIKES: Setup, Perception, Invitation, Knowledge, Empathize, Summarize. After the K, stay silent.",
         "page": "1093–1095",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most patients want to know, but culture, religion and past illness decide how much. The Invitation step therefore asks before you tell.",
+              "Most patients want to know, but culture, religion and past illness influence how much. The Invitation step therefore asks before you tell.",
               "Resist the urge to make things better, and do not reassure too early. Say \"I wish I had better news\".",
               "Poor delivery harms the clinician too: anxiety now, regret and burnout later ([p. 1094](?chapter=71#p1094)). VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip) is the alternative the book names ([p. 1094](?chapter=71#p1094))."
             ]
@@ -15159,7 +15159,7 @@
     "72s": [
       {
         "title": "SPIKES bad news protocol",
-        "mnemonic": "Ask first how much the patient wants to know. Then tell the news.",
+        "mnemonic": "SPIKES: the I stands before the K. Invite first: ask how much the patient wants to know. Then tell the news.",
         "page": "1101–1102",
         "groups": [
           {
@@ -15183,7 +15183,7 @@
       },
       {
         "title": "CASES framework and surrogacy",
-        "mnemonic": "When wishes are known, the surrogate decides as the patient would.",
+        "mnemonic": "CASES cracks a clash of values: Clarify, Assemble, Synthesize, Explain, Support. When wishes are known, the surrogate decides as the patient would.",
         "page": "1097–1099, 1102–1103",
         "groups": [
           {
@@ -15409,7 +15409,7 @@
       },
       {
         "title": "Chamber geometry, left atrium, and sigmoid septum",
-        "mnemonic": "The left ventricular cavity shrinks while its mass stays. A sigmoid septum can mimic hypertrophic cardiomyopathy.",
+        "mnemonic": "The left ventricular cavity shrinks while its mass stays. A sigmoid septum simulates hypertrophic cardiomyopathy.",
         "page": "1118–1119, 1121",
         "groups": [
           {
@@ -15539,7 +15539,7 @@
     "74s": [
       {
         "title": "Coronary epidemiology, aging lipids, and MI types",
-        "mnemonic": "Type 1 is thrombosis on atherosclerosis; type 2 is oxygen supply-demand mismatch.",
+        "mnemonic": "Type 1 is Thrombus on a plaque. Type 2 is Two-sided: supply does not meet demand.",
         "page": "1133–1136, 1139",
         "groups": [
           {
@@ -15572,7 +15572,7 @@
       },
       {
         "title": "Stable coronary pretest probability and stress testing",
-        "mnemonic": "With a normal ECG, start with exercise testing.",
+        "mnemonic": "A clean ECG walks the treadmill. A paced or strained ECG gets pictures.",
         "page": "1137–1139",
         "groups": [
           {
@@ -15601,7 +15601,7 @@
       },
       {
         "title": "Antiplatelet and antithrombotic coronary therapy",
-        "mnemonic": "Prasugrel is warned against at 75 or older, after stroke or at low weight.",
+        "mnemonic": "Prasugrel, the Ps against it: Past stroke, 75 or Past it, Puny weight.",
         "page": "1139–1140",
         "groups": [
           {
@@ -15670,7 +15670,7 @@
       },
       {
         "title": "NSTEMI and stable coronary revascularization",
-        "mnemonic": "Early invasive care cuts events in older NSTEMI patients.",
+        "mnemonic": "Bypass for the Ls: Left main, Low ejection fraction, Lots of narrowed vessels in a diabetic. In NSTEMI go early, because the old gain more.",
         "page": "1138, 1143–1145",
         "groups": [
           {
@@ -15687,7 +15687,7 @@
       },
       {
         "title": "STEMI reperfusion: primary PCI versus fibrinolysis",
-        "mnemonic": "Past 70, fibrinolysis nearly triples the relative risk of brain bleeding.",
+        "mnemonic": "Lytics bleed into the brain with the Ls: Light weight, Lofty pressure, Lumped head (injury), Lost memory (dementia).",
         "page": "1145–1146",
         "groups": [
           {
@@ -15703,7 +15703,7 @@
       },
       {
         "title": "Frailty, radial access, renal dosing, and care goals",
-        "mnemonic": "Radial access bleeds less and should come first.",
+        "mnemonic": "Go radial first: it bleeds less.",
         "page": "1146–1148",
         "groups": [
           {
@@ -15999,7 +15999,7 @@
       },
       {
         "title": "HF presentation and peptides",
-        "mnemonic": "S3 goes with the weak heart, S4 with the stiff one. BNP under 100 speaks against heart failure, above 500 for it.",
+        "mnemonic": "S3 sags, S4 is stiff: a third sound goes with the weak heart, a fourth with the stiff one. BNP under 100 speaks against heart failure, above 500 for it.",
         "page": "1173–1176",
         "groups": [
           {
@@ -16232,7 +16232,7 @@
       },
       {
         "title": "Israeli cardiac rehab criteria",
-        "mnemonic": "Stable heart failure earns cardiac rehab.",
+        "mnemonic": "Stable heart, open basket: stable heart failure earns cardiac rehab.",
         "page": null,
         "groups": [
           {
@@ -16268,7 +16268,7 @@
       },
       {
         "title": "Bradycardia pacing indications",
-        "mnemonic": "Mobitz I widens the PR step by step. Mobitz II keeps it constant.",
+        "mnemonic": "Mobitz I widens the PR step by step. Mobitz II keeps it true, until a beat drops.",
         "page": "1193–1199",
         "groups": [
           {
@@ -16308,7 +16308,7 @@
       },
       {
         "title": "AF rate and rhythm",
-        "mnemonic": "A normal heart can take a class Ic drug. A failing heart gets amiodarone or dofetilide.",
+        "mnemonic": "Intact hearts can take class Ic. A failing heart gets amiodarone or dofetilide.",
         "page": "1201–1202",
         "groups": [
           {
@@ -16348,7 +16348,7 @@
       },
       {
         "title": "AF stroke and bleeding",
-        "mnemonic": "Valvular AF takes warfarin. For a high bleeding risk, fix what you can.",
+        "mnemonic": "Valvular atrial fibrillation is Mitral stenosis, moderate or severe, or a Mechanical valve. Both Mandate warfarin. For a high bleeding risk, fix what you can.",
         "page": "1202–1203",
         "groups": [
           {
@@ -16437,7 +16437,7 @@
       },
       {
         "title": "Flutter SVT and ICDs",
-        "mnemonic": "For flutter, ablate the isthmus. For pre-excited SVT, give ibutilide or procainamide.",
+        "mnemonic": "For flutter, ablate the isthmus. Pre-excited picks procainamide, or ibutilide.",
         "page": "1206–1207",
         "groups": [
           {
@@ -16463,7 +16463,7 @@
     "78s": [
       {
         "title": "Peripheral arterial disease presentation and prognosis",
-        "mnemonic": "Vascular claudication eases within 10 minutes of stopping.",
+        "mnemonic": "Vessels need a stop: vascular claudication eases within 10 minutes of standing still. The spine needs a seat.",
         "page": "1209–1211",
         "groups": [
           {
@@ -16497,7 +16497,7 @@
       },
       {
         "title": "Peripheral arterial exercise and medical therapy",
-        "mnemonic": "Walking through the pain does the legs no harm.",
+        "mnemonic": "Cilostazol clashes with a failing heart. Walking into the pain does the legs no harm.",
         "page": "1211",
         "groups": [
           {
@@ -16550,7 +16550,7 @@
       },
       {
         "title": "Carotid stenosis diagnosis and selection",
-        "mnemonic": "Vertigo, ataxia and diplopia usually do not come from the carotid.",
+        "mnemonic": "Carotid clues: a weak limb on the other side. A blind eye on the same side. Vertigo and diplopia usually come from elsewhere.",
         "page": "1212–1214",
         "groups": [
           {
@@ -16575,7 +16575,7 @@
       },
       {
         "title": "Carotid revascularization and outcomes",
-        "mnemonic": "Endarterectomy risks more heart attacks, transfemoral stenting more strokes.",
+        "mnemonic": "Scalpels scar the heart, stents send strokes: endarterectomy brings more infarctions, transfemoral stenting more strokes.",
         "page": "1209–1210, 1213–1214",
         "groups": [
           {
@@ -16616,7 +16616,7 @@
       },
       {
         "title": "Abdominal aortic aneurysm rupture and repair",
-        "mnemonic": "Repair aneurysms over 5.5 cm in men or 5 cm in women.",
+        "mnemonic": "Five-five for men, five flat for women: repair an aneurysm wider than this many centimeters.",
         "page": "1210, 1215–1216",
         "groups": [
           {
@@ -16755,7 +16755,7 @@
       },
       {
         "title": "Landmark hypertension trials",
-        "mnemonic": "SPRINT aimed below 120. Even the frailest gained.",
+        "mnemonic": "SPRINT ran the pressure below 120. Even the frailest gained.",
         "page": "1223–1224, 1227",
         "groups": [
           {
@@ -17269,7 +17269,7 @@
       },
       {
         "title": "COPD pathology and biology",
-        "mnemonic": "Bronchitis: 3 months of cough, 2 years running. The block sits below 2 mm.",
+        "mnemonic": "Bronchitis is three by two: 3 months of cough, 2 years running. The block sits below 2 mm.",
         "page": "1239–1240",
         "groups": [
           {
@@ -17979,7 +17979,7 @@
       },
       {
         "title": "Nephrotic syndrome: clinic vs biopsy",
-        "mnemonic": "The clinic says diabetes. The biopsy says membranous, minimal change or amyloid.",
+        "mnemonic": "The clinic says diabetes. The biopsy says MMA: Membranous, Minimal change, Amyloid.",
         "page": "1285–1286",
         "groups": [
           {
@@ -18034,7 +18034,7 @@
       },
       {
         "title": "CKD anemia and the uremic smear",
-        "mnemonic": "Burr cells on the smear: think of uremia.",
+        "mnemonic": "There is a U in burr: burr cells on the smear, think of uremia.",
         "page": "1294",
         "groups": [
           {
@@ -18173,7 +18173,7 @@
       },
       {
         "title": "Colonoscopy and bowel prep",
-        "mnemonic": "Colonoscopy is safe after 80. Clean with polyethylene glycol, not with phosphate.",
+        "mnemonic": "After 80 the scope is still safe. Pick polyethylene glycol, pass on phosphate.",
         "page": "1301–1302",
         "groups": [
           {
@@ -18190,7 +18190,7 @@
       },
       {
         "title": "Diverticulitis vs diverticular bleed",
-        "mnemonic": "Diverticula on the left get inflamed. Those on the right bleed.",
+        "mnemonic": "Left gets sore: diverticula on the left inflame. Right pours: those on the right bleed.",
         "page": "1302–1303",
         "groups": [
           {
@@ -18207,7 +18207,7 @@
       },
       {
         "title": "C difficile diagnosis",
-        "mnemonic": "Check for impaction first. Toxin tells disease; a positive gene test may be a carrier.",
+        "mnemonic": "Plug before purge: check for impaction first. Toxin tells disease; a positive gene test may be a carrier.",
         "page": "1303–1305",
         "groups": [
           {
@@ -18241,7 +18241,7 @@
       },
       {
         "title": "Microscopic colitis",
-        "mnemonic": "The colon looks normal, but the biopsy shows it. Budesonide works best.",
+        "mnemonic": "Blank scope: it is usually normal. Biopsy proves it. Budesonide is best.",
         "page": "1305–1306",
         "groups": [
           {
@@ -18258,7 +18258,7 @@
       },
       {
         "title": "Older-onset IBD patterns",
-        "mnemonic": "Late-life Crohn disease favors the colon. Ulcerative colitis hugs the rectum.",
+        "mnemonic": "Old Crohn crowds the colon. Ulcerative colitis hugs the rectum.",
         "page": "1306–1308",
         "groups": [
           {
@@ -18275,7 +18275,7 @@
       },
       {
         "title": "IBD drugs and surgery",
-        "mnemonic": "Steroids start remission, thiopurines keep it. A bag beats a pouch.",
+        "mnemonic": "Steroids start, thiopurines stay: first remission, then keeping it. A bag beats a pouch.",
         "page": "1307–1309",
         "groups": [
           {
@@ -18316,7 +18316,7 @@
       },
       {
         "title": "Mesenteric vs colonic ischemia",
-        "mnemonic": "Small-bowel clots kill. Colon ischemia cramps mildly and usually clears.",
+        "mnemonic": "Small-bowel clots kill. Colon cramps and clears.",
         "page": "1309–1310",
         "groups": [
           {
@@ -18333,7 +18333,7 @@
       },
       {
         "title": "Colon ischemia management",
-        "mnemonic": "First scan, then scope. Ischemia of the right colon is urgent. Give no steroids.",
+        "mnemonic": "First scan, then scope. The right colon is a rush. Steroids can rupture it.",
         "page": "1310–1311",
         "groups": [
           {
@@ -18350,7 +18350,7 @@
       },
       {
         "title": "Ogilvie pseudo-obstruction",
-        "mnemonic": "Ogilvie often follows hip or knee surgery. Air in the rectum means no blockage.",
+        "mnemonic": "Ogilvie: Orthopedic surgery came before it. The rectum is Open, with air in it. Watch the Overblown cecum.",
         "page": "1310–1311 (see also Ch 87 pp1361–1362)",
         "groups": [
           {
@@ -18374,7 +18374,7 @@
       },
       {
         "title": "Lower GI bleed workup",
-        "mnemonic": "First resuscitate, then exclude an upper source. A red-cell scan finds slow bleeding.",
+        "mnemonic": "First resuscitate, then look upstairs for the source. A red-cell scan tracks a trickle. Angiography needs a stream.",
         "page": "1311–1313",
         "groups": [
           {
@@ -18693,7 +18693,7 @@
       },
       {
         "title": "NAFLD and alcoholic liver",
-        "mnemonic": "For fatty liver, lose over 10% of weight. For alcohol, abstain.",
+        "mnemonic": "Fat or flask: for fatty liver, lose over 10% of weight. For the flask, stop all alcohol.",
         "page": "1339–1340",
         "groups": [
           {
@@ -18710,7 +18710,7 @@
       },
       {
         "title": "Viral hepatitis overview",
-        "mnemonic": "Hepatitis A and E come from food and water. B is the DNA virus. C can be cured.",
+        "mnemonic": "Vowels hit the bowels: hepatitis A and E come from food and water. B is the DNA virus. C can be cured.",
         "page": "1340–1341",
         "groups": [
           {
@@ -18727,7 +18727,7 @@
       },
       {
         "title": "Drug-induced liver injury",
-        "mnemonic": "Methotrexate fills the liver with large fat droplets. Valproate, tamoxifen and tetracyclines injure the mitochondria.",
+        "mnemonic": "Methotrexate makes macro fat: large droplets fill the liver. Valproate, tamoxifen and tetracyclines melt the mitochondria.",
         "page": "1339–1340, 1342",
         "groups": [
           {
@@ -18744,7 +18744,7 @@
       },
       {
         "title": "Autoimmune and cholestatic liver",
-        "mnemonic": "Biliary cholangitis rarely needs a biopsy. Autoimmune hepatitis needs it.",
+        "mnemonic": "Biliary skips the biopsy. Autoimmune asks for it.",
         "page": "1342–1343",
         "groups": [
           {
@@ -18795,7 +18795,7 @@
       },
       {
         "title": "Gallstones and acute cholecystitis",
-        "mnemonic": "In old age, acute cholecystitis often comes without fever.",
+        "mnemonic": "The old gallbladder stays cool: acute cholecystitis often comes without fever.",
         "page": "1338, 1344–1345",
         "groups": [
           {
@@ -18860,7 +18860,7 @@
       },
       {
         "title": "Pancreatic tumors and cysts",
-        "mnemonic": "Mucinous cysts mark danger. Pseudocysts are full of amylase.",
+        "mnemonic": "Mucinous may turn malignant. A pseudocyst pours amylase.",
         "page": "1349–1350",
         "groups": [
           {
@@ -19096,7 +19096,7 @@
             ]
           }
         ],
-        "mnemonic": "Blocked colon? Oil enemas first. Stairs to the toilet? Clear out slowly."
+        "mnemonic": "Oil before oral: a blocked colon gets oil enemas first. Stairs to the toilet? Clear out slowly."
       }
     ],
     "88s": [
@@ -19148,7 +19148,7 @@
       },
       {
         "title": "Oncogeriatric assessment tools",
-        "mnemonic": "Performance status alone misses deficits. Act on what the assessment finds.",
+        "mnemonic": "CARG combines everything into a single risk of toxicity. CRASH splits it: blood, or not blood. Act on what the assessment finds.",
         "page": "1386–1389",
         "groups": [
           {
@@ -19241,7 +19241,7 @@
     "89s": [
       {
         "title": "Breast cancer epidemiology",
-        "mnemonic": "Commoner with age, yet older women get less: less screening, worse surgery, fewer trials.",
+        "mnemonic": "First in cancer, last in care: older women get less screening, worse surgery and fewer trials.",
         "page": "1395–1397",
         "groups": [
           {
@@ -19336,7 +19336,7 @@
       },
       {
         "title": "DCIS vs LCIS",
-        "mnemonic": "Ductal in situ: treat it. Lobular in situ: follow closely.",
+        "mnemonic": "Ductal in situ: do treat it. Lobular in situ: look closely and follow it.",
         "page": "1399",
         "groups": [
           {
@@ -19664,7 +19664,7 @@
       },
       {
         "title": "Localized prostate treatments",
-        "mnemonic": "Beams avoid an inflamed bowel. Seeds need a small gland.",
+        "mnemonic": "Beams bother an inflamed bowel. Seeds suit a small gland.",
         "page": "1414–1415",
         "groups": [
           {
@@ -19759,7 +19759,7 @@
       },
       {
         "title": "Castration-resistant prostate therapy",
-        "mnemonic": "Abiraterone can hold salt. Enzalutamide can cause seizures.",
+        "mnemonic": "Abiraterone adds salt. Enzalutamide excites the brain: it can cause seizures.",
         "page": "1417–1418",
         "groups": [
           {
@@ -19776,7 +19776,7 @@
       },
       {
         "title": "Bone-targeting prostate agents",
-        "mnemonic": "Zoledronic acid: watch the creatinine. Denosumab: watch the calcium.",
+        "mnemonic": "Zoledronic acid: watch the creatinine. Denosumab drops the calcium.",
         "page": "1418",
         "groups": [
           {
@@ -19817,7 +19817,7 @@
     "91s": [
       {
         "title": "Epidemiology, risk factors, and low-dose screening",
-        "mnemonic": "Screen heavy smokers. In older adults, expect more false alarms.",
+        "mnemonic": "Screen the smoker, not the frail. In older adults, expect more false alarms.",
         "page": "1421–1422",
         "groups": [
           {
@@ -19834,7 +19834,7 @@
       },
       {
         "title": "Histology, local presentations, and paraneoplastic syndromes",
-        "mnemonic": "Squamous cancer cavitates and raises calcium. Small-cell cancer brings low sodium, Cushing syndrome and Lambert–Eaton syndrome.",
+        "mnemonic": "Adeno goes away to the edge. Squamous cavitates with calcium. Small-cell sends hormones: low sodium, Cushing, and Lambert–Eaton syndrome.",
         "page": "1422–1424, 1431",
         "groups": [
           {
@@ -19876,7 +19876,7 @@
       },
       {
         "title": "Early-stage (I–II) and stage III non–small-cell lung cancer",
-        "mnemonic": "In early disease, operate on the fit and irradiate the frail. In stage III, give durvalumab after chemoradiation.",
+        "mnemonic": "Cut the fit, beam the frail in early disease. In stage III, durvalumab comes after chemoradiation.",
         "page": "1425–1427",
         "groups": [
           {
@@ -19896,7 +19896,7 @@
       },
       {
         "title": "Metastatic non–small-cell lung cancer: targeted inhibitors",
-        "mnemonic": "Test for a driver mutation before you give immunotherapy.",
+        "mnemonic": "Find the driver before the checkpoint: test for a mutation before you give immunotherapy.",
         "page": "1427–1429",
         "groups": [
           {
@@ -19913,7 +19913,7 @@
       },
       {
         "title": "Driver-negative immunotherapy and older-adult chemotherapy",
-        "mnemonic": "At PD-L1 of 50% or more, pembrolizumab can stand alone. Below that, add platinum.",
+        "mnemonic": "Fifty stands alone: from a PD-L1 of 50%, pembrolizumab can. Below fifty, pair it with platinum.",
         "page": "1427, 1429–1431",
         "groups": [
           {
@@ -19949,7 +19949,7 @@
       },
       {
         "title": "Early palliative care, supportive regimens, and geriatric assessment",
-        "mnemonic": "Early palliative care improved mood, and patients lived longer.",
+        "mnemonic": "Comfort adds months: early palliative care lifted mood and lengthened life.",
         "page": "1432–1433",
         "groups": [
           {
@@ -20289,7 +20289,7 @@
     "93s": [
       {
         "title": "Skin cancer epidemiology and ultraviolet etiology",
-        "mnemonic": "UVB burns. UVA ages the skin.",
+        "mnemonic": "UVB burns: B for burn. UVA ages the skin: A for age.",
         "page": "1455–1456",
         "groups": [
           {
@@ -20422,7 +20422,7 @@
       },
       {
         "title": "Melanoma systemic therapy and staging imaging",
-        "mnemonic": "Dabrafenib can lower warfarin, so recheck the INR when starting or stopping.",
+        "mnemonic": "Dabrafenib drops warfarin, so recheck the INR when it starts or stops.",
         "page": "1468–1469",
         "groups": [
           {
@@ -20540,7 +20540,7 @@
       },
       {
         "title": "Bone marrow niches, stromal aging, and inflammaging",
-        "mnemonic": "Near the arterioles stem cells sleep, and lymphoid cells are made. Near the sinusoids they are active and myeloid.",
+        "mnemonic": "Arterioles keep stem cells asleep. Sinusoids stir them to myeloid.",
         "page": "1478–1480",
         "groups": [
           {
@@ -20653,7 +20653,7 @@
     "95s": [
       {
         "title": "MDS scoring and therapy",
-        "mnemonic": "A marrow that stalls: score the risk and fit the treatment.",
+        "mnemonic": "MDS: the Marrow Doesn't Supply. Score the risk and fit the treatment.",
         "page": "1483–1486",
         "groups": [
           {
@@ -20706,7 +20706,7 @@
       },
       {
         "title": "CML and TKI therapy",
-        "mnemonic": "Philadelphia is nine-twenty-two. Faster is not farther.",
+        "mnemonic": "Philadelphia is nine-twenty-two. Faster is not farther: a quicker response is not a longer life.",
         "page": "1489–1490",
         "groups": [
           {
@@ -20730,7 +20730,7 @@
       },
       {
         "title": "CLL staging and therapy",
-        "mnemonic": "Crushed, lazy lymphocytes. Watch stage 0.",
+        "mnemonic": "CLL: Crushed, Lazy Lymphocytes. Watch stage 0.",
         "page": "1490–1492, 1497",
         "groups": [
           {
@@ -20801,7 +20801,7 @@
       },
       {
         "title": "MGUS smoldering and myeloma",
-        "mnemonic": "Ten and thirty mark off MGUS. Skip the bone scan.",
+        "mnemonic": "CRAB pinches in myeloma: Calcium, Renal failure, Anemia, Bone. Ten and thirty mark off MGUS.",
         "page": "1501–1504",
         "groups": [
           {
@@ -20856,7 +20856,7 @@
     "96s": [
       {
         "title": "Platelet plug, cascade, and fibrinolysis",
-        "mnemonic": "Glycoprotein Ib holds von Willebrand factor, and IIb/IIIa holds fibrinogen.",
+        "mnemonic": "Ib says \"I bind\": glycoprotein Ib holds von Willebrand factor, and IIb/IIIa bridges the platelets with fibrinogen.",
         "page": "1509–1512",
         "groups": [
           {
@@ -20872,7 +20872,7 @@
       },
       {
         "title": "PT/aPTT patterns and acquired hemophilia A",
-        "mnemonic": "PT looks outside, at factor VII. The aPTT looks inside.",
+        "mnemonic": "PT: Play Tennis, outside, at factor VII. PTT: Play Table Tennis, inside.",
         "page": "1510–1513",
         "groups": [
           {
@@ -20921,7 +20921,7 @@
       },
       {
         "title": "Heparin-induced thrombocytopenia and platelets",
-        "mnemonic": "HIT clots rather than bleeds. Stop all heparin.",
+        "mnemonic": "HIT hits with clots, not with bleeding. Stop all heparin.",
         "page": "1514–1515",
         "groups": [
           {
@@ -20945,7 +20945,7 @@
       },
       {
         "title": "VTE risks, Virchow triad, and thrombophilias",
-        "mnemonic": "A hospital stay is the top clot trigger. Factor V Leiden heads the inherited list.",
+        "mnemonic": "Factor five, five percent: it heads the inherited list. A hospital stay is the top clot trigger.",
         "page": "1515–1516",
         "groups": [
           {
@@ -20974,7 +20974,7 @@
       },
       {
         "title": "Wells scores, D-dimer, and VTE imaging",
-        "mnemonic": "DVT is likely from 2 points. PE is unlikely up to 4.",
+        "mnemonic": "Two tips a DVT to likely. Up to four, a PE is unlikely.",
         "page": "1516–1519",
         "groups": [
           {
@@ -20998,7 +20998,7 @@
       },
       {
         "title": "VTE anticoagulants, dosing, and thrombolysis",
-        "mnemonic": "Apixaban and rivaroxaban start right away. Dabigatran and edoxaban wait 5 days.",
+        "mnemonic": "Apixaban and rivaroxaban run right away. Dabigatran and edoxaban are delayed by 5 days.",
         "page": "1519–1521",
         "groups": [
           {
@@ -21041,7 +21041,7 @@
     "97s": [
       {
         "title": "Endocrine aging principles",
-        "mnemonic": "Older bodies clear hormones slowly, so start low. Repeat an odd result when the patient is well.",
+        "mnemonic": "Slow clearance, slow start: older bodies clear hormones slowly, so start low. Repeat an odd result when the patient is well.",
         "page": "1525–1527",
         "groups": [
           {
@@ -21240,7 +21240,7 @@
       },
       {
         "title": "Calcium and hyperparathyroidism",
-        "mnemonic": "High calcium at home is usually the parathyroid, in the hospital cancer.",
+        "mnemonic": "Outside it is the gland, inside it is the growth: high calcium at home is usually the parathyroid, in the hospital cancer.",
         "page": "1536–1538",
         "groups": [
           {
@@ -21534,7 +21534,7 @@
     "99s": [
       {
         "title": "Diabetes diagnosis and screening",
-        "mnemonic": "Age does not change the cutoffs. If two tests disagree, repeat the high one.",
+        "mnemonic": "Age does not move the gauge: the cutoffs stay. If two tests disagree, repeat the high one.",
         "groups": [
           {
             "title": "",
@@ -21877,7 +21877,7 @@
     "100s": [
       {
         "title": "Evaluating muscle weakness in older adults",
-        "mnemonic": "Myopathy shrinks the motor unit potentials. Aging alone never fibrillates.",
+        "mnemonic": "Myopathy means mini motor units. Aging alone never fibrillates.",
         "page": "1589–1591, 1594",
         "groups": [
           {
@@ -21893,7 +21893,7 @@
       },
       {
         "title": "Dermatomyositis and autoantibody phenotypes",
-        "mnemonic": "Gottron on the knuckles, heliotrope on the lids.",
+        "mnemonic": "Gottron on the knuckles, heliotrope on the lids. Mi-2 is Mild. TIF1 is for Tumor, and MDA5 attacks the lung.",
         "page": "1592–1595",
         "groups": [
           {
@@ -21917,7 +21917,7 @@
       },
       {
         "title": "Necrotizing, antisynthetase, and inclusion body myositis",
-        "mnemonic": "Screen anti-SRP myositis for myocarditis. Screen anti-HMGCR myositis for cancer.",
+        "mnemonic": "Anti-SRP: scan the Pump for myocarditis. Anti-HMGCR: Hunt for cancer.",
         "page": "1592–1596",
         "groups": [
           {
@@ -21934,7 +21934,7 @@
       },
       {
         "title": "Endocrine, metabolic, and amyloid myopathies",
-        "mnemonic": "Low thyroid raises CK. Amyloid muscle feels woody.",
+        "mnemonic": "Hypo hikes it: low thyroid raises CK. Amyloid muscle feels woody.",
         "page": "1596–1597",
         "groups": [
           {
@@ -21950,7 +21950,7 @@
       },
       {
         "title": "Steroid, alcohol, colchicine, and statin myopathies",
-        "mnemonic": "Steroid myopathy keeps CK normal. Stop a statin when CK is above 10 times normal.",
+        "mnemonic": "Steroids spare the CK. Statins stop when it tops 10 times normal.",
         "page": "1597–1599",
         "groups": [
           {
@@ -21974,7 +21974,7 @@
       },
       {
         "title": "Late-onset dystrophies, mitochondrial, and axial myopathies",
-        "mnemonic": "Oculopharyngeal dystrophy starts late. A bent spine straightens lying down.",
+        "mnemonic": "Oculopharyngeal dystrophy is for the old: it starts late. A bent spine straightens lying down.",
         "page": "1599–1600",
         "groups": [
           {
@@ -21990,7 +21990,7 @@
       },
       {
         "title": "Polymyalgia rheumatica diagnosis and management",
-        "mnemonic": "Mornings are stiff, but true strength is preserved.",
+        "mnemonic": "PMR: Painful Morning Rigidity. The power is preserved.",
         "page": "1600–1602",
         "groups": [
           {
@@ -22177,7 +22177,7 @@
       },
       {
         "title": "Conventional DMARDs in RA",
-        "mnemonic": "Start with methotrexate alone. Hydroxychloroquine needs an eye check every year.",
+        "mnemonic": "Methotrexate goes first, and alone. Antimalarials: mind the macula, with an eye check every year.",
         "page": "1614–1616, 1619",
         "groups": [
           {
@@ -22314,7 +22314,7 @@
       },
       {
         "title": "Visceral mimics, spinal tumors, and infections",
-        "mnemonic": "Worse at night: think tumor. Rest does not help: think infection.",
+        "mnemonic": "Night is neoplasm: worse at night, think tumor. No rest is infection: when rest does not help, think infection.",
         "page": "1630–1631",
         "groups": [
           {
@@ -22352,7 +22352,7 @@
       },
       {
         "title": "Lumbar spinal stenosis and claudication",
-        "mnemonic": "Stenosis hurts on extension and eases on flexion. Vascular pain eases on standing still.",
+        "mnemonic": "Stenosis: extension squeezes, flexion frees. Vessels ease when you just stand still.",
         "page": "1632, 1636",
         "groups": [
           {
@@ -22394,7 +22394,7 @@
       },
       {
         "title": "Mechanical back pain and hyperostosis",
-        "mnemonic": "Pain from lying to sitting is mechanical. DISH flows over four vertebrae, sparing discs.",
+        "mnemonic": "Lying to sitting hurts? Lumbar, and mechanical. DISH flows over four vertebrae and spares the discs.",
         "page": "1633, 1639",
         "groups": [
           {
@@ -22495,7 +22495,7 @@
     "103s": [
       {
         "title": "Fibromyalgia vs myofascial pain",
-        "mnemonic": "Myofascial pain is a muscle spot. Fibromyalgia is a whole-body fog.",
+        "mnemonic": "Myofascial is a Muscle spot. Fibromyalgia is a Full-body fog.",
         "page": "1643",
         "groups": [
           {
@@ -22531,7 +22531,7 @@
       },
       {
         "title": "Fibromyalgia epidemiology and overlap",
-        "mnemonic": "Drop the tender points, and more men are found.",
+        "mnemonic": "Drop the pokes, find more blokes: without tender points, more men are found.",
         "page": "1644, 1646–1647",
         "groups": [
           {
@@ -22567,7 +22567,7 @@
       },
       {
         "title": "Fibromyalgia clinical presentation",
-        "mnemonic": "Fibro fog: a fuzzy brain and a flat battery.",
+        "mnemonic": "Fibro fog: fuzzy brain, flat battery.",
         "page": "1644, 1646",
         "groups": [
           {
@@ -22585,7 +22585,7 @@
       },
       {
         "title": "Alpha wave sleep disruption",
-        "mnemonic": "Light-sleep waves break into deep sleep.",
+        "mnemonic": "Alpha waves crash the deep-sleep party.",
         "page": "1646, 1649",
         "groups": [
           {
@@ -22627,7 +22627,7 @@
       },
       {
         "title": "Fibromyalgia antidepressant therapy",
-        "mnemonic": "Tricyclics can cause falls. SNRIs have fewer side effects.",
+        "mnemonic": "Tricyclics trip: they can cause falls. SNRIs have fewer side effects.",
         "page": "1647, 1649, 1653",
         "groups": [
           {
@@ -22686,7 +22686,7 @@
       },
       {
         "title": "Trigger point pathophysiology",
-        "mnemonic": "Small muscle fibers that never rest can form trigger points.",
+        "mnemonic": "Cinderella fibers never clock out: small muscle fibers that never rest can form trigger points.",
         "page": "1654, 1656–1657",
         "groups": [
           {
@@ -22740,7 +22740,7 @@
       },
       {
         "title": "Myofascial pain treatment",
-        "mnemonic": "Fix what keeps it going. Free the knot.",
+        "mnemonic": "Fix the why. Free the knot. Fortify at home.",
         "page": "1662–1664",
         "groups": [
           {
@@ -22795,7 +22795,7 @@
       },
       {
         "title": "Sepsis and endocarditis",
-        "mnemonic": "In old age endocarditis often has no fever and no high white count. Echo through the esophagus.",
+        "mnemonic": "In old age endocarditis often erases the fever and the high white count. Echo through the esophagus.",
         "page": "1671, 1673",
         "groups": [
           {
@@ -22811,7 +22811,7 @@
       },
       {
         "title": "Prosthetic joint infections",
-        "mnemonic": "Early infection of an artificial joint comes from the skin. Function, not age, decides on surgery.",
+        "mnemonic": "Sixty days split skin from seeding: before that, an infected artificial joint got it from the skin. Later it comes through the blood. Function, not age, decides on surgery.",
         "page": "1668, 1671, 1673–1675",
         "groups": [
           {
@@ -22940,7 +22940,7 @@
       },
       {
         "title": "Adult vaccines and travel",
-        "mnemonic": "Vaccinate the older person and the people around. In old age, the yellow fever vaccine is six times riskier.",
+        "mnemonic": "Yellow fever vaccine is sixfold at sixty: six times riskier in the old.",
         "page": "1668, 1676",
         "groups": [
           {
@@ -23033,7 +23033,7 @@
       },
       {
         "title": "Atypical geriatric pneumonia",
-        "mnemonic": "Fast breathing and confusion tell you more than fever.",
+        "mnemonic": "Breath and brain beat fever: fast breathing and confusion tell you more.",
         "page": "1684",
         "groups": [
           {
@@ -23401,7 +23401,7 @@
       },
       {
         "title": "UTI microbiology",
-        "mnemonic": "Escherichia coli rules. Mixed growth means a contaminated sample.",
+        "mnemonic": "Mixed means mess: a mixed growth is a contaminated sample. Escherichia coli rules the rest.",
         "page": "1702, 1707",
         "groups": [
           {
@@ -23552,7 +23552,7 @@
     "107s": [
       {
         "title": "Older adult HIV",
-        "mnemonic": "Undetectable means untransmittable, yet the person still ages with HIV.",
+        "mnemonic": "U = U: undetectable means untransmittable. Yet the person still ages with HIV.",
         "page": "1719–1720",
         "groups": [
           {
@@ -23584,7 +23584,7 @@
       },
       {
         "title": "Immediate ART initiation",
-        "mnemonic": "ART as soon as possible, at any count, and add exercise.",
+        "mnemonic": "ART means ASAP: start as soon as possible, at any count, and add exercise.",
         "page": "1720–1721",
         "groups": [
           {
@@ -23818,7 +23818,7 @@
     "108s": [
       {
         "title": "Influenza drift and shift",
-        "mnemonic": "Hemagglutinin lets the virus in. Neuraminidase helps release it.",
+        "mnemonic": "HA hooks in: hemagglutinin lets the virus in. NA nips out: neuraminidase sets it free.",
         "page": "1733–1734",
         "groups": [
           {
@@ -23859,7 +23859,7 @@
       },
       {
         "title": "Influenza testing and isolation",
-        "mnemonic": "A negative rapid antigen test does not rule out influenza.",
+        "mnemonic": "Rapid antigen flops: a negative test does not rule out influenza.",
         "page": "1733–1735",
         "groups": [
           {
@@ -23893,7 +23893,7 @@
       },
       {
         "title": "LTC influenza outbreaks",
-        "mnemonic": "Staff vaccination lowers resident deaths.",
+        "mnemonic": "Jab the staff to save the residents.",
         "page": "1734–1735",
         "groups": [
           {
@@ -23910,7 +23910,7 @@
       },
       {
         "title": "Influenza antivirals and PEP",
-        "mnemonic": "Skip adamantanes; influenza A mostly resists them.",
+        "mnemonic": "Adamantanes are out, because influenza A mostly resists them. Zanamivir wheezes. Oseltamivir minds the kidneys.",
         "page": "1736",
         "tested": [
           {
@@ -23934,7 +23934,7 @@
       },
       {
         "title": "Pediatric flu herd immunity",
-        "mnemonic": "Proof that vaccinating children protects older adults is limited.",
+        "mnemonic": "Jab the schoolkid, spare the grandparent? The proof is limited.",
         "page": "1736",
         "groups": [
           {
@@ -23951,7 +23951,7 @@
       },
       {
         "title": "RSV virology and burden",
-        "mnemonic": "RSV reinfects people throughout life.",
+        "mnemonic": "RSV: it Reinfects for life. It Sheds lightly in adults. It travels Via droplets and touched things.",
         "page": "1736–1737",
         "tested": [
           {
@@ -24021,7 +24021,7 @@
       },
       {
         "title": "Coronavirus ACE2 entry",
-        "mnemonic": "SARS-CoV-2 sheds most at the start of infection.",
+        "mnemonic": "The corona's crown unlocks ACE2. It sheds most at the start.",
         "page": "1733, 1737–1738",
         "tested": [
           {
@@ -24062,7 +24062,7 @@
       },
       {
         "title": "COVID diagnosis and treatment",
-        "mnemonic": "Test with nasopharyngeal RT-PCR. Dexamethasone helps only those needing oxygen or ventilation.",
+        "mnemonic": "Dexamethasone demands oxygen: it helps only patients on oxygen or a ventilator. Test the nose with PCR.",
         "page": "1739–1740",
         "groups": [
           {

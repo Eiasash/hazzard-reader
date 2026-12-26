@@ -46,7 +46,7 @@ Ideal management treats the underlying cause immediately alongside effective ana
 - **Opioid analgesics (pp. 97–100; Table 14-1):**
   - Most potent analgesics with broadest efficacy; act centrally at **μ-receptors** (activating descending inhibition and directly inhibiting spinal pain transmission). Common reversible side effects: nausea, vomiting, pruritus, sedation, and **virtually universal constipation** (treat expectantly). **Underdosing** is the most common physician error in acute severe pain.
   - **Respiratory depression & reversal (p. 98):** Presents primarily as **reduced respiratory rate + sedation** (falling SpO₂ is a late critical sign; capnography/pharyngeal airflow detects apnea earliest). **Avoid co-administering benzodiazepines** (synergistic respiratory depression). **Naloxone** rapidly reverses CNS respiratory depression and sedation.
-  - **Peripherally acting μ-antagonists** (preserve CNS analgesia<span class="study-source-link">, p. 98</span>): **Alvimopan** is taken by mouth and stays mostly in the gut. It shortens postoperative ileus after abdominal surgery. **Methylnaltrexone** is given under the skin and hardly enters the CNS. It relieves opioid-induced constipation in chronic use.
+  - **Peripherally acting μ-antagonists** (preserve CNS analgesia<span class="study-source-link">, p. 98</span>): **Alvimopan** is taken by mouth and stays mostly in the gut. It shortens postoperative ileus after abdominal surgery. **Methylnaltrexone** is given under the skin and hardly enters the CNS. It relieves constipation in patients who take opioids for a long time.
   - **High-risk opioid caveats & delivery routes (Table 14-1, pp. 97–100):**
     - **Meperidine (50–100 mg IM/IV q3–4h):** poorly absorbed PO; toxic metabolite **normeperidine** (especially **>1 g/d** or in **renal failure**) causes **hyperexcitability and seizures NOT reversible by naloxone** → routine use not recommended.
     - **Methadone (5–20 mg PO q6–8h):** long half-life causes persistent sedation/respiratory depression after analgesia fades → initiate at **≤40 mg/d**, escalate **no more frequently than every 3 days**.
@@ -88,7 +88,7 @@ Reserve invasive procedures (epidural glucocorticoids for acute radicular pain, 
 | :--- | :--- | :--- |
 | Substance P size | 11-amino-acid peptide | p. 94 |
 | Topical lidocaine patch strength (PHN allodynia) | 5% lidocaine patch | p. 96 |
-| Meperidine normeperidine seizure threshold | Above about 1 g/d, normeperidine can cause seizures that naloxone does not reverse. Renal failure raises its level. | <span class="study-source-link">p. 98</span> |
+| Meperidine normeperidine seizure threshold | Above about 1 g of meperidine a day, its metabolite normeperidine can cause seizures that naloxone does not reverse. Renal failure raises its level. | <span class="study-source-link">p. 98</span> |
 | Methadone initiation ceiling & escalation interval | Do not initiate >40 mg/d; escalate no more often than every 3 days | [p. 97] (Table 14-1) |
 | PCA standard demand boluses & lockout | The bolus is typically 1 mg morphine, 0.2 mg hydromorphone, or 10 μg fentanyl. The lockout typically starts at 10 min. | <span class="study-source-link">p. 98</span> |
 | Intrathecal vs IV equianalgesic morphine dose | Morphine needs only 0.1–0.3 mg intrathecally for the effect of 5–10 mg IV. | <span class="study-source-link">p. 98</span> |

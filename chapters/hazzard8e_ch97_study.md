@@ -388,7 +388,7 @@ For nonsurgical candidates, maintain hydration and avoid thiazides and immobiliz
 ```flow
 Measure the corrected calcium again, together with intact PTH.
 Is PTH high or inappropriately high-normal?
-yes: Primary hyperparathyroidism is most likely. Check the 24-hour urine calcium and creatinine, to rule out familial hypocalciuric hypercalcemia, and the vitamin D level. Refer to a surgeon when there are symptoms or one of the limits for surgery is passed. Otherwise check calcium, creatinine and eGFR every year, and DXA every 1 to 2 years.
+yes: Primary hyperparathyroidism is most likely. Check the 24-hour urine calcium and creatinine, to rule out familial hypocalciuric hypercalcemia, and the vitamin D level. Refer to a surgeon when there are symptoms, or one of these: calcium more than 1 mg/dL above the upper limit, a T-score below −2.5 or a vertebral fracture. The kidney counts too: creatinine clearance below 60 mL/min, urine calcium above 400 mg in 24 hours, or stones. Otherwise check calcium, creatinine and eGFR every year, and DXA every 1 to 2 years.
 no: With a low PTH, look for malignancy such as multiple myeloma, vitamin D excess or a culprit drug.
 ```
 

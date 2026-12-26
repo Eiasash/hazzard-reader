@@ -106,7 +106,7 @@ Secondary skin lesions (purpura, petechiae, ecchymoses) occur in **~18%** of sev
 | Bacterial meningitis delay penalty and poor-prognosis CSF cutoffs | Each hour of delay may raise the odds of a bad outcome by 30%. Bad signs: CSF glucose below 0.6 mmol/L (10 mg/dL) and protein above 2.5 g/L. | <span class="study-source-link">p. 994</span> |
 | Afebrile rate in brain abscess | Almost half are afebrile. Headache or altered mental status occurs in 70%, focal neurologic signs in 50% and papilledema in 25%. | <span class="study-source-link">p. 994</span> |
 | Rhinocerebral mucormycosis mortality | 50–85% or greater | p. 995 |
-| COVID-19 dexamethasone 28-day mortality reduction | In severe COVID-19, 28-day mortality was 32% with glucocorticoids and 40% without. For hypoxemia, give 6 mg IV or PO daily. | <span class="study-source-link">p. 996</span> |
+| COVID-19 dexamethasone 28-day mortality reduction | In severe COVID-19, 28-day mortality was 32% with glucocorticoids and 40% without. For hypoxemia, give dexamethasone 6 mg IV or PO daily. | <span class="study-source-link">p. 996</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 127, pp. 989–996.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5ff4df56a8c2b8966849ba4b,mcq-e4f6a2e7ba1bf02a38cca6c6,mcq-e0e8147be35a07d3aeafd2db">Asked 3x · 2026, 2024, 2022</a></p>

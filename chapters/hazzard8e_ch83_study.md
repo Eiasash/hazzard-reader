@@ -472,7 +472,7 @@ Conduct advance care planning in **CKD stages 4 to 5**, reviewing options, progn
 **Dialysis initiation, trial, and withdrawal flow**
 
 ```flow
-When eGFR falls below 20 mL/min/1.73 m2, start to talk about dialysis or conservative care. Starting dialysis early, at a GFR of 10 to 15, brings no significant benefit over starting at 7. Put the advance directives in writing, with the family or surrogate.
+When eGFR falls below 20 mL/min/1.73 m2, start to talk about dialysis or conservative care. Without symptoms, starting dialysis early, at a GFR of 10 to 15, brings no significant benefit over starting at 7. Put the advance directives in writing, with the family or surrogate.
 Uremic symptoms appear. Does the patient choose dialysis, or a trial of it?
 yes: Start dialysis. Uremic symptoms may take 3 to 4 weeks to clear. If the patient later asks to stop, first exclude depression and burdens that can be eased.
 no: Give full conservative kidney care, with relief of symptoms and palliative support. A diet can add 6 to 12 months without dialysis.

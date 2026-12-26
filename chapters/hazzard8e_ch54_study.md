@@ -279,7 +279,7 @@ To prevent injury and giving up, use warm-ups, slow progress, flexible goals set
 | 6%–30% (≥3 wk) | Maximal oxygen consumption (VO₂max) gain in previously sedentary healthy older adults; significant gains in as little as 3 weeks | — |
 | 4–10 mm Hg | Systolic blood pressure fall with moderate aerobic training in stage 1 hypertension (diastolic 3–8). Progressive resistance training lowers systolic and diastolic pressure by ~3 mm Hg overall, with a smaller, nonsignificant effect in hypertensives. | — |
 | 15%–25% | VO₂max gain with training in cardiovascular disease | — |
-| 35% / 28% | How much lower mortality and readmissions are with supervised aerobic training in chronic heart failure. |
+| 35% / 28% | Lower mortality, and fewer readmissions, with supervised aerobic training in chronic heart failure. |
 | 1–50 min/week | Strength-training dose with the lowest cardiovascular mortality (curve may be J-shaped) | — |
 | 7% weight loss | Diabetes Prevention Program lifestyle target with exercise (ages 60–85) | — |
 | 1%–3% (up to 5%) | Average (maximum) bone mineral density (BMD) gain with exercise in postmenopausal women versus controls | — |
