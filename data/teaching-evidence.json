@@ -13569,24 +13569,6 @@
       "firstSix": "By convention fractures of the femoral",
       "sha256": "6e6ca0eab97d9347664c95be0f460d43ffc9b98527cc22bd06afaf9a32d17a1a"
     },
-    "question/mcq-03f2d251e63e4dd9a8c4925b/option/1@f87037e4802efc143dac0943aa522c05fc5878157347ecd749f7b75371bf74b7": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Approaches to displaced femoral-neck fractures remain",
-      "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
-    },
-    "question/mcq-03f2d251e63e4dd9a8c4925b/option/2@66c4f0e65869ff62c4d10011f8e1a01b136e70917142e0070136b02f8a60760d": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "For fractures that are deemed to",
-      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
-    },
-    "question/mcq-03f2d251e63e4dd9a8c4925b/option/2@7b1a7d7a402c39d78b6c12b3526600b083b885fa56d8b151b9277fa60de4c5dc": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "For fractures that are deemed to",
-      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
-    },
     "question/mcq-03f2d251e63e4dd9a8c4925b/option/3@4c854d8ec4717f81a13e40c12ad9a770ae1d1f38ede7a2fd4f27f39a21d5bc43": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 5",
@@ -13598,18 +13580,6 @@
       "locator": "PDF p. 5",
       "firstSix": "In a single-center retrospective study patients",
       "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
-    },
-    "question/mcq-03f2d251e63e4dd9a8c4925b/trap@124e5f6c888fa02337eb41ea396adee43ff55d1b0a5cb1393ed6881d38ec3cc9": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "A greater degree of fracture displacement",
-      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311"
-    },
-    "question/mcq-03f2d251e63e4dd9a8c4925b/trap@27c3f45b526a49d4709f270e2969d0e2db8a8b73c3c32a34704014f7fa1a9b0a": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "A greater degree of fracture displacement",
-      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311"
     },
     "question/mcq-03f6dd740e3e68a98e2bbca4/opening@03c3f9740fe7013794dc7391bfbf27cbfad781287ad7704739921910fd8bbe41": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
@@ -13995,30 +13965,6 @@
       "firstSix": "However a systematic review involving 25",
       "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
     },
-    "question/mcq-04264ad2870fe33fb2ff62e0/opening@b3027700d811720cf5fd720b926c123bb2a5c0a8a3bb09d9501b66886acdb09c": {
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Then ask the patient to rise",
-      "sha256": "9554f5fe5f29b1437c20897473f1f4eaea57a7fa97645834e49558f982db0e59"
-    },
-    "question/mcq-04264ad2870fe33fb2ff62e0/opening@d29ff20a7e9e6ba91494d6d252b8d6c58949c877b149a05fefa83869ac505353": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "Quadriceps strength can be briefly assessed",
-      "sha256": "bf30605ef06db697f3a2dff42cc5c32fa67d55837319c640c4e843faf550cffd"
-    },
-    "question/mcq-04264ad2870fe33fb2ff62e0/option/0@390d3e206d451f875b69cb9ced1dcd1bcacc86d786435eaf1154031bb1e1fc79": {
-      "firstSix": "Then ask the patient to rise",
-      "locator": "PDF p. 2",
-      "sha256": "9554f5fe5f29b1437c20897473f1f4eaea57a7fa97645834e49558f982db0e59",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-04264ad2870fe33fb2ff62e0/option/0@be0e8fead6ed25941cf4b1235c05eb45ae15b08ec63bdcb5ca04175e1d865d8f": {
-      "firstSix": "If the patient can complete this",
-      "locator": "PDF p. 2",
-      "sha256": "97cda8621f92dffe927fd2356919e6201adabc263e459678f96f4d0fde3d9ce6",
-      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
     "question/mcq-04264ad2870fe33fb2ff62e0/option/1@8e8b3015fd0e11c907e8c9a53d8836c66218b06058ddf9d0edeb834dbbe26c36": {
       "firstSix": "Balance is assessed with the patient",
       "locator": "PDF p. 3",
@@ -14030,12 +13976,6 @@
       "locator": "PDF p. 2",
       "sha256": "8489ee41ac05028a32d161051cd255afc31a24a2506e44fa6229ebdacad8c11e",
       "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf"
-    },
-    "question/mcq-04264ad2870fe33fb2ff62e0/option/3@ad974792a206480f3045b60f32cae79bc7dfb53258caaeb48e1eedd6ed378b42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
     },
     "question/mcq-04264ad2870fe33fb2ff62e0/trap@14c415568b01b0bc3717485907603d3a2467150a1121bce74ce4badfd4e1b469": {
       "source": "Hazzard 8e",
@@ -40849,77 +40789,11 @@
       "firstSix": "Right greater trochanter Deep tissue pressure",
       "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
     },
-    "question/mcq-1b9947447ef263b529e44bd0/current-practice@1311822f23d515ea80f51af064566df5671fecf2940484f950354962f0dacd50": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/current-practice@2086cdccb91eeefb936807ed70e1b5be812257642c3eb5ac31b49c47bfb2f69c": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/current-practice@2b84c714d023f6bd4ae91800fd901cad8480bc68d418711421503670d7843f27": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/opening@97bd5ba895dc1e3a747a0de0cb96239afa13d76c26dfa07aa94b9cc4bd0aae45": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/opening@bb2ca8040d1b3a546fb48c7bd2b7b52db983a975b9fb0070ba21ceb3c58ed56b": {
-      "source": "subspecialty/2020_key.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "62א",
-      "sha256": "2506c260650bfecb50a6ff08361f891045c6e026fc076754bb3b1bdc5f81104b"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/0@661b13112fe743c94fc0b9d310a2b9964115d2d4e9568136037b0fe986ef9629": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/0@e5c456adc8d6def0465b9f1852b6bba642df54cab2c0fb1639579e8de4ec2d8a": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/1@dffdc2173947eaa0a94df6cc285cb322d8fc7f4102e46b1c4eccd4ab362019cd": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
     "question/mcq-1b9947447ef263b529e44bd0/option/2@389dc6120ee9ce70775cf5b9f2f063e237ea77f71a716bdabf2aca1fc296767a": {
       "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
       "locator": "PDF p. 4",
       "firstSix": "A lower A1C goal may be",
       "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/option/3@dd98204d4e7eef9f003e6940886048b656467737eb670667b0d56858ebf699f6": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/trap@7228f534e2b6099c67daf91f1dfd7f965658e6a13fdd15533b2dd296e0f3ab41": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-1b9947447ef263b529e44bd0/trap@d6bdfbae877b31d3f19c23e6a521bdaed954b0ebf93533fc9f7f903928022335": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
     },
     "question/mcq-1bb1df26244ae4e52b12d615/opening@3b4cb772ef0c2fdc4b9c6c218c2581f69da2141b0edad5c7858a542a99b35950": {
       "source": "Hazzard 8e",
@@ -59916,18 +59790,6 @@
       "firstSix": "1.4.1 Aphasia 93 of the population",
       "sha256": "b1c9dff4ade2324584615542f00db88628eb1b3ca9c7e0c61b94c7999f1f70b9"
     },
-    "question/mcq-2bf17228f99344b4887b156b/option/2@34c97e98aab1bc6696dbdb7f5379087f258b81242f91923a02287fd45054e6cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 958",
-      "firstSix": "The degree of cortical involvement usually",
-      "sha256": "1524344bb1a8964d693aa0bcdf54add43b6773c199d308cc85b73b92eb954953"
-    },
-    "question/mcq-2bf17228f99344b4887b156b/option/2@82126d14cab47b450d0e49882a515abbf65ad7f1646595c0a1f72445e6f6fe35": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Contralateral homonymous hemianopsia",
-      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
-    },
     "question/mcq-2bf17228f99344b4887b156b/option/3@0e34586ee194c2c4ea36be8ff2e6877f786ee71337fc16517d36ecab61fa24de": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 8",
@@ -59939,18 +59801,6 @@
       "locator": "PDF p. 8",
       "firstSix": "This explains greater arm involvement in",
       "sha256": "f14687d91b6b95aa9e2edf449c068dc62b944f1c9073c4ef78955c5773b776f8"
-    },
-    "question/mcq-2bf17228f99344b4887b156b/trap@292d7782c1d6ff41279a80bb5c724be3241e378e548132795652c298c892c139": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Milder degrees of neglect involves various",
-      "sha256": "e2310ce83e5033a88b377ebc466ab717457d7833acf26b1b4cc3653f66c2b498"
-    },
-    "question/mcq-2bf17228f99344b4887b156b/trap@b2045ed4604aec404a51f1233112c0539352665ce8b75ee8dc6957f4f34e349a": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Milder degrees of neglect involves various",
-      "sha256": "e2310ce83e5033a88b377ebc466ab717457d7833acf26b1b4cc3653f66c2b498"
     },
     "question/mcq-2bf2b1712cd89c87cea24969/opening@e3a4983adfeb1e65859f0a5443c872d98181d8439db5f36db8a16efbcf878d42": {
       "source": "Hazzard 8e",
@@ -61998,18 +61848,6 @@
       "firstSix": "Warfarin starting warfarin as initial therapy",
       "sha256": "9adc26e916a52d14e96b7c86f77f4975047503f62b19fac2b2e665da042763f5"
     },
-    "question/mcq-2d928ababba95770cc9cd5c7/option/0@c4cbd8cf14081e9c9cbb3de71000c2c0e8effc3f64b60e552a8fba5fdda9130b": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "High Strong For older adults who",
-      "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
-    },
-    "question/mcq-2d928ababba95770cc9cd5c7/option/0@c85eebb0d1307bc08e33ed993e5629372628fb5ff3179a296577e9e09b94127c": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "High Strong Warfarin for the treatment",
-      "sha256": "9cc7bf93dc01c6a58fdb5324e6473585f1ea79ab688393a58d1d74ea3aa1df99"
-    },
     "question/mcq-2d928ababba95770cc9cd5c7/option/1@1d0073c1ef70bdb40160891dd66d1f7007b3a75e85c2a8ea007a5b8ed6d75cee": {
       "source": "articles/1_AGS-Beers-2023.pdf",
       "locator": "PDF p. 18",
@@ -62045,18 +61883,6 @@
       "locator": "PDF p. 13",
       "firstSix": "Warfarin starting warfarin as initial therapy",
       "sha256": "9adc26e916a52d14e96b7c86f77f4975047503f62b19fac2b2e665da042763f5"
-    },
-    "question/mcq-2d928ababba95770cc9cd5c7/trap@34d50f3290ec4317077a811d73fad0e797025001a140bdbc026f78491b2f8b0d": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "High Strong For older adults who",
-      "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
-    },
-    "question/mcq-2d928ababba95770cc9cd5c7/trap@4440181e43618cee93ed747104c61a823fd4142f1690c57c29dd9cc7f64c7ca8": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "High Strong For older adults who",
-      "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
     },
     "question/mcq-2d9ee6c0729c4d62fc3e69d7/opening@82a5252310f02d0497b31cb2f43228edfe57154dc80cd2f1ba7cf8db3ddefa71": {
       "source": "law/shnaton-2025.pdf",
@@ -94720,23 +94546,11 @@
       "firstSix": "Considering the value of distributive justice",
       "sha256": "f6c7c7fa21b6af4e43a6be732b30d7430beb780a7b49ad9b4d207ad76d0beb9f"
     },
-    "question/mcq-494727bd6d0b833fa37bea32/option/0@c7f31f10af3dc3213697e64a6ad2663ee3641fabb3962bc211bc646859f0ce89": {
-      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Considering the value of distributive justice",
-      "sha256": "f6c7c7fa21b6af4e43a6be732b30d7430beb780a7b49ad9b4d207ad76d0beb9f"
-    },
     "question/mcq-494727bd6d0b833fa37bea32/option/0@f3eb974a3e7dfee893457130940b88b05dffbf83395f52430ca0505ff53878a4": {
       "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
       "locator": "PDF p. 1",
       "firstSix": "Although chronological age was rejected as",
       "sha256": "a66e1796e87188c692c82e4ee435466cd22ad333dea607e98966201be3b922f5"
-    },
-    "question/mcq-494727bd6d0b833fa37bea32/option/2@b929d9d17623494253d1312ccade1cf248a78c1c7da7d5d0160e8ce2edb757ef": {
-      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Considering the value of distributive justice",
-      "sha256": "f6c7c7fa21b6af4e43a6be732b30d7430beb780a7b49ad9b4d207ad76d0beb9f"
     },
     "question/mcq-494727bd6d0b833fa37bea32/option/3@6767ce4a79832b34d44183faf45a4523c670a9cef6931c4953ee9cd5a43b3ec0": {
       "firstSix": "Certainly in this context most patients",
@@ -94749,18 +94563,6 @@
       "locator": "PDF p. 3",
       "sha256": "bd9f38e724010963db2e25b7110aed028137c6b68bc7badb069adb06968f4614",
       "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf"
-    },
-    "question/mcq-494727bd6d0b833fa37bea32/trap@2d5d6c17825cf7877243301123ffa89a52264c9a60558affed6d41c7ec01746c": {
-      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Considering the value of distributive justice",
-      "sha256": "f6c7c7fa21b6af4e43a6be732b30d7430beb780a7b49ad9b4d207ad76d0beb9f"
-    },
-    "question/mcq-494727bd6d0b833fa37bea32/trap@4d962bf55ea7f5ed3799a13bd8a084c54dc82d9ca3768c2137012d678ce60417": {
-      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Although chronological age was rejected as",
-      "sha256": "a66e1796e87188c692c82e4ee435466cd22ad333dea607e98966201be3b922f5"
     },
     "question/mcq-494eb038903a01561a5e6383/opening@3fbaaf9e0c4eb0fd8f5e0198b1781ef2984bf618f69a0219a0d3983853a61545": {
       "firstSix": "This includes the prodromal mild cognitive",
@@ -98244,18 +98046,6 @@
       "firstSix": "Persons who have hearing loss of",
       "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
     },
-    "question/mcq-4c92ab23f4ca6e471480cf69/option/0@287f0f0eb54eb513fb7eedaed8719221562e0aecbbd76a327d38c566920e958a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 499",
-      "firstSix": "Hearing aids individually tailored to a",
-      "sha256": "a1785f69a1c0432b0c91c8a65f00ab6bc9da975aa96f6f9f7557d2958ee36b2e"
-    },
-    "question/mcq-4c92ab23f4ca6e471480cf69/option/0@706a7bc9cf6d2d5d677a3793958afa761da73205d159091ee6d976868e1ff3d2": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Persons who have hearing loss of",
-      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
-    },
     "question/mcq-4c92ab23f4ca6e471480cf69/option/1@27e0e97eb7328649138606322866a01d89d7ee327f6f758192feb19255410f07": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 5",
@@ -98269,24 +98059,6 @@
       "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
     },
     "question/mcq-4c92ab23f4ca6e471480cf69/option/3@556d3e9bc01532c41931f50f8ea037d25cae7875bb9819bd64d6d939774083ec": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Persons who have hearing loss of",
-      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
-    },
-    "question/mcq-4c92ab23f4ca6e471480cf69/option/3@5b9639c0bae42f7375636282cc972d3f1d637b7433d95f78037eb2c8558336e0": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "A cochlear implant is a neuroprosthetic",
-      "sha256": "9826bc4494a871f2faaa9da9528e61b4d9c76c3df6cf3cf8e6ce830b373bdb36"
-    },
-    "question/mcq-4c92ab23f4ca6e471480cf69/trap@3943b2dbe4a9bdb32aa5077c242c28825b8740bd0c0d774f15bb8d4f21e058a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 499",
-      "firstSix": "Hearing aids individually tailored to a",
-      "sha256": "a1785f69a1c0432b0c91c8a65f00ab6bc9da975aa96f6f9f7557d2958ee36b2e"
-    },
-    "question/mcq-4c92ab23f4ca6e471480cf69/trap@9728598e755e9cf510d4d22d6e198444a5178838495992127c133b8111325000": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 7",
       "firstSix": "Persons who have hearing loss of",
@@ -110716,18 +110488,6 @@
       "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
       "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
     },
-    "question/mcq-56a18f5157de81e337b3769d/opening@70a486a0c54c761bcb51b59f72ea85ab8996aee443d11817febf31781c6fd01c": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/opening@852746a60ca40aaa53edec20db1ba1300b3af25a4f133367424faa00003cb8bd": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
     "question/mcq-56a18f5157de81e337b3769d/option/0@5c42069b0f836408d5ebde0fc7b529361af08653ee9cd28b063d031bf961a39f": {
       "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
       "locator": "PDF p. 4",
@@ -110751,36 +110511,6 @@
       "locator": "PDF p. 4",
       "firstSix": "See Fig 9.1 for general recommendations",
       "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/option/2@105e2d55b2b1aa2c8c7daf81fe51ed8e29a16704f43d4a07623ee15853f884c2": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/option/2@baa8b3ef25a16f0f77f373eb75cc74ef6ffeb05663b943054c924a07de0a4990": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/option/3@438c30b01396d70e0311e10dec12754ac1f9fd0e7dd5af9677347ed792abc385": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Looser A1C targets above 8.5 69",
-      "sha256": "d83e10f24ce844667b17ad4553d59c69650b87559c974fd0e2c52b49ce08a454"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/option/3@7853737685bf94a41edc0e5e55bc7b6003ad7373d22592c291c56c09030d372d": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Looser A1C targets above 8.5 69",
-      "sha256": "d83e10f24ce844667b17ad4553d59c69650b87559c974fd0e2c52b49ce08a454"
-    },
-    "question/mcq-56a18f5157de81e337b3769d/trap@84cf08dcbbf653ea36d655cb5a6e782f9979abfe4cdd540f3dba8ff00b3c7010": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
     },
     "question/mcq-56a930970c2bcf04fdd39deb/opening@4d8003d91db36979eb166112c3845f50c37c36c0b0d8a79e293eee48dba9ac7b": {
       "source": "Hazzard 8e",
@@ -115724,24 +115454,6 @@
       "firstSix": "Failure rates of the resultant fixation",
       "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
     },
-    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/2@82c953b4db5cfc37a444f4685aa3c6673f6f02af92abb569f5459535d8c06750": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "In a single-center retrospective study patients",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
-    },
-    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/3@8074991ee78b2ff731038b2a0964d2040787c321e68ffe9892726d5e65899455": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Calcium and vitamin D supplementation are",
-      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
-    },
-    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/3@c4b22856bd78d07a1de227c5e7c7f9a697e57caf1f8d03483a15e7cd2a759b03": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Calcium and vitamin D supplementation are",
-      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
-    },
     "question/mcq-5b0c5d8693a2a6b69ff477c9/trap@ac154e308e4a42708afb3b17654afa3361c33c3455c4847b0ea417f4ce7a0d04": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 8",
@@ -116216,25 +115928,7 @@
       "firstSix": "However the risk of dislocation was",
       "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
     },
-    "question/mcq-5b3939c33f45491551d8ea87/option/2@fee5bc48e70f69da361047236c52862bbc364235f3a769e598e7d75b3e907362": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "However the risk of dislocation was",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
-    },
     "question/mcq-5b3939c33f45491551d8ea87/option/3@d66bd4d88f285675577d76ecd6fb961c52bbb2618daa944a4c5832d351c45813": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "A meta-analysis showed a higher risk",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
-    },
-    "question/mcq-5b3939c33f45491551d8ea87/trap@4cf5589e52b95ac1aa6750eb2f10a57d45fba0ef127b364cd4a8aeab1200e446": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "A meta-analysis showed a higher risk",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
-    },
-    "question/mcq-5b3939c33f45491551d8ea87/trap@54d498c0310f487d941e918bc9758949951ebcfb0ce118b550389be5b77d05c5": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 7",
       "firstSix": "A meta-analysis showed a higher risk",
@@ -119726,84 +119420,6 @@
       "firstSix": "Duloxetine is the only agent that",
       "sha256": "bde10f2128d3991bb66074416f8c15273ac8e8618d966442c5534130f35c187d"
     },
-    "question/mcq-5e41e7a32048963dcee0a671/current-practice@ab7ebcc7830634f0f38fbd0ed90497b65568a76a1ce4346f1dd018b86adc1686": {
-      "firstSix": "Older adults Standards of Care in",
-      "locator": "PDF p. 1",
-      "sha256": "85af97e816ea6b0035379d87be7ab22b18b0e4a0f94ff248139d5375f5db0adf",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/current-practice@b4381942f042f162d2622c86be82d49d80047537236660fd41eeac3926d9b550": {
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "locator": "PDF p. 6",
-      "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/current-practice@d7993b07b4c766bf19bb9045923068afa06c3a6fa0e87eb3bf35869fb289665d": {
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "locator": "PDF p. 4",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/opening@432a2094b5a550c81964035eeab155907f82a2647307f1a21f7283d7a3943b8c": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/opening@7e583eb2c678a5c0635c435e4080482e53e973fbf6fda0eb23c8fa8b173de672": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 12.3 Screening for",
-      "sha256": "c7744dd3d471767661fc5ed22ae8a15a2feb823e99a5b1e4b559f7bcb1e947a7"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/0@04a8a0153c97b677df7ea895146dfd22cf3936962966d7240cb521b1a5ed6bb6": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 12.3 Screening for",
-      "sha256": "c7744dd3d471767661fc5ed22ae8a15a2feb823e99a5b1e4b559f7bcb1e947a7"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/0@0e822943901b0f3d4dd7b9eae250bd18b8945bcd4699db25d924daa15a8bcf03": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 12.3 Screening for",
-      "sha256": "c7744dd3d471767661fc5ed22ae8a15a2feb823e99a5b1e4b559f7bcb1e947a7"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/1@f4d62e8ec6ad68927c6d876d52d752b0d2f1ecb5c304214c7027ce2c477c9de7": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/2@7bfecf464f6be84a49c5c54075b1040e73c6667bc9d5bdce13374d6027c198fc": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/2@a16bb030dcd1b3ad9ffb0719ed62f549d373f0227f2a824f2962df1a7ab6ccf6": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/option/3@8668cf5b9472cb2d544a0004a07a026195e2cde73c8ad66887151e13c2300413": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "See Fig 9.1 for general recommendations",
-      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/trap@a0a16e027a4f6b71f7eda5bca6af80f21c6e5be451b9212eb1ffd1d3810bbae2": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "A lower A1C goal may be",
-      "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/trap@d943f79d6c4c36c06f386d4b6a1d010b0700c092a0307f689ee2533fe0e40403": {
-      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "A lower A1C goal may be",
-      "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
-    },
     "question/mcq-5e435f15574910b998bfb83d/opening@3816783eb8cfaee79126b56111e211677f3932dbfb6e66fcdb925f792b22ce94": {
       "source": "guidelines/PMC10972428-2024-Asterixis-review-fulltext.xml",
       "locator": "section: 5.7. Asterixis in Respiratory Failure",
@@ -123238,18 +122854,6 @@
       "firstSix": "Moreover individuals with impaired diastolic function",
       "sha256": "2dfab5e6c3a11ddeace3d7a903b33759e594c13d9756acb6e517eda9b87a3d17"
     },
-    "question/mcq-610da062dae0a19d869b2ef7/opening@341fdf13a6e1b2425f44891f5df3770167217a3978241deb52ff7c2b3e8f2855": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The Barthel Index is designed to",
-      "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/opening@60085d2943128538bd4c417b9cab4ceced0c992d1189b2785a9c6a31f61c2058": {
-      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "The index should be used as",
-      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e"
-    },
     "question/mcq-610da062dae0a19d869b2ef7/option/0@6970107335eea44f44ec25b65711b90e8f3b89a75deac297135155754b23f678": {
       "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
       "locator": "PDF p. 2",
@@ -123262,47 +122866,11 @@
       "firstSix": "The FIM was created to develop",
       "sha256": "9899e2dbb5fb21f9269faee7fba12bd2de4755fb7ada4d226072215268f82f6e"
     },
-    "question/mcq-610da062dae0a19d869b2ef7/option/1@27ce2eb9ee5b2c3ae411760dce6c88aa7fecfe9f82f50063e2f805c4f467b506": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The tool is designed to measure",
-      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/option/1@67566177084f8ac35dbfc610adbfdc897347cbd0b96949230f9e5fec246dd01c": {
-      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "The main aim is to establish",
-      "sha256": "abe647149daba7b368e180d0c870a8fc7241f2029360682ef33a3f55f21c835e"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/option/2@7128bf73bad82891dec5619be1379fdd9dbeee4a49aec8a550baaa5bff6fe0c5": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "The tool is designed to measure",
-      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/option/2@7cf8289f47654c02f19b49fbf81e832acef19e5cf0f2019e61d2dd6af49232d9": {
-      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "This index has 10 items feeding",
-      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
-    },
     "question/mcq-610da062dae0a19d869b2ef7/option/3@1d8fb31aa0b52c6676ff93bab8f796b932e44c793401860965f39498c457db9d": {
       "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
       "locator": "PDF p. 3",
       "firstSix": "When compared to the Barthel Index",
       "sha256": "20c448c54bfbe235f865b7f39eed2653b6bd7ff9f6c8a85483b2390dde5eb352"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/trap@3b1acedac195060f418e2f213a6b10f26765b0afd9c3adc8d718d9f08dab01b3": {
-      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Usually the patient's performance over the",
-      "sha256": "3b8097b4b0fd1a3a1e35761ed1a8ffa968b52f8732bd3e1e1b506ada6f642828"
-    },
-    "question/mcq-610da062dae0a19d869b2ef7/trap@52cb8cae3844c28ac2ff0ae765bb3cf242f2319dcc6e3aca4bacbd6715192200": {
-      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "The need for supervision renders the",
-      "sha256": "8457c7fb3c7feca33dd437a628e9b878ab30b99b6bceca62b2b515000c545699"
     },
     "question/mcq-6112dd6b32f410e6f4b6fedc/opening@340ab22a438af85dd75ca9bc3a66d4724afc22e30927e094031cda4ae3837171": {
       "source": "Hazzard 8e",
@@ -148853,12 +148421,6 @@
       "firstSix": "As with other nondisplaced femoral fractures",
       "sha256": "fe4fa28e0e4b1ab5010356f3427c5774d8cf3fceb660c1ece84a72d6ea193f82"
     },
-    "question/mcq-75d3bab7b0cbdfbc7293b06a/option/1@1470ef24624a33f907ce42ba8d1ab471f013d135b15bdeba9921f99ca46e8078": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Failure rates of the resultant fixation",
-      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
-    },
     "question/mcq-75d3bab7b0cbdfbc7293b06a/option/2@30023af2fd8c5df3bc7790447e38ce40f43e4282cdcc2ef56d1d3db9d542ef42": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 2",
@@ -148872,18 +148434,6 @@
       "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
     },
     "question/mcq-75d3bab7b0cbdfbc7293b06a/option/3@6b66b6900ebdc4f49a2616300eb91c470c7b001f7c8286d115acb86a7bce1f73": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "For fractures that are deemed to",
-      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
-    },
-    "question/mcq-75d3bab7b0cbdfbc7293b06a/trap@268ae0e4f5097758dae8577098a7aeeba158c70d25746bbc7dacfc8e9f0f80ae": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "For fractures that are deemed to",
-      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
-    },
-    "question/mcq-75d3bab7b0cbdfbc7293b06a/trap@3e0831acfd579757e57db9675a2045e8f5ecc95015c846357bf1b76f7c0c92c7": {
       "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
       "locator": "PDF p. 7",
       "firstSix": "For fractures that are deemed to",
@@ -149859,18 +149409,6 @@
       "firstSix": "Monitoring for Amyloid Related Imaging Abnormalities",
       "sha256": "d0dabd06d3d825706f6f0f35f7feeb199711fe3e83bcee0d9aa465d50e9f57a7"
     },
-    "question/mcq-76c3fe4d0034388d48825975/opening@1dc69d58f445c59993e9a55d80ccf563098b5c22cc9ad3270ef6674a4ce2fdb7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 958",
-      "firstSix": "Ischemia in the dominant hemisphere causes",
-      "sha256": "89e6826084ba508592cd10af8368880d8cc2d7031e7809853d92a2d536135983"
-    },
-    "question/mcq-76c3fe4d0034388d48825975/option/0@268343078a8b3f5a7f36bd5f5ba9c4386e6181f1307c2749901de02768d33dbb": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Contralateral sensory loss",
-      "sha256": "c5d591ca538fcc3cefe969990863bf147ac4064496eac20c7cb0f9cfa7061075"
-    },
     "question/mcq-76c3fe4d0034388d48825975/option/1@b7106e67f7fa85534abe1e0ce35c46634a5d363a5f1841658facbd67cf10f24d": {
       "source": "Hazzard 8e",
       "locator": "p. 958",
@@ -149883,29 +149421,11 @@
       "firstSix": "1.4.1 Aphasia 93 of the population",
       "sha256": "b1c9dff4ade2324584615542f00db88628eb1b3ca9c7e0c61b94c7999f1f70b9"
     },
-    "question/mcq-76c3fe4d0034388d48825975/option/2@cbcedbe0b05bdcbf0493c0a87e6c2acd234f7c7e5bc939940110ebdb8db9b8ab": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Contralateral homonymous hemianopsia",
-      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
-    },
     "question/mcq-76c3fe4d0034388d48825975/option/3@e25d570eda1ffc491bb613f324fcd8fe60d580568dd5fee05498012695acc8c8": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 16",
       "firstSix": "Specific impairments resulting from brainstem syndromes",
       "sha256": "47bf69d08330510f707b873e8f49801e199f13e3d52daf1fadd2c937d5ff18eb"
-    },
-    "question/mcq-76c3fe4d0034388d48825975/trap@da0663cddd3549f2736986bdd918e288007af2537150fb2758ef3c4e6feffa63": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Contralateral homonymous hemianopsia",
-      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
-    },
-    "question/mcq-76c3fe4d0034388d48825975/trap@fa8e4565c75fcf745c5ac9d62e03c172b48140391aed6f3313d9fbff03d741eb": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Contralateral homonymous hemianopsia",
-      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
     },
     "question/mcq-76c6fc011173e3943b9fbd22/opening@75c3326983f9959e40a4bfc77cfd9ad2d0ae6aff205e125e77f485aee487f2c7": {
       "source": "Harrison 22e",
@@ -154437,18 +153957,6 @@
       "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
       "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
     },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/option/0@894d79ebb29f487f2c3112dd121733977a7be51c2152420974c75243a47808e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
-    },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/option/0@c5d51e53a01d7fb9b3d21a2f8b1348650a100435d8e14b191cc02486bce9ed60": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
-    },
     "question/mcq-7a1406b4b7eebfa0139f33f4/option/1@53e072e8543ff42446e1d2747debc65b1135e50212f55fcdf52f6f7119a77eeb": {
       "source": "Hazzard 8e",
       "locator": "p. 148",
@@ -154461,18 +153969,6 @@
       "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
       "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
     },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@a55e8dea5d8730149379035c3dbfa2145649e050d47f24564d9ea1e63ec28dee": {
-      "source": "Harrison 22e",
-      "locator": "p. 130",
-      "firstSix": "Besides neck pain cervical radiculopathy is",
-      "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
-    },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@dec404c37f84d32446fd79989ed4285f2f3b31d51c93bd47729ffb49afd2623a": {
-      "source": "Harrison 22e",
-      "locator": "p. 130",
-      "firstSix": "Besides neck pain cervical radiculopathy is",
-      "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
-    },
     "question/mcq-7a1406b4b7eebfa0139f33f4/option/3@1c50a0604ceccbca4cd01d5edf06f71bcfe86ca0872148071b935b987fd0b947": {
       "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
       "locator": "PDF p. 7",
@@ -154484,18 +153980,6 @@
       "locator": "PDF p. 7",
       "firstSix": "The Short Physical Performance Battery encompasses",
       "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
-    },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/trap@8b1a6fffb478a49b901d6fff6c3c08cceaa62a8e5d12d4966e647b28cb29f533": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
-    },
-    "question/mcq-7a1406b4b7eebfa0139f33f4/trap@cf4dfee1738d0d359e6a9e7f96ac772251ce7451066cbbca5ae5d9a5b84d28ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 148",
-      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
-      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
     },
     "question/mcq-7a1d1a10c478b3a086343575/opening@80adab8c6534be4eea9fe931e1bfa2571f887801ef063455d97fece69488567c": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -158609,41 +158093,11 @@
       "firstSix": "Thyroid acropachy refers to a form",
       "sha256": "05ec907a1aff695ae88319515d9aa3865e0265e0770fbd324c67f96783bf1ce2"
     },
-    "question/mcq-7df358e819f02b4a8d3dd0d7/opening@edc75fa6cc93fae30dde1860a8e082cbc64c777a75c50d72f19279736e63815f": {
-      "source": "guidelines/ADA-2025-S13-older-adults.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "If needed basal insulin can be",
-      "sha256": "be58ded967619767657d4dbd91706cc138a15c4c375eed3b6c7682c006667d7b"
-    },
-    "question/mcq-7df358e819f02b4a8d3dd0d7/opening@fa82bbee92a51e705bf3832af36cf1c53a645898585afa4e1bc850808e3e2dec": {
-      "source": "guidelines/ADA-2025-S13-older-adults.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "A stable individual Continue with the",
-      "sha256": "a34fb78e964e9c8c4650652c3ad846fef6e0b74315bc34cd6c48984f5e986fc5"
-    },
     "question/mcq-7df358e819f02b4a8d3dd0d7/option/1@00bfbd790f2d80ad60de1221c2383ab5c20064eb705f6782db35eab1b69489ca": {
       "firstSix": "e Use with caution in patients",
       "locator": "p. 3882",
       "sha256": "2a9dbf1edcf338faffa54805640ebcf5ea78a8a554277346475d30b357fadc9d",
       "source": "Harrison 22e"
-    },
-    "question/mcq-7df358e819f02b4a8d3dd0d7/option/2@01510ab2b342b57a9ac21b8beffa935381b9245fa2893448ddf134c7959acee7": {
-      "source": "guidelines/ADA-2025-S13-older-adults.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "A dying individual For people with",
-      "sha256": "ff7a4e14697957fa494e0de284df4cd18b3ecaa6d299699bfb3165d64c182d8e"
-    },
-    "question/mcq-7df358e819f02b4a8d3dd0d7/option/3@3041bdc84f1e6adca8d1b94d7cd21730082d302f97184eec67b1cde2cbdd6fff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Side effects of GLP-1 agents include",
-      "sha256": "5ec61caa7386aa009e82b8d68386aa8f2590c85050dc92f4734839f33576c48e"
-    },
-    "question/mcq-7df358e819f02b4a8d3dd0d7/trap@ae06fd54bc249cad055c4fc95ef1ff56437168a70daa8a58321fbbe92e8165c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "These agents increase urine volume and",
-      "sha256": "24e5eb85be8760dd15dfe35dbe0fdee20aff5f2014959de82cbd7d875dbca092"
     },
     "question/mcq-7df5e60ef29f2d2f8e77c991/opening@b2f1120897dc37c20cae4d21cff2f03e95ec334e0f7ec4e90dc4b8ee8e700630": {
       "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml",
@@ -162671,30 +162125,6 @@
       "sha256": "7a3153b26fe9d026746e359e9101e0c58ae586e794090b86b0ef61555f7dab6d",
       "source": "guidelines/PMC9851481-ATS-ERS-JRS-ALAT-2022-IPF-PPF-guideline-fulltext.xml"
     },
-    "question/mcq-8180581eed958ca16d78940c/current-practice@33f74e084f9d283df6ca64e3e05a9da43fc185b7a975918dbc81d0f3b2493510": {
-      "source": "guidelines/KDIGO-2022-diabetes-CKD.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "www.kidney-international.org summary of recommendation statements and",
-      "sha256": "177d41a040d9ef556bb9113b61987c17f3d1f613dd4fac926fa9747ae1d30e91"
-    },
-    "question/mcq-8180581eed958ca16d78940c/current-practice@c15c62d727a0818df0b40d534414b0f389a1a3def5146b1ab8de41925a4bdcc1": {
-      "source": "guidelines/KDIGO-2022-diabetes-CKD.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "Metformin may be given when estimated",
-      "sha256": "75704c4b73c3121a33a451e27b002598212e5414d8ad9609dbfd5804a5d9253d"
-    },
-    "question/mcq-8180581eed958ca16d78940c/opening@6374bebcf0cbf14efa06bb71f3cbc2816f31abd799bbc2262c1c6afdcffd3e74": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "space Figure 13.3 Algorithm for simplifying",
-      "sha256": "325acbc7d1934eb136a0332a1162e5ea77c97472c131a8cd38b9c56ae492c2a4"
-    },
-    "question/mcq-8180581eed958ca16d78940c/opening@a48a50e9c736f3c058066d4d29b39513641b5a85a70c9b1383018457984b0c4c": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "Prandial insulins shortacting regular human insulin",
-      "sha256": "cb7498f76a40e8c86a3cb60499a306df9f44d2ef3db1bf049ea2068cf9674901"
-    },
     "question/mcq-8180581eed958ca16d78940c/option/0@05b18ea7c7373a1a891f0a8f6402751781d57317b7c23c5b1ae24f44f27dba7a": {
       "source": "Hazzard 8e",
       "locator": "p. 1572",
@@ -162730,18 +162160,6 @@
       "locator": "PDF p. 9",
       "firstSix": "Of note while the glucose-lowering ef",
       "sha256": "87fa6b6d64dd7587b49c62a9e54cb0f72a5694fb894ec25359d6ed8702cd8c79"
-    },
-    "question/mcq-8180581eed958ca16d78940c/option/3@351d39d1b7bb5bf331fa388c9638af9f9f3e239013f6a80ab3ff41873d47f747": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1577",
-      "firstSix": "Renal dose adjustment sitagliptin saxagliptin alogliptin",
-      "sha256": "5ca2b87ce3231366f97dc82b92962890c87e32ef4ff804a7cd42b0c34b1c0830"
-    },
-    "question/mcq-8180581eed958ca16d78940c/option/3@58fbe5e6e3d67922250dab9363d074ad19e9edb2683ec3e3a57961c0484875ce": {
-      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Older adults in assisted living facilities",
-      "sha256": "a3554b94404417d51efb9875df68535540bfe1beb295d10971e22927c0fc59e3"
     },
     "question/mcq-8180581eed958ca16d78940c/trap@d8e71b41deec6e707ea324060105308b56998ceb1dcbc9392186d57c8658c764": {
       "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
@@ -197604,30 +197022,6 @@
       "firstSix": "Delirium is characterized by acute onset",
       "sha256": "ec507612a9730f8f1923209780d4d9a681786506a2852d791d3971aba4a3db7f"
     },
-    "question/mcq-9fd9a6436651576bca84dab2/opening@55b504c1fd4c13dbc364ef9a9051751c44004ddc4ad7827695affeec47dd6882": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "If agitation is non-urgent intervention will",
-      "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153"
-    },
-    "question/mcq-9fd9a6436651576bca84dab2/opening@b24cd862b0151e4e18742f8088a3017143d68c244d54ff2cafe9651b801ef296": {
-      "source": "Hazzard 8e",
-      "locator": "p. 924",
-      "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
-      "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1"
-    },
-    "question/mcq-9fd9a6436651576bca84dab2/option/0@164a9a610b9a17b4f70f45bae4b7ddcd22a5c77a303d2c295f088795c8596674": {
-      "source": "Hazzard 8e",
-      "locator": "p. 925",
-      "firstSix": "Psychotropics should be used only after",
-      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
-    },
-    "question/mcq-9fd9a6436651576bca84dab2/option/0@a9f6796daf94d8229d2d924a9d7293ae88dc574216df460c3edc4a06e15aa708": {
-      "source": "Hazzard 8e",
-      "locator": "p. 925",
-      "firstSix": "Psychotropics should be used only after",
-      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
-    },
     "question/mcq-9fd9a6436651576bca84dab2/option/1@60238bef6073089ec134af823ce1063ea7e8176c9da7b8a3e4520f18a299da7d": {
       "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
       "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
@@ -197646,12 +197040,6 @@
       "firstSix": "As described in the previous section",
       "sha256": "7697235ebd0c498ff4d7cc58e3c6ccfc96b3db5d9a0d3ec6e25c4c527b768769"
     },
-    "question/mcq-9fd9a6436651576bca84dab2/option/2@d6fca273ea6242d220b53543e13aed7846f2c2cea92ebade65c7360248c635b5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 7",
-      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
-      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809"
-    },
     "question/mcq-9fd9a6436651576bca84dab2/option/3@d5b4ec88a2f960ac4065dc551a49ad8338effcd149a94178b79c66d40cf76f62": {
       "source": "Hazzard 8e",
       "locator": "p. 924",
@@ -197663,18 +197051,6 @@
       "locator": "p. 924",
       "firstSix": "The final step of the DICE",
       "sha256": "53adf84e55e027253aad3c96c37389617fed10d10cc6077419854ba3187518e1"
-    },
-    "question/mcq-9fd9a6436651576bca84dab2/trap@960c45c8ae0774c2ea5f95267e330817ca41d4199172531411292eb1f250f85a": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "If agitation is non-urgent intervention will",
-      "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153"
-    },
-    "question/mcq-9fd9a6436651576bca84dab2/trap@c6051ea2e29911a2d8de62cbb8a05ad39a9731b7c391f7f6038112893a278927": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "If agitation is non-urgent intervention will",
-      "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153"
     },
     "question/mcq-9fe1eae2f385683edef34c22/opening@05cd8cefc0535fa7b7b7069f19381d53ab8bccd41e15b9ba4ab39e59de2e6487": {
       "source": "Hazzard 8e",
@@ -477765,6 +477141,1440 @@
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
     },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@44cffb25856867d657a6a70a65e9564d2e81950865b36f847e81bc66c1d0cb95": {
+      "source": "Harrison 22e",
+      "locator": "p. 130",
+      "firstSix": "Besides neck pain cervical radiculopathy is",
+      "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/option/0@2b75a5a90dc4ee21602649d8ca7196b5c8e91fc272de4e59ef031249609643db": {
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Age yr No of Chair Stands",
+      "sha256": "a319a784a19f7de446683f1a2647d4f416c4d05091c37a54c8bf5d5da8973999",
+      "also": [
+        {
+          "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "A below-average score indicates an increased",
+          "sha256": "038c9263df93f2f938853375d6e50e70faf9fa2b02c90c3f0afbd8c710849a7a"
+        }
+      ]
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@d0aa29afbda2683a5252bb811d1a49c259077b468e253e926aeea6c270a57a3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 130",
+      "firstSix": "When cervical disks are herniated they",
+      "sha256": "f7e57d56782a055fc4993e0f1fe6fb5bc8d251a9d87bb11c352988b8c77bd263",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 130",
+          "firstSix": "Severe dysfunction including gait disturbance quadriparesis",
+          "sha256": "37ac0c3a1e9a14dc64a392f3913bb0bd4bb2966bf895e8b2a0d830dbcd4219ea"
+        }
+      ]
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/3@7d7e843f622f2ee701291a1d1e439fceaabc1255bd26d99a6f7ff2f2b0a2088f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Side effects of GLP-1 agents include",
+      "sha256": "5ec61caa7386aa009e82b8d68386aa8f2590c85050dc92f4734839f33576c48e",
+      "also": [
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Given the gastrointestinal side effects of",
+          "sha256": "85d129ae5995e50b049e699e5d2e8553a5e0bf53f0e1968e6488dab80b2d5eb1"
+        }
+      ]
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/option/0@6b63f254f7ca025ae58a237b85b41aa23395e51b3a7f662330d70c1c807f1122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 499",
+      "firstSix": "While a hearing aid essentially amplifies",
+      "sha256": "9f0be3e04dc988635fbb01c77eb0ed63ed08addfd1c78348085ad11eca09ab3b"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/2@7ba5ee13174caf66cfe7348110786a12e1a2ed473c909b09554cd420820c6170": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-76c3fe4d0034388d48825975/opening@abd6746efc9f249d1d34758f46018cea0d2a1f63efd7bb1a40a279e4c7484cc5": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Contralateral hemiparesis/hemiplegia",
+      "sha256": "7a90fb0c24f64894eb600acef1d620cf709caab407c3db48409a7cd3682f2d72",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Contralateral sensory loss",
+          "sha256": "c5d591ca538fcc3cefe969990863bf147ac4064496eac20c7cb0f9cfa7061075"
+        },
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Contralateral homonymous hemianopsia",
+          "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+        }
+      ]
+    },
+    "question/mcq-76c3fe4d0034388d48825975/option/0@0806453b91d4047cad55a36448615a2f8953ca45ec10527cda86d23224aee987": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Contralateral sensory loss",
+      "sha256": "c5d591ca538fcc3cefe969990863bf147ac4064496eac20c7cb0f9cfa7061075"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/current-practice@72942228ac5ef1a92d0e689adfb7bc14e9920ad7961cb2eaa808c3fd486d2a89": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The need for supervision renders the",
+      "sha256": "8457c7fb3c7feca33dd437a628e9b878ab30b99b6bceca62b2b515000c545699"
+    },
+    "question/mcq-2bf17228f99344b4887b156b/option/2@73c15b59d847b7f52dbbd9c0eac87ed6c3842c6e832e7bf4a7b411ea7eb32b82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 960",
+      "firstSix": "P2 segment Syndromes result from involvement",
+      "sha256": "f7d730c89af8ce81586595592ea3b50aee1b53ea42e8a3bebb892bd5723cac95"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/trap@3e311acd905eef91d010fbd3177028cf4bd86dcfcada7e283bcd0614855958df": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "C 13.7 Glycemic goals for some",
+      "sha256": "f78bd451669f9d541222059a26db0d9721c4e72413a56b598b4af5eab5e31449"
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/2@188e780aa981ff1f4f86567d67191f10a7d349c072f0459cff692b97297e8fe7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/option/0@116ad56cdc1a3ac22486fc4152fe2d2c4059d5a947437eecca5c16612d0d6b6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 499",
+      "firstSix": "Hearing aids individually tailored to a",
+      "sha256": "a1785f69a1c0432b0c91c8a65f00ab6bc9da975aa96f6f9f7557d2958ee36b2e"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/opening@fe1e7fe292bc3edbd9590fb1e976b44a61dc9858e746294894051068039eca63": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1571",
+          "firstSix": "and 1 IADL impairment 3 or",
+          "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+        }
+      ]
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/trap@6febe25594d5253ee9bd1b1a92edc8680d82ee3f92c7d0285598f8c708616d2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1570",
+      "firstSix": "Age alone is not a good",
+      "sha256": "8677ea4d08bef03ebe7215e764ed4a22f40a6e50f716468e99bec44696a97f5a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1570",
+          "firstSix": "Thus a classification based on a",
+          "sha256": "3825ac653b343802d3a6874426392a02f19eaec1ae4823883dfccf192c59c33e"
+        }
+      ]
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/3@2555508401f6e457ea9c91a5a08f6588a3ee4e91edac3bdcf5a89f155481df89": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/3@e54ed951e9e476d3c12e4c9c5d5fdf6108fb8c61e84cd28368d69089ac694847": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "These agents increase urine volume and",
+      "sha256": "24e5eb85be8760dd15dfe35dbe0fdee20aff5f2014959de82cbd7d875dbca092"
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/option/3@780e2826666600c08b180eb215371115700ea8868c1c3788b08236edfd3e6af4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 499",
+      "firstSix": "While a hearing aid essentially amplifies",
+      "sha256": "9f0be3e04dc988635fbb01c77eb0ed63ed08addfd1c78348085ad11eca09ab3b"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/opening@edd888854b34cddc87e156a2ae9c959ce4750f95d3bd6108f4e3ddb3fd08fc77": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/2@8f4bd947d13ce761f7a5438a47054c672fb55c296c9b8bfb411fccbb450b6074": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Inadequate fracture reduction is a risk",
+      "sha256": "ab5287d93e285132fd5f5d03b3fba6c3144fe0af79df8cf6bee5b8396e48dd08"
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/option/0@f2d7c96bcee764db10f5cfc5352dce16c869f4f385a3010b621b68d1c4a51a2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Antipsychotics Antipsychotics provide at times considerable",
+      "sha256": "73eca86d6ce609160fda422a8d9d6ba4347feaebc188c09bd386b0b32ffd87c3"
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/2@fdca789180353806c0975f2279a9ec6b2ae7744ba8e0e39a228f9048f6d0432c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Approaches to displaced femoral-neck fractures remain",
+      "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/1@ab41dec9cc9a0203c08d0ac7fd69f730bb0d1e575031fb1fe9d13c2b6c0bb769": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Approaches to displaced femoral-neck fractures remain",
+          "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
+        }
+      ]
+    },
+    "question/mcq-8180581eed958ca16d78940c/option/3@2c6d235509b188aa65d316599492efff80621b1410b419358e64ec6795ef2d63": {
+      "source": "guidelines/FDA-label-Januvia-polypharmacy-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "For patients with an estimated glomerular",
+      "sha256": "bdf81d8ae7532181df3b79881974319a2f9b09ac898cc88ef0ac8c25e9dc657b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Januvia-polypharmacy-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2 DOSAGE AND ADMINISTRATION The recommended",
+          "sha256": "0d5440801e7e47f6c926917d696872ec13f1e513eba4a1447a1c7304d8851df3"
+        }
+      ]
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@6df1d0918bcea39e16fb59ebaaa5057062a3aba3b58911fc4973bc5508d4a93f": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/1@01200f796254a35bc4c6787b73009c1ee469960c55128f4b991078c9f4a9d27f": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "That being said there are some",
+      "sha256": "8605861bf07bdc0ecda352345dbf8dc3e9c74db4ce408fa8d59c21bba498e784",
+      "also": [
+        {
+          "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Although chronological age was rejected as",
+          "sha256": "a66e1796e87188c692c82e4ee435466cd22ad333dea607e98966201be3b922f5"
+        }
+      ]
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/3@b709df9f699a61ad75aed2f3f4fdf22128412c61eec8134b19b47d52b07f2f8b": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "GLP-1 receptor agonists have demonstrated cardiovascular",
+      "sha256": "e808894efec3c08a5b05e14e53f41ad670441027c8ef0591660382430516c808",
+      "also": [
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "In patients with established ASCVD these",
+          "sha256": "122f13c1915a55a52b9503a3198ed0e015e7e76ad49d983dc22f06c7aa084672"
+        },
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "This class of agents has also",
+          "sha256": "49eb295c47d669585fb84d97e4abcd8ef4bc4058d5081805943e5c8bb90b9ad8"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/1@b6b16220ae6a9bb2d86c75d206235ced76e2a4680b17eb66707f684f7681c9ce": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/trap@35f5d7a53924533f313824eed6a77da95a0b96c35c2be1d37e7126367becdb4b": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "On the other hand functionally impaired",
+      "sha256": "49d3457e61f9852057841ecc206f8ccb42f49741f5a46af376171c59922f9acd"
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/trap@37ab4f8dcfabb118f2e0e7aa362b03bf557470ae53f82257a4d07f7be214b734": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "A greater degree of fracture displacement",
+      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Compromise of blood supply can lead",
+          "sha256": "690ea60f1181281dd1dcd1b97eb70c00ce9ebfd90d14fb498c26483384ef9f05"
+        }
+      ]
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/3@157ec1e6124e2f6b915ee68804ffce241faf34c9323b0e102e3e48f2314a3958": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/2@7a95cf96b806aabddc70f9e1557b71c4f2d0226dfb1c5bd7b76f5107ae5ab08e": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Although chronological age was rejected as",
+      "sha256": "a66e1796e87188c692c82e4ee435466cd22ad333dea607e98966201be3b922f5"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/2@4ef0bbe1818155dbfac36f6cfedfca75d5d1fd0a85414ab08005040e82a62e99": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We offer three criteria functional ability",
+      "sha256": "bd9f38e724010963db2e25b7110aed028137c6b68bc7badb069adb06968f4614"
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/trap@324f8a91f048c5b00e83294219f08ddce78eab3ad7483d9de1c94dbc05e8233b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "A meta-analysis showed a higher risk",
+          "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+        }
+      ]
+    },
+    "question/mcq-8180581eed958ca16d78940c/current-practice@621b03c0fffd9f7f9c4475a39f04b5a684a0a49c5760a8d89c79653740bfa73b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Use when the eGFR is 30",
+      "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09",
+      "also": [
+        {
+          "source": "guidelines/KDIGO-2022-diabetes-CKD.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "Metformin may be given when estimated",
+          "sha256": "75704c4b73c3121a33a451e27b002598212e5414d8ad9609dbfd5804a5d9253d"
+        },
+        {
+          "source": "guidelines/KDIGO-2022-diabetes-CKD.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "www.kidney-international.org summary of recommendation statements and",
+          "sha256": "177d41a040d9ef556bb9113b61987c17f3d1f613dd4fac926fa9747ae1d30e91"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/trap@134096ce5a8a0be5662472a140cdc43893b443112f8f9c8e945656e8a28b2e35": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "A lower A1C goal may be",
+          "sha256": "6db0101e2bcffdaaac918e855d88e9e0d348610d2503361496f92a64b731d2aa"
+        }
+      ]
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/option/2@7ffccdda99bcab4057b708a6e00cd05bc720d83d7d5f3d52c8d7f89f3f4e20c6": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Femoral-neck fracture 60 yr of age",
+          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+        }
+      ]
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/opening@08e2b683ce6ddb55409595ee05371b752b8b3844b9f9841d6751b46397b97262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
+      "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "If agitation is non-urgent intervention will",
+          "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153"
+        }
+      ]
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/trap@dfe5b45235ff4b93cdfe038a1dbddbcad98a0b4f39efd56ccc8904ee602a9930": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "If agitation is non-urgent intervention will",
+      "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 925",
+          "firstSix": "Psychotropics should be used only after",
+          "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+        }
+      ]
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/option/1@5a2f5a784a35b8b9afc69e67eb61a3081f23fbb66793a0720a13919b96eab079": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@564a3ba096278348321ad1b90ef0bdbeb0c3362e0c61bd479e50eb5b71f7ac10": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/0@f913a230ae17bfd3279730ee1e113fb6672795a97fbd9317623518cb5fb9196c": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "We offer three criteria functional ability",
+      "sha256": "bd9f38e724010963db2e25b7110aed028137c6b68bc7badb069adb06968f4614"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/opening@0df6056d70270b3a3a2f09a158f89ec08a11571aa763ace442454fb401d2115d": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Annual screening is indicated for adults",
+      "sha256": "441186f9e3680cc1770e0fe6c2e2a0f69eadbd696f8fcadb8f6b4841e02ac9b6"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/trap@c78ac1649b5ef61543276ece5f8ba72004189c2db5351a62dfab25def77b09d6": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/1@65a4a3ba90a2ab80dd6fc954860c324df3e113ebda1b1ca3b117c5f395693c6c": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Functional Ability The assessment of functional",
+      "sha256": "ec6346a6747f271fb19a93bd967072eb73bb497646d5af6a8fc6b4f362177ea8",
+      "also": [
+        {
+          "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Comorbidity Data from international ICU experience",
+          "sha256": "11f70953695f42d7095f58fdb455cc7cb47d2f107820aa6c5a1dedd34f2b5dab"
+        },
+        {
+          "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Considering the value of distributive justice",
+          "sha256": "f6c7c7fa21b6af4e43a6be732b30d7430beb780a7b49ad9b4d207ad76d0beb9f"
+        }
+      ]
+    },
+    "question/mcq-56a18f5157de81e337b3769d/option/3@692075d1aae7702a7fed73ee4670609a39ac91324bf7eb35ce5a58ef00d8be70": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Looser A1C targets above 8.5 69",
+      "sha256": "d83e10f24ce844667b17ad4553d59c69650b87559c974fd0e2c52b49ce08a454"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/0@a7bc45097cd57229f859fe0a15f3fad9a09da7b087e17abcf5b23308206f6fbb": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/option/0@de884d0a183fb1a23a82c4b979a2239e08a9f2466df228603012d791d4e6cb70": {
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "If the patient can complete this",
+      "sha256": "97cda8621f92dffe927fd2356919e6201adabc263e459678f96f4d0fde3d9ce6",
+      "also": [
+        {
+          "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Count the number of times the",
+          "sha256": "cf128ef1c3ab63b1a4985abdaa7c00c602f12efb4354cf779538a57857c6cff2"
+        }
+      ]
+    },
+    "question/mcq-8180581eed958ca16d78940c/opening@1d05f4550a1dc7161e38c9f40b5008bc614f1dc0be304fe16b19543e0399e86f": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Older adults in assisted living facilities",
+      "sha256": "a3554b94404417d51efb9875df68535540bfe1beb295d10971e22927c0fc59e3"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/0@678c379cc6f46ef38ac4e150cad565d7ea1f16db47237658271c2cf4929b494a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/0@60ec3ac14cf164b42cbc4996206d22985fc5a1446a3c1b1ac7745fde83d8a321": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/3@cc60e89f429d08d3ee2e9a90b65bc39139590041476a4b0fef9bed0f0442d15b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+      "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/opening@cc0c177ae0b8a717d1b543eefbcc12af894296efa419627b611098d13c33348e": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "If agitation is non-urgent intervention will",
+      "sha256": "69854ad31adff881e5e0819598a4550550f4b770996916fb94fabd053b1c5153"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/2@cc77a8eb586fdaf32d29b53f962acf93a3b0fb8a8957f31c01a4b265c9907fc0": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "However patients with poorly controlled diabetes",
+      "sha256": "b0e974c8c82317cc26d396b25ca76f2002ec8097a922ba6f8a9e879eb7b1d805",
+      "also": [
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Patients With Complications and Reduced Functionality",
+          "sha256": "3ab750ccaf764991df6f21804200cf03e11648db8daa600d161d99ce53abd8ed"
+        }
+      ]
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/opening@1c27c971fb63f805a1db4e67cdd41f5cdab2c481f82fe93517ff842eca62857f": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "C 13.7 Glycemic goals for some",
+      "sha256": "f78bd451669f9d541222059a26db0d9721c4e72413a56b598b4af5eab5e31449",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "A 9.20 In adults with type",
+          "sha256": "b0a4fca4d738dc88c83f75c990172317c9ee45d611775d7efaa11bffc70c60ed"
+        },
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Once-daily basal insulin injection therapy is",
+          "sha256": "82bfab9fe5d3cbe1218ff1e0ef0ca347efdcda4a0bf9432c8fd02609b75549f5"
+        }
+      ]
+    },
+    "question/mcq-8180581eed958ca16d78940c/current-practice@46e4adaea02636e8e2574f0dae7ad93a538cb61b710b496effdbcf3c8031995d": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "In general these medications may be",
+      "sha256": "40519712b4f8066b19406b4b64d980d56684af81dfd6a68d7dbec8033d68572a"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/current-practice@0d03310517f03f6717cc73c33227320e75bdae3379766b9836abbee522165f91": {
+      "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "CrCl לא מומלץ לשימוש במטופלים עם",
+      "sha256": "92b97267c7d4b6804e8b9fe8d6205c6d187ae22c1c556f697549c0d8a047a61a"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/current-practice@c06890185599b7497900414a4564cbe377e7fd1dafaaa0757fb00c55aec4ba3d": {
+      "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "The median time from hip fracture",
+      "sha256": "20b8eb91c27f825733078ee25e25fe8b1fa9bf2962c585ac9a93c79df4d72e4e",
+      "also": [
+        {
+          "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "140 9 patients assigned to accelerated",
+          "sha256": "55d9ebd17ceb72f3e9cf49e8baad497308e8b8cf4b922678358cff5e8e17bbe1"
+        }
+      ]
+    },
+    "question/mcq-76c3fe4d0034388d48825975/option/0@f26fbb0a0d024222f08a6dfb4bdfb9326e2c67faee091187bd789a22cbe54ceb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 959",
+      "firstSix": "The symptoms and signs vary but",
+      "sha256": "eec4f04b5495c32c0a8e245f2de43fc4cbf2bfa605977edaf1b4063d4649eb87"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/2@197344f5b644ada4be12ad2ee1466be2091a4343bcb87a4c392c01336b45d7b2": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/2@257e91864d80531c4c6b29afeed7a52f18ee11b75556a0b2c07a54fc3eba931b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/current-practice@38c71ff9181c75ea652fb18d0b33827de726e16f27e234025d0a5462c6c8ca65": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "C 13.9 The on-treatment blood pres",
+          "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/3@84612b256494713ef77de1f784cbd47ed8a09cb006482da7ac7eaf6b1d37505c": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Call as soon as possible when",
+      "sha256": "aaf990f77cd909558a73166301d118babd4fdb031b62f11b22bb9bc650b1c0e7"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/key-note@e4a71581c3f1fc293f09dd8c597f8ffc9016346f04f6a014979aeb544c6c9273": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/0@df7786a67d0ddb0602b529cda838c983e727a99d6d8d0314804bb46423dee6d2": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Multiple means at least three but",
+          "sha256": "bb0bc0c3e5e02a30c6631766db517b40df2abb1e9380b40215b345235903a3a9"
+        }
+      ]
+    },
+    "question/mcq-76c3fe4d0034388d48825975/opening@11dbdca2dacdbb39a53cea4625ce595ec58f3f39eb3a9fb18782476b78f62ca4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Left hemispheric Aphasia",
+      "sha256": "14757be182a326d6043af8bb286925f5e8cdcea80e3122ee717aca078fa156e4"
+    },
+    "question/mcq-8180581eed958ca16d78940c/opening@37ee1e443b23c185d6586eade0391da65fa2e76f13aa6fbe5df50e41b35cc7e7": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Older adults in assisted living facilities",
+      "sha256": "a3554b94404417d51efb9875df68535540bfe1beb295d10971e22927c0fc59e3"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/0@e356fd2078a5052f8e845167046c0de1a0fde201c37388f91be8f14493f1c762": {
+      "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "A 9.20 In adults with type",
+      "sha256": "b0a4fca4d738dc88c83f75c990172317c9ee45d611775d7efaa11bffc70c60ed"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/opening@afbf48194b9e44d2f8f2f09c8c44892d0679526e00b6c84a21a84f3f5633afe1": {
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Then ask the patient to rise",
+      "sha256": "9554f5fe5f29b1437c20897473f1f4eaea57a7fa97645834e49558f982db0e59",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 121",
+          "firstSix": "Quadriceps strength can be briefly assessed",
+          "sha256": "bf30605ef06db697f3a2dff42cc5c32fa67d55837319c640c4e843faf550cffd"
+        }
+      ]
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/trap@84e0aa930bf933e23ff33c21470b1f511662eec26c2d3f016017deddf5b2ad6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-75d3bab7b0cbdfbc7293b06a/trap@20ab781715e21581645025ca0b94c5f1f4e89e231d1a9b63f1b814d2b8079bcc": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-76c3fe4d0034388d48825975/trap@034040e5b7c120c7ff18f67aca405ba23455dad70796ad679f6d10d591ca1472": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Contralateral homonymous hemianopsia",
+      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/trap@fc352b64e313864c5afb491db2e2a35eb75d48105d64ffe2b00278261e00e375": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "High Strong For older adults who",
+      "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/trap@9103b789bfdd909ab61e454084c08c6233812453a9a503431b1c580816e7d832": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-2bf17228f99344b4887b156b/trap@13548b6e75e83f0779b1c484ae055fcfa6cc56dc90674e82535dddf285a2dc59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "Ischemia in the dominant hemisphere causes",
+      "sha256": "89e6826084ba508592cd10af8368880d8cc2d7031e7809853d92a2d536135983"
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/trap@40394c1aac39e6426b18f220af77970ec776c925bca17b0ffde50f10cbea2ac9": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "A meta-analysis showed a higher risk",
+          "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+        }
+      ]
+    },
+    "question/mcq-03f2d251e63e4dd9a8c4925b/trap@d5e1a173ef27106721141d311cadc9dcf53f92cdc0396813bdd2408e31d4cad5": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "A greater degree of fracture displacement",
+      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Approaches to displaced femoral-neck fractures remain",
+          "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/trap@79cf2df3fa252262162ad832d9e2b754035d0f5040fb13a784729e16cec874b8": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/trap@cc7744c6d1c947b2e420756bc070a805421c015eb5133ecaf8a9cdb70c8374d0": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "For instance although numbers are still",
+      "sha256": "00d55aefb63a9ffc60c7b8b42abc813cb79b5281e68647353a5ae8da06deaa47"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/trap@e1f5f25e64506d3f65a6c5e407baa72cdb3405a82f366678d368b3e9bedc04a7": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "C 13.7 Glycemic goals for some",
+      "sha256": "f78bd451669f9d541222059a26db0d9721c4e72413a56b598b4af5eab5e31449"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/trap@ec8ada1b2a559c4da76f32da3abee5ac880515d598a36af619f2cdae6ec08501": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1570",
+      "firstSix": "Age alone is not a good",
+      "sha256": "8677ea4d08bef03ebe7215e764ed4a22f40a6e50f716468e99bec44696a97f5a"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/trap@7b7aa639cc2f6afdd9bb22a2129ee5488567e5f94212a71a551fe445f6542b06": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/trap@bbf1671c1b874030795a3dbff073017a9ec254e31d59b289914d4fbf65e94a82": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/trap@621236a382ca73c0dcd7458faa48c33cf4499c558647bc0b873fe7cc37273119": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In contrast prescription hearing aids have",
+      "sha256": "27141869c1afd6ed4f397c2d4cd234c0d0286ef4b9584915b3afd05c87e9feba"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/trap@21bd19aae605446d0ab6061ae36732149efcf780da2e49ef787c7e477a0f9025": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/opening@8399123c8f80902d284d9a1c2b28b270d48b22f102a7d35655c10ff0ff2731b0": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Many older patients with type 1",
+          "sha256": "0a2d95cb3b8d36e146c0e11406119afa566a224e4f73340b6780c4d3f0e357b0"
+        }
+      ]
+    },
+    "question/mcq-2bf17228f99344b4887b156b/trap@a82726a192fc714ba87b69c995bd12a9fea74a0a946d1eb0223326958cc72796": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "1.4.1 Aphasia 93 of the population",
+      "sha256": "b1c9dff4ade2324584615542f00db88628eb1b3ca9c7e0c61b94c7999f1f70b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 958",
+          "firstSix": "Ischemia in the dominant hemisphere causes",
+          "sha256": "89e6826084ba508592cd10af8368880d8cc2d7031e7809853d92a2d536135983"
+        }
+      ]
+    },
+    "question/mcq-75d3bab7b0cbdfbc7293b06a/trap@55b11192db9ee9b84258961978bcacbc9f6a1654d97ce61c9528fa97cae9965d": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "For fractures that are deemed to",
+          "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+        }
+      ]
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/option/2@96109da1e7104b52f509f650eb4a892816b2b3d47d835e674a8f3916290b7391": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin is contraindicated in patients with",
+      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/0@2b3be5de7ea139fb184326f774a0d8584c01124f4dda38164171fe9c5d5e269a": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Once-daily basal insulin injection therapy is",
+      "sha256": "82bfab9fe5d3cbe1218ff1e0ef0ca347efdcda4a0bf9432c8fd02609b75549f5",
+      "also": [
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Insulin therapy relies on the ability",
+          "sha256": "9fb38d3ed388171946b126566cb02cf789d2dcee794be976cd710629dfe6df24"
+        },
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Multiple daily injections of insulin may",
+          "sha256": "b7bd4f1bcff2c3f345ed21d832a7527227c1682c8547064454edb95cfa0ece98"
+        }
+      ]
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/2@503f3715580e6ca4625630ba46376c13498e7f9457157f5cdd63037f34b0eabc": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/current-practice@9fd4991254dab4930c00dd02007add900e34bbe706efc74851cafd857db2e19d": {
+      "source": "guidelines/PubMed-32050090-HIPATTACK-2020-Lancet-accelerated-surgery-hip-fracture-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "140 9 patients assigned to accelerated",
+      "sha256": "55d9ebd17ceb72f3e9cf49e8baad497308e8b8cf4b922678358cff5e8e17bbe1"
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/current-practice@5c518aaa7e4cb1d75605ed28096f83177fbee01e5a5a994aaded84d467cc5382": {
+      "source": "guidelines/PubMed-31557429-Bhandari-2019-NEJM-HEALTH-THA-vs-hemiarthroplasty-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Among independently ambulating patients with displaced",
+      "sha256": "5e953436fa4b235447f292d8c7f5f5dbd99609529939a0fcd5b3a9661947f5c0"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/option/3@6dbe3f7f5c54ea1bf6ef87794b27c1df10f9ab83aae18d8aef1069c1adafbea6": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Those receiving palliative care with or",
+      "sha256": "fb283dfba088a50d6ab11985e8377b66be3f9130827be66ccc07e08d3d51cedd"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/0@b4d9d378c701fe07344b60699f2906e7531c6febe8c8e6cc57250dd267b27580": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 148",
+          "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
+          "sha256": "2c0289ca9993eca7835b5b9d9dba8652d31968f0fc8f6f1b791672af1da8de7a"
+        }
+      ]
+    },
+    "question/mcq-56a18f5157de81e337b3769d/option/2@aee09f4e46f380a9da1de777e77ed1c4c8dc24bf80991d6ef504a9beeb0f9a7a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "These patients are less likely to",
+      "sha256": "0397f90bfb002cd053cbb2236d63551b1fb92e5352705f4917afa158d60aa638"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/opening@b5eb5879fcf04784ae03a6df2cac448fa55a4b887cf33e4e617db1a738ea233c": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "C 13.7 Glycemic goals for some",
+      "sha256": "f78bd451669f9d541222059a26db0d9721c4e72413a56b598b4af5eab5e31449"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/0@a0293468df18aa6747981a608c5c786954db89ac9f46b9214080faf24b72ed9a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Cognitive dysfunction makes it difficult for",
+      "sha256": "22785a7b4faced3bd2adf5390ec89a9bcc44b2185e50e11f01b7e97e2d221965",
+      "also": [
+        {
+          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Annual screening is indicated for adults",
+          "sha256": "441186f9e3680cc1770e0fe6c2e2a0f69eadbd696f8fcadb8f6b4841e02ac9b6"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/3@571f926dd8f8e97aedcf5435cfea1df79e7e69b7fa3a2c33f95204dd1c3a4795": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Particular attention should be paid to",
+          "sha256": "36cbd44c253fd3dc8b58dd4e300190845e38c983522ae1d5ca3eeee1e3fdea77"
+        }
+      ]
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/3@24ab84be62f5705ddb384bc6ab09ed885ec1892fb4de6aa6f3edbdc5aba2b72a": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/1@0eb1ac56411053a3629048c44704574cbf50131959e925d1a3616896c3ecf4db": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/opening@e25d0cee9fb8fd5233a1309633304e12f7a65b2a0d36bdfe2460f392010ef720": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/trap@f9b9be6d5b3bb49fb8f3c152d01b2f0712c901ffe803215bf624c94099dac86b": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958"
+    },
+    "question/mcq-8180581eed958ca16d78940c/option/3@9a743709d547148e9e4cd10d67fa1eb64f1d5a5514fff5ea6e9706467ab9db5a": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Incretin-Based Therapies Oral dipeptidyl peptidase 4",
+      "sha256": "8825a05fb9fb20c5649a499320871795147cfd132a590b90d6f205a75bdd1620"
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/0@1b8f8aac1ca912214919be69335e0334beada6f8e28a7ff53d6c1eef6cf97058": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1581",
+      "firstSix": "For most such patients insulin should",
+      "sha256": "dd7451502a8f0adb461338a6ced2ae38a14c6229ca5f65c14678dcab7cf78c72",
+      "also": [
+        {
+          "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Insulin doses should be titrated to",
+          "sha256": "3248ed3f1d0fa9a11d1c2662036ca411766486c285e83e8c4411f48d78636957"
+        }
+      ]
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/3@91762e71301b53273bd73f145cc654d8cf138e169dbac9950918972ab5380187": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Calcium and vitamin D supplementation are",
+      "sha256": "58872fc5d8e48e46a99ef952cab2025b181e13da2cef5c723bfa6bb73f754e13"
+    },
+    "question/mcq-7a1406b4b7eebfa0139f33f4/option/2@695caed3a983a8b671d8142159503ad8216eb09139efb6e1ff29e21ac7fe1f85": {
+      "source": "exam-cited/Rehab - Gait, falls and Parkinson 2020.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The Short Physical Performance Battery encompasses",
+      "sha256": "7ff7a20d79d6145d133828486f71b6e76c2015ab24f1462c1684d0992ddf3958",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 130",
+          "firstSix": "TABLE 19-2 Clinical Features Suggesting a",
+          "sha256": "a0a493df0223806a4cf99ac46d63417f1dfef16bb3f48e635925e72088996497"
+        }
+      ]
+    },
+    "question/mcq-7df358e819f02b4a8d3dd0d7/option/2@74f9d8271a81a3f144d3813540cb49ea34f347df68bf4954bc01aa3823119124": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "A dying patient For patients with",
+      "sha256": "8ddbfedc3d42b3238b145c4efc892aa803f17fbe2fd15da5a8dd2e7fa013fe2a"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/current-practice@9f0c8fc01ba6fe0cd1f8673b4a2bb9c082126ff58ec55f3b998eeb1935ce82d8": {
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "25 SURGICAL TIMING Hip fracture surgery",
+      "sha256": "9f7b644e714ac9d520fa695cc2e0ddefad8d046ee7e44085c99e268a2f732beb"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/current-practice@5761e252a856cbb0fca61ef0ef3aac49b2977f86ed2810c34eaea89d8e883a79": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "The criterion for apixaban has been",
+      "sha256": "f95aa70e5b3e3b495c42978beb6aca65af4f50d547b8074189f5ce4061b5b072"
+    },
+    "question/mcq-56a18f5157de81e337b3769d/option/3@c1117a28a6ec520199e156381f967b7288d3b8c8bee41ec8d9f4199dcf0bc9dc": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Looser A1C targets above 8.5 69",
+      "sha256": "d83e10f24ce844667b17ad4553d59c69650b87559c974fd0e2c52b49ce08a454"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/current-practice@f481781fabad6274e65e9cc4c211e8cf482ddba2cbcc84a7dc805f7428d37312": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Selection of glycemic goals should be",
+          "sha256": "560caa371663b7426962ced0f3fc3c334590d01626f6106ca9fa4a64e2c16919"
+        }
+      ]
+    },
+    "question/mcq-56a18f5157de81e337b3769d/current-practice@e3541ee54dcb4111133fd795160cbba30142a6f05681a7825bb0d67ba63998c8": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Older Adults Standards of Care in",
+          "sha256": "fccca93769e86d0c16599af94766fe017088d1ee32676d414835c8d7c737d1b9"
+        }
+      ]
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/2@2141413edf79a10b845da38645484074ba70ac6e3a7fbfbbe8b93a2939e718c7": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/opening@cc9585c1f5cc36849f98ce63664edc23646d78e6f89f82e3eebd359b16459dbe": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index is designed to",
+      "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/0@eec4806e18985985a1d9d25e26e68591143848f3b079445600ae082620e398e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1570",
+          "firstSix": "Table 99-6 provides such a framework",
+          "sha256": "c4d5d56fbc49b1232abe6c81c7b2587170633c64a4ac92d5d1868eb78958fe0b"
+        }
+      ]
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/2@3c70c80c79d714054371429c291162cba288c21efdb4d60c97d3d5735bfab6cc": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The tool is designed to measure",
+          "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+        }
+      ]
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/1@9a7f095d31ecba7d0db125d523b218851fe35162a8b128503b3f4e97a0d388d4": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The Barthel Index is designed to",
+          "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d"
+        }
+      ]
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/opening@efbca2d0527f773faa8470780feb6e3a36aca2a7a65eddfe9364b97ea135d813": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The tool is designed to measure",
+      "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/current-practice@399a12ba1f32b957926334bbc5c629ea262b2e7abb2b6f646ea10716d99d8bf2": {
+      "source": "guidelines/PubMed-31557429-Bhandari-2019-NEJM-HEALTH-THA-vs-hemiarthroplasty-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "All enrolled patients had been able",
+      "sha256": "a5ccb6e0cec70eed498e068199df4ccd432e3639323731d42f29b68f19d64291",
+      "also": [
+        {
+          "source": "guidelines/PubMed-31557429-Bhandari-2019-NEJM-HEALTH-THA-vs-hemiarthroplasty-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "We randomly assigned 1495 patients who",
+          "sha256": "3ea7d4ea5253543ae2790efd4c34d54e68b70f2170469bd693b9f85877e43e01"
+        }
+      ]
+    },
+    "question/mcq-56a18f5157de81e337b3769d/current-practice@21f6471129875cf7b89227f541c48c613159f82b26aa31b92269fd6335cdea86": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "ערך המוגלובין מסוכרר פחות מ 8.5",
+      "sha256": "37d98ea7020b62299fca66b953aec493c153c87a86fdd04e48764bdd66a02578",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "מה הוא יעד הטיפול בסוכרת לקשיש",
+          "sha256": "155c8b95f73e470f2d42d8cc464233bb70238a9cdebdb10d836e701a27d73291"
+        },
+        {
+          "source": "subspecialty/2025_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "73ד",
+          "sha256": "e7d47c7f27ad91d7588c83a77036efa2b56e48df94c75e9f814d94f81ca68dcb"
+        }
+      ]
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/option/3@4a3c91d03f2482863607cbcaf4044710da4fa438f09407420283505d5b5dbbe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/trap@ab4a76df4c080ed1178a167b3e2b0e980954b3b88275dc63016fae56c7a8c91d": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Warfarin starting warfarin as initial therapy",
+      "sha256": "9adc26e916a52d14e96b7c86f77f4975047503f62b19fac2b2e665da042763f5",
+      "also": [
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "High Strong For older adults who",
+          "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/current-practice@40306eea20676471cbefd4caea2946acb2970ff18abc5704c03d1643a70c605b": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/1@8844ae7971e6f5ea6d911dc49291953d2534cf704e4214b49997762b88002c50": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+    },
+    "question/mcq-2bf17228f99344b4887b156b/option/2@d7090ea2c5c47081435a9576c67fe973bac0c019e8a88da01564bf9250889f86": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Infarctions of the MCA may present",
+      "sha256": "1ac8eceee540a0b71b12de98a459d017b456079baa445adf6d1d5fb61f2926a4",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Contralateral homonymous hemianopsia",
+          "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+        },
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Right hemispheric Visual perceptual deficits including",
+          "sha256": "600424165d824cc6ba3e2e88e98a6b64651f67b719ec85607835fd31a195c53a"
+        }
+      ]
+    },
+    "question/mcq-8180581eed958ca16d78940c/option/3@3780983d7eef347aae32dd5f317443f6e74b9fcb5b28e4669871229bfac1db42": {
+      "source": "guidelines/FDA-label-Januvia-polypharmacy-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "For patients with moderate renal impairment",
+      "sha256": "4d7c4e6e79ba69378955f62313b6f2abcfc9abc3955a7f7a9a99202932449c43",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Januvia-polypharmacy-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "For patients with severe renal impairment",
+          "sha256": "0041589e41b68de7578025ef701522cc93864d817fbf88a8a99957c60f5b27d8"
+        }
+      ]
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/option/2@feee7d04089246443028e6b382ad062f40141e001aee07afb1783f575b2bc850": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 7",
+      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
+      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "Drugs with anticholinergic effects may cause",
+          "sha256": "ce6ccfd73ce9f030d20f9627e772cf327a710eb16eb4385b493be47376866155"
+        },
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "All of these may cause or",
+          "sha256": "b3361d380e0fc20f317bb82a7141333c4d05e0ac818d78410fd97a3708f4fa70"
+        }
+      ]
+    },
+    "question/mcq-76c3fe4d0034388d48825975/option/2@d2f45c9a09dfd86de6dd94f21f7b680a867f076417885a78016c5ec32b3e7951": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Contralateral homonymous hemianopsia",
+      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+    },
+    "question/mcq-75d3bab7b0cbdfbc7293b06a/option/1@b0aab0f5151339d1e76f427041248cfa8a1b608c6d38c848fcf23cb581f16ffb": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "n engl j med 377 21",
+      "sha256": "78ea13b87cc95c9b417cf237bc0702cfbaf0068e5713385998c81bd91cac0354",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Failure rates of the resultant fixation",
+          "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+        }
+      ]
+    },
+    "question/mcq-494727bd6d0b833fa37bea32/option/0@f4a33d206f0627a3f4155c43e789900e5b73bdb333de5547a9a777225d8261d7": {
+      "source": "exam-cited/COVID - Israel committee guidelines for older persons 2020.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Furthermore in the spirit of nonmaleficence",
+      "sha256": "e2c230108bf153c80648eeaeeada388be5cff788ab8c4017441e19d68e52738e"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/option/0@3747cffb2d3e7835b270cde4a46c76c38db9481bf80bae859fca5226bac9f28b": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "High Strong Warfarin for the treatment",
+      "sha256": "9cc7bf93dc01c6a58fdb5324e6473585f1ea79ab688393a58d1d74ea3aa1df99"
+    },
+    "question/mcq-2d928ababba95770cc9cd5c7/option/0@7e040066f042aaadffd5bea06a120023482f37e9f5c923947c0b402b56cda365": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "High Strong Warfarin for the treatment",
+      "sha256": "9cc7bf93dc01c6a58fdb5324e6473585f1ea79ab688393a58d1d74ea3aa1df99"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/3@e86332db41413a474703c00def2fd5e110fc6463e36df9fd34aecc2abdd60d89": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+    },
+    "question/mcq-5b3939c33f45491551d8ea87/option/3@fc9e04c3f077d9cbc23c862d45a44171577ab4c30eaf472f84d869cb6a902c94": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Femoral-Neck Fracture Surgical options for femoral-neck",
+          "sha256": "a0db1d8afd0b215170b484ae1ada78cf4ed19c8ce6a40efd9bea343371c6b99f"
+        }
+      ]
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/opening@01bed7859921f32af2a9cd7f001fce0c20ce1c907a43737f85af9574042ab30c": {
+      "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Then ask the patient to rise",
+      "sha256": "9554f5fe5f29b1437c20897473f1f4eaea57a7fa97645834e49558f982db0e59"
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/option/3@5203723db785d954dc818345ca218ef88202a3eb2936572a07c78affc9db9167": {
+      "source": "Hazzard 8e",
+      "locator": "p. 500",
+      "firstSix": "The outcome of implantation is variable",
+      "sha256": "94e083e4ec7759c1e52eb9add4cd728b4ed0f7e2a9e599fc4b14b6de4652d76b"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/option/3@f1ca111467163fa66d19c50a343e4b6705c07c3007fdd41e26f361063523be75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560",
+      "also": [
+        {
+          "source": "exam-cited/Rehab - Mobility assessment NEJM 2021.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Then ask the patient to rise",
+          "sha256": "9554f5fe5f29b1437c20897473f1f4eaea57a7fa97645834e49558f982db0e59"
+        }
+      ]
+    },
+    "question/mcq-4c92ab23f4ca6e471480cf69/trap@21067a4753fc4af7d8aea98017aa338502bbec88deb1dc6c88aa6ecf031e4179": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Persons who have hearing loss of",
+      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/current-practice@5a6e696bd92301a69dc1c851157f573bb7bd1b9870743f53cc365b3f2144be7b": {
+      "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "The index should be used as",
+      "sha256": "3b43b6aa2f40e44047b0b3f5d1c8661049add1efa6802e7235976d01d1195e0e",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Usually the patient's performance over the",
+          "sha256": "3b8097b4b0fd1a3a1e35761ed1a8ffa968b52f8732bd3e1e1b506ada6f642828"
+        }
+      ]
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/option/2@7ca9ea7783a8aada3c67a4e0a68bce12f6f19cd0e2f5acfaf27876f0cb063048": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-76c3fe4d0034388d48825975/trap@dec120d5b534de0c91290af1ead4608779560ce099a532dd368b488873d26108": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Contralateral homonymous hemianopsia",
+      "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/2@7fa6ff1c4dbb749c79d1cfd6d0ccb5269e15251869d020bd2ab00690807e5060": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-1b9947447ef263b529e44bd0/option/1@c94e9e3a91414a91bdcec0a59da9d4435e9541976f9511f13c98bd6686f0b9c7": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-9fd9a6436651576bca84dab2/option/0@4c6cb6a8aa1d2d107af89748923c4893172b611c9eb7de8792713af01016278b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 927",
+          "firstSix": "Given these risks the American Psychiatric",
+          "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3"
+        }
+      ]
+    },
+    "question/mcq-75d3bab7b0cbdfbc7293b06a/option/3@6fbc94ddff619b79ad89a37c471bddae22a16827be39481e406e0f74721f73b1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Fractures below the femoral neck are",
+      "sha256": "4dd44100eafbe3e884e5ddca41012fe67c850945643cf07a8ebee4738845dd8a",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "n engl j med 377 21",
+          "sha256": "78ea13b87cc95c9b417cf237bc0702cfbaf0068e5713385998c81bd91cac0354"
+        }
+      ]
+    },
+    "question/mcq-2bf17228f99344b4887b156b/option/2@23560efa259c8e963ae6ef38d4fdc03da914d224684952a8d812d6dd595b9edf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Infarctions of the MCA may present",
+      "sha256": "1ac8eceee540a0b71b12de98a459d017b456079baa445adf6d1d5fb61f2926a4",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Contralateral homonymous hemianopsia",
+          "sha256": "2c38a47cf0cff041a8400e120e1796f444adde11d99702796a9fd43a18f28048"
+        }
+      ]
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/1@948dc9fb42ac7e41e79d5e75e06f69c761a918d089a4e8ed6bdc51b0a30ae715": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index is designed to",
+      "sha256": "f41738f0e417139aa51d3171314aaa17cb32684c204099c309bc6871799ebe0d",
+      "also": [
+        {
+          "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The tool is designed to measure",
+          "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
+        }
+      ]
+    },
+    "question/mcq-76c3fe4d0034388d48825975/option/2@db5992248a3161b5da2de50c987b0bb95690ab07f41eb60d5796139f9d7cdd8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 958",
+      "firstSix": "Gaze deviation toward the ischemic hemisphere",
+      "sha256": "9ee914b66c963aa89c69dd06c0b337151e35d0efcdf65fd9fd7eb84a07f70968"
+    },
+    "question/mcq-75d3bab7b0cbdfbc7293b06a/option/1@82c7a7f5aea1349e1c8816e01958fb4922cf42c3c028b7281541f0bd4ace7366": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Failure rates of the resultant fixation",
+      "sha256": "589612a85bfc4c6d63ca5ff89537e79006c4935a6e693a254651e5d25d7b0223"
+    },
+    "question/mcq-8180581eed958ca16d78940c/current-practice@d91864c7d35cc0252b8223773f691fc674652840e26c67997ab6d0c2f80d2a45": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "DPP-4 in hibitors are relatively weak",
+      "sha256": "9bbf11823cc201482954607bfeb4455bdd9c7f14089e9d5c9be6a6616f7625fa",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "B 9.10 In adults with type",
+          "sha256": "69bbc612af7cdbb75e65e587c87b0dabdb0360af88bf16003e27616b1a0718a5"
+        },
+        {
+          "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "Pioglitazone For individuals on SGLT2i consider",
+          "sha256": "96139691867057cc385cf44d54b611d652517bbabeed101ea791f44a4138ce8a"
+        }
+      ]
+    },
+    "question/mcq-56a18f5157de81e337b3769d/option/2@811a8e15f5e1b950dc903cfd26f843b09419b91f56199258357c500a55881281": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "question/mcq-5b0c5d8693a2a6b69ff477c9/option/3@ac6346df0d8ec6fb981cffdf130233c8d187c393ec770e361b7faa79cb7dab97": {
+      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "An annual infusion of zoledronic acid",
+      "sha256": "a3b097c4aaf3c4d4c73c270d8cd65c5d77e4579819d32509d2b64951ac5403ff",
+      "also": [
+        {
+          "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "In patients with a recent low-trauma",
+          "sha256": "9ed2378cbd6dac00995bbc84791b7207fa594e2e90cb399b2417a1a6ea0bf476"
+        }
+      ]
+    },
     "question/mcq-8fb2b1e6b28950aa111c4fbe/option/1@ab9164748a3d3d6c978833ccf03be451f3542abd3edf4561b4ff1e87ede0023f": {
       "source": "Hazzard 8e",
       "locator": "p. 913",
@@ -521546,8 +522356,8 @@
       "change": "fd8425c889cefc63b974cfd528ae5baf147d317edb1b92e27ed6eb0b5babe593"
     },
     "question/mcq-03f2d251e63e4dd9a8c4925b": {
-      "issue": "lost-facts-2612/mcq-03f2d251e63e4dd9a8c4925b",
-      "change": "991251066c3cb3e50e37b5e3a53e97290463c0428860275b328d29165eac493d"
+      "issue": "past-2612/sarticles/mcq-03f2d251e63e4dd9a8c4925b",
+      "change": "4e215d18ad61bbc27e394e1794fb32f071e7fe4eedc53d01e324d5afa979d57a"
     },
     "question/mcq-03f6dd740e3e68a98e2bbca4": {
       "change": "2d40d9e5be074ad32afcb4c260bc8bde30456841655c70ed05a6741b77d2c589",
@@ -521586,8 +522396,8 @@
       "change": "f1356c0f7815062b54c3831f6dc4ae9f62299ecfff1835029296f63b41d404db"
     },
     "question/mcq-04264ad2870fe33fb2ff62e0": {
-      "issue": "lost-facts-2612/mcq-04264ad2870fe33fb2ff62e0",
-      "change": "7e526bf70fc09e1fb9f2263e0468ab058217fe07c95623ef7afd6e2379445475"
+      "issue": "past-2612/sarticles/mcq-04264ad2870fe33fb2ff62e0",
+      "change": "db89c8ed210a9742a4db1fb3001584410a68f647be85ebad44e71c962c5bf9b6"
     },
     "question/mcq-042c42b64a6aa877df1f6c7b": {
       "issue": "explanation-contrast",
@@ -524138,8 +524948,8 @@
       "change": "7abda9b409c8a06df06703447e98d72cfe5a8ca84c8425818a6310f29f924477"
     },
     "question/mcq-1b9947447ef263b529e44bd0": {
-      "issue": "Audit2-C-1b994744",
-      "change": "996ea0183f38098f9ed2efe0db2ddcd150d5819f0a27e51c7caacf0dce9f20bf"
+      "issue": "past-2612/sarticles/mcq-1b9947447ef263b529e44bd0",
+      "change": "fe66958213229a6a41e0bf446ed753fe231e609b9e49f069fb4cda88158ad0fe"
     },
     "question/mcq-1bb1df26244ae4e52b12d615": {
       "change": "d10f72304c27a2f38d8a4ed19932bbf6c695ca6204ab305fb563edf75c7532e9",
@@ -525962,8 +526772,8 @@
       "change": "13edd083732987cb9631b3fa7be7449455696afa371164f55846bed4ad16deb7"
     },
     "question/mcq-2bf17228f99344b4887b156b": {
-      "issue": "explanation-contrast",
-      "change": "c1261fc72c1a9b49e987650b68b6296b098074098d2ebce4c58f2b4a671e3d01"
+      "issue": "past-2612/sarticles/mcq-2bf17228f99344b4887b156b",
+      "change": "7340da3cea5ded7ed0c6890cf43fada2495399734087c43cefca62cdd5e4f184"
     },
     "question/mcq-2bf2b1712cd89c87cea24969": {
       "change": "f1c62e8823ce68e2978e1b78d90296ca7172a6211d9b73271a92a6211f3267bd",
@@ -526174,8 +526984,8 @@
       "change": "56e1e5436a44d096dbe1c793ca63a396a2026e1ab24ea424074c1cba7938e1fc"
     },
     "question/mcq-2d928ababba95770cc9cd5c7": {
-      "issue": "lost-facts-2612/mcq-2d928ababba95770cc9cd5c7",
-      "change": "ee9be27229043b6afa40c08add660cb41071d02c736fae5a0d602b7128be2fdf"
+      "issue": "past-2612/sarticles/mcq-2d928ababba95770cc9cd5c7",
+      "change": "12b0f90f8b08090da4238d79efca44a434f33fb03eec3f5eacb8df90ec7dbdd7"
     },
     "question/mcq-2d94e7e816faf3fad522cca6": {
       "issue": "parked-unchecked-16.12.2026",
@@ -529202,8 +530012,8 @@
       "change": "3fe473608e84eed4e29e5f9f11f6979a73d8d993840b46ea4b9bf8c9b62bbb93"
     },
     "question/mcq-494727bd6d0b833fa37bea32": {
-      "issue": "explanation-contrast",
-      "change": "301ae14a48809bfec8863c317b3ef825b2a6549ac7c93c5a2773b2baf5cda189"
+      "issue": "past-2612/sarticles/mcq-494727bd6d0b833fa37bea32",
+      "change": "7d9656bf8193ed504c04fa3ca7b7965a50480b3a606237375f03261cd941a6f8"
     },
     "question/mcq-494eb038903a01561a5e6383": {
       "change": "998ff9c903b19d8869698041737bde7ef2004003616e2eea02266b9e4fc9f63b",
@@ -529538,8 +530348,8 @@
       "change": "27fcd4d620c82d5168598e732cb81f9cad89396a6683d12385054856492211ef"
     },
     "question/mcq-4c92ab23f4ca6e471480cf69": {
-      "issue": "official-explanation",
-      "change": "35d34f4e0728a6c4302d481f81ba292af977392fd78cde9efd55ab365ef533d3"
+      "issue": "past-2612/sarticles/mcq-4c92ab23f4ca6e471480cf69",
+      "change": "3dd414fd937f42c4967a45ddc0d9593e0e4fa55636fd8d7b7d1626b0d7a933fe"
     },
     "question/mcq-4c92bbd3cca86626e195a256": {
       "issue": "explanation-contrast",
@@ -530722,8 +531532,8 @@
       "change": "7787c6d4037a3271284780e52ea5189df1d2c54152816af9586833ba6ba410cb"
     },
     "question/mcq-56a18f5157de81e337b3769d": {
-      "issue": "lost-facts-2612/mcq-56a18f5157de81e337b3769d",
-      "change": "53a3b717d4a7c95419ab06e0337d3d5ef68948ba8852592ed9998b610d565147"
+      "issue": "past-2612/sarticles/mcq-56a18f5157de81e337b3769d",
+      "change": "f40eee2ee9e47eeb846e308ba4ea3a7d936747d0057aa077b8bd73f4dc1523a8"
     },
     "question/mcq-56a930970c2bcf04fdd39deb": {
       "issue": "explanation-contrast",
@@ -531178,8 +531988,8 @@
       "change": "3281935421b61394ad8838c169550d1e749a057c7856d99f4773d784d371e2a5"
     },
     "question/mcq-5b0c5d8693a2a6b69ff477c9": {
-      "issue": "explanation-contrast",
-      "change": "8546012f213dcf18521aa6b74f1da8de25958b44761c6149559bee4e3274975e"
+      "issue": "past-2612/sarticles/mcq-5b0c5d8693a2a6b69ff477c9",
+      "change": "74955b56834eaf1e29c1e64f36ae2f904b310704b5cf3348b563fb4c3d04f638"
     },
     "question/mcq-5b13e8a36f37d7675386033a": {
       "issue": "explain-2612",
@@ -531210,8 +532020,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-5b3939c33f45491551d8ea87": {
-      "issue": "explanation-contrast",
-      "change": "d90bd101fa09debaa4c426df56a344fb314bf6dd4b93aef1255e96581275dc8e"
+      "issue": "past-2612/sarticles/mcq-5b3939c33f45491551d8ea87",
+      "change": "38e0851ef5367bd1602216c1f85805ef671348920f0b4edd5355a76acf6e2c20"
     },
     "question/mcq-5b3c5045c946b0fc76f2d3a4": {
       "change": "ceff4a0092de54b4178d960af464db652701a19701a68f34f89f7603838bd5c5",
@@ -531538,8 +532348,8 @@
       "change": "0dbe961a9b2e264783c2085ce6bcac90cefb4faef554436354b4d3d0b98c15e3"
     },
     "question/mcq-5e41e7a32048963dcee0a671": {
-      "issue": "explanation-contrast",
-      "change": "c74d732833060e15b2e470a2199af28197865610936ade45e6e26acd3039f5d0"
+      "issue": "past-2612/sarticles/mcq-5e41e7a32048963dcee0a671",
+      "change": "bdc6dfc5213a9ca61c56529b06a347a9030e3e37b192fa1bfa6afa0a9988766f"
     },
     "question/mcq-5e435f15574910b998bfb83d": {
       "issue": "explanation-contrast",
@@ -531822,8 +532632,8 @@
       "change": "945a66ebc649951f78fae81e5ae5730ce660a60d8e016ffd6c45860830c7c641"
     },
     "question/mcq-610da062dae0a19d869b2ef7": {
-      "issue": "explanation-contrast",
-      "change": "8265151ea3fad4d0a8334ca2630212d2dd552960d54b96455215b9cc4d8ec529"
+      "issue": "past-2612/sarticles/mcq-610da062dae0a19d869b2ef7",
+      "change": "a524e72805b5ad3b4b883d7d51cc3d54038c323079a93675f55ad653570fc062"
     },
     "question/mcq-6112dd6b32f410e6f4b6fedc": {
       "issue": "explanation-contrast",
@@ -534094,8 +534904,8 @@
       "change": "1f225a8a95bfe1fa2c408795271119b291d6a8f511dd70c77bb9fa26e4dd071f"
     },
     "question/mcq-75d3bab7b0cbdfbc7293b06a": {
-      "issue": "explanation-contrast",
-      "change": "14d7abc68116c6d98a8d90cf8113cf79b19acb67bc114fed575e7aa4244633ca"
+      "issue": "past-2612/sarticles/mcq-75d3bab7b0cbdfbc7293b06a",
+      "change": "751ea2f5281e51ae3d8dea15b5ed6d40cdca81575d3c9a8aae415fe5195b6160"
     },
     "question/mcq-75e38041467ddc34ddbfc115": {
       "issue": "givefix/mcq-75e38041467ddc34ddbfc115",
@@ -534186,8 +534996,8 @@
       "change": "8551e487508cb352ed13e58acc546687d308bf75de4456ae5bdc6acb1b5550de"
     },
     "question/mcq-76c3fe4d0034388d48825975": {
-      "issue": "explanation-contrast",
-      "change": "f987c211c99f952da3b95e097390feffdc522908da097a635466d27f4c22a9fd"
+      "issue": "past-2612/sarticles/mcq-76c3fe4d0034388d48825975",
+      "change": "52836f32739b64208d5bba9dce378babc7d90064478262bf713d3da9eae58024"
     },
     "question/mcq-76c6fc011173e3943b9fbd22": {
       "issue": "lost-facts-2612/mcq-76c6fc011173e3943b9fbd22",
@@ -534578,8 +535388,8 @@
       "change": "65c1abb520aa1351a66f1c8f92463d0d5af23774aeacbdd4ffff5e440d009622"
     },
     "question/mcq-7a1406b4b7eebfa0139f33f4": {
-      "issue": "explanation-contrast",
-      "change": "d6b293321f1e328f905dc8f4dcf41ae89003b4ef332bf87877a3c64589bb3a73"
+      "issue": "past-2612/sarticles/mcq-7a1406b4b7eebfa0139f33f4",
+      "change": "6fd5e1bc136de2e9ac99a8e2371fa73655f471a7237fd43195c09cffe56e9afc"
     },
     "question/mcq-7a1d1a10c478b3a086343575": {
       "change": "bc56b4f2dbdf50e3965d9d8b42c6d82c6ad863f4fa420568aa55212a6405bad7",
@@ -534958,8 +535768,8 @@
       "change": "3921d62142b2e1647603ddafe7a3a539d16b49f43194105bba15c9e8ac944d55"
     },
     "question/mcq-7df358e819f02b4a8d3dd0d7": {
-      "issue": "official-explanation",
-      "change": "7efca80e5dd30e9e2402bdaa2c73a94dc8b8be49fbd59b59777378ad65556318"
+      "issue": "past-2612/sarticles/mcq-7df358e819f02b4a8d3dd0d7",
+      "change": "bab7cfcb1567e65d6448079c7d9f37d366a44e05ba868d09bc854a29b14d4cfb"
     },
     "question/mcq-7df5e60ef29f2d2f8e77c991": {
       "change": "8f5e7c6cb06200251d5f0dc0a4149dea08f66de6ec77dfb57afcf201792b177b",
@@ -535342,8 +536152,8 @@
       "change": "3815cd3a4ee30fe8de5bea7f71a5dc595a442e8c04ab2abe805a89f0400858ae"
     },
     "question/mcq-8180581eed958ca16d78940c": {
-      "issue": "lost-facts-2612/mcq-8180581eed958ca16d78940c",
-      "change": "1d6f678b74abb1b0473aa92eb2e513c434657bc8217b0c8fb98fe2f2dd5fdf8b"
+      "issue": "past-2612/sarticles/mcq-8180581eed958ca16d78940c",
+      "change": "b28bf18a20a7f0419ab67a8b61e3b6e1a9018762e4fdf52f1ef995c1e9a35faf"
     },
     "question/mcq-81856ed5c94f0dda338975e4": {
       "issue": "gapsC-gapsC-b5",
@@ -538570,8 +539380,8 @@
       "change": "ec8f0e0632b83eae2c95e40c80e70099013dfb019770ac3bb7bf7e0294394545"
     },
     "question/mcq-9fd9a6436651576bca84dab2": {
-      "issue": "explanation-contrast",
-      "change": "4613aa05b9cbe2794dc2ac9dbe6825565c81fb6be9f6a40ae1390d6043129281"
+      "issue": "past-2612/sarticles/mcq-9fd9a6436651576bca84dab2",
+      "change": "a3518516aff87b52192247a3565486967aa3dba40d108ce613a427953d9bab99"
     },
     "question/mcq-9fe1eae2f385683edef34c22": {
       "change": "4170d93de89f36e75c0ae119069bfab5024a5a20bb8eef54ca5e2e436b3d2346",
