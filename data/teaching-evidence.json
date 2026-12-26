@@ -371063,12 +371063,6 @@
       "firstSix": "AChEIs have not been shown to",
       "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
     },
-    "study/59s/sentence/67ab38d3b09f297d203d@67ab38d3b09f297d203dbb65ee5322b5a15a17ed259b8ed4443e7482b6368659": {
-      "source": "Hazzard 8e",
-      "locator": "p. 915",
-      "firstSix": "Until the completion of such trials",
-      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
-    },
     "study/59s/sentence/67bfbf7e876b6eef7c4e@67bfbf7e876b6eef7c4e9a5f68f8fabe3650a55575a615c7d1f0083ce7e5fa61": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
       "locator": "section: The Clinical Problem",
@@ -371200,12 +371194,6 @@
           "sha256": "fc13bbf957adee254b1f845c97095dc9a6c36110839cc482c4b0d71a3f5eebde"
         }
       ]
-    },
-    "study/59s/sentence/7320e4918bbdc015fa7b@7320e4918bbdc015fa7bb786da4212edb88a3662a304e0f1f2bf231c7d35d069": {
-      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid smoking uptake and support smoking",
-      "sha256": "fee5cfc93cd8d65aefafa51d0b0f92cfb9ad5202f5b5d932405440b5f20f9ef1"
     },
     "study/59s/sentence/73a2876507ce27f83df5@73a2876507ce27f83df5538b9a7c4f016faae689ecc16b5416611c71910d0c0d": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
@@ -466307,12 +466295,6 @@
       "firstSix": "Refers to cognitively normal individuals with",
       "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
     },
-    "study/articles/sentence/dc56fcbb40c640f7a0b6@dc56fcbb40c640f7a0b684d6b06b5cb3f14fe23e1b2b620bf82fc7f3c96bc547": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
-      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
-    },
     "study/articles/sentence/e16ddce0f92df968de97@e16ddce0f92df968de9778ff6987026bdc81e5ea8192fb93c0f71eb67c8e4d50": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
       "locator": "PDF p. 1",
@@ -479341,20 +479323,6 @@
       "firstSix": "Looser A1C targets above 8.5 69",
       "sha256": "d83e10f24ce844667b17ad4553d59c69650b87559c974fd0e2c52b49ce08a454"
     },
-    "question/mcq-5e41e7a32048963dcee0a671/current-practice@f481781fabad6274e65e9cc4c211e8cf482ddba2cbcc84a7dc805f7428d37312": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Selection of glycemic goals should be",
-          "sha256": "560caa371663b7426962ced0f3fc3c334590d01626f6106ca9fa4a64e2c16919"
-        }
-      ]
-    },
     "question/mcq-56a18f5157de81e337b3769d/current-practice@e3541ee54dcb4111133fd795160cbba30142a6f05681a7825bb0d67ba63998c8": {
       "source": "guidelines/ADA-2027-S13-older-adults.pdf",
       "locator": "PDF p. 8",
@@ -479482,12 +479450,6 @@
           "sha256": "02bbc50607fe58496338578473d75ff7f1504b52d5b3ed91c879023df8dfc46c"
         }
       ]
-    },
-    "question/mcq-5e41e7a32048963dcee0a671/current-practice@40306eea20676471cbefd4caea2946acb2970ff18abc5704c03d1643a70c605b": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "C 13.9 The on-treatment blood pres",
-      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
     },
     "question/mcq-5e41e7a32048963dcee0a671/option/1@8844ae7971e6f5ea6d911dc49291953d2534cf704e4214b49997762b88002c50": {
       "source": "guidelines/ADA-2027-S13-older-adults.pdf",
@@ -479851,26 +479813,6 @@
         }
       ]
     },
-    "question/mcq-e4d60dd4edbfc1b7a048a41c/key-note@cbe7e1ba05df0900eb1431f2234686ce33920e98048b49ae610c0ed005dd0d07": {
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
-      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
-      "also": [
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
-          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
-        },
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המנדט של הועדה הארצית הוא לדון",
-          "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
-        }
-      ]
-    },
     "question/mcq-d62deab51a05457e247608dd/option/1@3c59c04df31cb7d80c84eac057c30a4961f655f79f73cd75d525768dc43f862c": {
       "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
       "locator": "PDF p. 6",
@@ -480174,26 +480116,6 @@
       "locator": "p. 906",
       "firstSix": "In persons with suspected seizure disorder",
       "sha256": "31b928338bc7357a73b64a7c69ef056a833dd03b8b8b6b63ed0f232b0ac8a7d1"
-    },
-    "question/mcq-d62deab51a05457e247608dd/key-note@9bc5e55d859c049f898e2f5cf2d5f3d923167237d7d0889dbc69747431bbe73c": {
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
-      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
-      "also": [
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "חולה עם קיהיון שהוא נוטה למות",
-          "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
-        },
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המנדט של הועדה הארצית הוא לדון",
-          "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
-        }
-      ]
     },
     "question/mcq-61805219d02938029927a162/option/1@cba1be0746c487fade4997acd8942c7776e3fc9ef7601d5282d2ec7856ce5868": {
       "source": "Hazzard 8e",
@@ -480989,12 +480911,6 @@
       "firstSix": "In persons with moderate-to-severe AD memantine",
       "sha256": "a3d75aa7233972edf1f029b49cb417da70390840882a7364ffcd3834458114d3"
     },
-    "question/mcq-d62deab51a05457e247608dd/key-note@6317d7c0cb708f777bb57e30a0abbe60a96bae2300f00499050e18863111baeb": {
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "הסתייגות זו נכונה אך ורק כאשר",
-      "sha256": "35822182b38980c31d02600b252dd5621e90a910632a1fc975af484bffe8da83"
-    },
     "question/mcq-906dd2b6568804b1e8cc6b83/option/1@ba4d6f4395eecb5f46321ee5e98854b3b080f43eef1889518901883f5de5c84a": {
       "source": "Hazzard 8e",
       "locator": "p. 908",
@@ -481270,46 +481186,6 @@
       "locator": "p. 906",
       "firstSix": "Use of fluorodeoxyglucose FDG positron emission",
       "sha256": "f92fd581e80f4fa6da38f9f85b100ebe963db23ef7b3f8e4a74958f452a11526"
-    },
-    "question/mcq-d62deab51a05457e247608dd/key-note@99cca629f7aee604e08da351100871cd33e16037654577df772bb7de88994907": {
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "חולה עם קיהיון המוגדר כנוטה למות",
-      "sha256": "1f3a2b2bb973aa720f6c44ee80b5dbcf881e12bc6a950bd79115448e0567b25c",
-      "also": [
-        {
-          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-          "locator": "PDF p. 11",
-          "firstSix": "ב חולה בשלב סופי16 על אף",
-          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
-        },
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המנדט של הועדה הארצית הוא לדון",
-          "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
-        }
-      ]
-    },
-    "question/mcq-e4d60dd4edbfc1b7a048a41c/key-note@969a83fc1911cb802fd685eb2da31ff9311133b1addb43f633af41eece911914": {
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "חולה עם קיהיון המוגדר כנוטה למות",
-      "sha256": "1f3a2b2bb973aa720f6c44ee80b5dbcf881e12bc6a950bd79115448e0567b25c",
-      "also": [
-        {
-          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-          "locator": "PDF p. 11",
-          "firstSix": "ב חולה בשלב סופי16 על אף",
-          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
-        },
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "המנדט של הועדה הארצית הוא לדון",
-          "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
-        }
-      ]
     },
     "question/mcq-44f98a58fea9fafe083f537b/option/1@199181e459ad60ffcb926f10d7b61e0ce6a5980212d9c7f252de17ca6d2986f8": {
       "source": "Hazzard 8e",
@@ -483029,12 +482905,6 @@
       "firstSix": "In patients with diagnosed sleep apnea",
       "sha256": "eae8205bfb3402cdb42c264fbff356ac9458a33d9bccd76da85dd3cc13e74c9a"
     },
-    "question/mcq-d174954cc165e4a4bf4cb9e3/current-practice@7abd1a4c624da6a19beb64f67e7b5c7688ebc8635f399447cd6006dc354b028c": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Moreover conclusiveRCTevidenceislackingthatmodificationofanyriskfactorcan prevent dementia",
-      "sha256": "bf23af131566bbbab76c3f7328a3809e6ad5520397886074706ba17617bff822"
-    },
     "question/mcq-4bec111cf773419535c13cb7/opening@ebed630788d2e2c7a277a8b15a1d149e60cf490fd6e374e31ffae3480e890ef6": {
       "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
       "locator": "PDF p. 5",
@@ -483214,20 +483084,6 @@
           "locator": "p. 905",
           "firstSix": "Delirium is associated with an acute",
           "sha256": "a6943383ab891ccdd236f321b4deef42989c73d4962d74f572571f08eb29db88"
-        }
-      ]
-    },
-    "question/mcq-d174954cc165e4a4bf4cb9e3/current-practice@1b6cc394146101eaf99e110b7eefd00ca668d02ede2844e873f2bcb867262378": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Prevent or reduce hypertension and maintain",
-      "sha256": "fc13bbf957adee254b1f845c97095dc9a6c36110839cc482c4b0d71a3f5eebde",
-      "also": [
-        {
-          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "Detect and treat high LDL cholesterol",
-          "sha256": "7f1c79a82db898ac744cccaa523694cd77036ce891354f6914f40b3f2003f3dd"
         }
       ]
     },
@@ -512081,12 +511937,6 @@
       "firstSix": "RR for dementia 95 CI Risk",
       "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
     },
-    "study/articles/row/c65e9f4ffea78e1199c9@c65e9f4ffea78e1199c9e768d2e5a3f94942e2252a5dd81bbce25b342884b584": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: Numeric clinical staging",
-      "firstSix": "Stage 2 Transitional decline mild detectable",
-      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
-    },
     "study/articles/row/41a80f9619b243355cfc@41a80f9619b243355cfca70f4f6941e908af4a2cf91fd5be14ff8b09f5e3c09d": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "PDF p. 5",
@@ -512976,26 +512826,6 @@
           "locator": "section: TABLE 3",
           "firstSix": "Opioids avoid except for pain management",
           "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7"
-        }
-      ]
-    },
-    "study/articles/row/09e6570a50fc47a4bfaa@e07833d8a62e8f6f1a8843cb6ba8e27005706f202d007e8f7ae4326068807c8f": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "Carbamazepine and gabapentin are the two",
-      "sha256": "e16eb52f0b26e7d97c9a0bcdeee06a08c7f88b8a15c3e63a00eed16983352931",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-          "firstSix": "An alternative to mood stabilizing anticonvulsants",
-          "sha256": "7ae7aba6f85c0d2aed88fbb7658e0b723c964a4e7739b310600a2659ead1b1b7"
-        },
-        {
-          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-          "firstSix": "Valproic acid has been used for",
-          "sha256": "d805b2f6e73d8b003dcb774bb71e1a474e94c373c9f7134c1315c62f76dbb32c"
         }
       ]
     },
@@ -514825,26 +514655,6 @@
         }
       ]
     },
-    "study/articles/sentence/a1bae10e706adcd1a51c@a1bae10e706adcd1a51caf203ba5b442c7dcf4dbebaf37f802cf1a026a3e42ba": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "סוכר בצום100-180 מ ג/ד ל יעד",
-      "sha256": "d8f9f64199838d7ef15cbad686d3a09de003bba881a99163c6f00ce599abaa9a",
-      "also": [
-        {
-          "source": "subspecialty/2022_key.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "28ג",
-          "sha256": "34626fd1f1a1f9873751d0ba532fba0cba3bbac8dd888ebf453762528fccb9e5"
-        },
-        {
-          "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "See Fig 9.1 for general recommendations",
-          "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
-        }
-      ]
-    },
     "study/articles/sentence/9e4c82cdf3cafa88abd3@9e4c82cdf3cafa88abd3a43db720e44034c853d5d53e267c8fec66e24a5ac5d7": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 23",
@@ -515807,26 +515617,6 @@
       "firstSix": "I C It is recommended that",
       "sha256": "17c66d33fd58da30cdcf5c74d5cc7a405d03c340d710db4c1343129bbb91670c"
     },
-    "study/articles/sentence/5864c53957df5d098e77@5864c53957df5d098e776bfee52e9b9c75a65baaa8874bc48143cda9dfd5b95b": {
-      "source": "guidelines/PMC11648285-Israel-dying-patient-law-advanced-dementia.xml",
-      "locator": "section: Background",
-      "firstSix": "According to the law physicians in",
-      "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322",
-      "also": [
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
-          "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
-        },
-        {
-          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "חולה עם קיהיון המוגדר כנוטה למות",
-          "sha256": "1f3a2b2bb973aa720f6c44ee80b5dbcf881e12bc6a950bd79115448e0567b25c"
-        }
-      ]
-    },
     "study/articles/sentence/f70b234545e87210977e@f70b234545e87210977ec2321f0ea81949c104034bd1913e10f39af2f9628644": {
       "source": "guidelines/Israel-2026-apixaban-Taro-physician-safety-guide-Rishum02_1_193396926-Hebrew.pdf",
       "locator": "PDF p. 4",
@@ -516153,26 +515943,6 @@
         }
       ]
     },
-    "study/articles/sentence/709d40c59a458e435452@709d40c59a458e4354525443b28170e36dc7ac6f6b1400db6d79b55270f3dc51": {
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "n engl j med 377 21",
-      "sha256": "84c530901995889edd334e96cc848cc5fec9a8d2dd300fb54b03f4332db3d65b",
-      "also": [
-        {
-          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "Compromise of blood supply can lead",
-          "sha256": "690ea60f1181281dd1dcd1b97eb70c00ce9ebfd90d14fb498c26483384ef9f05"
-        },
-        {
-          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
-          "locator": "PDF p. 5",
-          "firstSix": "A greater degree of fracture displacement",
-          "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311"
-        }
-      ]
-    },
     "study/articles/sentence/060e5da8f1fb9f38de66@060e5da8f1fb9f38de6619dd6e8d87d97f4815b3e0d2d80ab9120675964e2f18": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
@@ -516210,26 +515980,6 @@
       "locator": "PDF p. 5",
       "firstSix": "However the IWG's approachofconsideringbiomarkerpositivityintheabsenceofcognitiveimpairmentasariskconditionratherthanadisease inmostcases increasesthemotivationforsecondarypreventiontreatments.Italso",
       "sha256": "1253a2d46119bdbecafd220ad3e4ff7547cb1fea5349cbd213d9d6b87675b3b0"
-    },
-    "study/articles/sentence/9d85e114fbad9b98b157@9d85e114fbad9b98b1578459cadbe8a14078abc3ca84ff4beeb962a382b27953": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "The Lancet Commissions 14 www.thelancet.com Published",
-      "sha256": "df3f32fa85b80de82d724b304b5db623ee07abe8300dca52fc26ba6277c1c958",
-      "also": [
-        {
-          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
-          "locator": "PDF p. 18",
-          "firstSix": "Low risk A goal of 3.0",
-          "sha256": "518ceff1e0e9ba6e46c78f65ebbb1323e70d7df36155448283daaf9f9f995509"
-        },
-        {
-          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "The Lancet Commissions 14 www.thelancet.com Published",
-          "sha256": "df3f32fa85b80de82d724b304b5db623ee07abe8300dca52fc26ba6277c1c958"
-        }
-      ]
     },
     "study/articles/row/cb9a51d7a76134740c18@cb9a51d7a76134740c18fa9ba9900bcc13e2ccc4795517b83a829a4da485439c": {
       "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
@@ -516389,12 +516139,6 @@
         }
       ]
     },
-    "study/articles/row/09e6570a50fc47a4bfaa@76f8667ea661acec3f81ee84a76832a41adbb0f9114ca093527f4d48f663df07": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "A recent trial of low-dose lithium",
-      "sha256": "168c301c698258c5ae0284261e4438abbf75dd2552963538d8c558e67b6a6330"
-    },
     "study/articles/sentence/7bcfbc534968a139611d@7bcfbc534968a139611d68764b357c24ba88910ab017aed30e1727cad990e305": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
       "locator": "PDF p. 17",
@@ -516406,20 +516150,6 @@
           "locator": "PDF p. 16",
           "firstSix": "Specific impairments resulting from brainstem syndromes",
           "sha256": "47bf69d08330510f707b873e8f49801e199f13e3d52daf1fadd2c937d5ff18eb"
-        }
-      ]
-    },
-    "study/articles/row/0849c2feb8cd19813a7c@f6d881d0984451a02406eaf1553502e47c0ece4fe89097e5b31d477af4907a36": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "Best practices for pharmacotherapy with psychotropics",
-      "sha256": "a550fb4ca45054bcc9474b0d1207df14773454b7ac1c75edf86ae461e1b4fc51",
-      "also": [
-        {
-          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-          "firstSix": "In some circumstances such as agitation",
-          "sha256": "5b2f2fee1fc084ceffa25b14ae5915b1c47736b8225354eef7bd74009020d671"
         }
       ]
     },
@@ -516579,26 +516309,6 @@
       "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Leqembi",
       "sha256": "f5236b731041a65342c420d4b62c4a9e043e5a3c8d46df64e2f904aff5ee7cd2"
     },
-    "study/articles/row/bfe0c454c9a5b97a320a@bfe0c454c9a5b97a320add306e581c7007dd9061e841a3074c1bcdc1a3f9e7ab": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "Worsening cognition and QT interval prolongation",
-      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "Discontinue CELEXA in patients who are",
-          "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
-        },
-        {
-          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-          "firstSix": "Evidence regarding the efficacy of mirtazapine",
-          "sha256": "be44c87024337b12c6564edd094d62d9ab754b121e8fc2f200b913b5af859915"
-        }
-      ]
-    },
     "study/articles/row/335c42add083a6df28ca@335c42add083a6df28ca4b578ed7ec54872100f2b065f391f23c2ee49e9cb0e1": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 37",
@@ -516653,20 +516363,6 @@
         }
       ]
     },
-    "study/articles/row/0849c2feb8cd19813a7c@bc0d6ecdc442ddb0d927191bbf1224a77ca6347868c8d497eab59b0bd6d37df8": {
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "firstSix": "Risperidone Brodaty et al 2003 olanzapine",
-      "sha256": "a5bdde8fd0027f7e161283125977748a16566fba60a3d5522b3f845daac28b0b",
-      "also": [
-        {
-          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-          "locator": "PDF p. 7",
-          "firstSix": "Valproic acid merits particular mention because",
-          "sha256": "b888f2abd9cdae2d0971e7da6589f4a80c85eea2a1d8ec458fc636be43f0063f"
-        }
-      ]
-    },
     "study/articles/row/d10b24f377b74341e6a0@d10b24f377b74341e6a009758667b3c9dcee1dd617353480708777f45e4219d7": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
       "locator": "PDF p. 37",
@@ -516712,20 +516408,6 @@
           "locator": "PDF p. 72",
           "firstSix": "In patients with an aortic mechanical",
           "sha256": "b15ad2cddc7c5d71f139eacb331af4993e6f0ba5302085ba93f8e77408b22de2"
-        }
-      ]
-    },
-    "study/articles/sentence/a1f7419b69a9a4a6b690@a1f7419b69a9a4a6b690e1167246912df82f863b20a185c445fd2bf78d7b0d08": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
-      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277",
-      "also": [
-        {
-          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "If ARIA is suspectedbasedonanabruptchangeinneurologicalstatus abrainMRI should",
-          "sha256": "0c0e132486d96556dd7495051992b3f0d913e9ef9c9a5a695b16f0cda015fd65"
         }
       ]
     },
@@ -517966,12 +517648,6 @@
       "locator": "PDF p. 40",
       "firstSix": "However in a national registry these",
       "sha256": "b73be5e3abdbe7ac21af2e078d2f805525c15e460cef5557ac41899e98cc05d7"
-    },
-    "study/articles/sentence/dc8617432ad49475fabc@dc8617432ad49475fabc1db2d41a9a2e8148b142300733b018d2f8c111a2098e": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Asymptomatic patients with severe AS should",
-      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
     },
     "study/articles/row/7998a61d719325fcf6f7@7998a61d719325fcf6f772fa3f354d0ce21f95999ad607d36ea6683703a7d8ac": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -519289,26 +518965,6 @@
       "firstSix": "Recommendation Table 4 Recommendations on indications",
       "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
     },
-    "study/articles/sentence/cff9a306cdbeca84fac7@cff9a306cdbeca84fac7a28306070ed8dd457ae8fb1ae6889bdf8abd8bd1da80": {
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "In the safety analysis 101 of",
-      "sha256": "3afb446f73250ee1ad91874e6a817a95207179835e6d173d161ecd087f373665",
-      "also": [
-        {
-          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "The infusions were first administered within",
-          "sha256": "434518c63545c2add13704639a1730e490fa406f25924e5ce53665a62592ca37"
-        },
-        {
-          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "The median follow-up was 1.9 years",
-          "sha256": "1f85791292ee7bc16ebba19d106361d31f2c227313c09dfab0bbcf87b593f26e"
-        }
-      ]
-    },
     "study/articles/sentence/57fc2a156891a7bfec08@57fc2a156891a7bfec085164319531a45462e28b063842957db0bdd5ee28ea9a": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Risk alleles",
@@ -520497,20 +520153,6 @@
         }
       ]
     },
-    "study/articles/row/8c23f47b048a7643ece3@8c23f47b048a7643ece35efe7269d796f6a18735fcfe304e89c7c485fefd7fe0": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "The presence of a single end-stage",
-          "sha256": "520dea80d2a3212a3abc6ec83334cccd42762f24484db9af980e24dec141524e"
-        }
-      ]
-    },
     "study/77s/sentence/4e48b71d8be063668132@4e48b71d8be0636681320611483a9a6e107c82bc65832254202d5ecdf4be67af": {
       "source": "Harrison 22e",
       "locator": "p. 1949",
@@ -520556,6 +520198,602 @@
       "locator": "PDF p. 39",
       "firstSix": "Recommendation Table 6 Recommendations for implan",
       "sha256": "59d8fa547c7514212435a690d45cac1c19c08b54118025f176025f92d0ba9cd1"
+    },
+    "study/articles/row/08f831bb328e6475019b@08f831bb328e6475019b6c31020ff2f8dc3a31c76143ca7c9bda439b4c3dfc4c": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "question/mcq-d174954cc165e4a4bf4cb9e3/current-practice@f52d360ac27485d3cf6bb7d70c43630a030fcb64bb377c55dd3a3c78275bf247": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Moreover conclusiveRCTevidenceislackingthatmodificationofanyriskfactorcan prevent dementia",
+      "sha256": "bf23af131566bbbab76c3f7328a3809e6ad5520397886074706ba17617bff822"
+    },
+    "question/mcq-d174954cc165e4a4bf4cb9e3/current-practice@029572e5fc13d27548381b7f719c44a6979f2e4bc3d24ba665b3b7a0bb0e31ca": {
+      "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+      "locator": "section: Abstract",
+      "firstSix": "In the intervention group trained non-physician",
+      "sha256": "1271ec98137e6dbbb5a6e9c980c50ec75f88524a21d3e456232ee268b0bea507",
+      "also": [
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "The primary outcome of all-cause dementia",
+          "sha256": "66d2c8e9d00d00fda733c325b8badd417769d7083cbe297fd775069727e8eadc"
+        },
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "Here we tested the effectiveness of",
+          "sha256": "85c8a93acce40dbf7a667bc49faaeeddf945c1739e8c0877b8e8589569e19135"
+        }
+      ]
+    },
+    "question/mcq-26ba0a6e4969ec4edfbd0987/current-practice@896823e1337227f6770ec68ae9cd4092305311f65f1e266d016789ad96332aad": {
+      "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+      "locator": "section: Abstract",
+      "firstSix": "In the intervention group trained non-physician",
+      "sha256": "1271ec98137e6dbbb5a6e9c980c50ec75f88524a21d3e456232ee268b0bea507",
+      "also": [
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "The primary outcome of all-cause dementia",
+          "sha256": "66d2c8e9d00d00fda733c325b8badd417769d7083cbe297fd775069727e8eadc"
+        },
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "Here we tested the effectiveness of",
+          "sha256": "85c8a93acce40dbf7a667bc49faaeeddf945c1739e8c0877b8e8589569e19135"
+        }
+      ]
+    },
+    "question/mcq-afc59f4904977cff5ceae519/key-note@1aa1e084ce5a039225e42ce114fdf6dbdfdf8af08d5fe266da566df9fb616871": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "א8 הנוטה למות אם נוכח כי",
+          "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+        },
+        {
+          "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "15.12.2005 י ד בכסלו התשס ו2039ספר",
+          "sha256": "7c39a5ad1e59e81888f230dbd5370fd2d621c2c51f65424ff0f090ab16eb4634"
+        }
+      ]
+    },
+    "question/mcq-d62deab51a05457e247608dd/key-note@6e670cdec4496b15e0aa251efb14b316b839f0cca5fe0640c042f443b4582193": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "א8 הנוטה למות אם נוכח כי",
+          "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+          "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+        }
+      ]
+    },
+    "question/mcq-e4d60dd4edbfc1b7a048a41c/key-note@6e670cdec4496b15e0aa251efb14b316b839f0cca5fe0640c042f443b4582193": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "א8 הנוטה למות אם נוכח כי",
+          "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+          "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7"
+        }
+      ]
+    },
+    "study/articles/row/d2f444b816ec721229bc@78a8c9f0421200bc36284592264fee3e84e2a93529e02d0d1c31ab60ec8be6a5": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Carbamazepine and gabapentin are the two",
+      "sha256": "e16eb52f0b26e7d97c9a0bcdeee06a08c7f88b8a15c3e63a00eed16983352931",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "An alternative to mood stabilizing anticonvulsants",
+          "sha256": "7ae7aba6f85c0d2aed88fbb7658e0b723c964a4e7739b310600a2659ead1b1b7"
+        },
+        {
+          "source": "articles/1_AGS-Beers-2023.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Non-selective peripheral alpha-1 blockers cause orthostatic",
+          "sha256": "9a2f96e6e09b9516a7101124d7d54a18d479818dedf00a958f92a21f9527d7fa"
+        }
+      ]
+    },
+    "study/articles/row/1e175c114baf4e345a52@efc470a30dd7aeeb0275d2e57922dd943a09ce0c6d8241ea32bfb1006cbcfc13": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Worsening cognition and QT interval prolongation",
+      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Discontinue CELEXA in patients who are",
+          "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
+        },
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "Evidence regarding the efficacy of mirtazapine",
+          "sha256": "be44c87024337b12c6564edd094d62d9ab754b121e8fc2f200b913b5af859915"
+        }
+      ]
+    },
+    "study/articles/row/0fbaad4d4eb0bf7a8630@2148d3e480ef2820803a4105e70d98a5178d97afaad37f3b0cd64db9a7a3b2ab": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Antipsychotics avoid for behavioral problems of",
+      "sha256": "f6f78c46d9713ae725ec9dfbc5d783d6ee9565f2781238b34d51e0f825187b31"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/current-practice@bd8f7718014b3c43b8f60f149445becdddd55b276d8b5f128d727acb226ca2b5": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "C 13.9 The on-treatment blood pres",
+          "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5"
+        }
+      ]
+    },
+    "study/articles/sentence/9cd7ae61a8f5ee810cbe@9cd7ae61a8f5ee810cbe7edd23bb6d1fc6538a9bb85cfe18bce87ae94fdc655d": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "ערך המוגלובין מסוכרר פחות מ 8.5",
+          "sha256": "37d98ea7020b62299fca66b953aec493c153c87a86fdd04e48764bdd66a02578"
+        }
+      ]
+    },
+    "study/59s/sentence/ffd2184c8dd8837ae9da@ffd2184c8dd8837ae9da1c502fa4ab8e9313f05095724bbc822ddb38078194c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "study/articles/sentence/445225bf8f305920851c@445225bf8f305920851c81d2409666de62bd8c56a51ea4db6d603af2c8447226": {
+      "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In patients with a recent low-trauma",
+      "sha256": "9ed2378cbd6dac00995bbc84791b7207fa594e2e90cb399b2417a1a6ea0bf476",
+      "also": [
+        {
+          "source": "guidelines/EMA-Aclasta-zoledronic-acid-EPAR-product-information.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Adequate calcium and vitamin D intake",
+          "sha256": "f877b75641a55afb9c20f41586dd0c89bf155f055b727e72eea16f86f3b51be5"
+        }
+      ]
+    },
+    "study/articles/sentence/bef9b18abb2423b8fbbb@bef9b18abb2423b8fbbb5c7ce820d1f9c2ee3bb4e4e9c76f8993376652ac6b72": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+          "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40"
+        }
+      ]
+    },
+    "study/articles/sentence/6317d7c0cb708f777bb5@6317d7c0cb708f777bb57e30a0abbe60a96bae2300f00499050e18863111baeb": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "study/59s/sentence/d80893fbeb815cdb29b5@d80893fbeb815cdb29b54f61a123e7a8aef9ea763191fe2d92fddc6f1953b20d": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Similarly a Korean nationwide study of",
+      "sha256": "d0ad9ff98c61d182edf617c93516462bdd1324bf10faa51b5c5b173560b85823"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/current-practice@12d92cfc256e8b6648d4a72995b5a8fbc407d18cf777bc3200d1e1d4883d7ec3": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/articles/sentence/11d8917497b99c5127b0@11d8917497b99c5127b06ce5d314ebc78198f67b53114c1fa64a7fd653bf4af7": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "א8 הנוטה למות אם נוכח כי",
+          "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+        },
+        {
+          "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "15.12.2005 י ד בכסלו התשס ו2039ספר",
+          "sha256": "7c39a5ad1e59e81888f230dbd5370fd2d621c2c51f65424ff0f090ab16eb4634"
+        }
+      ]
+    },
+    "study/articles/sentence/e3b21aa07dccd8d4b10e@e3b21aa07dccd8d4b10e13ad9dfa66200b5415b4f4f61e2f04ec81e656f9ea96": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/articles/sentence/2b53a862deae6b8dd19c@2b53a862deae6b8dd19c42b40ed7e781c10941c9d8329525c10ab398060222e1": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "154 This risk was greater in",
+      "sha256": "56a13eea3b6da32a44cc8dcb2a44e508313196b87e3137557c6b066443d89239"
+    },
+    "study/articles/sentence/742c935abf9871750f33@742c935abf9871750f33ca5ed78e112696fd8be312e8eb075bec185a57b5e54b": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "153 A study of 1 189",
+      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824",
+      "also": [
+        {
+          "source": "guidelines/ESC-EAS-2019-dyslipidaemias-guideline-Atherosclerosis.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Low risk A goal of 3.0",
+          "sha256": "518ceff1e0e9ba6e46c78f65ebbb1323e70d7df36155448283daaf9f9f995509"
+        }
+      ]
+    },
+    "study/articles/sentence/ed109774e830dfb59daf@ed109774e830dfb59daf47dda8c4a220f108eb753d4b936e64dbad36fc78ece7": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "These events were mostly asymptomatic 78",
+      "sha256": "c7e938ea0b199dd3f5442f23ffd35c3120d6403d7f6d87946c1a0d11cf383884"
+    },
+    "study/articles/sentence/6d8112d08911f98a4149@6d8112d08911f98a41495d5e0515dba691a787611b969ef17f1d0002e7135da7": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ב חולה בשלב סופי16 על אף",
+          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+          "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+        }
+      ]
+    },
+    "question/mcq-d62deab51a05457e247608dd/key-note@8e312ed70dbe9c86ca9424448137652942e78358037babd99e5108fdd98f9b92": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ב חולה בשלב סופי16 על אף",
+          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+          "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+        }
+      ]
+    },
+    "question/mcq-e4d60dd4edbfc1b7a048a41c/key-note@8e312ed70dbe9c86ca9424448137652942e78358037babd99e5108fdd98f9b92": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ב חולה בשלב סופי16 על אף",
+          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+        },
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+          "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+        }
+      ]
+    },
+    "study/articles/sentence/f3424bcddfdbb597caf4@f3424bcddfdbb597caf42b0657786572ba5bac8dce7600895b3f8b56efe202b7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Approaches to displaced femoral-neck fractures remain",
+      "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0",
+      "also": [
+        {
+          "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Femoral-neck fracture 60 yr of age",
+          "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+        }
+      ]
+    },
+    "study/articles/row/d2f444b816ec721229bc@76f8667ea661acec3f81ee84a76832a41adbb0f9114ca093527f4d48f663df07": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "A recent trial of low-dose lithium",
+      "sha256": "168c301c698258c5ae0284261e4438abbf75dd2552963538d8c558e67b6a6330"
+    },
+    "study/articles/row/0fbaad4d4eb0bf7a8630@d8acd7b24347212408f41cf855db5c33ed0a812dbf2b2568ea3ddb0a46e2d91b": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Best practices for pharmacotherapy with psychotropics",
+      "sha256": "a550fb4ca45054bcc9474b0d1207df14773454b7ac1c75edf86ae461e1b4fc51",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+          "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+          "firstSix": "In some circumstances such as agitation",
+          "sha256": "5b2f2fee1fc084ceffa25b14ae5915b1c47736b8225354eef7bd74009020d671"
+        }
+      ]
+    },
+    "study/articles/row/1e175c114baf4e345a52@d52881a9829aab0cb3ce2f3f107a7e61a7df94c5f6c31120132ee3cb1fce073f": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Worsening cognition and QT interval prolongation",
+      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Patients greater than 60 years of",
+          "sha256": "828a300f3dcada5b8c58a90936df7803775ba94e60e3d8ac2f2a3056d9ccf262"
+        }
+      ]
+    },
+    "study/articles/row/0fbaad4d4eb0bf7a8630@bc0d6ecdc442ddb0d927191bbf1224a77ca6347868c8d497eab59b0bd6d37df8": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Risperidone Brodaty et al 2003 olanzapine",
+      "sha256": "a5bdde8fd0027f7e161283125977748a16566fba60a3d5522b3f845daac28b0b",
+      "also": [
+        {
+          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Valproic acid merits particular mention because",
+          "sha256": "b888f2abd9cdae2d0971e7da6589f4a80c85eea2a1d8ec458fc636be43f0063f"
+        }
+      ]
+    },
+    "study/articles/sentence/1166fe09541f5a46d4c4@1166fe09541f5a46d4c40a2a910fffe698fdfe37ddc91b9a638998bad0b7f8b4": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Enhanced clinical vigilance for ARIA is",
+      "sha256": "7b492971c3709c49c67ba6015907f4a34d23d1df9fd6efa7416c63af58643737",
+      "also": [
+        {
+          "source": "guidelines/EMA-Kisunla-product-information-2026.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Enhanced clinical vigilance for ARIA is",
+          "sha256": "8ff76592e2e0d00bed2d134e8281439f04cad1033d916fc042d74956282218a9"
+        }
+      ]
+    },
+    "study/59s/sentence/0e0592163018aa2e3613@0e0592163018aa2e3613de083663a9056a7a87d85e043116cc7dd8abaf3ebf7e": {
+      "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+      "locator": "section: Abstract",
+      "firstSix": "In the intervention group trained non-physician",
+      "sha256": "1271ec98137e6dbbb5a6e9c980c50ec75f88524a21d3e456232ee268b0bea507",
+      "also": [
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "The primary outcome of all-cause dementia",
+          "sha256": "66d2c8e9d00d00fda733c325b8badd417769d7083cbe297fd775069727e8eadc"
+        },
+        {
+          "source": "guidelines/He-2025-NatMed-BP-reduction-dementia-CRHCP-article-page-abstract.html",
+          "locator": "section: Abstract",
+          "firstSix": "Here we tested the effectiveness of",
+          "sha256": "85c8a93acce40dbf7a667bc49faaeeddf945c1739e8c0877b8e8589569e19135"
+        }
+      ]
+    },
+    "study/articles/sentence/cffaf93f14edc84d2594@cffaf93f14edc84d259432e3756be9a3dc8b1bfc2115c1d834dca03b3b226996": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "GLP-1 RAs have demonstrated additional cardiovascular",
+      "sha256": "43b36208399726d05f774720a7468a223d4eaea16c0c83b51dfdc3f4e9e5d0e5"
+    },
+    "question/mcq-afc59f4904977cff5ceae519/key-note@dd9b4b6bfd1e938a77fb5909164bbe7fecc0f09984680f8d5f0be0c1dfafc218": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+          "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+        },
+        {
+          "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "להימנע לא להימנע ניתוחים גדולים כגון",
+          "sha256": "1aea4eb7e13f73eeff0c907867fad15eccc510f9025ed687de1ef0151f50376d"
+        }
+      ]
+    },
+    "study/articles/sentence/22011ba9c33cb6d35828@22011ba9c33cb6d35828d21ba267262528152a8ac0c23b32f00a28d1cc79104c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Frequency of Echocardiograms in Asymptomatic Patients",
+          "sha256": "00a0b3819b96d51cc48ca0cb09d9d3fdf37a25bb14f57adc94a16c93da337d2b"
+        }
+      ]
+    },
+    "question/mcq-cae00a287bb5d67f443b04bb/current-practice@2f7856cc53bb074346bb1f3dc734889a7cf77db3f3267c2268b15f03b01b2de6": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Similarly a Korean nationwide study of",
+      "sha256": "d0ad9ff98c61d182edf617c93516462bdd1324bf10faa51b5c5b173560b85823"
+    },
+    "study/articles/sentence/506c3f2dec3cf5430227@506c3f2dec3cf54302271a686424ad77e1fd8c2564d721300febf0b8aa5451bf": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "DPP-4 in hibitors are relatively weak",
+      "sha256": "9bbf11823cc201482954607bfeb4455bdd9c7f14089e9d5c9be6a6616f7625fa",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "In general these medications may be",
+          "sha256": "40519712b4f8066b19406b4b64d980d56684af81dfd6a68d7dbec8033d68572a"
+        }
+      ]
+    },
+    "question/mcq-cae00a287bb5d67f443b04bb/current-practice@8a42e68eba7ccc21953a11db94428a2682e9e09605e915f2280dacdd592fae64": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Similarly a Korean nationwide study of",
+      "sha256": "d0ad9ff98c61d182edf617c93516462bdd1324bf10faa51b5c5b173560b85823"
+    },
+    "question/mcq-5e41e7a32048963dcee0a671/current-practice@e6eaf737ce0dba07dcee1c4ea67a64d91488f4a2f69d2cf4e3037e94c25f80a0": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "question/mcq-cae00a287bb5d67f443b04bb/current-practice@00163d9a26467e71e5d2971218c46d1cdb6e8a9c34bbb4f6f1d54deda2420faf": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "Similarly a Korean nationwide study of",
+      "sha256": "d0ad9ff98c61d182edf617c93516462bdd1324bf10faa51b5c5b173560b85823"
+    },
+    "question/mcq-afc59f4904977cff5ceae519/key-note@1465366ceea3f52dc5327bdf5b8cb09e7e6c82f37d7bfe7802b2fafd13b0d641": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: CLINICAL COMPLICATIONS",
+      "firstSix": "Most proxies opted for hand feeding",
+      "sha256": "965a70db5583f5111f8829bc8e5a85b8b307a314aa6cdc6cda95ade168bc4eab",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+          "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+        }
+      ]
+    },
+    "question/mcq-d174954cc165e4a4bf4cb9e3/current-practice@c669a7b9b87d8533fd0e751f27d2e0580f0c3e0e3c359f05030d1fd2eb853850": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Detect and treat high LDL cholesterol",
+      "sha256": "7f1c79a82db898ac744cccaa523694cd77036ce891354f6914f40b3f2003f3dd"
+    },
+    "study/articles/row/d2f444b816ec721229bc@2eaee210cae65cfaeec2eeefb94b77628d27e87598bde065ea1e284fdd4efd8d": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Valproic acid has been used for",
+      "sha256": "d805b2f6e73d8b003dcb774bb71e1a474e94c373c9f7134c1315c62f76dbb32c"
+    },
+    "study/articles/row/01caa392540681873a02@01caa392540681873a02606f0ca0fafc66a40c3ffbef23a132e106c1c401f0e6": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Weight loss anorexia shortterm cognitive decline",
+          "sha256": "8f20c645383d41727832cdc2945467576478a408ca40ed41a5a681015bb69fe3"
+        },
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "The presence of a single end-stage",
+          "sha256": "520dea80d2a3212a3abc6ec83334cccd42762f24484db9af980e24dec141524e"
+        }
+      ]
+    },
+    "study/articles/sentence/328c4665259e68900261@328c4665259e6890026154f96ac3789fc47b73a36bbd4a16ad2997aff9e459e1": {
+      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In the safety analysis 101 of",
+      "sha256": "3afb446f73250ee1ad91874e6a817a95207179835e6d173d161ecd087f373665",
+      "also": [
+        {
+          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "The infusions were first administered within",
+          "sha256": "434518c63545c2add13704639a1730e490fa406f25924e5ce53665a62592ca37"
+        },
+        {
+          "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "The median follow-up was 1.9 years",
+          "sha256": "1f85791292ee7bc16ebba19d106361d31f2c227313c09dfab0bbcf87b593f26e"
+        }
+      ]
+    },
+    "study/59s/sentence/4f827ed486caafc130fc@4f827ed486caafc130fc479e7342fe3348bd502d3199de07a48f5e38a604895f": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid smoking uptake and support smoking",
+      "sha256": "fee5cfc93cd8d65aefafa51d0b0f92cfb9ad5202f5b5d932405440b5f20f9ef1"
     }
   },
   "corrections": {
@@ -527460,8 +527698,8 @@
       "change": "012e3a05dd06ef0c6f7ef0177655ed921b3da35fa9fe41cfde634f54658f4556"
     },
     "question/mcq-26ba0a6e4969ec4edfbd0987": {
-      "issue": "past-2612/s59/mcq-26ba0a6e4969ec4edfbd0987",
-      "change": "74413fca80b387f127f360741337e0a5772ca2758ee65525d1502e06d7364f28"
+      "issue": "past-2612/starticlesb/mcq-26ba0a6e4969ec4edfbd0987",
+      "change": "b12f4678fde867ec5b5889b8fd1615814d7c73e6dc7c6e393a8ebf0b9cfe740f"
     },
     "question/mcq-26e303047c1894da49ab7cca": {
       "issue": "parked-unchecked-16.12.2026",
@@ -533584,8 +533822,8 @@
       "change": "0dbe961a9b2e264783c2085ce6bcac90cefb4faef554436354b4d3d0b98c15e3"
     },
     "question/mcq-5e41e7a32048963dcee0a671": {
-      "issue": "past-2612/sarticles/mcq-5e41e7a32048963dcee0a671",
-      "change": "bdc6dfc5213a9ca61c56529b06a347a9030e3e37b192fa1bfa6afa0a9988766f"
+      "issue": "past-2612/starticlesb/mcq-5e41e7a32048963dcee0a671",
+      "change": "af1947eb6b8048592a80d39cafac50fd17bbd67f68ede6f2c5fdac31213507c7"
     },
     "question/mcq-5e435f15574910b998bfb83d": {
       "issue": "explanation-contrast",
@@ -542292,8 +542530,8 @@
       "change": "f4375bd3e2f8ea2512c3c7728896bb75002391e028b0c1cbd720cb0285128074"
     },
     "question/mcq-afc59f4904977cff5ceae519": {
-      "issue": "lost-facts-2612/mcq-afc59f4904977cff5ceae519",
-      "change": "b5ceb582504b7ef2116b2f0e75ad3f060be86c0536e7fab3beee5f49d6b7fe97"
+      "issue": "past-2612/starticlesb/mcq-afc59f4904977cff5ceae519",
+      "change": "888e44e2b0e2b516fb3552828f5d025084eccffed4e18d7123c0ef8f0311c56b"
     },
     "question/mcq-afc82d0e912ff00e3c80ab3e": {
       "issue": "official-explanation",
@@ -545084,8 +545322,8 @@
       "change": "c387ab964c7306b1ec450c63fed1e6013ae11d7d9f70283f6cd7ac415c44d03e"
     },
     "question/mcq-cae00a287bb5d67f443b04bb": {
-      "issue": "lost-facts-2612/mcq-cae00a287bb5d67f443b04bb",
-      "change": "90ae0fbdd96b74adf8ab4477ad4f125cd1ee383f6fbaf6a698e5623ca321dd1e"
+      "issue": "past-2612/starticlesb/mcq-cae00a287bb5d67f443b04bb",
+      "change": "183e531ef79096cb2ffadaccce54b247adf94fc5471e3e702bf18dcaad3c6888"
     },
     "question/mcq-cae3ffbcadf7f973dd220335": {
       "change": "0f7a9b024ee5397d4e84bfc516c427996e87ed1f8bf88de248a993df07e8f590",
@@ -545760,8 +545998,8 @@
       "change": "336ddb99359bf286dfa51a6a492aceab9eb4f18f4ac093229d9ea2f28516a6ab"
     },
     "question/mcq-d174954cc165e4a4bf4cb9e3": {
-      "issue": "past-2612/s59/mcq-d174954cc165e4a4bf4cb9e3",
-      "change": "74e916a041998ea6ab8ef68f80ada6748fe504004d064a1e2049295f13963db1"
+      "issue": "past-2612/starticlesb/mcq-d174954cc165e4a4bf4cb9e3",
+      "change": "5b67cf3f5d7e0aac7a8fcee323f79165820a609d09721b3a70bf94ea656e5b69"
     },
     "question/mcq-d17baf151a7630700e097dd7": {
       "issue": "lost-facts-2612/mcq-d17baf151a7630700e097dd7",
@@ -546212,8 +546450,8 @@
       "change": "1c61ed84d1550b22af842cba6a5c71b66c097c6c84f96414f55e739496b39a71"
     },
     "question/mcq-d62deab51a05457e247608dd": {
-      "issue": "past-2612/st59/mcq-d62deab51a05457e247608dd",
-      "change": "34faa3c1e3804547be83ec704f346b4902196e8fecb7d47b1d3024e82c71a78c"
+      "issue": "past-2612/starticlesb/mcq-d62deab51a05457e247608dd",
+      "change": "e3d45afa313be8ab5cb9064b27940c61d1d15109e0a7d0bfa7acdc6bff6a8da1"
     },
     "question/mcq-d633ec797eeffa4731d308c6": {
       "issue": "official-explanation",
@@ -547816,8 +548054,8 @@
       "change": "a1bf0ca7818958f4bfa39b206dd950773393217420a292d304830c5abb81fd32"
     },
     "question/mcq-e4d60dd4edbfc1b7a048a41c": {
-      "issue": "past-2612/st59/mcq-e4d60dd4edbfc1b7a048a41c",
-      "change": "e6a0ed3b6e3589198dcddd4af1f7d25702618114b58e74f0c41c560ad9600864"
+      "issue": "past-2612/starticlesb/mcq-e4d60dd4edbfc1b7a048a41c",
+      "change": "214b548a7ebc4e4477bc10940a274a8e7da6ce1527ec252ff36e3cdc01335037"
     },
     "question/mcq-e4e165206749fd01a6b6f019": {
       "issue": "parked-unchecked-16.12.2026",
@@ -557016,8 +557254,8 @@
       "change": "1a39000bb5ad0341aed3337c3f8785bd103342519b53728463a998141f827918"
     },
     "study/59s": {
-      "issue": "past-2612/st59/59s",
-      "change": "f0c8795793ec0d6a08de162e0c28508ce8e84100da814ca33bee79a877d2605c"
+      "issue": "past-2612/starticlesb/59s",
+      "change": "4166000fbd117058c2570ddd5b4e509187b461d00bc5e533549a8a74809bc5a1"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",
@@ -557472,8 +557710,8 @@
       "change": "10ca7a7bf286049c2eae2106cbbd75985acc69719b9f2bef4205ec53f139186e"
     },
     "study/articles": {
-      "issue": "law-2612/sarticle/articles",
-      "change": "2cbe6dd782d04effdd4b9bfd9c9ed4775f5154b494ba75cd2385885ddb8510c0"
+      "issue": "past-2612/starticlesb/articles",
+      "change": "c24f36088af3f3bbf23186362a14c5aa97b5e3c79f29654559dc5173e669f02c"
     },
     "study/law": {
       "issue": "law-2612/slaw/law",
