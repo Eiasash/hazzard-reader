@@ -10,7 +10,9 @@ Start with the cause of the disability. Cause dictates treatment: knee osteoarth
 
 Ask whether the decline came suddenly or slowly, and whether shortness of breath or pain on weight bearing stops him. Note how he functioned and where he lived before, which aids he uses and how much help he gets.
 
-Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money. Set the goals together with the patient and the family, around the tasks he values. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
+Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money.
+
+Set the goals together with the patient and the family, around the tasks he values. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
 
 ### What makes rehabilitation wait
 
@@ -118,7 +120,9 @@ Always inspect **individual FIM items** rather than relying solely on the total 
 
 Conversely, intact self-care, transfers, and cognition with walking and stairs at 1 suggest physical precautions. An example is non-weight-bearing after an acetabular fracture.
 
-The FIM is validated in adults over age 80. Its motor subscore predicts the length of stay, and the FIM score goes with the hours of care needed and predicts where the patient is discharged. It predicts how much help and supervision a patient needs better than the Sickness Impact Profile (SIP) and the Short Form-36 (SF-36).
+The FIM is validated in adults over age 80.
+
+Its motor subscore predicts the length of stay, and the FIM score goes with the hours of care needed and predicts where the patient is discharged. It predicts how much help and supervision a patient needs better than the Sickness Impact Profile (SIP) and the Short Form-36 (SF-36).
 
 Postdischarge self-report matches clinician ratings when cognition is intact. Caregiver proxies agree closely on motor and total scores, but less on cognition.
 
@@ -199,7 +203,9 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 
 Functional recovery is the return of tasks, often through learned compensating movements, and training should be task-specific: in a trial it gave a shorter stay than the Bobath approach. A hemiplegic gait costs 50% to 67% more energy than normal walking at the same speed.
 
-In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Treadmill training, with or without body-weight support, helps most those who can already walk.
+In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant.
+
+Treadmill training, with or without body-weight support, helps most those who can already walk.
 
 ### Swallowing, bladder and shoulder
 
@@ -258,11 +264,15 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 
 ## Localizing the stroke
 
-**Anterior cerebral artery (ACA)** infarcts account for less than 3% of all strokes (proximal occlusions may be compensated through the Circle of Willis) and involve the medial frontal and parietal cortex. The classic features are contralateral weakness and cortical sensory loss affecting the distal leg more than the arm, abulia (mutism or slowed mentation), urinary incontinence, a contralateral grasp reflex with paratonic rigidity, gait apraxia and, with left-sided lesions, transcortical motor aphasia.
+**Anterior cerebral artery (ACA)** infarcts account for less than 3% of all strokes (proximal occlusions may be compensated through the Circle of Willis) and involve the medial frontal and parietal cortex.
+
+The classic features are contralateral weakness and cortical sensory loss affecting the distal leg more than the arm, abulia (mutism or slowed mentation), urinary incontinence, a contralateral grasp reflex with paratonic rigidity, gait apraxia and, with left-sided lesions, transcortical motor aphasia.
 
 Interruption of the fibers that join the frontal lobes adds sympathetic apraxia of the left arm.
 
-**Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis. The cortical MCA branches supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
+**Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis.
+
+The cortical MCA branches supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
 
 Unlike ACA stroke, MCA occlusion affects the contralateral face and arm more than the leg, paired with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
 
@@ -348,7 +358,9 @@ After the repair the patient walks with an aid. How much weight the leg can take
 
 **Exam:** a question applied the same rule to the day after an uncomplicated hip replacement: mobilize as early as possible, with weight bearing as tolerated.
 
-The blood supply of the femoral head runs through the neck, so a femoral neck fracture often needs a hemiarthroplasty or a total arthroplasty. That opens the joint capsule and can lead to dislocation. An intertrochanteric fracture usually leaves the blood supply intact and is fixed with a nail and screw: the capsule stays whole, and no dislocation precautions are needed<span class="study-source-link"> (Ham's 8e, pp. 140–141)</span>.
+The blood supply of the femoral head runs through the neck, so a femoral neck fracture often needs a hemiarthroplasty or a total arthroplasty. That opens the joint capsule and can lead to dislocation.
+
+An intertrochanteric fracture usually leaves the blood supply intact and is fixed with a nail and screw: the capsule stays whole, and no dislocation precautions are needed<span class="study-source-link"> (Ham's 8e, pp. 140–141)</span>.
 
 ### Hip and knee replacement
 
@@ -452,7 +464,9 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 
 Nagi's disablement model, the first, dates from the 1960s. It runs in a line of four steps: active pathology, impairment, functional limitation and disability.
 
-In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model. A health condition (a disease, disorder, injury or aging) meets environmental factors, which are physical, social and attitudinal, and personal factors such as sex, fitness and coping.
+In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model.
+
+A health condition (a disease, disorder, injury or aging) meets environmental factors, which are physical, social and attitudinal, and personal factors such as sex, fitness and coping.
 
 The ICF names three domains of function: body functions and structures, activity, which is carrying out a task, and participation, which is using it in real life. Under the ICF model, **disability means decline at any level**.
 
