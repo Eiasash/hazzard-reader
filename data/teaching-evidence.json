@@ -467299,10 +467299,18 @@
       ]
     },
     "study/44s/row/ac92fc0b59b29d5be37b@3e50f324e5e59a12cdab55302b31250343e9984b3615b2af602301a672ad5b55": {
-      "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 3 Ascending Dosage Schedule of",
-      "sha256": "b5113f724c7ac1a14ed8d8baf86ec32382f56977658d72eb0cb4259f9f1434dd"
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "These agents should be taken approximately",
+      "sha256": "638aa3da2584555c89c441bed127287c2cf7688b18520bb65396f2eed2027d97",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 653",
+          "firstSix": "Sinemet 0.25 4 mg 0.125 2",
+          "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c"
+        }
+      ]
     },
     "study/44s/sentence/d0843cbfbc792061f336@d0843cbfbc792061f336953e4839b7e28ec17c7b934cf43f286d455ec89e48a8": {
       "source": "subspecialty/2020_paper.pdf",
