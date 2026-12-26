@@ -321571,54 +321571,6 @@
       "firstSix": "In patients with atrial fibrillation including",
       "sha256": "c05bb4c10695c9ab1cacb8dfaecca54bdcea0dace9fcb4364619189a60f557c8"
     },
-    "study/H286s/row/73454564dfe68d5530d1@e57986c87388721393ee51f3f0b08889465d9b8cf61c8c2aa4298847ca43b01d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2119",
-      "firstSix": "Compared with fibrinolysis primary PCI is",
-      "sha256": "68bffcbd2fcb616e1acdfee10851b0867a7a925a50fce52cbddc6c6a50144168"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@6ef217db2e7bd820e20cccb98c0db19d95fbece4a97185d4c44359ad13bb2cf6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2119",
-      "firstSix": "2119 STEMI patient who is a",
-      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@27986cb5d0bb02dd036547cd6a2beeca3a1f2e3cd541b54ca025e46e5efa8397": {
-      "source": "Harrison 22e",
-      "locator": "p. 2120",
-      "firstSix": "TNK is given as a single",
-      "sha256": "4168bb86ae516a0b0b0a1b743935c7808c917c63e694ae0614e940057ad50abb"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@626dd0cef962ecf03ac3b11bfd8feae9190a24c1f8c47e6cec6b306958464f6c": {
-      "source": "guidelines/ACC-AHA-2025-Rao-ACS-Circulation-Table14-full.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Fibrin-Specific Fibrinolytic Agents for STEMI Fibrinolytic",
-      "sha256": "684e2c61a23b02939b5abf51b52a4b5825270b3f6a83d511a63c5b8a1c8cb90b"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@a6abe798a8c87e03e301a5568cbbf63670e364bad6fc9493a8294a3c687a7e8d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2120",
-      "firstSix": "tPA and the other relatively fibrin-specific",
-      "sha256": "685c0e0c2a2dc0395eca422557c57a1ed849a37dd0d9813e6eefdfd8f88ed5d5"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@e62600487d52dd6ff142e77c38b1f80c8233ae8d7a54f8f2aa828e74f0abd25b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2120",
-      "firstSix": "Streptokinase is administered as 1.5 million",
-      "sha256": "7051e253431c02faaa5acac185b2842ec9d54f49b242fc6f8cb1ab7c8cc6822f"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@fa3c5a699ef18c1c84b6a35cb1d15e3f924ff0837277dccaead50c3c23c346ef": {
-      "source": "Harrison 22e",
-      "locator": "p. 2120",
-      "firstSix": "Because of the risk of an",
-      "sha256": "9324fb5058fba7194b1d900af9edca4460080a89b2ff27ec5398b8edb37fe220"
-    },
-    "study/H286s/row/73454564dfe68d5530d1@c3ba5b873e8d89f28df64fe9bfbb287ed3a28d719c6fba25241c4ebb9ef101a1": {
-      "source": "Harrison 22e",
-      "locator": "p. 2119",
-      "firstSix": "In the absence of ST segment",
-      "sha256": "c5abfb11529c3017ba0ed71b051add4ec88072219b210a81aad69704e59b1652"
-    },
     "study/H286s/sentence/25c31e603e228da5a086@25c31e603e228da5a086d8805917ac251f8f1a1c6f18c1eff04c434e79836c12": {
       "source": "Harrison 22e",
       "locator": "p. 2123",
@@ -322788,12 +322740,6 @@
       "locator": "p. 2336",
       "firstSix": "Hyperkalemia should respond to administration of",
       "sha256": "b29416ed50d8be6f7aee6c2cb06fd9b2af3ad4ba23becda2fcaaddf6cfe8fdd0"
-    },
-    "study/H317s/sentence/d8df2289fdc5a438f6b1@d8df2289fdc5a438f6b1194436c82dde59714c776c4b3deb72482dd43d9fb3e1": {
-      "source": "Harrison 22e",
-      "locator": "p. 2338",
-      "firstSix": "Patients with shockable rhythms at arrest",
-      "sha256": "d19c0e514853e9d78f3749c9d286bb027754074f2b6641d1c6aee81c89b85ed9"
     },
     "study/H317s/sentence/75adf0f31a366aada92c@75adf0f31a366aada92c52ac19bc9f1035e38ac22cadd792580169540e176019": {
       "source": "Harrison 22e",
@@ -324733,12 +324679,6 @@
       "firstSix": "We add either clopidogrel 600-mg load",
       "sha256": "84070ad6ccd2f62c433921bf0c1dc31e92218d117d264b00b246ac530021ca3b"
     },
-    "study/H438s/sentence/9ea782462448b057df4b@9ea782462448b057df4b192d07dc0962d2a401248c3a405aa597f3579b5ba14a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3440",
-      "firstSix": "If the CTA revealed significant intracranial",
-      "sha256": "8d013876f462f130160b8088e29732c2974bed3fe3d9b79fade1dafdb23ed3a8"
-    },
     "study/H438s/sentence/ed33992f6278985fe7c6@ed33992f6278985fe7c685337f0468b64b4425460c6fd70113f7c8d6b6beca2a": {
       "source": "Harrison 22e",
       "locator": "p. 3449",
@@ -324847,53 +324787,11 @@
       "firstSix": "Two trials testing factor Xa medications",
       "sha256": "ea3454640940378f89560203802557899831bc65c872ae2935ed7f379ef3cd8c"
     },
-    "study/H438s/row/9849f87b352fb64ebb45@ef4e889b2271c37572ffae0b15ac115f68ae9eda1761350af701e49c49f26717": {
-      "source": "Harrison 22e",
-      "locator": "p. 3446",
-      "firstSix": "asad TABLE 438-4 Risk Factors for",
-      "sha256": "f89683c4783b99af414f4856aea1590b7a5d7c1230a7e622ea5483934aee7731"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@bfc265efbd96c727e9ca4788ed14433df72bc3e187046833bf29a129ebf6a5a4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "In summary the natural history of",
-      "sha256": "71f88cb0e4b6fc97d511b93c0b62ff015b1721c720ededbf8e89cc410ee0c13d"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@c37c008ada19dc5d34d0b74a6a95ebd791817c0357e11a0144042b9e58196a90": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "In NASCET the average cumulative ipsilateral",
-      "sha256": "b75ab9a646128a547fba2b07fa7bc2ec1208c2c16e63bde7aa25cfdcef785864"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@f3ee69e0d862bbac437028d7946e058a1391a570bd544a0520bde1d09a8095a5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "A recent meta-analysis of the NASCET",
-      "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@1503e679308822911934cad4f6294a7647c7bd0500bb342c24c9889f0d1c4236": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "In summary a patient with recent",
-      "sha256": "bc4ff87c3e726642250434d9e25ffbdff3db04b05829df1b9916a5a7e2a2849b"
-    },
     "study/H438s/row/36715b3ab3707e7685bf@1503e679308822911934cad4f6294a7647c7bd0500bb342c24c9889f0d1c4236": {
       "source": "Harrison 22e",
       "locator": "p. 3451",
       "firstSix": "In summary a patient with recent",
       "sha256": "bc4ff87c3e726642250434d9e25ffbdff3db04b05829df1b9916a5a7e2a2849b"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@d695557640b47c00a2c76fb88b28b526911602f0aff2f5fa0d0d130d4a84cd43": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "In addition benefit is more pronounced",
-      "sha256": "4239118264f8ef82f3ab7bd2a9b458859244774aec7b34dcdd8269501c968ae5"
-    },
-    "study/H438s/row/9849f87b352fb64ebb45@021be04d6b77b2c819c99d478d00464a626a515951239b078b40aebf62b57341": {
-      "source": "Harrison 22e",
-      "locator": "p. 3452",
-      "firstSix": "In meta-analysis carotid endarterectomy CEA is",
-      "sha256": "9ff009e086e2958f7378200e2a159a279183c93a9a0f8af851868bce5780cf03"
     },
     "study/H438s/row/f145505bd61874095192@83be110976c59b1a2a66a0361ff1463f28c2a26afa396e2d587ab8187a880551": {
       "source": "Harrison 22e",
@@ -325003,12 +324901,6 @@
       "firstSix": "BYPASS SURGERY Extracranial-to-intracranial EC-IC bypass surgery",
       "sha256": "1dec7759ae8b0523eb1a742f9c44a49b952fc7c990bc14fbe4debf2f56617198"
     },
-    "study/H438s/sentence/4fc0da8b311a2c1d5315@4fc0da8b311a2c1d5315ca4861854cbd2fd704174fe427ecf4a493ee52dd1f26": {
-      "source": "Harrison 22e",
-      "locator": "p. 3451",
-      "firstSix": "A recent meta-analysis of the NASCET",
-      "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230"
-    },
     "study/H438s/sentence/c3088f9e96880b523bd6@c3088f9e96880b523bd62f77dc621b28e0349ce3a8216941a0c3d1a87e1910c9": {
       "source": "Harrison 22e",
       "locator": "p. 3451",
@@ -325116,30 +325008,6 @@
       "locator": "p. 3441",
       "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
       "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483"
-    },
-    "study/H438s/row/cae68bed74ff14bf8e8c@8d3a67bbe5f8764a70aa3286d4de56705f7905d3397cae7244a358dc0808c337": {
-      "source": "Harrison 22e",
-      "locator": "p. 3441",
-      "firstSix": "In 2015 the results of six",
-      "sha256": "27feb876d5fb405c309441912a4f080e54316b6c354433039adeb1cc13a5bc9c"
-    },
-    "study/H438s/row/cae68bed74ff14bf8e8c@2aad0bc5a6d03d9a3bc52f598b2d97e6cd7b15c83c01135366f12d7ebbf6549e": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "The percentage of patients who achieved",
-      "sha256": "8efab4de40536e660019e914dbb64138b7908c9c4ba7b80a6b105cb553bf4ead"
-    },
-    "study/H438s/row/cae68bed74ff14bf8e8c@9240961e56b35cc5d4db3e0055cd7cf2343fa33f04d16b25f21f72c895efb2f9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "Extending the time window beyond 6",
-      "sha256": "77b0d96f4c0e537f21675426946a8ebde75b6897e4e6d57836a869db9254db66"
-    },
-    "study/H438s/row/cae68bed74ff14bf8e8c@f56e3b04a3d179d8236b1a651cd61b7135b856fc2b72a244cbbe76abe7b6f59b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3442",
-      "firstSix": "Nonrandomized data of throm bectomy for",
-      "sha256": "c66caa688ac692b78870e2bd50cf5514a125a7d413cf3dcbfad03f840c58b16c"
     },
     "study/H438s/row/8872ee21f8b0b495786b@a9e924c3ef7b26db32f14bec8c20b07c8f10ac94772142f4190a6a2854e5b7bb": {
       "source": "Harrison 22e",
@@ -326730,6 +326598,168 @@
       "locator": "p. 597",
       "firstSix": "Prostaglandin carboprost can inhibit the process",
       "sha256": "bd7a1a818253027b1c7d40da07fc66db8678c5c8f5a49b825d1087a853c3b724"
+    },
+    "study/H317s/sentence/63f2a4f63340645a8be2@63f2a4f63340645a8be261b047ceb404af1ef7e8c3441a5d03fe41dd58160ded": {
+      "source": "Harrison 22e",
+      "locator": "p. 2339",
+      "firstSix": "TABLE 317-3 Implantable Cardioverter Defibrillator ICD",
+      "sha256": "2410fc37bf749adb4984239d33642d8e5ffd1c200b9f6c9951b1ba1edb8f712a"
+    },
+    "study/H317s/sentence/e03a631e3c8de6d04c06@e03a631e3c8de6d04c0653c087f53d9e37db1ddb3089ddb0e9463e9733c1bbdf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2341",
+      "firstSix": "Patients who do not have a",
+      "sha256": "ca5c0c5f121dda22fdaebebe746665dd796fe6c516769117185cf8b36d358168"
+    },
+    "study/H438s/sentence/ac694aebafcb559e0bde@ac694aebafcb559e0bdedad0f86616d48d1943cb6ec9c7bc9e48fa3040649714": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "Among 19 435 patients in IST",
+      "sha256": "9f279c8b031a334dbdaada0fb07545e067980e38a0109ce18fed8c30df5fa875"
+    },
+    "study/H438s/sentence/44a08032063289ce2cfc@44a08032063289ce2cfca182a03e4d75d293c2a4c3924997e0288e40db4408d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3443",
+      "firstSix": "with ischemic stroke received 160 mg/d",
+      "sha256": "99c234b823dea373a89c6ce026d73a0bcbdf8c6c6c587005fc97e0af5a27374b"
+    },
+    "study/H438s/sentence/2e7f79fa2ac6f276cc24@2e7f79fa2ac6f276cc24b6191b7cf3ab79b2bcd5a92442024f9fd75be33a5571": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "If the CTA revealed significant intracranial",
+      "sha256": "8d013876f462f130160b8088e29732c2974bed3fe3d9b79fade1dafdb23ed3a8"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@ef4e889b2271c37572ffae0b15ac115f68ae9eda1761350af701e49c49f26717": {
+      "source": "Harrison 22e",
+      "locator": "p. 3446",
+      "firstSix": "asad TABLE 438-4 Risk Factors for",
+      "sha256": "f89683c4783b99af414f4856aea1590b7a5d7c1230a7e622ea5483934aee7731"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@bfc265efbd96c727e9ca4788ed14433df72bc3e187046833bf29a129ebf6a5a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "In summary the natural history of",
+      "sha256": "71f88cb0e4b6fc97d511b93c0b62ff015b1721c720ededbf8e89cc410ee0c13d"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@c37c008ada19dc5d34d0b74a6a95ebd791817c0357e11a0144042b9e58196a90": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "In NASCET the average cumulative ipsilateral",
+      "sha256": "b75ab9a646128a547fba2b07fa7bc2ec1208c2c16e63bde7aa25cfdcef785864"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@f3ee69e0d862bbac437028d7946e058a1391a570bd544a0520bde1d09a8095a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "A recent meta-analysis of the NASCET",
+      "sha256": "70bb83bf3f83ad6013853a057c082ca18df03a318110e7c1517dd5afc8315230"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@1503e679308822911934cad4f6294a7647c7bd0500bb342c24c9889f0d1c4236": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "In summary a patient with recent",
+      "sha256": "bc4ff87c3e726642250434d9e25ffbdff3db04b05829df1b9916a5a7e2a2849b"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@d695557640b47c00a2c76fb88b28b526911602f0aff2f5fa0d0d130d4a84cd43": {
+      "source": "Harrison 22e",
+      "locator": "p. 3451",
+      "firstSix": "In addition benefit is more pronounced",
+      "sha256": "4239118264f8ef82f3ab7bd2a9b458859244774aec7b34dcdd8269501c968ae5"
+    },
+    "study/H438s/row/ac4782e34421d7cf6f79@27101fbfebfbb247966e525e641b4658499b068b5b61a5209dde810422ec2dfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 972",
+      "firstSix": "Of interest an interaction between age",
+      "sha256": "6b1b5b33f87378c127cdcd5ca8ca8789c50570cce716706d69b127f812cd6d32"
+    },
+    "study/H438s/sentence/972d57673d5a3c6ddba9@972d57673d5a3c6ddba9d61086d1645888995aaaf9f8d85a795fe7c4c45e62cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 972",
+      "firstSix": "When there is symptomatic severe stenosis",
+      "sha256": "6dc3501dc05688fd663365776d64763d0e2b7f335145fc22ba24afdaa5a4ab69"
+    },
+    "study/H438s/sentence/ff463629f733469807df@ff463629f733469807dfabcf580fa2f6d5c863421e06f168f3873fe8a166a9ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 972",
+      "firstSix": "The efficacy of carotid endarterectomy for",
+      "sha256": "ee76c1742f87caf29073e6c8d980de94439c0ba6c11c72ba34b2509e404d3d55"
+    },
+    "study/H438s/row/238ce1917f8854c5e169@8d3a67bbe5f8764a70aa3286d4de56705f7905d3397cae7244a358dc0808c337": {
+      "source": "Harrison 22e",
+      "locator": "p. 3441",
+      "firstSix": "In 2015 the results of six",
+      "sha256": "27feb876d5fb405c309441912a4f080e54316b6c354433039adeb1cc13a5bc9c"
+    },
+    "study/H438s/row/238ce1917f8854c5e169@2aad0bc5a6d03d9a3bc52f598b2d97e6cd7b15c83c01135366f12d7ebbf6549e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "The percentage of patients who achieved",
+      "sha256": "8efab4de40536e660019e914dbb64138b7908c9c4ba7b80a6b105cb553bf4ead"
+    },
+    "study/H438s/row/238ce1917f8854c5e169@c8390e38905e722305d525f6632fbde5d5c0d0b7185f4fb6829818527139e4d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3440",
+      "firstSix": "Water restriction and IV mannitol Code",
+      "sha256": "5abc61328376f5abf441b4bc7e06a81958cc060735c1686c2e238fa190360a23"
+    },
+    "study/H438s/row/238ce1917f8854c5e169@f56e3b04a3d179d8236b1a651cd61b7135b856fc2b72a244cbbe76abe7b6f59b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "Nonrandomized data of throm bectomy for",
+      "sha256": "c66caa688ac692b78870e2bd50cf5514a125a7d413cf3dcbfad03f840c58b16c"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@d4b79a2ce7c92140e2005386e0ba979474f4b169b3b5d09560c785065c5fd58e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "that is PCI capable with a",
+      "sha256": "ae2cf305b1ea043d843919ab3bef06c5d5ce63e0d8982d1e1a823c34aa938c64"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@6ef217db2e7bd820e20cccb98c0db19d95fbece4a97185d4c44359ad13bb2cf6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@27986cb5d0bb02dd036547cd6a2beeca3a1f2e3cd541b54ca025e46e5efa8397": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "TNK is given as a single",
+      "sha256": "4168bb86ae516a0b0b0a1b743935c7808c917c63e694ae0614e940057ad50abb"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@626dd0cef962ecf03ac3b11bfd8feae9190a24c1f8c47e6cec6b306958464f6c": {
+      "source": "guidelines/ACC-AHA-2025-Rao-ACS-Circulation-Table14-full.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Fibrin-Specific Fibrinolytic Agents for STEMI Fibrinolytic",
+      "sha256": "684e2c61a23b02939b5abf51b52a4b5825270b3f6a83d511a63c5b8a1c8cb90b"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@a6abe798a8c87e03e301a5568cbbf63670e364bad6fc9493a8294a3c687a7e8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "tPA and the other relatively fibrin-specific",
+      "sha256": "685c0e0c2a2dc0395eca422557c57a1ed849a37dd0d9813e6eefdfd8f88ed5d5"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@e62600487d52dd6ff142e77c38b1f80c8233ae8d7a54f8f2aa828e74f0abd25b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Streptokinase is administered as 1.5 million",
+      "sha256": "7051e253431c02faaa5acac185b2842ec9d54f49b242fc6f8cb1ab7c8cc6822f"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@fa3c5a699ef18c1c84b6a35cb1d15e3f924ff0837277dccaead50c3c23c346ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Because of the risk of an",
+      "sha256": "9324fb5058fba7194b1d900af9edca4460080a89b2ff27ec5398b8edb37fe220"
+    },
+    "study/H286s/row/2eca2adeb5f1193b6f6e@c3ba5b873e8d89f28df64fe9bfbb287ed3a28d719c6fba25241c4ebb9ef101a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In the absence of ST segment",
+      "sha256": "c5abfb11529c3017ba0ed71b051add4ec88072219b210a81aad69704e59b1652"
+    },
+    "study/H121s/sentence/0b6a4de5957b50985554@0b6a4de5957b50985554df710019df16be62e7f7ad6cea5482768098b090125a": {
+      "source": "Harrison 22e",
+      "locator": "p. 934",
+      "firstSix": "In critically ill patients these tests",
+      "sha256": "c7c3174fa9ed48f69eea46538688483b5a30eae2bde8511895c52c3233560d5c"
     },
     "study/54s/sentence/4621e9bd705cd92801bf@4621e9bd705cd92801bf3f095565a56edad65d42eb5e69e80498ea3336d9252a": {
       "source": "Hazzard 8e",
@@ -409798,8 +409828,8 @@
       "change": "13081ba9bfc0092b1c5c0dacb68c9d5330f81d9d089fda3874181c207be2c08a"
     },
     "study/H286s": {
-      "issue": "prose-2512/s23/H286s",
-      "change": "ef579938c7c13bc5bfd80731fe1d9b4d9a267e8c7d39c09d117170a80ddddfef"
+      "issue": "prose-2512/s31/H286s",
+      "change": "ce13328235f89f4736579ea48cd71851c482d5f7f0b051b58fed80567e32d8b2"
     },
     "study/H295s": {
       "issue": "prose-2512/s23/H295s",
@@ -409830,8 +409860,8 @@
       "change": "ce00390870d0699dcc0cdfef0e8c0504ebb67018397ceea62002780c0ae8ef72"
     },
     "study/H317s": {
-      "issue": "prose-2512/s23/H317s",
-      "change": "1d98e3bf4e05ed2cb2ee96948143b9e1405c3704ef53335666b500838ddcabc8"
+      "issue": "prose-2512/s31/H317s",
+      "change": "cfa434aa4430bd3bb869cd9b80c0c3988f07c7bc616d0639de290d701f63ebb1"
     },
     "study/H319s": {
       "change": "8552d36ab8ad0bafd42264d484970afbe39591b2583663f0e4484c26a9c0229d",
@@ -409910,8 +409940,8 @@
       "change": "d48cfc6d23a657680e98ef82d86d85dcd787828364a3ff8fb3680dc2b6b29d25"
     },
     "study/H438s": {
-      "issue": "prose-2512/s23/H438s",
-      "change": "9ba64de18288c6a224bb668d4d56b072d78739f343b5ae5667b69577cd7a4725"
+      "issue": "prose-2512/s31/H438s",
+      "change": "7f8d5a67ee4708aa71cd18d5e180014270b119a08dccb0ec76b72f60a01797b9"
     },
     "study/H439s": {
       "issue": "prose-2512/s23/H439s",
