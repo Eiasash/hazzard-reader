@@ -342,9 +342,9 @@
           {
             "title": "",
             "items": [
-              "Rectangularization means sanitation and chronic-disease care let most people reach old age, with Japan and Europe leading global population aging.",
-              "Compression of morbidity squeezes illness near death, though this is debated overall. Most centenarians have no disability until their 90s. Supercentenarians, 105 and older, have much less of it.",
-              "The older a person already is, the later the expected age at death. Women have a lower mortality at every age. Tell apart the effects of age, of the period and of the birth cohort."
+              "Compression of morbidity squeezes illness near death. People who reach 105 have much less disability than those who die younger.",
+              "The older a person already is, the later the expected age at death. Tell apart effects of age, period and birth cohort.",
+              "Rectangularization means sanitation and chronic-disease care let most people reach old age, with Japan and Europe leading global population aging."
             ]
           }
         ],
@@ -358,9 +358,9 @@
           {
             "title": "",
             "items": [
-              "Comorbidity centers on an index disease (like gout complicating hypertension diuretics); multimorbidity means multiple chronic conditions co-occurring without an index disease.",
-              "Multimorbidity rises sharply after age 65 and drives polypharmacy; deprescribing is planned, supervised dose reduction or stopping when harms exceed benefits.",
-              "Chronic diseases and pneumonia lead mortality, and fatal accidents shift from vehicles in midlife to falls in the oldest old."
+              "Comorbidity centers on an index disease. Multimorbidity means multiple chronic conditions without one.",
+              "Multimorbidity rises sharply after age 65 and drives polypharmacy.",
+              "Fatal accidents shift from vehicles in midlife to falls in the oldest old."
             ]
           }
         ],
@@ -374,9 +374,9 @@
           {
             "title": "",
             "items": [
-              "Disablement links pathology, impairment, functional limitation, and disability, yet recovery is common; the World Health Organization model separates capacity from real-world performance.",
-              "Activities of daily living measure self-care, instrumental activities measure community independence, and a functional limitation often comes first.",
-              "Women have more disability mainly because women living with a disability die less than men do, not because many more become disabled. Disability in the last year of life follows five trajectories. Structured exercise shows that disability is partly preventable."
+              "Disablement links pathology, impairment, functional limitation and disability, yet recovery is common.",
+              "Women have more disability mainly because disabled women die less than disabled men, not because many more become disabled.",
+              "Disability in the last year of life follows five trajectories. Structured exercise shows that it is partly preventable."
             ]
           }
         ],
@@ -390,9 +390,9 @@
           {
             "title": "",
             "items": [
-              "Brief screens may hit a ceiling in highly educated older adults. The prevalence of mild cognitive impairment rises from 6.7% at ages 60 to 64 to 25% at 80 to 84. European dementia incidence reaches 70 per 1,000 person-years at 90 and older.",
-              "Interleukin-6 robustly predicts weakness, slow walking and death. In a trial, fish oil and losartan changed neither interleukin-6 nor walking speed. Studies of telomeres in blood white cells are inconsistent.",
-              "Epigenetic methylation clocks, growth differentiation factor 15, gait speed, and brain atrophy on imaging track aging; body-composition aging biomarkers remain controversial."
+              "Brief screens may hit a ceiling in highly educated older adults. Mild cognitive impairment rises from 6.7% at ages 60 to 64 to 25% at 80 to 84.",
+              "Interleukin-6 robustly predicts weakness, slow walking and death.",
+              "Epigenetic methylation clocks, growth differentiation factor 15, gait speed, and brain atrophy on imaging track aging."
             ]
           }
         ],
@@ -406,9 +406,9 @@
           {
             "title": "",
             "items": [
-              "Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate.",
-              "Household wealth may better reflect retirement resources; lower socioeconomic status and ageism associate with decline, while positive aging beliefs associate with better cognition.",
-              "Supportive neighborhoods buffer shrinking networks; subjective loneliness differs from network size, and emotional support links to lower stroke and dementia independent of headcount."
+              "Household wealth may better reflect the resources of retirement than income.",
+              "Emotional support goes with less stroke and dementia, whatever the number of contacts.",
+              "Positive beliefs about aging go with better cognition."
             ]
           }
         ],
@@ -416,14 +416,15 @@
       },
       {
         "title": "Israel elder demographics",
-        "mnemonic": "Israel's 65-plus: Almost all at home, women twice as alone.",
+        "mnemonic": "Fewer on income supplement, more past eighty, nearly a third known to social services.",
         "source": "Israel CBS 2026 and Brookdale yearbooks 2024–2025",
         "groups": [
           {
             "title": "",
             "items": [
-              "At end-2025, about 1,316,700 Israelis were aged 65 or older (13.3 percent of residents), and roughly 46 percent of them were 75 or older.",
-              "In 2025, about 24 percent lived alone (about 32 percent of women versus 14 percent of men), and about 4 percent lived in institutions."
+              "The share of older people receiving income supplement is falling. Asked in 2021. Again in 2024.",
+              "People 80 and older were 26% of those 65 and older, with 34% expected later. Asked in 2020.",
+              "About 30% of older people are registered with municipal social services. Asked in 2020."
             ]
           }
         ],
@@ -464,9 +465,9 @@
           {
             "title": "",
             "items": [
-              "Half healthy: of the 20 to 23 years left at 65, only about 11 are healthy, and women have fewer healthy years than men despite living longer (11.0 vs 11.7, 2025).",
-              "Walking or stair difficulty roughly doubles from ages 65–74 to 75+; long-term care benefit recipients more than doubled after the 2018 reform, to about 392,000 at end-2025.",
-              "Heavy on wards: about 13% of the population but almost 40% of general admissions, most often to internal medicine; trap: in Israel cancer, not heart disease, leads causes of death at 65+."
+              "A woman of 65 can expect to reach about 87. Emergency visits at 85 and older run about 2.5 times higher than at 65 to 74. Asked in 2026.",
+              "More than a third of hospital admissions are of people 65 and older. Asked in 2024.",
+              "Older people are a larger share of those killed or severely injured on the road than of the population. Asked in 2021."
             ]
           }
         ],
@@ -885,8 +886,8 @@
             "title": "",
             "items": [
               "In the classic flu problem, 72% chose the certain result when it was put as a gain, and 78% chose to gamble when it was put as a loss.",
-              "At age 75, an average person has 3.5 chronic diseases. A symptom often has several causes, so relief may be worth more than the search for a single diagnosis.",
-              "False positives of cancer screening often rise with age, and the harms of treatment change. Up to 70% of older adults lose the capacity to decide before they die."
+              "At age 75 a person averages 3.5 chronic diseases. Relief may be worth more than the search for a single diagnosis.",
+              "Cancer screening gives more false positives with age. Up to 70% of older adults lose the capacity to decide before they die."
             ]
           }
         ],
@@ -902,9 +903,9 @@
           {
             "title": "",
             "items": [
-              "The chief complaint matters less. Give more weight to the social history, the wishes and the surrogate, cognition, and the two questions for depression: sadness or loss of interest in the past month.",
-              "Watch function yourself. On hospital day 5, seeing the patient sit or stand may tell more than the heart sounds. Also check postural blood pressure, cognition, ears, vision and feet.",
-              "With age and other diseases, most tests are worth less. Ask how accurate and feasible the test is, whether its risk is acceptable, and whether the result serves what the patient wants: a diagnosis, a treatment or the prognosis."
+              "Give more weight to social history, wishes, the surrogate, cognition and the two depression questions than to the chief complaint.",
+              "Watch function yourself. On hospital day 5, seeing the patient sit or stand may tell more than the heart sounds.",
+              "With age, most tests are worth less. Ask how accurate, feasible and safe the test is, and whether the result serves the patient's goal."
             ]
           }
         ],
@@ -920,9 +921,9 @@
           {
             "title": "",
             "items": [
-              "After a transient ischemic attack with a stenosis above 70% on Doppler, stop testing if the patient declines carotid endarterectomy. In advanced dementia with poor function, the benefit of the operation is questionable.",
-              "For 70% to 99% stenosis, compared with intra-arterial angiography: contrast magnetic resonance angiography has 95% sensitivity and 93% specificity. Computed tomographic angiography has 95% specificity but 77% sensitivity.",
-              "Doppler and noncontrast magnetic resonance angiography have the lowest specificity (84%); magnetic resonance angiography alone may lead to inappropriate surgery in up to 1 in 7, so Hazzard expects intra-arterial angiography. Current practice confirms noninvasively and keeps digital subtraction angiography for discordant results."
+              "If the patient declines carotid surgery, stop testing. In advanced dementia with poor function, the benefit of surgery is questionable.",
+              "Magnetic resonance angiography without contrast may lead to inappropriate surgery in up to 1 in 7.",
+              "Current practice confirms noninvasively and keeps digital subtraction angiography for discordant results."
             ]
           }
         ],
@@ -938,9 +939,9 @@
           {
             "title": "",
             "items": [
-              "Ask early what matters most, because older adults rarely say it by themselves. The aims compete: a long life, comfort, clear thinking and physical function.",
-              "Do not decide alone, and do not leave the patient alone with a list of choices. In a shared decision, the clinician knows medicine and the patient knows the patient's life.",
-              "Meet in a quiet, well-lit place without hurry, over several visits if needed. The prognosis often helps a patient to change a goal that cannot be reached."
+              "Ask early what matters most, because older adults rarely say it by themselves.",
+              "In a shared decision, the clinician knows medicine and the patient knows the patient's life.",
+              "The prognosis often helps a patient to change a goal that cannot be reached."
             ]
           }
         ],
@@ -956,9 +957,9 @@
           {
             "title": "",
             "items": [
-              "Talk about advance care planning again and again, often for 5 minutes or less at each step. Check readiness, name a surrogate, explore values, and write the plan where others can find it.",
-              "Clinicians can use the Serious Illness Conversation Guide or VitalTalk. Families can prepare with the Prepare for Your Care videos, Go Wish cards or the Stanford Letter Project.",
-              "In people of many ethnic groups, six things stand in the way of good care at the end of life: money, the behavior of doctors, poor communication, beliefs of the family, the health system and culture. Never assume, and ask without judging."
+              "Talk about advance care planning again and again. Check readiness, name a surrogate, explore values, and write the plan where others can find it.",
+              "Clinicians can use the Serious Illness Conversation Guide. Families can prepare with Go Wish cards or the Prepare for Your Care videos.",
+              "Money, doctors' behavior, poor communication, family beliefs, the health system and culture can block good care. Never assume."
             ]
           }
         ],
@@ -973,9 +974,9 @@
           {
             "title": "",
             "items": [
-              "Directives and proxies switch on only when the patient is both dying and incapacitated; a capable patient's present wish beats any earlier form.",
-              "Food and fluids are protected accompanying care in a dying patient (§16); in the final stage only fluids stay, unless the responsible physician finds they cause suffering or harm (§17).",
-              "A running continuous treatment is never stopped if stopping could cause death; the next cyclic session (such as intermittent dialysis) may be withheld (§21)."
+              "Any physician named as the responsible physician may remove the presumption of competence. Asked in 2020. Again in 2021.",
+              "The next dialysis session may be withheld. Teach the patient to treat the symptoms that will come. Asked in 2020.",
+              "A capable dying patient may refuse chemotherapy, regular drugs and food. Asked in 2026."
             ]
           }
         ],
@@ -1056,9 +1057,9 @@
           {
             "title": "",
             "items": [
-              "Age-18 enduring powers cover nonterminal care only: general needs a trained lawyer; medical accepts any lawyer, physician, registered nurse, social worker, or psychologist.",
-              "Activate when understanding fails, without overriding current objection in substantive personal/medical care (narrow psychiatric exception if signed before a psychiatrist); urgent hospital care charts proxy commitment, adding formal confirmation or delay explanation after 5 days.",
-              "For urgent (non-psychiatric) care with no active proxy or medical guardian after accommodations, specialist, social worker, and director (or health maintenance organization [HMO] district physician) approve a temporary decision maker for up to 6 months, rechecking capacity before each treatment."
+              "The medical attorney decides only when the patient cannot understand the matter, as in delirium before a procedure. Asked in 2020. Again in 2021.",
+              "In urgent care the consent of the attorney is accepted before the formal approval. Asked in 2024.",
+              "A medical power of attorney may be signed before a social worker. Asked in 2020."
             ]
           }
         ],
@@ -3067,8 +3068,8 @@
             "title": "",
             "items": [
               "Unpaid caregivers, mostly female relatives, provide most home care.",
-              "Some models go on over time: home-based primary care, shared care, combined medical and social care, and palliative care. Hospice is for the last 6 months of life.",
-              "Other models are short: preventive visits, a geriatric assessment, community paramedicine, Hospital at Home (from the emergency department or the ward) and rehabilitation at home."
+              "Ongoing models are home-based primary care, shared care, combined medical and social care, and palliative care.",
+              "Short ones are preventive visits, geriatric assessment, community paramedicine, Hospital at Home and home rehabilitation."
             ]
           }
         ],
@@ -3084,9 +3085,9 @@
           {
             "title": "",
             "items": [
-              "Adult day care is open 1–7 days a week, and medical day care adds drugs and monitoring. A continuing care retirement community goes in steps from independent living to nursing care.",
-              "Two questions sort the models: is the care medical or not, and is it ongoing or short? Needs, wishes and what is available locally decide which model fits.",
-              "Preventive visits usually go to robust adults, and home-based primary care to frailer ones. Paid care is more common with disability, without a spouse and in advanced dementia."
+              "Medical adult day care adds drugs and monitoring. A retirement community goes in steps from independent living to nursing care.",
+              "Ask two things: is the care medical, and is it ongoing or short? Needs, wishes and local supply decide.",
+              "Preventive visits usually go to robust adults, home-based primary care to frailer ones."
             ]
           }
         ],
@@ -3102,9 +3103,9 @@
           {
             "title": "",
             "items": [
-              "Unpaid care costs the caregiver wages, productivity, health and later social insurance. Skilled care at home can also keep function or prevent decline.",
-              "In consumer-directed care, some patients choose, train and pay their caregivers, who may be relatives. They feel more in control and have fewer unmet needs, but they carry the duties of an employer.",
-              "Who leads depends on the model. Physicians or advanced providers lead Hospital at Home, therapists lead rehabilitation at home, and nurses or health visitors lead transitional and preventive care."
+              "Unpaid care costs the caregiver wages, productivity, health and later social insurance.",
+              "In consumer-directed care, some patients choose, train and pay their caregivers. They feel more in control but carry an employer's duties.",
+              "Physicians or advanced providers lead Hospital at Home, therapists lead home rehabilitation, and nurses lead transitional and preventive care."
             ]
           }
         ],
@@ -3120,9 +3121,9 @@
           {
             "title": "",
             "items": [
-              "Home-based primary care with team meetings and support after hours lowers admissions. Integrated care delays the nursing home. Palliative care raises deaths at home and does not change grief.",
-              "Hospital at Home shows lower mortality, complications, and costs in earlier reviews (2024 Cochrane update neutral on 6-month mortality); transitional care cuts mortality, emergency visits, and 30-day readmissions; early evidence shows community paramedicine cuts emergency and hospital use.",
-              "Multidimensional preventive visits with clinical exams slow decline, cutting mortality under age 77 (not over 80); functional and dementia programs delay or cut placement."
+              "Home-based primary care with team meetings and after-hours support lowers admissions. Home palliative care raises deaths at home.",
+              "Hospital at Home lowered mortality in earlier reviews. A newer review found no difference at 6 months.",
+              "Preventive visits with clinical exams slow decline. Functional and dementia programs delay or cut placement."
             ]
           }
         ],
@@ -3138,9 +3139,9 @@
           {
             "title": "",
             "items": [
-              "Broadly available paid care risks a woodwork effect: it replaces unpaid care, at least in theory. Spending on long-term support goes with fewer placements in people without much impairment in bed mobility, toileting, transferring or eating.",
-              "In studies, consultation at a distance lowered deaths in intensive care, the time of patients in the emergency department, and deaths from a heart attack before the hospital. Portable tests and remote monitoring are possible, but there are few trials.",
-              "The models differ so much, and so do the systems that pay, that results are hard to generalize. Value-based care tries to pay for outcomes and patient goals instead of volume."
+              "Easily available paid care may replace unpaid care, at least in theory. This is the woodwork effect.",
+              "Models and payment systems differ so much that results are hard to generalize.",
+              "Value-based care tries to pay for outcomes and patient goals instead of volume."
             ]
           }
         ],
@@ -3155,9 +3156,9 @@
           {
             "title": "",
             "items": [
-              "Frail walks continent with partial help; Mentally Frail walks needing 24-hour supervision; Nursing is bedbound, wheelchair-bound, incontinent, or walks only with difficulty from disease, judged after acute delirium resolves.",
-              "Bedbound, incontinent dementia belongs in Nursing, whereas psychiatric disability with basic daily independence uses the Mental Health Rehabilitation Basket rather than nursing wards.",
-              "Complex Nursing needs permanent Nursing or Mentally Frail plus a qualifying high-burden condition (e.g., stage 3–4 pressure injury, dialysis, or weaned tracheostomy), excluding rehabilitation potential, weaning, or chronic ventilation."
+              "A walking, oriented patient who needs partial help is frail, even with leg ulcers or dialysis. Asked in 2025. Again in 2026.",
+              "Schizophrenia since youth with a need for guidance means mentally disabled, not cognitively frail. Asked in 2024.",
+              "A stable weaned tracheostomy still counts for complex nursing, even without suction. Asked in 2024."
             ]
           }
         ],
@@ -3213,9 +3214,9 @@
           {
             "title": "",
             "items": [
-              "Hospital geriatricians classify Nursing and Complex Nursing, District Geriatricians approve Ministry of Health Codes, and pulmonology or respiratory intensive care clears chronic ventilation.",
-              "Health funds pay rehabilitation and chronic ventilation without copayment, Complex Nursing with copayment, and nursing-resident medications, specialists, hearing aids, and bilevel positive airway pressure.",
-              "A Ministry of Health Code (subsidized nursing placement) is income-tested: patient and spouse pay at least 37% of the single old-age pension, adult children only if that falls short; by end-2025, about 392,000 received National Insurance long-term care benefits."
+              "The hospital geriatrician recommends nursing status, and only the district geriatrician approves the code. Asked in 2020. Again in 2021. Again in 2023.",
+              "The health fund, not the ward, pays for drugs, urine bags, specialist visits and hearing aids. Asked in 2022. Again in 2023.",
+              "The status of chronic ventilation is beyond the authority of a geriatrician. Asked in 2022."
             ]
           }
         ],
@@ -3697,9 +3698,9 @@
           {
             "title": "",
             "items": [
-              "Check who could take part, the exact words of the question and the time it covers. Only then use a figure from a survey for your patient.",
-              "Check whether the denominator is the whole sample or a nested subset, such as only symptomatic or treated patients.",
-              "Surveys show worries that patients do not tell and that are not in the chart. They help you to choose your questions, and they do not replace a diagnosis."
+              "Check who was asked, the exact words and the time period before using a survey figure for your patient.",
+              "Check whether the figure counts everyone or only a subgroup, such as treated patients.",
+              "Surveys show worries that patients do not voice. They guide your questions but do not replace a diagnosis."
             ]
           }
         ],
@@ -3714,9 +3715,9 @@
           {
             "title": "",
             "items": [
-              "Many adults aged fifty to sixty-four worry about dementia. They try brain games or supplements, and never ask a physician about prevention.",
-              "No major studies support memory supplements; evidence backs five habits: physical activity, diabetes control, smoking cessation, hypertension control, and hearing care.",
-              "Ask what started the worry, and check the supplements for interactions and cost. Tell a fear of the future apart from a complaint about memory today."
+              "Many adults aged 50 to 64 worry about dementia. They try brain games or supplements but never ask a physician.",
+              "No major studies support memory supplements. Check them for interactions and cost.",
+              "Ask what started the worry. Tell fear of the future apart from a memory complaint today."
             ]
           }
         ],
@@ -3731,9 +3732,9 @@
           {
             "title": "",
             "items": [
-              "When a patient sees two or more doctors or uses several pharmacies, the clinicians may not know the whole regimen. Patients often do not say that the drugs cost too much.",
-              "A comprehensive medication review (CMR) is a visit in person, by phone or by video, often with a pharmacist, for the patient or the caregiver.",
-              "Ask what each drug is for, and how the patient really takes every prescription, over-the-counter drug and supplement. Ask also about side effects, interactions and costs."
+              "With two or more doctors or several pharmacies, clinicians may not know the whole regimen.",
+              "Ask what each drug is for and how the patient really takes it, including supplements. Ask about side effects and costs.",
+              "A comprehensive medication review is a visit in person, by phone or video, often with a pharmacist."
             ]
           }
         ],
@@ -3748,9 +3749,9 @@
           {
             "title": "",
             "items": [
-              "Leftover antibiotics taken without medical supervision can add to resistance. Think carefully about how many pills you prescribe. Tell patients to finish the course. Encourage them to take leftovers back for disposal.",
-              "Opioids should not be the first-line treatment for most pain. Talk about more than the dose: side effects, tapering, addiction, overdose and what to do with leftover pills.",
-              "Many older adults want to discuss medical marijuana with their provider. Its health effects and safety still need rigorous study. Screen neutrally, and do not assume that it works."
+              "Leftover antibiotics add to resistance. Prescribe only what is needed and ask patients to return leftovers.",
+              "Opioids are not first line for most pain. Discuss side effects, tapering, addiction, overdose and leftover pills.",
+              "Many older adults want to discuss medical cannabis. Ask without judging, and do not assume that it works."
             ]
           }
         ],
@@ -3765,9 +3766,9 @@
           {
             "title": "",
             "items": [
-              "Most older adults value intimacy, yet few talk about it with a clinician, and those who do usually bring it up themselves. Offer a private, neutral talk about sexual health at any age.",
-              "Urinary leakage is common in older women, yet most say nothing. They think that it is minor, part of aging, or cannot be treated.",
-              "Ask every older woman about incontinence, because even a mild leak can lower the quality of life and keep her from exercise."
+              "Offer a private, neutral talk about sexual health at any age. Few have discussed it with a clinician.",
+              "Many women think urine leakage is minor, part of aging or untreatable, and say nothing.",
+              "Ask every older woman about incontinence. Even a mild leak can keep her from exercise."
             ]
           }
         ],
@@ -3782,9 +3783,9 @@
           {
             "title": "",
             "items": [
-              "Cost, fear and drugs that dry the mouth can worsen oral health, and then chewing and nutrition may suffer. Ask about the teeth and about dental care that the patient can afford.",
-              "Ask about missing teeth, trouble with chewing and dental pain, because many older adults have no dentures or implants in their place.",
-              "Few older adults believe that more care is always better, and many notice care they do not need. Explain when a test of low value adds harm without benefit."
+              "Cost, fear and drugs that dry the mouth can harm oral health, chewing and nutrition.",
+              "Ask about missing teeth, trouble chewing and dental pain.",
+              "Explain when a low-value test adds harm without benefit."
             ]
           }
         ],
@@ -3799,9 +3800,9 @@
           {
             "title": "",
             "items": [
-              "Virtual visits are convenient. But older adults worry that there is no physical examination, that the quality is lower, that the connection is weak and that the technology is hard.",
-              "Many older adults have no patient portal. This is more common in men, and in people with less education or a lower income.",
-              "Adults aged 65 to 80 name technology barriers and discomfort as reasons for not setting up a portal. Remove those barriers, and keep the telephone open."
+              "Older adults worry that video visits lack an examination, have lower quality and are technically hard.",
+              "Many lack a patient portal, more often men and people with less education or income.",
+              "Help with technology barriers, and keep the telephone open."
             ]
           }
         ],
@@ -3816,9 +3817,9 @@
           {
             "title": "",
             "items": [
-              "Most older adults would rather call their clinic before they go to the emergency department (ED). Yet some go there because they cannot get an appointment in time.",
-              "Because of the cost, some patients skip care that they need. Talk openly about costs when you recommend a service.",
-              "More patients talk about their wishes for care than complete a legal document such as an advance directive. Ask directly, explain how it is done, and review it regularly."
+              "Most would rather call their clinic before going to the emergency department. Some go because no appointment is free in time.",
+              "Some skip needed care because of cost. Talk openly about cost when you recommend a service.",
+              "More patients discuss care wishes than sign an advance directive. Ask, explain how, and review it."
             ]
           }
         ],
@@ -3833,9 +3834,9 @@
           {
             "title": "",
             "items": [
-              "Everyday ageism comes as messages, as assumptions of other people, and as beliefs about oneself. It goes with chronic illness and depression, so speak well of aging.",
-              "Ask whether money is short for food, because this goes with poorer physical and mental health. Refer the patient to community meals or meals brought home.",
-              "Vulnerable patients should keep a 7-day supply of medicines, health supplies, food and water. They should also sign up for local alerts and talk over an evacuation plan. Those on electric medical equipment need another source of power."
+              "Ageism comes from messages, others' assumptions and self-beliefs. It goes with chronic illness and depression.",
+              "Ask whether money is short for food. Refer to community meals or home-delivered meals.",
+              "Vulnerable patients should sign up for local alerts and talk over an evacuation plan."
             ]
           }
         ],
@@ -3850,9 +3851,9 @@
           {
             "title": "",
             "items": [
-              "Pets, above all dogs, are good for mood, routine and activity. Yet they can cost too much, cause falls, or come before the patient's own health.",
-              "Caring for a person with dementia is both rewarding and stressful. Caregivers often put off care for themselves, and few use support groups and respite care, so ask them routinely.",
-              "Ask about loneliness, and about the home: is there a room for isolation, or a green place to walk nearby? Ask before you prescribe a plan at home or outdoors."
+              "Pets help mood, routine and activity. They may also cost too much or cause falls.",
+              "Ask dementia caregivers routinely. Few use resources such as support groups or respite care.",
+              "Before planning care at home, ask about loneliness, a room for isolation and green space nearby."
             ]
           }
         ],
@@ -4593,9 +4594,8 @@
           {
             "title": "",
             "items": [
-              "Professionals and facilities are controlled by licensing, by the rules of public payment and by civil malpractice suits. Criminal law is for intentional abuse or fraud.",
               "The patient must prove all the elements of negligence as more likely than not: a duty, a breach of care, damage that can be compensated, and causation.",
-              "For causation, no unforeseeable event may have come in between, and it must be shown with reasonable medical certainty. Punitive damages are rare, and they are for reckless or malicious conduct."
+              "Punitive damages are rare, and they are for reckless or malicious conduct."
             ]
           }
         ],
@@ -4610,9 +4610,8 @@
           {
             "title": "",
             "items": [
-              "Malpractice law is shifting from the custom of peers to objective reasonableness. Some precautions are so vital that omitting them is not excused, even if everyone omits them.",
-              "Proof can come from expert testimony, ethics codes, journals, textbooks, drug inserts, statutes, accreditation standards and clinical practice guidelines.",
-              "Courts accept validated guidelines more and more, for either side. You may depart from a guideline for a particular patient if you write down why."
+              "Some precautions are so vital that omitting them is not excused, even if everyone omits them.",
+              "You may depart from a guideline for a particular patient if you write down why."
             ]
           }
         ],
@@ -4628,8 +4627,8 @@
             "title": "",
             "items": [
               "Consent or refusal is valid when the choice is voluntary and without coercion, the patient was told enough, and the patient has the capacity to decide.",
-              "Tell the patient the diagnosis, the benefits, the foreseeable risks with their likelihood and severity, the alternatives, and the risks of refusal. Consider telling also about costs, uncertainty, complementary options, and the incentives or record of the provider.",
-              "For routine noninvasive care, the patient's behavior is enough (implied consent). Intrusive or risky care needs express consent in spoken words, or a signed form together with a note."
+              "For routine noninvasive care, the patient's behavior is enough (implied consent).",
+              "Intrusive or risky care needs express consent in spoken words, or a signed form together with a note."
             ]
           }
         ],
@@ -4644,9 +4643,9 @@
           {
             "title": "",
             "items": [
-              "Capacity is a clinical judgment about a particular decision, and competence is a ruling of a court. The score of a cognitive screening test alone does not settle capacity.",
-              "Assess five functions: communicating a choice, giving reasons, reasoning logically from true facts, appreciating personal consequences, and understanding practical implications.",
-              "Capacity changes with illness, place and the timing of drugs, so first treat what can be treated, and then choose the patient's best hour. If capacity is still missing, turn to a surrogate."
+              "Capacity is a clinical judgment about a particular decision, and competence is a ruling of a court.",
+              "Capacity changes with illness, place and the timing of drugs, so first treat what can be treated, and then choose the patient's best hour.",
+              "Trap: the score of a cognitive screening test alone does not settle capacity."
             ]
           }
         ],
@@ -4661,9 +4660,9 @@
           {
             "title": "",
             "items": [
-              "Combine a written proxy directive, which names an agent, with an instruction directive, which states the wishes for treatment. If the agent's authority starts only at incapacity, tell the patient when it starts.",
-              "Without directives, turn to the surrogates that the law names. Ask a court for a guardian only after mediation or an ethics committee has failed.",
-              "First use substituted judgment: decide as the patient would, by the patient's known values. Only when these are not known, decide by best interests. Medical orders that can be carried out help to honor the wishes of a seriously ill patient."
+              "Combine a written proxy directive, which names an agent, with an instruction directive, which states the wishes for treatment.",
+              "First use substituted judgment: decide as the patient would, by the patient's known values. Only when these are not known, decide by best interests.",
+              "Ask a court for a guardian only after mediation or an ethics committee has failed."
             ]
           }
         ],
@@ -4678,9 +4677,9 @@
           {
             "title": "",
             "items": [
-              "Clinicians have a duty of confidentiality. The patient can waive it, in words or by behavior, for authorized surrogates, payers, auditors and the care team.",
-              "Confidentiality may give way to a credible danger to others, such as impaired driving or loaded firearms. It gives way to the duty to report abuse, violence or infections.",
-              "A judge's court order can force a clinician to testify and to give the information. A subpoena that only the clerk of the court issued cannot."
+              "A truck driver with dementia and poor judgment who refuses to stop: report to the road-safety institute. Asked in 2023.",
+              "Confidentiality may give way to a credible danger to others, such as impaired driving or loaded firearms.",
+              "Trap: a subpoena that only the clerk of the court issued cannot force the information."
             ]
           }
         ],
@@ -4702,7 +4701,7 @@
             "title": "",
             "items": [
               "הסכמה מדעת ניתנת בהתנהגות, בעל פה או בכתב, אך ששת טיפולי התוספת הראשונה (ניתוח לא־זעיר, צנתור, דיאליזה, קרינה, הפריה, כימותרפיה) מחייבים כתב.",
-              "בהתנגדות בסכנה חמורה נדרש אישור ועדת אתיקה; במצב חירום רפואי בתוספת הראשונה נדרשת הסכמת שלושה רופאים, אלא אם הנסיבות מונעות.",
+              "בחירום רפואי בתוספת הראשונה נדרשת הסכמת שלושה רופאים, אלא אם הנסיבות מונעות.",
               "קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר; דרושים מיופה כוח, אפוטרופוס או מקבל החלטות זמני."
             ]
           }
@@ -4724,8 +4723,8 @@
           {
             "title": "",
             "items": [
+              "מומחה ברפואה פנימית רשאי למלא תעודת רופא למינוי אפוטרופוס, בלי ייעוץ גריאטרי. נשאל בשנת 2021.",
               "אפוטרופוס מתמנה רק כמוצא אחרון: כשאין ייפוי כוח מתמשך או דרך מגבילה פחות כמו קבלת החלטות נתמכת, ובהיקף המצומצם ביותר.",
-              "תעודת רופא מומחה לפי חוזר משרד הבריאות נערכת בידי מומחה באחד מחמישה תחומים (גפ״ן מ״פ): גריאטריה, פסיכיאטריה, נוירולוגיה, משפחה או פנימית.",
               "התעודה כתובה בפשטות להדיוטות וכוללת אבחנה בעברית ובאנגלית, מצב קוגניטיבי והתנהגותי, תובנה, דחיפות ותקופת מינוי מומלצת."
             ]
           }
@@ -4748,8 +4747,8 @@
             "title": "",
             "items": [
               "בטיפול דחוף ללא מיופה כוח או אפוטרופוס ובהיעדר התנגדות, רופא מומחה קובע אי־יכולת ועובד סוציאלי מאשר בכתב באישור מנהל המוסד.",
-              "הסדר: בן זוג, ילד בגיר, הורה, אח בגיר — אלא אם הוסכם אחרת או נקבע שם בייפוי כוח מופקד או הנחיות מקדימות.",
-              "האישור תקף שישה חודשים ואינו חל באשפוז פסיכיאטרי או בחוק החולה הנוטה למות; הודעה על בקשת אפוטרופוס משהה עשרים וארבע שעות."
+              "הסדר הוא בן זוג, ילד בגיר, הורה ואח בגיר.",
+              "האישור תקף שישה חודשים, ואינו חל באשפוז פסיכיאטרי או בחוק החולה הנוטה למות."
             ]
           }
         ],
@@ -4770,9 +4769,9 @@
           {
             "title": "",
             "items": [
-              "ייפוי כוח מתמשך נחתם בפני עורך דין שהוכשר; רפואי בלבד גם בפני רופא, עובד סוציאלי, פסיכולוג, אח, אחות או עורך דין.",
-              "רפואי שלא הופקד אצל האפוטרופוס הכללי תקף לשנה; הכניסה לתוקף חלה כשהממנה חדל להבין, ולעולם אינה לפי החלטת מיופה הכוח לבדו.",
-              "בהפעלה דחופה בבית חולים מציגים מסמך והתחייבות, ולאחר חמישה ימים מצרפים אישור או מנמקים עיכוב; המסמך אינו חל בנוטה למות."
+              "ייפוי כוח רפואי אפשר לחתום גם בפני רופא, אחות או עובד סוציאלי. נשאל בשנת 2025.",
+              "לפני פעולה דחופה שולחים בקשה להפעלת ייפוי הכוח ומחתימים את מיופה הכוח. נשאל בשנת 2026.",
+              "רפואי שלא הופקד אצל האפוטרופוס הכללי תקף לשנה; הכניסה לתוקף חלה כשהממנה חדל להבין, ולעולם אינה לפי החלטת מיופה הכוח לבדו."
             ]
           }
         ],
@@ -4798,7 +4797,7 @@
           {
             "title": "",
             "items": [
-              "בית המשפט ממנה תומך לבגיר שמסוגל להחליט בעצמו בעזרת תמיכה, ומגדיר בצו את העניינים, התקופה והסמכויות.",
+              "תומך החלטות רשאי לקבל מידע רפואי ולעזור בקבלת ההחלטות. נשאל בשנת 2026.",
               "התומך מסייע לקבל מידע, להבין חלופות בשפה פשוטה ולממש החלטות, אך לעולם אינו מחליט או מסכים לניתוח במקום האדם.",
               "בשינוי מהותי שמונע החלטה גם בעזרה מודיעים לבית המשפט כדי לברר מי מוסמך כעת להחליט."
             ]
@@ -4821,8 +4820,8 @@
           {
             "title": "",
             "items": [
-              "חולה נוטה למות הוא חשוך מרפא שתוחלת חייו אף בטיפול עד שישה חודשים; בשלב סופי כשלו כמה מערכות חיוניות ותוחלת חייו עד שבועיים.",
-              "כשירות להנחיות מקדימות או לייפוי כוח מתחילה בגיל 17; לאחר הסבר מרופא או אחות מוסמכת חותמים בפני שני עדים לחמש שנים.",
+              "חולה נוטה למות הוא חשוך מרפא שתוחלת חייו, אף בטיפול, עד שישה חודשים.",
+              "כשירות להנחיות מקדימות מתחילה בגיל 17. חותמים בפני שני עדים.",
               "זהו מסלול נפרד: אפוטרופוס ממונה, מקבל החלטות זמני ומיופה כוח מתמשך אינם מוסמכים להחליט לפיו."
             ]
           }
@@ -4860,8 +4859,8 @@
           {
             "title": "",
             "items": [
+              "אי־ספיקה נשימתית שמצריכה חמצן בזמן נהיגה מחייבת דיווח למרב״ד. נשאל בשנת 2026.",
               "מגיל שש־עשרה, מחלה שמסכנת בנהיגה מחייבת דיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) בלי הסכמת המטופל, אך הדיווח אינו פוסל רישיון מיידית.",
-              "מדווחים על פגיעה קבועה או סיכון פתאומי, כגון דמנציה הפוגעת בשיפוט, צורך בחמצן בנהיגה, חולשה קבועה בגפה הפוגעת בתפקוד, אפילפסיה ואי־ספיקת לב קשה.",
               "במצב זמני או אבחנה התחלתית בלי הגבלה תפקודית ככלל אין מדווחים אלא מזהירים ומתעדים; בדיווח מזהירים מנהיגה עד הבדיקה."
             ]
           }
@@ -5192,8 +5191,8 @@
           {
             "title": "",
             "items": [
-              "General anesthesia, regional or neuraxial blocks, a combination of these, and conscious sedation are the choices. None is clearly better for survival or delirium.",
-              "Older patients are more sensitive to the drugs. Processed electroencephalography (pEEG) or the bispectral index (BIS) often helps to guide the depth, so that there is less awareness, neurotoxicity and ischemia."
+              "General, regional, neuraxial or sedation: none is clearly better for survival or delirium.",
+              "Older patients are more drug sensitive. Processed electroencephalography often helps guide depth and limit awareness and ischemia."
             ]
           }
         ],
@@ -5209,9 +5208,9 @@
           {
             "title": "",
             "items": [
-              "Give a lower dose of the hypnotic, slowly and in steps. Propofol causes hypotension, etomidate inhibits cortisol and is not ideal in sepsis, and midazolam adds to delirium.",
-              "At 80 years or older, give half the opioid dose. In kidney failure, a glucuronide of morphine accumulates and depresses breathing for a long time, while remifentanil clears rapidly.",
-              "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm a quantitative train-of-four ratio of at least 0.9 at the adductor pollicis before extubation, because even slight residual block invites silent aspiration."
+              "Dose slowly in steps. Propofol drops pressure, etomidate inhibits cortisol and midazolam adds to delirium.",
+              "In kidney failure, a morphine glucuronide accumulates and depresses breathing for a long time. Remifentanil clears fast.",
+              "Slight residual block invites silent aspiration. Confirm recovery with a quantitative monitor."
             ]
           }
         ],
@@ -5227,9 +5226,9 @@
           {
             "title": "",
             "items": [
-              "Regional blocks can last eight to twelve hours and spare opioids. Yet in the hip fracture trials (REGAIN, RAGA) they were no better than general anesthesia for delirium, walking or survival.",
-              "Antithrombotic drugs raise the risk of an epidural hematoma with neuraxial blocks. Take the same care with deep blocks, where you cannot press on the bleeding. Time the stop, the bridging, the removal of the catheter and the restart, by the half-life of the drug and the kidney function.",
-              "In monitored anesthesia care (MAC), avoid benzodiazepines and lower the sedative doses. Besides pulse oximetry, watch the respiratory rate and the end-tidal carbon dioxide wave."
+              "In hip fracture trials, regional was no better than general for delirium, walking or survival.",
+              "Neuraxial and deep blocks can bleed where you cannot press. Time the stop, catheter removal and restart by drug half-life and kidney function.",
+              "In monitored sedation, avoid benzodiazepines and watch respiratory rate and end-tidal carbon dioxide."
             ]
           }
         ],
@@ -5245,9 +5244,9 @@
           {
             "title": "",
             "items": [
-              "The perioperative neurocognitive disorders are a disorder from before the operation, postoperative delirium (POD), delayed neurocognitive recovery (to 30 days), and postoperative neurocognitive disorder (up to 12 months).",
-              "Cognitive morbidity exceeds physical complications: delirium occurs in 12%–24% and cognitive dysfunction 10%–16%, versus 2%–5% mortality and 0.6%–6% heart failure.",
-              "The main risks for POD are older age, other diseases, emergency surgery, cognitive impairment and frailty. Screen before the operation to plan prevention and to prepare the caregiver, not to cancel."
+              "These disorders include one from before surgery, delirium, delayed recovery and a later neurocognitive disorder.",
+              "Delirium occurs in 12% to 24%. Cognitive dysfunction occurs in 10% to 16%. Mortality is 2% to 5%.",
+              "Risks are age, illness, emergency surgery, cognitive impairment and frailty. Screen to plan prevention, not to cancel."
             ]
           }
         ],
@@ -5263,9 +5262,9 @@
           {
             "title": "",
             "items": [
-              "Drug class (intravenous versus volatile), ketamine, and gabapentin do not cut postoperative delirium (POD); intraoperative dexmedetomidine lowered noncardiac POD in meta-analyses (with potential bradycardia).",
-              "Routine processed electroencephalography (pEEG) failed to cut delirium in the ENGAGES trial (26% versus 23%), though limiting burst suppression may help cognitively vulnerable patients.",
-              "Delirium and long-term decline appear distinct; anesthesia alone does not appear to cause dementia, whereas total gastrectomy carried a 1.3-fold higher risk."
+              "Drug class, ketamine and gabapentin do not cut delirium. Dexmedetomidine did, with a risk of bradycardia.",
+              "Routine processed electroencephalography did not cut delirium in a large trial.",
+              "Anesthesia alone does not appear to cause dementia. Delirium and long-term decline appear distinct."
             ]
           }
         ],
@@ -5281,9 +5280,9 @@
           {
             "title": "",
             "items": [
-              "No drug is recommended to prevent delirium. The expert panels all screen cognition. Nearly all of them support care at the bedside (orientation, glasses and hearing aids, sleep, mobility, fluids) together with care about drugs.",
-              "For nausea: intravenous ondansetron 4 mg or haloperidol (monitor the electrocardiogram if given intravenously, for QT risk); avoid dexamethasone (especially over 4 mg), scopolamine, diphenhydramine.",
-              "Avoid benzodiazepines, anticholinergics, ketorolac, meperidine; reduce gabapentin if glomerular filtration rate under 60 mL/min (avoid in end-stage renal disease); watch nonsteroidal anti-inflammatory bleeding."
+              "No drug prevents delirium. Orientation, glasses, hearing aids, sleep, mobility, fluids and drug review do.",
+              "Avoid benzodiazepines, anticholinergics, ketorolac and meperidine.",
+              "For nausea, avoid scopolamine and diphenhydramine."
             ]
           }
         ],
@@ -5299,9 +5298,9 @@
           {
             "title": "",
             "items": [
-              "With a weak ventricle or severe valve disease, consider a radial arterial line before induction, transesophageal echocardiography (TEE) after intubation, and a line in the right internal jugular vein.",
-              "About 30% of people over age 75 have significant coronary disease, against 8% under 65. Off-pump bypass avoids the heart-lung machine and work on the aorta.",
-              "Off-pump bypass through the left chest often hurts more than sternotomy, and it needs one-lung ventilation. Hybrid care joins a graft to the left anterior descending artery with percutaneous intervention."
+              "With a weak ventricle or severe valve disease, consider a radial arterial line before induction and echocardiography after intubation.",
+              "About 30% of people over 75 have significant coronary disease, against 8% under 65.",
+              "Off-pump bypass through the left chest often hurts more than sternotomy and needs one-lung ventilation."
             ]
           }
         ],
@@ -5317,9 +5316,9 @@
           {
             "title": "",
             "items": [
-              "Aortic stenosis affects 2% to 10% of people over 75. Transcatheter replacement is done under general anesthesia or sedation. Complications reach 20%, including stroke in 2% and major bleeding in 6%.",
-              "Correcting mitral regurgitation can raise afterload sharply. The mitral clip needs general anesthesia, an arterial line, and transesophageal echocardiography (TEE). Ablation uses general anesthesia and arterial access, with TEE possible. Patients lie flat for hours afterward. During ablation, keep the activated clotting time at 250 seconds.",
-              "After catheter ablation, atrial fibrillation recurs in less than 50%, against 80% on antiarrhythmic drugs. Pacemakers can be placed under sedation if the patient can lie still. General anesthesia may be needed, for example with sleep apnea."
+              "Transcatheter aortic replacement uses general anesthesia or sedation. Complications reach 20%.",
+              "Mitral repair can raise afterload sharply. The clip needs general anesthesia and echocardiography.",
+              "After catheter ablation, atrial fibrillation recurs in less than 50%, against 80% on drugs."
             ]
           }
         ],
@@ -5335,9 +5334,9 @@
           {
             "title": "",
             "items": [
-              "Never suspend an Allow Natural Death (AND) order automatically, because that betrays autonomy. Autonomy, beneficence, nonmaleficence, and justice all apply. Patients with the order still get routine treatment for complications after surgery.",
-              "Discuss the AND order again just before surgery. There are three options: full resuscitation, a limit on specific procedures, or a limit set by the patient's goals. If the order is changed, document for how long.",
-              "With an implantable cardioverter-defibrillator (ICD), ease the patient's anxiety. Keep external defibrillation ready. Use bipolar cautery, and keep its current away from the generator and leads. With a biventricular pacemaker, 100% ventricular pacing shows normal function, not necessarily dependency."
+              "Options before surgery: full resuscitation, limits on specific procedures, or limits set by goals. Document any change.",
+              "Patients with the order still get routine treatment for complications.",
+              "With an implanted defibrillator, keep external defibrillation ready and use bipolar cautery away from the generator."
             ]
           }
         ],
@@ -5458,7 +5457,7 @@
             "title": "",
             "items": [
               "Loss of independence is a decline in daily activities, a new mobility aid, or more care or another discharge place.",
-              "The three overlap, so their rates cannot be added up. It does not mean a nursing home for life."
+              "The three overlap, so their rates cannot be added up. Loss of independence at discharge does not mean a nursing home for life."
             ]
           }
         ],
@@ -6867,8 +6866,9 @@
           {
             "title": "",
             "items": [
-              "At every new visit, ask at least about vaginal bleeding and about pelvic or vulvovaginal pain. These symptoms most often signal an urgent problem.",
-              "When the vaginal examination is difficult, or there are new urinary symptoms with discomfort in the abdomen, think of stool. Impacted stool can press on the urethra and bladder."
+              "At every new visit, ask at least about vaginal bleeding and about pelvic or vulvovaginal pain.",
+              "When the vaginal examination is difficult, or there are new urinary symptoms with discomfort in the abdomen, think of stool.",
+              "Women who were exposed to diethylstilbestrol (DES) before birth keep a yearly examination, even after hysterectomy."
             ]
           }
         ],
@@ -6883,8 +6883,9 @@
           {
             "title": "",
             "items": [
-              "The examination cannot tell a benign lump from a malignant lump, or a solid lump from a cyst. So send every discrete lump to a breast specialist.",
-              "Breast pain alone is no reason for a diagnostic mammography. First look for a source in the chest wall, a nerve, zoster, the heart or the gallbladder."
+              "The examination cannot tell a benign lump from a malignant lump, or a solid lump from a cyst.",
+              "So send every discrete lump to a breast specialist.",
+              "Breast pain alone is no reason for a diagnostic mammography."
             ]
           }
         ],
@@ -6899,8 +6900,8 @@
           {
             "title": "",
             "items": [
-              "After menopause the ovaries are the size of an almond, and they rarely form painful cysts or twist. Gynecologic cancer causes fullness more often than pain.",
-              "Carnett test: tenderness that worsens on a partial sit-up points to the abdominal wall (myofascial pain, found in 30% of patients with chronic abdominal pain) but does not exclude internal disease."
+              "Gynecologic cancer causes fullness more often than pain.",
+              "Trap: a positive Carnett test points to the abdominal wall but does not exclude internal disease."
             ]
           }
         ],
@@ -6915,8 +6916,9 @@
           {
             "title": "",
             "items": [
-              "Lichen sclerosus makes porcelain-white plaques and a figure-of-eight around the anus. Confirm it by biopsy and look at it at least yearly, since cancer can follow.",
-              "\"Atrophy\" that does not respond to estrogen is often a skin disease of the vulva. Psoriasis of the genitals is red, without the silver scale."
+              "Lichen sclerosus makes porcelain-white plaques and a figure-of-eight around the anus.",
+              "Confirm it by biopsy and look at it at least yearly, since cancer can follow.",
+              "\"Atrophy\" that does not respond to estrogen is often a skin disease of the vulva."
             ]
           }
         ],
@@ -6931,8 +6933,8 @@
           {
             "title": "",
             "items": [
-              "Human papillomavirus (HPV)-associated vulvar intraepithelial neoplasia affects younger women and grows slowly; the differentiated type arises from lichen sclerosus or planus in older women and is more likely to progress rapidly.",
-              "Node status is the strongest prognostic factor in vulvar cancer; third sacral (S3) herpes zoster can inhibit the detrusor and cause retention."
+              "The differentiated type arises from lichen sclerosus or planus in older women and is more likely to progress rapidly.",
+              "Node status is the strongest prognostic factor in vulvar cancer."
             ]
           }
         ],
@@ -6947,8 +6949,8 @@
           {
             "title": "",
             "items": [
-              "Vulvodynia is pain of the vulva for at least 3 months, with no cause that can be found. Map the tender places with a cotton swab, not a finger.",
-              "Treat it as a team: physical therapy of the pelvic floor, cognitive behavioral or sexual therapy, drugs for neuropathic pain, and estrogen if atrophy plays a part. Vaginal pain that is not tied to intercourse points to the pelvic floor, bladder or bowel."
+              "Map the tender places with a cotton swab, not a finger.",
+              "Vaginal pain that is not tied to intercourse points to the pelvic floor, bladder or bowel."
             ]
           }
         ],
@@ -6963,8 +6965,9 @@
           {
             "title": "",
             "items": [
-              "Candida gives a thick, white, odorless discharge with pseudohyphae. Bacterial vaginosis gives a thin, gray discharge with a bad smell and clue cells. Treat it only if it bothers the woman or before vaginal surgery.",
-              "In Trichomonas, treat the partners too and screen for other sexually transmitted infections. Brown or red discharge always means that the endometrium must be examined."
+              "Bacterial vaginosis gives a thin, gray discharge with a bad smell and clue cells.",
+              "In Trichomonas, treat the partners too and screen for other sexually transmitted infections.",
+              "Brown or red discharge always means that the endometrium must be examined."
             ]
           }
         ],
@@ -6979,8 +6982,9 @@
           {
             "title": "",
             "items": [
-              "Creams are cheap and soothing, but the dose is less exact. About the size of a pea, 1/4 to 1/2 g, twice weekly is enough.",
-              "Low-dose vaginal estrogen needs no progestin and no routine check of the endometrium. After breast cancer, first try measures without hormones. A woman on an aromatase inhibitor needs the advice of her oncologist."
+              "Low-dose vaginal estrogen needs no progestin and no routine check of the endometrium.",
+              "Do not confuse Estring with Femring, which is a systemic dose.",
+              "After breast cancer, first try measures without hormones. A woman on an aromatase inhibitor needs the advice of her oncologist."
             ]
           }
         ],
@@ -6995,8 +6999,9 @@
           {
             "title": "",
             "items": [
-              "Low risk excludes cervical intraepithelial neoplasia grade 2–3 within 25 years, HIV or other immunosuppression, prior genital tract cancer and in-utero diethylstilbestrol; a new partner after 65 does not restart screening.",
-              "After a total hysterectomy for benign disease no screening is needed, but make sure that the cervix is really gone. A visible lesion needs a biopsy, not cytology."
+              "After a total hysterectomy for benign disease no screening is needed, but make sure that the cervix is really gone.",
+              "A visible lesion needs a biopsy, not cytology.",
+              "A new partner after 65 does not restart screening."
             ]
           }
         ],
@@ -7011,8 +7016,9 @@
           {
             "title": "",
             "items": [
-              "Hazzard favors biopsy in older women or recurrent bleeding even with a thin lining. Now most women have both ultrasound and biopsy at the first evaluation.",
-              "Papillary serous carcinoma is 10% of uterine cancers but 40% of the deaths from uterine cancer. Screen every endometrial cancer for Lynch syndrome."
+              "Now most women have both ultrasound and biopsy at the first evaluation.",
+              "Papillary serous carcinoma is 10% of uterine cancers but 40% of the deaths from uterine cancer.",
+              "Screen every endometrial cancer for Lynch syndrome."
             ]
           }
         ],
@@ -7027,8 +7033,9 @@
           {
             "title": "",
             "items": [
-              "After menopause, most adnexal masses are benign, and half of the simple cysts under 10 cm go away. So before an operation, repeat the ultrasound and the CA-125 blood test.",
-              "Ultrasound and CA-125 fail as screening in women at low risk. They help when bloating or pelvic, bowel or urinary symptoms go on. On average, outcomes are better when a gynecologic oncologist does the first operation."
+              "After menopause, most adnexal masses are benign, and half of the simple cysts under 10 cm go away.",
+              "On average, outcomes are better when a gynecologic oncologist does the first operation.",
+              "Trap: ultrasound and CA-125 fail as screening in women at low risk."
             ]
           }
         ],
@@ -7043,8 +7050,9 @@
           {
             "title": "",
             "items": [
-              "Hazzard: starting systemic hormone therapy after 65 is contraindicated; continuing is individualized at the lowest dose and never for disease prevention; taper unless stopping is urgent.",
-              "New flushes years after menopause are not hormonal until proven. Check drugs, supplements and the thyroid. If you are still unsure, try transdermal estrogen for 1 to 3 months."
+              "Continuing is individualized at the lowest dose and never for disease prevention.",
+              "Unless it must stop at once, taper it: lower the dose every few months.",
+              "New flushes years after menopause are not hormonal until proven. Check drugs, supplements and the thyroid."
             ]
           }
         ],
@@ -7059,8 +7067,9 @@
           {
             "title": "",
             "items": [
-              "A caruncle is a soft red mass at 6 o'clock that shrinks with topical estrogen. A firm or hard mass of the urethra suggests cancer.",
-              "A diverticulum gives the 3 Ds: dysuria, dyspareunia and dribbling. It needs magnetic resonance imaging before excision. The pain of interstitial cystitis grows as the bladder fills, and eases on voiding."
+              "A caruncle is a soft red mass at 6 o'clock that shrinks with topical estrogen.",
+              "A diverticulum gives the 3 Ds: dysuria, dyspareunia and dribbling. It needs magnetic resonance imaging before excision.",
+              "The pain of interstitial cystitis grows as the bladder fills, and eases on voiding."
             ]
           }
         ],
@@ -7075,8 +7084,9 @@
           {
             "title": "",
             "items": [
-              "Refer for ulcers that do not heal, bleeding, hydronephrosis, or a raised postvoid residual with recurrent urinary infections. Otherwise observe, and add estrogen cream once or twice weekly.",
-              "Enterocele is the only true hernia. Colpocleisis suits frail women who forgo intercourse. Reducing prolapse can unmask stress incontinence."
+              "Refer for ulcers that do not heal, bleeding, hydronephrosis, or a raised postvoid residual with recurrent urinary infections.",
+              "Colpocleisis suits frail women who forgo intercourse.",
+              "Reducing prolapse can unmask stress incontinence."
             ]
           }
         ],
@@ -7093,9 +7103,9 @@
           {
             "title": "",
             "items": [
-              "70% of adults think that sex is a fit subject for their doctor, yet it stands in fewer than 2% of the notes, so bring it up yourself.",
-              "Only four changes may depend somewhat on testosterone: less rigidity, a weaker feeling that orgasm is near, a shorter orgasm, and an erection that passes without ejaculation. The rest is normal slowing.",
-              "In gay, bisexual or transgender men, take an open history and test for sexually transmitted infections. Check for anal cancer after anal sex, and advise the patient to name a health-care proxy."
+              "Most adults think sex fits a doctor's visit, yet it appears in very few notes. Bring it up.",
+              "Less rigidity, shorter orgasm and weaker sense of approaching orgasm may depend somewhat on testosterone. The rest is normal slowing.",
+              "With gay, bisexual or transgender men, take an open history, test for infections and ask them to name a health-care proxy."
             ]
           }
         ],
@@ -7110,9 +7120,9 @@
           {
             "title": "",
             "items": [
-              "When cognition is impaired, check whether the resident has the capacity for this decision. A formal psychological evaluation may be needed.",
-              "Dementia does not end sexuality. Most men with dementia who live at home with a partner stay active. Ask the spouse, explain conflicts as part of dementia, and suggest touch, holding hands and massage.",
-              "Inappropriate sexual behavior affects 7% to 25% of people with dementia, more often men, nursing-home residents, and those with severe impairment. There is no established treatment protocol. There is no controlled trial of drugs either. Redirection, distraction, clothing changes, single rooms, and family support have been tried."
+              "With impaired cognition, check capacity for the sexual decision. A formal evaluation may be needed.",
+              "Dementia does not end sexuality. Explain conflicts to the spouse as part of dementia, and suggest touch and massage.",
+              "Inappropriate sexual behavior affects 7% to 25% with dementia. No drug trial exists. Try redirection, distraction and single rooms."
             ]
           }
         ],
@@ -7127,9 +7137,9 @@
           {
             "title": "",
             "items": [
-              "Erectile dysfunction (ED) is the most common sexual disorder of men. The others are low libido, performance anxiety (including widower's syndrome) and no orgasm. Age alone is a major risk factor.",
-              "Vascular disease is the most common cause, and diabetes the most common single disease. Test every new case for diabetes, and screen men under 70 for hidden cardiovascular disease.",
-              "Diabetes, hypertension, hyperlipidemia and smoking harm both the heart and the penis. The penis needs a high flow, so atherosclerosis may show there before it shows in the heart."
+              "Vascular disease is the most common cause, and diabetes the most common single disease. Test new cases for diabetes.",
+              "The penis needs high flow, so atherosclerosis may show there before the heart.",
+              "Age alone is a major risk factor. Also ask about low libido and performance anxiety, including widower's syndrome."
             ]
           }
         ],
@@ -7138,15 +7148,15 @@
       },
       {
         "title": "Neurologic, systemic, endocrine, and urologic causes",
-        "mnemonic": "Dialysis does not improve ED. After thyroid correction, recovery may take up to 6 months.",
+        "mnemonic": "Nerve, gland or scalpel: multiple sclerosis, the thyroid and prostate surgery all reach the erection.",
         "page": "550–551",
         "groups": [
           {
             "title": "",
             "items": [
-              "About half of the men who develop multiple sclerosis first come with ED, which can come and go with the relapses.",
-              "ED after a stroke often comes with problems of ejaculation. Hypothyroidism delays ejaculation, and hyperthyroidism hastens it.",
-              "After transurethral resection of the prostate, ED is rare. Radical prostatectomy causes some ED in about 60%, and nerve-sparing helps. Pelvic radiation causes it in up to 36%."
+              "About half of men who develop multiple sclerosis first come with erectile dysfunction.",
+              "After prostate resection, ED is rare. Radical prostatectomy causes some ED in about 60%. Pelvic radiation causes it in up to 36%.",
+              "Hypothyroidism delays ejaculation and hyperthyroidism hastens it."
             ]
           }
         ],
@@ -7161,8 +7171,9 @@
           {
             "title": "",
             "items": [
-              "The usual drugs are beta-blockers, diuretics, antiandrogens, long-term opioids, and antidepressants (selective serotonin reuptake inhibitors, venlafaxine and tricyclics).",
-              "Obesity alone adds 20% to the risk, and exercise protects at any weight. Smoking and heavy alcohol also harm. Correct the lifestyle, the drugs and reversible causes before you treat the ED itself."
+              "Usual drugs are beta-blockers, diuretics, antiandrogens, long-term opioids and antidepressants.",
+              "Obesity alone adds 20% to the risk, and exercise protects at any weight.",
+              "Correct lifestyle, drugs and reversible causes before treating the erection itself."
             ]
           }
         ],
@@ -7177,9 +7188,9 @@
           {
             "title": "",
             "items": [
-              "Begin with a question that sounds normal: \"Are you satisfied with your sexual activity?\" Then take the history from the patient and the partner, screen for vascular disease, diabetes and depression, and review the drugs.",
-              "Tadalafil lasts longest, and avanafil may act fastest. Food does not interfere much with either. Diabetes or prostatectomy blunts the response. Men taking alpha-blockers for urinary symptoms need caution.",
-              "The common side effects are headache, flushing, rhinitis, dyspepsia, muscle and back pain, dizziness and a lower blood pressure."
+              "Start with \"Are you satisfied with your sexual activity?\" Include the partner and review drugs, vascular disease, diabetes and depression.",
+              "Tadalafil lasts longest and avanafil may act fastest. Food does not interfere much with either.",
+              "Diabetes or prostatectomy blunts the response. Watch for headache, flushing, dyspepsia, muscle pain and low blood pressure."
             ]
           }
         ],
@@ -7194,8 +7205,9 @@
           {
             "title": "",
             "items": [
-              "Alprostadil (prostaglandin E1) injected into the penis does not interact with nitrates. It can cause mild pain, fibrosis and long erections. When it is put into the urethra, the penis must be massaged vigorously afterward.",
-              "With a vacuum device, the ring must not stay on for more than 30 minutes. Take care with anticoagulants. Only about 12% of men choose it first. Implants come last, with infection the main risk. Oral yohimbine and phentolamine work poorly and are rarely used."
+              "Alprostadil injection can cause mild pain, fibrosis and long erections. After urethral use, massage the penis vigorously.",
+              "With a vacuum device, take care with anticoagulants. Only about 12% choose it first.",
+              "Implants come last, with infection the main risk. Yohimbine and phentolamine work poorly."
             ]
           }
         ],
@@ -7210,8 +7222,8 @@
           {
             "title": "",
             "items": [
-              "Sexual function needs surprisingly little testosterone. Libido follows the level more closely than erections do. Treatment of prostate cancer that lowers testosterone to the castration range does cut libido, activity and erections.",
-              "Before treatment, check for active prostate or breast cancer, severe untreated sleep apnea, heart failure and high hematocrit. Assess a baseline of 48–50% carefully and defer at 54% or more."
+              "Libido follows testosterone more closely than erections do. Sexual function needs surprisingly little.",
+              "Before treatment, check for prostate or breast cancer, untreated severe sleep apnea, heart failure and high hematocrit."
             ]
           }
         ],
@@ -7226,9 +7238,9 @@
           {
             "title": "",
             "items": [
-              "In men with hypogonadism (Testosterone Trials and a meta-analysis), libido, activity and erections improve modestly to moderately. Erections improve less than with a PDE-5 inhibitor.",
-              "Men with a normal level gain nothing. When a PDE-5 inhibitor has failed, add testosterone only in severe hypogonadism.",
-              "In TRAVERSE, testosterone and placebo had similar rates of major cardiovascular events. Atrial fibrillation, acute kidney injury, pulmonary embolism and clinical fractures were more frequent with testosterone."
+              "With hypogonadism, libido and erections improve modestly. Erections improve less than with a PDE-5 inhibitor.",
+              "Normal levels give no gain. After a failed PDE-5 inhibitor, add testosterone only in severe hypogonadism.",
+              "In TRAVERSE, atrial fibrillation, acute kidney injury, pulmonary embolism and fractures were more frequent with testosterone."
             ]
           }
         ],
@@ -9393,8 +9405,8 @@
           {
             "title": "",
             "items": [
-              "The forms are physical, sexual, and psychological abuse, financial exploitation, neglect, and abandonment. They count where there is a relationship of trust, or when age or disability is the target.",
-              "Several forms often occur together. It counts when a relationship of trust is broken, by doing or by not doing something, whether it was meant or not.",
+              "Several forms often occur together.",
+              "Mistreatment counts when a relationship of trust is broken, by doing or by not doing something, whether it was meant or not.",
               "Neglect is the most disputed form, because the clinician must judge, in the older adult's own surroundings, whether needs for care, aids or safety are not met."
             ]
           }
@@ -9411,9 +9423,8 @@
           {
             "title": "",
             "items": [
-              "Up to 10% of community-dwelling older adults experience mistreatment each year. Several smaller studies found rates near 50% in people with dementia.",
-              "Psychological abuse (4.6%–13%), neglect (5.1%–5.4%) and financial abuse (3.5%–6.6%) are reported most. Physical (0.2%–2.1%) and sexual abuse (0.3%–0.6%) are reported less often.",
-              "As few as one in twenty-four cases reaches the authorities. Isolation, dementia, guilt, and fear of revenge or of an institution keep the victims silent."
+              "Isolation, dementia, guilt, and fear of revenge or of an institution keep the victims silent.",
+              "Physical (0.2%–2.1%) and sexual abuse (0.3%–0.6%) are reported less often than psychological abuse, neglect and financial abuse."
             ]
           }
         ],
@@ -9429,9 +9440,8 @@
           {
             "title": "",
             "items": [
-              "Most studies name spouses and adult children as the most common abusers, and suggest that two-thirds of the victims are women. Living together and isolation raise the risk.",
-              "Whether a disability of the victim raises the risk is not consistent. More consistently, the abuser depends on the older victim for housing and money.",
-              "Three theories guide the help: violence that was learned in the family, dependence or a caregiver under too much stress, and illness of the abuser, such as substance misuse or mental illness."
+              "Most studies name spouses and adult children as the most common abusers. Living together and isolation raise the risk.",
+              "More consistently than the victim's disability, the abuser depends on the older victim for housing and money."
             ]
           }
         ],
@@ -9447,9 +9457,9 @@
           {
             "title": "",
             "items": [
-              "Mistreatment is missed because chronic disease can look the same, because emergency visits are hurried and the caregiver is in the room, and because clinicians do not know the duty to report.",
-              "Suspect it when a chronic disease gets worse again and again. In one study, bruises over 5 cm were more often on the face, the side of the right arm or the back of the trunk.",
-              "Compared with falls, victims of physical abuse more often have injuries of the left cheek, neck or ear, and injuries of the face, jaw, teeth or neck without injuries of the limbs."
+              "Suspect mistreatment when a chronic disease gets worse again and again.",
+              "Victims of physical abuse more often have injuries of the face, jaw, teeth or neck without injuries of the limbs.",
+              "Mistreatment is missed because chronic disease can look the same, visits are hurried, and clinicians do not know the duty to report."
             ]
           }
         ],
@@ -9465,9 +9475,9 @@
           {
             "title": "",
             "items": [
-              "The Elder Abuse Suspicion Index (EASI) has a sensitivity of 0.47 and a specificity of 0.75. It was validated in primary care patients with intact cognition.",
-              "It asks about the last 12 months. The patient answers questions 1 to 5, and the physician answers question 6. A yes to any of questions 2–6 raises concern, while question 1 asks about dependence.",
-              "Talk to the patient and to the suspect separately, each alone, and do not accuse. Look for bruises with a shape, lesions of different ages, hair that was pulled out, marks of restraints, and burns like a stocking or a glove."
+              "A patient who will not answer while her daughter is in the room raises suspicion of psychological mistreatment. Asked in 2022.",
+              "Talk to the patient and to the suspect separately, each alone, and do not accuse.",
+              "Look for bruises with a shape, lesions of different ages, pulled hair, marks of restraints, and burns like a stocking or glove."
             ]
           }
         ],
@@ -9489,9 +9499,9 @@
           {
             "title": "",
             "items": [
-              "Mistreatment triples the risk of death. First make the patient safe now. Then fit the care to the person, as in a geriatric syndrome with many causes, without a rigid algorithm.",
-              "Without capacity, document this for the guardianship, and help to make sure that the suspect does not become the guardian. With capacity, warn that violence gets worse, go over a safety plan, and stay available.",
-              "Home services and adult day care bring more people who see and hear. Work in a trauma-informed way: ask before you touch, and avoid hard words such as abuse."
+              "First make the patient safe now.",
+              "Without capacity, document this for the guardianship, and help to make sure that the suspect does not become the guardian.",
+              "With capacity, warn that violence gets worse, go over a safety plan, and stay available."
             ]
           }
         ],
@@ -9507,9 +9517,9 @@
           {
             "title": "",
             "items": [
-              "Background checks, a review of complaints and fewer restraints have probably lowered abuse by staff. Not making or not following a care plan may count as mistreatment.",
-              "Verbal, physical or sexual mistreatment between residents is far more common. Over 50% of nursing aides in long-term care say that a resident hits them every year.",
-              "Assisted-living and board-and-care facilities have sicker residents, less regulation and fewer staff. So stay alert in facilities and in emergency departments."
+              "Verbal, physical or sexual mistreatment between residents is far more common.",
+              "Not making or not following a care plan may count as mistreatment.",
+              "Assisted-living and board-and-care facilities have sicker residents, less regulation and fewer staff."
             ]
           }
         ],
@@ -9524,9 +9534,9 @@
           {
             "title": "",
             "items": [
-              "חסר ישע אינו יכול לדאוג למחייתו, לבריאותו או לשלומו; אחראי הוא הורה, אפוטרופוס, בן משפחה בגיר או בגיר השוהה עמו בקביעות בתלות או במרות.",
-              "כשלאיש צוות יש יסוד סביר לחשוב שאחראי עבר עבירה בחסר ישע, כולל הזנחה, חובה לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה.",
-              "החובה אינה תלויה בהסכמת הנפגע, ואי־דיווח של איש צוות דינו שישה חודשי מאסר; צו הגנה עד שלושה חודשים וניתן להארכה עד שישה חודשים."
+              "בחשד להתעללות מדווחים לפקיד הסעד, ולא משחררים עד שנמצא פתרון הולם. נשאל בשנת 2023.",
+              "מטופל שהוזנח, גם בידי אפוטרופוס, מתאשפז לפחות ל־24 שעות, ומדווחים למשטרה או לפקיד הסעד. נשאל בשנת 2026.",
+              "כשלאיש צוות יש יסוד סביר לחשוב שאחראי עבר עבירה בחסר ישע, כולל הזנחה, חובה לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה."
             ]
           }
         ],
@@ -19999,7 +20009,7 @@
             "title": "",
             "items": [
               "Immune side effects were about as common above age 75. Most settle with steroids and a pause of the drug.",
-              "Choose pemetrexed when the tumor is nonsquamous.",
+              "With platinum, choose pemetrexed when the tumor is nonsquamous.",
               "From age 70, ramucirumab added nothing to docetaxel. Maintenance pemetrexed delayed progression without longer survival."
             ]
           }
@@ -20015,9 +20025,9 @@
           {
             "title": "",
             "items": [
-              "Limited stage fits one radiation field. Carboplatin can replace cisplatin in older patients.",
+              "Small-cell cancer tends to spread to the brain, so every patient gets brain imaging at staging. Limited stage fits one radiation field.",
               "Cranial irradiation may prolong survival even at 70 to 80, but can harm cognition later.",
-              "In resistant relapse, topotecan is very toxic. Lurbinectedin has toxicity that can be managed."
+              "Carboplatin can replace cisplatin in older patients. In resistant relapse, topotecan is very toxic. Lurbinectedin has toxicity that can be managed."
             ]
           }
         ],

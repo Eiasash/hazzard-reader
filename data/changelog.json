@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1041",
+      "date": "2026-12-26",
+      "changes": [
+        "In Today, Next question now goes to the next question you have not answered. Skip one in the morning, and in the evening you no longer tap through the ones you did in between.",
+        "Search and Medicines know 89 more names, the ones the exam prints and the ward says: Elatrol, Rocephin, Resprim, Omnic, Deralin, Remeron and others, in English or Hebrew letters."
+      ]
+    },
+    {
       "version": "v1040",
       "date": "2026-12-26",
       "changes": [

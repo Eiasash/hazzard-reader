@@ -226,22 +226,18 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Stage 3–4 | Pressure injury qualifying for Complex Nursing. Requires permanent Nursing or Mentally Frail baseline | <span class="exam-chip">2026, 2024</span> |
-| ≥40% (age ≥18) | Psychiatric disability threshold for Rehabilitation Basket (*סל שיקום*) | 2024 |
-| >1/day | Suction or inhalation frequency qualifying for Complex Nursing | 2024 |
-| Stage ≤2 | Pressure injury managed in standard Nursing ward | 2023 |
-| MMSE 18/30 | Mini-Mental State Examination (MMSE) score alone never qualifies for Mentally Frail (*תשוש נפש*) | 2022 |
-| 24 hours/day | Continuous safety supervision required for Mentally Frail (*תשוש נפש*) | 2022, 2020 |
-| 30.2% (age ≥65) | Israelis registered with municipal social services in 2015, when everyone receiving the long-term care benefit was registered automatically; this ended in 2019, and 16.3% were registered at the end of 2023 | 2020 |
-| 6 months | Home hospice gives end-of-life care in the last 6 months of life | — |
-| 1–7 days/week | Adult day care attendance schedule (several hours daily) | — |
-| 30 days | Transitional care window reducing readmissions, emergency department (ED) visits, mortality | — |
-| <77 years | Preventive home visits cut mortality (no benefit >80 years) | — |
-| 5 months | Community Aging in Place, Advancing Better Living for Elders (CAPABLE) home intervention duration improving activities of daily living (ADLs) | — |
-| 4 tasks | Late-loss ADLs (bed mobility, toileting, transferring, eating) | — |
-| >16 or >18 years | Adult inclusion ages in earlier Hospital at Home reviews showing lower mortality (neutral in 2024 update) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mental disability (נכה נפש) | A daily-life disability from chronic mental illness such as schizophrenia.<br>It is not nursing or cognitively frail. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
+| Frail patient (תשוש) | Walks, is oriented, and needs partial help in daily activities. Dialysis or leg ulcers do not change it.<br>The Welfare Ministry handles the placement. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2025</span> |
+| Cognitively frail (תשוש נפש) | Walks, has severe cognitive decline, and needs safety supervision at all hours of the day.<br>The Mini-Mental State Examination score alone does not settle it. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2022, 2020</span> |
+| Nursing patient (סיעודי) | Chronic illness that needs long medical follow-up, plus bed or wheelchair, incontinence, or walking only with difficulty. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
+| Complex nursing | A permanent nursing or cognitively frail patient with a heavy care need.<br>Pressure injury stage 3 or 4. Stage 2 or less fits a standard nursing ward.<br>Suction or inhalations more than once a day. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Who approves the status | The hospital geriatrician recommends. Only the district geriatrician approves a code.<br>Chronic ventilation: a respiratory intensive care or lung specialist. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2023, 2022, 2021, 2020</span> |
+| Who pays in a nursing ward | A code depends on the income of the patient and also of the children.<br>The health fund pays drugs, urine bags, specialist visits and hearing aids. | <span class="study-source-link">MoH circular 8/2018</span> · <span class="exam-chip">2023, 2022, 2020</span> |
+| Registered with social services | About 30% of older people, the exam answer.<br>Now 16.3%. Since 2019, people with the care benefit are not registered automatically. | <span class="exam-chip">2020</span> |
+| Home programs that help | Transitional care: fewer readmissions, emergency visits and deaths in the 30 days after discharge.<br>Preventive home visits: lower mortality under age 77, with no benefit over 80. | <span class="study-source-link"><a href="?chapter=17#p243">p. 243</a>, <a href="?chapter=17#p244">p. 244</a></span> |
+| Home hospice | For the last 6 months of life. | <span class="study-source-link"><a href="?chapter=17#p238">p. 238</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a>; Ministry of Health, procedure 0.2.1 (2019) and circular 4/2010; Brookdale, 2018 and 2025; Edgar et al. 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

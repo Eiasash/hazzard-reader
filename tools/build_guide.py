@@ -151,7 +151,7 @@ def steps(page, url):
     go('?home=1')
     control('#homeStudy [data-review-link]').wait_for()
     yield ('Every day, tap Today',
-           'Today mixes new questions with the ones that are due for review. Stop whenever you like and tap Today again to go on.',
+           'Today mixes new questions with the ones that are due for review. Stop whenever you like and tap Today again to go on. A new day starts at 04:00, so an evening that runs past midnight stays one day.',
            400, [control('#homeStudy [data-review-link]')])
 
     go('?home=1')
@@ -267,7 +267,7 @@ def steps(page, url):
     page.locator('#chapterResults .search-source').first.wait_for()
     page.wait_for_function("()=>{const status=document.querySelector('#chapterSearchStatus');return status.textContent.includes('matches')&&!status.textContent.includes('Searching')}")
     yield ('Search',
-           'In Chapters, type a chapter, a word or an abbreviation such as Falls or CAM. Tap a result to open the passage.',
+           'In Chapters, type a chapter, a word or an abbreviation such as Falls or CAM. The brand of a medicine works too, such as Elatrol or Clexane. Tap a result to open the passage.',
            420, [control('#chapterSearch')])
 
     go('?practice=1')
@@ -279,7 +279,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, under Backup, tap Save file. On a new phone, tap Restore and choose that file: your answers, highlights and notes come back. Text size, font and dark theme are on the same page.',
+           'In Settings, under Backup, tap Save file. On a new phone, tap Restore and choose that file: your answers, highlights and notes come back. The same file joins a phone and a computer: restoring keeps what you did on each. Text size, font and dark theme are on the same page.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
