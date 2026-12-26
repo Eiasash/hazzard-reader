@@ -121769,18 +121769,6 @@
       "sha256": "954fa0a960fdf4c4a02902eb6ff4fc35c8a35be34d0c76c691bad0ecdb944641",
       "source": "Harrison 22e"
     },
-    "study/H286s/sentence/25b5e5b28009470d99a7@25b5e5b28009470d99a74c7641c087b057ddf5b1600d6b3aa4a7092935e916dc": {
-      "firstSix": "The appropriate duration of therapy is",
-      "locator": "p. 2125",
-      "sha256": "954fa0a960fdf4c4a02902eb6ff4fc35c8a35be34d0c76c691bad0ecdb944641",
-      "source": "Harrison 22e"
-    },
-    "study/H286s/sentence/d706e759cef24e0cbb81@d706e759cef24e0cbb818646806feafe36c4a3ae2942f5f2e1a0f8ecda3a0df6": {
-      "firstSix": "Therapy consists of volume expansion to",
-      "locator": "p. 2123",
-      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e",
-      "source": "Harrison 22e"
-    },
     "study/H295s/sentence/b047a80e9e2bd8e52f29@b047a80e9e2bd8e52f299470ebf9b15ca5c32af807fc73d268646e76c0ba197b": {
       "firstSix": "Pulsus paradoxus is an ominous sign",
       "locator": "p. 2200",
@@ -127824,48 +127812,6 @@
       "locator": "p. 2111",
       "firstSix": "In patients with atrial fibrillation including",
       "sha256": "c05bb4c10695c9ab1cacb8dfaecca54bdcea0dace9fcb4364619189a60f557c8"
-    },
-    "study/H286s/sentence/25c31e603e228da5a086@25c31e603e228da5a086d8805917ac251f8f1a1c6f18c1eff04c434e79836c12": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "In addition hypokalemia and hypomagnesemia are",
-      "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
-    },
-    "study/H286s/sentence/427fbb5a161ecedb7e91@427fbb5a161ecedb7e91fe06b4f4a339e4cbb24ca4031776fcff2887e44afa4d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "A less desirable but alternative regimen",
-      "sha256": "cbcd8fa4af14df643e9e66e1eb96b259872eb8f340affcdeb9efa873477c2974"
-    },
-    "study/H286s/sentence/5a4357bc49474f0dfc2c@5a4357bc49474f0dfc2cdc6f6a3039d71d3a40c01e4f6b7151b7b84af9d7f68f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "An unsynchronized discharge of 200 J",
-      "sha256": "abe506a18971d2953d05690356c19556c541db5dd4708053cde4ba51727bab5f"
-    },
-    "study/H286s/sentence/d3787ccb0f435288ba67@d3787ccb0f435288ba676c5362fbdae63775cb33bcf5291e2c166ff1fd84a410": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "Ventricular tachycardia or fibrillation that is",
-      "sha256": "13ddcb5d3baebd3e6685054a675a0cf2922d26770f71bc2d6f0f3608c6268d36"
-    },
-    "study/H286s/sentence/e011da686dcec106c2f2@e011da686dcec106c2f252dba0766ae54d539560e4550fa05b695b1db572c3d6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2124",
-      "firstSix": "Although the in-hospital mortality rate is",
-      "sha256": "ff009b570cc33da6c75434712c289d6f2e5ad6988e5a0bd4336475f085079b95"
-    },
-    "study/H286s/sentence/4d4df0b6021fa88d83a4@4d4df0b6021fa88d83a4c09e0f7a0f59b6e08ecee8c8cedfa4c213b56e417e4d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2124",
-      "firstSix": "For patients who develop ventricular tachycardia",
-      "sha256": "bfadd0c8512a5e0b59e7533239b3f58965617ae750e7384c142338fa479d7477"
-    },
-    "study/H286s/sentence/4bd724fd596521c00277@4bd724fd596521c002774b5a65dcb03524848ed1ae642023966df89b53ef8994": {
-      "source": "Harrison 22e",
-      "locator": "p. 2124",
-      "firstSix": "Such patients should be considered for",
-      "sha256": "0289feca7c166ba2400a50185f113bd72b7718d7490d1526dba48fd499761230"
     },
     "study/H286s/sentence/c1efb3909e7eb5248e62@c1efb3909e7eb5248e62f6d6c8390052093345c2eee5dbc8405c3a0542317e11": {
       "source": "Harrison 22e",
@@ -424237,6 +424183,1962 @@
           "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
         }
       ]
+    },
+    "study/H286s/sentence/0639fff7a432e54e47f2@0639fff7a432e54e47f22bf982f5780ef63534c6a986fed871d4df5a0a301b80": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "The 12-lead electrocardiogram ECG is a",
+      "sha256": "774ef4692b0003de2e4f62d12b2fdfd779c573e231fe065246396d03bda944ce"
+    },
+    "study/H286s/sentence/e1504dcf5152c75f0ca9@e1504dcf5152c75f0ca91a43eb7a7f7fa4b43edabe5ccae26d67f53105ab240b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "The proportion of painless STEMIs is",
+      "sha256": "a9331e063f738e084c457e2a0a77fc07b76db4473b0517332b6839742d487d8b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2115",
+          "firstSix": "STEMI may present as sudden-onset breathlessness",
+          "sha256": "025a9dad56005bc006f0bb2d5871bd3e2a06a6358516ac83af63eaba870fe684"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2115",
+          "firstSix": "Other less common presentations with or",
+          "sha256": "725f76f9e9c5f6c9999e998916cbbdbd2e934474051cf4a63f493c2a4cc82162"
+        }
+      ]
+    },
+    "study/H286s/sentence/467cd583e13ebe4006d9@467cd583e13ebe4006d94fe59ce00df01a5eaf83717a6cf908997d789d9e2343": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Contemporary urgent reperfusion strategies necessitate making",
+      "sha256": "4266b009ffc65fd423992dd04943897f927a6af00fc440459eb833356f2044fc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2119",
+          "firstSix": "When ST-segment elevation meeting the Universal",
+          "sha256": "619cb59d26b67503f28111263e6c0d8a4aee1687db4475ac0b43f0909860efe3"
+        }
+      ]
+    },
+    "study/H286s/sentence/30d762faa4b21c77de3c@30d762faa4b21c77de3ce3d95c90230104ceb690cfb75eb92774466a9de793e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "Mortality is approximately fourfold higher in",
+      "sha256": "1955bbe6f6e81ae7c7361390dc1be91b17be0443c0c0be56764e1ea2b4a526c3"
+    },
+    "study/H286s/sentence/7dd0993cb8c3bb121a64@7dd0993cb8c3bb121a64dfe312417a62f59577b723b4e1b434c1eacabe681dd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "PHARMACOTHERAPY E ANTITHROMBOTIC AGENTS The use",
+      "sha256": "cb7c10bda5f6abe4dca291f549ab744aed5236fbbee002d6f450a719ce4d9cf8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2117",
+          "firstSix": "The overarching goal is to minimize",
+          "sha256": "d0b79a8814b25945e47d1c92b611f033f6384e65fc07477d1a769379a8a48087"
+        }
+      ]
+    },
+    "study/H286s/sentence/af083a69c0bb801bf368@af083a69c0bb801bf368cb6acac9317d78c620bd5eaf7edb35d6d582b11d8ec6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "TABLE 286 0.2-3 without reperfusion therapy",
+      "sha256": "6cdc26b7ad1ae698c90f013ddc9158a3bb02ee953c9ef6552f83dad544b2e3eb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2124",
+          "firstSix": "Such patients should be considered for",
+          "sha256": "0289feca7c166ba2400a50185f113bd72b7718d7490d1526dba48fd499761230"
+        }
+      ]
+    },
+    "study/H286s/sentence/181e128fd5ae97810549@181e128fd5ae97810549684e041157c212feca5be6a0f50afb998d34e54c597a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "PATHOPHYSIOLOGY ROLE OF ACUTE PLAQUE RUPTURE/EROSION",
+      "sha256": "513fc6c3d9977eae22c3b0d7101d961d8125ef7d15caacf7704813fe430c3f47"
+    },
+    "study/H286s/sentence/71b4183af9c8059a8663@71b4183af9c8059a8663505496d11aa4e690fe94013441fbc39c37df8f831bf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "PATHOPHYSIOLOGY ROLE OF ACUTE PLAQUE RUPTURE/EROSION",
+      "sha256": "513fc6c3d9977eae22c3b0d7101d961d8125ef7d15caacf7704813fe430c3f47",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2113",
+          "firstSix": "In most cases STEMI occurs when",
+          "sha256": "cea2f8edf1092243d7e905ae63c332da99ec97d923eb691ff9cdbdac19524091"
+        }
+      ]
+    },
+    "study/H286s/sentence/9a7fced0149b83ba21b6@9a7fced0149b83ba21b61bce7288bbd6e8e2d607e46cc4867a591a1cbd5dbf8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "Histologic studies indicate that the coronary",
+      "sha256": "f1245cddb254013f70567f75d7065c19237064c3cd247a0c7d2d5ca29dee51c0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2113",
+          "firstSix": "However current clinical data have demonstrated",
+          "sha256": "9d930dcf2234b422c6936497a504c2bbbc2d08adacd7c995289da4621e269729"
+        }
+      ]
+    },
+    "study/H286s/sentence/b1b0fa0957439dc94183@b1b0fa0957439dc941831adafef5d2bb55b88a8ec976754cda8e406beb8304d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "A mural thrombus forms at the",
+      "sha256": "7acf2ce25b61b0508003cea034e7e2f0f745581610ddb5a45dfeaa18a75ab9f3"
+    },
+    "study/H286s/sentence/266b72e74cb82842a610@c895a18556c9ba3b1577985263e9787d4f2dbb0cc405267a0b769a2ba93ab6e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "After agonist stimulation of platelets thromboxane",
+      "sha256": "82794a56c99dfc1da546792e93e34e98419c6ee48de44986bbb4c12dfa54c8a6"
+    },
+    "study/H286s/sentence/fce582498947dc93a773@fce582498947dc93a7733f8a0496537928d53f8a6d4dc013119d4fb8d4a345fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "In addition to the generation of",
+      "sha256": "1994757c341566ffe249b80f67197807083891bfbbb3035cfa952eb6b4ddaa62",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2113",
+          "firstSix": "Since fibrinogen is a multivalent mol",
+          "sha256": "0f3cce795433eb932b0adc42e34ba3e0f72d468f7fd41f188d20d86b79eb452e"
+        }
+      ]
+    },
+    "study/H286s/sentence/6a6234f9c15320399d81@6a6234f9c15320399d817348d607a63af43acb1320ae1cb5e89e0a81c4c5997c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "The coagulation cascade is activated on",
+      "sha256": "eb866176ed8fe19df99248bb350b65c9552f392c90ccbd44400fc7967e6c1a09"
+    },
+    "study/H286s/sentence/ba4ddf6b5b98a2385be3@ba4ddf6b5b98a2385be351be4803b27cc0518d53f5300bd54e24286d17e2dc2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "Fac tors VII and X are",
+      "sha256": "8b3f6d39f53082ddf4084c11e91025c8b27de4f91328bb5f0d87429b729e67fd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2113",
+          "firstSix": "Fluid-phase and clot-bound thrombin participate in",
+          "sha256": "af2a3a4a443e859174a35a8b11a56900081f327c62b367916e6e448943ee8512"
+        }
+      ]
+    },
+    "study/H286s/sentence/38e9ba3dc1c5c6dbdd7f@38e9ba3dc1c5c6dbdd7f1d7f66e88633d6868940664a9ba97354e48fe44e2bdb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "About half of AMI-related deaths occur",
+      "sha256": "7f3ab3315754f2c933b724fb3267619f291f5ed78c734274264b5c352e7b8b7b"
+    },
+    "study/H286s/sentence/c60deaec16fb9b3a20b5@c60deaec16fb9b3a20b5cbf75cbd0e5a8be539d469a6c6e82e22b3505a09e545": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "About half of AMI-related deaths occur",
+      "sha256": "7f3ab3315754f2c933b724fb3267619f291f5ed78c734274264b5c352e7b8b7b"
+    },
+    "study/H286s/sentence/85f1179e64a310abea06@85f1179e64a310abea06446c1df88cf070fe155f9fe15f39f2e00b30eecf1018": {
+      "source": "Harrison 22e",
+      "locator": "p. 2117",
+      "firstSix": "Most out-of-hospital deaths from STEMI result",
+      "sha256": "0ce05c72f5ea0152746378a273af8cb259d644b866dd3708fb4f2e862ef36361",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2117",
+          "firstSix": "The vast majority of deaths due",
+          "sha256": "1afbe849f43eda3d8c38f19f10d1d9bc87f079a7f36773950baeed4757b3a1b5"
+        }
+      ]
+    },
+    "study/H286s/sentence/e5fd4ce1257a3e35563a@e5fd4ce1257a3e35563a0f3d998eace38d5378c3d50154ed73815f180f1d3c6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2117",
+      "firstSix": "The vast majority of deaths due",
+      "sha256": "1afbe849f43eda3d8c38f19f10d1d9bc87f079a7f36773950baeed4757b3a1b5"
+    },
+    "study/H286s/sentence/347d95eb38fbc2071b37@347d95eb38fbc2071b37a1abb6767f35b552c8b0875c7fdab5545764ee625045": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "The in-hospital mortality rate after admission",
+      "sha256": "ff8b7ece180188f026d71f9a9bbf9f70449cc71157eee2bb5fc0765937680f7e"
+    },
+    "study/H286s/sentence/51551259f280a4dff369@51551259f280a4dff3691fca9875d3c7c67f53e86072adb3555dc36aec314c8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "The 1-year mortality rate after AMI",
+      "sha256": "b0fb8da3bd32ee64496261ddf2f7bdd37cdad1b6b7727a6db0971c93dc9d05da"
+    },
+    "study/H286s/sentence/d02266fbba2c57f3f211@d02266fbba2c57f3f2112bf819bcbd57c90c6da79ee8614c88cf5416d37ddb89": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "The combination of substernal chest pain",
+      "sha256": "e5b1fe4991e4831a16702c71d7dfbad2da40c193bd267c0bbbae2f12dfd9be4c"
+    },
+    "study/H286s/sentence/2385507bd73dcc71bc38@2385507bd73dcc71bc38d5e6a4981a6b7a229ec27d77f8ab016cb4b484efa69e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2114",
+      "firstSix": "The pain is deep and visceral",
+      "sha256": "d6c5e69217007261c9fc5122402e02dbc678f02fbe11bedc632ff13faa83b181",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2114",
+          "firstSix": "Typically the pain involves the central",
+          "sha256": "694af40c25c84a2c119df16c41918b72bd9e9ba5eb46700b8dde1332e97ac99e"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2115",
+          "firstSix": "The combination of substernal chest pain",
+          "sha256": "e5b1fe4991e4831a16702c71d7dfbad2da40c193bd267c0bbbae2f12dfd9be4c"
+        }
+      ]
+    },
+    "study/H286s/sentence/72333a92bba0e0731613@72333a92bba0e0731613dd6ffc0d5b5cf636b718b34886168fa13f84eafb30bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2114",
+      "firstSix": "The pain of STEMI may radiate",
+      "sha256": "ba80537c90396f71e68a648b480f2879c0cc5c923cdeaf2f98be38fcbd159ada"
+    },
+    "study/H286s/sentence/10dc636404dac7b830f2@10dc636404dac7b830f275849a0f8e17fbf0a629f66eaf1edfb1e88db4790c1d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Radiation of discomfort to the trapezius",
+      "sha256": "7004448fb10be7fb9b3bf2cf2388cb02aefd3dc82bcc809b29348047e87ced48"
+    },
+    "study/H286s/sentence/feeafc7f174d70140e37@feeafc7f174d70140e375526b09317fb95c0e855222b74f1390b79bc2420baf8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "The proportion of painless STEMIs is",
+      "sha256": "a9331e063f738e084c457e2a0a77fc07b76db4473b0517332b6839742d487d8b"
+    },
+    "study/H286s/sentence/5f6cb9d76cbfddd6e58f@5f6cb9d76cbfddd6e58f3affad5fae9611b4a9cb5c1a823c93e41eaafbaac2e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "STEMI may present as sudden-onset breathlessness",
+      "sha256": "025a9dad56005bc006f0bb2d5871bd3e2a06a6358516ac83af63eaba870fe684",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2115",
+          "firstSix": "Other less common presentations with or",
+          "sha256": "725f76f9e9c5f6c9999e998916cbbdbd2e934474051cf4a63f493c2a4cc82162"
+        }
+      ]
+    },
+    "study/H286s/sentence/88111e618649de63d0b2@88111e618649de63d0b2d7163603c7c679e3394f4d95cb1df0e32bb21ea608d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Other less common presentations with or",
+      "sha256": "725f76f9e9c5f6c9999e998916cbbdbd2e934474051cf4a63f493c2a4cc82162"
+    },
+    "study/H286s/sentence/1e42fbc96798ced52615@1e42fbc96798ced52615d8f9c722cf0ebe49f3c935510b6aa2d7213cfa090215": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Although many patients have a normal",
+      "sha256": "eed90ddf13761fe870f6f09eb40b9badc3b26e95fe1c8f6ad93e9349555a5a4d"
+    },
+    "study/H286s/sentence/e20a33706d52c4620766@e20a33706d52c4620766fffb70481e1ef724d45c63ed22d3fff21b990749a18e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Although many patients have a normal",
+      "sha256": "eed90ddf13761fe870f6f09eb40b9badc3b26e95fe1c8f6ad93e9349555a5a4d"
+    },
+    "study/H286s/sentence/dd883160ce81acd1b349@dd883160ce81acd1b3493c2dcaea859562a0d8dc09d6b6a83317e1a017666ad3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Tem perature elevations up to 38",
+      "sha256": "e2e509fc709cf53f735e813f056992e78ef7f0b86180b1945400f9c598b5f4c4"
+    },
+    "study/H286s/sentence/339f9002f118e7a0509e@339f9002f118e7a0509eab7a192343f0c10bafdb975b8c728da6beecad6a2a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "The nonspecific reaction to myocardial injury",
+      "sha256": "4a9e004654cc305e3d656d425054a26f013768a7505114b1a37f4eaab4615986"
+    },
+    "study/H286s/sentence/ea098759f8d033e7fb75@ea098759f8d033e7fb751ff10c65d686688787f16eae2eebaa1b3885ea0ea020": {
+      "source": "Harrison 22e",
+      "locator": "p. 2113",
+      "firstSix": "The 12-lead electrocardiogram ECG is a",
+      "sha256": "774ef4692b0003de2e4f62d12b2fdfd779c573e231fe065246396d03bda944ce"
+    },
+    "study/H286s/sentence/5c5072233e4df8ad91c9@5c5072233e4df8ad91c9b53a0277b94b61daecbf002b5e11e7536afbe694d716": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Contemporary urgent reperfusion strategies necessitate making",
+      "sha256": "4266b009ffc65fd423992dd04943897f927a6af00fc440459eb833356f2044fc"
+    },
+    "study/H286s/sentence/e7cd952973bcbce6d10b@e7cd952973bcbce6d10b68d69069eeea41c1d76957fbc56a8ef71cbfa48bf48b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "In practical terms the high-sensitivity troponin",
+      "sha256": "952767023a032471c527c1c5f6fec661b63826a2a72e35e7a70c7b441fb08b83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2116",
+          "firstSix": "Contemporary urgent reperfusion strategies necessitate making",
+          "sha256": "4266b009ffc65fd423992dd04943897f927a6af00fc440459eb833356f2044fc"
+        }
+      ]
+    },
+    "study/H286s/sentence/bb004c01e272b77a1deb@bb004c01e272b77a1deb493bbe115ff8147ad62176787c944b580c4e0668fac7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "TABLE 286-2 Electrocardiographic Criteria for ST-Elevation",
+      "sha256": "de6489c24ba0ce6b87a5d24ecf6068ba668c0fa93185548315181122461db623"
+    },
+    "study/H286s/sentence/b07cd6931f024b039e60@b07cd6931f024b039e60082f4e788873e5deb0626a94da47bf77bbc65bc30132": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In all leads other than leads",
+      "sha256": "85b18bfcfb4a45db003d97f592f7c811982154985ed3be5f5ae53f10a69285fb"
+    },
+    "study/H286s/sentence/066d85d3915f10ed8b90@066d85d3915f10ed8b9095372fa636747f0a3a03f568313da98beb07b26d692a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In all leads other than leads",
+      "sha256": "85b18bfcfb4a45db003d97f592f7c811982154985ed3be5f5ae53f10a69285fb"
+    },
+    "study/H286s/sentence/7b38f0752f1095bded08@7b38f0752f1095bded08b5085d8333d38e391c4fe6b30cb7ecd9d7ec264ddce3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In leads V2 V3",
+      "sha256": "2cdfd0d614c23f494ed39fb586e7ae75d0b92d9f02af0fdef031dd21e2d339d4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2119",
+          "firstSix": "0.2 mV 2 mm in men",
+          "sha256": "7bfc84354ee03cef8bc9878ecc546ddb9038395a6782ccd75ca9a8e4e488bd2e"
+        }
+      ]
+    },
+    "study/H286s/sentence/960eb105c4848bde1eb0@960eb105c4848bde1eb0243bacbc864964ec04baa8642d62ad1da603aff72729": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In leads V2 V3",
+      "sha256": "2cdfd0d614c23f494ed39fb586e7ae75d0b92d9f02af0fdef031dd21e2d339d4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2119",
+          "firstSix": "0.25 mV 2.5 mm in men",
+          "sha256": "f9ef2d992a2e2b71d388b8ac18d8a26434bdeb819c19390ece9ca9e6f60ec038"
+        }
+      ]
+    },
+    "study/H286s/sentence/467133c7d8317913eabe@467133c7d8317913eabe3838e6909f28840af72a75fec1bbd4e985eda479bcf5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "In leads V2 V3",
+      "sha256": "2cdfd0d614c23f494ed39fb586e7ae75d0b92d9f02af0fdef031dd21e2d339d4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2119",
+          "firstSix": "0.15 mV 1.5 mm in women",
+          "sha256": "6550c3c09e46f73d6cf13ae6b6a9b1df05ae851ab61bdb7768783fea069739be"
+        }
+      ]
+    },
+    "study/H286s/sentence/bf50a253d4baf60a3ea0@bf50a253d4baf60a3ea0830fd425573b26129cee8f700c893b4097f2971597ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Acute Myocardial Infarction types",
+      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
+    },
+    "study/H286s/sentence/40ac8106df1c7df427cc@40ac8106df1c7df427cc9ef66272c9dd4fa76eb6628297a0f2b8f44b8d55a61c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Acute Myocardial Infarction types",
+      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2116",
+          "firstSix": "Cardiac-specific troponin T cTnT and cardiac-specific",
+          "sha256": "2d83d804f36ff0ce3b73aea84116b0747bbba5cfc85f164bb0601a13fe023298"
+        }
+      ]
+    },
+    "study/H286s/sentence/1ebc883ba05b18035c58@1ebc883ba05b18035c58b4aedd071aa996d4fdd45a1b728a6f3a3801ebd87a5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Acute Myocardial Infarction types",
+      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
+    },
+    "study/H286s/sentence/133414e9b2e00ceaac0b@133414e9b2e00ceaac0b9e95505701c2710283a38105d0127aa7f2d75209f80b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Acute Myocardial Infarction types",
+      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
+    },
+    "study/H286s/sentence/3fd4f3e5aa05dcdd0f91@3fd4f3e5aa05dcdd0f91cae7e0581a5c595280ef46f1c082b3ed52cbb2ba4b8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Acute Myocardial Infarction types",
+      "sha256": "6007e0292cf4781ec10e1a5f8bba2ba1f699dadeeb9f0320264d69207d609966"
+    },
+    "study/H286s/sentence/ee287bfb3eb55bfc0dcb@ee287bfb3eb55bfc0dcb0403e21edac55c37d1158a9e374cc3c3c9b096808448": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Evidence of an imbalance between myocardial",
+      "sha256": "10f0ede6ceb7d8dcc9c66e0ada95821dce1e30ef0b6054ed4bdc989d309f40a1"
+    },
+    "study/H286s/sentence/dc5563322a7c1b52afa0@dc5563322a7c1b52afa0c83b5c0f840f689bd26bfcae1724c25ef6f06d992880": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Cardiac death in patients with symptoms",
+      "sha256": "d8daf7ac6c0e25345d6e76f01255095da2fda8789896f529289d6bcd9d8ce39f"
+    },
+    "study/H286s/sentence/effaa0cb3aaa1d6cb030@effaa0cb3aaa1d6cb03061214a888acf2c1875a4382a4ec7397a7af8abc7cdd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Criteria for Coronary Procedure Related MI",
+      "sha256": "a543639723a2bdfe8492a0121d88b3598ee9b3f24a26310bc561119c1deaf108"
+    },
+    "study/H286s/sentence/927b24beed8e93e518e8@927b24beed8e93e518e8d5929f77e4b10dcf87bc7fdab497f1fc0e0d8ae28f91": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Other types of type 4 MI",
+      "sha256": "fa95d798d4964571446e90d685b681e7922cf113d15ae99238c83dfff146ff63"
+    },
+    "study/H286s/sentence/3b261dc158cd8ff923db@3b261dc158cd8ff923dbecd85cf837814d402158cd3dadeede5cc25ae06bb63f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Coronary artery bypass grafting CABG related",
+      "sha256": "b7d70078ec3eff499e418a3b1731a14de06de6d843923a1a7bc6bf89231d6ae4"
+    },
+    "study/H286s/sentence/e3227926544383b79368@e3227926544383b793684481fca63c978664f2122c4a426228b1f5cdebb226de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Coronary procedure-related MI 48 h after",
+      "sha256": "75a6e071fe3e551f8de8ef3802cb8fff4f98260d887b9ab93f9a2fc5ea0046a7"
+    },
+    "study/H286s/sentence/20efeaba5a314c497681@20efeaba5a314c497681af4a5386e07716ba1ea060a57d0af25849c8b45100e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "In addition they must have at",
+      "sha256": "95624cc58ab0c73a804ff06204cdbbb24bcf51170e0e3832be884750a243461c"
+    },
+    "study/H286s/sentence/2581e5dd9be14e2d8842@2581e5dd9be14e2d884240bb6113015aa27b244fe886217248877e068137fe20": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "In addition they must have at",
+      "sha256": "95624cc58ab0c73a804ff06204cdbbb24bcf51170e0e3832be884750a243461c"
+    },
+    "study/H286s/sentence/d96694a7ca29acaa2b28@d96694a7ca29acaa2b288394ea2a4cd3eb725d109cb63d72720d2fabf3e3d49a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Because of its more rapid decline",
+      "sha256": "cc0aa82a90b4aaf688780614a9602d67e4a95b100d00dee1cfe4cf7b8650061b"
+    },
+    "study/H286s/sentence/a031d0e7fe39bbb90771@a031d0e7fe39bbb90771e0f858f681151712ffdb948e68cd965a9f8b40e19bcd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Levels of cIn and cTnT typically",
+      "sha256": "cd11b1f3e9067b4764dfb777095755743e31503d04f86c707efe7fbc92a66dd7"
+    },
+    "study/H286s/sentence/07559590bb887c069830@07559590bb887c069830fd1f9eca8b9131ca68243655025fc7ec6777bcb50806": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Because of its more rapid decline",
+      "sha256": "cc0aa82a90b4aaf688780614a9602d67e4a95b100d00dee1cfe4cf7b8650061b"
+    },
+    "study/H286s/sentence/4e1dc19f6e258ee7e8a6@4e1dc19f6e258ee7e8a6546f6e006dcafb8ecefbdea2f8ca2a6c6bb0185cf760": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "A ratio relative index of CK-MB",
+      "sha256": "a6940ef7c64bfa826c0853108a0371fc0025f9ce1b2e7bb2c7aa9f886ad844a5"
+    },
+    "study/H286s/sentence/a4877923cfae65af9e64@a4877923cfae65af9e642f61e3c389dd0eef1fe19888dbadecf3edce6fafbaae": {
+      "source": "Harrison 22e",
+      "locator": "p. 2117",
+      "firstSix": "Zone of necrosing myocardium Troponin free",
+      "sha256": "398e42ecd2ac469039065a010f471260f95d8a719aba971683def6b95818f373"
+    },
+    "study/H286s/sentence/90d58b802a8f4d85faf4@90d58b802a8f4d85faf4f626d98eaadcc0fe3b5b12d00778d036f0146ead9cec": {
+      "source": "Harrison 22e",
+      "locator": "p. 2117",
+      "firstSix": "Zone of necrosing myocardium Troponin free",
+      "sha256": "398e42ecd2ac469039065a010f471260f95d8a719aba971683def6b95818f373"
+    },
+    "study/H286s/sentence/bb6b9a08edaee1c1f5e3@bb6b9a08edaee1c1f5e33195a0f6ef2ada81d1936edc008e0e46abeb0f54e1e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2116",
+      "firstSix": "Recanalization of a coronary artery occlusion",
+      "sha256": "1090a0e0b0822f89de1883e2f0be1fac393f71e9fc11364bc659f354eb44a054"
+    },
+    "study/H286s/sentence/a2a07828fffa99676f5f@a2a07828fffa99676f5fcfa6b278014241e3d745ad826a829513ff49cc9f1004": {
+      "source": "Harrison 22e",
+      "locator": "p. 2117",
+      "firstSix": "The overarching goal is to minimize",
+      "sha256": "d0b79a8814b25945e47d1c92b611f033f6384e65fc07477d1a769379a8a48087"
+    },
+    "study/H286s/sentence/98f1df604ee450f7cfca@98f1df604ee450f7cfcaaae01f6c035864199e07fb0e24662fb6d9e4e2d86ded": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "PHARMACOTHERAPY E ANTITHROMBOTIC AGENTS The use",
+      "sha256": "cb7c10bda5f6abe4dca291f549ab744aed5236fbbee002d6f450a719ce4d9cf8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2118",
+          "firstSix": "CONTROL OF DISCOMFORT Sublingual nitroglycerin can",
+          "sha256": "7d55bc642285cb335f697ad4c1397dae310847d4b9b445f6bf04c8a716ca3000"
+        }
+      ]
+    },
+    "study/H286s/sentence/61824c5c037a0cf223b7@61824c5c037a0cf223b7163b29f438a1f6a3946ae38a34445d57f1c846b3fb86": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Rapid inhibition of cyclooxygenase-1 in platelets",
+      "sha256": "9cfb952f1d42d30ad5e85f965a949f715a47b5d1c7bc7dce5e448496f1fa5bac",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2118",
+          "firstSix": "This measure should be followed by",
+          "sha256": "60950142c3d20290cb62f54ca9af86545b4cb4a2a3ea7c8db036d63cdc852397"
+        }
+      ]
+    },
+    "study/H286s/sentence/fa69890195d7a5740b6f@825136167b52027585c48f9ee8c22c3a4a27bec60d349df7af4b812c257391a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Rapid inhibition of cyclooxygenase-1 in platelets",
+      "sha256": "9cfb952f1d42d30ad5e85f965a949f715a47b5d1c7bc7dce5e448496f1fa5bac"
+    },
+    "study/H286s/sentence/a0a188ba992c8ce0cb2b@a0a188ba992c8ce0cb2b40684449be93884802c35518b201986ce157a16f17dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Data from nearly 20 000 patients",
+      "sha256": "e6a992914607afbf29c1a31318b05b5b1673b30e76c7b90588edea7603bc6c3c"
+    },
+    "study/H286s/sentence/20ba29f7bb77f0adc6a1@20ba29f7bb77f0adc6a1e0b6714245368594fb6cc0c445027a5d6c8b27a43177": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "In patients whose arterial oxygen O",
+      "sha256": "b17096c9d4f2ebcc9eca84f25f3fbd0f0ecef2ff542175c21a40d5f512998037",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2118",
+          "firstSix": "However when hypoxemia is present O",
+          "sha256": "9af8e9fa98a8d585f47e788dfb562a8ea0737d2cb39231e9ff85a859eebc2688"
+        }
+      ]
+    },
+    "study/H286s/sentence/0167da191ccbbfe445ae@0167da191ccbbfe445ae89cd22e1c9bad5ed65ea40916fa88a1ca53e7aebd1f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Up to three doses of 0.4",
+      "sha256": "5ff2ad57f587f19d0d63db4afee316c120674d2d34234f817a9fa51e03d069f6"
+    },
+    "study/H286s/sentence/7224bf4fac23987d5002@7224bf4fac23987d50025c0feb6c6ea16302b4e5d7f3447daceb83bff7a51820": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "In addi tion to diminishing or",
+      "sha256": "0c128a65073c9b936f76f8b08d19658f3537b127391d6627853be175d19737fc"
+    },
+    "study/H286s/sentence/cc15df38db600e5ad87d@cc15df38db600e5ad87d70c2bf7719689d9733f45ce16468dde38799acaacd09": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "In addi tion to diminishing or",
+      "sha256": "0c128a65073c9b936f76f8b08d19658f3537b127391d6627853be175d19737fc"
+    },
+    "study/H286s/sentence/446b6a9389b0d8c54740@446b6a9389b0d8c54740adcca2a61f9f44e18045bf3f83116eab3247cd63f4ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Therapy with nitrates should be avoided",
+      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2118",
+          "firstSix": "Nitrates should not be administered to",
+          "sha256": "057ced287931c6baaa60069e8e7b29b4133e3f4d8c6e325af1c18a6519b982c5"
+        }
+      ]
+    },
+    "study/H286s/sentence/c4b0d7b1bbeff2f5a766@c4b0d7b1bbeff2f5a7669471da4af40c02b3db3fc9aa3092a90e0eabfacf198e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Morphine is administered by repetitive every",
+      "sha256": "38f961851c832c86fef7e8772dfc29732cdbaf8334e7e1f64bad29966a7b27b5"
+    },
+    "study/H286s/sentence/0f4c985eecbc6c095273@0f4c985eecbc6c095273509a7bffb158ffe676f5a88c1dd4dcbae569a1df6c32": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Morphine also has a vagotonic effect",
+      "sha256": "282e8d8592dd357b6827569c7c53ec53f837651b1be01c47cbf202d00f35e0dc"
+    },
+    "study/H286s/sentence/fc5fc1ac6266349d44de@fc5fc1ac6266349d44deb01087eb1a7167e94f453c42525c856983db4730ce6f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "These side effects usually respond to",
+      "sha256": "82a5826f759adf608c0e43ba755c3df2e569f78491a5cb81237d1ad4f311c800"
+    },
+    "study/H286s/sentence/5143a209b0719bc889b5@5143a209b0719bc889b517e14e2b4378c59aacb3e72f46cd597636277e137b15": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "Glucocorticoids and nonsteroidal anti-inflammatory agents with",
+      "sha256": "6c09404daee601781227bc14024e92f3535cb3a4cecb09fa1f9eeafa3e6b4791"
+    },
+    "study/H286s/sentence/776d0335d490456ec7a9@776d0335d490456ec7a97402b4f120c2fdbeb33d750284c81060777a99307b2f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "They can impair infarct healing and",
+      "sha256": "c3df4101784e4e72ffda6bddfe30d1ffbc0e3ad692fd39fbc161807e6ff33863",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2119",
+          "firstSix": "In addition they can increase coronary",
+          "sha256": "d369287017840afed9703510a35a5fe7e3c1e1edc492b083fa036e2562cec4ac"
+        }
+      ]
+    },
+    "study/H286s/sentence/755510e8a1504394c50f@755510e8a1504394c50f6f8a8d9848686ced02273e18bbc4768e37695664195e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Therefore the routine use of calcium",
+      "sha256": "d99810b0dc624f3988efe520b56200e70e9a183cbe9cb1b5c19db8b27d3cc924"
+    },
+    "study/H286s/sentence/91fcfa39d89d510278a5@91fcfa39d89d510278a557a1aac8100487152de4a9c6c8db5abc4e5d73d66bd5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Results of multiple trials of different",
+      "sha256": "d3267da72b5f803a19a7ea91c855b0a2d2ed208e4ffea36315f4d21cb088708b"
+    },
+    "study/H286s/sentence/7792860e6079ebb6bfac@7792860e6079ebb6bface77e9422efc3d0408462266c2a2b080bc2bc5e1d884f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "However a subsequent large randomized trial",
+      "sha256": "fb3fc017d1d43c333bcbffb09255698d16a22c06d0134c0d5bf6e24875719e52"
+    },
+    "study/H286s/sentence/5fec9a6a5b6d04238696@5fec9a6a5b6d04238696a45066723b411e044cfad91132ea68ccc7b702e2ebf5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Use of intravenous nitroglyc erin may",
+      "sha256": "881de7906ba067593f38f9f5387973678c4d4c061e21d09573edf85e61744ed7"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@b5b6de20316b70af4b5894c434ec40e2e6b36ae74625adeb62030253eea45528": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@405bdc0e483e6fb77fcb9bb41b01c67dd1f06637f8ce69890aa2d67661867054": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@8e9c208ccf31d534b2f455772b5ba9b748d8d387691d9f8d5fcc18440112bacc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@b73891706249ecad15378091bbb4ac497c09e6a26ba9cd6650dfb4d41789124b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "Primary PCI is also preferred when",
+      "sha256": "1c39d4db6be1f4fa38c6e2ab87ce09bf7f36cbeed424433be450d5a2f51e1e02",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2120",
+          "firstSix": "2120 been present for longer than",
+          "sha256": "250a754ea2719160ede9298dd160d1a545f7a769f7ad0d4c417891f549f1d869"
+        }
+      ]
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@b11869114ca5ec17b2a6069150f885be4cc2fa5e5d221fb458ac46302b0119b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Contemporary studies PRAMI CvLPRIT COMPLETE provide",
+      "sha256": "95b4ffc979da174bd205828f3a49ed75e3dbe8a17b886867faccd5ec30ac5dd0"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@b1082cce219e1019df605faa8343631e6bfdf9b6eca90f2b54c4bbf583873975": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "In contrast among patients with cardiogenic",
+      "sha256": "9acf7c85bb5a3870e4553aee11cceb3a89afce52fdc00e0be54b08f8c101f1d6"
+    },
+    "study/H286s/row/3dc44ddabe9d30401e43@737f5300556c2aed3399b6ad704e65fbe8a4cf7cda42d91bdc36399400a7d586": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "In contrast among patients with cardiogenic",
+      "sha256": "9acf7c85bb5a3870e4553aee11cceb3a89afce52fdc00e0be54b08f8c101f1d6"
+    },
+    "study/H286s/row/3d4574ed2b05a8155fdc@b412dfd25c63fe58aa1aa670c2cc6620a9cbd6f276c3fdb0417feeaff57d4fb2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "More over transfer to a PC",
+      "sha256": "4c5bbdc40adc592a43056f604adb0f5b96c6464ffecd332d8240b94e5200f8f2"
+    },
+    "study/H286s/row/3d4574ed2b05a8155fdc@0f0746e5f3eede63ecb2f61a56be5a1029a629476bd71009ff2721cfa9762ebd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "In patients who have been treated",
+      "sha256": "714a440a001cdf0a7d2db4142a598bc15bb18d28e479406b9fb6a50ea6ea7877"
+    },
+    "study/H286s/row/3d4574ed2b05a8155fdc@c0d39376d8b6e9ef90a94037cc5839f29bcc1cfeb6e0281327dfd405f400f4b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "More over transfer to a PC",
+      "sha256": "4c5bbdc40adc592a43056f604adb0f5b96c6464ffecd332d8240b94e5200f8f2"
+    },
+    "study/H286s/row/3d4574ed2b05a8155fdc@2582b121a51d18b1471def1c77fb3b65780fa0c8bb0c7ce0f892cb354777fd05": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "TAngiography and revascularization should not be",
+      "sha256": "e09c224bf9bba0eef3d4b0758e042ae42d073e1fa3e12eed4cdf2cd251db5362"
+    },
+    "study/H286s/row/3d4574ed2b05a8155fdc@f9093e2213e1b242899ea66e21fc78b9d45af53b3fc5cf2311bdb3729c2a9390": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "study/H286s/sentence/3b66fb852cd132e71321@3b66fb852cd132e71321c500fd144c2429eddcc29d5ee6652e15e63d8c26eeff": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/H286s/sentence/04357824e459d91c1f79@04357824e459d91c1f79fbf14044601346ddd578da523c2cb382ffb9ad860f13": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/H286s/sentence/01761c3d368bc4afd6b8@01761c3d368bc4afd6b807490452136f621f00e206d65dd508183777539bb3a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/H286s/sentence/6e5fdcc458216010b6fe@6e5fdcc458216010b6fee79ebb4f6d9254cc78995e279b9ab627e023a7b055f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/H286s/sentence/801a18d65471f4aa9570@801a18d65471f4aa9570f4cce9de9ca733ea72e14e11dabcbad82c46f8a13663": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Clear contraindications to the use of",
+      "sha256": "4303574f22bbbe94b164ba26f773bf25b4ba4d39d82c76ec9632814a38fdad10"
+    },
+    "study/H286s/sentence/c25dacb38283bba44a50@c25dacb38283bba44a504c9c28411985aafbae9745fbaab8f469b0d8bbbb737c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Relative contraindications to fibrinolytic therapy which",
+      "sha256": "96816a7d2a72192cf49717b8d6d5e0d8eb316f354edd788503b421f754918e36"
+    },
+    "study/H286s/sentence/d9a297c66e6344fa5383@d9a297c66e6344fa5383de1344b3100f18254ffb23f90b9b86f84db32dc8a3c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Relative contraindications to fibrinolytic therapy which",
+      "sha256": "96816a7d2a72192cf49717b8d6d5e0d8eb316f354edd788503b421f754918e36"
+    },
+    "study/H286s/sentence/469f4f9636d3f923df49@469f4f9636d3f923df4901fe432b9b271941a24945ab9fb46ef70b8aa4a16a14": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Relative contraindications to fibrinolytic therapy which",
+      "sha256": "96816a7d2a72192cf49717b8d6d5e0d8eb316f354edd788503b421f754918e36"
+    },
+    "study/H286s/sentence/731a5b2742fa707a5f66@731a5b2742fa707a5f667fe42ceeb06e173532a12a922b0ca9749ba83e0def8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Relative contraindications to fibrinolytic therapy which",
+      "sha256": "96816a7d2a72192cf49717b8d6d5e0d8eb316f354edd788503b421f754918e36"
+    },
+    "study/H286s/sentence/59aa3b2586ae86a8fe4d@59aa3b2586ae86a8fe4df0679576011c339d061678b29b92161d87b49f48a875": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "Hemorrhagic stroke is the most serious",
+      "sha256": "87b0a806368098870d9e641017466cd9003888ee2b63820df6ef8305cb88a148"
+    },
+    "study/H286s/sentence/36ca8011e768e58740a8@36ca8011e768e58740a8c3ee7abbbfa3ba7e325304951bc87a325cbce40518a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "This rate increases with advancing age",
+      "sha256": "24e53c5697b241f2cf1743cd1cffb4bba36eb9e99c15ddf12e36f002c5719e34"
+    },
+    "study/H286s/sentence/6f3260e9323831e2cedc@6f3260e9323831e2cedc0bda0311d770809152de591a6ebe7d4f9744528e5840": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "While advanced age is associated with",
+      "sha256": "db6f8465df6e31ecbbb71b63fe63ff8f69f5ebb96f7651ff81249e5a48327d5f"
+    },
+    "study/H286s/sentence/9813518778f4ddc3a42d@9813518778f4ddc3a42d723e4b70156a7b40f381e5235c819cdc56c18b103df9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "PHARMACOTHERAPY E ANTITHROMBOTIC AGENTS The use",
+      "sha256": "cb7c10bda5f6abe4dca291f549ab744aed5236fbbee002d6f450a719ce4d9cf8"
+    },
+    "study/H286s/sentence/2ef7a00bc5ff5fd43379@2ef7a00bc5ff5fd4337993c84fa09dc1ecc1df08ae03e47d985cdb81143919bf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Inhibitors of the P2Y ADP receptor",
+      "sha256": "2ce7d3822d554efdcfa84e4e0e404301de78e487cb3cea9f86e9155cd206d72e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "The addition of the P2Y inhibitor",
+          "sha256": "336d746cc1478c7436201230ee42542e44e0f5f1a9afedcf9202ff9acff02864"
+        }
+      ]
+    },
+    "study/H286s/sentence/d7d1ff27b2fad7139868@d7d1ff27b2fad71398687150ee1d1631e938e5f2df9ec33263f301d9478828b4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The addition of the P2Y inhibitor",
+      "sha256": "336d746cc1478c7436201230ee42542e44e0f5f1a9afedcf9202ff9acff02864"
+    },
+    "study/H286s/sentence/265ecabcb5ddb44f5551@265ecabcb5ddb44f555112971c87c917e6ebe89e440fef7af65767c6dab1b525": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Third-generation oral P2Y ADP receptor antagonists",
+      "sha256": "f4418b6f19b9c042b9820cd746faa877c478b823332354773fd5664688b6b765"
+    },
+    "study/H286s/sentence/90bb07653cd5352df606@90bb07653cd5352df6065457af710df5a7b733832ef2804bd8734a6bda5d39de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Glycoprotein IIb/IIIa receptor inhibitors may be",
+      "sha256": "08261d32c5c311ee6396530ea66d434d642aa414e91102c31d7edf1694da8b8e"
+    },
+    "study/H286s/sentence/a4d78d27dcff237fc8fb@a4d78d27dcff237fc8fb2922a4a7ad28842f02e3935c807393e1b71716a83e18": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Use of UFH is recommended in",
+      "sha256": "c6a151670ed63856500f051da5352a2d28183ec3673508414dec1c59afb01caa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "The immediate administration of intravenous UFH",
+          "sha256": "316bd6df82028739ad4bb8aa0448a4246394511de79cb2f07dd738eb1b2607b3"
+        }
+      ]
+    },
+    "study/H286s/sentence/9ea0402f170bba8f98b3@9ea0402f170bba8f98b3b4cf5f140f1e7c77ba673fddce9f3876b545d1d83292": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The recommended dose of UFH is",
+      "sha256": "b83440032505f7404a0a07c5ae7657f3be4020dbe2bcd95028bb351a5a3f7a54"
+    },
+    "study/H286s/sentence/cad7236fdfeef4d2d9d0@cad7236fdfeef4d2d9d05f6d243bff0a868934c14093a94b8b6d36b64c4e7948": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The recommended dose of UFH is",
+      "sha256": "b83440032505f7404a0a07c5ae7657f3be4020dbe2bcd95028bb351a5a3f7a54"
+    },
+    "study/H286s/sentence/729d8bd3a5c31755b92d@729d8bd3a5c31755b92d0aef17f6cbaf4ae0551b3dc854f1f334b7d9e31d25f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The activated partial thromboplastin time during",
+      "sha256": "b0ba6704bf2830cc3ee482744a9bfca3e46c1529a174e02d86f61a7cf75a4d86"
+    },
+    "study/H286s/sentence/c5a1b1a7cd2f94c21626@c5a1b1a7cd2f94c21626e5ea128ce5d85338a27ebcf93a6d8a80d85e21630bcd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Enoxaparin has been shown to reduce",
+      "sha256": "5270f6a5dae9d310e586ce423597bb25d838dff5d373d2a0086525d5924e30b9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "Treatment with enoxaparin is associated with",
+          "sha256": "4205fb354490f31f90c377b3be771b9a76cbd20755f35328d989c4123a51f45e"
+        }
+      ]
+    },
+    "study/H286s/sentence/e5a61b5e67f4475ba529@e5a61b5e67f4475ba529d0831731dbe184180810ef60a6450294d3b8b59202bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Bivalirudin is an alterna tive to",
+      "sha256": "32031210e27bf95b9a32ef86787352db904262c6d79d7ee5621355f6b8972e5c"
+    },
+    "study/H286s/sentence/bf337d19db1f7ebb4e65@bf337d19db1f7ebb4e65fa2b9f2d0ef7c245e16313a0ebab2dc0467946ca9ad8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Bivalirudin was associated with a lower",
+      "sha256": "053d50cf730529abda267202c22ceede7a824e42a18f72efd13fc1165674a14c"
+    },
+    "study/H286s/sentence/2f3ff63c057fab576177@2f3ff63c057fab5761771750c0f4018a584fa74617b0efcf832b47874ba6463c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Owing to the risk of catheter",
+      "sha256": "bd57c3cbb0423d8eb19af97cab9de27fdc9fe21c259844a058335c6e73bdabc0"
+    },
+    "study/H286s/sentence/435b5cef341e47f96f7d@435b5cef341e47f96f7d5a0715ae150e1f58ccf3f9153d0e2f1062381eeb3599": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Owing to the risk of catheter",
+      "sha256": "bd57c3cbb0423d8eb19af97cab9de27fdc9fe21c259844a058335c6e73bdabc0"
+    },
+    "study/H286s/sentence/3f3457e3d06c95f828ba@3f3457e3d06c95f828ba5da0bd6a6d11f61e7f256ff27de19872f342c90a23ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Oral beta blocker therapy should be",
+      "sha256": "3e7cb0867acca9caae1f77a81a1910e6d1e7197e3ed22e1702417fee1c964848"
+    },
+    "study/H286s/sentence/ecedbb9c88b836a21863@ecedbb9c88b836a2186321fd34a67dc916928d39269ea86d1b06a817ff39e6b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Oral beta blocker therapy should be",
+      "sha256": "3e7cb0867acca9caae1f77a81a1910e6d1e7197e3ed22e1702417fee1c964848"
+    },
+    "study/H286s/sentence/6746227469b1a39cb267@6746227469b1a39cb2670e988415f905b3fe9226557864f532cf50ce536b7ff7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Oral beta blocker therapy should be",
+      "sha256": "3e7cb0867acca9caae1f77a81a1910e6d1e7197e3ed22e1702417fee1c964848"
+    },
+    "study/H286s/sentence/2df7e0b972a46391efd6@2df7e0b972a46391efd6f94ef35013f2d9fa94cf5421f426322048ca6f52bdb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Acute intravenous beta blockade although no",
+      "sha256": "4bc296322cca1ead2ddbe6a9ee9d3449fb586e603d23044a4e6fde707102fe95"
+    },
+    "study/H286s/sentence/43b49dab16e2b290ad59@43b49dab16e2b290ad59b778dc2cb63a0fd0836a529c3fbbd07829e3f771d3bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "A classification originally proposed by Killip",
+      "sha256": "73d3a37cfce6f16416a6699d476b365f293678013adc7b847d8a3d8dacf20858"
+    },
+    "study/H286s/sentence/cef4ad5a191f55ee6939@cef4ad5a191f55ee6939624a1b407096a3f399a84a7b1755ece8c6b0515b0e27": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "A classification originally proposed by Killip",
+      "sha256": "73d3a37cfce6f16416a6699d476b365f293678013adc7b847d8a3d8dacf20858"
+    },
+    "study/H286s/sentence/bd5f72d07c1027417a03@bd5f72d07c1027417a03fa89aa9600806e873e1df5ffe06b773681739a7a90fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "A classification originally proposed by Killip",
+      "sha256": "73d3a37cfce6f16416a6699d476b365f293678013adc7b847d8a3d8dacf20858"
+    },
+    "study/H286s/sentence/76dcb994137d4da2b9c2@76dcb994137d4da2b9c20ca321e2bb7df5fd49765f99310ceb655bbeb4c77c32": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "A classification originally proposed by Killip",
+      "sha256": "73d3a37cfce6f16416a6699d476b365f293678013adc7b847d8a3d8dacf20858"
+    },
+    "study/H286s/sentence/ecb6ae52b55568dbf74c@ecb6ae52b55568dbf74c67a73d376aa9146e4d40087bc99cddb6670427b10458": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "A classification originally proposed by Killip",
+      "sha256": "73d3a37cfce6f16416a6699d476b365f293678013adc7b847d8a3d8dacf20858"
+    },
+    "study/H286s/sentence/015b1e82b92be3d3ed8b@015b1e82b92be3d3ed8bf29eb6f32302830acb41f69050ddb18ebb26f3eada92": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "With advances in management the mortality",
+      "sha256": "b6466587a907bb55a14e0c77e8390b64c55b7b263f1da031d1bfaa6f234bec86",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "one-third to one-half",
+          "sha256": "3eef13ea53ac33470c73808c53ab1825423fcb388d3768139fb4bebac5416ae0"
+        }
+      ]
+    },
+    "study/H286s/sentence/e9fb54f95320b7fd06f3@e9fb54f95320b7fd06f39f71f6896707de9ba8537842024ae61a50b57ed826f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "However the mortality rate for patients",
+      "sha256": "14229c62631cb75f53bb8ceab1624ef1d19417499bfeb5cf926e966952b94744"
+    },
+    "study/H286s/sentence/8a764940fcdb63c14f00@8a764940fcdb63c14f00545c33c8881e4a5ad149a82f78c3cfedb60845e64c0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "E CARDIOGENIC SHOCK Prompt reperfusion efforts",
+      "sha256": "fa59597eb5999f4ab4b5279e7e46ea0b9070eb5d651112257ca13aae2517325c"
+    },
+    "study/H286s/sentence/b0248193348fe258dee3@b0248193348fe258dee3f42aca114d2acb4039202baba2a4cd96bddd3f53fe9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Among those who exhibit cardiogenic shock",
+      "sha256": "7df1f9a70a6d210ede162f4b1aabff2844af68d25bec95b0e9d3f6ec71061b14"
+    },
+    "study/H286s/sentence/8c6a227b31527bc637d3@8c6a227b31527bc637d3308cb189b9d73d0e2301308f7ee4c89ab3f5c460eed1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Some patients with STEMI have markedly",
+      "sha256": "0fa993637c8d9113563c4ec0a837b7830bcb96bba95fc56723dd21080abf3f0a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "The former patients usually benefit from",
+          "sha256": "4de043e0569953f75acab42a0ed3d043acb7d4a08c9fc35547d98048399fdf9a"
+        }
+      ]
+    },
+    "study/H286s/sentence/e7ea1b161449d65b860a@e7ea1b161449d65b860aef68a6fe39fd7ccf3aeb0306e8141eea612890c5ce27": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "E HYPOVOLEMIA This is an easily",
+      "sha256": "c1720ebcb3a87d4a13e7f909a1054b4081effab0de18a1b7ee34622cf9d8e7e7"
+    },
+    "study/H286s/sentence/97352bf915a8695b30ee@97352bf915a8695b30eeb0158211254cf5cf3d2853a282ca60742a7c8af5aac8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Some patients with STEMI have markedly",
+      "sha256": "0fa993637c8d9113563c4ec0a837b7830bcb96bba95fc56723dd21080abf3f0a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "The former patients usually benefit from",
+          "sha256": "4de043e0569953f75acab42a0ed3d043acb7d4a08c9fc35547d98048399fdf9a"
+        }
+      ]
+    },
+    "study/H286s/sentence/7e20b8e20ba3e12846ac@7e20b8e20ba3e12846acaf570932e644b589aea2f5a747061825d7f13f5d7549": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Some patients with STEMI have markedly",
+      "sha256": "0fa993637c8d9113563c4ec0a837b7830bcb96bba95fc56723dd21080abf3f0a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "The former patients usually benefit from",
+          "sha256": "4de043e0569953f75acab42a0ed3d043acb7d4a08c9fc35547d98048399fdf9a"
+        }
+      ]
+    },
+    "study/H286s/sentence/17ff7878eb5df5f6662c@17ff7878eb5df5f6662ca93333f5c00e6a8799bfbdbc1e261100e26d463bbcf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "By contrast diuretic agents are extremely",
+      "sha256": "592ce6e1d04152815d02cdb3c639b244bbdac67be91c4a91b4d039f5ea05e9b2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "Nitrates in various forms may be",
+          "sha256": "f87dfb494881e8c949a1e7b96b9340657de014518a51330157785e256f1c93f9"
+        }
+      ]
+    },
+    "study/H286s/sentence/0ee3d17ba5a483bf4de8@0ee3d17ba5a483bf4de8668def831eaab12de6b80eeed301e5162c5ceedbd6d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "264 except that the benefits of",
+      "sha256": "fa57ec816a082473b646804df89b4859fbed144f0dae6a0a8f138ffb52845486"
+    },
+    "study/H286s/sentence/d5e558214f4109318fc4@d5e558214f4109318fc4a0d3cd5aff829c7190bca852c451e3bb5025c888ac1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "E RIGHT VENTRICULAR INFARCTION Approximately one-third",
+      "sha256": "22fa377a512e70da3e3bfe516ad1454a27514eab9c9bec9539cf906d926371cf"
+    },
+    "study/H286s/sentence/48d0c7f1e5027d3697f9@48d0c7f1e5027d3697f9328ecf993d09252d068b1c680aa40b8f7445b963ac6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "E RIGHT VENTRICULAR INFARCTION Approximately one-third",
+      "sha256": "22fa377a512e70da3e3bfe516ad1454a27514eab9c9bec9539cf906d926371cf"
+    },
+    "study/H286s/sentence/358441cc1aeb5695187b@358441cc1aeb5695187b460f6b31644b5965457c3a6d6065501dea6004b95093": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Therapy with nitrates should be avoided",
+      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "Clinically significant RV infarction causes signs",
+          "sha256": "3e3ee2a59a414c0085a05f3587d4ac79d46cc64cfe8946589b96fdaf0d95791a"
+        }
+      ]
+    },
+    "study/H286s/sentence/d051f869136b48f6af38@54752a493c0133e766a6db26e0c9f210d867683ed071b8f8214c090e7f5af6be": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Clinically significant RV infarction causes signs",
+      "sha256": "3e3ee2a59a414c0085a05f3587d4ac79d46cc64cfe8946589b96fdaf0d95791a"
+    },
+    "study/H286s/sentence/dcf7efbcaea18bf531fd@dcf7efbcaea18bf531fd190deceeafe35cfdb23ab76127aecb23c951c3b7ecad": {
+      "source": "Harrison 22e",
+      "locator": "p. 2115",
+      "firstSix": "Although many patients have a normal",
+      "sha256": "eed90ddf13761fe870f6f09eb40b9badc3b26e95fe1c8f6ad93e9349555a5a4d"
+    },
+    "study/H286s/sentence/cbbf6c154e5b3c3beeae@cbbf6c154e5b3c3beeaef0b42f9d66faf5899ace196426281b119616187acca3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "ST-segment elevations of right-sided precordial ECG",
+      "sha256": "053e42775c03622b22fe367fc426e955d53be6cdde0fd7772e23809c5c129213"
+    },
+    "study/H286s/sentence/845026dd8fa159631c6d@845026dd8fa159631c6da1b4496ea307bbec268a0f503373324b16aabad65954": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "ST-segment elevations of right-sided precordial ECG",
+      "sha256": "053e42775c03622b22fe367fc426e955d53be6cdde0fd7772e23809c5c129213"
+    },
+    "study/H286s/sentence/2d8c3597b9308519aa66@2d8c3597b9308519aa667bb79efb950ff792961541e5e85e74fcd0c4bdd96109": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Two dimensional echocardiography is helpful in",
+      "sha256": "ba23aeb702f3934851039a18454e104f98fdeac65c53484d1ecef47c6e46be13"
+    },
+    "study/H286s/sentence/184f5a51b32293180c40@184f5a51b32293180c40c9e76ed29f50ea59cc32da294ed1740fb6317dea2304": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Catheterization of the right side of",
+      "sha256": "bfe9c46ff7deef6e06b65e60f0a6d037773fec17a56430b40af6fa99f185aaea"
+    },
+    "study/H286s/sentence/0e06bedff87192011c93@0e06bedff87192011c938dc1cddbaabbbf4764938ebd36fd3928faeb9488b48d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Therapy consists of volume expansion to",
+      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
+    },
+    "study/H286s/sentence/af8d7b1ecc160f68e4ee@af8d7b1ecc160f68e4ee686e4d3d2bb7457d254325dd5aa399befac0183cd6c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Therapy with nitrates should be avoided",
+      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
+    },
+    "study/H286s/sentence/28e73f77b2f78b3ec038@28e73f77b2f78b3ec03853ff6a49c9756f13db83219abeb5aee6789f1989cd4a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Thromboembolism typically occurs in association with",
+      "sha256": "c91280d58d2ed668a89abfb550e69f6e9ee654fa79e5caa5351d847c60cf2d09"
+    },
+    "study/H286s/sentence/76ff9a77d19909b3d3a9@76ff9a77d19909b3d3a95171211d1dc53455f1f9e3c822c8000322e07ed64644": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Thromboembolism typically occurs in association with",
+      "sha256": "c91280d58d2ed668a89abfb550e69f6e9ee654fa79e5caa5351d847c60cf2d09",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "Two-dimensional echocardiography reveals LV thrombi in",
+          "sha256": "a7345f68757e342492cc6ebcd46a2d65b0cfff5c9cdf0f041eaf268ee3097a62"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "Arterial embolism often presents as a",
+          "sha256": "bc357bb1d9a7883a110fe92296b6a3d9626a01a6bd9c917ea98813ee6cd364e3"
+        }
+      ]
+    },
+    "study/H286s/sentence/4b5ffc0d746bf4ed6f2d@4b5ffc0d746bf4ed6f2dba21d164f6b74d8ed9e5e667d03c2436f8a618dfbbab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Two-dimensional echocardiography reveals LV thrombi in",
+      "sha256": "a7345f68757e342492cc6ebcd46a2d65b0cfff5c9cdf0f041eaf268ee3097a62"
+    },
+    "study/H286s/sentence/9e9bd254839eee1d8f48@9e9bd254839eee1d8f48018d5d100a3358473156f776c92256225388a2219c6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "When a thrombus has been clearly",
+      "sha256": "ffdbda7ad282fa4a7fea5acb89c9bddb4408609ca82049e17228b8f00417e8f0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "Patients with suspected mural throm bus",
+          "sha256": "8d637fbf2ac259937d8ffa92ab32a4cc97d8cffa566d0334266161080276f8db"
+        }
+      ]
+    },
+    "study/H286s/sentence/aff304105bb6c7e5167e@aff304105bb6c7e5167e62fd35b510d4d272487ba4023de544573e66e6659be3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "The appropriate duration of therapy is",
+      "sha256": "954fa0a960fdf4c4a02902eb6ff4fc35c8a35be34d0c76c691bad0ecdb944641"
+    },
+    "study/H286s/sentence/47811d2fd80678b52a39@47811d2fd80678b52a3942b356063a1d304d7ab36942764da2ba4fb74ddef7c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Thromboembolism Clinically apparent thromboembolism com plicates",
+      "sha256": "45cdff3f4ab5c8232c3195a9d987c2d1fda6e5c2d2717a3af109020fbd87ff25"
+    },
+    "study/H286s/sentence/6d4e339efa1ad1fdd8ee@6d4e339efa1ad1fdd8ee19ec2b4637d9b349727b10954ca0ee956569297e15b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Thromboembolism is considered to be an",
+      "sha256": "62fa57bf3a34a741a625cdc601bfa96c6cf624d35f87a319e186a353c92ab56d"
+    },
+    "study/H286s/sentence/1b53a406c018c4f338cb@1b53a406c018c4f338cb8564f0814f9f78a02659d3962bc42d03399bc18e0048": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular Premature Beats Infrequent sporadic ventricular",
+      "sha256": "b2902e798c5c09e8e94f87c4500d404b2cdc6769528aa6ced9d63c1ea5976b22"
+    },
+    "study/H286s/sentence/c96d12f40649b1a433fb@c96d12f40649b1a433fbd6ee38889b4ae54baf104243ea5459bb0a470ee468b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular Premature Beats Infrequent sporadic ventricular",
+      "sha256": "b2902e798c5c09e8e94f87c4500d404b2cdc6769528aa6ced9d63c1ea5976b22"
+    },
+    "study/H286s/sentence/fb40d368b8474680c422@fb40d368b8474680c422b6d228c4d94aa8c43c4d06b353278ccb6d511cd2c933": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular Premature Beats Infrequent sporadic ventricular",
+      "sha256": "b2902e798c5c09e8e94f87c4500d404b2cdc6769528aa6ced9d63c1ea5976b22"
+    },
+    "study/H286s/sentence/ffa5d6036e8b69c33a24@ffa5d6036e8b69c33a245112d1f26880c4f06b86e8628bc2d55b57230d15cffc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "When ST-segment elevation meeting the Universal",
+      "sha256": "619cb59d26b67503f28111263e6c0d8a4aee1687db4475ac0b43f0909860efe3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "Whereas in the distant past frequent",
+          "sha256": "8bccfcacca0b29552557ff2e654b175faab7c306941c4968b1f4f287b43db6ba"
+        }
+      ]
+    },
+    "study/H286s/sentence/d6970abb311f06898186@d6970abb311f06898186374209ba41ea135322bfc4cb1d8ad831b5ce7977d390": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Whereas in the distant past frequent",
+      "sha256": "8bccfcacca0b29552557ff2e654b175faab7c306941c4968b1f4f287b43db6ba"
+    },
+    "study/H286s/sentence/765bcacf7db3054d6095@765bcacf7db3054d6095fbccc276741479bec5af6bc52528cdb20833046d99ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Prophylactic antiar rhythmic therapy either intravenous",
+      "sha256": "acb323125855e821e43c55391ea2e9e3439eeba2185de7a7e17579011b68765c"
+    },
+    "study/H286s/sentence/bddc8f09eee1fb0d2777@bddc8f09eee1fb0d2777be95080b03537903de9f02d7de94cc8e8bf7af493b26": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "As described earlier see Beta-Adrenoceptor Blockers",
+      "sha256": "7605a7bc70da61a2cd36a6f27a4c5cdd351add707a10bc5a5a9c7e3cace9619c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2122",
+          "firstSix": "Serum magnesium should be measured in",
+          "sha256": "a21c32261b056309f2560fbe8166a6cd5bb7559949c779438a408283fd6fb089"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "In addition hypokalemia and hypomagnesemia are",
+          "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+        }
+      ]
+    },
+    "study/H286s/sentence/6593a6d1f55f5bae354d@6593a6d1f55f5bae354d9df7a8b728040893dcc97f6de6f99afada11f4262f26": {
+      "source": "guidelines/ACC-AHA-2004-STEMI-Antman-JACC-fulltext.pdf",
+      "locator": "PDF p. 107",
+      "firstSix": "It is reasonable to correct electrolyte",
+      "sha256": "a7187599dd6cb028f00a31cb5f0625712d179923ab79a3fd3d17c2816d141c49"
+    },
+    "study/H286s/sentence/28a0997b0e10e87e6954@28a0997b0e10e87e695494ae7bef63ab1f997eb0ee20ab7ca12f59694fc98f98": {
+      "source": "guidelines/ACC-AHA-2004-STEMI-Antman-JACC-fulltext.pdf",
+      "locator": "PDF p. 107",
+      "firstSix": "It is reasonable to correct electrolyte",
+      "sha256": "a7187599dd6cb028f00a31cb5f0625712d179923ab79a3fd3d17c2816d141c49",
+      "also": [
+        {
+          "source": "guidelines/PMC6756625-Nishihara-2019-serum-magnesium-HFpEF-BioC.json",
+          "locator": "section: Biochemistry",
+          "firstSix": "We defined lower sMg as 2.0",
+          "sha256": "582ebd7d06d4b13e43d8e08f2a0f79629927a43126cf0f555939e1d35cd5b849"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "In addition hypokalemia and hypomagnesemia are",
+          "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+        }
+      ]
+    },
+    "study/H286s/sentence/e74bbf5eac10bb6d4053@e74bbf5eac10bb6d4053eafb52bb00b467e93b6b9a97ffb9ce17c630ee766a74": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "In addition hypokalemia and hypomagnesemia are",
+      "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "ST-Segment Elevation Myocardial Infarction 2123 CHAPTER",
+          "sha256": "9715d0755de7fa41c26cd0aee35937df9147e357c68d9afb67d57d235510cec5"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3266",
+          "firstSix": "The concentration of magnesium in serum",
+          "sha256": "54210759d4f34cbe5c85482c12e4a43b10db83aaa04b099db166d81e73974d4e"
+        }
+      ]
+    },
+    "study/H286s/sentence/4bf2948074fe31ac6ed4@4bf2948074fe31ac6ed4b7eb07c2d3c5832159d9b806b2ca9c7613f287615f00": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Serum magnesium should be measured in",
+      "sha256": "a21c32261b056309f2560fbe8166a6cd5bb7559949c779438a408283fd6fb089",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3266",
+          "firstSix": "The concentration of magnesium in serum",
+          "sha256": "54210759d4f34cbe5c85482c12e4a43b10db83aaa04b099db166d81e73974d4e"
+        }
+      ]
+    },
+    "study/H286s/sentence/6d777c8b845604dc0725@6d777c8b845604dc0725adf89f332e86c8f693d639f5deb749216e4d691d6f16": {
+      "source": "Harrison 22e",
+      "locator": "p. 3266",
+      "firstSix": "The concentration of magnesium in serum",
+      "sha256": "54210759d4f34cbe5c85482c12e4a43b10db83aaa04b099db166d81e73974d4e"
+    },
+    "study/H286s/sentence/64778ca13ff3217ff448@64778ca13ff3217ff448323c4d75227cd6d4087012ef38d445e87938a7822862": {
+      "source": "Harrison 22e",
+      "locator": "p. 2337",
+      "firstSix": "Ventricular Fibrillation or Pulseless Ventricular Tachycardia",
+      "sha256": "1d15a0de264685ba3667384906fd70cd49aea0887d0e902f48407435bb2206d2"
+    },
+    "study/H286s/sentence/fdf42e8e3c618b00ad81@fdf42e8e3c618b00ad81cd9b80a96253aa83434c36658337c5602386de7477c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2337",
+      "firstSix": "Ventricular Fibrillation or Pulseless Ventricular Tachycardia",
+      "sha256": "1d15a0de264685ba3667384906fd70cd49aea0887d0e902f48407435bb2206d2"
+    },
+    "study/H286s/sentence/d1a9784167d65fd94eb2@d1a9784167d65fd94eb26f22a5f404536fb37fd330eb210d256da2234c1226bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "As soon as a diagnosis of",
+      "sha256": "ab77867bbb2dae486dfa97e9776ee5bfa851956f10d7fa559dfcd431e31a9e97",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "An unsynchronized discharge of 200 J",
+          "sha256": "abe506a18971d2953d05690356c19556c541db5dd4708053cde4ba51727bab5f"
+        }
+      ]
+    },
+    "study/H286s/sentence/30c27749c87ff40d3210@30c27749c87ff40d32104a38d53e88dccd1dcbae3439861f4503dc9ebdce3f91": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "VT is treated with external shocks",
+      "sha256": "c48bc630c92add392a180733dc64aebc8d6624e52f671a7b07484b9d889ad75f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2337",
+          "firstSix": "Ventricular Fibrillation or Pulseless Ventricular Tachycardia",
+          "sha256": "1d15a0de264685ba3667384906fd70cd49aea0887d0e902f48407435bb2206d2"
+        }
+      ]
+    },
+    "study/H286s/sentence/cf0843d075955924e5af@cf0843d075955924e5af2a1833790799557f240e08b7e2298511877fd7a8d864": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "VT is treated with external shocks",
+      "sha256": "c48bc630c92add392a180733dc64aebc8d6624e52f671a7b07484b9d889ad75f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "If ventricular tachycardia does not stop",
+          "sha256": "3b68fac85d83af541bd1cb633bc556385d47fbd88e046666d96a14fdf1ae7da5"
+        }
+      ]
+    },
+    "study/H286s/sentence/9fc8746142a3dc6f317a@9fc8746142a3dc6f317ac7ae5a97fef1215da8e1e4c174341f9b4404413cb1b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "VT is treated with external shocks",
+      "sha256": "c48bc630c92add392a180733dc64aebc8d6624e52f671a7b07484b9d889ad75f"
+    },
+    "study/H286s/sentence/6244ddeff5dabc6bef96@6244ddeff5dabc6bef96329993c375826988c079afd935b2d36fedfd11d55b4a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "In addition hypokalemia and hypomagnesemia are",
+      "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+    },
+    "study/H286s/sentence/5be38c9b675fbee7acea@5be38c9b675fbee7acea71b999c92b83c05118b30852a328e37b07b0ed528f3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "A less desirable but alternative regimen",
+      "sha256": "cbcd8fa4af14df643e9e66e1eb96b259872eb8f340affcdeb9efa873477c2974"
+    },
+    "study/H286s/sentence/04f6a55341c1a4e73d11@04f6a55341c1a4e73d1131ae8e674cf75b6ef0d89ea25c6633467a0929761694": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular tachycardia or fibrillation that is",
+      "sha256": "13ddcb5d3baebd3e6685054a675a0cf2922d26770f71bc2d6f0f3608c6268d36"
+    },
+    "study/H286s/sentence/12bde31af5d834fc64c0@12bde31af5d834fc64c099fe7be8c94b61cd73c832bb808e531ceca87512d29f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2337",
+      "firstSix": "Ventricular Fibrillation or Pulseless Ventricular Tachycardia",
+      "sha256": "1d15a0de264685ba3667384906fd70cd49aea0887d0e902f48407435bb2206d2"
+    },
+    "study/H286s/sentence/d9fab67997eb57f579a3@d9fab67997eb57f579a3fde2df20020a22ac196ab5d08b1399ecfc489c654190": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "For patients who develop ventricular tachycardia",
+      "sha256": "bfadd0c8512a5e0b59e7533239b3f58965617ae750e7384c142338fa479d7477"
+    },
+    "study/H286s/sentence/13f1398387b781e8faa4@13f1398387b781e8faa424a2211b16c0499c842c971290be03fbe1e308af20eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Although the in-hospital mortality rate is",
+      "sha256": "ff009b570cc33da6c75434712c289d6f2e5ad6988e5a0bd4336475f085079b95"
+    },
+    "study/H286s/sentence/2ef132fa5e5868a2c420@2ef132fa5e5868a2c420ae07f3004f00b7b0d0759e19cec2cc370968780ebc5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "For patients who develop ventricular tachycardia",
+      "sha256": "bfadd0c8512a5e0b59e7533239b3f58965617ae750e7384c142338fa479d7477"
+    },
+    "study/H286s/sentence/dfe124e0fd9a3d7386c9@dfe124e0fd9a3d7386c993ea9272e4e6360e1f662f5fb0d8bc3111812af370b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Such patients should be considered for",
+      "sha256": "0289feca7c166ba2400a50185f113bd72b7718d7490d1526dba48fd499761230"
+    },
+    "study/H286s/sentence/7303700bef74a696d026@7303700bef74a696d026946bed2086c82ab8b5c7a0f644d3e7eb1815c00626c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+      "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+    },
+    "study/H286s/sentence/e484b7d5b2fb8b4498f4@e484b7d5b2fb8b4498f4f9da6849e8c60d5798637ef3c19418b1a0376f3f7068": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+      "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+    },
+    "study/H286s/sentence/6a4fe452f416de511a9f@6a4fe452f416de511a9ff1e1dd3c5d86dfedfa95561e85cb23a467421238f4c6": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "ביום השני הופיעה סינוס ברדיקרדיה חדשה",
+      "sha256": "77663a8bd57a3710540715d304893fbfac6255fd05f4feeb3c993ea6d3f3bcd7",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2124",
+          "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+          "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+        }
+      ]
+    },
+    "study/H286s/sentence/b0aa7b98054471119274@b0aa7b98054471119274819e9c4caf79b0cbb6f3bb736fac4d7f6eff9995a799": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Atro pine is the most useful",
+      "sha256": "a0520f05a730b6c88fcd22f8077f1fb2ee6cf8eb1f7962cb58ebb742cf336bc5"
+    },
+    "study/H286s/sentence/00608fb1297e17308e07@00608fb1297e17308e07975a507cf28f76b638be4a61e3508cda6a76e4c56a7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "50-60 beats/min additional doses up to",
+      "sha256": "0585b72a6ed6ca91767868199dccbaae3b55b62ef2ae6a9d8b83bb1547ec0a20"
+    },
+    "study/H286s/sentence/122860628b4be221dab5@122860628b4be221dab5069ddc90e07562472f4879e2dad459ad522bc9163715": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Persistent bradycardia 40 beats/min despite atropine",
+      "sha256": "e6ec48ca6c29f62de359e66b6b28f66bac00a137bea74bf6653d4ad50a70ee6c"
+    },
+    "study/H286s/sentence/5eb03231ba170ff6639e@5eb03231ba170ff6639ee3e5ab7c164732579b3b51cae85e5629b3513068a4fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "External noninvasive pacing electrodes should be",
+      "sha256": "5302a240a8e6629dbd959d3545e819663bd825dc9222c3eb7d4470ab7fbc13e3"
+    },
+    "study/H286s/sentence/52ca8a8713ff64bfa455@52ca8a8713ff64bfa45528386fe225a7603f0e1687201b9dedd04b69ac18bf30": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "This difference is related to the",
+      "sha256": "1cdc643408dbbaf601e5ecd6aac7bb38a7a1bc3aff09f9ab63b66b07b3c60c87"
+    },
+    "study/H286s/sentence/a15f7b141bac5d4d1c87@a15f7b141bac5d4d1c87068f74d287b42759060d76e4d41c7d898d986e21d074": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "251 Both the in-hospital mortality rate",
+      "sha256": "014da92ca6e47c350b0f17295e65772fb7851cd435da75d9518043c0012bff4f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "In anterior wall infarction however heart",
+          "sha256": "278c0c2aeb78e47ffa7316cb7325e6ae32cbd5bf7322aac3a678d0c2cda4a74c"
+        }
+      ]
+    },
+    "study/H286s/sentence/5f7d78938ab37f56182b@5f7d78938ab37f56182ba7eeeef005f6b8f4706f42103cea2999b06b08d2d3dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "A subgroup of these patients those",
+      "sha256": "fc63903a5f4f9f1395d18f6ca6f6a54ddecea355dfac5f4f2ac5a64545a1f496",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "In such patients dual-chamber AV sequen",
+          "sha256": "539b8b72f36cbe2e1f213673fbc50e23a2041fc1b9b95fda7e49b85f41dc0751"
+        }
+      ]
+    },
+    "study/H286s/sentence/1e31bfc3b05f8eec09f4@1e31bfc3b05f8eec09f43895483df01ee54f391d381a1a7f361394eb2cb226d9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/8e1bbe58fd6ffd20d1dd@8e1bbe58fd6ffd20d1dd20a02b276b0e63f1fbf2be854b340fd8bd21e031f428": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/e91ad98e3466c4608b09@e91ad98e3466c4608b09a992155f0f10a499fde6c4151cf2b3f3245a075cb345": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/6720aba7677ef9856226@6720aba7677ef9856226b8b2b1ceefef70afdd3b22dca75d50c0c726c1cdd480": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/41d66691fbcca59d3382@41d66691fbcca59d3382d5cd010581b25609b6c04561b32e58382e5ef895d368": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/e65b53ddedea23baac23@e65b53ddedea23baac238146c3f47034d9aef57d1e955ec5100c25baf77ae123": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/0a347bf9fb72c514bd02@0a347bf9fb72c514bd026ed64d3285eb72219f7bda9f2418f56b07e849bc59e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/5b704c4ceef5ac8dcf76@5b704c4ceef5ac8dcf761bd8695c41a0814832ff457aae5faad5e939452cc1bf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "If the rate remains Yes Yes",
+      "sha256": "ea3ae7e806f6e0070e8b9802e37ffeb7acc95a328f815cb928a7f682a88d49ba"
+    },
+    "study/H286s/sentence/3044a285e2c806e86e8a@3044a285e2c806e86e8a0cdfac69ac674188c498ebd4d40e289665a383567bd9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular Premature Beats Infrequent sporadic ventricular",
+      "sha256": "b2902e798c5c09e8e94f87c4500d404b2cdc6769528aa6ced9d63c1ea5976b22",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2124",
+          "firstSix": "Accelerated Idioventricular Rhythm Accelerated idioventricu lar",
+          "sha256": "4cd0595ee8facf19f5686cbff770112ae2174ba87ca11495b04099cd8d1272f6"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2124",
+          "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+          "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+        }
+      ]
+    },
+    "study/H286s/sentence/b907935251ddb3cabe2c@b907935251ddb3cabe2cc06438fe43a9a487a96c82d4023fc6aee4d47e0983f9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Ventricular Premature Beats Infrequent sporadic ventricular",
+      "sha256": "b2902e798c5c09e8e94f87c4500d404b2cdc6769528aa6ced9d63c1ea5976b22",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "Prophylactic antiar rhythmic therapy either intravenous",
+          "sha256": "acb323125855e821e43c55391ea2e9e3439eeba2185de7a7e17579011b68765c"
+        }
+      ]
+    },
+    "study/H286s/sentence/d187765a395264abf701@d187765a395264abf701c5ae7d9ebfdb455b049e98217fef605f228367ae14b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "As described earlier see Beta-Adrenoceptor Blockers",
+      "sha256": "7605a7bc70da61a2cd36a6f27a4c5cdd351add707a10bc5a5a9c7e3cace9619c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2122",
+          "firstSix": "Serum magnesium should be measured in",
+          "sha256": "a21c32261b056309f2560fbe8166a6cd5bb7559949c779438a408283fd6fb089"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2123",
+          "firstSix": "In addition hypokalemia and hypomagnesemia are",
+          "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+        }
+      ]
+    },
+    "study/H286s/sentence/97b9a7cb378bbb6d967b@97b9a7cb378bbb6d967b7f5afc003d9164a6b4fc7a91610fcbce213eb68eaa36": {
+      "source": "guidelines/ACC-AHA-2004-STEMI-Antman-JACC-fulltext.pdf",
+      "locator": "PDF p. 107",
+      "firstSix": "It is reasonable to correct electrolyte",
+      "sha256": "a7187599dd6cb028f00a31cb5f0625712d179923ab79a3fd3d17c2816d141c49",
+      "also": [
+        {
+          "source": "guidelines/PMC6756625-Nishihara-2019-serum-magnesium-HFpEF-BioC.json",
+          "locator": "section: Biochemistry",
+          "firstSix": "We defined lower sMg as 2.0",
+          "sha256": "582ebd7d06d4b13e43d8e08f2a0f79629927a43126cf0f555939e1d35cd5b849"
+        }
+      ]
+    },
+    "study/H286s/sentence/fe605e560e2c32498405@fe605e560e2c3249840552c32e15eb8eb69cf1aa09f136a0d746a9c71b840c85": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "In addition hypokalemia and hypomagnesemia are",
+      "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+    },
+    "study/H286s/sentence/a93e9c963f36a4ddc56a@a93e9c963f36a4ddc56af6de8506fb72954e7de564935dd2c29238efadc09cab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Accelerated Idioventricular Rhythm Accelerated idioventricu lar",
+      "sha256": "4cd0595ee8facf19f5686cbff770112ae2174ba87ca11495b04099cd8d1272f6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2124",
+          "firstSix": "Most episodes of AIVR do not",
+          "sha256": "4497375c98721676c30f87a916c69b1f9911f710b5ce237f453bb9a3674d64b5"
+        }
+      ]
+    },
+    "study/H286s/sentence/dc1fe2b7cc8056f75faf@dc1fe2b7cc8056f75faf15be293b9ed302098a07bdcd56d93a2518353d90e461": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Most episodes of AIVR do not",
+      "sha256": "4497375c98721676c30f87a916c69b1f9911f710b5ce237f453bb9a3674d64b5"
+    },
+    "study/H286s/sentence/84c37ffb590a38c1e048@84c37ffb590a38c1e0487f2cbaa44b94c0a1f5625f8e0aea6a192599567751d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+      "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+    },
+    "study/H286s/sentence/d37ef83c80535170cb29@d37ef83c80535170cb292c6cb4172d649ee893ff141694859ed2062919cba77d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Sinus Bradycardia Treatment of sinus bradycardia",
+      "sha256": "e2145ad1314da3ae81f0987d6339d4404bbf610c15bbaab29eeb5a60a8addce3"
+    },
+    "study/H286s/sentence/cf7f92f54192c8c2bb20@cf7f92f54192c8c2bb20cbafdaeccef13c7243a63487be177aa25c0e47a893bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "The usual duration of hospitalization for",
+      "sha256": "b32037fffcb2bc0347a35be5d7d5123cf123fba0d030f5f1c199aaa658504182"
+    },
+    "study/H286s/sentence/6c789e0202cfedcc95c2@6c789e0202cfedcc95c2de5b98f66d4e5c9a45867fa5c8a280f861a34e2e6b4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Therefore patients with STEMI should generally",
+      "sha256": "b3a86478e458921350267eb61814534253604e5b300fc390b448215781111e4b"
+    },
+    "study/H286s/sentence/ab2f401d33600257a75a@ab2f401d33600257a75aba2b3bf77596950727ce3b5ab4e5357b4ca03dc35ef5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Diet Because of the risk of",
+      "sha256": "d10050130d534e814e58be7ae5e73f5f38c779d358d7141ea94f6c8492156677"
+    },
+    "study/H286s/sentence/5f7a4e1813d3cb0b2a95@5f7a4e1813d3cb0b2a95bbf3a5bec924d07f42b21564157442ebc2c773c03036": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "However in the absence of complications",
+      "sha256": "cdbdd58977612fcf0677ab93d2528a10a346e41030709a4cd32103b983a6d25c"
+    },
+    "study/H286s/sentence/5b406441927cbc816daf@5b406441927cbc816dafbb277d0562a9f7223b976c984474d42a9a961902aafe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "This practice is psychologically beneficial and",
+      "sha256": "bdb12c7c2a57798f79f00b5f32df80774dca708409c54160967b925314c69bc3"
+    },
+    "study/H286s/sentence/a6966f30be5c4a1883b5@a6966f30be5c4a1883b5b855087a6157efcd55aef4fc742683a86c8c81a896f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2120",
+      "firstSix": "In general patients with STEMI who",
+      "sha256": "220724b66bf205c6514b8e11dff1bb3824a5e233fea98d25673be39924407359"
+    },
+    "study/H286s/sentence/041f66e7828fa1a443d7@041f66e7828fa1a443d7c01c43da85b9d2f798b7340194d974b1ead32572d5d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "The usual duration of hospitalization for",
+      "sha256": "b32037fffcb2bc0347a35be5d7d5123cf123fba0d030f5f1c199aaa658504182"
+    },
+    "study/H286s/sentence/ff1992deb9f070408fd2@ff1992deb9f070408fd2e6c70113e0bde32fb041d93b6a1927be22f1fbacb84f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "During the first 1-2 weeks the",
+      "sha256": "9a71eaf08db87edabf200530f33279c8f6cb0dcd9a758493106b3cb26f058868"
+    },
+    "study/H286s/sentence/a7fa0d1c616b9302e386@a7fa0d1c616b9302e386cae9aa2b4171820f603ae0de88f9fdc769b8893b3e2b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "Normal sexual activity may be resumed",
+      "sha256": "3827d50e96b4867d6943292aa2189a74155bc54b16e26aa6fd3e1c5e152e858b"
+    },
+    "study/H286s/sentence/0f241c089b73ffd6cd23@0f241c089b73ffd6cd238ea85837c16506faa3d4d1e5d9753a95f8554a770b05": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "After 2 weeks the physician should",
+      "sha256": "6c2ffc25adf24b10635ae52705d04a95c541dce58a438051cea681701e1d4366"
+    },
+    "study/H286s/sentence/f69b09c0bc14779133f7@f69b09c0bc14779133f717edcdcdb7324385a02c33baeb4251e4efa9e092b9e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "Most patients will be able to",
+      "sha256": "d801a825007570b67d73c38e832a9c42997f896891ed1aa5a278766c3eed2177"
+    },
+    "study/H286s/sentence/1f306ecc707bbcc46a82@1f306ecc707bbcc46a82cf0d6fdbda8a505e3446d995be705ada6709fc94dad1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "The goal of preventing reinfarction pump",
+      "sha256": "f575dfd80172a3df37f9758969dbbf77fb8a9d40d119f090a5798b3d5717f228"
+    },
+    "study/H286s/sentence/479617eff747e260edb9@479617eff747e260edb95afd0e8607bc3e9fb515941333f84518442e91b1fa6c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "2126 g ô a a o",
+      "sha256": "e30a40edbf8a87461e6ba3e0b0c42a75ce4e5fbe2921ce09a306870a6653c587"
+    },
+    "study/H286s/sentence/e53d12a6c0fbb1512912@e53d12a6c0fbb1512912ec0a0fa9620e8913b99b2717b19dfb3361bbeae6c441": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "Recognition of a depressed LV ejection",
+      "sha256": "400a757364d91f6b2f2dd4942f50addfc862fb6fa651e713510c2082c255e444",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2126",
+          "firstSix": "A standard imaging agent gadolinium is",
+          "sha256": "14a987e761f3257e501a85dde3a507bca7908e6fbd5d2b88d434232cf33d44df"
+        }
+      ]
+    },
+    "study/H286s/sentence/fb4c60d7c42e9b2677e6@fb4c60d7c42e9b2677e6239d2e84dc842b6fae846d1b8380362576443307637b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Some of the most important factors",
+      "sha256": "7ac00f5356d762a5e457aba2d87c2dd6ee14f490fb92658ce85a6787e840c12d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "Other features associated with increased risk",
+          "sha256": "5a1ef003784b1cd622928605e06dd60968334241e4d91b2978c5eb64e652d430"
+        }
+      ]
+    },
+    "study/H286s/sentence/819ea462b7ebe368d78e@819ea462b7ebe368d78ecb2084c319a20692828f964a331ca8bdcdc135a7b469": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Other features associated with increased risk",
+      "sha256": "5a1ef003784b1cd622928605e06dd60968334241e4d91b2978c5eb64e652d430"
+    },
+    "study/H286s/sentence/7e91ced5389f72ec4f2a@7e91ced5389f72ec4f2ab7880f689032bc39eb687eafd763c105d44df483f32d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "In contrast in stable patients after",
+      "sha256": "723fa8cee69965259ba8110bc9e18dc88226ffeb59f9c2e15677b40336fe9308",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "Alternatively or in addition a maximal",
+          "sha256": "34eea482bce2067a0025f041eb4e412c9ac2f50cae2d78e3e40bfd629f5f9d43"
+        }
+      ]
+    },
+    "study/H286s/sentence/ae5df9c9db958350faa9@ae5df9c9db958350faa9c748d3c7459ce4de01f957dfb3605061feeee350c022": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Patients in whom angina is induced",
+      "sha256": "26787112928f888c762ba1304d04b9aa0c96c6215244c119692c32779949661c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2125",
+          "firstSix": "Cardiac catheter ization with coronary angiography",
+          "sha256": "0495c41ee51200837d592ac5be7804f181e3b2eac3c7c13b9de630818374ddc8"
+        }
+      ]
+    },
+    "study/H286s/sentence/f3b1785e3d94e255e52b@f3b1785e3d94e255e52b386fba4af8561003c5dc5245ef4bcd92789ac83e6180": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "Long-term treatment with an antiplatelet agent",
+      "sha256": "d15bfdd8acd1d8ed2f04d0fba32dfd9ef64236198df908bde6ff76fc1dd828cd"
+    },
+    "study/H286s/sentence/ae67205c1d00bef06441@ae67205c1d00bef06441f48a902240790c61e87d4508a7c00bd0a4bc69339fc7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "The chronic routine use of oral",
+      "sha256": "b3d5e84c9fa1771ff8d3fd103373666a169a47f4e4e239dfb17a694e427cbc17"
+    },
+    "study/H286s/sentence/4bab6a2254b9045113a9@4bab6a2254b9045113a975a4513aa31a16a24387e06c1100833d1a0ed4b3b1f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Oral beta-blocker therapy after STEMI is",
+      "sha256": "b88b24e17d11d0456aa7c14903bd35c93d5ad0d9863c55f9ec22424434526529"
+    },
+    "study/H286s/sentence/956edd4073dc52c03791@956edd4073dc52c037919bd27c790df826c29da322ae0c308682daa74357f5ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "ACE inhibitors should be continued indefinitely",
+      "sha256": "4aa11b46ce47b4ff9a5fcb141cef736691ccc6087bc3a2cccfcc3c65abcb7da0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2122",
+          "firstSix": "In patients with an ejection fraction",
+          "sha256": "e869e054922c474f8e4ade067866aa285fde703961ec18e2a3d7a8376a0cd910"
+        }
+      ]
+    },
+    "study/H286s/sentence/a7e84f0e894dfa25d918@a7e84f0e894dfa25d918601512815823774fbd42c65079d38ede7c28d72e4647": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Angiotensin receptor blockers ARBs should be",
+      "sha256": "65486fd382be68d66f78ea62dcdff429d3a21c1e0ae34c26844fd8d86c1c049a"
+    },
+    "study/H286s/sentence/d7784372c9558782429c@d7784372c9558782429c9e761b4db642d1484b2df1e00b29ba30b99d1c10b8b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "2122 Ventricular Dysfunction later with a",
+      "sha256": "b40f92a65b323e8ede431b0cd9fbb22b4e2957c1396c37065479c4fd3ce49e16"
+    },
+    "study/H286s/sentence/437c769a9dc8f337a7cd@437c769a9dc8f337a7cd515ca277f70d5ca597788abaff4164a097ecef5a028f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Although angiotensin receptor-neprilysin inhibition with sacubi",
+      "sha256": "bcdb0b84bec53b3479931454c50830c0dae8c12e95f04ce656bd8997a985c6f3"
+    },
+    "study/H286s/sentence/3cbbe1447b91c8842651@3cbbe1447b91c8842651eda487f2f1c7cb20eae8ba5b9c94f6d5113d46ae5b59": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Long-term mineralocorticoid receptor inhibition spironolactone eplerenone",
+      "sha256": "3b151d8b76ebaf6244247583eec6e8c0980e84e7c2593b9436f2ee5ddeaf1416"
+    },
+    "study/H286s/sentence/21ab96c209ab70230ceb@21ab96c209ab70230ceb7ccd635f8bd0ee2384718f8e270d56894c5a25ed2cbc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Long-term mineralocorticoid receptor inhibition spironolactone eplerenone",
+      "sha256": "3b151d8b76ebaf6244247583eec6e8c0980e84e7c2593b9436f2ee5ddeaf1416"
+    },
+    "study/H286s/sentence/7a05d7d5d83513a85c8c@7a05d7d5d83513a85c8c026236fb3f1e1b284d770c0eef91e580b5fa08fa8230": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "Long-term mineralocorticoid receptor inhibition spironolactone eplerenone",
+      "sha256": "3b151d8b76ebaf6244247583eec6e8c0980e84e7c2593b9436f2ee5ddeaf1416"
+    },
+    "study/H286s/sentence/1234259e05920c119f86@1234259e05920c119f86ca1aac7cc54d0c1d328c9c0df3b251bcb06933b2a73f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2126",
+      "firstSix": "Anti-inflammatory therapy with low-dose colchicine 0.5",
+      "sha256": "16dadb5d6aa993adb519dc823f37bd78c18094ea53f77b919a93a4d57fd156ee"
+    },
+    "study/H286s/sentence/d997681591d112bab8d8@d997681591d112bab8d8d61cc77362ba390e53d0138511aae961832ac4e9e63a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The typical diet after AMI should",
+      "sha256": "a65c1e43dfa6e80fbd443cac88c8254f07233a4a9cc44548561131c2b75f1341",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "Complex carbohydrates should make up 50-55",
+          "sha256": "f8bfb44691ee18f032d05a9d91bdd66739776537e0c9659e93ea5b12bfb8221d"
+        }
+      ]
+    },
+    "study/H286s/sentence/8116d51e2957846248b3@8116d51e2957846248b33ac88170c7e6b2c75e12f41b8626a854f31f13360fb7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "The typical diet after AMI should",
+      "sha256": "a65c1e43dfa6e80fbd443cac88c8254f07233a4a9cc44548561131c2b75f1341",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2121",
+          "firstSix": "Por tions should not be unusually",
+          "sha256": "61ae3d693881fda7575cb21b85c23c8fbb1be12686899ca237fefb799a2ba3e2"
+        }
+      ]
+    },
+    "study/H286s/sentence/6a6bca9a967a23e27904@6a6bca9a967a23e27904523cf6a7d9c5f47132dcbc71ed15e4f25665c3af15f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2121",
+      "firstSix": "Por tions should not be unusually",
+      "sha256": "61ae3d693881fda7575cb21b85c23c8fbb1be12686899ca237fefb799a2ba3e2"
+    },
+    "study/H286s/row/d0da13e09e184d3614f0@0d401d159e2210b0c9d605c851993089a0478a6b721b6abeb8448d281e714e05": {
+      "source": "guidelines/ACC-AHA-2004-STEMI-Antman-JACC-fulltext.pdf",
+      "locator": "PDF p. 107",
+      "firstSix": "It is reasonable to correct electrolyte",
+      "sha256": "a7187599dd6cb028f00a31cb5f0625712d179923ab79a3fd3d17c2816d141c49",
+      "also": [
+        {
+          "source": "guidelines/PMC6756625-Nishihara-2019-serum-magnesium-HFpEF-BioC.json",
+          "locator": "section: Biochemistry",
+          "firstSix": "We defined lower sMg as 2.0",
+          "sha256": "582ebd7d06d4b13e43d8e08f2a0f79629927a43126cf0f555939e1d35cd5b849"
+        }
+      ]
+    },
+    "study/H286s/row/d0da13e09e184d3614f0@99e4c3070560722ea6f7266330d9073327e07b89985765907a71cd4950bf984c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "In addition hypokalemia and hypomagnesemia are",
+      "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
+    },
+    "study/H286s/row/d0da13e09e184d3614f0@4054c3841df3776f44af106932d0a1a1c21a75a99de2b026c4a5dd401a50f76f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2124",
+      "firstSix": "Accelerated Idioventricular Rhythm Accelerated idioventricu lar",
+      "sha256": "4cd0595ee8facf19f5686cbff770112ae2174ba87ca11495b04099cd8d1272f6"
     }
   },
   "corrections": {
@@ -456269,8 +458171,8 @@
       "change": "e77c2105a677a7a6999ef7558cc92d8d5ce804e822c0f8fe5897bc44885f7dbc"
     },
     "study/H286s": {
-      "issue": "prose-2512/s31/H286s",
-      "change": "ce13328235f89f4736579ea48cd71851c482d5f7f0b051b58fed80567e32d8b2"
+      "issue": "U2-H286s",
+      "change": "a4b78b8078fe66bd831a2ec4ebeb172798f6b5829a86e2e0046fae8324899621"
     },
     "study/H295s": {
       "issue": "prose-2512/s23/H295s",

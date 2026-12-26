@@ -241,7 +241,7 @@
     "study-target": [
       "H286s",
       "full",
-      "cytoplasmic biomarkers release rapidly followed by protracted"
+      "cytoplasmic markers enter the blood first"
     ]
   },
   "mcq-1003c2e78dcf195a31c9d5a2": {
@@ -2788,7 +2788,7 @@
     "study-target": [
       "H286s",
       "full",
-      "in a patient developing ischemic stroke after"
+      "if ischemic stroke follows a large or unreperfused anterior mi"
     ]
   },
   "mcq-95d11526a0e907c4a8a6c4ab": {
@@ -4185,7 +4185,7 @@
     "study-target": [
       "H286s",
       "full",
-      "right ventricular rv infarction complicates one third"
+      "about a third of inferior infarctions involve the right ventricle"
     ]
   },
   "mcq-e1fe50f3b66f8a0d41d1a999": {
@@ -4412,7 +4412,7 @@
     "study-target": [
       "H286s",
       "full",
-      "sinus bradycardia av block treat sinus bradycardia"
+      "treat sinus bradycardia only if it compromises circulation"
     ]
   },
   "mcq-ef181ff7582c328aa21f57d9": {
@@ -6820,7 +6820,7 @@
     "study-target": [
       "H286s",
       "full",
-      "pde 5 inhibitor use within 24 h"
+      "the patient took a pde 5 inhibitor within 24 hours"
     ]
   },
   "mcq-8ea67a30a9f8ab42afa8c0d3": {
@@ -6841,7 +6841,7 @@
     "study-target": [
       "H286s",
       "full",
-      "reassess lvef 40 days after mi and 90 days after revascularization"
+      "reassess lvef more than 40 days after mi"
     ]
   },
   "mcq-86a3e0449d38f2656ea8921c": {
@@ -7149,14 +7149,14 @@
     "study-target": [
       "H286s",
       "full",
-      "lv filling pressure 15 mmhg responds to volume"
+      "lv filling pressure below 15 mm hg"
     ]
   },
   "mcq-162a023de500309c27f979f7": {
     "study-target": [
       "H286s",
       "full",
-      "confirmed mural thrombus requires therapeutic heparin"
+      "for a confirmed mural thrombus give therapeutic heparin"
     ]
   },
   "mcq-927ef01528c4b306b842210e": {
@@ -7170,14 +7170,14 @@
     "study-target": [
       "H286s",
       "full",
-      "treat congestion with loop diuretics and cautious nitrates"
+      "use a loop diuretic and consider nitrates cautiously"
     ]
   },
   "mcq-88f6db5f6e2c39cfa08b772c": {
     "study-target": [
       "H286s",
       "full",
-      "early reperfusion causes an earlier biomarker peak"
+      "early reperfusion washes markers out faster"
     ]
   },
   "mcq-61c8425f265b943daa5bc2e5": {
@@ -9501,7 +9501,7 @@
     "study-target": [
       "H286s",
       "full",
-      "never delay reperfusion awaiting"
+      "do not wait for high sensitivity troponin"
     ]
   },
   "mcq-2b8bd9e3e93cb6199f208660": {
@@ -9704,7 +9704,7 @@
     "study-target": [
       "H286s",
       "full",
-      "obtain an immediate right sided ecg"
+      "obtain a right sided ecg immediately"
     ]
   },
   "mcq-6db9f192b30c5270b9d555f2": {
@@ -9844,7 +9844,7 @@
     "study-target": [
       "H286s",
       "full",
-      "reperfusion decisions rely on clinical presentation plus the initial 12 lead ecg"
+      "base reperfusion on the presentation and ecg"
     ]
   },
   "mcq-9e071fd310edc77d7466b981": {
@@ -15548,7 +15548,7 @@
     "study-target": [
       "H286s",
       "full",
-      "prophylactic antiarrhythmics iv lidocaine early or oral agents later are contraindicated"
+      "prophylactic iv lidocaine early or oral antiarrhythmics later"
     ]
   },
   "pq-1ec66101a70f8f22": {
@@ -16080,7 +16080,7 @@
     "study-target": [
       "H286s",
       "full",
-      "12 lead ecg is the immediate triage test"
+      "read the 12 lead ecg immediately"
     ]
   },
   "pq-672a915daa5a2ea3": {
@@ -16395,7 +16395,7 @@
     "study-target": [
       "H286s",
       "full",
-      "place demand external pacing pads"
+      "place external pacing pads in demand mode"
     ]
   },
   "pq-95c3212ae77ee0ba": {
@@ -16738,7 +16738,7 @@
     "study-target": [
       "H286s",
       "full",
-      "keep at bed rest for the first 6 12 h"
+      "bed rest for the first 6 to 12 hours"
     ]
   },
   "pq-d556468ae82b1270": {
