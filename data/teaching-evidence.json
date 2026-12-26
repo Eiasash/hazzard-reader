@@ -266721,12 +266721,6 @@
       "firstSix": "ירידה סנסורית איפסילטרלית בAphasia אם האירוע",
       "sha256": "3087cc9f73d76f95016f0dc8f47da7e7b524881d0aaf4bc13f4ee42959461861"
     },
-    "study/55s/sentence/7337da254442789c9264@7337da254442789c9264a8a7f1a613d0dd428c07ffe59a2770f54d33a1ec10ea": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
-      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
-    },
     "study/55s/sentence/3d1c4585c24d2b831d00@3d1c4585c24d2b831d0030498ccf005d274360f439ed06cc0faee45c8466b0c1": {
       "source": "subspecialty/2021_paper.pdf",
       "locator": "PDF p. 24",
@@ -266967,12 +266961,6 @@
       "firstSix": "For the majority of older adults",
       "sha256": "bf65585a016d6cb259b2f0fb1f37661984f06178fecf022db53935928ea669f8"
     },
-    "study/55s/row/736fb6bbb91316a802b9@32881925e94aad19a1fd84569fd74d25a9a9ddf16087a6874d513f32bebd245c": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "In contrast those who were unable",
-      "sha256": "3d1d2c9c9b734532a79b747a8b15b354bc140a7d971d9cb154d4a45f0b0bc86f"
-    },
     "study/55s/row/116d356f2507ccd16bc4@43b89f545f6736264aa30ee6d86bca1fe91c11dd869127969fd475dbbe69e7a2": {
       "source": "Hazzard 8e",
       "locator": "p. 830",
@@ -267008,12 +266996,6 @@
       "locator": "PDF p. 2",
       "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
       "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
-    },
-    "study/55s/sentence/15c62ca68338441a9276@15c62ca68338441a9276b111bd0b5529147c11559e9aede80eaee04d645a569a": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Characteristic Features of Aphasia Type Fluency",
-      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     },
     "study/55s/row/263671d7695e2660e9d1@e60b4756eaecbd951e7d6230cd5df5aed137b52e8afdb5fddbcfaa701ecd3f68": {
       "source": "Hazzard 8e",
@@ -267153,12 +267135,6 @@
       "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146",
       "source": "Hazzard 8e"
     },
-    "study/55s/sentence/df46760f1a208828884a@df46760f1a208828884a426ce1979afedb3a7123f490dd29ba8c4e7744363179": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "הטיפול כולל מתלה תומך למניעת תת",
-      "sha256": "c2704255e7c00c24e981a4d99668607aadc8e22cb84697db7afc9882af620451"
-    },
     "study/55s/sentence/7c9d2fcec26ca21b263e@7c9d2fcec26ca21b263ed5d87d883bdbfbfe5bfa7175a6cab2f1e64c40861457": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
       "locator": "PDF p. 53",
@@ -267260,12 +267236,6 @@
       "locator": "p. 828",
       "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
       "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
-    },
-    "study/55s/row/736fb6bbb91316a802b9@79efb7c95b87e7a88f87faa1fa46b0ffa3adbda9c2ff06320e98dffbf5427ee8": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Non-ambulant patients who regained sitting balance",
-      "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
     },
     "study/55s/sentence/26a45ea6df3785b5a454@26a45ea6df3785b5a454bb5fbff689804fb2355f4a42da9cae1021222f6a850e": {
       "source": "subspecialty/2026_paper.pdf",
@@ -415265,20 +415235,6 @@
         }
       ]
     },
-    "study/55s/sentence/3bb2bf20d5383d79c5a1@3bb2bf20d5383d79c5a1e54273dd252c29320ee69271b548fb2aad5be6bff62e": {
-      "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "For the next 4 6 weeks",
-      "sha256": "9360331520b07d5b61a0cabc05f6c5899e19d431a2c04bd538b93c5ece794e53",
-      "also": [
-        {
-          "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "Hip fracture patients with hemiarthroplasty or",
-          "sha256": "be3e8e175b0b2268596c20dc6cfb1dd59f469908de0262642bf86866ccf384f2"
-        }
-      ]
-    },
     "study/55s/row/7b080aff95fa45b5a29b@6cad6bc0223afc9c834d7bcc747c88453d112ef2a985653c51fdb8703a08bd79": {
       "source": "Hazzard 8e",
       "locator": "p. 830",
@@ -415418,12 +415374,6 @@
       "locator": "PDF p. 11",
       "firstSix": "Characteristic Features of Aphasia Type Fluency",
       "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
-    },
-    "study/55s/row/e35863a9a5f7bf87e5b6@c2c74c29867855f97d03129362d026cc5d2bbb8b6bf93ad8e03947044305cabc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "A therapeutic pool provides a combination",
-      "sha256": "5b69c82a4e79d9b86f3f2e99366c8c9e748e91ffea741d1b1657cda856502310"
     },
     "study/55s/sentence/2277cdc76d37559bc7e5@2277cdc76d37559bc7e54031eb5ffcf24fb68b54ed73d776c76312ee34233952": {
       "source": "Hazzard 8e",
@@ -415638,8 +415588,8 @@
     "study/55s/sentence/dff6f7e338babf220a17@dff6f7e338babf220a176fdec62e422d4c102aa54b193ea5f7659d87bfff8f5c": {
       "source": "subspecialty/2023_paper.pdf",
       "locator": "PDF p. 15",
-      "firstSix": "מוביליזציה מוקדמת ככל הניתן ללא דריכה",
-      "sha256": "988ef2a1f48a6f2ee18b5a7f9fade4a7609afdb3854814a61e3fe685ae117fdb"
+      "firstSix": "מוביליזציה מוקדמת ככל הניתן עם דריכה",
+      "sha256": "3fc54938c4bd221fb7c97d38ad8e4f05a37837f34eb13c82eab2a512833649e2"
     },
     "study/55s/sentence/bdebba1f70ffb74eff48@bdebba1f70ffb74eff48aea1443b2a39853c20c34009c30a0b514b2be31fd263": {
       "source": "Hazzard 8e",
@@ -416067,12 +416017,6 @@
       "firstSix": "If pain occurs with an exercise",
       "sha256": "69bc27ddbbb0e419db04396b13813f85c7d90885bc367d07a77bf208b04c97ed"
     },
-    "study/55s/row/e35863a9a5f7bf87e5b6@2d1257604bd94931395dbc5c731b073db46d73ecb5aa45cc067c22d6477fb51a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "All patients need to be careful",
-      "sha256": "41318947d2391efcd2b11e08aebf399ca126826dcd67e43d0fa648482ca963a9"
-    },
     "study/55s/row/0f36379c871b0204e26c@185791197b0bd85606e1585db76d7c571cf0624b24b51bee5c2af5f243621c82": {
       "source": "Hazzard 8e",
       "locator": "p. 830",
@@ -416106,8 +416050,8 @@
     "study/55s/sentence/c36af1e26c8d5162f6f8@c36af1e26c8d5162f6f82d05e1d3f6597e165b1a4dd83030632caa5dea404794": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
       "locator": "PDF p. 21",
-      "firstSix": "The literature is mixed concerning the",
-      "sha256": "4e85c72399f63c35f172fcee2c5d49a6c5f13174f7c3d4e0af520367b696bf2a",
+      "firstSix": "Methylphenidate has an early onset of",
+      "sha256": "44e8d52a108b5ab05da73e4a7ea85063d0f32b2f563facff75d5575219b4fad4",
       "also": [
         {
           "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
@@ -416194,18 +416138,6 @@
       "locator": "p. 828",
       "firstSix": "Most power chairs are difficult to",
       "sha256": "12f1704628f6774c3c6478d9369e36248ef620263cd362510faacf96e362985f"
-    },
-    "study/55s/row/e35863a9a5f7bf87e5b6@445bf30a766677cd9ad284b1aaa8b29aae3723a33363eb8205b843520674882d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 826",
-      "firstSix": "Persons with heat intolerance such as",
-      "sha256": "79fe4feeedd65c3b4bf64efac01824e3641e35d107a3425bf957d9acc177a524",
-      "conversions": [
-        {
-          "from": "90 °F",
-          "to": "32.2 °C"
-        }
-      ]
     },
     "study/55s/row/2eeb4233037d6a7a4878@80068ac36ec9b22dd3cc04adaad087b50d27ae00b94ed7892996e44cc11c38a7": {
       "source": "Hazzard 8e",
@@ -417225,11 +417157,115 @@
       "firstSix": "Peripheral Arterial Disease Studies have demonstrated",
       "sha256": "bb9fe2cc5882963166624316c15ea4091b6a29db530c26d71417025cc5bddf36"
     },
-    "study/55s/row/e35863a9a5f7bf87e5b6@f7a19b09e914f7edacecad0f5417efedb03bb80a95d70c450b160d00572acb5b": {
+    "study/55s/row/871a02d09a1eab3cf905@79efb7c95b87e7a88f87faa1fa46b0ffa3adbda9c2ff06320e98dffbf5427ee8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Non-ambulant patients who regained sitting balance",
+      "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
+    },
+    "study/55s/row/871a02d09a1eab3cf905@9d29313ac93bf3cccbdc9260f87a090dd0b28cc27c6a2810bed17f308b994a4f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In contrast those who were unable",
+      "sha256": "3d1d2c9c9b734532a79b747a8b15b354bc140a7d971d9cb154d4a45f0b0bc86f",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 3 Lower extremity and mobility.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Non-ambulant patients who regained sitting balance",
+          "sha256": "32b1c4e58e567384e748d4c9083b39f5e59d199f408d3b5e5f4cce74c4053f4c"
+        }
+      ]
+    },
+    "study/55s/row/bcdfb5aaa7f683f787ba@2d1257604bd94931395dbc5c731b073db46d73ecb5aa45cc067c22d6477fb51a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "All patients need to be careful",
+      "sha256": "41318947d2391efcd2b11e08aebf399ca126826dcd67e43d0fa648482ca963a9"
+    },
+    "study/55s/row/bcdfb5aaa7f683f787ba@b5fc2dccdce30a05b09ea63bb8b6230a5ac649ce8bbe85b1bd27e35e2ff037b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "Persons with heat intolerance such as",
+      "sha256": "79fe4feeedd65c3b4bf64efac01824e3641e35d107a3425bf957d9acc177a524",
+      "conversions": [
+        {
+          "from": "90 °F",
+          "to": "32.2 °C"
+        }
+      ]
+    },
+    "study/55s/row/bcdfb5aaa7f683f787ba@c2c74c29867855f97d03129362d026cc5d2bbb8b6bf93ad8e03947044305cabc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 826",
+      "firstSix": "A therapeutic pool provides a combination",
+      "sha256": "5b69c82a4e79d9b86f3f2e99366c8c9e748e91ffea741d1b1657cda856502310"
+    },
+    "study/55s/row/bcdfb5aaa7f683f787ba@f7a19b09e914f7edacecad0f5417efedb03bb80a95d70c450b160d00572acb5b": {
       "source": "Hazzard 8e",
       "locator": "p. 826",
       "firstSix": "Because total body heating produces significant",
       "sha256": "d5d01e17124384cde744e00829a60511d7a159e7d5dc72bc36352e4d58632bd3"
+    },
+    "study/55s/sentence/1cda16d4f20d08d5d287@1cda16d4f20d08d5d287d3400df9c24107fbce6e45e3a0b5862e948bd808d2da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 831",
+          "firstSix": "Dysphagia places patients at risk of",
+          "sha256": "a190cad9adb94cfe57399c5e5b3912df424b820bd543df9d4d253278c4132146"
+        }
+      ]
+    },
+    "study/55s/sentence/5dcd50506b78dc5e8d56@5dcd50506b78dc5e8d56bb83ab0b32efc00e895139fffbc8f3015598531344ce": {
+      "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Hip fracture patients with hemiarthroplasty or",
+      "sha256": "be3e8e175b0b2268596c20dc6cfb1dd59f469908de0262642bf86866ccf384f2"
+    },
+    "study/55s/sentence/8a965b467053ad0d621e@8a965b467053ad0d621e38e0b5a00852525e825946890ec1e16bb3ee03ea905b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 831",
+      "firstSix": "Treatment involves proper positioning to avoid",
+      "sha256": "51c3cda46489d5bbd7ea3d4f34a0114976a3a6b4a5f1c553eb192e2fbc37d8a2",
+      "also": [
+        {
+          "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "In persons with stroke a clinical",
+          "sha256": "f7ae90bdaff9802dd37d36377008028b44586a06d718e0e8918d3bf96e5b9855"
+        }
+      ]
+    },
+    "study/55s/sentence/8b036796e6b024431771@8b036796e6b024431771e1c9094c0afb8aadbcac162d91f65055e667b2b03257": {
+      "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "For the next 4 6 weeks",
+      "sha256": "9360331520b07d5b61a0cabc05f6c5899e19d431a2c04bd538b93c5ece794e53",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch15-Rehabilitation.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Hip fracture patients with hemiarthroplasty or",
+          "sha256": "be3e8e175b0b2268596c20dc6cfb1dd59f469908de0262642bf86866ccf384f2"
+        }
+      ]
+    },
+    "study/55s/sentence/05ba3517fb754504b1f6@05ba3517fb754504b1f65c0c7ff9c84e470f6577f072e56a934d81a77ddc1b4d": {
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "In persons with stroke a clinical",
+      "sha256": "f7ae90bdaff9802dd37d36377008028b44586a06d718e0e8918d3bf96e5b9855"
+    },
+    "study/55s/sentence/aeeb05ba91de6eb016e8@aeeb05ba91de6eb016e8d604ad94f98818b9f5923a9a4e8716793235677664b3": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
     }
   },
   "corrections": {
@@ -449507,7 +449543,7 @@
     },
     "study/55s": {
       "issue": "summary-2612/s1/55s",
-      "change": "48bd52e9d1bf9d66dd822d41870f94ff2a9c08b391f5fa600db1cc61048e3698"
+      "change": "dfc7e95b3544e70aa9b67fc1e45eddfc0ed88e811ba57803990a24e76a0db09e"
     },
     "study/58s": {
       "issue": "revision-2612/r2/58s",

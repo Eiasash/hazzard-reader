@@ -11121,13 +11121,13 @@
       },
       {
         "title": "Stroke recovery and spasticity",
-        "mnemonic": "Sling the sore shoulder. Test the silent swallow. Spare the useful stiff leg.",
+        "mnemonic": "Support the sore shoulder. Test the silent swallow. Spare the useful stiff leg.",
         "page": "831",
         "groups": [
           {
             "title": "",
             "items": [
-              "A painful hemiplegic shoulder gets a sling, and early exercise against contractures. Avoid overhead pulleys. Asked in 2020.",
+              "A painful hemiplegic shoulder needs good positioning and early exercise against contractures. A sling is for a subluxed shoulder. Avoid overhead pulleys. Asked in 2020.",
               "Aspiration can be silent. No cough does not mean a safe swallow. Asked in 2020.",
               "Trap: do not treat spasticity in the leg unless it is painful or disabling. The stiff leg helps the patient stand."
             ]
@@ -11198,7 +11198,7 @@
           {
             "title": "",
             "items": [
-              "First ask the patient to repeat a sentence. In Broca, Wernicke, conduction and global aphasia this fails. In transcortical aphasia it works.",
+              "Ask the patient to repeat a sentence. In Broca, Wernicke, conduction and global aphasia this fails. In transcortical aphasia it works.",
               "Halting speech with good understanding and poor repetition is Broca aphasia, even with invented words. Asked in 2023. Again in 2024."
             ]
           }
