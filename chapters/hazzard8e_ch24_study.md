@@ -428,8 +428,8 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 |---|---|---|
 | Asking about supplements | Patients often do not tell. Ask directly about herbs and supplements.<br>The total number of drugs is the most important predictor of harm. | <span class="study-source-link"><a href="?chapter=24#p331">p. 331</a></span> |
 | Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
-| Melatonin and valerian for sleep | Melatonin: 0.3 to 2 mg, 1 hour before bed.<br>Valerian: 300 to 900 mg, 30 minutes to 2 hours before bed. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
-| Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. A product rich in EPA appears best. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
+| Melatonin and valerian before bed | Melatonin: 0.3 to 2 mg, 1 hour before. Now prolonged-release from age 55, up to 3 months.<br>Valerian: 300 to 900 mg, 30 minutes to 2 hours before. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
+| Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
 | Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
 | Coenzyme Q10 | Statin muscle symptoms: now not recommended routinely.<br>Heart failure with a low ejection fraction: 100 mg thrice daily cut deaths. | <span class="study-source-link"><a href="?chapter=24#p334">p. 334</a>, ACC/AHA 2026</span> |
 | Ginkgo in dementia | EGb761, 240 mg a day, may improve behavioral symptoms.<br>Use caution with bleeding disorders or antithrombotics. |  |

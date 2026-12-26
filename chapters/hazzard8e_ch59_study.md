@@ -217,7 +217,7 @@ Six months after suspected pneumonia, **50%** had died.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Mild cognitive impairment (MCI) | MCI: approximately 12% to 15% progress each year to AD or other dementia.<br>Daily independence is kept. Losing it means dementia. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Mild cognitive impairment (MCI) | MCI: approximately 12% to 15% progress each year to AD or other dementia. Other chapters say 10% to 15%.<br>Daily independence is kept. Losing it means dementia. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026, 2021</span> |
 | Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD) and must not be crushed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
 | Memantine dose | 10 mg twice daily, or 28 mg once daily in extended release.<br>With a creatinine clearance of 5 to 29 mL/min, 5 mg twice daily or 14 mg once daily.<br>It can cause headache. | <span class="study-source-link"><a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#p914">p. 914</a></span> |
 | Hospice in dementia: the 6-month line | Functional Assessment Staging (FAST) stage 7c or later, plus a listed complication in the past year.<br>These criteria predict survival poorly. | <span class="exam-chip">2024, 2020</span> |

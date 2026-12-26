@@ -269,7 +269,7 @@ To prevent injury and giving up, use warm-ups, slow progress, flexible goals set
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Aerobic exercise each week | 150 to 300 minutes of moderate activity, or 75 to 150 minutes of vigorous activity.<br>From 150 minutes, all-cause mortality after age 60 was 28% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a>, <a href="?chapter=54#p813">p. 813</a></span> |
-| Strength training each week | 8 to 10 exercises with 8 to 12 repetitions, on at least 2 days.<br>Static stretching also on at least 2 days. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Strength training each week | 8 to 10 exercises with 8 to 12 repetitions, on at least 2 days.<br>Static stretching also on at least 2 days.<br>Now from age 65: balance and strength training on 3 or more days. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
 | Type 1 diabetes: glucose before exercise | Above 14 mmol/L (250 mg/dL) with ketones, delay the exercise.<br>Below 5.0 mmol/L (90 mg/dL), take carbohydrate first. | <span class="study-source-link">Harrison 22e, p. 3206</span> |
 | Low glucose after exercise in diabetes | After vigorous exercise insulin sensitivity stays raised for 24 to 48 hours. Hypoglycemia can come late, within this window. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
 | Chronic heart failure | Supervised aerobic training: 35% lower mortality and 28% fewer readmissions. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |

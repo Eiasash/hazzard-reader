@@ -229,8 +229,8 @@ In a later, larger trial in men with cardiovascular disease or high risk, testos
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Erectile dysfunction (ED) | Under age 70, screen for hidden cardiovascular disease. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a></span> |
-| Oral PDE-5 inhibitors | Sildenafil and its class (PDE-5 inhibitors): never with nitrates. Take care with alpha-blockers.<br>They work in 45% to 90%. | <span class="study-source-link"><a href="?chapter=37#p551">p. 551</a>, <a href="?chapter=37#p552">p. 552</a></span> |
-| Diagnosing hypogonadism | Symptoms or signs, plus consistently low testosterone on at least 2 morning samples.<br>Trial limit: below 275 ng/dL. In the European study: below 10.5 nmol/L. |  |
+| Oral PDE-5 inhibitors | Sildenafil and its class (PDE-5 inhibitors): never with nitrates. Take care with alpha-blockers.<br>They work in 45% to 90%. A high-fat meal delays sildenafil and vardenafil. | <span class="study-source-link"><a href="?chapter=37#p551">p. 551</a>, <a href="?chapter=37#p552">p. 552</a></span> |
+| Diagnosing hypogonadism | Symptoms or signs, plus consistently low testosterone on at least 2 morning samples.<br>Trial limit: below 275 ng/dL. In the European study 10.5 nmol/L was the limit. That is 303 ng/dL. |  |
 | Testosterone and fracture | Hazard ratio 1.43 in the TRAVERSE trial.<br>Major cardiovascular events were not more frequent: 7.0% and 7.3%. |  |
 | When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
 | Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
