@@ -195,17 +195,14 @@ Although healthy lung function declines with age, targeted measures slow acceler
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| > 60 years | Age after which idiopathic pulmonary fibrosis (IPF) is more common | 2026, 2025, 2021 |
-| 50% at 3–5 years | Estimated survival after IPF is diagnosed<span class="study-source-link"> (Harrison 22e)</span>. Hazzard gives a median survival of only a few years. | <span class="exam-chip">2026</span> |
-| 90% SpO2 | Room-air oxygen saturation (SpO2) around 90% with basal reticular changes and a normal echocardiogram points to IPF rather than heart failure | 2021 |
-| 25–30 mL/year | Normal decline of forced expiratory volume in 1 second (FEV1) from age 35–40 | — |
-| Up to 60 mL/year | FEV1 decline can double to this after age 70 | — |
-| 100 to 89 mm Hg | The mean normal arterial oxygen tension (PaO2) falls from 100 at ages 18 to 24 to 89 at 65 or older<span class="study-source-link"> (Chapter 81)</span>. | — |
-| ~62% | Diarrhea with nintedanib vs 18% on placebo | — |
-| ≥ 65 years (≥ 18 lung disease) | Age for pneumococcal vaccination: in the exam the older conjugate vaccine, then the polysaccharide vaccine; now, in Israel, one dose of the newer conjugate vaccine instead of both (Ministry of Health 2025) | — |
-| 60 or older | In Israel, one dose of respiratory syncytial virus (RSV) vaccine can be given, by shared decision. From 18 to 59, it is for people with chronic diseases at high risk, such as chronic obstructive pulmonary disease (COPD). | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1) and its ratio to forced vital capacity (FVC).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
+| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
+| Diarrhea with nintedanib | About 62%, against 18% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
+| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, <a href="?chapter=81#p1238">Ch. 81, p. 1238</a></span> |
+| Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
+| Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

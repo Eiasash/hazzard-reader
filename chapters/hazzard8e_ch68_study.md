@@ -73,7 +73,9 @@ Central **neuroplasticity** rewires pain circuits so signals persist after initi
 | Nociceptive pain | Pain receptor stimulation from injury, inflammation, or ischemia | Trauma, burns, infection, arthritis, **angina**; usually responds to analgesics |
 | Neuropathic pain | Lesion or disease of peripheral or central somatosensory neurons (affects 7% to 10% of the population) | Diabetic neuropathy, postherpetic neuralgia, and phantom limb pain |
 
-Identifying the mechanism directs therapy and limits polypharmacy. **Exam trap:** angina, osteoarthritis, and cellulitis are nociceptive because receptors respond to ischemia or inflammation. Phantom limb pain is neuropathic from somatosensory injury. Start neuropathic therapy early using the least sedating regimen to prevent falls and disability.
+Identifying the mechanism directs therapy and limits polypharmacy.
+
+**Exam trap:** angina, osteoarthritis, and cellulitis are nociceptive because receptors respond to ischemia or inflammation. Phantom limb pain is neuropathic from somatosensory injury. Start neuropathic therapy early using the least sedating regimen to prevent falls and disability.
 
 ### Aging perception and the biopsychosocial model
 
@@ -290,7 +292,9 @@ no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
 
 Mild chronic pain starts with nonopioid analgesics. Acetaminophen relieves mild-to-moderate pain via descending serotonergic inhibition. Start 500 to 1,000 mg every 6 hours, keeping the total ceiling at **4,000 mg/day**.
 
-Count all oral, intravenous (IV), over-the-counter, and combination sources toward that ceiling. Lower the cap to 2,000 to 3,000 mg/day in hepatic impairment or alcohol use. **Exam trap:** 1 g IV four times daily already reaches 4,000 mg, so add no further acetaminophen. Unlike NSAIDs, acetaminophen lacks anti-inflammatory action, and overdose causes hepatotoxicity.
+Count all oral, intravenous (IV), over-the-counter, and combination sources toward that ceiling. Lower the cap to 2,000 to 3,000 mg/day in hepatic impairment or alcohol use.
+
+**Exam trap:** 1 g IV four times daily already reaches 4,000 mg, so add no further acetaminophen. Unlike NSAIDs, acetaminophen lacks anti-inflammatory action, and overdose causes hepatotoxicity.
 
 ### Nonsteroidal anti-inflammatory drugs (NSAIDs)
 
@@ -470,34 +474,23 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acetaminophen | 500–1,000 mg every 6 h; max **4,000 mg/day** all routes (**2,000–3,000 mg/day** liver/alcohol) | [p. 1062](?chapter=68#p1062) · 2025 |
-| Starting an opioid | Begin with an immediate-release (IR) drug, at about **25% to 50%** of the dose for a younger adult. A combination tablet is limited by the maximum dose of its acetaminophen. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> · <span class="exam-chip">2023</span> |
-| Oxycodone IR | 5–10 mg every 4–6 h (adult start) | [p. 1061](?chapter=68#p1061) · 2023 |
-| Transdermal fentanyl | 25 mcg/h patch every 72 h; **avoid** if opioid-naive | [p. 1061](?chapter=68#p1061) · 2024, 2023 |
-| Visual Analog Scale | 100 mm line; **avoid** (high failure, low reliability) | [p. 1059](?chapter=68#p1059) · 2026 |
-| Duloxetine | 20–60 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) · 2026, 2024 |
-| Amitriptyline, nortriptyline | 10–50 mg bedtime; **avoid** (anticholinergic toxicity, falls) | [p. 1063](?chapter=68#p1063) · 2025 |
-| Carbamazepine and oxcarbazepine | Carbamazepine 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2024</span> |
-| Gabapentin and pregabalin | The book goes from gabapentin 100 mg at bedtime up to 900 mg TID. Pregabalin goes from 25 mg at bedtime up to 75 mg TID. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a> · AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
-| Capsaicin 0.075% cream | Thin film up to 4×/day | [p. 1064](?chapter=68#p1064) · 2020 |
-| Acute and chronic pain | Acute pain lasts up to about 3 months. Chronic pain lasts or returns for more than 3 months. It is called high-impact when it has limited life or work on most days, or every day, for the past 6 months. | <span class="study-source-link"><a href="?chapter=68#p1055">p. 1055</a></span> |
-| How common chronic pain is | About 25% to 75% of older adults have it, and more in residential care. Of these, 60% to 70% have pain in several places, and more than 60% have several types. | <span class="study-source-link"><a href="?chapter=68#p1055">p. 1055</a></span> |
-| Neuropathic pain and osteoarthritis | Neuropathic pain affects 7% to 10% of the population. From age 65, 60% have arthritis or chronic joint pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a>, <a href="?chapter=68#p1066">p. 1066</a></span> |
-| Vertebral compression fracture | An estimated 40% to 50% of people over 80 have had one. A first fracture makes a second five times more likely. Only a quarter come from falls. The usual place is T12 to L3. | <span class="study-source-link"><a href="?chapter=68#p1066">p. 1066</a></span> |
-| Pain scales | The Numeric Rating Scale runs from no pain to 5, 10, 20 or 100, and is better drawn upright. The Faces Pain Scale–Revised ends with face 6, the worst pain. The Pain, Enjoyment, General activity (PEG) scale has 3 questions. The Geriatric Pain Measure–Short Form has 12. The Brief Pain Inventory–Short Form has 15. The McGill questionnaire has 78 words. | <span class="study-source-link"><a href="?chapter=68#p1059">p. 1059</a></span> |
-| Opioid follow-up | See the patient 1 to 4 weeks after starting, and then at least every 3 months. Think twice above 50 morphine milligram equivalents (MME) a day, and avoid more than 90. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
-| Codeine, tramadol | Codeine 15–60 mg every 4 h (max 360 mg/day); tramadol 25–50 mg every 4–6 h (max 300 mg/day) | [p. 1061](?chapter=68#p1061) |
-| Strong IR/extended-release (ER) opioids | Morphine IR 10 mg, tapentadol 50 mg (every 4–6 h); hydromorphone IR 1–2 mg (every 3–4 h); methadone 2.5–10 mg/day; avoid ER if opioid-naive | [p. 1061](?chapter=68#p1061) |
-| Buprenorphine | Buccal: 75 to 150 mcg twice a day, at most 900 mcg twice a day. Patch: 5 mcg/h every 7 days, at most 20 mcg/h. Into a vein or muscle: 0.3 mg every 6 hours. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> |
-| Postoperative end-tidal carbon dioxide (CO₂) monitoring | First 24 h in high-risk opioid patients (supplemental oxygen may mask hypoventilation) | [p. 1062](?chapter=68#p1062) |
-| Oral nonsteroidal anti-inflammatory drugs (NSAIDs) | At most 2400 mg of ibuprofen a day. Naproxen stops at 1000 mg a day, and diclofenac at 150 to 200 mg. Meloxicam is given as 7.5 to 15 mg once a day. Nabumetone is given as 1000 mg once or twice a day. Celecoxib 100 to 200 mg twice a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
-| Topical & avoided NSAIDs | Topical diclofenac 1% gel 2–4 g ≤4×/day; **avoid** indomethacin and ketorolac | [p. 1063](?chapter=68#p1063) |
-| Venlafaxine | 37.5–75 mg/day; 4-wk taper; avoid after falls/fractures | [p. 1063](?chapter=68#p1063) |
-| Benzodiazepines | Clonazepam 0.5 mg at bedtime. Diazepam 2 to 2.5 mg, up to twice a day. Daily use for more than 30 days may cause dependence. Do not combine them with opioids. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a>, <a href="?chapter=68#p1065">p. 1065</a></span> |
-| Muscle relaxants | Baclofen 5–10 mg ≤3×/day; tizanidine 2–4 mg ≤4×/day; **avoid** cyclobenzaprine, methocarbamol, metaxalone | [p. 1064](?chapter=68#p1064) |
-| Topical lidocaine | 3%–5% cream, 2% mucosal, 1.8%–5% patch | [p. 1064](?chapter=68#p1064) |
-| Spine procedures | An 80% fall in pain after a facet nerve block supports burning the nerve for longer relief. The same holds for the sacroiliac joint. A vertebra that has lost more than 66% of its height should not be filled with cement (vertebroplasty or kyphoplasty). | <span class="study-source-link"><a href="?chapter=68#p1066">p. 1066</a></span> |
-| Opioids in chronic obstructive pulmonary disease (COPD) | COPD warrants cautious opioids, not withholding (monitor respiration/CO₂) | [p. 1062](?chapter=68#p1062) · 2025 |
+| Acetaminophen | 500 to 1,000 mg every 6 hours. At most 4,000 mg a day from all sources.<br>With liver disease or alcohol use, 2,000 to 3,000 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
+| Pain scale when cognition declines | Iowa Pain Thermometer or Colored Analog Scale.<br>Severe dementia: Pain Assessment in Advanced Dementia (PAINAD).<br>Avoid the 100 mm Visual Analog Scale. | <span class="study-source-link"><a href="?chapter=68#p1059">p. 1059</a></span> · <span class="exam-chip">2026, 2023</span> |
+| Duloxetine | 30 mg daily for 1 week, then 60 mg. It raises blood pressure.<br>Not under a creatinine clearance of 30 mL/min or after falls.<br>Stop it by a taper over 4 weeks. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, FDA label, 2023</span> · <span class="exam-chip">2026, 2024</span> |
+| Starting an opioid | Immediate-release, at about 25% to 50% of the dose for a younger adult.<br>Already on acetaminophen: oxycodone alone, 5 to 10 mg every 4 to 6 hours. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a>, <a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2023</span> |
+| Amitriptyline and nortriptyline | Avoid them: high anticholinergic activity. The book lists 10 to 50 mg at bedtime.<br>Confusion, dry mouth, blurred vision, constipation and urinary retention follow. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2025</span> |
+| Carbamazepine and oxcarbazepine | Both can lower the sodium.<br>Carbamazepine 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2024</span> |
+| Advanced dementia: feeding and antibiotics | Tube feeding does not prolong life. It is associated with pressure ulcers.<br>Antibiotics for aspiration pneumonia improve survival, not comfort. | <span class="study-source-link"><a href="?chapter=67#p1048">Ch. 67, p. 1048</a></span> · <span class="exam-chip">2025</span> |
+| Transdermal fentanyl | 25 mcg/h patch every 72 hours. Avoid if the patient is opioid-naive.<br>Tolerance means at least 60 mg of oral morphine a day, for one week or longer. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a>, FDA label, 2025</span> · <span class="exam-chip">2024, 2023</span> |
+| Opioid-induced hyperalgesia | A higher dose often brings more pain. Taper or stop the opioid.<br>Higher risk: chronic pain treated with opioids, high doses of potent opioids. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2025</span> |
+| Opioids in obstructive lung disease | Give them with caution, and watch the breathing.<br>After surgery, oxygen can hide hypoventilation. If the risk is high, monitor end-tidal carbon dioxide, especially for 24 hours. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
+| Bursitis or arthritis | Bursitis hurts on active movement, not on passive movement.<br>Arthritis limits and hurts both. | <span class="study-source-link">Harrison 22e, p. 2938</span> · <span class="exam-chip">2024</span> |
+| Nociceptive or neuropathic pain | Nociceptive: tissue injury, inflammation, arthritis, ischemia such as angina.<br>Neuropathic: postherpetic neuralgia, phantom limb pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a></span> · <span class="exam-chip">2026</span> |
+| Gabapentin and pregabalin | Gabapentin: from 100 mg at bedtime to 900 mg three times a day.<br>Pregabalin: from 25 mg at bedtime to 75 mg three times a day.<br>Reduce below creatinine clearance 60 mL/min. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
+| Nonsteroidal anti-inflammatory drugs | At most a day: ibuprofen 2400 mg, naproxen 1000 mg, diclofenac 150 to 200 mg.<br>Avoid indomethacin and ketorolac. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
+| Follow-up on an opioid | See the patient 1 to 4 weeks after starting, and then at least every 3 months.<br>Think twice above 50 morphine mg equivalents (MME) a day, and avoid more than 90. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
+| Benzodiazepines and muscle relaxants | No benzodiazepine with an opioid. Daily use for more than 30 days may cause dependence.<br>No baclofen if the estimated glomerular filtration rate is below 60. | <span class="study-source-link"><a href="?chapter=68#p1065">p. 1065</a>, AGS Beers 2023, Table 6</span> |
+| Capsaicin 0.075% cream | A thin film to the affected area, up to QID. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a></span> · <span class="exam-chip">2020</span> |
 
 Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale, including which ones suit cognitive decline.
 

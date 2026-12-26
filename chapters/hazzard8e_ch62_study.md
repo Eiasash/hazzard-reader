@@ -34,7 +34,7 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 - **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, blood pressure >140/90, diabetes).
 - **Current-practice caveat:** National Institute for Health and Care Excellence (NICE) guideline NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute diffusion-weighted imaging (DWI) MRI lesion defines infarction regardless of symptom resolution.
 
-In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>.
+In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>. Johnston calls 4 to 5 moderate risk and 6 to 7 high risk.
 
 ### Arterial and lacunar mechanisms
 
@@ -596,21 +596,25 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| ~100 × 10^6/mL | Exam case platelet value (not a cutoff; the books give none): persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome | <span class="exam-chip">2026</span> |
-| 2 lacunes or more | Outside the brainstem, this is enough imaging evidence of vascular disease<span class="study-source-link"> (VasCog-2-WSO)</span>. One is enough if it sits in a strategic place or comes with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
-| <24 h (acute) | Acute poststroke seizures within the first 24 h are more common after hemorrhagic than ischemic stroke <span class="study-source-link">(Harrison 22e)</span> | <span class="exam-chip">2024</span> |
-| About 50% | Share of new epilepsy after age 65 that comes from cerebrovascular disease (Harrison). | <span class="exam-chip">2024</span> |
-| <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
-| First 72 hours | When rerupture is most frequent after subarachnoid hemorrhage (SAH). Vasospasm usually develops on days 4 to 14. Acute hydrocephalus comes in the first day or two. Delayed hydrocephalus comes days to weeks later. | <span class="exam-chip">2023</span> |
-| ABCD² of 4 or more | Elevated risk of another stroke after a transient ischemic attack (TIA). Johnston calls 4 to 5 moderate risk and 6 to 7 high risk. After any TIA or minor stroke, the overall 90-day risk is about 10%. | <span class="exam-chip">2022</span> |
-| Over 60 years | In Hazzard's ABCD², this age gives 1 point. Blood pressure over 140/90 also gives 1. A duration of 60 minutes or more gives 2. Johnston's cutoffs are age ≥60 and blood pressure ≥140/90. | <span class="exam-chip">2022</span> |
-| >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
-| 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
-| 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
-| Within 2 weeks | Best time for carotid surgery after a small ischemic stroke. After a more extensive stroke, wait, because the risk of reperfusion injury is high. Moderate stenosis is 50% to 69%. In that case, do not operate if life expectancy is under 5 years. | — |
-| Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">2023</a> |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Alteplase: window and dose | Within 4.5 hours of onset, for a disabling stroke.<br>0.9 mg/kg: 10% as a bolus, the rest over 1 hour.<br>Now tenecteplase 0.25 mg/kg as a single bolus is an equal choice. | <span class="study-source-link"><a href="?chapter=62#p967">p. 967</a>, <a href="?chapter=62#p954">p. 954</a></span> |
+| Clot retrieval: window | Within 8 hours for a blocked large artery of the anterior circulation.<br>From 6 to 24 hours if imaging shows tissue that can still be saved. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
+| Blood pressure in ischemic stroke | After thrombolysis, keep it below 180/105 mmHg for at least 24 hours.<br>Without reperfusion, allow up to 220 mmHg systolic for the first 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=62#p969">p. 969</a>, <a href="?chapter=62#p970">p. 970</a></span> |
+| Blood pressure in a brain hemorrhage | Lower the systolic pressure to about 140 mmHg. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
+| ABCD² score after a transient ischemic attack (TIA) | 4 or more: elevated risk of another stroke.<br>1 point each: age over 60, pressure over 140/90, diabetes, speech trouble alone, 10 to 59 minutes.<br>2 points each: weak on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
+| Carotid surgery after a stroke | Best within 2 weeks of a small stroke. After a large stroke, wait.<br>The benefit is high at 70% to 99% stenosis, modest at 50% to 69%.<br>Not if life expectancy is under 5 years. | <span class="study-source-link"><a href="?chapter=62#p972">p. 972</a></span> · <span class="exam-chip">2023</span> |
+| Carotid stenosis that sends emboli | Usually above 70%. An ulcerated plaque may send them at 50% to 70%. | <span class="exam-chip">2021</span> |
+| After a subarachnoid hemorrhage | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
+| Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
+| Size of a brain hemorrhage | Cerebellar, larger than 3 cm and getting worse: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
+| Lacunes that prove vascular disease | Two or more outside the brainstem.<br>One is enough in a strategic place, or with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
+| Seizures in the first day | In the first 24 hours they are more common after a hemorrhagic than after an ischemic stroke. | <span class="exam-chip">2024</span> |
+| New epilepsy after age 65 | About 50% comes from cerebrovascular disease. | <span class="exam-chip">2024</span> |
+| Low platelets with a second stroke | Persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome. | <span class="exam-chip">2026</span> |
+| Anterior cerebral artery | The opposite leg is weak, more than the arm.<br>It makes up under 3% of strokes. | <span class="exam-chip">2023</span> |
+| Aspirin after a stroke or TIA | 50 to 325 mg/day, unless the stroke came from the heart. | <span class="study-source-link"><a href="?chapter=62#p970">p. 970</a></span> |
+| When a CT scan shows the infarct | Acute ischemia may not appear on noncontrast computed tomography (CT) for 12 to 14 hours. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
