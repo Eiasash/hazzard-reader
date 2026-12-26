@@ -1360,7 +1360,7 @@
     "study-target": [
       "65s",
       "full",
-      "differentials traps rule out delirium acute fluctuating"
+      "new forgetfulness after a loss may be depression pseudodementia"
     ]
   },
   "mcq-4b4661426332a286351b76b3": {
@@ -1692,7 +1692,11 @@
     ]
   },
   "mcq-5b7cd8474f47b3387f03b012": {
-    "study-target": null
+    "study-target": [
+      "65s",
+      "full",
+      "more likely in women older or less educated people"
+    ]
   },
   "mcq-5b9ad15be7ab5cb56af55aa7": {
     "study-target": [
@@ -2583,7 +2587,7 @@
     "study-target": [
       "65s",
       "full",
-      "insomnia hopelessness caregiving strain"
+      "insomnia and caring for a dependent husband were both accepted"
     ]
   },
   "mcq-8bc99a935852b0be449e0260": {
@@ -2611,7 +2615,7 @@
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq"
+      "minor depression with follow up only was accepted too"
     ]
   },
   "mcq-8d1a7850573270b81b628a40": {
@@ -2723,7 +2727,7 @@
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq 9 items"
+      "minor depression with follow up only was accepted too"
     ]
   },
   "mcq-92f16c89e1580d869ecb67c6": {
@@ -3179,7 +3183,7 @@
     "study-target": [
       "65s",
       "full",
-      "start low and titrate over several visits"
+      "raise the dose gradually before you switch or add"
     ]
   },
   "mcq-a71b7ae51235fd1aa80e4961": {
@@ -3973,7 +3977,7 @@
     "study-target": [
       "65s",
       "full",
-      "counting symptoms on the phq"
+      "10 or more suspect major depression and examine him"
     ]
   },
   "mcq-d99b606239fb4820b0b484db": {
@@ -4326,7 +4330,7 @@
     "study-target": [
       "65s",
       "full",
-      "consider it early in severe or psychotic"
+      "it is safe with few side effects"
     ]
   },
   "mcq-e912594a9fb26110b2414061": {
@@ -4459,7 +4463,7 @@
     "study-target": [
       "65s",
       "full",
-      "cap 60 yr doses citalopram 20 mg"
+      "escitalopram goes from 5 to 10 mg"
     ]
   },
   "mcq-f10a2bec4877e1920aecd0b6": {
@@ -9303,7 +9307,7 @@
     "study-target": [
       "65s",
       "full",
-      "start low and titrate over several visits"
+      "fewer side effects more personal attention better adherence"
     ]
   },
   "mcq-a55f0eda8da762142a2f7708": {
@@ -11353,7 +11357,7 @@
     "study-target": [
       "65s",
       "full",
-      "minor depression watch and give supportive counseling"
+      "none has shown a benefit offer support guided self help"
     ]
   },
   "mcq-ee14c2f3ea08767bd504318c": {
@@ -12879,7 +12883,7 @@
     "study-target": [
       "65s",
       "full",
-      "late life ego integrity wisdom"
+      "later life sets ego integrity against despair wisdom"
     ]
   },
   "mcq-dd3161132f04586c684ae231": {
@@ -14832,7 +14836,7 @@
     "study-target": [
       "65s",
       "full",
-      "and a tca over several months"
+      "2 to 4 weeks and tricyclics over several months"
     ]
   },
   "mcq-f63ee6f470a294e257ad3c07": {
@@ -20553,6 +20557,62 @@
       "42s",
       "full",
       "frailty predicts falls disability hospital admission and death independently"
+    ]
+  },
+  "mcq-05456f388b60d0b72b35923e": {
+    "study-target": [
+      "65s",
+      "full",
+      "avoid ssris and venlafaxine"
+    ]
+  },
+  "mcq-6592a4a2447a4a4222a125e5": {
+    "study-target": [
+      "65s",
+      "full",
+      "have depression strongly tied to pain ask about both"
+    ]
+  },
+  "mcq-c58814aafe2a948f65c12bd7": {
+    "study-target": [
+      "65s",
+      "full",
+      "over 60 reach remission in most studies"
+    ]
+  },
+  "mcq-853f055b351088b453cad3a1": {
+    "study-target": [
+      "65s",
+      "full",
+      "the benefit is doubtful drugs generally do not work"
+    ]
+  },
+  "mcq-50ec9e1a09b76ec99af22266": {
+    "study-target": [
+      "65s",
+      "full",
+      "shock like sensations vivid dreams insomnia sweating low mood"
+    ]
+  },
+  "mcq-80f153dd89506d38a83cdd6b": {
+    "study-target": [
+      "65s",
+      "full",
+      "the placebo response is large especially in milder depression"
+    ]
+  },
+  "mcq-2375b0f8bb50a6874cdcb40d": {
+    "study-target": [
+      "65s",
+      "full",
+      "none has shown a benefit offer support guided self help"
+    ]
+  },
+  "mcq-d06be14df3b5c357b755243d": {
+    "study-target": [
+      "65s",
+      "full",
+      "the placebo response is large especially in milder depression"
     ]
   }
 }
