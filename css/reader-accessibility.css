@@ -99,13 +99,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 }
 .point-badge[data-ink=green]>span { color:var(--underline-red); background:var(--surface); border-color:var(--underline-red); }
 
-html.browser-text-selection :is(#copy,.mcq-explanation),
-html.browser-text-selection :is(#copy,.mcq-explanation) * {
-  user-select:text; -webkit-user-select:text; -webkit-touch-callout:default;
-}
-html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
-  user-select:none; -webkit-user-select:none;
-}
 @media (max-width:599px) {
   #reader.page,.mcq-explanation { padding-inline:16px; }
   /* The 44px scroll handle sits on the physical right, including on Hebrew rows. */
