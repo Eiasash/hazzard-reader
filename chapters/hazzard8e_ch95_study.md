@@ -63,7 +63,7 @@ Risk is scored with the revised International Prognostic Scoring System (IPSS-R)
 
 Normal chromosomes and a 5q deletion are a good group. Monosomy 7, alone or with one more change, and three abnormalities are poor. More than three are very poor.
 
-Up to **3 points** is lower risk and above **4.5** is higher risk.
+Up to **3 points** is lower risk, above 3 to **4.5** is intermediate, and above **4.5** is higher risk.
 
 **Memory hook:** score bands step by **1.5** (1.5, 3, 4.5, 6), and median survival falls from about **9** years to under **1**: "one and a half points, one step down".
 
@@ -86,7 +86,7 @@ A molecular score (IPSS-M), which adds gene mutations to the revised score, is b
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
 | Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given under the skin. |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
-| Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Not isolated if monosomy 7 or a 7q deletion is also present.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Adjust even for mild renal impairment. |
+| Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Isolated means alone, or with one other change that is not monosomy 7 or a 7q deletion<span class="study-source-link"> (Harrison 22e, p. 815, 2025)</span>.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Adjust even for mild renal impairment. |
 | Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75.<br>Myelosuppression often worsens for several months before a response shows.<br>Assess azacitidine after at least 4 cycles. |
 | Selected fit older adults | Allogeneic hematopoietic stem cell transplantation (HSCT) | The only cure, for intermediate or higher risk without major comorbidity.<br>Reduced-intensity conditioning is used.<br>The book's table gives 60 to 75 years, its text 60 to 80.<br>Minimal data above age 75. |
 
@@ -115,7 +115,7 @@ Cytogenetic abnormalities are the single strongest prognostic factor in AML. Old
 
 Their blasts are less prone to apoptosis after standard induction, and the RAS and TNF pathways are more active (see [cancer and aging](?chapter=88)).
 
-Core-binding factor leukemias carry a favorable prognosis: `inv(16)`, `t(8;21)`, and `t(16;16)`.
+**Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`.
 
 ### Who can be treated, and with what
 
@@ -204,7 +204,7 @@ Therapy for B-cell CLL is generally noncurative and reserved for symptomatic dis
 
 First-line options include oral **Bruton tyrosine kinase (BTK) inhibitors** (ibrutinib or acalabrutinib) or fixed-duration 1-year venetoclax plus obinutuzumab. The BTK inhibitor is continued until the disease progresses.
 
-Chemotherapy with an antibody may be considered in some fit older adults with standard-risk disease who accept more intensive treatment. In patients who are frail or have several chronic diseases, antibody treatment is a reasonable choice.
+Chemotherapy with an antibody may be considered in some fit older adults with standard-risk disease who accept more intensive treatment. In patients who are frail or have several chronic diseases, antibody treatment is a reasonable choice. In a trial of patients with other illnesses, **obinutuzumab with chlorambucil** lengthened life compared with chlorambucil alone, and held the disease longer than rituximab with chlorambucil.
 
 Ibrutinib increases **bleeding risk**. An anticoagulant or antiplatelet drug raises it further, so weigh its benefits and risks. Concurrent warfarin is generally contraindicated. BTK inhibitors also cause atrial fibrillation, heart failure, and hypertension. With atrial fibrillation and an anticoagulant, consider venetoclax plus obinutuzumab.
 
@@ -264,7 +264,7 @@ In MGUS, consider treatment for severe polyneuropathy when the clone is the like
 
 > Current practice (not the book): Exam: smoldering myeloma was only observed, and early lenalidomide is an emerging option at intermediate or high risk. Now: daratumumab is approved for high-risk disease, and the rest are still watched. <span class="study-source-link">— EMA, 2026; EHA–EMN, 2025</span>
 
-Urgent plasma exchange for symptomatic **IgM hyperviscosity** can control serious symptoms, such as altered consciousness or paresis. Visual disturbances may also occur. With a high IgM, exchange before rituximab or withhold it at first, because it can raise the IgM.
+In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **IgM hyperviscosity** can control serious symptoms, such as altered consciousness or paresis. Visual disturbances may also occur. With a high IgM, exchange before rituximab or withhold it at first, because it can raise the IgM.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501</a>, <a href="?chapter=95#p1503">1503</a>; Harrison 22e, pp. 439, 765, 887–889, 893–894; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5505575/">Revised IMWG criteria, Table 1</a>; EHA-EMN multiple myeloma guidelines, 2025; Darzalex (daratumumab) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-39946414e0773be4fb99f910,mcq-bd9893fe8c4027b4668a863e,mcq-bcbe84b9e53edf0334e59617">Asked 3x · 2025, 2023, 2022</a></p>
@@ -475,7 +475,7 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 | Follicular lymphoma, symptoms or bulk | Rituximab with bendamustine, CHOP or CVP (CHOP without doxorubicin) | For control, not cure. |
 | Follicular lymphoma, frail | Rituximab alone, or low-dose radiation to the site that troubles him | May palliate effectively. |
 | Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
-| Hodgkin lymphoma, stage I to IIA | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin | Protects older patients' lungs. |
+| Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin | Protects older patients' lungs. |
 
 ### Follicular lymphoma: when watching ends
 

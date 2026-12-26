@@ -487652,12 +487652,6 @@
       "firstSix": "Dose must be adjusted for renal",
       "sha256": "ab022f7d47ed04f3baf12fe77014b5b0bdb9b7cbe3170be10d590a575e15383f"
     },
-    "study/95s/row/5cbfa82137c95927a065@2496b2cf6cbb3986fbbfe738846aaae814a9214ee2c4fb7a0013a4b7be99190b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1486",
-      "firstSix": "Careful attention to dosing is required",
-      "sha256": "4937ff2d41b247c50fe4c8530e4fd48524285114acd1e9d1bf9497b77f387d25"
-    },
     "study/95s/sentence/4b386ac8ece7a57da637@4b386ac8ece7a57da637d2f6ff538f5d60dd6c67654afb70783c3b514273c86d": {
       "source": "Hazzard 8e",
       "locator": "p. 1488",
@@ -488678,20 +488672,6 @@
         }
       ]
     },
-    "study/95s/row/50e73dee4eafe286f533@50e73dee4eafe286f53323da380d3435d16d2c6f6f84ea83de6711c9de6983c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1500",
-      "firstSix": "Early-stage disease stage I-IIA The standard",
-      "sha256": "b7f506c1c9dabdeda102c046e03ae8e39cd0a3ae40311b16f09572b4280c1c34",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1500",
-          "firstSix": "Thus it is now recommended that",
-          "sha256": "de5b19b76a28464078f3dbd95d62cdb9cb57f977c396e40d001c009a356eded9"
-        }
-      ]
-    },
     "study/95s/sentence/4a51ded9d224b4b16142@4a51ded9d224b4b16142a960881405c59d80453d9282b097bece93f1ac052bd1": {
       "source": "Hazzard 8e",
       "locator": "p. 1491",
@@ -488909,20 +488889,6 @@
           "locator": "p. 1486",
           "firstSix": "TABLE 95-4 TREATMENT OPTIONS FOR OLDER",
           "sha256": "7fcc40901217ccb512e64e6bcf53d312facf2e127693fcf39c9891a8ae608ac7"
-        }
-      ]
-    },
-    "study/95s/row/5cbfa82137c95927a065@ce28b8f3cc874239197685a4711ef9393e06b22d8c21ca5ef6c6a93c8fc31d6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1486",
-      "firstSix": "This drug is a standard of",
-      "sha256": "647dd9940b18331b614491f9281aca0be893f367c2ea535e0d641cca73fb3ef0",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1486",
-          "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
-          "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
         }
       ]
     },
@@ -489445,12 +489411,6 @@
       "locator": "p. 826",
       "firstSix": "Similarly core binding factor CBF AML",
       "sha256": "7192135121f1f0383f89b8157c4ec70224ce21b4cf995b679979fa933b4c347d"
-    },
-    "study/95s/row/5cbfa82137c95927a065@f7d11ada6226a3e53833b85c93f9d27f66b36ef9a7dca1545dfc1e5681748ba0": {
-      "source": "guidelines/PMC9252913-WHO-2022-myeloid-fulltext.xml",
-      "locator": "section: Myelodysplastic neoplasms",
-      "firstSix": "An additional modification is a clarified",
-      "sha256": "f004f988b18a320eeac85fb5680a4fc0e238787a5bfe096ddc9ec98213d63b0b"
     },
     "study/95s/sentence/f376d07d07db3e407f06@f376d07d07db3e407f06714b014cb84bf2d251e7a7140f4cf294a6ad8fc3ae80": {
       "source": "guidelines/EMA-Reblozyl-luspatercept-EPAR-product-information.pdf",
@@ -490006,12 +489966,6 @@
         }
       ]
     },
-    "study/95s/row/5cbfa82137c95927a065@42cc8f002b975c4c2ec3e4f902f026b91585c3fe7cb9526fa9912cf4ef6870b8": {
-      "source": "Harrison 22e",
-      "locator": "p. 817",
-      "firstSix": "Toxicities include myelosuppression worsening thrombocytopenia and",
-      "sha256": "9bc08a4ccbcbd832af026f2bb3441dfa35ff82642b5d17bb971e364210e50bd9"
-    },
     "study/95s/sentence/76c08dd822406aa9eea4@76c08dd822406aa9eea4a22e0ac2302151f509c35c9371606c40cd93010468ea": {
       "source": "Hazzard 8e",
       "locator": "p. 1490",
@@ -490374,12 +490328,6 @@
       "firstSix": "Broadly speaking lymphomas can be characterized",
       "sha256": "91791134e7462a944d38ab1cd1d7eec0b8e6bdd853aa1f355584d771341f37b7"
     },
-    "study/95s/sentence/d746a9b61cb0c51cf3ef@d746a9b61cb0c51cf3ef10a6dba143a86c560964422cd7ad63da093d8b71780f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1485",
-      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
-      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
-    },
     "study/95s/sentence/87d6fb68a288ed966078@87d6fb68a288ed9660782852527be3131e92376080835832c64ce5900762f6cd": {
       "source": "Hazzard 8e",
       "locator": "p. 1499",
@@ -490393,12 +490341,6 @@
           "sha256": "2c1ae8221cb9509300f1480c4835451bc7db4b943846b0e5483120dcba0c259e"
         }
       ]
-    },
-    "study/95s/sentence/73d41500dc1026ffa89f@73d41500dc1026ffa89fa5ee69997bb1da67abaee94df74008fa9881e437ea8e": {
-      "source": "Harrison 22e",
-      "locator": "p. 893",
-      "firstSix": "Control of serious hyperviscosity symptoms such",
-      "sha256": "8a06f3b81105ae4309ef90b3fe659650a284a9b6a1055e65b119320e695b0fcc"
     },
     "study/95s/sentence/b474b76b91dbdf17bcaf@b474b76b91dbdf17bcaf7e92390559a4c9763b2966ca865e70cc53fb6e871fa8": {
       "source": "Harrison 22e",
@@ -490737,6 +490679,92 @@
           "sha256": "32d49878247967f5d4bd504dcf3933c24ec487d3d1e0fbf97a3d6af74e8dda1f"
         }
       ]
+    },
+    "study/95s/row/18241b3bddd5a523c1ec@2496b2cf6cbb3986fbbfe738846aaae814a9214ee2c4fb7a0013a4b7be99190b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Careful attention to dosing is required",
+      "sha256": "4937ff2d41b247c50fe4c8530e4fd48524285114acd1e9d1bf9497b77f387d25"
+    },
+    "study/95s/row/74dad6cb06030439d5fc@74dad6cb06030439d5fcdadb21894a09e674ebf8aef90d854d1aba7dc0eb6412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1500",
+      "firstSix": "Thus it is now recommended that",
+      "sha256": "de5b19b76a28464078f3dbd95d62cdb9cb57f977c396e40d001c009a356eded9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1500",
+          "firstSix": "Early-stage disease stage I-IIA The standard",
+          "sha256": "b7f506c1c9dabdeda102c046e03ae8e39cd0a3ae40311b16f09572b4280c1c34"
+        }
+      ]
+    },
+    "study/95s/sentence/58d96e03f4727d778bae@58d96e03f4727d778baed7d2725dd60352208410894768388c78a172c794a0a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 893",
+      "firstSix": "Control of serious hyperviscosity symptoms such",
+      "sha256": "8a06f3b81105ae4309ef90b3fe659650a284a9b6a1055e65b119320e695b0fcc"
+    },
+    "study/95s/sentence/7b815fc6d0b0ae8043b2@7b815fc6d0b0ae8043b265b6d97a8708928be6449eca348a909b03aa58fa8a6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1491",
+      "firstSix": "For example a phase 3 randomized",
+      "sha256": "302c52ec3ba34135267691f1015b0b18cc819e4cddb6a1734a1d0f22e76b5606",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1492",
+          "firstSix": "Treatment with the obinutuzumab combination resulted",
+          "sha256": "7890e87869576dbdd91f8de0d0d12257659e82152ac5e1d4a4fbea80983558cf"
+        }
+      ]
+    },
+    "study/95s/row/18241b3bddd5a523c1ec@ce28b8f3cc874239197685a4711ef9393e06b22d8c21ca5ef6c6a93c8fc31d6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "This drug is a standard of",
+      "sha256": "647dd9940b18331b614491f9281aca0be893f367c2ea535e0d641cca73fb3ef0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "Lenalidomide an oral immunomodulatory drug significantly",
+          "sha256": "9f7f51e9fbe3e0f6a1e1a2daf1132b6f275344469ed0d554872995a02f100cb5"
+        }
+      ]
+    },
+    "study/95s/row/18241b3bddd5a523c1ec@403fe777c245ad444b85ed945c3e12f48f35ced9a48f0e2845dfc6e740128c60": {
+      "source": "Harrison 22e",
+      "locator": "p. 815",
+      "firstSix": "TABLE 107-5 World Health Organization WHO",
+      "sha256": "d1045ced216bdea411948f43adc3144f655fbbad2162d76a18f1a035482607fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1486",
+          "firstSix": "Patients with the 5q syndrome defined",
+          "sha256": "91d2237ae7906bcd90b1e5ff3c9e1621e2c625cde0f8fc0d23fa61ace0e0e8c0"
+        }
+      ]
+    },
+    "study/95s/row/18241b3bddd5a523c1ec@42cc8f002b975c4c2ec3e4f902f026b91585c3fe7cb9526fa9912cf4ef6870b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 817",
+      "firstSix": "Toxicities include myelosuppression worsening thrombocytopenia and",
+      "sha256": "9bc08a4ccbcbd832af026f2bb3441dfa35ff82642b5d17bb971e364210e50bd9"
+    },
+    "study/95s/sentence/92709167b3b443ceabbd@92709167b3b443ceabbda768932dadd802ad980a5eb46ab229227a05775d723e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1487",
+      "firstSix": "For example the core binding factor",
+      "sha256": "c09fb88cf33fe5d0d332f5dce3b3ae3aa1c1ac6940c83a76df04a985d51a9420"
+    },
+    "study/95s/sentence/8edf2dfffe24b5c0f312@8edf2dfffe24b5c0f312282deea89044b806f5d6d8ead65679357f7b0b117959": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
     }
   },
   "corrections": {
@@ -527357,8 +527385,8 @@
       "change": "00c16aa7cf9cf4db2fe04f54f828eaa317582f40288dd083ce174c6c7b820991"
     },
     "study/95s": {
-      "issue": "summary2-2612/s95/95s",
-      "change": "cbd7a0148218ab103083fa9fe803e2a8174f4b89810a3aa020fa2cfd0d2234f2"
+      "issue": "t1-2612/s95/95s",
+      "change": "8a4ce89ec60be4d3fa465e0e7a1f65c8f64652ff3cc8544119fe2fa2c912f0c6"
     },
     "study/96s": {
       "issue": "lost-facts-2612/96s",
