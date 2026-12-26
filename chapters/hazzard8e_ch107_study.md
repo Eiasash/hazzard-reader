@@ -209,7 +209,7 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 
 ### Ophthalmic zoster
 
-**Ophthalmic zoster (V1)** threatens vision if untreated and increases stroke risk weeks to months after the rash. Ocular complications include:
+**Ophthalmic zoster (V1)** threatens vision if untreated and increases stroke risk weeks to months after the rash. Weakness on the opposite side of the body after ophthalmic zoster can signal inflammation of the cerebral arteries<span class="study-source-link"> (Harrison 22e, p. 1506)</span>. Ocular complications include:
 - Ocular inflammation, uveitis, and glaucoma
 - Corneal anesthesia and ulceration
 - Optic neuritis, eyelid scarring, and blindness
@@ -295,6 +295,8 @@ no: Start oral acyclovir 800 mg five times daily, valacyclovir 1 g every 8 hours
 Acute zoster pain requires standardized assessment, **scheduled analgesia**, and close monitoring for adverse effects. Treat mild pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs). Manage moderate to severe pain with opioids such as oxycodone. Acute pain control, PHN prevention, and preserved alertness remain distinct clinical goals.
 
 Randomized trials show **corticosteroids do not prevent PHN**, so adverse effects and dissemination risk preclude routine use. In one randomized trial in patients without relative contraindications, prednisone sped uninterrupted sleep, return to routine activities, and stopping analgesics. The taper uses 60 mg/day on days 1–7, 30 mg on days 8–14, and 15 mg on days 15–21. Corticosteroids also treat VZV facial paralysis and cranial polyneuritis, always paired with an antiviral.
+
+Osteoporosis weighs against adding prednisone for acute zoster pain. Consider pregabalin for severe pain despite simple analgesia while treating the infection with an antiviral<span class="study-source-link"> (Harrison 22e, p. 1507)</span>.
 
 If antivirals with analgesics and/or corticosteroids fail, consider **gabapentin or pregabalin** for moderate-to-severe acute pain. Monitor closely for sedation, dizziness, ataxia, and edema. A single epidural block with bupivacaine and methylprednisolone reduces acute pain but does not prevent PHN. Lidocaine patches may also help<span class="study-source-link"> (Harrison 22e, p. 1507, 2025)</span>. Avoid amitriptyline and other strongly anticholinergic antidepressants<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 

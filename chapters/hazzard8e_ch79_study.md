@@ -86,6 +86,8 @@ BP fluctuates widely in older people. Therefore, **never diagnose hypertension o
 
 Chapter 79 requires averaging **at least 9 readings across 3 office visits**, or 24-hour ambulatory or home BP monitoring. The general adult minimum is two or more readings on two or more occasions. Current guidelines favor out-of-office confirmation and advise against cuffless smartwatches.
 
+Normal clinic readings can hide high blood pressure at home. Consider combination treatment if home readings confirm masked hypertension<span class="study-source-link"> (Harrison 22e, p. 2135)</span>.
+
 **Automated office blood pressure (AOBP)** devices average unattended readings and avoid observer bias. Markedly higher office than home readings suggest white-coat hypertension.
 
 ### Checking for postural hypotension
@@ -231,6 +233,8 @@ Without acute organ damage, rapid lowering to normal is unnecessary and may be h
 
 <span id="ch79s-encephalopathy" data-practice-ids="mcq-9a99d84c53c51ab5655c9e9f" data-reader-metadata="exam"></span>For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by no more than 20% to 25% over several hours.
 
+Avoid intravenous nicardipine in severe aortic stenosis. Before using intravenous labetalol, check for bradycardia, second- or third-degree heart block and obstructive airway disease<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
+
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. They had SBP below 150 mm Hg on at least 2 antihypertensive drugs. Withdrawing one drug was noninferior: at 12 weeks, 86.4% still had SBP below 150 mm Hg, against 87.7% with usual care. Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8; British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023; Sheppard et al., JAMA 2020 (OPTIMISE)</p>
@@ -239,6 +243,8 @@ Reassess stable patients periodically for **step-down** therapy, especially afte
 ## Lifestyle modification
 
 Older hypertensive patients respond well to lifestyle modification because they are often overweight, sedentary, and salt-sensitive. Lifestyle measures remain adjunctive with drugs, improve global cardiovascular risk, and carry minimal adverse effects.
+
+Avoid potassium-enriched salt substitutes in patients taking potassium-sparing diuretics such as amiloride. A normal potassium level does not remove the risk<span class="study-source-link"> (Harrison 22e, pp. 2142–2143)</span>.
 
 Table 79-3 addresses **stage 1 hypertension (SBP 130–139 mm Hg) without diabetes**. It recommends a 6-month trial of weight loss if overweight, aerobic exercise, and sodium restriction. This lifestyle trial targets an SBP below 130 mm Hg.
 
@@ -303,6 +309,10 @@ At low doses, thiazide adverse effects are uncommon. Watch for five main adverse
 Table 79-4 cautions against thiazides in **hyponatremia and gout**. Recheck potassium and creatinine after falls, hypokalemia, or postural drops.
 
 Hazzard highlights **chlorthalidone** for its potency and longer half-life. It states that equipotent doses yield comparable hypokalemia. However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
+
+Before diagnosing resistant hypertension, check home or ambulatory readings and ask how the patient takes each drug. Gaps between refills may reveal missed treatment<span class="study-source-link"> (Harrison 22e, p. 2147)</span>.
+
+Before adding a fourth drug, replace short-acting hydrochlorothiazide with longer-acting chlorthalidone or indapamide<span class="study-source-link"> (Harrison 22e, pp. 2146–2147)</span>.
 
 Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as other alternatives to consider given aldosterone's similarity to age-related BP contributors. In resistant hypertension, spironolactone is the most effective fourth-line drug<span class="study-source-link"> (PATHWAY-2; Giacona and Vongpatanasin, 2026)</span>. Monitor potassium carefully because these drugs can cause hyperkalemia.
 

@@ -34,6 +34,8 @@ Both traditional and nontraditional risk factors drive CHD. Clinicians assess bo
 
 Total cholesterol, low-density lipoprotein cholesterol (LDL-C), and triglycerides (TG) rise through the seventh or eighth decades. Levels then plateau and often decline. This rise accelerates in women after menopause as systemic estrogen falls.
 
+High triglycerides with preserved HDL cholesterol should prompt a review of alcohol intake and estrogen use. Familial dysbetalipoproteinemia is another possibility<span class="study-source-link"> (Harrison 22e, p. 3249)</span>.
+
 Low cholesterol at age ≥75 can reflect survivor bias or frailty, malnutrition, or inflammation. Older adults at both ends of the cholesterol curve **may carry higher event and mortality risk**. The LDL-C–risk association weakens with age, and data beyond age 80 are limited. Still, higher LDL-C predicted MI at ages 70–100 in Copenhagen.
 
 ### Lipoproteins, vascular aging, and MI classification
@@ -152,6 +154,8 @@ In secondary prevention, aspirin reduced cardiovascular events by **25%** across
 Aspirin efficacy plateaus above 150 mg/day while bleeding rises. Use **81 mg daily** (75–100 mg/day) for all older patients with an indication. This lower dose also applies with dual antiplatelet therapy (DAPT) or warfarin.
 
 During acute MI managed with PCI, pair **dual antiplatelet therapy (DAPT: aspirin plus a P2Y12 inhibitor) with one parenteral anticoagulant**: unfractionated heparin, low-molecular-weight heparin, or bivalirudin. Never give two anticoagulants in place of the P2Y12 inhibitor, and avoid switching between heparins. Fondaparinux needs a full-dose unfractionated heparin bolus at PCI because of catheter thrombosis, and is not used for primary PCI in STEMI.
+
+Two loss-of-function CYP2C19 alleles weaken clopidogrel. A prior stroke or transient ischemic attack rules out prasugrel. Ticagrelor does not need metabolic activation<span class="study-source-link"> (Harrison 22e, p. 944)</span>.
 
 **Antithrombotic dosing and geriatric safety rules**
 

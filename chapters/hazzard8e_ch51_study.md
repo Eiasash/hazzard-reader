@@ -103,6 +103,8 @@ Undertreatment remains common across care settings. In one study, three-quarters
 
 A **wrist, vertebral, or hip fragility fracture** mandates drug therapy without waiting for DXA. Baseline DXA still helps monitor treatment response. The 1-year repeat-fracture risk is 20%. Marked postmenopausal kyphosis with risk factors also justifies direct therapy.
 
+After a wrist fracture in a postmenopausal woman, assess for osteoporosis with DXA even if the injury is not known to be low trauma<span class="study-source-link"> (Harrison 22e, pp. 3297–3298)</span>.
+
 Examine patients routinely for height loss, progressive kyphosis, and occiput-to-wall distance to find silent vertebral fractures, and image the spine when height loss reaches 4 cm or more<span class="study-source-link"> (UK National Osteoporosis Guideline Group, 2024)</span>.
 
 > Current practice (not the book): Exam: treat every wrist, vertebral or hip fragility fracture without bone density testing. Now: only hip and vertebral fractures; after a wrist, upper arm or pelvis fracture, treat if bone density is low, otherwise decide case by case. <span class="study-source-link">— Osteoporosis Clinician's Guide, 2022</span>
@@ -110,6 +112,8 @@ Examine patients routinely for height loss, progressive kyphosis, and occiput-to
 ### Secondary causes of osteoporosis
 
 Evaluate for reversible secondary causes when patients present with acute compression fractures or DXA osteoporosis. A **Z-score of −2.0 or lower** also requires a secondary work-up. Men carry secondary causes more often than women, chiefly hypogonadism and malabsorption.
+
+Urine calcium over 300 mg in 24 hours on a normal calcium intake after at least a week off supplements suggests hypercalciuria. A thiazide can reduce renal calcium loss<span class="study-source-link"> (Harrison 22e, p. 3299)</span>.
 
 Luteinizing hormone-releasing hormone (LHRH) agonists for prostate cancer speed male bone loss up to three- to fourfold. Female sex is a nonmodifiable risk factor (Table 51-4), not a secondary cause. Glucocorticoid risk applies to use for longer than 3 months.
 
@@ -142,7 +146,7 @@ Chronic steroids also suppress the hypothalamic-pituitary-adrenal axis. For feve
 
 ### Clinical risk factors and fracture calculators
 
-**Age** outweighs BMD as a fracture predictor. At the same T-score, an 80-year-old has over twice the 10-year risk of a 50-year-old. A recent fracture adds risk equal to 10 years of aging. Half of patients refracture within 10 years, and half of those within 2 years.
+**Age** outweighs BMD as a fracture predictor. At the same T-score, an 80-year-old has over twice the 10-year risk of a 50-year-old. A recent fracture adds risk equal to 10 years of aging. Half of patients refracture within 10 years, and half of those within 2 years. Even a painless vertebral fracture raises the risk of another fracture<span class="study-source-link"> (Harrison 22e, pp. 3292–3293)</span>.
 
 ![Table 51-4: Risk factors for osteoporotic fracture (p. 769)](hazzard8e_ch51_table51-4_p769.webp)
 
@@ -304,6 +308,10 @@ Risedronate (35 mg weekly or 150 mg monthly) cuts vertebral fractures 41% to 49%
 Efficacy persists at age ≥75 with fewer falls than placebo. It was also studied in men and in GIOP. Uncommon risks include hypocalcemia, cellulitis, or rash, plus rare jaw osteonecrosis or atypical femoral fracture.
 
 Unlike bisphosphonates, **denosumab is not incorporated into bone**. Its effect wanes once stopped: protection returns to pretreatment levels 12 months after stopping. Fracture risk then rises markedly, especially after a prior vertebral fracture. Stopping can trigger multiple rebound vertebral fractures. Transition promptly to another antiresorptive before stopping denosumab.
+
+If a woman on denosumab needs teriparatide, consider using them together. Switching directly to teriparatide alone can cause transient bone loss at the hip<span class="study-source-link"> (Harrison 22e, pp. 3307–3308)</span>.
+
+When stopping denosumab, giving zoledronic acid as the next injection falls due can preserve bone density. Consider a repeat infusion after 3 months if bone turnover markers remain high<span class="study-source-link"> (Harrison 22e, p. 3307)</span>.
 
 With an eGFR below 30 mL/min/1.73 m² or dialysis, denosumab can cause **severe hypocalcemia**: check intact PTH, calcium, and 25(OH)D before the first dose, and follow calcium closely afterwards<span class="study-source-link"> (Prolia label, 2026)</span>.
 

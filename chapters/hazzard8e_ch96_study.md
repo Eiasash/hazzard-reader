@@ -97,7 +97,7 @@ Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopen
 | Increased destruction | Primary or secondary ITP, systemic lupus erythematosus (SLE), antiphospholipid syndrome (APS), heparin-induced thrombocytopenia (HIT), drug-induced thrombocytopenia (DITP), infection, DIC, mechanical valves, thrombotic thrombocytopenic purpura (TTP) |
 | Sequestration / other | Chronic liver disease, hypersplenism, spurious thrombocytopenia (pseudothrombocytopenia), dilutional thrombocytopenia after massive packed red blood cell resuscitation |
 
-**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about 0.1% of adult blood samples. It results from platelet clumping in ethylenediaminetetraacetic acid (EDTA) tubes. Confirm clumps on the peripheral smear and repeat the platelet count in citrate.
+**Spurious thrombocytopenia (pseudothrombocytopenia)** occurs in about 0.1% of adult blood samples. It results from platelet clumping in ethylenediaminetetraacetic acid (EDTA) tubes. Confirm clumps on the peripheral smear and repeat the platelet count in citrate. The exam credited thrombocytosis for the abundant platelets, but check several fields before calling the count high because a single clump can give a falsely low automated count.
 
 **Primary ITP** is an autoimmune diagnosis of exclusion defined by isolated thrombocytopenia (`<100 × 10⁹/L`). Its incidence is 2 to 5 per 100,000 and rises with age. Petechiae, purpura, and epistaxis typically appear below `30 × 10⁹/L`. However, many patients remain asymptomatic at 10 to 30 × 10⁹/L.
 
@@ -206,6 +206,8 @@ Malignancy (4- to 7-fold, up to) | 7 | p. 1516
 
 In thrombotic APS, warfarin (INR 2–3) is preferred over a DOAC for most patients<span class="study-source-link"> (Harrison 22e, p. 2446, 2025)</span>. Do not use a DOAC after an arterial thrombosis<span class="study-source-link"> (Harrison 22e, p. 2446, 2025)</span>.
 
+After a first unprovoked venous clot in antiphospholipid syndrome, use lifelong warfarin with a target INR of 2 to 3. Direct oral anticoagulants increase the risk of arterial events, especially with triple-positive antibodies<span class="study-source-link"> (Harrison 22e, p. 2839)</span>.
+
 ### Clinical presentation and chronic sequelae
 
 Lower-extremity DVT is classified as **proximal** or distal. Proximal DVT affects popliteal, femoral, or iliac veins, causing asymmetrical swelling, tenderness, erythema, and collateral veins. Distal DVT affects gastrocnemius, soleal, peroneal, or posterior tibial veins. It accounts for up to 50% of leg DVTs and is often minimally symptomatic.
@@ -265,6 +267,8 @@ The **two-level Wells PE model** stratifies pretest probability before D-dimer o
 
 A PE-unlikely score (`≤4`) with a negative D-dimer safely excludes PE. For outpatients aged **≥50 years**, use `age × 10 µg/L` (`ng/mL`) on 500 µg/L assays. Pulmonary imaging is required when D-dimer is positive or PE is likely (`>4`).
 
+Sinus tachycardia with an S wave in lead I and a Q wave and inverted T wave in lead III can suggest pulmonary embolism<span class="study-source-link"> (Harrison 22e, p. 2160)</span>.
+
 **Computed tomographic pulmonary angiography (CTPA)** is the primary imaging test for suspected PE. It also detects right ventricular (RV) dilation, but severe renal insufficiency or contrast allergy limits use. Chest radiography mainly excludes mimics and rarely shows Westermark sign or Hampton hump. Computed tomography (CT) with more detectors finds more PE, yet mortality has not fallen. This raises doubts about whether subsegmental PE matters. Overtreatment of insignificant PE is a concern.
 
 Use **ventilation–perfusion (V/Q)** scanning when CTPA is contraindicated. High clinical suspicion plus a high-probability scan gives 96% PE probability, whereas low clinical probability plus a low-probability scan gives 4%. A normal perfusion scan excludes PE. However, older adults frequently have nondiagnostic V/Q scans.
@@ -275,9 +279,13 @@ Uncomplicated DVT is usually treated safely at home unless comorbidities, bleedi
 
 **Unfractionated heparin** remains useful in renal insufficiency or high bleeding risk when rapid reversal may be needed. Its half-life is 30–60 minutes. Give an intravenous (IV) 80 U/kg bolus followed by 18 U/kg/h, monitored every 6 hours until stable. Aim for an anti-Xa level of 0.35 to 0.7 U/mL, which is typically 1.5 to 2.5 times the control aPTT.
 
+If the aPTT stays short despite therapeutic anti-Xa activity, follow the anti-Xa level rather than increasing heparin to correct the aPTT<span class="study-source-link"> (Harrison 22e, p. 947)</span>.
+
 Fixed-dose SC UFH (333 U/kg load, then 250 U/kg every 12 hours) is a less common alternative. **LMWH** provides weight-based SC dosing without routine monitoring. Compared with UFH, LMWH reduces thrombotic complications, major bleeding, and mortality, though it is renally cleared.
 
 **Warfarin** requires parenteral UFH or LMWH overlap to reach a target international normalized ratio (INR) of 2.0–3.0. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours. Do not give a loading dose: it can increase bleeding and does not protect faster<span class="study-source-link"> (warfarin label, 2026)</span>. Consider a lower starting and maintenance dose in elderly or debilitated patients<span class="study-source-link"> (warfarin label, 2026)</span>.
+
+Warfarin can cause skin necrosis in people with protein C or S deficiency, usually 2 to 5 days after treatment starts<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
 Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. They reduced VTE recurrence (relative risk [RR] 0.55, 95% confidence interval [CI] 0.38–0.82). Major bleeding also fell (RR 0.39, 95% CI 0.17–0.90).
 
@@ -291,6 +299,8 @@ Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. The
 | Edoxaban (FXa inhibitor) | 60 mg daily, after 5 days of parenteral therapy. | Give 30 mg daily if CrCl is 15 to 50 mL/min, and avoid it below 15 mL/min. The Savaysa label also reduces the dose to 30 mg once daily at body weight of 60 kg or less |
 
 After 6 months of full-dose treatment, the dose for long-term prevention can be lowered to apixaban 2.5 mg twice daily or rivaroxaban 10 mg once daily<span class="study-source-link"> (Harrison 22e, p. 953, 2025)</span>. In cancer-associated VTE, use a DOAC or LMWH<span class="study-source-link"> (ASH, 2021)</span>. When a DOAC is stopped for elective surgery, do not bridge with heparin<span class="study-source-link"> (JAMA Intern Med, 2019)</span>.
+
+For a pulmonary embolism with an active gastrointestinal cancer that has already bled, favor low-molecular-weight heparin and continue while the cancer remains active<span class="study-source-link"> (Harrison 22e, p. 2163)</span>.
 
 Systemic thrombolysis is reserved for acute PE with hemodynamic compromise: **systolic blood pressure (SBP) `<90 mm Hg`** or a drop `≥40 mm Hg`. In submassive PE (PEITHO), thrombolysis reduced decompensation without lowering mortality. It increased major bleeding and hemorrhagic stroke, with more major bleeding at age `>75 years` (itself a relative contraindication).
 

@@ -94,6 +94,8 @@ Consider rarer etiologies when common causes do not explain HF. Uncommon conditi
 - Constrictive pericarditis
 - Infective endocarditis without fever or murmur
 
+In takotsubo cardiomyopathy, nitrates can relieve pulmonary edema if blood pressure permits. Magnesium can help arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
+
 ### High-output heart failure
 
 High-output heart failure is frequently missed in older adults. Five classic conditions drive this high-output state:
@@ -165,12 +167,12 @@ Exertional dyspnea, orthopnea, edema, bloating, and fatigue are classic HF sympt
 - Anorexia, early satiety, nausea, or weight loss
 - Declining mobility
 
-Fatigue and rales often mimic lung disease, anemia, or deconditioning. Leg edema may stem from venous insufficiency, kidney disease, immobility, or CCBs. Together, these mimics cause both overdiagnosis and underdiagnosis of HF.
+Fatigue and rales often mimic lung disease, anemia, or deconditioning. Leg edema may stem from venous insufficiency, kidney disease, immobility, or CCBs. Together, these mimics cause both overdiagnosis and underdiagnosis of HF. In a seated patient with leg edema, jugular pulsations above the clavicle point to volume overload.
 
 Physical examination is often nonspecific in frail older adults. Altered sensorium or Cheyne-Stokes breathing may be the only clue. The **most specific physical signs** are:
 
 - Pulsus alternans
-- An S3 gallop
+- An S3 gallop. Listen for a low-pitched sound at the apex during rapid ventricular filling.
 - Jugular venous distension (JVD) at rest or on abdominojugular reflux
 
 ### Initial diagnostic workup
@@ -189,6 +191,10 @@ Targeted tests help clarify specific causes or precipitants. Consider these stud
 - Iron studies and troponin
 - Amyloidosis screen: serum and urine immunofixation, free light chains, technetium-99m scintigraphy
 - Sleep-apnea testing or targeted myocardial biopsy
+
+Strong myocardial tracer uptake with compatible cardiac imaging and negative monoclonal protein tests supports transthyretin amyloidosis. Sequence the TTR gene to distinguish hereditary from wild-type disease<span class="study-source-link"> (Harrison 22e, p. 2023 and AHA/ACC/HFSA, 2022)</span>.
+
+With a monoclonal protein, a positive scan alone cannot identify the amyloid type. Obtain tissue and type the deposits. Abdominal fat is a possible biopsy site when light chain disease is suspected<span class="study-source-link"> (Harrison 22e, pp. 898, 2023)</span>.
 
 ![Table 76-6: Diagnostic evaluation of patients with heart failure (p. 1174)](hazzard8e_ch76_table76-6_p1174.webp)
 
@@ -366,7 +372,7 @@ Ivabradine inhibits the sinoatrial *I*f current to cut HF admissions when sinus 
 
 Routine warfarin is not recommended without AF, prior embolus, LV/LA thrombus, or rheumatic mitral disease, and aspirin's value is unestablished in older HF patients without established vascular disease or diabetes. In WARCEF, patients over 60 gained no benefit from warfarin over aspirin, and warfarin caused more major bleeding.
 
-In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
+In CONFIRM-HF, iron deficiency meant ferritin below 100 ng/mL or ferritin of 100–300 ng/mL with transferrin saturation below 20%. In symptomatic iron-deficient HFrEF, **intravenous ferric carboxymaltose or derisomaltose** improves symptoms and QoL and perhaps lowers HF hospitalizations (Harrison 22e). Oral iron is ineffective, and erythropoiesis-stimulating agents raise thrombosis risk. Iron deficiency in HF now means a transferrin saturation below 20%<span class="study-source-link"> (ESC, 2026)</span>.
 
 **Alternative, symptom-relief, and rate-control HFrEF drug limits**
 

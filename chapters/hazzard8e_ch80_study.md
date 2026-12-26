@@ -72,9 +72,11 @@ Oxidative stress, telomere shortening, DNA damage, inflammation, and mitochondri
 
 Pulmonary function testing (PFT) centers on three core studies: spirometry, static lung volumes, and diffusing capacity. During spirometry, the patient inhales maximally and exhales as hard and completely as possible into a closed circuit. Total exhaled volume is the **forced vital capacity (FVC)**. Volume exhaled in the first second is the forced expiratory volume in 1 second (FEV1).
 
-A reduced **FEV1/FVC ratio** shows airflow obstruction, because narrowed airways empty slowly. Compare the results with values predicted for age, sex and height. Spirometry cannot measure trapped air after full exhalation. It therefore cannot determine total lung capacity (TLC) or residual volume (RV). Thus, a low FVC alone cannot confirm restriction.
+A reduced **FEV1/FVC ratio** shows airflow obstruction, because narrowed airways empty slowly. Air trapping can raise residual volume and lower FVC enough to make this ratio look normal despite obstruction. Compare the results with values predicted for age, sex and height. Spirometry cannot measure trapped air after full exhalation. It therefore cannot determine total lung capacity (TLC) or residual volume (RV). Thus, a low FVC alone cannot confirm restriction.
 
-Static volumes require inert gas dilution or body plethysmography, which relates pressure and volume changes. **Functional residual capacity (FRC)** is the resting volume after quiet exhalation. At FRC, inward lung recoil balances outward chest-wall pull. Diffusing capacity of the lung for carbon monoxide (DLCO) uses trace carbon monoxide to estimate alveolar–capillary oxygen uptake.
+Static volumes require inert gas dilution or body plethysmography, which relates pressure and volume changes. **Functional residual capacity (FRC)** is the resting volume after quiet exhalation. At FRC, inward lung recoil balances outward chest-wall pull. Diffusing capacity of the lung for carbon monoxide (DLCO) uses trace carbon monoxide to estimate alveolar–capillary oxygen uptake. Moderate obesity weakens outward chest wall recoil, lowering FRC while TLC usually stays normal.
+
+In a patient with airflow obstruction, a large rise in FEV1 after bronchodilation with normal TLC and preserved DLCO favors asthma over severe emphysema.
 
 ### Airflow and spirometry with aging
 
@@ -104,7 +106,7 @@ Bronchial thickening, diaphragmatic weakness, and loss of elastic recoil (p. 123
 
 **DLCO** declines with age because capillary destruction shrinks the microvascular bed and reduces alveolar surface area. Lost elasticity also lets gravity stretch the apices more. Blood flow stays greatest at the bases, which creates ventilation–perfusion mismatch.
 
-Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3 kPa) at ages 18–24. It drops to 89 mm Hg (11.9 kPa) at age 65 or older. Arterial carbon dioxide tension (PaCO2) remains normal. Low TLC with low DLCO and progressive exertional dyspnea indicates parenchymal disease beyond normal aging.
+Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3 kPa) at ages 18–24. It drops to 89 mm Hg (11.9 kPa) at age 65 or older. Arterial carbon dioxide tension (PaCO2) remains normal. Low TLC with low DLCO and progressive exertional dyspnea indicates parenchymal disease beyond normal aging. Pulmonary fibrosis lowers FRC and can markedly reduce DLCO by destroying pulmonary capillaries. If TLC is low despite adequate respiratory muscle pressures, measure DLCO to look for impaired gas transfer.
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard p. 1230–1231</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237–1238</a>; <a href="?chapter=27#p375">Chapter 27, p. 375</a>; Sharma &amp; Goodwin, Clin Interv Aging 2006</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b51ad3fe1826ffb8741047b1,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df">Asked 5x · 2026, 2024, 2023, 2022</a></p>
@@ -117,7 +119,7 @@ Unlike airway disorders such as COPD and asthma, interstitial lung disease (ILD)
 
 IPF presents with insidious, progressive exertional dyspnea, often causing substantial diagnostic delay. Patients can also have cough, fine bibasilar crackles and, in advanced disease, hypoxemia with possible cyanosis or fingernail clubbing. Before diagnosing IPF, exclude drug toxicity, occupational exposures, and inhaled antigens. Basal reticular changes with room-air saturation around 90% and a normal echocardiogram point to IPF rather than heart failure.
 
-Pulmonary function tests usually show a restrictive pattern with reduced TLC and DLCO. Both FEV1 and FVC fall together without lowering the FEV1/FVC ratio. **Chest computed tomography (CT)** is the essential diagnostic test. Diagnosis also requires pulmonologist referral and multidisciplinary ILD team review.
+Pulmonary function tests usually show a restrictive pattern with reduced TLC and DLCO. Both FEV1 and FVC fall together without lowering the FEV1/FVC ratio. High-resolution chest computed tomography (CT) is the initial imaging test for suspected interstitial lung disease because a plain film rarely identifies the subtype<span class="study-source-link"> (Harrison 22e, p. 2262)</span>. Diagnosis also requires pulmonologist referral and multidisciplinary ILD team review.
 
 **Chest CT patterns in idiopathic pulmonary fibrosis evaluation**
 
@@ -125,6 +127,10 @@ Pulmonary function tests usually show a restrictive pattern with reduced TLC and
 | --- | --- |
 | Subpleural, basal-predominant reticular changes, honeycombing, traction bronchiectasis, architectural distortion | Classic **usual interstitial pneumonia (UIP)** pattern supporting IPF (worse in the lower zones than in the middle ones) |
 | Extensive ground-glass opacity, mosaic attenuation, micronodules, upper-lung predominance, or hilar/mediastinal adenopathy | Points away from IPF (for example, toward sarcoidosis or hypersensitivity pneumonitis) |
+
+Patchy consolidation near the pleura that moves between scans, often with surrounding ground-glass change, suggests cryptogenic organizing pneumonia<span class="study-source-link"> (Harrison 22e, p. 2263)</span>. Corticosteroids such as prednisone can help in symptomatic organizing pneumonia when no drug, infection or underlying disease explains it<span class="study-source-link"> (Harrison 22e, pp. 2264–2265)</span>.
+
+In a smoker, centrilobular nodules, thickened bronchial walls and patchy ground-glass change suggest smoking-related interstitial disease. Start with smoking cessation<span class="study-source-link"> (Harrison 22e, p. 2264)</span>.
 
 ### Antifibrotic therapy, adverse effects and disease course
 
@@ -138,6 +144,8 @@ Pirfenidone can cause a photosensitivity rash: advise daily sunscreen and protec
 
 Even with treatment, IPF progresses steadily, with an estimated 50% survival at 3 to 5 years (Hazzard: median survival of only a few years). Known or unknown triggers, including infections and clots, can cause life-threatening **acute exacerbations** of inflammation and scarring. Consider referring suitable patients for lung transplant evaluation, and provide supplemental oxygen when hypoxic; for severe chronic hypoxemia at rest, prescribe it for at least 15 hours a day<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
 
+In pulmonary fibrosis, suspect an acute exacerbation when breathlessness and hypoxemia develop in under 30 days without another explanation such as pneumonia or left heart failure<span class="study-source-link"> (Harrison 22e, p. 2265)</span>.
+
 **Algorithm — idiopathic pulmonary fibrosis evaluation and management (p. 1231)**
 
 ```flow
@@ -149,6 +157,8 @@ no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and
 In IPF, antacids and antireflux surgery are for reflux symptoms, not for the lungs<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>.
 
 In fibrotic ILD other than IPF that progresses despite standard treatment, nintedanib is suggested<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Progression means at least two of three in the past year: worse symptoms, worse imaging, or worse lung function<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>. Worse lung function is an absolute fall within 1 year of at least 5% predicted in FVC or 10% predicted in DLCO<span class="study-source-link"> (ATS/ERS/JRS/ALAT, 2022)</span>.
+
+For interstitial lung disease due to systemic sclerosis, mycophenolate offers similar benefit to cyclophosphamide with better tolerability<span class="study-source-link"> (Harrison 22e, p. 2265)</span>.
 
 Nerandomilast, a newer antifibrotic, also slows the loss of FVC in IPF<span class="study-source-link"> (Richeldi et al., 2025)</span>.
 
