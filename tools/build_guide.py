@@ -164,7 +164,7 @@ def steps(page, url):
     cross=page.locator('#mcqViewport [data-cross]').nth(2)
     cross.wait_for()
     yield ('Answer a question',
-           'Tap the crossed circle to rule out a choice, and tap your answer. The top line tells you if you were right. The explanation then goes through the choices from A to D, with yours and the right one named. On a computer, press A to D or 1 to 4 to answer, and Enter to go on.',
+           'Tap the crossed circle to rule out a choice, and tap your answer. The strip above Previous and Next says at once if you were right, and why. Tap it for the whole explanation, which goes through the choices from A to D, with yours and the right one named. On a computer, press A to D or 1 to 4 to answer, and Enter to go on.',
            546, [cross])
 
     go('?chapter=bank&q=mcq-8eb8a18021db101dfe15cbd9')

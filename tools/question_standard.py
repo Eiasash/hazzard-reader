@@ -65,7 +65,7 @@ SOURCE_IN_STEM = re.compile(
     r"\b(?:Hazzard|Harrison|Ham['’]s|Kaplan|USMLE|the book|(?:the|this) chapter|according to|Beers|"
     r"(?:table|figure|chapter|ch\.)\s*\d+)\b|לפי הספר|לפי הפרק|על פי הספר|הריסון|האזרד", re.I)
 SOURCE_TALK = re.compile(
-    r"\b(?:Hazzard|Harrison|Ham['’]s|the book|the chapter|official key|answer key|the source|"
+    r"\b(?:Hazzard|Harrison|Ham['’]s|the book|the chapter|official key|answer key|the source (?:says|states|gives|lists|reports|names|prints)|"
     r"according to (?:the )?(?:book|chapter|text|source|key)|full text unavailable|exam (?:also )?accepts)\b"
     r"|לפי הספר|המפתח הרשמי|לפי המפתח", re.I)
 LETTER_TALK = re.compile(
@@ -81,6 +81,7 @@ ABBREVIATION = re.compile(r"\b[A-Z]{3,7}\b")
 NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE III VII VIII XII XIII GOLD".split())
 # Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
 # choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
+# An explanation uses them bare as well, and every short form its own question prints: a doctor reads TSH, not thyrotropin.
 EXAM_ABBREVIATIONS = set()
 
 
@@ -112,19 +113,6 @@ def header(letter, option):
 
 def words(text):
     return re.findall(r"[^\W_]+(?:[.'’־-][^\W_]+)*", text.lower())
-
-
-COMMON = set(
-    "who what which where when likely first most cause therapy next best change only these those option this "
-    "patient patients clinical care finding treatment management older after before common adult daily with into "
-    "than that while have from woman year years history more under should following their other same there "
-    "effective medical hospital pressure taking cause appropriate normal disease symptoms problem medication "
-    "של אל עם את אך או לכן אין יש היא הוא מה איזה איזו לפני אחרי לא נכון יותר אשר בין טיפול טיפולי".split())
-
-
-def terms(text):
-    return {w[:5] for w in words(text) if (len(w) >= 4 or (HEBREW.search(w) and len(w) >= 3)
-                                        or w.isnumeric()) and w not in COMMON}
 
 
 def sentence_count(text):
@@ -217,12 +205,14 @@ RECALL = re.compile(
     r"cause|dose|drug|setting|placement|referral|disposition|goal))"
     r"[\w -]{1,30}\?|which .{0,36} belongs to)|מהי ההגדרה|מה פירוש|מה נכון לגבי|מה קובע חוק", re.I)
 NEGATIVE_ASK = re.compile(r"\b(?:not|except|least|incorrect|false|never)\b|(?:^|\s)(?:לא|אינו|אינה|מלבד|חוץ|שגוי|שגויה)\b", re.I)
-EXCLUDES = re.compile(
-    r"\b(?:no|not|without|denies|denied|never|nor|free of|excluded|ruled out|negative for)\b"
-    r"|(?:^|\s)(?:ללא|אין|שולל|שוללת|נשלל|לא נמצאו)\s", re.I)
 ABSOLUTE = re.compile(
     r"\b(?:always|never|only|all|none|must|exclusively|regardless|impossible|every patient)\b"
     r"|(?:^|\s)(?:תמיד|לעולם|אף פעם|בשום|אסור בכל|בכל מקרה|לחלוטין|אך ורק)\b", re.I)
+# In a choice "only", "all", "none" and "must" often carry the meaning ("surveillance only"). The blind test shows whether
+# they give the answer away. Refuse the words that no doctor would sign.
+OVERCLAIM = re.compile(
+    r"\b(?:always|never|exclusively|regardless|impossible|every patient)\b"
+    r"|(?:^|\s)(?:תמיד|לעולם|אף פעם|בשום|אסור בכל|בכל מקרה|לחלוטין)\b", re.I)
 HEDGE = re.compile(r"\b(?:may|can|usually|often|generally|some|might|typically)\b|בדרך כלל|לרוב|עשוי|ייתכן|לפעמים|עלול", re.I)
 # Additional commitment cues for choices.hedge only. Keep the original
 # whole-option test and the independent absolute-choice rules intact.
@@ -255,11 +245,6 @@ GIVEAWAY = re.compile(
     r"without (?:any )?(?:clinical|medical|diagnostic) (?:evaluation|assessment)|"
     r"(?:all|none) of the above|כל התשובות נכונות|אף תשובה", re.I)
 CONTRAST = re.compile(r"\b(?:mild|severe|before|after|prior to|following|קל|קלה|חמור|חמורה|קשה|לפני|אחרי|לאחר)\b", re.I)
-NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
-DETAIL = re.compile(
-    r"\b(?:cut[- ]?off|threshold|criterion|criteria|percentile|ratio|stage \w|table [\dA-Z]|"
-    r"dose|duration|interval|score|target|range|timing|maximum|minimum|frequency)\b"
-    r"|סף|לפחות|לכל היותר|מינון|תדירות|טווח|תקופה|קריטריו", re.I)
 
 
 def stem_rules(stem):
@@ -361,19 +346,8 @@ def choice_rules(q):
         fits = [bool(re.match("[aeiou]", t.strip(), re.I)) == (article[1].lower() == "an") for t in opts]
         if fits[key] and sum(fits) == 1:
             faults.add("choices.grammar")
-    opt_terms = [terms(t) for t in opts]
-    if any(len(t.strip()) >= 5 and re.search(r"(?<!\w)" + re.escape(t.strip()) + r"(?!\w)", stem, re.I)
-           for t in opts):
-        faults.add("stem.names-choice")
-    negative = set()
-    for match in EXCLUDES.finditer(stem):
-        clause = re.split(r"[.;:?!]", stem[match.end():], maxsplit=1)[0]
-        negative.update(terms(clause))
-    negative -= {"other", "patie", "older", "daily", "recen", "chang", "sympt", "signs", "histo",
-                 "drugs", "medic", "treat", "anyth", "night", "since", "still", "chann", "longe",
-                 "speci", "clear", "known", "their", "there", "prima"}
-    if any(negative & opt_terms[i] for i in others):
-        faults.add("stem.rules-out-choice")
+    # A case that shares a word with a choice is for the read and the blind test. Refusing it changed the patient:
+    # "no urine for 24 hours" became "60 mL of urine in 24 hours".
     return faults
 
 
@@ -404,31 +378,6 @@ def option_blocks(q):
         if match:
             idx = next(alphabet.index(match[1]) for alphabet in LETTERS if match[1] in alphabet)
             yield idx, match[3].strip()
-
-
-def names_distractor(q, trap):
-    """A non-generic cue shared with a distractor must distinguish it from the key."""
-    wrong = [i for i in range(len(q["o"])) if i not in q["accepted"]]
-    if not wrong:
-        return True  # No rejected option in an all-accepted sitting. Review the tempting error by hand.
-    # The immutable AS/MS/TR/MVP choices have no four-letter token.
-    # An exact, case-sensitive wrong abbreviation is still a specific trap.
-    if q["kind"] == "past" and all(re.fullmatch(r"[A-Z]{2,3}", o) for o in q["o"]):
-        tokens = set(re.findall(r"\b[A-Z]{2,3}\b", trap))
-        accepted = {q["o"][i] for i in q["accepted"]}
-        return any(q["o"][i] in tokens - accepted for i in wrong)
-    # Source-language prose often translates the immutable Hebrew choices.
-    # A lexical match across scripts cannot establish which one was named.
-    if language(" ".join(q["o"])) != language(trap):
-        return True
-    # "Stopping it is tempting because ..." names the choice before the word,
-    # "It is tempting to stop the drug, because ..." names it after the word.
-    before, *after = re.split(r"\btempt\w*|מפת\w*", trap, maxsplit=1, flags=re.I)
-    name = terms(re.split(r",\s*but\b", before, maxsplit=1, flags=re.I)[0])
-    if not name and after:
-        name = terms(re.split(r"\b(?:because|since|but)\b|אבל|אך|משום|מפני|\bכי\b", after[0], maxsplit=1, flags=re.I)[0])
-    overlap = [len(name & terms(t)) for t in q["o"]]
-    return max(overlap[i] for i in wrong) > max(overlap[i] for i in q["accepted"])
 
 
 # A scoring announcement is not a clinical discrepancy. Look for both the
@@ -619,7 +568,9 @@ def explanation_rules(q, reference=None, *, revision=True):
     for reason in reasons:
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
-        if not 1 <= sentence_count(reason) <= 2 or not re.search(r"""[.!?]['"’”)]*$""", reason):
+        # Three short sentences read more easily than two glued into one.
+        count = sentence_count(reason)
+        if not (1 <= count <= 2 or count == 3 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
             bad.add("sentences")
     if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
@@ -631,7 +582,8 @@ def explanation_rules(q, reference=None, *, revision=True):
         trap = lines[i].partition(":")[2].strip()
         if not lines[i].startswith(TRAP[he]):
             bad.add("trap-label")
-        if not trap or not names_distractor(q, trap) or not teaches(trap):
+        # Whether it meets the mistake a doctor would really make is for the read: a forced echo of the choice hid it.
+        if not trap or not teaches(trap):
             bad.add("trap-content")
         if i + 1 >= len(lines) or lines[i + 1].strip():
             bad.add("trap-spacing")
@@ -669,7 +621,7 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("relations")
     if US_UNITS.search(all_text):
         bad.add("units")
-    if unexplained(prose):
+    if unexplained(prose, EXAM_ABBREVIATIONS | set(ABBREVIATION.findall("\n".join([q["q"], *q["o"]])))):
         bad.add("abbreviation")
     return {"explanation." + rule for rule in bad}
 
@@ -692,9 +644,9 @@ def item_rules(q, reference=None, *, revision=True):
         others = [option for i, option in enumerate(q["o"]) if i != q["c"]]
         if SELF_REASON.search(key) and not any(SELF_REASON.search(t) for t in others):
             rules.add("choices.key-reason")
-        if ABSOLUTE.search(key):
+        if OVERCLAIM.search(key):
             rules.add("choices.absolute")
-        elif any(ABSOLUTE.search(t) for t in others):
+        elif any(OVERCLAIM.search(t) for t in others):
             rules.add("choices.distractor-absolute")
         if not all(o.strip() for o in q["o"]):
             rules.add("choices.empty")

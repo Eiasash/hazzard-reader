@@ -257,6 +257,20 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 }
 #mcqViewport .mcq-key-point h3 .ic{inline-size:17px;block-size:17px;flex:none}
 #mcqViewport .mcq-key-point .answer-brief:last-child{margin:0}
+/* The deciding words wait on the lower edge, above Previous and Next, until the Key point itself is reached. */
+#mcqViewport .answer-strip{
+  position:sticky;inset-block-end:var(--question-actions-height);z-index:1;block-size:0;
+  margin-inline:calc(-1 * max(var(--question-gutter),var(--safe-side,0px)))
+}
+#mcqViewport .answer-strip>button{
+  position:absolute;inset-inline:0;inset-block-end:0;box-sizing:border-box;inline-size:100%;margin:0;padding:9px 16px;
+  border:0;border-radius:0;background:var(--pale);color:var(--text);box-shadow:0 -7px 12px -9px rgb(10 50 80 / .45);
+  font:400 var(--page-size)/1.42 var(--reading);text-align:start
+}
+#mcqViewport .answer-strip>button>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+#mcqViewport .answer-strip.correct b{color:var(--right)}
+#mcqViewport .answer-strip.wrong b{color:var(--wrong)}
+#mcqViewport .mcq-question:has(>.answer-strip[data-rest]) .mcq-explanation-head{opacity:0;pointer-events:none}
 #mcqViewport .mcq-explanation .study-current-practice .hook-heading{font:700 var(--small-size)/var(--small-line) var(--reading)}
 #mcqViewport .mcq-explanation .study-current-practice .hook-heading .ic{color:var(--amber)}
 #mcqViewport .mcq-explanation .study-current-practice>.reader-guidance{margin:0;padding:0;border:0;background:none}
