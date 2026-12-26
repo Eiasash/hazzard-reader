@@ -171,7 +171,7 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 Think of it when an injury is not explained, when a chronic disease gets worse again and again, or when the caregiver interferes -> Talk to the patient and to the suspect separately, each alone, calmly -> Examine every system, test cognition, order the laboratory tests that fit, and look for bruises over 5 cm and for injuries of the cheek, neck and ear
 Is this a primary care patient with intact cognition, for whom the EASI is meant?
 yes: Use the EASI together with your judgment. A yes to any of questions 2 to 6 raises concern. Its sensitivity is 0.47 and its specificity 0.75
-no: Do not use the EASI. Rely on a private history, on what others saw, on the team, and on the physical and cognitive examination
+no: The EASI is not validated here. Rely on a private history, on what others saw, on the team, and on the physical and cognitive examination
 ```
 
 ### In the emergency department
@@ -215,7 +215,7 @@ A victim with capacity who stays home should hear that family violence tends to 
 
 ```flow
 Is the patient in physical danger now? The safety of the victim comes first
-Is there a threat of violence, or immediate danger?
+Is there an acute threat of violence, or immediate danger?
 yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
 no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
 Does the victim have the capacity to decide?

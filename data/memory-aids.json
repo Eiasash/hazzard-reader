@@ -5165,7 +5165,7 @@
     "28s": [
       {
         "title": "Anesthetic depth and blood pressure",
-        "mnemonic": "Keep the anesthesia light enough, and the blood pressure near the patient's own.",
+        "mnemonic": "Do not make the anesthesia too deep, and keep the blood pressure near the patient's own.",
         "page": "383–385, 388",
         "groups": [
           {
@@ -5189,7 +5189,7 @@
             "title": "",
             "items": [
               "Give a lower dose of the hypnotic, slowly and in steps. Propofol causes hypotension, etomidate inhibits cortisol and is not ideal in sepsis, and midazolam adds to delirium.",
-              "At 80 years or older, give half the opioid dose. In kidney failure, a metabolite of morphine accumulates and depresses breathing for a long time, while remifentanil clears rapidly.",
+              "At 80 years or older, give half the opioid dose. In kidney failure, a glucuronide of morphine accumulates and depresses breathing for a long time, while remifentanil clears rapidly.",
               "Favor organ-independent cisatracurium (avoid pancuronium in kidney disease); confirm a quantitative train-of-four ratio of at least 0.9 at the adductor pollicis before extubation, because even slight residual block invites silent aspiration."
             ]
           }
@@ -5404,7 +5404,7 @@
             "items": [
               "The 4Ms are What Matters Most, Medication, Mentation and Mobility. Figure 29-1 also draws a fifth, Multicomplexity.",
               "There are three ways of working together: regular geriatric consultation on the orthopedic ward, which is the most common, a geriatric ward with orthopedic consultation, or shared care.",
-              "Shared care goes with shorter stays and fewer complications and deaths. In elective cancer surgery, 90-day mortality was lower with similar surgical complications, and patients had more therapy and nutrition care.",
+              "Geriatric co-management goes with shorter stays and fewer complications and deaths. In elective cancer surgery, 90-day mortality was lower with similar surgical complications, and patients had more therapy and nutrition care.",
               "Enhanced recovery after surgery (ERAS) can be adapted to older adults: the screening itself orders physical therapy and nutrition consults."
             ]
           }
@@ -5437,7 +5437,7 @@
           {
             "title": "",
             "items": [
-              "Loss of independence (LOI) means a decline in activities of daily living, a new walking aid, or more care, at home or in an institution. It is more common at older ages.",
+              "Loss of independence (LOI) means a decline in activities of daily living, a new mobility aid, or more care, at home or by going somewhere else than home. It is more common at older ages.",
               "The three overlap, so their rates cannot be added up. LOI at discharge does not mean a nursing home for life."
             ]
           }
@@ -5488,7 +5488,7 @@
           {
             "title": "",
             "items": [
-              "Six things predict pressure ulcer, delirium, a new walking aid and functional decline: the living situation, earlier falls, a walking aid, cognitive impairment, a consent that a surrogate signed, and palliative care on admission.",
+              "Six things predict pressure ulcer, delirium, a new mobility aid and functional decline: the living situation, earlier falls, a mobility aid, cognitive impairment, a consent that a surrogate signed, and palliative care on admission.",
               "5Ms evaluation: Matters most, Mobility, Medication, Multicomplexity, Mind.",
               "Israel (Israeli Medical Association, 2024): elective candidates aged 75 or older with a risk factor get a geriatric assessment and a multidisciplinary discussion; the guideline lists a surgical risk calculator and ePrognosis."
             ]
@@ -6202,7 +6202,7 @@
             "title": "",
             "items": [
               "Gingivitis inflames only the gums. Periodontitis destroys the attachment and the bone. Nifedipine and other calcium channel blockers, phenytoin and cyclosporine make the gums overgrow.",
-              "Untreated periodontitis may upset the glucose control in diabetes. Together with dentures worn overnight, it raises the risk of aspiration pneumonia.",
+              "Untreated periodontitis may upset the glucose control in diabetes. Its bacteria have been found in patients with pneumonia. Dentures worn overnight are a risk factor for aspiration pneumonia.",
               "Health and function, rather than age, decide how much periodontal treatment to give."
             ]
           }
@@ -6859,7 +6859,7 @@
       },
       {
         "title": "Benign breast symptoms",
-        "mnemonic": "Discharge from a single duct is a worry. Breast pain alone needs no mammogram.",
+        "mnemonic": "Discharge from a single duct raises concern for cancer. Breast pain alone needs no mammogram.",
         "page": "529–530",
         "groups": [
           {
@@ -6930,7 +6930,7 @@
             "title": "",
             "items": [
               "Vulvodynia is pain of the vulva for at least 3 months, with no cause that can be found. Map the tender places with a cotton swab, not a finger.",
-              "Treat it as a team: physical therapy of the pelvic floor, cognitive behavioral or sexual therapy, drugs for neuropathic pain, and estrogen if atrophy plays a part. Vaginal pain without intercourse points to the pelvic floor, bladder or bowel."
+              "Treat it as a team: physical therapy of the pelvic floor, cognitive behavioral or sexual therapy, drugs for neuropathic pain, and estrogen if atrophy plays a part. Vaginal pain that is not tied to intercourse points to the pelvic floor, bladder or bowel."
             ]
           }
         ],
@@ -7778,7 +7778,7 @@
       },
       {
         "title": "Multifactorial geriatric syndromes and upstream targeting",
-        "mnemonic": "Slow chair stands, weak arms, poor senses and low mood lead to several syndromes at once.",
+        "mnemonic": "Slow chair stands, weak arms, poor senses, and anxiety or low mood lead to several syndromes at once.",
         "page": "595–597",
         "groups": [
           {
@@ -7846,7 +7846,7 @@
       },
       {
         "title": "Aging biomarkers: six validation steps and classes",
-        "mnemonic": "No blood test measures aging. A marker must show that changing it changes the outcome.",
+        "mnemonic": "No single accepted endpoint measures aging. A marker must show that changing it changes the outcome.",
         "page": "601–602",
         "groups": [
           {
@@ -7899,7 +7899,7 @@
       },
       {
         "title": "Global prevalence, mood gradients, and socioeconomic patterns",
-        "mnemonic": "One in three adults has more than one chronic condition.",
+        "mnemonic": "In the whole world, one in three adults has more than one chronic condition.",
         "page": "605–608",
         "groups": [
           {
@@ -7934,7 +7934,7 @@
       },
       {
         "title": "Single-disease guideline clashes and cumulative workload",
-        "mnemonic": "Guidelines for single diseases gave one woman 12 medicines in 19 daily doses.",
+        "mnemonic": "For a woman with five common diseases, the single guidelines would add up to 12 medicines in 19 doses a day.",
         "page": "609–610",
         "groups": [
           {
@@ -9410,7 +9410,7 @@
             "items": [
               "Mistreatment is missed because chronic disease can look the same, because emergency visits are hurried and the caregiver is in the room, and because clinicians do not know the duty to report.",
               "Suspect it when a chronic disease gets worse again and again. In one study, bruises over 5 cm were more often on the face, the side of the right arm or the back of the trunk.",
-              "Compared with falls, victims of physical abuse more often have injuries of the left cheek, neck or ear, and injuries of the jaw, teeth or neck without injuries of the limbs."
+              "Compared with falls, victims of physical abuse more often have injuries of the left cheek, neck or ear, and injuries of the face, jaw, teeth or neck without injuries of the limbs."
             ]
           }
         ],

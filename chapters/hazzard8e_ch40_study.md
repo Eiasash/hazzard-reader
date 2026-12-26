@@ -164,7 +164,7 @@ Enrollment must balance futility or harm in severely impaired patients against l
 ```flow
 Strong data from animals, or from a human disease where the drug acts in many ways -> A small human study for safety, dose and whether the drug reaches its target
 Is the aim to recover from an acute stress such as surgery, trauma or myocardial infarction?
-yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. The stressors differ, and acute illness can bring harm
+yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. Its weak points are that the stressors differ, and that harm is more likely in very serious illness
 no: Do a healthspan trial, which measures the time to new chronic diseases from different families, and also function and biomarkers of aging
 Take in different kinds of older people, and group them by function, comorbidities or biomarkers. Leave out those whom no treatment can help, and the very healthy, who have few events
 ```
@@ -200,7 +200,7 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 
 ```flow
 The marker goes with age -> It also goes with long-term mortality
-It goes with several conditions and outcomes of age -> It changes over time
+It goes with several conditions and outcomes of age -> It follows a change over time reliably
 When it changes, the risk of the clinical outcome changes too -> In a treatment that works, the marker explains the effect on an accepted geroscience outcome
 ```
 
