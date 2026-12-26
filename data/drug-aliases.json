@@ -671,7 +671,9 @@
       "aliases": [
         "Trospium chloride",
         "Sanctura",
-        "Sanctura XR"
+        "Sanctura XR",
+        "Spasmex",
+        "ספסמקס"
       ],
       "sources": [
         {
@@ -1329,7 +1331,9 @@
       "name": "Tamsulosin",
       "class": "Alpha adrenergic antagonist",
       "aliases": [
-        "Flomax"
+        "Flomax",
+        "Omnic",
+        "אומניק"
       ],
       "sources": [
         {
@@ -1819,7 +1823,10 @@
     {
       "name": "Finasteride",
       "class": "5-Alpha reductase inhibitor",
-      "aliases": [],
+      "aliases": [
+        "Proscar",
+        "פרוסקר"
+      ],
       "sources": [
         {
           "chapter": "47",
@@ -2922,7 +2929,10 @@
     {
       "name": "Venlafaxine",
       "class": "Serotonin norepinephrine reuptake inhibitors",
-      "aliases": [],
+      "aliases": [
+        "Effexor",
+        "אפקסור"
+      ],
       "sources": [
         {
           "chapter": "60",
@@ -3260,7 +3270,12 @@
     {
       "name": "Amitriptyline",
       "class": "Tricyclic antidepressants",
-      "aliases": [],
+      "aliases": [
+        "Elatrol",
+        "Elatrolet",
+        "אלטרול",
+        "אלטרולט"
+      ],
       "sources": [
         {
           "chapter": "68",
@@ -3306,7 +3321,12 @@
     {
       "name": "Mirtazapine",
       "class": "Antidepressants",
-      "aliases": [],
+      "aliases": [
+        "Remeron",
+        "Miro",
+        "רמרון",
+        "מירו"
+      ],
       "sources": [
         {
           "chapter": "60",
@@ -4268,7 +4288,10 @@
     {
       "name": "Quetiapine",
       "class": "Antipsychotics",
-      "aliases": [],
+      "aliases": [
+        "סרוקוול",
+        "סרוקואל"
+      ],
       "sources": [
         {
           "chapter": "60",
@@ -6641,7 +6664,10 @@
     {
       "name": "Amantadine",
       "class": "Dopamine releaser",
-      "aliases": [],
+      "aliases": [
+        "PK-Merz",
+        "פי קיי מרץ"
+      ],
       "sources": [
         {
           "chapter": "61",
@@ -6920,7 +6946,8 @@
       "name": "Donepezil",
       "class": "Acetylcholinesterase inhibitors",
       "aliases": [
-        "Aricept"
+        "Aricept",
+        "אריספט"
       ],
       "sources": [
         {
@@ -16475,7 +16502,10 @@
     {
       "name": "Empagliflozin",
       "class": "SGLT-2 inhibitors",
-      "aliases": [],
+      "aliases": [
+        "ג'רדיאנס",
+        "גרדיאנס"
+      ],
       "sources": [
         {
           "chapter": "99",
@@ -17327,7 +17357,10 @@
     {
       "name": "Repaglinide",
       "class": "Meglitinides",
-      "aliases": [],
+      "aliases": [
+        "NovoNorm",
+        "נובונורם"
+      ],
       "sources": [
         {
           "chapter": "99",
@@ -17975,7 +18008,9 @@
       "name": "Alendronate",
       "class": "Bisphosphonates",
       "aliases": [
-        "alendronic acid"
+        "alendronic acid",
+        "Fosalan",
+        "פוסלן"
       ],
       "sources": [
         {
@@ -18087,7 +18122,10 @@
     {
       "name": "Risedronate",
       "class": "Bisphosphonates",
-      "aliases": [],
+      "aliases": [
+        "Actonel",
+        "אקטונל"
+      ],
       "sources": [
         {
           "chapter": "51",
@@ -21402,7 +21440,10 @@
     {
       "name": "Carvedilol",
       "class": "β-blockers",
-      "aliases": [],
+      "aliases": [
+        "Dimitone",
+        "דימיטון"
+      ],
       "sources": [
         {
           "chapter": "76",
@@ -23567,7 +23608,11 @@
     {
       "name": "Theophylline",
       "class": "Phosphodiesterase inhibitors",
-      "aliases": [],
+      "aliases": [
+        "Theotrim",
+        "Teotrim",
+        "תיאוטרים"
+      ],
       "sources": [
         {
           "chapter": "81",
@@ -23670,7 +23715,10 @@
     {
       "name": "Bisacodyl",
       "class": "Stimulant laxatives",
-      "aliases": [],
+      "aliases": [
+        "Laxadin",
+        "לקסדין"
+      ],
       "sources": [
         {
           "chapter": "87",
@@ -23844,7 +23892,10 @@
     {
       "name": "Lactulose",
       "class": "Osmotic laxatives",
-      "aliases": [],
+      "aliases": [
+        "Levolac",
+        "לבולק"
+      ],
       "sources": [
         {
           "chapter": "87",
@@ -24284,7 +24335,10 @@
     {
       "name": "Methimazole",
       "class": "Antithyroid drugs",
-      "aliases": [],
+      "aliases": [
+        "Mercaptizol",
+        "מרקפטיזול"
+      ],
       "sources": [
         {
           "chapter": "98",
@@ -26220,7 +26274,10 @@
     {
       "name": "Propafenone",
       "class": "Class Ic AAD",
-      "aliases": [],
+      "aliases": [
+        "Rythmex",
+        "ריתמקס"
+      ],
       "sources": [
         {
           "chapter": "77",
@@ -28133,7 +28190,10 @@
     {
       "name": "Ceftriaxone",
       "class": "Cephalosporin",
-      "aliases": [],
+      "aliases": [
+        "Rocephin",
+        "רוצפין"
+      ],
       "sources": [
         {
           "chapter": "105",
@@ -28294,7 +28354,11 @@
     {
       "name": "Ciprofloxacin",
       "class": "Fluoroquinolones",
-      "aliases": [],
+      "aliases": [
+        "Ciproxin",
+        "Cipro",
+        "ציפרוקסין"
+      ],
       "sources": [
         {
           "chapter": "105",
@@ -30077,7 +30141,11 @@
     {
       "name": "Amlodipine",
       "class": "Calcium channel blockers",
-      "aliases": [],
+      "aliases": [
+        "Norvasc",
+        "Amlow",
+        "נורבסק"
+      ],
       "sources": [
         {
           "chapter": "76",
@@ -33970,7 +34038,10 @@
     {
       "name": "Levetiracetam",
       "class": "Antiepileptic drugs",
-      "aliases": [],
+      "aliases": [
+        "Keppra",
+        "קפרה"
+      ],
       "sources": [
         {
           "chapter": "63",
@@ -35322,7 +35393,9 @@
       "class": "Antifolate antibiotics",
       "aliases": [
         "TMP-SMX",
-        "trimethoprim/sulfamethoxazole"
+        "trimethoprim/sulfamethoxazole",
+        "Resprim",
+        "רספרים"
       ],
       "sources": [
         {
@@ -38738,7 +38811,11 @@
     {
       "name": "Propranolol",
       "class": "β-blockers",
-      "aliases": [],
+      "aliases": [
+        "Deralin",
+        "Inderal",
+        "דרלין"
+      ],
       "sources": [
         {
           "chapter": "73",
@@ -39263,7 +39340,10 @@
     {
       "name": "Prasugrel",
       "class": "Antiplatelet",
-      "aliases": [],
+      "aliases": [
+        "Effient",
+        "אפיינט"
+      ],
       "sources": [
         {
           "chapter": "74",
@@ -39766,7 +39846,10 @@
     {
       "name": "Fondaparinux",
       "class": "Factor Xa inhibitors",
-      "aliases": [],
+      "aliases": [
+        "Arixtra",
+        "אריקסטרה"
+      ],
       "sources": [
         {
           "chapter": "96",
@@ -41727,7 +41810,11 @@
     {
       "name": "Clonidine",
       "class": "Antihypertensives",
-      "aliases": [],
+      "aliases": [
+        "Normopresan",
+        "Normopressan",
+        "נורמופרסן"
+      ],
       "sources": [
         {
           "chapter": "76",
@@ -43052,7 +43139,10 @@
     {
       "name": "Ceftazidime",
       "class": "Cephalosporin",
-      "aliases": [],
+      "aliases": [
+        "Fortum",
+        "פורטום"
+      ],
       "sources": [
         {
           "chapter": "81",
@@ -43623,7 +43713,10 @@
     {
       "name": "Nitrofurantoin",
       "class": "Nitrofuran antibiotics",
-      "aliases": [],
+      "aliases": [
+        "Macrodantin",
+        "מקרודנטין"
+      ],
       "sources": [
         {
           "chapter": "106",
@@ -49041,7 +49134,10 @@
     {
       "name": "Pamidronate",
       "class": "Bisphosphonates",
-      "aliases": [],
+      "aliases": [
+        "Aredia",
+        "ארדיה"
+      ],
       "sources": [
         {
           "chapter": "95",
@@ -49057,7 +49153,10 @@
     {
       "name": "Raloxifene",
       "class": "Selective estrogen receptor modulators",
-      "aliases": [],
+      "aliases": [
+        "Evista",
+        "אוויסטה"
+      ],
       "sources": [
         {
           "chapter": "98",
@@ -49507,7 +49606,10 @@
     {
       "name": "Sevelamer",
       "class": "Phosphate binders",
-      "aliases": [],
+      "aliases": [
+        "Renvela",
+        "רנוולה"
+      ],
       "sources": [
         {
           "chapter": "83",
@@ -49559,7 +49661,10 @@
     {
       "name": "Lanthanum carbonate",
       "class": "Phosphate binders",
-      "aliases": [],
+      "aliases": [
+        "Phosrenol",
+        "פוסרנול"
+      ],
       "sources": [
         {
           "chapter": "83",
@@ -51979,7 +52084,10 @@
     {
       "name": "Doxepin",
       "class": "Tricyclic antidepressants",
-      "aliases": [],
+      "aliases": [
+        "Sinequan",
+        "Gilex"
+      ],
       "sources": [
         {
           "chapter": "44",
@@ -54251,7 +54359,10 @@
     {
       "name": "Dexmedetomidine",
       "class": "Sedatives",
-      "aliases": [],
+      "aliases": [
+        "Precedex",
+        "פרצדקס"
+      ],
       "sources": [
         {
           "chapter": "58",
@@ -57438,7 +57549,10 @@
     {
       "name": "Doxorubicin",
       "class": "Antineoplastic antibiotics",
-      "aliases": [],
+      "aliases": [
+        "Adriamycin",
+        "אדריאמיצין"
+      ],
       "sources": [
         {
           "chapter": "88",
@@ -57564,7 +57678,10 @@
     {
       "name": "Paclitaxel",
       "class": "Microtubule-targeting antineoplastic agents",
-      "aliases": [],
+      "aliases": [
+        "Taxol",
+        "טקסול"
+      ],
       "sources": [
         {
           "chapter": "101",
@@ -68271,7 +68388,10 @@
     {
       "name": "Atenolol",
       "class": "β-blockers",
-      "aliases": [],
+      "aliases": [
+        "Normiten",
+        "נורמיטן"
+      ],
       "sources": [
         {
           "chapter": "101",
@@ -68896,7 +69016,11 @@
     {
       "name": "Chloramphenicol",
       "class": "Amphenicols",
-      "aliases": [],
+      "aliases": [
+        "Synthomycin",
+        "Syntomycin",
+        "סינתומיצין"
+      ],
       "sources": [],
       "bankOnly": true,
       "bankSources": [

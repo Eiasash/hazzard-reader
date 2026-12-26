@@ -273,7 +273,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(timer){const left=timeLeft(timer);if(left<=0)finishTimed();else{clock.textContent=HazzardPlan.clock(left);clock.classList.toggle('is-low',left<300);}}
     },1000);
     lifetime.signal.addEventListener('abort',()=>clearInterval(tick));
+    // Looking back, by Previous or a row of List, Next goes one by one until an open question shows.
+    let lookingBack=false;
+    // Otherwise Next passes over the questions already answered in this set.
     function nextPosition(list){
+      if(fixedPractice&&!directoryPick&&!savedOnly&&!lookingBack)return list.findIndex((q,i)=>i>position&&!doneInSet(q));
       return position+1<list.length?position+1:-1;
     }
     let answeredIds=new Set();
@@ -1276,6 +1280,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const topicLabel=timedRun()?'':questionTopic(q)||chapterLabel(q,chapterTitles);
         // In a set of several topics the name can give the answer away: it keeps its line and shows with the explanation.
         const topicWaits=!shown&&list.some(other=>other.topic!==q.topic);
+        if(!state.checked)lookingBack=false;
         const soleBlank=fixedPractice&&!directoryPick&&!state.checked&&list.every((item,i)=>i===position||doneInSet(item));
         const nextDisabled=soleBlank||(!state.checked&&(bonusMode||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
@@ -1351,7 +1356,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         ()=>todayMode?null:mockMode?paper.ids.length-testAnswerCount(paper):
           fixedPractice?list.reduce((n,row)=>n+Number(freshSitting()&&!retryAnswers.has(row.id)||!doneInSet(row)),0):null);
       if(!keepQuestion)mountQuestionControls(host);
-      const ahead=[list[position+1],list[position-1]].filter(item=>item&&!HazzardQuestionData.ready(item));
+      const ahead=[...new Set([list[position+1],list[nextPosition(list)],list[position-1]])].filter(item=>item&&!HazzardQuestionData.ready(item));
       if(ahead.length)HazzardQuestionData.hydrate(ahead).catch(()=>{});
       saveView();
     }
@@ -1373,7 +1378,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(!Number.isInteger(index)||index<0||index>=list.length)return;
         dialog.close();flushErrorRule();
         if(weakTopic){HazzardRouter.go(weakURL(index));return;}
-        position=index;
+        position=index;lookingBack=true;
         if(todayMode){
           const batchIndex=reviewBatch.ids.findIndex(id=>currentId(id)===list[index].id);
           rememberReviewPosition(batchIndex<0?reviewBatch.ids.length:batchIndex);
@@ -1903,7 +1908,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(target<0)return;
         // Prev takes the end screen's place, as finishing took the last question's; a Missed row opens over the end screen.
         if(weakTopic){HazzardRouter.go(weakURL(target),action==='prev'?weakSwap():{});return;}
-        position=target;render();host.scrollTop=0;host.querySelector('.mcq-stem')?.focus({preventScroll:true});return;
+        position=target;lookingBack=true;render();host.scrollTop=0;host.querySelector('.mcq-stem')?.focus({preventScroll:true});return;
       }
       if(action==='today-reset'||action==='today-reset-cancel'){
         const footer=button.closest('.today-reset');
@@ -2065,10 +2070,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            }))HazzardRouter.go(weakURL(next),finished?weakSwap():{});
            return;
          }
+        if(action==='prev')lookingBack=true;
         if(action==='next'&&fixedPractice){
           const remaining=list.findIndex(item=>!doneInSet(item));
-          if((remaining<0&&!directoryPick)||position===list.length-1){
-            // A jump to the last question does not complete the set. Return to the first gap.
+          if((remaining<0&&!directoryPick)||nextPosition(list)<0){
+            // Reaching the end does not complete the set. Return to the first gap.
             position=remaining<0||directoryPick?list.length:remaining;
             if(todayMode){
               const batchIndex=position===list.length?-1:reviewBatch.ids.findIndex(id=>currentId(id)===list[position].id);
