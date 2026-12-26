@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1038",
+      "date": "2026-12-26",
+      "changes": [
+        "Flashcards: Again and Got it stay on the screen, however long the answer is.",
+        "Learning new cards no longer adds to the number of cards due today.",
+        "Clear them now says where the questions you got wrong stay: Questions & progress, under Wrong."
+      ]
+    },
+    {
       "version": "v1037",
       "date": "2026-12-26",
       "changes": [

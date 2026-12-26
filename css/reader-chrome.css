@@ -109,7 +109,7 @@ body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-
 body #mcqViewport .practice-directory {display:flex;flex-direction:column;min-block-size:100%;padding-block-end:0}
 body #mcqViewport .practice-directory>.directory-results {flex:1 0 auto}
 /* Sticky, as the question footer: Safari on the iPhone clips a fixed row inside this scroller. */
-body #mcqViewport .practice-directory>.directory-tools {position:sticky;inset-block-end:0;z-index:2;display:flex;align-items:center;gap:8px;
+body #mcqViewport .practice-directory>.directory-tools {position:sticky;inset-block-end:-1px;z-index:2;display:flex;align-items:center;gap:8px;
   margin:0;padding-block:8px;background:var(--page)}
 body #mcqViewport .practice-directory>.directory-tools:not(:has(a:not([hidden]))) {display:none}
 body #mcqViewport .practice-directory>.directory-tools .directory-start {flex:1 1 auto;justify-content:center;min-height:48px}

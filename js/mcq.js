@@ -1366,7 +1366,7 @@ window.HazzardMCQ = (() => {
     try{
       if(clear){
         const n=Number(line.dataset.todayOverdue)||0;
-        if(!todayCatalog||!confirm('Clear all '+n+' overdue reviews? Your answers and scores are kept.'))return;
+        if(!todayCatalog||!confirm('Clear all '+n+' overdue reviews? Your answers and scores are kept. Questions you last got wrong stay in Questions & progress, under Wrong.'))return;
         overdueUndo=HazzardReview.clearOverdue(todayCatalog);
         if(!overdueUndo)return;
         message='Cleared '+overdueUndo.ids.length+' overdue '+(overdueUndo.ids.length===1?'review':'reviews')+'.';
