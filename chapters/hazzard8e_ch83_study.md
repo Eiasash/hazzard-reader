@@ -304,7 +304,9 @@ Once eGFR drops below 60 mL/min/1.73 m² in diabetes, diabetic nephropathy is li
 
 Treatment targets glycemic control, blood pressure below 130/80 mm Hg (systolic below 120 when safe<span class="study-source-link">; ADA, 2027</span>), and diuretics for edema. Kidney-protective drugs include ACEIs or ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists. Patients with diabetes who reach dialysis face higher cardiovascular, infectious, and mortality risks.
 
-> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant. <span class="study-source-link">— ADA, 2027</span>
+Hazzard’s kidney chapter broadly recommends an SGLT2 inhibitor at any stage of diabetic CKD if tolerated.
+
+> Current practice (not the book): Exam: the older rule contraindicated empagliflozin below eGFR 30 mL/min/1.73 m²<span class="study-source-link"> (May 2024 Q91)</span>. Now: in type 2 diabetes with CKD, use an SGLT2 inhibitor for kidney protection. Start at eGFR ≥20 mL/min/1.73 m² and continue if tolerated until dialysis or transplant. <span class="study-source-link">— ADA, 2027</span>
 
 ```chart
 type: bar
@@ -439,7 +441,9 @@ When a dialysis patient develops acute or chronic crystal arthritis, ask specifi
 
 **Cognitive impairment** is common in ESKD and rises with age. Vascular microvascular pulsatile injury and uremic neurotoxicity drive this decline. Cognitive impairment worsens adherence, hospitalizations, and decision-making capacity, so screen cognition periodically.
 
-**Malnutrition** stems from overlapping dietary limits, anorexia, medication side effects, and food-access barriers. Monitor body weight, dietary interviews, and serum albumin periodically. Engage a renal dietitian, and check dialysis adequacy if weight loss occurs. Poor nutrition justifies starting dialysis; consider zinc or oral pyridoxine (vitamin B6) 50 mg/day.
+**Malnutrition** stems from overlapping dietary limits, anorexia, medication side effects, and food-access barriers. Monitor body weight, dietary interviews, and serum albumin periodically. Involve a renal dietitian and address reversible causes of weight loss. Consider zinc or oral pyridoxine 50 mg/day.
+
+Before dialysis, continued weight loss and inability to maintain nutrition despite dietary intervention can support starting dialysis<span class="study-source-link"> (KDIGO, 2024, Table 41)</span>. If the patient already receives dialysis and loses weight, check dialysis adequacy.
 
 Most older ESKD patients experience functional decline or **frailty**. Frailty predicts higher mortality and shorter time to first hospitalization after dialysis starts. Address reversible contributors such as neglect, alcohol abuse, depression, and anemia alongside resistance exercise and nutrition.
 

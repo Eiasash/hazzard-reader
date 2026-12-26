@@ -187,7 +187,9 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 
 Give **influenza vaccine yearly** to all residents and close-contact staff. Start oseltamivir or zanamivir within 24 to 48 hours of a suspected outbreak. Continue antiviral prophylaxis throughout the outbreak duration.
 
-Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. Unimmunized older adults need tetanus toxoid plus 250 to 500 units of tetanus immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
+Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. For an unvaccinated patient, start tetanus vaccination for any wound. For a dirty or major wound, also give tetanus immune globulin. A clean minor wound never needs immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
+
+> Current practice (not the book): Exam: Hazzard lists 250 to 500 units of tetanus immune globulin. Now: when wound prophylaxis calls for it, the CDC recommends 250 international units intramuscularly. <span class="study-source-link">— CDC, 2025</span>
 
 <a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents. High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
 

@@ -193,9 +193,9 @@ Suppressed ADH reflects water excess or low solute intake, as in tea-and-toast d
 
 ```flow
 Low serum sodium (<135 mEq/L): exclude hyperglycemic translocation (+1.5 mEq/L per 100 mg/dL glucose >100) and normal-osmolality hyperlipidemia or hyperproteinemia (p. 586)
-Measure urine osmolality or specific gravity and assess fluid volume status (p. 587)
+Check first for severe symptoms. If present, give hypertonic saline urgently and monitor serum sodium frequently. Keep the rise to 8 mEq/L or less during the first 24 hours. -> Measure urine osmolality or specific gravity and assess volume status.
 Is urine osmolality inappropriately elevated rather than dilute (p. 587)?
-yes: Excess ADH is likely, so match the treatment to severity and volume status. In mild asymptomatic cases (130–135 mEq/L), stopping offending drugs or mild fluid restriction has unclear benefit. In a severe symptomatic emergency, keep the rise at 8 mEq/L or less in the first 24 h. Treat hypovolemia with 0.9% saline. Treat concentrated-urine SIADH with hypertonic saline, with or without a loop diuretic. Treat hypervolemia with a high-dose loop diuretic plus water restriction. Check serum sodium often.
+yes: Excess ADH is likely, so match the treatment to severity and volume status. In mild asymptomatic cases (130–135 mEq/L), stopping offending drugs or mild fluid restriction has unclear benefit. Treat hypovolemia with 0.9% saline. Concentrated urine alone is not a reason to give hypertonic saline. In stable moderate or profound SIADH without significant symptoms, start with fluid restriction. Treat hypervolemia with a high-dose loop diuretic plus water restriction. Check serum sodium often.
 no: Dilute urine reflects water excess or low solute intake and may self-correct without specific intervention; monitor serum sodium frequently in the first 24 h (p. 587)
 ```
 
@@ -211,7 +211,7 @@ no: Dilute urine reflects water excess or low solute intake and may self-correct
 
 Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause: give 150 mL of 3% saline over 20 minutes and repeat it if needed<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target; a rise of 4–6 mmol/L usually relieves severe symptoms<span class="study-source-link"> (Harrison 22e, p. 351, 2025)</span>. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine. Chronic hyponatremia targets <6–8 mEq/L in the first 24 hours and <6 mEq/L each subsequent 24 hours<span class="study-source-link"> [Harrison Ch. 56]</span>.
 
-> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: that only for severe symptoms; otherwise fluid restriction, then urea or a low-dose loop diuretic with salt; vaptans last, if at all. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, p. 351, 2025</span>
+> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: symptoms determine urgency. Severe symptoms require immediate hypertonic saline. For stable SIADH needing treatment, try fluid restriction first, then urea or a low-dose loop diuretic with salt. Avoid routine use of vaptans. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, p. 351, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587</a> (Table 39-7).</p>
 

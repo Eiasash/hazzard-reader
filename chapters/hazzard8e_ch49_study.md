@@ -168,7 +168,7 @@ Modern definitions combine at least two domains among muscle mass, strength, and
 | Deciding feature | Strength | Mass | Performance |
 |---|---|---|---|
 | **Test** | Handgrip; sit-to-stand if there is no dynamometer | DXA, BIA | Gait speed, SPPB, Timed Up and Go (TUG) |
-| **Place in EWGSOP2** | First step | Optional second step | Shows how severe it is |
+| **Place in EWGSOP2** | Low strength makes sarcopenia probable | Low muscle quantity or quality confirms it | Poor performance indicates severe disease once confirmed |
 | **Low in EWGSOP2** | Below 27 kg in men, 16 kg in women | Limb muscle below 7.0 kg/m² in men, 5.5 kg/m² in women | 0.8 m/s or slower |
 
 <p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard pp. 734–736</a>; EWGSOP2, Age Ageing 2019, Table 3</p>
@@ -233,7 +233,7 @@ Low grip points to sarcopenia, though clinicians should consider other causes. H
 
 ### Muscle mass and muscle quality
 
-Measuring muscle mass is the optional second step linking weakness to muscle. Not all experts require it because every tool relies on assumptions and shows high rater variability. Mass also correlates weakly with outcomes and falls in malnutrition or cachexia. Creatine dilution using oral deuterium-labeled D3-creatine in urine is emerging to measure active mass.
+With low strength, treatment can begin before mass testing. Confirmation under EWGSOP2 requires low muscle quantity or quality. Not all experts require it because every tool relies on assumptions and shows high rater variability. Mass also correlates weakly with outcomes and falls in malnutrition or cachexia. Creatine dilution using oral deuterium-labeled D3-creatine in urine is emerging to measure active mass.
 
 - **DXA:** Has the widest evidence base and measures bone mineral density simultaneously. It estimates **appendicular skeletal muscle mass (ASM)**, usually height-adjusted; low is below 7.0 kg/m² in men and below 5.5 kg/m² in women<span class="study-source-link"> (EWGSOP2, 2019)</span>.
 - **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations.
@@ -277,7 +277,7 @@ Confirmed sarcopenia warrants a **comprehensive geriatric assessment (CGA)** acr
 
 ```flow
 Suspect sarcopenia from the symptoms or the SARC-F. -> Test grip strength first.
-Muscle mass by DXA or BIA is optional. -> Grade the severity by gait speed or the SPPB.
+Low strength suggests probable sarcopenia. Start treatment even if testing is unavailable. -> Confirm low muscle quantity with DXA or BIA, or assess muscle quality. -> Once confirmed, use gait speed or the SPPB to grade severity.
 Look for underlying causes with a comprehensive geriatric assessment.
 Is there a disease, inactivity, poor nutrition or a treatment behind it?
 yes: This is secondary sarcopenia. Treat the cause, and start resistance exercise too.
@@ -295,20 +295,20 @@ Always evaluate **muscle function** before naming a wasting syndrome. Comparing 
 
 | Syndrome | Key diagnostic pattern | Distinction from sarcopenia |
 | --- | --- | --- |
-| Malnutrition | Three phenotypic and two etiologic Global Leadership Initiative on Malnutrition (GLIM) criteria | Low mass with normal function points to malnutrition |
+| Malnutrition | After screening, the Global Leadership Initiative on Malnutrition (GLIM) requires at least one phenotypic and one etiologic criterion | With low muscle mass but normal function, Hazzard points first to malnutrition. |
 | Cachexia | Severe wasting in cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure | Excess catabolism; fails sarcopenia therapy |
 | Physical frailty | Fried score ≥3 of 5 (1–2 prefrail, 0 robust) | Includes exhaustion and low activity; nonmuscular causes exist |
 
 **How to read the wasting-syndrome criteria**
 
-- **GLIM malnutrition:** checks three phenotypic criteria (weight loss, low BMI, low muscle mass) and two etiologic criteria (low intake or assimilation, inflammation or disease burden); low mass with normal grip and gait points to malnutrition.
+- **GLIM malnutrition:** Look for weight loss, low BMI or low muscle mass. Also establish reduced intake or assimilation, or inflammation or disease burden.
 - **Fried frailty:** count the five criteria (weight loss, weakness, slowness, exhaustion, low activity): 3 or more frail, 1–2 prefrail, 0 robust; three of them overlap with sarcopenia.
 
 ### Distinguishing overlapping syndromes
 
-When low muscle mass is found, checking the other four **Global Leadership Initiative on Malnutrition (GLIM)** criteria helps determine whether malnutrition is present. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. When low mass coexists with preserved handgrip strength and gait speed, malnutrition is probably the main diagnosis.
+When low muscle mass is found, checking the other four **Global Leadership Initiative on Malnutrition (GLIM)** criteria helps determine whether malnutrition is present. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. With low muscle mass but normal strength and gait, Hazzard expects malnutrition to be the main diagnosis.
 
-- **GLIM criteria:** Phenotypic (weight loss, low BMI, low muscle mass) plus etiologic (reduced intake or inflammation).
+- **GLIM criteria:** Combine a phenotypic finding with reduced intake or assimilation, inflammation or disease burden.
 - **Malnutrition-driven sarcopenia:** When both mass and function drop in an undernourished patient, malnutrition has usually triggered secondary sarcopenia.
 
 Cachexia causes severe weight and muscle loss in cancer, **human immunodeficiency virus (HIV)** infection, or end-stage organ failure. It may coexist with or represent the end stage of disease-related sarcopenia. Excess catabolism, inflammation, and distinct endocrine and neural pathways prevent response to sarcopenia treatment.
@@ -318,10 +318,10 @@ Fried physical frailty shares weight loss, low grip strength, and slow gait with
 **Algorithm — separating malnutrition from sarcopenia when low muscle mass is found (p. 736)**
 
 ```flow
-Muscle mass is low. Check the other four GLIM criteria.
+Low muscle mass meets a phenotypic criterion. For GLIM malnutrition, also look for reduced intake or assimilation, inflammation or disease burden.
 Is muscle function low too, by grip strength or gait speed?
-yes: In a malnourished patient, malnutrition has most likely caused sarcopenia. In cancer, HIV or end-stage organ failure, think of cachexia.
-no: Malnutrition is probably the main diagnosis.
+yes: Check strength to confirm sarcopenia alongside low mass. If malnutrition is present, it may be the cause. In cancer, HIV or end-stage organ failure, think of cachexia.
+no: With low mass and preserved function, the book expects malnutrition as the main diagnosis. GLIM also requires reduced intake or assimilation, inflammation or disease burden.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a></p>

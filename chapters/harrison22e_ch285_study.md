@@ -35,7 +35,7 @@ Documented NSTE-ACS carries an early (**30-day**) mortality of **1–10%** and a
 | • **Age ≥65 years** | 0–1 | **5%** |
 | • **≥3 CAD risk factors** | 2 | **8%** |
 | • **Known CAD (≥50% coronary stenosis)** | 3 | **13%** |
-| • **ST-segment deviation >0.5 mm** on presenting ECG | 4 | **20%** |
+| • ST-segment deviation **≥0.5 mm** on the presenting ECG<span class="study-source-link"> (ACC/AHA 2025, Table 5)</span>. | 4 | **20%** |
 | • **≥2 anginal episodes in prior 24 h** | 5 | **26%** |
 | • **Elevated cardiac biomarkers** (↑ cTn) | 6–7 | **41%** |
 | • **Aspirin use in the prior 7 days**<span class="study-source-link"> (Antman et al., JAMA 2000)</span>. The book instead prints “Prior angina”<span class="study-source-link"> (Table 285-1, p. 2107)</span>. | — | — |
@@ -52,7 +52,7 @@ Documented NSTE-ACS carries an early (**30-day**) mortality of **1–10%** and a
 
 - **HEART pathway (Fig. 285-3, p. 2108):** Scores 0, 1, or 2 points each for **H**istory, **E**CG, **A**ge, **R**isk factors, and **T**roponin. Patients with a **nonischemic ECG**, **no known CAD**, **HEART score 0–3**, and **serial troponins <99th percentile** qualify for **early discharge**. Those with an ischemic ECG, known CAD, or **HEART ≥4** undergo initial troponin testing: **≥99th percentile** → cardiology consult and admission; **<99th percentile** → observation/admission for stress testing or coronary CT/invasive angiography (pp. 2108–2109; Fig. 285-3).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Diabetes alone falls short of the <strong>3 coronary risk factors</strong> needed, known stenosis must be at least <strong>50%</strong>, and taking aspirin daily meets the <strong>prior 7 days</strong> criterion<span class="study-source-link"> (Antman et al., JAMA 2000)</span>. Presenting ST deviation must exceed <strong>0.5 mm</strong><span class="study-source-link"> (Harrison 22e, Table 285-1, p. 2107)</span>.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Diabetes alone falls short of the <strong>3 coronary risk factors</strong> needed, known stenosis must be at least <strong>50%</strong>, and taking aspirin daily meets the <strong>prior 7 days</strong> criterion<span class="study-source-link"> (Antman et al., JAMA 2000)</span>. Count ST deviation of <strong>0.5 mm or more</strong> on the presenting ECG<span class="study-source-link"> (ACC/AHA 2025, Table 5)</span>.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 285, pp. 2107–2109; Table 285-1; Fig. 285-3.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-87e574345e234de9dc82baf0">Asked 1x · 2022</a></p>
@@ -118,7 +118,7 @@ Coronary angiography timing is driven strictly by hemodynamic/clinical stability
 | Rest angina duration / recent-onset window for NSTE-ACS | >10 min at rest; onset within 2 weeks | p. 2106 |
 | Superficial plaque erosion share of ACS | ≥1/3 of cases | p. 2106 |
 | Angiographic extent in NSTE-ACS (LM / 3V / 2V / 1V / none) | <10% / ~35% / 25% / 20% / 10% | p. 2106 |
-| TIMI Risk Score thresholds & 14-day adverse event range | Age ≥65 y, ≥3 RF, CAD ≥50%, ST >0.5 mm, ≥2 episodes/24 h; 5% (0–1) to 41% (6–7) | p. 2107 · 2022 |
+| TIMI risk score and event rate | Age ≥65 years, ≥3 coronary risk factors, known stenosis ≥50%, aspirin in the last 7 days, ≥2 anginal episodes in 24 hours and elevated cardiac markers. Count ST deviation **≥0.5 mm**. See the TIMI table above for the 14-day event rates by score. | <span class="study-source-link">p. 2107 · 2022. ACC/AHA 2025, Table 5</span> |
 | New ST depression prevalence / specific T-wave inversion depth | ~1/3 of NSTE-ACS / ≥0.3 mV | p. 2108 |
 | Troponin peak & rapid rule-out hsTn timing | Peaks 12–24 h; 0 h and 1 h (and 3 h if needed) | pp. 2108–2109 |
 | Early 30-day mortality / 1-year recurrent ACS in NSTE-ACS | 1–10% / 5–15% | p. 2108 |

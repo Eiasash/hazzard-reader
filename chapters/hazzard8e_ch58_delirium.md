@@ -230,7 +230,7 @@ Figure 58-2 presents an algorithm for the evaluation of altered mental status in
 6. Path 2 — Symptom management, then Nonpharmacologic Strategies: Reorientation; Family involvement in care; Use of eyeglasses and hearing aides; Nonpharmacologic sleep protocol; Provide uninterrupted period for sleep; Avoid physical restraints and immobilization; Encourage mobility and self-care; Ensure adequate hydration; At night, quiet room with low-level lighting.
 7. Then Pharmacologic Management: Δ Use \*only\* in severely agitated patients at risk of: interruption of essential medical care; posing safety hazard for themselves or staff. Recommended initial dosing\*: Haloperidol 0.25 mg PO/IM/IV; Quetiapine 12.5 mg PO; Risperidone 0.25 mg PO/IM; Olanzapine 2.5 mg PO/sublingual/IM/IV. (\*Initial dose may need to be repeated; intravenous route reserved for monitored settings given risk of torsades and sudden death.) Avoid benzodiazepines and other psychoactive drugs.
 
-*[sic — the book's own text on p. 889 retains benzodiazepines for seizures and alcohol- or medication-related withdrawal, adds 24-hour maximums for each antipsychotic, and gives risperidone 0.25–0.5 mg rather than 0.25 mg]*
+*[sic — the book's own text on p. 889 retains benzodiazepines for seizures and alcohol- or medication-related withdrawal, distinguishes the total haloperidol loading dose from the daily maximums for the atypical antipsychotics, and gives risperidone 0.25–0.5 mg rather than 0.25 mg]*
 
 ## Prevention
 

@@ -155,7 +155,7 @@ ICA microemboli to the **ophthalmic artery** cause transient monocular vision lo
 
 Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in up to 30% of people [p. 958].
 
-### Stroke Rehabilitation Clinician Handbook: Clinical consequences and localization (Teasell et al. 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook (2020) — Clinical consequences and localization
 
 ACA infarcts represent **less than 3%** of strokes. Typical clinical features include:
 
@@ -431,7 +431,7 @@ Clarify the patient's pre-stroke function, goals, and acceptable outcomes when d
 
 Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation; avoid high-intensity mobilization in the first 24 hours if the patient needs help to sit, stand or walk<span class="study-source-link"> (NICE, 2019)</span>.
 
-### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al. 2020; not from Hazzard)
+### Stroke Rehabilitation Clinician Handbook (2020) — Recovery, rehabilitation, cognition, and complications
 
 #### Recovery timelines, organized care, and limb rehabilitation (Chs. 2–4)
 

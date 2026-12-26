@@ -279,7 +279,9 @@ Serositis | 32% | p. 1621
 Glomerulonephritis | 24% | p. 1621
 ```
 
-The 2019 EULAR/ACR classification criteria are unvalidated in LOL. They require an **ANA titer ≥1:80** plus clinical, renal, immunologic, and complement domains. Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative. After the ANA, classification needs **at least 10 weighted points**, including at least one clinical criterion<span class="study-source-link"> (EULAR/ACR, 2019)</span>.
+The 2019 EULAR/ACR classification criteria are unvalidated in LOL. Entry requires an **ANA titer ≥1:80** at least once or an equivalent positive test. Classification then requires **at least 10 weighted points** including a clinical criterion<span class="study-source-link"> (EULAR/ACR, 2019)</span>. Count only the highest scoring item in each domain. Kidney involvement and low complement can contribute but neither is required.
+
+Low-titer ANA appears in up to one-third of older adults, giving poor specificity. Specific anti-double-stranded DNA (31% to 86%) and anti-Smith (0% to 24%) antibodies are often negative.
 
 Long-term antimalarials are foundational: hydroxychloroquine 5 mg/kg of actual body weight daily for every patient<span class="study-source-link"> (EULAR, 2024)</span>, or compounded **quinacrine** if it is precluded; avoid nonsteroidal anti-inflammatory drugs (NSAIDs) in renal lupus. Keep maintenance prednisone at 5 mg/day or less, and stop it when possible<span class="study-source-link"> (EULAR, 2024)</span>. Reserve systemic steroids for severe disease, giving intravenous methylprednisolone 1 g/day up to 3 days in fulminant flares. Do not withhold cyclophosphamide, mycophenolate mofetil, azathioprine, or rituximab for major organ disease.
 
@@ -417,7 +419,7 @@ Extensive **occult malignancy** screening is not recommended without worsening n
 | Hypertrophic osteoarthropathy | Most common, usually lung cancer (ankles, wrists, knees, and fingers, responding to vagotomy and atropine) |
 | Carcinomatous polyarthritis | Acute asymmetric seronegative LORA-like arthritis (breast in women, lung in men) |
 | Cancer-linked PMR-like syndrome | Younger onset, asymmetric, constitutional symptoms, lower ESR, incomplete prednisone response |
-| Lambert-Eaton syndrome | Small-cell lung cancer (ptosis, distal weakness, characteristic electromyogram) |
+| Lambert-Eaton syndrome | Think small-cell lung cancer. Weakness usually starts in the proximal legs. Reduced reflexes and autonomic symptoms are clues. Ptosis, distal involvement and characteristic electromyography help distinguish it from inflammatory myopathies<span class="study-source-link"> (Harrison 22e, p. 3628 and Hazzard p. 1626)</span>. |
 | Bilateral palmar fasciitis and polyarthritis | Gynecologic or ovarian carcinoma with poor prognosis |
 | Panniculitis with synovitis and serositis | Pancreatic cancer |
 | POEMS syndrome | Myeloma or plasma cell dyscrasia (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein, skin changes) |

@@ -170,7 +170,9 @@ Confirm it with magnetic resonance imaging (MRI) and a **bone biopsy**. Do not w
 
 Treat with surgical debridement and with antibiotics that fit the culture.
 
-Give **systemic antibiotics** for sepsis, or for cellulitis with fever and a raised white-cell count. Give them also for **osteomyelitis**, and to prevent endocarditis when a patient with valvular heart disease needs debridement.
+Give **systemic antibiotics** for sepsis, or for cellulitis with fever and a raised white-cell count. Treat **osteomyelitis** with systemic antibiotics as well.
+
+> Current practice (not the book): Exam: Hazzard advises endocarditis prophylaxis before debridement in patients with valvular heart disease. Now: for invasive skin procedures, consider prophylaxis only in patients at high risk of endocarditis. <span class="study-source-link">— ESC, 2023</span>
 
 **Spreading cellulitis** needs them too, together with surgical debridement, and in older patients it may come without fever. **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
 

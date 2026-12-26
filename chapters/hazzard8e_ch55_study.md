@@ -114,8 +114,8 @@ Postdischarge self-report matches clinician ratings when cognition is intact. Ca
 Conversely, intact self-care, transfers, and cognition with walking and stairs at 1 suggest physical precautions. An example is non-weight-bearing after an acetabular fracture. Because FIM scores actual performance rather than capacity, four practical pitfalls arise.
 
 - **Safety policies:** Mandatory nighttime fall or no-lift supervision drops an independent patient to level 5.
-- **Distance and stair cutoffs:** A walking score of 3 or more needs at least 50 m (150 ft). A stairs score above 2 needs 12 to 14 stairs. Walking 30 m supervised stays at level 2, and climbing fewer than 4 stairs scores 1.
-- **Household exception at level 5:** For walking and stairs, level 5 allows household independence (at least 15 m or 4 to 6 stairs). Full-distance supervision also scores 5, and the required article (Cournan) prints 6 to 8 steps for the household stair exception.
+- **Full distance.** The full walking distance is **50 m (150 ft)**. Scores above 2 usually require the full distance. For stairs, the usual requirement is **12–14 steps**. A shorter supervised walk can score 2. Fewer than 4 steps scores 1.
+- **Two ways to score 5.** The patient can cover the full distance with supervision. Alternatively, the patient can manage a shorter household distance independently, with or without a device. For walking, the minimum is **15 m**. For stairs, the IRF-PAI manual gives **4–6 steps**. Cournan gives **6–8 steps**.
 - **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
 
 ### Determining rehabilitation potential

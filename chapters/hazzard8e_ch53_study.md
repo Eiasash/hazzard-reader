@@ -390,7 +390,7 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 | **5** | Setup only | Supervision or setup (household distance exception for walking or stairs) |
 | **4** | ≥75% | Minimal contact assistance |
 | **3** | 50%–74% | Moderate assistance |
-| **2** | 25%–49% | Maximal assistance (walking <46 m or <12 stairs caps score at 2) |
+| **2** | 25%–49% | Maximal assistance. Short distances usually limit the score to 2. Check the household exception at level 5. |
 | **1** | <25% | Total assistance (patient performs under 25% of bladder tasks over 3 days) |
 
 **How to read FIM item scores (1–7)**
@@ -401,7 +401,7 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 
 Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
 
-Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 5 locomotion means full-distance supervision or independent household mobility. Household mobility covers 15 m or 4 to 6 stairs. Always record concrete functional distances alongside FIM totals when comparing facilities.
+The full walking distance is **50 m (150 ft)**. A full flight is **12–14 stairs**. Scores above 2 usually require the full distance. **Level 5** has two meanings. The patient may need supervision for the full distance or be independent over a shorter household distance. The walking minimum for the household exception is **15 m**. The household stair requirement is **4–6 steps**. Record actual distances alongside FIM totals when comparing facilities.
 
 <p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a> · Baumgarten, <em>J Am Geriatr Soc</em> 2009 · NICE NG89 2018 · FIM training manual (IRF-PAI) 2012, pp. III-25–28, III-41, III-45 · <a href="?chapter=50#p743">Ch. 50, p. 743</a> (Table 50-2)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-6c76daed1c0fae0916954643,mcq-d77dd3b1ab1dbb492058f5df">Asked 4x · 2024, 2022, 2021</a></p>

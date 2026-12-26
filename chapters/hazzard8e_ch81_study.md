@@ -305,7 +305,7 @@ Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. For the 
 | Nocturnal LTOT | Sleep PaO₂ ≤55 or SpO₂ ≤88% >5 min, or drop >10 mm Hg or >5% with symptoms | Isolated sleep benefit unclear without heart failure, pulmonary hypertension, or OSA |
 | Exertional LTOT | Exercise PaO₂ ≤55 mm Hg or SpO₂ ≤88% | Requires documented relief, no survival gain |
 | Acute hypercapnic flare | PaCO₂ >45 to 50 mm Hg with acidosis | BPAP cuts intubation, pneumonia, stay, and death |
-| Post-flare / chronic noninvasive ventilation (NIV) | PaCO₂ >53 mm Hg ≤4 wk post-flare, or stable daytime ≥50 mm Hg | Post-flare NIV cuts 12-mo death; chronic eases dyspnea |
+| Post-flare / chronic noninvasive ventilation (NIV) | After respiratory failure: PaCO₂ still above 53 mm Hg at 2 to 4 weeks. In stable disease: daytime PaCO₂ at least 50 mm Hg. | Adding home NIV to oxygen prolonged time to readmission or death. A reduction in mortality alone was not established. In stable disease NIV may ease dyspnea. |
 
 **How to read COPD oxygen and NIV criteria (Table 81-11)**
 
@@ -330,10 +330,10 @@ Consider chronic nocturnal noninvasive ventilation (NIV) after prior assisted ve
 First look for low oxygen. A resting PaO₂ of 55 mm Hg or less, or an SpO₂ of 88% or less, calls for long-term oxygen for at least 16 hours a day. With cor pulmonale, pulmonary hypertension or a hematocrit above 55%, the limits are 59 mm Hg and 89%. A fall to 55 mm Hg or 88% on exertion counts too, if oxygen improves it. In sleep, the same values count when they last more than 5 minutes.
 Is this an acute exacerbation with a PaCO₂ above 45 to 50 mm Hg and acidosis, and no contraindication to NIV?
 yes: Start bilevel ventilation (BPAP) by mask promptly. It makes intubation less likely.
-no: Consider NIV at home. Add it when the PaCO₂ is still above 53 mm Hg within 4 weeks of an exacerbation; it delays readmission and lowers the risk of death. In stable disease consider it at night for a daytime PaCO₂ of 50 mm Hg or more. Consider it also for hypoventilation of over 5 minutes in sleep on 2 L/min of oxygen or more.
+no: Consider NIV at home. After a flare with respiratory failure, consider adding NIV to home oxygen if PaCO₂ remains above 53 mm Hg at 2 to 4 weeks. This prolonged time to readmission or death without proving a survival benefit. In stable disease consider it at night for a daytime PaCO₂ of 50 mm Hg or more. Consider it also for hypoventilation of over 5 minutes in sleep on 2 L/min of oxygen or more.
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a> · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval)</p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a> · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval) · <a href="https://jamanetwork.com/journals/jama/fullarticle/2627985">HOT-HMV, Murphy et al., JAMA 2017</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-6a3a4989b7a53b19593f44a7,mcq-26e8f15baa3a145e21c8d533">Asked 3x · 2024, 2023</a></p>
 
 ## Pulmonary rehabilitation, lung volume reduction, and transplantation
@@ -401,7 +401,9 @@ Site of care matches flare severity and home support. Escalate a short-acting β
 
 Use nebulizers in severe dyspnea or cognitive impairment. Hold long-acting bronchodilators briefly if arrhythmia threatens. For moderate-to-severe flares, give **oral prednisone 40 mg/day for 5 days**. This short course works as well as a 7- to 14-day taper. It also gave a shorter hospital stay. Delirium is more likely with more than 60 mg of prednisone a day.
 
-**Severity and antibiotic selection in acute COPD exacerbations**
+> Current practice (not the book): Exam: give antibiotics for a moderate or severe flare. Now: give them for increased sputum purulence with more dyspnea, more sputum or fever. A positive sputum culture during a previous flare or a need for mechanical ventilation, invasive or noninvasive, also warrants antibiotics. <span class="study-source-link">— GOLD, 2027</span>
+
+**Exam approach to antibiotics in acute COPD exacerbations**
 
 | Severity | Clinical criteria | Empiric antibiotics (3–7 d, or 10–14 d in bronchiectasis) |
 |---|---|---|
@@ -431,15 +433,17 @@ Reserve intubation for severe failure aligned with care goals. Before discharge,
 
 There is no clear evidence that people with COPD catch SARS-CoV-2 more easily. However, infection increases hospitalization, ICU admission, respiratory failure, and possibly death. Continue baseline inhalers, monitor oxygenation, treat COVID-19 per guidance, and give messenger RNA (mRNA) vaccines.
 
-**Acute COPD exacerbation triage and therapy flow**
+**Acute COPD exacerbation pathway for the exam**
 
 ```flow
 Acute worsening of dyspnea, sputum volume, or purulence: exclude pneumonia, PE, and heart failure (p. 1260)
 Escalate SABA (with or without ipratropium); consider nebulizer for severe dyspnea or cognitive impairment (p. 1260)
-Moderate-to-severe flare (≥2 cardinal symptoms)? (p. 1260)
+Exam: moderate or severe flare with at least two cardinal symptoms?
 yes: Add prednisone 40 mg/day for 5 days (avoid >60 mg/day) and antibiotics for 3–7 days (p. 1261)
 no: Continue maintenance inhalers and short-acting bronchodilators without antibiotics (p. 1260)
-Titrate O2 to SaO2 >88%; use NPPV for impending respiratory failure unless contraindicated (p. 1261)
+Now: use antibiotics for more purulent sputum with more dyspnea, more sputum or fever. Also treat if a previous flare had a positive sputum culture or mechanical ventilation is needed.
+Exam: keep oxygen saturation above 88%. Now: aim for 88% to 92%.
+Use NPPV for impending respiratory failure unless contraindicated.
 Before discharge: refer to pulmonary rehabilitation, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
 ```
 

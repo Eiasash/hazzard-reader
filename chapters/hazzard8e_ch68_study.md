@@ -357,16 +357,16 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 
 ![Table 68-8 (part 2): Nonopioid coanalgesic benzodiazepines, muscle relaxants, and topical agents (p. 1064)](hazzard8e_ch68_table68-8_p1064.webp)
 
-**Adjuvant analgesic starting doses, toxicities, and monitoring**
+**Adjuvant analgesic doses, toxicities, and monitoring**
 
-| Adjuvant drug | Starting dose | Signature toxicity and monitoring |
+| Adjuvant drug | Dosing | Signature toxicity and monitoring |
 |---|---|---|
 | Duloxetine | 20–60 mg once daily. Start 30 mg once daily for one week (Cymbalta FDA label). | Raises blood pressure. Avoid if CrCl <30 mL/min (AGS Beers Criteria) |
 | Venlafaxine | 37.5–75 mg once daily | Taper over 4 weeks, avoid after falls |
 | Amitriptyline or nortriptyline | 10–50 mg at bedtime | Anticholinergic delirium, avoid in older adults |
-| Gabapentin | 100 mg bedtime up to 900 mg TID. | Contraindicated in renal impairment [[p. 1063](?chapter=68#p1063)]. Reduce dose if CrCl <60 mL/min (AGS Beers Criteria), avoid opioids |
-| Pregabalin | 25 mg bedtime up to 75 mg TID. | Contraindicated in renal impairment [[p. 1063](?chapter=68#p1063)]. Reduce dose if CrCl <60 mL/min (AGS Beers Criteria), dizziness and falls |
-| Carbamazepine | 200–400 mg twice daily (max 1,200 mg/day) | Check sodium, levels, CBC, liver/renal tests, HLA |
+| Gabapentin | 100 mg bedtime up to 900 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>. Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria). Avoid combining with opioids except when replacing or reducing an opioid. |
+| Pregabalin | 25 mg bedtime up to 75 mg TID. | Exam: Hazzard lists renal impairment as a contraindication<span class="study-source-link"> [p. 1063](?chapter=68#p1063)</span>. Now: reduce the dose if CrCl <60 mL/min (AGS Beers Criteria). Watch for dizziness and falls. |
+| Carbamazepine | Hazzard lists 200–400 mg twice daily, up to 1,200 mg daily. For trigeminal neuralgia, start tablets at 100 mg twice daily<span class="study-source-link"> (Tegretol label)</span>. | Check sodium, levels, CBC, liver/renal tests, HLA |
 | Oxcarbazepine | 150–300 mg twice daily (max 2,400 mg/day) | Check sodium, levels, CBC, liver/renal tests |
 | Clonazepam or diazepam | 0.5 mg bedtime or 2–2.5 mg twice daily | Falls and dependence, never mix with opioids |
 | Baclofen or tizanidine | Baclofen 5–10 mg up to TID (taper gradually). Tizanidine 2–4 mg up to QID. | Avoid baclofen if eGFR <60 mL/min (AGS Beers Criteria) |
