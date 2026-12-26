@@ -216175,7 +216175,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**His Alternate Step Test is slow enough to predict an increased risk of falling.**\n\n**A. ערך צפיפות עצם T-SCORE של -2.7.** His T-score of −2.7 falls below the osteoporosis threshold of −2.5. It indicates fracture risk without measuring balance.\n**B. ירידה של 10 mmHg בלחץ הדם הסיסטולי במעבר בין שכיבה לעמידה.** The systolic pressure must fall by at least 20 mm Hg to meet the systolic criterion. A drop of 10 mm Hg is the diastolic criterion.\n**C. זמן ביצוע Alternate Step Test מתוזמן ב-17 שניות להשלמת 8 צעדים.** Place the feet alternately on an 18 cm step as fast as possible. More than 10 seconds for eight steps indicates impaired performance.\n**D. זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** He completes the Timed Up and Go in 10 seconds. He therefore finishes within the 14 seconds used in the osteoporosis fall screen.\n\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard's falls chapter recommends no Timed Up and Go cut-point for community-dwelling older adults. Its geriatric assessment chapter instead uses more than 12 seconds for further evaluation.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, pp. 759, 771, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121.",
+    "explanation": "**His Alternate Step Test is slow enough to predict an increased risk of falling.**\n\n**A. ערך צפיפות עצם T-SCORE של -2.7.** His T-score of −2.7 falls below the osteoporosis threshold of −2.5. It indicates fracture risk without measuring balance.\n**B. ירידה של 10 mmHg בלחץ הדם הסיסטולי במעבר בין שכיבה לעמידה.** The systolic pressure must fall by at least 20 mm Hg to meet the systolic criterion. A drop of 10 mm Hg is the diastolic criterion.\n**C. זמן ביצוע Alternate Step Test מתוזמן ב-17 שניות להשלמת 8 צעדים.** Place the feet alternately on an 18 cm step as fast as possible. More than 10 seconds for eight steps indicates impaired performance.\n**D. זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** His Timed Up and Go takes 10 seconds, within the screening limit. More than 12 seconds calls for further evaluation.\n\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard uses this limit to prompt assessment. The falls chapter instead reports that no single cutoff reliably predicts falls in community-dwelling older adults.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121.",
     "ref": "Hazzard 8e · p. 637 · Table 43-2",
     "images": [],
     "topic": 4,
@@ -216214,7 +216214,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** He completes the Timed Up and Go in 10 seconds. He therefore finishes within the 14 seconds used in the osteoporosis fall screen."
+          "body": ". זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** His Timed Up and Go takes 10 seconds, within the screening limit. More than 12 seconds calls for further evaluation."
         }
       ]
     ],
@@ -216243,7 +216243,7 @@
         ]
       },
       {
-        "text": "\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard's falls chapter recommends no Timed Up and Go cut-point for community-dwelling older adults. Its geriatric assessment chapter instead uses more than 12 seconds for further evaluation.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, pp. 759, 771, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121."
+        "text": "\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard uses this limit to prompt assessment. The falls chapter instead reports that no single cutoff reliably predicts falls in community-dwelling older adults.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121."
       }
     ]
   },
