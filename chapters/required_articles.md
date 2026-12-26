@@ -573,7 +573,7 @@ Set goals for glycated hemoglobin (HbA1c), fasting glucose in mg/dL and blood pr
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1b9947447ef263b529e44bd0"><span>2020 Q62</span> Which targets earned credit?</a></p>
 
-Note that the 2020 exam paired A1C below 7.5% with fasting glucose up to 150 mg/dL and blood pressure 140/80 mmHg.
+The exam paired A1C below 7.5% with fasting glucose up to 150 mg/dL and blood pressure 140/80 mmHg.
 
 **Exam trap:** In the healthy row of the cited table, 90–150 mg/dL was the bedtime range. Fasting glucose was 90–130 mg/dL and blood pressure below 140/90 mm Hg.
 
