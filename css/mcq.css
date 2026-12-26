@@ -290,6 +290,7 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
   display:grid;place-items:center;inline-size:25px;block-size:25px;border-radius:50%;
   background:var(--status-bg,var(--stripe));color:var(--status,var(--muted));font:700 12px/1 var(--ui)
 }
+#mcqViewport .mcq-explanation .mcq-option-tag{color:var(--status);font-size:.88em;font-weight:600;line-height:1.35}
 #mcqViewport .mcq-option-explanation.correct{--status-bg:var(--right-bg);--status:var(--right)}
 #mcqViewport .mcq-option-explanation.picked{--status-bg:var(--wrong-bg);--status:var(--wrong)}
 #mcqViewport .mcq-explanation .answer-source-original{display:none!important}

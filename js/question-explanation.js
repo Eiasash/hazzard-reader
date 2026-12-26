@@ -1063,6 +1063,13 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       if(icon){icon.textContent=letter||'';option.prepend(icon);}
       const reason=option.querySelector('.mcq-option-reason');
       if(reason)reason.dir=lang.dir;
+      // A word beside the colour. A question credited on every choice has none to single out.
+      if(reason&&accepted.length<blocks.length&&(right||index===picked)){
+        const tag=document.createElement('div');
+        tag.className='mcq-option-tag';tag.dataset.readerMetadata='answer-heading';
+        tag.textContent=right?(he?'התשובה הנכונה':'Right answer'):(he?'הבחירה שלך':'Your choice');
+        reason.prepend(tag);
+      }
       const lead=option.querySelector('.mcq-option-lead');
       if(lead){
         lead.parentElement.dir=lang.dir;
@@ -1082,17 +1089,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       breakdown.dataset.readerMetadata='answer-heading';
       breakdown.textContent=he?'ניתוח התשובות':'Answer breakdown';
       blocks[0].before(breakdown);
-    }
-    // Move only complete, separate choice blocks. The question's displayed
-    // letters and the source indexes used by saved marks stay on their nodes.
-    if(picked!==null&&!accepted.includes(picked)&&blocks.length){
-      const byIndex=new Map(blocks.map(block=>[Number(block.dataset.optionIndex),block]));
-      if(byIndex.has(picked)){
-        const first=document.createTextNode('');
-        blocks[0].before(first);
-        for(const i of [picked,...order.filter(i=>accepted.includes(i)&&byIndex.has(i))])first.before(byIndex.get(i));
-        first.remove();
-      }
     }
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
