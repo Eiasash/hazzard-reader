@@ -494886,7 +494886,7 @@
       "firstSix": "בדיקה תפקוד על ידי מעריך מוסמך",
       "sha256": "ca752a474f6e94121a36397ea672704dc26f2f34843ff2624291ca7353ca4196"
     },
-    "study/laws/sentence/3af97abf13e3a3189ac2@3af97abf13e3a3189ac226d987275e5f4ba5007ec01f4956a415189af00f6bc1": {
+    "study/laws/sentence/1ca2cb226f58b546ab24@1ca2cb226f58b546ab24cde3ceec5e1a38f5c19d97e4f2f523761486f136bef3": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 8",
       "firstSix": "חוסר אונים פחד סימנים לאי נוחות",
@@ -503198,7 +503198,7 @@
     },
     "question/mcq-1ff278efd95ccc0352e8fb76": {
       "issue": "law-2612/slaw3/mcq-1ff278efd95ccc0352e8fb76",
-      "change": "579a588b45f51c1a64166aa6015324f2d1b316c0f4e019fbfa4033ca8afd95c9"
+      "change": "003c7b2c48d19a098ca9e754e2294ead5fae27aa80354874aebc4a01d3ec2afa"
     },
     "question/mcq-200f8271168f1ad2caf96ecd": {
       "issue": "parked-unchecked-16.12.2026",
@@ -504530,7 +504530,7 @@
     },
     "question/mcq-2c223c2f36036e7414b416d7": {
       "issue": "law-2612/slaw3/mcq-2c223c2f36036e7414b416d7",
-      "change": "c1140c458fc84b5c5a81fa865fdc8100ce38814a1d4a85161563bebb10a357b0"
+      "change": "d27724317a10a1e326ee996800af0ebbd6e89ae83cfa271e451e154666579ece"
     },
     "question/mcq-2c22c80a233016c4f24d036a": {
       "issue": "approved-surplus-mcq-2c22c80a233016c4f24d036a",
@@ -511938,7 +511938,7 @@
     },
     "question/mcq-6f77bd6676cba9c546ea44c7": {
       "issue": "law-2612/slaw3/mcq-6f77bd6676cba9c546ea44c7",
-      "change": "50f6172c620a5ce467bb07456526f830b11d5f06640cf05d0d8c5c2bb5a6a261"
+      "change": "a3d6fd9fadea237e980a5e7437f7d4a3743122ad255121a1174e9e50d28f19b0"
     },
     "question/mcq-6f8298b7188075aee7c42d7b": {
       "change": "191773da5331683e899079904feadb8fa22391c5ad8e3573e2e54d59eb571cf7",
@@ -516354,7 +516354,7 @@
     },
     "question/mcq-984f0179b0c73b772c9fc507": {
       "issue": "law-2612/slaw3/mcq-984f0179b0c73b772c9fc507",
-      "change": "cb683348ac50ff8e5079b7e0a8acde5c181bd323abf5e4ca7e0cc982cd57b39e"
+      "change": "8497fa61a313a680cb77f268b2e86bae4c770c763bfce69da56fb324bef65601"
     },
     "question/mcq-9853121ad146bcdb877b2b19": {
       "change": "94878b49d88953a94a861885cf4c26a0ea1aa59fca1c3f574f4309555edab572",
@@ -517510,7 +517510,7 @@
     },
     "question/mcq-a3f6b4f5ff5afb2040a43458": {
       "issue": "law-2612/slaw3/mcq-a3f6b4f5ff5afb2040a43458",
-      "change": "710073ba7d9fcdee10579fe842c290a2fea014f747603b9f55369f29a971b4ee"
+      "change": "fbbd943c2dbf1332036a8dd9f4e00b445263e63e00e3f2d8abc347ba95de4272"
     },
     "question/mcq-a3fc0f589913a9a6bc022cc6": {
       "issue": "law-2612/slaw3/mcq-a3fc0f589913a9a6bc022cc6",
@@ -519682,7 +519682,7 @@
     },
     "question/mcq-b86f079ee3d8171ba49a9a0f": {
       "issue": "law-2612/slaw3/mcq-b86f079ee3d8171ba49a9a0f",
-      "change": "b569de6781767a134c23b5ae9639c30f51af14954e681d79e34fd5990d568a9f"
+      "change": "ced28a34a255b84274e0c6e36962e9cbf3cbd2a8889e46313ecb59e064f69e54"
     },
     "question/mcq-b873bb5b1df46aca06bbca1b": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-b873bb5b1df46aca06bbca1b",
@@ -522126,7 +522126,7 @@
     },
     "question/mcq-d06e285df0048bcdb6e98522": {
       "issue": "law-2612/slaw3/mcq-d06e285df0048bcdb6e98522",
-      "change": "69f85d5bd875a2ca46e83126593802da5219a8f8364a11ef7b9f0e7840e97ab6"
+      "change": "d3419bcbd9669f9162dbeebba1219775455c6cb676bb6e6c0be9a562fec037d4"
     },
     "question/mcq-d06f97294cbb4a8d9c842656": {
       "change": "8ab32245727dc4a170b451092c50de741fe3f83b208a255375e8438a4fbbdb5d",
@@ -522566,7 +522566,7 @@
     },
     "question/mcq-d4fd47aa770b9e610bf17b41": {
       "issue": "law-2612/slaw3/mcq-d4fd47aa770b9e610bf17b41",
-      "change": "3244b4f98d31af3efdadfba5df12f11cbdf95495c27d109187f9249cfa072e77"
+      "change": "4f17393261ef2e4258c93fd626fccd7ff03c0e3b297df7839ee63048260fd6cc"
     },
     "question/mcq-d4ffcaf62406056cf53956ea": {
       "change": "75b4751563f34edbab5492ee7b300c9d8acac7d6e56c8fd8e2950d0d3e7f2880",
@@ -523574,7 +523574,7 @@
     },
     "question/mcq-de625b9e324bfea06a586c39": {
       "issue": "law-2612/slaw3/mcq-de625b9e324bfea06a586c39",
-      "change": "2871248bf2450d5899b1729ed38ad4a3429f0c5e7290bb1bcfcd099af57b4221"
+      "change": "47b6acb61d8869616699b9c51146be9bcc2a61e75c0cd7f7a855bcb07cf11d8a"
     },
     "question/mcq-de87d685678f645658f5ba36": {
       "change": "d4ba2a9311153e1ac7798195e1f39325820ee7907408b216e53fcc6cd1057657",
@@ -524002,7 +524002,7 @@
     },
     "question/mcq-e287134451d352d667a7ec85": {
       "issue": "law-2612/slaw3/mcq-e287134451d352d667a7ec85",
-      "change": "2beacc9bf5dbebb23562a31d1fba652795b8d2215510d9c3808c50a2d5310039"
+      "change": "326ea674230e5cbec1914b728f6fa7b959ef958e44b20fa35272ca64dafe2290"
     },
     "question/mcq-e2894e41e944457a17c7db83": {
       "issue": "review-B7-mcq-e2894e41e944457a17c7db83",
@@ -527046,7 +527046,7 @@
     },
     "question/mcq-fe925c2381f6948c27cbe169": {
       "issue": "law-2612/slaw3/mcq-fe925c2381f6948c27cbe169",
-      "change": "e6487760be151a8772afd7a14dd6f05a38264cbfad1ce423b6a7a7ad9bae090a"
+      "change": "3731710f1b5729375161b17cbb2fdcc87bd5b0cce60f8605a76817da7a5475b5"
     },
     "question/mcq-fea4794b24a24e9a14a8025d": {
       "issue": "weakfix-batch07-classes-mcq-fea4794b24a24e9a14a8025d",
@@ -533966,7 +533966,7 @@
     },
     "study/laws": {
       "issue": "law-2612/slaw3/laws",
-      "change": "919e9f634b1a3f032ee652a8ce266a654b1387be0a6e1407ab0b1f057df4d46f"
+      "change": "55974dfb4dd21c3f47bb6f310c8f5161e53fc4c1a3d170ae315b70ea60969dba"
     },
     "question/mcq-e684643f357998a41ecbf2b4": {
       "issue": "law-2612/slaw3/mcq-e684643f357998a41ecbf2b4",
