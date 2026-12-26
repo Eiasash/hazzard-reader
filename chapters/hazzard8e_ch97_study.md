@@ -181,11 +181,11 @@ Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for examp
 
 ### Chronic corticosteroid users and tapering
 
-Patients taking chronic corticosteroids likely have iatrogenic secondary hypoadrenalism. They follow identical alert-bracelet and sick-day rules. Under Hazzard, patients taking **10 mg or less** of prednisone daily need sick-day increases, including 5 mg daily; raise the total to 10 mg daily for 2 to 5 days<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
+Patients taking chronic corticosteroids likely have iatrogenic secondary hypoadrenalism. They follow identical alert-bracelet and sick-day rules. For minor illness in a stable patient taking prednisone below 10 mg daily, including 5 mg daily, increase to 10 mg daily for 2 to 5 days until well or for the duration of antibiotics<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 
-Patients taking higher maintenance doses (above 10 mg prednisone or 1 mg dexamethasone) do not need increases. Taper chronic therapy exceeding 1 month over days to months for HPA recovery and crisis prevention. Provide separate osteoporosis prevention alongside tapering. A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
+Taper chronic therapy exceeding 1 month over days to months for HPA recovery and crisis prevention. Provide separate osteoporosis prevention alongside tapering. A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 
-> Current practice (not the book): Exam: above 10 mg prednisone a day, no sick-day increase. Now: true only in minor illness; an infection that needs admission, or surgery, needs stress-dose hydrocortisone unless already on 50 mg or more. <span class="study-source-link">— ESE/Endocrine Society, 2024</span>
+> Current practice (not the book): Exam: Hazzard gives no routine sick-day increase above prednisone 10 mg daily or dexamethasone 1 mg daily. Now: for minor illness, stable patients usually need no increase if already taking at least prednisone 10 mg daily or dexamethasone 1 mg daily. In patients at risk, major surgery needs stress-dose hydrocortisone, including surgery under regional anesthesia. An infection requiring admission or inability to absorb tablets calls for parenteral coverage. For major stress, patients already receiving prednisone 50 mg daily or hydrocortisone 200 mg daily generally need no further increase if the dose is reliably delivered. <span class="study-source-link">— ESE/Endocrine Society, 2024</span>
 
 **Adrenal insufficiency replacement and sick-day flow**
 
@@ -425,7 +425,7 @@ When levels are below 20 ng/mL and the patient has, or is at risk for, osteoporo
 
 ### Replacement and safety limits
 
-**Vitamin D deficiency stages and replacement thresholds**
+<span id="vitamin-d-treatment"></span>**Vitamin D deficiency stages and replacement thresholds**
 
 | Clinical status | 25-hydroxyvitamin D | Hazzard treatment regimen |
 |---|---|---|
@@ -519,7 +519,7 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Sick days on long-term steroids | Prednisone up to 10 mg a day, or dexamethasone 1 mg: raise the dose. Above that, no increase.<br>Now: true only in minor illness. Admission or surgery needs stress doses. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a></span> · <span class="exam-chip">2026</span> |
+| Sick days on long-term steroids | **Exam:** no routine increase above prednisone 10 mg daily or dexamethasone 1 mg daily.<br>**Minor illness:** if the patient takes less than 10 mg of prednisone daily, raise the daily total to 10 mg.<br>**Major stress:** admission for infection or surgery under general or regional anesthesia calls for parenteral cover. At prednisone 50 mg daily or hydrocortisone 200 mg daily or more, a further increase is usually unnecessary. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a></span> · <span class="exam-chip">2026</span> |
 | Adrenal crisis in a steroid user | Unexplained shock: hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a>, Harrison 22e, p. 3069</span> · <span class="exam-chip">2022</span> |
 | Corticotropin (ACTH) stimulation test | A peak below 500 nmol/L (18.1 µg/dL) at 30 or 60 minutes indicates adrenal insufficiency. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Fever on hydrocortisone replacement | Fever: triple the daily dose (60 mg) for 3 days.<br>Vomiting or no oral intake: 100 mg intramuscularly. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a>, <a href="?chapter=97#p1532">p. 1532</a></span> · <span class="exam-chip">2023</span> |

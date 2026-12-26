@@ -246,7 +246,7 @@ Exercise trials have not directly tested fracture endpoints. Still, tailored phy
 
 All older adults need sufficient calcium and vitamin D to enhance drug response. Yet **calcium and vitamin D alone are not recommended** when drug therapy is indicated.
 
-Hazzard recommends 1,200 to 1,500 mg/day of elemental calcium for postmenopausal women and men over 65. Pair this with at least 800 international units (IU)/day of vitamin D. Achieving 25(OH)D ≥75 nmol/L (30 ng/mL) may require 2,000 IU/day or more of cholecalciferol.
+Hazzard recommends 1,200 to 1,500 mg/day of elemental calcium for postmenopausal women and men over 65. Pair this with at least 800 international units (IU)/day of vitamin D. Achieving 25(OH)D ≥75 nmol/L (30 ng/mL) may require 2,000 IU/day or more of cholecalciferol. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>.
 
 Count calcium from food first and add a supplement only for what is missing; for men aged 50 to 70 a total of 1,000 mg/day is the target<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. Healthy people aged 75 or older can take daily vitamin D without a blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>.
 

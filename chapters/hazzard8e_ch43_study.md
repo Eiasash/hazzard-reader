@@ -133,7 +133,7 @@ Ask community-dwelling adults about falls in the **past 12 months**. Also check 
 
 > Current practice (not the book): Exam: full assessment for those whose past-year falls, balance and mobility show risk. Now: full assessment after 2 or more falls, an injury, frailty, an hour on the floor or fainting; one mild fall with poor balance needs exercise. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
-Guidelines recommend the **Timed Up and Go (TUG)** test. Time the patient rising, walking 3 m, turning, returning and sitting down. Also note how well they walk.
+Guidelines recommend the **Timed Up and Go (TUG)** test. Time the patient rising, walking 3 m, turning, returning and sitting down. Also note how well they walk. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
 In a systematic review of 25 studies its power to predict falls in the community was limited, and no cut-point could be recommended.
 
@@ -156,7 +156,7 @@ Simple tests measure stepping, chair rises, gait, and standing balance. The tabl
 **How to read mobility and fall-risk screening tests (Table 43-2)**
 
 - **Timed balance/strength cutoffs:** **Alternate Step >10 s** (17 s clearly flags impairment), **Sit to Stand >12 s**, and **SPPB** scores 0–4 per task (total 0–12).
-- **Falls assessment:** record the time and watch the gait. Over 12 seconds prompts further assessment. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
+- **Falls assessment:** record the time and watch the gait. Over 12 seconds prompts further assessment.
 - **Exam trap:** mobility screens are distinct from disability scales (Barthel, Functional Independence Measure), frailty scores (Fried), and osteoporosis T-scores (fracture fragility, not fall risk).
 
 An Alternate Step Test of **17 seconds** signals balance impairment and future fall risk. By contrast, a low bone-density T-score (−2.7) reflects fracture fragility rather than fall risk. Moreover, the validation study behind these cutoffs showed only poor-to-fair accuracy and omitted the SPPB. With a cut-off of 10 seconds for the Alternate Step Test, sensitivity for multiple falls was 0.69 and specificity 0.56<span class="study-source-link"> (Tiedemann, 2008)</span>. With a cut-off of 12 seconds for the Sit to Stand Test, they were 0.66 and 0.55.

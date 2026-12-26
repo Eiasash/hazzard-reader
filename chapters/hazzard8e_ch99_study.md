@@ -288,6 +288,8 @@ Older adults combine metabolic risks with ventricular thickening, diastolic stif
 
 **Statin benefit appears within 1 to 2 years** (especially with prior CVD), so statins may suit nearly all older adults except those with end-stage illness. Obtain annual lipid panels, though benefit at age ≥75 without atherosclerotic cardiovascular disease (ASCVD) remains under study. Add ezetimibe or a proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitor when low-density lipoprotein cholesterol (LDL-C) misses goal.
 
+> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: about 2.5 years in primary prevention. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
+
 **Check for orthostatic hypotension** when aiming for a lower BP. Diastolic BP below 70 mm Hg may raise mortality.
 
 **ACCORD-BP:** targeting systolic BP below 120 rather than 140 mm Hg reduced strokes without reducing the primary composite of major cardiovascular events.
@@ -303,9 +305,8 @@ Older adults combine metabolic risks with ventricular thickening, diastolic stif
 
 For severe hypertriglyceridemia with gallstones, favor concentrated omega-3 fatty acids over a fibrate. Fibrates increase gallstone risk<span class="study-source-link"> (Harrison 22e, p. 3250)</span>.
 
-> Current practice (not the book): Exam: below 140/90 mm Hg for most, with a lower goal after stroke or with progressive CKD if tolerated. Now: the ADA aims below 130/80 mm Hg if safe and allows below 140/90 in poor health. At high cardiovascular or kidney risk, the ADA encourages systolic BP below 120 mm Hg. In Israel: from age 80, aim for systolic BP around 140 mm Hg, taking frailty and other illnesses into account. In general, avoid lowering BP below 120/70 mm Hg. <span class="study-source-link">— ADA, 2027, and Israeli Medical Association, 2026</span>
+> Current practice (not the book): Exam: <span id="diabetes-bp"></span>below 140/90 mm Hg for most, with a lower goal after stroke or with progressive CKD if tolerated. Now: the ADA aims below 130/80 mm Hg if safe and allows below 140/90 in poor health. At high cardiovascular or kidney risk, the ADA encourages systolic BP below 120 mm Hg. <br>**In Israel:** from age 80, aim for systolic BP around 140 mm Hg, taking frailty and other illnesses into account. In general, avoid lowering BP below 120/70 mm Hg. <span class="study-source-link">— ADA, 2027, and Israeli Medical Association, 2026</span>
 
-> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: about 2.5 years in primary prevention. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
 
 ### Microvascular complications
 

@@ -195,7 +195,13 @@ Intensive lowering suits adults aged 60 or older with **life expectancy exceedin
 
 Treatment goals must be individualized using drugs unlikely to cause adverse effects or impair quality of life. Hazzard cites the 2017 ACC/AHA goal **below 130 mm Hg** for community-living adults aged 65 or older. This applies when SBP is ≥130 mm Hg, especially at high cardiovascular or cognitive risk.
 
-For some patients, a goal of 120 mm Hg may be considered, while patients with **high comorbidity and limited life expectancy** require shared clinical judgment.
+<span id="bp-comparison"></span>**Which blood pressure goal applies?**
+
+- **Hypertension in the community:** the exam chapter aims for systolic BP below 130 mm Hg. With extensive comorbidity and limited life expectancy, agree on an individual goal.
+- **SPRINT:** the intensive arm targeted systolic BP below 120 mm Hg in selected high-risk patients.
+- **Heart failure with preserved ejection fraction:** Hazzard suggests below 130/90 mm Hg for most older adults living in the community. Adjust for frailty, falls and orthostatic symptoms.
+- **Chronic kidney disease:** the exam chapter gives systolic BP 120 to 130 mm Hg and diastolic BP below 90 mm Hg. With diabetes and CKD, it gives below 130/80 mm Hg. KDIGO uses systolic BP below 120 mm Hg if tolerated, measured with a standardized office technique.
+- **Diabetes:** the exam goal for most older adults is below 140/90 mm Hg. The ADA generally aims below 130/80 mm Hg if safe and allows below 140/90 mm Hg in poor health. <a href="?chapter=99s&amp;focus=full#diabetes-bp">Diabetes targets and exceptions</a>.
 
 > Current practice (not the book): Exam: systolic goal below 130 mm Hg from age 65, by judgment with heavy comorbidity. Now: from age 80, around 140 first, then 130–139 if tolerated; below 130 only if fit and independent. <span class="study-source-link">— Israeli position paper, 2026; ESC, 2024 (below 140 from age 85)</span>
 
@@ -386,8 +392,8 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | Blood pressure goal in older adults | Systolic below 130 mmHg is the general goal. Individualize it for frailty or many comorbidities. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
 | Blood pressure categories | Normal: below 120 and below 80 mmHg. Elevated: 120 to 129 and below 80.<br>Stage 1: 130 to 139 or 80 to 89. Stage 2: 140 or more, or 90 or more. | <span class="study-source-link"><a href="?chapter=79#p1221">p. 1221</a></span> · <span class="exam-chip">2023</span> |
 | Israel: target at 65 to 79 | Start at 140/90 in the clinic or 135/85 at home.<br>Aim below 130/80 if tolerated, but not below 120/60. | <span class="study-source-link">Israeli position paper, 2026, pp. 3-5</span> |
-| Israel: from age 80 | Start at a systolic pressure of 160.<br>Aim first for 140 to 150. Then 130 to 139 may follow if tolerated. | <span class="study-source-link">Israeli position paper, 2026, pp. 3-5</span> |
-| Treating at 80 and older | Goal 150/80 mmHg. Death from stroke fell 39%, death from any cause 21% and heart failure 64%. | <span class="study-source-link">Beckett et al., NEJM, 2008</span> |
+| Israel: from age 80 | Start at a systolic BP of 160 mm Hg.<br>This applies without CKD, heart disease or prior stroke.<br>Aim first for 140 to 150. Then 130 to 139 may follow if tolerated. | <span class="study-source-link">Israeli position paper, 2026, pp. 3-5</span> |
+| HYVET trial | Participants were 80 or older.<br>Trial goal 150/80 mm Hg. Death from stroke fell 39%, death from any cause 21% and heart failure 64%. | <span class="study-source-link">Beckett et al., NEJM, 2008</span> |
 | Confirming the diagnosis | At least 9 office readings over 3 visits, or out-of-office monitoring. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> |
 | Effect of each lifestyle change | Weight, exercise, salt or alcohol: each lowers systolic pressure by about 5 mmHg. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
 | What treatment prevents | Active treatment lowers deaths by 12% to 25%, strokes by 35% and myocardial infarctions by 25%.<br>Over 90% have essential hypertension, and most of it is systolic. | <span class="study-source-link"><a href="?chapter=79#p1219">p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023, 2020</span> |

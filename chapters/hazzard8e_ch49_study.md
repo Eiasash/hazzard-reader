@@ -341,7 +341,7 @@ Start under an exercise expert or physical therapist to prevent injury before un
 
 ### Nutrition
 
-Nutritional evidence carries only conditional or weak support. Protein targets rose from 0.8 to **1.0 to 1.2 g/kg/day in healthy older adults**.
+Nutritional evidence carries only conditional or weak support. Protein targets rose from 0.8 to **1.0 to 1.2 g/kg/day in healthy older adults**. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>.
 
 That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/kg/day. Uncomplicated sarcopenia does not justify the 1.4 to 1.8 g/kg/day severe-stress or sepsis band (Ch. 30).
 
@@ -414,7 +414,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Grip and gait cutoffs (EWGSOP2) | The revised European definition (EWGSOP2): grip below 27 kg in men and 16 kg in women.<br>Gait speed of 0.8 m/s or less. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> · <span class="exam-chip">2023, 2021</span> |
 | Test for strength, mass and performance | Strength: handgrip.<br>Mass: X-ray absorptiometry (DXA) or bioelectrical impedance (BIA).<br>Performance: gait speed or the Short Physical Performance Battery (SPPB). | <span class="study-source-link">p. 734, p. 735</span> · <span class="exam-chip">2024, 2023</span> |
 | Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
-| Daily protein target | Healthy older adult: 1 to 1.2 g per kg a day, up from 0.8 g. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
+| Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
 | Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
 | SARC-F questionnaire | Strength, assistance in walking, rising from a chair, climbing stairs and falls.<br>A score of 4 or more is positive. Specificity is about 95%. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
 | Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |

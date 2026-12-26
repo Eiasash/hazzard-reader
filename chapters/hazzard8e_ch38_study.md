@@ -158,7 +158,7 @@ Fewer than **10% of men** need upfront surgery, and no treatment prolongs life o
 
 In one program, self-management through education, fluid timing, and voiding habits cut medication or surgery need by 30%–50% versus standard care. Only 17% of placebo patients progressed by 4 years in the Medical Therapy of Prostatic Symptoms (MTOPS) trial.
 
-A 556-man randomized trial compared watchful waiting with TURP over 3 years. Symptom scores fell **38% with watchful waiting versus 66% with TURP**. One-third crossed over to surgery, with no difference in sexual function or well-being. Absolute watchful-waiting failures remained low: retention 2.9%, PVR above 350 mL 5.8%, and worsening LUTS 4.3%.
+A 556-man randomized trial compared watchful waiting with TURP over 3 years. Symptom scores fell **38% with watchful waiting versus 66% with TURP**. One-third crossed over to surgery, with no difference in sexual function or well-being. **Trial outcomes during watchful waiting:** retention in 2.9%, PVR above 350 mL in 5.8% and worsening LUTS in 4.3%. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>.
 
 Advise avoiding nonprescription cold tablets containing α-agonists and antihistamines, which can trigger retention. Monitor men taking anticholinergics, opioids, or calcium channel blockers closely.
 
@@ -168,7 +168,7 @@ All α-blockers can cause significant hypotension, several interact via cytochro
 
 > Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
-Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. For urinary incontinence, abnormal PVR is >200 mL with referral at ≥200 mL<span class="study-source-link"> [Ch. 47]</span>. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
+Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. For incontinence, <a href="?chapter=47s&amp;focus=full#pvr-purpose">refer from a residual of 200 mL</a>. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
 
 - Recurrent urinary tract infections (UTIs)
 - Bladder stones or hematuria

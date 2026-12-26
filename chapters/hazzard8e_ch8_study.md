@@ -106,14 +106,14 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit.<br>More than 12 seconds prompts further evaluation.<br>At more than 15 seconds, Table 8-3 gives 88% sensitivity and 94% specificity. |
-| Gait speed | Time a 10-meter walk. Taking more than 13 seconds, slower than 0.8 meters a second, predicts recurrent falls (likelihood ratio [LR] 2.0, 95% confidence interval [CI] 1.5 to 2.7). |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit. | More than 12 seconds prompts further evaluation.<br>At more than 15 seconds, Table 8-3 gives 88% sensitivity and 94% specificity. |
+| Gait speed | Time a 10-meter walk. | Taking more than 13 seconds, slower than 0.8 meters a second, predicts recurrent falls (likelihood ratio [LR] 2.0, 95% confidence interval [CI] 1.5 to 2.7). |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
 
 **How to read gait and balance fall-risk tests**
 
-- **Timed Up and Go (TUG):** >12 seconds prompts further evaluation, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3). <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
+- **Timed Up and Go (TUG):** >12 seconds prompts further evaluation, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3).
 - **Gait speed:** taking >13 seconds over 10 meters (<0.8 m/s) doubles recurrent fall odds (LR 2.0).
 - **SPPB (0–12):** combines chair stands, balance stances, and gait speed from 0 (worst) to 12 (best).
 - **Functional reach:** inability to reach carries 8.1× adjusted odds of >2 falls in 6 months, ≤15 cm carries 4.0× odds, and 15 to <25 cm carries 2.0× odds.
@@ -126,7 +126,7 @@ Reach ≤15 cm | 4.0 | p. 121
 Unable to reach | 8.1 | p. 121
 ```
 
-To sort older adults by fall risk, measure gait speed first; the Timed Up and Go is the alternative<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+To sort older adults by fall risk, measure gait speed first; the Timed Up and Go is the alternative<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
 ### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
