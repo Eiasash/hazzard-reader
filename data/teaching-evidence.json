@@ -418531,143 +418531,17 @@
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
-    "study/89s/row/44508d3e5a206fcc189a@a2bfe04cdb89fb7130dcac1c24d7859a9250a0fd47d306bc05cf88a2c8a103d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1405",
-      "firstSix": "At present we believe that only",
-      "sha256": "ad0a2d80e1e3f3c2016b72c28d8dbf7c716e5f99ccfd02479252dd9b9e4003d6"
-    },
-    "study/89s/row/44508d3e5a206fcc189a@0c0dddf647b5e6d092f9cd38db119047463737a7a12a08b2f5cb6b4766e3f7c9": {
-      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "מי מממן בדיקת ממוגרפיה נכללת במסגרת",
-      "sha256": "1af8fc9bfc043d8ef24c676aae5d5250387de7980669b9347fc12da9977a1405"
-    },
-    "study/89s/row/44508d3e5a206fcc189a@138d261ab9783cdb568438900fbac40454e512e97e4ad8aff775007e724cebd0": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בן 75 חזר לביתו לאחר אשפוז",
-      "sha256": "9d964b02b75c5059e05484833efb9ca2115f842d1a0d1cf2fce4d4094a8920fe"
-    },
-    "study/1s/sentence/9a1ad21bc44f10b2c38b@9a1ad21bc44f10b2c38b2a562e07b685d0fb2f69248827b34249fcbb7ec7515b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 5",
-      "firstSix": "In mice CR extends lifespan if",
-      "sha256": "60c7da115847f6c57712f667a850a57e9e95e35f03541c7312d9b52483bd6064"
-    },
-    "study/70s/row/af993c7bec19333a87e8@d917280db2bb96532776a63a32b99d0cf7fe8e74716b9f0da2c4e00408095049": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1082",
-      "firstSix": "Would you be surprised if the",
-      "sha256": "9771cfc2d701e55604cfa92ce0a5d50b320ccb3bacda1c9b251d9219a51945c3"
-    },
-    "study/70s/row/af993c7bec19333a87e8@a88a91c8f325bf3b16751b054f7090c02425e28b12b95db802a8f0a3c267b23f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1082",
-      "firstSix": "Subsequent hospital days Difficult to control",
-      "sha256": "c7af13dcd8afd4d3e4a8ea4bbef8f8ec0b7545cd556c6cc4d37e55546ac18ea6"
-    },
-    "study/70s/row/af993c7bec19333a87e8@53480e74115416ea12a05f2dacfb14f34c587f32cbe1ec1a075961d80a3206fe": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "כאב המצריך טיפול באופיואידים ג",
-      "sha256": "d706eec1681bef8a84c5893e36b3bfd07e5860bc6cb0eee1e739b88d9eef20b7"
-    },
-    "study/56s/row/cd89b21541c1a0827e00@958c02aa428bb5dcefbf42fdef35742fa057454e3936b68a114a3ba89034fbdc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 900",
-      "firstSix": "The most critical clinical link between",
-      "sha256": "9e746a83c8e670ff1a4fc069a77e602efebee57b7188e6bc68ac69c30281048a"
-    },
-    "study/56s/row/cd89b21541c1a0827e00@a2870551819c9c5b8f1e771eea89a3a86a0855c6d9d9b68a635faa3e4b714301": {
-      "source": "Hazzard 8e",
-      "locator": "p. 846",
-      "firstSix": "TABLE 56-3 SEGMENTAL PROGEROID SYNDROMES WITH",
-      "sha256": "d9de42b68c3077f24b88283ec3e7e488d3372a3cefa70f139dae9ae3512e30a9"
-    },
-    "study/16s/sentence/e3ea29b163fd2adb44f0@e3ea29b163fd2adb44f07dc495112e628b0b50d6f6a238af36da1ec453cd3b55": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/16s/sentence/e3ea29b163fd2adb44f0~2@e3ea29b163fd2adb44f07dc495112e628b0b50d6f6a238af36da1ec453cd3b55": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "בחינת שלב א בגריאטריה2020 1",
-      "sha256": "ec05a93f715adfaa7ac6a98149c83fb4e106a6b65757f4853dd76bccc13da773"
-    },
-    "study/16s/sentence/a1e3bd919fd224564c41@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/16s/sentence/a1e3bd919fd224564c41~2@a1e3bd919fd224564c4174467a7a85691ee21af2d089f0265f7a5a881d4febaa": {
-      "source": "subspecialty/2023_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2023",
-      "sha256": "d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f"
-    },
-    "study/31s/row/9a522b01d1e812defffb@95eea319a708c336d66817db53e8a8dbb5e11c01e1031f012e0c720601b71729": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
-    "study/31s/sentence/a776207fe90154878d74@a776207fe90154878d74ce648257207da998736c8cf48741060dd3a4af9afd2c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3627",
-      "firstSix": "TABLE 459-1 Diagnosis of Myasthenia Gravis",
-      "sha256": "01740ccba6f2e22acb0129651c887f16b8066790b1643b4d3473a1627c943fc3"
-    },
-    "study/31s/row/9a522b01d1e812defffb@d7d726466fdec6cac51cc787ae9580adc51a42a5085a9c032c4d14b86b419e31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 376",
-      "firstSix": "Advancing age is also associated with",
-      "sha256": "fe13a0689bf1f97ce870e614debe6b7676bbc69bd9c47ecab26430c7bf85f5ff"
-    },
-    "study/79s/sentence/619608b0019029610f99@619608b0019029610f9989ea019627c7697b6e4d2a2d3ada422267959d5f5c5e": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "טיפול ב AMLODIPINE AMLO כקו ראשון",
-      "sha256": "c2a87466b1b23db918332d55a9db49de0d7b46005e7000d05fb2d16765de0e02"
-    },
-    "study/79s/sentence/fcc26be13e58288ea69d@fcc26be13e58288ea69d1433dc9d29e4ed3d981bb913f8f8756f5ff365599b52": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "בשבועות האחרונים מספר מדידות של לחץ",
-      "sha256": "4e92b9b56778f992749d22030d94c4a087140295d9a31c341f146af716f11be6"
-    },
-    "study/79s/sentence/a20a3b38bd9dd4062667@a20a3b38bd9dd40626679c5735f83c5bf4de1d3108a1b31f84bbdd81f9632d6a": {
-      "source": "subspecialty/2025_key.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2025",
-      "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/79s/sentence/6287cd2e5bf0e269a9ab@6287cd2e5bf0e269a9ab4402ed205b49838746ae8afc63884292d67fa01a31f0": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "ב חודשים האחרונים מדידות חוזרות של",
-      "sha256": "e93d225c25798cc6397e3b87fd84201824add4d7b50bae45f9e8e17ee0e005d6"
-    },
-    "study/64s/sentence/c0a67fcc6bd8be02e1ac@c0a67fcc6bd8be02e1acc73aae5dc9915bd42330c8ded90c09068fe88bfbca40": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1000",
-      "firstSix": "By contrast number of concussions years",
-      "sha256": "37aaa5f376fea21a74722e5a33c8604d46d657833f7b51e24a8aeee946f4d571"
-    },
     "study/70s/row/61685a50b069c3001708@346ec7f565d377a99dda5ffe32de935fe87e52afd2461f8e96ee794ac63274c0": {
-      "source": "guidelines/CAPC-Weissman-Meier-2011-JPM-palliative-care-assessment-trigger-criteria-tables-mypcnow.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Difficult-to-control physical or psychological symptoms e.g",
-      "sha256": "7754435b5668195e4e3f1bd44ae67dab1f463c77fd4249a9b2b4e0e1394579f5"
+      "source": "Hazzard 8e",
+      "locator": "p. 1082",
+      "firstSix": "Hospital admission day 1 Difficult to",
+      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
     },
     "study/89s/sentence/43c317e586452dc02f21@43c317e586452dc02f21c65b97cb7e8989de92214d2593ad4c8dfe6bb2f2d5b5": {
       "source": "Hazzard 8e",
-      "locator": "p. 161",
-      "firstSix": "of serious complications after screening mammography",
-      "sha256": "98d1f04356439050f1e3eb7a26ccab9427b7114fdced87b11b928b35595030f0"
+      "locator": "p. 1405",
+      "firstSix": "Mammography is an exception and in",
+      "sha256": "31e0f616b1f183dcefa803a640b19333cb77f85c17645a6d56a08308344a078e"
     }
   },
   "corrections": {
@@ -425305,7 +425179,7 @@
     },
     "question/mcq-2c222ff05e233d6a6fe09f61": {
       "issue": "C40",
-      "change": "1e7ef6449d657b4b1ce9d5c874124b91601fd19ddb64a6d283200255cc0f00ed"
+      "change": "168dcd110a7f33f833cb14d6f0fd2432e23283a493bf07bc7b8654b66c6a7e84"
     },
     "question/mcq-2c223c2f36036e7414b416d7": {
       "issue": "closeout2212/mcq-2c223c2f36036e7414b416d7",
@@ -450984,7 +450858,7 @@
       "change": "7bc70eaad570ac96e674f78704a15885349b710cc729c6192650f786402eab12"
     },
     "study/55s": {
-      "issue": "Barthel-FIM",
+      "issue": "revision-2612/r1/55s",
       "change": "bb344baacca8cb690283062aca5f1b687df21cd7a22bdc8e1376ec402caa45dd"
     },
     "study/58s": {
@@ -451257,47 +451131,47 @@
     },
     "study/102s": {
       "issue": "revision-2612/r5/102s",
-      "change": "ad14885bcef17a1a8acac9254cd765bbae947ba5dab0062b9b06aa259f4548c5"
+      "change": "1f342c6c6718340b959d94306f34ff899426e9a33cc66161ee182916b4f817cd"
     },
     "study/16s": {
       "issue": "revision-2612/r10/16s",
-      "change": "9b0614ea7ded576f3548daccd5bdd37ca59571f89bb2e87b7fa57de4ad4f4f83"
+      "change": "81e337602d47c4ef35d008560ce528230d54b8049ba32c34ace420f9ad9de424"
     },
     "study/1s": {
       "issue": "revision-2612/r9/1s",
-      "change": "4711ebb10199481af271e8b5525c5a34d67b76962f9ee1a54ac782a13bcea92d"
+      "change": "cbae4d3d5843f945d7324782d42950fde988080839bf2c30e480d34001f7683a"
     },
     "study/31s": {
       "issue": "revision-2612/r10/31s",
-      "change": "4cd0e76779d99e76a0c72439eacd96c0ef49ae28256a5853c3b1170b24f08ce7"
+      "change": "ca78ee06374a02569722194e182ba685000462a5feb5f1fd716b19fae24299cb"
     },
     "study/56s": {
       "issue": "revision-2612/r10/56s",
-      "change": "d9c36dd05f1c18903fd4128d521afb61aa6ac7f443aa378eb7961539fb22981f"
+      "change": "909c2d93037385fd0026bec08a40cbfe5e584b9d438742c49ab749883dc142af"
     },
     "study/64s": {
       "issue": "revision-2612/r9/64s",
-      "change": "7aff4ee2f56d6fce1387c99f68ef5a36b223ed021aa5aba9bee266f91e700040"
+      "change": "62ae6cd4d39bd0ac1df2c7967d13fe8531990468098114ed65da216c03d114a5"
     },
     "study/70s": {
       "issue": "revision-2612/r10/70s",
-      "change": "3b4e8a3ada06c29342cd714a1a55622cf2f594347d7e4b64330556f90f681813"
+      "change": "1f38fe3cf9e012b379ed4b890c918d36f8ab86291cd06bec5b2507ea56cc316c"
     },
     "study/77s": {
       "issue": "revision-2612/r6/77s",
-      "change": "0bcf5f30cb16cb412ff5c5ba1b655fc6878b6380fc07d80ccc66b907c90a2d96"
+      "change": "991b49cfe33b809f638d42a5f66b67eb37ea576d6841c0ef154366c17d1f5ca9"
     },
     "study/79s": {
       "issue": "revision-2612/r9/79s",
-      "change": "fa799b88ff10158baaa22915c816c4d0f6e86786e87fcbb73de99f37acdc2ac8"
+      "change": "e8e4c47ce79d8761a8811800efab675433f8213e760e38401a070932882154d0"
     },
     "study/89s": {
       "issue": "revision-2612/r9/89s",
-      "change": "055272f813cabcfa1ccd1b76834427ac7ac7f20ca5c5065b0523c4cd71d459a8"
+      "change": "64fb670a97885b5ecc9a2ac19d01a64bf7be4acfe99fb221e30c42da5f4b33ae"
     },
     "study/99s": {
       "issue": "revision-2612/r3/99s",
-      "change": "6c0e6199c59b110679a659f400b8d0202d2f6db3acd1b63ae28411878ec6f75a"
+      "change": "889d5c00118c498dfd6a293bbaa43ec7e4f121e1bdaf6964ce308c3cd4ab4a5c"
     }
   }
 }
