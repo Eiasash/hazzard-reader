@@ -260,7 +260,7 @@ $('#librarySearchScope').onclick=e=>{
   searchChapters();
 };
 const groupOpen=(groups,key,index)=>groups?!!groups[key]:index===0;
-function renderLibraryHits(rows,host,groups,preferredChapter){
+function renderLibraryHits(rows,host,groups,preferredChapter,word){
     // Each render shows the whole current result: the early matches are replaced, never listed twice.
     host.replaceChildren();
     const partial=!!rows[0]?.hit.partial;
@@ -270,7 +270,7 @@ function renderLibraryHits(rows,host,groups,preferredChapter){
       if(!chapters.has(base))chapters.set(base,[]);
       chapters.get(base).push(row);
     }
-    const query=HazzardSearchTerms.fold(($('#chapterSearch')?.value||'').trim());
+    const query=HazzardSearchTerms.fold(word);
     const titleHit=hits=>hits.some(hit=>hit.titleMatch)?2:HazzardSearchTerms.fold(hits[0].label).includes(query)?1:0;
     // Rank useful destinations first. A long set of questions should not
     // displace the passage that teaches the answer.
@@ -349,12 +349,12 @@ function showLibrarySearch(active){
     if(reader.currentView==='library'&&!library.hasAttribute('data-searching'))restore();
   });
 }
-async function searchChapters(groups){
+async function searchChapters(groups,layout=''){
   if(groups&&!Object.keys(groups).length)groups=null;
   previewGroups=null;
   clearTimeout(searchTimer);searchTimer=0;
   ensureChapterRows();
-  const ticket=++searchTicket,input=$('#chapterSearch'),query=input.value.trim().replace(/\s+/g,' ');
+  const ticket=++searchTicket,input=$('#chapterSearch'),query=layout||input.value.trim().replace(/\s+/g,' ');
   const status=$('#chapterSearchStatus'),host=$('#chapterResults');
   const {scopes}=librarySearch,wants=scope=>!scopes.length||scopes.includes(scope);
   const chapterNumber=/^(?:ch(?:apter)?\.?\s*)?(\d{1,3})$/i.exec(query)?.[1];
@@ -394,7 +394,7 @@ async function searchChapters(groups){
      if(!earlyMatchCount){
        earlyMatchCount=found;
        previewGroups={saved:groups};
-       renderLibraryHits(rows.filter(row=>!row.hit.partial).sort(compare),host,groups,preferredChapter);
+       renderLibraryHits(rows.filter(row=>!row.hit.partial).sort(compare),host,groups,preferredChapter,query);
      }else if(found===countShown||performance.now()-countAt<150)return;
      countShown=found;countAt=performance.now();
      status.textContent='Searching… '+found.toLocaleString('en-GB')+(found===1?' match':' matches')+' so far';
@@ -638,18 +638,23 @@ async function searchChapters(groups){
      if(!rows.some(row=>!row.hit.partial))await search(true);
    }
   if(ticket!==searchTicket)return;
+   if(!layout&&!rows.length&&!problems.length){
+     const retry=HazzardSearchTerms.otherLayout(query);
+     if(retry)return searchChapters(groups,retry);
+   }
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial),guessed=whole.filter(row=>row.hit.guess);
    // Keep an explicit fold choice or a restored visit. A provisional first hit may rank much lower once all parts arrive.
    if(earlyMatchCount)groups=libraryGroups();
    previewGroups=null;
-   renderLibraryHits(whole.length?whole:rows,host,groups,preferredChapter);
+   renderLibraryHits(whole.length?whole:rows,host,groups,preferredChapter,query);
   // The count says how many of the places were not found as typed: by another name, or with another spelling.
   const number=n=>n.toLocaleString('en-GB'),kinds=new Set(guessed.map(row=>row.hit.guess));
   const how=kinds.size>1?'by another name or spelling':kinds.has('name')?'by another name':'with another spelling';
   const count=(whole.length===1?'1 match':number(whole.length)+' matches')+
     (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how);
-  const result=only?'Only: '+only+' · '+count:whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.';
+  const result=only?'Only: '+only+' · '+count:whole.length?HazzardSearchTerms.countFor(count,layout):
+    rows.length?(layout?HazzardSearchTerms.countFor(number(rows.length)+' partial matches',layout):'No exact matches - showing partial matches'):'No matches.';
   status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
   window.HazzardDebug?.study?.matches(input,rows.length|| (problems.length?null:0));
 }

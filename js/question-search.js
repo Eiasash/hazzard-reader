@@ -27,32 +27,40 @@ window.HazzardQuestionSearch = (() => {
       try{
         let sliceStart=performance.now();
         const problems=[];
-        const selected=allowAll?scope.value:'current',[pool]=await Promise.all([getItems(selected!=='current',query.chapter,message=>problems.push(message)),HazzardSearchTerms.ready()]);
-        const items=['past','practice'].includes(selected)?pool.filter(q=>q.kind===selected):pool;
-        if(turn!==serial||screen.hidden)return;
-        // The medicines' names are in: a typed brand now stands for its medicine.
-        query=HazzardSearchTerms.compile(input.value);
-        if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
-        if(query.chapter)matches=items;
-        else{
-          const ranked=[];
-          for(const q of items){
-            let cached=indexed.get(q.id);
-            if(!cached||cached.original!==q.text){cached={original:q.text,compiled:HazzardSearchTerms.prepare(q.text)};indexed.set(q.id,cached);}
-            const rank=query.rank(cached.compiled);if(Number.isFinite(rank))ranked.push({q,rank});
-            if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
+        let layout='';
+        while(true){
+          const selected=allowAll?scope.value:'current',[pool]=await Promise.all([getItems(selected!=='current',query.chapter,message=>problems.push(message)),HazzardSearchTerms.ready()]);
+          const items=['past','practice'].includes(selected)?pool.filter(q=>q.kind===selected):pool;
+          if(turn!==serial||screen.hidden)return;
+          // The medicines' names are in: a typed brand now stands for its medicine.
+          query=HazzardSearchTerms.compile(layout||input.value);
+          if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
+          if(query.chapter)matches=items;
+          else{
+            const ranked=[];
+            for(const q of items){
+              let cached=indexed.get(q.id);
+              if(!cached||cached.original!==q.text){cached={original:q.text,compiled:HazzardSearchTerms.prepare(q.text)};indexed.set(q.id,cached);}
+              const rank=query.rank(cached.compiled);if(Number.isFinite(rank))ranked.push({q,rank});
+              if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
+            }
+            if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;}
+            matches=HazzardSearchTerms.pick(ranked).map(row=>row.q);
           }
-          if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;}
-          matches=HazzardSearchTerms.pick(ranked).map(row=>row.q);
+          matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
+          if(matches.length||layout||problems.length)break;
+          layout=HazzardSearchTerms.otherLayout(input.value);
+          if(!layout)break;
+          query=HazzardSearchTerms.compile(layout);
+          if(!query.text)break;
         }
-        matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
         const line=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
-        status.textContent=HazzardSearchTerms.resultLine(line,problems);
+        status.textContent=HazzardSearchTerms.resultLine(HazzardSearchTerms.countFor(line,matches.length&&layout),problems);
         window.HazzardDebug?.study?.matches(input,matches.length||(problems.length?null:0));
         await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
-            openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};HazzardRouter.commitUI(location.href,next,false);hide();},input.value.trim());
+            openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};HazzardRouter.commitUI(location.href,next,false);hide();},layout||input.value.trim());
           }
         })});
         requestAnimationFrame(()=>{if(turn===serial){results.scrollTop=scroll;screen.scrollTop=outer;}});

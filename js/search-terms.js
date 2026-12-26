@@ -358,6 +358,21 @@ window.HazzardSearchTerms = (() => {
     }).catch(error => { lookup = null; lookupFailed=true; throw error; });
   }
   // A failed lookup leaves the typed places usable. The count tells the reader what is missing.
+  // The same physical keys on a standard Israeli keyboard. Try them only
+  // after the complete search in this field's current scope returned nothing.
+  const latin="qwertyuiopasdfghjkl;'zxcvbnm,./";
+  const israeli="/'קראטוןםפשדגכעיחלךף,זסבהנמצתץ.";
+  function otherLayout(value){
+    const text=value.trim(),english=/[a-z]/i.test(text);
+    if(english===HEBREW.test(text))return '';
+    const from=english?latin:israeli,to=english?israeli:latin;
+    const result=Array.from(text.toLowerCase(),char=>{
+      const i=from.indexOf(char);
+      return i<0?char:to[i];
+    }).join('');
+    return /[a-zא-ת]/i.test(result)?result:'';
+  }
+  const countFor=(line,word)=>word?line+' for '+word:line;
   function resultLine(line,problems=[]){
     const extra=lookupFailed?[...problems,HazzardHealth.trouble.medicineNames]:problems;
     return [line,...new Set(extra)].filter(Boolean).join(' ');
@@ -750,5 +765,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {fold,originalRange,normalize,prepare,compile,pick,named,medicines,medicine,medicineMatch,ready,resultLine};
+  return {fold,originalRange,normalize,prepare,compile,pick,otherLayout,countFor,named,medicines,medicine,medicineMatch,ready,resultLine};
 })();

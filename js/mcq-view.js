@@ -1373,7 +1373,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const candidates=items.filter(timeable(servable()));
       // A draft has only the paper's choices. Let the directory read the
       // committed grades, as it did for the list that opened this test.
-      return HazzardPracticeDirectory.selected(candidates,{...draft,term:poolTerm},directoryMembers,null,undefined,weakPool);
+      return HazzardPracticeDirectory.selected(candidates,{...draft,term:poolTerm},directoryMembers,(pool,layout)=>{
+        const info=host.querySelector('[data-pool-status]');
+        if(info&&poolTerm)info.textContent=HazzardSearchTerms.resultLine(layout?HazzardSearchTerms.countFor(pool.length+' questions',layout):'');
+      },undefined,weakPool);
     }
      async function showNavigator(list){
        if(!list.length&&!showTodayReset())return;
