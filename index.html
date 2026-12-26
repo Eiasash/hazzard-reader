@@ -1,6 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="light" data-text-size="small"><head>
+<html lang="en" translate="no" data-theme="light" data-text-size="small"><head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="theme-color" content="#fafaf8">
 <script>
 window.HazzardTheme = (() => {
@@ -264,7 +265,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1043" integrity="sha256-xma/p9uDthJTw5MQf3G4s2TtLfCHuPQZpSNxcROBK1I= sha256-4Tg06wB2fgTU2HqhVwRQQ0EW9hy38BtoIeHSpoGLouU="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1044" integrity="sha256-xma/p9uDthJTw5MQf3G4s2TtLfCHuPQZpSNxcROBK1I= sha256-4Tg06wB2fgTU2HqhVwRQQ0EW9hy38BtoIeHSpoGLouU="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -794,7 +795,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1043</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1044</small></section>
 
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>
