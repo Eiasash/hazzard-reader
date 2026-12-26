@@ -87362,7 +87362,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Gabapentin and oxycodone can cause additive central nervous system depression. Assess breathing and alertness promptly and reconsider the combined regimen.**\n\n**A. Anticholinergic effect of gabapentin.** Adding gabapentin to oxycodone can depress alertness even without an anticholinergic mechanism.\n**B. Gabapentin accumulation from renal decline.** Impaired clearance can increase toxicity, but the unchanged creatinine gives no evidence of a new decline.\n**C. Additive sedation from the two drugs.** Avoid combining these drugs unless gabapentin is replacing oxycodone or allowing a lower opioid dose. Neither change is described here.\n**D. Orthostatic hypotension from impaired reflexes.** Her pressure barely changes on standing, whereas drowsiness began with the new combination.\n\nTrap: Renal decline can increase gabapentin exposure, but her creatinine is unchanged while her medications have changed.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1065 and AGS Beers Criteria 2023, Table 5.",
+    "explanation": "**Gabapentin and oxycodone can cause additive central nervous system depression. Assess breathing and alertness promptly and reconsider the combined regimen.**\n\n**A. Anticholinergic effect of gabapentin.** An anticholinergic drug such as amitriptyline would also bring dry mouth, blurred vision, constipation or urinary retention, and she has none of these. Gabapentin sedates by depressing the central nervous system, and so does her oxycodone.\n**B. Gabapentin accumulation from renal decline.** Impaired clearance can increase toxicity, but the unchanged creatinine gives no evidence of a new decline.\n**C. Additive sedation from the two drugs.** Avoid combining these drugs unless gabapentin is replacing oxycodone or allowing a lower opioid dose. Neither change is described here.\n**D. Orthostatic hypotension from impaired reflexes.** Her pressure barely changes on standing, whereas drowsiness began with the new combination.\n\nTrap: Renal decline can increase gabapentin exposure, but her creatinine is unchanged while her medications have changed.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1065 and AGS Beers Criteria 2023, Table 5.",
     "ref": "Hazzard 8e, Ch. 68, pp. 1064, 1065 and AGS Beers Criteria 2023, Table 5",
     "images": [],
     "topic": 8,
@@ -87385,7 +87385,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anticholinergic effect of gabapentin.** Adding gabapentin to oxycodone can depress alertness even without an anticholinergic mechanism."
+          "body": ". Anticholinergic effect of gabapentin.** An anticholinergic drug such as amitriptyline would also bring dry mouth, blurred vision, constipation or urinary retention, and she has none of these. Gabapentin sedates by depressing the central nervous system, and so does her oxycodone."
         }
       ],
       [
@@ -136577,7 +136577,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Gabapentin adds to the central depressant effect of oxycodone. Profound sleepiness with slowed breathing suggests this dangerous combination.**\n\n**A. Gabapentin.** The new drug can magnify opioid respiratory depression even without a deterioration in renal clearance.\n**B. Paracetamol.** Acute liver injury after excessive combined dosing would suggest paracetamol toxicity, whereas the immediate concern here is slow breathing.\n**C. Ibuprofen.** Gastrointestinal bleeding following analgesic escalation would implicate this anti-inflammatory drug more directly than reduced ventilation.\n**D. Duloxetine.** Check for low sodium if confusion and unsteadiness appear during treatment with this antidepressant.\n\nTrap: Before blaming duloxetine, review the combined sedative burden. Pregabalin can also amplify opioid respiratory depression.\n\nReference · Hazzard 8e, ch. 68, pp. 1062–1065, Tables 68-7 and 68-8. American Geriatrics Society Beers Criteria 2023, Table 5 and duloxetine prescribing information 2023, section 5.13.",
+    "explanation": "**Gabapentin adds to the central depressant effect of oxycodone. Profound sleepiness with slowed breathing suggests this dangerous combination.**\n\n**A. Gabapentin.** The new drug can magnify opioid respiratory depression even without a deterioration in renal clearance.\n**B. Paracetamol.** Acute liver injury after excessive combined dosing would suggest paracetamol toxicity, whereas the immediate concern here is slow breathing.\n**C. Ibuprofen.** Gastrointestinal bleeding following analgesic escalation would implicate this anti-inflammatory drug more directly than reduced ventilation.\n**D. Duloxetine.** Duloxetine can cause sleepiness, though less than a tricyclic. Beside an opioid, gabapentin or pregabalin is the known danger for severe sedation with slow breathing. Check for low sodium if confusion and unsteadiness appear during treatment with this antidepressant.\n\nTrap: Before blaming duloxetine, review the combined sedative burden. Pregabalin can also amplify opioid respiratory depression.\n\nReference · Hazzard 8e, ch. 60, p. 929, and ch. 68, pp. 1062–1065, Tables 68-7 and 68-8. American Geriatrics Society Beers Criteria 2023, Table 5 and duloxetine prescribing information 2023, section 5.13.",
     "ref": "Hazzard 8e, ch. 68, pp. 1062–1065, Tables 68-7 and 68-8. American Geriatrics Society Beers Criteria 2023, Table 5 and duloxetine prescribing information 2023, section 5.13",
     "images": [],
     "topic": 14,
@@ -136619,7 +136619,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Duloxetine.** Check for low sodium if confusion and unsteadiness appear during treatment with this antidepressant."
+          "body": ". Duloxetine.** Duloxetine can cause sleepiness, though less than a tricyclic. Beside an opioid, gabapentin or pregabalin is the known danger for severe sedation with slow breathing. Check for low sodium if confusion and unsteadiness appear during treatment with this antidepressant."
         }
       ]
     ],
@@ -136648,7 +136648,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before blaming duloxetine, review the combined sedative burden. Pregabalin can also amplify opioid respiratory depression.\n\nReference · Hazzard 8e, ch. 68, pp. 1062–1065, Tables 68-7 and 68-8. American Geriatrics Society Beers Criteria 2023, Table 5 and duloxetine prescribing information 2023, section 5.13."
+        "text": "\nTrap: Before blaming duloxetine, review the combined sedative burden. Pregabalin can also amplify opioid respiratory depression.\n\nReference · Hazzard 8e, ch. 60, p. 929, and ch. 68, pp. 1062–1065, Tables 68-7 and 68-8. American Geriatrics Society Beers Criteria 2023, Table 5 and duloxetine prescribing information 2023, section 5.13."
       }
     ],
     "content_changed": true
@@ -194530,7 +194530,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Tell her that nausea after starting a strong opioid usually settles. Start a regular laxative because constipation is likely to persist.**\n\n**A. הטיפול גורם לעצירות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Constipation affects nearly everyone starting a strong opioid. Prevent it from the outset instead of waiting for tolerance.\n**B. הטיפול גורם לבחילות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Nausea may recur when the opioid dose increases. A short course of an antiemetic can help during initiation.\n**C. יש להימנע מנהיגה כל התקופה בה מטופלת באופיואידים.** Drowsiness or poor concentration may temporarily affect driving after starting treatment or increasing the dose. She should avoid driving while impaired.\n**D. אם מגיעים למינון מקסימלי של תרופה אופיואידית יהיה צורך לעבור לתכשיר אחר.** Pure opioid agonists have no fixed analgesic ceiling, although adverse effects limit dosing. A combination tablet may have a strict limit because of its nonopioid component.\n\nTrap: If nausea persists, ask when she last opened her bowels. Untreated constipation can itself cause abdominal pain and vomiting.\n\nReference · Hazzard 8e, pp. 1060, 1075. Harrison 22e, pp. 81, 82. NICE CG140 (Palliative care for adults: strong opioids for pain relief), recommendations 1.1.17, 1.1.18, 1.1.22 and 1.1.24. CDC opioid prescribing guideline 2022 (Dowell et al.), hazardous tasks.",
+    "explanation": "**Tell her that nausea after starting a strong opioid usually settles. Start a regular laxative because constipation is likely to persist.**\n\n**A. הטיפול גורם לעצירות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Constipation affects nearly everyone starting a strong opioid. No tolerance to it develops, so it does not pass, and she needs a laxative from the first dose. Untreated constipation can itself cause abdominal pain and vomiting.\n**B. הטיפול גורם לבחילות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Nausea is a short-term effect that usually passes within days of the start. Nausea may recur when the opioid dose increases. A short course of an antiemetic can help during initiation.\n**C. יש להימנע מנהיגה כל התקופה בה מטופלת באופיואידים.** Drowsiness or poor concentration may temporarily affect driving after starting treatment or increasing the dose. She should avoid driving while impaired.\n**D. אם מגיעים למינון מקסימלי של תרופה אופיואידית יהיה צורך לעבור לתכשיר אחר.** Pure opioid agonists have no fixed analgesic ceiling, although adverse effects limit dosing. A combination tablet may have a strict limit because of its nonopioid component.\n\nTrap: It is tempting to promise her that constipation will also settle once she is used to the drug. Nausea and drowsiness usually pass within days, but constipation stays as long as she takes the opioid.\n\nReference · Hazzard 8e, pp. 1060, 1075. Harrison 22e, pp. 81, 82. NICE CG140 (Palliative care for adults: strong opioids for pain relief), recommendations 1.1.17, 1.1.18, 1.1.22 and 1.1.24. Israeli Medical Association pain management position paper 2025, p. 13. Ham's Primary Care Geriatrics 8e, p. 325.",
     "ref": "Hazzard 7e · p. 856",
     "images": [],
     "topic": 14,
@@ -194548,14 +194548,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטיפול גורם לעצירות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Constipation affects nearly everyone starting a strong opioid. Prevent it from the outset instead of waiting for tolerance."
+          "body": ". הטיפול גורם לעצירות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Constipation affects nearly everyone starting a strong opioid. No tolerance to it develops, so it does not pass, and she needs a laxative from the first dose. Untreated constipation can itself cause abdominal pain and vomiting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הטיפול גורם לבחילות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Nausea may recur when the opioid dose increases. A short course of an antiemetic can help during initiation."
+          "body": ". הטיפול גורם לבחילות אך יש סבילות (tolerance) שמתפתחת אחרי מספר ימים.** Nausea is a short-term effect that usually passes within days of the start. Nausea may recur when the opioid dose increases. A short course of an antiemetic can help during initiation."
         }
       ],
       [
@@ -194598,7 +194598,7 @@
         ]
       },
       {
-        "text": "\nTrap: If nausea persists, ask when she last opened her bowels. Untreated constipation can itself cause abdominal pain and vomiting.\n\nReference · Hazzard 8e, pp. 1060, 1075. Harrison 22e, pp. 81, 82. NICE CG140 (Palliative care for adults: strong opioids for pain relief), recommendations 1.1.17, 1.1.18, 1.1.22 and 1.1.24. CDC opioid prescribing guideline 2022 (Dowell et al.), hazardous tasks."
+        "text": "\nTrap: It is tempting to promise her that constipation will also settle once she is used to the drug. Nausea and drowsiness usually pass within days, but constipation stays as long as she takes the opioid.\n\nReference · Hazzard 8e, pp. 1060, 1075. Harrison 22e, pp. 81, 82. NICE CG140 (Palliative care for adults: strong opioids for pain relief), recommendations 1.1.17, 1.1.18, 1.1.22 and 1.1.24. Israeli Medical Association pain management position paper 2025, p. 13. Ham's Primary Care Geriatrics 8e, p. 325."
       }
     ]
   },
@@ -198723,7 +198723,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Use the Pain Assessment in Advanced Dementia (PAINAD) scale when he cannot rate pain reliably. The caregiver scores observable behavior.**\n\n**A. שימוש בסרגל כאב PAINAD.** Restlessness may be how he expresses discomfort. Observe breathing, vocalization, facial expression, body language and whether he can be consoled.\n**B. שימוש בסולם NRS בעזרת המשפחה של המטופל.** The numeric rating scale suits an older adult who is cognitively intact. In dementia the family should also be asked about his pain, but their answer does not replace the number the patient himself must give.\n**C. שימוש בסרגל עם פרצופים המשקפים דרגת כאב.** A faces scale is recommended for older adults, provided their visual acuity allows it. In a study of Alzheimer disease, only 30% of patients in the midstage understood such a scale, and his dementia is already severe.\n**D. שימוש בסרגל צבעים כאשר צבע לבן משקף שאין כאב וצבע אדום משקף כאב חזק.** A color scale can show how intense pain feels, but the patient must understand it and indicate a position. His ability to do so is uncertain.\n\nTrap: A faces scale still asks the patient to select a picture. Here the caregiver observes the patient’s own facial expression and behavior.\n\nReference · Hazzard 8e, ch. 67, p. 1048, and ch. 68, pp. 1058–1059, Table 68-3; Israeli Medical Association pain management position paper 2025, pp. 6–7; Scherder and Bouma, Gerontology 2000, Visual analogue scales for pain assessment in Alzheimer's disease, abstract.",
+    "explanation": "**Use the Pain Assessment in Advanced Dementia (PAINAD) scale when he cannot rate pain reliably. The caregiver scores observable behavior.**\n\n**A. שימוש בסרגל כאב PAINAD.** Restlessness may be how he expresses discomfort. Observe breathing, vocalization, facial expression, body language and whether he can be consoled.\n**B. שימוש בסולם NRS בעזרת המשפחה של המטופל.** The numeric rating scale suits an older adult who is cognitively intact. In dementia the family should also be asked about his pain, but their answer does not replace the number the patient himself must give.\n**C. שימוש בסרגל עם פרצופים המשקפים דרגת כאב.** A faces scale is recommended for older adults, provided their visual acuity allows it. In a study of Alzheimer disease, only 30% of patients in the midstage understood such a scale, and his dementia is already severe.\n**D. שימוש בסרגל צבעים כאשר צבע לבן משקף שאין כאב וצבע אדום משקף כאב חזק.** On a color scale the patient himself has to point to his pain. In midstage Alzheimer disease 80% still understood it, so it suits a milder dementia than his. This man shows restlessness instead of an answer, so an observer has to score the pain.\n\nTrap: A faces scale still asks the patient to select a picture. Here the caregiver observes the patient’s own facial expression and behavior.\n\nReference · Hazzard 8e, ch. 67, p. 1048, and ch. 68, pp. 1058–1059, Table 68-3; Israeli Medical Association pain management position paper 2025, pp. 6–7; Scherder and Bouma, Gerontology 2000, Visual analogue scales for pain assessment in Alzheimer's disease, abstract.",
     "ref": "Hazzard 8e · p. 1059,1048 · Table 68-3",
     "images": [],
     "topic": 14,
@@ -198770,7 +198770,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". שימוש בסרגל צבעים כאשר צבע לבן משקף שאין כאב וצבע אדום משקף כאב חזק.** A color scale can show how intense pain feels, but the patient must understand it and indicate a position. His ability to do so is uncertain."
+          "body": ". שימוש בסרגל צבעים כאשר צבע לבן משקף שאין כאב וצבע אדום משקף כאב חזק.** On a color scale the patient himself has to point to his pain. In midstage Alzheimer disease 80% still understood it, so it suits a milder dementia than his. This man shows restlessness instead of an answer, so an observer has to score the pain."
         }
       ]
     ],
@@ -215997,7 +215997,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Carbamazepine can lower serum sodium and suppress the bone marrow. Include sodium and blood counts in the monitoring plan.**\n\n**A. תרופות ממשפחת ה- Tricyclics מהוות קו ראשון לטיפול בכאב נוירופתי.** Tricyclics can relieve neuropathic pain, but their anticholinergic effects are troublesome in older adults. A serotonin-norepinephrine reuptake inhibitor may be preferable.\n**B. ל- Venlafaxine יתרון בטיחותי במניעת נפילות ושברים.** Venlafaxine generally has fewer anticholinergic effects than a tricyclic. That does not confer protection against falls or fractures.\n**C. לטיפול ב- Carbamazepine סיכון להיפונתרמיה.** When starting carbamazepine, check serum sodium, drug levels, blood counts with differential, and liver and kidney function.\n**D. טיפול ב- Gabapentin מחייב מעקב הדוק אחר רמות תרופה בדם.** Start gabapentin at a low dose and increase gradually according to response. Routine blood level monitoring belongs to carbamazepine treatment.\n\nTrap: Before starting a tricyclic, ask about previous falls or fractures. A low starting dose alone does not remove that concern.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Harrison 22e, p. 101.",
+    "explanation": "**Carbamazepine can lower serum sodium and suppress the bone marrow. Include sodium and blood counts in the monitoring plan.**\n\n**A. תרופות ממשפחת ה- Tricyclics מהוות קו ראשון לטיפול בכאב נוירופתי.** Tricyclics relieve neuropathic pain, but in older adults they are avoided because of their strong anticholinergic effects, such as confusion and urinary retention. In their place come gabapentin or pregabalin, or duloxetine if there was no fall or fracture before.\n**B. ל- Venlafaxine יתרון בטיחותי במניעת נפילות ושברים.** Venlafaxine has fewer anticholinergic effects than a tricyclic, but it does not protect against falls or fractures. After a fall or a fracture venlafaxine is avoided, and so is duloxetine.\n**C. לטיפול ב- Carbamazepine סיכון להיפונתרמיה.** When starting carbamazepine, check serum sodium, drug levels, blood counts with differential, and liver and kidney function.\n**D. טיפול ב- Gabapentin מחייב מעקב הדוק אחר רמות תרופה בדם.** Start gabapentin at a low dose and increase gradually according to response. Routine blood level monitoring belongs to carbamazepine treatment.\n\nTrap: It is tempting to call tricyclics first line, because they relieve neuropathic pain even at a low dose. In an older adult the low dose is still strongly anticholinergic.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association pain management position paper 2025, pp. 16–17.",
     "ref": "Hazzard 8e · p. 1064-1065",
     "images": [],
     "topic": 14,
@@ -216015,14 +216015,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". תרופות ממשפחת ה- Tricyclics מהוות קו ראשון לטיפול בכאב נוירופתי.** Tricyclics can relieve neuropathic pain, but their anticholinergic effects are troublesome in older adults. A serotonin-norepinephrine reuptake inhibitor may be preferable."
+          "body": ". תרופות ממשפחת ה- Tricyclics מהוות קו ראשון לטיפול בכאב נוירופתי.** Tricyclics relieve neuropathic pain, but in older adults they are avoided because of their strong anticholinergic effects, such as confusion and urinary retention. In their place come gabapentin or pregabalin, or duloxetine if there was no fall or fracture before."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ל- Venlafaxine יתרון בטיחותי במניעת נפילות ושברים.** Venlafaxine generally has fewer anticholinergic effects than a tricyclic. That does not confer protection against falls or fractures."
+          "body": ". ל- Venlafaxine יתרון בטיחותי במניעת נפילות ושברים.** Venlafaxine has fewer anticholinergic effects than a tricyclic, but it does not protect against falls or fractures. After a fall or a fracture venlafaxine is avoided, and so is duloxetine."
         }
       ],
       [
@@ -216065,7 +216065,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before starting a tricyclic, ask about previous falls or fractures. A low starting dose alone does not remove that concern.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Harrison 22e, p. 101."
+        "text": "\nTrap: It is tempting to call tricyclics first line, because they relieve neuropathic pain even at a low dose. In an older adult the low dose is still strongly anticholinergic.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association pain management position paper 2025, pp. 16–17."
       }
     ]
   },
@@ -232220,7 +232220,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Angina is nociceptive pain from myocardial ischemia. Neuropathic pain instead requires damage or disease affecting the sensory nervous system.**\n\n**A. Neuropathic - אוסטאוארתריטיס.** Osteoarthritis produces nociceptive pain because joint inflammation and mechanical tissue damage stimulate peripheral pain receptors rather than damaging the somatosensory nervous system.\n**B. Nociceptive - כאב אנגינוטי.** Angina is the pain of myocardial ischemia, and ischemia is an example of a cause of nociceptive pain, like trauma, burns, infection and arthritis. The pain results from stimulation of pain receptors and not from a nerve lesion.\n**C. Neuropathic - צלוליטיס.** Cellulitis causes nociceptive pain because local infection triggers inflammatory mediators (such as bradykinin and histamine) that lower nociceptor thresholds rather than causing a nerve lesion.\n**D. Nociceptive - כאבי פנטום.** Phantom limb pain follows nerve injury at amputation and is classified as a posttraumatic neuralgia.\n\nTrap: Pain from infected tissue can feel intense without being neuropathic because cellulitis activates pain receptors through local inflammation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056–1057.",
+    "explanation": "**Angina is nociceptive pain from myocardial ischemia. Neuropathic pain instead requires damage or disease affecting the sensory nervous system.**\n\n**A. Neuropathic - אוסטאוארתריטיס.** Osteoarthritis produces nociceptive pain because joint inflammation and mechanical tissue damage stimulate peripheral pain receptors rather than damaging the somatosensory nervous system.\n**B. Nociceptive - כאב אנגינוטי.** Angina is the pain of myocardial ischemia, and ischemia is an example of a cause of nociceptive pain, like trauma, burns, infection and arthritis. The pain results from stimulation of pain receptors and not from a nerve lesion.\n**C. Neuropathic - צלוליטיס.** Cellulitis causes nociceptive pain because local infection triggers inflammatory mediators (such as bradykinin and histamine) that lower nociceptor thresholds rather than causing a nerve lesion.\n**D. Nociceptive - כאבי פנטום.** Phantom limb pain is neuropathic, not nociceptive. It follows nerve injury at amputation and is classified as a posttraumatic neuralgia.\n\nTrap: Pain from infected tissue can feel intense without being neuropathic because cellulitis activates pain receptors through local inflammation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056–1057.",
     "ref": "Hazzard 8e · p. 1056",
     "images": [],
     "topic": 14,
@@ -232259,7 +232259,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nociceptive - כאבי פנטום.** Phantom limb pain follows nerve injury at amputation and is classified as a posttraumatic neuralgia."
+          "body": ". Nociceptive - כאבי פנטום.** Phantom limb pain is neuropathic, not nociceptive. It follows nerve injury at amputation and is classified as a posttraumatic neuralgia."
         }
       ]
     ],
@@ -239250,7 +239250,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Amitriptyline has strong anticholinergic effects even at low doses. That explains the combination of dry mouth, blurred vision and constipation.**\n\n**A. AMITRIPTYLINE ( ELATROL).** The adverse effects of a low-dose tricyclic can include memory impairment and confusion, which fits his cognitive decline over the past month. Patients are also at risk for dry mouth, blurred vision and constipation, which are his other new complaints.\n**B. VENLAFAXINE ( VIEPAX).** Venlafaxine has low sedation and anticholinergic effects compared with tricyclics, so it explains this combination less well. A dose-dependent rise in blood pressure would point to venlafaxine.\n**C. DULOXETINE ( CYMBALTA).** Duloxetine belongs to the same class as venlafaxine, with low anticholinergic effects compared with tricyclics, so the full combination here speaks against it. It would better fit dry mouth with gastrointestinal distress, urinary hesitancy, headaches or hyponatremia.\n**D. GABAPENTIN.** Gabapentin commonly causes central nervous system symptoms such as fatigue, dizziness and disorientation.\n\nTrap: The same case with gabapentin among the choices appeared again as question 79 in this paper and was cancelled.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1064, Table 68-8; Hazzard 8e, p. 929; Neurontin (gabapentin) prescribing information, FDA 2022, Adverse Reactions, Table 3. June 2025 subspecialty paper, Q79, PDF p. 22 and final key p. 3.",
+    "explanation": "**Amitriptyline has strong anticholinergic effects even at low doses. That explains the combination of dry mouth, blurred vision and constipation.**\n\n**A. AMITRIPTYLINE ( ELATROL).** The adverse effects of a low-dose tricyclic can include memory impairment and confusion, which fits his cognitive decline over the past month. Patients are also at risk for dry mouth, blurred vision and constipation, which are his other new complaints.\n**B. VENLAFAXINE ( VIEPAX).** Venlafaxine has low sedation and anticholinergic effects compared with tricyclics, so it explains this combination less well. A dose-dependent rise in blood pressure would point to venlafaxine.\n**C. DULOXETINE ( CYMBALTA).** Duloxetine belongs to the same class as venlafaxine, with low anticholinergic effects compared with tricyclics, so the full combination here speaks against it. It would better fit dry mouth with gastrointestinal distress, urinary hesitancy, headaches or hyponatremia.\n**D. GABAPENTIN.** Gabapentin can cloud thinking, but mostly with sleepiness, dizziness and unsteadiness, none of which he reports. Dry mouth, constipation or blurred vision can each occur with gabapentin, whereas all three together with confusion point to a strongly anticholinergic drug.\n\nTrap: It is tempting to blame gabapentin, because it can also confuse an older patient. Look at the whole picture: dry mouth, blurred vision and constipation beside the confusion are anticholinergic effects.\n\nKey note: The same case is printed again as question 79 of this paper. That question was cancelled and all four drugs were accepted, whereas here the final key accepts amitriptyline alone.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1064, Table 68-8; Hazzard 8e, p. 929; Neurontin (gabapentin) summary of product characteristics, section 4.8. June 2025 subspecialty paper, Q79, PDF p. 22 and final key p. 3.",
     "ref": "Hazzard 8e · p. 1063-1065 · Table 68-8",
     "images": [],
     "topic": 8,
@@ -239289,7 +239289,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". GABAPENTIN.** Gabapentin commonly causes central nervous system symptoms such as fatigue, dizziness and disorientation."
+          "body": ". GABAPENTIN.** Gabapentin can cloud thinking, but mostly with sleepiness, dizziness and unsteadiness, none of which he reports. Dry mouth, constipation or blurred vision can each occur with gabapentin, whereas all three together with confusion point to a strongly anticholinergic drug."
         }
       ]
     ],
@@ -239318,7 +239318,7 @@
         ]
       },
       {
-        "text": "\nTrap: The same case with gabapentin among the choices appeared again as question 79 in this paper and was cancelled.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1064, Table 68-8; Hazzard 8e, p. 929; Neurontin (gabapentin) prescribing information, FDA 2022, Adverse Reactions, Table 3. June 2025 subspecialty paper, Q79, PDF p. 22 and final key p. 3."
+        "text": "\nTrap: It is tempting to blame gabapentin, because it can also confuse an older patient. Look at the whole picture: dry mouth, blurred vision and constipation beside the confusion are anticholinergic effects.\n\nKey note: The same case is printed again as question 79 of this paper. That question was cancelled and all four drugs were accepted, whereas here the final key accepts amitriptyline alone.\n\nReference · Hazzard 8e, ch. 68, pp. 1063–1064, Table 68-8; Hazzard 8e, p. 929; Neurontin (gabapentin) summary of product characteristics, section 4.8. June 2025 subspecialty paper, Q79, PDF p. 22 and final key p. 3."
       }
     ]
   },
@@ -243381,7 +243381,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Withhold further paracetamol. His scheduled intravenous doses already total 4,000 mg daily.**\n\n**A. אין לתת טיפול ממשפחת ה- NSAIDS לנוכח גילו וסיכון לדימום ממערכת העיכול.** Long-term nonselective anti-inflammatory treatment is risky in older adults. For a short course, assess gastrointestinal risk and monitor for bleeding.\n**B. אין לתת טיפול באופיואידים בשל טיפול כרוני בחמצן והסיכון לדיכוי נשימתי.** His lung disease calls for caution with opioids. Monitor ventilation because supplemental oxygen may keep saturation acceptable despite hypoventilation.\n**C. אין לתת שילוב של PARACETAMOL עם NSAIDS.** Paracetamol and an anti-inflammatory drug can be combined when otherwise appropriate. Check for hidden paracetamol in combination pain medicines.\n**D. אין לתת תוספת PARACETAMOL.** Four doses of 1 g reach the daily ceiling. More paracetamol risks liver injury, so select another approach to his rib pain.\n\nTrap: Home oxygen may make you rule out opioids altogether. His respiratory risk changes the monitoring he needs if an opioid is necessary.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1065.",
+    "explanation": "**Withhold further paracetamol. His scheduled intravenous doses already total 4,000 mg daily.**\n\n**A. אין לתת טיפול ממשפחת ה- NSAIDS לנוכח גילו וסיכון לדימום ממערכת העיכול.** Age alone does not forbid a nonsteroidal anti-inflammatory drug (NSAID). With his normal kidney tests a short course is possible, though not long-term use, and a nonselective drug needs a proton pump inhibitor beside it. He should get none with an active peptic ulcer, symptomatic heart failure or a creatinine clearance below 30 mL/min.\n**B. אין לתת טיפול באופיואידים בשל טיפול כרוני בחמצן והסיכון לדיכוי נשימתי.** His lung disease calls for caution with opioids. Monitor ventilation because supplemental oxygen may keep saturation acceptable despite hypoventilation.\n**C. אין לתת שילוב של PARACETAMOL עם NSAIDS.** Paracetamol and an NSAID can be given together in acute pain, and the combination spares opioids. That helps a man with COPD, in whom opioids carry a higher risk for his breathing. Paracetamol hidden in another product counts toward his 4 g a day.\n**D. אין לתת תוספת PARACETAMOL.** Four doses of 1 g reach the daily ceiling. More paracetamol risks liver injury, so select another approach to his rib pain.\n\nTrap: Home oxygen may make you rule out opioids altogether. His respiratory risk changes the monitoring he needs if an opioid is necessary.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1065; Israeli Medical Association pain management position paper 2025, p. 12; AGS Beers Criteria 2023, Tables 3 and 6.",
     "ref": "Hazzard 8e · p. 1062",
     "images": [],
     "topic": 14,
@@ -243399,7 +243399,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אין לתת טיפול ממשפחת ה- NSAIDS לנוכח גילו וסיכון לדימום ממערכת העיכול.** Long-term nonselective anti-inflammatory treatment is risky in older adults. For a short course, assess gastrointestinal risk and monitor for bleeding."
+          "body": ". אין לתת טיפול ממשפחת ה- NSAIDS לנוכח גילו וסיכון לדימום ממערכת העיכול.** Age alone does not forbid a nonsteroidal anti-inflammatory drug (NSAID). With his normal kidney tests a short course is possible, though not long-term use, and a nonselective drug needs a proton pump inhibitor beside it. He should get none with an active peptic ulcer, symptomatic heart failure or a creatinine clearance below 30 mL/min."
         }
       ],
       [
@@ -243413,7 +243413,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אין לתת שילוב של PARACETAMOL עם NSAIDS.** Paracetamol and an anti-inflammatory drug can be combined when otherwise appropriate. Check for hidden paracetamol in combination pain medicines."
+          "body": ". אין לתת שילוב של PARACETAMOL עם NSAIDS.** Paracetamol and an NSAID can be given together in acute pain, and the combination spares opioids. That helps a man with COPD, in whom opioids carry a higher risk for his breathing. Paracetamol hidden in another product counts toward his 4 g a day."
         }
       ],
       [
@@ -243449,7 +243449,7 @@
         ]
       },
       {
-        "text": "\nTrap: Home oxygen may make you rule out opioids altogether. His respiratory risk changes the monitoring he needs if an opioid is necessary.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1065."
+        "text": "\nTrap: Home oxygen may make you rule out opioids altogether. His respiratory risk changes the monitoring he needs if an opioid is necessary.\n\nReference · Hazzard 8e, ch. 68, pp. 1062, 1065; Israeli Medical Association pain management position paper 2025, p. 12; AGS Beers Criteria 2023, Tables 3 and 6."
       }
     ]
   },
@@ -245986,7 +245986,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Amitriptyline best explains the combination of confusion, constipation, blurred vision and dry mouth. Even a low dose can have strong anticholinergic effects.**\n\n**A. AMITRIPTYLINE ( ELATROL).** Its anticholinergic activity explains the new confusion, dry mouth, blurred vision and constipation together.\n**B. VENLAFAXINE ( VIEPAX).** Venlafaxine can cause dry mouth and constipation. Its anticholinergic effects are generally milder than those of amitriptyline.\n**C. DULOXETINE ( CYMBALTA).** Duloxetine can contribute to constipation and sedation. Its anticholinergic effects are weaker than those of tricyclic antidepressants.\n**D. GABAPENTIN.** Gabapentin can cause sedation and disorientation. Dry mouth, constipation and blurred vision were also reported in trials.\n\nTrap: Earlier in this same paper, question 4 described the same symptoms and credited amitriptyline.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Several drugs can cause overlapping symptoms, but amitriptyline gives the clearest anticholinergic pattern.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022. June 2025 subspecialty paper, Q4, PDF p. 2 and final key p. 1.",
+    "explanation": "**Amitriptyline best explains the combination of confusion, constipation, blurred vision and dry mouth. Even a low dose can have strong anticholinergic effects.**\n\n**A. AMITRIPTYLINE ( ELATROL).** Amitriptyline is strongly anticholinergic. New confusion, dry mouth, blurred vision and constipation are all anticholinergic effects, and here they began within a month of the new drug.\n**B. VENLAFAXINE ( VIEPAX).** Venlafaxine can cause dry mouth and constipation. Its anticholinergic effects are generally milder than those of amitriptyline.\n**C. DULOXETINE ( CYMBALTA).** Duloxetine can contribute to constipation and sedation. Its anticholinergic effects are weaker than those of tricyclic antidepressants.\n**D. GABAPENTIN.** Gabapentin can cloud thinking, but mostly with sleepiness, dizziness and unsteadiness, none of which he reports. Dry mouth, constipation or blurred vision can each occur with gabapentin, whereas all three together with confusion fit amitriptyline better.\n\nTrap: It is tempting to acquit the new drug because its dose is low. Amitriptyline has potent anticholinergic activity even at the low doses used for pain.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Several drugs can cause overlapping symptoms, but amitriptyline gives the clearest anticholinergic pattern. The same case stands as question 4 of this paper, and there only amitriptyline was accepted.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) summary of product characteristics, section 4.8. June 2025 subspecialty paper, Q4, PDF p. 2 and final key p. 1.",
     "ref": "Hazzard 8e · p. 1063-1065 · Table 68-8",
     "images": [],
     "topic": 8,
@@ -246007,7 +246007,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". AMITRIPTYLINE ( ELATROL).** Its anticholinergic activity explains the new confusion, dry mouth, blurred vision and constipation together."
+          "body": ". AMITRIPTYLINE ( ELATROL).** Amitriptyline is strongly anticholinergic. New confusion, dry mouth, blurred vision and constipation are all anticholinergic effects, and here they began within a month of the new drug."
         }
       ],
       [
@@ -246028,7 +246028,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". GABAPENTIN.** Gabapentin can cause sedation and disorientation. Dry mouth, constipation and blurred vision were also reported in trials."
+          "body": ". GABAPENTIN.** Gabapentin can cloud thinking, but mostly with sleepiness, dizziness and unsteadiness, none of which he reports. Dry mouth, constipation or blurred vision can each occur with gabapentin, whereas all three together with confusion fit amitriptyline better."
         }
       ]
     ],
@@ -246057,7 +246057,7 @@
         ]
       },
       {
-        "text": "\nTrap: Earlier in this same paper, question 4 described the same symptoms and credited amitriptyline.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Several drugs can cause overlapping symptoms, but amitriptyline gives the clearest anticholinergic pattern.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022. June 2025 subspecialty paper, Q4, PDF p. 2 and final key p. 1."
+        "text": "\nTrap: It is tempting to acquit the new drug because its dose is low. Amitriptyline has potent anticholinergic activity even at the low doses used for pain.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Several drugs can cause overlapping symptoms, but amitriptyline gives the clearest anticholinergic pattern. The same case stands as question 4 of this paper, and there only amitriptyline was accepted.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) summary of product characteristics, section 4.8. June 2025 subspecialty paper, Q4, PDF p. 2 and final key p. 1."
       }
     ]
   },
@@ -803396,7 +803396,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Start at about 25% to 50% of the usual younger adult dose because older adults are more susceptible to adverse effects.**\n\n**A. 10% to 20%.** This fraction applies to immediate-release rescue doses for breakthrough pain in end-of-life care. The denominator is the opioid taken over the preceding 24 hours.\n**B. 25% to 50%.** Use the usual starting amount for a younger patient as the reference.\n**C. 50% to 75%.** This fraction applies when switching opioids and uses the calculated equivalent dose of the new drug.\n**D. 70% to 80%.** This would leave the initial dose well above the suggested range for older patients.\n\nTrap: The 50% to 75% range assumes the patient already takes an opioid. Check whether the question concerns a first prescription or a switch.\n\nReference · Hazzard 8e, Ch. 68, p. 1060; Harrison 22e, p. 81; Guideline for Medication Management of Distressing Symptoms in Older Patients Receiving End-of-Life Palliative Care, Journal of Evidence-Based Medicine 2026, Guideline Recommendations and Explanations; codeine sulfate prescribing information 2025, section 12.3.",
+    "explanation": "**Start at about 25% to 50% of the usual younger adult dose because older adults are more susceptible to adverse effects.**\n\n**A. 10% to 20%.** This fraction applies to immediate-release rescue doses for breakthrough pain in end-of-life care. The denominator is the opioid taken over the preceding 24 hours.\n**B. 25% to 50%.** Use the usual starting amount for a younger patient as the reference.\n**C. 50% to 75%.** This fraction applies when switching opioids and uses the calculated equivalent dose of the new drug.\n**D. 70% to 80%.** This is close to a younger adult's full dose. With age there is more body fat and less water and the kidneys clear less, so an opioid stays longer. Sedation, slow breathing and constipation then become more likely.\n\nTrap: The 50% to 75% range assumes the patient already takes an opioid. Check whether the question concerns a first prescription or a switch.\n\nReference · Hazzard 8e, Ch. 68, p. 1060; Harrison 22e, p. 81; Guideline for Medication Management of Distressing Symptoms in Older Patients Receiving End-of-Life Palliative Care, Journal of Evidence-Based Medicine 2026, Guideline Recommendations and Explanations; codeine sulfate prescribing information 2025, section 12.3.",
     "ref": "Hazzard 8e, Ch. 68, p. 1060; Harrison 22e, p. 81; Guideline for Medication Management of Distressing Symptoms in Older Patients Receiving End-of-Life Palliative Care, Journal of Evidence-Based Medicine 2026, Guideline Recommendations and Explanations; codeine sulfate prescribing information 2025, section 12.3",
     "images": [],
     "topic": 14,
@@ -803437,7 +803437,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 70% to 80%.** This would leave the initial dose well above the suggested range for older patients."
+          "body": ". 70% to 80%.** This is close to a younger adult's full dose. With age there is more body fat and less water and the kidneys clear less, so an opioid stays longer. Sedation, slow breathing and constipation then become more likely."
         }
       ]
     ],
@@ -803578,7 +803578,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A burst fracture with retropulsed bone rules out both cement procedures, as do coagulopathy, blood thinners and vertebral height loss above 66%.**\n\n**A. Burst fracture with retropulsed bone.** It is a listed contraindication to both vertebroplasty and kyphoplasty. Retropulsed bone fragments in the spinal canal call instead for urgent imaging and urgent consultation with a spine surgeon.\n**B. Vertebral height loss of 50%.** Height loss is a contraindication when it is greater than 66%, so a loss of 50% does not exclude the procedure.\n**C. Fracture at the thoracolumbar junction.** This is the most frequent site of compression fractures, from T12 to L3, and not a reason to withhold cement.\n**D. Persistent pain despite bracing and analgesics.** Persistent, acutely painful fractures are what the two procedures are used to treat, so this is an indication.\n\nTrap: A loss of 50% of vertebral height looks substantial. Check how far the body has collapsed and whether fragments project into the spinal canal.\n\nReference · Hazzard 8e, Ch. 68, p. 1066; Hazzard 8e, p. 1635.",
+    "explanation": "**A burst fracture with retropulsed bone rules out both cement procedures, as do coagulopathy, blood thinners and vertebral height loss above 66%.**\n\n**A. Burst fracture with retropulsed bone.** It is a listed contraindication to both vertebroplasty and kyphoplasty. Retropulsed bone fragments in the spinal canal call instead for urgent imaging and urgent consultation with a spine surgeon.\n**B. Vertebral height loss of 50%.** Height loss is a contraindication when it is greater than 66%, so a loss of 50% does not exclude the procedure.\n**C. Fracture at the thoracolumbar junction.** This is the most frequent site of compression fractures, from T12 to L3, and not a reason to withhold cement.\n**D. Persistent pain despite bracing and analgesics.** Persistent, acutely painful fractures are what the two procedures are used to treat, so this is an indication.\n\nTrap: A loss of 50% of vertebral height looks substantial. Check how far the body has collapsed and whether fragments project into the spinal canal.\n\nCurrent practice: Today (2024) neither procedure is advised as a routine for a painful osteoporotic fracture, because no consistent benefit has been shown.\n\nReference · Hazzard 8e, Ch. 68, p. 1066; Hazzard 8e, p. 1635; National Osteoporosis Guideline Group 2024, p. 45.",
     "ref": "Hazzard 8e, Ch. 68, p. 1066; Hazzard 8e, p. 1635",
     "images": [],
     "topic": 14,
@@ -803647,7 +803647,7 @@
         ]
       },
       {
-        "text": "\nTrap: A loss of 50% of vertebral height looks substantial. Check how far the body has collapsed and whether fragments project into the spinal canal.\n\nReference · Hazzard 8e, Ch. 68, p. 1066; Hazzard 8e, p. 1635."
+        "text": "\nTrap: A loss of 50% of vertebral height looks substantial. Check how far the body has collapsed and whether fragments project into the spinal canal.\n\nCurrent practice: Today (2024) neither procedure is advised as a routine for a painful osteoporotic fracture, because no consistent benefit has been shown.\n\nReference · Hazzard 8e, Ch. 68, p. 1066; Hazzard 8e, p. 1635; National Osteoporosis Guideline Group 2024, p. 45."
       }
     ],
     "examForm": "fact"
@@ -803848,7 +803848,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Selective cyclooxygenase-2 inhibitors are not free of risk, because cardiovascular risk rises with selective and nonselective drugs alike.**\n\n**A. Nonsteroidal anti-inflammatory drugs inhibit both cyclooxygenase enzymes irreversibly.** Most of these drugs inhibit cyclooxygenase reversibly. Aspirin irreversibly inhibits the platelet enzyme.\n**B. Cyclooxygenase-1 is expressed mainly in response to injury and inflammation.** The enzyme induced by injury and inflammation is cyclooxygenase-2, the other isoform.\n**C. Cyclooxygenase-2 has the main role in protecting the gastric mucosal lining.** Inhibiting the constitutive enzyme can remove some of the stomach’s usual protection.\n**D. Selective cyclooxygenase-2 inhibitors increase the risk of cardiovascular events.** Selective drugs such as celecoxib share this risk with the nonselective drugs.\n\nTrap: The main protection of the gastric mucosal lining comes from cyclooxygenase-1.\n\nReference · Hazzard 8e, Ch. 68, p. 1062; Harrison 22e, p. 942.",
+    "explanation": "**Selective cyclooxygenase-2 inhibitors are not free of risk, because cardiovascular risk rises with selective and nonselective drugs alike.**\n\n**A. Nonsteroidal anti-inflammatory drugs inhibit both cyclooxygenase enzymes irreversibly.** Most of these drugs inhibit cyclooxygenase reversibly. Aspirin irreversibly inhibits the platelet enzyme.\n**B. Cyclooxygenase-1 is expressed mainly in response to injury and inflammation.** The enzyme induced by injury and inflammation is cyclooxygenase-2, the other isoform.\n**C. Cyclooxygenase-2 has the main role in protecting the gastric mucosal lining.** Cyclooxygenase-1 protects the gastric lining, and blocking it raises the risk of ulcers and bleeding. Cyclooxygenase-2 is the enzyme that appears with injury and inflammation.\n**D. Selective cyclooxygenase-2 inhibitors increase the risk of cardiovascular events.** Selective drugs such as celecoxib share this risk with the nonselective drugs.\n\nTrap: It is tempting to think that a selective drug is safe because it is easier on the stomach. Its cardiovascular risk remains, as with the nonselective drugs.\n\nReference · Hazzard 8e, Ch. 68, p. 1062; Harrison 22e, p. 942.",
     "ref": "Hazzard 8e, Ch. 68, p. 1062; Harrison 22e, p. 942",
     "images": [],
     "topic": 14,
@@ -803881,7 +803881,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cyclooxygenase-2 has the main role in protecting the gastric mucosal lining.** Inhibiting the constitutive enzyme can remove some of the stomach’s usual protection."
+          "body": ". Cyclooxygenase-2 has the main role in protecting the gastric mucosal lining.** Cyclooxygenase-1 protects the gastric lining, and blocking it raises the risk of ulcers and bleeding. Cyclooxygenase-2 is the enzyme that appears with injury and inflammation."
         }
       ],
       [
@@ -803917,7 +803917,7 @@
         ]
       },
       {
-        "text": "\nTrap: The main protection of the gastric mucosal lining comes from cyclooxygenase-1.\n\nReference · Hazzard 8e, Ch. 68, p. 1062; Harrison 22e, p. 942."
+        "text": "\nTrap: It is tempting to think that a selective drug is safe because it is easier on the stomach. Its cardiovascular risk remains, as with the nonselective drugs.\n\nReference · Hazzard 8e, Ch. 68, p. 1062; Harrison 22e, p. 942."
       }
     ],
     "examForm": "statement"

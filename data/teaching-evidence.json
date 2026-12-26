@@ -37777,24 +37777,6 @@
       "firstSix": "Low sedation and anticholinergic effects compared",
       "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
     },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@5baa3c6fc45275e568a81b1d381fbe5c642ad213e582f7e345fc4e1c223f7da2": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "Adverse Reactions in Pooled Placebo-Controlled Trials",
-      "sha256": "f5d05acfb71e6e3b6e264e979f9303081dd83bde35a14f9a9af4eedd2d3ca34b"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@b1d84aaa62bc5e4024c9ea3f14ba16b771aedd75a2bfb32f5770e492f089b8ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "These medications have a high risk",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/trap@8cfec067e0a5854bff1c4e0d8a6efa7848716c518cf569f693ca2805892969ba": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "4א",
-      "sha256": "ab59afb0d3dc94ba8f68eef6b538edb35968b42a5667aad34fd1eaa9019ba7b8"
-    },
     "question/mcq-17f09ffd3c364a6152215ab7/opening@129633ca0ec837e83da586c7b32de438a8cd9483eb56e3ef6d426491b4ffe5da": {
       "source": "Hazzard 8e",
       "locator": "p. 945",
@@ -74152,18 +74134,6 @@
       "firstSix": "The maximum total daily dose of",
       "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0"
     },
-    "question/mcq-372ee0c239b0866b869ae17a/option/0@5aca497a7d283c717863543488ca85ee9d4ad48a872c5823af9ba5394cd78c7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "NSAIDs that act as nonselective COX",
-      "sha256": "ea0f37ffbe501e7139bb68b2eb810c87bf10e1bad9e0e00b326dfa77f4a2bacd"
-    },
-    "question/mcq-372ee0c239b0866b869ae17a/option/0@6cc11be3a79d36b0b82e40e033d604fc4dd1bec51a87b04f6bb17543f4711e04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "Thus patients on NSAIDs for any",
-      "sha256": "c6e90bfff8d90a34b743ce8a2dd9eaef2e8d4017f96a0f5682f54780dfe25520"
-    },
     "question/mcq-372ee0c239b0866b869ae17a/option/1@a7ca0ab94b0eae54ad581fb54e3f4e226c114325c0e4430881abd4f696a2e182": {
       "source": "Hazzard 8e",
       "locator": "p. 1062",
@@ -74175,18 +74145,6 @@
       "locator": "p. 1062",
       "firstSix": "While supplemental oxygen is commonly used",
       "sha256": "9b5f57bcf48f1e4c40c3dd2b75adf9583aa5c84ee7e89c9b2619e9046b2fad9e"
-    },
-    "question/mcq-372ee0c239b0866b869ae17a/option/2@759041713fa9122ba3c6be8ab8dca5b1484d634fc97891723e13539acd0dafa9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "ERAS protocols attempt to minimize the",
-      "sha256": "9fe6db172d4b29cfe01d800b34ce10dc811f015b026beeba429177a10ec5bf08"
-    },
-    "question/mcq-372ee0c239b0866b869ae17a/option/2@ba57e56e755230b8908edb06efdabf4b26a07cb4bba3756ae2216d5bbd5a4f3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "Given the availability of acetaminophen as",
-      "sha256": "c353481b486c95eebd134856fafd83af24e12ffe5a994bf6b0e4a254592f0103"
     },
     "question/mcq-372ee0c239b0866b869ae17a/option/3@1a053b74426373b4f51634a2afa4e59a7634ac5bde8e0ec6be7547097464082a": {
       "source": "Hazzard 8e",
@@ -81163,12 +81121,6 @@
       "locator": "p. 1065",
       "sha256": "b99cff1bfa82a034b83791f116d0d9d2aacd59331fc439af86dd3d432c49e626",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-3d7999beead3072e8a944785/option/0@a9beb20d19931c7138be1c1b3f8c1454fbe913f2ef42e7fa5e0ff2890af590fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "Noteworthy precautions include prescribing gabapentinoids with",
-      "sha256": "b99cff1bfa82a034b83791f116d0d9d2aacd59331fc439af86dd3d432c49e626"
     },
     "question/mcq-3d7999beead3072e8a944785/option/1@88d5f0ee3258f53126a972715ec7799e8d586fa60cbabf94ea70fbbd5bc898cf": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -102624,23 +102576,11 @@
       "firstSix": "COX-2 on the other hand is",
       "sha256": "5b2cf0ee01a784ef87a7415de6007ab7f3a81d52c2e47cdb2f0043519e45a02a"
     },
-    "question/mcq-4f48f83dad420a18532aac88/option/2@ad26a817c43bcd77ae221a1d5dc49c80a5651cd3f5a357667c64d2823c824060": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "COX-1 is present throughout the body",
-      "sha256": "547b1c854f3a1a1b5e6a284b39b2b673548bf5d8e40ff58e408ca8a3a4a9132d"
-    },
     "question/mcq-4f48f83dad420a18532aac88/option/3@085e4f405cb9216e8936d6a9eb218ae47bd3b46ce757611ab18d980ed2a92d75": {
       "source": "Hazzard 8e",
       "locator": "p. 1062",
       "firstSix": "However COX-2-selective NSAIDs are not risk-free",
       "sha256": "7d34fcd0258f8057a53ce9543465d2143c625ddf3a6749dfa40ec3829f188569"
-    },
-    "question/mcq-4f48f83dad420a18532aac88/trap@d4d2060df6ad53adb98d3446282730cad970d4b3bb6ebf1ddd00ec427d80525d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "COX-1 is present throughout the body",
-      "sha256": "547b1c854f3a1a1b5e6a284b39b2b673548bf5d8e40ff58e408ca8a3a4a9132d"
     },
     "question/mcq-4f5d5e1faeb9ad4a1e952c6c/opening@4b976704ad6fe2491ccb89273e28b52499de96394a2f35a09ba13d721da49cf9": {
       "source": "guidelines/PMC8458067-Uson-2021-EULAR-intra-articular-therapies-recommendations-fulltext.xml",
@@ -152999,12 +152939,6 @@
       "firstSix": "Prescribe laxative treatment to be taken",
       "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
     },
-    "question/mcq-77c63ac1cd72982a0e62f19f/option/0@6df1ac244b73aed5707a60baa2a629144d547e5225a9e68e6d075fb30f8acf2f": {
-      "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
-      "locator": "section: 1.1.18",
-      "firstSix": "Prescribe laxative treatment to be taken",
-      "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
-    },
     "question/mcq-77c63ac1cd72982a0e62f19f/option/0@b66c85be31af1b3d3c507993530fc1e1d6b53c5725d3c132c6dcbb3379c7d67b": {
       "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
       "locator": "section: 1.1.17",
@@ -153046,18 +152980,6 @@
       "locator": "p. 1060",
       "firstSix": "Of note in opioids combined with",
       "sha256": "e9b576058de363329db258ab5724344cf2c7c23a0b21a7390b71c18537e9751f"
-    },
-    "question/mcq-77c63ac1cd72982a0e62f19f/trap@1f67f27db06d759c84cbdcc188b1a2627fb8fc77455bd482159bbf71fd567631": {
-      "source": "Harrison 22e",
-      "locator": "p. 82",
-      "firstSix": "If left untreated constipation can cause",
-      "sha256": "12cff748cafd586dd243c92c324a2f3271d6f38c81fa815cdcb6b46395e5121d"
-    },
-    "question/mcq-77c63ac1cd72982a0e62f19f/trap@89f308e6baeabf4a3ba64b8e440b064eb7171388dba6a4419f822b958e8897a7": {
-      "source": "Harrison 22e",
-      "locator": "p. 82",
-      "firstSix": "If left untreated constipation can cause",
-      "sha256": "12cff748cafd586dd243c92c324a2f3271d6f38c81fa815cdcb6b46395e5121d"
     },
     "question/mcq-77cd058ab91332515a340950/opening@51963a31b88367f59ca1dfa64aefbb4989951d2585c693965cbd4e44f6bcbaff": {
       "source": "Hazzard 8e",
@@ -155174,18 +155096,6 @@
       "locator": "section: RESULTS",
       "sha256": "4a08d392079f5e1cf0599d064033e7efc2a8c483ed214752c16e0b7e8d17c275",
       "source": "guidelines/PubMed-11111229-Scherder-2000-pain-scales-Alzheimer-abstract.txt"
-    },
-    "question/mcq-795f2687afa4d5918ddb65de/option/3@21f34ec8f04416a30ab288a7eec66f083c4dd554e3e521eea8b9bcee618c6a35": {
-      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "7 הטיפול בכאב בקשישים Position Paper",
-      "sha256": "71a92bdf26034afa46f2a6d086eb99fe0552e9d0bfefa90ae1001b77423d6355"
-    },
-    "question/mcq-795f2687afa4d5918ddb65de/option/3@2695d0dce7f722e07e5b19b326ec0cf65079091e86e15d19f0d16175834a2ed1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1059",
-      "firstSix": "vertical 100 mm line with one",
-      "sha256": "65532ab94fb65f861e322dfa8efd65d97b0d4a7b2ac38c2a9816a436215264ab"
     },
     "question/mcq-795f2687afa4d5918ddb65de/trap@68afc3a2d9314eb1b97e4b0b5cedfaedff1804e6119355851a957356e2a369f9": {
       "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
@@ -161291,30 +161201,6 @@
       "firstSix": "Due to these drugs effect on",
       "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97"
     },
-    "question/mcq-7e4990226f4077abd0308485/option/0@109f19b4073964189cdf34f7647124abc9c8214ca4dce8baa14a4c80c533976c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "Despite their efficacy at low doses",
-      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
-    },
-    "question/mcq-7e4990226f4077abd0308485/option/0@687be19e1eddd6a0664297dafbac6bcb0fdcbe8abca7aef1987cc0747695ec3d": {
-      "source": "Harrison 22e",
-      "locator": "p. 101",
-      "firstSix": "Thus in the elderly or in",
-      "sha256": "0d3fb8d8bdf1d8e4c198650c45e99621adf2163951a55d0f49b4192a1a5e1090"
-    },
-    "question/mcq-7e4990226f4077abd0308485/option/1@84383ddc6796429e70987d14cc476f593ae912eb506f496c77e2dd8a5ca0472b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Low sedation and anticholinergic effects compared",
-      "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
-    },
-    "question/mcq-7e4990226f4077abd0308485/option/1@9778ce25a8da91793c5bb7f1986c98c5ea6c5ed2281a0bbf63b3bbea22625d0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "Additionally Beers Criteria American Geriatric Society",
-      "sha256": "14541a17dc415c5ca8ebd1d8e5a49c49936aa9814df79b56b461a7a5ade79087"
-    },
     "question/mcq-7e4990226f4077abd0308485/option/2@bd5bbb079ae870a5587b53df07b24dd779e49f8e81893579e8e73368a0e9cb56": {
       "source": "Hazzard 8e",
       "locator": "p. 1065",
@@ -161332,18 +161218,6 @@
       "locator": "p. 1065",
       "firstSix": "Thus dosing should always be initiated",
       "sha256": "9323092ab91523fe44933ffd24fe711fd1d8b9eca2038e9876e25bc9447a8781"
-    },
-    "question/mcq-7e4990226f4077abd0308485/trap@88cd449dc491ef618df49ee76ff51714c6919550085cc98ea53bdfcd438ddcb0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Beers Criteria AGS 2019 avoid due",
-      "sha256": "03c64653764c131f085655245f9831e7586eff35ba6984f0582638df7b1908f5"
-    },
-    "question/mcq-7e4990226f4077abd0308485/trap@adf2cc2c445c812dd398a096202dd9794780ba0bccb3551c74197a34a356bcc4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Beers Criteria AGS 2019 avoid due",
-      "sha256": "03c64653764c131f085655245f9831e7586eff35ba6984f0582638df7b1908f5"
     },
     "question/mcq-7e4a2cd9400c0e8231db7ab7/opening@75feb70dbe3b6bb93cb2ee5d079af0cabc6c50de558100dc6d0d0f3d85f57c53": {
       "source": "Hazzard 8e",
@@ -245412,18 +245286,6 @@
       "sha256": "7e6de2b4a762e081d1ebe2e71817ee07a096c925e22cc39b395f1c411100e751",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c6d5d418c0657e5ffa7923f3/option/3@e5a28a5341df0b289f11861afd2392e0e267de6f1af3fc62f8b775d84429c477": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "These medications have a high risk",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
-    },
-    "question/mcq-c6d5d418c0657e5ffa7923f3/trap@faa4b2bf0fe30cc8646df40e6931afe59bb98829dcf878bfca5cb494484d164e": {
-      "source": "subspecialty/2025_key-after-appeal.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "79א ב ג ד כל התשובות",
-      "sha256": "40ae30801d8d01b24dd157afebb2fd092a32e62a20e1ce77eb6046d1689e3d22"
-    },
     "question/mcq-c73e90cef0c274b6ba5f314d/opening@ec205f5f05d3725245dbf9aa00ddf0c891328670e231f547281efc8faafd850d": {
       "source": "Hazzard 8e",
       "locator": "p. 1255",
@@ -269190,12 +269052,6 @@
       "locator": "p. 1056",
       "sha256": "2ae3c07373c3cc3917d4ad8fc1fdea4ec564b16048e3e6f63830c03abb8e7f2b",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-dd85189b9b4331793e4d5fdc/option/3@85c3e3ab396a85ad23bd95266583c3cb10ff944b2013129db924694da033ce8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1057",
-      "firstSix": "posttraumatic neuralgia postamputation or phantom limb",
-      "sha256": "cbdb4a031ea7d6f5d1d8254f081d7eaba5bba21512de9d664f6fdde31083168d"
     },
     "question/mcq-dd85189b9b4331793e4d5fdc/trap@5ccf5fee510d80ba52b0fc2fc7e92d0267f2ee54dae6a786d56739938962ad9a": {
       "source": "Hazzard 8e",
@@ -296717,12 +296573,6 @@
       "locator": "p. 81",
       "firstSix": "When switching one should begin with",
       "sha256": "ab982d625b72678966c09b9eb1750ac72c9e96e20e85398a57a82402fc1846ff"
-    },
-    "question/mcq-f381cc18b90f83e0b0d1a0ac/option/3@2c85f365a9e8087c5bd555513e55f8806edae66dbcfe8a123d371c098d999103": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1060",
-      "firstSix": "Because of the increased risk of",
-      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
     },
     "question/mcq-f381cc18b90f83e0b0d1a0ac/trap@698c86bbcede6c7a76589c5c5a96805609800144e809053ebab737a1d6edccc0": {
       "source": "Harrison 22e",
@@ -395646,44 +395496,6 @@
       "firstSix": "Team members e.g nurses pharmacists and",
       "sha256": "a9cd8f81ae0b038543c2bb9c9113426cd47f434bc04e2fff1c241687b628b3bf"
     },
-    "study/68s/row/1fc2b4b8b900c4393321@3fa934dc70546fc3198ab12f2485e12b7a1f60ed4a47a2e62659187a9a46e3e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Risk for hyponatremia monitor Na and",
-      "sha256": "6fbb3ece797e3a245a3c6ef58d335991d2ec4a0106be22e9e99dede3f459630d"
-    },
-    "study/68s/row/1fc2b4b8b900c4393321@4e7b2e98a8807fedf9ad7c802fb83e46685a66a4504068a1f2103dddaac1aa36": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
-      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
-    },
-    "study/68s/row/1fc2b4b8b900c4393321@67af10905d7c90456698aa47b48c152d143e5b88889dc6bc8ced2670a496d986": {
-      "source": "guidelines/FDA-label-Tegretol-carbamazepine-Novartis-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Trigeminal Neuralgia see INDICATIONS AND USAGE",
-      "sha256": "d77e1ff18d894d5cd5bb355c72a24ede4d463c5c80ad9055cfe388dd26ead216",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1063",
-          "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
-          "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
-        }
-      ]
-    },
-    "study/68s/row/1fc2b4b8b900c4393321@9d7a56c45d39ebab8e1c2b6bbb27ff9d482a9325acdb281bbc5f8a01ca76cab8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "Due to these drugs effect on",
-      "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97"
-    },
-    "study/68s/row/1fc2b4b8b900c4393321@dc93ba1d0a3b3127a1c61439b134a0a9876767a768d833b1cc25fa99ff74e6ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "While sodium channel blockers like carbamazepine",
-      "sha256": "b3fbd4e2ce4c7a2eea6eeaa25547b0b86687d1961c9220727d4c8a8589c4b5fa"
-    },
     "study/68s/row/287fb42850e0c7296534@287fb42850e0c7296534d2f0f314af183ea58af34c163e18076956da9cd758fb": {
       "source": "Hazzard 8e",
       "locator": "p. 1056",
@@ -396315,24 +396127,6 @@
       "firstSix": "Offer oral immediate-release morphine for the",
       "sha256": "9531b1fe2000ef53cd0bdc1f0de784be9117ad8bf665a017781abf6b23b96cb6"
     },
-    "study/68s/row/c19d60fb1e29a6fc89c3@1f2edefb96aaa3fc614eedc45f0f6e8e7137e119eea58db7ebab960626183333": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "While all patients receiving opioids are",
-      "sha256": "2c84639bc02ea51903d28f87af722cbb333750682606b290e626e7e945ee3021"
-    },
-    "study/68s/row/c19d60fb1e29a6fc89c3@91a65fbd0fe682f4e7a38e6da66c58f0f1afbdf9a0498bfefffc10970757311b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "However in contrast to patients with",
-      "sha256": "8686fae456e071dc9ee239007d070aac2c9be242209cde9502182f6767dc0694"
-    },
-    "study/68s/row/c19d60fb1e29a6fc89c3@aac9961e238f14d35455428e56f42b3230f2904810e2906665defa40f1c4f158": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Management of patients with opioid-induced hyperalgesia",
-      "sha256": "a70aa7ffcfed0c55b32efab90ae90e7e4ea94b5faaac1b3692a10588db37c156"
-    },
     "study/68s/row/c28442cd20ce06518110@c28442cd20ce0651811070c4e16f8526f73906c7d5d73474d5ccd658a8442ebd": {
       "source": "Hazzard 8e",
       "locator": "p. 1061",
@@ -396424,24 +396218,6 @@
           "sha256": "dd49fe5d64931e0be1bdbbddd8147c4a81e942e1dc328d847c441f12b499c8a5"
         }
       ]
-    },
-    "study/68s/row/e1085b99b85b0330021d@a1d6d28442920c780430f0091040464efa110ab96f181d5ead15d5ca05a314e1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
-      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
-    },
-    "study/68s/row/e1085b99b85b0330021d@c7daf5dbb147c73f5e23b96ca440ea59284e969c2b2460bcf3d1042b0fc68723": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
-      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
-    },
-    "study/68s/row/e1085b99b85b0330021d@f0e9caaef1f800afb676cbfecc76f97f4bd7a558edc8ef1901425412748de5ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Risk for hyponatremia monitor Na and",
-      "sha256": "6fbb3ece797e3a245a3c6ef58d335991d2ec4a0106be22e9e99dede3f459630d"
     },
     "study/68s/row/e880571a8cc3daa4ef73@e880571a8cc3daa4ef73e9022ca7f5e2044740263f154adf8e5f45d0ee8445fd": {
       "source": "Hazzard 8e",
@@ -397558,20 +397334,6 @@
       "locator": "PDF p. 1",
       "firstSix": "2025",
       "sha256": "b2b2f104d32c638903e151a9b20d6e27b41d8c0c84cf8458738f83ca2f1dd744"
-    },
-    "study/68s/sentence/a23ee692c99d6704f598@a23ee692c99d6704f5986893cf6c5ba215b000809e412d02031349c42cc1458f": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
-      "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74",
-      "also": [
-        {
-          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-          "locator": "section: TABLE 6",
-          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-        }
-      ]
     },
     "study/68s/sentence/a35c54db0956593dba77@a35c54db0956593dba77dd28a6f6099ea63281e5ff4a34cf6bfa9b1991e24b67": {
       "source": "Hazzard 8e",
@@ -487813,6 +487575,584 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "question/mcq-7e4990226f4077abd0308485/option/1@2d2a5fe10b5d9b38d485d9447c020701b287301e7431181123eed615a19a7fb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Additionally Beers Criteria American Geriatric Society",
+      "sha256": "14541a17dc415c5ca8ebd1d8e5a49c49936aa9814df79b56b461a7a5ade79087"
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/0@5c19b8fc946e5c3b71d9b3af58fe78fdd6e6f8ad909aea169338fe666915ebe6": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "נמצא כי כ NSAIDS כתוצאה מתופעות",
+      "sha256": "06f4d559237a44bd04b750167f20ecbdc69fb184d3a4e4f25691cfe901415b85"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/trap@bec42a4fdaf0628801751d1af020cf5dc4ee2c19f8c5b2c93af71a627b03a256": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/0@e7a1a46639a8bf65bee6415ae58f75ee8ea7949b15e24e65c4282659edf9374b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-3d7999beead3072e8a944785/option/0@65de9273b649c25f79913a65ad8502bed9bab49992392cedba94d640ee7a8e16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "study/68s/sentence/a3bc89c131ec15e2ea29@a3bc89c131ec15e2ea2927a49fa3609528e87963d5d0b404ee044494fdbe112e": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "SSRIs בקורטיקוסטרואידים אנטיאגרגנטים או אנטיקואגולציה או",
+      "sha256": "38a15e92673d4f9b945336182bc67972b0f4612617e16936e7c433eb51006b88"
+    },
+    "question/mcq-1741c95abf8208f4c97a45c4/option/3@aa7eca57a2e227bcb77b705e7166d9c4a9d4de5c8a44d4efe6954011f7fa9b9f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid Moderate Strong Opioids Gabapentin Pregabalin",
+      "sha256": "8c0c8eda9f4688dc38d4c49992eca85fcc3062c1790a31786f95efcf313a826f"
+    },
+    "study/68s/row/f75a6b91c95eb3255365@a07fd178c2c23bdb7cfbbd13169c788f3abcb1a83f0b6560587959906483d71e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3553",
+      "firstSix": "Carbamazepine should be started as a",
+      "sha256": "c070c5fa587279aca4bda18d89673a5530049920f29a3feab2251f6bf81aff8a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+          "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+        }
+      ]
+    },
+    "study/68s/row/d3df747cc5256611a598@80981ead6a82cb3634542ea389b22e9bc0967defea15fc7b3b3fe1f24a887325": {
+      "source": "Harrison 22e",
+      "locator": "p. 3553",
+      "firstSix": "Carbamazepine should be started as a",
+      "sha256": "c070c5fa587279aca4bda18d89673a5530049920f29a3feab2251f6bf81aff8a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+          "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+        }
+      ]
+    },
+    "study/68s/row/d3df747cc5256611a598@f0e9caaef1f800afb676cbfecc76f97f4bd7a558edc8ef1901425412748de5ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Risk for hyponatremia monitor Na and",
+      "sha256": "6fbb3ece797e3a245a3c6ef58d335991d2ec4a0106be22e9e99dede3f459630d"
+    },
+    "study/68s/row/f75a6b91c95eb3255365@dc93ba1d0a3b3127a1c61439b134a0a9876767a768d833b1cc25fa99ff74e6ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "While sodium channel blockers like carbamazepine",
+      "sha256": "b3fbd4e2ce4c7a2eea6eeaa25547b0b86687d1961c9220727d4c8a8589c4b5fa"
+    },
+    "study/68s/row/f75a6b91c95eb3255365@9d7a56c45d39ebab8e1c2b6bbb27ff9d482a9325acdb281bbc5f8a01ca76cab8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Due to these drugs effect on",
+      "sha256": "9b9e0e591572b0e5b0550e4349a5baa72f6950ee0ad2e1640ebf68f5eb27ea97"
+    },
+    "question/mcq-4f48f83dad420a18532aac88/option/2@d868f7106f3efb6be8fab33f821643e4971656716488616e4d4521d5ec4029c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "COX-1 is present throughout the body",
+      "sha256": "547b1c854f3a1a1b5e6a284b39b2b673548bf5d8e40ff58e408ca8a3a4a9132d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Inhibition of COX-1 is associated with",
+          "sha256": "11cd9ffdc2f0a5e59eaf0458675682adb24876e2d265f71d45fe3c98c5a4c99f"
+        }
+      ]
+    },
+    "question/mcq-4f48f83dad420a18532aac88/option/2@bfa0d62bfaf234790dbf63c40ec26b6d6eedc402c7b7bd6c31aa843de444b57e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "COX-2 on the other hand is",
+      "sha256": "5b2cf0ee01a784ef87a7415de6007ab7f3a81d52c2e47cdb2f0043519e45a02a"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/3@473ac8e65023e7858b073ee8162aa37adab1036cd2ded97f2faf81f624fe25f6": {
+      "source": "guidelines/UK-Neurontin-300mg-capsules-SmPC.html",
+      "locator": "section: 4.8 Undesirable effects",
+      "firstSix": "System organ class Adverse drug reactions",
+      "sha256": "77dd9dedf897b225b25797cd5446af9dd8967557e15fa6ce9d6cf472d3eb3b4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Despite their efficacy at low doses",
+          "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/option/3@8ee4632c393c898418f4558d8f8d4119e504ea227877cd6524f159302678549f": {
+      "source": "guidelines/UK-Neurontin-300mg-capsules-SmPC.html",
+      "locator": "section: 4.8 Undesirable effects",
+      "firstSix": "System organ class Adverse drug reactions",
+      "sha256": "77dd9dedf897b225b25797cd5446af9dd8967557e15fa6ce9d6cf472d3eb3b4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Despite their efficacy at low doses",
+          "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "question/mcq-1741c95abf8208f4c97a45c4/option/3@ac8311b21cf1925e80da357280a16812f54abc219b560ccc8099964f6e8ca5dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Duloxetine 30 120 GI distress dry",
+      "sha256": "7e6de2b4a762e081d1ebe2e71817ee07a096c925e22cc39b395f1c411100e751",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Low sedation and anticholinergic effects compared",
+          "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
+        }
+      ]
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/3@e0063ea4437cebfe1b870774375349730153682ac67abc47220301d42cb26fca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
+      "also": [
+        {
+          "source": "guidelines/UK-Neurontin-300mg-capsules-SmPC.html",
+          "locator": "section: 4.8 Undesirable effects",
+          "firstSix": "System organ class Adverse drug reactions",
+          "sha256": "77dd9dedf897b225b25797cd5446af9dd8967557e15fa6ce9d6cf472d3eb3b4b"
+        }
+      ]
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/option/3@e0063ea4437cebfe1b870774375349730153682ac67abc47220301d42cb26fca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
+      "also": [
+        {
+          "source": "guidelines/UK-Neurontin-300mg-capsules-SmPC.html",
+          "locator": "section: 4.8 Undesirable effects",
+          "firstSix": "System organ class Adverse drug reactions",
+          "sha256": "77dd9dedf897b225b25797cd5446af9dd8967557e15fa6ce9d6cf472d3eb3b4b"
+        }
+      ]
+    },
+    "question/mcq-3d7999beead3072e8a944785/option/0@de80a966922878484c5f211763013eb0b7b84df09d93700cc1b38d6c4ed834e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1065",
+          "firstSix": "Noteworthy precautions include prescribing gabapentinoids with",
+          "sha256": "b99cff1bfa82a034b83791f116d0d9d2aacd59331fc439af86dd3d432c49e626"
+        }
+      ]
+    },
+    "study/68s/sentence/5e3a91fc43eef62137d6@5e3a91fc43eef62137d61caf2f5c28d505e6c057c56631b08dd0cb383440d2b0": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "התוויות נגד מוחלטות כיב פפטי פעיל",
+      "sha256": "11d86b37916d2a6e4ba903ffa708a6e0dd03fce936493f32c5c1cd287710b48f",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+          "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/0@17d0ace49501f739cb460af4002ea080dff1dcdebb920c169addbe5721d418f1": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "התוויות נגד מוחלטות כיב פפטי פעיל",
+      "sha256": "11d86b37916d2a6e4ba903ffa708a6e0dd03fce936493f32c5c1cd287710b48f",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+          "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 6",
+          "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+          "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+        }
+      ]
+    },
+    "study/68s/row/13bc6c9438d9ef292c02@dea4e66c2379316865175d2e5bdc34e27d42c9be9fdaa5add6651a404bb2445f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "While all patients receiving opioids are",
+      "sha256": "2c84639bc02ea51903d28f87af722cbb333750682606b290e626e7e945ee3021"
+    },
+    "question/mcq-7e4990226f4077abd0308485/trap@a0a595ab8275bb1d5ddad0f266dd4db287dc95a78135822d04c03a39a99aff70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-795f2687afa4d5918ddb65de/option/3@8b30dcb622530fac2cf172472bb33630946b8d0892730c709f809830797577e5": {
+      "source": "guidelines/PubMed-11111229-Scherder-2000-pain-scales-Alzheimer-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The results show that the percentage",
+      "sha256": "4a08d392079f5e1cf0599d064033e7efc2a8c483ed214752c16e0b7e8d17c275"
+    },
+    "question/mcq-7e4990226f4077abd0308485/option/0@9a7acd61796a6e83e670550e8a33a8e91008787b244c15af5f6c05be63d4a09a": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "29 נוגדי פרכוס Pregabalin וGabapentin בקורסים",
+      "sha256": "1f3ee7884ca7260e880600d8bcfc340d014b51078da9f73cb996ad51bdb332f2",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "יכולות לשמש לכאב נוירופתי אצל קשישיםMilnacipran",
+          "sha256": "a6ce279710ec2fb627951bd1f88e531f295805ae2f49eab308426fbf9178717c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1063",
+          "firstSix": "Beers Criteria AGS 2019 avoid SNRIs",
+          "sha256": "1f3f296c22e7f3063e839da4c22212f7157455512064adab2b3587d7c7c4943e"
+        }
+      ]
+    },
+    "question/mcq-dd85189b9b4331793e4d5fdc/option/3@b82da2567fd597dce42341d896abb2801d573540f1dd828075ec5260098b68dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1057",
+      "firstSix": "posttraumatic neuralgia postamputation or phantom limb",
+      "sha256": "cbdb4a031ea7d6f5d1d8254f081d7eaba5bba21512de9d664f6fdde31083168d"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/trap@bf2949fc50861eb1952a4707b9a4f23da7475854cbae52d485b7bb6fe4201513": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/trap@6c3144f71ade3300e7007c9414947e01465246b3e2650ad5b51f0a4afd1576d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
+    },
+    "question/mcq-7e4990226f4077abd0308485/trap@ea27ae11aed565c1fb2b69254a97f9d21a1ace1387859910a845a862624404b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-77c63ac1cd72982a0e62f19f/trap@9495614a33b3ec4efdeebc345e17bb5fe3d7b0b392b04ff0de52de6175878029": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "25 42 63 Individuals never develop",
+      "sha256": "8e421e26995aae6fb256c08438c83eb4b7c6139af340b9da7b7978239f2eb513"
+    },
+    "question/mcq-4f48f83dad420a18532aac88/trap@24ed163c4acb238f4bf099051e8fc48c68df7160e277c9022362453e80d4143a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Utilization of NSAIDs that selectively target",
+      "sha256": "08bb5da682521e9fd72c703f392791f8d8fa48e72083729d2a6171306f17ee94"
+    },
+    "question/mcq-4f48f83dad420a18532aac88/trap@b74adfd1a03253b45254fb256b3f4a007666f1a247cb84b00a1ccbe113f272ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "However COX-2-selective NSAIDs are not risk-free",
+      "sha256": "7d34fcd0258f8057a53ce9543465d2143c625ddf3a6749dfa40ec3829f188569"
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/trap@dfac62024a5ce59cab00acb99d345a21a8c89d91a446f4c69db0a7f8bfef1ad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Patients are also at risk for",
+      "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "These adverse effects can include memory",
+          "sha256": "f96ea9431585da369fb03fcb96db571b703f1f209c15283ab9a9e15f98170e0c"
+        }
+      ]
+    },
+    "question/mcq-77c63ac1cd72982a0e62f19f/trap@938712b47cc3ab2071e0584486d078eb699ed63fd655b01831d3d0c5f7e56a01": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "תופעות הלוואי של אופיואידים כגון בחילות",
+      "sha256": "fa61791aa977f8ca6ed72e7dacb11cd1ea8fe1e85d1cb91510de2871217f0b76",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "25 42 63 Individuals never develop",
+          "sha256": "8e421e26995aae6fb256c08438c83eb4b7c6139af340b9da7b7978239f2eb513"
+        }
+      ]
+    },
+    "question/mcq-77c63ac1cd72982a0e62f19f/option/1@557b98bbebdd5532c1741ed6768466a0f530081b129785ea52ef3445ac2e7ad9": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "תופעות הלוואי של אופיואידים כגון בחילות",
+      "sha256": "fa61791aa977f8ca6ed72e7dacb11cd1ea8fe1e85d1cb91510de2871217f0b76"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/0@e4780fda61cd450cb503ea3a26b7abfa6e97b30a6b3808ba9baaec4240071e9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These adverse effects can include memory",
+      "sha256": "f96ea9431585da369fb03fcb96db571b703f1f209c15283ab9a9e15f98170e0c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Patients are also at risk for",
+          "sha256": "43862981b7400ff324adf43e08ddcd3e36ad29cf7582820824dce5305c310292"
+        }
+      ]
+    },
+    "question/mcq-77c63ac1cd72982a0e62f19f/option/0@829dcdb77eab4db80cc117da35c48cb502eaf2a9ffff3927ea94d98fb962655c": {
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "25 42 63 Individuals never develop",
+      "sha256": "8e421e26995aae6fb256c08438c83eb4b7c6139af340b9da7b7978239f2eb513",
+      "also": [
+        {
+          "source": "guidelines/NICE-CG140-strong-opioids-palliative-recommendations.html",
+          "locator": "section: 1.1.18",
+          "firstSix": "Prescribe laxative treatment to be taken",
+          "sha256": "daa5c8923176474604231d65078cc79ae8781668c735ba46cc6a8b40972acafd"
+        }
+      ]
+    },
+    "question/mcq-795f2687afa4d5918ddb65de/option/3@ee349c92b3a5f5defd2afd84a412fd88768de82faa30b28b1344ddce98191207": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1059",
+      "firstSix": "vertical 100 mm line with one",
+      "sha256": "65532ab94fb65f861e322dfa8efd65d97b0d4a7b2ac38c2a9816a436215264ab"
+    },
+    "study/68s/row/13bc6c9438d9ef292c02@91a65fbd0fe682f4e7a38e6da66c58f0f1afbdf9a0498bfefffc10970757311b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "However in contrast to patients with",
+      "sha256": "8686fae456e071dc9ee239007d070aac2c9be242209cde9502182f6767dc0694"
+    },
+    "study/68s/row/f75a6b91c95eb3255365@4e7b2e98a8807fedf9ad7c802fb83e46685a66a4504068a1f2103dddaac1aa36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+    },
+    "study/68s/row/d3df747cc5256611a598@c7daf5dbb147c73f5e23b96ca440ea59284e969c2b2460bcf3d1042b0fc68723": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Oxcarbazepine Trileptal 200 400 mg BID",
+      "sha256": "a779c20e8c6df5de2d35b6ec0f4eabed4ac2f535204ebe9d0c44f4f448a846b9"
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/2@65344c83ea39665ca7a192bdfaac40df6a7f31022d8e43b51227b334f70d4dd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "ERAS protocols attempt to minimize the",
+      "sha256": "9fe6db172d4b29cfe01d800b34ce10dc811f015b026beeba429177a10ec5bf08"
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/2@9865975ee2e10450cd45fe2be8a2938860655c180d042425c66115da6e358637": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Given the availability of acetaminophen as",
+      "sha256": "c353481b486c95eebd134856fafd83af24e12ffe5a994bf6b0e4a254592f0103"
+    },
+    "question/mcq-dd85189b9b4331793e4d5fdc/option/3@5b90c790d81bf722d0d3e4b5707a4b7a7313ccf73ab4454f1ade57f212ffeaae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1056",
+      "firstSix": "Neuropathic pain conditions commonly seen in",
+      "sha256": "fe371dd2364bcbfd54a701684115907eda1ce74266e1027185ba09ae8f40cd41",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1057",
+          "firstSix": "posttraumatic neuralgia postamputation or phantom limb",
+          "sha256": "cbdb4a031ea7d6f5d1d8254f081d7eaba5bba21512de9d664f6fdde31083168d"
+        }
+      ]
+    },
+    "question/mcq-f381cc18b90f83e0b0d1a0ac/option/3@57d669eb8816392148b1e0f60224fc0558b9e71cdc7215a501f9930454f29337": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Thus with any opioid medication older",
+      "sha256": "da6e36e24c574e178e7ae8d402117ea0e5cc118a28d0ddbf2e5a784eb5aad037"
+    },
+    "study/68s/row/13bc6c9438d9ef292c02@aac9961e238f14d35455428e56f42b3230f2904810e2906665defa40f1c4f158": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Management of patients with opioid-induced hyperalgesia",
+      "sha256": "a70aa7ffcfed0c55b32efab90ae90e7e4ea94b5faaac1b3692a10588db37c156"
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/2@5bb9b920467c21a2557eb159a7db76550f2a8aba3fb267cfe924d94279b564a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "If using opioid medications for acute",
+      "sha256": "8c47234668dedd860a8f867ae639a1ce7281cc696a0425ebd2e4354128f9b3fe"
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/key-note@e5f6c3cf93e6d129195b35f27daede37e68c4b3319c0d46340b26bfb44f4a941": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "79א ב ג ד כל התשובות",
+      "sha256": "40ae30801d8d01b24dd157afebb2fd092a32e62a20e1ce77eb6046d1689e3d22"
+    },
+    "question/mcq-c6d5d418c0657e5ffa7923f3/key-note@a13fbf575a74767a3602e4fcba0a04d2afb304525179df74b7ee8f9a502071f9": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "79א ב ג ד כל התשובות",
+      "sha256": "40ae30801d8d01b24dd157afebb2fd092a32e62a20e1ce77eb6046d1689e3d22"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/key-note@a57a9b1b30e595d7dcfdf598270576bc909bcb16aaca0c092c5ae2a40d47f820": {
+      "source": "subspecialty/2025_key-after-appeal.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "4א",
+      "sha256": "ab59afb0d3dc94ba8f68eef6b538edb35968b42a5667aad34fd1eaa9019ba7b8"
+    },
+    "question/mcq-f381cc18b90f83e0b0d1a0ac/option/3@7ed179a9734a436cffc0dd3ad19bf35506893d2a70305c2df00996688de26622": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "Because of the increased risk of",
+      "sha256": "36dd9adbcafbe54e6dee37cf5b63017bd37dcc32f43b52ad4227b9d1896651ca"
+    },
+    "question/mcq-795f2687afa4d5918ddb65de/option/3@42e89089c96664cd01d9de138b1822b41ed6162735aa060aef24aee16615af45": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "מטופלים עם ירידה קוגניטיבית לעתים אינם",
+      "sha256": "d6c6e065b1daa071f8b6bb8d4cc65819b85630b1d4df4939d1b824563f115045"
+    },
+    "question/mcq-2be4273d0464be9a4b3256b6/current-practice@8649fba6ce205c9c5f982a86544caa110080c8ef8c61cd2a0b6804e1f91abba6": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "The current evidence does not support",
+      "sha256": "2e00b6be50cff2c2c2102b0cbb30bc1b42bf0eb728eb1dc14d3e2cee9b290a11"
+    },
+    "question/mcq-7e4990226f4077abd0308485/option/0@c90043e68836ed28e9e7ba5931a77fcd7b92c5441af89c7bcb1bbe863193fd99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Beers Criteria AGS 2019 avoid due",
+      "sha256": "03c64653764c131f085655245f9831e7586eff35ba6984f0582638df7b1908f5",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "29 26 TCA תרופות נוגדות דיכאון",
+          "sha256": "5acc4fc710931a5dcbaa11320c5754f3a45b587fb4ced6006bbfdeed1eee4c5d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "These adverse effects can include memory",
+          "sha256": "f96ea9431585da369fb03fcb96db571b703f1f209c15283ab9a9e15f98170e0c"
+        }
+      ]
+    },
+    "question/mcq-77c63ac1cd72982a0e62f19f/option/0@89f308e6baeabf4a3ba64b8e440b064eb7171388dba6a4419f822b958e8897a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 82",
+      "firstSix": "If left untreated constipation can cause",
+      "sha256": "12cff748cafd586dd243c92c324a2f3271d6f38c81fa815cdcb6b46395e5121d"
+    },
+    "question/mcq-7e4990226f4077abd0308485/option/1@778455bc175cee7f8ca6379b5350ce9fa7e47236e252331439cb4a5427d00e92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Low sedation and anticholinergic effects compared",
+      "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1064",
+          "firstSix": "Additionally Beers Criteria American Geriatric Society",
+          "sha256": "14541a17dc415c5ca8ebd1d8e5a49c49936aa9814df79b56b461a7a5ade79087"
+        }
+      ]
+    },
+    "question/mcq-f381cc18b90f83e0b0d1a0ac/option/3@226d1368b4c896c053125a7b0d403387bb467446894f930fa5446560e14295b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1060",
+      "firstSix": "In addition the increased adipose tissue",
+      "sha256": "8129583153b2c8a48d1ae82fa05e9c85472b87dafc412bbdfd8f17f0dfb56701",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1060",
+          "firstSix": "First given reduced renal function and",
+          "sha256": "e1941f0594623a1525e76bf74f9c4187ada0d2d86c47a010202d96651ee13f0e"
+        }
+      ]
+    },
+    "question/mcq-372ee0c239b0866b869ae17a/option/0@7da49ee17869b923db2c9dc307aa0b44c7f68d7ecdaa2d75f777b0431ede54f9": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "נמצא כי כ NSAIDS כתוצאה מתופעות",
+      "sha256": "06f4d559237a44bd04b750167f20ecbdc69fb184d3a4e4f25691cfe901415b85",
+      "also": [
+        {
+          "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "SSRIs בקורטיקוסטרואידים אנטיאגרגנטים או אנטיקואגולציה או",
+          "sha256": "38a15e92673d4f9b945336182bc67972b0f4612617e16936e7c433eb51006b88"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "NSAIDs that act as nonselective COX",
+          "sha256": "ea0f37ffbe501e7139bb68b2eb810c87bf10e1bad9e0e00b326dfa77f4a2bacd"
+        }
+      ]
+    },
+    "study/68s/row/f75a6b91c95eb3255365@3fa934dc70546fc3198ab12f2485e12b7a1f60ed4a47a2e62659187a9a46e3e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Risk for hyponatremia monitor Na and",
+      "sha256": "6fbb3ece797e3a245a3c6ef58d335991d2ec4a0106be22e9e99dede3f459630d"
     }
   },
   "corrections": {
@@ -493017,8 +493357,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-1741c95abf8208f4c97a45c4": {
-      "issue": "explanation-contrast",
-      "change": "934fb726298c500c0f2e538ec23caf6c2306755c2a8198700b624d096766fb0d"
+      "issue": "t3-2612/s68/mcq-1741c95abf8208f4c97a45c4",
+      "change": "9be36ab9cf39bc21e821ef651d10a22dfcd85c275079791f9267e7b146ae202e"
     },
     "question/mcq-1746223bed498785265bad88": {
       "issue": "parked-unchecked-16.12.2026",
@@ -493077,8 +493417,8 @@
       "change": "2a12144d38c0c0a9ccb734930e1ed8b9466b309486952f3a1013c703e3e137d3"
     },
     "question/mcq-17e66840ae11bd49e4b668cf": {
-      "issue": "C40",
-      "change": "0543a3493b1c6cc603dbda307ca96e4906042172d714410ac3839b9f57772c02"
+      "issue": "t3-2612/s68/mcq-17e66840ae11bd49e4b668cf",
+      "change": "105019f7d72d2dfac4b7b5443481d4af9416f8d95503c626526ae3441dbd9a5f"
     },
     "question/mcq-17ee73f27d7598bb41536d9d": {
       "issue": "meaning-meaning-b22-mcq-17ee73f27d7598bb41536d9d",
@@ -495253,8 +495593,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-2be4273d0464be9a4b3256b6": {
-      "change": "7bd8b481a1ec2eb2ebca2fc085159cc110b371af3d38bbf38ef514fc8bd213e6",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s68/mcq-2be4273d0464be9a4b3256b6",
+      "change": "8bbb9480237e111bc4f51bea97a4009de60dabfa7f66b9112c06de743c192e97"
     },
     "question/mcq-2bed597c32fe379c447c85c9": {
       "issue": "explanation-contrast",
@@ -496525,8 +496865,8 @@
       "change": "a21da38fe3aa08ef46d76da1787f16198d2e6d32375cfc99fbf2aac2dcb90b1d"
     },
     "question/mcq-372ee0c239b0866b869ae17a": {
-      "issue": "explanation-contrast",
-      "change": "814f05bf3292d881c9333d02f954ad205b44a92791673e1b1de2b05c485dd9b6"
+      "issue": "t3-2612/s68/mcq-372ee0c239b0866b869ae17a",
+      "change": "72cae9723b739b0d9ab748648dba42a7c0b6d71276a6c948c5a8af309e394bc2"
     },
     "question/mcq-3733c04cd783cecc3a8cd1f9": {
       "issue": "explanation-contrast",
@@ -497185,8 +497525,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-3d7999beead3072e8a944785": {
-      "issue": "explanation-contrast",
-      "change": "5629f0309a254bf7e3d15ccbbddd1c70e5c15afa69bd40002b231537a5076fa5"
+      "issue": "t3-2612/s68/mcq-3d7999beead3072e8a944785",
+      "change": "00dab76fa43b5ede7dcf193df8922db488485daf4389b29d1bc924a16051ac21"
     },
     "question/mcq-3d888989680306b56de5f140": {
       "issue": "explanation-contrast",
@@ -499113,8 +499453,8 @@
       "change": "a9327184a08178cdcf8e8825d8002ae11372e7e904ce20480c2a3f561c319f4a"
     },
     "question/mcq-4f48f83dad420a18532aac88": {
-      "change": "32e9c59f5c699a87402b87da630ca37453578f950c4e9925d46981e08b192895",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s68/mcq-4f48f83dad420a18532aac88",
+      "change": "6b2ca25d991d3360baea124df4a609b10745c8aa7c4703121ebf6cb0ab4819d4"
     },
     "question/mcq-4f598f91d8b03b18446ff9d5": {
       "issue": "parked-unchecked-16.12.2026",
@@ -503605,8 +503945,8 @@
       "change": "3282725f2d4ecd1b5ec434c6390d3ba83abcac1d647b9f5a2f6dfde04ccc3559"
     },
     "question/mcq-77c63ac1cd72982a0e62f19f": {
-      "issue": "explanation-contrast",
-      "change": "3c459070b789fd99497643ad73b31e63362a40104e3e4c2956817bb0b1f71bac"
+      "issue": "t3-2612/s68/mcq-77c63ac1cd72982a0e62f19f",
+      "change": "879744c82ac0fbde588cc302ff2ab8d405dc329d618be529b4ab464a4dab096b"
     },
     "question/mcq-77cd058ab91332515a340950": {
       "issue": "lost-facts-2612/mcq-77cd058ab91332515a340950",
@@ -503793,8 +504133,8 @@
       "change": "972c5bab9da1458a2d0fcfec7c7c77989686bd883aba7c3d1a6972a43d831961"
     },
     "question/mcq-795f2687afa4d5918ddb65de": {
-      "issue": "explanation-contrast",
-      "change": "5436115b61bca458dd73426704c4f6f9f9772a74c16822804f71e8c7f2606bf2"
+      "issue": "t3-2612/s68/mcq-795f2687afa4d5918ddb65de",
+      "change": "b27f1b51da15fef034513e16f7cbf28ef2ceccb142fa3e1a74e8de3832aac50f"
     },
     "question/mcq-796adcf1890b357b3298cfb0": {
       "issue": "explanation-contrast",
@@ -504321,8 +504661,8 @@
       "change": "581b001968ebcc610ddc28ffe56654bc1d2c0fd5a50c62edd718ef669319cb63"
     },
     "question/mcq-7e4990226f4077abd0308485": {
-      "issue": "explanation-contrast",
-      "change": "89a95151b7029edccb6b5d8d3026463d030f061335fa6c65a12490c01718ccfe"
+      "issue": "t3-2612/s68/mcq-7e4990226f4077abd0308485",
+      "change": "5bfe07b0c2dbcd9ee6bc8fb010f0a78cc1dd18247f7df3eb9989578c9c55fb10"
     },
     "question/mcq-7e4a2cd9400c0e8231db7ab7": {
       "issue": "explanation-contrast",
@@ -511961,8 +512301,8 @@
       "change": "7f4fea5eea8e4a4649851a3bf1dd46a6ee77e77034bb7707c1c4fdebc5aa8a3a"
     },
     "question/mcq-c6d5d418c0657e5ffa7923f3": {
-      "issue": "C40",
-      "change": "8943d584742526a6524679e4af7f9327a0a5204c27b4add2dc94f3956584370c"
+      "issue": "t3-2612/s68/mcq-c6d5d418c0657e5ffa7923f3",
+      "change": "e4b75264e0c2f01aafdaac10a282f2fb99de49673f68e5d8a77605517ba79f4f"
     },
     "question/mcq-c6ed4f5c724efa47c326b9fe": {
       "issue": "parked-unchecked-16.12.2026",
@@ -514261,8 +514601,8 @@
       "change": "d4ace9c29c1992826aa277e09a31a0d6f953b7c5ad01a977edc2d7304159a4a6"
     },
     "question/mcq-dd85189b9b4331793e4d5fdc": {
-      "issue": "official-explanation",
-      "change": "cc1aec509e35519909df7ae7012363936da364a6ba182ea47d7004b509969c25"
+      "issue": "t3-2612/s68/mcq-dd85189b9b4331793e4d5fdc",
+      "change": "48a1817e7d334c76bc6c3434be50ca9e73487adb6eb438d51e58191d26f9a515"
     },
     "question/mcq-dd8a6916acbe8fc57738d783": {
       "issue": "official-explanation",
@@ -516753,8 +517093,8 @@
       "change": "b913fd31e12bc4f39f2f98a9d11197177cf02112a31a6f7fbe5ac89a7d1871f5"
     },
     "question/mcq-f381cc18b90f83e0b0d1a0ac": {
-      "change": "e0adb5185e7acc10ca7f821cc8b41c0a34ea9e4318913985c79ada77000925f4",
-      "issue": "explanation-contrast"
+      "issue": "t3-2612/s68/mcq-f381cc18b90f83e0b0d1a0ac",
+      "change": "b1cf8abff8e36c3b75ca148ad71131123efb5de813d1c4f5cea5f2f615da119d"
     },
     "question/mcq-f3820b86b088f8e43acf85a9": {
       "issue": "explanation-contrast",
@@ -524313,8 +524653,8 @@
       "change": "03934f27d27a3a26b5007a07b563824c54b2b80e076fcc7ba83ff1c954168dfd"
     },
     "study/68s": {
-      "issue": "summary-2612/68s",
-      "change": "eb9b0efb34049b7c07c8c9f72c6bc22143add73cc3130874caa9a60d7884e3e6"
+      "issue": "t3-2612/s68/68s",
+      "change": "76db496b36e8eaa921175aa4fac35c3aec2510a3446069c85fae99270fb4904e"
     },
     "study/69s": {
       "issue": "U1",
