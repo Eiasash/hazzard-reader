@@ -465731,6 +465731,92 @@
       "locator": "p. 80",
       "firstSix": "DSM-V has defined this complex bereavement",
       "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
+    },
+    "study/65s/row/b4eef5a2095fbc0fa5c9@d0295223d0692b4eea0e8005750934fa13e401725f97ecf5c3724edddc52d93b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
+    },
+    "study/65s/row/e75696e734ef5401cc96@5d65a6c63e2a803937b24d32770fec062b6788d52b0836390095fea00e05b667": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "מומלץ להעלות מינון שלSERTRALINE LUSTRAL בהדרגה",
+      "sha256": "91df916926ca840662a2474f9031baa98ca2a4505c55c71eff00b3abc8af7b5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Escitalopram 5 10 GI distress sexual",
+          "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+        }
+      ]
+    },
+    "study/65s/row/d7bd180cf2dcfa39fb79@f053371552420a85886af5681d102b37011e7f01af3efa453dc94c7433cb160b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Escitalopram 5 10 GI distress sexual",
+      "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/65s/row/e2b8fa9621c4333b8b20@f0f4b8c7021b96ce4eff49b58068ea7d95af289fac2c19bac270a5c89812c3c2": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.16",
+      "firstSix": "When stopping a person's antidepressant medication",
+      "sha256": "4a6caeb05f6d6cf8d40978bff0bcac1ef890f97c411d2a9962d16e1bd67a49a2"
+    },
+    "study/65s/row/b4eef5a2095fbc0fa5c9@87b8ec9e6916d9aa12218ee055db78d9e519de774e60787f10b2b48cef8b924c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/65s/row/d7bd180cf2dcfa39fb79@2aa6b17d6a4344506324ea75351c78e65a3ce93e844f0a4a9275b2e233e908d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Sertraline 25 200 GI distress sexual",
+      "sha256": "cfe5cd9e970e996f5ae3ebbb14758f183a4b00aeec91f3332c5ca866a7da9f34"
+    },
+    "study/65s/row/b4eef5a2095fbc0fa5c9@312a0308c2b54abb451833c27ecfa3f9cfa526f3816678d69d8c03043803ac0b": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: New data for QT prolongation with citalopram and escitalopram",
+      "firstSix": "The maximum dose of both medicines",
+      "sha256": "a3f53d60248a3e716f6a5daf64fe35824fdc2856722235e1015eb368e9adc6d2",
+      "also": [
+        {
+          "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Elderly patients 65 years of age",
+          "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+        },
+        {
+          "source": "guidelines/MoH-IL-Cipralex-escitalopram-physician-leaflet-2021-05-Rishum_21_551514721.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Elderly patients 65 years of age",
+          "sha256": "3e41187c3390231a65a034fcc2463c037dbf5c8c99c18d425d9108ebe19b737d"
+        }
+      ]
+    },
+    "study/65s/row/e2b8fa9621c4333b8b20@97bc4bc397b3fed63590133b18eb1009369abb3330b2fff8c67c95b1455cad6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1016",
+      "firstSix": "If withdrawal symptoms happen even with",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
     }
   },
   "corrections": {
