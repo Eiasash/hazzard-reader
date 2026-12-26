@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1082",
+      "date": "2026-12-26",
+      "changes": [
+        "Required articles: the page is rewritten by what you need to decide, with what the exam credited beside what is true today.",
+        "Seven Summaries are rewritten in the order you meet the patient: Frailty, Major Depression, Hip Fractures, Cardiac Arrhythmias, Osteoporosis, Cancer and Aging, Muscle Aging and Sarcopenia.",
+        "Israeli law: 42 past questions have a clearer explanation that says why the wrong choice does not fit this patient.",
+        "From more past and practice questions, Read the Summary opens the line that answers them."
+      ]
+    },
+    {
       "version": "v1081",
       "date": "2026-12-26",
       "changes": [
