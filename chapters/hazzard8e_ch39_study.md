@@ -40,7 +40,7 @@ In type 2 diabetes a high glucose seldom gives the classic symptoms. It may show
 
 ### Severe symptoms first
 
-Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and repeat it until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
+Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and repeat it until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once, but only when you are sure that the low sodium caused it. In mild hyponatremia (130 to 135 mmol/L) it rarely did<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
 
 Whatever the cause, check the sodium often and keep its rise **≤8 mmol/L in the first 24 hours**. This is a ceiling, not a target: 4–6 mmol/L usually relieves severe acute symptoms.
 
@@ -62,7 +62,7 @@ Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with norm
 |---|---|---|
 | Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself. |
 | Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Low pressure, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline** |
-| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Seizures, coma or confusion:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
+| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
 | Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
 
 SIADH is the leading cause in older adults. It comes from drugs (SSRIs, NSAIDs, haloperidol), lung or brain disease, cancer, or hypotonic fluids after surgery. But its urine is not dilute.
