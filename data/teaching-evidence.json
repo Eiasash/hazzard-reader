@@ -113908,125 +113908,17 @@
       "sha256": "a80fc656e2823184bd4e8fbc6e920c4681e63b91b2b71755a4370e4f097b91a3",
       "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
     },
-    "study/59s/sentence/01f2d399e1527ed0863b@01f2d399e1527ed0863bd5ca713c6a25b35b61028da3e30f06d64bb7cb20aa23": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "Estimating life expectancy in cases of",
-      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
-    },
-    "study/59s/sentence/159ddafd61dc69b15c36@159ddafd61dc69b15c360fc27374a1df2e9b08bec053a520b9a2131b92bd2ecb": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "In patients with advanced dementia the",
-      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
-    },
-    "study/59s/sentence/25b18b0e6fe54a54d9e5@25b18b0e6fe54a54d9e53f0cbd4718591769d0051e6f21952738b6a56d7cdd48": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: Infections",
-      "firstSix": "Infections are very common in patients",
-      "sha256": "ffc57189d7e7a292e5ff048c2d91bda263e6016ea991710eb3c92e76090178ad"
-    },
     "study/59s/sentence/2859655dfbd00446427a@2859655dfbd00446427ae99648b5a3a5f6705c62e2c6daaddbc432e925ca582b": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
       "locator": "section: Infections",
       "firstSix": "Infections are very common in patients",
       "sha256": "ffc57189d7e7a292e5ff048c2d91bda263e6016ea991710eb3c92e76090178ad"
     },
-    "study/59s/sentence/2d78dacad7ae0838d799@2d78dacad7ae0838d799ca267e55fcb0d4f57025da4b370043f78f9e42adff75": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: Infections",
-      "firstSix": "In the CASCADE study patients with",
-      "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c"
-    },
-    "study/59s/sentence/311ac750fa08e68c8301@311ac750fa08e68c830168c7a2e3540a4010870ad8c079bde08da5bcee7d99b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 916",
-      "firstSix": "As swallowing difficulties develop modified diets",
-      "sha256": "bc2f44cd5d2560e834156cc2bd442d0c795f77fb965b639377e4d72c1b45dc03"
-    },
-    "study/59s/sentence/3d08c34c97cdabab62e5@3d08c34c97cdabab62e5351f7294c8ccb774101b24e40221d2f7e9b35e6acda8": {
-      "source": "required-reading/4Recommendations.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c"
-    },
-    "study/59s/sentence/652b3b2c13318a9b11ad@652b3b2c13318a9b11add92fe9682a5f8e9aeef4709b43d6a0ab8842802afcfd": {
-      "firstSix": "Subsequent analyses of APOE ε4 carriers",
-      "locator": "PDF p. 1",
-      "sha256": "f54149c9b714cbd0076c1a42449ec6c5bae4db8f7bf35008d569352044c28e91",
-      "source": "exam-cited/Dementia - Vascular risk factors and AD progression JAGS 2020.pdf"
-    },
-    "study/59s/sentence/8b4298bc1cf65ae8a1e3@8b4298bc1cf65ae8a1e31ea997ba9e832ae2ae856bb9e6e15511210d99b3a342": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "The clinical course of advanced dementia",
-      "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
-    },
-    "study/59s/sentence/8ff326cab90325f9659f@8ff326cab90325f9659ffeb5935140bf280dc2777cc9e27d630791fd67f2cd11": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
-      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
-    },
-    "study/59s/sentence/91fe097399be153c93e9@91fe097399be153c93e91473576f977acfc9e5311899a927884c8a8b4371461d": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: Infections",
-      "firstSix": "In SPREAD 67 of nursing home",
-      "sha256": "2ea5cf3da4e60238fc4bcbfa78e788bd4395aaf0a16cfc87ed93f00640b37a4c"
-    },
-    "study/59s/sentence/980784e1d93f3b8fe416@980784e1d93f3b8fe416f432fafab7719e0504803eeb56d708a66e66f3752187": {
-      "source": "Hazzard 8e",
-      "locator": "p. 916",
-      "firstSix": "Feeding tubes are not recommended in",
-      "sha256": "f504b3f27cc042093eba648a051052aeee3560269e6121557bd07f15f37c89e4"
-    },
-    "study/59s/sentence/9b5bd799bc96a9680ea5@9b5bd799bc96a9680ea5e729b087db4fed25178dd630d80262f190e20af5087b": {
-      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
-      "locator": "section: Overview",
-      "firstSix": "It is for use in people",
-      "sha256": "be6479e142ce336528c27f2962bff1465d562c618de46c93b851d3197456d582"
-    },
-    "study/59s/sentence/9fad4907f16ded4ddc74@9fad4907f16ded4ddc74e41b86408911f98454a502076c2b58b12f67c93cccfe": {
-      "source": "required-reading/4Recommendations.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
-      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
-    },
-    "study/59s/sentence/c70eada040a9960d24a3@c70eada040a9960d24a3108ae89706fcc2fb1430bdaf7bdb09b05904599e916c": {
-      "firstSix": "x Executive summary This is the",
-      "locator": "PDF p. 12",
-      "sha256": "09d4090bc7cf69f52b69295bc5fa4341b2f2de750b841a34cd6e803a57a16374",
-      "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf"
-    },
-    "study/59s/sentence/d2234d563f929b7a9500@d2234d563f929b7a95002dc0c07fc964f7b97ba92899d6f8dfc36a93fb25b0c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 901",
-      "firstSix": "The median survival period from the",
-      "sha256": "14f1f1eacf20ceb3d5b1a01e09838b24b7c497fb96872f3da7c6a12fbd41f141"
-    },
     "study/59s/sentence/d54c1c866da10a0cf5ee@d54c1c866da10a0cf5ee898e315487936ffce55b87f3b01a19fa547522396b41": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
       "locator": "section: Infections",
       "firstSix": "In SPREAD 75 of suspected infections",
       "sha256": "4368f7a9eca6b5f4344ec0e3cb5daf1e377c50c646f719df7bf30174f073630a"
-    },
-    "study/59s/sentence/dab515baf597cd6771fa@dab515baf597cd6771fa3df09e237715e43c6f40d0bf4af5ee944f76878dba67": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "In patients with advanced dementia the",
-      "sha256": "da37e514b4d4986849f713e391ddd78455ddeaac6af3519101361e1352d90d27"
-    },
-    "study/59s/sentence/f541ddca1f7e70322dbb@f541ddca1f7e70322dbb497b2da8c4459cbe07b125fc03110394bf0fec1058fe": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Discussion",
-      "firstSix": "37 Other supportive aspects of the",
-      "sha256": "a8be165b731e74e49a2b8541c2fcb201f60e1dc07d939540b651f9c1328f816d"
-    },
-    "study/59s/sentence/fe899febe227a5258a01@fe899febe227a5258a01a678d8d7fb989c51f29ee291e703d835994fb774623d": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "The most common clinical complications were",
-      "sha256": "297c3b30ce1927c13754c5ef0ed2b2a25de0334d26e78bdea6a4e9abe02ee67d"
     },
     "study/60s/sentence/08205a2d7f3693ed6c5a@08205a2d7f3693ed6c5a347df4b2a4caf40efaa2db1b99e7cdb57f1e88eaedc3": {
       "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
@@ -124692,132 +124584,6 @@
       "locator": "section: The Clinical Problem",
       "firstSix": "Estimating life expectancy in cases of",
       "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
-    },
-    "study/59s/sentence/aa5fd12fdb1cc341866a@aa5fd12fdb1cc341866a82618af06e98a9b8ebc5d6c4c4a95e807076238e00ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 898",
-      "firstSix": "Late-onset AD also called sporadic AD",
-      "sha256": "8dc2f0646f1d0727d704111f0b4f6b9fc251fbee1c34eb5f0409fa454b518a82"
-    },
-    "study/59s/sentence/15d39bb618366c35e34a@15d39bb618366c35e34a7cd4bba50ea6a90d96b9bba6dc3b037b25cb53c30237": {
-      "source": "Hazzard 8e",
-      "locator": "p. 897",
-      "firstSix": "These approaches have produced age-adjusted dementia",
-      "sha256": "0dab1ad392ba35e8604b862082515daa9dddd4731eeedffffe421c82250c66b5"
-    },
-    "study/59s/sentence/365b99d3fc888ef85e5a@365b99d3fc888ef85e5acaef3c1d54d7b38c338dac3ab837a3750e323bfe54b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 894",
-      "firstSix": "Worldwide more than 44 million individuals",
-      "sha256": "45348c64a3f1b45f69139a56f01ec24ccd3a98f6f0c6d1c313c124201918e638"
-    },
-    "study/59s/sentence/ed51e6e72547d4eb4483@ed51e6e72547d4eb4483e4c246431a858bfc457b91e978593f78b3653d616eff": {
-      "source": "law-sources-2026/cbs344.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
-      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
-    },
-    "study/59s/sentence/178ce0c7c3b93f3bdac2@178ce0c7c3b93f3bdac250816c4437e879907d700697c7f8b7c8f0ef68c229b0": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 157",
-      "firstSix": "מאפיינים בריאותיים של בני65 155 לוח5",
-      "sha256": "4e9c8d028506c2c2e55f95e8609a0418a46034396de2e45801f7166ca7acd7d5"
-    },
-    "study/59s/sentence/79645e6e53cf02ca6811@79645e6e53cf02ca6811a6cdba8718a76114d2afb87fad8fe5f253e5430cec0b": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 138",
-      "firstSix": "המבוטח רכש אי פעם תרופות כנגד",
-      "sha256": "0d33b77a8e98d7868f6bd1bd3b753346003be18d2d0f6ffd8a80b1c983785192"
-    },
-    "study/59s/sentence/8f8311bb4928dc4d7af1@8f8311bb4928dc4d7af1eaf21bd19c6bd071104e06986cccb736a364a46dbe52": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/59s/sentence/cba9071ef97484798adf@cba9071ef97484798adfba425eb97f07427b95f5185207d9055e7779232a3b0a": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/59s/sentence/36afbf5bc6e440295127@36afbf5bc6e44029512738b2e62bc13de7421f4839ff4d3d6d25b53e3191a059": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/59s/row/981aa6af98dd95314e2c@02715f076ed167ea27e357b61d12153ef2a8d1bd450927402d173a3d0111e131": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Once a person with SCD develops",
-      "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
-    },
-    "study/59s/row/981aa6af98dd95314e2c@e2e2d59bfa78a8ea98c50441e47826d02dcacdd63626bb476568216a417cc9f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Once a person with SCD develops",
-      "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
-    },
-    "study/59s/row/981aa6af98dd95314e2c@86ef31f46b936dde17f74450b75bc3703a6444ad24572d32fb679068a7a567ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Approximately 12 to 15 of persons",
-      "sha256": "19bf06ad97c723070ca8c3f964dbdc9d02f6e61357bd7b294ad7f952d3e684c3"
-    },
-    "study/59s/row/981aa6af98dd95314e2c@ca520da010cf8dac96a4a7c754dc5f8e402ac7794fc035550d8f5bf8c49a7797": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "MCI patients who have impairment in",
-      "sha256": "6835e58859520e1ddc62816cc9056b730751c7b36612f749ceecd9e0ad473126"
-    },
-    "study/59s/row/981aa6af98dd95314e2c@ada15d68d3e5cb7327e8f17b5f56aa9bef73c45395b24bbab327ef74b76535c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
-    "study/59s/sentence/da066c0cceabdf40377d@da066c0cceabdf40377daf5a021179a74babdb6afa3422e5dad470af86606c02": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Guideline scope",
-      "firstSix": "A triaging test refers to a",
-      "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
-    },
-    "study/59s/sentence/bf025ac455f83368918d@bf025ac455f83368918da17e361434a4bb7ad1c20e2fa95aa72d6cbc6ccb86ce": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Formulating recommendations",
-      "firstSix": "For the confirmatory level the point",
-      "sha256": "579bf7254df6e462ace71391eeaa659a992a88670fbeed3cbe98019487041ce6"
-    },
-    "study/59s/row/50d242002634efd03dff@00cc12769e0cb21f86a687923ccdbe0655835b8cd36e7a17b35d43a0dcc5e126": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Begin at 5 mg once daily",
-      "sha256": "618ab95c51d6a76d1120d08d1599183da35df806aae19c999976554378982dc6"
-    },
-    "study/59s/row/50d242002634efd03dff@b69729a74f967327cf9ad4afa11a492dec4a40420255c47a652bd837f7974ff2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Begin at 5 mg once daily",
-      "sha256": "618ab95c51d6a76d1120d08d1599183da35df806aae19c999976554378982dc6"
-    },
-    "study/59s/row/50d242002634efd03dff@4def7a9df490a75aebc5d7d8a76b1bb48e575b0bc66b440098977ba3b450d72d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "If the clinician thinks there is",
-      "sha256": "01766aabbf1d01c45bf4cc55792e0279ddaf94c073a37b204e7e55bab0f9898e"
-    },
-    "study/59s/row/50d242002634efd03dff@ff556a3ef0c29d154d4c211b88398c8c63ec69fe13336b00262fd17831c8b5cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "Bradycardia or heart block syncope nausea",
-      "sha256": "72cae7676ea0d65112c6c9f78e72d75273df39235e9afaca8e319ca5afbb404b"
-    },
-    "study/59s/row/50d242002634efd03dff@e0e62fb05057d73025974c15a0617d79c97c98706fb05e7d1f816cf3270a90d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "23-mg tablets should not be split",
-      "sha256": "7351e6e6816b6e2c4da3ce35b6bd55fb07f84de47a9d14279889f1ad34c1ecc5"
     },
     "study/43s/sentence/9ee58d69233048674cd7@9ee58d69233048674cd7038b03cbb42907c40cbf22ec82110e0fe3c4ff77c284": {
       "source": "Hazzard 8e",
@@ -155810,12 +155576,6 @@
       "firstSix": "Gastrointestinal side effects may be alleviated",
       "sha256": "a058f06bf68be6a7d347c50823c592cb3e77ee06e3414a64e815754791404d9b"
     },
-    "study/59s/sentence/009c2ea332e6b472a883@009c2ea332e6b472a883b3c07349918c60e5fb3ec9874343241b58dce4bb0bc1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 897",
-      "firstSix": "PATHOPHYSIOLOGY Genetics of Alzheimer Disease Based",
-      "sha256": "6918d2c21f9c0ac8f45afd250e31c9d1a2dcb6c2c8e0a96b25ef070516278aa1"
-    },
     "study/43s/sentence/e203d59dcb00afb0651d@e203d59dcb00afb0651dc45bc5d9d7bdc1c76ef43873c40012c96e2c9adf69af": {
       "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
       "locator": "PDF p. 2",
@@ -159230,120 +158990,6 @@
       "locator": "p. 777",
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/59s/row/7288489cf13a591aceb3@272563c524b761cfd9ee3dda8ed9e8da6b56836db01a88c50e8a8db722943b67": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Intracerebral hemorrhage one may be sufficient",
-      "sha256": "07b7291aa7e8543930f0afbd45158c3d8e938c7fe55d16c1bef91103369894b7"
-    },
-    "study/59s/row/4efc8fb7e9847384c343@7f31ab31aa5616eac4667a9799b36d5e646a5a4c41f5faa732f768efc9e41932": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "A patient who is on a",
-      "sha256": "1d389fbc261c64be01d003dbc9a08861f29b1c671ca0e65214b52e2e60132f78"
-    },
-    "study/59s/row/4efc8fb7e9847384c343@a3d30714c8fd406156fba961e8cd74ecb07c2ab0e4b7467ba8f0051545e20a58": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.3 Switching to EXELON PATCH from",
-      "sha256": "3f8a8dd47ca68cb1855b48153c3db773b3c039aa0148aa9acef7b09cebc9efcd"
-    },
-    "study/59s/sentence/c3cc776ae2aa2ebb41e4@c3cc776ae2aa2ebb41e45fdd657294f050d066857f29d53688ff9a49b5126330": {
-      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
-      "locator": "section: BIOMARKER CATEGORIZATION",
-      "firstSix": "Biomarker category CSF or plasma analytes",
-      "sha256": "865426208682ac46e4952ae10b499795b3128d70e70771ae74b9d189540e1f0b"
-    },
-    "study/59s/row/7288489cf13a591aceb3@ca438fb4b3540b0a49b9f478677781e236092c45de6674adb88191db5b30e743": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Guidance Extensive and confluent may correspond",
-      "sha256": "4b83e0afbd9902d87e22c0f1fd1e9e4b35db48ebe7a96b0f9b5033b4b6d6043e"
-    },
-    "study/59s/row/4efc8fb7e9847384c343@d09f92666be9f87b86d07e43c14d0318b43ba76f6e697c35c9e6899f40b2651b": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: dosage_forms_and_strengths",
-      "firstSix": "Each patch has a beige backing",
-      "sha256": "91cc4933f4f5ef8fee8c2cb957322ae753f69f44313da4f58b460f68c0986ccc"
-    },
-    "study/59s/sentence/c349526612448376242b@c349526612448376242baf098544be99aa724733d1c2680c036674dcc5a99e03": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "RECOMMENDATIONSThe key recommendations in this Clinical",
-      "sha256": "3669cf8c5ed57a959bed46160d05c3b11c59c5cd67dd034abf44efae9be29c0c"
-    },
-    "study/59s/row/7288489cf13a591aceb3@6ed3cb0df3b573992f935b5c950f74fcd9fc96bb40bb6c1eafc4621121d34266": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "sha256": "6465ac051a9a9f4c4340305e66a454a17390b63802409bd3965d76ae3bf315fd"
-    },
-    "study/59s/sentence/f0a134c5cd959581bf8d@f0a134c5cd959581bf8dcec57cf3ebf9bedbfff93e47c5f9c80ea5b4d05ba626": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "RECOMMENDATIONSThe key recommendations in this Clinical",
-      "sha256": "3669cf8c5ed57a959bed46160d05c3b11c59c5cd67dd034abf44efae9be29c0c"
-    },
-    "study/59s/row/7288489cf13a591aceb3@212cd087f0ce6140b5831074e51df7ffcab1df16cbaf3840a182024cb869dd2d": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Dementia (Both A and B Are Necessary)",
-      "firstSix": "Guidance Test performance typically falls 2",
-      "sha256": "78d0412163b39240bacbe94a3731a1b4d1344d5188bf9c6f1db15190c9073ec7"
-    },
-    "study/59s/sentence/2d3f2bb5010c4cc432c7@2d3f2bb5010c4cc432c7d81b69830b1b05c3636bb1e01ff6de032c2415487de3": {
-      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
-      "locator": "section: Guideline scope",
-      "firstSix": "A triaging test refers to a",
-      "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
-    },
-    "study/59s/row/7288489cf13a591aceb3@f432a5c53b7ec8d7c020a9f15ed453b5a71754b1130ce526d1e6d7b3e1c0c7a8": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "sha256": "6465ac051a9a9f4c4340305e66a454a17390b63802409bd3965d76ae3bf315fd"
-    },
-    "study/59s/row/7288489cf13a591aceb3@e496af320a440c00e725d47af1877ae1ba537f239a36a39a8c0dbdf0ddbd54c7": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Intracerebral hemorrhage one may be sufficient",
-      "sha256": "07b7291aa7e8543930f0afbd45158c3d8e938c7fe55d16c1bef91103369894b7"
-    },
-    "study/59s/row/4efc8fb7e9847384c343@92178f96f334ec060a2acf067f1cc1f229bd5f38424d50a56d357325b477b880": {
-      "source": "Hazzard 8e",
-      "locator": "p. 913",
-      "firstSix": "1.5 6 mg twice daily",
-      "sha256": "9c10762f0d584c4fa140ea8572e0a8c596826e5d497e52ff87abefb5f1a0ed98"
-    },
-    "study/59s/row/7288489cf13a591aceb3@0e6f4dfa07eb9cac0bb9c1daf41013bee4231cac95c980d806da3edee3ba187b": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Multiple infarcts or a single extensive",
-      "sha256": "2716c278e1614397a098fec250b14cafac3d2c0a3bcf7a06a8656a9fce138195"
-    },
-    "study/59s/row/7288489cf13a591aceb3@7fa9a556c4c881bea82850e5e83a05ef1a214e4fc8e4882501c02de96c679b2d": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
-      "firstSix": "The cognitive deficits are not sufficient",
-      "sha256": "0b77073ac7b5f2fe8ce283825dee8676f0decd35632a8bffeea0dd02844c2cd1"
-    },
-    "study/59s/row/7288489cf13a591aceb3@c60bd317db270e5f70aa30de761500729f51888d0053799a700f28cc3fb61006": {
-      "source": "Hazzard 8e",
-      "locator": "p. 908",
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "sha256": "ad3caa7eac3f4c1c8f24570579a3404e0cad3f65fc7fb64345f7e98f4618a576"
-    },
-    "study/59s/row/7288489cf13a591aceb3@ab129a21e2d773708eb85746a4548156071cde21d50195ce56282bb19bb5d020": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
-      "firstSix": "Guidance The test performance is typically",
-      "sha256": "6737493145379aa0afea0537e11345a87ee67226affa88f02f0e3faf605be9a1"
-    },
-    "study/59s/row/4efc8fb7e9847384c343@35b0200e8f7369f795ebca683e62f0aa090351ff58b4d23182c052db4e2cddd6": {
-      "source": "guidelines/FDA-label-Exelon-patch-rivastigmine-Novartis-2024-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.3 Switching to EXELON PATCH from",
-      "sha256": "3f8a8dd47ca68cb1855b48153c3db773b3c039aa0148aa9acef7b09cebc9efcd"
     },
     "study/105s/row/5ae5cb8b551d73035029@8110552d5bc1653a9dd352aa4840345e33906a72ecb2f1e783e9c35632af01bb": {
       "source": "Hazzard 8e",
@@ -254381,12 +254027,6 @@
       "firstSix": "הפרעות שינה ב",
       "sha256": "bb74921d3100fb68c9275c35fa0dcc6db97491e7192dcf7a05d11a59655de176"
     },
-    "study/59s/sentence/79b6d7b28ada0f5d7a8d@79b6d7b28ada0f5d7a8d6127bdabda9f108a987080a795516a72a790209d12b4": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "הטיפול יעכב את קצב ההידרדרות הקוגניטיבית",
-      "sha256": "9ea3ea0fed37fbafa984570edf8080abca9310aff0d0e851d31952f7e4186b1f"
-    },
     "study/59s/sentence/4a05c4bf0db236800f23@4a05c4bf0db236800f23c0b52188591a8f5fbe4c0a171b233dd1e44f1b0041af": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 14",
@@ -254615,12 +254255,6 @@
       "firstSix": "Sachdev PS Blacker D Blazer DG",
       "sha256": "bccbdbcac33e9a006662305a2bc8691d512fcfa069044729362fa3f2d7fb3cdb"
     },
-    "study/59s/row/0f8d62c78369cdea44dd@7e7db95cce5f3be922da5cdf57e38b506452036748afaa7f3b4fa13d9fb6b9a5": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
-      "firstSix": "The cognitive deficits are not sufficient",
-      "sha256": "0b77073ac7b5f2fe8ce283825dee8676f0decd35632a8bffeea0dd02844c2cd1"
-    },
     "study/59s/row/6472dc994f1f4b85eefc@ae728ee8ee76d624f9756d0548fcb7b4d2249d1c8a9f7b7cefe90afe21eae84e": {
       "source": "Hazzard 8e",
       "locator": "p. 895",
@@ -254663,35 +254297,11 @@
       "firstSix": "Should be taken in the morning",
       "sha256": "d9a5d0d5e33517c64fad24ff8392ed51ddc7c3daf26e0062632777116714e417"
     },
-    "study/59s/row/69586521bab45651187a@577871704cbec5257b069f22c621c4daf8571050b7774fca87110916d49703b4": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/59s/sentence/a31009ab59c2a28041f3@a31009ab59c2a28041f3a98ab78b136f17c398955da2d6584db01972e95bc8e7": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "שימוש במכשירי שמיעה ב",
-      "sha256": "e93bf66a2bea8e5934b93dd3e7c029786a508fe9e091afc012d6aa7af58d5cda"
-    },
     "study/59s/row/8775e38379fbf53bd02e@a976aa6ff7b0b8436ad6f22294291aea87764451a412951efa22ea2832b1cf3b": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
       "locator": "section: The Clinical Problem",
       "firstSix": "Estimating life expectancy in cases of",
       "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
-    },
-    "study/59s/row/54d02ef1fd8587cdc21e@8545c05f5591c2f97370a94c0fd2f3e7ec58fb3b7c0984d8e7296542ec7e7205": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Guidance Extensive and confluent may correspond",
-      "sha256": "4b83e0afbd9902d87e22c0f1fd1e9e4b35db48ebe7a96b0f9b5033b4b6d6043e"
-    },
-    "study/59s/sentence/6ebf76dcf06f61c5e5d1@6ebf76dcf06f61c5e5d1347b8c479f2615fe6b60ab107ba0239ba2c106f203d5": {
-      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Event Lecanemab N 898 Placebo N",
-      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f"
     },
     "study/59s/row/7a2a70117347fb0ba326@9c0e18681f85ed10b9116362880b788785b4318a1387ee12dd2200bf1afc0ce8": {
       "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
@@ -254735,12 +254345,6 @@
       "firstSix": "There are common reversible causes of",
       "sha256": "8d9221a2997b169433a30696b1e1f0b377f0f64dc28d61b997c02f3882b108eb"
     },
-    "study/59s/row/0f8d62c78369cdea44dd@c7923532e2ebf3b76578282dc2239dbff5c81014402ae1aca6d57ff3c30c67d0": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Dementia (Both A and B Are Necessary)",
-      "firstSix": "The cognitive deficits in isolation from",
-      "sha256": "ffa1864cf31533e9541e834a41691d49872cd51f289bbfb538476eba64405771"
-    },
     "study/59s/sentence/bbcd3cb06dd881f096bd@bbcd3cb06dd881f096bd7cc0068a686b5c630db1a7b6331d6bd05fb624e9fac8": {
       "source": "subspecialty/2024b_paper.pdf",
       "locator": "PDF p. 5",
@@ -254759,53 +254363,17 @@
       "firstSix": "Patients on memantine 10 mg twice",
       "sha256": "4648828cad50709e83d3a6d48ba9bab487e1257de9d1ac5ca421c07b8b7915b0"
     },
-    "study/59s/row/0f8d62c78369cdea44dd@75612b3f5b380d65d5e345795a0344da524e56c8553e686952f2d03824219e97": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Approximately 12 to 15 of persons",
-      "sha256": "19bf06ad97c723070ca8c3f964dbdc9d02f6e61357bd7b294ad7f952d3e684c3"
-    },
-    "study/59s/row/69586521bab45651187a@fb523f97de9c613f7c9928a83c6430ca3f14b226ec1b5b63834904445da96ba3": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
     "study/59s/sentence/9656e6a8046e51300437@9656e6a8046e51300437eb70cc6f9731631d4a9821c97fbd8a40e965e9bc19f1": {
       "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
       "locator": "section: Guideline scope",
       "firstSix": "A triaging test refers to a",
       "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
     },
-    "study/59s/row/54d02ef1fd8587cdc21e@e5e5bf03ecc4a19e05dd491b7fb2a91f0676ab3728a7842813e6e8e2cd80d71c": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "sha256": "6465ac051a9a9f4c4340305e66a454a17390b63802409bd3965d76ae3bf315fd"
-    },
-    "study/59s/row/0f8d62c78369cdea44dd@51f931ad65f1dd62370003ed339ee935b6e89450b3870b61a403c320c279162a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 836",
-      "firstSix": "However they are at high risk",
-      "sha256": "a4d44d438c4d027728dc547bbabdadc3f9e6601d92fde728b7e2b5fd96d17d3c"
-    },
-    "study/59s/sentence/a04aad20b80c9e7eb0f6@a04aad20b80c9e7eb0f66b7b70a49cff28594a5306df8f6b16667b34881094ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "Persons with suspected MCI should be",
-      "sha256": "6c46d019194da34f91dae9b4b76171ea5f3c39b0936753a70c886aefd9b5439b"
-    },
     "study/59s/sentence/463b76c5a2726e490a22@463b76c5a2726e490a22d4faf104edd6602ae67239e761501379d02f77248bc8": {
       "source": "Hazzard 8e",
       "locator": "p. 903",
       "firstSix": "TABLE 59-4 DIFFERENTIAL DIAGNOSIS FOR ALZHEIMER",
       "sha256": "a6390d0cfe213f30211907fc69571a9661cf183d7479164cbf505713675039f4"
-    },
-    "study/59s/row/69586521bab45651187a@dbe162fb09182865efc974791e0e277ae9677539d33b0e829e7ff9df69ff6b1e": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Estimated Percentages of Dementia Attributable to",
-      "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
     },
     "study/59s/sentence/ebfa11a1bdcffeeebcc1@ebfa11a1bdcffeeebcc1e3e80fdab2897185b5810999283f5430626cfa76432d": {
       "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
@@ -254884,18 +254452,6 @@
       "locator": "PDF p. 19",
       "firstSix": "יתר לחץ דם ד",
       "sha256": "f410628a2104083677417af346afb15f98e5780753e6ab580623c0d53e8087bc"
-    },
-    "study/59s/row/e9ad8de12ccc911a574e@802c84471a898ad08fcbe49d33c4c06db3016fa3e9640c4fb88618aeedc49aba": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
-      "firstSix": "Guidance The test performance is typically",
-      "sha256": "6737493145379aa0afea0537e11345a87ee67226affa88f02f0e3faf605be9a1"
-    },
-    "study/59s/row/e9ad8de12ccc911a574e@ddc1f87af0f3637f66e55955171c6ad32beef324247f01a32c9818f3a5d74c47": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Dementia (Both A and B Are Necessary)",
-      "firstSix": "Guidance Test performance typically falls 2",
-      "sha256": "78d0412163b39240bacbe94a3731a1b4d1344d5188bf9c6f1db15190c9073ec7"
     },
     "study/59s/sentence/39eb5c474dce790cb1a2@39eb5c474dce790cb1a24bc3848d732efa19751c2e3db130066a0646cf45ab50": {
       "source": "subspecialty/2024b_paper.pdf",
@@ -366108,12 +365664,6 @@
       "sha256": "2b843f0b7e4a03e823a66f1a6f8cfbd0a985bc8ce6913976454ea6c2339113e0",
       "source": "Hazzard 8e"
     },
-    "study/59s/sentence/6e2494fe3c6c18b4de65@6e2494fe3c6c18b4de657794f7d57764c985962a99051a9f1c0ba8a181acee36": {
-      "firstSix": "TABLE 59-7 FDA-APPROVED MEDICATIONS FOR THE",
-      "locator": "p. 912",
-      "sha256": "2b1eb9323f8d13674cfa30b4692bfa3c3ffc16ca466c7197e35b474ad3941367",
-      "source": "Hazzard 8e"
-    },
     "study/laws/sentence/d0d8c645a186be2a78bd@d0d8c645a186be2a78bd73ea4435a66e148aa15d67e10b937fdcb6eaca532f0e": {
       "source": "law/shnaton-2024.pdf",
       "locator": "PDF p. 185",
@@ -425585,6 +425135,2832 @@
           "sha256": "6bfa0300911791881d2bc00769544f701f44e94587a81a4604246ef13865c064"
         }
       ]
+    },
+    "study/59s/row/3705b236353d561fb1bb@3705b236353d561fb1bba536295b1843d39b01a4fdd11a35519d36314d8782f9": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/b082d765ede31fa3e788@b082d765ede31fa3e788531ae888cf19336b352a7437a11ef56427c214db80da": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/98af07cf93c36522fffc@2cc65a36ceebc4f1eb4bfc3c2c6ead2058dae829a79f4e0496ef5544593d054b": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/73758bb82b35fa29d97e@73758bb82b35fa29d97e79ef9e9de3b4ad1ceb1c75f0852e8df15fe796f41e10": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/b0e8852e70d705d961f3@b0e8852e70d705d961f3b9fc95c627c2d319a111141c2b5612eab9b46cf60aa8": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/sentence/ad2765031bf78534e4b6@ad2765031bf78534e4b6d711c9a722b935eb2a19c76af9cda559e4ece5964763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Understanding the patient's baseline function will",
+      "sha256": "19feaebef4a39092c876f76ab82db062c30e14e324dbaa1d802acac2283651cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 906",
+          "firstSix": "Thus it is critical to use",
+          "sha256": "10d4e3f4690162f021fbf97df8bf19e7c1508f752a57da8c3c0a6e1c20b94e63"
+        }
+      ]
+    },
+    "study/59s/sentence/655cc6660121bc55b290@655cc6660121bc55b290df50bd52d95e853c8d91a15563ccae423148ea92d24d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 894",
+      "firstSix": "Based on data from the 2010",
+      "sha256": "6350b8e7014d72fb57273c96df7629f060ad207586e961a86dab908f90d5ff04"
+    },
+    "study/59s/row/202f5e272962ef5f22bc@202f5e272962ef5f22bc715234fafcd8941769b15cd9a6ffcee48381b595b5c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "APOE is the only established susceptibility",
+      "sha256": "388f61c3606bc55f078066adb2ea8eb1f9a35b37dff2ad287477dc0a3e1f2a46",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 898",
+          "firstSix": "The inheritance of the ε4 allele",
+          "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 898",
+          "firstSix": "APOE maps to chromosome 19 in",
+          "sha256": "a444dca261ab16ca9bf48e2409fa32ab22cefe17354cbb3e791725fb4a6151f3"
+        }
+      ]
+    },
+    "study/59s/sentence/82df9dad9614c576e470@82df9dad9614c576e4702f9fa351132711e31b87e19b765ac9102f7c541e9ef8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "bThe diagnosis of probable AD dementia",
+      "sha256": "4ca2b73dfc66672f412737b1880eb923ee2214fda9097da4832042d12d64fe45"
+    },
+    "study/59s/sentence/ea88036b5d002a8ca175@ea88036b5d002a8ca1751b560bf099073640770dd63c608e9452f5677086bb3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "study/59s/row/36203898abb4810c3ed6@36203898abb4810c3ed6c8a9a2276403e003fd34cfa98366fa42e7fcf0b236c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "about 18 of younger-onset autosomal dominant",
+      "sha256": "579168d2b4612645b292a5b5a7c60a8a338643fd0dbfe13caa65f7815187e32f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 900",
+          "firstSix": "Given that the duplication of the",
+          "sha256": "9061ef072f58acdfea4601a4c0d38bba15ac726fb043bbdb1d2ad0edba8f700b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 897",
+          "firstSix": "Younger-onset patients include individuals with familial",
+          "sha256": "a9c7e048474f756866588196f6b7962065da1f3d5fc7785c5ec5e00eaf994ee8"
+        }
+      ]
+    },
+    "study/59s/sentence/232f014403ef39d24d32@232f014403ef39d24d32b9535d8de273a55fd4df73dc5993a5ca19e3178022fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "In the AT N framework AD",
+      "sha256": "b6dd47b5345dea78eb1fcda93a0be55faaf8183afadc1834683346f5ba664b35"
+    },
+    "study/59s/sentence/6a6e7de47b48ad61ed09@6a6e7de47b48ad61ed09dbc1b0276003957c79bb7f3b2463f8c783ff8c6da8b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Depending on an individual's physical abilities",
+      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
+    },
+    "study/59s/sentence/8b90caf7ab100b86ed3e@8b90caf7ab100b86ed3e81318e8327ee291e7244e4a070ce8059acf252df10f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Carotid bruits or a history of",
+      "sha256": "278524d449d0870b1148a1eae7132af746d9ed4fec9bff10aa7baa818bed8fe9"
+    },
+    "study/59s/sentence/20abf113ed3a296f7b5c@20abf113ed3a296f7b5c2afd8c3d1eeb1c9c25438114cde14e6807b35382a9bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 894",
+      "firstSix": "Aging Age is the single most",
+      "sha256": "824f247d9e5b4126945c5b5e7a8698357df6bdb275ad4522a650d8c07695cbd4"
+    },
+    "study/59s/row/a736efd1ed6c00fee067@a736efd1ed6c00fee067288c153c772491ef76b99e637f46254a9059f8f16b41": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Together the 12 modifiable risk factors",
+      "sha256": "bd581dee76766d6524140b3920c85f0e26380b536e8aa75dead4a32f7fcc42d7",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "RR for dementia 95 CI Risk",
+          "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+        },
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Figure 9 shows the life-course model",
+          "sha256": "b1999f3736092b69282b181def1eeec7fc5971bc0accebb073c3b82a3f5c09f1"
+        }
+      ]
+    },
+    "study/59s/sentence/034fb1df639bc59d9673@034fb1df639bc59d967350c34605a4bf6f8dde5dec0e466da80b9e05bc4dd0ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "Drug Therapy and Nonpharmacologic Therapy Acetylcholinesterase",
+      "sha256": "1bfd1e81c92cc00989fc12aee4baa4c9a106d9f6505796c658a61dc542d5882f"
+    },
+    "study/59s/sentence/ae7be67ce2163d23398b@ae7be67ce2163d23398b4d561b5e983531bd7b1f9d2e01c8740a99fb5ec3d349": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Differentiating Diagnostic Approaches to Alzheimer Disease",
+      "sha256": "6768fbcdbf0fad6aad0fcf7cb722b080153d37ca8022f433202a9ef7568c434e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3477",
+          "firstSix": "In the Revised Criteria for Diagnosis",
+          "sha256": "ade5c54d7dd1449c3a8140850b640dc437f856492fcee8f996fc08457d50b3be"
+        }
+      ]
+    },
+    "study/59s/row/869c086b042dc3184335@3e830f183166fa1da075950dc53613e5c6c7603f15b9db4726284ab969d4d06d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "In the absence of history of",
+          "sha256": "574d096d0f16132e69aad6a1b344a25320a23d0e19c97723c154c9e8bfa51f7f"
+        }
+      ]
+    },
+    "study/59s/sentence/933717d8bb01bd9ac3be@933717d8bb01bd9ac3be55ee7ea547e421beb00e0504129c2ec7da6aba9d8ca7": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "study/59s/sentence/ef5b4036035721017021@ef5b4036035721017021a6f85d5a10dd4d4cc8d439c1c04e674a22aefe1f6667": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 916",
+          "firstSix": "At that point medication regimens may",
+          "sha256": "da0b0a8e1b813a1bde5e969ccbebb273a9035055d4ddfbe4995de49b4044aaaa"
+        }
+      ]
+    },
+    "study/59s/sentence/b2f872dc31a3ce81ab4f@b2f872dc31a3ce81ab4f868821295b5ee624762054b4883254f58ccc42443063": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "If switching to an Exelon patch",
+      "sha256": "48644171c20ad1e38c248479b7f4d8bca1c72cb5cb8b786c0c2fe321ba61b45b"
+    },
+    "study/59s/sentence/4951dea545210fb9c326@4951dea545210fb9c326edb8d23a0693f25bb862e5c4dacf9a6857174a34d5f1": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The key recommendations in this Clinical",
+      "sha256": "8554d3e3a57f09c634f5495dabe88aca76804c2187b48855c1d9b000bb0e98a6"
+    },
+    "study/59s/sentence/9efa0e39354c25b1245f@9efa0e39354c25b1245f3710184f58e5c01af8ca6c170585aa5d37f43b31b424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Should not be used in patients",
+      "sha256": "f95e23211fdac00d512d3e88b8c3de0caa6a2262412603ec898e55ea7a247b29"
+    },
+    "study/59s/sentence/117670c9821ec6973076@117670c9821ec697307661fd05f7e5adb5b271b2bd5a096b2ff9a67739356cf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "While CSF β-amyloid and tau levels",
+      "sha256": "04f5b5ffa349ed24777b0b9569a5c4f6f5f0112f7cd006dea6b4e706ff6fb28e"
+    },
+    "study/59s/sentence/d449c820c0d5587cbf19@d449c820c0d5587cbf1954a3e8c8901b3cc4fd10e09b8bede8c9dfde6e890d43": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: Guideline scope",
+      "firstSix": "It does not include subjective cognitive",
+      "sha256": "bb19228801ff3af76e403bf993fe2036156f004c387259425e4e7202f9e2b0b3",
+      "also": [
+        {
+          "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "Additionally these tests do not serve",
+          "sha256": "c4b079cb17b42d1d1ff3133059aa9a182dce36558ec8c8038e49e501b65f1736"
+        }
+      ]
+    },
+    "study/59s/sentence/90a1946ca330857cb844@90a1946ca330857cb84486059fcbc2994d5a61d07a6535f401699ce93c61dd52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Recommended laboratory tests include vitamin B12",
+      "sha256": "cba5956fb0ac75a76c16dde08ed2b600a0aac08706e2a0dead6e841a03e9b279",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 903",
+          "firstSix": "TABLE 59-3 EVALUATION OF THE PATIENT",
+          "sha256": "c968adb8a4dc915dc9c9c0f1c402ea59e3cc430d895a25f3fb59a8a2e399b6c2"
+        }
+      ]
+    },
+    "study/59s/sentence/434b894aef78911e926c@434b894aef78911e926c6caa9ff2a5c906c8ad40cff3c57ae4a8f95a4db27fdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "In the Framingham study 55 of",
+      "sha256": "fda23f823ecd4c0f60d7cf347a335d4a8a3d600892e01f8a089c4fbeea362fdf"
+    },
+    "study/59s/sentence/6389ee3145a8d47386df@6389ee3145a8d47386df9f0fcd59e6ad9e4a698a3d23c7987fe6b7bb1c7cc943": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "ישנם מספר גורמי סיכון הניתנים לשינוי",
+      "sha256": "52d7f0fe50acbcf0a493ece76df3108ec7f074e6e175cb78904cc56e6b3a3fb2",
+      "also": [
+        {
+          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "To date no randomized clinical trial",
+          "sha256": "37beb86ee4070cf371fe2aa4ab953057c89099c411009d2eff779192f4f72bdf"
+        },
+        {
+          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "a Data are from the 2020",
+          "sha256": "2c708820d7b39d2adf69d8f68dd475a33a4899d6eacced41f9de42df7fa38ecb"
+        }
+      ]
+    },
+    "study/59s/sentence/3495d1af58ff6767bafe@3495d1af58ff6767bafe18e4411eddc2c1c6d380a8c022c8d16e6ff5d9b9a6b1": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
+      "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Discussion This review provides consensus VasCog-2-WSO",
+          "sha256": "62a2e6a69a4fab75f03061e25dabc9ec57214cfe761a5191d0c6e886b7c8b90d"
+        }
+      ]
+    },
+    "study/59s/sentence/68e56afb8e1aaa1809b1@68e56afb8e1aaa1809b1e21cdd5d539a89e2984597fc3d0e415bfcc913e32ea1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Depending on an individual's physical abilities",
+      "sha256": "d9df84ba711227eb5cdd3c8868e43836766052312d9c4fe8c2ae289b0b9647de"
+    },
+    "study/59s/sentence/33a5125513eadfa40cba@33a5125513eadfa40cba5bff01bc1678513036b3fbf81b9e0eaf7730479ee814": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בבדיקתMRI מוח צפויים שינויים איסכמיים כרוניים",
+      "sha256": "a20f4a4d4866a146a28278568eeefd755162b4e4e53566273381dd3d61ed0591",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3448",
+          "firstSix": "The pathophysiologic basis of the disease",
+          "sha256": "37e34f07897483365081b76f3a8190c6124d3970a8512562c2badf2ba0cbad5d"
+        }
+      ]
+    },
+    "study/59s/sentence/4a432c6b8c82b057e8e1@4a432c6b8c82b057e8e1778c7645d8489a866362dc9bd4e2479e05c0c63dc708": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "Individuals with MCI may present with",
+          "sha256": "95043ae357ee03e21b91db9a28e6ed2120cc89a4a0d2f982c5a708ad3f968d9b"
+        }
+      ]
+    },
+    "study/59s/sentence/3ae929800bc043037dc9@3ae929800bc043037dc933653f16f0b7a8d93b64eba3cdb9ced42b9d96fbafe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In persons with suspected seizure disorder",
+      "sha256": "31b928338bc7357a73b64a7c69ef056a833dd03b8b8b6b63ed0f232b0ac8a7d1"
+    },
+    "study/59s/sentence/e2692caf691d0cdec147@e2692caf691d0cdec1474ef69ece1027ff74b70688222d89301a989225fdd034": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "When patients are at a stage",
+      "sha256": "d672a83c56772a1f3503a21a23c8dbf156eff4067274d210641a2fb92cff4d2b"
+    },
+    "study/59s/sentence/6ed3bb0351d69c5f3c81@6ed3bb0351d69c5f3c8165251f7752acd26fa684130d781a5451902b1c2e2c2a": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Progression of the neuropathologic burden leads",
+      "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: BIOMARKER CATEGORIZATION",
+          "firstSix": "Currently we regard the following to",
+          "sha256": "3a7c2d19281c801530a554dffefb3e5e5531cb255f22f5c99f0dbb934168b5ee"
+        }
+      ]
+    },
+    "study/59s/sentence/77b70263c67ece951b1d@77b70263c67ece951b1d2cf306433c6100a51d32291dc63388c705542f605e2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "The most common causes of death",
+      "sha256": "72be07b75ef4242a5b56ad1e3dc48a3f660fca976539e758a041354e4461ecf4"
+    },
+    "study/59s/sentence/c2624ca460a031338c5e@c2624ca460a031338c5e9dd6cd5a0656f48b358aab084e9fa4453c9074a798a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Patients who have had a significant",
+      "sha256": "554b12df48212898520498f8ad0880e1d4b5eb4bc7e5997d4c23bb2198033653"
+    },
+    "study/59s/sentence/23681d1b8d50eb0c7e6a@23681d1b8d50eb0c7e6a1591beea7d70c2872761f199668f4a44995a0eb896a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Since dementia is a risk factor",
+      "sha256": "681b8a50755c0427803ef078a446e5ecb30de9b274ea9fd5fddd9ea3bcddf343"
+    },
+    "study/59s/row/f38486e8af237757b628@067cc1e6ddb53aa3bc22a627fe4a4ec54b582d9d4f923f0d4040834d0de8d6c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "An objective cognitive assessment either a",
+      "sha256": "0e265e6c1cf9bb8a01d32a561743d8844708d9b13f87111437ba79581c7e7633",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Active neurologic disease or a medical",
+          "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "cDiagnostic criteria for DSM-5 major neurocognitive",
+          "sha256": "dbe3752af5eaaeb5415c131a0c431a7fcad848d61023eec04ccd1f9ff03b2c71"
+        }
+      ]
+    },
+    "study/59s/sentence/ca5cdf63c2056880b323@ca5cdf63c2056880b323d7fad1e2602b1b47159f3ed269b9554f5bb67e893e8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "More than 30 of persons with",
+      "sha256": "a088b15cc85e2d248d2395cabb5cb28d86c0c99cb58770691b584731d8e4c25d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "While depression has long been recognized",
+          "sha256": "ca09814c96a73529f099d79ee9197b5f04ae591fd2776b9122e43eba717af1a6"
+        }
+      ]
+    },
+    "study/59s/sentence/269a7be286cdb223d668@269a7be286cdb223d66881d2d4cf7273e707d2daf7fac6d41fd92ccb7133666e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Care should be made to avoid",
+      "sha256": "4cf998943da865ac63d83f8bc81f04d58f6d7385692cfe5c84db00e73740f1ba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "Reevaluate cognitive symptoms after delirium has",
+          "sha256": "bfcb7af5285f925c073e3ae564ddad9ac1b6695a63584d2f0a5a0226f72be473"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "A key component to the interview",
+          "sha256": "97ba47fedc4de95f9d7d7106cd0e3c6c3eb3f49fcafedabd9276c2db934ae015"
+        }
+      ]
+    },
+    "study/59s/sentence/9809f4b106224fc8e141@9809f4b106224fc8e141af9f9d866fae7aea6bdafddc706cb700273e48bd2661": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "bThe diagnosis of probable AD dementia",
+      "sha256": "4ca2b73dfc66672f412737b1880eb923ee2214fda9097da4832042d12d64fe45"
+    },
+    "study/59s/sentence/315ae8fdb56a0e96489a@315ae8fdb56a0e96489a4a6935d58a2e3e3e5b3f10df76066e967ac55a8516ec": {
+      "source": "guidelines/PMC12180672-2025-donanemab-appropriate-use-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Compared to placebo treatment with donanemab",
+      "sha256": "7452239bedc91abae48442221f0ca5e80b77499ed9c75c5134d00c6815780db5",
+      "also": [
+        {
+          "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Including asymptomatic radiographic events ARIA ARIA-E",
+          "sha256": "11b6a1efbaca25bc105970b79b34871b9267038afc04fe8b0cb1f1861d67367b"
+        }
+      ]
+    },
+    "study/59s/sentence/a7ba4c20cd25b15d824b@a7ba4c20cd25b15d824b2878d5bf555ad4db2a2719b3df3cb288db088c0ea748": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "If the clinician thinks there is",
+      "sha256": "01766aabbf1d01c45bf4cc55792e0279ddaf94c073a37b204e7e55bab0f9898e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 912",
+          "firstSix": "Bradycardia or heart block syncope nausea",
+          "sha256": "72cae7676ea0d65112c6c9f78e72d75273df39235e9afaca8e319ca5afbb404b"
+        }
+      ]
+    },
+    "study/59s/row/cbcb7336dbf788c678ae@cbcb7336dbf788c678ae2952ac4591b251fbad0f3a5c1379678ff395c26f7853": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "618ab95c51d6a76d1120d08d1599183da35df806aae19c999976554378982dc6"
+    },
+    "study/59s/sentence/bd8357dadd90a909931a@bd8357dadd90a909931a54bd5ac7f942af5f66f05fb63bfbc966a7f58229051e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "For example an AD patient with",
+      "sha256": "e9b0efc2f65005644c68eae1620889f20161ecadc4cc50846f7127e141f8baeb"
+    },
+    "study/59s/sentence/86ef31f46b936dde17f7@86ef31f46b936dde17f74450b75bc3703a6444ad24572d32fb679068a7a567ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Approximately 12 to 15 of persons",
+      "sha256": "19bf06ad97c723070ca8c3f964dbdc9d02f6e61357bd7b294ad7f952d3e684c3"
+    },
+    "study/59s/row/e91ea0fcfc26232be1e4@e91ea0fcfc26232be1e494f2b2c809c881bd2d3908f3aeec1f6706c825f2665a": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Specific potentially modifiable risk factors for",
+      "sha256": "31d5fcbe87213989fedb570e4b0b480067fabc63931a08af119767434232d0dd",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "RR for dementia 95 CI Risk",
+          "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+        }
+      ]
+    },
+    "study/59s/row/dc55276afae28b6fa08c@dac434ce25de9fd12cbf9b1560c7cb860eb39a61b4bd2aa5637a225f0cd46724": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/d35ac282a6a110d8b72c@d35ac282a6a110d8b72c42709fca1a3f53df2700e2c684ce97580673361e2c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 334",
+      "firstSix": "In summary there are conflicting data",
+      "sha256": "16d661d9bb019d934c6df0b38bfadedd18c5f647a0859b223673577273cbf5d0"
+    },
+    "study/59s/sentence/9ef49f3e8d389e0c043a@9ef49f3e8d389e0c043a061dc29d730fee2d49eed0656ab4edccd0aede7e4d93": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "בנוזל ספינלי צפויה עליה באמילויד בטא",
+      "sha256": "5ce3a7de8b5a34f6a1dc3f6154818d97c2750ac1e9bda36ec6c3cf4accb75b2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3477",
+          "firstSix": "Routine spinal fluid examination is generally",
+          "sha256": "23fa24d91c3abc36b69b267cd00b36f634764ac3bd457a534699423dde8f6f5c"
+        }
+      ]
+    },
+    "study/59s/sentence/2d770ea8039db66743c1@2d770ea8039db66743c11514187b073947683748edcae15da81f531ef57219cf": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "אללApoE4 הוא גורם סיכון משמעותי לדמנציה",
+      "sha256": "e1c61afab3f038e20106c900bc6beb8abefbc455776733c8a286546d0995d9ae"
+    },
+    "study/59s/sentence/f05b5b0082b5441d3d6c@f05b5b0082b5441d3d6c344b2fd87b37ea63343ea4cb0745508d647ddfdda689": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "על פי המאמר Dementia prevention intervention",
+      "sha256": "b6311ad64c1b7541994470dc090a2a0250dfb4a5a4c9cdc85090b115f4cfcf69",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Aim to maintain systolic BP of",
+          "sha256": "c9a84e84f923f065340296fd73a3979316e9fbb6565bbca0eda205464da97cdd"
+        }
+      ]
+    },
+    "study/59s/sentence/6354e9e8056b50f9bc66@6354e9e8056b50f9bc668b9eaf2032e1c98e85365e7ce3155fc1c5fc9a2017d6": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בהדמיה4 אוטמים לקונריים על פי המאמרRevised",
+      "sha256": "13fc939cba64f25b0afed97b1e966c02cc985154e76176c26e019990dcf2fedc",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "בברור נמצא Tau חיובי בנוזל שדרה",
+          "sha256": "e0497a64b72cf6bdc014b71f776823f8aab614b1831f8fcdabc1a9c4e003052e"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "בן78 עם הדרדרות קוגניטיבית בשנים האחרונות",
+          "sha256": "72b39dfaf8aff5f09688ed3ac3591e7a9e6420fc49ea4346f599f509a414592c"
+        }
+      ]
+    },
+    "study/59s/sentence/ed86cae7bbe2e05932fa@ed86cae7bbe2e05932fa87b19e6e2c979e897a7b105aeba6b2abd3baac14ec16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "It is recommended that patients are",
+      "sha256": "e50791ea5d4ed25e6c7b8cb0d084605305e728ceb5cd9c30360b5cea4ae0788e"
+    },
+    "study/59s/sentence/7471d1ec8fb6eeeefbfc@7471d1ec8fb6eeeefbfc6ff8264c1b4b9bc5e9524d8323362ecc6ba171e10b2f": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "מרותק לכ י סא גלגלים ירידה",
+          "sha256": "36fc0b1d565ba7c7907b61efb69ca8528bf5f95197fe569e367ef169b3710f6d"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "היפואלבומינמיה2.2 גרם לדציליטר 58",
+          "sha256": "3a0bb445ae7d9204ea64b766eb1ce9bc7100cf42b90d3fff0f0dcc9b77307a42"
+        }
+      ]
+    },
+    "study/59s/sentence/eb627e28688e54414996@eb627e28688e54414996aba7a9a4dbc77e1857cbf77856e6833ccfba4a347bc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Evidence also supports that encouraging AD",
+      "sha256": "90e111a7e6b83dce8d541fc711ead43add0553f3df9188200fb77608dc988b98"
+    },
+    "study/59s/row/3752ee1652083f63263b@4c656e946e5c2c378e432cf6f332edfeb8561f529e325d16feea29371fbbb80c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Begin at 8 mg once daily",
+      "sha256": "345d16b063bd9b2350d566e6cc52f0ec3887b530d4f90019a0086d39d999c89d"
+    },
+    "study/59s/sentence/3be15176e880bac68050@3be15176e880bac6805057448fd068c27fabeb1aef1deff349aa71e8d199769d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "Younger-onset patients include individuals with familial",
+      "sha256": "a9c7e048474f756866588196f6b7962065da1f3d5fc7785c5ec5e00eaf994ee8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 898",
+          "firstSix": "Familial AD is characterized by younger",
+          "sha256": "ca337ca061aee91b7f38bbb334b4f83a76be04b6aa86173897246776e9e08138"
+        }
+      ]
+    },
+    "study/59s/sentence/c97e765274dbf09fd4e9@c97e765274dbf09fd4e96a6bc2c29bf981119afba0f0ed0c651875f25d723f01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Feeding tubes are not recommended in",
+      "sha256": "f504b3f27cc042093eba648a051052aeee3560269e6121557bd07f15f37c89e4"
+    },
+    "study/59s/row/4125fac64602111fd08c@b747ac6ea4846822f58198130e889bd7e94f4215f3c2602b269a827b1adb9aad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In the revised schema core features",
+      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 908",
+          "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+          "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+        }
+      ]
+    },
+    "study/59s/sentence/87ee5eadab69d74e4a79@87ee5eadab69d74e4a796d884a9c2ef600f582521ea4f25ca51fe7fd2886fa6f": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Refers to cognitively normal individuals at",
+          "sha256": "fb41648a38b70571fd456acdf3acb9c039cbc7eb897096016013107fda29673d"
+        }
+      ]
+    },
+    "study/59s/sentence/3379a36a279d439b94b8@3379a36a279d439b94b89342ade7bc029b18503f8350904de845a005bfc8767a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "There is no theoretical basis for",
+      "sha256": "109843be3d7af1d097027b1667c3c7c06a29ed503ca78edbf488938b49424d87"
+    },
+    "study/59s/row/e4a16ad6b4d917c1444b@e4a16ad6b4d917c1444b73d3574189dbfed7597436b8bb8b752f714ca34989c6": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/sentence/e1e7207464b853443360@e1e7207464b853443360332398896ac3ec09515aa200c26f8584ef3d66fb7da0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once an individual's cognitive impairment progresses",
+      "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 906",
+          "firstSix": "Objective cognitive impairment in the context",
+          "sha256": "b7a04768259308f6bb86291438efcb55c68e8e7dd1673273fec716ed8b1b9f7b"
+        }
+      ]
+    },
+    "study/59s/row/3752ee1652083f63263b@7bcba6e025f68f5a4d2dd7ef4fa369798b699f2e6ddb233770180b315885012d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Begin at 4 mg twice daily",
+      "sha256": "ad078927ed7b960c694a07b8948f41d301511ed65ede49cd637a356fffa3b664"
+    },
+    "study/59s/sentence/34c4d877b4bb81c21176@34c4d877b4bb81c21176317e5785acd644a91e34ef47c17f1a38b2926abcdad4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "While prior studies raised questions as",
+      "sha256": "95884dc7b74ba970fef6d00e7ff44488c999c1bc002228de5fb2728be3ba57d5"
+    },
+    "study/59s/row/346b6445e9348691da8d@84f0dc862dd9bf4ffd30a3ae5efcef7263635278e6b96068ab2a458bf61282c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In general the most common adverse",
+      "sha256": "2c26ffa6612692469bc7c0f84d37aa6b9a439b19be659906457065eeecb6ee58"
+    },
+    "study/59s/sentence/98be1815e8de2c51ebc8@98be1815e8de2c51ebc8a259c106c341785fd17e0d386111cc544073a6bf58cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Dizziness headache confusion constipation Continued N-METHYL",
+      "sha256": "487d1a900031e452266f075cf1e3783cbabd699e48b116e21feadb46a512951b"
+    },
+    "study/59s/sentence/db78c03b35b15e6920c3@db78c03b35b15e6920c3c9b03ec8fac210edc7526ff76f39403a16683fd6cc7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 917",
+      "firstSix": "Hospice care can help with symptom",
+      "sha256": "44d7a91963a627f4e098695cf4e702c33dbe2a9d4cd62ccf61cae36831178875"
+    },
+    "study/59s/sentence/97033477392bc2b924b5@97033477392bc2b924b55dbd533cee30ffebd9d20a2c0f0a0ef900b2f2806c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Bradycardia or heart block syncope nausea",
+      "sha256": "72cae7676ea0d65112c6c9f78e72d75273df39235e9afaca8e319ca5afbb404b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 913",
+          "firstSix": "Nausea vomiting anorexia dyspepsia weakness Rivastigmine",
+          "sha256": "5335d60b51511639b5761cb558a6eebbd9f9f5e9c8fa6c12b9c2aeb3e48c76bc"
+        }
+      ]
+    },
+    "study/59s/sentence/e64a8280a594df807ed1@e64a8280a594df807ed1c02ca00ed9bb1b639bb37a552ee81d67daecffdda4f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "study/59s/sentence/b30c1235f4f615f5593a@b30c1235f4f615f5593a8098d1df075f6852865e051de66e6f16da6b2ae6f8fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In patients with documented cognitive impairment",
+      "sha256": "5c321f7591c727d527b987a8c208cbd41c8905e74534b49e3adee56780a8c915",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 903",
+          "firstSix": "TABLE 59-3 EVALUATION OF THE PATIENT",
+          "sha256": "c968adb8a4dc915dc9c9c0f1c402ea59e3cc430d895a25f3fb59a8a2e399b6c2"
+        }
+      ]
+    },
+    "study/59s/sentence/de15f17f8c08d6dc0524@de15f17f8c08d6dc0524eb3aed7e91f1e66501f6b16c4c8c2f985fe37d0cabcb": {
+      "source": "Harrison 22e",
+      "locator": "p. 3477",
+      "firstSix": "Routine spinal fluid examination is generally",
+      "sha256": "23fa24d91c3abc36b69b267cd00b36f634764ac3bd457a534699423dde8f6f5c"
+    },
+    "study/59s/sentence/5f14f4fbddaf1d81b955@5f14f4fbddaf1d81b955b4847c20f637f8d121556a66c3f86417d5963fee3b74": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "על הרופא האחראי לתעד את ההחלטה",
+          "sha256": "8e0404ec0360078b07216c3ddead962d47e86d820822591e353dd2eb720c8743"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "המנדט של הועדה הארצית הוא לדון",
+          "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
+        }
+      ]
+    },
+    "study/59s/sentence/8683b95a28fd74a765fa@8683b95a28fd74a765fa3145d0f60e50983a2e1f4913fde89c611522273346ff": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 159",
+      "firstSix": "מאפיינים בריאותיים של בני65 157 לוח5",
+      "sha256": "985249e5eb370a35d21b49bfcc13bec7e91a5c301976786d626570490b2e0b0a"
+    },
+    "study/59s/sentence/a0e204f5173d10dffe0d@a0e204f5173d10dffe0dde9caf0d3250a7a537a97bf28a254e64af870c8347a1": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "study/59s/sentence/29e93b63ced1e4534b0c@29e93b63ced1e4534b0cafbf5df8d21a2f83786949ef662305683f335e26ae1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients who do not tolerate",
+      "sha256": "7e4d76957726f332b05b5f642de02897fab4f239b3fcb64825e8ba6cb2a1716a"
+    },
+    "study/59s/sentence/20493faeae718088b9af@20493faeae718088b9af11bd355953bc0319fe37735a61fb94bc89f86d178736": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "TABLE 59-2 NIA-AA CORE CLINICAL DIAGNOSTIC",
+      "sha256": "239e2b18b7355832e0a953ab81480dac964fe2ae1122b03eaef3d361711f81b9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "There is evidence of lower performance",
+          "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a"
+        }
+      ]
+    },
+    "study/59s/sentence/7656731a79ee94e0e27f@7656731a79ee94e0e27f264e2c6936a5d9acf0d7913f70082ff72f4928e72207": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The median survival was 1.3 years",
+      "sha256": "c480c86837282e126e46077bc5f4cf1fd076f8e7dc2cdc5993ffb6933ce8e1d8",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: The Clinical Problem",
+          "firstSix": "The clinical course of advanced dementia",
+          "sha256": "877e06bbd8a8799b0752bb2933872a138e5b1c2af591f4952c285712f1dea1ed"
+        }
+      ]
+    },
+    "study/59s/sentence/378ca73d3c5972ac8a30@378ca73d3c5972ac8a30efea4530295c92816e980f9062e245c87addc6a9fb52": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "Stage 7 on the Global Deterioration",
+      "sha256": "ff30edba8f22c59cf143d8da33c38ece97ebeab9145e9813239dc5e6facffa3f"
+    },
+    "study/59s/sentence/194fe4c2830d05047a12@194fe4c2830d05047a1259ddc003ff53b03e438066975168d960bf2a0830ae5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Within a dedicated primary care clinic",
+      "sha256": "8eb2cb7d0e4e30d9434b0c690c06c53cacdd9b446767bb8ecd25a45b97033678",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "There are common reversible causes of",
+          "sha256": "8d9221a2997b169433a30696b1e1f0b377f0f64dc28d61b997c02f3882b108eb"
+        }
+      ]
+    },
+    "study/59s/sentence/68d5901f787dd3d928cf@68d5901f787dd3d928cf8d1f224b6d072747d9a45ab206ed53977637b72d1b64": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
+      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c"
+    },
+    "study/59s/sentence/633b3915f8352c041400@633b3915f8352c0414003403866555aa0537b8942ec2f925877a02a961e09cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Often this results in responses that",
+      "sha256": "e05f9b39349fa62c46af791428db7c95438fd704c5587bfda988448de427afdf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "Symptomatic treatment with levodopa can be",
+          "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
+        }
+      ]
+    },
+    "study/59s/sentence/344c79fad60cc79a5668@344c79fad60cc79a5668b4813e14e3d81aa1c43a04abbd0e0893f06ad92d65c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "Among these genes more than 250",
+      "sha256": "653a4e5412472d317710e62838e1cccac2a14b8d3441a1808a9341156821554f"
+    },
+    "study/59s/row/6e6546a4ea1b5dafcdea@6e6546a4ea1b5dafcdea6a024a79777dcfe9305661c88bdcbe98cdc3a7bd8647": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Specific potentially modifiable risk factors for",
+      "sha256": "31d5fcbe87213989fedb570e4b0b480067fabc63931a08af119767434232d0dd",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "RR for dementia 95 CI Risk",
+          "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+        }
+      ]
+    },
+    "study/59s/sentence/1c9f1ec8339ea9599366@1c9f1ec8339ea9599366ce9c4b604aa30ac47ca8a33add618500ffceec43281b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+          "locator": "PDF p. 47",
+          "firstSix": "CSF-based assays are well established in",
+          "sha256": "7ee5cfc6179c313432256c679cc5c024621553670a48643038b4621dc4778a66"
+        }
+      ]
+    },
+    "study/59s/sentence/55a3813a8a3cada202c7@55a3813a8a3cada202c7d2de035b8dfcdc904ece9c7db286aa2daa1b5aa21bee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Patients with DLB should be tried",
+      "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+    },
+    "study/59s/row/1cedfebcfba0cc4b9c48@1cedfebcfba0cc4b9c4804c4ebfe36eddc81329b7e7deec17bf9a4c34693bdd9": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/8f210d1b299479edf8cb@8f210d1b299479edf8cb0f0360d445a9a6a27484af665aca7b41dcb943cd150b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once a person with SCD develops",
+      "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
+    },
+    "study/59s/row/afc2b52c84cf6951fd63@afc2b52c84cf6951fd63f25654e209990cf07ad56e9d3403a21268c05c1a6888": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "There is evidence of lower performance",
+      "sha256": "0be9c9a37bdda4f8b571ec4287b29c64865e92108a553e01b4427759ed0e866a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient maintains preserved independence in",
+          "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+        }
+      ]
+    },
+    "study/59s/sentence/823f94e14af6e62562d7@823f94e14af6e62562d70522bfc1c5548fc83ecbe940286ce7a75a00c838a62b": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The use of statins to reduce",
+      "sha256": "9cdca5f31429c3fa3206a632841fbc696f0c8a1ba4bf5ce79ae675ff2e860476"
+    },
+    "study/59s/sentence/0d54c24b6db579d136eb@0d54c24b6db579d136ebd440349eac75bdfd736de585bb8b8409c7c27a2807fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "MRI can provide more information if",
+      "sha256": "d993e91010192adbd70629131914d70d2016ee1deb353877b3179e823bd1e84a"
+    },
+    "study/59s/sentence/236618da79230a8f4917@236618da79230a8f491741123240f35762b1dcf5e53ca4da56c85411546fd464": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "The median survival period from the",
+      "sha256": "14f1f1eacf20ceb3d5b1a01e09838b24b7c497fb96872f3da7c6a12fbd41f141"
+    },
+    "study/59s/sentence/c6cf55e6d64633421061@c6cf55e6d6463342106121ff40d11ae86946ad576a070e96e692fbbf818e3559": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Memantine Namenda is an FDA-approved medication",
+      "sha256": "a023df8ef582f65e9d3b312b80ffeeaf5d8bce428a2f82753eade452534f75ca"
+    },
+    "study/59s/row/a24a9431ccbe4a5b9fe4@a24a9431ccbe4a5b9fe46366c9b73d6f622fa05fcd0a4dae94e55cfc8b477001": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "5d61df4c2bee86608523fb921551ea8f64edea0e1fe9f4b4a7ebd772a7cb1b9c"
+    },
+    "study/59s/sentence/6877f88eb6e704b00b03@6877f88eb6e704b00b03efb9025c742546f8592cf8502d856e376fc6047e1ffe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "In patients with severe renal impairment",
+      "sha256": "a6a7643315eff11c014e0456da8a4e5e418e1c80679acca291132d9bff549e26"
+    },
+    "study/59s/row/5964c2b29611251caa09@5964c2b29611251caa0984e8412bf834f615daea5b4a2114e5b53b2f61f9df77": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "People in more cognitively demanding jobs",
+      "sha256": "13152e0b8af2acac46891726466b3ce4f8e71227e464bdc0b5854b237cfb82ec",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "RR for dementia 95 CI Risk",
+          "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+        }
+      ]
+    },
+    "study/59s/sentence/18f6ddc0a5af554f875e@18f6ddc0a5af554f875ef3637f56cbbe123f11fda362aa7a0b718660a3cc428e": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: Infections",
+      "firstSix": "We are unaware of any randomized",
+      "sha256": "df2086cfa56c9539d0f1ec04008663b80a2be12d7406d397f80efde11756e0aa"
+    },
+    "study/59s/sentence/6633b652746d98afc527@6633b652746d98afc527764961ed86a4f1c026fc8e786a6b5e4102fd8a665408": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: References",
+          "firstSix": "The patient must have had at",
+          "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+        },
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: References",
+          "firstSix": "Hospice guidelines for estimating survival of",
+          "sha256": "99872d4cfd25e0fadcdec4a5509ba63c7c9caefcaf29fa45c8556894f8732db3"
+        }
+      ]
+    },
+    "study/59s/sentence/996344e3a249ec901771@996344e3a249ec9017712be510b99613495dd084a11de23141f677dcfff0f0bd": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Figure 9 shows the life-course model",
+      "sha256": "b1999f3736092b69282b181def1eeec7fc5971bc0accebb073c3b82a3f5c09f1",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "However although this risk modification affects",
+          "sha256": "335fc2cce5a122f815725ec60969f0ce8d62dd2f886a53b0f7e81085c368007e"
+        }
+      ]
+    },
+    "study/59s/sentence/dc0aa0dfc2eb42a24958@dc0aa0dfc2eb42a249584fbaca6141120d01713cbbaec5bea2ce561c03117d7f": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: Infections",
+      "firstSix": "Rates of death did not differ",
+      "sha256": "5ee19e0487b9aecb94466220e316c65f01b13c918f007d417c0cd44152bf156b"
+    },
+    "study/59s/sentence/c0a7c9679cca14170b97@c0a7c9679cca14170b97e3dda65711b7fd9ce9bc1278dc2f4aa7466d314ce8db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 909",
+      "firstSix": "TABLE 59-6 CSF Biomarkers of Alzheimer",
+      "sha256": "e12fdd4bc9ed842820caa8fcb37f1199dc4535227d3b6489f696438efd0aa9ee"
+    },
+    "study/59s/sentence/ceee796c40fbf68bc294@ceee796c40fbf68bc294a1b580381f891867e5186d8be7d74c0506f6eb3efe27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "23-mg tablets should not be split",
+      "sha256": "7351e6e6816b6e2c4da3ce35b6bd55fb07f84de47a9d14279889f1ad34c1ecc5"
+    },
+    "study/59s/sentence/ee4385b24908e3828a75@ee4385b24908e3828a7581728400dac70a40ca587d1dc0adc4ae27e36b62999c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "As these presentations are less commonly",
+      "sha256": "3eabe62ce17ac339d54c1ae63c9d479d83c4787bb04092377c497f7025eb1afa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 900",
+          "firstSix": "Nonamnestic presentations of AD are also",
+          "sha256": "16fc41de35ee547eca5475029844c8d4b0729cd4625c386e2aff85cfe5683273"
+        }
+      ]
+    },
+    "study/59s/row/72641da3661c2cb98ab9@72641da3661c2cb98ab9d2a57c01c3cd13e0e8de8b362650aecbd46406d574ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "For example a healthy older adult",
+      "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7"
+    },
+    "study/59s/sentence/365bc368c9085d7b33fc@365bc368c9085d7b33fca414c0ea87d228461a883431c32b487471e757427d11": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "To date no randomized clinical trial",
+      "sha256": "37beb86ee4070cf371fe2aa4ab953057c89099c411009d2eff779192f4f72bdf"
+    },
+    "study/59s/sentence/e9ef9ce1b1c94c79c520@e9ef9ce1b1c94c79c5209a31c6bebcd97ec88399acbac7bc2d0d810eb5e457f7": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Risk is modifiable irrespective of APOE",
+      "sha256": "82b0e9de85a269b54364c166fe22e8e3db0e8d2daeb2b54fae9290c0170c34bc"
+    },
+    "study/59s/sentence/d81db6d5581a8480cf8b@d81db6d5581a8480cf8b1f426b2adf9db05a4e188dbd754e84be6ec1fdedb18d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Once patients can no longer identify",
+      "sha256": "dfe06ad69608e38402d996ee0c030173e5b27b56f5a340afbfcc4d93669ed284"
+    },
+    "study/59s/sentence/ec36c77d714ae217ed4d@ec36c77d714ae217ed4d04fbf56e0e9ff3d8ebf302667bb87c49e6d1c6d85b1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Testing for PSEN1 PSEN2 or APP",
+      "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b"
+    },
+    "study/59s/row/346b6445e9348691da8d@fc063c31b04fe9c6ac92bab91b40d3e81d8f47adbd524b332e741cd30e97bc86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Nausea vomiting anorexia dyspepsia weakness Rivastigmine",
+      "sha256": "5335d60b51511639b5761cb558a6eebbd9f9f5e9c8fa6c12b9c2aeb3e48c76bc"
+    },
+    "study/59s/row/9e93411980f3d4bfa963@9e93411980f3d4bfa963e4408b911e9b414dd2ea859c81d0ce12a157edca26a7": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/02217784034f939d8655@02217784034f939d86553cde83f4a49f5435041786646d38a7e64c221fa45eee": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Intended uses",
+      "firstSix": "For this reason we currently recommend",
+      "sha256": "dedebafc7cdd6b4033c3aafc2d57efc9fcc2f08ae1a71dd135f71f511d5e80e1"
+    },
+    "study/59s/row/631dbc6fd56c369a3d2a@631dbc6fd56c369a3d2a82dfe1082ba548a2eaba439772881897f82f247c421d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "Most of the mutations 200 are",
+      "sha256": "c2c5b84f2189118ec0441f02eaa05f86e66d300a4e8a48c7c3a784934546f8a8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 897",
+          "firstSix": "Younger-onset patients include individuals with familial",
+          "sha256": "a9c7e048474f756866588196f6b7962065da1f3d5fc7785c5ec5e00eaf994ee8"
+        }
+      ]
+    },
+    "study/59s/row/ec07a6fe538fe982ec01@ec07a6fe538fe982ec013de8726491ea1755c6af8233c16462b57d5848bac7be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "about 18 of younger-onset autosomal dominant",
+      "sha256": "579168d2b4612645b292a5b5a7c60a8a338643fd0dbfe13caa65f7815187e32f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 897",
+          "firstSix": "Younger-onset patients include individuals with familial",
+          "sha256": "a9c7e048474f756866588196f6b7962065da1f3d5fc7785c5ec5e00eaf994ee8"
+        }
+      ]
+    },
+    "study/59s/sentence/2c989bf3457037f2f58a@2c989bf3457037f2f58a379450db2152e8992bc2e3b706908d7e1115a4a51920": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Refers to cognitively normal individuals with",
+      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
+    },
+    "study/59s/sentence/23c1fffdc7bff9cd33c2@23c1fffdc7bff9cd33c280cd01566a08363bf5d796a6c77b56b356c4c3fe46c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1223",
+      "firstSix": "Although the 17 reduction in adjudicated",
+      "sha256": "3679dba29dcc54d6197b965eeb817f83331ef6d842d9fd726d9ff481d8f70bf4"
+    },
+    "study/59s/row/8d0d5fb40e15318ad7c8@8d0d5fb40e15318ad7c8a127d86f865a55fed17b4d3464855d553730b842cf59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "CLINICAL PRESENTATION The most common clinical",
+      "sha256": "05c3bb3e89c580e1f327176e77d5200d6f68321bd4f23ffbb538f329774e31d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Insidious onset over months to years",
+          "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 908",
+          "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+          "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+        }
+      ]
+    },
+    "study/59s/sentence/9e209120303f56817afe@9e209120303f56817afeccdad43093897ebfad194ec8844ba018fc4c127df8b4": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Although evidence of efficacy is lacking",
+      "sha256": "0bfcaecf2e5ae6297a0ad47ac438ffe79b26e78c4dfb36f009a8199a1676b2a2"
+    },
+    "study/59s/sentence/dbe10d4b73fff3cb4fbd@dbe10d4b73fff3cb4fbd9469d6c81f648960e05b3369f7454345184aa55b4899": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In adults with high baseline cognitive",
+      "sha256": "6e3e63ac49d2c776be08c93980e8d9945dcca187220b9be5b9919e2f30637d1e"
+    },
+    "study/59s/sentence/550cdf242246f8c0f171@550cdf242246f8c0f1713cf5b627e4cae7060f900e547df28fba7b30796069eb": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: How is Leqembi used?",
+      "firstSix": "An MRI scan will be carried",
+      "sha256": "5d00c7d5558b4ee416484f0cca71e19e5ebdd97c87f2f47b70d62dc7b8b93dfa",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: How is Kisunla used?",
+          "firstSix": "An MRI scan will be carried",
+          "sha256": "e634e8fc89cf426e169a9265a51ee42b73b3d7e60d769cc8e89ec0d5b93c7db5"
+        }
+      ]
+    },
+    "study/59s/sentence/19ff814711ee665821c6@19ff814711ee665821c62b321345eec173d1fc3027ed614b58911be398291a54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once an individual's cognitive impairment progresses",
+      "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits in isolation",
+          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+        }
+      ]
+    },
+    "study/59s/sentence/11c9b002d70171a107b8@11c9b002d70171a107b8ea7c442d7ed9bef68da33f9341c2ff55dfc23c700727": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: Infections",
+      "firstSix": "In the CASCADE study patients with",
+      "sha256": "9c78b590b4cff1fc0ec8f42c271032576ff61f88a425889ef0daf0c27c39642f"
+    },
+    "study/59s/sentence/a97913fbcd31cdf2c3b6@a97913fbcd31cdf2c3b62d5382eeee1c432b08325d3f58025b9df7d53f8ce71e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "If switching to an Exelon patch",
+      "sha256": "48644171c20ad1e38c248479b7f4d8bca1c72cb5cb8b786c0c2fe321ba61b45b"
+    },
+    "study/59s/row/6ea86052157f7052ea31@6ea86052157f7052ea3168bf1c0d4a483c59b6ef89b45d428902a2fe0bed2ca3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 1.5 mg twice daily",
+      "sha256": "c0f18d32ed3c6d378e6815b54d52f0b24c4e90031806c2bd5ca1cb5bcc7fa7c7"
+    },
+    "study/59s/row/6bd7cfc5df411ceaa8e9@6bd7cfc5df411ceaa8e9fd82913ed35b0fe40ae059d7c0ba30fd0e141013bbd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 4.6 mg/24 h patch",
+      "sha256": "c8f4fc7d6d31e2ed6a521a81905ee9baa3576e8628dd56e06ee6083ab87c6e57"
+    },
+    "study/59s/sentence/850e988a1d02d7085bfd@850e988a1d02d7085bfd023a8c4d6543aee362608f7e71bd6db99f23da32b4c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "PREVENTION The Systolic Blood Pressure Intervention",
+      "sha256": "969bbf5d5cbc4a5370c62ab2c948086cbba6f66e176f90385bdc380ba01e836e"
+    },
+    "study/59s/row/b023e98cc9b228783178@b023e98cc9b22878317803c4c7d9f67688076a096b57b9751e6c185ba2f38425": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/2475a0200ef72bf3a8d9@2475a0200ef72bf3a8d96624a3b26f90ecc3cc75cb3dc6f788d77257a0c5eca4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "A key component to the interview",
+      "sha256": "97ba47fedc4de95f9d7d7106cd0e3c6c3eb3f49fcafedabd9276c2db934ae015",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 896",
+          "firstSix": "The patient maintains preserved independence in",
+          "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits in isolation",
+          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+        }
+      ]
+    },
+    "study/59s/row/fe23056ea4714c3bb83f@fe23056ea4714c3bb83fad7b4d76f7c4864a35fb28807a79ebe54de4b21b4ecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "SCD is currently defined as a",
+      "sha256": "306016300973b725032a0a3ee616174de5fe5f7379119d17f2b33ffaf1e2e9bf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "An example would be a business",
+          "sha256": "b15a647abef9bafe8e7300555a3bdda134849986c531b1fedbe78147e6aba25e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 906",
+          "firstSix": "Objective cognitive impairment in the context",
+          "sha256": "b7a04768259308f6bb86291438efcb55c68e8e7dd1673273fec716ed8b1b9f7b"
+        }
+      ]
+    },
+    "study/59s/sentence/c794f881e3f3999e33ee@c794f881e3f3999e33ee3a89115fc0ad454de02a370cf2bf2805e20b4df4b8e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "Did the patient have gradually progressive",
+      "sha256": "36a8971649402748abc519aed84fb5e1c74b9ccd49d2a02251ad71add9e83402",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "Consider diagnosis of mixed AD and",
+          "sha256": "cb2c958c857b9b8387101f82655e7a9a6ec6798bbb2e0ceb936f1fa1291f5700"
+        }
+      ]
+    },
+    "study/59s/sentence/0be330516926c226a218@0be330516926c226a2182f2fa212ddc559bc3ca90e4b4032316270689c3e89a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Persons with suspected MCI should be",
+      "sha256": "6c46d019194da34f91dae9b4b76171ea5f3c39b0936753a70c886aefd9b5439b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "Patients with SCD should be screened",
+          "sha256": "cc62aaa7f710ce9b70220209757edad3ce9e394b3f93af086f92744d09f25e89"
+        }
+      ]
+    },
+    "study/59s/sentence/5801b77cbb07c7313f32@5801b77cbb07c7313f32f16f4d4f3e04c9903ea29b4f720e4346900f3cebcf4d": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Prevent or reduce hypertension and maintain",
+      "sha256": "fc13bbf957adee254b1f845c97095dc9a6c36110839cc482c4b0d71a3f5eebde",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Aim to maintain systolic BP of",
+          "sha256": "c9a84e84f923f065340296fd73a3979316e9fbb6565bbca0eda205464da97cdd"
+        }
+      ]
+    },
+    "study/59s/sentence/0fda6313d11407a4422d@0fda6313d11407a4422d2d5650560a2857f12f670cf7ede0d9758e17bdaecad7": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The most common clinical complications were",
+      "sha256": "297c3b30ce1927c13754c5ef0ed2b2a25de0334d26e78bdea6a4e9abe02ee67d"
+    },
+    "study/59s/sentence/af01b4e521f4e283ea35@af01b4e521f4e283ea35bd61ec76828fd1ce90cadb34a35d592dbb9063464d80": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "VCID with 1 or more concomitant",
+      "sha256": "705b31843c925108200cfc4666fd52ced408522ecaf9c0fa2e597f7e9a03691e",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Meets criteria for other neurodegenerative disease",
+          "sha256": "ab28bbb63404fe731735c6e87d6c67e1e6d72876dd81077a5db55111ce6be8b8"
+        }
+      ]
+    },
+    "study/59s/sentence/2588a74aa2cd3f4b85d6@cf4db646d41c3dc95b7419dd97c391ba632e2e5392550bdb67ae1d24de53640c": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "במידה ויקבל את הטיפול צפוי שיהיה",
+      "sha256": "b62ebfce584393fc400f98694ba88bf36144ff0edc9f02bf21a4df4956af269c",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "A definition of clinically meaningful effects",
+          "sha256": "d8f528ffd83217171c0d35671fcc6b0d455138c20d763b557a9431445e353a05"
+        }
+      ]
+    },
+    "study/59s/sentence/080fb431cedc39a88ac5@080fb431cedc39a88ac5e4dc170557874bd5eabf1711ebe7f6a48ec8be4f2bd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Neuropathology of Alzheimer Disease The neuropathologic",
+      "sha256": "5cac1120d8916ee48a9bd586941871675f4a7ea19951c5be2806e87aa6af70e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 899",
+          "firstSix": "As a result highly phosphorylated tau",
+          "sha256": "0b86848300536c2dd21f84d7c7834e76cfd32777ed6c9371c95585b3f7f1292c"
+        }
+      ]
+    },
+    "study/59s/sentence/1c339faef003c7581f37@1c339faef003c7581f377017563b0dd794e7acd00c0f2f316350f461e981244a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Nonamnestic presentationsc Language presentation The most",
+      "sha256": "923265ac1675124e3759c298deecbf419c48da130f7a235496e6887d09176e07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 901",
+          "firstSix": "in spatial cognition including poor object",
+          "sha256": "5cd1ed99d9a46885c6fe2545db966d8d694848fad9dd3e72a5eb25c2f3774090"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Executive dysfunction The most prominent deficits",
+          "sha256": "0c0cf9f9993023003e04f257e0baf0451fd81afc5f553ce221323054bbcea0e2"
+        }
+      ]
+    },
+    "study/59s/sentence/020654f5b139b18d33fd@020654f5b139b18d33fdfa8465eb6dce9f7f3cf4f663d071c4355c6f0b5a8e6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Approximately 80 of those with ARIA",
+      "sha256": "08916bc1e633fb78e7c4e046243a7c60d4805cc81e76cc76395a3e4e245c810e"
+    },
+    "study/59s/sentence/0edc2356a2699cd51e2c@0edc2356a2699cd51e2ca1488f94be05eef2e6aae0dbdb0b2d764a594eaa2a39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+    },
+    "study/59s/sentence/67bfbf7e876b6eef7c4e@67bfbf7e876b6eef7c4e9a5f68f8fabe3650a55575a615c7d1f0083ce7e5fa61": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "However these eligibility guidelines do not",
+      "sha256": "186c5f968cabd40a731b68ddad749da027be9ab3176d63edc716b7672df988bf",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: The Clinical Problem",
+          "firstSix": "Given the challenge of predicting life",
+          "sha256": "a761f9821a5a957b1381c812342e58033e1b09a9fa80c1898cc359b8fa2f08ac"
+        }
+      ]
+    },
+    "study/59s/sentence/482e79bf17a4de2c6278@482e79bf17a4de2c6278c46032d08099a6fde2227828f25f4635b2c56e83a735": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Feeding tubes are not recommended in",
+      "sha256": "f504b3f27cc042093eba648a051052aeee3560269e6121557bd07f15f37c89e4"
+    },
+    "study/59s/sentence/b5b239ee24853061e76b@b5b239ee24853061e76bb5e4890fb860185f6d51a525e8bf9962c1d92d55e633": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "דיווח ל מכון הרפואי לבטיחות בדרכים",
+      "sha256": "c475980746130a031cbe590207b01a5d219dd210b621e2794679fcd6a339ea71"
+    },
+    "study/59s/sentence/30657983251b3ebe64ec@30657983251b3ebe64ec855cd59d66d0c53c38692aacb487d72466ef86782d52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Once a diagnosis of dementia is",
+      "sha256": "dac91a4ae097a887cf10a4a268ee8d95d0cdb0ab18454684bcbecd2096c1faef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "Important historical elements include establishing when",
+          "sha256": "ef034a5b8d5d373ef261f443d15f6c20df8d119df6831a5c714bb39b72d1e7fd"
+        }
+      ]
+    },
+    "study/59s/sentence/21c5179152251d4dda91@21c5179152251d4dda9132b6f28b45ff0fc0de6b422251a106b0f5a730ae7400": {
+      "source": "Harrison 22e",
+      "locator": "p. 3477",
+      "firstSix": "On the other hand increases in",
+      "sha256": "e60648060445b866905c172c5bee66ac5aa90ce59f090daf16f350d70c2bc0cb",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: BIOMARKER CATEGORIZATION",
+          "firstSix": "Biomarker category CSF or plasma analytes",
+          "sha256": "865426208682ac46e4952ae10b499795b3128d70e70771ae74b9d189540e1f0b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 910",
+          "firstSix": "Plasma neurofilament light NfL a promising",
+          "sha256": "1be0b15d1ec1e73dc587e1bb3dd9cf82390033a6b14585ab7b0c07bf1246254c"
+        }
+      ]
+    },
+    "study/59s/sentence/9c392ff1c5687ee3e67f@9c392ff1c5687ee3e67f01fc1ed80c069a8c99f1cbe7e212f030fe0b54bc5d6f": {
+      "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "The key recommendations in this Clinical",
+      "sha256": "8554d3e3a57f09c634f5495dabe88aca76804c2187b48855c1d9b000bb0e98a6",
+      "also": [
+        {
+          "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
+          "locator": "section: Guideline scope",
+          "firstSix": "A triaging test refers to a",
+          "sha256": "ab19c70ab7fe5991faccc11adbec4883da14d414d0002d57a13a1f1c9e237033"
+        }
+      ]
+    },
+    "study/59s/sentence/93ac1b5d4d85ee4d0f89@93ac1b5d4d85ee4d0f8904c477e02bda5a5da33c64b629d743626ecc0a6b4489": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 159",
+      "firstSix": "בהתאם לכך ההערכה של משרד הבריאות",
+      "sha256": "d651f9e2cef663cd27b24386782e22a62bc4b2304ce191e769bdbcd78b28c0d2"
+    },
+    "study/59s/row/2174070cc0626c06228b@2174070cc0626c06228b879f0f0ae1d73a78f0e424d59c9456c6e40b605f480d": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/c93a61d36bb547457b7e@c93a61d36bb547457b7e2c7a4184a56e8111a0934177d797bd0d6a30ea5a8929": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Thus it is critical to use",
+      "sha256": "10d4e3f4690162f021fbf97df8bf19e7c1508f752a57da8c3c0a6e1c20b94e63"
+    },
+    "study/59s/sentence/4dfe01c5e1e889e1df48@4dfe01c5e1e889e1df48850732e9bf9dab3dfef5798e84adfe36b40214493229": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Ginkgo should still be used cautiously",
+      "sha256": "fd2242c43cac997c8dfe3abac03351667d4de52c189175013cbb4c2d23fb31b1"
+    },
+    "study/59s/sentence/09d31fe8a2f9f4044ee6@09d31fe8a2f9f4044ee6d9a98292dbaad95c64bc87b27e2e952b03c90607c459": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "tive for apathy 110 111 although",
+      "sha256": "1f93e708ea2bb55dae2fcf0f7e3ebf9a373846759e21f280f99c81d3f0dc86b8"
+    },
+    "study/59s/sentence/7bcca2578a50d8e13779@7bcca2578a50d8e137791ccc6f5e38787256919a1e69d76ea5fafdb09033246e": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: Infections",
+      "firstSix": "If comfort is the goal with",
+      "sha256": "aa05d91440436a8cf29aa58aa90ac7fe0b55deb8b0f235bd67e7a53f379558f4",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: Hospitalization",
+          "firstSix": "According to observational studies advance care",
+          "sha256": "3fffb4d0915cd7756891954d30a3750dd28463bc1a21027dfc23d9b99b7a6fef"
+        },
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: Approach to Decision Making",
+          "firstSix": "Providers should also counsel proxies about",
+          "sha256": "cef2ad1533cb83b9327d92d8a6773b0c2b9b91d0f11bdca9d9120ef5eba9be5f"
+        }
+      ]
+    },
+    "study/59s/sentence/575481aa6f2b7f4d4778@575481aa6f2b7f4d477853fb65049eb3e0a0afa05c42ed6b0fbb14751b2646bc": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The second included 15 trials and",
+      "sha256": "421cfeb4f1f7423425b218b37a61cfcb4a5fa4a6893c983543a46da44631b242"
+    },
+    "study/59s/sentence/529220ff2c97dc724f51@529220ff2c97dc724f51a82f84801cbe2b220747164d61afa32736c3a900871b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+    },
+    "study/59s/sentence/4224be46d2ae00032960@4224be46d2ae00032960a899fca9388eae93823d1434ae3c6d61850dbd381822": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The Lancet Commissions 418 www.thelancet.com Vol",
+      "sha256": "9896be127e1f597ba45dc5a292eae2f8159685de0cad7c6901abe0d7f7bab29e",
+      "also": [
+        {
+          "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Systematic reviews of interventions such as",
+          "sha256": "86934412f5fa488b43d8dec42cb93492c1664bce0acd195c85d04aed0ff47e92"
+        }
+      ]
+    },
+    "study/59s/sentence/421bb7d33c1e0c6871c2@421bb7d33c1e0c6871c249f0d2373d2b9e93a9f0659eb122dcbdb86517c23b05": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Encourage use of hearing aids for",
+      "sha256": "eb59a527f30514cbe3c11bdc6f6d7a4ae8770cb53f2d8f48813a50957ae180e2"
+    },
+    "study/59s/sentence/b12bd64d78c414254bbc@b12bd64d78c414254bbc623a66552a28e3cfa66cbd584e7234da130baa0eaf6f": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Limit alcohol use as alcohol misuse",
+      "sha256": "2be24d1265d20affb5a073b0a871caca9caae6289bc884d01236bb66065aa642"
+    },
+    "study/59s/sentence/1f365981057f083c37bf@1f365981057f083c37bf85bf7552a6a158575eceb60eb4fed3ac95ffcaf62897": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "New onset late-life sleep disturbance a",
+      "sha256": "1288e42fd33babf0b13ebea3a1af48c496efccc77ac877e9381bad30091ae39d"
+    },
+    "study/59s/sentence/b3d033ffcc172f4b0f4f@b3d033ffcc172f4b0f4fa44db597a9cd41fa857b6b9cf4b45d32f4ea066d76d4": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The second included 15 trials and",
+      "sha256": "421cfeb4f1f7423425b218b37a61cfcb4a5fa4a6893c983543a46da44631b242"
+    },
+    "study/59s/sentence/7320e4918bbdc015fa7b@7320e4918bbdc015fa7bb786da4212edb88a3662a304e0f1f2bf231c7d35d069": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid smoking uptake and support smoking",
+      "sha256": "fee5cfc93cd8d65aefafa51d0b0f92cfb9ad5202f5b5d932405440b5f20f9ef1"
+    },
+    "study/59s/sentence/efd8e6c5db085b4469fe@efd8e6c5db085b4469fe80a94336cbb532ab186de588a033910dd26110586926": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "study/59s/sentence/72fff5a8ea221cb7499c@72fff5a8ea221cb7499cd748a112ee6e538e5851076c26b763331529456c08dd": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Aim to maintain systolic BP of",
+      "sha256": "c9a84e84f923f065340296fd73a3979316e9fbb6565bbca0eda205464da97cdd",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Prevent or reduce hypertension and maintain",
+          "sha256": "fc13bbf957adee254b1f845c97095dc9a6c36110839cc482c4b0d71a3f5eebde"
+        }
+      ]
+    },
+    "study/59s/row/3752ee1652083f63263b@67a700f5a21c15b6e136f938952a42efe2fb201de699750d1b1c0bb876e76aaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Begin at 8 mg once daily",
+      "sha256": "345d16b063bd9b2350d566e6cc52f0ec3887b530d4f90019a0086d39d999c89d"
+    },
+    "study/59s/row/f38486e8af237757b628@d38cab9a6df0257536b1c00ec43412434e5b9ae525aebad4a1f990e1bb04466c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Interfere with the ability to function",
+      "sha256": "8ccc13bcf4899e1e1628269f1d1a0a935f15cb0034ee98dfa8655742145dbd31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Represent a decline from previous levels",
+          "sha256": "dfaf1ce56282d1968d278bd254fe9d11b8dcb646280a25326646b763734d0b40"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Are not explained by delirium or",
+          "sha256": "a155cfe720a957cd06fff7731fe29ab8b7797ab5db009dfc85d1fbaac6f9ebdb"
+        }
+      ]
+    },
+    "study/59s/row/346b6445e9348691da8d@1e2bdd3eddec49bec5e589bca5b45bd9def594b21c7662fc5c984b0168302494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Gastrointestinal side effects may be alleviated",
+      "sha256": "a058f06bf68be6a7d347c50823c592cb3e77ee06e3414a64e815754791404d9b"
+    },
+    "study/59s/sentence/eadf1046864a26a0eb9c@eadf1046864a26a0eb9c9a0097e8f0ce668277ba1607c410321705b6e27eafc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "While ε4 genotype modifies an individual's",
+      "sha256": "3383be3c7b842d2fff71ac305c115bca2083db88986e5a3fa350a4d383233c35",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 906",
+          "firstSix": "Genetic testing for APOE ε4 genotype",
+          "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
+        }
+      ]
+    },
+    "study/59s/sentence/befb056040fd66dfff28@befb056040fd66dfff28e0310d2c44febbdf27a22c2b51953ea953659909a2ca": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "בזקנים שכיחות גבוהה יותר למחלות אוטואימוניות",
+      "sha256": "106ef1472b2a8484eae06c690bbca96084b1d63ccbaf50018310f8ac03b5310c",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "קטגוריה משותפת ג",
+          "sha256": "ac91a099d18c633e7a6789de16ac4a1f3b9e10fd75872811b85fe9c408e2f6f3"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3380",
+          "firstSix": "Abstract thought can be tested by",
+          "sha256": "182a6377cb292b70e7ddbb913e054c3bad62580926a4ed401d56ad4c56f6c59e"
+        }
+      ]
+    },
+    "study/59s/sentence/35c5cc2debbefcdac5fb@35c5cc2debbefcdac5fbfde8aa8ad4788732606fd757809b81c67e1d552d9a8a": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/59s/row/fdb98001e67c90429820@fdb98001e67c904298208fbc0da43358b5c5742605d90ff918e0e2a1d683552a": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The most common adverse events affecting",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6"
+    },
+    "study/59s/sentence/bd4fa27b80d4048ff2ae@bd4fa27b80d4048ff2aea9f3de80860fa84406127d79d394775de852ca80c9e2": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Differentiating Diagnostic Approaches to Alzheimer Disease",
+      "sha256": "6768fbcdbf0fad6aad0fcf7cb722b080153d37ca8022f433202a9ef7568c434e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 908",
+          "firstSix": "In the AT N framework AD",
+          "sha256": "b6dd47b5345dea78eb1fcda93a0be55faaf8183afadc1834683346f5ba664b35"
+        }
+      ]
+    },
+    "study/59s/sentence/25163e6491619467723f@25163e6491619467723f6b821dd6958cfa4898d26abb0fa68bab39169767bf0f": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "The six clinically defined stages are",
+      "sha256": "10b311db3ee809eca36e84aa375c72bb992aa833df286c963d8df472141dbc6f"
+    },
+    "study/59s/row/f38486e8af237757b628@7675450914d0f74eb008bd83f0156a2e806c21521bc9fd0ad725060d864faf04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Active neurologic disease or a medical",
+      "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+    },
+    "study/59s/row/29066a2173d49d716f61@29066a2173d49d716f612a268d5878f18640cd19a972680882bdd96ca3648463": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Safety Deaths occurred in 0.7 of",
+      "sha256": "4c6733bdfc79e9df2b9991f81ab34a26a2b8bf543a92547152b8c50f96b05509"
+    },
+    "study/59s/sentence/b7ba2a0a1dea748215c7@b7ba2a0a1dea748215c75b53099f0e55733d61d79caec820f58fe51153a45f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "study/59s/sentence/2db26e0a2a6688240ec9@2db26e0a2a6688240ec9fdec4633f94269796aa4b979b2154625065d740f06ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "TABLE 59-7 FDA-APPROVED MEDICATIONS FOR THE",
+      "sha256": "2b1eb9323f8d13674cfa30b4692bfa3c3ffc16ca466c7197e35b474ad3941367"
+    },
+    "study/59s/sentence/e20f3394ee95033c0712@e20f3394ee95033c0712c4ff71c6729e706e3493a48fc72b074bc9ea2a67b9da": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Persons affected with Down syndrome",
+      "sha256": "f486181aba1e7c3c963cb5969e29447e595e9df0964affbcddb8f7a3bba781e5"
+    },
+    "study/59s/row/442ffd4f3d00b754c8dd@442ffd4f3d00b754c8dddd9e18fc664ec4234b32d02b3640590dcaa7e569706b": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Event Lecanemab N 898 Placebo N",
+      "sha256": "064be07e6fc073526e12b6954a5bea03280a53a9ffde4ed77bc8a6183ef5db6f"
+    },
+    "study/59s/sentence/995429b31fe31a5a8a31@995429b31fe31a5a8a31f468381946da023772e1db4dc59e9aa763d9c2c35777": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Discussion This review provides consensus VasCog-2-WSO",
+      "sha256": "62a2e6a69a4fab75f03061e25dabc9ec57214cfe761a5191d0c6e886b7c8b90d"
+    },
+    "study/59s/sentence/ef25d2f3d2c31dfdc4d9@ef25d2f3d2c31dfdc4d9132e517b59b972789b88f3dc94a2e8159fc7e17361dc": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The most common adverse events affecting",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "These side effects called amyloid-related imaging",
+          "sha256": "5cf6e5a284e8dae18b1890dcc186b451a2a6bc90ae3c253c1920f2bb3c0899b0"
+        }
+      ]
+    },
+    "study/59s/sentence/d035209bd17ee271045d@d035209bd17ee271045d28301790d1d776aa789d0067c401631b0ff8da1a9061": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In adults with high baseline cognitive",
+      "sha256": "6e3e63ac49d2c776be08c93980e8d9945dcca187220b9be5b9919e2f30637d1e"
+    },
+    "study/59s/row/f38486e8af237757b628@e9007cbffec14e59783c6998c042ff39e5cde6fa4c3b01a1f204f8b337c5b969": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "cDiagnostic criteria for DSM-5 major neurocognitive",
+      "sha256": "dbe3752af5eaaeb5415c131a0c431a7fcad848d61023eec04ccd1f9ff03b2c71"
+    },
+    "study/59s/row/0a00f5849df1ec2fb398@0a00f5849df1ec2fb398d0bd297d04ce93a5fff9156915f550e530838145df0d": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The most common adverse events affecting",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6"
+    },
+    "study/59s/sentence/2b7daceecfe3ccd88ffb@2b7daceecfe3ccd88ffb7821ab5bbee1aa688c2cbbc6863fd204435a735bc217": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "In individuals with lower educational levels",
+      "sha256": "e8736935aec001cc90e66c9e065663cf7b113da7855824e1aa282b3e1123daf7"
+    },
+    "study/59s/sentence/ce8898c31a8e4b57634e@ce8898c31a8e4b57634ee7d9f9ac39220b1d179c6606e1f76ffa46da4c531121": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/59s/row/4125fac64602111fd08c@0667cdd631550788f2ad44dae1ab9b219a8bd6d3c235ef865917498df9525762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+          "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+        }
+      ]
+    },
+    "study/59s/sentence/31667b5aa7708b22f5e7@31667b5aa7708b22f5e7990275f72109d33a15302902ed154681df9efaa7ba87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "For example a healthy older adult",
+      "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "Once a person with SCD develops",
+          "sha256": "5f1063cd41fcfff43842296c82faeb708d957f8560d87cd5f4354bc9b550c064"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "Once an individual's cognitive impairment progresses",
+          "sha256": "c7d1befcd81124b0abcffc3c9dde32bf20e3e99b6b05c31e23fea4ad9801b43b"
+        }
+      ]
+    },
+    "study/59s/sentence/0027dda828829646b3ab@0027dda828829646b3abe5f68c4c2c0c5ddd65312de54eb185f72d469b5e4e08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In general the most common adverse",
+      "sha256": "2c26ffa6612692469bc7c0f84d37aa6b9a439b19be659906457065eeecb6ee58"
+    },
+    "study/59s/row/869c086b042dc3184335@75eae78cefc65417162210bf27586938b3c6950e2c083a952491b3519f88e1b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "study/59s/row/248ea2610a08046eed34@248ea2610a08046eed34bb4ca696cac88ac8f774470e898d2f927c4f8650dd5e": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Stage 0",
+      "firstSix": "Stage 0 represents part of the",
+      "sha256": "f8156fae7fc7fd8f0a6391047d602c22797775f9392716de0a7999fdf18bc3e6",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: Numeric clinical staging",
+          "firstSix": "Stage 0 Asymptomatic deterministic gene a",
+          "sha256": "3cdafae97275f56f036b4e0494e690287147b870ad6ae21080e7954833423537"
+        },
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: Numeric clinical staging",
+          "firstSix": "a Individuals with Down syndrome may",
+          "sha256": "bdbb4ce481e404497b53a61e52191b3ba41309264370490e67e76000031fc7f6"
+        }
+      ]
+    },
+    "study/59s/row/d0d95bbb5ca900737ad2@d0d95bbb5ca900737ad27ea295f19455387ee707d57e4f5e2506e9e70d90085a": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 1 Asymptomatic biomarker evidence only",
+      "sha256": "22ba5d65369a0c5d3775c4f9c47eb70d66c3ad2f7fca7008c180385732eec1af"
+    },
+    "study/59s/row/0882148ff784dbaf6011@0882148ff784dbaf6011abdc2de6627bc47e254a8895c3643ea11f0f0f3584e7": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "study/59s/row/b85d186f774778da0701@b85d186f774778da07019e1a29d5e2cfd5aa68c6f06adc782451bf3b0c065702": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 4 Dementia with mild functional",
+      "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: Numeric clinical staging",
+          "firstSix": "Stage 5 Dementia with moderate functional",
+          "sha256": "54cf0489eafbeb4bb1cc52b7931d79a0b4ee03f76c022cd2d66a2d5b8a8b5c36"
+        },
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: Numeric clinical staging",
+          "firstSix": "Stage 6 Dementia with severe functional",
+          "sha256": "ab7e5e0eab5fefb300d1230f2143099232083e796ac0152cde3b77d5fe354faf"
+        }
+      ]
+    },
+    "study/59s/sentence/1429db70218ff9af6fde@1429db70218ff9af6fde68a812ccfca04b49b3bc670013a736f2c57b45babeb6": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/98af07cf93c36522fffc@f9b19397570a2c9e0a95927f69bbe2f131a21d756175480c214960ba9cebd6e6": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/sentence/d24c8dc83bf0a63e1c51@d24c8dc83bf0a63e1c51c8252321606f5bf8e714eb0adda3b29ff933c8115a76": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Multiple infarcts or a single extensive",
+          "sha256": "2716c278e1614397a098fec250b14cafac3d2c0a3bcf7a06a8656a9fce138195"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "White matter hyperintensities particularly if they",
+          "sha256": "1efba60c5fddea55b48432e4142216a23a0286370bd67d47fa0ff731c851612a"
+        }
+      ]
+    },
+    "study/59s/sentence/1cfc56b4345937a48a9b@1cfc56b4345937a48a9b75a13e4e4e8da238ee9f603305d383fab65448569cd2": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "Hospice guidelines for estimating survival of",
+      "sha256": "99872d4cfd25e0fadcdec4a5509ba63c7c9caefcaf29fa45c8556894f8732db3",
+      "also": [
+        {
+          "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+          "locator": "section: References",
+          "firstSix": "The patient must have had at",
+          "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+        }
+      ]
+    },
+    "study/59s/sentence/670b059b5cc72e01bf5f@670b059b5cc72e01bf5fedd77b41ef98061d6f51f73bb927e7fc41bc5c99b9a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+    },
+    "study/59s/row/869c086b042dc3184335@6a1a6b8324b64da639df8848b6babd6d53d0c766cc30e935443e2e73c36ddc4b": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In the absence of history of",
+      "sha256": "574d096d0f16132e69aad6a1b344a25320a23d0e19c97723c154c9e8bfa51f7f"
+    },
+    "study/59s/sentence/882819e6de957a014edc@882819e6de957a014edca1444d03bc15eb51218471e09ab23605f6277efc854e": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Highly penetrant autosomal dominant genetic variations",
+      "sha256": "5a6bb7aa8104aaef20f1dd5b06c686f22502c0d9e1a64d854229b640ce99aa65"
+    },
+    "study/59s/sentence/55a0aa942fc90bd3b359@55a0aa942fc90bd3b359b44b508c6695b5b4adcdcbe220dc54cd6002a1c6f016": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: What are the risks associated with Leqembi?",
+      "firstSix": "Leqembi must also not be used",
+      "sha256": "6d9aeaff91ef5701809bac80369e4d33d900b7c6c61621c961537e6f2aedd532",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: What are the risks associated with Kisunla?",
+          "firstSix": "Kisunla must also not be used",
+          "sha256": "7314bac1880ffdbb630df95d7e8307b160832b3ecda6a47fd10a584efef4f8f2"
+        }
+      ]
+    },
+    "study/59s/sentence/c7c7eb1087c4e24d4c12@c7c7eb1087c4e24d4c121b65abe24f4e54b06a997aa9eac86f3215271f635672": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "A careful assessment of alcohol use",
+      "sha256": "6dc309cecbb6149dfa7dae45a0f942b5dcd6d079eb078324d3c676056b4451e8"
+    },
+    "study/59s/sentence/7b260ead482c5cb78ee8@7b260ead482c5cb78ee8f369b83a00f1c31ab461befabb0e2a03aded564efb3a": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Sporadic AD pathology biomarker changes genetic",
+      "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de"
+    },
+    "study/59s/sentence/96cc78d786f014f91209@96cc78d786f014f9120988f43fb38e41f90034f378e8bc23947b981d3ad4bd6f": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: What are the risks associated with Leqembi?",
+      "firstSix": "Leqembi must not be used in",
+      "sha256": "e88d2e428ea43f1edbfc8523c1016ba539a3fbc5619cb2bfd2af4e9493ec2648",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: What are the risks associated with Kisunla?",
+          "firstSix": "Kisunla must not be used in",
+          "sha256": "4f29625c65a0f7bd3719872ddea23f0a515360d61e49149192ce77ab18a05e45"
+        }
+      ]
+    },
+    "study/59s/sentence/6c3431705b416fc57bc5@6c3431705b416fc57bc5ec0d502982321782ccfcb4120bc712a65d5a585c3d61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 904",
+      "firstSix": "One of the first steps should",
+      "sha256": "0e4344830227fc1d67b95fe60887997255473f1b85b39050b86f91bccb11b800",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 904",
+          "firstSix": "Drugs with known anticholinergic properties such",
+          "sha256": "814591c5e95911611332c42dd963cb104f29edebdf879b138d9e16d6df92e614"
+        }
+      ]
+    },
+    "study/59s/sentence/4c5999c5395d32435018@4c5999c5395d324350184daa47ba35c2a913d36b278d79a561a6c9c824cb9d38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Clinicians should carefully evaluate their older",
+      "sha256": "f05c8ac696bd2f3976deabe36423e994fd9cd980a4a10b293c1baa5f1c651655",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "In patients with delirium a careful",
+          "sha256": "f11a422f3bd7da8607c26b7b0179a60107a5686aabddfa510f06f39361cec4ae"
+        }
+      ]
+    },
+    "study/59s/sentence/16300da753c2b5e1da56@16300da753c2b5e1da56fb5bd8aa317f39deb57941a784cf30211f77ce085034": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Hearing loss may mimic cognitive dysfunction",
+      "sha256": "489c5eb386cb71a5551d7bd198a249e54b08e97854b3eaaac93c1d525409ced3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Ears should be checked for any",
+          "sha256": "fca26df6814cc996a87dd5a3147eb412abbf28d982f1ebc74e9dc271cda258bf"
+        }
+      ]
+    },
+    "study/59s/sentence/81b78ede81b07faa29dc@81b78ede81b07faa29dced7a612e17e9426b26370425bc8ef05e0f9a3f9969dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "In patients with diagnosed sleep apnea",
+      "sha256": "eae8205bfb3402cdb42c264fbff356ac9458a33d9bccd76da85dd3cc13e74c9a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 905",
+          "firstSix": "Obstructive sleep apnea with its related",
+          "sha256": "418ca9db892c71766394850ee68fc3a140ce2bfb0b6f1118eb354d7a249101e0"
+        }
+      ]
+    },
+    "study/59s/sentence/20a12dd1f34f29b27bd1@20a12dd1f34f29b27bd1f4df19e32eb2b4d8bf1e4ceee04dedbeb332fa6edc7d": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: Overview",
+      "firstSix": "It is for use in people",
+      "sha256": "be6479e142ce336528c27f2962bff1465d562c618de46c93b851d3197456d582",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: Overview",
+          "firstSix": "It is for people who have",
+          "sha256": "bd7c975b287bab9a8cc785068acfc503ad24afc246e19572e0550f94398d8292"
+        }
+      ]
+    },
+    "study/59s/sentence/1a6c04f3068cdd647be8@1a6c04f3068cdd647be83be543f2e5465d1fa99127d253ac0c76434d34e9152f": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Persons homozygous for the APOE e4",
+      "sha256": "96e0973f7fd1c87868e0ee7168a4344cdb11f6939ffff8f259da577589e8b914"
+    },
+    "study/59s/sentence/421fc9882644aa498866@421fc9882644aa498866d24b6611b854b3a3e79f304ffac365aee8a49b5bd152": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "Thus a careful assessment of vascular",
+      "sha256": "fe4fc3a2a152e43bf1fccf66741336ee7da9435067b937526f16af77628cf579"
+    },
+    "study/59s/row/dc55276afae28b6fa08c@e8e458d61da33c14ed899f599161b9055fd2a3e227d5e520babd408b785f6a85": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/59s/sentence/8ac1807bd6538a996dfd@8ac1807bd6538a996dfd9b903ef535798d2bb8467622cd9f33468497a79485c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Nonpharmacologic therapies should in general be",
+      "sha256": "2633171d2a66830eeda2e927fa0c61f99fdf4daa84029adef5f1be031f2da395",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 924",
+          "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
+          "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1"
+        }
+      ]
+    },
+    "study/59s/row/b41dbf8bc670e18b33c5@b41dbf8bc670e18b33c5804abb84e7a16f2c3f0d70bdd5238595cccee20e0e4a": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/row/64b7a6b770009bf1d372@64b7a6b770009bf1d3729255b09e702b80b511cba7cb86ecc3685a6efa9d2b79": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/59s/sentence/a3c098c57863fab2f363@a3c098c57863fab2f36363cd1237798350f5819923c4e8464e02fd42793c7b11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Delaying the progression of cognitive decline",
+      "sha256": "73eace60a43aae071e28b754d3e7d04496d97398665d2411d3dd746bf903c2a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "Although 18 to 48 of persons",
+          "sha256": "c644c04df6d04d9838326a73911b40cfcba48dc64e31b8eb2e7cea814a6184ad"
+        }
+      ]
+    },
+    "study/59s/sentence/06f645e6fb37c0d7f2e8@06f645e6fb37c0d7f2e8b924a30200b7391e735715c9ae9d2580927f9c7fb62e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 899",
+      "firstSix": "In addition to the above β/γ",
+      "sha256": "1e114b445491791c48fa4ec63786a45ebdd27b238a49ad20bdd5186010fce001"
+    },
+    "study/59s/sentence/6f16e3c9da1244b0b0e1@6f16e3c9da1244b0b0e1230b7c4469a99877370865374fbda215fd901c28d375": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "אומדןMMSE פחות מ 10 שני אירועים",
+      "sha256": "98241b00fcd1ae61ea281b4a47bee3c2d37ca8b55520fe2629815a42434b3851",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "מבחןMMSE פחות מ 5 ד",
+          "sha256": "1032fe9eddbb7f183aef3ea9bf19885f4f6e481edd60c3fd72254874ddc7a40f"
+        }
+      ]
+    },
+    "study/59s/row/47911d435d1dc5140a25@fa79fc3a928ef6175e5ba96f8d64b48e699b1c7ed20d058598ede595d9aaf1b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "Drug Therapy and Nonpharmacologic Therapy Acetylcholinesterase",
+      "sha256": "1bfd1e81c92cc00989fc12aee4baa4c9a106d9f6505796c658a61dc542d5882f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 984",
+          "firstSix": "Patients with DLB should be tried",
+          "sha256": "b39b3443f31193044aac2a784aac64033afa637f3f729011082be2293cd9eccf"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 947",
+          "firstSix": "TABLE 61-7 NONDOPAMINERGIC AGENTS Parkinsonian motor",
+          "sha256": "787e1f3a50bd649127bf17a682160f75082485eab7199ab5f5660cb9dfca258e"
+        }
+      ]
+    },
+    "study/59s/sentence/7ce1f2755957ea02f3e5@7ce1f2755957ea02f3e560d1a11a9eb16f2a509eddd64022285afbaf14292ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Approximately 80 of those with ARIA",
+      "sha256": "08916bc1e633fb78e7c4e046243a7c60d4805cc81e76cc76395a3e4e245c810e"
+    },
+    "study/59s/sentence/afa1155c286f46edef03@afa1155c286f46edef0362f76b33932cdfafe39bcebdf9393026a663abfae8ab": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of any of the",
+      "sha256": "fdb2ba791a1b583e3b286483ec659f52a4d9e05553895429a4a0ef7b7e88b17e",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Cerebrospinal or plasma amyloid β Aβ",
+          "sha256": "fa8071bb0d3c0e946d8cdea8c4c0de3a371df4be3de7dbe0b6b1ce7e08bbd740"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Imaging brain amyloid levels ie using",
+          "sha256": "789a9da64ee12c32e8d7ed0e2e11817fdb8617a95c765ad5d39c5e70a88e427a"
+        }
+      ]
+    },
+    "study/59s/sentence/3f93125b46dd06894083@3f93125b46dd068940834b559a5f4d411600222cb6a6fdaa2924b8c1af1a08b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "Three FDA-approved AChEIs are actively prescribed",
+          "sha256": "61b2b40e3e41da8305b38bea6d8508cc10fa25323618ebebbdc82bdff00e9d85"
+        }
+      ]
+    },
+    "study/59s/sentence/533122bd978c6757a696@533122bd978c6757a696b7489e876febd126a0788039688bdd9f524818e87e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "As swallowing difficulties develop modified diets",
+      "sha256": "bc2f44cd5d2560e834156cc2bd442d0c795f77fb965b639377e4d72c1b45dc03"
+    },
+    "study/59s/sentence/454856f0f5ceabf23b4e@454856f0f5ceabf23b4e3159940b1807e7f668d59b0a958f0cdcc6978fb2fbae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 916",
+      "firstSix": "Patients living in their own house",
+      "sha256": "5220174d258ac7d59cdd3a858f3ad67479b7b9c89ea953464b05cf4d5b1c0efc"
+    },
+    "study/59s/sentence/000cd801483e232c1e28@000cd801483e232c1e28a442ebad015ed170e8d38abc8a739c56955f2b94a1a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "For patients with moderate hepatic or",
+      "sha256": "98470326837a2f2d4cf477c45c1fe6c136f50c3a751d329200a133d3ca2b5c58"
+    },
+    "study/59s/row/b0e7fcdde8fa760ff03a@b0e7fcdde8fa760ff03af8e3fb1c3d97ce06b4af6b734f4e48f80565b032c299": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "The most common adverse events affecting",
+      "sha256": "3673bb77dfdf2883e8c74945294ca27acfbe3b22a21451cab85a50f0d08ac9f6"
+    },
+    "study/59s/sentence/7a7940f6356ffad22615@7a7940f6356ffad22615cda0aebff9d24a884560268a4fe4e330013e5a980ab5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 365",
+      "firstSix": "A patient's present cognitive and emotional",
+      "sha256": "160bf5c1cdda83afbbdebf30f266086ff906e83849aef648261608444111b936"
+    },
+    "study/59s/sentence/1bb3f7a14d2e3175f428@1bb3f7a14d2e3175f42855c7176008aeb03267174cfc4aaec344e41b3aff0600": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "AChEIs have not been shown to",
+      "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
+    },
+    "study/59s/sentence/f4ec1d23456017294da2@f4ec1d23456017294da2c8ba1ff760847062dc26eb4924d4057bf7d3bec4f4ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 906",
+      "firstSix": "Recommended laboratory tests include vitamin B12",
+      "sha256": "cba5956fb0ac75a76c16dde08ed2b600a0aac08706e2a0dead6e841a03e9b279",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 906",
+          "firstSix": "In patients with assumed heavy alcohol",
+          "sha256": "c0eea63435e7c9cb0b5cb6269b31cf07ece50e322b2651d0679eb7850fb17fb2"
+        }
+      ]
+    },
+    "study/59s/sentence/818c7769281c4c56217b@818c7769281c4c56217b5a5a7cde1a61008e12178166ca0d5b61d5fc729b1277": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "Core 2 biomarkers when combined with",
+      "sha256": "bc150fb41be5be9bd0fbc9ac52fbbe8e27eaca3433a95822fa425f0992fda980",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: BIOMARKER CATEGORIZATION",
+          "firstSix": "21 29 Core 2 biomarkers become",
+          "sha256": "cec7b5f7b98381ac48852692ffe2ee05beae0e1fef82befaa3864fc60ec306c3"
+        },
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: BIOMARKER CATEGORIZATION",
+          "firstSix": "Core 2 biomarkers are those in",
+          "sha256": "37230663579a87f2ef7742e05426ad5e18d7359888886aed105cfb8bd586acdf"
+        }
+      ]
+    },
+    "study/59s/row/4d611218c86a7fd0ab12@7e7db95cce5f3be922da5cdf57e38b506452036748afaa7f3b4fa13d9fb6b9a5": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
+      "firstSix": "The cognitive deficits are not sufficient",
+      "sha256": "0b77073ac7b5f2fe8ce283825dee8676f0decd35632a8bffeea0dd02844c2cd1"
+    },
+    "study/59s/row/95b033718fda282dfc64@970e884c844e533683678e4f5f3a1cbac35e33cb9df8a73861f328f21ee5cfec": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Guidance Test performance typically falls 2",
+      "sha256": "a4bab5bd6f4211c02479e1e3bc6a3b1c84b7a2a749ee16cfb5a8b0a6da4f1f0a",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits in isolation",
+          "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+        }
+      ]
+    },
+    "study/59s/row/ed17381e8e1304cd55b9@ed17381e8e1304cd55b9479280c170a5e50511b55fe6bc9198c67b857154cb7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Sleep disturbances are also common and",
+      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 31",
+          "firstSix": "ניתן להקל על הפרעות השינה על",
+          "sha256": "29bef5ddd8db8a6dce1d048455f5f53a8db71a28438dd7be38a3ef5af7fce6b9"
+        }
+      ]
+    },
+    "study/59s/row/0e8ccc2514b4e38d6891@7496efaa17c923f8033347b5f18e2f67f2830c4f01a2091362cce136ff1bbcf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "study/59s/sentence/39a87b79d032f3befe86@39a87b79d032f3befe8623621668995ac7ce600d21c8e44f45f8539bef811c81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Early signs of depression in patients",
+      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
+    },
+    "study/59s/sentence/199706906cf444c0b4f7@199706906cf444c0b4f7e64f32a489e3103f1bf460daa9b7ef62709d56b0f386": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Aim to maintain systolic BP of",
+          "sha256": "c9a84e84f923f065340296fd73a3979316e9fbb6565bbca0eda205464da97cdd"
+        }
+      ]
+    },
+    "study/59s/sentence/757cec72f6456037ed07@757cec72f6456037ed07f1677b598eeac00975d7de951d72b6121106363be585": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מדויקים לצורך הערכת כשירות 13",
+      "sha256": "4ff750c4ff03c210643abcac3c7eae71e301bf4e9f1f9998955febd46d047a19",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "מה מאפיין מבחני סקר לירידה קוגניטיבית",
+          "sha256": "e6e6f321f5858dc6a5f0a655273813a1bd9c89d450dd55d8fd67ef1e6d9413ba"
+        }
+      ]
+    },
+    "study/59s/sentence/10476507aabfadb940b6@10476507aabfadb940b6facdc672ab2d8d3534016ce11b153a41a2645291f27b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "Should be taken with meals",
+      "sha256": "8055e3e8fbfd9d7c239e70e3ea5db5ca0d3aa7df5c22b2b03c9ed84648aa4c05"
+    },
+    "study/59s/sentence/b0a0970cf9ca3b8e3656@b0a0970cf9ca3b8e365694082dd3c3ff0654f5bfb5377aab2428d954f4c56225": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Although 18 to 48 of persons",
+      "sha256": "c644c04df6d04d9838326a73911b40cfcba48dc64e31b8eb2e7cea814a6184ad"
+    },
+    "study/59s/sentence/7f9d7d165741783f0bd6@7f9d7d165741783f0bd6d04c694ed417503bdf1387fef269026b2467bab29108": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בן60 רקע רפואי של יתר לחץ",
+      "sha256": "9cbef74601db13711c9b817de2f4f2fab9b2a1c9509b9d63c10b0082d65c72c3",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "שימוש במכשירי שמיעה ב",
+          "sha256": "e93bf66a2bea8e5934b93dd3e7c029786a508fe9e091afc012d6aa7af58d5cda"
+        },
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "הוספת SPIRINOLACTONE לטיפול התרופתי 25",
+          "sha256": "cd3b8e1cb80e8ed7613b8229defb0e379ebd21926027ddc13ccfb32f95c74fa2"
+        }
+      ]
+    },
+    "study/59s/row/88848c18eaa38fabc793@faa5589440ce8eb94645d399cd8696d334b525ca81c0ef0fc6f163825137543a": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+    },
+    "study/59s/sentence/0ffb4377a77d6a198388@0ffb4377a77d6a198388db3ccf110ea279e16eb1276e92e520bc1bffc7623434": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+    },
+    "study/59s/row/45ae3dc90166677e018c@fdb223b5ada4448b1bc5d18739273bba85cd1129298973406d02c8b4f3759387": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Multiple infarcts or a single extensive",
+          "sha256": "2716c278e1614397a098fec250b14cafac3d2c0a3bcf7a06a8656a9fce138195"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Guidance Extensive and confluent may correspond",
+          "sha256": "4093ccc2f139550a8a1f1899db52f423da75cf63c3ecbd156a637d0ee7576156"
+        }
+      ]
+    },
+    "study/59s/sentence/881e90a49ed9dd5a82ae@881e90a49ed9dd5a82aefb748a182da336a7d22f155f15a76a171dfa516af1fc": {
+      "source": "exam-cited/Dementia - Vascular risk factors and AD progression JAGS 2020.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Patients with more than three VRFs",
+      "sha256": "317eeec0dc7d7a27ecf5e16f5dda38560f235f1f912e46b357db8f775b92edbe",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular risk factors and AD progression JAGS 2020.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "CONCLUSION Multiple VRFs have summative effects",
+          "sha256": "b20ebeb9e1671b25139f40668b1a054346fdc1f73c60c8f7d9afee93ee734b75"
+        },
+        {
+          "source": "exam-cited/Dementia - Vascular risk factors and AD progression JAGS 2020.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "show the results of the GEE",
+          "sha256": "e6b8792b9e39b3c2babe0242d439934055f38b7f8e5f2f6adb022af1dc8e067e"
+        }
+      ]
+    },
+    "study/59s/sentence/3cf2d02d35bcf090156f@3cf2d02d35bcf090156f8882923c7014056743ddcd65274ab46ba998a487c8c8": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: What are the risks associated with Leqembi?",
+      "firstSix": "Leqembi must not be used in",
+      "sha256": "e88d2e428ea43f1edbfc8523c1016ba539a3fbc5619cb2bfd2af4e9493ec2648",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: What are the risks associated with Kisunla?",
+          "firstSix": "Kisunla must not be used in",
+          "sha256": "4f29625c65a0f7bd3719872ddea23f0a515360d61e49149192ce77ab18a05e45"
+        }
+      ]
+    },
+    "study/59s/sentence/574de6a4bdf23843a89f@574de6a4bdf23843a89f00d6f76c0d6da01aef02f0c3e073b34d7b4bd87471b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients with moderate-to-severe AD combined",
+      "sha256": "027461f70cfc2a66baa6a52de08cb0a43c74ae2aa25a188808799d53eba2f1ab"
+    },
+    "study/59s/sentence/a735d0387211ec60cf0e@a735d0387211ec60cf0ecdd349dc22caec94a29d639a32e76d2e48c314a2ad69": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
+      "also": [
+        {
+          "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "ב חולה בשלב סופי16 על אף",
+          "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+        },
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "חולה עם קיהיון המוגדר כנוטה למות",
+          "sha256": "1f3a2b2bb973aa720f6c44ee80b5dbcf881e12bc6a950bd79115448e0567b25c"
+        }
+      ]
+    },
+    "study/59s/sentence/e7be50c4b4abc15f0ae0@e7be50c4b4abc15f0ae01b4fe25e2610553874b1818120348e52211bcee76acf": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Refers to cognitively impaired individuals with",
+      "sha256": "db264c88a425c6c291949bc4819fd56623507d308d093c182a76aecf165fa114",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Specific clinical phenotypes common amnestic syndrome",
+          "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17"
+        },
+        {
+          "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "And a positivity of cerebrospinal fluid",
+          "sha256": "3205034c2581c28f2fa942e563ac23e875ba56e131ebbf5495047cd5a198155d"
+        }
+      ]
+    },
+    "study/59s/sentence/51417722200b402bc56b@51417722200b402bc56b2da1641b583f2dc414dce7dbed13d1ee9b87fb84609b": {
+      "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.7 Neurological Conditions Seizures Cholinomimetics are",
+      "sha256": "7ea90c7cfff369f8aa5512402b7489e2f8a1cb1a02e897ed44c2b851bef67bc2"
+    },
+    "study/59s/sentence/f91ac1b57c7b9a3d8c4b@f91ac1b57c7b9a3d8c4b879e5e14fe3980f265d556b6d04cc3e56a51b2641a2f": {
+      "source": "guidelines/EMA-EPAR-Leqembi-lecanemab-medicine-overview-page-2026.html",
+      "locator": "section: Overview",
+      "firstSix": "Leqembi is a medicine for treating",
+      "sha256": "677f8ef39a7a3782180c4b14e719d75c6dd36439a3a34091043b16f23d476220",
+      "also": [
+        {
+          "source": "guidelines/EMA-EPAR-Kisunla-donanemab-medicine-overview-page-2026.html",
+          "locator": "section: Overview",
+          "firstSix": "Kisunla is a medicine for treating",
+          "sha256": "eb5cbc972d6365526419ebf3a524f8a3daca800d35bc4275f1ab5a92cf66ddd4"
+        },
+        {
+          "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "METHODS We conducted an 18-month multicenter",
+          "sha256": "e36e6d9f31d5fa475b6c8f7e683d148ff763178ccf3d52cd1c0b2f168c0469eb"
+        }
+      ]
+    },
+    "study/59s/row/4d611218c86a7fd0ab12@c7923532e2ebf3b76578282dc2239dbff5c81014402ae1aca6d57ff3c30c67d0": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Dementia (Both A and B Are Necessary)",
+      "firstSix": "The cognitive deficits in isolation from",
+      "sha256": "ffa1864cf31533e9541e834a41691d49872cd51f289bbfb538476eba64405771"
+    },
+    "study/59s/sentence/44fcf14ff2513b6796d2@44fcf14ff2513b6796d258ebf5b816aece154bbf7c00e57830445a31229d59f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "However neuronal/synaptic loss is a constant",
+      "sha256": "e07af33de60b24ea93103f0441327cdf7aa87aceda224e2db13d9c49fc28b657"
+    },
+    "study/59s/sentence/b640119c0d01302c5dd6@b640119c0d01302c5dd685982076dcee76bc58f9d34eb014ab0799e26d2910ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 1998 it was discovered that",
+      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
+    },
+    "study/59s/row/4d611218c86a7fd0ab12@75612b3f5b380d65d5e345795a0344da524e56c8553e686952f2d03824219e97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "Approximately 12 to 15 of persons",
+      "sha256": "19bf06ad97c723070ca8c3f964dbdc9d02f6e61357bd7b294ad7f952d3e684c3"
+    },
+    "study/59s/row/88848c18eaa38fabc793@91e6e64cfe8beb99ac4bb4498953d4ff6ad20d177e776dc5657c5166ae2593c4": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "We estimated that the PAF for",
+          "sha256": "63d1ae4f975d44bf56ce6e8226099ee0e8dc999c3fec6df633ec38c4d26becc1"
+        }
+      ]
+    },
+    "study/59s/sentence/67ab38d3b09f297d203d@67ab38d3b09f297d203dbb65ee5322b5a15a17ed259b8ed4443e7482b6368659": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Until the completion of such trials",
+      "sha256": "8eeef24420d21c2595c6182bf053e1a32b56b1bc2608cb2d2e6a62f31f4f0719"
+    },
+    "study/59s/sentence/2974e05399c6bbe5a2d5@2974e05399c6bbe5a2d5274ff821bbedd06933b654c303f89d07c522574b5aaf": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "The adjusted mean change from baseline",
+      "sha256": "0afabc0dd619c3bc3d50a76b38005c573ddfe3dd5264183780db059ed20bc193"
+    },
+    "study/59s/row/45ae3dc90166677e018c@49addcb126550e97871fb025e92a32bbf915a38c16939f802bfdce5908bc028e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "study/59s/sentence/73a2876507ce27f83df5@73a2876507ce27f83df5538b9a7c4f016faae689ecc16b5416611c71910d0c0d": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Moreover more than 50 of those",
+      "sha256": "6cdd6e2d497d585695541806f86cb38706df48f1e65bc2ff774ff7f828cf75f4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3489",
+          "firstSix": "Multifactorial or mixed dementias appear to",
+          "sha256": "04b95c17e8ac5eb2337eab1b3df9630d6a66e538207fbbc91a45401a86397ea7"
+        }
+      ]
+    },
+    "study/59s/row/88848c18eaa38fabc793@e0f77ed021af89a985b262a400485cdda0dad36c0239664ce7233f197a76dff3": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Together the 12 modifiable risk factors",
+      "sha256": "bd581dee76766d6524140b3920c85f0e26380b536e8aa75dead4a32f7fcc42d7",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "ישנם מספר גורמי סיכון הניתנים לשינוי",
+          "sha256": "52d7f0fe50acbcf0a493ece76df3108ec7f074e6e175cb78904cc56e6b3a3fb2"
+        }
+      ]
+    },
+    "study/59s/sentence/23b0d8387896731f3cdf@23b0d8387896731f3cdf254444b570282e52ffc7ece8293a84545133b08b1a87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Delaying the progression of cognitive decline",
+      "sha256": "73eace60a43aae071e28b754d3e7d04496d97398665d2411d3dd746bf903c2a7"
+    },
+    "study/59s/sentence/936c94a1d7b5e4b3b562@936c94a1d7b5e4b3b5628e5792829cb9ed95a86edfe17fae77b3b12d98d3ab2a": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of any of the",
+      "sha256": "fdb2ba791a1b583e3b286483ec659f52a4d9e05553895429a4a0ef7b7e88b17e",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "The presence of an autosomal mutation",
+          "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761"
+        }
+      ]
+    },
+    "study/59s/row/5901cc65be4b0f3f4dcb@5901cc65be4b0f3f4dcb7cd3672644272bd85d5855de260d42e825cbe3ac4932": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "study/59s/sentence/071967450a8196c6aaa8@071967450a8196c6aaa8a0cb026477b2242d8ffc19800a54f5de2fa0e56a0e39": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Table 17.1 summarizes strategies for the",
+      "sha256": "16c50f11186ee35444cc5efea44a5ea38de08c3b43f880c60e516e3979aa0baf",
+      "also": [
+        {
+          "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Hence alcohol should not be recommended",
+          "sha256": "2aab0738f0e9fc92226b04b678dc93e6a6baa38e9df89e1cda212e2348b0c396"
+        }
+      ]
+    },
+    "study/59s/sentence/66c3d096fe6223622146@66c3d096fe6223622146674826c37793c92a96b81a6ff322866b9335050d7286": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In addition studies support that use",
+      "sha256": "4ff6045b19c8753a8617826d94453d642458f6979e16c4189e9a76d98f60148b"
+    },
+    "study/59s/sentence/30a4aabeff298314ae37@30a4aabeff298314ae376ce99188ab2e3d7b1e98acc14dfa6c6517bce2a6f832": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Inform patients that although ARIA can",
+      "sha256": "e24c7b351b735ddbe1cff695e2c0d78151a206f8ca11f5d1d8ae4fb097d33a1f",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "The incidences of both overall and",
+          "sha256": "1006dddad037b78115e854f78209dc0e1a7ab082195da19fc6d059985ebd37a5"
+        }
+      ]
+    },
+    "study/59s/sentence/a683a66a258f64c2e989@a683a66a258f64c2e989678c8112cca356a56d945237608df45a9d492321103d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "MCI patients who have impairment in",
+      "sha256": "6835e58859520e1ddc62816cc9056b730751c7b36612f749ceecd9e0ad473126",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "Older individuals with nonamnestic MCI may",
+          "sha256": "359cdb88a39becdbbef22a32e8d569c2fd0bbacf1459c6080b27e7fdfc2e3f27"
+        }
+      ]
+    },
+    "study/59s/row/0e8ccc2514b4e38d6891@979c30fbde3662cb324fcc87515fac51aa32e9d57eb7d898ad1f795bf0dd1994": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "study/59s/sentence/be9cd5342074a73f9e08@be9cd5342074a73f9e08fa6a39ef9282ffa7b9c438198302c2c40792830a644d": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "שימוש במכשירי שמיעה ב",
+      "sha256": "e93bf66a2bea8e5934b93dd3e7c029786a508fe9e091afc012d6aa7af58d5cda",
+      "also": [
+        {
+          "source": "required-reading/articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "A meta-analysis of mostly observational studies",
+          "sha256": "0b6c46407c7388aeabdec201e1744f90f6e6770b15e942e075ea8460999135ab"
+        }
+      ]
+    },
+    "study/59s/sentence/d99ef85f1e29d6b08c2d@d99ef85f1e29d6b08c2d12ba7dfe69c3610980d54aa08c6fcc84e01e9020ebf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "In the later stages of the",
+      "sha256": "8bf217b36b459c2a2c3a832049b80a849fc1f3e22d57115c3d9f65ab9bdfb8fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 901",
+          "firstSix": "Persons in the late stages of",
+          "sha256": "e3c088fa526850e30a373bb370341e146ff016828b0e548db10291ed316f724c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 901",
+          "firstSix": "The majority of patients become increasingly",
+          "sha256": "26ac5fad9a35118d4784ade8c90d91a200a2bb0192ded819c82831a8c3318bb1"
+        }
+      ]
+    },
+    "study/59s/sentence/5f14b4b3014719c05b3c@5f14b4b3014719c05b3c55c37b53074a0e809a73ab031bdb60894afd704adaa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Changes in personality behavior or comportment",
+      "sha256": "bb64f8921dc160c64053e308aa9447911fa786968b56c9067187fedbfda6f0ec",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Insidious onset over months to years",
+          "sha256": "ddb82f507cfd3134d036b600eb81a5601ffbc92b2ba6189555f8f3bc6daa9aa4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Clear-cut history of worsening cognition by",
+          "sha256": "1fc474e1873b3f7f9655bc0361701a48ec1cb0067cb901bb81111ec94388478e"
+        }
+      ]
+    },
+    "study/59s/sentence/71104186458fe774bcaa@71104186458fe774bcaa21c051ec417276a04b1ee9a828944afe78931a5ad99b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Substantial concomitant cerebrovascular disease defined by",
+      "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Core features of dementia with Lewy",
+          "sha256": "a8f13fc083a928a7dad747feb2a6deb461952fb3355c7f064a12f85bde5ae700"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 895",
+          "firstSix": "Active neurologic disease or a medical",
+          "sha256": "8e2cb695cd418ba32a1adccd70e7c8d713e2bdf0f12a575ee06edbe151104e46"
+        }
+      ]
+    },
+    "study/59s/row/47911d435d1dc5140a25@6d3bb3123f4b4b953e923636041d3c44aca782b7b239b5521fb40a3b28214910": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 1.5 mg twice daily",
+      "sha256": "c0f18d32ed3c6d378e6815b54d52f0b24c4e90031806c2bd5ca1cb5bcc7fa7c7",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Note that medication doses can be",
+          "sha256": "05b8650ff3b7112197a60db4f434d8ba7a71d892ce9a7b7b102058e22bdd93f3"
+        },
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "52 A trial of acetylcholinesterase inhibitors",
+          "sha256": "911d71baf76c4e6f35c9b6282fe2c655f03e6ad46fb5d52e2db3326ac86049ec"
+        }
+      ]
+    },
+    "study/59s/row/568a46480097a17345c4@568a46480097a17345c4c551876232ca85ddddaad122de7054fb844605772687": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 306",
+          "firstSix": "In addition the use of anticholinergic",
+          "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 3",
+          "firstSix": "H2-receptor antagonists Low All others Moderate",
+          "sha256": "919022130ea3f848baf8130835230aacff6e4697b5bed29a4473a06baf9fa3ae"
+        }
+      ]
+    },
+    "study/59s/row/95b033718fda282dfc64@101e678117b91463cdc992132902b5ab2ff58780f49f1388f739ba024489fc8d": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Guidance The test performance is typically",
+      "sha256": "f9ecdc6a0b5f853c85d527a023bf0b8a70e9d6206919701e5e11790ee11c22f1",
+      "also": [
+        {
+          "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "B The cognitive deficits are not",
+          "sha256": "dd5fd2d4f83b2854a913668347605f97e40cd3a1b42125866b0a60e89153e4fe"
+        }
+      ]
+    },
+    "study/59s/sentence/e268ea66ca13d9d02ed5@e268ea66ca13d9d02ed59dfd95fe7983151bc998780a07d8e25d72ef985fc659": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "מבחינת הנוחות ואיכות החיים של המטופל",
+          "sha256": "ea8a25b16b8a287b2234ea2dbfb44dcc79c4355d112cb5006c504e11ae20ee02"
+        }
+      ]
+    },
+    "study/59s/sentence/edca610a090a5b09f125@edca610a090a5b09f125c7def2f703d709b38b7f6363f84e09206cb0404b4b69": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534",
+      "also": [
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "יש לתעד ברשומה הרפואית את מתן",
+          "sha256": "4431fb4142af1a2b38e4206a724fba839ea2ee3ffbdac67fb28c25c712aa8640"
+        }
+      ]
+    },
+    "study/59s/sentence/209dfe9643c98c2eb467@209dfe9643c98c2eb467ca7c66659da92922ecd75b9d2d9427b8776e5e046de9": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "A meta-analysis of mostly observational studies",
+      "sha256": "0b6c46407c7388aeabdec201e1744f90f6e6770b15e942e075ea8460999135ab",
+      "also": [
+        {
+          "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Make hearing aids accessible for people",
+          "sha256": "0679e69a5fd12eebfd15fde91c073247514e421caa8c5be1f5a8d4219e28ca1a"
+        }
+      ]
     }
   },
   "corrections": {
@@ -457869,8 +460245,8 @@
       "change": "c298c67e1e99f21784f96f245ad4cc4fdd7cfda52a3b2472ac60aac96b316efe"
     },
     "study/59s": {
-      "issue": "revision-2612/r2/59s",
-      "change": "884e5da7e51f32bcb62590c31f3c8e47fd7fb8db612c34eddc2ebb4a03c65dd7"
+      "issue": "summary2-2612/s59/59s",
+      "change": "64ce75b8ad722a92b01a35172da9d5dd0976b03a3a5f270c425968a3f429b484"
     },
     "study/62s": {
       "issue": "summary2-2612/s62/62s",
