@@ -112846,222 +112846,6 @@
       "firstSix": "I A For frail older patients",
       "sha256": "e0153e029928fad0c58ce4c2dc9b19d7fa031184f1489577cd48e7d97ba52b73"
     },
-    "study/75s/row/418d4a2284e3c2417d25@2b7b7aef51917ffd5fe40afd006fafeff7e4a43cc991ee86afd1e306b14ee20b": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 62",
-      "firstSix": "Recommendation Table 16 Recommendations for the",
-      "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
-    },
-    "study/75s/row/418d4a2284e3c2417d25@b5f11c228a1b2474d9858e870dd81892d686613e591ba50b3693b4336b3bfcd0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/row/418d4a2284e3c2417d25@d2205ef20d2f50f96f0d60f07a16f09da43b53d52de36258d57d95e767ea2092": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 71",
-      "firstSix": "For patients with a bioprosthetic SAVR",
-      "sha256": "cfed54698af3298ad049379a2a7ff5731f18c5b9fa4519506010cb136ee43f3c"
-    },
-    "study/75s/row/46c03c0729b6a7361f3c@1cb1393821531d3d68005040d161a83cd41ac38e73c9258bc6efcf705d871e66": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 71",
-      "firstSix": "For patients with a mechanical mitral",
-      "sha256": "e5ec293dcdddbeb4fb9f1e9b08fc46ceee61bac12ebcbeb5ff11dccee3a80252"
-    },
-    "study/75s/row/46c03c0729b6a7361f3c@8a2200f3e5404ce8bc22e80b2204b1332a8cb231e210732517d41f57db2c1869": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/row/46c03c0729b6a7361f3c@fc11da29319340887096bf137d89a73858820a1b307c9393f87aeaa3b4ea63fc": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "Table 10 International normalized ratio targets",
-      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
-    },
-    "study/75s/row/bb1a6b6573ca37d74523@6251f8b1d9ad8823add009c1e1153b727a8bf605549fbf691bed096456f33767": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/row/bb1a6b6573ca37d74523@bd456c334d4acd2be2c530675fc771c41005fd7876876da2fb6d34e71ce638ac": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 71",
-      "firstSix": "For patients with a mechanical AVR",
-      "sha256": "461ff3d3dde63935c59cb5750655a9e9e27136098ff9971c1e64808854fb50ae"
-    },
-    "study/75s/row/cf452c5f5db33e40ac77@7cd484e08576c402e310a2b9bc23cc47c6b54ef6461934d3da720df0121927d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/row/cf452c5f5db33e40ac77@fbc187bce0898ec7d152878be6a38ce5ec00966119e52aa0109cf8aaf0eabfba": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 71",
-      "firstSix": "For patients with a mechanical bileaflet",
-      "sha256": "d7d1d525f4ca5e95b24c17c80f8475675d0add491fb68b5350c9caf0e28b5f14"
-    },
-    "study/75s/row/e68b298957198beacbe4@02a1fde56c2d5ad18ab82af52772d00d60e876b6ac8da4449ae4cb95983a0b43": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 71",
-      "firstSix": "For patients with a mechanical On-X",
-      "sha256": "41d89724a213432c88b441ecedc9171a11905805fbfbd3c7df1216799503c66e"
-    },
-    "study/75s/row/e68b298957198beacbe4@1a6d4d1ab558dcaea04b913d228ff9a89618f0890b765c3b2a596ba59151af45": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 73",
-      "firstSix": "For a mechanical On-X AVR and",
-      "sha256": "177c7d8629bc6459c1df2839e49160274a66c7233f4c1de8e4a5cbc486d34f26"
-    },
-    "study/75s/row/e68b298957198beacbe4@5e774865a86214ca0ba6771b18815f0f2956655c5a5a0d8167d76319ee1b854f": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "bIn patients at very high thrombotic",
-      "sha256": "2e1f2acf0ad8f444d4bd15af44677db78ebfe50c9eaa7a55d00bc6c343db3e11"
-    },
-    "study/75s/sentence/0e82a4b4e27ae719c2b7@0e82a4b4e27ae719c2b7bfe0acc8387126c368dce2b030b8b91aad3e3ed83e84": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 60",
-      "firstSix": "Recommendation Table 15 Recommendations for the",
-      "sha256": "b3a4bbac43ed536f9dd18d9514bbb55ad110fd15a2c2d12e8df8abfe56f7a5ee"
-    },
-    "study/75s/sentence/164602dad5388c7fd015@164602dad5388c7fd0159a560884b70f14ecc6087c6d49583c64ddbd9eceeb5e": {
-      "source": "guidelines/PubMed-38321820-Thyregod-2024-NOTION-10-year-outcomes-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "After 10 years the risk of",
-      "sha256": "f7299989e8a05d042bb74cfa8f6f98a6c809e7673c65ddd95559da59ecdd082c"
-    },
-    "study/75s/sentence/166b8aec33c0fbc268f0@166b8aec33c0fbc268f0079048c75e1b1c41247a62b73f2f005ac82df8625ba8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/sentence/1737d58bc0946ea97784@1737d58bc0946ea97784f15db85f77398f9707349379487f66a0c4d023c80394": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "Patients with an INR between 5",
-      "sha256": "8ae71fdab770b5a234a6a70f268b35e0f09b55f1a023d47951c4b1d5029f62ed"
-    },
-    "study/75s/sentence/207419dd2bbd471e4d8e@207419dd2bbd471e4d8ebd644c255fe2aa2147c9ad93a3f7cade30c3abf5710c": {
-      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "50-1605A 1126 National Center 7272 Greenville",
-      "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
-    },
-    "study/75s/sentence/25d96cfb2e1735223ef3@25d96cfb2e1735223ef31159ad45af224c81ac9c71a928080e2991417d33b1b5": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "aInherited or acquired hypercoagulable state LV",
-      "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
-    },
-    "study/75s/sentence/33a99d3735ff49fe3f8f@33a99d3735ff49fe3f8f5873fc9d9637560caf46823c5f64c95ee7d9a4bb07ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "Cephalexin 600 mg PO 1 h",
-      "sha256": "35db671e5408d22b935aa9c0e08aafd2bb93c46f8faa42d185a562dc83bba505"
-    },
-    "study/75s/sentence/3dd050aaf74b2023afdb@3dd050aaf74b2023afdb903366a0a4277b017604808aa7236cedfeb4ab51116b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1155",
-      "firstSix": "Asymptomatic patients with severe aortic regurgitation",
-      "sha256": "d590ef54a23b23eca6f63433de2506d3a7fa4c164bb1393f0a6aa7c423a5ae73"
-    },
-    "study/75s/sentence/49ae2061d4c39f571ad8@49ae2061d4c39f571ad81f14d5aafd8db7a540f1a479a11da5812ddab03256b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
-    },
-    "study/75s/sentence/566dcc195e744660ff28@566dcc195e744660ff2851afc0bb7a796ff06a078a3381aac8f8f3a7d1bc989e": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 59",
-      "firstSix": "Randomized controlled trials and a meta-analysis",
-      "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33"
-    },
-    "study/75s/sentence/66d4629b89bd10dde740@66d4629b89bd10dde7402fcf47898ae63acf39c0c9c6aa3610380947110528bf": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "IIb B Indications for intervention in",
-      "sha256": "655dac1182c531462770dd251c282b7283c9c44e72ff99bb235c0cca6e96ff95"
-    },
-    "study/75s/sentence/6b705de476519b8627e4@e30a1d9cc1b864cbf585afb3a59027d94ff77f28215b90c5b92068243b44acab": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "Stages of MS Stage Definition Valve",
-      "sha256": "63795c9480c9178e99d83ce341880c2dbab04bcb303c4875c6f206f23381a657"
-    },
-    "study/75s/sentence/6e824eabb2dbfa7c0e19@6e824eabb2dbfa7c0e19a39d5ba8921bcfd847cb7ead9c785a76e1c2bf2a9abb": {
-      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "After surgical repair in the absence",
-      "sha256": "f41626fa4c2d1b54c9841128d57b8481e5e1fe9e25cee6230ef12fe7e4a9f474"
-    },
-    "study/75s/sentence/72529076b607fd5368d5@72529076b607fd5368d5331fb98e7d9dc53a7f3b61c821715d1fdf78ebc63e5b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1155",
-      "firstSix": "TAVR is currently not recommended in",
-      "sha256": "d2202d72964f82106a5d614c01bebfe6bd6fe745e15e7adda10e44c850c050fd"
-    },
-    "study/75s/sentence/7b0612cde129b237efa1@7b0612cde129b237efa1cb27fb3b4958c81bb596bc76a1a055be215cdd03afc0": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Frequency of Echocardiograms in Asymptomatic Patients",
-      "sha256": "00a0b3819b96d51cc48ca0cb09d9d3fdf37a25bb14f57adc94a16c93da337d2b"
-    },
-    "study/75s/sentence/9cf807edd2ecb11eae3c@03ef4784f115a23ee28e14e8f96608d6f2a83e0772274df720b38c7407a5ff02": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "However the detection of concomitant cardiac",
-      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
-    },
-    "study/75s/sentence/be2a270611802d528a2b@be2a270611802d528a2bb212a50f9e003d9dd43796d8be898a74447b649dc26a": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "IIa B Indications for intervention in",
-      "sha256": "279dc819f0b96f05f2c20c30b2f9042ca97c89378781c05d175402154e4c810e"
-    },
-    "study/75s/sentence/c33f663c911ad13acf56@c33f663c911ad13acf5601a8ac95098f3bde45bec54f566e005281b11940b115": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1162",
-      "firstSix": "Patients with mechanical aortic valves without",
-      "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
-    },
-    "study/75s/sentence/dbfe073f4de1d8d20cef@dbfe073f4de1d8d20ceff6ca50ec16992bb3ed853bc4c18f90920a92ded494a8": {
-      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "I C Antibiotic prophylaxis is recommended",
-      "sha256": "a5553033c688ac105ee543f622b98bd7686969d2717c256f43dbe05814767a38"
-    },
-    "study/75s/sentence/df54a4b791f78f77cbf3@df54a4b791f78f77cbf31edb4bca5bb6d5a22284ae46eba3e9723cfcde518313": {
-      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "In asymptomatic patients with chronic severe",
-      "sha256": "6b43d213619fb1d359830c6b48b7f99ec72aa6bc004a4466dc8f4216bbbc8d1a"
-    },
-    "study/75s/sentence/f234526db1b6c0f1432e@5d5489ef2e62d46122ae0907948683e157386310174f28fccc8089575fdd2c0d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1156",
-      "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
-      "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
-    },
-    "study/75s/sentence/fea515483c3b04311038@fea515483c3b04311038462d1a9b97c415b2c138c971555eac5d1d18b84e7558": {
-      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "In addition prophylaxis should be reserved",
-      "sha256": "d45407b8fef62c1fd88c42b3dc98e8c89848377a7ab763287886ef935d137abe"
-    },
-    "study/75s/sentence/ffffad9f20dc29d22900@ffffad9f20dc29d229001518e447e5565ae1a1b975486172709f658df36f444c": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "IIa B TEER is recommended to",
-      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc"
-    },
     "study/76s/sentence/17c85550a1c394965d27@7fce4990286132baa64edb6758ba1d0fbaa9c73c1e53fa2972c183fb22db29f1": {
       "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
       "locator": "PDF p. 65",
@@ -141031,210 +140815,6 @@
       "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
       "sha256": "eb8f730a39d5e62c706d947acbf3c134b7ed05c1efc9e844dc4efcd789c2cf3d"
     },
-    "study/75s/sentence/643a70c27caccc82ff99@643a70c27caccc82ff99b417d1f61850d6bebb971c5728e864af315e2a3f6d7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Although standard guidelines for the management",
-      "sha256": "8ebc0a18021ea71e79c44b948fa2a0f69da899833bb5e3da5fd5a10f05f0c85a"
-    },
-    "study/75s/sentence/b2177c8a20930f28c8c5@b2177c8a20930f28c8c5965585021face39f0a1f590d1bfaf7ad4a09c2c5efdb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Percutaneous aortic valvuloplasty Balloon aortic valvuloplasty",
-      "sha256": "423d81300791cbc7dc1e0f179621e9732feedeff0adb20dbc75da36755d523af"
-    },
-    "study/75s/sentence/6852d4a9432527cd5bd1@62519b2776ec2e16c928f9d8f3ae562235eb666a26b34fd194e342e8d5c67a50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Unfortunately the maximum enlargement rarely exceeds",
-      "sha256": "9e590d594c02048e3268ca6586e43229179424d8eb145a47219b711186ca0127"
-    },
-    "study/75s/sentence/f1f0d028f1d275b5585f@f1f0d028f1d275b5585f48c6c46ef8d04d442ac17f45cfd1ac1286eb2c9bd981": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Unfortunately the maximum enlargement rarely exceeds",
-      "sha256": "9e590d594c02048e3268ca6586e43229179424d8eb145a47219b711186ca0127"
-    },
-    "study/75s/row/d46c653088880d9017e5@b4012b672c671cd8349a718f36a8eaad77f433403798b07db8f3313cebe313ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1153",
-      "firstSix": "Randomized controlled trials demonstrated that TAVR",
-      "sha256": "466e40cce938fa00fd9521ef4f5fbfb0dbb0db568341276c6cf0a947df06142e"
-    },
-    "study/75s/row/d46c653088880d9017e5@c1bb107a579eabc8dc3eab713ea39a7fc91aecd60ba5b24bb412b5a0ddec3698": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1153",
-      "firstSix": "TAVR is associated with lower rates",
-      "sha256": "a5b33b127c7d48b0d333a703d844a29be10dc41e3ffe8b3a532c770decf5fda2"
-    },
-    "study/75s/row/d46c653088880d9017e5@baf311553b5c0b9d6d8733caac02825fcfe726556aca789e228bda612e469449": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1153",
-      "firstSix": "However the rates of paravalvular leak",
-      "sha256": "0b2e19886470277f37aba1880127683b478ec4f203a1751f80c9f0d71b9a6d34"
-    },
-    "study/75s/row/d46c653088880d9017e5@6f93e7a579fe6d578adc03ed358760ea8012b1410c3c3a248ac63fb309527da0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1153",
-      "firstSix": "In symptomatic patients with prohibitive SAVR",
-      "sha256": "4db612313246053f33f7c6c67c1584d0d1e016f87bc1aff07527f2aae00b864d"
-    },
-    "study/75s/sentence/d2d506c3895e9a2e6792@d2d506c3895e9a2e67924d59551e2baee0839be852641fcac671197a71410b6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Untreated patients with aortic stenosis and",
-      "sha256": "3d0f357bec2608b6d7c5c6ca54a9f5eed6b2760ab65b6b0e488ec95423e54fd8"
-    },
-    "study/75s/sentence/a9c44802cda8ea66ade2@a9c44802cda8ea66ade2b5c7899bae8feb9d452be190725c0fc1807f80c772da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Operative mortality in older patients ranges",
-      "sha256": "351b031c3bda1560bbd83059da27f62854efd77311b71e96cd17672ca382cbf8"
-    },
-    "study/75s/diagram/8963e3a8edadbdae2552@8963e3a8edadbdae25527224c029ff3b9c8b0541e4387a6f56327029f6905a51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Evaluation The American Heart Association recommends",
-      "sha256": "0db778f4975aae2b41e26eec87051a61fc0469ceb70f06dc9083eab67dff0dfd"
-    },
-    "study/75s/diagram/9b8f5844b93b0947dc26@2d3b01bd85297453343b269d77db4a44b1a7706c287420fe12a79299ed53665d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "Aortic valve sclerosis valve thickening without",
-      "sha256": "b5b168ac34cbb4b7a55943187b6593c1d75c30854b0e431786417b75934aed67"
-    },
-    "study/75s/diagram/9b8f5844b93b0947dc26@d896526e9f1a54d03906eb7f0344a5976e47bd0032fc3090f438de57b493f247": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "The rate of progression to frank",
-      "sha256": "0374e19344192a968bab018eec48564cee38d45d89783eb386045c8d55886686"
-    },
-    "study/75s/diagram/85e7ad6dd7497bc1658c@5aa69b788e2e99dfa9fb880ab1d569378e885432620bad5053328f7cafb2c782": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1150",
-      "firstSix": "On average aortic valve stenosis progresses",
-      "sha256": "adffa226cd6cb2f5947f18616cb30c15017854c8d75a386c89086f4c98e41b6b"
-    },
-    "study/75s/diagram/705e9c927a231f1fe466@4a7cbd5326f86c0b5f30ff06223f23099b6b1aeb1d5ec6791361dbc7031a9e24": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Management Asymptomatic patients Survival of asymptomatic",
-      "sha256": "209bcca01df4eeadb0e71f2f386c3598a80cdb463e9c745d2b7712e4b56c93d8"
-    },
-    "study/75s/diagram/705e9c927a231f1fe466@56b025b2c641e329296ba1434f928eb9ee1021d14c40189c44b23bfdc6da4108": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "On average the probability of a",
-      "sha256": "b9bcb28a78362486f77472513d98b9a25e1beed45bcedeb1e9adf9a6096e02bc"
-    },
-    "study/75s/diagram/1054cdf8961297daaddc@9dc7ecc739c8413832d2de4a23f30cf813806c2628f4076269db000f169d5b56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Untreated patients with aortic stenosis and",
-      "sha256": "3d0f357bec2608b6d7c5c6ca54a9f5eed6b2760ab65b6b0e488ec95423e54fd8"
-    },
-    "study/75s/diagram/1054cdf8961297daaddc@136161cab968ef311b0237993a7fe7fba4815b0e6330b99eaed60b9990c854d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Syncope due to aortic stenosis may",
-      "sha256": "49146e0c13d22f495be80c0aae41944fba28e38e7813da5b62c0996a44bef59a"
-    },
-    "study/75s/diagram/471f34708453ecbc52af@471f34708453ecbc52af7c053ae56dd86172c6ef17f064126165122308feba18": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Aortic valve stenosis presenting with congestive",
-      "sha256": "8527e9c4dd6405e708532ee8b2034c54f647d296801a8fca2823e6cbe64354c8"
-    },
-    "study/75s/diagram/91d2da0038ff223b9d6d@dec9b492d34a54c6480e9dd17da4fd06e644a839a67a80fbdf3b9b1b29d0564a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Unfortunately the maximum enlargement rarely exceeds",
-      "sha256": "9e590d594c02048e3268ca6586e43229179424d8eb145a47219b711186ca0127"
-    },
-    "study/75s/sentence/9201c3ef8858eae2e9cb@9201c3ef8858eae2e9cbcc45260089b6cc446e723bafd3ffbac3671af3f4e115": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1154",
-      "firstSix": "However the geriatric patient still tends",
-      "sha256": "de65b00ba7dc03b976b8bb2312eb384520008fd18d5cdc0f370dd9b612599cec"
-    },
-    "study/75s/sentence/7906486408b710543b5a@7906486408b710543b5a217820d95a329e66ab99138b56e9b7420f87a613576f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1155",
-      "firstSix": "primarily indicated for patients who are",
-      "sha256": "60915ec86e32163d7cdb0d40d4340054571a735a6a89e04f32aa0891d2b8f251"
-    },
-    "study/75s/sentence/b1bf923d4015eec4c1fb@b1bf923d4015eec4c1fbac5f021f8b22d02b61554eb04f3ddb513d46f9f3d167": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1156",
-      "firstSix": "This is usually associated with mitral",
-      "sha256": "5440bc69e7a403b8ccde1108517e77a87bfd7de1a396cba616ff9de4212e63ce"
-    },
-    "study/75s/sentence/feba77f386c71653aa20@feba77f386c71653aa20ef9b630f3e2e78365f95b02f3c29a50e636ab9b48e85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1156",
-      "firstSix": "Although not all patients develop progressive",
-      "sha256": "c033ad6dece946b52909deb445d1d828782d76f52d1b91b3a579e2c50ab71033"
-    },
-    "study/75s/sentence/d75ad77dabc37e65407b@d75ad77dabc37e65407b351c2f8426009e096b034a7d652a52bdb8b170e4978e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "Valve replacement is complex and often",
-      "sha256": "4931b94e9172b277a730a3028aa5bfdddd02e295ec83722529c44269f833b189"
-    },
-    "study/75s/sentence/afc05b076404fde19d62@afc05b076404fde19d62b799a094c2dd8ea203ce26270e0204662367cf58007a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "Therefore intervention is often delayed until",
-      "sha256": "10dcfb5ebd643ebca6107aaab091802f8e2dcf5b6e82b4650de98c3653d74ecf"
-    },
-    "study/75s/sentence/77ffcad4c71d6c7c381c@77ffcad4c71d6c7c381c569de2451c68b3e66350660d58dd98ca0ba4ac340c7c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "Atrioventricular groove disruption is a rare",
-      "sha256": "1150ee827ad47b3dd522d76193c58f75637a1f12bb06c580ceecaa27ca3437ec"
-    },
-    "study/75s/sentence/a1abc8767cf54a94c231@a1abc8767cf54a94c231ef69daf686e66668993f7dbb1b24344dbf9891fa8c04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "It is almost exclusively seen with",
-      "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625"
-    },
-    "study/75s/sentence/fc72cf14dfd73789e7d0@fc72cf14dfd73789e7d04bff300fb0349e2ee4934f99e6d9ae1c3e4ad861ac42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "Even patients with borderline normal ejection",
-      "sha256": "b973c26b5ba8d7981c9730073099e9cf55bf1b52d5340e86a35f620652b913b3"
-    },
-    "study/75s/sentence/5403f7b132b322e8dad2@5403f7b132b322e8dad203bd5a8aefa6d1c9159b09d12c2669268b487bdeafd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "The 10-year survival for patients with",
-      "sha256": "237ed417e2e16a7e99ed6435b61ba60bdf53ddb26df68f308c0d1f06bbd46aaa"
-    },
-    "study/75s/sentence/ec2527364856368a3c6c@ec2527364856368a3c6c3600788f9a6a42603b62e7b1de93957d10b9cb2e5bb2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1158",
-      "firstSix": "Even patients with borderline normal ejection",
-      "sha256": "b973c26b5ba8d7981c9730073099e9cf55bf1b52d5340e86a35f620652b913b3"
-    },
-    "study/75s/sentence/28e898ea5e508fff7493@28e898ea5e508fff7493ed67559fce40945f53d74dc34db1cfccbcfb8891de52": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "eb8f730a39d5e62c706d947acbf3c134b7ed05c1efc9e844dc4efcd789c2cf3d"
-    },
-    "study/75s/sentence/f9f7efa8b2740c019817@f9f7efa8b2740c019817fe3b595af6794e03959f1a31dab3e336c988911325fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "eb8f730a39d5e62c706d947acbf3c134b7ed05c1efc9e844dc4efcd789c2cf3d"
-    },
-    "study/75s/sentence/3d4f70819e9fad0a578d@3d4f70819e9fad0a578d1144e9924d567a946957747dcf7e3d7be6012038e751": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "sha256": "eb8f730a39d5e62c706d947acbf3c134b7ed05c1efc9e844dc4efcd789c2cf3d"
-    },
     "study/44s/sentence/2b94a93ce0fe57e690da@2b94a93ce0fe57e690da97bb8663c4c3ef66080a62fd7067a60677489882f82c": {
       "source": "Hazzard 8e",
       "locator": "p. 646",
@@ -142368,36 +141948,6 @@
       "locator": "p. 1371",
       "firstSix": "Biofeedback and pelvic strengthening exercises are",
       "sha256": "eb8194134bc6179545ee1210f93a9f140c75ba348f36c5f4a27e60f4ac8263f4"
-    },
-    "study/75s/diagram/1123eeb427fbb429938e@7029d9eb069baedb3e1981730fa1533957b65047ababc7b038e774371ebf488a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
-    },
-    "study/75s/diagram/1123eeb427fbb429938e@4e7ee86d9c53d0e6e8809c758f4d57d689c3a8d696080284a6ffdb328f09a3d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "019fe6079eb11857a2c97ca0400ff8b62677e5d3544d3bea478fa987caebe880"
-    },
-    "study/75s/diagram/1123eeb427fbb429938e@12ecde205ac0f454618e892806d4428b889eca5d59217f64827b4db32676a02f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "If a careful history fails to",
-      "sha256": "7933c7966af8ef47fb24dd859ec7a0aad6467e8b24d4474c2bf0386767b265af"
-    },
-    "study/75s/diagram/1123eeb427fbb429938e@8600950d9a0c2d9e19175e6abb7406412848a45ebbc8c1e0ce97a21298901ddd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "However exercise testing in symptomatic patients",
-      "sha256": "1a5c83180a94fcf1fbdd0fce1cf848da382e81970008cc2f5b8d2e5c81390ecf"
-    },
-    "study/75s/diagram/1123eeb427fbb429938e@9bc7d113bfafd78bf97a7227158bcf14a6612f24a979db99c679692df2fb1690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Monitoring by echocardiography should include annual",
-      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
     },
     "study/106s/diagram/8ce5204df2c368ffdd6a@8ce5204df2c368ffdd6a7e0dd6b07ff9e1ba60578e50cb60cc1101dfda896716": {
       "source": "Hazzard 8e",
@@ -148753,30 +148303,6 @@
       "locator": "p. 1074",
       "firstSix": "In a study of nasal cannula",
       "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
-    },
-    "study/75s/diagram/59e0637377700553f184@e03c95a8cc98f2419b484d2c57f0ecc0e57f1c2f18ac498035836e50e0188d02": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Cardiac catheterization is routinely performed in",
-      "sha256": "50a6403dfa980683c84976df94923d5f8a2726996cd952d06a7dc3e47940abbf"
-    },
-    "study/75s/diagram/59e0637377700553f184@11137b126fa389cccb64d62d7b589864f70a6e12145ef8705e5fb7e0ee2eb3ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Computed tomography CT angiography is routinely",
-      "sha256": "b8a4de6ae2a6c1bf0ae08edbe12c3efc062a69df7bd613e95e4352a8445ee53d"
-    },
-    "study/75s/diagram/59e0637377700553f184@b03429a329ed4558797d5496b9a71107867dd21909868919c4b62045495f84df": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Aortic valve replacement surgical aortic valve",
-      "sha256": "ef89e6efdc653979b0d75e3f52d3ce43d464d7438d9bc8e9fc7aa3071b6b53d0"
-    },
-    "study/75s/diagram/59e0637377700553f184@5db03f693062bb0b12701b515a7179dc30156745c7f3d5c79af19f26f24818bd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Percutaneous aortic valvuloplasty Balloon aortic valvuloplasty",
-      "sha256": "423d81300791cbc7dc1e0f179621e9732feedeff0adb20dbc75da36755d523af"
     },
     "study/81s/sentence/44bfc4fbcec832405ef6@44bfc4fbcec832405ef65be13b604e51e2e2becfad0bc30ab9a2a9948e405004": {
       "source": "Hazzard 8e",
@@ -232685,12 +232211,6 @@
       "firstSix": "bCephalosporins should not be used in",
       "sha256": "3d9e1914654193d0d20cfca66a903ee804c86aac406b4f19f647ac8d2e28bb0a"
     },
-    "study/75s/row/ed834ec58ac943073116@68959871b91abaffe12160f9291439484211e30efc075bffe785c0ab7f8949d1": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 20",
-      "firstSix": "ב חולה זה אין צורך בטיפול",
-      "sha256": "8ed35ba888ad586f274b319c7af318c9b25f568a066c54c3b405adc4829fbb80"
-    },
     "study/75s/row/1beea826ea4a44e64326@e7b29bb355fa967a7795fe3d4a16294219129d161d759b96ddbe2b9935f7dfe8": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
       "locator": "PDF p. 42",
@@ -232882,12 +232402,6 @@
       "locator": "p. 1152",
       "firstSix": "Aortic valve replacement surgical aortic valve",
       "sha256": "ef89e6efdc653979b0d75e3f52d3ce43d464d7438d9bc8e9fc7aa3071b6b53d0"
-    },
-    "study/75s/row/ed834ec58ac943073116@6fb9bf100d00d2767cfb4408bb0b092c498e7d40acc5a46cad9013ad9076a17a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "Prophylactic antibiotics are recommended for patients",
-      "sha256": "02dccdf30e4b0c771a2bbdc3e8339dd2f42838e0f31b3631ffba649ffb8deacc"
     },
     "study/75s/sentence/511ece644ceccd8eae4f@511ece644ceccd8eae4f17c7c98a1d3fa381c09e02181d0a9e90a357161e10ba": {
       "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
@@ -373492,24 +373006,6 @@
       "firstSix": "5.2 QT-Prolongation and Torsade de Pointes",
       "sha256": "c6990158b57a466959fe93b1935429a7522fb4ad3a4b72db33dd9aef884c157a"
     },
-    "study/75s/sentence/2a444642313bdd1a1b1e@2a444642313bdd1a1b1e288ef6cbab6d26fcc40ef55514e34dc522aca9766dec": {
-      "source": "Harrison 22e",
-      "locator": "p. 285",
-      "firstSix": "The obstructive form of hypertrophic cardiomyopathy",
-      "sha256": "5b6f42b739241063e03d26e8a1f3b7a9d35c00c9f5dee94b9043e5e9c7ad4128"
-    },
-    "study/75s/sentence/33cb24e00d4cd9e446f4@33cb24e00d4cd9e446f41d8331f77a5adda15ea643ad35e05ecce95ebc1cc478": {
-      "source": "Harrison 22e",
-      "locator": "p. 2053",
-      "firstSix": "Auscultation S is generally absent soft",
-      "sha256": "db6eca599c2526b915a98c9e6bd23ac2dc01350c41d89218bfb15998553c5734"
-    },
-    "study/75s/sentence/b9502bdfe8a3260802d9@b9502bdfe8a3260802d901c91b02a7d85f4fb92de8b95601469e5e48ce525850": {
-      "source": "Harrison 22e",
-      "locator": "p. 1867",
-      "firstSix": "Two exceptions are the systolic murmur",
-      "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873"
-    },
     "study/80s/sentence/845d406bfa2ac5e50de8@845d406bfa2ac5e50de8b8d51c959b7997661afcd9a169c54ba63992f522534e": {
       "source": "Harrison 22e",
       "locator": "p. 2206",
@@ -373647,12 +373143,6 @@
       "locator": "p. 944",
       "firstSix": "Ticagrelor As an orally active inhibitor",
       "sha256": "5bb5c0a9c9a846480999f9b85e37f83510dcac6deee8063aa756de6c869c58a1"
-    },
-    "study/75s/sentence/1faff7a9d51210390665@1faff7a9d51210390665b96ba99afbb6e930f54c6e4cf4cf470dc6f82dc2fe3c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2054",
-      "firstSix": "the setting of an ischemic or",
-      "sha256": "69ec89407083d6b94e76ff73be848f7a225b37e94341ea635b75535f8a121c84"
     },
     "study/96s/sentence/16697547134342dc7c3f@16697547134342dc7c3f83305120a97462d1676743c8bdc28281db3df6a0817c": {
       "source": "Harrison 22e",
@@ -373810,12 +373300,6 @@
       "firstSix": "More significantly a negative duplex scan",
       "sha256": "aa5f53feedb9f85e48360e5c326e027de501c6e9cd4026bf1dd7d7c9378c9e4b"
     },
-    "study/75s/sentence/1d7d645aad6184a45ebd@1d7d645aad6184a45ebdd84f6cc0bf877a4a582fc1299d05638ea35075a2b2a6": {
-      "source": "Harrison 22e",
-      "locator": "p. 1988",
-      "firstSix": "Addition of the SGLT-2 inhibitors dapagliflozin",
-      "sha256": "bc0a3df075c36da311fd834f40bbd9bfd64ef704889bb20010ea869519f0530a"
-    },
     "study/51s/sentence/f809f500f8663bcdd914@f809f500f8663bcdd9149fab6ae3e692c44458aaee761372412848164c740bd5": {
       "source": "Harrison 22e",
       "locator": "p. 3307",
@@ -373881,12 +373365,6 @@
       "locator": "p. 565",
       "firstSix": "6-MP is metabolized by xanthine oxi",
       "sha256": "a523845e75e6b8c1a57a6f9479a56119c3bf1706be08c56d5d753263813c7fc0"
-    },
-    "study/75s/sentence/090b65878decd27a03ad@090b65878decd27a03adf1becb0d60423131458298c389f067c8e780128df3e0": {
-      "source": "Harrison 22e",
-      "locator": "p. 2053",
-      "firstSix": "Exercise testing with TTE can be",
-      "sha256": "dbe91f5899104da79ff4732424e0e4606f3498b7ea085824874ee518f3886411"
     },
     "study/88s/sentence/e1fa792b9e2fd5922742@e1fa792b9e2fd592274251293ab8f2d53582dd80ed0b524b02ea0575a25579d2": {
       "source": "Harrison 22e",
@@ -374055,24 +373533,6 @@
       "locator": "p. 1397",
       "firstSix": "Hyperuricemia and arthralgia caused by pyra",
       "sha256": "8908823c52b65e1fb6dbdac2c3313d42f85a8d791fd3bd9c893830065f15245c"
-    },
-    "study/75s/sentence/56128b9d98855fd13ed9@56128b9d98855fd13ed9fb91ee1a13ac0b1a1e7bffd46b48412dbbd4adbe30f4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1867",
-      "firstSix": "A high-pitched or holosystolic apical murmur",
-      "sha256": "dacf2f58f6cd83d4f1c2708c160d050e8fa50c217c5567571769e8d489b09038"
-    },
-    "study/75s/sentence/7b9cbf0cd4a470548862@7b9cbf0cd4a47054886223674482bd82dab462066b254398909723472ac12bab": {
-      "source": "Harrison 22e",
-      "locator": "p. 1867",
-      "firstSix": "By contrast systolic murmurs due to",
-      "sha256": "ded4b45598cd216f29a847104353deacfd1d24d189d22d705a51773844c40188"
-    },
-    "study/75s/sentence/ea8984c42fee0cf3c794@ea8984c42fee0cf3c794fb64e5ba64a9a2dd78f3b3f4d62bdd276786a8eacc1d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1866",
-      "firstSix": "The murmur associated with acute severe",
-      "sha256": "7916930af7cd4091d9699c19a6f7865644948327dc020447044af17716d38c06"
     },
     "study/76s/sentence/01bfa93466c14cdcaab0@01bfa93466c14cdcaab0417b5cd540c0ce9ab64268014b986ec6c6a83225cad0": {
       "source": "Harrison 22e",
@@ -406471,20 +405931,6 @@
       "locator": "PDF p. 65",
       "firstSix": "For patients who experience a second",
       "sha256": "360b1486de0281490fb2d574d25b684b4fa7a4d23af9842b1be7bc58e0843d6f"
-    },
-    "study/75s/sentence/5c440fd7d3a8f2fcaa9d@5c440fd7d3a8f2fcaa9dfd601e93055eb8aeb4871fb66dc7ada5aa91b13b6905": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "I A Low-dose ASA 75 100",
-      "sha256": "3e6daf389d91453c2597eb13f3a90fb6227846d31a7fe08bd7c5f2a33f9dd629",
-      "also": [
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "I A Long-term after the first",
-          "sha256": "62ca09f2ab9a525bed99a3391f4237a730a025ab088e69f8e4db5e990d956c57"
-        }
-      ]
     },
     "study/77s/row/e8a4b6c76786ab5a1a4f@e8a4b6c76786ab5a1a4ff6bfbb8e7687bf9e916d3d9c098cae32aaff1af08986": {
       "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
@@ -464139,6 +463585,2042 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/75s/row/0909c63fab5f31c31337@68959871b91abaffe12160f9291439484211e30efc075bffe785c0ab7f8949d1": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "ב חולה זה אין צורך בטיפול",
+      "sha256": "8ed35ba888ad586f274b319c7af318c9b25f568a066c54c3b405adc4829fbb80"
+    },
+    "study/75s/row/0909c63fab5f31c31337@69309f71a4bb792778d41833b640e8315ae21424172ef2b5a0ebe9b6ba889008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Patients at risk of endocarditis should",
+      "sha256": "67588dd641387ed819cc9e61271e88744c8905e6634186e5b144d81ecc5bcf23"
+    },
+    "study/75s/row/0909c63fab5f31c31337@896472b8be73b1b05582d18c780a7d53fee5ba5803f08e735bc6e539826e8137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Prophylactic antibiotics are recommended for patients",
+      "sha256": "02dccdf30e4b0c771a2bbdc3e8339dd2f42838e0f31b3631ffba649ffb8deacc"
+    },
+    "study/75s/row/0969cf0ba76bd1b38aee@0969cf0ba76bd1b38aeebd2b7cd458823d91646e4c7da15de27aa8ec724a6ff8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/row/0e2669a0d659082f7dd0@0e2669a0d659082f7dd0998a7ad2048dfb18dfa4c269887d1e6f4a3fd3a1bc54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Therefore medical management is palliative and",
+      "sha256": "c81c2650ebee3c3d2be40a4df0f3255efc96ecf34f3beb59662126003c4aef64",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "Limited life expectancy",
+          "sha256": "a8869e7a180fcba830eb0d9d97cd30850859b873e1eb75e1ea89536b08a4fe48"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+          "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+        }
+      ]
+    },
+    "study/75s/row/0ea80894c798cc8f7b29@0ea80894c798cc8f7b29bc2dd155ac6ce807be9900a291660d08462c4d2ac449": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-14 ENDOCARDITIS PROPHYLAXIS ANTIBIOTIC RECOMMENDATIONS",
+      "sha256": "a29c2dbdcd2aa47450569cde1012b1a1b4a24a260d2212637905f5814ace58e6",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Table 6 Prophylactic antibiotic regime for",
+          "sha256": "3d279704991e2c21e7c9475900dbaa8efd9b2c4405ab8750435d4503ff8aedb8"
+        }
+      ]
+    },
+    "study/75s/row/11b65db9179ba92b4532@80c81311775b73de157531de8205450e8b62bcf715c4208b4ef0582de815ee54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Clinical Presentation Aortic stenosis has a",
+      "sha256": "5087865b2a94ddbf49fe0ac8856e55c1677c9cbb652e79ca438794dddba42557",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "Aortic stenosis is associated with pulsus",
+          "sha256": "82d79f98431267ead5084287194c5ff4fac666c75b010418cffbde255c44da9f"
+        }
+      ]
+    },
+    "study/75s/row/11b65db9179ba92b4532@fbfe6528d94c397426d09fa3cef828aaf6b6ddb77d3ca9534f6e6ffb145ce792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "However these physical findings may be",
+      "sha256": "810a2fddb80840f9dfe3e746b1e167af309458e57a61489cacc7bedfb3a249d0"
+    },
+    "study/75s/row/1439822f9dfdb232b160@1439822f9dfdb232b1604fba2d37da35459174a8fe0fc965fbce2d21fe51fd46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-14 ENDOCARDITIS PROPHYLAXIS ANTIBIOTIC RECOMMENDATIONS",
+      "sha256": "a29c2dbdcd2aa47450569cde1012b1a1b4a24a260d2212637905f5814ace58e6",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Table 6 Prophylactic antibiotic regime for",
+          "sha256": "3d279704991e2c21e7c9475900dbaa8efd9b2c4405ab8750435d4503ff8aedb8"
+        }
+      ]
+    },
+    "study/75s/row/19d7c0a10463f4578ca4@19d7c0a10463f4578ca42db2d2ca5a6539b97238e063037eb0a6b8ff87518692": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "However the most obvious physical findings",
+      "sha256": "ae7bd55cccb34f59a9b213e94d5dc6f4c16dc10c61db5b4338998e52ceaae316",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1154",
+          "firstSix": "TABLE 75-4 EPONYMOUS SIGNS OF AORTIC",
+          "sha256": "27bbd0bce13f3856069114770bd286f3231b4a7a22ca75cd5697d27df6e2eb2a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1866",
+          "firstSix": "Detection of subtle AR murmurs can",
+          "sha256": "cb251b4246aa6e68da89c0c886a5a36467cf56e10321ae1f54f935762bf46387"
+        }
+      ]
+    },
+    "study/75s/row/1a0dc43cbc7d98797539@000227395b56025b41ef0dfba0d3545012efb453ca116bd4fcc477ecae8438c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Patient-prothesis mismatch or anatomical challenges to",
+      "sha256": "9d4275a410a662958d5fa921ab7f0c9c489a1500473d0491714d1e5e8c32a8ee"
+    },
+    "study/75s/row/1a0dc43cbc7d98797539@0458188352358457797d37463da7c7ae4c2b4c0b2da11ce5ec3a9290ec4c33d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "study/75s/row/1a0dc43cbc7d98797539@5a2d1bddb318359af12fe4eaaa4418aa8d7781aff82bb41c413629189ee7926a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "study/75s/row/1a0dc43cbc7d98797539@ac8f02b1f3991625ade2764b30b2e0747b711636e8b20555eb803e9d216c9129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Concomitant coronary artery disease or valve",
+      "sha256": "d4557def1704b6edad84b9c40074695978330f55e909d09244db8e23f74c50dd",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "ביצועSAVR אם יש מחלה קורונרית תלת",
+          "sha256": "7e5f5060c157e4f21f4f587785ed5390bf8b53e8c3833f417ec430e5daf52fd5"
+        }
+      ]
+    },
+    "study/75s/row/26a57e29abb25e979ca0@26a57e29abb25e979ca0ed12b6697d1434d0f834ea10e44b661831190d03985e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-14 ENDOCARDITIS PROPHYLAXIS ANTIBIOTIC RECOMMENDATIONS",
+      "sha256": "a29c2dbdcd2aa47450569cde1012b1a1b4a24a260d2212637905f5814ace58e6",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Table 6 Prophylactic antibiotic regime for",
+          "sha256": "3d279704991e2c21e7c9475900dbaa8efd9b2c4405ab8750435d4503ff8aedb8"
+        }
+      ]
+    },
+    "study/75s/row/2920b38484b76e594b66@38a3fbfb110c00f7a3970f75ed05eeff5a976700f4553023873c51bc66f2a8ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "Physical examination reveals a holosystolic murmur",
+      "sha256": "f7b92d774fc4168008c8b79f4aa0074ace3f34e78827597ff7d56121fdc334fa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2053",
+          "firstSix": "Auscultation S1 is generally absent soft",
+          "sha256": "f8f91bb640c10a71bac124b9703d638fc2bfa47d8810fd1904dfeda89bfa6ca2"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2053",
+          "firstSix": "Auscultation S1 is generally absent soft",
+          "sha256": "f8f91bb640c10a71bac124b9703d638fc2bfa47d8810fd1904dfeda89bfa6ca2"
+        }
+      ]
+    },
+    "study/75s/row/2920b38484b76e594b66@4950f9af83fdb798efd0c11ce19e2b3f2fec871c12eea14bccad98b0f614022f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "A fourth heart sound is often",
+      "sha256": "89110b779b5e72a6fcdf0917a2f0d3225700da8a239d9e2f3014987d82655df7"
+    },
+    "study/75s/row/292d04a6d1ff41f74ea7@2a588a2313625caee232654231e88b5d66017aa9bf79f532d781f5c26c3b3de2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "Table 10 International normalized ratio targets",
+          "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+        }
+      ]
+    },
+    "study/75s/row/292d04a6d1ff41f74ea7@747b9f425c5aa1eb65b8cd79b21384fa138d8f2b9fcf3220510f4aba3ac41548": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "IIb C The addition of low-dose",
+      "sha256": "e1f29f3ebc8637294f5fc6b6b7a4ddff51ad9e45ea5310e9acc2c6bdbd419876"
+    },
+    "study/75s/row/292d04a6d1ff41f74ea7@e736aa8f10cea0f374e2d7b005236c6b196b0bcc8b4d305c2d194ade35e06a1a": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "bIn patients at very high thrombotic",
+      "sha256": "2e1f2acf0ad8f444d4bd15af44677db78ebfe50c9eaa7a55d00bc6c343db3e11"
+    },
+    "study/75s/row/33159848e0e6fb378a37@db8741ce9f70804a61c0c8d83e71bcd9b569058e4a30c68dcd8d876ce7399168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/row/42aaaa6fa29be1f3d311@4f59ce309e348e8f3ed0d4b60fe9250fbda93b67448b236740cefdd5caa4f0dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1865",
+      "firstSix": "The pericardial knock PK is also",
+      "sha256": "593cb2fa1ba24bac65f87aa7e5b2e37180e7746044b410c830edb7a7753cabbf"
+    },
+    "study/75s/row/42aaaa6fa29be1f3d311@ea827cfac47a20eeb2eab76b3091bfd31500d638ad2f920ec334be84b7fac25c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1863",
+      "firstSix": "Pulsus paradoxus refers to a fall",
+      "sha256": "f692050f76d546b022e09a05ca1d51bced44730c5dd364be421c85ba8ea78479"
+    },
+    "study/75s/row/4a1093981c0a80f52a89@4a1093981c0a80f52a897e8bdcc7f203328f95e4d20a22a6dc10d533497821c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "Chronic mitral regurgitation can be either",
+      "sha256": "f5604d8816184da0f9b0d76e8cb6c44edef0d90aa258052ec7ef6086e989b369",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2052",
+          "firstSix": "Distinction should be drawn between primary",
+          "sha256": "0511818ee2631c54c94fe28f9c55a5410e4d04460d0780ea06a476819e89fe9c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "Secondary functional regurgitation is due to",
+          "sha256": "a46ea9d1142a202eaf411ea4e3ba037e009b50e3ccbdee1298318535b7203012"
+        }
+      ]
+    },
+    "study/75s/row/779b83b2607c6fdd604e@0af887c338e624feba0b63f352e4ea297092b7684a119f19b2f4aa6132e98e1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Previous chest irradiation Consider for patients",
+      "sha256": "3f7bf8ec29886791d696d5cf9b2ee13a1ad1ba1408c48654fdd5bb313b4a809e"
+    },
+    "study/75s/row/779b83b2607c6fdd604e@788c0a228ed7669a54ce574118c8435c51886470df2f6f6d59c9a50e457cb904": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Randomized controlled trials demonstrated that TAVR",
+      "sha256": "466e40cce938fa00fd9521ef4f5fbfb0dbb0db568341276c6cf0a947df06142e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "TAVR is associated with lower rates",
+          "sha256": "a5b33b127c7d48b0d333a703d844a29be10dc41e3ffe8b3a532c770decf5fda2"
+        }
+      ]
+    },
+    "study/75s/row/779b83b2607c6fdd604e@8c17d44e96d7de4ef9db63b41f8c0efb8887f7aa29edfa720dbff30d764a5a14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "However the rates of paravalvular leak",
+      "sha256": "0b2e19886470277f37aba1880127683b478ec4f203a1751f80c9f0d71b9a6d34"
+    },
+    "study/75s/row/779b83b2607c6fdd604e@a4b4dfbf0ec750f06910a9094b0c9776c7d2b18c2a746cd089ae848559c7a1c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Fewer years of life expectancy",
+      "sha256": "c24a6f70a4a226527d4863e5ad6b0ccd6b5ee185b1b20a36e3a0113eab86f791"
+    },
+    "study/75s/row/779b83b2607c6fdd604e@c9f3b333d47862afa4aec4d97f67d532a69a25f50c708949a225e80605625691": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TAVR is associated with lower rates",
+      "sha256": "a5b33b127c7d48b0d333a703d844a29be10dc41e3ffe8b3a532c770decf5fda2"
+    },
+    "study/75s/row/7c0e3cd3b8c06938903a@747b9f425c5aa1eb65b8cd79b21384fa138d8f2b9fcf3220510f4aba3ac41548": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "IIb C The addition of low-dose",
+      "sha256": "e1f29f3ebc8637294f5fc6b6b7a4ddff51ad9e45ea5310e9acc2c6bdbd419876"
+    },
+    "study/75s/row/7c0e3cd3b8c06938903a@ec1db7b933fb0f2f8d87b63d65ee45d7a63740cec480ff2507c9e35cfc8c0044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "Table 10 International normalized ratio targets",
+          "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+        }
+      ]
+    },
+    "study/75s/row/856b2819bea0286ce1a9@9524fa76a8bed290ead9d38a1be5a5d24007d3ef8abe42ceed5f7960537a60e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Two-thirds of patients present with angina",
+      "sha256": "27c0c2ac8cf9b3c98ca1127f18d51c10aa23fbd05b9eb43842464825eb10ae19",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "The most likely etiology for angina",
+          "sha256": "9e253d93dafb1ce77b24884726597099dcab8419b61e8c2e511cf48740a4d3c8"
+        }
+      ]
+    },
+    "study/75s/row/856b2819bea0286ce1a9@d6723a9543b56739c6b3c3a4ed6ff15e57e728824055cd75d4b61f8165ffeb0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Untreated patients with aortic stenosis and",
+      "sha256": "3d0f357bec2608b6d7c5c6ca54a9f5eed6b2760ab65b6b0e488ec95423e54fd8"
+    },
+    "study/75s/row/856b2819bea0286ce1a9@f6c13d220aed57e4615d867f0bde387a49cd76aee3d14ed9e4bcc0cbaa5182b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Two-thirds of patients present with angina",
+      "sha256": "27c0c2ac8cf9b3c98ca1127f18d51c10aa23fbd05b9eb43842464825eb10ae19",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "מחלה קורונרית ב",
+          "sha256": "a189be4bb4de5cafd806a5e6ee9e49f465a7eb7d7d917ed76e3136ec3739abf4"
+        }
+      ]
+    },
+    "study/75s/row/91135dce77375fc7c6a0@91135dce77375fc7c6a0fd4609ab2544f778b14589d3db4a2fdceda5f84131a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Valves such as On-X Cryolife Kennesaw",
+      "sha256": "0efa0e8d116d9745a9d70461c20d35cdfe6f9a19b06a299f6a39a233b1dfbc69",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 71",
+          "firstSix": "For patients with a mechanical On-X",
+          "sha256": "41d89724a213432c88b441ecedc9171a11905805fbfbd3c7df1216799503c66e"
+        }
+      ]
+    },
+    "study/75s/row/9de214e496169a766182@20e508d109b4c5166dbc8e2993b153791471eea19c928ea2ba047f5d189d28e6": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "IIa B TEER is recommended to",
+      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc"
+    },
+    "study/75s/row/9de214e496169a766182@6cef207164f58085cbf9dbd9c11cca88acbbe7cb4bebb86a5162f0a47c2b5b77": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "IIa B TEER is recommended to",
+      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc"
+    },
+    "study/75s/row/9de214e496169a766182@95098275760337ef8fbc5bda7da9e71c9420766ea92864c637dac7d45b4d8a12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "TABLE 75-11 SURGICAL RECOMMENDATIONS FOR MITRAL",
+      "sha256": "0b77c950cff957a3e56be18a365776a0a1f46b4d6b29444592a815f0d648900a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1159",
+          "firstSix": "Asymptomatic patients benefit from surgical intervention",
+          "sha256": "1adf61f84133067e5df963b30bfc25d870162eca07cc7ae05d0a1ca4220ef0b6"
+        }
+      ]
+    },
+    "study/75s/row/9de214e496169a766182@da09142e6a9cc7a194d2acde1359a11918f424f2c355343a4be1b34d0162c4f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "TABLE 75-11 SURGICAL RECOMMENDATIONS FOR MITRAL",
+      "sha256": "0b77c950cff957a3e56be18a365776a0a1f46b4d6b29444592a815f0d648900a"
+    },
+    "study/75s/row/a3a344617a477cde8970@a3a344617a477cde8970315a9f9684699686cfb7b081dbd1fd5f461f35b3fc5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/row/aa3cdf6dbf13b68d1c74@aa3cdf6dbf13b68d1c7494db2edfb32701ad1ef96bd6d2e258c6c81db109245a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Syncope due to aortic stenosis may",
+      "sha256": "49146e0c13d22f495be80c0aae41944fba28e38e7813da5b62c0996a44bef59a"
+    },
+    "study/75s/row/d8c17e21aef0fcd23e5b@d8c17e21aef0fcd23e5b1fb4bb5fe7b42a3d865ad24fd47e1fafbc7f312f248a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 62",
+          "firstSix": "Recommendation Table 16 Recommendations for the",
+          "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
+        }
+      ]
+    },
+    "study/75s/row/daac40365d7e8b590b32@5d2af8cb346305a11dc7f1bbfe5c4b2e9f42d79c90eba47935b1511229cb6e55": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "IIa C OAC is recommended lifelong",
+      "sha256": "4e9154e4a97594aec6a00c029a8d10950a8a11698b611c9b5c55e7aa9aa651e4"
+    },
+    "study/75s/row/daac40365d7e8b590b32@b185972cc807c68de4d7bcd97e82e4222bb44e0a6b379be2cf8c2c878c54b309": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "I A Low-dose ASA 75 100",
+      "sha256": "3e6daf389d91453c2597eb13f3a90fb6227846d31a7fe08bd7c5f2a33f9dd629",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "I A Long-term after the first",
+          "sha256": "62ca09f2ab9a525bed99a3391f4237a730a025ab088e69f8e4db5e990d956c57"
+        },
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 71",
+          "firstSix": "For patients with a bioprosthetic TAVI",
+          "sha256": "e9615fbdf387e696e0305ab8fe167122895bcd269325e34476927e2d0deb3e90"
+        }
+      ]
+    },
+    "study/75s/row/e144c447ae77db0640eb@2544331172b3c5b007c5de21e38736985db5a585b36dd089d6341a97726324a0": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Table 6 Prophylactic antibiotic regime for",
+      "sha256": "3d279704991e2c21e7c9475900dbaa8efd9b2c4405ab8750435d4503ff8aedb8",
+      "also": [
+        {
+          "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "50-1605A 1126 National Center 7272 Greenville",
+          "sha256": "b56c3bc8ffb5413f5b3ca1b8c77fd8478e057d8cd3693a3635ed36588305abcd"
+        }
+      ]
+    },
+    "study/75s/row/e144c447ae77db0640eb@41fad384326107bcec0ea0b2a3693960c664ebc084cf0bdab9f44061185f8362": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "The risk of adverse fatal/non-fatal events",
+      "sha256": "b4f615d6135245a1382f377b34498895be398a77fece8b7847a876e5d23e0623"
+    },
+    "study/75s/row/e144c447ae77db0640eb@b827f5586c8b566db291f3ef958f6550a5a11599c62bdca1afb20501bb6ea5b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Cephalexin 600 mg PO 1 h",
+      "sha256": "35db671e5408d22b935aa9c0e08aafd2bb93c46f8faa42d185a562dc83bba505",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1161",
+          "firstSix": "procedure 2 g PO 1 h",
+          "sha256": "b7488d45b4bccc68a6292d8d19745e71dc4a21a1c7f40eccc223ef8799fc3f2e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1161",
+          "firstSix": "Amoxicillin 2 g PO 1 h",
+          "sha256": "d2f545bc9f99e44ab7d205450fe0da8e58fe1462e03c60cfbef21691f930a50f"
+        }
+      ]
+    },
+    "study/75s/row/e144c447ae77db0640eb@fea99680d0714e7935dcc511b38293d54cbb1d1c519d6ada1043792bdac10d39": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "AZITHROMYCIN במינון500 מ ג ד",
+      "sha256": "863d0fa4a5c86ea594db22e03b1aeeda0448bf01abca6e7cc48ef7f2ceead74c",
+      "also": [
+        {
+          "source": "basic/2025/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "134ב ג",
+          "sha256": "e970260b494428d14841808c8123b5a0cebb179951bf8f7c47986360857f0492"
+        }
+      ]
+    },
+    "study/75s/row/e3d2f8dfb7dcb453469b@1d63a757e6c48974d51859de9a378a32065c516ab4431cfd50e5ae9395caca78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Consequently the older patient with aortic",
+      "sha256": "795c585371f1b83787f750eed03a52f6140cd0ac6529f7e14b8b548bcd77d93c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Therefore these patients often present with",
+          "sha256": "f768897a1c766363a8994e8545058b9bf772c8f6ba388303399f1c16258073d0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Aortic valve stenosis presenting with congestive",
+          "sha256": "8527e9c4dd6405e708532ee8b2034c54f647d296801a8fca2823e6cbe64354c8"
+        }
+      ]
+    },
+    "study/75s/row/e3d2f8dfb7dcb453469b@6b61fdbaf477bc26b7edbdbcd9448d5b8558bf42b154df3709c6fc97bd5c14c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Consequently the older patient with aortic",
+      "sha256": "795c585371f1b83787f750eed03a52f6140cd0ac6529f7e14b8b548bcd77d93c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Therefore these patients often present with",
+          "sha256": "f768897a1c766363a8994e8545058b9bf772c8f6ba388303399f1c16258073d0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Aortic valve stenosis presenting with congestive",
+          "sha256": "8527e9c4dd6405e708532ee8b2034c54f647d296801a8fca2823e6cbe64354c8"
+        }
+      ]
+    },
+    "study/75s/row/e3d560c96df5d45e2f31@22d13dae3c708863b8c4b6a61025892b81655d412c25b0664b02a63fe9485b62": {
+      "source": "Harrison 22e",
+      "locator": "p. 2054",
+      "firstSix": "the setting of an ischemic or",
+      "sha256": "69ec89407083d6b94e76ff73be848f7a225b37e94341ea635b75535f8a121c84"
+    },
+    "study/75s/row/e3d560c96df5d45e2f31@982c0dff57d60adb921f98731535fa7fbfd2e0679365495569190c7b5314d288": {
+      "source": "Harrison 22e",
+      "locator": "p. 2054",
+      "firstSix": "Mitral valve repair is strongly preferred",
+      "sha256": "f0d7f3a4a8f3580941b0e02d0e0b114bf2b4d7cf72eee4d1100736e5c22bddf6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2054",
+          "firstSix": "the setting of an ischemic or",
+          "sha256": "69ec89407083d6b94e76ff73be848f7a225b37e94341ea635b75535f8a121c84"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1988",
+          "firstSix": "Addition of the SGLT-2 inhibitors dapagliflozin",
+          "sha256": "cbee0852fd7f0d842c383dd2e4c864fdee41bbffaf7c48069bcabdc1d7b6d0e1"
+        }
+      ]
+    },
+    "study/75s/row/e490e0c527792361bfaf@76f2dca0e915b525bb03b5239471ed58667b6ecdb23de4664533d664424d5f29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "The left recurrent laryngeal nerve can",
+      "sha256": "2d3609a5276927cd045c2d5515ec416c8876e02b04d9a95e95e6800ef9c5cf76"
+    },
+    "study/75s/row/e490e0c527792361bfaf@9746e6656d41df5cf386bde33bb0d15e2be03da2ada2fca9a17c39842d0a95a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1866",
+      "firstSix": "MS is the classic cause of",
+      "sha256": "de5919d738f58c0ad69791e2b8010a4ec0d1f52e582dc9240836224ffe1621d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2049",
+          "firstSix": "The opening snap OS of the",
+          "sha256": "e9b34e593d34d7eb68ae4339d45984d9591a3511f33ee74da42f0c693881b58b"
+        }
+      ]
+    },
+    "study/75s/row/ec0a96c9599458e612c3@ec0a96c9599458e612c3bf6fc017ac490a098b54e5a697939158e4e51c6b204e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "Two exceptions are the systolic murmur",
+      "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "By contrast systolic murmurs due to",
+          "sha256": "ded4b45598cd216f29a847104353deacfd1d24d189d22d705a51773844c40188"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "Positional Changes With standing most murmurs",
+          "sha256": "d58aee3360c1ed43d5e883ee8084599da214b924b31cf26841acff142ce49393"
+        }
+      ]
+    },
+    "study/75s/row/f7314e9561e0bb6e0dcb@2f54332de569c72b9e2100a8f640be78e9926b15ef7cf2a16cc28882ffd03697": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "With squatting most murmurs become louder",
+      "sha256": "42922efdedd6844bc441e16b8f4da153886b906ecdc317a7a17e977de55765a4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1865",
+          "firstSix": "In general maneuvers that decrease LV",
+          "sha256": "1d6a83bc63fc97c9a2448b611707b119316bf516df372d9e155d721c9de9117f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "Of note however the systolic murmur",
+          "sha256": "cc0696e880a60104a6095da399c8048bf7486469b4e2578c3ca1ef97b2298f44"
+        }
+      ]
+    },
+    "study/75s/row/f7314e9561e0bb6e0dcb@3c41efa02fb2128d9886fd7d3779edd00406ffba56e013244c02f96982b73adf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1865",
+      "firstSix": "The murmur of AS is typically",
+      "sha256": "dff2f563dc3a748f8a9927b571ba80c18bd816e7d04f17ae9aaf271bc1d9ef53",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "Two exceptions are the systolic murmur",
+          "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "Of note however the systolic murmur",
+          "sha256": "cc0696e880a60104a6095da399c8048bf7486469b4e2578c3ca1ef97b2298f44"
+        }
+      ]
+    },
+    "study/75s/row/f7314e9561e0bb6e0dcb@e092c7ee7da5e2c86999008aae84c6c33caf107c8d3616b1e94512b9796e122d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "Of note however the systolic murmur",
+      "sha256": "cc0696e880a60104a6095da399c8048bf7486469b4e2578c3ca1ef97b2298f44"
+    },
+    "study/75s/sentence/00fb3343ee486376004f@00fb3343ee486376004fed94e4d4fe8460427d64dac3d17fdd0693ade079221f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "Assessing patients using a formal heart",
+      "sha256": "1fbf8cfa462ab92d039d63a47718fb022d5d480d66ed68b6b37e0563431a06f0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1160",
+          "firstSix": "The heart valve team is comprised",
+          "sha256": "2e4945fb965ffde197e57e9e7da9f0a27a77f9f58cf45040b8be75161d257c49"
+        }
+      ]
+    },
+    "study/75s/sentence/017f32cf9f511e9131be@017f32cf9f511e9131beb158a7c33409361d4d9c925cc9ddc4642a99e026a47c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Clinical Presentation Aortic stenosis has a",
+      "sha256": "5087865b2a94ddbf49fe0ac8856e55c1677c9cbb652e79ca438794dddba42557"
+    },
+    "study/75s/sentence/02e25f272d779af65903@02e25f272d779af65903cea5582ca1982fb8464aafe59b552710e57d83514121": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Nondental procedures in absence of active",
+      "sha256": "f04ccbe33077d65e83e1db1e483fe67cd47f4d903dea1421551bc975026fa32f",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "ב חולה זה אין צורך בטיפול",
+          "sha256": "8ed35ba888ad586f274b319c7af318c9b25f568a066c54c3b405adc4829fbb80"
+        }
+      ]
+    },
+    "study/75s/sentence/03e0d6cf25d073115f91@03e0d6cf25d073115f91a9ff64205779d4f7560d1ad18004e6323a8bbf0538fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Aortic valve sclerosis valve thickening without",
+      "sha256": "b5b168ac34cbb4b7a55943187b6593c1d75c30854b0e431786417b75934aed67"
+    },
+    "study/75s/sentence/04be892cd765e02fefbd@04be892cd765e02fefbde2ceb583252d71c08499d9896aeb3889c8831d444ac6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "The addition of sodium restriction and",
+      "sha256": "2b3dcc18ce36c8b1b1886f0491c9cb264d5e6e4c5a992f4a20c1036dcfa58338"
+    },
+    "study/75s/sentence/04d1b21569ec7831f257@04d1b21569ec7831f257ed7ccfff9c05c8eda341dabf13742c6517b6f4fdf0ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 2054",
+      "firstSix": "Mitral valve repair is strongly preferred",
+      "sha256": "f0d7f3a4a8f3580941b0e02d0e0b114bf2b4d7cf72eee4d1100736e5c22bddf6"
+    },
+    "study/75s/sentence/068cff728bd51527e61b@068cff728bd51527e61b48fed13c675e268fd25dca90e625fa502543743d5d39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Unfortunately the maximum enlargement rarely exceeds",
+      "sha256": "9e590d594c02048e3268ca6586e43229179424d8eb145a47219b711186ca0127",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Unfortunately the maximum enlargement rarely exceeds",
+          "sha256": "9e590d594c02048e3268ca6586e43229179424d8eb145a47219b711186ca0127"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "One-year actuarial mortality is 35 to",
+          "sha256": "331e57cc6a61948b3812a91808dfca0dcda42fb3f264a1f7671d2b75898af616"
+        }
+      ]
+    },
+    "study/75s/sentence/07a924faf350444805d0@07a924faf350444805d0428c09525fce37d25b3014cf940bc948443d2d547d77": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "Treatment with vitamin K should be",
+      "sha256": "80358111b6d0d194e5ca4b0dc368d2ab12585037eba9bd9c8369eaac6de6c5c4"
+    },
+    "study/75s/sentence/08118884b90c0ce9a11e@08118884b90c0ce9a11e9230873572fe9bb2e5bc8fcb208dbd484733096b4850": {
+      "source": "Harrison 22e",
+      "locator": "p. 2038",
+      "firstSix": "2038 and the hemodynamic severity of",
+      "sha256": "b74148c1831e13f309e473525a7840f12107d4ea3fa96181f9114ef9b5f2f75d"
+    },
+    "study/75s/sentence/083b13e99d4e52e63dac@083b13e99d4e52e63dac7768dbe90417ddaa8ff4d935803383c3f553e152f90e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "In 90 of patients older than",
+      "sha256": "5069d4ad13573e7e5965e7a944e56e0e9cad66170e309a9b0df6183aae2deecc"
+    },
+    "study/75s/sentence/0b47fd756a537c850002@0b47fd756a537c850002c6be8790450aadb88ac3f43bec00de711567d4838c7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "TABLE 75-1 ECHOCARDIOGRAPHIC FINDINGS IN AORTIC",
+      "sha256": "d92d93b791f2a5a285ec0ab44c6d5eeed22aa1edb53422ae87fe049a5678b1df"
+    },
+    "study/75s/sentence/0d653157475ac44cec8d@0d653157475ac44cec8da02f0f4d2ccb62d2b39c8e8bc1c33fbf8443a8e16a41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "This is in distinction to aortic",
+      "sha256": "8a4f468795d383535369b94a1802d86a531921733897181a8335ff1656f19632"
+    },
+    "study/75s/sentence/0df3a995e247a371e512@0df3a995e247a371e512f2592997b95c01da015ea6943590212063679b835830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Although standard guidelines for the management",
+      "sha256": "8ebc0a18021ea71e79c44b948fa2a0f69da899833bb5e3da5fd5a10f05f0c85a"
+    },
+    "study/75s/sentence/0dfbaf7f27769b4279e4@b444f9ab76e9e2ce7a57fabe40c2658ea5d6dfacd3772571616ad18fb73a6067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "On average aortic valve stenosis progresses",
+      "sha256": "adffa226cd6cb2f5947f18616cb30c15017854c8d75a386c89086f4c98e41b6b"
+    },
+    "study/75s/sentence/0eacac8c5164979b6830@0eacac8c5164979b68301c4c6d4fd8a0995e043923be371c09901d6f8c741f04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "A substantial number of older patients",
+      "sha256": "3d2ac4158100d50c0d9de618b1e02fb02918e7ef4346190eec40f7ccb73cebe9"
+    },
+    "study/75s/sentence/10d77ab570937ce9029c@10d77ab570937ce9029c873a56bcce0e50dc0709213b5e4e5776b899480349f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "In the end the choice of",
+      "sha256": "953259a76495e0938e02ab300be8d029ab61f82ec749883326016c0711225291"
+    },
+    "study/75s/sentence/10f7734a341e030fc4da@10f7734a341e030fc4dad92edaccf6c8ff6a1b1088f1dba391415c8e0de9bc48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1157",
+      "firstSix": "Unfortunately patients older than 65 years",
+      "sha256": "772180d84a84d992f0ccc6d9c4e071e07b9c747d323d79d612ddc8388f243681"
+    },
+    "study/75s/sentence/110ec88e2e17ff52af39@110ec88e2e17ff52af394c7b73e2b7b75eaa8bfe89589789bb58eeb9449e5d9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Patients who are asymptomatic by history",
+      "sha256": "cfaa42b64226d0f9d4b60e0167e7644dbe7edcdd93571775be52bfc24e65d8cd"
+    },
+    "study/75s/sentence/1587e6eec3ca7d807fea@1587e6eec3ca7d807feae94f3a661c703e35a3c4220060ef54ec23410e41003e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "However if the patient has a",
+      "sha256": "e022c9be7b6147bd3bf9c9b7aaa2af2ef157c84877c927cf72e943095900ca94",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "aInherited or acquired hypercoagulable state LV",
+          "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
+        }
+      ]
+    },
+    "study/75s/sentence/1707ada572f2688f0c89@1707ada572f2688f0c892688ca7469566e43b58f5fcf75dc25ef73ec1d032bc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "Acute mitral regurgitation is caused by",
+      "sha256": "3b2f14e6c79c4c95f9241d27fbfe7d0b48b357b8892b7c85532f727774585ecb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "Acute mitral regurgitation usually presents either",
+          "sha256": "f0ec985bcbd2250e7007eb126f0e8e045735efb92cc040595e31420c378cc77a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1159",
+          "firstSix": "TABLE 75-11 SURGICAL RECOMMENDATIONS FOR MITRAL",
+          "sha256": "0b77c950cff957a3e56be18a365776a0a1f46b4d6b29444592a815f0d648900a"
+        }
+      ]
+    },
+    "study/75s/sentence/19440624ee110653275b@19440624ee110653275be0399f483bc355978c6e96480e21b6f6ec48e4837480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Two-thirds of patients present with angina",
+      "sha256": "27c0c2ac8cf9b3c98ca1127f18d51c10aa23fbd05b9eb43842464825eb10ae19"
+    },
+    "study/75s/sentence/1d3c8e52f6a592d7d95b@1d3c8e52f6a592d7d95bbc152dffdedf703172d895d6d53cdca7571a2ab9c2be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1157",
+      "firstSix": "Patients with paroxysmal or persistent atrial",
+      "sha256": "3401b712be9238417e4efd96bfda028d423cbe3d1f91d11a93dc54981c5727ed"
+    },
+    "study/75s/sentence/1d7624098fe3b474e862@1d7624098fe3b474e862c2d056d90b012a32a08530c503d1d23a17c2ff93c4af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "TABLE 75-6 RECOMMENDATIONS FOR SURGERY IN",
+      "sha256": "ce7e01f9ce7ae24f4086a103a233d2befdefb078c8c975cce899ce504065c4fe"
+    },
+    "study/75s/sentence/1dc319ce881e3fcea5f5@1dc319ce881e3fcea5f5659d842078d8ca5860eba9472de088d26f719b7b8dce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "Mitral valve repair is associated with",
+      "sha256": "044bbac7aac2a432a1c171689160568ba8fc64ca6fcf9b7fe1765b7b4b35cb72",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1160",
+          "firstSix": "A study of 292 patients older",
+          "sha256": "f15a9f0da3e281fe768a29c419007ee3f35caefe671d42e94e81420f4ed61e69"
+        }
+      ]
+    },
+    "study/75s/sentence/1e235a303a3bc8c15d54@1e235a303a3bc8c15d54469c309d084030e3969da83dc99e451305bb74ccf0aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Aortic valve replacement surgical aortic valve",
+      "sha256": "ef89e6efdc653979b0d75e3f52d3ce43d464d7438d9bc8e9fc7aa3071b6b53d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Due to the increased risk of",
+          "sha256": "5a3fb4dc23806991901250d2a46eefa62aa730469e4eee2fb18cfc11ddd66a2e"
+        }
+      ]
+    },
+    "study/75s/sentence/1f5631a0f182e44779b5@592c63fa32a3ef55f30c14a1c8f4d6021a584eba48965032aa8c939d703a2e1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "ce31467ca2966821b09fa418c85679004d545c68d9261926ce089988875d8683"
+    },
+    "study/75s/sentence/20b3388c756d613d858b@20b3388c756d613d858bba2491da066f798e5d1dd124f68943da522026485937": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Indications for intervention Acute severe AR",
+      "sha256": "b73ec8a523a855aa29417a0ad2403b30d41141f13dd6edf98d941ae38d5335de",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "Epidemiology Acute aortic regurgitation is uncommon",
+          "sha256": "1d45abb5edc2f944e45170cafd78a7892337383a7fd4906b58a4b2ba734dc007"
+        }
+      ]
+    },
+    "study/75s/sentence/20ca78d3ceaa5b57508e@20ca78d3ceaa5b57508e30b70fef55045282c14738cad0b87af50deedec58bb9": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "With increasing stenosis severity progression accelerates",
+      "sha256": "44d3ceef20cbb0abc34b6820a5da82820164229ca98112406f5a3aea71d3e682"
+    },
+    "study/75s/sentence/21958231f36edd991d02@21958231f36edd991d0279369f0682679b0353c7cdace6dedc74924638fd7342": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "However exercise testing in symptomatic patients",
+      "sha256": "1a5c83180a94fcf1fbdd0fce1cf848da382e81970008cc2f5b8d2e5c81390ecf"
+    },
+    "study/75s/sentence/21f2e85dc8fcc0e3e440@21f2e85dc8fcc0e3e44084af3fe233e9dd6d4bb58ccec3070264b858811a28ff": {
+      "source": "guidelines/PubMed-38321820-Thyregod-2024-NOTION-10-year-outcomes-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "After 10 years the risk of",
+      "sha256": "f7299989e8a05d042bb74cfa8f6f98a6c809e7673c65ddd95559da59ecdd082c"
+    },
+    "study/75s/sentence/226de9b10c01e1c0977a@226de9b10c01e1c0977ad23f8391acd80425e665d26a20ce0e897bf287e83eeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Impaired platelet function and decreased levels",
+      "sha256": "4009dc1f5055f3fc662aafb292059e72fbe29bb8804578bb2bf9bcec5bb5dc7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Patients can also develop Heyde syndrome",
+          "sha256": "23972d5d428372eb3600452739a046bf8fc70b9c6e604b47961580039be86131"
+        }
+      ]
+    },
+    "study/75s/sentence/27921b60ac23b70bc185@27921b60ac23b70bc185c1f5d75a2af7307917530b4e3c9c0c635cf5e53eb2c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "Two exceptions are the systolic murmur",
+      "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873"
+    },
+    "study/75s/sentence/291cbe5045a8d0846c9b@291cbe5045a8d0846c9b5f1525de780f304ec93c1392f291eea63368e779a15e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
+      "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Although many studies have found that",
+          "sha256": "65d945c02a3c4c07aac88a0e2a6aa7e45eed87a3c5040bc4e8daf431b47ac1ab"
+        }
+      ]
+    },
+    "study/75s/sentence/2caee4b76b6a6ac1c55d@2caee4b76b6a6ac1c55dcc77afaae48dd24a8de7d907a102e8c72d27c84474d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "Similarly rheumatic heart disease also presents",
+      "sha256": "dbc55f46e1d23e23bbf4103c36f996195807e6f1baf40aee82aa2af4b1d2996e"
+    },
+    "study/75s/sentence/2cfccb676835935ce802@2cfccb676835935ce8028731de273a4c0b1b71254f885ce32d2623f453f6cf2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "Asymptomatic patients with severe aortic insufficiency",
+      "sha256": "bf317383941c5d6c587272c1240c0481cc4e06e33948dc461ab0c57b1a33f359",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1155",
+          "firstSix": "Although the surgical treatment of asymptomatic",
+          "sha256": "dbcada53553e6087d978d15cda84d1d652ab7da822acf3aec89b7d59f41a58ea"
+        }
+      ]
+    },
+    "study/75s/sentence/2e21f749874029becdb5@2e21f749874029becdb5bb628a74efd3a9adf29f422f30d38e90d1f73462577e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Epidemiology Acute aortic regurgitation is uncommon",
+      "sha256": "1d45abb5edc2f944e45170cafd78a7892337383a7fd4906b58a4b2ba734dc007"
+    },
+    "study/75s/sentence/2eac26041591056656ec@2eac26041591056656ec2073f5859b5683efb05b5f0d427c001fc23c82abb083": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Management Asymptomatic patients Survival of asymptomatic",
+      "sha256": "209bcca01df4eeadb0e71f2f386c3598a80cdb463e9c745d2b7712e4b56c93d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "While sudden death occurs in patients",
+          "sha256": "f617bfd2cde4fe4c26e6f81cb92d2c67bef486dc04e61472bc4b4cc124fcddfa"
+        }
+      ]
+    },
+    "study/75s/sentence/2f675a7db92eeb8de266@2f675a7db92eeb8de266e8e6d0e1ead049f9240f2135aba5fd2c02f1b84a03af": {
+      "source": "Harrison 22e",
+      "locator": "p. 1866",
+      "firstSix": "The murmur of TR is loudest",
+      "sha256": "a47c779680e51fed7aaa8cc55d27eb39b62924353168f264dac71fcfb262034c"
+    },
+    "study/75s/sentence/31acbdaba778679edcbe@31acbdaba778679edcbe6e944fb9a25af0882ffbe9a518a5b1bf21fb2e9a1377": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Randomized controlled trials and a meta-analysis",
+      "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33"
+    },
+    "study/75s/sentence/32285aa5b5ff9c29bf9e@32285aa5b5ff9c29bf9eca064996fc32af53e868dbafda819e22144821ed75c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "TABLE 75-6 RECOMMENDATIONS FOR SURGERY IN",
+      "sha256": "ce7e01f9ce7ae24f4086a103a233d2befdefb078c8c975cce899ce504065c4fe",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "In asymptomatic patients with chronic severe",
+          "sha256": "6b43d213619fb1d359830c6b48b7f99ec72aa6bc004a4466dc8f4216bbbc8d1a"
+        },
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "Patient with AR Significant aortic root",
+          "sha256": "c9c71eb2d406c38a5f7969f79fed8f936f0e3c570f968aae70a397fd65e99939"
+        }
+      ]
+    },
+    "study/75s/sentence/32c0f0efc94a672e882f@32c0f0efc94a672e882f65e7bf851e045155a029e81beeb3d50cc45b25b70a14": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "Exercise testing with TTE can be",
+      "sha256": "dbe91f5899104da79ff4732424e0e4606f3498b7ea085824874ee518f3886411"
+    },
+    "study/75s/sentence/34f7d307e2721fa0e675@34f7d307e2721fa0e6752abb7cc60134792a50367126b1c6fa2f58e5efbb0204": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "In symptomatic patients with prohibitive SAVR",
+      "sha256": "4db612313246053f33f7c6c67c1584d0d1e016f87bc1aff07527f2aae00b864d"
+    },
+    "study/75s/sentence/35a3273ada3b06228a97@35a3273ada3b06228a97d6241e329b7b3103efe86b83c9e6c254bc75914a952b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Prior to any valve operation all",
+      "sha256": "233e90a241fc83dea864fcc334b1bbe13bef52145048ab32058f699dd1979241"
+    },
+    "study/75s/sentence/39d7a5b3b8df981d957f@39d7a5b3b8df981d957f60dccf7fe46100141bc0b8087056f4bb4ca9b55115b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "This is usually associated with mitral",
+      "sha256": "5440bc69e7a403b8ccde1108517e77a87bfd7de1a396cba616ff9de4212e63ce"
+    },
+    "study/75s/sentence/3a234c83d119af92c93e@3a234c83d119af92c93ea88450a9266a127514e585a4f3682a59619de9a8ec11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Cardiac catheterization is routinely performed in",
+      "sha256": "50a6403dfa980683c84976df94923d5f8a2726996cd952d06a7dc3e47940abbf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Computed tomography CT angiography is routinely",
+          "sha256": "b8a4de6ae2a6c1bf0ae08edbe12c3efc062a69df7bd613e95e4352a8445ee53d"
+        }
+      ]
+    },
+    "study/75s/sentence/3ade76f1602be73b366e@3ade76f1602be73b366e70bd3872cd541c9c367fe8177edad7be24e099b12103": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "Asymptomatic patients benefit from surgical intervention",
+      "sha256": "1adf61f84133067e5df963b30bfc25d870162eca07cc7ae05d0a1ca4220ef0b6"
+    },
+    "study/75s/sentence/3bf92ef419743d2f33f7@3bf92ef419743d2f33f7b0767429432f9aa54313c5e333c8761f6b6b5dfaffaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "There are some data to suggest",
+      "sha256": "310130af42559967ec7a860de13c2d66714a219fa3e6f7be60adb57e43265e14"
+    },
+    "study/75s/sentence/4072f00874b6d2c8df04@4072f00874b6d2c8df0426652a8a062556f2a2c7b2833151588cc04d8ff89692": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Interestingly these abnormalities resolve with valve",
+      "sha256": "86ba05b3be85c6c961fe6812b94c5b600c074bb4eefeb8f94d490af0c05f9065"
+    },
+    "study/75s/sentence/43a65420ee189fadf827@43a65420ee189fadf827d6f67e96a76c4aa9dd67c5d7cca20c2dd997bdacbaa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "An acute reduction in the INR",
+      "sha256": "565c7ec276c19ae7356c57e2c98975d768e1445844bfdc8d51ef0497da51b964"
+    },
+    "study/75s/sentence/455d29ea25dcb88a98c4@455d29ea25dcb88a98c409214854af5eef0c85277804e440e00f4a3e7c0ec30c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Monitoring by echocardiography should include annual",
+      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
+    },
+    "study/75s/sentence/45705d9146c703b47f1c@45705d9146c703b47f1c4d3bde2d19e63a7dac88574ebec18a97a4a82c29b1f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "However increasing diastolic filling time by",
+      "sha256": "3e279660e5430a73b5aa823620bea3abd6235d91a5cbc978e5bd8383936822c1"
+    },
+    "study/75s/sentence/4ba57b89caa49bfc761b@4ba57b89caa49bfc761ba3639c164b013f08f39b1c678de830cfa82419a335ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Percutaneous aortic valvuloplasty Balloon aortic valvuloplasty",
+      "sha256": "423d81300791cbc7dc1e0f179621e9732feedeff0adb20dbc75da36755d523af"
+    },
+    "study/75s/sentence/4c05011879e198b135bc@4c05011879e198b135bc273cb9a75a131f742c6f2516743232aca3270b551425": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1157",
+      "firstSix": "TABLE 75-9 SURGICAL RECOMMENDATIONS FOR MITRAL",
+      "sha256": "840be7d0b6403030b907d9b78387483c084b4fbd081023e5681ef6d5419df9fe"
+    },
+    "study/75s/sentence/4dd4763379f02e271bc9@4dd4763379f02e271bc9f59b741af2e231d9d4c3fb179f5eaec349f07b63cee8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Patients who are demonstrated to be",
+      "sha256": "6337eaad8a2409b9301f7b60f1b8873cba37e7dca78d1d678028426db8906759"
+    },
+    "study/75s/sentence/4e1b2fe362f6d8106fad@4e1b2fe362f6d8106fadfee2fae8680edade9c1e3bd1aade1f94db8e0ec96381": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "IIa B Indications for intervention in",
+      "sha256": "279dc819f0b96f05f2c20c30b2f9042ca97c89378781c05d175402154e4c810e"
+    },
+    "study/75s/sentence/52296a2ef3cf58b5d5c6@52296a2ef3cf58b5d5c6c306f47af961a5a89c79e075f9de0a030f3ddd27f08b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "The prevalence of moderate or severe",
+      "sha256": "7c661cb6ee295204e6e1997a4b169b0096059c3889f9bf74e494abc503eede88"
+    },
+    "study/75s/sentence/530fc839da43371e0ad2@530fc839da43371e0ad2efd1d69f91f8201da1cd391037f8db11a71f54c8da75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "Asymptomatic patients with normal blood pressure",
+      "sha256": "f9e31119a0be5ab731a11a32112b75c02fca5f3cf2bb7d069982e24f7e3c78ef",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1159",
+          "firstSix": "The asymptomatic patient with organic mitral",
+          "sha256": "e4a38f24a10dcadbc7da28e340a08869a34ed8c7710e4ee9677811d1f3f3c55a"
+        }
+      ]
+    },
+    "study/75s/sentence/54c1841410e38017591c@54c1841410e38017591c6aea247e1f9ac9e2074f452128df353282d9d34fb299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "Current data suggest that in patients",
+      "sha256": "1798703adaeaf3eaaa890fa9b3f9b09b57369fd45ac3b873f0aabb2d6a2a80bf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1160",
+          "firstSix": "Nonetheless there may be an improvement",
+          "sha256": "6df2eec9fa038171e08c0abd3042a96998589e65d1f8f725a7e0ebc92535a114"
+        }
+      ]
+    },
+    "study/75s/sentence/572ce3f9bcf3160a9f61@572ce3f9bcf3160a9f61881ce862d753a7bc2eda5a8e8cb9edc83b4beafdbce8": {
+      "source": "basic/2023/questions.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "בשכיחות גבוהה י ש באק ג",
+      "sha256": "589e00acc270fe2187730af89c15e79afc7f8bc6b70c5e60bbbb0688a5d57cec",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2037",
+          "firstSix": "LABORATORY EXAMINATION ECG In most patients",
+          "sha256": "098903c23f9b24bed6b55438e314f307b03fbcd3a66fffe83c5c7facf3b0e8ba"
+        }
+      ]
+    },
+    "study/75s/sentence/5acd5c0d24682b5f7abf@5acd5c0d24682b5f7abf4b84bfae6707b45c05627e9fe25a47b1b5f608e060bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "The rate of progression to frank",
+      "sha256": "0374e19344192a968bab018eec48564cee38d45d89783eb386045c8d55886686",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1150",
+          "firstSix": "The Cardiovascular Health Study has identified",
+          "sha256": "304216b815c0a35d020e69a46a0c1c042f826bf29d7eaf8ccb5ab93cbc778c4e"
+        }
+      ]
+    },
+    "study/75s/sentence/5e7ed79f99a772b3aef0@5e7ed79f99a772b3aef02ae9f3ac5683c228a36a8a3f53680d31e9ad87037989": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
+      "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549"
+    },
+    "study/75s/sentence/60a2f17986e24adbd6d9@60a2f17986e24adbd6d907d98de7f04cdb209610b7643a5827eb45f5cdd6bc7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "Patients with acute aortic regurgitation usually",
+      "sha256": "7036fd6c136bff3ac0ac3b5c7e87e20c28c1794ce4329bf087514acd16e4b73e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1154",
+          "firstSix": "The most common causes are infective",
+          "sha256": "07c877153ac59645821df8cd96c56f55815036a0fbb6c0ed4dae55be21b43e6e"
+        }
+      ]
+    },
+    "study/75s/sentence/6356eb04f3e9167626a8@2c0e59cbef9a7d13ed07b91f0ca4b56efb4e04f025c2b47da6ef2e5b058480a0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "Anticoagulation with a VKA with a",
+      "sha256": "ce143e6988ce33030d18d21c172b24a85a699cbbf382b8ac68db67a6f3626e7c"
+    },
+    "study/75s/sentence/65c580ef96f24a5e5fde@65c580ef96f24a5e5fde1b040cd515447a167261f0670d75e54128a22142bb84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "It is important to recognize that",
+      "sha256": "ece7947bed9175580e9ca38689d5cb225e86ef229c2b2a90f108d5d7dcec5fc4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1160",
+          "firstSix": "These risk models though very informative",
+          "sha256": "70aa7c52375e8b210976d8a8354b8788f27e62d41de7c6581f629ace1e3c51f3"
+        }
+      ]
+    },
+    "study/75s/sentence/68cfa62ab1d452be9130@68cfa62ab1d452be9130dc38cfc698cdd3c770f7928df8bd3b5266916460f3a7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Recommendation Table 15 Recommendations for the",
+      "sha256": "b3a4bbac43ed536f9dd18d9514bbb55ad110fd15a2c2d12e8df8abfe56f7a5ee"
+    },
+    "study/75s/sentence/6b8622355d18b0827db6@6b8622355d18b0827db62243c0c381a18553784ba3eb744e3b5516dd63eb7fc0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2037",
+      "firstSix": "Frequently an S4 is audible at",
+      "sha256": "20152a3070e4cff6c821c353fc4794f2a52027fb4b5184f640e0bbfa62dd3325",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2037",
+          "firstSix": "In the late stages however when",
+          "sha256": "e89ec15b70951e4f002d770eca4c653aa6b5bcf70a2b25f24e4e4620b2660cb1"
+        }
+      ]
+    },
+    "study/75s/sentence/6ea5ca5d6f49e105ca6e@6ea5ca5d6f49e105ca6e1443c107dc0d277771b96fda7680c6a740d0624beb9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "Surgical intervention may be warranted for",
+      "sha256": "9aaec4c6fe92590edb6aac9edc591c4b08f3dc016dc52e899813ed3fe713f6a1"
+    },
+    "study/75s/sentence/72dc48fd77baf26ebd89@72dc48fd77baf26ebd89e8ae0cc4f4bed532a1f51b15ee573ac69ef137fcc54f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "If a thrombus is present treatment",
+      "sha256": "304b7b4cbbb7535cd7d551e4a2d9e70d13c54cdadb65e3aba413efc6b4ab3442"
+    },
+    "study/75s/sentence/75318cbd1da6e0bf7c7f@75318cbd1da6e0bf7c7f72987f91b2736634f2a7243f2c6e78e6b8ba73dc64ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "In the end the choice of",
+      "sha256": "953259a76495e0938e02ab300be8d029ab61f82ec749883326016c0711225291"
+    },
+    "study/75s/sentence/76b1f1220a9e0d320956@fa48fa1516db5443f1b2bdaf89a326778d62dc2cdf224057662d9ff673df4950": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/75s/sentence/77a01fe11903c1409e57@77a01fe11903c1409e57d6d8305c3fe7466224c3899a3d81ce5be060cb879d38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "It is important to distinguish between",
+      "sha256": "2795f0ed39f356932c9f6720a2836c6689e06a0730ecf27657c0a9903529bbe0"
+    },
+    "study/75s/sentence/79bb9d1ec1c0c5fa3906@79bb9d1ec1c0c5fa3906c79ee4aa07d1a8fae01d17f40f70925e8b6a9ceadbe8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "TAVR is currently not recommended in",
+      "sha256": "d2202d72964f82106a5d614c01bebfe6bd6fe745e15e7adda10e44c850c050fd"
+    },
+    "study/75s/sentence/7a20924c5b574adf07f8@7a20924c5b574adf07f83b2c5752f27047a1b34c50f257f3b7e9de47d197da59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Age alone is not a contraindication",
+      "sha256": "748bde1d643a88f14d1f60bb91b8de430f9fbcf9386223e98a0e1e49f8ead2db",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "Severe dementia severe frailty or multiorgan",
+          "sha256": "0f676691233d05a57f231a236c4a5b58d6f817a9063ca36792f12258ef9b5cf3"
+        }
+      ]
+    },
+    "study/75s/sentence/7c004c2b14aee8ead728@7c004c2b14aee8ead728617ac77efbe7258f20ab49b3bbbc541128180eeba4ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "However patients with mechanical mitral or",
+      "sha256": "c642508fc5ddbbe34ab49c3cd4743cd4e5b8925e2d3417842c66974a23efaf0d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1162",
+          "firstSix": "The heparin may be held 4",
+          "sha256": "9ecb5486b642f90883d6d836e33698a74d9ba7a7f7c49fbef2cca5edb9af236f"
+        }
+      ]
+    },
+    "study/75s/sentence/7d5f9d9b952690260253@7d5f9d9b95269026025343c11ed41d4840ae8b4e502dc7275f3b37cfc6dd3f06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Therefore medical management is palliative and",
+      "sha256": "c81c2650ebee3c3d2be40a4df0f3255efc96ecf34f3beb59662126003c4aef64",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "Severe dementia severe frailty or multiorgan",
+          "sha256": "0f676691233d05a57f231a236c4a5b58d6f817a9063ca36792f12258ef9b5cf3"
+        }
+      ]
+    },
+    "study/75s/sentence/83e42f2d37eb82f5b187@83e42f2d37eb82f5b18787eb96b926f1a61cf7597f14a9f51142ae01e0f632f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Predictors of surgical mortality include emergency",
+      "sha256": "ea944f7336d0faf64314e733c5d7397325d0ce20d31c83832fbc5e1d3a660eb2"
+    },
+    "study/75s/sentence/86fbdbf184aac6549452@86fbdbf184aac6549452fd7461be7bddde57b3dd50c8570790e9fe11c6fdd788": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "Although β-blockers are not recommended as",
+      "sha256": "ed665616eda8785f44b62b08658ffbfb5ebca9ccf553765e12c7c2dd14b165d2"
+    },
+    "study/75s/sentence/88c3f47879cdcedcfba4@88c3f47879cdcedcfba4847a036c29a6490d10186160039c6a2a98607c41d19c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Biological aortic valves are more durable",
+      "sha256": "9336f1e1f620178feffa6512d3181a67fa7d0e7360444acdf9f8e5388ac1ca4f"
+    },
+    "study/75s/sentence/8c5882aaf7ee671198e9@8c5882aaf7ee671198e9c00e43a6b2f14f9d8ec278b42afcb19ca3a5d88d042d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "The absence of data indicating that",
+      "sha256": "3fd7f98ecc9f070982a40f63d7e3bc992cc697171c792c4cd1a70bccd2b819b0"
+    },
+    "study/75s/sentence/907c3af0e4dfdca3c327@907c3af0e4dfdca3c3272a59edbddbe3bf0c00de1d5538a2cf28772a0878d343": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Currently there is no documented medical",
+      "sha256": "07b92f19eb4d261a112ae7d0ef8971147a34e8c533926c2f18dad01d986a6379",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1151",
+          "firstSix": "Statins have not demonstrated a regression",
+          "sha256": "e14f15f878f5ee736b4aa5d74b1474cae905e9fe1aad5280e875122e7022e129"
+        }
+      ]
+    },
+    "study/75s/sentence/93829941bbe6643d8754@93829941bbe6643d875477dcf2f9371674bef0fec200bdbbd9b4ace7faae2e81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "TABLE 75-5 SEVERITY OF AORTIC REGURGITATION",
+      "sha256": "ce31467ca2966821b09fa418c85679004d545c68d9261926ce089988875d8683"
+    },
+    "study/75s/sentence/941ad1b48d6aeaf3175d@941ad1b48d6aeaf3175d2b2b5fa8ed4d771d33f8d5b4eb5100c6e4438a713d03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Patients with an INR between 5",
+      "sha256": "8ae71fdab770b5a234a6a70f268b35e0f09b55f1a023d47951c4b1d5029f62ed"
+    },
+    "study/75s/sentence/9747f39ca731d1d2417f@9747f39ca731d1d2417f14165c510b8f4a51d49d3d874619941c124f8daa63ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Patients who are asymptomatic by history",
+      "sha256": "cfaa42b64226d0f9d4b60e0167e7644dbe7edcdd93571775be52bfc24e65d8cd"
+    },
+    "study/75s/sentence/980fd240797c575d3e1b@980fd240797c575d3e1bddc272f588160bd1595afd2bdfbb194cea039ca7eaad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Stentless valves do not have the",
+      "sha256": "8eae740117f7c6e45ff6a1180a725fcf12798109e694d821b97ede48d3d40307"
+    },
+    "study/75s/sentence/995e18a6d36414886456@995e18a6d3641488645655126681d144d007e21bd27d1529589fa78015eb6563": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Similarly in patients with moderate stenosis",
+      "sha256": "5930815c0f0ab3eba43463533a1f4221e9acb8e8cbe84cd4db52abf80fd963be"
+    },
+    "study/75s/sentence/9ab38cbf3f51290d4559@9ab38cbf3f51290d4559003c724acaffdc213042d505f2ae70e7810de4194a19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "TABLE 75-12 PREOPERATIVE RISK ASSESSMENT LOW",
+      "sha256": "f69f5b99681a594d8e3dcca6e82fc0fde9c04f05e46938d59c9a0ea62eb6c25a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1153",
+          "firstSix": "In symptomatic patients with prohibitive SAVR",
+          "sha256": "4db612313246053f33f7c6c67c1584d0d1e016f87bc1aff07527f2aae00b864d"
+        }
+      ]
+    },
+    "study/75s/sentence/9b4f800eff851bc3c58d@9b4f800eff851bc3c58d083b88a43ce2fc4fd206b91df497bbff4559b507d5e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "It is contraindicated in acute aortic",
+      "sha256": "9125d7468a1345087684e91352f5a34bf1887148e47bbddbc60397e3d6e32f7f"
+    },
+    "study/75s/sentence/9d78f74cc878d9592c0f@9d78f74cc878d9592c0f60acbf6c603ec9645fc4babb53392b44149991c47cd9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "A high-pitched or holosystolic apical murmur",
+      "sha256": "dacf2f58f6cd83d4f1c2708c160d050e8fa50c217c5567571769e8d489b09038"
+    },
+    "study/75s/sentence/9d9249d40c85265213ae@9d9249d40c85265213ae4057800d9b52f8782a2873b7a9dae5089784b4080af0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "TABLE 75-6 RECOMMENDATIONS FOR SURGERY IN",
+      "sha256": "ce7e01f9ce7ae24f4086a103a233d2befdefb078c8c975cce899ce504065c4fe"
+    },
+    "study/75s/sentence/9ee209b56ccc74ff1c74@9ee209b56ccc74ff1c74738ec2787613a8c49a5de1d0636b330efd9b91cdd52a": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "EF 55 שטח מסתם0.8 ס מ2",
+      "sha256": "38c02f31e1dd8abb72fb0e8faebf57158a1df194ae4c1e33055849f466c8d20c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
+          "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549"
+        }
+      ]
+    },
+    "study/75s/sentence/a04f8ac111afe34d9a31@a04f8ac111afe34d9a31f56e40bec3069581b32288d8129aec0777394c7a0ddf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "A study of 292 patients older",
+      "sha256": "f15a9f0da3e281fe768a29c419007ee3f35caefe671d42e94e81420f4ed61e69"
+    },
+    "study/75s/sentence/a2c004499e210b43af81@a2c004499e210b43af814bb2e121a43891c118d882913452d4d19695476f639c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "TABLE 75-6 RECOMMENDATIONS FOR SURGERY IN",
+      "sha256": "ce7e01f9ce7ae24f4086a103a233d2befdefb078c8c975cce899ce504065c4fe"
+    },
+    "study/75s/sentence/a2da49464f8e76aa4209@a2da49464f8e76aa420975475d528f383dfb049f1af587d066df93ab5257b55b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1157",
+      "firstSix": "However balloon valvuloplasty is contraindicated in",
+      "sha256": "8ae423deb13f8ed0ba3a306d3701bb57288df3e975c363472e36c640dd50803a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+          "sha256": "1261a3c0061bc021f49d1cf42a22af22b0f0a8c87690d64bc3edaa92df7625fe"
+        }
+      ]
+    },
+    "study/75s/sentence/a304c8747249015a6d87@a304c8747249015a6d8701bd3cf378634f6c47dc86c8160be6c88c304f8f7d2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Close supervision and prompt termination of",
+      "sha256": "d714711386d5a0c90cacb407174ea651acd7900f94204077774ad5f74af703af"
+    },
+    "study/75s/sentence/a4c7b9fa931bee47d97b@a4c7b9fa931bee47d97b52783d6bf58c312c707fee98aad9261da2ccd852200e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "Magnetic resonance angiography MRA similarly allows",
+      "sha256": "a11a5c31a9118911fdab4095c4e0604ec02976d9a4c3cc32df5dc47d3c6e2633"
+    },
+    "study/75s/sentence/a6b11acd00da4a68194a@a6b11acd00da4a68194a829757f2e542fab117f4e6a191ec8d2d11d0473b1210": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1154",
+      "firstSix": "CT angiography is useful for the",
+      "sha256": "505c3edc4ee6c5e5e95620b7cc85a75851c1baf7b73d02540458faa75244e47b"
+    },
+    "study/75s/sentence/a6e705e9e9986a51f78b@a6e705e9e9986a51f78b4b74b2bb6e61b3c2975bdf0f236300c8cd5d20091463": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "IIb B Indications for intervention in",
+      "sha256": "655dac1182c531462770dd251c282b7283c9c44e72ff99bb235c0cca6e96ff95"
+    },
+    "study/75s/sentence/a9e76baf039e9b0a8ef7@a9e76baf039e9b0a8ef7d6e88ec30b9e5c9877279a3f9e3b491b860e04ba45f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
+    },
+    "study/75s/sentence/aaeb8128da1fdd5f9eea@aaeb8128da1fdd5f9eeaec7d45ad5b2f2e5d6347e67915254649b0692b99f853": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "The rate of deterioration is slower",
+      "sha256": "aa37afa94a4e157aa9888d67ea3bc41fe6a3bb12c34c8685d1852d9d9c017c26",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1162",
+          "firstSix": "Biological aortic valves are more durable",
+          "sha256": "9336f1e1f620178feffa6512d3181a67fa7d0e7360444acdf9f8e5388ac1ca4f"
+        }
+      ]
+    },
+    "study/75s/sentence/ac66fa4268775e6ef6c2@ac66fa4268775e6ef6c24ce78999261656d8c94802f42a1ee06899db8dc3e609": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Patients with an INR between 5",
+      "sha256": "8ae71fdab770b5a234a6a70f268b35e0f09b55f1a023d47951c4b1d5029f62ed"
+    },
+    "study/75s/sentence/acf553a8a157dea69470@acf553a8a157dea69470d1b8e7ea5086d5b1f3dba00c59e1a8f9219ffab7998a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Diuretics are discouraged if the left",
+      "sha256": "9b3d77d741e5f9b539b10c0723e1e172fb81cfecbf6ab803bc021bd2fe76f8c8"
+    },
+    "study/75s/sentence/aebf8bc3de1b335475fb@ec22134e4eb212fe7b87cc01c7046eae3c1583d8f858a363662ee7e68ec8fa86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "Patients have mild mitral stenosis if",
+      "sha256": "e27d17a8dfae12e1f3650ccbbca26a01138c8d9dc70b281981aec2035f840946",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1156",
+          "firstSix": "TABLE 75-7 ECHOCARDIOGRAPHIC FINDINGS IN MITRAL",
+          "sha256": "0a863da2d6b0feceb4f31166820f7f1d1543e08720acd7de80e529953399d2a1"
+        }
+      ]
+    },
+    "study/75s/sentence/af4d7d82a0a5de020963@af4d7d82a0a5de020963c0dae90b154c403adcfe03bb5733817f568e02c93c0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "Stress testing has a value when",
+      "sha256": "794fd3af0023d12118b9268106865103ee27a4d70a9359a8344264f49547e7f8"
+    },
+    "study/75s/sentence/af798e2aaf181f835a63@af798e2aaf181f835a635b92f4b74c462ced589901d426a26627419e3d4fab93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Patients with mechanical aortic valves without",
+      "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
+    },
+    "study/75s/sentence/b2aa81def4b0195d438f@b2aa81def4b0195d438f80f14182dffbe75124257a9e5eed480fe07b125f54e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "None and 1 index or 2",
+      "sha256": "2cde3799f7cfe39e8f3f8293f41736bfd1335c429a41975dd9b91b9a795bdf66",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1160",
+          "firstSix": "None and 1 organ system No",
+          "sha256": "29ef8471834a18a2daf8c34d8054c344247cb579dcfd0de275c859e569a9fb75"
+        }
+      ]
+    },
+    "study/75s/sentence/b2de43c5b5c3dc9c9928@b2de43c5b5c3dc9c99283882c61faf1e801caca5a6e2100b0ece66bd42f6c977": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "Mild regurgitation with normal ventricular function",
+      "sha256": "53cd0501814e5578f92bdacff7bf77d3252b0518caea54a80e8d6d191f1d0218",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1155",
+          "firstSix": "Asymptomatic patients with more severe dilatation",
+          "sha256": "d705a58f1b3b0a9ed116e7b29cfc8dab54ce0eea407b6bad13697e7764673063"
+        },
+        {
+          "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Frequency of Echocardiograms in Asymptomatic Patients",
+          "sha256": "00a0b3819b96d51cc48ca0cb09d9d3fdf37a25bb14f57adc94a16c93da337d2b"
+        }
+      ]
+    },
+    "study/75s/sentence/b322a98d0d33983e6f45@b322a98d0d33983e6f455396ddcc14367064d598ac302100ad7188cb9795870a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Prophylactic antibiotics are recommended for patients",
+      "sha256": "02dccdf30e4b0c771a2bbdc3e8339dd2f42838e0f31b3631ffba649ffb8deacc",
+      "also": [
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "I C Antibiotic prophylaxis is recommended",
+          "sha256": "a5553033c688ac105ee543f622b98bd7686969d2717c256f43dbe05814767a38"
+        },
+        {
+          "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "After surgical repair in the absence",
+          "sha256": "f41626fa4c2d1b54c9841128d57b8481e5e1fe9e25cee6230ef12fe7e4a9f474"
+        }
+      ]
+    },
+    "study/75s/sentence/b363740520b5c1eadabb@b363740520b5c1eadabbb688052ddc91efea049af9a5ce9acd26530052778412": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "Patients who remain in atrial fibrillation",
+      "sha256": "c067098a3ceb88db74506e2914f2300d32066ed738ef1004b5d3f3ebbbda5ef9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1156",
+          "firstSix": "Electrical cardioversion may be used but",
+          "sha256": "2882b0da89e535d7fb51ebc0ce54ada015a4e8240171cd19cec7061c3730026d"
+        }
+      ]
+    },
+    "study/75s/sentence/b4b361f66c5627875b93@b4b361f66c5627875b93acfd42b909822ea86ab55a4e8a71efd97c8809620cc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "A high-pitched or holosystolic apical murmur",
+      "sha256": "dacf2f58f6cd83d4f1c2708c160d050e8fa50c217c5567571769e8d489b09038"
+    },
+    "study/75s/sentence/b565184aa432085a3f25@b565184aa432085a3f25d32be0085cd1dddc8abb359bedab71940c33f601a182": {
+      "source": "Harrison 22e",
+      "locator": "p. 1867",
+      "firstSix": "Most left-sided heart murmurs decrease in",
+      "sha256": "e2badc9481413242b47e5edeb9d9df7b41cc399e7f375a320368ec5bd6f1459a"
+    },
+    "study/75s/sentence/b5f7f1d75051ffd8ce6a@b5f7f1d75051ffd8ce6a53142c0bf980d4bb7964b71d1e754a8912d8eca0812d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Direct-acting oral anticoagulation agents are not",
+      "sha256": "0860cb8de74830fd65d97919583f0119b196cd56f0ca94df10917173c9ce039b"
+    },
+    "study/75s/sentence/bb7af1a0bf881708960d@bb7af1a0bf881708960d1719703e8cde830915138e9b8f7d8d388eaba5b91cf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "Because durability of TAVR valves beyond",
+      "sha256": "3c35c2b39af34a26335027f393b0aee8ef7b7db53192748ce35e8cc55d7dcbdd"
+    },
+    "study/75s/sentence/bf3c1aeeb9e1ba7086f4@bf3c1aeeb9e1ba7086f4c0ef426b4ad0c2c6e3f17057cd12dee63d7d237d9ff6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-13 INDICATIONS FOR ENDOCARDITIS PROPHYLAXIS",
+      "sha256": "c99210a9506c0e1b301cadf3a9667d40f874556fba995445a0f2d81787229625"
+    },
+    "study/75s/sentence/bfcc4debe6a3d4d015c3@bfcc4debe6a3d4d015c34936b763b4bb1de907210cf707d71528194566ddb690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1156",
+      "firstSix": "Epidemiology The overwhelming majority of mitral",
+      "sha256": "9645745ea9a7fc37de5ae25c5f831c5e5fd9d8123b15ffac8d730cbd7b30edb2"
+    },
+    "study/75s/sentence/c2795da35f0126249b02@c2795da35f0126249b022e0c8eae9582c69298ae7547490cb482bb905b31a654": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "cAVCS 2000 in men 1200 in",
+      "sha256": "304fbbf0b08547624600424a92f3224b907590319dbd4e34d7d929ad077d298b",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "Patient with suspected AS Vmax 4",
+          "sha256": "fc031087006f1ce1fcd1df4df006634f8248e33585098d2806900df1fb0359fc"
+        }
+      ]
+    },
+    "study/75s/sentence/c41c83de434df67cc981@c41c83de434df67cc98197417cb60b8dcae647d4f816ea0541e6e7b6ed1b87e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Exercise testing may elicit symptoms in",
+      "sha256": "53693a230aa90cc7e93e110682405150ff43221a5f8cfdea03ddfffe7944e4a5"
+    },
+    "study/75s/sentence/c4497cb533bdc578b625@c4497cb533bdc578b6255b9823db97be44976f8c55498041329f3ec229da8998": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "The hospital clinician should also be",
+      "sha256": "6c5c5bdec654561c9e4b7ecd7285d9cd0a025c624d518687e7b5400a9ec0f1ee"
+    },
+    "study/75s/sentence/c5681dfaf79554a5f1e2@c5681dfaf79554a5f1e24624a05777afdc00221ae3f21483d7418944a022b11b": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline-corrected-ehad193.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "bCephalosporins should not be used in",
+      "sha256": "3d9e1914654193d0d20cfca66a903ee804c86aac406b4f19f647ac8d2e28bb0a"
+    },
+    "study/75s/sentence/c58ce2d59bce6fb1254b@c58ce2d59bce6fb1254b56f553faf038650b53b6f6994b0dccb1232d2495f2d3": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "bHigh flow may be reversible anaemia",
+      "sha256": "33da6ac20398d03d63dad90000a1614b8656e48166c6bb96e9f984a4a7eb9c74",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Patients with discordant normal-flow low-gradient AS",
+          "sha256": "36cf7abb64e834db0b9dda8475488d5a3e67c7f353dc49dd3f37ff4cdf0a9b48"
+        }
+      ]
+    },
+    "study/75s/sentence/c651cdf2d129835b9a2c@2534c5a233bed2ac2fc15f3f2e1f537f4f29ef75a15d4d327717afc043537a61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "TABLE 75-10 SEVERITY OF MITRAL REGURGITATION",
+      "sha256": "1261a3c0061bc021f49d1cf42a22af22b0f0a8c87690d64bc3edaa92df7625fe",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2054",
+          "firstSix": "Calcification of the mitral annulus may",
+          "sha256": "9d78feeb8ce7ebbdd95bc1cf90d52fda53f25c6d5d94caf4d9d189a9bd171021"
+        }
+      ]
+    },
+    "study/75s/sentence/c6c13bf4047d140cc58b@c6c13bf4047d140cc58b6029eea8ff02e0db618637ba799a195fae1311420efd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Clinical Presentation Aortic stenosis has a",
+      "sha256": "5087865b2a94ddbf49fe0ac8856e55c1677c9cbb652e79ca438794dddba42557",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1867",
+          "firstSix": "Two exceptions are the systolic murmur",
+          "sha256": "f5133f16faa15401c27475c86946c48bd65fadf649153d6b5c89be0b8591b873"
+        }
+      ]
+    },
+    "study/75s/sentence/c9541593fa89f4da35eb@c9541593fa89f4da35eba51b1f068e4deb26bf31ef49d249f782e1e7a39540f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
+      "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549"
+    },
+    "study/75s/sentence/c99f4f04a63fc7b89af6@c99f4f04a63fc7b89af696aea3cb07fa3f4cd084037c8576d0174b4c79652160": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "All patients should be considered for",
+      "sha256": "7d63c2174bf6574b2ea55e79c273eb03cd26e7ddd2287e69a317811dabf1f219"
+    },
+    "study/75s/sentence/ca56410574bf355fd824@ca56410574bf355fd824b3ab356b14eaba2dec6fcbfb75c851c47e9eb36e4f6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Unfortunately older adults often move into",
+      "sha256": "852372520b63cbfda37177cb4a9aeed5aafd3da825e298064f448e87500494fc"
+    },
+    "study/75s/sentence/cb8959af614d8cdc9e86@a16a413e9b24b8133592289e840d82ee0ba991eb7f2f0180cee382aa738af92a": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "Stages of MS Stage Definition Valve",
+      "sha256": "63795c9480c9178e99d83ce341880c2dbab04bcb303c4875c6f206f23381a657"
+    },
+    "study/75s/sentence/ccab02820a51f7199698@ccab02820a51f7199698d65392a1a1b9051d3606c55c7d59ab3ef0c2fccb312b": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In addition prophylaxis should be reserved",
+      "sha256": "d45407b8fef62c1fd88c42b3dc98e8c89848377a7ab763287886ef935d137abe"
+    },
+    "study/75s/sentence/cef9b3e932ef783c7d4e@cef9b3e932ef783c7d4e7e77e7d4e23dc8ac2e7e87491eb357bffbd2f7d53fa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "study/75s/sentence/cfaf7f0318596f3b0a81@cfaf7f0318596f3b0a81fc80f99bfe9c9f8b9fc13762d793f65e9ded62524179": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Direct-acting oral anticoagulation agents are not",
+      "sha256": "0860cb8de74830fd65d97919583f0119b196cd56f0ca94df10917173c9ce039b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1161",
+          "firstSix": "Patients with mechanical valves require lifelong",
+          "sha256": "b22e55e1a2f2cc0274b44d6ce99aaddf0d219efa4918a6941a06a2f5a7620be7"
+        }
+      ]
+    },
+    "study/75s/sentence/d1051c92625b421cfb56@d1051c92625b421cfb564f7029dffd583821d506071b8457fb0b399476dad6fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "However the rates of paravalvular leak",
+      "sha256": "0b2e19886470277f37aba1880127683b478ec4f203a1751f80c9f0d71b9a6d34",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1154",
+          "firstSix": "However the most obvious physical findings",
+          "sha256": "ae7bd55cccb34f59a9b213e94d5dc6f4c16dc10c61db5b4338998e52ceaae316"
+        }
+      ]
+    },
+    "study/75s/sentence/d1e52959df31f92891aa@d1e52959df31f92891aabe5e5d9c4836c152e9360c2c621f668cf683ab6b8a94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1157",
+      "firstSix": "Symptomatic patients or patients with pulmonary",
+      "sha256": "0eb1f4acfcc35bbe7e439d49e05cc72cee704ce72a5bee7686a6467bb1ec25d5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1157",
+          "firstSix": "The selection of patients for this",
+          "sha256": "d8544046fed779d94ba489ede2427db616f35b58e035e9a893cb2af917e7c82c"
+        }
+      ]
+    },
+    "study/75s/sentence/d2d28c63b8793c5a6a5b@d2d28c63b8793c5a6a5bd92b8b2d4c06a6a4d9d1b56d16528906d4790c9caf63": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C TAVI is recommended in",
+      "sha256": "ab65371bb326c47da65cde1b5e4a3022128e7a961d4680ba488acc5dcdc84657",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "TAVI is recommended as the primary",
+          "sha256": "522272e96af0c41bb128c7a84b03209881bd5ae6aebeae2cecb332028f05967f"
+        }
+      ]
+    },
+    "study/75s/sentence/d84cf39dbc9a5bbf3ab7@d84cf39dbc9a5bbf3ab7f92feda4c408633de34714c38a4b1a4faa246ca6db51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1162",
+      "firstSix": "Patients with mechanical aortic valves without",
+      "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
+    },
+    "study/75s/sentence/d9c514d96f3d58e40b6b@d9c514d96f3d58e40b6b3a62e69f6deb52923ddcff890220a1ae23e2700b70b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Impaired platelet function and decreased levels",
+      "sha256": "4009dc1f5055f3fc662aafb292059e72fbe29bb8804578bb2bf9bcec5bb5dc7a"
+    },
+    "study/75s/sentence/da98004b332b42c20cd8@da98004b332b42c20cd81ad8cd09d14177b2727a1efc5a9325d858a6c0a9a9fc": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Low-flow low-gradient AS with preserved LVEF",
+      "sha256": "dccc3319c8e56ead3b23d9b363d16a6af4f1953e8fc2c929adc93b30a0355a6d",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Low-flow low-gradient AS with reduced LVEF",
+          "sha256": "4f7476f33eaa2d9db6d9f2835a0f14ce84f47aeef80a8631ea2add2326f18a5f"
+        }
+      ]
+    },
+    "study/75s/sentence/db73027aabb0bc3d8ea1@97093877fce20d960e1c42adfcd64247154322c6009e1ec825232ba4dfb61345": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Patient with AR Significant aortic root",
+      "sha256": "c9c71eb2d406c38a5f7969f79fed8f936f0e3c570f968aae70a397fd65e99939"
+    },
+    "study/75s/sentence/dc992e3b1238b3ff5a4c@dc992e3b1238b3ff5a4c9dfbdf59b4111d3422bbc05b59aafe1402b940e90d63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545"
+    },
+    "study/75s/sentence/ddbe989c15b3d1745627@ddbe989c15b3d17456270615df624c86728d5245c41ca4458bed6a13d1c394b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1866",
+      "firstSix": "The murmur associated with acute severe",
+      "sha256": "7916930af7cd4091d9699c19a6f7865644948327dc020447044af17716d38c06"
+    },
+    "study/75s/sentence/de001953aeeb4b64f6de@de001953aeeb4b64f6de852a67136a5e3683fa5aafd7a66dcac678ef8539209b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Evaluation The American Heart Association recommends",
+      "sha256": "0db778f4975aae2b41e26eec87051a61fc0469ceb70f06dc9083eab67dff0dfd"
+    },
+    "study/75s/sentence/df72f4f69bdfca34dbc5@df72f4f69bdfca34dbc5e56d8051657abdfd49992fe421f54ac574d14e49f4b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "The three classic symptoms are angina",
+      "sha256": "ce4f602e77312d42d5b57ee79b1528c77bc1ccf5aecfb6eb702fe73eaf19d1a6"
+    },
+    "study/75s/sentence/e03e2edc0f8a33a91b1d@e03e2edc0f8a33a91b1df3b0d5a57fb7e61c5c10304efb6a08a556faa512d6c7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "cSkin minor eye surgery including cataract",
+      "sha256": "09d58a2238096eb7dde940dc9b2f3b805b18a27bbe31cf290fca5fd81e532060",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 60",
+          "firstSix": "Table 11 Peri-operative management of antithrombotic",
+          "sha256": "e1a24a8f0cec0d8f2bf000bf2c4093aba7693e2a7fb9b64e2a61431cc93b34ae"
+        }
+      ]
+    },
+    "study/75s/sentence/e076ba00c16170dab248@e076ba00c16170dab2484d93ad49b881f9bb86940454c7b9adaed31d8dc8e326": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1158",
+      "firstSix": "Therefore intervention is often delayed until",
+      "sha256": "10dcfb5ebd643ebca6107aaab091802f8e2dcf5b6e82b4650de98c3653d74ecf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "Atrioventricular groove disruption is a rare",
+          "sha256": "1150ee827ad47b3dd522d76193c58f75637a1f12bb06c580ceecaa27ca3437ec"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1158",
+          "firstSix": "It is almost exclusively seen with",
+          "sha256": "038724f36ff7874f5ffa4e0c742a3fd14e58de3ac7c30072f6d76ef9c08bb625"
+        }
+      ]
+    },
+    "study/75s/sentence/e1398c9624f042c7c754@e1398c9624f042c7c754b4db97baf1e05812ed42a9818421eeb289cd42c4851f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "On average the probability of a",
+      "sha256": "b9bcb28a78362486f77472513d98b9a25e1beed45bcedeb1e9adf9a6096e02bc"
+    },
+    "study/75s/sentence/e3025e4ac40d768f48ff@e3025e4ac40d768f48ff21b8692c91738a62f572e63b0c2f74f85f617d1a19f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "TABLE 75-11 SURGICAL RECOMMENDATIONS FOR MITRAL",
+      "sha256": "0b77c950cff957a3e56be18a365776a0a1f46b4d6b29444592a815f0d648900a"
+    },
+    "study/75s/sentence/e39aa9e6b6ae178fca90@e39aa9e6b6ae178fca90d656f520d9d40c3c512acfe718127f4d5edac023494e": {
+      "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In addition prophylaxis should be reserved",
+      "sha256": "d45407b8fef62c1fd88c42b3dc98e8c89848377a7ab763287886ef935d137abe",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "ב חולה זה אין צורך בטיפול",
+          "sha256": "8ed35ba888ad586f274b319c7af318c9b25f568a066c54c3b405adc4829fbb80"
+        }
+      ]
+    },
+    "study/75s/sentence/e6584d95c62aaf01e866@e6584d95c62aaf01e866cb989e01a401368c6944c6fa37945e7eaf6b8ab9fe49": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 60",
+      "firstSix": "Recommendation Table 15 Recommendations for the",
+      "sha256": "b3a4bbac43ed536f9dd18d9514bbb55ad110fd15a2c2d12e8df8abfe56f7a5ee",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 60",
+          "firstSix": "eMHV in mitral or tricuspid position",
+          "sha256": "476ff22bc706c84a8018224e62721eb4e8348098a0bbbc094d26953366c0e911"
+        }
+      ]
+    },
+    "study/75s/sentence/e88989a6943b26f40742@e88989a6943b26f407429da23027184a2d10d556aeb3c5bcd7e7ee2ee72037e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1150",
+      "firstSix": "Older women are prone to develop",
+      "sha256": "890ebb1f6c66b2054f17b1936a7b20ab5cad5ca82cd3df6832e27bf970054ad0"
+    },
+    "study/75s/sentence/e98c1615153559356f6b@e98c1615153559356f6b651515b14ebee641a4af80bd784ff51055633352e3df": {
+      "source": "guidelines/PubMed-28693934-Afilalo-2017-FRAILTY-AVR-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Frailty as measured by the EFT",
+      "sha256": "d5b50e4c95582d9d7b5aadcb0cd427f647d15c5b4d9efe3df5979da848648d3b",
+      "also": [
+        {
+          "source": "guidelines/PubMed-28693934-Afilalo-2017-FRAILTY-AVR-abstract.txt",
+          "locator": "section: CONCLUSIONS",
+          "firstSix": "A brief 4-item scale encompassing lower-extremity",
+          "sha256": "63d0e416f0f057938618411f916baef6cd117efd9510e26daa2944cfa949aa06"
+        }
+      ]
+    },
+    "study/75s/sentence/ebbe4d7f455e7d113af2@ebbe4d7f455e7d113af28068798082c301fcdf658a85de35550e6d09ebfeaf83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "None and 1 organ system No",
+      "sha256": "29ef8471834a18a2daf8c34d8054c344247cb579dcfd0de275c859e569a9fb75"
+    },
+    "study/75s/sentence/ec6bab782d196c00b0c6@ec6bab782d196c00b0c6e0f994ef78336191cd1119a6570af90f8538a882b6b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "Asymptomatic patients with severe organic regurgitation",
+      "sha256": "d1fe8848aa36e98412b8f9ed798fa131efded5c96ad533761887e7720c157198",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1159",
+          "firstSix": "echocardiograms every 3 to 5 years",
+          "sha256": "6ee57891196427fc56715c4adc51732e5de6f641395af33b97b90217329986d6"
+        }
+      ]
+    },
+    "study/75s/sentence/ed629351815992589601@ed629351815992589601c54726570b4ed9e20cfc8c9c72c32c668a0dc5731189": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "Epidemiology Aortic stenosis is present in",
+      "sha256": "9f125208f5678a1766dd5f0891eb49ce44c16a1d0ee02816945ad59b7e0dd19c"
+    },
+    "study/75s/sentence/f1333a9c3c80d520ce08@f1333a9c3c80d520ce088c027a404a0b846ce481c6cb5a93997e09ae2000480b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1149",
+      "firstSix": "Although bicuspid valves are relatively common",
+      "sha256": "3e19de2ce1b8007acb19507f6f28cb14feac40b24ca4da8b6bc4934548089d96"
+    },
+    "study/75s/sentence/f18ae6da853a9fbd4052@f18ae6da853a9fbd4052ec8ee7ca7f19108011f6f93585d7543a4b59cad4ad38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Due to the increased risk of",
+      "sha256": "5a3fb4dc23806991901250d2a46eefa62aa730469e4eee2fb18cfc11ddd66a2e"
+    },
+    "study/75s/sentence/f7e19b3dc0e7d1436847@f7e19b3dc0e7d143684752607ce5c0b1317dbead89afa72714ca8b1432b195f6": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "מין זכר ב",
+      "sha256": "c547e549f98a624ddefc0ab3769e2069bc3c9defd81ec7536ddbdf47104c9b3e"
+    },
+    "study/75s/sentence/fb4eda1c1c7fbfdc05dd@fb4eda1c1c7fbfdc05dd7332dc69ee35e2e3e5fe47e7bde7af7f2e280a88dfb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "Patients at risk of endocarditis should",
+      "sha256": "67588dd641387ed819cc9e61271e88744c8905e6634186e5b144d81ecc5bcf23",
+      "also": [
+        {
+          "source": "guidelines/AHA-2026-prevention-of-infective-endocarditis-wallet-card.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "In addition prophylaxis should be reserved",
+          "sha256": "d45407b8fef62c1fd88c42b3dc98e8c89848377a7ab763287886ef935d137abe"
+        }
+      ]
+    },
+    "study/75s/sentence/fb95719189dd9641c699@fb95719189dd9641c699c0fc70809345be7a51950dec844264934bebc5543a93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1160",
+      "firstSix": "However restoration of life expectancy following",
+      "sha256": "ec1236d9d0235eb53be190e965750d54b935c2b89007c8c414edd77a8111036e"
+    },
+    "study/75s/sentence/fbb05da9071a7f4115b7@fbb05da9071a7f4115b7df239e0374d58a291e3951dee01e3e9172afb2aac059": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1161",
+      "firstSix": "TABLE 75-14 ENDOCARDITIS PROPHYLAXIS ANTIBIOTIC RECOMMENDATIONS",
+      "sha256": "a29c2dbdcd2aa47450569cde1012b1a1b4a24a260d2212637905f5814ace58e6"
+    },
+    "study/75s/sentence/fce75cd9f89f677ba850@fce75cd9f89f677ba850666771059868e491b6bee3a3f293e4300649c4daddef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1155",
+      "firstSix": "primarily indicated for patients who are",
+      "sha256": "60915ec86e32163d7cdb0d40d4340054571a735a6a89e04f32aa0891d2b8f251"
+    },
+    "study/75s/sentence/fe887061d5538ce8af71@fe887061d5538ce8af71675980d9d94494860d9b8bf3325ff5d16165538a8d3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
+      "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "Markedly elevated BNP/NT-proBNP levels more than",
+          "sha256": "67e1d89456845015e7bb55af652c45896d9d439b1c3593060fb0f89eb57ede91"
+        }
+      ]
     }
   },
   "corrections": {
@@ -496023,8 +497505,8 @@
       "change": "8227a26eb9502a583928166203bdebc402a6e5ab00803669dbf704c2358f14e4"
     },
     "study/75s": {
-      "issue": "lost-facts-2612/75s",
-      "change": "a0ed54d97661d234f24ee003699c3cc0c708c345adba50f00f1fb9ea98001d05"
+      "issue": "summary-2612/75s",
+      "change": "24a80a2c78218c96ec3ed101203714f149c78d6256da5634772a2ac7ea23ec19"
     },
     "study/78s": {
       "issue": "lost-facts-2612/78s",
