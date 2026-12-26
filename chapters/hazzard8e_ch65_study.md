@@ -209,7 +209,7 @@ no: Unipolar depression therapy appropriate</code></pre>
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Maintenance duration after first episode** | **No fixed period:** reassess benefit at every visit; a single episode needs little perpetual maintenance medication; continue indefinitely only after multiple past episodes or when depression returned in relation to stopping [[p. 1016](?chapter=65#p1016)]. | Approximately **1 year** after first episode. Extend or lifelong after a second or third episode; one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine |
+| **Maintenance duration after first episode** | **No fixed period:** reassess benefit at every visit;<br>a single episode needs little perpetual maintenance medication;<br>continue indefinitely only after multiple past episodes or when depression returned in relation to stopping [[p. 1016](?chapter=65#p1016)]. | Approximately **1 year** after first episode.<br>Extend or lifelong after a second or third episode;<br>one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine |
 | **Citalopram 20 mg/day age cutoff** | **>60 years** (≤20 mg/day) [[p. 929](?chapter=60#p929)] | **>65 years** (FDA guidance: max 40 mg/day ≤65 yr, max 20 mg/day >65 yr; notes directive does not formally extend to escitalopram and most real-world data show rare QTc prolongation) |
 
 - **SSRI adverse effects and monitoring (Box 22.6):**

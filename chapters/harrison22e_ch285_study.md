@@ -63,7 +63,7 @@ Rule-in NSTE-ACS patients require hospitalization (preferably on a specialized c
 
 | Anti-ischemic drug (Table 285-3, pp. 2109–2110) | Acute indication & dosing | When to AVOID (contraindications) |
 | :--- | :--- | :--- |
-| **Nitrates** | **SL/buccal NTG 0.3–0.6 mg** (up to 3 doses q5min); if persistent, **IV NTG 5–10 μg/min** (nonabsorbing tubing), ↑ by 10 μg/min q3–5min to relief, SBP <90 mmHg, or max **200 μg/min**; switch to oral/topical after **12–24 h** pain-free. Indicated for angina, uncontrolled HTN, HF/pulmonary edema, or vasospasm | **Recent PDE-5 inhibitor** (**sildenafil or vardenafil <24 h**; **tadalafil <48 h**), **hypotension**, **right ventricular infarction**, **severe aortic stenosis** |
+| **Nitrates** | **SL/buccal NTG 0.3–0.6 mg** (up to 3 doses q5min);<br>if persistent, **IV NTG 5–10 μg/min** (nonabsorbing tubing), ↑ by 10 μg/min q3–5min to relief, SBP <90 mmHg, or max **200 μg/min**;<br>switch to oral/topical after **12–24 h** pain-free.<br>Indicated for angina, uncontrolled HTN, HF/pulmonary edema, or vasospasm | **Recent PDE-5 inhibitor** (**sildenafil or vardenafil <24 h**; **tadalafil <48 h**), **hypotension**, **right ventricular infarction**, **severe aortic stenosis** |
 | **Beta blockers** | Initiate early for ischemia (oral target **HR 50–60 beats/min**; IV option in severe ischemia); continue chronic therapy | **PR >0.24 s**, **2nd/3rd-degree AV block**, **HR <50 beats/min**, **SBP <90 mmHg**, **shock or Killip III–IV HF**, **severe reactive airways disease** |
 | **Calcium channel blockers** | **Verapamil or diltiazem** for persistent ischemia despite nitrates + beta blockers, beta-blocker contraindications, or vasospastic angina | **SBP <90 mmHg**, **pulmonary edema**, **LV dysfunction** (verapamil/diltiazem); **avoid short-acting nifedipine** |
 | **Morphine** | **IV 1–5 mg q5–30min** only if severe angina persists despite 3 SL NTG doses or maximal anti-ischemic therapy | Hypotension, respiratory depression, confusion/obtundation; **delays absorption and blunts oral P2Y₁₂ antiplatelet effect** |
@@ -74,7 +74,7 @@ Rule-in NSTE-ACS patients require hospitalization (preferably on a specialized c
 | :--- | :--- | :--- |
 | **Aspirin** | **150–325 mg PO** (non-enteric) or 75–250 mg IV load → **75–100 mg/d** maintenance | First-line for all unless severe active bleeding or aspirin allergy |
 | **Clopidogrel** *(oral irreversible P2Y₁₂ prodrug)* | **600 mg** load (PCI) or **300 mg** (no PCI) → **75 mg/d** | DAPT vs aspirin alone yields **20% RRR** in CV death/MI/stroke (+**1% absolute** major bleeding); **up to 1/3** have inadequate response (*CYP2C19* variant → switch to prasugrel/ticagrelor if recurrent event) |
-| **Prasugrel** *(oral irreversible P2Y₁₂)* | **60 mg** load (post-angiography, pre-PCI) → **10 mg/d**; **reduce to 5 mg/d if age >75 y or weight <60 kg** | Superior to clopidogrel in PCI (more bleeding); give **only after coronary anatomy is known**; **contraindicated in prior stroke/TIA** or high bleeding risk |
+| **Prasugrel** *(oral irreversible P2Y₁₂)* | **60 mg** load (post-angiography, pre-PCI) → **10 mg/d**; **reduce to 5 mg/d if age >75 y or weight <60 kg** | Superior to clopidogrel in PCI (more bleeding);<br>give **only after coronary anatomy is known**;<br>**contraindicated in prior stroke/TIA** or high bleeding risk |
 | **Ticagrelor** *(oral reversible P2Y₁₂)* | **180 mg** load → **90 mg bid** *(reduce to **60 mg bid** after 1 y if extended)* | Superior to clopidogrel (reduces CV death, total mortality, MI) in **both invasive and conservative** strategies; transient **dyspnea** |
 | **Cangrelor / GP IIb/IIIa** *(IV at PCI)* | Cangrelor: 30 μg/kg bolus + 4 μg/kg/min (2 h or PCI). Eptifibatide / tirofiban per Table 285-4 | Routine early GP IIb/IIIa **not** recommended; reserve for **high thrombus burden or thrombotic PCI complications** |
 | **UFH** | **70–100 U/kg** (max **5000 U**) IV bolus + **12–15 U/kg/h** (target ACT 250–300 s) | Mainstay in both invasive and conservative strategies |
@@ -118,7 +118,7 @@ Coronary angiography timing is driven strictly by hemodynamic/clinical stability
 | Rest angina duration / recent-onset window for NSTE-ACS | >10 min at rest; onset within 2 weeks | p. 2106 |
 | Superficial plaque erosion share of ACS | ≥1/3 of cases | p. 2106 |
 | Angiographic extent in NSTE-ACS (LM / 3V / 2V / 1V / none) | <10% / ~35% / 25% / 20% / 10% | p. 2106 |
-| TIMI risk score and event rate | Age ≥65 years, ≥3 coronary risk factors, known stenosis ≥50%, aspirin in the last 7 days, ≥2 anginal episodes in 24 hours and elevated cardiac markers. Count ST deviation **≥0.5 mm**. See the TIMI table above for the 14-day event rates by score. | <span class="study-source-link">p. 2107 · 2022. ACC/AHA 2025, Table 5</span> |
+| TIMI risk score and event rate | Age ≥65 years, ≥3 coronary risk factors, known stenosis ≥50%, aspirin in the last 7 days, ≥2 anginal episodes in 24 hours and elevated cardiac markers.<br>Count ST deviation **≥0.5 mm**.<br>See the TIMI table above for the 14-day event rates by score. | <span class="study-source-link">p. 2107 · 2022. ACC/AHA 2025, Table 5</span> |
 | New ST depression prevalence / specific T-wave inversion depth | ~1/3 of NSTE-ACS / ≥0.3 mV | p. 2108 |
 | Troponin peak & rapid rule-out hsTn timing | Peaks 12–24 h; 0 h and 1 h (and 3 h if needed) | pp. 2108–2109 |
 | Early 30-day mortality / 1-year recurrent ACS in NSTE-ACS | 1–10% / 5–15% | p. 2108 |
@@ -126,7 +126,7 @@ Coronary angiography timing is driven strictly by hemodynamic/clinical stability
 | Beta-blocker target HR & avoidance cutoffs | Target 50–60 beats/min; avoid if HR <50, SBP <90, PR >0.24 s | pp. 2109–2110 |
 | Aspirin load / maintenance & prasugrel geriatric maintenance | Aspirin: load 150–325 mg orally, then 75–100 mg/d. Prasugrel: 5 mg/d if age is over 75 years or weight under 60 kg. | <span class="study-source-link">p. 2110</span> |
 | Enoxaparin renal dose adjustment cutoff | 1 mg/kg SC once daily if CrCl <30 mL/min | p. 2110 |
-| DAPT standard / minimum de-escalation / AF + PCI triple window | DAPT should preferably continue for 12 months. De-escalation is not recommended in the first 30 days after ACS. In AF, stop aspirin at discharge or 1 week. At the latest, stop it 1 month after PCI, unless ischemic risk is very high. | <span class="study-source-link">pp. 2111–2112</span> |
+| DAPT standard / minimum de-escalation / AF + PCI triple window | DAPT should preferably continue for 12 months.<br>De-escalation is not recommended in the first 30 days after ACS.<br>In AF, stop aspirin at discharge or 1 week.<br>At the latest, stop it 1 month after PCI, unless ischemic risk is very high. | <span class="study-source-link">pp. 2111–2112</span> |
 | Invasive timing cutoffs (Very High / High Risk; GRACE cutoff) | <2 h (Very High Risk); <24 h (High Risk, GRACE >140) | p. 2111 · 2026 |
 | Long-term post-ACS LDL-C target | <55 mg/dL | p. 2112 |
 | Vasospastic angina 5-year survival / MI incidence | ~90–95% / up to 20% | p. 2112 |

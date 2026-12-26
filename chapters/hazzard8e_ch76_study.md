@@ -309,8 +309,8 @@ Start and titrate all four foundational classes when tolerated. Core guideline-d
 
 | Drug class | Start → target dose | Contraindications & limits | Monitoring & key caveats |
 |---|---|---|---|
-| **Beta blockers** (carvedilol, metoprolol succinate, bisoprolol) | Carvedilol 3.125–6.25 → 25–50 mg twice daily; metoprolol succinate 12.5–25 → 100–200 mg daily; bisoprolol 1.25–2.5 → 10 mg daily | Severe decompensated HF, significant bronchospastic lung disease, resting HR <50/min, systolic BP <90–100 mm Hg, >1st-degree heart block, intolerance | Titrate at ~2-wk intervals; slows HR; benefit is drug-specific (also nebivolol at ≥70 y); early fatigue usually resolves |
-| **ACE inhibitors** (captopril, enalapril, lisinopril, ramipril) | Start low (captopril 6.25–12.5 mg three times daily, enalapril 2.5–5 mg twice daily) → captopril 50 mg three times daily; enalapril 10–20 mg or quinapril 40 mg twice daily; lisinopril 20–40 mg, ramipril 10 mg, fosinopril 40 mg, or trandolapril 4 mg daily | Down-titrate or stop if symptomatic hypotension, persistent creatinine rise ≥1 mg/dL, or potassium >5.5 mEq/L; combining with an angiotensin receptor blocker (ARB) is not recommended | Check BP, renal function, potassium; dry cough causes stop in 5%–10%; lower doses may be used (benefits may be attenuated) |
+| **Beta blockers** (carvedilol, metoprolol succinate, bisoprolol) | Carvedilol 3.125–6.25 → 25–50 mg twice daily;<br>metoprolol succinate 12.5–25 → 100–200 mg daily;<br>bisoprolol 1.25–2.5 → 10 mg daily | Severe decompensated HF, significant bronchospastic lung disease, resting HR <50/min, systolic BP <90–100 mm Hg, >1st-degree heart block, intolerance | Titrate at ~2-wk intervals;<br>slows HR; benefit is drug-specific (also nebivolol at ≥70 y);<br>early fatigue usually resolves |
+| **ACE inhibitors** (captopril, enalapril, lisinopril, ramipril) | Start low (captopril 6.25–12.5 mg three times daily, enalapril 2.5–5 mg twice daily) → captopril 50 mg three times daily;<br>enalapril 10–20 mg or quinapril 40 mg twice daily;<br>lisinopril 20–40 mg, ramipril 10 mg, fosinopril 40 mg, or trandolapril 4 mg daily | Down-titrate or stop if symptomatic hypotension, persistent creatinine rise ≥1 mg/dL, or potassium >5.5 mEq/L; combining with an angiotensin receptor blocker (ARB) is not recommended | Check BP, renal function, potassium;<br>dry cough causes stop in 5%–10%;<br>lower doses may be used (benefits may be attenuated) |
 | **ARBs** (valsartan, candesartan, losartan) | Valsartan 20–40 → 160 mg twice daily; candesartan 4–8 → 32 mg daily; losartan 25–50 → up to 150 mg daily | Hypotension, renal insufficiency, hyperkalemia; combining with an ACE inhibitor is not recommended | Alternative if ACE-inhibitor cough or intolerance; no bradykinin cough; start low, go slow |
 | **ARNI** (sacubitril/valsartan) | Start 24/26 mg twice daily and uptitrate (unless on high-dose ACE inhibitor or ARB) | Mandatory ≥36-h washout after ACE inhibitor (angioedema risk); caution with low systemic BP | Cut cardiovascular (CV) death or HF admission 20% vs enalapril; more hypotension and angioedema, less creatinine/potassium rise and cough |
 | **MRAs** (spironolactone, eplerenone) | Spironolactone 12.5–50 mg once daily; eplerenone 25–50 mg once daily | Serum creatinine ≥2.5 mg/dL or preexisting hyperkalemia | **No HR slowing**; check renal function and potassium in 3–14 days; spironolactone gynecomastia up to 10% |
@@ -439,9 +439,9 @@ For symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², consider semaglutide o
 |---|---|---|
 | **SGLT2 inhibitors** (EMPEROR-Preserved, *n* = 5,988; Preserved-HF, *n* = 324) | Empagliflozin (LVEF >40%) **reduced CV death or HF hospitalization** (HR 0.79, 95% CI 0.69–0.90, *p* < 0.001), mainly via fewer HF admissions regardless of diabetes; dapagliflozin improved 12-wk symptoms and exercise | Only class clearly beneficial in Hazzard trials; consider to reduce HF hospitalizations |
 | **MRAs** (TOPCAT, *n* = 3,445, spironolactone) | Neutral primary composite in LVEF ≥45% (HR 0.89, *p* = 0.14); **17% fewer HF hospitalizations** (HR 0.83, *p* = 0.04) | May benefit selected patients with HFpEF; monitor potassium closely |
-| **Beta blockers** (SENIORS EF >35% subgroup, *n* = 643; ELANDD; SWEDIC) | Neutral all-cause death/CV admission in SENIORS (HR 0.81, 0.63–1.04); no clinical or exercise gain in ELANDD/SWEDIC; observational data suggested higher HF admissions | Avoid routine use in LVEF ≥50% (worsens chronotropic incompetence); reserve for CAD or AF |
+| **Beta blockers** (SENIORS EF >35% subgroup, *n* = 643; ELANDD; SWEDIC) | Neutral all-cause death/CV admission in SENIORS (HR 0.81, 0.63–1.04);<br>no clinical or exercise gain in ELANDD/SWEDIC;<br>observational data suggested higher HF admissions | Avoid routine use in LVEF ≥50% (worsens chronotropic incompetence); reserve for CAD or AF |
 | **ACE inhibitors** (PEP-CHF, *n* = 850, perindopril) | Neutral primary death/unplanned HF admission at 1 y (HR 0.69, *p* = 0.055); 37% fewer 1-y HF admissions (HR 0.63, *p* = 0.033) | No overall mortality reduction; may be reasonable for comorbid HTN or diabetes |
-| **ARBs** (CHARM-Preserved, *n* = 3,023; I-PRESERVE, *n* = 4,128) | No mortality difference; candesartan CV death/HF admission HR 0.89 (*p* = 0.118), HF admission HR 0.85 (*p* = 0.072); irbesartan neutral (HR 0.95) | No survival gain; reasonable for comorbid HTN |
+| **ARBs** (CHARM-Preserved, *n* = 3,023; I-PRESERVE, *n* = 4,128) | No mortality difference;<br>candesartan CV death/HF admission HR 0.89 (*p* = 0.118), HF admission HR 0.85 (*p* = 0.072);<br>irbesartan neutral (HR 0.95) | No survival gain; reasonable for comorbid HTN |
 | **ARNI** (PARAGON-HF, *n* = 4,822, sacubitril/valsartan) | Did not significantly lower total HF admissions and CV death in LVEF ≥45% | Possible benefit in lower LVEF (40%–50%) and in women |
 | **Digoxin** (DIG Ancillary, *n* = 988) | No mortality effect in LVEF >45%; nonsignificant trends toward fewer HF admissions (HR 0.79, *p* = 0.09) and more unstable angina (HR 1.37, *p* = 0.06) | Not recommended except as adjunct for AF rate control |
 | **Nitrates & exploratory** (isosorbide mononitrate; RELAX, *n* = 216; ESS-DHF, *n* = 192) | Nitrates: no QoL/exercise gain and may reduce activity; sildenafil neutral; sitaxsentan +43 s median treadmill time (*p* = 0.03) without secondary gains | Not recommended in HFpEF |
@@ -643,9 +643,9 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 | Category | Precipitants |
 | --- | --- |
 | **Adherence and volume** | Dietary or medication nonadherence; excess fluid intake (including iatrogenic IV fluids) |
-| **Cardiac triggers** | Myocardial infarction or ischemia; arrhythmias (especially AF or atrial flutter); poorly controlled hypertension; valvular dysfunction; myocarditis |
-| **Systemic illnesses and stress** | Infection (pneumonia, sepsis); COPD exacerbation; pulmonary embolism; anemia; renal insufficiency; hyperthyroidism; major surgery or major life events |
-| **Offending drugs and toxins** | Alcohol or illicit drugs (especially cocaine and amphetamines); cardiac depressants (antiarrhythmics, antineoplastics); steroids; thiazolidinediones (TZDs); NSAIDs |
+| **Cardiac triggers** | Myocardial infarction or ischemia;<br>arrhythmias (especially AF or atrial flutter);<br>poorly controlled hypertension;<br>valvular dysfunction; myocarditis |
+| **Systemic illnesses and stress** | Infection (pneumonia, sepsis);<br>COPD exacerbation; pulmonary embolism;<br>anemia; renal insufficiency;<br>hyperthyroidism; major surgery or major life events |
+| **Offending drugs and toxins** | Alcohol or illicit drugs (especially cocaine and amphetamines);<br>cardiac depressants (antiarrhythmics, antineoplastics);<br>steroids; thiazolidinediones (TZDs); NSAIDs |
 | **Medication withdrawal** | Discontinuation of ACE inhibitors, digoxin, or diuretics |
 
 <p class="section-sources">Sources: Ham's 8e, p. 515</p>
@@ -671,22 +671,22 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 
 | Comorbidity | Clinical impact and management guidance |
 | --- | --- |
-| **Obesity** | Alternative cause of dyspnea; hypocaloric diet can benefit highly selected HFpEF patients; data suggest symptomatic benefit from GLP-1 receptor agonists in HFpEF |
+| **Obesity** | Alternative cause of dyspnea;<br>hypocaloric diet can benefit highly selected HFpEF patients;<br>data suggest symptomatic benefit from GLP-1 receptor agonists in HFpEF |
 | **Malnutrition** | Predicts worse HF outcomes; dietary protein supplementation is advised |
 | **COPD** | Creates diagnostic uncertainty for dyspnea and worsens HF prognosis; optimize therapy and support smoking cessation |
 | **Sleep-disordered breathing (SDB)** | Perform formal sleep assessment and refer for a sleep study if SDB or excessive daytime sleepiness is suspected; use CPAP for obstructive sleep apnea |
-| **Atrial fibrillation (AF)** | Bidirectional cause of HF; restore/maintain sinus rhythm or control permanent AF rate (~80 bpm at rest); prefer DOAC over warfarin when eligible; consider catheter ablation when AF episodes trigger HF decompensation |
+| **Atrial fibrillation (AF)** | Bidirectional cause of HF;<br>restore/maintain sinus rhythm or control permanent AF rate (~80 bpm at rest);<br>prefer DOAC over warfarin when eligible;<br>consider catheter ablation when AF episodes trigger HF decompensation |
 | **Ischemic heart disease** | Common cause of reduced LVEF; evaluate and treat symptomatic ischemia and revascularize appropriate candidates with suitable anatomy |
 | **Hypertension** | Most HF drugs lower BP; target **<130/80 mm Hg**; avoid actively lowering below **120/70 mm Hg**, though lower values from tolerated GDMT should be continued |
 | **Hypotension** | Poor prognostic sign that frequently limits pharmacologic titration |
 | **Anemia** | Often linked to iron deficiency, hemodilution, or renal dysfunction/impaired erythropoiesis; consider IV iron for symptoms and transfusion in severe cases |
-| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized); use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²); **TZDs contraindicated in NYHA class III–IV HF** |
-| **Chronic kidney disease** | Exacerbated by hypotension and low renal perfusion; limits drug doses and clearance and increases dehydration/electrolyte adverse effects; optimize RAAS inhibitor therapy |
+| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized);<br>use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²);<br>**TZDs contraindicated in NYHA class III–IV HF** |
+| **Chronic kidney disease** | Exacerbated by hypotension and low renal perfusion;<br>limits drug doses and clearance and increases dehydration/electrolyte adverse effects;<br>optimize RAAS inhibitor therapy |
 | **Stroke** | Primarily related to preexisting hypertension, atherosclerosis, and AF |
 | **Dementia** | Impairs self-care and medication/lifestyle adherence; worsening HF can further impair cognition |
 | **Viral infection** | Vaccination is encouraged |
 | **Aortic stenosis** | Diuretics relieve congestion; perform SAVR or TAVR for severe aortic stenosis |
-| **Mitral regurgitation** | Common across all HF phenotypes; may improve with volume-reducing therapy (especially CRT); consider percutaneous repair for secondary MR in eligible patients to cut HF hospitalizations |
+| **Mitral regurgitation** | Common across all HF phenotypes;<br>may improve with volume-reducing therapy (especially CRT);<br>consider percutaneous repair for secondary MR in eligible patients to cut HF hospitalizations |
 
 - **HFpEF diagnostic probability scores:** In symptomatic euvolemic patients with preserved LVEF, either the **H₂FPEF** score or the ESC **HFA-PEFF** score estimates HFpEF probability, though further evaluation (exercise echocardiography or invasive exercise hemodynamics for intermediate scores) is often needed.
 

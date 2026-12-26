@@ -87,7 +87,7 @@ The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: 
 | Test | Protocol and meaningful change | Clinical cutoffs |
 | --- | --- | --- |
 | Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 / 1.0 | `<10` predicts disability risk |
-| Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal. Under 1.0 means risk of disability and death. Under 0.6 is slow, and under 0.4 very slow. |
+| Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal.<br>Under 1.0 means risk of disability and death.<br>Under 0.6 is slow, and under 0.4 very slow. |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
 | Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |
 | Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | Each extra minute is associated with a 52% higher rate of mobility disability |
@@ -345,7 +345,7 @@ Match specific gait abnormalities to plausible causes before prescribing an orth
 | Hip | The pelvis drops on one side | The hip abductors (gluteus) are weak on the other side, in the standing leg |
 | Hip | The pelvis hikes up on the side of the swinging leg | Too little hip or knee flexion, or too much plantar flexion, of that leg |
 | Hip | The hip extends too little late in the step | Hip flexion contracture |
-| Gait pattern | Hesitation at the start, wide stance, weaving, scissoring or high variability | Hesitation suggests Parkinson disease, frontal lobe disease or normal pressure hydrocephalus (NPH). A wide stance suggests cerebellar disease or neuropathy. Weaving suggests a vestibular disorder. Scissoring and high variability suggest central nervous system (CNS) disease, such as white matter lesions or lacunar infarcts. |
+| Gait pattern | Hesitation at the start, wide stance, weaving, scissoring or high variability | Hesitation suggests Parkinson disease, frontal lobe disease or normal pressure hydrocephalus (NPH).<br>A wide stance suggests cerebellar disease or neuropathy.<br>Weaving suggests a vestibular disorder.<br>Scissoring and high variability suggest central nervous system (CNS) disease, such as white matter lesions or lacunar infarcts. |
 
 ### Sensory evaluation
 

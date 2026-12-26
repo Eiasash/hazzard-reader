@@ -215,14 +215,14 @@ Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
 
 | Organ system | Disease state / factor | Specific association with frailty |
 | --- | --- | --- |
-| **Hematology / Oncology** | AML, myelodysplasia, lymphoma, myeloma | Poorer response, increased drug toxicity, and worse survival; combining frailty with ISS stage (I/II vs III) improves prognostic accuracy; CGA is the gold standard before starting chemotherapy |
-| **Nephrology** | Chronic kidney disease (CKD) | Risk increases as CKD progresses (highest in ESRD); coexisting CKD and frailty increase falls, fractures, hospitalization, and all-cause mortality beyond either alone; in hemodialysis, worsening frailty correlates with higher inflammation and hospitalization |
+| **Hematology / Oncology** | AML, myelodysplasia, lymphoma, myeloma | Poorer response, increased drug toxicity, and worse survival;<br>combining frailty with ISS stage (I/II vs III) improves prognostic accuracy;<br>CGA is the gold standard before starting chemotherapy |
+| **Nephrology** | Chronic kidney disease (CKD) | Risk increases as CKD progresses (highest in ESRD);<br>coexisting CKD and frailty increase falls, fractures, hospitalization, and all-cause mortality beyond either alone;<br>in hemodialysis, worsening frailty correlates with higher inflammation and hospitalization |
 | **Pulmonology** | COPD | Respiratory impairment confers a **58%** higher risk of prefrailty or frailty; frailty worsens symptom burden, all-cause hospitalization, functional decline, and all-cause mortality |
 | **Pulmonology** | Lung transplant | Associated with worse exercise capacity in lung transplant patients |
 | **Pulmonology** | Interstitial lung disease (ILD) | Around **50%** are frail by CFS, with higher comorbidities and hospital complications; dyspnea severity relates more closely to concurrent frailty than to PFT severity |
 | **Critical illness** | ICU / critical illness | Higher risk of severe disability, longer hospital stays, higher discharge and 1-year mortality, highest need for palliative care assessment, ICU delirium prediction, and more decisions to limit life-support treatments |
 | **Liver disease** | Chronic liver failure / cirrhosis | Higher complication rates (ascites, encephalopathy, esophageal varices); frailty and sarcopenia worsen pre- and post-transplant outcomes |
-| **Cardiology** | Coronary artery disease | Expedites CVD onset and raises cardiovascular mortality **2–3×**; low energy expenditure, exhaustion, and slow gait speed predict new CV events; CABG still reduces mortality in both frail and nonfrail older adults |
+| **Cardiology** | Coronary artery disease | Expedites CVD onset and raises cardiovascular mortality **2–3×**;<br>low energy expenditure, exhaustion, and slow gait speed predict new CV events;<br>CABG still reduces mortality in both frail and nonfrail older adults |
 | **Cardiology** | Rhythm disorders | Higher association with atrioventricular rhythm disorders (association with AF alone remains unknown); in AF with HFrEF, frailty raises inpatient mortality, adverse CV events, and length of stay |
 | **Cardiology** | Congestive heart failure | Present in **50%** of patients across all age groups (not unique to older adults); frailty scales are encouraged in cardiac rehabilitation planning and evaluation |
 | **Endocrinology** | Cortisol | Elevated diurnal cortisol concentrations, likely reflecting failure of homeostatic control |
@@ -232,7 +232,7 @@ Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
 | **Endocrinology** | Obesity and underweight | Both obesity and underweight raise community frailty risk, whereas metabolic syndrome has not been shown to be associated with frailty; frail obese adults have lower serum albumin and lower vitamin D levels (raising osteoporosis and fracture risk) |
 | **General surgery** | Noncardiac surgery | Preoperative frailty assessment consistently predicts postoperative outcomes |
 | **Urology** | Urinary incontinence | Associated with urinary incontinence and higher post-discharge mortality |
-| **Urology** | Prostate and urologic surgery | Higher mortality, ICU complications, and length of stay after radical cystectomy, TURP, and other urologic procedures; predicts major 30-day postoperative complications; association with BPH remains unknown |
+| **Urology** | Prostate and urologic surgery | Higher mortality, ICU complications, and length of stay after radical cystectomy, TURP, and other urologic procedures;<br>predicts major 30-day postoperative complications;<br>association with BPH remains unknown |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 263–266</p>
 

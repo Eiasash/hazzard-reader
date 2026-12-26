@@ -102,7 +102,7 @@ Sex and replication details change how these results read, both in the program a
 
 | Category | Representative Interventions |
 |---|---|
-| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets; exercise; rapamycin; 17-α-estradiol; angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs); metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
+| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
 | Healthspan alone | Flavonoids, resveratrol and sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin) |
 | Lifespan alone | Acarbose, NDGA (median lifespan only), protandim, methionine restriction, aspirin (median lifespan only), salicylic acid |
 | Emerging candidates | Anti-growth differentiation factor 8 (anti-GDF8), growth differentiation factor 11 (GDF11), anti-activin A, cluster of differentiation 38 (CD38) inhibitors, nicotinamide adenine dinucleotide (NAD) mimetics, humanins, protein aggregation inhibitors |
@@ -212,7 +212,7 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 
 | Biomarker Class | Examples and Mechanism | Clinical Utility and Limits |
 |---|---|---|
-| Multivariable blood panels | A five-biomarker index: insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 (Sanders et al. 2019) | Hazard ratio for death 1.30 per index point; it attenuated the age–mortality association by 25%. Still prognostic tools, not validated surrogates |
+| Multivariable blood panels | A five-biomarker index: insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 (Sanders et al. 2019) | Hazard ratio for death 1.30 per index point;<br>it attenuated the age–mortality association by 25%.<br>Still prognostic tools, not validated surrogates |
 | Physiologic composites | Homeostatic dysregulation, phenotypic age, and the **Klemera-Doubal method (KDM)** estimate biological age against a reference population | Post-hoc CALERIE analysis showed 2 years of calorie restriction slowed KDM physiologic-age advancement |
 | Telomere length | Progressive erosion limits a cell's replicative capacity in vitro (the Hayflick limit) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
 | Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Detect age-related disease, predict mortality, and flag people physiologically older than their age; a few small studies suggest methylation can change with an intervention (CALERIE calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge — Waziry et al., *Nat Aging*, 2023) |

@@ -90,7 +90,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 | Ringed sideroblasts failing ESAs | Luspatercept-aamt | Subcutaneous Smad2/3 fusion protein; reduces transfusion needs |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
 | Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care; causes myelosuppression and thrombosis; adjust even for mild renal impairment |
-| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75. Myelosuppression often worsens at first. Assess the response after at least 4 cycles. Most trials treated all patients for more than 6 months, and responders for more than 12 months. |
+| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75.<br>Myelosuppression often worsens at first.<br>Assess the response after at least 4 cycles.<br>Most trials treated all patients for more than 6 months, and responders for more than 12 months. |
 | Selected fit adults (60–75 years) | Allogeneic hematopoietic stem cell transplantation (HSCT) | Sole curative therapy using reduced-intensity conditioning (RIC); minimal data above age 75 |
 
 **Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
@@ -280,7 +280,7 @@ Predisposing infectious and immune factors increase NHL risk. Key triggers inclu
 | Mucosa-associated lymphoid tissue (MALT) | `t(11;18)(q21;q21)` | *API2* / *MALT1*; *BCL10/IGH* is `t(1;14)` |
 | Anaplastic large-cell lymphoma | `t(2;5)(p23;q35)` | *NPM1* / *ALK* |
 | Lymphoplasmacytoid lymphoma | `t(9;14)(p13;q32)` | *PAX5* / *IGH*. Waldenström macroglobulinemia is defined by *MYD88* L265P in >90% (Harrison) |
-| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC*. About 10% of DLBCL patients have it, with a higher central nervous system (CNS) risk. A larger group, about a third, may be double expressers. |
+| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC*.<br>About 10% of DLBCL patients have it, with a higher central nervous system (CNS) risk.<br>A larger group, about a third, may be double expressers. |
 
 ### Staging, prognostic indices, and geriatric assessment
 
@@ -367,10 +367,10 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 
 | Disorder | M-protein and marrow criteria | End-organ status and progression |
 |---|---|---|
-| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage (hypercalcemia, renal insufficiency, anemia, bone lesions) and no amyloidosis. About 1% a year progress. Monitor every 6 to 12 months. |
+| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage (hypercalcemia, renal insufficiency, anemia, bone lesions) and no amyloidosis.<br>About 1% a year progress.<br>Monitor every 6 to 12 months. |
 | IgM MGUS | Serum IgM <30 g/L and <10% marrow lymphoplasmacytic cells | No Waldenström symptoms; 1.5%/year progression to Waldenström or amyloidosis |
 | Light-chain MGUS | Abnormal FLC ratio, no heavy chain, urine <500 mg/24 h, <10% marrow cells | No CRAB; 0.3%/year progression |
-| Smoldering multiple myeloma (SMM) | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions). About 50% progress within 5 years. Monitor every 3 to 6 months. |
+| Smoldering multiple myeloma (SMM) | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions).<br>About 50% progress within 5 years.<br>Monitor every 3 to 6 months. |
 | Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
 
 **How to read International Myeloma Working Group (IMWG) plasma cell disorder boundaries**

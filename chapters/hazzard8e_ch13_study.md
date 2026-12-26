@@ -251,7 +251,7 @@ No single policy template fits every nation. Countries deploy mandates, incentiv
 | Israel | Eligibility assessment | Geriatricians assess people aged 90 or older with functional impairment for eligibility for home services |
 | Australia | Royal Commission | Expand geriatricians in long-term care, indigenous, and correctional care |
 | Norway & Malta | Hospital deployment | Norway: all large acute hospitals; Malta: post-acute/rehabilitation focus |
-| Turkey, France & North Macedonia | Workforce rules | Turkey: unmet-need service; France: trained general practitioners in nursing homes; North Macedonia: organizing specialty |
+| Turkey, France & North Macedonia | Workforce rules | Turkey: unmet-need service;<br>France: trained general practitioners in nursing homes;<br>North Macedonia: organizing specialty |
 
 Nations also adopt standardized assessment tools and legislative reforms. These efforts aim to coordinate community and hospital care.
 
