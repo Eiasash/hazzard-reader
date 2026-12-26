@@ -193,7 +193,7 @@ Taper chronic therapy exceeding 1 month over days to months for HPA recovery and
 Every day: 15–20 mg of hydrocortisone in all, in the morning and at lunchtime. The patient wears an alert bracelet and keeps a kit at home with 100 mg for injection. In primary disease, add fludrocortisone if hypotension or hyperkalemia persists.
 Is there severe vomiting, no oral intake, intensive care or major surgery?
 yes: For vomiting or no oral intake, give hydrocortisone 100 mg IM at once. In intensive care or major surgery, give stress doses.
-no: In a high fever, triple the hydrocortisone to 60 mg a day for 3 days. Get medical help if it is not better after 3 days. Long-term prednisone of 10 mg a day or less follows the same rule; above that no increase is needed.
+no: With a fever of 38.6°C or more, triple the hydrocortisone to 60 mg a day for 3 days. Get medical help if it is not better after 3 days. Long-term prednisone of 10 mg a day or less follows the same rule; above that no increase is needed.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; Endocrine Society primary adrenal insufficiency guideline (Bornstein et al., J Clin Endocrinol Metab, 2016); ESE/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline (Beuschlein et al., 2024)</p>

@@ -308,7 +308,7 @@ Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
 
 <details class="study-self-check" data-check-key="42s:recall-9"><summary>What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?</summary>
 
-<strong>The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17.</strong> Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey runs from 0 to 10 and uses a cutoff of 3. [<a href="?chapter=42#p621">pp. 621</a>, <a href="?chapter=42#p622">622</a>]
+<strong>The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17.</strong> Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey (VES-13) runs from 0 to 10 and uses a cutoff of 3. [<a href="?chapter=42#p621">pp. 621</a>, <a href="?chapter=42#p622">622</a>]
 
 </details>
 

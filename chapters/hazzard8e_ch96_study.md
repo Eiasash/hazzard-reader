@@ -521,7 +521,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <details class="study-self-check" data-check-key="96s:recall-6"><summary>How is life-threatening bleeding reversed for each anticoagulant class after the December 2025 withdrawal of andexanet alfa?</summary>
 
-<strong>Protamine (UFH), four-factor PCC plus IV vitamin K (warfarin), idarucizumab (dabigatran)</strong>; for apixaban and rivaroxaban the book gives andexanet alfa, today four-factor PCC, because andexanet caused excess thrombosis. (<a href="?chapter=96#p1522">p. 1522</a>)
+<strong>Protamine (UFH), four-factor PCC plus IV vitamin K 5 to 10 mg (warfarin), idarucizumab (dabigatran)</strong>; for apixaban and rivaroxaban the book gives andexanet alfa, today four-factor PCC, because andexanet caused excess thrombosis. (<a href="?chapter=96#p1522">p. 1522</a>)
 
 </details>
 

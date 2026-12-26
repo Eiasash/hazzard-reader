@@ -415,7 +415,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Screening and life expectancy | Benefit takes about 10 years for breast and colorectal cancer, over 10 for PSA.<br>With under 5 years of life expectancy, or severe nursing-home disability, benefit is unlikely. | <span class="study-source-link"><a href="?chapter=11#p158">Ch. 11, p. 158</a>, <a href="?chapter=88#p160">p. 160</a></span> · <span class="exam-chip">2022</span> |
+| Screening and life expectancy | Benefit takes about 10 years for breast and colorectal cancer, over 10 for PSA.<br>With under 5 years of life expectancy, or severe nursing-home disability, benefit is unlikely. | <span class="study-source-link"><a href="?chapter=11#p158">Ch. 11, p. 158</a>, <a href="?chapter=11#p160">p. 160</a></span> · <span class="exam-chip">2022</span> |
 | Antidepressant for a patient with cancer | First choice: a selective serotonin reuptake inhibitor (SSRI).<br>Mirtazapine helps mood, appetite and sleep together.<br>Avoid paroxetine, which is anticholinergic. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Nausea in advanced cancer | First choice: metoclopramide or haloperidol.<br>Then olanzapine or methotrimeprazine. | <span class="study-source-link">MASCC, 2021</span> · <span class="exam-chip">2024</span> |
 | Androgen deprivation in prostate cancer | First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%.<br>It is linked to later dementia. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |

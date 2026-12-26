@@ -184,7 +184,7 @@ Preventive planning begins before contrast exposure. Risk factors for **contrast
 
 Confirm the imaging study's benefit before ordering contrast. Stop nephrotoxins when possible, hydrate with isotonic saline, and choose a low- or iso-osmolar contrast agent.
 
-> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case slightly above 30. <span class="study-source-link">— ACR–NKF, 2020</span>
+> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case at 30 to 44. <span class="study-source-link">— ACR–NKF, 2020</span>
 
 ### Presentation and diagnostic evaluation
 
