@@ -112,7 +112,7 @@
           const phase=question.querySelector('.mcq-explanation')?'explanation':frame.chosen?'chosen':'question';
           if(phase==='chosen'&&view.token===frame.token&&view.phase==='question')u.chosen();
           const meter=host.querySelector('.review-progress progress');
-          return screen(name,{kind:k,q:frame.q,position:frame.position,total:frame.total,review:frame.review,source:frame.source,left:meter?meter.max-meter.value:frame.left,phase,token:frame.token});
+          return screen(name,{kind:k,q:frame.q,position:frame.position,total:frame.total,review:frame.review,source:frame.source,left:meter?meter.max-meter.value:frame.left,phase,token:frame.token,event:frame.event});
         }
       }
       if(ch){
@@ -125,9 +125,9 @@
       if(painting)return;
       painting=requestAnimationFrame(()=>{painting=0;inspect()});
     }
-    function shown(host,q,position,total,chosen,review,left){
+    function shown(host,q,position,total,chosen,review,left,event){
       const old=frames.get(host),token=old?.position===position&&old.q?.id===q?.id?old.token:{};
-      frames.set(host,{q,review,total,source:source(q.kind,q.source==='harrison-rq'),position,token,chosen,left:typeof left==='function'?left():left});
+      frames.set(host,{q,review,total,event,source:source(q.kind,q.source==='harrison-rq'),position,token,chosen,left:typeof left==='function'?left():left});
       refresh();
     }
     function batch(make){
@@ -483,7 +483,7 @@
     let sitting=0,taps=0,started=false;
     function answerClock(q){
       tick();
-      if(!meta.q||meta.q.id!==q.id||meta.phase!=='question'||!meta.kind)return null;
+      if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
     function trackAttempt(id,token){attempt={id,token,opened:false};exposure=0;watching=false;}
@@ -491,9 +491,9 @@
       if(!attempt)return;
       window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,Math.round(exposure/1000),attempt.opened);
     }
-    function firstStudy(){
+    function firstStudy(delay=sitting){
       if(!part||started)return;
-      started=true;part.i[8]=seconds(sitting);part.i[9]=taps;
+      started=true;part.i[8]=seconds(delay);part.i[9]=taps;
     }
     function closeArrival(){
       if(!arrival)return;
@@ -562,7 +562,7 @@
       sitting+=ms;
       if(meta.read&&!meta.read.endsWith('/Questions')){
         if(!visit.studied&&visit.ms+ms>=readyToRead){
-          visit.studied=true;inc(reading(),'studied');firstStudy();
+          visit.studied=true;inc(reading(),'studied');firstStudy(sitting-ms+readyToRead-visit.ms);
           part.i[7]+=visit.ms;
         }
         if(visit.studied)part.i[7]+=ms;
@@ -615,6 +615,7 @@
       }
       if(meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind)endPhase();
       name=next;meta=info;
+      if(info.phase==='explanation'&&info.event&&!attempt)trackAttempt(info.q.id,info.event);
       if(at-last<minute)start();
     }
     function chosenNow(){
@@ -715,14 +716,14 @@
           if(!data)list.push(data={ch,title,layout,view});
           inc(data,key);
         };
-        if(table?.dialog===dialog){table.changed();return;}
+        if(table?.dialog===dialog)return;
         const start=performance.now(),events=new AbortController(),opts={signal:events.signal,passive:true};
-        let x=stage.scrollLeft,swiped=false;
-        table={dialog,changed:()=>metric('chosen')};
+        let x=stage.scrollLeft,swiped=false,dragging=false;
+        table={dialog};
         metric('opens');
-        stage.addEventListener('touchstart',()=>{x=stage.scrollLeft;},opts);
-        stage.addEventListener('scrollend',()=>{
-          if(!swiped&&Math.abs(stage.scrollLeft-x)>12){metric('sideways');swiped=true;}
+        stage.addEventListener('touchstart',()=>{x=stage.scrollLeft;dragging=true;},opts);
+        stage.addEventListener('scroll',()=>{
+          if(dragging&&!swiped&&Math.abs(stage.scrollLeft-x)>12){metric('sideways');swiped=true;}
         },opts);
         dialog.addEventListener('click',e=>{
           if(e.target.closest('[data-layout],[data-source]'))metric('chosen');
@@ -955,6 +956,26 @@
       const now=performance.now(),idx=e.state?.hazzardTrail?.index;
       if(now-closingAt>1200&&now-headerAt>600&&idx<window.HazzardRouter?.trail?.().cursor)back(now);
     },true);
+    // Count an apparently unresponsive navigation control only if the
+    // screen, route, focus, scroll position and control state all stayed put.
+    let watchingTap;
+    function expectChange(el,label){
+      watchingTap?.stop();
+      if(!el.matches('button,a[href],summary')||el.matches('[disabled],[aria-disabled=true],[aria-pressed=true],[aria-current=page],a[target],a[download]'))return;
+      if(!['next question','previous question','question list','answer','question note','sections','table viewer','open medicine','close panel','close table','jump to section','reader control'].includes(label))return;
+      const route=location.href,screen=name,activeElement=document.activeElement,scroll=el.closest('#readerScroll,#mcqViewport,dialog');
+      const y=scroll?.scrollTop||0;
+      const observer=new MutationObserver(()=>stop());
+      const timer=setTimeout(()=>{
+        stop();
+        if(active&&name===screen&&location.href===route&&el.isConnected&&document.activeElement===activeElement&&
+          Math.abs((scroll?.scrollTop||0)-y)<2&&!el.disabled)fault('no visible change '+label);
+      },1500);
+      function stop(){clearTimeout(timer);observer.disconnect();watchingTap=null;}
+      watchingTap={stop};
+      observer.observe(el,{attributes:true,childList:true,subtree:true});
+      observer.observe(document.body,{subtree:true,attributeFilter:['open','hidden','aria-expanded','aria-current','aria-pressed']});
+    }
     function tap(el,label,node){
       activity();if(!active)return;
       taps++;
@@ -974,6 +995,7 @@
         closingAt=at;backAt=-Infinity;
       }
       inc(row().c||={},label);
+      expectChange(el,label);
       if(clicked===el&&at-clickedAt<=600)fault('repeat '+label);
       clicked=el;clickedAt=tapAt=at;
       if(el.id==='navBack')back(headerAt=at);
@@ -997,7 +1019,9 @@
         inc(o,'w');
         const assets=performance.getEntriesByType('resource').filter(e=>e.startTime>=r.start&&e.responseEnd<=r.start+r.settledMs)
           .sort((a,b)=>b.duration-a.duration);
-        const step=assets[0]?.duration>500?H.pathOnly(assets[0].name):r.firstRenderMs>1000?'opening screen':'layout';
+        const path=assets[0]?.duration>500?H.pathOnly(assets[0].name):null;
+        const step=path?.endsWith('.js')?'script download':path?.endsWith('.css')?'style download':
+          path?.endsWith('.json')?'reading data':path?'media':r.firstRenderMs>1000?'opening screen':'layout';
         inc(bucket(row(),'waits',name),step||'loading');
       }
       inc(o,'z',ms-waiting.logged);waiting.logged=ms;
@@ -1105,6 +1129,7 @@
   const failed=[];
   function failedFetch(url,status){
     keep(failed,{at:stamp(),...where,path:H.pathOnly(url),status});
+    if(!navigator.onLine)usage.fault('missing offline file');
   }
 
   observe('resource',e=>{if(e.initiatorType!=='fetch'&&e.responseStatus>=400)failedFetch(e.name,e.responseStatus)});

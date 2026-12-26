@@ -897,7 +897,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const draft=currentTimedPaper();
         if(draft.finished){paper=draft;return;}
         const id=paperId(q),previous=draft.answers[id]||empty(),at=Math.max(Date.now(),(previous.at||0)+1);
-        draft.answers[id]={...previous,...change,at};
+        const timing=window.HazzardDebug?.study?.answerClock(q);
+        draft.answers[id]={...previous,...change,at,...(timing?{timing}:{})};
         draft.position=position;draft.at=at;
         HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:draft,at}));
         paper=draft;paperPending=false;storageError='';
@@ -934,6 +935,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const log=logAction(q,'answer',null,at,previousAnswers);
             if(!log)throw Error(HazzardHealth.trouble.logSave);
             log.entry[1]=correct?'c':'w';
+            if(HazzardMCQ.validTiming(prior.timing)){
+              log.entry.push(...prior.timing);
+              draft.answers[rawId]={...committed,timedEvent:log.entry[3]};
+            }
             (attempts.items[id]||=[]).push(log.entry);
           }
           // Publish the paper only after its grades, review dates and attempts all reach storage.
@@ -1354,7 +1359,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       // The displayed question has no source or remaining count in its markup.
       window.HazzardDebug?.study?.shown(host,q,position,list.length,state.checked,todayMode&&!reviewBatch?.next&&inReviewBatch(q),
         ()=>todayMode?null:mockMode?paper.ids.length-testAnswerCount(paper):
-          fixedPractice?list.reduce((n,row)=>n+Number(freshSitting()&&!retryAnswers.has(row.id)||!doneInSet(row)),0):null);
+          fixedPractice?list.reduce((n,row)=>n+Number(freshSitting()&&!retryAnswers.has(row.id)||!doneInSet(row)),0):null,
+        mockMode&&paper?.finished?state.timedEvent:null);
       if(!keepQuestion)mountQuestionControls(host);
       const ahead=[...new Set([list[position+1],list[nextPosition(list)],list[position-1]])].filter(item=>item&&!HazzardQuestionData.ready(item));
       if(ahead.length)HazzardQuestionData.hydrate(ahead).catch(()=>{});
