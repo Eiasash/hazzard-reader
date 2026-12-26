@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1068",
+      "date": "2026-12-26",
+      "changes": [
+        "After you answer, right or wrong, the deciding sentence of the explanation now stands above Previous and Next. Tap it for the whole explanation. When you scroll down to it yourself, the strip makes way.",
+        "Harrison review questions: a paragraph of an explanation no longer breaks after “Mr.” or “U.S.”."
+      ]
+    },
+    {
       "version": "v1067",
       "date": "2026-12-26",
       "changes": [
