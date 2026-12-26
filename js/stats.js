@@ -30,6 +30,13 @@ window.HazzardStats=(()=>{
     const members=saved.map.get(chKey);
     return members?pool.filter(q=>members.has(q.id)):[];
   }
+  // THE count of what the exam asked (Eias, 26.12.2026): an exam question counts once, in the chapter it is filed under, and
+  // again only for Required articles. Every exam order and share uses it. A chapter's own list also holds the questions it shares.
+  function homeQuestions(pool,key,articleIds){
+    if(key!=='articles')return pool.filter(q=>String(M().studyChapter(q))===key);
+    const ids=new Set((articleIds||[]).map(id=>M().currentId(id)));
+    return pool.filter(q=>ids.has(q.id));
+  }
   // Every official question that can be practised: the past-exam pool of the exam-track lines in Progress.
   const officialAvailable=m=>m.all.filter(q=>q.kind==='past'&&m.eligible(q));
   // The one pool every topic and chapter count and ranking uses (Chapters, a chapter's exam line, Weak spots,
@@ -66,7 +73,8 @@ window.HazzardStats=(()=>{
   function chapterMeasure(ch,evidence,m,lawIds=null,articleIds=null,choice=poolChoice()){
     const chKey=/^(?:\d+|law)s$/.test(String(ch))?String(ch).slice(0,-1):String(ch);
     // Count the chosen track even when only practice progress is displayed.
-    const rows=chapterQuestions(rankingPool(m,{...choice,kind:choice.kind==='past'?'past':'all'}),chKey,evidence,m,lawIds,articleIds);
+    const rows=choice.kind==='past'?homeQuestions(rankingPool(m,choice),chKey,articleIds):
+      chapterQuestions(rankingPool(m,{...choice,kind:'all'}),chKey,evidence,m,lawIds,articleIds);
     const past=rows.filter(q=>q.kind==='past').length;
     const available=choice.kind==='practice'?rows.filter(q=>q.kind!=='past'):rows;
     return {...m.measure(available),past,ids:available.map(q=>q.id)};
@@ -166,7 +174,7 @@ window.HazzardStats=(()=>{
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
   // The topic total counts every eligible official question, so answering one never changes it.
-  function rowMeasure(m,fixed,r){const row={...r,list:fixed.filter(q=>m.live.has(q.id)),...m.measure(fixed),ids:fixed.map(q=>q.id)};row.frequency=row.total/8;row.risk=row.frequency*(1-(row.clean+1.95)/(row.answered+3));return row;}
+  function rowMeasure(m,fixed,r,asked=fixed.length){const row={...r,list:fixed.filter(q=>m.live.has(q.id)),...m.measure(fixed),ids:fixed.map(q=>q.id)};row.frequency=asked/8;row.risk=row.frequency*(1-(row.clean+1.95)/(row.answered+3));return row;}
   // The book chapter a topic is named after (Delirium, Dementia, Falls, …), from the chapter titles.
   function topicChapters(data){
     if(!data.topicChapters){
@@ -175,16 +183,16 @@ window.HazzardStats=(()=>{
     }
     return data.topicChapters;
   }
-  // Topic rows: a topic named after a book chapter, Israeli law and Required articles count exactly as their Chapters
-  // row (the questions the chapter cites); a topic with no chapter of that name counts its topic tag.
+  // Topic rows: a topic named after a book chapter, Israeli law and Required articles list what the chapter cites and
+  // weigh exactly as their Chapters row; a topic with no chapter of that name counts its topic tag.
   const topicQuestions=(data,m,pool,{id,chapter})=>chapter?chapterQuestions(pool,chapter,data.evidence,m,data.lawIds,data.articleIds):
     pool.filter(q=>M().membership(q).map(String).includes(id));
   // exam: the past questions that weigh a topic. Its share is its own, whatever part of its questions the filters leave.
-  function topicRows(data,m,pool=rankingPool(m),exam=null){
+  function topicRows(data,m,pool=rankingPool(m),exam=rankingPool(m,{kind:'past',track:'Subspec'})){
     const rows=[],chapters=topicChapters(data);
     const add=row=>{
-      const asked=exam?topicQuestions(data,m,exam,row).map(q=>q.id):[];
-      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row),asked:asked.join(','),share:100*asked.length/(exam?.length||1)});
+      const asked=(row.chapter?homeQuestions(exam,row.chapter,data.articleIds):topicQuestions(data,m,exam,row)).map(q=>q.id);
+      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row,asked.length),asked:asked.join(','),share:100*asked.length/(exam.length||1)});
     };
     for(const[id,name]of Object.entries(data.topics))add({id,name:M().topicName(name),chapter:chapters.get(id)||null});
     for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])add({id,name,collection:true,chapter:id});
@@ -267,9 +275,8 @@ window.HazzardStats=(()=>{
     const m=model(data);
     const weak=rankedWeak(data,m),weakRank=new Map();
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
-    // The manifest weighs the numbered chapters. A Harrison chapter weighs what the past papers filed under it.
-    const shares={...data.examShares},past=m.questions.filter(q=>q.kind==='past');
-    for(const q of past){const chapter=String(M().studyChapter(q));if(chapter.startsWith('ima-harrison-'))shares[chapter]=(shares[chapter]||0)+1/past.length;}
+    // The manifest weighs every chapter, Harrison's too, by the one count. A chapter no subspecialty paper asked still comes up, rarely.
+    const shares={...data.examShares};
     if(HazzardReview.day()<=MORE.until)for(const chapter of MORE.chapters)if(shares[chapter])shares[chapter]*=MORE.times;
     return {lawShare:practiceShare(m),weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares};
   }
@@ -277,7 +284,7 @@ window.HazzardStats=(()=>{
     .map(row=>({...row,list:row.list.filter(M().inSyllabusMix)})).filter(row=>row.list.length):[];
   // Cram order: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
-  // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
+  // by their share of past exam questions (the one count), highest first.
   function rankChapters(rows,examShares,examShareOrder){
     const shares=examShares&&typeof examShares==='object'?examShares:{};
     const orderMap=new Map(Array.isArray(examShareOrder)?examShareOrder.map((id,i)=>[String(id),i]):[]);
