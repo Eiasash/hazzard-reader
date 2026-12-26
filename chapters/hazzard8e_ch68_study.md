@@ -71,7 +71,7 @@ Below 50 kg the infusion is dosed by weight, 15 mg/kg every 6 hours.
 | **Meloxicam or diclofenac** | Meloxicam 7.5 to 15 mg a day, diclofenac at most 150 to 200 mg a day | Not for long-term use |
 | **Indomethacin or ketorolac** | **Avoid** | Bleeding from the gut and acute kidney injury |
 
-Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
+Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Beside a nonselective NSAID give a proton pump inhibitor. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
 
 **Exam:** celecoxib is easier on the organs, except for the heart.
 
@@ -79,7 +79,7 @@ Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, 
 
 COX-1 protects the lining of the stomach. COX-2 appears with injury and inflammation. Most NSAIDs block both.
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1064</a>; <a href="?chapter=68#book-table-68-7">Table 68-7</a>; Harrison 22e, p. 97; Beers, 2023; ACR, 2026; acetaminophen injection label, 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1064</a>; <a href="?chapter=68#book-table-68-7">Table 68-7</a>; Harrison 22e, p. 97; Beers, 2023; ACR, 2026; Israeli Medical Association, 2025; acetaminophen injection label, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-372ee0c239b0866b869ae17a">Asked 1x · 2025</a></p>
 
 ## Nerve pain and stubborn back pain: which drug
@@ -90,7 +90,7 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 |---|---|---|
 | **Duloxetine** | Neuropathic pain, and **back pain** that resists paracetamol and physiotherapy, above all with low mood. 30 mg a day for 1 week, then 60 mg. | It can **raise the blood pressure**: measure it before and during treatment. Not below a creatinine clearance of 30 mL/min. Like venlafaxine, not after falls or a fracture. |
 | **Gabapentin or pregabalin** | Diabetic and postherpetic pain. Gabapentin from 100 mg at bedtime to 900 mg three times a day. Pregabalin from 25 mg at bedtime to 75 mg three times a day. | Sleepiness, dizziness, falls, edema. Lower the dose when creatinine clearance is below 60 mL/min. It needs no blood levels. |
-| **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.** Carbamazepine from 100 mg twice a day to at most 1,200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
+| **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.** Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1,200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
 | **Amitriptyline or nortriptyline** | **Avoid it**, even at 10 to 50 mg. | **Anticholinergic:** confusion, hallucinations, dry mouth, blurred vision, constipation, urinary retention, tachycardia. |
 | **Lidocaine patch or capsaicin 0.075%** | A small painful area, when he cannot take tablets | Only on intact skin. Capsaicin burns at first and needs 4 to 6 weeks to work. |
 | **Muscle relaxant** | For spasm only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen when the eGFR is below 60. |
@@ -108,7 +108,7 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 
 Gabapentin and pregabalin block calcium channels, carbamazepine and oxcarbazepine block sodium channels.
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1063">Hazzard pp. 1063–1065</a>; <a href="?chapter=68#book-table-68-8">Table 68-8</a>; Harrison 22e, pp. 100, 3604; Ham's 8e, ch. 32; Beers, 2023; NICE CG173; labels of duloxetine, gabapentin, carbamazepine and the lidocaine patch.</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1063">Hazzard pp. 1063–1065</a>; <a href="?chapter=68#book-table-68-8">Table 68-8</a>; Harrison 22e, pp. 100, 3553, 3604; Ham's 8e, ch. 32; Beers, 2023; NICE CG173; labels of duloxetine, gabapentin and the lidocaine patch.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1a35ec921b0a54fb337bf6ae,mcq-c6d5d418c0657e5ffa7923f3,mcq-17e66840ae11bd49e4b668cf,mcq-3e123a9bd8bb77dc77805cf5,mcq-7e4990226f4077abd0308485,mcq-d705e101701ec10430730317">Asked 6x · 2026, 2025, 2024, 2020</a></p>
 
 ## Starting an opioid
@@ -226,10 +226,10 @@ Chronic pain affects 25% to 75% of older adults, and more in residential care. I
 | Duloxetine | 30 mg daily for 1 week, then 60 mg. It raises blood pressure.<br>Not under a creatinine clearance of 30 mL/min or after falls.<br>Stop it by a taper over 4 weeks. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, FDA label, 2023</span> · <span class="exam-chip">2026, 2024</span> |
 | Starting an opioid | Use immediate release, about 25% to 50% of the younger adult dose.<br>**Frail patient new to opioids:** oral oxycodone 2.5 mg initially.<br>For constant pain: by the clock, every 6 to 8 hours at first.<br>**General adult range:** 5 to 10 mg every 4 to 6 hours. Choose the single agent if the patient already takes paracetamol. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a>, <a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2023</span> |
 | Amitriptyline and nortriptyline | Avoid them: high anticholinergic activity. The book lists 10 to 50 mg at bedtime.<br>Confusion, dry mouth, blurred vision, constipation and urinary retention follow. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2025</span> |
-| Carbamazepine and oxcarbazepine | Both can lower the sodium.<br>Carbamazepine 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2024</span> |
+| Carbamazepine and oxcarbazepine | Both can lower the sodium.<br>Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, Harrison 22e, p. 3553</span> · <span class="exam-chip">2024</span> |
 | Advanced dementia: feeding and antibiotics | Tube feeding does not prolong life. It is associated with pressure ulcers.<br>Antibiotics for aspiration pneumonia improve survival, not comfort. | <span class="study-source-link"><a href="?chapter=67#p1048">Ch. 67, p. 1048</a></span> · <span class="exam-chip">2025</span> |
 | Transdermal fentanyl | 25 mcg/h patch every 72 hours. Avoid if the patient is opioid-naive.<br>Tolerance means at least 60 mg of oral morphine a day, for one week or longer. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a>, FDA label, 2025</span> · <span class="exam-chip">2024, 2023</span> |
-| Opioid-induced hyperalgesia | A higher dose often brings more pain. Taper or stop the opioid.<br>Higher risk: chronic pain treated with opioids, high doses of potent opioids. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2025</span> |
+| Opioid-induced hyperalgesia | A higher dose often brings more pain. Taper or stop the opioid.<br>Higher risk: chronic pain treated with opioids, high doses of potent opioids, a history of opioid use disorder. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2025</span> |
 | Opioids in obstructive lung disease | Give them with caution, and watch the breathing.<br>After surgery, oxygen can hide hypoventilation. If the risk is high, monitor end-tidal carbon dioxide, especially for 24 hours. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
 | Bursitis or arthritis | Bursitis hurts on active movement, not on passive movement.<br>Arthritis limits and hurts both. | <span class="study-source-link">Harrison 22e, p. 2938</span> · <span class="exam-chip">2024</span> |
 | Nociceptive or neuropathic pain | Nociceptive: tissue injury, inflammation, arthritis, ischemia such as angina.<br>Neuropathic: postherpetic neuralgia, phantom limb pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a></span> · <span class="exam-chip">2026</span> |

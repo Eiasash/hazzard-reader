@@ -10585,15 +10585,16 @@
   {
     "id": "ch42-study-recall-8",
     "chapter": "42",
-    "front": "On the original seven-category Clinical Frailty Scale, how do grades 4, 5, 6, and 7 differ?",
-    "back": "At grade 4, the person is vulnerable but remains independent. People at grade 5 need some help with instrumental activities of daily living. At grade 6 they also need help with basic daily activities. Grade 7 means complete dependence for daily care or terminal illness. (p. 621)",
+    "front": "On the nine-level Clinical Frailty Scale, how do levels 4, 5, 6 and 7 differ?",
+    "back": "Level 4: symptoms slow him, but he needs no daily help. Level 5: help with finances, transport and heavy housework. Level 6: help with all outside activities, housework and bathing. Level 7: others do all his personal care, but he is stable. [p. 124]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p621",
-    "page": 621
+    "anchor": "p124",
+    "page": 124,
+    "readChapter": "8"
   },
   {
     "id": "ch42-study-recall-9",

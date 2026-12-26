@@ -217,7 +217,7 @@ A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually
 | **Vibegron** | 75 mg a day. | No significant change of blood pressure<span class="study-source-link"> (label, 2025)</span>.<br>Not in severe kidney or liver disease.<br>It raises digoxin too: measure it. |
 | **Oxybutynin, immediate-release** | 2.5 to 5 mg three times a day. | Not for frail older women<span class="study-source-link"> (NICE, 2019)</span>. |
 | **Oxybutynin patch** | 3.9 mg **a day**, changed twice a week. | Less dry mouth. |
-| **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime. | Empty stomach, more than 1 hour before a meal. |
+| **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
 | **Solifenacin** | 5 to 10 mg a day. | Lower dose in severe kidney disease or reduced liver function. |
 
 Hazzard's drug table gives the doses of tolterodine, fesoterodine and darifenacin<span class="study-source-link"> (<a href="?chapter=47#p712">p. 712</a>)</span>.
@@ -226,7 +226,7 @@ Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
 
 Any bladder relaxant can, rarely, cause retention, above all in an obstructed man, in diabetes or with a weak bladder. Measure the residual in these patients, and watch for retention.
 
-**Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. In narrow-angle glaucoma they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+**Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. Their labels forbid them in **uncontrolled narrow-angle glaucoma**. Once it is treated, they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
 
 > Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
 
@@ -246,7 +246,7 @@ Before the toxin, measure the residual, and take care above 100 to 200 mL<span c
 
 When a procedure works, stop the tablets<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p709">Hazzard pp. 709–715</a>, <a href="?chapter=36#p534">Ch. 36 p. 534</a>; AUA/SUFU overactive bladder guideline, 2024; NICE guideline NG123 (urinary incontinence in women), 2019; AGS Beers Criteria, 2023; STOPP/START version 3, 2023; Betmiga (mirabegron) EU product information (European Medicines Agency); Gemtesa (vibegron) label (FDA), 2025; Botox (onabotulinumtoxinA) label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p709">Hazzard pp. 709–715</a>, <a href="?chapter=36#p534">Ch. 36 p. 534</a>; AUA/SUFU overactive bladder guideline, 2024; NICE guideline NG123 (urinary incontinence in women), 2019; AGS Beers Criteria, 2023; STOPP/START version 3, 2023; Betmiga (mirabegron) EU product information (European Medicines Agency); Gemtesa (vibegron) label (FDA), 2025; labels of solifenacin (UK, 2022), the oxybutynin patch (FDA, 2024) and trospium (FDA, 2025); Botox (onabotulinumtoxinA) label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f9e01c5c473afd5df4957617">Asked 1x · 2021</a></p>
 
 ## Catheters: which one, and how to avoid infection
