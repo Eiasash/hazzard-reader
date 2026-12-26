@@ -2478,15 +2478,15 @@
     "14s": [
       {
         "title": "Framework for models and Age-Friendly 4Ms",
-        "mnemonic": "Problem first, model second: name the local gap, then pick a model with evidence, staff and a payer that rewards it.",
+        "mnemonic": "First name the problem, then choose a model that has evidence, staff and a payer.",
         "page": "191–194",
         "groups": [
           {
             "title": "",
             "items": [
               "The 5Ms of geriatrics add one more to the 4Ms: Multicomplexity.",
-              "Quality improvement designs its own fix in Plan-Do-Study-Act cycles; a geriatrics model replicates a proven one (such as Acute Care for Elders or the Hospital Elder Life Program) over years. Both need institutional review board exemption; research needs full review.",
-              "Payment trap: under fee-for-service a model that saves money may not be endorsed; value-based and capitated payment reward avoided admissions and emergency visits."
+              "Quality improvement builds its own solution in Plan-Do-Study-Act cycles. A geriatrics model copies a proven design, such as Acute Care for Elders or the Hospital Elder Life Program, over years. Both need an exemption from the institutional review board, and research needs its full review.",
+              "Under fee-for-service, a model that saves money may find no support. Value-based payment and capitation reward the admissions and emergency visits that were avoided."
             ]
           }
         ],
@@ -2495,14 +2495,14 @@
       },
       {
         "title": "Acute Care for Elders and ward adaptations",
-        "mnemonic": "ACE (Acute Care for Elders) prepares the room, the nurses, the drug list and the discharge plan from day one.",
+        "mnemonic": "In an ACE unit (Acute Care for Elders) the ward itself keeps the patient moving.",
         "page": "194–198",
         "groups": [
           {
             "title": "",
             "items": [
-              "No unit? Take ACE to the patient: a Mobile Acute Care of the Elderly (MACE) team, an ACE Consult Service, or the ACE Tracker with an e-geriatrician where no geriatrician is on site.",
-              "Exam angle: the most consistent ACE trial outcomes are shorter length of stay and lower costs (p. 194); reduced mortality is not one of them."
+              "Without a unit, bring ACE to the patient. Use a Mobile Acute Care of the Elderly (MACE) team or an ACE Consult Service. Where there is no geriatrician, use the ACE Tracker with a geriatrician at a distance.",
+              "In the trials of ACE, the most consistent results are a shorter stay and lower costs. Lower mortality is not among them."
             ]
           }
         ],
@@ -2511,14 +2511,14 @@
       },
       {
         "title": "Hospital Elder Life Program for delirium",
-        "mnemonic": "HELP (Hospital Elder Life Program) prevents rather than treats: fewer new delirium cases, but severity and recurrence are no lower.",
+        "mnemonic": "HELP (Hospital Elder Life Program) prevents delirium. It does not make it milder.",
         "page": "195, 198–199",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trained volunteers (or staff) deliver the protocols; benefit tracks adherence, so the Elder Life specialist's yearly goal can be consistent use of all six protocols.",
-              "Replicated on surgical, telemetry, intensive care and emergency units, in nursing homes and in home care; cost-effective at moderate delirium risk."
+              "Trained volunteers or staff carry out the protocols. The better they are followed, the greater the benefit, so a good yearly goal for the Elder Life specialist is steady use of all the protocols.",
+              "HELP works on surgical, telemetry, intensive care and emergency units, in nursing homes and in home care. At a moderate risk of delirium it is cost-effective."
             ]
           }
         ],
@@ -2527,14 +2527,14 @@
       },
       {
         "title": "NICHE nursing and inpatient STRIDE walking",
-        "mnemonic": "NICHE (Nurses Improving Care for Health System Elders) grows nurse experts; STRIDE gets the patient walking.",
+        "mnemonic": "NICHE (Nurses Improving Care for Health System Elders) makes nurses experts. STRIDE makes patients walk.",
         "page": "195, 199–200",
         "groups": [
           {
             "title": "",
             "items": [
-              "NICHE rests on the Geriatric Resource Nurse, the bedside geriatric resource for other nurses on a medical-surgical unit.",
-              "Two STRIDEs: inpatient STRIDE is supervised walking led by therapy assistants (participants were less often discharged to a skilled nursing facility); outpatient STRIDE is nurse-led fall-injury prevention."
+              "NICHE rests on the Geriatric Resource Nurse, who advises the other nurses on a medical-surgical unit.",
+              "There are two programs called STRIDE. In the hospital, therapy assistants walk with the patient, and fewer patients went to a skilled nursing facility. Outside it, nurses lead a program to prevent injuries from falls."
             ]
           }
         ],
@@ -2543,13 +2543,13 @@
       },
       {
         "title": "Perioperative models: CoCare Ortho, GSV, and POSH",
-        "mnemonic": "Hip fracture: co-manage. Elective high-risk surgery: prepare beforehand. Whole hospital: verify standards.",
+        "mnemonic": "In hip fracture, care for the patient together. Before a big planned operation, prepare the patient.",
         "page": "195, 200",
         "groups": [
           {
             "title": "",
             "items": [
-              "American Geriatrics Society CoCare: Ortho = geriatrician or trained clinician co-manages with orthopedics; Duke Perioperative Optimization of Senior Health (POSH) = interdisciplinary preoperative team; American College of Surgeons Geriatric Surgery Verification (GSV) = hospital-wide standards."
+              "American Geriatrics Society CoCare: Ortho is co-management with orthopedics by a geriatrician or trained clinician. Duke Perioperative Optimization of Senior Health (POSH) is an interdisciplinary preoperative team. American College of Surgeons Geriatric Surgery Verification (GSV) sets hospital-wide standards."
             ]
           }
         ],
@@ -2558,13 +2558,13 @@
       },
       {
         "title": "Community care: GRACE model",
-        "mnemonic": "GRACE (Geriatric Resources for Assessment and Care of Elders) keeps your doctor: the nurse practitioner and social worker come home, the team advises, the primary care physician stays in charge.",
+        "mnemonic": "GRACE (Geriatric Resources for Assessment and Care of Elders) comes home, and the patient's own doctor stays in charge.",
         "page": "196, 200–201",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: cost savings appeared in high-risk patients and only by the second year; enrollees also reported better quality of life."
+              "GRACE saved money only in high-risk patients, and only by the second year. Its patients also reported a better quality of life."
             ]
           }
         ],
@@ -2573,13 +2573,13 @@
       },
       {
         "title": "Community fall prevention: STEADI and outpatient STRIDE",
-        "mnemonic": "STEADI (Stopping Elderly Accidents, Death, and Injuries) = Screen, Assess, Intervene; a screen alone prevents nothing.",
+        "mnemonic": "STEADI has three steps: screen, assess, intervene. A screen alone prevents nothing.",
         "page": "196, 202",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders; nurses with primary care) did not significantly lower first serious fall injury in its trial; clinicians may still use its components."
+              "In its trial, the outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders) did not significantly lower the first serious injury from a fall. Clinicians may still use parts of it."
             ]
           }
         ],
@@ -2588,13 +2588,13 @@
       },
       {
         "title": "Home care, CAPABLE, dementia care, and Gerofit",
-        "mnemonic": "Who holds primary care? CAPABLE keeps the office doctor; PACE (Program of All-Inclusive Care for the Elderly) and Home-Based Primary Care take it over; Hospital at Home replaces one admission.",
+        "mnemonic": "With CAPABLE the patient keeps the family doctor. PACE and Home-Based Primary Care take over the care.",
         "page": "193, 196, 202–203",
         "groups": [
           {
             "title": "",
             "items": [
-              "CAPABLE (Community Aging in Place, Advancing Better Living for Elders) = occupational therapist + registered nurse + handyman, working to the patient's own daily goals.",
+              "CAPABLE (Community Aging in Place, Advancing Better Living for Elders) uses an occupational therapist, a registered nurse and a handyman. They work to the patient's own daily goals.",
               "UCLA (University of California, Los Angeles) dementia care: a nurse practitioner supervised by a dementia specialist co-manages with primary care."
             ]
           }
@@ -2604,13 +2604,13 @@
       },
       {
         "title": "Launch, sustainability, and Project ECHO spread",
-        "mnemonic": "Story, baseline numbers and a business plan to launch; an advisory committee with a patient to sustain; Project ECHO to spread.",
+        "mnemonic": "Start with a patient's story, numbers and a business plan. Keep going with a committee that has a patient in it.",
         "page": "203–205",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: if outcomes lag, check model fidelity, measure reliability, communication and staff training before abandoning the model."
+              "If the results are poor, first check whether the model is followed, the data are reliable, people talk to each other and the staff is trained. Only then give the model up."
             ]
           }
         ],
@@ -3056,15 +3056,15 @@
     "17s": [
       {
         "title": "Home care models",
-        "mnemonic": "Kin Keep Home: Long Lingers, Episodic Enters and Exits.",
+        "mnemonic": "The family keeps people at home.",
         "page": "237–240, 243",
         "groups": [
           {
             "title": "",
             "items": [
               "Unpaid caregivers, mostly female relatives, provide most home care.",
-              "Longitudinal models stay ongoing: home-based primary care, co-management, integrated medical-social care, palliative care, and hospice in the last 6 months of life.",
-              "Episodic models stay short-term: preventive visits, geriatric assessment, community paramedicine, Hospital at Home (emergency department or ward), and home rehabilitation."
+              "Some models go on over time: home-based primary care, shared care, combined medical and social care, and palliative care. Hospice is for the last 6 months of life.",
+              "Other models are short: preventive visits, a geriatric assessment, community paramedicine, Hospital at Home (from the emergency department or the ward) and rehabilitation at home."
             ]
           }
         ],
@@ -3074,15 +3074,15 @@
       },
       {
         "title": "Care continuum settings",
-        "mnemonic": "Medical Monitors, Social Shares; Frailty Climbs Two Axes.",
+        "mnemonic": "Medical day care also treats. Social day care keeps company.",
         "page": "240–241",
         "groups": [
           {
             "title": "",
             "items": [
-              "Adult day care runs 1–7 days weekly (medical adds medications and monitoring); continuing care retirement communities step from independent to nursing care.",
-              "Care models span two axes, nonmedical to medical and chronic/longitudinal to acute/episodic, matching patient needs, preferences, and local availability nonlinearly.",
-              "Preventive visits tend to target robust adults, home-based primary care frailer ones; paid care rises with disability, unmarried status, and advanced dementia."
+              "Adult day care is open 1–7 days a week, and medical day care adds drugs and monitoring. A continuing care retirement community goes in steps from independent living to nursing care.",
+              "Two questions sort the models: is the care medical or not, and is it ongoing or short? Needs, wishes and what is available locally decide which model fits.",
+              "Preventive visits usually go to robust adults, and home-based primary care to frailer ones. Paid care is more common with disability, without a spouse and in advanced dementia."
             ]
           }
         ],
@@ -3092,15 +3092,15 @@
       },
       {
         "title": "Caregiver burden and leadership",
-        "mnemonic": "Care Costs Wages; Skilled Maintains, Cash Commands, Leaders Shift.",
+        "mnemonic": "Care costs the caregiver wages. In some programs the patient hires and pays.",
         "page": "241–243",
         "groups": [
           {
             "title": "",
             "items": [
-              "Unpaid caregiving costs lost wages, productivity, caregiver health, and future social insurance; skilled home care can also maintain function or prevent decline.",
-              "Consumer-directed care lets selected recipients choose, train, and pay caregivers (including relatives), boosting empowerment and reducing unmet needs while adding employer burdens.",
-              "Leadership shifts: physicians or advanced providers direct Hospital at Home, therapists drive home rehabilitation, and nurses or health visitors run transitional and preventive care."
+              "Unpaid care costs the caregiver wages, productivity, health and later social insurance. Skilled care at home can also keep function or prevent decline.",
+              "In consumer-directed care, some patients choose, train and pay their caregivers, who may be relatives. They feel more in control and have fewer unmet needs, but they carry the duties of an employer.",
+              "Who leads depends on the model. Physicians or advanced providers lead Hospital at Home, therapists lead rehabilitation at home, and nurses or health visitors lead transitional and preventive care."
             ]
           }
         ],
@@ -3110,13 +3110,13 @@
       },
       {
         "title": "Home care outcomes",
-        "mnemonic": "House calls keep you out of hospital, palliative care keeps you home at the end, and early checks help before 77.",
+        "mnemonic": "Home-based primary care prevents admissions. Home palliative care lets more people die at home.",
         "page": "243–244",
         "groups": [
           {
             "title": "",
             "items": [
-              "Home-based primary care (team meetings, after-hours support) cuts admissions; integrated care delays nursing homes; palliative care boosts home death without altering grief.",
+              "Home-based primary care with team meetings and support after hours lowers admissions. Integrated care delays the nursing home. Palliative care raises deaths at home and does not change grief.",
               "Hospital at Home shows lower mortality, complications, and costs in earlier reviews (2024 Cochrane update neutral on 6-month mortality); transitional care cuts mortality, emergency visits, and 30-day readmissions; early evidence shows community paramedicine cuts emergency and hospital use.",
               "Multidimensional preventive visits with clinical exams slow decline, cutting mortality under age 77 (not over 80); functional and dementia programs delay or cut placement."
             ]
@@ -3128,15 +3128,15 @@
       },
       {
         "title": "Targeting and woodwork effect",
-        "mnemonic": "Woodwork Swells Costs; Support Before Bed, Toilet, Transfer, Eat Fail.",
+        "mnemonic": "When paid care is easy to get, it may replace unpaid care.",
         "page": "243, 245–246",
         "groups": [
           {
             "title": "",
             "items": [
-              "Broad paid care risks a theoretical woodwork effect replacing unpaid care; support links to lower placement before bed mobility, toileting, transferring, and eating decline.",
-              "Teleconsultations cut intensive care mortality, specialty emergency department time, and prehospital heart attack deaths; portable diagnostics and remote monitoring are feasible, with few trials.",
-              "Heterogeneity and single-payer versus multi-payer systems limit generalization; value-based care aims to align payment with outcomes and patient goals over volume."
+              "Broadly available paid care risks a woodwork effect: it replaces unpaid care, at least in theory. Spending on long-term support goes with fewer placements in people without much impairment in bed mobility, toileting, transferring or eating.",
+              "In studies, video consultation lowered deaths in intensive care, the time that specialist care took in the emergency department, and deaths from a heart attack before the hospital. Portable tests and remote monitoring are possible, but there are few trials.",
+              "The models differ so much, and so do the systems that pay, that results are hard to generalize. Value-based care tries to pay for outcomes and patient goals instead of volume."
             ]
           }
         ],
@@ -3264,14 +3264,14 @@
     "18s": [
       {
         "title": "Who bounces back after discharge",
-        "mnemonic": "Bounce-Back Five: Can't Do, Can't Think, Can't Afford, Been Before, Can't Keep Up.",
+        "mnemonic": "A patient who was admitted before is likely to come back.",
         "page": "252–253",
         "groups": [
           {
             "title": "",
             "items": [
-              "Can't Do: difficulty with activities of daily living. Can't Think: cognitive impairment, depression or substance use. Can't Afford: socioeconomic disadvantage. Been Before: previous hospitalization. Can't Keep Up: difficulty with treatment or medication adherence.",
-              "Many single-site doctors (hospitalist, emergency physician, post-acute clinician) leave the patient or family as the only link between teams."
+              "The risk of readmission is higher with difficulty in activities of daily living, with cognitive impairment, depression or substance use, and with social and financial hardship. It is also higher after an earlier admission, and when the patient has trouble keeping to the treatment or the drugs.",
+              "Many doctors work only at a single site: the hospitalist, the emergency physician, the post-acute clinician. The patient or the family is then the only link between the teams."
             ]
           }
         ],
@@ -3280,14 +3280,14 @@
       },
       {
         "title": "Post-acute and long-term care continuum",
-        "mnemonic": "Goldilocks Placement: Too Light Declines, Too Heavy Steps Down.",
+        "mnemonic": "Too little care, and the patient comes back. Too much, and the patient must move again.",
         "page": "251–252",
         "groups": [
           {
             "title": "",
             "items": [
-              "Too light: the patient deteriorates, or the family loses confidence and returns to hospital. Too heavy: the patient occupies a bed others need, then a quick step-down adds another risky handoff.",
-              "Physician presence falls down the ladder: daily in the complex-care hospital, several days a week in inpatient rehabilitation, intermittent in the post-acute nursing ward, none on staff in assisted living."
+              "With too little care, the patient gets worse, or the family loses trust and returns to the hospital. With too much, the patient takes a bed that others need, and the quick move down adds another risky handoff.",
+              "A physician is there every day in the complex-care hospital, several days a week in inpatient rehabilitation, and from time to time in the post-acute nursing ward. Assisted living has no physician on its staff."
             ]
           }
         ],
@@ -3296,15 +3296,15 @@
       },
       {
         "title": "Why transitions fail",
-        "mnemonic": "Three Gaps: Trained Only Acute, Told Too Much, Told Too Late.",
+        "mnemonic": "Discharge fails when teaching comes too fast and the summary comes too late.",
         "page": "252, 254, 256",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trained Only Acute: clinicians who know only hospital wards write orders a post-acute setting cannot carry out.",
-              "Told Too Much: patients are underprepared mainly because discharge teaching is overwhelming and rushed; missed follow-up may then be wrongly called noncompliance.",
-              "Told Too Late: the discharge summary may be the only document a nursing facility gets, yet summaries often omit code status, diet, warfarin instructions and pending tests."
+              "Clinicians who know only hospital wards write orders that a post-acute setting cannot carry out.",
+              "Patients are poorly prepared, mainly because the teaching at discharge is too much and too rushed. If they then miss a visit, they may wrongly be called noncompliant.",
+              "The discharge summary may be the only document that a nursing facility gets. Yet it often leaves out the code status, the diet, instructions for warfarin and tests that are still pending."
             ]
           }
         ],
@@ -3313,15 +3313,15 @@
       },
       {
         "title": "Four pillars of a safe transition",
-        "mnemonic": "Four P's: Plan Together, Prepare Over Time, Pass It On, Pills Reconciled.",
+        "mnemonic": "Plan together, teach early, hand over by voice, and compare the drug lists.",
         "page": "255–257",
         "groups": [
           {
             "title": "",
             "items": [
-              "Plan Together: involve patient and caregiver early so the plan fits their goals and is feasible; ask whether the caregiver can help, not only whether they will (delirium, dementia).",
-              "Prepare Over Time: teach medicines, follow-up, red flags and whom to call, watch the patient do it, and reinforce over several contacts; a discharge-day binder or a 1- to 5-minute satisfaction call is the less-optimal pattern.",
-              "Pass It On: one clinician who knows the patient signs a standard summary with team input, nurses also hand over verbally, and late order changes are phoned before transport because many facilities have no on-site pharmacy."
+              "Bring the patient and the caregiver in early, so that the plan fits their goals and can be done. In delirium or dementia, ask whether the caregiver is able to help, not only willing.",
+              "Teach the drugs, the follow-up, the warning signs and whom to call. Let the patient show it, and repeat it over several contacts. A folder on the day of discharge, or a call of 1 to 5 minutes about satisfaction, is not enough.",
+              "A clinician who knows the patient signs a standard summary with input from the team, and nurses also hand over by voice. Phone any late change of orders before the patient leaves, because many facilities have no pharmacy on site."
             ]
           }
         ],
@@ -3330,14 +3330,14 @@
       },
       {
         "title": "High-quality medication reconciliation",
-        "mnemonic": "3 Sources In, 5 Steps Through: List, List, Compare, Decide, Tell.",
+        "mnemonic": "Ask more than one source about the drugs. List, compare, decide, tell.",
         "page": "257",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sources: patient and caregiver interview, past records, community pharmacy and other prescribers; ask about eye drops, patches, inhalers, creams, suppositories, over-the-counter drugs, herbals, supplements, missed doses per week and pillbox use.",
-              "Steps: list current medicines, list medicines to be prescribed, compare the two, decide on every discrepancy, tell patient, caregiver and next team."
+              "Ask the patient and the caregiver, look at past records, and call the community pharmacy and other prescribers. Ask about eye drops, patches, inhalers, creams, suppositories, over-the-counter drugs, herbals and supplements. Ask also how many doses are missed in a week, and about a pillbox.",
+              "List the drugs that the patient takes now, and the drugs that you will prescribe. Compare the two lists and decide on every difference. Then tell the patient, the caregiver and the next team."
             ]
           }
         ],
@@ -3346,15 +3346,15 @@
       },
       {
         "title": "Hospital-to-community transitional care models",
-        "mnemonic": "Home Visits Stay Near, Phone Reaches Far, RED Ran Young.",
+        "mnemonic": "Programs with home visits reach only those who live near. The phone reaches everyone.",
         "page": "258–259",
         "groups": [
           {
             "title": "",
             "items": [
-              "Care Transitions Intervention (CTI, Coleman) and Transitional Care Model (TCM, Naylor) rely on home visits, so they reach only patients who accept visits and live nearby; the effect outlasts the few weeks of contact, likely through better self-management.",
-              "Trap: the two differ in who visits. CTI uses a transition coach (nurse, social worker or community health worker), TCM an advanced practice nurse.",
-              "Coordinated-Transitional Care (C-TraC) is the phone model run by a nurse case manager, reaching remote and cognitively impaired patients; Project Re-Engineered Discharge (RED) is hospital-based and was tested in younger adults, so its value in frail older people is unclear."
+              "The Care Transitions Intervention (CTI, Coleman) and the Transitional Care Model (TCM, Naylor) use home visits, so they reach only patients who accept visits and live near. Their effect lasts longer than the few weeks of contact, probably because patients learn to manage by themselves.",
+              "The visitor differs. In CTI it is a transition coach, who is a nurse, social worker or community health worker. In TCM it is an advanced practice nurse.",
+              "In Coordinated-Transitional Care (C-TraC), a nurse case manager works by phone, and so reaches patients who live far away or have cognitive impairment. Project Re-Engineered Discharge (RED) works in the hospital and was tested in younger adults, so its value in frail older people is unclear."
             ]
           }
         ],
@@ -3363,7 +3363,7 @@
       },
       {
         "title": "Nursing-home transfer reduction (INTERACT)",
-        "mnemonic": "INTERACT: Say It, Spot It, Study It, Send It.",
+        "mnemonic": "INTERACT gives the nursing home four tools to avoid a transfer.",
         "page": "259",
         "groups": [
           {
@@ -3379,15 +3379,15 @@
       },
       {
         "title": "Cognitive impairment and end-of-life transitions",
-        "mnemonic": "Dementia Transitions: Same Faces, Same Places, Spaced Retrieval, Say It Early.",
+        "mnemonic": "In dementia, keep the same people and places, and plan early.",
         "page": "259–261",
         "groups": [
           {
             "title": "",
             "items": [
-              "Same Faces, Same Places: consistent caregivers and surroundings; a move such as nursing home to hospital can bring agitation or depression.",
-              "Trap: a dementia diagnosis is no reason to skip teaching or shared decisions; people with mild to moderate impairment who help decide on placement accept it better. One case: global cognitive score 23/30, diet order omitted, readmitted with aspiration pneumonia.",
-              "Say It Early: early advance care planning and dementia-specific advance directives may prevent burdensome end-of-life transfers; prepare caregivers for guilt and a sense of bereavement at placement."
+              "Keep the same caregivers and surroundings. A move, such as from nursing home to hospital, can bring agitation or depression.",
+              "Trap: a dementia diagnosis is no reason to skip teaching or shared decisions; people with mild to moderate impairment who help decide on placement accept it better. In one case, a woman scored 23/30 on a global cognitive test. Her diet order was omitted. She was readmitted with aspiration pneumonia.",
+              "Early advance care planning, and directives made for dementia, may prevent burdensome transfers at the end of life. When a patient moves to an institution, prepare the caregiver for guilt and a feeling of loss."
             ]
           }
         ],
@@ -3398,14 +3398,14 @@
     "19s": [
       {
         "title": "Value equation and fee-for-service incentives",
-        "mnemonic": "Value = Outcomes ÷ Cost: high value sits upper-left (better outcome, lower cost), waste lower-right; fee-for-service pays for volume, not outcomes.",
+        "mnemonic": "Value is outcomes per dollar spent. Fee-for-service pays for each unit of care.",
         "page": "263–264",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: cost alone does not decide value. A costly treatment with a large benefit can be high value; a cheap service that adds little or harms is low value.",
-              "Trap: cutting cost without watching outcomes may harm patients; chasing quality metrics alone may be unsustainable or miss what patients want."
+              "The cost alone does not decide the value. A costly treatment with a large benefit can have high value. A cheap service that adds little, or harms, has low value.",
+              "If you cut cost and do not watch the outcomes, patients may be harmed. If you chase quality measures alone, it may cost too much or miss what patients want."
             ]
           }
         ],
@@ -3414,13 +3414,13 @@
       },
       {
         "title": "Low-value care and Choosing Wisely in geriatrics",
-        "mnemonic": "Choosing Wisely in geriatrics, four to remember: no feeding Tubes, no first-choice Benzodiazepines, no antibiotics for Bugs without urinary symptoms, no restraint Belts.",
+        "mnemonic": "Do not use a feeding tube in advanced dementia, or restraints in delirium.",
         "page": "264",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tubes: no percutaneous feeding tube in advanced dementia; offer oral assisted feeding. Benzodiazepines or other sedative-hypnotics: not first choice for insomnia, agitation or delirium. Bugs: no antibiotics for bacteriuria without specific urinary tract symptoms. Belts: no physical restraints for behavioral symptoms of hospitalized delirium.",
+              "In advanced dementia, offer help with eating and not a percutaneous feeding tube. Benzodiazepines and other sedatives are not the first choice for insomnia, agitation or delirium. Bacteria in the urine need no antibiotic without urinary symptoms. Do not use physical restraints for the behavior of delirium in hospital.",
               "Also avoid: drugs other than metformin to reach hemoglobin A1c below 7.5%; cholinesterase inhibitors without periodic review of benefit and gastrointestinal effects; cancer screening without weighing life expectancy; appetite stimulants or high-calorie supplements for anorexia; any new drug without a drug regimen review."
             ]
           }
@@ -3430,14 +3430,14 @@
       },
       {
         "title": "Financial risk sharing and quality safeguards",
-        "mnemonic": "Risk ladder, low to high: fee-for-service → upside → two-sided → episode bundle → full capitation; the more risk, the more quality must be measured.",
+        "mnemonic": "Risk grows in steps, from a bonus only up to a fixed payment for all care.",
         "page": "264–265",
         "groups": [
           {
             "title": "",
             "items": [
-              "Upside (one-sided) risk: bonuses or shared savings, nothing to repay; least uncertainty, smaller gains. Downside risk adds refunding losses and may give a stronger incentive; both together = two-sided.",
-              "Trap: why measure quality under risk sharing? Without quality thresholds a capitated provider gains by stinting, i.e. withholding needed care to keep the payment."
+              "Upside risk, also called one-sided, means a bonus or shared savings. There is nothing to pay back. It is the most certain, and the gain is smaller. Downside risk means paying back losses, and it may be a stronger incentive. Both together are two-sided risk.",
+              "Quality has to be measured when providers share the risk. Without quality limits, a provider under capitation gains by withholding care that the patient needs."
             ]
           }
         ],
@@ -3446,14 +3446,14 @@
       },
       {
         "title": "Care coordination and population risk stratification",
-        "mnemonic": "Coordinate to Cut Cascades; Stratify to Catch the Costly Few Before Hospital Crisis.",
+        "mnemonic": "Good coordination prevents doubled tests. Outreach goes to the few who cost most.",
         "page": "265–266",
         "groups": [
           {
             "title": "",
             "items": [
-              "Coordination works on both sides of value: navigators or community health workers may help discharged patients reach follow-up (fewer preventable readmissions); shared records can prevent duplicate tests whose incidental findings start cascades.",
-              "Because a small share of older adults accounts for most costs, risk models (hospitalization, readmission, injurious falls) aim outreach at the highest-risk patients."
+              "Navigators or community health workers may help discharged patients to reach follow-up, which prevents some readmissions. Shared records can prevent repeated tests, whose chance findings lead to more tests.",
+              "A small share of older adults causes most of the costs. Models that predict hospitalization, readmission or an injury from a fall therefore help to reach those at the highest risk."
             ]
           }
         ],
@@ -3462,14 +3462,14 @@
       },
       {
         "title": "Full capitation, frail-elder, and hospice models",
-        "mnemonic": "Capitation Buys Flexible Home Supports Per Person; Hospice Trades Curative Care for Comfort Savings.",
+        "mnemonic": "Capitation pays for flexible help at home. Hospice trades cure for comfort.",
         "page": "267–268, 270",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: capitation evidence is mixed. Plans may cut admissions, readmissions and postacute use, but enrollees at the end of life report worse care, complex patients disenroll more often and savings are ambiguous.",
-              "Frail-elder (nursing-home-level) capitation may lower costly use and raise hospice use; more long-term evidence is needed. Hospice is paid per day and is often associated with lower end-of-life spending."
+              "The evidence on capitation is mixed. Plans may cut admissions, readmissions and post-acute care. But people at the end of life report worse care, complex patients leave more often, and it is not clear that money is saved.",
+              "Capitation for frail elders at the level of a nursing home may lower costly care and raise the use of hospice, but it needs more long-term evidence. Hospice is paid per day, and often goes with lower spending at the end of life."
             ]
           }
         ],
@@ -3478,13 +3478,13 @@
       },
       {
         "title": "Medical homes, accountable networks, bundles, and bonuses",
-        "mnemonic": "Home = one clinic, Organization = a network: a patient-centered medical home reshapes one primary care practice; an accountable care organization links doctors and hospitals around one population.",
+        "mnemonic": "A medical home is a single practice. An accountable care organization is a network.",
         "page": "268–269, 271–272",
         "groups": [
           {
             "title": "",
             "items": [
-              "Patient-centered medical home (PCMH): monthly per-patient fee plus quality bonus on top of fee-for-service; linked to modest gains in cancer screening, fewer unnecessary emergency visits, savings ambiguous.",
+              "In a patient-centered medical home (PCMH), the practice gets a monthly fee per patient and a quality bonus, on top of fee-for-service. It goes with a little more cancer screening and fewer unnecessary emergency visits. Whether it saves money is unclear.",
               "Accountable care organization (ACO): patients attributed before the year (prospective, from prior-year care) or at year-end (retrospective, where most care was received); most choose one-sided risk; associated with modest savings and a large drop in postacute care; physician-based ACOs tend to outperform hospital-based ones.",
               "Bundles: significant savings in joint replacement without loss of quality; mixed elsewhere. Hospital penalty programs: linked to fewer readmissions, but concern that they penalize safety-net hospitals and those with complex patients."
             ]
@@ -3495,14 +3495,14 @@
       },
       {
         "title": "Donabedian quality framework and outcomes",
-        "mnemonic": "Donabedian S-P-O: Structure = what the provider has, Process = what the provider does, Outcome = what happens to the patient.",
+        "mnemonic": "Structure is what they have, process what they do, outcome what happens.",
         "page": "272–273",
         "groups": [
           {
             "title": "",
             "items": [
               "Structure (board certification, accreditation, electronic records): easy to measure, suits periodic review. Process (beta-blocker after myocardial infarction, influenza vaccine, colorectal screening, yearly diabetic foot exam): can close care gaps in real time. Each is valid only if evidence links it to outcomes.",
-              "Exam trap: blood pressure is an indirect (proxy) outcome, since patients cannot feel it; urinary incontinence is a patient-reported outcome. Outcomes are the gold standard but must be risk-adjusted."
+              "Blood pressure is an indirect (proxy) outcome, because patients cannot feel it. Urinary incontinence is an outcome that patients report. Outcomes are the gold standard, but they must be adjusted for risk."
             ]
           }
         ],
@@ -3511,13 +3511,13 @@
       },
       {
         "title": "Geriatric quality gaps and CFIR implementation",
-        "mnemonic": "Why older adults are hard to measure, the three Ms: syndromes Missing from measure sets, targets Mistimed for life expectancy, Multiple diseases at once.",
+        "mnemonic": "Quality measures miss the problems of old age, and their benefit may come too late.",
         "page": "273–274",
         "groups": [
           {
             "title": "",
             "items": [
-              "Missing: dementia, falls, urinary incontinence, hearing impairment and end-of-life care long had few or no measures. Mistimed: tight glucose control helps only after years and can cause hypoglycemia now. Multiple: stacking single-disease guidelines creates drug-disease and drug-drug interactions and impractical regimens.",
+              "Dementia, falls, urinary incontinence, hearing impairment and care at the end of life long had few measures or none. Tight glucose control helps only after years, and can cause hypoglycemia now. When the guidelines of single diseases are added up, drugs interact and the regimen becomes impractical.",
               "No cookbook for improvement: success depends on local context. The Consolidated Framework for Implementation Research (CFIR) has five domains: intervention, outer setting, inner setting, individuals, process."
             ]
           }
@@ -3527,13 +3527,13 @@
       },
       {
         "title": "Measurement burden, risk adjustment, and equity",
-        "mnemonic": "Harmonize Metrics to Cut Bloat; Risk-Adjust to Stop Cherry-Picking Without Upcoding or Penalizing Safety Nets.",
+        "mnemonic": "Fewer and better measures, adjusted for risk, keep the system fair.",
         "page": "265, 269, 274–275",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: tight glucose or blood pressure targets as quality measures in multimorbid or seriously ill older adults are not evidence-based and may drive hypoglycemia, hypotension, near-syncope and falls.",
+              "In older adults with several diseases or a serious illness, tight glucose or blood pressure targets are not evidence-based as quality measures. They may cause hypoglycemia, hypotension, near-fainting and falls.",
               "Two problems, two fixes: quality thresholds stop stinting; risk adjustment (age, sex, chronic conditions) stops cherry-picking healthier patients. Imperfect adjustment still penalizes providers of complex patients, adding social risk such as socioeconomic status may help, and paying on coded severity invites upcoding."
             ]
           }
@@ -3684,15 +3684,15 @@
     "21s": [
       {
         "title": "Interpreting patient surveys",
-        "mnemonic": "Four W's decode a poll: Who, Wording, Window, Whole-or-part.",
+        "mnemonic": "Before you use a survey, ask who was asked, what exactly, and when.",
         "page": "287–289",
         "groups": [
           {
             "title": "",
             "items": [
-              "Check eligible population, exact question wording, and time window before applying any survey figure clinically.",
+              "Check who could take part, the exact words of the question and the time it covers. Only then use a figure from a survey for your patient.",
               "Check whether the denominator is the whole sample or a nested subset, such as only symptomatic or treated patients.",
-              "Surveys reveal unvoiced patient worries absent from charts, guiding bedside questions rather than replacing clinical diagnosis."
+              "Surveys show worries that patients do not tell and that are not in the chart. They help you to choose your questions, and they do not replace a diagnosis."
             ]
           }
         ],
@@ -3701,15 +3701,15 @@
       },
       {
         "title": "Cognitive risk reduction",
-        "mnemonic": "Brain pills fail—five habits prevail.",
+        "mnemonic": "No pill protects the memory. Exercise, blood pressure, sugar, hearing and not smoking do.",
         "page": "287–288",
         "groups": [
           {
             "title": "",
             "items": [
-              "Many adults aged fifty to sixty-four worry about dementia and try brain games or supplements without ever asking physicians about prevention.",
+              "Many adults aged fifty to sixty-four worry about dementia. They try brain games or supplements, and never ask a physician about prevention.",
               "No major studies support memory supplements; evidence backs five habits: physical activity, diabetes control, smoking cessation, hypertension control, and hearing care.",
-              "Ask what sparked the worry, review supplement interactions and costs, and separate future fear from current cognitive complaints."
+              "Ask what started the worry, and check the supplements for interactions and cost. Tell a fear of the future apart from a complaint about memory today."
             ]
           }
         ],
@@ -3718,15 +3718,15 @@
       },
       {
         "title": "Medication review and costs",
-        "mnemonic": "Many doctors, multiple pharmacies—one review reunites the list.",
+        "mnemonic": "With many doctors and pharmacies, nobody sees the whole drug list.",
         "page": "288",
         "groups": [
           {
             "title": "",
             "items": [
-              "Seeing two or more doctors or multiple pharmacies may leave clinicians unaware of full regimens, while prescription cost burden often goes unvoiced.",
-              "A comprehensive medication review (CMR) is an in-person, phone, or video visit, often with a pharmacist and patient or caregiver.",
-              "Check indications, how every prescription, over-the-counter drug, and supplement is actually taken, side effects, interactions, and costs."
+              "When a patient sees two or more doctors or uses several pharmacies, the clinicians may not know the whole regimen. Patients often do not say that the drugs cost too much.",
+              "A comprehensive medication review (CMR) is a visit in person, by phone or by video, often with a pharmacist, for the patient or the caregiver.",
+              "Ask what each drug is for, and how the patient really takes every prescription, over-the-counter drug and supplement. Ask also about side effects, interactions and costs."
             ]
           }
         ],
@@ -3735,15 +3735,15 @@
       },
       {
         "title": "Pill disposal and cannabis",
-        "mnemonic": "Leftover pills linger, cannabis hides—prescribe tight, dispose right, ask neutrally.",
+        "mnemonic": "Prescribe only what is needed, and take back what is left. Ask about cannabis without judging.",
         "page": "288–290",
         "groups": [
           {
             "title": "",
             "items": [
-              "Leftover antibiotics fuel unsupervised self-treatment and resistance; prescribe careful pill counts, counsel course completion, and promote safe take-back disposal.",
-              "Opioids are not first-line for most pain; counsel beyond dosing on side effects, addiction, overdose, tapering, and concrete disposal plans.",
-              "Many older patients want guidance on medical cannabis despite limited safety proof; screen neutrally without assuming proven efficacy."
+              "Leftover antibiotics taken without medical supervision can add to resistance. Think carefully about how many pills you prescribe. Tell patients to finish the course. Encourage them to take leftovers back for disposal.",
+              "Opioids should not be the first-line treatment for most pain. Talk about more than the dose: side effects, tapering, addiction, overdose and what to do with leftover pills.",
+              "Many older adults want to discuss medical marijuana with their provider. Its health effects and safety still need rigorous study. Screen neutrally, and do not assume that it works."
             ]
           }
         ],
@@ -3752,15 +3752,15 @@
       },
       {
         "title": "Sexual health and incontinence",
-        "mnemonic": "Silence doesn't mean settled—break the taboo on sex and leaks.",
+        "mnemonic": "Patients keep silent about sex and urine leaks, so ask.",
         "page": "290–292",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most older adults value intimacy, yet few discuss it with clinicians, and those who do usually raise it themselves; offer private, neutral sexual-health check-ins at any age.",
-              "Urinary leakage is common in older women, yet most stay silent—believing it is minor, inevitable, or untreatable.",
-              "Screen routinely for incontinence, because even mild leakage can erode quality of life and deter exercise."
+              "Most older adults value intimacy, yet few talk about it with a clinician, and those who do usually bring it up themselves. Offer a private, neutral talk about sexual health at any age.",
+              "Urinary leakage is common in older women, yet most say nothing. They think that it is minor, part of aging, or cannot be treated.",
+              "Ask every older woman about incontinence, because even a mild leak can lower the quality of life and keep her from exercise."
             ]
           }
         ],
@@ -3769,15 +3769,15 @@
       },
       {
         "title": "Oral health and overuse",
-        "mnemonic": "Check the teeth, trim the excess—older adults reject 'more is better'.",
+        "mnemonic": "Ask about the teeth. More tests are not better care.",
         "page": "292",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cost, fear, and dry-mouth drugs can worsen oral health, which may impair chewing and nutrition; ask about teeth and affordable dental options.",
-              "Ask about missing teeth, chewing trouble, and dental pain, since many older adults lack replacement dentures or implants.",
-              "Few older adults believe 'more is better' and many spot unneeded care; explain when low-value tests add harm without benefit."
+              "Cost, fear and drugs that dry the mouth can worsen oral health, and then chewing and nutrition may suffer. Ask about the teeth and about dental care that the patient can afford.",
+              "Ask about missing teeth, trouble with chewing and dental pain, because many older adults have no dentures or implants in their place.",
+              "Few older adults believe that more care is always better, and many notice care they do not need. Explain when a test of low value adds harm without benefit."
             ]
           }
         ],
@@ -3786,15 +3786,15 @@
       },
       {
         "title": "Telehealth and digital equity",
-        "mnemonic": "Clicks can't palpate—ease the portal, keep the phone.",
+        "mnemonic": "A video visit cannot examine. Help with the portal, and keep the phone.",
         "page": "293–294",
         "groups": [
           {
             "title": "",
             "items": [
-              "Virtual visits boost convenience, but older adults worry about no physical exam, lower quality, weak connection, and technology barriers.",
-              "Many older adults have not set up a patient portal, more often men and those with less education or lower income.",
-              "Ages sixty-five to eighty cite technology barriers and discomfort, so simplify portal setup while keeping telephone access open."
+              "Virtual visits are convenient. But older adults worry that there is no physical examination, that the quality is lower, that the connection is weak and that the technology is hard.",
+              "Many older adults have no patient portal. This is more common in men, and in people with less education or a lower income.",
+              "Adults aged 65 to 80 name technology barriers and discomfort as reasons for not setting up a portal. Remove those barriers, and keep the telephone open."
             ]
           }
         ],
@@ -3803,15 +3803,15 @@
       },
       {
         "title": "Costs and advance directives",
-        "mnemonic": "Costs skip care, talks outpace papers—ask costs, plan access, sign directives.",
+        "mnemonic": "Cost can stop care. Get wishes on paper.",
         "page": "294–295",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most older adults prefer calling their clinic before an emergency department (ED) visit, yet lack of timely appointments can drive some ED visits.",
-              "Out-of-pocket costs lead some patients to skip needed care; discuss costs openly when recommending services.",
-              "More patients discuss care wishes than complete legal documents like an advance directive; ask directly, explain how, and review regularly."
+              "Most older adults would rather call their clinic before they go to the emergency department (ED). Yet some go there because they cannot get an appointment in time.",
+              "Because of the cost, some patients skip care that they need. Talk openly about costs when you recommend a service.",
+              "More patients talk about their wishes for care than complete a legal document such as an advance directive. Ask directly, explain how it is done, and review it regularly."
             ]
           }
         ],
@@ -3820,15 +3820,15 @@
       },
       {
         "title": "Ageism, hunger, and disasters",
-        "mnemonic": "Stereotypes, empty plates, and power cuts: three checks outside the chart.",
+        "mnemonic": "Ask about hunger, and prepare for a power cut. Ageism harms health.",
         "page": "294–297",
         "groups": [
           {
             "title": "",
             "items": [
-              "Everyday ageism spans three types—messages, interpersonal assumptions, and internalized beliefs—and links to chronic illness and depression; affirm positive aging.",
-              "Screen for money-driven food insecurity, which tracks poorer physical and mental health, and link patients to community or home-delivered meals.",
-              "Prepare vulnerable patients with seven-day medication, supply, food, and water reserves, local alerts, an evacuation plan, and backup equipment power."
+              "Everyday ageism comes as messages, as assumptions of other people, and as beliefs about oneself. It goes with chronic illness and depression, so speak well of aging.",
+              "Ask whether money is short for food, because this goes with poorer physical and mental health. Refer the patient to community meals or meals brought home.",
+              "Vulnerable patients should keep a 7-day supply of medicines, health supplies, food and water. They should also sign up for local alerts and talk over an evacuation plan. Those on electric medical equipment need another source of power."
             ]
           }
         ],
@@ -3837,15 +3837,15 @@
       },
       {
         "title": "Pets, caregiving, and loneliness",
-        "mnemonic": "Home makes or breaks care: ask about pets, caregiving, loneliness, and space.",
+        "mnemonic": "Ask about pets, caregiving, loneliness and the home.",
         "page": "297–300",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pets boost mood, routine, and activity, especially with dogs, yet can strain budgets, cause falls, or overshadow a patient's own health.",
-              "Dementia caregiving feels both rewarding and stressful, often delaying caregiver self-care while support groups and respite care remain underused; ask routinely.",
-              "Screen for subjective loneliness and home environment barriers—like no isolation room or walkable greenspace—before prescribing home or outdoor plans."
+              "Pets, above all dogs, are good for mood, routine and activity. Yet they can cost too much, cause falls, or come before the patient's own health.",
+              "Caring for a person with dementia is both rewarding and stressful. Caregivers often put off care for themselves, and few use support groups and respite care, so ask them routinely.",
+              "Ask about loneliness, and about the home: is there a room for isolation, or a green place to walk nearby? Ask before you prescribe a plan at home or outdoors."
             ]
           }
         ],
@@ -4228,7 +4228,7 @@
     "24s": [
       {
         "title": "Integrative modality categories",
-        "mnemonic": "Integrate, don't replace—four paths, often unspoken.",
+        "mnemonic": "Add it to standard care, and do not replace the care. Ask, because patients often do not tell.",
         "page": "329–331",
         "groups": [
           {
@@ -4236,7 +4236,7 @@
             "items": [
               "Integrative care adds complementary therapies to conventional care; \"alternative\", meaning instead of standard care, is deemphasized.",
               "Four groups: dietary supplements, mind-body practices, manual therapies, and traditional medicine systems.",
-              "Use often goes undisclosed, often because clinicians do not ask, so ask directly."
+              "Patients often do not tell that they use it, and often this is because clinicians do not ask. So ask directly."
             ]
           }
         ],
@@ -4245,14 +4245,14 @@
       },
       {
         "title": "Supplement safety and oversight",
-        "mnemonic": "Natural isn't neutral: total drugs drive harm, supplement claims skip proof.",
+        "mnemonic": "Natural does not mean safe. The more drugs, the more harm.",
         "page": "331–332",
         "groups": [
           {
             "title": "",
             "items": [
-              "The total number of drugs taken is the single most important predictor of harm; weigh each supplement against pill burden and interactions.",
-              "Ask about herbs and supplements in every medication history, plus illness beliefs, stress, supports, and all complementary providers."
+              "The total number of drugs is the most important predictor of harm. Weigh each supplement against the number of pills and the interactions.",
+              "In every medication history, ask about herbs and supplements. Ask also how the patient understands the illness, about stress and support, and who else gives complementary care."
             ]
           }
         ],
@@ -4261,14 +4261,14 @@
       },
       {
         "title": "Vitamin D and magnesium",
-        "mnemonic": "Vitamin D defends institutionalized bones, not depression; magnesium prevents migraines, misses serum.",
+        "mnemonic": "Vitamin D helps bones in institutions, not mild depression.",
         "page": "332",
         "groups": [
           {
             "title": "",
             "items": [
               "Vitamin D raises bone density and cuts fractures in institutionalized older adults, but does not help mild depression.",
-              "Magnesium: the serum level misses intracellular and bone stores; supplements appear to help prevent migraine."
+              "The magnesium level in the serum does not show the stores in cells and bone. Supplements appear to help prevent migraine."
             ]
           }
         ],
@@ -4277,14 +4277,14 @@
       },
       {
         "title": "Omega-3 and coenzyme Q10",
-        "mnemonic": "Omega misses the catch; coenzyme Q10 rescues weak hearts and statin muscles.",
+        "mnemonic": "Fish oil helps the heart only a little. Coenzyme Q10 helped in heart failure.",
         "page": "332, 334",
         "groups": [
           {
             "title": "",
             "items": [
               "Fish oil: the OMEMI and VITAL trials found no fewer events; meta-analyses show only slight cardiovascular gains.",
-              "Coenzyme Q10 eased statin muscle symptoms, and in the Q-SYMBIO trial cut death and hospitalization in heart failure with reduced ejection fraction."
+              "Coenzyme Q10 eased muscle symptoms from statins. In the Q-SYMBIO trial it lowered death and hospitalization in heart failure with reduced ejection fraction."
             ]
           }
         ],
@@ -4293,14 +4293,14 @@
       },
       {
         "title": "Ginkgo and vitamin E",
-        "mnemonic": "Ginkgo calms behavior, watches bleeds; Vitamin E fails memory and high-dose safety.",
+        "mnemonic": "Ginkgo may calm behavior in dementia. Vitamin E does not save memory.",
         "page": "334–335",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ginkgo may ease behavioral symptoms of dementia, but cognitive evidence conflicts; caution with antithrombotics although trials showed no bleeds.",
-              "Vitamin E does not stop mild cognitive impairment progressing to dementia, and high doses may raise mortality; its guideline use is nonalcoholic steatohepatitis."
+              "Ginkgo may ease the behavioral symptoms of dementia, but the evidence on cognition conflicts. Be careful with antithrombotics, although trials showed no bleeds.",
+              "Vitamin E does not stop mild cognitive impairment from becoming dementia, and high doses may raise mortality. Guidelines use it for nonalcoholic steatohepatitis."
             ]
           }
         ],
@@ -4309,14 +4309,14 @@
       },
       {
         "title": "Glucosamine, chondroitin, SAM-e",
-        "mnemonic": "Cartilage pills strike out; S-adenosylmethionine wants an empty stomach and watches mania.",
+        "mnemonic": "Pills for cartilage do not help. Take S-adenosylmethionine on an empty stomach.",
         "page": "335–336",
         "groups": [
           {
             "title": "",
             "items": [
               "Glucosamine is advised against for osteoarthritis; the one 2019 exception, chondroitin for hand osteoarthritis, was reversed in 2026, though European guidance still lists it.",
-              "S-adenosylmethionine may help treatment-resistant depression as an adjunct, but can trigger mania, so screen for bipolar disorder."
+              "S-adenosylmethionine may help as an add-on in depression that resists treatment. It can trigger mania, so first ask about bipolar disorder."
             ]
           }
         ],
@@ -4325,14 +4325,14 @@
       },
       {
         "title": "Melatonin, cohosh, saw palmetto",
-        "mnemonic": "Melatonin mimics night, valerian waits weeks; cohosh cautions estrogen, palmetto spares prostate size.",
+        "mnemonic": "Melatonin copies the night. Valerian takes weeks.",
         "page": "336–337",
         "groups": [
           {
             "title": "",
             "items": [
               "Melatonin: a low immediate-release dose 1 hour before bed mimics the normal night peak.",
-              "Valerian needs several weeks; black cohosh needs caution wherever estrogen is contraindicated, such as after breast cancer.",
+              "Valerian needs several weeks. Be careful with black cohosh wherever estrogen is contraindicated, such as after breast cancer.",
               "Saw palmetto does not shrink the prostate; pooled trials found no benefit over placebo, apart from the hexanic extract Permixon."
             ]
           }
@@ -4342,14 +4342,14 @@
       },
       {
         "title": "Yoga and tai chi",
-        "mnemonic": "Yoga skips flips and folds; tai chi trims tumbles as an exercise gateway.",
+        "mnemonic": "In yoga, avoid positions with the head down or a deep bend. Tai chi prevents falls.",
         "page": "337–339",
         "groups": [
           {
             "title": "",
             "items": [
-              "Yoga: no inversions in hypertension or glaucoma, no deep forward folds with fracture risk; send medically complex patients to a yoga therapist.",
-              "Tai chi is among the best exercise options for falls, including in Parkinson disease, and a safe gateway exercise for sedentary or deconditioned adults."
+              "In yoga, a patient with hypertension or glaucoma should not turn the head down, and a patient at risk of fracture should not bend deeply forward. Send medically complex patients to a yoga therapist.",
+              "Tai chi is among the best exercises against falls, also in Parkinson disease. It is a safe first exercise for people who are sedentary or deconditioned."
             ]
           }
         ],
@@ -4358,14 +4358,14 @@
       },
       {
         "title": "Meditation and mindfulness",
-        "mnemonic": "Anchor or open awareness—stillness cools relapse, cancer anxiety, and blood pressure.",
+        "mnemonic": "Meditation may ease cancer anxiety. It may lower blood pressure.",
         "page": "339–340",
         "groups": [
           {
             "title": "",
             "items": [
-              "Focused attention anchors on the breath; open monitoring notices sensations and thoughts without judging them.",
-              "Mindfulness-based cognitive therapy was built for recurrent major depression; meditation is a safe adjunct, not a stand-alone treatment."
+              "In focused attention, the mind stays with the breath. In open monitoring, the person notices sensations and thoughts without judging them.",
+              "Mindfulness-based cognitive therapy was made for recurrent major depression. Meditation is a safe addition, not a treatment by itself."
             ]
           }
         ],
@@ -4374,15 +4374,15 @@
       },
       {
         "title": "Manual and traditional therapies",
-        "mnemonic": "Hands heal backs, needles ease pain; watch Ayurvedic metals and Chinese herb toxins.",
+        "mnemonic": "Spinal manipulation helps the back, and needles ease pain. Some herbs carry metals or toxins.",
         "page": "340–342",
         "groups": [
           {
             "title": "",
             "items": [
-              "Spinal manipulation gives modest short-term relief in chronic low back pain; warn about soreness; a link to cervical artery dissection is unproven.",
-              "Acupuncture works best for chronic musculoskeletal, headache, and osteoarthritis pain, and may aid stroke rehabilitation.",
-              "Ayurvedic products: heavy metals. Ephedra (ma huang): sudden cardiac death. Aristolochia: kidney disease and bladder cancer."
+              "In chronic low back pain, spinal manipulation gives modest relief for a short time. Warn about soreness. A link to dissection of a cervical artery is not proven.",
+              "Acupuncture works best for chronic pain of muscles and joints, headache and osteoarthritis. It may help in stroke rehabilitation.",
+              "Ayurvedic products may carry harmful heavy metals. Ephedra (ma huang) is linked to sudden cardiac death. Aristolochia is linked to kidney disease and bladder cancer."
             ]
           }
         ],
@@ -4391,13 +4391,13 @@
       },
       {
         "title": "Integrative care plan synthesis",
-        "mnemonic": "One goal, six wins: start tai chi, deescalate gabapentin, stop vitamin E.",
+        "mnemonic": "Start from the patient's goal. Add tai chi, lower the gabapentin and stop the vitamin E.",
         "page": "331, 342–343",
         "groups": [
           {
             "title": "",
             "items": [
-              "Start from her goal, living independently: tai chi addresses six of her eight geriatric syndromes.",
+              "The example is Ms. S, 81 years old, who wants to go on living independently. Tai chi addresses most of her geriatric syndromes.",
               "Restraint is integrative too: taper sedating gabapentin, stop vitamin E, and do not add omega-3."
             ]
           }
@@ -4409,15 +4409,15 @@
     "25s": [
       {
         "title": "Home self-management basics",
-        "mnemonic": "Self-care stays Primary; Self-management serves Tertiary—at home, as partners.",
+        "mnemonic": "Self-care is mostly for the healthy. Self-management is mostly for the ill.",
         "page": "345–347",
         "groups": [
           {
             "title": "",
             "items": [
-              "Patients carry out most chronic care daily at home, alone or with care partners, even when seeing clinicians often.",
-              "Three Lorig-Holman tasks (medical, emotional, role) and six competencies (problem solving, decisions, resources, partnership, self-tailoring, action) can improve self-efficacy.",
-              "Primary prevention covers wellness and self-care before risks; secondary targets risks; tertiary generally manages evident chronic disease to prevent worsening."
+              "Patients do most of the care of a chronic disease at home every day, alone or with a care partner, even when they see clinicians often.",
+              "Lorig and Holman name three tasks: medical, emotional, and role management. Six competencies support them: problem solving, decisions, resources, partnership, self-tailoring, and action. Competence in these tasks can improve self-efficacy.",
+              "Primary prevention comes before any risk, symptom, or sign of disease. Wellness and self-care belong here. Secondary prevention targets risks. Tertiary prevention relieves symptoms and prevents worsening of evident chronic disease."
             ]
           }
         ],
@@ -4426,15 +4426,15 @@
       },
       {
         "title": "Health behavior theories",
-        "mnemonic": "Beliefs Cue, Stages Loop, Self-Efficacy Leads, Surroundings Support.",
+        "mnemonic": "Change goes back and forth. Confidence in oneself and the surroundings decide.",
         "page": "347–348",
         "groups": [
           {
             "title": "",
             "items": [
-              "Health Belief Model weighs susceptibility, severity, benefits, barriers, cues to action, and self-efficacy; text links primary prevention, table links secondary.",
-              "Transtheoretical stages (precontemplation, contemplation, preparation, action, maintenance) are not strictly linear and loop back and forth, often in smoking or exercise.",
-              "Social Cognitive Theory, probably most widely used, pairs self-efficacy with reciprocal determinism; Social Ecological Model spans five levels through public policy."
+              "The Health Belief Model looks at how likely and how serious the illness seems, at benefits and barriers, at what gives the push to act, and at self-efficacy. The text links it mostly to primary prevention, and the table to secondary prevention.",
+              "The stages of change are precontemplation, contemplation, preparation, action and maintenance. People go back and forth between them, often with smoking or exercise.",
+              "Social Cognitive Theory is probably the most widely used. It joins self-efficacy with the way that a person, the behavior and the surroundings shape each other. The Social Ecological Model reaches from the individual to public policy."
             ]
           }
         ],
@@ -4443,15 +4443,15 @@
       },
       {
         "title": "Chronic care delivery models",
-        "mnemonic": "Clinic-linked beats community-only: Chronic Care, Medical Home, Primary Ten.",
+        "mnemonic": "Support works better when it is linked to the clinic.",
         "page": "348–349",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chronic Care Model links community, health system, practice, and patients across six components producing a proactive team and engaged patients.",
-              "Patient-Centered Medical Home stresses access, continuity, coordination, and quality improvement; Bodenheimer's ten principles pair four foundations with six building blocks.",
-              "All three fit ambulatory geriatrics when adding frailty and multimorbidity; evidence suggests clinic-linked support works better than community-only care."
+              "The Chronic Care Model links community, health system, practice, and patients through six components of care. The result is a proactive practice team and engaged patients.",
+              "The Patient-Centered Medical Home stresses access, continuity, coordination and better quality. Bodenheimer's ten principles have four foundations and six building blocks.",
+              "These models all fit ambulatory geriatrics. Geriatric care must also handle multimorbidity and frailty. Evidence suggests that support works better when linked to the clinic than when only community based."
             ]
           }
         ],
@@ -4460,15 +4460,15 @@
       },
       {
         "title": "Single-disease guideline limits",
-        "mnemonic": "Fit follows Guidelines, Middle picks Priorities, Late-stage chooses Comfort.",
+        "mnemonic": "Fit patients can follow the guidelines. In late illness, comfort comes first.",
         "page": "349–350",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fit adults with few conditions suit disease guidelines; advanced illness (often last one to two years) shifts to palliative symptom relief.",
-              "Middle-track adults with multiple chronic conditions, impaired function, and high burden need Patient Priorities Care for short- and intermediate-term goals.",
-              "Single-disease trials often exclude multimorbid, cognitively impaired, or disabled older adults; guidelines often target clinician metrics over patient-valued outcomes."
+              "Disease guidelines suit fit adults with few chronic conditions. In advanced illness, perhaps in the last 1 to 2 years of life, the aim shifts. Care then controls urgent symptoms.",
+              "In between are adults with several chronic diseases, impaired function and a high burden. They need Patient Priorities Care, with goals for the short and intermediate term.",
+              "Trials of a single disease often leave out older adults who have several diseases, cognitive impairment or disability. Guidelines often aim at the measures of the clinician and not at what the patient values."
             ]
           }
         ],
@@ -4477,15 +4477,15 @@
       },
       {
         "title": "Geriatric self-management nuances",
-        "mnemonic": "Lorig sparked Arthritis, Heart Failure brings Company, Older Weight draws a U.",
+        "mnemonic": "Heart failure rarely comes alone. In old age some extra weight may protect.",
         "page": "350–352",
         "groups": [
           {
             "title": "",
             "items": [
-              "Diabetes is most studied; Lorig's 1979 arthritis program improved self-efficacy and inspired the two-facilitator Chronic Disease Self-Management Program.",
-              "Fewer than 5% of heart failure patients have heart failure alone; most carry five to six comorbidities, and heart failure programs show only small-to-moderate effects on some outcomes.",
-              "Older body mass index likely forms a U-shaped curve: overweight may protect, weight loss can worsen sarcopenia, and pairing exercise helps mobility."
+              "Diabetes is studied most. Lorig developed the arthritis program in 1979, and it improved self-efficacy. From it came the Chronic Disease Self-Management Program, which is led by facilitators.",
+              "Fewer than 5% of heart failure patients have heart failure alone, and most have five to six other diseases. Programs for heart failure have only small to moderate effects on some outcomes.",
+              "In older age, body mass index likely has a U-shaped relation to outcomes. The overweight range may protect. Weight loss can worsen sarcopenia. Adding exercise helps mobility."
             ]
           }
         ],
@@ -4494,15 +4494,15 @@
       },
       {
         "title": "Telehealth and app evidence",
-        "mnemonic": "Multicomponent moves Single markers—not Multimorbidity; Telehealth wobbles, Apps stay unproven.",
+        "mnemonic": "Programs with many parts help single diseases, not multimorbidity.",
         "page": "353",
         "groups": [
           {
             "title": "",
             "items": [
-              "A 58-study review showed multicomponent primary care support (goals, tailoring, monitoring, coping, problem solving) most often improved disease and quality of life.",
-              "29 nurse-led studies most often improved blood pressure and hemoglobin A1c; mortality and quality of life were inconclusive, with no multimorbidity benefit.",
-              "Peer support is mixed and group visits show some glycemic benefit; 56 telehealth reviews were inconsistent, and apps show feasibility with unclear effectiveness."
+              "A review of 58 primary care studies looked at support with many components. Goals, tailoring, monitoring, coping, and problem solving were parts of successful programs. Disease-specific and quality-of-life measures improved most often.",
+              "A review of 29 nurse-led studies found that blood pressure and hemoglobin A1c improved most often. Effects on mortality and quality of life were inconclusive. Nurse-led support did not work in multimorbidity.",
+              "Peer support evidence is mixed. Group visits show some glycemic benefit. A review of 56 telehealth reviews found them inconsistent. Apps are feasible, but their effectiveness is unclear."
             ]
           }
         ],
@@ -4511,15 +4511,15 @@
       },
       {
         "title": "Multimorbidity care evidence",
-        "mnemonic": "Multimorbidity lifts Mood, not Outcomes; Match Burden to Capacity, Mobilize Community.",
+        "mnemonic": "In multimorbidity, support helps the mood and not the clinical outcomes.",
         "page": "354–355",
         "groups": [
           {
             "title": "",
             "items": [
-              "A Cochrane multimorbidity review found no clinical or utilization effect, mixed behavior effects, yet high-confidence depression improvement when depression was included.",
+              "A Cochrane review in multimorbidity found no effect on clinical outcomes or health care use, and mixed effects on behavior. Depression improved, and confidence in this finding was high.",
               "Eight guidelines yield four principles: match burden to capacity, clarify priorities, tailor plans, review medications; cognitive impairment predicts higher reduced-ejection-fraction heart failure mortality.",
-              "Structural barriers blunt gains in underserved groups; culturally tailored community centers, family networks, and educator-backed telehealth may improve reach and outcomes."
+              "Structural barriers blunt the gains in underserved groups. Community support with culturally appropriate programs is needed. Family involvement, social networks, and calls from a nurse educator may also help."
             ]
           }
         ],
@@ -4528,15 +4528,15 @@
       },
       {
         "title": "Illness vs treatment burden",
-        "mnemonic": "Treatment Burden is Harm Itself: Wrong Targets, Clashing Drugs, Crushing Work.",
+        "mnemonic": "Treatment is also a burden. Too much of it is a harm.",
         "page": "355",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stacking single-disease guidelines brings three flaws: drug or disease interactions, misaligned outcomes ignoring independence, and overwhelming patient and caregiver workload.",
-              "Illness burden reflects cumulative disease impact; treatment burden spans four activity domains: daily tasks, medications, health appointments, and procedures.",
-              "Multimorbid patients and caregivers spend two hours daily on self-care plus two hours per facility visit; excessive treatment burden is a harm itself."
+              "When you add up guidelines for single diseases, drugs and diseases interact. The guidelines miss outcomes such as independence, and the work burdens patients and caregivers.",
+              "The burden of illness is what the diseases do to the patient. The burden of treatment has four parts: daily tasks, drugs, appointments and procedures.",
+              "Patients with several diseases and their caregivers spend two hours a day on care at home, and two hours more on each visit. Too much treatment is a harm in itself."
             ]
           }
         ],
@@ -4545,15 +4545,15 @@
       },
       {
         "title": "Deprescribing by patient priorities",
-        "mnemonic": "Six Specialists Tug, Mr. T Skips Church—Share Priorities Before Stopping Pills.",
+        "mnemonic": "Learn what the patient wants before you stop drugs.",
         "page": "357–358",
         "groups": [
           {
             "title": "",
             "items": [
               "Eighty-year-old Mr. T has seven diagnoses, eleven medications, six specialists, and fatigue blocking church steps; unilateral dose cuts were reversed by specialists.",
-              "First identify his goals—more energy, church attendance, less patient workload—plus community resources like physical therapy and age-appropriate disease targets.",
-              "Then coordinate regimen simplification, joint specialist telehealth (keeping in-person ophthalmology), home monitoring, and shared goals visible in the electronic health record.",
+              "First identify his goals: more energy, going to church, and less \"work of being a patient\". Link him to community resources such as physical therapy. Use disease targets that fit his age and health.",
+              "Then simplify the regimen across his clinicians. Specialists can join one telehealth visit. Ophthalmology stays in person. Monitor him between visits. Put his goals in the shared electronic health record.",
               "Israel: Medical Administration circular 3/2013 makes a full medication review mandatory at every new or renewed chronic prescription and before discharge, recommends a dedicated yearly review, and requires a written Hebrew medication summary."
             ]
           }
@@ -4563,14 +4563,14 @@
       },
       {
         "title": "Patient Priorities Care",
-        "mnemonic": "What Matters TO You, Not What's the Matter: Priorities Steer, Guidelines Serve.",
+        "mnemonic": "Ask what matters to the patient, not only what the matter is.",
         "page": "355–356, 358–359",
         "groups": [
           {
             "title": "",
             "items": [
-              "Patient Priorities Care identifies values, specific realistic goals, care preferences, and the One Thing, then aligns care through three steps using serial trials.",
-              "In a nonrandomized trial, Patient Priorities Care reduced treatment burden and increased deprescribing (odds ratio 2.05); a pilot also expanded home and community supports.",
+              "Patient Priorities Care finds out the values, specific and realistic goals, the wishes for care, and the One Thing that matters most. Then it fits the care to them, and tries the changes step by step.",
+              "In a nonrandomized trial, Patient Priorities Care lowered the burden of treatment, and more drugs were stopped (odds ratio 2.05). In a pilot, patients also got more support at home and in the community.",
               "Whole Health spans four circles (me, self-care, professional care with complementary options, community), keeping clinical guidelines as tools serving priorities, not the primary quality measure."
             ]
           }
@@ -4582,15 +4582,15 @@
     "26s": [
       {
         "title": "Malpractice liability elements",
-        "mnemonic": "Four-link chain of blame: Owe it, Break it, Cause it, Pay it",
+        "mnemonic": "Owe it, break it, cause it, pay it: the four links of blame.",
         "page": "361–363",
         "groups": [
           {
             "title": "",
             "items": [
-              "Professionals and facilities are regulated via licensure, public-payment rules, civil malpractice suits, and criminal law for intentional abuse or fraud.",
-              "All four negligence elements—duty, breach of care, compensable damage, and causation—must be proved as more likely than not.",
-              "Causation requires reasonable medical certainty with no unforeseeable intervening act; rare punitive damages punish reckless or malicious conduct."
+              "Professionals and facilities are controlled by licensing, by the rules of public payment and by civil malpractice suits. Criminal law is for intentional abuse or fraud.",
+              "The patient must prove all the elements of negligence as more likely than not: a duty, a breach of care, damage that can be compensated, and causation.",
+              "For causation, no unforeseeable event may have come in between, and it must be shown with reasonable medical certainty. Punitive damages are rare, and they are for reckless or malicious conduct."
             ]
           }
         ],
@@ -4599,15 +4599,15 @@
       },
       {
         "title": "Standard of care",
-        "mnemonic": "Custom can fail; Reasonableness rules—document any guideline detour.",
+        "mnemonic": "What everyone does is not always enough. Write down why you leave a guideline.",
         "page": "363–364",
         "groups": [
           {
             "title": "",
             "items": [
-              "Malpractice law is shifting from peer custom toward objective reasonableness, where even universal disregard will not excuse omitting imperative precautions.",
-              "Proof includes expert testimony, ethics codes, journals, textbooks, drug inserts, statutes, accreditation standards, and clinical practice guidelines.",
-              "Courts increasingly admit validated guidelines for either side; deviating for a specific patient may be allowed when you document the justification."
+              "Malpractice law is shifting from the custom of peers to objective reasonableness. Some precautions are so vital that omitting them is not excused, even if everyone omits them.",
+              "Proof can come from expert testimony, ethics codes, journals, textbooks, drug inserts, statutes, accreditation standards and clinical practice guidelines.",
+              "Courts accept validated guidelines more and more, for either side. You may depart from a guideline for a particular patient if you write down why."
             ]
           }
         ],
@@ -4622,9 +4622,9 @@
           {
             "title": "",
             "items": [
-              "Valid consent or refusal requires three elements: voluntary choice without coercion, sufficient disclosure, and adequate decisional capacity.",
-              "Disclose diagnosis, benefits, foreseeable risks (likelihood, severity), alternatives, and refusal risks; consider disclosing costs, uncertainty, complementary options, and provider incentives or record.",
-              "Routine noninvasive care uses implied behavioral consent; intrusive or risky care calls for express spoken consent, or a signed form plus note."
+              "Consent or refusal is valid when the choice is voluntary and without coercion, the patient was told enough, and the patient has the capacity to decide.",
+              "Tell the patient the diagnosis, the benefits, the foreseeable risks with their likelihood and severity, the alternatives, and the risks of refusal. Consider telling also about costs, uncertainty, complementary options, and the incentives or record of the provider.",
+              "For routine noninvasive care, the patient's behavior is enough (implied consent). Intrusive or risky care needs express consent in spoken words, or a signed form together with a note."
             ]
           }
         ],
@@ -4633,15 +4633,15 @@
       },
       {
         "title": "Capacity vs competence",
-        "mnemonic": "Capacity is clinical and changeable; Competence is a court call.",
+        "mnemonic": "Capacity is clinical and can change. Competence is for the court.",
         "page": "365–366",
         "groups": [
           {
             "title": "",
             "items": [
-              "Capacity is a clinical, decision-specific judgment, whereas competence is a court ruling; standard cognitive screening scores alone do not settle capacity.",
+              "Capacity is a clinical judgment about a particular decision, and competence is a ruling of a court. The score of a cognitive screening test alone does not settle capacity.",
               "Assess five functions: communicating a choice, giving reasons, reasoning logically from true facts, appreciating personal consequences, and understanding practical implications.",
-              "Because capacity fluctuates with illness, setting, or drug timing, optimize lucidity before deciding; if capacity still lacks, involve a surrogate."
+              "Capacity changes with illness, place and the timing of drugs, so choose the patient's best hour before you decide. If capacity is still missing, turn to a surrogate."
             ]
           }
         ],
@@ -4650,15 +4650,15 @@
       },
       {
         "title": "Surrogates and guardianship",
-        "mnemonic": "Proxy names WHO, Instruction says WHAT—and court comes last.",
+        "mnemonic": "A proxy names who. An instruction says what.",
         "page": "366–367",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pair a written proxy directive naming an agent with an instruction directive stating treatment wishes; inform the patient if springing authority activates.",
-              "Without directives, follow statutory default surrogates; seek court guardianship only after exhausting mediation or an institutional ethics committee.",
-              "Apply substituted judgment (the patient's known values) before best interests; actionable medical orders help ensure serious-illness wishes are honored."
+              "Combine a written proxy directive, which names an agent, with an instruction directive, which states the wishes for treatment. If the agent's authority starts only at incapacity, tell the patient when it starts.",
+              "Without directives, turn to the surrogates that the law names. Ask a court for a guardian only after mediation or an ethics committee has failed.",
+              "First use substituted judgment: decide as the patient would, by the patient's known values. Only when these are not known, decide by best interests. Medical orders that can be carried out help to honor the wishes of a seriously ill patient."
             ]
           }
         ],
@@ -4667,15 +4667,15 @@
       },
       {
         "title": "Confidentiality exceptions",
-        "mnemonic": "Five keys open secrets: Waiver, Care team, Danger, Reporting, Judge.",
+        "mnemonic": "A secret may be shared with consent, within the care team, when others are in danger, by a duty to report, or on a judge's order.",
         "page": "367–368",
         "groups": [
           {
             "title": "",
             "items": [
-              "Clinicians owe a fiduciary duty of confidentiality, waived expressly or impliedly for authorized surrogates, payers, auditors, and care-team coordination.",
-              "Confidentiality may yield to credible third-party danger (impaired driving, loaded firearms) and gives way to mandatory reporting of abuse, violence, or infections.",
-              "A judge's court order can compel testimony and override privilege, whereas a clerk-issued administrative subpoena cannot."
+              "Clinicians have a duty of confidentiality. The patient can waive it, in words or by behavior, for authorized surrogates, payers, auditors and the care team.",
+              "Confidentiality may give way to a credible danger to others, such as impaired driving or loaded firearms. It gives way to the duty to report abuse, violence or infections.",
+              "A judge's court order can force a clinician to testify and to give the information. A subpoena that only the clerk of the court issued cannot."
             ]
           }
         ],
@@ -4714,7 +4714,7 @@
       },
       {
         "title": "אפוטרופסות ותעודת מומחה",
-        "mnemonic": "אפוטרופוס? מוצא אחרון — ומומחה אחד מתוך גפ״ן מ״פ.",
+        "mnemonic": "אפוטרופוס הוא המוצא האחרון, כשאין דרך מגבילה פחות.",
         "groups": [
           {
             "title": "",
@@ -4737,7 +4737,7 @@
       },
       {
         "title": "מקבל החלטות זמני",
-        "mnemonic": "זמני לדחוף: חצי שנה בסדר המשפחה, ולא לסוף־חיים.",
+        "mnemonic": "מקבל החלטות זמני הוא לטיפול דחוף, ואישורו תקף שישה חודשים. הוא אינו מחליט לפי חוק החולה הנוטה למות.",
         "groups": [
           {
             "title": "",
@@ -4760,7 +4760,7 @@
       },
       {
         "title": "ייפוי כוח מתמשך ורפואי",
-        "mnemonic": "כללי בידי עורך דין שהוכשר; רפואי גם בידי מטפל — ומפקידים לפני תוקף.",
+        "mnemonic": "ייפוי כוח מתמשך חותמים אצל עורך דין שעבר הכשרה, ומפקידים אותו לפני שייכנס לתוקף.",
         "groups": [
           {
             "title": "",
@@ -4811,7 +4811,7 @@
       },
       {
         "title": "חוק החולה הנוטה למות",
-        "mnemonic": "חוק הנוטה למות הוא אי בודד: אפוטרופוס ומיופה כוח רגיל נשארים בחוץ.",
+        "mnemonic": "לפי חוק החולה הנוטה למות, אפוטרופוס או מקבל החלטות זמני אינם מחליטים במקום המטופל.",
         "groups": [
           {
             "title": "",

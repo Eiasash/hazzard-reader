@@ -4,7 +4,9 @@
 
 Value-based care aligns health system payment and clinical delivery around patient health outcomes achieved relative to cost, countering the volume incentives of traditional fee-for-service medicine (p263).
 
-Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263). There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
+Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263).
+
+There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
 
 ## Defining value-based care and low-value care
 
@@ -63,10 +65,10 @@ Israel's National Diabetes Council likewise sets targets by the risk of function
 **Algorithm — avoiding low-value care in multimorbid older adults (p. 264)**
 
 ```flow
-Clarify patient health outcomes that matter and review the current drug regimen before prescribing (p. 263)
-Does the proposed test or drug provide clear net patient benefit over harm (p. 264)?
-yes: Deliver evidence-based care while monitoring perceived benefits and adverse effects (p. 264)
-no: Avoid low-value practices (dementia feeding tubes, first-line benzodiazepines, antibiotics for asymptomatic bacteriuria, physical restraints) and use targeted alternatives (p. 264)
+Find out which outcomes matter to the patient, and review the current drugs before you prescribe
+Is the benefit of the test or drug clearly greater than the harm?
+yes: Give the care, and watch the benefit that the patient feels and the side effects
+no: Avoid care of low value: feeding tubes in dementia, benzodiazepines as the first choice, antibiotics for bacteria without symptoms, and physical restraints. Use an alternative that fits
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); <a href="?chapter=99#p1571">Chapter 99, p. 1571</a>; American Geriatrics Society feeding tubes position statement, 2014; <a href="https://pubmed.ncbi.nlm.nih.gov/34689441/">Israeli National Diabetes Council guidelines for older people, <em>Harefuah</em> 2021</a>; Israel national community quality indicators (QICH), 2025 data.</p>
@@ -143,11 +145,11 @@ A small fraction of older adults accounts for most health care spending. Program
 **Workflow — moving across the financial risk-sharing spectrum with quality safeguards (p. 265)**
 
 ```flow
-Fee-for-service (no provider financial risk) -> Upside one-sided risk (bonuses or shared savings) (p. 265)
-Downside and two-sided risk (bonuses plus penalties) -> Episode-based bundled payment (up to 90 days postdischarge) -> Full risk-adjusted capitation (p. 265)
-Are baseline quality thresholds paired with financial risk sharing (p. 265)?
-yes: Combine care coordination, medication reconciliation, and population risk stratification to avert hospitalizations (p. 266)
-no: Financial incentive to stint on beneficial care and withhold needed services (p. 265)
+Fee-for-service: the provider carries no financial risk -> One-sided (upside) risk: bonuses or shared savings
+Upside and downside risk together: bonuses and penalties -> A bundled payment for a whole episode, up to 90 days after discharge -> Full capitation, adjusted for risk
+Are there quality limits together with the shared risk?
+yes: Coordinate care, reconcile drugs and find those at high risk, to prevent hospitalizations
+no: The payment rewards withholding care that the patient needs
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a></p>
@@ -171,7 +173,9 @@ Real-world value-based models combine risk sharing, coordination, and quality me
 
 Structured frail-elder models center on an interdisciplinary team. Core duties include annual comprehensive evaluations, individualized care plans with advance care planning, and transition management. Teams also ensure quality-gap closure and accurate documentation.
 
-General capitated plans may reduce admissions, readmissions, and postacute care use, and are associated with some improvements in screenings and patient-reported outcomes. However, enrollees near the end of life report worse care quality, and complex patients disenroll more often. Overall cost savings in general capitated plans remain ambiguous. Specialized frail-elder models show possible drops in hospitalizations and higher hospice use, though long-term evidence remains limited.
+General capitated plans may reduce admissions, readmissions, and postacute care use, and are associated with some improvements in screenings and patient-reported outcomes. However, enrollees near the end of life report worse care quality, and complex patients disenroll more often.
+
+Overall cost savings in general capitated plans remain ambiguous. Specialized frail-elder models show possible drops in hospitalizations and higher hospice use, though long-term evidence remains limited.
 
 **Hospice care** delivers comfort-focused end-of-life services scaled by location and symptom intensity rather than curative treatment. Hospice use is often associated with lower end-of-life spending. Non-hospice older adults still benefit from palliative symptom control and advance care planning in other models. Covered hospice supports include:
 
@@ -194,7 +198,9 @@ PCMHs typically use one-sided risk, receiving monthly per-patient management fee
 
 ### Accountable care organizations
 
-An **accountable care organization (ACO)** unites physicians, hospitals, and other providers to share quality and spending accountability. These networks serve an attributed population and often share an electronic health record. Unlike a single-clinic PCMH, an ACO spans a broader network that may include PCMH clinics. Most ACOs bill fee-for-service with one-sided (most common) or two-sided shared savings tied to quality thresholds.
+An **accountable care organization (ACO)** unites physicians, hospitals, and other providers to share quality and spending accountability. These networks serve an attributed population and often share an electronic health record.
+
+Unlike a single-clinic PCMH, an ACO spans a broader network that may include PCMH clinics. Most ACOs bill fee-for-service with one-sided (most common) or two-sided shared savings tied to quality thresholds.
 
 Patient **attribution** determines which patients belong to an ACO. Prospective attribution assigns patients before the year using prior-year care. This supports advance planning even when patients visit outside clinicians. Retrospective attribution assigns patients at year-end based on where they received most care.
 
@@ -296,12 +302,12 @@ For example, a pharmacist medication-review program fails if inner-setting staff
 **Workflow — Donabedian quality measurement and CFIR implementation in older adults (p. 272)**
 
 ```flow
-Structure (accreditation, EHR, CPOE; periodic review) -> Process (post-AMI beta-blockers, vaccines, screening; real-time review) (p. 272)
-Outcome evaluation: pair patient-centered outcomes (events, PROs) with validated indirect proxies (blood pressure, HbA1c, 30-day readmissions) (p. 273)
-Does the older adult have multimorbidity or limited life expectancy (p. 273)?
-yes: Weigh 5-10 year delayed benefit against immediate hypoglycemia, drug interactions, and impractical regimens (p. 273)
-no: Apply standard evidence-based targets while risk-adjusting outcome benchmarks (p. 273)
-Implement locally across five CFIR domains: intervention, outer setting, inner setting, individuals, and process (p. 274)
+Structure: accreditation, electronic records and orders, checked from time to time -> Process: beta-blocker after a heart attack, vaccines, screening, checked in real time
+Outcome: use what matters to the patient (events, reported outcomes) together with valid indirect measures, such as blood pressure and HbA1c. Readmission within 30 days is another such measure
+Does the older adult have several diseases or a short life expectancy?
+yes: Weigh a benefit that comes after 5-10 years against hypoglycemia now, drug interactions and an impractical regimen
+no: Use the standard targets, and adjust the outcomes for risk
+Fit the change to the place, in the five CFIR domains: the intervention, the outer setting, the inner setting, the individuals and the process
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p272">Hazzard pp. 272–274</a>; Harrison 22e, pp. 43–44, 3876–3878</p>
@@ -351,7 +357,9 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 ## Israeli context
 
-**התוכנית הלאומית למדדי איכות לרפואת הקהילה בישראל (QICH).** התוכנית אוספת נתונים מרשומות רפואיות ממוחשבות בכל ארבע קופות החולים (כללית, מכבי, מאוחדת ולאומית) ומפרסמת שיעורי ביצוע ארציים ופילוחים לפי גיל, מין, קבוצת אוכלוסייה ומצב חברתי־כלכלי. בדוח שפורסם בנובמבר 2026 (נתוני 2025) מדדי האיכות הייעודיים לבני 65+ ולמחלות כרוניות מדגימים התאמה חלקית לגיל המבוגר — למשל יעד איזון של **HbA1c עד 8%** בחולי סוכרת בני 75–84 (לעומת עד 7% בחולים צעירים שאינם ותיקים) — לצד מעקב אחר חיסון שפעת, חיסון פנאומוקוקלי מצומד, טיפול תרופתי באוסטאופורוזיס לאחר שבר צוואר הירך ושימוש בבנזודיאזפינים.
+**התוכנית הלאומית למדדי איכות לרפואת הקהילה בישראל (QICH).** התוכנית אוספת נתונים מרשומות רפואיות ממוחשבות בכל ארבע קופות החולים (כללית, מכבי, מאוחדת ולאומית) ומפרסמת שיעורי ביצוע ארציים ופילוחים לפי גיל, מין, קבוצת אוכלוסייה ומצב חברתי־כלכלי.
+
+בדוח שפורסם בנובמבר 2026 (נתוני 2025) מדדי האיכות הייעודיים לבני 65+ ולמחלות כרוניות מדגימים התאמה חלקית לגיל המבוגר — למשל יעד איזון של **HbA1c עד 8%** בחולי סוכרת בני 75–84 (לעומת עד 7% בחולים צעירים שאינם ותיקים) — לצד מעקב אחר חיסון שפעת, חיסון פנאומוקוקלי מצומד, טיפול תרופתי באוסטאופורוזיס לאחר שבר צוואר הירך ושימוש בבנזודיאזפינים.
 
 | מדד איכות בקהילה (2025) | קבוצת יעד | שיעור ביצוע ארצי (QICH 2026) |
 |---|---|---|
@@ -360,11 +368,15 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 | חיסון פנאומוקוקלי מצומד | בני 65 ומעלה | **47.7%**, עלייה מ־**33.1%** ב־2024 (שקף 112) |
 | טיפול תרופתי באוסטאופורוזיס לאחר שבר ירך | בני 65–85 | נשים **41.2%**, גברים **29.8%** (שקף 114) |
 
-**הפער בין הנמדד ללא־נמדד והיעדר מדד שבריריות אחיד (מבקר המדינה, יוני 2026).** דוח מבקר המדינה על היערכות מערכת הבריאות להזדקנות האוכלוסייה מצא כי פעולות מניעה גריאטריות שאינן נכללות במדדי QICH כמעט אינן מבוצעות או מתועדות: בשנים 2022–2024 כ־**77%** בממוצע מפעולות המניעה בבני 65+ (הערכה קוגניטיבית, ירידה תפקודית, סיכון לנפילות, אי־נקיטת שתן ופעילות גופנית) לא תועדו ברשומה — ועד **89%** חוסר בהערכות קוגניטיביות. ב־2024 בוצעו בדיקות מובנות לריבוי תרופות רק לכ־**4%** מהמבוטחים בני 65+, אף שבאחת הקופות ל־**27%** מהזקנים נרשמו מעל 7 תרופות.
+**הפער בין הנמדד ללא־נמדד והיעדר מדד שבריריות אחיד (מבקר המדינה, יוני 2026).** דוח מבקר המדינה על היערכות מערכת הבריאות להזדקנות האוכלוסייה מצא כי פעולות מניעה גריאטריות שאינן נכללות במדדי QICH כמעט אינן מבוצעות או מתועדות: בשנים 2022–2024 כ־**77%** בממוצע מפעולות המניעה בבני 65+ (הערכה קוגניטיבית, ירידה תפקודית, סיכון לנפילות, אי־נקיטת שתן ופעילות גופנית) לא תועדו ברשומה — ועד **89%** חוסר בהערכות קוגניטיביות.
+
+ב־2024 בוצעו בדיקות מובנות לריבוי תרופות רק לכ־**4%** מהמבוטחים בני 65+, אף שבאחת הקופות ל־**27%** מהזקנים נרשמו מעל 7 תרופות.
 
 בישראל טרם הוטמע מדד שבריריות לאומי אחיד: מאוחדת מפעילה מ־2024 מדד של **36 ליקויים** (במתכונת ה־eFI ‏(electronic Frailty Index) הבריטי) ומכבי מפעילה מ־2019 מדד שונה בסולם **0–32** הכולל גם עלות שנתית.
 
-**השוואה בין־לאומית של תוכנית QICH.** ניתוח השוואתי <span class="study-source-link">(2025)</span> של תוכנית QICH הישראלית מול מערכי מדדי איכות בין־לאומיים ברפואת הקהילה מצא כי QICH מדגישה במידה רבה מדדי תהליך קליני ופעילות של רופאי משפחה, תוך ייצוג חסר של מדדי תוצא, תיאום טיפול, יעילות ורפואה ממוקדת־מטופל <span class="study-source-link">(<a href="https://pubmed.ncbi.nlm.nih.gov/39873824/">JGIM, 2025</a>)</span>. ניתוח מדיניות ישראלי מוקדם יותר הצביע על כך שיעדי איזון גליקמי בינאריים ללא החרגות לתחלואה נלווית וללא מדדי קבלת החלטות משותפת חושפים מטופלים מבוגרים ושבריריים לטיפול־יתר ולהיפוגליקמיה <span class="study-source-link">(<a href="https://pubmed.ncbi.nlm.nih.gov/29724239/">IJHPR, 2018</a>)</span>.
+**השוואה בין־לאומית של תוכנית QICH.** ניתוח השוואתי <span class="study-source-link">(2025)</span> של תוכנית QICH הישראלית מול מערכי מדדי איכות בין־לאומיים ברפואת הקהילה מצא כי QICH מדגישה במידה רבה מדדי תהליך קליני ופעילות של רופאי משפחה, תוך ייצוג חסר של מדדי תוצא, תיאום טיפול, יעילות ורפואה ממוקדת־מטופל <span class="study-source-link">(<a href="https://pubmed.ncbi.nlm.nih.gov/39873824/">JGIM, 2025</a>)</span>.
+
+ניתוח מדיניות ישראלי מוקדם יותר הצביע על כך שיעדי איזון גליקמי בינאריים ללא החרגות לתחלואה נלווית וללא מדדי קבלת החלטות משותפת חושפים מטופלים מבוגרים ושבריריים לטיפול־יתר ולהיפוגליקמיה <span class="study-source-link">(<a href="https://pubmed.ncbi.nlm.nih.gov/29724239/">IJHPR, 2018</a>)</span>.
 
 <p class="section-sources">מקורות: <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">התוכנית הלאומית למדדי איכות לרפואת הקהילה בישראל — דוח נתוני 2025 (נובמבר 2026), שקפים 5, 34, 110–114</a> · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf#page=13">מבקר המדינה, היערכות מערכת הבריאות בישראל להזדקנות האוכלוסייה (יוני 2026), עמ׳ 13–15, 33–34</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39873824/">J Gen Intern Med 2025 (PMID:39873824)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/29724239/">Isr J Health Policy Res 2018 (PMID:29724239)</a></p>
 

@@ -129,11 +129,11 @@ Appraising any supplement trial requires checking **four core details**. Separat
 **Algorithm — evaluating an herbal or dietary supplement during CGA (p. 332)**
 
 ```flow
-Incorporate an integrative health and dietary supplement history into the CGA (p. 331)
-Assess total medication count, drug-drug interactions, and drug-supplement interactions (p. 332)
-Does anticipated clinical benefit outweigh polypharmacy and variable product-quality risks (p. 332)?
-yes: Match preparation, dose, and trial duration to patient goals and monitor adverse effects (p. 332)
-no: Practice deprescribing or avoid adding low-value supplements to prevent harm (p. 332)
+In the geriatric assessment, ask about integrative care and dietary supplements
+Count all the drugs, and look for interactions between drugs and between drugs and supplements
+Is the expected benefit greater than the risk of polypharmacy and of products of uneven quality?
+yes: Choose the preparation, the dose and the length of the trial by the patient's goals, and watch for side effects
+no: Stop supplements of low value, and do not add new ones
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331–333, 334, 337</a>; Harrison 22e, pp. 3926–3927</p>
@@ -167,10 +167,10 @@ Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular
 
 | Trial or indication | Regimen and duration | Key finding |
 | --- | --- | --- |
-| OMEMI (post-myocardial infarction [MI]) | 1.8 g/day EPA + DHA × 2 years | No reduction in clinical events |
-| VITAL (primary prevention) | 840 mg/day omega-3 × 5 years | No lower major cardiovascular events or cancer |
-| Depression | ≥ 60% EPA (> 1.5 g EPA + DHA) | Mixed in older adults; still debated |
-| Mild to moderate Alzheimer dementia & age-related macular degeneration | Various doses | No convincing evidence of benefit |
+| OMEMI (post-myocardial infarction [MI]) | 1.8 g a day of EPA plus DHA for 2 years | No reduction in clinical events. |
+| VITAL (primary prevention) | 840 mg a day of omega-3 for 5 years | No fewer major cardiovascular events or cancers. |
+| Depression | At least 60% EPA. More than 1.5 g of EPA plus DHA. | Mixed in older adults, and still debated. |
+| Mild to moderate Alzheimer dementia and age-related macular degeneration | Various doses | No convincing evidence of benefit. |
 
 For depression, formulations with at least 60% EPA relative to DHA appear most effective. However, debate continues, and monotherapy trials remain inconclusive against antidepressants. In rheumatoid arthritis, fish oil eases tender joints and morning stiffness. It also reduces **nonsteroidal anti-inflammatory drug (NSAID)** use.
 
@@ -198,7 +198,9 @@ Dried *Ginkgo biloba* leaves contain flavonoids and terpene lactones that increa
 
 In a 2018 dementia meta-analysis, EGb761 (240 mg daily for 22 to 24 weeks) may improve behavioral and psychological symptoms. It may also decrease caregiver distress. Another 2018 review noted possible relief of concomitant tinnitus and dizziness.
 
-Distinguish behavioral relief in established dementia from dementia prevention. **Overall cognitive evidence conflicts**, and ginkgo did not prevent dementia in a trial of over 3,000 people aged 75 or older. In a 2020 review, 240 mg/day for over 24 weeks may improve cognition in mild dementia or cognitive decline. Long-term data remain sparse, though ginkgo may be considered given scarce options.
+Distinguish behavioral relief in established dementia from dementia prevention. **Overall cognitive evidence conflicts**, and ginkgo did not prevent dementia in a trial of over 3,000 people aged 75 or older.
+
+In a 2020 review, 240 mg/day for over 24 weeks may improve cognition in mild dementia or cognitive decline. Long-term data remain sparse, though ginkgo may be considered given scarce options.
 
 Ginkgo inhibits platelet-activating factor in vitro, and bleeding case reports exist (often confounded by age or antithrombotics). Clinical trials show no bleeding complications. Still, **use caution in bleeding disorders or with aspirin, NSAIDs, warfarin, anticoagulants, or bleeding-risk botanicals**. Skin reactions, gastrointestinal upset, and headaches occur in under 2% of patients.
 
@@ -240,7 +242,9 @@ Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours 
 
 ### Melatonin dosing and safety
 
-For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target. Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
+For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
+
+Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
 
 > Current practice (not the book): Exam: immediate-release melatonin, 0.3 to 2 mg, 1 hour before bedtime. Now: cognitive behavioral therapy for insomnia first; then prolonged-release melatonin from age 55, for up to 3 months, not the immediate-release form. <span class="study-source-link">— European Insomnia Guideline, 2023</span>
 
@@ -304,7 +308,9 @@ For chronic low back pain, a 2017 Cochrane review showed small-to-moderate funct
 
 ### Yoga safety and referral
 
-Safety requires individualized referral. In ~2,500 yoga attendees (mean age 58), 27% reported adverse events, mainly muscle/joint pain and dizziness. Adults older than 70 had fewer total events but more orthostasis. Case reports describe vertebral compression fractures, particularly in postures with flexion or forward folding, and **inversions should be avoided in hypertension or glaucoma**.
+Safety requires individualized referral. Among about 2,500 yoga class attendees (mean age 58), 27% reported adverse events. These were mostly muscle and joint pain, followed by dizziness.
+
+Adults older than 70 had fewer total events but more orthostasis. Case reports describe vertebral compression fractures, particularly in postures with flexion or forward folding, and **inversions should be avoided in hypertension or glaucoma**.
 
 Slower styles such as Iyengar, chair, and restorative yoga fit older adults best. Medically complex patients benefit from one-on-one instruction with a medically trained yoga therapist rather than group classes.
 
@@ -334,11 +340,11 @@ Meta-analyses in hypertension show blood-pressure reductions of 7 mm Hg systolic
 **Algorithm — selecting a safe mind-body modality for an older adult (p. 338)**
 
 ```flow
-Identify primary goal: fall prevention, chronic back pain, mood, or stress-related illness (p. 338)
-Is the patient frail, deconditioned, or at high fall risk (p. 339)?
-yes: Prioritize tai chi (twice weekly for 3-6 months, cuts falls 20%-45%) with a clinically experienced instructor (p. 339)
-no: Consider slower yoga (Iyengar, chair, or restorative) while avoiding inversions in hypertension or glaucoma and flexion in fracture risk (p. 338)
-Refer medically complex patients for 1-on-1 yoga therapy and consider 8-week MBSR meditation as a safe adjunct (p. 340)
+What is the main goal: preventing falls, chronic back pain, mood, or an illness of stress?
+Is the patient frail, deconditioned or at high risk of falls?
+yes: Prefer tai chi, twice weekly for 3-6 months, with an instructor who has clinical experience. It reduces falls by 20% to 45%
+no: Think of slower yoga (Iyengar, chair or restorative). Avoid positions with the head down in hypertension or glaucoma, and bending forward with a risk of fracture
+Send medically complex patients to yoga therapy with a therapist of their own. The 8-week MBSR meditation is a safe addition
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a>; Harrison 22e, p. 3927 (mindfulness meditation pain mechanisms)</p>
@@ -403,9 +409,9 @@ Returning to Ms. S (<a href="?chapter=24#book-figure-24-3">Figure 24-3</a>), her
 | Gait disorder/falls, IADL dependence, frailty | Tai chi, physical therapy, home-safety evaluation, vitamin D3, orthostasis management |
 | MCI and frailty | Tai chi, higher protein intake, Mediterranean or Mediterranean-Dietary Approaches to Stop Hypertension (DASH) Intervention for Neurodegenerative Delay (MIND) diet |
 | Depression and limited social support | Tai chi, psychotherapy, senior center or adult day health referral |
-| Multicomplexity and polypharmacy | Prognosis-aligned goals; **deescalate or deprescribe gabapentin**; stop nonessential vitamin E; decline omega-3 |
+| Multicomplexity and polypharmacy | Set goals that fit her prognosis. **Lower or stop gabapentin.** Decline omega-3 supplements. Stop nonessential vitamin E. |
 
-Equally important, integrative care meant **restraint and deprescribing** rather than adding pills. After reviewing the evidence, Ms. S stopped nonessential vitamin E. She targeted sedating gabapentin for tapering and declined omega-3 supplements to avoid worsening polypharmacy. Serial reassessment, goal alignment, and resilience building sustain healthy aging over time.
+Equally important, integrative care meant **restraint and deprescribing** rather than adding pills. After reviewing the evidence, Ms. S stopped nonessential vitamin E. She planned to taper the sedating gabapentin. She declined omega-3 supplements to avoid worsening polypharmacy. Serial reassessment, goal alignment, and resilience building sustain healthy aging over time.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342–343</a>.</p>
 
@@ -420,35 +426,38 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| **≥ 12 s** | Timed Up and Go (TUG) fall-risk cutoff on comprehensive geriatric assessment | — |
-| 1,000–2,000 mg/day | Active eicosapentaenoic acid (EPA) + docosahexaenoic acid (DHA) fish oil consideration range | — |
-| ≥ 60% EPA (> 1.5 g) | Fish oil ratio/dose for depression (mixed older-adult evidence) | — |
-| 1.8 g/day × 2 yr | OMEMI fish oil trial after recent myocardial infarction; no event reduction | — |
-| 840 mg/day × 5 yr | VITAL omega-3 trial; no fewer major cardiovascular events or cancers | — |
-| 100–600 mg/day (30 d–3 mo) | Coenzyme Q10 (CoQ10) range easing statin muscle symptoms in trials | — |
-| 100 mg TID × 2 yr | Q-SYMBIO: CoQ10 three times daily (TID) cut death and hospitalization in moderate-to-severe heart failure with reduced ejection fraction | — |
-| 240 mg/day × 22–24+ wk | *Ginkgo* EGb761 (24% flavonoids, 6% terpenes); bleeding caution | — |
-| 800 IU/day | Vitamin E α-tocopherol, in international units (IU), for biopsy-proven nondiabetic nonalcoholic steatohepatitis | — |
-| 800 mg/day | Chondroitin hand osteoarthritis trial dose; 2019 conditional exception, reversed in 2026; European guidance still lists it | — |
-| 200–1,600 mg/day divided | S-adenosylmethionine (SAM-e) on an empty stomach; screen for bipolar disorder (mania) | — |
-| 0.3–2 mg IR (max 9–10 mg) | Immediate-release (IR) melatonin 1 h before bed (endogenous peak 2–4 am) | — |
-| 300–900 mg (0.8% valerenic) | Valerian 30 min–2 h before bed; needs weeks; caution in severe liver disease | — |
-| 20 mg (1 mg 27-deoxyactein) | Black cohosh Remifemin 1–2×/day; safety unknown beyond 6 mo | — |
-| 160 mg BID × 8 wk | Saw palmetto usual dose twice daily (BID); judge response at 8 weeks; likely no prostate-specific antigen effect | — |
-| 27% | Yoga adverse-event rate in 1 study (fewer events but more orthostasis > 70 yr) | — |
-| 20%–45% (58% vs stretching) | Tai chi fall reduction (58% in 1 high-risk 24-wk study); community classes 2×/wk × 3–6 mo | — |
-| 8 wk; −7 / −4 mm Hg | Mindfulness-based stress reduction length; meditation systolic/diastolic blood pressure fall in hypertension (striking > 70 yr) | — |
-| 12–15 sessions / 6–8 wk | Acupuncture course for chronic musculoskeletal, headache, and osteoarthritis pain | — |
+| **12 s or more** | A Timed Up and Go (TUG) time this long suggests a higher risk of falls. |
+| 1,000–2,000 mg a day | The doses of EPA plus DHA from fish oil that are worth considering. |
+| At least 60% EPA | For depression, this share of EPA relative to DHA appears most effective. Doses over 1.5 g may help. The evidence in older adults is mixed. |
+| 1.8 g a day for 2 years | In the OMEMI trial, this fish oil dose did not reduce clinical events in older patients after a recent myocardial infarction. |
+| 840 mg a day for 5 years | In the VITAL trial, this omega-3 dose brought no fewer major cardiovascular events or cancers. |
+| 100–600 mg a day for 30 days to 3 months | In trials, coenzyme Q10 (CoQ10) eased statin muscle symptoms whatever the dose or duration in this range. |
+| 100 mg three times a day | The coenzyme Q10 dose tested in moderate to severe heart failure with reduced ejection fraction (Q-SYMBIO trial). At 2 years it had cut death and hospitalization. |
+| 240 mg a day for 22 to 24 weeks or more | The dose of *Ginkgo* EGb761 in the dementia trials. It holds 24% flavonoids and 6% terpenes. Watch for bleeding risk. |
+| 800 IU/day | Vitamin E (α-tocopherol), in international units (IU), for biopsy-proven nonalcoholic steatohepatitis in patients without diabetes. |
+| 800 mg a day | The chondroitin dose in the hand osteoarthritis trial. For this use there was a conditional exception<span class="study-source-link"> (ACR, 2019)</span>. It was reversed, with a strong recommendation against<span class="study-source-link"> (ACR, 2026)</span>. European guidance says it may still be used<span class="study-source-link"> (EULAR, 2018)</span>. |
+| 200–1,600 mg a day, in divided doses | The recommended dose of S-adenosylmethionine (SAM-e). Take it on an empty stomach. Screen for bipolar disorder, because it may bring on mania. |
+| 0.3–2 mg IR (max 9–10 mg) | Starting dose of immediate-release (IR) melatonin, 1 hour before bed, and the maximum dose. The body's own melatonin peaks at 2 to 4 am. |
+| 300–900 mg (0.8% valerenic) | Valerian extract, taken 30 minutes to 2 hours before bed. It needs several weeks to work. Use caution in severe liver disease. |
+| 20 mg (1 mg 27-deoxyactein) | The black cohosh tablet Remifemin, taken 1 to 2 times a day. Safety beyond 6 months is not known. |
+| 160 mg twice a day | The usual dose of saw palmetto, with 8 weeks to judge the response. It likely has no effect on prostate-specific antigen. |
+| 27% | The share of yoga class attendees who reported an adverse event, in one study. People over 70 reported fewer events but had more orthostasis. |
+| 20%–45% | How much tai chi reduces falls in meta-analyses. In one 24-week study of high-risk adults, it cut falls by 58% compared with stretching. Most successful community classes met 2 times a week for 3 to 6 months. |
+| 7 and 4 mm Hg | The fall in systolic and diastolic blood pressure with meditation in hypertension. It is particularly striking over age 70. The mindfulness-based stress reduction program lasts 8 weeks. |
+| 12–15 sessions over 6–8 weeks | A typical acupuncture course for common pain conditions. Acupuncture works for chronic musculoskeletal, headache, and osteoarthritis pain. |
 | ~25% lead; ~50% mercury | Tested Ayurvedic supplements with high heavy-metal contamination | — |
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a>; ACR 2026 Osteoarthritis Guideline Summary (p. 3); European Alliance of Associations for Rheumatology (EULAR, 2018, hand osteoarthritis)</p>
 
 ## Israeli context
 
-**חובת הכללת תוספי תזונה בבדיקת מכלול הטיפול התרופתי (חוזר מינהל רפואה 3/2013).** החוזר מגדיר את **״מכלול הטיפול התרופתי״** כסך כל התכשירים **ותוספי התזונה** שהמטופל נוטל (עמ׳ 2), ומחייב את רושם המרשם לבחון שימוש בתוספי תזונה, תכשירים ללא מרשם וצמחי מרפא בעת מתן מרשם חדש, חידוש מרשם כרוני וסמוך לשחרור מאשפוז (סעיפים ה׳2.2, 4.1, 4.3). בנוסף נדרשת הדרכת מטופלים כרוניים על חשיבות יידוע הרופא והרוקח לפני התחלת כל תוסף או תכשיר ללא מרשם (סעיף ו׳2).
+**חובת הכללת תוספי תזונה בבדיקת מכלול הטיפול התרופתי (חוזר מינהל רפואה 3/2013).** החוזר מגדיר את **״מכלול הטיפול התרופתי״** כסך כל התכשירים **ותוספי התזונה** שהמטופל נוטל (עמ׳ 2), ומחייב את רושם המרשם לבחון שימוש בתוספי תזונה, תכשירים ללא מרשם וצמחי מרפא בעת מתן מרשם חדש, חידוש מרשם כרוני וסמוך לשחרור מאשפוז (סעיפים ה׳2.2, 4.1, 4.3).
+
+בנוסף נדרשת הדרכת מטופלים כרוניים על חשיבות יידוע הרופא והרוקח לפני התחלת כל תוסף או תכשיר ללא מרשם (סעיף ו׳2).
 
 **שימוש בתוספי תזונה וצמחי מרפא (DHS), אינטראקציות ותת־תיעוד במאושפזים בישראל.** שלושה מחקרי שאלונים במרכז רפואי אקדמי ציבורי בחיפה מדגימים עד כמה שכיח — ונדיר בתיעוד — השימוש ב־DHS בקרב מאושפזים בישראל:
-- **שימוש יומיומי גבוה ופער בתיעוד<span class="study-source-link"> (2020)</span>:** במחקר פרוספקטיבי נבדקו 267 מאושפזים ב־3 מחלקות פנימיות בחיפה. מביניהם, **50.6%** נטלו DHS מדי יום. רובם (**53.7%**) נטלו יותר מתכשיר אחד. השימוש היה שכיח יותר במטופלים מבוגרים (`OR 1.02`, `p = 0.034`). דיווח לרופאים נעשה ב־**42%** מהמטופלים, לרוב ביוזמת המטופל (**82.1%**). אף שדווח לרופאים על **41.8%** מהתכשירים, רק **11.9%** תועדו ברשומה הרפואית. תיעוד ויטמינים ומינרלים (**17.7%**) היה גבוה משמעותית מתיעוד צמחי מרפא (**2.9%**)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med, 2020</a>)</span>.
+- **שימוש יומיומי גבוה ופער בתיעוד<span class="study-source-link"> (2020)</span>:** במחקר פרוספקטיבי נבדקו 267 מאושפזים ב־3 מחלקות פנימיות בחיפה. מביניהם, **50.6%** נטלו DHS מדי יום. רובם (**53.7%**) נטלו יותר מתכשיר אחד. השימוש היה שכיח יותר במטופלים מבוגרים (`OR 1.02`, `p = 0.034`).
+- דיווח לרופאים נעשה ב־**42%** מהמטופלים, לרוב ביוזמת המטופל (**82.1%**). אף שדווח לרופאים על **41.8%** מהתכשירים, רק **11.9%** תועדו ברשומה הרפואית. תיעוד ויטמינים ומינרלים (**17.7%**) היה גבוה משמעותית מתיעוד צמחי מרפא (**2.9%**)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med, 2020</a>)</span>.
 - **אינטראקציות פוטנציאליות בין תרופות לתוספים<span class="study-source-link"> (2017)</span>:** מבין 927 מאושפזים שענו לשאלון, 458 (**49%**) דיווחו על שימוש ב־DHS. ל־**47%** מהמשתמשים (215) הייתה לפחות אינטראקציה פוטנציאלית אחת במהלך האשפוז. מבין האינטראקציות, **15%** היו בעלות משמעות קלינית פוטנציאלית. גיל מבוגר (`p = 0.002`) ומספר גבוה יותר של תרופות או תוספים נקשרו לאינטראקציות פוטנציאליות. הרופאים תיעדו רק **16.5%** מהתוספים שהיו מעורבים באינטראקציות<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med, 2017</a>)</span>.
 - **אירועי לוואי קליניים<span class="study-source-link"> (2017)</span>:** מחקר חתך כלל 947 מאושפזים ב־12 מחלקות באותו מרכז בחיפה. בקרב **3.7%** ממשתמשי ה־DHS (17 מ־458) אירע אירוע לוואי שעשוי להיגרם מאינטראקציית DHS–תרופה או DHS–DHS. שיעור זה שקול לכ־**1 מכל 55 אשפוזים**. האינטראקציות אירעו בשכיחות גבוהה יותר במטופלים מבוגרים (`p = 0.025`)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27759172/">Br J Clin Pharmacol, 2017</a>)</span>.
 

@@ -2,7 +2,9 @@
 
 # The Patient Perspective
 
-Medical records capture diagnoses, prescriptions, and test results, yet they often miss what older adults worry about, save at home, defer because of cost, or experience outside clinic walls. Drawing on population surveys of older adults across clinical care, health care access, and social well-being, this chapter turns everyday patient perspectives into practical bedside questions. Two principles run throughout: primary care clinicians are trusted sources of guidance, and many concerns that matter most to patients remain unspoken unless clinicians actively invite the conversation.
+Medical records capture diagnoses, prescriptions, and test results, yet they often miss what older adults worry about, save at home, defer because of cost, or experience outside clinic walls.
+
+Drawing on population surveys of older adults across clinical care, health care access, and social well-being, this chapter turns everyday patient perspectives into practical bedside questions. Two principles run throughout: primary care clinicians are trusted sources of guidance, and many concerns that matter most to patients remain unspoken unless clinicians actively invite the conversation.
 
 ## Reading patient-reported surveys and the clinical record
 
@@ -79,10 +81,10 @@ Effective nonopioid medications and nonmedication strategies treat many painful 
 **Algorithm — medication review, antibiotic stewardship, and opioid counseling (p. 288–290)**
 
 ```flow
-Conduct a comprehensive medication review covering prescriptions, supplements, interactions, and costs (p. 288) -> Prescribe exact antibiotic quantities and advise safe disposal of leftover pills (p. 289)
-Opioid being considered for pain management (p. 289–290)?
-yes: Prefer nonopioid and nonmedication strategies first; if prescribed, counsel on side effects, tapering, addiction, overdose, and leftover disposal (p. 289–290)
-no: Maintain nonopioid pain plan and revisit medication affordability and adherence (p. 288, 290)
+Review all the drugs: prescriptions, supplements, interactions and costs -> Prescribe the exact number of antibiotic pills, and explain how to dispose of leftovers safely
+Do you think of an opioid for the pain?
+yes: First try other drugs and measures without drugs. If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills
+no: Go on without an opioid, and ask again whether the patient can afford and does take the drugs
 ```
 
 ### Medical cannabis
@@ -93,13 +95,13 @@ Clinicians should screen neutrally for cannabis use and ask which specific produ
 
 ### Sexual health
 
-Romantic relationships and sexuality contribute to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>). Sexual activity tends to decline across older age strata. Denominator wording matters when comparing relationship-specific surveys with population-wide surveys. Despite its importance, sexual health is rarely discussed, and older patients usually must initiate the talk.
+Romantic relationships and sexuality contribute to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>). Sexual activity tends to decline with age. When you compare figures, check whether they count all older adults or only those in a romantic relationship. Despite its importance, sexual health is rarely discussed, and older patients usually must initiate the talk.
 
 Silence does not signify lack of interest. Proactively offer **private, neutral opportunities** to discuss sexual health, function, and medication side effects. Do so regardless of age or health status, while respecting a patient's choice to decline.
 
 ### Urinary incontinence in women
 
-Urinary leakage affects many older women, yet most manage symptoms without medical input. Surveys distinguish overall prevalence among all older women from frequency, bother, or consultation among those who leak. Common self-management strategies in <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> include:
+Urinary leakage affects many older women, yet most manage symptoms without medical input. How often the leakage happens and how much it bothers are counted only among women who leak. So is the share who spoke to a doctor. Common self-management strategies in <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> include:
 
 - Pads or protective garments
 - Pelvic floor exercises
@@ -191,10 +193,10 @@ Clinicians should actively invite advance care planning conversations and help f
 **Workflow — advance care planning from values to documentation (p. 294)**
 
 ```flow
-Proactively invite discussion of personal values, goals, and serious-illness care preferences (p. 294) -> Share preferences with likely surrogate decision-makers such as family or friends (p. 294)
-Legal advance care documents already completed (p. 294)?
-yes: Confirm trusted surrogates know the wishes and review plans regularly so they stay accurate (p. 294)
-no: Address barriers such as discomfort or not knowing how, and facilitate medical durable power of attorney and advance directive completion (p. 294)
+Invite a talk about values, goals and wishes for care in serious illness -> The patient shares these wishes with those who may decide later, such as family or friends
+Are there already legal advance care documents?
+yes: Make sure that the people the patient trusts know the wishes, and review the plan regularly so that it stays correct
+no: Ask what stands in the way, such as discomfort or not knowing how. Help the patient to complete a medical durable power of attorney and an advance directive
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025</p>
@@ -203,7 +205,7 @@ no: Address barriers such as discomfort or not knowing how, and facilitate medic
 
 ### Everyday ageism
 
-Ageism encompasses stereotypes, prejudice, and discrimination toward older adults. Everyday ageism organizes into **three categories spanning nine forms** (<a href="?chapter=21#book-table-21-2">Table 21-2</a>):
+Ageism encompasses stereotypes, prejudice, and discrimination toward older adults. Everyday ageism falls into **three categories with nine forms** (<a href="?chapter=21#book-table-21-2">Table 21-2</a>):
 
 **Categories and daily-life forms of ageism**
 
@@ -226,7 +228,7 @@ Cross-sectional survey associations do not prove causation in an individual visi
 
 **Food insecurity** is difficulty acquiring or accessing food due to a lack of money. Severe food insecurity means cutting food quality or quantity because resources are limited.
 
-In Israel, 4.0% of adults aged 65 and older forwent a hot meal due to financial difficulty. Over the prior year, this occurred at least once every two days. That rate was 4.8% at ages 65 to 74 versus 2.9% at ages 75 and older.
+In Israel, 4.0% of adults aged 65 and older gave up a hot meal at least once every two days in the past year because of money. That rate was 4.8% at ages 65 to 74 and 2.9% at ages 75 and older.
 
 In <a href="?chapter=21#book-figure-21-7">Figure 21-7</a>, food insecurity tracks fair or poor physical health, mental health, and poorer diet quality. Community nutrition and meal programs often remain underused due to five common barriers:
 
@@ -251,10 +253,10 @@ For patients using essential electric medical equipment, a medication refill doe
 **Workflow — disaster and outage preparedness for older adults (p. 296–297)**
 
 ```flow
-Check for a 7-day supply of essential medications, health supplies, food, and water (p. 297) -> Confirm enrollment in local emergency alerts and an evacuation plan discussed with family or friends (p. 297)
-Uses essential medical equipment requiring electricity (p. 297)?
-yes: Verify an alternative power source and contingency plan for power outages lasting over a day (p. 296–297)
-no: Review mobility, chronic-condition, and support-network plans for severe weather or evacuation (p. 296–297)
+Is there a 7-day supply of essential drugs, health supplies, food and water? -> Is the patient signed up for local emergency alerts, with an evacuation plan that family or friends know?
+Does the patient use medical equipment that needs electricity?
+yes: Make sure that there is another source of power, and a plan for a power cut longer than a day
+no: Go over the plans for bad weather or evacuation: mobility, chronic diseases and who can help
 ```
 
 ### Pets
@@ -271,7 +273,9 @@ Pets can **help or hinder** self-care and adherence to treatment plans. Ask abou
 
 ### Dementia caregiving
 
-Family caregivers provide multi-year support to older adults with dementia or cognitive impairment, often while remaining employed. In Israel, **95%** of care-dependent older adults receive care at home. By comparison, home-based care averages about 70% across the Organisation for Economic Co-operation and Development (OECD). By late 2025, about 392,000 people (30% of pension-age adults) received the National Insurance long-term care benefit.
+Family caregivers provide multi-year support to older adults with dementia or cognitive impairment, often while remaining employed. In Israel, **95%** of care-dependent older adults receive care at home.
+
+By comparison, home-based care averages about 70% across the Organisation for Economic Co-operation and Development (OECD). By late 2025, about 392,000 people (30% of pension-age adults) received the National Insurance long-term care benefit.
 
 Caregiving commonly brings overlapping positive and negative experiences, feeling both rewarding and stressful. It can delay the caregiver's own medical appointments and strain self-care, relationships, daily tasks, and employment. Formal supports remain widely underused even by caregivers who want them:
 
@@ -316,15 +320,15 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 7-day supply | Emergency medications, health supplies, food, water; verify electric backup power | — |
-| ≤1 time/week | Infrequent social contact outside home; distinguish subjective loneliness from living alone | — |
+| 7-day supply | Keep this much medicine, health supplies, food and water for emergencies. Check that electric medical equipment has another source of power. |
+| Once a week or less | Contact this seldom with people outside the home counts as infrequent. Do not confuse loneliness, which is a feeling, with living alone. |
 | 5 strategies | Cognitive protection: exercise, diabetes control, smoking cessation, hypertension, hearing | — |
-| 3 categories, 9 forms | Everyday ageism scope; reporting ≥3 forms went with worse physical and mental health | — |
+| 3 categories, 9 forms | The scope of everyday ageism. Reporting 3 or more forms went with worse physical and mental health. |
 | 25%–50% | Estimated undiagnosed dementia in developed countries (Brookdale 2025) | — |
 | 95% | Care-dependent older adults receiving care at home (Israel) | — |
-| ~2.5x | Emergency department visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419.0; Israel) | — |
-| 5.7% | Adults 65+ needing medications who forwent them due to cost in past year (Israel) | — |
-| 26.6% | Adults 65+ feeling lonely occasionally or often (32.2% women vs 19.9% men; Israel) | — |
+| About 2.5 times | In Israel, emergency visits are this much more frequent at age 85 and older than at 65 to 74: 1,046.8 against 419.0 visits per thousand people. |
+| 5.7% | In Israel, adults 65 and older who needed medicines but went without them in the past year because of cost. |
+| 26.6% | Israelis aged 65 and older who feel lonely sometimes or often. The rate is 32.2% in women and 19.9% in men. |
 
 <p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a>; Myers-JDC-Brookdale Institute yearbook 2025; State Comptroller, population-aging report (June 2026)</p>
 
@@ -335,7 +339,8 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 - **אוכלוסיית בני 65+, מגורים לבד ומוגבלות:** בסוף 2025 חיו בישראל כ־**1.317 מיליון** תושבים בני 65+ (**13.3%** מהאוכלוסייה). כ־**292 אלף** בני 65+ (**כ־24%**) גרו בגפם (**כ־32%** מהנשים לעומת **כ־14%** מהגברים). כ־**583.7 אלף** בני 65+ היו רשומים במרשם האנשים עם מוגבלות ב־2025 (**42.2%** מכלל הרשומים)<span class="study-source-link"> (למ״ס 344/2026)</span>.
 - **טיפול ביתי וסיעוד ארוך־טווח:** **95%** מהקשישים הסיעודיים בישראל מטופלים בביתם. נתון זה גבוה מהממוצע במדינות ה־OECD העומד על **כ־70%**. בסוף 2025 היו בישראל כ־**392,000** זכאים לגמלת סיעוד<span class="study-source-link"> (מבקר המדינה, יוני 2026)</span>.
 - **תת־אבחון של דמנציה:** שיעור תת־האבחון של דמנציה בארצות מפותחות מוערך ב־**25%–50%**<span class="study-source-link"> (שנתון ברוקדייל 2025, עמ׳ 136)</span>.
-- **שימוש במלר״ד ובאשפוז הכללי:** בשנת 2022 היוו בני 65+ **23.3%** מכלל הביקורים במלר״ד. שיעור הביקורים לאלף נפש עולה עם הגיל: **419.0** בגילי 65–74, **712.3** בגילי 75–84 ו־**1,046.8** בגיל 85+. שיעור הביקורים החוזרים למלר״ד בתוך חודש היה **22.2%** בבני 65+ לעומת **17.5%** בכלל האוכלוסייה<span class="study-source-link"> (שנתון 2025, עמ׳ 133, 162)</span>. בשנת 2023 היוו בני 65+ **38.8%** מכלל האשפוזים הכלליים. משך השהייה הממוצע שלהם במחלקות הכלליות היה **4.7 ימים**<span class="study-source-link"> (שנתון 2025, עמ׳ 134)</span>.
+- **שימוש במלר״ד ובאשפוז הכללי:** בשנת 2022 היוו בני 65+ **23.3%** מכלל הביקורים במלר״ד. שיעור הביקורים לאלף נפש עולה עם הגיל: **419.0** בגילי 65–74, **712.3** בגילי 75–84 ו־**1,046.8** בגיל 85+.
+- שיעור הביקורים החוזרים למלר״ד בתוך חודש היה **22.2%** בבני 65+ לעומת **17.5%** בכלל האוכלוסייה<span class="study-source-link"> (שנתון 2025, עמ׳ 133, 162)</span>. בשנת 2023 היוו בני 65+ **38.8%** מכלל האשפוזים הכלליים. משך השהייה הממוצע שלהם במחלקות הכלליות היה **4.7 ימים**<span class="study-source-link"> (שנתון 2025, עמ׳ 134)</span>.
 - **קושי כלכלי וויתור על טיפול מסיבות כלכליות (בני 65+):** **19.9%** התקשו לכסות את ההוצאות החודשיות של משק הבית<span class="study-source-link"> (ממוצע 2022–2024, שנתון 2025, עמ׳ 233)</span>. בשנה הקודמת ויתרו מסיבות כלכליות **8.0%** על טיפול רפואי (שאינו שיניים), **5.7%** על תרופות ו־**4.0%** על ארוחה חמה לפחות פעם ביומיים<span class="study-source-link"> (שנתון 2025, עמ׳ 233)</span>. טיפולי שיניים היוו **25.1%** מההוצאה הבריאותית של משקי בית עם בני 65+, ו־**29.3%** בקרב בני 65+ הגרים לבד<span class="study-source-link"> (2022, שנתון 2025, עמ׳ 231)</span>.
 - **נגישות דיגיטלית (בני 65+):** **73.7%** השתמשו באינטרנט ב־3 החודשים הקודמים (לעומת **89.0%** בבני 20+), **79.9%** בגילי 65–74 ו־**64.7%** בגיל 75+; מבין המשתמשים המבוגרים, **67.3%** ערכו שיחות וידאו/טלפון ו־**67.2%** חיפשו מידע רפואי<span class="study-source-link"> (2022–2024, שנתון 2025, עמ׳ 255)</span>. טלפון סלולרי היה ב־**95.9%** ממשקי הבית של בני 65+ וב־**91.0%** מהגרים לבד<span class="study-source-link"> (2022, שנתון 2025, עמ׳ 187)</span>.
 - **בדידות וביטחון בשכונה (בני 65+):** **26.6%** חשו בדידות לעיתים קרובות או מדי פעם (**32.2%** מהנשים לעומת **19.9%** מהגברים). השיעור עלה מ־**23.1%** בגילי 65–74 ל־**31.6%** בבני 75+. **7.6%** חשו שאין להם על מי לסמוך בשעת משבר (**9.1%** מהגברים). **22.3%** לא היו מרוצים מתחושת הביטחון בהליכה לבד באזור המגורים בשעת החשכה<span class="study-source-link"> (2022–2024, שנתון 2025, עמ׳ 187, 257)</span>.
