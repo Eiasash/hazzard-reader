@@ -87,7 +87,7 @@ At **age 70 or over**, oral steroids for 3 months or more call for osteoporosis 
 
 Steroid treatment, not a pituitary or adrenal tumor, is the commonest cause of Cushing syndrome.
 
-**Is it only age?**
+**Cushing syndrome or only age**
 
 | What you see | Cushing syndrome | Only age |
 |---|---|---|
@@ -150,7 +150,7 @@ If still high, measure **intact PTH** first, then 25-hydroxyvitamin D for accomp
 
 About 80% have no symptoms. An older patient may have fatigue, **proximal weakness**, mostly in the legs, constipation, depression, or new or worse **cognitive impairment**.
 
-**Exam:** cognitive decline fits; distal weakness, chest pain and diarrhea do not (Basic, 2023).
+**Exam:** cognitive decline fits; distal weakness, chest pain and diarrhea do not (Basic exam, 2023).
 
 **Any one of these is enough to consider surgery (exam)**
 
