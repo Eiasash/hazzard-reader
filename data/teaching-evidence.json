@@ -520585,20 +520585,6 @@
         }
       ]
     },
-    "study/39s/sentence/f1fafae2310ef288d214@f1fafae2310ef288d214a0e23e4be5a0cd5ea49907e3139ffbf13a7966dcdb28": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "We suggest immediate treatment with a",
-      "sha256": "2da5d59bbfd0c2ea3d387cedce60716ae37d5a5e359eb837d22cbdc3100af299",
-      "also": [
-        {
-          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-          "locator": "PDF p. 10",
-          "firstSix": "Severity Symptom Moderately severe Nausea without",
-          "sha256": "a7926c6db6b8cdb24d102dffafcb6f7c4cd410364191d093c1fcf214f079d236"
-        }
-      ]
-    },
     "study/39s/sentence/feb70a864533ad752d62@feb70a864533ad752d623cfc211354df192793646b513ecce56bf993da5644f0": {
       "source": "Hazzard 8e",
       "locator": "p. 585",
@@ -522131,20 +522117,6 @@
       "firstSix": "In the appropri ate clinical setting",
       "sha256": "479364e2a8dec4f0f42ce04e198a866f909dfb1914a4913a30c3c4893581fa01"
     },
-    "study/39s/row/762ac3a6c4a0b7fa8a76@09dd09482e465373292742c2685e520751ebd4a7cf41185f91be094b42d7f55e": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate or profound hyponatraemia we",
-      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba",
-      "also": [
-        {
-          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-          "locator": "PDF p. 17",
-          "firstSix": "We define mild hyponatraemia as a",
-          "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74"
-        }
-      ]
-    },
     "study/39s/sentence/a8387e7fcc0d043ba436@a8387e7fcc0d043ba4364fc1e9a95547355cf2bbd367d216df110d73a703b7e4": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
       "locator": "PDF p. 19",
@@ -522237,12 +522209,6 @@
       "firstSix": "Hypovolemia is suggested by a low",
       "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701"
     },
-    "study/39s/row/762ac3a6c4a0b7fa8a76@1d62d59f3d2f02ba8fc203555bce1a498da1a10f2116fe0aeb5c9fc74522c5cb": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "242 Essential criteria Effective serum osmolality",
-      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
-    },
     "study/39s/sentence/b5912a40d3f6da258b4c@b5912a40d3f6da258b4cab63872622082d2542e87ab6ed632bfe28ebad5b8e6e": {
       "source": "Harrison 22e",
       "locator": "p. 3770",
@@ -522276,18 +522242,6 @@
           "sha256": "e73ae40340e662f60ff5b8eaf76da31337574e745f86738b62ab8f56bbfdcd89"
         }
       ]
-    },
-    "study/39s/row/762ac3a6c4a0b7fa8a76@cc9a90351ce6c95aaac5c58594ffcb6433c3d5bbeccd0811b91fe3c2d8b030ec": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "242 Essential criteria Effective serum osmolality",
-      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
-    },
-    "study/39s/row/762ac3a6c4a0b7fa8a76@82726ac4ea6df7ca441038be210e3c6a0020f4c259a5fecea0d288ad0213b135": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "Stop non-essential fluids medications and other",
-      "sha256": "2a72de24b68a049373607c6da4257b1153b13d8b2ed39045afb9a7696eb55e90"
     },
     "study/39s/sentence/28a07e87647aa74306b5@28a07e87647aa74306b572ff06ca71d90c398658b52da9e4f16e37346330e2bd": {
       "source": "Harrison 22e",
@@ -522335,25 +522289,77 @@
       "firstSix": "Hypovolemic individuals will respond to 0.9",
       "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
     },
-    "study/39s/row/762ac3a6c4a0b7fa8a76@2a6a7616a443d3e1d597b5355cfcbbe0ece26e52d06cd241b57dec770194abff": {
+    "study/39s/row/ffc7997d5607fe0ca8aa@09dd09482e465373292742c2685e520751ebd4a7cf41185f91be094b42d7f55e": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend prompt i.v infusion of",
-      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba",
       "also": [
         {
           "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-          "locator": "PDF p. 32",
-          "firstSix": "We suggest immediate treatment with a",
-          "sha256": "2da5d59bbfd0c2ea3d387cedce60716ae37d5a5e359eb837d22cbdc3100af299"
-        },
+          "locator": "PDF p. 17",
+          "firstSix": "We define mild hyponatraemia as a",
+          "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74"
+        }
+      ]
+    },
+    "study/39s/sentence/c2572f2082ebda98fa29@c2572f2082ebda98fa29bdcf109b655878d45ede1d8b5543cec865625242e157": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "We suggest immediate treatment with a",
+      "sha256": "2da5d59bbfd0c2ea3d387cedce60716ae37d5a5e359eb837d22cbdc3100af299",
+      "also": [
         {
           "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
           "locator": "PDF p. 10",
           "firstSix": "Severity Symptom Moderately severe Nausea without",
           "sha256": "a7926c6db6b8cdb24d102dffafcb6f7c4cd410364191d093c1fcf214f079d236"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 26",
+          "firstSix": "For a correct interpretation of the",
+          "sha256": "0fa7e9ba7cebdfd1378d883ca3a0786cc881dac534b5bac2507d0c4d6eca9d57"
         }
       ]
+    },
+    "study/39s/sentence/4823c88dbdd72fcb76cc@4823c88dbdd72fcb76cc4d94c7b8b584e0c6173fe9fa6b8bdcdddaaa5d3545d4": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "If hyponatraemia is mild and symptoms",
+      "sha256": "aea21aa5fb364962ab11e84b470457f87c9e5eb058b019af6479c26319195cf0",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "We define mild hyponatraemia as a",
+          "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74"
+        }
+      ]
+    },
+    "study/39s/row/ffc7997d5607fe0ca8aa@1d62d59f3d2f02ba8fc203555bce1a498da1a10f2116fe0aeb5c9fc74522c5cb": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/row/ffc7997d5607fe0ca8aa@cc9a90351ce6c95aaac5c58594ffcb6433c3d5bbeccd0811b91fe3c2d8b030ec": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/row/ffc7997d5607fe0ca8aa@82726ac4ea6df7ca441038be210e3c6a0020f4c259a5fecea0d288ad0213b135": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Stop non-essential fluids medications and other",
+      "sha256": "2a72de24b68a049373607c6da4257b1153b13d8b2ed39045afb9a7696eb55e90"
+    },
+    "study/39s/row/ffc7997d5607fe0ca8aa@3f5079ff98acd83c8fc4303f1689feeb253c7879d1954c98edb6dd10dae17961": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
     }
   },
   "corrections": {
