@@ -392,6 +392,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 /* Use normal list and paragraph spacing around standalone reading boxes. */
 #copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap,.study-key-point):not([hidden],details) {margin-block-end:var(--prose-gap)}
+#copy.reading-copy .study-current-practice:not(details) p:not([hidden],.meta,.eyebrow):not(:has(~ :is(p,ul,ol):not([hidden]))) {margin-block-end:0}
 #copy .reading-actions-only {margin-block-end:4px}
 #copy .reading-actions-only .reading-table-subject {position:absolute}
 #copy .reading-media-footer {align-items:center;gap:4px 12px}
