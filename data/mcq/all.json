@@ -26374,7 +26374,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Reassess on hospital day 22 because the unchanged wound has had two weeks of treatment since the current plan began on day 8.**\n\n**A. Hospital day 36.** Waiting four weeks on an unchanged plan delays reassessment by two weeks.\n**B. Hospital day 22.** Two weeks without improvement in size or drainage warrant reviewing the current plan.\n**C. Hospital day 68.** Sixty days is used to compare healing rates across stages, well past the first review.\n**D. Hospital day 29.** Counting from admission ignores that the current treatment began a week later.\n\nTrap: Hospital day 29 follows the longer interval used to judge healing of deep wounds, whereas the question asks when to reassess a stalled treatment plan.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689.",
+    "explanation": "**Reassess on hospital day 22 because the unchanged wound has had two weeks of treatment since the current plan began on day 8.**\n\n**A. Hospital day 36.** Waiting four weeks on an unchanged plan delays reassessment by two weeks.\n**B. Hospital day 22.** Two weeks without improvement in size or drainage warrant reviewing the current plan.\n**C. Hospital day 68.** Sixty days is used to compare healing rates across stages, well past the first review.\n**D. Hospital day 29.** Day 29 is four weeks after admission. The current plan began only on day 8, and without signs of healing it is reconsidered after 2 weeks, on day 22.\n\nTrap: Hospital day 29 follows the longer interval used to judge healing of deep wounds, whereas the question asks when to reassess a stalled treatment plan.\n\nReference · Hazzard 8e, ch. 46, pp. 680, 688–689.",
     "ref": "Hazzard 8e, ch. 46, pp. 680, 688–689",
     "images": [],
     "topic": 10,
@@ -26416,7 +26416,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hospital day 29.** Counting from admission ignores that the current treatment began a week later."
+          "body": ". Hospital day 29.** Day 29 is four weeks after admission. The current plan began only on day 8, and without signs of healing it is reconsidered after 2 weeks, on day 22."
         }
       ]
     ],
@@ -184472,7 +184472,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain a quantitative wound bed swab because stalled healing with increasing yellow drainage raises concern for local infection.**\n\n**A. Quantitative swab culture of the wound bed.** Light pressure on the wound bed draws fluid for culture using the Levine technique.\n**B. Bone biopsy with histology and culture.** No bone is visible or described as palpable to suggest underlying osteomyelitis.\n**C. Hyperbaric oxygen therapy in a chamber.** Hyperbaric oxygen can help refractory osteomyelitis, which has not been established here.\n**D. Fecal diversion with a diverting colostomy.** Consider diversion when uncontrolled stool exposure contaminates the wound, a problem absent here.\n\nTrap: For suspected osteomyelitis, look for palpable or visible bone before choosing bone biopsy on the basis of stage alone.\n\nReference · Hazzard 8e, ch. 46, p. 695",
+    "explanation": "**Obtain a quantitative wound bed swab because stalled healing with increasing yellow drainage raises concern for local infection.**\n\n**A. Quantitative swab culture of the wound bed.** Light pressure on the wound bed draws fluid for culture using the Levine technique.\n**B. Bone biopsy with histology and culture.** Osteomyelitis should be considered in any stage 4 injury that does not heal. Its strongest sign, bone that is seen or felt, is missing here: soft granulation covers the whole base. If bone were exposed, magnetic resonance imaging (MRI) and a bone biopsy with culture would be the next step.\n**C. Hyperbaric oxygen therapy in a chamber.** Hyperbaric oxygen can help refractory osteomyelitis, which has not been established here.\n**D. Fecal diversion with a diverting colostomy.** Consider diversion when uncontrolled stool exposure contaminates the wound, a problem absent here.\n\nTrap: It is tempting to go straight to the bone, because a stage 4 injury that does not heal raises the thought of osteomyelitis. With no bone in reach and more yellow drainage, sample the wound bed first.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 695",
     "ref": "Hazzard 8e, ch. 46, p. 695",
     "images": [],
     "topic": 10,
@@ -184501,7 +184501,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bone biopsy with histology and culture.** No bone is visible or described as palpable to suggest underlying osteomyelitis."
+          "body": ". Bone biopsy with histology and culture.** Osteomyelitis should be considered in any stage 4 injury that does not heal. Its strongest sign, bone that is seen or felt, is missing here: soft granulation covers the whole base. If bone were exposed, magnetic resonance imaging (MRI) and a bone biopsy with culture would be the next step."
         }
       ],
       [
@@ -184544,7 +184544,7 @@
         ]
       },
       {
-        "text": "\nTrap: For suspected osteomyelitis, look for palpable or visible bone before choosing bone biopsy on the basis of stage alone.\n\nReference · Hazzard 8e, ch. 46, p. 695"
+        "text": "\nTrap: It is tempting to go straight to the bone, because a stage 4 injury that does not heal raises the thought of osteomyelitis. With no bone in reach and more yellow drainage, sample the wound bed first.\n\nReference · Hazzard 8e, ch. 46, pp. 686, 695"
       }
     ],
     "content_changed": true
@@ -187536,7 +187536,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The photo shows yellow tissue with scant drainage and no clear invasive infection. A moisture-retaining polymeric membrane dressing or a gel suitable for light drainage can support conservative care.**\n\n**A. הטריה כירורגית.** Extensive necrosis, advancing cellulitis or deep infection could warrant surgical debridement. None is established here, so conservative management is reasonable.\n**B. לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Obtain deep tissue for suspected infection. Systemic antibiotics would be appropriate for spreading infection with systemic signs, which are not described.\n**C. חבישה מסוג של FOAM (למשל פולימם).** A polymeric membrane dressing absorbs fluid and provides a moist healing environment. For dry wounds, it is moistened slightly before application.\n**D. חבישה מסוג ג'ל אנזימתי (פלמינל).** The Hydro formulation suits light to moderate drainage. A more absorbent formulation is used for heavier exudate.\n\nTrap: Yellow material in a chronic wound does not by itself prove infection. Deep culture and systemic antibiotics need a clinical reason beyond color.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. With scant drainage, a moisture-retaining polymeric membrane dressing or a gel formulated for lightly exuding wounds can be appropriate. Hazzard lists foams as absorptive for moderate to large drainage. The manufacturer's instructions for the polymeric membrane dressing list pressure ulcers among its uses. The gel formulation matters.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice.",
+    "explanation": "**The photo shows yellow tissue with scant drainage and no clear invasive infection. A moisture-retaining polymeric membrane dressing or a gel suitable for light drainage can support conservative care.**\n\n**A. הטריה כירורגית.** Extensive necrosis, advancing cellulitis or deep infection could warrant surgical debridement. None is established here, so conservative management is reasonable.\n**B. לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Obtain deep tissue for suspected infection. Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis, and none of these is described.\n**C. חבישה מסוג של FOAM (למשל פולימם).** A polymeric membrane dressing absorbs fluid and provides a moist healing environment. For dry wounds, it is moistened slightly before application.\n**D. חבישה מסוג ג'ל אנזימתי (פלמינל).** The Hydro formulation suits light to moderate drainage. A more absorbent formulation is used for heavier exudate.\n\nTrap: Yellow material in a chronic wound does not by itself prove infection. Deep culture and systemic antibiotics need a clinical reason beyond color.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. With scant drainage, a moisture-retaining polymeric membrane dressing or a gel formulated for lightly exuding wounds can be appropriate. Hazzard lists foams as absorptive for moderate to large drainage. The manufacturer's instructions for the polymeric membrane dressing list pressure ulcers among its uses. The gel formulation matters.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice.",
     "ref": "GRS — Pressure Ulcers — Wound Care Products",
     "images": [
       "data/mcq/images/f1ac14f29fa84384352d.png"
@@ -187563,7 +187563,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Obtain deep tissue for suspected infection. Systemic antibiotics would be appropriate for spreading infection with systemic signs, which are not described."
+          "body": ". לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Obtain deep tissue for suspected infection. Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis, and none of these is described."
         }
       ],
       [
@@ -187606,7 +187606,7 @@
         ]
       },
       {
-        "text": "\nTrap: Yellow material in a chronic wound does not by itself prove infection. Deep culture and systemic antibiotics need a clinical reason beyond color.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. With scant drainage, a moisture-retaining polymeric membrane dressing or a gel formulated for lightly exuding wounds can be appropriate. Hazzard lists foams as absorptive for moderate to large drainage. The manufacturer's instructions for the polymeric membrane dressing list pressure ulcers among its uses. The gel formulation matters.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice."
+        "text": "\nTrap: Yellow material in a chronic wound does not by itself prove infection. Deep culture and systemic antibiotics need a clinical reason beyond color.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. With scant drainage, a moisture-retaining polymeric membrane dressing or a gel formulated for lightly exuding wounds can be appropriate. Hazzard lists foams as absorptive for moderate to large drainage. The manufacturer's instructions for the polymeric membrane dressing list pressure ulcers among its uses. The gel formulation matters.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice."
       }
     ]
   },
@@ -193161,7 +193161,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**For the large open pressure injury shown, increase protein intake toward 1.25 to 1.5 g per kg daily when consistent with his care goals. Provide enough energy to support wound repair.**\n\n**A. כלכלה עשירה בחומצות שומן קצרות.** Short-chain fatty acids fuel cells in the colon. Enriching them alone does not meet his wound-related protein and energy needs.\n**B. כלכלה עם 20 קילוקלוריות/ק\"ג.** An intake of 20 kcal/kg daily falls below the 30 to 35 kcal/kg used to support pressure injury healing.\n**C. העשרת חלבון 1.25-1.5 גרם/ק\"ג.** Protein intake of 1.3 to 1.5 g/kg daily with adequate calories has improved healing. Prefer oral feeding and review restrictions that limit intake.\n**D. מתן תוספי ויטמין ומינרלים כמו ויטמין E ו- SELENIUM.** Look for specific deficiencies before prescribing supplements. Routine vitamin E and selenium have no established benefit here.\n\nTrap: An energy allowance that seems adequate for maintenance can still fall short during wound repair. Check total calories as well as protein.\n\nReference · Hazzard 8e, pp. 425, 692. Harrison 22e, p. 2622. Wound Healing Society pressure ulcer guidelines, 2023 update, recommendation 2.4.",
+    "explanation": "**For the large open pressure injury shown, increase protein intake toward 1.25 to 1.5 g per kg daily when consistent with his care goals. Provide enough energy to support wound repair.**\n\n**A. כלכלה עשירה בחומצות שומן קצרות.** Short-chain fatty acids fuel cells in the colon. Enriching them alone does not meet his wound-related protein and energy needs.\n**B. כלכלה עם 20 קילוקלוריות/ק\"ג.** An intake of 20 kcal/kg daily falls below the 30 to 35 kcal/kg used to support pressure injury healing.\n**C. העשרת חלבון 1.25-1.5 גרם/ק\"ג.** Protein intake of 1.3 to 1.5 g/kg daily with adequate calories has improved healing. Prefer oral feeding and review restrictions that limit intake.\n**D. מתן תוספי ויטמין ומינרלים כמו ויטמין E ו- SELENIUM.** Look for specific deficiencies before prescribing supplements. Routine vitamin E and selenium have no established benefit here.\n\nTrap: It is tempting to accept 20 kcal/kg, because a man of 88 with advanced dementia seems to need little energy. Even the quick estimate for maintenance is 25 to 30 kcal/kg a day, though it may run high in older patients, and healing a pressure injury takes 30 to 35.\n\nReference · Hazzard 8e, pp. 425, 692. Harrison 22e, p. 2622. Wound Healing Society pressure ulcer guidelines, 2023 update, recommendation 2.4.",
     "ref": "GRS — Pressure Injuries and Wound Care",
     "images": [
       "data/mcq/images/0f7a2441573d07903115.png"
@@ -193230,7 +193230,7 @@
         ]
       },
       {
-        "text": "\nTrap: An energy allowance that seems adequate for maintenance can still fall short during wound repair. Check total calories as well as protein.\n\nReference · Hazzard 8e, pp. 425, 692. Harrison 22e, p. 2622. Wound Healing Society pressure ulcer guidelines, 2023 update, recommendation 2.4."
+        "text": "\nTrap: It is tempting to accept 20 kcal/kg, because a man of 88 with advanced dementia seems to need little energy. Even the quick estimate for maintenance is 25 to 30 kcal/kg a day, though it may run high in older patients, and healing a pressure injury takes 30 to 35.\n\nReference · Hazzard 8e, pp. 425, 692. Harrison 22e, p. 2622. Wound Healing Society pressure ulcer guidelines, 2023 update, recommendation 2.4."
       }
     ],
     "sourceOptionOrder": true
@@ -220504,7 +220504,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Choose silver alginate for this infected wound with heavy drainage. The dressing handles the fluid and the silver reduces bacterial burden.**\n\n**A. טיפול ב- VACUM (לחץ שלילי).** Negative pressure can help a draining wound that fails to improve with standard moist dressings. This wound has just been debrided.\n**B. חבישת Hydrocolloid.** Hydrocolloids can help a shallow stage 2 injury. Their limited absorption is a poor match for this much drainage.\n**C. חבישת Allginate עם יוני כסף.** Exposed bone makes this a stage 4 injury. Alginate can absorb large amounts of fluid even in an infected wound.\n**D. חבישה עם פד גזה יבש עם Polydine.** Dilute povidone-iodine can be used for cleansing. For the dressing itself, choose moist wound care over dry gauze.\n\nTrap: Debridement comes before negative pressure therapy. Completing that step alone does not mean the wound has failed standard care.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 692–694 and 697, Table 46-2.",
+    "explanation": "**Choose silver alginate for this infected wound with heavy drainage. The dressing handles the fluid and the silver reduces bacterial burden.**\n\n**A. טיפול ב- VACUM (לחץ שלילי).** Negative pressure can help a debrided wound that has not improved with standard moist dressings and still drains heavily or granulates poorly. This wound was cleaned only now and still drains pus, so moist care has not failed yet.\n**B. חבישת Hydrocolloid.** Hydrocolloids can help a shallow stage 2 injury. Their limited absorption is a poor match for this much drainage.\n**C. חבישת Allginate עם יוני כסף.** Exposed bone makes this a stage 4 injury. Alginate can absorb large amounts of fluid even in an infected wound.\n**D. חבישה עם פד גזה יבש עם Polydine.** Dilute povidone-iodine can be used for cleansing. For the dressing itself, choose moist wound care over dry gauze.\n\nTrap: It is tempting to go on to negative pressure, because the debridement that must come first has just been done. But it is meant for a wound that has already failed standard moist care.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 692–694 and 697, Table 46-2.",
     "ref": "Hazzard 8e · p. 696",
     "images": [],
     "topic": 10,
@@ -220533,7 +220533,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב- VACUM (לחץ שלילי).** Negative pressure can help a draining wound that fails to improve with standard moist dressings. This wound has just been debrided."
+          "body": ". טיפול ב- VACUM (לחץ שלילי).** Negative pressure can help a debrided wound that has not improved with standard moist dressings and still drains heavily or granulates poorly. This wound was cleaned only now and still drains pus, so moist care has not failed yet."
         }
       ],
       [
@@ -220583,7 +220583,7 @@
         ]
       },
       {
-        "text": "\nTrap: Debridement comes before negative pressure therapy. Completing that step alone does not mean the wound has failed standard care.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 692–694 and 697, Table 46-2."
+        "text": "\nTrap: It is tempting to go on to negative pressure, because the debridement that must come first has just been done. But it is meant for a wound that has already failed standard moist care.\n\nReference · Hazzard 8e, ch. 46, pp. 688, 692–694 and 697, Table 46-2."
       }
     ]
   },
@@ -221709,7 +221709,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Choose the infected pressure injury draining pus. Debridement can open pockets of pus, provided perfusion is adequate.**\n\n**א. סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Active infection favors rapid wound clearance. Sharp or surgical debridement can also permit drainage.\n**ב. פצע איסכמי עם נמק יבש נרחב.** Leave stable dry eschar on an ischemic limb intact. Without adequate blood flow, the exposed wound cannot heal.\n**ג. פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Without acute infection, a stalled wound may be managed more conservatively with autolytic or enzymatic debridement.\n**ד. פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** With multiorgan failure, consider whether healing is realistic. Repeated debridement can impose burdens without helping.\n\nTrap: Extensive necrosis often warrants surgical clearance. Ischemia changes the decision because the resulting wound needs blood flow to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696.",
+    "explanation": "**Choose the infected pressure injury draining pus. Debridement can open pockets of pus, provided perfusion is adequate.**\n\n**א. סימני זיהום פעיל בפצע לחץ דרגה 3 עם הפרשה מוגלתית.** Active infection favors rapid wound clearance. Sharp or surgical debridement can also permit drainage.\n**ב. פצע איסכמי עם נמק יבש נרחב.** Leave stable dry eschar on an ischemic limb intact. Without adequate blood flow, the exposed wound cannot heal. Eschar that turns wet and boggy does need surgical debridement.\n**ג. פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Without acute infection, a stalled wound may be managed more conservatively with autolytic or enzymatic debridement. Surgery would be right with advancing cellulitis or sepsis from the wound.\n**ד. פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** In multiorgan failure, when healing is not possible, repeated debridement burdens the patient without helping. Debridement may still be done to drain trapped pus or to control odor.\n\nTrap: Extensive necrosis often warrants surgical clearance. Ischemia changes the decision because the resulting wound needs blood flow to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 695–696.",
     "ref": "Hazzard 8e · p. 695",
     "images": [],
     "topic": 10,
@@ -221734,21 +221734,21 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". פצע איסכמי עם נמק יבש נרחב.** Leave stable dry eschar on an ischemic limb intact. Without adequate blood flow, the exposed wound cannot heal."
+          "body": ". פצע איסכמי עם נמק יבש נרחב.** Leave stable dry eschar on an ischemic limb intact. Without adequate blood flow, the exposed wound cannot heal. Eschar that turns wet and boggy does need surgical debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Without acute infection, a stalled wound may be managed more conservatively with autolytic or enzymatic debridement."
+          "body": ". פצע לחץ unstageable, ללא סימני זיהום, אך עם רקמת פיברין רבה על פני מיטת הפצע.** Without acute infection, a stalled wound may be managed more conservatively with autolytic or enzymatic debridement. Surgery would be right with advancing cellulitis or sepsis from the wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** With multiorgan failure, consider whether healing is realistic. Repeated debridement can impose burdens without helping."
+          "body": ". פצעי לחץ מרובים במטופל עם כשל רב מערכתי.** In multiorgan failure, when healing is not possible, repeated debridement burdens the patient without helping. Debridement may still be done to drain trapped pus or to control odor."
         }
       ]
     ],
@@ -221777,7 +221777,7 @@
         ]
       },
       {
-        "text": "\nTrap: Extensive necrosis often warrants surgical clearance. Ischemia changes the decision because the resulting wound needs blood flow to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 695–696."
+        "text": "\nTrap: Extensive necrosis often warrants surgical clearance. Ischemia changes the decision because the resulting wound needs blood flow to heal.\n\nReference · Hazzard 8e, ch. 46, pp. 689, 695–696."
       }
     ]
   },
@@ -240804,7 +240804,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Choose a pressure-redistributing mattress for this full-thickness injury. A dynamic surface changes which areas bear the load.**\n\n**A. שימוש במזרון דינמי.** Pressure relief supports healing of full-thickness injuries. A dynamic mattress redistributes the load in someone unable to reposition easily after stroke.\n**B. טיפול בחמצן היפרבארי.** Hyperbaric oxygen can be a useful adjunct in the nonoperative management of chronic refractory osteomyelitis, which is not described here. It can also be used to improve perfusion in a failing or threatened flap after surgical reconstruction of an advanced injury.\n**C. תוספת טיפול בוויטמינים A,E,C IRON.** Routine extra vitamins or iron have not improved healing without a deficiency. If poor intake suggests deficiency, assess and replace what is missing.\n**D. אנטיביוטיקה סיסטמית.** Systemic antibiotics are for signs of systemic infection, such as sepsis or cellulitis with fever and a raised white cell count, and she has none of these. They should also be started for osteomyelitis complicating the injury.\n\nTrap: Correct a documented vitamin or iron deficiency, but routine supplements have no proven benefit here. A pressure-redistributing bed addresses the wound directly.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695, 697.",
+    "explanation": "**Choose a pressure-redistributing mattress for this full-thickness injury. A dynamic surface changes which areas bear the load.**\n\n**A. שימוש במזרון דינמי.** Pressure relief supports healing of full-thickness injuries. A dynamic mattress redistributes the load in someone unable to reposition easily after stroke.\n**B. טיפול בחמצן היפרבארי.** Hyperbaric oxygen can be a useful adjunct in the nonoperative management of chronic refractory osteomyelitis, which is not described here. It can also be used to improve perfusion in a failing or threatened flap after surgical reconstruction of an advanced injury.\n**C. תוספת טיפול בוויטמינים A,E,C IRON.** Routine extra vitamins or iron have not improved healing without a deficiency. If poor intake suggests deficiency, assess and replace what is missing.\n**D. אנטיביוטיקה סיסטמית.** Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis. None of these is described in her.\n\nTrap: Correct a documented vitamin or iron deficiency, but routine supplements have no proven benefit here. A pressure-redistributing bed addresses the wound directly.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3.",
     "ref": "Hazzard 8e · p. 698",
     "images": [],
     "topic": 10,
@@ -240843,7 +240843,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אנטיביוטיקה סיסטמית.** Systemic antibiotics are for signs of systemic infection, such as sepsis or cellulitis with fever and a raised white cell count, and she has none of these. They should also be started for osteomyelitis complicating the injury."
+          "body": ". אנטיביוטיקה סיסטמית.** Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis. None of these is described in her."
         }
       ]
     ],
@@ -240872,7 +240872,7 @@
         ]
       },
       {
-        "text": "\nTrap: Correct a documented vitamin or iron deficiency, but routine supplements have no proven benefit here. A pressure-redistributing bed addresses the wound directly.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695, 697."
+        "text": "\nTrap: Correct a documented vitamin or iron deficiency, but routine supplements have no proven benefit here. A pressure-redistributing bed addresses the wound directly.\n\nReference · Hazzard 8e, ch. 46, pp. 684, 692, 695; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3."
       }
     ],
     "sourceOptionOrder": true
@@ -245617,7 +245617,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Zinc is the listed ingredient in a high-energy, high-protein supplement with arginine and antioxidants. The healing benefit was seen with the combination for more than four weeks.**\n\n**A. ויטמין A.** No evidence supports supplemental vitamin A for healing a pressure injury when no deficiency is present. It fits a patient with vitamin A deficiency, which shows as xerophthalmia, night blindness and follicular hyperkeratosis, for example with fat malabsorption.\n**B. ויטמין C.** Extra vitamin C has no established healing benefit here. Suspected deficiency would be a reason to replace it.\n**C. ברזל.** Supplemental iron has no evidence of benefit for healing a pressure injury when no iron deficiency is present. It fits a patient with iron deficiency anemia, in whom oral iron would be sufficient in most cases.\n**D. אבץ.** The effective formula contains zinc alongside protein and other nutrients. This does not establish a benefit from zinc alone in someone without deficiency.\n\nTrap: Vitamin C is useful for correcting a deficiency, which this patient lacks. The evidence here concerns a combined supplement containing zinc.\n\nReference · Hazzard 8e, ch. 46, p. 692 and ch. 94, p. 1480; Harrison 22e, pp. 2605, 3322.",
+    "explanation": "**Zinc is named in the supplement that helps healing: a high-energy, high-protein formula with arginine, zinc and antioxidants. Vitamin A, vitamin C or iron given on its own has no proven benefit without a deficiency.**\n\n**A. ויטמין A.** No evidence supports supplemental vitamin A for healing a pressure injury when no deficiency is present. It fits a patient with vitamin A deficiency, which shows as xerophthalmia, night blindness and follicular hyperkeratosis, for example with fat malabsorption.\n**B. ויטמין C.** Extra vitamin C has no established healing benefit here. Suspected deficiency would be a reason to replace it.\n**C. ברזל.** Supplemental iron has no evidence of benefit for healing a pressure injury when no iron deficiency is present. It fits a patient with iron deficiency anemia, in whom oral iron would be sufficient in most cases.\n**D. אבץ.** The formula helped when it was given for more than 4 weeks. This does not establish a benefit from zinc alone in someone without deficiency.\n\nTrap: It is tempting to choose vitamin C, because wounds fail to heal in scurvy. This patient has no deficiency, so vitamin C on its own has no proven benefit.\n\nReference · Hazzard 8e, ch. 46, p. 692 and ch. 94, p. 1480; Harrison 22e, pp. 2605, 3322.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -245656,13 +245656,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אבץ.** The effective formula contains zinc alongside protein and other nutrients. This does not establish a benefit from zinc alone in someone without deficiency."
+          "body": ". אבץ.** The formula helped when it was given for more than 4 weeks. This does not establish a benefit from zinc alone in someone without deficiency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Zinc is the listed ingredient in a high-energy, high-protein supplement with arginine and antioxidants. The healing benefit was seen with the combination for more than four weeks.**\n"
+        "text": "**Zinc is named in the supplement that helps healing: a high-energy, high-protein formula with arginine, zinc and antioxidants. Vitamin A, vitamin C or iron given on its own has no proven benefit without a deficiency.**\n"
       },
       {
         "options": [
@@ -245685,7 +245685,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vitamin C is useful for correcting a deficiency, which this patient lacks. The evidence here concerns a combined supplement containing zinc.\n\nReference · Hazzard 8e, ch. 46, p. 692 and ch. 94, p. 1480; Harrison 22e, pp. 2605, 3322."
+        "text": "\nTrap: It is tempting to choose vitamin C, because wounds fail to heal in scurvy. This patient has no deficiency, so vitamin C on its own has no proven benefit.\n\nReference · Hazzard 8e, ch. 46, p. 692 and ch. 94, p. 1480; Harrison 22e, pp. 2605, 3322."
       }
     ],
     "sourceOptionOrder": true
@@ -563094,7 +563094,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Try negative-pressure wound therapy. The clean wound has stalled despite standard care and still drains heavily.**\n\n**A. Negative-pressure wound therapy.** It removes excess fluid and improves delivery of oxygen and nutrients to a pale, exuding bed. The wound is already free of necrotic tissue, which this therapy requires.\n**B. Surgical debridement.** Debridement removes necrotic tissue and must come first when it is present. His wound bed is already clean.\n**C. Systemic antibiotics.** Systemic antibiotics treat cellulitis, osteomyelitis or sepsis. He has no fever, the periwound skin is normal, and the normal marrow on magnetic resonance imaging (MRI) argues against osteomyelitis.\n**D. Myocutaneous flap closure.** A persistent full-thickness defect warrants consideration of flap repair. Severe heart failure makes his ability to tolerate surgery and recovery especially important.\n\nTrap: Do not use ejection fraction alone to rule out future flap closure. Ask an experienced surgeon to assess candidacy.\n\nReference · Hazzard 8e, Ch. 46, pp. 695, 696, 697.",
+    "explanation": "**Try negative-pressure wound therapy. The clean wound has stalled despite standard care and still drains heavily.**\n\n**A. Negative-pressure wound therapy.** It removes excess fluid and improves delivery of oxygen and nutrients to a pale, exuding bed. The wound is already free of necrotic tissue, which this therapy requires.\n**B. Surgical debridement.** Debridement removes necrotic tissue and must come first when it is present. His wound bed is already clean.\n**C. Systemic antibiotics.** Systemic antibiotics treat cellulitis, osteomyelitis or sepsis. He has no fever, the periwound skin is normal, and the normal marrow on magnetic resonance imaging (MRI) argues against osteomyelitis.\n**D. Myocutaneous flap closure.** A flap is considered when a full-thickness wound stays open despite good nutrition and offloading, in a patient who can tolerate the operation and the recovery. With an ejection fraction of 15% that is doubtful, so negative pressure is tried first.\n\nTrap: Do not use ejection fraction alone to rule out future flap closure. Ask an experienced surgeon to assess candidacy.\n\nReference · Hazzard 8e, Ch. 46, pp. 695, 696, 697.",
     "ref": "Hazzard 8e, Ch. 46, pp. 695, 696, 697",
     "images": [],
     "topic": 10,
@@ -563128,7 +563128,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Myocutaneous flap closure.** A persistent full-thickness defect warrants consideration of flap repair. Severe heart failure makes his ability to tolerate surgery and recovery especially important."
+          "body": ". Myocutaneous flap closure.** A flap is considered when a full-thickness wound stays open despite good nutrition and offloading, in a patient who can tolerate the operation and the recovery. With an ejection fraction of 15% that is doubtful, so negative pressure is tried first."
         }
       ]
     ],
@@ -563279,7 +563279,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Her watery stools began two days after a change to a hyperosmolar formula, and such feedings can precipitate diarrhea and fecal incontinence. Correct this first by changing how the formula is given.**\n\n**A. Perform manual disimpaction followed by enemas.** In fecal impaction, hard stool irritates the rectum, which then produces mucus and fluid. Disimpaction would be right if examination found this fluid leaking around a mass of hard stool, but her diarrhea followed the change of formula.\n**B. Refer her for a diverting colostomy procedure.** Diversion with a catheter or a colostomy should be considered when fecal exposure cannot be controlled and the pressure injury is contaminated. Her diarrhea has a cause that can still be corrected, so a colostomy would be discussed only if the soiling continued after that.\n**C. Give the formula by slow continuous infusion.** Slow continuous infusion replaces the boluses of hyperosmolar formula that probably brought on the diarrhea. It is sometimes helpful, as is diluting the feeding, so it is a simple step to try before anything invasive.\n**D. Start empiric systemic antibiotics for the wound.** Systemic antibiotics are for signs of systemic infection, such as sepsis or cellulitis with fever and an elevated white blood cell count, and soiling is not such a sign. Antibiotics also often lead to diarrhea, which would contaminate the wound further.\n\nTrap: It is tempting to start with disimpaction and enemas, because watery stool in a bedbound woman with dementia can be overflow around hard stool. But her stools became watery two days after the change to hyperosmolar boluses, and that is the cause to correct first.\n\nReference · Hazzard 8e, pp. 695, 716.",
+    "explanation": "**Her watery stools began two days after a change to a hyperosmolar formula, and such feedings can precipitate diarrhea and fecal incontinence. Correct this first by changing how the formula is given.**\n\n**A. Perform manual disimpaction followed by enemas.** In fecal impaction, hard stool irritates the rectum, which then produces mucus and fluid. Disimpaction would be right if examination found this fluid leaking around a mass of hard stool, but her diarrhea followed the change of formula.\n**B. Refer her for a diverting colostomy procedure.** Diversion with a catheter or a colostomy should be considered when fecal exposure cannot be controlled and the pressure injury is contaminated. Her diarrhea has a cause that can still be corrected, so a colostomy would be discussed only if the soiling continued after that.\n**C. Give the formula by slow continuous infusion.** Slow continuous infusion replaces the boluses of hyperosmolar formula that probably brought on the diarrhea. It is sometimes helpful, as is diluting the feeding, so it is a simple step to try before anything invasive.\n**D. Start empiric systemic antibiotics for the wound.** Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis, and soiling is none of these. Antibiotics also often lead to diarrhea, which would contaminate the wound further.\n\nTrap: It is tempting to start with disimpaction and enemas, because watery stool in a bedbound woman with dementia can be overflow around hard stool. But her stools became watery two days after the change to hyperosmolar boluses, and that is the cause to correct first.\n\nReference · Hazzard 8e, pp. 695, 716–717; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3.",
     "ref": "Hazzard 8e, pp. 695, 716",
     "images": [],
     "topic": 10,
@@ -563313,7 +563313,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start empiric systemic antibiotics for the wound.** Systemic antibiotics are for signs of systemic infection, such as sepsis or cellulitis with fever and an elevated white blood cell count, and soiling is not such a sign. Antibiotics also often lead to diarrhea, which would contaminate the wound further."
+          "body": ". Start empiric systemic antibiotics for the wound.** Systemic antibiotics are for sepsis, spreading cellulitis or osteomyelitis, and soiling is none of these. Antibiotics also often lead to diarrhea, which would contaminate the wound further."
         }
       ]
     ],
@@ -563342,7 +563342,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to start with disimpaction and enemas, because watery stool in a bedbound woman with dementia can be overflow around hard stool. But her stools became watery two days after the change to hyperosmolar boluses, and that is the cause to correct first.\n\nReference · Hazzard 8e, pp. 695, 716."
+        "text": "\nTrap: It is tempting to start with disimpaction and enemas, because watery stool in a bedbound woman with dementia can be overflow around hard stool. But her stools became watery two days after the change to hyperosmolar boluses, and that is the cause to correct first.\n\nReference · Hazzard 8e, pp. 695, 716–717; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3."
       }
     ],
     "sourceChecked": {
@@ -564555,7 +564555,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When a seated patient who can stand slides forward, standing and reseating him restores his position without the shear of hauling him up the chair.**\n\n**A. Stand him upright, then reseat him.** Help him stand, then seat him fully back in the chair. Avoiding an upward pull also reduces staff back and shoulder injuries.\n**B. Coach him to shift weight every 15 minutes.** Teach seated weight shifts every 15 minutes to people who can perform them. First establish whether he can follow that instruction reliably.\n**C. Recline him in a tilt-in-space chair.** Tilt-in-space seating can benefit wheelchair users. Here staff can use his ability to stand with help.\n**D. Pull him back up using a draw sheet.** A draw sheet can help staff reposition a person in bed. He needs a safe way to return to an upright seated position.\n\nTrap: Rather than reach for a draw sheet each time he slides, check the foot support and hip angle. Correcting his position can help prevent another slide.\n\nReference · Hazzard 8e, p. 684.",
+    "explanation": "**When a seated patient who can stand slides forward, standing and reseating him restores his position without the shear of hauling him up the chair.**\n\n**A. Stand him upright, then reseat him.** Help him stand, then seat him fully back in the chair. Avoiding an upward pull also reduces staff back and shoulder injuries.\n**B. Coach him to shift weight every 15 minutes.** In advanced dementia he cannot be relied on to shift his weight by himself every 15 minutes. Teach this to a seated patient who is able to do it.\n**C. Recline him in a tilt-in-space chair.** Tilt-in-space seating can benefit wheelchair users. Here staff can use his ability to stand with help.\n**D. Pull him back up using a draw sheet.** A draw sheet helps staff move a patient who is lying in bed. Pulling him up the chair with it would again put shear on his reddening sacrum.\n\nTrap: Rather than reach for a draw sheet each time he slides, check the foot support and hip angle. Correcting his position can help prevent another slide.\n\nReference · Hazzard 8e, p. 684.",
     "ref": "Hazzard 8e, p. 684",
     "images": [],
     "topic": 10,
@@ -564575,7 +564575,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Coach him to shift weight every 15 minutes.** Teach seated weight shifts every 15 minutes to people who can perform them. First establish whether he can follow that instruction reliably."
+          "body": ". Coach him to shift weight every 15 minutes.** In advanced dementia he cannot be relied on to shift his weight by himself every 15 minutes. Teach this to a seated patient who is able to do it."
         }
       ],
       [
@@ -564589,7 +564589,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pull him back up using a draw sheet.** A draw sheet can help staff reposition a person in bed. He needs a safe way to return to an upright seated position."
+          "body": ". Pull him back up using a draw sheet.** A draw sheet helps staff move a patient who is lying in bed. Pulling him up the chair with it would again put shear on his reddening sacrum."
         }
       ]
     ],
@@ -565288,7 +565288,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Her skin is still intact, but a maroon patch that does not blanch two days after a long operation is a deep tissue pressure injury. It may open into a full-thickness wound, so her son should be prepared.**\n\n**A. It may fade within an hour of turning her.** Color that fades soon after turning is blood returning to the tissue once the pressure is relieved. This would be the right thing to say if the patch blanched under the finger, but hers stays maroon.\n**B. It may open into a deep wound.** The pressure destroyed muscle cells first, while the skin above stays alive for a time because its metabolic demand is low. The area may break down rapidly and show the real extent of the damage, or it may resolve without tissue loss, so he should be told that it may open.\n**C. It may blister but stay superficial.** A blister filled with serum is a stage 2 injury, where the wound bed is viable and pink or red. That would fit skin damaged by friction or chronic moisture, but her maroon color comes from damage deep under the skin.\n**D. It may turn into a spreading infection.** A spreading infection would show as cellulitis with fever and an elevated white blood cell count, and she would then need systemic antibiotics. She is afebrile, and her patch is explained by the long pressure during the operation.\n\nTrap: It is tempting to tell him that it may blister but stay superficial, because the skin is not broken. But maroon skin that does not blanch means that the deep tissue is already damaged. If it then looks blistered, the skin is coming off and the deep damage becomes visible.\n\nReference · Hazzard 8e, Ch. 46, pp. 686, 688, 697.",
+    "explanation": "**Her skin is still intact, but a maroon patch that does not blanch two days after a long operation is a deep tissue pressure injury. It may open into a full-thickness wound, so her son should be prepared.**\n\n**A. It may fade within an hour of turning her.** Color that fades soon after turning is blood returning to the tissue once the pressure is relieved. This would be the right thing to say if the patch blanched under the finger, but hers stays maroon.\n**B. It may open into a deep wound.** The pressure destroyed muscle cells first, while the skin above stays alive for a time because its metabolic demand is low. The area may break down rapidly and show the real extent of the damage, or it may resolve without tissue loss, so he should be told that it may open.\n**C. It may blister but stay superficial.** A blister filled with serum is a stage 2 injury, where the wound bed is viable and pink or red. That would fit skin damaged by friction or chronic moisture, but her maroon color comes from damage deep under the skin.\n**D. It may turn into a spreading infection.** A spreading infection would show as cellulitis that spreads beyond the patch, and she would then need systemic antibiotics. None is described, and her patch is explained by the long pressure during the operation.\n\nTrap: It is tempting to tell him that it may blister but stay superficial, because the skin is not broken. But maroon skin that does not blanch means that the deep tissue is already damaged. If it then looks blistered, the skin is coming off and the deep damage becomes visible.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–688; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3.",
     "ref": "Hazzard 8e, Ch. 46, pp. 686, 688, 697",
     "images": [],
     "topic": 10,
@@ -565322,7 +565322,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It may turn into a spreading infection.** A spreading infection would show as cellulitis with fever and an elevated white blood cell count, and she would then need systemic antibiotics. She is afebrile, and her patch is explained by the long pressure during the operation."
+          "body": ". It may turn into a spreading infection.** A spreading infection would show as cellulitis that spreads beyond the patch, and she would then need systemic antibiotics. None is described, and her patch is explained by the long pressure during the operation."
         }
       ]
     ],
@@ -565351,7 +565351,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to tell him that it may blister but stay superficial, because the skin is not broken. But maroon skin that does not blanch means that the deep tissue is already damaged. If it then looks blistered, the skin is coming off and the deep damage becomes visible.\n\nReference · Hazzard 8e, Ch. 46, pp. 686, 688, 697."
+        "text": "\nTrap: It is tempting to tell him that it may blister but stay superficial, because the skin is not broken. But maroon skin that does not blanch means that the deep tissue is already damaged. If it then looks blistered, the skin is coming off and the deep damage becomes visible.\n\nReference · Hazzard 8e, Ch. 46, pp. 686–688; Wound Healing Society pressure ulcer guidelines, 2023 update, guideline 6.3."
       }
     ],
     "sourceChecked": {
@@ -646498,7 +646498,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: antiseptic cleansing is credited because the bed contains heavy debris. Now: avoid routine antiseptic cleansing because it can destroy granulation tissue.**\n\n**A. Saline cleansing.** Gentle saline cleansing protects viable tissue. Adherent debris may need separate removal.\n**B. Transparent film dressing.** Film does not absorb fluid. It suits a partial-thickness wound with little drainage.\n**C. Antiseptic cleansing.** The heavy slough explains the choice of a stronger solution in this question. In practice, assess the need for debridement.\n**D. Hydrocolloid dressing.** Hydrocolloid suits a stage 2 wound with low to moderate drainage. It would not manage heavy drainage.\n\nTrap: Using gentle saline for routine cleansing does not settle how to remove the slough. Assess perfusion before choosing a debridement method.\n\nKey note: Hazzard allows stronger solutions and more vigorous irrigation for substantial debris. The Wound Healing Society guideline instead advises against antiseptic cleansing because of injury to granulation tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693. Wound Healing Society Guidelines for the Treatment of Pressure Ulcers, 2023 update, guidelines 3.5 and 4.4–4.5.",
+    "explanation": "**Exam: antiseptic cleansing is credited because the bed contains heavy debris. Now: avoid routine antiseptic cleansing because it can destroy granulation tissue.**\n\n**A. Saline cleansing.** Gentle saline cleansing protects viable tissue. Adherent debris may need separate removal.\n**B. Transparent film dressing.** Film does not absorb fluid. It suits a partial-thickness wound with little drainage.\n**C. Antiseptic cleansing.** For a wound with much debris the older protocol allows a stronger solution, such as dilute povidone-iodine, for 10 to 15 minutes. A clean wound would get saline.\n**D. Hydrocolloid dressing.** Hydrocolloid suits a stage 2 wound with low to moderate drainage. It would not manage heavy drainage.\n\nTrap: Using gentle saline for routine cleansing does not settle how to remove the slough. Assess perfusion before choosing a debridement method.\n\nKey note: Hazzard allows stronger solutions and more vigorous irrigation for substantial debris. The Wound Healing Society guideline instead advises against antiseptic cleansing because of injury to granulation tissue.\n\nReference · Hazzard 8e, ch. 46, pp. 692–693. Wound Healing Society Guidelines for the Treatment of Pressure Ulcers, 2023 update, guidelines 3.5 and 4.4–4.5.",
     "explanationParts": [
       {
         "text": "**Exam: antiseptic cleansing is credited because the bed contains heavy debris. Now: avoid routine antiseptic cleansing because it can destroy granulation tissue.**\n"
@@ -646546,7 +646546,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antiseptic cleansing.** The heavy slough explains the choice of a stronger solution in this question. In practice, assess the need for debridement."
+          "body": ". Antiseptic cleansing.** For a wound with much debris the older protocol allows a stronger solution, such as dilute povidone-iodine, for 10 to 15 minutes. A clean wound would get saline."
         }
       ],
       [
@@ -820561,7 +820561,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Massaging reddened skin over bone can further reduce blood flow to tissue already under pressure.**\n\n**A. It can spread an infection.** The risk is present even in intact skin with no evidence of infection.\n**B. It can macerate the skin.** Prolonged moisture weakens the skin barrier and causes maceration, a different mechanism.\n**C. It can impair tissue perfusion.** The tissue is already vulnerable to reduced blood supply from pressure over the bone.\n**D. It can hide a color change.** The concern is additional tissue injury rather than temporary difficulty seeing the redness.\n\nTrap: A color change may be harder to see in darkly pigmented skin even before anyone touches the area.\n\nReference · Hazzard 8e, Ch. 46, pp. 682, 685, 687, 695.",
+    "explanation": "**Massaging reddened skin over bone can further reduce blood flow to tissue already under pressure.**\n\n**A. It can spread an infection.** Reddened skin is not massaged even when it is intact and shows no infection. The harm is a poorer blood supply to the tissue.\n**B. It can macerate the skin.** Prolonged moisture weakens the skin barrier and causes maceration, a different mechanism.\n**C. It can impair tissue perfusion.** The tissue is already vulnerable to reduced blood supply from pressure over the bone.\n**D. It can hide a color change.** The concern is additional tissue injury rather than temporary difficulty seeing the redness.\n\nTrap: A color change may be harder to see in darkly pigmented skin even before anyone touches the area.\n\nReference · Hazzard 8e, Ch. 46, pp. 682, 685, 687, 695.",
     "ref": "Hazzard 8e, Ch. 46, pp. 682, 685, 687, 695",
     "images": [],
     "topic": 10,
@@ -820580,7 +820580,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It can spread an infection.** The risk is present even in intact skin with no evidence of infection."
+          "body": ". It can spread an infection.** Reddened skin is not massaged even when it is intact and shows no infection. The harm is a poorer blood supply to the tissue."
         }
       ],
       [
@@ -836104,7 +836104,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Yellow slough hides the wound bed. The injury is unstageable because the full depth of tissue loss cannot be seen.**\n\n**A. Stage 3 pressure injury.** Stage 3 pressure injury requires visible subcutaneous adipose tissue without slough or eschar obscuring the extent of tissue loss.\n**B. Unstageable pressure injury.** The missing information is how deep the injury extends beneath the adherent material.\n**C. Stage 4 pressure injury.** Stage 4 pressure injury requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone rather than an obscured wound base.\n**D. Deep tissue pressure injury.** Deep tissue pressure injury presents as localized persistent nonblanchable deep red, maroon, or purple discoloration of intact skin or a blood-filled blister.\n\nTrap: Do not assume stage 3 from the apparent depth. The slough prevents assessment of the deepest tissue involved.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687.",
+    "explanation": "**Yellow slough hides the wound bed. The injury is unstageable because the full depth of tissue loss cannot be seen.**\n\n**A. Stage 3 pressure injury.** Stage 3 pressure injury requires visible subcutaneous adipose tissue without slough or eschar obscuring the extent of tissue loss.\n**B. Unstageable pressure injury.** The missing information is how deep the injury extends beneath the adherent material.\n**C. Stage 4 pressure injury.** Stage 4 pressure injury requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone rather than an obscured wound base.\n**D. Deep tissue pressure injury.** Deep tissue pressure injury shows persistent deep red, maroon or purple skin, intact or not, a dark wound bed or a blood-filled blister. This open wound is covered by yellow slough instead.\n\nTrap: Do not assume stage 3 from the apparent depth. The slough prevents assessment of the deepest tissue involved.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688.",
     "ref": "Hazzard 8e, ch. 46, pp. 686–687",
     "images": [
       "data/mcq/images/f1ac14f29fa84384352d.png"
@@ -836149,7 +836149,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Deep tissue pressure injury.** Deep tissue pressure injury presents as localized persistent nonblanchable deep red, maroon, or purple discoloration of intact skin or a blood-filled blister."
+          "body": ". Deep tissue pressure injury.** Deep tissue pressure injury shows persistent deep red, maroon or purple skin, intact or not, a dark wound bed or a blood-filled blister. This open wound is covered by yellow slough instead."
         }
       ]
     ],
@@ -836178,7 +836178,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume stage 3 from the apparent depth. The slough prevents assessment of the deepest tissue involved.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687."
+        "text": "\nTrap: Do not assume stage 3 from the apparent depth. The slough prevents assessment of the deepest tissue involved.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688."
       }
     ]
   },
