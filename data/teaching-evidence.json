@@ -108652,35 +108652,11 @@
       "firstSix": "419 but only icosapent ethyl has",
       "sha256": "4ea9fc7f6c48178f0b656fe3b1d4751d7bdf7267fc627f523f42091a96658f9d"
     },
-    "study/30s/sentence/07423e9520f00be2f5a5@07423e9520f00be2f5a550670a4ee35241f541ef81b2527804eb1e3dc77204ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 414",
-      "firstSix": "The diet should include at least",
-      "sha256": "a239ec0469364e997fdc6f99be95875d55a3271bb22658e045ae7b9d6a5921d2"
-    },
-    "study/30s/sentence/1b9370ae3f9f2e7e5063@1b9370ae3f9f2e7e50639b6754dd4a60977a3a17d9769ab9dc8424959e18c5c1": {
-      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
-      "locator": "section: CONCLUSIONS AND PERSPECTIVES",
-      "firstSix": "At least one phenotypic criterion and",
-      "sha256": "7d58792647123eb0ad8121d5a967f77f25ee87a9275de65beb31d3f97775377d"
-    },
-    "study/30s/sentence/1d820c5c2335d49d85fe@1d820c5c2335d49d85fea10af3cae689a3b59ebb27c47bc6d6cbdd27a4fddd22": {
-      "firstSix": "A waist-to-hip ratio greater than 1.0",
-      "locator": "p. 411",
-      "sha256": "258e9521f31a216336960ec9834ffbdfad8d21da2a2450d5031738f4c0e52017",
-      "source": "Hazzard 8e"
-    },
     "study/30s/sentence/34f01879cfe5888dabad@34f01879cfe5888dabad1a07c14badec910b916b5e037c313990979bd6d360cc": {
       "source": "Hazzard 8e",
       "locator": "p. 430",
       "firstSix": "The risks of major complications with",
       "sha256": "b08a8ef7d33bfa53ed38091daba3c0073f2195e48975cf4a7b3a1f0233357bd9"
-    },
-    "study/30s/sentence/5b94213b0a27060b6a3a@5b94213b0a27060b6a3a7a979c8b3d3b39d9320882b38ff7502745e6496b45c4": {
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "locator": "PDF p. 2",
-      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
     },
     "study/30s/sentence/5bb288e45130d49981eb@5bb288e45130d49981ebd61a78dfcd92c14c427c641424fec5d8b0fb17955dc9": {
       "source": "guidelines/PubMed-37622681-Kosiborod-2023-STEP-HFpEF-semaglutide-NEJM-abstract.txt",
@@ -108700,12 +108676,6 @@
       "firstSix": "Beta carotene usage nearly doubled the",
       "sha256": "30587776cf12fe945b06274ce95be3d1ab034e916336188326e20945a9bd050d"
     },
-    "study/30s/sentence/89bd9e9f59bd717041c1@89bd9e9f59bd717041c15617e2e8abcdf46f499f3bf5916e96fec2ce1ca92ac2": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "42 During the first three days",
-      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
-    },
     "study/30s/sentence/93985246d40813dc71d7@93985246d40813dc71d75b58d156ee00a5dd92dc2ccfe1ffa566961fbfef1c77": {
       "source": "Hazzard 8e",
       "locator": "p. 421",
@@ -108723,18 +108693,6 @@
       "locator": "p. 424",
       "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
       "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
-    },
-    "study/30s/sentence/d0819ffdf07f99c79ecf@d0819ffdf07f99c79ecfe4a412389b8bf1e545d6667676c99487a6a9a0a8cef2": {
-      "source": "guidelines/PubMed-37952131-Lincoff-2023-SELECT-semaglutide-CV-outcomes-obesity-NEJM-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "In patients with preexisting cardiovascular disease",
-      "sha256": "679b533bad1de30e1e7ad1b25dab08d958868011f1ee4513623ad504522e1b07"
-    },
-    "study/30s/sentence/fef61a1ba55ccbd70de3@fef61a1ba55ccbd70de35192337b8b41f443668120484a00a34f9ac00555b89f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2616",
-      "firstSix": "TABLE 345-1 Thresholds for Severity Grading",
-      "sha256": "a81003090d4e20945e2af12ec2ff3ffc9e154c1a28cf319b7752b25edda930c5"
     },
     "study/31s/sentence/1df5525e6225e86d392b@1df5525e6225e86d392bfb6745ad6c83f505640ae956afea0d82730b20e4a191": {
       "source": "guidelines/MoH-patient-safety-letter-prevention-of-aspiration-in-medical-institutions-Hebrew.pdf",
@@ -144020,66 +143978,6 @@
       "sha256": "c9f5d21c45c16bc40511f5a8896ed713a8a8c3693419315de1c6c7688a7cbcab"
     },
     "study/30s/sentence/116ec6a86fc614bf14df@116ec6a86fc614bf14df5f771e120191de7598ce35a64dd580f395649a4322b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/f821164963b85d5c1463@f821164963b85d5c14632be6a8cf4ea58e9737102d6d282eedc8743251ee2419": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
-      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
-    },
-    "study/30s/row/bb9beb8ac3ed1229260d@bb9beb8ac3ed1229260d0b33cde426fb8553237281153f2f1bf5c77fc1a8327c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
-      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
-    },
-    "study/30s/row/80aad2ac9b97667f4fba@80aad2ac9b97667f4fba7c04a76cfb9a1b307957356c3932d87f1c75cd740f32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/53df39556bdcf2e07061@a263f31e24c1f54034c036fd5332dd89e3fdb55e9d2ac0251f8154405fa9517e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/53df39556bdcf2e07061@03e3b8074decde67f1b4fb5c5592d7154c66c07b83896dbe94e85286e7526911": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/ca752822f29dac1db0f9@ca752822f29dac1db0f936b2c7e029fc2e5e47447397f9b579694cf188ef155e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/52b33dcaaf4c9b937bd3@81cf2bfa89cdd90b9c7e38a7123c7318b92bc96788efdfb6dce9a5a9fb0da6f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/52b33dcaaf4c9b937bd3@b7226e5493119f695aa9943f7898d569d6bca3c7ca5dda62e4a8df85b6ccd100": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/ab59e0d9fa607d1510d3@ab59e0d9fa607d1510d379a73f7a7473cd3a54e5fbd1c78b599c45c688a72ae8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
-      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
-    },
-    "study/30s/row/3643313fbbe81f247d47@3643313fbbe81f247d47224af135a0e936d272e1eb521bdb59e453065effb726": {
       "source": "Hazzard 8e",
       "locator": "p. 434",
       "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
@@ -242061,18 +241959,6 @@
       "firstSix": "Other nuances specific to the intraoperative",
       "sha256": "16c9654a6ebf1344b1262bfd5e9e82498f7825a439ff13e4e8da3cfc21692e79"
     },
-    "study/30s/row/24f0794e80316cb11387@df6ef289ae4e3385033d0dc516c18bdbc82ab2c8047d61c46a35cb3c495e845d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 422",
-      "firstSix": "A weight loss of 5 or",
-      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
-    },
-    "study/30s/row/2ef45d7a5c5c23aa407f@a86f6159e0b2545280d5ab34cc9a582f8ced7cbeec3d9e7455f6ebcf3faf7adc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "An evaluation for remediable factors eg",
-      "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
-    },
     "study/30s/sentence/59a6fba2da92a1ad985d@59a6fba2da92a1ad985d39cd0d88c790f9dc3a30947dbcafc08cf66bcfc36779": {
       "source": "Hazzard 8e",
       "locator": "p. 435",
@@ -242102,18 +241988,6 @@
       "locator": "p. 423",
       "firstSix": "Although in healthy individuals serum albumin",
       "sha256": "f6fa1df7512d62ff63530aa4e8e14ac2a42857199086be30690bb72a4b188fbb"
-    },
-    "study/30s/row/34226577c4d4c200e9fa@f60f5bd103209e62de88256c9cad7b0a71ad67733df3d00dcb27af9a2b9d184e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 410",
-      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
-      "sha256": "bced613d930a0e712e74f35529ca5f728db479aab93459849c5f3c8a55997598"
-    },
-    "study/30s/row/6c373cd498954aadf015@bb4bb98b3b80fb26142542b00bb2d40f5754617a2156754617d8f229dee9eaf4": {
-      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
     },
     "study/30s/sentence/107b78dc5f4ccb5764d1~2@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
@@ -242151,12 +242025,6 @@
       "firstSix": "To prevent ketosis at least 50",
       "sha256": "d92b0e714fd627a82fadc3f956baed9f6d0c2ae9d473a3907e5141bd2f43aebb"
     },
-    "study/30s/row/6c373cd498954aadf015@3764d90a8af520a01742259dc9db837b4196df5bacd21c46f830136c55946f25": {
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Avoid using prescription appetite stimulants or",
-      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
-    },
     "study/30s/sentence/bfc214df680a4e352b12@bfc214df680a4e352b120cfb54a02800e3bcee595855c3e1d38a79c991cea572": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
       "locator": "PDF p. 2",
@@ -242174,12 +242042,6 @@
       "locator": "p. 421",
       "firstSix": "In fact increased morbidity or mortality",
       "sha256": "07b1c376c3196e222018df23caa45b340698f529ac9f16a3b413f173b968bfbb"
-    },
-    "study/30s/row/22de2d8362a31192cf42@87ba72cb5af6204eae1a324ae37789a58be5a12eda65774963a24aeec083f5ca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 430",
-      "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
-      "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
     },
     "study/30s/row/779a4bb5c82c4f828563@2f3821bd92ad1097fe2d92ca2027fbfbe8e1113644660c7a92f882f8d1009fd4": {
       "source": "Hazzard 8e",
@@ -242229,18 +242091,6 @@
       "firstSix": "Furthermore when dietary restriction is the",
       "sha256": "fcc3bf2ef20e249b535f655d5bb1b63959b1ce4af3660ca1846b77fff6fcb0a6"
     },
-    "study/30s/row/34226577c4d4c200e9fa@4c169f09bc0285d17b465af07f47d53125e006df0c3fcb663ca73af11ad8eef6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 422",
-      "firstSix": "Any drug that is being taken",
-      "sha256": "8b59cc0b2e454e8704b4040b48680ec271defd69b6ce1ddad0c7e36616803045"
-    },
-    "study/30s/row/bab235b5fda0effa7620@389f884ba4e2e1d1aa53235aa658b3f4e936423202fc60691eb7aecf6fb69776": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "סיכון מוגבר לאי שליטה על שתן",
-      "sha256": "685c7a5c8be0b2bdaf110612b82054d2f03a02ab8d06374707dbebdc33cf24ad"
-    },
     "study/30s/row/69a52e6d30f1f52a0562@9e3d053b1adada7623991e1ac74524142a399c5200fee2e08b37cf39c710ebe6": {
       "source": "Hazzard 8e",
       "locator": "p. 419",
@@ -242271,35 +242121,11 @@
       "firstSix": "הפסקת תרופות שפוגעות בתיאבון ב",
       "sha256": "c0007a8e982d2b0e7fc55ac61685589db3274c05f6d188fdbc1d6160afcab7a7"
     },
-    "study/30s/sentence/aa166ae170b0d7d62fab@aa166ae170b0d7d62fab3ac64263c725384a48e24b29798f609071a8b52da056": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
-      "sha256": "e07ce06a5d0a097ae890cb781262168e55930b3d2f344c9ab645a787012b8ffd"
-    },
-    "study/30s/row/bab235b5fda0effa7620@11f8424b83e3077416dc2f908a2f6132ea1f545fe01a9d06c5b8d0f189cef970": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Normal weight is considered to be",
-      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
-    },
-    "study/30s/row/2ef45d7a5c5c23aa407f@8e74af802a0852a336231169674c2187bf519ea6373c3b30d09428a90deb9f75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "An evaluation for remediable factors eg",
-      "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
-    },
     "study/30s/sentence/a826c60ddb68d6a3dacd@a826c60ddb68d6a3dacd06e17c4434b0734ae349f8e3b015c19541fa4e039fbc": {
       "source": "Hazzard 8e",
       "locator": "p. 414",
       "firstSix": "The diet should include at least",
       "sha256": "a239ec0469364e997fdc6f99be95875d55a3271bb22658e045ae7b9d6a5921d2"
-    },
-    "study/30s/row/6f3acda15b82c6d5a7eb@72f95184e8c9700d8ba919d0796ef240f808a9edbfa73713e47f6ddfadc99e08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 434",
-      "firstSix": "Avoidance of hyperglycemia in particular glucose",
-      "sha256": "a63a188397d9445262c18c750618cb7e66dfbbacac832d1a45fbea10e290d263"
     },
     "study/30s/sentence/1a488f1a2383201fff8f@1a488f1a2383201fff8fc19991ca9fd274c402b623887f1fae4d6edb4ae36a49": {
       "source": "Hazzard 8e",
@@ -242361,23 +242187,11 @@
       "firstSix": "Even when obesity and elevated cholesterol",
       "sha256": "3e06c25b2ccc4b106a107665d15c84e445c3f65a5b03ccf86577e871a50b0bfa"
     },
-    "study/30s/row/34226577c4d4c200e9fa@a2db8d1922abcf3b6b6c498356d318adebded18071fe6ab671eb61d90af2d5f3": {
-      "firstSix": "6 ADVERSE REACTIONS The following adverse",
-      "locator": "section: adverse_reactions",
-      "sha256": "c56e350b393575a33f86098a0daf3b4feb03a5846313b728e2671ee047125cad",
-      "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json"
-    },
     "study/30s/sentence/4bbb6b4c96e1cd81b600@4bbb6b4c96e1cd81b600bea0cbeb1a6c1f132bca61b5ebf3a82a02ad9f772f15": {
       "source": "Hazzard 8e",
       "locator": "p. 410",
       "firstSix": "Depression is a highly prevalent frequently",
       "sha256": "aea15e538d117cfe8807a489b8b1d9d461f8775c59eed67308dd2258e41a72de"
-    },
-    "study/30s/row/6f3acda15b82c6d5a7eb@f38a0aefba512670a4c88e00943d632533677706d22c476019da06af7c79c429": {
-      "source": "Hazzard 8e",
-      "locator": "p. 433",
-      "firstSix": "Increasing the proportion of energy supplied",
-      "sha256": "16bf6353b673ddaefd077516e4f22a37735b9f0429a8a40f4c3f13a9ed620997"
     },
     "study/30s/row/bec3fe3723d669190f4c@652f2fc13a6d39e7f3cc99bf101397973c505787d99a5aafc6a0b857472232aa": {
       "source": "Hazzard 8e",
@@ -242427,12 +242241,6 @@
       "firstSix": "High intakes of some micronutrients such",
       "sha256": "6390b794084098daf508a17b13052fd43f6cd9332e6fcf1d50e37c7ab56b6617"
     },
-    "study/30s/sentence/435a22a7a851462ee289@435a22a7a851462ee289fad053b16e61867ba49c6d1f90dc597fe1adbc6617b0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3188",
-      "firstSix": "Europeans Men 94 cm 37 in",
-      "sha256": "198bb0f4d69ed99fdc82c2e252fe80ea0538ffb029ab6b675947d364fb283487"
-    },
     "study/30s/row/bec3fe3723d669190f4c@09d272b161488256614eed3aafd8d68943aa18d5214d8ba8d520e259b96fded0": {
       "source": "Harrison 22e",
       "locator": "p. 2616",
@@ -242444,12 +242252,6 @@
       "locator": "section: CONCLUSIONS AND PERSPECTIVES",
       "firstSix": "At least one phenotypic criterion and",
       "sha256": "7d58792647123eb0ad8121d5a967f77f25ee87a9275de65beb31d3f97775377d"
-    },
-    "study/30s/row/bab235b5fda0effa7620@ad70718cb80da6faefb4b98247d9f1756ad78b0f082e41923b304bbab2ec0846": {
-      "source": "Hazzard 8e",
-      "locator": "p. 411",
-      "firstSix": "Normal weight is considered to be",
-      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
     },
     "study/30s/sentence/0b38bce54904d76d1ca4@0b38bce54904d76d1ca40e46a522acf788afb991cc545a0c7db4ec516bfda2d8": {
       "source": "subspecialty/2021_paper.pdf",
@@ -242487,18 +242289,6 @@
       "firstSix": "This agent can cause hepatitis hirsutism",
       "sha256": "1319d2737eada487ceed943127cebaa1a6c2a0c950aba9c5175ed999731c5b30"
     },
-    "study/30s/row/6f3acda15b82c6d5a7eb@5f17c41c4aaabfc40d99e8a42afe4e9387844689fa7e0a3d9f4038686dde431a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "Because peripheral veins are limited to",
-      "sha256": "883a8d2da51ca3bfc151384f432c2e5839100a58aca04def4761bbfff0232471"
-    },
-    "study/30s/row/13d6ec168a9dff347ca8@baa762cbed26837ac5771273f78e354ff857753c920fc1e42ff23e2c54042ba1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "Metabolic abnormalities related to tube feedings",
-      "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
-    },
     "study/30s/sentence/6956697b196dfaf3e9ca@6956697b196dfaf3e9caf009a3535313468635d0fff1d8c24ca91e7f1d8df7a6": {
       "source": "subspecialty/2023_paper.pdf",
       "locator": "PDF p. 14",
@@ -242529,18 +242319,6 @@
       "firstSix": "Metabolic abnormalities related to tube feedings",
       "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
     },
-    "study/30s/row/13d6ec168a9dff347ca8@aa0ac06078f1981de5b03f1ddcd38f1e37cf185079246bd992be67806cb94b34": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "היפרגל יקמיה היפוקלמיה והיפופוספטמיה ג",
-      "sha256": "baf89b93a91d87401b7bb5c8241111e89be11db81f79732c4ce4de7ce08d4b7a"
-    },
-    "study/30s/row/13d6ec168a9dff347ca8@7e009386f7501aa420165876edd802808224452e63c69f6d666cc94a8814a151": {
-      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "42 During the first three days",
-      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
-    },
     "study/30s/sentence/cb5c69a8c94975ac7686@cb5c69a8c94975ac768649475f5b75c7add4fb62d6160f4b0bb8657d002b6618": {
       "source": "Hazzard 8e",
       "locator": "p. 427",
@@ -242552,12 +242330,6 @@
       "locator": "p. 413",
       "firstSix": "Some heavier individuals have relatively less",
       "sha256": "14970f84bc3327f4e3b2f74ccbec120d285d4273548b4d656641bf513ff68af1"
-    },
-    "study/30s/row/e83794d6b50cb9fed197@a753a37d4aebdec7145d0a0485ff57b5d1d88f938d1958cd45f04bfb9bea42c3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "However when weight loss exceeds 20",
-      "sha256": "8136e4da671f102d93d3909d053377cce8a5dc4ca4c9d6670b76d3db8f3230f6"
     },
     "study/30s/sentence/c7f37bc7d23f1cfef75f@c7f37bc7d23f1cfef75f24d63b59b5c7c63555f54a95fdfafe368ffe3a12b6ed": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
@@ -242589,12 +242361,6 @@
       "firstSix": "Treatment for more than 8 to",
       "sha256": "cd399aba969d2a3a989d9abc45ac7ef020f4c7ad0c39245cf9f48aa56cbeb890"
     },
-    "study/30s/row/6f3acda15b82c6d5a7eb@6ef78037651418ed2f360c84028426635137aa4189ff9c74bf1890f6f7f146db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 435",
-      "firstSix": "As tolerance to EN improves the",
-      "sha256": "fc6646fc0a98a5dd52fbcb9ece623942966996fb3189fb839b13fa1a1e665742"
-    },
     "study/30s/sentence/912d8b98776ec64bc1e0@912d8b98776ec64bc1e017de6f6fa07d3640511d1a31762c9975ed0e424eafeb": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
       "locator": "PDF p. 2",
@@ -242618,18 +242384,6 @@
       "locator": "p. 422",
       "firstSix": "From the weight and height measurements",
       "sha256": "97df53a9df06741d887f4dad5b708c37a352ee0f65d764d1c0ecb6fe9a4d2b24"
-    },
-    "study/30s/row/2ef45d7a5c5c23aa407f@82dc272a62088cd72243c564a1582f8a4ccce2e38112bc1bea00dd094f59f616": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
-      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
-    },
-    "study/30s/row/22de2d8362a31192cf42@3c3ffc83cf491f3fdc2990f3310e3a173102c23961f443b741949b488629e355": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "Administration guidelines After desired tube placement",
-      "sha256": "119749304c32a0cea0af88882a8d7b67a9a2db6233ad44332e81eaa9bbd4b213"
     },
     "study/30s/sentence/e6c757d2bb611b46942a@e6c757d2bb611b46942ad9382c04ed7dc2dbff839fbfd98097b9e0a1a074b13d": {
       "source": "Hazzard 8e",
@@ -242660,12 +242414,6 @@
       "locator": "p. 433",
       "firstSix": "Fat 15 55 65 20 30",
       "sha256": "598f51bea1ca8396849c6c493846d54e340480da9e67a18f132853e58dc8749b"
-    },
-    "study/30s/row/24f0794e80316cb11387@27f6d9fff181b8afa0b32d0d71c7ae5efb3f29ec77ee4a1efb52b22890f727f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 406",
-      "firstSix": "Weight loss of 5 or more",
-      "sha256": "98bf514e734b56b3f3da37186bc94c7299d9f243c9f9c238061ff636407c4112"
     },
     "study/30s/sentence/f9d0a0436c5cf5305ce8@f9d0a0436c5cf5305ce82b9d6a64b898db73e3111dc642b993c352683723e068": {
       "source": "Hazzard 8e",
@@ -373672,12 +373420,6 @@
       "firstSix": "Chest CT High-resolution CT HRCT chest",
       "sha256": "6e8233c3b5a195c7f213d60b351f9c83be26bd2bd6a74fa3e04aa23ab7d11c34"
     },
-    "study/30s/sentence/8315f148898cf1647849@8315f148898cf1647849769b821bee677d477586de2dd1172472f4a7a022b150": {
-      "source": "Harrison 22e",
-      "locator": "p. 2018",
-      "firstSix": "Hypophosphatemia can develop during starvation and",
-      "sha256": "05f6a8b24f9ee79598ccd92c6409a07608921e82ce00806b7ee72257d4a673b5"
-    },
     "study/85s/sentence/c8c143b4510a71bec304@c8c143b4510a71bec3049e2c8595c85ae21d39f0f993be45496a0ccc040088d4": {
       "source": "Harrison 22e",
       "locator": "p. 2533",
@@ -400494,12 +400236,6 @@
       "firstSix": "The latest 2005 version of the",
       "sha256": "9ea6b514d7a7c9f605a84f132a89b3588264a22b4afdabf6174b48c4aef20987"
     },
-    "study/30s/sentence/399eaf7e190a0d5410ab@399eaf7e190a0d5410ab19f3d511d67e93ba841edb960f14dda6c924ed826309": {
-      "source": "Hazzard 8e",
-      "locator": "p. 415",
-      "firstSix": "However some contend that the recommended",
-      "sha256": "85f739dc44f1321d45324c0b074c856b910d4e90b5fff826f6cf99acb746c38d"
-    },
     "study/30s/sentence/351be99825305fcef10d@351be99825305fcef10dd8c4c3e216610937fee219d0518e1d67ca4cc6406291": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 3",
@@ -400536,12 +400272,6 @@
       "firstSix": "This recommendation places a higher value",
       "sha256": "cc85dc6b127ffff1c42f01f7777024132917680a55dbc35c1f23645c118a63cb"
     },
-    "study/30s/sentence/f878d5a31e79a47c8654@79fac69cfc24d81c965f7e5eef8e430a06ff7f08e11f6f34551e71550dde1ace": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "Daily protein requirements g/d may overestimate",
-      "sha256": "6902e60691b79cedc6342a1b656c83b46c26875dbccbd663e811458812e5720f"
-    },
     "study/30s/sentence/89d8ea2fb938759a9a8a@89d8ea2fb938759a9a8a4435264e18e8e1dec4653870c9975049df7ce57ec576": {
       "source": "Hazzard 8e",
       "locator": "p. 418",
@@ -400559,24 +400289,6 @@
       "locator": "p. 420",
       "firstSix": "Calcium From adolescence onwards both men",
       "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
-    },
-    "study/30s/sentence/da8b7779e694557ba25b@da8b7779e694557ba25b40cbf875486cc04c1dbdd74669b9201d8b4954ca12cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
-      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
-    },
-    "study/30s/sentence/f728e000c34feb0dec47@f728e000c34feb0dec4713ef0de312e2d28c3d43fefeeacd378726932660cd8e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "All should be treated with a",
-      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
-    },
-    "study/30s/sentence/22f2e7b2314d66e405a3@22f2e7b2314d66e405a3ebbbb9b13dde52d8001b90f6514f5ca7099947e7009a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1417",
-      "firstSix": "Patients on testosterone suppressing therapy should",
-      "sha256": "f126b61d08d716495c724f93d9fc6e75bb698af6d1853941e3dd628a994096ea"
     },
     "study/30s/sentence/30083acc7896f76929fe@30083acc7896f76929fee239e8da2f8f51943ade0a2de872cbb8e00bcf97cc09": {
       "source": "Hazzard 8e",
@@ -400619,30 +400331,6 @@
       "locator": "p. 415",
       "firstSix": "In general older hospitalized patients who",
       "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
-    },
-    "study/30s/row/7fd59b668754f6fa3757@ba5e1f1446353796469fbbeb723eefc1e8a29e57dc42fa7423b9fc87341cd3a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 418",
-      "firstSix": "Vitamin D 600 IU age 9",
-      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6"
-    },
-    "study/30s/row/7fd59b668754f6fa3757@84ae6a026cecd80aacebb15f5c8d2ecde8301241b102e4672081ead73399f34d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 420",
-      "firstSix": "Calcium From adolescence onwards both men",
-      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
-    },
-    "study/30s/row/7fd59b668754f6fa3757@d17d946059c5ecf8702326a03446b87ef69bea70017145452c22a98b2f2d82f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 772",
-      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
-      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
-    },
-    "study/30s/row/7fd59b668754f6fa3757@95b3cf8a689093ea5ad7453b1a5ec2be169590b02a4b70ab75e2f3114257c69a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 420",
-      "firstSix": "The UL for calcium intake is",
-      "sha256": "3241eeb17848062bd6e080fe617223912e0a4d6e86866050f64b46e452c92167"
     },
     "study/46s/row/9865fb54cc143faf2e7b@6af606b78e59d5adb168adc2b1fc45aac3591d31733f3858f105bdce247d6b20": {
       "source": "Hazzard 8e",
@@ -406145,12 +405833,6 @@
       "locator": "p. 399",
       "firstSix": "Hospitalized older adults undergoing surgery are",
       "sha256": "3928ac93b08782cd28187f30e8a471b471db6f868dc670075cad084bdfbcd8c9"
-    },
-    "study/30s/sentence/8dccced4d471ba20e040@8dccced4d471ba20e0406649af568622f8ef0e7411996e0d3ca0921ebc48f388": {
-      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
-      "locator": "section: FINDINGS/RECOMMENDATIONS",
-      "firstSix": "The authors propose that RS diagnostic",
-      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
     },
     "study/32s/sentence/56386147597552765b64@56386147597552765b64f872f9a7b536b4f688bf70ac474e5a522f158f456339": {
       "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
@@ -464157,6 +463839,2858 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/30s/row/98fd7cf673d1244be27e@98fd7cf673d1244be27e46f872b7d25e5dfeff93c6177606e69e41644cb7df81": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "TABLE 414-1 Classification of Weight Status",
+      "sha256": "143e089b02624a7e4b1144a6a8bdd70060a5951b884a9fcf1a92128dc6d85d56"
+    },
+    "study/30s/row/1f71178751a3bbf84348@1f71178751a3bbf8434818c0692604e2a0c53f5702e9a1c7d31c1ac8788035cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/row/393b21bd5bcb5e153887@9125249599da3c9ec9380b9272324a990a7a0e070475c0d3d454825effd9fb0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A weight loss of 5 or",
+      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
+    },
+    "study/30s/sentence/7a2ec16dfaaf6b5ae79b@7a2ec16dfaaf6b5ae79b3a2e0460001fb11ef1cba34f4f68c6e8f33d0f1e8dd7": {
+      "source": "guidelines/PubMed-32115791-daSilva-2020-ASPEN-refeeding-syndrome-consensus-abstract.txt",
+      "locator": "section: FINDINGS/RECOMMENDATIONS",
+      "firstSix": "The authors propose that RS diagnostic",
+      "sha256": "1f191b73cb1273336d19a0b7d12177889217b6ccdd8040032c360f3d59ebd40b"
+    },
+    "study/30s/sentence/fcec29752f257978da1c@fcec29752f257978da1ce22a61d73338af75cd359d66644598ed544ecbe091fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Since fats have twice the energy",
+      "sha256": "957b040a3837e623286db45befc2b1d4fd422aa4dc7bfe930704dce065093c32",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 416",
+          "firstSix": "However this approach may not be",
+          "sha256": "cd15b8139ef75cb053af3d3c5b8e1eb859b9599d7dfc56442df4cb30bdd8e98d"
+        }
+      ]
+    },
+    "study/30s/sentence/2b4f54c1772bbb528205@2b4f54c1772bbb528205185d763ae54877e8fb2cbb936d8c1eff71779870e4e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "For an otherwise healthy patient whose",
+      "sha256": "174432f14d74c6c5524d1b2279cfc0ed754b67137a996aa1739af4d89d781979"
+    },
+    "study/30s/sentence/e372a6a5ee31a7108e15@e372a6a5ee31a7108e1515675b7c00095c4ddd759dc69a99eb8eb5ce28e22d70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "To attain these benefits only moderate",
+      "sha256": "85f99baedf2b1491d834a671c348aef9ff2cbcf6d9e6ca26a4f0277912d91cc4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 413",
+          "firstSix": "In obese older adults diet and",
+          "sha256": "8946f17eb7e03ad37e5b4467edbcee1a79ca93731c668a93e9f25777ca653cc2"
+        }
+      ]
+    },
+    "study/30s/sentence/4bbe9d71c3e12e63e1c6@4bbe9d71c3e12e63e1c69b5cabe4ca0f25396e0947b3f897259ebfe0a7e259ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 412",
+      "firstSix": "However low protein reserves whether the",
+      "sha256": "3fd1cd23b2bd514a9175a9410539d014cf3328dd7f2d9864f27a6adcea60d22b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 412",
+          "firstSix": "Rather the higher mortality probably reflects",
+          "sha256": "c774847bc138c47788773f4108640cec590b2f11fd495dbe9f44b397e77cfca7"
+        }
+      ]
+    },
+    "study/30s/sentence/4e127124d55b8c078bf6@4e127124d55b8c078bf62eba984a7c44c1c5ebd2f88e0352c1fc181dd8403007": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "60 An action threshold of directly",
+      "sha256": "995540faa49d8bbe94da8759a71baba29e7019680c6ff403374611f89c04a05d",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "Interpretation of raised serum osmolality 300",
+          "sha256": "470765c3d86febab184096ed858d3bb1fb1452b01a839a177de5af0cab3aac3a"
+        }
+      ]
+    },
+    "study/30s/sentence/121f30b2e39b81e23fda@121f30b2e39b81e23fda5b87e9c0e54c6d940c632753190d1f9c7e40abe35cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "moderate climates is estimated to be",
+      "sha256": "c6e43bb0f4f8029fc49d8ba8b2b4768459b8ca6e3c615168fb1fea701b1721f2"
+    },
+    "study/30s/sentence/a693a9c15e89389f6246@a693a9c15e89389f6246241fa4cec9e596516ced1e775418b37e49a68e54b93c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Many drugs produce subtle side effects",
+      "sha256": "6d5add485c9292540b2216348fb97b75bcbdf9a8360d8e8afb6511b8500194cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 422",
+          "firstSix": "However these same side effects which",
+          "sha256": "da4f4808c88ded795569215da394ae55b3865ac420ee2ff83bd34d82ea4b74c2"
+        }
+      ]
+    },
+    "study/30s/sentence/11d3359280fcbd5e4aba@11d3359280fcbd5e4abae72a1f6995ab266da5122087bb6fb85056869399e028": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "A waist-to-hip ratio greater than 1.0",
+      "sha256": "258e9521f31a216336960ec9834ffbdfad8d21da2a2450d5031738f4c0e52017"
+    },
+    "study/30s/sentence/d4b80f5385a9890e017e@d4b80f5385a9890e017e49b3f2545cf04c919553cb30d28765b55965ce6f2e84": {
+      "source": "guidelines/PMC8212181-2021-pancreatic-exocrine-insufficiency-UK-guidelines.xml",
+      "locator": "section: Statement 1.3: Stool samples for FEL-1 tests should undergo adjustment to standardised water content, when possible. A repeat test should be considered when a watery sample is reported by the laboratory, or when no definite cause of PEI is identified, to ensure correct diagnosis (grade 2B; 92% agreement)",
+      "firstSix": "False-positive results occur when water contaminates",
+      "sha256": "552273be90caefbb3db411b01092d0114d153136753f4706449a5ca9fd548c86"
+    },
+    "study/30s/sentence/3b6c47ae76d341d04f3d@3b6c47ae76d341d04f3d420b9f3fee6204d9af8bbf673b3b3451fc2cfa626892": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Vitamin B12 Cobalamin Low serum vitamin",
+      "sha256": "35c665f8abf256de3944239d1205660a7bb3fede67dc85eb406ada649159d04b"
+    },
+    "study/30s/sentence/d82db22f18341a90c54f@d82db22f18341a90c54ff6bf118ddbb9c02f54152a82dc193bee5cc65791f62e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
+      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
+    },
+    "study/30s/row/46f828109a3d2c366ba4@46f828109a3d2c366ba464d5b952f6e996a38d486af31f6d00cda53528d791df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 409",
+      "firstSix": "TABLE 30-1 FACTORS CONTRIBUTING TO INADEQUATE",
+      "sha256": "9b2e0e4e5ede3cf7627d1df81cfd63e4dc9603e9c950d8c069c2c7aefe773251"
+    },
+    "study/30s/sentence/4c8deec95dd8a671eb88@4c8deec95dd8a671eb88c8d0f49d6e0a1c005c55273e6d6d662c9d5ae9679727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "The exercise intervention should include a",
+      "sha256": "4c39757562795c08f0d6681c8e328fc54e07253d230810b3f3350643e346216a"
+    },
+    "study/30s/sentence/086524930dcba958fbc5@086524930dcba958fbc5b72541c952abfaeaf72858f7039e15840ced9905468d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Clinicians should also be aware that",
+      "sha256": "82eb750ddda41a80e12465a99956b9e41b19294986d7bf6aad5a798360335bfe"
+    },
+    "study/30s/sentence/63e9aeae2e02a237eb74@63e9aeae2e02a237eb7410a51925bcc576578034f7beafbe4b293e1b595861c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "endocarditis TB Advanced heart failure Hypoxemic",
+      "sha256": "047cf7643b987615061a7278d1ab075ffe1e99f2ebe3500528e733c6db0f2a92"
+    },
+    "study/30s/sentence/a89589397fb908c397fe@a89589397fb908c397fef6a50d1d9d8ebc3bb860047c96e3d1387c860ee935f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Nutritional intervention primarily with oral nutritional",
+      "sha256": "a62ad9d8fc053a969d2c09a811473f1c7a8931619cc95e8b47acae34eb77199a"
+    },
+    "study/30s/row/5efe56151b6606faf285@79574ac3b9e5a6083b9186b6bd3e6b807ba86aae5bf842c6a5c8a8135c93df94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Delay in doing so for more",
+      "sha256": "6434b1392e9e92a0632f5d4aa2f76e731fde1c825e0e322d7784bedf274c8828"
+    },
+    "study/30s/sentence/9cf72eee0c5c581e72fb@9cf72eee0c5c581e72fbc40a2109989bb591fdad7a4e716559dd25247d2b9327": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "REFEEDING SYNDROME The refeeding syndrome can",
+      "sha256": "a51ee6fb94468f67deff62916b7cb3a994241c0a82868250b350b4c45a5f7fd2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Carbohydrate stimulates insulin secretion which owing",
+          "sha256": "d271c5970fd648c008c9fed4f5408978923b178f5a68d6494e87f6ee9fe6831b"
+        }
+      ]
+    },
+    "study/30s/sentence/59f7a8cfb3c65a376881@59f7a8cfb3c65a376881a5e1e9e0708727abbfdfea5f653d3eb70c214e380c18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
+    },
+    "study/30s/row/3aaee064260dc3ac0f9a@f60f5bd103209e62de88256c9cad7b0a71ad67733df3d00dcb27af9a2b9d184e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "bced613d930a0e712e74f35529ca5f728db479aab93459849c5f3c8a55997598"
+    },
+    "study/30s/sentence/43f48146824ea3877f3b@43f48146824ea3877f3bc597608daa329e396d4f2a9c53f87099aad36ddcc142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Patients on testosterone suppressing therapy should",
+      "sha256": "f126b61d08d716495c724f93d9fc6e75bb698af6d1853941e3dd628a994096ea"
+    },
+    "study/30s/row/d4ccafc347d0b46818e7@bb4bb98b3b80fb26142542b00bb2d40f5754617a2156754617d8f229dee9eaf4": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+    },
+    "study/30s/sentence/2a8c7b3c08fe9234600e@2a8c7b3c08fe9234600e8327326b75026acdde15288033c4a4a175851c840a91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "5d56897b290fe5927e4320c4f3a5cc4726919fff8e54b184abe1bdf9654ca48a"
+    },
+    "study/30s/sentence/eb3ec108244f97206096@eb3ec108244f97206096516bcc151b4a094cb97634102d4e27edd812d2b3d8ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "5d56897b290fe5927e4320c4f3a5cc4726919fff8e54b184abe1bdf9654ca48a"
+    },
+    "study/30s/sentence/bf96518581fc5546e4e5@bf96518581fc5546e4e5125ea8963f9d65cac8f395aca91bf005e0ddd2287d3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "5d56897b290fe5927e4320c4f3a5cc4726919fff8e54b184abe1bdf9654ca48a"
+    },
+    "study/30s/sentence/789f9fd20b8fc4094a0e@789f9fd20b8fc4094a0e781a2f1676421f9329f6fba025873b7d0bbc552446b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "5d56897b290fe5927e4320c4f3a5cc4726919fff8e54b184abe1bdf9654ca48a"
+    },
+    "study/30s/sentence/b626f6b04d21bce7ad2b@b626f6b04d21bce7ad2bb648dbb05d80ce8a739f9968b137808899a94f6ebe67": {
+      "source": "Harrison 22e",
+      "locator": "p. 2616",
+      "firstSix": "Nurses can obtain measures of height",
+      "sha256": "786e1a531780959bd8ce74125f05d9c2ceb68b96055ceea3b46440316b153748"
+    },
+    "study/30s/sentence/ebf2ad0cfc2bf7d6b92f@ebf2ad0cfc2bf7d6b92fab31b861d92af5cb4f80ffbc4c5e36ca31239ea8b644": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Swallowing evaluation dental examination oral and",
+      "sha256": "cd466ddb5dc34292345b834a519d90360c6f15eb4cf8c51ab27e77c5d5f29f11",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 422",
+          "firstSix": "Swallowing problems can also adversely affect",
+          "sha256": "261489d92dca0f37ca727448aa3f37debdb15f5b07eb2629fd3e37ab984d7e28"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 445",
+          "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+          "sha256": "7a42a0e2b5729bf83ff5e79895570f20832106d8401cebc2715316060589570b"
+        }
+      ]
+    },
+    "study/30s/row/99982a6176bb370eeb36@c45cfd3dabce1d5545ecd34fac6570b846919766535daf49fe46ebe22cce55e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/bf1e96471d0dbb230510@bf1e96471d0dbb230510c58df1cc1ec0bca9a4203cf94522a6e0e30003fb8a5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "EN requires a functional GI tract",
+      "sha256": "8dea745ac961af0f94d1ac62842421f8f32aaad0ce8692660799314af069c61c"
+    },
+    "study/30s/row/d4ccafc347d0b46818e7@b7ce3bf8dad19f8b6d85fa90dbdbc6e85a9a32b671f4c83163b729a8a72fc738": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+    },
+    "study/30s/row/7d4c7f0a02b6c1011924@c50e34e9982344dc2dc46f8151c79fb37719c01b16ff4220ace73f6fe9f3f554": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "The American Geriatrics Society Beers Criteria",
+      "sha256": "7a0b1dbb63463995df58e4c4df962ddac607a45c61226a3b2170014d483e99ff"
+    },
+    "study/30s/sentence/1ae01be0abd9b8560e9e@1ae01be0abd9b8560e9e0d4c94b0986eb45657927a0e14e6ec2814dd78fda13f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "Components of a Weight Loss Program",
+      "sha256": "0294736b874eed653a7f5886f309b6a1f0d4ae82a8685536a4f87edfd73227c6"
+    },
+    "study/30s/row/d58f97a603c78e76c18e@d58f97a603c78e76c18ea33d4ad9f499187c7101fb1f76d1cdeea4c8cd9ccabb": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "TABLE 414-1 Classification of Weight Status",
+      "sha256": "143e089b02624a7e4b1144a6a8bdd70060a5951b884a9fcf1a92128dc6d85d56"
+    },
+    "study/30s/row/55531e0100a272104a49@55531e0100a272104a493901c560f8188b61bd547ac5cfe162cd1caac89321ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2616",
+      "firstSix": "phenotypic criterion that meets this grade",
+      "sha256": "dd0566c943395890168a37988ba16759f3bd55f970abac963c1b1f8766b4558a"
+    },
+    "study/30s/row/72f0bbca6240791c8eb2@16246c29ca98055c5197ebf7ae31058c19e82c94cac956b37485d1974d205fc6": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: Low BMI",
+      "firstSix": "The suggested BMI cutoffs are 20",
+      "sha256": "7c9df9e24b5e0a734d316939d1cacd5b46614e51d703e23ff5cb7ec46aaa87f6"
+    },
+    "study/30s/sentence/08af35e3071d90c62d41@08af35e3071d90c62d41e29a8aea7a0b29017627f2dfa991359ed90d4ea3adb0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2611",
+      "firstSix": "However intervention studies in smokers found",
+      "sha256": "82dd496173cbb190b20e76aecec3c61b5e33ca869e820c975adeee6da6fb5ca5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2612",
+          "firstSix": "High doses of supplemental carotenoids do",
+          "sha256": "e4e2a44fcc3713f070e863d0adf7fd82bbb07016fae0e133b62484bca3e8015e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 421",
+          "firstSix": "Some of this evidence has come",
+          "sha256": "68ed1f063405c6e465f0f0e0dd0870634b99f993fb3602862b5aaa813d780f1d"
+        }
+      ]
+    },
+    "study/30s/sentence/6302e58d6995c769e5f5@6302e58d6995c769e5f5d1f0cdd94e065408b160f87ed8a4e2556a5f0be84cf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 409",
+      "firstSix": "Between the second and ninth decades",
+      "sha256": "3a8a8ba4ce6b6bc8b97a9ef56edac52b0e486fd59a2d0c0cf0d3cc9b932eef6c"
+    },
+    "study/30s/row/6b1b8d3c93829c59d9a5@c80fe5ac639f4d03869d0eb27448a7613ee937f9cdc886956b535c0d3854672f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/8b18620b96bfc1d74635@8b18620b96bfc1d7463517bf1d9b050af9b8de3293d52a607bd5fdbb70c499b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "Treatment for more than 8 to",
+      "sha256": "cd399aba969d2a3a989d9abc45ac7ef020f4c7ad0c39245cf9f48aa56cbeb890"
+    },
+    "study/30s/row/f3374fc914c1a6cd4224@f3374fc914c1a6cd4224c5091390e32444a41383ec96d56691ad41faed000bf8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "TABLE 30-4 DISORDERS DIRECTLY CAUSED OR",
+      "sha256": "730950f0c9a074cba763c85c58a03c2839ac7bbb7b5b7a5afefc20fa70ad367f"
+    },
+    "study/30s/row/af4795adc45b29dc5e39@af4795adc45b29dc5e390ddeb48c31ae75e0e7e67f8ab74008cf4df8758c9a98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Avoidance of hyperglycemia in particular glucose",
+      "sha256": "a63a188397d9445262c18c750618cb7e66dfbbacac832d1a45fbea10e290d263"
+    },
+    "study/30s/row/a905a79cc93b78e1576a@bdcf0afd47c7db140268f774db7afcef29f658a3ecd5d0ad4a3dc4e052e8e30f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Avoidance of hyperglycemia in particular glucose",
+      "sha256": "a63a188397d9445262c18c750618cb7e66dfbbacac832d1a45fbea10e290d263"
+    },
+    "study/30s/row/bfa7a714ba1545f66c19@bfa7a714ba1545f66c19c66a44c29a95bcdda8dc931aded6677e0f30d8e3ecf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Enhancing oral intake Nonpharmacologic approaches Although",
+      "sha256": "a1a419d708c7e962f5af4e5cb2d8d838d22019b9e5a13552262f05b27d8dbeab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "However when weight loss exceeds 20",
+          "sha256": "8136e4da671f102d93d3909d053377cce8a5dc4ca4c9d6670b76d3db8f3230f6"
+        }
+      ]
+    },
+    "study/30s/sentence/325d077655697e75e202@325d077655697e75e202610449b1d7a0e9d618e9c90c4f3958dfa8174ea4cc74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "The lower fracture risk is related",
+      "sha256": "5306984dab830ec0702b4953ecaca319ae3f779120c6180f7196498b9cbe10da",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 411",
+          "firstSix": "Both of these factors contribute to",
+          "sha256": "e707de4226f1fe937feaac54302faf1820ff2ccd35d0d98c4a6649637e807279"
+        }
+      ]
+    },
+    "study/30s/sentence/153640ffadae20e2c22d@153640ffadae20e2c22dae97bc53ff7ad82a9a6cd6fe660dbb3baefab274649f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Potential benefits include protection against bone",
+      "sha256": "c5b676e8ff251671b5260a6a6796eb0cc6066318d9a6ef37dc909deb1fbb7787",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 411",
+          "firstSix": "Potential Benefits and Adverse Consequences of",
+          "sha256": "7fb5ce54d5acf93b71b12a24a454ce893a9275393289f69184b7c56ebcb93e29"
+        }
+      ]
+    },
+    "study/30s/sentence/d783384fe615488a2b84@1b0f877bc4eaadbb03e02506f1649dcac46baf32b76280899ae6fb524eb18a17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/sentence/dee66d380c0d2a52a72e@dee66d380c0d2a52a72e1ed783113191b886549262eabdfd1860582a66ad840e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "Calcium carbonate is least expensive but",
+      "sha256": "fa6d028217d6443baa0a438900e08cdeb3ff78d001668a695179221d9ecbcf94",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3301",
+          "firstSix": "Calcium supplements contain ing carbonate are",
+          "sha256": "db4ab74b08ba0c723edef39fdb85c7d4e3ac45d32a9a5c050d380f6dad3e5be5"
+        }
+      ]
+    },
+    "study/30s/sentence/2c7412b9b99e82c5b03e@2c7412b9b99e82c5b03e73dacb1d725cdcc1b4d7d647690eff97e8c20983eabd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3301",
+      "firstSix": "Calcium citrate supplements can be taken",
+      "sha256": "7beb2e9030d230c67b63b527217810ea7b3cb3b57c2d016ccddf5a56aff2e75c"
+    },
+    "study/30s/row/6b116f8f42cce1cba85c@84ae6a026cecd80aacebb15f5c8d2ecde8301241b102e4672081ead73399f34d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Calcium From adolescence onwards both men",
+      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
+    },
+    "study/30s/row/6b116f8f42cce1cba85c@95b3cf8a689093ea5ad7453b1a5ec2be169590b02a4b70ab75e2f3114257c69a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "The UL for calcium intake is",
+      "sha256": "3241eeb17848062bd6e080fe617223912e0a4d6e86866050f64b46e452c92167"
+    },
+    "study/30s/row/1472097354f4ffdbb312@08441f21bc1bf52666361f8fef266cfe36cb97909947232d40f6d07bbd2f40c2": {
+      "source": "Harrison 22e",
+      "locator": "p. 363",
+      "firstSix": "TABLE 57-2 Causes of Hypocalcemia Low",
+      "sha256": "500e3141d275ed464bd8a54228dab3192bb463f06ef7de285d70f74831cf3302"
+    },
+    "study/30s/sentence/8910d8ac16be894476f2@8910d8ac16be894476f2222f6128cb1970792385066aa4193039de28261a1512": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "When cancer is the cause of",
+      "sha256": "904c0aa2bf10513ae3723bb12f473f65898d5c6ce5a0726c77bddb294c67d42e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Most diagnoses are readily made after",
+          "sha256": "705fb3907cd199ca5f825ad02c5968baa6fd001ee097b899382a74e979a24d17"
+        }
+      ]
+    },
+    "study/30s/sentence/c85e3a63e34402fbc598@c85e3a63e34402fbc598f2c31e02b6504bfd976bf77462eb426d39d313bf515f": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Careful hand feeding for patients with",
+      "sha256": "045c8d3a9ca2bcd3bf1d0a99e76e081b2e2e0eac2fa63678d24fe874c8076ce6"
+    },
+    "study/30s/sentence/d82a8567417d12fc4c38@d82a8567417d12fc4c3896d2c4b39d08f7e568ae477899f717c86242c821039b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "To minimize these problems monitoring protocols",
+      "sha256": "6b4692c8e6a9d2632e38a013268b1f98f166dc82ff315da289b34f3cb82a7f62"
+    },
+    "study/30s/sentence/03406913154fd72bcce7@03406913154fd72bcce720f719bcf3d8b58b546a8d23b93530ca286233a7708a": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "42 During the first three days",
+      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
+    },
+    "study/30s/sentence/eb2a90dc110b04bd74ce@eb2a90dc110b04bd74ce22845b005faf80f19bac4108318b355179e67d052031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "The protein intake required to maintain",
+      "sha256": "80634b63c813e776e873ae41dbcdd9ff519b2cc6324c255e7a5c1979fd1b7a0a"
+    },
+    "study/30s/sentence/63092ffe2161d1d79c67@63092ffe2161d1d79c67934a1e42d3e0dc4a46f2fa6884cd91f4d0fb7d11b841": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "To minimize these problems monitoring protocols",
+      "sha256": "6b4692c8e6a9d2632e38a013268b1f98f166dc82ff315da289b34f3cb82a7f62",
+      "also": [
+        {
+          "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+          "locator": "section: 6.3. Micronutrients",
+          "firstSix": "The prophylactic supplementation of high-dose thiamine",
+          "sha256": "84c2790f3552a30964407edb01ff7d87ce1c36a675725754ecd3a20ce821aff9"
+        }
+      ]
+    },
+    "study/30s/sentence/15971e87c447b1b5da83@15971e87c447b1b5da83e35f7f7e366be3d7ba111421d421a961d950c7963344": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Tunneled central venous catheters eg Hickman",
+      "sha256": "6e844403e4da31fe3d4ba8593c0326ee75d05821674bd911f31a5b26c669deff"
+    },
+    "study/30s/sentence/8a5aa0058c7170973625@8a5aa0058c7170973625f33cc021486ed0748f86f30886775c2e9bd73c8ddae5": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+    },
+    "study/30s/sentence/670fae2888487de9b6bb@670fae2888487de9b6bbdb04d64fcafbb3afe064a052b5f2de5bddd3e8665a62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Care must be taken to prevent",
+      "sha256": "ff9bce2f06dd54796ad48ef1951b29954e06c7c3e456529ce2d0fad5a890c833"
+    },
+    "study/30s/sentence/cd331f5710081d1474c0@cd331f5710081d1474c0b9b6a66d6538db9c1ba8cd8551aa5ea30a701632d4d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Since patients often provide inaccurate accounts",
+      "sha256": "01bf8a4ddf1aeb723dd1bf8c7000d60f9f5b668a375aa6927580dc12e0071aa2"
+    },
+    "study/30s/sentence/4298c464dd0bf3c7a409@4298c464dd0bf3c7a40942498e58199840dd010ca657b534fedf0170c2c8da7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/sentence/74f90ca1931ba3575f86@74f90ca1931ba3575f863d54b6ae12410fa39b83f58bbbd98dc8340e6baa9999": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Higher caloric density formulas 1.5 2.0",
+      "sha256": "5ad5b85b1b499c1c46c83ed216703386c9502ea941d84a76d64e9d36a3d8247b"
+    },
+    "study/30s/sentence/a20738d3453ef71983dd@a20738d3453ef71983dde037324d5bffc5c441c282a6ac57d207a4b627bb4c5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Regardless of the placement method used",
+      "sha256": "b2eb45b933d558c245af042d4c2312fb0b84891960f77409cd63454d23e2dfcf"
+    },
+    "study/30s/sentence/aba6533b480b35733b3e@aba6533b480b35733b3e975cffd0d470a4cf1f0a03561354c3ca2fc24ed8d811": {
+      "source": "guidelines/PMC8212181-2021-pancreatic-exocrine-insufficiency-UK-guidelines.xml",
+      "locator": "section: Statement 1.3: Stool samples for FEL-1 tests should undergo adjustment to standardised water content, when possible. A repeat test should be considered when a watery sample is reported by the laboratory, or when no definite cause of PEI is identified, to ensure correct diagnosis (grade 2B; 92% agreement)",
+      "firstSix": "False-positive results occur when water contaminates",
+      "sha256": "552273be90caefbb3db411b01092d0114d153136753f4706449a5ca9fd548c86"
+    },
+    "study/30s/row/48acee4be3f309f5339c@0a7517f3a3621a9e28565e50945e8cc1e2e6b10d85f6061b8f3172eb7ba56ce7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "They also advise supplemental PN be",
+      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
+    },
+    "study/30s/row/0cf1dadf2c0947236c91@c325fcac5ba0b241d1433acc5a759f9239fe1704d47ce16fbdd1c8d8e87cee93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "Drugs Pharmacologic approaches to stimulate appetite",
+      "sha256": "afc0c34c8bd58c4fb1ebc0704316a2b94ef4d628f0185d69b44372e520657953"
+    },
+    "study/30s/row/92f8142439ca785fbe83@5c5ff6abe49019ffb1d81e09d5ebe532c83e304ea466e8ebf23ed4095044a885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Some have advocated for an early",
+      "sha256": "ee9706b35e01c31f236644cec4ea60c755e8867cb889258436af220ef7f22e05"
+    },
+    "study/30s/sentence/3d1c13f6ea3d4c5823fb@3d1c13f6ea3d4c5823fb496cee7c8df6ac6cc154b9456d29190d7970c2097812": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "Depression is a highly prevalent frequently",
+      "sha256": "aea15e538d117cfe8807a489b8b1d9d461f8775c59eed67308dd2258e41a72de"
+    },
+    "study/30s/row/3cb45922720f3032b5aa@08b3698da1b278a7300cc44665fa368c3d5b9ff32f899cfc31560f3f45deccea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "When significant diarrhea occurs infectious causes",
+      "sha256": "6f656d70d4db4fef03697ea6c1651439e84e0e1d0da2e705301ab4b110a146f2"
+    },
+    "study/30s/sentence/c5b12c646ef0d43044c1@c5b12c646ef0d43044c16abbbcc6d9bee247c4bc23efa56968d680aa855f84ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "However attempts should be made to",
+      "sha256": "edb72f28eb9dda1bdee31119c7d130c02f24f709f2b17ef51591f6c744490d53",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Therefore delay in instituting nutritional support",
+          "sha256": "8501cd448a6e436215e01af0891987e6e283382e8b2bcdc4f948b90169fd72df"
+        }
+      ]
+    },
+    "study/30s/sentence/64e4748bf88e261ec848@64e4748bf88e261ec8482af9fdbf8b1026d6e75ba36897f188cb64794a16b93a": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Swallowing evaluation dental examination oral and",
+      "sha256": "cd466ddb5dc34292345b834a519d90360c6f15eb4cf8c51ab27e77c5d5f29f11",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 422",
+          "firstSix": "However these same side effects which",
+          "sha256": "da4f4808c88ded795569215da394ae55b3865ac420ee2ff83bd34d82ea4b74c2"
+        }
+      ]
+    },
+    "study/30s/sentence/b41d0104d72f7a3fc40c@b41d0104d72f7a3fc40cd099fd8adbcc9b4099973667b963faf846b52bfeac09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 410",
+      "firstSix": "TABLE 30-2 CLASSES OF MEDICATIONS THAT",
+      "sha256": "5d56897b290fe5927e4320c4f3a5cc4726919fff8e54b184abe1bdf9654ca48a"
+    },
+    "study/30s/sentence/ae386a382a7d8281a3b8@ae386a382a7d8281a3b82316da9af7a576073152eef4c0918a0b4a4e832faba5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "Drugs Pharmacologic approaches to stimulate appetite",
+      "sha256": "afc0c34c8bd58c4fb1ebc0704316a2b94ef4d628f0185d69b44372e520657953"
+    },
+    "study/30s/row/470399837bc20b9330a0@0239cb4d4563d81aeef4ed138624b1dfa8afc7cccd7d46d381c6322657158f16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/row/3aaee064260dc3ac0f9a@c13cd159d5ed924d23c86e86c71bc1a91cdca26be7cc59a68775187e2850e3a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Any drug that is being taken",
+      "sha256": "8b59cc0b2e454e8704b4040b48680ec271defd69b6ce1ddad0c7e36616803045"
+    },
+    "study/30s/sentence/6f7492253105bc6dded2@6f7492253105bc6dded218c95d4fac69de4f0714282b6737c167f9cf0789912c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "The loss of urinary glucose may",
+      "sha256": "b57230bedf9a637bef0b735f88e21bb852ac75c91917f1c1193219804d4242d3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3213",
+          "firstSix": "This inhibits glucose reabsorption lowers the",
+          "sha256": "d5b5dbd30040ab9b94fc57d01d17474fabe21f19c0c34bc18d8aa4a083f3d79a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3213",
+          "firstSix": "SGLT-2 inhibitors may reduce hospitalization for",
+          "sha256": "53f23259c209000a51e1d4e7a6628757c9c41c96e67766fc08a59917110df662"
+        }
+      ]
+    },
+    "study/30s/sentence/d2687ee804d8b681658c@d2687ee804d8b681658c059abf5009df9b270c66b1840c454caa372b1008f3c3": {
+      "source": "hams/Hams8e-ch31-Malnutrition-and-Feeding-Problems.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "skeletal muscle and proposed etiology-based diagnosis",
+      "sha256": "ceb52779a30af4d3c2efa3f93b7b6935f0689ca3e5b4de4a3ce58bdab09903c8"
+    },
+    "study/30s/sentence/873aacc5c2a5eb3b305a@873aacc5c2a5eb3b305a23da6b4cc0569df375a6423599d879f851837e3e2848": {
+      "source": "Hazzard 8e",
+      "locator": "p. 407",
+      "firstSix": "However even a week or two",
+      "sha256": "5293d28e7e01d82f1d65ca386975224e5f5d653c4c247e9fa1e5b3844888f911"
+    },
+    "study/30s/sentence/0c0095500768bc54891f@0c0095500768bc54891f65bf743dbe4c9ff028aabb42b1570e88723445c4cd9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
+      "sha256": "814bdc2e7322640891ac58db8ebb9269807202302e20e2c94813ffb04828b73c"
+    },
+    "study/30s/sentence/36590018a262d7ecc668@36590018a262d7ecc668e283d6f12e49f6b5376dd1491506c6e0b864db2fc846": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
+      "sha256": "814bdc2e7322640891ac58db8ebb9269807202302e20e2c94813ffb04828b73c"
+    },
+    "study/30s/sentence/aa01bba34198c384eca3@aa01bba34198c384eca387ac7f2e6ed73766678ee01714fa3524c77e9130004c": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "בן74 סובל מעודף משקל עםBMI 30",
+      "sha256": "c7513515e58e0f71ac9c040ed55b8fb9ecddc95ecbcd62eb66906124adbac082",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סיכון מוגבר לאי שליטה על שתן",
+          "sha256": "685c7a5c8be0b2bdaf110612b82054d2f03a02ab8d06374707dbebdc33cf24ad"
+        }
+      ]
+    },
+    "study/30s/sentence/80b3584d531f22e83220@80b3584d531f22e8322007edd319d1124e8ffc4ebc3da81bbe9c7a396175807b": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "בת94 פנתה למרפאה ע קב חוסר",
+      "sha256": "3d9b3f69443d9df32563e8e1c62169a531a1b063f6ba3168835511dc22b839c7",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "הפסקת תרופות שפוגעות בתיאבון ב",
+          "sha256": "c0007a8e982d2b0e7fc55ac61685589db3274c05f6d188fdbc1d6160afcab7a7"
+        },
+        {
+          "source": "subspecialty/2020_key.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "92א",
+          "sha256": "462b1d97e973d95b0d3e125564e966cb83465bd84812a5cbba62d0b9a4f3c4b4"
+        }
+      ]
+    },
+    "study/30s/sentence/e3b4f39c5876467ae678@e3b4f39c5876467ae678a0e2d24018ab7fb75c84df14d89deefd1c0570bc9330": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "משקל54 ק גBMI 19.2 ק ג/מ2",
+      "sha256": "9431537fa169212c1f84e875b75165063371007af48e313e24b9dbac6fb1b083",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "לברר לגבי ירידה במשקל לאחרונה 92",
+          "sha256": "eda37a1f0ae2820527ce4df846738ef234cf05f1aef7b9c1f7973e3dd8d4132d"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "91א ד",
+          "sha256": "de51c5365d1e2578750b4257936575fd6a485d458adaab3c68c44aa6df55fe1b"
+        }
+      ]
+    },
+    "study/30s/sentence/0157f93b41252d242029@0157f93b41252d2420297041f1316379a745f6e9c865b81028fce1113d6f6b31": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "איזו מהתרופות הבאות יכולה לגרום לירידה",
+      "sha256": "fb51a16e2588b4a80ee283c9e6b918c8ef02b7c24054e8e3205ab6153dd2daea",
+      "also": [
+        {
+          "source": "subspecialty/2022_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "79א",
+          "sha256": "69dc396594bead15f4e2617b94642f8481e11cf473be87366c996f8f484b983f"
+        }
+      ]
+    },
+    "study/30s/row/6e15afdb684d37192382@55d44878dd499b38dc4dc95ec7d568a397eb1dd181d7cb69bfe2fc84dc6363b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "Hyponatremia Epidemiology Hyponatremia is the most",
+      "sha256": "6d5c99f27ede3524799055419772cf955c0d89f4bd28e6ef284eb3dbb44c1843"
+    },
+    "study/30s/row/1f7a9b9297d996e781ce@389f884ba4e2e1d1aa53235aa658b3f4e936423202fc60691eb7aecf6fb69776": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "סיכון מוגבר לאי שליטה על שתן",
+      "sha256": "685c7a5c8be0b2bdaf110612b82054d2f03a02ab8d06374707dbebdc33cf24ad"
+    },
+    "study/30s/row/63c71e9544cbd99d147f@63c71e9544cbd99d147fe893e4dea76cc1ef840df046d43cebfb2208b9502eed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 434",
+          "firstSix": "Liver abnormalities that can occur with",
+          "sha256": "5d33d1cd5fba40758d0b55adadf78101cfea824b80df7de3c24f0dfc18c0c3d2"
+        }
+      ]
+    },
+    "study/30s/sentence/e53cae911ba23674c2d4@e53cae911ba23674c2d4c4fdd68f8cd04db5fb64fbad9d1fc48830520f6f4b53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Dementia Use of TFs in patients",
+      "sha256": "1b5b26523f353effe00ffa56edadcb72d42941b1c125d0d9fdbc47a673cdcc01"
+    },
+    "study/30s/sentence/aa6ecefa249b4de23428@aa6ecefa249b4de2342813dabb61f2106a3f01923cdad5b1449382d9c6d82923": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "For patients with fever an additional",
+      "sha256": "32ae462be4cdd04ed2cb4ba50e001239dd7f5d6cd29931d011594685eb464e2a"
+    },
+    "study/30s/sentence/eeaec8a225d2a25df0c8@eeaec8a225d2a25df0c8b2e668fa33c5505882d740a9984e9125b2e6fe4f3629": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Care must be taken to prevent",
+      "sha256": "ff9bce2f06dd54796ad48ef1951b29954e06c7c3e456529ce2d0fad5a890c833"
+    },
+    "study/30s/sentence/71258c2df6c2f55e0096@71258c2df6c2f55e00962b96aa2f92933ec55010c3c2bbd67087b3514af5d609": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "However specific indications regarding if and",
+      "sha256": "337efa0c5471466a801c0f435a845cb8edea13217c5ed5e7163b593bbc6d82a5"
+    },
+    "study/30s/row/0bbd7ef81519be96f545@3d80dd0b38a3864b89af56ae4df2a1a6673be0e74c5b0ee41d742fccb92a95fd": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "42 During the first three days",
+      "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
+    },
+    "study/30s/sentence/3451a6cfe7e791916f21@3451a6cfe7e791916f21faa2312a486e74b236ff3dbe9654dd1e36ce51f58eb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/row/550dcadac445b71a93be@550dcadac445b71a93bee89d2d506a332e3185c619227eaad1a86e585ed734c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Fluid overload can be managed by",
+      "sha256": "02e23ce9ca4e016e2d843701936dffc5f412a43bfd9c1c0eaac1eb10c27cba53"
+    },
+    "study/30s/sentence/469f7141f1c7704f5064@469f7141f1c7704f5064822c1bd495e07f665187099f1717f22f4a68fb103305": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Folate Folic Acid Folate deficiency is",
+      "sha256": "10408642bc43a6d8aaa2ac108bf2a15ece2425b6655b53d0daf6d6d358adfdcf"
+    },
+    "study/30s/sentence/8cd3830ec2e8ae2d37f2@8cd3830ec2e8ae2d37f251982d6ceb20cac3340eed9c54d6ab376fb533663351": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "Until this issue is clarified emphasis",
+      "sha256": "bab5416e738c7e34e143c8719a6b058ff94a209d5a1d452f9114ec5700b72ccc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "The combination of dairy intake and",
+          "sha256": "1c5ef83375f83b900598daf548e69096ab76b09e2952788b7bfd73c1295069b6"
+        }
+      ]
+    },
+    "study/30s/sentence/ed48863f72f94bd2ad87@ed48863f72f94bd2ad879b55685f79fa066521ff9dccfe8b5d17c4351815962d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "The minimum daily intake for inactive",
+      "sha256": "9ccd131da32fe89230ecbb907c0eb2dc5fbf7e0b14fa63451f9c644eca36b812",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 417",
+          "firstSix": "moderate climates is estimated to be",
+          "sha256": "c6e43bb0f4f8029fc49d8ba8b2b4768459b8ca6e3c615168fb1fea701b1721f2"
+        }
+      ]
+    },
+    "study/30s/sentence/81a196b1088c1c897874@81a196b1088c1c8978749bf19e50514f06a18dbdffd1582ea872580c10521807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "However some contend that the recommended",
+      "sha256": "85f739dc44f1321d45324c0b074c856b910d4e90b5fff826f6cf99acb746c38d"
+    },
+    "study/30s/sentence/93d1068818ab69259446@93d1068818ab692594465ccf235a808027d7c5226be6ffe318e6da1a0e208959": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+    },
+    "study/30s/sentence/1fab1344a0922f2cd081@1fab1344a0922f2cd081846938728960bbc4bd31168a695096fd8ad66efa6aa2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "In general older hospitalized patients who",
+      "sha256": "5ddf7945e684da442f3be1d1fa2190d8a2ef6451b0f6a3cb81710be79ed748a2"
+    },
+    "study/30s/sentence/a7b24b7c7ddc20a8febd@a7b24b7c7ddc20a8febd519bb166e31cdc4b276e503b3b851f2883648e5f8c9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "As the greatest mortality impact was",
+      "sha256": "8a9a8f0c00aa3259d6e401fa6e4b9742a0df0afcd583097899473d470a663618"
+    },
+    "study/30s/row/1f7a9b9297d996e781ce@11f8424b83e3077416dc2f908a2f6132ea1f545fe01a9d06c5b8d0f189cef970": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/sentence/b31f5dcec69de7927d36@b31f5dcec69de7927d366ac7bff11c7bf07e40f0a3c8f459ba358140514beadd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2616",
+      "firstSix": "To diagnose malnutrition and its severity",
+      "sha256": "30ffde37fc7b2fc7f747f35d1fba6a3935195cebe276fe8f8b932b882d6b7da2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2616",
+          "firstSix": "In 2019 four international nutrition societies",
+          "sha256": "b99c8e5ee076671b1ac7351d48c3b706408516deb69dad6885877aa943beadea"
+        }
+      ]
+    },
+    "study/30s/row/ae9f5ac1ac8c1d91280e@fad65dc7c096829fe2f87e10cea664e4038f4fb76207b0f3b0619582a38c278e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Routine checking of gastric residual volume",
+      "sha256": "3f68ea5bdafe0888130ad1b81dba32d253e8c9f9b4c0744be2a1f4ae7c75e458",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "An evaluation for remediable factors eg",
+          "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
+        }
+      ]
+    },
+    "study/30s/row/5efe56151b6606faf285@45362e1ecf5227dc8f0b5a5972b3e61958cbbe9ee5664fb49c09e992f52ffce0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Tubes that come out early in",
+      "sha256": "30a8d0687229b798076bf90be45281ffcd6fbd349e8029865c54353c66e6b6dc"
+    },
+    "study/30s/sentence/8238469ea710121f77b4@8238469ea710121f77b4f97f3b89c783a8a096a529c21de4f52bb1fc777a1cc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Fiber supplements should always be taken",
+      "sha256": "65b7ebf55dd8d73441bcd44221852979b74d0322423f751c036d0236cdf0e4ea"
+    },
+    "study/30s/sentence/f6d3d361f22908ab2fa1@f6d3d361f22908ab2fa175aeaff5c5ba2ba02b9b54d02773e80ee8ffe6cccf55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Strategies to help overcome anorexia and",
+      "sha256": "860dbdb5d76f94365b8910bc69bf0c96cc9c74af245fa21235ac60b29060a0cf",
+      "also": [
+        {
+          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Avoid using prescription appetite stimulants or",
+          "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+        }
+      ]
+    },
+    "study/30s/row/7b3610d62ad026de271f@fd5ac27ef2e9ba2cdab1c7394ea695cd107ccbd8c5e76e6585411dc21d387ed8": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/row/e105cdf54c5b64631bf3@72528651149db8c074e85236da26afb25019c1e95d4a18c19e0a2a74fdf44e8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "GH has generally failed to demonstrate",
+      "sha256": "8ffa6979ea2d5fb1b3478f6af0d459459524c2229463fc1c4665ecd6cc0a1ba3"
+    },
+    "study/30s/row/ba2941a31ee321a9e7c9@ddc24661be04189d48500bf9a17d7edcf15569eea52f2dcdbaca105952643e48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Parenteral Nutrition PN the delivery of",
+      "sha256": "0785b4804a31f82b5fb6d3f494aead7189f27b7b8dac95ab3ab7f43cea3009a4"
+    },
+    "study/30s/sentence/ec50e6ca68c09294e271@ec50e6ca68c09294e2710e2d3bc51d238a66c7968925a678b324ff4f63a85512": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "75 For older adults with measured",
+      "sha256": "de5d17e8258edc86f5465eb2d7853bf6f4caa2ba6d7412d252938fb68c255ed7"
+    },
+    "study/30s/sentence/ec488e26085fc767ff7e@ec488e26085fc767ff7e503977822f57f4e534eeff3f42f5cbae80596b6f5294": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "74 For older adults with measured",
+      "sha256": "396d7d0422d289d881fa19121af819b4825ecc9ffc1925d4340426930a2c39ea"
+    },
+    "study/30s/sentence/d5199df98692ea3eda3d@d5199df98692ea3eda3decdfdaca27ee95227fcc9a2121b3788ce7d323315116": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Treatment of low-intake dehydration Fig 10",
+      "sha256": "815c72d41d787ef8583d1335cc622dba95ecd47b1218d71f1f697a8ca889a283"
+    },
+    "study/30s/sentence/c5f60a5f5e9794ec576f@c5f60a5f5e9794ec576ff846d8f50ff582a4ef7f1a53fead8676c1ae6646f164": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "They are only indicated when despite",
+      "sha256": "0269f92e74d5d6182112cab2c94754d9b4c9128ddc692d4e6b885073730e7556"
+    },
+    "study/30s/row/100889308420cb851383@100889308420cb851383ac6ea9dfeba8b9743870a2c322b387dab74b3f79d94a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/row/584a35a943d9b5286230@6aaa10edbe479b23e8f11d9ab2195c1e012fc2eefaf46c51781fa9451a6317f9": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "In individuals receiving nocturnal tube feeding",
+      "sha256": "9ae9b52f375e40d9b7e0d05f5a2ce9e511b593d09fea99f5a0a1bc8c4606d523"
+    },
+    "study/30s/row/46b0c3c67a4260375f23@d02980bdec9e747315ad142cf2f9de8d59724eaca67c5d850334bcae2cf76f36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 434",
+          "firstSix": "Infection and volume depletion need to",
+          "sha256": "7fa1b98768231aa870cf9954bc55c49a6540bf8d7ce152625594e0023de24b84"
+        }
+      ]
+    },
+    "study/30s/row/427ba0e30eb62b4793a0@427ba0e30eb62b4793a07678bf030ba9ec17a1b2c0cbeb542577d8cdb04c89c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/sentence/f6397f1c4c0389ebbc37@f6397f1c4c0389ebbc37c3ebe8f717f6aca05adc04c41cdd34e9d366a0d1a300": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "מתן תוספי תזונה עתירי קלוריות בין",
+      "sha256": "a3abdc130bf90f6809592a562adf7532aa1688746bcf6702e8caae6fb36a64ae",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "מתןMEGESTEROL ACETATE MEGACE ד",
+          "sha256": "d6e6e0f3e06909f201302dc64f8a721d24458558d3514fc5dbd6b0adc08c5537"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 38",
+          "firstSix": "מתןMIRTAZAPINE MIRO כמעודד תיאבון 93 בן",
+          "sha256": "46314ecd9cb5c0eb3c835d99572b7a1e47785dcbce4468186e82541e13a907de"
+        }
+      ]
+    },
+    "study/30s/sentence/a3c0bb0bbdc27f5f941a@a3c0bb0bbdc27f5f941a4bd331bd77a364add96db844a7aa2910f84c281bddb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "High doses of corticosteroids can have",
+      "sha256": "d796a5b820542427aff9ac52540e78b08735ae8b1190e6ec3bc94607785af4d4"
+    },
+    "study/30s/sentence/7d8641f4b6e7e6b530d8@7d8641f4b6e7e6b530d8916358a277261231fe5d66ef2fdfe5771999dc014d8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "However when weight loss exceeds 20",
+      "sha256": "8136e4da671f102d93d3909d053377cce8a5dc4ca4c9d6670b76d3db8f3230f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 427",
+          "firstSix": "Enhancing oral intake Nonpharmacologic approaches Although",
+          "sha256": "a1a419d708c7e962f5af4e5cb2d8d838d22019b9e5a13552262f05b27d8dbeab"
+        }
+      ]
+    },
+    "study/30s/sentence/651e72be2820a1d61c01@651e72be2820a1d61c01bd8aee0887017d1dce9d07464fda296a42d65d8284c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+    },
+    "study/30s/row/46b0c3c67a4260375f23@5d74d25d2fb27a8bb6f3ea4485160995e730d534776a1ac9ae86b0b292d27197": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "Infection and volume depletion need to",
+      "sha256": "7fa1b98768231aa870cf9954bc55c49a6540bf8d7ce152625594e0023de24b84"
+    },
+    "study/30s/sentence/edbe404d19b8097651f9@edbe404d19b8097651f96ceab4cd53c80527a9aaa7ba353d46f94deab438944a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "A diagnostic algorithm Figure 30-8 focusing",
+      "sha256": "1097021731ee30e072dc7399424981a507f62052867ad3319033753da8dba2e7"
+    },
+    "study/30s/sentence/80529ac7317f87bc4dc7@80529ac7317f87bc4dc780ae415b48d4a4ff9e222a08e36aae4097196d61cb20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Malabsorption Yes Treat specific cause No",
+      "sha256": "8bc11e8ef7129d2371e622479fa7c30350187f50e75515307ba910c0cb8208fe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 427",
+          "firstSix": "Altered metabolism/catabolism No Yes Endocrinopathy",
+          "sha256": "73f8b69d6546896eb9b268a1231c36285ecc8f21f0400503ee37df8e98f277a8"
+        }
+      ]
+    },
+    "study/30s/sentence/50e0403a8172056bb67a@50e0403a8172056bb67ae57441409e61b6801c08173b01a397bb24d71e711031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Poor oral health drugs",
+      "sha256": "5f2100c535adcc10030d0428c6d267fc417d9aa957df949dce46e237ed15fdf3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 427",
+          "firstSix": "Zinc deficiency",
+          "sha256": "b3dff95e6ffd6e6a381436dcb1646bee3dafd391de8fcca0de7024099e37b971"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 427",
+          "firstSix": "Dysgeusia",
+          "sha256": "665f668dddacb8dcddc1b82121e8ac3d6dd3bb085d7574285379cc3e5512a571"
+        }
+      ]
+    },
+    "study/30s/sentence/c49a557830b716957941@c49a557830b7169579417d976a3e338fe78a0308f8e07a918c92bd7deffbeec3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Folate supplementation alone may improve the",
+      "sha256": "ee6245933577c9c2a96dfe822499ced38561234bebe8a1fb89e505ced604f251"
+    },
+    "study/30s/sentence/3945c034c7d5555f2282@3945c034c7d5555f2282c9db47c33e101208f460a1cd55b3804ec27636a46502": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Although adequate nutrition is essential for",
+      "sha256": "01a6dd1a6f968c8f00a080d37f1f3ef1edf677ad426e2303a342036f435b9265"
+    },
+    "study/30s/sentence/dd7d961acc2e401618f5@dd7d961acc2e401618f585bf0683396eb94afb2789a555c62181a316da02a4ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Voluntary weight loss in frail older",
+      "sha256": "5d8ce670c2f9e9fb00ca038bd96ab16779aef801ad20111ddb8cbda2d9471812",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 422",
+          "firstSix": "Thus voluntary weight loss is the",
+          "sha256": "2d0b76e5eb808760d363c1d7c4282f0cd92b829ec4fc9c77f4b32e6c8426f650"
+        }
+      ]
+    },
+    "study/30s/sentence/6f454d43246ab3823d2f@6f454d43246ab3823d2faaa24d047ec9932382bc6db51b1665c74518f074931c": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "41 In older patients with malnutrition",
+      "sha256": "fefbc90ff7da14a39911fd6649a2359d72723d4eea659193e9c8c95a9e5e4120",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "42 During the first three days",
+          "sha256": "44148395e44901fe3212b3bfdd136345b9380a6cc0c7960cb0ceba891c640870"
+        }
+      ]
+    },
+    "study/30s/sentence/34b26dbb470fa875972b@34b26dbb470fa875972b8b5c9adb0cdceab7591613d9c76c7922bd27ab7e6224": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "Failure of the serum concentration to",
+      "sha256": "6cfabe10436fafbb02db7cc503319d087f45f2aa0671d4a47f9bada5393f3b9f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "This fact may be used to",
+          "sha256": "fef153e550439f03e334adab3fa507efcb4d8b1deb301425af1bbd370e7cbb35"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "20 mg/L",
+          "to": "2 mg/dL"
+        }
+      ]
+    },
+    "study/30s/sentence/ec36d4723a8087995a38@ec36d4723a8087995a385901f5c453fe8303d889b3cba0b70b74e816825be3cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "Dementia Use of TFs in patients",
+      "sha256": "1b5b26523f353effe00ffa56edadcb72d42941b1c125d0d9fdbc47a673cdcc01",
+      "also": [
+        {
+          "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "Don't recommend percutaneous feeding tubes in",
+          "sha256": "ba490f939e75ddf3423c1418f8f047141004a3906e105ef6cdd8fb525da8d00d"
+        }
+      ]
+    },
+    "study/30s/sentence/c4d34fbe0ee437010de3@c4d34fbe0ee437010de3a5b0d140a659ee1a2041c035a6a3fad41ba8c2fecefa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Supplemental B12 in crystalline form is",
+      "sha256": "cfe7b9ed8350d528c84df00463b779cffcf5a02060a35425d48fc97441fb2f31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "Cobalamin deficiency in older adults is",
+          "sha256": "d4944d329e8f898bc43bc6d1b01475953f3b731ae533e9a560d4e80063b87c10"
+        }
+      ]
+    },
+    "study/30s/sentence/628d0380b8b3f444c510@628d0380b8b3f444c5106ac393e3765b8d9849782abf524feb13a0f1a4d530a7": {
+      "source": "guidelines/ESPEN-2024-clinical-nutrition-and-hydration-in-dementia.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Two small non-randomized studies suggest that",
+      "sha256": "c07ae7dd22d401432b0aaefe793c3584571ba5c65b6c6e3a26a795a77863124d",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2024-clinical-nutrition-and-hydration-in-dementia.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "123 Dunne TE Neargarder SA Cipolloni",
+          "sha256": "cf99d788d17133771f43e70e193b7d5182ec6e1236ab38023fed47e60c610ae0"
+        }
+      ]
+    },
+    "study/30s/sentence/8ddf1d5af105354f1c63@8ddf1d5af105354f1c630107a9e6035be33574bb3e289ac2c98edbb970269566": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "Within the hospital setting older patients",
+      "sha256": "ca8a770ad08ea4ca1d67b2e7ede3c22019ba0ca4f22e31042208701a8ac10156"
+    },
+    "study/30s/sentence/04511dcd4f0c1ad0009a@04511dcd4f0c1ad0009ae5a2d499f0e5c67ec4c64e4f2206e46b77f8944f40e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In response to systemic inflammation liver",
+      "sha256": "273cbaec816ed8c017c34ddf21f502cb96d1bbfdda186c05e059daaae562dfb7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "The serum concentration begins to drop",
+          "sha256": "d1fe9aeeeb244aead56b937d822cb6183604ee47aca2a15173e42fe071167c98"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "In the latter case the nadir",
+          "sha256": "5e5ac74c051c2ba9f7c728c427d40270a0cda1445dd041711ac0ba5aa956055e"
+        }
+      ]
+    },
+    "study/30s/row/ba2941a31ee321a9e7c9@8f770ee29fe0fba969f9c1f3fd9adbcda5bc5e24595c1ed595684b7131abb037": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "For critically ill patients who are",
+      "sha256": "87215838a221ae850c9666caa1d5426130734235c9154f14731f8e6b1f67f1b2"
+    },
+    "study/30s/sentence/0a48cdc07916a19bd265@0a48cdc07916a19bd265fdbe6788150e596dce19f13d13716784f3243d368cb0": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 96",
+      "firstSix": "Practice Point 3.3.1.5 In older adults",
+      "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95"
+    },
+    "study/30s/sentence/676737b7e90b4d8bb102@676737b7e90b4d8bb102428ca756267292162c2984a4adf4294e9da5eb37bcdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "Efforts to increase physical activity and",
+      "sha256": "128708a6f4df693499ff7b0d3e0cedcd0b7bf78b8cc033660601e061fdeddd97"
+    },
+    "study/30s/sentence/86287d587d5a2c369868@86287d587d5a2c3698680a87ce75f604e46482abe75303cb5f4f25472994347b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In one study over 20 of",
+      "sha256": "90f116716b9f08c3b2eefb620c312bbb1f0778afe018d16b374b2c82c11b86b8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "This lack of adequate nutrient intake",
+          "sha256": "020b4f77401c54d371f6d8eb432aba2de6de5f851d8d7bd1ec42fbf3f1658d38"
+        }
+      ]
+    },
+    "study/30s/sentence/9bbccc6a1b5c91848f1e@9bbccc6a1b5c91848f1e06deff7f8ad08e539c3a883b2f104c8a32100d57d3cc": {
+      "source": "guidelines/PubMed-37952131-Lincoff-2023-SELECT-semaglutide-CV-outcomes-obesity-NEJM-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "In patients with preexisting cardiovascular disease",
+      "sha256": "679b533bad1de30e1e7ad1b25dab08d958868011f1ee4513623ad504522e1b07"
+    },
+    "study/30s/row/72f0bbca6240791c8eb2@08610ae15b8a5854a46a1af5ba2bbbff205c902c26bb065e7864246c67243ee7": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: Low BMI",
+      "firstSix": "For people of Asian origin the",
+      "sha256": "efa4a86e19800c63006882d3e66e7a6e959c4110587db43c22f8efb3f3a3987a"
+    },
+    "study/30s/sentence/2bbcbc268b587f611341@2bbcbc268b587f6113416d43fe39560f13601fe27608fe08531eb3077d5c1fc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "There is a consistent higher mortality",
+      "sha256": "5a2fc97f0db478f83da61631328ab9809382199f97cc191bf8f43b735012d29f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 411",
+          "firstSix": "The impact of obesity on survival",
+          "sha256": "1aa6ff75fd015aa7bc91cf931647a6953af30e3edc4d4bcfe21f3f9ccab9c64d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 412",
+          "firstSix": "Rather the higher mortality probably reflects",
+          "sha256": "c774847bc138c47788773f4108640cec590b2f11fd495dbe9f44b397e77cfca7"
+        }
+      ]
+    },
+    "study/30s/sentence/77bc0657e71bfeed2acb@77bc0657e71bfeed2acb4f1cfef97663b276554c7bfdc507120f6debc0a1bec9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "A Cochrane Library review concluded that",
+      "sha256": "b28b83cc6e732053bd0ed77685a9d7d5bbe74e36319c67543a8d9d641dfac393",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "As the greatest mortality impact was",
+          "sha256": "8a9a8f0c00aa3259d6e401fa6e4b9742a0df0afcd583097899473d470a663618"
+        }
+      ]
+    },
+    "study/30s/row/c8e812089c9b5d3dd1fe@3eb30a8e99e4b1dbf1adcc5cd7d7979ed3235d10e41d6d95f7a57005f1e7b263": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "Water-insoluble fiber has the further effect",
+      "sha256": "b0af70ed7e72e01b75d58af9d3d7066cffdc51d4e4c40468b0a4e324f7019067"
+    },
+    "study/30s/sentence/4e32a06293aecbd12d6e@4e32a06293aecbd12d6e82946e771a86b2b195ec8671b7db693b48caf54826f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/row/7d4c7f0a02b6c1011924@98937068e8ac739ce8ac5b99d37ed9294f827cfc6cee79087c32f25cddceac9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "MA increases risks of thrombotic events",
+      "sha256": "b6d9df84d2626923131dd8e027891faae40dd99f72e59b5e9c1b942ab1746600"
+    },
+    "study/30s/sentence/a697b9f53a1ee6c170a1@a697b9f53a1ee6c170a17e80a7ecd53f07fa726eefc52200e1ced32ba0dd5c54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Higher caloric density formulas 1.5 2.0",
+      "sha256": "5ad5b85b1b499c1c46c83ed216703386c9502ea941d84a76d64e9d36a3d8247b"
+    },
+    "study/30s/row/e6e5dedc32b7e99169d0@58a31a73d642e99a15f1b9282c2aba45aaa81dbdc074b1366bd9b088759bb08b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "This agent can cause hepatitis hirsutism",
+      "sha256": "1319d2737eada487ceed943127cebaa1a6c2a0c950aba9c5175ed999731c5b30"
+    },
+    "study/30s/sentence/fe49763ec1daa0e56186@fe49763ec1daa0e56186c22a932a81330695b0889bcff8774444fe2f81c1bb06": {
+      "source": "Harrison 22e",
+      "locator": "p. 3262",
+      "firstSix": "Use of calcium citrate may be",
+      "sha256": "9ccd090dda210c59636eea7186cf7974037ae64725b8794d8e49ba92fec5ab9c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3262",
+          "firstSix": "In achlorhydric subjects and for those",
+          "sha256": "eb0a044a024462231e3af8a28d5af340cd056a2c3f4a0bb95ba08928ff2ea4ed"
+        }
+      ]
+    },
+    "study/30s/sentence/ae091944fb5fef0bf1d8@ae091944fb5fef0bf1d8ad08a04146f4a56447cf10bf854551c200c66a41f162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "However this approach may not be",
+      "sha256": "cd15b8139ef75cb053af3d3c5b8e1eb859b9599d7dfc56442df4cb30bdd8e98d"
+    },
+    "study/30s/sentence/e070b366478797a4c086@e070b366478797a4c086a7805a9e0c380ad45b9ebb54f90e22a1057cae24d308": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "Since it is not currently possible",
+      "sha256": "f7ad0be70bf58a77fb0b1df9437cae8fe73ef5d56eccf50bacf5fa8312a33848"
+    },
+    "study/30s/row/99982a6176bb370eeb36@013176dd608056683c502db196bcfb56b6b99420ebb3c1f03a9ca5f8e4a52359": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/fca8b552740a95a83403@fca8b552740a95a83403375b5871daf01d75cd9a1c4f63c808a4c87e6916fcf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "In order to have any lasting",
+      "sha256": "09bbdb260e9bdaf972b438165767b864f5750cd15007f53233e03a91753e3b38"
+    },
+    "study/30s/row/3aaee064260dc3ac0f9a@a2db8d1922abcf3b6b6c498356d318adebded18071fe6ab671eb61d90af2d5f3": {
+      "firstSix": "6 ADVERSE REACTIONS The following adverse",
+      "locator": "section: adverse_reactions",
+      "sha256": "c56e350b393575a33f86098a0daf3b4feb03a5846313b728e2671ee047125cad",
+      "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json"
+    },
+    "study/30s/sentence/4bbb6b4c96e1cd81b600~2@4bbb6b4c96e1cd81b600bea0cbeb1a6c1f132bca61b5ebf3a82a02ad9f772f15": {
+      "source": "guidelines/FDA-label-Keppra-levetiracetam-UCB-2026-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Table 3 Adverse Reactions in Pooled",
+      "sha256": "e35aa0a0a41032036f2ddeb92a9f09e494e36be19ff735634db14f9b70605439"
+    },
+    "study/30s/sentence/5fb8c443a5b5d68b4143@5fb8c443a5b5d68b41432451ebad612e215fa726c30708b6af2f0f0810956b9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Glucose infusion rates should not exceed",
+      "sha256": "a0b49a02cbaee5ef5961d27e436e01c6c0e74a61b1a77d28251e4203b1613d06",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 433",
+          "firstSix": "Increasing the proportion of energy supplied",
+          "sha256": "16bf6353b673ddaefd077516e4f22a37735b9f0429a8a40f4c3f13a9ed620997"
+        }
+      ]
+    },
+    "study/30s/row/83e6d6dd8392be789295@83e6d6dd8392be78929522fdfccdacce67510ddfcd2cd04d93f328237a1199df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/row/a905a79cc93b78e1576a@f38a0aefba512670a4c88e00943d632533677706d22c476019da06af7c79c429": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Increasing the proportion of energy supplied",
+      "sha256": "16bf6353b673ddaefd077516e4f22a37735b9f0429a8a40f4c3f13a9ed620997"
+    },
+    "study/30s/row/775c2f2652600519aa42@775c2f2652600519aa4225991e504262e801af4a0a10cc3bbd9df01f3417f9f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 433",
+      "firstSix": "Increasing the proportion of energy supplied",
+      "sha256": "16bf6353b673ddaefd077516e4f22a37735b9f0429a8a40f4c3f13a9ed620997",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 433",
+          "firstSix": "The fat overload syndrome is characterized",
+          "sha256": "e695133bef1a7595e99b3813097475683b0f208ba9a0ff6c35b4761dfe81502f"
+        }
+      ]
+    },
+    "study/30s/row/92f8142439ca785fbe83@d6a48ae959b36f15adc264610635683bd7366c1791235fe6ed273f126a15f200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "If longer-term support is likely early",
+      "sha256": "123a2e53c28dba0873fadd570700cff197a24bdcd9c7655671f0ed5d0349b35f"
+    },
+    "study/30s/sentence/b9a0aaffaf194c08b5f3@b9a0aaffaf194c08b5f31135699688763167da362fb3f8535801af1043325b9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A weight loss of 5 or",
+      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
+    },
+    "study/30s/row/683178c9b8152d3115f0@683178c9b8152d3115f0278e345dae984e7c9ea7169ded673b62fdce72719aea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/sentence/f4abec891f4865688a93@f4abec891f4865688a93ba14da5120533b31b0cdca09353861363003cf24064c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Secondary tests for low B12 status",
+      "sha256": "cdb916098f0d42306c9c7d469ce611d1e0fac48b52d32fba385c723d586dd9be"
+    },
+    "study/30s/row/d308ba9ea45ce6e81499@8975cbe6a31b7788d9e4ee74cf1a1054db1ebbf60e2a6c03c403a292fa95c5b5": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/sentence/3a0604b4e180c4a0e231@3a0604b4e180c4a0e231e2716f7edb89eed2775ece4eba629415fd1e8297bad8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
+    },
+    "study/30s/row/7d4c7f0a02b6c1011924@6105f86a9d785c18957ba29aaee54a500045670ffa3b5cca5ce4b33922b8e68a": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In patients who take megestrol acetate",
+      "sha256": "95e41ef3816685d7841c4e19024e3842b3791fcf85baef7f2e1a1fbd262b6a70",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "Further the weight gain that has",
+          "sha256": "034e4213f6e64f6cfc7e339841893f388f06b61fb0b6335423eec3561a8ffcd1"
+        }
+      ]
+    },
+    "study/30s/row/6e328ef9ac8055069123@0acac65d75d5ef9dc58216767c700372f791cf038916b98a65fdeca380da0c31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/row/7b5f522e43a28e7a3dd3@6958bc2ee39ddb548fdd2bfac61444b97eb212c99fb20cedc495cbd1c465c3e9": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Mirtazapine is likely to cause weight",
+      "sha256": "c49e406949f1b35ce253ef5859de2cbfd28448db55b408c878fdcd16e27ff686"
+    },
+    "study/30s/row/483a12c1815e12692e88@237bd7f8a6f0481f759bda4ee5ed22ba7b0f3a8d484808eb2b9faf551a6a7a08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
+      "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
+    },
+    "study/30s/sentence/be30f9f2dd46b88abf01@be30f9f2dd46b88abf019fa6570ca96709ef37aa253ef075b330935bd9f84621": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/sentence/7db4371fce681338dc1a@7db4371fce681338dc1ac8b72997dea69c1192ff4ac5e774517fe67d2ebc4542": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "In general obesity is associated with",
+      "sha256": "a46f78e4487a69aeffaa22f4a7cc897c4219f8f3f250c79708f08080f7d0e970"
+    },
+    "study/30s/row/b4049aa35c6b11dbfc22@b4049aa35c6b11dbfc22df4f339d3bce557f3728239c08b1f69bf3e2ef19d96f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "TABLE 30-4 DISORDERS DIRECTLY CAUSED OR",
+      "sha256": "730950f0c9a074cba763c85c58a03c2839ac7bbb7b5b7a5afefc20fa70ad367f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 413",
+          "firstSix": "For example a relative excess in",
+          "sha256": "f1c0b54eabdd5f8222abf91c97039701b836c7af8faf8c89621dd0187576dc59"
+        }
+      ]
+    },
+    "study/30s/row/6e328ef9ac8055069123@a04047d26879f85f2d07efe497ee5738d12de954c9cdcecb8cca4880b033f65b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Routine checking of gastric residual volume",
+      "sha256": "3f68ea5bdafe0888130ad1b81dba32d253e8c9f9b4c0744be2a1f4ae7c75e458",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "An evaluation for remediable factors eg",
+          "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
+        }
+      ]
+    },
+    "study/30s/sentence/28664fc41384b27fc766@28664fc41384b27fc766aa0f2e7cababa17afaac7ec739fd036bcd3e38a0c1cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Since patients with more severe hematologic",
+      "sha256": "b0ecc3e6fdfb91d5e27ef2ecb1bc31245ea2a801515db57c6aa5ac93a406503b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "And there is a neurologic disorder",
+          "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
+        }
+      ]
+    },
+    "study/30s/sentence/47e3efb842b294807559@47e3efb842b294807559d338f812a2b80f955a2b45991ad0e9ec5a2d3e20c00f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "As all feeding products consist of",
+      "sha256": "40de8d3dba6776cc98098e90f2e37283ac2061a1ad67eec40e79ca2a6a39013c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "Most patients require additional water beyond",
+          "sha256": "2d7a8b9db8487abf007df4887d4c06ecb9f919f04cd1339e21f53444e15299ac"
+        }
+      ]
+    },
+    "study/30s/sentence/afb4892010853e0abd14@afb4892010853e0abd1448c849fd4cbc72a945aa699b9c4243b9d1fe1762f0d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "There are no definitive criteria for",
+      "sha256": "170b507dda90b8c412e94bd9908c9e17a2899c2f865fe310b406b3b6a7fbd309",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "However when weight loss exceeds 20",
+          "sha256": "8136e4da671f102d93d3909d053377cce8a5dc4ca4c9d6670b76d3db8f3230f6"
+        }
+      ]
+    },
+    "study/30s/sentence/6ad8d7337c4f1bc4cfdc@6ad8d7337c4f1bc4cfdccb25901b5e83358b242711f8a806f8cfdad7c042d73a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "For an otherwise healthy patient whose",
+      "sha256": "174432f14d74c6c5524d1b2279cfc0ed754b67137a996aa1739af4d89d781979"
+    },
+    "study/30s/sentence/3dec3365e5194fda9355@3dec3365e5194fda9355118bc6c14881e63f3f1faba8ac1373bc1a1a612cc4cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "TABLE 414-2 Ethnic-Specific Cutpoint Values for",
+      "sha256": "7d6575700cf9bd6e02c3f183747bfe12a66f87099eb68919f858fec269d51bdd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3188",
+          "firstSix": "Eastern Mediterranean and Middle Eastern Arab",
+          "sha256": "6ce01aa9cf1b0e6c0b27b7c1d013b960e5151e74bbdfbfce33b719fb4fadb4ac"
+        }
+      ]
+    },
+    "study/30s/sentence/5cce2f79029a95df9c89@5cce2f79029a95df9c89e01b6a7d39c83f0f31f205bf962c1b1b0fe3d2e4360d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2616",
+      "firstSix": "To diagnose malnutrition and its severity",
+      "sha256": "30ffde37fc7b2fc7f747f35d1fba6a3935195cebe276fe8f8b932b882d6b7da2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2616",
+          "firstSix": "50 of energy requirement 1 week",
+          "sha256": "10516252c42fb0f3387618afbce906cf5144cd662772d1516925131216c546ba"
+        }
+      ]
+    },
+    "study/30s/sentence/b39686edc8854a9e0724@b39686edc8854a9e07247c64bdbf61f99204b1b24c59cbd069cc61b250beecdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 407",
+      "firstSix": "However nutrition alone has never been",
+      "sha256": "f081a151b8d8ddde11e17225d2d70c5c5515968926efd51ac07ab90bbfbaa09a"
+    },
+    "study/30s/row/1f7a9b9297d996e781ce@21b8086d37ad8ef8789f68adea466d9eee58e1925dc7790b73ac05d92e277e36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/sentence/7ac24f29b3bf057c9d5a@7ac24f29b3bf057c9d5ab70212d111dec207d7ee56fa116524d304f42b565209": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Strategies to help overcome anorexia and",
+      "sha256": "860dbdb5d76f94365b8910bc69bf0c96cc9c74af245fa21235ac60b29060a0cf"
+    },
+    "study/30s/sentence/e8981578fc107cdef6e9@e8981578fc107cdef6e925831c783883ac9708fbc2bccd5fe8d15283da9578e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        }
+      ]
+    },
+    "study/30s/sentence/f5f298b2e1f953025fcc@f5f298b2e1f953025fcc0297d0d43cffd37eab79a7f173ae5639f7a0c8e98f6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Once daily requirements are reached further",
+      "sha256": "b335e3bcdd2ed7d47729f74715c758b69c9b31c8baff7b06a6c6d09bcace3166"
+    },
+    "study/30s/sentence/a8d0c9b5d9217bbbcdeb@a8d0c9b5d9217bbbcdebb3fb81df74d007449388f71912212ee34a68d89759dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "A diagnostic algorithm Figure 30-8 focusing",
+      "sha256": "1097021731ee30e072dc7399424981a507f62052867ad3319033753da8dba2e7"
+    },
+    "study/30s/sentence/90cb8353107cb5869a86@90cb8353107cb5869a86615a227b1b7b375e4df9fae5a6fd0931ef1639a57c29": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Oral rehydration therapy which aims to",
+      "sha256": "21befb10202aa143d23247fe1e864865f516d0748026b58cf4593b15dda13872"
+    },
+    "study/30s/row/6b116f8f42cce1cba85c@ee5e65dd46d6af8227815c2eaf43f3e455135d3e62b6f70b711338399f7f18f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "study/30s/sentence/f0169c269a7320b33d29@f0169c269a7320b33d29d61bdc53651b098fccc31b07d7ac5d0e41387cea386c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "Overall adequate calcium and vitamin D",
+          "sha256": "b3c270db970aff39fe421801beeb54e34058e7458937ae0155aabc3cf7881c33"
+        }
+      ]
+    },
+    "study/30s/sentence/9e238c80c1803bef8526@9e238c80c1803bef852643854719847e52886a065109232db54c393c69836df0": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "הסיכון לתמותה שלו גבוה משמעותית מאדם",
+      "sha256": "73f4b1cf2211927f2cd38434314c5e640339ba8f734334cbc3cecdc5897218f8",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סיכון מוגבר לאוסטאופורוזיס ד",
+          "sha256": "7e99a6da8c91ab61030729fc6ea22494dc6eb7fb742daeaecd4bdf44ce13cf7d"
+        },
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סיכון מוגבר לסרקופניה",
+          "sha256": "e4a4973c24d50f14e57c03454f7fdf6ea924188a66c9e8213bd4555256a62bec"
+        }
+      ]
+    },
+    "study/30s/sentence/354b4a864e42445de799@354b4a864e42445de79959d24a2b81b7db5e61c5cc406065d458304c6ed468f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
+      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
+    },
+    "study/30s/row/bd5069cededce4065342@bd5069cededce4065342a5185c7aa4f959d203bb99d0b2e4953c73ebfa4cd1d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "TABLE 30-4 DISORDERS DIRECTLY CAUSED OR",
+      "sha256": "730950f0c9a074cba763c85c58a03c2839ac7bbb7b5b7a5afefc20fa70ad367f"
+    },
+    "study/30s/sentence/25ef4f557dfb5ccba8c6@25ef4f557dfb5ccba8c693e9a3464eb0ac02629a1b69c479f3ae90fe873a3065": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Potential benefits include protection against bone",
+      "sha256": "c5b676e8ff251671b5260a6a6796eb0cc6066318d9a6ef37dc909deb1fbb7787"
+    },
+    "study/30s/sentence/764b3bf89caf2ad79f39@764b3bf89caf2ad79f394f9472cf7c17784b434cd3e2176443f08ec0423132e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "In non-ICU settings feeding rates can",
+      "sha256": "508e33a074d4cd18a156f05c29032181faf2ecc54413683b1f3bb08e4b2d68b4"
+    },
+    "study/30s/sentence/6358450a4ca5e63c844d@6358450a4ca5e63c844d4ac58fd395e8d4794266a8303482598844f58cac0608": {
+      "source": "Hazzard 8e",
+      "locator": "p. 407",
+      "firstSix": "Overfeeding does not prevent muscle atrophy",
+      "sha256": "e1c03ea8a3c2b13d566e04a2279a28246182d554b497fa07848df73f1e5bf605"
+    },
+    "study/30s/row/e6e5dedc32b7e99169d0@bf51e9ab63df4d64da1e436383939685458f7a65d49745ea014c83cb8562659e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Oxandrolone a synthetic testosterone derivative with",
+      "sha256": "ca363db6623d53950637c2a9b114a229abe317455400494fac2196ad7199928e"
+    },
+    "study/30s/sentence/8f7a9626977c0c41536a@8f7a9626977c0c41536ae35ad18d929715d7ad1d54a0e581ec3e970dc27f8a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "However benzodiazepines must be prescribed with",
+      "sha256": "eaf951f647a6b950997a2604facc6698eee6bca0594a145689763fbf4f6c3fb7"
+    },
+    "study/30s/row/a905a79cc93b78e1576a@5f17c41c4aaabfc40d99e8a42afe4e9387844689fa7e0a3d9f4038686dde431a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Because peripheral veins are limited to",
+      "sha256": "883a8d2da51ca3bfc151384f432c2e5839100a58aca04def4761bbfff0232471"
+    },
+    "study/30s/sentence/291944db9029cb392d57@291944db9029cb392d5792529669cffe59dc9d2be418c38a825e99c9283df9a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Because peripheral veins are limited to",
+      "sha256": "883a8d2da51ca3bfc151384f432c2e5839100a58aca04def4761bbfff0232471"
+    },
+    "study/30s/sentence/15a90e8c7f93e6c800f4@15a90e8c7f93e6c800f445a70174462c969a9e5ea1eb58c95d6b0944c7a48c69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "Pernicious anemia an autoimmune disorder causing",
+      "sha256": "2c6a9ac414d26244ca3e1b0e6b4a7d791bb7898c1dfa56701a1d64e190c978fc"
+    },
+    "study/30s/row/3e890bfba10aaf433cf4@a7a4ee3a863cb99e5d35ae5bde49e3666a4f4ea8ece44694cca42dd1699204f9": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/row/0bbd7ef81519be96f545@3e8292d5329c861ab1c4a09377fd3c083051294ced864378a94c5393114b7c51": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 432",
+          "firstSix": "Metabolic abnormalities related to tube feedings",
+          "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Because phosphorus potassium and magnesium deficiencies",
+          "sha256": "b5119124ba7fb0e3837a6d5e20681c472a43ebf41bd82f54f1a0915a98e96ceb"
+        }
+      ]
+    },
+    "study/30s/sentence/67d7147b9ca6ccb16975@67d7147b9ca6ccb16975530a5e4035cd950eb5dd32305a72063e2022affebf4d": {
+      "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Consequences include volume overload redistribution of",
+      "sha256": "59595f2a87f746ba6148aba1e18f809657ff2fbefbf8447c00c58af2a803347c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 432",
+          "firstSix": "Metabolic abnormalities related to tube feedings",
+          "sha256": "56412b6beb0670a8ad8b68cc5816323fd31fef995d3b7df266648fc8cf40b220"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Left heart failure may occur in",
+          "sha256": "aa092b7ea0ad5e54d0e8f6fbb36810ef4d6a37910bb72300ee95cd1f42af4e70"
+        }
+      ]
+    },
+    "study/30s/sentence/a7b993a59adf86e2a73d@a7b993a59adf86e2a73de0c85430da567c7107d6d6fc86d58a4b472eb16f44d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Physical activity Efforts to increase physical",
+      "sha256": "445bb10a9bef74b4a4d3b92b584ef3b458dde5b6514a08cd362cd144e33d6f26"
+    },
+    "study/30s/sentence/69f032c1f9f69acb531f@8f514c33bae01a0da5d549f89a12ffc05ab9baeb1eb5274f671b8a2e203914e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "For patients with possible symptoms of",
+      "sha256": "dcd48f8e24d0086fd471bb8a9574bf0128f3fea288a31214103361fc785661ba",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "Since patients with more severe hematologic",
+          "sha256": "b0ecc3e6fdfb91d5e27ef2ecb1bc31245ea2a801515db57c6aa5ac93a406503b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "And there is a neurologic disorder",
+          "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
+        }
+      ]
+    },
+    "study/30s/row/cda4456a21b67ef697be@84fbe45735a64c75746db8465456c6023d3e33c04a99c3ce3e18896ef9deeac4": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/sentence/30d46aeebbf84a1aa271@30d46aeebbf84a1aa271b691647727dba858d6bc221cad2d2cdb9e5b3ed8ed71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 423",
+      "firstSix": "In health prealbumin has a half-life",
+      "sha256": "179fae4c8c04b59999ebb8f798a9c67dc29d85fe199b966709fbef8ee1bad8d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "The serum concentration begins to drop",
+          "sha256": "d1fe9aeeeb244aead56b937d822cb6183604ee47aca2a15173e42fe071167c98"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 423",
+          "firstSix": "Its more descriptive name is transthyretin",
+          "sha256": "3ebbf3c4a5f5a8c347d4e298458fe3949e5c1fd618265a4ac95c737bbfec11d2"
+        }
+      ]
+    },
+    "study/30s/sentence/f35e8b164c370bf90982@f35e8b164c370bf9098239cc94d59822c60a1efcfe87b01d5026c285f5e4e66f": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "בדיקת דם לרמת פר אלבומין ג",
+      "sha256": "3221f3e1870d8edf233c6cf6b5c90ae29ba9f34d3e6fef08208edce6fe56a4da",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 22",
+          "firstSix": "למדוד היקף שרירי ידיים ד",
+          "sha256": "d214264be92d340915d9252de82b51f600a33696d60faa04925c07c5fead8e1c"
+        },
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "91א ד",
+          "sha256": "de51c5365d1e2578750b4257936575fd6a485d458adaab3c68c44aa6df55fe1b"
+        }
+      ]
+    },
+    "study/30s/sentence/ace3ba61c60ec969ef48@ace3ba61c60ec969ef48489e52d116c9de41a1e8f66321fbc40451cc4b07c6ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Although they are promoted for patients",
+      "sha256": "58102deb8c741c9f71a85c4311700ff93beecfd5e18fe526ab1bce63febfbf39"
+    },
+    "study/30s/sentence/04719b4b01687f8c92b4@04719b4b01687f8c92b4e2bb2ccd0698b06e8fe143c988d0b88f3e42da667332": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/5bca71a95513bfd1440c@5bca71a95513bfd1440c05dc3f875ee4f464aa89742d58f7e265e63c78b6d0cb": {
+      "source": "guidelines/PMC10542656-AGA-ACG-2023-chronic-idiopathic-constipation-guideline-fulltext.xml",
+      "locator": "section: Fiber",
+      "firstSix": "Psyllium is also considered to be",
+      "sha256": "13bcd6af1bf30cbc2b3d0101823c401d6384652ac60d3823ca00d39880017617",
+      "also": [
+        {
+          "source": "guidelines/PMC10542656-AGA-ACG-2023-chronic-idiopathic-constipation-guideline-fulltext.xml",
+          "locator": "section: Fiber",
+          "firstSix": "Implementation considerations Dietary assessment is important",
+          "sha256": "b0bc1542c6f6938ecb2d7f796ee32dd33b3cf21aff118d6fe9b6d597ee0fe514"
+        }
+      ]
+    },
+    "study/30s/sentence/41fb92ccdf19105d4f1b@41fb92ccdf19105d4f1b7a03b4fb51e2cc70dda629fdc820a0c572fe89bcb7b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
+      "sha256": "814bdc2e7322640891ac58db8ebb9269807202302e20e2c94813ffb04828b73c"
+    },
+    "study/30s/sentence/ac3fe5e47687a009d9e7@ac3fe5e47687a009d9e712fe52a3e5800fe46c84a46590d6fa14992850354d3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "A large increase in fiber over",
+      "sha256": "664bceb58e0f8a93ca95df541f579058dcae4c7235a51b57977d74ce227ec737",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 418",
+          "firstSix": "It is important to add fiber",
+          "sha256": "5ee798fd983969538adf123808e18a1d4213e307c36706fe7eadbc2c562db578"
+        }
+      ]
+    },
+    "study/30s/sentence/e587968579f7c9552d5a@e587968579f7c9552d5af1cc326e1e34d80fa516be5745ce0a23ee51a2f6bff2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/row/0bbd7ef81519be96f545@aa0ac06078f1981de5b03f1ddcd38f1e37cf185079246bd992be67806cb94b34": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "היפרגל יקמיה היפוקלמיה והיפופוספטמיה ג",
+      "sha256": "baf89b93a91d87401b7bb5c8241111e89be11db81f79732c4ce4de7ce08d4b7a"
+    },
+    "study/30s/sentence/cb9d46b670e199df4578@cb9d46b670e199df45783390db8fc440f43ab8f38f86106619790a60d6295030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "As with EN potassium and phosphate",
+      "sha256": "8255e66a1942fc45c86b46fd8557642b79f5079a78a4c492ec43cc8aebf400f9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 434",
+          "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+          "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+        }
+      ]
+    },
+    "study/30s/sentence/ca25484975ffb6323702@ca25484975ffb6323702c3144c2727d936754d1c30048dddd05cca35d1889eca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Renal formulas which are low in",
+      "sha256": "3276431f0e6f037773951ee7adbe8dd6a6d619ad06d8fe7e028aa3b4046c8e98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "These formulas may be useful before",
+          "sha256": "f3c5ef35a2433474611cc7d1b73d0addb3bd285655dfb12c39b2cab581d5400b"
+        }
+      ]
+    },
+    "study/30s/sentence/30016b2957b1d7bf5433@30016b2957b1d7bf5433ff11051bccbd6fd700a4c4d79b2261a3eb95b5da45a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+      "sha256": "7a42a0e2b5729bf83ff5e79895570f20832106d8401cebc2715316060589570b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 422",
+          "firstSix": "Besides choking or coughing while eating",
+          "sha256": "e7e25359104c5ca34971b57ee64bb096f23711438dd0f75cd42ac504ea890ff3"
+        }
+      ]
+    },
+    "study/30s/row/92f8142439ca785fbe83@4583f5643e5a244451dd0a41de5407cbb3ad0ac3d5e2e5279df5e39f051768ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Self-extubation may lead to consideration of",
+      "sha256": "2bbd7c845052ee58abfbf5f07ed04bf846bdcf9fe980261376d6c6d9f910e0dc"
+    },
+    "study/30s/sentence/8dbf6a6fe0da2d4210fc@8dbf6a6fe0da2d4210fc19b087111647b06a164a5e80eaebfdfc71b58313cd12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "Some of this evidence has come",
+      "sha256": "68ed1f063405c6e465f0f0e0dd0870634b99f993fb3602862b5aaa813d780f1d"
+    },
+    "study/30s/sentence/c8c8b593e95987392a4d@c8c8b593e95987392a4d5663be1db78e9e3dc2289acdbee8f69975059f8d12e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "Selective glucagon-like peptide GLP 1 receptor",
+      "sha256": "0309cd19f899966a98d85fd64faa2759208b42156f78164f09664cdb5e096c0c"
+    },
+    "study/30s/sentence/bbd69ef80add87886bcf@bbd69ef80add87886bcf7b37cad65b32c4ff4b0537aa47838531f5e442e3c8de": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "בדיקת דם לרמת אלבומין ב",
+      "sha256": "707dc0274a0ac2fea54b35377d17fdfead6aee62b0f8075e06315d66593404f0",
+      "also": [
+        {
+          "source": "subspecialty/2024b_key-after-appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "91א ד",
+          "sha256": "de51c5365d1e2578750b4257936575fd6a485d458adaab3c68c44aa6df55fe1b"
+        }
+      ]
+    },
+    "study/30s/row/b063fe4e98b8f9dec729@d8f7adce466a1e8ef70b285b6306169ca24a309975ddecc7187c060a2acbc0d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "However when weight loss exceeds 20",
+      "sha256": "8136e4da671f102d93d3909d053377cce8a5dc4ca4c9d6670b76d3db8f3230f6"
+    },
+    "study/30s/row/ba2941a31ee321a9e7c9@555b97b0c161d1a9bf33e87952f0a1c2501e1abb14ffc10010d39309f72aa422": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Conversely in the situation where EN",
+      "sha256": "6eec4e36b9ba1547f3b5431347b7bd5ffe3f94447c5cbe2c162859b9a0fb681b"
+    },
+    "study/30s/sentence/826f6d1fa8a96ecbfb3a@826f6d1fa8a96ecbfb3a946a0c65ea9031e18e52eb104869dcdb0db85ccfb07b": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "בא בחון ראשוני MMSE 26/30 GDS",
+      "sha256": "cc36060ad4b544e3074cefdb8bb502aa7c27111004f1f6dfd558c9016b28e699",
+      "also": [
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "Depression severity can be categorized into",
+          "sha256": "608c8e464c25111683ba78453159899c8193e70700748b179381f10e95503aa1"
+        },
+        {
+          "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "A long form of the scale",
+          "sha256": "9a3ed8851f1b14288a8545f749fc7c299add2fa1d21ad3aae88dbfc1fb88db1c"
+        }
+      ]
+    },
+    "study/30s/row/3390bd0e7e26fc9198af@8628eb1d10462b043beb8abd4d389be9394a555b8eca439f9b42817c5a73aba3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "The use of longer specialized feeding",
+      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
+    },
+    "study/30s/sentence/e122053be25e5ab5040c@e122053be25e5ab5040c646dfe6e5d2ded6f3efd5031529ca114e8d90e17f219": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Screening Obtain a serum vitamin B12",
+      "sha256": "438fca8d9ee7eda62bfa916671a02fb16ac2bc8c7209facccfb3267ee3bd5541",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 420",
+          "firstSix": "Screening Obtain a serum vitamin B",
+          "sha256": "31c980a47ec0b66674a70f36477ae1ad8870b627669175a19acc735e225f530f"
+        }
+      ]
+    },
+    "study/30s/row/33a6b41831c57f261ca1@33a6b41831c57f261ca1e2170159842535e4ed8c8f07cc623103d28623a33c56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 409",
+      "firstSix": "TABLE 30-1 FACTORS CONTRIBUTING TO INADEQUATE",
+      "sha256": "9b2e0e4e5ede3cf7627d1df81cfd63e4dc9603e9c950d8c069c2c7aefe773251"
+    },
+    "study/30s/row/6e15afdb684d37192382@3228a5ce54bbe8c046fb98341b1665fec8a73c22b97cb75af42265b66448234c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Carbohydrate stimulates insulin secretion which owing",
+      "sha256": "d271c5970fd648c008c9fed4f5408978923b178f5a68d6494e87f6ee9fe6831b"
+    },
+    "study/30s/row/d5e4b1f80b06afdaef47@b36e0ee1cfdebc846496cc94d89f7099d24eb2fdf096a344e545205c301a19a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "Water-soluble fiber increases the viscosity of",
+      "sha256": "82b2a631a31d9bffc160b9149097c5ece75a75a4dd7ee98d8036fd7c852bce83"
+    },
+    "study/30s/sentence/e198f72c26e3a7541399@e198f72c26e3a754139976da2a21ef6b8c377ad48851b3e9e14b61a26ebe6895": {
+      "source": "Hazzard 8e",
+      "locator": "p. 412",
+      "firstSix": "However when different methodologic approaches are",
+      "sha256": "c6c42e5a80bd816a928b93af31f61187f7af2cd9b1508b8cdcf31d6c12a1c976",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 413",
+          "firstSix": "range of 25 to more than",
+          "sha256": "81391c6ee5203aea5e2ac508046fc7bf9a954630cd7e319c0d5fde2eb3903524"
+        }
+      ]
+    },
+    "study/30s/sentence/4ee2e9605bbefd0fbfa2@4ee2e9605bbefd0fbfa23a45f79a42f77163c08cd4f8628df560d863b41b46b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "For this reason some experts support",
+      "sha256": "e8eb11e1fcfb77fcb2b097d3233cd71f9f4d7cff3b7de2157cc89d035c69bf96"
+    },
+    "study/30s/sentence/20ac48d6503eccd1cf4f@20ac48d6503eccd1cf4f7978ee6b5b632eed6884a5fb363d2bd82c31191b2a80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Isotonic standard formulas with caloric densities",
+      "sha256": "4f26cf2c72c58b65e18e6f633f907d4219cff4c00fabca1cc62455152cc2ea8c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "Formulas have been developed for diabetic",
+          "sha256": "8bb544540ae42fd1d80ec79114cd552c35814f15223278104049cb309b69dd7c"
+        }
+      ]
+    },
+    "study/30s/sentence/c49c4465fe30995ede19@c49c4465fe30995ede19bde0b62b35ace315bfa7dcc46c3d8fb5a1db03378be8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Administration guidelines After desired tube placement",
+      "sha256": "119749304c32a0cea0af88882a8d7b67a9a2db6233ad44332e81eaa9bbd4b213"
+    },
+    "study/30s/sentence/9bf0c9711f9132d75c8f@9bf0c9711f9132d75c8f10cbaafa4765a11a3407b6051361d40902f8e700285d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "If initiated MA may not have",
+      "sha256": "e84b77081970af7be6f6e75827822d452b428252cce8923fcc7c1694e9794925",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "If positive effects are demonstrated without",
+          "sha256": "ea137976e5b2b5197763808340398e84eb310cb33ebb125632d6e26a49dc8be0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "Treatment for more than 8 to",
+          "sha256": "cd399aba969d2a3a989d9abc45ac7ef020f4c7ad0c39245cf9f48aa56cbeb890"
+        }
+      ]
+    },
+    "study/30s/row/a905a79cc93b78e1576a@931811c6140294289ff49861c38d8dd0221b363d8c0103edda3672c3a478992d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 435",
+      "firstSix": "As tolerance to EN improves the",
+      "sha256": "fc6646fc0a98a5dd52fbcb9ece623942966996fb3189fb839b13fa1a1e665742"
+    },
+    "study/30s/sentence/d0d31020420055bfbdfb@d0d31020420055bfbdfb4ae6c389f9f1f4af3655079e9ce04f988c203e43d578": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
+      "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
+    },
+    "study/30s/sentence/3f03d3aef48439a6b466@3f03d3aef48439a6b466ff8bc39ba53c628f4b74b76696c6528000523a5a0763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/sentence/37427ec56335cfea867b@37427ec56335cfea867badde14dbda54a6400cd50048ff1d32c1cef376adabae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "A Cochrane Library review concluded that",
+      "sha256": "b28b83cc6e732053bd0ed77685a9d7d5bbe74e36319c67543a8d9d641dfac393"
+    },
+    "study/30s/sentence/fdaec361efdead09c4ad@fdaec361efdead09c4add3311e6c5456dfeb218b573c64e22555d6ec88e7b254": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "TABLE 30-11 APPROACHES TO IMPLEMENTING NUTRITIONAL",
+      "sha256": "2032a87482c268f181b3a853d36795a77268e27ad9073c839e0a41fbdfe53bf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 429",
+          "firstSix": "EN should be considered for patients",
+          "sha256": "84ad51f04b42a269c2cb552163e415a4abd02e019a60f72491f1203930856106"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 427",
+          "firstSix": "Degree of baseline protein-calorie depletion Current",
+          "sha256": "67f22e64a54dbf216a2e228b19b2ce582f9f5751210eb69cad8c22b18c82254a"
+        }
+      ]
+    },
+    "study/30s/sentence/b4a35d324cb663ed729c@b4a35d324cb663ed729caaf1664f153937ae28e7077f7d3805e137b1bfc4aa5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 412",
+      "firstSix": "Due to the heterogeneity of various",
+      "sha256": "4c1015e808f49a0343bb0fb41a9bfeb82e396f188b33a19bca64f5d94d3ec129"
+    },
+    "study/30s/sentence/f3d38b62af78d3b46d5e@f3d38b62af78d3b46d5e23f8dd0edd3a559217cdc9fe1d09b4aa05420bf435cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "Any drug that is being taken",
+      "sha256": "8b59cc0b2e454e8704b4040b48680ec271defd69b6ce1ddad0c7e36616803045"
+    },
+    "study/30s/row/7082f20ddd9120903d4a@7395beb730df37a0003d6c6dc4856d09529655e31119eadfe757ac58dfbb3b12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Testosterone increases muscle protein synthesis mass",
+      "sha256": "dcc096fe48e4a5580e882df9d9ca9dfa9b4567194e8d1b4586e95312e8ad7aca"
+    },
+    "study/30s/sentence/12fa172fc04efb8be08c@12fa172fc04efb8be08cdd5fe1a3b6428a668a9f0ede4323f7b7bd832ba480c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "The amount of vitamin D required",
+      "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7"
+    },
+    "study/30s/sentence/1ee76fc862fc47448fe5@1ee76fc862fc47448fe5cb5391651975384b416f38a14cc5faff837c00c60680": {
+      "source": "Harrison 22e",
+      "locator": "p. 3188",
+      "firstSix": "It does not measure body composition",
+      "sha256": "25b50ac51c222fa6bce43307e4a4504ffc6d788ecbfa93452dde6d04cc05f6cf"
+    },
+    "study/30s/sentence/5c2febc678bc4ad998d6@5c2febc678bc4ad998d6a2b6e41a39521c8500bfb143b204a075295af45315c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "TABLE 30-9 ESTIMATION OF DAILY ENERGY",
+      "sha256": "c7c7e89d8951ba7911fa63e6c9d75a527753a23bf8fcafe93cdb3758561b5254"
+    },
+    "study/30s/sentence/cc6dc0ed96bd726c6da8@798776f50b4484826ea3e09b9e4ce3967fbe0f86c948178986580cb174ce76e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Minimally stressed patients 1.0 g/kg",
+      "sha256": "853d181a28c0ca7f4beee06e98f5a28cd9b2e4f803787db8db12a198b3759c8c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Injury/illness 1.2 1.4 g/kg",
+          "sha256": "e74fb6eeaf8b3a341656cbae5dbcfe43c45a9841de1083a481234aeaae09c974"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "Severe stress/sepsis 1.4 1.8 g/kg I",
+          "sha256": "e1f921c2fa262aabd1f41c799871461ff853d2969a1d78ac098a4b5a69b62b19"
+        }
+      ]
+    },
+    "study/30s/sentence/bc1207d6d9bf6a19fec3@bc1207d6d9bf6a19fec3f99ec3cc95c8284e4434e420be979aa5a15c333cd4d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
+    "study/30s/sentence/87213d242190783a9dca@87213d242190783a9dcae8b1db4c87a76c7631532b5849a208c9c4e2fc3b9730": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "Many professional health organizations recommend a",
+      "sha256": "046806890fd75f2190727955c31f12a97c49f67923e7400f8eff5a32272a6240"
+    },
+    "study/30s/sentence/be633236306da6d1cec0@be633236306da6d1cec0c32ed3cf3c97181654bba825df762d8b4b29b6555a65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 422",
+      "firstSix": "A weight loss of 5 or",
+      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
+    },
+    "study/30s/sentence/57a927ef4965a710b0f1@57a927ef4965a710b0f1d3b3f48baa66834a8fb9dd30d207513b946efc596934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Depression gastrointestinal GI maladies eg peptic",
+      "sha256": "5827d5cd08a715b2ab4bc918a2a3eb3133ab50af74c8c4437fd93488e13234c6"
+    },
+    "study/30s/sentence/dc8c9cf5e968ce94c34c@dc8c9cf5e968ce94c34c7520f4929adbd8f0abf60f205c4eb51bc84cb014dc75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 419",
+      "firstSix": "And there is a neurologic disorder",
+      "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
+    },
+    "study/30s/sentence/2d6aae721c11df1d01b2@2d6aae721c11df1d01b290eb432d2c38b2065689986db4d4e8d9529ffd55f71e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "The Age-Related Eye Disease Study AREDS",
+      "sha256": "e223c0c94ac3aaec66301dc28637a39008b7bda9104208b58ff906c2c861f9aa"
+    },
+    "study/30s/sentence/d93ba59fff33283bc9c9@d93ba59fff33283bc9c90a5c13162620fa9ae73632cc3331e9fa52344fdac696": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "To be considered a candidate for",
+      "sha256": "a031ac30f30a919efb02a9aa3f7a0ab035ce6357cdb148342ebb959741dcbe87"
+    },
+    "study/30s/sentence/f3098c5b7feebd3fcc0a@f3098c5b7feebd3fcc0a1363bb1a4b50f8f5d55a5264646e2f8c664cf82fa64a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Care must be taken to prevent",
+      "sha256": "ff9bce2f06dd54796ad48ef1951b29954e06c7c3e456529ce2d0fad5a890c833"
+    },
+    "study/30s/sentence/d29685c17930cc8331de@d29685c17930cc8331de8df88b3abc19d9fe6052b624a1f05f0210f00773ed5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "Some heavier individuals have relatively less",
+      "sha256": "14970f84bc3327f4e3b2f74ccbec120d285d4273548b4d656641bf513ff68af1"
+    },
+    "study/30s/sentence/d1b42e86d3149e87c0ae@d1b42e86d3149e87c0aebe7456740b7b092a18075ecd328830409a7453701f1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 413",
+      "firstSix": "The target of the weight loss",
+      "sha256": "24b4aff3e3c90ca46fb26d0c8f9bb1c225fbd54ef6ba086c82d957acba329938"
+    },
+    "study/30s/sentence/d9b321776d76f8ff07eb@d9b321776d76f8ff07eb80f9579d2e58d5fd3cc1cb84131f7ba790792cc5398c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin D 600 IU age 9",
+      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6"
+    },
+    "study/30s/sentence/8d57195942e4124be5a8@8d57195942e4124be5a815ec1cfc094001a2da4103b74db4180453dc88cef486": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "The UL for calcium intake is",
+      "sha256": "3241eeb17848062bd6e080fe617223912e0a4d6e86866050f64b46e452c92167"
+    },
+    "study/30s/sentence/3807ee888eb479eeee91@3807ee888eb479eeee912e6945347c25f8a6d3a25b0a3857e295f8e47381ebc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "However the safety and effectiveness of",
+      "sha256": "05c0e0ebd72c6affd21754382d674f2b4d5f0e350ea3a85c4b7d39bddd98f3cb"
+    },
+    "study/30s/row/3cb45922720f3032b5aa@1e9dd4793581bcc8fa79b792c3fa463ece1fad509f07e9e8032b7b74f111975e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/fa36c4e4f0f658156aa0@fa36c4e4f0f658156aa0683de8302333e316f1016b282507b968e2961c3047f9": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340"
+    },
+    "study/30s/sentence/440ed3c9249554edd8b3@440ed3c9249554edd8b38ac494c3404c7368365f50166df4e719137bb575ec96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Since fats have twice the energy",
+      "sha256": "957b040a3837e623286db45befc2b1d4fd422aa4dc7bfe930704dce065093c32"
+    },
+    "study/30s/sentence/edd265d7a030e97beba2@edd265d7a030e97beba2815276b1d4891edb5df1f76915c85f9944cdec27446d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "However this does not necessarily indicate",
+      "sha256": "ecc6bca3d4c7a1597860746f342aad16ecd4884d4daf97516362c793a4e4b827",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 412",
+          "firstSix": "adults who have been slender all",
+          "sha256": "899645192434b4c57f3eb72b50cd62b8ffd5e6cf071c1112296e460e977d0a41"
+        }
+      ]
+    },
+    "study/30s/sentence/65aad40711178063d8d6@65aad40711178063d8d64ec6a9d2aaacdccd7d6e81f23441f11665c7f6ac9067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 415",
+      "firstSix": "Older individuals who are both confined",
+      "sha256": "56a8288e062b5372887a800a9bb028183b193d136d3ddea74053b404fb64022a"
+    },
+    "study/30s/sentence/4a52faf96c4a7685f134@4a52faf96c4a7685f134b1eeb233326c657e8e52d0861838e2b150228c10facf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "In fact increased morbidity or mortality",
+      "sha256": "07b1c376c3196e222018df23caa45b340698f529ac9f16a3b413f173b968bfbb"
+    },
+    "study/30s/sentence/be97f24e40dbfcc498ce@be97f24e40dbfcc498ce10c304c81a6793e199e031397255fac7959631fc6993": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "thyroid diabetes Malignancy",
+      "sha256": "22b5b3ad3e58337205094eeb7faa41b8dbd715f7da74d6b9f2ea1c372809bf17"
+    },
+    "study/30s/sentence/2655d03f31e1adf96141@2655d03f31e1adf96141f6fc25d7cd55976dffc9892efef531764cc5c3cba433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Administration guidelines Intravenous access Total parenteral",
+      "sha256": "89c7a4b40da29c19cfee40b54c2917740f14c1ba0297ba588d921bbd648c4633"
+    },
+    "study/30s/sentence/924c803d6a9556df396a@924c803d6a9556df396ab3ac17868443e441a1266dcbef7f877adf4d16f39db7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 427",
+      "firstSix": "Anorexia Dental/denture care Other evaluation as",
+      "sha256": "5f619d339a0a760041ce6fd4c50709da08fc2d8f4b4cec43c9e6726299807766"
+    },
+    "study/30s/row/ae9f5ac1ac8c1d91280e@29de449dd03f2b0aad6de6fd89a7cb14d99f0d6350b561daf9e7b268f9b1921a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/row/48acee4be3f309f5339c@557c2ce3d346c7e09b8b626cc75c8f0c2b2559e638b447a9652d35a357a00be7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "For patients unable to fully meet",
+      "sha256": "f1d873e34b9ebc2b7ad39d04b697ca7adbd256c19475d798177c4f2d887c1e59"
+    },
+    "study/30s/sentence/aaf80d75143a3f52bc50@aaf80d75143a3f52bc50da37d1073491efdb322b79a84aa74f07a54e5a06cf93": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Tube feeding is associated with agitation",
+      "sha256": "0acf578a45e90cb0f48739c44349e7dde9f13dc222e863bf80c3b41f234071b0"
+    },
+    "study/30s/sentence/960fe50dab032b31a9c5@960fe50dab032b31a9c5331d6a29c74d49501975120d210764e2c57c1475eea5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 416",
+      "firstSix": "Care must be taken to prevent",
+      "sha256": "ff9bce2f06dd54796ad48ef1951b29954e06c7c3e456529ce2d0fad5a890c833"
+    },
+    "study/30s/row/483a12c1815e12692e88@3c3ffc83cf491f3fdc2990f3310e3a173102c23961f443b741949b488629e355": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Administration guidelines After desired tube placement",
+      "sha256": "119749304c32a0cea0af88882a8d7b67a9a2db6233ad44332e81eaa9bbd4b213"
+    },
+    "study/30s/row/1118ba7a074ad3795759@9147dc7f0ea2407859ed14a28ce5c4f2cc792bb8024ba694b196280cc1fb14ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
+      "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
+    },
+    "study/30s/row/6b1b8d3c93829c59d9a5@3ab6bf772ab4c1b9ac2c21618c08e3e949f106a9ee78d2e45b04dcec3ab99137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "for patients requiring relatively short-term EN",
+      "sha256": "644e723a371dd0d034868a57177b701f713b7c74041b7fc42c3ce04d84004e1a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "Patient comfort is often problematic and",
+          "sha256": "84f661b0dc7253728b629665ee6d16b4c2f1e8bcf1218040c3c7f3509cb45fef"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 429",
+          "firstSix": "Nasogastric NG or nasointestinal tubes provide",
+          "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
+        }
+      ]
+    },
+    "study/30s/row/24fcead75e7e3e67d496@76020e00defd4fed3afb5d9bddcc23fa1f173a3978d62f6c8b7ce02b6e6d3852": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "If clogging occurs flush with 30",
+      "sha256": "b17d58edab83e980fa0decc05341067992f8294103ec305da7b5064dfee70f92"
+    },
+    "study/30s/sentence/f0bfec37a614abcc7b1b@f0bfec37a614abcc7b1b09a3b7fd8a5e0e51a85971bb59d409fb062441650200": {
+      "source": "Hazzard 8e",
+      "locator": "p. 414",
+      "firstSix": "The diet should include at least",
+      "sha256": "a239ec0469364e997fdc6f99be95875d55a3271bb22658e045ae7b9d6a5921d2",
+      "conversions": [
+        {
+          "from": "1 pounds",
+          "to": "0.45 kg"
+        },
+        {
+          "from": "2 pounds",
+          "to": "0.9 kg"
+        }
+      ]
+    },
+    "study/30s/sentence/2fc3d11efe4a77af743a@2fc3d11efe4a77af743a0c1fcb30500a987dd457b6c5ffd1f4a37bce909b1eb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "No Yes or possibly Yes or",
+      "sha256": "a05afde1af788bf740236173504a9c815c0cb0f3103d147995545a77a72a459b",
+      "also": [
+        {
+          "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Indication 26 Older persons with malnutrition",
+          "sha256": "b493b79d4dd75fe49df2a8fe33147655cfb17c9f189f7265bc09ef944a547dda"
+        }
+      ]
+    },
+    "study/30s/row/6b116f8f42cce1cba85c@ba5e1f1446353796469fbbeb723eefc1e8a29e57dc42fa7423b9fc87341cd3a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 418",
+      "firstSix": "Vitamin D 600 IU age 9",
+      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6"
+    },
+    "study/30s/sentence/65238fb13fa53f6cbbc4@65238fb13fa53f6cbbc44022ecba849b0e8bfedee12e22baaf7d456240d390c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 421",
+      "firstSix": "Some of this evidence has come",
+      "sha256": "68ed1f063405c6e465f0f0e0dd0870634b99f993fb3602862b5aaa813d780f1d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 421",
+          "firstSix": "In fact increased morbidity or mortality",
+          "sha256": "07b1c376c3196e222018df23caa45b340698f529ac9f16a3b413f173b968bfbb"
+        }
+      ]
+    },
+    "study/30s/sentence/5ff09c8c397595f2c797@5ff09c8c397595f2c79780b94a659f0326b34d8cfa178c672b859d4f72f37a88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 424",
+      "firstSix": "TABLE 30-8 CLINICAL CHARACTERISTICS RECOMMENDED FOR",
+      "sha256": "d9dddff0b19ea8f0e98accc36c5ae2e3acb0c3a85508c0b35d1cb8da39792411"
+    },
+    "study/30s/row/393b21bd5bcb5e153887@27f6d9fff181b8afa0b32d0d71c7ae5efb3f29ec77ee4a1efb52b22890f727f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 406",
+      "firstSix": "Weight loss of 5 or more",
+      "sha256": "98bf514e734b56b3f3da37186bc94c7299d9f243c9f9c238061ff636407c4112"
+    },
+    "study/30s/row/5efe56151b6606faf285@ae1dd62c12572f8dfcb7c63e7e78c9f12ead623c3f29c2f8e105d3e782c2ab10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "If the fistula tract is well",
+      "sha256": "7aa46199960b19f9842b0e369411a58e910caef1da82c2b7f9b03234bbf6f2d2"
+    },
+    "study/30s/sentence/de37847e78017494339e@de37847e78017494339e63b11f3133525a12c3e576620bf115f1bdf05e82ddbd": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/sentence/134737783f4389675b6a@134737783f4389675b6a75b54b746c168f0e73507ce0d24b6bd5101fb2dd6550": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "Each category of fiber has a",
+      "sha256": "5879c9e95495f25255d8edc19e1dfc14b167848570b3d704243fbff19e5e8ea4"
+    },
+    "study/30s/sentence/5e85a0234268ac8ff290@5e85a0234268ac8ff290dbbea7b7b1389022037ec3cdef71fd6f5aa0b5004dd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "study/30s/sentence/c6df935693d75496045e@c6df935693d75496045e5938ace44779c3d061886fec67810a4eaf40cf536ca8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-14 GUIDELINES FOR MONITORING PATIENTS",
+      "sha256": "814bdc2e7322640891ac58db8ebb9269807202302e20e2c94813ffb04828b73c"
+    },
+    "study/30s/sentence/4f9795eb8dff3c9676a1@4f9795eb8dff3c9676a1c8760e6cc4cf9afb91f97ee500b5aba329a07b6b25b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "EN should be considered for patients",
+      "sha256": "84ad51f04b42a269c2cb552163e415a4abd02e019a60f72491f1203930856106",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 429",
+          "firstSix": "Although some of these advantages may",
+          "sha256": "eca80c4990df7da9441e73bdade89f9f37bc541733779b5f53862ed4ee233959"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "No Yes or possibly Yes or",
+          "sha256": "a05afde1af788bf740236173504a9c815c0cb0f3103d147995545a77a72a459b"
+        }
+      ]
+    },
+    "study/30s/sentence/1d4702673c77c98d2181@1d4702673c77c98d218197e0158f6667f56511c23591d42d338d195887af3101": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Left heart failure may occur in",
+      "sha256": "aa092b7ea0ad5e54d0e8f6fbb36810ef4d6a37910bb72300ee95cd1f42af4e70",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2626",
+          "firstSix": "Because phosphorus potassium and magnesium deficiencies",
+          "sha256": "b5119124ba7fb0e3837a6d5e20681c472a43ebf41bd82f54f1a0915a98e96ceb"
+        }
+      ]
+    },
+    "study/30s/sentence/f1cf78655a5f4c943aee@f1cf78655a5f4c943aeee0e087229afedd2c01bb9178401d8fe1f572588ced4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Formula selection Adult enteral formulas fall",
+      "sha256": "4f74009eea6e833598ab802712e60a45e90b8108bd93f473af55d98a776f8d1b"
+    },
+    "study/30s/sentence/38f94117307ff809b298@38f94117307ff809b298d5f32edf1b9b37a85a151c3a7c177ecf499a9734f678": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+    },
+    "study/30s/sentence/78b8fba6200aba38a569@78b8fba6200aba38a56980dee369a9ce82db62f959fcf4472592944c9d1f78a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Tube placement The route selected for",
+      "sha256": "a818d4f884de4a9588fe78f9be0e57041b829182c992bc64fbf5ac95d307a4a8"
+    },
+    "study/30s/sentence/c3e46f51a4d5390d2fd8@c3e46f51a4d5390d2fd8737b51ffefcae73abdd4456764a454b277c5eef480af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Intermittent bolus gastric feedings without a",
+      "sha256": "40e7f6f56ab8c2a447b527fadf3799ef54318dbc53397fcb43c6858fe893914c"
+    },
+    "study/30s/sentence/cb913aaff06a4a5e7319@cb913aaff06a4a5e7319e0076898674f3c99d61df02bc7ce298780afb5deda96": {
+      "source": "guidelines/FDA-label-megestrol-acetate-6342df31-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Therefore the possibility of adrenal insufficiency",
+      "sha256": "55d6c1f37c0e831b9e641e5a417b106e7d58fde5b5a3645741b63daf714a658a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 428",
+          "firstSix": "Treatment for more than 8 to",
+          "sha256": "cd399aba969d2a3a989d9abc45ac7ef020f4c7ad0c39245cf9f48aa56cbeb890"
+        }
+      ]
+    },
+    "study/30s/row/7d4c7f0a02b6c1011924@16260b70da2daa33ea0ba66b5dcebade11551c477554dceed7f818ccf0fe96e0": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In patients who take megestrol acetate",
+      "sha256": "95e41ef3816685d7841c4e19024e3842b3791fcf85baef7f2e1a1fbd262b6a70"
+    },
+    "study/30s/row/3e890bfba10aaf433cf4@06b210cd7f3885ec431ac3db6c50dcd1dd7df343f4c06399a66c2af11948cfe1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Carbohydrate refeeding may stimulate intracellular glucose",
+      "sha256": "fee90c3f16d62025ec7a2c4ef04c82702cc18764c3751d6ec5ec549834bbe27d"
+    },
+    "study/30s/row/0cf1dadf2c0947236c91@b8b1c173fe1fa0c2ef884e8bcb25468c0b97197446817faf095562307f7177b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 428",
+      "firstSix": "The American Geriatrics Society Beers Criteria",
+      "sha256": "7a0b1dbb63463995df58e4c4df962ddac607a45c61226a3b2170014d483e99ff"
+    },
+    "study/30s/row/24fcead75e7e3e67d496@29335e22f709959b0b7efcbac76266f8dcd68a4f04b0180839acabdfec3b9000": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Cola or cranberry juice flushes have",
+      "sha256": "f2db4fff647ef92dc04f7225f495d2d40db2857d5035f44f9a84aba5ceace372"
+    },
+    "study/30s/row/92f8142439ca785fbe83@f88a815536b5aaae6990957a67cb35aef449da13fc0f998d071da5c8b3fa9270": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "If longer-term support is likely early",
+      "sha256": "123a2e53c28dba0873fadd570700cff197a24bdcd9c7655671f0ed5d0349b35f"
+    },
+    "study/30s/row/99982a6176bb370eeb36@61248d63e10d46036fbf9aa4d1ac0857ef9aadb1eed0ebb06dc5b8abd029fa7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "However most aspiration pneumonias are the",
+      "sha256": "66940a1ff3a5ca47a9addad8b1d169d9cf5f09574f2c401e0eba21816cb5379c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "Thus it is not entirely surprising",
+          "sha256": "ec1f40c29fedf7793c16c8e60e82535fc51c780af216e869850db264ff12ab88"
+        }
+      ]
+    },
+    "study/30s/row/3cb45922720f3032b5aa@10657a3f200dd6b0f1b24334aba453a1534e01c446784e07a15b6c59ac534df7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "There is no evidence that routine",
+          "sha256": "19385ec96d35867ff038b7124f0d56c369e47dbcd542c4778cd5a6bed10ddefe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 432",
+          "firstSix": "When significant diarrhea occurs infectious causes",
+          "sha256": "6f656d70d4db4fef03697ea6c1651439e84e0e1d0da2e705301ab4b110a146f2"
+        }
+      ]
+    },
+    "study/30s/row/6e328ef9ac8055069123@992d4757baddfcb9416c39ffbb2781656e1f41d61e95ee947c51379bd4755863": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "An evaluation for remediable factors eg",
+      "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-OxyContin-oxycodone-ER-Knoa-2026-openFDA.json",
+          "locator": "section: pharmacodynamics",
+          "firstSix": "Effects on the Gastrointestinal Tract and",
+          "sha256": "53f407915ebaa6f7b466fe7faa55b0ba44c9ec0c5a88874f3117b5dd651eaa6d"
+        }
+      ]
+    },
+    "study/30s/row/cda4456a21b67ef697be@c5a433e8a929b5a138e0c3cbcdd8750acdc9e7caf85ba1d5aafc175d2d9f984b": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "rhabdomyolysis will predictably cause hyperkalemia from",
+      "sha256": "354183dfb619d94e2a784c56d8026989c57fff91502634c289a679f472ef3b5b",
+      "also": [
+        {
+          "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "It is characterized by increased serum",
+          "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+        }
+      ]
+    },
+    "study/30s/row/6e15afdb684d37192382@82c320220e74dc1a472c47ef4b8f3a620ce20cb94c72115ee82bc13565eb50f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 588",
+      "firstSix": "One common clinical scenario associated with",
+      "sha256": "826b0afdbb4eb3d82d594d7f211c678a98673d867822c0f185f4820c70ca00ff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 588",
+          "firstSix": "If the hypernatremic person exhibits this",
+          "sha256": "a078fe801084bff22db5163535df5581da5f456eae0a029396373513ac8346b6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "As all feeding products consist of",
+          "sha256": "40de8d3dba6776cc98098e90f2e37283ac2061a1ad67eec40e79ca2a6a39013c"
+        }
+      ]
+    },
+    "study/30s/row/ba2941a31ee321a9e7c9@5f84e5bff1a72e01231a8fe7009faf006ea2cb05c25a5ab8264950909e6d76e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "For critically ill patients who are",
+      "sha256": "87215838a221ae850c9666caa1d5426130734235c9154f14731f8e6b1f67f1b2"
+    },
+    "study/30s/row/e6e5dedc32b7e99169d0@d565ccf0198126b6624f1d655fbc4948a13e62038fa18bdf753a44d6983faab6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "This agent can cause hepatitis hirsutism",
+      "sha256": "1319d2737eada487ceed943127cebaa1a6c2a0c950aba9c5175ed999731c5b30"
+    },
+    "study/30s/row/d5e4b1f80b06afdaef47@5d9708355b3f495a26dbc6f39252174abaea67fbc05fd75f0e34b62ac371a238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "Through its effects on bile acid",
+      "sha256": "903895b348211e6c4b94c389fa0524e118c043907dda4a13d5eeb839ace7ed8b"
+    },
+    "study/30s/row/c8e812089c9b5d3dd1fe@9fad37ab87a8ba19eac1f81871702dfad653403313140415dd4c84ce4ebcb1db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 417",
+      "firstSix": "These properties of water-insoluble fiber make",
+      "sha256": "07689e003b0b9aa0a513fa0fef14e43a98fc946cf60d9996edd45e3cadc87683"
+    },
+    "study/30s/row/1472097354f4ffdbb312@d61579c01b46cab42c94b83907edca3918b2ffd67c805f1d755d4e80ec90575e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3270",
+      "firstSix": "Mild to moderate vitamin D deficiency",
+      "sha256": "3164192d3bd4b6fda1d4b9db8dc72d53f34cbb062a78905db0cc92f4173b6992",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3270",
+          "firstSix": "This hypocalcemia results in secondary hyperparathyroidism",
+          "sha256": "a68589654faf6dcaacb84982f30b8011b2507fabbdb222b8340e7a699845d5f9"
+        }
+      ]
+    },
+    "study/30s/row/7b3610d62ad026de271f@522b0eb305e9e8700c26f063a2cec798c9590b804c8e33314948d77fe233e9b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 434",
+      "firstSix": "TABLE 30-15 TPN COMPLICATIONS AND POTENTIAL",
+      "sha256": "d92dcaafa05f7914036f5813fefd7462ef60bdb798287a83b186e930c779946a"
+    },
+    "study/30s/row/d308ba9ea45ce6e81499@85ac962f879513b16129fea3b3808193bcbe5728844d5acd91e331f26de972b3": {
+      "source": "guidelines/PMC6947262-2020-refeeding-syndrome-inpatients-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "It is characterized by increased serum",
+      "sha256": "497099da72244bac4a8c8527925032525d98f25ac3b4c1607da0df4a6d37a424"
+    },
+    "study/30s/row/e105cdf54c5b64631bf3@66746b271025f77ea507e49a0eda61bf93324c7153c8211f85f03b44cbaac088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "The use of GH in intensive",
+      "sha256": "b27da9afb45a059a39d5d71aad32811bab506590bc2b4f0fbfe81eb958bc31b2"
+    },
+    "study/30s/row/5efe56151b6606faf285@49862575b94b47b2495e7a97f208157f03232a7d3823016c7555995b0b1d427d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "However feeding should not be resumed",
+      "sha256": "96f06e9031f6e41834257152446dd78a048eac2d5fbf3dbb204c8e969782da0f"
+    },
+    "study/30s/row/7b5f522e43a28e7a3dd3@831f58c7a32ed3ba63d0f9278ac04b69ca4d335db859fbaaf7e99227ca2be27c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "There is no high-quality evidence to",
+      "sha256": "ffb95f336d9bd656fdd9e03d865c5d9c52bf62c0325b7e77b5a48883aa0816d1"
+    },
+    "study/30s/row/470399837bc20b9330a0@dcb074a44e9a6a6e06b43166fdc603a201a896b7787a673c411d39c7c0c5e5d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/row/3390bd0e7e26fc9198af@47b84415fcac6c48d60b3c4985bf727e5a833b1a173a3587564a0894e15d099a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "The use of longer specialized feeding",
+      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
+    },
+    "study/30s/row/6b1b8d3c93829c59d9a5@dcef1e1cb780fff880c51e155a822176d7270d754cc2532279624ac0054642bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Nasogastric NG or nasointestinal tubes provide",
+      "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
+    },
+    "study/30s/row/48acee4be3f309f5339c@3150bab159237026c20602a7f46f461c028df03ddefadec00883fc8b326763ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "They also advise supplemental PN be",
+      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
+    },
+    "study/30s/row/7082f20ddd9120903d4a@05bb9fa076737801ff93786bab385ad63fca66d1effa7c5c13ab1ab77bced29b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Although testosterone might be considered in",
+      "sha256": "03235cd0382c09dea10ebb1b1f116c76f645945118b144308470104bcb327fa6"
+    },
+    "study/30s/row/584a35a943d9b5286230@88877d4d9f7dca62a69b6db083a678d8960c8e2b36f11df781243ece6c9016a4": {
+      "source": "guidelines/ADA-2027-S16-hospital.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Most adults receiving basal insulin should",
+      "sha256": "9c8e11e96307a578d60888cf5dc39568e7cb6901ed73f918db510dc60eb8d5a1"
+    },
+    "study/30s/row/1118ba7a074ad3795759@e0c611abf6354c036e73b4cb866dcd31ca6f5b43d174598092ebd87f443dded0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
+      "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
+    },
+    "study/30s/sentence/d318a6d5ec932a7eae5e@d318a6d5ec932a7eae5ea33687783546a92906320979c94aaca3d1a84fd34c88": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "ההחלטה בדבר צורת מתן המזון והנוזלים",
+      "sha256": "83fdb955445ffb0c61b9387a94dff877d19e48943d5241a3b7c064dfb7ac4ddf",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "ההחלטה הרפואית צריכה להתקבל ב שיתוף",
+          "sha256": "c690c9b23c40f94437dd1732094135716681e08f6a269a4fc6ae669a2745a7df"
+        }
+      ]
+    },
+    "study/30s/sentence/b71a59d015741889107b@b71a59d015741889107bcfef754b5768e73207921184e3ea79c58c2f3ebfc654": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+    },
+    "study/30s/sentence/e414ab0059a9500689ee@e414ab0059a9500689ee2d68e47bc4c35a6143a626c21c6c197db29d9bfca66f": {
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מבחינת הנוחות ואיכות החיים של המטופל",
+      "sha256": "ea8a25b16b8a287b2234ea2dbfb44dcc79c4355d112cb5006c504e11ae20ee02",
+      "also": [
+        {
+          "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "אין להשתמש בזונדה כתחליף קבוע למתן",
+          "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154"
+        }
+      ]
     }
   },
   "corrections": {
@@ -496797,8 +499331,8 @@
       "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
     },
     "study/30s": {
-      "issue": "Audit-B-metric",
-      "change": "249385935b18bacf7d81ff4a4230127f01f5792825c83c19a3d86f11342338ba"
+      "issue": "summary2-2612/s30/30s",
+      "change": "0a8b45b08948ad5b85cc8fee32cf21badc05db4b30e5e7a475dc7719ff8ef358"
     },
     "study/32s": {
       "issue": "lost-facts-2612/32s",
