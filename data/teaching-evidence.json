@@ -409051,12 +409051,6 @@
       "firstSix": "Mini-CogTM 2 4 76 89",
       "sha256": "7add79d67a115372d91180d75a98a264460aeb83e0e9f22dc09122f205dbf5ee"
     },
-    "question/mcq-5e73c67331c7ed6f086df2c6/option/1@865602dc19e31838bf743b27d5ec8692055d8e1b8ca648a3e55b247c79867875": {
-      "source": "Hazzard 8e",
-      "locator": "p. 122",
-      "firstSix": "Informant component useful",
-      "sha256": "c511c6ad3f669f579ac0f5b576cb2282ebf3161baaf9909d6e5ea1f21a85317a"
-    },
     "question/mcq-5e73c67331c7ed6f086df2c6/option/1@a21d7107b4368772dd599771aeb29118c85efb9e5a7d25fc35941593db4e8271": {
       "source": "Hazzard 8e",
       "locator": "p. 122",
@@ -411720,6 +411714,12 @@
       "locator": "p. 1542",
       "firstSix": "Indications for treatment include symptoms of",
       "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-5e73c67331c7ed6f086df2c6/option/1@914fe90c18ec0b7c088ad3271833f3d2c47e0864c4b7fbeff671a4e69cf56f25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Informant component useful",
+      "sha256": "c511c6ad3f669f579ac0f5b576cb2282ebf3161baaf9909d6e5ea1f21a85317a"
     }
   },
   "corrections": {
@@ -414324,7 +414324,7 @@
       "issue": "blocks-2412/mcq-000e3bc2c71fd81d1d8a9358"
     },
     "question/mcq-00317118b566ed4ee84efb08": {
-      "change": "f58d8136ba9ae78841639c70a969c31d8a59bf44dd6bdb7d73ab14d041c6f264",
+      "change": "8dfc02adc9c87bd2a9029d3d2b986ac934e507cd406e3e4ca1a84db4015ba5b0",
       "issue": "explanation-contrast"
     },
     "question/mcq-0033764316dfbbfec8fafcb2": {
@@ -414640,7 +414640,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0401aff83bac97a7d9075c65": {
-      "change": "13c468ecc7d5b1faab341761f951d0cd07e7de886de8b5dd7df54653856bd12e",
+      "change": "94aabd26a8cf7533458445dc79ae903581b6b495fea125042897d5c66ff7c758",
       "issue": "explanation-contrast"
     },
     "question/mcq-04041334b8bb59711f917744": {
@@ -414852,7 +414852,7 @@
       "change": "fb45fb76a69fcce9c87bba548fab555c0e80448533b0e1b53c4adec85fe52d1f"
     },
     "question/mcq-060e84167055750806ba94e0": {
-      "change": "643ffad8641b33ad1efe25a4f0034a78a887eee5acf9d281b34eda9181aeb945",
+      "change": "44d7b839737c1edb1c08ce54b50e9aa31c6b46d1319adcdaeb578f28fefce5cd",
       "issue": "explanation-contrast"
     },
     "question/mcq-061a9c2d5ed0ac98d4dcc4e2": {
@@ -415060,7 +415060,7 @@
       "change": "efbfd47efc52b36663729e9d0cd6afc8d0dab3fa550d99b0eb22a7ab382dcc05"
     },
     "question/mcq-07e47cfa5ea92afee35500ce": {
-      "change": "0a00a67a6a2133cca818f37c602dc25677449e0915d639d97f5853cdcc9e486c",
+      "change": "1daa40fc92ad1568402d05085ea7f0af8b6de62d8f8a48852f016a515b7f5f2d",
       "issue": "explanation-contrast"
     },
     "question/mcq-07f49430eef5b1b8db3963c9": {
@@ -415068,7 +415068,7 @@
       "change": "35791acb3afadce01791683ea26d36642846420acc2ddd51ddad52baaeda3544"
     },
     "question/mcq-07fe2e1a5ab3a4dfc9a75e19": {
-      "change": "d1032d00ba05fae7d2d270aeaa53d99a17069f0404e45488cf312d5744c49b0c",
+      "change": "08ce72d248a34eb946716f5ff46c5dcc469398d90e886ec39dd52febbc274fc6",
       "issue": "explanation-contrast"
     },
     "question/mcq-0800b04c02118b4748444946": {
@@ -415096,7 +415096,7 @@
       "change": "5074db2ec95c219fe47acebf45bff1b9c86a159905cc9777d9bbf8d6a5a66068"
     },
     "question/mcq-0843216d1d80b289ce4c2fe0": {
-      "change": "c067df90da34d763f64d894140b3c22c49e4e637a363069d5f3759a7bbb3f9a7",
+      "change": "ef745854cf7f003f31398e2b64b80ee51cf2cb98fea64c080ed2a1a09e4a4b6d",
       "issue": "explanation-contrast"
     },
     "question/mcq-086c767be96c97342c49f60a": {
@@ -415373,7 +415373,7 @@
     },
     "question/mcq-0ad2e280b2ada605b831cf90": {
       "issue": "cover-14/clinical-decision-mcq-0ad2e280b2ada605b831cf90",
-      "change": "229e3a5af1d38c75c862de19670868ac8f3080c728e2f53e6c2bf689854e3f25"
+      "change": "2e1e6eabf14c987e81f282232bfbea42e39587c55491914c7afccaae9aeeb453"
     },
     "question/mcq-0ad8f299c0d9e806e64092da": {
       "change": "ec4d4b5ab5d39a5f14640a5ecbe111ee63c2c2a03960ffff9fa94aaa814b2b84",
@@ -415536,7 +415536,7 @@
       "change": "56fc109d160dd089f572611e9e0046728ff8a26dcd84062f61a212bb6c15712f"
     },
     "question/mcq-0c89e4620e4b0ee397959201": {
-      "change": "3e523086dc9143cbbf865e0130f592365e64004fe9b6af6ce885a72b47dc8964",
+      "change": "6e161fee08ccacd10271b3e6f7312ce1aa54542cef29084d589edd56ad507215",
       "issue": "explanation-contrast"
     },
     "question/mcq-0c8e7ec61c14eecf23b07482": {
@@ -415880,7 +415880,7 @@
       "change": "76beb40524e73bdcd303c26cb05952dca250dbd10b0aeb7d4f7344b39f94fb2e"
     },
     "question/mcq-10a9af98a107ffc83a2eda42": {
-      "change": "d6fff72473393ce931335002d527cdb98c6c311e2a6232531217bfe274ca3344",
+      "change": "5cda021ce5c7ddfd395ac06f9b22606bd0c6ba3454f0b5e97c20eb85dac81a21",
       "issue": "explanation-contrast"
     },
     "question/mcq-10aee667f25186e559ba92e0": {
@@ -416085,7 +416085,7 @@
     },
     "question/mcq-12bd8ee2ecd178423b7bd568": {
       "issue": "parked-unchecked-16.12.2026",
-      "change": "805b98d7b0fb143f2d9a578fd99615fa429dc2812c6f1b2be2742dc75375adf9"
+      "change": "30ee3654b77cfa698dee118fa6791c96e0f69649b7290dd144a9ba3a31af1176"
     },
     "question/mcq-12c69c59f425d3c5e2eb601a": {
       "issue": "explanation-contrast",
@@ -417524,7 +417524,7 @@
       "change": "dd69ddec771886e884396650ae7ad3404aa2d228e5d422206390af9c952bc261"
     },
     "question/mcq-22f8c245f3b416b238fa20f9": {
-      "change": "e5e879306dc85093a66fab22dc7f8b39af339f24c4d3761b692c343acd15e081",
+      "change": "24954fec5528cbb0ea6e086c02eb72322a2fd25c3a008686feedee0db65d5531",
       "issue": "explanation-contrast"
     },
     "question/mcq-2300745d4729a76c5c6eaf36": {
@@ -418128,7 +418128,7 @@
       "change": "afb0e6fa551b2f8df0ade392e704ef34d5ac350f49eac4764f3426c7e30f3f98"
     },
     "question/mcq-29f663b5e3631c15295b9a24": {
-      "change": "1163b6d166dc94d0358677a6188fd5517d09193b218431bb2abcd855e4cefd7f",
+      "change": "35bbb6e43b23ab00e8f92e190d2c723bbb4001c9a1d9fca1d8b9943dd59dcc58",
       "issue": "explanation-contrast"
     },
     "question/mcq-2a07ceac01397e535007d327": {
@@ -418144,7 +418144,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-2a19dfcf163024a297f6349b": {
-      "change": "8f2625f49ae1255b0418b2f0b43987325c4b6baa0090eaf6a71c0cc8a93f9d68",
+      "change": "7487987698625690261f2adec5496f8f553d776ddebc908147e3bc2523fc9e2d",
       "issue": "explanation-contrast"
     },
     "question/mcq-2a3ea14e94c9dbd28fcf1c08": {
@@ -418157,7 +418157,7 @@
     },
     "question/mcq-2a4c33efd5c2e9a7d2ead2f2": {
       "issue": "givefix/mcq-2a4c33efd5c2e9a7d2ead2f2",
-      "change": "e8caf125be8b62e10cbd647fcafe26f58b63cd7af791e9582337d9afec6dd425"
+      "change": "f79b06741f2252779bf5f5eaea5f8a6c554f514e59e7c93024564b55ef05a02d"
     },
     "question/mcq-2a4c68f31cedfe50694a3c34": {
       "change": "3e434385b876d6293fd91796cc42250770190a7bdb68b981004d8857d6845c4a",
@@ -418580,7 +418580,7 @@
       "change": "2ca4bc3ceed6643153974a8a50ae0bde269c07cfcebc605d41ce1571ec6ff5ba"
     },
     "question/mcq-2e46268ea21729563cede73a": {
-      "change": "a04e41b8ffe3f427d41eb9719d31a2a7dd6a6fe5a712797e7aff7d0885d7c21f",
+      "change": "48c32854b084a189c7b2b052a48b37c93a424cd86405a3c05c0f107b569b1cdd",
       "issue": "explanation-contrast"
     },
     "question/mcq-2e6edcd872d337889103d051": {
@@ -418969,7 +418969,7 @@
     },
     "question/mcq-3321a54d4e16df1f385a0241": {
       "issue": "oldest300/lay-key-and-dead-distractor/mcq-3321a54d4e16df1f385a0241",
-      "change": "db87ab603116ea914a8350de50b3b5b2afa1923f3d9e40f5f67bf9bbd80ff31d"
+      "change": "d115e42d2d1a17230b602e0b4b42b4112652efd5a06afd5bd5902ea225bf2fec"
     },
     "question/mcq-332e179ef4869ea847dfde93": {
       "issue": "parked-unchecked-16.12.2026",
@@ -419536,7 +419536,7 @@
       "change": "59452422a7be2c2a67ec6cb0813e44cc109a635245519d48a68268b7154b8fcc"
     },
     "question/mcq-38b0fb37bf8a68c1700f2d2d": {
-      "change": "e4e3b66b7883160cfbf43a2f95de75f1e539a80970dcabc321b098dbbb4cd196",
+      "change": "b5eb20fe0bffba80b265c2c3e4a60f0ea47d80ce7bb8b37cdac645f0c43b9386",
       "issue": "explanation-contrast"
     },
     "question/mcq-38c727f43a13c7d5a930d502": {
@@ -419548,7 +419548,7 @@
       "change": "de55d06424bb82b5df8e417cf6b7fd368bbe1310c90a46f0359f16cab165e643"
     },
     "question/mcq-38e4e7a93de1d3642f3d9d86": {
-      "change": "5b2a41d6e6ab2dd300ac8a4a9f70f1ba16e4c8d47230f0640e3391a395f0257e",
+      "change": "590ad1dfad9465af7408f86b72a1b6a50871fe8b4983f5d4237394db5f01bb7a",
       "issue": "explanation-contrast"
     },
     "question/mcq-38f357fdf35289d175b07a3e": {
@@ -419796,7 +419796,7 @@
       "change": "c172672aebb1d25470536816b060d7b83791064f7d21186ab6cf8f619c78d502"
     },
     "question/mcq-3b9cb8fb9ef2624c9d560caf": {
-      "change": "8820fad6f9dd136a41c051cfb84eb1f08bbf3344afe98c70ad83409aca35946f",
+      "change": "b391a91b0bf9e21669fba822f69d92e851124424c6415bf95e78e5362a922363",
       "issue": "explanation-contrast"
     },
     "question/mcq-3bb339d96a792c347a0e22a6": {
@@ -420088,7 +420088,7 @@
       "change": "3695206983095c367249f46e3985dfb7be83d9528f4ebdcac85dd7ad29684e0e"
     },
     "question/mcq-3fc09d2f225103ac7d2de31c": {
-      "change": "eaab31e44b63e7e82aeaa0fbf48726c52167134ef7be502c237b6d6c5fc3a6a2",
+      "change": "fe94291140f14213d44f0965dad005309b8fb52843a01365d8dc5a60ac73d835",
       "issue": "explanation-contrast"
     },
     "question/mcq-3fcd39e1c9112d4363b6a786": {
@@ -420360,7 +420360,7 @@
       "change": "841462ec729cb12052b196237bc5be30a386e375cf9f8f1d2c8d9676303a6413"
     },
     "question/mcq-42b7b6d600c73435d4b0f2bb": {
-      "change": "c4255a0336a6a3e4bdd9bec2c59f67bf9ebf6df55bb9db70079802cbe53ff1e0",
+      "change": "47670ecc0bca0e5dffcb690f80ce19ae1fa163fe9c9ac1cca7e128b4b2ff1de5",
       "issue": "explanation-contrast"
     },
     "question/mcq-42d2d344d479eaa17086d68b": {
@@ -420752,7 +420752,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-466122170df1c2890b1355b3": {
-      "change": "19146eec1a69e137458f6b1ec1fc11c38d5aad158759ba84b82cc6ff13766cd2",
+      "change": "97ef799489d533f5b279c2a94082bff694756404da007438d5c4349b1893baee",
       "issue": "explanation-contrast"
     },
     "question/mcq-46644f55b2fbd697efeaa5d0": {
@@ -420920,7 +420920,7 @@
       "change": "9e574534f3fc2692910a253e9c235c158de6dfe1282f6426e70f57d0da1cf2a5"
     },
     "question/mcq-48441f75d38fbc2549b8bd5f": {
-      "change": "f35dd7a18c79e7306213b39b0eef59e71e06174a8887c431fcf93ab5d86b8a70",
+      "change": "6b7edafca971f537d8fa6ad860fc738fdbd59ba9fb8788b66b7a1651811e2019",
       "issue": "explanation-contrast"
     },
     "question/mcq-484a920a9e33e7d1c27de3f3": {
@@ -421148,7 +421148,7 @@
       "change": "43187c88c139e06ba4d796d28d941ae61f3ce757a1ba28cedb15b36fdd288245"
     },
     "question/mcq-4afd6b8f60fe26bb0103733a": {
-      "change": "db69d471db2fc788786d8c44e129d74207a19f642644c8124077a1ca55f9df0e",
+      "change": "dfd51a4e961cd099194a34ffbcaaf8532b47dfde5e9b37c0efc4560ff4400c56",
       "issue": "explanation-contrast"
     },
     "question/mcq-4b02f9a5cd421a94c3ef0ac9": {
@@ -421240,7 +421240,7 @@
       "change": "72987f41429d1f7dfcc4c5892e4a948a7370ef02c3d1962bd84ec95ea4ba31b8"
     },
     "question/mcq-4bf8c49aa696a62bd8364e0c": {
-      "change": "a24502714012ef4d97ebed7de9f41417cbcd4567615795d3dd3f56e2c11f00a7",
+      "change": "1c4a7655d5aa2cc9f2c5135bdb224e520d4304f8714f0a9ffcb7a8144742da73",
       "issue": "explanation-contrast"
     },
     "question/mcq-4c08f69c642e1120eaa67add": {
@@ -421760,7 +421760,7 @@
       "change": "09c3e1d2909cf113a0160d5b80d4285dfdd3967bc11e271139b888494d769dd6"
     },
     "question/mcq-519610324871df05f30d9c4d": {
-      "change": "bde341451fd64fe47524bab6a5480ebf3c1ce666fd823813a83d4007a232ac6e",
+      "change": "79b4e64445b9dc1ea8881ba2b2da7d06421341722f429a5673683ccc38bbcdb0",
       "issue": "explanation-contrast"
     },
     "question/mcq-51ae2d7703d2b3dd3c17dcfb": {
@@ -422688,7 +422688,7 @@
       "change": "ab718aa5e915e6c998938f355bd5c9de8f4fe9e4956f005c0b53b995c92d8803"
     },
     "question/mcq-5b0407fa596e7b5eab04d6b0": {
-      "change": "a9722b02414dfda85faa1c80865a2cf43a9d92b5ab23ab59e71f879a92506dd0",
+      "change": "edac561e0237799b8cab8acd200c8e4fcd992b7ae46e258ae2ed186920445a56",
       "issue": "explanation-contrast"
     },
     "question/mcq-5b0997812c099f18e5670317": {
@@ -423056,7 +423056,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-5e73c67331c7ed6f086df2c6": {
-      "change": "eb72862a6de84f90036c3c81d008d4e6bfae263af1c588f5047018bb25966139",
+      "change": "ef1347f310ace280bc03a960de670a985caf3c118c4ae42da708cbffc56abe39",
       "issue": "explanation-contrast"
     },
     "question/mcq-5e86bb4c24a220acc42d4408": {
@@ -423105,7 +423105,7 @@
     },
     "question/mcq-5effd18cca3db6887a6503c9": {
       "issue": "audit-everything/giveaway#3",
-      "change": "50c21747a69c948ffcdd6fb8dfa2e541c090ef38864ccd8ab4a7f9b25d86b26a"
+      "change": "78bd52d2687cc7dc1689803faaceb3397604b7a92f0eec800399708bed9619a5"
     },
     "question/mcq-5f0ecdca4ba8002fa385f52f": {
       "issue": "explanation-contrast",
@@ -423188,7 +423188,7 @@
       "issue": "blocks-2412/mcq-5ff76ebf0148dc791607d31d"
     },
     "question/mcq-60194757a18f459f8c5fc711": {
-      "change": "fdcd78450e8f75e64549006f48389cd16ec879fdc3def54a001de3df86b5e788",
+      "change": "ab4b80b7a5bf7484a28cd4969f5fc4eddfb1e9a9e0a260a477177056fb58b9d7",
       "issue": "explanation-contrast"
     },
     "question/mcq-60207fb9e99c329dcebf974c": {
@@ -423481,7 +423481,7 @@
     },
     "question/mcq-6334045bcaf8296d2a9bfc3f": {
       "issue": "rewrite-17/continuity-and-home-care",
-      "change": "1a223a4f4acf31ad07e97b514a950cdd0bee0855d04c3431cf12110d20b156ec"
+      "change": "a80582d5b273642167aafe0e64f21b2de89ecaafa09d0b913746ed9f8b4652e1"
     },
     "question/mcq-633cd3eee98ead565d0d0f25": {
       "change": "67ca87ed5f736f69bd5dcabe9b82d3b7d4bb6ebb2c1d590c84f3be594a029e9d",
@@ -423672,7 +423672,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6573ea7837d3577e1b84bac1": {
-      "change": "bb1040b677a829fb47b8a5622cce6c3a06eb8ef81dc585fcf6ae674b2e60d812",
+      "change": "815061fbf3aa0b62ccb439cf07651d5f17b0d8c1e05a03a0b53557b8792d07d1",
       "issue": "explanation-contrast"
     },
     "question/mcq-65787d0b3cf396198fbda2f4": {
@@ -423828,7 +423828,7 @@
       "change": "364632a35114ebcb5af11682d3c63993e982ec1b544e9e6deb453df082161d2f"
     },
     "question/mcq-671857a7ebdd0d03980da6ff": {
-      "change": "048b5589e5bfa84f7f2a99dbaeaa6f66e7c00025156a9f8ae8cdd56a17f5b37c",
+      "change": "e23f1eee7b502d9d0dafd1140f7bb8f82f41ac9f1ef1186339409046f625f063",
       "issue": "explanation-contrast"
     },
     "question/mcq-671aed99682676c96cff487a": {
@@ -423892,7 +423892,7 @@
       "change": "d9885cc52ce5bcb0a020feae1e2a6d3615293e2ffacf344656b6ebcfda017d5b"
     },
     "question/mcq-67c458af53bc98c9fc6c684e": {
-      "change": "df4007dc0bd8bb13ea671487c852c07e2781ce6dc0aaf3d6c085e8910bc5f77e",
+      "change": "00d642c44f47d86dc0e74982c0634679c56fa7644f167ae788212021eef0e640",
       "issue": "explanation-contrast"
     },
     "question/mcq-67cc2e164d01cf85d448b184": {
@@ -425460,7 +425460,7 @@
       "change": "0303f64236393943934fe968798b8c8b20e3b42d11413173460e231d89d86ff4"
     },
     "question/mcq-7919554f728bb3d43c7118a9": {
-      "change": "f8b4b0b512f8d6f346bc6886b5a43bf94701740727a5f39bfb7ee530e41769f2",
+      "change": "cc8fdb79d31d5d0cf196d52b841d300a47736cd214d5ee4aeb02db43956652d9",
       "issue": "explanation-contrast"
     },
     "question/mcq-79201e3cb138819edd15513d": {
@@ -425532,7 +425532,7 @@
       "change": "0625edc30a4d071cbc5493e1b0afc5436aedaf9dfb9cadc7a58eeca473bfff0d"
     },
     "question/mcq-7990457bdd5558b7430bddd2": {
-      "change": "2b9d53b747a974aa6fefb06cd483d36cd0739a058deb68e5aa7b178a7a1d9804",
+      "change": "fc49481b86d71ea00d77eac47d7c17ed63d846fe5be769141df37f05e1c68f26",
       "issue": "explanation-contrast"
     },
     "question/mcq-79bfe3e8ec7ff4a5fc6fbe82": {
@@ -426216,7 +426216,7 @@
       "change": "0e8e30b42728684f06b5f953c61d07a668bbad45e8fdeda47c36123582da1443"
     },
     "question/mcq-816a79a1791517b190352ff2": {
-      "change": "453129739c3882c66dc32b4c36bcecdb865a07b19df81f89124e8ba29e0cd075",
+      "change": "875f2c5175dbbef8433adb3c3e8f5f484540ecb91455f01b3939348ed77845ef",
       "issue": "explanation-contrast"
     },
     "question/mcq-816b58388ce467ec350c72c3": {
@@ -426372,7 +426372,7 @@
       "change": "89abc677a9ea12713a68a3ec66751ebabb7ed0b2f8e320a7aa61d50fc083a531"
     },
     "question/mcq-830ce0266dd0bff1510f9e28": {
-      "change": "cf1d489f1ce6bad7bb51fab24a3d5001b7999690a872a3dae3869cced665f2ca",
+      "change": "375f4418cc7122678bb95c5b7ea899e95a815df8c20d6751d2f78ca6ca923291",
       "issue": "explanation-contrast"
     },
     "question/mcq-8316e2fc95e543f3f26c8898": {
@@ -428056,7 +428056,7 @@
       "change": "b025d952f188a2f36bccabc08def60bf36763651a45db10cd9f6022f047dfb2f"
     },
     "question/mcq-959ef926c69993fddf35e106": {
-      "change": "a9e930c48d80b01fbef5f56aead1c23465fb7306f28cb206bee815fa8b7f99a6",
+      "change": "f577701b881b57ba465a474096645e4900a8504925ec4cca2b99581e4c16ffa0",
       "issue": "explanation-contrast"
     },
     "question/mcq-95d096305b69e1b6d1f1d7bd": {
@@ -428620,7 +428620,7 @@
       "change": "fde986b8ba747b1d319167608c4b6ebe3465a896b26910941f843561b1c5e0be"
     },
     "question/mcq-9be201906630b05a6d53eb9b": {
-      "change": "1e3e135c95299c679033ad3d58baf3b7c9e3bb810c9a2f664c6fff7e91579c02",
+      "change": "e3dfb69f57decc3ef561debfa8487b2df1258aa5724ec4c62abc7180a5bce066",
       "issue": "explanation-contrast"
     },
     "question/mcq-9bece3a01754406090529f16": {
@@ -428808,7 +428808,7 @@
       "change": "60d2ca52bf032af70608cd0f69690f892d88a412b6eaedbf2527c13d1da764fc"
     },
     "question/mcq-9e7264a30baa030e77b4634e": {
-      "change": "c9e30ae05744c158c461c620d8b7039b5a7ad8130e47c10511de41a0bf0988d8",
+      "change": "9b4aac63647308cefc1107e6933f57db98151947ba36ab5e3efe1bd4adbcf919",
       "issue": "explanation-contrast"
     },
     "question/mcq-9e7eddcbdf67f83af6ca4bec": {
@@ -430044,7 +430044,7 @@
       "change": "f9dccc81e37c3940de35680deae75ea0994912e67bd239de50337da81c2c4847"
     },
     "question/mcq-ac73d9abee3cf7cd64d43860": {
-      "change": "5c8cbaa78693ccac34b024cf1cc78e7f8b2928c6c974b1406862370596ef61e1",
+      "change": "e47659e1e99a2c8a10e0ed0d1c46f265b611f414dbc87eb7fdbb3217fc350f55",
       "issue": "explanation-contrast"
     },
     "question/mcq-ac78425d31aff77f8821da4d": {
@@ -430388,7 +430388,7 @@
       "change": "c335caefbb58816e1d734db2552a3953bcaaea41ed314a77352508f28ac021e4"
     },
     "question/mcq-b03d60d7a1398c68dbe6d75e": {
-      "change": "b2f9a6d257eb950f15520e68e0fc8daab3615b5b57a78832eb40d05788c7d56c",
+      "change": "f9b4e860ccb9901f750757dbb23768b5ad13693829c9a7b9533e70ea5a5ab7d5",
       "issue": "explanation-contrast"
     },
     "question/mcq-b04539f909c763ab6b570e67": {
@@ -431436,7 +431436,7 @@
       "change": "0f0be03d83749f62798c93e3d797f7589d52b071aec41ecc81f97416beaf88a9"
     },
     "question/mcq-bcbeeb1e0c00b60d0ecb4bb6": {
-      "change": "556f912dfdd9c94a81c6d8255a31d36fb7664ea2da02f18eae4aa2e0d15df3d2",
+      "change": "0d4c31dc4e1f77ffe0858dc79c30c89ab6c88ce0f879761fafc4ac9e6068f763",
       "issue": "explanation-contrast"
     },
     "question/mcq-bcbf4a8f530b0030835c92fc": {
@@ -431744,7 +431744,7 @@
       "change": "494b99df1ded82c4560bd9325a7013a381ae4c43b7a4805a7b3bb81208f80bc9"
     },
     "question/mcq-bfc506e6365b8ff15a99e5a0": {
-      "change": "31be9c2ce146246e1d74db4abd9bceadeedd92d79ba0039b3511356679337acd",
+      "change": "2b212a4f174417e0f807c608a50ce0703e20fc562fb5efe758ae8f08d550912b",
       "issue": "explanation-contrast"
     },
     "question/mcq-bfcde876757289eb2b428339": {
@@ -433008,7 +433008,7 @@
       "change": "7e3fd80417b096b6680370dcdb6173fe3a8a0da4e422af2a81731ebdc49ef9b5"
     },
     "question/mcq-cf6506f76469521598e40957": {
-      "change": "bba43681f99e36fe544d4e4eb948bc081e124e929acb4f252355e915e2e7a660",
+      "change": "5da6a9ac1d5497f97a2fa6d2b9d21a1d19a8358acfcf981bad7ae0244695cdba",
       "issue": "explanation-contrast"
     },
     "question/mcq-cf67b52b58b0d4f5ae2cbdcd": {
@@ -433484,7 +433484,7 @@
       "change": "fc374fa561b8d5737903651d7c612f9d89b7ee256c5f9e7e36b7f040cda03765"
     },
     "question/mcq-d545b51c475b1d54ee9006f6": {
-      "change": "ca530aaca3f6917e6326b9c811555e11b34a86c7e7ac4254d2176daf00d11e8f",
+      "change": "a71a2828d422e58239a2477dadf6f14ada18e0a9c7d63cb16b5e24c3a2b17269",
       "issue": "explanation-contrast"
     },
     "question/mcq-d546cfa29200fdab4dcaa24e": {
@@ -433805,7 +433805,7 @@
     },
     "question/mcq-d8790a2a9316f4d59d78c424": {
       "issue": "editions-2512/mcq-d8790a2a9316f4d59d78c424",
-      "change": "0cd17f79f6711d8015f8c4a96407f036ba17385ec770de9f2265dfce0833df43"
+      "change": "0006af54fef2be3100aa6105d59c4d67861f93bc08b4d1a935f8476dba35e578"
     },
     "question/mcq-d87a734d137dae7f45907703": {
       "change": "ee963f51584ab9a855ec2d93a853da2fdeeb2957e8d58d3e1e032efa43936f92",
@@ -434236,7 +434236,7 @@
       "change": "00ea2bda231068caf6f48d436cae89596d6a79753a0c2e8673db1a52c6b58630"
     },
     "question/mcq-dd7035749e1f915370d21c76": {
-      "change": "7b8aa501c2e9a7cc47c0b4ddc9c35afa4d09ae738a516cfeb2ec9dc985c46453",
+      "change": "50ef40e02da8c31d8384e4e97466d0718eeaea8816fe8362eff1fcd2242b9442",
       "issue": "explanation-contrast"
     },
     "question/mcq-dd710d2ae117325043a3b9d8": {
@@ -434748,7 +434748,7 @@
       "change": "fd7ffe38e849c0b0f7d37af41385d243cc5c1ac840b62236a8048ba3a83bb47b"
     },
     "question/mcq-e330eb4e5f665a79b9e25542": {
-      "change": "7c2f26f327f000b44588459fdb090aedc8432aa3ae8e7f370e4ce9ea66140e8f",
+      "change": "f35e895c4a4fc7e80603ce1001576137b0b6a56bc688dec0bc851d47715a3c90",
       "issue": "explanation-contrast"
     },
     "question/mcq-e3372496d06da5ca31254755": {
@@ -434916,7 +434916,7 @@
       "change": "3e065eb4b25c81112209c10e49dccab0f40fc0c17e1cdc553776e3fadb48e493"
     },
     "question/mcq-e4bc651942adef02174dabf5": {
-      "change": "3db6f2209dea0a4ea37a021cca58dc4ba837866297378154be0d17a4f4fa1f03",
+      "change": "c8bb473d3d3f4dfce27024d5ae01934da48fd515d041e48f3ca6c81ede652a59",
       "issue": "explanation-contrast"
     },
     "question/mcq-e4be88bdcd40802bd26db445": {
@@ -435136,7 +435136,7 @@
       "change": "58ced48b26013c7c5154586b484b5503a225afe71d7458f7b7eacec46ddb6502"
     },
     "question/mcq-e6f1e4eac23c567a4fc25228": {
-      "change": "eb37d0c8113b4d3e8b593667073ecb238b66a1116443b69533b8504a5b397e32",
+      "change": "9ce22df8c93b5ab29bade556166016e9c40829873701c89e6019b4072a1469de",
       "issue": "explanation-contrast"
     },
     "question/mcq-e6f8098d395ff99d1bd7f305": {
@@ -435592,7 +435592,7 @@
       "change": "fa62970abf32261b26b10e5ec40a4c4021420d62acb2025c13ce8363ce39ff21"
     },
     "question/mcq-eb9c7b03d9cd3c915d84c4fa": {
-      "change": "57d92d649758ea2091ac9a0c6cb5a3caa57ab004914b0f4f8898b633c6236a84",
+      "change": "1e887c0340943894268f7ddece2873926be117640fc3fe535321d7da6d96c230",
       "issue": "explanation-contrast"
     },
     "question/mcq-ebab75ef46efa1ab0af51a43": {
@@ -435637,7 +435637,7 @@
     },
     "question/mcq-ec1ec29961295cf8f9b08508": {
       "issue": "review-B7-mcq-ec1ec29961295cf8f9b08508",
-      "change": "ddc438319fd354b69403f416d91e09e84a5f1a52ea00cf3531b418d5a9bde725"
+      "change": "09280e0e24768c6fddddb5a60afc3e956553e3f6c2695e23f23da08b312c268c"
     },
     "question/mcq-ec34ac7a3e56cf417d7d53f4": {
       "issue": "lane-A/over-coverage-later",
@@ -436084,7 +436084,7 @@
       "change": "049c0a04616c26962d45dc67a5e06949c40686a47bbb02f22a1f0e8a6a6fdf39"
     },
     "question/mcq-f0b635142504fee468fc9dcc": {
-      "change": "6ef7291fed1399d9aebcbb3f0d6048f309094b2e3efbe53183f8b73c538c585d",
+      "change": "36fca48d0813672a062fca84621d9c8db0436726f1d12d8c21b3043da9e21699",
       "issue": "explanation-contrast"
     },
     "question/mcq-f0c69a890ab8404b71db0f31": {
@@ -436396,7 +436396,7 @@
       "change": "6149be7474c128a96f114daf1fac8a03f3f7c5d310a7b8aae3eb3183cb48fd56"
     },
     "question/mcq-f4552975d35f52a2deeae022": {
-      "change": "a05f929662d8f70971526262b585617f98687483fe8ae94e1222bd7221a7a2ab",
+      "change": "ad67e63bd79f9322b2e77c9cf899b9e25f77f88a1d2942f3bfc8c18fe3b0615c",
       "issue": "explanation-contrast"
     },
     "question/mcq-f456fa9711d13e958676e8c1": {
@@ -436476,7 +436476,7 @@
       "change": "2e060db2f1052bd8ae87e9f205a90620bff376bbb87b0a89b54ebc83800bd987"
     },
     "question/mcq-f556595337dab9b80a0af6b5": {
-      "change": "aff14ed03d808fb322b11c81e4c3c90b9eb20c5cf8ee593a3c8be6061e9807cf",
+      "change": "6e967e9c045f6a4636f2055791fbfc01bd5fd887d9e1d2167069443c6a92a1d7",
       "issue": "explanation-contrast"
     },
     "question/mcq-f55fcdf16887e85895bc2e10": {
@@ -436564,7 +436564,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-f63ee6f470a294e257ad3c07": {
-      "change": "2b86d0c97799ba212452f57b3fa781afe678286304f63a3e07a097bfc6d51131",
+      "change": "7f55566b769835672356dc293f343edfdba4aad998b343c42e6c0a1ddfd89bda",
       "issue": "explanation-contrast"
     },
     "question/mcq-f64678686f8db7af0ce8e2b2": {
@@ -436856,11 +436856,11 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-f99c558b606f319ef3086a72": {
-      "change": "81e611e78d4c1a5810b4f433428240c96fd0abf869d215ffa09890c9c34bd11f",
+      "change": "6bfbfdee037dfcc53a7628052c27ebd36bfc1cea4ab10655d423ce708c7d75c1",
       "issue": "explanation-contrast"
     },
     "question/mcq-f9a153176fff20a6b66d29a3": {
-      "change": "448a6f1eca07467320c7c81d79e5faf0aa29c6541020b17777a9c6bffbdeedce",
+      "change": "16b23848894bc1e021a472376a58e4a944fcf8e20500950c29972be818fa7689",
       "issue": "explanation-contrast"
     },
     "question/mcq-f9a24fcda06002dc5dd9baca": {
@@ -436884,7 +436884,7 @@
       "change": "1c2148d2fec8a47c71c368720dbe374372af62b0754e7aa694550b800113f4b3"
     },
     "question/mcq-f9e892b5075dd7e34fcffd08": {
-      "change": "8a3dd5c32556a8548b28b4c40a049103d0e548fb4b46409cfcdac44537a2227d",
+      "change": "03d2d4539492811d6f6e1c93a982cd59b2205bd9bcfb6777a6e838542f74f5ba",
       "issue": "explanation-contrast"
     },
     "question/mcq-f9e9b8fc1da8581521eb0168": {
@@ -437004,7 +437004,7 @@
       "change": "ff72e6d69b0e2e54055411e6dcb20e2be1bc6f6ef96ef9f0310a59266ae9d514"
     },
     "question/mcq-fbb65e87d527581315d89dd7": {
-      "change": "67aa25a6b1ae5b3aaa0058d0652c3dbe9a1bc8dbf7634333f1dd71f168dcea16",
+      "change": "4516970b4efc8572a8e15bfe9da35e87510708a88c257373b036e6d4fb2d6b7e",
       "issue": "explanation-contrast"
     },
     "question/mcq-fbd2add4a2d6a88a84c05e5a": {
@@ -443973,7 +443973,7 @@
     },
     "study/44s": {
       "issue": "C58",
-      "change": "c0984e52787c3fc67651a510346387ad2b9ebc28bc1eb3487e078bd5a524bed1"
+      "change": "655300349e19ff504f2e9d395f045765d1e23327ab9ffcfb9ddf757159e74686"
     },
     "study/45s": {
       "issue": "revision-2612/r1/45s",
@@ -447120,7 +447120,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-42ca88ba25928adb8ef5f8e8": {
-      "change": "6b1d1b7299159a6623d4e23566a21583b84c5107fbf53bc109282fea9eb65688",
+      "change": "b75612a3749eacd6526a5bab0b701ba16237e8787d233370b58e23a6bc07f14e",
       "issue": "explanation-contrast"
     },
     "question/mcq-7b5d4e08c648664a6211e2d4": {
@@ -447176,7 +447176,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-2c6f5ce47ff52aa0b2ec34b3": {
-      "change": "0beff49ebde8f4202254bc3c849267ba31886cb042994dc16b3b2764b29d96eb",
+      "change": "34ea8bc0941564dd4cb0c4eb77cac7058310812cf48b4253d40c15fadd21a487",
       "issue": "explanation-contrast"
     },
     "question/mcq-b6666f94371e8b0fc2b28032": {
@@ -447276,7 +447276,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6950c01efef46523ee980c8c": {
-      "change": "755c4da137c2784b16abf87375500043cb8639832ff8b94f43debd3483c71a09",
+      "change": "ff70840295475c45f67b27e881cfe177eaf1e4a538497ecddf3a9c406d46c0d7",
       "issue": "explanation-contrast"
     },
     "question/mcq-94bdb2ba9372fef80bfd3783": {
@@ -447480,7 +447480,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ebbce4e7b686591af4859df0": {
-      "change": "200a7fe14213bd88006a266f3bb75eed4791c670e90932d95cbbef029b6c6f0b",
+      "change": "9fd36ba269422d3f3a7038780aa686e399db5f65edf694a2fe6cb7adfbb09b4c",
       "issue": "explanation-contrast"
     },
     "question/mcq-17b4d4b1fd2614bababaca6a": {
@@ -447496,7 +447496,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6b8fe8efbddf1a5eb79a49c3": {
-      "change": "c2373d51523d42a3136778113c71c276d59d9e586ed8595c87a53300adbb6fd1",
+      "change": "b1b7cea7114033332c0765df68c0f2d7c341edf538240e2a2a122963c50610cd",
       "issue": "explanation-contrast"
     },
     "question/mcq-e625ef24e8194c8bafe3b5fa": {
@@ -447508,11 +447508,11 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-bbdc8f23deb593ec06197157": {
-      "change": "349ae114a5716d3ea318843d6ed045b5b003d02fe2c7108003bb446e4e028df8",
+      "change": "21ee99f86d07c962a402ace45c0664dea9ea22143319cef25a3da8e4111e6d4a",
       "issue": "explanation-contrast"
     },
     "question/mcq-8156db221ae040e30d41f894": {
-      "change": "abd30af8a979b7c931642527e921e151b47a911fd88cf9ad486eca0fd1fb3c7b",
+      "change": "800bd31099bc9fff0c235ba63f696d256892ed3480c5a53456ebbea8ef477642",
       "issue": "explanation-contrast"
     },
     "question/mcq-ee25f27dccba5ab1539ff290": {
@@ -447552,7 +447552,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ea7d684a79ddfa6a8b554b5e": {
-      "change": "9bbea4b393fd5c9c84a37352f14952e08c94fdec1b9a809d23bb89e44b8417eb",
+      "change": "a47ead668db59c4494a1d890e99ae99c1e8c6c3ed6885943d72a3e462257c5e6",
       "issue": "explanation-contrast"
     },
     "question/mcq-6490b7fc39763482cfece0d4": {
@@ -447580,7 +447580,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ed44760d42dc25eb37a63384": {
-      "change": "620122af75ccec81178c9266a7b40167aa0e91dad635d4652b512a63e214442c",
+      "change": "5033adaf99d181d30416061f0a5d1d86c9408c07535fe61d55572f2f5c00b44a",
       "issue": "explanation-contrast"
     },
     "question/mcq-1f4d2619334a9181f0470c9a": {
@@ -447644,11 +447644,11 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-86a124f5995b1267aadc337d": {
-      "change": "c3cf1d8a2ce5597f168ef381b711180ea7c6ba991f026bb3e6155bd5c6abdbc6",
+      "change": "0f820ced1fa964817315540661552aca077bbbfe183811f8058197a7110663ab",
       "issue": "explanation-contrast"
     },
     "question/mcq-293e57bc334efbf29512f510": {
-      "change": "af4e290077e9f495e5986d41bd2b24332b0945f40ec6c49eca7764d67ac849c8",
+      "change": "785d90d2a157a88f258858424c7a0f4e326d197ef6e8025c4e100d5158e9a15d",
       "issue": "explanation-contrast"
     },
     "question/mcq-2366bdbedb1f213792952392": {
@@ -447656,7 +447656,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-1787f551c27f4865f33c86c7": {
-      "change": "ea561e885f93eb220caac0e44534e53ca8301fc41b8b99bf7f347bd16af3834e",
+      "change": "0469488c3fb46a8fa29035f1fd4ddd81e2ca33c879d0af13d0412dd82d72055f",
       "issue": "explanation-contrast"
     },
     "question/mcq-1ec0bb834b548f78bacfe640": {
@@ -447680,7 +447680,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-a1266da6573711534b616d73": {
-      "change": "b2b13655de5474610812df1960878dfef1321c4308f0cdbef91d0ba51fed8008",
+      "change": "6383c1851dd16a0793006239f02da3087b4c7cf3f88be837fcf7783b4387b52e",
       "issue": "explanation-contrast"
     },
     "question/mcq-ab6cf2394826b50cf8804401": {
@@ -447708,15 +447708,15 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-efdcc0b52f5bb25ca9fe2821": {
-      "change": "0e1556801286d19297cc660a71edeb0d5351448180f9eb4bb3eacda36a79804d",
+      "change": "ea1a6639dd4bef5fd5dc91422c821ac4222183a48e93c16eb7ebe7aca0968e14",
       "issue": "explanation-contrast"
     },
     "question/mcq-12e40830f2b4b0de3f8cb5cb": {
-      "change": "d0c02ce14c3d6fbeda3a9b531273cd0b58e2464f483f61bd3517dbf7099b2840",
+      "change": "c179dc9ddabce413d22e0ce4f63dc06848e4efb07f285e950f15242d1a8a00df",
       "issue": "explanation-contrast"
     },
     "question/mcq-ba2c2e5758161cc53ba6a168": {
-      "change": "3beb49977499fc4834daa7fc260076861a254fc8c123e47e7cd38dc7b3143bf9",
+      "change": "e8628b9dbc7833d38303e23474da44d61c7dce71dafcc984afcdcac7a41fad43",
       "issue": "explanation-contrast"
     },
     "question/mcq-41e7d88c76fb95a3e46507f9": {
@@ -447728,7 +447728,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-bd7fcb21f32c8ae3389c00a0": {
-      "change": "5fe239640d118955f9bb97041ed2a74f38fa290b7c5cf9205e3374349f5ed399",
+      "change": "93ea8b4520e43932bcd8b95ac2b4392a5cff2bb95539cc07499616f1b7c7c509",
       "issue": "explanation-contrast"
     },
     "question/mcq-6c87fd27d359b9bdf3630c3b": {
@@ -447864,7 +447864,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-02fdc28066410ddf81702f65": {
-      "change": "c0119870fedbfa84441509631fdd236ed793bed26c592f4056ffa242f5da3be2",
+      "change": "421ca59c67f44cc8579f0cd3afe6cedeedebef12e895c5759d91abd8a4b81a7c",
       "issue": "explanation-contrast"
     },
     "question/mcq-8526e55308f14f25347a602d": {
@@ -447924,7 +447924,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-519cdb7ea36c694d53765be7": {
-      "change": "73292292f94414ef970005edff0cb3437d4e71a2238e92666b1dfc593d700566",
+      "change": "1ef7a94427eb04eb56e42c5f7abd072a3cb66a2dcd9cb76b4a16759829cfe109",
       "issue": "explanation-contrast"
     },
     "question/mcq-cd481df485de28e8cd667a77": {
@@ -448052,7 +448052,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-8c1e41ea57be71fad0f36b75": {
-      "change": "e088f2ed5830cd96f76c38ec7501d88d08bd25b3572476aef525ee30d3f22fe4",
+      "change": "c09c6bf60fb60f4fb3a1fe7dea9b0fdf60644ce14227166a99b35dd0c040c0f2",
       "issue": "explanation-contrast"
     },
     "question/mcq-d0731c955c195a0214498bb7": {
@@ -448128,7 +448128,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-499e675422ba06aec3a3f3ab": {
-      "change": "07fd111996e5d746cc172fb7a832176b4a411ed1e688029090b6e2964a2bb7fd",
+      "change": "0732c99b741864dee5c212734dfaf24c82bb1f5b479506b4a921acb43ab44cdb",
       "issue": "explanation-contrast"
     },
     "question/mcq-5e6f604228ef0950f30de95a": {
@@ -448136,7 +448136,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-a7a300b9703c5d6665033b48": {
-      "change": "a73707ae1be866d196765babed69f07b02513333d0a5d13a97f38be41b03e177",
+      "change": "65a9fb58a9e219bec951df8c4ed40667295d876fa008f6e86bc6df343fabf1c4",
       "issue": "explanation-contrast"
     },
     "question/mcq-72becbbac8fad71fc6ce7dd8": {
@@ -448168,7 +448168,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-5bc562a530c54e9cf3785608": {
-      "change": "2e34dcfb4747ca507cf02cab5cd1aa26b371b4cdc1a56daf819adc19e23048e4",
+      "change": "b0a15e4668450f602c6ef1bfcbff4f15bc797fddb7a84e38320cd000ec9da953",
       "issue": "explanation-contrast"
     },
     "question/mcq-8f590ac96994596d2798384f": {
@@ -448320,7 +448320,7 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-82abfec849245abd5528e584": {
-      "change": "bc6ce3f553034e092ced77d33f34b5097dccf70dba11d1eff44a178a0f9ad8de",
+      "change": "04eb4f5eb937147a66a4bc817af01c97d9a822967485e4d821806ab36d18908d",
       "issue": "explanation-contrast"
     },
     "question/mcq-f7cc05d441b8d1735d351b99": {
@@ -448386,6 +448386,10 @@
     "question/mcq-c446135241037365dce14a4a": {
       "change": "cbff334d70e541f6905c9d0e9084755d2999bbf9e43f6512b93550b0201f0a71",
       "issue": "explanation-contrast"
+    },
+    "question/mcq-9f27149a671822f501496ad1": {
+      "issue": "labels/mcq-9f27149a671822f501496ad1",
+      "change": "cc16663c363afc90f9691f78db339e4436e42bf39fd7480c5c89ada881596ade"
     }
   }
 }

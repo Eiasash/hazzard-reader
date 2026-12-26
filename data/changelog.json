@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1062",
+      "date": "2026-12-26",
+      "changes": [
+        "About 530 more practice explanations: the finding that decides stands first, and each choice says when it would be the right one.",
+        "About 280 answers now open the passage that explains the decision, in place of the top of a page.",
+        "58 practice questions moved to the exam topic they belong to."
+      ]
+    },
+    {
       "version": "v1061",
       "date": "2026-12-26",
       "changes": [
