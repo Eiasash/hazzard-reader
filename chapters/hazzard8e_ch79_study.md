@@ -40,7 +40,7 @@ Systolic pressure (SBP) predicts cardiovascular risk more strongly than diastoli
 
 - Markedly higher office than home readings suggest **white-coat hypertension**. Check it with careful home readings on a calibrated device, or with 24-hour monitoring.
 - Normal clinic readings can hide high blood pressure at home. Suspect it especially with a clinic pressure just below the limit and organ damage, such as left ventricular hypertrophy or proteinuria. Consider combination treatment if home readings confirm **masked hypertension**, in addition to lifestyle change<span class="study-source-link"> (Harrison 22e, p. 2135)</span>.
-- The limit at home is also 130/80 mm Hg<span class="study-source-link"> (Harrison 22e, p. 2135)</span>.
+- The limit at home: **130/80** mm Hg by the American rule<span class="study-source-link"> (Harrison 22e, p. 2135)</span>, **135/85** in the Israeli paper<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>.
 
 ### What to check at the start
 
@@ -95,10 +95,10 @@ The papers asked one case at two ages: an independent woman with osteoporosis, a
 
 **Why not the other answers**
 
-- **No treatment, because her risk is low.** At 140/90 mm Hg or more a drug is given whatever the risk<span class="study-source-link"> (AHA/ACC, 2025)</span>.
-- **No thiazide, because of osteoporosis.** Thiazides improve bone mineral density.
-- **Doxazosin as the first drug.** Alone, it is only for men whose prostate symptoms it may relieve.
-- **A systolic goal below 120.** The goal is below 130 mm Hg. For some at high risk, 120 may be considered.
+- **“Her risk is low, so no drug”:** wrong, because at 140/90 mm Hg or more a drug is given whatever the risk<span class="study-source-link"> (AHA/ACC, 2025)</span>.
+- **“Osteoporosis, so no thiazide”:** wrong, because thiazides improve bone mineral density.
+- **“Doxazosin first”:** wrong, because alone it is only for men whose prostate symptoms it may relieve.
+- **“A systolic goal below 120”:** wrong, because the goal is below 130 mm Hg. For some at high risk, 120 may be considered.
 
 ### Lifestyle
 
@@ -132,7 +132,8 @@ Hazzard prefers a **thiazide-type drug** for most older patients, because it low
 
 | He also has | Choose | Avoid, or take care |
 | --- | --- | --- |
-| Myocardial infarction | **ACE inhibitor**: it improves survival after an infarction with a weak heart, heart failure or an anterior infarct.<br>Consider it in all with coronary disease and hypertension. | Keep his β-blocker |
+| Myocardial infarction | **ACE inhibitor**: it improves survival after an infarction with a weak heart, heart failure or an anterior infarct.<br>Consider it in all with coronary disease and hypertension.<br>**Keep his β-blocker.** | — |
+| Angina | β-blocker or CCB: each eases the angina too<span class="study-source-link"> (AHA/ACC, 2023)</span> | Verapamil or diltiazem together with a β-blocker |
 | Heart failure | ACE inhibitor or ARB | With low ejection fraction:<br>Verapamil<br>Diltiazem<br>Amlodipine does not treat it |
 | Type 2 diabetes | ACE inhibitor or ARB | β-blocker |
 | Kidney disease with proteinuria | ACE inhibitor or ARB: less proteinuria, kidney function preserved | Watch potassium, creatinine |
@@ -197,7 +198,7 @@ Non-dihydropyridines (verapamil, diltiazem) cause bradycardia, heart block, and 
 
 **β-Blockers are not first-line therapy** for uncomplicated hypertension at age 60 or older. They prevent stroke less well than the other classes<span class="study-source-link"> (Harrison 22e, p. 2143)</span>. Reserve them for compelling indications such as prior MI, coronary disease, or selected systolic dysfunction.
 
-A year after an infarction you may reconsider the β-blocker, but not with an ejection fraction below 50%, angina, arrhythmia, hypertension or spontaneous coronary dissection<span class="study-source-link"> (AHA/ACC, 2023)</span>.
+A year after an infarction you may reconsider the β-blocker, but not with an ejection fraction below 50%, angina, arrhythmia, uncontrolled hypertension or spontaneous coronary dissection<span class="study-source-link"> (AHA/ACC, 2023)</span>.
 
 Hazzard's seven cautions: COPD, peripheral artery disease, heart block, glucose intolerance, type 2 diabetes, hyperlipidemia and depression.
 
@@ -236,7 +237,7 @@ With extensive comorbidity and limited life expectancy, agree on an individual g
 | Dementia | Treat him like a frail patient, not like the independent one. | Aim for about **140–150/70–80 mm Hg** and check the standing BP <span class="study-source-link">(p. 5)</span>. |
 | Marked dependence with cognitive decline | Decide for each patient. | Go by the symptoms, the other illnesses and the number of drugs <span class="study-source-link">(p. 5)</span>. |
 
-The paper's general rule is stricter than at age 65 to 79: do not go below 120/70<span class="study-source-link"> (p. 8)</span>.
+**The paper gives two lower limits:** 120/60 at age 65 to 79<span class="study-source-link"> (p. 3)</span>, and 120/70 as its general rule<span class="study-source-link"> (p. 8)</span>.
 
 If SBP stays high, DBP around 60 is acceptable cautiously after excluding coronary ischemia<span class="study-source-link"> (p. 8)</span>.
 
