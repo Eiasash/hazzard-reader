@@ -2,6 +2,24 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1039",
+      "date": "2026-12-26",
+      "changes": [
+        "After a past paper question, the study link takes you to the sentence or table row that explains the choice.",
+        "New highlights on iPhone show up as soon as you lift your finger.",
+        "Harrison review questions now flag seven places where the printed explanation can mislead. Two questions accept both supported answers."
+      ]
+    },
+    {
+      "version": "v1038",
+      "date": "2026-12-26",
+      "changes": [
+        "Flashcards: Again and Got it stay on the screen, however long the answer is.",
+        "Learning new cards no longer adds to the number of cards due today.",
+        "Clear them now says where the questions you got wrong stay: Questions & progress, under Wrong."
+      ]
+    },
+    {
       "version": "v1037",
       "date": "2026-12-26",
       "changes": [

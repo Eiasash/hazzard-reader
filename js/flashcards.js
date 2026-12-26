@@ -256,9 +256,11 @@ window.HazzardFlashcards = (() => {
     line.hidden=daily;
     if(!daily){
       const {due,done}=dailyProgress(catalog,records,HazzardReview.day());
-      line.hidden=!due.length&&!done;
+      const learning=session.order==='new';
+      line.hidden=!due.length&&(learning||!done);
       line.disabled=!due.length;
-      line.textContent=(due.length+done)+' due today · '+done+' done · '+due.length+' left';
+      // A new card he learns was never due: while he learns, the line names only what waits.
+      line.textContent=learning?due.length+' due today':(due.length+done)+' due today · '+done+' done · '+due.length+' left';
       line.onclick=()=>restart('due',due.slice(0,DUE_LIMIT),'all');
     }
     if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(HazzardHealth.plain(error,HazzardHealth.trouble.hooks)));

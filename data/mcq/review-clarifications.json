@@ -1,0 +1,33 @@
+{
+  "pq-0a2eb8fe0431df28": {
+    "note": "The printed explanation assumes fever, but the question never mentions it. An allergic reaction commonly causes hives without fever.",
+    "source": "Harrison review, ch. 21, opening contrast"
+  },
+  "pq-88a1db7643ee42ab": {
+    "note": "For fever of unknown origin, count a temperature of at least 38.3 °C on two or more occasions and illness lasting at least three weeks. The question here asks which test to do next.",
+    "source": "Harrison 22e, p. 149"
+  },
+  "pq-2eead04bd9fb8835": {
+    "note": "The printed key says E, but the explanation names prednisone, choice D. Both receive credit here. Prednisone is the treatment described for Sweet syndrome.",
+    "source": "Harrison 22e, Fig. 79-2, p. 584",
+    "alsoCredit": "Prednisone"
+  },
+  "pq-79ea9516ad729edf": {
+    "note": "The printed key calls C the exception. Its own table lists ampicillin with sulbactam as a preferred regimen for human bites. Do not learn C as an inappropriate treatment.",
+    "source": "Harrison review, Table III-17, both human bite rows"
+  },
+  "pq-27435f4df8cb1043": {
+    "note": "For adult Listeria meningitis, the chapter gives ampicillin 2 g IV every four hours. Assess kidney function separately. The question gives no clearance to justify the six-hour interval in the review.",
+    "source": "Harrison 22e, pp. 1121 and 1229"
+  },
+  "pq-50aafbd32856e093": {
+    "note": "The TIMI score counts at least two episodes of angina in 24 hours. Choice A says one episode, while the patient had at least two. Both A and the printed E receive credit here.",
+    "source": "Harrison 22e, Table 285-1, p. 2107",
+    "alsoCredit": "One anginal episode in 24 hours."
+  },
+  "pq-bef4ad571a906050": {
+    "table": "II-23",
+    "label": "Immune defects and infections in cancer patients",
+    "source": "Harrison 22e, pp. 578–579"
+  }
+}

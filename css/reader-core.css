@@ -1661,7 +1661,7 @@ body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-
 body #mcqViewport .practice-directory {display:flex;flex-direction:column;min-block-size:100%;padding-block-end:0}
 body #mcqViewport .practice-directory>.directory-results {flex:1 0 auto}
 /* Sticky, as the question footer: Safari on the iPhone clips a fixed row inside this scroller. */
-body #mcqViewport .practice-directory>.directory-tools {position:sticky;inset-block-end:0;z-index:2;display:flex;align-items:center;gap:8px;
+body #mcqViewport .practice-directory>.directory-tools {position:sticky;inset-block-end:-1px;z-index:2;display:flex;align-items:center;gap:8px;
   margin:0;padding-block:8px;background:var(--page)}
 body #mcqViewport .practice-directory>.directory-tools:not(:has(a:not([hidden]))) {display:none}
 body #mcqViewport .practice-directory>.directory-tools .directory-start {flex:1 1 auto;justify-content:center;min-height:48px}
@@ -1986,7 +1986,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   background:none;border:0;padding:0;margin:0;
 }
 #copy .memory-hook {margin-block:24px}
-#copy .memory-hook .memory-aid-label {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
+#copy .memory-hook :is(.memory-aid-label,strong.hook-heading) {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
 #copy .memory-hook .hook-heading {margin-block:var(--heading-gap) 0;padding:0;border:0;background:transparent}
 #copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
 #copy .reading-section-footer {margin:0 0 24px;padding:0;border:0}

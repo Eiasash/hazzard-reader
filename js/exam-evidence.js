@@ -998,11 +998,46 @@ window.HazzardEvidence = (() => {
     const query=[q.explanation?.split('\n\n')[0],reason||q.o?.[q.c]].filter(Boolean).join(' ')||q.q;
     return {locations:[...locations.values()],query};
   }
-  // The Harrison chapters that have a Summary of their own (manifest "H<n>s").
+  // A question can cite several unrelated passages. Address the teaching link
+  // and each original citation separately, by stable question ID and fragment.
+  let targetIndex,loadingTargets;
+  function teachingTargets(){
+    if(targetIndex)return Promise.resolve(targetIndex);
+    return loadingTargets ||= fetch('data/teaching-targets.json').then(response=>{
+      if(!response.ok)throw Error(HazzardHealth.trouble.examReferences);
+      return response.json();
+    }).then(index=>targetIndex=index).catch(()=>{loadingTargets=null;return {};});
+  }
+  function teachingLink(id,anchor,original=''){
+    const record=targetIndex?.[id]?.[anchor];
+    if(!record)return record===null?'':original;
+    const [chapter,mode]=record,study=anchor==='study-target';
+    const url=new URL(original||location.pathname,location.href);
+    url.searchParams.set('chapter',chapter);
+    url.searchParams.set('examBack','1');
+    url.searchParams.set(study?'studyQ':'citationQ',id);
+    url.searchParams.delete('evidenceKey');url.searchParams.delete('evidenceCue');
+    if(mode.startsWith('ima-harrison-'))url.searchParams.set('lawCard',mode);
+    else{
+      url.searchParams.delete('lawCard');
+      url.searchParams.set('focus',mode);
+    }
+    url.hash=anchor;
+    return url.search+url.hash;
+  }
+  function pointCitations(root,id){
+    const links=targetIndex?.[id];
+    if(!links)return;
+    for(const a of root.querySelectorAll('a[href*="#"]')){
+      const key=a.hash.slice(1);
+      if(key!=='study-target'&&Object.hasOwn(links,key))a.href=teachingLink(id,key,a.href);
+    }
+  }
+  // Load the chapter list and the destinations once for both practice and paper review.
   let harrisonSummaries=null;
   function summaryPages(){
-    return harrisonSummaries ||= Promise.resolve(window.HazzardManifest||fetch('manifest.json').then(r=>r.json()))
-      .then(m=>new Set((m?.chapters||[]).map(c=>String(c.number)).filter(n=>/^H\d+s$/.test(n))))
+    return harrisonSummaries ||= Promise.all([window.HazzardManifest||fetch('manifest.json').then(r=>r.json()),teachingTargets()])
+      .then(([m])=>new Set((m?.chapters||[]).map(c=>String(c.number)).filter(n=>/^H\d+s$/.test(n))))
       .catch(()=>{harrisonSummaries=null;return new Set();});
   }
   // The one "Chapter summary" target of an explanation (question screens and the past-paper review): the Summary passage
@@ -1012,6 +1047,7 @@ window.HazzardEvidence = (() => {
   function summaryTarget(q,{chapters=[],pages=[],readPage=0,passages={},harrison=new Set(),ref=q.officialReference}={}){
     const mapped=ref?.harrisonChapters?.map(n=>'H'+n+'s').find(n=>harrison.has(n));
     const id=window.HazzardMCQ?.currentId?.(q.id)||q.id;
+    if(Object.hasOwn(targetIndex?.[id]||{},'study-target'))return teachingLink(id,'study-target');
     if(mapped){
       // The summary is Harrison 22e. Older paper page numbers and Hazzard
       // references cannot locate a passage in it. chapterTop is the fallback.
@@ -1044,5 +1080,5 @@ window.HazzardEvidence = (() => {
     const passage=direct||target.extraReadLinks?.find(link=>link.page&&link.kind==='support')?.href||'';
     return {studyHref,readingHref:studyHref||passage};
   }
-  return {readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,questionReading,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
+  return {teachingTargets,teachingLink,pointCitations,readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,questionReading,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
 })();
