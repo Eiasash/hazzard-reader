@@ -318,7 +318,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Morning stiffness | Osteoarthritis: it typically clears within 30 minutes.<br>More than an hour suggests inflammatory arthritis. | <span class="study-source-link"><a href="?chapter=52#p781">p. 781</a></span> · <span class="exam-chip">2024</span> |
-| Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
+| Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. Now usually at most 3 to 4 a year in one joint. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
 | Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
 | Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
 | Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |

@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1049",
+      "date": "2026-12-26",
+      "changes": [
+        "711 practice questions have a new explanation: the answer and its reason first, then for each choice when it would have been right.",
+        "In 28 chapters a Revision row that taught only the exam's rule now also says what is done today, in a few words beginning with Now. Examples: no lumbar puncture after a normal CT in the first 6 hours of a thunderclap headache, ultrasound before a temporal artery biopsy, eGFR limits for starting metformin.",
+        "Chapters that gave two answers to one question now agree or name each other: walking with claudication, delirium after a hip fracture, the zoster vaccine and A1C in poor health.",
+        "Reporting suspected abuse now begins with whom it is about, and visual acuity stands in meters with the American value beside it."
+      ]
+    },
+    {
       "version": "v1048",
       "date": "2026-12-26",
       "changes": [

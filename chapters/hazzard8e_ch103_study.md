@@ -426,7 +426,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
+| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Now 30 mg for 1 week, then 60 mg.<br>Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
 | Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1652">p. 1652</a></span> |
 | Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
 | Fibromyalgia criteria | Widespread pain for at least 3 months.<br>Widespread pain index 7 or more with symptom severity 5 or more, or index 3 to 6 with severity 9 or more. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a></span> |
