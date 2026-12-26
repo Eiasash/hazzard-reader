@@ -443,8 +443,8 @@ function tableTitle(table,wrap,scan,above,chapter){
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
-const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PSA PSP REM SD SOAP SPECT SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
-const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
+const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
+const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Clostridium Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
 tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
@@ -453,16 +453,21 @@ for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQ
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
-const upperHeaderWord=/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?![\p{L}\p{N}])/gu;
+const upperHeaderWord=/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?:[’']S)?(?![\p{L}\p{N}])/gu;
+// Names of more than one word keep their capitals.
+const tableCaptionPhrases=['Hartford Hospital','Women’s Health and Aging Study','Diagnostic and Statistical Manual of Mental Disorders','International Society for the Study of Vulvovaginal Disease','CASES approach','who insist'].map(name=>[new RegExp(name,'iu'),name]);
 function sentenceCaseHeading(text){
   const firstAt=text.search(/\p{L}/u);
-  return text.replace(upperHeaderWord,(word,offset)=>{
-    const keep=tableCaptionInitials.has(word)||/\d/.test(word)||
-      word.length<=2&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
+  const plain=text.replace(upperHeaderWord,(printed,offset)=>{
+    const own=/[’']S$/.exec(printed)?.[0].toLowerCase()||'',word=own?printed.slice(0,-2):printed;
+    const longName=/^[A-Z]{8,}-\d+$/.test(word);
+    const keep=tableCaptionInitials.has(word)||/\d/.test(word)&&!longName||
+      word.length<=2&&!own&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE|VS)$/u.test(word);
     const prefix=word.split('-')[0];
     const value=tableCaptionNames.get(word)||(keep?word:word.includes('-')&&tableCaptionInitials.has(prefix)?prefix+word.slice(prefix.length).toLowerCase():word.toLowerCase());
-    return offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value;
-  });
+    return (offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value)+own;
+  }).replace(/(?<=\d)(?:ST|ND|RD|TH)(?![\p{L}\p{N}])/gu,end=>end.toLowerCase());
+  return tableCaptionPhrases.reduce((line,[found,name])=>line.replace(found,name),plain);
 }
 function columnFootnote(cell){
   return [...cell.querySelectorAll('sup')].map(s=>s.textContent).join(',');
