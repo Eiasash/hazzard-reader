@@ -640,7 +640,7 @@
     "study-target": [
       "H79s",
       "full",
-      "clinically unstable septic shock hypotension altered mental"
+      "the keyed choice combines removal with vancomycin"
     ]
   },
   "mcq-26395cd7bc1ac5981b1b7da5": {
@@ -1222,7 +1222,7 @@
     "study-target": [
       "62s",
       "full",
-      "a disturbance of gait or balance urinary incontinence and cognitive deficits"
+      "when the ct shows no new blood the next step is a lumbar puncture that drains csf"
     ]
   },
   "mcq-45749d681803996f9d8c2392": {
@@ -1369,7 +1369,7 @@
     "study-target": [
       "H80s",
       "full",
-      "at autopsy 50 of symptomatic cases nonmalignant"
+      "malignant effusion fluid cytology usually establishes the diagnosis"
     ]
   },
   "mcq-4bd44c1b63181235607f0841": {
@@ -1613,7 +1613,7 @@
     "study-target": [
       "H433s",
       "full",
-      "flicker or trace contraction no joint movement"
+      "movement against gravity not against resistance"
     ]
   },
   "mcq-57cdb2efe7340e88c6c80a52": {
@@ -1662,7 +1662,7 @@
     "study-target": [
       "H133s",
       "full",
-      "acute pwid health care nve vancomycin gentamicin"
+      "late pve 1 year instead of culture negative nve therapy vancomycin ceftriaxone or ampicillin sulbactam"
     ]
   },
   "mcq-5acee2d958c3195d8016f799": {
@@ -1761,9 +1761,9 @@
   },
   "mcq-5e41e7a32048963dcee0a671": {
     "study-target": [
-      "articles",
+      "99s",
       "full",
-      "screen cognition from age 65 at the first visit"
+      "at most 2 chronic illnesses besides diabetes no impaired adl"
     ]
   },
   "mcq-5e5f55bf19cc80f1c05a891f": {
@@ -3351,7 +3351,7 @@
     "study-target": [
       "H133s",
       "full",
-      "acute pwid health care nve vancomycin gentamicin"
+      "culture negative subacute nve no prior antibiotics vancomycin ceftriaxone or ampicillin sulbactam doxycycline"
     ]
   },
   "mcq-b0f7ab1d00cb03ea73d29af6": {
@@ -3379,7 +3379,7 @@
     "study-target": [
       "H70s",
       "full",
-      "bacteria streptococcus pneumoniae leading haemophilus influenzae and"
+      "infections peak in the first three years"
     ]
   },
   "mcq-b1a4b7a2d538b16a7f2e9b81": {
@@ -3666,7 +3666,7 @@
     "study-target": [
       "H438s",
       "full",
-      "do not award the abcd"
+      "score for 3 month stroke risk after tia"
     ]
   },
   "mcq-c683f6b6321774521ac19a3f": {
@@ -4115,7 +4115,7 @@
     "study-target": [
       "76s",
       "full",
-      "spironolactone and eplerenone benefit nyha class ii"
+      "carvedilol metoprolol succinate bisoprolol"
     ]
   },
   "mcq-df7467a91c55e65d07e6d730": {
@@ -4196,7 +4196,11 @@
     ]
   },
   "mcq-e21515dd83a262fc0568e173": {
-    "study-target": null
+    "study-target": [
+      "76s",
+      "full",
+      "thiamine can help a patient with heart failure who takes a diuretic"
+    ]
   },
   "mcq-e2505429368dfde81cea15ac": {
     "study-target": [
@@ -17208,6 +17212,357 @@
       "59s",
       "full",
       "complex tasks may take longer or require a list"
+    ]
+  },
+  "mcq-b50ef7b89d34aea2228e11f4": {
+    "study-target": [
+      "1s",
+      "full",
+      "low protein diets relative to other macronutrients commonly produce the longest animal lifespan"
+    ]
+  },
+  "mcq-20ec42c28a8afefb8a0ba9b1": {
+    "study-target": [
+      "107s",
+      "full",
+      "systemic lupus erythematosus sle pooled relative risk 2 10"
+    ]
+  },
+  "mcq-e2f476b23df1d76c68961d12": {
+    "study-target": [
+      "107s",
+      "revision",
+      "likelier with prodromal or severe pain a severe rash or ophthalmic zoster not with an intercostal site"
+    ]
+  },
+  "mcq-79f5aabcf9100a6621351cea": {
+    "study-target": [
+      "108s",
+      "full",
+      "rsv is clinically indistinguishable from influenza despite typically milder fever and more prominent wheezing"
+    ]
+  },
+  "mcq-4022e7f03af5b3eaeb7ba769": {
+    "study-target": [
+      "104s",
+      "full",
+      "if records cannot confirm prior vaccination treat the patient as unvaccinated and vaccinate"
+    ]
+  },
+  "mcq-0a63b1fdce0707c8e2c49e60": {
+    "study-target": [
+      "55s",
+      "full",
+      "when a patient falls using a rollator first watch how they steer brake and lock it safely"
+    ]
+  },
+  "mcq-bcae0dab35a2e9279066d221": {
+    "study-target": [
+      "55s",
+      "full",
+      "aspiration can be silent in up to a third of the patients with dysphagia"
+    ]
+  },
+  "mcq-f36a867b1cc82a728769c382": {
+    "study-target": [
+      "55s",
+      "full",
+      "the patient holds it in the hand opposite the bad leg"
+    ]
+  },
+  "mcq-a7281baa9e47a1ae8a80819e": {
+    "study-target": [
+      "67s",
+      "full",
+      "dementia causes progressive disability with physical symptoms comparable to advanced cancer"
+    ]
+  },
+  "mcq-48a5d49ae2033ae5ac32e7a1": {
+    "study-target": [
+      "72s",
+      "full",
+      "spikes stands for setting perception invitation knowledge emotions and strategy and summary"
+    ]
+  },
+  "mcq-6885558109e8e77f5cee7a87": {
+    "study-target": [
+      "9s",
+      "full",
+      "a nonfluent patient who repeats accurately has transcortical motor rather than broca aphasia"
+    ]
+  },
+  "mcq-7a1406b4b7eebfa0139f33f4": {
+    "study-target": [
+      "9s",
+      "full",
+      "swaying or falling when eyes close corrected when eyes open is a positive sign"
+    ]
+  },
+  "mcq-03212a29c6c5136df49162da": {
+    "study-target": [
+      "93s",
+      "full",
+      "biopsy is mandatory before treating suspected keratinocyte carcinoma"
+    ]
+  },
+  "mcq-5967f5970f29d909cde6fe19": {
+    "study-target": [
+      "94s",
+      "full",
+      "these findings indicate renal anemia rather than prosthetic valve hemolysis"
+    ]
+  },
+  "mcq-8432a911588b7f8c2a392455": {
+    "study-target": [
+      "H133s",
+      "full",
+      "routine colonoscopy alone does not warrant endocarditis prophylaxis"
+    ]
+  },
+  "mcq-ed2a0da2f8ae215035e5f7ec": {
+    "study-target": [
+      "H136s",
+      "full",
+      "crp is elevated in 100 and esr in 98"
+    ]
+  },
+  "mcq-fdc8c662ef0d9ba8cca8ec07": {
+    "study-target": [
+      "H142s",
+      "full",
+      "classic viral encephalitis csf demonstrates lymphocytic predominance"
+    ]
+  },
+  "mcq-7593edb2a1e3694c0322514e": {
+    "study-target": [
+      "H18s",
+      "full",
+      "the 22nd edition uses age over 50 for tumor fracture or aneurysm"
+    ]
+  },
+  "mcq-c481ae0c879aa89cfc6a7097": {
+    "study-target": [
+      "articles",
+      "ima-harrison-22e-ch23",
+      "diabetes and acquired or hereditary amyloidosis are listed causes"
+    ]
+  },
+  "mcq-235a744b6fd4b73d0c43befc": {
+    "study-target": [
+      "H247s",
+      "full",
+      "hypercalcemia and digitalis can shorten the qt interval"
+    ]
+  },
+  "mcq-7884b93c164e119c34fa0ca5": {
+    "study-target": [
+      "H285s",
+      "full",
+      "nitroglycerin is contraindicated in right ventricular infarction"
+    ]
+  },
+  "mcq-650b82d5eabb65bc0e75f6ac": {
+    "study-target": [
+      "H286s",
+      "full",
+      "stable self terminating vt prioritize urgent primary pci"
+    ]
+  },
+  "mcq-50bd99fe129b98545fb2a618": {
+    "study-target": [
+      "H314s",
+      "full",
+      "distributive",
+      "distributive"
+    ]
+  },
+  "mcq-719f2a5a1968c48e7786228a": {
+    "study-target": [
+      "H319s",
+      "full",
+      "confirm suspected proteinuria quantitatively with a timed 24 h urine"
+    ]
+  },
+  "mcq-64093ba091c33962019fbf0d": {
+    "study-target": [
+      "H321s",
+      "full",
+      "fractional excretion of sodium fena"
+    ]
+  },
+  "mcq-edb56cc276c9ff8b92f5efb3": {
+    "study-target": [
+      "H321s",
+      "full",
+      "nsaids block vasodilatory prostaglandins and raise afferent resistance"
+    ]
+  },
+  "mcq-0102d7d6e5b1cbbe232c2184": {
+    "study-target": [
+      "H382s",
+      "full",
+      "nonspecific elevated by advanced age infection malignancy"
+    ]
+  },
+  "mcq-7e29198920ca95a14795d359": {
+    "study-target": [
+      "H436s",
+      "full",
+      "post event muscle aching"
+    ]
+  },
+  "mcq-061a9c2d5ed0ac98d4dcc4e2": {
+    "study-target": [
+      "H51s",
+      "full",
+      "ulcer active bleeding or visible vessel"
+    ]
+  },
+  "mcq-ff165e579599efa7428a1709": {
+    "study-target": [
+      "H51s",
+      "full",
+      "clean based ulcers do not need cautery or 48 hour iv ppi"
+    ]
+  },
+  "mcq-4c63596ac17af5fe30a92887": {
+    "study-target": [
+      "H56s",
+      "full",
+      "polydipsia uosm 100 mosm kg"
+    ]
+  },
+  "mcq-58a04b283657962e9f907d32": {
+    "study-target": [
+      "H56s",
+      "full",
+      "low solute intake cachectic older adult eating poorly una 10 20"
+    ]
+  },
+  "mcq-ca9751d3f6b173e4c9ea6fad": {
+    "study-target": [
+      "H56s",
+      "full",
+      "never mix intravenous kcl into a dextrose containing solution"
+    ]
+  },
+  "mcq-94ca023ca886f4441d3756ee": {
+    "study-target": [
+      "H58s",
+      "full",
+      "add 2 5 mmol l to the measured ag for each g dl of albumin below 4 5 g dl"
+    ]
+  },
+  "mcq-a404384acf5a3f4a03d0ef23": {
+    "study-target": [
+      "H69s",
+      "full",
+      "inherited antithrombin deficiency along with protein c s deficiency and factor v leiden causes deep vein thrombosis"
+    ]
+  },
+  "mcq-1c457e2c35edb938216dfc20": {
+    "study-target": [
+      "H80s",
+      "full",
+      "release from tumor cells lowers calcium"
+    ]
+  },
+  "mcq-2c7d999fca2f3dbc8f8a510d": {
+    "study-target": [
+      "H80s",
+      "full",
+      "uric acid potassium and phosphate rise while calcium falls"
+    ]
+  },
+  "mcq-73c9baa6d74aee065ba7d780": {
+    "study-target": [
+      "H80s",
+      "full",
+      "uric acid potassium and phosphate rise while calcium falls"
+    ]
+  },
+  "mcq-3929e741ee0d01c333a58865": {
+    "study-target": [
+      "43s",
+      "full",
+      "the escitalopram is the one that raises his risk of falls"
+    ]
+  },
+  "mcq-4cd9324a98a56ce5a20d1d9d": {
+    "study-target": [
+      "43s",
+      "full",
+      "anticoagulants such as apixaban"
+    ]
+  },
+  "mcq-57c4cc79fa07a7e570f0a73b": {
+    "study-target": [
+      "43s",
+      "full",
+      "expedited surgery on the first eye"
+    ]
+  },
+  "mcq-8bb3225a8c4eb0919527c5c1": {
+    "study-target": [
+      "43s",
+      "full",
+      "weak"
+    ]
+  },
+  "mcq-04094d640ab7256b38fe0c81": {
+    "study-target": [
+      "62s",
+      "full",
+      "vi abducens and vii in the lower pons"
+    ]
+  },
+  "mcq-0ed5d2ae800de06734a63b64": {
+    "study-target": [
+      "62s",
+      "full",
+      "a right stroke gives neglect of the left side"
+    ]
+  },
+  "mcq-76c3fe4d0034388d48825975": {
+    "study-target": [
+      "62s",
+      "full",
+      "broca aphasia is the most common type after a left mca stroke"
+    ]
+  },
+  "mcq-61c1dacfc6182349c975f40d": {
+    "study-target": [
+      "76s",
+      "full",
+      "cardiac resynchronization therapy crt"
+    ]
+  },
+  "mcq-81577a261d274597c2f04b65": {
+    "study-target": [
+      "76s",
+      "full",
+      "the accepted answer is to stop digoxin for a time then restart at a lower dose"
+    ]
+  },
+  "mcq-d6f42ab8d1be3a2ddc5790b8": {
+    "study-target": [
+      "76s",
+      "full",
+      "hydralazine with isosorbide dinitrate"
+    ]
+  },
+  "mcq-eb45fa8e6fd33a1b05b2b1d4": {
+    "study-target": [
+      "76s",
+      "full",
+      "for refractory hfref a left ventricular assist device lvad improves symptoms exercise tolerance quality of life and survival"
+    ]
+  },
+  "mcq-eab9b27c6d0193e1d23c6a83": {
+    "study-target": [
+      "99s",
+      "full",
+      "the kidney clears part of the insulin so the dose must often be cut substantially"
     ]
   }
 }
