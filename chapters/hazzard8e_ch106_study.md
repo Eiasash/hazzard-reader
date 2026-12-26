@@ -517,9 +517,9 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 - **הערכה חוזרת והוצאה (סעיפים 2.5, 3.2.2):** צנתר סביב ניתוח מומלץ להוציא בתוך **24 שעות**; חובה להעריך ולתעד נחיצות הצנתר **אחת ליום בבתי חולים כלליים** ו**אחת לשבוע לפחות במוסדות לאשפוז ממושך**. בחשד ל־CAUTI כשצנתר נמצא **מעל שבועיים** ועדיין יש התוויה להמשכו — **מחליפים את הצנתר ונוטלים תרבית מהצנתר החדש לפני תחילת אנטיביוטיקה** (סעיף 2.5.3).
 - **אמצעים שיש להימנע מהם (סעיף 2.7):** אין לבצע **סקירה או טיפול בבקטריוריה אסימפטומטית (ASB)** למעט בהריון, במושתלי כליה ולפני פעולות אורולוגיות חודרניות (סעיפים 2.7.2–2.7.3); אין לתת אנטיביוטיקה סיסטמית מונעת ל־CAUTI ואין לבצע שטיפות צנתר/שלפוחית.
 
-**Antimicrobial resistance in Israeli uropathogens and *E. coli* bacteremia.** Community systemic antibiotic use in Israel remains high at **781** dispensations per 1,000 adults/year in 2025 across three health funds (HMOs) ([QICH 2025, slide 106](https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf)), driving substantial local resistance relevant to empiric UTI therapy in older Israelis:
+Community systemic antibiotic use in Israel remains high at **781** dispensations per 1,000 adults/year in 2025 across three health funds (HMOs) ([QICH 2025, slide 106](https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf)), driving substantial local resistance relevant to empiric UTI therapy in older Israelis:
 
-### Resistance in Israel
+**Antimicrobial resistance in Israeli uropathogens and *E. coli* bacteremia.**
 
 | Israeli surveillance / cohort | Sample & setting | Key resistance & clinical findings |
 |---|---|---|
