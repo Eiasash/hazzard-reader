@@ -453,33 +453,23 @@ Use mass spectrometry to type the amyloid deposit and distinguish light-chain di
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| ~20% | Myeloma cases secreting light chains only (serum protein electrophoresis may miss them) | 2025 |
-| <800/µL | Absolute neutrophil count cutoff in the Revised International Prognostic Scoring System (IPSS-R) for myelodysplastic syndromes (MDS) | 2024 |
-| <30 g/L | In monoclonal gammopathy of undetermined significance (MGUS), the serum M-protein stays below this. There is no CRAB damage (high calcium, renal failure, anemia, bone lesions). | <span class="exam-chip">2023</span> |
-| <10% | In MGUS, clonal plasma cells in the marrow stay below this. | <span class="exam-chip">2023</span> |
-| 90 mg | Intravenous pamidronate dose for myeloma bone protection | 2021 |
-| ≥5 × 10⁹/L | Monoclonal B-lymphocytes on flow cytometry diagnosing chronic lymphocytic leukemia (CLL) | 2020 |
-| ≤2%, >2–<5%, 5–10%, >10% | IPSS-R marrow blast risk cutoffs in MDS | — |
-| <500 mU/mL | Serum erythropoietin cutoff supporting erythropoiesis-stimulating agent (ESA) therapy in MDS | — |
-| >1 y | Minimum expected survival to start iron chelation in MDS | — |
-| <2 mo | Median survival of untreated acute myeloid leukemia (AML) | — |
-| 10,000/µL | In acute promyelocytic leukemia (APL), at this white-cell count or lower, give all-trans retinoic acid (ATRA) with arsenic. Above it, give ATRA with an anthracycline. | — |
-| <10% | Chronic-phase chronic myelogenous leukemia (CML) has fewer blasts than this. | — |
-| <11 g/dL | Hemoglobin cutoff for CLL Rai Stage 3 | — |
-| <100,000/µL | Platelet cutoff for CLL Rai Stage 4 | — |
-| 2 cycles | Stop bleomycin after 2 cycles in older patients with Hodgkin lymphoma | — |
-| 6–12 mo (~1%/y) | MGUS monitoring interval and annual progression rate | — |
-| ≥30 g/L or ≥500 mg/24 h | Smoldering myeloma serum or 24-h urine M-protein cutoff | — |
-| 10%–<60% | Smoldering myeloma marrow plasma cell range | — |
-| 3–6 mo (50% in 5 y) | Smoldering myeloma monitoring and 5-y progression risk | — |
-| ≥10% + CRAB | Multiple myeloma: marrow plasma cells plus organ damage | — |
-| ≥60% | Myeloma-defining biomarker: clonal marrow plasma cells | — |
-| Ratio ≥100 | A ratio of involved to uninvolved free light chains (FLC) this high is a myeloma-defining event. | — |
-| >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
-| 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
-| 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
+| MGUS, not yet myeloma | Monoclonal gammopathy of undetermined significance: serum M-protein below 30 g/L and clonal plasma cells below 10%.<br>No CRAB damage: calcium, renal, anemia, bone. | <span class="study-source-link">p. 1502, p. 1503</span> · <span class="exam-chip">2023</span> |
+| Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
+| What scores risk in MDS | The revised score (IPSS-R) for myelodysplastic syndromes (MDS) uses cytogenetics, marrow blasts and blood counts.<br>A neutrophil count below 800/µL counts. A big spleen does not. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Diagnosing CLL | Chronic lymphocytic leukemia (CLL) needs monoclonal B lymphocytes of 5 × 10⁹/L or more on flow cytometry. | <span class="study-source-link"><a href="?chapter=95#p1490">p. 1490</a></span> · <span class="exam-chip">2020</span> |
+| Poor outlook in older adults with AML | Unfavorable cytogenetics and acute myeloid leukemia (AML) after MDS are more frequent.<br>Untreated, median survival is under 2 months. | <span class="study-source-link"><a href="?chapter=95#p1487">p. 1487</a></span> · <span class="exam-chip">2025</span> |
+| Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells 60% or more, light-chain ratio 100 or more.<br>Or over 1 MRI lesion of 5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |
+| Lymphoma translocations | Burkitt: t(8;14).<br>Follicular: t(14;18).<br>Mantle cell: t(11;14). | <span class="study-source-link"><a href="?chapter=95#p1493">p. 1493</a></span> · <span class="exam-chip">2023</span> |
+| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Denosumab 120 mg in renal impairment. | <span class="study-source-link"><a href="?chapter=95#p1504">p. 1504</a></span> · <span class="exam-chip">2021</span> |
+| Treating acute promyelocytic leukemia (APL) | Start all-trans retinoic acid (ATRA) at once on suspicion.<br>White cells 10,000/µL or less: add arsenic. Above: add an anthracycline. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
+| Smoldering myeloma | M-protein of 30 g/L or more, urine 500 mg a day, or 10% to under 60% plasma cells.<br>Monitor every 3 to 6 months. About 50% progress within 5 years. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
+| Advanced Rai stages of CLL | Stage III: hemoglobin below 11 g/dL.<br>Stage IV: platelets below 100,000/µL. |  |
+| MGUS follow-up | Every 6 to 12 months. About 1% a year progress. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
+| Red cell support in MDS | An erythropoiesis drug helps most with serum erythropoietin below 500 mU/mL.<br>Start iron chelation if expected survival is over 1 year. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> |
+| Chronic phase of CML | In chronic myelogenous leukemia (CML), blasts are under 10%.<br>Blast phase means 20% or more. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
+| Bleomycin in Hodgkin | Older patients stop it after 2 cycles, to protect from lung toxicity. | <span class="study-source-link"><a href="?chapter=95#p1500">p. 1500</a></span> |
 
 Table 95-1 (p. 1485): points for each IPSS-R variable in myelodysplastic syndromes; read platelets and neutrophils in thousands per microliter.
 

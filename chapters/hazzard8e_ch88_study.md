@@ -401,35 +401,23 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 17% to 25% | This share of patients with cancer has depression. It is highest in lung cancer and in older patients. | <span class="exam-chip">2025, 2024</span> |
-| 5q−, 7q− | These karyotypes mean a poor prognosis in the acute myeloid leukemia (AML) of older adults, which often follows a myelodysplastic syndrome. | <span class="exam-chip">2025</span> |
-| 18–24 months | Typical first-line ADT response in metastatic prostate cancer (not curative; Ch. 90) | 2022 |
-| 60%–70% / >50% | ADT PSA normalization (60–70%) and measurable regression (>50%) (Harrison 22e) | 2022 |
-| **~10 y / >10 y** | Screening time to benefit: breast and colorectal (~10 y), PSA (>10 y) (Ch. 11) | 2022 |
-| 0.4%–0.5%/year | Annual progression of Barrett esophagus to esophageal adenocarcinoma (Harrison 22e) | 2021 |
-| 2.5-fold | Prostate cancer risk with 1 first-degree relative (greatest if relative <65 y) (Harrison 22e) | 2020 |
-| About 10% | This share of prostate cancers is hereditary. The genes are BRCA1/2, HOXB13 or ATM. | <span class="exam-chip">2020</span> |
-| <5 years | Life expectancy where routine cancer screening is unlikely to benefit and may cause net harm | — |
-| G8 ≤14 / 17 | A score of 14 or less shows a risk profile and calls for full CGA. The G8 itself takes 2–3 minutes. |
-| GFI ≥4 / 15 | A score of 4 or more shows a risk profile and calls for full CGA. |
-| VES-13 ≥3 / 10 | A score of 3 or more shows vulnerability and calls for full CGA. |
-| Abbreviated geriatric assessment (aCGA) | A depression score (GDS) of 2 or more calls for the full scale. Any impairment in daily activities calls for the full ADL and IADL lists. A cognitive score of 6 or less calls for the full MMSE. | — |
-| CARG score | In older adults, it gives the risk of severe toxicity from chemotherapy. It is 30% at 0–5 points, 52% at 6–9 points and 83% at 10–19 points. | — |
-| CRASH score | A low score carries a 7% risk of hematologic and a 33% risk of nonhematologic toxicity. A high score carries 100% and 93%. | — |
-| About 20 percentage points (Mohile). 10.1 percentage points (Li). | Absolute reductions in severe toxicity with CGA-guided management in GAP70+ and GAIN, respectively | <a class="study-source-link" href="?chapter=88#p1388">p. 1388</a> |
-| 10% to 15% | In older patients the effect of radiation on normal tissue may be this much stronger. | — |
-| 4 to 6 months | Hormonal therapy may be given this long with external-beam radiotherapy in intermediate-risk prostate cancer. | — |
-| 70% to 80% | This share of breast tumors in older patients is estrogen-receptor positive. | — |
-| T-score <−2.0 | A patient on an aromatase inhibitor needs bone therapy below this T-score. Bone therapy is also for a T-score below −1.5 with 1 more risk factor, or for 2 or more risk factors. |
-| Stem cell transplantation (SCT) and age | Allogeneic SCT was historically limited to people under 50. Autologous SCT has been done in fit patients over 70. | — |
-| Up to 50% | This share of patients gets delirium after an allogeneic stem cell transplantation. | — |
-| About 5 months | Asking about symptoms routinely and treating them can lengthen survival by this much, with no change in the cancer treatment. | — |
-| 50%–90% / 60%–70% | Cancer pain affects 50%–90% with advanced disease and about 60%–70% of those in active treatment. |
-| One in three | This share of the hospitalized older patients in the HELP study died in severe pain. | — |
-| 40%–90% / 19%–80% | Cancer fatigue affects 40%–90% during treatment and 19%–80% after it. |
-| Nearly 40% | This share of the caregivers of older adults with cancer has other illnesses. They often call their own health fair or poor. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening and life expectancy | Benefit takes about 10 years for breast and colorectal cancer, over 10 for PSA.<br>With under 5 years of life expectancy, or severe nursing-home disability, benefit is unlikely. | <span class="study-source-link"><a href="?chapter=11#p158">Ch. 11, p. 158</a>, <a href="?chapter=88#p160">p. 160</a></span> · <span class="exam-chip">2022</span> |
+| Antidepressant for a patient with cancer | First choice: a selective serotonin reuptake inhibitor (SSRI).<br>Mirtazapine helps mood, appetite and sleep together.<br>Avoid paroxetine, which is anticholinergic. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Nausea in advanced cancer | First choice: metoclopramide or haloperidol.<br>Then olanzapine or methotrimeprazine. | <span class="study-source-link">MASCC, 2021</span> · <span class="exam-chip">2024</span> |
+| Androgen deprivation in prostate cancer | First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%.<br>It is linked to later dementia. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
+| Leukemia in older adults: poor prognosis | In acute myeloid leukemia (AML), a preceding myelodysplastic syndrome is frequent.<br>So are the poor karyotypes 5q− and 7q−. | <span class="study-source-link"><a href="?chapter=88#p1385">p. 1385</a></span> · <span class="exam-chip">2025</span> |
+| Barrett esophagus | A risk factor for adenocarcinoma of the esophagus.<br>About 0.4% to 0.5% a year turn into cancer. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
+| Family risk of prostate cancer | The risk rises 2.5-fold with one affected first-degree relative.<br>About 10% is hereditary: BRCA1/2, HOXB13 or ATM. | <span class="study-source-link">Harrison 22e, p. 695, <a href="?chapter=90#p1409">Ch. 90, p. 1409</a></span> · <span class="exam-chip">2020</span> |
+| Screens that call for a full assessment | G8: 14 or less, out of 17.<br>Groningen Frailty Indicator (GFI): 4 or more.<br>Vulnerable Elders Survey (VES-13): 3 or more. | <span class="study-source-link"><a href="?chapter=88#p1389">p. 1389</a></span> |
+| CARG chemotherapy toxicity score | 0 to 5 points: 30% severe toxicity.<br>6 to 9 points: 52%. 10 to 19 points: 83%. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
+| CRASH chemotherapy toxicity score | Low score: 7% hematologic and 33% nonhematologic toxicity.<br>High score: 100% and 93%. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
+| Acting on the geriatric assessment | Severe toxicity fell by about 20 percentage points in one trial.<br>It fell by 10.1 points in another. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
+| Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Or 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
+| Asking about symptoms | Routine assessment and treatment can lengthen survival by about 5 months. | <span class="study-source-link"><a href="?chapter=88#p1391">p. 1391</a></span> |
+| How common depression is with cancer | 17% to 25% have it, most often with lung cancer and in older patients.<br>Check thyroid, vitamin B12, calcium and liver tests first. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Cancer pain and fatigue | Pain: 50% to 90% of patients with advanced disease.<br>Fatigue: 40% to 90% during treatment. Exercise helps. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>
