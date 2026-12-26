@@ -10211,19 +10211,14 @@
         "title": "IWG 2024: AD is a clinical-biological construct",
         "direction": "ltr",
         "bullets": [
-          "Core position: Alzheimer disease requires both an established clinical phenotype and positive pathophysiological AD biomarkers, opposing the Alzheimer’s Association 2024 purely biological definition.",
-          "Clinical diagnosis requires a recognized clinical phenotype plus supportive biomarkers (CSF, amyloid or tau PET, or validated plasma assays such as p-tau217 once approved), covering both prodromal AD (MCI without loss of function) and dementia (with loss of function).",
-          "Common clinical phenotypes are amnestic syndrome of the hippocampal type, logopenic aphasia, and posterior cortical atrophy; uncommon phenotypes include corticobasal syndrome and behavioral or dysexecutive variants.",
-          "A cognitively normal person with positive AD biomarkers—isolated brain amyloidosis, amyloidosis with tauopathy limited to medial temporal regions, or a positive fluid phospho-tau marker—is classified as asymptomatic at risk for AD, not as having AD.",
-          "Presymptomatic AD is reserved for rare near-deterministic states: APP, PSEN1, or PSEN2 mutations; Down syndrome; APOE ε4 homozygosity with SORL1 loss of function; or amyloid PET positivity together with neocortical tau PET positivity. The June 2026 exam tested this distinction directly by identifying a cognitively normal 56-year-old with Down syndrome as presymptomatic AD.",
-          "For an amyloid-positive man aged 65 the estimated lifetime risk of Alzheimer dementia was 21.9%, about 1.7 times that of an amyloid-negative peer. In research cohorts about 17% with isolated amyloid positivity progressed to mild cognitive impairment over six years. Among amyloid-positive individuals with positive tau positron emission tomography without regional stratification, 35% progressed over seven years. Neocortical tau spread carries greater risk.",
-          "IWG recommends against routine diagnostic biomarker testing in cognitively normal people (including those with subjective cognitive decline) outside research.",
-          "The Alzheimer’s Association allows a biological diagnosis on the basis of an abnormal Core 1 test with adequate diagnostic accuracy. Both groups discourage routine diagnostic testing in cognitively normal people. For phase 3 prevention trials, the IWG requires evidence of clinical benefit and describes biomarker endpoints as a possible implication of the biological definition.",
-          "Clinical update: the FDA cleared the Lumipulse plasma p-tau217/β-amyloid 1-42 ratio in May 2025 as an aid for evaluating cognitive decline in symptomatic adults aged ≥50 in specialized care (and Roche Elecsys pTau217 in August 2026 for age ≥55); interpret results alongside clinical findings, not for screening asymptomatic people or stand-alone diagnosis. A February 2026 Class 2 recall affected specific Lumipulse reagent lots causing falsely elevated ratios."
+          "Counseling about future risk and risk reduction can be useful even when a diagnostic workup is inappropriate."
         ],
         "sources": [
           {
             "document": "Alzheimer Disease as a Clinical-Biological Construct (IWG Recommendation, JAMA Neurology), 2024"
+          },
+          {
+            "document": "Lumipulse K242706, recall 217941 and Elecsys K261686 · FDA"
           }
         ],
         "questions": [
@@ -10241,17 +10236,7 @@
         "title": "VASCOG-2-WSO 2025: vascular cognitive impairment and dementia",
         "direction": "ltr",
         "bullets": [
-          "Terminology (84% Delphi consensus across 3 rounds of 49–54 experts, ≥75% threshold, endorsed by the World Stroke Organization): vascular cognitive impairment and dementia (VCID) is the umbrella term, with mild vascular cognitive impairment (vaMCI) for the mild level and vascular dementia (VaD) for the major level.",
-          "Vascular dementia is the second most common dementia, accounting for 15–20% of cases, and cerebrovascular disease contributes to up to 75% of all dementias.",
-          "Mild cognitive impairment requires cognitive concern plus a modest objective deficit in at least one domain, typically 1–2 SD below norms (3rd–16th percentile), with preserved instrumental ADLs (even if requiring more effort or compensation).",
-          "Dementia requires cognitive concern plus a clear and significant deficit in at least one domain on objective testing—typically ≥2 SD below appropriate norms (<3rd percentile) and/or below estimated premorbid functioning on formal neuropsychological testing, or an equivalent level on clinical evaluation including cognitive screening—that interferes with independence (at least needing help with IADLs such as finances or medications) apart from physical deficits.",
-          "Six DSM-5-based cognitive domains are assessed: attention and processing speed, executive function, learning and memory, language, perceptual-motor function, and social cognition.",
-          "A stroke-related decline typically begins abruptly and persists beyond three months. Several strokes can produce a stepwise or fluctuating course. Without a clinical stroke or transient ischemic attack, subcortical ischemia can produce a gradual decline in attention, processing speed or executive function. Memory difficulty often affects encoding or retrieval. Mood changes, apathy and gait or balance problems can accompany this pattern.",
-          "Neuroimaging evidence (MRI preferred; at least one required, using STRIVE-2 definitions): multiple infarcts or a single extensive or strategic infarct (such as thalamic); at least two lacunes outside the brainstem (or one if strategic or paired with extensive white-matter hyperintensities); extensive confluent white-matter hyperintensities (such as Fazekas 2–3, or periventricular 3 and/or deep 2–3); or intracerebral hemorrhage (one if large, lobar, or strategic, or at least two). Microbleeds, cortical superficial siderosis, and cerebral amyloid angiopathy (Boston 2.0) are supportive only and not sufficient on their own.",
-          "Key updates from VASCOG-1: gait disturbance and urinary frequency did not reach consensus as diagnostic criteria because they are too nonspecific (although gait-balance disorders remain noted as common supportive clinical features); major depression was removed as an exclusion; AD and Lewy body biomarkers were added to identify alternative or coexisting pathology; the post-stroke threshold of beyond 3 months was retained without consensus for changing it (3 months 39%, 6 months 30%); and subtypes such as post-stroke dementia, subcortical ischemic VaD, and multi-infarct dementia were replaced by ischemic, hemorrhagic, or mixed.",
-          "Alternative or coexisting etiologies are suggested by an insidious AD-like onset without matching vascular lesions, an early prominent movement disorder (Lewy body disease), absent or minimal cerebrovascular disease on imaging, AD biomarkers (CSF or plasma Aβ42:40, p-tau181, p-tau217, amyloid PET, or AD mutations/APOE ε4 homozygosity), or DLB biomarkers (DaT imaging or CSF α-synuclein seed amplification).",
-          "Probable vascular cognitive impairment and dementia requires a compatible clinical syndrome supported by neuroimaging or genetic evidence of cerebrovascular disease. Possible disease applies when the clinical criteria are met but supporting evidence is unavailable. For mixed disease, establish both causes and identify the more salient one. In June 2026 Q65 the accepted answer was mixed dementia. The stem reports carrier status, while the article specifically lists two copies of the apolipoprotein E ε4 allele as a supportive clue.",
-          "Preclinical or at-risk VCID is a new category mainly for research and prevention: significant incidental cerebrovascular disease on imaging meeting neuroimaging criteria, without cognitive concern or MCI/dementia, supported by vascular risk factors."
+          "Gait problems can accompany vascular cognitive impairment but are too nonspecific to diagnose it. Major depression no longer automatically excludes the diagnosis."
         ],
         "sources": [
           {
@@ -10279,17 +10264,7 @@
         "title": "AA 2024: biological diagnosis and staging of AD",
         "direction": "ltr",
         "bullets": [
-          "Biological definition: Alzheimer disease is defined by its underlying neuropathologic biology, separate from the clinical syndrome. An abnormal, sufficiently accurate Core 1 biomarker can establish AD even without symptoms, whereas a clinical phenotype alone cannot establish AD biology.",
-          "Core 1 biomarkers cover amyloid (A) and early-changing phosphorylated/secreted tau (T1: p-tau217, p-tau181, p-tau231), including hybrid ratios. Diagnostic modalities include amyloid PET, CSF Aβ42/40, CSF p-tau181/Aβ42, CSF t-tau/Aβ42, and accurate plasma assays; not every assay in this class meets diagnostic accuracy standards. The June 2026 exam tested Core 1 identification directly, with elevated plasma p-tau217 defining Core 1 AD pathology.",
-          "Diagnostic accuracy requirement: at least 90% accuracy against an accepted reference standard in the intended-use population, with qualifying plasma assays performing equivalently to approved CSF assays; plasma p-tau217 and %p-tau217 are highlighted as leading tests.",
-          "Core 2 biomarkers (T2) track later-changing tau pathology—including tau PET, MTBR-tau243, and other tau fragments such as p-tau205. They aid biological staging and prognosis alongside Core 1, a negative Core 2 result does not rule out early AD, and several fluid markers remain less validated.",
-          "Biological PET stages (all four are amyloid-positive): stage A is amyloid-positive and tau PET-negative; stage B shows medial-temporal tau uptake; stage C shows moderate neocortical tau uptake; and stage D shows high neocortical tau uptake.",
-          "A positive Core 1 fluid assay establishes biological stage A or higher, but cannot alone distinguish PET stages A through D; tau PET is needed to separate them. Fluid-only A–D staging remains conceptual and is not interchangeable with PET staging.",
-          "Clinical stage 0 is asymptomatic, genetically determined AD (autosomal-dominant AD or Down syndrome-associated AD) with normal biomarkers; clinical stage 1 is asymptomatic with positive biomarkers. APOE risk alleles alone are neither diagnostic nor a disease stage.",
-          "Stage 2 requires a change from baseline within the past one to three years, persisting at least six months. Subjective decline, subtle decline within normal test limits or a new unexplained neurobehavioral change can qualify. Stage 3 requires objectively impaired performance with preserved independence, even if complex tasks take longer. June 2026 Q73 accepted both stages. A Montreal Cognitive Assessment score of 23/30 requires interpretation against appropriate norms.",
-          "Clinical stage 4 is mild dementia with impaired instrumental ADLs and independent basic ADLs; clinical stage 5 is moderate dementia needing help with basic ADLs; clinical stage 6 is severe dementia with complete dependence in basic ADLs.",
-          "Integrated staging pairs the clinical number with the biological letter (for example, 3B). Clinical and biological severity can diverge because of copathology or cognitive reserve; stage 0 has no A–D biological combination.",
-          "Although AD can be diagnosed biologically in cognitively unimpaired individuals, the workgroup recommends against clinical biomarker testing in asymptomatic people outside observational or therapeutic research. Clinical biomarker testing is intended for symptomatic patients as an adjunct to evaluation and does not replace assessing other contributors."
+          "A positive result does not exclude another contributor to cognitive decline. Look for a second cause when symptoms are worse than the scans suggest."
         ],
         "sources": [
           {
@@ -10317,22 +10292,14 @@
         "title": "Dementia Prevention and Treatment · JAMA Intern Med 2024",
         "direction": "ltr",
         "bullets": [
-          "The 2024 review found no conclusive randomized evidence that modifying risk factors, singly or together, prevents dementia. Treating these risks can still improve general health. In June 2026 Q16 the key distinction was between an estimated attributable fraction and a proven reduction in dementia incidence.",
-          "Twelve modifiable risk factors account for an estimated 39.7% of dementia risk: less education, hearing loss, traumatic brain injury, hypertension, alcohol intake >21 units/week, obesity (BMI ≥30), smoking, depression, social isolation, physical inactivity, diabetes, and air pollution. This is an attributable-risk estimate, not a proven intervention effect.",
-          "In SPRINT MIND the systolic blood pressure target below 120 versus below 140 mm Hg produced a 17% lower point estimate for probable dementia, without statistical significance. Mild cognitive impairment and the combined outcome of mild cognitive impairment or dementia declined significantly. The review found no convincing prevention benefit from statins or aspirin.",
-          "Hearing intervention and diet trials: despite observational support, a 3-year hearing-intervention trial found no overall cognitive benefit, and a 3-year MIND diet trial found no difference in global cognition or dementia-related MRI changes.",
-          "Exercise can improve cognition. Smoking cessation was associated with lower dementia risk in observational data. The two-year Finnish trial combining diet, exercise, cognitive training and cardiovascular risk management improved cognition but was too short to establish dementia prevention. A personalized multidomain trial showed modest gains in cognition, risk factors and quality of life.",
-          "Symptomatic AD drugs: donepezil and the rivastigmine patch are indicated for mild-to-severe AD dementia; oral rivastigmine and galantamine for mild-to-moderate AD dementia; and memantine (an NMDA antagonist) for moderate-to-severe AD dementia. Benefits are modest, with persistent cognitive benefit for cholinesterase inhibitors and delayed institutionalization and reduced caregiver burden with both classes.",
-          "Common adverse effects of cholinesterase inhibitors are GI upset, weight loss, vivid dreams, bradycardia, and syncope, plus contact dermatitis with the rivastigmine patch. Memantine adverse effects include dizziness, confusion, anxiety, blood-pressure changes, diarrhea, and agitation.",
-          "Anti-amyloid antibodies target MCI or mild dementia due to AD. Lecanemab and donanemab slowed cognitive and functional decline by 27–40% versus placebo (roughly a 5-month delay), which does not guarantee a sustained, clinically meaningful gain for every patient; aducanumab efficacy was inconclusive. Clinical update: FDA approved donanemab in July 2024 and updated dosing in July 2025 to monthly stepwise IV titration (350, 700, 1,050, then 1,400 mg from infusion 4) to reduce early ARIA, with baseline MRI and monitoring MRIs before infusions 2, 3, 4, and 7.",
-          "Pre-treatment eligibility workup includes cognitive testing to exclude moderate or severe dementia, confirmation of elevated brain amyloid, APOE ε4 genotyping, and baseline brain MRI; a prior macrohemorrhage or >4 microhemorrhages excludes starting treatment, and regular infusions plus serial surveillance MRIs add substantial treatment burden.",
-          "ARIA-E (edema) and ARIA-H (hemorrhage or superficial siderosis) increase sharply with APOE ε4 carriage, especially homozygosity. About 70% of ARIA cases are asymptomatic, while symptomatic cases present with confusion, headache, seizures, or focal neurologic signs; close clinical and MRI monitoring is essential—especially during the first 5 months—and any abrupt neurologic change warrants urgent evaluation with MRI. Clinical update: the July 2026 lecanemab label allows weekly subcutaneous (500 mg) or IV initiation, requiring baseline MRI plus monitoring MRIs at 1, 2, 3, and 6 months (first follow-up before IV dose 3 or SC dose 5).",
-          "For behavioral and psychological symptoms of dementia, start with non-drug care using the DICE framework (Describe, Investigate, Create, Evaluate) to uncover medical, caregiver, and environmental triggers. Caregiver skills training, psychoeducation, and tailored activities have the most consistent evidence for reducing symptoms and caregiver distress.",
-          "For persistent distress or danger, define a target symptom and a time limit for any drug trial. Review psychoactive drugs started for behavior and consider stopping ineffective ones before adding another. The review advises continuing cholinesterase inhibitors and memantine during this assessment and reviewing drugs for preexisting psychiatric disorders separately. Most psychotropics can increase falls, and antipsychotics increase mortality risk."
+          "For persistent distress or danger, define a target symptom and a time limit for any drug trial."
         ],
         "sources": [
           {
             "document": "Dementia Prevention and Treatment: A Narrative Review (Reuben et al., JAMA Internal Medicine), 2024"
+          },
+          {
+            "document": "Kisunla prescribing information §§2.2–2.3 · FDA withdrawn accelerated approvals, Aduhelm, 1 November 2024"
           }
         ],
         "questions": [
@@ -10350,24 +10317,7 @@
         "title": "Age-Related Hearing Loss · NEJM 2024",
         "direction": "ltr",
         "bullets": [
-          "Pathophysiology and presentation: progressive loss of nonregenerating cochlear hair cells degrades sound encoding into neural signals; hearing declines from early adulthood, especially at high frequencies. Typical age-related loss is gradual and bilateral without a clear trigger; trouble understanding speech in noise usually appears before trouble in quiet, and family members often notice before the patient does.",
-          "Strongest risk factors: older age, lighter skin color (reflecting lower cochlear melanin, which is protective), male sex, and noise exposure. Diabetes, smoking, and hypertension may also contribute via microvascular injury to cochlear vessels.",
-          "Clinically significant hearing loss becomes more common and more severe with age. Its prevalence nearly doubles each decade and exceeds two thirds among adults aged 60 or older in the review.",
-          "Evaluation separates four components that can overlap: the incoming speech signal (degraded by distance, background noise, and reverberation), conductive hearing, sensorineural hearing, and central auditory processing (impaired by cognitive decline, traumatic brain injury, or attention disorders).",
-          "Initial office assessment uses history and otoscopy to find treatable conductive causes such as otitis media or complete cerumen impaction. Ear drainage, abnormal otoscopy, persistent tinnitus, vertigo, fluctuating or asymmetric hearing, or sudden loss without a conductive cause calls for further workup or otolaryngology referral.",
-          "Sudden sensorineural hearing loss is urgent: refer to otolaryngology ideally within 3 days of onset, as earlier diagnosis and glucocorticoid therapy may improve recovery. It typically presents as acute painless unilateral loss with near-complete inability to hear or understand speech in that ear (annual incidence about 1 in 10,000, most often in adults aged ≥40).",
-          "Office screening tests such as whispered voice and finger rub have widely variable sensitivity and specificity; compatible age and symptoms without red flags support presumed age-related loss regardless of screening results. Smartphone apps can measure and track the four-frequency pure-tone average (PTA4), also known as the hearing number.",
-          "Diagnostic confirmation is calibrated audiometry by an audiologist in a sound-attenuating booth across 125–8000 Hz (lower thresholds mean better hearing). PTA4 averages thresholds at 500, 1000, 2000, and 4000 Hz, and bone-conduction and speech-understanding tests help separate conductive or central causes and guide rehabilitation.",
-          "WHO severity grades by better-ear PTA4: normal <20 dB; mild 20 to <35 dB (may impair speech in noise while quiet conversation stays clear); moderate 35 to <50 dB (difficulty in quiet as well); moderately severe 50 to <65 dB; severe 65 to <80 dB; profound 80 to <95 dB; and complete ≥95 dB.",
-          "Management focuses on communication, daily engagement, and safety, since no therapy restores lost hair cells. Reduce noise exposure, use hearing protection, speak face to face at arm’s length, minimize background noise and reverberation, use visual facial and lip cues, and consider internet calls or closed captions at any severity.",
-          "Hearing aids are the mainstay of treatment: amplification restores audibility, while directional microphones and digital processing improve the signal-to-noise ratio. A Cochrane review showed better hearing-specific and general quality of life, though devices cannot fully restore degraded peripheral sound encoding.",
-          "Over-the-counter hearing aids are designed for adults who perceive mild to moderate loss. Figure 2 illustrates a practical range of about 10–60 decibels for the four-frequency average. These device ranges overlap and do not define severity grades.",
-          "Prescription hearing aids are fitted by a hearing professional and deliver higher output suited for all levels of hearing loss (commonly across PTA4 20–90 dB), paired with everyday communication strategies.",
-          "Consider cochlear implant evaluation when the four-frequency average is generally at least 60 decibels in one or both ears and hearing aids still provide inadequate speech understanding. June 2026 Q39 gave 70 decibels in the better ear. The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary.",
-          "Dementia link: mid- and late-life hearing loss is a major potentially modifiable dementia risk factor (estimated at 8% of cases in the 2020 Lancet Commission); proposed mechanisms—increased cognitive load, brain atrophy, and social isolation—remain hypotheses explaining an observational association.",
-          "In the ACHIEVE trial (adults aged 70–84 with hearing loss), hearing aids plus audiologic support versus health education did not reduce 3-year cognitive decline in the overall cohort, but a prespecified sensitivity analysis in participants at higher baseline risk showed 48% less cognitive decline (−0.211 versus −0.402 SD units), with no effect in lower-risk healthy volunteers; longer follow-up is needed.",
-          "Screening guidelines: the 2021 USPSTF found insufficient evidence to recommend screening asymptomatic adults aged ≥50, leaving testing for symptomatic patients to clinical judgment. Clinical update: AAO-HNSF (2024) recommends screening adults aged ≥50 at healthcare encounters and obtaining or referring for audiometry when screening suggests hearing loss.",
-          "Practical clinical approach: exclude conductive causes and otolaryngology red flags, counsel the patient and family on communication, social engagement, and potential cognitive effects, and—guided by patient preference—offer audiologist evaluation, a reputable hearing-aid retailer, smartphone self-testing, and discussion of OTC options."
+          "The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary."
         ],
         "sources": [
           {
@@ -10388,11 +10338,7 @@
         "title": "AGS Beers Criteria 2023: medication risks and alternatives",
         "direction": "ltr",
         "bullets": [
-          "The American Geriatrics Society (AGS) Beers Criteria apply from age 65 in ambulatory, hospital and institutional care, excluding hospice and end-of-life care. Use them to guide shared decisions about individual medicines.",
-          "Antipsychotics increase the risk of stroke, cognitive decline and death in dementia. Exceptions include schizophrenia, bipolar disorder, Parkinson disease psychosis, adjunctive treatment of major depression and short-term antiemetic use. For behavioral symptoms of dementia or delirium, avoid them unless documented nondrug measures have failed or the patient threatens substantial harm. If used, periodically attempt dose reduction or withdrawal to reassess need.",
-          "Benzodiazepines, including clonazepam, increase delirium, fall, fracture and crash risk. Selected uses include seizure disorders, rapid eye movement sleep behavior disorder, benzodiazepine or alcohol withdrawal, severe generalized anxiety disorder and procedural anesthesia. Z-drugs have similar risks and offer little improvement in sleep onset or duration. For insomnia, start with cognitive behavioral therapy. Short-term alternatives include low-dose doxepin, ramelteon or an orexin antagonist.",
-          "Avoid paroxetine because it is strongly anticholinergic, sedating and can cause orthostatic hypotension. September 2024 Q94 accepted both paroxetine-associated delirium and serotonin syndrome with citalopram. Avoid scheduled proton pump inhibitors beyond eight weeks unless the patient is at high risk (for example, oral corticosteroids or chronic nonsteroidal anti-inflammatory drugs), has erosive esophagitis, Barrett esophagus or a hypersecretory condition, or has a demonstrated maintenance need.",
-          "For nonvalvular atrial fibrillation or venous thromboembolism, avoid starting warfarin if a direct oral anticoagulant is suitable and accessible. Continuing warfarin can be reasonable with good control, such as more than 70% of the time in range. Avoid long-term rivaroxaban when safer options exist. Use caution when choosing dabigatran over alternatives such as apixaban. Avoid clonidine as first-line hypertension treatment because of central nervous system effects, bradycardia and orthostatic hypotension."
+          "Use the criteria from age 65 in outpatient, hospital and residential care, excluding hospice and end-of-life care. Discuss the patient’s priorities before changing treatment."
         ],
         "sources": [
           {
@@ -10400,6 +10346,9 @@
           },
           {
             "document": "American Geriatrics Society Alternatives to Selected Medications in the 2023 AGS Beers Criteria (JAGS), 2025"
+          },
+          {
+            "document": "Celexa prescribing information §5.3, serotonin syndrome"
           }
         ],
         "questions": [
@@ -10460,13 +10409,7 @@
         "title": "Stroke Rehabilitation Clinician Handbook 2020: clinical consequences",
         "direction": "ltr",
         "bullets": [
-          "Anterior cerebral artery (ACA) infarction causes contralateral weakness and sensory loss affecting the leg more than the arm, often accompanied by abulia, urinary incontinence, and gait apraxia—tested directly in June 2023.",
-          "Middle cerebral artery (MCA) infarction affects the face and arm more prominently than the leg, with contralateral motor/sensory loss and homonymous hemianopsia; left-hemisphere MCA stroke causes aphasia in dominant-hemisphere patients (tested in June 2022), whereas right-hemisphere MCA stroke commonly produces left-sided neglect (tested in June 2025).",
-          "Spatial neglect is failure to respond or orient to stimuli opposite the lesion; it occurs most often after right-hemisphere stroke, disrupts eating, dressing, and navigation, and predicts poorer functional recovery.",
-          "Broca (nonfluent) aphasia pairs effortful, reduced speech output with relatively preserved comprehension and impaired repetition—tested in both June 2023 and September 2024.",
-          "Classify aphasia using fluency, comprehension, and repetition together: impaired repetition also occurs in conduction aphasia (where speech is fluent and comprehension is intact), whereas preserved repetition separates transcortical motor aphasia from Broca aphasia.",
-          "Apraxia is inability to carry out purposeful learned movements despite intact strength, mobility, sensation, coordination, and comprehension; left-hemisphere (especially left parietal) strokes commonly cause it, presenting as trouble dressing or using tools despite understanding commands (tested in September 2024).",
-          "Ipsilateral abducens (CN VI) palsy with contralateral hemiparesis localizes to the lower pons (Raymond syndrome); this crossed cranial-nerve and limb deficit separates it from midbrain and medullary syndromes (tested in June 2023)."
+          "Check that the patient understands and can move the limb before diagnosing apraxia."
         ],
         "sources": [
           {
@@ -10517,23 +10460,22 @@
             "reference": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Stroke rehabilitation · 2020 handbook"
       },
       {
         "id": "cited-lancet-dementia-2024",
         "title": "Lancet Commission 2024: dementia prevention, intervention and care",
         "direction": "ltr",
         "bullets": [
-          "Modifiable risk model: Lancet 2024 adds high LDL cholesterol and untreated vision loss to the earlier 12 risk factors, bringing the combined population-attributable fraction across 14 factors to about 45%—a population model of potentially modifiable risk, not a demonstrated >60% reduction from an intervention.",
-          "Hearing loss and high LDL cholesterol tie for the largest midlife share of potentially preventable dementia cases when rounded. Each has a weighted population-attributable fraction of about 7%.",
-          "Hearing aids: the commission recommends making hearing aids accessible to reduce dementia risk (tested in December 2021). In the ACHIEVE trial, hearing intervention showed no overall 3-year cognitive benefit across all participants, but the higher-risk ARIC subgroup had less cognitive decline—so observational associations with lower dementia risk should be distinguished from trial-proven prevention.",
-          "Smoking cessation lowers dementia risk compared with continuing to smoke, even when started later in life (tested in June 2022), although age-specific effects vary; Lancet 2024 classifies smoking as a midlife risk factor and encourages cessation.",
-          "Hypertension treatment: treating hypertension across midlife is recommended to prevent or reduce dementia risk (tested in June 2023); two meta-analyses of randomized trials found protective effects on cognition or dementia, while a shorter-duration analysis did not establish an effect on dementia incidence.",
-          "Genetics and modifiable risk: Lancet 2024 states that dementia risk remains modifiable regardless of APOE ε4 status and that multicomponent approaches may benefit both higher- and lower-genetic-risk groups. Note for the exam: the June 2025 exam credited the statement that APOE ε4 risk cannot be reduced by external intervention."
+          "Address several risk factors together in people with either high or low genetic risk."
         ],
         "sources": [
           {
             "document": "Dementia Prevention, Intervention, and Care: Report of the Lancet Standing Commission (Livingston et al., The Lancet), 2024"
+          },
+          {
+            "document": "Livingston et al., Lancet Commission 2020, corrected report, pp. 414 and 428, Figure 7"
           }
         ],
         "questions": [
@@ -10568,24 +10510,25 @@
             "reference": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Lancet dementia risk · 2020 and 2024"
       },
       {
         "id": "cited-ada-older-adults-2026",
         "title": "ADA Standards of Care 2026: Older Adults",
         "direction": "ltr",
         "bullets": [
-          "Assess medical, psychological, functional, and social circumstances together. Screen at least annually for geriatric syndromes, hypoglycemia, and polypharmacy, and screen adults aged ≥65 for cognitive impairment at the initial visit, annually, and whenever clinically indicated (paired with A1C <7.5% for healthy older adults in December 2021).",
-          "Healthy older adults (few stable comorbidities, intact cognition and function): ADA 2026 sets an individualized A1C goal below 7.0–7.5%, fasting/premeal glucose 80–130 mg/dL, and blood pressure below 130/80 mmHg. Note that the 2020 exam paired A1C below 7.5% with fasting glucose up to 150 mg/dL and blood pressure 140/80 mmHg.",
-          "Complex or intermediate health: target a less stringent individualized A1C below 8.0% and fasting/premeal glucose 90–150 mg/dL, guided by cognitive or functional limits, frailty, treatment risks, and patient preferences.",
-          "Very complex or poor health: ADA 2026 avoids relying on A1C and focuses on preventing hypoglycemia and symptomatic hyperglycemia, with fasting/premeal glucose 100–180 mg/dL; note that the June 2022 exam paired that 100–180 mg/dL fasting target with A1C below 8.5%.",
-          "Deintensify therapy whenever treatment burdens or harms exceed benefits, and simplify complex insulin regimens to reduce hypoglycemia, polypharmacy, and caregiver burden. Cardiovascular- and kidney-protective agents remain important for patients with those risks regardless of glycemia.",
-          "Once-daily basal insulin is a reasonable option for many older adults—especially when relieving symptomatic hyperglycemia such as polyuria, polydipsia, and weight loss (tested in June 2023)—though noninsulin agents are generally preferred for lower hypoglycemia risk; choose regimens to fit the patient’s abilities, support, and goals rather than leaving symptomatic hyperglycemia untreated.",
-          "Simplifying prandial insulin: prandial doses of 10 units or less per dose can be discontinued and replaced with a noninsulin agent matched to comorbidities; DPP-4 inhibitors are one listed option (the June 2023 exam tested switching 6 units of prandial glulisine three times daily to sitagliptin), though they are not the only possible noninsulin choice."
+          "Simplify insulin when its burden exceeds the benefit. Preserve cardiovascular and kidney protection in people who need it regardless of glucose control."
         ],
         "sources": [
           {
             "document": "ADA Standards of Care in Diabetes — Older Adults (Diabetes Care), 2026"
+          },
+          {
+            "document": "American Diabetes Association, Older Adults 2020, Table 12.1, p. S155"
+          },
+          {
+            "document": "American Diabetes Association, Older Adults 2027, Table 13.2, p. S318"
           }
         ],
         "questions": [
@@ -10620,19 +10563,15 @@
             "reference": "ADA Older Adults · Figure 13.1"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Diabetes · 2020 Q62 compared with ADA 2026"
       },
       {
         "id": "cited-mitchell-advanced-dementia-2015",
         "title": "Advanced Dementia · Mitchell, NEJM 2015",
         "direction": "ltr",
         "bullets": [
-          "Advanced dementia is characterized by profound cognitive impairment, minimal speech, loss of independent ambulation, and full dependence in daily activities. Eating problems and infections are the most common clinical complications requiring care decisions—tested directly in June 2022.",
-          "Hospice eligibility requires reaching at least FAST stage 7c (inability to walk independently) with all preceding features from 6a through 7c, plus at least one qualifying medical complication in the past year; inability to sit, smile, or hold up the head appears in later FAST stages.",
-          "Nutritional qualifying complications include insufficient food or fluid to sustain life, or—in tube-fed patients—weight loss >10% over 6 months (tested in 2020 alongside wheelchair dependence) or serum albumin <2.5 g/dL (tested in September 2024 alongside FAST 7c); any single marker must be interpreted together with the full functional requirement.",
-          "Other qualifying past-year complications include aspiration pneumonia, upper urinary tract infection, septicemia, recurrent fever despite antibiotics, and multiple stage 3 or 4 pressure ulcers. Even so, prognosis remains uncertain: hospice criteria do not reliably predict 6-month survival.",
-          "Antimicrobials for pneumonia were associated with longer survival but greater physical discomfort in observational CASCADE data, with no randomized trials showing survival or symptom benefit—guide antibiotic decisions by whether the goal of care is comfort or life prolongation (tested in December 2021).",
-          "For persistent eating difficulty, careful hand feeding supports comfort and human interaction; observational studies show no survival or aspiration-prevention benefit from feeding tubes, so advance care planning and shared decision-making should align care with the patient’s goals."
+          "These criteria do not reliably predict survival over the next six months."
         ],
         "sources": [
           {
@@ -10665,21 +10604,15 @@
             "reference": "Advanced Dementia"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Advanced dementia · Mitchell 2015"
       },
       {
         "id": "cited-acute-hip-fracture-2017",
         "title": "Management of Acute Hip Fracture · NEJM 2017",
         "direction": "ltr",
         "bullets": [
-          "Nondisplaced or impacted femoral-neck fractures (Garden I–II) are treated with internal fixation (tested in December 2021); a basicervical or vertically oriented fracture line favors a sliding hip screw over multiple cancellous screws.",
-          "Displaced femoral-neck fragility fractures in older adults generally require arthroplasty: total hip replacement for a healthy, cognitively intact independent walker, and hemiarthroplasty when cognition or ambulation is limited (tested in 2020 alongside surgery within 48 hours and early mobilization).",
-          "Total hip arthroplasty yielded better hip-function scores than hemiarthroplasty over 12–48 months (tested in December 2021) at the cost of more dislocations; its lower pooled reoperation rate came mainly from trials without concealed allocation.",
-          "Stable intertrochanteric fractures can be fixed with a sliding hip screw, whereas unstable patterns with a large posteromedial fragment or a reverse-oblique line favor an intramedullary nail. Subtrochanteric fractures are typically treated with an intramedullary nail (tested in 2020).",
-          "Guidelines recommend hip fracture surgery within 48 hours of injury, and observational meta-analysis links surgery within 24 hours of admission to lower mortality (tested in June 2022), while noting that sicker patients more often experience surgical delay.",
-          "Early mobilization and multidisciplinary geriatric comanagement improve recovery, alongside thromboprophylaxis, perioperative antibiotic prophylaxis, and secondary osteoporosis evaluation and treatment.",
-          "Osteoporosis therapy after fracture: prompt bisphosphonate treatment reduces subsequent fractures, and the mortality benefit applies specifically to intravenous zoledronic acid given 2–12 weeks after fracture versus placebo rather than to every bisphosphonate started in the first month.",
-          "Clinical update: in independently ambulatory adults with displaced femoral-neck fractures, the HEALTH trial (2019) found no significant difference in secondary hip procedures at 24 months, with total hip replacement offering a clinically small functional advantage and a higher risk of dislocation or instability."
+          "Use coordinated geriatric care, prevent venous thrombosis and infection, and address osteoporosis."
         ],
         "sources": [
           {
@@ -10718,25 +10651,15 @@
             "reference": "Management of Acute Hip Fracture"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Acute hip fracture · Bhandari and Swiontkowski 2017"
       },
       {
         "id": "cited-ags-choosing-wisely-2014",
         "title": "AGS Choosing Wisely: Ten Things Physicians and Patients Should Question",
         "direction": "ltr",
         "bullets": [
-          "In advanced dementia, offer careful assisted oral feeding rather than percutaneous feeding tubes: hand feeding is at least as good for survival, aspiration pneumonia, functional status, and comfort.",
-          "Feeding tubes in advanced dementia are associated with agitation, greater use of physical and chemical restraints, and worsening pressure ulcers—tested directly in 2020.",
-          "For anorexia or cachexia in older adults, avoid prescription appetite stimulants and high-calorie supplements; instead prioritize stopping medications that interfere with appetite or eating (tested in 2020), offering appealing food, social support, feeding assistance, and clarifying care goals. Weight gain from supplements does not establish improved quality of life, mood, function, or survival.",
-          "Megestrol provides little appetite or weight benefit without improving survival or quality of life, while increasing thrombosis, fluid retention, and death; evidence for mirtazapine for weight gain without depression is limited.",
-          "Conduct a thorough medication review before prescribing to identify high-risk drugs, interactions, and treatments continued beyond their indication.",
-          "Avoid antipsychotics as first-line therapy for behavioral and psychological symptoms of dementia: they offer limited benefit and increase stroke and premature death. Reserve them for when non-drug care has failed and the patient poses an imminent threat to self or others, while addressing underlying triggers.",
-          "Avoid using medications to push HbA1c below 7.5% in most adults aged ≥65, as tighter control consistently increases hypoglycemia: reasonable targets are 7.0–7.5% in healthy older adults with long life expectancy, 7.5–8.0% with moderate comorbidity and life expectancy under 10 years, and 8.0–9.0% with multiple comorbidities and shorter life expectancy.",
-          "Do not use benzodiazepines or other sedative-hypnotics as first-line therapy for insomnia, agitation, or delirium—they can more than double the risk of motor vehicle crashes, falls, and hip fractures leading to hospitalization or death; reserve benzodiazepines for alcohol withdrawal, delirium tremens, or refractory severe generalized anxiety disorder.",
-          "Do not treat asymptomatic bacteriuria with antibiotics in older adults: treatment adds adverse effects without clinical benefit. Screen and treat asymptomatic bacteriuria only before urologic procedures where mucosal bleeding is anticipated.",
-          "Reassess cholinesterase inhibitors periodically for cognitive benefit and GI adverse effects: agree on cognitive, functional, and behavioral goals upfront, consider stopping if goals are not met after a reasonable trial (such as 12 weeks), and note that benefits beyond 1 year have not been established.",
-          "Do not recommend breast, colorectal, or prostate (PSA) cancer screening without weighing life expectancy against immediate harms, overdiagnosis, and overtreatment: avoiding one death requires screening 1,055 men and treating 37 over 11 years for prostate cancer, or screening 1,000 patients over 10 years for breast or colorectal cancer, so screening brings little benefit when life expectancy is under 10 years.",
-          "Avoid physical restraints for behavioral symptoms in hospitalized older adults with delirium: they lack evidence of benefit, worsen agitation and delirium, and risk serious injury or death. Use delirium prevention and treatment, manage sources of discomfort, optimize orientation and sleep-wake cycles, and involve family and supportive staff."
+          "Reserve antipsychotics for dangerous behavior when nondrug measures have failed and there is imminent risk of harm. Address the triggers first."
         ],
         "sources": [
           {
@@ -10757,36 +10680,15 @@
             "reference": "Choosing Wisely"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "studyTitle": "Choosing Wisely · Geriatrics recommendations"
       },
       {
         "id": "valve-esc-eacts-2025",
         "title": "ESC/EACTS 2025 valvular heart disease",
         "direction": "ltr",
         "bullets": [
-          "Aortic stenosis severity: high-gradient severe AS has a mean gradient ≥40 mmHg, Vmax ≥4.0 m/s, and AVA ≤1.0 cm² (or ≤0.6 cm²/m²); low flow is SVi ≤35 mL/m². When measurements are discordant, confirm severity with integrated imaging rather than AVA alone.",
-          "Symptomatic severe AS: intervene for high-gradient disease or confirmed low-flow/low-gradient disease with LVEF <50% (Class I/B); with preserved LVEF, confirmed symptomatic low-flow/low-gradient AS merits intervention consideration (Class IIa/B).",
-          "Asymptomatic severe AS: intervene when LVEF is <50% without another cause (Class I/B). In severe high-gradient AS with LVEF ≥50%, normal exercise testing if feasible, and low procedural risk, early intervention is an alternative to close surveillance (Class IIa/A)—a broader early-intervention option than in ACC/AHA 2020.",
-          "Other asymptomatic severe AS triggers at low procedural risk include mean gradient ≥60 mmHg or Vmax >5.0 m/s, severe calcification with Vmax progression ≥0.3 m/s/year, repeatedly >3 times age/sex-adjusted normal BNP/NT-proBNP without another cause, or LVEF <55% without another cause (Class IIa/B); a sustained exercise BP drop >20 mmHg is Class IIa/C.",
-          "TAVI versus SAVR: TAVI is recommended from age 70 with a tricuspid aortic valve and suitable anatomy (Class I/A), whereas SAVR is recommended below age 70 when surgical risk is low (Class I/B). Other patients need an individualized Heart Team choice weighing anatomy, lifetime valve strategy, life expectancy, and preference (Class I/C)—contrast ACC/AHA 2020’s <65, 65–80, and >80 age tiers.",
-          "Aortic regurgitation severity uses integrated findings: vena contracta >6 mm, EROA ≥30 mm², regurgitant volume ≥60 mL/beat, and regurgitant fraction >50%, supported by holodiastolic descending-aortic flow reversal and LV remodeling.",
-          "Severe AR: surgery is recommended for symptoms regardless of LV function, or in asymptomatic patients with resting LVEF ≤50%, LVESD >50 mm, or LVESDi >25 mm/m² (Class I/B; indexed thresholds matter especially in small adults). Note that ACC/AHA 2020 sets its Class 1 asymptomatic threshold higher at LVEF ≤55%.",
-          "Earlier surgery in asymptomatic severe AR at low surgical risk may be considered if LVEF ≤55%, LVESDi >22 mm/m², or LVESVi >45 mL/m² (Class IIb/B). TAVI may be considered for symptomatic severe AR when surgery is unsuitable and anatomy fits (Class IIb/B).",
-          "Mitral regurgitation severity: vena contracta ≥7 mm (≥8 mm biplane), EROA ≥40 mm², regurgitant volume ≥60 mL, and regurgitant fraction ≥50% support severe MR; in secondary MR, an elliptical orifice or low flow can make EROA ≥30 mm² or regurgitant volume ≥45 mL clinically important. Integrate findings and separate primary from ventricular or atrial secondary MR.",
-          "Severe primary MR: prefer valve repair when a durable result is expected (Class I/B); operate for operable symptomatic patients or asymptomatic LV dysfunction defined by LVEF ≤60%, LVESD ≥40 mm, or LVESDi ≥20 mm/m² (Class I/B).",
-          "In low-risk asymptomatic severe primary MR with preserved LV function, durable repair is recommended when at least three of the following are present: AF, resting SPAP >50 mmHg, LA volume index ≥60 mL/m² or diameter ≥55 mm, and at least moderate secondary TR (Class I/B). Secondary AF, pulmonary hypertension, or major LA enlargement at a Heart Valve Centre also supports repair consideration (Class IIa/B).",
-          "In symptomatic severe primary MR with suitable anatomy and high surgical risk, transcatheter edge-to-edge repair (TEER) should be considered (Class IIa/B) as a Heart Team decision rather than an age cutoff alone.",
-          "Ventricular secondary MR: after optimized GDMT and CRT when indicated, TEER is recommended in stable symptomatic patients with LVEF <50% and without relevant CAD who meet selection criteria (Class I/A): NYHA ≥II, LVEF 20–50%, LVESD ≤70 mm, SPAP ≤70 mmHg, suitable anatomy, and either an HF hospitalization in the past year or BNP ≥300 pg/mL / NT-proBNP ≥1000 pg/mL, excluding severe RV dysfunction, advanced HF, or other major valve disease (ACC/AHA 2020 grades selected secondary-MR TEER Class 2a).",
-          "Mechanical valves require lifelong vitamin K antagonist (VKA) therapy (Class I/A); DOACs and/or DAPT must not replace VKA to prevent valve thrombosis (Class III/A).",
-          "Mechanical-valve INR targets depend on prosthesis type, position, and thromboembolic risk (Class I/A): current-generation bileaflet or single-tilting aortic valve without extra risk factors, target 2.5 (range 2–3; 2.0, range 1.5–2.5, may be allowed at high bleeding risk), or 3.0 (2.5–3.5) with risk factors; older ball-cage/tilting-disc valves and any mechanical mitral or tricuspid valve, target 3.0 (2.5–3.5) without risk factors or 3.5 (3–4) with them.",
-          "Adding low-dose aspirin (75–100 mg/day) to VKA is not routine, but should be considered in selected mechanical-valve patients with concomitant symptomatic atherosclerotic disease after weighing bleeding risk (Class IIa/B; ACC/AHA 2020 grades this Class 2b). Major thromboembolism despite adequate INR may warrant raising the INR target or adding low-dose aspirin (Class IIa/C).",
-          "After surgical bioprosthetic implantation with no other indication for oral anticoagulation: for aortic valves, use aspirin 75–100 mg/day or VKA for the first 3 months (Class IIa/B); for mitral or tricuspid valves, use VKA for the first 3 months (Class IIa/B).",
-          "After TAVI with no other indication for oral anticoagulation: give aspirin 75–100 mg/day for 12 months (Class I/A), then consider continuing low-dose aspirin (Class IIa/C). Avoid DAPT without a separate clear indication (Class III/B) and avoid routine oral anticoagulation (Class III/A)—unlike the optional short DAPT or VKA paths in ACC/AHA 2020.",
-          "When a separate indication for oral anticoagulation exists: continue OAC after surgical bioprosthetic implantation (Class I/B) and consider a DOAC over VKA after 3 months in AF (Class IIa/B); TAVI patients with another OAC indication also stay on OAC (Class I/B). None of these DOAC rules apply to mechanical valves.",
-          "Endocarditis prevention: give antibiotic prophylaxis before dental extraction, oral surgery, or gingival/periapical manipulation in patients with prosthetic valves (including transcatheter), prosthetic repair material, or prior infective endocarditis, and consider it after transcatheter mitral or tricuspid repair, alongside strict dental and skin hygiene.",
-          "Native-valve surveillance: follow severe asymptomatic AS at least every 6 months and moderate degenerative AS at least yearly; follow severe asymptomatic AR yearly (or every 3–6 months near intervention thresholds or with progressive LV changes) and moderate AR clinically every year with echocardiography every 2 years.",
-          "MR and bioprosthesis surveillance: follow severe asymptomatic primary MR without an intervention trigger twice yearly clinically and by echo, and moderate MR with preserved LV function yearly clinically with echo every 1–2 years. Bioprosthetic valves need a baseline TTE within 3 months, at 1 year, and annually thereafter, or sooner for symptoms.",
-          "Older-adult evaluation: systematically assess frailty, nutrition, comorbidities, expected functional recovery, life expectancy, and patient goals alongside procedural risk scores—surgical scores often overestimate TAVI risk, and decisions remain multidisciplinary and patient-centered."
+          "When assessing secondary mitral regurgitation for catheter repair, measure the left ventricle at the end of systole."
         ],
         "sources": [
           {
@@ -11006,29 +10908,7 @@
         "title": "ACC/AHA 2020 valvular heart disease",
         "direction": "ltr",
         "bullets": [
-          "Severe aortic stenosis: Vmax ≥4 m/s or mean gradient ≥40 mmHg (AVA is typically ≤1.0 cm² but is not required for the high-gradient definition). Low-flow/low-gradient AS requires further confirmation; preserved-EF low-flow AS uses SVi <35 mL/m² at systolic BP <140 mmHg.",
-          "AS intervention: AVR is recommended for symptomatic high-gradient severe AS (Class 1/A), asymptomatic severe AS with LVEF <50%, severe AS during other cardiac surgery, and symptomatic low-flow/low-gradient AS with reduced EF (Class 1/B-NR). In preserved-EF low-flow/low-gradient AS, confirm that AS is the most likely cause of symptoms (Class 1/B-NR).",
-          "Asymptomatic severe AS at low surgical risk: AVR is reasonable for reduced exercise tolerance or an exercise systolic BP fall ≥10 mmHg (Class 2a/B-NR), Vmax ≥5 m/s (Class 2a/B-R), BNP >3 times normal, or Vmax progression ≥0.3 m/s/year (Class 2a/B-NR). ESC/EACTS 2025 additionally allows early intervention more broadly in low-risk high-gradient severe AS with preserved EF.",
-          "TAVI versus SAVR when a bioprosthetic valve is appropriate: below age 65 or expected survival >20 years, choose SAVR (Class 1/A); for symptomatic patients aged 65–80 with feasible transfemoral access, either SAVR or TAVI after shared decision-making (Class 1/A); above age 80 or expected survival <10 years, choose transfemoral TAVI if feasible (Class 1/A). Contrast ESC/EACTS 2025’s 70-year boundary for tricuspid-valve AS.",
-          "In symptomatic severe AS with high or prohibitive surgical risk, TAVI is recommended only when expected post-TAVI survival exceeds 12 months with acceptable quality of life (Class 1/A); if expected survival is <12 months or quality-of-life gain is minimal, choose palliative care after shared decision-making (Class 1/C-EO).",
-          "Severe aortic regurgitation: vena contracta >0.6 cm, regurgitant volume ≥60 mL/beat, regurgitant fraction ≥50%, or ERO ≥0.3 cm² are major criteria, and chronic severe AR also shows LV dilation; integrate findings rather than relying on one number.",
-          "Severe AR intervention: operate for symptoms regardless of LV function, or without symptoms when LVEF ≤55% with no other cause (Class 1/B-NR; ESC/EACTS 2025 uses ≤50% for Class I). With LVEF >55%, surgery is reasonable when LVESD >50 mm or indexed LVESD >25 mm/m² (Class 2a/B-NR).",
-          "In asymptomatic severe AR at low surgical risk, progressive LVEF decline into the 55–60% range across at least 3 studies or LVEDD rising above 65 mm may justify surgery (Class 2b/B-NR). Do not use TAVI instead of indicated SAVR in an operable patient with isolated severe AR (Class 3: Harm/B-NR).",
-          "Severe primary MR: vena contracta ≥0.7 cm, regurgitant volume ≥60 mL, regurgitant fraction ≥50%, and ERO ≥0.40 cm² are integrated severity criteria, though not every patient meets all four.",
-          "Primary MR intervention: operate for symptomatic severe disease or asymptomatic severe disease with LVEF ≤60% and/or LVESD ≥40 mm (Class 1/B-NR), preferring repair over replacement for degenerative MR when a durable repair is achievable (Class 1/B-NR).",
-          "In asymptomatic severe primary MR with LVEF >60% and LVESD <40 mm, repair is reasonable at an expert valve center when durable success exceeds 95% and expected mortality is <1% (Class 2a/B-NR). For severely symptomatic primary MR at high or prohibitive surgical risk, TEER is reasonable with favorable anatomy and life expectancy ≥1 year (Class 2a/B-NR).",
-          "Secondary MR despite optimal heart failure therapy: TEER is reasonable for persistent NYHA II–IV symptoms with suitable TEE anatomy, LVEF 20–50%, LVESD ≤70 mm (not LVEDD), and PASP ≤70 mmHg (Class 2a/B-R; ESC/EACTS 2025 grades selected ventricular secondary-MR TEER Class I/A).",
-          "Mechanical valves require VKA anticoagulation (Class 1/A): target INR 2.5 for a current-generation bileaflet or single-tilting aortic valve without thromboembolic risk factors, and 3.0 for mechanical mitral valves or aortic valves with additional risk factors or older-generation prostheses (Class 1/B-NR).",
-          "Adding low-dose aspirin (75–100 mg/day) to VKA for a mechanical valve with a separate antiplatelet indication may be considered only at low bleeding risk (Class 2b/B-R); routine aspirin is not indicated (ESC/EACTS 2025 specifies symptomatic atherosclerosis as Class IIa/B).",
-          "For a mechanical On-X aortic valve without thromboembolic risk factors, lowering the INR target to 1.5–2.0 with continued aspirin 75–100 mg/day may be reasonable starting at least 3 months post-surgery (Class 2b/B-R); do not generalize this lower target to other mechanical valves.",
-          "DOAC restrictions: dabigatran (Class 3: Harm/B-R) and anti-Xa oral anticoagulants (Class 3: Harm/C-EO) are contraindicated in mechanical valves, and rivaroxaban 10 mg/day plus aspirin after TAVI without another OAC indication is contraindicated (Class 3: Harm/B-R).",
-          "Bioprosthetic valves without another OAC indication: aspirin 75–100 mg/day is reasonable after TAVI (Class 2a/B-R) or surgical aortic/mitral valve replacement (Class 2a/B-NR); at low bleeding risk after surgical AVR or MVR, VKA targeting INR 2.5 for 3–6 months is also reasonable (Class 2a/B-NR).",
-          "ACC/AHA 2020 also lists optional 3–6 months of DAPT after TAVI (Class 2b/B-NR) or at least 3 months of VKA at INR 2.5 (Class 2b/B-NR) in low-bleeding-risk patients, whereas ESC/EACTS 2025 now recommends aspirin alone and advises against routine DAPT or OAC.",
-          "Infective endocarditis (IE) prophylaxis: antibiotic prophylaxis is reasonable before dental procedures that manipulate gingival or periapical tissue or perforate oral mucosa in patients with prosthetic valves, prosthetic repair material, prior IE, specified cyanotic or residual congenital heart lesions, or cardiac transplant valvulopathy (Class 2a/C-LD). Routine prophylaxis for nondental procedures without active infection is not recommended (Class 3: No Benefit/B-NR).",
-          "Secondary rheumatic-fever prophylaxis is distinct from dental IE prophylaxis (Class 1/C-EO): its oral penicillin V regimen is 250 mg twice daily, which is for preventing recurrent rheumatic fever and is not a dental endocarditis prophylaxis dose.",
-          "Native-valve imaging follow-up: TTE is the standard initial test, with additional imaging for discordant findings. In asymptomatic patients with normal LV function, repeat echo every 3–5 years for mild AS/AR/MR, every 1–2 years for moderate disease, and every 6–12 months for severe disease, or sooner for LV dilation, mixed lesions, or new symptoms.",
-          "Prosthetic-valve follow-up: obtain a postprocedural baseline TTE (Class 1/B-NR); new symptoms or signs warrant repeat TTE (Class 1/C-EO) and, if dysfunction is suspected, TEE, CT, or fluoroscopy even if TTE is unrevealing (Class 1/C-LD). For surgical bioprostheses, repeat TTE at 5 and 10 years and annually thereafter is reasonable (Class 2a/C-LD).",
-          "Risk and frailty assessment: estimate procedure-specific risk and discuss it with the patient (Class 1/C-EO), supplementing STS scores with frailty, irreversible organ dysfunction, and procedural impediments. Prohibitive risk corresponds to >50% 30-day death or major morbidity, and high-risk frailty includes ≤1 frailty index with moderate-to-severe frailty."
+          "With a biological valve, check for a separate reason to continue anticoagulation before choosing antiplatelet therapy."
         ],
         "sources": [
           {

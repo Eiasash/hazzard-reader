@@ -308892,54 +308892,6 @@
       "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
       "sha256": "fb6f14a118927d6dba4a126888f9b7dcc5c20eb806cc32ee6500154fbf1ebc75"
     },
-    "study/articles/row/c75f3174669dd8de2629@220dd319419f085d94ef8effcabbc60e98719370ffc11949dff61889e30aa192": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
-    },
-    "study/articles/row/c75f3174669dd8de2629@6195b4b01f33a611abe2fe5b2c41050917d49368bd6624bfd1b274b777a093a9": {
-      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Obtain an MRI prior to the",
-      "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c"
-    },
-    "study/articles/row/c75f3174669dd8de2629@6f68f58ab7b4ec11905c7caf7f22a9a802d2adb413179604e2d46ba13c81dabc": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
-      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
-    },
-    "study/articles/row/c75f3174669dd8de2629@80294f62fe429f29f2aa3d9462b7b91f072764d185d566876a7bdc945dac68ff": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
-    },
-    "study/articles/row/c75f3174669dd8de2629@d3acf9ac731783bfe6376779e9a82ba416c22d15eedcbcae71d885e2d57864de": {
-      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.4 5.1 Obtain an MRI after",
-      "sha256": "194e9c52c22528148d81b15c10327e129d7876cb99acb56351fae5a13a54a66b"
-    },
-    "study/articles/row/c75f3174669dd8de2629@dc325e788832b32f5adc5f43e4909f7d726ba677697c6d50a036b81cc8e36f57": {
-      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 2.5 Subcutaneous injection 500 mg",
-      "sha256": "1d619599af4d4d689c14a54d5c7238bcd5c6368ea45a8c33f54f2eb86a044dcd"
-    },
-    "study/articles/row/c75f3174669dd8de2629@f785b3f7bacfa0704cf03fd1180836f351e6b231d3be714283e810158a81f3ba": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Clinical Review Education Review Dementia Prevention",
-      "sha256": "414707d3a1b90e1369148013e6fed5793538bcda43bc7978e35e51afa947394f"
-    },
-    "study/articles/row/c75f3174669dd8de2629@fd460215bbfee4c7b4a8617c1e605f91835262d0f7d9ceccf1f4ae6fbce79d33": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Midlife physical activity has not been",
-      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
-    },
     "study/articles/sentence/03bcc0e904a7c81f0a51@03bcc0e904a7c81f0a51a1a36b120967e963abf8760abedf3aa9cdb265bf8448": {
       "firstSix": "In all patients with spontaneous ICH",
       "locator": "section: p. e5",
@@ -308951,12 +308903,6 @@
       "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
       "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
       "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
-    },
-    "study/articles/sentence/2c4aa068192cb31cb5bd@2c4aa068192cb31cb5bd38e240ca97431c966225f7023b7ed5f18bed1a587d9c": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
     },
     "study/articles/sentence/5fd47f883a8c5046506c@5fd47f883a8c5046506c6450b53a08f5d43883fe5b50dcfaed993b9d4ebc0265": {
       "firstSix": "While the specific optimal target remains",
@@ -308975,24 +308921,6 @@
       "locator": "p. 518",
       "firstSix": "CT colonography if done at expert",
       "sha256": "a15ac4cf2a56b596a4b34b98dc93f34f924c9dbeda0e8381aa81f5be7acbf098"
-    },
-    "study/articles/sentence/a806d63caf27695c6a4e@a806d63caf27695c6a4e1607024cc955c5796f0f690d91ef190ecc9049cb5691": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/articles/sentence/c1d6b7dba301d5ba68de@c1d6b7dba301d5ba68de31c4ab589a140d9626c0abb408e50b6db571cdc99c9a": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
-    "study/articles/sentence/cbc1cb4e1cf46c2212d9@cbc1cb4e1cf46c2212d97b9f1fce03077cd17107dc3c1d83061b1d0bd802ffa1": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
     },
     "study/law/row/1f4bb47bd5d7dc13a9fa@64d55d17daa19e7a339bea7e5f12dd71769db4cdb378780bde65dafa84aaa1f6": {
       "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
@@ -309120,36 +309048,6 @@
       "firstSix": "Calcium From adolescence onwards both men",
       "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
     },
-    "study/articles/row/b798c537d7e4a1e0a60f@fab702b577afcdfd7af6455776177926d34db533d7591136526c9bb2252f6352": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Estimated Percentages of Dementia Attributable to",
-      "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@715faedade8347ebd19b6f2b5ab39217198f12b60006f7edd51bdea393c6629b": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Estimated Percentages of Dementia Attributable to",
-      "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@abc89e6b4c76aa85cb3e68eeb7ca5c3ca32c591f989a1ce01791268e284aeff3": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "In the SPRINT MIND trial 12",
-      "sha256": "df7d556e6d4d5ef0526b9e1b566212ebeea1af88631fcb463c843928570b27ff"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@4f8ffc13b53c57edc24e19e2b6e7cbdbda6593f5e30edc53aaa8fdf9ee35062e": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "It isnowestablishedthatresponsetoCIsiscomplexandaffectedbymany factors including but not",
-      "sha256": "a94f6eb4dfda8a29a8879daa7a729a055f538ac37cc2e95a2ef177f7034f81b3"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@aed9d9ba7fec90e67fa9ff20983ded563988e82c2b4ceb96ba488872a92c947c": {
-      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "RR for dementia 95 CI Risk",
-      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
-    },
     "study/39s/row/e73651056b9521afeb9e@4d7a629134444cae2dca5658c0eddbe2cc5f7d06d2639b29f13d92ba12ca0e0d": {
       "source": "Harrison 22e",
       "locator": "p. 351",
@@ -309257,18 +309155,6 @@
       "locator": "PDF p. 98",
       "firstSix": "In adults on statin therapy routine",
       "sha256": "29d9f0f799b8503757dba06e6dcc1afac66b15e15e766d90d248bc42fd48688b"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@71fdb90dcdd379297abd12b51c01fc8745ed8d749ede807d032e042a2239cea5": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
-      "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
-    },
-    "study/articles/row/b798c537d7e4a1e0a60f@b14282fe40c238b22d4597aa63363dcad75ea69d4fb387debb2bc3a47dedb610": {
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
-      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
     },
     "question/mcq-00d77f400146c113ffb896e7/key-note@31d688b2996c49b505ffd49183fa2ca495ce3b7631c4b02addc89b16b36a8d24": {
       "source": "Hazzard 8e",
@@ -393512,6 +393398,2298 @@
       "locator": "PDF p. 10",
       "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
       "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "study/articles/sentence/9e1204bb872b6711878e@9e1204bb872b6711878edc5ef67dbb37d0c8ef3f86ff681cb9e58151e835429e": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "For older adults who have been",
+      "sha256": "6d02362ce54522864307964131e21c13d74aa44ec63496020809a83c90b0d8cb"
+    },
+    "study/articles/sentence/999eff2fd0eba5dac724@999eff2fd0eba5dac724b9203908708087a711f6e72ab4808a02cdabc519e766": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "High Strong Rivaroxaban for long-term treatment",
+      "sha256": "fe6d0c41ac3f251f432caecaf213421ce7cc429791ca85dda7534d8b5a51d375"
+    },
+    "study/articles/sentence/7b8827c8bc5ce5200dab@7b8827c8bc5ce5200dab2525a8d3e7912affd729469f2cd0928935e6f227f89e": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "High Strong Rivaroxaban for long-term treatment",
+      "sha256": "fe6d0c41ac3f251f432caecaf213421ce7cc429791ca85dda7534d8b5a51d375"
+    },
+    "study/articles/sentence/0cf6be7e9389b0c89fbd@0cf6be7e9389b0c89fbd4ce4bde53f3d3e1738ad9c5462538a9b004fd6eeefa0": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid starting warfarin as initial therapy",
+      "sha256": "23e5d6269e2689728bd66b0e93c3d1f688367b072ce414839ffe030059ec9a96"
+    },
+    "study/articles/sentence/85f01167696c990ab716@85f01167696c990ab71682ec3ea1e7e44cb999c3b641b9c73cf2f139536e13d7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "For older adults who have been",
+      "sha256": "6d02362ce54522864307964131e21c13d74aa44ec63496020809a83c90b0d8cb"
+    },
+    "study/articles/sentence/16b29fa482db8c5ed134@16b29fa482db8c5ed1349e5d19a84e5c5757411d5d2f78e99303b7b0fccef5d0": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8"
+    },
+    "study/articles/sentence/07d7c65c67b2b123e2c3@07d7c65c67b2b123e2c3b469bca1acb4f1f3dc5dca32314d177b744a8aaf3f8b": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Moderate Strong Central alpha-agonists for the",
+      "sha256": "aa2648cbb31bebc6342927c2744315ff6261d63719839f012e8dfdbb8535e6b8"
+    },
+    "study/articles/sentence/8e82125f382097f4eadd@8e82125f382097f4eaddd9e1254cd8b06089eefa38db5594088fc7ccfd708039": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid clonidine as first-line treatment for",
+      "sha256": "e1b909c82d99ff6d34c7670bc8faee4d721440e4c55002a5fc6c55841303fe36"
+    },
+    "study/articles/sentence/cbf0e5b09e9e3cf28a26@cbf0e5b09e9e3cf28a26f873f827a4f61f9e0dd095bbf65251c08b59e9e3ecfb": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+    },
+    "study/articles/sentence/a028eb8282ea23301a6c@a028eb8282ea23301a6c377701b59b820fd7eb45d11dcfb96ad559c22faec513": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
+      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787"
+    },
+    "study/articles/sentence/858e268b14ca9910e852@858e268b14ca9910e85233efd7aea3d4341e33c1d4a615818eed0f9e1efe18d2": {
+      "source": "guidelines/FDA-label-Celexa-citalopram-Allergan-2023-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Serotonin Syndrome Increased risk when co-administered",
+      "sha256": "789d4e615996f12fb527cf9c0115b80d2cca78d955cbd24568a06a242a48779e"
+    },
+    "study/articles/sentence/718d0c89637a6f9a1dc1@718d0c89637a6f9a1dc1a758416c98d0a507cdfe3f74de62a57057204ce09b3d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
+    },
+    "study/articles/sentence/84855911292ff1749c10@84855911292ff1749c10473437acaaaa762513ee2f0dad81e59d5b4780f16e95": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid scheduled use for 8 weeks",
+      "sha256": "e8f24675d7d967d1a7a6ab908b72fb8c37d1c665a976cfff3f961cd15f3b7550"
+    },
+    "study/articles/sentence/05e005ce11532f70fe08@05e005ce11532f70fe08b375a88c6c477f6c920069ad37bf8ea69270a557c4f7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "sha256": "5050a068e68e027e2528711c00e4526f17ce7e97e09b74a6cec7deb8db76694d"
+    },
+    "study/articles/sentence/06f337d2ad3f115f0882@06f337d2ad3f115f088223f2cae52025ac9972ca651188e2b1e0a1d2b62394b5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+    },
+    "study/articles/sentence/1b4844a7fd79c037a48a@1b4844a7fd79c037a48abc2c81adbcbdbc287e9c89f575daa1b83875a992c98f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Consider total anticholinergic burden during regular",
+      "sha256": "198f311dd174ec7ca6b944d1f27b3ac6f9dafdf69cc34e42649ceb5e8ca4be5c"
+    },
+    "study/articles/sentence/ca2a185579856c96f400@ca2a185579856c96f40005a9ba0794c3fab014b8a3dab0993819c9f3255ca361": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Whenever and wherever used the AGS",
+      "sha256": "5dbc18ff71f5054f55109333c7a35f8accd65784cb3a29c1378a2f58da2ca222"
+    },
+    "study/articles/sentence/87149a86a4f6537d7d81@87149a86a4f6537d7d815685787fad4d5756ec0caa0c0dd07b368e69643bd066": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "6df11263cf9c155d06711c4d61caac418c787bded647cf1b14b930471f0e425a"
+    },
+    "study/articles/sentence/843b32049c06e8835ba7@843b32049c06e8835ba725bf6c6ccf9273a530829b2f0dfd01812904386a18b2": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Antipsychotics avoid for behavioral problems of",
+      "sha256": "f6f78c46d9713ae725ec9dfbc5d783d6ee9565f2781238b34d51e0f825187b31"
+    },
+    "study/articles/sentence/b9f8b1ea44ae8423ed15@b9f8b1ea44ae8423ed1574009083392e1eb6f100091bbbfb0181fc8a2ba89c56": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "If used periodic deprescribing attempts should",
+      "sha256": "d0abfccae59252834c4a946aa5dddc55dcd2a23b19b84ae55563609bd261f8fc"
+    },
+    "study/articles/sentence/01f375922efa5be22004@01f375922efa5be2200442886accc0a28f5df95d3098badf67506bcb8e746376": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid concurrent use of 3 CNS-active",
+      "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277"
+    },
+    "study/articles/sentence/20d1f7672c5f887e9893@20d1f7672c5f887e9893498b4ccf9ad97b2cfa5fefcfae934f16c6e81f0350fb": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
+      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab"
+    },
+    "study/articles/sentence/668df8bea7733d443945@668df8bea7733d443945f989f3e0c26e611cf57aeaf0cf6705098f2e35be551b": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/articles/sentence/096e210be530f87feaac@096e210be530f87feaac1a1daa1c78acc796f93c4f1c8ede28ad51645e50edfc": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "VasCog-2-WSO liketheVasCog-1criteria recognizethatthe neuropsychologicaldomainsofattentionandprocessingspeed withincomplexattentioninVasCog andexecutivefunctionare",
+      "sha256": "f93b340719485efc6cba3d53e5a6ce1e3272bb37c807189bafaea22336e236ef"
+    },
+    "study/articles/sentence/bbc9439b7be7e8ea213c@bbc9439b7be7e8ea213cf2d9f8a8635d56423b4eea52af7d0d052a2455b0f0e7": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/articles/sentence/484fcff92c855662ae28@484fcff92c855662ae2813f383fd1f65f7ce96b99f0d4fecff1f66bde44d4f13": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "eg VCID primary with contribution from",
+      "sha256": "7bdc8b2c9605040b4d87e2fa48af7b72ad4988a8891d2ee3667489836263b3fc"
+    },
+    "study/articles/sentence/373e61746f31dd1bebf3@373e61746f31dd1bebf359ec987b883d3ecbd24def7fb82ead674e8c54b3e953": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "study/articles/sentence/c1866380d604f8e6f8b2@c1866380d604f8e6f8b2b1bd890704c36678d95b9748e63ec5b83e82e64612f9": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of any of the",
+      "sha256": "fdb2ba791a1b583e3b286483ec659f52a4d9e05553895429a4a0ef7b7e88b17e"
+    },
+    "study/articles/sentence/bbb1df43c39bc448d768@bbb1df43c39bc448d768fb1c19737be9d79b99d2011cc1d5b36096ae30d54ebe": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/articles/sentence/126bbbc3b44de9bb8639@126bbbc3b44de9bb86398531b99d05bfdc5aeed33fff8a6b45db7a9ddf7b540e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/articles/sentence/c5181ec55907ddab7bbd@c5181ec55907ddab7bbd8535e502d8379e431b5210bfb5ec70da50aa37e78e1d": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
+      "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d"
+    },
+    "study/articles/sentence/e0c5bbcc6c0b4cbe45b4@e0c5bbcc6c0b4cbe45b409dfa0e38786a3ca1f08b0fa2020e091964f5b42ca99": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Insidious early onset of cognitive perceptual",
+      "sha256": "8c3450c9d76eb7b4a50ebcca9189743cd348a4b34eb545adf670c0bfcf72cd1a"
+    },
+    "study/articles/sentence/d582acd35ac55bbbdfb9@d582acd35ac55bbbdfb984116a5f3e7d055c3d650b297c8e3b38321bde2e4283": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "study/articles/sentence/b9d69c249d3fe21be9dc@b9d69c249d3fe21be9dc3995c6a9365c7f895432beaa02d62345c2d3671a73cd": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Guidance Onset is abrupt and cognitive",
+      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b"
+    },
+    "study/articles/sentence/43d608f46cd7569e8157@43d608f46cd7569e815765bc6e1879063dc72e6a34dd0d9bc9e9fb2a2c038c69": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Guidance Extensive and confluent may correspond",
+      "sha256": "4093ccc2f139550a8a1f1899db52f423da75cf63c3ecbd156a637d0ee7576156"
+    },
+    "study/articles/sentence/f2c876eb510829176a5e@f2c876eb510829176a5e673da14dc67137c584793492d7336f4f2174f36980a2": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "B The cognitive deficits in isolation",
+      "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
+    },
+    "study/articles/sentence/4c0b2ae63299efe65d52@c3cf3c793faf1cbe8552c229d2c18332ac370b2e9ea8228b41fbdcd0cef7242e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Guidance Test performance typically falls 2",
+      "sha256": "a4bab5bd6f4211c02479e1e3bc6a3b1c84b7a2a749ee16cfb5a8b0a6da4f1f0a"
+    },
+    "study/articles/sentence/fd045651e74e3b2ecd66@fd045651e74e3b2ecd66f82baadf1549209dc1661cdd4300b9dc5b03a9d7afbc": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Clear and significant deficits in objective",
+      "sha256": "932311369f8c5805974be191a93c58c7c36fc4e89569334923b0d855669d8959"
+    },
+    "study/articles/sentence/7c31884c62d01fd9750b@7c31884c62d01fd9750b69aa6138c09042ef289d0918481ea5baa3e958f5f7e5": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Preclinical/At-Risk VCID The purpose of this",
+      "sha256": "6fae8f6617ea9a6dc32c732a7564176a1fbb023ceefd04cbcd118e8e34dfe22d"
+    },
+    "study/articles/sentence/6e8db125a036cb1d167a@6e8db125a036cb1d167ad44c5e4b91eaa8ccd32579851359e0ba1b5b65ecfbcc": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Consensus Evidence for Predominantly Vascular Etiology",
+      "sha256": "94d5958096799e24a2e3d84c41fe8eb8fefcad7b7342e23b92dd84989739530d"
+    },
+    "study/articles/sentence/380847616c5c9f66fa03@380847616c5c9f66fa03c82c337401e2ef53f0559b26122e7e6e9ec85f8c7408": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Early and prominent movement disorder suggestive",
+      "sha256": "766d206318f8050d8e3cfc925ae417f6263c6c4c337c829a545fcb6fc39f97d4"
+    },
+    "study/articles/sentence/28bfa9bcddd808e760ca@28bfa9bcddd808e760cac47a389b835e1295320bc454efb505b443ef057e6bb1": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of biomarkers of dementia",
+      "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e"
+    },
+    "study/articles/sentence/ee8010dc6c66ef198aa4@ee8010dc6c66ef198aa4f22ff15ea5defbb930ec4c4c9a228f59ba14c45fca2a": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Multiple or Mixed Causation Multifactorial or",
+      "sha256": "4105d18e8dd8058aecfc69e4884c2476e831a04cd62ab732e58510923a318e06"
+    },
+    "study/articles/sentence/b94addfa479b4de595d9@b94addfa479b4de595d96b7e180d35f131e7e366e6057739a21e14e3d81bbb07": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of an autosomal mutation",
+      "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761"
+    },
+    "study/articles/sentence/14cca7dc29df06f971d7@14cca7dc29df06f971d77d7599aa6c79a230cfd7678d987c730819da767d1bc6": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The presence of an autosomal mutation",
+      "sha256": "cf85be12e8996f4e3c20a97223efe593f403b9b250fd259f68688d67ebef1761"
+    },
+    "study/articles/sentence/fd8daf40200475d3fb38@fd8daf40200475d3fb38d082ddb657313ec06aefabd316f2339557123620c572": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "study/articles/sentence/a500e40cbe20baddd56e@a500e40cbe20baddd56e376874ed099e4424b1bea78c8a8d40a792f945aa7277": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
+    },
+    "study/articles/sentence/db430fc3916107498389@db430fc3916107498389e27b774a58f2c9fbfdf63e6c2538913bbde09d0893c6": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Guidance Onset is abrupt and cognitive",
+      "sha256": "763a3bf59893aea6cb6bcf73ac807ab6100896575ed610c28cac4ce61fbe173b"
+    },
+    "study/articles/sentence/f175bd9bcd314e018ff4@f175bd9bcd314e018ff40fb498f9194884a227ad9198067a0512f8931cec1a9e": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In the absence of history of",
+      "sha256": "574d096d0f16132e69aad6a1b344a25320a23d0e19c97723c154c9e8bfa51f7f"
+    },
+    "study/articles/sentence/2bf7207082ff0bf43178@2bf7207082ff0bf431781bf5ad427e00c2c916648a5835abe59d70eefa5ec8e1": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Persons affected with Down syndrome",
+      "sha256": "f486181aba1e7c3c963cb5969e29447e595e9df0964affbcddb8f7a3bba781e5"
+    },
+    "study/articles/sentence/8f314b461f9bb31bfe93@8f314b461f9bb31bfe93c4aa22feb5eec194825a08a69cc263df502727165833": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "With currently available data the biomarker",
+      "sha256": "8c1c4790dd8653054fc687193eb59fc5005bbee6e5261a0ce849800731d946c0"
+    },
+    "study/articles/sentence/ef7b27bedeb1cce22389@ef7b27bedeb1cce223892f9c3ef334398e7cb207671ec3d361eb9c366d626c6c": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Specific clinical phenotypes common amnestic syndrome",
+      "sha256": "b87f2be0c3f1742aa1c71e6fc66be49b4176a649c42744caecc552d4dc7fbb17"
+    },
+    "study/articles/sentence/2a7bf0715b5dfeba5ad9@2a7bf0715b5dfeba5ad9badfebe2f9d5b2e4e465ffbdffd207a66d0788185144": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a clinical setting a diagnosis",
+      "sha256": "559b4c887156167a6a0cff8c67d1aa738eed08199d85523b6b778105a9bb4576"
+    },
+    "study/articles/sentence/133ba7e1371729c68024@133ba7e1371729c68024b3b58e80fa0aeec2afd522a8f1344acdd6bf5edca8b3": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "TheIWGdiscouragestheuseofbiomarkerinvestigationincognitively normal individuals with or without",
+      "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac"
+    },
+    "study/articles/sentence/da409db774861dc730ef@da409db774861dc730efd4ee0c1e0bebc50960cc2411e3a73ae5333811bc271f": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Refers to cognitively normal individuals with",
+      "sha256": "2b25a3189c18d60ce3a44046797ea3b444339bbc5311d5230b4f1e89aac776d8"
+    },
+    "study/articles/sentence/07fc5ff5c03d48bc0031@07fc5ff5c03d48bc0031c9490d6232c69ff3029ec4740ce8895f1afc335299be": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Cognitively normal persons with positive AD",
+      "sha256": "ed840ba03ff0759983b6ba5e8e8ef4307ac1f4b5b812ddf82eb97f3eb75773b0"
+    },
+    "study/articles/sentence/a0ac3a5ca4a39490ddd8@a0ac3a5ca4a39490ddd80e83d09a337ae5a461e849e1a769d355946cc15dd567": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: DIAGNOSIS",
+      "firstSix": "In this update we propose that",
+      "sha256": "c7935917b7956a8abd7d361dadd347e4545c8f58683b8fb343cdc3f634889178"
+    },
+    "study/articles/sentence/89112e2380c842b17f15@89112e2380c842b17f15cfa8b0b19d1ac87f02b5e5744cdc27d38848ee51eeaf": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: DIAGNOSIS",
+      "firstSix": "AD can be diagnosed in asymptomatic",
+      "sha256": "c5ec1aab0dd007ce612e43d0a2aca7a3709004d38365341138b146d20aa0d84b"
+    },
+    "study/articles/sentence/10b59f67728e5fae5c32@10b59f67728e5fae5c32b54d3beffa43ad1cdac5eef89e992ffe13a416e92a0e": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "Biomarker category CSF or plasma analytes",
+      "sha256": "865426208682ac46e4952ae10b499795b3128d70e70771ae74b9d189540e1f0b"
+    },
+    "study/articles/sentence/c1f5c6b89e998eca584f@c1f5c6b89e998eca584f7648f1da8cd43705cc51363d53b3930b072e7a13cb7c": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "study/articles/sentence/27b39917a6822e8b6de4@27b39917a6822e8b6de47b7c86592732c07a3fc13451cd004080f520754b417b": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 2 Transitional decline mild detectable",
+      "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
+    },
+    "study/articles/sentence/86b13e9d4f9415f351e3@86b13e9d4f9415f351e34be82a9a8e50dbd9cd4f2a96db73ade031f1ddfc0e9f": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "Biomarker category CSF or plasma analytes",
+      "sha256": "865426208682ac46e4952ae10b499795b3128d70e70771ae74b9d189540e1f0b"
+    },
+    "study/articles/sentence/cc285d969f2ec11c5697@cc285d969f2ec11c5697250c584f388043a5dac277b105a3bf10de2b01a48656": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "The six clinically defined stages are",
+      "sha256": "10b311db3ee809eca36e84aa375c72bb992aa833df286c963d8df472141dbc6f"
+    },
+    "study/articles/sentence/ac0dcbaefc462669feb2@ac0dcbaefc462669feb266d29f14acdd122485e0a52eb63de8a99852dd9d7780": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "In these individuals decline in functional",
+      "sha256": "a4688a37bbbefeecb810ba6a1e12654c13a8c970370930dc20b70c580bd8d164"
+    },
+    "study/articles/sentence/968a65dcd7c7d8062393@968a65dcd7c7d80623939cad91b629010395be3769a171c7b0efb59565f9c1d8": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Conclusions Althoughnumerousriskfactorsfordevelopingdementiahavebeen identified convincing evidence that",
+      "sha256": "8e70005c71e26f4ebc31b80ccb0d82532a436cd07cf0d1861252b4c41922c1f5"
+    },
+    "study/articles/sentence/2717bc5be5ee5a77ae3a@2717bc5be5ee5a77ae3aec7514f02d9988d5fe50696f8c00d4ea31132ca1dc86": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Nevertheless several potentially valuable interventions can",
+      "sha256": "67626f4aec66af6be0d15159bee212f36bddb8e669a24d345081e522c25cba9e"
+    },
+    "study/articles/sentence/41edc9d7916a3dfca218@41edc9d7916a3dfca218cde50ca2bebf4e755f97207eb04f50d6d438ac750e83": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "There is a considerableevidencebasesupportingnonpharmacologicalinterventionstoaddressBPSDinpersonslivingwithdementiaandassociated caregiverdistress.96-98Caregiver-focusedinterventionshavethemost consistentevidencebase",
+      "sha256": "79b6bd6a5cc53b32eb53106c352b316700e698ebf32a1e68bb448644dc193d64"
+    },
+    "study/articles/sentence/33931b7c751607434791@33931b7c751607434791ece200ade6d7b86cb41209c2449a472d72fc60ab5920": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Following the approach outlined by Davies",
+      "sha256": "0c0b38f3a3c7bad9dfc260eb69bcb6ad2df9925de288f84ff8bcc4e4b9494238"
+    },
+    "study/articles/sentence/f9ad54dd600a8cf95747@f9ad54dd600a8cf95747755532058aa7b0d23229fb0a6c9d9cb5ae7671885995": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Moreover conclusiveRCTevidenceislackingthatmodificationofanyriskfactorcan prevent dementia",
+      "sha256": "bf23af131566bbbab76c3f7328a3809e6ad5520397886074706ba17617bff822"
+    },
+    "study/articles/sentence/c37e93947550541a330d@c37e93947550541a330d5d36f6e93d9805d0db731f2088eb7077f9e6f55b2117": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "There is a considerableevidencebasesupportingnonpharmacologicalinterventionstoaddressBPSDinpersonslivingwithdementiaandassociated caregiverdistress.96-98Caregiver-focusedinterventionshavethemost consistentevidencebase",
+      "sha256": "79b6bd6a5cc53b32eb53106c352b316700e698ebf32a1e68bb448644dc193d64"
+    },
+    "study/articles/sentence/6df4d4cff93992b4e61b@6df4d4cff93992b4e61b9344faf39add13ad54c81c49b2411902978742c5dedf": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
+      "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
+    },
+    "study/articles/sentence/5c4588eeb93883f1b90c@5c4588eeb93883f1b90cf2bb00accb5e3f6d3f66264332d595898455dae348f1": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "AD can be treated with cholinesterase",
+      "sha256": "252bd0ad3095b9144692fcb30f5467f0b5c46c1749cceb422958ae0595968622"
+    },
+    "study/articles/sentence/d3c4327e57b1ffa6e3f0@d3c4327e57b1ffa6e3f038cf56660a575a632aac09c2a0b8237b870e2a1e3200": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "It isnowestablishedthatresponsetoCIsiscomplexandaffectedbymany factors including but not",
+      "sha256": "a94f6eb4dfda8a29a8879daa7a729a055f538ac37cc2e95a2ef177f7034f81b3"
+    },
+    "study/articles/sentence/4340643dd2aa0eeed677@4340643dd2aa0eeed677c664f9df4aeb657172de729fc433dfd4dd2e4060153e": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "It isnowestablishedthatresponsetoCIsiscomplexandaffectedbymany factors including but not",
+      "sha256": "a94f6eb4dfda8a29a8879daa7a729a055f538ac37cc2e95a2ef177f7034f81b3"
+    },
+    "study/articles/sentence/88f9e3c6cf8f0e4f6ff1@88f9e3c6cf8f0e4f6ff17a72e8f477a6dfae77c44a4ccdbccfd79ea5ebb0fa66": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Approved Alzheimer Disease AD Medications Used",
+      "sha256": "834de7addf5fcfc9fbbe821e61c8c79fbb6cb92ec6c91bb96e70f7d58cef0ace"
+    },
+    "study/articles/sentence/42440b602e9d7e9550fc@42440b602e9d7e9550fc73c3e02dea0a012869544d484d893d735319f991d3e8": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
+      "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
+    },
+    "study/articles/sentence/20826f6879102bd96ba5@20826f6879102bd96ba58b523a83e87266da64449d55975f47ba0e9d896f3e1a": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
+      "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
+    },
+    "study/articles/sentence/3a44056d35099f1bd7da@3a44056d35099f1bd7da7504122f07f621e19b49fe17730dcafb0107ecd5d3e8": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
+      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
+    },
+    "study/articles/sentence/f6e0c17febebdf546b97@f6e0c17febebdf546b97dabfb8738460f1baa5e4a4b8383456a9cfc6c23801db": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
+      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
+    },
+    "study/articles/sentence/dc56fcbb40c640f7a0b6@dc56fcbb40c640f7a0b684d6b06b5cb3f14fe23e1b2b620bf82fc7f3c96bc547": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
+      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
+    },
+    "study/articles/sentence/4ef5e8f68d726649f6c0@4ef5e8f68d726649f6c0c562b32aad2ed4e62d239212c38a755162f9948539f2": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
+      "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
+    },
+    "study/articles/sentence/adad73334f859067d96e@adad73334f859067d96ec1f6bea5c6fa7512c3a14aec3298b852a150cca638e7": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "If a patient experiences symptoms suggestive",
+      "sha256": "e9ce3cf7fd705236298fb780b45a9389bf0731d03cc34b541d3836a0d64a9812"
+    },
+    "study/articles/sentence/7362c20e80aa45fa2509@7362c20e80aa45fa250947edd15143e5a1d31ecbaf9996ccedc66db9f5fc651e": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Appropriate use recommendationshavebeenpublishedforthesemedicationsandprovide guidanceonadministrationandmanagementoftheirroutineuseand commonadverseeffects.76 77Theprocesstodetermineapatient'sappropriatenesstoreceiveamyloidimmunotherapyissubstantialandincludescognitivetestingtoruleoutmoderateorseveredementia",
+      "sha256": "276ded01952e1a8366bb676802210ab0c140ed189cac896573e8c28e4e4c7113"
+    },
+    "study/articles/sentence/9377282d1a8efe9732ac@9377282d1a8efe9732ac8f46e185ba297359186af3faec3b330b05f476e796a2": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "ment is before the 5th 7th",
+      "sha256": "0e633b38132ebf3e976909fbed789b3470fc7a07e153e1d84ec6c1e9d90c1b40"
+    },
+    "study/articles/sentence/52cf27e52e430052bd3a@52cf27e52e430052bd3a48a511e3b6a1644c05144ec1752d4f7235bf6fd7ddb9": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "It isnowestablishedthatresponsetoCIsiscomplexandaffectedbymany factors including but not",
+      "sha256": "a94f6eb4dfda8a29a8879daa7a729a055f538ac37cc2e95a2ef177f7034f81b3"
+    },
+    "study/articles/sentence/3d312a218e6c8497db01@3d312a218e6c8497db0177d8c6c61af8065053a2ee99035ee8696eda956bbb5d": {
+      "source": "guidelines/FDA-withdrawn-neurological-accelerated-approvals-Aduhelm.html",
+      "locator": "section: Withdrawn | Non-malignant Hematological, Neurological, and Other Disorder Indications Accelerated Approvals",
+      "firstSix": "6/20/2024 1/12/2026 Aduhelm aducanumab-avwa For the",
+      "sha256": "457ac11a3d9fc1348048dcbc011f550535fba99afff8f40a4edad1255190c2ae"
+    },
+    "study/articles/sentence/617e33555630efea4368@617e33555630efea43684ed6cc6beca1a26bdd570332ba877439bbb0631df803": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.4 5.1 Recommended starting dosage Intravenous",
+      "sha256": "6e0ff0d11e9ee2def5aa98d9cb54fccfb36d69c0b842f0a772c1f0ee89053218"
+    },
+    "study/articles/sentence/3435d98463e5ae3f6dbe@3435d98463e5ae3f6dbe63d6f2e339ea97cc9ee5541b6ce8f4d6d4541635ee99": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 2.5 Subcutaneous injection 500 mg",
+      "sha256": "1d619599af4d4d689c14a54d5c7238bcd5c6368ea45a8c33f54f2eb86a044dcd"
+    },
+    "study/articles/sentence/b61177f739a00a5a436c@b61177f739a00a5a436c82dda8eaef9632e66c226e6f2572594031dd9096e94b": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In addition obtain MRIs after 1",
+      "sha256": "1a26f3fb0e9aea660031b028ab05d33a0ece38fedef4e538eef872d68ab1daa8"
+    },
+    "study/articles/sentence/8a927278ece6e5d9787f@8a927278ece6e5d9787f19acda58ce6b3b7a3dc7f33b09b75de783e4aae6777c": {
+      "source": "guidelines/FDA-label-Leqembi-lecanemab-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In addition obtain MRIs after 1",
+      "sha256": "1a26f3fb0e9aea660031b028ab05d33a0ece38fedef4e538eef872d68ab1daa8"
+    },
+    "study/articles/sentence/408a1b8ce4928fb1670c@408a1b8ce4928fb1670c42b13f5e8e229218f101fff0d7591e6b570f0928a966": {
+      "source": "guidelines/EMA-Leqembi-product-information-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Obtain an MRI prior to the",
+      "sha256": "d1ca571e9b543b515f4ce7c25067e19c3666ee801be28a98e7bbf6fdef47181c"
+    },
+    "study/articles/sentence/607012053a990a16ee02@607012053a990a16ee0256aa2e1213d3e0078ad076b9fd4db70eb4dd240155e5": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.1 Administer KISUNLA as an intravenous",
+      "sha256": "efad33d712107487ccd01700a50a82220c813b1493d843ce90609bcaa3767ac1"
+    },
+    "study/articles/sentence/d672a76786343a2d5ebc@d672a76786343a2d5ebcd4fe320ae5ffd617f657e07ce3dcfc30619844886649": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.1 Administer KISUNLA as an intravenous",
+      "sha256": "efad33d712107487ccd01700a50a82220c813b1493d843ce90609bcaa3767ac1"
+    },
+    "study/articles/sentence/651b0266bff1d46bb74d@651b0266bff1d46bb74d11678b3b04b2353f8b7a2a2542bfd691e79eaea85129": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.2 Obtain a recent baseline brain",
+      "sha256": "8379e7696009a4fd709c40438a6f807ce14556d5c46b3445c72e504a7ecc5d30"
+    },
+    "study/articles/sentence/5f1e4a1aa0c8102d69fe@5f1e4a1aa0c8102d69feb7be1f567ba036c29411c365fd6ee4e4a79348c6ad8d": {
+      "source": "guidelines/DailyMed-Kisunla-donanemab-190352d4.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.3 5.1 Obtain an MRI prior",
+      "sha256": "5d185430e3b8a661efb995b9b2a7d5c84a3b1b92430057bd5ae9b8f4452b9fcc"
+    },
+    "study/articles/sentence/841d451e20cb0dae6edd@841d451e20cb0dae6edd0b23c09976d72f51955322559eb477f8a99a14d77b1a": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Persons who have hearing loss of",
+      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
+    },
+    "study/articles/sentence/e5918bce99d10abdaba2@e5918bce99d10abdaba260fba38cccc97c7692f22419d98c40f2ac8e6a239f6b": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conductive forms of hearing loss that",
+      "sha256": "c25b6fa25ad73db4f1284ef19baf9ac45e2d3263a48bbe2ff9fd7b4cf3393b94"
+    },
+    "study/articles/sentence/6deac58efd0cef493fe1@6deac58efd0cef493fe110f097af1e48f3a63f491a28027e444b1a0f0ca0191a": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "n engl j med 390 16",
+      "sha256": "eace098ff2eeec29044ba6a50cf7e669bf8fabaea77ef68bd599b0a1af66c55a"
+    },
+    "study/articles/sentence/2d41aec6596244d733d8@2d41aec6596244d733d8cd81301692117fb080860e4e1c13d450ef3a15eb0d9e": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "During an audiologic evaluation a patient's",
+      "sha256": "49aca3a691008d2e52c2e000058bf9fa0fb367bc129d6000ac6f9429cd344e08"
+    },
+    "study/articles/sentence/305cd9665473c7e6b419@9f14f9a732419c34174fd1d8174bbaf0a0bc2491c25fc1a6052f9958eeea6f15": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Communication strategies include encouraging persons to",
+      "sha256": "e78141f7346ab745b41fee2c32a7b56436cd28942f5fec16a62edadd36917cc2"
+    },
+    "study/articles/sentence/e62ca406e125886b0c72@e62ca406e125886b0c723fdd63f798d3cc5dff5c98fea478a7842c112a665da6": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "n engl j med 390 16",
+      "sha256": "eace098ff2eeec29044ba6a50cf7e669bf8fabaea77ef68bd599b0a1af66c55a"
+    },
+    "study/articles/sentence/98a9632762bb872bc6c6@98a9632762bb872bc6c6aa969f6cb51d9100fca7f3a4dbca54f07a94c8d8473c": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Prices for a pair of hearing",
+      "sha256": "3fad5fd69fb1ee73d51fd77522ac6c73e83459bfe5e264081369750b35deea39"
+    },
+    "study/articles/sentence/d826fb51733a2c5c6bb9@d826fb51733a2c5c6bb9a0f70535d7cb57cc37b29dd6f76963f412434e07ab32": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Prices for a pair of hearing",
+      "sha256": "3fad5fd69fb1ee73d51fd77522ac6c73e83459bfe5e264081369750b35deea39"
+    },
+    "study/articles/sentence/f7c7da6d73b6614e38c9@f7c7da6d73b6614e38c9640253a84ea25db18a38b571f89144c4f98092577d33": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Symptoms and signs accompanying hearing loss",
+      "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
+    },
+    "study/articles/sentence/957501bc338506dc1fa3@957501bc338506dc1fa3caf7f59197286adaaad4665ba184b84c62b675fa93f2": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "study/articles/sentence/bdb4cced78de24512a30@bdb4cced78de24512a3047f057c6f952b2e228d92c0adab6fa518d811eeb34fa": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Left hemispheric stroke patients often demonstrate",
+      "sha256": "d0bc94c18fc8b452511a899bec403fdd7ff4554655cfcea766e51a23755ad535"
+    },
+    "study/articles/sentence/b52de1fbe5c6e881fdd9@b52de1fbe5c6e881fdd996e5a507681519fb6a633b9a2db1596a7d6cdbd10874": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "More obvious forms of neglect involve",
+      "sha256": "dc3cb530fdb27b2e290c8986b05d8c815cbd893439a93f96798e68c0fc82ca8a"
+    },
+    "study/articles/sentence/a90be2ffb2d5e92adea9@a90be2ffb2d5e92adea94df57ba2b453c052ac8dae7cfc9e1b07c50083e02e6b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "USN is associated with negative prognosis",
+      "sha256": "a3cd92011d3e687a526a8f496dcf87e897209e8b2bcd497189554f7cf3e16d05"
+    },
+    "study/articles/sentence/8436b079daffd9bcfcf8@8436b079daffd9bcfcf850d4e904c6d3cea0a7f29327016b2675c0ac4cbefbc9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Left hemispheric Aphasia",
+      "sha256": "14757be182a326d6043af8bb286925f5e8cdcea80e3122ee717aca078fa156e4"
+    },
+    "study/articles/sentence/6cbc7ac03fad3ca25882@6cbc7ac03fad3ca258829da6073ada5b2db0dd39fc36d34e64925b7bd6befc80": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Contralateral weakness/sensory loss affecting distal contralateral",
+      "sha256": "f6d1f54ed5b852dfa8cdc95862e0fd6cee865412d56db2ce8252d7295b1bed31"
+    },
+    "study/articles/sentence/41643032cd18b4d0e355@41643032cd18b4d0e355c2529fca5b8993152dc334d196d42aec37df13e8795b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Bilateral lesions Incontinence abulia or slow",
+      "sha256": "f38d2ee35fb4f7592f1678a8f8d0c258c174190da8f8cc23eb7bd1638d64442b"
+    },
+    "study/articles/sentence/92f6aa9dcb04f2a00d90@92f6aa9dcb04f2a00d909c09990493f55340eae67094202ea751a4961893a9b9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "study/articles/sentence/56e0a528b87fdefde103@56e0a528b87fdefde103f0af2d73d197f8ab238370446df9c27f8c1127407d70": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "study/articles/sentence/2fafb032e57b4f08090e@2fafb032e57b4f08090edeedecaa7d504ae6e800c144da7cd3fea8fccc5c87b7": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/articles/sentence/ef255f528900bd056240@ef255f528900bd0562403b25d943e384564ab792d2489c90960d052d27ffb878": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Typically a stroke to the area",
+      "sha256": "46eeb4a92dd487c3343ab6364950cf8eea5fafbfabd5615b0ee088f26e6753c8"
+    },
+    "study/articles/sentence/01fa6462b9886301adb3@01fa6462b9886301adb36d46bf9d8c9c223e61221adaa90b6973a1db5a7c5e0f": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/articles/sentence/86260cc3f480271f12f1@86260cc3f480271f12f1708baa0a97d658ddd52d96f4bf8235275d428c3e3384": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/articles/sentence/17717166ae55681a9b18@17717166ae55681a9b1830c3d120d1fb168e641da7a1fc7c5c66768cc77ebc60": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/articles/sentence/a45b117ff15a19acf37c@a45b117ff15a19acf37cf4c521dfb56d00d0d2034d52c2f441ade7d184f5491c": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Characteristic Features of Aphasia Type Fluency",
+      "sha256": "cbd4f9148c347ed9456c6e4dc7a150ed06a3a0e0314fb587cccd5e4020b11272"
+    },
+    "study/articles/sentence/56a051273acdf093d46b@56a051273acdf093d46b1aff0944bef72932e3000baaa21ad8605dc7761334d6": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Estimated Percentages of Dementia Attributable to",
+      "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
+    },
+    "study/articles/sentence/7cb3691fa755eeea1c4e@7cb3691fa755eeea1c4ee6b39427ea9346dd3102260b5e6b4c2f6f96af444357": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Total PAF calculation PAF calculation We",
+      "sha256": "3459f8959d37ac7f735f2757ffbf14e9f3f2e22cfcaf0acda3d053324981aa6f"
+    },
+    "study/articles/sentence/3f5134aa344ade638027@3f5134aa344ade63802766949bb5d695477499350a6a19ccf472da94ba033aab": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+    },
+    "study/articles/sentence/2b6b9ce5c1b88eae8f45@2b6b9ce5c1b88eae8f454be4b2520930ef4be5cb4cc636964a492ba1874be3e3": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "We estimated that the PAF for",
+      "sha256": "63d1ae4f975d44bf56ce6e8226099ee0e8dc999c3fec6df633ec38c4d26becc1"
+    },
+    "study/articles/sentence/bf6176827f13869de91e~2@bf6176827f13869de91e0e3f10a9af93b4714ebf1f98df31a92c69f647d658f7": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Moreover conclusiveRCTevidenceislackingthatmodificationofanyriskfactorcan prevent dementia",
+      "sha256": "bf23af131566bbbab76c3f7328a3809e6ad5520397886074706ba17617bff822"
+    },
+    "study/articles/sentence/c7ad2c25f42fb33f6438@c7ad2c25f42fb33f64383112be8c840bc8643d5eea46fb0f9bb1bebd0ec22297": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Make hearing aids accessible for people",
+      "sha256": "0679e69a5fd12eebfd15fde91c073247514e421caa8c5be1f5a8d4219e28ca1a"
+    },
+    "study/articles/sentence/dfa7b1400b78a49a2543@dfa7b1400b78a49a254366ecf1f334d91eb84aebf65c20a4200c86d23a8e891e": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "n engl j med 390 16",
+      "sha256": "f6088452242c98cd6dfcf33fd30437d53f29386d7879d9ae2510b8276b5df68d"
+    },
+    "study/articles/sentence/f9d87fa8f429177e292a@f9d87fa8f429177e292ac286dfd670a422dcc099214fb43a396f1c5e46f6c0c5": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However a prespecified sensitivity analysis showed",
+      "sha256": "520062f61096bc91e9e25e52c780fb148a35138d6d68648707e0d311cca8e6ed"
+    },
+    "study/articles/sentence/c36e43ba2d777dc5c1a5@c36e43ba2d777dc5c1a5d5bc60f7b4fd7ed0d56ae2c60f6cf927778945c5e3d1": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Similarly a Korean nationwide study of",
+      "sha256": "10cfa259f74dbdc8640abbfa43c5a00bfe908859e0c6243ebe415c1ebd3a43ea"
+    },
+    "study/articles/sentence/ec98c2ed57680cdac666@ec98c2ed57680cdac66670401ef1ea4f85d06f1aa7188b8196ca5b86630448e9": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "A UK Biobank study of 497",
+      "sha256": "7c559b45e7ad1de5a0a8c8112ecce17cca98286ea4d787f271a4cf74470a2085"
+    },
+    "study/articles/sentence/5c065ea32a41a3f8afa6@5c065ea32a41a3f8afa69b9ddc898735b63673c594939968ad6dc950c51699cd": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "Treat hypertension and aim for systolic",
+      "sha256": "3eb030650d98fc8acbe340ddea7b68921099e7352e19eccf61080a03f883ab1c"
+    },
+    "study/articles/sentence/2f0844a8cbd29ed6e21d@2f0844a8cbd29ed6e21db7ef911bf65be4aeb7775a406c56d5f81f98558d7347": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Two meta-analyses identified that antihypertensive medication",
+      "sha256": "f28997b8d524bbe7ee92b4288e82fe2e36e8155faa8e5da93626d1089ec3c8c4"
+    },
+    "study/articles/sentence/dad1f2db8d5ce5bb3a47@dad1f2db8d5ce5bb3a47c89f2975681a185dc863498a822dff22a2dbeeaaa80a": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Risk is modifiable irrespective of APOE",
+      "sha256": "82b0e9de85a269b54364c166fe22e8e3db0e8d2daeb2b54fae9290c0170c34bc"
+    },
+    "study/articles/sentence/fd1f52bb17eaf33104e3@fd1f52bb17eaf33104e3e371e1ac741810264cc97e9201cd9620733c34167e4f": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/articles/sentence/3ba569fabad7f9933829@3ba569fabad7f9933829053d13fd05001f166fd343937c6eff2d03ac9bbc1d83": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/articles/sentence/6ac33ff4149a23b41ad1@6ac33ff4149a23b41ad1799a61a3ff6d673f8b927582104665ef5ce9424fc46e": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/articles/row/c87af1a92f68da639db4@c87af1a92f68da639db429cbb0670a6049bc09d7aea4d789faeaa637c432796b": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/articles/row/d7afdaaee231ea61888d@d7afdaaee231ea61888db213f20bee3d56c14c23e674e57efec0026417cb59bf": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/articles/row/991e9cfcccc1321f4c53@991e9cfcccc1321f4c533eb8257db600385f033dd43b0045d32d19e06f71d335": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/articles/sentence/fe509256c75aed767061@fe509256c75aed76706102b20bd833199abd7e0c952c03e853403baf1c41f7c7": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "study/articles/sentence/b62a1b6f57f15763d0b6@b62a1b6f57f15763d0b617ba8d489af04c897cd2df695bcaaaaf4c3d65fb3d9f": {
+      "source": "guidelines/ADA-2020-Standards-section12-Older-Adults-DiabetesCare-43-S152.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "See Fig 9.1 for general recommendations",
+      "sha256": "c0c1787a11467fa4f4e9e66bbd3542ad1fa4fd504ed40295324c3d889b980b24"
+    },
+    "study/articles/sentence/ff51cbf48213a2a3cd76@ff51cbf48213a2a3cd7630065ba21b9b49777c4ba4865dbfb785c5b0413c7aa6": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "E 13.14c Simplify complex treatment plans",
+      "sha256": "cedb461a4ddef6bac701e03132de96cb060d786e43d7a17e4d44f920cacdb263"
+    },
+    "study/articles/sentence/2e0d7770f58fed589e61@2e0d7770f58fed589e61faad7d7d757d2211c58ebad5989cc3a4f416a0eb9fdb": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 13.3 Screening for",
+      "sha256": "1b25807d7fbe72a3f77742e2b599bc6c6c1cd2db54bf9d3daa30f21714d5b63d"
+    },
+    "study/articles/sentence/7e9ae7cdd2eb48d8197c@7e9ae7cdd2eb48d8197cc9b575bb47476d1a897451359f34205bf40bd3b18cf2": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "B 13.2 Screen at least annually",
+      "sha256": "0874dd198cca714bab877ea45899e679055e71973a970de879774963135f3f05"
+    },
+    "study/articles/sentence/7fe12d1047f94fc0a458@7fe12d1047f94fc0a4588cef33d6b80a27a4987c0ace792fa908c8b627ccafba": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+    },
+    "study/articles/sentence/c8acf25127019b6b399c@c8acf25127019b6b399c6c15ca92f04e8f3aef6fd541fcfa5519e11694d49c0a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Frailty",
+      "sha256": "8e00f2edf01c874a2c2f621822f4d5a8201ec80f5358741ca4ab18e9b2bbadea"
+    },
+    "study/articles/sentence/728646580d488721421d@728646580d488721421dbe34021f42cf8ba4cbabfa71685af46c252b75efcf3b": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/articles/sentence/629cabe10c92de23cf6d@629cabe10c92de23cf6d90c46e3019b87b70671ae401012e95afaf9fa4cbc196": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3"
+    },
+    "study/articles/sentence/35730450a7d005c56d86@35730450a7d005c56d865838ed75505c28aab0f67ae9c3512b43836faa39fea0": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Once-daily basal insulin injection ther apy",
+      "sha256": "28af2c10a0e516fc54189fa0facad85879c8e014bc3ef6928cfa765c4f8023ea"
+    },
+    "study/articles/sentence/368d7081a0ce87fdb876@368d7081a0ce87fdb87615b54314c8964aac99b84b2368b34a2b5f507dd93135": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Once-daily basal insulin injection ther apy",
+      "sha256": "28af2c10a0e516fc54189fa0facad85879c8e014bc3ef6928cfa765c4f8023ea"
+    },
+    "study/articles/sentence/21e57b45bdd092aebf78@21e57b45bdd092aebf7827976ccb586a77584a0f0893b1fcb57ed7f10e460916": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Discontinue prandial insulin and add noninsulin",
+      "sha256": "a9a60060026e168285b13f8676c39844b9e700969bc3560cf650c87ca15824cc"
+    },
+    "study/articles/sentence/48d86bec0d01e093eca8@48d86bec0d01e093eca84e6cfe8ce25600cc8a539812fb3c4b3a2fb3f8efbf08": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Stop correction scale when not needed",
+      "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
+    },
+    "study/articles/sentence/b5a7aa13198e78874cdc@b5a7aa13198e78874cdcf0464691c82b3014f5c9a3a2bf6fe60b3cf99cd4f199": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Examples of noninsulin agents include metformin",
+      "sha256": "958b1e5e00c23937e2a557e044df26702694d09d4657e15abb4c8ff3ba900364"
+    },
+    "study/articles/sentence/ae02d9bc98608f3cb7d5@ae02d9bc98608f3cb7d55e587636bea7b14fa37817534af0a295df48d40a896b": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "E 13.14c Simplify complex treatment plans",
+      "sha256": "cedb461a4ddef6bac701e03132de96cb060d786e43d7a17e4d44f920cacdb263"
+    },
+    "study/articles/sentence/f901d71e83bd09a37324@f901d71e83bd09a373246a5a385fbdce3eff7b2fabbc71890c1e2986c1442caa": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: APPROACH TO DECISION MAKING",
+      "firstSix": "In prospective studies more than 90",
+      "sha256": "5f2cca8efaefaa198226d4c1fcd15ae8860cd7d694f7784b6cb9a0009e0567d8"
+    },
+    "study/articles/sentence/04fc82ff5d2fe3447935@04fc82ff5d2fe34479350ee2ce07ea45b2a81f175c04a05dca9467346ffdab7e": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: ADVANCED DEMENTIA",
+      "firstSix": "Advanced dementia is a leading cause",
+      "sha256": "ed6775db320d6a56556fccbca7471c1d02c956abda6d57c77963135b581782f6"
+    },
+    "study/articles/sentence/c79439eadee91d1d9fa4@c79439eadee91d1d9fa48a684cb06c2da2fc159260be3d1b530aca31a3e36d96": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: ADVANCED DEMENTIA",
+      "firstSix": "Advanced dementia is a leading cause",
+      "sha256": "ed6775db320d6a56556fccbca7471c1d02c956abda6d57c77963135b581782f6"
+    },
+    "study/articles/sentence/db7b178a10c02382da8c@db7b178a10c02382da8cfba4810e1f9c7d6d7ac5205ef9a7d42d35ee2fe50c38": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "In the CASCADE study patients with",
+      "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c"
+    },
+    "study/articles/sentence/a21c914b959191305fb3@a21c914b959191305fb39eacd01d58d68a0e51139c934401db9f324ea67cd785": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Infections",
+      "firstSix": "The extent of discomfort from infections",
+      "sha256": "de4839f538638465804394270ce79a84d609531f3897a6974d4c8b6b79ed47bd"
+    },
+    "study/articles/sentence/e5c7b14f1e9febd74922@e5c7b14f1e9febd749224dc937ac459503682400695ad5c5a6fe67bdafaef076": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Eating Problems",
+      "firstSix": "Hand feeding takes time but allows",
+      "sha256": "5494752afe5a0730d1cbdd27ddf216fe4f2156abe5634bdc9d3bdf2c278e1c9b"
+    },
+    "study/articles/sentence/888b0fdd423c2d00e304@888b0fdd423c2d00e304f4759f11a4c21801ea5521f15a1bd6b9f4b9dfe3b250": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: Eating Problems",
+      "firstSix": "A 2009 Cochrane review of observational",
+      "sha256": "4b4f968061d713b2086737e364fb67277951b04a39257eabaf847e9ab44db7db"
+    },
+    "study/articles/sentence/bf7647ccc93870ea9d98@99f5ed3678087311aebc5bb6aa9c5800614f1bd091da62918ead268086005258": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/articles/sentence/7a1ddb2b47d91639f019@7a1ddb2b47d91639f01939e1285b884f3898f6d9411d65b1634b158bcb54525e": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/sentence/eee6bde3c64866e09d5d@eee6bde3c64866e09d5de1489f240838e1af58c688e7339c3c02c881716724af": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/sentence/cc1ff5bb1356e291a2a6@cc1ff5bb1356e291a2a6dfc1062f55a79cb37a22f28963d4346bcde7eaf4e39e": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must be at or",
+      "sha256": "92a79e40cac8d5ecce4a09b614a7c2c3ca534661cc319356e233c7a89c66e60c"
+    },
+    "study/articles/sentence/81c996922677e9bacde4@81c996922677e9bacde4ce02057207b67da3482251d860487bb07e13c3571c67": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/articles/sentence/78353b5e9bc0192276a0@78353b5e9bc0192276a06951a30c6d8fcf112a5721735c04fe2cd4c63d7c2de1": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/articles/sentence/37689ea9c5ab3dc466b7@37689ea9c5ab3dc466b73433d45f97d3cbc494870fda39f8d6c39b164da3f119": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/articles/sentence/ae4f1ac8302d73814a6d@ae4f1ac8302d73814a6d4049c3116d42a3c50c79e5ef1638568dc2d2e9957d35": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/articles/sentence/1d78fcf3ce903f076a45@1d78fcf3ce903f076a45a38c38b67d6845f871411913e428cd7c112daacc4256": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-Advanced-Dementia-BioC.json",
+      "locator": "section: References",
+      "firstSix": "The patient must have had at",
+      "sha256": "0393d66b7ab672849dc02959cdf6527960d447b7e87bdc977bcf23243d8ef582"
+    },
+    "study/articles/sentence/d848efdb69aa294385a5@d848efdb69aa294385a5dcdeb45ca6620c76dac24f1d749b21cea63bbbe4576c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "By convention fractures of the femoral",
+      "sha256": "6e6ca0eab97d9347664c95be0f460d43ffc9b98527cc22bd06afaf9a32d17a1a"
+    },
+    "study/articles/sentence/fb8bd5b9a7be9ff53564@fb8bd5b9a7be9ff53564c50bcc2d1260369ed964a62b475742ede5035b9dfe26": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/articles/sentence/ea6dc22b19d1181047a9@ea6dc22b19d1181047a956ca305eef47fd0ee3d714798aa45fdb40d1d2f2bac1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "As with other nondisplaced femoral fractures",
+      "sha256": "fe4fa28e0e4b1ab5010356f3427c5774d8cf3fceb660c1ece84a72d6ea193f82"
+    },
+    "study/articles/sentence/ec5f8c148cd7b5cdee74@ec5f8c148cd7b5cdee745cdfd0ade7177524998b350098ffa06084cd936449ab": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For fractures at the base of",
+      "sha256": "f16865af40a6a32600e9582cb5f8b50bf9b7477cec14f915ed399cadb5950e26"
+    },
+    "study/articles/sentence/57c44ef7bc82072cfa19@57c44ef7bc82072cfa198fff66da19447dd1bdc82d8d8c4afa6d1899cf32cbff": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Approaches to displaced femoral-neck fractures remain",
+      "sha256": "d0d694ca7abc1ffa95f28e92c44bf830271f863e3cbf3aa0a75eeb5d86a7fab0"
+    },
+    "study/articles/sentence/0b8b16a6c79cc7aeecf6@0b8b16a6c79cc7aeecf685c4e3089966a20440c324032035ba51a743dbdf639e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Time to Surgery Guidelines recommend that",
+      "sha256": "960c70259f999a3f74cf81fb5f00793ec0558affc6a3bc701f8bc62377680944"
+    },
+    "study/articles/sentence/902a530ca8f00fb3f4da@902a530ca8f00fb3f4daf8f91e095d1f96deddf92fec71f89ef1a1ee8dec73c7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "study/articles/sentence/8a1c85424ec87c614938@8a1c85424ec87c614938f9261691dcbd0b758440a1285f90befebfdf1c929d45": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Unstable intertrochanteric and subtrochanteric fractures of",
+      "sha256": "599be90f755022460f0b92eff51bdc40e3ac3323c63880c521f9734f4d167254"
+    },
+    "study/articles/sentence/66b5fa6781cbf893e78d@66b5fa6781cbf893e78d1395c480de7a6090247d73b47611caece829754bed58": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "study/articles/sentence/e1a43cd8e4eaaf42add2@e1a43cd8e4eaaf42add201c3256d4e0214b23ec9fc2142bfc4938479ed7bde2b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recent evidence suggests that minimizing the",
+      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214"
+    },
+    "study/articles/sentence/27ab7478d7d4c04ff4d0@27ab7478d7d4c04ff4d0afcd7bbad7dc306a2c2ae086d6f0a5a9538b0870598e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Recent evidence suggests that minimizing the",
+      "sha256": "f0a9477dfb9e1f3d611fbd19eba821580786f2bceffa7b525bdb567f347cf214"
+    },
+    "study/articles/sentence/e355fcdf662b91e24c1f@e355fcdf662b91e24c1f13c27d9f928afc07e11a75dcff537d18394938ee15ec": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/articles/sentence/8a7b699e60f04a70e053@8a7b699e60f04a70e053658494492024e12cf9e9fbb279028494b3d5a3fc9730": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "study/articles/sentence/a2eeeca752d6aa32b1e6@a2eeeca752d6aa32b1e6f7543e545a4845796c2056a7d22c47cb965a0bc0068b": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "study/articles/sentence/6cb12984acc4e53ccb37@6cb12984acc4e53ccb37b7dccf5741d2cb19ecb5f13c85620f761fb0149979e8": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/articles/sentence/3f5d19f5a1fb9afc496a@3f5d19f5a1fb9afc496a0c469bb8e5aacdc033e644592f83a2acc8b3d48accb7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "study/articles/sentence/ced36877bcd3bb77904e@ced36877bcd3bb77904ea35dd13a8aacd6ac0d504521969b31622211c9cb91c3": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Additionally medication review elucidates unnecessary medications",
+      "sha256": "38e8a4940279e7724d7ce7a7278c5176c59c16930b2da7dc8b1601c0de615a3f"
+    },
+    "study/articles/sentence/96892ed1de0d1134a4b8@96892ed1de0d1134a4b878cb617b80db024ae92165e598e1c134d52107b3027f": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Tube-feeding is associated with agitation increased",
+      "sha256": "5869d034ba824f9ef0f706eb7aa289dc3962e02ee61c80fb6aff07f4b5fb6b27"
+    },
+    "study/articles/sentence/633590856b390c35bddd@633590856b390c35bddd57a1ed554398bf63ae0593da370b0796dee9eed6d8ca": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Tube-feeding is associated with agitation increased",
+      "sha256": "5869d034ba824f9ef0f706eb7aa289dc3962e02ee61c80fb6aff07f4b5fb6b27"
+    },
+    "study/articles/sentence/e1d68a4d84062116a91a@e1d68a4d84062116a91a900f21922f5921fccf97f4c44325778b52773c906dfd": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Don't recommend percutaneous feeding tubes in",
+      "sha256": "ba490f939e75ddf3423c1418f8f047141004a3906e105ef6cdd8fb525da8d00d"
+    },
+    "study/articles/sentence/79f3bf057ac0b0e67501@79f3bf057ac0b0e675018be1e98c0308790937838d8f1f3a65f7eb1fa910d19d": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Careful hand-feeding for patients with severe",
+      "sha256": "5fb917f7f15b0d3a0aeafe6da70ac9dc312dcc2ed204cb8ea0a7025241add0bf"
+    },
+    "study/articles/sentence/794abceeb9eee1adcdbd@794abceeb9eee1adcdbd70d3455a8152eff951818a8b3ee749e455acbc498226": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Unintentional weight loss is a common",
+      "sha256": "2af9bcf99876da0f4af89169d8a0dc52b751a4bd83ec4e49246d31b10bc8efeb"
+    },
+    "study/articles/sentence/10c93e3067716edb7f84@10c93e3067716edb7f84d2d57e798728a8acfcc3bab2974a444347365a7871c1": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "study/articles/sentence/ce54dccb8ba0e361247f@ce54dccb8ba0e361247f8e934ad78c426e5c1989143d772be0d41241225a36df": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "study/articles/sentence/49cd34cefa596cef88f0@49cd34cefa596cef88f0774d6a89b003ac371f0f2b045026ba70ee702b857fe0": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although high-calorie supplements increase weight in",
+      "sha256": "62af21b5bd9ebadc64e52b52d7fb0d58129fda3bb4e0590efd2ba7d60dc627e9"
+    },
+    "study/articles/sentence/74d5f813999052479d77@74d5f813999052479d77b9feb6ece235ea8d138690f4557f0bfc5ee6f675cf9c": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "study/articles/sentence/7175698c6ff7f5646335@7175698c6ff7f564633524136da429aa9a3773f172d3294d7a7a7c90ed9362a4": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C It is recommended that",
+      "sha256": "17c66d33fd58da30cdcf5c74d5cc7a405d03c340d710db4c1343129bbb91670c"
+    },
+    "study/articles/sentence/895b529ab0cf9d5001a5@895b529ab0cf9d5001a56e6ee1150affc14b81b92d5af4642d89a795ad9e2423": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C TAVI is recommended in",
+      "sha256": "ab65371bb326c47da65cde1b5e4a3022128e7a961d4680ba488acc5dcdc84657"
+    },
+    "study/articles/row/ceafc48bf5ddf920e227@6af9eae62352dfde72086c2096ab2596f774d38b511221575b98ec50a8075ec7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C TAVI is recommended in",
+      "sha256": "ab65371bb326c47da65cde1b5e4a3022128e7a961d4680ba488acc5dcdc84657"
+    },
+    "study/articles/row/ceafc48bf5ddf920e227@d479d87bb609d7a00d0c502e65e63ff5c5c4281eacd6f3fec9924f7f97983e7a": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "fe6244b275e40520bea32406e2adbbbe261fdb7674f604565be4ffdc198821c6"
+    },
+    "study/articles/row/ceafc48bf5ddf920e227@3d7bd632815ba0a2284b3bfed7af61b750893095e76f29f204532f982d032a01": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "a98a1fba64ed870b7f1c26d3883074a0f84e24dcc232219e1e23f6ce62579404"
+    },
+    "study/articles/row/03d408b877768227b1fe@7e33eaad5b2e787fd2c1b37e19e8d1c765b8274c89a09da1269923c66ea05749": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/row/03d408b877768227b1fe@807ebebaadaf80f4f43b14cdd280ec6b8c6841b5a9dced828313059a4cab8389": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with chronic severe",
+      "sha256": "6b43d213619fb1d359830c6b48b7f99ec72aa6bc004a4466dc8f4216bbbc8d1a"
+    },
+    "study/articles/row/ab927a6874112ff2c95b@4afdb23c91cdb575e49a0646291a2e5366f91ac5c1cf0f00b528405d707ce321": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Very severe AS mean gradient 60",
+      "sha256": "aed33d6a1af49132d7fc3e87e4946b003385c83ad2f1bfda7ad608cd1d41d7a6"
+    },
+    "study/articles/row/ab927a6874112ff2c95b@be08a302c262d0fe5eee67074c3226f1baee771b50a3ddde3a658e0392a0f6de": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In asymptomatic patients with very severe",
+      "sha256": "8f771a4769ca7b9c2c807f8dfaac4f42111887fafe738cbc258ca2f27973e55c"
+    },
+    "study/articles/row/fe891af1ff2d3d6b11e8@af7134194cd0478ee1ce1e56126e3108341ac6cb45947d9f5287292f8b5b002c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIb C Transcatheter aortic valve implantation",
+      "sha256": "6c717c6df5963b478f7e67fbe0a94cb98498c8c119ddcea8212d98f3445bd8ce"
+    },
+    "study/articles/row/fe891af1ff2d3d6b11e8@f0c218bbf56e2201f15d5862d600d4b71fdc813d6a906823c6c650d90be757a0": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic TAVI",
+      "sha256": "e9615fbdf387e696e0305ab8fe167122895bcd269325e34476927e2d0deb3e90"
+    },
+    "study/articles/row/fe891af1ff2d3d6b11e8@e891ef48dd8a8b28da9e2184ad2ce9ce8a231eccb3c3c24e2a42b64a0e97d9cd": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic TAVI",
+      "sha256": "0ca59ceb649047e226ef01989be482265e8351ce6ddcbedbf2b95ffe5bfcd808"
+    },
+    "study/articles/sentence/733d2512f201091b0a48@733d2512f201091b0a4888351db986819481adecb9823add53952f8830bd7bdb": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Randomized controlled trials and observational studies",
+      "sha256": "1615532ca5b9eb1eb765da524727136ea6523e4a6c9cf212776f87abb5bccb10"
+    },
+    "study/articles/sentence/57e18b856c1897c6f83a@57e18b856c1897c6f83a6af10fb728f3bb0f0366b9a8e1858f9d7b48409192d3": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "2ba912e6b9c393e2aa715adac433d0394765ee426e654926403da01fdb65b217"
+    },
+    "study/articles/sentence/970bacf6eff1719e6e29@970bacf6eff1719e6e296ae37178abccec0cb3358d11c3c730f3453b2873f820": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/61a5d4b3b85cfed3b726@61a5d4b3b85cfed3b726c06806330aeca1275d705321a458dd61c5bc916dad40": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/f92b441d6385249bccea@8272f7dc407b11bb4b58065436fc5ccc825a6533780052e9a49395c5543bb3ea": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "High-gradient AS mean gradient 40 mmHg",
+      "sha256": "27ccc0156a4e2db777ea82b5158efd918a96c22a1132fbc57574f1fe376774d2"
+    },
+    "study/articles/sentence/cb3805a6828c933b7c82@cb3805a6828c933b7c82f643fe1d89b69feb26e71a4b55d5d3fa28fde2ad1d7b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Discordant high-gradient AS mean gradient 40",
+      "sha256": "9fec2f6daea2ffb74c2a3cb428ff863eb50a1d6379e4e9ca41fcf2af79ac7249"
+    },
+    "study/articles/sentence/349ff014a8c8a3d67be0@349ff014a8c8a3d67be05030b53c5fe51187246323f7123f143a57432f4308f7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/6b89931e536dc8b4f304@f8ce975a6015d90774086e8178698c7f254215dd447ade7e46278ac591e27254": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/55f06ee1fe92d43bcd10@55f06ee1fe92d43bcd10198275f86f7f658daa11f2e426f1e2615ebc1deb022e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/7c935baa3a5348713bfb@7c935baa3a5348713bfbe6fccebc6d4c99de75002283639566fcb5c4153ec71f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/68eead2f8295a5ccc2ac@68eead2f8295a5ccc2ac6d0014d6073629e5bbd53fd5df4290d49654b6e14d29": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/1ac00470d925add1b9af@1ac00470d925add1b9af7b934143f99cfd2d76acfa0668efb0e1ae52f307f0d7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/beeb01763b2ce16af6d6@beeb01763b2ce16af6d68d7bd31080e56082975389305b09abb2c7c2d1be5a7f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/825ba34f884626ac874d@825ba34f884626ac874d7b32ffe2d5b70200011057fd949dc6e7615d409ce8d2": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Recommendation Table 4 Recommendations on indications",
+      "sha256": "485a5f50fc79d5687bf186b16d3739ff1b06e86657380bf88441a7eadd0ee7bc"
+    },
+    "study/articles/sentence/4b2e336d2c21db5b436e@4b2e336d2c21db5b436e5db8cdfa987a310abc3d1491d6b8971dda94081bf517": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Very severe AS mean gradient 60",
+      "sha256": "aed33d6a1af49132d7fc3e87e4946b003385c83ad2f1bfda7ad608cd1d41d7a6"
+    },
+    "study/articles/sentence/9ac23a9b168f43df682a@9ac23a9b168f43df682a2e980a8c7edbff2e79c7ee96956f9ba8149fdbb4f8a0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Severe valve calcification ideally assessed by",
+      "sha256": "4f80a1f4640e5b3bac998d5d890438cee0a92564d285b04fbb082fad52331393"
+    },
+    "study/articles/sentence/adbff93eba99a8b420ac@adbff93eba99a8b420acdc00c32183aa88c7142e8e9d9c81b332378d0da855ab": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Markedly elevated BNP/NT-proBNP levels more than",
+      "sha256": "67e1d89456845015e7bb55af652c45896d9d439b1c3593060fb0f89eb57ede91"
+    },
+    "study/articles/sentence/39ef82aa6538628ca022@39ef82aa6538628ca0229618fd90bc357782c9fcb53cf666ad0c3a937c6b9a95": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+    },
+    "study/articles/sentence/022540c3f4c55a679f88@022540c3f4c55a679f8845fa1f2368d6f523a602f9c8e604e825a545c906ad39": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+    },
+    "study/articles/sentence/fcab63e9ef6857addfbc@fcab63e9ef6857addfbc363ff1e8c646b89672e0f28990512920fe37aee7fdd2": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/articles/sentence/b50bbebc45f6f09527e0@dd1e50f3a0a10b0232e5a65ad761273fdc38ba7a87216dd2b1f5139ee84ce380": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/articles/sentence/3a92773651e9d4e81e92@08951a5a4c6e5da9a4cc3efbb5741116a462ba5b0d4627c52be01287f5244ca5": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Stages of AS Stage Definition Valve",
+      "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
+    },
+    "study/articles/sentence/db1d32221f53f21cc292@db1d32221f53f21cc29283c0e7c6da3f83da7b1f87dee0c563cd8b9d37b1c9ce": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In adults with severe high-gradient AS",
+      "sha256": "d3729547592548075b28fd33561f86e116351df24c57ddbbd5f227555649bbc4"
+    },
+    "study/articles/sentence/8cd372e0795d912ba76d@8cd372e0795d912ba76dac0a66c03ef7817789162adefaae2b875b0ebf753a3b": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In symptomatic patients with low-flow lowgradient",
+      "sha256": "305ec002484ae14985df0686b78804558be102a85927d382ea33e21c39971c95"
+    },
+    "study/articles/sentence/b89fc4c5d0a336206b85@b89fc4c5d0a336206b8549d3bed34bfecd0747254fcf3d3224ba11c82b2b6c7d": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In symptomatic patients with low-flow lowgradient",
+      "sha256": "c2a7804092a3ad94aebbfe61fe415a94522dc6fa9d04e53f213ec4f67f5a3df0"
+    },
+    "study/articles/sentence/5dd458783e010b26756d@5dd458783e010b26756d488faa7d6291a6dd01ec56d93c0ca9547cf5ff22274d": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In asymptomatic patients with severe AS",
+      "sha256": "5ff8068eb92521ccf28237ae988fa7cb8008038900e4baf26bc20797d579deff"
+    },
+    "study/articles/sentence/825b80c8267298605a0e@825b80c8267298605a0e783f068cafa1aa2600ddf7a7a5bd0882d3d9a16b53d9": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In asymptomatic patients with severe AS",
+      "sha256": "89039f2ea5a23abb41473d35950e3aac74de1acd780be995576bdc3991a647e4"
+    },
+    "study/articles/sentence/788659109bcbf0042b2e@788659109bcbf0042b2e811e491eb058b5fce1dc6221e97d640668042e6ae8a8": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In apparently asymptomatic patients with severe",
+      "sha256": "5affa25363efa13ee38aaa967bdc79ea3f9b1c97c13bca5f19d208fde3f48036"
+    },
+    "study/articles/sentence/cc3cbb340c3916ff34a9@cc3cbb340c3916ff34a92da94ce4245373f8c3856b141cfaf059bdcb3e864925": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In apparently asymptomatic patients with severe",
+      "sha256": "5affa25363efa13ee38aaa967bdc79ea3f9b1c97c13bca5f19d208fde3f48036"
+    },
+    "study/articles/sentence/ead3dc72198686ac92e9@ead3dc72198686ac92e9133aace13734b4a0a4944036935e64dbd05460675076": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In asymptomatic patients with very severe",
+      "sha256": "8f771a4769ca7b9c2c807f8dfaac4f42111887fafe738cbc258ca2f27973e55c"
+    },
+    "study/articles/sentence/6385f6770d6cc20c84a0@6385f6770d6cc20c84a04c289483bdad1241a61d7ccb3be974f1c97d296e9763": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In apparently asymptomatic patients with severe",
+      "sha256": "42c920e8cfcbae38c030860191f73d10608ff25582b6353766fbd68de520fa4d"
+    },
+    "study/articles/sentence/0a699a94c83285dfe973@0a699a94c83285dfe973de51e8312fe99f541313fa4eac51265a68479bbb1299": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "In asymptomatic patients with high-gradient severe",
+      "sha256": "299720aa01704db821eb4e44ff8f3fd1031a3cb2198fb34a3be3c7f694d8c39d"
+    },
+    "study/articles/sentence/6b6d702639ecf6c6fdfd@6b6d702639ecf6c6fdfd24d6b6c5c50e10beca38d9d6170594d13f52b7626d38": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients of any age",
+      "sha256": "9f8854a2f6a051f5a1ee9791cdaff435997f609592bb186218b6d32102fa0793"
+    },
+    "study/articles/sentence/506b60e0659437a2ce0b@506b60e0659437a2ce0b68eee51144b9ff05d72a45019f503ef996458843fe55": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C TAVI is recommended in",
+      "sha256": "ab65371bb326c47da65cde1b5e4a3022128e7a961d4680ba488acc5dcdc84657"
+    },
+    "study/articles/sentence/b39139c9b360a80996a5@b39139c9b360a80996a59a340383d671dcdc61926f7c4af37b7c20b334639f03": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C TAVI is recommended in",
+      "sha256": "ab65371bb326c47da65cde1b5e4a3022128e7a961d4680ba488acc5dcdc84657"
+    },
+    "study/articles/sentence/e0edd727dea9510e4eaa@e0edd727dea9510e4eaac8816a884a5e951fc6bd50940ae01dbff5b78ab21a5c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "I C It is recommended that",
+      "sha256": "17c66d33fd58da30cdcf5c74d5cc7a405d03c340d710db4c1343129bbb91670c"
+    },
+    "study/articles/sentence/ea7cc1434aa11f0a435a@ea7cc1434aa11f0a435ac2793e7ebf9b0c12797518db9100fca51f49aa903172": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "fe6244b275e40520bea32406e2adbbbe261fdb7674f604565be4ffdc198821c6"
+    },
+    "study/articles/sentence/740718a013d333657146@740718a013d33365714699db0974a1fd67483b2dd3cf5062506e626394762d67": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic and asymptomatic patients with",
+      "sha256": "21a97e9b0fda6ef75de768ffbfe5bf77b710485f3b638102a29f8ba719f06b09"
+    },
+    "study/articles/sentence/6b0aa07ca8216fb199f6@6b0aa07ca8216fb199f6b638e1c2ed9ab39e8b9e7e8f8826df4367234a900e31": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "fe6244b275e40520bea32406e2adbbbe261fdb7674f604565be4ffdc198821c6"
+    },
+    "study/articles/sentence/1fdb0c2f37bbdca4089c@1fdb0c2f37bbdca4089c9b36355b4495692a89a4a4a1874c5df56ee57dc4024a": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "a98a1fba64ed870b7f1c26d3883074a0f84e24dcc232219e1e23f6ce62579404"
+    },
+    "study/articles/sentence/c120b3022dc9db0a012a@c120b3022dc9db0a012ae2c542b1747fa6a8ee1a0050ac13789de424871fddcc": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients of any age",
+      "sha256": "9f8854a2f6a051f5a1ee9791cdaff435997f609592bb186218b6d32102fa0793"
+    },
+    "study/articles/sentence/9f88122a5d6a7c586ae9@9f88122a5d6a7c586ae95c820391e244050fd1226c19c58d614d9fc3e7aad6e3": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "For symptomatic patients with severe AS",
+      "sha256": "2ba912e6b9c393e2aa715adac433d0394765ee426e654926403da01fdb65b217"
+    },
+    "study/articles/sentence/6e421a59a167a542132c@6e421a59a167a542132c4df2a00ee074d3f6f528104ac64f97d2b360bf6dec38": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Risk Assessment for Surgical Valve Procedures",
+      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c"
+    },
+    "study/articles/sentence/169b9f773f8aa050ea94@169b9f773f8aa050ea94196d5cb74cb559c28e955db97259bd6393586ee48fe1": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Risk Assessment for Surgical Valve Procedures",
+      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c"
+    },
+    "study/articles/sentence/5d14737b4c9df13aa683@5d14737b4c9df13aa683ee150f6a36222a701b6bd417fb389821527365feeaad": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Risk Assessment for Surgical Valve Procedures",
+      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c"
+    },
+    "study/articles/sentence/4197ceb978eb4da78625@4197ceb978eb4da78625570b980bcf8a4013bce74534549d800f6921abdfe73d": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Risk Assessment for Surgical Valve Procedures",
+      "sha256": "b9673ae738aa82a53e64a4cb4db53c9a4af514cc028c687f36d882a76c04f28c"
+    },
+    "study/articles/sentence/864b5d183e71fc1d9a54@864b5d183e71fc1d9a543f5d4048d3a43b29d92b21ab3089f3848bef77785302": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/971052a68a2c25ff7c7a@971052a68a2c25ff7c7aaf742782ca08c976212e8e5f60621b635a8c5f90867d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/fb95680f18d39e66b6cc@fb95680f18d39e66b6cc5feb19b509aa6eb24884950976e59375229ed4499c7b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/14298d7bf4a35bb36a53@14298d7bf4a35bb36a539d853f9b31a744c049bb9caefc679b36606314e78b9b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/babf0aff1c37a4a40a98@babf0aff1c37a4a40a9856f7945692e7351f7036e81ff36cc7544012b57b07c0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/17e63f9b32b8606878df@7eb3134385c71556f8d57f443d5248075fec0375fffeb1eb557907d035b5e268": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "However the detection of concomitant cardiac",
+      "sha256": "5269384e7969c018acc0aff6afb3fbaafd3836f5819943bddbe414bb0b4f6a4f"
+    },
+    "study/articles/sentence/d29cc44692f430c556d4@d29cc44692f430c556d4ecfc61b3aa2753680505279199bd6188e061ca85e1e8": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "I C AV repair should be",
+      "sha256": "539213f2fc232540e88dbaead64d483c34b9d7ea637ec2cc8e48665035526c99"
+    },
+    "study/articles/sentence/9f512054ca37a8bb9b4a@9f512054ca37a8bb9b4a897d9ebb521df3f37ae707794d402ccdeef9eaa32c65": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "I C AV repair should be",
+      "sha256": "539213f2fc232540e88dbaead64d483c34b9d7ea637ec2cc8e48665035526c99"
+    },
+    "study/articles/sentence/319ac2e782cf66286181@3b9c8d36c51cf6721ae76eefb4c7a9f92107ab5e606e380b19a42acb89e51aaa": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "I C AV repair should be",
+      "sha256": "539213f2fc232540e88dbaead64d483c34b9d7ea637ec2cc8e48665035526c99"
+    },
+    "study/articles/sentence/5aca3babec2599793028@8c841468538e523a00b6cc76c571769aa4d5979a920cb994196602fbe2752a75": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "I C AV repair should be",
+      "sha256": "539213f2fc232540e88dbaead64d483c34b9d7ea637ec2cc8e48665035526c99"
+    },
+    "study/articles/sentence/d37ac9643f6fe6637bbf@d37ac9643f6fe6637bbf10eee88daa79123e8dce4495365d20eb798a51cf9b8b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "IIb B Continued TAVI may be",
+      "sha256": "90b66930da281d990951846235dec1d3aa64b561777dfdb0b7256b5c4d07c02f"
+    },
+    "study/articles/sentence/30aada068e2ec0c8220f@30aada068e2ec0c8220fe5c7a4e1002636c576144cbcbcfbb17bd0b73c33c280": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with chronic severe",
+      "sha256": "6b43d213619fb1d359830c6b48b7f99ec72aa6bc004a4466dc8f4216bbbc8d1a"
+    },
+    "study/articles/sentence/50a6c9ce38d0ff7741b1@c41f05da782d36104a3fd976427b96f387b2dadb1bec4d460a0a76e759c2b6a0": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with severe AR",
+      "sha256": "1661d5a1e0482669c374fb51d5158b01e8a772b20bd162cf6fd8b84e3bef1d67"
+    },
+    "study/articles/sentence/3c0563a42465e30cc8a5@3c0563a42465e30cc8a5f5b9b265cf6d984da31bb55ee06ba9dbf5a66b2d2f30": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with severe AR",
+      "sha256": "e33991dd5e3ebf361df7d6505edec376e27656d372d136903dfa11f108e591e7"
+    },
+    "study/articles/sentence/616673e98ce04ebffe81@616673e98ce04ebffe8199b47bd9037c011782f50c5ffeb6dd3c52c17bb57a77": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In asymptomatic patients with severe AR",
+      "sha256": "e33991dd5e3ebf361df7d6505edec376e27656d372d136903dfa11f108e591e7"
+    },
+    "study/articles/sentence/480cc944e6295d692c18@480cc944e6295d692c18016bc2e96baa422399ec87f6cacec51e8ef954df3e68": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "However in a national registry these",
+      "sha256": "b73be5e3abdbe7ac21af2e078d2f805525c15e460cef5557ac41899e98cc05d7"
+    },
+    "study/articles/sentence/d7b662506368625b1b97@d7b662506368625b1b970b930eb3aa7f99f4b4493acbb48e685f5cc6f3813524": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In patients with severe primary MR",
+      "sha256": "f8a68b2de2318d2d725e8fd748d32ac73abe317215228cb230ca54349687a9d3"
+    },
+    "study/articles/sentence/9caee4a8bded8c20cbcb@9caee4a8bded8c20cbcb8f62973d134542a27a6c1344eecb660a67170c904c81": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "However in a national registry these",
+      "sha256": "b73be5e3abdbe7ac21af2e078d2f805525c15e460cef5557ac41899e98cc05d7"
+    },
+    "study/articles/sentence/9a686aa4d0f19e237fa5@3816058bfdbc9d9fc1c29d0c54363860a94adcbe964402740c9e7ea622db348c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "However in a national registry these",
+      "sha256": "b73be5e3abdbe7ac21af2e078d2f805525c15e460cef5557ac41899e98cc05d7"
+    },
+    "study/articles/sentence/e6e6cb587568fb214a91@e6e6cb587568fb214a916ab4945ce25d77be51c8d907993348cf34bf789d80a0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Surgical MV repair is recommended in",
+      "sha256": "d864297cb6097aae3ef8a7bd80e51fbac69e8c79403df944d23e383774707828"
+    },
+    "study/articles/sentence/911ae969aa8cca6a859f@911ae969aa8cca6a859f7f9b75fbc031bedf11118f7ff6f441964d3429b96d23": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "AF",
+      "sha256": "26787c574fa5868797e87f31389247529f1ca7a0675401b9e014a746ddf74cfa"
+    },
+    "study/articles/sentence/ed794130cdae075d93a8@ed794130cdae075d93a853c5b3cb121004d8903795832045792aacdd9db68dc1": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "SPAP at rest 50 mmHg",
+      "sha256": "cb1a4cc02316884ea3f52e5ef84e24a3eaafec377e50211130ebb54180be8979"
+    },
+    "study/articles/sentence/c30b5a6995935741140d@ff0d28b9f216b023502a07b9bab8a0dcbc54161cb39a87fb40e92052f152f74b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "LA dilatation LAVI 60 mL/m2 or",
+      "sha256": "85be71c45697d4f0e7ded2cf9af66447e5e01129194b93e6b369899255c7a482"
+    },
+    "study/articles/sentence/9fdcb58ca20c3e57b6e5@9fdcb58ca20c3e57b6e5338e28a774f07a70a5c3a71f2977fd6a483634d75f5f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Concomitant secondary TR moderate",
+      "sha256": "f989e950de8f71efad7d09b80149fe51fe4266f2ddf0d9cdf04bce74269e9220"
+    },
+    "study/articles/sentence/ac772fbe72d6544a74e8@ac772fbe72d6544a74e884a571d4f7463c6bcf2dc1c3854cc52698c20c105dc8": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "I B MV surgery should be",
+      "sha256": "5ea91d5ce1de2f0291722a2cb5c806039fa681aa9cc91269049b5f5e225c4a08"
+    },
+    "study/articles/sentence/bae2dafc784ced90f516@bae2dafc784ced90f516f871704adf1cf9ea835c9a253f782dc3866d1c9498fd": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "I B MV surgery should be",
+      "sha256": "5ea91d5ce1de2f0291722a2cb5c806039fa681aa9cc91269049b5f5e225c4a08"
+    },
+    "study/articles/sentence/d106ac5465cb8ac631d0@d106ac5465cb8ac631d0430bb4579c30abece8022bb5bbd2d437f02c4b978b65": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "I B MV surgery should be",
+      "sha256": "5ea91d5ce1de2f0291722a2cb5c806039fa681aa9cc91269049b5f5e225c4a08"
+    },
+    "study/articles/sentence/10d81f331c41adc2800c@10d81f331c41adc2800ce211d826f388c542dc9f4869a159f4086a84fa9662ff": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In asymptomatic patients with severe primary",
+      "sha256": "ea6d2eb73dcf66cbe96068d691e53f6ba81ddc6b10eefa69e2b6a34f29882a55"
+    },
+    "study/articles/sentence/e1cadda858778ef30587@e1cadda858778ef305874ecf450a6dc68e4d1ee8a7fb1449d7919be6e8ddc22d": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In patients with severe primary MR",
+      "sha256": "f8a68b2de2318d2d725e8fd748d32ac73abe317215228cb230ca54349687a9d3"
+    },
+    "study/articles/sentence/d252840a0270f2e984c8@d252840a0270f2e984c816710af306550ff828e7918abc243d92b8cf5db2c1b0": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In asymptomatic patients with severe primary",
+      "sha256": "864842abbb53ba9933f68018ee5c45ff7d178b9533632af22bc9f94fb2fe47d1"
+    },
+    "study/articles/sentence/9968d55fb5b3614c3e16@9968d55fb5b3614c3e162b2d4097fb220eca54b003322aae1ac2e91101d8f536": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 53",
+      "firstSix": "In severely symptomatic patients NYHA class",
+      "sha256": "251da14cc381c0af796b278dc03d6aa10fd0fa253015a09779a2bdffca5ccd3d"
+    },
+    "study/articles/sentence/62fc101827ee9d992eeb@62fc101827ee9d992eeb58777e726f7f374e1fc3932ba2f0a349253f0374385d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/10055c69c6eb2c938e44@10055c69c6eb2c938e44fb10b7b45cf9a1ee5dbfb502ec1a362c4adb733746f9": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Mitral valve area using Recommendation Table",
+      "sha256": "6a3fcb4a7013697eb7cc1778cdc1e0251d3bcf64fac1a953a4e5a6ebf61a2963"
+    },
+    "study/articles/sentence/7e2ea98be3976a0a752b@7e2ea98be3976a0a752bee8ae0d96450fdd22bf1310abf0a09798bccd7531cc0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Mitral valve area using Recommendation Table",
+      "sha256": "6a3fcb4a7013697eb7cc1778cdc1e0251d3bcf64fac1a953a4e5a6ebf61a2963"
+    },
+    "study/articles/sentence/3722371a01eb5c448da2@3722371a01eb5c448da2e4b250dc97e5bec3b2d214bf5b1fd831b2d2c7f16c25": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Mitral valve area using Recommendation Table",
+      "sha256": "6a3fcb4a7013697eb7cc1778cdc1e0251d3bcf64fac1a953a4e5a6ebf61a2963"
+    },
+    "study/articles/sentence/292b70f4bb271cd093ca@292b70f4bb271cd093cadb5f30b5337759fd15774b8ba3d5f56919544277713b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 45",
+      "firstSix": "Mitral valve area using Recommendation Table",
+      "sha256": "6a3fcb4a7013697eb7cc1778cdc1e0251d3bcf64fac1a953a4e5a6ebf61a2963"
+    },
+    "study/articles/sentence/89cbf9b596ae3a7aba38@89cbf9b596ae3a7aba385d63a3e04b33e29406565d038a478a6706309d1d2d84": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/9b7f909fed0df290ac5c@9b7f909fed0df290ac5c8849eb2a4f3af1707c3f877bae4901204326e98f7d50": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/1518ce0e8c21b76ff5e7@1518ce0e8c21b76ff5e778c64b776dcf19cab8ccadd41f0de3fe08d366535662": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/df3aba586d4d5bd28791@df3aba586d4d5bd287916beb8bbee9cd53a69bfade74fd71c3b7379e66e38d4b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/6aea8dc1f773c3018e29@6aea8dc1f773c3018e29cb85cf88dac9e5eb143debfefa411510773fd18865d9": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/8c03bdb08112069848a1@8c03bdb08112069848a11c2477182de78a706aa8d10e2e856642d4b46ebf0a32": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/7d48f6baab084b8a6686@7d48f6baab084b8a6686d4210778109b50562861bd8a75f3372650209c024fb0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/facacee6cc6901ead465@facacee6cc6901ead4651f7966eec535d59c417f906cdb1590ac74003bcea8e6": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/310346332d976f0fa360@310346332d976f0fa3605a42a44737e5191340dbf0d8074cf4d2878dce211de0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/2b35269265872c48c4fd@2b35269265872c48c4fd196ad014197c1e372c3fb61d46b332bbd29669159436": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/0a5dcba5e7133834cf11@0a5dcba5e7133834cf11f6355a1126bb406b92a3c1df2163490c84f588ff3ead": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/51e5871f78e911be70ea@51e5871f78e911be70eaf1c5f468871f1541d58eb385520d19b17ba850023bab": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/2b0480cfea072d7195c3@2b0480cfea072d7195c398ed2a3ae1bae7662cae286299c160a1f464c7d06723": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/db6b6b40c4fb147410a0@db6b6b40c4fb147410a07b6a40bda7ffda0c671794cf9c95f4caf72d0faa66d3": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Table 7 Clinical and echocardiographic criteria",
+      "sha256": "a03bb052d9f762e006c173035fb25916626f3b0d8ad6bfa0a12224164cc4c047"
+    },
+    "study/articles/sentence/a58e7fb9f8197a74883d@a58e7fb9f8197a74883dde4ec6c7a07dca87e6c12d15c62d063233d92813a22c": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/28c0b5661e81f3e47236@28c0b5661e81f3e47236c535b70fa7c65cc1ed79fe7c83bdc7f1d56e969eae62": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/689b200ee3a8838c6e22@689b200ee3a8838c6e22aea6e8846c44861bf606c57e43f1adb2f1ebd4bab1bd": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/b5f3b996e0f7aef8b389@b5f3b996e0f7aef8b389992ca7b0c867a34e7f506c5194b68ce88ba31e40bf45": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/26730eef8cb7e0a0ef71@26730eef8cb7e0a0ef710bc9490eece70a57ee7d662238744e7b106499d1f27c": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/4e89cc1239c0c4fbcbf3@4e89cc1239c0c4fbcbf3456895cddb79007ee2c0ad98f05d8f2ab12b8a48c7ee": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/9fd364566e58a76e070a@9fd364566e58a76e070a93b1b3c1df34ec0cdc1f234c6b3273049dbea272838e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/5ef84ca1a7a08b09c3aa@5ef84ca1a7a08b09c3aa823f71a757ac3fe67c5e70328a5a784c2d5ee91f0fca": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical mitral",
+      "sha256": "e5ec293dcdddbeb4fb9f1e9b08fc46ceee61bac12ebcbeb5ff11dccee3a80252"
+    },
+    "study/articles/sentence/29e54711026b63f1388f@29e54711026b63f1388fc88f77225c3889661d5b78c68c31008cf69360285fb1": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
+    },
+    "study/articles/sentence/6b5e46d895b82259419e@6b5e46d895b82259419eae1b7851102c227132d8654ae90bfa088935a1625360": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "eEducate patient and reassess at least",
+      "sha256": "120f86293b4de01fb1b30c458133465a12232e92e666b5a9f85c85c01a027c93"
+    },
+    "study/articles/sentence/fbf61bf3adc8d546a11b@fbf61bf3adc8d546a11bdd9580af9f84e6011d2fe2249bc58abb322e01533707": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/c7660091fa48f377fe7f@c7660091fa48f377fe7fc3b97d9bcfae7ea6ba181807921de48b52055b0d6fc5": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/7979fce4909faa295306@7979fce4909faa295306096b4c3d3c477854d74c6869451fb66081d889a64837": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/9f209cb47ac335b6b28c@9f209cb47ac335b6b28c8980108055ead5b33856b287c7052ef45462133f132b": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/7d56dec8f26c77cc5060@7d56dec8f26c77cc5060da59c76395a596201ecf6f5c5ae0f2a6acd2b83ed1ca": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/articles/row/130023b2a7a1d6cfdd97@130023b2a7a1d6cfdd97d4c302a69bc593b4b6eed591b0c46378ab2298125b59": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/articles/row/cd1aa5a50a2a2c8243dd@cd1aa5a50a2a2c8243ddf85b48371a7d55ee2f54cc5539493b6f469b1f46f415": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/articles/row/2265f76fe9b6bcf68ec0@2265f76fe9b6bcf68ec08cb63942f320a8927e661ed2ca84b9c04b4f14ee0e1d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/articles/row/1114fd6831fe14c1ab4b@1114fd6831fe14c1ab4b49971018acdcbe20f14ad08515921a1ac36286722f64": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Table 10 International normalized ratio targets",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39"
+    },
+    "study/articles/sentence/6fbc0d7e2e29b842a0c8@6fbc0d7e2e29b842a0c8074ca7a4b8c1ebc44b1e629e5e016dc1824f0827c6b6": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "bIn patients at very high thrombotic",
+      "sha256": "2e1f2acf0ad8f444d4bd15af44677db78ebfe50c9eaa7a55d00bc6c343db3e11"
+    },
+    "study/articles/sentence/07d02695f3cf83d7a437@07d02695f3cf83d7a4372e21435d5555f9c933eb66b0ed228febf3c5710aedaf": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/d1256d2fbb7aaaae52d9@d1256d2fbb7aaaae52d9cc02c2ec439eecc8bb9ed5219eac64fe5c09959a9c12": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/2405a8e6d7d33b7d6715@2405a8e6d7d33b7d67151ea6cee2cb949f586702b45a56ce1ecef26d1d94d45e": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "In patients with a mechanical prosthetic",
+      "sha256": "fe0cb224a56915ed4d0570d46f49e1ab31f7d8dec9eaa6c900eed49f5d88d98c"
+    },
+    "study/articles/sentence/711bbe98476b13e2e7df@711bbe98476b13e2e7df9da91c0599ba43db3eeb0139f6882e649465e4c4f6ac": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical bileaflet",
+      "sha256": "d7d1d525f4ca5e95b24c17c80f8475675d0add491fb68b5350c9caf0e28b5f14"
+    },
+    "study/articles/sentence/7a04f04c0c63f2fb8b9b@7a04f04c0c63f2fb8b9bc99940bbac746bfabc4ee7c9bfe1d9c4f0c030c3b4b0": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical mitral",
+      "sha256": "e5ec293dcdddbeb4fb9f1e9b08fc46ceee61bac12ebcbeb5ff11dccee3a80252"
+    },
+    "study/articles/sentence/db6309c7526c3d166531@db6309c7526c3d166531ce240229d87377edb699f854b90a9012ed4912c18a37": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical AVR",
+      "sha256": "461ff3d3dde63935c59cb5750655a9e9e27136098ff9971c1e64808854fb50ae"
+    },
+    "study/articles/sentence/d07b7ab987dc0ecd58c5@d07b7ab987dc0ecd58c5c5c6caecbd030d912e2de030d00f1a715a55373755e5": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical On-X",
+      "sha256": "41d89724a213432c88b441ecedc9171a11905805fbfbd3c7df1216799503c66e"
+    },
+    "study/articles/sentence/1509129a858fad279680@1509129a858fad27968021fa538991b3266f9ad0f284a38083e06a83f72ef009": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical SAVR",
+      "sha256": "a9d411319277236a886f34981348df4cb20926527b7585b28641371a61205d00"
+    },
+    "study/articles/sentence/e214dfb226f849b988c1@e214dfb226f849b988c1e88c181d61c77205fc585a69b941231715a49e735810": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a mechanical valve",
+      "sha256": "166d769a9213f4d395a2339cc7af23d9e7b23ec1ec827b388ffd2d7aef30f489"
+    },
+    "study/articles/sentence/786610e524af8511b857@786610e524af8511b85713dc532f489e9bb3cff25f24325ea6e1f522b8b48745": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIb C Transcatheter aortic valve implantation",
+      "sha256": "6c717c6df5963b478f7e67fbe0a94cb98498c8c119ddcea8212d98f3445bd8ce"
+    },
+    "study/articles/sentence/569c35a3138ca29b61b0@569c35a3138ca29b61b0e3932e7915fea09cbd9673bf4a8cb2fe10a2a7d06e3c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIa C Low-dose ASA 75 100",
+      "sha256": "6200d68242d25dca6882ddf3e6405703728ec377029c3f73a1fd039272c4e085"
+    },
+    "study/articles/sentence/a51dbd26bfcc10f86c92@a51dbd26bfcc10f86c929a6b2fd169a1679cc8ebd8b00605965b8cbaccdae3ad": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "For the management of antithrombotic drugs",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc"
+    },
+    "study/articles/sentence/ba6682d6c0dda90df893@ba6682d6c0dda90df89365fa5268fc39d0b1c94596c114fd5dc5dd571336aaa0": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "Recommendation Table 16 Recommendations for the",
+      "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
+    },
+    "study/articles/sentence/b8b5e1f795ecd1d015d6@b8b5e1f795ecd1d015d6ec4be10dfc542ece5706054e7da2bb9c48769ad29f65": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "Recommendation Table 16 Recommendations for the",
+      "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
+    },
+    "study/articles/sentence/a9d0666e5e28d2021043@a9d0666e5e28d202104356d45e36bee25b60fc084c5beb27669cc9efa3d9d591": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "Recommendation Table 16 Recommendations for the",
+      "sha256": "bb4b57a98d7ef6a25e1f089c245a903e63da5099eb0d5b42ffc3ef83c181af61"
+    },
+    "study/articles/sentence/91b0d002a4e2de61ce20@91b0d002a4e2de61ce20a660ab91f254e90ae5d401144d69b8f99d4f1a18bbbb": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIb C Transcatheter aortic valve implantation",
+      "sha256": "6c717c6df5963b478f7e67fbe0a94cb98498c8c119ddcea8212d98f3445bd8ce"
+    },
+    "study/articles/sentence/8674b3b1a4bd45fb5f88@8674b3b1a4bd45fb5f88fa41ebdacc06beb0d795f3bc73a63c204b8b9ce4bf4a": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIb C Transcatheter aortic valve implantation",
+      "sha256": "6c717c6df5963b478f7e67fbe0a94cb98498c8c119ddcea8212d98f3445bd8ce"
+    },
+    "study/articles/sentence/42fc67bbf2e1f53de59c@42fc67bbf2e1f53de59c96c3eacd28612a24c26bb6640c874d702dbba1bb1abe": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIa C DAPT is not recommended",
+      "sha256": "fa59338db08ddb0276da9c66aad8984496a2d6bed4b693be5d5df92e110bdb4c"
+    },
+    "study/articles/sentence/8db839747fc86706adaa@8db839747fc86706adaa6a18c2a372c7a90c06318c95159662bee56eda72f254": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 63",
+      "firstSix": "Decisions about the treatment modality redo",
+      "sha256": "e197e07873de9c39c92eec612734b441110f285c06af414d5be58781a935f456"
+    },
+    "study/articles/sentence/c5de08eb771f87612f40@c5de08eb771f87612f402329a02afa09fa727ae17e16a7b1a425497baf645f32": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIa C Low-dose ASA 75 100",
+      "sha256": "6200d68242d25dca6882ddf3e6405703728ec377029c3f73a1fd039272c4e085"
+    },
+    "study/articles/sentence/93f2680ce1ba65760c5f@93f2680ce1ba65760c5faa4341a002645891ec64a9713d1e17d1e399404fd68b": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic TAVI",
+      "sha256": "e9615fbdf387e696e0305ab8fe167122895bcd269325e34476927e2d0deb3e90"
+    },
+    "study/articles/sentence/b1eb4641ffc5d0ee5d48@b1eb4641ffc5d0ee5d48c23ec4185f1c0fb2e18db59b4fd27577711123de0232": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic SAVR",
+      "sha256": "cfed54698af3298ad049379a2a7ff5731f18c5b9fa4519506010cb136ee43f3c"
+    },
+    "study/articles/sentence/e3029335ad30354f4582@e3029335ad30354f4582b8f9ede4292e75d65bc2afde644ab3e197f6b4126549": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic SAVR",
+      "sha256": "cfed54698af3298ad049379a2a7ff5731f18c5b9fa4519506010cb136ee43f3c"
+    },
+    "study/articles/sentence/59a66a5ddda6b9bab54d@59a66a5ddda6b9bab54d055dfecd43f3d921f0bd0d273580b8b20cd90cb2a5a5": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic TAVI",
+      "sha256": "0ca59ceb649047e226ef01989be482265e8351ce6ddcbedbf2b95ffe5bfcd808"
+    },
+    "study/articles/sentence/4c6f391b6324df21b90c@4c6f391b6324df21b90ce53ea4a94861f5e0bacd5c01eaa326f5e13542b1c29c": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with a bioprosthetic TAVI",
+      "sha256": "2b63e73dd568d1b4d487325c57a1269a9916d218fd1fa90ef8cbd8cfe524b338"
+    },
+    "study/articles/sentence/c455a1102d9594c9cd06@c455a1102d9594c9cd067bb639028c0f79721f470be61e4d8d14906606ecbb21": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 71",
+      "firstSix": "For patients with bioprosthetic TAVI treatment",
+      "sha256": "5237ad26f9aeb2e28bf4785a17d4ecec91dcdb3555f759308128c6149e212320"
+    },
+    "study/articles/sentence/775273848deddcef84ea@775273848deddcef84eacf47fc9200e196666f32390847eb0b29c1c668764ab2": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
+    },
+    "study/articles/sentence/775528c28e169c145c9f@775528c28e169c145c9f661a12f05ebb515c532e8c6f1d384951be0d5545bf1f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
+    },
+    "study/articles/row/f429590c412d38210833@6e480700d7f28fbcef4e09d651416019f13b28d256e78db561818fca76218c77": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
+    },
+    "study/articles/row/f429590c412d38210833@69b852d863a6644e90e59d44fcefc54f3b78008ec94a33e9bab1c21c40fb886c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Asymptomatic patients with severe AS should",
+      "sha256": "12db0283294b82a4977c16ecfde4e38e605ed6cca918fe750c1227c4153ded73"
+    },
+    "study/articles/row/82357ed3a5d790546312@82357ed3a5d79054631229c1b209c14ab3019a542ab48718f9073293c9624a82": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "With increasing stenosis severity progression accelerates",
+      "sha256": "44d3ceef20cbb0abc34b6820a5da82820164229ca98112406f5a3aea71d3e682"
+    },
+    "study/articles/row/ced3daf95e4f6fd367e1@ced3daf95e4f6fd367e106a64e15102da1ca4d2b83a7e0d91f49dd1219c68238": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Yearly follow-up is recommended in asymptomatic",
+      "sha256": "42d8a5db68481599b58aaf150f55e7f490bdc8111ca54b2b18632acc60bb26e6"
+    },
+    "study/articles/row/ad3e1055dbbe2e1ba6fa@ad3e1055dbbe2e1ba6fa8a68b3b33d287e12fb7447a3ddbdb664f0d36ccaccde": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Closer followup 3 6 months is",
+      "sha256": "42606c8a42a7a49844d0777b534929645503084d1acfb2a92c4392a340ee3868"
+    },
+    "study/articles/row/10cbee20e8909db45f3f@10cbee20e8909db45f3fb528aa20b73d02d50fab81448631f91e20922a589820": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Patients with moderate AR should be",
+      "sha256": "92f40af7aa5c4a28c0b86f7d76647cfba86925b68fc10c1d2dbbd01fa2be44e8"
+    },
+    "study/articles/row/bba9bac734d4c7b97df9@bba9bac734d4c7b97df9c6c630a64973a2023ae13087ddf401279bbdc3f80af7": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Follow-up Asymptomatic patients with severe MR",
+      "sha256": "660e0b49363ffa7d24278d7ed9b1a980b857b16b5dbd444fc5dc9aa878d36d0d"
+    },
+    "study/articles/row/25238cc33abf99b06f30@25238cc33abf99b06f30bfa45c37a2a8b71540ab62853c821f2cf7be4bebbce1": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Follow-up Asymptomatic patients with severe MR",
+      "sha256": "660e0b49363ffa7d24278d7ed9b1a980b857b16b5dbd444fc5dc9aa878d36d0d"
+    },
+    "study/articles/row/4ca4d034bdb5cbffbb2c@b4f2b74dc9e0cd0e06f1f60d7669175dc974c868113622fd14c185956f48774d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "Serial TTE measurements of transprosthetic gradients",
+      "sha256": "b162ec6f238b93aeb85998d8857d2d39174caa6ca84de30bfce9023611878271"
+    },
+    "study/articles/row/4ca4d034bdb5cbffbb2c@2e1b2953ddc34abbf235277c60912f7add6c86d1982ba9c61066e0ed9e5ef046": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 57",
+      "firstSix": "Serial TTE measurements of transprosthetic gradients",
+      "sha256": "b162ec6f238b93aeb85998d8857d2d39174caa6ca84de30bfce9023611878271"
+    },
+    "study/articles/sentence/f1389de88fc27353f740@f1389de88fc27353f7407b925cb088f95b57c94f227f5107770fbc0e3847ce21": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
+      "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51"
+    },
+    "study/articles/sentence/5a40c212bfb5d643c5b4@5a40c212bfb5d643c5b4d83dd1bde15ddb790f056292746ee64fca0712c7d221": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
+      "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51"
+    },
+    "study/articles/sentence/8027a90e3baf52a2db13@8027a90e3baf52a2db137e54a54e627e6a5be84c5de43124e73af6847ca044a9": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Endocarditis Antibiotic prophylaxis is recommended in",
+      "sha256": "9a2261c33e76c3af3be317774976fcbdfae7bf7e5dfc38c2ebf7ab0f8d79dd51"
+    },
+    "study/articles/sentence/fef823d112f6e18a26c8@fef823d112f6e18a26c8dfb981ecc0720c5d1e2b81f6c1bf13afbe95424b957e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 64",
+      "firstSix": "Particular attention to dental and cutaneous",
+      "sha256": "fdb0c07a610575bfe4430c7b4785bedb1658f7e1ca58ff9198b85ff1913792ff"
+    },
+    "study/articles/sentence/b98f82a33d16a5000cda@b98f82a33d16a5000cdab13ba96045109df2e2a0bb35e1260f63154083444bfb": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Biomarker investigations in cognitively normal individuals",
+      "sha256": "b0cdf7eafbd65364d118a99f27e7da92dbb970195f3d4c946b04f3512826c077"
+    },
+    "study/articles/sentence/9d4c07c7b000ae357a51@9d4c07c7b000ae357a51eaddee2647727bd08b43e50eb65527a83476f8680317": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "The VasCog-2-WSO consensus cognitive domains are",
+      "sha256": "7d784879395493b593f676dc0c1eb1b3211b1fdbc6de9ab95802ca8b78b0ea10"
+    },
+    "study/articles/sentence/c6769f2088c2a029f251@c6769f2088c2a029f2512f2a2cf3cf164a7ed783d851cdf6391411b80e4d6db5": {
+      "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "In the exclusion criteria major depression",
+      "sha256": "c5cfbd15cd8ed0f91e36a7105bbc90d2255aa28736d29f49ba9c6c7ac8a0bad8"
+    },
+    "study/articles/sentence/e9e67d836ab756d939a9@e9e67d836ab756d939a982e9e7d24d041a19255314c519b263d0e7ffe28bff6a": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: DIAGNOSIS",
+      "firstSix": "AD can be diagnosed in asymptomatic",
+      "sha256": "c5ec1aab0dd007ce612e43d0a2aca7a3709004d38365341138b146d20aa0d84b"
+    },
+    "study/articles/sentence/88c42735c2cad411fa53@88c42735c2cad411fa53f1cfe5e3a6207b60b67247a6c0b7e0401f9352b32d08": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: INTEGRATED BIOLOGICAL AND CLINICAL STAGING",
+      "firstSix": "Individuals who lie above the diagonal",
+      "sha256": "086a9a49df1394fd5a224a3cf1d4da1d389b253f6677a7d71ff6048ab643823f"
+    },
+    "study/articles/sentence/d58b9bca342ff8c75d43@d58b9bca342ff8c75d43fda35977813e166dac3087eec71161adf419777b924f": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "The criteria are intended to be",
+      "sha256": "cfc88bf493f09f7fce2f0987aaea62bf62cba2ca1c360884290f80a9f365633f"
+    },
+    "study/articles/sentence/78ba5e94d189a195c179@cd332dc6ac342f9c86344c68edc40c77bcb0e627b3806ba870bff949f9ba2c49": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Whenever and wherever used the AGS",
+      "sha256": "5dbc18ff71f5054f55109333c7a35f8accd65784cb3a29c1378a2f58da2ca222"
+    },
+    "study/articles/sentence/515e5dd57acdc519723c@515e5dd57acdc519723cd49e033dc6752126126e376eed10d2cb04b870959740": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
+      "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
+    },
+    "study/articles/sentence/bb1d5a891843b6b58925@bb1d5a891843b6b589254d3c1503b5e074c022028588e32f8bc31e99b9d4d596": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Multicomponent interventions addressing several risk factors",
+      "sha256": "673a211857518ccaffb2e5712fe37380cc4b7e24d3f97208c6917854231976ff"
+    },
+    "study/articles/sentence/c76eb98bd908f8d4dc79@c76eb98bd908f8d4dc79bd874760cfc4d5728a3efd4b93d9b489f7ce2971a290": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.14b In older adults with",
+      "sha256": "11d12eb41a90293906929698bd09a2b4fd3d48e91c8d1a25bb296d04d626174c"
+    },
+    "study/articles/sentence/b122746030a6ff2ed2db@b122746030a6ff2ed2db43d0739ad7c26096dc37f14e55102d6404cae078595c": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.14d In older adults with",
+      "sha256": "69da8a2038be285c6d8e83cc46b9aae6c6ba118103894d2c52b044660b144e0c"
+    },
+    "study/articles/sentence/1ceef41f7cbe3cb62739@1ceef41f7cbe3cb62739d45ef7959e843da93ac4c5e73886a119d5ca0e10c409": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/articles/sentence/b06571ebf1e13582dc38@b06571ebf1e13582dc387689d4cdc91130d5acb1505ee03293c6ee99e6d23a6c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Perioperative Care Comprehensive interdisciplinary care in",
+      "sha256": "c9ce192c4b96def95caa9494d902fc86252422e10aed620379c035b55347e843"
+    },
+    "study/articles/sentence/e16ddce0f92df968de97@e16ddce0f92df968de9778ff6987026bdc81e5ea8192fb93c0f71eb67c8e4d50": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Use of these drugs should be",
+      "sha256": "3f2772da32be37d90c33eb4f7a07d672d8719dd101b428339078a7016d501a38"
+    },
+    "study/articles/sentence/e9b1464e91c4a79f1b0f@e9b1464e91c4a79f1b0f8d988ac6cbb58ef35f287d748a825a463e587f3a7b0e": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "In such instances antipsychotic medicines are",
+      "sha256": "32f24c5a2af7a626e9708373de5df18f42f06c8c487f5e1e89e534290022968b"
+    },
+    "study/articles/sentence/c97c5f8f820b87420706@c97c5f8f820b87420706d0b1f501e3592399e535a4c208527316cbf5c733409c": {
+      "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
+      "locator": "PDF p. 58",
+      "firstSix": "In patients with chronic severe secondary",
+      "sha256": "d2cb5f8fb6d049b1bfb53900bcdf79dbae020b7f84d7949359b7f29c538d5da4"
+    },
+    "study/articles/sentence/3096d312b29bf990cca3@3096d312b29bf990cca3b8848c668effa05b60e46a3d9461e6568d30fff70672": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "IIa C Low-dose ASA 75 100",
+      "sha256": "6200d68242d25dca6882ddf3e6405703728ec377029c3f73a1fd039272c4e085"
     }
   },
   "corrections": {
@@ -425820,8 +427998,8 @@
       "change": "dbdb0e2b7a1590b0a717363ff2796b62f601981ccf7d58b4b3619b5959a1089e"
     },
     "study/articles": {
-      "issue": "onefact-2512",
-      "change": "af4703dbabdb795c693f597a56e8fc00580ccb2b7881f4c8f9f355da570d2d77"
+      "issue": "AR001-C24",
+      "change": "c1af63fdd2d4ba89c253ff814ba2822523b9b6d4b7a1c75565f389cb5697b744"
     },
     "study/law": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04",
