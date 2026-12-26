@@ -6,6 +6,8 @@
 
 ## Definitions, epidemiology, risk factors, and causes
 
+**Collapse, arrest and sudden death**
+
 | Term (Table 317-1, p. 2333) | Definition | Clinical qualifiers | Core mechanisms |
 | :--- | :--- | :--- | :--- |
 | **Cardiovascular collapse** | Sudden loss of effective circulation from cardiac and/or peripheral vascular failure causing cerebral hypoperfusion and syncope/unresponsiveness | Broad umbrella: includes both **cardiac arrest** and transient events reverting spontaneously (**syncope**) | Cardiac arrest causes **plus** neurocardiogenic syncope or transient hypotension |
@@ -25,6 +27,8 @@
 
 - **Chain of survival & basic life support (p. 2336):** Six links—(1) recognition and emergency activation, (2) immediate chest compressions (CPR), (3) rapid defibrillation (AED), (4) advanced life support, (5) post–cardiac arrest care, and (6) recovery. Return of spontaneous circulation (**ROSC**) falls sharply **after 5 min** without resuscitation; prognosis is **best for VT, worse for VF, and poor for PEA/asystole** (discharge survival for VT/VF approaches **30%** in some regions; European CPR-assisted overall survival **16%**) (p. 2336).
 - **Immediate BLS execution (p. 2336):** Check responsiveness, call local emergency number (speakerphone for dispatcher guidance), rule out airway obstruction (Heimlich maneuver if suspected), and check a pulse for **≤10 seconds** (trained provider). **Agonal gasping and brief seizures are common in SCA** and must not be mistaken for breathing or responsiveness. <br><br>Begin **chest compressions immediately** at **100–120/min**, depressing the sternum **5 cm (2 in.)** with full chest recoil and minimal pauses. Use **30:2** compression-to-ventilation ratio if trained; **hands-only CPR** is equally effective for untrained lay rescuers. <br><br>Apply an **AED** immediately, continue compressions while charging, and save AED rhythm strips to guide post-ROSC care (p. 2336).
+
+**Cardiac arrest by rhythm**
 
 | Arrest rhythm (Fig. 317-2, pp. 2336–2337) | First-line sequence | Drug therapy | Targeted etiology-specific rescue |
 | :--- | :--- | :--- | :--- |
@@ -59,6 +63,8 @@
   - **Sustained monomorphic VT:** there is often an old **scar**, and it tends to come back, even if troponin was high. So an **ICD is usually warranted**, also after revascularization.
   - **A cause that can be fully reversed, in a heart without structural disease**, such as hyperkalemia or a drug that caused torsades: usually **no ICD**.
 - **Medical therapy & primary prevention ICDs (pp. 2338–2341; Table 317-3):** Drugs proven to reduce SCD include **β-blockers** (post-MI, ischemic/nonischemic CM, LQTS), **ACE inhibitors, aldosterone antagonists, ARNI, and SGLT2 inhibitors** (in CM with HF), plus **CABG** for ischemic hibernating myocardium (p. 2339). **Depressed LVEF** is the best-validated risk marker (post-MI SCD risk rises gradually to 40%, then **exponentially below 40%**); **late gadolinium enhancement (LGE) on cardiac MRI** and high-risk mutations (***LMNA*, *PLN*, *FLNC*, *RBM20***) increasingly refine ICD selection (pp. 2338–2340).
+
+**Who needs an ICD**
 
 | Primary prevention condition (Table 317-3, pp. 2339–2340) | Core ICD threshold criteria | Key caveats / modifiers |
 | :--- | :--- | :--- |

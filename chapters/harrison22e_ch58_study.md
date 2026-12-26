@@ -8,6 +8,8 @@
 
 Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (Henderson-Hasselbalch: pH = 6.1 + log₁₀([HCO₃⁻] / [0.03 × PaCO₂])). Follow the **8-step approach (Table 58-3)**: draw ABG and venous electrolytes **simultaneously prior to therapy**; confirm calculated ABG [HCO₃⁻] and measured electrolyte [HCO₃⁻] agree within **±2 mmol/L** (disagreement signals sampling or lab error); calculate and **albumin-correct the anion gap**; apply compensation equations; and compare ΔAG vs ΔHCO₃⁻ and ΔCl⁻ vs ΔNa⁺.
 
+**Expected compensation**
+
 | Simple disorder | Expected compensation (Table 58-1) | pH | [HCO₃⁻] | PaCO₂ |
 | :--- | :--- | :--- | :--- | :--- |
 | **Metabolic acidosis** | PaCO₂ = (1.5 × [HCO₃⁻]) + 8 ± 2 (Winter's), OR ↓ 1.25 mmHg per 1 mmol/L ↓ [HCO₃⁻], OR [HCO₃⁻] + 15 | Low | Low | Low |
@@ -34,6 +36,8 @@ Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (
 
 Metabolic acidosis depresses intrinsic cardiac contractility (often masked by catecholamines), causes peripheral arterial vasodilation with **central venoconstriction** (predisposing to **pulmonary edema with minimal volume overload**), and causes CNS depression and glucose intolerance. The four main high-AG categories are **lactic acidosis, ketoacidosis, ingested toxins, and kidney failure** (Table 58-4).
 
+**Causes of a high anion gap**
+
 | Etiology | Key diagnostic clues & geriatric angle | Specific management & alkali rules |
 | :--- | :--- | :--- |
 | **L-Lactic acidosis** | **Type A** (hypoperfusion: shock, HF, severe anemia, CO/cyanide; **unrecognized bowel ischemia/infarction** is relatively common in older adults on vasopressors);<br>**Type B** (aerobic: malignancy, HIV NRTIs, diabetes, renal/hepatic failure, thiamine deficiency, sepsis, seizures, **metformin/biguanides**, alcohols).<br>**D-Lactic acidosis:** short bowel/bypass/obstruction | Fix underlying hypoperfusion (caution with vasoconstrictors). Reserve NaHCO₃ for **pH <7.00** (target **pH ≤7.20 / [HCO₃⁻] ≤12 mmol/L**; never normalize—risks fluid overload, hypercapnia, overshoot alkalosis, and phosphofructokinase-driven lactate production) |
@@ -53,6 +57,8 @@ Metabolic acidosis depresses intrinsic cardiac contractility (often masked by ca
 Non-AG metabolic acidosis is defined by **normal AG with hyperchloremia** (ΔCl⁻ ≈ ΔHCO₃⁻; disparity signals a mixed disorder) and arises mainly from **gastrointestinal HCO₃⁻ loss**, **renal tubular acidosis (RTA)**, progressive CKD (normokalemic), or **expansion acidosis** (rapid saline infusion) (Table 58-5).
 
 - **Separating diarrhea from RTA:** Diarrheal stool loses HCO₃⁻, yet **urine pH is typically >6** because systemic acidosis and hypokalemia stimulate renal **NH₄⁺** buffering—so an alkaline urine pH does *not* exclude diarrhea. Urinary NH₄⁺ is **high in diarrhea** and **low in RTA**. Traditionally estimated via the **urine anion gap (UAG = [Na⁺ + K⁺]u − [Cl⁻]u)**—**negative UAG** suggests high NH₄⁺ (extrarenal) and **positive UAG** suggests low NH₄⁺ (RTA)—Harrison 22e notes poor correlation between UAG and true urine NH₄⁺ and favors **direct enzymatic urine NH₄⁺ assay** (diluted 1:200 in normal saline).
+
+**Normal-gap acidosis and tubular acidosis**
 
 | Disorder | Serum K⁺ | Urine pH & key diagnostics | Causes & targeted management |
 | :--- | :--- | :--- | :--- |

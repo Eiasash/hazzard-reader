@@ -14,6 +14,8 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
   - **Other afferent inputs:** **Pulmonary vascular receptors** sense changes in pulmonary artery pressure, and skeletal muscle **metaboreceptors** detect local biochemical shifts (anemia, poor fitness, or lactic acidosis from low cardiac output).
   - **Efferent signals:** Motor signals from the **motor cortex and brainstem** travel to the respiratory muscles and simultaneously via **corollary discharge** to the sensory cortex, producing sensations of **respiratory effort ("work of breathing")** and potentially contributing to **"air hunger"** under elevated ventilatory loads (e.g., COPD). **Fear or anxiety** heightens dyspnea by increasing respiratory rate or causing disordered breathing.
 
+**mMRC breathlessness grades**
+
 | mMRC Grade (Table 39-1, p. 268) | Clinical description *(integrated into GOLD COPD classification)* |
 | :--- | :--- |
 | **0** | Not troubled by breathlessness, except with strenuous exercise |
@@ -35,6 +37,8 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
 ## Differential diagnosis of chronic dyspnea
 
 **Chronic dyspnea** (symptoms lasting **>1 month**) stems from **pulmonary or cardiac disease in up to 85%** of patients, yet up to **one-third** have **multifactorial** causes, and persistent dyspnea after SARS-CoV-2 infection (**post-COVID syndrome**) is increasingly recognized (p. 268).
+
+**Chronic dyspnea by system**
 
 | System (Table 39-2, p. 269) | Examples | Key physical clues | Initial diagnostic studies |
 | :--- | :--- | :--- | :--- |
@@ -65,6 +69,8 @@ Because up to **two-thirds** of patients require testing beyond history and exam
   - **Phase 1:** **CXR** (hyperinflation in OVD vs low volumes in ILD/edema/diaphragm weakness; upper-zone venous prominence in pulmonary venous hypertension vs enlarged central PAs in PAH; **bilateral** pleural effusions in CHF/CTD vs **unilateral** raising concern for carcinoma, PE, HF, or parapneumonic effusion), **spirometry**, **ECG**, **CBC/hematocrit** (occult anemia), and **BMP** (metabolic acidosis; **elevated HCO₃⁻** suggests chronic CO₂ retention → check ABG). Consider **serum BNP** for acute CHF (remember it also rises in **RV strain**). <br><br>Because up to **one-third** of patients clinically labeled with asthma lack reactive airways on formal testing, use **bronchoprovocation or home peak-flow monitoring** when intermittent symptoms occur with normal exam and spirometry.
   - **Phase 2:** **Chest CT** (parenchyma/ILD; **CT angiography** for PE), **lung volumes, DLCO, neuromuscular tests (MIP/MEP)**, **echocardiogram**, and **cardiac stress testing**.
   - **Phase 3 (CPET & subspecialty referral):** When combined cardiopulmonary disease fails to respond or the primary driver remains unclear, perform **cardiopulmonary exercise testing (CPET)** (p. 271).
+
+**Exercise test: lung or heart**
 
 | CPET finding at peak exercise (p. 271) | Favors respiratory etiology | Favors cardiovascular etiology |
 | :--- | :--- | :--- |

@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1056",
+      "date": "2026-12-26",
+      "changes": [
+        "Missed a practice question on Israeli law, a required article or a Harrison chapter? The link to the summary now opens at the line that decides the answer. Where the page has no such line, the link is gone.",
+        "About 250 more practice explanations: the finding that decides stands first, and each choice says when it would be the right one.",
+        "Israeli law has new short parts: replacing or cancelling a power of attorney, what a guardian may decide, who may see the record, disputes at the end of life, and the care benefit at home.",
+        "191 tables that were called by their column names now have a short name, on the page, in full screen and in your bookmarks."
+      ]
+    },
+    {
       "version": "v1055",
       "date": "2026-12-26",
       "changes": [

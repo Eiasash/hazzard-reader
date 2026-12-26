@@ -28,6 +28,8 @@ Stabilization and diagnostic evaluation proceed simultaneously (pp. 2326–2327)
 - **Immediate echocardiography (Class IC; Table 316-2, pp. 2326, 2328–2329):** Indispensable first test to distinguish LV, RV, or biventricular dysfunction and immediately detect **mechanical complications (VSR, acute MR, free wall rupture/tamponade)**, dynamic LVOT obstruction, **Takotsubo syndrome**, valvular lesions, proximal aortic dissection, acute PE clues, IVC volume status, and lung edema.
 - **Pulmonary artery catheter (PAC) & hemodynamic profiling (pp. 2326–2327, 2329):** Routine PAC shows no RCT mortality benefit, so reserve it for **diagnostic/management uncertainty**, **severe CS unresponsive to initial therapy**, or differentiating high-pressure (cardiogenic) vs normal-pressure (noncardiogenic) pulmonary edema. PAC hemodynamic data confirm CS severity, right ventricular involvement, left-to-right shunting, pulmonary/systemic vascular resistance, and cardiac index [pp. 2326, 2329].
 
+**Hemodynamics by condition**
+
 | Condition (Table 316-3, p. 2329) | RA (mmHg) | PCW (mmHg) | CI (L/min/m²) | SVR (dyn·s/cm⁵) | Distinguishing hemodynamic note |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Normal values** | <6 | <6–12 | ≥2.5 | 800–1600 | MI without pulmonary edema: PCW ~13, CI ~2.7 |
@@ -62,6 +64,8 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
   - **Microaxial flow pump (Impella) — DanGer Shock trial:** In **360 selected anterior STEMI-CS** patients without high hypoxic brain-injury risk, a 3.5 L/min microaxial pump improved **180-day survival** vs standard care (despite narrow inclusion criteria and high RRT rates).
   - **VA-ECMO — ECLS-SHOCK trial:** Showed **no survival benefit** vs control while significantly increasing **moderate/severe bleeding and peripheral ischemia** (confirmed in IPD meta-analysis).
 
+**Cardiogenic shock by cause**
+
 | CS subtype / complication (pp. 2329–2330; Fig. 316-3) | Epidemiology & timing | Key diagnostic & management pearls |
 | :--- | :--- | :--- |
 | **Predominant RV infarction** | **~5%** of MI-CS (proximal RCA) | High RA pressure, RV dilation/dysfunction, mild/moderate LV depression.<br>Optimize **RA pressure to 10–15 mmHg** with cautious fluids—**avoid excess fluid** (shifts septum into LV);<br>add catecholamines, early reperfusion, ± right-sided MCS |
@@ -81,6 +85,8 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
 **Acute pulmonary edema** presents with sudden rest dyspnea, tachypnea, tachycardia, severe hypoxemia, crackles, wheezing (peribronchial cuffing), and often **hypertension** from endogenous catecholamines (p. 2330). Differentiate cardiogenic from noncardiogenic causes using **echocardiography, ECG, substantially elevated BNP**, and **PAC** (high vs normal PCWP) when uncertain, refractory, or hypotensive, while correcting complicating conditions (infection, acidemia, anemia, acute kidney dysfunction) [p. 2330].
 
 - **Oxygenation, ventilation, and RRT (p. 2330):** Target **SpO₂ ≥92%**, avoiding **>98%** (detrimental). In non-CS acute hypoxemic respiratory failure with normal PaCO₂, **high-flow nasal cannula (HFNC)** outperforms BiPAP. **NIV** (or helmet ventilation) rests respiratory muscles and reduces intubation (though Cochrane reviews have not yet confirmed benefit in cardiogenic pulmonary edema). <br><br>**Mechanical ventilation with PEEP** improves pulmonary edema by three mechanisms: (1) **decreases both preload and afterload**, (2) **redistributes lung water** from intraalveolar to extraalveolar space, and (3) **increases lung volume** to prevent atelectasis. <br><br>Consider **RRT** for refractory volume overload, **metabolic acidosis (pH <7.15–7.25)**, hypoxemia, or persistent hyperkalemia (**CRRT** is better tolerated than intermittent HD if hypotensive or on inotropes).
+
+**Medicines in acute pulmonary edema**
 
 | Therapy (p. 2331) | Dose & primary hemodynamic mechanism | Direct ↑ contractility? | Key clinical cautions |
 | :--- | :--- | :--- | :--- |

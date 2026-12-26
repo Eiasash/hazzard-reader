@@ -32,6 +32,8 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 
 **Pitting edema** leaves a persistent skin indentation after pressure (subtle clues: stethoscope bell rim indenting the chest wall for minutes, tight finger rings, shoes tight in the **evening**, or **morning periorbital puffiness** from lax facial tissue). **Anasarca** denotes gross generalized edema; **ascites** and **hydrothorax** are special forms (p. 281). Cardiac, renal, hepatic, and nutritional disorders account for the vast majority of generalized edema (pp. 281–282; Table 43-1).
 
+**Generalized edema by cause**
+
 | Cause (Table 43-1, pp. 281–282) | Key history & distribution | Bedside physical examination | Characteristic laboratory profile |
 | :--- | :--- | :--- | :--- |
 | **Cardiac (Heart failure)** | Prominent exertional **dyspnea**, **orthopnea**, **PND**; dependent legs (worse in **evening**; **presacral** in bedbound patients) | **Elevated JVP**, **S₃ gallop**, basilar rales, hepatomegaly, displaced/dyskinetic apex; when severe: **low pulse pressure**, **cool extremities**, **peripheral cyanosis** | ↑BUN:creatinine ratio common; **↓serum Na⁺**; **↑BNP / NT-proBNP** |
@@ -54,6 +56,8 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 ## Drug-induced, localized, and nonpitting edema — and the stepwise approach
 
 **Drug-induced edema (p. 282; Table 43-2):** Commonly overlooked in older adults with polypharmacy; arises from four mechanisms:
+
+**Drugs that cause edema**
 
 | Mechanism (p. 282) | Culprit drugs listed in Table 43-2 |
 | :--- | :--- |

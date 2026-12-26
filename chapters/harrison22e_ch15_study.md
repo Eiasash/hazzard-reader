@@ -12,6 +12,8 @@ In discharge cohorts (Fig. 15-1, p. 102), **gastrointestinal causes lead (42%)**
 
 In outpatient practice, chest pain has a lifetime prevalence of **20–40%**, and **>25%** of patients with MI saw a primary care clinician in the preceding month (p. 109).
 
+**Chest pain by urgency**
+
 | Priority tier (Table 15-2, p. 105) | Core question | Conditions not to miss |
 | :--- | :--- | :--- |
 | **1. Acute, potentially life-threatening** | Needs urgent stabilization & rule-out? | **Unstable ischemic heart disease (ACS), aortic dissection (AAS), pneumothorax (tension), pulmonary embolism**; also **pericarditis with tamponade**, **fulminant myocarditis**, and **esophageal rupture** *(most urgent noncardiopulmonary cause, pp. 104–105)* |
@@ -24,6 +26,8 @@ In outpatient practice, chest pain has a lifetime prevalence of **20–40%**, an
 ## Clinical differentiation of major causes (Table 15-1)
 
 Irreversible cardiomyocyte injury (MI) occurs after as little as **20 min** of severe ischemia (p. 102). Distinguish **type 1 MI** (acute coronary atherothrombosis) from **type 2 MI** (supply-demand imbalance—e.g., tachycardia, anemia, hypoxia, hypotension, severe aortic stenosis, hypertrophic or dilated cardiomyopathy) and from **nonischemic acute injury** (myocarditis, Takotsubo stress cardiomyopathy—which mimics STEMI with ST elevation and elevated biomarkers after emotional/physical stress) (pp. 102, 104).
+
+**Chest pain by cause**
 
 | Condition (Table 15-1, pp. 103–104) | Onset & duration | Quality & location | Key provoking/relieving & associated clues |
 | :--- | :--- | :--- | :--- |
@@ -45,6 +49,8 @@ Irreversible cardiomyocyte injury (MI) occurs after as little as **20 min** of s
 ## History likelihood ratios (Figure 15-2) and physical examination
 
 Quality or severity alone **never** establishes or excludes myocardial ischemia, and pain that is solely **above the mandible or below the epigastrium**, localized to **one fingertip**, fleeting (**a few seconds**), or constant for **hours to days** without ECG/biomarker/hemodynamic sequelae is rarely ischemic (pp. 105–106).
+
+**History and the likelihood of infarction**
 
 | Increases AMI likelihood (LR > 1; Fig. 15-2, p. 105) | Approx. LR | Decreases AMI likelihood (LR < 1; Fig. 15-2, p. 105) | Approx. LR |
 | :--- | :--- | :--- | :--- |
@@ -75,6 +81,8 @@ Quality or severity alone **never** establishes or excludes myocardial ischemia,
 - **Chest radiography (p. 107):** Routine in acute ED chest pain (selective in outpatients). Most useful for pneumonia, pneumothorax, and pulmonary edema (often unremarkable in ACS); specific clues include **widened mediastinum** (aortic dissection), **Hampton's hump or Westermark's sign** (PE), and **pericardial calcification** (chronic pericarditis).
 - **Cardiac troponin & adjunct labs (p. 107):** Preferred MI biomarker (avoid ordering without ACS suspicion unless risk-stratifying PE or HF; initial levels may be normal even in STEMI). **High-sensitivity cTn (hs-cTn)** is preferred: draw at presentation and repeat at **1–3 h** (rapid **1–2 h** delta protocols perform well; conventional assays require **3–6 h**, with later draws if clinical suspicion persists). In a patient presenting **more than 2–3 hours after symptom onset**, a very low initial hs-cTn **may be enough** to rule out MI (negative predictive value **>99%**). Add **D-dimer** for PE exclusion and **BNP** for heart failure when clinically relevant.
 
+**Reading a raised troponin**
+
 | Elevated cTn pattern (Fig. 15-3, p. 107) | Clinical ischemia present? | Classification & typical examples |
 | :--- | :--- | :--- |
 | **Stable cTn** (no significant rise/fall) | No acute dynamic injury | **Chronic myocardial injury** (structural heart disease, end-stage renal disease, rare interfering antibodies) |
@@ -86,6 +94,8 @@ Quality or severity alone **never** establishes or excludes myocardial ischemia,
 ## Clinical decision pathways (HEART / EDACS), imaging, and outpatient triage
 
 Integrated **clinical decision pathways (CDPs)** combining clinical variables (typical symptoms, older age, risk factors/known CAD, ischemic ECG) with serial **hs-cTn** achieve ACS miss rates **<0.5%** and identify low-risk ED patients for safe discharge **without routine stress testing or cardiac imaging** (replacing older 72-h routine stress-testing paradigms) (pp. 108–109).
+
+**HEART and EDACS pathways**
 
 | Diagnostic CDP (+ cTn < limit of quantification; Fig. 15-4, p. 108) | Scoring components & geriatric impact | Low-risk cutoff | Captured low risk / 60-day NPV |
 | :--- | :--- | :--- | :--- |

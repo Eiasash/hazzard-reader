@@ -8,6 +8,8 @@
 
 Most biopsy staging schemes designate bridging fibrosis with nodularity as **stage 3** and cirrhosis as **stage 4** (p. 2708). Although end-stage complications are largely shared across causes, identifying the etiology (Table 355-1, p. 2708) directs specific disease-modifying therapy.
 
+**Causes of cirrhosis**
+
 | Etiology (Table 355-1, pp. 2708–2713) | Hallmark clinical, lab, & diagnostic features | Targeted management & prognosis |
 | :--- | :--- | :--- |
 | **Alcohol-associated** (pp. 2708–2710) | **>2 drinks/d (women) or >3 drinks/d (men) for >12 mo**;<br>micronodular (<3 mm); **AST:ALT ~2:1 (<400 IU/mL)**;<br>prolonged PT poorly responsive to vitamin K;<br>**Zieve syndrome** (spur-cell hemolysis);<br>early thrombocytopenia | **Abstinence** (monitor via **Peth**; **acamprosate**, **baclofen**);<br>acetaminophen **≤2 g/d** safe absent active drinking;<br>**<50% 5-y survival** if drinking continues. **Severe alcoholic hepatitis (DF >32, no infection):** glucocorticoids—**stop at day 7 if total bilirubin fails to improve; continue 28 days if responding**;<br>IV N-acetylcysteine + steroids modest short-term benefit;<br>target **>21.5 kcal/kg/d**; pentoxifylline/anti-TNF not recommended |
@@ -49,6 +51,8 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 ## Ascites, spontaneous bacterial peritonitis, and hepatorenal syndrome
 
 **Ascites** arises from portal hypertension plus nitric oxide–mediated splanchnic vasodilation <span class="study-source-link">(Fig. 355-4, p. 2715)</span>. The arterial circulation is underfilled, which activates the renin-angiotensin-aldosterone and sympathetic systems. These cause sodium and water retention. Hypoalbuminemia lowers plasma oncotic pressure and adds to the fluid loss into the peritoneal cavity. Patients typically accumulate **≥1–2 L** before noticing distention; **hepatic hydrothorax** (usually **right-sided**) reflects a diaphragmatic rent. Onset of ascites carries **<50% 2-year survival**—triggering transplant evaluation (p. 2715).
+
+**Reading the ascitic fluid**
 
 | Ascitic fluid metric (pp. 2715–2716) | Cutoff & interpretation | Clinical implication |
 | :--- | :--- | :--- |

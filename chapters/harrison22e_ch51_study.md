@@ -28,6 +28,8 @@
 
 Peptic ulcers are the **most common cause of UGIB** (~50% of UGIB hospitalizations); ~20% have high-risk stigmata (active bleeding or a nonbleeding visible vessel), of whom one-third rebleed and require urgent surgery if managed conservatively (p. 317). Endoscopic findings dictate hemostasis, acid suppression, refeeding, and hospital stay (Fig. 51-1, p. 317):
 
+**Upper GI bleeding: endoscopic finding and care**
+
 | Endoscopic diagnosis & feature | Endoscopic therapy | Medical therapy | Post-endoscopy diet & stay (if stable) |
 | :--- | :--- | :--- | :--- |
 | **Ulcer: active bleeding or visible vessel** | **Endoscopic therapy** (bipolar cautery, heater probe, injection [alcohol or 1:10,000 epinephrine], clips, and/or hemostatic powder) | **High-dose PPI** for **3 days** (80 mg IV bolus → 8 mg/h infusion, **or** intermittent oral/IV e.g. 40 mg 2–4×/d) | **Clear liquids ~2 days**; hospitalize **3 days** |

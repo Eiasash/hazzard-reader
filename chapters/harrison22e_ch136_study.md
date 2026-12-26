@@ -27,6 +27,8 @@ Osteomyelitis arises via **three mechanisms** (p. 1061):
   - **Microbiology — withhold antibiotics if stable:** Blood cultures are positive in only **30–78%** and fall sharply after prior antibiotics. **Withhold antimicrobial therapy until pathogen identification** (blood cultures, CT-guided or open bone biopsy, or pus aspiration) **unless the patient has sepsis syndrome** (pp. 1062–1063). Culture bone for aerobes, anaerobes, and fungi + histopathology (add mycobacteria/brucellae if subacute/endemic/granulomas; use eubacterial/multiplex PCR or metagenomics if cultures remain negative despite suggestive histology) (p. 1062).
   - **Imaging:** **MRI is the gold standard** (perform urgently with neurologic deficits; exclude mimics such as erosive osteochondrosis, gouty spondylodiskitis, and Andersson lesions). Plain X-ray has low acute sensitivity; CT guides percutaneous biopsy; **¹⁸F-FDG-PET** is accurate when MRI is contraindicated, implants are present, or multifocal foci are suspected. **Do not obtain routine follow-up MRI** to track healing (poor clinical correlation; monitor symptoms + **CRP**, reserving MRI for suspected pyogenic complications) (pp. 1062–1063).
 
+**Vertebral osteomyelitis: antibiotic by pathogen**
+
 | Pathogen (native bone, no implant; Table 136-1, p. 1064) | Suggested adult antimicrobial regimen (total duration generally **6 weeks**) | Key clinical rules & pitfalls (pp. 1063–1064) |
 | :--- | :--- | :--- |
 | **MSSA** | **Nafcillin or oxacillin 2 g IV q6h** → **rifampin 300–450 mg PO q12h + levofloxacin** (750 mg PO q24h or 500 mg PO q12h) | Delayed PCN allergy: **cefuroxime 1.5 g IV q6–8h**; immediate PCN allergy: **vancomycin 1 g IV q12h** |
@@ -54,6 +56,8 @@ Acute hematogenous disease rarely needs surgery, whereas **implant-associated sp
 Post-fixation infections are classified as **early (<3 wk)**, **delayed (3–10 wk)**, or **late/chronic (>10 wk)**. Because bone remodeling persists for ≥1 year post-op, a **three-phase bone scan is NOT useful during the first year** after surgery (useful for late recurrences; **SPECT/CT** with labeled leukocytes/antigranulocyte antibodies aids disease >1 y; CT defines sequestra) (p. 1064).
 
 Acute hematogenous long-bone infection needs **4–6 weeks** of antibiotics (no surgery if no sequestrum/implant). Exogenous/implant FRI requires surgical debridement + dead-space obliteration + long-term antibiotics whose duration depends on surgical completeness, with **3 months** total duration for retained-hardware early staphylococcal or gram-negative biofilm infections treated with rifampin or fluoroquinolones (and oral suppression until fracture consolidation plus hardware removal if biofilm-resistant). <span class="study-source-link">(p. 1065)</span>
+
+**Prosthetic joint and sternal infection**
 
 | Site / syndrome | Epidemiology & leading microbiology | Diagnostic hallmarks | Curative management & key rules (pp. 1065–1068; Table 136-2) |
 | :--- | :--- | :--- | :--- |

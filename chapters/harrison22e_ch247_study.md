@@ -14,6 +14,8 @@ The surface ECG records depolarization and repolarization only from **working at
   - **ST-T-U complex** = ventricular repolarization (**J point** = QRS–ST junction; **phase 2 plateau** = isoelectric ST segment; **phase 3** = T wave). **Atrial repolarization (ST-Ta)** is normally invisible but may appear in **acute pericarditis, atrial infarction, and AV block** (p. 1868). Normal **U waves** are **≤1 mm** with the same polarity as the T wave; prominent U waves (hypokalemia, dofetilide, amiodarone, sotalol, quinidine) signal **torsades de pointes** risk (p. 1870).
 - **Standard grid, intervals, and supplementary leads (pp. 1868–1870; Figs. 247-3 to 247-5):** At **25 mm/s**, 1 small box (1 mm) = **40 ms (0.04 s)** and 1 large box = **200 ms (0.20 s)** (HR = 300 ÷ large boxes or 1500 ÷ small boxes); vertical calibration **1 mV = 10 mm**. Normal **PR = 120–200 ms**; normal **QRS ≤100–110 ms**. Rate-corrected **QTc** uses `QT/√RR` (seconds; errs at extreme heart rates) or the Framingham formula `QT + 0.154(1000 – RR)` (ms), with proposed upper normal limits **460 ms (women)** and **450 ms (men)** (p. 1869). Add **V3R–V6R** for right ventricular MI (with inferior MI) and **V7–V9** (horizontal plane of V4: midaxillary, posterior axillary, posterior scapular) for posterolateral MI (p. 1869).
 
+**QRS axis and its causes**
+
 | Frontal QRS axis | Angle range | Principal causes (pp. 1869–1870, 1872; Fig. 247-4) |
 | :--- | :--- | :--- |
 | **Normal axis** | **−30° to +100°** | Normal adult myocardium |
@@ -28,6 +30,8 @@ The surface ECG records depolarization and repolarization only from **working at
 ## Chamber enlargement, cor pulmonale, and bundle branch blocks
 
 ECG voltage criteria for hypertrophy have **low sensitivity in middle-aged and older adults** (reduced further by obesity, smoking, and RBBB) and false positives in young athletes, so echocardiography or CMR is needed for definitive anatomy—yet **ECG-LVH remains a major noninvasive marker of cardiovascular morbidity, mortality, and sudden cardiac death** (p. 1871).
+
+**Chamber enlargement and bundle branch block**
 
 | Pattern | Defining ECG features | Clinical & geriatric context (pp. 1870–1872; Figs. 247-8 to 247-10) |
 | :--- | :--- | :--- |
@@ -64,6 +68,8 @@ Acute severe ischemia lowers resting membrane potential and shortens action pote
 ## Metabolic derangements, drug effects, and CNS patterns
 
 Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage can all change repolarization. Interpret the tracing alongside the medication list, the examination and the time course of symptoms (pp. 1874–1875).
+
+**ECG in metabolic and drug disorders**
 
 | Condition / Agent | ECG hallmark | Key mechanism & clinical pitfall (pp. 1868, 1870, 1874–1875; Figs. 247-14 to 247-16) |
 | :--- | :--- | :--- |

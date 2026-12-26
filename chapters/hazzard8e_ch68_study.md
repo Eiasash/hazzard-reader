@@ -395,6 +395,8 @@ Multimodal chronic pain care pairs procedures, rehabilitation, and behavioral th
 
 ### Spine procedures and compression fractures
 
+**Injections and spine procedures**
+
 | Procedure | Clinical target and findings | Key threshold or rule |
 |---|---|---|
 | Lumbar epidural steroid injection (ESI) | Stenosis, disc disease, or radicular pain | Short-term relief (weeks to months), transforaminal for radiculopathy |

@@ -18,6 +18,8 @@
 
 Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) hormone deficiency (hypofunction)**, and **(3) hormone resistance** (pp. 2977–2978; Table 388-1).
 
+**Hormone excess, deficiency and resistance**
+
 | Mechanism (Table 388-1, pp. 2977–2978) | Pathologic subtypes & classic examples | Key molecular / clinical concept |
 | :--- | :--- | :--- |
 | **Hormone excess (hyperfunction)** | **Benign adenomas** (pituitary, parathyroid, autonomous thyroid/adrenal nodules);<br>**malignant** (adrenal cancer, MTC, carcinoid);<br>**ectopic** (ACTH, SIADH); **genetic** (MEN1, MEN2);<br>**autoimmune** (Graves' disease);<br>**iatrogenic** (Cushing's, hypoglycemia);<br>**inflammatory** (subacute thyroiditis);<br>**activating receptor/Gsα mutations** (LH, TSH, Ca²⁺, PTH receptors, Gsα) | Well-differentiated adenomas show **shifted feedback "set points"** (e.g., Cushing's disease pituitary adenomas suppress ACTH only with **high-dose dexamethasone**). In **Graves' disease**, stimulating autoantibodies lock the **TSH receptor** into an active G-protein–coupled conformation (pp. 2977–2978) |
@@ -42,6 +44,8 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
   - **Broad normative ranges:** Normal hormone ranges vary **2- to 10-fold** and are **sex- and age-specific**, influenced by **binding proteins, pulsatility, circadian rhythm, sleep, meals, and medications**—for example, **cortisol rises 5-fold between midnight and dawn** (p. 2980).
 - **Simultaneous paired basal hormone testing (p. 2980):**
 
+**Hormone pairs and what they mean**
+
 | Endocrine axis | Paired basal pattern | Interpretation (p. 2980) |
 | :--- | :--- | :--- |
 | **Thyroid (first-line: TSH)** | High TSH with low free thyroxine / low TSH with high free thyroxine / **low TSH with low free thyroxine** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
@@ -60,6 +64,8 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
 ## Adult screening and initial testing priorities
 
 High-impact endocrine disorders warrant vigilance on routine exams and targeted testing in older or high-risk adults (Table 388-2, p. 2979):
+
+**Endocrine screening in adults**
 
 | Disorder (Table 388-2, p. 2979) | Screening / initial diagnostic testing recommendations |
 | :--- | :--- |

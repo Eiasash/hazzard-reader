@@ -63,6 +63,8 @@ Chronic pain can persist as a disease unto itself via central sensitization even
 
 Reserve invasive procedures (epidural glucocorticoids for acute radicular pain, facet radiofrequency, spinal cord stimulation) for conservative-therapy failures after multidisciplinary pain-clinic evaluation (p. 99).
 
+**Medicines for chronic pain**
+
 | Drug class & examples (Table 14-1, p. 97; pp. 99–101) | Typical dosing | Key efficacy | Geriatric & safety profile |
 | :--- | :--- | :--- | :--- |
 | **SNRIs:** **Duloxetine**, **Venlafaxine** | Duloxetine **30–60 mg/d** (avg 40); Venlafaxine **75–400 mg/d** (avg 150) | Retains most TCA analgesic efficacy (blocks 5-HT & NE reuptake) | **First-line in older adults** & high mental-activity patients: **low sedation**, **no anticholinergic, orthostatic, or arrhythmia risk** |

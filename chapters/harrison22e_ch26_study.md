@@ -18,6 +18,8 @@
 
 ## Localizing the motor unit: UMN, LMN, NMJ, myopathy, and psychogenic
 
+**Upper, lower or no motor lesion**
+
 | Sign / feature | Upper motor neuron (UMN) | Lower motor neuron (LMN) | Myopathic | Psychogenic |
 | :--- | :--- | :--- | :--- | :--- |
 | **Atrophy** | None (eventual mild disuse) | Severe (early) | Mild (conspicuous only if advanced) | None |
@@ -41,6 +43,8 @@
 <p class="section-sources">Sources: Harrison 22e, Ch. 26, pp. 168–170; Table 26-1; Figs. 26-1, 26-2.</p>
 
 ## Regional patterns of weakness and first-line workup
+
+**Weakness by pattern**
 
 | Distribution | Localizing clues & key etiologies | Initial workup (Fig. 26-3) |
 | :--- | :--- | :--- |
