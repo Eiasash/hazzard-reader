@@ -475,7 +475,7 @@
 
 רופא בית נוכח וגריאטר מומחה בכוננות בכל שעות היממה. נדרשים לפחות שלושה יועצים קבועים ובהם מומחה למחלות זיהומיות. תוצאות מעבדה דחופות מתקבלות בתוך ארבע שעות. תקן כוח האדם מחושב למחלקה של 36 מיטות.
 
-<p class="section-sources" dir="rtl" lang="he">מקורות: <a href="?chapter=law#law-ng-0-2-1">נוהל 0.2.1 (הגדרות 4–7 11 ו־31, עמ׳ 2–6)</a> · <a href="?chapter=law#law-care-classification">נוהל 3.4.2</a> · נוהל 0.1.2, זכויות המטופל, נספח ב׳, עמ׳ 7–8</p>
+<p class="section-sources" dir="rtl" lang="he">מקורות: <a href="?chapter=law#law-ng-0-2-1">נוהל 0.2.1 (הגדרות 4–7, 11 ו־31, עמ׳ 2–6)</a> · <a href="?chapter=law#law-care-classification">נוהל 3.4.2</a> · נוהל 0.1.2, זכויות המטופל, נספח ב׳, עמ׳ 7–8</p>
 <p class="section-sources" dir="rtl" lang="he">מקורות: <a href="?chapter=law#law-ng-0-2-1">נוהל 0.2.1 (הגדרות)</a> · <a href="?chapter=law#law-mr-26-2010">חוזר 26/2010</a> · <a href="?chapter=law#law-mr-4-2009">חוזר 4/2009</a> · <a href="?chapter=law#law-mr-4-2010">חוזר 4/2010</a> · <a href="?chapter=law#law-care-classification">נוהל 3.4.2</a> · חוזרים 20/2009, 8/2018 · נוהל 0.4.4 · דף הזכאות לסל שיקום (משרד הבריאות) · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026</a> · <a href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/adltest.aspx">ביטוח לאומי, בדיקת תפקוד ובדיקה מחדש</a> · <a href="https://www.btl.gov.il/benefits/long_term_care/pages/money.aspx">גמלת סיעוד בכסף</a> · שנתון ברוקדייל 2025, עמ׳ 269</p>
 
 </div>
