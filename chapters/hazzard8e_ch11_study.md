@@ -124,7 +124,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–75 |
 | Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
-| Prostate | >10 years. | The authors advise against routine screening [p. 164]. The text attributes ages 55–69 and life expectancy >10–15 years to the ACS [p. 164]. The table assigns those criteria to the American Urological Association (AUA) [p. 162]. The AUA discourages routine screening over 70 [p. 162]. The ACS row allows discussion from age 50 with life expectancy >10 years [p. 162]. | Decide jointly based on medical and family history. |
+| Prostate | >10 years. | The authors advise against routine screening [p. 164].<br>The text attributes ages 55–69 and life expectancy >10–15 years to the ACS [p. 164].<br>The table assigns those criteria to the American Urological Association (AUA) [p. 162].<br>The AUA discourages routine screening over 70 [p. 162].<br>The ACS row allows discussion from age 50 with life expectancy >10 years [p. 162]. | Decide jointly based on medical and family history. |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; Israel Ministry of Health / ICDC prostate cancer report, 2024. Lee et al., BMJ 2013 (time to benefit). Castells et al., Lancet 2025 (COLONPREV). Israel Ministry of Health, cancer in older adults (periodic screening), periodic checkups (September 2026) and health basket circular 01/2026 (low-dose CT).</p>
 
@@ -254,7 +254,7 @@ Major depression affects 2% of adults older than 55, and 14% report depressive s
 | Domain | Screening / Tool (<a href="?chapter=11#book-table-11-3">Table 11-3</a>) | Action threshold / Target |
 | :--- | :--- | :--- |
 | Nutrition | Weight, MNA, MST, food-insecurity screen | Weight loss **≥5%** in 6–12 months; Mediterranean diet |
-| Physical activity | Frequency of walking, light sports or recreational activity, stretching or balance activities, and housework; frequency of sedentary behavior | **≥30 min** of moderate-intensity exercise 5 days a week; flexibility, stretching and balance exercise complement strength and endurance training; individualized guidance with pain, arthritis, cardiovascular disease or fall risk; start with light-intensity, low-impact activity if needed |
+| Physical activity | Frequency of walking, light sports or recreational activity, stretching or balance activities, and housework; frequency of sedentary behavior | **≥30 min** of moderate-intensity exercise 5 days a week;<br>flexibility, stretching and balance exercise complement strength and endurance training;<br>individualized guidance with pain, arthritis, cardiovascular disease or fall risk;<br>start with light-intensity, low-impact activity if needed |
 | Social health | Abbreviated Berkman–Syme index; UCLA 3-item scale | Identify loneliness; address sensory or mobility barriers |
 | Depression | PHQ-2 or PHQ-9 | Positive screen triggers clinical evaluation and follow-up |
 
@@ -393,9 +393,9 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B). Insufficient evidence over age **75**. AGS considers screening reasonable if life expectancy >10 yr |
+| **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B).<br>Insufficient evidence over age **75**.<br>AGS considers screening reasonable if life expectancy >10 yr |
 | **Lung cancer low-dose CT** | Annual LDCT starting at age **55** (to 74–80) with **≥30 pack-years** (current smoker or quit ≤15 yr) | Cites **USPSTF** annual LDCT for ages **50–80** with **≥20 pack-years** (current smoker or quit ≤15 yr) |
-| **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**. USPSTF recommends **against** screening at age **≥70** even for higher-risk men. Screening is discouraged if life expectancy <10 yr |
+| **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**.<br>USPSTF recommends **against** screening at age **≥70** even for higher-risk men.<br>Screening is discouraged if life expectancy <10 yr |
 
 - **Colorectal cancer progression and additional modalities:** Adenomatous polyps typically evolve to cancer over **5–10 years**, so screening colonoscopy is not beneficial when expected survival is under **5 years**. Alongside annual FOBT/FIT, flexible sigmoidoscopy every 5 years, and colonoscopy every 10 years, USPSTF lists **FIT-DNA every 1–3 years** and **CT colonography every 5 years** for ages 50–74.
 - **Cervical cancer exceptions past age 65:** Continue screening beyond age 65 in women who were **never screened**, have an **unknown** screening history, or carry high risk (prior precancerous lesions, immunosuppression, HIV, or known HPV infection); women after **total hysterectomy** with cervix removal do not need cervical screening.
@@ -418,7 +418,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months. | Single **PCV20** or **PCV21** (see Fig. 16.1). **PCV21** (Capvaxive) was approved in 2024. Or **PCV15** followed ≥1 year later by **PPSV23** |
+| **Pneumococcal schedule (unvaccinated ≥65)** | Single **PCV13** followed by **PPSV23** in 6–12 months. | Single **PCV20** or **PCV21** (see Fig. 16.1).<br>**PCV21** (Capvaxive) was approved in 2024.<br>Or **PCV15** followed ≥1 year later by **PPSV23** |
 | **COVID-19 and RSV vaccines** | Not covered in Chapter 11 | Recommends updated **COVID-19** vaccine (mRNA primary series 2 doses >8 weeks apart) and a single **RSV** vaccine dose (approved 2023; ~**3 years** protection) via shared decision-making |
 
 **Recommended immunizations for older adults (Table 16.1)**
@@ -464,7 +464,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | --- | --- |
 | **Malignant conditions** | Bladder, breast, GI (colon, esophageal, gastric, liver, pancreatic), hematologic (leukemia, lymphoma), lung, ovarian, prostate |
 | **Cardiopulmonary & organ failure** | COPD, heart failure, end-stage renal disease, end-stage liver disease |
-| **Neurologic, endocrine & autoimmune** | Dementia, Parkinson disease, stroke; hyperthyroidism, diabetes mellitus, primary hyperparathyroidism; autoimmune disorders (rheumatoid arthritis, polymyalgia rheumatica) |
+| **Neurologic, endocrine & autoimmune** | Dementia, Parkinson disease, stroke;<br>hyperthyroidism, diabetes mellitus, primary hyperparathyroidism;<br>autoimmune disorders (rheumatoid arthritis, polymyalgia rheumatica) |
 | **GI, oral & infectious** | GI disorders (motility/swallowing dysfunction, mesenteric ischemia, peptic ulcers, gallstones, pancreatic disease, small-bowel malabsorption such as celiac disease); oral/dental problems (ill-fitting dentures, gum ulcers); HIV, tuberculosis |
 | **Social factors** | Inability to shop or cook, inability to feed oneself, lack of ethnic food variety, poverty, social isolation |
 | **Psychological factors** | Alcohol use disorder, anxiety, bereavement, depression, loneliness, paranoia |

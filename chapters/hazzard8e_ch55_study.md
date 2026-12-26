@@ -142,7 +142,7 @@ Chronic baseline factors modify rehabilitation goals rather than barring admissi
 | **Cardiorespiratory disease (chronic obstructive pulmonary disease, COPD)** | May need frequent short walks (e.g. 5 minutes on home oxygen) instead of hour-long sessions |
 | **Long-standing disability or earlier rehabilitation** | Aim at ways to compensate, or at treating deconditioning. After earlier rehabilitation for the same problem, gains may be limited unless there is a new decline. |
 | **Low motivation or terminal illness** | With low motivation, set clear goals in measurable steps. In terminal illness, ease discomfort and the caregiver's burden. |
-| **Severity, social or cultural limits, or malnutrition** | Extremely mild disability may not need rehabilitation. Extremely severe disability may gain very little. Lack of a caregiver, money problems or cultural beliefs may rule out some techniques. Malnutrition limits gains until it is corrected. |
+| **Severity, social or cultural limits, or malnutrition** | Extremely mild disability may not need rehabilitation.<br>Extremely severe disability may gain very little.<br>Lack of a caregiver, money problems or cultural beliefs may rule out some techniques.<br>Malnutrition limits gains until it is corrected. |
 
 **Pre-rehabilitation evaluation and candidacy flow**
 
@@ -202,10 +202,10 @@ Severe soreness or general fatigue signals overload. When a goal is reached, suc
 | Exercise domain | Target regimen | Key clinical benefits and cautions |
 |---|---|---|
 | **Muscle strength** | 60%–80% max lift every 2–3 days | Beginners start at 40%–50%; check bone status for osteoporosis |
-| **Aerobic capacity** | Walking, adapted cycling or pool walking for at least 20 minutes, at 50% to 80% of maximal oxygen consumption (VO2max). Do it 3 to 5 times a week. | Start with 5 to 10 minutes. Several 10-minute sessions a day work as well as one of 30 minutes. Daily activities become less tiring, and in lung disease breathlessness eases. Resting blood pressure falls, and angina comes on later. Triglycerides and high-density lipoprotein (HDL) improve. |
+| **Aerobic capacity** | Walking, adapted cycling or pool walking for at least 20 minutes, at 50% to 80% of maximal oxygen consumption (VO2max). Do it 3 to 5 times a week. | Start with 5 to 10 minutes.<br>Several 10-minute sessions a day work as well as one of 30 minutes.<br>Daily activities become less tiring, and in lung disease breathlessness eases.<br>Resting blood pressure falls, and angina comes on later.<br>Triglycerides and high-density lipoprotein (HDL) improve. |
 | **Balance** | Start by shifting weight. Progress to standing on one leg. | With closed eyes, the vestibular and somatosensory systems do the work. On foam or carpet, it is the visual and vestibular systems. |
-| **Flexibility** | Prolonged, low-intensity stretches. | Climbing stairs foot over foot needs at least 90° of knee flexion. Reaching overhead needs 120° to 150° at the shoulder. Too much range makes the joint unstable. |
-| **Task-oriented motor control** | After stroke, constraint-induced movement therapy (CIMT) for 4 to 6 hours a day. | In a Cochrane review, arm function improved more than with conventional treatment. At 6 months the difference was no longer significant. Treadmill training helps most those who can already walk. |
+| **Flexibility** | Prolonged, low-intensity stretches. | Climbing stairs foot over foot needs at least 90° of knee flexion.<br>Reaching overhead needs 120° to 150° at the shoulder.<br>Too much range makes the joint unstable. |
+| **Task-oriented motor control** | After stroke, constraint-induced movement therapy (CIMT) for 4 to 6 hours a day. | In a Cochrane review, arm function improved more than with conventional treatment.<br>At 6 months the difference was no longer significant.<br>Treadmill training helps most those who can already walk. |
 
 Maximal oxygen consumption (VO2max) is peak oxygen used over a 2- to 3-minute maximal load. Early spinal-extension stretching in Parkinson disease counters flexed posture and respiratory decline. Constraint-induced movement therapy (CIMT) and partial body-weight-supported treadmill training target poststroke motor control.
 
@@ -219,7 +219,7 @@ Physical modalities serve mainly as **pain-management adjuncts** alongside exerc
 |---|---|---|
 | **Superficial and deep heat** | Hot packs and paraffin help in arthritis and in neck or low-back pain. Ultrasound is used for contractures and tendonitis. | Keep ultrasound away from the brain, eyes, reproductive organs, pacemakers and arthroplasties. |
 | **Cryotherapy** | Cold narrows skin vessels, slows nerve conduction and lowers spasticity. It often lets patients move when pain would stop them. | Avoid it in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease. |
-| **Aquatic therapy** | Buoyancy supports upright walking. | The heat can bring on chest pain in cardiac insufficiency. Leaving the pool can cause postural hypotension. Multiple sclerosis (MS) needs a cool pool. |
+| **Aquatic therapy** | Buoyancy supports upright walking. | The heat can bring on chest pain in cardiac insufficiency.<br>Leaving the pool can cause postural hypotension.<br>Multiple sclerosis (MS) needs a cool pool. |
 | **TENS** | Transcutaneous electrical nerve stimulation is a popular treatment for pain. | In chronic pain a Cochrane review could not show a benefit. Avoid it with impaired sensation or cognition, a pacemaker or an implanted defibrillator. |
 | **Neuromuscular and wound stimulation** | It activates muscles after stroke or knee surgery. It also treats ulcers that have not healed with usual care. | Muscles tire quickly with it. In wounds the evidence is strongest for pressure ulcers. |
 | **Phototherapy (MIRE)** | Pads give monochromatic infrared light of 890 nm. Each treatment takes 30 minutes, three times a week, 12 in all. | Most studies in neuropathy show no more benefit than placebo. |
@@ -312,7 +312,7 @@ Transtibial amputation requires much less walking energy than transfemoral amput
 | Program | Eligibility and indications | Milestones and regimen | Key outcomes |
 |---|---|---|---|
 | **Pulmonary (COPD)** | Ongoing symptoms despite optimal drug therapy (severe COPD appears to benefit most) | Exercise ≥3×/wk to moderate dyspnea; upper-body strengthening aids bathing/grooming | Improves exercise capacity, dyspnea, quality of life; supervised beats unsupervised |
-| **Cardiac and heart failure** | After myocardial infarction (MI), stenting, coronary artery bypass graft (CABG), stable angina, or stable heart failure | In heart failure, start only after at least 3 to 4 weeks of clinical and fluid stability. Quality of life can improve as early as 2 months. In patients at low risk, home programs do as well as center programs. | Peak VO2 rises by 15% to 30%. Symptoms, daily activities and well-being improve by 15% to 50%. Deaths and admissions together fall by 28%, and deaths by 29%. |
+| **Cardiac and heart failure** | After myocardial infarction (MI), stenting, coronary artery bypass graft (CABG), stable angina, or stable heart failure | In heart failure, start only after at least 3 to 4 weeks of clinical and fluid stability.<br>Quality of life can improve as early as 2 months.<br>In patients at low risk, home programs do as well as center programs. | Peak VO2 rises by 15% to 30%.<br>Symptoms, daily activities and well-being improve by 15% to 50%.<br>Deaths and admissions together fall by 28%, and deaths by 29%. |
 | **PAD claudication** | Intermittent claudication | Walk intermittently to pain onset ≥6 mo (treadmill > strength); 2024 guideline: 30–45 min, ≥3×/wk × 12 wk | Increases walking distance, peripheral circulation, and walking economy |
 | **Amputation** | Prosthesis considered irrespective of age (prior walking, reserve, learning, motivation, expected mobility) | Early mobilization post-op (prevent sitting contractures); formal rehab after amputation site heals | Phantom pain 60%–80% (~10% disabling); transtibial uses much less energy than transfemoral |
 
@@ -349,7 +349,7 @@ The handbook describes **seven Brunnstrom stages** of motor recovery after strok
 | **Stage 1** | Flaccid areflexia (no voluntary movement) |
 | **Stages 2–3** | Early spasticity with synergies (2), progressing to peak spasticity with voluntary synergy (3) |
 | **Stage 4** | Spasticity declines. Synergistic movements still predominate |
-| **Stage 5 onward** | Spasticity wanes. Patients can move out of synergies, though synergies remain present. Stage 6: spasticity disappears and individual joint movements become possible. Coordination and movement patterns approach normal. Stage 7: normal motor control |
+| **Stage 5 onward** | Spasticity wanes.<br>Patients can move out of synergies, though synergies remain present.<br>Stage 6: spasticity disappears and individual joint movements become possible.<br>Coordination and movement patterns approach normal.<br>Stage 7: normal motor control |
 
 **How to read the Brunnstrom motor recovery stages (1–7)**
 
@@ -362,7 +362,7 @@ The handbook describes **seven Brunnstrom stages** of motor recovery after strok
 | Management step | Interventions and dosing | Key clinical caution |
 |---|---|---|
 | **Physical measures** | Stretching, ankle-foot orthoses (AFOs), casting, and TENS | Do not routinely treat lower-limb spasticity unless painful or disabling; extensor tone aids standing |
-| **Focal injections** | Botulinum toxin A, which cleaves synaptosomal-associated protein 25 (SNAP-25), or phenol. The toxin starts to work within 3 to 7 days. The effect may last up to 6 months. The dose should be no larger than 600 U, to prevent side effects and antibodies. | Repeat the injections as the effect wanes. |
+| **Focal injections** | Botulinum toxin A, which cleaves synaptosomal-associated protein 25 (SNAP-25), or phenol.<br>The toxin starts to work within 3 to 7 days.<br>The effect may last up to 6 months.<br>The dose should be no larger than 600 U, to prevent side effects and antibodies. | Repeat the injections as the effect wanes. |
 | **Systemic or refractory** | Oral baclofen, tizanidine, dantrolene; intrathecal baclofen or tendon surgery | Oral agents cause sedation |
 
 ### Vascular territories, lacunar syndromes, and brainstem crossed syndromes
@@ -373,9 +373,9 @@ Anterior and posterior circulation strokes localize motor, sensory, visual, and 
 
 | Territory / Syndrome | Motor and visual pattern | Cortical and special features |
 |---|---|---|
-| **Anterior cerebral artery (ACA; <3%)** | Contralateral leg > arm weakness | Abulia, incontinence, grasp reflex, paratonic rigidity, gait apraxia; left: transcortical motor aphasia; callosal: sympathetic left-arm apraxia |
+| **Anterior cerebral artery (ACA; <3%)** | Contralateral leg > arm weakness | Abulia, incontinence, grasp reflex, paratonic rigidity, gait apraxia;<br>left: transcortical motor aphasia;<br>callosal: sympathetic left-arm apraxia |
 | **Middle cerebral artery (MCA; most common)** | Contralateral face/arm > leg; homonymous hemianopsia | Left: aphasia (superior Broca, inferior Wernicke); right: visuospatial neglect in some |
-| **Posterior cerebral artery (PCA; 70% basilar)** | Contralateral homonymous hemianopsia | Dominant: alexia without agraphia, memory loss; nondominant: prosopagnosia; thalamogeniculate: burning pain; bilateral: cortical blindness (intact pupils) |
+| **Posterior cerebral artery (PCA; 70% basilar)** | Contralateral homonymous hemianopsia | Dominant: alexia without agraphia, memory loss;<br>nondominant: prosopagnosia;<br>thalamogeniculate: burning pain;<br>bilateral: cortical blindness (intact pupils) |
 | **Lacunar infarcts** | Pure motor (internal capsule/pons); pure sensory (thalamus) | Upper pons: dysarthria-clumsy hand and ataxic hemiparesis |
 
 **How to read cerebral vascular territories and lacunar syndromes**

@@ -208,9 +208,9 @@ Component-level systematic reviews show how each delivery mode performs. They al
 
 | Delivery mode | Evidence scope | Key findings and limitations |
 | :--- | :--- | :--- |
-| **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Consistently improved blood pressure and hemoglobin A1c (HbA1c); inconclusive on quality of life and mortality; better with trained nurses; **not effective in multimorbidity** |
+| **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Consistently improved blood pressure and hemoglobin A1c (HbA1c);<br>inconclusive on quality of life and mortality;<br>better with trained nurses;<br>**not effective in multimorbidity** |
 | **Peer support** | Diabetes and CVD risk factor studies | Mixed but promising; suggests better glycemic self-management and systolic blood pressure in diabetes, and less smoking in cardiovascular risk groups |
-| **Shared medical visits (group visits)** | Over 20 years of use, mainly in diabetes (**2012** review, updated **2014**, plus broader review) | Some improvement in glycemic control and diabetes knowledge; no difference in satisfaction; unclear subgroup or intensity effects |
+| **Shared medical visits (group visits)** | Over 20 years of use, mainly in diabetes (**2012** review, updated **2014**, plus broader review) | Some improvement in glycemic control and diabetes knowledge;<br>no difference in satisfaction;<br>unclear subgroup or intensity effects |
 | **Telehealth** | **2017** metareview of **56 systematic reviews and 256 studies** (diabetes, hypertension, HF, COPD, asthma) | **Inconsistent results**: some but not all of the reviews showed improved physiological markers |
 | **Mobile and tablet apps** | Diabetes, obesity, COPD, hypertension | Acceptable and feasible, but short-term and methodologically weak, leaving effectiveness unclear |
 
@@ -235,9 +235,9 @@ Qualitative, consensus, and disease-specific multimorbidity syntheses explain wh
 | Synthesis or framework | Evidence base | Key findings or clinical steps |
 | :--- | :--- | :--- |
 | **Complex health needs thematic review** | Screened **980 papers**; included **22** qualitative and observational articles | **6 themes**: need for prioritization, lack of motivation, risk for depression, risk of poor self-efficacy, conflicting information, and drawing on personal experience |
-| **International consensus on multimorbidity and polypharmacy** | Synthesized **8 guidelines** and **246 recommendations** | **4 principles**: match burden to capacity; clarify goals and priorities; use individualized plans, telehealth, and coordinators; ensure ongoing medication review |
+| **International consensus on multimorbidity and polypharmacy** | Synthesized **8 guidelines** and **246 recommendations** | **4 principles**: match burden to capacity;<br>clarify goals and priorities;<br>use individualized plans, telehealth, and coordinators;<br>ensure ongoing medication review |
 | **Heart failure with cognitive impairment** | Systematic review of **14 studies** of HF with reduced ejection fraction (low family/care-partner focus) | Cognitive impairment predicted poor self-care, engagement, and confidence, worse outcomes, and **increased mortality** |
-| **Pragmatic HF and multimorbidity framework** | Proposed by HF researchers | **5 steps**: acknowledge MCC; profile hospitalized HF patients; set patient-centered goals; add home case management; evaluate outcomes beyond hospitalization |
+| **Pragmatic HF and multimorbidity framework** | Proposed by HF researchers | **5 steps**: acknowledge MCC;<br>profile hospitalized HF patients;<br>set patient-centered goals;<br>add home case management;<br>evaluate outcomes beyond hospitalization |
 
 ### Disparities and culturally tailored support
 
@@ -322,9 +322,9 @@ His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal tar
 
 | Regimen component | Baseline schedule and details |
 | :--- | :--- |
-| **11 daily medications** | Metformin **500 mg** twice daily; glyburide **10 mg** twice daily; insulin glargine **15 units** nightly; aspirin **81 mg** daily; furosemide **40 mg** twice daily; extended-release metoprolol **100 mg** daily; lisinopril **10 mg** twice daily; spironolactone **25 mg** daily; atorvastatin **80 mg** daily; tamsulosin **0.4 mg** nightly; acetaminophen **650 mg** twice daily |
+| **11 daily medications** | Metformin **500 mg** twice daily;<br>glyburide **10 mg** twice daily;<br>insulin glargine **15 units** nightly;<br>aspirin **81 mg** daily; furosemide **40 mg** twice daily;<br>extended-release metoprolol **100 mg** daily;<br>lisinopril **10 mg** twice daily;<br>spironolactone **25 mg** daily;<br>atorvastatin **80 mg** daily;<br>tamsulosin **0.4 mg** nightly;<br>acetaminophen **650 mg** twice daily |
 | **6 scheduled clinicians** | Primary care and podiatry every 3 months; cardiology, endocrinology, and ophthalmology every 6 months; urology yearly |
-| **Monitoring, diet, and tests** | Twice-daily glucose checks; daily foot checks and weights; Dietary Approaches to Stop Hypertension (DASH) diet; quarterly HbA1c and metabolic panels; annual prostate-specific antigen (PSA), lipid panel, echocardiogram, and electrocardiogram |
+| **Monitoring, diet, and tests** | Twice-daily glucose checks;<br>daily foot checks and weights;<br>Dietary Approaches to Stop Hypertension (DASH) diet;<br>quarterly HbA1c and metabolic panels;<br>annual prostate-specific antigen (PSA), lipid panel, echocardiogram, and electrocardiogram |
 
 At his age avoid sulfonylureas, above all long-acting ones such as glyburide, because of hypoglycemia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Cut back insulin too where possible, and simplify a complex regimen<span class="study-source-link"> (ADA, 2027)</span>.
 

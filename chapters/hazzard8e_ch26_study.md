@@ -126,7 +126,7 @@ no: First try mediation or an ethics consultation, and ask a court for a guardia
 
 | Israeli instrument | Scope and signing | Activation and limits |
 | --- | --- | --- |
-| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activation goes through the Administrator General and takes about 3 business days, with an urgent exception in hospital. The agent may not be a paid medical, social, nursing, or rehabilitation caregiver, even a relative. A paid housing provider is also barred, unless a relative. |
+| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activation goes through the Administrator General and takes about 3 business days, with an urgent exception in hospital.<br>The agent may not be a paid medical, social, nursing, or rehabilitation caregiver, even a relative.<br>A paid housing provider is also barred, unless a relative. |
 | Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
 | Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
 | Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | Advance directives (§35א) signed before a lawyer; excluded from Dying Patient Act (§57) |
@@ -224,11 +224,11 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 | Strategy area | Specific clinical and practical actions |
 | --- | --- |
-| **Medical and drug optimization** | Treat reversible conditions and functional deficits; eliminate or minimize driving-impairing medications; never drive after alcohol, when impairing drug effects persist, or when sleep-deprived or acutely ill |
-| **In-car safety and focus** | Ensure proper safety belt use; eliminate distractions (radio/music, cell phone, eating/drinking); limit passengers to at most one quiet adult with no unrestrained children or uncaged animals |
+| **Medical and drug optimization** | Treat reversible conditions and functional deficits;<br>eliminate or minimize driving-impairing medications;<br>never drive after alcohol, when impairing drug effects persist, or when sleep-deprived or acutely ill |
+| **In-car safety and focus** | Ensure proper safety belt use;<br>eliminate distractions (radio/music, cell phone, eating/drinking);<br>limit passengers to at most one quiet adult with no unrestrained children or uncaged animals |
 | **Timing and route planning** | Minimize night driving; avoid severe weather, high-speed roads, and long high-mileage trips (or use a codriver); plan routes to avoid unprotected turns, overtaking, and school-bus hours |
-| **Rehabilitation and transport alternatives** | Recommend driving refresher courses; refer to occupational therapy or a driver rehabilitation specialist for formal evaluation and post-illness recovery; transition to safer alternative transport (buses, trains, planes for long trips) |
-| **Cessation and legal escalation** | Follow local mandatory reporting laws; provide a written "do not drive" prescription; if unsafe driving persists, enlist caregivers to confiscate or alter keys, park the car out of sight, cancel insurance, disable or sell the vehicle, or report to the licensing authority |
+| **Rehabilitation and transport alternatives** | Recommend driving refresher courses;<br>refer to occupational therapy or a driver rehabilitation specialist for formal evaluation and post-illness recovery;<br>transition to safer alternative transport (buses, trains, planes for long trips) |
+| **Cessation and legal escalation** | Follow local mandatory reporting laws;<br>provide a written "do not drive" prescription;<br>if unsafe driving persists, enlist caregivers to confiscate or alter keys, park the car out of sight, cancel insurance, disable or sell the vehicle, or report to the licensing authority |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 244–250</p>
 

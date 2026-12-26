@@ -138,7 +138,7 @@ No therapy restores lost cochlear hair cells, and device uptake remains low. Onl
 | Any PTA4 | Protection and communication tools | Lower volume, earplugs, face-to-face at arm's length, internet calls, closed captions |
 | Generally ≤60 dB (10–60 dB) | Over-the-counter (OTC) hearing aids | For perceived mild-to-moderate loss; no clinician fitting required |
 | 20 to 90 dB | Prescription hearing aids | Higher output and custom programming via audiologist |
-| 60 dB or more in either ear | Cochlear implant evaluation | Refer when well-fitted aids fail. The outpatient surgery takes about 2 hours. Getting used to the implant takes 6 to 12 months. |
+| 60 dB or more in either ear | Cochlear implant evaluation | Refer when well-fitted aids fail.<br>The outpatient surgery takes about 2 hours.<br>Getting used to the implant takes 6 to 12 months. |
 
 **How to read hearing loss interventions by PTA4**
 
@@ -207,7 +207,7 @@ Decibels measure sound intensity, whereas hertz measure vibration frequency and 
 | Vacuum cleaner / screaming child | 60–70 dB / 70–90 dB | Moderate household noise |
 | Occupational workday limit | **85 dB** | Maximum for 8-hour workday |
 | Brief loud machinery | 100 dB / 105–110 dB | Safe ≤15 min (100 dB); mower/chainsaw 105–110 dB (~1 min 29 s at 110 dB) |
-| Peak recreational / impulse noise | 115–140 dB | Maximum portable player 115 dB; concert 120 dB; tinnitus risk 127 dB; jet 120–130 dB; rifle 130–140 dB (**<1 s deficit at 140 dB**) |
+| Peak recreational / impulse noise | 115–140 dB | Maximum portable player 115 dB;<br>concert 120 dB; tinnitus risk 127 dB;<br>jet 120–130 dB; rifle 130–140 dB (**<1 s deficit at 140 dB**) |
 
 ```chart
 type: bar

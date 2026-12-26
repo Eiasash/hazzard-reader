@@ -74,8 +74,8 @@ Inpatient consultation patterns vary sharply with age. Goals clarification shoul
 
 | Patient group | Inpatient referral and care patterns |
 | :--- | :--- |
-| **Older adults overall** | More noncancer diagnoses and goals-of-care referrals; consulted earlier; more often have **do-not-resuscitate (DNR)** status; receive fewer symptom interventions; more treatment limits |
-| **Aged ≥80 years** | More dementia referrals; less often included in goals discussions due to impaired capacity; higher nursing home discharge rates |
+| **Older adults overall** | More noncancer diagnoses and goals-of-care referrals;<br>consulted earlier; more often have **do-not-resuscitate (DNR)** status;<br>receive fewer symptom interventions;<br>more treatment limits |
+| **Aged ≥80 years** | More dementia referrals;<br>less often included in goals discussions due to impaired capacity;<br>higher nursing home discharge rates |
 
 ### Barriers and upstream acute-care models
 
@@ -100,7 +100,7 @@ For inpatients with **life-threatening or life-limiting illness**, primary teams
 | Screening stage | Consultation triggers |
 | :--- | :--- |
 | **Both day 1 and subsequent days** | Answering *"No"* to the **12-month surprise question** (*"Would you be surprised if the patient passed away in 12 months?"*); difficult-to-control physical or psychological symptoms |
-| **Admission day 1 only** | **>1 admission** for the same reason in recent months; complex home environment or care transition; failure to thrive (functional decline, anorexia, weight loss) |
+| **Admission day 1 only** | **>1 admission** for the same reason in recent months;<br>complex home environment or care transition;<br>failure to thrive (functional decline, anorexia, weight loss) |
 | **Subsequent hospital days only** | ICU LOS **>7 days**; clarification of goals of care or resuscitation preference; assistance with prognostication |
 
 **How to read the inpatient palliative care consultation triggers**

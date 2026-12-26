@@ -67,7 +67,7 @@ Six antivirals are approved for influenza across three mechanisms. **Adamantanes
 
 | Agent | Treatment & prophylaxis dosing | Key cautions & renal adjustment |
 | :--- | :--- | :--- |
-| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy. Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min; **30 mg** once daily at CrCl >10–30 mL/min (prophylaxis **30 mg** daily or every other day) |
+| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min;<br>**30 mg** once daily at CrCl >10–30 mL/min (prophylaxis **30 mg** daily or every other day) |
 | **Zanamivir** (inhaled) | Active against influenza A and B; **70%–90%** prophylactic efficacy | Can provoke **bronchospasm**; **not recommended in asthma or COPD** |
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
@@ -183,7 +183,7 @@ Viruses contribute to **12% to 18%** of pneumonias in older adults. Influenza, R
 | Virus | Virology & clinical syndrome | Diagnosis & management |
 | :--- | :--- | :--- |
 | **Human metapneumovirus (hMPV)** | Related to RSV (discovered 2001); causes ~half as much severe lower respiratory illness as RSV, driving asthma/COPD exacerbations, wheezing, and pneumonia in frail or institutionalized seniors | RT-PCR; supportive care |
-| **Human parainfluenza viruses** | Four serotypes (1–4) of single-stranded negative-sense RNA viruses; type 3 causes most severe disease; lifelong reinfection occurs | RT-PCR; ribavirin lacks proven benefit |
+| **Human parainfluenza viruses** | Four serotypes (1–4) of single-stranded negative-sense RNA viruses;<br>type 3 causes most severe disease;<br>lifelong reinfection occurs | RT-PCR; ribavirin lacks proven benefit |
 | **Rhinoviruses** | Cause ≥50% of common colds (>100 serotypes, year-round); trigger wheezing and asthma exacerbations (rhinovirus C also linked to pneumonia and COPD exacerbation) | PCR can remain positive without symptoms; no vaccine |
 | **Adenoviruses** | Nonenveloped double-stranded **deoxyribonucleic acid (DNA)** viruses (year-round); cause colds, croup, bronchiolitis, pneumonia, conjunctivitis, and pharyngoconjunctival fever | Severe disease in immunocompromised hosts; IV **cidofovir** is effective but risks serious nephrotoxicity |
 
@@ -251,7 +251,7 @@ Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requi
 
 | Patient group | Regimen & window | Dosing & key precautions |
 | :--- | :--- | :--- |
-| **High-risk symptomatic outpatient** (including ≥65 years) | Oral **nirmatrelvir–ritonavir** (≤5 days) | **300 mg/100 mg** twice daily × 5 d; **150/100 mg** twice daily if estimated glomerular filtration rate (eGFR) 30 to <60 mL/min; **300/100 mg** once day 1 then **150/100 mg** once daily days 2–5 if eGFR <30 mL/min (after dialysis). Check drug interactions: **cytochrome P450 3A (CYP3A)** inhibitor |
+| **High-risk symptomatic outpatient** (including ≥65 years) | Oral **nirmatrelvir–ritonavir** (≤5 days) | **300 mg/100 mg** twice daily × 5 d;<br>**150/100 mg** twice daily if estimated glomerular filtration rate (eGFR) 30 to <60 mL/min;<br>**300/100 mg** once day 1 then **150/100 mg** once daily days 2–5 if eGFR <30 mL/min (after dialysis).<br>Check drug interactions: **cytochrome P450 3A (CYP3A)** inhibitor |
 | **High-risk symptomatic outpatient** (alternative) | IV **remdesivir** (≤7 days) | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
 | **High-risk outpatient** (last-line) | Oral **molnupiravir** | Reserve only when nirmatrelvir–ritonavir and remdesivir are unavailable or unsuitable |
 | **Hospitalized on low-flow oxygen** | **Remdesivir** + low-dose **dexamethasone** | Add **baricitinib** or **tocilizumab** if oxygen needs escalate with elevated inflammatory markers |
