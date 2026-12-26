@@ -478,7 +478,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-4"><summary>What are all five SARC-F components?</summary>
 
-<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> [<a href="?chapter=49#p734">p. 734</a>]. The items ask about difficulty lifting 10 pounds, walking across a room, transferring from a chair or bed, climbing 10 steps, and falls in the past year [<a href="?chapter=51#p771">p. 771</a>].
+<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> [<a href="?chapter=49#p734">p. 734</a>]. The items ask about difficulty lifting and carrying 4.5 kg (10 lb), walking across a room, transferring from a chair or bed, climbing 10 steps, and falls in the past year <span class="study-source-link">[<a href="?chapter=51#p771">p. 771</a>]</span>.
 
 </details>
 

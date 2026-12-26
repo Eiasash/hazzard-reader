@@ -11285,7 +11285,7 @@
     "study-target": [
       "106s",
       "full",
-      "prostatitis which requires longer length of therapy"
+      "perineal pain and a tender prostate on digital exam point to acute prostatitis"
     ]
   },
   "mcq-d9456b2f5c7dbf7f2d6c437f": {
@@ -17194,6 +17194,20 @@
       "93s",
       "full",
       "shared bcc and scc risks recurrent tumors ill defined borders"
+    ]
+  },
+  "mcq-bf50aeffad4c088410509ea1": {
+    "study-target": [
+      "36s",
+      "full",
+      "transvaginal ultrasound is the preferred imaging study for adnexal masses"
+    ]
+  },
+  "mcq-22f162fd1a7df7479fe1bdb8": {
+    "study-target": [
+      "59s",
+      "full",
+      "preserved although tasks may take longer"
     ]
   }
 }

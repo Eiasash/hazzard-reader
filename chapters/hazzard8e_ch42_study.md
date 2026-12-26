@@ -65,13 +65,13 @@ The **Fried physical phenotype** scores **5 criteria**: **3 or more is frail**, 
 | **FRAIL** | **≥3/5** self-report (Fatigue, Resistance, Ambulation, Illnesses, Loss of weight) | Rapid interview/phone screen; no equipment |
 | **Edmonton (EFS)** | 9 domains, **0–17** (includes clock draw & Timed Up and Go [TUG]) | Multidomain bedside assessment |
 | **Vulnerable Elders Survey (VES-13)** | **≥3/10** (age, self-rated health, function) | Self-report oncology/community vulnerability |
-| **Gill / Brief Frailty** | Gill: **10-ft walk back and forth >10 s** or cannot stand from the chair. Brief: **four levels** (cognitive, ADL, mobility) | Fast gait/chair or clinic screen |
+| **Gill / Brief Frailty** | **Gill:** the patient cannot rise from a chair or takes more than 10 seconds to walk quickly to a mark 3 m (10 ft) away and back.<br>**Brief Frailty:** four levels based on cognition, daily activities and mobility. | Quick screen of gait and chair rise or a multidomain clinic assessment. |
 
 **How to read frailty scales and screening instruments**
 
 - **Continuous ratio vs bedside judgment:** **Frailty Index (FI)** divides deficits present by deficits considered (at least 30–40 deficits; ceiling **~0.7**); **CFS (1–9)** judges baseline dependence 2 weeks before the acute illness (1–3 fit, 4 vulnerable, 5 IADLs, 6 IADL + bathing/dressing, 7 total care stable, 8 end-of-life, 9 terminal <6 mo).
 - **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
-- **Performance & multidomain clinic screens:** **Edmonton** includes clock draw and TUG; **Gill** flags a 10-ft walk back and forth >10 s or inability to stand from the chair.
+- **Performance and multidomain screens:** Edmonton includes clock drawing and the TUG. The Gill screen flags a patient who cannot rise from a chair or takes more than 10 seconds to walk quickly to a mark 3 m (10 ft) away and back.
 
 Table 42-3 (p. 621): items and scoring of eight frailty tools, with the wording of the original seven-category Clinical Frailty Scale (version 2.0 has nine).
 
@@ -308,7 +308,7 @@ Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
 
 <details class="study-self-check" data-check-key="42s:recall-9"><summary>What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?</summary>
 
-<strong>The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17.</strong> Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey runs from 0 to 10 and uses a cutoff of 3. [<a href="?chapter=42#p621">pp. 621</a>, <a href="?chapter=42#p622">622</a>]
+<strong>The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17.</strong> Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey (VES-13) runs from 0 to 10 and uses a cutoff of 3. [<a href="?chapter=42#p621">pp. 621</a>, <a href="?chapter=42#p622">622</a>]
 
 </details>
 

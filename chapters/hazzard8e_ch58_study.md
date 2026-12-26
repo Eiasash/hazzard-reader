@@ -165,7 +165,11 @@ Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
 
 ## Pharmacologic treatment
 
-Reserve drugs **strictly as last resort** when delirium symptoms would interrupt needed medical therapies or endanger the safety of the patient or others.
+<span id="delirium-haloperidol"></span>**Medication is the last resort, only for severe agitation that threatens safety or essential treatment.** If haloperidol is appropriate in a frail older patient, start with **0.25 mg**.
+
+- **Acute titration:** reassess the patient and vital signs before considering another dose after 30 minutes. Stop when the patient is awake and manageable.
+- **As needed:** the behavioral symptoms chapter gives 0.25 to 0.5 mg every 6 hours for agitation.
+- **Postoperative nausea:** the anesthesia chapter gives 0.5 to 1 mg every 6 hours for this separate indication.
 
 Trials show no consistent benefit of antipsychotics (including ICU haloperidol/ziprasidone) on duration, length of stay, or mortality; all carry increased **mortality in dementia** and should be avoided in Parkinson disease and Lewy body dementia (where clozapine/quetiapine carry lowest motor risk; clozapine risks agranulocytosis).
 
@@ -173,7 +177,7 @@ Trials show no consistent benefit of antipsychotics (including ICU haloperidol/z
 
 | Antipsychotic | Starting dose and titration | Dose limits and cautions |
 |---|---|---|
-| **Haloperidol** | Give 0.25 mg by mouth (PO), intramuscularly (IM) or intravenously (IV).<br>Repeat every 30 minutes after checking the vital signs.<br>Stop when the patient is awake and manageable. | **Total loading dose:** Most patients new to antipsychotics need no more than **2.5 mg** of haloperidol.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours as the agitation resolves.<br>**Give it IV only with monitoring**, because of torsades and sudden death.<br>It can cause extrapyramidal symptoms (EPS) and acute dystonia. |
+| **Haloperidol** | Give 0.25 mg by mouth (PO), intramuscularly (IM) or intravenously (IV).<br>Recheck vital signs after 30 minutes before repeating if needed.<br>Stop when the patient is awake and manageable. | **Total loading dose:** Most patients new to antipsychotics need no more than **2.5 mg** of haloperidol.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours as the agitation resolves.<br>**Give it IV only with monitoring**, because of torsades and sudden death.<br>It can cause extrapyramidal symptoms (EPS) and acute dystonia. |
 | **Quetiapine** | 12.5 mg | **25 mg**/24 h max; sedation, orthostasis, less parkinsonism |
 | **Olanzapine** | 2.5 mg | **10 mg**/24 h max; weight gain, hyperglycemia |
 | **Risperidone** | 0.25–0.5 mg | **1.5 mg**/24 h max; EPS at higher doses |
@@ -205,7 +209,7 @@ Trials show no consistent benefit of antipsychotics (including ICU haloperidol/z
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>Reported fluctuation alone scores 4. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Only if severe agitation threatens safety or treatment.<br>0.25 mg by mouth or into a muscle, by vein only when monitored. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only for severe agitation that threatens safety or essential treatment.<br>**Frail patient:** start with 0.25 mg orally or IM. Use IV only with monitoring. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |

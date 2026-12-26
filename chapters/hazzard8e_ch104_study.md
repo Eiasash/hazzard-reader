@@ -493,7 +493,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Afebrile infection rate and fever cutoffs** | Conventional fever (≥38 °C) is absent in **up to one-third** of older adults with serious infection | In one study, **48%** of infected older adults were afebrile and **58%** lacked significant leukocytosis;<br>a threshold of **≥37.8 °C (100 °F)** detects **70%** of nursing-home infections with **90%** specificity<br>(versus **≥38.3 °C / 101 °F**, which is specific but often missed; alternatives: **+2.4 °F** over baseline, **>99 °F** oral, or **>99.5 °F** rectal) |
+| **Fever and infection** | Conventional fever starts at **38 °C** in this comparison.<br>Up to a third of older adults with serious infection have no fever. | In one study, **48%** were afebrile and **58%** lacked significant leukocytosis.<br>**≥37.8 °C** detected **70%** of nursing home infections with **90%** specificity.<br>**≥38.3 °C** is specific but misses many cases.<br>Other definitions include a rise of about **1.3 °C** above baseline, an oral temperature **>37.2 °C** or a rectal temperature **>37.5 °C**. |
 
 - **Functional, cognitive, and medication confounders:** An acute decline in basic ADLs may predict infection **77%** of the time in nursing-home residents. Because vague "confusion" cannot separate acute delirium from baseline dementia, use the **Confusion Assessment Method (CAM)** (>94% sensitivity, 90%–100% specificity). Dehydration clues (reduced oral intake, dry mucosa, furrowed tongue) may accompany occult infection, while anti-inflammatory drugs (aspirin, acetaminophen, NSAIDs, steroids, cytokine inhibitors, antineoplastics) can mask fever and laboratory signs.
 - **CBC thresholds:** When present, **neutrophilia (>14,000 WBC/mm³)** and a **left shift (>6% bands or ≥1,500 bands/mm³)** strongly support bacterial infection.
@@ -514,14 +514,14 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 | --- | --- | --- |
 | **Urinary tract infection** | Fever, no catheter | At least one of: new or worsening urgency, frequency, suprapubic pain, gross hematuria, CVA tenderness, or urinary incontinence |
 | **Urinary tract infection** | Fever, chronic indwelling catheter | New CVA tenderness *and* rigors without other cause, *or* new-onset delirium |
-| **Respiratory tract infection** | High fever (>38.9 °C / >102 °F) | Respiratory rate >25 breaths/min *or* productive cough |
-| **Respiratory tract infection** | Fever ≤38.9 °C (≤102 °F) | Cough *plus* at least one of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
+| **Respiratory tract infection** | High fever (>38.9 °C) | Respiratory rate >25 breaths/min *or* productive cough |
+| **Respiratory tract infection** | Fever ≤38.9 °C | Cough *plus* at least one of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
 | **Respiratory tract infection** | Afebrile with COPD | New or increased cough *and* purulent sputum production |
 | **Respiratory tract infection** | Afebrile without COPD | New cough with purulent sputum *plus* respiratory rate >25 breaths/min *or* delirium |
 | **Skin / soft tissue infection** | Intact skin, devices, or ulcers | Fever, *or* new or increasing redness, tenderness, warmth, or swelling at the site (excludes viral, deep tissue, or bone infection and mimics like burns, VTE, or gout) |
 | **Fever / focus unknown** | Any resident | Fever *and* either new-onset delirium *or* rigors |
 
-*Fever in the Loeb criteria is a single temperature >37.9 °C (>100 °F) or >1.5 °C (>2.4 °F) above baseline unless otherwise stated.*
+*Fever in the Loeb criteria is a single temperature >37.9 °C or >1.5 °C above baseline unless otherwise stated.*
 
 <p class="section-sources">Sources: Ham's 8e, pp. 538–542</p>
 

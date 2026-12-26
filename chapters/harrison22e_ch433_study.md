@@ -131,7 +131,7 @@ Remember two closing clinical safeguards: a **completely normal neurologic exam 
 | Office quantitative walk / tap norms | 7.5 m (25 ft) in 5–6 s; 20–25 taps in 5 s | p. 3379 |
 | MMSE duration and performance (mod–severe dementia) | <10 min; ~85% sensitivity, 85% specificity (age-adjusted) | p. 3379 |
 | Short-term memory recall timing | 5 min and 15 min (3 items) | p. 3380 |
-| Confrontation fields distance / nystagmus angle | ~0.6–1.0 m (2–3 ft) / 45° horizontal | p. 3380 |
+| Visual fields and horizontal nystagmus | Test fields from about 0.6 to 1.0 m away.<br>Check horizontal nystagmus at 45°. | <span class="study-source-link">p. 3380</span> |
 | Tuning fork frequencies (vibration vs hearing) | 128 Hz (vibration) vs 512 Hz (Weber/Rinne) | pp. 3379, 3380, 3382 |
 | Pronator drift hold / joint position excursion | ~10 s / 1–2 mm | pp. 3381–3382 |
 | Motor strength (0–5) and reflex (0–4) scales | 3/5 = gravity only, 0/5 = none; 2 = normoactive, 4 = clonus | p. 3381 · 2025 |

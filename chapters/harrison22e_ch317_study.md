@@ -26,7 +26,7 @@
 ## Acute resuscitation and rhythm-based management
 
 - **Chain of survival & basic life support (p. 2336):** Six links—(1) recognition and emergency activation, (2) immediate chest compressions (CPR), (3) rapid defibrillation (AED), (4) advanced life support, (5) post–cardiac arrest care, and (6) recovery. Return of spontaneous circulation (**ROSC**) falls sharply **after 5 min** without resuscitation; prognosis is **best for VT, worse for VF, and poor for PEA/asystole** (discharge survival for VT/VF approaches **30%** in some regions; European CPR-assisted overall survival **16%**) (p. 2336).
-- **Immediate BLS execution (p. 2336):** Check responsiveness, call local emergency number (speakerphone for dispatcher guidance), rule out airway obstruction (Heimlich maneuver if suspected), and check a pulse for **≤10 seconds** (trained provider). **Agonal gasping and brief seizures are common in SCA** and must not be mistaken for breathing or responsiveness. <br><br>Begin **chest compressions immediately** at **100–120/min**, depressing the sternum **5 cm (2 in.)** with full chest recoil and minimal pauses. Use **30:2** compression-to-ventilation ratio if trained; **hands-only CPR** is equally effective for untrained lay rescuers. <br><br>Apply an **AED** immediately, continue compressions while charging, and save AED rhythm strips to guide post-ROSC care (p. 2336).
+- **Immediate BLS execution (p. 2336):** Check responsiveness, call local emergency number (speakerphone for dispatcher guidance), rule out airway obstruction (Heimlich maneuver if suspected), and check a pulse for **≤10 seconds** (trained provider). **Agonal gasping and brief seizures are common in SCA** and must not be mistaken for breathing or responsiveness. <br><br>Begin **chest compressions immediately** at **100–120/min**, depressing the sternum **5 cm** with full chest recoil and minimal pauses. Use **30:2** compression-to-ventilation ratio if trained; **hands-only CPR** is equally effective for untrained lay rescuers. <br><br>Apply an **AED** immediately, continue compressions while charging, and save AED rhythm strips to guide post-ROSC care (p. 2336).
 
 **Cardiac arrest by rhythm**
 
@@ -90,7 +90,7 @@
 | SCD incidence (<35 y vs general adults vs dialysis) | 1–3/100,000/y (<35 y); 50–90/100,000 (adults); ~5.5%/y (dialysis) | pp. 2332–2333, 2342 |
 | Initial VF proportion on EMS arrival today | 20–25% (PEA and asystole now predominate) | p. 2334 |
 | Post-MI SCD risk surge & early window | Up to 10-fold increase; highest in first 30 d | p. 2335 |
-| CPR compression rate, depth, ratio, and pulse-check limit | 100–120/min; 5 cm (2 in.); 30:2; pulse check ≤10 s | p. 2336 · 2022 |
+| CPR | Start compressions at **100 to 120/min** to a depth of **5 cm**.<br>For a trained rescuer the ratio is **30 compressions to 2 breaths (30:2)**.<br>Limit the pulse check to **10 seconds**. | <span class="study-source-link">p. 2336 · 2022</span> |
 | Biphasic defibrillation, epinephrine, and amiodarone doses | 200 J biphasic; epinephrine 1 mg IV/IO q3–5 min; amiodarone 300 mg (repeat 150 mg) | pp. 2336–2337 · 2024, 2022 |
 | Post-ROSC hemodynamic & TTM targets | SBP >90 mmHg, MAP >65 mmHg; TTM 32–37.5°C × ≥24 h (in-hospital only) | pp. 2336, 2338 |
 | Neurologic recovery at 5 min without CPR & prognostication delay | <30% recovery at 5 min; defer prognostication ≥72 h post-normothermia (4–5 d post-arrest) | p. 2338 |

@@ -281,7 +281,7 @@ Clear goals guide both starting and stopping burdensome care. Evaluate at regula
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Long-term oxygen in COPD | Oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=69#p1256">p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Long-term oxygen in COPD | Oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
 | Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
 | Asking about constipation | Ask every day in palliative care. | <span class="study-source-link"><a href="?chapter=69#p1071">p. 1071</a>, December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
 | Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Several studies show some benefit. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |

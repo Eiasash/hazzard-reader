@@ -242,7 +242,7 @@ Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours 
 
 ### Melatonin dosing and safety
 
-For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
+<span id="sleep-melatonin"></span>**Sleep onset:** Hazzard starts immediate-release melatonin at 0.3 to 2 mg an hour before bed. Ham’s lists 0.5 to 2 mg for sleep onset. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
 
 Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
 
@@ -428,7 +428,7 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 |---|---|---|
 | Asking about supplements | Patients often do not tell. Ask directly about herbs and supplements.<br>The total number of drugs is the most important predictor of harm. | <span class="study-source-link"><a href="?chapter=24#p331">p. 331</a></span> |
 | Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
-| Melatonin and valerian before bed | Melatonin: 0.3 to 2 mg, 1 hour before. Now prolonged-release from age 55, up to 3 months.<br>Valerian: 300 to 900 mg, 30 minutes to 2 hours before. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
+| Melatonin and valerian before bed | **Exam:** immediate-release melatonin 0.3 to 2 mg, 1 hour before. Valerian 300 to 900 mg, 30 minutes to 2 hours before.<br>**Now:** prolonged-release melatonin from age 55, for up to 3 months. Valerian is not recommended. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
 | Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
 | Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
 | Coenzyme Q10 | Statin muscle symptoms: now not recommended routinely.<br>Heart failure with a low ejection fraction: 100 mg thrice daily cut deaths. | <span class="study-source-link"><a href="?chapter=24#p334">p. 334</a>, ACC/AHA 2026</span> |

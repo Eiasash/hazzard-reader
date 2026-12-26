@@ -144,7 +144,7 @@ The **Verbrugge and Jette disablement process model** traces how pathology progr
 
 ```flow
 A disease -> An impairment of a body system -> A functional limitation, such as slow walking or trouble kneeling
-Does a disability in ADL or IADL follow? Personal and environmental factors change this
+Personal and environmental factors shape the course. Does a disability in ADL or IADL follow?
 yes: Follow the patient over time. The disability can recover, stay, get worse or end in death
 no: Keep the independence with physical activity, control of risk factors and a supportive environment
 ```
@@ -217,7 +217,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 |---|---|---|
 | Income supplement and work | The share of older people who receive an income supplement is falling.<br>21.8% of those 65 and older are in the labor force. | <span class="exam-chip">2024, 2021</span> |
 | Emergency department visits | From 85: about 2.5 times the rate of ages 65 to 74.<br>People 65 and older make 23.3% of all visits (2022). | <span class="exam-chip">2026</span> |
-| Road casualties | Older people are a larger share of those killed or severely injured than of the population. | <span class="exam-chip">2021</span> |
+| Road casualties | People 65 and older were 21% of those killed and 19% of those severely injured on the road in 2022, against 12.4% of the population. | <span class="exam-chip">2021</span> |
 | Life expectancy at 65 in Israel | The exam: a woman of 65 reaches about 87.<br>Now: women have 23.0 more years, men 20.2. | <span class="exam-chip">2026</span> |
 | Hospital admissions after 65 | More than a third of all admissions.<br>Now 38.8% (2023). | <span class="exam-chip">2024</span> |
 | Long-term care benefit after 85 | The exam: over half receive it.<br>Now 75.2%: women 79.4%, men 68.4%. | <span class="exam-chip">2022</span> |

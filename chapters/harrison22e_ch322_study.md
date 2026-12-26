@@ -106,7 +106,7 @@ Abnormalities in phosphate, **FGF-23**, calcitriol, and PTH begin once **GFR fal
 | Secondary HPT onset & target PTH in CKD | Changes start when GFR falls below 60 mL/min. Aim for a PTH between 2 and 9 times the upper limit of normal. | <span class="study-source-link">pp. 2390–2391</span> · <span class="exam-chip">2022</span> |
 | Cardiovascular disease risk versus age- and sex-matched people, and prevalence at stage 5. | 10- to 200-fold risk. 30–45% reaching stage 5 have advanced CVD | [p. 2391] |
 | BP target in diabetic or proteinuric (>1 g/24 h) CKD | <130/80 mmHg | pp. 2392, 2396 |
-| ESA hemoglobin target in CKD anemia | 100–115 g/L (10.0–11.5 g/dL); do not normalize | p. 2393 |
+| Hemoglobin during ESA treatment for CKD anemia | **Harrison:** 100 to 115 g/L, without aiming to normalize it.<br>**KDIGO:** below 11.5 g/dL (115 g/L). | <span class="study-source-link">p. 2393 and KDIGO 2026</span> |
 | Acceptable nonprogressive eGFR dip on ACEi/ARB | <30% of baseline | pp. 2392, 2396 |
 | Myeloma screen age / nonrenal drug dosing threshold | Check SPEP and UPEP in all patients over 35 years with unexplained CKD. Dose adjustment may not be needed when more than 70% of a drug is excreted by nonrenal routes. | <span class="study-source-link">pp. 2394, 2397</span> |
 | Gadolinium avoidance / RRT education timing | Avoid older gadolinium agents at GFR below 30 (stages 4–5), unless they are medically necessary. Start RRT education no later than stage 4. | <span class="study-source-link">pp. 2394, 2397</span> |

@@ -226,7 +226,7 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Depression in late life | Compared with younger adults, it often brings more chronicity, relapse, treatment resistance and suicide risk.<br>Check cognition. | <span class="study-source-link"><a href="?chapter=4#p67">p. 67</a></span> |
-| Mood and disability in older women | High scores (Geriatric Depression Scale above 13) rose with disability: 13%, 16% and 29%.<br>By age they fell: 19%, 17% and 14%. | <span class="study-source-link">p. 72, p. 73</span> |
+| Depressed mood in older women with a disability | Share with a Geriatric Depression Scale above 13.<br>By disability: 13% with a moderate limitation, 16% with ADL difficulty and no help, 29% with personal help.<br>By age: 19% at 65 to 74, 17% at 75 to 84, 14% from 85. | <span class="study-source-link">p. 72, p. 73</span> |
 | Death risk in very old age | 8% to 10% a year from age 85, over 30% from 90.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 | Complicated grief | It develops in an estimated 9% to 25% of bereaved older people.<br>Targeted psychotherapy works better than standard therapy. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 | Life satisfaction | It is lowest at ages 40 to 50, when depressed mood is highest. | <span class="study-source-link"><a href="?chapter=4#p72">p. 72</a></span> |
