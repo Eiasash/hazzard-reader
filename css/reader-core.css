@@ -2632,7 +2632,9 @@ body #imageZoom[open] {z-index:25}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
 #highlightEditor .mark-row {flex-wrap:wrap;justify-content:center}
-#highlightEditor .mark-row > #inkStyle {flex:1 0 100%}
+#highlightEditor .mark-row {gap:1px 2px}
+#highlightEditor .mark-row > button {padding-inline:6px}
+#highlightEditor .mark-row > #markDelete {flex:0 0 44px;padding-inline:0;justify-content:center}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
 body #markBar .mark-more.action-bar {gap:1px 3px}
 #markBar #inkStyle button[data-ink=green] {display:flex;align-items:center;gap:4px;padding-inline:5px}

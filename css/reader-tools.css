@@ -366,7 +366,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
 body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
-body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
+body:has(#panel[open])>.reader-selection-hint,body.mark-bar-open>#numberHint,body>.reader-selection-hint[hidden]{display:none}
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
 
