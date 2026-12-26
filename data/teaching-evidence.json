@@ -411889,6 +411889,630 @@
       "firstSix": "A normal ear Figure 34-5C right",
       "sha256": "3b1f560da8e94ee6b347ad4de5d74ae7cf097bac99c1193107b630af53ce00e0"
     },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/0@6750a7f8405b8c5afaad23f9f35daeb917aee6c543af72668355d5cfe3df5aa5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "B Bolus pooled in vallecula and",
+      "sha256": "2fc5e1c078530535964e7e4c8962142ddbdf816a4790f91dc2ed0b66457bd7a7"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/1@bd21cb544e3bf46c45221f0951e48fe31633ec62ad13017b4fffca34a84970ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "B Bolus pooled in vallecula and",
+      "sha256": "2fc5e1c078530535964e7e4c8962142ddbdf816a4790f91dc2ed0b66457bd7a7"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/1@a7fc32a9896dafc8c2dfbd00fb9abd2c1a1362744ba777de5b4e1eacfe15b6c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "C Bolus cleared of material when",
+      "sha256": "2c0cb5780d1ab446703eeae96e40d12e280f64ac410133461f6298e89ec3d7df"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/2@3e1230b3bdbaa6c548fc685e02a0fba0044a782471ad9681f58077b6a7379137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "C Bolus cleared of material when",
+      "sha256": "2c0cb5780d1ab446703eeae96e40d12e280f64ac410133461f6298e89ec3d7df"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/2@f1eefeb9c3f6b28829c02e685cfe4f3e6205dc1d988caf2509e0712e0667d262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "C Bolus cleared of material when",
+      "sha256": "2c0cb5780d1ab446703eeae96e40d12e280f64ac410133461f6298e89ec3d7df"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/option/3@2a41613e4513a5ce5aa396584694120d27a9dcee208c710d876987853657e87b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "B Bolus pooled in vallecula and",
+      "sha256": "2fc5e1c078530535964e7e4c8962142ddbdf816a4790f91dc2ed0b66457bd7a7"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/opening@0cfa1a00ee3268e833de847a02034e007baaf58f122b752795c083145ef8fa69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "C Bolus cleared of material when",
+      "sha256": "2c0cb5780d1ab446703eeae96e40d12e280f64ac410133461f6298e89ec3d7df"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/opening@b82e259895553a97546ef981934918ff8f7674735f6bac6d6fb2453f49d07003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "B Bolus pooled in vallecula and",
+      "sha256": "2fc5e1c078530535964e7e4c8962142ddbdf816a4790f91dc2ed0b66457bd7a7"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/trap@fd17cbd569fc47b5c34b7cd5b46d3bef7561efc65b7e2893ac2fa70cf52716d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "B Bolus pooled in vallecula and",
+      "sha256": "2fc5e1c078530535964e7e4c8962142ddbdf816a4790f91dc2ed0b66457bd7a7"
+    },
+    "question/mcq-ed0f00d99c8597e5bac82a98/trap@e766455eacd1430a8f1d756936533ffb13bfb2884b1438822107f35c52fc8ca7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 443",
+      "firstSix": "C Bolus cleared of material when",
+      "sha256": "2c0cb5780d1ab446703eeae96e40d12e280f64ac410133461f6298e89ec3d7df"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/0@17565d073f23529209a60cfa4c06d0a462b1c94949fb8ded20af1177ad729982": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "The wound bed is viable pink",
+      "sha256": "7798c81a2d6833a657cf7d9fd882744375264fd8940ba6296e873677bbeb27c6"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/1@eb3dbca666cad6c645407ce27dec7bfe960989ba41add6f94991fb3a1f0091ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/1@65839518118640293210ee337f4f2126b3692d79885c57380c2e220c2ee73160": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "The wound may evolve rapidly to",
+      "sha256": "58763f25a40915575905e733d9147d0cee2d14579646e3bb7fc148943f4af0d6"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/2@f37750d27240cbd6bd175ca06220b9360703827a07aabd3358ade82d13cee004": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/3@9bfed1965556be9be1cf52708295023604e0c155f5d1417c0a1a44c8114ae922": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Adipose fat is not visible and",
+      "sha256": "f72c9c07eac238222630a69499b09edacec39909f60201aaddf68fb25a07958a"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/option/3@0d2b404c05e22aaf892e3499cd395eba96a6f4859694189104a4de774d88dfaa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "If properly treated these wounds should",
+      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/opening@e2fb0c1fab31035edeb81a438a29d9048afd76defa4ce32bafcf12646141f8e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "If properly treated these wounds should",
+      "sha256": "5278fd53ac046b6dd2fa25e68775caf20ac2a65d0350bd323fa660200b2665fa"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/opening@366f1b0403348303cce7b1131ede049249dd6a7cdf880adefdf3cb74adc68c22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/trap@2a2761642727aaa4e8ffec4f291075fc2023549a29d38e248b0acc456262ba0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Right greater trochanter Deep tissue pressure",
+      "sha256": "fc780e38efb8ffbf8ab021ce9950e1c470414204f710b9278033095a44a53077"
+    },
+    "question/mcq-1ff7732e3fc62f8ae426b0c4/trap@737546b6c286ddf7dbd5aeb7293dde3a21c27e2bdfcec859ab0124f074621656": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Left medial knee Left lateral heel",
+      "sha256": "aa23810e606adf92cddee803d68314e0c25713ab5a5ebad8fdcbde75eb14afee"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/0@5605468f4f4328b6705303d917fa632242e3caf39e76b2d664db71b979025652": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/0@95937701fa0ed6a624e6d6a57cec3052708b0e1c8ecedb5e6b388fb56588fc83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/1@1d277833d55300552ab85f306fd1d5b9061d2aa81af787d1b919ddbb93493b49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Left medial knee Left lateral heel",
+      "sha256": "aa23810e606adf92cddee803d68314e0c25713ab5a5ebad8fdcbde75eb14afee"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/1@006f810b0218cd0034287b0c64b5d7916ac8c22b0d18c31d3b0aa06d0803979f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/2@4c333c5b91be40259c6573e25959a4e278cdf9730795725fbced54b5eddffa05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/2@cb9c8b848cb2b5b4cb1aae895d54d9fbfc18291e9bae4bcbb530127f60a43345": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/3@dab18e0e2ac2dab9d561291306d8153c336501574871a2ff4c1ffb8ff2b845d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/option/3@9c2da6cc78f0bdde6ce07bd6a51deab46f6bb558528abc9f65f15c3761284a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/opening@c6e05b047b9087c94d916962849b418325b937e13e05be03fb4be9899eb094f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/opening@b43a82f6aec4df7ee09884d99b529809f1a7eec7cca09791afaf64b7e99e3a75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/trap@e33c6d5501fc96d63b9062a6b2cb612f98a9ecf5ff9438e89fe7b1cac0c6f482": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Exposure to moisture weakens the bonds",
+      "sha256": "a316b7e800097d089fedebbe4e2ad6363e120653311e661e5f51c865fe6c36d3"
+    },
+    "question/mcq-5c4a5d9088903d97aff48f99/trap@2e859cb339897fb36d1f15b0c8dc197c193922f5afc992a1a2ffeeb12a15349a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Urinary incontinence leads to moisture-associated skin",
+      "sha256": "8ee3b2f3cfcd02d723430e6b0d32f1740889a723e430c3974b6e70ed043b6dce"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/0@aca87e5c1a070488335bc724e0e19bae497f19d57cbca6ebedb1820f763885b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "All left step lengths approximately equal",
+      "sha256": "654bb741804e4533124b92cdf80062e7abc340f19e4fe1260dc64a6c84f57027"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/0@17ef14f33cf8d7085aa19305e7e7d260e8b215e2f274c231fa704c21f1bec80e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "C Variable gait inconsistent right and",
+      "sha256": "3a66b605148af4ff432db4efa6cebbf8bec09ad8950c1312a018b9e5212317fb"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/1@8c9038cb37307d74f00a4f9b3e2367c452174140ba094ac9f3c2569283c41989": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "B Asymmetric gait limp right step",
+      "sha256": "3ae977305db174942b4315d3f506f056ce8cc1fdc49b0e41425dc31170e96aef"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/1@f378a236ba8aab1cb5654209db750b5b0549834f9ba2e0c9f00fa19d2bd007c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "B Asymmetric gait limp right step",
+      "sha256": "3ae977305db174942b4315d3f506f056ce8cc1fdc49b0e41425dc31170e96aef"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/2@a9940b9daaa6ce368ea28d84b618d5fd5f24e675b08f2b475d8e5973953d504d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "B Asymmetric gait limp right step",
+      "sha256": "3ae977305db174942b4315d3f506f056ce8cc1fdc49b0e41425dc31170e96aef"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/2@f1509fad9b9cfa6ccbbce7b4dc88c0684cde86fc901b25aa08ac67e6a6fa0941": {
+      "source": "Hazzard 8e",
+      "locator": "p. 747",
+      "firstSix": "When the right LE is in",
+      "sha256": "dcbd9aa6138073dffa36894265d20483405e16083c556e11321b417423cdf8bc"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/3@4e4d5d5cf5eec9b4b77ec34c4e736c1a9b7704bb049ea58068ec96bf45b30525": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "B Asymmetric gait limp right step",
+      "sha256": "3ae977305db174942b4315d3f506f056ce8cc1fdc49b0e41425dc31170e96aef"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/option/3@b8b2081f0f2160be3e2239742111e6906a55f42301f5ab3fe7afedcc23c3f318": {
+      "source": "Hazzard 8e",
+      "locator": "p. 747",
+      "firstSix": "Step length is the forward distance",
+      "sha256": "4e2a2b8e249f61dc89e137d60579ce305fbe47a0abb470c7171e0c29de6cfb1c"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/opening@7c2ed9742f68e5e01d43c6646de13cb7a7bb1214711366e184ce8d190ed0e531": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "B Asymmetric gait limp right step",
+      "sha256": "3ae977305db174942b4315d3f506f056ce8cc1fdc49b0e41425dc31170e96aef"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/opening@e74d432819e3c859309de548da194c61ced3ecb0031d9220044ee14472e626bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 747",
+      "firstSix": "When the right LE is in",
+      "sha256": "dcbd9aa6138073dffa36894265d20483405e16083c556e11321b417423cdf8bc"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/trap@72730e9251772ba239dfdd2ddada66df89e94439db0ceba1d55725f09b716f00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 748",
+      "firstSix": "C Variable gait inconsistent right and",
+      "sha256": "3a66b605148af4ff432db4efa6cebbf8bec09ad8950c1312a018b9e5212317fb"
+    },
+    "question/mcq-458dc857257f5ba635d10ac2/trap@cfeab761a8e6a4b877607adbd9a2a96b5778b856103222f6ca52f17a65ecfd17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 751",
+      "firstSix": "Since most gait parameters are highly",
+      "sha256": "4fcfbddc3802298bfa5ea10ed739cd4aad6b96168656342327a2d97d4f98404d"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/0@9c1fcdd0c2a0ba694f26a348c5b6a795020f66eba001476ae5994dc1befa29ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Delayed sleep-wake phase disorder is a",
+      "sha256": "3a7016ee8b6b618ab2104b0bc5b565a934fbd91b5ccc170189372a2560c95866"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/0@2e88aae22ce3ea4ec8f28e7cf68c7c5de5bb5558d63f19a0f14291b30c11b9d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Because the internal circadian rhythm is",
+      "sha256": "fc7f0bbce2782ee6cf14bd8c5ad86f4d880cfedaf2449b1659e62c5648ba779d"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/1@2604eec1303785946434387e5909b81e3c732a2c87a7f8af648ab686651459e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Patients with irregular sleep-wake rhythm disorder",
+      "sha256": "8423ef75ec85aee38f2951a9d85268ad504ef30518d87ec3b90f2c47a31dffaa"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/1@8db4cd1f5ddd1c79a3fbb69794da1e0128ce1be3af8afa3ed046a61255355814": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Because the internal circadian rhythm is",
+      "sha256": "fc7f0bbce2782ee6cf14bd8c5ad86f4d880cfedaf2449b1659e62c5648ba779d"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/2@1b5de0cedc2e9c2dc65a9a73b90251b136840ccd609b384434c57319b5279bf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 657",
+      "firstSix": "Patients with advanced sleep phase disorder",
+      "sha256": "4691de9f7a38fed8956af137b90ce6b7692c3e2263a135c10fcbcd65c640a2aa"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/2@b2df76a5e802db2a85d56c393313fda5ddd8bd0551179e877190dc7174dd4c66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Thus each subsequent day the patient",
+      "sha256": "99b60579130c7d3f23cb391747a67360133e0e84d8e726edfcc2c84f3edd65f3"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/3@734fcd7973246f87d11d73ce3b9d1979ca5ebb14948815ef22c038ac854b7f19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Because the internal circadian rhythm is",
+      "sha256": "fc7f0bbce2782ee6cf14bd8c5ad86f4d880cfedaf2449b1659e62c5648ba779d"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/option/3@0cad2a3a987f2607a640f1193c294afeb097c9bee7be6c317119af6ecb1fce16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "This leads to episodes of insomnia",
+      "sha256": "d40c26fac1314a9591359051259162a299cd12ea1dd055c1dba8bd921269526c"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/opening@3303206d5a4a33cb1ffe4ab902bdaf1c1588989aadbfe086303985579a731d65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Thus each subsequent day the patient",
+      "sha256": "99b60579130c7d3f23cb391747a67360133e0e84d8e726edfcc2c84f3edd65f3"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/opening@45c548d57036fb8b9ca34c9d20741db841a983b98e33267d969c58ff76a90d44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Actigraphy of a patient with non",
+      "sha256": "6bbed1979e47e375ea86287ed13e09d1ff9e83cdc1243ebfe1122a97126f2885"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/trap@1333d0d19b6bb4ccef2ea87d679ab0804f808526d6e30fcf4c6a628af06cd611": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Delayed sleep-wake phase disorder is a",
+      "sha256": "3a7016ee8b6b618ab2104b0bc5b565a934fbd91b5ccc170189372a2560c95866"
+    },
+    "question/mcq-b8bbd10c4d6c6c56e14544de/trap@f7ff69bbf48b305e755e5c5851f60c71fecd6985229e88279027956c243fba3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 656",
+      "firstSix": "Because the internal circadian rhythm is",
+      "sha256": "fc7f0bbce2782ee6cf14bd8c5ad86f4d880cfedaf2449b1659e62c5648ba779d"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/0@1664dc42928cc392d34475c414bf68330ab19b88104892266753756243cd072b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1168",
+      "firstSix": "In healthy young persons the transmitral",
+      "sha256": "48b74f821677fb3e4e798293a18de082925fb13904e437cc6c7fef71a679b5b4"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/0@d4dc02edf928d9f0bb74a98c2d1b5743183b5e1cc1d55c1601f9685a4fb9f365": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "Importantly the majority of ventricular filling",
+      "sha256": "a0983202e6dfe7000f34037235b7e8327e01cee6f169e7e4376b636f0d180af6"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/1@ca2f74d2d74343ffafc2f35431b7c986e7efed2e59346c00c6785f168ecb71d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "Early filling is impaired and the",
+      "sha256": "6318076f1b26b3479f62d55ab5a7533c31244586bae5e66af763404c92fcc78b"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/1@0b621fbdd92cb7296c6a12d5ef7054f1dc30aa75a4ba559585b82a4254a64f21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This results in a more forceful",
+      "sha256": "3597e5b5c98e4956dfd151ce1598ca9f42379ba3c555df14ea06e873c2597d1c"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/2@52b8bfc206f321b480e4c389d18f7594ceda146891ff76aacb90d6e8dffeae31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This pattern is characterized by a",
+      "sha256": "21f1c1b3bfbd6287b755e329f8fd4faaf0e6e2615ff99b79f7b5478817a6d615"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/2@1527f83761d3a893f309fa3bd7aa0545e0ebb9ba0d24d1585327c7bd9d347ff7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "In this situation Figure 76-5C very",
+      "sha256": "fa5719e8f772671de57b8a5a295eb713cf9c4e84bd412fadf8001388ff83f4a5"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/3@4ca04b6a5d055f35c82d0cf5a61ea428d431a5d5b264e62e2f203994f5e80e0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "Importantly the majority of ventricular filling",
+      "sha256": "a0983202e6dfe7000f34037235b7e8327e01cee6f169e7e4376b636f0d180af6"
+    },
+    "question/mcq-f03192672d5f8a464affad54/option/3@dc592544d98f5d02e2d18257679c09bc9332fd91665adfae59f6db39231468cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This results in a more forceful",
+      "sha256": "3597e5b5c98e4956dfd151ce1598ca9f42379ba3c555df14ea06e873c2597d1c"
+    },
+    "question/mcq-f03192672d5f8a464affad54/opening@dc6306cbe208398e5750a51c930faf02fa9f33a843ca0dce5f0381b5b1ea90e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This results in a more forceful",
+      "sha256": "3597e5b5c98e4956dfd151ce1598ca9f42379ba3c555df14ea06e873c2597d1c"
+    },
+    "question/mcq-f03192672d5f8a464affad54/opening@983cfd3676515105a5949ff855722d6bc371d4d9fe0ffb73ef5c7880d5e30170": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "Thus older individuals become increasingly reliant",
+      "sha256": "b6ab1f1e082167af365a6373b7725330d1a5525ccbd8e2d8d6d68a7def8e2dae"
+    },
+    "question/mcq-f03192672d5f8a464affad54/trap@719c29104e908ca9e14eee3b4c405ca9eaa3fdd5b74d18a7cdb603ca1f1f45a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This pattern is characterized by a",
+      "sha256": "21f1c1b3bfbd6287b755e329f8fd4faaf0e6e2615ff99b79f7b5478817a6d615"
+    },
+    "question/mcq-f03192672d5f8a464affad54/trap@2a951393b2d69e8f1e17a50a9041c17f27282e6ac869ccda9411d766bbdf4cf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1169",
+      "firstSix": "This is followed by a period",
+      "sha256": "52ee9036d4ee5f62bee3631c895735d277e526fb1dd3f1d0ffd773c8dbefefd8"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/0@f3e8988e31841fe86ee2e27562ac98b8dbf4af942030f3c8b81966173a5e673d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Nonproliferative retinopathy is characterized by nerve",
+      "sha256": "e0ead5af7324ed32a737f026138fd9d1cfa53fe6e45483176ae8715b420b259f"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/0@cf14a5ebebc409678df3a90afff5c59df1ddd2a5b71bbc2ba32e79123ff4a9e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/1@73a7a03c637312449e0d4c0cacfb72f4f27cd40980a5761ecc520bf354d6325d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "It is characterized by retinal thickening",
+      "sha256": "81a2c79fe0058688d1cf689f1c04dba9b35793e4d7bbb22e80d33e3efbb2f06a"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/1@3e5ced6fd57812407a03539faf03351d1ce7481b4a41667f5001e2a544876feb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/2@695b5025a2f92aedd8b9dbc65ed7c2efca2a92c6ccd97a8577373c40eb8f5460": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Proliferative retinopathy is characterized by the",
+      "sha256": "c4e2b677ee413e68356586924f01b637218dbc131a695e07c7f322d0420a8f1a"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/2@67bf3cffb61598ebecacf4a593689b9687c6367318942dc1f3586ca84f71dd9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "If proliferation continues blindness can occur",
+      "sha256": "ba937a11f3892addb7fe44a93f9564498818350fa6442e4908f1c9a9549ba511"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/3@dac71e593d5801cc565601922c8f5b0b798bcbd3523293c9be96aefab17bf2e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Nonproliferative retinopathy is characterized by nerve",
+      "sha256": "e0ead5af7324ed32a737f026138fd9d1cfa53fe6e45483176ae8715b420b259f"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/option/3@595b1e71d93f375c84b2fdb8d00cef8f587cafdff5ae9f61e2b6acf5eb25459a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/opening@64b5d45e5590f5b748b163d8eff66c82e0bbb72a51ff254eafb26580b52f5b80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/opening@ae2226865325753da2098e195686ba39dc86fbfb8ab2704b06584693e0a9fe90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Proliferative retinopathy is characterized by the",
+      "sha256": "c4e2b677ee413e68356586924f01b637218dbc131a695e07c7f322d0420a8f1a"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/trap@f3c0dcb6b1e654f16b20cd2d38ffaefb4a4bdf6642d36f777f18156452d1383b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Macular edema may occur at any",
+      "sha256": "f5873cfb28e3dad58fd54e5312dd7144c98f5a6f47a3ce43dfa84ad59a2ac6ed"
+    },
+    "question/mcq-00c3881634ffb61dd7d6828a/trap@87c305fff3c901e5cbec64dd03e6a574c2a617a45765922f060883a1f2112193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Proliferative retinopathy is characterized by the",
+      "sha256": "c4e2b677ee413e68356586924f01b637218dbc131a695e07c7f322d0420a8f1a"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/0@d1901e07187a4e03fcba16dc2145e2237c21c4902c0943f6e6841aa747dbe3db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "They present as a flesh-colored nodule",
+      "sha256": "fd283f1635a00ae67a17e86d6c9b571a73627ab4fd537d8d252011758e6ba5ca"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/0@bbb880f382e265e809b09209eeb245f8bc7dd02a3b2c4a0f6f41ee762fd287d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "Fleshcolored nodule with a central hyperkeratotic",
+      "sha256": "f4e191479c74fdc8ac39f642c6d558341da2828a7494f4fc99b7a7b4193dd75b"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/1@146814e4b7f3520309a081ed4fa208a12618f6cc469c5c4ca4cbd6818dbad1dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1457",
+      "firstSix": "Other common confounders include seborrheic keratoses",
+      "sha256": "e9d15054e742f2f35cb4d3f30d1d3faef286f1c4662a5f932059726c262cae2c"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/1@f2302d1ba051e53043498b002278c4aabecfbf168163e5308c0c8127fca40a18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "They present as a flesh-colored nodule",
+      "sha256": "fd283f1635a00ae67a17e86d6c9b571a73627ab4fd537d8d252011758e6ba5ca"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/2@3b85d899d73863046c6d3d524282749399c64bee3192e467fc9b947176d60fe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1457",
+      "firstSix": "This typically begins as a small",
+      "sha256": "f5a7b0081b43a2bcf0794dd38005a0e39bbd1fbfb384c53b4682ea3964f92864"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/2@ca675cb2d123531c1ade656bfefc913c284a92538723f9a6968c04366a5c626a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "They present as a flesh-colored nodule",
+      "sha256": "fd283f1635a00ae67a17e86d6c9b571a73627ab4fd537d8d252011758e6ba5ca"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/3@328be7c13eaa504add55b9134d25fff360501a2d2e61a557c5eae0a1e628b0bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1457",
+      "firstSix": "The overlaying scale is typically white",
+      "sha256": "dc94c248109b9bea55f723790cd31a139c5a7b43562045e77eef53375a898cc7"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/option/3@197246f5b32c0a989f0886d31df04cb31fd0d344abd1521cf2825bdfe8ae9fd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "Fleshcolored nodule with a central hyperkeratotic",
+      "sha256": "f4e191479c74fdc8ac39f642c6d558341da2828a7494f4fc99b7a7b4193dd75b"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/opening@4d6883c92ecf34283392181d0905936bae6c046f2a518c23e97dce9d24b14af4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "They present as a flesh-colored nodule",
+      "sha256": "fd283f1635a00ae67a17e86d6c9b571a73627ab4fd537d8d252011758e6ba5ca"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/opening@1433a1ea7046980fbe6604b1f4308d3b3a00b5942694cd4d27d123e6586d8880": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1459",
+      "firstSix": "Although they may spontaneously involute excision",
+      "sha256": "a9998ec84ee03c15d5287306fb85ef3165f0f751224bf5390aac3bb336110704"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/trap@260f75edb77268fce1438b5abbfe7bfb5dfba1047151ad4377ea971af58d0591": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "Keratoacanthoma on the back black arrow",
+      "sha256": "6f334a1b549d2c7208d9af5f816da1431c977b3c98ade2bd6d47f3d87a3e617c"
+    },
+    "question/mcq-2d012f7579eb1cb803a70fe1/trap@834b91adb8c0e33b9abb8ed1177dc6c398f19aa2bf290269bc872454872e845c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "Fleshcolored nodule with a central hyperkeratotic",
+      "sha256": "f4e191479c74fdc8ac39f642c6d558341da2828a7494f4fc99b7a7b4193dd75b"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/0@4a610191840cbd3b63088a088265c0a114777a31717a4e249d1a4f47e4a76311": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/0@c5f07ed213ff89217190a80c82c10f8d2c9807b22963767c4ffaa86896567359": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "It usually presents as a flat",
+      "sha256": "bf19733bfc9f180dbc18427b448bf403e1f121c8e5185c0768d2798eca59a581"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/1@3e363be2bfc8eee3d9ca13d16e3379d6c46bd1ffe2923d06f772933514c377b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/1@68366afc3518bf55b9dbbaf0f32e5de62a0e9c8b5e877ed61ea33cb2e66e3c2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "Note the indurated plaque central ulceration",
+      "sha256": "d57ba5bfff7f3cd50e9ad9659f6fbde0ee5532a0d97bc7d6a63c9b1e7839b2b1"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/2@db9ada32465cbdce99584441596346134f8a45ab7cbfda48144874c7d08860a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/2@cecf2b2393302920902038d68012f43862e8f1868147fd2651fe4b35f8b27cd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "High-risk lesions are usually treated with",
+      "sha256": "29eb438d3ccbeb2a1ecb281dc085170460cfb15e3d50dafc683f3e19934bd984"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/3@9a7c08d84bb9a740bf7f02e9f5734fb49875625a2ac70be47059380e2f9a7ff6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "It usually presents as a flat",
+      "sha256": "bf19733bfc9f180dbc18427b448bf403e1f121c8e5185c0768d2798eca59a581"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/option/3@67a3ab26ff6bbc6a504d9af45e0913e215cea320b6aa8f16a94d7b431dfa05b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/opening@a118074b7fe6f12135b98348b0b4d6017d001a719cde3ff4e31d550ddb05f6b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "Note the indurated plaque central ulceration",
+      "sha256": "d57ba5bfff7f3cd50e9ad9659f6fbde0ee5532a0d97bc7d6a63c9b1e7839b2b1"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/opening@a4f3a6bc59b0d77b6a0010dbe701ec85cc69422db81a0fcfea919ca3c54d94f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "This lesion is likely to have",
+      "sha256": "2df6b416126f9e83bff4450634c554d3cbc5bf0dbd8c9c0d2e2127d3b5f3c70d"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/trap@0254f3186c85d2a751b168ebaa89fea8f55ca0bf099e8a66f98706e8c2c0a75a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "Note the indurated plaque central ulceration",
+      "sha256": "d57ba5bfff7f3cd50e9ad9659f6fbde0ee5532a0d97bc7d6a63c9b1e7839b2b1"
+    },
+    "question/mcq-5e63042d1c0a5fccd091f40a/trap@d556de6fa7a263adbfd947a1363c82146de5d2f5c96c980697708b00fe82bcec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1458",
+      "firstSix": "It usually presents as a flat",
+      "sha256": "bf19733bfc9f180dbc18427b448bf403e1f121c8e5185c0768d2798eca59a581"
+    },
     "study/99s/sentence/1b01e3b9b94df007dbba@1b01e3b9b94df007dbba16bcdcd61c573187bfb8223b480d7851f6f5390a03d3": {
       "source": "Hazzard 8e",
       "locator": "p. 1571",
