@@ -21789,7 +21789,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A single fall in the six months before heart surgery predicts complications and readmission. It should prompt a search for causes that can be treated.**\n\n**A. Pulmonary function testing.** He walks briskly and breathes comfortably, with no pulmonary limitation described here.\n**B. Audiometry.** Hearing impairment matters for delirium prevention, but his previous fall identifies a broader surgical risk.\n**C. Falls risk assessment.** Assess sedating medication use, vision, strength and hazards on the route to the bathroom.\n**D. Nutritional assessment.** Greater weight loss or poor intake would raise more concern about nutritional risk.\n\nTrap: Before ordering pulmonary function testing, look for lung disease or unexplained limitation from breathlessness.\n\nReference · Hazzard 8e, Ch. 27, pp. 372, 373, 374, 375 and Jones et al., JAMA Surgery 2013, Relationship Between Asking an Older Adult About Falls and Surgical Outcomes.",
+    "explanation": "**A single fall in the six months before heart surgery predicts complications and readmission. It should prompt a search for causes that can be treated.**\n\n**A. Pulmonary function testing.** He walks briskly and breathes comfortably, with no pulmonary limitation described here.\n**B. Audiometry.** Hearing impairment matters for delirium prevention, but his previous fall identifies a broader surgical risk.\n**C. Falls risk assessment.** Assess sedating medication use, vision, strength and hazards on the route to the bathroom.\n**D. Nutritional assessment.** A loss of more than 10% of the weight in 6 months, or more than 5% in 1 month, would call for it. He has lost 1 kg in a year.\n\nTrap: Before ordering pulmonary function testing, look for lung disease or unexplained limitation from breathlessness.\n\nReference · Hazzard 8e, Ch. 27, pp. 372, 373, 374, 375 and Jones et al., JAMA Surgery 2013, Relationship Between Asking an Older Adult About Falls and Surgical Outcomes.",
     "ref": "Hazzard 8e, Ch. 27, pp. 372, 373, 374, 375 and Jones et al., JAMA Surgery 2013, Relationship Between Asking an Older Adult About Falls and Surgical Outcomes",
     "images": [],
     "topic": 38,
@@ -21832,7 +21832,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nutritional assessment.** Greater weight loss or poor intake would raise more concern about nutritional risk."
+          "body": ". Nutritional assessment.** A loss of more than 10% of the weight in 6 months, or more than 5% in 1 month, would call for it. He has lost 1 kg in a year."
         }
       ]
     ],
@@ -46247,7 +46247,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer alendronate now after checking kidney function. Her fracture estimate misses the extra risk from recurrent falls.**\n\n**A. Start raloxifene now.** Protection of her hip would be uncertain: raloxifene has been shown to reduce vertebral fracture risk, but a reduction in hip fractures has not been demonstrated. It can be considered in women as follow-on treatment after an anabolic drug, which she has not had.\n**B. Repeat the estimate in two years.** After at least two falls in a year, increase the estimated fracture risk by 30%. That moves her above the clinic's treatment threshold.\n**C. Give calcium and vitamin D alone.** The role of calcium and vitamin D supplements in decreasing fracture risk is debated, so they cannot replace a drug once her risk is above the threshold. They suit older adults at risk who do not get enough calcium from their diet, such as those who are housebound.\n**D. Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the glomerular filtration rate is 35 mL/min or lower.\n\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31.",
+    "explanation": "**Offer alendronate now after checking kidney function. Her fracture estimate misses the extra risk from recurrent falls.**\n\n**A. Start raloxifene now.** Protection of her hip would be uncertain: raloxifene has been shown to reduce vertebral fracture risk, but a reduction in hip fractures has not been demonstrated. It can be considered in women as follow-on treatment after an anabolic drug, which she has not had.\n**B. Repeat the estimate in two years.** After at least two falls in a year, increase the estimated fracture risk by 30%. That moves her above the clinic's treatment threshold.\n**C. Give calcium and vitamin D alone.** The role of calcium and vitamin D supplements in decreasing fracture risk is debated, so they cannot replace a drug once her risk is above the threshold. They suit older adults at risk who do not get enough calcium from their diet, such as those who are housebound.\n**D. Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the GFR is 35 mL/min or lower.\n\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31.",
     "ref": "Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31",
     "images": [],
     "topic": 15,
@@ -46290,7 +46290,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the glomerular filtration rate is 35 mL/min or lower."
+          "body": ". Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the GFR is 35 mL/min or lower."
         }
       ]
     ],
@@ -56361,7 +56361,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Begin intermittent self-catheterization and arrange urologic assessment. A large residual with bilateral hydronephrosis calls for prompt drainage despite normal creatinine.**\n\n**A. Finasteride.** Medication for prostate enlargement alone may not relieve retention at this residual volume.\n**B. Pelvic floor muscle training.** Pelvic muscle training could help stress leakage after prostate surgery but cannot drain the retained urine.\n**C. Intermittent self-catheterization.** He has the dexterity to catheterize himself several times a day. Refer him at the same time for surgery to relieve the obstruction.\n**D. Condom catheter drainage.** An external collector manages leakage without relieving the pressure from incomplete bladder emptying.\n\nTrap: Before settling for condom catheter drainage, assess dexterity and cognition. He may be able to empty his bladder by intermittent catheterization himself.\n\nReference · Hazzard 8e, Ch. 47, pp. 708, 714, 715 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.7.3.c.",
+    "explanation": "**Begin intermittent self-catheterization and arrange urologic assessment. A large residual with bilateral hydronephrosis calls for prompt drainage despite normal creatinine.**\n\n**A. Finasteride.** With a residual above 200 to 300 mL, medication for prostate enlargement may not spare him a catheter or surgery.\n**B. Pelvic floor muscle training.** Pelvic muscle training could help stress leakage after prostate surgery but cannot drain the retained urine.\n**C. Intermittent self-catheterization.** He has the dexterity to catheterize himself several times a day. Refer him at the same time for surgery to relieve the obstruction.\n**D. Condom catheter drainage.** An external collector manages leakage without relieving the pressure from incomplete bladder emptying.\n\nTrap: Before settling for condom catheter drainage, assess dexterity and cognition. He may be able to empty his bladder by intermittent catheterization himself.\n\nReference · Hazzard 8e, Ch. 47, pp. 708, 714, 715 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.7.3.c.",
     "ref": "Hazzard 8e, Ch. 47, pp. 708, 714, 715 and EAU non-neurogenic male lower urinary tract symptoms guideline 2026, section 5.7.3.c",
     "images": [],
     "topic": 11,
@@ -56384,7 +56384,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Finasteride.** Medication for prostate enlargement alone may not relieve retention at this residual volume."
+          "body": ". Finasteride.** With a residual above 200 to 300 mL, medication for prostate enlargement may not spare him a catheter or surgery."
         }
       ],
       [
@@ -74159,7 +74159,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Give intravenous isotonic crystalloid and reassess perfusion. Cold hands and delayed capillary refill suggest volume depletion despite her blood pressure.**\n\n**A. Intravenous crystalloid bolus.** Her refill takes five seconds, well beyond the 2-second warning threshold. Reassess after each bolus and use smaller volumes in heart failure.\n**B. Oral rehydration every hour.** Oral fluids are enough when the circulation is good. They would be right if her hands were warm and she drank well.\n**C. Loperamide.** Loperamide slows the bowel. It would fit mild diarrhea without fever after volume is restored.\n**D. Kidney ultrasonography.** Ultrasonography looks for obstruction. It would come first if she could not void and her bladder were full.\n\nTrap: Before choosing oral rehydration for an alert patient, check her hands. A normal pressure can conceal poor perfusion.\n\nReference · Hazzard 8e, Ch. 83, p. 1283. NICE CG174, Intravenous fluid therapy in adults in hospital, recommendation 1.2.1.",
+    "explanation": "**Give intravenous isotonic crystalloid and reassess perfusion. Cold hands and delayed capillary refill suggest volume depletion despite her blood pressure.**\n\n**A. Intravenous crystalloid bolus.** Her refill takes five seconds, well beyond the 2-second warning threshold. Reassess after each bolus and use smaller volumes in heart failure.\n**B. Oral rehydration every hour.** Oral fluids are enough when the circulation is good. They would be right if her hands were warm and she drank well.\n**C. Loperamide.** Loperamide slows the bowel. It would fit mild diarrhea without fever after volume is restored.\n**D. Kidney ultrasonography.** Ultrasonography looks for obstruction. It would come first if she could not void and her bladder were full.\n\nTrap: Before choosing oral rehydration for an alert patient, check her hands. Her pressure and pulse stay just inside the warning limits of 100 mm Hg and 90 beats a minute, so they falsely reassure.\n\nReference · Hazzard 8e, Ch. 83, p. 1283. NICE CG174, Intravenous fluid therapy in adults in hospital, recommendation 1.2.1.",
     "ref": "Hazzard 8e, Ch. 83, p. 1283. NICE CG174, Intravenous fluid therapy in adults in hospital, recommendation 1.2.1",
     "images": [],
     "topic": 39,
@@ -74231,7 +74231,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing oral rehydration for an alert patient, check her hands. A normal pressure can conceal poor perfusion.\n\nReference · Hazzard 8e, Ch. 83, p. 1283. NICE CG174, Intravenous fluid therapy in adults in hospital, recommendation 1.2.1."
+        "text": "\nTrap: Before choosing oral rehydration for an alert patient, check her hands. Her pressure and pulse stay just inside the warning limits of 100 mm Hg and 90 beats a minute, so they falsely reassure.\n\nReference · Hazzard 8e, Ch. 83, p. 1283. NICE CG174, Intravenous fluid therapy in adults in hospital, recommendation 1.2.1."
       }
     ],
     "content_changed": true
@@ -83188,7 +83188,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce prednisone because 80 mg daily increases delirium risk. A usual course for this exacerbation is 40 mg daily for five days.**\n\n**A. Oxygen flow rate.** Excess oxygen can raise carbon dioxide and cause drowsiness. It would come first if her carbon dioxide had risen.\n**B. Corticosteroid dose.** She receives twice the dose that she needs. Reduce it to 40 mg daily, and stop after five days in all.\n**C. Antibiotic dose.** Cefepime can cause encephalopathy, mostly when the dose is not adjusted to reduced kidney function, and her creatinine is normal.\n**D. Bronchodilator frequency.** Frequent nebulized doses can cause tremor and arrhythmia. It would come first if she had a fast, irregular pulse with tremor.\n\nTrap: Before lowering the oxygen flow rate, check whether carbon dioxide retention actually worsened on oxygen.\n\nReference · Hazzard 8e, Ch. 81, p. 1261 and Global Initiative for Chronic Obstructive Lung Disease 2027 report, Exacerbations, Glucocorticoids, p. 114.",
+    "explanation": "**Reduce prednisone: delirium is more likely above 60 mg a day, and she receives 80. A usual course for this exacerbation is 40 mg daily for five days.**\n\n**A. Oxygen flow rate.** Excess oxygen can raise carbon dioxide and cause drowsiness. It would come first if her carbon dioxide had risen.\n**B. Corticosteroid dose.** She receives twice the dose that she needs. Reduce it to 40 mg daily, and stop after five days in all.\n**C. Antibiotic dose.** Cefepime can cause encephalopathy, mostly when the dose is not adjusted to reduced kidney function, and her creatinine is normal.\n**D. Bronchodilator frequency.** Frequent nebulized doses can cause tremor and arrhythmia. It would come first if she had a fast, irregular pulse with tremor.\n\nTrap: Before lowering the oxygen flow rate, check whether carbon dioxide retention actually worsened on oxygen.\n\nReference · Hazzard 8e, Ch. 81, p. 1261 and Global Initiative for Chronic Obstructive Lung Disease 2027 report, Exacerbations, Glucocorticoids, p. 114.",
     "ref": "Hazzard 8e, Ch. 81, p. 1261 and Global Initiative for Chronic Obstructive Lung Disease 2027 report, Exacerbations, Glucocorticoids, p. 114",
     "images": [],
     "topic": 5,
@@ -83237,7 +83237,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Reduce prednisone because 80 mg daily increases delirium risk. A usual course for this exacerbation is 40 mg daily for five days.**\n"
+        "text": "**Reduce prednisone: delirium is more likely above 60 mg a day, and she receives 80. A usual course for this exacerbation is 40 mg daily for five days.**\n"
       },
       {
         "options": [
@@ -86217,7 +86217,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Torsemide offers more reliable absorption than furosemide. Its usual 12–16 hours of action suit a sustained oral regimen.**\n\n**A. Once-daily bumetanide.** Bumetanide is absorbed reliably, but its usual action lasts only four to six hours.\n**B. Once-daily furosemide.** Abdominal congestion can interfere with oral furosemide absorption even when each dose is observed.\n**C. Once-daily torsemide.** This loop diuretic combines favorable oral bioavailability with a duration covering most of the day.\n**D. Once-daily metolazone.** Metolazone can act for 12–24 hours. It should be reserved for addition to a loop diuretic when moderate or high doses of that drug fail, whereas she responded promptly to a loop diuretic given intravenously.\n\nTrap: When comparing a morning loop dose with metolazone, separate duration from drug class. A long action does not make the latter a replacement for a loop.\n\nReference · Hazzard 8e, ch. 76, p. 1182 and Heidenreich et al., Circulation 2022, section 7.2, Table 12, pp. e927–e928.",
+    "explanation": "**Torsemide offers more reliable absorption than furosemide. Its usual 12–16 hours of action suit a sustained oral regimen.**\n\n**A. Once-daily bumetanide.** Bumetanide is absorbed reliably, but its usual action lasts only four to six hours.\n**B. Once-daily furosemide.** Abdominal congestion can interfere with oral furosemide absorption even when each dose is observed. It also acts for only 6 to 8 hours.\n**C. Once-daily torsemide.** This loop diuretic combines favorable oral bioavailability with a duration covering most of the day.\n**D. Once-daily metolazone.** Metolazone can act for 12–24 hours. It should be reserved for addition to a loop diuretic when moderate or high doses of that drug fail, whereas she responded promptly to a loop diuretic given intravenously.\n\nTrap: When comparing a morning loop dose with metolazone, separate duration from drug class. A long action does not make the latter a replacement for a loop.\n\nReference · Hazzard 8e, ch. 76, p. 1182 and Heidenreich et al., Circulation 2022, section 7.2, Table 12, pp. e927–e928.",
     "ref": "Hazzard 8e, ch. 76, p. 1182 and Heidenreich et al., Circulation 2022, section 7.2, Table 12, pp. e927–e928",
     "images": [],
     "topic": 18,
@@ -86246,7 +86246,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Once-daily furosemide.** Abdominal congestion can interfere with oral furosemide absorption even when each dose is observed."
+          "body": ". Once-daily furosemide.** Abdominal congestion can interfere with oral furosemide absorption even when each dose is observed. It also acts for only 6 to 8 hours."
         }
       ],
       [
@@ -105909,7 +105909,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired access can coexist with urgency incontinence. Improvement with a commode identifies a functional contribution, while leakage despite immediate access suggests a second mechanism.**\n\n**A. Overflow with impaired access.** Overflow would usually leave a substantial residual. He voids easily and retains only 50 mL.\n**B. Impaired access alone.** Access alone would explain the episodes in the doorway but not the ones beside the commode.\n**C. Urgency with impaired access.** Freezing delays access, but he also cannot defer voiding even when the commode is within reach.\n**D. Stress leakage with impaired access.** Stress leakage follows coughing or another rise in abdominal pressure rather than a sudden urge.\n\nTrap: Do not equate a partial response to the commode with impaired access alone. Treating a functional barrier can uncover a separate bladder problem.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 704, 707 and NICE CG148, recommendations 1.1.2 and 1.1.4.",
+    "explanation": "**Impaired access can coexist with urgency incontinence. Improvement with a commode identifies a functional contribution, while leakage despite immediate access suggests a second mechanism.**\n\n**A. Overflow with impaired access.** Overflow leaves a large residual, and below 100 mL without straining a bladder empties well. He voids easily and retains only 50 mL.\n**B. Impaired access alone.** Access alone would explain the episodes in the doorway but not the ones beside the commode.\n**C. Urgency with impaired access.** Freezing delays access, but he also cannot defer voiding even when the commode is within reach.\n**D. Stress leakage with impaired access.** Stress leakage follows coughing or another rise in abdominal pressure rather than a sudden urge.\n\nTrap: Do not equate a partial response to the commode with impaired access alone. Treating a functional barrier can uncover a separate bladder problem.\n\nReference · Hazzard 8e, Ch. 47, pp. 702, 704, 707 and NICE CG148, recommendations 1.1.2 and 1.1.4.",
     "ref": "Hazzard 8e, Ch. 47, pp. 702, 704, 707 and NICE CG148, recommendations 1.1.2 and 1.1.4",
     "images": [],
     "topic": 11,
@@ -105934,7 +105934,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Overflow with impaired access.** Overflow would usually leave a substantial residual. He voids easily and retains only 50 mL."
+          "body": ". Overflow with impaired access.** Overflow leaves a large residual, and below 100 mL without straining a bladder empties well. He voids easily and retains only 50 mL."
         }
       ],
       [
@@ -106005,7 +106005,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Replace darifenacin with mirabegron because of severe constipation without benefit. Reschedule furosemide as well because leakage clusters soon after her morning dose.**\n\n**A. Mirabegron in place of darifenacin, with furosemide kept at 8:00.** The morning diuretic can precipitate leakage, so keeping its timing leaves a predictable trigger in place.\n**B. Mirabegron added to darifenacin, with furosemide rescheduled.** Combination therapy can help after a partial response, but it would retain the poorly tolerated agent.\n**C. Mirabegron in place of darifenacin, with furosemide rescheduled.** A beta-3 agonist generally causes less constipation than an antimuscarinic and may be better tolerated.\n**D. Mirabegron added to darifenacin, with furosemide kept at 8:00.** This keeps both the suspected cause of severe constipation and the diuretic schedule associated with leakage.\n\nTrap: Before deciding whether mirabegron should be added or substituted, check blood pressure. Uncontrolled hypertension would argue against either use.\n\nReference · Hazzard 8e, ch. 47, pp. 702 and 711–714. AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 28.",
+    "explanation": "**Replace darifenacin with mirabegron because of severe constipation without benefit. Reschedule furosemide as well because leakage clusters soon after her morning dose.**\n\n**A. Mirabegron in place of darifenacin, with furosemide kept at 8:00.** The morning diuretic can precipitate leakage, so keeping its timing leaves a predictable trigger in place.\n**B. Mirabegron added to darifenacin, with furosemide rescheduled.** Combination therapy can help after a partial response, but it would retain the poorly tolerated agent.\n**C. Mirabegron in place of darifenacin, with furosemide rescheduled.** A bladder drug is judged after 4 to 8 weeks, and after 6 this one has not helped. A beta-3 agonist generally causes less constipation than an antimuscarinic and may be better tolerated.\n**D. Mirabegron added to darifenacin, with furosemide kept at 8:00.** This keeps both the suspected cause of severe constipation and the diuretic schedule associated with leakage.\n\nTrap: Before deciding whether mirabegron should be added or substituted, check blood pressure. Uncontrolled hypertension would argue against either use.\n\nReference · Hazzard 8e, ch. 47, pp. 702 and 711–714. AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 28.",
     "ref": "Hazzard 8e, Ch. 47, pp. 702, 711, 712, 713 and AUA/SUFU Idiopathic Overactive Bladder Guideline 2024, p. 28",
     "images": [],
     "topic": 11,
@@ -106041,7 +106041,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mirabegron in place of darifenacin, with furosemide rescheduled.** A beta-3 agonist generally causes less constipation than an antimuscarinic and may be better tolerated."
+          "body": ". Mirabegron in place of darifenacin, with furosemide rescheduled.** A bladder drug is judged after 4 to 8 weeks, and after 6 this one has not helped. A beta-3 agonist generally causes less constipation than an antimuscarinic and may be better tolerated."
         }
       ],
       [
@@ -110409,7 +110409,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prioritize rapid stepping practice because his toes catch when he tries to place his feet on successive targets.**\n\n**A. Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if he were slow to rise or needed his arms.\n**B. Rapid stepping practice.** His strength is good, but he cannot place his feet quickly enough to recover a step. Training in quick, accurate stepping reduces falls and treats that deficit.\n**C. Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but walking alone does not prevent falls.\n**D. Calf stretching.** Stretching helps a stiff ankle. It would come first if he could not bring his heel to the floor.\n\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638.",
+    "explanation": "**Prioritize rapid stepping practice because his toes catch when he tries to place his feet on successive targets.**\n\n**A. Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if five rises took him more than 12 seconds or he needed his arms.\n**B. Rapid stepping practice.** His strength is good, but he cannot place his feet quickly enough to recover a step. Training in quick, accurate stepping reduces falls and treats that deficit.\n**C. Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but walking alone does not prevent falls.\n**D. Calf stretching.** Stretching helps a stiff ankle. It would come first if he could not bring his heel to the floor.\n\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638.",
     "ref": "Hazzard 8e, Ch. 43, pp. 637, 638",
     "images": [],
     "topic": 4,
@@ -110431,7 +110431,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if he were slow to rise or needed his arms."
+          "body": ". Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if five rises took him more than 12 seconds or he needed his arms."
         }
       ],
       [
@@ -111175,7 +111175,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect ciprofloxacin-associated Achilles tendinopathy. The posterior pain worsens with toe rise, and his age and prednisone increase the risk.**\n\n**A. Deep vein thrombosis.** Unilateral swelling and pain still warrant evaluation for deep vein thrombosis. Pain on loading the Achilles tendon offers a more specific clue.\n**B. Achilles tendinopathy.** His creatinine clearance is below 30 mL/min, a risk factor for tendon rupture. Stop ciprofloxacin immediately, rest the leg and arrange an alternative antibiotic.\n**C. Gout of the ankle.** An acute gout flare would usually cause marked inflammation around a joint. His pain is higher and posterior.\n**D. Plantar fasciitis.** Plantar fasciitis is typically worst with the first steps after rest. Tenderness would be underneath the heel.\n\nTrap: When considering deep vein thrombosis, check for recent fluoroquinolone exposure even if the course has finished. Tendon injury can appear months after treatment.\n\nReference · Hazzard 8e, Ch. 22, pp. 303, 304 and AGS Beers Criteria 2023, Table 6, FDA ciprofloxacin tablets labeling, section 5.2, Hazzard 8e, pp. 1517, 1518 and 1650, and Harrison 22e, p. 2975.",
+    "explanation": "**Suspect ciprofloxacin-associated Achilles tendinopathy. The posterior pain worsens with toe rise, and age over 60 and prednisone increase the risk.**\n\n**A. Deep vein thrombosis.** Unilateral swelling and pain still warrant evaluation for deep vein thrombosis. Pain on loading the Achilles tendon offers a more specific clue.\n**B. Achilles tendinopathy.** His creatinine clearance is below 30 mL/min, a risk factor for tendon rupture. Stop ciprofloxacin immediately, rest the leg and arrange an alternative antibiotic.\n**C. Gout of the ankle.** An acute gout flare would usually cause marked inflammation around a joint. His pain is higher and posterior.\n**D. Plantar fasciitis.** Plantar fasciitis is typically worst with the first steps after rest. Tenderness would be underneath the heel.\n\nTrap: When considering deep vein thrombosis, check for recent fluoroquinolone exposure even if the course has finished. Tendon injury can appear months after treatment.\n\nReference · Hazzard 8e, Ch. 22, pp. 303, 304 and AGS Beers Criteria 2023, Table 6, FDA ciprofloxacin tablets labeling, section 5.2, Hazzard 8e, pp. 1517, 1518 and 1650, and Harrison 22e, p. 2975.",
     "ref": "Hazzard 8e, Ch. 22, pp. 303, 304 and AGS Beers Criteria 2023, Table 6, FDA ciprofloxacin tablets labeling, section 5.2, Hazzard 8e, pp. 1517, 1518 and 1650, and Harrison 22e, p. 2975",
     "images": [],
     "topic": 8,
@@ -111224,7 +111224,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Suspect ciprofloxacin-associated Achilles tendinopathy. The posterior pain worsens with toe rise, and his age and prednisone increase the risk.**\n"
+        "text": "**Suspect ciprofloxacin-associated Achilles tendinopathy. The posterior pain worsens with toe rise, and age over 60 and prednisone increase the risk.**\n"
       },
       {
         "options": [
@@ -123912,7 +123912,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Tramadol can cause symptomatic hyponatremia during the first week of treatment. Withdraw the drug and treat the sodium disturbance promptly.**\n\n**A. Stop gabapentin.** Gabapentin can cause somnolence and ataxia, particularly with renal impairment, but these effects would not explain the marked sodium decline.\n**B. Stop baclofen.** Baclofen encephalopathy is especially concerning with impaired kidney function. Her filtration is preserved and the sodium fall followed initiation of tramadol.\n**C. Stop meloxicam.** Meloxicam can raise blood pressure and impair kidney function, and occasionally lowers sodium. Her eGFR is unchanged, and tramadol fits the first week better.\n**D. Stop tramadol.** The fall to 124 mmol/L with new confusion within five days fits reported early hyponatremia, sometimes from inappropriate antidiuretic hormone secretion.\n\nTrap: Before attributing her drowsiness to gabapentin, check for new confusion and review the sodium trend. Sedation alone cannot account for this laboratory change.\n\nReference · Hazzard 8e, Ch. 22, pp. 302, 304, 306 and American Geriatrics Society Beers Criteria 2023, Tables 2, 4 and 6, and tramadol hydrochloride prescribing information, section 5.20.",
+    "explanation": "**Tramadol can cause symptomatic hyponatremia during the first week of treatment. Withdraw the drug and treat the sodium disturbance promptly.**\n\n**A. Stop gabapentin.** Gabapentin can cause somnolence and ataxia, particularly with renal impairment, but these effects would not explain the marked sodium decline.\n**B. Stop baclofen.** Baclofen encephalopathy is a danger below an eGFR of 60 mL/min. Hers is 72, and the sodium fall followed initiation of tramadol.\n**C. Stop meloxicam.** Meloxicam can raise blood pressure and impair kidney function, and occasionally lowers sodium. Her eGFR is unchanged, and tramadol fits the first week better.\n**D. Stop tramadol.** The fall to 124 mmol/L with new confusion within five days fits reported early hyponatremia, sometimes from SIADH.\n\nTrap: Before attributing her drowsiness to gabapentin, check for new confusion and review the sodium trend. Sedation alone cannot account for this laboratory change.\n\nReference · Hazzard 8e, Ch. 22, pp. 302, 304, 306 and American Geriatrics Society Beers Criteria 2023, Tables 2, 4 and 6, and tramadol hydrochloride prescribing information, section 5.20.",
     "ref": "Hazzard 8e, Ch. 22, pp. 302, 304, 306 and American Geriatrics Society Beers Criteria 2023, Tables 2, 4 and 6, and tramadol hydrochloride prescribing information, section 5.20",
     "images": [],
     "topic": 8,
@@ -123941,7 +123941,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop baclofen.** Baclofen encephalopathy is especially concerning with impaired kidney function. Her filtration is preserved and the sodium fall followed initiation of tramadol."
+          "body": ". Stop baclofen.** Baclofen encephalopathy is a danger below an eGFR of 60 mL/min. Hers is 72, and the sodium fall followed initiation of tramadol."
         }
       ],
       [
@@ -123955,7 +123955,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop tramadol.** The fall to 124 mmol/L with new confusion within five days fits reported early hyponatremia, sometimes from inappropriate antidiuretic hormone secretion."
+          "body": ". Stop tramadol.** The fall to 124 mmol/L with new confusion within five days fits reported early hyponatremia, sometimes from SIADH."
         }
       ]
     ],
@@ -131049,7 +131049,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Check ammonia because new lethargy and vomiting after adding topiramate to valproate suggest hyperammonemic encephalopathy despite normal liver tests.**\n\n**A. Lactate.** Serum lactate is part of the initial laboratory evaluation when sepsis is suspected. Her blood pressure is normal, and lethargy with vomiting after topiramate was added to valproate calls for an ammonia level.\n**B. Ammonia.** Adding topiramate can precipitate hyperammonemic encephalopathy in someone who previously tolerated valproate alone.\n**C. Thyrotropin.** Thyroid function tests belong to the further work-up of delirium when the presentation points to them. Lethargy with vomiting a week after topiramate was added to valproate points to ammonia first.\n**D. Cortisol.** Adrenal testing depends on specific clinical clues, whereas the new drug combination and vomiting suggest a targeted test for hyperammonemia.\n\nTrap: Before focusing on thyrotropin because she is cold, ask which medicine was added just before the vomiting and confusion.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Divalproex sodium delayed-release tablets prescribing information, sections 5.9 to 5.11.",
+    "explanation": "**Check ammonia because new lethargy and vomiting after adding topiramate to valproate suggest hyperammonemic encephalopathy despite normal liver tests.**\n\n**A. Lactate.** Serum lactate is part of the initial laboratory evaluation when sepsis is suspected. Her blood pressure is normal, and lethargy with vomiting after topiramate was added to valproate calls for an ammonia level.\n**B. Ammonia.** Adding topiramate can precipitate hyperammonemic encephalopathy in someone who previously tolerated valproate alone.\n**C. Thyrotropin.** Thyroid function tests belong to the further work-up of delirium when the presentation points to them. Lethargy with vomiting a week after topiramate was added to valproate points to ammonia first. Valproate itself can lower the body temperature below 35 °C.\n**D. Cortisol.** Adrenal testing depends on specific clinical clues, whereas the new drug combination and vomiting suggest a targeted test for hyperammonemia.\n\nTrap: Before focusing on TSH because she is cold, ask which medicine was added just before the vomiting and confusion.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Divalproex sodium delayed-release tablets prescribing information, sections 5.9 to 5.11.",
     "ref": "Hazzard 8e, Ch. 58, p. 885 and Divalproex sodium delayed-release tablets prescribing information, sections 5.9 to 5.11",
     "images": [],
     "topic": 5,
@@ -131085,7 +131085,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thyrotropin.** Thyroid function tests belong to the further work-up of delirium when the presentation points to them. Lethargy with vomiting a week after topiramate was added to valproate points to ammonia first."
+          "body": ". Thyrotropin.** Thyroid function tests belong to the further work-up of delirium when the presentation points to them. Lethargy with vomiting a week after topiramate was added to valproate points to ammonia first. Valproate itself can lower the body temperature below 35 °C."
         }
       ],
       [
@@ -131121,7 +131121,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before focusing on thyrotropin because she is cold, ask which medicine was added just before the vomiting and confusion.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Divalproex sodium delayed-release tablets prescribing information, sections 5.9 to 5.11."
+        "text": "\nTrap: Before focusing on TSH because she is cold, ask which medicine was added just before the vomiting and confusion.\n\nReference · Hazzard 8e, Ch. 58, p. 885 and Divalproex sodium delayed-release tablets prescribing information, sections 5.9 to 5.11."
       }
     ],
     "content_changed": true
@@ -134038,7 +134038,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Perform a cerebrospinal fluid tap test for suspected normal pressure hydrocephalus. Gait decline and incontinence accompany ventriculomegaly with tight sulci at the vertex.**\n\n**A. Dopamine transporter imaging.** Dopamine transporter imaging assesses a presynaptic dopaminergic deficit, not the response to fluid removal.\n**B. Cerebrospinal fluid tap test.** Compare gait before and after the tap. Improvement supports a diagnosis of normal pressure hydrocephalus.\n**C. Carotid ultrasonography.** Carotid bruits or an abrupt decline would increase concern for a vascular cause.\n**D. Electroencephalography.** Consider electrical recording for suspected seizures or rapidly progressive encephalopathy such as Creutzfeldt-Jakob disease.\n\nTrap: The scan pattern can help predict a useful response to drainage. Before ordering dopamine transporter imaging, consider whether a shunt might improve walking.\n\nReference · Hazzard 8e, Ch. 61, pp. 940, 941 and Ch. 59, pp. 905, 906. Nakajima et al., Neurol Med Chir 2021, Diagnostic criteria for probable idiopathic normal pressure hydrocephalus and imaging findings.",
+    "explanation": "**Perform a CSF tap test for suspected normal pressure hydrocephalus. Gait decline and incontinence accompany ventriculomegaly with tight sulci at the vertex.**\n\n**A. Dopamine transporter imaging.** Dopamine transporter imaging assesses a presynaptic dopaminergic deficit, not the response to fluid removal.\n**B. Cerebrospinal fluid tap test.** Compare gait before and after the tap. Improvement supports a diagnosis of normal pressure hydrocephalus.\n**C. Carotid ultrasonography.** Carotid bruits or an abrupt decline would increase concern for a vascular cause.\n**D. Electroencephalography.** Consider electrical recording for suspected seizures or rapidly progressive encephalopathy such as Creutzfeldt-Jakob disease.\n\nTrap: The scan pattern can help predict a useful response to drainage. Before ordering dopamine transporter imaging, consider whether a shunt might improve walking.\n\nReference · Hazzard 8e, Ch. 61, pp. 940, 941 and Ch. 59, pp. 905, 906. Nakajima et al., Neurol Med Chir 2021, Diagnostic criteria for probable idiopathic normal pressure hydrocephalus and imaging findings.",
     "ref": "Hazzard 8e, Ch. 61, pp. 940, 941 and Ch. 59, pp. 905, 906. Nakajima et al., Neurol Med Chir 2021, Diagnostic criteria for probable idiopathic normal pressure hydrocephalus and imaging findings",
     "images": [],
     "topic": 40,
@@ -134087,7 +134087,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Perform a cerebrospinal fluid tap test for suspected normal pressure hydrocephalus. Gait decline and incontinence accompany ventriculomegaly with tight sulci at the vertex.**\n"
+        "text": "**Perform a CSF tap test for suspected normal pressure hydrocephalus. Gait decline and incontinence accompany ventriculomegaly with tight sulci at the vertex.**\n"
       },
       {
         "options": [
@@ -136855,7 +136855,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Repeated glucose readings of at least 180 mg/dL within 24 hours warrant treatment. Use basal insulin with correction while oral intake is suspended.**\n\n**A. Glipizide with basal insulin.** She is fasting, which increases the risk of hypoglycemia from glipizide.\n**B. Reduced metformin with insulin.** Her filtration rate is below 30 mL/min/1.73 m², where metformin is contraindicated even at a lower dose.\n**C. Basal plus correction insulin.** Basal insulin covers fasting needs while correction doses treat high readings.\n**D. Correction insulin by itself.** Her repeated readings exceed the mild range where correction alone may suffice.\n\nTrap: Continuing glipizide during a fast increases the risk of hypoglycemia even when glucose is initially high.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576, 1579, 1581 and ADA Standards of Care in Diabetes 2027, recommendations 16.4b, 16.8b and 16.10, section 13, Metformin, and section 16, Noncritical Care Setting.",
+    "explanation": "**Repeated glucose readings of at least 180 mg/dL within 24 hours warrant treatment. Use basal insulin with correction while oral intake is suspended.**\n\n**A. Glipizide with basal insulin.** She is fasting, which increases the risk of hypoglycemia from glipizide.\n**B. Reduced metformin with insulin.** Her eGFR is below 30 mL/min/1.73 m², where metformin is contraindicated even at a lower dose. A lower dose suits an eGFR of 30 to 45.\n**C. Basal plus correction insulin.** Basal insulin covers fasting needs while correction doses treat high readings.\n**D. Correction insulin by itself.** Her repeated readings exceed the mild range where correction alone may suffice.\n\nTrap: Continuing glipizide during a fast increases the risk of hypoglycemia even when glucose is initially high.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576, 1579, 1581 and ADA Standards of Care in Diabetes 2027, recommendations 16.4b, 16.8b and 16.10, section 13, Metformin, and section 16, Noncritical Care Setting.",
     "ref": "Hazzard 8e, Ch. 99, pp. 1576, 1579, 1581 and ADA Standards of Care in Diabetes 2027, recommendations 16.4b, 16.8b and 16.10, section 13, Metformin, and section 16, Noncritical Care Setting",
     "images": [],
     "topic": 22,
@@ -136883,7 +136883,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced metformin with insulin.** Her filtration rate is below 30 mL/min/1.73 m², where metformin is contraindicated even at a lower dose."
+          "body": ". Reduced metformin with insulin.** Her eGFR is below 30 mL/min/1.73 m², where metformin is contraindicated even at a lower dose. A lower dose suits an eGFR of 30 to 45."
         }
       ],
       [
@@ -139035,7 +139035,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Drug-induced parkinsonism remains most likely. Improvement five weeks after stopping metoclopramide fits a recovery period that commonly lasts two to three months.**\n\n**A. Medication-related akathisia.** Restlessness with pacing or inability to sit still would suggest akathisia, whereas her movements have slowed.\n**B. Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal.\n**C. Unmasked Parkinson disease.** Persistence well beyond the expected recovery period would favor an underlying disorder, but she is improving early in that period.\n**D. Persistent tardive dyskinesia.** Involuntary movements of the mouth, tongue or limbs would support this syndrome instead of slowness with cogwheel rigidity.\n\nTrap: Her age and sex also increase the risk of tardive dyskinesia. First decide whether the movement is slowed or involuntary.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8.",
+    "explanation": "**Drug-induced parkinsonism remains most likely. Improvement five weeks after stopping metoclopramide fits a recovery period that commonly lasts two to three months.**\n\n**A. Medication-related akathisia.** Restlessness with pacing or inability to sit still would suggest akathisia, whereas her movements have slowed.\n**B. Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal. Metoclopramide causes it mostly within the first 6 months, and she took it for 4.\n**C. Unmasked Parkinson disease.** Persistence well beyond the expected recovery period would favor an underlying disorder, but she is improving early in that period.\n**D. Persistent tardive dyskinesia.** Involuntary movements of the mouth, tongue or limbs would support this syndrome instead of slowness with cogwheel rigidity.\n\nTrap: Her age and sex also increase the risk of tardive dyskinesia. First decide whether the movement is slowed or involuntary.\n\nReference · Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8.",
     "ref": "Hazzard 8e, ch. 22, p. 305 and ch. 61, pp. 940–941. Metoclopramide prescribing information, sections 5.1–5.2, and Postuma et al., Movement Disorders 2015, PDF p. 8",
     "images": [],
     "topic": 40,
@@ -139063,7 +139063,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal."
+          "body": ". Drug-induced parkinsonism.** Improvement with residual rigidity at 5 weeks is compatible with gradual recovery after withdrawal. Metoclopramide causes it mostly within the first 6 months, and she took it for 4."
         }
       ],
       [
@@ -152092,7 +152092,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Add patiromer to lower the persistently high potassium. A binder may allow continued lisinopril when she is clinically stable and benefits from it.**\n\n**A. Intravenous insulin with glucose.** Intravenous insulin with glucose rapidly shifts potassium into cells during a hyperkalemic emergency.\n**B. Spironolactone.** Potassium should be below 5.0 mEq/L before starting spironolactone. Her repeated value of 5.7 is too high.\n**C. Dapagliflozin.** Dapagliflozin has heart failure benefits but is not the treatment for her current potassium elevation.\n**D. Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as nonsteroidal anti-inflammatory drugs, then repeat potassium promptly.\n\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Her creatinine rise is below 30%.\n\nKey note: Hazzard advises reducing or stopping an angiotensin-converting enzyme inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41.",
+    "explanation": "**Add patiromer to lower the persistently high potassium. A binder may allow continued lisinopril when she is clinically stable and benefits from it.**\n\n**A. Intravenous insulin with glucose.** Intravenous insulin with glucose rapidly shifts potassium into cells during a hyperkalemic emergency.\n**B. Spironolactone.** Potassium should be below 5.0 mEq/L before starting spironolactone. Her repeated value of 5.7 is too high.\n**C. Dapagliflozin.** Dapagliflozin has heart failure benefits but is not the treatment for her current potassium elevation.\n**D. Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as NSAIDs, then repeat potassium promptly.\n\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Lisinopril goes on unless creatinine rises by more than 30% within 4 weeks, and hers has not.\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1179, 1180 and KDIGO chronic kidney disease guideline 2024, PDF pp. 44, 111–112, practice points 3.6.2–3.6.5 and 3.11.2.1",
     "images": [],
     "topic": 18,
@@ -152135,7 +152135,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as nonsteroidal anti-inflammatory drugs, then repeat potassium promptly."
+          "body": ". Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as NSAIDs, then repeat potassium promptly."
         }
       ]
     ],
@@ -152164,7 +152164,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Her creatinine rise is below 30%.\n\nKey note: Hazzard advises reducing or stopping an angiotensin-converting enzyme inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41."
+        "text": "\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Lisinopril goes on unless creatinine rises by more than 30% within 4 weeks, and hers has not.\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41."
       }
     ],
     "content_changed": true,
@@ -158658,7 +158658,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**His resting oxygen pressure of 58 mm Hg qualifies for home oxygen because he also has pulmonary hypertension. Prescribe it for at least 15 hours daily.**\n\n**A. No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension the limit rises to 59 mm Hg.\n**B. Daily oxygen for at least 15 hours.** Daily oxygen for at least 15 hours can improve survival in patients who qualify.\n**C. Oxygen during air travel.** Oxygen for reduced cabin pressure alone would leave his resting hypoxemia untreated.\n**D. Oxygen during exertion.** His low resting oxygen pressure requires coverage beyond periods of exertion.\n\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99.",
+    "explanation": "**His resting oxygen pressure of 58 mm Hg qualifies for home oxygen because he also has pulmonary hypertension. Prescribe it for at least 15 hours daily.**\n\n**A. No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension, heart failure or a hematocrit above 55% the limit rises to 59 mm Hg.\n**B. Daily oxygen for at least 15 hours.** Daily oxygen for at least 15 hours can improve survival in patients who qualify.\n**C. Oxygen during air travel.** Oxygen for reduced cabin pressure alone would leave his resting hypoxemia untreated.\n**D. Oxygen during exertion.** His low resting oxygen pressure requires coverage beyond periods of exertion.\n\nTrap: Before deciding against home oxygen because the resting value exceeds the usual limit, check for pulmonary hypertension.\n\nReference · Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99.",
     "ref": "Hazzard 8e, Ch. 81, pp. 1256, 1257 and GOLD 2027 report, Oxygen therapy, PDF pp. 98–99",
     "images": [],
     "topic": 21,
@@ -158680,7 +158680,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension the limit rises to 59 mm Hg."
+          "body": ". No home oxygen.** Resting oxygen pressure of 55 mm Hg or less qualifies on its own. With pulmonary hypertension, heart failure or a hematocrit above 55% the limit rises to 59 mm Hg."
         }
       ],
       [
@@ -161837,7 +161837,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose senna with lactulose for a gradual bowel cleanout. Stairs make it hard to reach the toilet in time during rapid evacuation.**\n\n**A. Senna with lactulose.** A supervised higher-dose regimen can clear the colon more gradually and limit accidents.\n**B. Glycerin suppositories.** A suppository targets retained rectal stool, whereas his rectum is already empty.\n**C. Daily high-dose polyethylene glycol.** Large volumes of polyethylene glycol are better suited to someone with easy access to a toilet.\n**D. Oil retention enemas.** Oil retention enemas are described for obstructing fecal impaction. Imaging here excludes obstruction.\n\nTrap: When considering high-dose polyethylene glycol, plan what follows successful clearance too. A regular maintenance regimen reduces the risk of recurrent impaction.\n\nReference · Hazzard 8e, Ch. 87, pp. 1376, 1377, 1378, 1379, Table 87-11.",
+    "explanation": "**Choose senna with lactulose for a gradual bowel cleanout. Stairs make it hard to reach the toilet in time during rapid evacuation.**\n\n**A. Senna with lactulose.** A supervised higher-dose regimen can clear the colon more gradually and limit accidents.\n**B. Glycerin suppositories.** A suppository targets retained rectal stool, whereas his rectum is already empty.\n**C. Daily high-dose polyethylene glycol.** Half a liter to 2 liters of polyethylene glycol a day suits someone with easy access to a toilet.\n**D. Oil retention enemas.** Oil retention enemas are described for obstructing fecal impaction. Imaging here excludes obstruction.\n\nTrap: When considering high-dose polyethylene glycol, plan what follows successful clearance too. A regular maintenance regimen reduces the risk of recurrent impaction.\n\nReference · Hazzard 8e, Ch. 87, pp. 1376, 1377, 1378, 1379, Table 87-11.",
     "ref": "Hazzard 8e, Ch. 87, pp. 1376, 1377, 1378, 1379, Table 87-11",
     "images": [],
     "topic": 12,
@@ -161873,7 +161873,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily high-dose polyethylene glycol.** Large volumes of polyethylene glycol are better suited to someone with easy access to a toilet."
+          "body": ". Daily high-dose polyethylene glycol.** Half a liter to 2 liters of polyethylene glycol a day suits someone with easy access to a toilet."
         }
       ],
       [
@@ -174198,7 +174198,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Consider iron chelation for transfusional iron overload. His lower-risk disease, ongoing need for blood and expected survival beyond a year favor treatment.**\n\n**A. Epoetin.** A response is likely with an erythropoietin level below 500 mU/mL and few transfusions. His level is 760 mU/mL.\n**B. More frequent transfusions.** He has no symptoms at 8.6 g/dL. More blood would add iron without a benefit.\n**C. Azacitidine.** This delays progression in higher-risk disease. His disease is lower risk, and cytopenia would add to his burden.\n**D. Iron chelation.** Red cell transfusion for years should be accompanied by iron chelation to prevent secondary hemochromatosis. His ferritin is already high, so check kidney function, hearing and vision before and during treatment.\n\nTrap: Epoetin is more likely to spare transfusions when endogenous erythropoietin is low. His level argues against that response.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Carson and colleagues, JAMA 2023, Red Blood Cell Transfusion International Guidelines, recommendation 2.",
+    "explanation": "**Consider iron chelation for transfusional iron overload. His lower-risk disease, ongoing need for blood and expected survival beyond a year favor treatment.**\n\n**A. Epoetin.** A response is likely with an erythropoietin level below 500 mU/mL and few transfusions. His level is 760 mU/mL.\n**B. More frequent transfusions.** In a blood disease such as his a transfusion is considered below 7 g/dL, and he has no symptoms at 8.6. More blood would add iron without a benefit.\n**C. Azacitidine.** This delays progression in higher-risk disease. His disease is lower risk, and cytopenia would add to his burden.\n**D. Iron chelation.** Red cell transfusion for years should be accompanied by iron chelation to prevent secondary hemochromatosis. His ferritin is already high, so check kidney function, hearing and vision before and during treatment.\n\nTrap: Epoetin is more likely to spare transfusions when endogenous erythropoietin is low. His level argues against that response.\n\nReference · Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Carson and colleagues, JAMA 2023, Red Blood Cell Transfusion International Guidelines, recommendation 2.",
     "ref": "Hazzard 8e, ch. 95, pp. 1485–1486, Table 95-4. Carson and colleagues, JAMA 2023, Red Blood Cell Transfusion International Guidelines, recommendation 2",
     "images": [],
     "topic": 53,
@@ -174230,7 +174230,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More frequent transfusions.** He has no symptoms at 8.6 g/dL. More blood would add iron without a benefit."
+          "body": ". More frequent transfusions.** In a blood disease such as his a transfusion is considered below 7 g/dL, and he has no symptoms at 8.6. More blood would add iron without a benefit."
         }
       ],
       [
@@ -174763,7 +174763,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**After a drug-eluting stent for an infarction, ideally wait at least 12 months before elective surgery requiring interruption of clopidogrel.**\n\n**A. Within two weeks.** From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications.\n**B. In about one month.** The 6-month interval applies to chronic coronary disease, whereas he had an infarction.\n**C. In about three months.** That puts the operation about eight months after his infarction, still too soon for this elective procedure.\n**D. In about seven months.** He is five months past stenting and can safely defer shoulder surgery for the remaining seven.\n\nTrap: Operating within two weeks still requires interrupting clopidogrel, with a risk of stent thrombosis.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49.",
+    "explanation": "**After a drug-eluting stent for an infarction, ideally wait at least 12 months before elective surgery requiring interruption of clopidogrel.**\n\n**A. Within two weeks.** Two weeks is the wait after a balloon angioplasty without a stent. From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications.\n**B. In about one month.** The 6-month interval applies to chronic coronary disease, whereas he had an infarction.\n**C. In about three months.** That puts the operation about eight months after his infarction, still too soon for this elective procedure.\n**D. In about seven months.** He is five months past stenting and can safely defer shoulder surgery for the remaining seven.\n\nTrap: Operating within two weeks still requires interrupting clopidogrel, with a risk of stent thrombosis.\n\nReference · Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49.",
     "ref": "Hazzard 8e, Ch. 27, pp. 375, 377 and American Heart Association and American College of Cardiology 2026 perioperative guideline, Timing of Noncardiac Surgery After Coronary Intervention, PDF p. 49",
     "images": [],
     "topic": 38,
@@ -174786,7 +174786,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Within two weeks.** From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications."
+          "body": ". Within two weeks.** Two weeks is the wait after a balloon angioplasty without a stent. From 3 months, time-sensitive surgery may be considered if delaying it poses greater risk than cardiac complications."
         }
       ],
       [
@@ -176449,7 +176449,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Repeat thyroid ultrasonography because new neck fullness and difficulty swallowing raise concern for compression despite the prior benign nodules.**\n\n**A. Repeat thyroid ultrasonography.** New swallowing difficulty with palpable enlargement raises concern for compression despite the modest biochemical abnormality.\n**B. Measure peroxidase antibodies.** These help assess autoimmune risk with elevated thyrotropin, but the new mechanical symptoms require anatomical evaluation first.\n**C. Investigate pituitary function.** Low free thyroxine without an appropriate thyrotropin rise would suggest central disease, whereas her free hormone is preserved.\n**D. Order thyroid scintigraphy.** Unexplained thyrotoxicosis after negative receptor antibodies could warrant scintigraphy, but thyrotropin is elevated here.\n\nTrap: Peroxidase antibodies could explain elevated thyrotropin but cannot define the cause of her new swallowing difficulty.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550 and 1552–1554. NICE NG145, recommendations 1.5.1, 1.6.1, 1.9.1 and 1.9.8.",
+    "explanation": "**Repeat thyroid ultrasonography because new neck fullness and difficulty swallowing raise concern for compression despite the prior benign nodules.**\n\n**A. Repeat thyroid ultrasonography.** New swallowing difficulty with palpable enlargement raises concern for compression despite the modest biochemical abnormality.\n**B. Measure peroxidase antibodies.** These help assess autoimmune risk with elevated TSH, but the new mechanical symptoms require anatomical evaluation first.\n**C. Investigate pituitary function.** Low free T4 without an appropriate TSH rise would suggest central disease, whereas her free hormone is preserved.\n**D. Order thyroid scintigraphy.** Unexplained thyrotoxicosis after negative receptor antibodies could warrant scintigraphy, but TSH is elevated here.\n\nTrap: Peroxidase antibodies could explain elevated TSH but cannot define the cause of her new swallowing difficulty.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550 and 1552–1554. NICE NG145, recommendations 1.5.1, 1.6.1, 1.9.1 and 1.9.8.",
     "ref": "Hazzard 8e, ch. 98, pp. 1548, 1550 and 1552–1554. NICE NG145, recommendations 1.5.1, 1.6.1, 1.9.1 and 1.9.8",
     "images": [],
     "topic": 23,
@@ -176477,21 +176477,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Measure peroxidase antibodies.** These help assess autoimmune risk with elevated thyrotropin, but the new mechanical symptoms require anatomical evaluation first."
+          "body": ". Measure peroxidase antibodies.** These help assess autoimmune risk with elevated TSH, but the new mechanical symptoms require anatomical evaluation first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Investigate pituitary function.** Low free thyroxine without an appropriate thyrotropin rise would suggest central disease, whereas her free hormone is preserved."
+          "body": ". Investigate pituitary function.** Low free T4 without an appropriate TSH rise would suggest central disease, whereas her free hormone is preserved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Order thyroid scintigraphy.** Unexplained thyrotoxicosis after negative receptor antibodies could warrant scintigraphy, but thyrotropin is elevated here."
+          "body": ". Order thyroid scintigraphy.** Unexplained thyrotoxicosis after negative receptor antibodies could warrant scintigraphy, but TSH is elevated here."
         }
       ]
     ],
@@ -176520,7 +176520,7 @@
         ]
       },
       {
-        "text": "\nTrap: Peroxidase antibodies could explain elevated thyrotropin but cannot define the cause of her new swallowing difficulty.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550 and 1552–1554. NICE NG145, recommendations 1.5.1, 1.6.1, 1.9.1 and 1.9.8."
+        "text": "\nTrap: Peroxidase antibodies could explain elevated TSH but cannot define the cause of her new swallowing difficulty.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550 and 1552–1554. NICE NG145, recommendations 1.5.1, 1.6.1, 1.9.1 and 1.9.8."
       }
     ],
     "content_changed": true
@@ -257183,7 +257183,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange rheumatoid arthritis serology. Painful swollen knuckles and stiffness until noon suggest inflammatory arthritis alongside nodal osteoarthritis.**\n\n**A. Topical diclofenac.** Topical diclofenac is a first choice for hand osteoarthritis. It would be right if nodes and brief stiffness were the whole picture.\n**B. Thumb base orthosis.** An orthosis supports an osteoarthritic thumb base. It would fit pain on pinching at that joint.\n**C. Rheumatoid arthritis serology.** Osteoarthritis can mask late-onset rheumatoid arthritis. Early treatment improves the outcome.\n**D. Serum urate measurement.** Urate helps when gout is suspected. It would fit sudden attacks in a single red joint.\n\nTrap: Before prescribing topical diclofenac alone, examine the joints beyond the hard distal nodes. Persistent knuckle swelling needs a separate explanation.\n\nReference · Hazzard 8e, Ch. 52, pp. 780, 782, 783, 786, 787 and Ch. 101, pp. 1611, 1613.",
+    "explanation": "**Arrange rheumatoid arthritis serology. Painful swollen knuckles and stiffness until noon suggest inflammatory arthritis alongside nodal osteoarthritis.**\n\n**A. Topical diclofenac.** Topical diclofenac is a first choice for hand osteoarthritis. It would be right if nodes and a stiffness of up to 30 minutes were the whole picture.\n**B. Thumb base orthosis.** An orthosis supports an osteoarthritic thumb base. It would fit pain on pinching at that joint.\n**C. Rheumatoid arthritis serology.** Osteoarthritis can mask late-onset rheumatoid arthritis. Early treatment improves the outcome.\n**D. Serum urate measurement.** Urate helps when gout is suspected. It would fit sudden attacks in a single red joint.\n\nTrap: Before prescribing topical diclofenac alone, examine the joints beyond the hard distal nodes. Persistent knuckle swelling needs a separate explanation.\n\nReference · Hazzard 8e, Ch. 52, pp. 780, 781, 782, 783, 786, 787 and Ch. 101, pp. 1611, 1613, and NICE NG226, recommendation 1.1.1.",
     "ref": "Hazzard 8e, Ch. 52, pp. 780, 782, 783, 786, 787 and Ch. 101, pp. 1611, 1613",
     "images": [],
     "topic": 16,
@@ -257207,7 +257207,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Topical diclofenac.** Topical diclofenac is a first choice for hand osteoarthritis. It would be right if nodes and brief stiffness were the whole picture."
+          "body": ". Topical diclofenac.** Topical diclofenac is a first choice for hand osteoarthritis. It would be right if nodes and a stiffness of up to 30 minutes were the whole picture."
         }
       ],
       [
@@ -257257,7 +257257,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before prescribing topical diclofenac alone, examine the joints beyond the hard distal nodes. Persistent knuckle swelling needs a separate explanation.\n\nReference · Hazzard 8e, Ch. 52, pp. 780, 782, 783, 786, 787 and Ch. 101, pp. 1611, 1613."
+        "text": "\nTrap: Before prescribing topical diclofenac alone, examine the joints beyond the hard distal nodes. Persistent knuckle swelling needs a separate explanation.\n\nReference · Hazzard 8e, Ch. 52, pp. 780, 781, 782, 783, 786, 787 and Ch. 101, pp. 1611, 1613, and NICE NG226, recommendation 1.1.1."
       }
     ],
     "content_changed": true,
@@ -257573,7 +257573,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect paracetamol hepatotoxicity. The cold remedy and codeine combination both add paracetamol to her regular arthritis treatment.**\n\n**A. Statin hepatotoxicity.** Statins seldom injure the liver after years of use. This would fit if she had started one a month ago.\n**B. Acute viral hepatitis.** Viral hepatitis would fit recent travel or a contact with jaundice, usually with a raised bilirubin.\n**C. Paracetamol hepatotoxicity.** Her regular 3 g daily already reaches the advised ceiling for osteoarthritis before the seven additional 500 mg doses. Stop all paracetamol, check its blood level and coagulation, and seek urgent poison center advice about N-acetylcysteine.\n**D. Choledocholithiasis.** A common bile duct stone causes pain and jaundice. It would fit biliary colic with fever and a high bilirubin.\n\nTrap: Before blaming statin hepatotoxicity, check the timeline. She tolerated atorvastatin for years before adding the overlapping products.\n\nReference · Hazzard 8e, Ch. 52, p. 787 and Ch. 68, pp. 1061, 1062. Food and Drug Administration, Safe Use of Acetaminophen. Harrison 22e, Ch. 351, p. 2671.",
+    "explanation": "**Suspect paracetamol hepatotoxicity. The cold remedy and codeine combination both add paracetamol to her regular arthritis treatment.**\n\n**A. Statin hepatotoxicity.** Statins seldom injure the liver after years of use. This would fit if she had started one a month ago.\n**B. Acute viral hepatitis.** Viral hepatitis would fit recent travel or a contact with jaundice, usually with a raised bilirubin.\n**C. Paracetamol hepatotoxicity.** Her regular 3 g daily already reaches the advised ceiling for osteoarthritis. Seven additional doses of 500 mg take her far above the maximum of 4 g a day. Stop all paracetamol, check its blood level and coagulation, and seek urgent poison center advice about N-acetylcysteine.\n**D. Choledocholithiasis.** A common bile duct stone causes pain and jaundice. It would fit biliary colic with fever and a high bilirubin.\n\nTrap: Before blaming statin hepatotoxicity, check the timeline. She tolerated atorvastatin for years before adding the overlapping products.\n\nReference · Hazzard 8e, Ch. 52, p. 787 and Ch. 68, pp. 1061, 1062. Food and Drug Administration, Safe Use of Acetaminophen. Harrison 22e, Ch. 351, p. 2671.",
     "ref": "Hazzard 8e, Ch. 52, p. 787 and Ch. 68, pp. 1061, 1062. Food and Drug Administration, Safe Use of Acetaminophen. Harrison 22e, Ch. 351, p. 2671",
     "images": [],
     "topic": 16,
@@ -257611,7 +257611,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Paracetamol hepatotoxicity.** Her regular 3 g daily already reaches the advised ceiling for osteoarthritis before the seven additional 500 mg doses. Stop all paracetamol, check its blood level and coagulation, and seek urgent poison center advice about N-acetylcysteine."
+          "body": ". Paracetamol hepatotoxicity.** Her regular 3 g daily already reaches the advised ceiling for osteoarthritis. Seven additional doses of 500 mg take her far above the maximum of 4 g a day. Stop all paracetamol, check its blood level and coagulation, and seek urgent poison center advice about N-acetylcysteine."
         }
       ],
       [
@@ -260249,7 +260249,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose amyloid positron emission tomography. At his age, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n\n**A. Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture.\n**B. Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Probable disease also requires significant functional decline, which is not documented here.\n**C. Genetic testing for a causative mutation.** A pathogenic mutation can establish a genetic cause. The question here is whether Alzheimer pathology explains his behavioral presentation.\n**D. Neuropsychological executive testing.** Executive testing can document difficulty with planning. Alzheimer disease can also impair executive function early.\n\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989. Rascovsky et al., Brain 2011, Table 3.",
+    "explanation": "**Choose amyloid PET. Under age 70, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n\n**A. Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture.\n**B. Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Probable disease also requires significant functional decline, which is not documented here.\n**C. Genetic testing for a causative mutation.** A pathogenic mutation can establish a genetic cause. The question here is whether Alzheimer pathology explains his behavioral presentation.\n**D. Neuropsychological executive testing.** Executive testing can document difficulty with planning. Alzheimer disease can also impair executive function early.\n\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989. Rascovsky et al., Brain 2011, Table 3.",
     "ref": "Hazzard 8e, ch. 63, pp. 982 and 989",
     "images": [],
     "topic": 6,
@@ -260299,7 +260299,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Choose amyloid positron emission tomography. At his age, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n"
+        "text": "**Choose amyloid PET. Under age 70, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n"
       },
       {
         "options": [
@@ -262427,7 +262427,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiac amyloidosis explains thick ventricular walls with small electrical voltages. His bilateral carpal tunnel surgery and low-normal pressure off treatment reinforce the suspicion.**\n\n**A. Hypertrophic cardiomyopathy.** Hypertrophic cardiomyopathy can first be recognized in late life. Increased electrical voltage would fit the thick walls better than the small voltages seen here.\n**B. Hypertensive hypertrophy.** Longstanding hypertension can thicken the ventricular walls. Low voltage and a low-normal pressure without treatment should prompt a search for infiltration.\n**C. Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration.\n**D. Calcific aortic stenosis.** A high gradient across restricted aortic leaflets would support valvular pressure overload, whereas the voltage discrepancy suggests an infiltrative process.\n\nTrap: His history of hypertension may make hypertensive hypertrophy seem sufficient. Ask why his pressure is now low-normal without treatment and the voltages remain small.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
+    "explanation": "**Cardiac amyloidosis explains thick ventricular walls with small electrical voltages. His bilateral carpal tunnel surgery and low-normal pressure off treatment reinforce the suspicion.**\n\n**A. Hypertrophic cardiomyopathy.** Hypertrophic cardiomyopathy can first be recognized in late life. Increased electrical voltage would fit the thick walls better than the small voltages seen here.\n**B. Hypertensive hypertrophy.** Longstanding hypertension can thicken the ventricular walls. Low voltage and a low-normal pressure without treatment should prompt a search for infiltration.\n**C. Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration. From age 65, heart failure with a wall of 12 mm or more is a reason to look for it, and his walls are 15 mm.\n**D. Calcific aortic stenosis.** A high gradient across restricted aortic leaflets would support valvular pressure overload, whereas the voltage discrepancy suggests an infiltrative process.\n\nTrap: His history of hypertension may make hypertensive hypertrophy seem sufficient. Ask why his pressure is now low-normal without treatment and the voltages remain small.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
     "ref": "Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20",
     "images": [],
     "topic": 17,
@@ -262456,7 +262456,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration."
+          "body": ". Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration. From age 65, heart failure with a wall of 12 mm or more is a reason to look for it, and his walls are 15 mm."
         }
       ],
       [
@@ -494387,7 +494387,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange protective operating table padding because she will be immobile for five hours. A prolonged procedure raises pressure injury risk even in an independent older adult.**\n\n**A. Give crystalloid resuscitation.** After bowel preparation a systolic pressure below 100 mmHg or pulse above 90 would raise concern about volume depletion. Neither finding is present.\n**B. Arrange protective table padding.** The anticipated 5 hours exceed the 3-hour risk threshold. Protective padding should cover the vulnerable contact sites.\n**C. Initiate nutrition support early.** If she could not eat for at least five days, nutritional therapy would be indicated promptly. Meals should resume the next day.\n**D. Request a swallowing assessment.** Coughing or choking with meals would justify referral. Her history offers no indication of unsafe swallowing.\n\nTrap: Check for circulatory evidence of fluid depletion before ordering crystalloid resuscitation simply because she underwent bowel preparation.\n\nReference · Hazzard 8e, Ch. 29, pp. 400, 403 and Hazzard 8e, Ch. 46, pp. 682, 684 and 685, NICE CG32, recommendation 1.6.1, NICE CG174, recommendation 1.2.1, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9.",
+    "explanation": "**Arrange protective operating table padding because she will be immobile for five hours. A prolonged procedure raises pressure injury risk even in an independent older adult.**\n\n**A. Give crystalloid resuscitation.** After bowel preparation a systolic pressure below 100 mmHg or pulse above 90 would raise concern about volume depletion. Neither finding is present.\n**B. Arrange protective table padding.** Above age 65 an operation of 3 hours or longer brings a high risk, and hers is expected to last 5. Protective padding should cover the vulnerable contact sites.\n**C. Initiate nutrition support early.** If she could not eat for at least five days, nutritional therapy would be indicated promptly. Meals should resume the next day.\n**D. Request a swallowing assessment.** Coughing or choking with meals would justify referral. Her history offers no indication of unsafe swallowing.\n\nTrap: Check for circulatory evidence of fluid depletion before ordering crystalloid resuscitation simply because she underwent bowel preparation.\n\nReference · Hazzard 8e, Ch. 29, pp. 400, 403 and Hazzard 8e, Ch. 46, pp. 682, 684 and 685, NICE CG32, recommendation 1.6.1, NICE CG174, recommendation 1.2.1, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9.",
     "ref": "Hazzard 8e, Ch. 29, pp. 400, 403 and Hazzard 8e, Ch. 46, pp. 682, 684 and 685, NICE CG32, recommendation 1.6.1, NICE CG174, recommendation 1.2.1, and ESPEN Clinical Nutrition in Surgery 2025, recommendation 9",
     "images": [],
     "topic": 10,
@@ -494415,7 +494415,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange protective table padding.** The anticipated 5 hours exceed the 3-hour risk threshold. Protective padding should cover the vulnerable contact sites."
+          "body": ". Arrange protective table padding.** Above age 65 an operation of 3 hours or longer brings a high risk, and hers is expected to last 5. Protective padding should cover the vulnerable contact sites."
         }
       ],
       [
@@ -499175,7 +499175,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Include cefepime to cover Pseudomonas aeruginosa. He has severe pneumonia after a recent hospital stay with intravenous antibiotics.**\n\n**A. Cefepime.** His forced expiratory volume in one second is below 35% predicted and he has needed repeated antibiotics. Obtain cultures and narrow treatment at 48 hours if cultures are negative and he is improving.\n**B. Ertapenem.** This carbapenem is directed at Enterobacteriaceae that produce extended-spectrum beta-lactamase, and it is not among the drugs directed at Pseudomonas. It would fit if his sputum had grown such a Klebsiella.\n**C. Ceftriaxone.** This can form part of a standard inpatient regimen. In his case the beta-lactam also needs antipseudomonal activity.\n**D. Amoxicillin/clavulanate.** This drug suits community-acquired pneumonia treated at home or on a ward, and it is not among those directed at Pseudomonas. It would fit milder pneumonia without these risk factors.\n\nTrap: Ertapenem covers some resistant enteric bacteria. Its broad spectrum leaves a gap against Pseudomonas.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
+    "explanation": "**Include cefepime to cover Pseudomonas aeruginosa. He has severe pneumonia after a recent hospital stay with intravenous antibiotics.**\n\n**A. Cefepime.** His forced expiratory volume in one second (FEV1) is below 35% predicted and he has needed repeated antibiotics. Obtain cultures and narrow treatment at 48 hours if cultures are negative and he is improving.\n**B. Ertapenem.** This carbapenem is directed at Enterobacteriaceae that produce extended-spectrum beta-lactamase, and it is not among the drugs directed at Pseudomonas. It would fit if his sputum had grown such a Klebsiella.\n**C. Ceftriaxone.** This can form part of a standard inpatient regimen. In his case the beta-lactam also needs antipseudomonal activity.\n**D. Amoxicillin/clavulanate.** This drug suits community-acquired pneumonia treated at home or on a ward, and it is not among those directed at Pseudomonas. It would fit milder pneumonia without these risk factors.\n\nTrap: Ertapenem covers some resistant enteric bacteria. Its broad spectrum leaves a gap against Pseudomonas.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1683, 1688; Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
     "images": [],
     "topic": 27,
@@ -499197,7 +499197,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cefepime.** His forced expiratory volume in one second is below 35% predicted and he has needed repeated antibiotics. Obtain cultures and narrow treatment at 48 hours if cultures are negative and he is improving."
+          "body": ". Cefepime.** His forced expiratory volume in one second (FEV1) is below 35% predicted and he has needed repeated antibiotics. Obtain cultures and narrow treatment at 48 hours if cultures are negative and he is improving."
         }
       ],
       [
@@ -503934,7 +503934,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce prednisone to 9 mg each morning. Her symptoms remain in remission and the small rise in sedimentation rate alone does not justify reversing the taper.**\n\n**A. 9 mg each morning.** Once the daily dose reaches 10 mg, reduce by 1 mg every 4 weeks if remission continues.\n**B. 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal sedimentation rate has drifted upward without a clinical relapse.\n**C. 12.5 mg each morning.** This is the lower end of the 12.5 to 25 mg daily starting dose range for newly diagnosed polymyalgia rheumatica, and an increase would fit renewed pain and stiffness. Her shoulders remain painless in remission.\n**D. 20 mg each morning.** Patients with isolated polymyalgia rheumatica often respond initially to 10 to 20 mg daily. There is no clinical relapse to justify returning to her starting dose.\n\nTrap: Before holding the dose at 10 mg each morning, ask about pain and stiffness. Her symptoms have resolved and the sedimentation rate remains normal.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction.",
+    "explanation": "**Reduce prednisone to 9 mg each morning. Her symptoms remain in remission and the small rise in ESR alone does not justify reversing the taper.**\n\n**A. 9 mg each morning.** Once the daily dose reaches 10 mg, reduce by 1 mg every 4 weeks if remission continues.\n**B. 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal ESR has drifted upward without a clinical relapse.\n**C. 12.5 mg each morning.** This is the lower end of the 12.5 to 25 mg daily starting dose range for newly diagnosed polymyalgia rheumatica, and an increase would fit renewed pain and stiffness. Her shoulders remain painless in remission.\n**D. 20 mg each morning.** Patients with isolated polymyalgia rheumatica often respond initially to 10 to 20 mg daily. There is no clinical relapse to justify returning to her starting dose.\n\nTrap: Before holding the dose at 10 mg each morning, ask about pain and stiffness. Her symptoms have resolved and the ESR remains normal.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction.",
     "ref": "Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction",
     "images": [],
     "topic": 54,
@@ -503962,7 +503962,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal sedimentation rate has drifted upward without a clinical relapse."
+          "body": ". 10 mg each morning.** Holding the current dose could be appropriate if further reduction brought back symptoms. Her normal ESR has drifted upward without a clinical relapse."
         }
       ],
       [
@@ -503982,7 +503982,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Reduce prednisone to 9 mg each morning. Her symptoms remain in remission and the small rise in sedimentation rate alone does not justify reversing the taper.**\n"
+        "text": "**Reduce prednisone to 9 mg each morning. Her symptoms remain in remission and the small rise in ESR alone does not justify reversing the taper.**\n"
       },
       {
         "options": [
@@ -504005,7 +504005,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before holding the dose at 10 mg each morning, ask about pain and stiffness. Her symptoms have resolved and the sedimentation rate remains normal.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction."
+        "text": "\nTrap: Before holding the dose at 10 mg each morning, ask about pain and stiffness. Her symptoms have resolved and the ESR remains normal.\n\nReference · Hazzard 8e, ch. 100, pp. 1601–1602. Harrison 22e, p. 2903, polymyalgia rheumatica and monitoring during prednisone reduction."
       }
     ],
     "content_changed": true
@@ -516768,7 +516768,7 @@
       0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
-    "explanation": "**Erythropoietin and kidney failure can make glycated hemoglobin unreliable. In dialysis, use measured glucose patterns to avoid hypoglycemia and symptomatic hyperglycemia.**\n\n**A. Daily glucose profile.** Direct readings remain informative when red cell turnover changes. His show a value before supper that is below the premeal goal of 100 to 180 mg/dL for a patient on dialysis.\n**B. Fasting glucose readings.** Basal insulin is usually titrated on fasting glucose, and his fasting value is within goal. His value before supper is below goal, and fasting readings alone would miss it.\n**C. Glycated hemoglobin trend.** A fall after erythropoietin may reflect altered red cell turnover even when actual glucose exposure is stable.\n**D. Symptoms of hypoglycemia.** Some patients go from normal function to severe hypoglycemia without warning symptoms. Waiting for symptoms is unsafe with insulin.\n\nTrap: Check when the glycated hemoglobin trend changed relative to the start of erythropoietin.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584.",
+    "explanation": "**Erythropoietin and kidney failure can make HbA1c unreliable. In dialysis, use measured glucose patterns to avoid hypoglycemia and symptomatic hyperglycemia.**\n\n**A. Daily glucose profile.** Direct readings remain informative when red cell turnover changes. His show a value before supper that is below the premeal goal of 100 to 180 mg/dL for a patient on dialysis.\n**B. Fasting glucose readings.** Basal insulin is usually titrated on fasting glucose, and his fasting value is within goal. His value before supper is below goal, and fasting readings alone would miss it.\n**C. Glycated hemoglobin trend.** A fall after erythropoietin may reflect altered red cell turnover even when actual glucose exposure is stable.\n**D. Symptoms of hypoglycemia.** Some patients go from normal function to severe hypoglycemia without warning symptoms. Waiting for symptoms is unsafe with insulin.\n\nTrap: Check when the HbA1c trend changed relative to the start of erythropoietin.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584",
     "images": [],
     "topic": 22,
@@ -516819,7 +516819,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Erythropoietin and kidney failure can make glycated hemoglobin unreliable. In dialysis, use measured glucose patterns to avoid hypoglycemia and symptomatic hyperglycemia.**\n"
+        "text": "**Erythropoietin and kidney failure can make HbA1c unreliable. In dialysis, use measured glucose patterns to avoid hypoglycemia and symptomatic hyperglycemia.**\n"
       },
       {
         "options": [
@@ -516842,7 +516842,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check when the glycated hemoglobin trend changed relative to the start of erythropoietin.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584."
+        "text": "\nTrap: Check when the HbA1c trend changed relative to the start of erythropoietin.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584."
       }
     ],
     "content_changed": true,
@@ -522478,7 +522478,7 @@
       1
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**Obtain urgent magnetic resonance imaging. Lecanemab-related edema can mimic a stroke, and new headache and visual changes accompany her aphasia.**\n\n**A. Intravenous thrombolysis.** European guidance advises avoiding thrombolysis except for immediately life-threatening situations without an alternative.\n**B. Urgent magnetic resonance imaging.** New focal deficits during antibody treatment warrant consideration of cerebral edema before administering a thrombolytic.\n**C. Aspirin and admission.** Aspirin is permitted during lecanemab treatment. It does not address possible treatment-related edema.\n**D. Mechanical thrombectomy.** Angiography identified no large-vessel occlusion that could be treated by mechanical thrombectomy.\n\nTrap: A short interval since onset does not settle eligibility for thrombolysis. Check for anti-amyloid treatment even when computed tomography shows no blood.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 5–7. Hazzard 8e, p. 967.",
+    "explanation": "**Obtain an urgent MRI. Lecanemab-related edema can mimic a stroke, and new headache and visual changes accompany her aphasia.**\n\n**A. Intravenous thrombolysis.** European guidance advises avoiding thrombolysis except for immediately life-threatening situations without an alternative.\n**B. Urgent magnetic resonance imaging.** New focal deficits during antibody treatment warrant consideration of cerebral edema before administering a thrombolytic.\n**C. Aspirin and admission.** Aspirin is permitted during lecanemab treatment. It does not address possible treatment-related edema.\n**D. Mechanical thrombectomy.** Angiography identified no large-vessel occlusion that could be treated by mechanical thrombectomy.\n\nTrap: A short interval since onset does not settle eligibility for thrombolysis. Check for anti-amyloid treatment even when CT shows no blood.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 5–7. Hazzard 8e, p. 967.",
     "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 5–7. Hazzard 8e, p. 967",
     "images": [],
     "topic": 6,
@@ -522529,7 +522529,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Obtain urgent magnetic resonance imaging. Lecanemab-related edema can mimic a stroke, and new headache and visual changes accompany her aphasia.**\n"
+        "text": "**Obtain an urgent MRI. Lecanemab-related edema can mimic a stroke, and new headache and visual changes accompany her aphasia.**\n"
       },
       {
         "options": [
@@ -522552,7 +522552,7 @@
         ]
       },
       {
-        "text": "\nTrap: A short interval since onset does not settle eligibility for thrombolysis. Check for anti-amyloid treatment even when computed tomography shows no blood.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 5–7. Hazzard 8e, p. 967."
+        "text": "\nTrap: A short interval since onset does not settle eligibility for thrombolysis. Check for anti-amyloid treatment even when CT shows no blood.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2 and 4.4, pp. 3, 5–7. Hazzard 8e, p. 967."
       }
     ],
     "content_changed": true,
@@ -524135,7 +524135,7 @@
       0
     ],
     "t": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
-    "explanation": "**With less than a year of expected survival, early harms of intensive blood pressure lowering may outweigh cardiovascular benefit.**\n\n**A. Too short a life expectancy.** The oncologist’s estimate gives a time frame that the cancer diagnosis alone cannot provide. If survival is likely to be under a year, the harms of intensifying treatment may outweigh its benefits.\n**B. Too high a risk of falls.** Falls are a potential early harm, and he walks with a stick. His pressure is the same on standing, which does not single out this risk.\n**C. Too low an eGFR.** Acute kidney injury can follow more intensive treatment. An estimated glomerular filtration rate (eGFR) that has been stable for years offers no particular reason to prioritize that complication here.\n**D. Too little evidence at his age.** Intensive treatment has a confirmed benefit in patients older than 75 years, so at 78 his age alone is no objection. The benefit is uncertain in patients older than 80 years, who were underrepresented in the trials.\n\nTrap: A cane may raise concern about falls, but his pressure is stable on standing. Limited survival can weigh against intensification even without a postural drop.\n\nReference · Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions.",
+    "explanation": "**With less than a year of expected survival, early harms of intensive blood pressure lowering may outweigh cardiovascular benefit.**\n\n**A. Too short a life expectancy.** The oncologist’s estimate gives a time frame that the cancer diagnosis alone cannot provide. If survival is likely to be under a year, the harms of intensifying treatment may outweigh its benefits. Intensive treatment may suit those who are expected to live more than 3 years.\n**B. Too high a risk of falls.** Falls are a potential early harm, and he walks with a stick. His pressure is the same on standing, which does not single out this risk.\n**C. Too low an eGFR.** Acute kidney injury can follow more intensive treatment. An eGFR that has been stable for years offers no particular reason to prioritize that complication here.\n**D. Too little evidence at his age.** Intensive treatment has a confirmed benefit in patients older than 75 years, so at 78 his age alone is no objection. The benefit is uncertain in patients older than 80 years, who were underrepresented in the trials.\n\nTrap: A cane may raise concern about falls, but his pressure is stable on standing. Limited survival can weigh against intensification even without a postural drop.\n\nReference · Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions.",
     "ref": "Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions",
     "images": [],
     "topic": 19,
@@ -524159,7 +524159,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Too short a life expectancy.** The oncologist’s estimate gives a time frame that the cancer diagnosis alone cannot provide. If survival is likely to be under a year, the harms of intensifying treatment may outweigh its benefits."
+          "body": ". Too short a life expectancy.** The oncologist’s estimate gives a time frame that the cancer diagnosis alone cannot provide. If survival is likely to be under a year, the harms of intensifying treatment may outweigh its benefits. Intensive treatment may suit those who are expected to live more than 3 years."
         }
       ],
       [
@@ -524173,7 +524173,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Too low an eGFR.** Acute kidney injury can follow more intensive treatment. An estimated glomerular filtration rate (eGFR) that has been stable for years offers no particular reason to prioritize that complication here."
+          "body": ". Too low an eGFR.** Acute kidney injury can follow more intensive treatment. An eGFR that has been stable for years offers no particular reason to prioritize that complication here."
         }
       ],
       [
@@ -527730,7 +527730,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer zoledronic acid for painful Paget disease. The abnormal femur is symptomatic despite normal alkaline phosphatase.**\n\n**A. Single infusion of zoledronic acid.** After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years.\n**B. Annual alkaline phosphatase monitoring.** Observation can suit mild asymptomatic disease with little risk of complications. He has persistent night pain.\n**C. Palliative radiotherapy.** Bone metastases would suggest another approach. The expansion and coarse trabeculae here are typical of Paget disease.\n**D. Total hip arthroplasty.** Pain on joint movement and restricted hip motion would suggest arthritis. His hip moves freely without pain.\n\nTrap: Annual enzyme monitoring cannot treat his thigh pain. Ask which bone hurts and compare that location with the scan.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
+    "explanation": "**Offer zoledronic acid for painful Paget disease. The abnormal femur is symptomatic despite normal alkaline phosphatase.**\n\n**A. Single infusion of zoledronic acid.** His creatinine clearance of 60 mL/min is above the limit of 35. After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years.\n**B. Annual alkaline phosphatase monitoring.** Observation can suit mild asymptomatic disease with little risk of complications. He has persistent night pain.\n**C. Palliative radiotherapy.** Bone metastases would suggest another approach. The expansion and coarse trabeculae here are typical of Paget disease.\n**D. Total hip arthroplasty.** Pain on joint movement and restricted hip motion would suggest arthritis. His hip moves freely without pain.\n\nTrap: Annual enzyme monitoring cannot treat his thigh pain. Ask which bone hurts and compare that location with the scan.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
     "images": [],
     "topic": 71,
@@ -527752,7 +527752,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Single infusion of zoledronic acid.** After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years."
+          "body": ". Single infusion of zoledronic acid.** His creatinine clearance of 60 mL/min is above the limit of 35. After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years."
         }
       ],
       [
@@ -528863,7 +528863,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In adults with advanced chronic kidney disease who are well nourished, aim for 0.8 g/kg of protein a day. High intake adds to the risk of progression.**\n\n**A. 0.3 g/kg with ketoacid analogues.** A very low-protein diet needs supplements and close supervision. It would fit a motivated patient at risk of kidney failure who chose it.\n**B. 0.8 g/kg from mixed sources.** Her kidney function is falling while her muscle strength is good. This target reduces the load without endangering nutrition.\n**C. 1.2 g/kg with added supplements.** Higher protein targets are considered in frailty or sarcopenia. They would fit if she had lost weight and strength.\n**D. 1.5 g/kg as at present.** An intake above 1.3 g/kg should be avoided when kidney disease is at risk of progressing. Hers has progressed over a year.\n\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nKey note: Hazzard notes some evidence that low-protein diets of 0.5 to 0.6 g/kg per day or very low-protein diets of 0.3 to 0.4 g/kg per day may reduce progression to end-stage kidney disease in chronic kidney disease stage 4 or 5. Kidney Disease: Improving Global Outcomes guidance instead suggests maintaining a protein intake of 0.8 g/kg body weight per day in adults with chronic kidney disease stages G3 to G5.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults.",
+    "explanation": "**In adults with advanced chronic kidney disease who are well nourished, aim for 0.8 g/kg of protein a day. High intake adds to the risk of progression.**\n\n**A. 0.3 g/kg with ketoacid analogues.** A very low-protein diet needs supplements and close supervision. It would fit a motivated patient at risk of kidney failure who chose it.\n**B. 0.8 g/kg from mixed sources.** Her kidney function is falling while her muscle strength is good. This target reduces the load without endangering nutrition.\n**C. 1.2 g/kg with added supplements.** A target of 1.0 to 1.2 g/kg is considered in frailty or sarcopenia when the kidney disease is stable or progresses slowly. It would fit if she had lost weight and strength and her eGFR were stable.\n**D. 1.5 g/kg as at present.** An intake above 1.3 g/kg should be avoided when kidney disease is at risk of progressing. Hers has progressed over a year.\n\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nKey note: Hazzard notes some evidence that low-protein diets of 0.5 to 0.6 g/kg per day or very low-protein diets of 0.3 to 0.4 g/kg per day may reduce progression to end-stage kidney disease in chronic kidney disease stage 4 or 5. Kidney Disease: Improving Global Outcomes guidance instead suggests maintaining a protein intake of 0.8 g/kg body weight per day in adults with chronic kidney disease stages G3 to G5.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults.",
     "ref": "Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults",
     "images": [],
     "topic": 24,
@@ -528899,7 +528899,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 1.2 g/kg with added supplements.** Higher protein targets are considered in frailty or sarcopenia. They would fit if she had lost weight and strength."
+          "body": ". 1.2 g/kg with added supplements.** A target of 1.0 to 1.2 g/kg is considered in frailty or sarcopenia when the kidney disease is stable or progresses slowly. It would fit if she had lost weight and strength and her eGFR were stable."
         }
       ],
       [
@@ -551651,7 +551651,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Transfuse for unexplained tachycardia that persists after fluids. Give one unit and reassess.**\n\n**A. Red cell transfusion today.** Her pulse remains 118 despite volume replacement and control of pain, suggesting symptomatic anemia.\n**B. Transfusion once below 8 g/dL.** This orthopedic threshold guides care in stable patients without symptoms attributable to anemia.\n**C. Transfusion once below 7 g/dL.** The lower threshold generally applies to stable medical inpatients without symptoms.\n**D. A saline bolus, then reassessment.** Reassessment after fluids has already shown that her pulse remains elevated.\n\nTrap: Do not cross the usual 8 g/dL threshold for delirium alone. Look for objective evidence of symptomatic anemia.\n\nReference · Hazzard 8e, Ch. 58, p. 885. Carson et al., JAMA 2023, PMID 37824153, recommendation 1. Gruber-Baldini et al., J Am Geriatr Soc 2013, PMC3743942, Methods.",
+    "explanation": "**Transfuse for unexplained tachycardia that persists after fluids. Give one unit and reassess.**\n\n**A. Red cell transfusion today.** Her pulse remains 118 despite volume replacement and control of pain, suggesting symptomatic anemia.\n**B. Transfusion once below 8 g/dL.** This orthopedic threshold guides care in stable patients without symptoms attributable to anemia.\n**C. Transfusion once below 7 g/dL.** The lower threshold generally applies to stable medical inpatients without symptoms.\n**D. A saline bolus, then reassessment.** Reassessment after fluids has already shown that her pulse remains elevated.\n\nTrap: Do not cross the usual 8 g/dL threshold for delirium alone. After hip fracture, keeping hemoglobin above 10 g/dL is unlikely to lessen delirium. Look for objective evidence of symptomatic anemia.\n\nReference · Hazzard 8e, Ch. 58, p. 885. Carson et al., JAMA 2023, PMID 37824153, recommendation 1. Gruber-Baldini et al., J Am Geriatr Soc 2013, PMC3743942, Methods.",
     "ref": "Hazzard 8e, Ch. 58, p. 885. Carson et al., JAMA 2023, PMID 37824153, recommendation 1. Gruber-Baldini et al., J Am Geriatr Soc 2013, PMC3743942, Methods",
     "images": [],
     "topic": 5,
@@ -551723,7 +551723,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not cross the usual 8 g/dL threshold for delirium alone. Look for objective evidence of symptomatic anemia.\n\nReference · Hazzard 8e, Ch. 58, p. 885. Carson et al., JAMA 2023, PMID 37824153, recommendation 1. Gruber-Baldini et al., J Am Geriatr Soc 2013, PMC3743942, Methods."
+        "text": "\nTrap: Do not cross the usual 8 g/dL threshold for delirium alone. After hip fracture, keeping hemoglobin above 10 g/dL is unlikely to lessen delirium. Look for objective evidence of symptomatic anemia.\n\nReference · Hazzard 8e, Ch. 58, p. 885. Carson et al., JAMA 2023, PMID 37824153, recommendation 1. Gruber-Baldini et al., J Am Geriatr Soc 2013, PMC3743942, Methods."
       }
     ],
     "content_changed": true
@@ -553237,7 +553237,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Examine his ears and assess hearing. He meets the age criterion of 65 or older for delirium prevention, and his difficulty is specific to spoken questions.**\n\n**A. An orientation board and a visible clock.** An orientation board helps someone unsure of the time or place. He answers correctly when the questions are written.\n**B. Visual acuity testing and a glasses check.** Correcting impaired vision helps prevent delirium. His accurate written responses point to a different sensory problem.\n**C. Oxygen titrated to a saturation target.** Oxygen is appropriate for hypoxia. His saturation of 96% on room air gives no indication for supplemental oxygen.\n**D. Otoscopy and a hearing assessment.** Odd answers to spoken questions only, with an ear turned to the speaker, suggest that he does not hear. Impacted cerumen is a reversible cause, so look into both ears today.\n\nTrap: Before using a clock to address apparent disorientation, check whether the patient heard the question.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.4, 1.4.6 and 1.4.12.",
+    "explanation": "**Examine his ears and assess hearing. He meets the age criterion of 65 or older for delirium prevention, and his difficulty is specific to spoken questions.**\n\n**A. An orientation board and a visible clock.** An orientation board helps someone unsure of the time or place. He answers correctly when the questions are written.\n**B. Visual acuity testing and a glasses check.** Correcting impaired vision helps prevent delirium. His accurate written responses point to a different sensory problem.\n**C. Oxygen titrated to a saturation target.** Oxygen is appropriate for hypoxia. His saturation of 96% on room air gives no indication for supplemental oxygen.\n**D. Otoscopy and a hearing assessment.** Odd answers to spoken questions only, with an ear turned to the speaker, suggest that he does not hear. Impacted cerumen is a reversible cause. Look into both ears now, because the risk factors are checked within 24 hours of admission.\n\nTrap: Before using a clock to address apparent disorientation, check whether the patient heard the question.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.4, 1.4.6 and 1.4.12.",
     "ref": "Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.4, 1.4.6 and 1.4.12",
     "images": [],
     "topic": 5,
@@ -553280,7 +553280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Otoscopy and a hearing assessment.** Odd answers to spoken questions only, with an ear turned to the speaker, suggest that he does not hear. Impacted cerumen is a reversible cause, so look into both ears today."
+          "body": ". Otoscopy and a hearing assessment.** Odd answers to spoken questions only, with an ear turned to the speaker, suggest that he does not hear. Impacted cerumen is a reversible cause. Look into both ears now, because the risk factors are checked within 24 hours of admission."
         }
       ]
     ],
@@ -625543,7 +625543,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**The low urine calcium ratio distinguishes thiazide use from loop diuretics in this patient with potassium loss and alkalosis.**\n\n**A. Thiazide use.** With urine chloride above 20 mmol/L, a molar calcium-to-creatinine ratio below 0.15 supports a thiazide effect.\n**B. Acetazolamide use.** Acetazolamide tends to produce metabolic acidosis, whereas her bicarbonate is high.\n**C. Loop diuretic use.** Loop diuretics raise the urine calcium-to-creatinine ratio above 0.20, unlike her value of 0.12.\n**D. Penicillin use.** Urine chloride usually falls with this mechanism, whereas hers remains at 31 mmol/L.\n\nTrap: Loop diuretic use can explain the potassium and chloride losses, but the calcium-to-creatinine ratio is below 0.15 instead of above 0.20.\n\nReference · Harrison 22e, Ch. 56, pp. 355–357 and Figure 56-7.",
+    "explanation": "**The low urine calcium ratio distinguishes thiazide use from loop diuretics in this patient with potassium loss and alkalosis.**\n\n**A. Thiazide use.** Her urinary potassium is above 15 mmol a day, so the kidney is losing it. With urine chloride above 20 mmol/L, a molar calcium-to-creatinine ratio below 0.15 supports a thiazide effect.\n**B. Acetazolamide use.** Acetazolamide tends to produce metabolic acidosis, whereas her bicarbonate is high.\n**C. Loop diuretic use.** Loop diuretics raise the urine calcium-to-creatinine ratio above 0.20, unlike her value of 0.12.\n**D. Penicillin use.** Urine chloride usually falls with this mechanism, whereas hers remains at 31 mmol/L.\n\nTrap: Loop diuretic use can explain the potassium and chloride losses, but the calcium-to-creatinine ratio is below 0.15 instead of above 0.20.\n\nReference · Harrison 22e, Ch. 56, pp. 355–357 and Figure 56-7.",
     "ref": "Harrison 22e, Ch. 56, pp. 355–357 and Figure 56-7",
     "images": [],
     "topic": 69,
@@ -625561,7 +625561,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thiazide use.** With urine chloride above 20 mmol/L, a molar calcium-to-creatinine ratio below 0.15 supports a thiazide effect."
+          "body": ". Thiazide use.** Her urinary potassium is above 15 mmol a day, so the kidney is losing it. With urine chloride above 20 mmol/L, a molar calcium-to-creatinine ratio below 0.15 supports a thiazide effect."
         }
       ],
       [
@@ -627271,7 +627271,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**A delayed creatinine rise and mottled skin after aortic instrumentation favor cholesterol embolization. Eosinophilia can occur with either emboli or drug-induced interstitial nephritis.**\n\n**A. Contrast-associated injury.** Contrast injury usually starts within 24 to 48 hours, while his creatinine initially stayed stable.\n**B. Cholesterol embolization.** A progressive rise over the following week fits the slower course of atheroembolic disease.\n**C. Ischemic tubular injury.** Sustained hypotension or granular casts would give more support to ischemic tubular damage.\n**D. Interstitial drug reaction.** A diffuse drug eruption would fit better than mottling limited to the legs after angiography.\n\nTrap: Eosinophilia alone cannot distinguish an interstitial drug reaction from embolization after arterial instrumentation.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379–2381 and Hazzard 8e, Ch. 83, p. 1282.",
+    "explanation": "**A delayed creatinine rise and mottled skin after aortic instrumentation favor cholesterol embolization. Eosinophilia can occur with either emboli or drug-induced interstitial nephritis.**\n\n**A. Contrast-associated injury.** Contrast injury usually starts within 24 to 48 hours and peaks by day 3 to 5. His creatinine began to rise only after day 3.\n**B. Cholesterol embolization.** A progressive rise over the following week fits the slower course of atheroembolic disease.\n**C. Ischemic tubular injury.** Sustained hypotension or granular casts would give more support to ischemic tubular damage.\n**D. Interstitial drug reaction.** A diffuse drug eruption would fit better than mottling limited to the legs after angiography.\n\nTrap: Eosinophilia alone cannot distinguish an interstitial drug reaction from embolization after arterial instrumentation.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2379–2381 and Hazzard 8e, Ch. 83, p. 1282.",
     "ref": "Harrison 22e, Ch. 321, pp. 2377, 2379–2381 and Hazzard 8e, Ch. 83, p. 1282",
     "images": [],
     "topic": 83,
@@ -627289,7 +627289,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Contrast-associated injury.** Contrast injury usually starts within 24 to 48 hours, while his creatinine initially stayed stable."
+          "body": ". Contrast-associated injury.** Contrast injury usually starts within 24 to 48 hours and peaks by day 3 to 5. His creatinine began to rise only after day 3."
         }
       ],
       [
@@ -629083,7 +629083,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Discharge with outpatient gastroscopy is reasonable if the full Glasgow-Blatchford score is 0 or 1 and follow-up is reliable. Her stable circulation and reassuring blood results favor this plan.**\n\n**A. Discharge with outpatient gastroscopy.** She has normal hemoglobin and urea and no reported melena. She also has support near the hospital.\n**B. Discharge without gastroscopy.** Low immediate risk allows evaluation outside hospital. It does not establish what caused the bleeding.\n**C. Admission with gastroscopy within 24 hours.** Most patients admitted with upper gastrointestinal bleeding undergo endoscopy within 24 hours. Her low-risk findings favor outpatient assessment.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Before deciding against admission, check for liver disease and heart failure. Either can raise the risk score despite reassuring vital signs.\n\nReference · Harrison 22e, ch. 51, p. 319. Laine et al., American College of Gastroenterology upper gastrointestinal bleeding guideline 2021, PDF p. 2.",
+    "explanation": "**Discharge with outpatient gastroscopy is reasonable if the full Glasgow-Blatchford score is 0 or 1 and follow-up is reliable. Her stable circulation and reassuring blood results favor this plan.**\n\n**A. Discharge with outpatient gastroscopy.** In a woman, points start below a hemoglobin of 12 g/dL and from a BUN of 18.2 mg/dL. She has none, and no reported melena. She also has support near the hospital.\n**B. Discharge without gastroscopy.** Low immediate risk allows evaluation outside hospital. It does not establish what caused the bleeding.\n**C. Admission with gastroscopy within 24 hours.** Most patients admitted with upper gastrointestinal bleeding undergo endoscopy within 24 hours. Her low-risk findings favor outpatient assessment.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Before deciding against admission, check for liver disease and heart failure. Either can raise the risk score despite reassuring vital signs.\n\nReference · Harrison 22e, ch. 51, p. 319. Laine et al., American College of Gastroenterology upper gastrointestinal bleeding guideline 2021, PDF p. 2.",
     "ref": "Harrison 22e, Ch. 51, p. 319",
     "images": [],
     "topic": 57,
@@ -629105,7 +629105,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Discharge with outpatient gastroscopy.** She has normal hemoglobin and urea and no reported melena. She also has support near the hospital."
+          "body": ". Discharge with outpatient gastroscopy.** In a woman, points start below a hemoglobin of 12 g/dL and from a BUN of 18.2 mg/dL. She has none, and no reported melena. She also has support near the hospital."
         }
       ],
       [
@@ -630273,7 +630273,7 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**Reduce both diuretics because he lost 0.7 kg daily after his edema resolved. The limit without edema is 0.5 kg per day.**\n\n**A. Increase furosemide.** Sodium excretion already exceeds intake, so increasing furosemide could accelerate the excessive weight loss.\n**B. Stop spironolactone and continue furosemide.** Spironolactone is generally more effective than furosemide alone for cirrhotic ascites without azotemia.\n**C. Reduce both doses.** Lowering both doses allows reassessment of weight and kidney function within days.\n**D. Keep both doses until the ascites has gone.** The faster rate of weight loss was acceptable only while peripheral edema persisted.\n\nTrap: Keeping both doses until the ascites clears overlooks the increased kidney risk once peripheral edema resolves.\n\nReference · Harrison 22e, Ch. 355, p. 2715 and Aithal et al., Gut 2021, Diuretics, Sequential versus combined therapy, Adverse reactions to diuretics and Monitoring of diuretics.",
+    "explanation": "**Reduce both diuretics because he lost 0.7 kg daily after his edema resolved. The limit without edema is 0.5 kg per day.**\n\n**A. Increase furosemide.** On an intake of 88 mmol the goal is an excretion above 78 mmol, and his is 190. More furosemide could accelerate the excessive weight loss.\n**B. Stop spironolactone and continue furosemide.** Spironolactone is generally more effective than furosemide alone for cirrhotic ascites without azotemia.\n**C. Reduce both doses.** Lowering both doses allows reassessment of weight and kidney function within days.\n**D. Keep both doses until the ascites has gone.** The faster rate of weight loss was acceptable only while peripheral edema persisted.\n\nTrap: Keeping both doses until the ascites clears overlooks the increased kidney risk once peripheral edema resolves.\n\nReference · Harrison 22e, Ch. 355, p. 2715 and Aithal et al., Gut 2021, Diuretics, Sequential versus combined therapy, Adverse reactions to diuretics and Monitoring of diuretics.",
     "ref": "Harrison 22e, Ch. 355, p. 2715 and Aithal et al., Gut 2021, Diuretics, Sequential versus combined therapy, Adverse reactions to diuretics and Monitoring of diuretics",
     "images": [],
     "topic": 57,
@@ -630295,7 +630295,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase furosemide.** Sodium excretion already exceeds intake, so increasing furosemide could accelerate the excessive weight loss."
+          "body": ". Increase furosemide.** On an intake of 88 mmol the goal is an excretion above 78 mmol, and his is 190. More furosemide could accelerate the excessive weight loss."
         }
       ],
       [
@@ -632425,7 +632425,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**The arrows show a notched P wave in lead II and a negative terminal component in V1. This suggests left atrial abnormality even without actual chamber enlargement.**\n\n**A. Ectopic atrial rhythm.** A low atrial focus usually inverts P waves in lead II, whereas hers are upright.\n**B. First-degree heart block.** First-degree block requires more than 200 ms from the start of the P wave to ventricular activation.\n**C. Right atrial overload.** Her P waves lack the tall peaks expected with right atrial overload.\n**D. Left atrial abnormality.** The late downward deflection in V1 reflects delayed activation of the left atrium.\n\nTrap: Look for tall, peaked P waves before inferring right atrial overload from smoking and breathlessness.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925.",
+    "explanation": "**The arrows show a notched P wave in lead II and a negative terminal component in V1. This suggests left atrial abnormality even without actual chamber enlargement.**\n\n**A. Ectopic atrial rhythm.** A low atrial focus usually inverts P waves in lead II, whereas hers are upright.\n**B. First-degree heart block.** First-degree block requires more than 200 ms from the start of the P wave to ventricular activation.\n**C. Right atrial overload.** Her P waves lack the tall peaks expected with right atrial overload.\n**D. Left atrial abnormality.** The late downward deflection in V1 reflects delayed activation of the left atrium. Such a P wave lasts 120 ms or more.\n\nTrap: Look for tall, peaked P waves before inferring right atrial overload from smoking and breathlessness.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925.",
     "ref": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925",
     "images": [
       "data/mcq/images/f19e090285cace0a3a4d.jpg"
@@ -632471,7 +632471,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Left atrial abnormality.** The late downward deflection in V1 reflects delayed activation of the left atrium."
+          "body": ". Left atrial abnormality.** The late downward deflection in V1 reflects delayed activation of the left atrium. Such a P wave lasts 120 ms or more."
         }
       ]
     ],
@@ -632611,7 +632611,7 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Leads I and aVL are upright while the inferior leads are mostly negative. Marked left axis deviation with narrow complexes suggests left anterior fascicular block.**\n\n**A. Left posterior fascicular block.** A posterior fascicular block shifts the axis rightward, opposite the direction seen here.\n**B. Left anterior fascicular block.** An axis more negative than −45 degrees supports this diagnosis in an adult with narrow complexes.\n**C. Complete right bundle branch block.** A terminal positive deflection in V1 would support right bundle branch block.\n**D. Complete left bundle branch block.** Complete left bundle branch block would produce wider complexes than those shown.\n\nTrap: Before choosing complete left bundle branch block on direction alone, check the width of the ventricular complexes.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872.",
+    "explanation": "**Leads I and aVL are upright while the inferior leads are mostly negative. Marked left axis deviation with narrow complexes suggests left anterior fascicular block.**\n\n**A. Left posterior fascicular block.** A posterior fascicular block shifts the axis rightward, opposite the direction seen here.\n**B. Left anterior fascicular block.** An axis more negative than −45 degrees supports this diagnosis in an adult with narrow complexes.\n**C. Complete right bundle branch block.** A terminal positive deflection in V1 would support right bundle branch block.\n**D. Complete left bundle branch block.** Complete left bundle branch block would produce complexes of 120 ms or more, wider than those shown.\n\nTrap: Before choosing complete left bundle branch block on direction alone, check the width of the QRS complexes.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872.",
     "ref": "Harrison 22e, Ch. 247, pp. 1871, 1872",
     "images": [
       "data/mcq/images/29c14d2ad74dc7375759.jpg"
@@ -632657,7 +632657,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Complete left bundle branch block.** Complete left bundle branch block would produce wider complexes than those shown."
+          "body": ". Complete left bundle branch block.** Complete left bundle branch block would produce complexes of 120 ms or more, wider than those shown."
         }
       ]
     ],
@@ -632686,7 +632686,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing complete left bundle branch block on direction alone, check the width of the ventricular complexes.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872."
+        "text": "\nTrap: Before choosing complete left bundle branch block on direction alone, check the width of the QRS complexes.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872."
       }
     ],
     "content_changed": true
