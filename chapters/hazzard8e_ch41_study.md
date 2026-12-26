@@ -146,6 +146,8 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 
 In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>. For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
 
+Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+
 **Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
 
 **Clinical reasons to consider deprescribing medications**

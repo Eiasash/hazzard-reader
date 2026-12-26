@@ -66,7 +66,7 @@ Long-term care (LTC) facilities amplify infections through close contact among f
 
 Serious infections often present atypically as worsening chronic comorbidities or nonspecific functional and cognitive decline. Localized signs such as dysuria or cough are often absent. Compare mental status, oral intake, and daily function against the patient's baseline.
 
-Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment. In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (revised McGeer criteria, 2012)</span>.
+Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment. <span id="care-home-fever"></span>In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (revised McGeer criteria, 2012)</span>.
 
 ### Culture stewardship
 
@@ -343,6 +343,8 @@ Latent TB screening loses accuracy with age. Prior bacillus Calmette-Guérin (BC
 | Prior BCG or nontuberculous mycobacteria | False-positive results | Ignores BCG; higher specificity |
 | Clinic visits needed | 48- to 72-hour return read | Single blood draw |
 | Active vs latent TB | Cannot distinguish | Cannot distinguish |
+
+**If you use the skin test in an older patient, do it in two steps.** After a reaction below 10 mm, repeat it 2 weeks later. It is positive at 10 mm or more with a rise of at least 6 mm over the first test<span class="study-source-link"> (<a href="?chapter=105#p1693">p. 1693</a>)</span>.
 
 ### Confirmation and treatment toxicity
 
