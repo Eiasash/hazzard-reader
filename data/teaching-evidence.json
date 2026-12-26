@@ -341025,12 +341025,6 @@
       "firstSix": "Homeostenosis reflects a narrowing of the",
       "sha256": "6920133e21586f93306d9267bb88ece497bd482e78844328c4710599c8531a9d"
     },
-    "study/39s/sentence/e3c390ae9bb216301f41@e3c390ae9bb216301f4128afa23cbc5828f385ce6dfa5d8ffef8368f5fb5106b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3770",
-      "firstSix": "Active external rewarming is best accomplished",
-      "sha256": "7229ec5eae0007f028d0e21e85a7615fbe3599ef120df74ef9eb158831de5955"
-    },
     "study/39s/sentence/ec83927388e4e4a9c894@ec83927388e4e4a9c894b3e9bafc7d14b033fbaa92dcaa636698bcdb123cef08": {
       "source": "Hazzard 8e",
       "locator": "p. 576",
@@ -520403,12 +520397,6 @@
         }
       ]
     },
-    "study/39s/row/434d68a9412e453ad765@816e96116040672c34c982d46ee449dd6de5d66d9af301d234358754b42ae4ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "A low urine sodium concentration of",
-      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
-    },
     "study/39s/row/b5556c6d40e26d4d3e3c@6bf25372be6b9fe698f415f078edfc0d11952e2d2ae0fa1dbbb57ab0a9581d78": {
       "source": "Hazzard 8e",
       "locator": "p. 589",
@@ -521185,40 +521173,6 @@
       "firstSix": "For example the coexistence of congestive",
       "sha256": "f76e34e64851f2b579b5ca9b379d3700ae2a54dc4e6e7b59b64859b3877163d6"
     },
-    "study/39s/sentence/9def26a29cd7c08c47b1@9def26a29cd7c08c47b1bc6cea06e1fa8906e3fd73c30ddd7d2202868c199325": {
-      "source": "Harrison 22e",
-      "locator": "p. 3774",
-      "firstSix": "E HEAT EXHAUSTION The physiologic hallmarks",
-      "sha256": "99d17246199fb3b2c89aa83d6fe4c47277bc4bd6287054dc80fbb1e596860f4a",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3774",
-          "firstSix": "Some patients with heat exhaustion develop",
-          "sha256": "80091bb0e8553e88c56c6a3c528e04e267252590843285785c7f6058bac719f5"
-        }
-      ]
-    },
-    "study/39s/row/434d68a9412e453ad765@385988037f016ba173f1ac59579274611498ad14634bb8d30cf430771de909e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemia is suggested by a low",
-      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 350",
-          "firstSix": "Patients with hyponatremia due to decreased",
-          "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 347",
-          "firstSix": "Therefore the urine Na concentration is",
-          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
-        }
-      ]
-    },
     "study/39s/sentence/046e2e9be2fad61a687c@046e2e9be2fad61a687c2f86dd02e30f9c8e9964235bcaf3dc58fa8be49fcbd8": {
       "source": "Hazzard 8e",
       "locator": "p. 1566",
@@ -521375,12 +521329,6 @@
         }
       ]
     },
-    "study/39s/row/21530115fe6873350bca@0f1098e0151c215281a2d1daf1bcd2f28f2d02d4bb4335a835030e3aa1c45cc4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
-      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f"
-    },
     "study/39s/sentence/2df9b0ef92c5e6933df9@2df9b0ef92c5e6933df9ba855fb760d594accef4300dba0e5a61a58132f0c611": {
       "source": "Hazzard 8e",
       "locator": "p. 589",
@@ -521392,20 +521340,6 @@
           "locator": "p. 589",
           "firstSix": "Conversely poor protein intake could result",
           "sha256": "daf71be9247054848b7c27a4bc07e749e027f2e03114d77a525d2fb8d15990e9"
-        }
-      ]
-    },
-    "study/39s/row/21530115fe6873350bca@e8ac26bf1087175061356b351764df9aa81037b6eb73b75700ad6b53559697ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemia is suggested by a low",
-      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 347",
-          "firstSix": "Therefore the urine Na concentration is",
-          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
         }
       ]
     },
@@ -521520,12 +521454,6 @@
       "locator": "p. 1552",
       "firstSix": "TABLE 98-6 CAUSES OF HYPOTHYROIDISM IN",
       "sha256": "0e1b807349bb2fd7fb25bc0bd470472c30726fb472183500193324f5b15a6a48"
-    },
-    "study/39s/row/e65a58e9ce957ae0adca@1d62d59f3d2f02ba8fc203555bce1a498da1a10f2116fe0aeb5c9fc74522c5cb": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "242 Essential criteria Effective serum osmolality",
-      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
     },
     "study/39s/sentence/cabe5bf7f03f98489a31@cabe5bf7f03f98489a31eb2a0ce29c890dd0ac60ab8b6a7b6de5f264142f2b64": {
       "source": "Harrison 22e",
@@ -521642,12 +521570,6 @@
       "locator": "p. 586",
       "firstSix": "The most common cause of hyponatremia",
       "sha256": "8c64826b4d43c05499709598b9323f888714a30b23dcd23af97e3e26593fab4d"
-    },
-    "study/39s/row/e65a58e9ce957ae0adca@cc9a90351ce6c95aaac5c58594ffcb6433c3d5bbeccd0811b91fe3c2d8b030ec": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "242 Essential criteria Effective serum osmolality",
-      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
     },
     "study/39s/sentence/0097bc6a8c15c4f4e9e6@0097bc6a8c15c4f4e9e60efd355c4e52052779f77295bb5f751a8a0dc4ba6f85": {
       "source": "Hazzard 8e",
@@ -521989,12 +521911,6 @@
       "firstSix": "If Uosm is between 300 and",
       "sha256": "5b08349cda2ad3c32f09605285924d6ce9a5599b9cb56909e169ed6da5258693"
     },
-    "study/39s/row/434d68a9412e453ad765@907ed6fb65df489e76aa57e757d0b359548e9a932d44126e5959641a0fc7b070": {
-      "source": "Hazzard 8e",
-      "locator": "p. 589",
-      "firstSix": "A low urine sodium concentration of",
-      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
-    },
     "study/39s/sentence/adabdded2369883ed35b@adabdded2369883ed35bf4d224f41173b451496d078455ff14bbd8c43316b489": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
@@ -522157,12 +522073,6 @@
         }
       ]
     },
-    "study/39s/row/21530115fe6873350bca@c2dae54c1407ccd3576781024c31ba7c5a602d4c46b85cc62b023c40b91ef50f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Hypovolemic individuals will respond to 0.9",
-      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
-    },
     "study/39s/row/7bcb115ed44f04b4b09d@f0fb39125a1735019759eb28a4ea5d3f1bc25f13fa0da0ec4402beff9acd23b1": {
       "source": "Hazzard 8e",
       "locator": "p. 587",
@@ -522175,11 +522085,275 @@
       "firstSix": "In contrast individuals who are already",
       "sha256": "fe635ecaceae98f4611c0aa7c98d632a14550356be1b24f5baf3bc62a0593692"
     },
-    "study/39s/row/e65a58e9ce957ae0adca@616112284d42d51cc8fe0fbaab09b02b2f9b58314b8ed50f213890b64187c963": {
+    "study/39s/row/789d41ca8f76c6842139@efbdf6e308b252eda32239365cb6d53beced2a7248967dd72501d59bebe54b96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "For patients who are only mildly",
+      "sha256": "247a6461f98bafda32dcf0906b6ae349762b4361a994f26310d1ffd863d0f130",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 584",
+          "firstSix": "Moreover such treatment can be associated",
+          "sha256": "f72850638227def4e97f68038441dbff6918ac79b2991d14b8493725076db89b"
+        }
+      ]
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@29765dd61af422f6446c6cbcd366b44ac77d504490a1571f6185f093de0523af": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "The renal causes of hypovolemic hyponatremia",
+      "sha256": "17f7c0ea4d04888135e88cd81ecd7dff9a9eb96226fd2bc0e863f359f40cc041",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "A deficiency in circulating aldosterone and/or",
+          "sha256": "1bc8044e641a5dac307a469162db135611d477058e5a33d60a95f9d1cf1958a3"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "100 mOsm/kg 30 mmol/l 30 mmol/l",
+          "sha256": "d76ae20bb9e5fdcb76cf1d3b7c8e752fc4c6e4ef3660a08a3ac38b3471667986"
+        }
+      ]
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@27665fe7c20ee157d803112aedb9f3c4d6806efa0049f453592ceeecf85a1149": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore the urine Na concentration is",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+    },
+    "study/39s/sentence/0c3a3865027408bb1e5f@0c3a3865027408bb1e5ffe83d19e7bd98f133f7f7840332b7506c9dfc4d691bd": {
       "source": "Harrison 22e",
       "locator": "p. 350",
-      "firstSix": "First the presence and/or severity of",
-      "sha256": "f24f40e77b483a95f36986c307a4b25c8610f4cfdab5fb02b08266796eea1de0"
+      "firstSix": "In the appropri ate clinical setting",
+      "sha256": "479364e2a8dec4f0f42ce04e198a866f909dfb1914a4913a30c3c4893581fa01"
+    },
+    "study/39s/row/762ac3a6c4a0b7fa8a76@09dd09482e465373292742c2685e520751ebd4a7cf41185f91be094b42d7f55e": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "We define mild hyponatraemia as a",
+          "sha256": "48bb03d61e5ae4169d6564f19e0c25ed2ce0a9b872e12b3deda532759c522a74"
+        }
+      ]
+    },
+    "study/39s/sentence/a8387e7fcc0d043ba436@a8387e7fcc0d043ba4364fc1e9a95547355cf2bbd367d216df110d73a703b7e4": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "A measured serum osmolality 275 mOsm/kg",
+      "sha256": "39ac46e142bfc81f6e1dcd3a2d9d28985ad4fdb61050b7142e5fdbe0f8c36f86"
+    },
+    "study/39s/sentence/682c07b1ac9ee41bcf3c@682c07b1ac9ee41bcf3c60f892c9789736f2a6eb43742780ec05d1325f4e5dd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "These symptoms may include headache vertigo",
+      "sha256": "ef14b2ac2b8c10c9b9f0e90af0071bf5f8e732260a1b9d34c41c4a404f941b14",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3774",
+          "firstSix": "Mild neurologic and gastrointestinal influenza-like symptoms",
+          "sha256": "12744e9f333e9c8d84d54b86172d1876b41e7de096cb6865015f665a0a1b91db"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3774",
+          "firstSix": "Orthostatic hypotension and sinus tachycardia develop",
+          "sha256": "9b1a106b089ed10ef1ecca1af97e23172e0a628947c5e1f1c39ce5bfba63a805"
+        }
+      ]
+    },
+    "study/39s/sentence/45f2db29c3a0fbc910bf@45f2db29c3a0fbc910bf548533bc872e3990f7798402ac0678559558680093bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "In contrast to true hypo-osmolar hyponatremia",
+      "sha256": "fcc17c6dc671d9570f9ba117ff97f1b2e10da6cee08535bcaa454ab86eabe5c0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "In these cases the serum osmolality",
+          "sha256": "f82a304bd1d4c950ed8181962e3e3bfd421ce99c2a69fb577410f53b1a9ceaea"
+        }
+      ]
+    },
+    "study/39s/sentence/5259dd2c3833d5deb46a@5259dd2c3833d5deb46abc7f367efcdbaa512b3f7473fa6db96b3c15cbe659fc": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Hyponatraemia due to hypothyroidism is very",
+      "sha256": "0b7f094fc9212fcd3e84f4fe950ab21ad0879a8e8af864a4de33d4af67f66fc3"
+    },
+    "study/39s/row/2e290beaa3e5844cbae8@385988037f016ba173f1ac59579274611498ad14634bb8d30cf430771de909e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Patients with hyponatremia due to decreased",
+          "sha256": "8ee06d3c700c2b0ec6d3a4a0a681fd0e54ff64c3b33c33f5c47fe948913b0a3b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Therefore the urine Na concentration is",
+          "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+        }
+      ]
+    },
+    "study/39s/sentence/6eae112dead2c63ced15@6eae112dead2c63ced155d29685f3681746311c86ada56428bcee10748b406e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "Some patients with heat exhaustion develop",
+      "sha256": "80091bb0e8553e88c56c6a3c528e04e267252590843285785c7f6058bac719f5"
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@5af12304e9847186fe4d33b642d5991c142e048175842d54efd3ca75aa89816b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
+      "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "In the appropri ate clinical setting",
+          "sha256": "479364e2a8dec4f0f42ce04e198a866f909dfb1914a4913a30c3c4893581fa01"
+        }
+      ]
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@335cd5aaaaf57063d46b99b5fe75f8507bf88259ab077d57ff844b6f4e36a18f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701"
+    },
+    "study/39s/row/762ac3a6c4a0b7fa8a76@1d62d59f3d2f02ba8fc203555bce1a498da1a10f2116fe0aeb5c9fc74522c5cb": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/sentence/b5912a40d3f6da258b4c@b5912a40d3f6da258b4cab63872622082d2542e87ab6ed632bfe28ebad5b8e6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3770",
+          "firstSix": "Active external rewarming is best accomplished",
+          "sha256": "7229ec5eae0007f028d0e21e85a7615fbe3599ef120df74ef9eb158831de5955"
+        }
+      ]
+    },
+    "study/39s/row/2e290beaa3e5844cbae8@6e88547c68ff48975937d4e589bac072772550b89ca3b72af08b4ec2bcd8b93f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "The renal causes of hypovolemic hyponatremia",
+          "sha256": "17f7c0ea4d04888135e88cd81ecd7dff9a9eb96226fd2bc0e863f359f40cc041"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Diagnostic difficulty with diuretics The diagnostic",
+          "sha256": "e73ae40340e662f60ff5b8eaf76da31337574e745f86738b62ab8f56bbfdcd89"
+        }
+      ]
+    },
+    "study/39s/row/762ac3a6c4a0b7fa8a76@cc9a90351ce6c95aaac5c58594ffcb6433c3d5bbeccd0811b91fe3c2d8b030ec": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "242 Essential criteria Effective serum osmolality",
+      "sha256": "94881d8ac0f09a57bb7dbb5b3044981aef90d9bbbfd3d78d4e6434d90b719520"
+    },
+    "study/39s/row/762ac3a6c4a0b7fa8a76@82726ac4ea6df7ca441038be210e3c6a0020f4c259a5fecea0d288ad0213b135": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Stop non-essential fluids medications and other",
+      "sha256": "2a72de24b68a049373607c6da4257b1153b13d8b2ed39045afb9a7696eb55e90"
+    },
+    "study/39s/sentence/28a07e87647aa74306b5@28a07e87647aa74306b572ff06ca71d90c398658b52da9e4f16e37346330e2bd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "The core temperature is usually elevated",
+      "sha256": "7abc5ad0363cd53ba73941bbc6202fda682831d7f4bf4eb18622d6187fd60ece",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3774",
+          "firstSix": "E HEAT EXHAUSTION The physiologic hallmarks",
+          "sha256": "99d17246199fb3b2c89aa83d6fe4c47277bc4bd6287054dc80fbb1e596860f4a"
+        }
+      ]
+    },
+    "study/39s/row/789d41ca8f76c6842139@3b86b8f90973ac7ddee564d550eddf8da5013dffd1da002c6821842a5133deaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
+    },
+    "study/39s/row/2e290beaa3e5844cbae8@907ed6fb65df489e76aa57e757d0b359548e9a932d44126e5959641a0fc7b070": {
+      "source": "Hazzard 8e",
+      "locator": "p. 589",
+      "firstSix": "A low urine sodium concentration of",
+      "sha256": "0f1efda955df1ed4b1b4a19962033b1eeb62fb03751669b189714836dab2e01e"
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@d72da022eb22301c9f5292f718f84cc9c0d3dd2e42211c21abe6b143d4c3db23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemia is suggested by a low",
+      "sha256": "467ec0b4b11fac4340b3e7abbede5cdb029b86c42a85d8ed2d02fa2a15aee701",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Nonrenal causes of hypovolemic hyponatremia include",
+          "sha256": "d8515b99ad0d545f56de781fe193a02fc7b88107bc3e43c011f442966bce53f6"
+        }
+      ]
+    },
+    "study/39s/row/c4ed36d8e701e7fc32b4@c2dae54c1407ccd3576781024c31ba7c5a602d4c46b85cc62b023c40b91ef50f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Hypovolemic individuals will respond to 0.9",
+      "sha256": "5d56926e29a79337e3cd8ac5efe09f780e354d429d7ba54e5ffa462a9c641c5e"
+    },
+    "study/39s/row/762ac3a6c4a0b7fa8a76@2a6a7616a443d3e1d597b5355cfcbbe0ece26e52d06cd241b57dec770194abff": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "We suggest immediate treatment with a",
+          "sha256": "2da5d59bbfd0c2ea3d387cedce60716ae37d5a5e359eb837d22cbdc3100af299"
+        },
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Severity Symptom Moderately severe Nausea without",
+          "sha256": "a7926c6db6b8cdb24d102dffafcb6f7c4cd410364191d093c1fcf214f079d236"
+        }
+      ]
     }
   },
   "corrections": {
@@ -558552,8 +558726,8 @@
       "change": "141b7a303fa550745637a905aa1b1a792e7827c4033415503d48b6fc5cb71ded"
     },
     "study/39s": {
-      "issue": "summary2-2612/s39/39s",
-      "change": "d83d7573bbff9068dbe4717c95368682b32c863d44c78b4408755d9b7f3cb092"
+      "issue": "t5-2712/s39/39s",
+      "change": "0bcbf0e937f48b6aef32191c2c0b3b12955fe1d9d36ffe5c053fb90392a708a1"
     },
     "study/3s": {
       "issue": "revision-2612/r10/3s",
