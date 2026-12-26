@@ -271,7 +271,7 @@ Acyclovir and valacyclovir undergo renal clearance, so excessive doses cause **n
 
 | Drug | Creatinine clearance (mL/min or mL/min/1.73 m²) | Zoster regimen |
 | :--- | :--- | :--- |
-| IV acyclovir | >50 / 25–50 / 10–25 / <10 | 10 mg/kg every 8 h / every 12 h / every 24 h / 5 mg/kg every 24 h |
+| IV acyclovir | >50 / 25–50 / 10–25 / <10<br>**The label lists 25 in both the 12 h and 24 h bands.** | 10 mg/kg every 8 h / every 12 h / every 24 h / 5 mg/kg every 24 h |
 | Oral acyclovir | >25 / 10–25 / <10 | 800 mg every 4 h (5×/day) / every 8 h / every 12 h |
 | Valacyclovir | ≥50 / 30–49 / 10–29 / <10 | 1 g every 8 h / every 12 h / every 24 h / 500 mg every 24 h |
 
