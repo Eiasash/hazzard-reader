@@ -122857,18 +122857,6 @@
       "sha256": "3c1d2a6eb389373bf21f523f924fa2bd82c1357e10531ddbf9e4b45f836bd117",
       "source": "Harrison 22e"
     },
-    "study/H56s/sentence/27dca54fcf46610f6338@27dca54fcf46610f633842ea940450d0544482a43d4b87f99773f8027f2987f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "The goal for treatment is to",
-      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
-    },
-    "study/H56s/sentence/de25d6b5c90a107b249e@de25d6b5c90a107b249e17352093d3cb5bfcf2583199fe3174c074d5e490f300": {
-      "firstSix": "History physical examination basic laboratory tests",
-      "locator": "p. 357",
-      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779",
-      "source": "Harrison 22e"
-    },
     "study/H57s/row/2e098be3535269c06fca@4e8cbb755009df3191e64fc931345e89a55609c0cfab4e991682a6745bdd5ecf": {
       "firstSix": "Moreover reduced calcium-sensing receptor CaSR expression",
       "locator": "p. 363",
@@ -131226,30 +131214,6 @@
       "locator": "p. 344",
       "firstSix": "Urine osmolality is also maximally dilute",
       "sha256": "1b6ad610cbcd2426e2ca5dc8b163069e768752f80af2abdb082f33e5e9d7ca80"
-    },
-    "study/H56s/sentence/795a958be143b4923ec1@795a958be143b4923ec19715eedd30ba6c89e1b105cbc2bd67a2e53f57835526": {
-      "source": "Harrison 22e",
-      "locator": "p. 349",
-      "firstSix": "This reduction in intracel lular osmolytes",
-      "sha256": "6a0eda591d7be66c3e52dbed41fcc6c08b7e2245e6941c5a1301f0e25d5e9926"
-    },
-    "study/H56s/sentence/da6480f44e26aac7c6ea@da6480f44e26aac7c6ea87467a1e0ae418ed0a28d2bef2b2cd2e6491dde3e674": {
-      "source": "Harrison 22e",
-      "locator": "p. 349",
-      "firstSix": "However severe complications can rapidly evolve",
-      "sha256": "d3f53a41be57fcaae06d9b2453b0b1900e89542b5385653c39e4b6fb739a19da"
-    },
-    "study/H56s/sentence/27690b8d0779a7d2bc97@27690b8d0779a7d2bc97e2bcb8497401982344fc496c80cad65c2034f86cc875": {
-      "source": "Harrison 22e",
-      "locator": "p. 349",
-      "firstSix": "Normocapneic respiratory failure in this setting",
-      "sha256": "62f51fb6817c77ac97dab2e060e6432345629b9e2f21e1b090df31bffde6cf72"
-    },
-    "study/H56s/sentence/c4bc64946d489ff02ac2@c4bc64946d489ff02ac2816a47dac3b849a772d3c15dbebba785597dde2dc6c8": {
-      "source": "Harrison 22e",
-      "locator": "p. 351",
-      "firstSix": "The urine-to plasma electrolyte ratio urinary",
-      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
     },
     "study/H56s/sentence/229e4e9189342e926707@229e4e9189342e926707ad4ac68476917c2383047795998f9d7b091fc471dada": {
       "source": "Harrison 22e",
@@ -159044,18 +159008,6 @@
       "locator": "p. 320",
       "firstSix": "For others video capsule endoscopy is",
       "sha256": "2a634b37b1cb77ba8aeae8093cacff26755eb64df00392fc114ff40d70a3d344"
-    },
-    "study/H56s/sentence/0927e403f3621b6d7525@0927e403f3621b6d7525893ffaab81145d5756d1ca2a1f0761dffb5c224e13b7": {
-      "source": "Harrison 22e",
-      "locator": "p. 349",
-      "firstSix": "Women particularly before menopause are much",
-      "sha256": "db57c597fd6df7173a1ee6ffd6d2533c1eae2464fcba22f872d7811f7d0b6e6e"
-    },
-    "study/H56s/sentence/3e8bed727190011cc1f2@3e8bed727190011cc1f2210479acb58cbb56c396ec92c79b9b55aa2fafdd85d0": {
-      "source": "Harrison 22e",
-      "locator": "p. 351",
-      "firstSix": "Treatment of acute symptomatic hyponatremia should",
-      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
     },
     "study/H56s/sentence/e0c415703c4a3e187311@e0c415703c4a3e1873116324f1cd868eb21b02fadb8c7f1824703816fa8933bb": {
       "source": "Harrison 22e",
@@ -422111,6 +422063,1998 @@
           "sha256": "01151ac286a0d6aebebf991adb7ca3a0c5bfb7a93b6d4cfc6929cf68cb6af620"
         }
       ]
+    },
+    "study/H56s/sentence/2ab0a7d6c19cabb21d83@2ab0a7d6c19cabb21d83589eb6789fb381bddcc77680af599da9443bb8ba13b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Notably volume status also modulates the",
+      "sha256": "603991d01e5ecf10ef990b92f23449ca3b4979ee825ca39b453f6c35b023b769"
+    },
+    "study/H56s/sentence/8edc7425895a32eb05c1@8edc7425895a32eb05c17094dca273afc8e30a808c54f7a8b03f3c0ac74264e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "volume ECFV is a function of",
+      "sha256": "ebf79a7cf8f1373c4e933e195f33fa91b792ee94fcfd643966b279279da31742"
+    },
+    "study/H56s/sentence/d9829e5493a539dd96e5@d9829e5493a539dd96e56de49de2c01864515b11161b78b48f7aecde11a0da1b": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Nonrenal causes of hypovolemic hyponatremia include",
+      "sha256": "d8515b99ad0d545f56de781fe193a02fc7b88107bc3e43c011f442966bce53f6"
+    },
+    "study/H56s/sentence/11c676ee5c8474722394@11c676ee5c84747223948ace206be912fb1665441dbac2ecc2f122f726712d52": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Elderly individuals with reduced thirst and/or",
+      "sha256": "e40b91aedf9135b20e7dcf1607fb9cf1427444e071e371fcf06fe3688473ff4c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 352",
+          "firstSix": "Considerably less common than hyponatremia hypernatremia",
+          "sha256": "a77243c084ad90e6a5728e8fa4531d096601bb75b5d51534b3716f358684f16c"
+        }
+      ]
+    },
+    "study/H56s/sentence/5a43529a2957349b6047@5a43529a2957349b6047cc97d0ce5b83b7e9c14d12e6c65b8c8ca28721712782": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Even patients who are judged asymptomatic",
+      "sha256": "5d3b8bb808e28bc0356ce25a5759ceb387d3ad1a2065864209200b490d5dfe97",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Chronic hyponatremia also increases the risk",
+          "sha256": "9b090a62b6614e1c32d0a7f770a40e6bacf0bffa5cf5794af0393a992f8a1db6"
+        }
+      ]
+    },
+    "study/H56s/sentence/07f5ccb3e7c54befb75a@07f5ccb3e7c54befb75aac14b562c00f9f45c3079eb91a462e6dcad764e9b301": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Of note patients with hypovolemia and",
+      "sha256": "11e98d0e9665f5f32b51b8307cb37cd3a721e60d4f67911f2a5f5d00c8e68760",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 359",
+          "firstSix": "398 but is commonly caused by",
+          "sha256": "69a7d541e661dc79508df4c04b91e25cab6a2cc925b3bfeed9a37d7c37cff0f9"
+        }
+      ]
+    },
+    "study/H56s/sentence/59559e1a8ede518071bc@59559e1a8ede518071bc6eff0d6fe84d22de6efcf1b03faf7362a7e7182a9325": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Fluid and Electrolyte Disturbances 56 David",
+      "sha256": "995c58acebd0917a6af1f9ba86a4d98c203341aa8a37b204f087839820cda6bf"
+    },
+    "study/H56s/sentence/cad6be43dba8c26a4e42@cad6be43dba8c26a4e42a614a0fc641da140b5a6475b56adfa6b729c6ae28c7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Total-body water is distrib uted in",
+      "sha256": "4a3454fc8e8bcec87884363e1a5e70b35da1314caaffa01cbd1d8a387c3cf91c"
+    },
+    "study/H56s/sentence/ef30f1203bf2ff9ff89f@ef30f1203bf2ff9ff89f99b9c76f055bf5a42b6f3bd247bdf12818caa97a22a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "The ECF is further subdivided into",
+      "sha256": "7a705c08341aab60a4d36c5ae5a4977737731cce7397b892a7daf91362635515"
+    },
+    "study/H56s/sentence/260384f12f1be6e2a7cf@260384f12f1be6e2a7cf2d66bed360e7361a83451e202f232adc0fb7834b7fda": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "The major ECF particles are Na",
+      "sha256": "23dc7b80c24cd5cb42dfd4e40e6d7b2cab50baf3807be9f5b6bdb4fef67ce01b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 344",
+          "firstSix": "Solutes that are restricted to the",
+          "sha256": "2e0992746db323c98b070f5d22ddf50a83015d8afdb03bf2beab7773505fe04b"
+        }
+      ]
+    },
+    "study/H56s/sentence/ff3d8d44d7a986e30958@ff3d8d44d7a986e30958b82e902328008c494be1cd979402d22ad6102d88db88": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "The major ECF particles are Na",
+      "sha256": "23dc7b80c24cd5cb42dfd4e40e6d7b2cab50baf3807be9f5b6bdb4fef67ce01b"
+    },
+    "study/H56s/sentence/00d30d9aa14aca2650b7@00d30d9aa14aca2650b7357246513f25dc34762861b7af0fa83c1dba3ce319c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Certain solutes particularly urea do not",
+      "sha256": "6ba6b6fc7777a882505d2f390f614efa93e1e3beeb5f319b03b8cfa35392b5c0"
+    },
+    "study/H56s/sentence/e1d01efd387893bd0e77@e1d01efd387893bd0e77db618ce8b1c9c1306b4d51f8afd660fd2dc7c6a3da85": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "AVP secretion is stimulated as systemic",
+      "sha256": "08dfc301cd819eea1f717755bc07c7ee86f689d8e48edcb7c50d452a2c67ae34"
+    },
+    "study/H56s/sentence/d6b95ad33cd2971028ec@d6b95ad33cd2971028ec3f4426d13c23542933ce96030ee597e9cdb96fac8ae1": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Water Balance Vasopressin secretion water ingestion",
+      "sha256": "fa5bd69f43774b2dacd58b431efbcdce77078d6c33743299ae8afa77cc803f5a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 344",
+          "firstSix": "A network of central osmoreceptor neurons",
+          "sha256": "51f1a1e6c8fef71986f31dbe72a342511016d49d97143dc258bf648f9a21d111"
+        }
+      ]
+    },
+    "study/H56s/sentence/0bbe992cef02c29f1089@0bbe992cef02c29f10894887d97c8cf5f4af9ee6aa3aa3c81e720ceb956d00b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "AVP secretion is stimulated as systemic",
+      "sha256": "08dfc301cd819eea1f717755bc07c7ee86f689d8e48edcb7c50d452a2c67ae34",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 344",
+          "firstSix": "Thirst and thus water ingestion are",
+          "sha256": "2a0b3ab73da8e1f73c79cc02c1a7ad435f75a4194c3ce7ba413c443578444923"
+        }
+      ]
+    },
+    "study/H56s/sentence/a674fe59774cf09d631e@a674fe59774cf09d631e7aab5cbea5a5301161008c8e3acfade9b3a0b282f095": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Vasopressin AVP is synthesized in magnocellular",
+      "sha256": "415cbe51e4b3f2455c9d0f17e360cce496dde5b81134dac883b80e031daa2af6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 344",
+          "firstSix": "Notably AVP has a half-life in",
+          "sha256": "0d949c050bea583ae8247ff0498e7041843737af04eb6eee2ae81db14f39fa94"
+        }
+      ]
+    },
+    "study/H56s/sentence/d0e98de29c7ba56961cf@d0e98de29c7ba56961cf51ad1af7f424039e0ef4d98575ce742cadb80f1e6fd9": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "The osmotic threshold is thus slightly",
+      "sha256": "4156706a6ff9249732b5cc6b3085b18dca9d4300663fba83454dc1c22bdb370d"
+    },
+    "study/H56s/sentence/3512e27c16899acf59eb@3512e27c16899acf59eb46598637309625ded4e2e2a85253c9f4f385c507f423": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "The osmotic threshold is thus slightly",
+      "sha256": "4156706a6ff9249732b5cc6b3085b18dca9d4300663fba83454dc1c22bdb370d"
+    },
+    "study/H56s/sentence/3b8aad95ff057b8d3ea1@3b8aad95ff057b8d3ea12540058ed36a80ab9e1509e884a6ab202341ff714b72": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "In addition to volume status a",
+      "sha256": "444f87f47baf087c57923c0970b1ab48eed261f7098d963cbb95d4724890549d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 345",
+          "firstSix": "osmosensitive neurons and AVP release including",
+          "sha256": "0f49e12dd6c8817340e2f68e32a5d7e92b34cadbea1431ed643f5334a76994b9"
+        }
+      ]
+    },
+    "study/H56s/sentence/ca42d628dc3ad5e5ecc3@ca42d628dc3ad5e5ecc33a73fe407bda2eb0370edb70265dbe840b522826889b": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The excretion or retention of electrolyte-free",
+      "sha256": "a279195a66047907f0535f759b887e916a5c9031be2c9027db9efecc85b77f33"
+    },
+    "study/H56s/sentence/aa236205b56e399fdbe2@aa236205b56e399fdbe2bef4a3ba6cff56287cf77e0bad9e3f9624089411b846": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "AVP acts on renal V-type receptors",
+      "sha256": "11680c96539933ea2320950471035f158aa5eccb6e435103a64d5b52d0a6ce55"
+    },
+    "study/H56s/sentence/67317e2e3f172e2badc8@67317e2e3f172e2badc8485e8bccbc3747a3ba06630733fb4686e89540166120": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The AVP and PKA-dependent activation of",
+      "sha256": "d507b97caf02809ada2f814dd68a8888d898d254e7e85c04854dd27002513024"
+    },
+    "study/H56s/sentence/142e3bde648a2c1e1670@142e3bde648a2c1e16703566f56defda217dfd2744afc94f25039d5948f1c622": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "AVP-induced PKA-dependent phosphorylation of the aquaporin-2",
+      "sha256": "fa4ee96ab6adeb9e25f5efeda0fc20272a4fa484e0aa721a4cf6899b35e1a3ea",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 345",
+          "firstSix": "Cytoplasmic vesicles carrying aquaporin-2 AQP water",
+          "sha256": "d591fbc240fc507343c626c4dca40bef41803e1c6aea366d121b19b1a290efe0"
+        }
+      ]
+    },
+    "study/H56s/sentence/14e1d2bdcb72419abb2a@14e1d2bdcb72419abb2aec34c50512af72813201da82719d699e57680f1e1bbf": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The AQP3 and AQP4 water channels",
+      "sha256": "2ad29883e950688a77682391d493fc34e77b88cc14bd1d7c0fc5277171036e13"
+    },
+    "study/H56s/sentence/c36c22a78b6208fae12c@c36c22a78b6208fae12c18816d0bd2b2d181077e9792fb909476261383116fb6": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "Under antidiuretic conditions with increased circulating",
+      "sha256": "f7b965e81654778b26d73f1c6097cd72c299b68a2c67477975fd8730e677a88c"
+    },
+    "study/H56s/sentence/f7279468fde7408b5e2e@f7279468fde7408b5e2ecf1198598c9192cd80ed5927ffccd0722d836e6a66c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "In the absence of circulating AVP",
+      "sha256": "e085c4d22b4f4eac5acc27db7aeb22115b39852cb966103fea510470df208fc5"
+    },
+    "study/H56s/sentence/bf0c1e04609547caff45@bf0c1e04609547caff4558963d9ebbf413a35e5be4c6796167a0a192d20d72a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The TALH subsequently reabsorbs another 25-30",
+      "sha256": "020a6719209fc320c01f3eec78ba5e8dab8e2122f38572fb55846764cc8986fc",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 345",
+          "firstSix": "The thiazide-sensitive apical Na-Cl cotransporter NCC",
+          "sha256": "d960013a2060d7984381920075a6d056fc36451ba6dc9e8d776ec9cf3f7f6760"
+        }
+      ]
+    },
+    "study/H56s/sentence/f68c42e3932d408d9eab@f68c42e3932d408d9eab215c545dcf60f3b310abed1e64f6103b78e9ef1ed644": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "On a quantitative level at a",
+      "sha256": "5400a3f7ad9ad67ed420abccc54d0487e7e9be8c7b6b7e5a234a289b67ba0ad8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 345",
+          "firstSix": "This is equivalent to 1.5 kg",
+          "sha256": "20b25d4441f8eb9e3b0ccf8c7134f34df39953793ff33a349df9180d01bf751b"
+        }
+      ]
+    },
+    "study/H56s/sentence/6ec736efad2c10f2f523@6ec736efad2c10f2f5231227560a18c0b2f896a829c260f7495381ca8cec63d1": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "AQP23 Approximately two-thirds of filtered Na-Cl",
+      "sha256": "2c1d763cea00a5b6fcd6cd49102bc21e9f7fd0881d19e503820314e2ee9a3f02"
+    },
+    "study/H56s/sentence/a05d0c65a6ecced05e29@a05d0c65a6ecced05e29aac1171729f78013cd5ea7a66f287e2cb85786474bae": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The TALH subsequently reabsorbs another 25-30",
+      "sha256": "020a6719209fc320c01f3eec78ba5e8dab8e2122f38572fb55846764cc8986fc"
+    },
+    "study/H56s/sentence/b1438511ec1c066baaee@b1438511ec1c066baaee816d5c074c8041827bb6149f97175c911438b449cfbb": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The TALH subsequently reabsorbs another 25-30",
+      "sha256": "020a6719209fc320c01f3eec78ba5e8dab8e2122f38572fb55846764cc8986fc"
+    },
+    "study/H56s/sentence/02ec43a391a40dd03390@02ec43a391a40dd0339043df5a3433e7b7153ef4d570ac0cd5523d40530c1960": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The thiazide-sensitive apical Na-Cl cotransporter NCC",
+      "sha256": "d960013a2060d7984381920075a6d056fc36451ba6dc9e8d776ec9cf3f7f6760"
+    },
+    "study/H56s/sentence/5c3e77276bab8cfb4ba1@5c3e77276bab8cfb4ba12afe44c90be4a04a45d57bf78fafe2c54241ae700673": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "The thiazide-sensitive apical Na-Cl cotransporter NCC",
+      "sha256": "d960013a2060d7984381920075a6d056fc36451ba6dc9e8d776ec9cf3f7f6760"
+    },
+    "study/H56s/sentence/f6f6e7fad0ed556e7a14@f6f6e7fad0ed556e7a14a322a31de868f4271ad8207bd386a4531f1777a57a4c": {
+      "source": "Harrison 22e",
+      "locator": "p. 345",
+      "firstSix": "Principal cells in the CNT AQP2-4",
+      "sha256": "5375494ec26ba6220616b0fe459061b286cc9b0cb0011358e236c4682a662fc8"
+    },
+    "study/H56s/sentence/ec060a8acd5bf0893058@ec060a8acd5bf0893058fc058f43c91ed5df7c79ffb903d826300c83597d4b40": {
+      "source": "Harrison 22e",
+      "locator": "p. 346",
+      "firstSix": "The absorption of Na via the",
+      "sha256": "4862c7e92de2bbaf3a9a43f47e4e405005f5013a5ccba4c200c1e53976767801"
+    },
+    "study/H56s/sentence/3d933478c751d9b2ace6@3d933478c751d9b2ace661bbc96ee5ff565b3dc5493d799c39e0c9bfb6a6c576": {
+      "source": "Harrison 22e",
+      "locator": "p. 346",
+      "firstSix": "Transepithelial CI transport occurs in adjacent",
+      "sha256": "046d63cc1718a01f173b3cc0832fea45744ba74968871428b4be3d39681d30ba"
+    },
+    "study/H56s/sentence/3b3d7a2130f146d8ef1d@3b3d7a2130f146d8ef1dbd050e2a7264076693f9dd0ce895ee49015c591e3e32": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "TREATMENT Hypovolemia The therapeutic goals in",
+      "sha256": "0a3c603360422dcbfb2d625f90dd31906190a684f2ecaae32274a20ceba1f01f"
+    },
+    "study/H56s/sentence/803dadc512d240dc1372@803dadc512d240dc1372b709355c459d0ada3dae8ab5187458422ee1a4ddafd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "On examination diminished skin turgor and",
+      "sha256": "34e79e46a8368c8fdc64aa44cfa6483ce6ecc3f9e831009edc3cc59363b9f4b6"
+    },
+    "study/H56s/sentence/540d27ade682b52bb4f1@540d27ade682b52bb4f1c0a6dcbd080cbdedbc9baed0eefdffe4ff5f9d6dc88d": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "On examination diminished skin turgor and",
+      "sha256": "34e79e46a8368c8fdc64aa44cfa6483ce6ecc3f9e831009edc3cc59363b9f4b6"
+    },
+    "study/H56s/sentence/8e5067a73b68e799568d@8e5067a73b68e799568ded34d9ef5287769591e7c6caa671667f12e335e1f785": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "On examination diminished skin turgor and",
+      "sha256": "34e79e46a8368c8fdc64aa44cfa6483ce6ecc3f9e831009edc3cc59363b9f4b6"
+    },
+    "study/H56s/sentence/c7271be97b4a3d2d5c6a@c7271be97b4a3d2d5c6ad556052e0459dbff7d4f79b38f562edd47e7ac1bab0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore the urine Na concentration is",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+    },
+    "study/H56s/sentence/a38db2d2f9400f2d5876@a38db2d2f9400f2d587653932549cdfa5c4ce5ca5d4f10d9d6ea24be87c0ce53": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Therefore the urine Na concentration is",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db"
+    },
+    "study/H56s/sentence/8920aa0150cd552ff275@8920aa0150cd552ff275cf9790ea0c88f05815d106d487d547c438c87dba211a": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "The urine Na concentration is often",
+      "sha256": "27c4524254e17937180e9ba0387408a03778a5ed4edd85f34702d9ae2d8ebc63"
+    },
+    "study/H56s/sentence/2b9ff9a911dcffa0a4f3@2b9ff9a911dcffa0a4f3401aa6543b1a299df8412f88f9e7393b69238313fa8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "TREATMENT Hypovolemia The therapeutic goals in",
+      "sha256": "0a3c603360422dcbfb2d625f90dd31906190a684f2ecaae32274a20ceba1f01f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "More severe hypovolemia requires intravenous hydration",
+          "sha256": "1cdc2a27273758be0568efc073c6010c5aa349a9e932b3be1e6ea71b15a08ca1"
+        }
+      ]
+    },
+    "study/H56s/sentence/00b68b8112bb21ea9c25@00b68b8112bb21ea9c251e0e6cb542910cbe6226eefd5fd492a36ffb2bb216eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Isotonic normal saline 0.9 NaCl 154",
+      "sha256": "dd18644971b8b239df623ffad91eea49456cd5ed083e6488d2e26302fa1db6bd"
+    },
+    "study/H56s/sentence/1f4db3d81a3fb000b711@1f4db3d81a3fb000b7112b1287a3c94fa2245af1c5ae663ab00630825b035696": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Isotonic normal saline 0.9 NaCl 154",
+      "sha256": "dd18644971b8b239df623ffad91eea49456cd5ed083e6488d2e26302fa1db6bd"
+    },
+    "study/H56s/sentence/afe59480cc80a49929ec@afe59480cc80a49929ece39660b60514e462d090207843bc665fb9573b7304aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Hypernatremic patients should receive a hypotonic",
+      "sha256": "4e519de480c0d390df64c3fdb705aa8f1e81ff2e67049f07d12b4823907b6acf"
+    },
+    "study/H56s/sentence/a0869049520a881c9afb@a0869049520a881c9afbee94356c20739219bba1e623398226519a4073f27d33": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Hypernatremic patients should receive a hypotonic",
+      "sha256": "4e519de480c0d390df64c3fdb705aa8f1e81ff2e67049f07d12b4823907b6acf"
+    },
+    "study/H56s/sentence/c4efd842137a1667d745@c4efd842137a1667d745de554bb619a5ebeef22cb7ecd4eacc8b7641c99dddb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Patients with bicarbonate loss and metabolic",
+      "sha256": "abf48d4a8d0bda45ab399773beb47c3478d7ea801d84635d4c5d42167c386ecf"
+    },
+    "study/H56s/sentence/d70c039b7be46fca95e3@d70c039b7be46fca95e3997724cc5964f36b6988d590bad6dd858f977efc0dc9": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Patients with severe hemorrhage or anemia",
+      "sha256": "9b7809be11f2a32110291f37cadb092ff87cc6031578f776873d4a86bd8dc2f9"
+    },
+    "study/H56s/sentence/f690eae7afaa2f295b52@f690eae7afaa2f295b522ec6e9bb4f824a21fcf7c3a25fe78961c9c4da20896a": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Patients with severe hemorrhage or anemia",
+      "sha256": "9b7809be11f2a32110291f37cadb092ff87cc6031578f776873d4a86bd8dc2f9"
+    },
+    "study/H56s/sentence/5ac11496ba626b28e333@5ac11496ba626b28e333b2d9005e13c44acd5ef5997165282512f1d1803ab11b": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "E HYPONATREMIA Hyponatremia which is defined",
+      "sha256": "e31f104b7679ed4cc24b2e730df2b4adfa9d91114747750640c4702ab5fa18ed"
+    },
+    "study/H56s/sentence/437a268d403857ee75b3@437a268d403857ee75b30ffeac1728a91f285cd74b30c8f18141c46d0058e7e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "E HYPONATREMIA Hyponatremia which is defined",
+      "sha256": "e31f104b7679ed4cc24b2e730df2b4adfa9d91114747750640c4702ab5fa18ed"
+    },
+    "study/H56s/sentence/b2b551f3688ec04e9662@b2b551f3688ec04e9662bf58111a993d3c9a10133819dd2eb7cfa4bd11a32255": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "This disorder is almost always the",
+      "sha256": "a49398c89ddb3275223b927f41c508b3c5708e7111914516813a92af7450f151"
+    },
+    "study/H56s/sentence/150c5aa0c685e86a9757@150c5aa0c685e86a9757eb949b3e557aa8dc7a15751a320a593a04be46c27332": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "This disorder is almost always the",
+      "sha256": "a49398c89ddb3275223b927f41c508b3c5708e7111914516813a92af7450f151",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 349",
+          "firstSix": "Patients with hyponatremia due to low",
+          "sha256": "8669dcd3183b2b8e2639b4b25672aa6f572b90fd01ce75f1707ba569481aa62b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "A urine osmolality 100 mOsm/kg is",
+          "sha256": "3c1d2a6eb389373bf21f523f924fa2bd82c1357e10531ddbf9e4b45f836bd117"
+        }
+      ]
+    },
+    "study/H56s/sentence/6ec9ce47bca07d5b471a@6ec9ce47bca07d5b471a1db5f9f2dd0a6c03bfe9147509e35909e35bfa9a1a91": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "This reduction in intracel lular osmolytes",
+      "sha256": "6a0eda591d7be66c3e52dbed41fcc6c08b7e2245e6941c5a1301f0e25d5e9926"
+    },
+    "study/H56s/sentence/0cc4eda856654fe5342f@0cc4eda856654fe5342f6f40aea5e53cbb84058415253bd474bcb1c21037a592": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Even patients who are judged asymptomatic",
+      "sha256": "5d3b8bb808e28bc0356ce25a5759ceb387d3ad1a2065864209200b490d5dfe97"
+    },
+    "study/H56s/sentence/a5c722318d95dff96ef2@a5c722318d95dff96ef2ee2d6837d1b0cc638247710916618278e0c3ebf31584": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Even patients who are judged asymptomatic",
+      "sha256": "5d3b8bb808e28bc0356ce25a5759ceb387d3ad1a2065864209200b490d5dfe97",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "350 notably chronic asymptomatic hyponatremia increases",
+          "sha256": "5a1c57cd6a126ada631dbf7d202ead32042753b62a14bd8ce1594dbe09bc8af0"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Chronic hyponatremia also increases the risk",
+          "sha256": "9b090a62b6614e1c32d0a7f770a40e6bacf0bffa5cf5794af0393a992f8a1db6"
+        }
+      ]
+    },
+    "study/H56s/sentence/7ca11a32f723ae64067b@7ca11a32f723ae64067b77d032f86c6891943417ed9eda8b3340bd83887eb5a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Therefore every attempt should be made",
+      "sha256": "7a28b49a366a137cd07b9aeafba4673405c0d15256aa5388b0f86cfc4d6a9445"
+    },
+    "study/H56s/sentence/79830b9b5d1b9b8ee6c4@79830b9b5d1b9b8ee6c4c70aa0d2a5862e998ec646166579c9401a5d1c6ef5de": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Laboratory investigation should include a measurement",
+      "sha256": "73998819c690aa1a8f557d1a7f81d5ae4caab8bdcfc05e5bf697a111528a8885"
+    },
+    "study/H56s/sentence/aa7c04139a2bed0fc7d4@aa7c04139a2bed0fc7d42f2828131e523a76b512ee3856084f3343148b6c8677": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Laboratory investigation should include a measurement",
+      "sha256": "73998819c690aa1a8f557d1a7f81d5ae4caab8bdcfc05e5bf697a111528a8885"
+    },
+    "study/H56s/sentence/e29c1ce76bf1aa746527@e29c1ce76bf1aa7465272324c1b697d8cffc56db14c6134fd0a89694000088a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The measured osmolality should also be",
+      "sha256": "eedeac5d860b29210593956c851857efa56d35cd996fc4aa7038f54494893632"
+    },
+    "study/H56s/sentence/ad72fe912bc1bd8c940e@ad72fe912bc1bd8c940e674d26802b156198a02c3c6cdded8ae30dc835d684f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The measured osmolality should also be",
+      "sha256": "eedeac5d860b29210593956c851857efa56d35cd996fc4aa7038f54494893632"
+    },
+    "study/H56s/sentence/e10beb2fcfd462cc93da@e10beb2fcfd462cc93da4ee0be55f0d0a0de75e716a716aad9e0818a8c1b8401": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Most clinical laboratories measure plasma Na",
+      "sha256": "fdcc8e43a3ca2341541a1b2cc729edb5417b379af5fac3501cbe92542f381875"
+    },
+    "study/H56s/sentence/2bfb0892415b6f57e2b0@2bfb0892415b6f57e2b0f7b6c07c6634d4d3cc8b99a9d9f2f0438a1b5b3ad2fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "This correction factor can be inaccurate",
+      "sha256": "37b735b4986b7ce82272e8b72889b4c748141541f43609e3caefe2369120a61f"
+    },
+    "study/H56s/sentence/c82d340d187b24785a86@c82d340d187b24785a86e59d66df5c1fd50d946b4464d5182919100c52f0b0ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "study/H56s/sentence/8d61775c0613676887cb@8d61775c0613676887cb4fb589fa0834b5f31b413ec1e1c0305906e48ad15ac6": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "study/H56s/sentence/5568c055e4c5e6fd9963@5568c055e4c5e6fd99635cbce5f81a2bdb920c27de8a599400155b784b0ab4a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "study/H56s/sentence/893860c217cd25ff4b88@893860c217cd25ff4b88328f5ba6a4838e43a559aac67d5cca35562c869fb583": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Acute symptomatic hyponatremia is a medical",
+      "sha256": "ec8c867bda538c1fdd8d3ea3a6552f857847a675b02a901fd69af0bf2e4fa9c4"
+    },
+    "study/H56s/sentence/1b1bfb803f51d3338200@1b1bfb803f51d3338200e5acde9b5cc112b89a26fed3fcaaf9990b6f7818c5fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "This reduction in intracel lular osmolytes",
+      "sha256": "6a0eda591d7be66c3e52dbed41fcc6c08b7e2245e6941c5a1301f0e25d5e9926"
+    },
+    "study/H56s/sentence/da461e3acfea96dff110@da461e3acfea96dff110737a0f51818170754959949e76b5799e83ba7da3e0be": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Women particularly before menopause are much",
+      "sha256": "db57c597fd6df7173a1ee6ffd6d2533c1eae2464fcba22f872d7811f7d0b6e6e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 349",
+          "firstSix": "TABLE 56-2 Causes of Acute Hyponatremia",
+          "sha256": "7c01df96cb3c64062ac4128d4f8e7cb0169cdf462e5e8dfcead0b37cfc205b23"
+        }
+      ]
+    },
+    "study/H56s/sentence/46243e8231ac380b3585@46243e8231ac380b35858aaa31a208cbd2c01343444ea4f333c731aee16a762d": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "However severe complications can rapidly evolve",
+      "sha256": "d3f53a41be57fcaae06d9b2453b0b1900e89542b5385653c39e4b6fb739a19da"
+    },
+    "study/H56s/sentence/8f7eb006ae5cf93dfb79@8f7eb006ae5cf93dfb79ec7e8cf01411dd1a254dd5257e5b668f51b0c269aa56": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "A bolus of 100 mL of",
+          "sha256": "f077a34f02882e288471e9cfa677b0520e31294ce92d29f6cafa391ca73b600d"
+        }
+      ]
+    },
+    "study/H56s/sentence/0ff1ac890f905f8b52ac@0ff1ac890f905f8b52acbd9ac75d9a3c5960a272e85aa03fb2d45131e1afaf99": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "A bolus of 100 mL of",
+      "sha256": "f077a34f02882e288471e9cfa677b0520e31294ce92d29f6cafa391ca73b600d"
+    },
+    "study/H56s/sentence/653d01a28ec021dc5005@653d01a28ec021dc5005ef447d09ddfe70c3611fe7efae751e95b8569653673f": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "study/H56s/sentence/5e1b03be6383d84596e1@5e1b03be6383d84596e1d39075f4920f827b0d31c75960a2723a33711ab2d373": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Regardless of the method used to",
+      "sha256": "b5d4fe2578a1545a09a8e11020a23d9623ba7610ebb70980c71be11f95d8dbbd"
+    },
+    "study/H56s/sentence/82c05760dcbe7a95d4c9@82c05760dcbe7a95d4c9edd13f90cc6c40e79e36cd17c90b51ae568798cf21fb": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
+    },
+    "study/H56s/sentence/e24857bf16a9d8f8d5af@e24857bf16a9d8f8d5af4ab318519f3b6204981b3c549f1bac392432d55e91c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "A bolus of 100 mL of",
+      "sha256": "f077a34f02882e288471e9cfa677b0520e31294ce92d29f6cafa391ca73b600d",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "We recommend prompt i.v infusion of",
+          "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
+        }
+      ]
+    },
+    "study/H56s/sentence/1c6cc69aae7741732522@1c6cc69aae774173252256aecf2335cc046a8ae3dd4b06a8037e3f5133cf9d44": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The traditional approach is to calculate",
+      "sha256": "21956e8f2ca7ec93c8104f6bd839a93ea6e9599b32c6662c1ed5034eb0d365e4"
+    },
+    "study/H56s/sentence/509ccd70ba1b6a08c795@509ccd70ba1b6a08c795d8477b8d58894a5a79fab8c0fba47fbeae7d7378a729": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "Normocapneic respiratory failure in this setting",
+      "sha256": "62f51fb6817c77ac97dab2e060e6432345629b9e2f21e1b090df31bffde6cf72"
+    },
+    "study/H56s/sentence/253bfdd34a8c8148065c@253bfdd34a8c8148065ce1d7166e2b3bd2b49c2f7d2b0683d50881a73131422a": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The administration of supplemental oxygen and",
+      "sha256": "31a3aed2e314b848615d56272df208cf32948db5cea5336393f2f99a9ee49b8c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "Intravenous loop diuretics will help treat",
+          "sha256": "4cd87c6e3d0f5a865d3e7494cad77e0ef2805d23e2a96695b16331969098020d"
+        }
+      ]
+    },
+    "study/H56s/sentence/9229078a60175dc097b4@9229078a60175dc097b4dc2689febaa95a8136fe616a9b1c9ba98c11a2bf92bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "AVP antagonists do not have an",
+      "sha256": "0de039ff0fae0125fdcf7eafcd3912f772240f34a4f724398f86690c106edd58"
+    },
+    "study/H56s/sentence/a033e4c0c5547e1b30e0@a033e4c0c5547e1b30e06ee537c19ba6db2efe51ffa1f996d660f04ec70752a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "This reduction in intracel lular osmolytes",
+      "sha256": "6a0eda591d7be66c3e52dbed41fcc6c08b7e2245e6941c5a1301f0e25d5e9926"
+    },
+    "study/H56s/sentence/9b2032dd1b58443cdc38@9b2032dd1b58443cdc38d0ab707ee21936327788087e4c1648ee1a1b967dc19d": {
+      "source": "Harrison 22e",
+      "locator": "p. 349",
+      "firstSix": "This reduction in intracel lular osmolytes",
+      "sha256": "6a0eda591d7be66c3e52dbed41fcc6c08b7e2245e6941c5a1301f0e25d5e9926"
+    },
+    "study/H56s/sentence/d0b473e7585b68d8c611@d0b473e7585b68d8c6119c72aca69ee1e4ec3d5bc47f702969b6dc172461e957": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Overly rapid correction of hyponatremia 8-10",
+      "sha256": "c0ccdfbd4d8ee4668c1836ad9c27c1e2577fbf7d233af00ff3ef33e67f0b5633"
+    },
+    "study/H56s/sentence/1c60ac3278509948a009@1c60ac3278509948a0099cb77040e9bb596e412802ccf896db389ac4f1e18e47": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+    },
+    "study/H56s/sentence/1a6e538e089cc069f526@1a6e538e089cc069f526e927c9b5d5b6b0de4ed738c610d1f2fecb5020735836": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The goal for treatment is to",
+      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+    },
+    "study/H56s/sentence/2bbfa0fef4ce8bfec139@2bbfa0fef4ce8bfec139abae2ae31b919a753c5442446570b1a11d97ad36bc0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "However even appropriately slow correction can",
+      "sha256": "6d19b0b9fb74ee5877016a4486a443d4ea74bf70834b40bb6dc0817ce0b09f20",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "The rate of correction should be",
+          "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+        }
+      ]
+    },
+    "study/H56s/sentence/bcdd24e3cf75d1c861ef@bcdd24e3cf75d1c861ef6ee8080b9c347898d76a81de976573ebc34c369030a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Overly rapid correction of hyponatremia 8-10",
+      "sha256": "c0ccdfbd4d8ee4668c1836ad9c27c1e2577fbf7d233af00ff3ef33e67f0b5633"
+    },
+    "study/H56s/sentence/ff471979c538d6781d44@ff471979c538d6781d44dcc4be394fba2942e655f988d935ae32337f5477a5fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "The lesions of ODS classically affect",
+      "sha256": "c1487227cde602d4a65ada543411f5a77da0860a57ddff222fd5798afc5e3e69"
+    },
+    "study/H56s/sentence/97ddb533c89f80f12dcf@97ddb533c89f80f12dcfe6b1f42ef99bdc4432b15339f4f2b2e423eb66c31ad2": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Other regions of the brain can",
+      "sha256": "ce6cca2e404c2cf98aa1df2d348d46ad04cefad4a81491b552a69cb1dd57e3a5"
+    },
+    "study/H56s/sentence/6ed7c155ac4d54554fa2@6ed7c155ac4d54554fa22c7bb4b147b99ee98f0b25097b739b2a29e558d1386b": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/b9e51b73199dec03eff7@b9e51b73199dec03eff7b31dc268b4fe627c4ed7e4bf591676ee38d577e2d543": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/e9965cbef968b2be5089@e9965cbef968b2be5089cd566aa923ef696f0f640527809f42473903591e512a": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/9ca41384bc5a562651ad@9ca41384bc5a562651ad33f1b3a1267507b83815992cfffba094f24d4be893aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/fb746c8199537fed1a98@fb746c8199537fed1a983ada44cf519bc73e6c23d13b11c23f2973213694004a": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/0573d6879cc1e13bcd15@0573d6879cc1e13bcd152075d1dd2e12a3d35dad100a88b117832d8addd5e4be": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The urine-to plasma electrolyte ratio urinary",
+      "sha256": "ef3ec03872f2ba8d39140d4043e494c9efafdb5a7a896656401da53bc36c1e7f"
+    },
+    "study/H56s/sentence/336b92223b4ea6f572b7@336b92223b4ea6f572b79ddd736064e52f299744500fa3dbd7242b8069e4d5ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In hypokalemic patients potassium replace ment",
+      "sha256": "bafeff1ced8b189c437759f73588d22380700989e64632ee53c92ef9a2263943"
+    },
+    "study/H56s/sentence/6415cc901674296b2a54@6415cc901674296b2a548958d78e2e5cca08825619aa5d161004cd4bebcab0ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In hypokalemic patients potassium replace ment",
+      "sha256": "bafeff1ced8b189c437759f73588d22380700989e64632ee53c92ef9a2263943"
+    },
+    "study/H56s/sentence/4b38582002491b905f0a@4b38582002491b905f0a42e8ce69a55b7f75243036584d9114d001d5fb0071f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Patients in whom therapy with fluid",
+      "sha256": "af0281621aa9794c684647a238ea382be2a37fbe926c044a7b71c2345e7a62e4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "Some patients with SIAD initially respond",
+          "sha256": "53bafdbf3d932ddd07046072f22fee29a4f86d79d78d2088d57b530d6b1f42cf"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "If avail able palatable preparations of",
+          "sha256": "2539af3af2a49bce70b99f25f1b277ee6e8f41dcf6fc907f0536c5994b3a55f8"
+        }
+      ]
+    },
+    "study/H56s/sentence/1fa5433ca1e96ba822f8@1fa5433ca1e96ba822f8152fbe191a56aaf4bf4f95a06c5e91621937b885e350": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "If avail able palatable preparations of",
+      "sha256": "2539af3af2a49bce70b99f25f1b277ee6e8f41dcf6fc907f0536c5994b3a55f8"
+    },
+    "study/H56s/sentence/7fd5312c15526eb85ad0@7fd5312c15526eb85ad040036c6c20cbc7870a3666ee5cdfdd780c6510b8869a": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Demeclocycline is a potent inhibitor of",
+      "sha256": "82388b758b6f17662f3373562f52014d23ca280ceffbe1f4995853ec535d916c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "GFR due to excessive natriuresis and/or",
+          "sha256": "dd827132ce50e289cd6db1d5aa7c90e9642dbcbfb606ccec9d22b2de7cb4dad4"
+        }
+      ]
+    },
+    "study/H56s/sentence/bd6a5d220516f326816c@bd6a5d220516f326816ceef2399c04e41153f0a931d78e4dc4a7205c4e76be14": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Most of these agents specifically antagonize",
+      "sha256": "d78c5420cee1b4e00cc5cb709d155c0b3c896c42ff0be9bb88d6241b652488c8"
+    },
+    "study/H56s/sentence/3ee8dad0259d53c7e1ea@3ee8dad0259d53c7e1ea8f060ece76390097c24585e8b66beb405c4a63299763": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Abnormalities in liver function tests have",
+      "sha256": "902824350bb193d97b6832562545873df0152286b486c2876de110a5bab90270"
+    },
+    "study/H56s/sentence/7a8e172326ea5d9dbfd5@7a8e172326ea5d9dbfd55cc9698d87a9737e543c2e3e28cdd966381189210431": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Conivaptan the only available intravenous vaptan",
+      "sha256": "447ebf34d9eaa0c7003bf094d21a23ad0a2e43607b5d35d14a7633afced3a865"
+    },
+    "study/H56s/sentence/b06153d5f375ca392f07@b06153d5f375ca392f0793a67b99d782620f67619d231f1462b890a312074009": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Therapy with vaptans must be initiated",
+      "sha256": "176f33e78a21b5ddc2b4de711f4897a6fece5c3e37bcf559cbc4fb456791aea4"
+    },
+    "study/H56s/sentence/7001c16ed0567a6eaea7@7001c16ed0567a6eaea768bc7b619e8885e1933990abcca6993970cb90f04c0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Approximately 10 of patients treated with",
+      "sha256": "1cffb088ec39e950c4a471ba558ef4e00b40979f0da4fddc5db636abf975dc2e"
+    },
+    "study/H56s/sentence/2fe04bd2e4c8bc2e30d6@2fe04bd2e4c8bc2e30d6b94cfc51c11bb0afa6c40b117aa79688aff098b84da1": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Although approved for the management of",
+      "sha256": "f30a915c31d3688ac9738c621ef316fbce7f47b3e6e3cb70901b6e021b77e4fc"
+    },
+    "study/H56s/sentence/c038dd2ba3acf3d86c5a@c038dd2ba3acf3d86c5a535635aad57b9885eb2e3e21f35383dcdb3e4a181466": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In the event that the plasma",
+      "sha256": "44504b5f31d1b7635f7c2a5a3e44de0e2caa0df27debf6e59ae31480a0c22370"
+    },
+    "study/H56s/sentence/7f3b7bb608d54873c7d8@7f3b7bb608d54873c7d8fede5cb8dc89891e62cf0b4d77b6fcb1f4c854dafc6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Overcorrection of the plasma Na concentration",
+      "sha256": "941594cb3f60ed0c6baa6df0a639392828e065400d625e5d8622304261ebdd7a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 351",
+          "firstSix": "Notably patients with beer potomania have",
+          "sha256": "ff36fd75b1560aa0b8be62d5bd02671f76a21a12acb30ae0a01d51dec6f9b388"
+        }
+      ]
+    },
+    "study/H56s/sentence/d9fcf3d08d9cd50e8675@d9fcf3d08d9cd50e8675ed08b15a1a4b51223d038efcc172da7a2fe4f845ff28": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Overcorrection of the plasma Na concentration",
+      "sha256": "941594cb3f60ed0c6baa6df0a639392828e065400d625e5d8622304261ebdd7a"
+    },
+    "study/H56s/sentence/80210ff96793a6f06d29@80210ff96793a6f06d291adb30dcbd6617a0abea0f107da0b2f2c63f3e79a1a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "In the event that the plasma",
+      "sha256": "44504b5f31d1b7635f7c2a5a3e44de0e2caa0df27debf6e59ae31480a0c22370",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 350",
+          "firstSix": "Relowering of plasma Na concentration after",
+          "sha256": "257e168efbd11792a37f4059831ac1c2e796e688bf7d10394864bc3549211b30"
+        }
+      ]
+    },
+    "study/H56s/sentence/eaf823be20c6ea9e41c3@eaf823be20c6ea9e41c3084ee071e998b0b804363175faaebfa260dd87ced936": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "352 z i w sasvasi JO",
+      "sha256": "62ee9d02f4b299a5a15fca1f64cc2b5617b1a0fb376884e24a0a13d69513e9d9"
+    },
+    "study/H56s/sentence/70f0fd5e19df6b1b61e4@70f0fd5e19df6b1b61e42fa2621079264403eee7586a68a86fb88c25c0c677ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Elderly individuals with reduced thirst and/or",
+      "sha256": "e40b91aedf9135b20e7dcf1607fb9cf1427444e071e371fcf06fe3688473ff4c"
+    },
+    "study/H56s/sentence/08f385339287141347b2@08f385339287141347b21b9095c0af668a5298c5995c257e2c7fa1b6d5ea2b28": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Elderly individuals with reduced thirst and/or",
+      "sha256": "e40b91aedf9135b20e7dcf1607fb9cf1427444e071e371fcf06fe3688473ff4c"
+    },
+    "study/H56s/sentence/9456da9f12dd69f6228f@9456da9f12dd69f6228fa5a85070b902ed132ad22bd6920ccf9eb277414320a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "E HYPERNATREMIA Etiology Hypernatremia is defined",
+      "sha256": "a5c5a673bd79706f4a35791c229ea424bd7b85845b58e1f045bdf3e0c05a6471",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 352",
+          "firstSix": "Considerably less common than hyponatremia hypernatremia",
+          "sha256": "a77243c084ad90e6a5728e8fa4531d096601bb75b5d51534b3716f358684f16c"
+        }
+      ]
+    },
+    "study/H56s/sentence/c9295399c8fee0d887db@c9295399c8fee0d887db83a5ccb9bf92cdf5db10421aff309a42f05d38f952df": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Considerably less common than hyponatremia hypernatremia",
+      "sha256": "a77243c084ad90e6a5728e8fa4531d096601bb75b5d51534b3716f358684f16c"
+    },
+    "study/H56s/sentence/b3989dec742f84643662@b3989dec742f8464366217b5a8d8e2b2a1886d2917774ed64e1295d5f3120d1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Clinical Features Hypernatremia increases osmolality of",
+      "sha256": "8db6933a73a8fa4d84fd2926b512e01a3c0dd7845a56481292bb2afd6df9815a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 352",
+          "firstSix": "Altered mental status is the most",
+          "sha256": "6206b9a2143c21efc04f97355bdc2786d1c23692fbecd09716a9ab99149eeea5"
+        }
+      ]
+    },
+    "study/H56s/sentence/f30150be3a812c22b20b@f30150be3a812c22b20b33f3404dccfb4e45171581b82562b79d3644c7a47eae": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Brain cells accommodate to a chronic",
+      "sha256": "1b72af8514f32baf7f802fa7dfa463080bef86750aad5b48856808eed190a4e7"
+    },
+    "study/H56s/sentence/9b722f05a7e7529c90c1@9b722f05a7e7529c90c195d20638d8945afd0972a913c0cd33d19495159f58f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Osmotic damage to muscle membranes can",
+      "sha256": "88b686dea4e316c9e9ae7bd847df114150e83ac1ac858fae678aac3a8c6de70d"
+    },
+    "study/H56s/sentence/aa915392a46ac0cbfc93@aa915392a46ac0cbfc93f66c087c03457746c8faad398cca9cbd34cc8196d365": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Rarely osmotic demyelination may occur in",
+      "sha256": "ec1e42c50df5fa0f0d4cdaf2c204c906feb091f88499840f8e0d43580ac1c1ac"
+    },
+    "study/H56s/sentence/595d7d10adef2f8af97b@595d7d10adef2f8af97b0db5dabd3384b95fd7c285cfb3e3d491bcd64c103dd0": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "and/or urea then daily solute excretion",
+      "sha256": "72e3fe295678b62db5ed8c622090a95413642bd6fee3410482dc90b5007bec06"
+    },
+    "study/H56s/sentence/192c542669f0c993682b@192c542669f0c993682b685e0d4f505cec80c72eadc07eadbfd1ae867fef862a": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Common causes of renal water loss",
+      "sha256": "fd99ac4791548f84a867f661b1aa067134aa57bceb0ffa6be845b267fc76d00a"
+    },
+    "study/H56s/sentence/d506a10cf250d6133a1b@d506a10cf250d6133a1b69b3459ae6d1bb126f74361fa9298f55db782cdc4438": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Adequate differentiation between nephrogenic and central",
+      "sha256": "4b37dca7bc20d5b120305b806998c9ad021f383d74ea9651398a153074febdd6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 353",
+          "firstSix": "Their low urine osmolality will also",
+          "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+        }
+      ]
+    },
+    "study/H56s/sentence/f4edff656c0b34812009@f4edff656c0b34812009f2cc5f38921238b975b5f96b642e99e4f4bb68832945": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Therefore in contrast to polyuric patients",
+      "sha256": "8cac0aef7b64baf876040db8c06652c72c818a8807262ea5eab2ac3779ba83b1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 353",
+          "firstSix": "55 is unnecessary in hypernatremia indeed",
+          "sha256": "1f90be1eb22b84f2eeb078d28034ecdfc7413bf7dab788c48722ed98d3c81b86"
+        }
+      ]
+    },
+    "study/H56s/sentence/c286ab933e6c191e2238@c286ab933e6c191e223853b58c96e9f7e3fc79bf158c19d9f932404317b9892d": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Their low urine osmolality will also",
+      "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+    },
+    "study/H56s/sentence/abe6dc996629d497b7f5@abe6dc996629d497b7f572a0df73fab8bb2696418ffe2d71dffea089d3ae5260": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Their low urine osmolality will also",
+      "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+    },
+    "study/H56s/sentence/3f570b24c889d9dcd445@3f570b24c889d9dcd445b36eeb6878b7e31ee61034bdadbe408b20cd4e83df8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Finally gestational DI is a rare",
+      "sha256": "5d3ccf98d120d0d6d452abb14b96b2180780dfecb7281a99a891ca1f08c9d33a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 352",
+          "firstSix": "DDAVP is an effective therapy for",
+          "sha256": "16c7f766189737effafcbd688f9182858822428fdfc8cdb1813219b42bfd7ee6"
+        }
+      ]
+    },
+    "study/H56s/sentence/34a0ab4212763115e430@34a0ab4212763115e4305020267e228e4bea2d0776111a9d1725a350a00f2369": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Hypernatremic patients with NDI will have",
+      "sha256": "006c91fc3a04f21995a53d38f5a76e802fbd4320426441706624407ec02dc21e"
+    },
+    "study/H56s/sentence/f174d4f42af061feb216@f174d4f42af061feb2166bcaa89641da09a9e792373b1a5438509620a7d31a71": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Their low urine osmolality will also",
+      "sha256": "7f8bec355b34eb33ca8bcf02b04d26ae7fa0b0d8c4ffe9d77551bb9b16ae142b"
+    },
+    "study/H56s/sentence/5ae8586d5e18a85154e0@5ae8586d5e18a85154e03e9375c428433c8734b09974d881b6bff439175a0964": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "NDI is characterized by renal resistance",
+      "sha256": "43fb5dbbb5e387044854eafab7bf1c403325ba89f3e1996335ed05de46b69430"
+    },
+    "study/H56s/sentence/290d44804f67c0fe1319@290d44804f67c0fe1319769f86b5693deead4b34fd30d378be91a418843bfde5": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "include loss-of-function mutations in the X-linked",
+      "sha256": "306aba1084ae9a1dcda77934e05a980617425e624db107a798c7848f50f0a113"
+    },
+    "study/H56s/sentence/1ec86313c13047a4c889@1ec86313c13047a4c8897b0601d8b1afc6ce49b11c7b047d633f05730207ec26": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Hypercalcemia can also cause poly uria",
+      "sha256": "61840be30caa909d6261698f563ae20cb8c1758690e81da1002547acb157fc5c"
+    },
+    "study/H56s/sentence/9306f69a2fa4f99e17f4@9306f69a2fa4f99e17f4f111135d82d20b7f14a44c32aca541c673b8131e9580": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Another common acquired cause of NDI",
+      "sha256": "0094ae2aaa242ab7e5cc8e3a9c41948f5e93995d358a7a02c47089df602336e1"
+    },
+    "study/H56s/sentence/2279db2f1c05f95ea520@2279db2f1c05f95ea52000d9c96224a283e3ea8d22f986904a6e628714fd3f47": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Lithium causes NDI by multiple mechanisms",
+      "sha256": "0455fbfe369d9e89c7d80a1559eb688a22f808e63634fd42da9c2f379b346336",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 352",
+          "firstSix": "The entry of lithium through the",
+          "sha256": "48a87033d516ae6f0789c938180f3da198e8f05fc5a5ce170a43d6619dec3fef"
+        }
+      ]
+    },
+    "study/H56s/sentence/eac6c65ed06b656e729a@eac6c65ed06b656e729a141238fe9f875ebc3996aa1de3d5df243613d1fe8bb5": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "However lithium causes chronic tubulointerstitial scarring",
+      "sha256": "8c3335fba419ef578ab1dc35a09de5e6442c744f01291ccf67bce5214efbfac6"
+    },
+    "study/H56s/sentence/9bc9a1e1e196dc4e601d@9bc9a1e1e196dc4e601d6b7285db79507883f3c7faf6f1fa7dcfac5ad07d6304": {
+      "source": "Harrison 22e",
+      "locator": "p. 352",
+      "firstSix": "Several drugs can cause acquired NDI",
+      "sha256": "62c03156462b19ea1c15788ff32d6669e18d88608fdf8777005cc978cfcd463c"
+    },
+    "study/H56s/sentence/9e20e416ee7484a1f49e@9e20e416ee7484a1f49ebd54a2d4ff9025d2f7a2d31ddf53b76bea1481b903e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Calculate free-water deficit Na 140 140",
+      "sha256": "895beb1da2e0e0cf56cb14e0dcf680f48ad6ec99107937990fbdb870ab49010b"
+    },
+    "study/H56s/sentence/f7255a06ff5147bdd260@f7255a06ff5147bdd2605a4913cdd8481fd114e3a7a2c012e8e504b810c6b720": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Calculate free-water clearance C H.0 CH",
+      "sha256": "4e385e225bbd42bd2907f82bb2ba1f81be0170a5ed7f530b5553b82611e74ce5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 353",
+          "firstSix": "Calculation of urinary electrolyte-free water clearance",
+          "sha256": "eda13611491a996a3b00fbee85648d2bfe244c1e4dae16b1522d86529c5cb851"
+        }
+      ]
+    },
+    "study/H56s/sentence/f2c85202df8f6fd48393@f2c85202df8f6fd4839309dbb5cf2f3506019b27e02312933dc4fdd37f4d27fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Calculation of urinary electrolyte-free water clearance",
+      "sha256": "eda13611491a996a3b00fbee85648d2bfe244c1e4dae16b1522d86529c5cb851"
+    },
+    "study/H56s/sentence/7c25c33d17d8bb6d8b03@7c25c33d17d8bb6d8b03b42053edf6dcf70c097fbb78e242b721a349c00e33b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "10 mL/kg per day less if",
+      "sha256": "b33cf27116553c613933aaf4f3e26c128339cc152e256934c7a100b7940de0e5"
+    },
+    "study/H56s/sentence/12988360cf4d564dedd1@12988360cf4d564dedd15785a7b30c3df8624b1fa1371206f0cde135fe5b276f": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Ideally the plasma Na concentration should",
+      "sha256": "d9f329ea6798fd630091a078c3844233c24c30537d610b1fef1c77de853c7e59"
+    },
+    "study/H56s/sentence/392367a50c7df847bcc2@392367a50c7df847bcc2155be2e8fb3ed133dcdb6ff3e50779dc7b530cdb2ed1": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Administer deficit over 48-72 h without",
+      "sha256": "e7d580cae8dead7bd73528742f1b4655e2d4362cddd312a5bf55d48d98ec1a83"
+    },
+    "study/H56s/sentence/fcc684bc1ee7364c573c@fcc684bc1ee7364c573c2427a01bb78d8c76bfc85389af7c5e396059eae42f54": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Ideally the plasma Na concentration should",
+      "sha256": "d9f329ea6798fd630091a078c3844233c24c30537d610b1fef1c77de853c7e59"
+    },
+    "study/H56s/sentence/ee90218f50a6a641a631@ee90218f50a6a641a631adbe62f950acffebb4bdcc2ae098f9443d5fd0f7fb03": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Administer deficit over 48-72 h without",
+      "sha256": "e7d580cae8dead7bd73528742f1b4655e2d4362cddd312a5bf55d48d98ec1a83"
+    },
+    "study/H56s/sentence/eabb4727712f7d714508@eabb4727712f7d7145081ea65d391949618d2a5ea9ba026ff87ce580d94716ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Given that restricting the rate of",
+      "sha256": "b463272222948181d577888444c76289791fe27f958e90a27d36ea7ea7782141"
+    },
+    "study/H56s/sentence/c4dbd8baee07cb9b9bff@c4dbd8baee07cb9b9bff6e42d82d0a2d6ff954abc3a9be4a59c50c2fb2a5ab3e": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Water should ideally be administered by",
+      "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
+    },
+    "study/H56s/sentence/2983c450575268edbb74@2983c450575268edbb7472200401031d198b5d8226ea4df02cb6de0991011881": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Alternatively patients can receive free water",
+      "sha256": "79734d94b57a5683d57fcabd5fd9b997b2a6c6dee099ee895de766615af151e3"
+    },
+    "study/H56s/sentence/ea59d1d03f5e809b9b7b@ea59d1d03f5e809b9b7bd3a80361baa54100358075307604b1a122e7de5341f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Depending on the history blood pressure",
+      "sha256": "542aae6841deaa5f5c581a6bea6fcdc7493ae4922f7de5ada5ccf7ef3fa4b372"
+    },
+    "study/H56s/sentence/cfe8b2db3e4408675929@cfe8b2db3e4408675929330587a21855eacdbfdad0ff6ec07a4313cccab35d27": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Depending on the history blood pressure",
+      "sha256": "542aae6841deaa5f5c581a6bea6fcdc7493ae4922f7de5ada5ccf7ef3fa4b372",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Isotonic normal saline 0.9 NaCl 154",
+          "sha256": "dd18644971b8b239df623ffad91eea49456cd5ed083e6488d2e26302fa1db6bd"
+        }
+      ]
+    },
+    "study/H56s/sentence/1532a56a458f1b789f93@1532a56a458f1b789f93f98d3f148f5836c06365d03621bede1756b967408cd3": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Patients with central DI should respond",
+      "sha256": "118c1f09ae3c1c2ea86a9a06d105b766196144de1908b3ed01b9203988f83419"
+    },
+    "study/H56s/sentence/eb0517c55c3e27ff819d@eb0517c55c3e27ff819d79a6127c9191a35cdb89673804f2dfa3851e0ac981ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Patients with NDI due to lithium",
+      "sha256": "e62703bda526bc379c06a8297fd61609268b3c66808b1d775fc9acd1b4fa12e0"
+    },
+    "study/H56s/sentence/ffccdcc5b7e764e78534@ffccdcc5b7e764e78534c3ee187500da72329055de882d0330d1ec050bc41c9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Thiazides may reduce polyuria due to",
+      "sha256": "88c32295037a6eeaa7102b8a4fa992f84cdf98217560a94b216c179386548651",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 353",
+          "firstSix": "Occasionally nonsteroidal anti-inflammatory drugs NSAIDs have",
+          "sha256": "573cf3e3267e34782dbbe7a0da4e24ba8386cae2f8451d34f3af0bc65cde2309"
+        }
+      ]
+    },
+    "study/H56s/sentence/9348f92e86aa5c04ab8d@9348f92e86aa5c04ab8d068f0ec6332667e948a63db6446ac853dc75eecba540": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Furthermore it must be emphasized that",
+      "sha256": "01822ed78fc1d2e3f1f23f0186b0df9afad0f443ef423c1866fb0f704f23dd11"
+    },
+    "study/H56s/sentence/2318156724a48521fe54@2318156724a48521fe540ec7e17c0ba10f529d9d883810bbe58334d9f0d6e775": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "E HYPOKALEMIA Hypokalemia defined as a",
+      "sha256": "560a58cd8c275a35980fa56ddc844ee6336f85f81b05e1e74cb48742feafa88d"
+    },
+    "study/H56s/sentence/9491d9f650d543d565dd@9491d9f650d543d565dd68e9822c10fa5d14caaee593d5ed0219d01d3c34db99": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Hypokalemia is associated with a tenfold",
+      "sha256": "6f27e89b4257004f512c29b3a415ea4c2db3f498e5c0fc9ebf5945ea6b77d065"
+    },
+    "study/H56s/sentence/fc4ce44979db440ac3ea@fc4ce44979db440ac3ea8dc3073f82ba3f32713434543263722b541449b473a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "Changes in the exchange and distribution",
+      "sha256": "7fe0643a9a6f79153737193a5aab2f34dfc0505bbba694ae9c2cfed7d114095f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Gastrointestinal loss diarrhea 2",
+          "sha256": "839f3fd7aba37dfe2fbfc3c8bc9ea3de590c384a3fbdc16f04ca496db806fc1e"
+        }
+      ]
+    },
+    "study/H56s/sentence/b864a358d1ff5e1ed400@b864a358d1ff5e1ed4000270b20369e1ac0fd861f16525afed08d21fb957556b": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "However 98 of total-body potassium is",
+      "sha256": "fac50737b3329f23205d00122541e12ea6a0955aebf041b9c331e14a3bcf4c5d"
+    },
+    "study/H56s/sentence/2e826ffe41f4ad736501@2e826ffe41f4ad7365014a2213b43f00ef8e1b22ef08f9a47ffe30e54957903a": {
+      "source": "Harrison 22e",
+      "locator": "p. 353",
+      "firstSix": "In a healthy individual at steady",
+      "sha256": "242781dbbcb1890326379ca6229d6c6db69fde1a796718b14cb61924e9bb53d4"
+    },
+    "study/H56s/sentence/037b825123b96f129b1f@037b825123b96f129b1fa5ebd0bd6c44203699774e8fede33ae9ba5b116e36f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Redistribution and Hypokalemia Insulin B adrenergic",
+      "sha256": "c418abe0c852ac39d4fa312b4a07311fc9dd758deb321f1de14d42f246c0ed1d"
+    },
+    "study/H56s/sentence/c06c948a5cf8dc711540@c06c948a5cf8dc71154017356637fa0e313a517eab48d48fdc8416627a89cf53": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Exogenous insulin can cause iatrogenic hypokalemia",
+      "sha256": "26d45da7167efab29e281758650c8b92f72d81d3c494b461cd814a7bc5589255",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Alternatively the stimulation of endogenous insulin",
+          "sha256": "e29accc15b5cdb2aafc6b0a8441abfb91c85ac1e09bd3d9d060942635578c86b"
+        }
+      ]
+    },
+    "study/H56s/sentence/ef5724d2ce1ca03cf33e@ef5724d2ce1ca03cf33e0317c15881ee1299db28621eb9e02c3b1b520a034dde": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Alterations in the activity of the",
+      "sha256": "804fd95bad0d6aea15f795d442047fdbb643e739ee91d882ebd9f52cd990ff0e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "B agonists including both bronchodilators and",
+          "sha256": "a7a9cebd3070cc642dea6f93e229e5949bbacf62fb52303e0890b57195dbb67d"
+        }
+      ]
+    },
+    "study/H56s/sentence/44647251bb5cf4a805a0@44647251bb5cf4a805a02753e1c3ae06275592483022faff798028e178e393f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Finally xanthine dependent activation of cAMP-dependent",
+      "sha256": "a77e39df4507d33a49c0002cdcd4f4ef879e8f152c6aa6067fb31f5577d55186",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Barium toxicity systemic inhibition of leak",
+          "sha256": "7756e996cb7ee03f456dd834257675c246820895372bf48a20990042b668d61f"
+        }
+      ]
+    },
+    "study/H56s/sentence/c774fa8ed0f7ed38f009@c774fa8ed0f7ed38f00917a1b94014f82697a00944fad57c4c8b94a766121612": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Vitamin B or folic acid administration",
+      "sha256": "19209c81d7284fc39078ad4d0bc86e8cccafc969909ea2400a7ca6af60cc9bcb",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Granulocyte-macrophage colony-stimulating factor white blood cell",
+          "sha256": "7335b606d3cc78fd5c83876a05667ccc192b5b69fcbc142c4ce44501d9330986"
+        }
+      ]
+    },
+    "study/H56s/sentence/d81e85a6b52806c92623@d81e85a6b52806c926232ff9eef2358ee5b46b3184c7272287add38a0ff681f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Spurious hypokalemia or pseudohypokalemia can occasion",
+      "sha256": "dda291bad676f89951828c95a677ef7f9f0a6eee00ba06dcf31e492ac4af93c0"
+    },
+    "study/H56s/sentence/59c637411de580758caa@59c637411de580758caa3d7da931a4b92c355a384d05013f1d555cfaa6c38f09": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Patients with TPP typically present with",
+      "sha256": "1ef13dbd0063a419e56ee600fe85273dd6114a195dc6f2879d42c7065345b64e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Hypokalemia is usually profound and almost",
+          "sha256": "32d050c302048ca9b616f115470712714050a275d90dfaeacfceede9f0edae18"
+        }
+      ]
+    },
+    "study/H56s/sentence/67d02876643711803c4c@67d02876643711803c4cedfcb5bf598c1eb296bd5a7615e1d0d2e79a354596f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "TPP develops more frequently in patients",
+      "sha256": "05a909e9cd40c7a62a3ea7eef63127fdd0ee2129547c1452f574fceaba39a8b3",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Genome-wide asso ciation studies have also",
+          "sha256": "a8f691b18c2acdc641aed78cb6bf94430cc8dd36233b72072bdd6114196ad687"
+        }
+      ]
+    },
+    "study/H56s/sentence/2063186c22f0bd1e1ee7@2063186c22f0bd1e1ee78662ad69017e5889afe7e95d2f8912a135431d7d01f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Increases in B-adrenergic activity play an",
+      "sha256": "283c58c17f534774c4ee1d9d7108f1ef80849be8a7b06d808d1cf53224d976de",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "When excessive activity of the sympathetic",
+          "sha256": "387d3d96f9079eaeca9d2781f9a09bc3b78a5135a46eb9bb41eea0df91617f2a"
+        }
+      ]
+    },
+    "study/H56s/sentence/23bf3bb5ab548a0f9410@23bf3bb5ab548a0f94101b9d6d963809ba34dded348091a062a3543fc754eb23": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Gastrointestinal loss diarrhea 2",
+      "sha256": "839f3fd7aba37dfe2fbfc3c8bc9ea3de590c384a3fbdc16f04ca496db806fc1e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 354",
+          "firstSix": "Distal delivery of nonreabsorbed anions vomiting",
+          "sha256": "ce6d984d31d46cda7c85aa958c5f77da274ca9e34666e62d14145460970ed538"
+        }
+      ]
+    },
+    "study/H56s/sentence/dc5c6ece2ae347e8d2ea@dc5c6ece2ae347e8d2ea63ebe9cd111763e269eed471554c1ce8ecebc7cd78bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Direct gastric losses of K due",
+      "sha256": "61049773cb2049f477e89b79ca8c96efd6414076d65072d395b1c67c1686b3ec"
+    },
+    "study/H56s/sentence/5d66ebba0dd00b3fe7d0@5d66ebba0dd00b3fe7d0a6910bdb5ac83ba7a7f51f7e74702e1ea627de385483": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Noninfectious gastrointestinal processes such as celiac",
+      "sha256": "78416d7eea3cfccbb68e5d9b13dfdc37bdfe8a3c3db6ffcecc54589fb6c47cc1"
+    },
+    "study/H56s/sentence/ef96f7b9661cb71dad7e@ef96f7b9661cb71dad7e1d51a2932ef9b5f855999cbf4a4d55527395a796aa6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Direct gastric losses of K due",
+      "sha256": "61049773cb2049f477e89b79ca8c96efd6414076d65072d395b1c67c1686b3ec"
+    },
+    "study/H56s/sentence/3391e6a756346e512f4b@3391e6a756346e512f4b87ab0a57c658072e2d1a7e20d3bd427b8967f561ac53": {
+      "source": "Harrison 22e",
+      "locator": "p. 355",
+      "firstSix": "Thiazides have a greater effect on",
+      "sha256": "629e15570b1da5702446c378a48aae093264ef5e2c0c45c392c981a7493e2aa1"
+    },
+    "study/H56s/sentence/ea3ec9a91c65e052ed63@ea3ec9a91c65e052ed6309e47ada039f7120fd4324873cd6ef4dea7af11b6871": {
+      "source": "Harrison 22e",
+      "locator": "p. 355",
+      "firstSix": "The diuretic effect of thiazides is",
+      "sha256": "47753715513727a5633e9deb9fc06d217241f4c0eec048bc934f00ed68eedcee",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 355",
+          "firstSix": "The higher propensity of thiazides to",
+          "sha256": "d540e0dc899abce8fca208ef21c01a6cf79d5f84d11e5ec3ac3a6f0699d77c65"
+        }
+      ]
+    },
+    "study/H56s/sentence/40fb2b7a607134573842@40fb2b7a607134573842b82f3297159768cea0fc70bdaae51fcd778458f1a00e": {
+      "source": "Harrison 22e",
+      "locator": "p. 355",
+      "firstSix": "The higher propensity of thiazides to",
+      "sha256": "d540e0dc899abce8fca208ef21c01a6cf79d5f84d11e5ec3ac3a6f0699d77c65"
+    },
+    "study/H56s/sentence/3414174378bf2705f44b@3414174378bf2705f44b9a94bf5670bf118bafc25fca3343f3350c087c0f8f34": {
+      "source": "Harrison 22e",
+      "locator": "p. 355",
+      "firstSix": "High doses of penicillin-related antibiotics nafcil",
+      "sha256": "6c4d4bc98cc68fdfe1cbe85d45a5ac71d55d29b30f738c70e6f773f442f75218"
+    },
+    "study/H56s/sentence/834a6d88ae5e149a3a8f@834a6d88ae5e149a3a8fd6a4ffc4691fd4a321753c0140bc9d71e0c7067deea6": {
+      "source": "Harrison 22e",
+      "locator": "p. 354",
+      "firstSix": "Distal delivery of nonreabsorbed anions vomiting",
+      "sha256": "ce6d984d31d46cda7c85aa958c5f77da274ca9e34666e62d14145460970ed538",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 355",
+          "firstSix": "High doses of penicillin-related antibiotics nafcil",
+          "sha256": "6c4d4bc98cc68fdfe1cbe85d45a5ac71d55d29b30f738c70e6f773f442f75218"
+        }
+      ]
+    },
+    "study/H56s/sentence/4fbb38a22ed211e7c5ee@4fbb38a22ed211e7c5ee225d489a398059cdb40b3e980793d493f4c900d45c5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 355",
+      "firstSix": "Finally several renal tubular toxins cause",
+      "sha256": "fc4b9b870b9c249301686a7faec5faf238b612d9d94dc9d8dabfe80f2b075aac"
+    },
+    "study/H56s/sentence/30513b4e9887f37e8110@30513b4e9887f37e8110d0590456376ea4b6cf62f71b7c06eb0f0961c9b67430": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In consequence hypomagnesemic patients are clinically",
+      "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "Notably hypomag nesemic patients are refractory",
+          "sha256": "4c39f63b5b38640aacf7d7a8422bad517b8bd58e281589bf43ac09c2495fe030"
+        }
+      ]
+    },
+    "study/H56s/sentence/ddb25d4bf683abb60c8c@ddb25d4bf683abb60c8c6df63ded53c8935f73ff613617807e9a15d4eba3a136": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Magnesium Deficiency and Hypokalemia Magnesium deple",
+      "sha256": "3d5ba9dbf386d15f1e90acfcd553b8c38aaa26bdf82fcdc3507f52d4b4f3781d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "In addition magnesium depletion causes exaggerated",
+          "sha256": "e761ee7a628df62a3470656a69a01b758a6073fe0e9061e18c4cc460c5c559aa"
+        }
+      ]
+    },
+    "study/H56s/sentence/5196c5d7b37480c77784@5196c5d7b37480c777845a12060d5decdb1e5377e227ad6495965e734ce0efc5": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Notably hypomag nesemic patients are refractory",
+      "sha256": "4c39f63b5b38640aacf7d7a8422bad517b8bd58e281589bf43ac09c2495fe030"
+    },
+    "study/H56s/sentence/3a29702cdf40c8ffa621@3a29702cdf40c8ffa6216248fb87de63ea8d838cb65a13103a29be31000f3a7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Clinical Features Hypokalemia has prominent effects",
+      "sha256": "74e985a34473b8f60010a6a5f00be7ed88998113bc130a858a0cf93bfbecd4a7"
+    },
+    "study/H56s/sentence/3537a8ec47e44d7b5348@3537a8ec47e44d7b5348229ae44eb357a09de89a297fd59240a4b5cd3c2bda42": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In particular hypokalemia is a major",
+      "sha256": "0736b75b14f2b1eadd66ca456b9c733992c3c9a0e3072d5f206a5d98d29b7c2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "Hypo kalemia predisposes to digoxin toxicity",
+          "sha256": "1294329f1fe93d199990b0e74a9c00e7ffc02f67d6dc6a63e34fe8eb1c531785"
+        }
+      ]
+    },
+    "study/H56s/sentence/43f92e9d010428f11072@43f92e9d010428f11072a35e59594bb308f5d9d7db8f870d85f501f1355eaa18": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Electrocardiographic changes in hypokalemia include broad",
+      "sha256": "2f1fc2be3b137b264676cb9dbc9d1c019b316c60bef4c754f8427406721f7799"
+    },
+    "study/H56s/sentence/6ed4e816bcd2117aba97@6ed4e816bcd2117aba97d3388c00cc14604cf8296fd5b6174cf1e2a0394d5ad3": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Hypokalemia also results in hyperpolarization of",
+      "sha256": "b399c0792ad0a967d91e84b33423ce9ad9aeb922cccc80625de4eeac11c9babd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "It also causes a skeletal myopathy",
+          "sha256": "cb577bb519ccbb361c50a4ef9e1d8117abd58533e68e4c5553130405e9775bbf"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "Finally the paralytic effects of hypokalemia",
+          "sha256": "9290b9ef09b87daa75bdf101b503c993d1984e19b860bf8f8b64e41c2df31410"
+        }
+      ]
+    },
+    "study/H56s/sentence/be3bdfef4d60842103cf@be3bdfef4d60842103cf178ebb9fbd87eec372504308422e5119a7e408f77ffb": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/92bf60ec4ca52375ed94@92bf60ec4ca52375ed945425f129000dc3f25f7ed6d7c624dbe3cb5b8009acd2": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/55d40137e25f727e723f@55d40137e25f727e723f32e4a7e7f648c1968a78dfd8c694c94e07f901657e97": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/6bba2936129ea244a583@6bba2936129ea244a583dfb5d0030edd6ec3c30aef82aa0975761d660da1029a": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "If only a random spot urine",
+          "sha256": "7aea407a3d0d3e8c25f710d4f9f49c435e22c887e0be128778e8a732cb09b925"
+        }
+      ]
+    },
+    "study/H56s/sentence/cc4917af55a16ed99cd1@cc4917af55a16ed99cd1ffa8a28dffc258ad27352cbb088bb7bd2d016886a0eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/5df168621f7aef3cb32e@5df168621f7aef3cb32eec4cf7cd7d4b75d8ea94f1eb229ac29d63f00def2365": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/9477e6616fc0f33710c2@9477e6616fc0f33710c219395a37edcebd3ef3d8463a9cef2102e95f31307afa": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/afa7e301fc035ef1378e@afa7e301fc035ef1378ec0621b3d494a6a8298d1bd4f3ac426e8fc0db029abb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/2610b543fe336d1a8934@2610b543fe336d1a8934c26e76ebb3f70de73052e69095468940af14716fb0e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "History physical examination basic laboratory tests",
+      "sha256": "4d67480856e0d6fac4b4a3744e626ff2f94e9c3e72b7bc031301dd1b3bc9d779"
+    },
+    "study/H56s/sentence/b62f911945ffdcea4ffd@b62f911945ffdcea4ffdbdc8da8e563e9a4d051c697f8281eed1f5c7bdc388d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Oral replacement with K-Cl is the",
+      "sha256": "f0682375234b6ae2b4b6b0a3930edb4461bc85a4f7f6bd3b4bea95fc8b876f81"
+    },
+    "study/H56s/sentence/7b87a47531a110e74092@7b87a47531a110e74092361ad3408af10bbcc42ceb24049a3c401d2029a698ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In the absence of abnormal K",
+      "sha256": "a5106a33037833f279eb7dcfbe6b43d4f875954639394696f64dbd8e3887c8aa"
+    },
+    "study/H56s/sentence/11b8e3ac47c742c0cf75@11b8e3ac47c742c0cf752403d455a0da19d2a968e41448d11519ca016a0b9540": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "In the absence of abnormal K",
+      "sha256": "a5106a33037833f279eb7dcfbe6b43d4f875954639394696f64dbd8e3887c8aa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 357",
+          "firstSix": "100-mmol reduction in total-body stores loss",
+          "sha256": "07ae5884b1cafb4cee7bfc9be770a26c40e3451781ba51962146593ddac3ffc3"
+        }
+      ]
+    },
+    "study/H56s/sentence/55d2c932882a2e944c6f@55d2c932882a2e944c6f36b1899dd262b5d750f9e07431268af790f118eaab16": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "100-mmol reduction in total-body stores loss",
+      "sha256": "07ae5884b1cafb4cee7bfc9be770a26c40e3451781ba51962146593ddac3ffc3"
+    },
+    "study/H56s/sentence/c48553d7295ef6191009@c48553d7295ef619100950ab73de79f43e47f5ec46c40f14e431f1eb2907a7dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "Notably given the delay in redistributing",
+      "sha256": "2efa098f4871cacf4d6295164772c12430dc3a4437e37b01556f17797320392c"
+    },
+    "study/H56s/sentence/d1217d57015ecedc498d@d1217d57015ecedc498d6468394faaf2d8fd7ed64095c3e6d88eeed99a37a00c": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Oral replacement with K-Cl is the",
+      "sha256": "f0682375234b6ae2b4b6b0a3930edb4461bc85a4f7f6bd3b4bea95fc8b876f81"
+    },
+    "study/H56s/sentence/61824b4c740c61924a3c@61824b4c740c61924a3cd02cd02bcf09a5671183da98f9b18731449e7c85bd2c": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Potassium phosphate oral or IV may",
+      "sha256": "387012a09d624bf565bea48ceda3775b57f11b734cda0fb30c431fac4ac579b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 356",
+          "firstSix": "Potassium bicarbonate or potassium citrate should",
+          "sha256": "abfec7bfcff716b251b9193959c92bac804b1e49e7d623e2f96d5b44c9b29f1d"
+        }
+      ]
+    },
+    "study/H56s/sentence/a061a51b96ba7855a68e@a061a51b96ba7855a68ee6a0dd329270255d383f9f116a3fbac9622822c1c264": {
+      "source": "Harrison 22e",
+      "locator": "p. 356",
+      "firstSix": "Notably hypomag nesemic patients are refractory",
+      "sha256": "4c39f63b5b38640aacf7d7a8422bad517b8bd58e281589bf43ac09c2495fe030"
+    },
+    "study/H56s/sentence/d19b7a1ec55c3917027a@d19b7a1ec55c3917027a4c838d2b11e91fb4662ecffbfbcc9d466941f173c8ac": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "The use of intravenous administration should",
+      "sha256": "2a92521116337a853f0361f8f581bbf32bdf48e1927aebe002137b99b13efcff",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 357",
+          "firstSix": "If hypokalemia is severe 2.5 mmol/L",
+          "sha256": "0fbfc97f3d34a07fe242f924d0c5100dbfb1a08b8dcacd5b332ecb251d219c06"
+        }
+      ]
+    },
+    "study/H56s/sentence/20be46202eaf24ca1a50@20be46202eaf24ca1a50e85756678e82769da999671d6297f99c5961da04e2fd": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "Intravenous K-Cl should always be administered",
+      "sha256": "e4f611a2d6931531387475adeeb60cccc1942e96ea5f0f7bbc9f5b868b33b71c"
+    },
+    "study/H56s/sentence/058eed01146410be4ef2@058eed01146410be4ef216aea14b794599e1cde6eeaf340fc916e69d37c82182": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "The peripheral intravenous dose is usually",
+      "sha256": "d3a95a863b86e3b69207b35994847d598b0b786835dd93da43f7ef0d56561819"
+    },
+    "study/H56s/sentence/3a5a18cfd72588b8ff38@3a5a18cfd72588b8ff3846ee9858f40cd30e75508b31c3efaa0cdc349d1121f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "If hypokalemia is severe 2.5 mmol/L",
+      "sha256": "0fbfc97f3d34a07fe242f924d0c5100dbfb1a08b8dcacd5b332ecb251d219c06"
+    },
+    "study/H56s/sentence/965fe5bb7426758c3d85@965fe5bb7426758c3d85572e8940b293463a13796e4dd87f4df2198349970859": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "The absolute amount of administered K",
+      "sha256": "afb945b5e5d2b56334dea802b6e599ff520eb39bb75a0f1d7e8f14a039493f91"
+    },
+    "study/H56s/sentence/ab92e0ee33df918a16c4@ab92e0ee33df918a16c405c1d69471ce27fe2cbfe1ce7807798fb4906f039f54": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "358 Qa e A a 5",
+      "sha256": "8e06a4c8260ee73df68c03a547c26f411ae14b714dbee8f76fdf243a1042c4db"
+    },
+    "study/H56s/sentence/2d6a196c848bdde8e187@2d6a196c848bdde8e1870455c43fd6764597c52538a8a8ee8c048fa0b49c2fd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "358 Qa e A a 5",
+      "sha256": "8e06a4c8260ee73df68c03a547c26f411ae14b714dbee8f76fdf243a1042c4db"
+    },
+    "study/H56s/sentence/85d3bc9cb52c025c115e@85d3bc9cb52c025c115e7ef01eb3bb4de15b087548b770e12334b651342e14c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Renal Disease and Hyperkalemia Chronic kidney",
+      "sha256": "f7ba1567c5d74693f267f771b63801a976be282a568030d4214cb49926060ea5"
+    },
+    "study/H56s/sentence/dd6958e84d431ee00e0e@dd6958e84d431ee00e0e8ac57fb65582daee07804ec1acd09dd1d23541fd36a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Hyporeninemic hypoaldosteronism is a very common",
+      "sha256": "4a4e158d140978b379d065b3645379e9ce7bcecd079fac86f87710ebf25d58d9"
+    },
+    "study/H56s/sentence/9cb309897b4cb2b7a20d@9cb309897b4cb2b7a20d35112a541069acae831350f035508a6fdcb627a98fd2": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Classically patients should have suppressed PRA",
+      "sha256": "1df47eb860e531caaf4851a15f34b7cbbe3db1dd60b098c44b1fa0031835d1af"
+    },
+    "study/H56s/sentence/41f60a3eafad419e2bfb@41f60a3eafad419e2bfbb9a8d4c9e939e43a36c209fbb1633a39451cad872231": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "358 Qa e A a 5",
+      "sha256": "8e06a4c8260ee73df68c03a547c26f411ae14b714dbee8f76fdf243a1042c4db"
+    },
+    "study/H56s/sentence/f58fc1b60dfea5fb5816@f58fc1b60dfea5fb5816a1b855a74f2f4bc3dc204e0b4c57053ad0f564804f56": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Acidemia is associated with cellular uptake",
+      "sha256": "d4f8726b7a61b9426fd0a5b63c1e67ab71f0bb5d97424fe044c948a66110636e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "Notably this effect of acidosis is",
+          "sha256": "2b89b00b7a90e166010b31b9ae7a385a3af21d96209fe14f29b812379bdee66c"
+        }
+      ]
+    },
+    "study/H56s/sentence/9ffa2a51c1ac98ca7703@9ffa2a51c1ac98ca770385cb1c61ee22f86e07a229e9f6467444a905b501849a": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Notably this effect of acidosis is",
+      "sha256": "2b89b00b7a90e166010b31b9ae7a385a3af21d96209fe14f29b812379bdee66c"
+    },
+    "study/H56s/sentence/594bafcd98164f7aa444@594bafcd98164f7aa44426f2afc1d271549642ad6a8a9f5a4bb8a4f11a711702": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Hyperkale mia due to hypertonic mannitol",
+      "sha256": "d5c8cf357b2ac10a23472aa16f549969d348dc05ec4f9cd34f17e973a729dd48",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "Diabetics are also prone to osmotic",
+          "sha256": "4b61fabe4b6f5337b775840fdbbb3e46cc67858baa0fe2104acbb1f653429db9"
+        }
+      ]
+    },
+    "study/H56s/sentence/90b3073967c85d25d857@90b3073967c85d25d8574f74cb4e8783a06d211378e896709ee458bdceaeae92": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Redistribution and Hyperkalemia Several different mecha",
+      "sha256": "11372b22dc96d8713f383a5dc0d078104f03408e1c1e76f30b878ffb02697877",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "Cationic amino acids specifically lysine arginine",
+          "sha256": "e9371ed623d43e984c523012c3b99ecd5e0aee71ee4ac56966aa7ce8e8793d08"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "Digoxin inhibits Na/K-ATPase and impairs the",
+          "sha256": "8380d910f0c89effdfa68e304ebb8362b581d02954d6d00e550a0c42fec487b5"
+        }
+      ]
+    },
+    "study/H56s/sentence/a809139117df7de7b408@a809139117df7de7b408b7b0e85171daa554e7353e3fc3aeee9c473482734de1": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Succinylcholine depolarizes muscle cells causing an",
+      "sha256": "80b928926f16590b73a2467dcdeb531c0b0c4300f1629396d9878bf9405ad443",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "The use of this agent is",
+          "sha256": "7c6f44e365afe7f0a51bc4ce655363c92a3e8cc794668b021ca8d6c07633b7e2"
+        }
+      ]
+    },
+    "study/H56s/sentence/1bc346d51f2657987f5e@1bc346d51f2657987f5ea78477e950efc7e3ab5df9bdfe9db28682ecded43b2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Finally severe tissue necrosis as in",
+      "sha256": "42f1f074a073cbd0a2d6d723d680648b17c7d978cf3c8f425095cf3602c65923",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 359",
+          "firstSix": "rhabdomyolysis will predictably cause hyperkalemia from",
+          "sha256": "354183dfb619d94e2a784c56d8026989c57fff91502634c289a679f472ef3b5b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 358",
+          "firstSix": "Iatrogenic causes include simple overreplacement with",
+          "sha256": "99c426f4902575d85691a214bc03d44a4e7540647d3d3dc22cc41d68088a2f35"
+        }
+      ]
+    },
+    "study/H56s/row/2d258340775c1eddce6e@c977dbe785221d34114d345fdf8ff4e18bb4af66750751dbea29407f9738735f": {
+      "source": "Harrison 22e",
+      "locator": "p. 360",
+      "firstSix": "The treatment of hyperkalemia is divided",
+      "sha256": "69c9553e198f93ac48f2c1e9fdc64da2f2782caa7faee5cf09ad16d9468ec762"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@473bedf4e2777192e6bbffcddbc929d0f7a28c7ae6ab3f9a59602c974708dd03": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@ce82b00fbd9f7f540c933d3b228808e52c359246415b13ef580c07220b0573cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@73c62a419aaad855916faec35e9b123b447ecb7d638f027a767aa81a94b057b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@8829b2bd084ad5bb23084f86d2ed3bd4eac0f5605ab2f8be10c8f222a2f32489": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The effect of the infusion starts",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@4134ad0a98c74698cfbba4fa3469fea0a1f3c0d7d01dda9f1c82e3d518ec359e": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The effect of the infusion starts",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@40acfb40dd8c38e7849b99a5f9b816eaced2fc6165e6b5bb8b2aa4abc1f8c527": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hypercalcemia potentiates the cardiac toxicity of",
+      "sha256": "47e8cd79f43be1678bf93175e2e23d0122f84b501e87e48d7325ccc12ac7d06f"
+    },
+    "study/H56s/row/2d258340775c1eddce6e@1c661c4be1b43ddd4ab6b9089d2d6ceac6091757fcc8ffd18c8bb568d3b2d025": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hypercalcemia potentiates the cardiac toxicity of",
+      "sha256": "47e8cd79f43be1678bf93175e2e23d0122f84b501e87e48d7325ccc12ac7d06f"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@267c23695b6e8fc29bd88b9f5d1962d3d208fa9c2fafd974614e6ab3b84fa55c": {
+      "source": "Harrison 22e",
+      "locator": "p. 360",
+      "firstSix": "The treatment of hyperkalemia is divided",
+      "sha256": "69c9553e198f93ac48f2c1e9fdc64da2f2782caa7faee5cf09ad16d9468ec762"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@d5b40a013fa366c438ae432551b5645a0e9cd1e692c5fe3160a1ff7d7d0d8580": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "This is typically accomplished using cation",
+      "sha256": "374fa5b0d14ffeae03751e362dbfdc4e401acea58e4ee570ebe1e7100336dd2f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "Patiromer is a nonabsorbed polymer provided",
+          "sha256": "fd1e3f9f7e234f7fe6f0d6630713ad77e64a612e67ca981884587a1f865d74bf"
+        }
+      ]
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@15b611c70103639012f93f006e6da16aa1e416f4fcd8a5affc7410464312ce4a": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Sodium zir conium cyclosilicate is an",
+      "sha256": "9ec04c5d61d4a327fd978d3fa61abfb9f7f8dab51a6486b6cfae367749df5bdf"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@befa14aeea645057f91ad6634adfa84539c935633dbf4958b80f9854b460d03a": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Loop and thiazide diuretics can be",
+      "sha256": "23c95300e6c43758b94b4eecbf604b40bf7bbd9d53244bf01c9b851937723bb0"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@68bd1a41c8cfae9681bcacea9f3317d8ccf206108f244e01a9f177a7ae00ef12": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Therapy with intravenous saline may be",
+      "sha256": "f0637f5fe5043f8df63abe10027ba711dc5878972cf04dbdfc26e71068fa487d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 347",
+          "firstSix": "Isotonic normal saline 0.9 NaCl 154",
+          "sha256": "dd18644971b8b239df623ffad91eea49456cd5ed083e6488d2e26302fa1db6bd"
+        }
+      ]
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@e1af3975530a2f654edfef8714990edff691b7d02aa9e4a627a50ff1487276cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hemodialysis is the most effective and",
+      "sha256": "357fb34ebcf677b3c9a59f8b4172fae23df1b21e39723d851d2b255aeb99f879"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@9a04b3d415aada5cdf4a4a28e58bf69025fa48474fa122b026c05e4cc3150e01": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Whenever possible alternative therapies for the",
+      "sha256": "2ccabd6e6379b3d6fb6c17750cac9311a3ca5aaba8d5f11aff6345f0b375cbbd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "These agents lack the intestinal toxicity",
+          "sha256": "6739695a29c0a467b5615e0ed67727acafe0a437fc48d280f923eee111915423"
+        }
+      ]
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@9bc228d36083bba92dd6c3a3a2e3f9e58845213627ca86ff448a08f85a0afbf9": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "In healthy adults patiromer causes a",
+      "sha256": "e7134112701f88e73962e9827d6bedb37a532e8eefe865579faa3b93c45ce8db"
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@d008d9047413f66873f75bbea07844dab921a23e57ae9ce5c4c48deb0b3d6a2c": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The cation exchange resin sodium polystyrene",
+      "sha256": "d687c6a1f705d0056a734ad60dba512ca04dfa0639daf1fd7e77416411c12571",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "Intestinal necrosis typically of the colon",
+          "sha256": "7a39fac179e3e05a2e25ed697163e0887a0c3b2a37e7bb1182bc33422ac009b8"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 361",
+          "firstSix": "The coadministration of SPS with sorbitol",
+          "sha256": "3e44a5be548fe91cd249f2b3aab448783f3aa9d40743562e74b03542cc4c6cdd"
+        }
+      ]
+    },
+    "study/H56s/row/75ca3ca6f4000b38df6f@115d6ef91cc58c2412c57c2227a7550378d4702dbaeb44137863fc7fbba9d388": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hemodialysis is the most effective and",
+      "sha256": "357fb34ebcf677b3c9a59f8b4172fae23df1b21e39723d851d2b255aeb99f879"
+    },
+    "study/H56s/sentence/382734708ca078f438ad@382734708ca078f438ad71c7d836360ed956078c8979ff2bfe3496852d655c02": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa"
+    },
+    "study/H56s/sentence/c34de837e5f36fa9c5ab@c34de837e5f36fa9c5ab706146695d48c620b2b14ba49615fd82aacade8c504d": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
+          "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
+        }
+      ]
+    },
+    "study/H56s/sentence/5d8a9d5b30a7624d2d34@5d8a9d5b30a7624d2d34d30e37c2f3fa2ca573b6dd5e364b7c34dbb3e08c6116": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
+          "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
+        }
+      ]
+    },
+    "study/H56s/sentence/cad3226bf05a80db7425@cad3226bf05a80db7425de47dcaa099b2e2c150fe5bf3facf99e671c6f61b040": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "1B Guideline 16.2a Hyperkalaemia STEP 1",
+      "sha256": "41f3c042c02f5f071bc109eb2a71bf1e084a18128600c45bd4e093aef8ff1fbd",
+      "also": [
+        {
+          "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "2C Guideline 16.2b Hyperkalaemia STEP 1",
+          "sha256": "6882fcb32b312b66a238d545219c86fb45f1daadd3347e34e13ecb5b14606763"
+        }
+      ]
     }
   },
   "corrections": {
@@ -454303,8 +456247,8 @@
       "change": "e4d28b25253591085746444dc70045403a7f2db8b49cce8f49e5b0cd3941ac61"
     },
     "study/H56s": {
-      "issue": "prose-2512/s23/H56s",
-      "change": "a06f130738fa54012f394d8fecb69d242f8cfff691088437485a042b8a7f446a"
+      "issue": "U2-H56s",
+      "change": "a7abcc61a46b8eaeb3ec5104c478b4da394bbf0e5e28b055732fb75350ee527b"
     },
     "study/H57s": {
       "issue": "prose-2512/s23/H57s",
