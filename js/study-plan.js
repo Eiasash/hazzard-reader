@@ -161,7 +161,7 @@ window.HazzardPlan = (() => {
       const [catalog] = await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]), today = day(), number = n => n.toLocaleString('en-GB');
       const unanswered = HazzardMCQ.unseenPool(catalog).length;
       const fresh = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i)).new);
-      const span = fresh.reduce((last, n, i) => n ? i + 1 : last, 0);
+      const span = HazzardMCQ.studiedBefore(HazzardReview.plus(today, 1 - PACE_DAYS)) ? PACE_DAYS : fresh.reduce((last, n, i) => n ? i + 1 : last, 0);
       const rate = fresh.reduce((sum, n) => sum + n, 0) / span || 0, need = Math.ceil(unanswered / rate);
       const pace = 'at your ' + number(Math.max(1, Math.round(rate))) + ' new questions a day, days off counted, ';
       text = !unanswered ? HazzardHealth.trouble.emptyBank :
