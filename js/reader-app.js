@@ -639,7 +639,7 @@ function closeStatistics(){
 async function renderStatistics(pane=null,snap=null){
   await HazzardLoadScript('js/stats.js');
    const screen='Questions & progress';
-   setPageTitle(screen);readingTools?.dismissMarkBar();
+   setPageTitle(screen);readingTools?.dismissMarkBar();readingTools?.stopNumbering();
   const title=$('#chapterHeaderTitle');
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
    title.textContent=title.title=screen;title.setAttribute('aria-label',screen);title.disabled=true;title.removeAttribute('data-panel');title.removeAttribute('aria-expanded');
@@ -726,7 +726,7 @@ function navigateUI(id,pane=null,find=false,replace=false,extraState={}){
   if(pane&&!['tools','practice','notebook','flashcards'].includes(pane))url.searchParams.set('panel',pane);
   if(find)url.searchParams.set('find','1');
   const committed=router.commitUI(url,next,replace,snapshot);
-  if(id!=='reader')readingTools?.dismissMarkBar();
+  if(id!=='reader'){readingTools?.dismissMarkBar();readingTools?.stopNumbering();}
   renderScreen(committed,committed?.hazzardSnapshot||null);
 }
 function openPanel(name,trigger){
