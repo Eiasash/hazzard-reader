@@ -2149,7 +2149,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(!persistedAnswer(q.id,nextState))throw Error(HazzardHealth.trouble.saveAnswer);
           if(!annulledMock){
             // A first grade on new wording starts with no earlier review interval.
-            HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next&&!todayRun}),inBatch?nextState:null,overdueMode?items:null);
+            HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next&&!todayRun}),inBatch?nextState:null,overdueMode?items:null,isCorrect);
           }
           if(mockMode&&paper){
             const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);

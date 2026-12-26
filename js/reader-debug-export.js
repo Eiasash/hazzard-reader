@@ -240,7 +240,7 @@
       if(!valid.length)continue;
       const key=q.topic??'unknown';
       const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
-      if(valid.at(-1)[1]==='w'){
+      if(valid.at(-1)[1]==='w'&&!HazzardReview.resolved(m.s.review.value[q.id],m.s.answers.value[q.id])){
         add(index.openMisses,key,1);
         if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;}
       }

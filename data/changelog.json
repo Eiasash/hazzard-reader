@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1057",
+      "date": "2026-12-26",
+      "changes": [
+        "Today brings back up to five questions you last got wrong. You can spread overdue reviews across several days.",
+        "Answer a review correctly at the 60-day step and it leaves the queue. A later mistake brings it back tomorrow.",
+        "Past papers show how many questions you have seen, including repeats from other years.",
+        "Find on this page now stops only at words you can see. It used to count words inside How to read and inside the printed table behind a study table, so the arrow sometimes seemed to do nothing.",
+        "Printing a Summary, a Revision page, the law page or a Book chapter now gives the whole page, not one screen of it."
+      ]
+    },
+    {
       "version": "v1056",
       "date": "2026-12-26",
       "changes": [
