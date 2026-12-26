@@ -13319,7 +13319,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Her diabetes increases susceptibility to pneumonia. Chronic heart, lung, liver and kidney disease can also increase risk.**\n\n**A. סכרת.** Diabetes is among the comorbidities associated with an increased risk of pneumonia, as are chronic lung, heart, liver and kidney disease.\n**B. מין נקבה.** Male sex, rather than female sex, carries higher pneumonia risk, whereas risk increases dramatically with age in both sexes.\n**C. טיפול ב- ENALADEX ליתר לחץ דם.** Enalapril is an angiotensin-converting enzyme inhibitor, and stimulation of the cough reflex by this class may protect against pneumonia and microaspiration.\n**D. קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza infection can predispose to subsequent staphylococcal pneumonia. A recent influenza vaccination is a different exposure.\n\nTrap: A weaker vaccine response in frail older people does not make vaccination a cause of infection. Timing alone can mislead.\n\nReference · Hazzard 8e, Ch. 105, pp. 1680, 1683, 1690–1691.",
+    "explanation": "**Her diabetes increases susceptibility to pneumonia. Chronic heart, lung, liver and kidney disease can also increase risk.**\n\n**A. סכרת.** Diabetes is among the comorbidities associated with an increased risk of pneumonia, as are chronic lung, heart, liver and kidney disease.\n**B. מין נקבה.** Male sex, rather than female sex, carries higher pneumonia risk, whereas risk increases dramatically with age in both sexes.\n**C. טיפול ב- ENALADEX ליתר לחץ דם.** Enalapril is an angiotensin-converting enzyme inhibitor, and stimulation of the cough reflex by this class may protect against pneumonia and microaspiration.\n**D. קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza vaccination is a protective factor, not a cause of pneumonia. Frail older people respond less to vaccines, but patients vaccinated against influenza and pneumococcus have fewer infections, complications and deaths than unvaccinated ones.\n\nTrap: A weaker vaccine response in frail older people does not make vaccination a cause of infection. Timing alone can mislead.\n\nReference · Hazzard 8e, Ch. 105, pp. 1680, 1683, 1690–1691.",
     "ref": "Hazzard 7e · p. 1958",
     "images": [],
     "topic": 27,
@@ -13359,7 +13359,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza infection can predispose to subsequent staphylococcal pneumonia. A recent influenza vaccination is a different exposure."
+          "body": ". קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza vaccination is a protective factor, not a cause of pneumonia. Frail older people respond less to vaccines, but patients vaccinated against influenza and pneumococcus have fewer infections, complications and deaths than unvaccinated ones."
         }
       ]
     ],
@@ -188078,7 +188078,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**He remains active and independent with stable vital signs. Cefuroxime plus azithromycin is an outpatient regimen for pneumonia in an older adult without frailty.**\n\n**A. Clavulanic Acid+Amoxicillin ( אוגמנטין).** Amoxicillin-clavulanate covers typical bacteria, but the outpatient regimen pairs it with azithromycin or a fluoroquinolone rather than giving it alone. On its own it is a directed treatment for pneumonia caused by Enterobacteriaceae or anaerobes, subject to local resistance rates.\n**B. Cefuroxime ( זינט ).** Cefuroxime is a second-generation cephalosporin, which the outpatient regimen combines with azithromycin or a fluoroquinolone rather than giving alone. Second-generation cephalosporins are also used for other mild or moderate infections, such as acute otitis media and sinusitis.\n**C. Cefuroxime ( זינט ) + Clindamycin ( דלצין).** Clindamycin is added for anaerobes, and its pairing with ceftriaxone is reserved for frail patients rather than a fit outpatient.\n**D. Cefuroxime ( זינט ) + Azithromycin ( אזניל).** A second-generation cephalosporin plus azithromycin is the outpatient regimen for an older adult without frailty, and a score of 1 allows treatment at home.\n\nTrap: Age 88 alone does not place him in the frail group for which amoxicillin with clavulanate alone is listed.\n\nReference · Hazzard 8e, ch. 105, pp. 1686, 1688, Tables 105-4, 105-8 and 105-9; Harrison 22e, p. 1175.",
+    "explanation": "**He remains active and independent with stable vital signs. Cefuroxime plus azithromycin is an outpatient regimen for pneumonia in an older adult without frailty.**\n\n**A. Clavulanic Acid+Amoxicillin ( אוגמנטין).** Amoxicillin-clavulanate covers typical bacteria, but the outpatient regimen pairs it with azithromycin or a fluoroquinolone rather than giving it alone. On its own it is a directed treatment for pneumonia caused by Enterobacteriaceae or anaerobes, subject to local resistance rates.\n**B. Cefuroxime ( זינט ).** Cefuroxime is a second-generation cephalosporin, which the outpatient regimen combines with azithromycin or a fluoroquinolone rather than giving alone. Second-generation cephalosporins are also used for other mild or moderate infections, such as acute otitis media and sinusitis.\n**C. Cefuroxime ( זינט ) + Clindamycin ( דלצין).** Clindamycin is added for anaerobes, and its pairing with ceftriaxone is reserved for frail patients rather than a fit outpatient.\n**D. Cefuroxime ( זינט ) + Azithromycin ( אזניל).** A second-generation cephalosporin plus azithromycin is the outpatient regimen for an older adult without frailty, and a score of 1 allows treatment at home.\n\nTrap: Age 88 alone does not place him in the frail group for which amoxicillin with clavulanate alone is listed.\n\nCurrent practice: Now (2019) a healthy outpatient without risk of a resistant germ gets amoxicillin or doxycycline alone. Outpatients with comorbidities get two drugs together, or a respiratory fluoroquinolone alone.\n\nReference · Hazzard 8e, ch. 105, pp. 1686, 1688, Tables 105-4, 105-8 and 105-9; Harrison 22e, p. 1175. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 8.",
     "ref": "Hazzard 7e · p. 1966 · Table 126-8",
     "images": [],
     "topic": 27,
@@ -188151,7 +188151,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age 88 alone does not place him in the frail group for which amoxicillin with clavulanate alone is listed.\n\nReference · Hazzard 8e, ch. 105, pp. 1686, 1688, Tables 105-4, 105-8 and 105-9; Harrison 22e, p. 1175."
+        "text": "\nTrap: Age 88 alone does not place him in the frail group for which amoxicillin with clavulanate alone is listed.\n\nCurrent practice: Now (2019) a healthy outpatient without risk of a resistant germ gets amoxicillin or doxycycline alone. Outpatients with comorbidities get two drugs together, or a respiratory fluoroquinolone alone.\n\nReference · Hazzard 8e, ch. 105, pp. 1686, 1688, Tables 105-4, 105-8 and 105-9; Harrison 22e, p. 1175. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 8."
       }
     ]
   },
@@ -190618,7 +190618,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Both discharge on oral antibiotics and continued inpatient care earned credit because she improved but still had abnormal vital signs. A pulse of 106 and temperature of 37.8°C favor reassessment before discharge.**\n\n**A. היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Immediate discharge received credit on appeal. Her pulse of 106 per minute and temperature of 37.8 degrees Celsius still exceed the clinical stability thresholds, so reassess before discharge.\n**B. לאור גילה של המטופלת ומחלות הרקע יש להשלים 7 ימים טיפול אנטיביוטי באשפוז ללא התייחסות לסימנים החיוניים.** Readiness for discharge depends on clinical stability, so age alone does not mandate an entire inpatient antibiotic course.\n**C. עקב חום וטכיקרדיה מדובר בכישלון טיפולי ומומלץ לשקול שדרוג של הטיפול האנטיביוטי.** Clinical deterioration or respiratory failure would warrant concern about treatment failure, whereas her oxygenation and blood pressure improved.\n**D. המשך החום והטכיקרדיה מהווים אינדיקציה להמשך טיפול אנטיביוטי באשפוז ואף שיקול להארכת משך הטיפול האנטיביוטי.** Discharge targets include a heart rate below 100 beats per minute and an axillary temperature below 37.2°C. Fever beyond 72 hours, or more than one sign of instability, is a reason to lengthen the antibiotic course.\n\nTrap: An older patient recovering from severe pneumonia can take longer to stabilize, so day four alone is not a reason to broaden antibiotics.\n\nKey note: The key accepts א, ד. An answer was added on appeal. A pulse of 106 per minute is still above the discharge threshold, so reassessment is appropriate despite the improvement. Oral treatment becomes reasonable once she is clinically stable.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687, 1690.",
+    "explanation": "**On day 4 she is better but not yet stable: her pulse of 106 and temperature of 37.8 °C miss the limits of 100 and 37.2 °C for discharge. She stays on antibiotics in hospital, perhaps for longer.**\n\n**A. היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Going home on oral levofloxacin fits once she is clinically stable. Her pulse of 106 per minute and temperature of 37.8 degrees Celsius still exceed the limits, so today is early.\n**B. לאור גילה של המטופלת ומחלות הרקע יש להשלים 7 ימים טיפול אנטיביוטי באשפוז ללא התייחסות לסימנים החיוניים.** Readiness for discharge depends on clinical stability, so age alone does not mandate an entire inpatient antibiotic course.\n**C. עקב חום וטכיקרדיה מדובר בכישלון טיפולי ומומלץ לשקול שדרוג של הטיפול האנטיביוטי.** Clinical deterioration or respiratory failure would warrant concern about treatment failure, whereas her oxygenation and blood pressure improved.\n**D. המשך החום והטכיקרדיה מהווים אינדיקציה להמשך טיפול אנטיביוטי באשפוז ואף שיקול להארכת משך הטיפול האנטיביוטי.** Discharge targets include a heart rate below 100 beats per minute and an axillary temperature below 37.2°C. Fever beyond 72 hours, or more than one sign of instability, is a reason to lengthen the antibiotic course.\n\nTrap: An older patient recovering from severe pneumonia can take longer to stabilize, so day four alone is not a reason to broaden antibiotics.\n\nKey note: The key accepts א, ד. An answer was added on appeal. A pulse of 106 per minute is still above the discharge threshold, so reassessment is appropriate despite the improvement. Oral treatment becomes reasonable once she is clinically stable.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687, 1690.",
     "ref": "Hazzard 7e · p. 1966-1968",
     "images": [],
     "topic": 27,
@@ -190641,7 +190641,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Immediate discharge received credit on appeal. Her pulse of 106 per minute and temperature of 37.8 degrees Celsius still exceed the clinical stability thresholds, so reassess before discharge."
+          "body": ". היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Going home on oral levofloxacin fits once she is clinically stable. Her pulse of 106 per minute and temperature of 37.8 degrees Celsius still exceed the limits, so today is early."
         }
       ],
       [
@@ -190668,7 +190668,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Both discharge on oral antibiotics and continued inpatient care earned credit because she improved but still had abnormal vital signs. A pulse of 106 and temperature of 37.8°C favor reassessment before discharge.**\n"
+        "text": "**On day 4 she is better but not yet stable: her pulse of 106 and temperature of 37.8 °C miss the limits of 100 and 37.2 °C for discharge. She stays on antibiotics in hospital, perhaps for longer.**\n"
       },
       {
         "options": [
@@ -205047,7 +205047,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Confusion, 32 breaths per minute, pressure of 80/40 and age 80 already give at least four points. Admit him for high-risk pneumonia despite his initial improvement.**\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Swallowing tablets is only one condition. He can go home when the pulse is below 100, breathing below 24 a minute, temperature below 37.2 °C, systolic pressure above 90, saturation above 90% and he is alert.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** Confusion and at least 30 breaths per minute each earn one point. A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care.\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** A BUN above 20 mg/dL would add one point. Admission is indicated from a score of two, well below his score even without the missing result.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** Age 65 or older and blood pressure below 90 mm Hg systolic or at most 60 mm Hg diastolic add the other two points. Severe pneumonia requires hospital monitoring and assessment for intensive care even if intravenous antibiotics could be delivered at home.\n\nTrap: Waiting for the urea result cannot change the need for admission because the known findings already exceed the threshold.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4; Lim et al., Thorax 2003;58:377–382, p. 380, Figure 2.",
+    "explanation": "**Confusion, 32 breaths per minute, pressure of 80/40 and age 80 already give at least four points. Admit him for high-risk pneumonia despite his initial improvement.**\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Swallowing tablets is only one condition. He can go home when the pulse is below 100, breathing below 24 a minute, temperature below 37.2 °C, systolic pressure above 90, saturation above 90% and he is alert.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** Confusion and at least 30 breaths per minute each earn one point. A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care.\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** A BUN above 20 mg/dL would add one point. The scale considers hospital care at 2 points and advises it from 3, and he has at least 4 without the missing result.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** Age 65 or older and blood pressure below 90 mm Hg systolic or at most 60 mm Hg diastolic add the other two points. Severe pneumonia requires hospital monitoring and assessment for intensive care even if intravenous antibiotics could be delivered at home.\n\nTrap: Waiting for the urea result cannot change the need for admission because the known findings already exceed the threshold.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4; Lim et al., Thorax 2003;58:377–382, p. 380, Figure 2.",
     "ref": "Hazzard 8e · p. 1686 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -205079,7 +205079,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** A BUN above 20 mg/dL would add one point. Admission is indicated from a score of two, well below his score even without the missing result."
+          "body": ". חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** A BUN above 20 mg/dL would add one point. The scale considers hospital care at 2 points and advises it from 3, and he has at least 4 without the missing result."
         }
       ],
       [
@@ -205791,7 +205791,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**All choices earned credit after cancellation. Bronchiectasis raises concern for Pseudomonas, but treatment depends on the likely pathogen and susceptibility.**\n\n**A. INVANZ (ERTAPENEM).** Ertapenem can treat Enterobacteriaceae producing extended-spectrum beta-lactamases. It lacks reliable activity against Pseudomonas.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate covers common respiratory pathogens in smokers. Bronchiectasis broadens the pathogens to consider.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone can be part of inpatient treatment for community-acquired pneumonia. It lacks reliable activity against Pseudomonas.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin can treat a susceptible Pseudomonas isolate. When Pseudomonas is suspected in hospital, it is the partner of piperacillin-tazobactam, cefepime or meropenem and is not given alone.\n\nTrap: Repeated admissions make prior respiratory cultures particularly useful. Look for previous Pseudomonas isolation before assuming a usual respiratory antibiotic is adequate.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
+    "explanation": "**Severe chronic obstructive lung disease and bronchiectasis raise the suspicion of Pseudomonas aeruginosa. Of these four drugs only ciprofloxacin is used against it, and in pneumonia beside an antipseudomonal beta-lactam rather than alone.**\n\n**A. INVANZ (ERTAPENEM).** Ertapenem can treat Enterobacteriaceae producing extended-spectrum beta-lactamases. It lacks reliable activity against Pseudomonas.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate covers common respiratory pathogens in smokers. It does not cover Pseudomonas, which his bronchiectasis makes you think of.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone can be part of inpatient treatment for community-acquired pneumonia. It lacks reliable activity against Pseudomonas.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin can treat a susceptible Pseudomonas isolate. When Pseudomonas is suspected in hospital, it is the partner of piperacillin-tazobactam, cefepime or meropenem and is not given alone.\n\nTrap: Repeated admissions make prior respiratory cultures particularly useful. Look for previous Pseudomonas isolation before assuming a usual respiratory antibiotic is adequate.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9; Harrison 22e, p. 1175.",
     "ref": "Hazzard 8e · p. 1682-1683 · Table 105-2,105-3",
     "images": [],
     "topic": 27,
@@ -205819,7 +205819,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate covers common respiratory pathogens in smokers. Bronchiectasis broadens the pathogens to consider."
+          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate covers common respiratory pathogens in smokers. It does not cover Pseudomonas, which his bronchiectasis makes you think of."
         }
       ],
       [
@@ -205839,7 +205839,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**All choices earned credit after cancellation. Bronchiectasis raises concern for Pseudomonas, but treatment depends on the likely pathogen and susceptibility.**\n"
+        "text": "**Severe chronic obstructive lung disease and bronchiectasis raise the suspicion of Pseudomonas aeruginosa. Of these four drugs only ciprofloxacin is used against it, and in pneumonia beside an antipseudomonal beta-lactam rather than alone.**\n"
       },
       {
         "options": [
@@ -205862,7 +205862,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeated admissions make prior respiratory cultures particularly useful. Look for previous Pseudomonas isolation before assuming a usual respiratory antibiotic is adequate.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9."
+        "text": "\nTrap: Repeated admissions make prior respiratory cultures particularly useful. Look for previous Pseudomonas isolation before assuming a usual respiratory antibiotic is adequate.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9; Harrison 22e, p. 1175."
       }
     ]
   },
@@ -498809,7 +498809,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Improvement at 48 hours with negative cultures and nasal testing supports withdrawing empiric coverage for methicillin-resistant Staphylococcus aureus.**\n\n**A. Change vancomycin to linezolid.** A need for continued coverage of resistant staphylococci with vancomycin intolerance would favor this alternative, but the results support withdrawing that coverage.\n**B. Discontinue vancomycin.** Concordant negative results remove the indication for added antistaphylococcal therapy while the standard inpatient pair continues.\n**C. Narrow to oral penicillin.** Identification of susceptible pneumococcus would allow targeted therapy, whereas no causative bacterium has been identified.\n**D. Broaden with cefepime.** Evidence of Pseudomonas infection would favor this agent, but prior hospitalization alone does not establish that indication.\n\nTrap: Changing to linezolid preserves the same resistant staphylococcal coverage that the improving course and negative tests now allow the team to withdraw.\n\nReference · Hazzard 8e, ch. 105, pp. 1682 and 1688–1690, Tables 105-8 and 105-9. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
+    "explanation": "**Improvement at 48 hours with negative cultures and nasal testing supports withdrawing empiric coverage for methicillin-resistant Staphylococcus aureus.**\n\n**A. Change vancomycin to linezolid.** A need for continued coverage of resistant staphylococci with vancomycin intolerance would favor this alternative, but the results support withdrawing that coverage.\n**B. Discontinue vancomycin.** Concordant negative results remove the indication for added antistaphylococcal therapy while the standard inpatient pair continues.\n**C. Narrow to oral penicillin.** Identification of susceptible pneumococcus would allow targeted therapy, whereas no causative bacterium has been identified.\n**D. Broaden with cefepime.** Cefepime could have been started on admission, because her pneumonia is severe and she recently had intravenous antibiotics in hospital. Her cultures are now negative and she is improving, so there is no reason to add it.\n\nTrap: Changing to linezolid preserves the same resistant staphylococcal coverage that the improving course and negative tests now allow the team to withdraw.\n\nReference · Hazzard 8e, ch. 105, pp. 1682 and 1688–1690, Tables 105-8 and 105-9. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11.",
     "ref": "Hazzard 8e, ch. 105, pp. 1682 and 1688–1690, Tables 105-8 and 105-9. Metlay et al., American Journal of Respiratory and Critical Care Medicine 2019, question 11",
     "images": [],
     "topic": 27,
@@ -498851,7 +498851,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Broaden with cefepime.** Evidence of Pseudomonas infection would favor this agent, but prior hospitalization alone does not establish that indication."
+          "body": ". Broaden with cefepime.** Cefepime could have been started on admission, because her pneumonia is severe and she recently had intravenous antibiotics in hospital. Her cultures are now negative and she is improving, so there is no reason to add it."
         }
       ]
     ],
@@ -642609,7 +642609,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Choose ertapenem with azithromycin. Her recent resistant Klebsiella isolate changes empirical coverage even though she was independent before the infection.**\n\n**A. Ceftriaxone with clindamycin.** This combination may suit susceptible enteric bacteria and anaerobes but does not reliably cover her resistant isolate.\n**B. Ertapenem with azithromycin.** Ertapenem covers the extended-spectrum beta-lactamase producer identified in sputum two months ago.\n**C. Amoxicillin-clavulanate with azithromycin.** This is a usual inpatient regimen when there is no specific resistance risk.\n**D. Piperacillin-tazobactam with levofloxacin.** A recent Pseudomonas isolate would favor this regimen. Her preceding culture identified a different organism.\n\nTrap: Before choosing amoxicillin-clavulanate based on good baseline function, check prior cultures as well as frailty.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1688.",
+    "explanation": "**Choose ertapenem with azithromycin. Her recent resistant Klebsiella isolate changes empirical coverage even though she was independent before the infection.**\n\n**A. Ceftriaxone with clindamycin.** This combination may suit susceptible enteric bacteria and anaerobes but does not reliably cover her resistant isolate.\n**B. Ertapenem with azithromycin.** Ertapenem covers the extended-spectrum beta-lactamase producer identified in sputum two months ago.\n**C. Amoxicillin-clavulanate with azithromycin.** This is a usual inpatient regimen when there is no specific resistance risk.\n**D. Piperacillin-tazobactam with levofloxacin.** Piperacillin-tazobactam is not suggested for such a resistant Klebsiella in the lung, even if the laboratory reports it susceptible. A recent Pseudomonas isolate would favor this regimen.\n\nTrap: Before choosing amoxicillin-clavulanate based on good baseline function, check prior cultures as well as frailty.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1688. Infectious Diseases Society of America, guidance on resistant gram-negative infections 2026, question 1.4.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1686–1688",
     "images": [],
     "topic": 27,
@@ -642649,7 +642649,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Piperacillin-tazobactam with levofloxacin.** A recent Pseudomonas isolate would favor this regimen. Her preceding culture identified a different organism."
+          "body": ". Piperacillin-tazobactam with levofloxacin.** Piperacillin-tazobactam is not suggested for such a resistant Klebsiella in the lung, even if the laboratory reports it susceptible. A recent Pseudomonas isolate would favor this regimen."
         }
       ]
     ],
@@ -642678,7 +642678,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before choosing amoxicillin-clavulanate based on good baseline function, check prior cultures as well as frailty.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1688."
+        "text": "\nTrap: Before choosing amoxicillin-clavulanate based on good baseline function, check prior cultures as well as frailty.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1688. Infectious Diseases Society of America, guidance on resistant gram-negative infections 2026, question 1.4."
       }
     ]
   },
@@ -765843,7 +765843,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Consider hospital care because months of unopened tablets suggest he cannot reliably complete treatment alone.**\n\n**A. His CURB-65 score supports home treatment.** Only age scores a CURB-65 point.\n**B. His handling of medicines favors hospital care.** His account conflicts with the unopened tablets, so check who could supervise each dose.\n**C. His daughter's involvement supports home treatment.** Weekly visits identified the problem but cannot ensure daily treatment between visits.\n**D. His oxygen saturation favors hospital care.** His saturation of 94% exceeds the stability threshold of 90% and does not itself require admission.\n\nTrap: A low CURB-65 score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687.",
+    "explanation": "**Consider hospital care because months of unopened tablets suggest he cannot reliably complete treatment alone.**\n\n**A. His CURB-65 score supports home treatment.** Only age scores, and 1 point can allow home treatment. But the score does not ask whether he really takes his tablets.\n**B. His handling of medicines favors hospital care.** His account conflicts with the unopened tablets, so check who could supervise each dose.\n**C. His daughter's involvement supports home treatment.** Weekly visits identified the problem but cannot ensure daily treatment between visits.\n**D. His oxygen saturation favors hospital care.** His saturation of 94% exceeds the stability threshold of 90% and does not itself require admission.\n\nTrap: A low CURB-65 score cannot establish whether someone will actually take the antibiotics.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685–1687.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1685–1687",
     "images": [],
     "topic": 27,
@@ -765863,7 +765863,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His CURB-65 score supports home treatment.** Only age scores a CURB-65 point."
+          "body": ". His CURB-65 score supports home treatment.** Only age scores, and 1 point can allow home treatment. But the score does not ask whether he really takes his tablets."
         }
       ],
       [
@@ -778247,7 +778247,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: Piperacillin/tazobactam with levofloxacin fits the late-onset regimen because her hospital-acquired pneumonia began on day 8.**\n\n**A. Ceftriaxone with azithromycin.** This combination suits inpatient treatment of community-acquired pneumonia. Her illness began during hospitalization.\n**B. Ceftriaxone alone.** This fits pneumonia starting before day 5 in a patient without other risk factors.\n**C. Piperacillin/tazobactam with levofloxacin.** The late regimen combines an antipseudomonal beta-lactam with a drug from another active class.\n**D. Ertapenem alone.** Ertapenem can target organisms producing extended-spectrum beta-lactamases. Her history gives no such isolate.\n\nTrap: Even when a single antibiotic suffices, ceftriaxone alone lacks the required activity against Pseudomonas.\n\nCurrent practice: Now: Use the 2016 risk-based approach. A single antipseudomonal drug can suffice for her. Use two classes after intravenous antibiotics within 90 days or with high mortality risk from septic shock or a need for ventilation because of pneumonia. Bronchiectasis and cystic fibrosis also favor two.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688, Tables 105-8 to 105-10. Kalil et al., Clin Infect Dis 2016, hospital-acquired pneumonia guideline, section XII, Table 4 and remarks.",
+    "explanation": "**Exam: Piperacillin/tazobactam with levofloxacin fits the late-onset regimen because her hospital-acquired pneumonia began on day 8.**\n\n**A. Ceftriaxone with azithromycin.** This combination suits inpatient treatment of community-acquired pneumonia. Her illness began during hospitalization.\n**B. Ceftriaxone alone.** This fits pneumonia starting before day 5 in a patient without other risk factors.\n**C. Piperacillin/tazobactam with levofloxacin.** The late regimen combines an antipseudomonal beta-lactam with a drug from another active class.\n**D. Ertapenem alone.** Ertapenem can target organisms producing extended-spectrum beta-lactamases. Her history gives no such isolate.\n\nTrap: Even when a single antibiotic suffices, ceftriaxone alone lacks the required activity against Pseudomonas.\n\nCurrent practice: Now (2016) one drug may be enough for her if it covers Pseudomonas and Staphylococcus aureus, such as piperacillin-tazobactam or cefepime. Add vancomycin or linezolid if over 20% of Staphylococcus aureus in her unit is methicillin-resistant or the rate is unknown. Two classes are for bronchiectasis, intravenous antibiotics within 90 days, septic shock or ventilation for the pneumonia.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688, Tables 105-8 to 105-10. Kalil et al., Clin Infect Dis 2016, hospital-acquired pneumonia guideline, section XII, Table 4 and remarks.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1687–1688",
     "images": [],
     "topic": 27,
@@ -778316,7 +778316,7 @@
         ]
       },
       {
-        "text": "\nTrap: Even when a single antibiotic suffices, ceftriaxone alone lacks the required activity against Pseudomonas.\n\nCurrent practice: Now: Use the 2016 risk-based approach. A single antipseudomonal drug can suffice for her. Use two classes after intravenous antibiotics within 90 days or with high mortality risk from septic shock or a need for ventilation because of pneumonia. Bronchiectasis and cystic fibrosis also favor two.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688, Tables 105-8 to 105-10. Kalil et al., Clin Infect Dis 2016, hospital-acquired pneumonia guideline, section XII, Table 4 and remarks."
+        "text": "\nTrap: Even when a single antibiotic suffices, ceftriaxone alone lacks the required activity against Pseudomonas.\n\nCurrent practice: Now (2016) one drug may be enough for her if it covers Pseudomonas and Staphylococcus aureus, such as piperacillin-tazobactam or cefepime. Add vancomycin or linezolid if over 20% of Staphylococcus aureus in her unit is methicillin-resistant or the rate is unknown. Two classes are for bronchiectasis, intravenous antibiotics within 90 days, septic shock or ventilation for the pneumonia.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687–1688, Tables 105-8 to 105-10. Kalil et al., Clin Infect Dis 2016, hospital-acquired pneumonia guideline, section XII, Table 4 and remarks."
       }
     ],
     "he": {
@@ -815745,7 +815745,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Extend treatment for Legionella. The organism can change total treatment duration even when an early switch to oral therapy is possible.**\n\n**A. Bacteremia extends the required duration of intravenous antibiotic therapy.** Bacteremia alone does not prolong intravenous therapy. Fever beyond 72 hours, multiple persistent signs of instability, inadequate coverage or complications can prolong overall treatment.\n**B. Oral switch after clinical stability shortens hospital stay but worsens outcomes.** Switching after clinical stability shortens hospitalization without worsening outcomes in suitable patients.\n**C. Legionella infection calls for treatment beyond the usual 5 to 7 days.** Resistant gram-negative bacilli and methicillin-resistant Staphylococcus aureus are additional reasons for longer treatment.\n**D. Isolation of a causative organism should prompt broader antibiotic coverage.** Once the pathogen is identified, narrow treatment to an active agent when possible.\n\nTrap: Separate the days of intravenous treatment from total antibiotic days. Bacteremia alone does not determine when to switch routes.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689-1690.",
+    "explanation": "**Extend treatment for Legionella. The organism can change total treatment duration even when an early switch to oral therapy is possible.**\n\n**A. Bacteremia extends the required duration of intravenous antibiotic therapy.** Bacteremia alone does not prolong intravenous therapy. Fever beyond 72 hours, multiple persistent signs of instability, inadequate coverage or complications can prolong overall treatment.\n**B. Oral switch after clinical stability shortens hospital stay but worsens outcomes.** Switching after clinical stability shortens hospitalization without worsening outcomes in suitable patients.\n**C. Legionella infection calls for treatment beyond the usual 5 to 7 days.** Resistant gram-negative bacilli and methicillin-resistant Staphylococcus aureus are additional reasons for longer treatment.\n**D. Isolation of a causative organism should prompt broader antibiotic coverage.** Once the pathogen is identified, narrow treatment to an active agent when possible.\n\nTrap: Separate the days of intravenous treatment from total antibiotic days. Bacteremia alone does not determine when to switch routes.\n\nCurrent practice: Now (2025) less than 5 days, but at least 3, is suggested once nonsevere community-acquired pneumonia is stable. Suspected Legionella, a recent hospital stay or living in a nursing home argue against this short course.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689-1690. American Thoracic Society 2025 pneumonia guideline, clinician summary 2026, PDF pp. 4–5.",
     "ref": "Hazzard 8e, Ch. 105, pp. 1689-1690",
     "images": [],
     "topic": 27,
@@ -815814,7 +815814,7 @@
         ]
       },
       {
-        "text": "\nTrap: Separate the days of intravenous treatment from total antibiotic days. Bacteremia alone does not determine when to switch routes.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689-1690."
+        "text": "\nTrap: Separate the days of intravenous treatment from total antibiotic days. Bacteremia alone does not determine when to switch routes.\n\nCurrent practice: Now (2025) less than 5 days, but at least 3, is suggested once nonsevere community-acquired pneumonia is stable. Suspected Legionella, a recent hospital stay or living in a nursing home argue against this short course.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689-1690. American Thoracic Society 2025 pneumonia guideline, clinician summary 2026, PDF pp. 4–5."
       }
     ],
     "examForm": "statement"
