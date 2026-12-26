@@ -199661,7 +199661,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Frontotemporal dementia includes primary progressive aphasia, in which language is affected first and memory is relatively spared.**\n\n**A. דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular dementia typically has an acute onset after a single vascular event or a stepwise decline with multiple infarcts. A progressive decline with fluctuating cognition, attention and alertness is the typical course of dementia with Lewy bodies.\n**B. דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Dementia with Lewy bodies is a progressive decline with fluctuating attention, whereas an acute onset belongs to vascular dementia and memory as the most commonly affected domain to Alzheimer disease. On episodic memory tasks, patients with Lewy bodies typically perform better than patients with Alzheimer disease.\n**C. אלצהיימר – פגיעה בזיכרון ארוך טווח וחסרים נוירולוגיים פוקליים.** Alzheimer disease begins insidiously over months to years with impaired learning and recall of recent information plus another cognitive domain, whereas acute focal neurologic signs point to cerebrovascular disease.\n**D. דמנציה פרונטו-טמפורלית (FTD) – הפרעה בשפה עם זיכרון שמור יחסית.** Frontotemporal dementia may show early prominent language abnormalities, with relative sparing of memory and visuospatial skills. When isolated language symptoms exist for at least 2 years in the initial stages of the decline, the syndrome is termed primary progressive aphasia.\n\nTrap: The vascular pairing tempts because cognitive symptoms may fluctuate in vascular dementia too. The domains it affects depend on the location of the strokes, so impaired attention is not its characteristic presentation.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988.",
+    "explanation": "**Frontotemporal dementia includes primary progressive aphasia, in which language is affected first and memory is relatively spared.**\n\n**A. דמנציה וסקולרית – תסמינים קוגניטיביים פלוקטואטיביים עם פגיעה בקשב.** Vascular dementia typically has an acute onset after a single vascular event or a stepwise decline with multiple infarcts. A progressive decline with fluctuating cognition, attention and alertness is the typical course of dementia with Lewy bodies.\n**B. דמנציה עם גופיפי לוי (LBD) – ירידה קוגניטיבית אקוטית בעיקר בזיכרון קצר טווח.** Dementia with Lewy bodies is a progressive decline with fluctuating attention, whereas an acute onset belongs to vascular dementia and memory as the most commonly affected domain to Alzheimer disease. On episodic memory tasks, patients with Lewy bodies typically perform better than patients with Alzheimer disease.\n**C. אלצהיימר – פגיעה בזיכרון ארוך טווח וחסרים נוירולוגיים פוקליים.** Alzheimer disease begins insidiously over months to years with impaired learning and recall of recent information plus another cognitive domain, whereas acute focal neurologic signs point to cerebrovascular disease.\n**D. דמנציה פרונטו-טמפורלית (FTD) – הפרעה בשפה עם זיכרון שמור יחסית.** Frontotemporal dementia may show early prominent language abnormalities, with relative sparing of memory and visuospatial skills. When isolated language symptoms exist for at least 2 years in the initial stages of the decline, the syndrome is termed primary progressive aphasia.\n\nTrap: The vascular pairing tempts because attention can suffer in vascular dementia too. Its course is acute or stepwise, though, and the domains affected depend on where the strokes are. Cognition that fluctuates points to Lewy bodies.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988.",
     "ref": "Hazzard 8e · p. 908 · Table 59-5",
     "images": [],
     "topic": 6,
@@ -199729,7 +199729,7 @@
         ]
       },
       {
-        "text": "\nTrap: The vascular pairing tempts because cognitive symptoms may fluctuate in vascular dementia too. The domains it affects depend on the location of the strokes, so impaired attention is not its characteristic presentation.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988."
+        "text": "\nTrap: The vascular pairing tempts because attention can suffer in vascular dementia too. Its course is acute or stepwise, though, and the domains affected depend on where the strokes are. Cognition that fluctuates points to Lewy bodies.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 908, Tables 59-1 and 59-5, and ch. 63, pp. 983, 987, 988."
       }
     ]
   },
@@ -737328,7 +737328,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Persistent albuminuria makes an angiotensin-converting enzyme inhibitor the first choice, ahead of the thiazide-type diuretic usual at this age.**\n\n**A. Ramipril.** Angiotensin-converting enzyme inhibitors preserve renal function and decrease proteinuria. His potassium and creatinine permit it.\n**B. Amlodipine.** A long-acting calcium channel blocker suits systolic hypertension and has no metabolic effects. It would be a good first drug if he had no albuminuria.\n**C. Chlorthalidone.** This is the usual first drug for most older patients, and it can be added if his pressure stays high. It is not known to reduce albuminuria as an angiotensin-converting enzyme inhibitor does.\n**D. Bisoprolol.** Beta blockers are not recommended as the only drug in uncomplicated hypertension. An earlier infarction would be a reason to choose one.\n\nTrap: Chlorthalidone is tempting as the preferred first drug in older patients, but his albuminuria calls for a drug that reduces it.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226.",
+    "explanation": "**Persistent albuminuria makes an angiotensin-converting enzyme inhibitor the first choice, ahead of the thiazide-type diuretic usual at this age.**\n\n**A. Ramipril.** Angiotensin-converting enzyme inhibitors preserve renal function and decrease proteinuria. His potassium and creatinine permit it.\n**B. Amlodipine.** A long-acting calcium channel blocker suits systolic hypertension and has no metabolic effects. It would be a good first drug if he had no albuminuria.\n**C. Chlorthalidone.** This is the usual first drug for most older patients, and it can be added if his pressure stays high. Persistent albuminuria is what puts an angiotensin-converting enzyme inhibitor ahead of it here.\n**D. Bisoprolol.** Beta blockers are not recommended as the only drug in uncomplicated hypertension. An earlier infarction would be a reason to choose one.\n\nTrap: Chlorthalidone is tempting as the usual first drug in older patients, but his albuminuria makes an angiotensin-converting enzyme inhibitor the first choice.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226.",
     "ref": "Hazzard 8e, Ch. 79, pp. 1225–1226",
     "images": [],
     "topic": 19,
@@ -737364,7 +737364,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Chlorthalidone.** This is the usual first drug for most older patients, and it can be added if his pressure stays high. It is not known to reduce albuminuria as an angiotensin-converting enzyme inhibitor does."
+          "body": ". Chlorthalidone.** This is the usual first drug for most older patients, and it can be added if his pressure stays high. Persistent albuminuria is what puts an angiotensin-converting enzyme inhibitor ahead of it here."
         }
       ],
       [
@@ -737400,7 +737400,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chlorthalidone is tempting as the preferred first drug in older patients, but his albuminuria calls for a drug that reduces it.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226."
+        "text": "\nTrap: Chlorthalidone is tempting as the usual first drug in older patients, but his albuminuria makes an angiotensin-converting enzyme inhibitor the first choice.\n\nReference · Hazzard 8e, Ch. 79, pp. 1225–1226."
       }
     ],
     "content_changed": true,

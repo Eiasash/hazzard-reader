@@ -303,7 +303,7 @@ Radioactive iodine ablates residual disease in selected cases (recombinant TSH a
 Palpable or incidental thyroid nodule: check serum TSH and dedicated thyroid ultrasound (p. 1555)
 Serum TSH low (p. 1555)?
 yes: Order a radionuclide scan. A hot nodule is rarely cancer and needs no FNA.
-no: Take an FNA under ultrasound guidance if the nodule meets the criteria. After a benign result, or when the nodule does not meet the criteria, keep it under ultrasound follow-up. Repeat the ultrasound at 12 to 18 months and then every 2 to 5 years. A nodule that was sampled twice needs no further FNA.
+no: Take an FNA under ultrasound guidance if the nodule meets the criteria. After a benign result, or when the nodule does not meet the criteria, keep it under ultrasound follow-up. Repeat the ultrasound at 12 to 18 months and then every 2 to 5 years. After two benign aspirates, the nodule needs no further FNA. If it presses on the tissues around it, surgery may still be needed.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1554">Hazzard p. 1554–1556</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-5">Figure 98-5</a>; ETA thyroid nodule guideline (Durante et al., <em>Eur Thyroid J</em> 2023;12:e230067); ATA 2015 (high suspicion &lt;12 mo, low-intermediate 12–24 mo, very low ≥24 mo); NICE guideline NG230 (2022, recs 1.3.1, 1.3.4, 1.4.1–1.4.5); ATA 2025 (<2 cm lobectomy)</p>

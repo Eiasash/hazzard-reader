@@ -43874,12 +43874,6 @@
       "firstSix": "There are several reasons why thiazide-type",
       "sha256": "eb8150d8e6088637337f895a79d3454dd36e1d95d5ad89e3b6cbe5c74f505d3a"
     },
-    "question/mcq-1f51c78057115b1cc454bb4c/option/2@9723c3029e1f782423cf817d33bdf737d3901894d628c1e31516ee946e75785a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1226",
-      "firstSix": "Decrease proteinuria",
-      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
-    },
     "question/mcq-1f51c78057115b1cc454bb4c/option/3@46b79062d47996b2600a4536f6cd6b60916092104ea8477004ba9e0bf696058e": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
@@ -43891,12 +43885,6 @@
       "locator": "p. 1226",
       "firstSix": "Adrenergic receptor antagonists As discussed previously",
       "sha256": "cd2b4d3d1f2396263c8fbb0182ef0d8259943db0ccd5c6624f6d13dcdcb39d68"
-    },
-    "question/mcq-1f51c78057115b1cc454bb4c/trap@ee619602bf10a3d200f6cae0e365f01daf6216fb4de1164b74ceafd3d7735ad5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1225",
-      "firstSix": "If target blood pressure is not",
-      "sha256": "8bab672bef3c524598048f500eb9d12da5227839b834a4134c73aefe64b9499d"
     },
     "question/mcq-1f53e6eb14734df353a79cd6/opening@cd788d9457165fde7801519c96d136e1357c68341cc4a7280902a8a1950b3c8b": {
       "source": "Hazzard 8e",
@@ -97338,18 +97326,6 @@
       "source": "Hazzard 8e"
     },
     "question/mcq-4dff765078655193f686e847/option/3@d04847b5e89737479a1d0d5cabdf957254efc9d732a4b8337b562ebf49f21a1d": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4dff765078655193f686e847/trap@5692546394b892808b8074e62ee43e0d882999ec5a5539aa070ee1dd1c7e28c7": {
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "locator": "p. 908",
-      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4dff765078655193f686e847/trap@86d1c658537c0fa7b470afb41844090561b539f1e967f8f7e0ed27aa3e496bbd": {
       "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
       "locator": "p. 908",
       "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
@@ -319642,12 +319618,6 @@
       "firstSix": "חולים עם J JאיJספיקתJלבJבדרגהJII-III JJ אוLVEF",
       "sha256": "1b7f2c0b16e954ab8932d97d8e061ea68905ecd833ef67be3eaaf3e66e02c364"
     },
-    "study/76s/sentence/d5cd39a5c529a7ce1100@d5cd39a5c529a7ce110072c6e4f7cd609a90cf8f957d58cb08725b10d201e9a2": {
-      "source": "guidelines/MoH-circular-54-2006-cardiac-rehabilitation-eligibility-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "חולים עם J JאיJספיקתJלבJבדרגהJII-III JJ אוLVEF",
-      "sha256": "1b7f2c0b16e954ab8932d97d8e061ea68905ecd833ef67be3eaaf3e66e02c364"
-    },
     "study/76s/sentence/0913c63cd230f322b957@0913c63cd230f322b957ffc1ab38e190735b3a3c18d0379da3557aea471d7e16": {
       "source": "guidelines/MoH-me-health-2026-cardiac-rehabilitation-Hebrew.html",
       "locator": "section: תוכנית שיקום לב מרחוק תכלול:",
@@ -332176,30 +332146,6 @@
       "firstSix": "Biofeedback and pelvic strengthening exercises are",
       "sha256": "eb8194134bc6179545ee1210f93a9f140c75ba348f36c5f4a27e60f4ac8263f4"
     },
-    "study/98s/diagram/549e80144d7261f6e9ba@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "All other patients meeting the criteria",
-      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
-    },
-    "study/98s/diagram/549e80144d7261f6e9ba@6396ccd5aa073d3597e38d3baf17d761fd6251a039b9f92f7553140f1265105b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "However because false negatives do occur",
-      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
-    },
-    "study/98s/diagram/549e80144d7261f6e9ba@d470a61d8764973e4ce2855dfe5f501a33e400c6c158f9a7197bd813b1726f4d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Benign nodules should be followed up",
-      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
-    },
-    "study/98s/diagram/549e80144d7261f6e9ba@53d2343f33c585cef08c740b1f2501b5dcfc334c7b03144da5e199ada2e8b20c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Any nodule that has undergone FNA",
-      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
-    },
     "study/75s/diagram/1123eeb427fbb429938e@7029d9eb069baedb3e1981730fa1533957b65047ababc7b038e774371ebf488a": {
       "source": "Hazzard 8e",
       "locator": "p. 1152",
@@ -332259,36 +332205,6 @@
       "locator": "p. 775",
       "firstSix": "A pooled analysis of multiple trials",
       "sha256": "9a098810a40e7bf24ada6b8debe4eda9b6602f08f3f0488c717f10fecd07a44d"
-    },
-    "study/102s/diagram/93e03a835c384dd3f897@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "In summary lumbar spinal stenosis should",
-      "sha256": "3d225d18b829b50795f68956ca2da7caccaf613f515a716093a53d5ac9a66d29"
-    },
-    "study/102s/diagram/93e03a835c384dd3f897@4920bfbdaaed8e3bad3fbcc532ca60578f631ea062449ee7fb0e3403814728d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1640",
-      "firstSix": "Once aware of these movements the",
-      "sha256": "ad53ef0a16a724b5750c61908d121d97a41317397509cf2c3b77df99811d29a7"
-    },
-    "study/102s/diagram/93e03a835c384dd3f897@0caea791f297f9d43aec2665bbdcbbe0839190e66e0650c5b3431915a9c4e82e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "A randomized trial of 400 older",
-      "sha256": "45d6e41e8876546916b1492426f6e1ecc34bf316d3c6b7322511ab94ac9a6477"
-    },
-    "study/102s/diagram/93e03a835c384dd3f897@9dbacd9fd70df569b70b1efebfcd69cd9ec3222e24da679fd73e2d8442fc9650": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "If this approach does not give",
-      "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
-    },
-    "study/102s/diagram/93e03a835c384dd3f897@8dfd31aa94730c19ecbfb5df5eccfae2a0af0f4e7af3a9ea1fb59b83e222a2b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Those patients with high self-reported health",
-      "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
     },
     "study/106s/diagram/8ce5204df2c368ffdd6a@8ce5204df2c368ffdd6a7e0dd6b07ff9e1ba60578e50cb60cc1101dfda896716": {
       "source": "Hazzard 8e",
@@ -343987,30 +343903,6 @@
       "firstSix": "In practice pain is often the",
       "sha256": "9b3e20247994f393b12a59ab5e924a9eb34050ae96dd763b6cc145f0f69748fe"
     },
-    "study/93s/row/fc4e98285c6a9586fa1f@14cd55db3109af514144d27afb744b533883ffd8573c5b4450b5d0358e92e32c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1461",
-      "firstSix": "Therefore while younger patients usually receive",
-      "sha256": "2d7392a7071c64ea2f216716d099ab4d1dcb7dfcbe0c11fd212605644add5021"
-    },
-    "study/93s/row/fc4e98285c6a9586fa1f@b91423d17a566b367836d6ac7332818f254457b0d3f7373837abf6c5ac022a8f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1461",
-      "firstSix": "Hypofractionation or less frequent administration of",
-      "sha256": "a5a563a558168242f328ef2dfaad3068b3b4487cc17605828f9007e581c0872f"
-    },
-    "study/93s/row/fc4e98285c6a9586fa1f@495655a901ef44f974ea39e63b519ced743ad210d25e7d812a9ff8dad6ed2030": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1461",
-      "firstSix": "Radiation therapy Fractionated radiation therapy RT",
-      "sha256": "2363f2a26afac8dea4faa95d815bea6384c46c71fe128bf5b2f3430040048771"
-    },
-    "study/93s/row/fc4e98285c6a9586fa1f@ce8bdbc87a64a99c178084d1181511d86f9695c09c481e1a5e0a5d4e1d2a0698": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1461",
-      "firstSix": "Providers should also be aware that",
-      "sha256": "6ca13f49945dcdca510742c39cb10128fdffe86d1040f2cbb225ec35da709b09"
-    },
     "study/93s/row/f06450924d9c7f879cb7@b6d046a0be20d6948ab691308faa7f22abad06df028afbfefb7a27bece3a70c6": {
       "source": "Hazzard 8e",
       "locator": "p. 1462",
@@ -346728,6 +346620,204 @@
       "locator": "section: The Clinical Problem",
       "firstSix": "The clinical course of advanced dementia",
       "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
+    },
+    "question/mcq-1f51c78057115b1cc454bb4c/option/2@e352de2c77c04809beb03b4b12f249ad5c9efde22305550babf60d1ad3e4123d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Decrease proteinuria",
+      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
+    },
+    "question/mcq-1f51c78057115b1cc454bb4c/trap@7dd2ff1b20dc39f45438eb99df50567630f202ad8d40f48c399c6d14149445e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1226",
+      "firstSix": "Decrease proteinuria",
+      "sha256": "a1b8e22dcb0deaa4a5ae83535620dfa8a01adcf6e4a2d9c921e71981c7675c63"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@c6e1a2b24203b8842d6dcb635030110c1079501f3e65c8f04bb2c530b7515dac": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@56b7109a215d30e28eecb52c5a310234c228bc92aa4419cd720c81a93cbe9db8": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4dff765078655193f686e847/trap@c33c5b4127045fba7fc3286d5bd86a6b70efcaccbc57ce01855c2f3c898751f0": {
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "locator": "p. 908",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f",
+      "source": "Hazzard 8e"
+    },
+    "study/93s/row/cb28dd6864ab65c049b7@79848695733afd755031f0cd34887f2712c47295a7e62da67d68aa36ef5606c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Therefore while younger patients usually receive",
+      "sha256": "2d7392a7071c64ea2f216716d099ab4d1dcb7dfcbe0c11fd212605644add5021"
+    },
+    "study/93s/row/cb28dd6864ab65c049b7@422117de7f7019018361b3cd6eca447185c08df81611f032e31a7e37dfe8b89d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Hypofractionation or less frequent administration of",
+      "sha256": "a5a563a558168242f328ef2dfaad3068b3b4487cc17605828f9007e581c0872f"
+    },
+    "study/93s/row/cb28dd6864ab65c049b7@495655a901ef44f974ea39e63b519ced743ad210d25e7d812a9ff8dad6ed2030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Radiation therapy Fractionated radiation therapy RT",
+      "sha256": "2363f2a26afac8dea4faa95d815bea6384c46c71fe128bf5b2f3430040048771"
+    },
+    "study/93s/row/cb28dd6864ab65c049b7@ce8bdbc87a64a99c178084d1181511d86f9695c09c481e1a5e0a5d4e1d2a0698": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Providers should also be aware that",
+      "sha256": "6ca13f49945dcdca510742c39cb10128fdffe86d1040f2cbb225ec35da709b09"
+    },
+    "study/98s/diagram/3e59f8675c4347470a71@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "All other patients meeting the criteria",
+      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
+    },
+    "study/98s/diagram/3e59f8675c4347470a71@6396ccd5aa073d3597e38d3baf17d761fd6251a039b9f92f7553140f1265105b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However because false negatives do occur",
+      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
+    },
+    "study/98s/diagram/3e59f8675c4347470a71@d470a61d8764973e4ce2855dfe5f501a33e400c6c158f9a7197bd813b1726f4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Benign nodules should be followed up",
+      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
+    },
+    "study/98s/diagram/3e59f8675c4347470a71@3583d801f85f5389b58d1956dc8bc425284cb6d192bd6052c1d3240ac8a50eea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Any nodule that has undergone FNA",
+      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
+    },
+    "study/98s/diagram/3e59f8675c4347470a71@9bb6ca96decaac8be97c6357b17d309275f4c5bc4bb3650caa228608f6b65693": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Even if FNA confirms benign nodular",
+      "sha256": "8b3c4aaf5e5e28c420e5830884893675df1261ab9c6dc3c9481e49ad19cae5fa"
+    },
+    "study/76s/sentence/23e02506c539097fc6d9@23e02506c539097fc6d925c412c8eaa1b2cbf676c6a4dab535021a5009024abc": {
+      "source": "guidelines/MoH-circular-54-2006-cardiac-rehabilitation-eligibility-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "חולים עם J JאיJספיקתJלבJבדרגהJII-III JJ אוLVEF",
+      "sha256": "1b7f2c0b16e954ab8932d97d8e061ea68905ecd833ef67be3eaaf3e66e02c364"
+    },
+    "study/102s/diagram/74e6b091a77fc646cbd4@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "In summary lumbar spinal stenosis should",
+      "sha256": "3d225d18b829b50795f68956ca2da7caccaf613f515a716093a53d5ac9a66d29"
+    },
+    "study/102s/diagram/74e6b091a77fc646cbd4@4920bfbdaaed8e3bad3fbcc532ca60578f631ea062449ee7fb0e3403814728d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Once aware of these movements the",
+      "sha256": "ad53ef0a16a724b5750c61908d121d97a41317397509cf2c3b77df99811d29a7"
+    },
+    "study/102s/diagram/74e6b091a77fc646cbd4@0caea791f297f9d43aec2665bbdcbbe0839190e66e0650c5b3431915a9c4e82e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "A randomized trial of 400 older",
+      "sha256": "45d6e41e8876546916b1492426f6e1ecc34bf316d3c6b7322511ab94ac9a6477"
+    },
+    "study/102s/diagram/74e6b091a77fc646cbd4@dfb0159a7b0c69b8d19a585b3d94e4dd222947b9a8687b6f8a9ea59aaa63eea7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Evidence-based guidelines now recommend surgery for",
+      "sha256": "07f567646be0ef714da45fa10b08b3c6cbf690e230f26df6d217d1bf69498b6a"
+    },
+    "study/102s/diagram/74e6b091a77fc646cbd4@8dfd31aa94730c19ecbfb5df5eccfae2a0af0f4e7af3a9ea1fb59b83e222a2b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Those patients with high self-reported health",
+      "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "All other patients meeting the criteria",
+      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@6396ccd5aa073d3597e38d3baf17d761fd6251a039b9f92f7553140f1265105b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However because false negatives do occur",
+      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@d470a61d8764973e4ce2855dfe5f501a33e400c6c158f9a7197bd813b1726f4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Benign nodules should be followed up",
+      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@53d2343f33c585cef08c740b1f2501b5dcfc334c7b03144da5e199ada2e8b20c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Any nodule that has undergone FNA",
+      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "In summary lumbar spinal stenosis should",
+      "sha256": "3d225d18b829b50795f68956ca2da7caccaf613f515a716093a53d5ac9a66d29"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@4920bfbdaaed8e3bad3fbcc532ca60578f631ea062449ee7fb0e3403814728d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Once aware of these movements the",
+      "sha256": "ad53ef0a16a724b5750c61908d121d97a41317397509cf2c3b77df99811d29a7"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@0caea791f297f9d43aec2665bbdcbbe0839190e66e0650c5b3431915a9c4e82e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "A randomized trial of 400 older",
+      "sha256": "45d6e41e8876546916b1492426f6e1ecc34bf316d3c6b7322511ab94ac9a6477"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@9dbacd9fd70df569b70b1efebfcd69cd9ec3222e24da679fd73e2d8442fc9650": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "If this approach does not give",
+      "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@8dfd31aa94730c19ecbfb5df5eccfae2a0af0f4e7af3a9ea1fb59b83e222a2b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Those patients with high self-reported health",
+      "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
+    },
+    "study/93s/row/fc4e98285c6a9586fa1f@14cd55db3109af514144d27afb744b533883ffd8573c5b4450b5d0358e92e32c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Therefore while younger patients usually receive",
+      "sha256": "2d7392a7071c64ea2f216716d099ab4d1dcb7dfcbe0c11fd212605644add5021"
+    },
+    "study/93s/row/fc4e98285c6a9586fa1f@b91423d17a566b367836d6ac7332818f254457b0d3f7373837abf6c5ac022a8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Hypofractionation or less frequent administration of",
+      "sha256": "a5a563a558168242f328ef2dfaad3068b3b4487cc17605828f9007e581c0872f"
+    },
+    "study/93s/row/fc4e98285c6a9586fa1f@495655a901ef44f974ea39e63b519ced743ad210d25e7d812a9ff8dad6ed2030": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Radiation therapy Fractionated radiation therapy RT",
+      "sha256": "2363f2a26afac8dea4faa95d815bea6384c46c71fe128bf5b2f3430040048771"
+    },
+    "study/93s/row/fc4e98285c6a9586fa1f@ce8bdbc87a64a99c178084d1181511d86f9695c09c481e1a5e0a5d4e1d2a0698": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1461",
+      "firstSix": "Providers should also be aware that",
+      "sha256": "6ca13f49945dcdca510742c39cb10128fdffe86d1040f2cbb225ec35da709b09"
     }
   },
   "corrections": {
@@ -352165,7 +352255,7 @@
     },
     "question/mcq-1f51c78057115b1cc454bb4c": {
       "issue": "meaning-meaning-b14-mcq-1f51c78057115b1cc454bb4c",
-      "change": "fea2ea1f966f2f9b6409b23a4bb1ba547de8a058438b73c0cdc146e17cbd00d7"
+      "change": "7368d4770e143131731d7dc90c0f463d56fa89092f7abeff89924eaf9fb344af"
     },
     "question/mcq-1f53e6eb14734df353a79cd6": {
       "change": "5325c50636c23c8d0d67b3043f024a351d19f4b0bc69341750ae42332ea54b9a",
@@ -356412,7 +356502,7 @@
       "change": "efd77aa84294d6e6eb0fb3f9ca332437e70b00eab4c5bd7e05455531e16c9892"
     },
     "question/mcq-4dff765078655193f686e847": {
-      "change": "5b205b68d2859aa21c61dd255b154eb11dc1f60b38cda488a3303b403403232c",
+      "change": "4eb3603fced118419c2f249ea70f7a731c7a4b20f3cee0a833a78b2af29e1a77",
       "issue": "blocks-2412/mcq-4dff765078655193f686e847"
     },
     "question/mcq-4dffaadc94909e1fad5d4e2c": {
@@ -378415,10 +378505,6 @@
       "issue": "prose-2512/s10/101s",
       "change": "8203a3c75acb5822d67542c0d5c85061b20a795ce39a7df3c49568521c7cba38"
     },
-    "study/102s": {
-      "issue": "prose-2512/s9/102s",
-      "change": "9d715f7d069ec92c4edba79fc8484b2b56e173e07d8946fabd8a70208485723c"
-    },
     "study/103s": {
       "issue": "onefact-2512",
       "change": "4144c1a072b1ae442c6948be7db7b41f1d7a30033802fe94b450706dda48d855"
@@ -378731,10 +378817,6 @@
       "issue": "prose-2512/s9/75s",
       "change": "0e49a54d7d6ffd10bef959fa318555cf1675a5c2d995f24416832dda1c0c407d"
     },
-    "study/76s": {
-      "issue": "prose-2512/s8b/76s",
-      "change": "f94a43fa2887d6a77b775110e3bdfd9e7650ad42b48c0e98134c810a0d6a6801"
-    },
     "study/77s": {
       "issue": "onefact-2512",
       "change": "bb83e59fb219ceb08b63619db71fca246e059bf6a47d2f0b2fded460eca45d7c"
@@ -378807,10 +378889,6 @@
       "issue": "prose-2512/s3/92s",
       "change": "61724b254253ccb40764c325a76663b1080502c0fbcfd614c8c7f00fd97c1f62"
     },
-    "study/93s": {
-      "issue": "prose-2512/s2/93s",
-      "change": "200628e3d0aee9ae7b3f1da7977fff84e9bcf1275156480a023d24dcd0022cd0"
-    },
     "study/94s": {
       "change": "96d984b0986078e7920b7304872d7b62a2a2694acfcb1a7b47174ba7df22d042",
       "issue": "caveats-2512/s6/94s"
@@ -378826,10 +378904,6 @@
     "study/97s": {
       "issue": "prose-2512/s10/97s",
       "change": "723f9f3f22c0c040bcc4625f5855478f771332085744db2fe91167dd9ef582e5"
-    },
-    "study/98s": {
-      "issue": "prose-2512/s9/98s",
-      "change": "9bda2ff3683c74a9f596263454c035b4efbac9ac56890532d0c77cda95ab9187"
     },
     "study/99s": {
       "issue": "prose-2512/s7/99s",
@@ -379066,6 +379140,22 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
+    },
+    "study/102s": {
+      "issue": "prose-2512/s15/102s",
+      "change": "61112ca4c5426ba288fa13dae18876241e552db8cd56ea7269c8d2a276d213f6"
+    },
+    "study/76s": {
+      "issue": "prose-2512/s15/76s",
+      "change": "ab355c5159d6b8e247269afbc06e54c1edffd4a30ba1dab407a74be6af29fce2"
+    },
+    "study/93s": {
+      "issue": "prose-2512/s15/93s",
+      "change": "64e7dce2835611617d2ddeaed419c8304ef2039c54d41b74785fc944c2e7d624"
+    },
+    "study/98s": {
+      "issue": "prose-2512/s15/98s",
+      "change": "8fb72c014539c5d0878cc2c6b8646d753f8caac64538f58191fffe294a2ac031"
     }
   }
 }
