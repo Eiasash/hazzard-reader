@@ -463891,18 +463891,10 @@
       ]
     },
     "study/42s/sentence/1bba13924bde46e9df6b@1bba13924bde46e9df6b155964979e5e5d5a51f4df22994b9e23d0917f281f93": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "Protein/caloric supplementation is recommended when weight",
-      "sha256": "f62e256897059cc56e9f3f74664c8c0d33739d1d3b7012abd01a33dcc02f3c54",
-      "also": [
-        {
-          "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-          "locator": "section: Nutritional considerations in exercise and drug regimens",
-          "firstSix": "Incorporating nutritional support may further improve",
-          "sha256": "61f52690406dbd9463c7bb89220e052356a9169ab60226dfd8070ff73b842406"
-        }
-      ]
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
     },
     "study/42s/sentence/f9425e70e58c21cfc3bd@f9425e70e58c21cfc3bdd0edc5819cff3abcd221fe84905873ec88a16d17d15b": {
       "source": "Hazzard 8e",
@@ -464024,20 +464016,6 @@
         }
       ]
     },
-    "study/42s/row/3b7c0d2e8f2f19c4fecd@925a5a69644ec04a4c959ecbf883f58c2738a89c243dbd3e1f0a27b589aa700e": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Frailty",
-      "firstSix": "Several intervention studies have shown that",
-      "sha256": "1f8057e57275ed78604685c6d21a275c5bed5e71219a24915250d36732eba9cf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 617",
-          "firstSix": "Also no randomized controlled trial has",
-          "sha256": "195617a7eaa4657a8fb5652e5b89d8d09b44ba889ab7cd0633b4256872b31c2a"
-        }
-      ]
-    },
     "study/42s/sentence/b29f994c30435e4de14e@b29f994c30435e4de14ed9174f7936e520fb23f58b1523378d4d1609909c1c92": {
       "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
       "locator": "section: METHODS",
@@ -464149,18 +464127,10 @@
       ]
     },
     "study/42s/sentence/b7b52ad6f96433577e8e@b7b52ad6f96433577e8e9a6ea8f389705794b365d906b4dd497df0f2c39d76ef": {
-      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-      "locator": "section: METHODS",
-      "firstSix": "Pharmacological treatment as presently available is",
-      "sha256": "2bda35d6701d2e51a176883f3e5f75c8fc7cf503dfa0b44c3e19e10c3d19b12f",
-      "also": [
-        {
-          "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
-          "locator": "section: METHODS",
-          "firstSix": "No recommendation was given for systematic",
-          "sha256": "5441c017aeed4b34f3a07742b749d5b80b8b250b4b8830d03e7ca96a210fcf84"
-        }
-      ]
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
     },
     "study/42s/row/8df9f04a0efc81a1c049@8df9f04a0efc81a1c049e0d7fd1acfd8cc1010409acced624b205b7f9c8a7f98": {
       "source": "Hazzard 8e",
@@ -464259,10 +464229,10 @@
       "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
     },
     "study/42s/sentence/6dfad92ec0f08b01b37e@6dfad92ec0f08b01b37e113e28bd2e87b821ec3becc45e98125c1603ee1d052c": {
-      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
-      "locator": "section: Frailty",
-      "firstSix": "Several intervention studies have shown that",
-      "sha256": "1f8057e57275ed78604685c6d21a275c5bed5e71219a24915250d36732eba9cf",
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6",
       "also": [
         {
           "source": "Hazzard 8e",
@@ -464471,12 +464441,6 @@
       "sha256": "6d6aebce10c6ba527e6c9a079def267e3e58a9847673faacb098f2eabe1335e5"
     },
     "study/42s/sentence/3f325c3975e5d7edd87a@3f325c3975e5d7edd87a9d939c8924ec220c576a6543d38f1b16dd448ba70563": {
-      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
-      "locator": "section: Recommendations",
-      "firstSix": "Summary of ICFSR evidence-based recommendations and",
-      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
-    },
-    "study/42s/row/3b7c0d2e8f2f19c4fecd@5a818b4edbbf46ddfc84c90c3e6c3dfb56f5b83b5e47a16a416905d06f67c203": {
       "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
       "locator": "section: Recommendations",
       "firstSix": "Summary of ICFSR evidence-based recommendations and",
@@ -464858,12 +464822,6 @@
         }
       ]
     },
-    "study/42s/row/3b7c0d2e8f2f19c4fecd@e59f15090f6ac5433ed8cf62ce779863dda9e5fdd49569e135fa09e473d15cd2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "The published report from the conference",
-      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
-    },
     "study/42s/sentence/ecdbabd96c244dc867b4@dac735e846357f96d948ba93a356081de06b783f8609a8e7522dc6cfbc2c19ed": {
       "source": "Hazzard 8e",
       "locator": "p. 619",
@@ -465055,6 +465013,32 @@
           "sha256": "eb4963468a12a053e6d94f4b7922b8a930e7e04304478dd9c6e00c10d4e4bbc0"
         }
       ]
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@925a5a69644ec04a4c959ecbf883f58c2738a89c243dbd3e1f0a27b589aa700e": {
+      "source": "guidelines/PMC11812118-Izquierdo-2025-ICFSR-global-consensus-exercise-older-adults-fulltext.xml",
+      "locator": "section: Frailty",
+      "firstSix": "Several intervention studies have shown that",
+      "sha256": "1f8057e57275ed78604685c6d21a275c5bed5e71219a24915250d36732eba9cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 617",
+          "firstSix": "Also no randomized controlled trial has",
+          "sha256": "195617a7eaa4657a8fb5652e5b89d8d09b44ba889ab7cd0633b4256872b31c2a"
+        }
+      ]
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@1160f647c7f48744ff11d5e494cde585e99fdd1704718895db60bfcd20bb9ddb": {
+      "source": "guidelines/PMC6800406-Dent-2019-ICFSR-physical-frailty-guidelines-fulltext-text-export.md",
+      "locator": "section: Recommendations",
+      "firstSix": "Summary of ICFSR evidence-based recommendations and",
+      "sha256": "ec2344f2914dfa9f99669f5f3f48003bddc68acaee25acef9d903b7b211fe3c6"
+    },
+    "study/42s/row/63350815a1c7ec9a5cc8@e59f15090f6ac5433ed8cf62ce779863dda9e5fdd49569e135fa09e473d15cd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
     }
   },
   "corrections": {
@@ -497300,7 +497284,7 @@
     },
     "study/42s": {
       "issue": "law-2612/s42/42s",
-      "change": "7579b89a8395b91a5fa466653fa908e6f186d2b8d9b127656bcc48fa11e9f8b2"
+      "change": "6e29ab67d56962485cbad8480052b04e2a197aa89c37af46156a395d47e34460"
     },
     "study/43s": {
       "issue": "summary2-2612/s43/43s",
