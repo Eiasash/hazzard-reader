@@ -259,7 +259,7 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
-.sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.sr-only,.heading-in-table-title,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .sim-tools>button {white-space:nowrap}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}

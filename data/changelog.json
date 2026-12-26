@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1054",
+      "date": "2026-12-26",
+      "changes": [
+        "In the tables of the Study pages abbreviations in the column names keep their capitals (KDIGO, UMN, MCV), and page and figure numbers no longer stand in every row.",
+        "On the Harrison pages Key numbers has its name once, in one line with its buttons."
+      ]
+    },
+    {
       "version": "v1053",
       "date": "2026-12-26",
       "changes": [

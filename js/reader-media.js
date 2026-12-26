@@ -438,6 +438,8 @@ function tableTitle(table,wrap,scan,above,chapter){
     if(/^\d+$/.test(reader.cid)&&isTableHeading(title))return {caption:title};
   }
   const headings=[...table.tHead?.rows?.[0]?.cells||[]].map(columnLabel).filter(Boolean);
+  // A Study table right under its heading already has its name there.
+  if(/s$/.test(chapter||'')&&(headings[0]==='Measure'||above?.matches('h2,h3,h4')))return {caption:section()};
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
@@ -465,19 +467,25 @@ function sentenceCaseHeading(text){
 function columnFootnote(cell){
   return [...cell.querySelectorAll('sup')].map(s=>s.textContent).join(',');
 }
+// Study pages are typed in mixed case, so a word in capitals there is an
+// abbreviation. Only the headings of the printed book need the lowercase form.
+function typedHeading(cell,text){
+  return /s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&/\p{Ll}/u.test(text);
+}
+const printLocator=/\s*(?:\bon\s+)?(?:\bpp?\.\s*\d+(?:\s*[–-]\s*\d+)?(?:,\s*\d{2,4}(?:\s*[–-]\s*\d+)?)*|\b(?:Harrison\s+)?(?:Tables?|Figs?\.|Figures?)\s*\d+-\d+[A-Z]?(?:\s*(?:,|to|and|&|–)\s*\d+-\d+[A-Z]?)*)/g;
 function columnLabel(cell){
   const copy=cell.cloneNode(true);
   for(const br of copy.querySelectorAll('br'))br.replaceWith(' ');
   for(const sup of copy.querySelectorAll('sup'))sup.remove();
   let text=HazzardChapterContent.withoutCitationAsides(titleOf(copy));
   if(/^H\d+s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')){
-    text=text.replace(/\s*(?:on\s+)?pp?\.\s*\d+(?:\s*[–-]\s*\d+)?/gi,'').replace(/\s*[,;]\s*(?=[)\]])/g,'').replace(/\s*[,;]\s*$/,'');
+    text=text.replace(printLocator,'').replace(/([(\[])[\s,;]+/g,'$1').replace(/[\s,;]+(?=[)\]])/g,'').replace(/\s*(?:\(\)|\[\])/g,'').replace(/[\s,;]+$/,'');
   }
-  return sentenceCaseHeading(text);
+  return typedHeading(cell,text)?text:sentenceCaseHeading(text);
 }
 function renderColumnCase(cell){
   const text=tableText(cell);
-  if(sentenceCaseHeading(text)===text||cell.querySelector('.table-case-word'))return;
+  if(typedHeading(cell,text)||sentenceCaseHeading(text)===text||cell.querySelector('.table-case-word'))return;
   const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT),parts=[];
   while(walker.nextNode())parts.push(walker.currentNode);
   let first=true;
@@ -554,8 +562,12 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   const previous=neighbor(wrap,'previousElementSibling');
   if(previous?.matches('h2,h3,h4,p:has(>strong:only-child)')&&
      tableText(previous).trim()===display.trim()&&!subject.matches('[data-marked],:has([data-marked])')){
-    subject.classList.add('sr-only');
-    title.classList.add('reading-actions-only');
+    // A short section name shares its line with the two buttons. Sections still lists the heading.
+    if(previous.matches('h2')&&display==='Key numbers'&&!previous.matches('[data-marked],:has([data-marked])'))previous.classList.add('heading-in-table-title');
+    else{
+      subject.classList.add('sr-only');
+      title.classList.add('reading-actions-only');
+    }
   }
   wrap.prepend(title);
   if(source&&subject!==source){
