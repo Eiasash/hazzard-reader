@@ -104,7 +104,7 @@ Treatment begins by correcting all reversible underlying conditions—often requ
 | Inpatient vs ambulatory dyspnea prevalence | Up to 1/2 of inpatients; 1/4 of ambulatory patients | p. 267 |
 | Chronic dyspnea duration threshold | Symptoms lasting **>1 month** | p. 268 |
 | Pulmonary + cardiac share & multifactorial share | Up to **85%** pulmonary/cardiac; up to **1/3** multifactorial | p. 268 |
-| mMRC Grade 3 walking limit | Stops to rest after **100 m** or a few minutes on level ground | p. 268 |
+| mMRC Grade 3 walking limit | Stops after 100 m or a few minutes on level ground.<br>On the original MRC scale, stopping after a few minutes on level ground is grade 4. | <span class="study-source-link">p. 268 and Hazzard p. 1074</span> |
 | Need for testing beyond history & physical | Up to **2/3** of patients | p. 270 |
 | Abnormal pulsus paradoxus threshold | Inspiratory systolic BP drop **>10 mmHg** | p. 270 |
 | Clinical asthma without reactive airways on testing | Up to **1/3** of patients | p. 271 |

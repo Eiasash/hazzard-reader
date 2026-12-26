@@ -250,7 +250,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | **Dying patient** | Incurable illness with life expectancy **≤6 months** despite medical treatment |
 | **Final-stage patient** | Multiorgan failure with life expectancy **≤2 weeks** |
 | **Palliative symptom relief (section 23)** | Mandated to relieve pain and suffering even if it carries reasonable risk to the patient's life |
-| **Prohibited vs permitted actions** | Prohibits active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation); permits, in line with the patient's wishes, withholding treatment and not renewing cyclic treatment or continuous treatment that stopped unintentionally |
+| **Prohibited vs permitted actions** | **Prohibits** active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation);<br>**permits**, in line with the patient's wishes, withholding treatment and not renewing cyclic treatment or continuous treatment that stopped unintentionally |
 | **Advance directives and proxy** | Valid for **5 years** and renewable |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; CBS press release 344/2026; Ministry of Health circular 30/2009; Dying Patient Act 2005 (sections 8, 19–23, 34, 39).</p>

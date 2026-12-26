@@ -220,7 +220,7 @@ Impaction evacuation risks vasovagal syncope. Frail patients with fecal impactio
 
 ### Urinary retention, prolapse, and quality of life
 
-In one case-control study of hospitalized older women, constipation raised the risk of urinary retention fourfold. Difficult voiding was not a reliable sign of it. Retention meant a **postvoid residual (PVR) over 100 mL**. In a cohort (mean age 72), 4 months of constipation treatment cut mean residual from 85 mL to 30 mL. Case reports describe bilateral hydronephrosis resolving after disimpaction.
+In one case-control study of hospitalized older women, constipation raised the risk of urinary retention fourfold. Difficult voiding was not a reliable sign of it. That study defined retention as a **postvoid residual (PVR) over 100 mL**. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>. In a cohort (mean age 72), 4 months of constipation treatment cut mean residual from 85 mL to 30 mL. Case reports describe bilateral hydronephrosis resolving after disimpaction.
 
 Prolonged straining can cause rectal prolapse; consider surgery for full-thickness prolapse. Left-sided diverticulosis affects 30% to 60% of adults over age 60. In one study of acute diverticulitis, 74% had slow transit and 59% had small-intestinal bacterial overgrowth (SIBO). Constipation has also been linked to physical aggression in dementia.
 
@@ -659,7 +659,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) when indicated. | Cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs, though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose). Its gastroenterology chapter lists CBC, electrolytes, thyroid tests, and HbA1c |
+| **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) when indicated. | Cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs,<br>though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose).<br>Its gastroenterology chapter lists CBC, electrolytes, thyroid tests, and HbA1c |
 
 - **Alarm triggers and shared decision-making:** Ham's lists **weight loss ≥10 lb**, **hematochezia**, **positive fecal occult blood test**, **obstructive symptoms**, **acute-onset** or **severe treatment-unresponsive constipation**, **stool-caliber change**, **new-onset iron-deficiency anemia**, and **family history of colon cancer or IBD** as triggers to weigh colonoscopy via shared decision-making in multimorbid older adults.
 - **Selected imaging and testing notes:** Consider **abdominal ultrasound** if acute or chronic cholecystitis is suspected as a cause of altered bowel habits. When colonoscopy is indicated, mucosal biopsy can also detect **microscopic colitis**. Specialized transit and anorectal physiology tests have rarely been evaluated for cost-effectiveness and are reserved for patients failing lifestyle measures and laxatives.
