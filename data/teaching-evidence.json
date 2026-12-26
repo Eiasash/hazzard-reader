@@ -464230,51 +464230,11 @@
         }
       ]
     },
-    "study/98s/sentence/b9122629fe7634b852b0@b9122629fe7634b852b038ab86afb7e546e7ce1eef41b5e5158318015e3bc6d3": {
-      "source": "basic/2026/questions.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "שינוי פיזיולוגי הקשור להזדקנות ד",
-      "sha256": "39fe065dafab2d4a39d5901a7c360b8ddf7e807bfdb5b84ac1f99db1a630bb15",
-      "also": [
-        {
-          "source": "basic/2026/questions.pdf",
-          "locator": "PDF p. 40",
-          "firstSix": "בת82 נבדקת במסגרת הערכה גריאטרית שגרתית",
-          "sha256": "e38461335e998d01c93c3137b4abf69042bdf498461a22f2cd642ed84fa8940d"
-        },
-        {
-          "source": "basic/2026/questions.pdf",
-          "locator": "PDF p. 40",
-          "firstSix": "TSH 6.1 mIU/L טווח ייחוס0.5 4.5",
-          "sha256": "4fefcf20a248a2599bcd703a37ff83489c32650f19e90df297799cd5453360d8"
-        }
-      ]
-    },
     "study/98s/sentence/79b63d10dba1b33cf082@79b63d10dba1b33cf082b6d9c9a5e1f639cab96b43cae610f0eb4700fc7d4558": {
       "source": "Hazzard 8e",
       "locator": "p. 1556",
       "firstSix": "Benign nodules should be followed up",
       "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
-    },
-    "study/98s/row/94a47d1107ad1d84a403@b9ff8d431051bf530f4190a02f20ef6232234fb684c59f2149005c9f29a42764": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "ממצא אופייני לאחר שבר בצוואר הירך",
-      "sha256": "6a4e98d892f79175d3cee3647eb7e006d529a5c4e88dee1facd188b1e9123d03",
-      "also": [
-        {
-          "source": "subspecialty/2025_paper.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "התחלת טיפול ב LEVOTHYROXINE ELTROXIN עם",
-          "sha256": "ebdb485b37a6835e6171e5c9c0e53a592f304e46e55e4816f3cb7f98a8c2eb50"
-        },
-        {
-          "source": "subspecialty/2025_key.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "6ד",
-          "sha256": "bda1a37e7c54014d1af628d29ebb1434f6a277b0685dddda103d36a75ab12433"
-        }
-      ]
     },
     "study/98s/sentence/9f077050f001a4acb0f2@9f077050f001a4acb0f2aa0ed75b90d5fe98eb0986a7e7d911ee70a6dc37dbe0": {
       "source": "Hazzard 8e",
@@ -464290,71 +464250,11 @@
         }
       ]
     },
-    "study/98s/sentence/b78231c715437bf640fe@b78231c715437bf640fe87dfe362858da6fb0ecee9947e4458c52d60d2f09f7f": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "בדיקה חוזרת של תפקודי תריס בעוד",
-      "sha256": "deb5b9201617191551df5109734703f77249801d7d98f95da171cf91a4e65076",
-      "also": [
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 31",
-          "firstSix": "אין השלכה קלינית לתוצאות בשלב זה",
-          "sha256": "2afdb8c50c413e3c60f2cb082a90fca8dc8ce7077cca5b50fadfc78b13508bfd"
-        },
-        {
-          "source": "subspecialty/2020_paper.pdf",
-          "locator": "PDF p. 31",
-          "firstSix": "בת 82 מאושפזת מזה כשבועיים בטיפול",
-          "sha256": "a5c9e52c526e513b9f47e5e8691225e4e50a1e4eb071567a301acb8907b0a934"
-        }
-      ]
-    },
-    "study/98s/sentence/6fac348e6524e6ab303f@6fac348e6524e6ab303fd2e341213fd76bb083c640bddcb8c135a7c555826036": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "במהלך אשפוזה בוצעCT ריאות ללא לתסנין",
-      "sha256": "a59ebf7e4f958c25949f138f8d5981fc1ab719d2b0eec732e7f55820114484f8",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 40",
-          "firstSix": "נודול סולידי Solid בגודל של 2",
-          "sha256": "5fd41d0a7e88d958218d683669f91fbd92bb647f1c1fb28e0cc00d01e2b4a577"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1555",
-          "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
-          "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
-        }
-      ]
-    },
     "study/98s/sentence/0bbda5f6ec11ce810c65@0bbda5f6ec11ce810c65ad04d7b20a012e825c789f154bebe56352b1eaa11c22": {
       "source": "Hazzard 8e",
       "locator": "p. 1548",
       "firstSix": "In most cases amiodarone should not",
       "sha256": "e1e0331d338495d372d86aaa359ac6bc3d24d0a1eb67edc6d448cebde4035f73"
-    },
-    "study/98s/sentence/bedb178c445a7a306d1e@bedb178c445a7a306d1e9920f096fb3a3f5498ed52faa4d1905f69788498956d": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 18",
-      "firstSix": "לא ידוע על בעיה בבלוטת התריס",
-      "sha256": "86f0f3d56779d9581645be0833a94d3faea710f8b7364873e2ce39e1dc3f1e27",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 18",
-          "firstSix": "מאושפז בתמונה קלינית של Thyrotoxicosis קרוב",
-          "sha256": "e71f8d739933e599dfaf9fe7daa1f72d5f867a24b36cba8d1e0d5a8f851827b9"
-        },
-        {
-          "source": "subspecialty/2026_key-after-appeal.pdf",
-          "locator": "PDF p. 2",
-          "firstSix": "51א ב ג",
-          "sha256": "f205f7a67bbe1b1fc0ff9b613af73b4ae09db1b8fed4086c1f24d1e14e82842f"
-        }
-      ]
     },
     "study/98s/row/20f10477b02c015901b7@3310a29db0a9b1f9aefe60fbd586b2d679b77d1a3612aba63a324ec0148f821e": {
       "source": "Hazzard 8e",
@@ -465352,26 +465252,6 @@
       "firstSix": "The target TSH is toward the",
       "sha256": "8e7ab9597f92e1e8cf2b3a1affa6d77b6f648306f58f7e356ab8f5bede24d127"
     },
-    "study/98s/row/94a47d1107ad1d84a403@63556ecc52ee92ca2e5731d6d3573b9382dd18282f1bc023be2765e4b441f329": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Central hypothyroidism is a rare cause",
-      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1548",
-          "firstSix": "Additional diagnostic testing does not need",
-          "sha256": "660b1ed27c3c6716a7248778ec7b06c7cc18a37e1e4459ef9770697449f5e1c2"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1552",
-          "firstSix": "A serum TSH is the initial",
-          "sha256": "3ac250eab9b26523457e290b1ca9b7b6361f2930d2b7bd3c9fdc67872886dfaf"
-        }
-      ]
-    },
     "study/98s/sentence/840b22459ab8e10ec927@840b22459ab8e10ec92714d01b21891a6e4526957445e41e163777cfd3d2a842": {
       "source": "Hazzard 8e",
       "locator": "p. 1550",
@@ -465473,12 +465353,6 @@
       "locator": "p. 1553",
       "firstSix": "TSH elevations may be transient due",
       "sha256": "61e4babfe1f76ab028aa8e53fe5e9160738292975e409dff31baba8ea57c16d0"
-    },
-    "study/98s/row/94a47d1107ad1d84a403@e147580798a615acd98967a527a38962758b051d4634b18cac7c9e95b8aedac5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "In this setting when the patient",
-      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
     },
     "study/98s/sentence/d1ed876b61d9edf6a3e7@d1ed876b61d9edf6a3e72c8997bf35ffb7af3334148a238dc17ddab77fecf686": {
       "source": "Hazzard 8e",
@@ -466090,12 +465964,6 @@
       "firstSix": "Nodules 1 cm Suspicious for malignancy",
       "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b"
     },
-    "study/98s/row/94a47d1107ad1d84a403@2c59ad4c92e24dbb090ccf8b0be8d43ea1b1004b3dcc48817d97e6a9d1bc2f96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1548",
-      "firstSix": "Thyroid hormone replacement with T4 or",
-      "sha256": "fe4d2157572e2c1766950997f565f2bcade10015b431b13697067cd391eec85a"
-    },
     "study/98s/sentence/321cef5fc9e333d1d049@321cef5fc9e333d1d0493b49a622079c2e6ed50789e67fa7fc0c6acd4db96465": {
       "source": "Hazzard 8e",
       "locator": "p. 1548",
@@ -466304,26 +466172,6 @@
       "firstSix": "Thyroidectomy radiotherapy and chemotherapy have limited",
       "sha256": "d474be99022c9cfb8f17f63ac5112253dcd2b5faaba76bb12d3a692b61b50026"
     },
-    "study/98s/row/94a47d1107ad1d84a403@d5a59414f56f5e0bfb660b9ab8b514ea3792ca2bf0962ed7151f67f272e1d1bc": {
-      "source": "Harrison 22e",
-      "locator": "p. 3039",
-      "firstSix": "Treatment of NTI with thyroid hormone",
-      "sha256": "cd4a44ab5e4d52cdb7a7661db207f7233d2562d564305d3d246dc2978d014968",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1551",
-          "firstSix": "Hypothyroidism Overt hyperthyroidism is defined as",
-          "sha256": "6b2c6593c4381fa6df72484ae10fee3f1a5575837f12e30a632dabddee5d1531"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1545",
-          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
-          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
-        }
-      ]
-    },
     "study/98s/row/fc3207e9fbc769efb717@33fbeb7e8382bda76b93569ba5444329dc2c6f4d674a3f2afe02948c38acce19": {
       "source": "Harrison 22e",
       "locator": "p. 3039",
@@ -466404,12 +466252,6 @@
       "firstSix": "Metabolism of all medications is diminished",
       "sha256": "799966e49a0949b77e781f428f3931298629081122207fcfd1bae4f07f127cb7"
     },
-    "study/98s/row/3930a24e13cf0df0bf7d@5e34063701b78cecd089a4e081b8c63c5f7298e18bcc33fb19e597edfb0e84bb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
-      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
-    },
     "study/98s/sentence/daa744635bd783e5e03e@daa744635bd783e5e03efe3373e8f2ce72aa38b837dab424890d3fa2341d0d1a": {
       "source": "Hazzard 8e",
       "locator": "p. 1551",
@@ -466433,40 +466275,6 @@
           "locator": "p. 1550",
           "firstSix": "Methimazole is the preferred drug due",
           "sha256": "e469566ea42523cf69d7b66029547b6d872f35334a3e6eefcbf0957e5da7b5dc"
-        }
-      ]
-    },
-    "study/98s/row/4876cfab938bee088657@d6f756d235b58956ab23ed19fe2387f58977fdcab9818e2feed6479eac5ac737": {
-      "source": "basic/2025/questions.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "איזו מבין התרופות הבאות מורידה הפרשה",
-      "sha256": "d0058811922c67b61b62c6d507a2a2700fd22a0ab5fe1b6959106f19681c531d",
-      "also": [
-        {
-          "source": "basic/2025/questions.pdf",
-          "locator": "PDF p. 33",
-          "firstSix": "PREDNISONE ג",
-          "sha256": "ef0795164d384509ebe5f82980e122c840b148f6d8431f9fceda3c2c1da30823"
-        },
-        {
-          "source": "basic/2025/key_after_appeal.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "118א ב",
-          "sha256": "619c53cc3f11f5b1f10a62ab06b764fd864d1ca99b9139552a5903233770174c"
-        }
-      ]
-    },
-    "study/98s/sentence/fbce42d9b5b082f1c7ff@fbce42d9b5b082f1c7ff69be8bb5504a261e249f5e6091d0c2a797803ed64784": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "בבדיקה במערכת אופק מתגלה כי לא",
-      "sha256": "682eea76d8a9612ef82e453736dcce7b69c3bc2e1f46ae1805223dd74f9eb48e",
-      "also": [
-        {
-          "source": "basic/2025/questions.pdf",
-          "locator": "PDF p. 32",
-          "firstSix": "בת80 לאחר כריתה שלמה של בלוטת",
-          "sha256": "fecb5fc1cff7ffee5ea5a33ab36c18760f1f1e8f26e7f6b97aa479df0b6abd6c"
         }
       ]
     },
@@ -466544,26 +466352,6 @@
       "firstSix": "It is also associated with increased",
       "sha256": "a37cedf9f8004de5778f0e9c440129a19330cd04ba78270fca79a6f898cccc81"
     },
-    "study/98s/row/3930a24e13cf0df0bf7d@319f244bd2271429e64284cd9df2ef839f8059f3480aacfadb377f00c00eac05": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
-      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1547",
-          "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
-          "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1552",
-          "firstSix": "If an increase in TSH occurs",
-          "sha256": "19d7ede3348e3065aa75be237e8a0075f9b0f8565684e59afe285fcaed8f069d"
-        }
-      ]
-    },
     "study/98s/row/108d6ed0f95307690d7e@22b8898c207be63d610f69ecbaf74fd57f2dfd7dae75925d38c0988955821a98": {
       "source": "Hazzard 8e",
       "locator": "p. 1553",
@@ -466630,20 +466418,6 @@
       "firstSix": "TABLE 98-4 CLINICAL FEATURES OF HYPOTHYROIDISM",
       "sha256": "977ac05cc66c7355ca9915905977de874933c101f04b8e7d4e8661c698da407f"
     },
-    "study/98s/row/3930a24e13cf0df0bf7d@c63cbcbb60dd820f3166ad1ec74260c88684c46c402742130e889d97e7e0e174": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1335",
-      "firstSix": "Although the trigger for this disease",
-      "sha256": "d018911af4af76b40ec9371bbc5775779110edf7b770432b839bc2c6986b08d6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1335",
-          "firstSix": "AUTOIMMUNE ATROPHIC GASTRITIS Autoimmune atrophic gastritis",
-          "sha256": "0d00ec3ef67b540e4a94071c173eb92b3f2b63443fe2981ce222a4a8a96c21ed"
-        }
-      ]
-    },
     "study/98s/sentence/340672940506c71a7289@340672940506c71a72893927827e6950c54dfae968f759aaa8d1205e72abb85b": {
       "source": "guidelines/PMC4637513-Biondi-2015-ETA-guidelines-endogenous-subclinical-hyperthyroidism-fulltext.html",
       "locator": "section: Fig. 1.",
@@ -466684,12 +466458,6 @@
         }
       ]
     },
-    "study/98s/row/3930a24e13cf0df0bf7d@373827c0ea773a72228ce891fa1b1b91eb8ab702d0e6a893f2cad2bfd46e69f7": {
-      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
-      "locator": "section: Levothyroxine in Hospitalized Patients",
-      "firstSix": "However if there are concerns about",
-      "sha256": "ac4a544a323cb7747a854c5eb3d2098afa00ad0683133c3e28741245b958f4cf"
-    },
     "study/98s/sentence/0f68710691f4cba49897@0f68710691f4cba498978ab281b719622faa9da31df3f4f76a2b45945e136683": {
       "source": "Harrison 22e",
       "locator": "p. 3036",
@@ -466707,12 +466475,6 @@
       "locator": "p. 1550",
       "firstSix": "Thyroidectomy is the fastest way to",
       "sha256": "13da083222c41d93a6de1eaa3d5d2334c132971a7384153c4182ad09b13c54c1"
-    },
-    "study/98s/row/4876cfab938bee088657@3e303026ac247b182b1d4f2d051d3f381e94fb1e6e7e507c86fde3b56d741981": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1547",
-      "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
-      "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
     },
     "study/98s/sentence/bf3046447edb7d4a5bff@bf3046447edb7d4a5bfff4344bb62f712e30736285278fc6f6888252d6756f53": {
       "source": "hams/Hams8e-ch57-Thyroid-Disorders.pdf",
@@ -466751,26 +466513,6 @@
           "locator": "p. 1549",
           "firstSix": "Acute worsening of thyrotoxicosis can be",
           "sha256": "e522cb22717eb3b6c3329178b7418d7d405907d73df300fac88e980a9b39dd5b"
-        }
-      ]
-    },
-    "study/98s/row/3930a24e13cf0df0bf7d@cc3dd13e663a5310b281a995815d84e983824cf3b32a0bcdfb03efea83321153": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "התחלת טיפול ב CARBAMAZEPINE בשל אירוע",
-      "sha256": "2a5db1925e69aa1da2d8611dd1a6107913259c3a4f3b22893c71faf6fe8fb6d6",
-      "also": [
-        {
-          "source": "subspecialty/2024a_key-after-appeal.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "24א ב ג ד כל התשובות",
-          "sha256": "7f47f9bdb51b11c58c5ad6c79dc848f4f123339e13c61f955992fc73c1ad8811"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1547",
-          "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
-          "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
         }
       ]
     },
@@ -466819,6 +466561,264 @@
       "locator": "p. 1549",
       "firstSix": "Weight loss 50 51",
       "sha256": "68d36c77a60ff0b97653ffbed4ee831a57414c02b2ef4eb7025c26222773b635"
+    },
+    "study/98s/row/8329e3b6eff0bbd4e0f8@5e34063701b78cecd089a4e081b8c63c5f7298e18bcc33fb19e597edfb0e84bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
+    },
+    "study/98s/sentence/76495109c2cc3fa8be0b@76495109c2cc3fa8be0b01ee0883bb9948d3822a83b81ea6b53b2274f83f7e5a": {
+      "source": "basic/2026/questions.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "שינוי פיזיולוגי הקשור להזדקנות ד",
+      "sha256": "39fe065dafab2d4a39d5901a7c360b8ddf7e807bfdb5b84ac1f99db1a630bb15",
+      "also": [
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "בת82 נבדקת במסגרת הערכה גריאטרית שגרתית",
+          "sha256": "e38461335e998d01c93c3137b4abf69042bdf498461a22f2cd642ed84fa8940d"
+        },
+        {
+          "source": "basic/2026/questions.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "TSH 6.1 mIU/L טווח ייחוס0.5 4.5",
+          "sha256": "4fefcf20a248a2599bcd703a37ff83489c32650f19e90df297799cd5453360d8"
+        }
+      ]
+    },
+    "study/98s/row/355bda3d81476e5b291e@0dcb3aa366e9a0e0f2648fa0840166093bb80c4c7ea64fc464aea45b5123d76a": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "ממצא אופייני לאחר שבר בצוואר הירך",
+      "sha256": "6a4e98d892f79175d3cee3647eb7e006d529a5c4e88dee1facd188b1e9123d03",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "התחלת טיפול ב LEVOTHYROXINE ELTROXIN עם",
+          "sha256": "ebdb485b37a6835e6171e5c9c0e53a592f304e46e55e4816f3cb7f98a8c2eb50"
+        },
+        {
+          "source": "subspecialty/2025_key.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "6ד",
+          "sha256": "bda1a37e7c54014d1af628d29ebb1434f6a277b0685dddda103d36a75ab12433"
+        }
+      ]
+    },
+    "study/98s/sentence/4abf421e503efcbe0ad6@4abf421e503efcbe0ad66ee95bd3274b944cbe9b3967cd5a5a0f12deab28313f": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "בדיקה חוזרת של תפקודי תריס בעוד",
+      "sha256": "deb5b9201617191551df5109734703f77249801d7d98f95da171cf91a4e65076",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 31",
+          "firstSix": "אין השלכה קלינית לתוצאות בשלב זה",
+          "sha256": "2afdb8c50c413e3c60f2cb082a90fca8dc8ce7077cca5b50fadfc78b13508bfd"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 31",
+          "firstSix": "בת 82 מאושפזת מזה כשבועיים בטיפול",
+          "sha256": "a5c9e52c526e513b9f47e5e8691225e4e50a1e4eb071567a301acb8907b0a934"
+        }
+      ]
+    },
+    "study/98s/sentence/c7de25fb913f402fb8ff@c7de25fb913f402fb8ff1b0717a412a25e9dfc5cfd152e5d06de4c9b080cee1e": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "בבדיקה במערכת אופק מתגלה כי לא",
+      "sha256": "682eea76d8a9612ef82e453736dcce7b69c3bc2e1f46ae1805223dd74f9eb48e",
+      "also": [
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "בת80 לאחר כריתה שלמה של בלוטת",
+          "sha256": "fecb5fc1cff7ffee5ea5a33ab36c18760f1f1e8f26e7f6b97aa479df0b6abd6c"
+        }
+      ]
+    },
+    "study/98s/sentence/6f1019a2dcc2c7a93648@6f1019a2dcc2c7a936482add466af5f99b67f5a4706e8d8e44c908a71a071144": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "במהלך אשפוזה בוצעCT ריאות ללא לתסנין",
+      "sha256": "a59ebf7e4f958c25949f138f8d5981fc1ab719d2b0eec732e7f55820114484f8",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "נודול סולידי Solid בגודל של 2",
+          "sha256": "5fd41d0a7e88d958218d683669f91fbd92bb647f1c1fb28e0cc00d01e2b4a577"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1555",
+          "firstSix": "TABLE 98-8 FINE-NEEDLE ASPIRATION FNA OF",
+          "sha256": "81b88a65b6e0f2af3d154b7dce68c092753b4e08131aa9e93637eaac0d9bf931"
+        }
+      ]
+    },
+    "study/98s/row/3b41c347a70a61adc4c8@9fe44de8ba7452d319a4a62dfbd767a6d4add82f8e7f597d41459934dec99c40": {
+      "source": "basic/2025/questions.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "איזו מבין התרופות הבאות מורידה הפרשה",
+      "sha256": "d0058811922c67b61b62c6d507a2a2700fd22a0ab5fe1b6959106f19681c531d",
+      "also": [
+        {
+          "source": "basic/2025/questions.pdf",
+          "locator": "PDF p. 33",
+          "firstSix": "PREDNISONE ג",
+          "sha256": "ef0795164d384509ebe5f82980e122c840b148f6d8431f9fceda3c2c1da30823"
+        },
+        {
+          "source": "basic/2025/key_after_appeal.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "118א ב",
+          "sha256": "619c53cc3f11f5b1f10a62ab06b764fd864d1ca99b9139552a5903233770174c"
+        }
+      ]
+    },
+    "study/98s/sentence/cb0b1b9e56e3fb449162@cb0b1b9e56e3fb4491625ea4cadd1c4188535253a5b30f68963c67d86348d092": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "לא ידוע על בעיה בבלוטת התריס",
+      "sha256": "86f0f3d56779d9581645be0833a94d3faea710f8b7364873e2ce39e1dc3f1e27",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "מאושפז בתמונה קלינית של Thyrotoxicosis קרוב",
+          "sha256": "e71f8d739933e599dfaf9fe7daa1f72d5f867a24b36cba8d1e0d5a8f851827b9"
+        },
+        {
+          "source": "subspecialty/2026_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "51א ב ג",
+          "sha256": "f205f7a67bbe1b1fc0ff9b613af73b4ae09db1b8fed4086c1f24d1e14e82842f"
+        }
+      ]
+    },
+    "study/98s/row/8329e3b6eff0bbd4e0f8@319f244bd2271429e64284cd9df2ef839f8059f3480aacfadb377f00c00eac05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+          "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "If an increase in TSH occurs",
+          "sha256": "19d7ede3348e3065aa75be237e8a0075f9b0f8565684e59afe285fcaed8f069d"
+        }
+      ]
+    },
+    "study/98s/row/8329e3b6eff0bbd4e0f8@c63cbcbb60dd820f3166ad1ec74260c88684c46c402742130e889d97e7e0e174": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1335",
+      "firstSix": "Although the trigger for this disease",
+      "sha256": "d018911af4af76b40ec9371bbc5775779110edf7b770432b839bc2c6986b08d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1335",
+          "firstSix": "AUTOIMMUNE ATROPHIC GASTRITIS Autoimmune atrophic gastritis",
+          "sha256": "0d00ec3ef67b540e4a94071c173eb92b3f2b63443fe2981ce222a4a8a96c21ed"
+        }
+      ]
+    },
+    "study/98s/row/355bda3d81476e5b291e@63556ecc52ee92ca2e5731d6d3573b9382dd18282f1bc023be2765e4b441f329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Central hypothyroidism is a rare cause",
+      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1548",
+          "firstSix": "Additional diagnostic testing does not need",
+          "sha256": "660b1ed27c3c6716a7248778ec7b06c7cc18a37e1e4459ef9770697449f5e1c2"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1552",
+          "firstSix": "A serum TSH is the initial",
+          "sha256": "3ac250eab9b26523457e290b1ca9b7b6361f2930d2b7bd3c9fdc67872886dfaf"
+        }
+      ]
+    },
+    "study/98s/row/355bda3d81476e5b291e@e147580798a615acd98967a527a38962758b051d4634b18cac7c9e95b8aedac5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In this setting when the patient",
+      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
+    },
+    "study/98s/row/8329e3b6eff0bbd4e0f8@373827c0ea773a72228ce891fa1b1b91eb8ab702d0e6a893f2cad2bfd46e69f7": {
+      "source": "guidelines/PMC4267409-Jonklaas-2014-ATA-guidelines-treatment-of-hypothyroidism-fulltext.html",
+      "locator": "section: Levothyroxine in Hospitalized Patients",
+      "firstSix": "However if there are concerns about",
+      "sha256": "ac4a544a323cb7747a854c5eb3d2098afa00ad0683133c3e28741245b958f4cf"
+    },
+    "study/98s/row/3b41c347a70a61adc4c8@3e303026ac247b182b1d4f2d051d3f381e94fb1e6e7e507c86fde3b56d741981": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+      "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
+    },
+    "study/98s/row/355bda3d81476e5b291e@2c59ad4c92e24dbb090ccf8b0be8d43ea1b1004b3dcc48817d97e6a9d1bc2f96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Thyroid hormone replacement with T4 or",
+      "sha256": "fe4d2157572e2c1766950997f565f2bcade10015b431b13697067cd391eec85a"
+    },
+    "study/98s/row/8329e3b6eff0bbd4e0f8@0a74e34bbdea3fe10b66bc3bb9f81509d9bf3a470288636925a520bea81edb3e": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "התחלת טיפול ב CARBAMAZEPINE בשל אירוע",
+      "sha256": "2a5db1925e69aa1da2d8611dd1a6107913259c3a4f3b22893c71faf6fe8fb6d6",
+      "also": [
+        {
+          "source": "subspecialty/2024a_key-after-appeal.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "24א ב ג ד כל התשובות",
+          "sha256": "7f47f9bdb51b11c58c5ad6c79dc848f4f123339e13c61f955992fc73c1ad8811"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1547",
+          "firstSix": "TABLE 98-1 DRUGS THAT AFFECT THYROID",
+          "sha256": "ba2d42cc51de3732d0da2aec08a69e7d1bc19cc0b8b9de790e4dfdf5d0f12857"
+        }
+      ]
+    },
+    "study/98s/row/355bda3d81476e5b291e@d5a59414f56f5e0bfb660b9ab8b514ea3792ca2bf0962ed7151f67f272e1d1bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3039",
+      "firstSix": "Treatment of NTI with thyroid hormone",
+      "sha256": "cd4a44ab5e4d52cdb7a7661db207f7233d2562d564305d3d246dc2978d014968",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1551",
+          "firstSix": "Hypothyroidism Overt hyperthyroidism is defined as",
+          "sha256": "6b2c6593c4381fa6df72484ae10fee3f1a5575837f12e30a632dabddee5d1531"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1545",
+          "firstSix": "Overt hyperthyroidism and overt hypothyroidism may",
+          "sha256": "0c3e3b78ac67d4e609351b1bb08e8f47097e08b1b04a2260013830b19758125a"
+        }
+      ]
     }
   },
   "corrections": {

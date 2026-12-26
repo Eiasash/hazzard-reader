@@ -26,7 +26,7 @@ In healthy aging without autoimmunity, TSH rises gradually while free T4 stays s
 
 Slower clearance balances lower hormone secretion, so T4 does not fall. Thyroxine-binding globulin (TBG) does not change. Thyroid antibodies become more common. Any further change is not aging: look for a drug, an illness or thyroid disease.
 
-**Exam:** A well woman of 82, TSH 6.1, normal free T4, no antibodies: normal aging.
+**Exam:** A well woman of 82, TSH 6.1, normal free T4, no antibodies: normal aging (Basic, 2026).
 
 ### Acute illness
 
@@ -40,9 +40,9 @@ A severe illness can change the tests of a healthy thyroid: nonthyroidal illness
 | Free T4 | Normal at first, later low | Low |
 | TSH | Normal at first, a little low in the most critical illness.<br>High-dose corticosteroids or dopamine may suppress it fully.<br>In recovery it rises for a time, even above 20 mIU/L, and can mimic hypothyroidism. | High<br>Central disease: low, normal or even slightly high |
 | The patient | Acutely ill, no sign of pituitary disease. | Symptoms, thyroid surgery or missed tablets.<br>Central: pituitary tumor, surgery or radiation. |
-| What you do | No T4 and no T3, they bring no benefit.<br>Repeat the tests as an outpatient, once he improves. | Symptoms or thyroid history, high TSH, low free T4: treat.<br>**Exam:** Also after a hip fracture.<br>Pituitary history: <a href="?chapter=97s&amp;focus=full">test for central disease</a>. |
+| What you do | No T4 and no T3, they bring no benefit.<br>Repeat the tests as an outpatient, once he improves. | Symptoms or thyroid history, high TSH, low free T4: treat.<br>**Exam:** Also after a hip fracture (2025).<br>Pituitary history: <a href="?chapter=97s&amp;focus=full">test for central disease</a>. |
 
-**Exam:** In recovery, repeat the tests in a few weeks or a couple of months.
+**Exam:** In recovery, repeat the tests in a few weeks or a couple of months (2020, 2026).
 
 Central disease is rare and comes with other pituitary or hypothalamic signs. If the picture fits the illness, no further workup is needed.
 
@@ -54,7 +54,7 @@ Central disease is rare and comes with other pituitary or hypothalamic signs. If
 |---|---|---|
 | Less TSH | High-dose prednisone, other corticosteroids or dopamine | The thyroid is healthy. |
 | Less TSH, perhaps disease | Octreotide, bexarotene | They can cause true central hypothyroidism. |
-| The gland itself | Lithium | It releases more hormone or less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion. |
+| The gland itself | Lithium | It releases more hormone or less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic, 2025). |
 | More TBG | Estrogens, tamoxifen, acute hepatitis | Total T4 is high, free T4 and TSH normal. |
 | Less TBG | Androgens, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
 | Looser binding to TBG | High-dose furosemide or aspirin, heparin | Free T4 stays normal. |
@@ -86,7 +86,7 @@ If he is tired, cold or constipated, check **TSH first**. If it is high and free
 
 Amiodarone blocks radioiodine uptake, so low uptake does not show the type, and radioiodine treatment must wait.
 
-**Exam:** With no known thyroid disease, a corticosteroid, methimazole and a beta blocker were all accepted as first treatment, thyroidectomy was not.
+**Exam:** With no known thyroid disease, a corticosteroid, methimazole and a beta blocker were all accepted as first treatment, thyroidectomy was not (2026).
 
 **Now:** If the type is unclear, starting with methimazole is suggested. A corticosteroid may be added at once, or after 4 to 6 weeks if the tests are no better<span class="study-source-link"> (ETA, 2018)</span>.
 
@@ -159,7 +159,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 
 | What happens | Drugs and diseases | Remember |
 |---|---|---|
-| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Carbamazepine was accepted too, though it speeds breakdown.<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis. |
+| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis. |
 | **Faster liver breakdown: TSH rises** | Phenobarbital, rifampin, phenytoin, carbamazepine, sertraline | He may need a higher dose. |
 | **More binding globulin (TBG): TSH rises** | Estrogens, tamoxifen, hepatitis | Without a working gland he may need a higher dose. |
 | **Less TBG: TSH falls** | Androgens, progressive liver failure, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation. |
@@ -169,7 +169,9 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 
 ## Myxedema coma: the first hour
 
-**Myxedema coma** is life-threatening, decompensated hypothyroidism, usually long untreated, almost always in an older patient. Coma itself is not required. **Exam:** it followed months without levothyroxine, or total thyroidectomy.
+**Myxedema coma** is life-threatening, decompensated hypothyroidism, usually long untreated, almost always in an older patient. Coma itself is not required.
+
+**Exam:** It followed months without levothyroxine (2020), or total thyroidectomy (Basic, 2025).
 
 - **Precipitants:** infection, cold, alcoholism, narcotics, sedatives, or antipsychotics.
 - **Core features:** altered mental status, hypothermia needing a low-reading thermometer, bradycardia, and hypoventilation.
@@ -270,7 +272,7 @@ In a multinodular goiter, each nodule that meets the criteria is sampled, not th
 
 **Memory hook:** **D**ark at 1, not dark at 1.5, **b**ubbly at 2 or watch, pure cysts never, bad neck nodes always.
 
-**Exam:** On a chance CT, the solid 2 cm nodule with microcalcifications needs FNA.
+**Exam:** On a chance CT, the solid 2 cm nodule with microcalcifications needs FNA (2021).
 
 <p class="section-sources">Sources: <a href="?chapter=98#p1555">Hazzard pp. 1555–1556</a>; Harrison 22e, p. 3049</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6593d3a8fd894eded1a95488,mcq-453eb1451ecfa285a10933de">Asked 2x · 2025, 2021</a></p>
