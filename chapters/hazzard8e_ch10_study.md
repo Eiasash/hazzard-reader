@@ -276,17 +276,15 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 3 business days | Routine Administrator General confirmation to activate an enduring power of attorney (POA) | 2026, 2024 |
-| 4 elements | Capacity criteria: Understanding, Appreciation, Reasoning, Expression | 2024 |
-| ≤ 6 months | Dying Patient Act terminal prognosis; excludes non-terminal illness | 2022 |
-| ≥ 18 years | Minimum age for adult legal capacity and POA | — |
-| 5 days | Urgent hospital POA use limit to attach approval | — |
-| 1 year | Validity of an undeposited medical-only enduring POA (§32יז(ב)) — expires after 1 year unless it entered into force within that year (deposit is ordinarily required before activation, §32יז(א)) | — |
-| 6 months | Temporary medical decision-maker validity (24-hour court stay) | — |
-| 45 days / monthly | Supported decision-making: pre-filing info meeting held within 45 days of the request; supporter meets the person at least monthly | — |
-| 3 physicians / 2 witnesses | First-Schedule care: 3 physicians for emergency without consent (if feasible); 2 witnesses for consent if unable to sign | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2026, 2024, 2022, 2021, 2020</span> |
+| The four elements of capacity | Understanding, appreciation, reasoning and expressing a choice. | <span class="study-source-link"><a href="?chapter=10#p152">p. 152</a></span> · <span class="exam-chip">2024</span> |
+| Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist.<br>Not deposited, it is valid for 1 year. If activated in that year, it stays valid. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2020</span> |
+| What a decision supporter may do | Get medical information, explain the options and accompany the patient.<br>Never decide or sign.<br>Meet the person at least once a month. | <span class="study-source-link">Ministry of Justice, supporter role</span> · <span class="exam-chip">2026</span> |
+| Dying patient without directives | Dying means an incurable illness with at most 6 months to live.<br>The physician weighs a close person's declaration of what the patient wanted. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
+| Temporary medical decision maker | For urgent care that is not an emergency. Valid for 6 months.<br>First the spouse, then an adult child, a parent, an adult sibling. | <span class="study-source-link">Patient's Rights Act</span> |
+| Emergency without consent | Major surgery, dialysis or chemotherapy: three physicians approve, unless the emergency does not allow it.<br>If the patient cannot sign: two witnesses. | <span class="study-source-link">Patient's Rights Act</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Legal Capacity and Guardianship Law 1962; Supported Decision-Making Regulations 2024; Patient's Rights Law 1996; Dying Patient Act 2005; Administrator General service page (enduring POA entry into force); Joint Ministry of Health & Administrator General Directive (07.08.2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>

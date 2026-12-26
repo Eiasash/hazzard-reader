@@ -285,24 +285,19 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| Less than a third of the bladder volume | Emptied by the involuntary contractions on urodynamics in detrusor hyperactivity with impaired contractility (DHIC). | <span class="exam-chip">2024</span> |
-| 5 mg/day | Finasteride daily dose (inhibits type II 5α-reductase) | 2022 |
-| 0.5 mg/day | Dutasteride daily dose (inhibits types I and II 5α-reductase) | 2022 |
-| Up to 30% | Maximum prostate shrinkage from 5α-reductase inhibitors over 6 months. | <span class="exam-chip">2022</span> |
-| 6–10 months | Lower urinary tract symptom (LUTS) improvement with 5-ARIs may take 6–10 months (shrinks over 6 months) | 2022 |
-| 8% excess | Sexual dysfunction rate above placebo with finasteride (absolute difference) | 2022 |
-| Above 250 to 300 mL | Postvoiding residual (PVR) that means urinary retention and prompt referral. | — |
-| Above 12 mL/s | Normal peak flow with at least 150 mL voided, which excludes obstruction. | — |
-| 0–7 / 8–19 / 20–35 | International Prostate Symptom Score (IPSS): mild, moderate, and severe LUTS | — |
-| AUASI of 8 or more | Moderate to severe LUTS on the American Urological Association Symptom Index (AUASI). Consider surgery if medical therapy fails. | — |
-| > 33% (> 65 y) | Overnight share of 24-h urine defining nocturnal polyuria | — |
-| 2–4 weeks | α1-blocker onset of action | — |
-| 0.4–0.8 mg / 8 mg / 10 mg | Daily doses: tamsulosin / silodosin / alfuzosin (intraoperative floppy iris syndrome [IFIS], orthostasis risk) | — |
-| 40%–60% (≥ 6 months) | 5-ARI fall in prostate-specific antigen (PSA) in year 1; set a new PSA baseline ≥ 6 months after starting | — |
-| 5 mg/day | Tadalafil daily dose (avoid nitrates; hypotension with α-blockers) | — |
-| High PVR (overflow) | Constant wetness, hesitancy, and dribbling in benign prostatic hyperplasia (BPH); bladder relaxants worsen it | 2020 |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
+| Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
+| Drugs that tip into retention | An opioid or an antihistamine such as loratadine: stop it first.<br>Cold tablets with alpha-agonists too. | <span class="study-source-link"><a href="?chapter=38#p564">p. 564</a>, December 2021 exam</span> · <span class="exam-chip">2021</span> |
+| Finasteride and dutasteride | Finasteride 5 mg, dutasteride 0.5 mg a day.<br>The prostate shrinks by up to 30% in 6 months. Symptoms may need 6 to 10.<br>Sexual dysfunction: 8% above placebo. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Prostate symptom score (IPSS) | 0 to 7 is mild, 8 to 19 moderate, 20 to 35 severe.<br>From 8, consider surgery if drugs fail. | <span class="study-source-link"><a href="?chapter=38#p559">p. 559</a>, <a href="?chapter=38#p568">p. 568</a></span> |
+| Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, biopsy, where screening makes sense. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Selective alpha-blockers | Tamsulosin 0.4 to 0.8 mg, silodosin 8 mg, alfuzosin 10 mg a day. They work within 2 to 4 weeks.<br>Watch for low standing pressure and floppy iris at cataract surgery. | <span class="study-source-link"><a href="?chapter=38#p565">p. 565</a>, <a href="?chapter=38#p566">p. 566</a></span> |
+| Tadalafil for urinary symptoms | 5 mg a day. Never with nitrates, and beware of low pressure with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Nocturia and nocturnal polyuria | Almost 80% of older men have nocturia.<br>Polyuria means that a third or more of the 24-hour urine is passed during sleeping hours. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, p. 703</a>; Proscar label, 2026; EAU male LUTS guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e2d127b4b2b341b7154a9425,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-7c2dad0adf8d1917ff506524">Asked 3x · 2024, 2022, 2020</a></p>
