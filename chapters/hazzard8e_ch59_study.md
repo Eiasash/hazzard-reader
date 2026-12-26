@@ -18,6 +18,8 @@ Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** o
 
 <div hidden data-study-aid="Familial AD genes" data-reader-metadata="study-aid"></div>
 
+**Genes in Alzheimer disease**
+
 | Gene | Chromosome | Clinical role |
 |---|---|---|
 | **PSEN1** | Chr 14 | **78%** of familial AD mutations (most common) |
@@ -129,6 +131,8 @@ Disclose the diagnosis honestly using the term "Alzheimer disease."
 Take **with food** to ease GI upset (altering dosing schedule may ease sleep disturbances), titrate every 2–6 wk, and **deprescribe** for bradycardia, atrioventricular (AV) block, syncope, or unintentional weight loss.
 
 **Exam trap:** Avoid AChEIs for MCI (not shown to delay progression) or FTD (may worsen agitation). Reassess MCI every year.
+
+**Dementia medicines and doses**
 
 | Drug | Stage & dosing | Key cautions / renal caps |
 |---|---|---|

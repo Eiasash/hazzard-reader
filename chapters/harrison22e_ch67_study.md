@@ -16,6 +16,8 @@ Neutrophils are produced exclusively in the bone marrow (three-fourths of nuclea
 - **Pools, kinetics, and endothelial exit (pp. 453–455; Figs. 67-8, 67-9):** Normally **~90%** of neutrophils reside in the marrow, **2–3%** in the circulation (half freely flowing, half marginated), and the rest in tissues; circulating half-life is **6–7 h** and tissue life span is **1–4 days** (prolonged by G-CSF and IFN-γ). Pulmonary capillary margination relies on neutrophil deformability, whereas systemic postcapillary venule exit follows a 3-step cascade: **rolling** via selectins (L-selectin [CD62L] and sialyl-Lewisˣ [CD15s] binding endothelial E-/P-selectins), **tight adhesion** via β₂-integrins (**CD11a/CD18 [LFA-1]** and **CD11b/CD18 [Mac-1/CR3]** binding ICAM-1/2), and **diapedesis** via **PECAM-1 (CD31)**.
 - **Oxidative burst & pus:** Neutrophils ingest microbes opsonized by IgG and C3b. **NOX2 (NADPH oxidase)** then turns oxygen into superoxide, which becomes **hydrogen peroxide**. Hydrogen peroxide, chloride and **myeloperoxidase (MPO)** generate **hypochlorous acid (bleach)**. MPO gives pus its characteristic green color. Neutrophil extracellular traps (NETs) immobilize microbes on DNA-protein scaffolds.
 
+**Neutrophil findings on the smear**
+
 | Peripheral smear finding (pp. 453, 455–456, 460) | Morphologic appearance | Key clinical associations |
 | :--- | :--- | :--- |
 | **Hypersegmented neutrophils** | **>5 nuclear lobes** (normal: up to 4 segments) | **Vitamin B₁₂ or folate deficiency**; congenital **WHIM syndrome** (*CXCR4*) |
@@ -35,6 +37,8 @@ Neutrophils are produced exclusively in the bone marrow (three-fourths of nuclea
 - **ANC <500/μL:** Control of endogenous microbial flora (mouth, gut) is impaired.
 - **ANC <200/μL:** Local inflammatory response is **absent**—clinical signs may be minimal despite overwhelming infection (aphthous gray ulcers without pus, gingivitis, and periodontal disease point to phagocyte deficiency; pp. 456, 463).
 - **Acute neutropenia** (e.g., chemotherapy) carries far greater infection risk than chronic neutropenia that mobilizes marrow reserves during infection (p. 456).
+
+**Drugs that change the neutrophil count**
 
 | Direction | Mechanism (Tables 67-1, 67-2, pp. 457–458) | Classic drug culprits (high-yield!) | Key non-drug causes |
 | :--- | :--- | :--- | :--- |
@@ -61,6 +65,8 @@ Neutrophils are produced exclusively in the bone marrow (three-fourths of nuclea
 ## Inherited and acquired disorders of phagocyte function
 
 Suspect functional phagocyte defects in patients with recurrent deep bacterial/fungal infections, periodontal disease, aphthous ulcers, poor wound healing, or severe infections despite normal/high WBC counts (pp. 456, 458–461). **Acquired functional defects** (Table 67-3, p. 458) occur with **high-dose glucocorticoids, colchicine, NSAIDs, alcohol, TNF-α blockers**, diabetes mellitus, sepsis, leukemia, and malnutrition.
+
+**Inherited phagocyte disorders**
 
 | Inherited disorder (Table 67-4, pp. 458–461, 463) | Inheritance & molecular defect | Hallmark clinical & pathogen clues | Diagnosis & targeted management |
 | :--- | :--- | :--- | :--- |

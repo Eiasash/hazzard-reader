@@ -23,6 +23,8 @@ Normal total serum calcium is tightly maintained at **8.5–10.5 mg/dL (2.1–2.
 
 **Primary hyperparathyroidism (pHPT)** and **malignancy** are the two most common causes of hypercalcemia (p. 362). Chronic fluctuating hypercalcemia favors pHPT or familial hypocalciuric hypercalcemia (FHH) (occasionally multiple myeloma), whereas malignancy typically presents acutely (p. 364). Once true hypercalcemia is confirmed, an **intact PTH (two-site assay)** plus serum creatinine and phosphate directs the entire workup (p. 364).
 
+**Hypercalcemia by parathyroid hormone level**
+
 | Intact PTH pattern | Key etiologies & mechanisms | Discriminating lab / clinical clues (pp. 362–364; Table 57-1) |
 | :--- | :--- | :--- |
 | **Elevated or "inappropriately normal" PTH** | **Primary HPT** (usually benign adenoma/hyperplasia).<br>Approximately 30% have genetic drivers.<br>About 50% of sporadic adenomas show reduced CaSR expression.<br>**FHH** (autosomal dominant CaSR-signaling mutations).<br>**Lithium** (raises CaSR set point), **CaSR-inhibiting checkpoint-inhibitor antibodies**, **tertiary HPT** (CKD), and very rare **ectopic PTH**. | **pHPT:** low/low-normal **phosphate** (phosphaturia), 24-h Ca fractional excretion **>0.02**.<br>Test *CDC73* if jaw tumor (**~30%** parathyroid carcinoma risk).<br>**FHH:** Ca/Cr clearance ratio **<0.01** (parathyroidectomy is ineffective; confirm by gene sequencing).<br>Ectopic PTH does not fluctuate with Ca correction |
@@ -45,6 +47,8 @@ Normal total serum calcium is tightly maintained at **8.5–10.5 mg/dL (2.1–2.
 ## Acute and targeted treatment of hypercalcemia
 
 Mild, asymptomatic hypercalcemia needs only adequate oral hydration, diagnostic follow-up, and etiology-directed management. **Significant or symptomatic hypercalcemia** requires immediate stepwise calcium lowering regardless of cause (pp. 364–365):
+
+**Treatment of hypercalcemia**
 
 | Intervention | Regimen & onset | Clinical role & geriatric precautions (pp. 364–365) |
 | :--- | :--- | :--- |

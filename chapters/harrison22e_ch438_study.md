@@ -117,6 +117,8 @@ The risk of ischemic stroke rises with age, **hypertension**, diabetes, smoking,
 
 ### Carotid and intracranial atherosclerosis revascularization
 
+**Carotid and intracranial stenosis**
+
 | Stenosis category | Natural risk / Trial benefit | Preferred management & geriatric pearl |
 | :--- | :--- | :--- |
 | **Symptomatic ICA 70–99%** | Surgery lowers strokes by 65% in 2 years.<br>Without it, about 13% have a stroke each year.<br>In NASCET, carotid endarterectomy (CEA) lowered strokes on that side in 2 years from **26% to 9%**. | Do **CEA within 2 weeks** of the symptoms.<br>The perioperative risk of stroke or death must be **6% or less**.<br>Patients over 75 and men gain more.<br>From about age 70, CEA does better than a stent. |

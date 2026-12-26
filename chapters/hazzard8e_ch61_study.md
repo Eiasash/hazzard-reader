@@ -120,6 +120,8 @@ Dietary protein competes with levodopa for absorption, so when responses fluctua
 
 **Peak-dose dyskinesias** are treated by **lowering each individual levodopa dose** (keeping daily total similar via shorter intervals), reducing/stopping agonists or COMT/MAO-B inhibitors, or adding **amantadine** (100–200 mg twice daily; 300–400 mg/d antidyskinetic; watch livedo reticularis, edema, confusion).
 
+**Parkinson disease medicines**
+
 | Drug class | Key agents | Main role | Key exam caution |
 |---|---|---|---|
 | Levodopa with a decarboxylase inhibitor | Carbidopa-levodopa or benserazide-levodopa | First choice over age 70, with the strongest motor relief. | Over half have fluctuations or dyskinesias after 5 years. Protein competes with its absorption. |

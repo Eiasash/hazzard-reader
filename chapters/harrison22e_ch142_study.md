@@ -11,6 +11,8 @@ In older adults, **acute viral encephalitis** often masquerades as delirium, str
 - **Clinical presentation (pp. 1111, 1114):** Typically an **acute febrile illness** with **altered consciousness** (confusion, agitation, personality change, hallucinations, frank psychosis, or lethargy to coma), **focal or generalized seizures**, and **focal or diffuse neurologic deficits**—most commonly **aphasia, ataxia, upper or lower motor neuron weakness, involuntary movements (myoclonus, tremor), and cranial nerve palsies** (ocular palsies, facial weakness). Hypothalamic–pituitary involvement may cause temperature dysregulation, diabetes insipidus, or **SIADH** (p. 1111). <br><br>Clinical findings alone cannot reliably identify the virus, although **inferomedial frontotemporal clues** (**olfactory or gustatory hallucinations, anosmia, bizarre behavior, memory disturbance**) strongly suggest **HSV encephalitis** (pp. 1111, 1114).
 - **Etiology (Table 142-1, pp. 1111–1112):** Most suspected viral cases remain of unknown cause despite thorough testing. **Herpesviruses** cause most sporadic cases in immunocompetent adults—**HSV-1 is the #1 sporadic cause**, alongside **VZV** and **EBV** (also HSV-2, HHV-6, and **CMV in immunocompromised hosts**). <br><br>**Arboviruses** cause epidemic encephalitis—**West Nile virus (WNV)** is the leading epidemic cause (peaking in **August–September**), alongside other flaviviruses (St. Louis, Japanese encephalitis, Powassan, Zika, dengue, tick-borne encephalitis), alphaviruses (eastern equine encephalitis [EEE], chikungunya), and bunyaviruses (California/La Crosse, Jamestown Canyon, Toscana in Europe), plus enteroviruses, Nipah (Southeast Asia), and parechovirus HPeV3 (infants <3 months).
 
+**Cerebrospinal fluid in viral encephalitis**
+
 | CSF parameter (p. 1112) | Typical viral encephalitis finding | Key exceptions and nonviral red flags |
 | :--- | :--- | :--- |
 | **Opening / volume** | Perform LP unless severely raised ICP; collect **≥20 mL** (freeze **5–10 mL** for later PCR/mNGS) | Neuroinvasive viruses may appear only transiently in CSF |
@@ -26,6 +28,8 @@ In older adults, **acute viral encephalitis** often masquerades as delirium, str
 ## Pathogen-specific diagnostics: PCR, serology, neuroimaging, and EEG
 
 Because specific antiviral therapy is life-saving in HSV (and relevant in VZV/CMV), diagnostic workup prioritizes **CSF PCR**, pathogen-specific **CSF IgM/intrathecal antibodies**, **brain MRI**, and **EEG** (pp. 1112–1114; Table 142-2).
+
+**Tests by encephalitis virus**
 
 | Pathogen / modality | Primary diagnostic test & performance (Table 142-2, pp. 1112–1114) | Essential clinical rules & pitfalls |
 | :--- | :--- | :--- |
@@ -66,6 +70,8 @@ Because specific antiviral therapy is life-saving in HSV (and relevant in VZV/CM
 ## Antiviral therapy, supportive care, and prognosis
 
 **Start empiric IV acyclovir immediately** in all patients with suspected viral encephalitis (especially with focal features) **before CSF PCR returns**; discontinue only if HSV is excluded (except possibly severe VZV or EBV) (p. 1115). Supportive ICU care includes cardiorespiratory and ICP monitoring, **fluid restriction**, **avoiding hypotonic IV fluids**, fever suppression, anticonvulsants (consider prophylaxis in severe cases), and preventing aspiration, pressure ulcers, DVT, and line/catheter infections (p. 1115).
+
+**Antiviral treatment of encephalitis**
 
 | Antiviral & target (pp. 1115–1116) | Adult IV dosing & administration | Penetration & major toxicities |
 | :--- | :--- | :--- |

@@ -55,6 +55,8 @@ When UI starts suddenly or gets worse, look for the reversible causes (**DIAPERS
 
 <div hidden data-study-aid="Drugs worsening continence" data-reader-metadata="study-aid"></div>
 
+**Medicines that worsen continence**
+
 | Culprit drug | Mechanism | Clinical clue & action |
 |---|---|---|
 | **Angiotensin-converting enzyme (ACE) inhibitors** (e.g. enalapril) | Dry cough | Triggers stress leakage; switch class |
@@ -79,6 +81,8 @@ Table 47-4 (p. 703): how each drug class, alcohol and caffeine can cause or wors
 ## Types of persistent urinary incontinence
 
 **Persistent urinary incontinence types**
+
+**Types of urinary incontinence**
 
 | Type | Features & mechanism | Primary care |
 |---|---|---|
@@ -141,6 +145,8 @@ For everyone, cut back on caffeine, on alcohol and on fluids in the evening, tre
 
 In several studies, ~**75%** of motivated intact adults report improvement with patient-dependent behavioral care.
 
+**Bladder and pelvic floor programs**
+
 | Program | Candidate & protocol |
 |---|---|
 | **PFMT (Kegels)** | It works in urge, stress and mixed UI and after prostatectomy.<br>The patient must be able to learn and practice.<br>Do **three sets of 15 a day**, building up from 3 to 10 seconds each.<br>Biofeedback helps patients who bear down instead of squeezing.<br>Squeeze just before a cough, or several times quickly to stop an urge. |
@@ -154,6 +160,8 @@ In several studies, ~**75%** of motivated intact adults report improvement with 
 ## Pharmacotherapy, procedures, devices, and catheters
 
 Give drugs together with behavioral care. In most studies they cut leaks by **60% to 70%** in selected older adults. Try a new drug for **2 to 4 weeks**.
+
+**Medicines for incontinence**
 
 | Drug / class | Dose & role | Key cautions & renal/hepatic caps |
 |---|---|---|

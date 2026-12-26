@@ -23,6 +23,8 @@ MG has an incidence of **6.3–29 per million** and a prevalence of **100–361 
 
 Confirm the diagnosis definitively before initiating long-term immunosuppression or thymectomy (p. 3626).
 
+**Tests for myasthenia gravis**
+
 | Test | Diagnostic performance and role | Practical caveats (pp. 3626–3628, 3630) |
 | :--- | :--- | :--- |
 | **Anti-AChR radioimmunoassay** | **First-line test:** ~85% positive in generalized MG; ~50% in ocular MG; virtually diagnostic if positive | Negative result does not exclude MG; antibody titer does not correlate well with severity across patients |
@@ -50,6 +52,8 @@ Nearly all patients can achieve good function with staged therapy; ~20% reach su
 - **Pyridostigmine (symptomatic):** Start 30–60 mg PO 3–4×/day (onset 15–30 min, duration 3–4 h; useful max rarely exceeds **360–480 mg/day**; time doses before meals for dysphagia; long-acting only overnight due to variable daytime absorption). Anti-MuSK MG responds poorly and may worsen. Manage muscarinic GI symptoms with loperamide or atropine/diphenoxylate; overdose causes cholinergic weakness (pp. 3628–3629).
 - **Thymectomy:** Mandatory for **thymoma** (prevent local spread) and recommended for **nonthymomatous AChR-positive generalized MG** (MGTX trial: improved strength, reduced prednisone and second-line immunosuppressants, and fewer exacerbation hospitalizations for ≥5 years). Ocular, MuSK-positive, and seronegative MG were excluded from MGTX and may not benefit. **Never perform emergently**—optimize FVC first (with IVIg or PLEX if weak) (pp. 3629–3630; Fig. 459-2).
 
+**Myasthenia treatment by speed of effect**
+
 | Timeframe / Class | Agents and dosing | Clinical role and key adverse effects (pp. 3630–3632) |
 | :--- | :--- | :--- |
 | **Short-term rescue (days)** | **PLEX** (5–6 exchanges of 3–4 L over 10–14 days) or **IVIg** (**2 g/kg** over 2–5 days; ~70% improve) | Rapid stabilization in crisis, severe exacerbation, or pre-thymectomy; IVIg risks headache, fluid overload, thrombosis, renal failure, rare aseptic meningitis |
@@ -72,6 +76,8 @@ Nearly all patients can achieve good function with staged therapy; ~20% reach su
 ## Immune checkpoint inhibitor–associated MG and neuromuscular mimics
 
 In older patients receiving oncology immunotherapy, **immune checkpoint inhibitors (ICIs)** can trigger de novo or exacerbated MG within the first **1–4 cycles** (often cycles 1–2) (pp. 3627, 3633). Compared with idiopathic MG, ICI-MG is more often **seronegative** and frequently overlaps with **myositis and myocarditis**, carrying a **20–50% mortality rate** driven mainly by severe myocarditis (pp. 3627, 3633). ICI-associated myositis is actually more common than ICI-MG and can mimic ocular/bulbar MG without RNS decrement. Unlike idiopathic MG, mainstay treatment is discontinuing the ICI and giving **glucocorticoids including IV methylprednisolone**, adding PLEX or IVIg for severe weakness (pp. 3627, 3633).
+
+**Myasthenia and its mimics**
 
 | Disorder | Localization & antibody / cause | Distinguishing clinical features | EDx & core management (pp. 3625, 3627–3629) |
 | :--- | :--- | :--- | :--- |

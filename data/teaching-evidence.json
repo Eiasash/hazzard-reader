@@ -388360,6 +388360,1152 @@
       "firstSix": "ג מידתJשיתוףJפעולהJויכולתJלמידהJ JJישJלתתJשיקוםJגםJבמקריםJשלJירידה קוגנטיבית J ובתנאיJשהמטופלJמסוגלJלשתףJפעולהJברמהJהמא",
       "sha256": "0fab4efcf3bf46e0f939639e6a7b0255aea12f5bc5757d7710b999f321b82388"
     },
+    "study/H314s/sentence/1a888625e564aaa96844@1a888625e564aaa9684491e619c8836d9041cdb4385c0bd29a966e30d76e2fdc": {
+      "firstSix": "2310 A multitude of heterogeneous disease",
+      "locator": "p. 2310",
+      "sha256": "8572b18d1cccf69f08e35d38b8241d8c1fb5d2e1cc8335e29223e6928aa23d60",
+      "source": "Harrison 22e"
+    },
+    "study/32s/sentence/72089f36d4b6d54edb0a@72089f36d4b6d54edb0aebf6eef021c25a999c4855f0b6847de6088167d28227": {
+      "firstSix": "Frequent lubrication of the lips will",
+      "locator": "p. 458",
+      "sha256": "8883d254c77a8dece5c5746efabb1856a282c4e108ac0671a18ef124c1daf977",
+      "source": "Hazzard 8e"
+    },
+    "study/H55s/sentence/578ebbf7884bbc91b0ed@578ebbf7884bbc91b0ed9ab26997615e6f7b7b8fd9e1c0a67faa87392a1e2322": {
+      "firstSix": "Renal and glomerular perfusion also can",
+      "locator": "p. 340",
+      "sha256": "0489a1ba3c58807afd2f827a28afcdbb3707bd5f71e4d042e964dada477b7013",
+      "source": "Harrison 22e"
+    },
+    "study/H375s/sentence/e824db768b303f605cd4@e824db768b303f605cd4767146102cad2f6a44f1d30444bc6403048fbcb1d02c": {
+      "firstSix": "E INCIDENCE AND PREVALENCE It is",
+      "locator": "p. 2901",
+      "sha256": "3a8f32e58d40b972683b79943d3f9c37fa6ec2d45e8e845001b8de65a7ecf805",
+      "source": "Harrison 22e"
+    },
+    "study/H143s/sentence/8a98f26bb2180c9a6271@8a98f26bb2180c9a62717033eb88206794f76d231cea142e65588de9bc406a1b": {
+      "firstSix": "The total CSF cell count in",
+      "locator": "p. 1124",
+      "sha256": "1d6d8e8245d08340731d2d04a6dd55e586366c318cbc6415c96ba508dede5cd0",
+      "source": "Harrison 22e"
+    },
+    "study/H295s/sentence/b831578a3a205213e6d5@b831578a3a205213e6d5558656860ec37742d15fd10a77912117f9226b3acfdd": {
+      "firstSix": "Obstructive pathophysi ology is most common",
+      "locator": "p. 2199",
+      "sha256": "ce5a0095952a278505741f650e1e18139e7a192d30ffbe3345f7d6376355f0ac",
+      "source": "Harrison 22e"
+    },
+    "study/H67s/sentence/553cec02946ee8d146da@553cec02946ee8d146da516645c54122bea8746e78f82b49cc67aadc8ea753db": {
+      "firstSix": "Disorders of Granulocytes and Monocytes 67",
+      "locator": "p. 453",
+      "sha256": "15e34be3efe0da1553bf634577e8f994e13018c27669a05dc7ef523207141a0e",
+      "source": "Harrison 22e"
+    },
+    "study/H69s/sentence/69b4cf57d56d943ad411@69b4cf57d56d943ad4113013342b105738944c974c00de649667e327218328c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 472",
+      "firstSix": "Heavy menstrual bleeding is defined quantitatively",
+      "sha256": "4d3eff554c03a04852c6e9f8877a4e0c0608fa93be3a0498717a083416c2bd66"
+    },
+    "study/H133s/sentence/5bcadb7c6ee7031b2971@5bcadb7c6ee7031b2971407abf7b763f731acdc279e93903ba68cb2a2cccb4b9": {
+      "firstSix": "TABLE 133-7 Timing of Cardiac Surgical",
+      "locator": "p. 1046",
+      "sha256": "d73798be717a1c7c04a8cbdd340f686d1a3638133957ce44f00857b7978093b6",
+      "source": "Harrison 22e"
+    },
+    "study/H355s/sentence/c39b39d3c90d4f9940d7@c39b39d3c90d4f9940d71f36c5f31e1359d191618856d19e9f0ac66af27f643e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2715",
+      "firstSix": "This flow diagram illustrates the importance",
+      "sha256": "4dfac6cd1ebf43c8ada20bc8de32b476501ce586c4162076f5075a96f8fc8d4d"
+    },
+    "study/H58s/sentence/86eb7ab321844db28068@86eb7ab321844db28068db4cc921864846fcb228812bfbd59dc273705982fd72": {
+      "firstSix": "plus either chronic respiratory acidosis or",
+      "locator": "p. 369",
+      "sha256": "dbd99b9e14a7b54579bda48a7e11c94a863de05e0fc215e01f1b062981a9e36e",
+      "source": "Harrison 22e"
+    },
+    "study/H142s/sentence/c66dac00826be8794115@c66dac00826be8794115b099ac402db007b12a048cb2bdf6f198c7dcd43000d8": {
+      "firstSix": "E LABORATORY DIAGNOSIS CSF Examination Cerebrospinal",
+      "locator": "p. 1112",
+      "sha256": "43c94bbd389edde68cfd6938fc8b4f7d40024de7c4cc8676f4fd0a29a40f1b63",
+      "source": "Harrison 22e"
+    },
+    "study/H285s/sentence/c7ba089c197c08259b34@c7ba089c197c08259b3408ed820aa7cfe751ca8d1188df4bff3a4e796050b8e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2109",
+      "firstSix": "TABLE 285-2 Reasons for the Elevation",
+      "sha256": "2f0d2b40d8c59a6dfef1f0e50b86588c197418ede633ba65973687db7e0823cf"
+    },
+    "study/H120s/sentence/6b9ad1c36834f89c1b4f@6b9ad1c36834f89c1b4f7223813213e885b25774a4c396d62930dcbc03f17865": {
+      "source": "Harrison 22e",
+      "locator": "p. 926",
+      "firstSix": "The platelet defect is improved most",
+      "sha256": "4c8d46336d42b3c47bad809ae460f520ad675ecefcd5344f74b04a47cdba3301"
+    },
+    "study/H382s/sentence/0292db1cce57833aef8f@0292db1cce57833aef8f34dc05213101428adf83c7054c4495df204f2a89b4a2": {
+      "firstSix": "Aspects of the patient profile complaint",
+      "locator": "p. 2940",
+      "sha256": "36c499ab3e2f57e1246d30b121f080b2b96de6ed5ae80a8bb1286530db8e12ac",
+      "source": "Harrison 22e"
+    },
+    "study/H286s/sentence/22ca414b418a66af5042@22ca414b418a66af5042fba1505b265545bfbe221f45d0cefc0c3f23b031876e": {
+      "firstSix": "TABLE 286-1 Definitions of Myocardial Injury",
+      "locator": "p. 2118",
+      "sha256": "e9dae3e1e5d7954e02941495585b61cc9cfd2c879017aa194228bc2f236e1e2b",
+      "source": "Harrison 22e"
+    },
+    "study/H22s/sentence/dd6a67960bc9d334ff56@dd6a67960bc9d334ff56903322dc61369d8c250502467e633915c155c7a91e7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "Several studies have shown a high",
+      "sha256": "2140ba944e4340d1ab10b848aa2513c3cf14c8506d140f7002d8cb906291ce96"
+    },
+    "study/H20s/sentence/96e250774dd264e99dc6@96e250774dd264e99dc6eed9b8bcdd48e5c431cbdf5a9957b41cd69236f39a3b": {
+      "source": "Harrison 22e",
+      "locator": "p. 134",
+      "firstSix": "The processes of heat conservation vasoconstriction",
+      "sha256": "497eaf7f1e55064c852ff1cd0e78f6f172b2afe153f7666cda802310424c2377"
+    },
+    "study/H56s/sentence/047a6fb10c0fec695e05@047a6fb10c0fec695e057f0d9678ee714259b10fe8862b5c2c6a7d9592d8f064": {
+      "firstSix": "Therefore the urine Na concentration is",
+      "locator": "p. 347",
+      "sha256": "8f6921961b8ce168b4bb831bb9fbf247791681ef200c8d8be1e2db8594cf40db",
+      "source": "Harrison 22e"
+    },
+    "study/H121s/sentence/1a0e008c1a04a24bf194@1a0e008c1a04a24bf194f288dd48a16ac08bc6dd5bb9c9dbf158c40a45c615da": {
+      "firstSix": "The most common inherited factor deficiencies",
+      "locator": "p. 928",
+      "sha256": "b7b55dc18c059b45ce829fbd71ab3dddae6fd416e31952f7215aef4e179f201e",
+      "source": "Harrison 22e"
+    },
+    "study/H136s/sentence/d41ef743674129d609f5@d41ef743674129d609f591a9da2435c2adf3f5a74ee38cc6e3bff5e8381f52e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1067",
+      "firstSix": "However for patients with severe comor",
+      "sha256": "fff1a9a25b121ad149463b95a560c16ae0e54fdb7948b1144873a3ac77a4f93b"
+    },
+    "study/H375s/sentence/720d3541bf6459b15095@720d3541bf6459b15095dbf758bbadc63d7ad10e69c7266621c000fadd929641": {
+      "firstSix": "Presentation of patient with suspected vasculitis",
+      "locator": "p. 2895",
+      "sha256": "aaa55e8a41ded0e9a188a1581a67112cb29bb11152a03968b6cd0fffc73c6174",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/sentence/aea3472bedf8ab227575@aea3472bedf8ab22757521148cc372c4eb272f6381ab7d1876c0544376c1d1ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 114",
+      "firstSix": "The average age of onset is",
+      "sha256": "76b653dae6dcf8d287576810e9587da837ccfb1a5d97340a04a6fe7f681a0f04"
+    },
+    "study/H285s/sentence/ab854c379ce59274c317@ab854c379ce59274c3172fabb9b2c4b62b6568ec53da55d4219a7aff51ad614c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2107",
+      "firstSix": "TABLE 285-1 TIMI Risk Score for",
+      "sha256": "dc65c8dce1ddd6f7310a550cf191e2d1b4ae22250c0e43945daa83d0d1b16748"
+    },
+    "study/H17s/sentence/6a5143569bd8773e77f6@6a5143569bd8773e77f6a644eeabdcf73d38130c09e91bd58a62c7cbcf363853": {
+      "source": "Harrison 22e",
+      "locator": "p. 114",
+      "firstSix": "The average age of onset is",
+      "sha256": "76b653dae6dcf8d287576810e9587da837ccfb1a5d97340a04a6fe7f681a0f04"
+    },
+    "study/H136s/sentence/7425287ebef90cd3af8b@7425287ebef90cd3af8b3c403de691495c5adc05aa4a498c6aa86a6f0d87b26b": {
+      "firstSix": "Source From W Zimmerli Vertebral osteomyelitis",
+      "locator": "p. 1064",
+      "sha256": "e4884bdb964ae7cc91b9a4b09061c4fa8956be962c318f91a4aeb45ffdab8f94",
+      "source": "Harrison 22e"
+    },
+    "study/H379s/sentence/7a9dbf88809eb4864c20@7a9dbf88809eb4864c20bf77b5a1bfce366ff9d62e86dea7efd8411344129cb2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2925",
+      "firstSix": "advanced disease and airflow obstruction can",
+      "sha256": "aec660425624fd1e42e5f6ad069814e4d42e4d9b2a313a054d5734381b617519"
+    },
+    "study/H311s/sentence/f5374ac62b1dc89366ab@f5374ac62b1dc89366abb83c9d576f308d7b37bf93989dccc00fab7cecc86d6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2291",
+      "firstSix": "epinephrine 0.1 or epinephrine 0.1 or",
+      "sha256": "939633e47894e0c8f72b8472f272361bb29d5f651911e3f352628eb9786bc672"
+    },
+    "study/H43s/sentence/fb55875e599b06c8f865@fb55875e599b06c8f86508692af1f09f7165e4f16be9e99e3bd0b4b0a7a91098": {
+      "firstSix": "TABLE 43-2 Drugs Associated with Edema",
+      "locator": "p. 282",
+      "sha256": "b7799fb951392574a517dc13b58f5b8f3ca540ef7bd3655e9002c11f3398cc6b",
+      "source": "Harrison 22e"
+    },
+    "study/H317s/sentence/5bbc8c1b18c20554967c@5bbc8c1b18c20554967c7aee55469d4727db6194cdaea8810e49bf1014541917": {
+      "firstSix": "Although ICDs have not been found",
+      "locator": "p. 2340",
+      "sha256": "1290a1ad90cb24fd127d59763633a6f86bfc6d7328e8e6478c8d3f67d5ef230a",
+      "source": "Harrison 22e"
+    },
+    "study/H69s/sentence/7a31d05d6e7641e86768@7a31d05d6e7641e86768408f5e584cb2943a37444d466f2fb3dac2ea89c2df61": {
+      "source": "Harrison 22e",
+      "locator": "p. 472",
+      "firstSix": "Heavy menstrual bleeding is defined quantitatively",
+      "sha256": "4d3eff554c03a04852c6e9f8877a4e0c0608fa93be3a0498717a083416c2bd66"
+    },
+    "study/H247s/sentence/fa6db6fc01dd69f53a85@fa6db6fc01dd69f53a85956e73b443fe36cddff29280c110af29e6cd068888d1": {
+      "firstSix": "Normally the QRS axis ranges from",
+      "locator": "p. 1870",
+      "sha256": "2b6bdb42f713741cc12961051e632e2d1e2b49f68ce6b31fb40cc09e04fc0185",
+      "source": "Harrison 22e"
+    },
+    "study/H285s/sentence/f5efd2540f788592b48d@f5efd2540f788592b48d7d9545699ee71bda9ea1ad43100a6c644a5db9868513": {
+      "source": "Harrison 22e",
+      "locator": "p. 2110",
+      "firstSix": "TABLE 285-4 Clinical Use of Antithrombotic",
+      "sha256": "2dea52f0f0609d78c59cdf6a878db6242306dab6cd63fc1ac9a5b5a8ea8f0fbd"
+    },
+    "study/H70s/sentence/8313359eac2c47266ac4@8313359eac2c47266ac4499c28bbaf6e5108d7b74cc9ac7c42c311c4f002cb39": {
+      "firstSix": "Enlargement of Lymph Nodes and Spleen",
+      "locator": "p. 476",
+      "sha256": "43d7987708f0e342500cab6bb08cbc0b41b10dd081cc5f452d2f4c0e691770da",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/42b13b5c7bd0d6d27753@42b13b5c7bd0d6d2775382bdd425166642ef68d8b85b171f31b8e169f6f7b51a": {
+      "firstSix": "2938 5 Ẹ S E 8",
+      "locator": "p. 2938",
+      "sha256": "b1a3541c0c98d8aba569a6666b0b272ace1d37ddfae9ba8cc88743d27b400565",
+      "source": "Harrison 22e"
+    },
+    "study/H41s/sentence/4b7c841e9cb5518b51dc@4b7c841e9cb5518b51dcd99944c0d0afd03ba76da69de9957e0e6b6eeeef378c": {
+      "source": "Harrison 22e",
+      "locator": "p. 274",
+      "firstSix": "The amount of blood that is",
+      "sha256": "217a0da78bda6b6ec7817c0882ce44adfad3fe5c318ae648196148f11fb875b8"
+    },
+    "study/27s/sentence/1e4c3b2e706122123802@1e4c3b2e706122123802c9b93d96167964126073df2ebcbf4b826506edf46da7": {
+      "firstSix": "The dose may be repeated every",
+      "locator": "p. 889",
+      "sha256": "91cb10dcbd080e073053b8d64b4d4bc4fa2295091e71a47a4bcc66aceb753ba1",
+      "source": "Hazzard 8e"
+    },
+    "study/H133s/sentence/0bbda834032a924f0255@0bbda834032a924f0255a11e41ecb25e32a30ee0fb55b971bbfca1b2703e23be": {
+      "firstSix": "TABLE 133-8 Antibiotic Regimens for Prophylaxis",
+      "locator": "p. 1048",
+      "sha256": "0eb7ca8a1128ca550177a167519bea92c0f60c234134c04079c361a575a34d1a",
+      "source": "Harrison 22e"
+    },
+    "study/H433s/sentence/fac30cc41deb2b37f914@fac30cc41deb2b37f9145772776d37d7117d81bbb96335e29be0d53eb26c8ebd": {
+      "firstSix": "With a parietal lobe lesion the",
+      "locator": "p. 3382",
+      "sha256": "5e123f64a0bb212dedcc3228fab5e69d91d3db67f2ecc6ba2b4ba1bdb5bcab3f",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/sentence/27f491c4a7f53126d0e3@27f491c4a7f53126d0e32b7e9bf170ee4e8e98975e75320ac1146f4d67fbe311": {
+      "firstSix": "Reasons for the institution of endotra",
+      "locator": "p. 2294",
+      "sha256": "b48d45e4efe329d18bdfe46451fed166777447f25117a74fff4b68402598c37e",
+      "source": "Harrison 22e"
+    },
+    "study/H66s/sentence/68a0cde732601df88bdb@68a0cde732601df88bdb4bad881298fbfc602b3e6be79f251c5468b4a7e4d4b8": {
+      "firstSix": "blood cells",
+      "locator": "p. 444",
+      "sha256": "6691371390af09c8270e98022170d245c21ccd08bdf502b00adf646c88b3c113",
+      "source": "Harrison 22e"
+    },
+    "study/23s/sentence/34b1f717c40ac81c16bc@34b1f717c40ac81c16bc561f191b16828f0a2493d7407f43d37ea352c0a5edeb": {
+      "firstSix": "INTRODUCTION In the United States there",
+      "locator": "p. 317",
+      "sha256": "70867eb64622748c33875dfa4d385878fe78eee7770813ddf3347162f4c64298",
+      "source": "Hazzard 8e"
+    },
+    "study/H332s/sentence/124bada07950b52bc4bc@124bada07950b52bc4bc47f99088ffbceb7d1d448c8ffd2a7340e4fdc6c81d87": {
+      "source": "Harrison 22e",
+      "locator": "p. 2459",
+      "firstSix": "Esophageal transit takes seconds stomach and",
+      "sha256": "b342f6f6112dc03dbb48478e7dc3b83671614275cdcf7495644e40029f4c90da"
+    },
+    "study/H127s/sentence/e8ad0e5f004ae1d4f5d5@e8ad0e5f004ae1d4f5d51d820ea65b6024c93f0e958aa1e448e6cae01ebe9c53": {
+      "source": "Harrison 22e",
+      "locator": "p. 991",
+      "firstSix": "If the patient is 50 years",
+      "sha256": "4d0e5d579c0505c7c0c09258a6315ae6bf977c42ae3a444afd8493870d3e4467"
+    },
+    "study/H15s/sentence/45aadef67620019cc78f@45aadef67620019cc78fb97d41add855a3e8b6595dfb5ab7af2844cb08e5e513": {
+      "source": "Harrison 22e",
+      "locator": "p. 108",
+      "firstSix": "When available aceso O Age 86",
+      "sha256": "306afeb68c655cf6f4759ad1dc7674ac8378e12b9e9f384848bd3ced182e34ce"
+    },
+    "study/H247s/sentence/776d6ba27676d2e49f10@776d6ba27676d2e49f1028d53a5644e2cc0193424ed8ed380513b68c7274b0e5": {
+      "firstSix": "The PR interval measures the time",
+      "locator": "p. 1869",
+      "sha256": "6a22ad564b1ec0a4fbd25bb892fc251eb6f3fc7feff5443057ca85b604117e37",
+      "source": "Harrison 22e"
+    },
+    "study/23s/sentence/64e4e15483971d6baaf1@64e4e15483971d6baaf1b61febe15d67d16995645b25430f9470d5dc3b9703ee": {
+      "firstSix": "TABLE 23-1 DIAGNOSTIC AND STATISTICAL MANUAL",
+      "locator": "p. 318",
+      "sha256": "319ed5f36fc213963131d3775316b3e2c65b8acbfe361a9436586cd1c025fe8c",
+      "source": "Hazzard 8e"
+    },
+    "study/H43s/sentence/28bdb7e5903802eee67b@28bdb7e5903802eee67b840fcb3201e3907977cb11dbc37ad88eb795eb076ba0": {
+      "source": "Harrison 22e",
+      "locator": "p. 281",
+      "firstSix": "Nephrotic Syndrome and Other Hypoalbuminemic States",
+      "sha256": "70e8b98828f61381ae2520e3f5e96a3d2d609284b742c413cf61ce019edac348"
+    },
+    "study/H22s/sentence/1d60b1c5eb10456bbf50@1d60b1c5eb10456bbf509eccf409ba501702c7012ea2525d25e17820ea96270c": {
+      "firstSix": "T2100 39.5 Western Europe 12 15.5",
+      "locator": "p. 149",
+      "sha256": "a890265395afd82a7992757d3346cad8998ef9e81b14babd13e4e64c1a36819d",
+      "source": "Harrison 22e"
+    },
+    "study/58s/sentence/45a5490426fa975c3d07@45a5490426fa975c3d079723ba207ad118df37e8f4a2d66fc8049a41cf80e943": {
+      "firstSix": "Delirium an acute disorder of attention",
+      "locator": "p. 879",
+      "sha256": "ad1cb1d3b9dd8a402f6b25c40093c9cb9fac4b69d03fc9227cdfdd647a11d428",
+      "source": "Hazzard 8e"
+    },
+    "study/H387s/sentence/38f4f97b617768d748aa@38f4f97b617768d748aa61349b388fb5d3fc27060d4cb2242ff4b198fd239727": {
+      "firstSix": "E ROTATOR CUFF TENDINITIS AND IMPINGEMENT",
+      "locator": "p. 2973",
+      "sha256": "22a062daa3c21f01c259644a8410e53959640aad08d795611b3c80784ff0e7a2",
+      "source": "Harrison 22e"
+    },
+    "study/H143s/sentence/eff22eeeab29e3c8db87@eff22eeeab29e3c8db876bce23d9d6babde88cff513a0ad98da579ad9a2aa25e": {
+      "firstSix": "A CSF pleocytosis that can exceed",
+      "locator": "p. 1126",
+      "sha256": "a7fb0f8878debd9a8d701170b996dca9325e976ee1f2e608630602babf6093a9",
+      "source": "Harrison 22e"
+    },
+    "study/H305s/sentence/c4c17026309f916bbd76@c4c17026309f916bbd7607b695bd5794d3ce9ec94f216c5dde2beaaa580189f2": {
+      "firstSix": "c FIGURE 305-2 A CT scan",
+      "locator": "p. 2269",
+      "sha256": "1528bd8df993e4eba8b8ac8b2a7d6c2fd1368d7b03c6f6f00bf628f715b05d9f",
+      "source": "Harrison 22e"
+    },
+    "study/H286s/sentence/4de2fd7a791f88c0d964@4de2fd7a791f88c0d9641e64f228129155bf1d7c4e4ee82f71e4c31d0a210cd4": {
+      "firstSix": "However in the absence of complications",
+      "locator": "p. 2121",
+      "sha256": "cdbdd58977612fcf0677ab93d2528a10a346e41030709a4cd32103b983a6d25c",
+      "source": "Harrison 22e"
+    },
+    "study/H102s/sentence/f38b08e1c10c69420609@f38b08e1c10c6942060992ce2f3362a6fcc7f3df994d59d6154ae34a96eedd49": {
+      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
+      "locator": "p. 767",
+      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279",
+      "source": "Harrison 22e"
+    },
+    "study/H319s/sentence/736b23d3a3be93ce121f@736b23d3a3be93ce121f56be050c82d09b0e57048aa6fb010f66f8598cbf3af1": {
+      "firstSix": "E PROTEINURIC STATES AND NEPHROTIC SYNDROME",
+      "locator": "p. 2357",
+      "sha256": "04e407153032112862865934c3827159ddcc134896df022829a11a7edd6cbca3",
+      "source": "Harrison 22e"
+    },
+    "study/H319s/sentence/cc4d4331b7eed56331b2@cc4d4331b7eed56331b21ee276b3d8ca2303e92296d7e769d4370334a8532666": {
+      "firstSix": "The fractional excretion of sodium is",
+      "locator": "p. 2360",
+      "sha256": "df696993a30c6503cd1c51d071a3b05fc3d97519e637868ee6f96d21455fe771",
+      "source": "Harrison 22e"
+    },
+    "study/H316s/sentence/22cf4ee5246006729960@22cf4ee5246006729960bc1f0e7319b0e1566b60cebaa7b03d626cc4e879811a": {
+      "firstSix": "Sublingual nitroglycerin 0.4 mg x 3",
+      "locator": "p. 2331",
+      "sha256": "42782326e13deb9c9bca985f4acc4563af5c9d1974ff3db5ab28f34a59d935b2",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/sentence/2ddcd2dae48f60b81448@2ddcd2dae48f60b814482e7816cb6b4b3dd4168c6c40c1af3e9198dff28d894e": {
+      "firstSix": "Similarly the endogenous factors that determine",
+      "locator": "p. 3415",
+      "sha256": "46e74360b3116775450af17de4bcea9beace8ee43139f1ef2a617a0f5a71ba77",
+      "source": "Harrison 22e"
+    },
+    "study/H30s/sentence/1239fa977233ce91c10c@1239fa977233ce91c10c9ead209c8e8704abf47f19b9aa7f87499a0179a90d0a": {
+      "source": "Harrison 22e",
+      "locator": "p. 190",
+      "firstSix": "Even smaller reactive pupils 1 mm",
+      "sha256": "4c2f934239ca2200615805a40498b96ecc7523cae6dc88d9aaaddf6be877ff23"
+    },
+    "study/H142s/sentence/b48a9b9e10ff9afa251e@b48a9b9e10ff9afa251ed0c94f18fa9883f9ab35e84c1479f733f27a688b13a7": {
+      "firstSix": "Ideally at least 20 mL of",
+      "locator": "p. 1112",
+      "sha256": "e8319bdbc8fbceccd0ab77be3f420a7edf66440fc09e46c7a44ba8d2fba6515e",
+      "source": "Harrison 22e"
+    },
+    "study/H51s/sentence/c4adf91902d596531641@c4adf91902d5965316416d366ad5e6a0a6abb2cb481c9098512c6830a2c973de": {
+      "firstSix": "E SOURCES OF GASTROINTESTINAL BLEEDING Upper",
+      "locator": "p. 317",
+      "sha256": "893a642d76b063da08adcf6390c2414253fe83e35f836795372785dd4c6331c6",
+      "source": "Harrison 22e"
+    },
+    "study/H120s/sentence/9b7a4d71e33ab11a5e75@9b7a4d71e33ab11a5e75f632a5bf594b2e596675633466b1b32c97119a67d4e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 924",
+      "firstSix": "Patients with platelet counts 30 000/uL",
+      "sha256": "5eb4bb9d13f7cfaf930400644e8ce80db01f9bd3094a51efac296ddc74a005d5"
+    },
+    "study/H42s/sentence/1d566db42ee5633219c2@1d566db42ee5633219c261981f20cc8cbf43675a271fcd3ca14a713069f2ddb2": {
+      "firstSix": "These increased demands are normally met",
+      "locator": "p. 277",
+      "sha256": "f6999e13c36bf0c62ceeed273f54be78f1ec10c885306b7cc58dd988976066f2",
+      "source": "Harrison 22e"
+    },
+    "study/H14s/sentence/1d33681848a44752d672@1d33681848a44752d6720993112795347d58a25920cb208df1a772cf274fd1af": {
+      "firstSix": "TABLE 14-1 Drugs for Relief of",
+      "locator": "p. 97",
+      "sha256": "19b5f5265f9f5d37c8fa880b45416e74a20cc7563f0c2f930f5d8b9a1151fbaa",
+      "source": "Harrison 22e"
+    },
+    "study/H40s/sentence/35b7a3211cbc23d19a62@35b7a3211cbc23d19a62ecea18a0a8b456d14a7591a8fb717a77d9aef7a423fc": {
+      "firstSix": "Quantification of the frequency and level",
+      "locator": "p. 273",
+      "sha256": "3cd6199f4d0ae4305498db3ae639c4fe1f435225c1e4c54d7df33f55a7a18585",
+      "source": "Harrison 22e"
+    },
+    "study/H55s/sentence/47f3b1a0e56afb509db7@47f3b1a0e56afb509db7bf1b60a18db2014ac742150c58d1d2da28225f7df066": {
+      "source": "Harrison 22e",
+      "locator": "p. 343",
+      "firstSix": "Persistent or significant hematuria 3 RBCs/HPF",
+      "sha256": "f379c038ff73f42d08ed2c06c0b43591cc6dd1e85e81863ec98cc7c5d8e9374f"
+    },
+    "study/H437s/sentence/b04c5220607b4e3a65a8@b04c5220607b4e3a65a85f1d1417c5a80a19bf328e91d1b9f2ada4943539ab6f": {
+      "firstSix": "Stroke syndromes are divided into 1",
+      "locator": "p. 3429",
+      "sha256": "cc7a3fd48048e10d379f2f6dafa4b442b6768e9f255151c3d045f001602285fb",
+      "source": "Harrison 22e"
+    },
+    "study/H387s/sentence/e41d659f3b5e357dfaed@e41d659f3b5e357dfaed7dd0bd8becf68d63d777d4f3884e9d9bf1b84d9c5a06": {
+      "firstSix": "E BURSITIS Bursitis is inflammation of",
+      "locator": "p. 2973",
+      "sha256": "e354a8ed7dbbf2d540ad963ddccbb77c0e44d6ecf923a9d156792090b2a4c958",
+      "source": "Harrison 22e"
+    },
+    "study/H316s/sentence/4e610784cebd46db01ff@4e610784cebd46db01ff2ded71153f77d80cd97f8b44428ff3ee5a028b550a1a": {
+      "firstSix": "Pulmonary edema ot ot ot T",
+      "locator": "p. 2329",
+      "sha256": "f0b033c98486b3c46b78552210ffa7104070cf335db26d7463eacb24f1f0d3dd",
+      "source": "Harrison 22e"
+    },
+    "study/H39s/sentence/d5e5c0efb25287cdb5c1@d5e5c0efb25287cdb5c1aea1fb82fa04d22f3eceecea76f5073a51df68537471": {
+      "firstSix": "Alternatively if the heart rate is",
+      "locator": "p. 271",
+      "sha256": "c144efd8c0aea2b92fea6b13d9bc30e449b87c372d466f3b4af2f27b91c6e5e3",
+      "source": "Harrison 22e"
+    },
+    "study/H15s/sentence/52860dce05e06f9587fb@52860dce05e06f9587fb6ae27190b310c406b1a0fd0bd1c287f5127e873cd757": {
+      "source": "Harrison 22e",
+      "locator": "p. 107",
+      "firstSix": "Rapid rule-out protocols that use serial",
+      "sha256": "87aadb10d19c567ed7b3a949649e7839950c4a583a86f868470c2a0ae0944513"
+    },
+    "study/H52s/sentence/dcfb81ee0a07d882b9ef@dcfb81ee0a07d882b9ef034ca70c1c79127aa86c7bd0d32be00d446a17a8bc91": {
+      "firstSix": "If the hyperbilirubinemia is accompanied by",
+      "locator": "p. 322",
+      "sha256": "fbe33fb81aa8401291c21867a04dc61452c8db6aa3867b73f35fa99f8b518649",
+      "source": "Harrison 22e"
+    },
+    "study/H49s/sentence/e983ee31072d3873a4eb@e983ee31072d3873a4eb436f5eb2baa804b0280a804c33097ad60108a43cb0e3": {
+      "firstSix": "CONSTIPATION E DEFINITION Constipation is a",
+      "locator": "p. 312",
+      "sha256": "f2a6e753d13c1a60a87380d66faea6d562a902947e5362441384b99a959acdb9",
+      "source": "Harrison 22e"
+    },
+    "study/H319s/sentence/b7caf7312858048c9905@b7caf7312858048c99058a20c58ff4a104f347a5cc5c432f68f98e167c143453": {
+      "firstSix": "TABLE 319-3 Stages of Chronic Kidney",
+      "locator": "p. 2362",
+      "sha256": "ced1a60766a3c0c3f1e2cb118d12d9b5a3bd0e12b2ff3c48d722d4edee7a9a1f",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/sentence/39b27a0f230b59027fbd@39b27a0f230b59027fbdac62a1b92fade28c6dd5b06427de3ad16ec4dbc761ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 2322",
+      "firstSix": "However 30 mL/kg may not be",
+      "sha256": "ca7992bec05c3038d08546613873c7e2e0c57e3c2e77d3b5764aa09db1441704"
+    },
+    "study/H147s/sentence/981f03582575a96fcdc8@981f03582575a96fcdc889ccef89ba83016eacaf46b4d73d959ef79312292ac3": {
+      "firstSix": "Surveillance data interpretation can be complex",
+      "locator": "p. 1147",
+      "sha256": "7147b2f12212153d8646a44ffcae12d7cd024d717a7ad14b9896950223a1145a",
+      "source": "Harrison 22e"
+    },
+    "study/H332s/sentence/021e44aacb85512cff38@021e44aacb85512cff38e8332d4fed963a0f8266f69fd2c5e7ace4f8af9085f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2462",
+      "firstSix": "Fecal elastase is decreased with exocrine",
+      "sha256": "864bc9b563ffe44296fac95f7d5604c8bec5b9225c4a604ef4f308b96f9d25c6"
+    },
+    "study/H314s/sentence/7493039c3996ca2c1db2@7493039c3996ca2c1db21e35fcc8a865e05f93395b0dee1faae97bc510c1a3c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2315",
+      "firstSix": "Patients with distributive shock secondary to",
+      "sha256": "8d8022de82833bc76246aafb1a75c415ee1a49628443d04237c45828e07521fb"
+    },
+    "study/H317s/sentence/6b573dbe8cb852c23810@6b573dbe8cb852c238107eb5fb2fbac1deb0e9837e2f4e8de3ca037a5ac56973": {
+      "source": "Harrison 22e",
+      "locator": "p. 2336",
+      "firstSix": "Chest com pressions should be initiated",
+      "sha256": "b2be0e74d69abe6b920f8eae19beba2f5bebd62ab9b6dd8c0586c6eb3a2d103e"
+    },
+    "study/H15s/sentence/33a725e455b359800855@33a725e455b359800855d332accc4e9dad38f2dbcecc545d00b4d9b08aabae12": {
+      "firstSix": "HISTORY The evaluation of nontraumatic chest",
+      "locator": "p. 105",
+      "sha256": "098b7053586bd8854828163b192b613626cb4758ca46837c498c502c8815d6fd",
+      "source": "Harrison 22e"
+    },
+    "study/H388s/sentence/ad9e68b8b33ac63d9af1@ad9e68b8b33ac63d9af149bb192873561eb418d771d658d3e0a39d95659a0171": {
+      "source": "Harrison 22e",
+      "locator": "p. 2979",
+      "firstSix": "Radiologic imaging tests such as computed",
+      "sha256": "240570d69b1010525e5ff33c51e9928e150499c22edf2ad6dda81a64df0ad70b"
+    },
+    "study/H58s/sentence/1a5e3997a52274986d48@1a5e3997a52274986d48b1b51f24a8f41356efa52ed274337ae0b4205f0f6718": {
+      "firstSix": "In chronic respiratory acidosis 24 h",
+      "locator": "p. 375",
+      "sha256": "e8ddca025dfb1177f5b4aba3ed93da39b79a9c5098e88298c220b1df81cca3e7",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/sentence/40cc2e93c6668fed0398@40cc2e93c6668fed03980c022e5ef5e8f84befdce3179edfbeff08fc4ca6b10e": {
+      "firstSix": "Thus if the patient stops having",
+      "locator": "p. 3426",
+      "sha256": "093b3cb6dae3619731c57e1b37c889fdf5e9dfdee8a0d52b7dbf143fc16acccf",
+      "source": "Harrison 22e"
+    },
+    "study/H18s/sentence/e6d4b8df1da97e90c653@e6d4b8df1da97e90c653cf9ca5701c62f8718f65d04ada815c219d61d0f55bbe": {
+      "firstSix": "Typically leaning forward e.g shopping cart",
+      "locator": "p. 120",
+      "sha256": "595c6e92b852a705553c234bf75650793c39a6fc21e3d79cabe1da04a87e5283",
+      "source": "Harrison 22e"
+    },
+    "study/H48s/sentence/eddd6f92da97f7cb1eec@eddd6f92da97f7cb1eec7e1fb25d439384df367029cf0cb9e8326db29af0bf0e": {
+      "firstSix": "TABLE 48-2 Treatment of Nausea and",
+      "locator": "p. 299",
+      "sha256": "17bc5ee6131512ccf64069bbd06a881c3302eabf386e5eb7877e4553482db6a4",
+      "source": "Harrison 22e"
+    },
+    "study/H285s/sentence/d87496b56126d3047128@d87496b56126d30471289edc637e9521add88f491b5719f50ce496e998f64569": {
+      "source": "Harrison 22e",
+      "locator": "p. 2111",
+      "firstSix": "Longer duration DAPT i.e 12 months",
+      "sha256": "e3e855f1325a82463a1982645730df300e131a3ff07f5c215e6bd2ed60f8a244"
+    },
+    "study/H243s/sentence/e763d7d246777e062e52@e763d7d246777e062e52fefb95d78d1fe215a6405e85005094b23bdefb66fb71": {
+      "source": "Harrison 22e",
+      "locator": "p. 1842",
+      "firstSix": "TE PRESENCE OF CARDIAC MURMUR Diastolic",
+      "sha256": "333f4328287927b04c4180acf5abad590bae33a2fd93844de704ad98ebfbc440"
+    },
+    "study/H379s/sentence/26d8387c22a1a8b9026b@26d8387c22a1a8b9026b4e652689ec26ed64643a6c2d43409e959a52f417784e": {
+      "firstSix": "TREATMENT Sarcoidosis Treatment decisions in sarcoidosis",
+      "locator": "p. 2929",
+      "sha256": "6aa08309a7623dc0cf743dd68e6f97d68a78c2448e6b3962574e364672fc8cc5",
+      "source": "Harrison 22e"
+    },
+    "study/H127s/sentence/aa53874efd85f397b35f@aa53874efd85f397b35f7c885e46613f252e390f0ccf2824af3380f2907a5f0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 992",
+      "firstSix": "Household contacts of index cases are",
+      "sha256": "8c04c320be91a339d3029cf36e6b4c19b0c9cb4e56bd6ab040797ad78f1b0abe"
+    },
+    "study/H39s/sentence/b4e2be2e7a5cc40dc2fd@b4e2be2e7a5cc40dc2fd774367603b717a087d268b8b687a58bd4fb7a73cc5e9": {
+      "firstSix": "The Modified Medical Research Council Dyspnea",
+      "locator": "p. 268",
+      "sha256": "8fecd420e7713494d62196970ca57bc17f6663689a0637c93fca084f3c090828",
+      "source": "Harrison 22e"
+    },
+    "study/H79s/sentence/6281f80113ebbe5c8543@6281f80113ebbe5c85431638506fe8feee8abe2a4adb7b3f30ed9675442332ab": {
+      "firstSix": "Specific treatment plans should consider several",
+      "locator": "p. 577",
+      "sha256": "036df8f78c4e01626dd7dff862a7bb6d0a98b615bc6b7a13fd858fd0221660c0",
+      "source": "Harrison 22e"
+    },
+    "study/H66s/sentence/2635422907695297dfb8@2635422907695297dfb857673aa1d0f613a2e09b811c17848c4729a487dc5e59": {
+      "firstSix": "A bone marrow examination is a",
+      "locator": "p. 448",
+      "sha256": "941fa9166455b7aee21937fa833c584a9d2784e5de74660bf0cf5df160e588fb",
+      "source": "Harrison 22e"
+    },
+    "study/H384s/sentence/71a02fc88475dd1456f9@71a02fc88475dd1456f960f030171b8c71903dc3111e0aba82c88d156f91e5b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Glucocorticoids given orally e.g prednisone 30-50",
+      "sha256": "ec42079e091fa46e6ecd38f2720a5df19d3a097271bbf731d88acac2fda364be"
+    },
+    "study/H58s/sentence/9163190793db97012221@9163190793db970122216a50ddb6304aaadefe0657e190b74489dc292e80452b": {
+      "firstSix": "The potential HCO can be estimated",
+      "locator": "p. 369",
+      "sha256": "3bf92210deff56a6506aabf9876df66544765c779eadb2f8ea193215e7eb4b1d",
+      "source": "Harrison 22e"
+    },
+    "study/H133s/sentence/20bd15e5d5b2c315b64a@20bd15e5d5b2c315b64a510ecdf26f72aa2635ab87ee541627e93d3a5faf83b2": {
+      "firstSix": "In developed countries 25-35 of cases",
+      "locator": "p. 1037",
+      "sha256": "175f1dfc614313f4b1e91f383289064823d4da8378d1f8e892cc1021e1205d40",
+      "source": "Harrison 22e"
+    },
+    "study/H459s/sentence/a82946feb120be357e27@a82946feb120be357e275edb1254a43267d6825a0b166b894ef44422e28efeba": {
+      "firstSix": "Ice-Pack Test If a patient has",
+      "locator": "p. 3626",
+      "sha256": "126079cb7033157916b30111b9f5ad9256ffee42684c5cb7cbf4cb95a590c794",
+      "source": "Harrison 22e"
+    },
+    "study/H347s/sentence/d2df763cbf3af802268c@d2df763cbf3af802268c73c2dbb9801454850e3ae6bba3e46d78b40dadfe6666": {
+      "firstSix": "The INR along with the total",
+      "locator": "p. 2636",
+      "sha256": "6f02cf799e6c9fff047678644ff7776f147eb068e231d060791cd2ea111d3450",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/sentence/5a7d57a5ca653465c471@5a7d57a5ca653465c471788c53982defa79c4f012ac6cbd8800d702ccbd449cc": {
+      "firstSix": "116 NSAID overuse is not usually",
+      "locator": "p. 116",
+      "sha256": "f5c3d83847cbbe8d0d4aeceddb81479311e0987e23ae64f78e83a943aa197bed",
+      "source": "Harrison 22e"
+    },
+    "study/H69s/sentence/14f15d6b154395686061@14f15d6b1543956860610f1ba9deb689da929dc1bc90be993c6508bd0fc755f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 473",
+      "firstSix": "The normal blood platelet count is",
+      "sha256": "df2a8053c7e4d54a1bdac23baa6e1c084ad7da31e434b1dae685e08ba21981a8"
+    },
+    "study/H347s/sentence/32573d8d4df2ed9833f9@32573d8d4df2ed9833f99812515f5dc7d770473a01aabc9700862eca43dcbe6c": {
+      "firstSix": "Recently several US-based elastographic techniques have",
+      "locator": "p. 2632",
+      "sha256": "826b2bc2c8cd0f09af30ec5de4d6dcda9a881e7653a2fb73cf6f1492eecc54cb",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/sentence/e10a78f9460aa1313bf5@e10a78f9460aa1313bf50047c916524bb3da0f6b3189f4e7438a9d19d746730f": {
+      "firstSix": "Similarly the endogenous factors that determine",
+      "locator": "p. 3415",
+      "sha256": "46e74360b3116775450af17de4bcea9beace8ee43139f1ef2a617a0f5a71ba77",
+      "source": "Harrison 22e"
+    },
+    "study/58s/sentence/a7d587f0e71f1bfcf0d4@a7d587f0e71f1bfcf0d483e0677aaa105ff63a05e9a4de0deb7b55c0410f18c7": {
+      "firstSix": "designed to compare the efficacy of",
+      "locator": "p. 928",
+      "sha256": "132315ba7087969ab3b8e39a20e9fda9d3450ca06af391a556c37e1a2bc8fcf1",
+      "source": "Hazzard 8e"
+    },
+    "study/H433s/sentence/799033cf48b855e090fe@799033cf48b855e090fe1121e7aa656f523cd53b772fba39affbdfdf30aab4ec": {
+      "firstSix": "E CRANIAL NERVE EXAMINATION e The",
+      "locator": "p. 3380",
+      "sha256": "c341e4f8f3978cca05c160dcddf214cce7e40179bf840529af74e2dfef1a9758",
+      "source": "Harrison 22e"
+    },
+    "study/H321s/sentence/578ebbf7884bbc91b0ed@578ebbf7884bbc91b0ed9ab26997615e6f7b7b8fd9e1c0a67faa87392a1e2322": {
+      "firstSix": "TABLE 55-2 Laboratory Findings in Acute",
+      "locator": "p. 340",
+      "sha256": "63aa473e455fb007b94696c86deba713deafee3249aca783e83e8c186f8fcd6b",
+      "source": "Harrison 22e"
+    },
+    "study/H243s/sentence/b14b77177f84e52550d5@b14b77177f84e52550d5deff3bc4a88c749ecea6b8f2af3dbba48f019c8dc557": {
+      "source": "Harrison 22e",
+      "locator": "p. 1842",
+      "firstSix": "TE PRESENCE OF CARDIAC MURMUR Diastolic",
+      "sha256": "333f4328287927b04c4180acf5abad590bae33a2fd93844de704ad98ebfbc440"
+    },
+    "study/H459s/sentence/923e08efec7bbdcd90c3@923e08efec7bbdcd90c35cd733d02bdbbaba117a3ac7e230706e399367c46354": {
+      "firstSix": "The myasthenia gravis MG junction demonstrates",
+      "locator": "p. 3625",
+      "sha256": "c38a9b4d496c4734a54d07256c1a720d16d209053cbf43f783e75781e7545b15",
+      "source": "Harrison 22e"
+    },
+    "study/H375s/sentence/1570a2101eaf29356916@1570a2101eaf2935691653b0ef1fe73dd7a6bace7a99e35d12abdc8284e180f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2900",
+      "firstSix": "E DIAGNOSIS The diagnosis is based",
+      "sha256": "b467bd2b7c3819056f8aa1e49c845e7a44c50eabd18b15d5668c2a469790b24d"
+    },
+    "study/H305s/sentence/8eca1c45120e34b67505@8eca1c45120e34b67505ea10fdc4106ed38b3f252a33ceb46296978e104c6270": {
+      "firstSix": "TABLE 305-1 Differential Diagnoses of Pleural",
+      "locator": "p. 2268",
+      "sha256": "fe3827deaf3fb64b5f913922b38e29eddd4bcda4218bcbd03fe4effe3663cb1c",
+      "source": "Harrison 22e"
+    },
+    "study/H67s/sentence/ca8be3c850e884b33e0d@ca8be3c850e884b33e0d5359eb277c12cf9d89f541fdc989723634592cb5815e": {
+      "source": "Harrison 22e",
+      "locator": "p. 458",
+      "firstSix": "Mutations in the G-CSF recep tor",
+      "sha256": "2f56d6470e5149264e73483bf90e85be6575baf5c59c57634e675c0a85569ced"
+    },
+    "study/H52s/sentence/ce29bfd79aadaf77169f@ce29bfd79aadaf77169ff760fb21bc8e05c03827e614fa1218296e4b86e6e185": {
+      "firstSix": "5 2 Jaundice Savio John Daniel",
+      "locator": "p. 320",
+      "sha256": "d529b748c89bf858c705cb615e0db7a4d47db4c5f9cc4c54246003521ef4704d",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/sentence/6dc035ebad5af5014137@6dc035ebad5af5014137b68a30708894320e731234ed0615cd7d3d75459581d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2316",
+      "firstSix": "Sepsis was redefined as life-threatening organ",
+      "sha256": "893ae734b4f3d0f21c8e3aa8252724e36b6b1efd2659e8c286f3928ced9d3982"
+    },
+    "study/H49s/sentence/d86a6fe08cb3487dcad4@d86a6fe08cb3487dcad452f85a3cadee8b15dd921dacf5141cd1d59bd81a3ddb": {
+      "source": "Harrison 22e",
+      "locator": "p. 306",
+      "firstSix": "TABLE 49-2 Association Between Pathobiology of",
+      "sha256": "90c2a25ce2bbdb825680f89def856ec14aee8a2d59906da9facd126cf37a0b8b"
+    },
+    "study/H458s/sentence/f534f2fd62f2ae32b2f5@f534f2fd62f2ae32b2f5c5455a49bfcafc646385de29c319d21c92ddb2cad480": {
+      "source": "Harrison 22e",
+      "locator": "p. 3617",
+      "firstSix": "Once clini cal worsening stops and",
+      "sha256": "88d6974910813c67a9dec1493eb291b8a6f9646dcdbe9ac86fccabc57b9ac4e7"
+    },
+    "study/H22s/sentence/65df1fa410adbf21d8dd@65df1fa410adbf21d8dd491fcee5f9a1ab5537e8a11b615bd965deb84086070e": {
+      "firstSix": "Early empirical trials with gluco corticoids",
+      "locator": "p. 155",
+      "sha256": "f35634cca581784b380e8d30516caf8974bd37cf75df9655c14a0b3c805ae73f",
+      "source": "Harrison 22e"
+    },
+    "study/H316s/sentence/492c79496e4800daf445@492c79496e4800daf445a927641977fc9cb6eef25f34ac6a6b521c245f6acb91": {
+      "firstSix": "Pulmonary edema ot ot ot T",
+      "locator": "p. 2329",
+      "sha256": "f0b033c98486b3c46b78552210ffa7104070cf335db26d7463eacb24f1f0d3dd",
+      "source": "Harrison 22e"
+    },
+    "study/H437s/sentence/2dbf303143e5f44dbaa6@2dbf303143e5f44dbaa6cce39b1ab900a34f188a417fee9d3f065517ec2d11c7": {
+      "firstSix": "E IMAGING STUDIES See also Chap",
+      "locator": "p. 3435",
+      "sha256": "032ea16886410d50a490bccb02b623d39a5dcd47204b0b66af905b55b1257101",
+      "source": "Harrison 22e"
+    },
+    "study/H79s/sentence/0722e6c2dc074140a77b@0722e6c2dc074140a77b9908bec0718c2183375b3445948e25791d9960141141": {
+      "firstSix": "A frequently used approach is to",
+      "locator": "p. 581",
+      "sha256": "b62260d03989666e9addd53ea8cba6b81f170f1e9465848687a41330542f58c8",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/eeb74b498fab96f1fe46@eeb74b498fab96f1fe469845959454af5821c89ab05bf230c9188ac8e8cce9d2": {
+      "firstSix": "Despite their utility In-labeled WBC and",
+      "locator": "p. 2947",
+      "sha256": "70233ec9d8040de2583c7690bb64ba0d23247d7358fe0bd0f93f57dc718f32de",
+      "source": "Harrison 22e"
+    },
+    "study/H102s/sentence/9a4103ed91bd8b560275@9a4103ed91bd8b560275003d4fbd55226f790a21439e9316311e83829676ee14": {
+      "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
+      "locator": "p. 767",
+      "sha256": "12aef4d90983c35726dc0b7a9ec4896a89ea0b9e758707ff0989d02a945b6279",
+      "source": "Harrison 22e"
+    },
+    "study/H379s/sentence/214b3a80515979748d05@214b3a80515979748d05451680545fbf8654767850090abbd801c90afc75e69f": {
+      "firstSix": "mam TABLE 379-1 Common Exclusionary Causes",
+      "locator": "p. 2924",
+      "sha256": "979af0bceda4a4148a2c06a1d1dcde4617180d78f23ff72072b01df07d6eaf82",
+      "source": "Harrison 22e"
+    },
+    "study/H142s/sentence/142219b441c9d462ab62@142219b441c9d462ab62d18b150a0a0906b504d8183f8ea4642f58cc0bd68252": {
+      "firstSix": "TREATMENT Viral Encephalitis Specific antiviral therapy",
+      "locator": "p. 1115",
+      "sha256": "25d29a2993f189d2ff39a7aeb85fe443dea2c951562fbb093113abaa94b0cc7e",
+      "source": "Harrison 22e"
+    },
+    "study/H143s/sentence/b44818a88d79557bbaec@b44818a88d79557bbaec06797d0a1b1bb3ecee3cf9564c35177642df21412219": {
+      "firstSix": "l 4 3 Acute Meningitis Karen",
+      "locator": "p. 1118",
+      "sha256": "689ab34859270d6a6ac32d6b77a25abdf131ed8a0d5bd1ba5b8bd54a56ac0888",
+      "source": "Harrison 22e"
+    },
+    "study/H15s/sentence/4ca2ee0f4a43dcfd8516@4ca2ee0f4a43dcfd851606445e271f47b3f76709ee4b19721dbfc33704448db3": {
+      "firstSix": "TABLE 15-1 Typical Clinical Features of",
+      "locator": "p. 103",
+      "sha256": "934c3967cb6cb58d88d20b173369bf8e45fd5a15f0d01420616a0a1a4545031e",
+      "source": "Harrison 22e"
+    },
+    "study/H121s/sentence/b64451f3c23b484e53ab@b64451f3c23b484e53abddd71ad1cb9a563c8daf3ddae94cd814a57ca58c8a2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 934",
+      "firstSix": "Note A score of 5 suggests",
+      "sha256": "d145da2f5ff62e9a88729f9c375d17ade66aee29e06a674bdb6374bab337bd2a"
+    },
+    "study/H437s/sentence/c30c173fc989ea01f8a0@c30c173fc989ea01f8a0a0c5156ad857d3faff4d3ae5d6c2f12d0e87393aeffc": {
+      "firstSix": "motor area pe A Medial prerolandic",
+      "locator": "p. 3431",
+      "sha256": "5b7a1136be0d61be67d63984afafd55ea341e07cb8e1e9cae52f490bd8625533",
+      "source": "Harrison 22e"
+    },
+    "study/H458s/sentence/0f2447ba2f11ca7526e1@0f2447ba2f11ca7526e1ee5625cfc036126a810a8d906b54ad6c101fbcc72e91": {
+      "firstSix": "VASCULITIC NEUROPATHY Peripheral nerve involvement is",
+      "locator": "p. 3623",
+      "sha256": "2c640ca1814015613f900b57b4ac5a98e57f3c8099f613879cbae2659e115244",
+      "source": "Harrison 22e"
+    },
+    "study/H30s/sentence/600b6c594f598bb1617f@600b6c594f598bb1617f60c4baeecb7c0cb6db3bc6c0e5f6d2dd8a2eff6cbd96": {
+      "source": "Harrison 22e",
+      "locator": "p. 191",
+      "firstSix": "The corneal reflex elicited by touching",
+      "sha256": "d14a6528fa479246270fa2b08119ddc2da7e0a45ae607f10bafeaf432220d29b"
+    },
+    "study/H438s/sentence/e78af3319fb242893d13@e78af3319fb242893d13ccff2bf9edef5291a6421f5e2cbb542c7396e5bfce9f": {
+      "firstSix": "If we identify significant internal carotid",
+      "locator": "p. 3440",
+      "sha256": "41586b559265d7526ba5f3a28b9f790d7c2bc4cf0f2cdd6fa44880adb094c395",
+      "source": "Harrison 22e"
+    },
+    "study/H18s/sentence/06cf2cca4ddd9049898d@06cf2cca4ddd9049898d595c42d36becc8904735e526c246a3df001160db40df": {
+      "firstSix": "Nociceptive pain is the most common",
+      "locator": "p. 118",
+      "sha256": "4650cf91b922945ea618afa212da5e3196ae5453a321a710b323c0e12d01f035",
+      "source": "Harrison 22e"
+    },
+    "study/H18s/sentence/cb0d4da2d08225ba8c00@cb0d4da2d08225ba8c00e66b15d754c16d8a6a03edd336608633df40a9bb4346": {
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "locator": "p. 126",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30",
+      "source": "Harrison 22e"
+    },
+    "study/H49s/sentence/d4fb09e61b4622df93af@d4fb09e61b4622df93af192720ac50eb4635334198a95ec680b9a8b7e0c9ceee": {
+      "firstSix": "NORMAL PHYSIOLOGY While the primary function",
+      "locator": "p. 303",
+      "sha256": "0e830ea0b9bcbdd02479daa94c04eff56708509eb27e90d2dcc1dbe28300e203",
+      "source": "Harrison 22e"
+    },
+    "study/H439s/sentence/bab690f3b9e138bb8b2a@bab690f3b9e138bb8b2a7afa3246b7648c5fe229cc5dc6349baa6cf865e696d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3454",
+      "firstSix": "Cocaine and methamphetamine are frequent causes",
+      "sha256": "85c1cc8c786e677c1c4523199c8cf6225378b0511d09cecdcae177d32e2ed614"
+    },
+    "study/H143s/sentence/ebe2d1d46e7d1698abf6@ebe2d1d46e7d1698abf62bd9273ce943bf388aaa2fc93f8eec62f51b6696cce3": {
+      "firstSix": "Rifampin can be added to vancomycin",
+      "locator": "p. 1122",
+      "sha256": "f9fed123cb98e7aac1122c2028a0c9494f639b01d1044b3f2ed4fee19d9c5362",
+      "source": "Harrison 22e"
+    },
+    "study/H285s/sentence/931da766692e808ed070@931da766692e808ed07094af77959655d9dab0bffceca0e0c4df35d3a8c88c43": {
+      "source": "Harrison 22e",
+      "locator": "p. 2109",
+      "firstSix": "TABLE 285-2 Reasons for the Elevation",
+      "sha256": "2f0d2b40d8c59a6dfef1f0e50b86588c197418ede633ba65973687db7e0823cf"
+    },
+    "study/H42s/sentence/5255f8e93095071c9e16@5255f8e93095071c9e16ab88ab736df95ff27b164e84af99128a7114ec233eba": {
+      "firstSix": "4 Hypoxia and Cyanosis Joseph Loscalzo",
+      "locator": "p. 276",
+      "sha256": "34d0dc1e261e2bba90fba3179f0e9ed7795fe25f05cd2cddb7db44aeff187d30",
+      "source": "Harrison 22e"
+    },
+    "study/H57s/sentence/26f61ce63c1172149d02@26f61ce63c1172149d02c2ece5916da26d0bcb325fbc2e2d3f6831616f92379b": {
+      "firstSix": "TABLE 57-1 Causes of Hypercalcemia Excessive",
+      "locator": "p. 362",
+      "sha256": "a55117506f9a637e71e6488449f73e166fd17bf0cca6ac99f0deefaa0c46b790",
+      "source": "Harrison 22e"
+    },
+    "study/H295s/sentence/fcfaa9d47ff10c3705f1@fcfaa9d47ff10c3705f18a6982fd3fb9d3a175af32f2cb5179e72f16c0eeca54": {
+      "firstSix": "Pulsus paradoxus is an ominous sign",
+      "locator": "p. 2200",
+      "sha256": "517d8cb438caf1bd1f8b138fa89d0c3da1bc326beb8df04befd7a2c27789642c",
+      "source": "Harrison 22e"
+    },
+    "study/H49s/sentence/5a0aec9efbcf5d5cce5b@5a0aec9efbcf5d5cce5b15d85ff004cecdb97d5e1a9d12773af886ec625e3ea3": {
+      "firstSix": "If stool studies are unrevealing and",
+      "locator": "p. 307",
+      "sha256": "dfdb718e652a9125082b28d1397d68e6782578d5d66a95b0d3b48025e3168c77",
+      "source": "Harrison 22e"
+    },
+    "study/H15s/sentence/a747a76b6eb05fe6a481@a747a76b6eb05fe6a48168627972039bea1c82b5a466a1d02e5701d380097fdb": {
+      "firstSix": "TABLE 15-2 Considerations in the Assessment",
+      "locator": "p. 105",
+      "sha256": "7f519882ddf0b1d3a67c23fa217f3730d7bc405a7b0fe9275b28b901235c600e",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/sentence/7a06119f3c520c02ce18@7a06119f3c520c02ce1844233b27e27ef292638b492140c1bcb1d0e288c9cbc4": {
+      "firstSix": "moxifloxacin HAP/VAP Multidrug therapy with vancomycin",
+      "locator": "p. 2321",
+      "sha256": "c879a8bc2d8814526c011e0dd9b6564c2f1a825cef835bcb248ed838fe33c0ce",
+      "source": "Harrison 22e"
+    },
+    "study/H384s/sentence/25e3a287ba27468e4049@25e3a287ba27468e4049b2973ae594784fc01e5ae7b9e2a743122e2cf9c36298": {
+      "firstSix": "Although the true incidence of apatite",
+      "locator": "p. 2961",
+      "sha256": "b13cb97f77ba93fef420de03b050e3af16b8a1e5eabf635554291e95546d1b6d",
+      "source": "Harrison 22e"
+    },
+    "study/H80s/sentence/2edcdb0cdd49779e3481@2edcdb0cdd49779e34817dbbaf5ad3157b4b38cebb0bf26b7fdd7037f2a00b31": {
+      "firstSix": "It increases uric acid solubility but",
+      "locator": "p. 593",
+      "sha256": "a656d90ab368f24d7f4e1281288460d7e442d46f5d010ee020d1f5804822ac31",
+      "source": "Harrison 22e"
+    },
+    "study/H133s/sentence/775a416b292e4bbcc8ab@775a416b292e4bbcc8ab6b7c6f1df0f7ff212a5e4c9533f1063719c9963e710d": {
+      "firstSix": "Non-Blood Culture Tests Non-blood culture laboratory",
+      "locator": "p. 1040",
+      "sha256": "b4cf5cb4351120a89a5f5a915f0ba4b8c5eb6568a7b7cdb64521a32ec7cf98ea",
+      "source": "Harrison 22e"
+    },
+    "study/H388s/sentence/dddbd81b3a450120b199@dddbd81b3a450120b1991ea3664bbbf84c05ad19bdd065f3fb060d28bfb3941b": {
+      "firstSix": "Accord ingly the practice of endocrinology",
+      "locator": "p. 2977",
+      "sha256": "0c916a3d3756b6ce7b9b260ab8204e8712a8f0a8f9c85bdf2da5b6f2efe397ed",
+      "source": "Harrison 22e"
+    },
+    "study/H147s/sentence/3262e9253d3f63d7755c@3262e9253d3f63d7755cc9c102416780320fbc6a419474db1e0ec94efffafa6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1148",
+      "firstSix": "Contact precautions utilize hand hygiene and",
+      "sha256": "42ceeedac5be99bad8a7fe3edaeec8d947ffc9d5182cd8dff59d68c5c63794b4"
+    },
+    "study/H53s/sentence/2bcd1ba6397ae1ce605b@2bcd1ba6397ae1ce605bfa478f942f2ddb493ad644b15f6134adacc90fa6edcd": {
+      "source": "Harrison 22e",
+      "locator": "p. 328",
+      "firstSix": "E CAUSES Cirrhosis accounts for 84",
+      "sha256": "a8bee1cdadcaa8c2b47b7a9c6f594c576139a474adc949283309aecbbc466145"
+    },
+    "study/H439s/sentence/f1117828ac7feb917ad0@f1117828ac7feb917ad01acdb8ce85abd27f87ff20bc7844e694304f31746209": {
+      "source": "Harrison 22e",
+      "locator": "p. 3454",
+      "firstSix": "Cocaine and methamphetamine are frequent causes",
+      "sha256": "85c1cc8c786e677c1c4523199c8cf6225378b0511d09cecdcae177d32e2ed614"
+    },
+    "study/H295s/sentence/bd7cd7fca6439d2c6f64@bd7cd7fca6439d2c6f64185a3c0ac0a3278b4b7d3bf42d70090900d4bbb9b6b7": {
+      "firstSix": "Pulsus paradoxus is an ominous sign",
+      "locator": "p. 2200",
+      "sha256": "517d8cb438caf1bd1f8b138fa89d0c3da1bc326beb8df04befd7a2c27789642c",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/bc30265507736e4bfb18@bc30265507736e4bfb186a9a4b1fc54d3561cd4d1aaf664f0367a54c40a57457": {
+      "firstSix": "Tests for synovial fluid glucose protein",
+      "locator": "p. 2946",
+      "sha256": "36df6f66c41fb23b9fc27ba72a043437fc5d21049fe968f3449cffe5b1e3d8bd",
+      "source": "Harrison 22e"
+    },
+    "study/H433s/sentence/8ebd9f3b0368a9dfdd52@8ebd9f3b0368a9dfdd52696b65a5be8d15b7b3c778b4e15419dc6fd8e69b613a": {
+      "firstSix": "Tone Muscle tone is tested by",
+      "locator": "p. 3381",
+      "sha256": "b7b70d55045d6c10135e80dcdf3e45004a8c7d5b4b4de3ff6037062fe4572667",
+      "source": "Harrison 22e"
+    },
+    "study/H57s/sentence/4c41a638e6e6386b765c@4c41a638e6e6386b765c979e0d7b7b9946ebb65fcfed522271915a36b8f3ac93": {
+      "firstSix": "However if the PTH level is",
+      "locator": "p. 364",
+      "sha256": "ab3f876d3235eba24de0fc377ab246a38c073a3f9065521f3671c812133c927f",
+      "source": "Harrison 22e"
+    },
+    "study/H26s/sentence/05f547d9b19725f3f24e@05f547d9b19725f3f24efa1d348ba4223b46847d9e1198a1d34ae8f63222aee9": {
+      "firstSix": "Loss of œ motor neurons or",
+      "locator": "p. 170",
+      "sha256": "07794e898de6f80ed4b72ab04bb92705eec4b193ff1eedf7f3aa192826bd3883",
+      "source": "Harrison 22e"
+    },
+    "study/H458s/sentence/832c314b5cc929319b05@832c314b5cc929319b05e652c81469beac7b6d8cf5c0d438c0ef2b5445761c32": {
+      "firstSix": "A transient increase in the CSF",
+      "locator": "p. 3619",
+      "sha256": "60283c69a4a65ca9530473d7caddf3ebade26711dfbed042a4d5437d196c9bcb",
+      "source": "Harrison 22e"
+    },
+    "study/H79s/sentence/c0d2e6a47dfce99b6740@c0d2e6a47dfce99b6740622da9e083f7d6892251875e63d50d95cad852e9b064": {
+      "firstSix": "These two basic features mandate early",
+      "locator": "p. 580",
+      "sha256": "4e273a85910f8f0f7ae7a26774586dd0cf297d81cc335597f770bc697927126e",
+      "source": "Harrison 22e"
+    },
+    "study/H41s/sentence/1992b20ff750cb456bd3@1992b20ff750cb456bd30d1467557a5b733d3cf2f0feece5f4c0c8e43d374ef4": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "In most patients without risk factors",
+      "sha256": "a97a16f44e3ff497eef1c9196bac2ea537d762e3f9350376fd36ced93c3c64ea"
+    },
+    "study/H459s/sentence/6b11a833d58b1573e28f@6b11a833d58b1573e28fe6eaa91d095eea03c186d8cfffa572f23adf24cdf545": {
+      "firstSix": "Hki TABLE 459-3 Disorders Associated with",
+      "locator": "p. 3630",
+      "sha256": "0c5b64a43a9238f4f7b6d9385a7d25441643b11d20194b455ac1cadc2f55fb55",
+      "source": "Harrison 22e"
+    },
+    "study/H319s/sentence/ff98e6bed39fc857818b@ff98e6bed39fc857818b1a93ce5e9ca1c9d18e2bebbd60df9898a2daa396ef49": {
+      "firstSix": "It is unusual in these nephritic",
+      "locator": "p. 2354",
+      "sha256": "146ff280bf418073fbdd1ca06ca81b7fb4d8be5c46f6583028fb45f4643210f4",
+      "source": "Harrison 22e"
+    },
+    "study/H388s/sentence/a18cbb36fff3953e7f01@a18cbb36fff3953e7f01e9b69103b47b83e77833ce580f5b785c2c7526b82712": {
+      "source": "Harrison 22e",
+      "locator": "p. 2980",
+      "firstSix": "In the less common circumstance when",
+      "sha256": "ea2801dc608d43671323f76ce2b9559bf71840c1bd8e2a0a39672df35cc3b4f1"
+    },
+    "study/H42s/sentence/8bba545c4d345b416026@8bba545c4d345b416026c7900a11c90719d3a0cb0375ba105b475af71d18da0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In the latter situation secondary polycythemia",
+      "sha256": "f82cec4e737371f456bbfab27bfc067aeebf78145ffc1ac57b1d84fedf359716"
+    },
+    "study/H16s/sentence/90a25256e6b226a75e56@90a25256e6b226a75e567617a63736b1d71cb1c090e724f15a87ea665a5651e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 112",
+      "firstSix": "A white blood cell count 20",
+      "sha256": "b10f629c703169fe8d49db8dcdf9ed045942a6fdffcc8976df104946b1ad9d7d"
+    },
+    "study/61s/sentence/4d21a019ab2bf0beb979@4d21a019ab2bf0beb97927f5f20d13ae177304f1d0367d40e2669c8c72dba152": {
+      "firstSix": "DBS surgery is typically indicated for",
+      "locator": "p. 949",
+      "sha256": "bfeaf8eb14f9595a8a4df5fe55735f4d83843cffa09a901b58f0cb746e04349e",
+      "source": "Hazzard 8e"
+    },
+    "study/H56s/sentence/b0988b14fff344fab0b8@b0988b14fff344fab0b8df1c0a3320f33356de1b5578640567a6166ef164aafd": {
+      "source": "Harrison 22e",
+      "locator": "p. 360",
+      "firstSix": "ECG manifestations of hyperkalemia should be",
+      "sha256": "21cfe0a0724e9b6ddfb51baef4118505b557719a1bb877119a48c94150eb240d"
+    },
+    "study/H321s/sentence/6acab0eabeedf26b5f64@6acab0eabeedf26b5f645f8c4358f530631b8499a1af6e2713f35348a0fcac71": {
+      "firstSix": "The generally accepted Kidney Disease Improving",
+      "locator": "p. 2372",
+      "sha256": "c3fc35418913e1f8ecacc9fecf1d24e853030fb9233f01b33f443f05ab6e094a",
+      "source": "Harrison 22e"
+    },
+    "study/H67s/sentence/75899e290007ad2978d2@75899e290007ad2978d2b4e0965d4b728079a37cebebe42c9f65f7e076b85fbd": {
+      "source": "Harrison 22e",
+      "locator": "p. 457",
+      "firstSix": "Congenital forms of neutropenia include Kost",
+      "sha256": "58ef73dd1ff260c7e1cc8360b1d69edefba19bae87bc9d575ad362b82faba45e"
+    },
+    "study/H436s/sentence/f42d1ac2944305dfdfe1@f42d1ac2944305dfdfe195ba5fe5401c3729324d46d02f2b4f284733877d3c33": {
+      "firstSix": "The EEG shows a generalized slow",
+      "locator": "p. 3410",
+      "sha256": "31dd1713589f0eba592e759dba58250f4e9c03664315b83edf1c98c3645b3dc2",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/8ebd9f3b0368a9dfdd52@8ebd9f3b0368a9dfdd52696b65a5be8d15b7b3c778b4e15419dc6fd8e69b613a": {
+      "firstSix": "ate TABLE 382-3 Glossary of Musculoskeletal",
+      "locator": "p. 2942",
+      "sha256": "dfe61ae2295aa88e6899cb22737c91e3170245fc08e193b678eb9eb29b637f7e",
+      "source": "Harrison 22e"
+    },
+    "study/H247s/sentence/ea2483406bd1b3f3e08a@ea2483406bd1b3f3e08a6d19186283899ab63be49d1ae188e47dee946a5e4aea": {
+      "firstSix": "In addition to its use in",
+      "locator": "p. 1868",
+      "sha256": "1c9478f91179607c0a1f3e9ba1c8d7774dc89abb7ba88bd92b3e28a4b27b1fd4",
+      "source": "Harrison 22e"
+    },
+    "study/H347s/sentence/8dbb70ce185e205c6eb9@8dbb70ce185e205c6eb988f787573e4919b032c56fa20a46027b004ca8e423d0": {
+      "firstSix": "TABLE 347-6 Child-Pugh Classification of Cirrhosis",
+      "locator": "p. 2633",
+      "sha256": "c73e0058a1ffe774af38471ad1abe1fd9d218809972f18290ca7302dbfc3cf44",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/sentence/2e52f9854ab4554cbb66@2e52f9854ab4554cbb662fce898ff6889b87e2522a2fbb1b4213211197c4958d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2292",
+      "firstSix": "Age type of ICU admission after",
+      "sha256": "e52c90439893272572bb5b4587c6b78d894695f7677cb2450a9620d7ce885457"
+    },
+    "study/H355s/sentence/a5c1e04498822e3d9d28@a5c1e04498822e3d9d28f375ff6067a5e832a330f8f31d7bfd6a595c3edd1160": {
+      "firstSix": "Cirrhosis and Its 2 Complications 35",
+      "locator": "p. 2708",
+      "sha256": "53ceeb392e1671e63adf0d6c2f4816fd1b5f249d0f80cf67bbf81b24d5b2693c",
+      "source": "Harrison 22e"
+    },
+    "study/H317s/sentence/53f0f1eaa191b1a153bc@53f0f1eaa191b1a153bcd288cb02d5d59987025fced7c9953c2057625c573328": {
+      "firstSix": "TABLE 317-1 Distinction Between Cardiovascular Collapse",
+      "locator": "p. 2333",
+      "sha256": "2a9569210e9c6b10803dc3945f5fae45a051ba67a4cdc05f471ca2355e751a65",
+      "source": "Harrison 22e"
+    },
+    "study/H133s/sentence/301a7f31ef36ec730710@301a7f31ef36ec7307105015ba14420ef904ffcb22dc48c53d4e2605a38abbd9": {
+      "firstSix": "Avoid 2-week regimen when risk of",
+      "locator": "p. 1043",
+      "sha256": "268a2bc39f7663c7e6ad0da2e8c8c7ba51b089ef9efc479ade02e317f522992d",
+      "source": "Harrison 22e"
+    },
+    "study/H50s/sentence/e0fae50b78618cae1df9@e0fae50b78618cae1df9ba26f641d24ed75e38f958f7cf761c88aff758655014": {
+      "source": "Harrison 22e",
+      "locator": "p. 315",
+      "firstSix": "Half of all patients with cancer",
+      "sha256": "45733f9a4d029818ba41e9fb1b1969b6487eca2828aa2ef00503a898e8a88255"
+    },
+    "study/23s/sentence/19bfd11ec82cc8b43b9d@19bfd11ec82cc8b43b9d7136f027db00463da79ceb5990d273d046e0c422f4cc": {
+      "firstSix": "Prevalence Rates Alcohol Alcohol continues to",
+      "locator": "p. 318",
+      "sha256": "a8944e847e5c984ac4d1fa57ee5ca390d5c4c6df2f1eecc07eae3692e48a5f42",
+      "source": "Hazzard 8e"
+    },
+    "study/H39s/sentence/27349810132e32d2806f@27349810132e32d2806f8f56d411b5b2163c748ea5f0367c2e13c56d0daf836f": {
+      "source": "Harrison 22e",
+      "locator": "p. 269",
+      "firstSix": "TABLE 39-2 Differential Diagnosis of Disease",
+      "sha256": "dfbd1d7a8a92c7edce90feb9554574ca4645fa178c631a0d89c5935daefa9076"
+    },
+    "study/H321s/sentence/3497b896fec3b08f9cf4@3497b896fec3b08f9cf4bf79fc04fa12bfd816dc78b0bfae3da6ea36b5473dd8": {
+      "firstSix": "Ifosfamide may cause hemorrhagic cystitis and",
+      "locator": "p. 2377",
+      "sha256": "241a632fdd78e3f321620b3df5946bd53c084bb29c197bf1edf2cb3f92f68ef0",
+      "source": "Harrison 22e"
+    },
+    "study/H322s/sentence/0cb3f8344edf52011196@0cb3f8344edf5201119632df7c6a41c655570c8ba8733e05545a959a7048f231": {
+      "source": "Harrison 22e",
+      "locator": "p. 2389",
+      "firstSix": "In summary the pathophysiology of the",
+      "sha256": "f4f707ea5f23fa5d15fb0379a2c6e69963b87a0e02ff07fc61bdea7ccb959a2c"
+    },
+    "study/46s/sentence/1dd5fbe3e159b2475508@1dd5fbe3e159b2475508d9867177674b0f39114625c2db0cf8590edbc81d8fc2": {
+      "firstSix": "As PIs are healing dressings with",
+      "locator": "p. 692",
+      "sha256": "a2d57f9f2504bc6e712f2af80aef629234eafc26f7825ca60e6b636eb2f4d568",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/sentence/b1faad9dba881c16cf6d@b1faad9dba881c16cf6d3430f87100b37528df6eb0b7a6d0dd77f8156d6be29f": {
+      "firstSix": "Stress incontinence is common in older",
+      "locator": "p. 703",
+      "sha256": "16b7383e03101bf4705314cbf4143f147655f734a7ab3ded488296cb26e3469f",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/sentence/a128dd28f89b7253f147@a128dd28f89b7253f1476efa5f724171cffdbf47f88bde1e004cccebddc353cf": {
+      "firstSix": "TABLE 47-12 DRUGS COMMONLY USED IN",
+      "locator": "p. 712",
+      "sha256": "eb7b202be75777febb8564bb14b0373bcb1e3cbc491f84ef5165580e52524c00",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/sentence/cac5d85a67ba6b6c2389@cac5d85a67ba6b6c23892edda219b25fd30eb05e1517363d257085908d8ad71c": {
+      "firstSix": "The history should focus on characteristics",
+      "locator": "p. 705",
+      "sha256": "73e92fbb49507fe026de6c387e1bac9f980b63fa83449ff7dd8c0f180bb62498",
+      "source": "Hazzard 8e"
+    },
+    "study/laws/sentence/2a2ed5cf56f9b2ba8a62@2a2ed5cf56f9b2ba8a62f02ea55a8370fecbeb89d5dfdf25bc535c811e537874": {
+      "firstSix": "The patient cannot perform the activity",
+      "locator": "PDF p. 44",
+      "sha256": "3de9fd93b07cc2767531dd37e837d67d80f3bae952dd7d221e5684d8ee3c7235",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "study/46s/sentence/34d63ff2e1e547b11016@34d63ff2e1e547b110165ef9775bb06f68c91cd4a5ac657c070ed0174fd59c32": {
+      "firstSix": "The best method of preventing biofilm",
+      "locator": "p. 695",
+      "sha256": "2b843f0b7e4a03e823a66f1a6f8cfbd0a985bc8ce6913976454ea6c2339113e0",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/sentence/6e2494fe3c6c18b4de65@6e2494fe3c6c18b4de657794f7d57764c985962a99051a9f1c0ba8a181acee36": {
+      "firstSix": "TABLE 59-7 FDA-APPROVED MEDICATIONS FOR THE",
+      "locator": "p. 912",
+      "sha256": "2b1eb9323f8d13674cfa30b4692bfa3c3ffc16ca466c7197e35b474ad3941367",
+      "source": "Hazzard 8e"
+    },
+    "study/laws/sentence/d0d8c645a186be2a78bd@d0d8c645a186be2a78bd73ea4435a66e148aa15d67e10b937fdcb6eaca532f0e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 185",
+      "firstSix": "ב 2022 השתתפו בכוח העבודה 21.4",
+      "sha256": "38b32428a16245d687b3bb5da04e93597f3998eab5a48cb831f1099faaaf3b80"
+    },
+    "study/59s/sentence/a3af91be101252cb7a17@a3af91be101252cb7a174ad46099332414bbe99cf324bd275b8a54025a45ec26": {
+      "firstSix": "Testing for PSEN1 PSEN2 or APP",
+      "locator": "p. 906",
+      "sha256": "b6b74d2193f6c3bad4dded6bcd818a769c02006540f4840d1f39e8ff293ee32b",
+      "source": "Hazzard 8e"
+    },
+    "study/H26s/sentence/f3cbd3c7c025a0202e10@f3cbd3c7c025a0202e10b88ed5c93d085af4404e8a0ced73b57c2d5da56304ff": {
+      "firstSix": "DROP ATTACKS AND COLLAPSING FALLS Drop",
+      "locator": "p. 181",
+      "sha256": "cf099f31150c0407fb4d961da480c3767f3b887cd6fb8e2fd116498c262aa921",
+      "source": "Harrison 22e"
+    },
+    "study/47s/sentence/6c7e4fa88584910e99ce@6c7e4fa88584910e99ce01ad309fa058825b29a1db188a5b32eab9eed336778d": {
+      "firstSix": "Biofeedback involves the use of bladder",
+      "locator": "p. 710",
+      "sha256": "127cbeeb54f7ded2159c19c9a3621303329ed0b578dc033769013e8a03ba7c59",
+      "source": "Hazzard 8e"
+    },
+    "study/87s/sentence/39521dd81f91e7153b1d@39521dd81f91e7153b1d7b8a81d9b36471fd11741891ddb68c880ca901d6aa60": {
+      "firstSix": "The most common ones in the",
+      "locator": "p. 1368",
+      "sha256": "dfd2b01862e04bf0e1439ffd7c6f9110825bc98fa8e07aca95c310f57074cc33",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/sentence/f2e91fb8d278692d425a@f2e91fb8d278692d425a2730264ed9bd4cb3a630dcb75b12e3d7a4073cb9bd75": {
+      "firstSix": "These medications are available in tablet",
+      "locator": "p. 1062",
+      "sha256": "43119696f57e6727fa449427c41b460ebec253c09eabbb9f08b6bf0eb77f6d98",
+      "source": "Hazzard 8e"
+    },
     "question/mcq-009a564d8ad8ea131b6dd916/opening@4842b91d4bf3445c6698b850983e25a8686edf5a4c81e31e5cf34e8e6b2e8f25": {
       "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
       "locator": "PDF p. 67",
@@ -445774,8 +446920,8 @@
       "change": "673d56ffa80b85e3a28729a4a5fe85b8d04be1df01769df4b17bcceadc050b37"
     },
     "study/H22s": {
-      "issue": "prose-2512/s23/H22s",
-      "change": "9a07efcedb0dbb45f3d388a53e1adb8afb23b12fdb9064758da046dde8898f69"
+      "issue": "names-2612/H22s",
+      "change": "1ff5e35220c1c9de683d249537bb30e3cd708f6c1835889c6d56bf79c4d77d21"
     },
     "study/H243s": {
       "issue": "prose-2512/s23/H243s",
@@ -445786,8 +446932,8 @@
       "change": "3ce212f042b645753c24574d778d9037a8cf0c8877531dbe15d1f8efb8815d22"
     },
     "study/H285s": {
-      "issue": "final-2612/t1/H285s",
-      "change": "c2c1e389ef9dde09044603c944f2fdcc717c0554021a0bcb2e3a289b728145d7"
+      "issue": "names-2612/H285s",
+      "change": "e77c2105a677a7a6999ef7558cc92d8d5ce804e822c0f8fe5897bc44885f7dbc"
     },
     "study/H286s": {
       "issue": "prose-2512/s31/H286s",

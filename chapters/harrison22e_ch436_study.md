@@ -8,6 +8,8 @@
 
 A **seizure** is a transient occurrence of signs or symptoms caused by abnormal excessive or synchronous cortical neuronal activity; **epilepsy** is a chronic underlying propensity for recurrent unprovoked seizures (pp. 3408–3409). The 2017 International League Against Epilepsy (ILAE) classification groups seizures by onset rather than using the obsolete terms *partial*, *simple*, or *complex* (p. 3409, Table 436-1):
 
+**Seizure types**
+
 | Seizure category | Core clinical & EEG features | Key exam points |
 | --- | --- | --- |
 | **Focal onset** | Originates within networks limited to one hemisphere;<br>specified as **intact** or **impaired awareness** and **motor** or **nonmotor** onset;<br>may evolve to **focal to bilateral tonic-clonic** | Usually associated with **structural brain abnormalities**; scalp ictal/interictal EEG may be normal when focus is deep (medial temporal, inferior frontal) (p. 3409) |
@@ -61,6 +63,8 @@ Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** f
 
 - **EEG interpretation:** Normal awake adults show posterior **8–13 Hz alpha** activity (attenuating with eye opening) and >13 Hz beta; drowsiness/sleep brings theta (4–7 Hz) and delta (<4 Hz) (p. 3417). The EEG is **always abnormal during generalized tonic-clonic seizures**, yet the **initial routine interictal EEG is normal in 50–80%** of patients with established epilepsy—so a normal interictal EEG never excludes epilepsy (p. 3417). Activating procedures (hyperventilation, photic stimulation, sleep deprivation) and video-EEG telemetry increase yield (p. 3417).
 
+**Seizure or syncope**
+
 | Distinguishing feature | Generalized tonic-clonic seizure | Syncope |
 | --- | --- | --- |
 | **Immediate precipitants** | Usually none | Emotional stress, Valsalva, orthostatic hypotension, cardiac causes |
@@ -89,6 +93,8 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 
 - **When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Most patients with **≥1 recurrence risk factor** should be treated: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** [p. 3420].
 
+**First-line drug by seizure type**
+
 | Seizure type | First-line drugs (Table 436-8) | Key geriatric, safety & mechanism pearls |
 | --- | --- | --- |
 | **Focal onset** (with or without bilateral tonic-clonic evolution) | **Lamotrigine**, **carbamazepine**, **oxcarbazepine**, **eslicarbazepine**, **phenytoin**, **levetiracetam** | **Levetiracetam** (SV2A modulator): **no clinically relevant drug-drug interactions**—ideal in older adults on polypharmacy (watch irritability/anxiety) (pp. 3415, 3423) |
@@ -116,6 +122,8 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 **Status epilepticus (SE)** is continuous seizure activity or repetitive discrete seizures with impaired interictal consciousness. Although historically defined as 15–30 min, the practical threshold for **generalized convulsive status epilepticus (GCSE)** is **>5 min** (p. 3425). Common causes include antiseizure drug withdrawal/nonadherence, metabolic derangements, drug toxicity, CNS infection, tumors, trauma, and refractory epilepsy (p. 3426).
 
 - **Hidden danger of "subtle" SE and paralysis:** Prolonged GCSE causes cardiorespiratory collapse, hyperthermia, metabolic derangements, and **irreversible neuronal injury—even when motor convulsions are masked by neuromuscular blockade** (pp. 3425–3426). After **30–45 min**, overt convulsions fade into subtle finger jerks, rapid eye movements, or autonomic surges; an **EEG is mandatory** whenever overt movements stop but coma persists or paralytics were used (p. 3426). Nonconvulsive SE (NCSE) also injures focal cortex and warrants prompt treatment (p. 3426).
+
+**Status epilepticus by stage**
 
 | Stage of adult SE (Fig. 436-5) | Pharmacologic protocol |
 | --- | --- |

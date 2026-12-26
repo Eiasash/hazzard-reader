@@ -21,6 +21,8 @@ Perform diagnostic thoracentesis first to separate a **transudate** (altered sys
   - **Pleural glucose below 60 mg/dL (3.3 mmol/L)** can occur with malignancy, bacterial infection or rheumatoid pleuritis (Figure 305-1). The malignancy option in May 2024 Q107 prints 50 g/dL. The intended low value would be **50 mg/dL**. Low glucose alone does not distinguish the three causes (pp. 2267–2269).
   - **Still undiagnosed:** Evaluate for **pulmonary embolism** (CT angiography/lung scan) and check **TB markers**; if symptoms are **improving**, observe (likely self-limited viral pleuritis); if not improving, consider **thoracoscopy or image-guided pleural biopsy** (pp. 2267, 2270).
 
+**Which pleural fluid test**
+
 | Category / Suspected disease | Key differential or disease-specific pleural fluid test (Tables 305-1, 305-2, p. 2268) |
 | :--- | :--- |
 | **Transudates** | Congestive heart failure, cirrhosis, nephrotic syndrome, peritoneal dialysis, SVC obstruction, myxedema, urinothorax |
@@ -58,6 +60,8 @@ Perform diagnostic thoracentesis first to separate a **transudate** (altered sys
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-30a2e6835201b355520bb643,mcq-c97d4d9e4b8d84832ba06d5f">Asked 2x · 2024</a></p>
 
 ## Malignancy, tuberculosis, PE, chylothorax, hemothorax, and special exudates
+
+**Pleural effusion by cause**
 
 | Condition | Defining clinical & pleural fluid clues | Diagnostic & management strategy (pp. 2269–2270) |
 | :--- | :--- | :--- |

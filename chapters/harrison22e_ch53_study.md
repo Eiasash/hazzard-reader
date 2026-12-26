@@ -35,6 +35,8 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
   - **Dark brown:** High bilirubin (**biliary tract perforation**).
   - **Black:** **Pancreatic necrosis** or **metastatic melanoma**.
 
+**Ascites by SAAG and protein**
+
 | SAAG (Serum − Ascitic albumin) | Ascitic total protein | Pathophysiology & key diagnoses (Fig. 53-3, pp. 328–329) |
 | :--- | :--- | :--- |
 | **≥1.1 g/dL** *(portal hypertension; unchanged by diuresis)* | **<2.5 g/dL** *(damaged, scarred sinusoids)* | **Cirrhosis**, **late Budd-Chiari syndrome**, **massive liver metastases** |

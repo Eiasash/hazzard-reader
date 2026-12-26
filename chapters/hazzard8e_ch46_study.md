@@ -135,6 +135,8 @@ Figure 46-3 (p. 690): how to score a wound by surface area, exudate and tissue t
 
 Cleanse clean granulating beds with **normal saline**. Avoid hydrogen peroxide, povidone-iodine, hypochlorite and acetic acid there, because they are toxic to fibroblasts. Low-pressure lavage (4 to 15 pounds per square inch) lifts loose slough.<br><br>For dirty or colonized beds, use hypochlorous acid, 0.25% Dakin's solution or dilute povidone-iodine. Polyhexamethylene biguanide (PHMB) and octenidine work too, when you leave them on for 10 to 15 minutes. <br><br>Moist dressings are better than any form of dry gauze, because moist wounds re-epithelialize up to **40% faster than wounds left open to air**.<br><br>Avoid regular gauze when changes are frequent. Semi-occlusive **hydrocolloid and foam dressings** improve the healing of stage 2 injuries. Change them every **3 to 5 days**, so that fluid gathers and the epithelium can migrate. If the skin around the wound macerates, choose a more absorbent dressing.
 
+**Dressings by exudate**
+
 | Exudate | Dressing class | Role and trap |
 |---|---|---|
 | Minimal | Transparent films | The wound stays visible. They absorb nothing, so its edge can macerate. |
@@ -186,6 +188,8 @@ Suspected bacteremia needs **broad-spectrum** cover of gram-negative rods, gram-
 ## Debridement, advanced therapies, and surgical reconstruction
 
 **Always check lower-extremity arterial perfusion before debriding.** **Never debride or soften stable dry intact eschar on a heel or ischemic limb** (leave as biological cover and monitor for infection).
+
+**Methods of debridement**
 
 | Method | Indication | Contraindication or trap |
 |---|---|---|

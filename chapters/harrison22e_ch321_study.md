@@ -14,6 +14,8 @@ Per **KDIGO criteria**, AKI is diagnosed by any one of the following (pp. 2372, 
 - Increase in SCr **≥1.5× baseline** known or presumed within **7 days**
 - Urine output **<0.5 mL/kg per h** for **>6 h**
 
+**KDIGO stages of acute kidney injury**
+
 | KDIGO Stage | Serum creatinine criterion | Urine output criterion (Table 321-1, p. 2372) |
 | :--- | :--- | :--- |
 | **Stage 1** | **1.5–1.9×** baseline **OR** increase **≥0.3 mg/dL (≥26.5 μmol/L)** | **<0.5 mL/kg per h** for **6–12 h** |
@@ -63,6 +65,8 @@ The three dominant drivers of intrinsic AKI are **sepsis, ischemia, and endogeno
   - **CPB mechanisms (4):** sustained hypoperfusion/ischemia, extracorporeal circuit **leukocyte/inflammatory activation**, mechanical **hemolysis (pigment nephropathy)**, and aortic injury with **atheroembolism**—**not** renal vein thrombosis (p. 2376). Atheroemboli cause **subacute** decline over weeks via foreign-body giant-cell intimal proliferation, often with livedo reticularis, palpable purpura, retinal plaques, and hypocomplementemia (pp. 2376, 2379–2380).
   - **Burns and pancreatitis:** AKI affects **25%** of burn patients with **>10% TBSA**; massive resuscitation risks **abdominal compartment syndrome** (intraabdominal pressure usually **>20 mmHg** compressing renal veins) (p. 2376).
 
+**Kidney injury by nephrotoxin**
+
 | Nephrotoxin / etiology | Mechanism & timing | Key clinical / electrolyte signature (pp. 2377–2379; Table 321-2) |
 | :--- | :--- | :--- |
 | **Iodinated contrast (CI-AKI)** | Vasoconstriction <span class="study-source-link">(p. 2360)</span>; SCr rises **24–48 h**, peaks **3–5 d**, resolves within **1 week**. | Negligible risk with normal baseline function; highest with **CKD (especially diabetic), CHF, multiple myeloma**; FeNa often **<1%** |
@@ -84,6 +88,8 @@ The three dominant drivers of intrinsic AKI are **sepsis, ischemia, and endogeno
 ## Diagnostic workup: sediment, renal indices, imaging, and biopsy
 
 Always review medications first—both to identify nephrotoxins and to adjust drug doses, remembering that **eGFR equations assume steady state and overestimate true GFR** while SCr is rising (pp. 2380, 2383). **Oliguria (<400 mL/24 h)** predicts worse outcomes, while **complete early anuria** narrows the differential to complete obstruction, renal artery occlusion, overwhelming septic shock, cortical necrosis, or severe proliferative GN/vasculitis (p. 2380).
+
+**Prerenal azotemia or tubular necrosis**
 
 | Finding / Index | Prerenal azotemia | Ischemic / toxic ATN | Key exam caveats (pp. 2379–2381; Fig. 321-6; Table 321-2) |
 | :--- | :--- | :--- | :--- |

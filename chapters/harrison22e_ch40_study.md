@@ -41,6 +41,8 @@ In older adults, **impaired cough** drives retained secretions, aspiration, atel
 
 Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classically cited as >90% of chronic cough with a normal chest radiograph, clinical experience does not support that contention, and a distinct **cough hypersensitivity syndrome** has emerged [p. 273].
 
+**Chronic cough with a normal radiograph**
+
 | Cause with normal CXR (pp. 273–274) | Key mechanism & bedside clues | Diagnostic confirmation | First-line therapy |
 | :--- | :--- | :--- | :--- |
 | **ACE inhibitor–induced cough** | **5–30%** of users; **not dose-dependent**; **bradykinin/substance P** accumulation sensitizes sensory nerves | **Trial off ACE inhibitor** regardless of timing of onset; no improvement after **1 month off** argues strongly against it | Stop ACE inhibitor; substitute an **ARB** (does not cause cough) |

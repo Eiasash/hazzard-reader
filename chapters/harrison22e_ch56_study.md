@@ -29,6 +29,8 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
 
 In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to about **150–152 mmol/L**. For total calcium, add 0.8 mg/dL per 1 g/dL that albumin falls below 4 g/dL. With calcium 7.8 mg/dL and albumin 2.1 g/dL, the estimate is **9.32 mg/dL**. The closest pair offered was 151 and 9.4 (pp. 350, 364).
 
+**Hyponatremia by volume status**
+
 | Volume status | Urine Na+ & UOsm | Key causes and clinical clues (Fig. 56-5, pp. 347–350) |
 | :--- | :--- | :--- |
 | **Hypovolemic** (TBW ↓, TBNa ↓↓) | **UNa <20 mM**; UOsm >450 mOsm/kg | **Extrarenal loss:** gastroenteritis/diarrhea, vomiting, burns, pancreatitis, third spacing; saline switches off AVP → brisk water diuresis (gold standard in older adults where UNa overlaps) |
@@ -99,6 +101,8 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
   - **Transcellular shift:** **non-anion gap metabolic acidosis** (and respiratory acidosis—*not* lactic acidosis or ketoacidosis), hyperosmolality (mannitol, hypertonic saline/dextrose without insulin, IVIG), nonselective β-blockers, **digoxin** overdose, **succinylcholine** (contraindicated in burns, neuromuscular injury, disuse atrophy, prolonged immobilization), lysine/arginine/ε-aminocaproic acid, tumor lysis/rhabdomyolysis, massive transfusion, familial HYPP (*SCN4A*).
   - **Impaired potassium excretion (pp. 358–359).** Review inhibitors of the renin–angiotensin–aldosterone system, especially combinations. Examples include angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, aliskiren, **spironolactone, eplerenone and drospirenone**. Other causes include epithelial sodium channel blockers (amiloride, triamterene, trimethoprim, pentamidine and nafamostat), nonsteroidal anti-inflammatory drugs, cyclosporine, tacrolimus and heparins. Also consider adrenal insufficiency, advanced or acute kidney disease, reduced distal sodium delivery in heart failure or volume depletion and types I and II pseudohypoaldosteronism. Type II can respond to thiazides.
 - **ECG and TTKG** <span class="study-source-link">(pp. 359–360; Fig. 56-8)</span>: The classic order is **peaked T waves** at 5.5 to 6.5 mM, **loss of P waves** at 6.5 to 7.5, a **wide QRS** at 7.0 to 8.0, and a **sine wave** above 8.0. It can also look like a type I Brugada pattern, or bring an ascending paralysis. <br><br>**The ECG often misses hyperkalemia**, above all in chronic kidney disease. So any ECG change is an emergency. A potassium of **6.5 mmol/L or more** needs action at once, even when the ECG is normal. <br><br>In hyperkalemia the TTKG should be **above 7 to 8**. Below 5, too little potassium is secreted, so test with fludrocortisone. If the TTKG stays below 8, the tubule resists. If it reaches 8, aldosterone was low.
+
+**Hyperkalemia: steps of treatment**
 
 | Stage | Intervention & dose (pp. 360–361) | Onset / duration & key caveats |
 | :--- | :--- | :--- |

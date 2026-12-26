@@ -29,6 +29,8 @@ Cerebral neurons lack glycogen stores, so reducing cerebral blood flow for longe
 
 The internal carotid artery (ICA) and its branches—middle cerebral artery (MCA), anterior cerebral artery (ACA), and anterior choroidal artery—compose the anterior circulation. Matching the clinical deficit to the symptomatic vascular territory prevents chasing incidental findings (for example, a right ICA stenosis is asymptomatic if the patient has language loss and right homonymous hemianopia from the left MCA).
 
+**Anterior circulation strokes**
+
 | Artery / Segment | Typical mechanism & anatomy | Hallmark clinical syndrome | Distinguishing localization pearl |
 | :--- | :--- | :--- | :--- |
 | **MCA stem (M1 + cortical)** | Most often embolic (cardiac, artery-to-artery, or unknown) | Contralateral hemiplegia, hemianesthesia, homonymous hemianopia, ipsilateral gaze preference (1–2 days), dysarthria | Dominant: **global aphasia**; nondominant: **anosognosia, neglect, constructional apraxia** |
@@ -69,6 +71,8 @@ The paired vertebral arteries join at the pontomedullary junction to form the ba
 
 Vertebral atherothrombosis favors **V1** and **V4** (only V4 supplies brainstem/cerebellum), whereas **V2–V3** are prone to dissection and fibromuscular dysplasia. Proximal subclavian occlusion before the vertebral origin causes **subclavian steal** (posterior circulation TIAs during ipsilateral arm exercise). Basilar branches comprise **7–10 paramedian**, **5–7 short circumferential**, and **long circumferential** (SCA, AICA) arteries.
 
+**Brainstem and cerebellar strokes**
+
 | Syndrome / Vessel | Ipsilateral signs | Contralateral signs | Key clinical pearl |
 | :--- | :--- | :--- | :--- |
 | **Medial midbrain (Weber, P1)** | CN III palsy (ptosis, diplopia, down-and-out eye, dilated pupil) | Hemiparesis (face, arm, leg) | **Claude syndrome** replaces hemiparesis with contralateral ataxia |
@@ -91,6 +95,8 @@ Vertebral atherothrombosis favors **V1** and **V4** (only V4 supplies brainstem/
 ## Neuroimaging and vascular evaluation in acute stroke
 
 Imaging immediately differentiates hemorrhage from ischemia, identifies large-vessel occlusions and salvageable penumbra, and defines infarct age and vascular anatomy.
+
+**Imaging in acute stroke**
 
 | Modality | Primary role & timing | Key diagnostic limitation / pearl |
 | :--- | :--- | :--- |

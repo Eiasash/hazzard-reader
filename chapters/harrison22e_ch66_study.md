@@ -25,6 +25,8 @@ Every anemia workup rests on **four initial steps**: targeted history (prior ane
 - **Reticulocyte count:** Newly released RBCs keep mRNA for **about 24 h**. They take up new methylene blue stain. On Wright-Giemsa stain they are grayish blue (**polychromasia**). Because percentage rises falsely as hematocrit falls (e.g., 1% appears as 2% at Hct 23%), use either the **absolute reticulocyte count** (Reticulocyte % / 100 × RBC count, directly reported by modern counters without adjustment) or the **corrected reticulocyte count** (Measured % × [Patient Hct / 45%]).
 - **Bone marrow examination (posterior iliac spine):** Normal cellularity is **~50%** (**marrow fat % roughly equals the patient's age**); normal **myeloid-to-erythroid (M:E) ratio is 2.5:1** (range **2:1–5:1**; erythroid hyperplasia ~1:1, myeloid hyperplasia >3:1). Perform **core biopsy BEFORE aspiration** (aspirating first induces bleeding that distorts core architecture). General indications: (1) circulating immature cells/blasts, (2) severe pancytopenia, (3) very low reticulocyte count (**<0.1%**), (4) circulating nucleated RBCs, (5) marrow infiltration clues (teardrop cells + nucleated RBCs), (6) malignancy staging (e.g., lymphoma), and (7) unexplained severe anemia.
 
+**Blood smear findings**
+
 | Blood smear finding | Mechanism | High-yield clinical associations |
 | :--- | :--- | :--- |
 | **Macro-ovalocytes** | Impaired DNA synthesis (nuclear-cytoplasmic dyssynchrony) | Vitamin B12 or folate deficiency, myelodysplasia, medications |
@@ -48,6 +50,8 @@ Every anemia workup rests on **four initial steps**: targeted history (prior ane
 Start with the **absolute reticulocyte count** (Fig. 66-17):
 - **Elevated absolute reticulocyte count (hyperproduction):** Rule out **bleeding**, then evaluate **hemolysis** (acquired: autoimmune, mechanical; congenital: membrane abnormality, hemoglobinopathies, enzyme defects). Hemolysis labs show **high LDH, low haptoglobin, and elevated blood/urine free hemoglobin**; confirm autoimmune hemolysis (spherocytes) with **direct antibody testing**.
 - **Low or inappropriately low absolute reticulocyte count (underproduction — ≥75% of all anemias):** Most commonly **mild-to-moderate iron deficiency or inflammation**. Branch next by **MCV** and blood smear:
+
+**Anemia by cell size**
 
 | MCV / smear branch | Core mechanism | Key etiologies & diagnostic clues |
 | :--- | :--- | :--- |

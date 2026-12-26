@@ -25,6 +25,8 @@ Shock results most commonly from impaired oxygen delivery in circulatory failure
 
 Organizing shock into four physiologic profiles—plus recognizing **mixed shock** (e.g., distributive septic shock complicated by **sepsis-induced cardiomyopathy** adding a cardiogenic component)—guides immediate therapy (pp. 2310–2313; Tables 314-1, 314-2).
 
+**Shock by hemodynamics**
+
 | Shock type (Tables 314-1, 314-2, pp. 2310–2311) | CVP | PCWP | CO | SVR | Primary defect & bedside clues (pp. 2310–2313) | Major etiologies (Table 314-1) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Distributive** | **↓** | **↓** | **↑** | **↓** | Primary **↓SVR** with compensatory **↑CO** (unique!); **warm extremities**, **wide pulse pressure** (low diastolic BP) | **Sepsis** (most common), **pancreatitis**, severe burns, liver failure, **anaphylaxis** (IgE/histamine -> extravasation of **up to 35%** of blood volume in **10 min**), **neurogenic** (brain/spinal cord injury -> venous pooling, ↓CO), **adrenal crisis** (chronic steroids, checkpoint inhibitors, hemorrhage, TB/HIV, autoimmune, metastasis, amyloidosis -> ↓cortisol vasodilation + ↓aldosterone hypovolemia) |
@@ -73,6 +75,8 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
   - **Blood products:** Give **packed RBCs** for ongoing hemorrhagic shock (plus **platelets and FFP** during massive transfusion to prevent dilutional coagulopathy). Even without hemorrhage, transfuse RBCs to protect CaO₂ if **Hb <7 g/dL**.
   - **Dynamic fluid-responsiveness tests:** **Passive leg raise (PLR)**—from 45° semirecumbent to horizontal torso with legs at 45°, assessing **CO or pulse pressure variation within 1 min** (do not rely on BP alone). In mechanically ventilated patients (volume-control mode, no arrhythmias or spontaneous pressure swings), **stroke volume variation >12%** indicates volume responsiveness (caveat: studied at larger tidal volumes). Reassess repeatedly—switch to volume removal if ARDS or renal failure supervenes.
 - **Vasopressors and inotropes (add when hypotension persists after volume optimization, except anaphylaxis where epinephrine is given at once with IV fluids [p. 2315]):**
+
+**Vasopressors and inotropes**
 
 | Agent (p. 2315) | Receptor profile | Primary clinical role | Key caveats & adverse effects |
 | :--- | :--- | :--- | :--- |

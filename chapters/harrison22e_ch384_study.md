@@ -8,6 +8,8 @@
 
 Acute crystal flares are triggered when inert joint deposits shed crystals that activate resident synovial macrophages/mast cells and the **NLRP3 inflammasome**, releasing **IL-1β** (plus IL-6, IL-8, and TNF-α) and driving neutrophil phagocytosis and respiratory burst (pp. 2956–2957, 2960). Persistent deposits also cause physical and enzymatic cartilage destruction via metalloproteinases, collagenases, and prostaglandin E2 (pp. 2956, 2961–2962).
 
+**Crystals in the joint**
+
 | Crystal | Morphology | Polarized light / stain | Typical synovial WBC | Classic joints & imaging clues |
 | :--- | :--- | :--- | :--- | :--- |
 | **MSU (gout)** | Needle- and rod-shaped (intra- and extracellular) | **Strongly negatively birefringent** | **5000–75,000/μL** (neutrophil-predominant; chalky if massive) | **1st MTP (70–90%)**, tarsus, ankle, knee;<br>fingers/wrists/elbows in older adults.<br>US: **double-contour sign**;<br>DECT specific; late X-ray: sclerotic erosions with overhanging edges (pp. 2958–2959) |
@@ -45,6 +47,8 @@ Humans spontaneously develop gout because evolutionary loss of **uricase** preve
 ## Gout treatment: acute flares vs urate-lowering therapy
 
 Acute therapy suppresses crystal-induced inflammation (with ice and joint rest as adjuncts), whereas lifelong **urate-lowering therapy (ULT)** corrects the underlying increased urate pool (pp. 2957, 2959; Fig. 384-1). Provide established gout patients with a ready supply of acute medication to start at the **first sign of a flare** (p. 2959).
+
+**Treating an acute gout flare**
 
 | Acute flare agent | Dosing regimen (p. 2959) | Geriatric / comorbidity guidance |
 | :--- | :--- | :--- |

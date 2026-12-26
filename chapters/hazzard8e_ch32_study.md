@@ -25,6 +25,8 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 
 ### Local oral infections
 
+**Local infections of the mouth**
+
 | Infection type | Classic presentation | Management notes |
 | :--- | :--- | :--- |
 | Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |

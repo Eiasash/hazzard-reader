@@ -8,6 +8,8 @@
 
 Headache is more common in ICH than in ischemic stroke, but **noncontrast head CT is mandatory** to separate hemorrhage from infarction and narrow the etiology by location (pp. 3452–3453). Incidence is particularly high in Asian and Black patient groups; risk rises with **advanced age**, heavy alcohol intake, and low-dose aspirin use in patients without symptomatic cardiovascular disease (pp. 3453–3454).
 
+**Causes of intracerebral hemorrhage**
+
 | Category & etiology | Classic location | Clinical & geriatric hallmarks (Table 439-1) |
 | --- | --- | --- |
 | **Hypertension** *(primary)* | Putamen, globus pallidus, thalamus, cerebellum, pons | Rupture of small deep penetrating arteries (**~30–100 µm**);<br>usually evolves over **30–90 min**;<br>~1/3 expand within day 1 even without coagulopathy (pp. 3453–3454) |
@@ -23,6 +25,8 @@ Headache is more common in ICH than in ischemic stroke, but **noncontrast head C
 ## Anatomic localization syndromes
 
 Focal neurologic deficits typically worsen over **30–90 min** with declining alertness, headache, and vomiting; seizures are uncommon at onset but occur in **6–15%** within the first 3 days (p. 3454).
+
+**Signs by site of hemorrhage**
 
 | Site | Hallmark deficits | Signature ocular & brainstem findings | Tempo & outcome |
 | --- | --- | --- | --- |

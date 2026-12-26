@@ -12,6 +12,8 @@ In primary care, **more than two-thirds** of lymphadenopathy reflects nonspecifi
 - **Localized vs generalized:** Generalized lymphadenopathy is defined as **≥3 noncontiguous nodal areas**; although many causes produce either pattern, generalized involvement frequently signals nonmalignant systemic disease (EBV/CMV mononucleosis, toxoplasmosis, AIDS, SLE, mixed connective tissue disease) or adult **acute/chronic lymphocytic leukemia and malignant lymphoma** (p. 476). **Coexisting splenomegaly** likewise implies systemic illness (mononucleosis, lymphoma, acute/chronic leukemia, SLE, sarcoidosis, toxoplasmosis, cat-scratch disease) (p. 477).
 - **Important drug and systemic mimics (Table 70-1, p. 477):** Always review medications (**phenytoin/diphenylhydantoin, carbamazepine, allopurinol, hydralazine, primidone, gold**), immunologic diseases (RA, SLE, Sjögren's, IgG4-related disease, serum sickness, IRIS), endocrine/vascular causes (hyperthyroidism, CHF), and histiocytic/granulomatous entities (sarcoidosis, Castleman's, Kikuchi's, Rosai-Dorfman, amyloidosis).
 
+**Lymph nodes: benign or malignant**
+
 | Site / characteristic | Benign / typical associations | Malignant / high-risk clues |
 | :--- | :--- | :--- |
 | **Occipital / preauricular** | Scalp infection (occipital); conjunctivitis, cat-scratch disease (preauricular) | Local skin/scalp primaries |
