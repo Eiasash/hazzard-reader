@@ -8,7 +8,7 @@ Gastrointestinal cancers are mostly diseases of older adults, yet older adults a
 
 Do not decide on treatment by age alone. Weigh frailty, function, other diseases and his goals. In well-selected patients:
 
-- The **pancreas** can be resected safely above 70.
+- The **pancreas** can be resected above 70 at the same risk as in younger patients, but that risk is high: in one center 45% had major complications.
 - After **liver** resection, survival at 70 or older is like that of younger patients.
 - After **chemoembolization** of liver cancer at 75 or older, 5-year survival and complications are similar.
 
@@ -91,7 +91,7 @@ At least **12 lymph nodes** must be examined: they show the stage, which decides
 | :--- | :--- | :--- |
 | **Positive nodes (stage III)** | A fluoropyrimidine (fluorouracil or capecitabine), in old age too. | It is standard treatment. |
 | **Negative nodes (stage II)** | Consider chemotherapy at high risk, for example obstruction, perforation or growth into a neighboring organ. | Even then it is not proven to help. |
-| **Fit, few other diseases** | In stage III, oxaliplatin can be added. | It brought older adults no gain in survival. |
+| **Fit, few other diseases** | In stage III, oxaliplatin **may be considered** on top. It is an option, not a must. | In pooled trials it brought older adults no gain in survival, and it adds toxicity. One registry hinted at a small gain from age 75. |
 | **Neuropathy or falls** | **Caution with oxaliplatin.** In stage III, fluorouracil with leucovorin alone for 6 months. | Oxaliplatin can damage the nerves, which may increase falls and limit function. |
 
 Older adults gain as much from chemotherapy as younger ones, but from age 75 the data do not settle it. A little more toxicity is no reason to withhold it, but watch more closely.
@@ -140,11 +140,11 @@ Test every colorectal tumor for mismatch repair. If it is defective (high micros
 | :--- | :--- | :--- |
 | **MSI-high or mismatch-repair-deficient** | Pembrolizumab first, instead of chemotherapy. | Median time without progression was 16.5 months against 8.2.<br>Severe side effects: 22% against 66%. |
 | ***KRAS* codon 12 or 13 mutated** | Fluorouracil-based chemotherapy. Bevacizumab can be added, in old age too. | **Not** cetuximab or panitumumab (anti-EGFR antibodies). |
-| ***RAS* not mutated, left-sided** | Cetuximab or panitumumab with the first chemotherapy, if mismatch repair is intact. | A severe acne-like rash early on predicts a better response and longer survival. |
+| ***RAS* and *BRAF* not mutated, left-sided** | Cetuximab or panitumumab with the first chemotherapy, if mismatch repair is intact. | A severe acne-like rash early on predicts a better response and longer survival. |
 | ***BRAF* V600E mutated** | Encorafenib with cetuximab<span class="study-source-link"> (ASCO, 2023)</span>. | After progression on an earlier line. |
 | **HER2 3+, third line** | Consider trastuzumab deruxtecan. | Its trial excluded patients with **interstitial lung disease**, because of toxicity. |
 
-> Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: first-line, give them with chemotherapy for left-sided tumors with intact mismatch repair and no *RAS* mutation; later, cetuximab with encorafenib for *BRAF* V600E disease. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
+> Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: first-line, give them with chemotherapy for left-sided tumors with intact mismatch repair and no *RAS* or *BRAF* mutation; later, cetuximab with encorafenib for *BRAF* V600E disease. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
 
 ### What does more harm in old age
 
@@ -209,7 +209,7 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 
 In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after transarterial chemoembolization (**TACE**).
 
-- **Surgery:** after resection older adults live about as long as younger ones.
+- **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones.
 - **Targeted tablets** (sorafenib) are for advanced disease. **Exam:** “better than surgery or TACE” was wrong.
 - **Ablation or embolization** is a reasonable alternative to resection.
 
@@ -333,7 +333,7 @@ At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. F
 | Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
 | Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
 | Lymph nodes in colon resection | Examine at least 12, to avoid understaging. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a></span> |
-| Adjuvant chemotherapy for colon cancer | Stage III: for most, 3 months of capecitabine with oxaliplatin is enough.<br>Oxaliplatin causes neuropathy. | <span class="study-source-link">André et al., 2020</span> |
+| Adjuvant chemotherapy for colon cancer | Stage III, if oxaliplatin is given: for most, 3 months of it with capecitabine is enough.<br>In older adults it added no survival, and its neuropathy may increase falls. | <span class="study-source-link"><a href="?chapter=92#p1441">p. 1441</a>, André et al., 2020</span> |
 | Bevacizumab and arterial clots | At 65 or older: 7.1% versus 2.3%.<br>With a prior thrombosis: 17.9%. | <span class="study-source-link"><a href="?chapter=92#p1444">p. 1444</a></span> |
 | Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
 | Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1450">p. 1450</a></span> |
