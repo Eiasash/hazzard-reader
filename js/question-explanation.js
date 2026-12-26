@@ -780,6 +780,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       link.textContent=section.lang==='he'?'לקריאת הסיכום':'Read the summary';row.append(link);fold.append(row);
     }
     link.href=href;linkRow(link.parentElement);
+    if(/[?&]studyQ=/.test(href))for(const card of section.querySelectorAll('.mcq-harrison-study'))card.remove();
     const sitting=fold.querySelector('.mcq-source-sitting');
     if(sitting)fold.append(sitting);
   }
