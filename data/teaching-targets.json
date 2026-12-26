@@ -591,7 +591,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "scores 1 point even when systolic pressure exceeds 90"
     ]
   },
   "mcq-229bda334363647ed0270231": {
@@ -1019,7 +1019,7 @@
     "study-target": [
       "105s",
       "full",
-      "bronchiectasis by itself is already a reason to suspect it"
+      "yes cefepime ceftazidime piperacillin tazobactam imipenem meropenem ciprofloxacin levofloxacin"
     ]
   },
   "mcq-38a0f8377b35636e2cfe5319": {
@@ -3183,7 +3183,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "a missing urea can only raise the score and improvement"
     ]
   },
   "mcq-a75d518b1fafe0ce689a84ab": {
@@ -3715,7 +3715,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "admit and consider intensive care"
     ]
   },
   "mcq-cae00a287bb5d67f443b04bb": {
@@ -3977,7 +3977,7 @@
     "study-target": [
       "105s",
       "full",
-      "add a point for each item"
+      "age alone is 1 point so with support he may"
     ]
   },
   "mcq-dac49a0a832949e5496bfde8": {
@@ -17208,6 +17208,62 @@
       "59s",
       "full",
       "preserved although tasks may take longer"
+    ]
+  },
+  "mcq-1fc7887b9f88109afaaaf18b": {
+    "study-target": [
+      "105s",
+      "full",
+      "the exam accepted them as well as omeprazole"
+    ]
+  },
+  "mcq-5d2910508d3a03b9779ece99": {
+    "study-target": [
+      "105s",
+      "full",
+      "below 35 predictedcopd with more than 4 antibiotic courses"
+    ]
+  },
+  "mcq-0bb518af51e4c54d65f5c097": {
+    "study-target": [
+      "105s",
+      "full",
+      "diabetescopdcancerheart liver or kidney diseaseremoved spleen"
+    ]
+  },
+  "mcq-ffcc81375b777601f194e52e": {
+    "study-target": [
+      "105s",
+      "full",
+      "arterial ph below 7 30 weighs most 13 points"
+    ]
+  },
+  "mcq-f547478edb34790220a0c2ec": {
+    "study-target": [
+      "105s",
+      "full",
+      "or a second generation cephalosporin cefuroxime"
+    ]
+  },
+  "mcq-2248e492e6c2e7ba57331629": {
+    "study-target": [
+      "105s",
+      "full",
+      "scores 1 point even when systolic pressure exceeds 90"
+    ]
+  },
+  "mcq-58ac2b29058e672521531e55": {
+    "study-target": [
+      "105s",
+      "full",
+      "assisted living earlier antibiotic tablets and a discharge half a"
+    ]
+  },
+  "mcq-dd3ca4e7f3e974c9a3ac3e3f": {
+    "study-target": [
+      "105s",
+      "full",
+      "cefepime and ceftazidime share pseudomonas neither covers mrsa or legionella"
     ]
   }
 }
