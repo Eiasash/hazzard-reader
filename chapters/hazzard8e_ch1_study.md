@@ -333,15 +333,20 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 15%–20% | Human lifespan variation explained by genetics (of the candidate loci FOXO3A, APOE and SIRT3, only APOE replicates in genome-wide screens) | — |
-| ~50–60 years | Delay of major late-life diseases by evolved human genome alleles | — |
-| 5–10 years | A trial of an agent that works in people who are already old could be this short. It could measure age-associated diseases or markers of aging rate instead of lifespan. | — |
-| About 10-fold | Delaying aging as much as in rodents would gain this much more mean life expectancy than eliminating cancer or myocardial infarction. | — |
-| About 100-fold | Mesenchymal tumors are this much more frequent in Werner syndrome. | — |
-| 60% of usual intake, about 40% longer life | Rodents on caloric restriction live this much longer. The effect in humans is unknown. | — |
-| About 90% | Share of human malignant tumors with telomerase turned on. | — |
+| Heart and lung in normal aging | Mild central valve leaks: 90% of healthy 80-year-olds have them. Left ventricular mass is unchanged.<br>Air is trapped: residual volume and functional residual capacity rise. | <span class="study-source-link"><a href="?chapter=73#p1116">Ch. 73, p. 1116</a>, <a href="?chapter=1#p1120">p. 1120</a>, <a href="?chapter=80#p1231">Ch. 80, p. 1231</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
+| Kidney in normal aging | About 30% keep their filtration rate.<br>In most it falls about 10% per decade after the fourth decade. | <span class="study-source-link"><a href="?chapter=82#p1268">Ch. 82, p. 1268</a></span> · <span class="exam-chip">2022</span> |
+| Water balance in normal aging | Aldosterone tends to be lower, and the kidney may respond less to antidiuretic hormone (ADH). | <span class="study-source-link"><a href="?chapter=39#p586">Ch. 39, p. 586</a>, <a href="?chapter=1#p588">p. 588</a></span> · <span class="exam-chip">2020</span> |
+| Pancreas, skin and immunity in normal aging | The weight of the pancreas and its exocrine function fall.<br>After menopause, collagen loss is marked in the first 5 years.<br>Neutrophil chemotaxis falls. Naïve T cells decline. | <span class="study-source-link">2022 exam key, 2021 exam key, <a href="?chapter=3#p50">Ch. 3, p. 50</a>, <a href="?chapter=1#p56">p. 56</a></span> · <span class="exam-chip">2022, 2021</span> |
+| Drugs in the aging body | Absorption stays largely unchanged.<br>Lipid-soluble drugs have a larger volume of distribution. | <span class="study-source-link"><a href="?chapter=22#p302">Ch. 22, p. 302</a></span> · <span class="exam-chip">2020</span> |
+| Protecting the aging brain | Physical exercise preserves brain volume and neurogenesis. | <span class="study-source-link">2020 exam key</span> · <span class="exam-chip">2020</span> |
+| Diet and long life in animals | Rodents on 60% of usual intake live about 40% longer. The effect in humans is unknown.<br>In flies and mice, a diet relatively low in protein commonly gives the longest life. | <span class="study-source-link"><a href="?chapter=1#p3">p. 3</a>, <a href="?chapter=1#p4">p. 4</a>, <a href="?chapter=1#p5">p. 5</a></span> · <span class="exam-chip">2022</span> |
+| Genes and human lifespan | Genetics explains 15% to 20% of the variation.<br>Of the genes linked to long life, only APOE was found again in several studies. | <span class="study-source-link"><a href="?chapter=1#p11">p. 11</a></span> · <span class="exam-chip">2022</span> |
+| What slowing aging could bring | Slowing aging as in rodents would add 10-fold more mean life expectancy than ending cancer or myocardial infarction. | <span class="study-source-link"><a href="?chapter=1#p15">p. 15</a></span> |
+| Delay of late-life diseases | Evolved human alleles postpone major late-life diseases by roughly 50 to 60 years. | <span class="study-source-link"><a href="?chapter=1#p2">p. 2</a></span> |
+| Werner syndrome tumors | Mesenchymal tumors are about 100-fold more frequent. | <span class="study-source-link"><a href="?chapter=1#p12">p. 12</a></span> |
+| Telomerase in cancer | It is turned on in about 90% of human malignant tumors. | <span class="study-source-link"><a href="?chapter=1#p8">p. 8</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f365a90a91b0e154885b1034,mcq-b50ef7b89d34aea2228e11f4">Asked 2x · 2022</a></p>

@@ -366,22 +366,21 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 140/90 mm Hg or more | This is stage 2 hypertension. Start two drugs, each at a reduced dose. | <span class="exam-chip">2025</span> |
-| 6 months | Stage 1 hypertension without diabetes gets this long a trial of lifestyle change first. | <span class="exam-chip">2025, 2023</span> |
-| 130–139 / 80–89 mm Hg | Stage 1 hypertension [<a href="?chapter=79#p1221">p. 1221</a>]. Assign the higher category when systolic and diastolic readings differ (AHA/ACC). | 2023 |
-| 150/110 mm Hg (exam example, not a cut-off). | Repeated reading in a healthy 85-year-old. Hazzard sets no numeric cut-off: primarily diastolic hypertension, especially abrupt-onset, merits renovascular evaluation [<a href="?chapter=79#p1222">p. 1222</a>]. | 2023 |
-| Over 90% | This share of older hypertensive patients has essential hypertension. Most of it is systolic. | <span class="exam-chip">2023</span> |
-| 100 people for about 3 years | From age 60, intensive blood pressure lowering in this many prevents one major adverse cardiovascular event (MACE) (Chen et al., not Hazzard). | <span class="exam-chip">2023</span> |
-| 12% to 25%, 35% and 25% | Active treatment lowers deaths, strokes and myocardial infarctions by these shares, in that order. | <span class="exam-chip">2020</span> |
-| At least 9 readings over 3 visits | Minimum office measurements to confirm the diagnosis, or use out-of-office monitoring. | — |
-| Below 120 and below 80 mm Hg | Normal blood pressure. Cardiovascular risk starts to rise at 115/75 mm Hg. | — |
-| 120 to 129 and below 80 mm Hg | Elevated blood pressure. Lifestyle measures only per AHA/ACC. | — |
-| About 5 mm Hg | Average fall in systolic blood pressure (SBP) with each lifestyle change: weight, exercise, salt or alcohol. | — |
-| SBP below 130 mm Hg | The general goal for older adults. Individualize it for frailty or many comorbidities. | — |
-| 150/80 mm Hg | The goal in the Hypertension in the Very Elderly Trial (HYVET). Its patients were 80 or older. It cut death from stroke by 39%, death from any cause by 21% and heart failure by 64%. | — |
-| SBP <120 vs <140 mm Hg | Systolic Blood Pressure Intervention Trial (SPRINT, age ≥75): cut cardiovascular events 34%, death 33% | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| First treatment step | Stage 1 without diabetes: lifestyle change for 6 months first.<br>Stage 2, from 140/90 mmHg: two drugs, each at a reduced dose. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a></span> · <span class="exam-chip">2023, 2025</span> |
+| First drug by condition | After a heart attack: an ACE inhibitor.<br>Osteoporosis favors a thiazide, which improves bone density. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a>, <a href="?chapter=79#p1225">p. 1225</a></span> · <span class="exam-chip">2022</span> |
+| Hypertensive encephalopathy | Exam: lower to 160/110 with intravenous nitroprusside.<br>Now labetalol or nicardipine: lower the mean pressure by no more than 20% to 25% over several hours. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> · <span class="exam-chip">2022</span> |
+| When to look for a secondary cause | Abrupt hypertension that is mainly diastolic: evaluate for renal artery disease.<br>Example: repeated readings around 150/110 mmHg. It is no cut-off. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023</span> |
+| Benefit of intensive lowering | From age 60, treating 100 people for about 3 years prevents one major cardiovascular event.<br>In SPRINT, older people had 34% fewer such events and 33% fewer deaths. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a>, Chen et al., JAMA Intern Med, 2022</span> · <span class="exam-chip">2023</span> |
+| Blood pressure goal in older adults | Systolic below 130 mmHg is the general goal. Individualize it for frailty or many comorbidities. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
+| Blood pressure categories | Normal: below 120 and below 80 mmHg. Elevated: 120 to 129 and below 80.<br>Stage 1: 130 to 139 or 80 to 89. Stage 2: 140 or more, or 90 or more. | <span class="study-source-link"><a href="?chapter=79#p1221">p. 1221</a></span> · <span class="exam-chip">2023</span> |
+| Israel: target at 65 to 79 | Start at 140/90 in the clinic or 135/85 at home.<br>Aim below 130/80 if tolerated, but not below 120/60. | <span class="study-source-link">Israeli position paper, 2026, pp. 3-5</span> |
+| Israel: from age 80 | Start at a systolic pressure of 160.<br>Aim first for 140 to 150. Then 130 to 139 may follow if tolerated. | <span class="study-source-link">Israeli position paper, 2026, pp. 3-5</span> |
+| Treating at 80 and older | Goal 150/80 mmHg. Death from stroke fell 39%, death from any cause 21% and heart failure 64%. | <span class="study-source-link">Beckett et al., NEJM, 2008</span> |
+| Confirming the diagnosis | At least 9 office readings over 3 visits, or out-of-office monitoring. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> |
+| Effect of each lifestyle change | Weight, exercise, salt or alcohol: each lowers systolic pressure by about 5 mmHg. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
+| What treatment prevents | Active treatment lowers deaths by 12% to 25%, strokes by 35% and myocardial infarctions by 25%.<br>Over 90% have essential hypertension, and most of it is systolic. | <span class="study-source-link"><a href="?chapter=79#p1219">p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023, 2020</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example); Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-7559bbef5d36d19293f61fdb,mcq-5c4353506d173329433ddcfd,mcq-7faf3ea2990c59570295210c,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 6x · 2025, 2023, 2022, 2020</a></p>

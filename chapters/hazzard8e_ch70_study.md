@@ -261,20 +261,15 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| Day 1 | Inpatient admission day for the first palliative screening triggers | 2024 |
-| 12 months | Surprise question horizon ("No" triggers a consult) | 2024 |
-| >1 | Same-reason admissions in recent months (day-1 trigger) | 2024 |
-| >7 days | Intensive care unit (ICU) stay triggering a later-day consult (Center to Advance Palliative Care criteria: ≥7 days) | — |
-| ~40% | Two-year mortality in completely homebound older adults | — |
-| ~5% | Sickest older adults targeted by palliative and geriatric care | — |
-| 80%; 50% | Older adults with at least one; at least two chronic conditions | — |
-| ~15%; 45% | Community-dwelling older adults who are frail; prefrail | — |
-| 18 days | Median hospice stay in Hazzard. Over half enroll for 30 days or less, and of these, 28% die in the first 7 days | — |
-| ≤6 months | Dying patient under the Israeli Dying Patient Law (life expectancy despite treatment) | — |
-| ≤2 weeks | Final-stage patient under the same law (several vital systems failing) | — |
-| 5 years | Validity of advance directives and proxy appointment, renewable | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Palliative consult on admission | Repeat admission for the same reason within recent months.<br>A complex home or transition, or failure to thrive. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
+| Palliative consult on any day | Pain that needs opioids, or delirium.<br>A death within 12 months that would not surprise you.<br>Later: over 7 days in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
+| Dying patient in Israeli law | Life expectancy of at most 6 months despite treatment.<br>Final stage: several vital systems failing, at most 2 weeks. | <span class="study-source-link">Dying Patient Act 2005</span> |
+| Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
+| Israel: home palliative care | Health funds must run it 24 hours a day.<br>For cancer and end-stage organ failure.<br>Also severe stroke, advanced neurodegeneration and unconsciousness. | <span class="study-source-link">Ministry of Health circular 30/2009</span> |
+| Length of hospice stay | Median 18 days in Hazzard. Over half enroll for 30 days or less.<br>Of these, 28% die in the first 7 days. | <span class="study-source-link"><a href="?chapter=70#p1085">p. 1085</a></span> |
+| Homebound older adults | Two-year mortality is about 40% when they are completely homebound. | <span class="study-source-link"><a href="?chapter=70#p1084">p. 1084</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a>; Dying Patient Act 2005 (sections 8, 34, 39)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>

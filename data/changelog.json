@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1042",
+      "date": "2026-12-26",
+      "changes": [
+        "Required articles open with what each paper changes at the bedside. Its tables and exam examples stand under it, and a long lookup stays closed until you tap it.",
+        "The explanations of 329 more questions are new, 284 of them from past exams. The first lines say what earns the credit and why.",
+        "Revision is new for 20 more chapters, among them Hypertension, Hearing Loss, Anemia, Swallowing, Ethical Issues, Substance Use, Low Vision and Long-Term Care. Each line that was asked in an exam now says what decided the answer."
+      ]
+    },
+    {
       "version": "v1041",
       "date": "2026-12-26",
       "changes": [

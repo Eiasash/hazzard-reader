@@ -349,20 +349,15 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| ~Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |
-| **<6/15** | Better-eye visual acuity threshold likely to benefit from low-vision rehabilitation | — |
-| 20/30 and 20/160 | In 900 older observers, median acuity at age 82 was 20/30 on a high-contrast chart and 20/160 with low contrast and glare. | — |
-| 2–3x | Extra illumination older adults need versus younger adults | — |
-| ~6/12 | Acuity target required to read standard newsprint | — |
-| ≥70 words/min | Fluent-reader threshold in a Swedish low-vision rehabilitation study | — |
-| Odds ratio 2.29 | Multifocal glasses more than double fall risk | — |
-| 40% fewer falls | Single-vision distance glasses did this in regular outdoor walkers, a subgroup of the VISIBLE trial. There was no overall effect, and people with little outdoor activity had more outdoor falls. | — |
-| 20%–40% | Stroke patients with visual disorders; screen with perimetry | — |
-| 1 in 4 (>85 yr) | Visual impairment prevalence after age 85 (rises after 75) | — |
-| Up to 50% | Long-term care residents visually impaired (one study estimated only 25% of eligible residents referred) | — |
-| 1–2 years | In one study, caregiver support best predicted whether devices were still used this long after prescription | — |
+| Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
+| Who to refer for rehabilitation | Acuity below 20/50 in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
+| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=33#p639">p. 639</a></span> |
+| Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
+| Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
+| Acuity for newspaper print | About 20/40 or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
+| How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. In one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>
