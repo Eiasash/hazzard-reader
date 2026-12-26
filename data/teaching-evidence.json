@@ -311553,12 +311553,6 @@
       "firstSix": "However they are contraindicated if the",
       "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
     },
-    "study/99s/sentence/5f342f40f2de0ba12fbb@5f342f40f2de0ba12fbb4e947d43370b435e14ac9a6e7372c4dda8d55b25fe8d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1568",
-      "firstSix": "Therefore both the ADA and Endocrine",
-      "sha256": "155d4fb2bb41641f884799920ceed0dc393df1788a66e9a7a97885c95ece86a4"
-    },
     "study/99s/sentence/69ee95215f5d6082c6bc@69ee95215f5d6082c6bcdfb4cfb954ef8f3cd6087185e145123963303464bbc0": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -311666,12 +311660,6 @@
       "locator": "PDF p. 6",
       "firstSix": "B 13.5 Use of continuous glucose",
       "sha256": "2aedf291ea369ab19ef927490bc9208e1e390e5a8841f7ad1c534de1747155fa"
-    },
-    "study/99s/sentence/ac2cc9e8b4df3ea0bdd1@5ce47478560a93d0e6ab539cb9ec12c09cfdb46ea88bcd6eabdcf5003bf25a14": {
-      "firstSix": "Stage D Final days/terminal care with",
-      "locator": "p. 1586",
-      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13",
-      "source": "Hazzard 8e"
     },
     "study/99s/sentence/ad46438e649e7a5de812@ad46438e649e7a5de81244188cc46c0a61d7fa157c1f2ad93faa1127a8fe3391": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
@@ -323434,54 +323422,6 @@
       "firstSix": "Lactic acidosis rare",
       "sha256": "542aaa5b1c0e26329f3655267e8e773c650f76228c64dd1f3d72b43798181f75"
     },
-    "study/99s/row/62449e958c0802d16778@a5bb91ad2c49e0916276616b43bf4776e2dd7c832bb9942ea3b01c87e76a9e04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1578",
-      "firstSix": "Renal dose adjustment and avoid if",
-      "sha256": "1115f9c83ba2747412a3eb76bc427c2e81e774290223449df5468fd2f51deb88"
-    },
-    "study/99s/row/62449e958c0802d16778@9a4e529e37962846933850216f793e3aaa158657fefecea085e2a6c467c4d0e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "However they are contraindicated if the",
-      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
-    },
-    "study/99s/row/62449e958c0802d16778@1120be3407d782d6ba516a626593d12fbb01e25fe87b3387cf26565d494719ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Use when the eGFR is 30",
-      "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09"
-    },
-    "study/99s/row/62449e958c0802d16778@f7dbeb24caeb4305204e3f521961e0f99e105a76bb160ff2fd5a4c0aa9007908": {
-      "source": "guidelines/ADA-2027-S11-CKD.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "SGLT2 inhib itors should be initiated",
-      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9"
-    },
-    "study/99s/row/62449e958c0802d16778@9fbb9c3e2c35f046f376137a22e48b47891167f0cf6d9053f44b1b647a673661": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "These agents increase urine volume and",
-      "sha256": "24e5eb85be8760dd15dfe35dbe0fdee20aff5f2014959de82cbd7d875dbca092"
-    },
-    "study/99s/row/62449e958c0802d16778@fb4f9e46b1f3c926a9606eceda0a8d347386d9cbe4e0daa6edbb0155de0e73a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "There is increased risk for genital",
-      "sha256": "c5d58cebcefafbd568a2d0b42d5fa31a5d7a46178cf9f0a8fde6924ec4578c3c"
-    },
-    "study/99s/row/62449e958c0802d16778@70eac4ad500a6640dc183d4070ad5f6609cfaf846f702b65d18230ffc0654446": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1578",
-      "firstSix": "DKA rare in T2DM",
-      "sha256": "0ab83a9f5257cd783b630a95e345709a555256d62c4128cd99018beb3230168b"
-    },
-    "study/99s/row/62449e958c0802d16778@d4429c4ff5ae8b4ddfa8e50cfecd906557d4c6882105112b25624617daa49a2b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1578",
-      "firstSix": "fractures canagliflozin",
-      "sha256": "689b815e5609ef238e7f11c83d913a4d00f5d184be9a3c8ecfadb3efac1b3c37"
-    },
     "study/99s/row/8afab8d0dc10b3bbd57a@25330f7ab4e93a08ab5cb57249ef8d6caa302c3a10226e722aa8443286e7a549": {
       "source": "Hazzard 8e",
       "locator": "p. 1580",
@@ -323865,24 +323805,6 @@
       "locator": "p. 1576",
       "firstSix": "Metformin is contraindicated in patients with",
       "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
-    },
-    "study/99s/row/93576545a03412c1f696@2224360e6865f8864442efa01fb08d8807e68ddb185fbb27c4aa63ff12e835ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "However they are contraindicated if the",
-      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
-    },
-    "study/99s/row/93576545a03412c1f696@0d4235b2521aebfa85cfc79a3d11c276a132eb126e529a1e3c4a886f10010d93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1578",
-      "firstSix": "Renal dose adjustment and avoid if",
-      "sha256": "1115f9c83ba2747412a3eb76bc427c2e81e774290223449df5468fd2f51deb88"
-    },
-    "study/99s/row/93576545a03412c1f696@d5ab4e0310921797a5030cfc2cb7f40107f204c98e3405a45183da59d96cd612": {
-      "source": "guidelines/ADA-2027-S11-CKD.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "SGLT2 inhib itors should be initiated",
-      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9"
     },
     "study/99s/row/53ad500516cb0ac2881c@47b72d7a1d1d6d497f8efea6eaea67ccc1fbd025056de1ee11a75abc35270a5c": {
       "source": "Hazzard 8e",
@@ -326607,6 +326529,552 @@
       "locator": "p. 1066",
       "firstSix": "Contraindications to VP and KP include",
       "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
+    },
+    "study/99s/sentence/35db2e52e93a7c9c1bee@35db2e52e93a7c9c1bee09eda674d017f63b3915d957a7d2b8fee751524f0129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "When comparing FPG OGTT and A1C",
+      "sha256": "6eb1804bc2cee7040653dd3b309a7eb22f6d5a45d195c683ba9af7506a176612"
+    },
+    "study/99s/sentence/f6d8a5c1c58bbaf36a08@f6d8a5c1c58bbaf36a0850c1d00c6bb4d8726ccc3151d1b2b0823406de8ffd54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "On the other hand the A1C",
+      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22"
+    },
+    "study/99s/sentence/6134a537eecdb080e60e@6134a537eecdb080e60ef8a1f49934980e0deb4f036cc68d0afd175c163cd96a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1563",
+      "firstSix": "In normal people who do not",
+      "sha256": "946613847034d5647ebb8680d5bada8d3aab386cd867748bf3a3301a6444c8ee"
+    },
+    "study/99s/sentence/bf9eacc3b2b61f3a20a8@bf9eacc3b2b61f3a20a8d9eb1ec1ebd34ab47d92721448c18edd9b28efeb59df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1563",
+      "firstSix": "In normal people who do not",
+      "sha256": "946613847034d5647ebb8680d5bada8d3aab386cd867748bf3a3301a6444c8ee"
+    },
+    "study/99s/sentence/958c94b7230eb2645631@958c94b7230eb2645631dcb0b78d9f109e9a1c1c74eb2c5b7da8c7b41867b5fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1564",
+      "firstSix": "However both basal and stimulated insulin",
+      "sha256": "832377e7d663f0e84de1c1d480aa3c1400fc774258503aaeff9a761641f609a9"
+    },
+    "study/99s/sentence/d1b79d61cf1c60c47adf@d1b79d61cf1c60c47adf095619857696cf3209f565c03a30add46d85741f65ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1564",
+      "firstSix": "An absolute or relative increase of",
+      "sha256": "a1dbd484344b8dd3effcb9d373d735bd7d111f3dcf534030d4807776c1cd95d2"
+    },
+    "study/99s/sentence/7c1f702d4fc1610b86c4@7c1f702d4fc1610b86c4635e451849054a52d5b139af093db3f9ce33de5e62c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1566",
+      "firstSix": "Metformin was also used in the",
+      "sha256": "81b70ad74c17e45f403ba36b27c55264f1194ccb8d60c2bbf5f5f51bcfdc25c4"
+    },
+    "study/99s/sentence/bf8349f4d7b7cf88905f@bf8349f4d7b7cf88905fd6007f05c1790bceeebd56bbf79236aa512ecd1d3d63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "It is a clinically useful tool",
+      "sha256": "08d15edd6512b0fb4bd4d8034e79eae06b85de2bd5833a9b787d233fbfae86ea"
+    },
+    "study/99s/sentence/be2332983f8a05103dbc@be2332983f8a05103dbc0cca54414495d55f51eda65f0bcb28c0daf02910796d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "To confirm a diagnosis of increased",
+      "sha256": "43eb2752d4a2b2f0890dd19b9cf8811631a357265a06d78f283261bf9d66762a"
+    },
+    "study/99s/sentence/779e8bb5cd183f38af69@779e8bb5cd183f38af6917400e01699c9404e5121620f857483c5376d3fcfd08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1568",
+      "firstSix": "They also frequently have abnormalities in",
+      "sha256": "5737519aa5ceec209421257c71d88f80d1d0e8865fc06cbaabc72b97c8d9c3ae"
+    },
+    "study/99s/sentence/558ae6e2d8046c1beb82@558ae6e2d8046c1beb8227f11d032e5472f168069b250553724f907d7922fff8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "or 1 2 non-diabetes chronic illnessesa",
+      "sha256": "8fe620a9ab75bcbde8eab128e8aa6ecc6271ddb7972c804ff5333454fe50b109"
+    },
+    "study/99s/sentence/7889a78b430497b27f07@7889a78b430497b27f0744b7b25f14a81ed13ff2735f94b4dd1a60b12dc7363b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/22fad8b48742ed710564@22fad8b48742ed71056453e1b203813b6a353089e3b1c8b8e539d7f6976d294c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/53f0ecf6a0b11cc52829@53f0ecf6a0b11cc5282951fd4e49a5dea8dea8919ef816d3e94c64df11c3e93e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/9a5f5f9db24afbd72ae4@9a5f5f9db24afbd72ae46182a137b5bb3284d14f438b7d8ed11c5cc857bfebc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/52ddacdab6c768cbe7b8@52ddacdab6c768cbe7b874aff8ce51aa51abacb269b9c630ea88e1c9e9f0ad94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "dHbA1C of 8.5 correlates with an",
+      "sha256": "d0c56188275944fec3801e43f27db74bc047ee639fd55a8749b2dd541b68d15d"
+    },
+    "study/99s/sentence/f816838b06cbfdd30965@f816838b06cbfdd3096519ccbd4a3b043ab86fffb7a00132bfbe85063a344dd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Higher targets than this may result",
+      "sha256": "d8648930b287cb6b1a752e3546f5e2b9f936cd9e940e051a48d47421b65f5724"
+    },
+    "study/99s/sentence/f158a4a11567a68d94bf@f158a4a11567a68d94bffb49ed29ce424b37530efa4be0f6a31fb1f9ac31182d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Use of aspirin Low-dosage aspirin 75",
+      "sha256": "79d855e7c41a95d9bfc49f58b02cedadbdbe7c348729e1fd8b9ba9cdab02e05b"
+    },
+    "study/99s/sentence/add8905cff4ada3071ec@add8905cff4ada3071ec6db3d8b3758272bb501a07a50ea07a45a5212b064545": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "However aspirin use remains controversial for",
+      "sha256": "ef448dd164e040f17dee18a4de754f1c2700d9dae7a3e4b5b952ab4637428762"
+    },
+    "study/99s/sentence/d8f6c1352bbafae2f564@d8f6c1352bbafae2f5640b4928c1d56569c73b952d144548f807d88188ae041d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1572",
+      "firstSix": "Both the 2021 ADA and 2019",
+      "sha256": "ddaa5733cb75daa10d051ba56b6b7142d75c7f82d4227a1d6e3f9450d309083c"
+    },
+    "study/99s/sentence/7dd2b7943bb476458dd4@7dd2b7943bb476458dd4e4b894794e503ec1f34ae7034555a114a5bbc5af74c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Diabetic neuropathy is classified into distinct",
+      "sha256": "ebcaae2e5960dd527aca4546c07aef813326e7eceaca27e2aa07c228d14d0659"
+    },
+    "study/99s/sentence/930e65be412b3a76bed3@930e65be412b3a76bed3fefd86ff398bd458e0d7dd12773b6d3a5236ede94944": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Diabetic autonomic neuropathy may affect many",
+      "sha256": "fd1f2a838f803aee7edb26928bdf829bca6185657ec648c28e038e6dfec40559"
+    },
+    "study/99s/sentence/c8eec41e051537032769@c8eec41e0515370327693788a7465d6d7e39a116306cbb9a214c8ca4d7d797de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Intravitreal anti-VEGF agents bevacizumab ranibizumab and",
+      "sha256": "a8348382853eb049f89c5c60382ffc7aebb463943cfabf581620ceac3b482301"
+    },
+    "study/99s/sentence/4f7cc45bba0b538d6278@4f7cc45bba0b538d6278ac618dc833526308fc7acefca749ecf64b44dd8df25b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "The 2021 ADA Guideline recommends pregabalin",
+      "sha256": "c286ae2001fc180da3bdbfa17d92e524b8a7b953abe73e7359a0f87d45f01ecb"
+    },
+    "study/99s/sentence/642416565f06bc3cfa0d@642416565f06bc3cfa0da77b4696c0218cf0c076101d28478592c8395ce33c0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "Older patients with diabetes have lower",
+      "sha256": "bfb23d9df2822a076a3d2169b1c4f61cbfc78de927eb9aefe4b1c42457a15957"
+    },
+    "study/99s/sentence/1c36fa73daa7a3c3cd1c@1c36fa73daa7a3c3cd1c4453a041d48d0dc58b4b6506b62b5f47a83f211f7695": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "Providers should measure the A1C at",
+      "sha256": "ab4b23209869f77736f9bb89552fad836dd07dff74c4688a9b1ee8a8a21d7cfd"
+    },
+    "study/99s/sentence/88b62cece160a5e22aab@88b62cece160a5e22aab581f3f84dfb941fed1c8fbbd5a183f2de78000a697af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "However it is not appropriate for",
+      "sha256": "2e3df9fc4d1a1a464a2fed08e727fc7a253b4bcb0e5bba47ed59d37f5741e8eb"
+    },
+    "study/99s/sentence/ce42e238dfea3613b0fd@ce42e238dfea3613b0fd678d4fe41c5f5c1f00aef4e851ae393dbfd565e58dc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1575",
+      "firstSix": "There is however no convincing evidence",
+      "sha256": "9023619b9dff5e895917bb2f1a0626ffd28d4b019d8009f1917d53b40b2e79fa"
+    },
+    "study/99s/sentence/6e5c4f06d1cadd9caf4d@6e5c4f06d1cadd9caf4df780285d263839efd7fceac6300eab1d992b0d24a5dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1575",
+      "firstSix": "Thus adults with diabetes may benefit",
+      "sha256": "96cb5881b2d3f8832a5dc39e74b97ab420daed3f417afecbfdc9f2321dd4912a"
+    },
+    "study/99s/sentence/bffd783527207c39c838@bffd783527207c39c838bb60df6bb6c6121843a4aac4c295a3cdd17a8d880e77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "Given the high prevalence of CHD",
+      "sha256": "e425b1a367959cd55ec5477d9d889f34b8a12e8e5a4610120296a3387b0d73b5"
+    },
+    "study/99s/sentence/f1fc09ef6fe02d9dfd85@f1fc09ef6fe02d9dfd85105069c537ffdbb891d4a234773c656dc56076f2b266": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1579",
+      "firstSix": "Glyburide has been associated with a",
+      "sha256": "798e87ab546051d830653338073e382a2382851d9c5d2875d58efbf250e7572a"
+    },
+    "study/99s/sentence/bfcd27b68c577d780233@bfcd27b68c577d780233c79b93aeab25751876439a8e46bf7c0bb79c95683ceb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1579",
+      "firstSix": "These drugs should not be used",
+      "sha256": "e314637500fed8fade05f0bc5e0b1a1a01c0d8822dc7736356cb5354eee1ca24"
+    },
+    "study/99s/sentence/6c8a83454bc21ddeaa9c@6c8a83454bc21ddeaa9c94e8a02ef070080ec0b768f4a616c7ac27090e66be46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1579",
+      "firstSix": "Because of similar risk with use",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496"
+    },
+    "study/99s/sentence/2e51655c05ebe0c6fde3@2e51655c05ebe0c6fde392be08ac06d381fbed276baef5363a64cf1c7cbb6e52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Repaglinide should not be combined with",
+      "sha256": "c42516349b710fcef998581cf3b002e552a6d38eb79125582f69c2a53fc47a1d"
+    },
+    "study/99s/sentence/a69f020a4a2b0d7d28bc@a69f020a4a2b0d7d28bc3486d25b15ceda1ccbe6a1ebdb0aaf56aa22678560e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they can cause fluid retention",
+      "sha256": "ea6d20e8f7e9794c659cf061b12b4d292f6f12ab3f3b784d213ce06abcad8839"
+    },
+    "study/99s/sentence/ac8bf7c224f635af853a@ac8bf7c224f635af853ad6c88b1a71ee6085f33e0734b4027de4191114086eb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "No renal dose adjustment Linagliptin",
+      "sha256": "f295f207a4400ade305324169708a2452e01342dbb1bbb59ba4fa2bf1537a79b"
+    },
+    "study/99s/sentence/f5e3fc3f5c4606b3b74e@f5e3fc3f5c4606b3b74e32bd57ef40154d735d486fb3f7786b99f9f26ed8fdc9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Furthermore benefits for important CVD outcomes",
+      "sha256": "83e008d6c26c3320f23eb92eaebf11e018c5e09d4de99491552cca6dfca1e093"
+    },
+    "study/99s/sentence/150626bb3018cf77c8f2@150626bb3018cf77c8f2e868f0335d0b0acc96df435fd7da9ec5d0764fa29757": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "These agents have cardiovascular benefits in",
+      "sha256": "27cb560942d6d93bb7c72c7d6cd064681d03adc521e7196e763429d7fa91937e"
+    },
+    "study/99s/sentence/dcedfe6aef8b6e280df7@dcedfe6aef8b6e280df766b0066db5c41d9988cfb66793551a05d13aecd6b51b": {
+      "source": "guidelines/FDA-label-Jardiance-empagliflozin-Boehringer-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Precipitating conditions for diabetic ketoacidosis or",
+      "sha256": "c98ab3ca74e6bfdc94f79aaade813d4c1eedd90f571d435c0d297e5d92b7bc17"
+    },
+    "study/99s/sentence/6bb96c6b1a79e5017e42@6bb96c6b1a79e5017e42d8361744ebc91128d7c72ad446c28349b6958581ab3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "TABLE 99-15 RISK FACTORS FOR HYPOGLYCEMIA",
+      "sha256": "0ba2b5a7094bf05d97b1f17766bd0f442095a1c490ed6fd3f764fc8653a40439"
+    },
+    "study/99s/sentence/08f2c3ef177b11794632@08f2c3ef177b11794632d94bf820c8f2e1f950ca1152cb9fc1e60591fba876ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Insulin is partly cleared by the",
+      "sha256": "5e523b96feb1f3614dc82a24304f4cd1d540af091d85b377d30e7d84f791cbef"
+    },
+    "study/99s/sentence/54918c0e7951160b5d9a@54918c0e7951160b5d9ac366a3ca442260ea0b3553ace736665d09793ddda8e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1583",
+      "firstSix": "Thus a patient with diabetes may",
+      "sha256": "ace7e3699f5e245e01a82f81bd8a1015f6199420e8791f64dda37015743ce537"
+    },
+    "study/99s/sentence/20f16950259b9242d949@20f16950259b9242d9493e07287991ff78f32a57989e0270b26bbdd58297e558": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1583",
+      "firstSix": "Conversely the brain appears to adapt",
+      "sha256": "a91ef870b9016b93f21460ffd78f686b2d04a3647128ca4708e2aa9257ab3fb7"
+    },
+    "study/99s/sentence/b68613cc6546bf9b1bf4@b68613cc6546bf9b1bf45ce3ef4e3d52a3b64113b239d50b197a023dbd19fc89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "Hyperosmolar coma which occurs primarily in",
+      "sha256": "57feb48579bff3d72f25d95a2a5a86894a1c579a942aa44536dab8f07b6c4967"
+    },
+    "study/99s/sentence/b85811973c8a66eeb64e@b85811973c8a66eeb64e41bcb7d3efa8066f10d2b83ebc0eb077c2f86829ca5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "While insulin should be provided as",
+      "sha256": "1a0436a50466d9c2a936a56ccac81e5c8f1473b043cb5d6c7f07da3cea62223c"
+    },
+    "study/99s/sentence/713ba65e68ff5bc83bd8@713ba65e68ff5bc83bd8ed2ec42c680ff7b47e603a1e91cfd90dccaf87904797": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "In fact based on several observational",
+      "sha256": "f83fed7202788fc98e982700777f4dc9edd0a94adb67fedc78dcec569716398a"
+    },
+    "study/99s/sentence/1ff02c372615dc7c8ab3@1ff02c372615dc7c8ab31391a561db1c0affd3d9b8aa4a37680abb41bc620b10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "For example short-acting insulin can be",
+      "sha256": "000dde8d8fe9d6a31ae16e1d84ae3304bd49b37a00c51e40243df85034890e44"
+    },
+    "study/99s/sentence/354d0f58474b39181bad@354d0f58474b39181bade3af8aa511c54c1a8add9fb76eb3888659f92fe4aefd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage D Final days/terminal care with",
+      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "study/99s/sentence/1150c2546a0bd8a1f981@1150c2546a0bd8a1f981694255e1f27b6176adc5f12ac2002f8feec006447478": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage B Unstable/advanced disease with months",
+      "sha256": "30229cfe69367ad4f64f131c8265382ad39be5e98ab07dc5ab173346ab0779ec"
+    },
+    "study/99s/sentence/21e08bcb4fa79515abb3@21e08bcb4fa79515abb31da4581e3eebede0b5683a8f3615313fcc75c9130241": {
+      "source": "guidelines/MoH-me-health-2026-nutrition-and-diabetes-older-adults-page-26.11.2026-Hebrew.html",
+      "locator": "section: מניעה וטיפול בהיפוגליקמיה (ירידה ברמת הסוכר בדם)",
+      "firstSix": "כאשר רמת הסוכר נמוכה מ 70",
+      "sha256": "3cf7e01e1f6f67d1efdd2d7bc2e31b236f2072146e667869942b434187ca6c5a"
+    },
+    "study/99s/sentence/51cce88dd24c715ad778@51cce88dd24c715ad7786bc8a01d8ee424ed63bbdb42036ba76c5eb61fb4872c": {
+      "source": "guidelines/MoH-me-health-2026-nutrition-and-diabetes-older-adults-page-26.11.2026-Hebrew.html",
+      "locator": "section: מניעה וטיפול בהיפוגליקמיה (ירידה ברמת הסוכר בדם)",
+      "firstSix": "לאחר 15 דקות חשוב לבדוק שוב",
+      "sha256": "7c70a83c45fd508bcb2e9281c4737149cfb2cc04bfb0e4e9e8e03bb8cd332b7a"
+    },
+    "study/99s/sentence/10396f29baefe3b1a1bc@10396f29baefe3b1a1bc2f512d56be6639135119ef9364e6a82f77458d89baba": {
+      "source": "guidelines/MoH-me-health-2026-nutrition-and-diabetes-older-adults-page-26.11.2026-Hebrew.html",
+      "locator": "section: מניעה וטיפול בהיפוגליקמיה (ירידה ברמת הסוכר בדם)",
+      "firstSix": "אם היא עדיין נמוכה יש צורך",
+      "sha256": "4b2fe1266d719e87c40f5bcefddc28388f6e40c09703c3099897eda2943846bd"
+    },
+    "study/99s/sentence/bd6a04cfda7ef440095c@bd6a04cfda7ef440095c3d9e87fb7db38dabd207572dd92e56d807bfd0d48682": {
+      "source": "guidelines/MoH-me-health-2026-nutrition-and-diabetes-older-adults-page-26.11.2026-Hebrew.html",
+      "locator": "section: חשוב לדעת: היפוגליקמיה חמורה",
+      "firstSix": "במקרה של היפוגליקמיה חמורה שמלווה בחוסר",
+      "sha256": "f6fa599317dcb35b9d56bdca3a511abca960486723b8c783eb9c529bfaf34adb"
+    },
+    "study/99s/diagram/02c24a83862f5e389f81@f80298ef484cde09959068cce425f2daf4b2242a87a1d95f29f3bf79b271c1d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "Diagnostic Testing for Older Adults The",
+      "sha256": "25ee4a3eebd5f738825d571601d620d353dcab915a94b3410137e6461711063b"
+    },
+    "study/99s/diagram/02c24a83862f5e389f81@6bb71c62b80a18b89d01c7a9635dea006347479ae1252d43d9c735a396f0695a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "The ADA standards and the Endocrine",
+      "sha256": "91daada191101034ad8cc0fabd7a5215a2c0cf492b37bb7a62a624a8f77e5977"
+    },
+    "study/99s/diagram/02c24a83862f5e389f81@527cee10f0dc96fe1bcf54cfbd88ecf989c5461cf6683d3f321bc4ea2aaeaf5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "However yearly follow-up testing of people",
+      "sha256": "7f830aba9fe170adce39eed9b1c33e76f8b0b56fb12ac370253e19ba3029dd87"
+    },
+    "study/99s/diagram/5cb2ba8e65754969e63e@f5dba5aa26d084a1aed4eb9f518c619d26084b8abaabf97c2bc5036a8263a40f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "At this time unless there are",
+      "sha256": "699f58d59a85fc474504658fd9cc722dd482882a0cda55c320c43ac0e43c1b24"
+    },
+    "study/99s/diagram/5cb2ba8e65754969e63e@84c4f54f50d69757143e51b72df57c3cd67cd43263e9c6f16eb000256e1e0d3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "At this time unless there are",
+      "sha256": "699f58d59a85fc474504658fd9cc722dd482882a0cda55c320c43ac0e43c1b24"
+    },
+    "study/99s/diagram/46c9e16fb304381bc45e@adfe13cb515573995ef385194890f4ad9785b1db807848f8908e7081b29e210e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "At this time unless there are",
+      "sha256": "699f58d59a85fc474504658fd9cc722dd482882a0cda55c320c43ac0e43c1b24"
+    },
+    "study/99s/diagram/46c9e16fb304381bc45e@1615c7ed8ac2840f2ae021dd76a973edf42e93a628ac75ab228ae039f543e79b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/diagram/8d7cd5a50379e7314e1a@8d7cd5a50379e7314e1a832aa612c7b39eff6ff8ead0bfd3113920f316907ea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "If a patient has discordant results",
+      "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803"
+    },
+    "study/99s/sentence/5a4abc91a6b7a26dcdcd@5a4abc91a6b7a26dcdcd2122fa347c8fd07c73ff7e8c67991a269605fbe2d8fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1564",
+      "firstSix": "However both basal and stimulated insulin",
+      "sha256": "832377e7d663f0e84de1c1d480aa3c1400fc774258503aaeff9a761641f609a9"
+    },
+    "study/99s/sentence/085ce23a890481968cbe@085ce23a890481968cbea95387130e43a35d69e62a9872e48cf8ee3bdffa9461": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1568",
+      "firstSix": "Such complex cognitive functions are necessary",
+      "sha256": "584a98cb0682730c42f0c510e0e35380b86c25f5ac485993598508f6f7c61e7d"
+    },
+    "study/99s/sentence/9853b88d78dfa4c320e6@9853b88d78dfa4c320e6eb109c68c15fb3a23434a9e40cdaf855f62df0d2548c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1568",
+      "firstSix": "Hypoglycemia is also associated with higher",
+      "sha256": "01ca69a125842a81b370f12b13885a0f5090a9e62ab879e10a5e7805193c1651"
+    },
+    "study/99s/sentence/730f64a11b570a90e51a@730f64a11b570a90e51a1ab70c30e9fc33f0fa52897f97f44f3be869dd855f63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1568",
+      "firstSix": "Therefore both the ADA and Endocrine",
+      "sha256": "155d4fb2bb41641f884799920ceed0dc393df1788a66e9a7a97885c95ece86a4"
+    },
+    "study/99s/sentence/80bd1f38aabddb1e2cb2@80bd1f38aabddb1e2cb2411b018cccf4c9974077e15a3ba1b63fdb03e5196c48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "study/99s/sentence/3866320f01a7011f344d@3866320f01a7011f344d4fbd1f0f537b0efe19aa185ad7fba101b80fcdad707b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "study/99s/sentence/845aa3ed9c4ad92b5b81@845aa3ed9c4ad92b5b8167093f9149729f2c555d13fc1f850979bc378372d3ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "In addition to the signs seen",
+      "sha256": "04b42c52a870f13c558718228557922e793f264b043414e2a252a688b08c37e8"
+    },
+    "study/99s/sentence/cce99e711c0ccc4a9e0d@cce99e711c0ccc4a9e0ddb833493b86f47dfb75f6b0b998da12a9cc5198f6fe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "The 2021 ADA Guideline recommends pregabalin",
+      "sha256": "c286ae2001fc180da3bdbfa17d92e524b8a7b953abe73e7359a0f87d45f01ecb"
+    },
+    "study/99s/row/d293f4cf2e1d4329a2df@d293f4cf2e1d4329a2dfe8cbd19b6938679327073e45f8de48175215a2771308": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1574",
+      "firstSix": "The ADA recommends that all adults",
+      "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24"
+    },
+    "study/99s/row/3b98a411d89f087c6388@9f48291eaa09c5797783c028573cd0102d4fe7ee4ea7b686d2ed19940488a1e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they are contraindicated if the",
+      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
+    },
+    "study/99s/row/5c5ecb38db580a8ff762@33f6f5dc7f0129cbb33fe16a9af159b0377c3c53993592a0e35461557d0f9b56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "Renal dose adjustment and avoid if",
+      "sha256": "1115f9c83ba2747412a3eb76bc427c2e81e774290223449df5468fd2f51deb88"
+    },
+    "study/99s/row/3b98a411d89f087c6388@33f6f5dc7f0129cbb33fe16a9af159b0377c3c53993592a0e35461557d0f9b56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "Renal dose adjustment and avoid if",
+      "sha256": "1115f9c83ba2747412a3eb76bc427c2e81e774290223449df5468fd2f51deb88"
+    },
+    "study/99s/row/3b98a411d89f087c6388@eef21aabc9b0cceed282efb916cbbc1d93494d26100345a67e122e3fe5617dbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Use when the eGFR is 30",
+      "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09"
+    },
+    "study/99s/row/5c5ecb38db580a8ff762@5ebb0e9c9cbedae6c1f3de7e6c740d3b84e39e77c5f6b9502085dfd7f4ac72a0": {
+      "source": "guidelines/ADA-2027-S11-CKD.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "SGLT2 inhib itors should be initiated",
+      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9"
+    },
+    "study/99s/row/3b98a411d89f087c6388@5ebb0e9c9cbedae6c1f3de7e6c740d3b84e39e77c5f6b9502085dfd7f4ac72a0": {
+      "source": "guidelines/ADA-2027-S11-CKD.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "SGLT2 inhib itors should be initiated",
+      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9"
+    },
+    "study/99s/row/3b98a411d89f087c6388@9fbb9c3e2c35f046f376137a22e48b47891167f0cf6d9053f44b1b647a673661": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "These agents increase urine volume and",
+      "sha256": "24e5eb85be8760dd15dfe35dbe0fdee20aff5f2014959de82cbd7d875dbca092"
+    },
+    "study/99s/row/3b98a411d89f087c6388@fb4f9e46b1f3c926a9606eceda0a8d347386d9cbe4e0daa6edbb0155de0e73a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "There is increased risk for genital",
+      "sha256": "c5d58cebcefafbd568a2d0b42d5fa31a5d7a46178cf9f0a8fde6924ec4578c3c"
+    },
+    "study/99s/row/3b98a411d89f087c6388@70eac4ad500a6640dc183d4070ad5f6609cfaf846f702b65d18230ffc0654446": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "DKA rare in T2DM",
+      "sha256": "0ab83a9f5257cd783b630a95e345709a555256d62c4128cd99018beb3230168b"
+    },
+    "study/99s/row/3b98a411d89f087c6388@d4429c4ff5ae8b4ddfa8e50cfecd906557d4c6882105112b25624617daa49a2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "fractures canagliflozin",
+      "sha256": "689b815e5609ef238e7f11c83d913a4d00f5d184be9a3c8ecfadb3efac1b3c37"
+    },
+    "study/99s/diagram/3e8c7ba44a1636f1865f@3e8c7ba44a1636f1865febde58e3d5bc44ff5008b69bc094304e5aca676f4df1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1581",
+      "firstSix": "Long-acting agents are modified to slow",
+      "sha256": "33ccedfe0be128ab2013e28027f91d26c5fb36dea0bca577af92bc32e0436a45"
+    },
+    "study/99s/diagram/ffb2349cf0dc225e5644@ffb2349cf0dc225e56443a2916028ed2c98879854bdeb1f8a033a059d119b3d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1581",
+      "firstSix": "These long-acting insulin analogs can improve",
+      "sha256": "ce679191e7442ccb97aa23036fc00705933938f61b9270b6c08e42e31254ae9b"
+    },
+    "study/99s/diagram/594aa1a54d23645bb88f@594aa1a54d23645bb88fd7b9565b0f5fde28029375ebd686fdc424e2d92b7881": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "Doses can be adjusted in 2",
+      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7"
+    },
+    "study/99s/diagram/cd64e2b6a373a1ddc44b@72458825488f07a1c28ac643464173b861ca0cf2076d637ad468a2d3e9c3f168": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "As glucose levels are reduced insulin",
+      "sha256": "0067a38120072f1d4ee4fb41c2cbb56c3b3bdcf7e6939ae98a1bf36fe22a27bf"
+    },
+    "study/99s/diagram/cd64e2b6a373a1ddc44b@321350d3dc4363bb0f5152d4056e852ed832d8f8fa0384c47d516385a7df5243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Insulin is partly cleared by the",
+      "sha256": "5e523b96feb1f3614dc82a24304f4cd1d540af091d85b377d30e7d84f791cbef"
+    },
+    "study/99s/diagram/f542020d60a89cef1ab1@f542020d60a89cef1ab1b5069164d1620256b38c956858bf5e6f9980db45a081": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Insulin is partly cleared by the",
+      "sha256": "5e523b96feb1f3614dc82a24304f4cd1d540af091d85b377d30e7d84f791cbef"
+    },
+    "study/99s/diagram/13389c2accba48c5e646@13389c2accba48c5e64674dbfedb2ad4975678e326c0b31be2b53716ccc9ecb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1582",
+      "firstSix": "Also as doses are increased it",
+      "sha256": "2c378874927337bd8f2c6150dbb0d3b2d180b937cc7c8a56d69c73b0c7292704"
+    },
+    "study/99s/sentence/5694bbd944df6c56bee3@5694bbd944df6c56bee3d8487093b9c6c385c643ab8879dfa0d5d69aaaf9d7bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage D Final days/terminal care with",
+      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "study/99s/row/5c5ecb38db580a8ff762@9c2464dc19881746e0cf150ce2c31c593365792b45c4a659425d78f517870fe6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they are contraindicated if the",
+      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
+    },
+    "study/99s/diagram/eadf0f54c3b6af1bb60b@0057fca9f71886426962a14f16df892bc645700a7c6f24675bdb3c8e4eb114bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1581",
+      "firstSix": "For most such patients insulin should",
+      "sha256": "dd7451502a8f0adb461338a6ced2ae38a14c6229ca5f65c14678dcab7cf78c72"
+    },
+    "study/99s/diagram/eadf0f54c3b6af1bb60b@f872a731976c726cdfb641cd373b75161c7abc375611cb2424b1e1e41adbaea7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1581",
+      "firstSix": "Thus a low starting dose of",
+      "sha256": "ca56772345f19c15d20172476982ad07032365c6a8a73be9c5ea64630fabd2b5"
     },
     "study/30s/sentence/01e84433b7afebf74a61@01e84433b7afebf74a616cbca7775ef36f3a966a589343145e344a9e5f826962": {
       "source": "Hazzard 8e",
@@ -368650,8 +369118,8 @@
       "issue": "caveats-2512/s6/98s"
     },
     "study/99s": {
-      "issue": "prose-2512/s5/99s",
-      "change": "b79f0ded96c12cb4b81dd6253bcaa554cd64f142ade2f41b66c11aeed212f63e"
+      "issue": "prose-2512/s7/99s",
+      "change": "60bab0dfa825eba2e49cd724c8e159b5c6aab672346955707a4188833799c650"
     },
     "study/9s": {
       "issue": "prose-2512/s4/9s",
