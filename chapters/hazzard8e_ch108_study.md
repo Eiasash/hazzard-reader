@@ -282,23 +282,18 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 65 years or older | From this age the risk of severe or fatal influenza is higher. So treat without waiting for the test result. Someone admitted with influenza gets oseltamivir as soon as possible. | — |
-| Over 95% | Sensitivity of reverse transcriptase polymerase chain reaction (RT-PCR) for influenza. In older adults a rapid antigen test may catch as few as 20%. So a negative rapid test does not rule out influenza. | — |
-| 1 to 4 days | Incubation of influenza, typically 2 days. The patient is contagious from 1 day before the symptoms. Adults shed the virus for 5 or 6 days. | — |
-| 3 to 5 days | Incubation of respiratory syncytial virus (RSV). Adults shed it for 3 to 6 days. | — |
-| About 5 days | Incubation of COVID. In older adults it is typically 7 days. Shedding from the throat is highest at the start of infection. | — |
-| 7 days | Frailty on the Clinical Frailty Scale (CFS) was linked to death within this time in adults hospitalized with COVID. | — |
-| ≤48 h; 7 d | Ideal oseltamivir treatment window; post-exposure prophylaxis duration | — |
-| 75 mg | Adult dose of oseltamivir. Give it twice a day for 5 days to treat, or once a day to prevent. | — |
-| CrCl >30–60; >10–30 mL/min | Oseltamivir treatment by creatinine clearance (CrCl): 30 mg twice daily (>30–60) or once daily (>10–30) | — |
-| 40 mg (20–<80 kg) / 80 mg (≥80 kg) | Single oral baloxavir dose for influenza (≤48 h, age ≥5 y) | — |
-| ≤5 d; 300/100 mg twice daily × 5 d | Nirmatrelvir–ritonavir COVID-19 dose (strong cytochrome P450 3A inhibitor) | — |
-| eGFR 30–<60; <30 mL/min | Nirmatrelvir–ritonavir by estimated glomerular filtration rate (eGFR): 150/100 mg twice daily; 300/100 day 1 then 150/100 once daily | — |
-| ≤7 d; 200 mg d1, 100 mg/d | Remdesivir IV COVID-19 (3 d outpatient; no renal adjustment) | — |
-| 4 times the antigen | High-dose influenza vaccine compared with the standard dose. It improves outcomes in older adults. | — |
-| ≥60 y (1 dose); ≥75 y (2/y) | Israel: single RSV vaccine dose from 60 by shared decision (18–59 if at risk); COVID-19 2 doses a year, 6 months apart, from 75 (also ≥65 in institutions) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| When to treat influenza | From age 65, do not wait for the test result: the risk of severe disease is higher.<br>Now: also after 48 hours in anyone hospitalized, severely ill or getting worse. | <span class="study-source-link">IDSA 2019, Harrison 22e, p. 1550</span> |
+| Prophylaxis after influenza exposure | Oseltamivir is an option alongside vaccination.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a></span> · <span class="exam-chip">2024</span> |
+| Oseltamivir adult dose | 75 mg twice a day for 5 days to treat, or once a day to prevent.<br>The dose is adjusted in renal insufficiency. | <span class="study-source-link">Harrison 22e, p. 1487, p. 1488</span> · <span class="exam-chip">2024</span> |
+| Influenza outbreak in a nursing home | Give oseltamivir or zanamivir to exposed residents, vaccinated or not.<br>At least 2 weeks, and until 1 week after the last case. | <span class="study-source-link">CDC, 2026</span> |
+| Testing for influenza | RT-PCR is over 95% sensitive.<br>A rapid antigen test may catch as few as 20%.<br>So a negative rapid test does not rule out influenza. | <span class="study-source-link">p. 1733, p. 1735</span> |
+| Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions. | <span class="study-source-link">Harrison 22e, p. 1542</span> |
+| RSV vaccine in Israel | One dose from age 60 by shared decision, and for younger adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
+| COVID vaccine in Israel | From age 75: two doses a year, 6 months apart. | <span class="study-source-link">MoH, November 2026</span> |
+| High-dose influenza vaccine | It has 4 times the antigen of the standard dose.<br>Enhanced vaccines work better in older adults. | <span class="study-source-link">p. 1734, p. 1735</span> |
+| Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days.<br>In older adults it is typically 7 days. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>

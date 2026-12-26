@@ -272,18 +272,19 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 11.6 vs 8.9 mo | Median survival in metastatic non-small-cell lung cancer (NSCLC), early palliative vs usual care (Temel trial) | 2026 |
-| 0–10 (5 items) | Pain Assessment in Advanced Dementia (PAINAD) observational score when self-report fails | 2023 |
-| Oxygen saturation (SpO2) ≤88% | Resting cutoff for long-term oxygen in chronic obstructive pulmonary disease (COPD), or arterial oxygen pressure (PaO2) ≤55 mm Hg [<a href="?chapter=81#p1256">p. 1256</a>]. Cutoff is SpO2 ≤89% (PaO2 ≤59 mm Hg) with heart failure, cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit >55%) [<a href="?chapter=81#p1256">p. 1256</a>]. | 2022 |
-| 41%–94% | Constipation in opioid users, their commonest gut effect [<a href="?chapter=87#p1377">p. 1377</a>]. Start a laxative with every opioid [<a href="?chapter=69#p1075">p. 1075</a>]. Ask about constipation routinely [<a href="?chapter=87#p1355">p. 1355</a>]. | 2021 |
-| >30 days | Hospice enrollment after which the highest-quality outcomes tend to occur | — |
-| 3–5x | Clinicians tend to overestimate survival by this factor; prognostic indices may improve estimates | — |
-| 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
-| -17% | Average agitation reduction in one nursing-home dementia trial of stepwise analgesia (acetaminophen, then opioids) | — |
-| 6–12 mo | High mortality window in end-stage frailty (4–5 criteria) with low albumin/cholesterol | — |
-| 17% / 7% | In-hospital cardiopulmonary resuscitation (CPR) over 65: survive to discharge / discharged home | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Early palliative care in lung cancer | Metastatic non-small-cell cancer: median survival 11.6 months with early palliative care, 8.9 with usual care. | <span class="study-source-link">Temel 2010</span> · <span class="exam-chip">2026</span> |
+| Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
+| Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis: 89% or 59 mmHg. | <span class="study-source-link"><a href="?chapter=67#p1256">p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Feeding a dying patient in Israel | Dying: life expectancy of at most 6 months. Final stage: at most 2 weeks.<br>Food and fluids are given unless medically contraindicated. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
+| Constipation with opioids | It occurs in 41% to 94% of users.<br>Start a laxative with every opioid, and ask about constipation routinely. | <span class="study-source-link"><a href="?chapter=67#p1377">p. 1377</a>, <a href="?chapter=67#p1075">p. 1075</a>, <a href="?chapter=67#p1355">p. 1355</a></span> · <span class="exam-chip">2021</span> |
+| End-stage frailty | With 4 or 5 criteria and low albumin or cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1048">p. 1048</a></span> |
+| Resuscitation in hospital after 65 | 17% survive to discharge, and 7% are discharged home. | <span class="study-source-link"><a href="?chapter=67#p1053">p. 1053</a></span> |
+| Best time in hospice | The highest-quality outcomes tend to occur after more than 30 days. | <span class="study-source-link"><a href="?chapter=67#p1046">p. 1046</a></span> |
+| Survival estimates by clinicians | They tend to overestimate survival 3 to 5 times. Prognostic indices may do better. | <span class="study-source-link"><a href="?chapter=67#p1051">p. 1051</a></span> |
+| Surprise question | Would a death in the next year surprise you? If not, discuss the goals of care. | <span class="study-source-link"><a href="?chapter=67#p1052">p. 1052</a></span> |
+| Pain treatment for agitation | In one nursing-home dementia trial, stepwise analgesia cut agitation by 17% on average. | <span class="study-source-link">Husebo, BMJ, 2011</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, pp. 1071, 1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, pp. 1355, 1377</a>; Temel 2010; Husebo 2011 (BMJ); Warden 2003 (PAINAD)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
