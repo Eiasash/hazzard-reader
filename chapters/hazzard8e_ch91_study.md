@@ -354,22 +354,19 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| About 85% | The share of Lambert–Eaton myasthenic syndrome (LEMS) patients with P/Q-type calcium-channel antibodies. In paraneoplastic cases it is virtually all<span class="study-source-link"> (Harrison 22e, Chap. 459)</span>. |
-| 20% / 24% | Lung cancer deaths cut by low-dose computed tomography (LDCT) screening: National Lung Screening Trial (NLST) / NELSON (men) | — |
-| 25% / <1% | The share of NLST participants aged 65 to 74, and aged 75 or older. |
-| 71 years / 75% | Median age at diagnosis / share diagnosed at stage III or IV | — |
-| 55–80 yr; 30 pack-years; yearly | Hazzard: LDCT screening for current smokers or those who quit ≤15 years ago | — |
-| 60–74 yr; ≥20 pack-years; every two years | Israel: LDCT screening in the health basket for current smokers or those who quit ≤15 years ago | — |
-| >92% | Local control with stereotactic body radiotherapy in medically inoperable early non–small-cell lung cancer (NSCLC) | — |
-| 10 mg/kg every 2 weeks × 12 months | Consolidation durvalumab after concurrent chemoradiation, unresectable stage III NSCLC (PACIFIC) | — |
-| PD-L1 ≥50% | Programmed death-ligand 1 level for single-agent pembrolizumab in driver-negative metastatic NSCLC | — |
-| ≥70 yr | Subgroups: concurrent chemoradiation still helps select fit patients; weekly nab-paclitaxel with carboplatin gave longer survival (19.9 vs 10.4 months) | — |
-| >3 / <3 months | Small-cell lung cancer that comes back after more than 3 months is sensitive, and before 3 months it is resistant. A sensitive relapse gets platinum and etoposide again. |
-| 5.4% | 3-year survival gain from prophylactic cranial irradiation in limited-stage small-cell lung cancer | — |
-| 11.6 vs 8.9 months | Median survival, early palliative care vs standard care (Temel) | — |
-| 69% | Patients on palliative chemotherapy who did not understand it was very unlikely to cure | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Lambert-Eaton syndrome | Proximal weakness, depressed reflexes, dry mouth and orthostasis, with small-cell lung cancer.<br>About 85% have P/Q-type calcium-channel antibodies. | <span class="study-source-link">Harrison 22e, Chap. 459</span> · <span class="exam-chip">2026</span> |
+| Treatment in old age | Age alone does not rule out chemotherapy. Fit patients get 4 to 6 cycles of a platinum doublet.<br>From 70, concurrent chemoradiation still helps selected fit patients. | <span class="study-source-link">p. 1427, p. 1431</span> |
+| Screening with low-dose CT | Now in Israel: 60 to 74 with 20 pack-years, every two years.<br>Book: yearly at 55 to 80 with 30 pack-years.<br>Both: current smokers, or quit 15 years ago or less. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a>, MOH circular 1/2026</span> |
+| Early palliative care | Median survival 11.6 against 8.9 months with standard care.<br>69% on palliative chemotherapy did not understand it was very unlikely to cure. | <span class="study-source-link">p. 1432, p. 1433</span> |
+| Early stage, not operable | Stereotactic body radiotherapy: local control over 92%.<br>Fit patients get lobectomy. Now: a limited resection for a small peripheral node-negative tumor. | <span class="study-source-link"><a href="?chapter=91#p1425">p. 1425</a>, Altorki, NEJM 2023</span> |
+| Durvalumab in stage III | After concurrent chemoradiation: 10 mg/kg every 2 weeks for 12 months. | <span class="study-source-link"><a href="?chapter=91#p1427">p. 1427</a></span> |
+| Pembrolizumab alone | For metastatic non-small-cell cancer without a driver: PD-L1 of 50% or more. | <span class="study-source-link"><a href="?chapter=91#p1430">p. 1430</a></span> |
+| Relapse of small-cell cancer | After more than 3 months it is sensitive: give platinum and etoposide again.<br>Before 3 months it is resistant. Now: tarlatamab. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a>, Mountzios, NEJM 2025</span> |
+| Cranial irradiation | Limited-stage small-cell cancer: 3-year survival gain of 5.4%. Late cognitive decline is a concern. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a></span> |
+| Screening trial results | NLST cut lung cancer deaths by 20%, and NELSON by 24% in men.<br>In NLST, 25% were aged 65 to 74, and under 1% were 75 or older. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
+| Age and stage at diagnosis | Median age 71 years. About 75% are already stage III or IV. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a>; Harrison 22e, Chap. 459; Ministry of Health national screening programs, 2025; Maya et al. <em>Lung Cancer</em> 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c74de0a0c671ce548b7cd01d">Asked 1x · 2026</a></p>

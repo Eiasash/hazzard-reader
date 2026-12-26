@@ -196,7 +196,7 @@ Most daily care for older adults with MCC comes from **informal caregivers**, me
 
 Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient.
 
-Almost half of caregivers were not asked during routine visits whether they needed help managing care. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
+Almost half of caregivers were not asked during routine visits whether they needed help managing care. The National Academies advise: identify, assess and support them. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
 
 Follow three practical steps to partner effectively with caregivers:
 
@@ -276,21 +276,15 @@ Programs succeed best when integrated into existing health systems and targeted 
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 1 in 3 | Adults worldwide with more than one chronic condition | — |
-| 1 year or more | How long a condition must last to count as chronic, while it needs ongoing care or limits daily activities. |
-| ≥ 2 conditions | Diagnostic threshold defining multiple chronic conditions (MCC) | — |
-| > 4 drugs | Medication count threshold where injurious fall risk increases | — |
-| 5 or more drugs | Polypharmacy. About 50% of adults 65 or older take more than 5 regular medicines. In long-term care, up to 91% take 5 or more. |
-| 20%–79% | Older adults taking at least one potentially inappropriate medication | — |
-| 10 questions | What the Medication Appropriateness Index (MAI) asks about each medicine. |
-| 12 drugs / 19 doses | The daily regimen that single-disease guidelines gave one woman with 5 chronic conditions. |
-| 2–3 years | How long blood pressure treatment takes to give clinical benefit. |
-| About 10 years | How long many cancer screenings take to give clinical benefit. |
-| 1–2, 2–5, 6–10, 10+ years | Prognostic time horizons for weighing treatment lag time | — |
-| 1% ARR (50% RRR) | A fall in risk from 2% to 1%. Base decisions on the absolute risk reduction (ARR), not the relative one (RRR). |
-| About 40% | The share of older adults who report some treatment burden. Health tasks take about 2 hours a day, and each health care visit another 2. |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Time until a treatment helps | Blood pressure treatment: 2 to 3 years. Many cancer screenings: about 10 years.<br>Set it against life expectancy: 1 to 2, 2 to 5, 6 to 10, or over 10 years. | <span class="study-source-link"><a href="?chapter=41#p613">p. 613</a></span> |
+| Number of drugs | Above 4, the risk of injurious falls increases.<br>Polypharmacy is 5 or more regular drugs.<br>In long-term care, up to 91% take 5 or more. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
+| Absolute or relative risk | A fall from 2% to 1% is 1% absolute and 50% relative.<br>Base decisions on the absolute one. | <span class="study-source-link"><a href="?chapter=41#p611">p. 611</a></span> |
+| Checking the drug list | 20% to 79% of older adults take at least one potentially inappropriate medication.<br>The Medication Appropriateness Index asks 10 questions about each medicine. | <span class="study-source-link">p. 610, p. 611</span> |
+| Treatment burden | About 40% of older adults report some.<br>Health tasks take about 2 hours a day, and each visit another 2. | <span class="study-source-link"><a href="?chapter=41#p613">p. 613</a></span> |
+| Multimorbidity | 2 or more chronic conditions at the same time.<br>Chronic means 1 year or more, with ongoing care or limits in daily activities.<br>Worldwide, 1 in 3 adults has it. | <span class="study-source-link">p. 606, p. 607</span> |
+| Guidelines added up | One woman with 5 chronic conditions: 12 drugs, 19 doses a day. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard pp. 605–614</a></p>
 

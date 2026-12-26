@@ -389,7 +389,7 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Screening mammography | After 75, no trial shows that it lowers mortality. Consider it if the patient has at least 10 years to live and wants treatment.<br>Israel: every 2 years at 50 to 74, for average risk. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a>, Ministry of Health, 2026</span> · <span class="exam-chip">2020</span> |
+| Screening mammography | After 75, no trial shows that it lowers mortality. Consider it if the patient has more than 10 years to live and wants treatment.<br>Israel: every 2 years at 50 to 74, for average risk. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a>, Ministry of Health, 2026</span> · <span class="exam-chip">2020</span> |
 | Drug and the organ it harms | Cyclophosphamide: the bladder. Keep the patient well hydrated, and mesna may prevent severe cystitis.<br>Trastuzumab: the heart, most often with an anthracycline. | <span class="study-source-link"><a href="?chapter=89#p1404">p. 1404</a></span> · <span class="exam-chip">2025, 2026</span> |
 | A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
 | When axillary staging may be omitted | Age 70 or older, clinically node-negative, ER-positive tumor of 2 cm or less.<br>With at least 5 years of endocrine therapy. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
