@@ -82,19 +82,21 @@ The University of Alabama at Birmingham (UAB) Life-Space Assessment tracks actua
 
 Standardized scales create a shared language across basic and instrumental activities of daily living (IADLs).
 
-<span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>The Barthel Index scores what the patient **can do**. The Functional Independence Measure (FIM) scores the **burden of care**: how much help another person gives.
+<span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>**Exam:** The Barthel Index describes what a patient “can do.” The Functional Independence Measure (FIM) describes the **burden of care** by recording the type and amount of help needed.
+
+**Now:** Score the Barthel Index from the patient’s actual performance. Someone who needs supervision is not fully independent.
 
 **Easily confused: Barthel Index or FIM**
 
 | Deciding feature | Barthel | FIM |
 |---|---|---|
-| **Measures** | What the patient can do. | The burden of care: type and amount of help. |
+| **What to record** | What the patient actually does, including any verbal or physical help. | The type and amount of help needed for each task. |
 | **Came first** | Yes, the older scale. | Built later to fix the Barthel's weaknesses. |
 | **Items** | 10 daily tasks from feeding to stairs, none cognitive. | 18: 13 motor, 5 cognitive. |
 | **Scoring and range** | 0, 5, 10, or 15 per item; total 0–100 (100 = full independence; also 0–20) | 1 (total help) to 7 (complete independence); total 18–126 (motor 13–91, cognitive 5–35) |
 | **Reliability, response to change** | Simple, but less responsive. | Highest, also against the Katz Index. |
 
-<p class="section-sources">Sources: Cournan, Rehabil Nurs 2011, pp. 112–113; <a href="?chapter=50#p743">Hazzard Ch. 50 p. 743</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 2, pp. 12–13; IRF-PAI Training Manual 2012, p. H-2</p>
+<p class="section-sources">Sources: Cournan, Rehabil Nurs 2011, pp. 112–113; Barthel Index scoring guidelines, Acta Medica Philippina 2024, Appendix A, PDF p. 10; <a href="?chapter=50#p743">Hazzard Ch. 50 p. 743</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 2, pp. 12–13; IRF-PAI Training Manual 2012, p. H-2</p>
 
 **Hazzard Table 50-2** compares mobility measures. Its FIM row prints **0–7** per item. [<a href="?chapter=50#p743">p. 743</a>]
 

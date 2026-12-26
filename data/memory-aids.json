@@ -2892,7 +2892,7 @@
           {
             "title": "",
             "items": [
-              "Adverse events cluster in the first 1–2 months after admission. Every transfer to hospital brings a risk of delirium and deconditioning.",
+              "Adverse events cluster in the first 1 to 2 months after admission. Every transfer to hospital brings a risk of delirium and deconditioning.",
               "The INTERACT program (Interventions to Reduce Acute Care Transfers) works by early detection, care on site and advance planning.",
               "A resident who becomes unable to eat or drink is an alert sign, like abnormal vital signs."
             ]
@@ -2920,7 +2920,7 @@
       },
       {
         "title": "Ministry of Health functional status authority",
-        "mnemonic": "Acute Decline? Don't Sign — Only the District Signs the Code",
+        "mnemonic": "Acute Decline? Don't Sign — Only the District Signs the Code.",
         "source": "Israel Ministry of Health (MoH), Geriatrics Division Procedure 0.2.1 (Definitions, Ed. 5, 01.11.2019); Medical Administration Circular 26/2010 (Functional Status Determination in General Hospitals, 20.10.2010)",
         "groups": [
           {
@@ -3026,7 +3026,7 @@
       },
       {
         "title": "Israeli long-term care financing Code",
-        "mnemonic": "Welfare for Frail, Code for Nursing, Health Funds for Rehabilitation",
+        "mnemonic": "Welfare for Frail, Code for Nursing, Health Funds for Rehabilitation.",
         "source": "CBS 344/2026 (01.11.2026, end-2025 data); State Comptroller Population Aging Report (June 2026); Myers-JDC-Brookdale Yearbook 2025 (2022–2023 bed data); Israel Ministry of Health (MoH) Circulars 20/2009 (17.06.2009), 8/2018 (21.03.2018, effective 08.04.2018), Procedure 0.4.4 (Ed. 3, 01.08.2019), and HMO Supervision Circular 2/2026 (23.09.2026, effective 01.04.2026, §3 updating 04/2022)",
         "groups": [
           {
@@ -4063,7 +4063,7 @@
             "title": "",
             "items": [
               "Ministry of Health Circular 3/2013 mandates review at new prescriptions, renewals, and discharge, recommends annual review, and covers over-the-counter drugs and supplements.",
-              "Taking ≥6 regular drugs, recurrent falls, or new unexplained functional decline are indications for a National Health Basket geriatric consultation via family physician referral."
+              "Six or more regular drugs, repeated falls or a new unexplained decline: the family physician can refer to a geriatrician, within the health basket."
             ]
           }
         ],
@@ -5519,7 +5519,7 @@
     "30s": [
       {
         "title": "Aging body composition",
-        "mnemonic": "Stable scale, shrinking muscle",
+        "mnemonic": "Stable scale, shrinking muscle.",
         "page": "405–409",
         "groups": [
           {
@@ -5536,7 +5536,7 @@
       },
       {
         "title": "MEALS ON WHEELS causes",
-        "mnemonic": "Empty plate? Roll out MEALS ON WHEELS",
+        "mnemonic": "Empty plate? Roll out MEALS ON WHEELS.",
         "page": "409–410, 422",
         "groups": [
           {
@@ -5560,7 +5560,7 @@
       },
       {
         "title": "BMI mortality curve",
-        "mnemonic": "J-shaped weight: cushion over sixty-five, danger under nineteen",
+        "mnemonic": "J-shaped weight: cushion in old age, danger under nineteen.",
         "page": "411–412",
         "groups": [
           {
@@ -5577,7 +5577,7 @@
       },
       {
         "title": "Sarcopenic obesity harms",
-        "mnemonic": "Diet alone drains bone and brawn",
+        "mnemonic": "Diet alone drains bone and brawn.",
         "page": "413–414",
         "groups": [
           {
@@ -5585,7 +5585,7 @@
             "items": [
               "Obesity raises the risk of urinary incontinence. Asked in 2021.",
               "Sarcopenic obesity (heavy frame, little muscle) carries an especially high risk of disability. Dieting alone strips muscle and bone.",
-              "Pair 1100–1300 kcal/day and ≥1.0 g/kg protein with endurance plus resistance exercise, losing ≤0.9 kg a week toward about 10%."
+              "Give 1100 to 1300 kcal a day with at least 1.0 g/kg of protein, and add endurance and resistance exercise."
             ]
           }
         ],
@@ -5601,14 +5601,15 @@
       },
       {
         "title": "Macronutrient and fluid needs",
-        "mnemonic": "Calories shrink with age; protein holds firm",
+        "mnemonic": "Calories shrink with age; protein holds firm.",
         "page": "414–418",
         "groups": [
           {
             "title": "",
             "items": [
               "Energy needs fall up to 33% while micronutrient needs fall less, so every meal must be nutrient dense.",
-              "Keep fat ≥10% (fat-soluble vitamins), carbohydrate ≥50–100 g/day (no ketosis), water ~30 mL/kg/day, fiber 20–35 g/day."
+              "Keep fat at 10% or more, because it carries the fat-soluble vitamins. At least 50 to 100 g of carbohydrate a day prevents ketosis.",
+              "Aim for about 30 mL/kg of water a day. Aim for 20 to 35 g of fiber a day."
             ]
           }
         ],
@@ -5618,7 +5619,7 @@
       },
       {
         "title": "Vitamin and mineral supplements",
-        "mnemonic": "No gap, no pill: excess vitamins bite back",
+        "mnemonic": "No gap, no pill: excess vitamins bite back.",
         "page": "418, 420–421",
         "groups": [
           {
@@ -5635,7 +5636,7 @@
       },
       {
         "title": "B12 folate and D",
-        "mnemonic": "Folate hides vitamin B12 anemia while nerves quietly fail",
+        "mnemonic": "Folate hides vitamin B12 anemia while nerves quietly fail.",
         "page": "419–421",
         "groups": [
           {
@@ -5677,7 +5678,7 @@
       },
       {
         "title": "Malnutrition diagnostic criteria",
-        "mnemonic": "Starvation feeds, cachexia fights — two of six diagnose it",
+        "mnemonic": "Starvation feeds, cachexia fights — two signs diagnose it.",
         "page": "424–426",
         "groups": [
           {
@@ -5748,7 +5749,7 @@
       },
       {
         "title": "AGS nutrition Choosing Wisely",
-        "mnemonic": "Hands and drug review beat tubes and shakes",
+        "mnemonic": "Hands and drug review beat tubes and shakes.",
         "groups": [
           {
             "title": "",
@@ -5771,7 +5772,7 @@
       },
       {
         "title": "Enteral nutrition basics",
-        "mnemonic": "If the gut works, feed the tube — not the lungs",
+        "mnemonic": "If the gut works, feed the tube — not the lungs.",
         "page": "406, 429–432",
         "groups": [
           {
@@ -5789,7 +5790,7 @@
       },
       {
         "title": "Refeeding syndrome",
-        "mnemonic": "Refeeding feeds the cell, starves the blood",
+        "mnemonic": "Refeeding feeds the cell, starves the blood.",
         "page": "431–432, 434",
         "groups": [
           {
@@ -5842,7 +5843,7 @@
       },
       {
         "title": "Condition-specific nutrition",
-        "mnemonic": "Oral sips lift hip and lung; kind hands feed dementia",
+        "mnemonic": "Oral sips lift hip and lung; kind hands feed dementia.",
         "page": "435",
         "groups": [
           {
@@ -6285,7 +6286,7 @@
           {
             "title": "",
             "items": [
-              "Relieve the denture or stop the suspect drug, and then biopsy any lesion that has not healed after 2–3 weeks.",
+              "Relieve the denture or stop the suspect drug, and then biopsy any lesion that has not healed after 2 to 3 weeks.",
               "Jaw osteonecrosis is rare with osteoporosis doses. The risk is highest with high cancer doses plus a tooth extraction.",
               "Check the teeth before any bone-modifying therapy."
             ]
@@ -13733,7 +13734,7 @@
           {
             "title": "",
             "items": [
-              "Stage I has 1–2 focal lesions in the cortex. Stage II has 3 lesions or more, with superficial spread.",
+              "Stage I has 1 or 2 focal lesions in the cortex. Stage II has 3 lesions or more, with superficial spread.",
               "Stage III reaches the hippocampus and the medial temporal lobe. Stage IV fills the cortex, brainstem, cerebellum and spinal cord."
             ]
           }
@@ -13956,8 +13957,8 @@
           {
             "title": "",
             "items": [
-              "Late-onset schizophrenia begins at ages 40–60, mostly in women. The positive symptoms are generally milder, and lower doses are usually enough.",
-              "Delusional disorder starts later in women (60–69) than in men (40–49). Antipsychotics are the only treatment that experts recommend.",
+              "Late-onset schizophrenia begins at ages 40 to 60, mostly in women. The positive symptoms are generally milder, and lower doses are usually enough.",
+              "Delusional disorder starts later in women, at 60 to 69, than in men, at 40 to 49. Antipsychotics are the only treatment that experts recommend.",
               "About 41% of patients with Alzheimer disease develop psychosis, often a misidentification or a delusion of theft. Lewy body disease brings visual hallucinations, and severe reactions even to quetiapine."
             ]
           }
@@ -14064,7 +14065,7 @@
       },
       {
         "title": "Substance misuse and withdrawal",
-        "mnemonic": "Treat Withdrawal with a LOT: Lorazepam, Oxazepam, Temazepam",
+        "mnemonic": "Treat Withdrawal with a LOT: Lorazepam, Oxazepam, Temazepam.",
         "page": "1036–1038",
         "groups": [
           {
@@ -14117,7 +14118,7 @@
       },
       {
         "title": "מגורים ובדידות בישראל",
-        "mnemonic": "לבד בדירה אינו בודד בנפש",
+        "mnemonic": "לבד בדירה אינו בודד בנפש.",
         "page": "",
         "groups": [
           {
@@ -14136,7 +14137,7 @@
     "67s": [
       {
         "title": "Palliative care vs hospice",
-        "mnemonic": "Palliative partners with cure; hospice honors limited time",
+        "mnemonic": "Palliative partners with cure; hospice honors limited time.",
         "page": "1045",
         "groups": [
           {
@@ -14177,7 +14178,7 @@
       },
       {
         "title": "Dementia pain and PAINAD",
-        "mnemonic": "Triggers first, tablets last; PAINAD spots silent pain",
+        "mnemonic": "Triggers first, tablets last; PAINAD spots silent pain.",
         "page": "1047–1048",
         "groups": [
           {
@@ -14206,7 +14207,7 @@
       },
       {
         "title": "Advanced dementia comfort care",
-        "mnemonic": "Hands feed, tubes harm; comfort first in pneumonia",
+        "mnemonic": "Hands feed, tubes harm; comfort first in pneumonia.",
         "page": "1048",
         "groups": [
           {
@@ -14269,7 +14270,7 @@
       },
       {
         "title": "Three-step prognostication",
-        "mnemonic": "Doctors guess high three-to-fivefold: share ranges, listen in silence",
+        "mnemonic": "Doctors guess high three-to-fivefold: share ranges, listen in silence.",
         "page": "1050–1052",
         "groups": [
           {
@@ -14286,7 +14287,7 @@
       },
       {
         "title": "Advance care planning",
-        "mnemonic": "No surprise at one year? Proxy who, will what, order now",
+        "mnemonic": "No surprise at one year? Proxy who, will what, order now.",
         "page": "1052–1053",
         "groups": [
           {
@@ -14303,7 +14304,7 @@
       },
       {
         "title": "ICARE code and FICA",
-        "mnemonic": "ICARE aligns code goals; FICA finds total pain",
+        "mnemonic": "ICARE aligns code goals; FICA finds total pain.",
         "page": "1053",
         "groups": [
           {
@@ -14319,7 +14320,7 @@
       },
       {
         "title": "Terminal secretions and dyspnea",
-        "mnemonic": "Fan the face, laxative with every opioid, reassure the rattle",
+        "mnemonic": "Fan the face, laxative with every opioid, reassure the rattle.",
         "groups": [
           {
             "title": "",
@@ -14335,7 +14336,7 @@
       },
       {
         "title": "IPF palliative care",
-        "mnemonic": "Antifibrotics slow the fall, not old scars; palliate early",
+        "mnemonic": "Antifibrotics slow the fall, not old scars; palliate early.",
         "groups": [
           {
             "title": "",
@@ -14699,7 +14700,7 @@
       },
       {
         "title": "Fatigue diagnostic workup",
-        "mnemonic": "Trace the day, check the heart, screen the mood",
+        "mnemonic": "Trace the day, check the heart, screen the mood.",
         "page": "1073",
         "groups": [
           {
@@ -17009,7 +17010,7 @@
             "title": "",
             "items": [
               "With partial dependence in daily activities, start above 160. Aim for 140 to 150.",
-              "With marked dependence and cognitive decline, decide for each patient. In dementia aim for about 140–150/70–80, and check the standing pressure."
+              "With marked dependence and cognitive decline, decide for each patient. In dementia aim for about 140 to 150 over 70 to 80, and check the standing pressure."
             ]
           }
         ],
@@ -19622,7 +19623,7 @@
             "title": "",
             "items": [
               "Health basket: average-risk women every two years at 50 to 74. Yearly from 40 with an affected first-degree relative or benign breast disease.",
-              "Chase suspicious screens: in 2020–2021 only 42.1% started work-up within 2 weeks (target 90%)."
+              "Follow up a suspicious screen. In the Israeli program only 42.1% of these women began the workup in time. The target is at least 90%."
             ]
           }
         ],
@@ -22348,7 +22349,7 @@
             "title": "",
             "items": [
               "Two weeks without methotrexate after the flu vaccine may improve the response. The exam also accepted no change. Asked in 2024.",
-              "CONSIDER = Comorbidities, Opportunistic infections, Novel presentation, Screening, Immunization, Drug dosing, Evaluate, Remaining lifespan.",
+              "CONSIDER stands for Comorbidities, Opportunistic infections, Novel presentation, Screening, Immunization, Drug dosing, Evaluate and Remaining lifespan.",
               "Trap: avoid all live vaccines during biologic therapy."
             ]
           }
