@@ -69,7 +69,7 @@ Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional coloni
 
 Expect severe distension and failure to pass flatus or stool, though some have only mild distension. On the film the **cecum measures 10 cm or more**. Air in the rectum implies that nothing blocks the colon, but a plain film cannot always tell a blockage from Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>. Peritoneal signs mean a complication.
 
-Constipation, Parkinson disease, long-term neuroleptics and low potassium also go with sigmoid volvulus. So imaging decides. A plain film shows sigmoid volvulus in only 60% of patients: **CT** is preferred. Before you call it Ogilvie syndrome, exclude a blockage: a plain film cannot always do that<span class="study-source-link"> (ASGE, 2020)</span>.
+Constipation, Parkinson disease, long-term neuroleptics and low potassium also go with sigmoid volvulus. So imaging decides. A plain film shows sigmoid volvulus in only 60% of patients: **CT** is preferred. Exclude a blockage before you call it Ogilvie syndrome<span class="study-source-link"> (ASGE, 2020)</span>.
 
 **Exam:** sudden severe pain and vomiting after a hip replacement, without peritoneal signs, was **Ogilvie syndrome**, not volvulus. The film showed a widely gassy colon, not one huge loop.
 

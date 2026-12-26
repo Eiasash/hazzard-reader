@@ -463554,20 +463554,6 @@
       "firstSix": "NONPHARMACOLOGIC MANAGEMENT Nonpharmacologic treatments for constipation",
       "sha256": "65da535ab6644a42a79bf24f8f717dc2ecc398f2011ebc4424129826166eb4af"
     },
-    "study/87s/sentence/ff6048764d8938e96d62@ff6048764d8938e96d62f3f72ba4a467cd8ad9dbedf9d9fbbbed3fe47c572712": {
-      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Risk of spontaneous perforation is estimated",
-      "sha256": "2622724ff303c436ce65ebeef9f867b00d1948e793c954812a9a9dd109823f62",
-      "also": [
-        {
-          "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "Plain-film abdominal radiography is usually sufficient",
-          "sha256": "f7936605fed97165b8aaa0f0f194f2e2fdcc332f90e9904e5609b8aec76b8a66"
-        }
-      ]
-    },
     "study/87s/row/64c89f869e41fe5d9715@64c89f869e41fe5d9715c005db41ee0684a880fc71aabb56224afeeb3d7b746c": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
@@ -466843,6 +466829,12 @@
           "sha256": "9607c4374efd56a1954ec9961aa5683968b7653b3e3387dee7cd11d665e4820d"
         }
       ]
+    },
+    "study/87s/sentence/ecb214e42e68fb0197c0@ecb214e42e68fb0197c09a52bb8b212ddea924d06275ff95d4e4f7e277d3d64a": {
+      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Risk of spontaneous perforation is estimated",
+      "sha256": "2622724ff303c436ce65ebeef9f867b00d1948e793c954812a9a9dd109823f62"
     }
   },
   "corrections": {
