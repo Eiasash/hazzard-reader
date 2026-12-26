@@ -1074,7 +1074,7 @@ const examFolds='.read-inline-question,.read-exam-key-reveal,.read-exam-source';
 function markDefaultDisclosures(root=host.copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
-    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.matches('.chapter-sources,.chapter-misprints,.law-source-index,[data-reading-extra=hams],.reading-guide,.study-self-check,'+examFolds));
+    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.matches('.chapter-sources,.chapter-misprints,[data-reading-extra=hams],.reading-guide,.study-self-check,'+examFolds));
     if(d.open)d.dataset.defaultOpen='1';
     else delete d.dataset.defaultOpen;
   }

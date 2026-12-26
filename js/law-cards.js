@@ -323,7 +323,7 @@ window.HazzardLawCards = (() => {
     const section=document.createElement('details'),heading=document.createElement('summary');
     section.dataset.chapters=chapters.map(ch=>ch.number).join(' ');
     section.dataset.readerMetadata='source-index';
-    section.className='law-source-index';
+    section.className='law-source-index chapter-sources';
     heading.textContent='Harrison chapters (P005)';
     const list=document.createElement('ul');list.className='law-source-list';
     for(const {number,title} of [...chapters].sort((a,b)=>a.number.localeCompare(b.number,'en',{numeric:true}))){
