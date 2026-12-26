@@ -109564,197 +109564,11 @@
       "sha256": "e81d59224025aa21395d4487139baf22da47b9f65b3a92b72888772490105aa3",
       "source": "Hazzard 8e"
     },
-    "study/51s/row/8b501707e94ec5e24eb5@e368016ac0f2f396507291c563a9aadc353b636be1321a321f2b2a0cd344cab6": {
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "locator": "p. 778",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/row/8b501707e94ec5e24eb5@e8c6d80183b6c45e23b0a3a039798a154ddd14b66a7aad2a7b0d117e0530b18e": {
-      "firstSix": "While frank vitamin D deficiency 30",
-      "locator": "p. 773",
-      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/row/c77b1c4d89910f63b9bc@26e337f20f3c641ae77485986eacfe0595757dc5a6162280cbb8c43fd8df6880": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "hip fractures by 41 and nonver",
-      "sha256": "1203e171ad73d6bec84893914b7ea4965c25a5084ff21c8f174cfe6fdba4a4d3"
-    },
-    "study/51s/row/c77b1c4d89910f63b9bc@a9f6c7c2e9dc4ba3a4a5a2b8e17a5be9f35dde2f3e0238152a7b1723946ddf07": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Reclast is contraindicated in patients with",
-      "sha256": "568fdc635997371fec6635ed297731e8dc0469d595bbbe26f5ce4a719c0e2feb"
-    },
-    "study/51s/row/c77b1c4d89910f63b9bc@cdc5baab15e7b121e2e39c0172dfd30b647291c97fdd93d0e845d957da2de7ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "Aclasta 5 mg intravenous infusion yearly",
-      "sha256": "7a1b1f8b9746d9b491b8b1bdea5fddd6b41952e3be58d689a176e599869130fa"
-    },
-    "study/51s/row/c77b1c4d89910f63b9bc@d993636920a91be5e82c944dfa5ba24deba6f3c966e1b90d495637fa9886dce4": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "Other important adverse reactions were flu-like",
-      "sha256": "90bea2d72ffbcaaabef6ce31c982cb1fc328f8ed204edea89bcf030b6ef19835"
-    },
-    "study/51s/sentence/049ff910cae83483d2fd@049ff910cae83483d2fd3b7562a58e461e72948f20af864374928071268cd59f": {
-      "source": "guidelines/PubMed-37884467-ACR-2022-glucocorticoid-induced-osteoporosis-guideline-abstract.txt",
-      "locator": "section: OBJECTIVE",
-      "firstSix": "The objective is to update recommendations",
-      "sha256": "25089e12024541ef4bd6da40c40d919e04db5534f725b33a93176fcc3aa1b1e8"
-    },
-    "study/51s/sentence/0f7976832c2f2218e410@0f7976832c2f2218e41009fc5ec91308fbf4e4d24aae0c188458afbacc8d3f28": {
-      "firstSix": "However women also experience accelerated bone",
-      "locator": "p. 766",
-      "sha256": "65421beb3fe1d2dfd116db716e8d4fed0cc8cd0cb67c0269a4985b2bd5f86c94",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/sentence/166549d862f1b147f9fc@166549d862f1b147f9fc1325e161c78ea35bb147a15ba74de18f92da3a4e3f53": {
-      "firstSix": "Thus rapid bone loss is seen",
-      "locator": "p. 765",
-      "sha256": "f82f3316c73751a7ed75a93be3921ec975023dd1dce3ca7b7e825ca9a5561413",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/sentence/17edc79beec3ffe11356@17edc79beec3ffe1135699a723962b0abc6da727181b1a15f2ab50c4c0d63e42": {
-      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
-      "locator": "section: indications_and_usage",
-      "firstSix": "1.2 Limitations of Use The anabolic",
-      "sha256": "8185b40ac08daac51c50ffbb2fe217c7d1ed5f0570b2a33f454d934572412461"
-    },
-    "study/51s/sentence/1808c6a8f5f0364d83ad@1808c6a8f5f0364d83ad4a2a729f840d9a98a484ac5e1397bff465b413986613": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Recommend a diet with adequate total",
-      "sha256": "e5d18c6176a6b6c8520586be539c83ab9d11251ec36accdfbf81bcfe011eb435"
-    },
-    "study/51s/sentence/21bfca067dec60cbd6f4@21bfca067dec60cbd6f4a205a7ba2a452b598840c2bdf214851bd952470ed1ec": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "For patients who continue to demonstrate",
-      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82"
-    },
-    "study/51s/sentence/29b7c8c0c4da60d116f4@29b7c8c0c4da60d116f4c8777da3290526173642cb57adc0a6c07c0f2ad2efb7": {
-      "firstSix": "BMD changes of less than 3",
-      "locator": "PDF p. 31",
-      "sha256": "32adce9c16cac12227c8f7f4124a3e6a9d372cd5882235472d282bb7aeb2584a",
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf"
-    },
-    "study/51s/sentence/3e32ebd6831601d2e036@3e32ebd6831601d2e03629ba0ee1203a1b184437ba1015c3bccd2d0e4f5259d7": {
-      "firstSix": "Subsequently there is a slower rate",
-      "locator": "p. 765",
-      "sha256": "9987304589065d17aa260ab463f82d881e48bc1a9ff367d560c24366b755f842",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/sentence/458b37efda2437c100d4@458b37efda2437c100d43dd5bf30f7868b1040e569bdb2624e0c309012eb25c2": {
-      "source": "guidelines/Israel-2025-Terrosa-teriparatide-physician-leaflet-Rishum01_21_34206325.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "2.3 Recommended Treatment Duration Use of",
-      "sha256": "b449468d3063c892c9a94e756d787dafd3e76c112c737bf9c15127cd0e53e369"
-    },
-    "study/51s/sentence/55a55eab5652b5e00181@55a55eab5652b5e001816979ae96d4c95cc0671295b6197a11d2b4d8ece5393c": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "In persons with fractures of the",
-      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
-    },
-    "study/51s/sentence/58c8d8e0b97a2f41f616@58c8d8e0b97a2f41f616e4b6215197311719f70a42ef2d7c25c9e356fb59f63e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "As many as a third or",
-      "sha256": "b09fb3da1e22d2fc40f08f422761b33d81f07760117f2e28f96d0542a790db82"
-    },
-    "study/51s/sentence/5a67d79fe2635c11992f@5a67d79fe2635c11992f8a9c88af6abfc12e6693f0cef96e97da3b2e6ba5f7d3": {
-      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json",
-      "locator": "section: Fracture risk assessment tools",
-      "firstSix": "TBS values can be entered on",
-      "sha256": "eca46114242cb33b5ad98179ec221b36998fd9ae2e5770830796cd21c6566425"
-    },
-    "study/51s/sentence/5f35ee4776f1a3243a73@5f35ee4776f1a3243a739881b1441d718e3d3af1a994698363ed064a9f375ff6": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Fractures of fingers toes face and",
-      "sha256": "06433be39efbe4f3d972a5696944a99901cbe2572f529601959af4e19f17cf52"
-    },
-    "study/51s/sentence/665654c99f22b1714778@665654c99f22b1714778ea9252cf96fcbd500135acb9d043cbf21113d9280806": {
-      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
-      "locator": "section: boxed_warning",
-      "firstSix": "5.1 EVENITY should not be initiated",
-      "sha256": "5fe3d1f9bc7920ce6d194c4d546b9800733c47f813adb49808aece96777aa160"
-    },
-    "study/51s/sentence/66635a3181ba970f80b1@302c8023e82262172bb069e70977b2477710f322a44e7a5a31d24df4d26f0e1e": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 Laboratory Testing in Patients with",
-      "sha256": "2559ff12939287231dfc71beed9eaca1194f3aa6a3f7217a9fdb4bc5b531bb54"
-    },
-    "study/51s/sentence/71f803a8063d003d915b@71f803a8063d003d915b15908c6c3f7de479bc47c8fab6440a47ae0200306687": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Fractures that are likely related to",
-      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
-    },
-    "study/51s/sentence/72138b2827dd47cb2067@72138b2827dd47cb2067cfd8de6b537b1524bd1a27345a1d891b4b2168be084f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Bone loss typically occurs in the",
-      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
-    },
-    "study/51s/sentence/87c28ea00fe8fb6a4d07@87c28ea00fe8fb6a4d078d68589dc76b70efc524a28f3ec970eab73a40701222": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Low bone mass osteopenia T-score between",
-      "sha256": "1fa8f287c72f9b626c58c22adac51795dbe545d36a6610e6fa776f5ea8bea341"
-    },
-    "study/51s/sentence/8c8c1b98d5115183246e@8c8c1b98d5115183246e8aec6ea7648ca430bfc598c1fe0445fc4d0a5c9d70e8": {
-      "source": "guidelines/FDA-label-Fosamax-Plus-D-alendronate-2026-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "4 CONTRAINDICATIONS FOSAMAX PLUS D is",
-      "sha256": "f0cbae10b8ca1fe624e81cdcaaf17ca30e1388de9ab6403ad1fad0c8598296e1"
-    },
-    "study/51s/sentence/b5840b545526a156cd10@b5840b545526a156cd10b22f7d29dfea93b53f7b1d71162096589accbc6ab899": {
-      "source": "guidelines/PubMed-38828931-Demay-2024-ES-vitamin-D-prevention-guideline-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "The panel suggests empiric vitamin D",
-      "sha256": "25523d123155448f8a6b4cf843a953d583a05337e3d67e8d5a3f5741d66ca57a"
-    },
-    "study/51s/sentence/db070a5210c28b23bc1c@db070a5210c28b23bc1cc4be6c0f62c6268e20dee9ad11385cc291104902d8ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "They therefore should be followed carefully",
-      "sha256": "362b8a3825de73c12b464b25b3f2a2a2cbfa948170206e5db238082840bbc48c"
-    },
-    "study/51s/sentence/db842592950112240b40@db842592950112240b40e90361ba2cdd7ec3f9b480b1da035a716f40ac9cfb15": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Reassess patient and BMD status for",
-      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
-    },
     "study/51s/sentence/dbd45a57538595bcdaa7@dbd45a57538595bcdaa77379f5339e2e92fdce163ad57be9c6a20446ca869042": {
       "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm",
       "locator": "section: חלק ראשון: שירותי הבריאות של קופת החולים של ההסתדרות הכללית של העובדים בארץ ישראל לחבריה במועד הקובע",
       "firstSix": "ו מערכת המוסקולוסקלטלית כגון 1 מיפוי",
       "sha256": "1779f89c7d9ff11a46fa767ac5316e64a42b78cdafc5f798d8e5232450cfa059"
-    },
-    "study/51s/sentence/dbd6d10e04b27487bcf5@dbd6d10e04b27487bcf5d6ab12547f63fdf873b6867f2e72a2cdc79f3be0e163": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/51s/sentence/eba3e000efe5f0faebcb@eba3e000efe5f0faebcb1925dfb6401b3ccef7fa7ce2819fe4dee5f7ba71bb28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Due to concerns regarding osteosarcoma in",
-      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
-    },
-    "study/51s/sentence/ecdfc1dfb7957fc87efb@ecdfc1dfb7957fc87efbadd0bd43c5f32a4ac0acfafbf817032e997eb61ac9ee": {
-      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json",
-      "locator": "section: Concerning assessment of fracture risk in postmenopausal women, and men age ≥ 50 years:",
-      "firstSix": "Consider imaging to look for a",
-      "sha256": "a629668ffa6b312d975c407a78f4884d936d1dc0649d3539c4de4667496f2e37"
     },
     "study/52s/sentence/018b80dab1d3c6f9a3d4@018b80dab1d3c6f9a3d464e23077f7d4f736e9d3d06eff2e9adf5192fd6288f6": {
       "source": "Hazzard 8e",
@@ -137377,84 +137191,6 @@
       "firstSix": "Anabolic agents such as teriparatide abaloparatide",
       "sha256": "90a45a64589f4de3259e0c7456e011a200872498d6db9645cf6445b3c84fb2ac"
     },
-    "study/51s/sentence/dc0df66f7363d1568d81@dc0df66f7363d1568d81c47905eee29c46e3df9f3d10ac4dad0765c4bbf8b10d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "However usually 2 years between tests",
-      "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
-    },
-    "study/51s/diagram/743b4b21c158bd974134@9799ad68b7d3eed5e911509094961ad477394cb99bfe390369d2688b57074010": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Additional important factors include a previous",
-      "sha256": "696628e7902a90476240ffb66d8eb7948788b48bb9c91fc4106358219a98674f"
-    },
-    "study/51s/diagram/743b4b21c158bd974134@08e3279db493dbceb0cb8903fc47abb2fbd9ef9041552999bf5a542f17ea10cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Bone loss typically occurs in the",
-      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
-    },
-    "study/51s/diagram/743b4b21c158bd974134@c316f2e027465055d52b494dc1db648e8aa71872bd56ee56b87c11656ff5848c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Glucocorticoid-induced osteoporosis is preventable if treatment",
-      "sha256": "a691fb97b347ce9ca0784bace77e770e1e731716e4c696270191150505dffbb8"
-    },
-    "study/51s/sentence/d86017b00720334bf1ba@d86017b00720334bf1ba0a41867d1f5ca8eadf2f92ccbc6831dc959f135092dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "Although homocysteine levels are associated with",
-      "sha256": "047839d96bacadfa9f50cfe2ce0e0981b385dfb8a456d2081b6f90e2b688b9ab"
-    },
-    "study/51s/sentence/28af561d7133ec4447b0@28af561d7133ec4447b081ac7d6308f136d04f640a0b656b03b6d480f2bcb338": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "Therefore in older patients particularly those",
-      "sha256": "0385cef5b2aee3670c863c12700d0f4e379f96aabd0042b385000465ef65ea02"
-    },
-    "study/51s/sentence/3f5e58f753435955ca7b@3f5e58f753435955ca7b7f3af332b599244b0cbbdfef36ed6fd9f1087b8af8d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Due to concerns regarding osteosarcoma in",
-      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
-    },
-    "study/51s/sentence/cb6ab4dafca7ccff95d7@cb6ab4dafca7ccff95d7af02ae9a6bb7cfe73ea8da7c3d87c43a99ff6c36571a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Indications for teriparatide include a T-score",
-      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
-    },
-    "study/51s/sentence/cd791abad06234ef0769@cd791abad06234ef0769fc728c01cc06676dee3b7a8bd52420304a9bb06f0c6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "In addition patients who continue to",
-      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
-    },
-    "study/51s/row/d0584c67fdfe8af34819@d0584c67fdfe8af3481989aae40521601e799076bde22b8d56ab9423baf2e158": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "resorption 60 mg daily orally Postmenopausal",
-      "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
-    },
-    "study/51s/diagram/a87e6acc29e436ff625f@dc4b21dfcc584206a07f9f9226d7dfa1c185f430ac994a8fa64dab2ab1bdeb74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "Due to concerns regarding osteosarcoma in",
-      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
-    },
-    "study/51s/diagram/a87e6acc29e436ff625f@036e1b5256baafe843397afcb1ea10d3a8a1f4492deab06bedef770164f7ef64": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "However it is imperative to treat",
-      "sha256": "d6dc03f733208aca3b6556ac6f51dc9f7489f29502eeb07074128e97c60e99b4"
-    },
-    "study/51s/sentence/821496e3a944ac97ba9b@821496e3a944ac97ba9b6e78874017629e7b678ce80ef0c7daa6f1577e5acc75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "OSTEOPOROSIS IN NURSING HOMES There is",
-      "sha256": "c647092420f1b5d740ad0553aad3027f1a9e81c6dacb265b95953c8dc3dbae1b"
-    },
     "study/51s/row/f117b522c0849395f523@f117b522c0849395f5237a6fdd6ff5b84b35f58df82859ee57dc8819ac1de51a": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 3",
@@ -147548,48 +147284,6 @@
       "locator": "section: Sarcopenia: operational definition",
       "firstSix": "Table 1.2018 operational definition of sarcopeniaProbable",
       "sha256": "89a40e1ff1c56cfd9497a53f4c34b808f6ec76fc5947fa5c368d74e1812c313c"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@92a3e8912e3a579dfc44146d3d2e943b132ed27618b37c7cb2f663a7b149fd4a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@8ee479e1f744a088e63a2a447f12a7fab6120970b60a50150c34509d2cc9867d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@0c1645bb68e1130c3589030fcf2f77727e84783bd84e40fc69f99759a7f52c1c": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 25",
-      "firstSix": "If denosumab therapy is stopped intravenous",
-      "sha256": "dcf2703dd5efe3f9b0c56ca3988c3a04b3eb896facb45a69e31eda8350afffee"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@fda2ea67fc3f2b5eb32e89a788b760fa34b849a6817a27e932ee44ff818d7286": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Prior vertebral fracture was a predictor",
-      "sha256": "fee0ada5dd583db4751177af354de1f804f69c30aa9c88935c7e1ef8fefec1cd"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@f355f057be0be7db62c4070e9fd85e41e2a8b12f3d821870d6653b5345d14151": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@197b8860ae4a331dedef30f1605f38726109d68d6e0dfe0bc39bc0a879decd2f": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "New vertebral fractures occurred as early",
-      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
-    },
-    "study/51s/diagram/f16d367fd51ba5b2a420@8450639f2666178764772ff3e669c2b1ab651e63d3e0e7aedd9422f881260b6c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
     "study/106s/sentence/8cfd5ddab315d1538e6f@8cfd5ddab315d1538e6fde3bf40c79d29469f6541659bc4ce8023443eaa9c738": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -362866,12 +362560,6 @@
       "firstSix": "In hematologic tumors the prototypic agent",
       "sha256": "fb7358de57da65bfa38b5394267811bee3019ebde59b659a3fa84567c10e18d5"
     },
-    "study/51s/sentence/eecc0f4a4d547727b64e@eecc0f4a4d547727b64e0b2ff80e7262742e1726774b32d0a8a8cceccdf61787": {
-      "source": "Harrison 22e",
-      "locator": "p. 3292",
-      "firstSix": "However even asymptomatic vertebral fractures are",
-      "sha256": "7f3c81fd37c5c4eb931c8b25bf4dcfa493ef36d4eeb2613ea7900467fc5fde73"
-    },
     "study/99s/sentence/2055956f30798914f9fe@2055956f30798914f9fe03b75c11cf5d289944ed9331ddafff45da743ca322cc": {
       "source": "Harrison 22e",
       "locator": "p. 3197",
@@ -363040,12 +362728,6 @@
       "firstSix": "Heparin therapy in patients who exhibit",
       "sha256": "36d8362aa7df4ebc888e29eca9da029445f2773080915a8b61af79a33d74bd2e"
     },
-    "study/51s/sentence/e6ec153ddcee8942b1e4@e6ec153ddcee8942b1e4330580e244d6a277eeb6cdbeba725ca62438d5ba16a5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3298",
-      "firstSix": "Although osteoporosis is associated with a",
-      "sha256": "3e1684bd8c93da7623e72360332a20cb3c5f241c01ee1ec253c5fd92b064923a"
-    },
     "study/80s/sentence/9c31f0cfa2db0c89e186@9c31f0cfa2db0c89e186a20bd6b418b3b0dccd7537fd08718d6f207476a83108": {
       "source": "Harrison 22e",
       "locator": "p. 2262",
@@ -363082,12 +362764,6 @@
       "firstSix": "TABLE 30-6 CAUSES OF VITAMIN B12",
       "sha256": "a734b0aef7c07969024e711424588425720a46f9e7f3e2ff4ac9b81ff6262fa1"
     },
-    "study/51s/sentence/336bb3192b73e7a842d9@336bb3192b73e7a842d9e3de4e58626d711bd98fc95481d0e167a421d5cd8942": {
-      "source": "Harrison 22e",
-      "locator": "p. 3307",
-      "firstSix": "In clinical practice a single infusion",
-      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
-    },
     "study/80s/sentence/e49fdc2473c510f4e11a@e49fdc2473c510f4e11acb07626da064cd7f76013162564af2af77fbb6de546b": {
       "source": "Harrison 22e",
       "locator": "p. 2263",
@@ -363105,18 +362781,6 @@
       "locator": "p. 559",
       "firstSix": "Unique toxicities include cytokine release syndrome",
       "sha256": "228eff334e113f823851f841ff99f677637e52ecccbdc5620e386019230fa0a6"
-    },
-    "study/51s/sentence/9d648a262442df41d4e2@9d648a262442df41d4e21809686f65b0970e03bd7b2bc3684d5df28adc2ad8b4": {
-      "source": "Harrison 22e",
-      "locator": "p. 3307",
-      "firstSix": "The hip BMD effect is particularly",
-      "sha256": "b6aa6aff3ef311a44e5a5620ffb85ec4f85f9e93f3931fea6480513ffb578af8"
-    },
-    "study/51s/sentence/6998a107a4255a472af0@6998a107a4255a472af0b0367e898574a0e6b8a8931df618cb91c4768724adb7": {
-      "source": "Harrison 22e",
-      "locator": "p. 3299",
-      "firstSix": "A low urine calcium 50 mg/24",
-      "sha256": "b2a84dd3f9a7902a1f7a3a888ce3c33b112da729bfe0b895e023b69b2cd56b13"
     },
     "study/88s/sentence/f87df34215bbfa4b083d@f87df34215bbfa4b083d0baf020a22eca1e853e92b0569421fe2a53ad692d30d": {
       "source": "Harrison 22e",
@@ -363172,12 +362836,6 @@
       "firstSix": "More significantly a negative duplex scan",
       "sha256": "aa5f53feedb9f85e48360e5c326e027de501c6e9cd4026bf1dd7d7c9378c9e4b"
     },
-    "study/51s/sentence/f809f500f8663bcdd914@f809f500f8663bcdd9149fab6ae3e692c44458aaee761372412848164c740bd5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3307",
-      "firstSix": "In clinical practice a single infusion",
-      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
-    },
     "study/107s/sentence/4151319f00d9ca0c968b@4151319f00d9ca0c968be9025fee5f0ac8b3c2beba6bae025f4c1cdebff62caa": {
       "source": "Harrison 22e",
       "locator": "p. 1507",
@@ -363196,23 +362854,11 @@
       "firstSix": "HRCT Image Findings Prominent and common",
       "sha256": "be351ac635a003b2f61e8c31be4df18e2189281d5bf61822a31ce0df98eb8bea"
     },
-    "study/51s/sentence/40d1e659d9dbeae7724d@40d1e659d9dbeae7724d175e7e3f8e958589155b27dd4436f85d9ac35192b264": {
-      "source": "Harrison 22e",
-      "locator": "p. 3308",
-      "firstSix": "In patients on denosumab who need",
-      "sha256": "c3b7a3d845972af6915cc1e42a11a3b1fd0394f6a2a2be1faf87947e41bf329e"
-    },
     "study/80s/sentence/8bb0f7e467ffd1d24e25@8bb0f7e467ffd1d24e254d76d2ebf00a40db053ad10e2312574cd162083dbabe": {
       "source": "Harrison 22e",
       "locator": "p. 2265",
       "firstSix": "Treatment Corticosteroids can result in substantial",
       "sha256": "e24012efb639dda061f60c61c8d4bfe92d970ba24a5eb8d32ac9f12f91310eb3"
-    },
-    "study/51s/sentence/083d58900fce806d9088@083d58900fce806d9088d19460ce2247ad0ec0f55912b94b2ec10ef065e846f8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3299",
-      "firstSix": "Renal hypercal ciuria is treated with",
-      "sha256": "effc5814e8e89a6c025c59454cdcde9fe581e46ca2b07ba194420ebed3563507"
     },
     "study/85s/sentence/9dd4cf7c86e7ac7d66f6@9dd4cf7c86e7ac7d66f64fcb8c49052c4f7513ca65e2cb85a53b13c58fa1078c": {
       "source": "Harrison 22e",
@@ -389226,24 +388872,6 @@
       "firstSix": "Protein intake is key to muscle",
       "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
     },
-    "study/51s/row/aac5efdb1e1747192ef0@ed76e480bda91ae0f12c60e4cfce6fa61ceb8fc74e0ff54a1e2c3ea441b99792": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Additional office-based screening tests that identify",
-      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
-    },
-    "study/51s/row/aac5efdb1e1747192ef0@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
-    },
-    "study/51s/sentence/cb464ec32b8bd97f6e10@cb464ec32b8bd97f6e1009235069764d57f2ccaf45b662887e0c64814ac27465": {
-      "source": "Hazzard 8e",
-      "locator": "p. 418",
-      "firstSix": "Vitamin D 600 IU age 9",
-      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6"
-    },
     "study/8s/sentence/10a117b101d7eac3038e@10a117b101d7eac3038ea992521b73f812e616d1af38b760facc152b11013b55": {
       "source": "Hazzard 8e",
       "locator": "p. 744",
@@ -395171,20 +394799,6 @@
       "locator": "PDF p. 9",
       "firstSix": "The area under the curve for",
       "sha256": "f5783c794db8a8bcab04d4a006e1249b0f8a3f7f60fa4e7c61d2c1a42d242fdd"
-    },
-    "study/51s/row/b5826565db6593fd8b16@b5826565db6593fd8b16f87741114ab29fb3100ab42139b211f6287459c44226": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
-      "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 769",
-          "firstSix": "Impaired vision early estrogen deficiency dementia",
-          "sha256": "53f7a82f189383de372db90dbb17682cb11860009a29723d0aa5499eea8ff5c1"
-        }
-      ]
     },
     "study/54s/sentence/a1715544ad953d91bebc@a1715544ad953d91bebc2d24cdd81eca4debb93e5816cd408227045186b3f7ac": {
       "source": "Hazzard 8e",
@@ -452907,6 +452521,1904 @@
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
       "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "study/51s/row/0547bdca09f18ca5e712@d28334b79e069a3c76b02880b948386b8f35bdcf45d110ba55afd4fcdc9d0fe2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Overall a professional dental checkup should",
+      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4"
+    },
+    "study/51s/row/0547bdca09f18ca5e712@d57f4fd1313e7cc36ad51bbf2d86f78c52a4159231dd154528924fa47d258745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "ONJ is defined as the presence",
+      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "The risk of ONJ may be",
+          "sha256": "8f7ba5f2a4095c1e83f4c1ee380e914214c702df96eae05be3b81112e8d17a5c"
+        }
+      ]
+    },
+    "study/51s/row/07caae879442edd4ef65@07caae879442edd4ef657198176a1d00b9a84e9078b090a1a18b92b667a94738": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/0a33e78608231a312064@0a33e78608231a312064970c2977d12c554059e45f18e1965d2a0279e798e498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
+    },
+    "study/51s/row/1700f9bd65d24e82b9ac@20812022dcb9c7640a0006306ffa0dcea25f6842cf106d3af5d90d36654883a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Individuals with levels 30 nmol/L should",
+      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+    },
+    "study/51s/row/1700f9bd65d24e82b9ac@419e679f5a64b973d1e805791d488fc184ed065c06478bbd5dd880462eb4cb4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3295",
+          "firstSix": "However vitamin D does prevent progression",
+          "sha256": "523e504c83e651504c1b6dbb3eee44ba9ddfa16338bd7c01795600e9bfcd9c86"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 778",
+          "firstSix": "Individuals with levels 30 nmol/L should",
+          "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+        }
+      ]
+    },
+    "study/51s/row/1d5a8a12ecd7351676de@2d3f93dfc8dae140c168f5860cb5a2e1a41b832af68ae50bc64fc671674d4da8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Romosozumab differs from other antiosteoporosis agents",
+      "sha256": "ffe4271d55f73ce7285630675ba434f796612c5a2b31328c45734e3bd24198f4"
+    },
+    "study/51s/row/1d5a8a12ecd7351676de@7684a65e8160b0dda78f7f6d08140630a457ab1bfb143d35d775c21fcae3735b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Its use is currently restricted to",
+      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
+    },
+    "study/51s/row/1d5a8a12ecd7351676de@99a0170cd6369f815fe00de0d700bbdbb2e647bd5c1858cfb272757f8e0d0671": {
+      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "EVENITY should not be initiated in",
+      "sha256": "46ff995ac0220822cb23bd39ebf81f3279a956ad54798fb2bc0ae443f141dde8"
+    },
+    "study/51s/row/1d5a8a12ecd7351676de@bb6463f6b69ac6bdb8719a357d07d464bc8c77d13e3a9fdda36eda8bef9f8e5c": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Drug administration Romosozumab 210 mg is",
+      "sha256": "25692ee877b0c6431fde4e94202b6b6fd00eedce4472d7619e4a081dd97fff5f"
+    },
+    "study/51s/row/1d5a8a12ecd7351676de@f8007c8f39fd0615b6d006b66844136c67cccb499402962e8e39ec87f729a022": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "lowers the risk of vertebral fracture",
+      "sha256": "2b6ccf37d8bf479648a2567d0b23e39e15ef2aa5d725c1b8f4b7327e6e9e9e21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "Romosozumab administered for 12 months followed",
+          "sha256": "7a054e2e1614c0d7e22d3eadb17c2c31ce47d566eef0e0c7b5606705616cf814"
+        }
+      ]
+    },
+    "study/51s/row/1dd864e1c1984bab90bc@23692ea9ba9e4d76159e86a788fcf84da11df212dde99d0fa36961d8ab413255": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Fractures that are likely related to",
+      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Secondary fracture prevention Fracture of the",
+          "sha256": "8518c2f476cd17e8080957a5f4ef3833b4faa8a3c946c4f1d7a36590a3380acb"
+        }
+      ]
+    },
+    "study/51s/row/1dd864e1c1984bab90bc@a37baf0bebf0bf1f38b7af85ffd81f57b297b22eaf258315a6b6026722a20dc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Those with such fractures do not",
+      "sha256": "d2d723ff9b7f1d038df94175c98f786b7712a8f8dc16529456438360fe9efdd9"
+    },
+    "study/51s/row/1dd864e1c1984bab90bc@b8ec0a02cea2e96cdd58cc64cf4f354ce0a27312ef6b8c5288ab046b795366dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Those with such fractures do not",
+      "sha256": "d2d723ff9b7f1d038df94175c98f786b7712a8f8dc16529456438360fe9efdd9"
+    },
+    "study/51s/row/26351067d14aeac3b8ae@26351067d14aeac3b8ae28596cb7b0423997695c3db1e2caa0825e9ba2b1949e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/2a0a76f5a50cbfc9da9a@850fed685c36f9840c627680ffe4785343e6b1bc5cd49f3c94a6c59bfba17826": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Intermittent doses of teriparatide 20 mcg/d",
+      "sha256": "b548c38923af9ee3f993dda5c82f05f165fddf77c44bad7c23016d0f045ec88e"
+    },
+    "study/51s/row/2a0a76f5a50cbfc9da9a@99c6fe34812be9d76dbb2f66645d2b2ed72c75dffc787b3da28aa55ce3e44cf6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "It also decreased the risk of",
+      "sha256": "89a68d839f86fc22ca71a2fab7a53bd11b027f6fe5df7636109816d040d9bcf9"
+    },
+    "study/51s/row/2a0a76f5a50cbfc9da9a@c54961e4315bbd818c4ddf4216792b13fe8fedba26279a8f41407395ab56ed97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Intermittent doses of teriparatide 20 mcg/d",
+      "sha256": "b548c38923af9ee3f993dda5c82f05f165fddf77c44bad7c23016d0f045ec88e",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 23",
+          "firstSix": "Drug administration Teriparatide is administered by",
+          "sha256": "8258506f13b9548c5c45b1985ec0edbde86be3140d474da0e5a42c1ed2ee022a"
+        }
+      ]
+    },
+    "study/51s/row/2a0a76f5a50cbfc9da9a@e042a058f388dc5b8b447387502e7d8ace2b4d2423bc4a9c9f15224841f9ea4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "At present studies suggest that teriparatide",
+      "sha256": "668f312ba4b5d41b7b4f6a4bd3f81a15f65c4ca0bb61421e5ceb34dd8bfa22ee"
+    },
+    "study/51s/row/2a0a76f5a50cbfc9da9a@eef58a29c085f830fe5d87b7fe799a8ac97517aff008af8b14b02a82f95b0514": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Due to concerns regarding osteosarcoma in",
+      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
+    },
+    "study/51s/row/2da35c057e781e60e9cd@064e174a326961d888811bd5e0a11ac22c2b83ffcb3be078e96e499812958f47": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Raloxifene does not reduce risk of",
+      "sha256": "3e9543df67eff295f71b1ada01b4fe7e53cfa075e53dc59fcdc68dd3294599cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 775",
+          "firstSix": "resorption 60 mg daily orally Postmenopausal",
+          "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
+        }
+      ]
+    },
+    "study/51s/row/2da35c057e781e60e9cd@462c2288466511655a12095582b51a1a29717eedb4b506147487e8efa155c48f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "resorption 60 mg daily orally Postmenopausal",
+      "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
+    },
+    "study/51s/row/2da35c057e781e60e9cd@b53b512b97ceeea21f5b19af712db09bc923f6bce658efe52af788a421988309": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "resorption 60 mg daily orally Postmenopausal",
+      "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
+    },
+    "study/51s/row/39a2d958124e92e32891@3a0f9530c19cdcf8c21350099f94ba313022199f5a4e4389c38a5087dcf541b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/39a2d958124e92e32891@614ebbbf4a3177e18c23b6010693b27126a4840a099df6a0b4cfaf5e6c2aa0b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Fosamax-Plus-D-alendronate-2026-openFDA.json",
+          "locator": "section: contraindications",
+          "firstSix": "4 CONTRAINDICATIONS FOSAMAX PLUS D is",
+          "sha256": "f0cbae10b8ca1fe624e81cdcaaf17ca30e1388de9ab6403ad1fad0c8598296e1"
+        }
+      ]
+    },
+    "study/51s/row/39a2d958124e92e32891@a79e7ded61591f8a4e790369d00edc5f6b1631b903438542157362d781c27156": {
+      "source": "guidelines/FDA-label-Fosamax-Plus-D-alendronate-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS FOSAMAX PLUS D is",
+      "sha256": "f0cbae10b8ca1fe624e81cdcaaf17ca30e1388de9ab6403ad1fad0c8598296e1"
+    },
+    "study/51s/row/39a2d958124e92e32891@dd8efb413a23a31c63ad5a23205d1b8a58d52a23d8f7b19bcb09e39fb0204041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/46f7ff27e06725c9cc52@46f7ff27e06725c9cc52345e72b3cc486e39ff670bc43f3fad4f7877495ee474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/5f66317530412a93c9db@5f66317530412a93c9dbb38f69c54c80bea24a0ef495b7e194dcae49d0047abd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Postmenopausal women with significant kyphosis and",
+      "sha256": "aa203c645512df8a1f3ad8d24e5e6ba258ce2401ce11c6c3178b2362f76e3de6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "Instead both of these subsets of",
+          "sha256": "6937f3a69e51654757ab59ad1f34644d619092bb1c37dbfb36552437533606b8"
+        }
+      ]
+    },
+    "study/51s/row/691e91885512eaa4acfa@000b8f2f0fd7313a92a35b96e0af1454441290da887811222d3959522cecb9a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "To enable early detection intervention and",
+      "sha256": "9c1bb01b5f65acbf8779407af044ea5bc1f378e3f35b11738219066915f6b47c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "tebral fractures by 25 over 3",
+          "sha256": "71e78aa6050722dec60b1b9e3ee8e2bf6b8195eb9150bd12ff1c1771bb518ea6"
+        }
+      ]
+    },
+    "study/51s/row/691e91885512eaa4acfa@962e023a30bd9c81773823eabc228384bd336ac7af8426cfa91a093465e6a108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The risk of AFF rapidly diminishes",
+      "sha256": "f7433ae1e49682596cc4d7fbead1ae80197e0eedd93e11e9a447b35c0d916b13"
+    },
+    "study/51s/row/691e91885512eaa4acfa@9844dc35217cef9c88e09721e81ae03d5a2241310fbe6eeb8a8d7cc6717e30d6": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Bilateral femoral X-rays should be ordered",
+      "sha256": "18f1c157477ee3108633e940eafbeeac1d9d92d34f2cb55f74e5a861f1a49577"
+    },
+    "study/51s/row/691e91885512eaa4acfa@a7d61d880d55b5ded91775663387c4bf7f7d1d95d11d89fc9735b9b0e2a30375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "AFFs are stress or insufficiency fractures",
+      "sha256": "ed49cf89869635443d904d0ee1fc9c90a26dc6f512fb721207d09709b88798a5"
+    },
+    "study/51s/row/6e863cb138a3a9d4dd96@286925e2c7e7b0c5ae722d755d9625bb9bcc79ce5bf0baf201d991107060d817": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "Drug efficacy Ibandronate reduces incidence of",
+      "sha256": "bb61573a5b64916181da1394b4a4813b8688268620d00b86b7f0a759dfde9d61",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "approx 50 over 3 years Common",
+          "sha256": "b8e5787b7680955bf2a2300aa2caadc76bc8481b1a697ef7421581268e92db4e"
+        }
+      ]
+    },
+    "study/51s/row/6e863cb138a3a9d4dd96@ea2bca7733ba1f444f38029b2b79a285693dabe08b867bd6b872968165b6ca9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "generic 150 mg monthly tablet or",
+      "sha256": "39c6caf013d6dafe6b8128959173e8078bc7d9fb74ef48cfbd1c1efeef8dfc24"
+    },
+    "study/51s/row/73622cc9ed4e10372120@73622cc9ed4e10372120ed6217bc6402d5aafa2d0f37b329b3b293aa4e488808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/7d190a24d607e8f69159@3633f4475e0a1a91ad92fb9df54ee79ddb9541245642011f082fc0e851bc3a0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "generic 35 mg weekly 75 mg",
+      "sha256": "bc0ad57d0914157fed1cead52afde388f37153de6ffdb24312eb396247b524de"
+    },
+    "study/51s/row/7d190a24d607e8f69159@501863adbdeb94942c5dbde107f64d40e8d1d14d53f62f13e607b75862e3508c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "fractures by 41 to 49 and",
+      "sha256": "ab2e5cacb53c7f549d79b71c203545e718823c2ee50ff2df7c7381a195cb5da2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "tebral fractures by 36 over 3",
+          "sha256": "f1055de3b39b35b27d8dc92a212eee4ca3ada1fe36633c89cd8434e6822eb185"
+        }
+      ]
+    },
+    "study/51s/row/7d190a24d607e8f69159@d2d5bf95a9b91ce12c4a12c4475e59b76c1997a2d1e6fc560c2384917802f752": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
+    },
+    "study/51s/row/85add8bf02fb31edc026@19ff7e2fba38d36b6b5b3c2a59b31a8d1bf732e1440fa8b8583d76175bbb1195": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
+      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.3 Administer 60 mg every 6",
+          "sha256": "f043a7b81d6e70401a7f8be030e16171ff696de462ab18481d125ed1360f65a3"
+        }
+      ]
+    },
+    "study/51s/row/85add8bf02fb31edc026@7aa4b97d2ea30c2dec03c06fa94e269c5ebfb13187664e3ea7e281cf1729b3b4": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "New vertebral fractures occurred as early",
+      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
+    },
+    "study/51s/row/85add8bf02fb31edc026@a933d368f6bb52edef6f606404a1939e39104bc8d65a17a672ddcaec4a2ecb8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Denosumab also decreased the risk of",
+      "sha256": "b25f9de3d65c71576462e1560f57bed99c47e1c72ff320c450e348c99423dd82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "Denosumab 60 μg given subcutaneously every",
+          "sha256": "b033e3e7f8f263dcbd138cf6a2f02d674b92a858f499252072d86133766f679d"
+        }
+      ]
+    },
+    "study/51s/row/8abbe4339eb8276cebcd@8abbe4339eb8276cebcda6b30962f30a51d4566e2810e8afb2bf267d129e3020": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/8dddc70755598b343bb1@8dddc70755598b343bb1efe87e0940a232631530fc1ebb89b14ef37209195c1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/96d3739c311c4f5fc809@3d49486f3a2f11ec85a5850a113d34a01515573b9f7540875ad9cf98f66b89e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "Bisphosphonates Bisphosphonates decrease bone resorption by",
+      "sha256": "cb759a24f2af222a4548b1255b9f3d78885818fcb720aa0369025837377e0ad4"
+    },
+    "study/51s/row/96d3739c311c4f5fc809@c54caea2974a96f1008511cbc8d5f506ea623e25a2a866aebaefd16b49f0a5e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Osteoclasts are macrophage-like cells that secrete",
+      "sha256": "8784ab2c59e6419f59ec9a99fc9d0bb7a955f3b3560e4fe70ff4432fc260a08f"
+    },
+    "study/51s/row/96d3739c311c4f5fc809@c7d6e5ef6c35145167d9e865d4cbe863e579ff536eb63587c8da99678e8f623e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Denosumab Denosumab is a humanized monoclonal",
+      "sha256": "fe97fb5ad533b29b72a8f8659f8328e5cc2aa72015f3cd028edfe01008f3efd2"
+    },
+    "study/51s/row/96d3739c311c4f5fc809@d022ee2032e05f738893af4b2cc50416994adce9f7d5ac90609a75f19cba13a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 764",
+      "firstSix": "Mature osteoblasts and osteocytes also produce",
+      "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 764",
+          "firstSix": "OPG competitively binds to RANKL and",
+          "sha256": "66e030395454f4e2ed9cc8c4684544d292f8f1f6c60e17e0156256126388a62f"
+        }
+      ]
+    },
+    "study/51s/row/9caa8a846d7ddd2b2887@614f52350f8bb273d0387568ded782c78f477420e6a5202ccc58eab7d842e763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/9caa8a846d7ddd2b2887@c13b4129a485e80c4530d78a9be41ce0b783ee6f0b112aa114a7e5801c0e96b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/row/a6317221bb7222e417c4@a6317221bb7222e417c440dec2684a2cf74b4af123f1bec7104509eb41a7b808": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Current FDA-approved pharmacologic options for osteoporosis",
+      "sha256": "07e311bf579fa7c167da009b06141db2b7584418898c8cba222666f36f8be898"
+    },
+    "study/51s/row/af18c09c39a72542548f@af18c09c39a72542548fd0195ff28375aa32d737fa7bfec2d257a68fa08e2fcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Glucocorticoid-induced osteoporosis is preventable if treatment",
+      "sha256": "a691fb97b347ce9ca0784bace77e770e1e731716e4c696270191150505dffbb8"
+    },
+    "study/51s/row/c02b3a2cc955116b774c@08682a0b7a8d0905b2394cff055ec58d1277f08c8797f8d324e04af6476e0dd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Zoledronic acid In postmenopausal women mean",
+      "sha256": "d6711a385b34a1c758c88f7ca547fb1dbe481c9e60e82dc71cb595d2a494832a"
+    },
+    "study/51s/row/c02b3a2cc955116b774c@2a2057369d49a0b178226bcfcca13047be5f0a2a9737affba13cc9a99db308f5": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Reclast is contraindicated in patients with",
+      "sha256": "568fdc635997371fec6635ed297731e8dc0469d595bbbe26f5ce4a719c0e2feb"
+    },
+    "study/51s/row/c02b3a2cc955116b774c@31678036ae7322d35e3e211365e62f78ba40ee98417ceba1daeb83021cba0523": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The most common adverse effects were",
+      "sha256": "db8b306ee16498868d8be890109157a65cb96d221dfb888b27cd74e6ddac6cbd"
+    },
+    "study/51s/row/c02b3a2cc955116b774c@6096de7477e62468a211086a940ab98a8ba06cc864ce24960c0faba7b971e6f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Moreover zoledronic acid treatment had an",
+      "sha256": "1ebfd8d1e8aeb891395516d3e781a9631fd7cfa45b4d5710f1a6feeb2b91b8d9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "for all-cause mortality with fewer deaths",
+          "sha256": "19a3fd54b025f52df7d627c724d0d570512c2add36bbcacf85bfd2fa7122baaa"
+        }
+      ]
+    },
+    "study/51s/row/c02b3a2cc955116b774c@bf3ed58ccc07c41b6106e63aee4081faa7961d585fab2bca16856fd803291338": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Aclasta 5 mg intravenous infusion yearly",
+      "sha256": "7a1b1f8b9746d9b491b8b1bdea5fddd6b41952e3be58d689a176e599869130fa",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.5 Treatment and Prevention of Glucocorticoid-Induced",
+          "sha256": "f484d69ace857ee350c9a8695d939c9708b5bbe26e290b84fb65e786ac22da75"
+        }
+      ]
+    },
+    "study/51s/row/db11109620c1af1e30fc@347ee5319b14c7a4db6cdccbe7dae837f825c4909264227f20d56647b85890e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Intermittent doses of teriparatide 20 mcg/d",
+      "sha256": "b548c38923af9ee3f993dda5c82f05f165fddf77c44bad7c23016d0f045ec88e"
+    },
+    "study/51s/row/db11109620c1af1e30fc@6490262195d1f47945b6a42f51d97578294059bd055d02cb232ee6022ccbd22e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Intermittent doses of teriparatide 20 mcg/d",
+      "sha256": "b548c38923af9ee3f993dda5c82f05f165fddf77c44bad7c23016d0f045ec88e"
+    },
+    "study/51s/row/db11109620c1af1e30fc@7d9d2108006e51f0b277d7bf20f1ed976ae768ee6c632d79b6e73eb67bd99da9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 761",
+      "firstSix": "After the completion of bone resorption",
+      "sha256": "363e019669ddfdbea25a5df655d52e3634478a5000f7e82fb1dda02f4c8928c9"
+    },
+    "study/51s/row/e6897d0c655eba6017fd@359e1002dbd8f15281c60034cbe21847a80ab6c0a93c9ddb8b45ff420560edf8": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Low bone mass osteopenia T-score between",
+      "sha256": "1fa8f287c72f9b626c58c22adac51795dbe545d36a6610e6fa776f5ea8bea341"
+    },
+    "study/51s/row/e6897d0c655eba6017fd@db64a63eb18d3759336c3d6513da540637ff500123b3a29e745ae04a1bf6b881": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "They therefore should be followed carefully",
+      "sha256": "362b8a3825de73c12b464b25b3f2a2a2cbfa948170206e5db238082840bbc48c",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Low bone mass osteopenia T-score between",
+          "sha256": "1fa8f287c72f9b626c58c22adac51795dbe545d36a6610e6fa776f5ea8bea341"
+        }
+      ]
+    },
+    "study/51s/row/e94d04e4124da4044195@e94d04e4124da404419521298b4e284c8e9f3c1c7be5bb9b8feddd14a87ca1b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "If the 25 OH vitamin D",
+      "sha256": "842a8fc497b9d8eeaba97d6a7176a13581153427c2df0b32effee70d8cc4d21f"
+    },
+    "study/51s/row/ee551356bc70c975de13@4148f81bf7b9212830978bf2be128c8de61ee29a82c51b5b79dc64650a1d50e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 763",
+      "firstSix": "Any mechanical force applied on the",
+      "sha256": "d3f02bb86c803c0dbf3e32b5ca4f1923e00f2696d1d41062b22c4ab4fa2a2d95"
+    },
+    "study/51s/row/ee551356bc70c975de13@8242c2ade657dd101279f0dd20dc69902689338bce1052d0eb80b6c796983fa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 762",
+      "firstSix": "Osteocytes regulate osteoblastogenesis via two major",
+      "sha256": "6ca61c5766a992f35a794eebf411ad4389f9a6b466e19d565c7ef6903d83e676",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 763",
+          "firstSix": "Any mechanical force applied on the",
+          "sha256": "d3f02bb86c803c0dbf3e32b5ca4f1923e00f2696d1d41062b22c4ab4fa2a2d95"
+        }
+      ]
+    },
+    "study/51s/row/ee551356bc70c975de13@eeddcf212b16332171f7ef32013fbd18a451bdc39869b037c9cd87ebf97c335d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Romosozumab Romosozumab is a humanized monoclonal",
+      "sha256": "fc10d247badeaa49b3add82bf5dca38a9b7346301d5404f0dd8a7396268b3be6"
+    },
+    "study/51s/row/f7e0677f109072f5dd37@5060adb925e3d60adafc73628f9bd3ed28ef058a2ee455fb2f8d27cf5acd3e50": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Fracture of proximal humerus pelvis or",
+      "sha256": "6abc814456b2ff4bc56b4c99e2b6f8db7ba4451374a9340b8afb772fd3a99550",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3298",
+          "firstSix": "Although osteoporosis is associated with a",
+          "sha256": "3e1684bd8c93da7623e72360332a20cb3c5f241c01ee1ec253c5fd92b064923a"
+        }
+      ]
+    },
+    "study/51s/row/f7e0677f109072f5dd37@637add25dda0661cb0c8665e7f8f92e9b19ec59989e6bf09939f1b5035a2d2ac": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "In persons with fractures of the",
+      "sha256": "f645a1db6c6b8d1e7660161ba9d731ca6fc26dc4044433b8c03fda70b13a217c"
+    },
+    "study/51s/row/f7e0677f109072f5dd37@885ce66e8bd5a65ad3ce675ea65ae888695e3a7f56d6f96559112d437544659f": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Fracture of proximal humerus pelvis or",
+      "sha256": "6abc814456b2ff4bc56b4c99e2b6f8db7ba4451374a9340b8afb772fd3a99550"
+    },
+    "study/51s/row/f7e0677f109072f5dd37@c4a679817fab4b2809c76f9d3685e74fad15f9de021899b9eadaf6f64ee74892": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Fractures that are likely related to",
+      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Fracture of proximal humerus pelvis or",
+          "sha256": "6abc814456b2ff4bc56b4c99e2b6f8db7ba4451374a9340b8afb772fd3a99550"
+        }
+      ]
+    },
+    "study/51s/sentence/02b08e7bf77472943d45@02b08e7bf77472943d45ea25f19caacc1ac518b0511bffd2ebc29858ed5f6310": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Fractures of fingers toes face and",
+      "sha256": "06433be39efbe4f3d972a5696944a99901cbe2572f529601959af4e19f17cf52"
+    },
+    "study/51s/sentence/05a26ca9d2ec71461fe6@05a26ca9d2ec71461fe6ad61f431f800a15e7454a6295c5357063b237d25ae6f": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "Romosozumab is contraindicated in patients with",
+      "sha256": "85123c45089c2ec2d1e6cf1225a80814edad6def6bf38130b6096762fd4a9389",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+          "locator": "section: boxed_warning",
+          "firstSix": "EVENITY should not be initiated in",
+          "sha256": "46ff995ac0220822cb23bd39ebf81f3279a956ad54798fb2bc0ae443f141dde8"
+        }
+      ]
+    },
+    "study/51s/sentence/0641960554872093f78a@0641960554872093f78a59d2ee9264a1d37a4459bd731dd5049c69132bbee420": {
+      "source": "Harrison 22e",
+      "locator": "p. 3299",
+      "firstSix": "Renal hypercalciuria is treated with thiazide",
+      "sha256": "5e808d75c068730a12b8f6e5b2a274dbcebfbd5c1abdd07ced0602b2a86a0948"
+    },
+    "study/51s/sentence/06c68cbda9e4c74f1294@06c68cbda9e4c74f1294c6ff18705f06f5191beb76f6a92d5f514fd924336885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "au/bone-fracture-risk includes a history of previous",
+      "sha256": "d656d48c0c3d4f67d8493da4c29711e94bf7b0ee36360456e6a3c7a645e115e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 770",
+          "firstSix": "Another major advantage of this tool",
+          "sha256": "241c6b59a22ca224eaa84b197b08bb68fd4638c0b065f1b6c8da2a9d9bf9ca78"
+        }
+      ]
+    },
+    "study/51s/sentence/07dbfff31ff9a9329af2@07dbfff31ff9a9329af23965ea1dffda05a25add42244759b5966429c4df9a53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "study/51s/sentence/09d17ab893bb21d6ab54@09d17ab893bb21d6ab548a6b22d8a9b1ffb9fa912a2943c9272a85f2c73f15ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Denosumab appears to offer equal protection",
+      "sha256": "1b00093f8c2145fbdd20eaf9206776c09c4a8015202f58416eb9b02bb6b5bc89"
+    },
+    "study/51s/sentence/0bca49c76d6f88a68945@0bca49c76d6f88a689454aff2dd648e4c87225edd4070cd02cc01e20e16cc835": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Current FDA-approved pharmacologic options for osteoporosis",
+      "sha256": "07e311bf579fa7c167da009b06141db2b7584418898c8cba222666f36f8be898"
+    },
+    "study/51s/sentence/0e48b936777a7e22826b@0e48b936777a7e22826b1a0572602496717f88b363417eb81c96ab00e246156d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Markers of bone resorption and formation",
+      "sha256": "d5428fa996d576efbe14b6b04edfb9d6080f52e857f81a5a958c0f7639497ee5"
+    },
+    "study/51s/sentence/15fbfabea7a65d36a237@15fbfabea7a65d36a2370979f76bdc5ad8720d2e2357897d5a77f024065c7eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "These laboratory tests should be considered",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Z-scores of 2.0 or lower are",
+          "sha256": "8b7bb7f0aa84d4fbbda5e560f0c94ddab13e50c490594f653f86135efd1c0a1a"
+        }
+      ]
+    },
+    "study/51s/sentence/18ab538777d356ee06df@18ab538777d356ee06dfc7b68b855892acee2ac39b0d31da28cfb87f064cc662": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "הטיפול ב TERIPARATIDE FORTEO מוגבל לשנתיים",
+      "sha256": "0fda07d5311cf64e0a46dae721d92408bee701fcd9ca776b0475b174467ad40d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "Due to concerns regarding osteosarcoma in",
+          "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
+        }
+      ]
+    },
+    "study/51s/sentence/19b800bfe769b6f8234a@19b800bfe769b6f8234ace82b3128f679f3be4a4f92ba1ab7275c821e1d2e86a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "As many as a third or",
+      "sha256": "b09fb3da1e22d2fc40f08f422761b33d81f07760117f2e28f96d0542a790db82"
+    },
+    "study/51s/sentence/1fc84840e626730506aa@1fc84840e626730506aa600362a6760be05d53b4b76c518edeec3d7967d8a954": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "BMD may also be used to",
+      "sha256": "0950b7893322949ee7052c2171dc90921e1af9466c20ce209c818c83ede508e4"
+    },
+    "study/51s/sentence/1ff1df7b7f27ddbfd8b0@1ff1df7b7f27ddbfd8b021206f524acd2465b9564e2789da8c659fb22a3254ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "However a major limitation of this",
+      "sha256": "37bf7bbf2a199c93857895eb0b1fcddad3b34ae9d4f98a96b7865e5832d1b61b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 770",
+          "firstSix": "Considering that falls are an important",
+          "sha256": "c73c5c9c649ba68548f65d4b749840cbdeea44bda58177eaacd426e90b02254f"
+        }
+      ]
+    },
+    "study/51s/sentence/21994d3f0a0aefc75718@21994d3f0a0aefc7571814c6fe87b7906ec8505ea4e85c797940253561f00660": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Laboratory Testing in Patients with",
+      "sha256": "2559ff12939287231dfc71beed9eaca1194f3aa6a3f7217a9fdb4bc5b531bb54",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+          "locator": "section: boxed_warning",
+          "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
+          "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6"
+        }
+      ]
+    },
+    "study/51s/sentence/225a5a0ede9747eba64e@225a5a0ede9747eba64ee6435d1f97ba16aaaa470ccc3080f39bb6d5e3c63790": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "The physical therapist can provide postural",
+      "sha256": "7b8fea75ddcc111cdd9ebc322b4cdd9f6f48842a769607dd4f4718f4d5af5454",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "Physical therapy is an integral part",
+          "sha256": "6801e77ac41d195c56f62676590700d705ba83056c1da666f2a20d51abce8676"
+        }
+      ]
+    },
+    "study/51s/sentence/23db91137c39d523f54a@23db91137c39d523f54afe4893421b2534db1c0e5ff72e17a9b7ba8e7c93b1a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The 10-year probability of a fracture",
+      "sha256": "d9b4ed59082f17370c611d0f7a5ec6b9d2b33a5ae35366422ed86d8784521782"
+    },
+    "study/51s/sentence/2918f2215e00052f8d54@2918f2215e00052f8d5494fb6cfe88211f07fa78623b08f774296145cc44da37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "However usually 2 years between tests",
+      "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
+    },
+    "study/51s/sentence/2b183aaa483dce474efc@2b183aaa483dce474efc430be7adc376f9c3420d4334fd43fa0292147fcdf62b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "A score of 4 or greater",
+      "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91"
+    },
+    "study/51s/sentence/2b2940f87a6d5689b4cb@2b2940f87a6d5689b4cb7ff6dabb61c69a66ea3fc4a9fca322672e0813a5cd5f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "In clinical practice a single infusion",
+      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
+    },
+    "study/51s/sentence/2bb0aab6bb2f4e70bb9f@2bb0aab6bb2f4e70bb9f04486863053099f1d13f77c7c76038f74032f8119d61": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Good clinical practice Figure 3.Management of",
+      "sha256": "05a442f05bec8ad98c336dbed342a8a2a539d028baf3f8ed34a1a89f4a95437b",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Moderate and major stress If the",
+          "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+        },
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+          "sha256": "ff8b0461c24743086cfeb29d5785f32faf357018112171fe3d951c7783dd3267"
+        }
+      ]
+    },
+    "study/51s/sentence/2e88efac047bc3ae6841@2e88efac047bc3ae68416ff3e7651cf3143ab310971aabd0062dbae6e07f4b26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "Since many osteoporotic fractures result from",
+      "sha256": "fc3cfb6fa8f999d3f88af438dcc8fbf6dfb7e0ced40d8b32c8c3a0be2e2f0b96"
+    },
+    "study/51s/sentence/300b6d3ac8ff1e8568d9@300b6d3ac8ff1e8568d9008dddb18766a3c26a65dc8ca0b27ca5b20bdf737f6b": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א אוסטאונקרוזיס של הלסת ב אי",
+      "sha256": "ddfbbf876d3844e3bc420b190eaa592f2cc7219b2efe83d49be3497f4b4f0190"
+    },
+    "study/51s/sentence/306c872a978cd4e8a02b@306c872a978cd4e8a02b21a8621efabba62a1bd6de3a58fc4b587c79669ceb2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "The increased risk is similar in",
+      "sha256": "ef229459794a5c3a9144999af380bd4b5ffa75bb300bc9414e9ff2dd4584a804",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 770",
+          "firstSix": "the same as the risk of",
+          "sha256": "136466f0857ff0b64043f6d8aa7cc45e0ed459e87157045b1a0a0b191ece3767"
+        }
+      ]
+    },
+    "study/51s/sentence/32b160feee143afc4266@32b160feee143afc42661a049a5c3f2cc56c20b13b7bcec2ecb3a5c662cf84f0": {
+      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json",
+      "locator": "section: Fracture risk assessment tools",
+      "firstSix": "TBS values can be entered on",
+      "sha256": "eca46114242cb33b5ad98179ec221b36998fd9ae2e5770830796cd21c6566425"
+    },
+    "study/51s/sentence/334a216eeb923b24f4a5@334a216eeb923b24f4a53251ae77b5121547ab1a48de4571666d23e34c98f052": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Areal BMD by DXA is expressed",
+      "sha256": "c9b2e1f636215ee9637e50c4cfa7edc9a3fd1faa3bf03a8d09dd555f8d4ea91e"
+    },
+    "study/51s/sentence/3396c3d7dc95093b2c0c@3396c3d7dc95093b2c0c110dbc6c32b01d39cd8e7959a1b0dee0dfae3ebc4d1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3308",
+      "firstSix": "In patients on denosumab who need",
+      "sha256": "c3b7a3d845972af6915cc1e42a11a3b1fd0394f6a2a2be1faf87947e41bf329e"
+    },
+    "study/51s/sentence/33b24dfadac286593693@33b24dfadac28659369357c4ed8e74a5f2ed2621622917184f993ae63d716006": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/sentence/3442d4c594214f90212e@3442d4c594214f90212e9ead2af39507207358ca01e070ea38fee4fb98074591": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
+    },
+    "study/51s/sentence/359ea0b7977d9228e965@359ea0b7977d9228e9656491dae9dafd948b770111917009fbf58fe3188aba3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+      "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617"
+    },
+    "study/51s/sentence/35ed6625ad6082d5579c@35ed6625ad6082d5579ce55578d7ebf02b8ea40de863e714fd80102b76752ca2": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בת78 סובלת מדלקת פרקים כרונית Rheumatoid",
+      "sha256": "025048b0aae5bf21d99ef83c7906a18fe337ccc61a11348538a5558264d3e143",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "היא נוטלת טיפול זה כבר כ",
+          "sha256": "971ca8085667160041beb1ce00e721491a3999fd3126e489c1f8f5e3579abaff"
+        }
+      ]
+    },
+    "study/51s/sentence/3b7a24f4e80fa082f102@3b7a24f4e80fa082f10237cb48858f9a73d1a85a279cbd86b6747c75a0c001d3": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "If denosumab therapy is stopped intravenous",
+      "sha256": "dcf2703dd5efe3f9b0c56ca3988c3a04b3eb896facb45a69e31eda8350afffee"
+    },
+    "study/51s/sentence/3dd5fb9abd2b05273359@3dd5fb9abd2b052733592fdaef122a7cc40329b715fc5e4d25dcc3b487918f0a": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "בת74 הסובלת מאוסטאופורוזיס פונה לבדיקה בגין",
+      "sha256": "046f8655da2f1e82a128fdd5a7f9b4a45badc67f58f12395d4f35965e456a3d2",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "מדווחת שקיבלה טיפול בזריקות לאוסטאופורוזיס בעקבות",
+          "sha256": "053e72e17cc962c89e487447c55f2542e3025b770f302db4ee0a6dc84d9a9b3a"
+        }
+      ]
+    },
+    "study/51s/sentence/40529e952e35833a229e@40529e952e35833a229eac068357ea14d7541a7d1ea62b47bfe5503488782f35": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "EVISTA RALOXIFEM הוכח כמקטין סיכון לשברי",
+      "sha256": "e72c53144e50dcbbda52b13979d54d90590a4ebcdba3e4eb11d6c011a0abae37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "However unlike bisphosphonates denosumab is not",
+          "sha256": "081b023655fceb4eb12eca57d54645ebbf0461f1cfd08962ff96bff8e6bbced5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "Although bisphosphonate therapy in frequent and",
+          "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
+        }
+      ]
+    },
+    "study/51s/sentence/407230b67ce00a3ed832@407230b67ce00a3ed8323de97b811086221e695297ea6733551bed9d52b5d859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "The prevalence of osteoporosis in adults",
+      "sha256": "712d71cea260cec729199e052d958165dc3b2528d1f3b2867ae6c3f44d65abbc"
+    },
+    "study/51s/sentence/429e05c2573b2695b439@429e05c2573b2695b43901bc994ff8c379ffb8e284313e27a1c69cea7432285f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Anabolic agents such as teriparatide abaloparatide",
+      "sha256": "90a45a64589f4de3259e0c7456e011a200872498d6db9645cf6445b3c84fb2ac"
+    },
+    "study/51s/sentence/4468e9e8bbb1b6aa43dd@4468e9e8bbb1b6aa43dd9c6b5bb5f55567505212df71343aa98b84bc67e0d58f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "A gait velocity of less than",
+      "sha256": "261a790ac8558ed10cd27384eac286ad143a1a499b0c5aba5a3728bb62879817",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "Additional office-based screening tests that identify",
+          "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "cannot maintain a semi tandem stand",
+          "sha256": "e7936c0f6b8256f1e531257b26c2d6732f475e21cc0f62997dcbedd68acb82ff"
+        }
+      ]
+    },
+    "study/51s/sentence/464abad2863ea28d296b@464abad2863ea28d296beda9e42a66ac4840b2a7ff90f7c95bb1a4085a23233f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "Half of the patients will refracture",
+      "sha256": "9450d957d653905a3de728a40f1e5e6e931f9886bf58781fd12f741a67d38279"
+    },
+    "study/51s/sentence/485c681e7b2b9f0f6eea@485c681e7b2b9f0f6eeabfeafed1e0e35b0f6af2072edc6944a7beaecac18c92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/sentence/493a62d505426d24dbb0@493a62d505426d24dbb0e31d9d7fd5b30100ae970a945256a08fcd6398975a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "In general as anabolic agents both",
+          "sha256": "b6cc8fb8e0f504eff10425f7050a4b15e49a9ddcd357ee9cedac8f2e7b32088b"
+        }
+      ]
+    },
+    "study/51s/sentence/4acd183000c49979e849@4acd183000c49979e84963d6b898595e3a4109afccd911cef3711d68ca37d92e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "BONE CELLS The cells involved in",
+      "sha256": "44c40c0a3a0095495b56296eafb719ba7fdbd651c930f1fe83c02b2b161b789a"
+    },
+    "study/51s/sentence/4c159f0e9e4d9ea61e24@4c159f0e9e4d9ea61e244d697836fd0f8b77a870a9e5658cbddc55f0dee1ea19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Additional important factors include a previous",
+      "sha256": "696628e7902a90476240ffb66d8eb7948788b48bb9c91fc4106358219a98674f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+          "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617"
+        }
+      ]
+    },
+    "study/51s/sentence/4cd9058c8dc34336dedc@4cd9058c8dc34336dedc125e77d75c7032ef6c49a38c3f0ca906ee4aa06e16f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Many studies demonstrate rates of bone",
+      "sha256": "fca8dc2d6d2d7c69a300ba7eab17419198a090aba9fd9ac4723abea3f47f5b71"
+    },
+    "study/51s/sentence/4e4e97c79f6482370f6b@4e4e97c79f6482370f6bf4650eb2286736401c4e4f958f6d808feba6ddb833d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Table 51-3 lists the major secondary",
+      "sha256": "0f358e65b423887323a5f0ac10bbba91cd2570126d9413210fb21d031963edcc"
+    },
+    "study/51s/sentence/4ff0670bacf384836993@4ff0670bacf3848369937aac99231b8abf832619b3001e4a42b8e1eec51fc056": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Additional office-based screening tests that identify",
+      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
+    },
+    "study/51s/sentence/52a09402f11943c81b4c@52a09402f11943c81b4c6fe5645146681e2be08e62cc267f124ec592292ab896": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Greater than 50 of all hip",
+      "sha256": "3ac1cd4a831d1e313d6a4a3e67d8841438213d27b795c5c6886b39593b87bda8"
+    },
+    "study/51s/sentence/54d42b7e15e54fb3d70a@54d42b7e15e54fb3d70a4dd2c5f8887252ee2d8e2a33f1defb577bdf2f7fc7d8": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "BISPHOSPHONATES ג",
+      "sha256": "1894c2dc3e439932eb4ee941b9d56a3e327cee72f0047fa6d61bd539441bf0a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "In osteoporotic patients who require pharmacologic",
+          "sha256": "082fa5e4a6bb725836260f43c5a1b3e1a02406389a5bb5d427827a3e31de8114"
+        }
+      ]
+    },
+    "study/51s/sentence/550c15b9b9f3e6b638b4@550c15b9b9f3e6b638b46c9143f549476fd4d64670c0673c3cc7096b0ce6b23d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Denosumab Denosumab is a humanized monoclonal",
+      "sha256": "fe97fb5ad533b29b72a8f8659f8328e5cc2aa72015f3cd028edfe01008f3efd2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "However unlike bisphosphonates denosumab is not",
+          "sha256": "081b023655fceb4eb12eca57d54645ebbf0461f1cfd08962ff96bff8e6bbced5"
+        }
+      ]
+    },
+    "study/51s/sentence/550cfe8499ac67ccec78@550cfe8499ac67ccec787bb1168f60150818af02da50261c1ce86d60fbd07269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The major limitations to the use",
+      "sha256": "a16cc05f4a8a06ec3bf4b8459a313edb6db8c578702b4db55e2e4b9d712adf7d"
+    },
+    "study/51s/sentence/563e0e2766f46341fd88@563e0e2766f46341fd88a8545595dee26290dce634d04d3ac11121de3fc840dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Osteoporosis may also be defined either",
+      "sha256": "287a386f063268e625a06f0b8ff34e3975a032fb35fd679c2d57f92ff84434a4",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Secondary fracture prevention Fracture of the",
+          "sha256": "8518c2f476cd17e8080957a5f4ef3833b4faa8a3c946c4f1d7a36590a3380acb"
+        }
+      ]
+    },
+    "study/51s/sentence/5e099fd71d5e3f489d2e@5e099fd71d5e3f489d2e8004f110ef9c3a761217c784d5198716cfb0e259bd4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "However since hip fractures lead to",
+      "sha256": "d9212e629e6c0809ab9e3603f2c0ba208cdbaca8458923f8168471988f6cee09"
+    },
+    "study/51s/sentence/5f71f44e659f65aa7729@5f71f44e659f65aa7729de7791f66a5147857f2d12b627356ec969a1ce22849e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Impaired vision early estrogen deficiency dementia",
+      "sha256": "53f7a82f189383de372db90dbb17682cb11860009a29723d0aa5499eea8ff5c1"
+    },
+    "study/51s/sentence/5fc76ddc8f5b36f0bc7e@5fc76ddc8f5b36f0bc7e9a9baed0bc0a6bf04dc3fe06236a6fd80e3dca24fe0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The absolute risk of AFFs in",
+      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "The risk of ONJ in patients",
+          "sha256": "aebbea5d3c2a3fa5eb4318e7eb4267e0784ef6b2fcf782352200d89632c09df6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "Although bisphosphonate therapy in frequent and",
+          "sha256": "3c32351875185b929fc0719891cd9248e14b44fdd2f8d85d0adacc72b8df47aa"
+        }
+      ]
+    },
+    "study/51s/sentence/617b9bd47fe7ec9fdf01@617b9bd47fe7ec9fdf012ac323a5252f0afeb5cbacb4353e6158b4320d2f469d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Findings from pooled analyses of three",
+      "sha256": "a62a1c89741d292d6a69ecdf296a81e2ae36357bcc7157f4e76c3682301dd1d5"
+    },
+    "study/51s/sentence/61dcc317f38b487d0e2a@61dcc317f38b487d0e2a1cba9e03dc63a726252e182dc30dabee1961df061dff": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "4 CONTRAINDICATIONS Prolia is contraindicated in",
+      "sha256": "4b4c748a2edc3ba02345f6467ab0a2af3d1702af6af98ad13e2900ff947f748a",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Fosamax-Plus-D-alendronate-2026-openFDA.json",
+          "locator": "section: contraindications",
+          "firstSix": "4 CONTRAINDICATIONS FOSAMAX PLUS D is",
+          "sha256": "f0cbae10b8ca1fe624e81cdcaaf17ca30e1388de9ab6403ad1fad0c8598296e1"
+        }
+      ]
+    },
+    "study/51s/sentence/68dbb62b99f383d801ba@68dbb62b99f383d801baa1829e87c931d5070b0414627af54d86740da1890c8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Mild-tomoderate vitamin D deficiency may give",
+      "sha256": "ecf30e61938b3dd9517d885638bbd897426778e42c1ae7b509c486de08151a80"
+    },
+    "study/51s/sentence/69af3ba7c14377909c91@69af3ba7c14377909c914e523620ccf3b427fb137c192652330ad2ca8b34a44a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "All should be treated with a",
+      "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
+    },
+    "study/51s/sentence/6b92fa2de686cde5c0f4@6b92fa2de686cde5c0f4dbe4eba1d57d5c33ca9c1339914228067b1203c230ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Serum estrogen levels better predict BMD",
+      "sha256": "dc0f6bdfdd8a5bbf9b59d002ffb1bee006ced1595a2edd05c01254de48ab9d60"
+    },
+    "study/51s/sentence/6ba5e2d1e3d67dfb23e7@6ba5e2d1e3d67dfb23e7f1d1079908027bb15e67cc7f8f1d3b8d526ad9dd3d08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "Therefore in older patients particularly those",
+      "sha256": "0385cef5b2aee3670c863c12700d0f4e379f96aabd0042b385000465ef65ea02",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 775",
+          "firstSix": "TABLE 51-5 PHARMACOLOGIC AGENTS FOR THE",
+          "sha256": "bf04d5bad85a832a4efcba7df2bbc41e19534fe910aad528ddb10fa092856dd4"
+        }
+      ]
+    },
+    "study/51s/sentence/6cfc2e38d1f34f6f8c22@6cfc2e38d1f34f6f8c22a2037ea1ff04ff6d7daac67e5bd611cffa6df1491a2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Because frail older adults may be",
+      "sha256": "f16342e349bf43d1b6cc9b10fc30395eca4855b2fc7cfcc1d87e9bf1e5c22796"
+    },
+    "study/51s/sentence/6dcd55746b44dcde257f@6dcd55746b44dcde257f0dc9f5f33909c39b3a8935033e7fa94635e056032622": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "However it is imperative to treat",
+      "sha256": "d6dc03f733208aca3b6556ac6f51dc9f7489f29502eeb07074128e97c60e99b4"
+    },
+    "study/51s/sentence/72789af4e644d0408e57@72789af4e644d0408e571118f619184a6918589c6c49da950a78a6b8f8e9fb32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Institutionalized patients whether mobile or immobile",
+      "sha256": "88403f697553c3855945fd9c5c97708d73f18d56450722703ad00cba3dbba61d"
+    },
+    "study/51s/sentence/75da8c5d434023f8aa29@75da8c5d434023f8aa29013a46c9cfc6c51a9e80b0063864e8749b6398a5a12f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "In contrast aerobic exercises and low",
+      "sha256": "23bb5e9062759bb254d12d4381aadfaa621e56fe8d2fd005ff317763bd13b249"
+    },
+    "study/51s/sentence/785b88b0b4209c6e3ae3@785b88b0b4209c6e3ae3908552c4e75c7e93938ae38ed625559294f7e945759d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "The most commonly reported secondary causes",
+      "sha256": "b1322fd182dea00b5cbbd98052cc35db676dcc9b126447076c505518320c6524"
+    },
+    "study/51s/sentence/796e11e9de0a43986f14@796e11e9de0a43986f1463b3c2ee63905bf8c5824d4b8e617116d68c2b392821": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "TABLE 51-5 PHARMACOLOGIC AGENTS FOR THE",
+      "sha256": "cb579a62adbcd8befc74aee932cdeb0aa7296b74b4f6975b8ffe382d1c2b5c35"
+    },
+    "study/51s/sentence/7ae233cbefad3fe8758c@7ae233cbefad3fe8758c6838cbcbad6eee51f7b39dcbc393fbe56bf09e3c4eba": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "בת84 מתגוררת בגפה עצמאית בתפקודה קיימת",
+      "sha256": "431dda1458cf2992073ad9f72a01b83861189c71c62e5c6be689be5dd3db3443",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "נבדקה במיון עקב נפילה מגובה עמידה",
+          "sha256": "a8aa31cf4515c62c6abd6779474b0a99f589f70e9f6d314f0eabee5b9e811385"
+        }
+      ]
+    },
+    "study/51s/sentence/7bfd33bb2e190e19f4e5@7bfd33bb2e190e19f4e5a73a823c5d4d2f85775bfc53a8357ff0f00f4895177f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Bone loss typically occurs in the",
+      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+    },
+    "study/51s/sentence/7f5267c033061dab5d9c@7f5267c033061dab5d9c004e40c78220be2da4bc9af00e844384267ed43961a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/sentence/7fc38281e099e61ec917@7fc38281e099e61ec917364a2d5d74dfa7355cd1b9b6c650b916c8d6c94d9fb1": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "קורס של5 ימים שלPREDNISONE 30 mg",
+      "sha256": "6d1410978c2cacff5176ede6a357a428b1d3bca40de2be6932fdf3f3247bcd33",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+          "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Bone loss typically occurs in the",
+          "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+        }
+      ]
+    },
+    "study/51s/sentence/80dbb4fd001daecf3dc0@80dbb4fd001daecf3dc0772c8a0d3cda7c712f9ebb83dc79796f4c96865a9020": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "This includes height loss and progressive",
+      "sha256": "d7bb53d18dd95e11064d877550c7c0119797397fe6001124ceb883379c85cc07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 768",
+          "firstSix": "It is recommended that older persons",
+          "sha256": "f36e574c2d8256c0615587a470ab26f6735f4c0a017ac8c0c94f9ca1350d8fd6"
+        }
+      ]
+    },
+    "study/51s/sentence/81daf9b896da9642105b@81daf9b896da9642105bc6ca132023b971a65a33b666c2e37d2b8324ded8eb95": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "תוספת תכשירי סידן במינון3000 מ ג",
+      "sha256": "77205f3ece47d69bc59d664e3aea90d8e731fd222e2b8553a6ec47db263564a1",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "תוספת ויטמיןD במינון500 יחידות ליום ג",
+          "sha256": "d6c5eb989efad897cec328aab1c49c6e6cb68359ec7c65cdd76e068436ad870f"
+        }
+      ]
+    },
+    "study/51s/sentence/860d60384d60154a6189@860d60384d60154a6189bf52a13a259ed17c7a7f15ea6308694c249d746c4380": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Assessment of BMD should be considered",
+      "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
+    },
+    "study/51s/sentence/876b6762bff0b4778e20@876b6762bff0b4778e201d6722f6bb4cea40a8e1bfbe39881f5532d78c66626f": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Supplemental vitamin D should be administered",
+      "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "The amount of vitamin D required",
+          "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7"
+        }
+      ]
+    },
+    "study/51s/sentence/8983ea6162c981ecf0d6@8983ea6162c981ecf0d66f2348e7b717a9471c410ac079468c423c320d1578fd": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "שבר קודם בחוליה מהווה גורם סיכון",
+      "sha256": "d52d562089ed3749e81e438683d950c0727c371bf8ce42bf5d8fce9f6e31a12e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3292",
+          "firstSix": "However even asymptomatic vertebral fractures are",
+          "sha256": "240e57c34b857a0e6c52e21e980f23e9440f3b908bc8d3f4af40b5edebcf0f33"
+        }
+      ]
+    },
+    "study/51s/sentence/8a45b15a8d3eae749502@8a45b15a8d3eae749502c15c50f4c2932805905394462bbc35464e002f524c69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Postmenopausal osteoporosis occurs in women between",
+      "sha256": "e31d94f155a3402c241db60919a7390dbed5721348788bdb9ec8e82f2ad42620",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 766",
+          "firstSix": "However women also experience accelerated bone",
+          "sha256": "65421beb3fe1d2dfd116db716e8d4fed0cc8cd0cb67c0269a4985b2bd5f86c94"
+        }
+      ]
+    },
+    "study/51s/sentence/8b807ae1f16d826e89d6@8b807ae1f16d826e89d6ec4cb5fc73f3848fb71ca7528a77cd82ebba4d7d26a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3299",
+      "firstSix": "A low urine calcium 50 mg/24",
+      "sha256": "11ef030b856ecd8658c0dd4b44582091dbbe0eff7bbb69a25e8e3930cccff727"
+    },
+    "study/51s/sentence/8c8019dcd5e26bc1c8d1@8c8019dcd5e26bc1c8d1f7eba0d3c4053aed555eaba67d3e24d957d6198e54f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Approximately 50 of women do not",
+      "sha256": "defbae7f385a6845f954edaac9388725600eefa661cc82cfbdff318e490198a5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 760",
+          "firstSix": "Indeed men are at a higher",
+          "sha256": "6f241dba260cc1e5699320edd178731f7fbdea254d8fda834af2dbfa67598db6"
+        }
+      ]
+    },
+    "study/51s/sentence/8fcd592aa612c7b4763a@8fcd592aa612c7b4763a2a4b6f02fd01301bcc4c077db2c8fa54d2fa79e1b157": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Additional important factors include a previous",
+      "sha256": "696628e7902a90476240ffb66d8eb7948788b48bb9c91fc4106358219a98674f"
+    },
+    "study/51s/sentence/920cb04a472bfa094fb4@920cb04a472bfa094fb4bbe95ec082fc7b0c4520a2f4efd51a565dec7878b5da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+      "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Impaired vision early estrogen deficiency dementia",
+          "sha256": "53f7a82f189383de372db90dbb17682cb11860009a29723d0aa5499eea8ff5c1"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "127 lb",
+          "to": "57.6 kg"
+        }
+      ]
+    },
+    "study/51s/sentence/935e09b7e156ec3abb81@935e09b7e156ec3abb810b03ea2b982ff7ea21893ebec9d0318cacd3ac3e6884": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Immobilization predisposes to bone mineral loss",
+      "sha256": "f6de5d03d7d24bd3878fd168536fce670de5af5006712686317742853c5c6333"
+    },
+    "study/51s/sentence/9395ac84363e3c8235c3@9395ac84363e3c8235c393233d88d1ce987997a2f84239596d0fd9f981b6b513": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "In clinical practice a single infusion",
+      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
+    },
+    "study/51s/sentence/9433e5c3e124e8118e0c@9433e5c3e124e8118e0c0f33725669b2bc80d5cb666d2bc116667b9c65ec7a50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 767",
+      "firstSix": "Serum levels of 25 OH vitamin",
+      "sha256": "327d827b4001b173c0a4f2d48256c7c5e7cd6677e6d099a792ccbdc4319428c6"
+    },
+    "study/51s/sentence/944a7d3626dd0ce27c7b@944a7d3626dd0ce27c7b4c6be4bf76d467d7e6fd10f358ae907b578ece13b316": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "The time to therapeutic benefit for",
+      "sha256": "163611149d7cad85896ee27c1c8a9754dafa199743e6bc0fed7a187b283aa02e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 775",
+          "firstSix": "Therefore limited life expectancy in older",
+          "sha256": "1ed5142ae54252f61077c84df29ba75922d336d49c99f58b25d7c256183f71dd"
+        }
+      ]
+    },
+    "study/51s/sentence/95ada2b8045fcd4b2958@95ada2b8045fcd4b2958ab60e54687238f9438aa433e9531cfbea913234652e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Many of the osteoclast-specific markers can",
+      "sha256": "e81d59224025aa21395d4487139baf22da47b9f65b3a92b72888772490105aa3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "Successful antiresorptive therapy which also means",
+          "sha256": "5b20050d4e6f2b9ccd9cde8a2298d5961eb718e96837edd30cb664ef2e6c225c"
+        }
+      ]
+    },
+    "study/51s/sentence/9721e00028e7b65f80b8@9721e00028e7b65f80b8993d128c18ffdef041423ab11c05b99ce30a30780729": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "A score of 4 or greater",
+      "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91"
+    },
+    "study/51s/sentence/98b7912cd74e651423e8@98b7912cd74e651423e82e8d33507cbb5717d59d9db9261a8a2a72a422ddab77": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82"
+    },
+    "study/51s/sentence/9c49c649135e68e54c36@9c49c649135e68e54c36093648857276dc5307810940275edb3be07d6d7ffe75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "OSTEONECROSIS OF THE JAW AND ATYPICAL",
+      "sha256": "cbcbdca7938f77c3612eaa8fed2defdac69c8f433af2fa7b8acabb0468d4d964"
+    },
+    "study/51s/sentence/9e6b22057bd3430ba82f@9e6b22057bd3430ba82fdadeb5b00f026ae49a8ed29fd28efb9350ac7b4ed4bd": {
+      "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "R7-12 Anti-osteoporosis treatment is indicated for",
+      "sha256": "0d6716b005a65e72b5b17b09419f110298990698b53d1cafd912a7ee2f6527a4",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "לאור מינון נמוך שלPrednisone אין צורך",
+          "sha256": "144460f8fff824e742e3c80fcfd5c663f81cfb324d55c3fe24518d24433175e9"
+        }
+      ]
+    },
+    "study/51s/sentence/9ef448c80e6532aeacc4@9ef448c80e6532aeacc4225e0c2559c2f49a26bf0cb35fba2759e150d2568b1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Therefore at this time markers are",
+      "sha256": "78981801aeceb0882ec5fcf5cd77acf0c4df70b8b3fbde1e703a4138841afd46"
+    },
+    "study/51s/sentence/a204fe1b61b30f84d88a@a204fe1b61b30f84d88ad980beb28a8746a0e06c21d1778e2a82042b9f8c406f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "These laboratory tests should be considered",
+      "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 768",
+          "firstSix": "Men are more likely to have",
+          "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
+        }
+      ]
+    },
+    "study/51s/sentence/a34bbd7c5a340cd068a0@a34bbd7c5a340cd068a08b720ae7f6ddc84d8316cac5a3f58c8f9973d2927446": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "בת84 מתגוררת בגפה עצמאית בתפקודה קיימת",
+      "sha256": "431dda1458cf2992073ad9f72a01b83861189c71c62e5c6be689be5dd3db3443"
+    },
+    "study/51s/sentence/a7051e7537bbda16a666@a7051e7537bbda16a6667499eb85d2a13262868f4270ff177842f2f28f8886a6": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מטופלת ב ALENDRONATE 70 מ ג",
+      "sha256": "97e669deb9d5c11733cdc38cab9f60671cf8e9941c6492090da4fb1ed063b3e3",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "בת80 הגיעה למרפאה ל מעקב של",
+          "sha256": "83e72ec3bd3d5188baf7e7b4944b16fde093bea6c6801765b55fa66e43c6d1df"
+        }
+      ]
+    },
+    "study/51s/sentence/a8911a56a3f08fe27138@a8911a56a3f08fe2713856fb1a678d046c1c6a55c161c37866ebf4f700ed1664": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "Z-scores of 2.0 or lower are",
+          "sha256": "8b7bb7f0aa84d4fbbda5e560f0c94ddab13e50c490594f653f86135efd1c0a1a"
+        }
+      ]
+    },
+    "study/51s/sentence/a95931edbd7a68799e0a@a95931edbd7a68799e0a6f998c8fdc028ea1c2eb9194adfefad8cd6d5912db36": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Recommend a diet with adequate total",
+      "sha256": "e5d18c6176a6b6c8520586be539c83ab9d11251ec36accdfbf81bcfe011eb435"
+    },
+    "study/51s/sentence/aac7e18cc0ad65b11a6e@aac7e18cc0ad65b11a6e22458701e8894c340def0a8d23dc53948309ef23c1b6": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "New vertebral fractures occurred as early",
+      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "The antifracture effect declines to pretreatment",
+          "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
+        }
+      ]
+    },
+    "study/51s/sentence/ac45b18dbe2565851452@ac45b18dbe25658514529b6e9aace59d2c6aa4b0dcf531d0a283c3bcbc95ee52": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Reassess patient and BMD status for",
+      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
+    },
+    "study/51s/sentence/ac7adb265af99ee77e43@ac7adb265af99ee77e43d8e064c5b5295459439fda7556104f7376f6da47f5aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "On reaching the age of 90",
+      "sha256": "9f0b3460d33e05ea7cc7820a45972657a0db71fa6fc670bdd9f86caac11e0499"
+    },
+    "study/51s/sentence/b1f409d0451fb440f7db@b1f409d0451fb440f7dba56e9fb63c0b82195477160ae622d71fd54070c2086b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "It is also contraindicated in Paget",
+      "sha256": "0717b8ea9390a9a6932374478c7750da9abbb333d917797b18f71440af5e4682",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "maximum of 24 months Men and",
+          "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
+        }
+      ]
+    },
+    "study/51s/sentence/b4662d5730e88d8fe0d7@b4662d5730e88d8fe0d777a5697ceb165436fb7043453de466d048bd4abd0d80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "The amount of vitamin D required",
+          "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7"
+        },
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Recommend a diet with adequate total",
+          "sha256": "e5d18c6176a6b6c8520586be539c83ab9d11251ec36accdfbf81bcfe011eb435"
+        }
+      ]
+    },
+    "study/51s/sentence/b697206f65c0a0c44223@b697206f65c0a0c442230842658636fd50cf59734b59aaa4e2801bd1d7d83a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Furthermore it is imperative to recognize",
+      "sha256": "50bb542e772dc28abcc334cfed1e0f8bb453fcab3d4cb1e180067ba73e89cfa2"
+    },
+    "study/51s/sentence/b6a7967f7afcd1e89908@b6a7967f7afcd1e8990852938525339bf3f88b51578311c1d53422cb6fbcfd00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "study/51s/sentence/b968b6bc19b245b0725d@b968b6bc19b245b0725d649b6963711f105c67c074ba6bbefad0457b26c6d24b": {
+      "source": "guidelines/Israel-2025-Terrosa-teriparatide-physician-leaflet-Rishum01_21_34206325.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "2.3 Recommended Treatment Duration Use of",
+      "sha256": "b449468d3063c892c9a94e756d787dafd3e76c112c737bf9c15127cd0e53e369"
+    },
+    "study/51s/sentence/b9ec7906f558ebc7cae4@b9ec7906f558ebc7cae45540b96053615110354fac444bfe118558e1c1bfde5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b",
+      "conversions": [
+        {
+          "from": "101.5 °F",
+          "to": "38.6 °C"
+        }
+      ]
+    },
+    "study/51s/sentence/bd25877d06d7095113cc@bd25877d06d7095113ccb15659ad662f5c0758193cb5370246425cec970aea77": {
+      "source": "Harrison 22e",
+      "locator": "p. 3296",
+      "firstSix": "ida TABLE 423-2 Diseases Associated with",
+      "sha256": "406c8fddecec1ef92021a68fbd79db171a32c21c2c2f8de1f061942f08467f25"
+    },
+    "study/51s/sentence/be8ec8681ec239c52dd2@be8ec8681ec239c52dd2ee0079ca4b48f82d618d59d92d4c1d2647fb58b389ec": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "היפרתירואידיזם ב",
+      "sha256": "2410af10f50d0dfe9de1e0b5db92b8d00965dd2dd16625d967390fe9ac840fb6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+          "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+        }
+      ]
+    },
+    "study/51s/sentence/c3f3530b27d3a690bba3@c3f3530b27d3a690bba30c79e735dd9dadd1db9a57cd9442debb2cecf2aebff1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "In defining BMD criteria for osteoporosis",
+      "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
+    },
+    "study/51s/sentence/c51928510497b8e9f251@c51928510497b8e9f2514afae0ec61c61cc1479d82c2ebf7f21c9b00021dd5c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Medications that adversely affect BMD include",
+      "sha256": "d068bfb6aeed18a4a2fb7b070d9a627327e59a39bb87cf8624c69709b44f99c0"
+    },
+    "study/51s/sentence/c533fbca7f688619a2b8@c533fbca7f688619a2b8383742a17486ca56985779c8b16237a9f0cffc815db1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Markers of bone resorption and formation",
+      "sha256": "d5428fa996d576efbe14b6b04edfb9d6080f52e857f81a5a958c0f7639497ee5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "However changes in bone formation markers",
+          "sha256": "ea7329d1deb53a1a19c854e8717d58b4cba880db8a65d9f3e5c4d7c6145e719d"
+        }
+      ]
+    },
+    "study/51s/sentence/c9eafca759062a2a88fb@c9eafca759062a2a88fb45d65297630fc7596707d5f05a29368f8e7476adf438": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "The hip BMD effect is particularly",
+      "sha256": "cc9415053994a810044378faef191db49b968b036f76c9a81600abca04bcb6d0"
+    },
+    "study/51s/sentence/ca2f8663f34e6858ca10@ca2f8663f34e6858ca10efc02a1212653e6f80d93345a6fc99c3458013dedce3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "As many as 50 of women",
+      "sha256": "dec991b46ae36c43e930661a0f98a1b25939a179cac9b84b7a60300ffd09e175"
+    },
+    "study/51s/sentence/cce1f7304f90b999b77f@cce1f7304f90b999b77fb64dd98bde1dd2186acad4bdb6dd695c06c717b7c74f": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "BMD changes of less than 3",
+      "sha256": "32adce9c16cac12227c8f7f4124a3e6a9d372cd5882235472d282bb7aeb2584a"
+    },
+    "study/51s/sentence/cdd1ecc8e7ef4731e8b2@cdd1ecc8e7ef4731e8b2e72e30acb8497e79fdc6c6b922d7afc8966d551499d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 767",
+      "firstSix": "Patients with serum levels between 35",
+      "sha256": "93569920910b4be20cdff3901c1fd040570cbb8cc54633b7437d8c3351ee771e"
+    },
+    "study/51s/sentence/cfa5273973da5a10e889@cfa5273973da5a10e889d4d40fed9343f6b9e4033d9c3cd58baad4f7539b286e": {
+      "source": "guidelines/PubMed-38828931-Demay-2024-ES-vitamin-D-prevention-guideline-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The panel suggests empiric vitamin D",
+      "sha256": "25523d123155448f8a6b4cf843a953d583a05337e3d67e8d5a3f5741d66ca57a"
+    },
+    "study/51s/sentence/d0628f7401ed46812793@d0628f7401ed4681279325fb6f44536ef99d9bc772cdc1f26194299540e265d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Because frail older adults may be",
+      "sha256": "f16342e349bf43d1b6cc9b10fc30395eca4855b2fc7cfcc1d87e9bf1e5c22796"
+    },
+    "study/51s/sentence/d18baefc81a2a201be03@d18baefc81a2a201be03a90f1f7fa24dbd2eefc76da90bcc77d7d205c5a915e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "In contrast senile osteoporosis typically occurs",
+      "sha256": "3dd6c29e9e01d5439d8d52ce100668f0e0747ef312f1e32da73fe8cb5ebd1773",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 759",
+          "firstSix": "It affects both men and women",
+          "sha256": "66413edf6e4bb402465a360fc3ca907d0dc23dcdba1e94adb7f465a4f024f493"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 766",
+          "firstSix": "However in older adults adipose deposits",
+          "sha256": "749926f64509ad94ffadad1fa423f19b59d55eb7a2185199e42764ea8caf62d4"
+        }
+      ]
+    },
+    "study/51s/sentence/d1d0fe382e5fea60e05f@d1d0fe382e5fea60e05fc5407d3710ad4241c050038d62f26bb89210348db064": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "For each standard deviation below peak",
+      "sha256": "8f9f67e37b5029332a9da0a90816c0d4bf21a13d46f0c55eefc59e39327616c6"
+    },
+    "study/51s/sentence/d532372d3a1212cd3481@d532372d3a1212cd3481a87918b91da140865e75741f0a920ce6e3a3e657289d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "study/51s/sentence/d70e287ca75725f3eda2@d70e287ca75725f3eda2d7ad087645b1d578167031533d6add1b3f09da4e4c0a": {
+      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json",
+      "locator": "section: Concerning assessment of fracture risk in postmenopausal women, and men age ≥ 50 years:",
+      "firstSix": "Consider imaging to look for a",
+      "sha256": "a629668ffa6b312d975c407a78f4884d936d1dc0649d3539c4de4667496f2e37"
+    },
+    "study/51s/sentence/d7f7a426c6ce23dbbaaa@d7f7a426c6ce23dbbaaaed9918bc9f83b49315665d5c4f4d1959e53bd08c2f9d": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 Laboratory Testing in Patients with",
+      "sha256": "2559ff12939287231dfc71beed9eaca1194f3aa6a3f7217a9fdb4bc5b531bb54"
+    },
+    "study/51s/sentence/d98ba078f8dcd08cc82f@d98ba078f8dcd08cc82ffdcf22b22f6143e086747f487d4bb5f83f4778eabe7b": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "בת75 בריאה בדרך כלל עצמאית ב",
+      "sha256": "4b6fd3b00339e88299a9b9e1c345a9886de919daafcfffc826ce5e148bc2baac",
+      "also": [
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "טיפול ב ALENDRONAE במינון70 מ ג",
+          "sha256": "3a238689db16406882537e50103232c819a426c2cf25b55167928a34b53ae900"
+        }
+      ]
+    },
+    "study/51s/sentence/dafc7d4f4dd3116f6683@dafc7d4f4dd3116f66836c3d37ab094a7c7eca3f654000c1baf97471b19506fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Glucocorticoid-induced osteoporosis is preventable if treatment",
+      "sha256": "a691fb97b347ce9ca0784bace77e770e1e731716e4c696270191150505dffbb8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Replacement of gonadal hormones and treatment",
+          "sha256": "b1c695a67f7f64dd8225207f30c90b75d2cf4b207ca9a802a841e6add3eac770"
+        }
+      ]
+    },
+    "study/51s/sentence/dc8d6164f80c7d76b6f1@dc8d6164f80c7d76b6f1402357985ce2bfa0e102fb0dc98138defe7f116c245e": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "ATYPICAL FEMORAL FRACTURE ד",
+      "sha256": "c2b3d2c82dec46046d95f88019b2d3e4e365fcbfee4e6c4ec301b75a00e8c68f",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 28",
+          "firstSix": "בת80 ב 7 השנים האחרונות מטופלת",
+          "sha256": "56e5447af0db410920c54db2cfbf7b5421388d4b81cc7530c02655414b0def92"
+        }
+      ]
+    },
+    "study/51s/sentence/dfe582f49a95b077b3a5@dfe582f49a95b077b3a5b6e2edf1e98bb44f96fafb34358eaa55bca38462baa8": {
+      "source": "guidelines/PubMed-37884467-ACR-2022-glucocorticoid-induced-osteoporosis-guideline-abstract.txt",
+      "locator": "section: OBJECTIVE",
+      "firstSix": "The objective is to update recommendations",
+      "sha256": "25089e12024541ef4bd6da40c40d919e04db5534f725b33a93176fcc3aa1b1e8"
+    },
+    "study/51s/sentence/e026d66ab6d1c6cea614@e026d66ab6d1c6cea6143b9135cdb5750f54a9776a8f829362003502600e22b1": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בתקופה של מחלת חום יש ליטול",
+      "sha256": "f97d81d46ecb48cf912a8be27d34970373004a590615cf0a86b4a5be0cde41d0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1530",
+          "firstSix": "Supraphysiologic replacement dosages suppress secretion of",
+          "sha256": "c59463a6b31c1ad9716dce9260eec332ad10bf3a00dcebe2a32384ca3b28de11"
+        }
+      ]
+    },
+    "study/51s/sentence/e199945e88bb38d5509a@e199945e88bb38d5509ad95cb860b35e4ae4d4aaf5993203d4e90eeb38d95380": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "בהדמיה כעת שברי דחיסה חדשים ב",
+      "sha256": "b0507901cd59c61ecc3ae54fb167d3c32655b02ef67469cae196c9f374fde03a",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "Denosumab ג",
+          "sha256": "9dcaf63d96b648b66cd41f5999dbda4754447548e4fb15176aa17194c3056827"
+        }
+      ]
+    },
+    "study/51s/sentence/e3c42ca6eac4b9365b6e@e3c42ca6eac4b9365b6e9e5d256fbcdd86971cf8b7ce92ac282ef409083ec875": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "Fractures that are likely related to",
+      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
+    },
+    "study/51s/sentence/e3edd65891fee9b6fb08@e3edd65891fee9b6fb08cbb71bf7e40f21ab9687d2aafb23cc7cfb403228f1c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Romosozumab was compared with alendronate in",
+      "sha256": "072e0a625fd443785f73d2401f58ea4ce125ad39c56bd076ad040ffb40bbd1f1"
+    },
+    "study/51s/sentence/e68b1607b8a839367f37@e68b1607b8a839367f3775cdaba07fc1daae6006114f146cd678a669d8c9dc96": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ב בדיקת צפיפות העצםT-SCORE 2.22 בצוואר",
+      "sha256": "b5355779b0d9b34332b8869f3f871a008c17918c47ba9a8c727186cb612f260f",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "מה מהאפשרויות הבאות היא הניהול המתאים",
+          "sha256": "d8a2f3fb42861e54ff21890b06009553338546d8cb4eeaa35865a060d06f6cd1"
+        }
+      ]
+    },
+    "study/51s/sentence/e700a948695c0d4f42fb@e700a948695c0d4f42fb9ddb5bda9ee54339553a1f86aea6e2bbe2f863f637ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Assessment of BMD should also be",
+      "sha256": "1ababf4a56b001ebde86c2bb88635bd5cbaa8d370137817475ca3b9f573219c1"
+    },
+    "study/51s/sentence/e9c49f1ffd3c75a8a054@e9c49f1ffd3c75a8a0547c321e2a9ddee901e2a4cef3b9b3e91b4139747a9d54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Progressive resistance strength training of the",
+      "sha256": "091fb43397d0d6e9484770d9972daea21a483f423020b085e8fcf340dbe6c8d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 772",
+          "firstSix": "However exercise and focused physical therapy",
+          "sha256": "b88e16eff311866e69cefdcaae2fc72f548134709f9920fa31cb5cdcfcbca182"
+        }
+      ]
+    },
+    "study/51s/sentence/ea668ae8376b4463f936@ea668ae8376b4463f936dbf3f90da6ecbac4fa8d65394680e215a6b747c80f1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effectiveness of bisphosphonates persists",
+      "sha256": "e58cbce40139e41cfde69cf14bf5075bd6633b99a3b0fd1d8199ab18d827b15c"
+    },
+    "study/51s/sentence/ea81ef0bbc2dd2752922@ea81ef0bbc2dd27529225136e1029d814fb78d4c5e1643191d9aeb6a05291a7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Other measures for preventing bone loss",
+      "sha256": "19e4f8e0c96e808a4d9d5311369928101de5cf0e02ecdb6577e0432234d8d0c5"
+    },
+    "study/51s/sentence/ec0693c4a6ec8e52b169@ec0693c4a6ec8e52b169c52916ba97eabddea98875e0ffe4e426f086166c23da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "The overall risk of repeat fracture",
+      "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
+    },
+    "study/51s/sentence/eef3dceab590686d2793@eef3dceab590686d2793b72df1d6aaee31359516c4d490c09ae235d00b2b3e02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "The clinician should consider the patient's",
+      "sha256": "ac9b5c203d41f2056d8f93f76455f5f69c891890b440438c99f07bc984bfada3"
+    },
+    "study/51s/sentence/f168a848661d6d53ce08@f168a848661d6d53ce083700674a44ac0884f318f12120f4be4ad5ebe388675d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "However since hip fractures lead to",
+      "sha256": "d9212e629e6c0809ab9e3603f2c0ba208cdbaca8458923f8168471988f6cee09"
+    },
+    "study/51s/sentence/f2d8b73cc13f9b6ccc08@f2d8b73cc13f9b6ccc08475547894cd1fdf074feda224ef4171aa8480b64da05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "It is important to exclude diseases",
+      "sha256": "1b3520edb74aac9eb9938bb4503aa7705094960aed2d5584b1fccf026ba9a272"
+    },
+    "study/51s/sentence/f3e25ff0525d5866aece@f3e25ff0525d5866aece0017b50a4fdac344fe236deb5cca3c03c4d77a9bf56a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Additional important factors include a previous",
+      "sha256": "696628e7902a90476240ffb66d8eb7948788b48bb9c91fc4106358219a98674f"
+    },
+    "study/51s/sentence/f5a6378be5b6224830e7@f5a6378be5b6224830e770d35e24880dd101e1b196ecad9b72f038dedf5b418c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Radiographically AFFs are located in the",
+      "sha256": "7a0c757ce97a6820b3bba01bd8606f52ebb9746ae63e98d14ae72edb6b3c8f05"
+    },
+    "study/51s/sentence/f699f8a824774b565701@f699f8a824774b565701f1be86db86fc1b51c97f1da1e4d6e998b59997c77256": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "In addition patients who continue to",
+      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
+    },
+    "study/51s/sentence/f84d95a8715ee7ad3678@f84d95a8715ee7ad36783f08ae194d9516f48987fc9c0c714f1c7abf5bdd45a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Approximately 50 of women do not",
+      "sha256": "defbae7f385a6845f954edaac9388725600eefa661cc82cfbdff318e490198a5"
+    },
+    "study/51s/sentence/fa562e4bd3607f13310c@fa562e4bd3607f13310c37ae31901df91794cb187c7438e9f268efc2531538f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Bisphosphonates are the first-line choice and",
+      "sha256": "a005d138afb7403073222f1f785a68b8c5c480868a776787f9cab499ba5389ae",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 778",
+          "firstSix": "Additionally the presence of risk factors",
+          "sha256": "8efc2c5ab79ee2619a3d980fa13a2235cede610c8c78b6510958afc9c9b6f2e0"
+        }
+      ]
+    },
+    "study/51s/sentence/fd2c1c1f82fb269cf39e@fd2c1c1f82fb269cf39ed6b03a94d839e5eeffa3dee2c70fe763f0784f7e4ce4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Assessment of BMD should be considered",
+      "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
+    },
+    "study/51s/sentence/fd35085d24aca2f010d0@fd35085d24aca2f010d0866882683aca5ef33d24625353d0f5200970cfc0b132": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "Individuals who Identify those at risk",
+      "sha256": "5588b0867a02708463e3c21318a9be9b91a7ac641003440c44baba756100147b"
+    },
+    "study/51s/sentence/fd7706a815d53997fedc@fd7706a815d53997fedc12adec4000344cc355270aff35be6ec47f59c84afc95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Assessment of BMD should be considered",
+      "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
     },
     "study/77s/row/01437c38d20a8af31e03@007f5b158e933767de1aead29e1f557af1070024e5a6aa1afea75e136e0261bc": {
       "source": "Hazzard 8e",
@@ -534031,8 +535543,8 @@
       "change": "d08cea334fea9aee41db455be1bac70ff6a5644edad0bccbc13b73ee20bf83a7"
     },
     "study/51s": {
-      "issue": "lost-facts-2612/51s",
-      "change": "47389371a05a1d088141e99b0e8f0cd356ac36c26b346d955e3858f635ab2c1e"
+      "issue": "summary-2612/51s",
+      "change": "9d789f0f6b79bcd45adacc9bb74cecddf5a7ff24e6e35c1b203d9e5229ac563f"
     },
     "study/53s": {
       "issue": "law-2612/s53/53s",
