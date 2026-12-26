@@ -11588,10 +11588,35 @@
       "locator": "PDF p. 6",
       "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
     },
+    "question/mcq-632ba530eb4611e16d60adfe/option/0@2edeba89564aa03dc9b63746c6fd990e90340d54c7956cce7780e019585b47d3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
+    },
     "question/mcq-632ba530eb4611e16d60adfe/option/1@b0a334964571e21995b57deb181726fb113ccbb5ea32e4388b5784435ca62339": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/trap@29dbfe37baedaba5af77e9d84fe92853117b5a9942c477f10736e6be1075bdc2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/trap@92979293208226a84ab37869cc84341c69732c2c42d204121bc3b6c023a013c1": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "question/mcq-6e0a38035542e644273558de/trap@429070c30fa5fd72c3a566119efa4f480dbf08d3b43368a5005f8f251361fe8a": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
+    },
+    "question/mcq-6e0a38035542e644273558de/trap@9b691ab15d52e5f8e10d58866442c25f9696a77a9e488b66f4593bd45ec1dbbc": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
     },
     "question/mcq-6efa24d560c4df1b871e045b/opening@548153279a57a8778843d6a70da70a18d34c9114a0a142b7752016029233c79d": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -11908,6 +11933,16 @@
       "locator": "PDF p. 9",
       "record": "54a60f3de946b72dcb59094a52b86e7c914771dfc5c518d6b106d8305793493d"
     },
+    "question/mcq-d2ff40cf73dadddd2214f235/trap@df82eb06ad63f0fc4c76bf9b97e432ae3c504fdf660703f1ad8fe5ec0ed452c6": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
+    },
+    "question/mcq-d2ff40cf73dadddd2214f235/trap@effdac2c95c0230985f49aadc33f2b201a202ba029582b4e2ce9d9244798e6d3": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
+    },
     "study/11s/row/d7ef8b2f033809bf7a50@d7ef8b2f033809bf7a509d0ff3ddfdd368d87b8ee725ee8b5508616b7db5833c": {
       "locator": "section: גילוי דם סמוי בצואה",
       "record": "08d132000613e6397ed9ba726b0c9e21c2d3a4b9432ad1d6ecaf6e85c90f6b5b",
@@ -11918,20 +11953,240 @@
       "record": "08d132000613e6397ed9ba726b0c9e21c2d3a4b9432ad1d6ecaf6e85c90f6b5b",
       "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
     },
+    "study/laws/row/04fe352a6206dd70ecfa@1120d702462d28ce76a31ac4c668e09d037f9b5b7dbc4ca361e394a7f725cd91": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "study/laws/row/1418335a1dc5c91d1495@0022f0e49de1b58e2d455e46f8876967cf5e011fd705d782f9cfc49402137ccd": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 38",
+      "record": "857c14e32860d09577a813782c249ed4117a0a53faaf8de2b68871ecfd14bb28"
+    },
+    "study/laws/row/1c0eb9e2ea3f6de7578a@1c0eb9e2ea3f6de7578a84cdc60a0dd887593fef849fdeb34ffc7f1fa449c07d": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 41",
+      "record": "f9d79deec57e8c0b7c6b45fd9b61d12e17ced10b24e9300d28d3927a6c384514"
+    },
+    "study/laws/row/1deff42cb57cd0a76171@d5738490a817c4056be525ee1d50950390f9a0486b2ca27a68a88df8d6cfc5fd": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "record": "51c408395dba8d14ebb73b9258aa0f82587d0df841db98cbeca7b7860f8fc7f2"
+    },
+    "study/laws/row/1ecf189b2f4ae75fe375@88490fb16bd5d82e341bac80012cdc4d4d35eb895b5db3f4a01b866c66e6afc8": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "record": "51c408395dba8d14ebb73b9258aa0f82587d0df841db98cbeca7b7860f8fc7f2"
+    },
+    "study/laws/row/9b199022c6787528b467@b4f74c5dd4be93999d6838df9e29d08d4e071bfed950da3616151f54f3d4d658": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 38",
+      "record": "857c14e32860d09577a813782c249ed4117a0a53faaf8de2b68871ecfd14bb28"
+    },
+    "study/laws/row/c075fa46e0714829ecbe@da62470560b0e852b14d4aa497b44fd90789daf58c70d5c70c8b11fa3b22f580": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/row/ec345d4aa10c93f64a5a@ec345d4aa10c93f64a5af630e43a0a18249ea37aab3329450476c8bd828f264f": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 42",
+      "record": "41507616fab549a3cedb0505f65ecf968206d23391847ce9f95a9d354bc55cf3"
+    },
+    "study/laws/sentence/02cd46a4b5fbca0c2c79@02cd46a4b5fbca0c2c79fe938bb403d15911cdb626e03cb26f3d6fd29115942b": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "a87bb014b1aa9195b181b5997bd769a74b2a2ef7c49418905d46aa925e93e2e3"
+    },
+    "study/laws/sentence/093020bcfa0deeae0c10@093020bcfa0deeae0c1021e812e264b0456fb53819a6d6e486d3a6caa2626462": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "54a60f3de946b72dcb59094a52b86e7c914771dfc5c518d6b106d8305793493d"
+    },
+    "study/laws/sentence/0c7ff1dc2a2086059dbf@0c7ff1dc2a2086059dbfd7d2f140a1f0eb1c9cde5b2dc191d80688aaa68569cd": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "a0912281155cbbb4e4d9988c003cd8f5bb4f17b43007b3154258a37e4221f400"
+    },
     "study/laws/sentence/12d6208eb41ed17fea70@12d6208eb41ed17fea701c585e164ec58838f271ec8fc4cb6b797fcb5e7e49df": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "d0818e8101fcff9f47d0a3aad3cfd6462d824e607c36b98966dbb6f6c1fb7514"
+    },
+    "study/laws/sentence/1de273f02c9c1b1284e6@1de273f02c9c1b1284e67537795670ec48fe2e9c4a678f755bf725063a208211": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "record": "e56c21179714779b70ff6df29c4bc78ed6843a0bc1ccac8eeb4ec207e058f5db"
+    },
+    "study/laws/sentence/1e5f298ae202a0c5877c@1e5f298ae202a0c5877cb8ef10ceb81fe59b66f4cb9a2b88dbb54c26750f0806": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 5",
+      "record": "9797d616f5ea52f25d479504e343116da40ae8ad633d537c41913c1fed8059fa"
+    },
+    "study/laws/sentence/22f29f5c0ff71821cbb0@22f29f5c0ff71821cbb02a809bcad005b30dd544a603aca058dad0a3043a5a20": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "73dfaa4f852ff8b15487f3ede7dff96becbca458a2998c81c0086c6feb691aad"
+    },
+    "study/laws/sentence/255cd884e2b49a3fda5d@255cd884e2b49a3fda5d601239293e5aba461ed092dd7ab39836342e6a3c0641": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "bb5968b4225906b107312d3588d8a613a27760502ae373544ccc885382688360"
+    },
+    "study/laws/sentence/3488883731c729db6739@3488883731c729db67390cb07ddef3fb74ca7e2ad1336e3af03524caa9095de5": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
+    },
+    "study/laws/sentence/36e025baa830c3553406@36e025baa830c35534063cbf504370c72c9ebb6c6ea2106391e8b95a5b110f45": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "23d7ec0502312a568c5f0c42195616144b7347659ef1efab4f7d0883d2b30e64"
+    },
+    "study/laws/sentence/445627187313e1164302@445627187313e11643025d5dd1df20d3ec041c98bb0017cd50162ce3eb07807c": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "8e593d2028a480660bed61758ed4dc17a10110e9b143a36dd29f25bd7f839627"
+    },
+    "study/laws/sentence/467d43343c3506290f07@467d43343c3506290f071b3deebf0d903a82e6486ad922f8e28887911e9a4a8c": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 38",
+      "record": "857c14e32860d09577a813782c249ed4117a0a53faaf8de2b68871ecfd14bb28"
+    },
+    "study/laws/sentence/5008f24bbca845a58c5c@5008f24bbca845a58c5c7f1baa50003c175ce2b76828771bb93af27f1cdc74d2": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 7",
+      "record": "79c30d82d4c3cbcdae23ce67a667d12251ee7a3b48600b7576642f7669640524"
     },
     "study/laws/sentence/5921b3b2d7dea400527e@5921b3b2d7dea400527ea7e8c460acc67461e111a41afd781f04c1872027beff": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "d0818e8101fcff9f47d0a3aad3cfd6462d824e607c36b98966dbb6f6c1fb7514"
     },
+    "study/laws/sentence/5921b3b2d7dea400527e~2@5921b3b2d7dea400527ea7e8c460acc67461e111a41afd781f04c1872027beff": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/sentence/59ee2afc6a2477751deb@59ee2afc6a2477751deb7494498a5eadd99fa8409a01ccc785ef4539dfd74086": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "73dfaa4f852ff8b15487f3ede7dff96becbca458a2998c81c0086c6feb691aad"
+    },
+    "study/laws/sentence/600b4a2cc2589fa1a7e6@600b4a2cc2589fa1a7e677f436c700a9c4806a723cf4cce7725c16159141e674": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "b26754d75538bd76f11c92a264e2acbf1e38859cac4f6f194a906b9859ccadac"
+    },
+    "study/laws/sentence/677556bc4b1c6fdc1ef6~2@677556bc4b1c6fdc1ef62f5bb1d1d986b0cdcadd12c938feb67f20e7df65e6b7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/sentence/723187f995b793c574f6@723187f995b793c574f6142ea8f002bbf5e3f903ef2571d393c090c9695b7520": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/sentence/7682a8f64aed2fb76054@7682a8f64aed2fb760541afb8833dfa2b9b9c98c5bcf05af317fa475a4b24924": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 41",
+      "record": "fbb08e010825e68eb80451f027560f8fb0a73f960a16a8256575e9efc74ed106"
+    },
+    "study/laws/sentence/77771ac90e56c654f94a@77771ac90e56c654f94a1c667d9008b038de52b34391d8be26e2364f482dbadf": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "a0912281155cbbb4e4d9988c003cd8f5bb4f17b43007b3154258a37e4221f400"
+    },
+    "study/laws/sentence/799439548d7ad132d84e@799439548d7ad132d84e627b5230f4e1bbd667e1a0d75215e6138f479768100f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "6590316b75148216f7ea2bebd0dd441c82a0b8d14d8aa9c00c0a145a185065a4"
+    },
+    "study/laws/sentence/7ab2521edd0606763508@7ab2521edd06067635082d1c92738116a5d1fd65f764309d865ca6de338b75d3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "a87bb014b1aa9195b181b5997bd769a74b2a2ef7c49418905d46aa925e93e2e3"
+    },
+    "study/laws/sentence/7de82b92d09a79fc84be@7de82b92d09a79fc84be795340af690d402a477a2f2a8630078871b97bce61c7": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 3",
+      "record": "2fb5e6442e62ee505b06edddb41533f0a475c00ebb48b97d2d3887ad6509fd58"
+    },
+    "study/laws/sentence/851b256cfebfc8610fb8@851b256cfebfc8610fb8712fdf8d98e25d2e1dd425120c1c8b5b3b0344ac8474": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/sentence/865df91c7da89509cc74@865df91c7da89509cc741d48a0bae17ecf66365da8038be03c83fb10ab14c2a9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
+    },
+    "study/laws/sentence/9585378a5ed550b75059@9585378a5ed550b75059deefb1822dfbba0a1ed2a00ae1e443b42bac4acac78d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "54a60f3de946b72dcb59094a52b86e7c914771dfc5c518d6b106d8305793493d"
+    },
     "study/laws/sentence/98dc9fb6ad66e0ed28c4@98dc9fb6ad66e0ed28c440ac9086dac8e58c1acb310791a9ef0a96ea593b1596": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 6",
       "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "study/laws/sentence/98dc9fb6ad66e0ed28c4~2@98dc9fb6ad66e0ed28c440ac9086dac8e58c1acb310791a9ef0a96ea593b1596": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "study/laws/sentence/ad28cccf10346a8cd219@ad28cccf10346a8cd219817f99af01ff154f5ec8e92dc96536d8b44d14e2ebf4": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 43",
+      "record": "e56c21179714779b70ff6df29c4bc78ed6843a0bc1ccac8eeb4ec207e058f5db"
+    },
+    "study/laws/sentence/c7e570708ff6e4bf1645@c7e570708ff6e4bf1645fccc8bf5d3b2129177aa9e24a304fc9620d753247775": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "23d7ec0502312a568c5f0c42195616144b7347659ef1efab4f7d0883d2b30e64"
+    },
+    "study/laws/sentence/d78e06bcbb12b8762471@d78e06bcbb12b876247185098b4379310f2a496efab30f7abee50278760f5acd": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 7",
+      "record": "7b1195499eff31649a73708db8b62c603d16deacc0ca49876449a62fb9e79009"
+    },
+    "study/laws/sentence/da134e2f1de4bf62dc4a@da134e2f1de4bf62dc4a785cf8e9778b993b6d6de4cea672987aed1d2fced0b0": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "study/laws/sentence/e0ba1e3f7b69bba74472@e0ba1e3f7b69bba744729a66d719cc140c22aa4412e483ae870cd61082b028c3": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "491ed4303cee1ec78e4b992ce5f51f3643dfdc02c9aec48ed96f73b61f7b24de"
+    },
+    "study/laws/sentence/e6caed4f87f0637b9146@e6caed4f87f0637b9146c1d6bd311962e638f4f5eef06c8aee3cc98b32a86c3f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "491ed4303cee1ec78e4b992ce5f51f3643dfdc02c9aec48ed96f73b61f7b24de"
+    },
+    "study/laws/sentence/e8c3af3b0fcafbfedae0@e8c3af3b0fcafbfedae004fc8e6a374e221373e6102db0f6215b2a45ee1b1caa": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "b26754d75538bd76f11c92a264e2acbf1e38859cac4f6f194a906b9859ccadac"
+    },
+    "study/laws/sentence/e987452d2176b14cfdf1@e987452d2176b14cfdf1bae278cc703d8a50d450dfa2c2c25cee95d4cfac0c19": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "3f53aa3312d7e31729a243b89fef5726e6c65fa0043dafd610371435fc43fb68"
+    },
+    "study/laws/sentence/f2072d51a3dbffbdf44d@f2072d51a3dbffbdf44dc9ffcd96f745c864634f2b5b43f4d51cacd655ecec77": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "34896f4f95a1294e186969257f40e21612f5fa4a1f30b30020641d7c458640bb"
+    },
+    "study/laws/sentence/f346b1fa00666fc692e9@f346b1fa00666fc692e979f86a99c9e7b9044c0cfbf1b96ab1e7c3a62f003d6d": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 2",
+      "record": "80e3db3224892ce6fe0e5d7b4e001eacdc5123f841b3b786635e4ba6697c9ba8"
     }
   }
 }
