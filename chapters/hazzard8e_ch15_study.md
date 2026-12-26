@@ -42,7 +42,7 @@ The Ultra-Brief CAM starts with two questions, the day of the week and the month
 
 ### RASS and bCAM
 
-The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). **−1 is drowsy:** to your voice he keeps eye contact for **more than 10 seconds**. **−2 is light sedation:** less than 10 seconds.
+The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). **–1 is drowsy:** to your voice he keeps eye contact for **more than 10 seconds**. **–2 is light sedation:** less than 10 seconds.
 
 A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. A negative DTS makes delirium unlikely, and a positive one leads to bCAM.
 
