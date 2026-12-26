@@ -342,7 +342,7 @@ Gerontologically trained social workers are integral to interprofessional geriat
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Temporary decision maker in Israel | No proxy or guardian: the hospital social worker may certify one, with the director's approval.<br>First the spouse, then a child, a parent, a sibling.<br>Valid for 6 months. | <span class="study-source-link">Patient's Rights Act</span> |
+| Temporary decision maker in Israel | For urgent treatment, when the patient cannot consent and has no proxy or guardian.<br>The hospital social worker may certify one, with the director's approval.<br>Valid for 6 months. | <span class="study-source-link">Patient's Rights Act</span> |
 | How common mental illness is | Dementia: about 7%. Depression: 5%, but up to 44% in the homebound and isolated.<br>Anxiety: about 5%, very often with depression.<br>Substance use disorders: about 4%. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
 | Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
 | Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |

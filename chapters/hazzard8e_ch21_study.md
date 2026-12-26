@@ -95,7 +95,7 @@ Clinicians should screen neutrally for cannabis use and ask which specific produ
 
 ### Sexual health
 
-Romantic relationships and sexuality contribute to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>). Sexual activity tends to decline with age. When you compare figures, check whether they count all older adults or only those in a romantic relationship. Despite its importance, sexual health is rarely discussed, and older patients usually must initiate the talk.
+Romantic relationships and sexuality contribute to well-being and quality of life throughout aging (<a href="?chapter=21#book-figure-21-3">Figure 21-3</a>). Sexual activity tends to decline with age. Most older adults value intimacy, yet few talk about it with a clinician, and those who do usually bring it up themselves. When you compare figures, check whether they count all older adults or only those in a romantic relationship. Despite its importance, sexual health is rarely discussed, and older patients usually must initiate the talk.
 
 Silence does not signify lack of interest. Proactively offer **private, neutral opportunities** to discuss sexual health, function, and medication side effects. Do so regardless of age or health status, while respecting a patient's choice to decline.
 
@@ -126,7 +126,7 @@ Other common barriers include dental fear, lack of time, and difficulty finding 
 
 ### Overuse of low-value health care services
 
-Low-value medications, tests, and procedures rarely improve outcomes and expose older adults to avoidable harm. Patient demand may not be what drives most overuse. Older adults largely reject the belief that **"more is usually better"**. Many actually view clinicians as recommending unnecessary tests or treatments.
+Low-value medications, tests, and procedures rarely improve outcomes and expose older adults to avoidable harm. Few older adults believe that more care is always better, and many notice care they do not need. Patient demand may not be what drives most overuse. Older adults largely reject the belief that **"more is usually better"**. Many actually view clinicians as recommending unnecessary tests or treatments.
 
 When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
@@ -318,17 +318,14 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 7-day supply | Keep this much medicine, health supplies, food and water for emergencies. Check that electric medical equipment has another source of power. |
-| Once a week or less | Contact this seldom with people outside the home counts as infrequent. Do not confuse loneliness, which is a feeling, with living alone. |
-| 5 strategies | Cognitive protection: exercise, diabetes control, smoking cessation, hypertension, hearing | — |
-| 3 categories, 9 forms | The scope of everyday ageism. Reporting 3 or more forms went with worse physical and mental health. |
-| 25%–50% | Estimated undiagnosed dementia in developed countries (Brookdale 2025) | — |
-| 95% | Care-dependent older adults receiving care at home (Israel) | — |
-| About 2.5 times | In Israel, emergency visits are this much more frequent at age 85 and older than at 65 to 74: 1,046.8 against 419.0 visits per thousand people. |
-| 5.7% | In Israel, adults 65 and older who needed medicines but went without them in the past year because of cost. |
-| 26.6% | Israelis aged 65 and older who feel lonely sometimes or often. The rate is 32.2% in women and 19.9% in men. |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Habits that protect cognition | Evidence backs physical activity, diabetes control, stopping smoking, blood pressure control and hearing care. | <span class="study-source-link"><a href="?chapter=21#p287">p. 287</a></span> |
+| Medicines skipped for cost | 5.7% of Israelis 65 and older who needed medicines went without them in the past year. |  |
+| Loneliness | In Israel 26.6% of people 65 and older feel lonely sometimes or often.<br>Women 32.2%, men 19.9%.<br>Living alone is not the same as feeling lonely. | <span class="study-source-link"><a href="?chapter=21#p297">p. 297</a></span> |
+| Undiagnosed dementia | An estimated 25% to 50% of cases in developed countries. |  |
+| Emergency supply at home | Keep a 7-day supply of medicines, health supplies, food and water.<br>Electric medical equipment needs another source of power. | <span class="study-source-link"><a href="?chapter=21#p296">p. 296</a></span> |
+| Everyday ageism | Reporting 3 or more of 9 forms went with worse physical and mental health. | <span class="study-source-link"><a href="?chapter=21#p294">p. 294</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a>; Myers-JDC-Brookdale Institute yearbook 2025; State Comptroller, population-aging report (June 2026)</p>
 

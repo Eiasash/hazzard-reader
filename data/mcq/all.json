@@ -842624,7 +842624,9 @@
         "בקבלה נשמר אופן כיסא גלגלים ובשחרור נרשמים שני האופנים שווה בשווה כדירוג משולב.",
         "בקבלה ובשחרור נרשם אופן הליכה בהתאם לאופן הניידות השכיח יותר בשחרור."
       ]
-    }
+    },
+    "retired": true,
+    "retiredReason": "Asks how an American billing form is filled in (the same mode of moving on admission and discharge), not how function is judged."
   },
   {
     "id": "mcq-515aa0c778d34552ff1af8e5",
@@ -842927,7 +842929,9 @@
         "סעיף המדרגות נשאר ריק בקבלה ומדורג 1 בשחרור.",
         "סעיף המדרגות נשאר ריק בקבלה ומקודד 0 בשחרור."
       ]
-    }
+    },
+    "retired": true,
+    "retiredReason": "Asks how an American billing form is filled in (code 0 on admission), and the scale he learns has no score of 0."
   },
   {
     "id": "mcq-009a564d8ad8ea131b6dd916",
