@@ -847599,5 +847599,843 @@
         "text": "\nTrap: The left trace looks fairly flat. Normal thresholds would lie much nearer the top of the chart, around 0 to 25 decibels.\n\nReference · Hazzard 8e, ch. 34, pp. 495–496, Figure 34-5."
       }
     ]
+  },
+  {
+    "id": "mcq-ed0f00d99c8597e5bac82a98",
+    "sourceIndex": 45860,
+    "kind": "practice",
+    "q": "An older patient reports intermittent difficulty swallowing. The clinic reviews consecutive frames from a single swallow during videofluoroscopy. Which interpretation best fits the sequence?",
+    "o": [
+      "Oral retention throughout the swallow",
+      "Delayed pharyngeal response with clearance",
+      "Persistent residue after pharyngeal contraction",
+      "Prompt pharyngeal response with clearance"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 31, pp. 442–443, Figure 31-7",
+    "images": [
+      "data/mcq/images/06d67bc30332bcbad1e3.png"
+    ],
+    "topic": 42,
+    "law": false,
+    "chapter": "31",
+    "chapterTitle": "Disorders of Swallowing",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 31, pp. 442–443, Figure 31-7",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral retention throughout the swallow.** The contrast starts in the mouth but has already reached the pharynx in the middle frame."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Delayed pharyngeal response with clearance.** Contrast collects in the pharyngeal recesses while the response is delayed. Those pools have emptied by the last frame."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Persistent residue after pharyngeal contraction.** Residue would still be visible after the swallow. The final frame shows clearance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prompt pharyngeal response with clearance.** The last frame shows effective clearance, but the preceding collection of contrast shows a delay before the pharyngeal response."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Contrast pools in the pharynx in the middle frame and clears by the end. The delay is in starting the pharyngeal response.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The middle frame alone could be mistaken for residue. Judge what remains when the swallow is complete.\n\nReference · Hazzard 8e, ch. 31, pp. 442–443, Figure 31-7."
+      }
+    ],
+    "explanation": "**Contrast pools in the pharynx in the middle frame and clears by the end. The delay is in starting the pharyngeal response.**\n\n**A. Oral retention throughout the swallow.** The contrast starts in the mouth but has already reached the pharynx in the middle frame.\n**B. Delayed pharyngeal response with clearance.** Contrast collects in the pharyngeal recesses while the response is delayed. Those pools have emptied by the last frame.\n**C. Persistent residue after pharyngeal contraction.** Residue would still be visible after the swallow. The final frame shows clearance.\n**D. Prompt pharyngeal response with clearance.** The last frame shows effective clearance, but the preceding collection of contrast shows a delay before the pharyngeal response.\n\nTrap: The middle frame alone could be mistaken for residue. Judge what remains when the swallow is complete.\n\nReference · Hazzard 8e, ch. 31, pp. 442–443, Figure 31-7."
+  },
+  {
+    "id": "mcq-1ff7732e3fc62f8ae426b0c4",
+    "sourceIndex": 45861,
+    "kind": "practice",
+    "q": "Two immobile nursing home residents have new pressure injuries. Both injured sites are being offloaded. Which wound should the team expect to heal in 2 to 4 weeks with appropriate care?",
+    "o": [
+      "The first wound",
+      "The second wound",
+      "Both wounds",
+      "Neither wound"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
+    "images": [
+      "data/mcq/images/17f762a537747a510a93.png",
+      "data/mcq/images/631a30fe5cb9ad6efa41.png"
+    ],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The first wound.** The shallow pink bed shows exposed dermis, the appearance expected in a stage 2 injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The second wound.** The dark red base beneath separated skin suggests a deep tissue pressure injury. Its depth may become apparent rapidly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Both wounds.** Both surfaces are open, but the dark base in the second photograph signals possible damage beneath the skin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Neither wound.** The first injury shows viable exposed dermis without visible fat or deeper tissue. That pattern has an expected healing time of 2 to 4 weeks."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The first photograph shows a stage 2 pressure injury, which generally heals in 2 to 4 weeks with appropriate care. The second has the dark bed of a deep tissue injury.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The second wound shows a dark bed beneath separated epidermis. A stage 2 bed has viable exposed dermis.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
+      }
+    ],
+    "explanation": "**The first photograph shows a stage 2 pressure injury, which generally heals in 2 to 4 weeks with appropriate care. The second has the dark bed of a deep tissue injury.**\n\n**A. The first wound.** The shallow pink bed shows exposed dermis, the appearance expected in a stage 2 injury.\n**B. The second wound.** The dark red base beneath separated skin suggests a deep tissue pressure injury. Its depth may become apparent rapidly.\n**C. Both wounds.** Both surfaces are open, but the dark base in the second photograph signals possible damage beneath the skin.\n**D. Neither wound.** The first injury shows viable exposed dermis without visible fat or deeper tissue. That pattern has an expected healing time of 2 to 4 weeks.\n\nTrap: The second wound shows a dark bed beneath separated epidermis. A stage 2 bed has viable exposed dermis.\n\nReference · Hazzard 8e, ch. 46, pp. 686–688, Figure 46-1."
+  },
+  {
+    "id": "mcq-5c4a5d9088903d97aff48f99",
+    "sourceIndex": 45862,
+    "kind": "practice",
+    "q": "An incontinent resident needs help turning in bed. During morning care the nurse finds the sacral wound shown. Which assessment should guide the care plan?",
+    "o": [
+      "Moisture damage with superficial erosions",
+      "Partial-thickness pressure injury",
+      "Pressure injury obscured by slough",
+      "Full-thickness pressure injury with a visible bed"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 46, pp. 682, 687–688 and 690, Figure 46-1",
+    "images": [
+      "data/mcq/images/d8ebacc3f9ef9a29f3f4.png"
+    ],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 46, pp. 682, 687–688 and 690, Figure 46-1",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Moisture damage with superficial erosions.** Incontinence can cause multiple small erosions. The photograph shows a single focal cavity with a distinct rim."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Partial-thickness pressure injury.** Exposed dermis alone would leave a shallow pink bed. Here the wound extends beneath the surrounding skin edge."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Pressure injury obscured by slough.** Slough or eschar must conceal the extent of tissue loss for an injury to be unstageable. The open bed here can be seen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Full-thickness pressure injury with a visible bed.** The wound has depth and a rolled edge, with granulation tissue in the base. These are features of a stage 3 injury."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The focal sacral crater with a rolled edge supports full-thickness pressure injury. Turn the resident from side to side and check that the sacrum is free of pressure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Moisture damage lowers tolerance to pressure. Look for the difference between scattered superficial erosions and this focal cavity.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 687–688 and 690, Figure 46-1."
+      }
+    ],
+    "explanation": "**The focal sacral crater with a rolled edge supports full-thickness pressure injury. Turn the resident from side to side and check that the sacrum is free of pressure.**\n\n**A. Moisture damage with superficial erosions.** Incontinence can cause multiple small erosions. The photograph shows a single focal cavity with a distinct rim.\n**B. Partial-thickness pressure injury.** Exposed dermis alone would leave a shallow pink bed. Here the wound extends beneath the surrounding skin edge.\n**C. Pressure injury obscured by slough.** Slough or eschar must conceal the extent of tissue loss for an injury to be unstageable. The open bed here can be seen.\n**D. Full-thickness pressure injury with a visible bed.** The wound has depth and a rolled edge, with granulation tissue in the base. These are features of a stage 3 injury.\n\nTrap: Moisture damage lowers tolerance to pressure. Look for the difference between scattered superficial erosions and this focal cavity.\n\nReference · Hazzard 8e, ch. 46, pp. 682, 687–688 and 690, Figure 46-1."
+  },
+  {
+    "id": "mcq-458dc857257f5ba635d10ac2",
+    "sourceIndex": 45863,
+    "kind": "practice",
+    "q": "An older patient walks unaided at normal speed in the rehabilitation clinic. The image shows the footprints from left to right. Which assessment best targets the pattern on the next walk?",
+    "o": [
+      "Measure random variations in step length",
+      "Examine left swing and right stance",
+      "Examine right swing and left stance",
+      "Check for crossing of the feet"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 50, pp. 747–748 and 751–752, Figures 50-1 and 50-3",
+    "images": [
+      "data/mcq/images/e06fe003dc0582983baa.png"
+    ],
+    "topic": 4,
+    "law": false,
+    "chapter": "50",
+    "chapterTitle": "Mobility Assessment and Management",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 50, pp. 747–748 and 751–752, Figures 50-1 and 50-3",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Measure random variations in step length.** Each color repeats its own spacing from the preceding opposite footprint. A variable gait would change that spacing from step to step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Examine left swing and right stance.** Each blue left footprint lands farther ahead of the preceding grey print than the reverse. The left step covers more ground."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Examine right swing and left stance.** Each grey right print lands only a short distance beyond the preceding blue print. Watch right leg advancement and support on the left together."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Check for crossing of the feet.** The prints remain in separate tracks. The difference is in forward distance between opposite feet."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The right step is consistently shorter. Observe right swing and left stance together, even at normal walking speed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Random variations would change the length of successive steps on the same side. A consistent asymmetry warrants assessment even at normal speed.\n\nReference · Hazzard 8e, ch. 50, pp. 747–748 and 751–752, Figures 50-1 and 50-3."
+      }
+    ],
+    "explanation": "**The right step is consistently shorter. Observe right swing and left stance together, even at normal walking speed.**\n\n**A. Measure random variations in step length.** Each color repeats its own spacing from the preceding opposite footprint. A variable gait would change that spacing from step to step.\n**B. Examine left swing and right stance.** Each blue left footprint lands farther ahead of the preceding grey print than the reverse. The left step covers more ground.\n**C. Examine right swing and left stance.** Each grey right print lands only a short distance beyond the preceding blue print. Watch right leg advancement and support on the left together.\n**D. Check for crossing of the feet.** The prints remain in separate tracks. The difference is in forward distance between opposite feet.\n\nTrap: Random variations would change the length of successive steps on the same side. A consistent asymmetry warrants assessment even at normal speed.\n\nReference · Hazzard 8e, ch. 50, pp. 747–748 and 751–752, Figures 50-1 and 50-3."
+  },
+  {
+    "id": "mcq-b8bbd10c4d6c6c56e14544de",
+    "sourceIndex": 45864,
+    "kind": "practice",
+    "q": "An older patient reports insomnia and daytime sleepiness. The sleep clinic obtains the wrist actigraphy record shown, with successive days running down the page. Which circadian disorder best explains it?",
+    "o": [
+      "Delayed sleep-wake phase disorder",
+      "Irregular sleep-wake rhythm disorder",
+      "Advanced sleep-wake phase disorder",
+      "Non-24-hour sleep-wake rhythm disorder"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 44, pp. 656–657, Figure 44-10",
+    "images": [
+      "data/mcq/images/0083ae1fa503337992b9.png"
+    ],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 44, pp. 656–657, Figure 44-10",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Delayed sleep-wake phase disorder.** A delayed phase puts sleep late relative to the desired bedtime. Here the rest period keeps shifting across successive days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Irregular sleep-wake rhythm disorder.** An irregular rhythm breaks sleep into poorly consolidated bouts. This record has a recognizable rest period that moves across the chart."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Advanced sleep-wake phase disorder.** An advanced phase brings early evening sleepiness and early waking. Here the quiet interval moves later each day."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Non-24-hour sleep-wake rhythm disorder.** The diagonal band of low activity reflects progressive drift of the sleep period. Symptoms recur as sleep moves out of step with the required schedule."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The main rest period moves later on successive days. This drift supports a non-24-hour sleep-wake rhythm.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: One late bedtime could fit a delayed phase. Follow the band of low activity down the chart across several days.\n\nReference · Hazzard 8e, ch. 44, pp. 656–657, Figure 44-10."
+      }
+    ],
+    "explanation": "**The main rest period moves later on successive days. This drift supports a non-24-hour sleep-wake rhythm.**\n\n**A. Delayed sleep-wake phase disorder.** A delayed phase puts sleep late relative to the desired bedtime. Here the rest period keeps shifting across successive days.\n**B. Irregular sleep-wake rhythm disorder.** An irregular rhythm breaks sleep into poorly consolidated bouts. This record has a recognizable rest period that moves across the chart.\n**C. Advanced sleep-wake phase disorder.** An advanced phase brings early evening sleepiness and early waking. Here the quiet interval moves later each day.\n**D. Non-24-hour sleep-wake rhythm disorder.** The diagonal band of low activity reflects progressive drift of the sleep period. Symptoms recur as sleep moves out of step with the required schedule.\n\nTrap: One late bedtime could fit a delayed phase. Follow the band of low activity down the chart across several days.\n\nReference · Hazzard 8e, ch. 44, pp. 656–657, Figure 44-10."
+  },
+  {
+    "id": "mcq-f03192672d5f8a464affad54",
+    "sourceIndex": 45865,
+    "kind": "practice",
+    "q": "Doppler imaging in a heart failure clinic shows the mitral inflow of three patients in sinus rhythm. All have a history of paroxysmal atrial fibrillation. Which patient depends most on atrial contraction to fill the left ventricle?",
+    "o": [
+      "Left tracing (A)",
+      "Middle tracing (B)",
+      "Right tracing (C)",
+      "Left and right tracings equally"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 76, pp. 1168–1169, Figure 76-5",
+    "images": [
+      "data/mcq/images/d4dfc6d3b67ce1899736.png"
+    ],
+    "topic": 18,
+    "law": false,
+    "chapter": "76",
+    "chapterTitle": "Heart Failure",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 76, pp. 1168–1169, Figure 76-5",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Left tracing (A).** Tracing A has a dominant early wave. Most filling occurs before the atrium contracts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Middle tracing (B).** In tracing B the early wave is smaller and delayed. A stronger atrial contraction compensates late in diastole."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Right tracing (C).** Tracing C has a tall, narrow early wave followed by a small atrial wave. Very little additional blood enters late."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Left and right tracings equally.** Both outer tracings show more early than late filling. Neither has the dominant atrial wave seen in the middle tracing."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Tracing B has the largest late wave relative to its early wave. Loss of organized atrial contraction removes an important contribution to ventricular filling in this patient.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The tall peak in the right tracing represents early filling. The second peak shows the contribution from atrial contraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1168–1169, Figure 76-5."
+      }
+    ],
+    "explanation": "**Tracing B has the largest late wave relative to its early wave. Loss of organized atrial contraction removes an important contribution to ventricular filling in this patient.**\n\n**A. Left tracing (A).** Tracing A has a dominant early wave. Most filling occurs before the atrium contracts.\n**B. Middle tracing (B).** In tracing B the early wave is smaller and delayed. A stronger atrial contraction compensates late in diastole.\n**C. Right tracing (C).** Tracing C has a tall, narrow early wave followed by a small atrial wave. Very little additional blood enters late.\n**D. Left and right tracings equally.** Both outer tracings show more early than late filling. Neither has the dominant atrial wave seen in the middle tracing.\n\nTrap: The tall peak in the right tracing represents early filling. The second peak shows the contribution from atrial contraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1168–1169, Figure 76-5."
+  },
+  {
+    "id": "mcq-00c3881634ffb61dd7d6828a",
+    "sourceIndex": 45866,
+    "kind": "practice",
+    "q": "An older patient with diabetes brings a retinal photograph and its accompanying drawing to the clinic. Which complication can arise directly from the change marked in the drawing?",
+    "o": [
+      "A cotton wool spot",
+      "Edema involving the macula",
+      "Hemorrhage into the vitreous",
+      "A retinal microaneurysm"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 99, p. 1573, Figure 99-8",
+    "images": [
+      "data/mcq/images/a56ea3315ac0df344ace.png"
+    ],
+    "topic": 22,
+    "law": false,
+    "chapter": "99",
+    "chapterTitle": "Diabetes Mellitus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 99, p. 1573, Figure 99-8",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A cotton wool spot.** A cotton wool spot reflects infarction of retinal nerve fibers. It does not represent blood escaping from the vessels at the disc."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Edema involving the macula.** Macular edema involves retinal thickening at the macula. The marked vessels arise at the optic disc."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hemorrhage into the vitreous.** The new vessels extend over the retinal surface. They can bleed into the vitreous and threaten vision."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A retinal microaneurysm.** Microaneurysms are small abnormalities of existing retinal vessels. The drawing points to branching new vessels arising from the disc."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**New vessels grow from the optic disc in the drawing. These surface vessels can bleed into the vitreous in proliferative diabetic retinopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Macular edema can occur at any stage of diabetic retinopathy. The new vessels are the clue to proliferative disease.\n\nReference · Hazzard 8e, ch. 99, p. 1573, Figure 99-8."
+      }
+    ],
+    "explanation": "**New vessels grow from the optic disc in the drawing. These surface vessels can bleed into the vitreous in proliferative diabetic retinopathy.**\n\n**A. A cotton wool spot.** A cotton wool spot reflects infarction of retinal nerve fibers. It does not represent blood escaping from the vessels at the disc.\n**B. Edema involving the macula.** Macular edema involves retinal thickening at the macula. The marked vessels arise at the optic disc.\n**C. Hemorrhage into the vitreous.** The new vessels extend over the retinal surface. They can bleed into the vitreous and threaten vision.\n**D. A retinal microaneurysm.** Microaneurysms are small abnormalities of existing retinal vessels. The drawing points to branching new vessels arising from the disc.\n\nTrap: Macular edema can occur at any stage of diabetic retinopathy. The new vessels are the clue to proliferative disease.\n\nReference · Hazzard 8e, ch. 99, p. 1573, Figure 99-8."
+  },
+  {
+    "id": "mcq-2d012f7579eb1cb803a70fe1",
+    "sourceIndex": 45867,
+    "kind": "practice",
+    "q": "During a skin examination in the clinic, an older patient points out a new growth on his back. Which diagnosis best fits the lesion indicated by the arrow?",
+    "o": [
+      "Keratoacanthoma",
+      "Seborrheic keratosis",
+      "Nodular basal cell carcinoma",
+      "Actinic keratosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 93, pp. 1457 and 1459–1460, Figure 93-8",
+    "images": [
+      "data/mcq/images/21c6b1d20a3754934aa3.png"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1457 and 1459–1460, Figure 93-8",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Keratoacanthoma.** The rounded nodule has a central crater packed with keratin. That shape is characteristic of keratoacanthoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Seborrheic keratosis.** A seborrheic keratosis usually looks stuck onto the skin with distinct borders. Here the rim rises around a central plug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nodular basal cell carcinoma.** A nodular basal cell carcinoma often has a translucent pearly surface with branching vessels. The central keratin plug favors keratoacanthoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Actinic keratosis.** An actinic keratosis often bears an adherent white or yellow scale. The arrow indicates a raised crater rather than a patch of surface scale."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The arrow points to a dome with a central keratin plug, favoring keratoacanthoma. Its course is unpredictable, so excision is often recommended.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The nearby smooth nodule can draw attention away from the crater. Look at the growth directly under the arrowhead.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1459–1460, Figure 93-8."
+      }
+    ],
+    "explanation": "**The arrow points to a dome with a central keratin plug, favoring keratoacanthoma. Its course is unpredictable, so excision is often recommended.**\n\n**A. Keratoacanthoma.** The rounded nodule has a central crater packed with keratin. That shape is characteristic of keratoacanthoma.\n**B. Seborrheic keratosis.** A seborrheic keratosis usually looks stuck onto the skin with distinct borders. Here the rim rises around a central plug.\n**C. Nodular basal cell carcinoma.** A nodular basal cell carcinoma often has a translucent pearly surface with branching vessels. The central keratin plug favors keratoacanthoma.\n**D. Actinic keratosis.** An actinic keratosis often bears an adherent white or yellow scale. The arrow indicates a raised crater rather than a patch of surface scale.\n\nTrap: The nearby smooth nodule can draw attention away from the crater. Look at the growth directly under the arrowhead.\n\nReference · Hazzard 8e, ch. 93, pp. 1457 and 1459–1460, Figure 93-8."
+  },
+  {
+    "id": "mcq-5e63042d1c0a5fccd091f40a",
+    "sourceIndex": 45868,
+    "kind": "practice",
+    "q": "A patient with biopsy-proven basal cell carcinoma is referred for surgery. How should the clinician classify the site and visible tumor margins in the referral?",
+    "o": [
+      "Lower-risk site with a distinct border",
+      "High-risk site with a distinct border",
+      "High-risk site with an indistinct border",
+      "Lower-risk site with an indistinct border"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 93, pp. 1457–1458 and 1460, Figure 93-4 and Table 93-2",
+    "images": [
+      "data/mcq/images/690507c61ae21a89bfaf.png"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1457–1458 and 1460, Figure 93-4 and Table 93-2",
+      "outcome": "VERIFIED",
+      "release": "v1067",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:34:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower-risk site with a distinct border.** The lesion involves the nose, a high-risk site. The edge of the surrounding plaque is also hard to trace."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". High-risk site with a distinct border.** The nose is a high-risk site. The edge of the central ulcer does not outline the surrounding plaque."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". High-risk site with an indistinct border.** The nasal site and ill-defined margins both raise concern for hidden extension. Comprehensive margin assessment is important when planning removal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lower-risk site with an indistinct border.** The plaque fades into adjacent skin, so the border is indistinct. The nose belongs to the high-risk facial zone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The ulcer sits on the nose within a poorly defined plaque. Tumor can extend beyond the visible edge.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An ulcer can look distinct within a wider plaque. Trace the edge of the plaque when planning excision.\n\nReference · Hazzard 8e, ch. 93, pp. 1457–1458 and 1460, Figure 93-4 and Table 93-2."
+      }
+    ],
+    "explanation": "**The ulcer sits on the nose within a poorly defined plaque. Tumor can extend beyond the visible edge.**\n\n**A. Lower-risk site with a distinct border.** The lesion involves the nose, a high-risk site. The edge of the surrounding plaque is also hard to trace.\n**B. High-risk site with a distinct border.** The nose is a high-risk site. The edge of the central ulcer does not outline the surrounding plaque.\n**C. High-risk site with an indistinct border.** The nasal site and ill-defined margins both raise concern for hidden extension. Comprehensive margin assessment is important when planning removal.\n**D. Lower-risk site with an indistinct border.** The plaque fades into adjacent skin, so the border is indistinct. The nose belongs to the high-risk facial zone.\n\nTrap: An ulcer can look distinct within a wider plaque. Trace the edge of the plaque when planning excision.\n\nReference · Hazzard 8e, ch. 93, pp. 1457–1458 and 1460, Figure 93-4 and Table 93-2."
   }
 ]
