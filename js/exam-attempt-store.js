@@ -35,7 +35,7 @@ window.HazzardExamAttempts=(()=>{
     const size=sittingSize(r?.sitting),ids=r?.ids;
     if(!validResult(r)||!Array.isArray(ids)||ids.length!==size||new Set(ids).size!==size||!ids.every(idOK)||!record(r.answers)||
       !Object.entries(r.answers).every(([q,n])=>ids.includes(q)&&Number.isInteger(n)&&n>=0&&n<=4)||!Array.isArray(r.flags)||!r.flags.every(q=>ids.includes(q)))return null;
-    return {id,sitting:r.sitting,status:'submitted',startedAt:r.at-r.timeMs,deadline:r.at,ids:[...ids],answers:{...r.answers},flags:[...r.flags],position:0,at:r.at,commit:null,crossed:{}};
+    return {id,sitting:r.sitting,logToken:r.logToken,status:'submitted',startedAt:r.at-r.timeMs,deadline:r.at,ids:[...ids],answers:{...r.answers},flags:[...r.flags],position:0,at:r.at,commit:null,crossed:{}};
   }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error(HazzardHealth.trouble.examHistory);return v;}
   function merge(a,b){

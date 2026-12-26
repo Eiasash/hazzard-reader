@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1046",
+      "date": "2026-12-26",
+      "changes": [
+        "Backup and Diagnostics now save the same file with your notes, answers and study report. Use Copy in Diagnostics to share only technical details.",
+        "Diagnostics shows first tries, questions still wrong after repeated misses and chapters opened without reading.",
+        "The study report separates reading and answering from short visits to the menus. New attempts keep time spent on the question and its explanation."
+      ]
+    },
+    {
       "version": "v1045",
       "date": "2026-12-26",
       "changes": [

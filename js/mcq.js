@@ -342,14 +342,82 @@ window.HazzardMCQ = (() => {
     return control&&!control.disabled&&control.getClientRects().length?control:null;
   }
   const questionId=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id);
-  function validLog(v){return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,entries])=>questionId(id)&&Array.isArray(entries)&&entries.every(e=>Array.isArray(e)&&e.length===6&&Number.isInteger(e[0])&&e[0]>=0&&['c','w','u'].includes(e[1])&&[0,1].includes(e[2])&&typeof e[3]==='string'&&e[3].length>0&&e[3].length<200&&['answer','unsure'].includes(e[4])&&typeof e[5]==='boolean'&&(e[4]!=='unsure'||e[1]==='u'&&e[2]===0)));}
+  // Positions 0–5 stay the original attempt. The optional tail holds seconds
+  // to answer, visible explanation seconds, minute in the sitting and whether
+  // a reading link was followed. A missing observation is never a zero.
+  const validTime=n=>n===null||Number.isSafeInteger(n)&&n>=0;
+  const validTiming=t=>Array.isArray(t)&&t.length===4&&t.slice(0,3).every(validTime)&&[0,1,null].includes(t[3]);
+  function validLog(v){
+    return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,entries])=>questionId(id)&&Array.isArray(entries)&&
+      entries.every(e=>Array.isArray(e)&&(e.length===6||e.length===10&&validTiming(e.slice(6)))&&
+        Number.isInteger(e[0])&&e[0]>=0&&['c','w','u'].includes(e[1])&&[0,1].includes(e[2])&&
+        typeof e[3]==='string'&&e[3].length>0&&e[3].length<200&&['answer','unsure'].includes(e[4])&&
+        typeof e[5]==='boolean'&&(e[4]!=='unsure'||e[1]==='u'&&e[2]===0)));
+  }
+  // Earlier readers require exactly six fields. Store the optional tails in
+  // the very same log, beside the corresponding rows, for file exchange only.
+  function portableLog(raw){
+    try{
+      const log=JSON.parse(raw);
+      if(!validLog(log))return raw;
+      const times={};
+      for(const [id,rows] of Object.entries(log.items)){
+        if(rows.some(e=>e.length>6))times[id]=rows.map(e=>e.length>6?e.splice(6):null);
+      }
+      return Object.keys(times).length?JSON.stringify({...log,times}):raw;
+    }catch{return raw;}
+  }
+  // Older rows have minute precision. Preserve their tie-breaker. New
+  // rows also record the offset within the minute after any Today prefix.
+  function attemptOrder(a,b){
+    if(a[0]!==b[0])return a[0]-b[0];
+    const within=e=>{
+      const suffix=e[3].slice(e[3].lastIndexOf(':')+1);
+      return /^[0-9a-z]{10}$/.test(suffix)?parseInt(suffix.slice(0,4),36):-1;
+    };
+    return within(a)-within(b)||a[3].localeCompare(b[3]);
+  }
   function mergeLog(a,b){
     const maps=new Map();
-    for(const source of [b,a])for(const[id,entries]of Object.entries(source.items)){
-      const key=currentId(id);if(!maps.has(key))maps.set(key,new Map());const events=maps.get(key);
-      for(const e of entries){const old=events.get(e[3]);if(!old)events.set(e[3],[...e]);else{const winner=JSON.stringify(e.slice(0,5))<JSON.stringify(old.slice(0,5))?e:old;events.set(e[3],[...winner.slice(0,5),old[5]||e[5]]);}}
+    for(const source of [b,a])for(const [id,entries] of Object.entries(source.items)){
+      const key=currentId(id);
+      if(!maps.has(key))maps.set(key,new Map());
+      const events=maps.get(key);
+      for(const [i,row] of entries.entries()){
+        const tail=source.times?.[id]?.[i];
+        const e=row.length===6&&validTiming(tail)?[...row,...tail]:row;
+        const old=events.get(e[3]);
+        if(!old){events.set(e[3],[...e]);continue;}
+        const winner=JSON.stringify(e.slice(0,5))<JSON.stringify(old.slice(0,5))?e:old;
+        const merged=[...winner];merged[5]=old[5]||e[5];
+        if(e.length>6||old.length>6){
+          for(let j=6;j<=9;j++){
+            const seen=[e[j],old[j]].filter(Number.isFinite);
+            merged[j]=seen.length?Math.max(...seen):null;
+          }
+        }
+        events.set(e[3],merged);
+      }
     }
-    return {version:1,items:Object.fromEntries([...maps].sort(([a],[b])=>a.localeCompare(b)).map(([id,m])=>[id,[...m.values()].sort((a,b)=>a[0]-b[0]||a[3].localeCompare(b[3]))]))};
+    return {version:1,items:Object.fromEntries([...maps].sort(([a],[b])=>a.localeCompare(b)).map(([id,m])=>[id,[...m.values()].sort(attemptOrder)]))};
+  }
+  function attemptCode(at){
+    // Keep retries within one minute in their actual order.
+    return (at%60000).toString(36).padStart(4,'0')+crypto.getRandomValues(new Uint32Array(1))[0].toString(36).padStart(7,'0').slice(-6);
+  }
+  function explanationTime(id,token,seconds,opened){
+    return HazzardStorage.withWriteLock(()=>{
+      if(HazzardStorage.blocked(LOG_KEY))return;
+      const log=rawValue(LOG_KEY,validLog,emptyLog),list=log.items[id];
+      const index=list?.findIndex(e=>e[3]===token)??-1;
+      if(index<0)return;
+      const e=list[index];
+      if(e.length!==10||e[5])return;
+      const copy=list.slice(),row=copy[index]=e.slice();
+      row[7]=Math.max(e[7]||0,seconds);row[9]=opened?1:e[9]||0;
+      if(e[7]===row[7]&&e[9]===row[9])return;
+      HazzardStorage.setItem(LOG_KEY,JSON.stringify({...log,items:{...log.items,[id]:copy}}));
+    }).catch(()=>{}); // Optional timing can never prevent a grade from being saved.
   }
   function validBad(v){return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,r])=>questionId(id)&&record(r)&&typeof r.bad==='boolean'&&Number.isFinite(r.at)&&r.at>=0);}
   function mergeBad(a,b){const out=emptyBad();for(const source of [b,a])for(const[id,r]of Object.entries(source.items)){const key=currentId(id),old=out.items[key];if(!old||r.at>old.at||r.at===old.at&&!r.bad)out.items[key]={...r};}return out;}
@@ -365,8 +433,8 @@ window.HazzardMCQ = (() => {
   function readBad(){const value=HazzardStorage.readProtected(BAD_KEY,emptyBad);if(!validBad(value))throw Error(HazzardHealth.trouble.blockedStore);return mergeBad(emptyBad(),value);}
   function badItems(){try{return readBad().items;}catch{return {};}}
   function bad(id){return !!badItems()[currentId(id)]?.bad;}
-  function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now(),prior){
-    if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
+  function logAction(q,kind='answer',eventId=null,at=Date.now(),prior){
+    eventId ||= attemptCode(at);
     try{const before=(prior??currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers))[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&(!before?.checked||!Number.isInteger(before.selected)||HazzardChanged.rewritten(q,before))?1:0,eventId,kind,false]};}catch{return null;}
   }
   function appendLog(action){
@@ -374,7 +442,18 @@ window.HazzardMCQ = (() => {
     if(HazzardStorage.blocked(LOG_KEY))throw Error(HazzardHealth.trouble.logSave);
     const value=rawValue(LOG_KEY,validLog,emptyLog),incoming=emptyLog();
     for(const {id,entry} of Array.isArray(action)?action:[action])(incoming.items[id]||=[]).push(entry);
-    HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
+    // A normal tap adds one attempt to one question. Reuse the validated
+    // log and replace only that list. Imports and full papers still merge.
+    if(Array.isArray(action)){
+      HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
+      return;
+    }
+    const {entry}=action,{items}=value;
+    const previous=items[action.id],last=previous?.at(-1);
+    const ordered=!last||attemptOrder(last,entry)<0;
+    const next=ordered&&!previous?.some(e=>e[3]===entry[3])?
+      {...value,items:{...items,[action.id]:[...(previous||[]),entry]}}:mergeLog(value,incoming);
+    HazzardStorage.setItem(LOG_KEY,JSON.stringify(next));
   }
   function rollbackAnswer(previousValues,error){
     let restored=true;
@@ -1331,9 +1410,12 @@ window.HazzardMCQ = (() => {
   }
   let todayCatalog,todayProgressStamp,todayProgressValue;
   function publishTodayProgress(items=todayCatalog){
+    return HazzardStorage.withGradeLog(()=>publishDay(items));
+  }
+  function publishDay(items){
     if(!items)return null;
     const keys=[CURSORS_KEY,KEY,LOG_KEY,BAD_KEY,SETTINGS_KEY,HazzardReview.KEY];
-    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(key=>localStorage.getItem(key))];
+    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(HazzardStorage.storedValue)];
     if(items!==todayCatalog||!todayProgressStamp||stamp.some((value,i)=>value!==todayProgressStamp[i])){
       // Every surface uses the device's run and the current grades, independent of its history entry.
       const session=todaySession(null,stamp[0]),batch=dailyReviewBatch(items,session);
@@ -1561,7 +1643,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,questionButton,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {portableLog,validTiming,attemptCode,explanationTime,escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,questionButton,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

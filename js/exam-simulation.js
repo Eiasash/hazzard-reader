@@ -76,18 +76,21 @@ window.HazzardSimulation = (() => {
     const list=questions(s,all),now=Date.now(),ended=Math.min(now,s.deadline),normal=HazzardMCQ.readStore(),review=HazzardReview.read(),answerUpdates={};
     // Store only changed review records; preserve the user's daily batch/settings.
     const reviewUpdates={...review,items:{}},logs=[],prior=HazzardMCQ.currentAnswers(normal.answers);
+    // A sitting has one committed submission per question. Keep its
+    // short event key with the saved result so review updates that attempt.
+    s.logToken=HazzardMCQ.attemptCode(ended);
     let correct=0,total=0;
     list.forEach((q,i)=>{
       const id=s.ids[i],selected=s.answers[id]??null,at=Math.max(ended,(normal.answers[q.id]?.at||0)+1,(review.items[q.id]?.at||0)+1);
       answerUpdates[id]={selected,checked:selected!==null,at};
-      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended,prior);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
+      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.logToken,ended,prior);if(action){if(HazzardMCQ.validTiming(s.timing?.[id]))action.entry.push(...s.timing[id]);action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
       if(!scored(q,s.sitting))return;
       total++;const right=selected!==null&&q.accepted.includes(selected);if(selected!==null&&scoreAccepted(q,s.sitting).includes(selected))correct++;
       const previous=HazzardReview.withGradeTime(review.items[q.id],normal.answers[q.id]);
       if(selected!==null&&(!right||previous))reviewUpdates.items[q.id]=HazzardReview.result(previous,{correct:right,unsure:previous?.unsure||false},at);
     });
     // The sitting's own answers stay with its result, so it reopens in full after a later paper replaces the session.
-    const result={sitting:s.sitting,at:ended,correct,total,answered:Object.keys(s.answers).length,timeMs:Math.max(0,ended-s.startedAt),automatic:automatic||now>=s.deadline,
+    const result={sitting:s.sitting,at:ended,logToken:s.logToken,correct,total,answered:Object.keys(s.answers).length,timeMs:Math.max(0,ended-s.startedAt),automatic:automatic||now>=s.deadline,
       ids:[...s.ids],answers:{...s.answers},flags:[...s.flags]};
     s.status='submitting';s.commit={answers:answerUpdates,review:reviewUpdates,logs};s.at=Math.max(now,s.at+1);v.at=s.at;v.history[s.id]=result;
     write(v);return finish(v,list);
@@ -423,7 +426,7 @@ window.HazzardSimulation = (() => {
           if(s.status==='submitted'&&reviewing)ensureRefs();
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
           const flaggedSet=new Set(s.flags),flaggedCount=s.ids.filter(qid=>flaggedSet.has(qid)).length,unansweredCount=s.ids.filter(qid=>s.answers[qid]===undefined).length;
-          window.HazzardDebug?.study?.shown(host,q,s.position,s.ids.length,choice!==undefined,false,unansweredCount);
+          window.HazzardDebug?.study?.shown(host,q,s.position,s.ids.length,choice!==undefined,false,unansweredCount,done&&choice!==undefined?s.logToken:null);
           const slots=s.ids.map((qid,i)=>{
             const answer=s.answers[qid],marked=flaggedSet.has(qid);
             const status=done&&!scored(list[i],s.sitting)?'unscored':answer===undefined?'unanswered':!done?'answered':scoreAccepted(list[i],s.sitting).includes(answer)?'correct':'wrong';
@@ -604,7 +607,11 @@ window.HazzardSimulation = (() => {
         }
         else if(action==='cancel'){confirmAttempt=exitAttempt=null;}
         else if(action==='flag')edit(s=>{const id=s.ids[s.position];s.flags=s.flags.includes(id)?s.flags.filter(x=>x!==id):[...s.flags,id];});
-        else if(b.dataset.choice!==undefined)edit(s=>{s.answers[s.ids[s.position]]=Number(b.dataset.choice);});
+        else if(b.dataset.choice!==undefined)edit(s=>{
+          const id=s.ids[s.position],timing=window.HazzardDebug?.study?.answerClock(HazzardMCQ.currentId(id));
+          s.answers[id]=Number(b.dataset.choice);
+          if(timing)(s.timing||={})[id]=timing;
+        });
         else if(targetSlot!==undefined){edit(s=>{s.position=Number(targetSlot);},true);gridOpen=false;}
         else if(action==='next'||action==='prev'){edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);gridOpen=false;}
          render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;

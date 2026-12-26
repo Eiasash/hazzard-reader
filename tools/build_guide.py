@@ -279,7 +279,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, under Backup, tap Save file. On a new phone, tap Restore and choose that file: your answers, highlights and notes come back. The same file joins a phone and a computer: restoring keeps what you did on each. Text size, font and dark theme are on the same page.',
+           'In Settings, open Backup and tap Save file. The file contains your answers, notes, highlights and diagnostics. On a new phone or computer, tap Restore and choose that file. Your work on both devices is kept. Diagnostics stay on the original device when you restore.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
