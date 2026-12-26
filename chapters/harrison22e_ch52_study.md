@@ -93,7 +93,7 @@ When hyperbilirubinemia accompanies other liver test abnormalities, **history** 
 | Unconjugated hyperbilirubinemia cutoff | Direct fraction <15% of total serum bilirubin | pp. 321–322 |
 | Delta bilirubin vs free conjugated bilirubin half-life | 18–20 days (albumin-bound) vs ~4 h | p. 321 |
 | Uncomplicated hemolysis bilirubin ceiling | Rarely >86 μmol/L (5 mg/dL) | p. 323 |
-| Gilbert's syndrome prevalence, UDPGT, and bilirubin | It affects 3–7% of the population, with a male-to-female ratio of 1.5–7:1. UDPGT activity is 10–35% of normal. Bilirubin is almost always below 103 μmol/L (6 mg/dL). | <span class="study-source-link">p. 323</span> |
+| Gilbert's syndrome prevalence, UDPGT, and bilirubin | It affects 3–7% of the population, with a male-to-female ratio of 1.5–7:1.<br>UDPGT activity is 10–35% of normal.<br>Bilirubin is almost always below 103 μmol/L (6 mg/dL). | <span class="study-source-link">p. 323</span> |
 | Crigler-Najjar type I vs type II bilirubin | Type I >342 μmol/L (>20 mg/dL); Type II 103–428 μmol/L (6–25 mg/dL, UDPGT ≤10%) | p. 323 |
 | Alcoholic vs acute viral/toxin aminotransferases | Alcohol: AST:ALT ≥2:1, AST rarely >300 U/L; Viral/toxin: >500 U/L, ALT ≥ AST; ≥25× ULN = acute hepatocellular | p. 324 |
 | Acute HCV antibody seroconversion delay | Up to 6 weeks (order HCV RNA acutely) | p. 324 |

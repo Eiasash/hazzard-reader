@@ -45,7 +45,7 @@ In early life the risk factor is low education. In midlife the risk factors are 
 | State | Objective cognition | Daily independence |
 |---|---|---|
 | Normal aging / subjective cognitive decline (SCD) | Normal for age (SCD: perceived decline, normal tests) | Fully intact |
-| **Mild cognitive impairment (MCI)** | Impaired in **at least one domain**. It affects up to 15% to 20% of older adults. Each year **12% to 15%** progress to dementia. The amnestic type is the more likely to become AD. | **Preserved**, although tasks may take longer or need a list. |
+| **Mild cognitive impairment (MCI)** | Impaired in **at least one domain**.<br>It affects up to 15% to 20% of older adults.<br>Each year **12% to 15%** progress to dementia.<br>The amnestic type is the more likely to become AD. | **Preserved**, although tasks may take longer or need a list. |
 | **All-cause dementia** | National Institute on Aging–Alzheimer's Association (NIA-AA): **≥2 of 5 domains** (Diagnostic and Statistical Manual of Mental Disorders [DSM-5]: ≥1 of 6; DSM-5 AD requires memory/learning) | **Lost** (interferes with usual activities; excludes delirium/psychiatric) |
 | **Probable AD** | Insidious months-to-years worsening, amnestic or nonamnestic | Interferes with activities; competing causes excluded |
 
@@ -83,7 +83,7 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 | Subtype | Course & leading domain | Key clues |
 |---|---|---|
 | **AD** | Insidious; recent memory (or language/visuospatial/executive) | Behavioral changes/sundowning later |
-| **Vascular cognitive impairment and dementia (VCID)** | Acute or stepwise, or a gradual slowing of attention and executive function, with poor encoding and retrieval. | By the **VasCog-2-WSO** criteria (International Society for Vascular Behavioural and Cognitive Disorders with the World Stroke Organization<span class="study-source-link">, 2025</span>), MCI typically involves scores 1 to 2 standard deviations (SD) below the norm. The patient still manages the instrumental activities of daily living (IADLs).<br><br>In vascular dementia (VaD), scores are typically at least 2 SD below the norm and the person loses independence.<br><br>Imaging must show vascular disease too, such as **at least 2 lacunes outside the brainstem**. Extensive white matter hyperintensities (WMH) of Fazekas grade 2 to 3 also count. Several infarcts count as well, and so does a single infarct that is large or in a strategic place. One lacune can suffice if it is strategic or accompanied by extensive WMH.<br><br>A single intracerebral hemorrhage must be large, lobar or strategically located to qualify. Otherwise, at least two are needed. |
+| **Vascular cognitive impairment and dementia (VCID)** | Acute or stepwise, or a gradual slowing of attention and executive function, with poor encoding and retrieval. | By the **VasCog-2-WSO** criteria (International Society for Vascular Behavioural and Cognitive Disorders with the World Stroke Organization<span class="study-source-link">, 2025</span>), MCI typically involves scores 1 to 2 standard deviations (SD) below the norm. The patient still manages the instrumental activities of daily living (IADLs).<br><br>In vascular dementia (VaD), scores are typically at least 2 SD below the norm and the person loses independence.<br><br>Imaging must show vascular disease too, such as **at least 2 lacunes outside the brainstem**.<br>Extensive white matter hyperintensities (WMH) of Fazekas grade 2 to 3 also count.<br>Several infarcts count as well, and so does a single infarct that is large or in a strategic place.<br>One lacune can suffice if it is strategic or accompanied by extensive WMH.<br><br>A single intracerebral hemorrhage must be large, lobar or strategically located to qualify. Otherwise, at least two are needed. |
 | **Dementia with Lewy bodies (DLB)** | Progressive fluctuating attention/alertness; visuospatial/executive | Recurrent visual hallucinations, parkinsonism, rapid eye movement sleep behavior disorder (RBD), falls/syncope, neuroleptic sensitivity |
 | **Frontotemporal dementia (FTD)** | Insidious early behavioral or language loss; memory/visuospatial spared | Disinhibition, apathy, empathy loss, perseveration, hyperorality |
 
@@ -100,7 +100,7 @@ In these vascular criteria, gait and urinary symptoms do not support the diagnos
 | Biomarker framework | Diagnostic rule | Cognitively normal + biomarkers |
 |---|---|---|
 | **2018 AT(N)** (amyloid, tau, neurodegeneration) | Amyloid (**low CSF Aβ42** or amyloid PET) + Tau (**high p-tau**) | N markers (total tau, neurofilament light [NfL], atrophy) are nonspecific; fluorodeoxyglucose (FDG) PET separates AD from FTD/DLB |
-| **2024 AA** (Alzheimer's Association) | Abnormal **Core 1** (amyloid PET, CSF ratios, or **plasma p-tau217**; Core 2 tau PET/microtubule-binding-region tau 243 [MTBR-tau243] stages) | **Stage 1** biological AD; Stage 0 = deterministic mutation; **Stage 2** = transitional decline, normal tests; **Stage 3** = MCI (impaired tests, independent); Stages 4–6 = mild/mod/severe dementia |
+| **2024 AA** (Alzheimer's Association) | Abnormal **Core 1** (amyloid PET, CSF ratios, or **plasma p-tau217**; Core 2 tau PET/microtubule-binding-region tau 243 [MTBR-tau243] stages) | **Stage 1** biological AD; Stage 0 = deterministic mutation;<br>**Stage 2** = transitional decline, normal tests;<br>**Stage 3** = MCI (impaired tests, independent);<br>Stages 4–6 = mild/mod/severe dementia |
 | **2024 IWG** (International Working Group) | **Clinical phenotype + positive CSF/PET** required | **Asymptomatic at risk** (NOT AD), except **presymptomatic AD**: Down syndrome, *APP/PSEN1/PSEN2*, *APOE* ε4/ε4 + *SORL1*, or amyloid + neocortical tau PET |
 
 **How to read AD biomarker frameworks (AT(N), AA 2024, IWG 2024)**
@@ -132,10 +132,10 @@ Take **with food** to ease GI upset (altering dosing schedule may ease sleep dis
 
 | Drug | Stage & dosing | Key cautions / renal caps |
 |---|---|---|
-| **Donepezil** | Mild to severe AD. Begin with 5 mg a day for 4 to 6 weeks, then give 10 mg. In moderate to severe AD, 23 mg is possible after 3 months on 10 mg. | It can cause bradycardia, AV block, syncope, insomnia and nausea. Never crush the 23 mg tablet. |
+| **Donepezil** | Mild to severe AD.<br>Begin with 5 mg a day for 4 to 6 weeks, then give 10 mg.<br>In moderate to severe AD, 23 mg is possible after 3 months on 10 mg. | It can cause bradycardia, AV block, syncope, insomnia and nausea. Never crush the 23 mg tablet. |
 | **Galantamine** | Mild–mod AD: immediate-release (IR) 4–12 mg BID or extended-release (ER) 8–24 mg/d | With meals; max **16 mg** if creatinine clearance (CrCl) 9–59 mL/min; avoid <9 |
 | **Rivastigmine** | Oral dose: 1.5–6 mg twice daily. For mild to severe disease, patch strengths are 4.6, 9.5 and 13.3 mg/24 h. | Use the **total daily oral dose** to switch.<br>Below 6 mg daily, use the 4.6 mg/24 h patch.<br>At 6–12 mg daily, use the 9.5 mg/24 h patch. |
-| **Memantine** | Mod–severe AD: IR 10 mg BID or ER 28 mg/d (N-methyl-D-aspartate [NMDA] antagonist) | Headache, dizziness, confusion; CrCl **5–29 mL/min** cap **IR 5 mg BID / ER 14 mg/d**; combo not superior to monotherapy; may be first-line if AChEI-intolerant |
+| **Memantine** | Mod–severe AD: IR 10 mg BID or ER 28 mg/d (N-methyl-D-aspartate [NMDA] antagonist) | Headache, dizziness, confusion;<br>CrCl **5–29 mL/min** cap **IR 5 mg BID / ER 14 mg/d**;<br>combo not superior to monotherapy;<br>may be first-line if AChEI-intolerant |
 
 <span id="ch59s-lecanemab" data-practice-ids="mcq-be30faa89f4f223edef3ac59" data-reader-metadata="exam"></span>**Anti-amyloid antibodies** (confirm amyloid + *APOE* ε4 genotyping; serial MRIs; avoid on anticoagulants or high microbleeds): **lecanemab** slowed 18-mo Clinical Dementia Rating–Sum of Boxes (CDR-SB) by **0.45 pts** (amyloid-related imaging abnormalities with edema [ARIA-E] 12.6% vs 1.7%, infusion reactions 26.4%); **donanemab** slowed 76-wk integrated Alzheimer's Disease Rating Scale (iADRS) by **22.3%** / 2.92 pts (ARIA-E 24.0% vs 2.1%); aducanumab was discontinued in 2024. In *APOE* ε4 homozygotes lecanemab caused ARIA-E in 32.6%.
 
@@ -178,7 +178,7 @@ Six months after suspected pneumonia, **50%** had died.
 |---|---|
 | **1** | No difficulty, either subjectively or objectively (normal adult) |
 | **2** | Subjective complaints of forgetting object locations or word-finding difficulty (normal aged adult) |
-| **3** | Decreased job functioning evident to co-workers; difficulty traveling to new locations; decreased organizational capacity (incipient AD) |
+| **3** | Decreased job functioning evident to co-workers;<br>difficulty traveling to new locations;<br>decreased organizational capacity (incipient AD) |
 | **4** | Decreased ability to perform complex tasks: planning dinner for guests, personal finances/paying bills, shopping (mild AD) |
 | **5** | Requires assistance choosing proper clothing for the day, season, or occasion (moderate AD) |
 | **6a** | Improperly putting on clothes without assistance or prompting (moderately severe AD) |
@@ -302,12 +302,12 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
 | --- | --- | --- | --- | --- |
 | **Memory** | **Symptoms** | Short-term memory loss (may recall parts of key events); may lose enjoyment in reading (difficulty following storyline) | Forgets entire events (some long-term memories remain); repetitive questioning becomes troublesome for caregivers | Complete short-term memory loss; may not recognize familiar people; gradual loss of long-term memories |
 | **Memory** | **Preserved abilities** | Benefits from simple reminders, routines, and habits; still enjoys reminiscing | May still enjoy reminiscing with visual or verbal stimulation | Implicit memory may remain preserved; familiar environments and people may be comforting |
-| **Executive function** | **Symptoms** | Difficulty acting on desired goals (irritation); poor judgment; may struggle with social/behavioral norms; anhedonia or apathy | Very limited problem-solving; angry outbursts; impulsivity; difficulty in new situations; needs reminders or physical support for ADLs | Requires help with all ADLs; cannot independently set or act on goals; gradual loss of motor abilities including dysphagia |
+| **Executive function** | **Symptoms** | Difficulty acting on desired goals (irritation);<br>poor judgment; may struggle with social/behavioral norms;<br>anhedonia or apathy | Very limited problem-solving;<br>angry outbursts; impulsivity;<br>difficulty in new situations;<br>needs reminders or physical support for ADLs | Requires help with all ADLs;<br>cannot independently set or act on goals;<br>gradual loss of motor abilities including dysphagia |
 | **Executive function** | **Preserved abilities** | Decision-making capacity likely intact; comprehension may improve if information presentation is adapted | Capacity for simple everyday decisions may remain even after complex decision-making capacity is lost | — |
 | **Language and communication** | **Symptoms** | Some word-finding difficulties | Pronounced difficulty understanding written or spoken language; trouble making needs known | Gradual loss of speech |
 | **Language and communication** | **Preserved abilities** | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Can engage in conversation (may need environmental supports, e.g., SLP recommendations) | Communicates needs nonverbally via emotional expression (e.g., grimacing for pain) |
 | **Sensory / perceptual** | **Symptoms** | Difficulty interpreting complex visual figures or displays | May develop hallucinations or delusions | May react poorly to noxious environmental stimulation |
-| **Sensory / perceptual** | **Preserved abilities** | Can follow and enjoy simplified visual displays | Can follow and enjoy simplified visual displays | May enjoy individually enhanced sensory environments; tactile stimulation may be preferred over auditory or visual; may respond positively to personalized music |
+| **Sensory / perceptual** | **Preserved abilities** | Can follow and enjoy simplified visual displays | Can follow and enjoy simplified visual displays | May enjoy individually enhanced sensory environments;<br>tactile stimulation may be preferred over auditory or visual;<br>may respond positively to personalized music |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 164, 170, 172–173</p>
 
@@ -398,8 +398,8 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
 
 | Key component | Early stage | Middle stage | Late stage |
 | --- | --- | --- | --- |
-| **Personalized, goal-oriented care plan** | Functional, sensory, and language assessment; stage-appropriate meaningful goals; advance care planning and surrogate naming; weigh cognitive/behavioral pharmacotherapy and monitor adverse effects | Continue weighing cognitive/behavioral pharmacotherapy pros/cons and monitoring adverse effects | Engage family and surrogates to interpret nonverbal communication; consider discontinuing AChEI |
-| **Periodic goal and care-plan review** | Community resources for meaningful activity; assess/address caregiver stress; senior centers, adult day programs, or in-home care | Continue community engagement, caregiver stress support, day programs, and in-home care | Personalized music programs; hospice consultation when indicated |
+| **Personalized, goal-oriented care plan** | Functional, sensory, and language assessment;<br>stage-appropriate meaningful goals;<br>advance care planning and surrogate naming;<br>weigh cognitive/behavioral pharmacotherapy and monitor adverse effects | Continue weighing cognitive/behavioral pharmacotherapy pros/cons and monitoring adverse effects | Engage family and surrogates to interpret nonverbal communication; consider discontinuing AChEI |
+| **Periodic goal and care-plan review** | Community resources for meaningful activity;<br>assess/address caregiver stress;<br>senior centers, adult day programs, or in-home care | Continue community engagement, caregiver stress support, day programs, and in-home care | Personalized music programs; hospice consultation when indicated |
 | **Interprofessional team — care managers and SLP** | Care managers connect to community resources; SLP teaches caregivers supported communication | Care managers assist with symptom management and respite; SLP supports communication and feeding techniques | Care managers assist with symptoms and respite; palliative care or hospice consultation for symptoms and end-of-life care |
 | **Interprofessional team — PT / OT** | PT/OT in-home safety evaluation and activity customization | OT consultation to maximize functional independence | OT sensory stimulation approaches to promote well-being |
 | **Interprofessional team — pharmacy and specialty** | Pharmacy assists with deprescribing and regimen simplification; psychiatry or dementia clinics for BPSD | — | — |
@@ -425,7 +425,7 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
 
 | Medication | Initial / target / max dose | Key adverse effects | Clinical considerations |
 | --- | --- | --- | --- |
-| **Brexpiprazole** | 0.5 mg / 2 mg / max 3 mg daily | Sedation, weight gain, EPS | Approved for agitation in AD dementia; taper/stop if inadequate response at **4 weeks**; caution in PD/related dementias and renal impairment; NMS risk |
+| **Brexpiprazole** | 0.5 mg / 2 mg / max 3 mg daily | Sedation, weight gain, EPS | Approved for agitation in AD dementia;<br>taper/stop if inadequate response at **4 weeks**;<br>caution in PD/related dementias and renal impairment; NMS risk |
 | **Aripiprazole** | 2 mg / no target / max 10 mg daily | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
 | **Olanzapine** | 2.5 mg / no target / max 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
 | **Risperidone** | 0.25–0.5 mg / no target / max 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |

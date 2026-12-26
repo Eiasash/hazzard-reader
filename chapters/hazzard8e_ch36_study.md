@@ -504,7 +504,7 @@ Several mechanical and tissue factors weaken pelvic support. Major risk factors 
 
 | Prolapse type | Protruding structure | Key clinical features |
 |---|---|---|
-| Cystocele (<a href="?chapter=36#book-figure-36-4">Figure 36-4</a>) | Anterior vaginal wall and bladder | May angulate the urethra; women may manually elevate the wall to void; **hydronephrosis** occurs rarely with severe vault prolapse |
+| Cystocele (<a href="?chapter=36#book-figure-36-4">Figure 36-4</a>) | Anterior vaginal wall and bladder | May angulate the urethra;<br>women may manually elevate the wall to void;<br>**hydronephrosis** occurs rarely with severe vault prolapse |
 | Rectocele (<a href="?chapter=36#book-figure-36-5">Figure 36-5</a>) | Posterior vaginal wall and rectum | Causes pressure, straining, or needing to splint the posterior wall or perineum to defecate |
 | Enterocele (<a href="?chapter=36#book-figure-36-6">Figure 36-6</a>) | Apical small bowel and peritoneum | **Only true hernia** among POP forms; commonest after hysterectomy |
 | Apical or procidentia | Uterus or post-hysterectomy vaginal cuff | Follows cardinal or uterosacral ligament loss; complete eversion can kink ureters |

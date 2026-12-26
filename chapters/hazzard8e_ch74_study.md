@@ -158,7 +158,7 @@ During acute MI managed with PCI, pair **dual antiplatelet therapy (DAPT: aspiri
 | Agent | Dose | Geriatric & safety rules |
 | --- | --- | --- |
 | Clopidogrel | 300–600 mg load, then 75 mg daily (with fibrinolysis at >75: 75 mg first dose) | CURE: 20% relative reduction in cardiovascular death, MI, or stroke, with similar benefit in older patients |
-| Prasugrel | 60 mg loading dose, then 10 mg daily. Use 5 mg daily if weight is <60 kg. | Boxed warning against use at ≥75 years, after stroke, or with low body weight, because of bleeding. If unavoidable at ≥75 years, give 5 mg daily<span class="study-source-link"> (ESC, 2023)</span>. Prior stroke or transient ischemic attack is a contraindication. |
+| Prasugrel | 60 mg loading dose, then 10 mg daily. Use 5 mg daily if weight is <60 kg. | Boxed warning against use at ≥75 years, after stroke, or with low body weight, because of bleeding.<br>If unavoidable at ≥75 years, give 5 mg daily<span class="study-source-link"> (ESC, 2023)</span>.<br>Prior stroke or transient ischemic attack is a contraindication. |
 | Ticagrelor | 180 mg load, then 90 mg twice daily | Seems safe at ≥75 on current evidence |
 | Unfractionated heparin (UFH) | 70–100 U/kg intravenous (IV) bolus, then infusion to activated partial thromboplastin time (aPTT) 60–80 s | Lowers death or MI, but older adults are prone to aPTT overdosing and bleeding |
 | Enoxaparin (low-molecular-weight heparin [LMWH]) | Unstable angina or NSTEMI: 1 mg/kg subcutaneously (SC) every 12 hours.<br>For creatinine clearance (CrCl) from 15 to below 30 mL/min, reduce to 1 mg/kg SC once daily.<br>At PCI, add 0.3 mg/kg IV if the last SC dose was over 8 hours before balloon inflation. | STEMI with fibrinolysis at age ≥75: omit the initial IV bolus.<br>With CrCl ≥30 mL/min, follow the standard older adult regimen. Give 0.75 mg/kg SC every 12 hours (maximum 75 mg each for the first two doses).<br>With CrCl from 15 to below 30 mL/min, use the renal regimen. Give 1 mg/kg SC once daily without an initial IV bolus.<br>For all these regimens, enoxaparin is not recommended at CrCl <15 mL/min.<br>Older patients with ACS derive greater relative benefit but reduced clearance increases bleeding risk. |
@@ -204,7 +204,7 @@ Older adults tolerate statins similarly to younger patients. In STOMP, high-dose
 | Ezetimibe | Inhibits intestinal cholesterol absorption; -24% LDL-C added to simvastatin | IMPROVE-IT: 2% absolute reduction at 7 years, largest gain at ≥75; EWTOPIA 75 positive (open-label) |
 | Alirocumab, evolocumab | Proprotein convertase subtilisin/kexin type 9 (PCSK9) antibodies. LDL-C lowered by up to 50%<span class="study-source-link"> [p. 1143]</span>. About 60%<span class="study-source-link"> (Harrison 22e)</span>. | ODYSSEY OUTCOMES: growing absolute benefit with age; limited data in severe multimorbidity |
 | Inclisiran | Small interfering RNA (siRNA) that silences PCSK9, injected every 6 months; LDL-C lowered by about 60% | Current practice: an alternative to PCSK9 antibodies; cardiovascular outcome trials ongoing (Harrison 22e) |
-| Bempedoic acid (180 mg daily) | Hepatic adenosine triphosphate (ATP) citrate lyase inhibitor; LDL-C 21 percentage points lower than placebo | Current practice: CLEAR Outcomes (statin intolerance) cut major adverse cardiovascular events 13% (hazard ratio [HR] 0.87); more gout and gallstones; avoid simvastatin >20 mg (Nissen, N Engl J Med 2023; Harrison 22e) |
+| Bempedoic acid (180 mg daily) | Hepatic adenosine triphosphate (ATP) citrate lyase inhibitor; LDL-C 21 percentage points lower than placebo | Current practice: CLEAR Outcomes (statin intolerance) cut major adverse cardiovascular events 13% (hazard ratio [HR] 0.87);<br>more gout and gallstones;<br>avoid simvastatin >20 mg (Nissen, N Engl J Med 2023; Harrison 22e) |
 | Icosapent ethyl (2 g twice daily) | Purified eicosapentaenoic acid for raised triglycerides | Current practice: the only triglyceride-lowering drug shown to cut cardiovascular events on a statin; after ACS with triglycerides 1.5–5.6 mmol/L on a statin (Harrison 22e; ESC 2023) |
 
 After ACS, start high-dose statin in the hospital and aim for LDL-C **<1.4 mmol/L (<55 mg/dL)** with a fall of at least 50%; recheck after 4–6 weeks and add ezetimibe, then a PCSK9 inhibitor, if the goal is not reached<span class="study-source-link"> (ESC, 2023; ESC/EAS, 2025)</span>.
@@ -417,7 +417,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | **Hyperlipidemia — statin** | Moderate- to high-dose statin therapy in addition to lifestyle modification if no contraindications or documented adverse effects (LOE A) |
 | **Hypertension — lifestyle** | Weight management, dietary changes, aerobic physical activity, and sodium reduction (LOE B) |
 | **Hypertension — pharmacotherapy** | Start antihypertensive therapy at BP ≥140/90 mm Hg (LOE A; threshold subject to intensive-BP trial updates); tailor agent to patient characteristics (LOE B) |
-| **Physical activity** | Encourage **30–60 minutes** of moderate-intensity aerobic activity (e.g., brisk walking) at least **5 days/week** plus daily routine activity (LOE B); assess risk via activity history or exercise test (LOE B); cardiac rehabilitation for high-risk patients (LOE A) |
+| **Physical activity** | Encourage **30–60 minutes** of moderate-intensity aerobic activity (e.g., brisk walking) at least **5 days/week** plus daily routine activity (LOE B);<br>assess risk via activity history or exercise test (LOE B);<br>cardiac rehabilitation for high-risk patients (LOE A) |
 | **Weight management** | Assess BMI and/or waist circumference at every visit (LOE B); initial weight-loss goal **5%–10%** of baseline body weight (LOE C) |
 | **Smoking cessation** | Encourage cessation and avoidance of secondhand smoke using a stepwise strategy with specialized programs and pharmacotherapy (LOE B) |
 | **Immunizations** | **Annual influenza vaccine** for all patients with CAD (LOE B) |
@@ -430,17 +430,17 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | --- | --- | --- |
 | **Asymptomatic SIHD — Aspirin** | Class I, LOE A | Low-dose **81 mg** once daily; substitute **clopidogrel 75 mg** once daily if aspirin-allergic or intolerant (Class I, LOE B) |
 | **Asymptomatic SIHD — Statin** | Class I, LOE A | Lower LDL proportional to CV risk; myopathy is often dose-dependent and intolerance to one statin may not apply to another |
-| **Symptomatic SIHD — Beta-blocker** | Class I, LOE A | Effective antianginal with additive benefit alongside oral nitrates; improves outcomes post-MI or with low EF; caution in bradyarrhythmia, advanced AV block, or unpaced sick sinus syndrome; may worsen fatigue or mask hypoglycemia |
+| **Symptomatic SIHD — Beta-blocker** | Class I, LOE A | Effective antianginal with additive benefit alongside oral nitrates;<br>improves outcomes post-MI or with low EF;<br>caution in bradyarrhythmia, advanced AV block, or unpaced sick sinus syndrome;<br>may worsen fatigue or mask hypoglycemia |
 | **Symptomatic SIHD — ACEi or ARB** | Class I, LOE A | Indicated with hypertension, DM, low EF, or CKD; strongest event reduction in post-MI, DM, or low-EF heart failure |
-| **Symptomatic SIHD — Calcium channel blockers** | Class I, LOE B | For angina uncontrolled on or intolerant of beta-blockers; **avoid short-acting dihydropyridine CCBs** (reflex tachycardia worsens angina); AEs include edema, palpitations, constipation; CYP3A4 metabolism |
-| **Symptomatic SIHD — Long-acting nitrates** | Class I, LOE B | Add when angina persists despite beta-blockers and/or CCBs; lower ventricular filling pressure and wall tension and augment collateral flow; AEs include headache, hypotension, reflex tachycardia |
-| **Symptomatic SIHD — Ranolazine** | Class IIa, LOE A | Add to beta-blockers/long-acting nitrates or use if beta-blocker intolerant; blocks late sodium current without significantly changing **heart rate or blood pressure**; CYP3A4 caution with **CCBs and simvastatin** |
+| **Symptomatic SIHD — Calcium channel blockers** | Class I, LOE B | For angina uncontrolled on or intolerant of beta-blockers;<br>**avoid short-acting dihydropyridine CCBs** (reflex tachycardia worsens angina);<br>AEs include edema, palpitations, constipation; CYP3A4 metabolism |
+| **Symptomatic SIHD — Long-acting nitrates** | Class I, LOE B | Add when angina persists despite beta-blockers and/or CCBs;<br>lower ventricular filling pressure and wall tension and augment collateral flow;<br>AEs include headache, hypotension, reflex tachycardia |
+| **Symptomatic SIHD — Ranolazine** | Class IIa, LOE A | Add to beta-blockers/long-acting nitrates or use if beta-blocker intolerant;<br>blocks late sodium current without significantly changing **heart rate or blood pressure**;<br>CYP3A4 caution with **CCBs and simvastatin** |
 
 **Initial medical therapy in UA/NSTEMI (Box 42.5)**
 
 | Component | Initial acute management and geriatric cautions |
 | --- | --- |
-| **Antithrombotics** | Aspirin, UFH or LMWH, and a P2Y12 inhibitor (**clopidogrel or ticagrelor**); **discontinue any NSAIDs**. Avoid excess dosing in older adults; do **not** use prasugrel at age ≥75, prior stroke/TIA, weight <60 kg, or before coronary angiography |
+| **Antithrombotics** | Aspirin, UFH or LMWH, and a P2Y12 inhibitor (**clopidogrel or ticagrelor**);<br>**discontinue any NSAIDs**.<br>Avoid excess dosing in older adults;<br>do **not** use prasugrel at age ≥75, prior stroke/TIA, weight <60 kg, or before coronary angiography |
 | **Nitrates** | Sublingual nitroglycerin, or IV nitroglycerin for recurrent ischemic pain or significant hypertension |
 | **Beta-blockers** | Start oral beta-blocker for angina relief if no contraindication (acute heart failure, bradycardia, hypotension) |
 | **Statin** | Initiate **early (in-hospital)** at presentation (associated with improved outcomes) |

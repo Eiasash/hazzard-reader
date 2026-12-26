@@ -615,12 +615,12 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 | Condition | Subtype | Key characteristics |
 | --- | --- | --- |
-| **Chronic constipation** | **Slow transit** | Increased intestinal transit time; reduced colonic motility via myopathy or neuropathy; multiple gut, cellular, and protein-level mechanisms |
-| **Chronic constipation** | **Dyssynergic defecation** | Difficulty or inability to expel stool from the anorectum; may coexist with slow transit; abnormal pressure/expulsion on manometry and inability to evacuate barium on defecography; pathogenesis poorly understood in older adults |
+| **Chronic constipation** | **Slow transit** | Increased intestinal transit time;<br>reduced colonic motility via myopathy or neuropathy;<br>multiple gut, cellular, and protein-level mechanisms |
+| **Chronic constipation** | **Dyssynergic defecation** | Difficulty or inability to expel stool from the anorectum;<br>may coexist with slow transit;<br>abnormal pressure/expulsion on manometry and inability to evacuate barium on defecography;<br>pathogenesis poorly understood in older adults |
 | **Chronic constipation** | **IBS-C** | May or may not have slow transit or dyssynergia, but may involve visceral hypersensitivity; abdominal pain with altered bowel habits (pain increases likelihood of IBS-C) |
 | **Fecal incontinence** | **Urgency FI** | Strong urgency sensation before defecation; often liquid stool or diarrhea with inability to retain stool in the rectal vault |
-| **Fecal incontinence** | **Passive FI** | Bowel leakage without sensation of need to defecate; may not distinguish gas from stool; may include post-defecation seepage |
-| **Fecal incontinence** | **Overflow FI** | Commoner with impaired mobility or function (e.g., long-term care); seepage or small stool loss around an impaction with constipation symptoms; treat constipation to improve FI |
+| **Fecal incontinence** | **Passive FI** | Bowel leakage without sensation of need to defecate;<br>may not distinguish gas from stool;<br>may include post-defecation seepage |
+| **Fecal incontinence** | **Overflow FI** | Commoner with impaired mobility or function (e.g., long-term care);<br>seepage or small stool loss around an impaction with constipation symptoms;<br>treat constipation to improve FI |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 200–201, 203</p>
 

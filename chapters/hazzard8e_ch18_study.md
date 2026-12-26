@@ -47,8 +47,8 @@ Matching medical acuity, rehabilitation potential, nursing needs, and overnight 
 | Post-acute nursing ward | 24-hour nursing; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | Major ADL deficits after a hospital stay |
 | Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care | Chronic physical or mental impairment needing regular care not available in the community |
 | Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
-| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training; minimal licensed nursing; no physician on staff | Wide spectrum of needs with little professional nursing on site |
-| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU); nursing or physician on call 24 hours a day, 7 days a week; no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
+| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training;<br>minimal licensed nursing;<br>no physician on staff | Wide spectrum of needs with little professional nursing on site |
+| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU);<br>nursing or physician on call 24 hours a day, 7 days a week;<br>no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
 
 **How to read the post-acute and long-term care acuity continuum**
 
@@ -113,7 +113,7 @@ Many receiving facilities lack on-site pharmacies and central supply. Phone unav
 | Contacts and clinical summary | Discharging unit, attending, specialists, RN, family, activated power of attorney (POA); hospital course, comorbidities, and code status |
 | Medications and allergies | Dose, rationale, start/stop dates, last dose given, signed controlled-substance scripts, psychiatric/opioid changes, stopped drugs; drug, food, and latex allergies |
 | Function, devices, and skin | ADLs, dentures, glasses, hearing aids, mobility aid, fall risk; wound dressings and peripherally inserted central catheter (PICC) care |
-| Cognition, elimination, and nutrition | Dementia behaviors, safety attendant use, calming strategies; continence, perineal skin, last bowel movement (BM), catheter plan; swallowing, feeding devices, weight |
+| Cognition, elimination, and nutrition | Dementia behaviors, safety attendant use, calming strategies;<br>continence, perineal skin, last bowel movement (BM), catheter plan;<br>swallowing, feeding devices, weight |
 | Follow-up and tests | Scheduled appointments (who, when, where, phone) plus all pending and needed laboratory tests |
 
 Fourth, perform **high-quality medication reconciliation** at every care interface. It rests on three history sources and five sequential steps.
@@ -178,8 +178,8 @@ Many transitional care programs position **nurses as clinical leaders** within i
 | --- | --- | --- |
 | Care Transitions Intervention (CTI) | Transition coach (nurse, social worker, or community health worker); home visits | ~1/3 fewer 30- and 90-day readmissions; durable to 180 days; requires home-visit reach |
 | Transitional Care Model (TCM) | Master's-prepared advanced practice nurses (APNs); home visits | ~1/3 fewer readmissions; fewer 52-week heart failure readmissions; requires home-visit reach |
-| Coordinated-Transitional Care (C-TraC) | Nurse case manager; hospital visits plus intensive phone calls; spaced retrieval | Preliminary ~1/3 fewer 30-day readmissions; reaches remote and cognitively impaired patients; randomized controlled trial needed |
-| Project Re-Engineered Discharge (RED) | Nurse discharge advocate, booklet, and 2–4 day clinical pharmacist call | Fewer 30-day emergency visits but no significant effect on rehospitalization; combined 30-day utilization incidence rate ratio (IRR) 0.695 (*P* = 0.009); mean age 49.9 years |
+| Coordinated-Transitional Care (C-TraC) | Nurse case manager; hospital visits plus intensive phone calls; spaced retrieval | Preliminary ~1/3 fewer 30-day readmissions;<br>reaches remote and cognitively impaired patients;<br>randomized controlled trial needed |
+| Project Re-Engineered Discharge (RED) | Nurse discharge advocate, booklet, and 2–4 day clinical pharmacist call | Fewer 30-day emergency visits but no significant effect on rehospitalization;<br>combined 30-day utilization incidence rate ratio (IRR) 0.695 (*P* = 0.009);<br>mean age 49.9 years |
 | Project Better Outcomes for Older Adults through Safe Transitions (BOOST) | Toolkit (screening for high-risk patients, patient and caregiver education, better communication) with a physician mentor | Pre–post study, 11 hospitals: 30-day readmissions fell from 14.7% to 12.7% (*P* = 0.010; versus control units *P* = 0.054) |
 
 ### Nursing-home transfer reduction (INTERACT)

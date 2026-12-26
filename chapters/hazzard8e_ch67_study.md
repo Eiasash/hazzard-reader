@@ -366,7 +366,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 | **Explore (critical abilities)** | "What abilities are so critical to your life that you can't imagine living without them?" |
 | **Explore (trade-offs)** | "If you become sicker, how much are you willing to go through for the possibility of gaining more time?" |
 | **Explore (family)** | "How much does your family know about your priorities and wishes?" |
-| **Close (recommend)** | "I've heard you say that ___ is really important to you. Keeping that in mind, and what we know about your illness, I recommend that we ___. This will help us make sure that your treatment plans reflect what's important to you." |
+| **Close (recommend)** | "I've heard you say that ___ is really important to you.<br>Keeping that in mind, and what we know about your illness, I recommend that we ___.<br>This will help us make sure that your treatment plans reflect what's important to you." |
 | **Close (check)** | "How does this plan seem to you?" |
 | **Close (affirm)** | "I will do everything I can to help you through this." |
 

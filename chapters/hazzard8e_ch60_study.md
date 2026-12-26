@@ -212,7 +212,7 @@ no: Try CBT, counseling, or exercise in mild dementia</code></pre>
 
 | Medication | Initial, target, and maximum dose | Adverse effects | Medication considerations |
 | --- | --- | --- | --- |
-| **Brexpiprazole** (FDA-approved for AD agitation) | 0.5 mg daily; target 2 mg daily; max 3 mg/day | Sedation, weight gain, EPS | Taper/discontinue if inadequate response after 4 weeks; caution in PD and related dementias; caution in renal impairment; risk of NMS |
+| **Brexpiprazole** (FDA-approved for AD agitation) | 0.5 mg daily; target 2 mg daily; max 3 mg/day | Sedation, weight gain, EPS | Taper/discontinue if inadequate response after 4 weeks;<br>caution in PD and related dementias;<br>caution in renal impairment; risk of NMS |
 | **Aripiprazole** | 2 mg daily; no target dose; max 10 mg/day | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD and related dementias; risk of NMS |
 | **Olanzapine** | 2.5 mg daily; no target dose; max 10 mg/day | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD and related dementias; risk of NMS |
 | **Risperidone** | 0.25–0.5 mg daily; no target dose; max 1 mg/day | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD and related dementias; caution in renal and hepatic disease; risk of NMS |

@@ -73,10 +73,10 @@ Stage by the deepest visible layer (National Pressure Injury Advisory Panel, **N
 | Category | Features and rule |
 |---|---|
 | **Stage 1** | Intact skin with nonblanchable erythema. It resolves in 1 to 3 weeks. Maroon or purple skin may be DTPI. |
-| **Stage 2** | Partial-thickness loss with exposed dermis, or a serum-filled blister. No fat, slough or eschar. It heals in 2 to 4 weeks. Exclude moisture-associated damage, medical adhesive-related skin injury (MARSI) and skin tears. |
+| **Stage 2** | Partial-thickness loss with exposed dermis, or a serum-filled blister.<br>No fat, slough or eschar.<br>It heals in 2 to 4 weeks.<br>Exclude moisture-associated damage, medical adhesive-related skin injury (MARSI) and skin tears. |
 | **Stage 3** | Full-thickness loss with visible fat, often with granulation tissue and rolled edges (epibole). Fascia, muscle, tendon and bone are not exposed. |
 | **Stage 4** | Fascia, muscle, tendon, ligament, cartilage or bone is exposed or can be felt. Suspect **osteomyelitis** if it does not heal. |
-| **Unstageable** | Full-thickness loss hidden by slough or eschar. Under it lies stage 3 or 4. **Leave stable dry eschar on a heel or an ischemic limb intact.** |
+| **Unstageable** | Full-thickness loss hidden by slough or eschar.<br>Under it lies stage 3 or 4.<br>**Leave stable dry eschar on a heel or an ischemic limb intact.** |
 | **DTPI** | Deep red, maroon or purple skin, intact or not, or a blood-filled blister. It may evolve rapidly or resolve. |
 
 **How to read pressure injury stages (NPIAP 2016)**
@@ -316,8 +316,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | --- | --- |
 | **Stage 1** | Intact skin with localized nonblanchable erythema; in dark skin tones, blanchable erythema or changes in sensation, temperature, or firmness may precede visible color change (excludes maroon/purple DTPI) |
 | **Stage 2** | Partial-thickness dermis exposure or intact/ruptured serum-filled blister without fat, granulation tissue, slough, or eschar; commonly caused by adverse microclimate and shear over the pelvis or shear at the heel |
-| **Stage 3** | Full-thickness loss with visible adipose, granulation tissue, and often epibole (rolled edges); depth varies by anatomical adiposity; undermining/tunneling may occur; no exposed fascia, muscle, tendon, ligament, cartilage, or bone |
-| **Stage 4** | Full-thickness loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone; epibole, undermining, and tunneling are common; slough/eschar obscuring depth makes it unstageable |
+| **Stage 3** | Full-thickness loss with visible adipose, granulation tissue, and often epibole (rolled edges);<br>depth varies by anatomical adiposity;<br>undermining/tunneling may occur;<br>no exposed fascia, muscle, tendon, ligament, cartilage, or bone |
+| **Stage 4** | Full-thickness loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone;<br>epibole, undermining, and tunneling are common;<br>slough/eschar obscuring depth makes it unstageable |
 | **Unstageable** | Full-thickness loss whose depth is obscured by slough or eschar (removing it reveals Stage 3 or 4); stable eschar (dry, adherent, intact without erythema or fluctuance) on an ischemic limb or heel must not be softened or removed |
 | **Deep tissue pressure injury** | Intact or nonintact skin with persistent nonblanchable deep red, maroon, or purple discoloration, dark wound bed, or blood-filled blister from intense/prolonged pressure and shear at the bone–muscle interface; pain and temperature changes often precede color change |
 
@@ -336,8 +336,8 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | Ulcer type | Typical location and appearance | Key diagnostic clues and management anchors |
 | --- | --- | --- |
 | **Venous leg ulcer (VLU)** | Distal third of the lower leg (mid-calf to just below ankle); irregular shape with well-defined borders, blistering edema, venous dermatitis, corona phlebectatica, atrophie blanche, lipodermatosclerosis, or inverted champagne-bottle leg | Evaluate with distal pulses, **ABI**, and color-flow **duplex ultrasound**; treat with lifelong **compression** at the highest tolerated pressure (light 14–17, moderate 18–24, high 23–35, extra-high up to 60 mm Hg; commonly contraindicated at **ABI <0.8**, or **<0.9** in many RCTs) plus hypochlorous acid cleansing and dressings (a Cochrane review found **sucralfate** and **silver dressings** improved healing probability) |
-| **Arterial ulcer** | Toes, dorsum, and anterior/lateral sides of the foot; "punched-out" circular, well-demarcated borders with pale, non-granulating or necrotic base, dry gangrene, cool hairless shiny skin, and thickened/lost toenails | **ABI 1.0–1.4** normal, **<0.9** suggests PAD, **>1.4** indicates stiff arteries (in diabetes, use **toe-brachial index <0.70**); 5-year mortality reaches **55%**; **prompt revascularization** is the only curative therapy, and **any debridement is contraindicated** without arterial inflow |
-| **Diabetic foot ulcer (DFU)** | Plantar weight-bearing surfaces starting as thick calluses (rarely posterior heel, which favors pressure); circular ulcer on deformed or **Charcot foot** (especially **medial navicular** and **inferior cuboid**) | Affects **~15%** of people with diabetes (**14%–24%** require amputation); strongest predictor is a **prior DFU** (recurrence up to **44%**); prevent with daily mirror foot checks (or family inspection if retinopathy limits vision), podiatric nail care, and tracing the standing foot under the shoe outline (shoes are often ≥1 size too small) |
+| **Arterial ulcer** | Toes, dorsum, and anterior/lateral sides of the foot; "punched-out" circular, well-demarcated borders with pale, non-granulating or necrotic base, dry gangrene, cool hairless shiny skin, and thickened/lost toenails | **ABI 1.0–1.4** normal, **<0.9** suggests PAD, **>1.4** indicates stiff arteries (in diabetes, use **toe-brachial index <0.70**);<br>5-year mortality reaches **55%**;<br>**prompt revascularization** is the only curative therapy, and **any debridement is contraindicated** without arterial inflow |
+| **Diabetic foot ulcer (DFU)** | Plantar weight-bearing surfaces starting as thick calluses (rarely posterior heel, which favors pressure); circular ulcer on deformed or **Charcot foot** (especially **medial navicular** and **inferior cuboid**) | Affects **~15%** of people with diabetes (**14%–24%** require amputation);<br>strongest predictor is a **prior DFU** (recurrence up to **44%**);<br>prevent with daily mirror foot checks (or family inspection if retinopathy limits vision), podiatric nail care, and tracing the standing foot under the shoe outline (shoes are often ≥1 size too small) |
 
 **Wagner classification of diabetic foot ulcers**
 
@@ -415,7 +415,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 | Dressing category | Composition and key properties | Uses | Cautions and comments |
 | --- | --- | --- | --- |
-| **Calcium alginate** | Loose fibers derived from brown seaweed; forms a gel on contact with wound fluid | Stage 2–4 PI, especially deep wounds with undermining or tunneling | Absorbs 15–20× its weight in exudate; may remain 5–7 days unless saturated; Ham's advises against use on non-draining or bleeding wounds |
+| **Calcium alginate** | Loose fibers derived from brown seaweed; forms a gel on contact with wound fluid | Stage 2–4 PI, especially deep wounds with undermining or tunneling | Absorbs 15–20× its weight in exudate;<br>may remain 5–7 days unless saturated;<br>Ham's advises against use on non-draining or bleeding wounds |
 | **Calcium alginate with silver** | Biodegradable brown-seaweed alginate fleece with silver | Stage 2–4 PI, especially deep wounds with undermining or tunneling | Silver reduces biofilm and infection; inspect infected wounds daily; inactivates enzymatic debriding agents |
 | **Collagen** | Bovine, avian, or porcine collagen; reduces inflammation and forms a protective barrier | Stage 3–4 PI | Avoid on heavily exudating wounds; check religious acceptability of animal-derived products |
 | **Transparent film** | Polyurethane/polymer membrane with porous adhesive permitting oxygen and moisture-vapor exchange | At-risk skin (heels, under medical devices); Stage 1 PI | Nonabsorptive; removal can injure fragile skin |
@@ -423,7 +423,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 | **Foam (multilayer) with silver** | Multilayer absorptive foam incorporating silver | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI; biofilm and superficial infection | Highly absorptive; silver reduces biofilm and infection; inactivates enzymatic debriding agents |
 | **Hydrocolloid** | Gelatin, pectin, and carboxymethyl-cellulose wafer; impermeable to bacteria and body fluids; stays up to 1 week | Stage 2 PI; at-risk skin or under devices; periwound border to prevent tape injury | Limited absorption; removal can damage fragile skin; avoid on heavily draining or potentially infected wounds |
 | **Hydrogel** | Hydrated polymer containing 80%–90% water and glycerin | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI | Nonadherent; keeps wound bed moist; avoid on heavily draining wounds; tears easily and can macerate surrounding skin |
-| **Hydrogel with silver** | Hydrated polymer (80%–90% water/glycerin) with silver-coated fibers | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI; biofilm and superficial infection | Nonadherent; silver reduces biofilm and infection; avoid on heavily draining wounds; inactivates enzymatic debriding agents |
+| **Hydrogel with silver** | Hydrated polymer (80%–90% water/glycerin) with silver-coated fibers | Autolytic debridement; Stage 2, 3, and shallow Stage 4 PI; biofilm and superficial infection | Nonadherent; silver reduces biofilm and infection;<br>avoid on heavily draining wounds;<br>inactivates enzymatic debriding agents |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 338–340</p>
 

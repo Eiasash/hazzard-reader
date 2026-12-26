@@ -253,7 +253,7 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Sulfasalazine | **4 to 6 g/day** | Nausea, folate deficiency, hemolysis in glucose-6-phosphate dehydrogenase (G6PD) deficiency |
 | Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated |
 | Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, hyperglycemia, hypertension, cataracts, myopathy |
-| Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg**. Usual 2–3 and 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset (6 to 12 weeks in Hazzard). Up to 4 to 6 months (Harrison [p. 2565]); pancreatitis, pancytopenia, hepatitis, skin cancer |
+| Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg**. Usual 2–3 and 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset (6 to 12 weeks in Hazzard).<br>Up to 4 to 6 months (Harrison [p. 2565]);<br>pancreatitis, pancytopenia, hepatitis, skin cancer |
 | Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy |
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; irreversible neuropathy (metronidazole), tendon rupture and diarrhea (ciprofloxacin) |
 

@@ -101,7 +101,7 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
 | Cellular energy consumed by ATP-dependent ion pumps (Na⁺/K⁺ ATPase) | 20–80% of cellular energy | p. 2310 |
 | Arterial oxygen content (CaO₂) formula | (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003) mL/dL | p. 2310 |
 | Anaphylactic vascular extravasation | Up to 35% of circulating blood volume within 10 min | p. 2311 |
-| ICU vs. ED leading shock etiologies & 90-day mortality | Danish ED cohort 90-day mortality: septic 56.2%, cardiogenic 52.3%. Danish ED leading cause: hypovolemic 30.8%. General ICU: 62% septic. Cardiac ICU: 66% cardiogenic | [p. 2311] |
+| ICU vs. ED leading shock etiologies & 90-day mortality | Danish ED cohort 90-day mortality: septic 56.2%, cardiogenic 52.3%.<br>Danish ED leading cause: hypovolemic 30.8%.<br>General ICU: 62% septic.<br>Cardiac ICU: 66% cardiogenic | [p. 2311] |
 | Typical hypotension, oliguria, and low-JVP thresholds | SBP <90 mmHg or MAP <65 mmHg; oliguria <0.5 mL/kg/h; hypovolemic JVP <8 cm | p. 2312 · 2025 |
 | Shock Index (HR / SBP) normal vs. critical bleeding cutoff | Normal 0.5–0.7; elevated >0.9 | p. 2313 |
 | qSOFA | SBP ≤100 mm Hg, respiratory rate ≥22/min, altered mentation (GCS <15). High risk with at least 2 points. | <span class="study-source-link">pp. 2291, 2313, 2320</span> |

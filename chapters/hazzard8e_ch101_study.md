@@ -376,11 +376,11 @@ Table 101-9 (p. 1623): what Sjögren syndrome does outside the glands, organ by 
 | Organ | Manifestations |
 |---|---|
 | Cutaneous | Xerosis (including dryness of nasal passage, skin, and vagina); Raynaud phenomenon; cutaneous vasculitis |
-| Pulmonary | Desiccation of the tracheobronchial tree; lymphocytic infiltration (alveolitis, interstitial pneumonitis, pseudolymphoma, lymphoma); pleuritis/pleural effusion; vasculitis; pulmonary hypertension |
-| Gastrointestinal | Dysphagia; atrophic gastritis; malabsorption; pancreatic dysfunction and pancreatitis; hepatomegaly and hepatitis; primary biliary cirrhosis |
+| Pulmonary | Desiccation of the tracheobronchial tree;<br>lymphocytic infiltration (alveolitis, interstitial pneumonitis, pseudolymphoma, lymphoma);<br>pleuritis/pleural effusion;<br>vasculitis; pulmonary hypertension |
+| Gastrointestinal | Dysphagia; atrophic gastritis;<br>malabsorption; pancreatic dysfunction and pancreatitis;<br>hepatomegaly and hepatitis;<br>primary biliary cirrhosis |
 | Renal | Interstitial nephritis; glomerulonephritis; distal renal tubular acidosis; kidney stones |
 | Hematologic | Anemia; cryoglobulinemia |
-| Neuromuscular | Sensory and trigeminal neuralgia; vasculitis; mononeuritis multiplex; neuropsychiatric disorders; seizures; encephalopathy; myelitis; aseptic meningitis; dementia; myopathy and myositis |
+| Neuromuscular | Sensory and trigeminal neuralgia;<br>vasculitis; mononeuritis multiplex;<br>neuropsychiatric disorders;<br>seizures; encephalopathy;<br>myelitis; aseptic meningitis;<br>dementia; myopathy and myositis |
 | Endocrine | Autoimmune thyroid disease |
 
 <p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a>; ACR/EULAR Sjögren criteria 2017; BSR Sjögren guideline 2025 (renal tubular acidosis, negative anti-TNF trials)</p>
@@ -419,7 +419,7 @@ Extensive **occult malignancy** screening is not recommended without worsening n
 | Hypertrophic osteoarthropathy | Most common, usually lung cancer (ankles, wrists, knees, and fingers, responding to vagotomy and atropine) |
 | Carcinomatous polyarthritis | Acute asymmetric seronegative LORA-like arthritis (breast in women, lung in men) |
 | Cancer-linked PMR-like syndrome | Younger onset, asymmetric, constitutional symptoms, lower ESR, incomplete prednisone response |
-| Lambert-Eaton syndrome | Think small-cell lung cancer. Weakness usually starts in the proximal legs. Reduced reflexes and autonomic symptoms are clues. Ptosis, distal involvement and characteristic electromyography help distinguish it from inflammatory myopathies<span class="study-source-link"> (Harrison 22e, p. 3628 and Hazzard p. 1626)</span>. |
+| Lambert-Eaton syndrome | Think small-cell lung cancer.<br>Weakness usually starts in the proximal legs.<br>Reduced reflexes and autonomic symptoms are clues.<br>Ptosis, distal involvement and characteristic electromyography help distinguish it from inflammatory myopathies<span class="study-source-link"> (Harrison 22e, p. 3628 and Hazzard p. 1626)</span>. |
 | Bilateral palmar fasciitis and polyarthritis | Gynecologic or ovarian carcinoma with poor prognosis |
 | Panniculitis with synovitis and serositis | Pancreatic cancer |
 | POEMS syndrome | Myeloma or plasma cell dyscrasia (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein, skin changes) |

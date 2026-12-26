@@ -305,7 +305,7 @@ Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. For the 
 | Nocturnal LTOT | Sleep PaO₂ ≤55 or SpO₂ ≤88% >5 min, or drop >10 mm Hg or >5% with symptoms | Isolated sleep benefit unclear without heart failure, pulmonary hypertension, or OSA |
 | Exertional LTOT | Exercise PaO₂ ≤55 mm Hg or SpO₂ ≤88% | Requires documented relief, no survival gain |
 | Acute hypercapnic flare | PaCO₂ >45 to 50 mm Hg with acidosis | BPAP cuts intubation, pneumonia, stay, and death |
-| Post-flare / chronic noninvasive ventilation (NIV) | After respiratory failure: PaCO₂ still above 53 mm Hg at 2 to 4 weeks. In stable disease: daytime PaCO₂ at least 50 mm Hg. | Adding home NIV to oxygen prolonged time to readmission or death. A reduction in mortality alone was not established. In stable disease NIV may ease dyspnea. |
+| Post-flare / chronic noninvasive ventilation (NIV) | After respiratory failure: PaCO₂ still above 53 mm Hg at 2 to 4 weeks. In stable disease: daytime PaCO₂ at least 50 mm Hg. | Adding home NIV to oxygen prolonged time to readmission or death.<br>A reduction in mortality alone was not established.<br>In stable disease NIV may ease dyspnea. |
 
 **How to read COPD oxygen and NIV criteria (Table 81-11)**
 
@@ -360,7 +360,7 @@ Selected severe emphysema patients may receive lung volume reduction surgery (LV
 |---|---|---|
 | Surgical LVRS | Heterogeneous upper-lobe emphysema, FEV₁ below 50%, RV above 150% to 200%, no longer smoking, after pulmonary rehabilitation. | Avoid if FEV₁ or DLCO <20% predicted with homogeneous emphysema. Also avoid with chronic bronchitis, regular steroids, or weight extremes. |
 | Bronchoscopic LVRS | Severe emphysema, complete fissures, no collateral ventilation | Option for homogeneous emphysema. Pneumothorax in up to 30%, and infection |
-| Lung transplantation | FEV₁ and DLCO below 25%, PaCO₂ above 50 or PaO₂ below 60, BODE above 5, pulmonary hypertension, and at least 1 hypercapnic or 3 severe flares in a year. | BMI above 35 kg/m², recent cancer, active tuberculosis. Age over 65 is a relative contraindication. Over 70, 30-day and 1-year mortality are higher. |
+| Lung transplantation | FEV₁ and DLCO below 25%, PaCO₂ above 50 or PaO₂ below 60, BODE above 5, pulmonary hypertension, and at least 1 hypercapnic or 3 severe flares in a year. | BMI above 35 kg/m², recent cancer, active tuberculosis.<br>Age over 65 is a relative contraindication.<br>Over 70, 30-day and 1-year mortality are higher. |
 
 > Current practice (not the book): Exam: no surgical LVRS when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous. Now: none when FEV₁ is 20% or less with homogeneous emphysema or with DLCO of 20% or less. <span class="study-source-link">— GOLD, 2027; Harrison 22e, p. 2258, 2025</span>
 
@@ -649,7 +649,7 @@ Figure 81-2 (p. 1248): choosing an inhaler by cognition, teach-back, help at hom
 | --- | --- | --- |
 | **Daily LTOT duration** | **≥16 hours/day** (Table 81-11; prose >16 h/day) | Cites NOTT, MRC, and LOTT showing survival benefit requires **≥15 hours/day** in resting hypoxemia (SpO₂ ≤88%) |
 | **Chronic home NIV PaCO₂ cutoff** | **>53 mm Hg** within 4 weeks post-flare, or **≥50 mm Hg** stable daytime | Defines chronic hypercarbic respiratory failure for nocturnal NIV (BPAP-ST, ASV, VAPS) as **PaCO₂ ≥55 mm Hg** |
-| **Pneumococcal and adult vaccines** | **PCV13 followed in 6 to 12 months by PPSV23** after age 65 (no repeat interval stated). | Prints **PCV20 or PCV15** and PPSV23 for age ≥65. Prints PCV20 first, then PPSV23 1 year later if immunocompetent or **8 weeks** if immunocompromised. Notes a second PPSV23 at 5 years if ≥65 and ≥1 year after PCV13. (*Outdated error — in Israel, **PCV20** is recommended for adult pneumococcal vaccination without a routine polysaccharide follow-up dose* <span class="study-source-link">[Ministry of Health Guide 330, May 2025]</span>.) Also adds **RSV** (≥75 yr, and 60–74 at high risk). Recommends **two COVID-19 doses ~4 months apart** at ≥65 yr |
+| **Pneumococcal and adult vaccines** | **PCV13 followed in 6 to 12 months by PPSV23** after age 65 (no repeat interval stated). | Prints **PCV20 or PCV15** and PPSV23 for age ≥65.<br>Prints PCV20 first, then PPSV23 1 year later if immunocompetent or **8 weeks** if immunocompromised.<br>Notes a second PPSV23 at 5 years if ≥65 and ≥1 year after PCV13. (*Outdated error — in Israel, **PCV20** is recommended for adult pneumococcal vaccination without a routine polysaccharide follow-up dose* <span class="study-source-link">[Ministry of Health Guide 330, May 2025]</span>.) Also adds **RSV** (≥75 yr, and 60–74 at high risk).<br>Recommends **two COVID-19 doses ~4 months apart** at ≥65 yr |
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, pp. 611–612)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during an acute hospitalization?

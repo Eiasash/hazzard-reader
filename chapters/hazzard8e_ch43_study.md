@@ -461,7 +461,7 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Hospital and care-home evidence** | Programs that combine exercise, education, medication review, vitamin D, changes to the environment, walking aids and hip protectors reduce falls. | For almost every single intervention in nursing homes or hospitals, a Cochrane review found no evidence of an effect, including bed alarms, medication review and physiotherapy, mostly because the studies were of low quality. Vitamin D does appear to lower falls in nursing-home residents, who are often deficient. A broad **program to prevent delirium** may also lower falls in hospital. |
+| **Hospital and care-home evidence** | Programs that combine exercise, education, medication review, vitamin D, changes to the environment, walking aids and hip protectors reduce falls. | For almost every single intervention in nursing homes or hospitals, a Cochrane review found no evidence of an effect, including bed alarms, medication review and physiotherapy, mostly because the studies were of low quality.<br>Vitamin D does appear to lower falls in nursing-home residents, who are often deficient.<br>A broad **program to prevent delirium** may also lower falls in hospital. |
 
 - **Treating orthostatic hypotension:** Stop the drugs that cause it, or switch to another class. If it follows meals, give smaller meals more often. Compression stockings may ease symptoms a little.
 - **Fludrocortisone** can cause hypokalemia, leg edema and possibly worse heart failure.

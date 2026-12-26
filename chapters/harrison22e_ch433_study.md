@@ -94,12 +94,12 @@ Synthesize history and exam findings to pinpoint the level of the nervous system
 
 | Level | Hallmarks and localizing signs (Table 433-1, p. 3382) |
 | :--- | :--- |
-| **Cerebrum** | Abnormal mental status/cognition; seizures; **unilateral UMN weakness and sensory loss including face and limbs** (contralateral); visual field defects; movement abnormalities (tremor, chorea, diffuse incoordination) |
+| **Cerebrum** | Abnormal mental status/cognition;<br>seizures; **unilateral UMN weakness and sensory loss including face and limbs** (contralateral);<br>visual field defects; movement abnormalities (tremor, chorea, diffuse incoordination) |
 | **Brainstem** | Isolated cranial nerve palsies (single or multiple); **"crossed" UMN weakness and sensory loss** of head and limbs (e.g., ipsilateral right face/CN palsy + contralateral left arm and leg) |
-| **Spinal cord** | Back pain or tenderness; **UMN weakness and sensory loss sparing the head**; mixed UMN + LMN findings; **sensory level**; **sphincter dysfunction** (note: acute cord injury may transiently cause areflexia, p. 3378) |
+| **Spinal cord** | Back pain or tenderness;<br>**UMN weakness and sensory loss sparing the head**;<br>mixed UMN + LMN findings;<br>**sensory level**; **sphincter dysfunction** (note: acute cord injury may transiently cause areflexia, p. 3378) |
 | **Spinal roots** | Radiating limb pain; **LMN weakness** or sensory loss following a **root (dermatomal/myotomal) distribution**; loss of reflexes |
 | **Peripheral nerve** | Mid or distal limb pain; **LMN weakness** or sensory loss in a **nerve** or **"stocking-glove"** distribution; loss of reflexes |
-| **Neuromuscular junction** | **Bilateral weakness including face** (ptosis, diplopia, dysphagia) and proximal limbs; **worsening with exertion**; **sparing of sensation** |
+| **Neuromuscular junction** | **Bilateral weakness including face** (ptosis, diplopia, dysphagia) and proximal limbs;<br>**worsening with exertion**;<br>**sparing of sensation** |
 | **Muscle** | Bilateral proximal or distal weakness; **sparing of sensation** |
 
 <p data-content-block="how-to-read"><strong>How to read UMN vs LMN patterns in Table 433-1</strong></p>

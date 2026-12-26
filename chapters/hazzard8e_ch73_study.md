@@ -77,7 +77,7 @@ Diabetes and obesity worsen myocardial triglyceride accumulation. This accumulat
 | Tissue or pathway | Key aging change | Clinical consequence |
 | :--- | :--- | :--- |
 | Sinoatrial node | 75%–90% pacemaker loss, fat replacement | Lower threshold for conduction disease; calcium-channel blocker sensitivity |
-| Conduction system | Modest cell loss at the atrioventricular (AV) node. Fibrosis affects the AV node, His bundle and left bundle branch. The left anterior fascicle is specifically involved. | Greater susceptibility to conduction disturbances |
+| Conduction system | Modest cell loss at the atrioventricular (AV) node.<br>Fibrosis affects the AV node, His bundle and left bundle branch.<br>The left anterior fascicle is specifically involved. | Greater susceptibility to conduction disturbances |
 | Interstitial matrix | Diffuse collagen roughly doubles | Left ventricular stiffness, arrhythmias |
 | Epicardial fat | RV and AV groove stripes | Mimics effusion, links to AF and HFpEF |
 
