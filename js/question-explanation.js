@@ -1063,13 +1063,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       if(icon){icon.textContent=letter||'';option.prepend(icon);}
       const reason=option.querySelector('.mcq-option-reason');
       if(reason)reason.dir=lang.dir;
-      // A word beside the colour. A question credited on every choice has none to single out.
-      if(reason&&accepted.length<blocks.length&&(right||index===picked)){
-        const tag=document.createElement('div');
-        tag.className='mcq-option-tag';tag.dataset.readerMetadata='answer-heading';
-        tag.textContent=right?(he?'התשובה הנכונה':'Right answer'):(he?'הבחירה שלך':'Your choice');
-        reason.prepend(tag);
-      }
       const lead=option.querySelector('.mcq-option-lead');
       if(lead){
         lead.parentElement.dir=lang.dir;
@@ -1080,6 +1073,15 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           separator.dataset.readerMetadata='option-punctuation';
           separator.textContent='. ';
           lead.after(separator);
+        }
+        // A word beside the colour, under the choice so that its letter stays on its first line.
+        // A question credited on every choice has none to single out.
+        if(accepted.length<blocks.length&&(right||index===picked)){
+          const tag=document.createElement('span'),end=lead.nextElementSibling;
+          tag.className='mcq-option-tag';tag.dataset.readerMetadata='answer-heading';
+          tag.dir=lang.dir;tag.lang=he?'he':'en';
+          tag.textContent=right?(he?'התשובה הנכונה':'Right answer'):(he?'הבחירה שלך':'Your choice');
+          (end?.matches('[data-reader-metadata="option-punctuation"]')?end:lead).after(tag);
         }
       }
     }
