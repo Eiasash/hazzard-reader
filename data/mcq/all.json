@@ -367,7 +367,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Fluctuations in cognition are a core feature of dementia with Lewy bodies. His attention varies sharply from day to day.**\n\n**A. דלוזיות פרנואידליות.** His belief that police are following him is a delusion. Delusions support the diagnosis but are not a core feature.\n**B. נפילות חוזרות.** His repeated falls add support. They lack the diagnostic weight of fluctuating attention.\n**C. דיכאון.** Low mood can accompany dementia with Lewy bodies. Depression is a supportive feature.\n**D. פלוקטואציות במצב הקוגניטיבי.** Compare the days he is muddled and misses appointments with days he functions better. That variation is the key finding.\n\nTrap: Believing he is followed is different from seeing people who are absent. Recurrent formed visual hallucinations are a core feature.\n\nReference · Hazzard 8e, pp. 981, 983–984, Table 63-3.",
+    "explanation": "**Fluctuating cognition is a core feature of dementia with Lewy bodies, as are recurrent visual hallucinations, parkinsonism and acting out dreams. Delusions, falls and depression only support the diagnosis.**\n\n**A. דלוזיות פרנואידליות.** His belief that police are following him is a delusion. Delusions support the diagnosis but are not a core feature. Taking a relative for an impostor makes this dementia highly likely, if it is the first symptom.\n**B. נפילות חוזרות.** His repeated falls add support. Early falls also raise progressive supranuclear palsy, vascular dementia or Parkinson disease, so they cannot define this one.\n**C. דיכאון.** Depression is a supportive feature. It occurs in up to 40% of these patients and can come years before the other symptoms.\n**D. פלוקטואציות במצב הקוגניטיבי.** On some days he misses meetings, on others he works in the family business as usual. Such swings in attention and alertness are a core feature.\n\nTrap: It is tempting to count his delusion together with the policemen he sees at home. Seeing them is a recurrent visual hallucination and a core feature, while believing that they follow him is only supportive.\n\nReference · Hazzard 8e, pp. 981, 983–984, Table 63-3.",
     "ref": "Hazzard 8e · p. 984 · Table 63-3",
     "images": [],
     "topic": 6,
@@ -385,34 +385,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דלוזיות פרנואידליות.** His belief that police are following him is a delusion. Delusions support the diagnosis but are not a core feature."
+          "body": ". דלוזיות פרנואידליות.** His belief that police are following him is a delusion. Delusions support the diagnosis but are not a core feature. Taking a relative for an impostor makes this dementia highly likely, if it is the first symptom."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". נפילות חוזרות.** His repeated falls add support. They lack the diagnostic weight of fluctuating attention."
+          "body": ". נפילות חוזרות.** His repeated falls add support. Early falls also raise progressive supranuclear palsy, vascular dementia or Parkinson disease, so they cannot define this one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דיכאון.** Low mood can accompany dementia with Lewy bodies. Depression is a supportive feature."
+          "body": ". דיכאון.** Depression is a supportive feature. It occurs in up to 40% of these patients and can come years before the other symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פלוקטואציות במצב הקוגניטיבי.** Compare the days he is muddled and misses appointments with days he functions better. That variation is the key finding."
+          "body": ". פלוקטואציות במצב הקוגניטיבי.** On some days he misses meetings, on others he works in the family business as usual. Such swings in attention and alertness are a core feature."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fluctuations in cognition are a core feature of dementia with Lewy bodies. His attention varies sharply from day to day.**\n"
+        "text": "**Fluctuating cognition is a core feature of dementia with Lewy bodies, as are recurrent visual hallucinations, parkinsonism and acting out dreams. Delusions, falls and depression only support the diagnosis.**\n"
       },
       {
         "options": [
@@ -435,7 +435,7 @@
         ]
       },
       {
-        "text": "\nTrap: Believing he is followed is different from seeing people who are absent. Recurrent formed visual hallucinations are a core feature.\n\nReference · Hazzard 8e, pp. 981, 983–984, Table 63-3."
+        "text": "\nTrap: It is tempting to count his delusion together with the policemen he sees at home. Seeing them is a recurrent visual hallucination and a core feature, while believing that they follow him is only supportive.\n\nReference · Hazzard 8e, pp. 981, 983–984, Table 63-3."
       }
     ]
   },
@@ -4100,7 +4100,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Fluctuating cognition, formed visual hallucinations and acting out dreams suggest dementia with Lewy bodies. Orthostatic hypotension adds evidence of autonomic dysfunction.**\n\n**A. ממצא ב- EEG של גלים נמוכים ואיטיים באזור הטמפורלי.** Slow temporal waves alone miss the transient sharp waves described with prominent slow activity.\n**B. ממצאים אופייניים בניקור מותני.** A characteristic spinal fluid result is not required for this clinical diagnosis. Amyloid and tau testing may help if Alzheimer disease is in question.\n**C. ממצא של ירידת לחץ דם אורתוסטטית.** Orthostatic hypotension reflects severe autonomic dysfunction, a supportive feature alongside his fluctuations, hallucinations and acting out of dreams.\n**D. דלדול אונות מדיאליות וטמפורליות ב- MRI.** Relative preservation of medial temporal lobe structures is the supportive imaging finding, so medial temporal atrophy points rather to Alzheimer disease.\n\nTrap: Medial temporal atrophy favors Alzheimer disease. Relative preservation of this region supports the diagnosis suggested by his hallucinations and fluctuations.\n\nReference · Hazzard 8e, Ch. 59, p. 906 and Ch. 63, pp. 981, 984, 993, Tables 63-3 and 63-5; Harrison 22e, p. 199.",
+    "explanation": "**Good days between bad ones, children he sees at home and dreams he acts out point to dementia with Lewy bodies. Orthostatic hypotension is a sign of autonomic dysfunction, which supports this diagnosis.**\n\n**A. ממצא ב- EEG של גלים נמוכים ואיטיים באזור הטמפורלי.** Slow temporal waves alone are not enough. In the 2005 criteria they come with transient sharp waves from the temporal lobe, and in the 2017 criteria the slow waves are posterior.\n**B. ממצאים אופייניים בניקור מותני.** A characteristic spinal fluid result is not required for this clinical diagnosis. Amyloid and tau testing may help if Alzheimer disease is in question.\n**C. ממצא של ירידת לחץ דם אורתוסטטית.** Orthostatic hypotension reflects severe autonomic dysfunction, a supportive feature alongside his fluctuations, hallucinations and acting out of dreams.\n**D. דלדול אונות מדיאליות וטמפורליות ב- MRI.** Relative preservation of medial temporal lobe structures is the supportive imaging finding, so medial temporal atrophy points rather to Alzheimer disease.\n\nTrap: It is tempting to expect shrunken medial temporal lobes on the scan, as in Alzheimer disease. Dementia with Lewy bodies often shows less atrophy there, and that relative preservation supports it.\n\nReference · Hazzard 8e, Ch. 59, p. 906 and Ch. 63, pp. 981, 984, 993, Tables 63-3 and 63-5; Harrison 22e, p. 199; McKeith et al., Neurology 2017, Supportive biomarkers.",
     "ref": "Hazzard 7e · p. 1032-1034",
     "images": [],
     "topic": 6,
@@ -4123,7 +4123,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ממצא ב- EEG של גלים נמוכים ואיטיים באזור הטמפורלי.** Slow temporal waves alone miss the transient sharp waves described with prominent slow activity."
+          "body": ". ממצא ב- EEG של גלים נמוכים ואיטיים באזור הטמפורלי.** Slow temporal waves alone are not enough. In the 2005 criteria they come with transient sharp waves from the temporal lobe, and in the 2017 criteria the slow waves are posterior."
         }
       ],
       [
@@ -4150,7 +4150,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Fluctuating cognition, formed visual hallucinations and acting out dreams suggest dementia with Lewy bodies. Orthostatic hypotension adds evidence of autonomic dysfunction.**\n"
+        "text": "**Good days between bad ones, children he sees at home and dreams he acts out point to dementia with Lewy bodies. Orthostatic hypotension is a sign of autonomic dysfunction, which supports this diagnosis.**\n"
       },
       {
         "options": [
@@ -4173,7 +4173,7 @@
         ]
       },
       {
-        "text": "\nTrap: Medial temporal atrophy favors Alzheimer disease. Relative preservation of this region supports the diagnosis suggested by his hallucinations and fluctuations.\n\nReference · Hazzard 8e, Ch. 59, p. 906 and Ch. 63, pp. 981, 984, 993, Tables 63-3 and 63-5; Harrison 22e, p. 199."
+        "text": "\nTrap: It is tempting to expect shrunken medial temporal lobes on the scan, as in Alzheimer disease. Dementia with Lewy bodies often shows less atrophy there, and that relative preservation supports it.\n\nReference · Hazzard 8e, Ch. 59, p. 906 and Ch. 63, pp. 981, 984, 993, Tables 63-3 and 63-5; Harrison 22e, p. 199; McKeith et al., Neurology 2017, Supportive biomarkers."
       }
     ]
   },
@@ -134315,7 +134315,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Consider an atypical antipsychotic for the new delusion. The immediate danger comes from his threats to neighbors who challenge that belief.**\n\n**A. Start memantine.** Memantine is used for moderate to severe Alzheimer disease. His urgent problem is a delusion in frontotemporal dementia.\n**B. Start a selective serotonin reuptake inhibitor.** These medicines may reduce his compulsive counting and craving for sweets. Those behaviors are longstanding.\n**C. Start a cholinesterase inhibitor.** Cholinesterase inhibitors lack a clear rationale in this syndrome and may worsen his agitation.\n**D. Start an atypical antipsychotic.** Review safety, previous nonpharmacologic measures and the risks of treatment. If the expected benefit justifies treatment, start low and use the minimum effective dose.\n\nTrap: Follow the time course before choosing an SSRI. The family is seeking help now because a new belief has made him dangerous.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991, ch. 59, p. 911, and ch. 60, p. 927.",
+    "explanation": "**Consider an atypical antipsychotic for the new delusion. The immediate danger comes from his threats to neighbors who challenge that belief.**\n\n**A. Start memantine.** Memantine is used for moderate to severe Alzheimer disease. It is not offered in frontotemporal dementia, and his urgent problem is the delusion.\n**B. Start a selective serotonin reuptake inhibitor.** These medicines may reduce his compulsive counting and craving for sweets. Those behaviors are longstanding.\n**C. Start a cholinesterase inhibitor.** Cholinesterase inhibitors lack a clear rationale in this syndrome and may worsen his agitation.\n**D. Start an atypical antipsychotic.** Atypical antipsychotics can be considered in this dementia when delusions are a problem, and his now makes him threaten people. First weigh the risks and what was tried without drugs, then start low and use the minimum effective dose.\n\nTrap: Follow the time course before choosing an SSRI. The family is seeking help now because a new belief has made him dangerous.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991, ch. 59, p. 911, and ch. 60, p. 927. NICE NG97, Dementia, recommendation 1.5.15.",
     "ref": "Hazzard 8e, ch. 63, pp. 989, 991",
     "images": [],
     "topic": 6,
@@ -134338,7 +134338,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start memantine.** Memantine is used for moderate to severe Alzheimer disease. His urgent problem is a delusion in frontotemporal dementia."
+          "body": ". Start memantine.** Memantine is used for moderate to severe Alzheimer disease. It is not offered in frontotemporal dementia, and his urgent problem is the delusion."
         }
       ],
       [
@@ -134359,7 +134359,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start an atypical antipsychotic.** Review safety, previous nonpharmacologic measures and the risks of treatment. If the expected benefit justifies treatment, start low and use the minimum effective dose."
+          "body": ". Start an atypical antipsychotic.** Atypical antipsychotics can be considered in this dementia when delusions are a problem, and his now makes him threaten people. First weigh the risks and what was tried without drugs, then start low and use the minimum effective dose."
         }
       ]
     ],
@@ -134388,7 +134388,7 @@
         ]
       },
       {
-        "text": "\nTrap: Follow the time course before choosing an SSRI. The family is seeking help now because a new belief has made him dangerous.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991, ch. 59, p. 911, and ch. 60, p. 927."
+        "text": "\nTrap: Follow the time course before choosing an SSRI. The family is seeking help now because a new belief has made him dangerous.\n\nReference · Hazzard 8e, ch. 63, pp. 989, 991, ch. 59, p. 911, and ch. 60, p. 927. NICE NG97, Dementia, recommendation 1.5.15."
       }
     ],
     "content_changed": true
@@ -134978,7 +134978,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Assess swallowing first because coughing with meals and weight loss suggest bulbar weakness. Aspiration is a leading cause of death in this disease.**\n\n**A. Swallowing assessment.** A swallowing assessment can guide safer nutrition with input from the multidisciplinary team.\n**B. Gait and mobility assessment.** Review her cane and mobility, but a single trip poses less immediate concern than coughing at most meals.\n**C. Pulmonary function testing.** Breathlessness warrants respiratory assessment alongside evaluation of the repeated symptoms during meals.\n**D. Mood and behavior assessment.** Easy crying warrants assessment for mood symptoms and emotional lability after addressing feeding safety.\n\nTrap: Pulmonary function testing matters as well, but coughing during meals signals an immediate aspiration risk.\n\nReference · Hazzard 8e, Ch. 63, p. 991.",
+    "explanation": "**Assess swallowing first because coughing with meals and weight loss suggest bulbar weakness. Aspiration is a leading cause of death in this disease.**\n\n**A. Swallowing assessment.** She coughs at most meals and has lost 3 kg, so food may already be entering her airway. A full swallowing assessment confirms the problem and guides its treatment.\n**B. Gait and mobility assessment.** Review her cane and mobility, but a single trip poses less immediate concern than coughing at most meals.\n**C. Pulmonary function testing.** Respiratory failure is the other common cause of death, so her breathing should be tested soon. She still sleeps flat and wakes rested, while the trouble with swallowing shows at most meals.\n**D. Mood and behavior assessment.** Easy crying warrants assessment for mood symptoms and emotional lability after addressing feeding safety.\n\nTrap: Pulmonary function testing matters as well, but coughing during meals signals an immediate aspiration risk.\n\nReference · Hazzard 8e, Ch. 31, p. 447 and Ch. 63, p. 991.",
     "ref": "Hazzard 8e, Ch. 63, p. 991",
     "images": [],
     "topic": 42,
@@ -135003,7 +135003,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Swallowing assessment.** A swallowing assessment can guide safer nutrition with input from the multidisciplinary team."
+          "body": ". Swallowing assessment.** She coughs at most meals and has lost 3 kg, so food may already be entering her airway. A full swallowing assessment confirms the problem and guides its treatment."
         }
       ],
       [
@@ -135017,7 +135017,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pulmonary function testing.** Breathlessness warrants respiratory assessment alongside evaluation of the repeated symptoms during meals."
+          "body": ". Pulmonary function testing.** Respiratory failure is the other common cause of death, so her breathing should be tested soon. She still sleeps flat and wakes rested, while the trouble with swallowing shows at most meals."
         }
       ],
       [
@@ -135053,7 +135053,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pulmonary function testing matters as well, but coughing during meals signals an immediate aspiration risk.\n\nReference · Hazzard 8e, Ch. 63, p. 991."
+        "text": "\nTrap: Pulmonary function testing matters as well, but coughing during meals signals an immediate aspiration risk.\n\nReference · Hazzard 8e, Ch. 31, p. 447 and Ch. 63, p. 991."
       }
     ],
     "content_changed": true
@@ -194974,7 +194974,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Systematized delusions are supportive features of dementia with Lewy bodies. They do not count toward the required number of core features.**\n\n**A. פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day.\n**B. הזיות ויזואליות חוזרות.** Recurrent visual hallucinations can appear early in Lewy body dementia. Well-formed visual hallucinations count as a core feature.\n**C. מחשבות שווא סיסטמיות.** A fixed false belief can strengthen clinical suspicion. Delusions alone cannot establish probable disease.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a hallmark and a core feature, eventually occurring in up to 70% of cases. In contrast to Parkinson disease, it is more commonly bilateral and less frequently includes tremor.\n\nTrap: When a patient reports hallucinations, ask which sense is involved. Recurrent visual hallucinations count as core features, while hallucinations in other senses are supportive.\n\nKey note: The chapter calls rapid eye movement sleep behavior disorder a core feature, whereas the older table lists it as suggestive. Both distinguish delusions from core features.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
+    "explanation": "**Systematized delusions are supportive features of dementia with Lewy bodies. They do not count toward the required number of core features.**\n\n**A. פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day.\n**B. הזיות ויזואליות חוזרות.** Recurrent visual hallucinations can appear early in Lewy body dementia. Well-formed visual hallucinations count as a core feature.\n**C. מחשבות שווא סיסטמיות.** A fixed false belief can strengthen clinical suspicion. Delusions alone cannot establish probable disease.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a hallmark and a core feature, eventually occurring in up to 70% of cases. In contrast to Parkinson disease, it is more commonly bilateral and less frequently includes tremor.\n\nTrap: When a patient reports hallucinations, ask which sense is involved. Recurrent visual hallucinations count as core features, while hallucinations in other senses are supportive.\n\nKey note: The 2005 criteria list acting out dreams as a suggestive feature, whereas the 2017 criteria count this as core. Both distinguish delusions from core features.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
     "ref": "Hazzard 7e · p. 1034 · Table 68-3",
     "images": [],
     "topic": 6,
@@ -195046,7 +195046,7 @@
         ]
       },
       {
-        "text": "\nTrap: When a patient reports hallucinations, ask which sense is involved. Recurrent visual hallucinations count as core features, while hallucinations in other senses are supportive.\n\nKey note: The chapter calls rapid eye movement sleep behavior disorder a core feature, whereas the older table lists it as suggestive. Both distinguish delusions from core features.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3."
+        "text": "\nTrap: When a patient reports hallucinations, ask which sense is involved. Recurrent visual hallucinations count as core features, while hallucinations in other senses are supportive.\n\nKey note: The 2005 criteria list acting out dreams as a suggestive feature, whereas the 2017 criteria count this as core. Both distinguish delusions from core features.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3."
       }
     ]
   },
@@ -195066,7 +195066,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**His fluctuating cognition and symmetric rigidity support probable dementia with Lewy bodies. These two core features are enough for clinical classification without an additional test.**\n\n**א. MRI מח, בכדי להבדיל בין סוגי דמנציה שונים.** Magnetic resonance imaging can help investigate suspected small infarcts. It is unnecessary to establish the clinical pattern here.\n**ב. מיפוי PET לצורך אבחנה של דמנציה פרוטוטמפורלית.** Early loss of empathy or repetitive behavior would suggest frontotemporal dementia. A specialized metabolic scan may help when that diagnosis remains uncertain.\n**ג. מעבדת שינה בשאלה של הפרעה בשנת REM.** Going shopping at night is waking behavior, not evidence of acting out dreams. A sleep study could help if the clinical features were insufficient.\n**ד. אין צורך בבדיקות נוספות, הנתונים הקליניים מספיקים לאבחנה של DEMENTIA WITH LEWY BODIES.** Rigidity supplies the parkinsonian feature, and the marked variation between days supports cognitive fluctuation. Recurrent falls add support.\n\nTrap: Mistaking his grandson for a burglar may reflect misidentification. You need not count that episode as a visual hallucination to reach the diagnosis.\n\nKey note: The older table and the chapter text differ in how they classify accompanying features. Both accept two core features in a patient with dementia.\n\nReference · Hazzard 8e, pp. 906, 942; Hazzard 8e, ch. 63, pp. 983–984, 987, Table 63-3.",
+    "explanation": "**His fluctuating cognition and symmetric rigidity support probable dementia with Lewy bodies. These two core features are enough for clinical classification without an additional test.**\n\n**א. MRI מח, בכדי להבדיל בין סוגי דמנציה שונים.** Magnetic resonance imaging can help investigate suspected small infarcts. It is unnecessary to establish the clinical pattern here.\n**ב. מיפוי PET לצורך אבחנה של דמנציה פרוטוטמפורלית.** Early loss of empathy or repetitive behavior would suggest frontotemporal dementia. A specialized metabolic scan may help when that diagnosis remains uncertain.\n**ג. מעבדת שינה בשאלה של הפרעה בשנת REM.** Going shopping at night is waking behavior, not evidence of acting out dreams. A sleep study could help if the clinical features were insufficient.\n**ד. אין צורך בבדיקות נוספות, הנתונים הקליניים מספיקים לאבחנה של DEMENTIA WITH LEWY BODIES.** Rigidity supplies the parkinsonian feature, and the marked variation between days supports cognitive fluctuation. Recurrent falls add support.\n\nTrap: Mistaking his grandson for a burglar may reflect misidentification. You need not count that episode as a visual hallucination to reach the diagnosis.\n\nKey note: The 2005 criteria and the 2017 criteria differ in the accompanying features, but both accept two core features in a patient with dementia.\n\nReference · Hazzard 8e, pp. 906, 942; Hazzard 8e, ch. 63, pp. 983–984, 987, Table 63-3.",
     "ref": "Hazzard 7e · p. 1032-1034",
     "images": [],
     "topic": 6,
@@ -195138,7 +195138,7 @@
         ]
       },
       {
-        "text": "\nTrap: Mistaking his grandson for a burglar may reflect misidentification. You need not count that episode as a visual hallucination to reach the diagnosis.\n\nKey note: The older table and the chapter text differ in how they classify accompanying features. Both accept two core features in a patient with dementia.\n\nReference · Hazzard 8e, pp. 906, 942; Hazzard 8e, ch. 63, pp. 983–984, 987, Table 63-3."
+        "text": "\nTrap: Mistaking his grandson for a burglar may reflect misidentification. You need not count that episode as a visual hallucination to reach the diagnosis.\n\nKey note: The 2005 criteria and the 2017 criteria differ in the accompanying features, but both accept two core features in a patient with dementia.\n\nReference · Hazzard 8e, pp. 906, 942; Hazzard 8e, ch. 63, pp. 983–984, 987, Table 63-3."
       }
     ]
   },
@@ -210683,7 +210683,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Anxiety, depression and personality change fit postconcussive syndrome. The injury-severity statement also earned credit, although initial severity does not reliably predict who develops the syndrome.**\n\n**A. בחילות והקאות ממושכות.** Repeated vomiting after acute head injury calls for assessment for intracranial bleeding. It should not be dismissed as a routine postconcussive symptom.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Persistent symptoms can follow even a mild injury after the acute trauma has resolved.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability can accompany anxiety and depression. Also ask about fatigue, poor concentration and memory problems.\n**D. תופעה לא שכיחה בקשישים.** Mild head injury is common after falls in older people. The subsequent syndrome is not rare.\n\nTrap: Persistence does not establish that the initial injury was severe. Recovery can take many months.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and subtle personality change are behavioral symptoms of postconcussive syndrome, while the severity of injury does not directly correlate with the development of the syndrome.\n\nReference · Hazzard 8e, pp. 994–995; Harrison 22e, p. 3574.",
+    "explanation": "**Postconcussive syndrome brings irritability, anxiety, depression and even subtle personality change, besides headache, dizziness and poor sleep. The severity of the injury does not directly predict it.**\n\n**A. בחילות והקאות ממושכות.** Repeated vomiting after acute head injury calls for assessment for intracranial bleeding. It should not be dismissed as a routine postconcussive symptom.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Whether the syndrome develops does not directly follow the severity of the injury. People often report it after a mild one, even once the acute trauma has healed.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability can accompany anxiety and depression. Also ask about fatigue, poor concentration and memory problems.\n**D. תופעה לא שכיחה בקשישים.** The syndrome follows 30% to 80% of brain injuries, so it is not rare. Mild head injury itself is common after falls in older people.\n\nTrap: Persistence does not establish that the initial injury was severe. Recovery can take many months.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and subtle personality change are behavioral symptoms of postconcussive syndrome, while the severity of injury does not directly correlate with the development of the syndrome.\n\nReference · Hazzard 8e, pp. 994–995; Harrison 22e, p. 3574.",
     "ref": "Hazzard 8e · p. 994-995",
     "images": [],
     "topic": 82,
@@ -210720,7 +210720,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Persistent symptoms can follow even a mild injury after the acute trauma has resolved."
+          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Whether the syndrome develops does not directly follow the severity of the injury. People often report it after a mild one, even once the acute trauma has healed."
         }
       ],
       [
@@ -210734,13 +210734,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תופעה לא שכיחה בקשישים.** Mild head injury is common after falls in older people. The subsequent syndrome is not rare."
+          "body": ". תופעה לא שכיחה בקשישים.** The syndrome follows 30% to 80% of brain injuries, so it is not rare. Mild head injury itself is common after falls in older people."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anxiety, depression and personality change fit postconcussive syndrome. The injury-severity statement also earned credit, although initial severity does not reliably predict who develops the syndrome.**\n"
+        "text": "**Postconcussive syndrome brings irritability, anxiety, depression and even subtle personality change, besides headache, dizziness and poor sleep. The severity of the injury does not directly predict it.**\n"
       },
       {
         "options": [
@@ -237997,7 +237997,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Progressive supranuclear palsy is the intended diagnosis because eye movement abnormalities are a hallmark. Look for slow vertical saccades, since rapid eye movements alone do not establish it.**\n\n**A. VASCULAR DEMENTIA.** Vascular dementia would fit an acute onset of cognitive impairment or stepwise deterioration after multiple infarcts, with relevant cerebrovascular disease on brain imaging. No vascular event is described here, and eye movement abnormalities are the hallmark of progressive supranuclear palsy.\n**B. LEWY BODY DEMENTIA.** Dementia with Lewy bodies is recognized by fluctuations, visual hallucinations, dream enactment and parkinsonism rather than by a saccadic eye movement sign.\n**C. CORTICOBASAL DEMENTIA.** Corticobasal degeneration would fit dementia with asymmetric parkinsonism, rigidity and dystonia, or an alien limb, and no limb sign is described here.\n**D. PROGRESSIVE SUPRANUCLEAR PALSY.** Slow vertical saccades support the diagnosis. Examine voluntary vertical gaze for supranuclear restriction.\n\nTrap: Corticobasal dementia can delay the start of a saccade while velocity remains normal. The contrasting sign here is reduced vertical saccade speed.\n\nReference · Hazzard 8e, pp. 908, 941, 981, 983, 992, 993, Table 63-5.",
+    "explanation": "**Abnormal eye movements are the hallmark of progressive supranuclear palsy, so a dementia in which the saccades are what stands out points to this disease.**\n\n**A. VASCULAR DEMENTIA.** Vascular dementia would fit an acute onset of cognitive impairment or stepwise deterioration after multiple infarcts, with relevant cerebrovascular disease on brain imaging. No vascular event is described here, and eye movement abnormalities are the hallmark of progressive supranuclear palsy.\n**B. LEWY BODY DEMENTIA.** Dementia with Lewy bodies is recognized by fluctuations, visual hallucinations, dream enactment and parkinsonism rather than by a saccadic eye movement sign.\n**C. CORTICOBASAL DEMENTIA.** Corticobasal degeneration would fit dementia with asymmetric parkinsonism, rigidity and dystonia, or an alien limb, and no limb sign is described here.\n**D. PROGRESSIVE SUPRANUCLEAR PALSY.** The rapid saccadic movements described here fit the square wave jerks that are often seen in this disease. The vertical saccades themselves are slow, and failing to look down is the more specific sign.\n\nTrap: It is tempting to choose corticobasal dementia, because its saccades are abnormal too. There they start late but run at a normal speed, often in the horizontal plane.\n\nKey note: The question speaks of rapid saccadic movements, whereas Hazzard describes slowed vertical saccades together with square wave jerks.\n\nReference · Hazzard 8e, pp. 908, 941, 981, 983, 992, 993, Table 63-5.",
     "ref": "Hazzard 8e · p. 992",
     "images": [],
     "topic": 6,
@@ -238036,13 +238036,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". PROGRESSIVE SUPRANUCLEAR PALSY.** Slow vertical saccades support the diagnosis. Examine voluntary vertical gaze for supranuclear restriction."
+          "body": ". PROGRESSIVE SUPRANUCLEAR PALSY.** The rapid saccadic movements described here fit the square wave jerks that are often seen in this disease. The vertical saccades themselves are slow, and failing to look down is the more specific sign."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Progressive supranuclear palsy is the intended diagnosis because eye movement abnormalities are a hallmark. Look for slow vertical saccades, since rapid eye movements alone do not establish it.**\n"
+        "text": "**Abnormal eye movements are the hallmark of progressive supranuclear palsy, so a dementia in which the saccades are what stands out points to this disease.**\n"
       },
       {
         "options": [
@@ -238065,7 +238065,7 @@
         ]
       },
       {
-        "text": "\nTrap: Corticobasal dementia can delay the start of a saccade while velocity remains normal. The contrasting sign here is reduced vertical saccade speed.\n\nReference · Hazzard 8e, pp. 908, 941, 981, 983, 992, 993, Table 63-5."
+        "text": "\nTrap: It is tempting to choose corticobasal dementia, because its saccades are abnormal too. There they start late but run at a normal speed, often in the horizontal plane.\n\nKey note: The question speaks of rapid saccadic movements, whereas Hazzard describes slowed vertical saccades together with square wave jerks.\n\nReference · Hazzard 8e, pp. 908, 941, 981, 983, 992, 993, Table 63-5."
       }
     ]
   },
@@ -246340,7 +246340,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Fluctuating cognition, visual hallucinations and spontaneous parkinsonism support probable dementia with Lewy bodies. He already has enough core features without classifying his sleep movements.**\n\n**A. Possible Dementia With Lewy Bodies - ייתכן שמדובר בדמנציה מסוג Lewy Body אבל אינו ממלא מספיק קריטריונים.** One core feature in isolation would fit possible disease. Here the fluctuations and recurrent visual hallucinations are already sufficient for probable disease.\n**B. Probable Dementia With Lewy Bodies - ככל הנראה מדובר בלואי בודי דמנציה.** He now needs help managing money and medicines, showing loss of independence. Rigidity and slowness add another core feature to the fluctuations and visual hallucinations.\n**C. Probable Parkinson’s Disease Dementia - סביר שמדובר בדמנציה של פרקינסון מכיוון שחלפה שנה מהתחלת תסמיניו הקוגניטיבים.** Parkinson disease dementia follows established motor disease. The year in this history measures how long he has had cognitive difficulty.\n**D. Possible Parkinson’s Disease Dementia - ייתכן שמדובר בדמנציה של פרקינסון לאור הופעת ההזיות בתחילת המחלה.** Hallucinations can occur in Parkinson disease dementia. Early hallucinations together with fluctuating cognition favor dementia with Lewy bodies in this case.\n\nTrap: For Parkinson disease dementia, motor symptoms must precede cognitive symptoms by more than a year. Start the clock with the motor symptoms.\n\nKey note: The chapter counts rapid eye movement sleep behavior disorder as a core feature. The older table lists it as suggestive instead. Either way, fluctuations and hallucinations already meet the clinical threshold.\n\nReference · Hazzard 8e, pp. 939, 948, 983–984, Table 63-3. McKeith et al., Neurology 2017, Table 1.",
+    "explanation": "**Dementia with two core features is probable dementia with Lewy bodies. He has fluctuations, visual hallucinations and parkinsonism, and he can no longer manage his medicines and money.**\n\n**A. Possible Dementia With Lewy Bodies - ייתכן שמדובר בדמנציה מסוג Lewy Body אבל אינו ממלא מספיק קריטריונים.** One core feature in isolation would fit possible disease. Here the fluctuations and recurrent visual hallucinations are already sufficient for probable disease.\n**B. Probable Dementia With Lewy Bodies - ככל הנראה מדובר בלואי בודי דמנציה.** Rigidity and slowness add another core feature to the fluctuations and visual hallucinations. His improvement on donepezil and his severe motor worsening on quetiapine fit this disease as well.\n**C. Probable Parkinson’s Disease Dementia - סביר שמדובר בדמנציה של פרקינסון מכיוון שחלפה שנה מהתחלת תסמיניו הקוגניטיבים.** Parkinson disease dementia follows established motor disease, typically by years to decades. The year in this history is the time since his thinking began to fail, not a year of motor disease before it.\n**D. Possible Parkinson’s Disease Dementia - ייתכן שמדובר בדמנציה של פרקינסון לאור הופעת ההזיות בתחילת המחלה.** Hallucinations can occur in Parkinson disease dementia. Early hallucinations together with fluctuating cognition favor dementia with Lewy bodies in this case.\n\nTrap: For Parkinson disease dementia, motor symptoms must precede cognitive symptoms by more than a year. Start the clock with the motor symptoms.\n\nKey note: The 2005 criteria list acting out dreams and sensitivity to antipsychotics as suggestive features, whereas the 2017 criteria make the dreams a core feature and severe sensitivity a supportive one. Either way, fluctuations and hallucinations already meet the clinical threshold.\n\nReference · Hazzard 8e, pp. 939, 948, 983–984, Table 63-3. McKeith et al., Neurology 2017, Table 1.",
     "ref": "Hazzard 8e · p. 984",
     "images": [],
     "topic": 6,
@@ -246365,14 +246365,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable Dementia With Lewy Bodies - ככל הנראה מדובר בלואי בודי דמנציה.** He now needs help managing money and medicines, showing loss of independence. Rigidity and slowness add another core feature to the fluctuations and visual hallucinations."
+          "body": ". Probable Dementia With Lewy Bodies - ככל הנראה מדובר בלואי בודי דמנציה.** Rigidity and slowness add another core feature to the fluctuations and visual hallucinations. His improvement on donepezil and his severe motor worsening on quetiapine fit this disease as well."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Probable Parkinson’s Disease Dementia - סביר שמדובר בדמנציה של פרקינסון מכיוון שחלפה שנה מהתחלת תסמיניו הקוגניטיבים.** Parkinson disease dementia follows established motor disease. The year in this history measures how long he has had cognitive difficulty."
+          "body": ". Probable Parkinson’s Disease Dementia - סביר שמדובר בדמנציה של פרקינסון מכיוון שחלפה שנה מהתחלת תסמיניו הקוגניטיבים.** Parkinson disease dementia follows established motor disease, typically by years to decades. The year in this history is the time since his thinking began to fail, not a year of motor disease before it."
         }
       ],
       [
@@ -246385,7 +246385,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Fluctuating cognition, visual hallucinations and spontaneous parkinsonism support probable dementia with Lewy bodies. He already has enough core features without classifying his sleep movements.**\n"
+        "text": "**Dementia with two core features is probable dementia with Lewy bodies. He has fluctuations, visual hallucinations and parkinsonism, and he can no longer manage his medicines and money.**\n"
       },
       {
         "options": [
@@ -246408,7 +246408,7 @@
         ]
       },
       {
-        "text": "\nTrap: For Parkinson disease dementia, motor symptoms must precede cognitive symptoms by more than a year. Start the clock with the motor symptoms.\n\nKey note: The chapter counts rapid eye movement sleep behavior disorder as a core feature. The older table lists it as suggestive instead. Either way, fluctuations and hallucinations already meet the clinical threshold.\n\nReference · Hazzard 8e, pp. 939, 948, 983–984, Table 63-3. McKeith et al., Neurology 2017, Table 1."
+        "text": "\nTrap: For Parkinson disease dementia, motor symptoms must precede cognitive symptoms by more than a year. Start the clock with the motor symptoms.\n\nKey note: The 2005 criteria list acting out dreams and sensitivity to antipsychotics as suggestive features, whereas the 2017 criteria make the dreams a core feature and severe sensitivity a supportive one. Either way, fluctuations and hallucinations already meet the clinical threshold.\n\nReference · Hazzard 8e, pp. 939, 948, 983–984, Table 63-3. McKeith et al., Neurology 2017, Table 1."
       }
     ]
   },
@@ -247403,7 +247403,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Acting out dreams during rapid eye movement sleep points toward dementia with Lewy bodies. The specific clue is dream enactment rather than any sleep disturbance.**\n\n**A. ירידה של 3 נקודות במינימנטל בשנה.** A decline of 3 points per year on the MMSE can occur in Alzheimer disease. A fall of 4 to 5 points a year would suggest dementia with Lewy bodies.\n**B. המטופל לא מסוגל לכתוב הודעות בטלפון הנייד בשנה האחרונה.** Losing the ability to send messages tells you that usual activities are affected. It helps assess independence without identifying the underlying disease.\n**C. הפרעות בשנת ה- REM.** Rapid eye movement sleep behavior disorder is a core feature of dementia with Lewy bodies. Ask whether he moves or speaks while acting out dreams.\n**D. קושי בשליפת מילים.** Alzheimer disease can present with prominent language difficulty. Trouble retrieving words alone cannot distinguish it from other dementias.\n\nTrap: It is easy to dismiss Alzheimer disease when word finding is the main complaint. Some patients present with language problems before memory loss dominates.\n\nKey note: Hazzard reports a higher frequency of this sleep disorder in dementia with Lewy bodies than in Parkinson disease. Ham’s estimates differ, but both support its value as a clinical clue.\n\nReference · Hazzard 8e, pp. 895, 896, 900, 983, 984, 986, 987; Ham's Primary Care Geriatrics 8e, p. 367.",
+    "explanation": "**Acting out dreams in REM sleep points to dementia with Lewy bodies. It occurs in 85% of these patients and is uncommon in dementias without alpha-synuclein, such as Alzheimer disease.**\n\n**A. ירידה של 3 נקודות במינימנטל בשנה.** A decline of 3 points per year on the MMSE can occur in Alzheimer disease. A fall of 4 to 5 points a year would suggest dementia with Lewy bodies.\n**B. המטופל לא מסוגל לכתוב הודעות בטלפון הנייד בשנה האחרונה.** Losing the ability to send messages tells you that usual activities are affected. It helps assess independence without identifying the underlying disease.\n**C. הפרעות בשנת ה- REM.** Rapid eye movement sleep behavior disorder is a core feature of dementia with Lewy bodies. The clue is that he speaks or moves with his dreams, not merely that he sleeps badly.\n**D. קושי בשליפת מילים.** Alzheimer disease can present with prominent language difficulty. Trouble retrieving words alone cannot distinguish it from other dementias.\n\nTrap: It is easy to dismiss Alzheimer disease when word finding is the main complaint. Some patients present with language problems before memory loss dominates.\n\nReference · Hazzard 8e, pp. 895, 896, 900, 983, 984.",
     "ref": "Hazzard 8e · p. 981,984",
     "images": [],
     "topic": 6,
@@ -247435,7 +247435,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפרעות בשנת ה- REM.** Rapid eye movement sleep behavior disorder is a core feature of dementia with Lewy bodies. Ask whether he moves or speaks while acting out dreams."
+          "body": ". הפרעות בשנת ה- REM.** Rapid eye movement sleep behavior disorder is a core feature of dementia with Lewy bodies. The clue is that he speaks or moves with his dreams, not merely that he sleeps badly."
         }
       ],
       [
@@ -247448,7 +247448,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Acting out dreams during rapid eye movement sleep points toward dementia with Lewy bodies. The specific clue is dream enactment rather than any sleep disturbance.**\n"
+        "text": "**Acting out dreams in REM sleep points to dementia with Lewy bodies. It occurs in 85% of these patients and is uncommon in dementias without alpha-synuclein, such as Alzheimer disease.**\n"
       },
       {
         "options": [
@@ -247471,7 +247471,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is easy to dismiss Alzheimer disease when word finding is the main complaint. Some patients present with language problems before memory loss dominates.\n\nKey note: Hazzard reports a higher frequency of this sleep disorder in dementia with Lewy bodies than in Parkinson disease. Ham’s estimates differ, but both support its value as a clinical clue.\n\nReference · Hazzard 8e, pp. 895, 896, 900, 983, 984, 986, 987; Ham's Primary Care Geriatrics 8e, p. 367."
+        "text": "\nTrap: It is easy to dismiss Alzheimer disease when word finding is the main complaint. Some patients present with language problems before memory loss dominates.\n\nReference · Hazzard 8e, pp. 895, 896, 900, 983, 984."
       }
     ]
   },
@@ -260249,7 +260249,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Choose amyloid PET. Under age 70, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n\n**A. Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture.\n**B. Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Probable disease also requires significant functional decline, which is not documented here.\n**C. Genetic testing for a causative mutation.** A pathogenic mutation can establish a genetic cause. The question here is whether Alzheimer pathology explains his behavioral presentation.\n**D. Neuropsychological executive testing.** Executive testing can document difficulty with planning. Alzheimer disease can also impair executive function early.\n\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989. Rascovsky et al., Brain 2011, Table 3.",
+    "explanation": "**Choose amyloid PET. Under age 70, incidental amyloid is less common, making the scan more useful for distinguishing Alzheimer disease from behavioral variant frontotemporal dementia.**\n\n**A. Amyloid positron emission tomography.** At 62, the presence of amyloid is not highly prevalent, so this test is especially useful for deciding whether Alzheimer disease explains the picture.\n**B. Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Early atrophy can be mild and can include the hippocampus, which also shrinks in Alzheimer disease, so MRI may leave the question open.\n**C. Genetic testing for a causative mutation.** A pathogenic mutation can establish a genetic cause. The question here is whether Alzheimer pathology explains his behavioral presentation.\n**D. Neuropsychological executive testing.** Executive testing can document difficulty with planning. Alzheimer disease can also impair executive function early.\n\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 989 and 993. Rascovsky et al., Brain 2011, Table 3.",
     "ref": "Hazzard 8e, ch. 63, pp. 982 and 989",
     "images": [],
     "topic": 6,
@@ -260279,7 +260279,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Probable disease also requires significant functional decline, which is not documented here."
+          "body": ". Structural magnetic resonance imaging.** Frontal or anterior temporal atrophy supports a frontotemporal syndrome. Early atrophy can be mild and can include the hippocampus, which also shrinks in Alzheimer disease, so MRI may leave the question open."
         }
       ],
       [
@@ -260322,7 +260322,7 @@
         ]
       },
       {
-        "text": "\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982 and 989. Rascovsky et al., Brain 2011, Table 3."
+        "text": "\nTrap: Forgetfulness alone does not exclude frontotemporal disease. Look at which symptoms came first before interpreting the structural imaging.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 989 and 993. Rascovsky et al., Brain 2011, Table 3."
       }
     ],
     "content_changed": true
@@ -549621,7 +549621,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Possible dementia with Lewy bodies fits best. The abnormal scan and severe drug reaction are suggestive, but neither counts as a core feature.**\n\n**A. Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism. Rigidity after risperidone does not count as spontaneous.\n**B. Possible dementia with Lewy bodies.** Low dopamine transporter uptake and severe neuroleptic sensitivity support the diagnosis. Without a core feature the classification remains possible.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal.\n**D. Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows.\n\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: The Hazzard text requires two core features, or one core feature and one supportive feature, for probable disease. Table 63-3 requires two core features or one core feature and at least one suggestive feature, and its classification is applied here. By the text as well, suggestive features in the absence of any core features give possible disease.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3.",
+    "explanation": "**Possible dementia with Lewy bodies fits best. The abnormal scan and severe drug reaction are suggestive, but neither counts as a core feature.**\n\n**A. Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism, and no acting out of dreams is described. Rigidity after risperidone does not count as spontaneous.\n**B. Possible dementia with Lewy bodies.** Low dopamine transporter uptake and severe neuroleptic sensitivity support the diagnosis. Without a core feature the classification remains possible.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal.\n**D. Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows.\n\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: Hazzard prints the 2005 criteria, in which both findings are suggestive, whereas the 2017 criteria call the scan an indicative biomarker and severe sensitivity to antipsychotics a supportive feature. Acting out dreams has been a core feature since 2017, so ask about it. Without any core feature the disease stays possible by both.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Clinical features and Biomarkers.",
     "ref": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
     "images": [],
     "topic": 6,
@@ -549634,7 +549634,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism. Rigidity after risperidone does not count as spontaneous."
+          "body": ". Probable dementia with Lewy bodies.** She has no fluctuations, recurrent visual hallucinations or spontaneous parkinsonism, and no acting out of dreams is described. Rigidity after risperidone does not count as spontaneous."
         }
       ],
       [
@@ -549684,7 +549684,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: The Hazzard text requires two core features, or one core feature and one supportive feature, for probable disease. Table 63-3 requires two core features or one core feature and at least one suggestive feature, and its classification is applied here. By the text as well, suggestive features in the absence of any core features give possible disease.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3."
+        "text": "\nTrap: Before calling the disease probable, look for a core clinical feature. Adding up suggestive findings alone cannot establish that category.\n\nKey note: Hazzard prints the 2005 criteria, in which both findings are suggestive, whereas the 2017 criteria call the scan an indicative biomarker and severe sensitivity to antipsychotics a supportive feature. Acting out dreams has been a core feature since 2017, so ask about it. Without any core feature the disease stays possible by both.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Clinical features and Biomarkers."
       }
     ],
     "content_changed": true,
@@ -549893,7 +549893,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The movements match the content of his dreams, suggesting rapid eye movement sleep behavior disorder. Melatonin is an option for recurrent injury with less concern about worsening gait than clonazepam.**\n\n**A. Mirtazapine.** Depressive symptoms would support this choice, whereas the timing and content of the attacks point to a parasomnia.\n**B. Melatonin.** Recurrent injuries during apparent dream enactment justify treatment, especially because his gait is already impaired.\n**C. Rivastigmine.** This can reduce waking hallucinations, but the new problem is movement during sleep linked to a remembered threat.\n**D. Levodopa.** This can relieve disabling parkinsonism, whereas the injury comes from vigorous nocturnal movements rather than daytime slowness.\n\nTrap: Rivastigmine could help him see fewer intruders while awake. Here he acts out the encounter before describing it on waking.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and Pharmacologic management.",
+    "explanation": "**The movements match the content of his dreams, suggesting rapid eye movement sleep behavior disorder. Melatonin is an option for recurrent injury with less concern about worsening gait than clonazepam.**\n\n**A. Mirtazapine.** Mirtazapine is used for insomnia with depression. It can bring on the acting out of dreams, so it could make his nights worse.\n**B. Melatonin.** Recurrent injuries during apparent dream enactment justify treatment, especially because his gait is already impaired.\n**C. Rivastigmine.** This can reduce waking hallucinations, but the new problem is movement during sleep linked to a remembered threat.\n**D. Levodopa.** This can relieve disabling parkinsonism, whereas the injury comes from vigorous nocturnal movements rather than daytime slowness.\n\nTrap: Rivastigmine could help him see fewer intruders while awake. Here he acts out the encounter before describing it on waking.\n\nReference · Hazzard 8e, Ch. 44, pp. 655, 660 and Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and Pharmacologic management.",
     "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and Pharmacologic management",
     "images": [],
     "topic": 6,
@@ -549914,7 +549914,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mirtazapine.** Depressive symptoms would support this choice, whereas the timing and content of the attacks point to a parasomnia."
+          "body": ". Mirtazapine.** Mirtazapine is used for insomnia with depression. It can bring on the acting out of dreams, so it could make his nights worse."
         }
       ],
       [
@@ -549964,7 +549964,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rivastigmine could help him see fewer intruders while awake. Here he acts out the encounter before describing it on waking.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and Pharmacologic management."
+        "text": "\nTrap: Rivastigmine could help him see fewer intruders while awake. Here he acts out the encounter before describing it on waking.\n\nReference · Hazzard 8e, Ch. 44, pp. 655, 660 and Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, REM sleep behavior disorder and Pharmacologic management."
       }
     ],
     "content_changed": true
@@ -549985,7 +549985,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Alzheimer disease best fits six years of progressive memory loss before prominent behavioral changes. The order of symptoms matters.**\n\n**A. Alzheimer disease.** A long memory-led illness is less characteristic of an early frontotemporal syndrome.\n**B. Behavioral variant frontotemporal dementia.** Personality change and disinhibition would usually lead the illness in this behavioral syndrome.\n**C. Semantic variant primary progressive aphasia.** Her preserved understanding of word meanings argues against loss of semantic knowledge.\n**D. Dementia with Lewy bodies.** Dementia with Lewy bodies is recognized by fluctuating attention, spontaneous parkinsonism, dream enactment and recurrent visual hallucinations, and her history holds none of them.\n\nTrap: New behavioral symptoms can arise late in many dementias. Do not change the diagnosis to a frontotemporal variant on sweet cravings alone.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–989.",
+    "explanation": "**Alzheimer disease best fits six years of progressive memory loss before prominent behavioral changes. The order of symptoms matters.**\n\n**A. Alzheimer disease.** Six years of forgetfulness led this illness, and slowly progressive memory loss is the most common start of Alzheimer disease.\n**B. Behavioral variant frontotemporal dementia.** Personality change and disinhibition would usually lead the illness in this behavioral syndrome.\n**C. Semantic variant primary progressive aphasia.** Her preserved understanding of word meanings argues against loss of semantic knowledge.\n**D. Dementia with Lewy bodies.** Dementia with Lewy bodies is recognized by fluctuating attention, spontaneous parkinsonism, dream enactment and recurrent visual hallucinations, and her history holds none of them.\n\nTrap: New behavioral symptoms can arise late in many dementias. Do not change the diagnosis to a frontotemporal variant on sweet cravings alone.\n\nReference · Hazzard 8e, ch. 59, p. 900, and ch. 63, pp. 983, 987–989.",
     "ref": "Hazzard 8e, ch. 63, pp. 983, 987–989",
     "images": [],
     "topic": 6,
@@ -549998,7 +549998,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alzheimer disease.** A long memory-led illness is less characteristic of an early frontotemporal syndrome."
+          "body": ". Alzheimer disease.** Six years of forgetfulness led this illness, and slowly progressive memory loss is the most common start of Alzheimer disease."
         }
       ],
       [
@@ -550048,7 +550048,7 @@
         ]
       },
       {
-        "text": "\nTrap: New behavioral symptoms can arise late in many dementias. Do not change the diagnosis to a frontotemporal variant on sweet cravings alone.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–989."
+        "text": "\nTrap: New behavioral symptoms can arise late in many dementias. Do not change the diagnosis to a frontotemporal variant on sweet cravings alone.\n\nReference · Hazzard 8e, ch. 59, p. 900, and ch. 63, pp. 983, 987–989."
       }
     ],
     "content_changed": true,
@@ -558408,7 +558408,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Probable dementia with Lewy bodies fits his spontaneous parkinsonism together with reduced dopamine transporter uptake. His cognitive decline began first.**\n\n**A. Possible dementia with Lewy bodies.** This category would fit a core feature without a suggestive finding, or suggestive findings alone. He has both.\n**B. Typical Alzheimer disease.** Early executive and visuospatial deficits with spontaneous parkinsonism and low transporter uptake point toward Lewy body disease. It would be right if memory loss led, with no parkinsonism and normal uptake.\n**C. Parkinson disease dementia.** This would require cognitive decline after established Parkinson disease. His cognitive symptoms appeared before his motor signs.\n**D. Probable dementia with Lewy bodies.** Spontaneous parkinsonism is the core feature and the scan supplies the suggestive finding. Dementia beginning before or within a year of parkinsonism also supports the diagnosis.\n\nTrap: Possible disease might fit the motor findings alone. The scan adds the evidence needed for greater diagnostic confidence.\n\nKey note: Hazzard's text uses one core plus one supportive feature as an alternative to two core features. Table 63-3 uses one core plus at least one suggestive feature and lists low dopamine transporter uptake in that category.\n\nReference · Hazzard 8e, Ch. 61, p. 939 and Ch. 63, pp. 983–984, Table 63-3.",
+    "explanation": "**Probable dementia with Lewy bodies fits his spontaneous parkinsonism together with reduced dopamine transporter uptake. His cognitive decline began first.**\n\n**A. Possible dementia with Lewy bodies.** This category would fit a core feature without a suggestive finding, or suggestive findings alone. He has both.\n**B. Typical Alzheimer disease.** Early executive and visuospatial deficits with spontaneous parkinsonism and low transporter uptake point toward Lewy body disease. It would be right if memory loss led, with no parkinsonism and normal uptake.\n**C. Parkinson disease dementia.** This would require cognitive decline after established Parkinson disease. His cognitive symptoms appeared before his motor signs.\n**D. Probable dementia with Lewy bodies.** Spontaneous parkinsonism is the core feature and the scan supplies the suggestive finding. Dementia beginning before or within a year of parkinsonism also supports the diagnosis.\n\nTrap: Possible disease might fit the motor findings alone. The scan adds the evidence needed for greater diagnostic confidence.\n\nKey note: Hazzard prints the 2005 criteria, which call low dopamine transporter uptake a suggestive feature, whereas the 2017 criteria call it an indicative biomarker. Together with one core feature, either makes the disease probable.\n\nReference · Hazzard 8e, Ch. 61, p. 939 and Ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Biomarkers.",
     "ref": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
     "images": [],
     "topic": 6,
@@ -558471,7 +558471,7 @@
         ]
       },
       {
-        "text": "\nTrap: Possible disease might fit the motor findings alone. The scan adds the evidence needed for greater diagnostic confidence.\n\nKey note: Hazzard's text uses one core plus one supportive feature as an alternative to two core features. Table 63-3 uses one core plus at least one suggestive feature and lists low dopamine transporter uptake in that category.\n\nReference · Hazzard 8e, Ch. 61, p. 939 and Ch. 63, pp. 983–984, Table 63-3."
+        "text": "\nTrap: Possible disease might fit the motor findings alone. The scan adds the evidence needed for greater diagnostic confidence.\n\nKey note: Hazzard prints the 2005 criteria, which call low dopamine transporter uptake a suggestive feature, whereas the 2017 criteria call it an indicative biomarker. Together with one core feature, either makes the disease probable.\n\nReference · Hazzard 8e, Ch. 61, p. 939 and Ch. 63, pp. 983–984, Table 63-3. McKeith et al., Neurology 2017, Biomarkers."
       }
     ],
     "sourceChecked": {
@@ -677198,10 +677198,10 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Severe rapid eye movement sleep behavior disorder with injurious dream enactment in dementia with Lewy bodies can be treated with melatonin or clonazepam.**\n\n**A. Maintain current regimen with physical exercise.** Physical exercise and social stimulation are recommended to maximize balance and strength in dementia with Lewy bodies. However, nightly dream enactment that injures his spouse requires specific pharmacologic treatment.\n**B. Start bedtime oral melatonin therapy.** Verbal and motor enactment of vivid, frightening dreams represents rapid eye movement sleep behavior disorder, a core feature present in 85% of dementia with Lewy bodies cases. When severe, it can be treated with melatonin or clonazepam.\n**C. Add symptomatic oral levodopa therapy.** Levodopa can be used for disabling parkinsonian motor symptoms once fluctuations and visual hallucinations are stabilized on a cholinesterase inhibitor. He walks steadily with only mild stiffness, so levodopa is not indicated for dream enactment.\n**D. Add low-dose atypical neuroleptic therapy.** Patients with dementia with Lewy bodies frequently exhibit severe neuroleptic sensitivity, so atypical neuroleptics are cautiously considered only for intolerable behavioral disturbances. His hallucinations have already resolved on rivastigmine.\n\nTrap: Maintain current regimen with physical exercise is appropriate when symptoms are well controlled, but nightly shouting and striking his wife during vivid dreams indicate severe rapid eye movement sleep behavior disorder needing melatonin.\n\nKey note: In Hazzard, rapid eye movement sleep behavior disorder occurs in 85% of dementia with Lewy bodies, 15% of Parkinson disease, and 60% of multiple system atrophy. Ham's sleep chapter instead cites 30% to 50% in Parkinson disease. It cites 50% to 80% in dementia with Lewy bodies and 80% to 95% in multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 63, pp. 983–984; Ham's Primary Care Geriatrics 8e, p. 367.",
+    "explanation": "**He strikes his wife in his dreams almost every night, so the dream enactment should be treated, and melatonin comes first. Clonazepam can help too, but benzodiazepines are generally better avoided in older patients.**\n\n**A. Maintain current regimen with physical exercise.** Physical exercise and social stimulation are recommended to maximize balance and strength in dementia with Lewy bodies. However, nightly dream enactment that injures his spouse requires specific pharmacologic treatment.\n**B. Start bedtime oral melatonin therapy.** Verbal and motor enactment of vivid, frightening dreams represents rapid eye movement sleep behavior disorder, a core feature present in 85% of dementia with Lewy bodies cases. In one retrospective study melatonin and clonazepam both improved it, but only melatonin was associated with fewer injuries and falls.\n**C. Add symptomatic oral levodopa therapy.** Levodopa can be used for disabling parkinsonian motor symptoms once fluctuations and visual hallucinations are stabilized on a cholinesterase inhibitor. He walks steadily with only mild stiffness, so levodopa is not indicated for dream enactment.\n**D. Add low-dose atypical neuroleptic therapy.** Patients with dementia with Lewy bodies frequently exhibit severe neuroleptic sensitivity, so atypical neuroleptics are cautiously considered only for intolerable behavioral disturbances. His hallucinations have already resolved on rivastigmine.\n\nTrap: It is tempting to change nothing, because his attention, hallucinations and walking are stable. The nights are still severe, and severe dream enactment can be treated with melatonin.\n\nKey note: In Hazzard, rapid eye movement sleep behavior disorder occurs in 85% of dementia with Lewy bodies, 15% of Parkinson disease, and 60% of multiple system atrophy. Ham's sleep chapter instead cites 30% to 50% in Parkinson disease. It cites 50% to 80% in dementia with Lewy bodies and 80% to 95% in multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 44, p. 655 and Ch. 63, pp. 983–984; Ham's Primary Care Geriatrics 8e, p. 367.",
     "explanationParts": [
       {
-        "text": "**Severe rapid eye movement sleep behavior disorder with injurious dream enactment in dementia with Lewy bodies can be treated with melatonin or clonazepam.**\n"
+        "text": "**He strikes his wife in his dreams almost every night, so the dream enactment should be treated, and melatonin comes first. Clonazepam can help too, but benzodiazepines are generally better avoided in older patients.**\n"
       },
       {
         "options": [
@@ -677224,7 +677224,7 @@
         ]
       },
       {
-        "text": "\nTrap: Maintain current regimen with physical exercise is appropriate when symptoms are well controlled, but nightly shouting and striking his wife during vivid dreams indicate severe rapid eye movement sleep behavior disorder needing melatonin.\n\nKey note: In Hazzard, rapid eye movement sleep behavior disorder occurs in 85% of dementia with Lewy bodies, 15% of Parkinson disease, and 60% of multiple system atrophy. Ham's sleep chapter instead cites 30% to 50% in Parkinson disease. It cites 50% to 80% in dementia with Lewy bodies and 80% to 95% in multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 63, pp. 983–984; Ham's Primary Care Geriatrics 8e, p. 367."
+        "text": "\nTrap: It is tempting to change nothing, because his attention, hallucinations and walking are stable. The nights are still severe, and severe dream enactment can be treated with melatonin.\n\nKey note: In Hazzard, rapid eye movement sleep behavior disorder occurs in 85% of dementia with Lewy bodies, 15% of Parkinson disease, and 60% of multiple system atrophy. Ham's sleep chapter instead cites 30% to 50% in Parkinson disease. It cites 50% to 80% in dementia with Lewy bodies and 80% to 95% in multiple system atrophy.\n\nReference · Hazzard 8e, Ch. 44, p. 655 and Ch. 63, pp. 983–984; Ham's Primary Care Geriatrics 8e, p. 367."
       }
     ],
     "optionRationales": [
@@ -677239,7 +677239,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start bedtime oral melatonin therapy.** Verbal and motor enactment of vivid, frightening dreams represents rapid eye movement sleep behavior disorder, a core feature present in 85% of dementia with Lewy bodies cases. When severe, it can be treated with melatonin or clonazepam."
+          "body": ". Start bedtime oral melatonin therapy.** Verbal and motor enactment of vivid, frightening dreams represents rapid eye movement sleep behavior disorder, a core feature present in 85% of dementia with Lewy bodies cases. In one retrospective study melatonin and clonazepam both improved it, but only melatonin was associated with fewer injuries and falls."
         }
       ],
       [
@@ -712123,7 +712123,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Test for Alzheimer disease biomarkers. Naming difficulty and loss of parts of longer phrases suggest logopenic aphasia, where confirming the underlying disease can guide treatment.**\n\n**A. Test for Alzheimer disease biomarkers.** Losing parts of long phrases on repetition, with naming difficulty, is logopenic primary progressive aphasia, which usually reflects Alzheimer disease. Confirmation identifies patients who may respond to a cholinesterase inhibitor.\n**B. Examine regularly for motor neuron disease and parkinsonism.** Look for associated motor disorders particularly in the nonfluent variant. Her main problem is retaining phrases for repetition.\n**C. Prepare her family for early disinhibition.** Disinhibition and compulsions can emerge in the semantic variant. The repetition difficulty points to a different language syndrome.\n**D. Prepare her family for impaired recognition of people.** Impaired recognition of familiar people suggests right-sided semantic disease. Her testing instead shows loss of verbal material during repetition.\n\nTrap: Examine regularly for motor neuron disease and parkinsonism is important in nonfluent primary progressive aphasia, but her loss of parts of long phrases points to the logopenic variant.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988.",
+    "explanation": "**Test for Alzheimer disease biomarkers. Naming difficulty and loss of parts of longer phrases suggest logopenic aphasia, where confirming the underlying disease can guide treatment.**\n\n**A. Test for Alzheimer disease biomarkers.** Losing parts of long phrases on repetition, with naming difficulty, is logopenic primary progressive aphasia, which usually reflects Alzheimer disease. Confirmation identifies patients who may respond to a cholinesterase inhibitor.\n**B. Examine regularly for motor neuron disease and parkinsonism.** Look for associated motor disorders particularly in the nonfluent variant. Her main problem is retaining phrases for repetition.\n**C. Prepare her family for early disinhibition.** Disinhibition and compulsions can emerge in the semantic variant. The repetition difficulty points to a different language syndrome.\n**D. Prepare her family for impaired recognition of people.** Impaired recognition of familiar people suggests right-sided semantic disease. Her testing instead shows loss of verbal material during repetition.\n\nTrap: It is tempting to watch for motor signs first, because patients with one of these aphasias go on to supranuclear palsy, corticobasal degeneration or even motor neuron disease. That is the nonfluent variant, whereas losing parts of long phrases is the logopenic one.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988.",
     "explanationParts": [
       {
         "text": "**Test for Alzheimer disease biomarkers. Naming difficulty and loss of parts of longer phrases suggest logopenic aphasia, where confirming the underlying disease can guide treatment.**\n"
@@ -712149,7 +712149,7 @@
         ]
       },
       {
-        "text": "\nTrap: Examine regularly for motor neuron disease and parkinsonism is important in nonfluent primary progressive aphasia, but her loss of parts of long phrases points to the logopenic variant.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988."
+        "text": "\nTrap: It is tempting to watch for motor signs first, because patients with one of these aphasias go on to supranuclear palsy, corticobasal degeneration or even motor neuron disease. That is the nonfluent variant, whereas losing parts of long phrases is the logopenic one.\n\nReference · Hazzard 8e, Ch. 63, pp. 987–988."
       }
     ],
     "optionRationales": [
@@ -713227,7 +713227,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When rapid eye movement sleep behavior disorder occurs alongside severe autonomic symptoms such as repeated syncope, multiple system atrophy should be considered as an alternative to dementia with Lewy bodies.**\n\n**A. Progressive supranuclear palsy.** Early falls, swallowing difficulty and vertical gaze impairment would support this alternative.\n**B. Corticobasal degeneration.** Abnormal horizontal gaze would support corticobasal degeneration more directly than this autonomic presentation.\n**C. Parkinson disease dementia.** Dream enactment can accompany Parkinson disease and cannot distinguish these conditions by itself.\n**D. Multiple system atrophy.** The combination of recurrent syncope and acting out dreams supports investigating multiple system atrophy.\n\nTrap: Parkinson disease dementia can also involve dream enactment, so look at the severity of the autonomic symptoms.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–983.",
+    "explanation": "**When rapid eye movement sleep behavior disorder occurs alongside severe autonomic symptoms such as repeated syncope, multiple system atrophy should be considered as an alternative to dementia with Lewy bodies.**\n\n**A. Progressive supranuclear palsy.** Early falls, swallowing difficulty and vertical gaze impairment would support this alternative.\n**B. Corticobasal degeneration.** Corticobasal degeneration would typically bring a rigid, dystonic arm on one side or an alien limb. His rigidity is on both sides, and his repeated syncope points elsewhere.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the motor disease has typically been there for years before thinking declines, and no such history is given. Acting out dreams is also less frequent in Parkinson disease, 15% against 60% in multiple system atrophy.\n**D. Multiple system atrophy.** The combination of recurrent syncope and acting out dreams supports investigating multiple system atrophy.\n\nTrap: Parkinson disease dementia can also involve dream enactment, so look at the severity of the autonomic symptoms.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–984, 993.",
     "explanationParts": [
       {
         "text": "**When rapid eye movement sleep behavior disorder occurs alongside severe autonomic symptoms such as repeated syncope, multiple system atrophy should be considered as an alternative to dementia with Lewy bodies.**\n"
@@ -713253,7 +713253,7 @@
         ]
       },
       {
-        "text": "\nTrap: Parkinson disease dementia can also involve dream enactment, so look at the severity of the autonomic symptoms.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–983."
+        "text": "\nTrap: Parkinson disease dementia can also involve dream enactment, so look at the severity of the autonomic symptoms.\n\nReference · Hazzard 8e, Ch. 63, pp. 982–984, 993."
       }
     ],
     "optionRationales": [
@@ -713268,14 +713268,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Corticobasal degeneration.** Abnormal horizontal gaze would support corticobasal degeneration more directly than this autonomic presentation."
+          "body": ". Corticobasal degeneration.** Corticobasal degeneration would typically bring a rigid, dystonic arm on one side or an alien limb. His rigidity is on both sides, and his repeated syncope points elsewhere."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Parkinson disease dementia.** Dream enactment can accompany Parkinson disease and cannot distinguish these conditions by itself."
+          "body": ". Parkinson disease dementia.** In Parkinson disease dementia the motor disease has typically been there for years before thinking declines, and no such history is given. Acting out dreams is also less frequent in Parkinson disease, 15% against 60% in multiple system atrophy."
         }
       ],
       [
@@ -771477,7 +771477,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Investigate a paraneoplastic cause first. Her speech, gait and hand coordination deteriorated together over just 10 weeks.**\n\n**A. Paraneoplastic cerebellar process.** Her subacute cerebellar syndrome warrants a search for a previously unsuspected underlying cancer.\n**B. Spinocerebellar ataxia gene mutation.** Genetic testing finds a cause in fewer than 25% of sporadic cases. Yield falls after age 40.\n**C. Multiple system atrophy.** Autonomic failure or postural tremor alongside the ataxia would support this alternative.\n**D. Huntington disease.** Consider this in a gradually progressive disorder, particularly with a compatible family history.\n\nTrap: Before choosing multiple system atrophy, ask about urinary symptoms and dizziness on standing. The history gives no such autonomic clues.\n\nReference · Hazzard 8e, Ch. 63, p. 993",
+    "explanation": "**Investigate a paraneoplastic cause first. Her speech, gait and hand coordination deteriorated together over just 10 weeks.**\n\n**A. Paraneoplastic cerebellar process.** Her subacute cerebellar syndrome warrants a search for a previously unsuspected underlying cancer.\n**B. Spinocerebellar ataxia gene mutation.** Hereditary ataxias most commonly begin in the third decade, whereas she is 71 and worsened within 10 weeks. An affected relative would favor one: testing finds a mutation in 40% to 60% of familial but fewer than 25% of sporadic cases.\n**C. Multiple system atrophy.** Autonomic failure or postural tremor alongside the ataxia would support this alternative.\n**D. Huntington disease.** Consider this in a gradually progressive disorder, particularly with a compatible family history.\n\nTrap: Before choosing multiple system atrophy, ask about urinary symptoms and dizziness on standing. The history gives no such autonomic clues.\n\nReference · Hazzard 8e, Ch. 63, p. 993",
     "ref": "Hazzard 8e, Ch. 63, p. 993",
     "images": [],
     "topic": 6,
@@ -771503,7 +771503,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Spinocerebellar ataxia gene mutation.** Genetic testing finds a cause in fewer than 25% of sporadic cases. Yield falls after age 40."
+          "body": ". Spinocerebellar ataxia gene mutation.** Hereditary ataxias most commonly begin in the third decade, whereas she is 71 and worsened within 10 weeks. An affected relative would favor one: testing finds a mutation in 40% to 60% of familial but fewer than 25% of sporadic cases."
         }
       ],
       [
