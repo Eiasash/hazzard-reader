@@ -211,7 +211,7 @@ window.HazzardStats=(()=>{
       }
     }
     const answeredRight=q=>{const a=m.standing(q);return !!a?.checked&&m.rightNow(q,a);};
-    const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
+    const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!HazzardReview.resolved(m.s.review.value[q.id],m.s.answers.value[q.id])&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
     return topicRows(data,m,pool).map(row=>({...row,misses:row.list.filter(stillMissed).map(q=>q.id)}));
   }
   // A topic's Summary: the chapter Summary its row counts (none for a topic with no chapter of that name).

@@ -184,7 +184,7 @@ body #mcqViewport .review-progress {margin:0;align-items:center}
 body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
  .sitting-row{display:flex;align-items:center;gap:10px;width:100%;
   min-height:48px;padding:9px;text-align:start;color:var(--ink);background:var(--surface);border:0;border-bottom:1px solid var(--rule)}
- .sitting-row small{margin-inline-start:auto;color:var(--muted)}.sitting-row:hover{background:var(--accent-soft)}
+ .sitting-row small{margin-inline-start:auto;color:var(--muted);text-align:end}.sitting-row:hover{background:var(--accent-soft)}
 .sitting-row .ic{color:var(--accent)}
 #mcqViewport .sitting-row {
   box-sizing:border-box;min-height:44px;gap:8px;margin-block:0 6px;padding:6px 10px;

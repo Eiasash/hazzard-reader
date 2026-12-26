@@ -305,12 +305,16 @@ window.HazzardSimulation = (() => {
         if(!latest.has(record.sitting))latest.set(record.sitting,{...record,id,blank,status:resultLabel(record,attempt),stored:!attempt&&!!storedSitting(id,record)});
         else if(blank)olderBlanks.push([id,record]);
       }
+      const seen=HazzardMCQ.seenInPapers(all,v.history);
       const rows=sittings().map(sitting=>{
+        const ids=basicIds(sitting)||all.filter(q=>q.t===sitting).map(q=>q.id);
+        const n=ids.filter(id=>seen.has(id)).length;
+        const count=n?n+' of '+ids.length+' seen':ids.length+' questions';
         const active=session?.sitting===sitting,score=latest.get(sitting);
         const state=active&&session.status!=='submitted'?'In progress':score?.status;
         const name=esc(label(sitting));
         const button=active?'type="button" data-sim="resume"':score?.stored?'type="button" data-open-result="'+esc(score.id)+'"':score?'type="button" data-past-score="'+sitting+'"':'type="button" data-exam-sitting="'+sitting+'"';
-        const row='<button class="sitting-row" '+button+' '+(!active&&!score&&session&&session.status!=='submitted'?'disabled':'')+'>'+HazzardIcon('calendar')+'<strong>'+name+'</strong>'+(state?'<small>'+state+'</small>':'')+'</button>';
+        const row='<button class="sitting-row" '+button+' '+(!active&&!score&&session&&session.status!=='submitted'?'disabled':'')+'>'+HazzardIcon('calendar')+'<strong>'+name+'</strong>'+'<small>'+count+(state?'<br>'+state:'')+'</small></button>';
         return (score?.blank?'<div class="sim-blank-row">'+row+removeButton(score.id,score)+'</div>':row)+
           (score&&!active&&!score.stored?'<div data-score-for="'+sitting+'" hidden><p>'+esc(date(score.at))+'</p><button type="button" data-exam-sitting="'+sitting+'" '+(session&&session.status!=='submitted'?'disabled':'')+'>Sit again</button></div>':'');
       }).join('');

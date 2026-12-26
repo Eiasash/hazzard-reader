@@ -2104,7 +2104,7 @@ function paintTodayProgress(daily){
     const text=left>0?label+' · Stop anytime':label;
     if(count.textContent!==text)count.textContent=text;
     link.classList.toggle('nothing-due',done);
-    // Under the Practice Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
+    // Under the Practice Today card: "Overdue reviews · N" with Spread them out, gone when nothing is overdue.
     const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
     if(line&&line.dataset.todayOverdue!==String(daily?.overdue||0))line.remove();
     if(overdue&&!link.nextElementSibling?.matches('[data-today-overdue]'))link.insertAdjacentHTML('afterend',overdue);
