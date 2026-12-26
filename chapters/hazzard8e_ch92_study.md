@@ -156,7 +156,7 @@ Test every colorectal tumor for mismatch repair. If it is defective (high micros
 | **Capecitabine** | Red, painful, swollen hands and feet (hand-foot syndrome). |
 | **Fluorouracil with oxaliplatin (FOLFOX)** | From age 70, only severe **blood** toxicity is more frequent. Other severe toxicity and death within 60 days are not. Its neuropathy may still lead to falls. |
 | **Irinotecan alone** | Over 70, more severe neutropenia and diarrhea. |
-| **Bevacizumab** | It may cause arterial clots (infarction, stroke). At 65 or older the risk was **7.1%**, against 2.3% with chemotherapy alone, and **17.9%** after an earlier clot. |
+| **Bevacizumab** | It may cause arterial clots (infarction, stroke). At 65 or older the risk was **7.1%**, against 2.3% with chemotherapy alone, and **17.9%** after an earlier clot.<br>After an infarction or stroke, keep it for carefully selected patients. |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 654, 658; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026</p>
 
