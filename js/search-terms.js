@@ -38,12 +38,12 @@ window.HazzardSearchTerms = (() => {
     return a.length>b.length?a.slice(i+1)===b.slice(i):a.slice(i)===b.slice(i+1);
   }
   // A typed word of five letters or more stands for a printed word one letter away: a letter missing, doubled, swapped or wrong.
-  const slip=(word,printed)=>word.length>=5&&!/\d/u.test(word)&&!printed.includes(word)&&oneEdit(word,printed);
+  const slip=(word,printed)=>word.length>=5&&!/\d/u.test(word)&&oneEdit(word,printed);
   // Among all the printed words, the first letter must be the same (tscore is T-score, not score), a British oe or ae aside.
   const start=word=>/^[oa]e/.test(word)?word[1]:word[0];
   const close=(word,printed)=>start(word)===start(printed)&&slip(word,printed);
   // Inside a name of several words the other words hold the meaning, so a letter missing at either end counts as well.
-  const off=(word,listed)=>word!==listed&&Math.max(word.length,listed.length)>=5&&start(word)===start(listed)&&oneEdit(word,listed);
+  const off=(word,listed)=>word!==listed&&Math.max(word.length,listed.length)>=(HEBREW.test(word)?3:5)&&start(word)===start(listed)&&oneEdit(word,listed);
   const WORD=/[\p{L}\p{N}\p{M}_]/u,HEBREW=/[\u05d0-\u05ea]/;
   // Letters Hebrew attaches in front of a word: one of them, or two in the order the language allows (and, that, from the,
   // when). Small words come and go inside a name.
@@ -63,9 +63,9 @@ window.HazzardSearchTerms = (() => {
     ['אוסטאופורוזיס|אוסטיאופורוזיס|בריחת סידן','51','osteoporosis'],['אוסטאוארטריטיס|אוסטיאוארטריטיס|שחיקת סחוס|שחיקת מפרקים|oa','52','osteoarthritis'],
     ['שבר ירך|שבר בירך|שברי ירך|שבר צוואר הירך|שבר בצוואר הירך','53','hip fracture'],['פעילות גופנית|התעמלות','54','exercise'],['שיקום','55','rehabilitation'],
     ['fim','55','functional independence measure'],['mci|ירידה קוגניטיבית|ירידה קוגניטיבית קלה','57','mild cognitive impairment'],
-    ['דליריום|בלבול|בלבול חריף|מצב בלבולי חריף','58','delirium'],['cam','58','confusion assessment method'],['דמנציה|שיטיון|קיהיון','59','dementia'],
+    ['delirium|דליריום|בלבול|בלבול חריף|מצב בלבולי חריף','58','delirium'],['cam','58','confusion assessment method'],['דמנציה|שיטיון|קיהיון','59','dementia'],
     ['אלצהיימר|מחלת אלצהיימר','59','alzheimer'],['dlb','59','dementia with lewy bodies'],['normal pressure hydrocephalus','59'],
-    ['bpsd|הפרעות התנהגות|תסמינים התנהגותיים','60','behavioral and psychological symptoms of dementia'],['פרקינסון|מחלת פרקינסון','61','parkinson'],
+    ['bpsd|הפרעות התנהגות|תסמינים התנהגותיים','60','behavioral and psychological symptoms of dementia'],['parkinson|parkinsons|פרקינסון|מחלת פרקינסון','61','parkinson'],
     ['שבץ|שבץ מוחי|אירוע מוחי|cva','62','stroke'],['tia','62','transient ischemic attack'],['tbi|חבלת ראש','64','traumatic brain injury'],['דיכאון|דכאון|mdd','65','depression'],
     ['חרדה|חרדות','66','anxiety'],['אובדנות','66','suicide'],['טיפול פליאטיבי|פליאטיבי|סוף החיים','67','palliative'],['הוספיס','70','hospice'],
     ['כאב|כאבים|טיפול בכאב|שיכוך כאב','68','pain'],['אתיקה','72','ethics'],['מחלת לב כלילית|מחלה כלילית|cad|ihd','74','coronary'],
@@ -77,19 +77,219 @@ window.HazzardSearchTerms = (() => {
     ['כיב פפטי|כיב קיבה','85','peptic ulcer'],['עצירות','87','constipation'],['סרטן','88','cancer'],['סרטן שד|סרטן השד','89','breast cancer'],
     ['סרטן ערמונית|סרטן הערמונית','90','prostate cancer'],['סרטן ריאה|סרטן הריאה|סרטן ריאות','91','lung cancer'],['סרטן מעי|סרטן המעי הגס|סרטן מעי גס','92','colorectal'],
     ['סרטן עור|סרטן העור','93','skin cancer'],['מלנומה','93','melanoma'],['אנמיה','94','anemia'],['מיאלומה|מיאלומה נפוצה','95','myeloma'],
-    ['dvt|vte|פקקת|תסחיף ריאתי','96','venous thromboembolism'],['בלוטת התריס|בלוטת המגן|תירואיד','98','thyroid'],
-    ['underactive thyroid|תת פעילות בלוטת התריס|תת תריסיות','98','hypothyroidism'],['סוכרת|סכרת|dm|t2dm','99','diabetes'],['pmr','100','polymyalgia rheumatica'],
-    ['gca','100','giant cell arteritis'],['דלקת מפרקים שגרונית|ra','101','rheumatoid arthritis'],['כאב גב|כאבי גב','102','back pain'],
+    ['vte|פקקת','96','venous thromboembolism'],['dvt','96','deep vein thrombosis'],['pe|תסחיף ריאתי','96','pulmonary embolism'],['בלוטת התריס|בלוטת המגן|תירואיד','98','thyroid'],
+    ['underactive thyroid|תת פעילות בלוטת התריס|תת תריסיות','98','hypothyroidism'],['סוכרת|סכרת|dm|t2dm','99','diabetes'],['pmr|polymyalgia','100','polymyalgia rheumatica'],
+    ['gca|temporal arteritis','100','giant cell arteritis'],['דלקת מפרקים שגרונית|ra','101','rheumatoid arthritis'],['כאב גב|כאבי גב','102','back pain'],
     ['היצרות תעלת השדרה','102','spinal stenosis'],['פיברומיאלגיה','103','fibromyalgia'],['זיהומים|זיהום','104','infection'],['אנטיביוטיקה','104','antibiotic'],
     ['דלקת ריאות','105','pneumonia'],['שחפת|tb','105','tuberculosis'],['uti|דלקת בדרכי השתן|זיהום בדרכי השתן|דלקת שתן|זיהום בשתן','106','urinary tract infection'],
     ['shingles|הרפס זוסטר|שלבקת חוגרת','107','herpes zoster'],['שפעת','108','influenza'],['קורונה','108','covid'],['הערכה גריאטרית|cga','8','geriatric assessment'],
     ['כשירות','10','capacity'],['בדיקות סקר','11','screening'],['חיסונים|חיסון','11','vaccin*'],['מיון','15','emergency department'],
     ['בית אבות|בתי אבות|מוסד סיעודי','16','nursing home'],['polypharmacy|ריבוי תרופות|פוליפרמציה','22','polypharmacy'],['אלכוהול|alcohol','23','alcohol'],
     ['לפני ניתוח|טרום ניתוח','27','preoperative'],['הרדמה','28','anesthesia'],['תזונה','30','nutrition'],['תת תזונה','30','malnutrition'],['השמנה','30','obesity'],
-    ['peg|גסטרוסטומיה','30','gastrostomy'],['בליעה|הפרעות בליעה|הפרעת בליעה|דיספגיה','31','dysphagia'],['בריאות הפה','32','oral health'],['ראייה|לקות ראייה','33','low vision'],
-    ['קטרקט','33','cataract'],['שמיעה|ירידה בשמיעה|לקות שמיעה|ליקוי שמיעה','34','hearing'],['bph|ערמונית מוגדלת|הגדלת ערמונית','38','benign prostatic'],
+    ['peg|פג|גסטרוסטומיה','30','gastrostomy'],['בליעה|הפרעות בליעה|הפרעת בליעה|דיספגיה','31','dysphagia'],['בריאות הפה','32','oral health'],['ראייה|לקות ראייה','33','low vision'],
+    ['גלוקומה|גלאוקומה','33','glaucoma'],['קטרקט|cataracts','33','cataract*'],['שמיעה|ירידה בשמיעה|לקות שמיעה|ליקוי שמיעה','34','hearing'],['bph|ערמונית מוגדלת|הגדלת ערמונית','38','benign prostatic'],
     ['היפונתרמיה','39','hyponatremia'],['aredia',null,'pamidronate'],['חוק|ישראל|ברוקדייל|אפוטרופוס|אפוטרופסות|ייפוי כוח|ייפוי כוח מתמשך|הנחיות מקדימות','law'],
-    ['מאמרים|p005|beers|aa iwg|vascog','articles']
+    ['מאמרים|p005|beers|aa iwg|vascog','articles'],
+    ['ניטרוס',null,'nitrous oxide'],
+    ['וורפרין|וורפארין|וארפרין|קומדין',null,'warfarin'],
+    ['aspirashion',null,'aspiration'],['lewy body|lewi body','59','lewy bod*'],
+    ['c diff|cdiff|c difficile|clostridium difficile','104','clostridioides difficile'],
+    ['vit d',null,'vitamin d'],['vit b12',null,'vitamin b12'],
+    ['oedema',null,'edema'],['tumour',null,'tumor*'],
+    ['סטטינים|סטטין',null,'statin*'],['קרישה',null,'coagulation'],
+    ['זונדה','30','nasogastric'],['מורפיום',null,'morphine'],
+    ['יפוי כח|יפוי כוח|ייפוי כח','law','ייפוי כוח'],
+    ['הזיות|הזיה|הלוצינציות|הלוצינציה|הלוסינציות|הלוסינציה',null,'hallucination*'],
+    ['הזיות ראייה|הזיות ראיה|הזיות חזותיות|הלוצינציות ראיה|הלוצינציות ראייה',null,'visual hallucination*'],
+    ['מחשבות שווא|מחשבת שווא|דלוזיות',null,'delusion*'],
+    ['פסיכוזה','60','psychosis'],
+    ['אי שקט|אגיטציה','60','agitation'],
+    ['תוקפנות|אגרסיביות','60','aggression'],
+    ['אפתיה|אפטיה','60','apathy'],
+    ['קשב',null,'attention'],
+    ['פגיעה בקשב|חוסר קשב','58','inattention'],
+    ['רמת הכרה|מצב הכרה',null,'level of consciousness'],
+    ['אובדן הכרה|איבוד הכרה','45','loss of consciousness'],
+    ['זיכרון|זכרון',null,'memory'],
+    ['קוגניטיבי|קוגניטיבית|קוגניטיביים|קוגניטיביות',null,'cognitive'],
+    ['מבחן שעון|ציור שעון','8','clock drawing'],
+    ['גופיפי לוי|גופיפי לואי','59','lewy bod*'],
+    ['דמנציה וסקולרית|שיטיון וסקולרי','59','vascular dementia'],
+    ['רעד','61','tremor*'],
+    ['נוקשות שרירים|ריגידיות','61','rigidity'],
+    ['דיסקינזיה|דיסקינזיות','61','dyskinesia*'],
+    ['פרכוסים|פרכוס',null,'seizure*'],
+    ['אפזיה|אפאזיה','62','aphasia'],
+    ['אפרקסיה|אפרכסיה','55','apraxia'],
+    ['מחשבות אובדניות','65','suicidal ideation'],
+    ['טיפול|טיפולים',null,'treatment*'],
+    ['טיפול תרופתי',null,'drug therapy'],
+    ['טיפול מונע|מניעה|מניעת',null,'prevention'],
+    ['אבחנה|אבחון',null,'diagnosis'],
+    ['אבחנה מבדלת',null,'differential diagnosis'],
+    ['בירור|הערכה',null,'evaluation'],
+    ['בדיקה גופנית|בדיקה פיזיקלית',null,'physical examination'],
+    ['תסמינים|תסמין|סימפטומים|סימפטום',null,'symptom*'],
+    ['גורמי סיכון|גורם סיכון',null,'risk factor*'],
+    ['סיכון|סיכונים',null,'risk*'],
+    ['סיבוך|סיבוכים',null,'complication*'],
+    ['תמותה',null,'mortality'],
+    ['תוחלת חיים',null,'life expectancy'],
+    ['איכות חיים',null,'quality of life'],
+    ['אשפוז|אשפוזים',null,'hospitalization*'],
+    ['טיפול נמרץ',null,'intensive care'],
+    ['מעקב',null,'follow-up'],
+    ['מינון|מינונים',null,'dose*'],
+    ['תופעת לוואי|תופעות לוואי',null,'adverse effect*'],
+    ['התווית נגד|התוויה נגד|התוויות נגד',null,'contraindication*'],
+    ['טיפול אנטיביוטי|אנטיביוטי',null,'antibiotic*'],
+    ['נוגדי קרישה|נוגד קרישה',null,'anticoagulant*'],
+    ['נוגדי טסיות|נוגד טסיות',null,'antiplatelet*'],
+    ['סטרואידים|קורטיקוסטרואידים',null,'corticosteroid*'],
+    ['בנזודיאזפינים|בנזודיאזפין',null,'benzodiazepine*'],
+    ['אופיואידים|אופיאטים',null,'opioid*'],
+    ['תרופות אנטיכולינרגיות|אנטיכולינרגי|אנטיכולינרגיות',null,'anticholinergic*'],
+    ['אנטיפסיכוטיות|אנטיפסיכוטי|אנטי פסיכוטיות|נוגדי פסיכוזה',null,'antipsychotic*'],
+    ['ירידה תפקודית|הידרדרות תפקודית','55','functional decline'],
+    ['תפקוד יומיומי|פעולות יומיומיות|פעולות יומיום','8','activities of daily living'],
+    ['הליכון|הליכונים','55','walker*'],
+    ['מקל הליכה|מקל נקודה|מקל','55','cane*'],
+    ['כיסא גלגלים|כסא גלגלים|עגלת נכים','55','wheelchair*'],
+    ['הפרעת הליכה|הפרעות הליכה','50','gait'],
+    ['שיווי משקל|שווי משקל','50','balance'],
+    ['מהירות הליכה|קצב הליכה','50','gait speed'],
+    ['חולשה',null,'weakness'],
+    ['כוח שריר|כוח שרירים|חוזק שריר','49','muscle strength'],
+    ['מסת שריר|מסת שרירים','49','muscle mass'],
+    ['הגבלה פיזית|הגבלה פיסית|הגבלה גופנית|ריסון פיזי','law','physical restraint*'],
+    ['הסכמה מדעת','law','informed consent'],
+    ['סיעוד מורכב|סיעודי מורכב|סיעודית מורכבת','law'],
+    ['תשוש נפש|תשושי נפש|תשושת נפש','law'],
+    ['ועדת אתיקה','law','ethics committee'],
+    ['מיופה כוח|מיופת כוח|מיופה כח','law'],
+    ['שבר|שברים',null,'fracture*'],
+    ['צוואר הירך|צואר הירך','53','femoral neck'],
+    ['החלפת מפרק|ארתרופלסטיקה','53','arthroplasty'],
+    ['קיבוע פנימי','53','internal fixation'],
+    ['כאב בחזה|כאבים בחזה',null,'chest pain'],
+    ['הטרייה|הטריה','46','debridement'],
+    ['רקמה נמקית|רקמת נמק','46','necrotic tissue'],
+    ['פצע|פצעים','46','wound*'],
+    ['שיעול',null,'cough'],
+    ['חום|חום גבוה',null,'fever'],
+    ['כאב נוירופתי|כאב נוירופטי|כאבים נוירופתיים|כאבים נוירופטיים|כאב עצבי','68','neuropathic pain'],
+    ['נוירופתיה|נוירופטיה|נאורופתיה|נאורופטיה|נוירופתיות',null,'neuropathy'],
+    ['נוירופתיה היקפית|נוירופתיה פריפרית|נוירופטיה היקפית|נוירופטיה פריפרית',null,'peripheral neuropathy'],
+    ['נוירופתיה סוכרתית|נוירופטיה סוכרתית|נוירופתיה סכרתית|נוירופטיה סכרתית','99','diabetic neuropathy'],
+    ['לאחר ניתוח|אחרי ניתוח|לאחר הניתוח|אחרי הניתוח|בתר ניתוחי|בתר ניתוחית|פוסט ניתוחי|פוסט ניתוחית','27','postoperative'],
+    ['ניתוח|ניתוחים',null,'surg*'],
+    ['הפסקת תרופה|הפסקת תרופות|להפסיק תרופה|להפסיק תרופות|להפסיק את התרופה|הפסקת התרופה|הפסקת טיפול תרופתי|להפסיק טיפול תרופתי','22','deprescri*'],
+    ['הפסקת טיפול|להפסיק טיפול|להפסיק את הטיפול',null,'discontinu*'],
+    ['תרופה|תרופות',null,'medication*'],
+    ['הפחתת מינון|הורדת מינון|להפחית מינון|להוריד מינון',null,'dose reduction'],
+    ['תוך ורידי|תוך ורידית|תוך ורידיים|תוך ורידיות',null,'intravenous*'],
+    ['הפסקה הדרגתית|הפסקת טיפול בהדרגה|הפחתה הדרגתית במינון',null,'taper*'],
+    ['מחלת לב איסכמית|מחלת לב איסקמית','74','coronary artery disease'],
+    ['אי ספיקה כלייתית|אי ספיקה כילייתית','83','kidney disease'],
+    ['אי ספיקה כלייתית כרונית|אי ספיקה כילייתית כרונית','83','chronic kidney disease'],
+    ['ירידה בזיכרון|ירידה בזכרון|פגיעה בזיכרון|פגיעה בזכרון',null,'memory loss'],
+    ['דמנציה מתקדמת|שיטיון מתקדם','59','advanced dementia'],
+    ['אקו לב|אקו של הלב|אקוקרדיוגרפיה',null,'echocardiogra*'],
+    ['אקג|אלקטרוקרדיוגרם','H247s','ecg'],
+    ['קוצב לב|קוצב|קוצבים','77','pacemaker*'],
+    ['אי ספיקת כליות חריפה|אי ספיקה כלייתית חריפה|פגיעה כלייתית חריפה','H321s','acute kidney injury'],
+    ['סימנים חיוניים|מדדים חיוניים',null,'vital signs'],
+    ['לחץ דם נמוך|תת לחץ דם',null,'hypotension'],
+    ['דיאליזה|דיאליזות','83','dialysis'],
+    ['המודיאליזה|המו דיאליזה','83','hemodialysis'],
+    ['הנשמה|הנשמה מלאכותית|הנשמה מכנית',null,'mechanical ventilation'],
+    ['ניקור מותני|ניקור מתני',null,'lumbar puncture'],
+    ['תרבית שתן|תרביות שתן|תרבית של שתן','106','urine culture*'],
+    ['תרבית דם|תרביות דם',null,'blood culture*'],
+    ['קתטר שתן|קטטר שתן|צנתר שתן|צנתר לשתן','106','urinary catheter*'],
+    ['קתטר|קטטר|צנתר|צנתרים',null,'catheter*'],
+    ['אלח דם|ספסיס|ספסיז','H315s','sepsis'],
+    ['צילום חזה|צילום בית חזה|צילום בית החזה',null,'chest radiograph*'],
+    ['גזים בדם|גזים בדם עורקי',null,'blood gas*'],
+    ['ספירת דם|ספירת דם מלאה',null,'blood count*'],
+    ['לויקוציטים|ליקוציטים|לאוקוציטים',null,'leukocyte*'],
+    ['טסיות|טסיות דם|טרומבוציטים',null,'platelet*'],
+    ['אלבומין',null,'albumin'],
+    ['סידן',null,'calcium'],
+    ['היפרקלצמיה|היפרקלצימיה','H57s','hypercalcemia'],
+    ['ויטמין ד|ויטמין d','51','vitamin d'],
+    ['ויטמין b12|ויטמין b 12|ויטמין בי 12',null,'vitamin b12'],
+    ['ברזל',null,'iron'],
+    ['גלוקוז|סוכר בדם|רמת הסוכר בדם',null,'glucose'],
+    ['עישון|עישון סיגריות',null,'smoking'],
+    ['ירידה בתפקוד|הידרדרות בתפקוד|התדרדרות תפקודית','55','functional decline'],
+    ['מרותק למיטה|מרותקת למיטה|רתוק למיטה|רתוקה למיטה',null,'bedbound'],
+    ['רחצה|רחיצה',null,'bathing'],
+    ['היפוקלצמיה|היפוקלצימיה','H57s','hypocalcemia'],
+    ['דריכה|נשיאת משקל','53','weight bearing'],
+    ['צפיפות עצם|צפיפות העצם','51','bone mineral density'],
+    ['החלפת מפרק ירך|החלפת מפרק הירך','53','hip arthroplasty'],
+    ['כאבי שרירים|כאב שרירים|מיאלגיה','100','myalgia*'],
+    ['היפרגליקמיה','99','hyperglycemia'],
+    ['ממאירות|ממאירויות',null,'malignanc*'],
+    ['גרורות|גרורה',null,'metastas*'],
+    ['גרורתי|גרורתית',null,'metastatic'],
+    ['חום ממושך|חום מתמשך',null,'persistent fever'],
+    ['היפרקלמיה|היפרקלימיה','H56s','hyperkalemia'],
+    ['היפוקלמיה|היפוקלימיה','H56s','hypokalemia'],
+    ['חום גוף|טמפרטורת גוף',null,'body temperature'],
+    ['קוצר נשימה|דיספניאה|דיספנאה',null,'dyspnea'],
+    ['סטורציה|ריווי חמצן|רוויית חמצן',null,'oxygen saturation'],
+    ['חמצן',null,'oxygen'],
+    ['אספירציה|שאיפה לריאות','31','aspiration'],
+    ['בצקת|בצקות',null,'edema'],
+    ['נוזלים',null,'fluid*'],
+    ['התייבשות|דהידרציה',null,'dehydration'],
+    ['ירידת משקל|ירידה במשקל|איבוד משקל|אובדן משקל','30','weight loss'],
+    ['תיאבון|תאבון','30','appetite'],
+    ['הזנה',null,'feeding'],
+    ['הזנה בצינור|הזנת צינור','30','tube feeding'],
+    ['שלשול|שלשולים',null,'diarrhea'],
+    ['הקאה|הקאות',null,'vomiting'],
+    ['בחילה|בחילות',null,'nausea'],
+    ['דימום|דימומים',null,'bleeding'],
+    ['דימום מדרכי העיכול|דימום ממערכת העיכול',null,'gastrointestinal bleeding'],
+    ['פינוי קריאטינין|פינוי קראטינין',null,'creatinine clearance'],
+    ['קריאטינין|קראטינין',null,'creatinine'],
+    ['תפקודי כליה|תפקוד כלייתי|תפקוד כליות',null,'renal function'],
+    ['אי ספיקת כליות כרונית|מחלת כליות כרונית','83','chronic kidney disease'],
+    ['אורתוסטטי|אורטוסטטי|אורתוסטטית|אורטוסטטית|אורתוסטטיזם','45','orthostatic'],
+    ['תת לחץ דם אורתוסטטי|תת לחץ דם אורטוסטטי|ירידת לחץ דם בעמידה|ירידה בלחץ הדם בעמידה','45','orthostatic hypotension'],
+    ['לחץ דם|לחצי דם',null,'blood pressure'],
+    ['קצב לב|קצב הלב',null,'heart rate'],
+    ['ברדיקרדיה','77','bradycardia'],
+    ['אוטם שריר הלב|אוטם בשריר הלב|התקף לב','74','myocardial infarction'],
+    ['מקטע פליטה|מקטע הפליטה',null,'ejection fraction'],
+    ['היפוגליקמיה','99','hypoglycemia'],
+    ['אינסולין','99','insulin'],
+    ['שלפוחית השתן|שלפוחית','47','bladder'],
+    ['אצירת שתן|עצירת שתן','47','urinary retention'],
+    ['צריבה במתן שתן','106','dysuria'],
+    ['דחיפות במתן שתן','47','urgency'],
+    ['המוגלובין',null,'hemoglobin'],
+    ['אירוע מוחי חולף|אירוע איסכמי חולף','62','transient ischemic attack'],
+    ['פקקת ורידים עמוקה|פקקת ורידים עמוקים|פקקת ורידית עמוקה','96','deep vein thrombosis'],
+    ['הגבלה|ריסון',null,'restraint*'],
+    ['דופק',null,'heart rate'],
+    ['טיפול מקל','law','palliative care'],
+    ['הגבלת נוזלים|הגבלה בנוזלים|הגבלה נוזלים',null,'fluid restriction'],
+    ['תפקודי כבד|תפקוד הכבד',null,'liver function'],
+    ['wbc',null,'white blood cell*'],
+    ['bp',null,'blood pressure'],
+    ['hr','77','heart rate'],
+    ['hf','76','heart failure'],
+    ['סרוקוול|סרוקוואל|קווטיאפין|קוואטיאפין',null,'quetiapine'],
+    ['הלופרידול|הלופירידול',null,'haloperidol'],
+    ['לוראזפם|לורזפאם|לוראזפאם|לורזפם',null,'lorazepam'],
+    ['קלוזפין|קלוזאפין',null,'clozapine'],
+    ['קלונזפם|קלונאזפאם|קלונזפאם|קלונאזפם',null,'clonazepam'],
+    ['אולנזפין|אולנזאפין',null,'olanzapine'],
+    ['ריספרידון',null,'risperidone']
   ].flatMap(([names,chapter,term])=>names.split('|').map(name=>[name,{chapter,term}])));
   // Hyphens and quotation marks vary in Hebrew typing: אי-ספיקת לב, מלר"ד.
   const nameKey=text=>text.toLowerCase().replace(/[-\u05be\u2013]/g,' ').replace(/["'\u05f3\u05f4]/g,'').replace(/\s+/g,' ').trim();
@@ -151,9 +351,9 @@ window.HazzardSearchTerms = (() => {
   let lookup,lookupFailed=false,shown=[],names=[],printedAs=[],mixed=[],firsts=[],byFirst=new Map(),brands=new Map(),strict=new Map(),own=new Set();
   // A brand counts alone, before a strength, before the form it comes in or before its maker, so blood or sodium names no medicine.
   const FORMS=new Set(('tablets caplets capsules injection syrup suspension solution drops cream gel emulgel ointment suppositories spray patch '+
-    'dragees dispersible chewable modutab velotab flashtab diskus inhaler turbuhaler respimat ellipta maintena depot once '+
+    'dragees dispersible chewable modutab velotab flashtab vr diskus inhaler turbuhaler respimat ellipta maintena depot once '+
     'xr cr sr er la xl odt retard forte new teva taro sandoz inovamed avenir medo trima dexcel aguettant renaudin sintetica kalceks '+
-    'טבליות קפליות כמוסות קפסולות זריקות זריקה סירופ תרחיף תמיסה טיפות קרם משחה פתילות ספריי מדבקה פורטה חדש טבע תרו').split(' '));
+    'טבליות קפליות כמוסות קפסולות זריקות זריקה סירופ תרחיף תמיסה טיפות קרם משחה פתילות ספריי מדבקה פורטה חדש טבע תרו אבניר סינטטיקה טורבוהלר אינוומד תרחיץ נוטראל קאר').split(' '));
   // Product names that are ordinary words in the texts (a duplex scan, a point of care, via a tube, the POMA gait test) name
   // no medicine by themselves.
   const ORDINARY=new Set(['point','duplex','foster','tonight','vector','sector','gastro','violet','stud','prenatal','via','poma','דופלקס']);
@@ -198,7 +398,8 @@ window.HazzardSearchTerms = (() => {
           first.add(words[0]);
           for(let k=1;k<=words.length;k++){
             const whole=k===words.length,strength=!whole&&/^\d/.test(words[k]);
-            if(!whole&&!strength&&!FORMS.has(words[k]))continue;
+            const drops=words[k]==='eye'&&words[k+1]==='drops';
+            if(!whole&&!strength&&!drops&&!FORMS.has(words[k]))continue;
             const key=words.slice(0,k).join(' ');
             // Cut before a form or a maker, a name needs four letters (via, enz). strict: alone or before a strength only.
             if(!whole&&!strength&&key.length<4)continue;
@@ -217,6 +418,36 @@ window.HazzardSearchTerms = (() => {
     }).catch(error => { lookup = null; lookupFailed=true; throw error; });
   }
   // A failed lookup leaves the typed places usable. The count tells the reader what is missing.
+  // The same physical keys on a standard Israeli keyboard. Try them only
+  // after the complete search in this field's current scope returned nothing.
+  const latin="qwertyuiopasdfghjkl;'zxcvbnm,./";
+  const israeli="/'קראטוןםפשדגכעיחלךף,זסבהנמצתץ.";
+  function otherLayout(value){
+    const text=value.trim(),english=/[a-z]/i.test(text);
+    if(english===HEBREW.test(text))return '';
+    const from=english?latin:israeli,to=english?israeli:latin;
+    const result=Array.from(text.toLowerCase(),char=>{
+      const i=from.indexOf(char);
+      return i<0?char:to[i];
+    }).join('');
+    return /[a-zא-ת]/i.test(result)?result:'';
+  }
+  // Keep direction changes within the matched phrase, away from the count.
+  const isolate=text=>'\u2068'+text+'\u2069';
+  const countFor=(line,word)=>word?line+' for '+isolate(word):line;
+  // Discard question wording only after neither complete query matched.
+  // A listed multiword phrase is a single unit, including its prepositions.
+  const general=new Set((
+    'מתי מדוע למה איך כיצד מה מהו מהי מהם מהן איזה איזו אילו כמה למי מי האם איפה היכן באיזה באילו באיזו '+
+    'של על עם לפני אחרי לאחר בזמן בעת את אצל עבור לגבי לפי בין או גם זה זו יש אין צריך צריכים אפשר כדאי מומלץ '+
+    'להתחיל לתת להפסיק לעשות לבצע לבדוק להפנות לטפל לקחת להמשיך למנוע לשקול להחליף לבחור להשתמש '+
+    'קריטריונים הקריטריונים תנאים הנחיות המלצות '+
+    'what why how when where who whom which should can may to for in on of after before at the a an with and or is are do does '+
+    'start stop give use take check criteria recommendations guidelines').split(' '));
+  function keyPhrases(phrases){
+    const useful=phrases.filter(word=>!general.has(word));
+    return [...new Set((useful.length?useful:phrases).map(word=>named(word)?.name||word))];
+  }
   function resultLine(line,problems=[]){
     const extra=lookupFailed?[...problems,HazzardHealth.trouble.medicineNames]:problems;
     return [line,...new Set(extra)].filter(Boolean).join(' ');
@@ -240,7 +471,9 @@ window.HazzardSearchTerms = (() => {
     });
     if(!best)return null;
     const label=best.entry.displayName;
-    return {id:best.entry.id,label:label+(normalize(label)===wanted?'':' ('+String(text).trim()+')')};
+    const certain=best.score>=1000;
+    // Never display a misspelt word as an alias of the suggested medicine.
+    return {id:best.entry.id,label:certain&&normalize(label)!==normalize(text)?label+' ('+String(text).trim()+')':label,guessed:!certain};
   }
 
   // A term to find in a text: as whole words; with the rest of its word when it is a beginning; a listed Hebrew name also
@@ -281,6 +514,16 @@ window.HazzardSearchTerms = (() => {
   // medicine a brand stands for.
   function others(span){
     const entry=named(span),found=[];
+    const printed=span.replace(/[כמנפצ](?= |$)/gu,ch=>({'כ':'ך','מ':'ם','נ':'ן','פ':'ף','צ':'ץ'})[ch]);
+    if(printed!==span){
+      found.push(term(printed,{guess:'spelling'}));
+      const exact=named(printed);
+      if(exact?.term)found.push(begins(exact.term,{guess:'spelling'}));
+    }
+    if(entry?.term==='clostridioides difficile')found.push(term('c. difficile'));
+    if(entry?.term==='anticoagulant*')found.push(begins('anticoagulation'));
+    if(entry?.term==='nasogastric')found.push(term('tube feeding'));
+    if(entry?.term==='neuropathy')found.push(term('neuropathies'));
     if(entry?.loose)found.push(term(entry.name,{attached:hebrew(entry.name),loose:true,guess:entry.guess}));
     if(entry?.term)found.push(begins(entry.term,entry.loose?{loose:true,guess:entry.guess}:undefined));
     const medicines=generics(normalize(span),false);
@@ -372,6 +615,10 @@ window.HazzardSearchTerms = (() => {
         if(known.found.length||known.entry)break;
       }
       if(size===1)known=others(plain[i]);
+      // The clozapine passage calls WBC monitoring a blood count. Outside
+      // this context a blood count can refer to other cell lines.
+      if(plain[i]==='wbc'&&plain.some(w=>(named(w)?.term||w)==='clozapine'))
+        known.found.push(begins('blood count*',{guess:'name'}));
       branded ||= known.branded;
       const typed=plain.slice(i,i+size).join(' '),attached=hebrew(typed)&&(known.entry?!known.entry.loose:known.found.length>0);
       slots.push({typed,listed:!!known.entry,phrase:term(typed,{attached}),own:plain.slice(i,i+size).map(word=>term(word,{attached:attached&&size===1})),
@@ -516,12 +763,12 @@ window.HazzardSearchTerms = (() => {
     // digits or marks stands for the same name however its marks are printed. A typed word that at most two parts print
     // also stands for the listed names and the printed words one letter away (and, when nothing prints it, for a medicine
     // one letter away), or else for the name made of the same letters. These places are guesses: they follow the places
-    // that match as typed. A word still being typed, or a piece of a word, is not a wrong word: it gets no guess, and its
-    // places inside words are listed as they always were.
+    // that match as typed.
+    // Where no whole word matches, a one-letter correction precedes partial matches.
     function respelt(printed){
       const guess={guess:'spelling'},extra=new Map();
       let name=null,unfinished=false;
-      for(const doubt of doubts){
+      for(const doubt of printed?doubts:[]){
         const found=[];
         if(doubt.marked){
           // Each typed run of letters as printed, or made of printed runs (sarscov2: sars + cov, pdl1: pd + l).
@@ -539,10 +786,10 @@ window.HazzardSearchTerms = (() => {
             const parts=printed.get(candidate);
             // The beginning of a word that three parts or more print, or letters that nothing prints alone and a printed
             // word holds (cillin in penicillin, preop in preoperative).
-            if(candidate.length>doubt.word.length&&(parts>2&&candidate.startsWith(doubt.word)||!known&&candidate.includes(doubt.word))){typing=true;break;}
+            if(candidate.length>doubt.word.length&&(parts>2&&candidate.startsWith(doubt.word)||!known&&candidate.includes(doubt.word)))typing=true;
             if(doubt.spelt&&close(doubt.word,candidate))nearby.push([candidate,parts]);
           }
-          if(typing){
+          if(typing&&(known||!nearby.length)){
             unfinished ||= doubt.slot===slots.length-1;
             continue;
           }
@@ -566,7 +813,7 @@ window.HazzardSearchTerms = (() => {
       }
       const whole=[];
       // Several typed words may be one printed name (chads vasc), unless the last of them is still being typed.
-      if(!unfinished&&slots.length>1&&slots.every(slot=>slot.own.length===1&&!slot.others.length&&!slot.listed)){
+      if(printed&&!unfinished&&slots.length>1&&slots.every(slot=>slot.own.length===1&&!slot.others.length&&!slot.listed)){
         const letters=slots.map(slot=>slot.words.join('')).join(''),runs=slots.flatMap(slot=>slot.words.flatMap(part=>part.match(/\p{L}+/gu)||[]));
         if(letters.length>=6&&letters.length<=30&&runs.every(piece=>printed.has(piece)))whole.push(joined(letters,[runs,...made(runs.join(''),printed).slice(0,12)],{probe:''}));
       }
@@ -579,7 +826,7 @@ window.HazzardSearchTerms = (() => {
       if(whole.length)extra.set('all',whole);
       return extra.size?{...understood(query,extra),named:query.named||name||undefined}:compiled;
     }
-    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,branded,keys,doubts,respelt};
+    const compiled={...query,phrases:slots.map(slot=>slot.typed),rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,branded,keys,doubts,respelt};
     return compiled;
   }
   function compile(value) {
@@ -594,5 +841,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {fold,originalRange,normalize,prepare,compile,pick,named,medicines,medicine,medicineMatch,ready,resultLine};
+  return {fold,originalRange,normalize,prepare,compile,pick,otherLayout,countFor,isolate,keyPhrases,named,medicines,medicine,medicineMatch,ready,resultLine};
 })();
