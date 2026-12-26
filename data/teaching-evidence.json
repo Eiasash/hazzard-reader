@@ -451850,7 +451850,13 @@
         }
       ]
     },
-    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@b2d121b6d0c7c851b1bfb82b70c25ae1b6917acffa571d7acda3dd1d8a5a777d": {
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@bf4a9fe5b82ea809559558403c9165336bbf38552589467521e446846fee723a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "LTC residents especially those with a",
+      "sha256": "bd5d5f5b7f3405403d8194cf0a9ddcd090ceb5f5bba2b4cf8e574fd0fbaaaf66"
+    },
+    "question/mcq-d4b7c6cbda3fa63a7b531e1f/option/3@1e67243cf6f2c1ead362739b57b4290d2dcf2693dd2d3a2466f958e2d7569f40": {
       "source": "Hazzard 8e",
       "locator": "p. 1707",
       "firstSix": "LTC residents especially those with a",
@@ -473568,7 +473574,7 @@
     },
     "question/mcq-d4b7c6cbda3fa63a7b531e1f": {
       "issue": "summary2-2612/s99/mcq-d4b7c6cbda3fa63a7b531e1f",
-      "change": "66a6188322b8041744eee9fc57997f74bd1d988b99c9afaf2e97a1e6d9d8f4e7"
+      "change": "216eef11e5289c1c0ca2dff62915e9a07b9ef97dbe0d98f079f7dc591497fb77"
     },
     "question/mcq-d4e9d290fa4b5a771020595c": {
       "issue": "parked-unchecked-16.12.2026",

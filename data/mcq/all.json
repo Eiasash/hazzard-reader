@@ -292495,7 +292495,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**MRSA in urine can reflect spread through the bloodstream from another infection. This matters particularly without an indwelling catheter.**\n\n**A. בנשים עצמאיות עם בקטריאוריה אסימפטומטית תהיה ברוב המקרים צמיחה מעורבת.** Mixed growth in a voided sample often reflects contamination unless specific risk factors are present.\n**B. בקשישים במוסדות הגורם השכיח ביותר לזיהום בדרכי השתן הוא Enterococcus.** Escherichia coli remains more common than Enterococcus in cultures from long-term care residents.\n**C. זיהום בדרכי השתן על ידי methicillin-resistant S aureus (MRSA) יכול להיות משני לבקטרמיה ממקור אחר.** Consider bacteremia from outside the urinary tract before assuming that the organism ascended from the bladder.\n**D. בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. The 10% to 25% in Hazzard counts all residents with bacteriuria, so it does not say how many infections in catheter users are mixed.\n\nTrap: With a chronic catheter, even bacteria plus white cells in urine do not reliably separate colonization from symptomatic infection.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1707; Hazzard 8e, p. 1672; Harrison 22e, p. 1092.",
+    "explanation": "**MRSA in urine can reflect spread through the bloodstream from another infection. This matters particularly without an indwelling catheter.**\n\n**A. בנשים עצמאיות עם בקטריאוריה אסימפטומטית תהיה ברוב המקרים צמיחה מעורבת.** Mixed growth in a voided sample often reflects contamination unless specific risk factors are present.\n**B. בקשישים במוסדות הגורם השכיח ביותר לזיהום בדרכי השתן הוא Enterococcus.** Escherichia coli remains more common than Enterococcus in cultures from long-term care residents.\n**C. זיהום בדרכי השתן על ידי methicillin-resistant S aureus (MRSA) יכול להיות משני לבקטרמיה ממקור אחר.** Consider bacteremia from outside the urinary tract before assuming that the organism ascended from the bladder.\n**D. בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. It is found in 10% to 25% of all residents with bacteriuria. That does not tell how many infections in catheter users are mixed.\n\nTrap: With a chronic catheter, even bacteria plus white cells in urine do not reliably separate colonization from symptomatic infection.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1707; Hazzard 8e, p. 1672; Harrison 22e, p. 1092.",
     "optionRationales": [
       [
         {
@@ -292522,7 +292522,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. The 10% to 25% in Hazzard counts all residents with bacteriuria, so it does not say how many infections in catheter users are mixed."
+          "body": ". בנשאים של קתטר קבוע רוב הזיהומים הם פולימיקרוביאלים.** Mixed growth is more common with long-term catheters. It is found in 10% to 25% of all residents with bacteriuria. That does not tell how many infections in catheter users are mixed."
         }
       ]
     ],
