@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1050",
+      "date": "2026-12-26",
+      "changes": [
+        "550 more practice explanations are short: the reason for the answer first, then one or two sentences for each choice.",
+        "Medication Prescribing, Summary: the Beers tables now show one medicine a line, and the kidney limits one limit a line."
+      ]
+    },
+    {
       "version": "v1049",
       "date": "2026-12-26",
       "changes": [
