@@ -1817,7 +1817,6 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
 
 body .question-navigator .directory-question[dir] .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center}
-body .question-navigator .directory-question[lang="he"] .directory-meta {text-align:right}
 body .question-navigator .question-list-entry {padding-inline:8px}
 
 body .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px}
