@@ -30,11 +30,11 @@ Loss of grammar is not normal aging. Test hearing before blaming comprehension. 
 | **Attention** | Two things at once may be harder. | He clearly cannot stay with one task (vigilance).<br>Look for illness, pain, drugs, poor sight or hearing, depression, anxiety. |
 | **Blocks and drawings** | Slowness explains part of the loss: a low timed score that turns normal without the time limit points to slowing.<br>But rotation, complex copying and assembly typically worsen even untimed. | Simple copying fails. |
 
-The average 85-year-old learns and recalls about half the list items of age 18<span class="study-source-link"> (Harrison 22e, p. 194)</span>. Grouping items by category narrows the age gap in recall, but some older adults do it less. As reactions slow, watch his driving.
+The average 85-year-old learns and recalls about half the list items of age 18<span class="study-source-link"> (Harrison 22e, p. 194)</span>. Teach him to group items by category: it narrows the age gap in recall, and some older adults do it less. As reactions slow, watch his driving.
 
-Older adults more often fail to correct a judgment of someone that proves partly false<span class="study-source-link"> (Chen, 2000)</span>. **Exam:** being influenced by a **first impression** was credited as normal aging.
+In one study older adults more often failed to correct a judgment of someone that proved partly false<span class="study-source-link"> (Chen, 2000)</span>; an earlier one did not find it<span class="study-source-link"> (Hess, 1994)</span>. **Exam:** being influenced by a **first impression** was credited as normal aging.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p854">Hazzard pp. 854–856</a>, <a href="?chapter=57#p862">862</a>, <a href="?chapter=57#p867">867</a>, <a href="?chapter=57#p869">869</a>; Harrison 22e, p. 194; Chen and Blanchard-Fields, correcting social judgments, 2000</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p854">Hazzard pp. 854–856</a>, <a href="?chapter=57#p862">862</a>, <a href="?chapter=57#p867">867</a>, <a href="?chapter=57#p869">869</a>; Harrison 22e, p. 194; Chen and Blanchard-Fields, correcting social judgments, 2000; Hess and Pullen, impression change, 1994</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2c222ff05e233d6a6fe09f61,mcq-337fb16dd9a502a6454e5030">Asked 3x · 2026, 2024, 2022</a></p>
 
 ## Normal, mild cognitive impairment or dementia
@@ -259,7 +259,7 @@ AD stays possible: rarer forms begin with language, vision or planning. Depressi
 
 ### He says he drives well
 
-He may admit that he forgets, yet not see what this does to driving, cooking or money. He may get lost in familiar places. So teach the **caregiver** to limit what is unsafe. Caregiver support is essential at all stages. In the end he must stop driving (<a href="?chapter=59s&amp;focus=full">the report</a>).
+He may admit that he forgets, yet not see what this does to driving, cooking or money. He may get lost in familiar places. So teach the **caregiver** to limit what is unsafe. Caregiver support is essential at all stages. In the end he must stop driving. In Israel, when his thinking is actually impaired and you doubt his fitness to drive, report him to the Medical Institute for Road Safety. Advise him to stop driving until it examines him (<a href="?chapter=59s&amp;focus=full">the report</a>).
 
 While he can still decide, help him write advance directives and name a proxy.
 
@@ -275,7 +275,7 @@ There is little evidence that vitamin E protects memory or other thinking. In a 
 
 > Current practice (not the book): Exam: high-dose vitamin E slowed functional decline in mild-to-moderate Alzheimer disease, with its risks and benefits still unclear; now: do not offer vitamin E to treat dementia. <span class="study-source-link">— NICE NG97, 2018</span>
 
-<p class="section-sources">Sources: <a href="?chapter=57#p860">Hazzard p. 860</a>, <a href="?chapter=57#p863">863–872</a>; <a href="?chapter=59#p912">Ch. 59 pp. 912–913</a>; van Dyck et al. (lecanemab trial), <em>N Engl J Med</em>, 2023; NICE NG97 dementia guideline, 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=57#p860">Hazzard p. 860</a>, <a href="?chapter=57#p863">863–872</a>; <a href="?chapter=59#p912">Ch. 59 pp. 912–913</a>; van Dyck et al. (lecanemab trial), <em>N Engl J Med</em>, 2023; NICE NG97 dementia guideline, 2018; Ministry of Health circular 6/2023, fitness to drive</p>
 
 ## Vascular or mixed dementia
 
