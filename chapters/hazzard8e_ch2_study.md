@@ -225,7 +225,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | Trouble walking after 75 | More than 30% find walking or stairs very hard. Now 37.4%. | <span class="exam-chip">2023</span> |
 | How older people live | In long-term care: 5.9% of those 85 and older. Of all from 65, 1.7%.<br>As a couple with children 12%, as a single parent 5%.<br>Alone 24%: women 32%, men 14%. | <span class="exam-chip">2020</span> |
 | People 80 and older among the old | The exam: 26% of those 65 and older, rising to 34% by 2035. | <span class="exam-chip">2020</span> |
-| Social services | About 30% of older people are registered with social services departments. | <span class="exam-chip">2020</span> |
+| Social services | The exam answer: about 30% of older people are registered with social services departments.<br>Now 16.3%. Since 2019, people with the care benefit are not registered automatically. | <span class="exam-chip">2020</span> |
 | Leading cause of death | Cancer, ahead of heart disease, at 65 and older. | <span class="study-source-link">Statistical Yearbook, 2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>

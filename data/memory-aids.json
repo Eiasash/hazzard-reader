@@ -5567,6 +5567,7 @@
             "title": "",
             "items": [
               "Hazzard's normal BMI is 19 to 25. Central obesity is a waist of 89 cm or more in women and 102 cm in men.",
+              "Now, for Europeans, a waist above 80 cm in women and above 94 cm in men counts.",
               "Mortality is J-shaped, higher below a BMI of 19. In old age fat may cushion falls and protect bone."
             ]
           }
@@ -5685,8 +5686,8 @@
             "title": "",
             "items": [
               "Two of six criteria diagnose malnutrition: low intake, weight loss, muscle loss, fat loss, fluid accumulation, weak grip.",
-              "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding.",
-              "Depression, gastrointestinal disease and cancer are the most common causes. About 25% of cases stay unexplained at first, so watch actively."
+              "Now: one of weight loss, low BMI or low muscle, plus one cause, low intake or inflammation.",
+              "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding."
             ]
           }
         ],
@@ -6743,7 +6744,7 @@
           {
             "title": "",
             "items": [
-              "Viral infections (herpes simplex virus 2, human papillomavirus, HIV) are more common than bacterial ones.",
+              "Viral infections (genital herpes, human papillomavirus, HIV) are more common than bacterial ones.",
               "An atrophic mucosa tears easily, which lets HIV in.",
               "Skip spermicide condoms after menopause."
             ]
@@ -7609,7 +7610,7 @@
           {
             "title": "",
             "items": [
-              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis.",
+              "Rewarm 32 to 35 °C passively. Below 32 °C rewarm the core actively, most practically with warm peritoneal dialysis. Now forced warm air comes first.",
               "Handle gently and avoid central lines, because cold hearts fibrillate easily.",
               "Trap: no chest compressions or pacemaker while the patient still has a heartbeat and breathes."
             ]
@@ -10256,7 +10257,7 @@
             "title": "",
             "items": [
               "Severe deficiency may be treated with vitamin D2 50,000 IU weekly for 8 to 12 weeks, then vitamin D3 800 to 1000 IU daily.",
-              "Supplements should keep 25-hydroxyvitamin D at about 30 ng/mL (75 nmol/L).",
+              "Now the target for 25-hydroxyvitamin D is about 30 ng/mL (75 nmol/L), a little below the book's.",
               "Trap: brisk walking or cycling does not raise bone density. Progressive lower-limb resistance training does."
             ]
           }
@@ -10875,7 +10876,8 @@
             "title": "",
             "items": [
               "Short bouts are as good as long sessions when the total energy is the same.",
-              "In peripheral arterial disease, supervised walking comes first. The claudication pain sets the dose."
+              "In peripheral arterial disease, supervised walking comes first. The claudication pain sets the dose.",
+              "Now, after an infarction, exercise rehabilitation starts in the hospital."
             ]
           }
         ],
@@ -11095,14 +11097,14 @@
       },
       {
         "title": "Exercise and organ-system thresholds",
-        "mnemonic": "In multiple sclerosis, a cool pool. In claudication, walk to the pain.",
+        "mnemonic": "In multiple sclerosis, a cool pool. In claudication, walk into the pain.",
         "page": "824, 826, 829–831",
         "groups": [
           {
             "title": "",
             "items": [
               "Multiple sclerosis needs a cool pool (below 32.2 °C).",
-              "In claudication the patient walks until the pain starts. The program lasts at least 6 months.",
+              "In claudication the patient walks until the pain starts. Peripheral Vascular Disease says: walk on past it, three times a week.",
               "In stable heart failure, exercise improves quality of life and lowers mortality. Asked in 2023."
             ]
           }
@@ -13290,7 +13292,7 @@
           {
             "title": "",
             "items": [
-              "Thunderclap headache gets a CT first. If it is negative and suspicion stays high, do a lumbar puncture.",
+              "Thunderclap headache gets a CT first. If it is negative and suspicion stays high, do a lumbar puncture. Now: not after a CT within 6 hours.",
               "Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. The next step is a lumbar puncture. Asked in 2023.",
               "Trap: pain behind the eye can be the early warning of a posterior communicating aneurysm."
             ]
@@ -14725,7 +14727,7 @@
             "title": "",
             "items": [
               "Functional training, counseling, sleep hygiene, and vitamin D3 (if deficient) show some promise.",
-              "In palliative care, methylphenidate or modafinil may be considered, but data are mixed.",
+              "In palliative care, methylphenidate or modafinil may be considered, but data are mixed. Now, in cancer, no modafinil and no routine stimulant.",
               "Trap: do not use psychostimulants in cardiovascular disease or arrhythmias."
             ]
           }
@@ -19835,7 +19837,7 @@
             "title": "",
             "items": [
               "Painful bone metastases are treated with an LHRH agonist, even at a very old age. Asked in 2023.",
-              "Agonist flare can worsen pain, obstruction, or cord compression: start the antiandrogen 7 to 10 days before the agonist.",
+              "Agonist flare can worsen pain, obstruction or cord compression: start the antiandrogen 7 to 10 days before. If compression threatens, now an LHRH antagonist or orchiectomy.",
               "Orchiectomy is an underused option, usually an outpatient procedure. In a cohort, men on agonists reported more sexual problems than men after it."
             ]
           }
@@ -20043,7 +20045,7 @@
           {
             "title": "",
             "items": [
-              "Say plainly what chemotherapy can do. Cisplatin needs dexamethasone, a serotonin antagonist and a neurokinin-1 antagonist.",
+              "Say plainly what chemotherapy can do. Cisplatin needs dexamethasone, a serotonin antagonist and a neurokinin antagonist.",
               "For fatigue, steroids beat methylphenidate. For taxane neuropathy, use gabapentin.",
               "From age 70 in stage IV, treatment guided by geriatric assessment kept survival with less toxicity."
             ]
@@ -20302,7 +20304,8 @@
             "title": "",
             "items": [
               "Chemotherapy adds little in advanced hepatocellular carcinoma (HCC). The book gives sorafenib (10.7 months against 7.9 with placebo in Child-Pugh A) or lenvatinib.",
-              "In older adults sorafenib appears to bring more hand-foot syndrome, and lenvatinib more hypertension."
+              "In older adults sorafenib appears to bring more hand-foot syndrome, and lenvatinib more hypertension.",
+              "Now immunotherapy comes first. Sorafenib and lenvatinib are for patients who cannot have it."
             ]
           }
         ],
@@ -22953,7 +22956,7 @@
             "items": [
               "Septic shock without a clear focus: vancomycin into a vein plus piperacillin-tazobactam or a carbapenem.",
               "In septic shock at age 65 or older, aim first for a mean arterial pressure of 60 to 65 mmHg.",
-              "Empirical cover for a native valve is vancomycin plus ceftriaxone. A prosthetic valve gets vancomycin plus gentamicin."
+              "A native valve gets vancomycin plus ceftriaxone, and now so does a prosthetic valve after its first year. In that year: vancomycin, gentamicin and cefepime."
             ]
           }
         ],
@@ -23275,7 +23278,7 @@
             "title": "",
             "items": [
               "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022.",
-              "Frail patients take ertapenem, amoxicillin-clavulanate, or ceftriaxone with clindamycin.",
+              "Frail patients take ertapenem, amoxicillin-clavulanate, or ceftriaxone with clindamycin. Now no routine cover for anaerobes.",
               "Trap: intensive care needs combination therapy. A fluoroquinolone alone is not enough."
             ]
           }
