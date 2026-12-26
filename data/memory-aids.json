@@ -16000,7 +16000,7 @@
             "title": "",
             "items": [
               "An anti-inflammatory drug worsens HF. A proton pump inhibitor protects only against bleeding from the gut. Asked in 2024.",
-              "Thiamine deficiency causes high-output failure, and a supplement may help a patient on a diuretic. Asked in 2022. Again in 2024.",
+              "Thiamine deficiency causes high-output failure. The exam answer: a supplement can help a patient on a diuretic. Small trials only suggest a benefit. Asked in 2022. Again in 2024.",
               "High-output failure is HOT-AS: Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt."
             ]
           }
@@ -16160,7 +16160,7 @@
           {
             "title": "",
             "items": [
-              "Digoxin toxicity: stop the drug for now, then restart with a lower dose. Asked in 2021.",
+              "Digoxin above 0.9 ng/mL with impaired kidneys: stop the drug for now, then restart with a lower dose. Asked in 2021.",
               "Hydralazine with a nitrate is for the patient who cannot tolerate an ACE inhibitor. Asked in 2024.",
               "Eplerenone does not change the heart rate. Digoxin, ivabradine and bisoprolol slow it. Asked in 2025."
             ]
@@ -16219,7 +16219,7 @@
             "title": "",
             "items": [
               "Carpal tunnel syndrome points to amyloid. Asked in 2022.",
-              "Digoxin lowers admissions, not mortality. Asked in 2022.",
+              "Digoxin: the exam answer was fewer admissions, but not fewer deaths. The fall in admissions was only a trend. Asked in 2022.",
               "Empagliflozin: the exam answer was fewer admissions and deaths. In the book it is mainly fewer admissions. Asked in 2024."
             ]
           }
@@ -21674,7 +21674,7 @@
           {
             "title": "",
             "items": [
-              "An A1C of 6.2% with a random glucose of 184 mg/dL: prediabetes, not diabetes. Asked in 2021.",
+              "An A1C of 6.2% with a random glucose of 184 mg/dL: prediabetes, but diabetes is not excluded, so test further. Asked in 2021.",
               "A1C reads falsely low when red cells die early, as with blood loss, hemolysis or severe kidney disease. Test glucose instead.",
               "Fasting glucose misses isolated post-load hyperglycemia: add a 2-hour test in prediabetes."
             ]
@@ -21937,7 +21937,7 @@
       },
       {
         "title": "Glucose emergencies and the end of life",
-        "mnemonic": "Hyperosmolar coma is high and dry, without ketones. Salt and water come first.",
+        "mnemonic": "Hyperosmolar coma is high and dry, without ketoacidosis. Salt and water come first.",
         "groups": [
           {
             "title": "",

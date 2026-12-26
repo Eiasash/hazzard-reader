@@ -2,11 +2,15 @@
 
 # Gout and Other Crystal-Associated Arthropathies
 
-**Monosodium urate (MSU), calcium pyrophosphate (CPP), calcium apatite, and calcium oxalate (CaOx) microcrystals** cause acute and chronic arthritis that disproportionately burdens older adults—with gout shifting toward upper-extremity and postmenopausal diuretic-associated presentations and CPP deposition reaching nearly 50% prevalence above age 85; **synovial fluid analysis** (polarized light microscopy for most crystals except apatite, plus aspiration/culture to assess for infection) is essential [pp. 2956, 2958, 2960–2962].
+**A hot swollen joint can contain both crystals and bacteria.** Aspirate the joint to identify crystals and investigate infection. Polarized light microscopy helps with most crystals, but individual apatite crystals need electron microscopy.
+
+Consider monosodium urate (MSU), calcium pyrophosphate (CPP), calcium apatite and calcium oxalate (CaOx) in acute or chronic arthritis. In older patients, gout may involve the hands and wrists. Ask postmenopausal women about diuretics. CPP deposition affects nearly half of those over 85.
 
 ## Crystal comparison and bedside synovial fluid analysis
 
-Acute crystal flares are triggered when inert joint deposits shed crystals that activate resident synovial macrophages/mast cells and the **NLRP3 inflammasome**, releasing **IL-1β** (plus IL-6, IL-8, and TNF-α) and driving neutrophil phagocytosis and respiratory burst (pp. 2956–2957, 2960). Persistent deposits also cause physical and enzymatic cartilage destruction via metalloproteinases, collagenases, and prostaglandin E2 (pp. 2956, 2961–2962).
+**What sets off a flare?** Deposits can remain silent until they shed crystals. Synovial macrophages and mast cells respond. Activation of the NLRP3 inflammasome promotes IL-1β release. IL-6, IL-8 and TNF-alpha also contribute. Neutrophils engulf crystals and amplify inflammation through a respiratory burst.
+
+Persistent deposits damage cartilage physically. Metalloproteinases, collagenases and prostaglandin E2 also contribute to the damage.
 
 **Crystals in the joint**
 
@@ -19,9 +23,9 @@ Acute crystal flares are triggered when inert joint deposits shed crystals that 
 
 <p data-content-block="how-to-read"><strong>How to read synovial fluid and imaging in acute crystal flares</strong></p>
 
-- **Always aspirate and culture:** Acute septic arthritis, palindromic rheumatism, psoriatic arthritis, and other crystal arthropathies mimic gout, and **bacterial infection can coexist with MSU or CPP crystals** (infection itself induces crystal shedding)—send Gram stain and microbial cultures before initiating empiric antibiotics (pp. 2958, 2961).
-- **Intercritical aspiration works:** MSU crystals can often be aspirated from an asymptomatic **1st MTP joint or knee** between flares (pp. 2958–2959).
-- **Early vs late imaging:** Plain radiographs are typically normal in early gout and show punched-out erosions with sclerotic margins and overhanging edges only in advanced tophaceous disease; **musculoskeletal ultrasound (double-contour sign)** and **dual-energy CT (DECT)** detect MSU early (p. 2959).
+- **Send synovial fluid for Gram stain and culture** before empiric antibiotics when possible. Infection can trigger crystal shedding, so MSU or CPP crystals do not exclude septic arthritis. Palindromic rheumatism, psoriatic arthritis and other crystal diseases can also mimic gout.
+- **Between attacks:** aspiration of an asymptomatic first metatarsophalangeal joint or knee can still show MSU crystals.
+- **Early gout:** plain films may be normal. Look for a double contour on ultrasound or urate on dual-energy CT.<br>**Advanced tophaceous gout:** radiographs can show punched-out erosions with sclerotic margins and overhanging edges.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> A <strong>normal or low serum urate during an acute flare does not exclude gout</strong>—inflammatory cytokines such as IL-6 are uricosuric and drop serum urate by <strong>~2 mg/dL</strong> (seek historical or postflare values). Likewise, up to <strong>50% of acute CPPD flares</strong> have low-grade fever (occasionally up to 40°C), so synovial fluid analysis with microbial cultures is essential to rule out infection <span class="study-source-link">[p. 2961]</span>.</p></div>
 
@@ -30,14 +34,30 @@ Acute crystal flares are triggered when inert joint deposits shed crystals that 
 
 ## Gout: pathogenesis and clinical patterns in older adults
 
-Humans spontaneously develop gout because evolutionary loss of **uricase** prevents conversion of urate (weak acid, pKa 5.8) into water-soluble allantoin (p. 2957). Chronic hyperuricemia above the **~6.85 mg/dL** supersaturation threshold drives MSU crystallization, although only a minority of hyperuricemic individuals develop clinical gout (pp. 2956–2957; Fig. 384-1).
+**Why does urate accumulate?** Humans lack uricase, the enzyme that converts urate to water-soluble allantoin. Uric acid is a weak acid with a pKa of 5.8. At physiologic pH it circulates mainly as urate.
 
-- **Underexcretion vs overproduction:** **90%** of hyperuricemia stems from **impaired urate excretion**—two-thirds eliminated renally (proximal tubular sodium-dependent apical reabsorption via **URAT1** and **OAT10**; basolateral exit via **GLUT9**, the pathway underlying anti-uricosuric effects of pyrazinoate and nicotinate) and one-third enterally via **ABCG2** efflux and gut bacterial uricolysis (p. 2957). <br><br>The remaining **10%** reflects **overproduction** from high cell turnover (hematologic malignancies, psoriasis, chemotherapy), tissue hypoxia, net ATP degradation (ethanol, fructose, glycogen storage diseases), or X-linked enzyme defects (**PRPP synthetase superactivity** or **HPRT deficiency / Lesch-Nyhan syndrome**, suspected in prepubertal boys with hyperuricemia) (pp. 2957–2958; Fig. 384-2).
-- **Cardiometabolic-kidney clustering & triggers:** Gout frequently coexists with obesity, insulin resistance, hypertension, type 2 diabetes, myocardial infarction, stroke, CKD, and urate nephrolithiasis (pp. 2956–2957). Baseline labs include creatinine, LFTs, hemoglobin, WBC, HbA1c, and lipids (p. 2959). Flare triggers include purine-rich foods, alcohol, diuretics, low-dose aspirin, rapid urate shifts on initiating urate-lowering therapy (ULT), local trauma, heart failure, and hypoxia (pp. 2957–2958; Fig. 384-1).
-- **Clinical & geriatric presentation:**
-  - **Podagra (1st MTP)** occurs in **70–90%** of cases, followed by tarsal joints, ankles, and knees; however, **finger, wrist, and elbow involvement** is notably more common in **older adults** and in advanced disease, where oligo- or polyarticular flares also emerge (p. 2958).
-  - **Women** represent **5–20%** of gout patients and are predominantly **postmenopausal and elderly**, with osteoarthritis, hypertension, mild renal insufficiency, and **diuretic** use (premenopausal gout is rare) (p. 2958).
-  - Flares classically begin **at night to early morning**, mimic cellulitis (**pseudocellulitis**), and resolve spontaneously within **1–2 weeks**, followed by asymptomatic **intercritical gout**; untreated disease evolves into chronic gouty arthritis with subcutaneous tophi, deformity, and bony destruction (p. 2958).
+Persistent levels above about **6.85 mg/dL** favor MSU crystallization. Only a minority of people with hyperuricemia develop clinical gout.
+
+**Underexcretion accounts for about 90% of hyperuricemia.** Normally the kidneys eliminate two-thirds of urate and the gut eliminates a third.
+
+- In the proximal tubule, sodium-dependent transport supports apical reabsorption through URAT1 and OAT10. Urate leaves the basolateral side via GLUT9. This pathway explains why pyrazinoate and nicotinate reduce urate excretion.
+- ABCG2 transports urate into the gut, where bacteria degrade it.
+
+**Overproduction accounts for about 10%.** Look for high cell turnover with hematologic malignancy, psoriasis or chemotherapy, and for tissue hypoxia. Alcohol, fructose and glycogen storage disorders can increase ATP breakdown.
+
+In a prepubertal boy with hyperuricemia, consider an X-linked defect. Examples are PRPP synthetase overactivity and HPRT deficiency, including Lesch-Nyhan syndrome.
+
+**What should you check?**
+
+- **Associated disease:** ask about obesity, insulin resistance, hypertension, type 2 diabetes, MI, stroke, CKD and uric acid stones.
+- **Baseline tests:** creatinine, liver tests, hemoglobin, white cell count, HbA1c and lipids.
+- **Flare triggers:** ask about purine-rich meals, alcohol, diuretics, low-dose aspirin, local trauma, heart failure and hypoxia. Rapid changes in urate when starting urate-lowering therapy (ULT) can trigger a flare.
+
+**Where does gout present in older adults?**
+
+- **Podagra** affects the first metatarsophalangeal joint in 70% to 90% of cases. Tarsal joints, ankles and knees follow. Finger, wrist and elbow involvement is more common with older age and advanced gout. Several joints can flare together.
+- **Women** account for 5% to 20% of patients with gout. Most are older and postmenopausal. Look for osteoarthritis, hypertension, mild renal impairment and diuretic use. Gout before menopause is rare.
+- **Time course:** a flare often starts overnight or early in the morning. It can mimic cellulitis. Symptoms usually resolve over 1 to 2 weeks, followed by an asymptomatic interval called intercritical gout. Without treatment, chronic gouty arthritis can cause subcutaneous tophi, deformity and bone destruction.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not expect gout to present uniformly across the day or solely as podagra in younger men—flares start predominantly <strong>overnight to early morning</strong>, 1st MTP involvement is <strong>70–90%</strong> (not one-third), women with gout are almost always <strong>postmenopausal on diuretics</strong>, and <strong>older adults frequently involve fingers, wrists, and elbows</strong> (p. 2958).</p></div>
 
@@ -46,7 +66,9 @@ Humans spontaneously develop gout because evolutionary loss of **uricase** preve
 
 ## Gout treatment: acute flares vs urate-lowering therapy
 
-Acute therapy suppresses crystal-induced inflammation (with ice and joint rest as adjuncts), whereas lifelong **urate-lowering therapy (ULT)** corrects the underlying increased urate pool (pp. 2957, 2959; Fig. 384-1). Provide established gout patients with a ready supply of acute medication to start at the **first sign of a flare** (p. 2959).
+**During a flare, control inflammation.** Ice and rest can help. Patients with established gout should have medication ready to start at the first sign of another flare.
+
+**Long-term treatment has a different purpose.** Lifelong urate-lowering therapy reduces the excess urate pool.
 
 **Treating an acute gout flare**
 
@@ -59,12 +81,25 @@ Acute therapy suppresses crystal-induced inflammation (with ice and joint rest a
 
 **Urate-lowering therapy (ULT)** keeps urate below saturation to prevent flares and dissolve tophi. Harrison gives a target below **6 mg/dL**, or below **5 mg/dL** with tophi. Consider attack frequency (for example, two or more per year), severity, duration, impact on quality of life and willingness to continue treatment. Subcutaneous tophi, chronic gouty arthritis or uric acid stones are indications even without frequent attacks (p. 2959).
 
-- **Timing & prophylaxis:** Generally **do not start ULT during an active ongoing flare** (acute urate lowering can worsen or trigger flares via crystal shedding from synovial tophi). Start during resolution or afterward alongside anti-inflammatory prophylaxis (**colchicine 0.6 mg 1–2×/d** or **naproxen 250 mg bid**) until normouricemic and flare-free for **3–6 months** or tophi resolve (p. 2960).
-- **Allopurinol (first-line xanthine oxidase inhibitor):** Single morning dose, start **≤100 mg/d** (in CKD with **eGFR <30 mL/min**, start **50 mg/d**) and titrate slowly up to **800 mg/d** to reach target urate (pp. 2959–2960). Mild rash occurs in **~2%**; rare life-threatening **SCARs (SJS/TEN)** are driven by **CKD**, higher initial doses (**>100 mg/d in CKD**), and **HLA-B\*5801** carriage—screen before starting in **Southeast Asian (except Japanese), Pacific Islander/Native Hawaiian, and Black** patients and choose an alternative if positive (p. 2960).
-- **Febuxostat (xanthine oxidase inhibitor):** Metabolized hepatically (glucuronidation/oxidation); requires **no dose adjustment in moderate-to-severe CKD** and can be used in **HLA-B\*5801** carriers (p. 2960).
-- **Uricosurics (second-line):** **Probenecid** starts at **250 mg bid** (up to **3 g/d**) in patients with good renal function (alone or with allopurinol); **ineffective if serum creatinine >177 μmol/L (>2 mg/dL)**. **Benzbromarone** is more effective in CKD (p. 2960).
-- **Pegloticase (pegylated uricase):** For refractory or intolerant patients; often paired with **methotrexate** to blunt immunogenicity, loss of efficacy, and infusion reactions (p. 2960).
-- **Comorbidity drugs that also lower urate:** **Losartan, amlodipine, fenofibrate, and SGLT2 inhibitors** (SGLT2i offer dual urate-lowering and cardiometabolic-kidney benefit) (p. 2960).
+**When should urate-lowering therapy begin?** A rapid fall in urate can release crystals from synovial tophi and trigger another attack.
+
+> Current practice (not the book): Exam: Harrison generally starts ULT as the flare resolves or afterward. Now: if ULT is indicated, the American College of Rheumatology conditionally favors starting it during the flare rather than waiting<span class="study-source-link"> (ACR, 2020)</span>.
+
+**Prevent flares when starting ULT.** Harrison gives colchicine 0.6 mg once or twice daily or naproxen 250 mg twice daily as examples. Continue prophylaxis until the patient has normal urate and no flares for 3 to 6 months, or the tophi resolve.
+
+**Allopurinol is the first-line xanthine oxidase inhibitor.**
+
+- **Start** with a single morning dose of 100 mg or less. With eGFR below 30 mL/min, start at 50 mg daily. Titrate slowly to the urate target, up to 800 mg daily.
+- **Rash:** about 2% have mild skin reactions. Rare severe reactions such as Stevens-Johnson syndrome and toxic epidermal necrolysis can be fatal. Risk rises with CKD, an initial dose above 100 mg daily in CKD or carriage of HLA-B*5801.
+- **Before treatment**, Harrison advises testing for HLA-B*5801 in Southeast Asian patients except those of Japanese descent, Pacific Islanders, Native Hawaiians and Black patients. If positive, use an alternative.
+
+**Febuxostat** also inhibits xanthine oxidase. The liver metabolizes it by glucuronidation and oxidation. It can be used in HLA-B*5801 carriers.
+
+> Current practice (not the book): Exam: Harrison describes no dose adjustment in moderate or severe CKD. Now: the US label requires no adjustment in mild or moderate impairment. For creatinine clearance **15 to 29 mL/min**, limit febuxostat to **40 mg once daily**<span class="study-source-link"> (US prescribing information, sections 2.2 and 8.6)</span>.
+
+- **Uricosurics are second line.** With good kidney function, probenecid can be used alone or with allopurinol. Start at 250 mg twice daily and increase if needed, up to 3 g daily. It is generally ineffective above a serum creatinine of 177 μmol/L (2 mg/dL). Benzbromarone works better in CKD.
+- **Pegloticase** is a pegylated uricase for patients who cannot tolerate other treatments or have failed full doses. Adding methotrexate reduces immunogenicity and the risk of losing efficacy or developing infusion reactions.
+- **Other medicines that lower urate** include losartan, amlodipine, fenofibrate and SGLT2 inhibitors. The latter can also address cardiovascular, metabolic and kidney disease.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In an established gout flare, treat inflammation promptly. June 2026 Q136 keyed colchicine. If the diagnosis is uncertain, aspirate the joint for crystals and culture because infection may coexist. June 2025 Q136 accepted both aspiration and colchicine. May 2024 Q129 offered low-dose colchicine with creatinine clearance of 42 mL/min. The book gives no fixed daily dose for that clearance. Review kidney function, interacting medicines and duration of treatment. A glucocorticoid is another option once infection has been excluded (pp. 2958–2960).</p></div>
 
@@ -75,14 +110,29 @@ Acute therapy suppresses crystal-induced inflammation (with ice and joint rest a
 
 ## Calcium pyrophosphate deposition (CPPD) disease
 
-**CPPD predominantly affects older adults**, with articular prevalence **doubling every decade after age 60** and reaching **nearly 50% in those >85 years** (usually asymptomatic) (p. 2960). Excess cartilage **inorganic pyrophosphate** (from extracellular ATP breakdown regulated by the **ANKH** membrane transporter; *ANKH* mutations occur in familial and sporadic cases) combines with calcium to nucleate CPP crystals (p. 2960).
+**Calcium pyrophosphate deposition (CPPD)** doubles in prevalence with each decade after age 60. Nearly 50% of people over 85 have articular deposits, usually without symptoms.
 
-- **When to work up secondary causes (age <50 years):** Evaluate family history plus serum **calcium, phosphorus, alkaline phosphatase, magnesium, iron, and transferrin** (p. 2960; Table 384-2):
-  - **Endocrine-metabolic conditions:** **primary hyperparathyroidism**, **hemochromatosis**, **hypophosphatasia**, **hypomagnesemia** (thiazides, loop diuretics, potentially PPIs, malabsorption, Gitelman syndrome), **gout**, **X-linked hypophosphatemic rickets**, and **familial hypocalciuric hypercalcemia** (Table 384-2, p. 2960).
-  - **Structural/age factors:** aging, osteoarthritis, postmeniscectomy or joint trauma, familial-genetic (Table 384-2, p. 2960).
+In cartilage, calcium combines with inorganic pyrophosphate from extracellular ATP breakdown. ANKH regulates ATP release. Variants of *ANKH* occur in both familial and sporadic CPPD.
+
+**CPPD before age 50 warrants a search for a secondary cause.** Ask about family history. Measure calcium, phosphorus, alkaline phosphatase, magnesium, iron and transferrin.
+
+- Look for **primary hyperparathyroidism, hemochromatosis, hypophosphatasia and hypomagnesemia**. With low magnesium, check for thiazides, loop diuretics, possible PPI use, malabsorption and Gitelman syndrome.
+- Other associations include gout, X-linked hypophosphatemic rickets and familial hypocalciuric hypercalcemia.
+- Age, osteoarthritis, previous meniscectomy, joint trauma and inherited predisposition also matter.
 - **Acute calcium pyrophosphate crystal arthritis (pseudogout).** The knee is affected most often, followed by the wrist. Other sites include the shoulder, ankle, elbow and hand. Podagra is rare. Initial attacks can last weeks to months, often longer than gout. Fever and elevated inflammatory markers can accompany the attack. Triggers include trauma, severe illness and surgery. After parathyroidectomy, a rapid fall in calcium and magnesium can lead to crystal shedding (p. 2960).
-- **Chronic CPP phenotypes:** Most commonly **pseudoosteoarthritis**—unusually severe OA-like damage in atypical joints (**MCPs, wrist, elbow, shoulder, ankle** [p. 2961]; note second and third MCPs in hemochromatosis [pp. 2943, 2966]). Less common forms include rheumatoid-like symmetric synovitis, neuropathic-like destructive arthropathy, intervertebral disk/ligament calcification, **crowned dens syndrome**, **spinal stenosis** (elderly), and rare tumoral soft-tissue deposits (pp. 2960–2961).
-- **Diagnosis & management:** Definitive diagnosis requires **rhomboid/rod-shaped weakly positively birefringent or nonbirefringent** CPP crystals in synovial fluid (WBC up to **100,000/μL**, mean **~24,000/μL**); without effusion/biopsy, radiographic or ultrasound **chondrocalcinosis** is presumptive (except in chronic renal failure, where **CaOx** can also cause chondrocalcinosis) (p. 2961). <br><br>Acute treatment mirrors gout (ice/rest, joint aspiration + glucocorticoid injection, oral colchicine, NSAIDs, systemic glucocorticoids, or **anakinra** for severe polyarticular attacks), with daily colchicine prophylaxis for frequent flares. <br><br>**No agent removes CPP deposits**; chronic synovitis may respond to NSAIDs, colchicine, low-dose glucocorticoids, hydroxychloroquine, or methotrexate, and severe large-joint destruction may require arthroplasty (p. 2961).
+
+**Chronic CPP arthritis can look like osteoarthritis.** The clues are unusually severe damage or an atypical distribution involving the MCP joints, wrist, elbow, shoulder or ankle. If the second and third MCP joints predominate, investigate hemochromatosis.
+
+- Some patients have symmetric synovitis resembling rheumatoid arthritis. Others have destructive disease resembling neuropathic arthropathy.
+- Spinal presentations include disk or ligament calcification, crowned dens syndrome and spinal stenosis in older adults. Rarely, soft tissue deposits resemble tumors.
+
+**How do you confirm CPPD?** Look for rhomboid or rod-shaped CPP crystals in synovial fluid. They show weak positive birefringence or none. The synovial white cell count averages 24,000/μL and can reach 100,000/μL.
+
+Without fluid or tissue, chondrocalcinosis on radiographs or ultrasound supports a presumptive diagnosis. In chronic kidney failure, calcium oxalate can give the same appearance.
+
+- **Acute flare:** rest and cool the joint. Options include aspiration with local glucocorticoid injection, oral colchicine, an NSAID or systemic glucocorticoids. Consider anakinra for severe polyarticular attacks.
+- **Frequent flares:** daily colchicine may prevent recurrence.
+- **Chronic synovitis:** no drug removes the CPP deposits. NSAIDs, colchicine, low-dose glucocorticoids, hydroxychloroquine or methotrexate may help. Severe large-joint destruction may require arthroplasty.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> After <strong>parathyroidectomy</strong>, <strong>acute hypocalcemia</strong> (with falling magnesium) specifically favors acute CPP arthritis over gout—whereas local erythema, prior knee trauma, and a normal serum urate occur in both conditions (pp. 2958–2960).</p></div>
 
@@ -93,15 +143,21 @@ Acute therapy suppresses crystal-induced inflammation (with ice and joint rest a
 
 ## Calcium apatite and calcium oxalate arthropathies
 
-Both non-urate calcium crystals typically produce **noninflammatory synovial fluid (<2000 WBC/μL)** and stain with **alizarin red S**, yet they carry distinct clinical contexts in older adults and dialysis patients (pp. 2961–2962).
+**Apatite or calcium oxalate?** Both can stain with alizarin red S and usually produce fewer than 2,000 white cells/μL in synovial fluid. Use the clinical setting and the crystal appearance to distinguish them.
 
-- **Calcium apatite (basic calcium phosphate) deposition disease (pp. 2961–2962; Table 384-3):**
-  - **Pathogenesis & prevalence:** **30–50%** of patients with osteoarthritis have apatite microcrystals in their synovial fluid; abnormal deposition occurs in damaged tissue (dystrophic), hypercalcemic/hyperparathyroid states (metastatic), connective tissue diseases (calcinosis), and **chronic renal failure with hyperphosphatemia** (**tumoral calcinosis, calciphylaxis**) [p. 2961].
-  - **Clinical manifestations:** Calcific periarthritis (e.g., supraspinatus tendon rupture), bursitis/tendinitis, hydroxyapatite pseudopodagra, erosive hand OA, and **Milwaukee shoulder**—an indolent, severely destructive arthropathy of older adults marked by **hemorrhagic shoulder effusions** (similar destructive process in hips/knees) (p. 2961; Table 384-3).
-  - **Diagnosis & therapy:** Low synovial WBC (**<2000/μL**, mononuclear) despite severe symptoms; nonbirefringent 1–20 μm clumps stain **bright red with alizarin red S** (individual crystals require **electron microscopy**) (p. 2961). Acute periarthritis/synovitis may resolve spontaneously in days–weeks; aspiration, **NSAIDs or oral colchicine for 2 weeks**, or depot glucocorticoid injection shortens symptoms, and **phosphate-lowering agents** may resorb deposits in hemodialysis patients (pp. 2961–2962).
-- **Calcium oxalate (CaOx) deposition disease (p. 2962):**
-  - **Pathogenesis:** Occurs predominantly in patients on **long-term hemodialysis or peritoneal dialysis**, especially after **ascorbic acid (vitamin C) supplementation**—ascorbic acid metabolizes to oxalate, which is inadequately cleared in uremia and by dialysis (avoid vitamin C supplements and high-oxalate foods in dialysis programs). Rarely results from hereditary **primary oxalosis** (p. 2962).
-  - **Diagnosis & therapy:** Mimics MSU/CPP/apatite arthritis in fingers, wrists, elbows, knees, ankles, or feet; X-rays may show **chondrocalcinosis** or soft-tissue calcification; synovial fluid has **<2000 WBC/μL** with classic **bipyramidal, strongly birefringent** crystals staining with **alizarin red S** (p. 2962; Fig. 384-5). NSAIDs, colchicine, intraarticular glucocorticoids, and intensified dialysis yield only slight relief; **liver transplantation** significantly reduces crystal deposits in primary oxalosis (p. 2962).
+**Calcium apatite (basic calcium phosphate)**
+
+- **Where does it deposit?** Apatite microcrystals occur in synovial fluid in 30% to 50% of patients with osteoarthritis. Deposits may form in damaged tissue or with hypercalcemia, hyperparathyroidism or connective tissue disease. In chronic kidney failure with hyperphosphatemia, look for tumoral calcinosis and calciphylaxis.
+- **Milwaukee shoulder:** an older patient develops slowly progressive joint destruction with hemorrhagic effusions. The hip or knee can show a similar pattern. Other manifestations include calcific periarthritis with supraspinatus tendon rupture, bursitis, tendinitis, hydroxyapatite pseudopodagra and erosive hand osteoarthritis.
+- **Aspirate:** despite severe symptoms, the white cell count is usually below 2,000/μL, predominantly mononuclear. Nonbirefringent clumps of 1 to 20 μm stain bright red with alizarin red S. Only electron microscopy shows individual crystals.
+- **Acute periarthritis or synovitis** can resolve spontaneously in days to weeks. Aspiration, NSAIDs or oral colchicine for 2 weeks, or a depot glucocorticoid injection can shorten symptoms. Phosphate-lowering drugs may help resorb deposits in patients on hemodialysis.
+
+**Calcium oxalate (CaOx)**
+
+- **Think of long-term dialysis**, whether hemodialysis or peritoneal dialysis. Ask about vitamin C supplements. Ascorbic acid becomes oxalate, which is cleared poorly in uremia and by dialysis. Avoid vitamin C supplements and high-oxalate foods in these patients. Inherited primary oxalosis is a rare cause.
+- **Where?** Fingers, wrists, elbows, knees, ankles or feet may resemble gout, CPP or apatite arthritis. Radiographs can show chondrocalcinosis or soft tissue calcification.
+- **Aspirate:** usually fewer than 2,000 white cells/μL. Crystal shape and birefringence vary. The classic bipyramidal crystals are strongly birefringent and stain with alizarin red S.
+- **Treatment:** NSAIDs, colchicine, intra-articular glucocorticoids and more frequent dialysis give only slight relief. Liver transplantation can markedly reduce deposits in primary oxalosis.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In chronic dialysis patients, <strong>vitamin C (ascorbic acid)</strong>—not vitamin D or phosphate binders (sevelamer, lanthanum carbonate)—triggers <strong>calcium oxalate crystal arthritis</strong> because ascorbic acid converts directly to poorly dialyzed oxalate (p. 2962).</p></div>
 
