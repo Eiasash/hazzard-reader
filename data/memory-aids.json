@@ -21674,7 +21674,7 @@
           {
             "title": "",
             "items": [
-              "An A1C of 6.2% with a random glucose of 184 mg/dL: prediabetes, not diabetes. Asked in 2021.",
+              "An A1C of 6.2% with a random glucose of 184 mg/dL: prediabetes, but diabetes is not excluded, so test further. Asked in 2021.",
               "A1C reads falsely low when red cells die early, as with blood loss, hemolysis or severe kidney disease. Test glucose instead.",
               "Fasting glucose misses isolated post-load hyperglycemia: add a 2-hour test in prediabetes."
             ]
@@ -21937,7 +21937,7 @@
       },
       {
         "title": "Glucose emergencies and the end of life",
-        "mnemonic": "Hyperosmolar coma is high and dry, without ketones. Salt and water come first.",
+        "mnemonic": "Hyperosmolar coma is high and dry, without ketoacidosis. Salt and water come first.",
         "groups": [
           {
             "title": "",
