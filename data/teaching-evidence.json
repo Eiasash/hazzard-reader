@@ -112180,12 +112180,6 @@
       "sha256": "8e827c3d1372e7d41fffc703c06053cdc2722b12cc7465ee2f3e998d030f752f",
       "source": "hams/Hams8e-ch14-Palliative-Care.pdf"
     },
-    "study/69s/row/7340569d698e9931446d@7340569d698e9931446d517d095edcebdb2ced707eb87c727ed2cd110a7e3a94": {
-      "firstSix": "Table 14.1 can be used as",
-      "locator": "PDF p. 6",
-      "sha256": "eeedd33c43468e365d7905bab6bbc4b2a8e46b962b189b64b2fc0f08666d89f2",
-      "source": "hams/Hams8e-ch14-Palliative-Care.pdf"
-    },
     "study/69s/sentence/0683d3b2fbf45dffc3c9@0683d3b2fbf45dffc3c93355dfbcd77cbd235c7c747d18490d04ee2f07b7a380": {
       "source": "guidelines/PubMed-42136049-abstract.xml",
       "locator": "section: RESULTS",
@@ -112204,41 +112198,17 @@
       "firstSix": "Multivariate logistic regression identified lung cancer",
       "sha256": "260a2d384c2eafc30ca6181b43902815c0ea72f965c2df069d38d04a812644d6"
     },
-    "study/69s/sentence/1a349454c6ffda2b595e@1a349454c6ffda2b595e6dafcfdc42cf036e14dc9af1692af7e9489cd30ee073": {
-      "source": "guidelines/PubMed-38754041-Bower-2024-ASCO-SIO-cancer-fatigue-guideline-abstract.txt",
-      "locator": "section: RECOMMENDATIONS",
-      "firstSix": "Patients at the end of life",
-      "sha256": "240c6fdc5f1d800730d268dc39a0a4c333cba2ceb1fc23c075a6846684b379b2"
-    },
     "study/69s/sentence/2380954a2a56d68e9d80@2380954a2a56d68e9d806ababfbb12a39cdfad1db3438eaf7d3832b0697c4705": {
       "source": "guidelines/PubMed-42785577-abstract.xml",
       "locator": "section: RESULTS",
       "firstSix": "A total of 250 patients were",
       "sha256": "c62ade440e121d043c2dbd75c9a98539a7dc9b479b268ef5981f1d3430bffd97"
     },
-    "study/69s/sentence/26c9a52e0cb494a87c83@26c9a52e0cb494a87c83b240e811da116946d7d816247ca076d46cd17ec32bd9": {
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "locator": "p. 1256",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "source": "Hazzard 8e"
-    },
     "study/69s/sentence/48a00329afe71a9e9577@48a00329afe71a9e957761052a117c9e45b9390a8e84e6f473dffa55f10eda0d": {
       "source": "guidelines/PubMed-42699708-abstract.xml",
       "locator": "section: METHODS",
       "firstSix": "The cohort comprised 2261 patients aged",
       "sha256": "d162ec1c21c3920e96795e7b98c614c499cd1e9892edb34d06d6acc4983619a6"
-    },
-    "study/69s/sentence/51d7fddb5e182939bbf5@51d7fddb5e182939bbf5b6daa83ba22175719962661e70a6f20414b43d8b1808": {
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "locator": "p. 1256",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "source": "Hazzard 8e"
-    },
-    "study/69s/sentence/5c4e54ec05199bcd17ab@5c4e54ec05199bcd17ab8bfd631b904825feb031b6e9e2df15e897f31a885cfa": {
-      "firstSix": "Antidepressants Amitriptyline Amoxapine Clomipramine Desipramine Doxepin",
-      "locator": "section: TABLE 7",
-      "sha256": "78ad471780b8df0c93706312ceeffd88539c614b0c6371fcae5e7071233f2809",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "study/69s/sentence/69141f2ca6c4b36eedb4@69141f2ca6c4b36eedb4cd9d5bfea5abea349979c58ad041dd0d76ff55b740f6": {
       "source": "guidelines/PubMed-42699708-abstract.xml",
@@ -112258,35 +112228,11 @@
       "firstSix": "A retrospective cohort analysis was conducted",
       "sha256": "a9005846fab35214056feb89ecb55884b23aa31df2a9470e32ee41c5fc23a60f"
     },
-    "study/69s/sentence/83bb9c6a536a48626feb@83bb9c6a536a48626feb0ae79c9850a70db9de676274d7aed957a9abde50c6ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1264",
-      "firstSix": "Importantly also although benzodiazepines may afford",
-      "sha256": "40c27c2d45df9de724d91c13ba7a77cd00ff10382b4561d0b2e8bf6e4c2003c6"
-    },
     "study/69s/sentence/894d4458afcc293233c8@894d4458afcc293233c8eee00531dd07ef89a802b801ac14c6c03c8c6eb1b7d8": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
       "firstSix": "Avoid initiating aspirin for primary prevention",
       "sha256": "252b606fa09199537b8f8724a4dd341775fc034bd9dd7c0c3a3aeeeb6f8cbf7d"
-    },
-    "study/69s/sentence/9394ee1244ec14edf379@9394ee1244ec14edf3799437388641acb009de7f2a53315d143364547d27849f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1073",
-      "firstSix": "Among 43 participants who alternated between",
-      "sha256": "f6c2d1d9b9f0493a89f2dcd8d4cc3cf9734aa9ac25b64b7bdd124e3e22d536d3"
-    },
-    "study/69s/sentence/94d476ab054dc475bc94@94d476ab054dc475bc94ddf4e6b1c1ca476d3002c174af6eaa626c8f623f9427": {
-      "firstSix": "Then the clinician can develop a",
-      "locator": "p. 1075",
-      "sha256": "3dddc8e13c22c32c8596b275f4b1d355bbbe89b5920f22e52131a93dea51984f",
-      "source": "Hazzard 8e"
-    },
-    "study/69s/sentence/9bfe5de02452d6433dfa@9bfe5de02452d6433dfa382102e87553b7f41dc696ecb622e37ca3eda512595d": {
-      "firstSix": "For example in the National Hospice",
-      "locator": "p. 1073",
-      "sha256": "053a77ff865f376d47123cfb0d0965eb7705da8cd73ef548233ea2a2a45d6ef4",
-      "source": "Hazzard 8e"
     },
     "study/69s/sentence/9f59a4514f2133a4f475@9f59a4514f2133a4f4755c0112b4de9923e23370d82d617e692cb3c3563f8d5e": {
       "source": "Hazzard 8e",
@@ -247421,12 +247367,6 @@
       "firstSix": "Coded palliative care encounters were rare",
       "sha256": "20ce2b448a2c0d3c83a4898c62af979ff51acffabb05266373bd7687c4426682"
     },
-    "study/69s/row/e8b51b865310a302fa2b@68ce975f6d6869b218963f80a3b85784f3fda39ccb4eacc05db89137b268e443": {
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "locator": "p. 1256",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "source": "Hazzard 8e"
-    },
     "study/69s/sentence/e51de0a68b781cbb0ed1@e51de0a68b781cbb0ed1cffbfc4791f75f469d407e463c00cb66d81012b3e151": {
       "source": "Hazzard 8e",
       "locator": "p. 1075",
@@ -247487,12 +247427,6 @@
       "firstSix": "few minutes on level ground 5",
       "sha256": "0c80483a2f1d65ffa0095f642d5fccc089525276b252714e1cde4dbd91effba2"
     },
-    "study/69s/sentence/783d98e16da10f2ec39e@783d98e16da10f2ec39e909f48f66887e08fa8e85f4bcc38f7df7297b352ca42": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "טיפול בחמצן לחוליCOPD עם ירידה בריווי",
-      "sha256": "0c8f141d500042a84c98d14db456937d80d8a6240ea2017bc1c1474ece4e73f1"
-    },
     "study/69s/sentence/cc64062b836de97474ed@5e130a61762cffcc49964541fda07254093af3f13f3f6fe4c666e4c473c5b55a": {
       "source": "Hazzard 8e",
       "locator": "p. 1072",
@@ -247516,12 +247450,6 @@
       "locator": "p. 1071",
       "firstSix": "At approximately 5 months prior to",
       "sha256": "ada52a8b031f552acb5a4202c8ec81322437c214439c8fbece41bd3048ba9076"
-    },
-    "study/69s/row/e8b51b865310a302fa2b@f45e10893df5f2f5d3a812002715571d1f430ec2b37eb890784d1c27a436f60e": {
-      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
-      "locator": "p. 1256",
-      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
-      "source": "Hazzard 8e"
     },
     "study/69s/sentence/044c6f6c01f6a9882a1e@044c6f6c01f6a9882a1e60e37495fa1cfc9e78c96e9f9eb8f7142bca08c2e7ac": {
       "source": "Hazzard 8e",
@@ -247577,12 +247505,6 @@
       "firstSix": "In older adults opioids are associated",
       "sha256": "d52eca4704bc26d7685884a2aec5ea633ac087c1091d932081c8a9702350ad60"
     },
-    "study/69s/row/7b94f6f47b62bbcd890d@3d02167bd1a97099557c0163af6be20093e58740cbbd17653c5bb18aab58a5c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "In patients with refractory dyspnea opioids",
-      "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
-    },
     "study/69s/sentence/bef69f2142693034c609@bef69f2142693034c609f74ce327cc9a5585c20a24ee877787d2c4b319145a01": {
       "source": "Hazzard 8e",
       "locator": "p. 1074",
@@ -247607,23 +247529,11 @@
       "firstSix": "Reevaluation of treatment plans is critical",
       "sha256": "43601fef55aa26c91990fd292298c27d5dff5a701fbea194c011ea1ef4e09463"
     },
-    "study/69s/row/7b94f6f47b62bbcd890d@9b7fc452b4a1ebf3e8a540bded8164ad619c752acfb7797dfdd9ea199742dde2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "Treatment may include a β-agonist for",
-      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c"
-    },
     "study/69s/sentence/013e4b16ac090b69c369@013e4b16ac090b69c369177bcb406405d52d966cf703776aaf3e9ad44ae5b338": {
       "source": "Hazzard 8e",
       "locator": "p. 1073",
       "firstSix": "Dyspnea does not always correlate with",
       "sha256": "dd1b48ea1d60d76f04549c8037b98bf0bdbd05cd5f47a5796909e501a1c31513"
-    },
-    "study/69s/row/7b94f6f47b62bbcd890d@df40a62e8006b4e07c0ce9ff7a597203ab1176504e88851381f057a5c31ed151": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1074",
-      "firstSix": "A number of studies of opioids",
-      "sha256": "7d04cb650ed9b5ee24e19a154cbc56c8c623aa1b2063a08f0df4f014fc53c58e"
     },
     "study/69s/sentence/4652c151807a610d6962@4652c151807a610d696295e997b418d02625fa98e56ea121c8e1682140f93956": {
       "source": "Hazzard 8e",
@@ -464139,6 +464049,1530 @@
           "sha256": "761a66f6c5dde0556c3feb0f4e924071413ee5314b67fc18605789394e756cd9"
         }
       ]
+    },
+    "study/69s/sentence/424ab6f70497cd786507@424ab6f70497cd7865074cd911f730481b5b36251f2d7875f95a72a0f3f24f81": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "Benzodiazepines should not be used as",
+      "sha256": "92674659b91a927196079121036e83aedfd12dcb0ceb5a5f202416fb6c73de41"
+    },
+    "study/69s/sentence/8d48128790b55381cd40@8d48128790b55381cd40f9f64ef54bcda552dfd396467f3e1ce66dfda217e899": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Typical outcomes would include living as",
+      "sha256": "f206890425e2a6272bb821cd797c7a9292169adb321dd521fdad6fb9fd787394"
+    },
+    "study/69s/sentence/9b8ec34d66178195c003@9b8ec34d66178195c003981db3cdf4f4dc539ea79f3fa4a95fbb080810e9cde7": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Clinical Question 8 Combined Pharmacological and",
+      "sha256": "9a6937232bb348930ccf78417b190748ece3e5b93b6df02ffdad006c92c1dc0f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1263",
+          "firstSix": "Finally simple environmental changes may help",
+          "sha256": "f0fe4a128c6bc3598bee02ccb32731faa79dc2945a9544e11ad138a09aeac5e0"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "including use of a fan or",
+          "sha256": "543dda79199f74e035cfc3b6bafdcd2a3887e18e40d4266df834776ae6f05535"
+        }
+      ]
+    },
+    "study/69s/sentence/231d089afc36b2fd5419@231d089afc36b2fd5419851c5484c8ec7d4365c21d26e9b2d04fa41419e45353": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Typical outcomes would include living as",
+      "sha256": "f206890425e2a6272bb821cd797c7a9292169adb321dd521fdad6fb9fd787394"
+    },
+    "study/69s/sentence/e7de55cb1cf513e48439@e7de55cb1cf513e48439a6d19a438b7ce72d9315715fc2933b236c722b85cb53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with refractory dyspnea opioids",
+      "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Pharmacologic treatment for dyspnea should first",
+          "sha256": "6568c3520fab9f6fbee69f472ee5586fcdaa36fb5b01bf26cf2265dd13816ffc"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 83",
+          "firstSix": "Low-dose opioids reduce the sensitivity of",
+          "sha256": "ad376eff33d04d2e5e74a433af3db9cc1ade9f6ea65449cd4654358a6184b3cd"
+        }
+      ]
+    },
+    "study/69s/sentence/9ada1a547e96f64b2408@9ada1a547e96f64b2408042ffec462f50eea8ead46f7fdbb1c3b2e66f74b4583": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Palliative care and hospice teams recognize",
+      "sha256": "6d3e3eb79801bbe1b778d2d550138b519979b92e69cb5e81e4fe350fe8ad80c9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Likewise in a subset of patients",
+          "sha256": "eccb8ba4d0c6847f23e96319a47219a70be97d80a38b3e212cdeee24798281b7"
+        }
+      ]
+    },
+    "study/69s/sentence/a21e4d45d0c24bbcf47d@a21e4d45d0c24bbcf47d5f89482d9ab5ab5551197503722b6d5f744f2a11ab7d": {
+      "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "In this randomised feasibility study we",
+      "sha256": "ab7decebe398cf9b86b8cfca51ecd709b0574bcb7cfee6e5fca7fd7738dc33d1"
+    },
+    "study/69s/sentence/33f6fdf5f607c9441efc@33f6fdf5f607c9441efc694dad4427973ac1b0bb8c271ce25b907063908396e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Anxiety disappointment financial stressors and questions",
+      "sha256": "142f614e66ac4f0f19961bea13af0b60db5c3df3068997e7ee1cfe165316b96a"
+    },
+    "study/69s/sentence/a2f988e8bfef3d6d0edf@a2f988e8bfef3d6d0edf9d86a451b94241f53e314c569ab9a117fe1ce41ec449": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "In the case of opioids patients",
+      "sha256": "22b6ec6df83b1eeabc2e5b92a8934908e11f07d2ca7f0a68d342fb36a90ecb82",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "The latter can be anticipated and",
+          "sha256": "d75c81c6413e4a42de62597dcb73c20000a34d4cdfd44e0de80a6ea87e6c830b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 82",
+          "firstSix": "Whenever opioids and other medications known",
+          "sha256": "e5fdfcfc20d9f0320a958751ec919b33163839d2915eeb559fbe7a909e585819"
+        }
+      ]
+    },
+    "study/69s/sentence/2504badf300c03cc2292@2504badf300c03cc22928fe4a0231b1c5305dc66e3c9ee5918b22cbe3855c771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A more comprehensive assessment of fatigue",
+      "sha256": "bd5f4e72cb026c142d7c617df131175a9e2bb138381cdfb91f9f58212c2c347d"
+    },
+    "study/69s/sentence/3c686838a228a0032919@3c686838a228a00329199925cc09be8b2a204bd56523f2ef571c367d98d0985a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "For preferencesensitive decisions the clinician must",
+      "sha256": "8a26bc0966b2cf2326f03bfc37ff7ea49f7a7209f60eb95584ea43af57cda248",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "A starting point may involve asking",
+          "sha256": "5d08af9236f1bd4a4ed414ad49c99c33d9075596c786e5b33973f1d3823705c1"
+        }
+      ]
+    },
+    "study/69s/sentence/93d2435e2edc2a46ff7e@93d2435e2edc2a46ff7e29ba6abcd0f7a41a9463c2794e2fd049c847605799b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "While antidepressants may be beneficial antidepressants",
+      "sha256": "868dee5952885246b7c0b2d8f97bd877e94219b3090cf04b8dca6fabc2b74d19",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Atrial fibrillation heart failure low Dosage",
+          "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+        }
+      ]
+    },
+    "study/69s/sentence/7ed2c0aa3a0ab1d418d3@7ed2c0aa3a0ab1d418d3371264d0c9ec476319d1bb07bc373179f04bd436cadb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Dyspnea in turn serves as a",
+      "sha256": "f906227f161d30bd8cd88d860ae3acdaccaa5aec28f6a639a23781e9a6aa96fe"
+    },
+    "study/69s/row/d1fc2375430efe50512e@d41c3b5a14719feacdba0e436eca23ae3c2ef992eaa338c87cd1bfaeaa21e8dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "LTOT worn more than 16 hours",
+          "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010"
+        }
+      ]
+    },
+    "study/69s/sentence/33553d3c194ffaee8b04@33553d3c194ffaee8b043a8610aa4d49cbd605e923ba45a1c846458b27fdda20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "Continuous positive airway pressure CPAP therapy",
+      "sha256": "671ecca88419f92cb79a033fcdf793eb54332e53d809ff6500ef339f33a7656a"
+    },
+    "study/69s/sentence/040d4645676f60263590@040d4645676f60263590e3ab16aee921bdcda42e1e49816792f1d3ecaf693d0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Typical outcomes would include living as",
+      "sha256": "f206890425e2a6272bb821cd797c7a9292169adb321dd521fdad6fb9fd787394",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "Universal outcomes around function cognition comfort",
+          "sha256": "28c11ba14b9cea48193c8afb5e15772fa82e57376fd9b20c56e3557ec8bb06cb"
+        }
+      ]
+    },
+    "study/69s/sentence/24335cb040053e36d67e@24335cb040053e36d67ea50d9caa90af8eabb3393ff7b5e2d856106a576a10b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 82",
+      "firstSix": "Specific causes of nausea include metabolic",
+      "sha256": "b8498946b1370f14b5b5422b628defec028a3cc7589df1de8f6f959f23c0e2da"
+    },
+    "study/69s/row/8f9eac9368e71f922320@a8a1b054e0cf18aa51b83f7a3997cc2e86ae00c3fd6332d31385e98d2c914f1c": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 64 Short term use of",
+      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a"
+    },
+    "study/69s/sentence/1bcce1903f3da0dff889@1bcce1903f3da0dff88911a996d5f7352c0cb0631aa11323c198394a49766ea1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Counseling vitamin D3 in those with",
+      "sha256": "7c5308904a4796be727dc42671f59fffa173dde61e3921ae995af12a21dc80a3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Improvement of older adults sleep hygiene",
+          "sha256": "fc460f3975a08ffb646fce74ac4c507aae8429e4a2d8c8f0a08a0d5ccd5ed24f"
+        }
+      ]
+    },
+    "study/69s/sentence/d140c25ac7c95f2a7e02@d140c25ac7c95f2a7e02b756a63f76d031808f22575ebf729e08ad460ea5cfcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Typical outcomes would include living as",
+      "sha256": "f206890425e2a6272bb821cd797c7a9292169adb321dd521fdad6fb9fd787394"
+    },
+    "study/69s/sentence/5a04e2a7480aae1f8a2a@5a04e2a7480aae1f8a2abcb7b04120467bc04eb009b7b29f2584d8990d5df20c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Because psychological factors are often associated",
+      "sha256": "c82dcce68f78c123d085ac6dbe713f4cc9851c60d898f96eb91c9ad1f3096602"
+    },
+    "study/69s/row/0c453b5b55c2e732b94c@0c453b5b55c2e732b94c82aa2a9aa5465c92c7683d569fd671366a59adeadf96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "While anecdotal reports touted the benefit",
+      "sha256": "4c5e14e842b2ca926e5525a64f28e1186a33991ff0f68df55774583410d6133b"
+    },
+    "study/69s/sentence/95cee8ea8c3c8b6b613a@95cee8ea8c3c8b6b613a02651fedcab98906d19888f0c7b6b0121d7620502c24": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "INTERVENTIONS When reversible or treatable etiologies",
+      "sha256": "6b7af6b558872999f28f1d3764dae2d85950c4ae02102c370cb9fb585f38bb6d"
+    },
+    "study/69s/sentence/ac5f9a0c0e7b6d73c801@ac5f9a0c0e7b6d73c801d48ecd0ef6b6109d4b54c468c723a0222ea67b30bf37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Approaches that have not shown promise",
+      "sha256": "662a67d68af668a5c7efb3908f92ad77596926e849e066b79a2e0a5d9e4a00d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Counseling vitamin D3 in those with",
+          "sha256": "7c5308904a4796be727dc42671f59fffa173dde61e3921ae995af12a21dc80a3"
+        }
+      ]
+    },
+    "study/69s/sentence/9c464618a3f5055d3b3e@9c464618a3f5055d3b3ea5013961f2b19927e13d28b90c8f5f89db28b8303265": {
+      "source": "guidelines/PubMed-38754041-Bower-2024-ASCO-SIO-cancer-fatigue-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Clinicians should recommend exercise CBT mindfulness-based",
+      "sha256": "c847e79d9d88750328b776517a09241341f2214f894a7fb4c333879cc2e2e8dc",
+      "also": [
+        {
+          "source": "guidelines/PubMed-38754041-Bower-2024-ASCO-SIO-cancer-fatigue-guideline-abstract.txt",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "Patients at the end of life",
+          "sha256": "240c6fdc5f1d800730d268dc39a0a4c333cba2ceb1fc23c075a6846684b379b2"
+        }
+      ]
+    },
+    "study/69s/sentence/211b431f6c849fbafe41@211b431f6c849fbafe413cf5e5adf6dd12918d879afac633a3d219171450f376": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Other outcomes may include staying out",
+      "sha256": "3dd28633fa04bedff4252a8ac7e9670050ca6f8bf904cd054a3cdbbd8328bf45"
+    },
+    "study/69s/sentence/03dda2ec7549a3d43cde@03dda2ec7549a3d43cdea346b02df812945aaae2b9bfa68080f850b9f6ab152c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "There is a dearth of evidence",
+      "sha256": "7e6d88a6c345ae0784fa02a612ca65e26154df9eeca2d9e18b89091b6d3a1798",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "The Role of Patient Preference in",
+          "sha256": "9fb14718fa2b1085285296438100b9f9ff5495996afb0789ba473f29f493f921"
+        }
+      ]
+    },
+    "study/69s/sentence/6815e667754630c58f0f@6815e667754630c58f0f7b3c983c0f081c91a923bdd081b34017e5886a87ebe5": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "מתן חמצן רק אם הסטורציה פחות",
+      "sha256": "f1377dd86d6d00b71059ecde7ceb53abcf56b9e00df455d3286ac30a3eae5fea",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סטורציה92",
+          "sha256": "9e012099ce7d4b4b4ca35d4b35aa44205693513db250a3833ee1de7841974003"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "47ד",
+          "sha256": "e14cd42abceb36b24aa43c8ff43c4c804f9389ea162e0f84af6bd759590ed1ec"
+        }
+      ]
+    },
+    "study/69s/sentence/6dbf6eec3b19fdf5d9f1@6dbf6eec3b19fdf5d9f1deda9f1fe61f014087c1067e65fc5ccbb2a427880a48": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "טיפול תוך ורידי ב FUSID IV",
+      "sha256": "efb861df4cef8a6e346e791793e1b371a0abf8e5e00161696f0647d2764d3423",
+      "also": [
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/41f9ef0716c67b35c492@41f9ef0716c67b35c4922ae04511e5eb9bc503ff80d8c324ea83428bdce4f12d": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "מעקב יומי של תפקודי כליה ואלקטרוליטים",
+      "sha256": "2cdc7079a20d3d21b3410c30be9f24f33d71ae9a4b1091128d327ca59596423c",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סירבה דיאליזה ומבקשת לקבל טיפול פליאטיבי",
+          "sha256": "637ebdbd2b3e74677763a710869923dfc765a86555704879ce99c7c47ffc5ce4"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/f1e91b7174659917529d@f1e91b7174659917529db0bb7779dda1f33590ce1fa25231384248f20624c2cc": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "יש צורך ב תישאול יומי לגבי",
+      "sha256": "69d1e963d5a2043709800a8a62ed0b6d3c0c0d81ebd599147f309c08a1dc31af",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "סירבה דיאליזה ומבקשת לקבל טיפול פליאטיבי",
+          "sha256": "637ebdbd2b3e74677763a710869923dfc765a86555704879ce99c7c47ffc5ce4"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/929f2889e5ca0a12607d@929f2889e5ca0a12607d629bec58c44b7212ca25ee34c1b6e9a4d17e1c5e39c9": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "טיפול ב MORPHINE כטיפול הבחירה לכאבים",
+      "sha256": "39a0d05d3816d1aa2aae25eae3f80cb3347b9b24dba493fa3aa79a513ccc75ec",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "בת87 אושפזה עקב אי ספיקת לב",
+          "sha256": "756e39f34c082de3c271778e8f498b86b7eff1ccbedb7137c90cf1a91c806b4b"
+        },
+        {
+          "source": "subspecialty/2021_key.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "46ב",
+          "sha256": "e7f825b32b2a1cf5ae91aa7d80cd98605c7e2bf423f8471588166777e2cead60"
+        }
+      ]
+    },
+    "study/69s/sentence/bae462910d0bfe80f0f6@bae462910d0bfe80f0f600ff7fdc59cbc49e9b9cff30cb3e6ce2665d2169744e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Treatment may include a β-agonist for",
+      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "However most patients will require a",
+          "sha256": "5ae23a1517881f56e2405c067dc9a7aabe705d7551b30fb40104e9cef6b275d3"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 83",
+          "firstSix": "If the patient has pulmonary edema",
+          "sha256": "7f6fc62f01fcf0a6f5db83c59d7f86a2e41320317b06465bf2cda379738bb7fe"
+        }
+      ]
+    },
+    "study/69s/sentence/0744a857b5b86cdc8ef5@0744a857b5b86cdc8ef5876c785a3017a63f537708abfa48c0f8af9dec1c6181": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In addition to mindfulness and relaxation",
+      "sha256": "c1a166a6fa8963b813c538f4034ad7d731cd787177e21260ad63d010c3438e12",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 104",
+          "firstSix": "93 There is no evidence for",
+          "sha256": "d7bb9a0c3768d7d35fa491d2776996bb565b7fe24ed7fce93d52a07998a41708"
+        }
+      ]
+    },
+    "study/69s/sentence/b4a1faaa0cc6f9b69ada@b4a1faaa0cc6f9b69ada82b1f9625fa23b544a933396acc609bae61e236835eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1363",
+          "firstSix": "Fecal impaction must be ruled out",
+          "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 82",
+          "firstSix": "Abdominal and rectal examinations should be",
+          "sha256": "8637eb1ee51666462220048519cd895248688a0b74fcaf5b05db287c5d2d2734"
+        }
+      ]
+    },
+    "study/69s/sentence/8f5e29d44302f463a3df@2d13e473c7b4c2ec9abebc1e3aea8f32d28b9e6ff194d4f1b2c95172bb401c9b": {
+      "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+      "locator": "PDF p. 54",
+      "firstSix": "However because use of the mMRC",
+      "sha256": "2c9c4768f864b0fcb65f9039178002c6ee400d0d575bfdb919a42eaecf668bea"
+    },
+    "study/69s/sentence/ee2140e0f6d0f6b33745@ee2140e0f6d0f6b337456f9fb4feff08f006b3b8e52d95b8baf5b156a886409c": {
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html",
+      "locator": "section: 1.2.83",
+      "firstSix": "Offer pulmonary rehabilitation to all people",
+      "sha256": "c03121132f1073b1bdc31e3cb39fa2adc50a1f53ca8a01931c52d97bea9f1a34"
+    },
+    "study/69s/sentence/205f5e79d2fa26bd70c5@205f5e79d2fa26bd70c5094a30b760eab6f2aaaeb699b5826e7507ee702eb30f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Education regarding the causes of dyspnea",
+      "sha256": "73cf29bb3b6a3177e08a3271bff70e16b7b7abf78b3d2c5d882fd75ff9a24b2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Breathing techniques that can reduce the",
+          "sha256": "4bf1d6ae6f433f4056b92b196f3b66f41598b36b8bfe7e71dbd38fda2212fa42"
+        }
+      ]
+    },
+    "study/69s/sentence/089f11c532b916a8d49f@089f11c532b916a8d49f5e4e3d02652e2b24258e6e58af3b650c54331c09bb2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "In a nationally representative study of",
+      "sha256": "ed35eefec228a1107686593f9f325a3c76876e568a26b505e888cc32d5e3ca15"
+    },
+    "study/69s/sentence/3de6dc56110597be97c2@3de6dc56110597be97c21286b9b15f399c8b3e3ecd248bbbc57b422b94d78bc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "study/69s/sentence/7d58c12f90763f4c9619@7d58c12f90763f4c9619d2bf5295eae3bdf062755af13f4e801f32e9eb6b3d7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Inhaled BD inhaled and systemic corticosteroids",
+      "sha256": "22378fab8403b80df6a135cb516bf358266987cd819a84bd304e39aac7f0b04e"
+    },
+    "study/69s/sentence/6293f98bea4958003e5e@6293f98bea4958003e5ede11211f5978505ef59f69567f6d610ed67812387bdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Inhaled BD inhaled and systemic corticosteroids",
+      "sha256": "22378fab8403b80df6a135cb516bf358266987cd819a84bd304e39aac7f0b04e"
+    },
+    "study/69s/sentence/4547b45afd244166a0cd@4547b45afd244166a0cda731ade6437183fd6a64d1b2b6c4da8ada56ea0e98b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a multisite study of 200",
+      "sha256": "f4df0a62907a6f2b1d44658a562e8cf9c5b2b868822b0e31883ca63a41d28876"
+    },
+    "study/69s/sentence/67b195df1cd0300d1733@67b195df1cd0300d1733f28723eeeca8528c33460d5161c91a0e5d5a20afafeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "A number of studies of opioids",
+      "sha256": "7d04cb650ed9b5ee24e19a154cbc56c8c623aa1b2063a08f0df4f014fc53c58e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "However the findings of reduced dyspnea",
+          "sha256": "02cf77f462d18161226c6b6545f5062aebd93b995fc60de2ed0bbd38e28c3730"
+        }
+      ]
+    },
+    "study/69s/sentence/2673c90902d4822c073f@2673c90902d4822c073fb809ed4cfb28207f55012f25ea2c7aa7e7b241376216": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "In this cohort the most common",
+      "sha256": "cecccd5c95a4c02fa125c2d0570c3a96cf44c88fd4c403943343378e491129bb"
+    },
+    "study/69s/sentence/6ebab487b853456017c5@6ebab487b853456017c5599f54d7cceb21b807a4f19cdd05494479677df93c83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "The most appropriate measure of shortness",
+      "sha256": "3584f63dfcceff76a0c395a5e0047c0bd7f696ec63e994e5cbfc6fbd2163035a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "They should be considered alongside pharmacologic",
+          "sha256": "bf548464799139b26a7382093dfbcd3e80621c5e97e0a1de49404622dbf528ac"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In a study of nasal cannula",
+          "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+        }
+      ]
+    },
+    "study/69s/sentence/dcc7714cdbda763e3745@dcc7714cdbda763e3745fef3cafa10cb0e09c7bbfd957b017bccf16c7e472f15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Likewise in a subset of patients",
+      "sha256": "eccb8ba4d0c6847f23e96319a47219a70be97d80a38b3e212cdeee24798281b7"
+    },
+    "study/69s/sentence/2a5ffb00aa9ca968e7ba@2a5ffb00aa9ca968e7ba694446a4a6f64d1a5da620029839982e41470046c440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "Recent RCTs suggest chronic NPPV can",
+      "sha256": "88db6618a9b8a29d8569a2b37dae32b1ea3e242972c2c0d50eabea712eb11611"
+    },
+    "study/69s/sentence/bd19e6c757aa912821bf@bd19e6c757aa912821bf1120054c94302ba4ca9f22a6a714177cbda62261665a": {
+      "source": "guidelines/NICE-NG31-care-of-dying-adults-last-days-recommendations.html",
+      "locator": "section: 1.1.4",
+      "firstSix": "Avoid undertaking investigations that are unlikely",
+      "sha256": "0923341d3b7bbb20a4cb1e27e9af2788e79785038cc5e3b128062eb088c7534f"
+    },
+    "study/69s/sentence/ff6a0afeb5316b28012c@ff6a0afeb5316b28012c2bd5502ebe644bb1262e60c034e2b9661ff9abe5acb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A number of physical conditions are",
+      "sha256": "8e47756835ea469864f801aca51b5fc010a2a0423732d278ddfaec2bd798e4d4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Fatigue may be a silent harbinger",
+          "sha256": "41c6cfd7084ddb21bbf986342a757d79ccae078f6874fe2a372dd3efa37167c4"
+        }
+      ]
+    },
+    "study/69s/sentence/4ded98b71995b8e4c55e@4ded98b71995b8e4c55ef5c34ba340f267bb0ab61a8a79f6668676cf0c1d12a0": {
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html",
+      "locator": "section: 1.2.83",
+      "firstSix": "Pulmonary rehabilitation is not suitable for",
+      "sha256": "337ccbb6d110b87024fd55ad965ebc26b7b5db6719c4ae940d6399095974c3b8"
+    },
+    "study/69s/sentence/ff6ce0a84bb7536f14bd@ff6ce0a84bb7536f14bd185d4fb927f697d584fc459dc967a2ccc28afa9e884a": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "Low-dose opioids reduce the sensitivity of",
+      "sha256": "ad376eff33d04d2e5e74a433af3db9cc1ade9f6ea65449cd4654358a6184b3cd"
+    },
+    "study/69s/sentence/8e21999ad757edbe0fe7@8e21999ad757edbe0fe7e8f157d24028a0d4a29acb7d85185167832f6c33d172": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "Importantly also although benzodiazepines may afford",
+      "sha256": "40c27c2d45df9de724d91c13ba7a77cd00ff10382b4561d0b2e8bf6e4c2003c6",
+      "also": [
+        {
+          "source": "guidelines/GOLD-2027-Report-COPD-v1.1-20Nov2026.pdf",
+          "locator": "PDF p. 104",
+          "firstSix": "93 There is no evidence for",
+          "sha256": "d7bb9a0c3768d7d35fa491d2776996bb565b7fe24ed7fce93d52a07998a41708"
+        }
+      ]
+    },
+    "study/69s/sentence/b971ebcb49e5e5c20992@b971ebcb49e5e5c20992d54f48fe035081009133df59e71409ec0c5065586128": {
+      "source": "Harrison 22e",
+      "locator": "p. 83",
+      "firstSix": "If the patient has pulmonary edema",
+      "sha256": "7f6fc62f01fcf0a6f5db83c59d7f86a2e41320317b06465bf2cda379738bb7fe",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1182",
+          "firstSix": "Diuretics Diuretics are the most effective",
+          "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf"
+        }
+      ]
+    },
+    "study/69s/sentence/cf73477525b590dd1333@cf73477525b590dd13332aaabbd79e6213d65b124f414237a25b5d1b16064ea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Hypogonadism is a less common cause",
+      "sha256": "f1ed49a4232b54079cc3cbb222f876cf00eb31ab6a96622372266c5ffe84509e"
+    },
+    "study/69s/sentence/294a4e7c24c7b1ab0265@294a4e7c24c7b1ab0265697df7cd72e98a5681985db90cb5b417d4ecbe470665": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Nonpharmacologic approaches that can be helpful",
+      "sha256": "4e447f95b474f57dd0c0241130f40638ffc22caabae6a5de1ad2757ac6566c1c"
+    },
+    "study/69s/sentence/0ba38ad09ac1f1d85956@45a84f1fa5358c44ff5aab019584662e34b5826f3997cf75f50fad3ab76329c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "identified older adults with a one",
+      "sha256": "d5ecb0a4e900a761d71659ffcf62d2feec090eb64e99c11b8341463a7bd4f19b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1072",
+          "firstSix": "In a study of 492 older",
+          "sha256": "515a7d147b48567787f8455f69e26e67941a39c6a2c51f9edd3f59e1b7a186ca"
+        }
+      ]
+    },
+    "study/69s/sentence/8da4f8fa43f818eebea0@8da4f8fa43f818eebea0c5593dfffa0e700c6dbb4e899ff8000ade2365d57fd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "In the case of fatigue other",
+      "sha256": "69ec19cbb3b746b777dded7508382af3928a81f02d6418bdd952bea54f9d06bc"
+    },
+    "study/69s/sentence/0efa4ff4e7ea396063a8@0efa4ff4e7ea396063a83474abe0265da490b84ff717ed9d93d7b166ffb1ade7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "The presence of bothersome symptoms in",
+      "sha256": "b38a48f5e20e43eb92cca6bacdaa2f55b8c6aa76e020d6921b856a44e46e2cda",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1071",
+          "firstSix": "Screening for common symptoms should be",
+          "sha256": "61f9cb36f16f6551aaf2c9dfb07fcddcd755b7acd0181df104ceac8ff1cc0f2c"
+        }
+      ]
+    },
+    "study/69s/sentence/8679c366f2fc931e6526@8679c366f2fc931e6526741b2cbaafd3aa4c145511095919c719a4d5fae7b88a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "For those with cognitive impairment opioids",
+      "sha256": "22a4f2f720e6f3f8eb01b16c257f482c32c3226eb114a338e9d638cfbb352000"
+    },
+    "study/69s/sentence/04b072f180425d23e1a9@04b072f180425d23e1a9b86db6452237b9c8183bfa93b33a3cf4cd3ad0463101": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "As COPD progresses and patients near",
+      "sha256": "585b58d69e3f0ba42db03f7865b09fb74a83b40e01f82345c97973bcb984e124",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "In this setting intravenous or subcutaneous",
+          "sha256": "adcbd038aa36739a99828a441ad77d3da39a97a82dcbe35a5bf1c2a8c0e6d500"
+        }
+      ]
+    },
+    "study/69s/sentence/1c9d0fa0d3f3f786f349@1c9d0fa0d3f3f786f3490e2a7c86011fd1753f58d9bd6d8eed85ffdd5bdfd9aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A number of physical conditions are",
+      "sha256": "8e47756835ea469864f801aca51b5fc010a2a0423732d278ddfaec2bd798e4d4"
+    },
+    "study/69s/row/44a8f1a5a18bd91bc434@44a8f1a5a18bd91bc434a2dff1d9a13623f63f31ffb68c71c5672c1bcf20abdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Approaches that have not shown promise",
+      "sha256": "662a67d68af668a5c7efb3908f92ad77596926e849e066b79a2e0a5d9e4a00d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Management of Fatigue Very few studies",
+          "sha256": "03c57f43906203ccb5edae9210d5b1b321ee29f022a17f3e368277d0e0cbc3e0"
+        }
+      ]
+    },
+    "study/69s/sentence/04ae8da056164fe1fb83@04ae8da056164fe1fb83dca6392b6e1bc720fa4b580f756ef9a592eb7c13fc5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "Multicomponent interventions that rely on nonpharmacologic",
+      "sha256": "bab148192db8ee6c3205a0d875344e7e68f755c9d6560d86ec4ff565320a9a9c"
+    },
+    "study/69s/sentence/12c23ffbc50218670798@12c23ffbc50218670798cba321879e48c8523ee77bf719895cfa616bdab75542": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "Contraindications to NPPV include cardiorespiratory arrest",
+      "sha256": "2b0f7b77d0265a73991d992424ebe1f7cde29be1ee93caaabbce4a5cb4852fc8"
+    },
+    "study/69s/sentence/460effb9c5c9e837259f@460effb9c5c9e837259f4422cd3632f0bc4c16a7ee1db73ac440a445efec8266": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Sleep characteristics and medications should be",
+      "sha256": "a31441d4082587556b499e56c281aaca8d69859e202e0410018a28914c8b221d"
+    },
+    "study/69s/sentence/9cf214b8392ac08139cf@9cf214b8392ac08139cf4e615d705c7b8cd63898828e7ec74d99575c4ac66bb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "However a number of patients had",
+      "sha256": "e3843f5a489e78a21f1ee0f3c488fa16faf257e424b2f5bc12880e52a1793414",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "In a study of predominantly older",
+          "sha256": "a3b9cae4e4da0fcd766b6d0a5a813198c3150e62c655aae71dc9f3e61283f613"
+        }
+      ]
+    },
+    "study/69s/sentence/9ac94c8f1430d0edbda0@9ac94c8f1430d0edbda0ddaa0dcfa7b9d8a47788ae96c998d2191edac17009e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "For some patients decreased mental functioning",
+      "sha256": "88d84e1b5cb85b4939f7dcc5ac5b408928de7f72d98f9d505ee3e97b1d15981f"
+    },
+    "study/69s/sentence/6ac5167dbb7321b9c916@6ac5167dbb7321b9c91614970da06439bebcebecd89baaa49215db5ec77f6a4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Some individuals prefer to make the",
+      "sha256": "ad6e03f9f86e76820677e9cf9d9cb982ee854ed5631b1c6b39c60af8c87b0219",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "In either instance most individuals want",
+          "sha256": "acdd7cfbd50b6bebe192da0cd317bbade120cdf2c5851a20d348dc5f1a66ad30"
+        }
+      ]
+    },
+    "study/69s/sentence/c2aadc82ed7fc561a747@c2aadc82ed7fc561a747d476d06a26ed04359ddecf611b21901293e80bc61051": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "For this reason pharmacologic management of",
+      "sha256": "6134483e23880720a93b3543b2cee7be1967d33ab453d6daadf50d0bdf31849b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "Then the clinician can develop a",
+          "sha256": "3dddc8e13c22c32c8596b275f4b1d355bbbe89b5920f22e52131a93dea51984f"
+        }
+      ]
+    },
+    "study/69s/sentence/a69624bdda33fb105b03@a69624bdda33fb105b03a608a19969b49fd54ddbb3d0b83b61eb7d63d24f6393": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Other outcomes may include staying out",
+      "sha256": "3dd28633fa04bedff4252a8ac7e9670050ca6f8bf904cd054a3cdbbd8328bf45"
+    },
+    "study/69s/row/d4e7d9c69576fa6bb189@d4e7d9c69576fa6bb189d0aabad5e295fdf9e2a6a4ea52fe079fc5f707b024fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Approaches that have not shown promise",
+      "sha256": "662a67d68af668a5c7efb3908f92ad77596926e849e066b79a2e0a5d9e4a00d7"
+    },
+    "study/69s/sentence/3652ea6caed951a77bab@3652ea6caed951a77bab879ba7de4e8f9db80a66226fd56d4c4896349b1306e5": {
+      "source": "guidelines/PubMed-36413230-Ekstrom-2022-JAMA-BEAMS-ER-morphine-COPD-breathlessness-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Among people with COPD and severe",
+      "sha256": "cd49e31011ad4a8de4f052cddfd511956da065a6fd415d9b54a29d1972222041"
+    },
+    "study/69s/sentence/9baf827f898b96151c45@9baf827f898b96151c45ec3091a8abca94b1ca922e11693957f0da10a7aefa84": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "ecca3bad663f76a4448c793ce4f24b4be1deabf115aa4f2f228a8d071d8eb31e",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 5",
+          "firstSix": "Moderate Strong Opioids Benzodiazepines Increased risk",
+          "sha256": "5f974b4f8e40fd1f5f042c85403edf64f092f6f69be742fab7c5b1889c87ffc0"
+        },
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: INTENT OF CRITERIA",
+          "firstSix": "The criteria are intended to support",
+          "sha256": "3e74f9c80f23e690bdc8b190703fca11f0ec98e1fb5d2bd9b47b06c3269251be"
+        }
+      ]
+    },
+    "study/69s/sentence/9ad4c5ef1879179cb323@9ad4c5ef1879179cb3239304176044d11d5ee0bea5d5d220559d7811750fee1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Brief Fatigue Inventory a nine-item",
+      "sha256": "a5f0b1bd9f2ba567a7d728cb13ac696b6b3ee13a49f0f1ea6474b9608a53e629"
+    },
+    "study/69s/sentence/26920f7a83fcb7fc2048@26920f7a83fcb7fc2048f951359d32655ec4891bd49effa3374503cde320a67f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "The Memorial Symptom Assessment Scale MSAS",
+      "sha256": "35dfcce2f832f628cd7e3826a686f37a05a42da985cb87b94ec4ba9b8f5413ae"
+    },
+    "study/69s/sentence/f8ea1ab57922cdcf4600@f8ea1ab57922cdcf4600a23a4f13a3e6abedff4af59e5ccc79daff4199d12b56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "First published in the 1950s the",
+      "sha256": "710eb3bf19e1b4b9bb2377ead1af080fb07398c4965285c5699175594efdb1c2"
+    },
+    "study/69s/sentence/d5b02516a7e39b53b86f@d5b02516a7e39b53b86fcef8e3afe435322f8e285948f40b59f1b24f97c3325d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Unfortunately many of these studies use",
+      "sha256": "f217a8185e8e85e37a925b827d7095b2a21cf058689dcbd38d7a9a21ae7766a2",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Morphine-3-glucoronide builds up in renal insufficiency",
+          "sha256": "6261d88e34ad4cf434fc721d53386be6bcc58ece8ccc67963cd7e5581b6f8cda"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 386",
+          "firstSix": "Metabolite morphine 6-glucuronide elimination is impaired",
+          "sha256": "0c863639918c957cbd22dd0822c607283475891365a50e82ea66469eb163183a"
+        }
+      ]
+    },
+    "study/69s/sentence/88f036dae1bc56ef8dd9@88f036dae1bc56ef8dd9903ea9f69bf6931cf388aeaa83a099089549f1e3a36c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A more comprehensive assessment of fatigue",
+      "sha256": "bd5f4e72cb026c142d7c617df131175a9e2bb138381cdfb91f9f58212c2c347d"
+    },
+    "study/69s/sentence/de7278f9d6e4fc908cd8@de7278f9d6e4fc908cd84bf3b3a22f020b9100574cbdc541b2864f8a8f8d4b57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A more comprehensive assessment of fatigue",
+      "sha256": "bd5f4e72cb026c142d7c617df131175a9e2bb138381cdfb91f9f58212c2c347d"
+    },
+    "study/69s/sentence/c79322ce431c982d4c80@c79322ce431c982d4c803d9035782837252e956891592fe22ad2c40760d9c46d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Findings from the history and physical",
+      "sha256": "ed4dac41e712b554cf20ef9c71a90daf272b9e7bf34a9da45b2098b5ab649cdc"
+    },
+    "study/69s/sentence/8ef154d64cb88345bf8b@8ef154d64cb88345bf8b828051ffb54df110ef5148d4f5f9f7af34bebe2c94ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 268",
+      "firstSix": "The Modified Medical Research Council Dyspnea",
+      "sha256": "8fecd420e7713494d62196970ca57bc17f6663689a0637c93fca084f3c090828",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 268",
+          "firstSix": "exercise 1 Shortness of breath walking",
+          "sha256": "3dbb039c87d28cdf599cf025dff508f5d693c6efee1404b3c13719e89aa4d70c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "DEGREE OF BREATHLESSNESS 1 Not troubled",
+          "sha256": "f9ffaee009664ddb91abfab9316b3b4a529352140917527e2f75b69c357904af"
+        }
+      ]
+    },
+    "study/69s/sentence/9293780c077a95bae0d9@9293780c077a95bae0d9f468d1262cdc0fe04cb9d9bcebe5d0dbc8d361b1d0a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "Contraindications to NPPV include cardiorespiratory arrest",
+      "sha256": "2b0f7b77d0265a73991d992424ebe1f7cde29be1ee93caaabbce4a5cb4852fc8"
+    },
+    "study/69s/sentence/aec9cd92543866d1515e@aec9cd92543866d1515e88627bfa3f2134e278749c47dc840e39117e0ace023c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "At approximately 5 months prior to",
+      "sha256": "ada52a8b031f552acb5a4202c8ec81322437c214439c8fbece41bd3048ba9076",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1071",
+          "firstSix": "Among 754 older adults in their",
+          "sha256": "37eb55e49bffd5ed323333a953fda714cbf046f55f2e3c2ca7d2f9b5f65ce761"
+        }
+      ]
+    },
+    "study/69s/sentence/0276bfe2b6f19e79f971@0276bfe2b6f19e79f9710253c4e4662b6c21f8480f9b4a35ad1041e089a2df5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Nonpharmacologic approaches that can be helpful",
+      "sha256": "4e447f95b474f57dd0c0241130f40638ffc22caabae6a5de1ad2757ac6566c1c"
+    },
+    "study/69s/sentence/aa3e7b30b25619f9ef54@aa3e7b30b25619f9ef542fa6c3df70a0533ee1cf83d69813f023259712fe27ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+      "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "They should be considered alongside pharmacologic",
+          "sha256": "bf548464799139b26a7382093dfbcd3e80621c5e97e0a1de49404622dbf528ac"
+        }
+      ]
+    },
+    "study/69s/sentence/3968d32b4dee77800d5b@3968d32b4dee77800d5b18012f5898493dbed3bd7784d57c6b96882dcf7368f9": {
+      "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Dyspnoea decreased more rapidly in the",
+      "sha256": "5bbb2210d0a94b43663e8bd3fdc6978ba5ce801e759a5261f974ce5626ab69dd"
+    },
+    "study/69s/sentence/54cb51ac7d3613766779@54cb51ac7d361376677970ff27f1e6022f61362e2de371cc6a55aa33c3fdef79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Physiologic mechanisms of dyspnea often fall",
+      "sha256": "c8e356586d8f260642129929d7b18e2c50d543ba229564962cb5f1fa7fe79abb"
+    },
+    "study/69s/row/33f29af95972b5b9d284@33f29af95972b5b9d2845ee934253ca32f646a6edbd22383f5c19f466a3e40d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Approaches that have not shown promise",
+      "sha256": "662a67d68af668a5c7efb3908f92ad77596926e849e066b79a2e0a5d9e4a00d7"
+    },
+    "study/69s/sentence/58fae0df7b649b86a82e@58fae0df7b649b86a82e3113c29c74223db3f21ddf37d45ef0294f73332fc2a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Pharmacologic treatment for dyspnea should first",
+      "sha256": "6568c3520fab9f6fbee69f472ee5586fcdaa36fb5b01bf26cf2265dd13816ffc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with refractory dyspnea opioids",
+          "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+        }
+      ]
+    },
+    "study/69s/sentence/4079c3ceb6819aeb5af1@4079c3ceb6819aeb5af18bc8202e4c1fed08c39a71ac89fd21a68f2ddddfe03d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Because the evidence base for symptom",
+      "sha256": "a3711fc42337b577b8b1472da81dc96512216ba58b13ca899b9ef81e722cc1d7"
+    },
+    "study/69s/row/38006023fbbc6918b8b8@38006023fbbc6918b8b8a8aaf9e9e879aa31e2225a609fcc548e589fcd1d1d28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Physiologic mechanisms of dyspnea often fall",
+      "sha256": "c8e356586d8f260642129929d7b18e2c50d543ba229564962cb5f1fa7fe79abb"
+    },
+    "study/69s/row/031b566d8b978f9d7c64@402882c3cedac486ac946c85ea006f761f9c5c606d1b920b8a55ed55b8dcfb62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Counseling vitamin D3 in those with",
+      "sha256": "7c5308904a4796be727dc42671f59fffa173dde61e3921ae995af12a21dc80a3"
+    },
+    "study/69s/sentence/82b431ce1c15231cbcce@82b431ce1c15231cbcce62caab33ac03081de8e100874cae1af3acef03f97b5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1263",
+      "firstSix": "Dyspnea 94 Blowing fan/air See Table",
+      "sha256": "ef11833f6f57b650d6e6ebbac32b9a751aade62b6c9888650efaac1dec597298",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "Constipation cognitive impairment somnolence and delirium",
+          "sha256": "d38d441114d714bad4886dc7fa413c6d6c275f6841300b6d11a00fc722c0b89f"
+        }
+      ]
+    },
+    "study/69s/sentence/5a2f3f0e049c5fec862a@5a2f3f0e049c5fec862a6bdc2be1c82750f9d2f9fd653f32ccd3a22dc5ae053f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "A more comprehensive assessment of fatigue",
+      "sha256": "bd5f4e72cb026c142d7c617df131175a9e2bb138381cdfb91f9f58212c2c347d"
+    },
+    "study/69s/sentence/0584fba19ef909fc765a@0584fba19ef909fc765a0e276ced20feab6d3d0018364504e6659fe244fad2cb": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 13 In patients whose dyspnea",
+      "sha256": "91d979dbce151a20c8fd720e0c05360c461e8133a0890722e2d2410a8dc367e7",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Lorazepam 0.5 1 mg may be",
+          "sha256": "660a40d1d0246d25b179706420286fa80a0c69da47f9d26aeac278bc8cd83a36"
+        },
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Clinical Question 7 Use Dosing and",
+          "sha256": "1ae1e9414e1501d77302d3b93b8bc3dbaf09a07783e41b87a093b378ec82be24"
+        }
+      ]
+    },
+    "study/69s/sentence/548bc9fe48d506241daa@548bc9fe48d506241daa928333060fabc7494b523826b9a74becbc47d832677e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "While antidepressants may be beneficial antidepressants",
+      "sha256": "868dee5952885246b7c0b2d8f97bd877e94219b3090cf04b8dca6fabc2b74d19",
+      "also": [
+        {
+          "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+          "locator": "section: RECOMMENDATIONS",
+          "firstSix": "When addressing both fatigue and depression",
+          "sha256": "b67f5c66ee9fa441bf562035c3e3d976afa4215c2cf48f199bfbb393d58f5df3"
+        }
+      ]
+    },
+    "study/69s/sentence/7dde6b6dc033ac564de6@7dde6b6dc033ac564de6597c40d5be6c556fac9c67906b8b32ffbc83a558e6e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "The risk of respiratory failure also",
+      "sha256": "5bf7f1a127221a03299203230dac8d74282d509a27db7d815827f9bd70ae985d"
+    },
+    "study/69s/sentence/8c3e8b9958f93709e93d@8c3e8b9958f93709e93d0233a99da959e5a91ffd4bb86eebfd795d19d5e40487": {
+      "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "11 11 patients in the NIV",
+      "sha256": "e2a1ee1889632eb88cd83b3193160ecbd8505e76d60065ef1970676763699129",
+      "also": [
+        {
+          "source": "guidelines/PubMed-23406914-Nava-2013-LancetOncol-palliative-NIV-solid-tumours-abstract.txt",
+          "locator": "section: FINDINGS",
+          "firstSix": "Adverse events leading to NIV discontinuation",
+          "sha256": "3ec239e1c5409ec21e0235e94df40623850bde41c54a5fdbc987a302c91dcfda"
+        }
+      ]
+    },
+    "study/69s/row/d1fc2375430efe50512e@77a29838d050d1cca624f33afcf7f957b3200c6618dd7d9a23164927da38dca5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        }
+      ]
+    },
+    "study/69s/row/d1fc2375430efe50512e@8f687c9f65cdfa794cb9f13e3565593e56e6372ecd7f35ec6c979a62f7c551f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "study/69s/sentence/2d40553599d17d3ec67e@2d40553599d17d3ec67e4f3fa34fa3020877ec7e03202b27f22bbe7bff944c5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "Subsequent studies have not reported data",
+      "sha256": "cb7ae81424fb1b3873960b4c7e2f698b261336d0e2b1c8263a0c4ed610e62708",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "Morphine-3-glucoronide builds up in renal insufficiency",
+          "sha256": "6261d88e34ad4cf434fc721d53386be6bcc58ece8ccc67963cd7e5581b6f8cda"
+        }
+      ]
+    },
+    "study/69s/row/d1fc2375430efe50512e@51708c13b54c0595123c29127c002a270a03c0987e3e0fbee60827039e702aa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "LTOT worn more than 16 hours",
+      "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In patients with COPD and hypoxia",
+          "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892"
+        }
+      ]
+    },
+    "study/69s/sentence/5f23fef44e6d94c04766@5f23fef44e6d94c04766dd52ce6a5c56863401b5e614ef8fbcd6139b04ab2d90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1363",
+          "firstSix": "Fecal impaction must be ruled out",
+          "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12"
+        }
+      ]
+    },
+    "study/69s/sentence/c3a25acf25d888ea6637@c3a25acf25d888ea66379664271124bf1515fce47ac4e5e8799a0f427a1e3041": {
+      "source": "guidelines/NICE-NG115-COPD-in-adults-recommendations.html",
+      "locator": "section: 1.2.83",
+      "firstSix": "Offer pulmonary rehabilitation to all people",
+      "sha256": "c03121132f1073b1bdc31e3cb39fa2adc50a1f53ca8a01931c52d97bea9f1a34"
+    },
+    "study/69s/sentence/690faf683eb4b4f79e2a@690faf683eb4b4f79e2a8bee923c5ee0a8a0a4598d7fe11058f7f27cc65e6908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with COPD and hypoxia",
+      "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "In a study of nasal cannula",
+          "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+        }
+      ]
+    },
+    "study/69s/row/8f9eac9368e71f922320@0b202e16f6a172a9694e1373057e2c46685f561f487b1a0a45e534a19af4b800": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 64 Short term use of",
+      "sha256": "da972988f8a7ea21ed5d3d926755265ea3fe911c504b03b2754a780d210d295a"
+    },
+    "study/69s/row/031b566d8b978f9d7c64@6c3196de7dbdf353da5216e09182090167f23d90a69c573df5e136d06b6101e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "Counseling vitamin D3 in those with",
+      "sha256": "7c5308904a4796be727dc42671f59fffa173dde61e3921ae995af12a21dc80a3"
+    },
+    "study/69s/row/9c4da7b1ca4145b94cd8@9bc8be5ff05575638e6e7ed907c6e15746aa71b6d9a305d556169089f304ead3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "study/69s/row/df932004f356bf63138f@d146974e7aaa536254414b158c758959864ced2da834eff7597a9b912a21bea2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20816546-Abernethy-2010-Lancet-palliative-oxygen-vs-room-air-abstract.txt",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "Since oxygen delivered by a nasal",
+          "sha256": "111b5d5bd60082d8522917de04915292683250b56cedcdda92ecbb30206461f8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1264",
+          "firstSix": "including use of a fan or",
+          "sha256": "543dda79199f74e035cfc3b6bafdcd2a3887e18e40d4266df834776ae6f05535"
+        }
+      ]
+    },
+    "study/69s/sentence/245ae7c2cab00aab31f9@245ae7c2cab00aab31f9eb0ad45d1562952c7d558a10163ca0d6013f2c229e74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Consider an 86-year-old man with advanced",
+      "sha256": "80dfb58ebd078d6d13bb34786c943a924d6187149f4befa64c7960f8587bda07",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "He wants to live a few",
+          "sha256": "214599930916ab1a2942318df4c8fe17b6e3eaff32ca08191724b39f1d2ffd0c"
+        }
+      ]
+    },
+    "study/69s/row/0001955de3946fbbc635@68ce975f6d6869b218963f80a3b85784f3fda39ccb4eacc05db89137b268e443": {
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "locator": "p. 1256",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a",
+      "source": "Hazzard 8e"
+    },
+    "study/69s/sentence/02eb00155b2f4ca127fe@02eb00155b2f4ca127fee0c102568040fa3f5a4619da9895d802955baeee436c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "He expresses immediate profound relief of",
+      "sha256": "d15a352fad8071513638e2857e801ffba425a1fb9c1d92bd2d0914c69b1a00a1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "He agrees to try BiPAP while",
+          "sha256": "694cfc7e74364b82c65be093a398525297c799c7b4531d5fb615f346093c7eed"
+        }
+      ]
+    },
+    "study/69s/sentence/75352ec8aaba5da973c9@75352ec8aaba5da973c9202dd425a1a839fc9474a508479732aee77cabf4814a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1072",
+      "firstSix": "Dry mouth 54 Pain 39 Anorexia",
+      "sha256": "17f1c9790ae8c8b5fe55d163f1cf2f3ef06fa27c806c2be47bd8188721e1a5e3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1072",
+          "firstSix": "Top three most common in rank",
+          "sha256": "ebadaede05da9c6944d4d1506ef263e49981a25e04496ca18b0009a9c74dcba7"
+        }
+      ]
+    },
+    "study/69s/row/50c9cee6cab36d18b5e3@c0d06c93b3068fb3d52fd11b9efad9f6b2a069b5c9591970bf7f3c1879cd8b30": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Chronic Obstructive Pulmonary Disease",
+      "firstSix": "In adults with chronic obstructive pulmonary",
+      "sha256": "0faf9e8884d159d2977246b7e0bb5bc643ebbad903977136b78110d1155e61f0"
+    },
+    "study/69s/sentence/d92db7d362f85b32c6fc@d92db7d362f85b32c6fcb91740cc358f8a79297ab7f12098cf19ee3898a84163": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "Optimal decisions regarding symptom management require",
+      "sha256": "722f2dbbd2754099ac6620ffbb1e6c34ac691bb8b58c537d0b5d8f8634e3f375"
+    },
+    "study/69s/row/4548ac6becdc9dbe5657@4548ac6becdc9dbe5657bc60b10c20b1f6858400828763ebd36136ea18345072": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1433",
+      "firstSix": "Steroids have been found to be",
+      "sha256": "dd13f365d78bcdb9a57bec15eb36012ed7df813da7a2f3a3c3f2d204b06ce80e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "In older adults with known cardiovascular",
+          "sha256": "1e38d1bf086bfbc14bb0b20dce0efcd905f904d54c6a73aab7fdd1696a5f2b99"
+        },
+        {
+          "source": "hams/Hams8e-ch14-Palliative-Care.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "Assessing and Treating Pain in Older",
+          "sha256": "aabe9f1b4e73679b08b8d239e2fa225b690371f5b8bf5b27d6e8bca60f5e2f4c"
+        }
+      ]
+    },
+    "study/69s/sentence/f7654224c31935baad79@f7654224c31935baad79270b389ae484d10fad27ab0da7a909c34e8c57d98d3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Treatment may include a β-agonist for",
+      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 83",
+          "firstSix": "If the patient has a history",
+          "sha256": "98acd2a6c14d8a78bf1c19a14d5b93f2853cebd852989c2607918effe573b598"
+        }
+      ]
+    },
+    "study/69s/sentence/f4567e3d3618fc3ed6d7@f4567e3d3618fc3ed6d7d68f1acd30ac895f985b1a2ad5261b4145ecfd1dc6ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1173",
+      "firstSix": "The classic signs of heart failure",
+      "sha256": "12b9c8cad5ef0241c377024257451d53c32d83c973b3d616fb060812295630ca",
+      "also": [
+        {
+          "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "Table 6 Symptoms and signs typical",
+          "sha256": "3d99548455d7f101e50e0415514486e6049a33b619136ebf8676b127bc2e540d"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1177",
+          "firstSix": "Self-management of diuretic dosage based on",
+          "sha256": "d326510403c96d25f53072815d3db5df9f78e8786b4b61f99494f60ebdb1fe56"
+        }
+      ]
+    },
+    "study/69s/sentence/ea39b01aebeb688d5b8a@ea39b01aebeb688d5b8a52a0440dd53097decdfc80a6032f658d340b3bed0656": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "For patients with concomitant hypercapnia noninvasive",
+      "sha256": "ff0a409842f688349e1c1be6e7e795482eb8a8f483864c4c91d3425c43447fab",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1257",
+          "firstSix": "Contraindications to NPPV include cardiorespiratory arrest",
+          "sha256": "2b0f7b77d0265a73991d992424ebe1f7cde29be1ee93caaabbce4a5cb4852fc8"
+        }
+      ]
+    },
+    "study/69s/row/df932004f356bf63138f@9f55bca7417bdf46875dcf4a33efaeec0f54a49212ed810644be3491f66349a3": {
+      "source": "guidelines/PubMed-20816546-Abernethy-2010-Lancet-palliative-oxygen-vs-room-air-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Since oxygen delivered by a nasal",
+      "sha256": "111b5d5bd60082d8522917de04915292683250b56cedcdda92ecbb30206461f8",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Management of dyspnea in palliative care",
+          "sha256": "84609f2565957b1bc1d066174b9d1329cd7638602c189eac0faf5c45acebe580"
+        }
+      ]
+    },
+    "study/69s/sentence/5c3ca3480a99d8604391@5c3ca3480a99d86043913a72f6cf6c88159111754c83fc581290eadf2502c709": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Management of dyspnea in palliative care",
+      "sha256": "84609f2565957b1bc1d066174b9d1329cd7638602c189eac0faf5c45acebe580",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "However clinical symptoms should be considered",
+          "sha256": "616a48d3e4322da55711495e5e3d3acbbff261afb89ea2539f8439cef9c8741d"
+        },
+        {
+          "source": "guidelines/PubMed-20816546-Abernethy-2010-Lancet-palliative-oxygen-vs-room-air-abstract.txt",
+          "locator": "section: INTERPRETATION",
+          "firstSix": "Since oxygen delivered by a nasal",
+          "sha256": "111b5d5bd60082d8522917de04915292683250b56cedcdda92ecbb30206461f8"
+        }
+      ]
+    },
+    "study/69s/row/0001955de3946fbbc635@5473d0d5cad7f4c93c35b75580fa9025e186503d66f817e28c9475d041fbfcb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1256",
+      "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
+      "sha256": "f67c3351c7fde0e3f849c46fd4c9175064ce631971e066f82b256ff6e1145b6a"
+    },
+    "study/69s/row/1c3dc169373b5767c297@9fc8d23896a35d384da796e1c525e3dbd06a4f0a64798e78cc5313bdccda8352": {
+      "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+      "locator": "section: Methods",
+      "firstSix": "We defined severe exertional hypoxemia as",
+      "sha256": "17057750fdb098477d9088f4a305d6e47bbdc729bef3336c43bce56b23d7c23e",
+      "also": [
+        {
+          "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+          "locator": "section: Chronic Obstructive Pulmonary Disease",
+          "firstSix": "Moderate hypoxemia is defined as an",
+          "sha256": "f5cc92fea05d05220d67daeaf0af32a2b4db51edfbce50e1927d226a79990c79"
+        },
+        {
+          "source": "guidelines/PMC7667898-Jacobs-2020-ATS-home-oxygen-chronic-lung-disease-guideline-fulltext.xml",
+          "locator": "section: Interstitial Lung Disease",
+          "firstSix": "For adults with interstitial lung disease",
+          "sha256": "325ce93b8b0f9b3fbb285e61e190aa3930fe214a10da283a1a989bb789fb4006"
+        }
+      ]
+    },
+    "study/69s/row/03e2dace5553f91ebbeb@014011ed1a31ba2103f17548f05a4371cfa9f320881b56c2e658392c63f471dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "In a study of predominantly older",
+      "sha256": "a3b9cae4e4da0fcd766b6d0a5a813198c3150e62c655aae71dc9f3e61283f613",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "A recent within-person crossover trial cast",
+          "sha256": "aa63cbb8752dfa95c44b4fc55cd9cce8fed2a30b3966d3216cd592cab8256b7e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Among 43 participants who alternated between",
+          "sha256": "f6c2d1d9b9f0493a89f2dcd8d4cc3cf9734aa9ac25b64b7bdd124e3e22d536d3"
+        }
+      ]
+    },
+    "study/69s/sentence/fc11a18851fa5e10c155@fc11a18851fa5e10c155540a5fd167ea6d27c0fb240456b914cd8f53d8a7502e": {
+      "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+      "locator": "section: Guideline Recommendations and Explanations",
+      "firstSix": "Recommendation 16 Standard oxygen therapy is",
+      "sha256": "9f6ed3d257bb47ce17c764f915f1502c810cb8d83b70cddb132bfa37c4670181",
+      "also": [
+        {
+          "source": "guidelines/PMC13613248-2026-end-of-life-palliative-medication-guideline-fulltext.xml",
+          "locator": "section: Guideline Recommendations and Explanations",
+          "firstSix": "Routine oxygen therapy is not recommended",
+          "sha256": "b227d8e75dc00733f994c18dd8b715796c0601614a783b545ea81511a3f1d6b7"
+        }
+      ]
+    },
+    "study/69s/sentence/81b6d3c090f2b4f9b88c@81b6d3c090f2b4f9b88cc7a810ffea3f1b8ad61010f366c511732c0275bcb96c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Well known to those caring for",
+      "sha256": "f6070e4f37b7a7bfd11be38ed414bfe538a7d9dd6df37ff16c6f536216b550d1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "that require use of a second",
+          "sha256": "cc2cc8a80dd96fca7b5b8252f23253720ec9e0514ad7260361eedc5790afe65d"
+        }
+      ]
+    },
+    "study/69s/sentence/45aa25912487576eaaf2@45aa25912487576eaaf295fd9b7fabf710beb434126b62d49175aa01ae642571": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In older adults opioids are associated",
+      "sha256": "d52eca4704bc26d7685884a2aec5ea633ac087c1091d932081c8a9702350ad60",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "For some patients decreased mental functioning",
+          "sha256": "88d84e1b5cb85b4939f7dcc5ac5b408928de7f72d98f9d505ee3e97b1d15981f"
+        }
+      ]
+    },
+    "study/69s/row/3429a2ff154bc673f5dc@3d02167bd1a97099557c0163af6be20093e58740cbbd17653c5bb18aab58a5c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with refractory dyspnea opioids",
+      "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+    },
+    "study/69s/row/3429a2ff154bc673f5dc@9b7fc452b4a1ebf3e8a540bded8164ad619c752acfb7797dfdd9ea199742dde2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Treatment may include a β-agonist for",
+      "sha256": "f79a9b146685141258f1d3e2fd8c34cec67a04be7d533a59c1bdb6083761629c"
+    },
+    "study/69s/row/3429a2ff154bc673f5dc@dbcf4e0946057d045032b3b0cefb1faf709216927263ee351f577cd77132344c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "However the findings of reduced dyspnea",
+      "sha256": "02cf77f462d18161226c6b6545f5062aebd93b995fc60de2ed0bbd38e28c3730",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1074",
+          "firstSix": "A number of studies of opioids",
+          "sha256": "7d04cb650ed9b5ee24e19a154cbc56c8c623aa1b2063a08f0df4f014fc53c58e"
+        }
+      ]
+    },
+    "study/69s/sentence/98d53c4951064d55364c@98d53c4951064d55364c9763ae1bdcea985839ca3421fde14a9c06e9294d804f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1075",
+      "firstSix": "However the next morning he asks",
+      "sha256": "6efe9df1919fc6c034a19b7fff21202c90a80686b132cf05933c2bbbd39bc1d7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1075",
+          "firstSix": "He has had the opportunity to",
+          "sha256": "0f85e46f590958abdbe1cb32bc25f19b19e0be2a1e756acec9c53739dd08485a"
+        }
+      ]
+    },
+    "study/69s/sentence/59815253f6d156708c3b@59815253f6d156708c3b11da6575028edba03cff8e99a7a96528e63f1e71a439": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1071",
+      "firstSix": "The focus of this chapter is",
+      "sha256": "59efbbb7e056b2ced8d7482366700b91fc53eac182b2bb5bd05bb7c054e8806f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1071",
+          "firstSix": "Many symptoms are addressed throughout this",
+          "sha256": "df6caf9031056dcb41edadc3f5bfceaaf045863c1bea58c2b95695000e0b6b17"
+        }
+      ]
+    },
+    "study/69s/row/03e2dace5553f91ebbeb@893540c11d611aeba847a19206af754c283c07d044d7185090d44a07e652010b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "In the palliative care setting for",
+      "sha256": "d57f02a6ae5b48b7bb95c477cd86bcbc10bd0b7c0a52686f3dbae08ddbc0e4cd"
+    },
+    "study/69s/row/df932004f356bf63138f@8dc47a31233e3b087f491ae0ef08f98a55476554a2e807678e666c14475a5374": {
+      "source": "guidelines/PubMed-20816546-Abernethy-2010-Lancet-palliative-oxygen-vs-room-air-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "Since oxygen delivered by a nasal",
+      "sha256": "111b5d5bd60082d8522917de04915292683250b56cedcdda92ecbb30206461f8",
+      "also": [
+        {
+          "source": "guidelines/PubMed-20816546-Abernethy-2010-Lancet-palliative-oxygen-vs-room-air-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Participants were randomly assigned in a",
+          "sha256": "99dbac9eb3aac772a8c737234b76018f2ee6800fc1d9cf7388fe217c9c13c388"
+        }
+      ]
+    },
+    "study/69s/row/9c4da7b1ca4145b94cd8@a486325384850fb8f250e0665c6362276206831214b188018c240c2806712a94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a study of nasal cannula",
+      "sha256": "6b8e039dd460cd0df6bccf2424119593525295f30bb6b75d55502e9a55021101"
+    },
+    "study/69s/row/50c9cee6cab36d18b5e3@6785966f13a4102d3ec9fc7679abe8df72dabd22d2e8aa8dd243e318c893dc40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "However a recent RCT did not",
+      "sha256": "653572a19d8a3c3ac9749b551a469f9d4090bcdeeda30cb5ed389cfdc257ba3b"
+    },
+    "study/69s/row/1c3dc169373b5767c297@10abd76c017313e61151e93be9a81d4c03af2f1494d20f6ad14f17ea8ba396a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1257",
+      "firstSix": "It may still be used for",
+      "sha256": "c366cd63bf1a3065e9c0508cf43b418e59c2260df7b7419143a83fec376338cb"
+    },
+    "study/69s/sentence/abb00fb0652403f91d67@abb00fb0652403f91d67abf3de3daa38a1d60c28f75944d3d2f6f0ad853b28f9": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "במוסדות אשפוזיים שבהם יש מחלקה לסיעוד",
+      "sha256": "53f0bd6b18bb05a60a7d99ef7a19583571541c76a03e1df5b17f1b8d6feab55c",
+      "also": [
+        {
+          "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "7",
+          "sha256": "a50aa8b9a9806899e1d67d0d09c1ce40221cb0dffc52483e8e6da18ff1753a38"
+        },
+        {
+          "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "4 8",
+          "sha256": "835a459c42fc6a3782d16283048253b782b5e36ae1e6ac112f319acaa7d4e07c"
+        }
+      ]
+    },
+    "study/69s/sentence/bb7e8f9839c6bfad0964@bb7e8f9839c6bfad09643e86ece275a64f6ea1235a3f7d0e5a5575e5e36038db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with COPD and hypoxia",
+      "sha256": "1197913195196a752f013da609f73ed0b65441e4bda6f6d97329e074314c7892",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1256",
+          "firstSix": "LTOT worn more than 16 hours",
+          "sha256": "c1417f6af111b695530dc325b878810450c58df6cc4009b13aa2c43228055010"
+        }
+      ]
     }
   },
   "corrections": {
@@ -495999,8 +497433,8 @@
       "change": "03934f27d27a3a26b5007a07b563824c54b2b80e076fcc7ba83ff1c954168dfd"
     },
     "study/69s": {
-      "issue": "U1",
-      "change": "efa94e740f85afb60ebf6731852bcd7350269b9b139517476b60bd91cf8886cb"
+      "issue": "summary2-2612/s69/69s",
+      "change": "a2733b407293678800d2a54d0c2b3d481e88d47d598a68d049fd24dc376e763c"
     },
     "study/6s": {
       "issue": "revision-2612/r12/6s",
