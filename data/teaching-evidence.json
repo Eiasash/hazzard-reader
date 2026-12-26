@@ -466035,6 +466035,18 @@
           "sha256": "da0c047e5f845e55a3d4ce36c58395148c0cb504afb5db7066d133e78f569beb"
         }
       ]
+    },
+    "study/53s/sentence/46c820e21f56b1211eb3@46c820e21f56b1211eb31c67916276d113bf0f8a77c4f085e2440a86d444405b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 795",
+      "firstSix": "Capsule of hip joint attaches to",
+      "sha256": "603b8e15cb900ad4693432844b43756d9bf9fc6e8616c971e18f0cd9e40ed72a"
+    },
+    "study/53s/sentence/41a9eaa52ddd087c0a28@41a9eaa52ddd087c0a28c0572d329eae45968c37467d59286565d2d3170301f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 794",
+      "firstSix": "Approximately half of all hip fractures",
+      "sha256": "7a4a8b65e9bb07dfe41b5b150353fb7d9833d70b72f74dc37aab3f7f82781b4b"
     }
   },
   "corrections": {
