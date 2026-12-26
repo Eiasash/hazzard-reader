@@ -4,7 +4,7 @@ window.HazzardCreateReadingTools=host=>{
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
-    markBar, clearMarkUndo, offerMarkUndo, readerScroll,
+    markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
@@ -564,25 +564,46 @@ async function revealSearch(payload,url){
 
 let rangeMarks=new Map(),unplacedRanges=[];
 const editor=$('#highlightEditor'),noteField=$('#markNote');
-const selectionHint=document.createElement('div');
-selectionHint.className='reader-selection-hint';selectionHint.hidden=true;
-selectionHint.innerHTML='<span role="status">Select text to copy or translate</span><button type="button">Resume highlighting</button>';
-document.body.append(selectionHint);
-function finishNativeSelection(){
-  if(selectionHint.hidden)return;
-  selectionHint.hidden=true;document.documentElement.classList.remove('browser-text-selection');
-  window.getSelection()?.removeAllRanges();
+// After one tap on Number, each new highlight in the same section or question takes the next number, until Done.
+let numbering=null;
+const numberHint=document.createElement('div');
+numberHint.className='reader-selection-hint';numberHint.id='numberHint';numberHint.hidden=true;
+numberHint.innerHTML='<span role="status"></span><button type="button">Done</button>';
+const [numberHintText,numberHintButton]=numberHint.children;
+document.body.append(numberHint);
+// The next question ends it, however it was opened.
+const questionWatch=new MutationObserver(()=>syncNumbering());
+function stopNumbering(){numbering=null;questionWatch.disconnect();syncNumbering();}
+numberHintButton.onclick=()=>{if(host.erasing)clearEraseMode();else stopNumbering();};
+function showNumberHint(message,action){
+  numberHintText.textContent=message;numberHintButton.textContent=action;
+  numberHint.hidden=false;placeUndo();
 }
-function selectReaderText(){
-  dismissMarkBar();clearMarkUndo();setHeaderHidden(false);window.getSelection()?.removeAllRanges();
-  selectionHint.hidden=false;document.documentElement.classList.add('browser-text-selection');
+function syncNumbering(){
+  if(host.erasing){showNumberHint('Drag over highlights to erase them','Cancel');return;}
+  if(!numbering){numberHint.hidden=true;placeUndo();return;}
+  const root=numbering.kind==='answer'?document.querySelector('.mcq-question[data-mark-prompt],.mcq-explanation'):host.copy;
+  const shown=numbering.ids.map(id=>root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')).filter(node=>node?.getClientRects().length);
+  if(!shown.length){stopNumbering();return;}
+  // The run can hold numbers from an earlier visit: count on to its last one.
+  const points=[...root.querySelectorAll('[data-mark-key][data-point]')];
+  let last=Math.max(...shown.map(node=>points.indexOf(node)));
+  while(Number(points[last+1]?.dataset.point)===Number(points[last].dataset.point)+1)last++;
+  showNumberHint('The next highlight gets number '+(Number(points[last].dataset.point)+1),'Done');
 }
-selectionHint.querySelector('button').onclick=finishNativeSelection;
-document.addEventListener('click',event=>{
-  if(!event.target.closest('[data-select-reader-text]'))return;
-  if(panel.open)returnReading(selectReaderText);else selectReaderText();
-});
-window.addEventListener('pagehide',finishNativeSelection);
+function startNumbering(kind,id){
+  let place=null;
+  if(kind!=='answer'){
+    const item=placedBookItems(readHighlights()).find(i=>i.id===id);
+    if(!item)return;
+    place=item.group;
+  }
+  numbering={kind,key:host.highlightStorageKey,place,ids:[id]};
+  if(kind==='answer')questionWatch.observe(document.querySelector('#mcqViewport'),{childList:true,subtree:true});
+  closeMark();syncNumbering();
+}
+addEventListener('hazzard-summary-mode',stopNumbering);
+addEventListener('hazzard-answer-highlights-ready',()=>{if(numbering?.kind==='answer')syncNumbering();});
 
 let activeMark=null,stopStroke=()=>{};
 function bookItems(saved){
@@ -614,6 +635,41 @@ function placedBookItems(saved,ix=host.passages.bookTextIndex()){
   }
   return items;
 }
+// A list keeps to its paragraph, bullets or table. A number started elsewhere begins again at 1,
+// unless it is put between two numbers of one run.
+function sameNumberList(ix,a,b){
+  const list=item=>{const node=ix.nodes[item.start]?.parentElement;return node?.closest('table,ul,ol')||node?.closest('p,li,blockquote,h2,h3,h4');};
+  const first=list(a);
+  return Boolean(first&&first===list(b));
+}
+function numberBookMark(saved,kind,id,fresh,ix=host.passages.bookTextIndex()){
+  const record=saved[kind][id];record.number=1;
+  const items=placedBookItems(saved,ix),self=items.find(i=>i.id===id);
+  if(!self)return;
+  const others=items.filter(i=>i.id!==id),numbered=orderedNumberedItems(others);
+  const at=numbered.findIndex(i=>i.start>self.start||i.start===self.start&&i.end>self.end);
+  const next=at<0?null:numbered[at],prev=at<0?numbered.at(-1):numbered[at-1];
+  const same=item=>Boolean(item&&sameNumberList(ix,item,self));
+  // Numbers follow the page: a highlight above the first of a list becomes its 1, and the others move up.
+  if(next?.mark.restart&&(!fresh&&numbering?.ids.includes(next.id)||same(next)&&!same(prev))){
+    record.colour=next.mark.colour;delete next.mark.restart;restartPointsFrom(items,id,'at');return;
+  }
+  if(fresh&&(!prev||!next||next.mark.restart)&&!same(prev)&&!same(next)){
+    if(prev)record.restart=true;
+    if(next&&!next.mark.restart){next.mark.restart=true;next.mark.at=Math.max(Date.now(),(next.mark.at||0)+1);}
+    return;
+  }
+  record.colour=pointRunColour(others,self.start,self.end)||record.colour;
+  record.number=nextPointNumber(others,self.start,self.end);
+  renumberPointRun(items,id,'at');
+}
+function continueNumbering(saved,created,ix){
+  if(!numbering||numbering.kind==='answer')return;
+  const items=placedBookItems(saved,ix),here=numbering.key===host.highlightStorageKey&&created.length
+    &&created.every(id=>items.find(i=>i.id===id)?.group===numbering.place);
+  if(!here){if(created.length)stopNumbering();return;}
+  for(const id of created){numberBookMark(saved,'ranges',id,false,ix);numbering.ids.push(id);}
+}
 function changeBookRange(saved,ix,start,end){
   const items=placedBookItems(saved,ix);
   const sameBlock=sameBlockForIndex(ix);
@@ -633,9 +689,9 @@ function changeBookRange(saved,ix,start,end){
     const record={...fields,...quote};
     const signature=HazzardStorage.removals.rangeSignature(record);
     record.at=Math.max(Date.now(),(record.at||0)+1,(deletedAt[signature]||0)+1);
-    (saved.ranges||={})[id]=record;
+    (saved.ranges||={})[id]=record;created.push(id);
   }
-  const reusedIds=new Set();
+  const reusedIds=new Set(),created=[];
   for(const piece of plan.create){
     const group=piece.group||[];
     const chosen=group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id)&&window.HazzardFlashcardReading?.hasHighlight(HazzardFlashcardReading.highlightId(host.cid,'ranges',i.id)))
@@ -648,7 +704,7 @@ function changeBookRange(saved,ix,start,end){
     put(piece.start,piece.end,fields,chosen?.id);
   }
   const consumedFlashIds=new Set(plan.consumed.map(i=>HazzardFlashcardReading.highlightId(host.cid,i.kind,i.id)));
-  return {changed:true,consumedFlashIds};
+  return {changed:true,consumedFlashIds,created};
 }
 function eraseBookRange(saved,ix,start,end){
   const items=placedBookItems(saved,ix),hit=planEraseStroke(ix.s,start,end,items);
@@ -720,7 +776,7 @@ function persistBook(saved,keptFlashIds=null){
 
 function positionMarkBar(){
   // CSS docks the editor against the same measured bottom inset as the main navigation.
-  if(!markBar.hidden)markBar.style.setProperty('--editor-height',markBar.offsetHeight+'px');
+  if(!markBar.hidden)document.body.style.setProperty('--editor-height',markBar.offsetHeight+'px');
 }
 window.visualViewport?.addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
 addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
@@ -754,9 +810,9 @@ function showMark(kind,id,mark){
   const placed=root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')?.dataset.point;
   const pointLabel=mark.number?'Remove number '+(placed||mark.number):'Add number';
   $('#pointChip').setAttribute('aria-label',pointLabel);$('#pointChip').title=pointLabel;
-  $('#pointChip span').textContent=mark.number?'Unnumber':'Number';
   $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));
-  $('#pointRestart').hidden=!mark.number;
+  $('#pointRestart').hidden=!mark.number||mark.number===1&&!mark.restart;
+  $('#pointRestart span').textContent=mark.restart?'Continue':'Restart at 1';
   selectInk(host.erasing?'erase':mark.colour);
   const draft=host.noteDrafts.get([readEditableStore(kind,id).storageKey,kind,id].join('|'));
   const note=draft?.note ?? mark.note ?? '';
@@ -793,7 +849,7 @@ function editMark(kind,id,choices=[]){
 }
 function clearEraseMode(){
   if(!host.erasing)return;
-  host.erasing=false;selectInk(activeMark?.mark?.colour||host.colour);syncMarkingUI();
+  host.erasing=false;selectInk(activeMark?.mark?.colour||host.colour);syncMarkingUI();syncNumbering();
 }
 function createBook(range,tap=null){
   let openItem=null;
@@ -805,6 +861,7 @@ function createBook(range,tap=null){
     if(wasErasing){eraseBookRange(saved,ix,start,end);return;}
     const before=structuredClone(saved),result=changeBookRange(saved,ix,start,end);
     if(result?.changed){
+      continueNumbering(saved,result.created,ix);
       persistBook(saved,result.consumedFlashIds||null);
       offerMarkUndo(undoBookChange(before,saved),'Highlight changed',false,tap);
     }else if(result?.openItem){
@@ -855,16 +912,7 @@ function modifyMark(fields){
         if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
       }else if(!mark.number){
         saved[kind][id]=nextRecord;
-        const items=pointItems(),self=items.find(i=>i.id===id);
-        if(self){
-          const otherItems=items.filter(i=>i.id!==id);
-          const runColour=pointRunColour(otherItems,self.start,self.end);
-          if(runColour)nextRecord.colour=runColour;
-          nextRecord.number=nextPointNumber(otherItems,self.start,self.end);
-          renumberPointRun(items,id,'at');
-        }else{
-          nextRecord.number=1;
-        }
+        numberBookMark(saved,kind,id,true);
       }else{
         saved[kind][id]=nextRecord;
       }
@@ -887,7 +935,7 @@ for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(
   $('#inkStyle').append(b);
 }
 function showMarkMore(open){$('#markMoreList').hidden=!open;$('#markMore').setAttribute('aria-expanded',String(open));}
-for(const [id,icon,label] of [['markMore','sliders','More'],['markNoteToggle','note','Note'],['markDelete','trash','Remove']]){
+for(const [id,icon,label] of [['markMore','sliders','More'],['markNoteToggle','note','Note']]){
   document.getElementById(id).innerHTML=HazzardIcon(icon)+'<span>'+label+'</span>';
 }
 $('#markMore').onclick=()=>{
@@ -901,7 +949,7 @@ $('#inkStyle').onclick=event=>{
 };
 function chooseInk(next){
   if(next==='erase'){
-    host.erasing=true;syncMarkingUI();closeMark();
+    host.erasing=true;syncMarkingUI();closeMark();syncNumbering();
     return;
   }
   const wasErasing=host.erasing;
@@ -916,7 +964,12 @@ $('#markNoteToggle').onclick=()=>{
   if(!noteField.hidden)showMarkMore(false);
   positionMarkBar();if(!noteField.hidden)noteField.focus();
 };
-$('#pointChip').onclick=()=>{if(activeMark)modifyMark({number:activeMark.mark.number?null:1});};
+$('#pointChip').onclick=()=>{
+  if(!activeMark)return;
+  const {kind,id,mark}=activeMark;
+  modifyMark({number:mark.number?null:1});
+  if(!mark.number&&activeMark?.mark.number)startNumbering(kind,id);else stopNumbering();
+};
 $('#pointRestart').onclick=()=>{
   if(!activeMark||!activeMark.mark.number)return;
   flushPendingNote();
@@ -931,7 +984,11 @@ $('#pointRestart').onclick=()=>{
     const {store:saved,storageKey:targetKey}=readEditableStore(kind,id);
     if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error(HazzardHealth.trouble.changedHighlight);
     const before=structuredClone(saved);
-    restartPointsFrom(placedBookItems(saved),id,'at');
+    const items=placedBookItems(saved);
+    if(mark.restart){
+      const record=saved[kind][id];delete record.restart;record.at=Math.max(Date.now(),(record.at||0)+1);
+      renumberPointRun(items,id,'at');
+    }else restartPointsFrom(items,id,'at');
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before)offerMarkUndo(undoBookChange(before,saved),'Numbering restarted',true);
   }catch(e){flash(HazzardHealth.plain(e,HazzardHealth.trouble.mark));closeMark();}
@@ -989,8 +1046,8 @@ stopStroke=bindReaderInput({
           }
         }else{
           const quote=HazzardAnswerHighlights.selection(stroke.range);
-          const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
-          if(typeof result==='function')offerMarkUndo(result,'Highlight changed',false,tap);
+          const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote,numbering?.kind==='answer'):null;
+          if(typeof result==='function'){offerMarkUndo(result,'Highlight changed',false,tap);if(numbering?.kind==='answer'){numbering.ids.push(...result.created);syncNumbering();}}
           else if(result?.open)openAnswer=result;
         }
       }catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.mark));}finally{if(wasErasing)clearEraseMode();closeMark();}
@@ -1029,6 +1086,7 @@ function resyncHighlights(){
   for(const u of host.unitMap.values())if(u.marked){u.marked=false;u.colour=null;for(const p of u.parts)delete p.dataset.savedUnit;paintUnit(u)}
   for(const id of [...rangeMarks.keys()])host.passages.unwrapRange(id);
   host.highlightLoadFailed=false;restoreHighlights();showEarlierText();
+  if(numbering&&numbering.kind!=='answer')syncNumbering();
   if(Math.abs(readerScroll.scrollTop-prevY)>0.5)readerScroll.scrollTop=prevY;
   if(activeMark&&activeMark.kind!=='answer'){
     try{
@@ -1664,7 +1722,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     retry.type='button';retry.textContent='Retry chapter';retry.onclick=()=>router.go(location.href,{force:true});
     next.replaceChildren(title,message,retry);next.dataset.notLoaded='true';reading=false;
   }
-   cancelPlaceSave();clearTimeout(host.findTimer);cancelPenGesture();dismissMarkBar();
+   cancelPlaceSave();clearTimeout(host.findTimer);cancelPenGesture();dismissMarkBar();stopNumbering();
   cacheActiveArticle();
   const stale=()=>Boolean(isCurrent&&!isCurrent());
   const pane=/^(?:\d+s|laws|articles)$/.test(id)?$('#studyPane'):$('#readPane'),prevCopy=host.copy;
@@ -1790,7 +1848,7 @@ async function loadArticle(id,force,isCurrent,superseded){
 
   return {
     chapterNavigation, loadReadingImage, visiblePlates, smoothPageMarkers, chapterArticle, unitParts, matchUnitEntries,
-    restoreChapterHighlights, landOnMatch, editor, finishNativeSelection, dismissMarkBar, positionMarkBar,
+    restoreChapterHighlights, landOnMatch, editor, dismissMarkBar, stopNumbering, positionMarkBar,
     closeMark, paintFlashcardMarks, readEditableStore, clearEraseMode, readerInputState, bindInput,
     resyncHighlights, disclosureKeyMap, restoredFolds, setReadingFold, isRevisionFold, isStudyCheck,
     studyCheckScreen, restoreStudyChecks, restoreRevisionDisclosures, captureReadingDisclosures, restoreOpenDisclosures, currentPlace,
