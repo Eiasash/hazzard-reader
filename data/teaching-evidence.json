@@ -168210,12 +168210,6 @@
       "firstSix": "The placebo effect is powerful In",
       "sha256": "286e8e0ac17439b1dc390e0720075909bbebff0bf1a1b6de409f66b7ff47b344"
     },
-    "study/65s/row/91b592962512804ec64f@3a8ab9b458a38d1f9f6b57381c20063730f9833c9596db0f0aca750991aa93d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1061",
-      "firstSix": "Avoid in patients with other serotonergic",
-      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
-    },
     "study/65s/sentence/09516994f0785dfff986@09516994f0785dfff9866f700b1adbc946f4263e6276305690e261be716c8b63": {
       "source": "Hazzard 8e",
       "locator": "p. 1018",
@@ -465739,11 +465733,17 @@
       "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024"
     },
     "study/65s/row/e75696e734ef5401cc96@5d65a6c63e2a803937b24d32770fec062b6788d52b0836390095fea00e05b667": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "מומלץ להעלות מינון שלSERTRALINE LUSTRAL בהדרגה",
-      "sha256": "91df916926ca840662a2474f9031baa98ca2a4505c55c71eff00b3abc8af7b5e",
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "מזה שבועיים מקבל טיפול שלESCITALOPRAM במינון5",
+      "sha256": "353240da310aa84bbc43113db07594a23eca774ba4be4baf1dac9cd7b5a0f2be",
       "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 20",
+          "firstSix": "להעלות מינוןESCITALOPRAM ל 10 מ ג",
+          "sha256": "42ca6776bdb1ee441a511f9a64625d732427aeb02607fc6c05c479104ca84aff"
+        },
         {
           "source": "Hazzard 8e",
           "locator": "p. 929",
@@ -465817,6 +465817,178 @@
       "locator": "p. 1016",
       "firstSix": "If withdrawal symptoms happen even with",
       "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11"
+    },
+    "study/65s/row/03baf78c976b6989f4c2@03baf78c976b6989f4c2c4a17e34ff52f9e53169838e69bcc10214d59697f408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "Antidepressants treat major not minor depression",
+      "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
+    },
+    "study/65s/sentence/ff2e0dd0f5ad473b77cf@ff2e0dd0f5ad473b77cfa7153eecea9ec6e33331a014f2d9b13abb59ff4a959a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1013",
+      "firstSix": "He/she was advised to use extra",
+      "sha256": "020c553f1a5d5aa7bf6353adf85b2edd2547f51b9ba9e2db4e361b27e7af96f5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1013",
+          "firstSix": "Behavior Firearm Form Status AUDIT C",
+          "sha256": "627f9771a08cdc5e77129f67b72f0d697c09a88b2d2ca76bab51b165470b6a2c"
+        }
+      ]
+    },
+    "study/65s/sentence/de47e9d24c97f25aa3d0@de47e9d24c97f25aa3d00271ffc9e5027819751e945601b2c2d5bdf1dc9d0fe6": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.10.7",
+      "firstSix": "For people with chronic depressive symptoms",
+      "sha256": "2bd562af8e383eeb1735ea2aab95c1efbab2d567420057b1bd922dc1661514c0"
+    },
+    "study/65s/sentence/b2cb57b291cc48192796@b2cb57b291cc481927968899eb4f4131e4048d5c2b3eb93060bc71de2665f003": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.10",
+      "firstSix": "Check if they have any of",
+      "sha256": "2ac9899887a48d647144c7d4e0bfed94129356b73f953a21db95de32626a0c50"
+    },
+    "study/65s/row/f9fc5bee6fdd792ab97f@a6b35f3df2a285bcac91ca7eb14a578f4a12160b55b6a80b7c4ee755bdea893d": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.12",
+      "firstSix": "Consider inpatient treatment for people with",
+      "sha256": "dc2d1e3b63c4f9bd5ba87511183f08c9a3e81109d01636d082dc46e27f9ca3ec"
+    },
+    "study/65s/row/f9fc5bee6fdd792ab97f@0371012f17ebfd054ff6f6593847474f7769428051830233fac5536a493f1a04": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.16.10",
+      "firstSix": "Consider crisis resolution and home treatment",
+      "sha256": "0214568de8b37b6e79d18cdf43f43b13db82fb3fcf6c4372207a184a67c016df",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.16.15",
+          "firstSix": "Consider using CRHT teams for people",
+          "sha256": "42290f30330aac0d056cce9f9046e4ed50f075e495ecc0c056e292cae38b44a2"
+        }
+      ]
+    },
+    "study/65s/row/e265d213ece8a85c028d@e265d213ece8a85c028d0945531330b94e719ecc89b0f1e93babe6ee7505a1b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "In addition to drug drug interactions",
+      "sha256": "c02b910d25d0b16873a14f3de01e721ae745e8d356ca53d064c961b1ef1f0fde",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "SSRIs are also associated with an",
+          "sha256": "da941754b7048a5e37416c92aff73acd4bad2d593e13ad7184fd9f21a16ebe2c"
+        }
+      ]
+    },
+    "study/65s/sentence/7760e7cdafb0e62e77c0@7760e7cdafb0e62e77c0fdcdba9b14f7c488556a5af932178c92b4259922d97b": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.2.10",
+      "firstSix": "Advise people with depression of the",
+      "sha256": "19e48d6139a9a455f1dabfe9ca7541a473c82eddaebf7271f26b5c88d9ecce06",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.2.11",
+          "firstSix": "This is particularly important during high-risk",
+          "sha256": "b268a51b76722928d8a7fd86d257eee23f215d3a22925a153df639d2d076925e"
+        },
+        {
+          "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+          "locator": "section: 1.2.8",
+          "firstSix": "Always ask people with depression directly",
+          "sha256": "013c96fc2dd8302d39ad39a9a8ebf17bf0204cc1123f439d4a67c681cc889842"
+        }
+      ]
+    },
+    "study/65s/sentence/4c262370d6dd3015cc23@4c262370d6dd3015cc232fa9be9bfbbfee5f3e74bae576dece03bfcc6c1b520a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1011",
+      "firstSix": "PHQ-9 Instructions for Use Using the",
+      "sha256": "549fa55728a76dfb2d6173ca0e536672051c00e5d8304377d1834fd2c868ce37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1011",
+          "firstSix": "plus question 2 mood with symptoms",
+          "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1015",
+          "firstSix": "Antidepressants treat major not minor depression",
+          "sha256": "7a0d1a2cd0cd9570f57ffe178906487f28dd3410cb541ab8e57c765d593c10bd"
+        }
+      ]
+    },
+    "study/65s/sentence/08ba15557e7e4ea3b309@08ba15557e7e4ea3b309544f6c2ee01d5cccdc0a28cf9e0ee3250098f1a49df3": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "Symptom remission is indicated by a",
+      "sha256": "bab50f4b603e920f03e69f54aff0e80615ed126b8d6e172efc48f8931a44ae04"
+    },
+    "study/65s/sentence/4643107449b78f7c87ca@4643107449b78f7c87ca2e6006c0d1c904a921134a74d2600e074fea9ba9a831": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "Early improvement is often defined with",
+      "sha256": "8694674afa4c1d4cbe5ad369bd984911b2f5c073e36fefc63b3126bd5ad15774",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1012",
+          "firstSix": "Nevertheless even in this gold standard",
+          "sha256": "ee33094bb61d9c1b3943c50fb1bcf9c217d31cbe646e2e840e96e59b8c1c7985"
+        }
+      ]
+    },
+    "study/65s/sentence/e8671420ec0028ca3a09@e8671420ec0028ca3a09c2f6ded84624e8df1190fcc1fbdfbecf98e59a88d304": {
+      "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
+      "locator": "section: Q.5.b. What are Operational Definitions for Improvement, Response, and Remission?",
+      "firstSix": "For example a total score of",
+      "sha256": "7d761752baafa244df6ebd55e14ba46734cb590e81bdf57e25ae0ea7cf471616"
+    },
+    "study/65s/sentence/3c3b29fcba9f613a9352@3c3b29fcba9f613a93528b241664223c1965878961f1ae86d13c34ce1961182d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Bupropion IR 150 100 75 450",
+      "sha256": "00c7a1e3bda9d176d8f51a6e2b510f55f9ab49a2cf8940414883a885b750608e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3666",
+          "firstSix": "It has no anticholinergic sedating or",
+          "sha256": "5c1523f93310fefb35a77c54f7c6f3518ae9617b9eb9d12eec13ece698e872a3"
+        }
+      ]
+    },
+    "study/65s/row/93bb9ca0910565f9afa3@1d4a4f168974be24028b99b1d539f77f07f0ee295f5704b7ae75074b2f8c04c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1653",
+      "firstSix": "Max dose 1800 mg daily 150",
+      "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1061",
+          "firstSix": "Avoid in patients with other serotonergic",
+          "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+        },
+        {
+          "source": "subspecialty/2020_paper.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "טיפול ב Venlafaxine בשילוב עםTramadol יכול",
+          "sha256": "f78f8ab316b86d73502187baa271043a77556ed8bb4d26d2a0a254445ad2062e"
+        }
+      ]
+    },
+    "study/65s/sentence/bac03cc9a0b11acd4012@bac03cc9a0b11acd4012f8af827e484d50a71be5a5fe79627c8bb2502fc2c024": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1013",
+      "firstSix": "Behavior Firearm Form Status AUDIT C",
+      "sha256": "627f9771a08cdc5e77129f67b72f0d697c09a88b2d2ca76bab51b165470b6a2c"
     }
   },
   "corrections": {
@@ -497666,7 +497838,7 @@
     },
     "study/65s": {
       "issue": "law-2612/s65/65s",
-      "change": "90ceef4ac603ec63121f619d872dcea43070a295a5d4fd06fe7b00416126019d"
+      "change": "a235650a66a5d502fcf0349b7b08162eccdc74c34fe948b795d94d0e39007f18"
     },
     "study/66s": {
       "issue": "lost-facts-2612/66s",
