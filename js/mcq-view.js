@@ -1682,7 +1682,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           // An empty result has no sitting to resume. Recheck availability
           // after a day change or a grade made in another window.
           if(!built?.ids.length){
-            const set=pick('set',{rows:setPool,answers,completeList,...setOpenWork,weakDrill:params.has('weakDrill'),redo:params.get('redoSet')==='1',size:Number(params.get('setSize'))||0});
+            const set=pick('set',{rows:setPool,answers,completeList,keepOrder:params.get('onlyWeak')==='1',...setOpenWork,weakDrill:params.has('weakDrill'),redo:params.get('redoSet')==='1',size:Number(params.get('setSize'))||0});
             if(!set.ids.length&&setPool.length)emptySet=set;
             built={ids:set.ids};
             HazzardScreenResume.keep({practiceSet:built});

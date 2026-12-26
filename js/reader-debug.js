@@ -97,7 +97,8 @@
         const directory=one('#statsViewport .practice-directory,#mcqViewport .practice-directory');
         const mode=directory?.querySelector('[data-mode][aria-pressed=true]')?.dataset.mode;
         if(directory?.querySelector('[data-chapter-question-search]')?.value.length)return screen('Question search');
-        if(mode==='saved'||mode==='weak')return screen(mode==='saved'?'Saved':'Weak spots');
+        if(mode==='weak')return screen('Weak spots');
+        if(directory?.querySelector('.directory-filter-trigger[data-saved]'))return screen('Saved');
         if(!ch)return screen(directory?'Questions and progress':routes[route]);
       }
       if((tab==='questions'||route==='weak-spots')&&host&&!host.closest('[hidden],[inert]')){
