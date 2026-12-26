@@ -415152,34 +415152,6 @@
       "firstSix": "10 A gait speed of less",
       "sha256": "4b563d2f1a61ba13268478193eec07f894fddba95b9f97d3f9e6bfdac14cbbe7"
     },
-    "study/46s/sentence/a0f3d8745f7a172a7e48@a0f3d8745f7a172a7e48e243a98fffed9e788014bc8c95741879a693261b8675": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Cleansing Lavage The use of low-pressure",
-      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
-      "conversions": [
-        {
-          "from": "4 psi",
-          "to": "28 kPa"
-        },
-        {
-          "from": "15 psi",
-          "to": "103 kPa"
-        }
-      ]
-    },
-    "study/46s/sentence/069e489fefda6dbd08c4@069e489fefda6dbd08c4b09db83f335a77ee670b77445036bca534d402dcadff": {
-      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Support surfaces the mattress are often",
-      "sha256": "234defb4f03b479a8f09c648e9419ef3f0adec8ca48bba33712251203bb42a93",
-      "conversions": [
-        {
-          "from": "5 inches",
-          "to": "12.7 cm"
-        }
-      ]
-    },
     "study/47s/sentence/3d79d59678b79a71ef42@3d79d59678b79a71ef4249bfbd37031874f4b0336db88e66f858dd10f1ac8415": {
       "source": "hams/Hams8e-ch37-Urinary-Incontinence.pdf",
       "locator": "PDF p. 8",
@@ -415314,36 +415286,6 @@
         }
       ]
     },
-    "study/51s/row/2052657773cd9bbd5f96@a03678ed5880cb490f6c68b23075d43df0373adcfe4ec144ce4461055c9b43e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "This includes height loss and progressive",
-      "sha256": "d7bb53d18dd95e11064d877550c7c0119797397fe6001124ceb883379c85cc07"
-    },
-    "study/51s/row/2052657773cd9bbd5f96@1461241ebc070fe100fa839a962623f3efe575770399d3efa00e44e04d7e1405": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "It is essential to query women",
-      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
-      "conversions": [
-        {
-          "from": "4 inches",
-          "to": "10.2 cm"
-        }
-      ]
-    },
-    "study/51s/row/2052657773cd9bbd5f96@3959152242895a8518305c425d7f86b05ee36115dd0968efd7b747c69eebdd78": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Self-reported height loss of 3 cm",
-      "sha256": "57163cf1e26e27f10fa2ab17e253b6e2f53ad7cf44b139217438ad4a787447c3"
-    },
-    "study/51s/row/2052657773cd9bbd5f96@01738536fad83ae21756c608fe0c605fdc8fa7c81600fe78e7eded5643c5a1f1": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Vertebral imaging to assess for new",
-      "sha256": "c5fcb897643fbae47953a7044e45bffb1975884f6e1969a6fa727cc3c4373449"
-    },
     "study/51s/sentence/e4947e68cb75f8050c3f@e4947e68cb75f8050c3fa67b8e6798108c788a36d1541bdf4a86156f2b49c36d": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 8",
@@ -415365,30 +415307,6 @@
         {
           "from": "101.5 °F",
           "to": "38.6 °C"
-        }
-      ]
-    },
-    "study/97s/sentence/7bf1097ef4befac65bfc@7bf1097ef4befac65bfc34be107ea4f7eaf522fd2cc6949c540a6032ab9fe3e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "It is essential to query women",
-      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
-      "conversions": [
-        {
-          "from": "4 inches",
-          "to": "10.2 cm"
-        }
-      ]
-    },
-    "study/97s/sentence/983ec374d1d46832275c@983ec374d1d46832275cbd20f6f720c05cd55fbfbda312330f8d4da985f6b2e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1536",
-      "firstSix": "It is essential to query women",
-      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
-      "conversions": [
-        {
-          "from": "4 inches",
-          "to": "10.2 cm"
         }
       ]
     },
@@ -416757,6 +416675,88 @@
       "locator": "p. 896",
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "study/46s/sentence/370c6112502bd759a8ab@370c6112502bd759a8ab65b887761178848c7cd5eff9bdaf732c78b2b2fc939c": {
+      "source": "hams/Hams8e-ch33-Pressure-Injury-and-Other-Skin-Ulcers.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Support surfaces the mattress are often",
+      "sha256": "234defb4f03b479a8f09c648e9419ef3f0adec8ca48bba33712251203bb42a93",
+      "conversions": [
+        {
+          "from": "5 inches",
+          "to": "13 cm"
+        }
+      ]
+    },
+    "study/46s/sentence/53d097867199a60910a9@53d097867199a60910a9476d860b67b5a961559493ae877c6d4c07a3476f1850": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Cleansing Lavage The use of low-pressure",
+      "sha256": "595ff535ee34de53cd5554f1072b99f4a3c516a4d060910e47bb7990a21a5088",
+      "conversions": [
+        {
+          "from": "4 psi",
+          "to": "28 kPa"
+        },
+        {
+          "from": "15 psi",
+          "to": "103 kPa"
+        }
+      ]
+    },
+    "study/51s/row/57a599adefc1074d207f@01738536fad83ae21756c608fe0c605fdc8fa7c81600fe78e7eded5643c5a1f1": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Vertebral imaging to assess for new",
+      "sha256": "c5fcb897643fbae47953a7044e45bffb1975884f6e1969a6fa727cc3c4373449"
+    },
+    "study/51s/row/57a599adefc1074d207f@3959152242895a8518305c425d7f86b05ee36115dd0968efd7b747c69eebdd78": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Self-reported height loss of 3 cm",
+      "sha256": "57163cf1e26e27f10fa2ab17e253b6e2f53ad7cf44b139217438ad4a787447c3"
+    },
+    "study/51s/row/57a599adefc1074d207f@7a8912be6b5a350d3f3dac4677c83cdd2672929dc9fa934065c1073f8a8c0212": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "It is essential to query women",
+      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
+      "conversions": [
+        {
+          "from": "4 inches",
+          "to": "10 cm"
+        }
+      ]
+    },
+    "study/51s/row/57a599adefc1074d207f@a03678ed5880cb490f6c68b23075d43df0373adcfe4ec144ce4461055c9b43e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 768",
+      "firstSix": "This includes height loss and progressive",
+      "sha256": "d7bb53d18dd95e11064d877550c7c0119797397fe6001124ceb883379c85cc07"
+    },
+    "study/97s/sentence/684dc20e48c3dbffcafe@684dc20e48c3dbffcafe167b9b7f593b7f99ab0820ceb201f3a0bfc75a4933e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "It is essential to query women",
+      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
+      "conversions": [
+        {
+          "from": "4 inches",
+          "to": "10 cm"
+        }
+      ]
+    },
+    "study/97s/sentence/973e833c32cc96508d9a@973e833c32cc96508d9aac9524e9f6da0313391c1f9c7c4450ba0e01bbccf5c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "It is essential to query women",
+      "sha256": "3f3a86273204ed900bbe11395f44620cee9fbccead4eb0ec706cb97cdd078e3a",
+      "conversions": [
+        {
+          "from": "4 inches",
+          "to": "10 cm"
+        }
+      ]
     }
   },
   "corrections": {
@@ -448706,7 +448706,7 @@
     },
     "study/97s": {
       "issue": "Audit-B-metric",
-      "change": "8b8a858040e6ce3a8d2a5d51e3692228452fe7c839a9906a56bc27d8e05b23e8"
+      "change": "56483c2a33737dd2c3ee78acef41c7566f03aa013dd095b12c62ca718c973e3b"
     },
     "study/9s": {
       "issue": "revision-2612/r8/9s",
@@ -449018,7 +449018,7 @@
     },
     "study/46s": {
       "issue": "Audit-B-metric",
-      "change": "f9319a8a47feb3cf9355d08b4cbcd6095977bc228a2bf006c0035418766dd79d"
+      "change": "cf24734e175d67ddb95d82a8a892cc461804e2bc951a0d70429d9bc538d41086"
     },
     "study/47s": {
       "issue": "Audit-B-metric",
@@ -449026,7 +449026,7 @@
     },
     "study/51s": {
       "issue": "Audit-B-metric",
-      "change": "505ba797db79601db1a40dfb6b2689894f29b3e4bff9b75cd58f425e3afca7ca"
+      "change": "7fb237b10858e69669da6742fc0fabea71dd4be55117bcf11c1db293c68d0f1f"
     },
     "study/53s": {
       "issue": "U1",
