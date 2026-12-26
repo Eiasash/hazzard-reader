@@ -26537,12 +26537,16 @@
     "id": "ch28-study-5",
     "chapter": "28",
     "front": "Why verify recovery from a neuromuscular block before extubation?",
-    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia; confirm a quantitative train-of-four ratio ≥0.9 at the adductor pollicis before extubation. (p. 385)",
+    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia. Use quantitative monitoring at the adductor pollicis. The European guideline calls for a train-of-four ratio above 0.9 before extubation. (European Society of Anaesthesiology, 2023)",
     "questionIds": [],
     "recallKeys": [
       "28s:5"
     ],
     "fromRecall": true,
+    "answerSource": {
+      "label": "European Society of Anaesthesiology, 2023",
+      "href": "https://esaic.org/interview-with-prof-fuchs-buder-on-the-latest-guidelines-on-nmb-management/"
+    },
     "anchor": "p385",
     "page": 385
   },

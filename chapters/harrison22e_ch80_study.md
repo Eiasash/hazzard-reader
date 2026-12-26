@@ -54,6 +54,8 @@
 - **Mechanisms & diagnostic clues:** Nucleic acid breakdown elevates uric acid (tubular precipitation + vasoconstriction; **urinary uric acid:creatinine ratio >1** confirms acute hyperuricemic nephropathy vs <1 in other AKI). Phosphate released from tumor cells causes **hyperphosphatemia**, which produces a **reciprocal hypocalcemia** (tetany, nephrocalcinosis). Massive intracellular K+ release causes life-threatening **hyperkalemia** and ventricular arrhythmias. High tumor burden, baseline renal dysfunction, and **LDH >1500 U/L** predict high TLS risk (p. 593).
 - **Lab pitfalls:** High WBC/platelet counts cause **pseudohyperkalemia** (follow **plasma** K+; normal ECG). **Rasburicase** causes ex vivo degradation of uric acid at room temperature. **Cool blood samples immediately** to deactivate the enzyme and prevent spuriously low uric acid readings <span class="study-source-link">(pp. 593–594)</span>.
 
+**Preventing and treating tumor lysis**
+
 | Management step (Fig. 80-4) | Protocol & thresholds | Key caveats & contraindications |
 | :--- | :--- | :--- |
 | **Standard prophylaxis** | **IV normal or 1/2-normal saline at 3000 mL/m²/day**.<br>**Allopurinol 300 mg/m-squared/day** (PO or IV).<br>Monitor electrolytes, Cr, Ca, phosphate, uric acid **every 6–12 h** once chemotherapy starts [p. 594]. | **Do NOT alkalinize urine with sodium bicarbonate**—alkaline pH lowers xanthine, hypoxanthine, and calcium phosphate solubility, promoting tubular crystallization [pp. 593–594]. |

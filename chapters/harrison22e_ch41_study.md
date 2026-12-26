@@ -23,6 +23,8 @@
 
 In industrialized countries, **viral bronchitis, bronchiectasis, and malignancy** are the leading causes; worldwide, **tuberculosis** remains a major cause (p. 274).
 
+**Causes of hemoptysis**
+
 | Category | Key diagnoses and mechanisms (pp. 274–275) | High-yield clinical clues |
 | :--- | :--- | :--- |
 | **Infections** | **Viral bronchitis** (most common cause of small-volume hemoptysis);<br>**chronic bronchitis bacterial superinfection** (*Streptococcus pneumoniae*, *Haemophilus influenzae*, *Moraxella catarrhalis*);<br>**bronchiectasis / cystic fibrosis** (dilated, inflamed, bronchial-artery–rich airways—major cause of massive hemoptysis and death);<br>**tuberculosis** (cavitary disease or **Rasmussen's aneurysm**—erosion of a pulmonary artery aneurysm into a preexisting cavity);<br>endemic fungi, *Nocardia*, NTM, and ***Aspergillus* mycetoma** (neovascularized preexisting cavities);<br>**lung abscess / necrotizing pneumonia** (*S. aureus*, *Klebsiella pneumoniae*, oral anaerobes);<br>**paragonimiasis** (raw crayfish ingestion) | Fever, cough, purulent sputum; consider *Paragonimus* (mimics TB) in recent immigrants from Southeast Asia or China |
@@ -55,6 +57,8 @@ Initial assessment establishes stability (hypoxemia, tachycardia, hemodynamic in
 ## Emergency management of life-threatening hemoptysis
 
 In life-threatening hemoptysis, **protect the airway and the nonbleeding lung first** while locating and controlling the bleed. June 2026 Q110 accepted both bronchoscopy and bronchial artery embolization. Bronchoscopy helps suction clots and localize the source during active bleeding. For continued bronchial bleeding after airway protection, embolization is the preferred definitive procedure (September 2024 Q138, pp. 275–276, Figure 41-1).
+
+**Massive hemoptysis: what to do**
 
 | Goal | First-line actions (p. 276) | Critical cautions & pearls |
 | :--- | :--- | :--- |

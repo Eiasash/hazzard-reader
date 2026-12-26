@@ -8,6 +8,8 @@ Older adults frequently **narrow their daily physical activities** to conceal pr
 
 Most respiratory disorders present with **dyspnea and/or cough** and fall into three core pathophysiologic groups—**obstructive (most common), restrictive, and pulmonary vascular**—alongside **infectious** and **neoplastic** diseases that can produce any of these patterns (p. 2199; Table 295-1). Disorders may also be grouped by gas exchange (**hypoxemia, hypercarbia, or combined**), though many respiratory conditions have normal gas exchange.
 
+**Obstructive, restrictive and vascular disease**
+
 | Category (Table 295-1, p. 2199) | Representative examples |
 | :--- | :--- |
 | **Obstructive — airway disease** *(most common)* | Asthma, COPD, bronchiectasis, bronchiolitis |
@@ -32,6 +34,8 @@ Most respiratory disorders present with **dyspnea and/or cough** and fall into t
 
 Begin with **respiratory rate** (tachypnea/hypopnea) and **pulse oximetry** (at rest and with exertion). On inspection, accessory muscle use, severe **kyphoscoliosis**, and **inability to complete a sentence in conversation** signal severe impairment requiring expedited evaluation (p. 2200).
 
+**Chest examination findings**
+
 | Exam domain (p. 2200) | Finding | Primary clinical implication |
 | :--- | :--- | :--- |
 | **Percussion & palpation** | **Dullness** with **increased tactile fremitus** and decreased breath sounds | **Alveolar consolidation** (pneumonia); also **egophony** (“EEE” heard as “AH”), whispered pectoriloquy, bronchial breath sounds |
@@ -50,6 +54,8 @@ Begin with **respiratory rate** (tachypnea/hypopnea) and **pulse oximetry** (at 
 ## Pulmonary function testing, ABG, and chest imaging
 
 Evaluate **acute** respiratory presentations with multiple simultaneous tests to rapidly rule out life-threatening causes (PE, multilobar pneumonia), whereas **chronic** dyspnea/cough allows stepwise testing (p. 2200).
+
+**Lung function patterns**
 
 | Diagnostic pattern (pp. 2200–2201) | Spirometry (FEV₁/FVC) | Lung volumes (TLC) | DLCO | Interpretation / next step |
 | :--- | :--- | :--- | :--- | :--- |

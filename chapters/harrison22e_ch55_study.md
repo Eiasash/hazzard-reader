@@ -43,6 +43,8 @@ First determine whether azotemia is **acute or chronic** using clinical history,
   - **Glomerulonephritis and microvasculature (HUS, TTP, malignant HTN):** Present as acute nephritic syndrome. **RBC casts** are **highly specific but very insensitive** for GN and are an indication for **early renal biopsy**; **phase-contrast microscopy** increases specificity by detecting **dysmorphic RBCs (acanthocytes)** [p. 341].
 - **Oliguria and anuria (p. 341):** **Oliguria** is **<400 mL/24 h** and is **never normal** (at least 400 mL of maximally concentrated urine is required to excrete the obligate daily osmolar load). **Anuria (<100 mL/24 h)** occurs in complete bilateral obstruction, vascular catastrophe, renal vein thrombosis, myeloma cast nephropathy, cortical necrosis, severe ATN/RPGN, combined NSAID + ACEi/ARB therapy, or shock. **Nonoliguric ATN (>400 mL/d)** carries milder K⁺ and H⁺ disturbances and faster recovery.
 
+**Prerenal azotemia or tubular necrosis**
+
 | Index (Table 55-2, p. 340) | Prerenal azotemia | Oliguric ATN / acute renal failure |
 | :--- | :--- | :--- |
 | **BUN / PCr ratio** | **>20:1** | **10–15:1** |
@@ -84,6 +86,8 @@ First determine whether azotemia is **acute or chronic** using clinical history,
 ## Polyuria: solute diuresis vs water diuresis
 
 Patients often confuse small-volume **urinary frequency** with true **polyuria (>3 L/24 h)**, so confirm volume with a 24-hour urine collection (p. 343; Fig. 55-4). Because an average adult excretes **600–800 mosmol/d** of solute (urea + electrolytes), **urine osmolality** cleanly separates the two mechanisms:
+
+**Causes of polyuria**
 
 | Polyuria (>3 L/24 h) pattern (Fig. 55-4, p. 343) | Urine osmolality | Pathophysiology | Key causes (pp. 343–344) |
 | :--- | :--- | :--- | :--- |

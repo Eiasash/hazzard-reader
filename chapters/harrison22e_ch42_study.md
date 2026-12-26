@@ -10,6 +10,8 @@ Decreased cellular O₂ inhibits oxidative phosphorylation and switches metaboli
 
 Adaptive gene upregulation is governed largely by **hypoxia-inducible factor-1 (HIF-1)**, which increases glycolytic enzymes (phosphoglycerate kinase, phosphofructokinase), glucose transporters (**Glut-1, Glut-2**), **vascular endothelial growth factor (VEGF)**, and **erythropoietin** (p. 276).
 
+**How organs respond to hypoxia**
+
 | Vascular bed / system (pp. 276–278) | Acute hypoxia response | Mechanism & clinical consequence |
 | :--- | :--- | :--- |
 | **Systemic arterioles** | **Vasodilation** | Opening of smooth-muscle **KATP channels** from reduced ATP; increases cardiac output demand (may precipitate **CHF** in underlying heart disease) |
@@ -23,6 +25,8 @@ Adaptive gene upregulation is governed largely by **hypoxia-inducible factor-1 (
 <p class="section-sources">Sources: Harrison 22e, Ch. 42, pp. 276–278.</p>
 
 ## Physiological mechanisms of hypoxia and 100% O₂ response
+
+**Mechanisms of hypoxia**
 
 | Mechanism (p. 277) | PaO₂ | PaCO₂ | Response to 100% O₂ | Classic causes & distinguishing pearls |
 | :--- | :--- | :--- | :--- | :--- |
@@ -52,6 +56,8 @@ Adaptive gene upregulation is governed largely by **hypoxia-inducible factor-1 (
 Cyanosis is a bluish discoloration of skin and/or mucous membranes (most prominent in lips, nail beds, ears, and malar eminences; recent onset is often noticed first by a family member) that becomes clinically apparent when capillary **reduced (deoxygenated) hemoglobin exceeds 40 g/L (4 g/dL)** (p. 278).
 
 Because **absolute**—not relative—reduced hemoglobin determines cyanosis, **severe anemia** can prevent visible cyanosis even with marked arterial desaturation, whereas **polycythemia** produces cyanosis at higher SaO₂ levels (p. 278). Skin pigment and thickness limit bedside detection: central cyanosis may be reliably seen at **SaO₂ 85%** in lighter skin, but not until **SaO₂ 75%** in dark-skinned patients (examine **oral mucosa and conjunctivae** instead) (p. 278).
+
+**Central or peripheral cyanosis**
 
 | Feature (pp. 278–279; Table 42-1) | Central cyanosis | Peripheral cyanosis |
 | :--- | :--- | :--- |

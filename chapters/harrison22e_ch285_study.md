@@ -15,6 +15,8 @@ NSTE-ACS stems from myocardial oxygen supply–demand imbalance via four mechani
 - **Clinical features & physical exam (pp. 2106–2107):** Typical ischemic discomfort is severe, substernal (radiating to left arm/shoulder/neck/jaw), and meets **≥1 of 3 features**: (1) occurs **at rest (or minimal exertion) lasting >10 min**; (2) **recent onset within the prior 2 weeks**; and/or (3) a **crescendo pattern** (more severe, prolonged, or frequent). Exam may be normal or show diaphoresis, pale cool skin, sinus tachycardia, S3/S4, basilar rales, hypotension, or cardiogenic shock in large infarcts; crucially, exclude **pulmonary embolism, aortic dissection, and cardiac tamponade** (pp. 2107–2108).
 - **ECG & cardiac biomarkers (pp. 2108–2109):** **New ST-segment depression** occurs in **~1/3** of NSTE-ACS patients (transient or persisting days). T-wave changes are more common but less specific unless **new deep T-wave inversions (≥0.3 mV)** appear (p. 2108). **hs-cTnI/T** is the preferred biomarker: NSTEMI shows a **dynamic rise peaking at 12–24 h** after symptom onset, with elevation magnitude correlating directly with mortality. Guidelines support a **1-h rapid rule-out algorithm** (normal hsTn at **0 and 1 h**, with **3 h** repeat if needed) (pp. 2108–2109).
 
+**Why troponin is raised**
+
 | Category (Table 285-2, p. 2109) | Key mechanisms and clinical examples | Bedside interpretation (pp. 2108–2109) |
 | :--- | :--- | :--- |
 | **Acute MI (plaque thrombosis)** | Atherosclerotic plaque disruption or erosion with coronary thrombosis | Dynamic hsTn rise/fall **plus** ischemic symptoms or ECG changes → NSTEMI |
@@ -29,6 +31,8 @@ NSTE-ACS stems from myocardial oxygen supply–demand imbalance via four mechani
 ## Risk stratification: TIMI, GRACE, and HEART pathway
 
 Documented NSTE-ACS carries an early (**30-day**) mortality of **1–10%** and a **1-year** recurrent ACS rate of **5–15%** (p. 2108). Early scoring with **TIMI**, **GRACE**, or **HEART** (increasingly paired with multimarker **hsTn + BNP**) identifies high-risk patients who benefit most from an early invasive strategy (p. 2108).
+
+**TIMI risk score**
 
 | TIMI Risk Score markers (1 point each; Table 285-1, p. 2107) | No. of markers | 14-day adverse cardiac event risk<sup>a</sup> |
 | :--- | :---: | :---: |
@@ -61,7 +65,9 @@ Documented NSTE-ACS carries an early (**30-day**) mortality of **1–10%** and a
 
 Rule-in NSTE-ACS patients require hospitalization (preferably on a specialized cardiac unit) with bed rest and continuous ECG monitoring; **ambulation is permitted after 24 h** without recurrent ischemic symptoms/ECG changes or cTn elevation (p. 2109). Give **supplemental oxygen only if arterial O₂ saturation <90%** and/or heart failure with rales (p. 2109).
 
-| Anti-ischemic drug (Table 285-3, pp. 2109–2110) | Acute indication & dosing | When to AVOID (contraindications) |
+**Anti-ischemic drugs**
+
+| Anti-ischemic drug (Table 285-3, pp. 2109–2110) | Acute indication & dosing | When to avoid (contraindications) |
 | :--- | :--- | :--- |
 | **Nitrates** | **SL/buccal NTG 0.3–0.6 mg** (up to 3 doses q5min);<br>if persistent, **IV NTG 5–10 μg/min** (nonabsorbing tubing), ↑ by 10 μg/min q3–5min to relief, SBP <90 mmHg, or max **200 μg/min**;<br>switch to oral/topical after **12–24 h** pain-free.<br>Indicated for angina, uncontrolled HTN, HF/pulmonary edema, or vasospasm | **Recent PDE-5 inhibitor** (**sildenafil or vardenafil <24 h**; **tadalafil <48 h**), **hypotension**, **right ventricular infarction**, **severe aortic stenosis** |
 | **Beta blockers** | Initiate early for ischemia (oral target **HR 50–60 beats/min**; IV option in severe ischemia); continue chronic therapy | **PR >0.24 s**, **2nd/3rd-degree AV block**, **HR <50 beats/min**, **SBP <90 mmHg**, **shock or Killip III–IV HF**, **severe reactive airways disease** |
@@ -69,6 +75,8 @@ Rule-in NSTE-ACS patients require hospitalization (preferably on a specialized c
 | **Morphine** | **IV 1–5 mg q5–30min** only if severe angina persists despite 3 SL NTG doses or maximal anti-ischemic therapy | Hypotension, respiratory depression, confusion/obtundation; **delays absorption and blunts oral P2Y₁₂ antiplatelet effect** |
 
 - **Early statins & RAAS blockade (p. 2110):** Start **high-intensity statin** (**atorvastatin 80 mg/d** or **rosuvastatin 40 mg/d**) prior to PCI to cut early and late recurrent ischemic events; add **ezetimibe 10 mg/d** and/or a **PCSK9 inhibitor** (alirocumab, evolocumab) if **<50% LDL-C reduction** on maximally tolerated statin. Add an **ACE inhibitor or ARB**.
+
+**Antiplatelet and anticoagulant drugs**
 
 | Antithrombotic class & agent (Table 285-4, pp. 2110–2111) | Standard dosing & geriatric / renal adjustments | Clinical role & key cautions |
 | :--- | :--- | :--- |
@@ -93,6 +101,8 @@ Rule-in NSTE-ACS patients require hospitalization (preferably on a specialized c
 ## Invasive timing, long-term prevention, and vasospastic angina
 
 Coronary angiography timing is driven strictly by hemodynamic/clinical stability rather than troponin magnitude alone (p. 2111; Fig. 285-4).
+
+**When to do angiography**
 
 | Invasive strategy (Fig. 285-4, p. 2111) | Qualifying criteria | Next procedural step |
 | :--- | :--- | :--- |

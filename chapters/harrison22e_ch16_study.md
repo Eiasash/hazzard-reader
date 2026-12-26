@@ -26,6 +26,8 @@ The most common diagnoses on admission for abdominal pain are **nonspecific abdo
 
 Although the **chronological sequence of events** is often **more important** than pain location, topographic grouping narrows the initial workup (p. 112; Table 16-3).
 
+**Abdominal pain by location**
+
 | Usual location (Table 16-3, p. 112) | High-yield differential diagnoses |
 | :--- | :--- |
 | **Right Upper Quadrant** | Cholecystitis, cholangitis, **pancreatitis**, **pneumonia/empyema**, pleurisy/pleurodynia, subdiaphragmatic abscess, hepatitis, **Budd-Chiari syndrome** |

@@ -279,6 +279,8 @@ Start medical-surgical co-management as soon as surgery is scheduled because old
 
 ### Daily postoperative priorities and early mobilization
 
+**Daily checks after surgery**
+
 | Priority | Key risk or trap | Postoperative action |
 | --- | --- | --- |
 | Acute pain | Undertreated due to age myths | Assess with analog scales, give scheduled multimodal analgesia |

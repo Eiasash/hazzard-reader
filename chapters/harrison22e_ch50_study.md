@@ -20,6 +20,8 @@
 
 - **Four broad categories & frequency (pp. 315–316; Table 50-1):** Most UWL falls into **(1) malignancy**, **(2) chronic inflammatory or infectious disease**, **(3) metabolic disorders**, or **(4) psychiatric disorders**, frequently **multifactorial**. Across cohorts, **~1/4 (25%)** is malignant, **~1/3 (33%)** is nonmalignant organic disease, and the remainder stems from **psychiatric illness, medications, or idiopathic causes (up to 25%)** (p. 315).
 
+**Causes of weight loss**
+
 | Category (Table 50-1, pp. 315–316) | High-yield examples | Key geriatric / clinical pearl |
 | :--- | :--- | :--- |
 | **Malignancy (~25%)** | Upper GI, colon, hepatobiliary, lung, hematologic, breast, GU, ovarian, prostate | **50%** of cancer patients lose weight, **1/3** lose **>5%**, and **up to 20%** of cancer deaths are directly from **cachexia**;<br>highest in **solid tumors**;<br>smoking (esp. men), localizing symptoms, and abnormal labs signal occult cancer (p. 315) |

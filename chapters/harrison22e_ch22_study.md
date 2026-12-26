@@ -15,7 +15,9 @@ Petersdorf and Beeson's 1961 inpatient time-based definition (≥3 weeks, ≥38.
 
 **Inflammation of unknown origin (IUO)** shares the **exact same criteria, etiologies, and diagnostic workup** as FUO, except body temperature is **normal** while **CRP or ESR is elevated on multiple occasions for ≥3 weeks** in an immunocompetent patient (p. 149).
 
-| Baseline category (p. 149; Fig. 22-1) | Obligatory initial investigations | NOT routine initially (low yield without PDCs, p. 153) |
+**First tests in fever of unknown origin**
+
+| Baseline category (p. 149; Fig. 22-1) | Obligatory initial investigations | Not routine at first (low yield without PDCs, p. 153) |
 | :--- | :--- | :--- |
 | **Inflammation & blood counts** | **ESR, CRP**, hemoglobin, platelet count, leukocyte count + differential, **ferritin** | Extra autoimmune serologies beyond ANA/RF (more false-positives than true-positives) |
 | **Biochemistry & proteins** | Electrolytes, creatinine, total protein, **protein electrophoresis (PEP)**, ALP, ALT, AST, LDH, **creatine kinase (CK)** | Shotgun biochemical panels |
@@ -31,6 +33,8 @@ Petersdorf and Beeson's 1961 inpatient time-based definition (≥3 weeks, ≥38.
 ## Epidemiology, the "FUO paradox", and key differential diagnoses in older adults
 
 Patients with FUO **most often have an atypical presentation of a common disease** rather than a rare disorder (p. 150). Etiologic distribution shifts markedly by geography (Table 22-1, 2003–2023 pooled cohorts, p. 149):
+
+**Causes of unknown fever by region**
 
 | Geographic area (Table 22-1, p. 149) | Infections, median % (range) | NIIDs, median % (range) | Malignancy, median % (range) | Misc., median % (range) | No diagnosis, median % (range) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -90,6 +94,8 @@ When PDC-guided tests fail to establish a diagnosis, **18F-FDG-PET/CT** is the p
 ## Empirical therapeutic trials and prognosis
 
 **Avoid empirical therapeutic trials unless the patient is rapidly deteriorating** (pp. 154–155).
+
+**Trials of treatment in unknown fever**
 
 | Empirical agent (p. 155) | Appropriate clinical niche | Critical cautions & stopping rules |
 | :--- | :--- | :--- |
