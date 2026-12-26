@@ -442,6 +442,8 @@
     ...byControl('debug',{copy:'copy log',save:'save log',clear:'clear log',errors:'clear errors',all:'clear errors and usage',cancel:'cancel clear'}),
     ['.tip','help'],['.sheet-close','close sheet'],['.sheet-row','sheet choice'],['[data-panel]','panel'],
     ['.memory-hook>summary','memory aid'],['.cram-card>summary','key numbers chapter'],['summary','section'],['a[href],[role=link]','link'],['textarea','edit note'],['input','field'],['select','select'],
+    ['.study-abbr','explain abbreviation'],['.study-diagram svg[role=button]','open diagram'],
+    ['.directory-filter-trigger','question filters'],['.directory-more','show more questions'],
     ['.question-navigator button','question navigator'],['.directory-filter button','question filters'],
     ['.choice-chips button','choose filter'],['.settings-group button','settings action'],
     ['.practice-card button','start practice'],['#copy button','chapter control'],
