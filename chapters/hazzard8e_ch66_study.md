@@ -117,9 +117,9 @@ Attempt periodic incremental dose reductions or discontinuation. Off-label mood 
 **Algorithm — evaluation and antipsychotic decision pathway in late-life psychosis (p. 1026–1029)**
 
 ```flow
-Take a history from the patient and from someone who knows the patient. Look at medical and neurologic illness, blood tests, drugs and substances, and exclude delirium -> In dementia with psychosis or agitation, try nondrug care first
+Take a history from the patient and from someone who knows the patient. Look at medical and neurologic illness, laboratory tests, drugs and substances, and exclude delirium -> In dementia with psychosis or agitation, try nondrug care first
 Are the symptoms still severe in spite of this care, or could the patient or others be harmed soon?
-yes: Document consent from the patient or the proxy. Start at 25% to 50% of the dose for a younger adult and increase slowly, with extreme caution in Lewy body disease. Watch for stiffness, falls and metabolic effects, and try to lower the dose from time to time
+yes: Document consent from the patient or the proxy. Start at 25% to 50% of the dose for a younger adult and increase slowly, with extreme caution in Lewy body disease. Follow the behavior with a scale such as the Pittsburgh Agitation Scale. Watch for extrapyramidal signs, falls and metabolic effects, and try to lower the dose from time to time
 no: Continue the psychosocial and behavioral care. Avoid off-label antipsychotics and sedatives
 ```
 
@@ -169,7 +169,7 @@ Open empathetically with a normalizing preface and assess present ideation first
 | :--- | :--- | :--- |
 | Scale for Suicide Ideation (SSI) | **19** clinician-rated items | Assesses past **7 days** and worst lifetime point |
 | Geriatric Suicide Ideation Scale (GSIS) | **31 items** across **4 factors** | Suicide Ideation, Death Ideation, Loss of Worth, Perceived Meaning in Life |
-| Suicide Assessment Five-step Evaluation and Triage (SAFE-T) | **5 steps** | Modifiable risks, protective factors, current ideation, plans and intent, overall risk and interventions, and documentation |
+| Suicide Assessment Five-step Evaluation and Triage (SAFE-T) | **5 steps** | First the risks that can be changed, second the protective factors, third the thoughts, plans and intent, fourth the level of risk and what to do, and fifth the documentation |
 
 ### Acute management and safety planning
 

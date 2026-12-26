@@ -375,7 +375,7 @@ Patients failing medical therapy may undergo careful colonoscopic decompression 
 ```flow
 The colon is dilated after surgery or in severe illness. Exclude a mechanical block (volvulus, tumor, stricture, impaction), look for gas in the rectum, and measure the cecum. A diameter of 12 cm or more means megacolon -> Give bowel rest and intravenous fluids, stop the drugs that slow the bowel, and correct oxygen, volume and electrolytes
 Does the dilation persist?
-yes: Give neostigmine 1-2 mg intravenously or subcutaneously if nothing forbids it, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
+yes: Give neostigmine 1-2 mg intravenously or subcutaneously if there is no absolute contraindication, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
 no: Continue the same care and treat the underlying illness. Most patients recover, but overall almost 30% die in the hospital
 ```
 
@@ -432,7 +432,7 @@ Bleeding is painless and typically chronic or only occasionally hemodynamically 
 | 0.5 versus 0.1 mL/min | Angiography needs a faster bleed than a red-cell scan does: 0.5 compared with 0.1 mL/min. | — |
 | Above 20:1 | A blood urea nitrogen-to-creatinine ratio that usually points to an upper source. About 12% of presumed lower GI bleeds come from there. | — |
 | 1 to 3 or more than 3 criteria | Up to 3 moderate criteria is moderate colon ischemia, and more than 3 is severe. The criteria include systolic pressure below 90 mm Hg, pulse above 100 and hemoglobin below 12 g/dL. | — |
-| Within 24 hours | The pain comes first, with bloody diarrhea along with it or after it. The rectum is involved in under 10%. | — |
+| Within 24 hours | In ischemia of the colon, bloody diarrhea comes with the pain, or within 24 hours after it. The rectum is involved in under 10%. | — |
 | 125 mg 4×/day, 10 days | Initial *Clostridioides difficile*: oral vancomycin (or fidaxomicin 200 mg twice daily) | — |
 | 500 mg 4 times a day and 500 mg every 8 hours | Very ill *C. difficile* patients get oral vancomycin and intravenous metronidazole. | — |
 | 9 mg/day | Oral budesonide first-line dose for microscopic colitis | — |
