@@ -732,13 +732,12 @@ window.HazzardCreateNotebook=reader=>{
     for(const [key,value]of Object.entries(surface.details||{})){
       if(value)opened.add(key);else opened.delete(key);
     }
-    const views=data.list.map(group=>({group,records:group.rows.filter(inView)})).filter(v=>v.records.length);
+    let layout='';
+    let views=data.list.map(group=>({group,records:group.rows.filter(inView)})).filter(v=>v.records.length);
     if(query){
       status.textContent='Searching…';status.hidden=false;
       await HazzardSearchTerms.ready();
       if(turn!==drawId)return;
-      const compiled=HazzardSearchTerms.compile(query),needle=query.toLowerCase();
-      const test=t=>String(t).toLowerCase().includes(needle)||compiled.test(String(t));
       if(views.some(v=>v.records.some(r=>r.qid))&&!data.stems){
         data.stems=loadNotebookChunks(data.questionIds).then(found=>{
           for(const chapter of data.list)for(const r of chapter.rows)if(r.qid){
@@ -751,8 +750,16 @@ window.HazzardCreateNotebook=reader=>{
       for(const view of views){
         if(turn!==drawId)return;
         await prepare(data,view.records);
-        view.records=view.records.filter(r=>matches(r,test));
       }
+      if(turn!==drawId)return;
+      const filter=word=>{
+        const compiled=HazzardSearchTerms.compile(word),needle=word.toLowerCase();
+        const test=t=>String(t).toLowerCase().includes(needle)||compiled.test(String(t));
+        return views.map(({group,records})=>({group,records:records.filter(r=>matches(r,test))}));
+      };
+      const direct=filter(query);
+      if(!direct.some(v=>v.records.length))layout=HazzardSearchTerms.otherLayout(query);
+      views=layout?filter(layout):direct;
     }
     if(turn!==drawId)return;
     const visible=views.filter(v=>v.records.length);
@@ -762,7 +769,7 @@ window.HazzardCreateNotebook=reader=>{
     const boxes=visible.map(v=>buildBox(v.group,v.records,opened,!!query,turn,ranks));
     const total=visible.reduce((n,v)=>n+v.records.length,0);
     host.replaceChildren(...boxes.map(b=>b.box));
-    status.textContent=query?HazzardSearchTerms.resultLine(total?total+(total===1?' match':' matches'):''):'';
+    status.textContent=query?HazzardSearchTerms.resultLine(total?HazzardSearchTerms.countFor(total+(total===1?' match':' matches'),layout):''):'';
     status.hidden=!status.textContent;
     empty.hidden=!!total;
     if(query)window.HazzardDebug?.study?.matches(search,total);

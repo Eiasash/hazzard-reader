@@ -212,6 +212,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
           start+=clause;matchText=matchText.slice(clause);}
         output.append(slice(end,start));
+        // A number after punctuation can start the next Hebrew clause.
+        // Leave it and the separator outside the preceding Latin isolate.
+        if(/^[ \t\u00a0]+[\u05d0-\u05ea]/u.test(text.slice(start+matchText.length)))
+          matchText=matchText.replace(/(?<=[\p{Script=Latin})\]])[.,;:][ \t\u00a0]+\d+$/u,'');
         const following=start+matchText.length;
         // Keep a Hebrew stem's final question mark with the last Latin word.
         // The isolate can still wrap between words, and the Hebrew block stays RTL.

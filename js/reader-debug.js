@@ -305,7 +305,8 @@
         else if(el.matches('a[href]')&&el.closest('#copy,#tableViewer'))u.count('link');
       }
       hit(el);
-      if(el.matches('[data-notebook-mode],[data-mode],#findToggle,.sheet-close,[data-flash-grade],[data-flash-next],#flashcardUndoBtn'))refresh();
+      // Android can open List without a dialog toggle event.
+      if(name==='question list'||el.matches('[data-notebook-mode],[data-mode],#findToggle,.sheet-close,[data-flash-grade],[data-flash-next],#flashcardUndoBtn'))refresh();
     }
     document.addEventListener('reader-route-ready',safe(()=>{if(search&&(!search.input.isConnected||search.input.closest('[hidden],[inert]')))commit();inspect()}));
     document.addEventListener('reader-question-navigation',refresh);

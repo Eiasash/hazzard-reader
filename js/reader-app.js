@@ -1339,7 +1339,7 @@ function clearLanding(){CSS.highlights?.delete('page-find-current');if(findBar.h
 readerScroll.addEventListener('scroll',()=>{if(performance.now()>landingUntil)clearLanding()},{passive:true});
 readerScroll.addEventListener('wheel',clearLanding,{passive:true});readerScroll.addEventListener('touchmove',clearLanding,{passive:true});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#findBar,#findToggle,#chapterResults'))clearLanding()},{passive:true});
-let findMatches=[],findIndex=-1,findTimer;
+let findMatches=[],findIndex=-1,findTimer,findLayout='';
 const findResumeKey=()=>'find:'+cid+':'+(copy.dataset.summaryMode||'book');
 function rememberFind(){
   const query=$('#findText').value;
@@ -1383,14 +1383,24 @@ function updateFind(index=0){
     return HazzardLoadScript('js/search-terms.js').then(()=>{if(!findBar.hidden)updateFind(index);})
       .catch(()=>{const counter=$('#findCount');counter.hidden=false;counter.textContent=HazzardHealth.trouble.find;});
   }
-  const q=typed&&HazzardSearchTerms.fold(typed);
-  if(q)for(const block of searchBlocks(copy)){
-    const map=blockTextMap(block),lower=HazzardSearchTerms.fold(map.text);let at=0;
-    while((at=wordStart(lower,q,at))!==-1){
-      const original=HazzardSearchTerms.originalRange(map.text,lower,at,q.length);
-      const range=mappedRange(map,original.at,original.length);
-      if(range)findMatches.push({range,block});
-      at+=q.length;
+  findLayout='';
+  function collect(word){
+    const q=HazzardSearchTerms.fold(word);
+    if(q)for(const block of searchBlocks(copy)){
+      const map=blockTextMap(block),lower=HazzardSearchTerms.fold(map.text);let at=0;
+      while((at=wordStart(lower,q,at))!==-1){
+        const original=HazzardSearchTerms.originalRange(map.text,lower,at,q.length);
+        const range=mappedRange(map,original.at,original.length);
+        if(range)findMatches.push({range,block});
+        at+=q.length;
+      }
+    }
+  }
+  if(typed){
+    collect(typed);
+    if(!findMatches.length){
+      findLayout=HazzardSearchTerms.otherLayout(typed);
+      if(findLayout)collect(findLayout);
     }
   }
   if(CSS.highlights)CSS.highlights.set('page-find',new Highlight(...findMatches.map(m=>m.range)));
@@ -1400,7 +1410,8 @@ function stepFind(delta,remember=true){
   const count=findMatches.length;findIndex=count?(findIndex+delta+count)%count:-1;
   const counter=$('#findCount');
   counter.hidden=!$('#findText').value.trim();
-  counter.textContent=count?(findIndex+1)+' of '+count:'No matches';
+  counter.toggleAttribute('data-layout',!!(count&&findLayout));
+  counter.textContent=count?HazzardSearchTerms.countFor((findIndex+1)+' of '+count,findLayout):'No matches';
   $('#findPrevious').hidden=$('#findNext').hidden=count<2;
   if(remember)rememberFind();
   CSS.highlights?.delete('page-find-current');if(!count)return;

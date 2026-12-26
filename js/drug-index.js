@@ -521,9 +521,19 @@ window.HazzardDrugs = (() => {
     function render(){
       if(!data)return;
       // Every row carries its own brands, so the typed words count alone here; a listed name (Aredia) still stands for its medicine.
-      const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
+      let query=HazzardSearchTerms.compile(input.value),layout='';
+      const index=query.text?terms():null;
       const selectedID=new URL(location.href).searchParams.get('drug');
-      const matches=data.entries.filter(e=>(query.text||e.kind==='drug'||e.id===selectedID)&&(!index||query.test(index.get(e.id),!query.named)||e.id===selectedID));
+      const select=q=>data.entries.filter(e=>(q.text||e.kind==='drug'||e.id===selectedID)&&
+        (!index||q.test(index.get(e.id),!q.named)||e.id===selectedID));
+      let matches=select(query);
+      if(!matches.length){
+        layout=HazzardSearchTerms.otherLayout(input.value);
+        if(layout){
+          query=HazzardSearchTerms.compile(layout);
+          if(query.text)matches=select(query);
+        }
+      }
       const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
       const groups=new Map(),jumps=document.createDocumentFragment();
       batchFor.clear();
@@ -534,7 +544,7 @@ window.HazzardDrugs = (() => {
       // A short brand may be the first word of several combination
       // products. Put the exact medicine first and retain the A–Z rail.
       const sortedLetters=[...groups.keys()].sort();
-      const exact=query.text&&HazzardSearchTerms.medicineMatch(input.value)?.id;
+      const exact=query.text&&HazzardSearchTerms.medicineMatch(layout||input.value)?.id;
       const leading=exact&&sortedLetters.find(letter=>groups.get(letter).some(e=>e.id===exact));
       if(leading){
         const group=groups.get(leading),at=group.findIndex(e=>e.id===exact);
@@ -544,7 +554,7 @@ window.HazzardDrugs = (() => {
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
       letters.replaceChildren(jumps);rail.hidden=groups.size<2;
-      status.textContent=matches.length.toLocaleString('en-GB')+(matches.length===1?' entry':' entries');
+      status.textContent=HazzardSearchTerms.countFor(matches.length.toLocaleString('en-GB')+(matches.length===1?' entry':' entries'),matches.length&&layout);
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
       const fragment=document.createDocumentFragment();
       const lazy=matches.length>48&&'oncontentvisibilityautostatechange' in results;

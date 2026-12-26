@@ -21,6 +21,7 @@ body.keyboard-open #findBar #findText {flex:1 1 64px;min-width:0;height:44px;pad
 body.keyboard-open #findBar #findClose,body.keyboard-open #findBar #findPrevious,body.keyboard-open #findBar #findNext {flex:0 0 44px;padding:0}
 body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}
 body.keyboard-open #findBar #findCount {flex:none;padding:0 2px;font-size:var(--type-small);white-space:nowrap}
+#findBar #findCount[data-layout],body.keyboard-open #findBar #findCount[data-layout] {max-width:min(36vw,18em);font-size:var(--type-small);line-height:1.2;white-space:normal;overflow-wrap:anywhere;max-height:2.4em;overflow:auto;padding-inline:2px}
 body.finding.keyboard-open #reader {padding-top:104px}
 #readerSectionOutline .reader-section-link {padding:9px 5px;font:600 var(--type-control)/1.4 var(--ui)}
 /* Chapters keep the user's sort and expose one searchable list. */
