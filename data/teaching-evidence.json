@@ -112162,24 +112162,6 @@
       "firstSix": "Treatment with adaptive servo-ventilation in patients",
       "sha256": "7a7b0029c19ce665c552f834d6f9f1bbd87b3089839be86139a22ee7b1fb5a0d"
     },
-    "study/45s/diagram/0867f19124d353c25f01@0867f19124d353c25f0192dd978ae1f30f47fc7a09a789c8f3d4da486a7c7615": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "These include patients with persistently abnormal",
-      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c"
-    },
-    "study/45s/row/07136439d05890990698@07136439d058909906985c56d1fcf521c12a6ceedd6dd55d7651b027e18e7287": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "Additionally those with evidence of conduction",
-      "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
-    },
-    "study/45s/row/1c3d6e6aee9e5d9cfa28@1c3d6e6aee9e5d9cfa28d65f560bfa23e11431bc3f60e15743e0757ea8024355": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "These include patients with persistently abnormal",
-      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c"
-    },
     "study/45s/row/4fbf737dcedf76c4cd89@0ed7d1223c0d21ac4cdafb48e946b65ac03c9302bd5843350950714d96d5a32c": {
       "firstSix": "For loss of consciousness lasting 5",
       "locator": "PDF p. 4",
@@ -112221,18 +112203,6 @@
       "locator": "p. 165",
       "sha256": "e16d8c3636318ff9cfbb5af4d2ea59af2fcd5978d96de4944e4f3bf3589394e5",
       "source": "Harrison 22e"
-    },
-    "study/45s/row/98afc872fe59faa52af1@98afc872fe59faa52af1e693eb9883fd9f5a5438cf2cd93af93663e004c037c9": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: DIAGNOSTIC PROTOCOLS FOR OH AND RECOMMENDATIONS FOR SCREENING",
-      "firstSix": "In some studies orthostatic dizziness has",
-      "sha256": "16e79c3727593582a98850788190f22c6d81c438e2cd1f2a390eb9cb1601d669"
-    },
-    "study/45s/row/a160cfe0f0bafea9af61@a160cfe0f0bafea9af618a4e7ce0f3c6928e8dd0cb718c7f0a1824252536d348": {
-      "firstSix": "Initial OH is a syndrome of",
-      "locator": "PDF p. 2",
-      "sha256": "8f9b1ee720f6fd7ce50c60e68cb39b7378b5a602bf590fbe3f6f98bd2e422641",
-      "source": "hams/Hams8e-ch36-Syncope.pdf"
     },
     "study/45s/row/aee818bfa1b5b5bc1316@01f8c7b902c56a2dfbdfe2e91babe631012095505be71ace647044ca67f799cc": {
       "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
@@ -112294,23 +112264,11 @@
       "firstSix": "Fairly quickly the examiner moves the",
       "sha256": "e4fc8139202d8ec7cdc09a7e04986b65e32dc54f3e23216ae79d5d335ac8f822"
     },
-    "study/45s/sentence/172ca216148e1fd80fe7@172ca216148e1fd80fe7a4bea37db3be2f8ba525dc49333b2985f0033594db52": {
-      "source": "Hazzard 8e",
-      "locator": "p. 672",
-      "firstSix": "The American Academy of Neurology discourages",
-      "sha256": "4afc6907edbf01e4b3c72c5e559d051fc814c5c073a6b284518641202f40bbf8"
-    },
     "study/45s/sentence/1de45cc86fa1a95cd739@1de45cc86fa1a95cd739c60ce7fd91c89194f8e0179ce8005b99eaf63a013328": {
       "source": "Hazzard 8e",
       "locator": "p. 670",
       "firstSix": "Episodic dizziness less than 1 minute",
       "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
-    },
-    "study/45s/sentence/1ef133d12cd4ed4ca53a@1ef133d12cd4ed4ca53aea0fa2eaa9f89cc346df417376d4a58ddcf48354f090": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Other common disorders of proprioception include",
-      "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
     },
     "study/45s/sentence/1f099e76182bfdd2d548@1f099e76182bfdd2d5483d15b0dad543b6bd0aa257a95bd30e135688ef895a4a": {
       "source": "Harrison 22e",
@@ -112318,59 +112276,11 @@
       "firstSix": "Treatment approaches for PPPD include pharmacological",
       "sha256": "2f467156acfec7bb539125e125f49b08eb18132ce4bebf6d1c01ed9482047b51"
     },
-    "study/45s/sentence/25da9e00c588246d9ca6@25da9e00c588246d9ca6e9675881db4f8b08701c884c154c62dadae2907ee942": {
-      "source": "Harrison 22e",
-      "locator": "p. 162",
-      "firstSix": "Attacks of vestibular migraine and Méniere's",
-      "sha256": "7770a52b3cf78eb1677e5bf7c4dbeaa28a5c579b4f1e131ce7f2b0c2b8e3a6dd"
-    },
-    "study/45s/sentence/284e1171d8190e2a53e6@284e1171d8190e2a53e6bddb7ef7602e60a2b3df162ae2e81038a6c6904b6d1e": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "Of these only losartan reduces nighttime",
-      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
-    },
-    "study/45s/sentence/2c2888effb8bfe6c9a58@2c2888effb8bfe6c9a58fd123dfb6cb8f2d73463aadf255094e490f6260c6b18": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "Expanding intravascular volume is thought to",
-      "sha256": "e136192cf24363caa29e5d6713d7d1ddc989941e4a8fd8a49edaa57b0883ede8"
-    },
-    "study/45s/sentence/39199041d88fa8bb15a0@39199041d88fa8bb15a09a7dcd02c375cf2a20aacf9c2364cb7652e48d474b11": {
-      "firstSix": "Initial OH is a syndrome of",
-      "locator": "PDF p. 2",
-      "sha256": "8f9b1ee720f6fd7ce50c60e68cb39b7378b5a602bf590fbe3f6f98bd2e422641",
-      "source": "hams/Hams8e-ch36-Syncope.pdf"
-    },
-    "study/45s/sentence/3fd43a66788e6c927f37@3fd43a66788e6c927f37631a67263668c5c252e2f800102f45e580e47739a03f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "These include patients with persistently abnormal",
-      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c"
-    },
     "study/45s/sentence/4dc11225f1224b25e50e@4dc11225f1224b25e50e78ca0a51b82ad7b839e9ca57ed611171ac5c76bf638f": {
       "source": "Hazzard 8e",
       "locator": "p. 675",
       "firstSix": "An implantable cardiac defibrillator ICD is",
       "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
-    },
-    "study/45s/sentence/5669ea0fb820d5e19818@5669ea0fb820d5e1981807f3c489b7531b1b880664ba39117fe0b4452ef8b832": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
-      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
-    },
-    "study/45s/sentence/79155c0d807cf9e2e86d@79155c0d807cf9e2e86dd64d6755bfeab3f89456e40829931128e7e493a71255": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "Cardiac Syncope The gold standard for",
-      "sha256": "b691827be84d576b7ab1918c3247a7cf223428ad78d0d1c0c83952503609c803"
-    },
-    "study/45s/sentence/9587b68bba3b13c8644a@9587b68bba3b13c8644a6528b2d0e59f70174c4209114c01b1c844ef700ac60a": {
-      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Elderly patients 65 years of age",
-      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
     },
     "study/45s/sentence/99378f0108ce043ad743@99378f0108ce043ad743d6d75492bb4bf8ead5f998079bdd5809171c280110ac": {
       "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
@@ -112378,59 +112288,11 @@
       "firstSix": "In patients with the triggered positional",
       "sha256": "c04d7563cab238484a0ff1284fa371d6915144ab8bb98ac12beabe10afde35dd"
     },
-    "study/45s/sentence/9a4058b152b58d204da5@9a4058b152b58d204da58eb1eebb82903fbe82577d07f61f8c62cb7606df8911": {
-      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
-      "locator": "PDF p. 42",
-      "firstSix": "III C Bifascicular BBB Cardiac pacing",
-      "sha256": "419e35d962ec30140403c77673359872ed9122e7d7fc8303b3e16d7c17491f3a"
-    },
     "study/45s/sentence/b32602a49a943e7bf1bb@b32602a49a943e7bf1bbf211a06140060ca4c88936b9ca4cc87a0a40b6cc2722": {
       "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
       "locator": "section: USA.",
       "firstSix": "To help distinguish central from peripheral",
       "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
-    },
-    "study/45s/sentence/ba0d1d91847ad30fa2b6@ba0d1d91847ad30fa2b6a261ecb582b77c2e5a438fe646afdd75e54f9895d964": {
-      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
-      "locator": "PDF p. 35",
-      "firstSix": "In patients with reflex syncope cardiac",
-      "sha256": "dc3e81fc55ec2cb13628d33d67a34b72355cbb7486b178c3629fc4651e172dc9"
-    },
-    "study/45s/sentence/bf00c68a8f89ecd148bf@bf00c68a8f89ecd148bfa21b5db71d192ef0f66ad6c63e6e5927211965c10393": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: DIAGNOSTIC PROTOCOLS FOR OH AND RECOMMENDATIONS FOR SCREENING",
-      "firstSix": "In some studies orthostatic dizziness has",
-      "sha256": "16e79c3727593582a98850788190f22c6d81c438e2cd1f2a390eb9cb1601d669"
-    },
-    "study/45s/sentence/c432cae583a25eb541fc@c432cae583a25eb541fc38d06f90fb46c15acae3f3123b2f10444bdb665793f5": {
-      "source": "Harrison 22e",
-      "locator": "p. 164",
-      "firstSix": "Keeping the head turned lower the",
-      "sha256": "3ee236429fca9a897a92cfcdd5e7ad6b59cf5a2fd14392289aa9733038412096"
-    },
-    "study/45s/sentence/ea7749244da107629c03@ea7749244da107629c03caa26c4a750250f05f9177d19ed1dd841c85680e88dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 676",
-      "firstSix": "The patient should be told not",
-      "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
-    },
-    "study/45s/sentence/f14527093e079dea07c6@f14527093e079dea07c6c9df8e5bafdb1e3ea8a7b63eab3f945d1a602ffaf24c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 674",
-      "firstSix": "Transcranial Doppler studies or a magnetic",
-      "sha256": "6495bd35a746a2d3dc764d26e3c71dddde09f4d6580a43b487f9cd682b118ef8"
-    },
-    "study/45s/sentence/f64501ff91680b4843f0@f64501ff91680b4843f056afe2eab5fa100422e58c13a12df936395154e024d1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Adequate hydration increasing salt intake wearing",
-      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
-    },
-    "study/45s/sentence/f706c3437334c7c641f1@f706c3437334c7c641f1862966f90c8e88e93d9e86fa1f6f2b9678a78601c9a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 667",
-      "firstSix": "Noncardiac causes include respiratory causes acute",
-      "sha256": "957dcfb1fdabc3ce1df19067f5b520ba6a8a71228f6fb3234b47a99e990bef62"
     },
     "study/46s/sentence/3b10d6d7eece82e84e67@3b10d6d7eece82e84e67c0745c274dbdba10f22a191ec083ebdc158cc408e96e": {
       "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
@@ -142171,12 +142033,6 @@
       "firstSix": "Additionally those with evidence of conduction",
       "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
     },
-    "study/45s/sentence/342dd89a0438ee0cea07@342dd89a0438ee0cea07fc9b62a89e4f98c0f8e6fc62899096fcc817dad816a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 666",
-      "firstSix": "Monitoring blood pressure during common daily",
-      "sha256": "a079cae5b416dadd50d68b28fa634062bd05fe99e62ed2c113ae4a932f0977c1"
-    },
     "study/45s/sentence/206a494f9fdcaf8f332c@206a494f9fdcaf8f332c68e6b682e736fc7e6694bf796dcf5a4edb9f4d52f9be": {
       "source": "Hazzard 8e",
       "locator": "p. 673",
@@ -142194,78 +142050,6 @@
       "locator": "p. 675",
       "firstSix": "Their prolonged use may compromise central",
       "sha256": "7919037b0e48561028516e8c6a9649e09bb89241656bd393766481f3012f3c07"
-    },
-    "study/45s/diagram/556e6d2a75a50af8b247@fedaa80ab9a8cd754bbabe4d13f1bb5f38c14c15ce15999bba422011e26ad7c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "EVALUATION OF SYNCOPE AND DIZZINESS Evaluation",
-      "sha256": "5c3539e804ade35ba7eda981ca057b6a3d61180f1b45088401f93e92f353f2d3"
-    },
-    "study/45s/diagram/556e6d2a75a50af8b247@13652f7124478c1277ba662ad3ba0560204109c6226be5e50985e81884c4e932": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "For syncopal patients a baseline ECG",
-      "sha256": "ef6a53f81fba6f9517085f62a5ee17b4747a22aba9e4d5c996a3814cbed378c2"
-    },
-    "study/45s/diagram/556e6d2a75a50af8b247@66cb91a9f27a6b962560e23ce8832add77f4b367b4b4fc8a1a9462bdb7663f9b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 672",
-      "firstSix": "They should have orthostatic vital signs",
-      "sha256": "ae81e8c876e08d76a7cd3e297dd3a41b500c2b8163fa40af233e529bdda2a247"
-    },
-    "study/45s/diagram/556e6d2a75a50af8b247@376a0859609da8f3f4e0528e861b071db0daf50228b69fddde66bb80a05a3160": {
-      "source": "Hazzard 8e",
-      "locator": "p. 672",
-      "firstSix": "Sometimes intravenous fluids are given before",
-      "sha256": "7c1aace23e5dea34f1ef795a52d81f5b645f8c4a71942bb1af843f3476976335"
-    },
-    "study/45s/diagram/5b8f5405f8472fc252d3@5b8f5405f8472fc252d328f530dee30d265863ad6b13e7a5898376006db12335": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "Hence it is crucial to identify",
-      "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
-    },
-    "study/45s/diagram/a178d203b3eb39f7d58a@beeb566a3992ada29b43463042a57e5bfbea649323fc8c9f8d7af5f5374bc839": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "On the other hand patients with",
-      "sha256": "ca31a5d134f5eb050aea97f0903e9489566a42abc8d21e06ada8de666023188a"
-    },
-    "study/45s/diagram/a178d203b3eb39f7d58a@fbbb68c2f7000013a3b642f492314245f3f65880f87f0e54766451aea02fea7b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 672",
-      "firstSix": "Given their higher diagnostic yield ILRs",
-      "sha256": "f1f47b7c114f09e4676ef1250fb47fef8569229a30381e0f5deb86bc8b7cb9d7"
-    },
-    "study/45s/diagram/a178d203b3eb39f7d58a@cbabe515ac61c2d25f566ad60897be2ed55d75412bd793f1021db585b997a015": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "However the commonly used 24-hour ambulatory",
-      "sha256": "b98cc691396a8069e13cb9a2c843cc272dd42710ce7f47622eec070a0fc78489"
-    },
-    "study/45s/diagram/abc9a2141f3cff225672@8ec939fe7cf1089c401a0ca3a090740e724f6fd1c81aefe57a81588d011792ae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "Frequency and duration of dizzy symptoms",
-      "sha256": "4b9c09eb0f31796fe48e78eb3541b3195c0f5bd0bcf58ea2e0768678b45016b6"
-    },
-    "study/45s/diagram/abc9a2141f3cff225672@0f83bee46aee7cfc6808bb7a17e88060f140b547dc918da95e1b404dfcce59a8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "A focused physical examination is an",
-      "sha256": "202b0155c03e9c4b4d5a581f8c7736aeae8b6cbdbb6e2be7aefe13029b11647f"
-    },
-    "study/45s/diagram/abc9a2141f3cff225672@7c0a8048000c323f3867d997afdbac37dc8adea4929233c22dc59b6ed6cef568": {
-      "source": "Hazzard 8e",
-      "locator": "p. 674",
-      "firstSix": "If the dizziness is presyncopal or",
-      "sha256": "1a1502fbee7c7c8db166b1b01298f2ab2f0873cca44beabc098c184d3c3daf5e"
-    },
-    "study/45s/diagram/9acd239e3b7a92e22701@9acd239e3b7a92e227011ca534a0e8a72f5284f07b36bcc6e7a5b55e16017cfe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 674",
-      "firstSix": "Magnetic resonance imaging MRI is preferred",
-      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6"
     },
     "study/45s/row/26aed3c41bf058c77fb9@e3c467456e9bcf0c018f6229423c13213ee1e1ddd3ebb46affbe543186c92438": {
       "source": "Hazzard 8e",
@@ -158943,23 +158727,11 @@
       "firstSix": "This category applies to people with",
       "sha256": "2affb8c4e2478510138ac761393a7ea74983c251a2235aacdfd3eb91cd767dc5"
     },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@7236f489a3a746e407bd02cf2d716d56de3956ab104d9f7f957a567f7f84a826": {
-      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
-      "locator": "section: USA.",
-      "firstSix": "To help distinguish central from peripheral",
-      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
-    },
     "study/45s/sentence/48476bf2259fe99b5ad2@48476bf2259fe99b5ad213c82ce20ab7042940801b030597eb746a3d6f03e54d": {
       "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml",
       "locator": "section: Clinical indications and contraindications: risk–benefit assessment",
       "firstSix": "Usually the benefit of performing CSM",
       "sha256": "35222c046b58cc5bd2042d3421a5b96f78d67d0ac10f977160dd4b434e989f7f"
-    },
-    "study/45s/row/3c46003b400065405733@95f483afc419bf46006e1a3eb23e55aeb983e7430d93a2c7517582756be01e81": {
-      "source": "guidelines/FDA-label-midodrine-B4-rehab-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "CONTRAINDICATIONS Midodrine hydrochloride tablets are contraindicated",
-      "sha256": "4a9ae111cd4c5094642fdf8df721dc00038f5761c2762d8793f6683caba15464"
     },
     "study/45s/sentence/e88077cabd296107cac6@e88077cabd296107cac63a40d38579d4b9d3d693104b6627aed926c510ee3d66": {
       "source": "Hazzard 8e",
@@ -158967,53 +158739,17 @@
       "firstSix": "This maneuver should not be performed",
       "sha256": "7d033827ac6455d9e0095618c2a90358cd02b01de3d3ef535c133d216a72feb4"
     },
-    "study/45s/sentence/d3fda44a619916c63cd1@d3fda44a619916c63cd1e0ae714e63e2376a79b8e5fc74cab4e398fd024df179": {
-      "source": "guidelines/FDA-label-midodrine-B4-rehab-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "CONTRAINDICATIONS Midodrine hydrochloride tablets are contraindicated",
-      "sha256": "4a9ae111cd4c5094642fdf8df721dc00038f5761c2762d8793f6683caba15464"
-    },
-    "study/45s/sentence/fef7dc95fee3af72ee54@fef7dc95fee3af72ee547fb8c499bfe98fb3c055b36bbf9d1f94160e1d30f77f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Pharmacologic treatment for severe forms of",
-      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
-    },
     "study/45s/row/22091d427b76cac543d0@dbe21f3d39080c24179dd516664452f5809f4844e1f5eb2d436b52176c55792a": {
       "source": "Hazzard 8e",
       "locator": "p. 675",
       "firstSix": "Pharmacologic treatment for severe forms of",
       "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
     },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@adb26fb8745a9e2db19feb565e6f2ed9e73aaa9dcfa68765da52fe424a96db38": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "In this test the patient is",
-      "sha256": "a739588cb99931c7392f34a01a3872ddfdd1a38ddecbb9cb77a49e6eb2236d85"
-    },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@746b1c6890149dc80579e60ae51ab894f8c53cb08f4e3658e4d67f6df306db76": {
-      "source": "Hazzard 8e",
-      "locator": "p. 674",
-      "firstSix": "An audiogram will reveal sensorineural loss",
-      "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
-    },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@52acb44f78d0ea82fab913f572b16c203c03afdd2d88740e94f824e8486a6c23": {
-      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
-      "locator": "section: USA.",
-      "firstSix": "To help distinguish central from peripheral",
-      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
-    },
     "study/45s/row/22091d427b76cac543d0@5e2236a3ab97567106b61542831ccffc6145f854de8a221146d6cb46c78a89a2": {
       "source": "hams/Hams8e-ch36-Syncope.pdf",
       "locator": "PDF p. 9",
       "firstSix": "Synthetic mineralocorticoid a volume expander that",
       "sha256": "4d854432e73372fbb04bf1d126fee3dad46a50e82628cbc26d5ca0c464eab670"
-    },
-    "study/45s/row/3c46003b400065405733@d6e119c042c601f6d2cd68ea9d5f41450f430523e05c1fbf0dc96854ff65fde1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Pharmacologic treatment for severe forms of",
-      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
     },
     "study/45s/row/22091d427b76cac543d0@8d3515b62b7c8230cd5bcacc90be9642ff9aa4a8ed1d42dbc3b1d284133ac60e": {
       "source": "hams/Hams8e-ch36-Syncope.pdf",
@@ -159026,30 +158762,6 @@
       "locator": "PDF p. 9",
       "firstSix": "Fludrocortisone 0.05 to 0.2 mg once",
       "sha256": "e8098a45af1bda36ea70502c278a5abed745da0d46763ed9f5c8685e64ce1397"
-    },
-    "study/45s/sentence/b58de7bf43f559cc769e@b58de7bf43f559cc769e085651eeffc98d53f717b4f689de2b2a6be927fec291": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "It is a synthetic mineralocorticoid frequently",
-      "sha256": "48bec913835da7f6ff0206729157110a305906d1ad8976ee0a4bf294e41a235b"
-    },
-    "study/45s/row/3c46003b400065405733@e0922132e1bcb01a15588379e5d17a4237cfcbcf2b1fc054f7d6e376358192cb": {
-      "source": "hams/Hams8e-ch36-Syncope.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "Administer in the morning midday and/or",
-      "sha256": "a2ef570f869a84a1a5a4c58bd4a0491d29100e700e2df34b967e1bffb890e3f1"
-    },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@c7bcb22f0e440e2b39f37e90d13f86468771c7c7d2f77d22d697c1e4ccea5f03": {
-      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
-      "locator": "section: USA.",
-      "firstSix": "To help distinguish central from peripheral",
-      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
-    },
-    "study/45s/diagram/fd2ba22b9b0fbc52acc0@7e11bfe12f586d2d0f8958ac8bc9d0a9106d5fa3c7fa25eccd8a2108dddb873f": {
-      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
-      "locator": "section: USA.",
-      "firstSix": "To help distinguish central from peripheral",
-      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
     },
     "study/45s/row/22091d427b76cac543d0@44ec9b767a08e2a2d529387e8c94aea4b74e10dc82850de9c717047e650acd57": {
       "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
@@ -167676,18 +167388,6 @@
       "firstSix": "Therefore it is reasonable to withhold",
       "sha256": "75d8281d48b41919a53de440f1b760dfd9533bbfe5004a3920b19ecd06c229f7"
     },
-    "study/45s/row/6478d013a82e3257584f@f607b443ff048d1ffbc13cd0d304727d7baa582622c75f82e5f161feb7c709b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Episodic dizziness less than 1 minute",
-      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
-    },
-    "study/45s/row/6478d013a82e3257584f@96b38f72915bc8168bf1403ca9eb8e61e9db4697ffa6a8a0cb3b63c3671efe93": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Episodic dizziness less than 1 minute",
-      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
-    },
     "study/45s/sentence/f5ddb7b65d3e94807774@f5ddb7b65d3e94807774dbd3c7549daacbbe2038bc8314ea04e1e32a6544a588": {
       "source": "Hazzard 8e",
       "locator": "p. 666",
@@ -167717,12 +167417,6 @@
       "locator": "PDF p. 32",
       "firstSix": "תרופות 30 mg X1 ECITRALOPAM AMIODARONE",
       "sha256": "e9fbe194e9a839f0fa4e67d1baad8ae7b9b4a870b49a3b374d69bfa1644c926e"
-    },
-    "study/45s/row/b4d9120a4a9bea79c586@9d5270ab5a047e8cb5ee82ab8435c3d56d95279d8a874c7825ad10411a8a58b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "These include patients with persistently abnormal",
-      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c"
     },
     "study/45s/sentence/9c6aabb6398fa85c2b54@9c6aabb6398fa85c2b546382c6ce13b08519364485d1dc70fa4926ed949045a0": {
       "source": "subspecialty/2021_key.pdf",
@@ -167802,12 +167496,6 @@
       "firstSix": "CSH is objectively defined as asystole",
       "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
     },
-    "study/45s/row/d7aec35609bfd24a7126@310ce67ac8a367bbe6357d1e2aba0c161a0cbe35f0181a489394df51815b035a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 669",
-      "firstSix": "The recommended duration of carotid sinus",
-      "sha256": "f269cc2a031e0ec3115c79a9cc4e899960f42865336bfd127c3b5ad51c0a7eab"
-    },
     "study/45s/row/3790c7c09bf981ad59f4@f7edb0d6b753908a44dc48b1f9f3cfa2c6e8be627af0470c15ab75af7861679a": {
       "source": "Harrison 22e",
       "locator": "p. 164",
@@ -167855,12 +167543,6 @@
       "locator": "p. 665",
       "firstSix": "EPIDEMIOLOGY Syncope Syncope has a lifetime",
       "sha256": "09dcaded0b366b75349e2708a04d75bea61470a9a94ab77dd838be56259dcb86"
-    },
-    "study/45s/row/6478d013a82e3257584f@03b48edc66b0c458fae1493ddf4148002196c186ff023d17de4b30189d131952": {
-      "source": "Hazzard 8e",
-      "locator": "p. 670",
-      "firstSix": "Episodic dizziness less than 1 minute",
-      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
     },
     "study/45s/row/b4c6d93ce4543c225385@68ab00c158015dc59be0c605936e737334a72cfc0abae457f00adcfb2c0a4c4f": {
       "source": "Hazzard 8e",
@@ -167928,12 +167610,6 @@
       "firstSix": "CONTRAINDICATIONS Midodrine hydrochloride tablets are contraindicated",
       "sha256": "4a9ae111cd4c5094642fdf8df721dc00038f5761c2762d8793f6683caba15464"
     },
-    "study/45s/row/d7aec35609bfd24a7126@9958b6b3a825a46045cc5cb3f686e1b6f47879f2920378c3866dc021883f3778": {
-      "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml",
-      "locator": "section: Clinical indications and contraindications: risk–benefit assessment",
-      "firstSix": "Usually the benefit of performing CSM",
-      "sha256": "35222c046b58cc5bd2042d3421a5b96f78d67d0ac10f977160dd4b434e989f7f"
-    },
     "study/45s/row/54c276134859ffe7ea7b@e1214a167ea1b072b61911776db885e94272597d9a6f11aad1d8b7b03727b98f": {
       "source": "hams/Hams8e-ch36-Syncope.pdf",
       "locator": "PDF p. 9",
@@ -167977,12 +167653,6 @@
       "sha256": "e9fbe194e9a839f0fa4e67d1baad8ae7b9b4a870b49a3b374d69bfa1644c926e"
     },
     "study/45s/sentence/99313665541945d2e2b5@99313665541945d2e2b5657862db469cbc46346d2a204cec7e75dac382a9c481": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Adequate hydration increasing salt intake wearing",
-      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
-    },
-    "study/45s/row/bcbdd79d5f2e3e0d445c@3d9357815e5702a8bf4cff801c1ea53d76d8e39fe4e4648e93e798f1bd3fe978": {
       "source": "Hazzard 8e",
       "locator": "p. 675",
       "firstSix": "Adequate hydration increasing salt intake wearing",
@@ -168059,12 +167729,6 @@
       "locator": "p. 673",
       "firstSix": "The diagnostic criteria for BPPV are",
       "sha256": "e33e5884f77114cf68f081d7f6348aa23283e5b2e1162260cfc53f40cc35411b"
-    },
-    "study/45s/row/b4d9120a4a9bea79c586@a2acd7d0ad65f051e8a77c1167e740c28b5db64ca7b376f9da2d94cc063dc9b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 673",
-      "firstSix": "Additionally those with evidence of conduction",
-      "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
     },
     "study/45s/sentence/13185011301b1ad7be88@13185011301b1ad7be88860d01df847e714fc55f3efb5d52f88ee2afb126e23b": {
       "source": "Hazzard 8e",
@@ -384948,12 +384612,6 @@
       "firstSix": "In UC two major histologic features",
       "sha256": "8268aa2ad550cb51114498e389164d2c030a41aa52212cfb09d42963f3f56307"
     },
-    "study/45s/sentence/e651ce1a5a0a4c956092@e651ce1a5a0a4c956092a123d843446c04905e2ba4fd15b04f792da4ca282376": {
-      "source": "Harrison 22e",
-      "locator": "p. 158",
-      "firstSix": "By maintaining pressure in the autoregulatory",
-      "sha256": "6dd9919e92565336d4d77dd7ccd300001232583f54d89fee3073c80f47f2a5f7"
-    },
     "study/45s/sentence/ca8eaabf2097ed4d182a@ca8eaabf2097ed4d182ac4220a1d8781d74785c33aeb4af7fb6098b8cd0db33b": {
       "source": "Harrison 22e",
       "locator": "p. 158",
@@ -414742,32 +414400,6 @@
         }
       ]
     },
-    "study/45s/row/fffa206b512d6ecf8d9f@42f9d95a91e94a4450f626daf0c15ebc6f9a055b9d9d68f80201213374cf64fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "However the commonly used 24-hour ambulatory",
-      "sha256": "b98cc691396a8069e13cb9a2c843cc272dd42710ce7f47622eec070a0fc78489",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 672",
-          "firstSix": "1 to 2 in unselected populations",
-          "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
-        }
-      ]
-    },
-    "study/45s/row/fffa206b512d6ecf8d9f@4b9d05ba7469461b77f69456c4d770c02a44db37567eecb4da55ab7b4d772eff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "Since cardiac arrhythmias are evident in",
-      "sha256": "1801d32448919617a9c53d6a05aeef5cc1f69d4a71af606bc3d1c3836aad2143"
-    },
-    "study/45s/row/fffa206b512d6ecf8d9f@709bcc5a155ac97269cfe08495c66e18f3a95c9637d543581837ee52341b2bdd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 671",
-      "firstSix": "Cardiac monitoring may identify diagnostic abnormalities",
-      "sha256": "e73eb67cbab44245346c19bcabf5ac02cd17af6b654d3b0e3d19b13f86ecf037"
-    },
     "study/4s/row/f6f83e3cf535674e90da@4b7731f5632c8b7c8d026d7d8d60a7b319dd4e5d6d6a94848afd08d17b521633": {
       "source": "Hazzard 8e",
       "locator": "p. 73",
@@ -425585,6 +425217,2840 @@
           "sha256": "6bfa0300911791881d2bc00769544f701f44e94587a81a4604246ef13865c064"
         }
       ]
+    },
+    "study/45s/row/8f5df364a04f356712a4@f607b443ff048d1ffbc13cd0d304727d7baa582622c75f82e5f161feb7c709b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "study/45s/row/8f5df364a04f356712a4@7595905395ba51770768f6c30cf51fef774602563ad4d2b2d5b23f46cc9be0ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "study/45s/sentence/5184e1f0d7c7de429286@5184e1f0d7c7de42928685245a5e524996c80af8ea6098a19c9d7733e3c0c0b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "1 to 2 in unselected populations",
+      "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "I C Holter monitoring should be",
+          "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
+        }
+      ]
+    },
+    "study/45s/sentence/92732656c8cbad594d65@92732656c8cbad594d653f18c227bc6351a2d25bba675ae092e51ac2359c0613": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "An alternative option is an abdominal",
+      "sha256": "d3e947609c546a6d657c531183df6efe86797d5252040f02f83b049b3251ff6a"
+    },
+    "study/45s/sentence/1762e7d6a68045cb1d5d@1762e7d6a68045cb1d5d393db4623f6f852e03e86717abe64bb07ef8fc2d384b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 911",
+          "firstSix": "Three FDA-approved AChEIs are actively prescribed",
+          "sha256": "61b2b40e3e41da8305b38bea6d8508cc10fa25323618ebebbdc82bdff00e9d85"
+        },
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 42",
+          "firstSix": "I C Cardiac pacing should be",
+          "sha256": "e30eb28a142bcbab3b361332ae4e4106b7e32db99b89e00f5a5732a992570939"
+        }
+      ]
+    },
+    "study/45s/sentence/e07687362fc6d8bf039c@e07687362fc6d8bf039cc8459a579f80902e4f2eed6974459cc5922ff17840f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Some patients may also benefit from",
+      "sha256": "232cf0209e0415de0b7484ed6d3af30305d7cc7f4d68759de19fe53916bbde9a"
+    },
+    "study/45s/sentence/4dc6b7027eda9bc1e851@4dc6b7027eda9bc1e851ee98d1609e6e8275a717912bb29ff96fc6ab90738699": {
+      "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Delayed blood pressure recovery can be",
+      "sha256": "8562e29d03df7e73ef4b3ce4abd1a0552167eb5f0e0fd41d89f073555f1873fd",
+      "also": [
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Medical history taking",
+          "firstSix": "Medical history taking is crucial for",
+          "sha256": "ca8311d0461d4442234bcb29c3011e914ef4cc664a713161bc297b69e06c2d0c"
+        }
+      ]
+    },
+    "study/45s/sentence/c9527222390dcddd6223@c9527222390dcddd6223664dec31fa7ee2773f54fac52ce4590bb2af7274111d": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "5.4.2.2 Paroxysmal ventricular tachycardia Syncope due",
+      "sha256": "449a052a8901e885384798fb4c905e39e4d897f90687cbaf0f22bffaad3855f5"
+    },
+    "study/45s/sentence/dda6ead245ce09fc846f@dda6ead245ce09fc846fab98bf911ee11a3b361fc57191b547509d5e88c77183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Vertigo is defined as a sensation",
+      "sha256": "67969ccb94643b6a3fe956f850b2859e7d226118e74e1869af21c3fe1ea144a2"
+    },
+    "study/45s/sentence/51e7666bf32a58f3228d@51e7666bf32a58f3228ddd5a282739c6a36e6ee4d7f73280da8de3ae382d2194": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Injurious events such as fractures and",
+      "sha256": "3c47151b7995396e755af46120c6dcd758d671b7b2dcb70b8081dc36c9558ec2"
+    },
+    "study/45s/sentence/63409872496aa9b902b4@63409872496aa9b902b48851b5d75c976441c6c46b3ee56fd11472caf01a0b76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Myocardial infarction MI can also present",
+      "sha256": "d8ba119f3c95f4bd45b87a2f5fff8ec1994c564f6909ac546f86385be5bd230b"
+    },
+    "study/45s/sentence/80d5e6eca82bd2c38cd2@80d5e6eca82bd2c38cd2569a167f5007069a82198e2c3a34feb197c369303fb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "If the dizziness is presyncopal or",
+      "sha256": "1a1502fbee7c7c8db166b1b01298f2ab2f0873cca44beabc098c184d3c3daf5e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Presyncope is a sensation of impending",
+          "sha256": "1bfad3aa4e31bcff656e126526cba6925a7c18022af3e5959e6ee2f5f83f9dcf"
+        }
+      ]
+    },
+    "study/45s/sentence/727ecbf8a803560413c0@727ecbf8a803560413c0dd7ff13fd0edb5d7043f1782ab7e07180fd7b92f33de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Although most of the abnormalities detected",
+      "sha256": "612a64b30653846f110887091663ad3d25f38b1b335da892286abbf5212c389f"
+    },
+    "study/45s/sentence/5fac7ee4c9e26db5e27d@5fac7ee4c9e26db5e27d24dcb5869a90058f64014a4a44922bc8671c3d425bcb": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: DIAGNOSTIC PROTOCOLS FOR OH AND RECOMMENDATIONS FOR SCREENING",
+      "firstSix": "Timing of assessment directly affects the",
+      "sha256": "c9507bc394e552dc015ca06163f19085c1961b93d2f7fd3392a811979eb7f6f6"
+    },
+    "study/45s/sentence/32d7e9c5b1bd5f4257a6@32d7e9c5b1bd5f4257a6f8e0b7addc24294e390229b968b79d2bc2cd02548e11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "A wide-based stance and an improvement",
+      "sha256": "02a89e2ca99e4b0be5c49b7a99bd9ac27f6f1f4d944a1a3d9d2ddc5d751ae1f1"
+    },
+    "study/45s/row/5abe5dcedccfec231aaf@5abe5dcedccfec231aaf02910e46b1aad206bbc218619bf79fce124c76882822": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Additionally those with evidence of conduction",
+      "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
+    },
+    "study/45s/sentence/4218de9a0074912ede6d@4218de9a0074912ede6d96cb8a31c1af5f3dd469090c445cf1fcefe0a0f1f47c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "TO HOSPITALIZE OR NOT Approximately 10",
+      "sha256": "3d33b70c01c44649622c88b967cdaf64f46500b380e4a6e0403b61704ccc7538",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "Hence it is crucial to identify",
+          "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
+        }
+      ]
+    },
+    "study/45s/sentence/ca63512309d36c73d88b@ca63512309d36c73d88bf553b6aa98d8c00e764507b0ec0453ec92dc5c556b7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Citalopram 5 10 20 GI distress",
+      "sha256": "fa3c4d14077875efd8193698713c823b9a00048e9c98822e4759a40b617fb024",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Escitalopram 5 10 GI distress sexual",
+          "sha256": "7aa915b21af4b76162c83b41f69b69cba00c6eb49bd803e19720cbde4e2e027a"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 929",
+          "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+          "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+        }
+      ]
+    },
+    "study/45s/row/e978ef22fe011a6c7f75@e978ef22fe011a6c7f753805b4cfffd0a2bd3ba41f9cb27938920e577f2b4642": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "movements 30 60 s Never 15",
+      "sha256": "c9ea2231bb4c21b79e8440da274ee963e1899c3ca712c1dde1aa6cb7085cf368",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3419",
+          "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+          "sha256": "76836e649593c5ef62f4d93e1267e25f2bdd51e27b609f4ef3c93da6d9702838"
+        },
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "כאבי שרירים ג",
+          "sha256": "d28fa2be07712efa0001c89a4b3e3d7cb2483bfd7be3c287c0d8fdec11f78740"
+        }
+      ]
+    },
+    "study/45s/row/40e2e103d2a945475c14@b2359fd7bf747a58512bbc0fdd5d37f26179d8ebc591440e89f7a5939bc1aa4f": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "E VESTIBULAR SCHWANNOMA Vestibular schwannomas sometimes",
+      "sha256": "e7d8a3ee3f65769bdb2cac9879e12b1d70505b703accbaf805379c00935f9246",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 674",
+          "firstSix": "An audiogram will reveal sensorineural loss",
+          "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "The absence of a corneal reflex",
+          "sha256": "084f768eef80d60f802ce7d97131b29b1a9e394a362c60e2559372a1fd9bb0c9"
+        }
+      ]
+    },
+    "study/45s/sentence/b93db9c14995f5b0d118@b93db9c14995f5b0d11848b7b0abbbd2847333d98a2cdf76bd47f1f7b4266f8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Since older adults are effectively partially",
+      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695"
+    },
+    "study/45s/sentence/f9c2ba54bc6010d119be@f9c2ba54bc6010d119bedf800d8bbc9948f30cc523af6e3e4d91e784452fceaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1",
+      "also": [
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Eating frequent small meals and decreasing alcohol intake",
+          "firstSix": "Postprandial hypotension is defined as a",
+          "sha256": "7202357a544566cc418d5d3313d0aca275acfd687c840cdb70b8e5addd6d4c3e"
+        }
+      ]
+    },
+    "study/45s/sentence/76a82d5f27e55793e4fb@76a82d5f27e55793e4fb7970a14d5fef26611d02dd09d7c2deaa5de0a3a32e5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Avoiding alcohol use eating multiple small",
+      "sha256": "6350cf3866187d71b6db4d088118389f82c9c6d16c0665c501641ddbd4e3aaf1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "It is also important to avoid",
+          "sha256": "6f58154b231500ae8ee3dd3853167b5e6b5418b3665efec3c6c033c08244b2f2"
+        }
+      ]
+    },
+    "study/45s/sentence/62bbcfeba184244c99e5@62bbcfeba184244c99e5065812c3fa2f51e4f0007524a8fca23cbd8fb15db02e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial physiologic changes that predispose to",
+      "sha256": "eb29d2c9cc5159afaab8dca4ab7750fd6ae0b094c4fe162e4250656e345ec697"
+    },
+    "study/45s/sentence/df0821212fffc6d7e28f@df0821212fffc6d7e28ff9409ed1497a795d48eadc2d13d7bb9de2139cf6b540": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "10 Ambulatory blood pressure monitoring can",
+      "sha256": "2d5722c9d952f820dc53122beade6016585cec4cd65e537ed15b5f6bd7cd499b"
+    },
+    "study/45s/sentence/860b293e2c3da2d0d9b6@860b293e2c3da2d0d9b6f5e917f574ba77aa82330194d065b5f22993a5497df8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "The aminoglycosides are especially hazardous because",
+      "sha256": "99fa80cc55a19bf0228e3e1030d463cbb65eb65a4ec501c0dfa12512330923d3"
+    },
+    "study/45s/row/40e2e103d2a945475c14@84ef65eedc7a5482dc25161b1ec989e30ed6b1d5cb96544d4f76318c5f5960e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The absence of a corneal reflex",
+      "sha256": "084f768eef80d60f802ce7d97131b29b1a9e394a362c60e2559372a1fd9bb0c9"
+    },
+    "study/45s/sentence/24b5a67577dea02b33d6@24b5a67577dea02b33d6df76361904ba9c2a23b6d8edf4becac68881c01dda4f": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Vision interventions",
+      "firstSix": "GRADE E Recommendation details and justificationEvidence",
+      "sha256": "f93e3abf2c3e794d71676c500644294c5b1e419bc2c6798db9b6bb16a8dd63e8",
+      "also": [
+        {
+          "source": "guidelines/PubMed-12410892-Lord-2002-multifocal-glasses-falls-JAGS-abstract.txt",
+          "locator": "section: RESULTS",
+          "firstSix": "Eighty-seven subjects 55.8 were regular wearers",
+          "sha256": "bcfbaa68fbf041a2b9ba3de5d4cbd1dbde924dea2ab9f929d4f620fc1f62ed16"
+        }
+      ]
+    },
+    "study/45s/row/26fba81655b929097766@9d5270ab5a047e8cb5ee82ab8435c3d56d95279d8a874c7825ad10411a8a58b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "These include patients with persistently abnormal",
+      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c"
+    },
+    "study/45s/sentence/6d973ee2ee654b4444a0@6d973ee2ee654b4444a09472e133ab49a072eb8d2be7298f85d7b2f9d323daf6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "An implantable cardiac defibrillator ICD is",
+      "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
+    },
+    "study/45s/sentence/5605e907e9eec4842c7f@5605e907e9eec4842c7f429d16835ae191b77bb1da06a970b5548141c02bb4b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Recovery is usually rapid but older",
+      "sha256": "49d70695d76e97b5b21a012eeb425fc280d20e8bb5309aad1b81a7321725775e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "The post-recovery period may be associated",
+          "sha256": "40dfa61a9fe045d6e0ebcd3c5a7aeb4eb2f00b64153ed4f7c95884ba2ca35c12"
+        }
+      ]
+    },
+    "study/45s/sentence/d3cc4c7e10181480eebd@d3cc4c7e10181480eebd277dce50003e8cea386cde59c774449db1f45e6c37e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "The older patient may not recall",
+      "sha256": "f436af800ecdd24bf68153eebbf75bcfb431e9f6550f427be2ee9baa2fcbcdaa"
+    },
+    "study/45s/sentence/52fe3c4d5f8c59588e17@52fe3c4d5f8c59588e17b3b90e36489805f1788db59ed037b1488fd02b06f1db": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "A central lesion cannot always be",
+      "sha256": "be24acfdb0af46b0fbd170c6a714e999dade0809c39c6f2da2c10051a1d2b597"
+    },
+    "study/45s/sentence/d5e89d798c0577fffc14@d5e89d798c0577fffc14fa43096aced0972643b958d0f8779e3960c34e9a74d5": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "6.1.2 Falls Syncopal events may be",
+      "sha256": "7194e3ce8dd7b75c53c2d51fa56bc5f9d853dd881d955168a56205f77f71aa53"
+    },
+    "study/45s/row/6187afd247f031c654fa@6187afd247f031c654fad5e5f0f8a9231fbf1330f1ce7f3cea0d96ccf0bb2e06": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "Drug-induced acquired prolongation of QT interval",
+      "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+    },
+    "study/45s/row/92d7b6e98c199e036772@92d7b6e98c199e036772185369d96de8ac54cef76f48c971a321d9c7212d93bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "Drug-induced acquired prolongation of QT interval",
+      "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+    },
+    "study/45s/row/d5ede51d72ac9dae6e9b@d5ede51d72ac9dae6e9b7c90f37487d2a3abe6b523ca96083b7af4b967ef9c28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Tricyclic antidepressants antihistamines and cold preparations",
+      "sha256": "a3d502c274429dd319dcedad7a9d8878372e64121e7fa78b130a91c79855ce64"
+    },
+    "study/45s/row/a5f83c7f06fb3079fb81@a5f83c7f06fb3079fb81b90fb6091b28d83e59fc96433e09fc7716ca2216a298": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Escitalopram",
+      "firstSix": "Cases of QT prolongation and ventricular",
+      "sha256": "31a0c9b943b89048c3da1b9fe00514e62f267120cdea55c01fe2d720803dc168",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1970",
+          "firstSix": "Drug-induced acquired prolongation of QT interval",
+          "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+        }
+      ]
+    },
+    "study/45s/sentence/33b2f752b06e4d62b6b2@33b2f752b06e4d62b6b2f35f427d713b3142a6830e262a6769d76dff6a3f2c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Although recommendations for the pharmacologic treatment",
+      "sha256": "03c48792c6e15808b97f295757f98e5265387ddd680e4c68a4b3488dbf333587"
+    },
+    "study/45s/row/21635378543ecd597dbf@21635378543ecd597dbf8cd8351251808cc9ae4fb232dc044ae889008f16e602": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "Drug-induced acquired prolongation of QT interval",
+      "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+    },
+    "study/45s/sentence/b7ef352e500c8f11cee4@b7ef352e500c8f11cee4be12b8c504b4b6bc683df19980bd5ff2f8765fc1f390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Common examples include antihypertensives antiarrhythmic agents",
+      "sha256": "b90257ca6f4ac7c7a7a1a55de5988092f3a5784ced5eb4670b8200f8274c481b"
+    },
+    "study/45s/row/db289ce1b6a38a6287d8@ed5ef47fe674cd68dd80bd00f792cf5dfd6980009ed199aadceb4c7d9f3b9507": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Some patients who have had frequent",
+      "sha256": "4672f839d23921b1e2000d7123b8a223bcc98ef6fa99456028fd0c9932d0ff0f",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Even in the absence of headache",
+          "sha256": "45152af753ef2a978d83f08c33dad4d536a5512846fd72f887886938e4ed1c65"
+        }
+      ]
+    },
+    "study/45s/sentence/ebca5fff96522b8b59f5@ebca5fff96522b8b59f57da098234e9743e788c27a2eb6a5e2d1fe272f016a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "History of heart disease neurologic deficits",
+      "sha256": "358ead40cb20cf44ccc72266a7ee1e77404877ca1f20923846d9a53075d3efa6"
+    },
+    "study/45s/sentence/e55ad924c67d7c8c7129@e55ad924c67d7c8c7129b39988fea16ca58c962df2e4cc636aef4555c7f1d02d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "EVALUATION OF SYNCOPE AND DIZZINESS Evaluation",
+      "sha256": "5c3539e804ade35ba7eda981ca057b6a3d61180f1b45088401f93e92f353f2d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 671",
+          "firstSix": "Did the patient take hypotensive or",
+          "sha256": "5cdfe4ddcbbe0edc0c3bac98af6d0ec8dcc5ae72dfee185b132bc985b0733b39"
+        }
+      ]
+    },
+    "study/45s/sentence/0d3abccd5a7284584e4d@0d3abccd5a7284584e4d245b205546b765f3c7fb2f1f216b9df8aaf3d399db39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Frequency and duration of dizzy symptoms",
+      "sha256": "4b9c09eb0f31796fe48e78eb3541b3195c0f5bd0bcf58ea2e0768678b45016b6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "Providers should inquire about the precipitating",
+          "sha256": "5c0ff54e17076e42f64e8b09231fea8a526e3cfe2ecef31a1c8ae5adfb0dc41d"
+        }
+      ]
+    },
+    "study/45s/row/512f02b2063ffde86043@512f02b2063ffde8604327d6cf4de1c01e9b0bac4401b2877099d63d6db4f6eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "Unilateral hearing loss suggests peripheral vertigo",
+      "sha256": "4e446f042c0db86fea54328f20b8fee2318ca728e7597accdc387c9f2727abda",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Findings such as diplopia dysarthria and",
+          "sha256": "171ef89b52d0fbc2d25826b8e9ab71a8d3bf1b035b2a2244fbe4e3c910040875"
+        }
+      ]
+    },
+    "study/45s/row/092565e88422b8a10bb3@38f001ae15540a197fb56a72a1039e5d56d48ee0b7af9a427240a82237b3897e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Cardiac monitoring may identify diagnostic abnormalities",
+      "sha256": "e73eb67cbab44245346c19bcabf5ac02cd17af6b654d3b0e3d19b13f86ecf037",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "I C Holter monitoring should be",
+          "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
+        }
+      ]
+    },
+    "study/45s/row/db289ce1b6a38a6287d8@4a58e1dcd10de699709246a8bfae180e4ab7d37d0a93474b64f659abda845900": {
+      "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Vestibular migraine or migraine-associated vertigo is",
+      "sha256": "b29c8d177077562564ff891518390cbba3e13554d1859d434fc431452649c83a"
+    },
+    "study/45s/row/7c9d8ef8c94d257cab47@7c9d8ef8c94d257cab472967a6f3719ed52cdf33068e4e6fc408bca275a19a09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Audiometry should be done in patients",
+      "sha256": "a6fc25e23a39678f099852fbca5abcd020f212d7d28070775249b43d742763b2"
+    },
+    "study/45s/sentence/f1a9a1ac03befcd1d3b8@f1a9a1ac03befcd1d3b81d32ab0fb651aaf346f27062ab5d0bf85cfb09d69b57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Neurodegenerative diseases that impair the autonomic",
+      "sha256": "2f4ca11aec5a625d951de4fa61b776dee32621d34a98eab27c01a70ecc4bf1ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "Causes of peripheral autonomic neuropathies include",
+          "sha256": "deff969c631f810ee3d0c5df045a1e8f181b5500fa92b91109ffe4d2d9c18b19"
+        }
+      ]
+    },
+    "study/45s/sentence/a1d20d002ae7832bc2e0@a1d20d002ae7832bc2e05bcfc6b12ce626b093a670214ec25dab533fa2032a59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "They should have orthostatic vital signs",
+      "sha256": "ae81e8c876e08d76a7cd3e297dd3a41b500c2b8163fa40af233e529bdda2a247"
+    },
+    "study/45s/sentence/635d9c125e97288b850f@635d9c125e97288b850f3788981b43459a2d0d2648e6d4e3ab4f465d237365e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "It is also important to avoid",
+      "sha256": "6f58154b231500ae8ee3dd3853167b5e6b5418b3665efec3c6c033c08244b2f2"
+    },
+    "study/45s/sentence/6f387e4376ba3acd8c73@6f387e4376ba3acd8c7324d7293d20a392dba8e23549d12ec7201cf2e2b3e262": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "I C Cardiac pacing should be",
+      "sha256": "e30eb28a142bcbab3b361332ae4e4106b7e32db99b89e00f5a5732a992570939"
+    },
+    "study/45s/row/ee091b34fd837ed32963@c6610b8e53bdd54866d3c6543318b984a021c1e74583497c8b2f5206cbb1ecea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Episodes are brief 1 min and",
+          "sha256": "930f49b569c4997e51d8cf3b43c1b6b555475df4d22d88dda08b6eba348105f1"
+        },
+        {
+          "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Whereas BPPV is characterized by acute",
+          "sha256": "2e88bf156c65f589125b0afcc0d59f3042f6f7bae932a3676ed86050f1a0d5ee"
+        }
+      ]
+    },
+    "study/45s/row/242ea5ae07b40450a809@242ea5ae07b40450a809817a80dc4b0ff0ba5aef476450196740e8df0a2101da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Baseline laboratory tests including hematocrit hemoglobin",
+      "sha256": "3f72e31c35211b744b67f33e9d2997d08dbb7a2ada9eb0232e79e473abf1efe2"
+    },
+    "study/45s/sentence/0729cc0ac70d58c1d66e@0729cc0ac70d58c1d66e23e63e967295de9617d64771d70df0c87e569c9e77ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Older adults are also prone to",
+      "sha256": "98a6cece17f572e8c7bd852eb5a60a6631f038992682c05b41d1200b72707a4b"
+    },
+    "study/45s/sentence/bedc90019ca12651cdb9@bedc90019ca12651cdb934d28b9ced112522c2aec72fa395556c9bab292093b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Of note patients may voluntarily restrict",
+      "sha256": "22ab18ec3a89c6cc44312a5ab240999376870c0eedfc3434b65c26864e51ee64"
+    },
+    "study/45s/sentence/b544812a39ae88775e1b@b544812a39ae88775e1bddbef901f10e0986eb2f800a92e139356d6ff42207d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
+    },
+    "study/45s/sentence/fdc12af2126e980b751f@fdc12af2126e980b751fa648d265e2f33a72fd41700591d83a7a4ee7dd5d248b": {
+      "source": "hams/Hams8e-ch23-Dizziness.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "MRI is superior to CT imaging",
+      "sha256": "363d87bc4246021516b56e6f13a86b029ea74623f67fd88dd46f2561aecae43f"
+    },
+    "study/45s/sentence/aef70b7251e091fd7d2e@aef70b7251e091fd7d2e405358fb0303b53d9466320e83c691f2a8965b6479fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Cardiac causes can be divided into",
+      "sha256": "ad690a7f5ccde6a483026cda34010a481cd1f8dbe0a7a3a4e7317a2265586dd2"
+    },
+    "study/45s/row/7d8e23ff6e6a69de3977@7d8e23ff6e6a69de3977e9d52f691a975546e6f99a48347d8c0b5e0bb8a6ce1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "For patients with symptomatic cardioinhibitory CSS",
+          "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
+        }
+      ]
+    },
+    "study/45s/sentence/e52820b8a5d95385d5da@e52820b8a5d95385d5da40c2674d09a4d3432393fd48e4128c770b0750ab156b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "The incidence of CSH increases with",
+      "sha256": "5c3caf1865831da2cd5bedb3292bfd82ec47b17446010e8f17b32e308e4b4d7f"
+    },
+    "study/45s/row/2a449cf8d349fa46d161@3381c767f6ddae4b9d7ae5d2976b80d2901b5837be604d657691c82088e5223f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "It is diagnosed by carotid sinus",
+      "sha256": "7bc484cacb79c6cb9aa044cb59c987f18cc78576637f88403755fddcdba1c3fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "The recommended duration of carotid sinus",
+          "sha256": "f269cc2a031e0ec3115c79a9cc4e899960f42865336bfd127c3b5ad51c0a7eab"
+        }
+      ]
+    },
+    "study/45s/sentence/d11460e8aea6aff2f1e7@d11460e8aea6aff2f1e75e957338091fad2e00363eb4aa0f5c80a1234cbe5155": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Vascular cervical dizziness is caused by",
+      "sha256": "fd3dadb895366e3c3e80446064ce181e61b358695ea9d8ffe3a4d2f1a322e24f"
+    },
+    "study/45s/sentence/c9d40f64bcdcf5f4c19d@c9d40f64bcdcf5f4c19d3467c64caa8dbcbf6cdc6f7f4dfeb863973e617d8f6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "If patients have cardiac symptoms MI",
+      "sha256": "9d39782778d5f0162ebaa3f4f94a8b15017d580343bb4aa8bf0643b317f74dfc"
+    },
+    "study/45s/sentence/dedec036257b2a385d08@dedec036257b2a385d085a5390b8a1160f09059b2f44b42ebdfa435307399efd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Older persons with hypertension are more",
+      "sha256": "0de6cc5cfb3c9a973f65286ba16d1c2f19432be465c60a255cecd65cf66e7a58",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "This may result in decreased cerebral",
+          "sha256": "62339f93ee827ea3bc52ac00f84fdc84f4566ff02d5fa7677398f0e3bdd9a5e6"
+        }
+      ]
+    },
+    "study/45s/sentence/08fad1fb9c9a93024310@08fad1fb9c9a93024310f76b3b37762d15f2b016372e7bc73551c6df49c2c877": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs known to prolong QT Interval",
+      "firstSix": "Coadministration of citalopram and escitalopram with",
+      "sha256": "e09d9bc9df25bdf49b4757b683d1ff4b26ec85043f29ea03f78ace68ddc22d8b"
+    },
+    "study/45s/sentence/70982d1afaf22c4c259b@70982d1afaf22c4c259b54a0677317ae3c0de40bbc3c8ee274ffa2d1e2211868": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
+    },
+    "study/45s/sentence/3d44c65576c1a219fdb0@3d44c65576c1a219fdb01a10ad84da24613efe1c0522c6f2123aff7323279dee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
+    },
+    "study/45s/row/094dd06db55b8711c4c6@094dd06db55b8711c4c6f87897e7c0fd6066d0439f3680bfb12f655f5c1332e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "movements 30 60 s Never 15",
+      "sha256": "c9ea2231bb4c21b79e8440da274ee963e1899c3ca712c1dde1aa6cb7085cf368"
+    },
+    "study/45s/sentence/ad14fb83710ab40cd47e@ad14fb83710ab40cd47efb7dbd0e88edfadfc0ff50d6f42ab8d6b3a3b6037c13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Patients with a history of coronary",
+      "sha256": "fe9ef424082ce4b808af1b3954d7635a7fe3c4c610bd7b1f1e64fa75cb35b509"
+    },
+    "study/45s/sentence/b10ec6a70ffe0199550c@b10ec6a70ffe0199550ce79a8ee2a67dc6c7f8a460ddf1cb6056c0357b50da93": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Systemic disorders such as anemia metabolic",
+      "sha256": "58cbe5dc7ae1c1e2c3556e2c4d4dd8fd994b186d24f115b35013a045844c71cf"
+    },
+    "study/45s/sentence/d7ca6c46313b42d1e787@d7ca6c46313b42d1e7870540104b3e634d6dfb08851b2dec694c049ea696efc3": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "A limitation of this treatment is",
+      "sha256": "e8bfb979b6f348084c9cb91c53020155d09ed91e5ba7d79d577281e287f62c69",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "Many older adults do not experience",
+          "sha256": "1719f3d215b379fb4522c276f370df7aa2d85bf4a78a8cc48b1bc19202d2106f"
+        }
+      ]
+    },
+    "study/45s/sentence/d3cdbfd23c51159aa024@d3cdbfd23c51159aa0242adc636a96315037b677bf14ef1727ec64e70eaf11c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Squatting and leg crossing when symptoms",
+      "sha256": "547bc9f79dd966af23138525ac8e2c6f3b0bf620181988799b866dd36cf4898c"
+    },
+    "study/45s/sentence/509d6433fc1e02d06534@509d6433fc1e02d065343be01f4d23ae223ef54bba8390af77cb2ee5c4743ecb": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Advice for healthcare professionals Maximum daily",
+      "sha256": "77aaacd08278fe79000064327598861dc9002a281e64297948081c8a2f89b110",
+      "also": [
+        {
+          "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "The recommended maximum dose for the",
+          "sha256": "9f73ac84b5d95a595889931220f816ceebc292008ea88667ff16c6b276db7861"
+        },
+        {
+          "source": "guidelines/MoH-IL-Cipralex-escitalopram-physician-leaflet-2021-05-Rishum_21_551514721.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Depending on individual patient response the",
+          "sha256": "0c55779f50b00102e4fc3a86dacce22b7dbff314def04f62c8d05eb2dc88f176"
+        }
+      ]
+    },
+    "study/45s/sentence/fb7e6c82bd54369b1ba6@fb7e6c82bd54369b1ba6ee6b5f2c32f627eac8e34e9bfbf167d2108405acde50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "In this five-position procedure the patient",
+      "sha256": "a1bb73d8df73d633f2278b64c7f4c6645c9a35f426447013b644b4c92a7e8ebc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 676",
+          "firstSix": "The examiner holds the head in",
+          "sha256": "224c38f8b5ec2a30d48972064fc9914674afa78e7c60c913dc6139eff0924aae"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 676",
+          "firstSix": "The patient should be told not",
+          "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
+        }
+      ]
+    },
+    "study/45s/row/f5329b68f758f2548abb@f5329b68f758f2548abbb9da14e6975db45d1b5216f8969fecd3d93621b3eaf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Lastly those with syncope during exertion",
+      "sha256": "f4de51518ce042edac1c5ab283ea7aabdfeda69737fa6caeba5a49ea60fbfa2c",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Palpitations at the time of syncope",
+          "sha256": "9392c80f67732a04c54ea5543ce2535e81d26fa58115faffe6ab34f71aee2089"
+        }
+      ]
+    },
+    "study/45s/sentence/ed308acc801cacc7f94c@ed308acc801cacc7f94cbf355df6a55984d3f34a2e8deabf3f2ce05d0efd0d1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
+      "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
+    },
+    "study/45s/row/d71fad5d69b40548746b@d71fad5d69b40548746bdaedea99a7618b35e65269f9e8633fa7f009c0f8b171": {
+      "source": "guidelines/PubMed-18095747-Kubitza-2008-rivaroxaban-thorough-QT-study-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "This thorough QT study which was",
+      "sha256": "cdafa3036dd355f9100d25ae9719f44e7de67c09bec639dc5e1c8208ccffd126",
+      "also": [
+        {
+          "source": "guidelines/PubMed-18095747-Kubitza-2008-rivaroxaban-thorough-QT-study-abstract.txt",
+          "locator": "section: BACKGROUND",
+          "firstSix": "Rivaroxaban BAY 59-7939 is a novel",
+          "sha256": "178e49987a5919927f6f96afacdc74c5f1ee7bb6dfa98f604e5be4d52b289d92"
+        }
+      ]
+    },
+    "study/45s/sentence/9d57b2b2f43628ad864a@9d57b2b2f43628ad864ae303bef40c99199c98d3bcc1a0bfe359d4bcebf99e7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Dizziness The prevalence of dizziness ranges",
+      "sha256": "d42b3f07b73324889858b60b246452386cb97d568cfd47ac805019d9a7a8b15b"
+    },
+    "study/45s/sentence/d494c400cd7e391005d2@d494c400cd7e391005d27622bd679e97422b68b7c9f4db572e5c4c55e7174301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Other subtypes of dizziness are often",
+      "sha256": "4a3d34f0ccc1623505301b24c1595b2f6519d70e31f567be6956b37cdfe615ce",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 671",
+          "firstSix": "Psychologic factors such as anxiety disorder",
+          "sha256": "ba271bfc50934431c017054e0c1cbb4acd002a737411d33405185b33472d0bad"
+        }
+      ]
+    },
+    "study/45s/sentence/48b38b18283e6c164812@48b38b18283e6c164812265dc28da6e088c3746e47a2b3ceb34afe3d8fca6a5b": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Suggestion of gastrointestinal bleed on rectal",
+      "sha256": "1004c48cf4b937c85021f438e75c66f6ab5a3a844e96d5e8231b6dbd16721d0a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1332",
+          "firstSix": "Presentation Hematemesis bloody gastric aspirate or",
+          "sha256": "c77a956db2ee1fa19a14fdb44d84bcb96254158018d93a1c2dae090b0e850a8a"
+        }
+      ]
+    },
+    "study/45s/sentence/957971a0480e6091c320@957971a0480e6091c320dd8959cb70eab2f804a20772f1f60588d276a492f402": {
+      "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Postprocedural restrictions Clinicians should not recommend",
+      "sha256": "9d05d4b673d6568fc9eda8e8d45e5e616f42211296f8d35b9b206b19e6a1eade"
+    },
+    "study/45s/sentence/89f32feaaaf75a984dfe@89f32feaaaf75a984dfef4d3cfb16df7d5b0ed1eaf920e4506e262255ba4fe60": {
+      "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "MEDICAL THERAPY Clinicians should not routinely",
+      "sha256": "1d8639276abeeacef5b5f5856b3a6964f62257ba078ebfbdfdd2a1f262276bf2",
+      "also": [
+        {
+          "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Outcome assessment Clinicians should reassess patients",
+          "sha256": "cf012ac2247c39690f6d1a718635225a181069e029d512cf42ca03949461d2ab"
+        }
+      ]
+    },
+    "study/45s/sentence/33998ed78e1bf97167e0@33998ed78e1bf97167e013cb1947fdb7c6650524c0e2d2fee28cdb2c0357d203": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "OH is also a common clinical",
+      "sha256": "647dda985f562ae33d17494d51ed2f276a3fc0f7c3d8b8ab208d7873fc045ad3"
+    },
+    "study/45s/row/65b4d34ec5db716c01f0@65b4d34ec5db716c01f040002e10a33dbe19aed2abb78657af144176ee46bfe1": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Droxidopa 100 to 600 mg up",
+      "sha256": "c7f2ef4f04dd93ac64fd648bfce7ae2f926f27a81370fc707488062d2c5fcf8e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3547",
+          "firstSix": "It is a norepinephrine precursor",
+          "sha256": "03c5d68e8ea9aeb0d0a833052497880a9c0c80b5a0f0eb57a390831184d13c92"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3547",
+          "firstSix": "Droxidopa is the newest agent approved",
+          "sha256": "d886d60c494772b8c7e0252aa5a9be14b0e73783a2b6fd2b6bf06949f0cd0cec"
+        }
+      ]
+    },
+    "study/45s/sentence/c50d492d7ae2e361504d@c50d492d7ae2e361504db42a75b6d7e40363bd0a642b96968b227d0fd553d7c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "study/45s/sentence/96a5305c93c1e2c7f0ed@96a5305c93c1e2c7f0ed45de905ba6e3d6a4343ee5898fad64e730010cfbf89b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Syncope-related hospitalizations have been estimated to",
+      "sha256": "edb42ccf0910ef6fa8a42cf9a5b96d2b4ead52c7317550d5cdc3b8134e43fc37"
+    },
+    "study/45s/sentence/862917320d6b1b21dbce@862917320d6b1b21dbceb0036a14204052a42cbd1ecb80fec7a337b11c3a7b8d": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "איזה שינוי פיזיולוגי במערכת האוטונומית מאפיין",
+      "sha256": "41c606612f1635ff4f3db1469fe270caeae28ae823446eff1682c106a402e059",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "עלייה ברגישות ה Osmoreceptors ב",
+          "sha256": "051497d9c2d8972df9c935cf8f4dad24a64ba7f8bae68f642402dd159c7e912b"
+        },
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "ירידה ברגישות ה Baroreflex ד",
+          "sha256": "da6c87f41cf0aa85ade8e67d63ad650b2d30eb73cb8fb89cda1268e1de7b5d3f"
+        }
+      ]
+    },
+    "study/45s/sentence/6fdd18ffd5287e1fb8b7@6fdd18ffd5287e1fb8b74d914fc7c8a97d705f994c6a78d265abeca28691dab8": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שינה עם הרמה של הראש בזווית",
+      "sha256": "f5acb67ec8c7d9d26502ebb4810486d6b0ab4b43bdd95b4a2ef192b1b6aeff93",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "מה יכול לעזור למטופלת זו",
+          "sha256": "1674d3901ae6d86b51a2afcd350ad77109cbfdd170f98c32396db0d2a2e2a802"
+        }
+      ]
+    },
+    "study/45s/sentence/324228d3c4cec510f3b1@324228d3c4cec510f3b1b10231e60c50b68df77b0368a66a701f9eb9051f05d5": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "דופק לא סדיר65 לדקה צבע ונשימה",
+      "sha256": "a9d70b5891c36238d06cd861ff6b98747656fbc5f9d60a26f55bd47737ea113d",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "סקירה מחודשת והתאמה של הטיפול התרופתי",
+          "sha256": "184cff55648d90893d85669f9aa7658f422c8f5f3044c4768e1b5d7237cb2a43"
+        },
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "אקו לב ויעוץ קרדיולוגי ג",
+          "sha256": "c9ca648fc2ef4c249eed8b926be6788d58c308408f728dfef592afe6d3c9ccdf"
+        }
+      ]
+    },
+    "study/45s/row/4b583ac60517f063c526@4b583ac60517f063c52653b56063752d043ac26ec3a61f73bcbafb5dab22084e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "movements 30 60 s Never 15",
+      "sha256": "c9ea2231bb4c21b79e8440da274ee963e1899c3ca712c1dde1aa6cb7085cf368"
+    },
+    "study/45s/row/8233979fa972a76b851b@0ae0f9b5745df8c82118fa4ecb94f43eb3dc0835d919175d176f80a994b94ebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "However OH can usually be detected",
+      "sha256": "511d0cf766e7b330b27cfb7b424acf05c7badf1259fe9aaf11c8ca020235ca60"
+    },
+    "study/45s/sentence/db84434fa59c49246b62@db84434fa59c49246b6262eb99bc87c946933ec95f7c658588c685ed76aca9d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5",
+      "also": [
+        {
+          "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+          "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+          "firstSix": "Expanding intravascular volume is thought to",
+          "sha256": "e136192cf24363caa29e5d6713d7d1ddc989941e4a8fd8a49edaa57b0883ede8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1176",
+          "firstSix": "This recommendation is based on the",
+          "sha256": "fd558bf4e616beb2eb63d11edd2aa09170765e6f60ff3522910fd628de1ea255"
+        }
+      ]
+    },
+    "study/45s/row/6429d2f82fd0c8b76138@6429d2f82fd0c8b76138cdb734ab2bdc87c154e2f275dfad04771e3e1f11d849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "If the patient presents with focal",
+      "sha256": "66fa82092d1c815a88e0383461f3a2668f5ec6e72e83439c14d474dc088b0f31",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "Neurologic imaging studies have been found",
+          "sha256": "049e10e1d3a845df005de69ff5b4b07000ca7bc367f6a2a6d610fbaeffaf6983"
+        }
+      ]
+    },
+    "study/45s/sentence/9b5c90a1d289a804fe99@9b5c90a1d289a804fe99eea9d37d1c44d49f55056d954227d25d98067afc3bd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "To facilitate this patients can be",
+      "sha256": "2c76e938f1efe6cabab86969b00564a944654605772baceaeb20ff762e76fe6f"
+    },
+    "study/45s/sentence/e4f60691341ab41d1165@e4f60691341ab41d11651d57eedf8bef96c68b294859d2788e9773b581088bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For PPH antihypertensive medications should be",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4"
+    },
+    "study/45s/sentence/0bd13390befb3f5881ba@0bd13390befb3f5881bac8532bd11734ac1fed721c089ce8dc578b34aa86795a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For OH any offending medication should",
+      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3",
+      "also": [
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Education and counselling",
+          "firstSix": "Easy-to-apply lifestyle measures should be promoted",
+          "sha256": "8e80de45ad7cc12b129c43689d23cd63680a6da98bf5828ba7f2871001d9a055"
+        }
+      ]
+    },
+    "study/45s/row/6817f9fbda81269e1201@3134aa11523b325ddb42a4fa4da7b9301d9b1d412d96fa019c872587d258436a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Hence it is crucial to identify",
+      "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
+    },
+    "study/45s/row/427403e34a02f8afc900@13990246364efe383ba4b49865def4b0a4e9927252ee121cfa81d0e77dc7354e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Given their higher diagnostic yield ILRs",
+      "sha256": "f1f47b7c114f09e4676ef1250fb47fef8569229a30381e0f5deb86bc8b7cb9d7"
+    },
+    "study/45s/sentence/4bba7fe2522f14f7ae25@4bba7fe2522f14f7ae253a742d5fe078fd894d0fe08d913b7a9e6340677d292b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Separate glasses may be needed for",
+      "sha256": "4347a1fd441c83cb39fb5006a7b0e25448ea67ece7e1a1aed2842d8c929f39d5"
+    },
+    "study/45s/sentence/3d92683d52f3db8a2493@3d92683d52f3db8a2493c708b13e7c266b7032363421db73101764356847b790": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Of note healthy older persons are",
+      "sha256": "5f5ecaa2df25067df5ef42ad0b866ab0ba85156e58e50dfeb8166dba916f30e2"
+    },
+    "study/45s/row/ee091b34fd837ed32963@996e97a37108a3acce50f9c20a9641b50def69e8e85a15c93439e979eecf18ac": {
+      "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Whereas BPPV is characterized by acute",
+      "sha256": "2e88bf156c65f589125b0afcc0d59f3042f6f7bae932a3676ed86050f1a0d5ee"
+    },
+    "study/45s/row/251facf384acb8dcbdd8@e59856cc4202db2062119072b9ec007cf266a4667b61ce691b6e79b5ce803e50": {
+      "source": "hams/Hams8e-ch23-Dizziness.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Tinnitus without auditory impairment may occur",
+      "sha256": "38da38feeed203d11edfb8dfa5720b41ab27fc4800f76721db8635d005e94a67",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch23-Dizziness.pdf",
+          "locator": "PDF p. 5",
+          "firstSix": "Hearing may be reduced or distorted",
+          "sha256": "bf2c64e2eb48eae78df448283f5495771d25b339ea1e458d6fa4b745a133bfc7"
+        }
+      ]
+    },
+    "study/45s/row/bfec460dace8d6198c1d@bfec460dace8d6198c1dc3060362ed0f7ae0d7b3dccfe5c41d651a55fee4e222": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "These include patients with persistently abnormal",
+      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "TO HOSPITALIZE OR NOT Approximately 10",
+          "sha256": "3d33b70c01c44649622c88b967cdaf64f46500b380e4a6e0403b61704ccc7538"
+        }
+      ]
+    },
+    "study/45s/row/8f5df364a04f356712a4@03b48edc66b0c458fae1493ddf4148002196c186ff023d17de4b30189d131952": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "study/45s/sentence/c6234cfeebcbf8bdd1e9@c6234cfeebcbf8bdd1e9fff7512ab0395eb4cc8c2384be19e6d480098d53031a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "The absence of an arrhythmia during",
+      "sha256": "43ed5ff1a21de7db1d778648ef07826cfb80139d18f50dee6b4db4dc144f84f7"
+    },
+    "study/45s/sentence/14dcd6b47644f93d0670@14dcd6b47644f93d0670f5b0f1e36138b0f0e6150c6f69f2512bd8805261a854": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Therefore if medications are needed these",
+      "sha256": "51391efbeea635db6e9071b0e3f88a3e9cac9d5f83f35dd53fe39ae186f9f8c5"
+    },
+    "study/45s/sentence/fda34dca211d608eac79@fda34dca211d608eac79f50529b6cd8cd70b7057afa4cde88fac4c070452b14c": {
+      "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Diagnosis of lateral horizontal semicircular canal",
+      "sha256": "6f232d040d41306b0ed6b98c88b6ee6eeff8b437873a47af78f6a1cdf2d1a9e8"
+    },
+    "study/45s/sentence/53535d34d99f4c132715@53535d34d99f4c1327153291d65751e0f651a9078d2e993bda6be03a038d6cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "The treatment of OH and postprandial",
+      "sha256": "4022bc42bcea1cc8f5fad4d8da958c7934bcc06476edca7c5ad42469da2266dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "Pharmacologic treatment for severe forms of",
+          "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+        },
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Pharmacological management of orthostatic hypotension",
+          "firstSix": "The pressor response to droxidopa depends",
+          "sha256": "8e391d67741536da1a09059552190bb4b0ae5c227b817ec8a608f811e4fbe7d7"
+        }
+      ]
+    },
+    "study/45s/row/eaa12900735ac62625de@eaa12900735ac62625de641ccc6f74e1ca8f5b40ec7d105b0873dd3747c237b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Furthermore in patients with a suspicion",
+      "sha256": "21797d5791c8fb1e6ba76b54cf2ad810a444f9a400d7b3744acb78ea4752bab9"
+    },
+    "study/45s/row/6817f9fbda81269e1201@9df0f7b7592050b8ecb560871e065d166be1744ac201da6eb48eccb7a189fbb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "These include patients with persistently abnormal",
+      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "Hence it is crucial to identify",
+          "sha256": "7348d3c5d08afb7a8b98d9f18a4f46afc8dd4ff83cb64428b642d06db6f8c6d9"
+        }
+      ]
+    },
+    "study/45s/sentence/512a7e324a8ac1731a97@512a7e324a8ac1731a97051fbbef0e92383eb3f5eff16575d63d52d618b58ef4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Improvement is usually seen after 6",
+      "sha256": "997d69b3efa343ac5a59eec2712df6366802c46ce6a9e319df8f0ca33992e07a"
+    },
+    "study/45s/sentence/0fd523bf117ff09ed49d@0fd523bf117ff09ed49de153e29dad8a03194007c98e05eacc603e3f71cf2e40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The diagnostic criteria for BPPV are",
+      "sha256": "e33e5884f77114cf68f081d7f6348aa23283e5b2e1162260cfc53f40cc35411b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "With posterior canal BPPV the nystagmus",
+          "sha256": "77359f011ce2913bc721221d8c1e0bc11d049c15a8bb3621a0a3c568a457004e"
+        }
+      ]
+    },
+    "study/45s/sentence/9f09f063fb29cd3fef26@9f09f063fb29cd3fef26076ba58d5445cbac27309a4add22d778668d32ae709f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Additionally it may be appropriate to",
+      "sha256": "4d1b8fdc3d819f6fdb2157b102c4b5efde608d5acfae853014cbfbc17f2568b8"
+    },
+    "study/45s/sentence/2160a786c5b1167754c4@2160a786c5b1167754c430bc76b0d1bae2e2ccfcac3a4cbcf4c246f13c9dffae": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: DIAGNOSTIC PROTOCOLS FOR OH AND RECOMMENDATIONS FOR SCREENING",
+      "firstSix": "In some studies orthostatic dizziness has",
+      "sha256": "16e79c3727593582a98850788190f22c6d81c438e2cd1f2a390eb9cb1601d669"
+    },
+    "study/45s/sentence/9aaa9e8e5846457ee093@9aaa9e8e5846457ee093646366e2267c5b84a97527a9fa4142acde060f923dea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Of note older patients with unexplained",
+      "sha256": "2c3e952427bb78d0aea71211af6bfa9f89a40981fb913b16f24f0563e54be9b0"
+    },
+    "study/45s/sentence/021c2b0635c492b68e7f@021c2b0635c492b68e7f1f879cc093f96a157f3c1a09064adabb911bf4a6b51d": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Supplementary Data Table 10 I B",
+      "sha256": "d2c8916bc4327b6cd527f0aec5bf5fbaf3f67212b089110524a6a2c0d6309e55"
+    },
+    "study/45s/sentence/43222e15d0724a06ee59@43222e15d0724a06ee599d35ff9b55e233e9a8c4c0373f3f7eddb392b63c7cc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "In patients with cervical dizziness physical",
+      "sha256": "0310e6318f6ed4774d6d1b041bbc53e55bed0f97b30dcbeefe83065aabc106b6"
+    },
+    "study/45s/sentence/6e87f45051021ae2f198@6e87f45051021ae2f198ba3f6579b8d1833371dd5cb381ddfcaf3f6d24939224": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Although dizziness may be a symptom",
+      "sha256": "e1a25e9c62933cfa5926b22f0ad2461c13990c466b279d2a591b7197b466a65d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Dizziness may be difficult to diagnose",
+          "sha256": "0f165ca1aaa60fab9f0985642c48e9822089abe9ec681bb8f9b047f741dff160"
+        }
+      ]
+    },
+    "study/45s/sentence/c6d7577dca20ae121a28@c6d7577dca20ae121a28cd950a118121f46976f879ce010f54f061338690d9ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Withdrawal or modification of culprit medications",
+      "sha256": "c661c6418ba0e3c91966d559b5817093082384115c3e39bc9b7d256fe56299c4"
+    },
+    "study/45s/sentence/87906f0431f3440a0ad8@87906f0431f3440a0ad87d20b5fed6fecda219098cbd4abab70fbf9d670c495c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "In one review of 2106 patients",
+      "sha256": "9d314143240c939e3205908c523612f517223fe4e3fc6f34df9ad2266b123f60"
+    },
+    "study/45s/sentence/adbc90613f90553e8d31@adbc90613f90553e8d31aee8f8bfc95196265175c0e4fec8c533a105b492022c": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Expanding intravascular volume is thought to",
+      "sha256": "e136192cf24363caa29e5d6713d7d1ddc989941e4a8fd8a49edaa57b0883ede8",
+      "also": [
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Bolus water drinking",
+          "firstSix": "As an additional measure bolus water",
+          "sha256": "8485c5c72d65f6cf02fb9220caf857ae2a12ddb07989806dfdbf55919c77e8c7"
+        }
+      ]
+    },
+    "study/45s/sentence/8636c54940fca8233cb6@8636c54940fca8233cb626c91491aff88d1b87a9312c1a68177d26f789c4d7db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In peripheral lesions nystagmus is horizontal",
+      "sha256": "cf0fc244bfa97e4aee597381a10a2021c2327b9ddac97097d03813ce0955afc2"
+    },
+    "study/45s/sentence/46d4bf2f59bfafb32352@46d4bf2f59bfafb32352ae9abe68cfbd35e092e21d93a638861e4cab7825d723": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "The outcome of ED visits for",
+      "sha256": "8bee20346673097c3dfb79f16ef918ffc8c6d4fa2d7d6d8e7b5e8b1a78309007"
+    },
+    "study/45s/sentence/730bb264edadc2e566d9@730bb264edadc2e566d99ce91284015bccd564fbabce6bb4cde022eee69d6c47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients with uncontrolled Meniere disease can",
+      "sha256": "a850fd2821c4981c31d66108455e9b43c9c02db9fe416ce76760e73c08e69b2b"
+    },
+    "study/45s/sentence/d8d1b64271d93acae148@d8d1b64271d93acae148c033bb0b6793adad0e5ed37eae899d07484c6015eec5": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Initial OH is a syndrome of",
+      "sha256": "8f9b1ee720f6fd7ce50c60e68cb39b7378b5a602bf590fbe3f6f98bd2e422641",
+      "also": [
+        {
+          "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+          "locator": "section: DIAGNOSTIC PROTOCOLS FOR OH AND RECOMMENDATIONS FOR SCREENING",
+          "firstSix": "Initial OH is a transient decrease",
+          "sha256": "c53ef741da756b54bb7d9148cf7810ac225738a0d5a4ea24b2d5b40b4595cbfe"
+        }
+      ]
+    },
+    "study/45s/sentence/8ce42a5e97802c5e29be@8ce42a5e97802c5e29be694f1b4a094828c41d165c0ce82fcc9c1c2b34d908c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "The vasodilatory effects of insulin and",
+      "sha256": "37e790feb134a0dd68f15f82f83652311786ca22222230d37d754bdcc75067ea"
+    },
+    "study/45s/sentence/ed586effa98bdd00b13a@ed586effa98bdd00b13a61c1c194af6220cd15d9d8a6688a4f8f65933d06a123": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Cardiac sinus massage Recommendations Classa Levelb",
+      "sha256": "b6d0014b2b6d1f23f427af0891177006836ecd3bc5c2420705a948e2221761e8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "When carotid sinus stimulation results in",
+          "sha256": "f58fedf14d6382fc5278e91c1493b7c0cbda01cecf826781e353c802f4a99837"
+        }
+      ]
+    },
+    "study/45s/sentence/503b4b0eb24151b36ab9@503b4b0eb24151b36ab9398c2727ac9c9e18774658b2737963be676e9d83a97c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "This maneuver can be repeated at",
+      "sha256": "2affd030e6564f31ca388bfce08892b9acfab6686e54823ead4bd03c4edfe5ad"
+    },
+    "study/45s/sentence/856970e98cef6218519a@856970e98cef6218519ac42211dcf20e36ad65cda6e9f6f58327148aeaa9fa08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Clinical manifestations of MSA include muscle",
+      "sha256": "fdbdaafbe6d24d4d57cb3445bdb1e592a812bfac4a5c61508cf59f9ea942a49f"
+    },
+    "study/45s/sentence/53539ff0b41981be02e9@53539ff0b41981be02e9af58020b077f0f65a743c15c5ef09ad23b117505cdb5": {
+      "source": "guidelines/PMC3769171-orthostatic-hypotension-current-concepts-fulltext.xml",
+      "locator": "section: Orthostatic Hypotension and Postprandial Hypotension",
+      "firstSix": "Postprandial hypotension is accompanied by numerous",
+      "sha256": "fbad3b15f2fc508a403e3a4e8e2cb5b81ef6fa95dc5bc858ec149d75921803f5"
+    },
+    "study/45s/sentence/af2e13d7189b3ad0344e@af2e13d7189b3ad0344e22e745376ca75531933626b21823f6aca20bfbcb4f80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Vestibular rehabilitation has been shown to",
+      "sha256": "6b41d3248b5eb3ad762b130ae9f18a97f0747f4f80cef7ed74092e3e8428b8f1"
+    },
+    "study/45s/sentence/92e01b014ca2d34173ff@92e01b014ca2d34173ffe151954d4983bbb3f6efaa073f02f28826bbfe0ad3fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Like OH PPH is associated with",
+      "sha256": "f151c1d3ac366412bfb91a6f4ba51bf27dbd9fcd2291a90c7daf0749c3fbb93d"
+    },
+    "study/45s/sentence/27309501bd066087bcd5@27309501bd066087bcd5f204b303c465acfe3b53f4dff256971240d766fd6531": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "It has also been found in",
+      "sha256": "91b666572576888e1998cf3f4cec7f78b52045a9ef146e8a9c9a60d32f682966",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "PPH has a prevalence of 24",
+          "sha256": "5fc1300bd7b03acda2c80621016ed4dc2c3730324e2239114309937c39dfd73f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "PPH may or may not coexist",
+          "sha256": "421860d6b197cbbb3952c52273cae7536e0a844775ddbf36d31bdce3d6d7fe4f"
+        }
+      ]
+    },
+    "study/45s/sentence/e4d6750b380b770f1f9b@e4d6750b380b770f1f9b780804c81aed417260d85e09e9525e88d7522c793917": {
+      "source": "Harrison 22e",
+      "locator": "p. 165",
+      "firstSix": "These patients have a chronic feeling",
+      "sha256": "e16d8c3636318ff9cfbb5af4d2ea59af2fcd5978d96de4944e4f3bf3589394e5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 165",
+          "firstSix": "There is an increased sensitivity to",
+          "sha256": "50353b6e7cc38fc0937a8b7c40e45753bce8af6ef5a4c115a43405cf5108e578"
+        }
+      ]
+    },
+    "study/45s/row/6653a966f1ef534bc867@95ffe90e6f107ce2fa2263dce732225bdb32e5b952ddc4f6abc144c99350ecdb": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Overall evidence in support of fludrocortisone",
+      "sha256": "04164773cdaa6c98a9692fdd0522c6ccea8db13c5dddca6cf14438dad230a9d6"
+    },
+    "study/45s/sentence/78b13c996fbdc2b24bd1@78b13c996fbdc2b24bd1692a0a9edc014e53c0ec241e00c101b7dee8144fad95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "The diagnostic criteria for BPPV are",
+      "sha256": "e33e5884f77114cf68f081d7f6348aa23283e5b2e1162260cfc53f40cc35411b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 674",
+          "firstSix": "of the vertigo and nystagmus lasting",
+          "sha256": "bf197817a170ef28e20044196d7e32c56e5b88fe9c0bc2e9330bc99de179d0af"
+        }
+      ]
+    },
+    "study/45s/sentence/2a338432837129f2dc6a@2a338432837129f2dc6a9547271866657aecb7dda2f60d1c58784a6bd5a32d82": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "Transient ischemia of the vertebrobasilar circulation",
+      "sha256": "7f98547dbb7f0bb9783370e269c2473f8309e0bde782ebe58a34fe0dc86f47cb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "In the cranial nerve examination one",
+          "sha256": "42f92eeb295d704406f52f9c2628713e31d113b2149b83c5c92c58db6b1091e5"
+        }
+      ]
+    },
+    "study/45s/sentence/04c6c39a2c186ef46614@04c6c39a2c186ef466145b4f18019914460d978f47dfed1380309ee33f640884": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "The syncopal period is usually brief",
+      "sha256": "b5a4fe2f86542c65be8f0e14c5edb88f2a65c442ef200a0019df882937343935",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3419",
+          "firstSix": "A brief period i.e 1 10",
+          "sha256": "700e63f88fd25a998da2979c247eea8897623d7f9b1bd612d80fee36e110b3f4"
+        }
+      ]
+    },
+    "study/45s/row/1f9524b3081c815be122@1f9524b3081c815be1224ca38c882365a2eb2c687ba691755587b4571adc21bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Echocardiography echo should be performed in",
+      "sha256": "eeec6acd7495600c24dd1b5d2cb6cded54e73f61a9035485f999e8a73bde8841",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "If a suspicious murmur is auscultated",
+          "sha256": "728c73ded798c90ebecc09634fc38feca525ff23a152ac506770dd9a649c3351"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "The test is of most benefit",
+          "sha256": "b5652ec023a80255cdaeace465a0246fff26e21126f3314e9f5541bc13e73e05"
+        }
+      ]
+    },
+    "study/45s/row/99d7b923ebfdd613e0f3@99d7b923ebfdd613e0f3fa9b51785b680ea7e458860104faab879276bd8cb278": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: OH Characterization",
+      "firstSix": "There is growing enthusiasm for the",
+      "sha256": "d85adb35a9ec43c1b9a2ab5d6d51ef3f84771c8498220b142a828723d52f00e8",
+      "also": [
+        {
+          "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+          "locator": "section: OH Characterization",
+          "firstSix": "The term nonneurogenic OH is often",
+          "sha256": "ba057d7e8735ae730d515d0834503c626e57037ee0172b2cc7b56aa67b684f12"
+        }
+      ]
+    },
+    "study/45s/row/d28332e47f02701d6787@d28332e47f02701d6787ba29b07ed3fde4d9dee6c3d56a2dbb986f768a8d9612": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "A brief period i.e 1 10",
+      "sha256": "700e63f88fd25a998da2979c247eea8897623d7f9b1bd612d80fee36e110b3f4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3419",
+          "firstSix": "movements 30 60 s Never 15",
+          "sha256": "c9ea2231bb4c21b79e8440da274ee963e1899c3ca712c1dde1aa6cb7085cf368"
+        }
+      ]
+    },
+    "study/45s/sentence/d7e9a5d2492230ccc03d@d7e9a5d2492230ccc03de0e486efae1b6148f1027f213ab24d4fbdc5404e1ce0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Also unlike Parkinson disease MSA does",
+      "sha256": "2ff238b98a69981302cdd6fc909ba3d6f3ca5f7a71e20d1a144483ae79d744df",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3548",
+          "firstSix": "A characteristic of the extrapyramidal parkinsonian",
+          "sha256": "8877fb19feadb71ced332504612a0d055a370ac44c80c4f3aae8de4ba048f60a"
+        }
+      ]
+    },
+    "study/45s/sentence/28933f458b7f4033c5ac@28933f458b7f4033c5ac51377ef329a6cb2346e378638ab81a52abe406d0f0db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "However paradoxically the chronic treatment of",
+      "sha256": "0851b6f92230db48053d273377d7249e5a3c6f2ce106196a4e14d4d54e9220e2"
+    },
+    "study/45s/row/db289ce1b6a38a6287d8@28d1c795e8ed9e42c6b40eb4f4f12e87e4d331a9a936adb477afb43b468a533a": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Low-frequency hearing loss and aural symptoms",
+      "sha256": "882ae64bb5be7cc3c6205f41467f50ca6da9e32d32f6d79067d565fb806d52ce"
+    },
+    "study/45s/row/f65c3d3f54d99b2914ae@f65c3d3f54d99b2914ae23a79b9e3f51a35bee14f9ce265a359b6e96f9c96933": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Transcranial Doppler studies or a magnetic",
+      "sha256": "6495bd35a746a2d3dc764d26e3c71dddde09f4d6580a43b487f9cd682b118ef8"
+    },
+    "study/45s/row/2bb30f99e8600a1cd400@b1a9992cfa94fd880e9e4dde4f54ed5fff38d243fb0a4dfa8fb99336a24f7ece": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Neuroimaging is needed when a stroke",
+      "sha256": "c541dc0ad376d4f55ab80e66bfcc2411c7766364d0d122d47d82bef50963c38d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 674",
+          "firstSix": "Routine MRI is unlikely to reveal",
+          "sha256": "ac864fe4fb90f86385176e0f561347b0200f1ebfc161773c043dfd660eb1acfc"
+        }
+      ]
+    },
+    "study/45s/sentence/93f7b0e6c355c32c7c22@93f7b0e6c355c32c7c227268114316a697b7aa75562a1d96245381e6737c78d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "The parkinsonian manifestations of MSA can",
+      "sha256": "664d723b346644ae000b39e6aea2671d6b107c89737a5a3177d4e35cd3f9724f"
+    },
+    "study/45s/sentence/70f10d88864151e26402@70f10d88864151e26402f9d7c917dd5b5fee379f5e6eb8b0fb9fba3eb7845cc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "In a significant number of patients",
+      "sha256": "529cbcc47db1a847f7c93a5dbfbd747afaa3c9d123a083a9cfd25cbf4ebf1c2a"
+    },
+    "study/45s/sentence/064dad16cb4639232795@064dad16cb4639232795570a33be26a6bd678fd82bfdb9c3c6be57982ecf5b7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Blood pressure should also be assessed",
+      "sha256": "6e80af632d5c190d28bb6d4dc29a55900ebb6be85675295bf1303b3092fe6c4b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "Therefore the presence of hypotension must",
+          "sha256": "4af06b029170129e3e12e8ab71cc84c58321f560be566dc2d81b4794480861a9"
+        }
+      ]
+    },
+    "study/45s/sentence/7d684bd19fe30c96abdb@7d684bd19fe30c96abdb5e90fcd8b0de429ea79f06a852dd051fbda16b486ca1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Sometimes intravenous fluids are given before",
+      "sha256": "7c1aace23e5dea34f1ef795a52d81f5b645f8c4a71942bb1af843f3476976335"
+    },
+    "study/45s/sentence/329c297b258ad87e742a@329c297b258ad87e742a68345a0cf29506eef4c5a32556bb74d6533774f50c1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "The treatment of OH and postprandial",
+      "sha256": "4022bc42bcea1cc8f5fad4d8da958c7934bcc06476edca7c5ad42469da2266dd",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "Pharmacologic treatment for severe forms of",
+          "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+        }
+      ]
+    },
+    "study/45s/sentence/5010665e611202a1f3d7@5010665e611202a1f3d7080cdd3285fb19c24a00a9e77c40a7321f1cc4b6923e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "study/45s/row/6653a966f1ef534bc867@d6e119c042c601f6d2cd68ea9d5f41450f430523e05c1fbf0dc96854ff65fde1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24",
+      "also": [
+        {
+          "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+          "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+          "firstSix": "Only 2 medications are approved for",
+          "sha256": "46e274f66eac19bc858bd1706b8e539600945d9c63a95a545221a2cc6cc57e3f"
+        }
+      ]
+    },
+    "study/45s/row/51534e9c16638ac1e58b@ffe17802c7caa4ba794674a5a58a8e7c8edb2e3608759387cebbff29e2a50037": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 34",
+          "firstSix": "Two variables are well known to",
+          "sha256": "db99df36facbcd77b1ceb45ed7c7cd804b6585c03287769bf88aeb657a8b4b8e"
+        },
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Patients with hypotensive susceptibility should need",
+          "sha256": "857637691f33fb1447658ae66fea7518996de290a4751311870dadbd51c6425a"
+        }
+      ]
+    },
+    "study/45s/sentence/4d13bf19c0279d94e276@4d13bf19c0279d94e276ac6f233f4fa3e7982b099976a3e5ae15c56a51910cdd": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Most pressor agents used in OH",
+      "sha256": "cced604ef5395fa0d3e1f6a381ed28e168d03bfc78d6ab635dd7eaaab4c57cc1",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-midodrine-B4-rehab-openFDA.json",
+          "locator": "section: warnings",
+          "firstSix": "It is essential to monitor supine",
+          "sha256": "f1884a4921e44c54c7e93e9dc662b22a7f1a232bf7f1aee1bd50ff3473b3fcb1"
+        }
+      ]
+    },
+    "study/45s/row/98ed26e8578cf722888e@98ed26e8578cf722888e3789cd1c573766f54ec1a1bdbfb0300674d48c668783": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1",
+      "also": [
+        {
+          "source": "guidelines/PubMed-25882471-LopezEscamez-2015-Barany-Meniere-criteria-abstract.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The diagnosis of definite Menière's disease",
+          "sha256": "b4da7c91216e5e2180dd0f183257b61152e12b06c2f9e4967a175b955dc865e1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 674",
+          "firstSix": "An audiogram will reveal sensorineural loss",
+          "sha256": "35234c25f910246d86c3a99cc89817379ad85482f67dc95bf2d326edc8d83528"
+        }
+      ]
+    },
+    "study/45s/row/58166645726edaeec68e@58166645726edaeec68e323f095e2d1a1eb028b5add5dfa96951e79270c0686a": {
+      "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+      "locator": "section: Medical history taking",
+      "firstSix": "Classic orthostatic hypotension particularly if neurogenic",
+      "sha256": "29c49f4ee9c8ede37f2bae3eab5fa4a89fc418ddb198a1c27bd4ff5966f67eb9"
+    },
+    "study/45s/sentence/3fcb371cc228f109e252@3fcb371cc228f109e252d2fa1204fee035169f9ccf788cfe63ce637dee0d9e38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Resting plasma norepinephrine levels are usually",
+      "sha256": "2e05c9dbf7753d13fa38600a6ceaa68844be2f8bcae85fdb76f1965e36f67097"
+    },
+    "study/45s/row/6653a966f1ef534bc867@14ec94567efdea550fde4d9539409bbcdb38e71b769ee18c64a38c893b71906c": {
+      "source": "guidelines/FDA-label-midodrine-B4-rehab-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "CONTRAINDICATIONS Midodrine hydrochloride tablets are contraindicated",
+      "sha256": "4a9ae111cd4c5094642fdf8df721dc00038f5761c2762d8793f6683caba15464",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-midodrine-B4-rehab-openFDA.json",
+          "locator": "section: precautions",
+          "firstSix": "Midodrine should be used cautiously in",
+          "sha256": "56db0d3382e0f106eb3b9a98d3970c093a2dc08e0430bae8e7cecb4741d7dc9b"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3547",
+          "firstSix": "Side effects include scalp tingling and",
+          "sha256": "d9387b9ffa0cc4db28ecb3cf85130fc7687aec0bc8f26003de1f97f964bf582b"
+        }
+      ]
+    },
+    "study/45s/row/1ae9f7999a60fc97de94@7d17cdc90cb37a06d97d4d609484a903e045ad1723ad8f3abc9fd577ba76950c": {
+      "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "A 2020 study showed the additional",
+      "sha256": "64928d05978c727710db65dc4202a49865a0f89ff297853553a013c964501670"
+    },
+    "study/45s/row/2a449cf8d349fa46d161@9958b6b3a825a46045cc5cb3f686e1b6f47879f2920378c3866dc021883f3778": {
+      "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml",
+      "locator": "section: Clinical indications and contraindications: risk–benefit assessment",
+      "firstSix": "Usually the benefit of performing CSM",
+      "sha256": "35222c046b58cc5bd2042d3421a5b96f78d67d0ac10f977160dd4b434e989f7f"
+    },
+    "study/45s/row/8f5df364a04f356712a4@4da352b96fc18d5a6d99c4e67430fc2d36acf1b54610ce3a2334649a85072688": {
+      "source": "guidelines/PubMed-25882471-LopezEscamez-2015-Barany-Meniere-criteria-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Duration of vertigo episodes is limited",
+      "sha256": "0e626d46f69bd0bd029842ce49f5cde828256c87b6a9555584e8364c313828c7",
+      "also": [
+        {
+          "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Vestibular migraine or migraine-associated vertigo is",
+          "sha256": "b29c8d177077562564ff891518390cbba3e13554d1859d434fc431452649c83a"
+        }
+      ]
+    },
+    "study/45s/sentence/ac826004a4a861545e8a@ac826004a4a861545e8a38c80ccce02a31aabd69f529fcf1dd5d5a998016a0fa": {
+      "source": "guidelines/PubMed-25882471-LopezEscamez-2015-Barany-Meniere-criteria-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Duration of vertigo episodes is limited",
+      "sha256": "0e626d46f69bd0bd029842ce49f5cde828256c87b6a9555584e8364c313828c7",
+      "also": [
+        {
+          "source": "guidelines/PubMed-25882471-LopezEscamez-2015-Barany-Meniere-criteria-abstract.xml",
+          "locator": "section: Abstract",
+          "firstSix": "The diagnosis of definite Menière's disease",
+          "sha256": "b4da7c91216e5e2180dd0f183257b61152e12b06c2f9e4967a175b955dc865e1"
+        }
+      ]
+    },
+    "study/45s/sentence/dbc8d70b9a2e97655ef7@dbc8d70b9a2e97655ef75324e8b8f5ec1a5a0c0366ab269137b6e4d686140412": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Keeping the head turned lower the",
+      "sha256": "3ee236429fca9a897a92cfcdd5e7ad6b59cf5a2fd14392289aa9733038412096",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Hold for another 30 s",
+          "sha256": "7543396c7697c8eb43717b4b4ef728a17015fdbf4ae5038c2eb14e1bff718c78"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Hold again for 30 s",
+          "sha256": "e47001e36b1ce21c6bcf6a6a9484aaea6adf31434c98e8e660d57ea792cf7103"
+        }
+      ]
+    },
+    "study/45s/sentence/66253c2b98a8ee1f949b@66253c2b98a8ee1f949b00b1e8dc64775000cf6f2bea72b43614c1f7f5da3875": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Few data exist concerning the prevalence",
+      "sha256": "e443a2ca8a85554cefd6c12281303b44794a787ee31dd207d500342b4342f5c0",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 42",
+          "firstSix": "An ICD is also indicated in",
+          "sha256": "1764c6382eb5da952706fad59a388d41118bcf19341d66f7d74df4e97b5fb5e9"
+        }
+      ]
+    },
+    "study/45s/sentence/8cd9dc38ac6f00caed64@8cd9dc38ac6f00caed64916376a6fe4052e61066ffd18ef199bd0df9ee1e657d": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Of these only losartan reduces nighttime",
+      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
+    },
+    "study/45s/row/ec4678e7181bc8071b99@7931eeebb1f71ced779a299777ae124c60cd60fd6191d09c2cb10652eb532fee": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Of these only losartan reduces nighttime",
+      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
+    },
+    "study/45s/sentence/05b3cc8fc0bf8ef7c025@05b3cc8fc0bf8ef7c02522a441ceca644efb426689de7c82aefae96ad5da26d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Older adults are also prone to",
+      "sha256": "98a6cece17f572e8c7bd852eb5a60a6631f038992682c05b41d1200b72707a4b"
+    },
+    "study/45s/sentence/0287b9ba181985b2aa2b@0287b9ba181985b2aa2b1f16ace7a3fce19576606ee8a91ac729b89089b52bf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "PRESENTATION OF SYNCOPE The presentation of",
+      "sha256": "dfbd986e689411184347145216db161a80d4d1050c2838c572926f2a726235ff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 665",
+          "firstSix": "It is often a cause of",
+          "sha256": "e73282731499d6f55c39b207993dfa46a25e5ceca6d0769fe01d63ac367be950"
+        }
+      ]
+    },
+    "study/45s/sentence/24d3da263fb845b2b02a@24d3da263fb845b2b02a1d1c70d0ad5b70398a6f4858e0527e5fe8d046779bb6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1956",
+      "firstSix": "Polymorphic VT that occurs in the",
+      "sha256": "7fb146421fae29095bb7f7baeea580f429b18de5c061de25bbc9e92c145bdea5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1956",
+          "firstSix": "Polymorphic VT has a continually changing",
+          "sha256": "4b095c259751eacd69cc79fc4f980e48fcb942b7b689b95d8f2b23b3a0710d8f"
+        }
+      ]
+    },
+    "study/45s/sentence/54d7f6e60a00efa1f24d@54d7f6e60a00efa1f24dd53e9bf6be62bf10d2bff62deceae6dac285326a777c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Magnetic resonance imaging MRI is preferred",
+      "sha256": "e101046c01fec7b31402779470e2b03440230c3de361d0e956e29b6f17cb37f6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 165",
+          "firstSix": "All patients with suspected central vestibular",
+          "sha256": "0fffad84a1cd4fa3c38639a0e0d7ef1bb958ed799bb74daa8dcc8424b2a3e5f5"
+        }
+      ]
+    },
+    "study/45s/sentence/de70b47d6e92c7f71645@de70b47d6e92c7f716451ad15b6fcbe1c423d940d3f3e2004df9ff1a2b3337f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Blood studies can be helpful to",
+      "sha256": "b853b9818f9399d400db6c2352f1088b6a05b86aecbe43e0dee50493cf95580e",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Blood tests when clinically indicated e.g",
+          "sha256": "c9acd59705c0caf7e70b4a73de5fc4633f4af3f0bd81a3a83d92e9a43a70acd4"
+        }
+      ]
+    },
+    "study/45s/sentence/4de86059e5c95a9e0068@4de86059e5c95a9e006880c45823c1d8649c8cae6e71dd49a98782669b9f848d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "study/45s/sentence/c5fe85cdc224cff26d3b@c5fe85cdc224cff26d3b8df1db42a6fa13a62150a75da534064b5533102b8c4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Other hypotensive disorders such as vasovagal",
+      "sha256": "68eda3bbcc7622a09f96e8083550e5d2ed208250c3603333fd6ee38abeac4740"
+    },
+    "study/45s/sentence/1a437de5057c67519482@1a437de5057c67519482a8e45171aa5e57aef74b8c0e2da0b6834b4660579b39": {
+      "source": "Harrison 22e",
+      "locator": "p. 3014",
+      "firstSix": "This regulation is mediated by specialized",
+      "sha256": "feac65f7f18e11905f2c81d2fbe293cda7e3bf7120063830a2564754eff3339c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3019",
+          "firstSix": "Etiology Hypodipsia/adipsia is usually due to",
+          "sha256": "a67e08cc117a58dd9c28eee232f60d72e45c75c2ca31322c73d5fd21d83f3e3f"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3014",
+          "firstSix": "In healthy individuals AVP secretion is",
+          "sha256": "b9ce3a6f0dc12bef3e17906102ea0db1db7060bf9bda2de5d954084868be1f45"
+        }
+      ]
+    },
+    "study/45s/row/a727c59f900692b344fd@a727c59f900692b344fd53d2a15a89ca81ce83e336ecbe6daec68b06b9cdde9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "In addition to OH and syncope",
+      "sha256": "2b278a51b96aa668b8fdd5f0501ba245bf4ef8438752cbeb5ce2c33299ba72b1"
+    },
+    "study/45s/sentence/2acf05e5226dc46aac36@2acf05e5226dc46aac36b42638e644e4bb95fd36bd3dbb553194b35bb26af20d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Other non-neurogenic mediated conditions associated with",
+      "sha256": "88a938bf50f5cd90167a41d8225072005de079f2ebcd83f7975b33980e23c08b"
+    },
+    "study/45s/sentence/bb415e3c17eb6627c5f4@bb415e3c17eb6627c5f4f24353842c0299c01c279ff220ee26d6e4d97f8af4ee": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "Few data exist concerning the prevalence",
+      "sha256": "e443a2ca8a85554cefd6c12281303b44794a787ee31dd207d500342b4342f5c0"
+    },
+    "study/45s/sentence/76fecfe642b71764c64f@76fecfe642b71764c64fef4fc07a197083a622d06b464bb41343b9b4809f2daa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Noncardiac causes include respiratory causes acute",
+      "sha256": "957dcfb1fdabc3ce1df19067f5b520ba6a8a71228f6fb3234b47a99e990bef62"
+    },
+    "study/45s/sentence/02ed91cb8e31381ceab9@02ed91cb8e31381ceab9c25d7ee6106eb9ab97cd0839d44b94a747b4e789395c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Cardiac syncope treatment options are summarized",
+      "sha256": "e4184b04e0f2a6264bd81d1d270e1edb881ed658f763ebc7826c20498840a88c"
+    },
+    "study/45s/sentence/a71917ecf293ef66bbfb@a71917ecf293ef66bbfbed76cd07345b199b159cb4d2bf5d7ba4a72c17b6ac4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Like OH PPH is associated with",
+      "sha256": "f151c1d3ac366412bfb91a6f4ba51bf27dbd9fcd2291a90c7daf0749c3fbb93d"
+    },
+    "study/45s/row/b1a87d6a6d5ac9cf114e@b1a87d6a6d5ac9cf114e52ef2749cafe969e276f139d511cc034bbc27f36f21b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Additionally patients with recurrent symptoms those",
+      "sha256": "d6e23e44a9b381ecf0e3902eb61aa5d27f2e3ff00622c75a6bf575b16a667735"
+    },
+    "study/45s/sentence/26922e46d4a1175430cd@26922e46d4a1175430cdee8b6a1518dba2c4203cd0939ce018ccf4eadea2f05d": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "Table 24-1 outlines key findings that",
+      "sha256": "7d286362285379514cbf894075ff7c8f698b0aa4d73051384eb4c32a967dfc72"
+    },
+    "study/45s/sentence/652323d88d3a53ba3413@652323d88d3a53ba3413462f23f3fd2727ed4fb6ac5e353609ab4e6f427c1acc": {
+      "source": "Harrison 22e",
+      "locator": "p. 165",
+      "firstSix": "These patients have a chronic feeling",
+      "sha256": "e16d8c3636318ff9cfbb5af4d2ea59af2fcd5978d96de4944e4f3bf3589394e5",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 165",
+          "firstSix": "One particular form of this has",
+          "sha256": "e02470131496de3c0003ab0d228853f86a8916e93c1a93bcf463934866d94b84"
+        }
+      ]
+    },
+    "study/45s/sentence/ad98a231cc61b8db2c17@ad98a231cc61b8db2c173f19a794699108a5a16b75fa5081a96d3901a86ae020": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial hypotension PPH PPH an often",
+      "sha256": "2a7e3640a9da0668a4bf114b41ca4448a36ee6dad8c276523df112cc5fe206fd"
+    },
+    "study/45s/sentence/63fd69124c0c9780e81b@63fd69124c0c9780e81bf8e6b4bbefd94f6cbd87b09a8fa369fffcdf127ac3c6": {
+      "source": "guidelines/PubMed-25882471-LopezEscamez-2015-Barany-Meniere-criteria-abstract.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Probable Menière's disease is a broader",
+      "sha256": "7db4fc125518bf923d260a5903d848f9f523169c637b396b3589fae96052831e"
+    },
+    "study/45s/sentence/c0a0cbc95417712628a3@c0a0cbc95417712628a30d4a51ff50f13954d86567a0235f6eae41761f3444d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Their prolonged use may compromise central",
+      "sha256": "7919037b0e48561028516e8c6a9649e09bb89241656bd393766481f3012f3c07"
+    },
+    "study/45s/sentence/82ccbc0dab6bffe39061@82ccbc0dab6bffe390611e3aa6d6dde2b1bee8a2a4e6c9c53f6b19f762b38a1c": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "aFor example this includes pulmonary embolism",
+      "sha256": "a7f44e1faec6774374a22249852feaebb64d42951dd8b9c31323789e1c384f76"
+    },
+    "study/45s/sentence/8dd9b53a882cdf6f9a56@8dd9b53a882cdf6f9a56f5891a4533ebed5b46bc09f632bd967c8f5343822f24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Recovery is usually rapid but older",
+      "sha256": "49d70695d76e97b5b21a012eeb425fc280d20e8bb5309aad1b81a7321725775e"
+    },
+    "study/45s/row/5f9b3f9038ade7c83310@5f9b3f9038ade7c833108d64b057521bdaba0b678937cf932d498d1a6a5abbb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Low-frequency hearing loss and aural symptoms",
+          "sha256": "882ae64bb5be7cc3c6205f41467f50ca6da9e32d32f6d79067d565fb806d52ce"
+        }
+      ]
+    },
+    "study/45s/row/51534e9c16638ac1e58b@7ca0c9aa9396450687adb50e05c654b7f5d984089c0a326dc4d23e7c8af2331f": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Patients with hypotensive susceptibility should need",
+      "sha256": "857637691f33fb1447658ae66fea7518996de290a4751311870dadbd51c6425a"
+    },
+    "study/45s/row/1e18e4379c424a2f2c94@1e18e4379c424a2f2c94407042a9e6c611f854a5ca3073b1834d4494552f9401": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "On the other hand patients with",
+      "sha256": "ca31a5d134f5eb050aea97f0903e9489566a42abc8d21e06ada8de666023188a",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Management of syncope in the emergency",
+          "sha256": "0b397299e6eea191dbf8a989048f51dc032499ac5d9e5f6289bf9cda2fa68fb8"
+        }
+      ]
+    },
+    "study/45s/row/092565e88422b8a10bb3@42f9d95a91e94a4450f626daf0c15ebc6f9a055b9d9d68f80201213374cf64fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "However the commonly used 24-hour ambulatory",
+      "sha256": "b98cc691396a8069e13cb9a2c843cc272dd42710ce7f47622eec070a0fc78489",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "1 to 2 in unselected populations",
+          "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
+        }
+      ]
+    },
+    "study/45s/row/ee091b34fd837ed32963@b900d182c96df13da17d0c1e5628c78b1a71ddf4b20a8fa8de36e21d97e24ca2": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "Rolling over in bed is a",
+      "sha256": "c28947408e568dd2afe5b46922fc82e8ea2efb8fe4cef7ce26733e5e96212347"
+    },
+    "study/45s/row/2bb30f99e8600a1cd400@7b0e39366f00cbdea4fb48437eaf10b4ecdcd3308e2362e77f0b4ed663d6f079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "Routine MRI is unlikely to reveal",
+      "sha256": "ac864fe4fb90f86385176e0f561347b0200f1ebfc161773c043dfd660eb1acfc"
+    },
+    "study/45s/sentence/1e34aaed4e72e54c0334@1e34aaed4e72e54c0334e8d3ee77a41d130cbc56c2a5a1f4a1a1a213b02f4721": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "The American Academy of Neurology discourages",
+      "sha256": "4afc6907edbf01e4b3c72c5e559d051fc814c5c073a6b284518641202f40bbf8"
+    },
+    "study/45s/row/980da2f773342852d828@980da2f773342852d8286c63e04dfb21b3273e88505ae50de8e771a05d74b402": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "With continuous dizziness symptoms are present",
+      "sha256": "5c4e4e20485d8731dc90ec2b26fb6a797ece450bdf530d3c0a86fdd530eac1cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Common causes of continuous dizziness include",
+          "sha256": "7279f1c13b38b45cc3e6212e4d9d0a19e913f66cf06b6672606df46d8b77fb64"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Meniere disease transient ischemic attack TIA",
+          "sha256": "e8e6e49d8487202250407e40a99fdcf097d4fee2b61b990a2440ca941afcf5ae"
+        }
+      ]
+    },
+    "study/45s/sentence/9e318d81dc0f9ebd33cf@9e318d81dc0f9ebd33cf44818c9f64d0ce04063a2a7cde1b062c6bf5535b2ed4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Examples of reflex syncope include cough",
+      "sha256": "87bbaa467a2ba99e18d871aff0da764f7c30235e5a0353173e9cd0c6af7e56a4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "Some patients experience vagal responses to",
+          "sha256": "a9854473aa33040232b2c6671604c1616d362bbf05c127684555aa34faa0a65a"
+        }
+      ]
+    },
+    "study/45s/row/ec4678e7181bc8071b99@194760a0416d9a3c06e7cedc2dc2125de8865f3684a05b29ec2816c742a1cc6f": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "שינה עם הרמה של הראש בזווית",
+      "sha256": "f5acb67ec8c7d9d26502ebb4810486d6b0ab4b43bdd95b4a2ef192b1b6aeff93",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "Adequate hydration increasing salt intake wearing",
+          "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
+        }
+      ]
+    },
+    "study/45s/row/1ae9f7999a60fc97de94@5e2ea57e6f2867141f18778b99ac8e3421bf04d0425f89f788d96511022ce5c8": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: OH Characterization",
+      "firstSix": "There is growing enthusiasm for the",
+      "sha256": "d85adb35a9ec43c1b9a2ab5d6d51ef3f84771c8498220b142a828723d52f00e8",
+      "also": [
+        {
+          "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+          "locator": "section: Active bedside standing test",
+          "firstSix": "A 2020 study showed the additional",
+          "sha256": "64928d05978c727710db65dc4202a49865a0f89ff297853553a013c964501670"
+        }
+      ]
+    },
+    "study/45s/row/2010d4bbc22c5142b1af@2010d4bbc22c5142b1af4ab2b97030c01a290d5ef60d5ce73d5caf4048f62fa5": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 49",
+      "firstSix": "Starts after the onset of LOC",
+      "sha256": "e2df68f253f21f6b82e4377188f4486fc4424f2f719bc1c8b3ea6d9895eae512",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "The onset mostly coincides with LOC",
+          "sha256": "86b34a4fbbd65d975a30cc53b6e294b781b7e2ca45f0484c14e9f81392d4e820"
+        }
+      ]
+    },
+    "study/45s/sentence/3681c41a544b9c8696e1@3681c41a544b9c8696e18e5f0ba8a2eea78de754a9af8d2e9204cf2a8af892ed": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 41",
+      "firstSix": "Treatment is the immediate discontinuation of",
+      "sha256": "8a3cc6abbd1c29a642d721d665ba9e8eec368da86a28e22d1e53261637abafab"
+    },
+    "study/45s/sentence/c7fdee10e3adefd7535c@c7fdee10e3adefd7535caffe5db6f86c0d4e6fd3e2b8a89914cc29dcae084ac4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Surgery is reserved for a small",
+      "sha256": "661ec5eab06e4b02026fe2ce07e4021605ea2f3d5b2f45f4f8b537dc74eba377"
+    },
+    "study/45s/sentence/af9a8e7dbc1634bbe013@af9a8e7dbc1634bbe0136990d732054f5f89fbec615523743640ad5d20355f66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Indeed an UGIB may initially present",
+      "sha256": "e7c2047e95c4bdbc56dc4d55e3826a3444a2fd2330413797cd600b4ca6e21c19"
+    },
+    "study/45s/row/f06af672e16a28579a20@f06af672e16a28579a20c23b65c5309b1be49d727de48d024481f8b4b4f3b823": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Electrophysiologic study is indicated in the",
+      "sha256": "8372ab402ed8e9579a9c86ffdea67c2f45864059ec4e7de2903efdbc30584ac9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "It is most effective for the",
+          "sha256": "e61d55b688ea9d9d627b4a37c17e08e7d47fccdd18648aec0b4b522c9ef95e7e"
+        }
+      ]
+    },
+    "study/45s/sentence/8af085d6ea7e7bc3da49@8af085d6ea7e7bc3da492614463804542af7507149a84daa9decd1e86d39350d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Although sympathetic outflow is greater with",
+      "sha256": "20c1e68346b092140591d0298df191662c8a200bf9be1506f03a9ec5fb48c9e1",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 666",
+          "firstSix": "Due to a defect in beta-adrenergic",
+          "sha256": "fac00da767ced4508801853eb611af677fe20f061870ddd383cc7d7732c46193"
+        }
+      ]
+    },
+    "study/45s/sentence/ef79182d646cdb339191@ef79182d646cdb33919117d875fd8471b1e6aed1f00e8729cb991938433fdf3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "At first these exercises may worsen",
+      "sha256": "4fc2c40e44ea6fc0cc81a4ddbd833b59a3b9622bd905ae26a39525184e4bf30a"
+    },
+    "study/45s/row/da7e50808b8362353c14@da7e50808b8362353c1446ef60cdfcce74ec8b73b29b9016109fc70c75e52e31": {
+      "source": "Harrison 22e",
+      "locator": "p. 161",
+      "firstSix": "Continuous ambulatory electrocardiographic Holter monitoring is",
+      "sha256": "9e77a3789afb8ec92d6bb02446724187164510324e7800ee35123a7fca671fa0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "1 to 2 in unselected populations",
+          "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 671",
+          "firstSix": "However the commonly used 24-hour ambulatory",
+          "sha256": "b98cc691396a8069e13cb9a2c843cc272dd42710ce7f47622eec070a0fc78489"
+        }
+      ]
+    },
+    "study/45s/row/519a0b5de2032e87be6d@519a0b5de2032e87be6df013e6f0d06b94a31f193ee0710fd6c4498c0144f785": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Exercise testing should be performed in",
+      "sha256": "c33353faf82152847f940929c27afe751b7aad743e920efe037c5b8c6500fe47",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "It is not always possible in",
+          "sha256": "48da0fc80659cb0d5cdcbb1500d97873760fc098ac8d327f317e7b97dfeed0f2"
+        }
+      ]
+    },
+    "study/45s/sentence/e6d0052b6ef2f2cff5b8@e6d0052b6ef2f2cff5b87fd24729da3a4bc3c27a7af7b83c07151290657d9e4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "DEFINITIONS Syncope Syncope is defined as",
+      "sha256": "5c4ff04a6f9f13e376f90269bc4362cad5b8a768f72e8116c72ec8443eb019d7"
+    },
+    "study/45s/row/8233979fa972a76b851b@44a89ed96f111437f299832b1b10de973c93f85ddb0c8eb26e930f85a7fb65f6": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "The clinical situation corresponding to tilt-induced",
+      "sha256": "9d2f0fc48fa4f5223a75fe268e7126118d2b72a56c71f2f505b19e3eacfb3854",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "Therefore tilt studies should be reserved",
+          "sha256": "9bd5e9a632c5887b262359fe6824239c91ff345c79d6bd96b9089b3506fbf1b7"
+        },
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "The test should be considered i",
+          "sha256": "69cc8c065c0febdf2e56e3e7698d359f7100e918ff34fabcaa2a818ae4ec1d2e"
+        }
+      ]
+    },
+    "study/45s/sentence/a197718bb2996e783c36@a197718bb2996e783c363e4c965e9777d206d0ee68804458ea90a740e4c9001c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+      "sha256": "9210bc80a30311cf32cd6476a3ce6d72bed19ac1ce1780dc893f3ce4e1ae20c6"
+    },
+    "study/45s/row/1de6271eafa1744f2670@1de6271eafa1744f2670f86617365a465d43002d8c7f34d432267c66dfd687cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 162",
+          "firstSix": "When episodes are of intermediate duration",
+          "sha256": "572c58c70d69d85a540f28edbea1c77dbfff3e3f470afeab1657d36c92689718"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "In the cranial nerve examination one",
+          "sha256": "42f92eeb295d704406f52f9c2628713e31d113b2149b83c5c92c58db6b1091e5"
+        }
+      ]
+    },
+    "study/45s/row/6653a966f1ef534bc867@e0922132e1bcb01a15588379e5d17a4237cfcbcf2b1fc054f7d6e376358192cb": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Administer in the morning midday and/or",
+      "sha256": "a2ef570f869a84a1a5a4c58bd4a0491d29100e700e2df34b967e1bffb890e3f1"
+    },
+    "study/45s/sentence/e0e9df1a5231f5e4aa01@e0e9df1a5231f5e4aa01dee5bc1c89c3be070a7a0ccc14fdba3897de23c1687b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Avoidance of precipitating factors and preventative",
+      "sha256": "a7321e1e4ef35fa8c4bc0794308f178b17beb800c6aecef3ca8958a7425f455b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 158",
+          "firstSix": "TREATMENT Neurally Mediated Syncope Reassurance education",
+          "sha256": "c6a6885f403b57585e1e42a9631d463f6d338f6cddc976e3435eaae6f59d915d"
+        }
+      ]
+    },
+    "study/45s/row/427403e34a02f8afc900@59b690732b30f5831ec8f3bab13c0b95c612f8bec9a43aab17ca7d3542652b23": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "I C Holter monitoring should be",
+      "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
+    },
+    "study/45s/sentence/450e74882e34b5e3f386@450e74882e34b5e3f386ef9f636331a8bd514511b961436c821691f8a0f8ae5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "Drug-induced acquired prolongation of QT interval",
+      "sha256": "b0169a6bfaeed0ba3b1dfe8ff15057447fd27d1074e0a8fa99baa57a0ada1bc7"
+    },
+    "study/45s/sentence/b74f7aacfd6484fbb78a@b74f7aacfd6484fbb78ad51ef608a436915503ded28bf378ed7b77f3d36e918c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Older adults are also prone to",
+      "sha256": "98a6cece17f572e8c7bd852eb5a60a6631f038992682c05b41d1200b72707a4b"
+    },
+    "study/45s/sentence/bc2340da0a405f13b2c2@bc2340da0a405f13b2c222756b629f927c171a928c8be584223a8c5e971ad465": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "This in turn increases heart rate",
+      "sha256": "73e71b78206cc71e2497a3b989ff8bc5474a057339071f9d30e9f99dedf3cd8b"
+    },
+    "study/45s/sentence/7dd202db048d1b9f420d@7dd202db048d1b9f420d1e486b2de728c459e18c3a6e8d952773ed75d0e1bd36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "The prevalence of cardiac disease including",
+      "sha256": "8b37a4a7f0eeaf39daa7ba7c75aef65c13e59249d4ffac0b144693b047090d51"
+    },
+    "study/45s/sentence/76aec1b1caf7f69ac7b4@76aec1b1caf7f69ac7b47e659243d1d8d93ce2781399c83103f26c98ef8f2529": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "In contrast hemoglobin does not fall",
+      "sha256": "4c2a38b4e5ca34009ac067e3625b33a67c00178eea29947a0691cf64faa79d00",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 318",
+          "firstSix": "Thus hemoglobin may be normal or",
+          "sha256": "cb5fbc74e833f8afb71abce1eaadf024aa77a020827cba936237688ad107611c"
+        }
+      ]
+    },
+    "study/45s/sentence/466dac37cef79cf15613@466dac37cef79cf156138ee9207d831ccb5f86b9dd9229f0e1a0cef855a1efb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Visual correction with bifocal lenses can",
+      "sha256": "1c498f87d87e33231b51007cd81bf7b80fb345435764b83f6260a86d892172da"
+    },
+    "study/45s/sentence/028e4427b9f615838f96@028e4427b9f615838f96fed9be1d64a2c3a9088b41416b6503a73132f4532fd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "DEFINITIONS Syncope Syncope is defined as",
+      "sha256": "5c4ff04a6f9f13e376f90269bc4362cad5b8a768f72e8116c72ec8443eb019d7"
+    },
+    "study/45s/row/40e2e103d2a945475c14@f3c9efd320335020c258825762767499c01dafb61b00243564c98ba9e121bde1": {
+      "source": "hams/Hams8e-ch23-Dizziness.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Balance is lost but complaints are",
+      "sha256": "94885a6679624ba92c47d426e4612ea84bf2246d58103361c440287ac7bd37a6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "These patients typically do not have",
+          "sha256": "367651188e92fded39401e74e19c01ce9b6364ca728771b751e94bb8281cd794"
+        }
+      ]
+    },
+    "study/45s/sentence/e3937ea390a49b233691@e3937ea390a49b23369164e33d7d1988794eea304f8d285df1a3249537b9c71e": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Symptoms include loss of balance particularly",
+      "sha256": "fcf8cc208767685772a9d5c61ae9f018703b1141d16055d5f901360bd62e6368",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Bilateral vestibular hypofunction may be 1",
+          "sha256": "e2a11e13d6fa8732fb62c01518031f7dd8a7a78048dc0bd7212e2d944e97e2c3"
+        }
+      ]
+    },
+    "study/45s/sentence/86a30a7469912740ed77@86a30a7469912740ed7768294a320b726c3fb5375b68176dda1c27889c937c0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "and activation of the Bezold-Jarisch reflex",
+      "sha256": "698091481eb836a72323377f2894cb2e75c3072a117a4c8f282e8fdd7414a924"
+    },
+    "study/45s/sentence/21ad9479ff4214ed13a0@21ad9479ff4214ed13a08c789cd862cfaf01fd262a2691580acad546a85874b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Cardiac Syncope The gold standard for",
+      "sha256": "b691827be84d576b7ab1918c3247a7cf223428ad78d0d1c0c83952503609c803"
+    },
+    "study/45s/sentence/ecba4557cf6eb9262934@ecba4557cf6eb92629347e6eec2ba997483f8880dd933288ea95137182d73d88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial physiologic changes that predispose to",
+      "sha256": "eb29d2c9cc5159afaab8dca4ab7750fd6ae0b094c4fe162e4250656e345ec697"
+    },
+    "study/45s/sentence/5e26cb7a41512ea4a699@5e26cb7a41512ea4a6997ce11dd4705aa89446eca424a72dbb87dafa868625c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68"
+    },
+    "study/45s/sentence/5c6a3d1509fb74bb3d85@5c6a3d1509fb74bb3d850aae3bfe7184ab2e34d5e9095f00ac7c85d04d9b24bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Since older adults are effectively partially",
+      "sha256": "b6581ff46d77299e2ab881707b4a0c918f3f81f4056e8ae1a4b44370f8ba8695"
+    },
+    "study/45s/sentence/989ae8ad53103276e895@989ae8ad53103276e895b211b0133bd25312b70dfbcaca0e0ccf5af51c9d3470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Cardiac syncope is associated with higher",
+      "sha256": "2a2953b11c6fc71a3f5a8fa121ed8a49517cabd06431c8333b8a81a144349698",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 667",
+          "firstSix": "Persistent cardiac symptoms elevated serum troponin",
+          "sha256": "d21a06435d1c5542a7d405e970cf7b2ed36a49c871a990f74f0c3725dcb982b6"
+        }
+      ]
+    },
+    "study/45s/sentence/9e6f975bcf22aa148022@9e6f975bcf22aa1480224aa1f620c99371ad8bff3e7b6712250d88a2df0e380c": {
+      "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+      "locator": "section: Additional measures for severely affected patients",
+      "firstSix": "Compression stockings worn to the upper",
+      "sha256": "0a38a68098127a1c647df881f315e85cea95e142cb3313ebccb43ec8f58b8d85"
+    },
+    "study/45s/sentence/5bed1cf04a9fc2334811@5bed1cf04a9fc2334811096f1a3cb0c198274929cb724ae07d96a3d16a473274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "TABLE 45-1 CARDIAC AND NONCARDIAC CAUSES",
+      "sha256": "25917cab9c680165f58ab0a0dc6f68e785fe1ec86017d07e87ba18d7c8b8f039"
+    },
+    "study/45s/sentence/611b281e99dbb311ae2c@611b281e99dbb311ae2cc8c088505d931c382c8fa904ed7a3346fd03230d2f6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "Transient ischemia of the vertebrobasilar circulation",
+      "sha256": "7f98547dbb7f0bb9783370e269c2473f8309e0bde782ebe58a34fe0dc86f47cb"
+    },
+    "study/45s/sentence/384a27e5821c2de8562f@384a27e5821c2de8562f84b1028227f11b7b0563f1b39e61d8d5b0942c064129": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "A limitation of this treatment is",
+      "sha256": "e8bfb979b6f348084c9cb91c53020155d09ed91e5ba7d79d577281e287f62c69"
+    },
+    "study/45s/sentence/e109947c3c91628fed2e@e109947c3c91628fed2e51ed64cd68942fadd70c6c23850d9bb6d0689039140b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "It is diagnosed by carotid sinus",
+      "sha256": "7bc484cacb79c6cb9aa044cb59c987f18cc78576637f88403755fddcdba1c3fb",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 669",
+          "firstSix": "The recommended duration of carotid sinus",
+          "sha256": "f269cc2a031e0ec3115c79a9cc4e899960f42865336bfd127c3b5ad51c0a7eab"
+        }
+      ]
+    },
+    "study/45s/row/5251651fda04552fd5c5@5251651fda04552fd5c5e0a4cbeff5f82e8238c4688073c66b83be982574b038": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "movements 30 60 s Never 15",
+      "sha256": "c9ea2231bb4c21b79e8440da274ee963e1899c3ca712c1dde1aa6cb7085cf368",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 49",
+          "firstSix": "Clear long-lasting automatisms as chewing or",
+          "sha256": "28d453af13a0f97d4f1838bbdd516f832d028429b4fd391811ef77d1c08825eb"
+        }
+      ]
+    },
+    "study/45s/row/a3100437ec8a8edad51e@a3100437ec8a8edad51e0c77d28b69d0f42e21cc40cd65055d5399c84a19cf6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+      "sha256": "76836e649593c5ef62f4d93e1267e25f2bdd51e27b609f4ef3c93da6d9702838"
+    },
+    "study/45s/row/ee091b34fd837ed32963@bd6a8951b2366b32af5bc82bf08a58a8610c2ec3d4c39e28a3c42c17c986dff2": {
+      "source": "Harrison 22e",
+      "locator": "p. 163",
+      "firstSix": "Episodes are brief 1 min and",
+      "sha256": "930f49b569c4997e51d8cf3b43c1b6b555475df4d22d88dda08b6eba348105f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 163",
+          "firstSix": "Rolling over in bed is a",
+          "sha256": "c28947408e568dd2afe5b46922fc82e8ea2efb8fe4cef7ce26733e5e96212347"
+        }
+      ]
+    },
+    "study/45s/sentence/55d0bad24db4a0871069@55d0bad24db4a08710692ec9978951cc45f0e02fc5c7e54aeb81b82f2a0db02d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Syncope may be precipitated by mechanical",
+      "sha256": "7f0d8cb1e1cc1cbae18b1758b03ef558e8452dd28686a97766527d23650d84f5"
+    },
+    "study/45s/sentence/af9819250784855c7e3e@af9819250784855c7e3e16ff3e15825e9e95eb952420a91f6411d250f77039c0": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs known to prolong QT Interval",
+      "firstSix": "Citalopram and escitalopram may have an",
+      "sha256": "c24677aad2bc8647f43b57f96940c9cd9edaef30816bf00e8d93d443768f06b4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1171",
+          "firstSix": "Risk of arrhythmia increases when these",
+          "sha256": "2b358b74505df06af48a1f931964a294f970ec81855b7a6c9e4d0f2708a24e19"
+        }
+      ]
+    },
+    "study/45s/row/427403e34a02f8afc900@0924f9525a3f0ebde7f8effeed9d18ceb335ec7e957989c8cb2d4a2c49f7c22c": {
+      "source": "Harrison 22e",
+      "locator": "p. 161",
+      "firstSix": "Loop recorders may be external e.g",
+      "sha256": "fea1a9190c73dbaa846642794e16af2a0484979bfb4699e543d8950f24d4b18c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 672",
+          "firstSix": "Given their higher diagnostic yield ILRs",
+          "sha256": "f1f47b7c114f09e4676ef1250fb47fef8569229a30381e0f5deb86bc8b7cb9d7"
+        },
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 25",
+          "firstSix": "I C Holter monitoring should be",
+          "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
+        }
+      ]
+    },
+    "study/45s/sentence/d86bde0db9c178846ef3@d86bde0db9c178846ef3da7286055ec8367b7cef62c3020e49b3acfc103a635a": {
+      "source": "Harrison 22e",
+      "locator": "p. 158",
+      "firstSix": "Of these only midodrine has been",
+      "sha256": "16ad9467643d00b5e049bc99120691bbff3f750ba0db07e720e3f2a6b26692b6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 158",
+          "firstSix": "Fludrocortisone vasoconstricting agents and B-adrenoreceptor antagonists",
+          "sha256": "b761c4d05a6c081ee161d97647b083d843325aa01199acfb78e5341cb667f2f3"
+        }
+      ]
+    },
+    "study/45s/row/beae0a78c9fe91375a98@beae0a78c9fe91375a980e0b3bf6c84fb714e4269c53b00c6bec872c1bc21e6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "These include patients with persistently abnormal",
+      "sha256": "3fd65be6dcbae3912f5210a6a7e6383c81c2e7b3994117ad1153abe088435c1c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 673",
+          "firstSix": "TO HOSPITALIZE OR NOT Approximately 10",
+          "sha256": "3d33b70c01c44649622c88b967cdaf64f46500b380e4a6e0403b61704ccc7538"
+        }
+      ]
+    },
+    "study/45s/sentence/78fc9faf381b1f3bfdbd@78fc9faf381b1f3bfdbd8c48c4adc206aaa922c4924feef1f218ac24d966284e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 665",
+      "firstSix": "EPIDEMIOLOGY Syncope Syncope has a lifetime",
+      "sha256": "09dcaded0b366b75349e2708a04d75bea61470a9a94ab77dd838be56259dcb86",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 665",
+          "firstSix": "The incidence is 0.6 per year",
+          "sha256": "3fd9451fe84777916bed6f70c32100f294dc5e39c2c7b0ebca5569c02369e25e"
+        }
+      ]
+    },
+    "study/45s/sentence/7fb48edbe4b00a8ac217@7fb48edbe4b00a8ac2179e4762e9b8dca8c1c882e4f4e20089e0af25f4b276a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "Indeed an UGIB may initially present",
+      "sha256": "e7c2047e95c4bdbc56dc4d55e3826a3444a2fd2330413797cd600b4ca6e21c19"
+    },
+    "study/45s/sentence/f90ca1ce28e60fd822af@f90ca1ce28e60fd822af67be52e7bb91f96d3943bd6fde2760f92019ca24abeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "An implantable cardiac defibrillator ICD is",
+      "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
+    },
+    "study/45s/row/460f0d92101ef69da89f@460f0d92101ef69da89f24083b3a1ba537fa24a55e55dbc742e873d34302b532": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "CSH is objectively defined as asystole",
+      "sha256": "d3a82550703d4635bfd695baa903ad378b770da48df1157b517c00ce9836ae68",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "For vasodepressor CSS a recent small",
+          "sha256": "bc53631d4a834a8ad14705b32d560aff8316d9b40c023100ff96caab2c60e1c7"
+        }
+      ]
+    },
+    "study/45s/sentence/e145f700f4536fa70d46@e145f700f4536fa70d460a340c0de669b5a131fe273f13ebd1d86c4b2106fe07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 669",
+      "firstSix": "Common precipitating factors include extreme emotional",
+      "sha256": "6dc68971efb5083729a6d613f1fb033c3bff5c28ca8bed39a15338c8f15cd8d3"
+    },
+    "study/45s/sentence/729e05727329bed618c8@729e05727329bed618c88a89100e3c066c4bbfb54a6a24074c78a16a84b50d4c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Hence the frequency and duration of",
+      "sha256": "7084750357715ee453a1b1063a651fab0096ca366aeff21ea5f7fd10abf7797d"
+    },
+    "study/45s/sentence/20b683bc11bbef879fcd@20b683bc11bbef879fcdb8be412d965a69d04a64ca0b7fcb9bf4ff75d163d5c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Very rarely patients with BPPV who",
+      "sha256": "1e0019927a0c43f8533a8974f3e2f31c953e9f22f45f87da3733d085d2541f78"
+    },
+    "study/45s/row/db289ce1b6a38a6287d8@7ea7596326f0b673215a3829b9107fbad588f44cdf7c8dfb761badb9b6848faa": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Vertigo sometimes precedes a typical migraine",
+      "sha256": "9bede24f5f459c34e9a5935e3e9097282d68ec5619c6ff099764890a142c60e3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Episodic dizziness less than 1 minute",
+          "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 164",
+          "firstSix": "Even in the absence of headache",
+          "sha256": "45152af753ef2a978d83f08c33dad4d536a5512846fd72f887886938e4ed1c65"
+        }
+      ]
+    },
+    "study/45s/row/251facf384acb8dcbdd8@1a454ad8d56c8edfe7104015d531bfe374b189e67f4e07c6852c533de64f3ce4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Acute labyrinthitis and vestibular neuronitis commonly",
+      "sha256": "e35fe6d4e4158acd5ce3c84c4979a85941f2bef5dc8c4db7b9b18b3d5e845305",
+      "also": [
+        {
+          "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Acute peripheral vestibular dysfunction syndromes characterized",
+          "sha256": "cb689e580b9f95e10f614ccdef353ab18529632f1d43070b01d523faee0f5434"
+        },
+        {
+          "source": "guidelines/AAO-HNSF-2017-Bhattacharyya-BPPV-update-clinical-practice-guideline-fulltext-OHNS-156-3S-S1-S47.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Acute Vestibular Syndromea Triggered Episodic Vestibular",
+          "sha256": "a1515fd931ba832eb3b1371331ba1e810ab301c21e2f389456f40cdbdca1c519"
+        }
+      ]
+    },
+    "study/45s/sentence/95327d96b442b828973b@95327d96b442b828973b149d41c776eb0f2c87f5c5ed9d566289fa177f3c233e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Vestibular rehabilitation consists of exercises combining",
+      "sha256": "d7cb299a84a9b5c402ad9fb74608d0e14871c98b8cb8bbeb3da84881d2694e7a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 676",
+          "firstSix": "Patients should perform these exercises initially",
+          "sha256": "921e4ed41452263352d8450d82de5e452cbbb6d6f614955db49a79c53576fd68"
+        }
+      ]
+    },
+    "study/45s/row/0053462d260f759fa4aa@0053462d260f759fa4aadba633919539737b9f9eb8be02c6b0b792704ca3968c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 674",
+      "firstSix": "However one must keep in mind",
+      "sha256": "6f57036188b847efb31c5833f7d374f45ee855c5c288b1599b1a137d22edab8c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 674",
+          "firstSix": "Abnormalities of the peripheral vestibular system",
+          "sha256": "c9f2e6825bd3d7e94ffdb8bd585c7018e2b38b5e4330068eaad1d5b75aed2bd7"
+        }
+      ]
+    },
+    "study/45s/row/6857a1f0e5a63b826363@6857a1f0e5a63b826363080fdf36e9881d6ce148ff1491b21733c0e05c1c5e61": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+      "sha256": "76836e649593c5ef62f4d93e1267e25f2bdd51e27b609f4ef3c93da6d9702838"
+    },
+    "study/45s/sentence/cabef7a3f369d595b1d6@cabef7a3f369d595b1d67eaefc1a83412ae0bc50bf5f76fab4bd49b0dbcee995": {
+      "source": "guidelines/PMC10024337-Wieling-2022-LancetNeurol-diagnosis-treatment-orthostatic-hypotension-fulltext.xml",
+      "locator": "section: Active bedside standing test",
+      "firstSix": "Intermittent blood pressure measurements might not",
+      "sha256": "dd428e4040b2c9bfc806e8c53df7b2e47a85604c4196dacf4bcee41f8a640a3e"
+    },
+    "study/45s/sentence/0a87db2ff24b69124bfc@0a87db2ff24b69124bfc7d9543f568c3a8bb138a955400c8a49a708428be6a32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "In older adults comorbid conditions associated",
+      "sha256": "cf3f8280605073a8d8b7d240aa9aab8b5a16e21bf2675609e4e17e7c4dd04ca4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 666",
+          "firstSix": "Chronic dizziness is also associated with",
+          "sha256": "e2737193e06c74e8d54fbc6201d4f1b3301d16af5766816c38ce1fe2c9d59fda"
+        }
+      ]
+    },
+    "study/45s/sentence/9f9995c1163e0f509b76@9f9995c1163e0f509b76ebf6935016f0915bf63ab91d03b0f4a0ef089472f928": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "The baroreflex response includes an increase",
+      "sha256": "e7869562d10ab6c78f61abb36e2a927f4eb74c726085a41d1ed0dc29768f4b0e"
+    },
+    "study/45s/sentence/4accb1c028a26e0a24c8@4accb1c028a26e0a24c823e4a25d44b86698be8a92cce08c503f81b8c83b27e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Additionally the acute administration of antihypertensive",
+      "sha256": "3ef24254fbe15242a12f8a765cf84512964d22140bbac3bf049788ac42d79901"
+    },
+    "study/45s/row/26fba81655b929097766@c2a6e16eb709b849f642cf09019ada533b0ac6b9daf55528fb64ba491f4698e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Additionally those with evidence of conduction",
+      "sha256": "712577a1292aa2b9192c032b98d51eef24b423fa4a9d273b530f72bb999180fa"
+    },
+    "study/45s/sentence/6c0ad244b4675ec85730@6c0ad244b4675ec85730c962d6ef7e0e06d332b59ad66a18d746127a38720f49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "In these patients cardiac evaluation consisting",
+      "sha256": "94ebdf71ad4e6e3d90c76f25ba6051ec9e752d2527809ca7b6d6e1dc74177eb5"
+    },
+    "study/45s/sentence/411fa8e0aa8eb6ea777e@411fa8e0aa8eb6ea777ef9fed4354e141d54f8c1b31d57a7143bcf9118e52e70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "TO HOSPITALIZE OR NOT Approximately 10",
+      "sha256": "3d33b70c01c44649622c88b967cdaf64f46500b380e4a6e0403b61704ccc7538"
+    },
+    "study/45s/sentence/d8ddd505e7adbc946537@d8ddd505e7adbc946537c1138b00f80926ee784140800402112161f1eaebb8d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "ICD should be considered in patients",
+      "sha256": "2d2992fe547df8eb8c141cf352fd159b31e6318532d7017d9ba1ed32fd192935"
+    },
+    "study/45s/row/092565e88422b8a10bb3@4b9d05ba7469461b77f69456c4d770c02a44db37567eecb4da55ab7b4d772eff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Since cardiac arrhythmias are evident in",
+      "sha256": "1801d32448919617a9c53d6a05aeef5cc1f69d4a71af606bc3d1c3836aad2143"
+    },
+    "study/45s/sentence/3583f313dcfe398389c9@3583f313dcfe398389c927641d88be7c8dea800d47788308c425c2d9533c4838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "With appropriate pacing syncope is abolished",
+      "sha256": "14462a7282948fcaf966efde7d8ef5060043e4443baeb276ae78fc16cfa8cef3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 675",
+          "firstSix": "For patients with symptomatic cardioinhibitory CSS",
+          "sha256": "b68c5872692c95bbb4fab8e8c803f59285d1839c3bf79586554b5f82607bc1ed"
+        }
+      ]
+    },
+    "study/45s/sentence/32b94f52bd4dd53d70fe@32b94f52bd4dd53d70fefb59024f00879fddb5ef86f0c0b4ad70f25aa5ee8261": {
+      "source": "Hazzard 8e",
+      "locator": "p. 666",
+      "firstSix": "Aging is commonly associated with a",
+      "sha256": "bd0f11dd6645ccb6907928437ca0a0ec13da3cd88c051979f22549320e83d5c9"
+    },
+    "study/45s/sentence/8fbae8215d6b0d52ee01@8fbae8215d6b0d52ee01422375439f02b6fcbb5cb5db53597617c456001563a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "For OH any offending medication should",
+      "sha256": "d8963d1ef437b755dca5964bedaef884537b1e7666a4708947a8b22d15ed93b3",
+      "also": [
+        {
+          "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+          "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+          "firstSix": "One of the first steps in",
+          "sha256": "92b7f38b6b8f97d7ee77c6951f70b45d773e3d92a0ca8f0cd0a50362757e0971"
+        }
+      ]
+    },
+    "study/45s/sentence/c7bcb22f0e440e2b39f3@c7bcb22f0e440e2b39f37e90d13f86468771c7c7d2f77d22d697c1e4ccea5f03": {
+      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
+      "locator": "section: USA.",
+      "firstSix": "To help distinguish central from peripheral",
+      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
+    },
+    "study/45s/sentence/7b0bad0c0c7a09bc9eec@7b0bad0c0c7a09bc9eec352b18fa41590e73e48f033eba613bbedb2d4a868166": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "להימנע מסביבה קרה ג",
+      "sha256": "f0f9bab8b71e8921d6e5843b11627cc9e62e46140d9312e7312a78bf1f846625",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הגבלת צריכת מלח ד",
+          "sha256": "df61d285f2fcc78bcfc89555dbe5bb910dbf41b28678c4fc14c5aeeea9a30e00"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "להימנע מקפה ועישון 10",
+          "sha256": "aa2e581431d43ea6afbb25877bd178ea023ac909a86b125c6d2a4e31eebc7f68"
+        }
+      ]
+    },
+    "study/45s/sentence/22b97458c9491e38074d@22b97458c9491e38074d65d152798bde0836663b6e1fb2e88e38f4f83c8a6244": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Therefore degenerative arthritis of these joints",
+      "sha256": "4e09311cd12b8558b8512e8692a9a2aea806dd762b22b23ceadb13f5c5dc4430",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Other common disorders of proprioception include",
+          "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
+        }
+      ]
+    },
+    "study/45s/sentence/0bd04c0e6ae75abcf823@0bd04c0e6ae75abcf823dc261e28669afd1b0cabb70c5c4c37f16d4bf0e6c4b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Many classes of drugs can cause",
+      "sha256": "039f820f9f8d585843abb1e6a7e6da96e428a66f96d58b462ba1e5cb96a4678b"
+    },
+    "study/45s/sentence/e499a2634f83230de31e@e499a2634f83230de31e5bf4d842011e4e79a5633815b7ccee21e3bd91f27c01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Providers should inquire about the precipitating",
+      "sha256": "5c0ff54e17076e42f64e8b09231fea8a526e3cfe2ecef31a1c8ae5adfb0dc41d"
+    },
+    "study/45s/sentence/082ef08692965f047804@082ef08692965f0478042f139ca37aa7474f960e6f46371c3a00c3c0242e1042": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "In older adults disequilibrium can be",
+      "sha256": "d19a58a93d6d8c70dd49071fc8fa3b7e3dc9dbee60c02e1a486aee5096adcc2d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 162",
+          "firstSix": "Other causes of dizziness include nonvestibular",
+          "sha256": "d2c09cac481a415d83d71cf43c85385461e383a84c56a2af071380c048f68754"
+        }
+      ]
+    },
+    "study/45s/sentence/f839c7d77b20d1d8f078@f839c7d77b20d1d8f07834446aaa372e888ec1fa060c89d6afc35e2f525f78d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Persistent cardiac symptoms elevated serum troponin",
+      "sha256": "d21a06435d1c5542a7d405e970cf7b2ed36a49c871a990f74f0c3725dcb982b6"
+    },
+    "study/45s/sentence/6f82b435e159a0a5e143@6f82b435e159a0a5e143d7ae010f9d6250599c3304b16247c7752786e9cb1dd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Persistent cardiac symptoms elevated serum troponin",
+      "sha256": "d21a06435d1c5542a7d405e970cf7b2ed36a49c871a990f74f0c3725dcb982b6"
+    },
+    "study/45s/sentence/bc25b3e01e33e8d9e9d7@bc25b3e01e33e8d9e9d7386578ce15dd88d6472880a9c66f178f6d80fa8ec6a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Common ocular diseases include cataracts macular",
+      "sha256": "b0ec08f29aa8929e4c7a630149090ba4d4bca9c996605bf5c3d89d3d99f54e3d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 671",
+          "firstSix": "and glaucoma",
+          "sha256": "457757f62489611e7d652251b2dbaf5abb61a1319de13bdde866573c51b86acb"
+        }
+      ]
+    },
+    "study/45s/sentence/e8fadd4fa35e1e71c574@e8fadd4fa35e1e71c574f6a155d4851c312e8a86d117d976b66d2fe5f07a3136": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Cardiac syncope is associated with higher",
+      "sha256": "2a2953b11c6fc71a3f5a8fa121ed8a49517cabd06431c8333b8a81a144349698"
+    },
+    "study/45s/sentence/5486c9caa85d64d87253@5486c9caa85d64d872531d0c30c433875a2ca1cbb3c7a0760e7ee0e5027b87f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Cardiac syncope is associated with higher",
+      "sha256": "2a2953b11c6fc71a3f5a8fa121ed8a49517cabd06431c8333b8a81a144349698"
+    },
+    "study/45s/sentence/92e4d61f6ffe201665b0@92e4d61f6ffe201665b09f78f6b82908411c33e0ba8c2d93914c3eec100eed62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "In older adults disequilibrium can be",
+      "sha256": "d19a58a93d6d8c70dd49071fc8fa3b7e3dc9dbee60c02e1a486aee5096adcc2d"
+    },
+    "study/45s/sentence/8119215522eb143d4819@8119215522eb143d4819df68c958d8cbefdf9702f7da9a1656c75eeb37f50f3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1332",
+      "firstSix": "The high incidence of acute UGIB",
+      "sha256": "b390824b5057c7bb4ad3cd554a32611960cd72b8910b2082171d9a8583f1b965"
+    },
+    "study/45s/sentence/82d35fce385e0806f145@82d35fce385e0806f145763da6e3ea5bdf56460b449627aaf8c58d325b20e9a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Like OH PPH is associated with",
+      "sha256": "f151c1d3ac366412bfb91a6f4ba51bf27dbd9fcd2291a90c7daf0749c3fbb93d"
+    },
+    "study/45s/sentence/e35c038256ea961691a0@e35c038256ea961691a08d16a19ade9a6c99a4b1228b48ea0d039b5792f920ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Common causes of continuous dizziness include",
+      "sha256": "7279f1c13b38b45cc3e6212e4d9d0a19e913f66cf06b6672606df46d8b77fb64"
+    },
+    "study/45s/sentence/2b3c882a4d7494277f74@2b3c882a4d7494277f74cbfed9730f0775a89bc9e68f0f1754ccc29343dcb503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Providers should inquire about the precipitating",
+      "sha256": "5c0ff54e17076e42f64e8b09231fea8a526e3cfe2ecef31a1c8ae5adfb0dc41d"
+    },
+    "study/45s/sentence/1b5c906ba63b6d8ed8a1@1b5c906ba63b6d8ed8a1b14af64183a68bd3dc42bfc791cd4f69e5c766b88504": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "An implantable cardiac defibrillator ICD is",
+      "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
+    },
+    "study/45s/sentence/36b633488ee349b8fa3f@36b633488ee349b8fa3f6461eb4412c9c683cb81c6d1ef7ee5d189edb36da240": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "An implantable cardiac defibrillator ICD is",
+      "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
+    },
+    "study/45s/sentence/a67b9e92fa77cd9c80f1@a67b9e92fa77cd9c80f12af7ce706df3b0f213a916e87edfa60377254a3e9b3b": {
+      "source": "Harrison 22e",
+      "locator": "p. 318",
+      "firstSix": "Clinically significant bleeding leads to postural",
+      "sha256": "a2984f29b67452e777d9bbecf300dac7a29f36f91736375124100a9a59f55f83",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 668",
+          "firstSix": "Of note in the older adult",
+          "sha256": "ef80709a4f41ce1278ae0c922e4fc6044fc68e8c3580ccccac4a3e605ff1aa89"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 666",
+          "firstSix": "Low blood volume together with age-related",
+          "sha256": "72b4e686a25c857d99c8e8ffab8587b4ab3a4ec5d0fb97d535ef7161b1cff636"
+        }
+      ]
+    },
+    "study/45s/sentence/e83344b4705eaadb435c@e83344b4705eaadb435cf71da94bfc7a3790633532466027f91d6f77ced2c4f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1312",
+      "firstSix": "For example a low mean corpuscular",
+      "sha256": "4faa2f9b57c9d4c796e0daa2a1a397b6f07db8a4f0164134d588833dad672058",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2381",
+          "firstSix": "Other causes of disproportionate BUN elevation",
+          "sha256": "ffbd683828ce1aa87dc76d59080c543b8cd0fca41b95580537cc74f50ed29cb9"
+        }
+      ]
+    },
+    "study/45s/sentence/5617d12e1b5e82d91436@5617d12e1b5e82d914369e9f3046636b712fcb02051e59b78037cc5b199e879e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "Providers should inquire about the precipitating",
+      "sha256": "5c0ff54e17076e42f64e8b09231fea8a526e3cfe2ecef31a1c8ae5adfb0dc41d"
     }
   },
   "corrections": {
@@ -457841,8 +460307,8 @@
       "change": "4f489e370600899238275c14e122e2edd9274b1be7da2a0b8c52504c9b7e44a8"
     },
     "study/45s": {
-      "issue": "join-1070/45s",
-      "change": "0b8f9bc31e8f4b49701c4b851817a51b3305f4084338166efc243ef8d5ec1b5c"
+      "issue": "summary2-2612/s45/45s",
+      "change": "f69285618134ee9585ea95de715c9396ab476ad0598475776b1988614dcf14c5"
     },
     "study/46s": {
       "issue": "lost-facts-2612/46s",
