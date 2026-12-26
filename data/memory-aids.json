@@ -8735,14 +8735,15 @@
     "45s": [
       {
         "title": "Syncope pathophysiology",
-        "mnemonic": "Sympathetic drive rises with age, yet heart and vessels answer less.",
+        "mnemonic": "The alarm rings louder with age, but the heart no longer jumps.",
         "page": "665–668",
         "groups": [
           {
             "title": "",
             "items": [
-              "Syncope is a brief loss of consciousness from low brain blood flow, with full, spontaneous recovery. Older adults often have no warning and no memory of it. Standing pools 500 to 1,000 milliliters of blood in the legs and gut. The older heart answers sympathetic drive less, because beta-receptor signaling is faulty. The baroreflex is weaker too. A postural rise in heart rate therefore does not reliably show low volume.",
-              "In long-standing hypertension the autoregulation of the brain is set to a higher pressure, so a sudden fall can cause ischemic symptoms even when the pressure is still normal. Even so, long-term treatment of hypertension may lower the risk of orthostatic hypotension."
+              "A normal pulse on standing does not exclude volume loss in an older patient.",
+              "Exam link (2026). In normal aging the baroreflex becomes less sensitive.",
+              "Trap: after long-standing hypertension, a sudden fall can starve the brain while the pressure still looks normal."
             ]
           }
         ],
@@ -8764,20 +8765,14 @@
           {
             "title": "",
             "items": [
-              "An alpha blocker such as terazosin or tamsulosin can bring on orthostatic syncope, because the baroreflex of an older patient is already weak. Together with a beta-blocker it is especially dangerous.",
-              "After a meal, blood pools in the gut, and sympathetic activity, heart rate and vascular resistance do not rise to meet it. The patient does not have to stand up for the diagnosis.",
-              "Sore muscles after the event and a long confusion point to a seizure. In syncope the jerks never last more than 15 seconds.",
-              "A patient on ibuprofen who faints, with a blood urea nitrogen that is high out of proportion to the creatinine, may be bleeding from the upper gut. Look for melena with a rectal examination."
+              "Exam link (2024). Again in 2026. About an hour after a meal, blood pools in the gut and the vessels do not tighten.",
+              "Exam link (2023). Sore muscles after the event point to a seizure, not to syncope.",
+              "Trap: an alpha blocker such as terazosin or tamsulosin can bring on orthostatic syncope. With a beta-blocker it is especially dangerous."
             ]
           }
         ],
         "source": "Hazzard 8e, pp667–669; Harrison 22e, Table 436-7, p. 3419",
         "tested": [
-          {
-            "sitting": "2022-Jun",
-            "number": 24,
-            "questionId": "mcq-34ff8f5428c6552af1c3341b"
-          },
           {
             "sitting": "2023-Jun",
             "number": 28,
@@ -8798,14 +8793,15 @@
       },
       {
         "title": "Syncope evaluation and admission",
-        "mnemonic": "Postural pressure is the highest-yield test. Admit for a long QT or a very slow rhythm.",
+        "mnemonic": "Stand them up before you wire them up. Admit for a long QT or a very slow rhythm.",
         "page": "669–673",
         "groups": [
           {
             "title": "",
             "items": [
-              "In unexplained syncope, choose an implantable loop recorder early because it finds the cause more often. The 24-hour Holter has a low yield. Measure the postural blood pressure during the activities that came before the event.",
-              "Exam (2021): amiodarone, levofloxacin, and escitalopram prolong the QT interval; rivaroxaban does not."
+              "The 24-hour Holter finds little. In unexplained syncope, implant a loop recorder early.",
+              "Exam link (2022). After a faint on ibuprofen, look for melena with a rectal examination.",
+              "Exam link (2021). Amiodarone, levofloxacin and escitalopram prolong the QT interval. Rivaroxaban does not."
             ]
           }
         ],
@@ -8832,8 +8828,9 @@
           {
             "title": "",
             "items": [
-              "Ménière disease takes the low frequencies, and acoustic neuroma the high ones, often unilaterally. In recurrent vestibulopathy the hearing stays normal. Acoustic neuroma may abolish the corneal reflex.",
-              "Reserve the Head Impulse, Nystagmus, and Test of Skew exam for acute continuous vertigo with spontaneous nystagmus, and obtain magnetic resonance imaging because it is more sensitive than computed tomography for posterior strokes (HINTS: current guidance)."
+              "Exam link (2021). Benign paroxysmal positional vertigo comes suddenly, sometimes after a sharp turn of the head.",
+              "In recurrent vestibulopathy the hearing stays normal. Acoustic neuroma may abolish the corneal reflex.",
+              "Trap: the HINTS exam (head impulse, nystagmus, test of skew) is only for acute continuous vertigo with nystagmus."
             ]
           }
         ],
@@ -8855,8 +8852,9 @@
           {
             "title": "",
             "items": [
-              "First review the drugs, and stop the culprit, change it or lower its dose. Sleeping with the head raised by 30 to 45 degrees helps in orthostatic hypotension. Be careful with it in frail patients. Keep drugs for severe orthostatic or postprandial hypotension.",
-              "Replace walking bifocals with separate glasses, avoid prolonged vestibular suppressants, and use supervised vestibular rehabilitation and Epley repositioning (no postural restriction afterwards in current practice)."
+              "Exam link (2024). Dizzy on getting up, with a pressure that falls on standing: first review the drugs.",
+              "Exam link (2024). Sleeping with the head raised can help in orthostatic hypotension.",
+              "Glasses for walking should not be bifocals."
             ]
           }
         ],
@@ -10909,10 +10907,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2026): stair ability is screened by timed chair rises (leg strength), not by gait speed (dynamic balance).",
-              "Exam link (2022): delirium, hemodynamic instability, acute infection or occult fracture delays rehabilitation; a cooperative patient with cognitive impairment gets narrower goals, not a refusal.",
-              "Exam link (2025): the occupational therapist trains self-care; the physical therapist trains gait and transfers.",
-              "Setting: inpatient units improve stroke outcomes; for hip fracture the setting does not appear to matter."
+              "Exam link (2022). A cooperative stroke patient with cognitive impairment starts now. Acute infection, delirium, unstable circulation or a hidden fracture waits.",
+              "Exam link (2025). The occupational therapist trains self-care. The physical therapist trains gait and transfers."
             ]
           }
         ],
@@ -10943,10 +10939,9 @@
           {
             "title": "",
             "items": [
-              "Trap: Barthel scores what the patient can do; the Functional Independence Measure (FIM) scores the help another person gives, so only the FIM shows the supervision a patient needs.",
-              "A transfer score of 6 with problem solving at 2 still calls for supervision.",
-              "Night supervision can cap walking at 5. Fewer than 4 stairs scores 1.",
-              "For bladder management, use the lower of the assistance and accident scores. One spill in 7 days scores 5 for frequency. Doing less than 25% of bladder tasks over 3 days scores 1 for assistance."
+              "Exam link (2020). The FIM scores the burden of care, so only the FIM shows how much help a patient needs.",
+              "Exam link (2021). Transfers at 6 with problem solving at 2 still call for supervision.",
+              "Exam link (2026). Walking and stairs at the lowest score, with everything else intact, suggest that the leg may not bear weight."
             ]
           }
         ],
@@ -10978,9 +10973,9 @@
           {
             "title": "",
             "items": [
-              "Set the handle at wrist level with the arm extended. Advance the cane together with the bad leg. A cane on the same side acts as a brace and spoils the gait.",
-              "Match the aid: quad cane for hemiparesis, pick-up walker for non-weight-bearing, two-wheeled walker for deconditioning or Parkinson disease, rollator (seat and brakes) for cardiopulmonary breathlessness — after a rollator fall, first watch the patient brake and lock it.",
-              "Exam link (2024): good prosthesis candidates are usually independent in transfers and dressing and first complete preprosthetic training."
+              "Exam link (2024). After a right ankle fracture, the right leg goes down the stairs first.",
+              "Exam link (2020). When a patient falls with a rollator, first watch the steering, braking and locking.",
+              "Trap: a cane on the weak side acts as a brace and spoils the gait."
             ]
           }
         ],
@@ -11037,11 +11032,9 @@
           {
             "title": "",
             "items": [
-              "Aerobic: at least 20 minutes at 50%–80% of maximal oxygen consumption, 3–5 times a week; three 10-minute bouts count like one 30-minute session.",
               "Multiple sclerosis needs a cool pool (below 32.2 °C).",
-              "Claudication: walk to pain onset for at least 6 months; treadmill beats strength training.",
-              "Amputation: phantom pain in 60%–80%; transtibial walking costs far less energy than transfemoral; consider a prosthesis at any age.",
-              "Cardiac rehabilitation: home-based and center-based programs are equally effective in improving outcomes. In low-risk patients after myocardial infarction or stenting, exercise-based rehabilitation has been found to be safe, with no increase in short-term mortality."
+              "In claudication the patient walks until the pain starts. The program lasts at least 6 months.",
+              "Exam link (2023). In stable heart failure, exercise improves quality of life and lowers mortality."
             ]
           }
         ],
@@ -11057,15 +11050,15 @@
       },
       {
         "title": "Stroke recovery and spasticity",
-        "mnemonic": "Sitting within 72 hours predicts walking. Repair peaks at one to three months.",
+        "mnemonic": "Cannot walk, but sits and moves the leg within 72 hours? Walks by 6 months. Repair peaks at one to three months.",
         "page": "831",
         "groups": [
           {
             "title": "",
             "items": [
-              "Sitting balance and leg movement by 72 hours predict 98% independent walking at 6 months; without them, 27%.",
-              "Leave lower-limb spasticity alone unless painful or disabling (extensor tone helps standing); botulinum toxin A for focal spasticity.",
-              "Exam links (2020): no cough does not mean a safe swallow; for the painful hemiplegic shoulder, position and move it early and avoid overhead pulleys (American stroke rehabilitation guideline, 2026)."
+              "Exam link (2020). A painful hemiplegic shoulder gets a sling, and early exercise against contractures. Avoid overhead pulleys.",
+              "Exam link (2020). Aspiration can be silent. No cough does not mean a safe swallow.",
+              "Trap: do not treat spasticity in the leg unless it is painful or disabling. The stiff leg helps the patient stand."
             ]
           }
         ],
@@ -11091,9 +11084,9 @@
           {
             "title": "",
             "items": [
-              "Posterior cerebral artery: field cut; dominant side alexia without agraphia; thalamic stroke gives burning pain.",
-              "Crossed signs mean brainstem: same-side cranial nerve, opposite-side limbs, cognition usually spared.",
-              "Neglect follows 42% of right-hemisphere strokes and 8% of left-hemisphere ones. Anosognosia, seen in up to 36%, hides the risk of falls. Apraxia is a failed learned movement although strength and comprehension are intact."
+              "Exam link (2023). A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons.",
+              "Exam link (2022). Again in 2025. A left middle cerebral stroke can take away language. A right one can bring neglect.",
+              "Exam link (2024). Strength and understanding are intact, but the patient cannot dress or use a knife and fork. This is apraxia."
             ]
           }
         ],
@@ -11103,11 +11096,6 @@
             "sitting": "2025-Jun",
             "number": 72,
             "questionId": "mcq-2bf17228f99344b4887b156b"
-          },
-          {
-            "sitting": "2024-Sep",
-            "number": 48,
-            "questionId": "mcq-f8e2b002ef51e8ed9620074a"
           },
           {
             "sitting": "2024-Sep",
@@ -11125,11 +11113,6 @@
             "questionId": "mcq-04094d640ab7256b38fe0c81"
           },
           {
-            "sitting": "2023-Jun",
-            "number": 5,
-            "questionId": "mcq-1c216c76c7ca78a420618afe"
-          },
-          {
             "sitting": "2022-Jun",
             "number": 83,
             "questionId": "mcq-76c3fe4d0034388d48825975"
@@ -11144,13 +11127,25 @@
           {
             "title": "",
             "items": [
-              "Ask first: can the patient repeat? No: Broca, Wernicke, conduction or global. Yes: a transcortical type or anomic.",
-              "Language sits left in 97% (99% of right-handers, 70% of left-handers)."
+              "First ask the patient to repeat a sentence. In Broca, Wernicke, conduction and global aphasia this fails. In transcortical aphasia it works.",
+              "Exam link (2023). Again in 2024. Halting speech with good understanding and poor repetition is Broca aphasia, even with invented words."
             ]
           }
         ],
         "source": "Teasell R et al. Stroke Rehabilitation Clinician Handbook (2020), Ch. 1, pp. 11–14; Harrison's 22e, Ch. 32.",
-        "revisionGroup": "Stroke rehabilitation"
+        "revisionGroup": "Stroke rehabilitation",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 48,
+            "questionId": "mcq-f8e2b002ef51e8ed9620074a"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 5,
+            "questionId": "mcq-1c216c76c7ca78a420618afe"
+          }
+        ]
       },
       {
         "title": "Posterolateral hip precautions",
@@ -11160,8 +11155,9 @@
           {
             "title": "",
             "items": [
-              "Trap: the knee replacement, not the hip, needs hard early range-of-motion work.",
-              "Exam link (2023): after hip fracture repair, weight bearing as tolerated beats touch-down weight bearing, which older adults struggle to achieve."
+              "Exam link (2024). After a posterior total hip replacement, sitting with the legs crossed is forbidden.",
+              "Exam link (2023). The day after a hip replacement, the patient gets up with weight bearing as tolerated.",
+              "Trap: the knee replacement, not the hip, needs hard early range-of-motion work."
             ]
           }
         ],
@@ -11187,8 +11183,9 @@
           {
             "title": "",
             "items": [
-              "Exam links: the health fund is responsible. A specialist in geriatrics or rehabilitation sets the goals. A pressure ulcer that does not prevent therapy is no reason to wait. Neither is tube feeding (nasogastric or gastrostomy). Neither is a temporary ban on weight bearing. Acute infection, delirium, an acute cardiac event and deep vein thrombosis do delay the referral, until the patient is reassessed.",
-              "Trap: inpatient care also fits a new decline after an illness. It also fits a home without enough support, for example when an upper-limb fracture stops the use of a walker. A patient who may not bear weight goes to inpatient rehabilitation unless the patient or proxy chooses community care."
+              "Exam link (2023). Again in 2024. The patient who cannot cooperate does not go to rehabilitation.",
+              "Exam link (2021). A specialist in geriatrics or rehabilitation sets the goals.",
+              "Exam link (2021). Again in 2025. Too breathless to finish a sentence waits. A pressure ulcer or feeding tube that does not prevent therapy is no reason to wait."
             ]
           }
         ],
@@ -13007,9 +13004,9 @@
           {
             "title": "",
             "items": [
-              "Noncontrast computed tomography (CT) excludes hemorrhage first; angiography checks large vessels, while diffusion-weighted magnetic resonance imaging (MRI) confirms acute infarction.",
-              "A transient ischemic attack or minor stroke carries about 10% 90-day risk (48-hour peak); ABCD2 (age, blood pressure, clinical, duration, diabetes) ≥4 warns.",
-              "Five ischemic subtypes: large-artery (25%), lacunar (25%), cryptogenic (25%, up to 30%), cardioembolic (about 20%; atrial fibrillation alone up to 40% in the oldest old), and other (5%)."
+              "Exam link (2022). Weakness on one side and an attack of an hour or longer give the most points.",
+              "Exam link (2021). Emboli from an artery come mostly from a stenosis above 70%.",
+              "Trap: a normal CT in the first hours does not exclude an infarct."
             ]
           }
         ],
@@ -13036,9 +13033,9 @@
           {
             "title": "",
             "items": [
-              "Middle cerebral artery causes hemiplegia (face-arm in branches), dominant aphasia, or nondominant neglect; anterior cerebral artery causes contralateral leg weakness, abulia, and urinary incontinence.",
-              "Trap: basilar artery occlusion strikes both sides (locked-in syndrome or coma); posterior inferior cerebellar artery occlusion crosses (Wallenberg syndrome: numb face on the lesion side, numb arm and leg on the opposite side, vertigo, dysphagia); posterior cerebral artery occlusion cuts vision.",
-              "Five classic deep lacunes include pure motor (most common), pure sensory (thalamus), sensorimotor, ataxic hemiparesis, and dysarthria with clumsy hand."
+              "Exam link (2022). Again in 2023. Weak legs, lost initiative and urinary incontinence point to the anterior cerebral artery.",
+              "Exam link (2023). A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons.",
+              "Trap: a basilar occlusion strikes both sides. The patient may be locked in or in coma."
             ]
           }
         ],
@@ -13085,10 +13082,9 @@
           {
             "title": "",
             "items": [
-              "Broca is nonfluent with good comprehension, Wernicke fluent with poor comprehension, conduction fails repetition, global loses both, anomic forgets words, transcorticals repeat.",
-              "Right-hemisphere strokes cause unilateral spatial neglect in 42% (versus 8% left-hemisphere) and anosognosia (unawareness of hemiplegia) in up to 36%.",
-              "Left strokes also cause ideomotor apraxia (impaired learned movement despite intact strength); lower pontine Raymond syndrome pairs ipsilateral sixth-nerve palsy with contralateral hemiparesis.",
-              "Trap: Failed repetition alone does not mean conduction aphasia, because repetition is impaired in Broca aphasia too; Broca speech is nonfluent, conduction speech is fluent."
+              "Exam link (2023). Again in 2024. Halting speech with good understanding and poor repetition is Broca, the nonfluent aphasia.",
+              "Exam link (2021). Again in 2025. After a right middle cerebral stroke, look for neglect of the left side.",
+              "Exam link (2024). The patient cannot dress or use cutlery, although strength and understanding are intact. This is apraxia."
             ]
           }
         ],
@@ -13132,6 +13128,11 @@
             "sitting": "2025-Jun",
             "number": 72,
             "questionId": "mcq-2bf17228f99344b4887b156b"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 86,
+            "questionId": "mcq-0ed5d2ae800de06734a63b64"
           }
         ],
         "revisionGroup": "Non-Hazzard exam points"
@@ -13144,9 +13145,9 @@
           {
             "title": "",
             "items": [
-              "Intravenous alteplase (0.9 milligrams per kilogram: 10% bolus, remainder over 1 hour) treats disabling ischemic stroke within 4.5 hours, including older adults.",
-              "For disabling anterior large-vessel occlusion within 8 hours, thrombectomy has a number needed to treat of 2.6 to reduce disability. Imaging can also select patients for thrombectomy 6 to 24 hours out.",
-              "After thrombolysis keep pressure under 180/105 millimeters of mercury for ≥24 hours; without reperfusion permit 220 systolic (24–48 hours), and screen swallowing."
+              "Ask when the patient was last seen well. Older age alone excludes neither treatment.",
+              "Test swallowing before anything is given by mouth.",
+              "Trap: alteplase showed no benefit over aspirin in a minor stroke that does not disable."
             ]
           }
         ],
@@ -13162,9 +13163,9 @@
           {
             "title": "",
             "items": [
-              "Give 21 days of dual antiplatelet therapy (DAPT) after a high-risk TIA or minor stroke. Avoid long-term DAPT in lacunar stroke. Avoid routine anticoagulation for undetermined source.",
-              "Symptomatic 70%–99% carotid stenosis favors endarterectomy past age 70; severe (>70%) symptomatic intracranial stenosis avoids stenting, targeting low-density lipoprotein under 70 milligrams per deciliter.",
-              "Control hypertension first; skip routine fluoxetine for motor recovery; prefer nortriptyline over amitriptyline for pain, and trial nasogastric feeding up to 2–3 weeks."
+              "Dual antiplatelets are given for 21 days after a minor stroke or a high-risk TIA.",
+              "Exam link (2023). With a moderate stenosis in a frail patient, life expectancy decides about surgery.",
+              "Exam link (2021). The paper sent a severe asymptomatic stenosis to endarterectomy. The book decides case by case."
             ]
           }
         ],
@@ -13191,9 +13192,9 @@
           {
             "title": "",
             "items": [
-              "Hypertension drives deep bleeds (putamen, thalamus, pons, cerebellum; 2%–4% yearly recurrence); cerebral amyloid angiopathy causes about 70% of primary lobar bleeds past age 55 (10%–14% yearly).",
-              "Systolic target: book about 140 millimeters of mercury (140–160 if >220), now 130–140; reverse warfarin with vitamin K plus prothrombin complex concentrate; avoid empiric platelets.",
-              "Computed tomography angiography spot sign predicts expansion; supratentorial bleeds >5 centimeters or pontine >3 centimeters carry poor prognosis; evacuate deteriorating cerebellar bleeds >3 centimeters."
+              "Exam link (2021). Lobar bleeds that keep coming back mean cerebral amyloid angiopathy.",
+              "Exam link (2024). Acute seizures are more common with a hemorrhagic than with an ischemic stroke.",
+              "Trap: platelets given blindly make the outcome worse."
             ]
           }
         ],
@@ -13220,9 +13221,9 @@
           {
             "title": "",
             "items": [
-              "Retro-orbital pain (with or without third-nerve palsy) flags posterior communicating aneurysm; thunderclap headache needs noncontrast computed tomography, plus lumbar puncture if negative with high suspicion.",
-              "Re-rupture peaks within 72 hours (early coiling or clipping); vasospasm usually develops days 4–14, and oral nimodipine 60 milligrams every 4 hours reduces delayed ischemia and mortality.",
-              "Hydrocephalus causes worsening stupor acutely (days 1–2, ventricular drainage) or delayed (days–weeks, possible ventriculoperitoneal shunting); noninfectious fever (≥38 degrees Celsius) is common."
+              "Thunderclap headache gets a CT first. If it is negative and suspicion stays high, do a lumbar puncture.",
+              "Exam link (2023). Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. The next step is a lumbar puncture.",
+              "Trap: pain behind the eye can be the early warning of a posterior communicating aneurysm."
             ]
           }
         ],
@@ -13238,15 +13239,15 @@
       },
       {
         "title": "Stroke rehabilitation timeline",
-        "mnemonic": "Stroke units get better outcomes. Try a nasogastric tube before gastrostomy.",
+        "mnemonic": "Unit before ward. Nose before stomach.",
         "source": "Teasell R, Hussein N, Saikaley M, Longval M, Iruthayarajah J, et al. Stroke Rehabilitation Clinician Handbook 2020, Chs. 2–7",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dedicated stroke units cut mortality and dependency; neurological recovery peaks in months 1–3 across 7 Brunnstrom stages, while botulinum toxin A eases spasticity.",
-              "Intermittent pneumatic compression prevents deep venous thrombosis (graduated stockings fail); for dysphagia, feed via nasogastric tube and postpone percutaneous endoscopic gastrostomy about 4 weeks.",
-              "Post-stroke cognitive impairment affects up to two-thirds; depression affects 23% to 40% (responsive to antidepressants); avoid routine primary seizure prophylaxis."
+              "A stroke unit lowers mortality and dependency.",
+              "Feed through a nasogastric tube for up to 2 to 3 weeks before a gastrostomy is considered.",
+              "Trap: graduated stockings do not prevent deep vein thrombosis. Intermittent pneumatic compression does."
             ]
           }
         ],
@@ -13261,9 +13262,9 @@
           {
             "title": "",
             "items": [
-              "Vascular mild cognitive impairment (1 to 2 standard deviations below norms) keeps instrumental activities of daily living (IADLs); dementia (≥2 deviations) impairs IADLs.",
-              "Diagnosis pairs stroke or executive decline with imaging (≥2 non-brainstem lacunes, Fazekas 2–3, or strategic lesions); gait and urinary criteria were removed.",
-              "Amyloid or phosphorylated tau biomarkers, or apolipoprotein E epsilon 4 homozygosity (one allele insufficient), flag alternative or mixed dementia; state which etiology predominates."
+              "Exam link (2026). Poor attention for months and several lacunes on imaging fit vascular dementia.",
+              "Exam link (2026). Lacunes with a positive tau in the cerebrospinal fluid mean mixed dementia.",
+              "Trap: gait and urinary symptoms no longer count, and major depression no longer excludes it."
             ]
           }
         ],
@@ -16985,9 +16986,8 @@
           {
             "title": "",
             "items": [
-              "Lung function peaks in young adulthood, usually above daily need; normal decline often stays above the symptom threshold.",
-              "Symptoms follow two routes: impaired early lung development or accelerated decline from tobacco, pollution, and repeated injuries.",
-              "Best care: avoid tobacco and pollution, maintain ideal body weight, consider appropriate vaccines, and give oxygen if hypoxic."
+              "Tobacco, pollution and repeated injuries make the slide steeper.",
+              "Trap: normal decline often never reaches the threshold for symptoms. Do not blame new dyspnea on age."
             ]
           }
         ],
@@ -17002,9 +17002,8 @@
           {
             "title": "",
             "items": [
-              "Senescent cells stop dividing and show decreased apoptosis. They can block the spread of damaged cells but also limit repair. They release a senescence-associated secretory phenotype (SASP).",
-              "An early SASP may suppress immunity and aid healing, whereas a persistent SASP drives chronic inflammation and fibrosis.",
-              "Key triggers include oxidative stress, telomere shortening, deoxyribonucleic acid (DNA) damage, inflammation, and mitochondrial stress."
+              "At first their secretions calm the immune system and help healing. When they persist, they drive inflammation and fibrosis.",
+              "Trap: senescent cells do not die more. Their apoptosis falls."
             ]
           }
         ],
@@ -17019,9 +17018,9 @@
           {
             "title": "",
             "items": [
-              "With age the body builds up memory T cells. The pool of naive T cells shrinks. This immune senescence leaves a weaker defense against new antigens. In a new infection, the innate response grows and adds inflammation.",
-              "Airway cilia move less with age, reducing clearance of mucus, debris, and pathogens.",
-              "The extracellular matrix loses flexible elastin and gains rigid collagen, stiffening lung tissue and lowering elastic recoil."
+              "Exam link (2026). With age the lung loses elastin and gains rigid collagen.",
+              "Cilia move less, so mucus and pathogens stay longer.",
+              "Naive T cells become few, so a new antigen meets a weak defense."
             ]
           }
         ],
@@ -17043,9 +17042,9 @@
           {
             "title": "",
             "items": [
-              "Blow (spirometry): measures forced vital capacity (FVC) and forced expiratory volume in one second (FEV1); a lower ratio signals obstruction.",
-              "Box (body plethysmography or gas dilution): measures trapped air spirometry misses, giving total lung capacity (TLC) and residual volume (RV).",
-              "Bind (diffusing capacity): safely inhaled trace carbon monoxide (CO) binds hemoglobin tightly, serving as a surrogate for oxygen transfer."
+              "Blow is spirometry. A low ratio of FEV1 to FVC means obstruction.",
+              "Box is body plethysmography. It measures the trapped air that spirometry misses.",
+              "Bind is diffusing capacity. Inhaled carbon monoxide binds hemoglobin and stands for oxygen transfer."
             ]
           }
         ],
@@ -17060,9 +17059,8 @@
           {
             "title": "",
             "items": [
-              "Blown-out volumes fall: forced expiratory volume in one second (FEV1) drops faster than forced vital capacity (FVC), lowering their ratio.",
-              "Left-in volumes rise: lost elastic recoil traps air, increasing residual volume (RV) and resting functional residual capacity (FRC).",
-              "Total lung capacity (TLC) stays roughly constant because looser lung recoil balances a stiffer, shorter, calcified chest wall."
+              "Exam link (2023). Again in 2024. FEV1 falls faster than FVC, so their ratio falls too.",
+              "Exam link (2022). Again in 2024. Trapped air raises functional residual capacity and residual volume."
             ]
           }
         ],
@@ -17099,9 +17097,8 @@
           {
             "title": "",
             "items": [
-              "Capillary loss shrinks the gas-exchange vessels. The apices are stretched more. That puts more air at the top. Blood flow stays greatest at the bases.",
-              "Together, capillary loss and ventilation-perfusion mismatch lower diffusing capacity of the lung for carbon monoxide (DLCO) with aging.",
-              "Mean arterial oxygen tension (PaO2) falls from 100 millimeters of mercury in young adults to 89 at 65 or older; carbon dioxide stays normal."
+              "Air goes to the stretched apices while blood flow stays greatest at the bases.",
+              "Carbon dioxide stays normal with age."
             ]
           }
         ],
@@ -17128,9 +17125,9 @@
           {
             "title": "",
             "items": [
-              "Idiopathic pulmonary fibrosis (IPF) is the commonest interstitial lung disease (ILD). It is more common after age 60. It brings insidious dyspnea on exertion. Cough and fine crackles at the bases can occur.",
-              "Advanced disease brings hypoxia with possible cyanosis or nail clubbing; pulmonary testing usually shows low total lung capacity and diffusing capacity.",
-              "Chest computed tomography (CT) is key. It shows a usual interstitial pneumonia (UIP) pattern, with reticular changes, honeycombing and traction bronchiectasis. The involvement is subpleural, in the lower lungs. Refer to a pulmonologist."
+              "Chest CT shows honeycombing and reticular changes under the pleura, worst in the lower lungs.",
+              "Exam link (2021). Slow dyspnea, fine crackles on both sides and a normal echocardiogram point to the lung, not the heart.",
+              "Trap: low total lung capacity with low diffusing capacity is disease, not normal aging."
             ]
           }
         ],
@@ -17152,9 +17149,9 @@
           {
             "title": "",
             "items": [
-              "Give nintedanib or pirfenidone, not chronic steroids. They slow the progression of restriction but do not reverse scar. They may not ease symptoms at once.",
-              "Stopping because of nausea and diarrhea is not uncommon. Tailor the therapy to each patient. Infections or clots can trigger life-threatening inflammatory flares.",
-              "Median survival is only a few years; give oxygen if hypoxic and consider lung transplantation evaluation for suitable patients."
+              "Exam link (2021). Again in 2026. Nintedanib slows the loss of lung function.",
+              "Exam link (2025). Diarrhea and nausea are its common side effects.",
+              "Trap: long-term steroids are not the treatment. They increase morbidity and mortality."
             ]
           }
         ],
@@ -17186,9 +17183,8 @@
           {
             "title": "",
             "items": [
-              "Relatively fewer T and B cells blunt antigen-specific viral clearance, while a proinflammatory innate response overwhelms the lungs.",
-              "Bilateral infiltrates reflect diffuse alveolar damage in coronavirus disease 2019 (COVID-19), risking acute respiratory distress syndrome (ARDS) and mechanical support.",
-              "This intense proinflammatory state drives disseminated intravascular coagulation (DIC) and multiorgan failure, placing older adults at high risk."
+              "Fewer T and B cells clear the virus poorly, and an excessive innate response injures the lung.",
+              "Bilateral infiltrates can progress to acute respiratory distress syndrome, intravascular coagulation and multiorgan failure."
             ]
           }
         ],
@@ -17203,9 +17199,9 @@
           {
             "title": "",
             "items": [
-              "Avoid tobacco and pollution. Vaccinate against influenza, COVID-19 and pneumococcus (13-valent and 23-valent vaccines). Current practice is the 20-valent pneumococcal vaccine. A respiratory syncytial virus (RSV) vaccine can also be given.",
-              "Give oxygen if hypoxic, limit abdominal fat to ease the diaphragm, manage heart failure, and prevent osteoporotic vertebral fractures.",
-              "Consider cardiac and pulmonary rehabilitation after acute illness in chronic heart or lung disease to help reverse functional decline."
+              "Guard: avoid tobacco and pollution. Keep the vaccines current.",
+              "Lighten: less abdominal fat makes the diaphragm work more easily.",
+              "Prop: preventing osteoporotic vertebral fractures keeps the chest from narrowing."
             ]
           }
         ],
@@ -17219,9 +17215,9 @@
           {
             "title": "",
             "items": [
-              "National health-basket referral covers moderate-to-severe chronic obstructive pulmonary disease (COPD), pulmonary fibrosis, pulmonary arterial hypertension (PAH), and transplant candidates or recipients.",
-              "Also eligible: frequent-flare bronchiectasis, perioperative moderate-to-severe COPD, and post-infection complications needing intensive care ventilation or post-hospitalization low forced vital capacity (≤60%) and diffusing capacity (<50%).",
-              "Programs run two to three times weekly for eight to twelve weeks, combining supervised aerobic-resistance training, exacerbation and nutrition education, and psychological support."
+              "Blocked is moderate to severe COPD. Scarred is pulmonary fibrosis. Under pressure is pulmonary arterial hypertension.",
+              "Off the ventilator means after a lung infection that needed intensive care.",
+              "Programs run two to three times weekly for eight to twelve weeks."
             ]
           }
         ],
