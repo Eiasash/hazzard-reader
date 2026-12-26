@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1051",
+      "date": "2026-12-26",
+      "changes": [
+        "The practice questions Today brings in the next five weeks have short explanations: the reason for the answer first, then one or two sentences for each choice.",
+        "Where a number decides the answer, the explanation gives the limit beside the patient's own value.",
+        "32 practice questions moved to the exam topic they belong to."
+      ]
+    },
+    {
       "version": "v1050",
       "date": "2026-12-26",
       "changes": [
