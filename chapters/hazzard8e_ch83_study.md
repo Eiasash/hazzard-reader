@@ -2,15 +2,406 @@
 
 # Kidney Diseases
 
-Compare prior creatinine values, urine sediment, albuminuria, and imaging to separate acute kidney injury from chronic kidney disease. Immediate care reverses hypoperfusion, obstruction, and toxins while treating life-threatening overload or hyperkalemia. Long-term care slows progression and aligns **dialysis or conservative management** with frailty, function, and patient goals.
+Compare the creatinine with earlier values, and look at urine and kidney size, to tell acute from chronic disease. In **acute** injury, restore the circulation, relieve an obstruction, stop the toxic drug, and treat overload or dangerous hyperkalemia. In **advanced chronic** disease, function and goals guide the choice: dialysis, transplant or conservative care.
 
-## Chronic kidney disease
+## The creatinine has jumped: before, in or after the kidney?
 
-### Aging kidneys, definition, and staging
+Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days: by at least 0.3 mg/dL (26.5 µmol/L) within 48 hours or to at least 1.5 times baseline within 7 days; urine output below 0.5 mL/kg/h for 6 hours also qualifies<span class="study-source-link"> (KDIGO, 2012)</span>.
 
-Normal kidney aging brings glomerular hypertrophy, glomerulosclerosis, tubular atrophy, interstitial fibrosis, and arteriolosclerosis. Glomerular filtration rate (GFR) declines with age in most adults without chronic disease. **Proteinuria, even without hematuria, is a sign of kidney damage**: it is a risk factor for progression to end-stage kidney disease (ESKD) and requires evaluation.
+Creatinine lags behind early renal injury. Even a creatinine rise under 50% is associated with a higher long-term risk of chronic kidney disease (CKD).
 
-One abnormal serum creatinine cannot establish chronicity. Chronic kidney disease (CKD) requires any abnormality persisting **longer than 3 months**:
+Outcomes are better when the urine is above 400 mL/day. Oliguria is 100 to 400 mL/day. Early anuria, below 100 mL/day, suggests complete obstruction, a blocked renal artery, septic shock, severe ischemia, or severe glomerulonephritis or vasculitis.
+
+In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common. At home, obstruction and too many drugs are more likely than in hospital.
+
+**Where the injury lies**
+
+| The patient has | The injury is | Because |
+| :--- | :--- | :--- |
+| Diarrhea, vomiting or bleeding | **Prerenal** | He loses fluid. |
+| Advanced liver disease | **Prerenal** | Albumin is low, so the vessels are underfilled, even with edema. |
+| Malnutrition or nephrotic syndrome | **Prerenal** | Albumin is low here too. |
+| Heart failure | **Prerenal** | Output is low, even with leg and lung edema. |
+| Septic shock | **Prerenal** | Fluid moves out of the effective circulation. |
+| A long seizure or long lie | **Intrinsic** | Muscle releases myoglobin, which injures the tubules. |
+| Acute pyelonephritis | **Intrinsic** | The kidney itself is infected. |
+| Hemolytic-uremic syndrome | **Intrinsic** | It injures the small renal vessels. |
+| Hypercalcemia, for example from calcitriol | **Intrinsic** | The renal vessels constrict. |
+| Myeloma | **Intrinsic** | Its proteins block the tubules. |
+| Large prostate or neuropathic bladder | **Postrenal** | The bladder does not empty. |
+| Fecal impaction | **Postrenal** | It presses on the ureter from outside. |
+
+**Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
+
+**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI.
+
+**Hepatorenal syndrome** is intrinsic in the book's table, but hard to tell from prerenal injury.
+
+One blocked ureter usually does not raise the creatinine much, unless he had CKD before or the other kidney does not work. When **both ureters are blocked but the bladder does not retain urine**, strongly suspect a malignant mass in the lower abdomen.
+
+If the first blood and urine tests are abnormal, consider a kidney ultrasound with Doppler.
+
+**What the urine and ultrasound say**
+
+| You find | Think of | What to know |
+| :--- | :--- | :--- |
+| Muddy brown granular casts | ATN | Tubular cells support it. A fractional sodium excretion below 1% does not exclude it. |
+| Bland sediment | Prerenal injury | It reverses quickly once perfusion returns. |
+| Red-cell casts | Glomerulonephritis | Refer to a nephrologist. |
+| White-cell casts | Interstitial nephritis | In older adults, usually from a drug. |
+| Dilated renal pelvis | Ureteral or severe bladder outlet obstruction | Relieve it. |
+| Small kidneys | Long-standing CKD<br>Congenital disease | The damage is old, even without an earlier creatinine. |
+| Large kidneys | Polycystic disease<br>Amyloidosis, infiltration<br>Diabetic or HIV nephropathy | Large kidneys do not exclude chronic disease. |
+| Bright (echogenic) kidneys | CKD<br>Infiltration<br>ATN | Brightness does not prove chronic disease. |
+| Poor blood flow on Doppler | Blocked renal artery or vein<br>Long-standing CKD | Also after a renal infarct. |
+
+### Drugs and toxins
+
+Common culprits are NSAIDs (etoricoxib too), diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction. **An NSAID with either is especially dangerous.** Escitalopram, an SSRI, is not among the common culprits. It can cause hyponatremia.
+
+<span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis, and a past exam question counted empagliflozin among the drugs that can cause AKI, but overall they **lower AKI risk**<span class="study-source-link"> (KDIGO, 2024)</span>.
+
+ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenous contrast, chemotherapy and aminoglycosides. In **rhabdomyolysis**, creatine kinase is often high and the dipstick may show blood without red cells under the microscope.
+
+**Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7e475d72d1c6b9b8c726614b,mcq-7f71419177e54d446b41de5d,mcq-37ef49b08af5012046c10790">Asked 3x · 2026, 2024, 2022</a></p>
+
+## What to do first, and when to dialyze at once
+
+**Fluid, diuretic or drainage**
+
+| He is | You see | Give |
+| :--- | :--- | :--- |
+| Dry | Low pressure, fast pulse, poor skin turgor, dry mouth.<br>Cold hands or a capillary refill over 2 seconds count even with normal pressure<span class="study-source-link"> (NICE CG174)</span>. | Replete prerenal hypovolemia with isotonic fluid while monitoring respiratory status. |
+| Swollen but dry inside | Edema with low albumin and low pressure. | Isotonic fluid too. The edema does not mean a full circulation. |
+| Congested | Lung and leg edema from heart failure. | A diuretic, not saline, although the creatinine rose. |
+| Blocked | A full bladder or a dilated renal pelvis. | Drain promptly.<br>Bladder outlet: a catheter.<br>Ureter: a stent or nephrostomy. |
+
+In acute urinary retention an alpha blocker helps: <a href="?chapter=38s&amp;focus=full">when to start it</a>.
+
+Follow creatinine, electrolytes, volume, urine output and symptoms of uremia. Diuretics are for overload. Pushing up the urine volume does not improve the outcome.
+
+### Potassium
+
+Nonacute hyperkalemia can often be managed with a low-potassium diet and diuretics.
+
+In **severe hyperkalemia**, from 6.5 mmol/L, give intravenous calcium gluconate if the electrocardiogram has changed, then insulin with glucose, checking blood glucose for at least 6 hours afterwards. Add sodium zirconium cyclosilicate; patiromer is an option<span class="study-source-link"> (UKKA, 2026)</span>: <a href="?chapter=82s&amp;focus=full">doses and steps</a>.
+
+### Urgent dialysis
+
+Indications, not a creatinine number, decide dialysis. Start **urgent dialysis** for life-threatening complications that cannot be managed medically:
+
+- Refractory volume overload
+- Severe hyperkalemia
+- Refractory metabolic acidosis
+
+**Symptoms of uremia**, such as vomiting, lethargy, asterixis or seizures, are an indication of their own.
+
+Compare the values after treatment: **the complication that is getting worse decides**, not the highest number. If potassium and pH improve while the lungs fill despite treatment, dialyze for the overload.
+
+Ask for his wishes in good time. Older adults starting dialysis in intensive care face reduced survival.
+
+### Before contrast
+
+First ask whether contrast can be avoided; give it when the study's benefit is worth the risk. The risk is higher with old age, CKD, diabetes, heart failure, volume depletion or other nephrotoxins. In these patients stop nephrotoxins, hydrate with intravenous isotonic saline, and choose a low- or iso-osmolar contrast agent.
+
+> Current practice (not the book): Exam: isotonic saline before contrast in any of these higher-risk patients; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and consider it at 30 to 44 in a high-risk patient. <span class="study-source-link">— ACR–NKF, 2020</span>
+
+**In Israel**, prevention is recommended in AKI, below an eGFR of 30, or below 45 with risk factors<span class="study-source-link"> (IMA, 2023)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1279">Hazzard pp. 1279</a>, <a href="?chapter=83#p1282">1282–1283</a>; Harrison 22e, pp. 2380, 2384; NICE CG174 intravenous fluid therapy guideline, 2017; EAU male LUTS guideline, 2026; UKKA hyperkalemia guideline, 2026; KDIGO AKI guideline, 2012; ACR–NKF contrast consensus (Davenport et al.), 2020; Israeli Medical Association, iodinated contrast in kidney disease, 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9534df35cf56acbc6bcb3f35">Asked 1x · 2021</a></p>
+
+## He is on dialysis and he itches
+
+Up to 40% of patients with kidney failure itch, and it can spoil their sleep. The cause may be uremia, dry skin (xerosis) or sensitivity to a drug.
+
+**What to do**
+
+- **First exclude another skin disease**, such as <a href="?chapter=93s&amp;focus=full#pruritus-in-older-adults">scabies</a>.
+- **Treat high phosphate first too.** So do not stop sevelamer or give a phosphate salt.
+- **Increase the dialysis dose.** Do not cut sessions.
+- Treat anemia and iron deficiency.
+- Keep the skin protected and moist. Capsaicin or pramoxine lotion may be added.
+- **Low-dose gabapentin** reduces uremic itch on hemodialysis.
+
+With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited.
+
+Intravenous difelikefalin, a kappa-opioid agonist, also reduced itch in trials. Avoid the anticholinergic drugs diphenhydramine and hydroxyzine if at all possible.
+
+<span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>**Dry, cracked, itchy skin (asteatotic eczema):** stop harsh soaps and over-bathing, apply thick emollients several times a day, and put a mild topical steroid on the red skin only, for a few days<span class="study-source-link"> (DermNet, 2014)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard pp. 1280</a>, <a href="?chapter=83#p1296">1296</a>; <a href="?chapter=28#p392">Ch. 28 p. 392</a>; Harrison 22e, p. 2394; Neurontin (gabapentin) label (FDA), 2022; Korsuva (difelikefalin) label (FDA), 2025; DermNet, Asteatotic eczema, 2014</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-afc82d0e912ff00e3c80ab3e,mcq-eb4176cd70d5d177aafe8cc6,mcq-34b4e39adec6e653936a4380">Asked 3x · 2026, 2024, 2022</a></p>
+
+## On dialysis or close to it: food, bones, joints, blood
+
+### Food
+
+Malnutrition on dialysis has several causes: diet restrictions, poor appetite, drug side effects, and trouble getting or preparing food.
+
+**Follow his weight, serum albumin and what he eats, and involve a renal dietitian.** Balance a strict diet against enough protein and calories. If he loses weight, check that he gets enough dialysis, to avoid anorexia and nausea.
+
+Low albumin just before dialysis predicts death. It does not prove malnutrition, but malnutrition is believed to be a major contributor.
+
+Look from time to time for cognitive impairment. <a href="?chapter=42s&amp;focus=full#cognition-and-specific-medical-conditions">Frailty</a> is common too, with a high risk of falls.
+
+### Bones
+
+**Older against younger patients on dialysis**
+
+- **More in the older patient:** bone pain, pathologic fracture, vascular or metastatic calcification, and in women lower bone mineral content.
+- **The same at any age:** high phosphate, the severity of renal osteodystrophy, and the active vitamin D level.
+
+Parathyroid hormone (PTH) can rise from a GFR of about 40 mL/min. Retained phosphate and too little ionized calcium or active vitamin D let it rise.
+
+Monitor phosphate, 25-hydroxyvitamin D and PTH. If phosphate is high, start with a low-phosphate diet.
+
+**High phosphate or high PTH**
+
+| The patient has | Give | Watch for |
+|---|---|---|
+| High phosphate despite diet | Add mealtime **phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate). | Limit the dose of calcium-based ones<span class="study-source-link"> (KDIGO, 2017)</span>. |
+| High phosphate and high calcium | A binder **without calcium**: sevelamer or lanthanum. | Calcium acetate and calcitriol can raise calcium further. |
+| Low 25-hydroxyvitamin D | Cholecalciferol or ergocalciferol. | If PTH does not respond, consider tertiary hyperparathyroidism. |
+| Severe, progressive PTH rise<br>stage 4 or 5, not on dialysis | **Calcitriol** may be used, with great care, if vitamin D supplements fail. In milder disease before dialysis it is not routine<span class="study-source-link"> (KDIGO, 2017)</span>. | High calcium **and** high phosphate. |
+| PTH still high on dialysis<br>phosphate controlled | A **calcimimetic** or parathyroidectomy. | More active vitamin D can raise calcium. |
+
+**Alendronate is contraindicated below an eGFR of 35 mL/min.** **Exam:** giving it for falls on dialysis was wrong.
+
+### Joints
+
+When crystal arthritis develops on dialysis, ask about **vitamin C** (ascorbic acid) supplements. The vitamin is metabolized to oxalate, which uremia and dialysis clear poorly, and calcium oxalate settles in the joints. So such supplements and foods rich in oxalate are usually avoided.
+
+### Blood
+
+Renal anemia typically develops around GFR 35 mL/min from inadequate erythropoietin. It is normochromic, normocytic, and hypoproliferative, so reticulocytosis is absent. Look also for gut bleeding and iron or folate deficiency.
+
+On peripheral smear, uremia produces **burr cells (echinocytes)** with numerous small, regularly spaced spiny projections. They differ from irregular acanthocytes (spur cells) and bull's-eye target cells (thalassemia or liver disease). They also differ from Howell-Jolly bodies seen with absent splenic function.
+
+**Anemia on hemodialysis: what to do**<span class="study-source-link"> (KDIGO, 2026)</span>
+
+| The blood shows | Do | Because |
+|---|---|---|
+| Hemoglobin 9 to 10 g/dL or lower<br>on any dialysis | Correct other causes. KDIGO then suggests an erythropoiesis-stimulating agent (ESA): epoetin or darbepoetin. | It comes before hypoxia-inducible factor tablets (HIF-PHI), whose cardiovascular results are mixed. |
+| Low iron<br>ferritin 500 ng/mL or less **and** transferrin saturation (TSAT) 30% or less | KDIGO suggests intravenous iron. | Oral iron is absorbed poorly. |
+| Enough iron<br>ferritin above 700 ng/mL **or** TSAT 40% or more | Hold routine iron. | Either limit alone decides. |
+| Hemoglobin rising too fast<br>over 1 g/dL in 2 to 4 weeks after starting an ESA | Lower the ESA dose. | Erythropoietin can deplete iron and cause hypertension, cardiovascular events and thrombosis. |
+
+**Exam:** iron deficiency on dialysis is ferritin below 500 ng/mL **or** TSAT below 30%.
+
+**Now:** KDIGO suggests starting iron when **both** are low<span class="study-source-link"> (KDIGO, 2026)</span>. <a href="?chapter=94s&amp;focus=full#kidney-anemia">Iron limits without dialysis</a>.
+
+**Exam:** the hemoglobin target is near 11.5 g/dL.
+
+**Now:** on an ESA, keep it below 11.5 g/dL<span class="study-source-link"> (KDIGO, 2026)</span>.
+
+### Heart
+
+On dialysis cardiovascular death is 10 to 100 times more likely than in the general population. Individualize treatment, statins included.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard pp. 1280</a>, <a href="?chapter=83#p1291">1291</a>, <a href="?chapter=83#p1294">1294–1295</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; Harrison 22e, p. 2391; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; KDIGO CKD-MBD guideline update, 2017; KDIGO anemia in CKD guideline, 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-28b6d2af7cf87462379ebe90,mcq-39fad91c5b4510f05efdb072,mcq-56a930970c2bcf04fdd39deb,mcq-5cc3bcb961bbfb9897e8af66">Asked 4x · 2026, 2025, 2024, 2023</a></p>
+
+## Should he start dialysis, and may he stop?
+
+### A request to stop
+
+Cognitively intact patients have the right to stop dialysis. Before stopping:
+
+1. Make sure that it does not come from **depression** or a burden that can be eased.
+2. Document that he can decide.
+3. Involve his family and friends.
+4. Arrange palliative or hospice care.
+
+**In Israel**, a patient who can decide may refuse dialysis even if he is not a dying patient, and no proxy decides in his place (<a href="#israeli-context">Israeli context</a>).
+
+### When to start
+
+Discuss his wishes once the eGFR falls below about **20 mL/min/1.73 m²**. With heavy comorbidity and poor function, dialysis may not improve quality of life or function, and may worsen them.
+
+**Symptoms and signs** decide when to start, not the eGFR alone. An early start, at a GFR of 10 to 15, has no significant benefit over 7.
+
+The usual symptoms are poor appetite, weight loss, fatigue, nausea and vomiting. In an old patient uremia may also appear as:
+
+- a change of behavior
+- unexplained cognitive impairment
+- failure to thrive
+- unexplained worsening of heart failure
+
+New, unexplained cognitive impairment, even when he eats well, is an indication to start. So is weight loss that continues despite dietary treatment<span class="study-source-link"> (KDIGO, 2024, Table 41)</span>.
+
+### A trial of dialysis
+
+Uremic delirium can look like progressive dementia. When you cannot tell them apart, a **time-limited trial** of dialysis may be justified. It is also reasonable when prognosis or effect on quality of life is uncertain.
+
+Fix its length beforehand, usually **4 to 6 weeks**, and inform the whole dialysis team, so that stopping is easier. Uremic symptoms may take as long as 3 to 4 weeks to clear.
+
+Judge the trial by the symptom that prompted it. Tell the family beforehand: if his mind does not clear, dialysis may be wrong for him.
+
+### Who should not start
+
+There are few absolute contraindications. Some propose to withhold dialysis in:
+
+- advanced dementia
+- metastatic cancer
+- heart failure with marked hypotension
+- advanced liver disease
+
+Separately, unsafe or violent behavior may harm other patients' care.
+
+**Exam:** a dialysis patient had mild dementia but walked alone with a walker. Planning to stop was a wrong choice.
+
+### Access, transplant or conservative care
+
+Hemodialysis takes three sessions a week, about 4 hours each.
+
+**The options in kidney failure**
+
+| The option | Whom it fits and why | Watch for |
+|---|---|---|
+| **Arteriovenous (AV) fistula** (3 months to mature) | It is linked with longer survival, and with fewer infections and admissions than a graft. | With a short life expectancy it may mature too slowly, so choose the access with him. |
+| **AV graft** | It has been used in a broader population than the fistula. | It lasts less long, with more infections and admissions. |
+| **Dialysis catheter** | The patient referred late or with acute kidney failure. | High rates of bacteremia, malfunction and venous stenosis. |
+| **Peritoneal dialysis** | The patient who wants his own schedule, a freer diet and no travel. | Peritonitis, back pain, hyperglycemia, obesity, hernia. With poor function he needs a committed caregiver. |
+| **Kidney transplant** | Better survival and quality of life than waiting on dialysis, even with diabetes or hypertension. A living donor may offset some comorbidity risk. | Less rejection but higher infection risk in older age. Assess cognition and frailty beforehand. |
+| **Conservative care** | Very old or frail patients: survival and quality of life may be similar to dialysis. A diet can add 6 to 12 months without dialysis. | Full medical care continues, with geriatric and palliative support. |
+
+### Prognosis and advance care planning
+
+Of octogenarians and nonagenarians who start dialysis, **54%** are alive after 1 year. Death is linked with older age, inability to walk, comorbidity and frailty. Of nursing home residents who start hemodialysis, 87% die or lose function within 1 year.
+
+Would I be surprised if he died within 6 months? Combined with albumin, age, dementia and peripheral vascular disease, this "surprise question" estimates survival adequately. No existing tool predicts quality of life or independence.
+
+Begin advance care planning in **CKD stages 4 and 5**, before dialysis. Review options, prognosis and expected quality of life with him and his family. Document, so that an unplanned admission does not change course:
+
+- a decision against dialysis
+- do-not-resuscitate orders
+- wishes about artificial nutrition
+- who decides when he cannot
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278</a>, <a href="?chapter=83#p1280">1280</a>, <a href="?chapter=83#p1291">1291–1297</a>; KDIGO CKD guideline, 2024; Israel Patient's Rights Law, 1996; Israel Dying Patient Law, 2005</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7bd5c333fb742a1192c41f33">Asked 1x · 2023</a></p>
+
+## Swollen, with foamy urine: is it nephrotic, and from what?
+
+**Test the urine of every patient with new leg edema.** Nephrotic syndrome is easily missed in older adults, who often have edema and low albumin from other causes.
+
+Leg edema is the commonest symptom. Often only albuminuria is found. Renal vein thrombosis should raise suspicion.
+
+**Easily confused: nephrotic or nephritic**
+
+| Look at | Nephrotic | Nephritic |
+|---|---|---|
+| **Protein in the urine** | Above 3 g a day | 1 to 2 g a day |
+| **The urine** | Foamy<br>Blood, if any, only under the microscope | Blood, with red-cell casts |
+| **Blood tests** | Low albumin<br>High lipids | Rising creatinine |
+| **Think of** | Diabetic nephropathy<br>Membranous nephropathy<br>Minimal change disease<br>Also amyloidosis, both AL and AA | Postinfectious glomerulonephritis<br>IgA nephropathy<br>ANCA vasculitis<br>Anti-glomerular basement membrane (anti-GBM) disease |
+
+Edema and high blood pressure occur in both.
+
+### The commonest causes
+
+**Diabetic nephropathy** is the commonest cause of nephrotic syndrome in the general adult population (United States). Biopsies show other diseases first, because typical diabetes is rarely biopsied.
+
+**Exam:** the commonest cause in older adults is **diabetic nephropathy**, not membranous nephropathy.
+
+In older adults biopsied for isolated nephrotic syndrome, **membranous nephropathy** leads with 30% to 40%, and minimal change disease follows with about 15%. When the syndrome seems primary, about 10% of biopsies show amyloidosis, most often the primary type.
+
+Minimal change disease shows a second peak after age 50. Proliferative glomerulonephritis, focal segmental glomerulosclerosis (FSGS) and diabetic nephropathy are less common on biopsy.
+
+### From the urine test to the biopsy
+
+If albuminuria appears, check kidney function, serum albumin, and lipids. Ultrasound may show large kidneys in diabetic or HIV nephropathy, amyloidosis or infiltration. Consult nephrology.
+
+Consider a kidney biopsy in **every** new nephrotic syndrome. Typical diabetic nephropathy may not need one. Atypical features call for it, for example:
+
+- Nephrotic syndrome within 5 years of diabetes diagnosis
+- Rapid kidney function decline
+- Absent proliferative retinopathy and microvascular disease
+
+Consider a search for **cancer**, because membranous nephropathy and minimal change disease can be paraneoplastic.
+
+### Membranous nephropathy
+
+With nephrotic syndrome, positive anti-PLA2R antibodies and normal creatinine, membranous nephropathy may be diagnosed without biopsy if no other cause is found.
+
+Give supportive care: an ACE inhibitor or ARB, an SGLT2 inhibitor, and treatment of edema, lipids and blood pressure. Between 20% and 33% of patients remit by themselves, often late. Immunosuppression is for primary disease with proteinuria that **persists**.
+
+Membranous nephropathy has the highest reported rate of venous thrombosis among the nephrotic diseases. In selected patients with low serum albumin, consider preventive anticoagulation, although its use remains controversial.
+
+### Treatment of nephrotic syndrome
+
+- Give an ACE inhibitor or an ARB to reduce proteinuria.
+- Restrict sodium (not salt) to **below 2 g/day**. Remove edema slowly with loop diuretics, to avoid hypovolemia and acute kidney injury.
+- Consider anticoagulation after a thrombosis.
+- High lipids usually settle with remission.
+- Immunosuppression depends on the disease and its risks. It usually starts with pulse steroids, then oral steroids. Anti-CD20 antibodies, calcineurin inhibitors or mycophenolate mofetil may be added.
+- Discuss prognosis early: infection and cardiovascular disease threaten life, and kidney failure can follow even with treatment.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1285">Hazzard pp. 1285–1286</a>; Harrison 22e, pp. 2414–2415, 2423</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8d91e921a4f3e6b38cc30ba0,mcq-5a3f7ae1a23329873b4b243a">Asked 2x · 2025, 2024</a></p>
+
+## Blood in the urine and a rising creatinine: do not wait
+
+**Blood with protein in the urine should immediately make you think of glomerulonephritis**, even without fatigue, fever or weight loss.
+
+When the creatinine also rises quickly, particularly over a few days, it is called **rapidly progressive glomerulonephritis**. Call nephrology promptly.
+
+- **Creatinine stable:** send serology first. Its results decide whether to consider a biopsy.
+- **Creatinine rising:** exclude prerenal and postrenal causes, then consider an **urgent biopsy**.
+- **Rapidly progressive disease:** empiric immunosuppression, mainly corticosteroids, may be justified before the biopsy result, for example when full anticoagulation makes a biopsy risky.
+
+A biopsy is riskier with:
+
+- Frailty and limited life expectancy
+- Small echogenic kidneys, or known chronic kidney disease
+- Anemia, thrombocytopenia, or coagulopathy
+
+**Which glomerulonephritis is it?**
+
+| The patient has | Think of | What to know |
+|---|---|---|
+| **An infection 10 to 14 days ago** | Postinfectious glomerulonephritis | Complement is low in over 70%. |
+| **An infected graft or endocarditis** | Infection-related glomerulonephritis | When an infected vascular graft causes glomerulonephritis, the priority is to eradicate infection, usually with antibiotics as for endocarditis (4 to 6 weeks). |
+| **Fatigue, fever and weight loss** | Small-vessel vasculitis with ANCA | It is rare, with a second peak in old age. Lung bleeding, rash and joint pain are only occasional. Some patients have no general symptoms, and their biopsy may show pauci-immune disease. |
+| **Lung bleeding and anti-GBM antibodies** | Goodpasture disease | Anti-GBM disease also has a primary form without lung bleeding. |
+| **Persistent hematuria alone** | IgA nephropathy | It is the commonest primary form worldwide. About 30% to 40% reach kidney failure within 20 years, almost twice as often after age 50. It can also be rapidly progressive. |
+| **A drug such as hydralazine** | Drug-induced glomerulonephritis | Allopurinol, rifampin and D-penicillamine can also cause it. |
+
+**Postinfectious glomerulonephritis (PIGN)** preferentially affects older men and patients with diabetes or malignancy. Almost half need acute dialysis. Only about 20% recover completely, half keep reduced function, and about 30% reach kidney failure.
+
+### Treatment of glomerulonephritis
+
+**Corticosteroids** anchor treatment, requiring close monitoring for relapse during tapering and withdrawal.
+
+Consider adding cyclophosphamide when the biopsy shows crescentic or proliferative disease, or when a complication may **threaten life**, such as lung bleeding, severe hemolytic anemia or thrombocytopenia. Recent studies suggest rituximab has equivalent potency.
+
+Maintenance treatment is usually needed, at the lowest dose that prevents a flare, alongside supportive care.
+
+### Interstitial nephritis
+
+**Stop the offending drug**: this is the most important step. Look first at drugs started recently. If there is none, suspect a **proton pump inhibitor**, even one taken for a long time.
+
+Virtually any drug can cause it. The commonest are antibiotics (especially penicillins, cephalosporins and ciprofloxacin), proton pump inhibitors, NSAIDs and diuretics.
+
+Nausea, vomiting and malaise are nonspecific, and older adults may have few symptoms. Fever or rash suggests an allergic drug reaction, but may be absent.
+
+White cells and white-cell casts in the urine support the diagnosis. Eosinophils in blood or urine do not decide. Proteinuria is usually mild, but an NSAID can also cause nephrotic syndrome.
+
+Consider a biopsy if the diagnosis would change treatment. Corticosteroids improve the outcome when started within **14 days** of the first symptoms. Keep the course short and the dose as low as is effective.
+
+About **80%** of older patients recover partly or fully within 6 months.
+
+<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417</p>
+
+## Is it chronic, which stage, and who goes to the nephrologist?
+
+A rising creatinine is not normal aging, and the first small rise costs the most filtration. <a href="?chapter=82s&amp;focus=full">Creatinine in old age</a>. **Proteinuria, even without hematuria, is a sign of kidney damage**: it is a risk factor for progression to end-stage kidney disease (ESKD) and requires evaluation.
+
+One abnormal creatinine or urine albumin does not prove that the disease is chronic. In chronic kidney disease (CKD) at least one of these lasts **longer than 3 months**:
 
 - Estimated glomerular filtration rate (eGFR) below 60 mL/min/1.73 m²
 - Albuminuria with urine albumin-to-creatinine ratio (ACR) of 30 mg/g (3 mg/mmol) or higher
@@ -18,478 +409,145 @@ One abnormal serum creatinine cannot establish chronicity. Chronic kidney diseas
 - Urinary casts on sediment microscopy
 - Structural kidney abnormalities on imaging
 
-Normal young-adult GFR is about 125 mL/min/1.73 m². GFR below 15 mL/min/1.73 m² defines kidney failure. Without damage markers, eGFR of 60 mL/min/1.73 m² or higher is not CKD. Fixed cutoffs may overestimate disease in older adults, so weigh trajectory, comorbidities, and patient priorities.
+### Stages
+
+- **By eGFR:** G1 is 90 or more, G2 60 to 89, G3a 45 to 59, G3b 30 to 44, G4 15 to 29, and G5, kidney failure, below 15 mL/min/1.73 m².
+- **By ACR:** A1 is below 30 mg/g (3 mg/mmol), A2 30 to 300, and A3 above 300 mg/g (30 mg/mmol).
 
 ![Figure 83-1: Prognosis of chronic kidney disease by GFR and albuminuria category (p. 1279)](hazzard8e_ch83_figure83-1.webp)
 
-**How to read the KDIGO prognosis grid for chronic kidney disease**
+Always stage **both letters**, because a low eGFR and a high albuminuria each go with more deaths and kidney failure. G3a with A3 is red, very high risk. G4 is red even with A1, while G1 with A3 is orange.
 
-- **What it is for:** Kidney Disease: Improving Global Outcomes (KDIGO) 2012 heat map; it gives the prognosis of chronic kidney disease (CKD) in adults, older adults included, from two measures read together: glomerular filtration rate (GFR) and persistent albuminuria.
-- **How it is built:** rows are GFR categories in mL/min/1.73 m²: G1 normal or high ≥90, G2 mildly decreased 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 kidney failure under 15; columns are albumin-to-creatinine ratio categories: A1 under 30 mg/g (under 3 mg/mmol), A2 30–300 mg/g (3–30 mg/mmol), A3 over 300 mg/g (over 30 mg/mmol).
-- **The colours:** green low risk (with no other marker of kidney disease this is not CKD), yellow moderately increased, orange high, red very high; risk rises both down the rows and across the columns, so G3a with A3 is already red and G1 with A3 is orange.
-- **Exam trap:** an older adult with GFR 60–89 and albuminuria under 30 mg/g (G2 A1) and no other marker of kidney damage does not have CKD; albuminuria shifts prognosis as much as GFR does, so stage both letters (for example G3a A2), never the GFR alone.
-- **Memory hook:** **G** for **G**FR goes down the rows, **A** for **A**lbuminuria goes **A**cross; the colours climb like a traffic light, green to red.
+An older adult in G2 A1 with no other marker of kidney damage does not have CKD.
 
-The book's equations estimate GFR from creatinine, sex, age and race; the 2021 CKD-EPI equation now in use leaves race out<span class="study-source-link"> (KDIGO, 2024)</span>.
+On a repeat test, an ACR that **doubles** or an eGFR that changes by **more than 20%** is a real change and needs evaluation<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-### Epidemiology and progression risk
+Add **cystatin C** when little muscle makes creatinine unreliable. High-dose steroids disturb cystatin C, so when a treatment decision hangs on the exact GFR, measure it, for example by iohexol clearance<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-Across North America, Europe, and Asia, an estimated **10% to 13%** of adults have CKD. Prevalence rises steeply with age, and most early disease goes unrecognized. Diabetes and hypertension are the leading systemic causes, and hypertension accelerates CKD of any cause.
+### Symptoms and screening
 
-Untreated chronic nephropathies historically lost 7 to 10 mL/min per year. Lower eGFR and higher albuminuria independently raise ESKD and mortality risk. Even an eGFR drop under 30% over 2 years strongly predicts both outcomes.
-
-### Presentation and diagnostic evaluation
-
-CKD stays mostly asymptomatic until GFR drops **below 15 to 20 mL/min/1.73 m²**. Early uremic symptoms then develop slowly and include these features:
+CKD stays mostly asymptomatic until GFR drops **below 15 to 20 mL/min/1.73 m²**. The first uremic symptoms are nonspecific:
 
 - Fatigue and anorexia
 - Metallic taste
 - Worsening leg edema
 - New or worsening nocturia
-- Bubbly urine or dark urine
 
-Screen high-risk adults regularly for CKD. Screen patients with any of these conditions:
+Bubbly urine is a sign of protein, dark urine of blood.
+
+Screen regularly, with creatinine **and** urine albumin, patients with any of these:
 
 - Diabetes or hypertension
 - Peripheral vascular disease
 - Reduced renal mass
 - Family history of kidney disease
 
-Initial testing pairs serum creatinine, blood urea nitrogen (BUN), and electrolytes with urinalysis. Also check a urine protein-to-creatinine ratio (PCR) or quantitative albuminuria. Use **cystatin C** when creatinine estimates are unreliable. Retrieve prior records to establish chronicity and trajectory.
+Ask about toxins and herbal remedies.
 
-Ask about childhood edema, proteinuria, rheumatic fever, toxins, and herbal remedies. Also review family history for polycystic kidney disease (PKD) or focal segmental glomerulosclerosis (FSGS). Examine for hypertension, obesity, heart failure, liver disease, and vasculitis. When initial tests are abnormal, obtain a **renal ultrasound with Doppler** to check chronicity, infiltration, vascular loss, and obstruction.
+### Referral
 
-**Kidney ultrasound findings and associated renal diseases**
-
-| Ultrasound finding | Associated kidney conditions | Clinical clue |
-| :--- | :--- | :--- |
-| Enlarged kidneys | PKD, amyloidosis, infiltrative disease, diabetic or human immunodeficiency virus (HIV) nephropathy | Suggests non-shrinking parenchymal process |
-| Small kidneys or high echogenicity | Long-standing CKD, congenital disease, infiltrative disease | Confirms chronicity and guides biopsy risk |
-| Reduced renal blood flow | Long-standing CKD, arterial occlusion, prior renal infarct | Evaluates ischemic or vascular loss |
-| Renal pelvis dilatation | Ureteral obstruction, severe bladder outflow obstruction | Triggers urgent decompression review |
-
-### Multidisciplinary care and nephrology referral
-
-CKD is managed mainly as an outpatient. Care shifts to a multidisciplinary team as kidney function declines. Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or any of these findings:
+Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or any of these findings:
 
 - Acute kidney injury (AKI) or progressive CKD
-- Severely increased or persistent albuminuria
-- Urinary red-cell casts
+- Significant albuminuria that persists
+- Urinary red-cell casts, even before 3 months prove CKD: acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
 - Refractory hypertension or persistent potassium abnormalities
 - Recurrent stones or hereditary kidney disease
 
-Begin shared dialysis discussions once eGFR drops **below 20 mL/min/1.73 m²**. Weigh baseline function and comorbidities carefully. Frail older adults may lose function or quality of life after starting dialysis.
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1280</a>, <a href="?chapter=83#p1290">1290</a>; <a href="?chapter=82#p1268">Ch. 82 p. 1268</a>; KDIGO CKD guideline, 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3000a3b52a1c7be7af13bd6b">Asked 1x · 2020</a></p>
 
-### Blood pressure and kidney-protective drugs
+## How to slow it down
 
-Older-adult CKD care weighs disease-modifying benefit against side effects, polypharmacy, cost, and care goals. Controlling **cardiovascular disease** is essential because it both causes and accelerates CKD progression.
+### Blood pressure
 
-Blood pressure control slows CKD progression. **Exam:** systolic BP 120 to 130 mm Hg and diastolic BP below 90 mm Hg. With diabetes and CKD, aim below 130/80 mm Hg. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. An angiotensin-converting enzyme inhibitor (ACEI) or angiotensin receptor blocker (ARB) lowers blood pressure and proteinuria. Avoid combining an ACEI with an ARB because complications increase.
+With diabetes and CKD, this chapter's goal is below **130/80 mm Hg**. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. <a href="?chapter=99s&amp;focus=full#diabetes-bp">Diabetes targets</a>.
 
 > Current practice (not the book): Exam: systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy. <span class="study-source-link">— KDIGO, 2024</span>
 
-**Sodium-glucose cotransporter-2 (SGLT2) inhibitors** lower kidney risks in type 2 diabetes with CKD. Glucagon-like peptide-1 (GLP-1) receptor agonists also reduce kidney risks. Emerging evidence supports SGLT2 inhibitors in nondiabetic CKD such as immunoglobulin A (IgA) nephropathy. Statins, alone or with ezetimibe, are recommended once eGFR falls below 60 mL/min/1.73 m².
+### ACE inhibitor or ARB
 
-> Current practice (not the book): Exam: SGLT2 inhibitors for type 2 diabetes with CKD; without diabetes the data are still emerging. Now: also without diabetes, at eGFR 20 or more with ACR 200 mg/g or more, or with heart failure. <span class="study-source-link">— KDIGO, 2024</span>
+Give **one of the two**, above all in diabetes with albuminuria: it lowers blood pressure and proteinuria. Do not combine them, because complications increase.
 
-### Nephrotoxins, salt, and dietary protein
+Raise it to the highest approved dose he tolerates. A creatinine rise of up to **30%** within 4 weeks is no reason to stop, nor is an eGFR below 30. Consider reducing or stopping it for symptomatic hypotension or a high potassium that treatment does not control<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-CKD predisposes to AKI, which speeds ESKD progression. Avoid **nonsteroidal anti-inflammatory drugs (NSAIDs)**, which impair glomerular perfusion and filtration, especially alongside an ACEI or ARB. Also avoid iodinated contrast and nephrotoxic antibiotics. Manage obesity and restrict dietary salt.
+### SGLT2 inhibitor
 
-<span id="renal-protein"></span>In stage 3 or earlier CKD without diabetes, protein restriction has no clear benefit for delaying kidney failure. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. In stages 4 to 5, low-protein diets (0.5 to 0.6 g/kg/day) may slow progression. Very-low-protein diets (0.3 to 0.4 g/kg/day) may do the same; either needs regular monitoring to prevent malnutrition.
+In type 2 diabetes with CKD, both **SGLT2 inhibitors** and GLP-1 receptor agonists lower kidney risks.
 
-> Current practice (not the book): Exam: in stages 4 to 5, 0.5 to 0.6 or even 0.3 to 0.4 g/kg/day may slow progression. Now: 0.8 g/kg/day in stages G3 to G5, and consider more with frailty or sarcopenia. <span class="study-source-link">— KDIGO, 2024</span>
+**Exam:** Starting empagliflozin was right in diabetes with albuminuria and an eGFR of 40. The book's diabetes chapter calls the class contraindicated below 30, but this chapter recommends it at any stage if tolerated.
 
-### Pre-dialysis mineral and bone care
+**Now:** In type 2 diabetes, start at an eGFR of 20 or more and, if he tolerates it, continue until dialysis or transplant<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. Without diabetes, give it at an eGFR of 20 or more with an ACR of 200 mg/g or more, or with heart failure whatever the albuminuria. With a lower ACR and an eGFR of 20 to 45 the advice is weaker<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-Phosphate retention and low vitamin D activation drive secondary hyperparathyroidism. Monitor serum phosphate, 25-hydroxyvitamin D, and parathyroid hormone (PTH) regularly. Start with dietary phosphate restriction. Add mealtime **phosphate binders** (calcium acetate, sevelamer, or lanthanum carbonate) if hyperphosphatemia persists, and limit the dose of calcium-based ones<span class="study-source-link"> (KDIGO, 2017)</span>.
+### Other drugs and salt
 
-Replace low 25-hydroxyvitamin D with cholecalciferol or ergocalciferol. Do not use active vitamin D analogs such as calcitriol routinely; reserve them, with great care because of hypercalcemia, for severe, progressive, unresponsive PTH elevation in stages G4 to G5<span class="study-source-link"> (KDIGO, 2017)</span>. Evaluate nonresponders for tertiary hyperparathyroidism.
+- **NSAIDs:** avoid them. They can impair glomerular perfusion and filtration, especially alongside an ACE inhibitor or ARB.
+- **Statin, alone or with ezetimibe:** this chapter recommends it for high lipids in older adults with an eGFR below 60. KDIGO recommends it at that eGFR from age 50. This does not cover chronic dialysis or a transplant<span class="study-source-link"> (2024)</span>.
+- **Metformin:** at most 1000 mg a day at an eGFR of 30 to 44, and contraindicated below 30<span class="study-source-link"> (EMA, 2016)</span>. <a href="?chapter=99s&amp;focus=full">Diabetes drugs and glucose goals</a>.
+- **Salt:** a low-salt diet may slow CKD.
 
-```chart
-type: bar
-title: CKD eGFR clinical action thresholds (mL/min/1.73 m²)
-Young normal (~) | 125 | p. 1278
-CKD cutoff (<) | 60 | p. 1278
-Diabetic drop (<) | 45 | p. 1286
-Nephrology (<) | 30 | p. 1290
-Dialysis talks (<~) | 20 | p. 1280
-ESKD cutoff (<) | 15 | p. 1278
-```
+### Protein
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard p. 1277–1280</a>, <a href="?chapter=83#p1286">p. 1286</a>, <a href="?chapter=83#p1290">p. 1290</a></p>
+<span id="renal-protein"></span>In stage 3 or earlier CKD without diabetes, protein restriction has no clear benefit for delaying kidney failure. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>.
 
-## Acute kidney injury
+> Current practice (not the book): Exam: in stages 4 to 5, 0.5 to 0.6 or even 0.3 to 0.4 g/kg/day may slow progression, with regular monitoring to prevent malnutrition. Now: 0.8 g/kg/day in stages G3 to G5, not on dialysis, and consider more with frailty or sarcopenia. <span class="study-source-link">— KDIGO, 2024</span>
 
-### Definition and epidemiology
-
-Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days: by at least 0.3 mg/dL (26.5 µmol/L) within 48 hours or to at least 1.5 times baseline within 7 days; urine output below 0.5 mL/kg/h for 6 hours also qualifies<span class="study-source-link"> (KDIGO, 2012)</span>. Creatinine lags behind early renal injury. Urine output classifies AKI and guides prognosis, with **nonoliguric AKI** carrying better outcomes.
-
-**Urine output categories and prognosis in acute kidney injury**
-
-| Urine category | Daily volume | Clinical meaning |
-| :--- | :--- | :--- |
-| Nonoliguric | Above 400 mL/day | Best prognosis |
-| Oliguric | 100 to 400 mL/day | Intermediate severity |
-| Anuric | Below 100 mL/day | Severe injury or complete obstruction |
-
-**How to read AKI urine output categories**
-
-- **Prognostic ladder:** **nonoliguric (>400 mL/day)** carries the best prognosis; **oliguric (100–400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
-- **Trap:** a rising creatinine is not very sensitive to early injury, so a small rise already matters.
-
-Most patients with AKI are **older than 65 years**. Preexisting CKD, polypharmacy, and blunted thirst drive this vulnerability. Even a creatinine rise under 50% is associated with a significantly higher long-term CKD risk.
-
-Care setting shapes the likely cause. Inpatient AKI usually reflects acute illness causing acute interstitial nephritis (AIN) or acute tubular necrosis (ATN). Outpatient geriatric AKI more often stems from urinary obstruction and polypharmacy. Older patients with AKI on CKD more often have ischemic heart disease and recover less reliably.
-
-### Where the lesion sits
-
-Localizing AKI into prerenal, intrinsic, and postrenal mechanisms directs urgent therapy. It also prevents common classification traps on exams.
-
-**Prerenal, intrinsic, and postrenal causes of acute kidney injury**
-
-| Anatomic mechanism | Classic causes in older adults | Exam traps and clinical clues |
-| :--- | :--- | :--- |
-| Prerenal hypoperfusion | Diarrhea, vomiting, bleeding, diuretics, salt wasting, fluid restriction, sepsis, heart failure, impaired autoregulation | Advanced liver disease, malnutrition, and acute cardiac failure from malignant hypertension belong here |
-| Intrinsic parenchymal | Glomerulonephritis, vasculitis, acute pyelonephritis, infiltration, drugs, contrast, aminoglycosides, intravenous immunoglobulin, heavy metals, solvents | Hemolytic-uremic syndrome, hepatorenal syndrome, hypercalcemia, myoglobin, and myeloma proteins belong here |
-| Postrenal obstruction | Prostatic hypertrophy, stones, clots, neuropathic bladder, urethral strictures, retroperitoneal fibrosis, sloughed papillae | Fecal impaction causes extrinsic compression. Bilateral ureteral block without retention points to pelvic cancer |
-
-![Table 83-1: Causes of acute kidney injury in older adults (p. 1281)](hazzard8e_ch83_table83-1_p1281.webp)
-
-![Table 83-1 (continued): Vascular and tubular causes of intrinsic acute kidney injury (p. 1282)](hazzard8e_ch83_table83-1_p1282.webp)
-
-**How to read the causes of acute kidney injury**
-
-- **Columns:** prerenal (reversible hypoperfusion: fluid loss, redistribution such as low albumin from nephrotic syndrome or liver disease, malnutrition, bleeding, drugs that disturb autoregulation, cardiac failure), renal or intrinsic (glomerular, vascular, tubulointerstitial, intratubular obstruction, tubular toxins) and obstructive (ureter and pelvis, bladder, urethra).
-- **Exam trap:** low oncotic pressure and cardiac failure sit in the prerenal column even in an edematous patient; hepatorenal syndrome, hypercalcemia, myoglobin and myeloma proteins sit in the intrinsic column.
-
-Preexisting renal vascular disease triggers prerenal AKI even during mild hypotension. Acute cardiac failure from malignant hypertension is classified as prerenal. However, malignant hypertension also injures renal arterioles directly. Hepatorenal syndrome is grouped separately under intrinsic injury.
-
-Unilateral ureteral obstruction rarely raises creatinine markedly without CKD or a solitary kidney. By contrast, **bilateral ureteral obstruction without bladder retention** strongly suggests a malignant lower abdominal or pelvic mass.
-
-### Drugs and nephrotoxins
-
-Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction. <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis, and a past exam question counted empagliflozin among the drugs that can cause AKI, but overall they **lower AKI risk**<span class="study-source-link"> (KDIGO, 2024)</span>.
-
-ATN follows tubular uptake of toxins like intravenous contrast, chemotherapy, or aminoglycosides. Pigment injury from hemoglobin or myoglobin after trauma, hemolysis, or prolonged seizures also causes ATN. **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
-
-### Contrast-induced acute kidney injury
-
-Preventive planning begins before contrast exposure. Risk factors for **contrast-induced acute kidney injury (CI-AKI)** include these conditions:
-
-- Older age or preexisting CKD
-- Diabetes or heart failure
-- Volume depletion
-- Concurrent nephrotoxins
-
-Confirm the imaging study's benefit before ordering contrast. Stop nephrotoxins when possible, hydrate with isotonic saline, and choose a low- or iso-osmolar contrast agent.
-
-> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case at 30 to 44. <span class="study-source-link">— ACR–NKF, 2020</span>
-
-### Presentation and diagnostic evaluation
-
-AKI may appear solely as a rising creatinine. It can also cause low urine output, pulmonary edema, or fatal hyperkalemic arrhythmias. Uremia produces these systemic symptoms:
-
-- Fatigue, anorexia, headache, nausea, and vomiting
-- Metallic taste and dyspnea
-- Asterixis, lethargy, and seizures
-
-Compare prior creatinine values and track urine output closely. Examine for hypovolemia or bladder distention, and catheterize the bladder when outlet obstruction is suspected.
-
-Renal ultrasound checks hydronephrosis, size, and echogenicity, which rises in both CKD and ATN. Doppler evaluates renal blood flow and resistive indices. Urine microscopy showing **casts, crystals, and tubular epithelial cells** suggests ATN.
-
-### Supportive care and urgent dialysis
-
-Treatment reverses the primary cause while closely tracking volume, electrolytes, and acid-base status. Replete prerenal hypovolemia with isotonic fluid while monitoring respiratory status. Relieve postrenal obstruction promptly with a bladder catheter, ureteral stent, or nephrostomy.
-
-Diuretics help control intrinsic volume overload and prevent respiratory failure. However, maintaining urine output above oliguric thresholds does not improve AKI outcomes. Manage nonacute hyperkalemia with dietary potassium restriction and diuretics; in severe hyperkalemia give intravenous calcium gluconate if the electrocardiogram has changed, then insulin with glucose, checking blood glucose for at least 6 hours afterwards, and consider patiromer or sodium zirconium cyclosilicate<span class="study-source-link"> (UKKA, 2026)</span>.
-
-Indications, not a creatinine number, decide dialysis. Start **urgent dialysis** for life-threatening complications that cannot be managed medically:
-
-- Refractory volume overload
-- Severe hyperkalemia
-- Refractory metabolic acidosis
-- Symptomatic uremia
-
-Discuss dialysis goals early in severe AKI. Older adults starting dialysis in an intensive care unit (ICU) face reduced survival.
-
-**Acute kidney injury evaluation and management**
-
-```flow
-Creatinine has risen quickly: compare it with earlier values, and check volume and urine output.
-Bladder distention or outlet obstruction suspected?
-yes: Place a bladder catheter, or relieve a ureteral block with a stent or a nephrostomy.
-no: Order a renal ultrasound, a Doppler and a urinalysis, to look for tubular casts or cells.
-Prerenal volume depletion present?
-yes: Give isotonic fluids, and watch the breathing and the urine output.
-no: Follow volume and electrolytes. Dialyze for overload, hyperkalemia or acidosis that does not yield to drugs, or for uremia.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=83#p1280">Hazzard p. 1280–1283</a>, <a href="?chapter=83#book-table-83-1">Table 83-1</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-7f71419177e54d446b41de5d,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 4x · 2026, 2024, 2022, 2021</a></p>
-
-## Glomerular and diabetic disease
-
-### Glomerulonephritis and rapidly progressive glomerulonephritis
-
-Several glomerular diseases show a second peak in older adults, notably small-vessel vasculitis and postinfectious glomerulonephritis (PIGN). **Immunoglobulin A (IgA) nephropathy** is the commonest primary glomerulonephritis worldwide. Its course spans isolated hematuria to rapidly progressive glomerulonephritis (RPGN). About 30% to 40% reach ESKD within 20 years, with ESKD incidence nearly doubling after age 50.
-
-**Postinfectious glomerulonephritis (PIGN)** preferentially affects older men and patients with diabetes or malignancy. It presents 10 to 14 days after infection with hematuria and proteinuria. Hypocomplementemia occurs in over 70%, and nearly half need acute dialysis. Only 20% recover completely, while half retain dysfunction and 30% reach ESKD.
-
-Small-vessel vasculitis often causes nonspecific constitutional symptoms, hemoptysis, rash, or arthralgias. However, some patients present solely with hematuria, proteinuria, and rising creatinine. Biopsy in those cases may reveal pauci-immune glomerulonephritis.
-
-Constitutional symptoms paired with hematuria and proteinuria warrant immediate suspicion for glomerulonephritis. Acute kidney failure signals **RPGN**. Obtain prompt nephrology input, checking serologies first if function stays stable. If creatinine climbs after excluding prerenal and postrenal causes, consider urgent kidney biopsy; RPGN may justify empiric immunosuppression.
-
-**Glomerulonephritis patterns, subtypes, and systemic causes**
-
-| Glomerulonephritis pattern | Key serologic or clinical subtypes | Associated systemic causes and drugs |
-| :--- | :--- | :--- |
-| Primary crescentic RPGN | Type I anti-glomerular basement membrane (anti-GBM), Type II immune complex, Type III pauci-immune antineutrophil cytoplasmic antibody (ANCA)-positive, Type IV combined, Type V seronegative | Goodpasture disease, ANCA vasculitides, systemic lupus erythematosus, mixed cryoglobulinemia |
-| Infection-related glomerulonephritis | Poststreptococcal, infective endocarditis, visceral abscesses, hepatitis B or C | Older men, diabetes, and malignancy raise PIGN risk |
-| Drug-induced or neoplastic | Hydralazine, allopurinol, rifampin, D-penicillamine, bucillamine | Carcinoma and lymphoma can trigger secondary crescentic disease |
-
-![Table 83-2: Classification of rapidly progressive glomerulonephritis (p. 1284)](hazzard8e_ch83_table83-2_p1284.webp)
-
-**How to read the classification of rapidly progressive glomerulonephritis**
-
-- **What it is for:** sorts the causes of rapidly progressive glomerulonephritis (RPGN), crescentic disease that destroys kidney function over weeks, into primary types and secondary causes; in an older adult with hematuria, proteinuria and rising creatinine it guides serology and urgent biopsy.
-- **Primary types:** I anti-glomerular basement membrane (anti-GBM) disease without lung hemorrhage; II immune complex disease (no anti-GBM or ANCA); III pauci-immune with antineutrophil cytoplasmic antibodies (ANCA); IV both anti-GBM and ANCA; V pauci-immune without either; plus RPGN superimposed on other glomerular diseases (IgA nephropathy, membranous, mesangiocapillary).
-- **Secondary causes:** infections (endocarditis, hepatitis B and C, poststreptococcal, abscesses), multisystem disease (Goodpasture disease, lupus, vasculitis such as microscopic polyangiitis, granulomatosis with polyangiitis and eosinophilic granulomatosis, cryoglobulinemia, cancer, lymphoma) and drugs (allopurinol, hydralazine, D-penicillamine, rifampin).
-- **Exam trap:** small-vessel vasculitis has a second peak in older adults and often presents with systemic symptoms (fatigue, malaise, fever, weight loss), and its biopsy is pauci-immune; drugs such as hydralazine and allopurinol are on the list.
-- **Memory hook:** the primary types follow the antibodies: **I** = **I**mmune to the **GBM** (anti-GBM), **II** = **I**mmune **I**-complexes, **III** = **T**hree means **no** immune deposits (pauci-immune, ANCA), **IV** = both, **V** = neither.
-
-### Biopsy risks and immunosuppression
-
-Consider kidney biopsy when histology will alter care. Before ordering a biopsy in an older adult, weigh these risks carefully:
-
-- Frailty and limited life expectancy
-- Small echogenic kidneys
-- Anemia, thrombocytopenia, or coagulopathy
-
-**Corticosteroids** anchor treatment, requiring close monitoring for relapse during tapering and withdrawal. Consider cyclophosphamide for crescentic or proliferative disease, hemoptysis, severe hemolytic anemia, or thrombocytopenia. Recent studies suggest rituximab has equivalent potency. Use the lowest effective dose alongside supportive care.
-
-When an infected vascular graft causes glomerulonephritis, the priority is to eradicate infection, usually with antibiotics as for endocarditis.
-
-### Nephrotic syndrome presentation and causes
-
-Nephrotic syndrome reflects podocyte and slit-diaphragm injury. It is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia. Clinicians often overlook it in older adults, whose edema and low albumin are put down to other causes. Others present with asymptomatic albuminuria, hyperlipidemia, or, rarely, a thrombotic event; renal vein thrombosis should especially raise suspicion.
-
-Obtain a urinalysis for every patient with new leg edema. If albuminuria appears, check kidney function, serum albumin, and lipids. Order renal ultrasound to check for enlarged kidneys in diabetic or HIV nephropathy, amyloidosis, or infiltration. Consult nephrology, consider biopsy, and screen for **occult malignancy** because membranous nephropathy and minimal change disease can be paraneoplastic.
-
-With nephrotic syndrome, positive anti-PLA2R antibodies and normal creatinine, membranous nephropathy may be diagnosed without biopsy if no other cause is found.
-
-Clinical prevalence differs sharply from biopsy series because typical diabetic patients are rarely biopsied. Clinically, **diabetic nephropathy** may be the commonest cause of nephrotic syndrome in adults. Reserve biopsy for atypical diabetes features:
-
-- Nephrotic syndrome within 5 years of diabetes diagnosis
-- Rapid kidney function decline
-- Absent proliferative retinopathy and microvascular disease
-
-In older adults biopsied for isolated nephrotic syndrome, three diagnoses comprise roughly 60% of cases. **Membranous nephropathy** accounts for 30% to 40%, minimal change disease for 15%, and primary amyloidosis for about 10%. Minimal change disease shows a second peak after age 50. Less common biopsy diagnoses include FSGS, proliferative glomerulonephritis, diabetic nephropathy, and light-chain deposition disease.
-
-**Leading glomerular diagnoses in clinical versus biopsy series**
-
-| Clinical vs biopsy context | Leading diagnoses | Key exam takeaway |
-| :--- | :--- | :--- |
-| All adults clinically | Diabetic nephropathy | May lead nephrotic syndrome in adults |
-| Older biopsy series (~60%) | Membranous (30% to 40%), minimal change (15%), primary amyloid (~10%) | Typical diabetes is rarely biopsied |
-| Less common biopsy series | FSGS, proliferative glomerulonephritis, diabetic, light-chain disease | Biopsy when diabetes looks atypical |
-
-### Nephrotic syndrome treatment
-
-Treatment combines disease-specific immunosuppression with supportive care. Induction and maintenance options include pulse then oral steroids, anti-CD20 antibodies, calcineurin inhibitors, or mycophenolate mofetil. Use an ACEI or ARB to reduce proteinuria.
-
-Restrict dietary sodium **below 2 g/day**, and reverse edema slowly with loop diuretics to prevent hypovolemia and AKI. Consider anticoagulation after a thrombotic event; hyperlipidemia usually resolves with remission. Discuss prognosis early given high infectious, cardiovascular, and ESKD risks. In selected patients with membranous nephropathy and severe hypoalbuminemia, consider preventive anticoagulation, although its use remains controversial.
+The very low diet stays an option for a willing patient at risk of kidney failure, only with amino acid or ketoacid supplements and close supervision<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Diabetic nephropathy
 
-Approximately **30%** of people with type 1 or type 2 diabetes develop diabetic nephropathy. Risk is higher with retinopathy, neuropathy, or a family history of kidney disease. Early disease features glomerular hyperfiltration (eGFR above 120 mL/min/1.73 m²) and microalbuminuria, progressing to macroalbuminuria and nephrotic syndrome.
+In diabetes with an eGFR below 60, diabetic nephropathy is the likely cause, even without heavy proteinuria. Glucose control improves the outcome. Watch for a high potassium from **type IV renal tubular acidosis**.
 
-Once eGFR drops below 60 mL/min/1.73 m² in diabetes, diabetic nephropathy is likely even without heavy proteinuria. Decline often accelerates below 45 mL/min/1.73 m². Monitor albuminuria, eGFR, serum albumin, lipids, and hyperkalemia from **type IV renal tubular acidosis (RTA)** regularly.
+<p class="section-sources">Sources: <a href="?chapter=83#p1279">Hazzard pp. 1279–1280</a>, <a href="?chapter=83#p1286">1286</a>; <a href="?chapter=99#p1576">Ch. 99 p. 1576</a>, <a href="?chapter=99#p1580">1580</a>; KDIGO CKD guideline, 2024; ADA Standards of Care 2027, section 11; European Medicines Agency metformin review, 2016</p>
 
-Treatment targets glycemic control, blood pressure below 130/80 mm Hg (systolic below 120 when safe<span class="study-source-link">; ADA, 2027</span>), and diuretics for edema. Kidney-protective drugs include ACEIs or ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists. Patients with diabetes who reach dialysis face higher cardiovascular, infectious, and mortality risks.
+## Is the renal artery narrow?
 
-Hazzard’s kidney chapter broadly recommends an SGLT2 inhibitor at any stage of diabetic CKD if tolerated.
+Suspect renal artery stenosis with:
 
-> Current practice (not the book): Exam: the older rule contraindicated empagliflozin below eGFR 30 mL/min/1.73 m²<span class="study-source-link"> (May 2024 Q91)</span>. Now: in type 2 diabetes with CKD, use an SGLT2 inhibitor for kidney protection. Start at eGFR ≥20 mL/min/1.73 m² and continue if tolerated until dialysis or transplant. <span class="study-source-link">— ADA, 2027</span>
+- hypertension that starts after age 50 or resists treatment
+- diffuse atherosclerosis with a low GFR
+- a creatinine rise days to weeks after starting an ACE inhibitor or ARB
+- unexplained, worsening azotemia with bland sediment and proteinuria below 1 g/day
+- recurrent pulmonary edema
+- an abdominal or flank bruit
+- low potassium without a diuretic
 
-```chart
-type: bar
-title: Postinfectious glomerulonephritis profile in older adults (%)
-Hypocomplementemia present (more than) | 70% | p. 1283
-Persistent renal dysfunction | 50% | p. 1283
-Acute dialysis required (almost) | 50% | p. 1283
-Progression to ESKD (about) | 30% | p. 1283
-Complete recovery (about) | 20% | p. 1283
-```
+After a procedure inside the aorta, consider atheroembolic disease.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard p. 1283–1287</a>, <a href="?chapter=83#book-table-83-2">Table 83-2</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8d91e921a4f3e6b38cc30ba0">Asked 1x · 2024</a></p>
+### Tests and drugs
 
-## Interstitial and renovascular disease
+**Duplex ultrasound** screens noninvasively and is unaffected by drugs or GFR level. CT angiography is accurate but needs contrast. In CKD, gadolinium for MR angiography risks nephrogenic systemic fibrosis. Renal angiography is the gold standard.
 
-### Acute interstitial nephritis
+**Medical therapy is first-line treatment**: antihypertensives, antiplatelets, lipid and glucose control. Smoking cessation and exercise help prevent the disease. An ACE inhibitor or ARB is allowed, but check the creatinine afterwards.
 
-Acute interstitial nephritis (AIN) causes tubulointerstitial inflammation, tubular dysfunction, proteinuria, and AKI. In studies, about **80%** of older adults achieve partial or complete recovery within 6 months. Autoimmune diseases, infections, and tubulointerstitial nephritis with uveitis (TINU) syndrome can trigger AIN. However, most geriatric cases are drug-induced by these agents:
+### Revascularization
 
-- Antibiotics, notably penicillins, cephalosporins, and ciprofloxacin
-- Proton pump inhibitors (PPIs)
-- Nonsteroidal anti-inflammatory drugs (NSAIDs)
-- Diuretics
+Reserve revascularization for failed medical therapy, drug intolerance, a GFR falling on treatment, or unexplained recurrent heart failure.
 
-Older adults usually present nonspecifically with nausea, vomiting, malaise, or an isolated creatinine rise. Allergic features such as fever, rash, peripheral eosinophilia, or rare **bronchospasm** can also appear. Hematuria is uncommon and proteinuria is typically mild, except NSAID-induced AIN can cause nephrotic syndrome.
+**Who gains from revascularization**
 
-Urine sediment shows white cells, red cells, and white-cell casts. Glucosuria, fractional excretion of sodium (FENa) above 1%, and RTA also occur, whereas eosinophilia lacks sensitivity and specificity and urine eosinophils have a limited diagnostic role. **Stopping the offending drug** is the single most important intervention, including reviewing unneeded long-term PPIs. Pursue biopsy when histology alters care, and consider corticosteroids within 14 days after first symptoms using the lowest effective dose.
+| He has | Open it? | What to expect |
+|---|---|---|
+| **One narrow side, stable** | No. | No benefit over drugs. A low GFR usually does not improve. |
+| **Uncontrolled pressure or intolerable drugs** | Consider it. | Better pressure or fewer drugs. |
+| **Both sides or a solitary kidney** | Refer if function falls, even with controlled pressure. | Surgery improves function in 75% to 89%. |
+| **Creatinine above 4 mg/dL, no total occlusion** | Not to save function. | The kidney tissue is usually badly damaged. |
+| **Both arteries totally occluded** | Possibly. A kidney longer than 9 cm may still be saved. | With creatinine below 3 mg/dL, revascularization improves function in nearly half. |
+| **Sawtooth narrowing, distal artery** | Yes. | In fibromuscular dysplasia angioplasty can improve or even normalize blood pressure<span class="study-source-link"> (Harrison 22e, p. 2139)</span>. |
 
-### Renovascular disease clues and diagnosis
+Angioplasty at the origin needs a **stent**. Reserve surgery for complex anatomy or failed angioplasty.
 
-Renovascular disease narrows a main renal artery or branch, causing potentially remediable hypertension and ischemic nephropathy. It accounts for 2% to 3% of hypertension overall and up to 40% of refractory hypertension. **Atherosclerosis** causes nearly 90% of geriatric cases, and fibromuscular dysplasia causes most of the rest. Atheroembolic renal disease follows intra-aortic procedures or occurs spontaneously.
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278</a>, <a href="?chapter=83#p1288">1288–1289</a>; Harrison 22e, pp. 2139, 2152</p>
 
-Suspect renal artery stenosis when hypertension starts after age 50 (especially diastolic) or becomes refractory. Also consider it with diffuse atherosclerosis, reduced GFR, or acute creatinine rises after an ACEI or ARB. Watch for these additional clinical clues:
+## How common it is, and what aging does to the kidney
 
-- **Recurrent pulmonary edema** (23% in some series) or grades III to IV retinopathy
-- Abdominal or flank bruits or unprovoked hypokalemia
-- Erythrocytosis, microangiopathic hemolytic anemia, or hyperuricemia
-- Unexplained azotemia with bland sediment and proteinuria below 1 g/day
+About **10% to 13%** of adults have CKD, and far more above age 70. Diabetes and hypertension lead as causes.
 
-Duplex ultrasound screens noninvasively and is unaffected by drugs or GFR level. Sensitivity and specificity reach the low- to mid-90% range, though the test is technically demanding. Selective **renal vein renin ratio** tests functional significance. A ratio of 1.5 or higher predicts blood pressure response, though failure to lateralize does not rule out benefit.
+Even an eGFR drop of under 30% in 2 years goes with more deaths and kidney failure.
 
-**Renovascular disease imaging tests, roles, and key limitations**
+The GFR falls with age in most people, even without other disease. **Renal vascular resistance rises and renal blood flow falls.** The **cortex** shrinks more than the medulla<span class="study-source-link"> (<a href="?chapter=82#p1268">p. 1268</a>, <a href="?chapter=82#p1271">p. 1271</a>)</span>. Glomeruli scar and tubules shrink.
 
-| Diagnostic test | Role in evaluation | Key limitation or risk |
-| :--- | :--- | :--- |
-| Duplex ultrasound | Noninvasive screen, unaffected by drugs or GFR | Technically demanding, steep learning curve |
-| Magnetic resonance angiography (MRA) | Arterial anatomy without iodinated dye | Gadolinium carries nephrogenic systemic fibrosis (NSF) risk in CKD |
-| Helical computed tomography (CT) angiography | High-resolution arterial mapping | Requires iodinated contrast dye |
-| ACEI scintirenography (technetium-99m diethylenetriamine penta-acetic acid, DTPA) | High sensitivity and specificity for renovascular hypertension | Not evaluated in azotemia; predicts blood pressure response, not known to predict renal recovery |
-| Renal angiography (intra-arterial digital subtraction angiography [IA-DSA] or CO<sub>2</sub>) | Anatomic gold standard | Invasive arterial risk. CO<sub>2</sub> lowers contrast exposure |
-
-### Renovascular therapy and revascularization
-
-**Medical therapy is universal first-line treatment** for renovascular disease. Combine antihypertensives (including ACEIs or ARBs) with antiplatelets, lipid and glucose control, smoking cessation, and exercise. Up to 50% of stenoses progress by up to 5% yearly.
-
-In the Cardiovascular Outcomes in Renal Atherosclerotic Lesions (CORAL) trial, stenting added no benefit over medical therapy. CORAL followed 947 patients for a median of 3.6 years. Reserve revascularization for failed medical therapy, drug intolerance, or high-risk bilateral or solitary-kidney syndromes.
-
-In bilateral non-occlusive or solitary-kidney stenosis, surgery improves function in 75% to 89%. However, **revascularization is not worthwhile once serum creatinine exceeds 4 mg/dL (354 µmol/L)** due to advanced parenchymal injury. Even bilateral total occlusion may stay salvageable via collaterals when kidney length exceeds 9 cm.
-
-Nearly half of occluded cases with creatinine below 3 mg/dL (265 µmol/L) achieve over 20% creatinine reduction. Collateral clues include retrograde angiographic filling, preserved glomeruli, and scintigraphic uptake. Use percutaneous transluminal renal angioplasty (PTRA) with stenting for ostial lesions. Reserve surgery for complex anatomy or failed angioplasty.
-
-A sawtooth narrowing in the distal renal artery suggests fibromuscular dysplasia. In these patients angioplasty can improve or even normalize blood pressure<span class="study-source-link"> (Harrison 22e, p. 2139)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a>; Harrison 22e, p. 2381</p>
-
-## Dialysis, complications and goals of care
-
-### Starting or trialing dialysis
-
-ESKD is defined by GFR below 15 mL/min/1.73 m². Dialysis initiation among adults **older than 75 years** has risen markedly worldwide. Beyond nausea, anorexia, fatigue, and weight loss, older uremic patients often present atypically. Watch for behavioral change, unexplained cognitive impairment, adult failure to thrive, or worsening heart failure.
-
-Metformin is contraindicated below eGFR 30 mL/min/1.73 m² because of lactic acidosis risk (Chapter 99). In an older adult with advanced CKD and new agitation or confusion, evaluate uremia alongside other reversible causes.
-
-The Initiating Dialysis Early and Late (IDEAL) trial tested dialysis timing. Early start (GFR 10 to 15) showed **no significant benefit** over GFR 7 mL/min/1.73 m². Pre-dialysis hypoalbuminemia predicts mortality, yet low albumin does not necessarily indicate protein-energy malnutrition. Proposed reasons to withhold dialysis include these conditions:
-
-- Advanced dementia
-- Metastatic cancer
-- Severe hypotensive heart failure
-- End-stage liver disease
-- Unsafe or violent unit behavior
-
-When uremic delirium cannot be separated from progressive dementia, offer a **time-limited trial of dialysis**. Also consider a trial when quality-of-life benefit stays uncertain. Predetermine its length (usually 4 to 6 weeks), since uremic symptoms may take as long as 3 to 4 weeks to clear. Set explicit cognitive or functional goals so stopping proceeds smoothly if unmet.
-
-### Choosing a modality, transplantation, and conservative care
-
-Dialysis modalities differ in schedule control, caregiver demand, and access risk. Dialysis Outcomes and Practice Patterns Study (DOPPS) cohorts score below general norms. Physical health-related quality of life (HRQOL) falls steeply with age, whereas mental scores stay stable.
-
-**Dialysis and transplant options, benefits, and older-adult caveats**
-
-| Care modality | Core benefits and logistics | Key complications and older-adult caveats |
-| :--- | :--- | :--- |
-| In-center hemodialysis (HD) | Three 4-hour sessions weekly. Arteriovenous (AV) fistula (3 months to mature) gives best survival | AV grafts fail sooner and catheters carry high bacteremia and stenosis risk. Shared access choice if life expectancy is limited |
-| Peritoneal dialysis (PD) | Home schedule, fewer diet limits, no travel. Continuous cyclic or nocturnal PD fits long-term care | Peritonitis, back pain, hyperglycemia, obesity, hernias. Impaired function requires a committed caregiver |
-| Kidney transplantation | Better survival and HRQOL than waitlist dialysis, even with diabetes or hypertension. Living donors blunt comorbidity risk | Less rejection but higher infection risk in older age. Assess cognition and frailty beforehand |
-| Comprehensive conservative management | Maximal medical care plus geriatric and palliative support. Nutritional therapy can add 6 to 12 dialysis-free months | Survival and quality of life may match dialysis in frail or very old adults |
-
-![Figure 83-2: Distribution of kidney replacement modality by age (p. 1290)](hazzard8e_ch83_figure83-2.webp)
-
-![Figure 83-3: Kidney disease quality-of-life physical and mental scores by age across dialysis cohorts (p. 1292)](hazzard8e_ch83_figure83-3.webp)
-
-![Figure 83-4: Five-year transplant, death, and waitlist removal outcomes after age 75 (p. 1293)](hazzard8e_ch83_figure83-4.webp)
-
-### Anemia and red-cell morphology
-
-Renal anemia typically develops around GFR 35 mL/min from inadequate erythropoietin. It is normochromic, normocytic, and hypoproliferative, so reticulocytosis is absent. Always exclude superimposed gastrointestinal bleeding, iron deficiency, or folate deficiency.
-
-On peripheral smear, uremia produces **burr cells (echinocytes)** with numerous small, regularly spaced spiny projections. They differ from irregular acanthocytes (spur cells) and bull's-eye target cells (thalassemia or liver disease). They also differ from Howell-Jolly bodies seen with absent splenic function.
-
-Recombinant erythropoietin and darbepoetin treat renal anemia; oral hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs) are noninferior for raising hemoglobin, with mixed cardiovascular results. Correcting anemia has been associated with fewer transfusions and better quality of life, cognition, and left ventricular hypertrophy. Adverse effects include **iron depletion**, hypertension, cardiovascular events, and vascular thrombosis. Keep a conservative hemoglobin target near 11.5 g/dL (115 g/L), and below it on these drugs<span class="study-source-link"> (KDIGO, 2026)</span>.
-
-Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. Hazzard describes **functional iron deficiency** in kidney failure as ferritin below 500 ng/mL **or** transferrin saturation (TSAT) below 30%.
-
-> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: for anemia on hemodialysis, Kidney Disease: Improving Global Outcomes (KDIGO) suggests starting iron when ferritin is 500 ng/mL or less **and** TSAT is 30% or less. <a href="?chapter=94s&amp;focus=full#kidney-anemia">Iron thresholds by dialysis status</a>. <span class="study-source-link">— KDIGO, 2026</span>
-
-### Cardiovascular, mineral, and bone complications
-
-High **cardiovascular mortality** partly explains why far more patients have CKD than ever reach dialysis. On dialysis, cardiovascular mortality remains 10 to 100 times higher than in the general population. Traditional risks combine with kidney-specific drivers to cause ischemic heart disease and cardiomyopathy. Optimize modifiable risks and individualize statins in older ESKD patients.
-
-**Traditional versus kidney-specific cardiovascular risk factors in CKD**
-
-| Cardiovascular risk category | Contributing factors in CKD and ESKD |
-| :--- | :--- |
-| Traditional risk factors | Hypertension, diabetes, dyslipidemia, smoking, obesity, older age |
-| Kidney-specific factors | Anemia, hypervolemia, hyperparathyroidism, hyperhomocysteinemia |
-
-Rising parathyroid hormone (PTH) begins as early as GFR 40 mL/min. Disturbed ionized calcium and 1,25-dihydroxyvitamin D<sub>3</sub> drive secondary hyperparathyroidism and vascular calcification. Older and younger dialysis patients show **no difference** in hyperphosphatemia severity, renal osteodystrophy severity, or 1,25-dihydroxyvitamin D<sub>3</sub> correlation with age.
-
-However, older female dialysis patients have lower bone mineral content and bone width. Older patients suffer more **bone pain, pathologic fracture, and vascular or metastatic calcification**. Treat secondary hyperparathyroidism with low-phosphate diets and phosphate binders, adding calcimimetics or parathyroidectomy if refractory. Avoid alendronate below an eGFR of 35 mL/min, even after falls.
-
-When a dialysis patient develops acute or chronic crystal arthritis, ask specifically about **vitamin C (ascorbic acid)** supplements. Ascorbic acid metabolizes to oxalate, which uremia and dialysis clear poorly. This triggers synovial calcium oxalate crystal deposition.
-
-### Cognition, nutrition, and frailty
-
-**Cognitive impairment** is common in ESKD and rises with age. Vascular microvascular pulsatile injury and uremic neurotoxicity drive this decline. Cognitive impairment worsens adherence, hospitalizations, and decision-making capacity, so screen cognition periodically.
-
-**Malnutrition** stems from overlapping dietary limits, anorexia, medication side effects, and food-access barriers. Monitor body weight, dietary interviews, and serum albumin periodically. Involve a renal dietitian and address reversible causes of weight loss. Consider zinc or oral pyridoxine 50 mg/day.
-
-Before dialysis, continued weight loss and inability to maintain nutrition despite dietary intervention can support starting dialysis<span class="study-source-link"> (KDIGO, 2024, Table 41)</span>. If the patient already receives dialysis and loses weight, check dialysis adequacy.
-
-Most older ESKD patients experience functional decline or **frailty**. Frailty predicts higher mortality and shorter time to first hospitalization after dialysis starts. Address reversible contributors such as neglect, alcohol abuse, depression, and anemia alongside resistance exercise and nutrition.
-
-### Uremic pruritus
-
-Uremic pruritus affects up to 40% of patients with kidney failure, impairing sleep and quality of life. Start with these non-pharmacologic and metabolic measures before systemic itch drugs:
-
-- Exclude unrelated skin disease such as scabies
-- Optimize dialysis dose without cutting dialysis frequency
-- Treat anemia and iron deficiency
-- Keep serum phosphate low
-- Moisturize skin or try topical capsaicin or pramoxine
-
-<span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>**Dry, itchy skin (xerosis):** Itching in older adults with kidney failure stems from xerosis, uremia, or medication sensitivity, and xerotic or uremic itch is treated locally by keeping the skin protected and moist with standard skin care. For dry, itchy fissured skin (**asteatotic eczema**), stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin <span class="study-source-link">(DermNet, 2014)</span>.
-
-**Low-dose gabapentin** reduces uremic itch on hemodialysis (monitor closely for sedation, dizziness, falls, and opioid co-prescribing); kappa-opioid agonists like intravenous difelikefalin show trial benefit, whereas diphenhydramine and hydroxyzine should be avoided in older adults.
-
-### Prognosis, withdrawing dialysis, and advance care planning
-
-Early mortality after starting dialysis in advanced age is high. One-year survival for octogenarians and nonagenarians is **54%**, driven by age, nonambulatory status, comorbidity, and frailty. Among nursing-home residents starting hemodialysis, 87% die or lose functional status within 1 year.
-
-![Figure 83-5: Change in nursing-home residents' functional status during the first year of dialysis (p. 1296)](hazzard8e_ch83_figure83-5.webp)
-
-Use the "surprise question" ("Would you be surprised if your patient died within 6 months?"). Pair it with albumin, age, dementia, and peripheral vascular disease. This approach estimates survival adequately. Still, existing tools do not predict quality of life or independence.
-
-Up to one-third of dialysis patients withdraw or are withdrawn annually. Cognitively intact patients have the right to stop dialysis. First explore what feels intolerable and **rule out depression and remediable burdens** like pain, transport strain, or lost independence. Next document decisional capacity, involve family as desired, and arrange palliative or hospice care.
-
-Conduct advance care planning in **CKD stages 4 to 5**, reviewing options, prognosis, and expected quality of life. Document decisions against starting dialysis, do-not-resuscitate preferences, artificial nutrition wishes, and the surrogate decision-maker. Clear documentation helps acute hospitalizations honor patient values.
-
-**Dialysis initiation, trial, and withdrawal flow**
-
-```flow
-When eGFR falls below 20 mL/min/1.73 m2, start to talk about dialysis or conservative care. Without symptoms, starting dialysis early, at a GFR of 10 to 15, brings no significant benefit over starting at 7. Put the advance directives in writing, with the family or surrogate.
-Uremic symptoms appear. Does the patient choose dialysis, or a trial of it?
-yes: Start dialysis. Uremic symptoms may take 3 to 4 weeks to clear. If the patient later asks to stop, first exclude depression and burdens that can be eased.
-no: Give full conservative kidney care, with relief of symptoms and palliative support. A diet can add 6 to 12 months without dialysis.
-```
-
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; DermNet, Asteatotic eczema, 2014</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-eb4176cd70d5d177aafe8cc6,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e">Asked 8x · 2026, 2025, 2024, 2023, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1278</a>, <a href="?chapter=83#p1290">1290</a></p>
 
 ## Book quirks
 
@@ -497,7 +555,6 @@ no: Give full conservative kidney care, with relief of symptoms and palliative s
 - The text defines nonoliguric acute kidney injury as > 400 mL/day and oliguric as 100 to 400 mL/day, which places exactly 400 mL/day in the oliguric range rather than the common < 400 mL/day convention.
 - Both the text and Table 83-3 misprint fibromuscular dysplasia as "fibrous dysplasia" (p. 1287–1288).
 - When summarizing DOPPS quality-of-life scores, the text prints "physical" twice where the second clause refers to mental summary scores (p. 1291).
-- Peritoneal dialysis is misprinted as "PPD" in the discussion of nursing-home dialysis care (p. 1292).
 - The conservative hemoglobin target is misprinted as "11.5 mg/dL" instead of 11.5 g/dL (115 g/L) (p. 1294).
 - Key Clinical Points give 1-year survival after starting dialysis in octogenarians and nonagenarians as 50%, whereas the text gives 54% (p. 1278, p. 1296).
 
@@ -508,20 +565,20 @@ no: Give full conservative kidney care, with relief of symptoms and palliative s
 | When to start dialysis in acute kidney injury (AKI) | Overload, hyperkalemia or acidosis that threatens life and does not yield to drugs, or uremic symptoms.<br>The creatinine number does not decide. | <span class="study-source-link"><a href="?chapter=83#p1283">p. 1283</a></span> · <span class="exam-chip">2021</span> |
 | Prerenal causes of acute kidney injury | Fluid loss, bleeding, sepsis and heart failure.<br>Advanced liver disease and malnutrition belong here. | <span class="study-source-link"><a href="?chapter=83#p1281">p. 1281</a>, <a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Intrinsic causes of acute kidney injury | Glomerulonephritis, drugs and contrast.<br>Hemolytic-uremic syndrome, hepatorenal syndrome, hypercalcemia and myoglobin too. | <span class="study-source-link"><a href="?chapter=83#p1281">p. 1281</a>, <a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Drugs behind acute kidney injury | Nonsteroidal anti-inflammatory drugs (NSAIDs) double the risk after age 65.<br>Also diuretics, antibiotics, ACE inhibitors and angiotensin receptor blockers (ARBs). | <span class="study-source-link"><a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2022</span> |
-| Uremic itch on hemodialysis | Low-dose gabapentin. Watch for sedation and falls.<br>Avoid diphenhydramine and hydroxyzine.<br>Dry, cracked skin: emollients, briefly a mild topical steroid. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> · <span class="exam-chip">2026, 2024, 2022</span> |
-| A patient who asks to stop dialysis | First explore what feels intolerable, and rule out depression.<br>Cognitively intact patients have the right to stop. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, <a href="?chapter=83#p1297">p. 1297</a></span> · <span class="exam-chip">2023</span> |
-| Nephrotic syndrome in older adults | Clinically, diabetic nephropathy may be the commonest cause.<br>Biopsy: membranous 30% to 40%, minimal change 15%.<br>Amyloidosis about 10%, mostly primary. | <span class="study-source-link"><a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1286">p. 1286</a></span> · <span class="exam-chip">2024</span> |
-| Drugs to stop by kidney function | Alendronate: not below an estimated glomerular filtration rate (eGFR) of 35 mL/min.<br>Metformin: stop below 30. | <span class="study-source-link"><a href="?chapter=51#p774">Ch. 51, p. 774</a>, <a href="?chapter=99#p1577">Ch. 99, p. 1577</a></span> · <span class="exam-chip">2025</span> |
+| Drugs behind acute kidney injury | NSAIDs double the risk after age 65.<br>Also diuretics, antibiotics, ACE inhibitors and ARBs. | <span class="study-source-link"><a href="?chapter=83#p1282">p. 1282</a></span> · <span class="exam-chip">2022</span> |
+| Uremic itch on hemodialysis | Low-dose gabapentin. Watch for sedation and falls.<br>Avoid diphenhydramine and hydroxyzine.<br>Dry, cracked skin: emollients; on red skin only, briefly a mild topical steroid. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> · <span class="exam-chip">2026, 2024, 2022</span> |
+| A patient who asks to stop dialysis | Rule out depression and burdens that can be eased.<br>Document that he can decide; involve family and friends.<br>Cognitively intact patients have the right to stop. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a>, <a href="?chapter=83#p1297">p. 1297</a></span> · <span class="exam-chip">2023</span> |
+| Nephrotic syndrome in older adults | **Exam:** diabetic nephropathy, the commonest cause in adults overall.<br>Biopsies of older adults: membranous 30% to 40%, minimal change 15%.<br>Amyloidosis about 10%, mostly primary. | <span class="study-source-link"><a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1285">p. 1285</a>, <a href="?chapter=83#p1286">p. 1286</a></span> · <span class="exam-chip">2024</span> |
+| Drugs to stop by kidney function | Alendronate: not below an eGFR of 35 mL/min.<br>Metformin: stop below 30. | <span class="study-source-link"><a href="?chapter=51#p774">Ch. 51, p. 774</a>, <a href="?chapter=99#p1577">Ch. 99, p. 1577</a></span> · <span class="exam-chip">2025</span> |
 | Bones and crystals on dialysis | Older patients have more bone pain, fractures and calcification.<br>Vitamin C is metabolized to oxalate, which dialysis clears poorly. Crystal arthritis can follow. | <span class="study-source-link"><a href="?chapter=83#p1295">p. 1295</a>, Harrison 22e, p. 2962</span> · <span class="exam-chip">2026, 2024</span> |
-| Definition of chronic kidney disease (CKD) | eGFR below 60 mL/min/1.73 m², an albumin-to-creatinine ratio above 30 mg/g, or another marker of damage.<br>It must last more than 3 months. | <span class="study-source-link"><a href="?chapter=83#p1278">p. 1278</a></span> |
+| Definition of chronic kidney disease (CKD) | eGFR below 60 mL/min/1.73 m², an albumin-to-creatinine ratio of 30 mg/g or more, or another marker of damage.<br>It must last more than 3 months. | <span class="study-source-link"><a href="?chapter=83#p1278">p. 1278</a></span> |
 | Stages of chronic kidney disease | G1 90 or more, G2 60 to 89, G3a 45 to 59.<br>G3b 30 to 44, G4 15 to 29, G5 below 15.<br>Albumin: A1 below 30, A2 30 to 300, A3 above 300 mg/g. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a></span> |
-| Blood pressure in CKD | **Exam:** systolic 120 to 130 mm Hg, diastolic below 90 mm Hg.<br>With diabetes, below 130/80 mm Hg.<br>**KDIGO:** systolic below 120 mm Hg if tolerated, with standardized office measurement.<br>Avoid combining an ACE inhibitor with an ARB. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a>, KDIGO 2024</span> |
-| Protein in CKD | **Exam:** 0.5 to 0.6 g/kg/day may delay kidney failure in stages 4 and 5.<br>Monitor for malnutrition.<br>**KDIGO:** 0.8 g/kg/day in stages G3 to G5. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a>; KDIGO 2024</span> |
+| Blood pressure in CKD | **Exam:** systolic 120 to 130 mm Hg, diastolic below 90 mm Hg.<br>With diabetes, below 130/80 mm Hg.<br>**KDIGO:** systolic below 120 mm Hg if tolerated, with standardized office measurement; less strict with frailty or falls.<br>Avoid combining an ACE inhibitor with an ARB. | <span class="study-source-link"><a href="?chapter=83#p1279">p. 1279</a>, KDIGO 2024</span> |
+| Protein in CKD | **Exam:** 0.5 to 0.6 g/kg/day may delay kidney failure in stages 4 and 5.<br>Monitor for malnutrition.<br>**KDIGO:** 0.8 g/kg/day in stages G3 to G5, not on dialysis; consider more with frailty or sarcopenia. | <span class="study-source-link"><a href="?chapter=83#p1280">p. 1280</a>; KDIGO 2024</span> |
 | When to refer and to talk about dialysis | Refer to a nephrologist when eGFR is below 30.<br>Talk about dialysis below about 20.<br>Advance care planning belongs to stages 4 and 5. | <span class="study-source-link"><a href="?chapter=83#p1290">p. 1290</a>, <a href="?chapter=83#p1280">p. 1280</a>, <a href="?chapter=83#p1297">p. 1297</a></span> |
-| Starting or trying chronic dialysis | An early start, at a GFR of 10 to 15, is no better than waiting until 7.<br>A trial usually lasts 4 to 6 weeks.<br>Uremic symptoms may take 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
+| Starting or trying chronic dialysis | An early start, at a GFR of 10 to 15, is no better than waiting until 7.<br>A trial usually lasts 4 to 6 weeks.<br>Uremic symptoms may take as long as 3 to 4 weeks to clear. | <span class="study-source-link"><a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1291">p. 1291</a>, <a href="?chapter=83#p1293">p. 1293</a></span> |
 | Survival on dialysis in advanced age | Octogenarians and nonagenarians: 54% are alive after 1 year.<br>Nursing home residents: 87% die or lose function within 1 year. | <span class="study-source-link"><a href="?chapter=83#p1296">p. 1296</a></span> |
-| Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>On an ESA, aim below 11.5 g/dL.<br>**Exam:** functional iron deficiency in kidney failure means ferritin below 500 ng/mL or TSAT below 30%.<br>**Now:** in anemia on hemodialysis, consider iron when ferritin is 500 ng/mL or less and TSAT is 30% or less. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
+| Anemia of chronic kidney disease | Anemia often develops at a GFR around 35 mL/min.<br>**Exam:** hemoglobin target near 11.5 g/dL.<br>**KDIGO:** on an ESA, below 11.5 g/dL.<br>**Exam:** functional iron deficiency in kidney failure means ferritin below 500 ng/mL or TSAT below 30%.<br>**Now:** in anemia on hemodialysis, consider iron when ferritin is 500 ng/mL or less and TSAT is 30% or less. | <span class="study-source-link"><a href="?chapter=83#p1294">p. 1294</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
@@ -541,7 +598,7 @@ no: Give full conservative kidney care, with relief of symptoms and palliative s
 | **Dietary protein restriction** | Notes 0.5–0.6 g/kg/day (or 0.3–0.4) may slow progression in stages 4–5 | Notes optimal intake is undetermined (human observational data inconsistent) and emphasizes prioritizing **calorie adequacy and quality of life** over strict restriction in frail, sarcopenic, or deconditioned older adults |
 
 - **Normal kidney senescence and sarcopenia pitfalls:** Kidney volume and nephron number decline after age **30** (accelerating after **45–50**); GFR drops **~1 mL/min/1.73 m²/year** from the third decade, may accelerate after age **65–70**, and loses **>40 mL/min/1.73 m²** by age **70**, while single-nephron GFR stays stable and urinalysis remains bland without albuminuria. In **sarcopenia**, low muscle mass can both falsely reassure creatinine-based eGFR and slightly **falsely elevate spot urine ACR** (due to low urinary creatinine excretion). Consider **cystatin C** (especially in older age, muscle loss, or eGFR **60–90 mL/min/1.73 m²**) or confirmatory creatinine clearance / measured GFR when eGFR is **45–59 mL/min/1.73 m²**.
-- **Geriatric differential diagnosis and hematuria evaluation:** Always evaluate worsening kidney function for **obstructive nephropathy** (postvoid residual and/or renal ultrasound), **ANCA-associated vasculitis** (most common over age **65**), and **monoclonal gammopathies** (such as multiple myeloma, which can injure kidneys even without systemic symptoms or high paraprotein burden). <br><br>For non-glomerular **hematuria**, initial workup includes **CT with IV contrast and cystoscopy**—especially over age **35** or with urinary-tract cancer risk factors (long-standing smoking; heavy exposure to aromatic amines, benzenes, nonnarcotic analgesics, aristolochic acid, or cyclophosphamide; pelvic irradiation; gross hematuria; prior urologic disease; irritative voiding; chronic indwelling foreign body; or chronic UTI).
+- **Geriatric differential diagnosis and hematuria evaluation:** When kidney function worsens, always consider **obstructive nephropathy** (postvoid residual and/or renal ultrasound). Ask about symptoms of systemic illness, for example **ANCA-associated vasculitis** (most common in old age) or **monoclonal gammopathies** (such as multiple myeloma, which can injure kidneys even without systemic symptoms or high paraprotein burden). <br><br>For non-glomerular **hematuria**, initial workup includes **CT with IV contrast and cystoscopy**—especially over age **35** or with urinary-tract cancer risk factors (long-standing smoking; heavy exposure to aromatic amines, benzenes, nonnarcotic analgesics, aristolochic acid, or cyclophosphamide; pelvic irradiation; gross hematuria; prior urologic disease; irritative voiding; chronic indwelling foreign body; or chronic UTI).
 
 **Structured workup for chronic kidney disease (Ham's 8e, p. 557)**
 
@@ -561,7 +618,7 @@ no: Give full conservative kidney care, with relief of symptoms and palliative s
   - **GLP-1 receptor agonists:** Lower albuminuria, stabilize eGFR, reduce blood pressure and weight (preventing adaptive FSGS), and cut cardiovascular risk; the **2024 FLOW trial** showed **semaglutide** significantly reduced CKD progression in diabetes with CKD (echoing post hoc renal benefits in LEADER, AWARD-7, REWIND, and AMPLITUDE-O).
   - **Risk of stopping therapy:** A 2024 cohort study (mostly adults aged **≥70** with stage 3a CKD) found that stopping SGLT2 inhibitors or GLP-1 RAs for **≥180 days** was associated with higher mortality, heart-failure hospitalization, and cardiovascular events—continue unless a compelling reason requires stopping.
 - **Metabolic acidosis, chronic hyperkalemia, and pre-dialysis CKD-MBD:**
-  - **Metabolic acidosis:** Alkali therapy (bicarbonate or citrate) slows CKD progression; **KDIGO** suggests considering treatment to prevent acidosis such as serum bicarbonate **<18 mmol/L** without exceeding the upper limit of normal (Ham's words this as a target; balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
+  - **Metabolic acidosis:** In Ham's, alkali therapy (bicarbonate or citrate) slows CKD progression, but placebo-controlled trials do not confirm protection from kidney failure (KDIGO, 2024). **KDIGO** suggests considering treatment to prevent acidosis such as serum bicarbonate **<18 mmol/L** without exceeding the upper limit of normal (Ham's words this as a target; balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
   - **Chronic hyperkalemia:** Avoid chronic **sodium polystyrene sulfonate (SPS / Kayexalate)** due to **intestinal necrosis** risk. Prefer **patiromer** or **sodium zirconium cyclosilicate** (which allow continuing RAAS blockers and MRAs), alongside SGLT2 inhibitors and loop diuretics. **Low-potassium diets** are **not universally recommended**—reserve for frequent or severe hyperkalemia because potassium-rich foods may slow CKD and cardiovascular progression.
   - **CKD-MBD cutoffs:** Monitor calcium, phosphate, PTH, and vitamin D regularly below **eGFR 60 mL/min/1.73 m²**. Add phosphate binders only if serum phosphate stays persistently **>5.5 mg/dL** despite diet (calcium-based binders raise vascular/coronary calcification scores vs sevelamer without proven mortality benefit; weigh pill burden in older nondialysis patients). Reserve calcitriol/vitamin D analogs for persistent/progressive **PTH >2.3–3× upper limit of normal** (never after a single elevated PTH; hypercalcemia risk). **Avoid cinacalcet** in nondialysis CKD due to hypocalcemia and side effects.
 
@@ -625,7 +682,7 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 - **חולה נוטה למות בעל כשרות (סעיפים 5(א), 15):** מכבדים ישירות את רצונו המפורש שלא להאריך חיים, ללא צורך במיופה כוח. עם זאת, יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (גם מלאכותית), טיפולים שגרתיים וטיפול מקל.
 - **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי עמדת קרוב), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות. מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, ללא חריג בסעיף זה (ראו להלן לגבי נוזלים בשלב הסופי והנחיות הוועדה הארצית למזון ונוזלים).
-- **חולה בשלב סופי שאינו כשיר (תוחלת חיים עד שבועיים, סעיף 17):** בסבל משמעותי ובהיעדר רצון להארכת חיים נמנעים מכל טיפול, לרבות נלווה. חריג יחיד הוא מתן נוזלים (אף מלאכותית), שאין להימנע ממנו אלא אם הרופא האחראי קבע שנוזלים גורמים סבל או נזק.
+- **חולה בשלב סופי שאינו כשיר (תוחלת חיים עד שבועיים, סעיף 17):** בסבל משמעותי ואם נקבע שאינו רוצה בהארכת חייו, נמנעים מכל טיפול, לרבות נלווה. חריג יחיד הוא מתן נוזלים (אף מלאכותית), שאין להימנע ממנו אלא אם הרופא האחראי קבע שנוזלים גורמים סבל או נזק.
 
 #### חובת הטיפול המקל, הנחיות מקדימות, ייפוי כוח ומחלוקות
 
