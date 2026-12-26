@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1065",
+      "date": "2026-12-26",
+      "changes": [
+        "246 Hebrew practice questions read as a doctor would say them, with the words the printed papers use."
+      ]
+    },
+    {
       "version": "v1064",
       "date": "2026-12-26",
       "changes": [
