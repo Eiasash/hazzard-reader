@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1027",
+      "date": "2026-12-26",
+      "changes": [
+        "Revision and Summary of almost every Hazzard chapter, and of 49 Harrison chapters, now speak in short, whole sentences. Each key number says what it means.",
+        "Memory hooks: the plays on sound and letters are back, each with its plain meaning beside it.",
+        "Back in place after the last update left them out: cholinesterase inhibitors for the cognitive symptoms of Parkinson disease; checking that a patient can self-catheterize before botulinum toxin for an overactive bladder; the six complications in the hospice criteria for advanced dementia.",
+        "Two explanations corrected: chlorthalidone does lower albuminuria, although an ACE inhibitor still comes first; symptoms that fluctuate point to Lewy body dementia, not to vascular dementia."
+      ]
+    },
+    {
       "version": "v1026",
       "date": "2026-12-26",
       "changes": [
