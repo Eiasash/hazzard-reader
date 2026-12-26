@@ -80,8 +80,7 @@ body:has(#panel[open]) #bottomSlot #appTabs:not([hidden]) {display:grid}
 #markBar:not([hidden]) {position:fixed;z-index:12;inset:auto;top:var(--mark-bar-top,auto);bottom:var(--mark-bar-bottom,calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px) + 8px));left:var(--mark-bar-left,max(8px,calc(var(--vv-left,0px) + (var(--vv-width,100vw) - min(calc(460px * var(--fs,1)),calc(var(--vv-width,100vw) - 16px))) / 2)));width:min(calc(460px * var(--fs,1)),calc(var(--vv-width,100vw) - 16px));display:flex;align-items:center;justify-content:space-evenly;padding:6px 8px;min-height:48px;background:var(--surface);border:1px solid var(--control);border-radius:12px;box-shadow:0 4px 18px rgb(0 0 0 / .18)}
 #highlightEditor {width:100%;font:400 var(--type-label)/1.3 var(--ui)}
 .reader-selection-hint {display:flex;align-items:center;justify-content:center;gap:8px;padding:3px 8px;background:var(--surface);color:var(--ink);border-top:1px solid var(--rule);font:400 var(--type-label)/1.3 var(--ui)}
-.reader-selection-hint button,.mcq-explanation :is(h3,h2) [data-select-reader-text],[data-pane="contents"]>[data-select-reader-text] {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
-.mcq-explanation :is(h3,h2) [data-select-reader-text] {margin-inline-start:8px}
+.reader-selection-hint button {min-height:44px;padding:4px 8px;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui)}
 
 #highlightEditor textarea {display:block;box-sizing:border-box;width:100%;min-height:44px;resize:vertical;font:max(16px,var(--type-body))/1.35 var(--ui);background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px;padding:6px 8px}
 @media(max-height:460px){
@@ -365,8 +364,19 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .printed-mark-legend::before {content:"";display:inline-block;width:1.8em;margin-inline-end:.45em;border-bottom:2px dotted var(--printed-mark,#996c16)}
 .hide-printed-marks .reading-copy mark {text-decoration:none}
 .hide-printed-marks .printed-mark-legend {display:none}
-body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
-body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
+body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 -2px 8px rgba(0,0,0,.06);margin-block-end:-1px}
+/* The strip lies above the tabs; the question's own row (Previous, Next) stays above the strip. */
+body:has(>.reader-selection-hint:not([hidden])):not(.mark-bar-open) #mcqViewport :is(.mcq-actions,.sim-actions){inset-block-end:52px!important}
+body:has(#panel[open])>.reader-selection-hint,body.mark-bar-open>#numberHint,body>.reader-selection-hint[hidden]{display:none}
+/* Undo beside Done; without the strip a round button above the tabs, clear of the scroll ruler at the edge. */
+body>.reader-selection-hint {padding-inline:max(16px,var(--safe-side,0px)) 8px}
+.reader-selection-hint>span {flex:1;text-align:center}
+#markUndoToast svg {display:block;margin:auto;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.reader-selection-hint>#markUndoToast button {min-width:48px}
+body>#markUndoToast:not([hidden]) {position:fixed;z-index:12;inset-inline-end:56px;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px) + 10px)}
+body:not(.mark-bar-open):has(#mcqViewport :is(.mcq-actions,.sim-actions))>#markUndoToast {margin-block-end:52px}
+body.mark-bar-open>#markUndoToast {margin-block-end:calc(var(--editor-height,60px) + 8px)}
+body>#markUndoToast button {display:grid;place-items:center;width:48px;height:48px;padding:0;color:var(--blue);background:var(--surface);border:1px solid var(--control);border-radius:50%;box-shadow:0 2px 10px rgb(0 0 0 / .2)}
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
 
