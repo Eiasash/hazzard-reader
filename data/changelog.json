@@ -2,6 +2,23 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1060",
+      "date": "2026-12-26",
+      "changes": [
+        "Medicines opens with short lines on dosing, kidney limits and cautions where the study pages give them. Tap a heading to read the passage.",
+        "After an answer, Sources leads straight to the line that decides.",
+        "Answering Today's alternate case from another screen now counts toward the original missed question."
+      ]
+    },
+    {
+      "version": "v1059",
+      "date": "2026-12-26",
+      "changes": [
+        "About 370 more practice explanations: the finding that decides stands first, and each choice says when it would be the right one.",
+        "31 practice questions moved to the exam topic they belong to."
+      ]
+    },
+    {
       "version": "v1058",
       "date": "2026-12-26",
       "changes": [

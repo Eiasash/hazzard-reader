@@ -63,7 +63,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      // sitting on screen, but never let yesterday overwrite today's cursor or count.
      const priorDay=()=>todayMode&&!bonusMode&&reviewBatch?.day&&reviewBatch.day!==HazzardReview.day();
      let todayActive=null;
-    let todayRun=null;
+    let todayRun=null,gradeCatalog;
     const conceptsMode=!mockMode&&!todayMode&&bankMode&&params.get('concepts')==='1';
     const conceptCardId=!mockMode&&!todayMode&&bankMode?(params.get('concept')||''):'';
     let todayNewIds=[];
@@ -929,9 +929,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const committed=prior.previouslyMissed?state:grade(q,prior.selected,at,prevAns);
             grades[id]=committed;draft.answers[rawId]=committed;
             if(!isScoredMockQuestion(q))continue;
-            const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns,q),correct=(q.accepted||[q.c]).includes(prior.selected);
-            const unsure=!!prevRev?.unsure;
-            review.items[id]=HazzardReview.result(prevRev,{correct,unsure},at);
+            const correct=(q.accepted||[q.c]).includes(prior.selected);
             const log=logAction(q,'answer',null,at,previousAnswers);
             if(!log)throw Error(HazzardHealth.trouble.logSave);
             log.entry[1]=correct?'c':'w';
@@ -940,6 +938,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
               draft.answers[rawId]={...committed,timedEvent:log.entry[3]};
             }
             (attempts.items[id]||=[]).push(log.entry);
+          }
+          for(const [id,[entry]] of Object.entries(attempts.items)){
+            HazzardReview.applyGrade(review,byId.get(id),grades[id],entry[1]==='c',previousAnswers,gradeCatalog,{submitted:grades});
           }
           // Publish the paper only after its grades, review dates and attempts all reach storage.
           function write(key,value){
@@ -1580,6 +1581,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           evidence=await HazzardEvidence.load();
            try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
          }
+        gradeCatalog=context?.catalog||[];
         bookChapters=toc.chapters;harrisonSummaries=await HazzardEvidence.summaryPages();
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
         const studyOnly=!!evidence.study[chapter]?.studyOnly;
@@ -2121,18 +2123,18 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       function gradeChoice(){
         if(lifetime.signal.aborted||displayedQuestionId!==q.id)return;
         if(todayMode&&!bonusMode&&!priorDay()&&todaySession()?.run!==todayRun?.run){sync();return;}
-        let baseStore,previousAnswer,previousReview;
+        let baseStore,previousAnswer,previousAnswers,review;
         const rawStore=localStorage.getItem(KEY),rawReview=localStorage.getItem(HazzardReview.KEY),rawPaper=mockMode?localStorage.getItem(PAPER_KEY):null;
         try{
           baseStore=readStore(false);
-          previousAnswer=currentAnswers(baseStore.answers)[q.id];
-          previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],previousAnswer,q);
+          previousAnswers=currentAnswers(baseStore.answers);
+          previousAnswer=previousAnswers[q.id];
+          review=HazzardReview.read();
         }catch{refuse(HazzardHealth.trouble.answers);return;}
         // A storage event can still be queued when a second tab grades this same new question.
         const inBatch=inReviewBatch(q);
         const localNew=todayMode&&!inBatch?todayNewAnswers.get(q.id):null;
         if(todayMode&&!inBatch&&HazzardChanged.priorAnswer(q,previousAnswer)?.checked&&previousAnswer.at>=(localNew?.at||0)){sync();return;}
-        const unsure=!!previousReview?.unsure;
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
         const nextState=grade(q,chosenIndex,at,previousAnswer);
          const todayTag=overdueMode?'review:'+(todaySession()?.run?todaySession().run+':':''):(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':'');
@@ -2149,7 +2151,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(!persistedAnswer(q.id,nextState))throw Error(HazzardHealth.trouble.saveAnswer);
           if(!annulledMock){
             // A first grade on new wording starts with no earlier review interval.
-            HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next&&!todayRun}),inBatch?nextState:null,overdueMode?items:null,isCorrect);
+            HazzardReview.applyGrade(review,q,nextState,isCorrect,previousAnswers,gradeCatalog,
+              {inBatch,review:inBatch&&!reviewBatch.next&&!todayRun,overdueItems:overdueMode?items:null});
+            HazzardReview.write(review);
           }
           if(mockMode&&paper){
             const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);

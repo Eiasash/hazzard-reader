@@ -197,24 +197,28 @@ window.HazzardReview = (() => {
     v.batch={day:date,ids,position:0,answers:{},returned};
     v.batchAt=Math.max(Date.now(),v.batchAt+1);
   }
-  function set(id,value,batchAnswer=null,overdueItems=null,correct=false){
-    const v=read();id=HazzardMCQ.currentId(id);
-    if(overdueItems&&batchAnswer)keepDailyBatch(v,overdueItems);
-    v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?changed(v.items[id]):0)+1)};
-    // A different patient tests the original rule without inventing a
-    // second attempt. A miss leaves both patients due for another try.
-    const source=batchAnswer&&v.batch?.day===day()&&v.batch.returned?.[id];
-    if(source&&source!==id&&!v.batch.answers[id]?.checked&&HazzardMCQ.alternateFor(source,id)){
-      const original=v.items[source]||blank(),at=Math.max(Date.now(),changed(original)+1);
-      if(day(original.gradedAt||0)!==day()){
-        const prior={...blank(),at,unsure:original.unsure,gradedAt:original.gradedAt||0};
-        v.items[source]=correct?{...prior,resolvedAt:at,plan:PLAN}:{...prior,active:true,due:plus(day(),MISS[0]),plan:PLAN};
-      }
-    }
-    if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id) && !v.batch.answers[id]?.checked){
-      v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
-    }
-    return write(v);
+  // A grade from any screen can fill a returned review slot. The caller
+  // commits this review together with the answer and its single log entry.
+  function applyGrade(v,q,answer,correct,answers,catalog,{inBatch=false,review=false,overdueItems,submitted}={}){
+    if(inBatch&&overdueItems)keepDailyBatch(v,overdueItems);
+    const id=HazzardMCQ.currentId(q.id),batch=v.batch,today=day();
+    const previous=withGradeTime(v.items[id],answers[id],q);
+    const filled=batch?.returned?.[id]&&batch.answers[id]?.checked;
+    if(filled&&batch.answers[id].at>=answer.at)return;
+    const open=batch?.day===today&&day(answer.at)===today&&batch.ids.includes(id)&&!batch.answers[id]?.checked;
+    const source=open&&batch.returned?.[id];
+    const alternate=!!source&&source!==id&&!answers[id]?.checked&&HazzardMCQ.alternateFor(source,id);
+    v.items[id]=result(previous,{correct,unsure:!!previous?.unsure,review:alternate||review&&!filled},answer.at);
+    if(!open||!(inBatch||alternate))return;
+    batch.answers[id]=answer;v.batchAt=Math.max(answer.at,v.batchAt+1);
+    // Keep the original's own grade, including one in this same submission.
+    if(!alternate||submitted?.[source])return;
+    const original=v.items[source]||blank(),prior=answers[source],row=catalog.find(item=>item.id===source);
+    if(!prior?.checked||day(prior.at)>=today||day(changed(original))>=today||
+       !HazzardMCQ.servable()(row)||!HazzardMCQ.pick('menu',{rows:[row],lastWrong:true,answers}).length)return;
+    const at=Math.max(answer.at,changed(original)+1);
+    const saved={...blank(),at,unsure:original.unsure,gradedAt:original.gradedAt??prior.at};
+    v.items[source]=correct?{...saved,resolvedAt:at,plan:PLAN}:{...saved,active:true,due:plus(today,MISS[0]),plan:PLAN};
   }
   // An older notebook can display its first review day before opening a review.
   function initialQueue(v, all, answers, now=Date.now()){
@@ -414,6 +418,7 @@ window.HazzardReview = (() => {
       const incomingAns=cleanBatchAnswers(ids,rawAnswers),priorAns=v.batch?.day===batchDay?cleanBatchAnswers(ids,v.batch.answers):{};
       const mergedAns={...priorAns};
       for(const [qid,ans] of Object.entries(incomingAns)){
+        if(v.batch?.returned?.[qid]&&priorAns[qid]?.checked)continue;
         if(!mergedAns[qid]||(ans?.at??0)>=(mergedAns[qid]?.at??0))mergedAns[qid]=ans;
       }
       const returned=Object.fromEntries(Object.entries(batch.returned||{}).filter(([id])=>ids.includes(id)));
@@ -442,5 +447,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,scheduledNow,resolved,dateOK,advance,day,date,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,spreadOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,scheduledNow,resolved,dateOK,advance,day,date,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,spreadOverdue,restore,inReviews,rememberToday,nextDueDate,result,applyGrade};
 })();
