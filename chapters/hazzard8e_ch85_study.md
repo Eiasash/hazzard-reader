@@ -390,7 +390,7 @@ Life-threatening peptic ulcer bleeding on NOACs carries all-cause mortality up t
 
 The book transfuses when hemoglobin falls to **8 g/dL or less**, and at higher levels with volume depletion or severe coronary, pulmonary, or renal disease.
 
-> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: below 7 g/dL. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 318, 2025</span>
+> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: in stable patients without cardiovascular disease, usually transfuse below 7 g/dL. A threshold of 8 g/dL is reasonable with established cardiovascular disease. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 318, 2025</span>
 
 ### Endoscopy and the Forrest classification
 
@@ -453,10 +453,13 @@ Manage rebleeding after initial hemostasis with repeat endoscopic therapy. Persi
 **Algorithm — acute peptic ulcer bleeding management (p. 1333)**
 
 ```flow
-Assess hemodynamic status and resuscitate; transfuse if hemoglobin ≤ 8 g/dL or unstable/comorbid (p. 1333) -> Perform endoscopy within 24 to 48 hours once stabilized (p. 1333)
-Active bleeding, nonbleeding visible vessel, or adherent clot on endoscopy (p. 1333)?
-yes: Endoscopic hemostasis plus 72-hour continuous IV PPI infusion (p. 1333)
-no: Standard medical therapy and risk-stratified observation (p. 1333)
+Assess circulation and resuscitate first.
+Exam: transfuse at hemoglobin ≤8 g/dL. Transfuse earlier for clinical volume depletion or severe coronary, pulmonary or renal disease.
+Now: in stable patients without cardiovascular disease, usually transfuse below 7 g/dL. Consider 8 g/dL for established cardiovascular disease.
+After stabilization, perform endoscopy. Exam: within 24–48 hours of bleeding. Now: usually within 24 hours of presentation.
+Active bleeding or a nonbleeding visible vessel?
+yes: Control bleeding endoscopically and give continuous IV PPI for 72 hours after hemostasis.
+no: If a clot remains after vigorous irrigation, individualize the decision about endoscopic therapy. Otherwise give medical treatment and observe according to risk.
 Clinical evidence of recurrent bleeding (p. 1333)?
 yes: Repeat endoscopic therapy; surgery or interventional radiology if bleeding persists (p. 1333)
 no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 1333)

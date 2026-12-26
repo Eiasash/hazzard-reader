@@ -157,7 +157,7 @@ Older adults frequently present with atypical geriatric syndromes or established
 
 ### Initial and annual complication screening
 
-T2D onset is often unknown, so screen for complications at diagnosis. **Albuminuria** is often the earliest kidney sign and predicts cardiovascular and renal prognosis. It also tracks treatment response when confirmed on 2 of 3 samples over 3 to 6 months. Elevated serum creatinine signals established, irreversible kidney damage.
+T2D onset is often unknown, so screen for complications at diagnosis. **Albuminuria** is often the earliest kidney sign and predicts cardiovascular and renal prognosis. It also tracks treatment response when confirmed on 2 of 3 samples over 3 to 6 months. In established diabetic kidney disease, a raised creatinine can signal substantial damage and a worse prognosis. Compare with earlier results and consider acute kidney injury before assuming chronic damage<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 **Annual microvascular complication screening exams in diabetes**
 
@@ -452,7 +452,11 @@ Insulin has virtually no pharmacokinetic interactions and suits organ failure or
 | Premixed NPH/Regular 70/30 | About 30 min | 4–12 h | 18–24 h |
 | Premixed analogs (lispro 50/50, 75/25; aspart 70/30) | 5–15 min | 1–5 / 1–6 / 1–4 h | 11–22 / 13–22 / up to 24 h |
 
-Total daily needs run 0.5–1.0 units/kg in thin T1D up to 1.0–2.0 units/kg in T2D. **Start low at 0.1 to 0.2 units/kg/day** (10–20 units daily). Increase by 2 to 5 units every 3 to 5 days (7 days for long-acting analogs), watching lows as resolving glucotoxicity restores sensitivity.
+**Starting basal insulin in type 2 diabetes.** For most insulin-naive patients, start long-acting basal insulin once daily at **0.1 to 0.2 units/kg/day**. The book gives 10 to 20 units daily as an example, depending on the degree of obesity. Kidney impairment can lower insulin needs.
+
+Increase by 2 to 5 units every 3 to 5 days (7 days for long-acting analogs), watching lows as resolving glucotoxicity restores sensitivity.
+
+**Total daily insulin needs** are usually 0.5 to 1.0 units/kg in a thin person with type 1 diabetes. A patient with insulin-resistant type 2 diabetes may eventually need 1.0 to 2.0 units/kg daily.
 
 Routine follow-up every 1 to 3 months checks logs, lows, cognition, function, weight, BP, A1C, and electrolytes. Never withhold therapy for **symptomatic hyperglycemia** (polydipsia, weight loss, A1C 11%) due to age or dementia. Starting once-daily basal insulin relieves symptoms safely without complex sliding scales.
 
@@ -461,7 +465,7 @@ When insulin exceeds what the patient or caregiver can manage in type 2 diabetes
 **Basal insulin initiation and titration flow**
 
 ```flow
-When other drugs do not reach the goal, add basal insulin once a day.
+In type 2 diabetes, add basal insulin once daily when other drugs do not reach the goal.
 Choose a long-acting analog, which causes fewer lows at night.
 Teach the patient and the family, and start low, at 0.1 to 0.2 units/kg a day. That is usually 10 to 20 units daily, depending on the degree of obesity.
 Raise it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.

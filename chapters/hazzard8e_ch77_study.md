@@ -336,7 +336,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 | Anticoagulant | Standard and reduced AF dosing | Renal and clinical notes |
 | --- | --- | --- |
 | Warfarin | Target INR 2–3 for mitral stenosis [[p. 1203](?chapter=77#p1203)]. Target INR 2.5–3.5 for a mechanical mitral valve or a mechanical aortic valve with AF [[p. 1161](?chapter=75#p1161)]. | Required for valvular AF. Switch to a DOAC in nonvalvular AF if INR is unstable [[p. 1203](?chapter=77#p1203)]. |
-| Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 years, ≤60 kg, creatinine ≥1.5 mg/dL (133 µmol/L) | Usable in dialysis per ACC, preferred by Beers in NVAF |
+| Apixaban for nonvalvular AF | Usual dose: 5 mg twice daily.<br>Reduce to 2.5 mg twice daily for at least two of age ≥80 years, weight ≤60 kg or serum creatinine ≥1.5 mg/dL (133 µmol/L). | Israel: CrCl 15–29 mL/min alone calls for 2.5 mg twice daily.<br>It is not recommended below 15 mL/min or on dialysis.<br>US guidance allows selected patients on dialysis to take it.<br>Beers favors apixaban over rivaroxaban. |
 | Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
 | Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
 | Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Not in end-stage CKD or dialysis; at CrCl <30 mL/min exam and Israel differ (see below); Beers: use with caution |
@@ -361,7 +361,9 @@ Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which dr
 
 ![Table 77-8: Stroke prevention in patients with atrial fibrillation (AF) (p. 1203)](hazzard8e_ch77_table77-8_p1203.webp)
 
-Apixaban is lowered to 2.5 mg twice daily only when at least two criteria are met. The first is an age of 80 or more. The second is a body weight of 60 kg or less. The third is a creatinine of 1.5 mg/dL or more.
+For nonvalvular AF, the book’s dosing table requires at least two criteria to reduce apixaban to 2.5 mg twice daily. The label uses age ≥80 years, weight ≤60 kg and serum creatinine ≥1.5 mg/dL.
+
+**In Israel**, CrCl 15–29 mL/min alone also calls for 2.5 mg twice daily. Apixaban is not recommended below 15 mL/min or on dialysis.
 
 A mechanical mitral valve needs an INR between 2.5 and 3.5. So does a mechanical aortic valve in a patient with atrial fibrillation, which is more than the table gives.
 

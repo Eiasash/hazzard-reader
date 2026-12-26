@@ -167,9 +167,9 @@ Reserve drugs **strictly as last resort** when delirium symptoms would interrupt
 
 Trials show no consistent benefit of antipsychotics (including ICU haloperidol/ziprasidone) on duration, length of stay, or mortality; all carry increased **mortality in dementia** and should be avoided in Parkinson disease and Lewy body dementia (where clozapine/quetiapine carry lowest motor risk; clozapine risks agranulocytosis).
 
-| Antipsychotic | Starting dose and titration | 24-hour maximum and cautions |
+| Antipsychotic | Starting dose and titration | Dose limits and cautions |
 |---|---|---|
-| **Haloperidol** | Give 0.25 mg by mouth (PO), intramuscularly (IM) or intravenously (IV). Repeat every 30 minutes after checking the vital signs. Stop when the patient is awake and manageable. | Most patients new to antipsychotics need at most **2.5 mg** in all. Half of the total loading dose is then divided over 24 hours and tapered over 48 hours as the agitation resolves. **Give it IV only with monitoring**, because of torsades and sudden death. It can cause extrapyramidal symptoms (EPS) and acute dystonia. |
+| **Haloperidol** | Give 0.25 mg by mouth (PO), intramuscularly (IM) or intravenously (IV). Repeat every 30 minutes after checking the vital signs. Stop when the patient is awake and manageable. | **Total loading dose:** Most patients new to antipsychotics need no more than **2.5 mg** of haloperidol. Half of the total loading dose is then divided over 24 hours and tapered over 48 hours as the agitation resolves. **Give it IV only with monitoring**, because of torsades and sudden death. It can cause extrapyramidal symptoms (EPS) and acute dystonia. |
 | **Quetiapine** | 12.5 mg | **25 mg**/24 h max; sedation, orthostasis, less parkinsonism |
 | **Olanzapine** | 2.5 mg | **10 mg**/24 h max; weight gain, hyperglycemia |
 | **Risperidone** | 0.25–0.5 mg | **1.5 mg**/24 h max; EPS at higher doses |

@@ -259,7 +259,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 | Criterion | Cutoff / definition |
 | --- | --- |
-| Shrinking | Unintentional loss > 4.5 kilograms (kg) or 5% in past year, or BMI < 19 kg/m² |
+| Shrinking | Unintentional loss of more than 4.5 kilograms (kg) or 5% in the past year. In this chapter’s adapted table, BMI below 19 kg/m² is an alternative. |
 | Weakness (lowest 20% grip strength) | Men: ≤ 29 kg (BMI ≤ 24), ≤ 30 kg (BMI 24–28), ≤ 32 kg (BMI > 28); Women: ≤ 17 kg (BMI ≤ 26), ≤ 18 kg (BMI 26–29), ≤ 21 kg (BMI > 29) |
 | Exhaustion | Answer of 2 or 3 (3–4 days or most of week) to "everything was an effort" or "could not get going" |
 | Slowness (4.6-meter [15-foot] walk) | ≥ 7 seconds (men ≤ 173 cm, women ≤ 159 cm); ≥ 6 seconds (taller men and women) |
@@ -268,7 +268,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 **How to read the Fried frailty phenotype (0–5)**
 
 - **Score bands:** **0** = robust, **1–2** = prefrail, and **≥3** = frail across the 5 physical criteria.
-- **Objective vs self-report items:** weakness (grip strength by sex/BMI) and slowness (4.6-m walk ≥6 or ≥7 s by height/sex) require measurement; shrinking (>4.5 kg or 5%/yr, or BMI <19), exhaustion, and low kcal/wk capture weight, energy, and activity.
+- **Objective vs self-report items:** Measure grip strength and walking speed using the sex, BMI and height cutoffs above. Ask about weight loss, exhaustion and physical activity. In the original Fried criteria, low BMI alone does not count as weight loss.
 - **Clinical trigger:** early weakness or slow gait prompts evaluation for underlying disease and intervention with strength, activity, and nutrition while the patient can still participate.
 
 **A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points; in the original study, 3 or more carried 4.2 times the 2-year risk of death or functional decline.

@@ -17,7 +17,7 @@
 
 <p data-content-block="how-to-read"><strong>How to apply Sepsis-3 and SOFA on exam vignettes</strong></p>
 
-- **SOFA excludes respiratory rate:** Respiratory rate (>22/min) is a **qSOFA** item, whereas formal **SOFA** grades respiratory oxygenation and mechanical ventilation [pp. 2317, 2320].
+- **SOFA excludes respiratory rate:** Respiratory rate (≥22/min) is a **qSOFA** item, whereas formal **SOFA** grades respiratory oxygenation and mechanical ventilation [pp. 2317, 2320].
 - **Both criteria are mandatory for septic shock:** Vasopressor dependence for MAP ≥65 mmHg with a **normal lactate (≤2 mmol/L)** classifies as **sepsis without septic shock** under Sepsis-3 (p. 2320).
 
 - **Global burden and risk factors (pp. 2316–2317).** Annual estimates are **48.9 million cases and 11 million deaths**, about one in five deaths worldwide. About 85% of these deaths occur in low- and middle-income countries. Risk rises with age and with diabetes, obesity, neurologic, respiratory or cardiac disease, kidney or liver impairment, cancer or other immunosuppression. Hospital admission for any reason was associated with **three times the risk of developing sepsis in the following 90 days**. A retrospective analysis using the first six hours of clinical data identified four groups (α, β, γ, δ) with mortality of 2%, 5%, 15% and 32%, respectively.
@@ -25,7 +25,7 @@
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not confuse <strong>qSOFA</strong> with <strong>SOFA</strong>—<strong>respiratory rate</strong> is NOT in the formal SOFA score (p. 2317). Equally, never select "severe sepsis" under Sepsis-3, and do not diagnose septic shock unless <strong>both</strong> vasopressor requirement (MAP &gt;65 mmHg) <strong>and</strong> lactate <strong>&gt;2 mmol/L</strong> are present (pp. 2316, 2320).</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>SOFA 6 vs qSOFA 3</strong></summary><div class="memory-hook-body"><ul><li><strong>Formal SOFA (6 labs/supports):</strong> GCS, MAP/pressors, PaO₂/FiO₂, Bilirubin, Creatinine, Platelets—<em>no respiratory rate, no temperature, no WBC</em> (p. 2317).</li><li><strong>qSOFA quick vitals:</strong> <strong>R</strong>R &gt;22/min, <strong>G</strong>CS &lt;15, <strong>S</strong>BP &lt;100 mmHg [p. 2320].</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>SOFA 6 vs qSOFA 3</strong></summary><div class="memory-hook-body"><ul><li><strong>Formal SOFA (6 labs/supports):</strong> GCS, MAP/pressors, PaO₂/FiO₂, Bilirubin, Creatinine, Platelets—<em>no respiratory rate, no temperature, no WBC</em> (p. 2317).</li><li><strong>qSOFA quick vitals:</strong> <strong>R</strong>R ≥22/min, <strong>G</strong>CS &lt;15, <strong>S</strong>BP ≤100 mm Hg [p. 2320].</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 315, pp. 2316–2317, 2320.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0a94c635538a0903727ed35c">Asked 1x · 2024</a></p>
@@ -97,7 +97,7 @@ Note two key clinical-trial insights on fluid strategy (pp. 2322–2323): a rand
 | Community-onset and hospital-onset sepsis | About 88% are community onset, detected within 48 h of hospitalization. About 12% are hospital onset, detected after 48 h. | <span class="study-source-link">p. 2316</span> |
 | Sepsis risk within 90 d after any hospitalization | 3-fold increase | p. 2317 |
 | Sepsis-3 diagnostic thresholds | Infection with a SOFA rise of 2 or more from baseline. Septic shock adds a vasopressor to keep MAP above 65 mmHg and lactate above 2 mmol/L despite fluid resuscitation. | <span class="study-source-link">[p. 2320] · <span class="exam-chip">2024</span></span> |
-| qSOFA bedside cutoffs | Respiratory rate above 22 a minute, GCS below 15 and systolic blood pressure below 100 mmHg. An elevated score means high risk. | <span class="study-source-link">[p. 2320] · <span class="exam-chip">2024</span></span> |
+| qSOFA bedside cutoffs | Respiratory rate ≥22/min, GCS <15 and systolic pressure ≤100 mm Hg. At least 2 points signal high risk. | <span class="study-source-link">[p. 2320] · <span class="exam-chip">2024</span></span> |
 | ICU suspected-sepsis mimics rate | 25% (mainly cardiovascular & respiratory) | p. 2320 |
 | Antibiotic timing in septic shock | Give them within 1 h. Each hour of delay adds 7% to 8% to mortality. Without shock and with an uncertain diagnosis, the limit is 3 h. | <span class="study-source-link">p. 2320</span> |
 | ICU transfer target for critically ill / shock patients | Within 6 h | p. 2320 |

@@ -66,7 +66,7 @@ Long-term care (LTC) facilities amplify infections through close contact among f
 
 Serious infections often present atypically as worsening chronic comorbidities or nonspecific functional and cognitive decline. Localized signs such as dysuria or cough are often absent. Compare mental status, oral intake, and daily function against the patient's baseline.
 
-Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment. In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
+Frail older adults often keep lower basal temperatures (<37 °C) and mount blunted inflammatory responses. Conventional **fever (≥38 °C) is absent in up to one-third** of older adults with serious infection. This absence delays treatment. In long-term care, count as fever one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (revised McGeer criteria, 2012)</span>.
 
 ### Culture stewardship
 
@@ -83,7 +83,7 @@ Practice **culture stewardship** by almost universally avoiding surface wound sw
 | Chronic urinary catheter | ASB is ubiquitous | Avoid routine cultures without urinary or systemic signs |
 | Bacteriuria with isolated delirium or a fall | May reflect dehydration or drug toxicity | Without urinary or systemic signs, look for other causes and observe, no antibiotics<span class="study-source-link"> (IDSA, 2019)</span> |
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668–1669</a>, <a href="?chapter=104#p1671">p. 1671</a></p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668–1669</a>, <a href="?chapter=104#p1671">p. 1671</a> · <a href="?chapter=106#p1705">Hazzard ch. 106 p. 1705</a></p>
 
 ## Antimicrobial pharmacology, dosing, adherence, and stewardship
 

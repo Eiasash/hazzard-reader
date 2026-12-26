@@ -56,7 +56,7 @@ Early recognition is the first principle of shock care (Table 314-3, p. 2312). N
   3. **Skin:** Cold, clammy, mottled skin and delayed **capillary refill time (CRT)**.
 - **Bedside risk scores (p. 2313):**
   - **Shock Index (SI = HR / SBP):** Normal **0.5–0.7**; **SI >0.9** is more sensitive than HR or BP alone for identifying critical bleeding/transfusion need in hemorrhagic shock and predicts postintubation hypotension.
-  - **qSOFA (sepsis risk stratification):** 1 point each for **SBP <100 mmHg**, **RR >22/min**, or **altered mental status (GCS <15)**; **qSOFA ≥2** with suspected infection predicts higher mortality and prolonged ICU stay.
+  - **qSOFA.** Give a point for each finding. Count systolic pressure **≤100 mm Hg**, respiratory rate **≥22/min** and altered mentation (GCS <15). With suspected infection, **2 or more points** signal a higher risk of death or a prolonged ICU stay. [pp. 2291, 2313, 2320]
 - **Initial diagnostic panel (Table 314-4, p. 2313):** **Lactate** (hyperlactemia + **pH <7.35** = lactic acidosis; **serial lactates** track response to therapy), renal/liver tests (FENa/FEUrea for hypovolemia; ↑ALP suggests biliary sepsis), cardiac enzymes (ischemia, myocarditis, PE), CBC with differential (**initial Hb/Hct may be normal in active hemorrhage**), PT/PTT/INR, pregnancy test, urinalysis/sediment (+ blood, urine, sputum cultures), ABG (if hypoxemic; VBG assesses acidosis alone), **ECG** (arrhythmia, STEMI, **S₁Q₃T₃** in PE, **low voltage + electrical alternans** in tamponade), and **CXR** (pneumonia, pulmonary edema cephalization/septal thickening, pneumothorax; neither sensitive nor specific for PE -> chest CTA).
 - **Point-of-care ultrasound (POCUS; pp. 2313–2314):** Structured protocols (**RUSH, ACES, SESAME**) evaluate LV/RV size and function, pericardial tamponade, **IVC collapsibility** (collapsible at end-expiration in spontaneous breathing suggests low volume), pleural space (more sensitive than CXR for PTX), free abdominal fluid, and proximal DVT. Limitations: operator-dependent, does not replace formal echocardiography, and a 2018 international RCT (273 ED patients) found **no improvement in 30-day survival, fluid volume, or ICU/hospital LOS**.
 
@@ -104,7 +104,7 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
 | ICU vs. ED leading shock etiologies & 90-day mortality | Danish ED cohort 90-day mortality: septic 56.2%, cardiogenic 52.3%. Danish ED leading cause: hypovolemic 30.8%. General ICU: 62% septic. Cardiac ICU: 66% cardiogenic | [p. 2311] |
 | Typical hypotension, oliguria, and low-JVP thresholds | SBP <90 mmHg or MAP <65 mmHg; oliguria <0.5 mL/kg/h; hypovolemic JVP <8 cm | p. 2312 · 2025 |
 | Shock Index (HR / SBP) normal vs. critical bleeding cutoff | Normal 0.5–0.7; elevated >0.9 | p. 2313 |
-| qSOFA criteria & high-risk threshold | SBP <100 mmHg, RR >22/min, GCS <15 (≥2 points = high risk) | p. 2313 |
+| qSOFA | SBP ≤100 mm Hg, respiratory rate ≥22/min, altered mentation (GCS <15). High risk with at least 2 points. | <span class="study-source-link">pp. 2291, 2313, 2320</span> |
 | Lactic acidosis pH definition | Hyperlactemia with pH <7.35 | p. 2313 |
 | Initial IV access, septic bolus, and nonhemorrhagic transfusion cutoff | Two 16–18 G IVs; ≥30 mL/kg crystalloid (sepsis); transfuse if Hb <7 g/dL | p. 2314 · 2025 |
 | Dynamic volume-responsiveness thresholds (PLR & SVV) | PLR: 45° angle, assess CO/PPV within 1 min; mechanical ventilation SV variation >12% | pp. 2314–2315 |
