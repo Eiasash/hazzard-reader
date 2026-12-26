@@ -266,18 +266,14 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 4 elements | Age-Friendly 4Ms: What Matters, Medication, Mentation, Mobility | — |
-| ≥ 65 years | 2023 Beers Criteria target age (outside hospice and end-of-life care) | — |
-| eGFR < 60 mL/min | 2023 Beers Criteria renal cutoff (estimated glomerular filtration rate, eGFR) for baclofen (avoid below threshold) | — |
-| ≥ 10 medications | High-burden polypharmacy (~20% of older adults); polypharmacy is a risk factor for delirium after emergency admission | — |
-| Hours–days | Typical acute onset of delirium (fluctuates daily) | — |
-| 3 times daily (after initial screen) | Inpatient delirium rescreening schedule in Hartford Hospital's Actions to enhance Delirium Assessment Prevention and Treatment (ADAPT) program | — |
-| Annual | Depression screening interval (or when symptomatic; Patient Health Questionnaire-2 or -9 [PHQ-2, PHQ-9], Geriatric Depression Scale [GDS]) | — |
-| ≥ 2 years | Minimum symptom duration for persistent depressive disorder | — |
-| 10%–30% | Estimated prevalence of depression in older adults | — |
-| 10 items | Culturally appropriate What Matters assessment checklist | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| The 4Ms of age-friendly care | What Matters, Medication, Mentation and Mobility.<br>They work as a set in every setting and handoff. | <span class="study-source-link"><a href="?chapter=12#p172">p. 172</a></span> |
+| Drugs Beers says not to start | Aspirin for primary prevention. A sulfonylurea as first or second line.<br>Warfarin when a direct oral anticoagulant is possible.<br>Baclofen with an eGFR below 60 mL/min. | <span class="study-source-link">AGS Beers 2023</span> |
+| Delirium onset and rescreening | It starts over hours to days and fluctuates.<br>In Hartford's program, screening was repeated 3 times a day. | <span class="study-source-link">p. 175, p. 177</span> |
+| Depression screening | Screen every year and whenever there are symptoms.<br>Persistent depressive disorder needs at least 2 years of symptoms. | <span class="study-source-link"><a href="?chapter=12#p176">p. 176</a></span> |
+| Polypharmacy | About 20% of older adults take 10 or more drugs.<br>It is a risk factor for delirium after emergency admission. | <span class="study-source-link">p. 174, p. 175</span> |
+| Who the Beers Criteria are for | Patients 65 or older.<br>Not in hospice or at the end of life. | <span class="study-source-link">AGS Beers 2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a>; American Geriatrics Society Beers Criteria, 2023</p>
 

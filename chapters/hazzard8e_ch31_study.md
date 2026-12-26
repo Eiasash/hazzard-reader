@@ -370,7 +370,7 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 |---|---|---|
 | Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, p. 3625</span> · <span class="exam-chip">2025, 2023</span> |
 | Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
-| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>With low lower esophageal sphincter tone, this may raise the risk. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
 | Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
 | Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
 | Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link"><a href="?chapter=31#p451">p. 451</a></span> |

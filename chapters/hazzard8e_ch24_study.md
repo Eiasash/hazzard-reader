@@ -424,28 +424,23 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| **12 s or more** | A Timed Up and Go (TUG) time this long suggests a higher risk of falls. |
-| 1,000–2,000 mg a day | The doses of EPA plus DHA from fish oil that are worth considering. |
-| At least 60% EPA | For depression, this share of EPA relative to DHA appears most effective. Doses over 1.5 g may help. The evidence in older adults is mixed. |
-| 1.8 g a day for 2 years | In the OMEMI trial, this fish oil dose did not reduce clinical events in older patients after a recent myocardial infarction. |
-| 840 mg a day for 5 years | In the VITAL trial, this omega-3 dose brought no fewer major cardiovascular events or cancers. |
-| 100–600 mg a day for 30 days to 3 months | In trials, coenzyme Q10 (CoQ10) eased statin muscle symptoms whatever the dose or duration in this range. |
-| 100 mg three times a day | The coenzyme Q10 dose tested in moderate to severe heart failure with reduced ejection fraction (Q-SYMBIO trial). At 2 years it had cut death and hospitalization. |
-| 240 mg a day for 22 to 24 weeks or more | The dose of *Ginkgo* EGb761 in the dementia trials. It holds 24% flavonoids and 6% terpenes. Watch for bleeding risk. |
-| 800 IU/day | Vitamin E (α-tocopherol), in international units (IU), for biopsy-proven nonalcoholic steatohepatitis in patients without diabetes. |
-| 800 mg a day | The chondroitin dose in the hand osteoarthritis trial. For this use there was a conditional exception<span class="study-source-link"> (ACR, 2019)</span>. It was reversed, with a strong recommendation against<span class="study-source-link"> (ACR, 2026)</span>. European guidance says it may still be used<span class="study-source-link"> (EULAR, 2018)</span>. |
-| 200–1,600 mg a day, in divided doses | The recommended dose of S-adenosylmethionine (SAM-e). Take it on an empty stomach. Screen for bipolar disorder, because it may bring on mania. |
-| 0.3–2 mg IR (max 9–10 mg) | Starting dose of immediate-release (IR) melatonin, 1 hour before bed, and the maximum dose. The body's own melatonin peaks at 2 to 4 am. |
-| 300–900 mg (0.8% valerenic) | Valerian extract, taken 30 minutes to 2 hours before bed. It needs several weeks to work. Use caution in severe liver disease. |
-| 20 mg (1 mg 27-deoxyactein) | The black cohosh tablet Remifemin, taken 1 to 2 times a day. Safety beyond 6 months is not known. |
-| 160 mg twice a day | The usual dose of saw palmetto, with 8 weeks to judge the response. It likely has no effect on prostate-specific antigen. |
-| 27% | The share of yoga class attendees who reported an adverse event, in one study. People over 70 reported fewer events but had more orthostasis. |
-| 20%–45% | How much tai chi reduces falls in meta-analyses. In one 24-week study of high-risk adults, it cut falls by 58% compared with stretching. Most successful community classes met 2 times a week for 3 to 6 months. |
-| 7 and 4 mm Hg | The fall in systolic and diastolic blood pressure with meditation in hypertension. It is particularly striking over age 70. The mindfulness-based stress reduction program lasts 8 weeks. |
-| 12–15 sessions over 6–8 weeks | A typical acupuncture course for common pain conditions. Acupuncture works for chronic musculoskeletal, headache, and osteoarthritis pain. |
-| ~25% lead; ~50% mercury | Tested Ayurvedic supplements with high heavy-metal contamination | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Asking about supplements | Patients often do not tell. Ask directly about herbs and supplements.<br>The total number of drugs is the most important predictor of harm. | <span class="study-source-link"><a href="?chapter=24#p331">p. 331</a></span> |
+| Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
+| Melatonin and valerian for sleep | Melatonin: 0.3 to 2 mg, 1 hour before bed.<br>Valerian: 300 to 900 mg, 30 minutes to 2 hours before bed. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
+| Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. At least 60% EPA appears best. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
+| Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
+| Coenzyme Q10 | Statin muscle symptoms: now not recommended routinely.<br>Heart failure with a low ejection fraction: 100 mg thrice daily cut deaths. | <span class="study-source-link"><a href="?chapter=24#p334">p. 334</a>, ACC/AHA 2026</span> |
+| Ginkgo in dementia | EGb761, 240 mg a day, may improve behavioral symptoms.<br>Use caution with bleeding disorders or antithrombotics. |  |
+| Vitamin E dose | 800 IU a day is for biopsy-proven fatty liver hepatitis without diabetes.<br>It does not stop mild cognitive impairment from becoming dementia. | <span class="study-source-link">p. 334, p. 335</span> |
+| S-adenosylmethionine (SAM-e) | 200 to 1,600 mg a day, on an empty stomach.<br>Screen for bipolar disorder: it may bring on mania. |  |
+| Chondroitin for the hand | The hand had a conditional exception, from a trial of 800 mg a day.<br>Now: strongly against, for hand, knee and hip. | <span class="study-source-link"><a href="?chapter=24#p335">p. 335</a>, ACR 2026</span> |
+| Meditation and blood pressure | It falls by 7 mmHg systolic and 4 mmHg diastolic.<br>This is particularly striking over age 70. |  |
+| Saw palmetto | 160 mg twice a day, with 8 weeks to judge the response.<br>It likely has no effect on prostate-specific antigen. |  |
+| Black cohosh | Safety beyond 6 months is not known.<br>Be careful when estrogen is contraindicated. | <span class="study-source-link"><a href="?chapter=24#p337">p. 337</a></span> |
+| Acupuncture course | A typical course is 12 to 15 sessions over 6 to 8 weeks, for chronic pain. |  |
+| Metals in Ayurvedic products | About one in four tested had high levels of lead.<br>Almost half had high levels of mercury. | <span class="study-source-link"><a href="?chapter=24#p342">p. 342</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a>; ACR 2026 Osteoarthritis Guideline Summary (p. 3); European Alliance of Associations for Rheumatology (EULAR, 2018, hand osteoarthritis)</p>
 

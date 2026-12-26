@@ -102,7 +102,7 @@ Emotional reactions require empathy before clinical problem-solving. Use **NURSE
 
 Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging.
 
-**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort may reduce capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but avoid shouting. Shouting raises vocal pitch, making speech harder for people with hearing impairment to understand.
+**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort may reduce capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but avoid shouting. Shouting raises vocal pitch, making speech harder for people with hearing impairment to understand. Older patients may also withhold symptoms such as pain because they take them as normal for their age.
 
 Optimize the room for lip-reading and clear audio. Use these practical steps during every visit:
 - Sit directly facing the patient with eye contact and lips at face level.
@@ -243,25 +243,18 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 10–15 seconds | Silent pause after delivering difficult news | — |
-| 6 steps | Serious-illness roadmap: Prepare, Clarify, Educate, Respond, Guide, Summarize | — |
-| 3 steps | Surrogate hierarchy: written advance directive (AD), substituted judgment, best interest | — |
-| 61%–91% | Older adults wanting to discuss end-of-life (EOL) care with their providers (systematic review) | — |
-| 2%–29% | Estimated frail older adults who have discussed EOL plans with a clinician | — |
-| 70% | Physician talk time during AD visits (in one study) | — |
-| <33% | AD visits exploring patient values in detail (in one study) | — |
-| 75%–90% | Patients wanting to know difficult news (in studies) | — |
-| >50% | Frail older adults without prior talk wanting prognosis (in one study; ask permission first) | — |
-| 3rd | Hearing loss rank among chronic conditions reported by older adults | — |
-| 6 months | Temporary decision-maker validity (Patient's Rights Law §14א) | — |
-| A year | Medical power of attorney not filed with the Administrator General (Legal Capacity Law §32יז(ב)) | — |
-| ≤6 months | Dying patient: life expectancy cutoff (Dying Patient Law 2005, §8(a)) | — |
-| ≤2 weeks | Final stage, several vital systems failed (Dying Patient Law §8(b)): in a suffering patient without capacity, food may be withheld according to known wishes; fluids stay mandatory unless they cause suffering or harm (§17) | — |
-| 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
-| 5 years | Advance directive and power of attorney validity under the Dying Patient Law (renewable) | — |
-| 24/7 | Home hospice in the health-fund basket (Ministry of Health Circular 30/2009) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Serious illness talk | 6 steps: prepare, clarify, educate, respond, guide and summarize. | <span class="study-source-link"><a href="?chapter=71#p1090">p. 1090</a></span> |
+| Silence after bad news | Pause in silence for 10 to 15 seconds. |  |
+| Who decides for the patient | First the written advance directive, then substituted judgment, then best interest. | <span class="study-source-link"><a href="?chapter=71#p1093">p. 1093</a></span> |
+| Dying patient and final stage | Dying: incurable, with at most 6 months to live despite treatment.<br>Final stage: several vital systems have failed, with at most 2 weeks to live. |  |
+| How long each paper is valid | Advance directive: at most 5 years, renewable.<br>Medical power of attorney not filed with the Administrator General: 1 year.<br>Temporary decision maker: 6 months. |  |
+| Talk about end of life | 61% to 91% of older adults want it.<br>Only 2% to 29% of frail older adults have had it. | <span class="study-source-link"><a href="?chapter=71#p1089">p. 1089</a></span> |
+| Wanting to know the truth | In studies, 75% to 90% of patients want to know difficult news.<br>Of frail patients with no prior talk, over half want the prognosis. Ask permission first. |  |
+| Home hospice in the basket | A home palliative team is available 24 hours a day. |  |
+| Age of medical capacity | From 17 years, under the Dying Patient Act. |  |
+| Advance directive visits | In one study the physician spoke 70% of the time.<br>Values were explored in detail in under 33% of visits. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard pp. 1089–1095</a>; Patient's Rights Law 1996; Legal Capacity Law 1962; Dying Patient Law 2005; Ministry of Health Circular 30/2009.</p>
 

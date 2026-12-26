@@ -401,22 +401,15 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 3 trajectories | Fit, complex multimorbid, and last 1–2 years of life | — |
-| 1–2 years | People who may be in the last 1 to 2 years of life. For them, the primary goal is to control urgent symptoms. |
-| Under 5% | The share of heart failure patients who have heart failure alone. |
-| 5–6 | Typical number of comorbidities in older adults with heart failure | — |
-| 4 categories | Treatment burden domains: tasks, medications, appointments, procedures | — |
-| 3 steps | Patient Priorities Care: identify, align, and monitor | — |
-| 4 circles | Whole Health model: Me, Self-care, Professional care, Community | — |
-| 3 tasks, 6 competencies | Lorig and Holman self-management framework | — |
-| 6 components | Chronic Care Model linking self-management to clinical care | — |
-| 10 principles | Effective primary care model (4 foundational, 6 building blocks) | — |
-| 5 steps | Heart failure plus multimorbidity care framework | — |
-| 5 stages | Transtheoretical model stages of behavior change | — |
-| 5 levels | Social Ecological model levels shaping self-management | — |
-| 4 tenets | Health Belief Model tenets guiding health behavior | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aim of care by health trajectory | Fit, with few diseases: follow the disease guidelines.<br>Several diseases and a high burden: Patient Priorities Care.<br>Last 1 to 2 years: control urgent symptoms. | <span class="study-source-link"><a href="?chapter=25#p349">p. 349</a>, <a href="?chapter=25#p350">p. 350</a></span> |
+| Patient Priorities Care | 3 steps: identify priorities, align care to them, and monitor. | <span class="study-source-link"><a href="?chapter=25#p356">p. 356</a></span> |
+| Heart failure rarely comes alone | Fewer than 5% of patients have heart failure alone.<br>Most carry 5 to 6 comorbidities. | <span class="study-source-link"><a href="?chapter=25#p352">p. 352</a></span> |
+| Parts of treatment burden | 4 parts: daily tasks, drugs, appointments and procedures. | <span class="study-source-link"><a href="?chapter=25#p355">p. 355</a></span> |
+| Self-management tasks | 3 tasks: medical, emotional and role management.<br>6 competencies support them. | <span class="study-source-link"><a href="?chapter=25#p346">p. 346</a></span> |
+| Stages of behavior change | 5 stages: precontemplation, contemplation, preparation, action and maintenance. | <span class="study-source-link"><a href="?chapter=25#p347">p. 347</a></span> |
+| Models of chronic care | Chronic Care Model: 6 components link community, health system, practice and patients.<br>Whole Health: 4 circles, from the patient out to the community. | <span class="study-source-link"><a href="?chapter=25#p348">p. 348</a>, <a href="?chapter=25#p356">p. 356</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard pp. 345–359</a></p>
 

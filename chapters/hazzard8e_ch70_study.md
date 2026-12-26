@@ -264,7 +264,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Palliative consult on admission | Repeat admission for the same reason within recent months.<br>A complex home or transition, or failure to thrive. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
-| Palliative consult on any day | Pain that needs opioids, or delirium.<br>A death within 12 months that would not surprise you.<br>Later: over 7 days in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
+| Palliative consult on any day | Pain that needs opioids, or delirium.<br>A death within 12 months that would not surprise you.<br>Later: 7 days or more in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1081">p. 1081</a></span> · <span class="exam-chip">2024</span> |
 | Dying patient in Israeli law | Life expectancy of at most 6 months despite treatment.<br>Final stage: several vital systems failing, at most 2 weeks. | <span class="study-source-link">Dying Patient Act 2005</span> |
 | Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
 | Israel: home palliative care | Health funds must run it 24 hours a day.<br>For cancer and end-stage organ failure.<br>Also severe stroke, advanced neurodegeneration and unconsciousness. | <span class="study-source-link">Ministry of Health circular 30/2009</span> |

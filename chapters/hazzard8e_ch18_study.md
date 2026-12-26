@@ -238,21 +238,16 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 8 physicians/year | Average for older adults with one or more chronic conditions; the patient is often the only link | — |
-| 1 in 5 | Medical patients with an adverse event within 3 weeks of discharge | — |
-| More than half | Avoidable postdischarge events due to poor communication between providers. | — |
-| About a third, at least 10% actionable | Patients discharged with pending laboratory tests not passed on. | — |
-| 30%–50% | Patients with medication errors or discrepancies after hospital discharge | — |
-| Nearly half | Early rehospitalizations that better transitional care could avoid (current practice: median 27% judged avoidable in a systematic review, range 5%–79%) | — |
-| Up to 30 days | Hospital discharge orders may direct nursing-facility care | — |
-| 3 sources, 5 steps | Medication reconciliation: history sources, then the reconciliation steps | — |
-| ~1/3 fewer | Rehospitalizations with the Care Transitions Intervention (CTI) and Transitional Care Model (TCM), lasting up to 180 days; 30-day drop in Coordinated-Transitional Care (C-TraC) pilot | — |
-| 50 years | Mean age in the Project Re-Engineered Discharge (RED) trial: fewer emergency visits, no significant effect on rehospitalization | — |
-| 30% | Fewer all-cause hospitalizations at one Interventions to Reduce Acute Care Transfers (INTERACT) site with on-site nurse practitioners | — |
-| About 40% | Higher rehospitalization risk with dementia. | — |
-| More than 80%, and about a third | Older adults with at least one transition, and with four or more, in the last 6 months of life. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What a safe discharge needs | Plan early with patient and caregiver.<br>Teach drugs, follow-up, warning signs and whom to call.<br>Hand over in writing and by voice. | <span class="study-source-link">p. 255, p. 257</span> |
+| Discharge summary gaps | Often missing: code status, diet, warfarin instructions and tests still pending. | <span class="study-source-link">p. 254, p. 256</span> |
+| Medication reconciliation | Use 3 sources: patient and caregiver, past records, community pharmacy and other prescribers.<br>Then list, compare, decide and tell. | <span class="study-source-link"><a href="?chapter=18#p257">p. 257</a></span> |
+| What goes wrong after discharge | 1 in 5 has an adverse event within 3 weeks.<br>30% to 50% have medication errors or discrepancies.<br>About a third leave with pending tests not passed on. |  |
+| Cutting early readmission | Care Transitions Intervention, Transitional Care Model: about one-third fewer.<br>The effect lasts up to 180 days.<br>Avoidable: a median 27.1%, with a range of 5% to 79%. |  |
+| Dementia and the last months | With dementia, the risk of rehospitalization is about 40% higher.<br>In the last 6 months of life, over 80% have at least one transition, and about a third have four or more. |  |
+| INTERACT in nursing homes | At one site with on-site nurse practitioners, hospitalizations fell by 30%. |  |
+| Admission orders | In a nursing facility, hospital orders may direct care for up to 30 days. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
