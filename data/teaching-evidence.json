@@ -468874,20 +468874,6 @@
       "firstSix": "Prevalence and aetiology Secondary mitral regurgitation",
       "sha256": "8e3a81f330774b60c6081b6bfd3fcbcecccb1648a78e6466af26534d6aa7c089"
     },
-    "study/articles/row/1f98b2aa71bac3d581cb@1f98b2aa71bac3d581cb01f015a70190c9b718987b679694f7b5eb374d3d52f8": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "The presence of a single end-stage",
-          "sha256": "520dea80d2a3212a3abc6ec83334cccd42762f24484db9af980e24dec141524e"
-        }
-      ]
-    },
     "study/articles/sentence/a9469bf46615eb355768@a9469bf46615eb355768b28a653612e621e10a8768fef1c7ebb82a6fde2dc1d5": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -469714,20 +469700,6 @@
       "firstSix": "Some may fail to eat food",
       "sha256": "1c419cc924907dd3ab8aefdb772e378b07c0560a9bfdc30b954462e6e60d9377"
     },
-    "study/articles/row/2381379c469c7df0b692@2381379c469c7df0b692e4c23b05aa18e8701a048372d8f14dbe142c48acb2df": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
-          "sha256": "b312c98cf9d4f91fab7b6c02600dc187e076a772ab5a524976fcf13af9962b1d"
-        }
-      ]
-    },
     "study/articles/row/7bab98203ad0b95a3d03@7bab98203ad0b95a3d035ece699e08c9db1f5462e3ca47b4ba35a540b6cfdf0f": {
       "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
       "locator": "PDF p. 2",
@@ -470366,26 +470338,6 @@
       "firstSix": "We recommend as a minimum requirement",
       "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e"
     },
-    "study/articles/row/b83af406369ba703e1fd@b83af406369ba703e1fddc44d6508eb487969f4e33145f57eba83a7d39f2e42e": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
-      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Table 13.2 Framework for considering treatment",
-          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
-        },
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 8",
-          "firstSix": "Multiple means at least three but",
-          "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
-        }
-      ]
-    },
     "study/articles/sentence/5726203785a239b6d36b@5726203785a239b6d36be3294ad1b4d1a7ec4e1421ce0b65ef0af61d7f0fec9e": {
       "source": "guidelines/ADA-2027-S13-older-adults.pdf",
       "locator": "PDF p. 7",
@@ -470423,6 +470375,54 @@
           "locator": "PDF p. 8",
           "firstSix": "Multiple means at least three but",
           "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
+        }
+      ]
+    },
+    "study/articles/row/a973ee50cf1e6602dc15@a973ee50cf1e6602dc154f9f5c5fddcaa14725f2f7438807cb3d1e9eb2f89121": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Table 13.2 Framework for considering treatment",
+          "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107"
+        },
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "Multiple means at least three but",
+          "sha256": "8c1604dcd463ec2081059bd5b73812d581c0baa0147410bc656e39822d65d504"
+        }
+      ]
+    },
+    "study/articles/row/900a560b95c034ec2441@900a560b95c034ec2441c19f70046bd014f2272f03c1fb394ed82c9ed4607b20": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+          "sha256": "b312c98cf9d4f91fab7b6c02600dc187e076a772ab5a524976fcf13af9962b1d"
+        }
+      ]
+    },
+    "study/articles/row/8c23f47b048a7643ece3@8c23f47b048a7643ece35efe7269d796f6a18735fcfe304e89c7c485fefd7fe0": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "3f74921bad0c61fee8b80f95d9a111f182387b4dab919e9ee40b6c3ae46f61b3",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "The presence of a single end-stage",
+          "sha256": "520dea80d2a3212a3abc6ec83334cccd42762f24484db9af980e24dec141524e"
         }
       ]
     }
@@ -502654,7 +502654,7 @@
     },
     "study/articles": {
       "issue": "law-2612/sarticle/articles",
-      "change": "1fbe88e3193c76676a0abfc1071ec8350f612d371f1553618115075e7d8d242a"
+      "change": "2cbe6dd782d04effdd4b9bfd9c9ed4775f5154b494ba75cd2385885ddb8510c0"
     },
     "study/law": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04",
