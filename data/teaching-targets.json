@@ -652,7 +652,7 @@
     "study-target": [
       "49s",
       "full",
-      "finding low muscle mass should prompt reviewing"
+      "low mass with normal function points to malnutrition first"
     ]
   },
   "mcq-26ba0a6e4969ec4edfbd0987": {
@@ -1569,7 +1569,7 @@
     "study-target": [
       "49s",
       "full",
-      "nutritional evidence carries only conditional or weak"
+      "protein 1 0 to 1 2 g kg a day for a healthy old person"
     ]
   },
   "mcq-54d0d6948c269320e9fe7720": {
@@ -7837,7 +7837,7 @@
     "study-target": [
       "49s",
       "full",
-      "estimates mass at the bedside from electrical conductivity"
+      "bia works at the bedside"
     ]
   },
   "mcq-9cfb182152a9ee9ee850f670": {
@@ -8117,7 +8117,7 @@
     "study-target": [
       "49s",
       "full",
-      "gait speed and the short physical performance battery sppb test performance"
+      "sppb of 8 or less gait of 0 8 m s or slower"
     ]
   },
   "mcq-67088690f11bae0070a29f5f": {
@@ -10979,7 +10979,7 @@
     "study-target": [
       "49s",
       "full",
-      "improved mobility first followed by domestic tasks"
+      "is to move better then to manage at home"
     ]
   },
   "mcq-2ce24811e139fa79fc07e5b8": {
@@ -11189,7 +11189,7 @@
     "study-target": [
       "49s",
       "full",
-      "low physical performance grades severity"
+      "sppb of 8 or less gait of 0 8 m s or slower"
     ]
   },
   "mcq-3b7d14ac82ee6f768e65eb80": {
@@ -12792,7 +12792,7 @@
     "study-target": [
       "49s",
       "full",
-      "in healthy older adults"
+      "normal food first with a dietitian"
     ]
   },
   "mcq-574121c3342f4b71645e55b3": {
@@ -12974,7 +12974,7 @@
     "study-target": [
       "49s",
       "full",
-      "allow nearly 3 months for objective gain"
+      "allow close to 3 months before you judge the result"
     ]
   },
   "mcq-421adf780ad350977cfd36db": {
@@ -15144,7 +15144,7 @@
     "study-target": [
       "49s",
       "full",
-      "handgrip measures strength dxa and bioelectrical"
+      "then measure his grip"
     ]
   },
   "mcq-a9e3bdc94d9872a12003666c": {
@@ -15179,7 +15179,7 @@
     "study-target": [
       "49s",
       "full",
-      "a timed protein boost immediately after exercise"
+      "right after exercise seems best"
     ]
   },
   "mcq-fb0f26276f380f11afc951c9": {
@@ -20844,6 +20844,48 @@
       "88s",
       "full",
       "reasonable for a depressed lung cancer patient who eats little"
+    ]
+  },
+  "mcq-31782ec7576d24363ccf2c35": {
+    "study-target": [
+      "49s",
+      "full",
+      "a man of 93 walked with a walker"
+    ]
+  },
+  "mcq-f6ef6ea91e391566fe18e81f": {
+    "study-target": [
+      "49s",
+      "full",
+      "a weak grip together with low lean mass defines sarcopenia"
+    ]
+  },
+  "mcq-a476927383fb7c173d729ef2": {
+    "study-target": [
+      "49s",
+      "full",
+      "dxa and bia measure mass not strength"
+    ]
+  },
+  "mcq-e04066f84a3a95a8b9aab699": {
+    "study-target": [
+      "49s",
+      "full",
+      "the sppb is a test for sarcopenia"
+    ]
+  },
+  "mcq-59f85952926fe582c920abfa": {
+    "study-target": [
+      "49s",
+      "full",
+      "falls in the past year"
+    ]
+  },
+  "mcq-e8a56f26a86525647deb9581": {
+    "study-target": [
+      "49s",
+      "full",
+      "it is the only treatment with a strong recommendation"
     ]
   }
 }
