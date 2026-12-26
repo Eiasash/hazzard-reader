@@ -314,29 +314,17 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| Within 20% | How close to the baseline blood pressure (BP) to stay during surgery. |
-| MAP ≥65 mm Hg | The lowest mean arterial pressure (MAP) to accept. In older patients, particularly with preexisting hypertension, aim well above 65 mm Hg. |
-| SBP ≥100 mm Hg | Minimum intraoperative systolic blood pressure (SBP) | — |
-| ≥10 minutes | Even this short a time with blood pressure below these limits goes with adverse cardiac events. |
-| 50% dose cut | Recommended opioid reduction at age ≥80 years | — |
-| 100× morphine | Relative potency of fentanyl for opioid conversion | — |
-| >4 mg | Dexamethasone dose to especially avoid (steroids are associated with delirium risk) | — |
-| TOF ratio ≥0.9 | Train-of-four (TOF) ratio, measured quantitatively at the adductor pollicis, required before extubation | — |
-| 30%–70% renal | The share of pancuronium that the kidneys excrete unchanged. Avoid it in renal disease, and use cisatracurium. |
-| ≥72 h / ≥36 h | Apixaban hold before a neuraxial block: high dose / low-dose prophylaxis | — |
-| 5–7 days | Clopidogrel hold before a neuraxial block | — |
-| 8–12 hours | Expected duration of regional nerve block | — |
-| ≤30 days | Diagnostic window for delayed neurocognitive recovery | — |
-| >30 days–12 months | Diagnostic window for postoperative neurocognitive disorder | — |
-| 4 mg IV q6h | Ondansetron intravenously (IV) every 6 hours (q6h) for postoperative nausea and vomiting (PONV) | — |
-| 0.5–1 mg q6h | Haloperidol PONV dosing (route unspecified; monitor the electrocardiogram if given IV) | — |
-| 5 mg IV once | Single-dose metoclopramide for postoperative nausea and vomiting | — |
-| GFR <60 mL/min | Glomerular filtration rate (GFR) at which gabapentin dose is reduced | — |
-| Age >75 years | Age at which nonsteroidal anti-inflammatory drug (NSAID) bleeding risk rises | — |
-| ACT 250 seconds | Target activated clotting time (ACT) while the catheter is in the left atrium | — |
-| 90% in LAA | Share of left atrial thrombi in atrial fibrillation that sit in the left atrial appendage (LAA) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Blood pressure during surgery | Stay within 20% of the patient's baseline.<br>Mean arterial pressure at least 65 mmHg.<br>Even 10 minutes with a systolic below 100 mmHg goes with cardiac events. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
+| Opioids | At 80 years and older, cut the dose by 50%.<br>Fentanyl is 100 times as potent as morphine. | <span class="study-source-link"><a href="?chapter=28#p386">p. 386</a></span> |
+| Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
+| Muscle relaxants | Before extubation the twitch ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
+| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>Haloperidol 0.5 to 1 mg every 6 hours. If IV, watch the electrocardiogram.<br>Avoid dexamethasone over 4 mg: delirium. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
+| Pain drugs to watch | Gabapentin: lower the dose when the glomerular filtration rate is under 60 mL/min.<br>Anti-inflammatory drugs: the bleeding risk rises over age 75. | <span class="study-source-link"><a href="?chapter=28#p392">p. 392</a></span> |
+| Cognitive decline after surgery | Up to 30 days: delayed neurocognitive recovery.<br>Then up to 12 months: postoperative neurocognitive disorder. | <span class="study-source-link"><a href="?chapter=28#p389">p. 389</a></span> |
+| Allow Natural Death order | Never suspend it automatically. Discuss it again just before surgery. | <span class="study-source-link"><a href="?chapter=28#p395">p. 395</a></span> |
+| Nerve block duration | A regional block usually lasts 8 to 12 hours. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a>; ESAIC neuromuscular blockade guideline, 2023; American Society of Regional Anesthesia and Pain Medicine (ASRA) guidelines, 2018 and 2026; AGS Beers Criteria, 2023</p>
 
