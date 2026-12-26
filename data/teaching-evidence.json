@@ -228940,12 +228940,6 @@
       "firstSix": "Severity of head injury is defined",
       "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e"
     },
-    "study/63s/row/e29ad09c00d07cf0551a@ffba19f8253423ef3e8511b67cd93cfa3da2f7fe9e60be5166b0c6d9f8af2801": {
-      "source": "Hazzard 8e",
-      "locator": "p. 989",
-      "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
-      "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd"
-    },
     "study/63s/sentence/a1b7a29bbeea29f45945@a1b7a29bbeea29f45945a9dfc290db681a16f83babda1d092e5d7a6ea2d14226": {
       "source": "Hazzard 8e",
       "locator": "p. 987",
@@ -229011,12 +229005,6 @@
       "locator": "section: Biomarkers.",
       "firstSix": "Probable DLB should not be diagnosed",
       "sha256": "edfb1cf446866b3505398bcdc33605dcb2713349a7ab1fccbba6e4b507fb493e"
-    },
-    "study/63s/row/e29ad09c00d07cf0551a@9528c05e3012f1fc0044ed0d3c0d5d70b6b90b6d1ccc6a05e1c6c36ba73c4805": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "The FDG signature of DLB fea",
-      "sha256": "dc8fbf43fc90add598aa1c468d98c60643ca37d9649aed6b1932db8b642768d7"
     },
     "study/63s/row/5ce9fc67ba9180e8d39e@ae23b0c7f57fe29bfec8dbbef050771948f7d40082c91527905e6733759301ee": {
       "source": "Hazzard 8e",
@@ -229149,12 +229137,6 @@
       "locator": "p. 984",
       "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
       "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
-    },
-    "study/63s/row/e29ad09c00d07cf0551a@3e8aba072b35303dd51e507a65e3660b91303bbfe8489e3614f31777b516174d": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "F-fluorodeoxyglucose positron emission tomography FDG-PET scanning",
-      "sha256": "d7fe5a9c3295c419576d2f992a727107482e9800c9586b5ab690b187e2a3331e"
     },
     "study/63s/sentence/415709a3746903c6f471@415709a3746903c6f47103b696f273dc7fc2b39cb060572b1de24e7fe8b5dcba": {
       "source": "Hazzard 8e",
@@ -463756,45 +463738,11 @@
         }
       ]
     },
-    "study/63s/row/ddd301d1b8cff0e25efe@34c6eb51f4439bfe599840be1be0778de25692ee41ba1e54f37cf3dce7e02f8a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Bilateral limb apraxia is common and",
-      "sha256": "f15cf41770cf6d93e1bf1629a1902ca22f9a74c3b6e3be2159dbaba38709b514",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3488",
-          "firstSix": "Patients typically present with asymmetric rigidity",
-          "sha256": "6fbd8c39bd3c2112f0cf6a4278c24d3e353b0272e516617e9f03ffd14f70cf28"
-        }
-      ]
-    },
     "study/63s/sentence/565567c97b8a58b49eb8@565567c97b8a58b49eb84440b5ae53a9fa3deb8851fd49831a2e9f3e1acf29e0": {
       "source": "Hazzard 8e",
       "locator": "p. 862",
       "firstSix": "Such a history should be obtained",
       "sha256": "c0149781388d7409d8c0d45471ae52ff8524d5f5ee0a74525b273f83b7849b25"
-    },
-    "study/63s/sentence/af8d0df65e382bda1e79@af8d0df65e382bda1e796aadd5923d9cb6f4c35d24785b9ffba8984ad9edf4e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 983",
-          "firstSix": "DLB often involves early executive dysfunction",
-          "sha256": "ca457f32a24e236ec475b163afce3f11fcde67e8bf0eaf4aca708ca04f4806eb"
-        },
-        {
-          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
-          "locator": "section: Clinical features.",
-          "firstSix": "The spatial and perceptual difficulties of",
-          "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
-        }
-      ]
     },
     "study/63s/row/dfdedbdc0a0ae0b60fa4@21a18e32862c2d6c96b846f712600b9c19468bc5b06644aa27859369e311b456": {
       "source": "Hazzard 8e",
@@ -464010,26 +463958,6 @@
         }
       ]
     },
-    "study/63s/row/ddd301d1b8cff0e25efe@4bc3687d58a4439d8ed5c65bdb03eed7c61e1caa9d84525de9bf53009f804269": {
-      "source": "Hazzard 8e",
-      "locator": "p. 991",
-      "firstSix": "When parkinsonian features emerge they are",
-      "sha256": "19846e166b4f5c09ca0902c32ef0b2c1da8dee32c2f9b7176f4337d0ad991070",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 991",
-          "firstSix": "Severe upper limb dystonia can result",
-          "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 991",
-          "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
-          "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
-        }
-      ]
-    },
     "study/63s/sentence/da56e63b44e907b89a4b@da56e63b44e907b89a4b2a47ba24522da03efb3291fffa8df35b7f386d33d41c": {
       "source": "Hazzard 8e",
       "locator": "p. 445",
@@ -464131,12 +464059,6 @@
           "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
         }
       ]
-    },
-    "study/63s/sentence/046b326abc5f56697626@046b326abc5f566976265da919b396308047da6d0ed9dd033ff4e7c7dac1301d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 984",
-      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
-      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
     "study/63s/row/335a07b93ef8bd124316@335a07b93ef8bd124316202ab556030d279fbba4a6116325806ab265c1185ac6": {
       "source": "Harrison 22e",
@@ -464381,26 +464303,6 @@
       "locator": "p. 992",
       "firstSix": "While vertical gaze palsy can be",
       "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
-    },
-    "study/63s/row/ddd301d1b8cff0e25efe@d13052753bafe3b8a720d540139a9267cb4a732d1143c397658dec41559dfbef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Focal reflex myoclonus that is typically",
-      "sha256": "5ec9ce0b24e851ac5da2aa59eee76171f42ae3a5cf07e280a617e2b2a8c208cc",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 992",
-          "firstSix": "Concurrent cortical sensory loss is seen",
-          "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 991",
-          "firstSix": "An alien limb phenomenon sometimes occurs",
-          "sha256": "fd113ac1c173419a80c21db3b74831e3aa57779d2ea531cce353418abccb2f21"
-        }
-      ]
     },
     "study/63s/row/dfdedbdc0a0ae0b60fa4@f9076ad2fa14093fee34b54c1d44cc033657d5e9d9bc85754d419ed8422a7c8e": {
       "source": "Hazzard 8e",
@@ -464808,12 +464710,6 @@
         }
       ]
     },
-    "study/63s/row/ddd301d1b8cff0e25efe@d8eabc64b8c657f8e5164563428ae102c44f202d5ef2fb206d1fd77a4e685ba0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Levodopa is beneficial in the minority",
-      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
-    },
     "study/63s/row/3095f508b95be45af816@e38b6388b65fa08f2d8e685dc1f0467ccaf7e17603c5c07228b86cb516f7534a": {
       "source": "Hazzard 8e",
       "locator": "p. 986",
@@ -464865,12 +464761,6 @@
           "sha256": "32c2e1dd076042fadd94cbf4739b0feeaa8aab14a00bba218623e34e8dfb56d2"
         }
       ]
-    },
-    "study/63s/sentence/0e8cd426b3301fb423a9@0e8cd426b3301fb423a94dc4f516e5ec9a8f6d6718e25644cf0e69dfd27b1701": {
-      "source": "Harrison 22e",
-      "locator": "p. 197",
-      "firstSix": "Neuroimaging studies especially MRI help to",
-      "sha256": "0420b7562d0964fcedefe42acd36fc4af88631667eb76594eafb613880635358"
     },
     "study/63s/sentence/4424670690c24e1fce69@4424670690c24e1fce698b9f069bfe277bf42dc2e35402ac8d9a9d7b292f853b": {
       "source": "Harrison 22e",
@@ -465134,20 +465024,6 @@
         }
       ]
     },
-    "study/63s/sentence/f5f5caf51b90ab0b78bc@f5f5caf51b90ab0b78bce6aa8a1af43bb916a13b1a3486d99efc064dc2891ac4": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 994",
-          "firstSix": "Suitable agents for treatment of epilepsy",
-          "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
-        }
-      ]
-    },
     "study/63s/row/adc5b665444e79de68d8@153b3d325cb746f3761af5388166be269a7716d9f238cbb0ad5f127a33c2c755": {
       "source": "Hazzard 8e",
       "locator": "p. 939",
@@ -465355,12 +465231,6 @@
       "locator": "p. 994",
       "firstSix": "A major factor in choosing epilepsy",
       "sha256": "0b8d3ea2815b6d4a7275d96246e49ed9af3c129491437ebbfb151e41979e5176"
-    },
-    "study/63s/sentence/84e5446eb955b1b09528@84e5446eb955b1b0952815db78434c218ba2f15a410fca05618d2e6f0df93272": {
-      "source": "Hazzard 8e",
-      "locator": "p. 983",
-      "firstSix": "Spontaneous parkinsonism is a hallmark feature",
-      "sha256": "df595daabb5cf59e89e846f409888d5e2b56df3a8bd3bc96e89fdc3bd39d0d8f"
     },
     "study/63s/sentence/02b3053f659060261338@02b3053f6590602613380871becfaa2be40f0123268e816a1cd973a5bd50d114": {
       "source": "Hazzard 8e",
@@ -465651,20 +465521,6 @@
       "locator": "p. 984",
       "firstSix": "Symptomatic treatment with levodopa can be",
       "sha256": "87047787f6e8756315c196b35f02a164b1b1f83b6b07ef23dbcd32ef36057aff"
-    },
-    "study/63s/sentence/d4e176d257050a7bf258@d4e176d257050a7bf258471990b839647fb57c62e9427d204e615267cb0dbb7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "Even after recovery from the acute",
-      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 994",
-          "firstSix": "Subdural hematoma is a common complication",
-          "sha256": "d908a7b3ed97c6ab59b23bb6747d00654fdfc7d8853192ba1ed61f9c0b6234c8"
-        }
-      ]
     },
     "study/63s/sentence/e3fcdf20bf327ad53a44@e3fcdf20bf327ad53a446dfd9d57ef7ee45e1078091732588865d9dc5cf96106": {
       "source": "Hazzard 8e",
@@ -466062,12 +465918,6 @@
         }
       ]
     },
-    "study/63s/row/ddd301d1b8cff0e25efe@7ef783aa6b60401003b96d2b034c643edf4605b166ba9038a215ebd66dc12238": {
-      "source": "Hazzard 8e",
-      "locator": "p. 992",
-      "firstSix": "Close evaluation of eye movements will",
-      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
-    },
     "study/63s/row/488339f96a4e98c0fa9f@25d2efd2447d1a8246659fcf2952535c8fd3e7338a8fbb73f5e061fcddb53b18": {
       "source": "Hazzard 8e",
       "locator": "p. 987",
@@ -466093,6 +465943,296 @@
       "locator": "p. 3572",
       "firstSix": "The mass effect of raised intra",
       "sha256": "4c888560433b461f77833577ffac70123f6230f37a8916e14914d856e2b6c3a7"
+    },
+    "study/63s/sentence/b7180813d0279abbff0d@b7180813d0279abbff0db55d70810c3112ee50d8fa85403f5188bfcba320f7d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Amyloid imaging is extremely valuable in",
+      "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
+    },
+    "study/63s/row/039f87f35fa486924310@be5d1fe51bcaaecc585c5ecbb9149bb4fd468faf5103929d06128510856dc509": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Amyloid imaging is extremely valuable in",
+      "sha256": "9cb4ba588007a103da488a13c9786e4202c5e71fc254f73058e3cc2f056bf2ad"
+    },
+    "study/63s/row/fffb59fff5ec4eac064e@73063e6c9893cfab1b19ace35a3aa490481a2b1a662902c731bd51c6dc660166": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Bilateral limb apraxia is common and",
+      "sha256": "f15cf41770cf6d93e1bf1629a1902ca22f9a74c3b6e3be2159dbaba38709b514",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3488",
+          "firstSix": "Patients typically present with asymmetric rigidity",
+          "sha256": "6fbd8c39bd3c2112f0cf6a4278c24d3e353b0272e516617e9f03ffd14f70cf28"
+        }
+      ]
+    },
+    "study/63s/row/fffb59fff5ec4eac064e@4bc3687d58a4439d8ed5c65bdb03eed7c61e1caa9d84525de9bf53009f804269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "When parkinsonian features emerge they are",
+      "sha256": "19846e166b4f5c09ca0902c32ef0b2c1da8dee32c2f9b7176f4337d0ad991070",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "Severe upper limb dystonia can result",
+          "sha256": "acf7d78c383dc061b6e49f63cf39f92a0cd03a44a4d05a47a977169ae5670cde"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "CORTICOBASAL DEGENERATION CBD is a tauopathy",
+          "sha256": "a9a5b6d6abffb2f14eeccb4353fd3889964d7c71f6aa38c22798dc95415e1b28"
+        }
+      ]
+    },
+    "study/63s/row/fffb59fff5ec4eac064e@d13052753bafe3b8a720d540139a9267cb4a732d1143c397658dec41559dfbef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Focal reflex myoclonus that is typically",
+      "sha256": "5ec9ce0b24e851ac5da2aa59eee76171f42ae3a5cf07e280a617e2b2a8c208cc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 992",
+          "firstSix": "Concurrent cortical sensory loss is seen",
+          "sha256": "137ccd3eb1ddd83036c902d60a91ae53e5b62dd3555962b99b6f1912d0d829a7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 991",
+          "firstSix": "An alien limb phenomenon sometimes occurs",
+          "sha256": "fd113ac1c173419a80c21db3b74831e3aa57779d2ea531cce353418abccb2f21"
+        }
+      ]
+    },
+    "study/63s/row/039f87f35fa486924310@ffba19f8253423ef3e8511b67cd93cfa3da2f7fe9e60be5166b0c6d9f8af2801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Both SPECT and FDG-PET demonstrate bilateral",
+      "sha256": "9f8522a9c42c57827d4829c7861817cd972ecb9ddd1c809e43caafae4eb8efcd"
+    },
+    "study/63s/sentence/0b3a2c9bf7cc4516c119@0b3a2c9bf7cc4516c11903069181e41ee1c43f2f7a429d06da899cfb2351d5d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 983",
+          "firstSix": "DLB often involves early executive dysfunction",
+          "sha256": "ca457f32a24e236ec475b163afce3f11fcde67e8bf0eaf4aca708ca04f4806eb"
+        },
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Clinical features.",
+          "firstSix": "The spatial and perceptual difficulties of",
+          "sha256": "6737968197e1380bb6cd77cdfb83b2b6e793ef7b107c2b88854bc554079ddb49"
+        }
+      ]
+    },
+    "study/63s/row/fffb59fff5ec4eac064e@d8eabc64b8c657f8e5164563428ae102c44f202d5ef2fb206d1fd77a4e685ba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Levodopa is beneficial in the minority",
+      "sha256": "4bc8f51afeadf41d6b251415f7631749674d7720ec2484388949c3a890af0cc7"
+    },
+    "study/63s/sentence/3329384b502d29ee2117@3329384b502d29ee211714f9ed45d4e9a21068f4066b64e7bc8911100d563fe6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Mean survival among postmortem confirmed cases",
+      "sha256": "3c534c9424cb1005a10a1eafdb640d4b2e899148c455bee2f64661484eaef6e4"
+    },
+    "study/63s/row/039f87f35fa486924310@9528c05e3012f1fc0044ed0d3c0d5d70b6b90b6d1ccc6a05e1c6c36ba73c4805": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "The FDG signature of DLB fea",
+      "sha256": "dc8fbf43fc90add598aa1c468d98c60643ca37d9649aed6b1932db8b642768d7"
+    },
+    "study/63s/sentence/cd7a578b5a3b1b37c4ca@cd7a578b5a3b1b37c4cad065b072637a97e57ada7b53ac7aa41123b10b96db0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3427",
+      "firstSix": "Enzyme-inducing drugs such as phenytoin carbamazepine",
+      "sha256": "326f9cdd885aa597420023077789feb95781f11cbe32046d0ed846ebf6f7d58a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Suitable agents for treatment of epilepsy",
+          "sha256": "f5fd54c432118ccb73eee12ed2a34853215633e3b205bdc1e59770e1ec511fbe"
+        }
+      ]
+    },
+    "study/63s/row/51e9877949a10b79ed5d@5c6466364d88aacf7776c7bca69f18926f816b1360f2e27c9a8615baae18ecf8": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: Hypopituitarism",
+      "firstSix": "Underactivity of the pituitary gland that",
+      "sha256": "fbf59c80256f9f12c0d03cad9eff10dfeb6ce770fbc86de7281606600acbf75b",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.9.6",
+          "firstSix": "Be aware that any severity of",
+          "sha256": "d76e6b7b845dab665dbc2663c17246f6ac15ab0ce23616ac7763f1edf6b91c36"
+        },
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.9.6",
+          "firstSix": "This may present immediately hours weeks",
+          "sha256": "7e2c87a365defef8d6315a64ad6b5254b89954a85b76e18dc85ed3ee2048beba"
+        }
+      ]
+    },
+    "study/63s/sentence/0629fd6fff9353bb0b03@0629fd6fff9353bb0b03d2acbbffdfc267fc4f810f09d844c32debbc8325dd95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "Spontaneous parkinsonism is a hallmark feature",
+      "sha256": "df595daabb5cf59e89e846f409888d5e2b56df3a8bd3bc96e89fdc3bd39d0d8f",
+      "also": [
+        {
+          "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+          "locator": "section: Parkinsonism.",
+          "firstSix": "Spontaneous parkinsonian features not due to",
+          "sha256": "c28feaba3b7e5d37c7b0e424a2f42d75849630465d01196f2dd44fdc9d7b2aea"
+        }
+      ]
+    },
+    "study/63s/row/039f87f35fa486924310@3e8aba072b35303dd51e507a65e3660b91303bbfe8489e3614f31777b516174d": {
+      "source": "Harrison 22e",
+      "locator": "p. 197",
+      "firstSix": "F-fluorodeoxyglucose positron emission tomography FDG-PET scanning",
+      "sha256": "d7fe5a9c3295c419576d2f992a727107482e9800c9586b5ab690b187e2a3331e"
+    },
+    "study/63s/sentence/f28190c99b43ceb3f6ed@f28190c99b43ceb3f6ed234c9c54847f85e6e12bbebec83c661b3d0ac61c31e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "Even after recovery from the acute",
+      "sha256": "785e5411f78dcb93b96c0642d152b0ff077698198c6826fffbc7e162d4033f12",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 994",
+          "firstSix": "Subdural hematoma is a common complication",
+          "sha256": "d908a7b3ed97c6ab59b23bb6747d00654fdfc7d8853192ba1ed61f9c0b6234c8"
+        },
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.9.6",
+          "firstSix": "Be aware that any severity of",
+          "sha256": "d76e6b7b845dab665dbc2663c17246f6ac15ab0ce23616ac7763f1edf6b91c36"
+        }
+      ]
+    },
+    "study/63s/sentence/a82b444bc7c7e32cc5df@a82b444bc7c7e32cc5df70e08352ca1ca1b5eb721bcb750dc2b60dab34eac315": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+    },
+    "study/63s/sentence/ad2186479e45284b8008@ad2186479e45284b8008051a7b1e856f6a2604b79c61f81ba767743d87746337": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.10.2",
+      "firstSix": "If imaging of the head is",
+      "sha256": "57e17cb899df33b448278501fdc3b28d30f527626c87d69dcc6312f2f75e053d",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.10.4",
+          "firstSix": "In people with pre-injury cognitive impairment",
+          "sha256": "778de5d766b72e9ff30ed20b76d3a1f3620975a63ba46ad40910f9317c828742"
+        },
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.10.9",
+          "firstSix": "Ensure that printed advice for people",
+          "sha256": "b9afa24d6dd8684af37ec7b4903845d5281df5e6f402d81e054f2dff47b4e672"
+        }
+      ]
+    },
+    "study/63s/row/51e9877949a10b79ed5d@f4ea4b071e2a823618891d3647e8ff6ac2f25f9c76cab0bc416628f133b3dbcc": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.9.8",
+      "firstSix": "In people presenting to primary or",
+      "sha256": "066b8264a6fe674fe5fe06c2c0309473bc654d5169e1c9c92c19a7c09daf4406",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+          "locator": "section: 1.9.7",
+          "firstSix": "In people admitted to hospital with",
+          "sha256": "9e47f8743a7588bc39e9701aaca09dc7d01a44b89959cff21f51610d05fb9ad8"
+        }
+      ]
+    },
+    "study/63s/row/fffb59fff5ec4eac064e@7ef783aa6b60401003b96d2b034c643edf4605b166ba9038a215ebd66dc12238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Close evaluation of eye movements will",
+      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
+    },
+    "study/63s/sentence/7cbc135edde5b1cf8b97@7cbc135edde5b1cf8b971cff49dac315afc367ff1e11886d1b8503777c8c2ed9": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1"
+    },
+    "study/63s/sentence/46bfb406e00d3e8e265a@46bfb406e00d3e8e265ae48cd731c1a25df50fb976090a304f97704a5cf135e2": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "רקע מניעה ראשונית של תאונות דרכים",
+      "sha256": "0f2dece19481fcb52114b81a0dac3033446beff4380110c04558e54d9bd5d5e7",
+      "also": [
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "1 כ ח תמוז תשפ ג",
+          "sha256": "cf81bf56f017f1ac7b44c9174baabedc35526117eec1b34dc8da6c35eebd3ece"
+        },
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "דיווח ל מכון הרפואי לבטיחות בדרכים",
+          "sha256": "c475980746130a031cbe590207b01a5d219dd210b621e2794679fcd6a339ea71"
+        }
+      ]
+    },
+    "study/63s/sentence/14a9218161657632638f@14a9218161657632638f9c7558edb22f8253e5db0d6dc377e1c5e6042ca2ab2e": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "במידה והחליט הרופא על הצורך ב",
+      "sha256": "a8c9111c924976383e58f47617a115913e0e30774c89cc2f300299c8dae89534",
+      "also": [
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "יש לתעד ברשומה הרפואית את מתן",
+          "sha256": "4431fb4142af1a2b38e4206a724fba839ea2ee3ffbdac67fb28c25c712aa8640"
+        },
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "הודעת הרופא הסבור שיש צורך בבדיקה",
+          "sha256": "01cc6b9b9032c41f93defe0102c6a714b1051d4ca1ee0e3322ae311996a48f91"
+        }
+      ]
+    },
+    "study/63s/sentence/1c8aeffbf2b4aaf02461@1c8aeffbf2b4aaf02461a8d276ea8305e15b12b80ecf4021108932ad335a116c": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "נדרש דיווח ר ק כאשר קיימת",
+      "sha256": "31a4957b2d9cc8ef1d2b457d25ee9eb5a7bd8acf90b455d6fbc29d98cd83b5b1",
+      "also": [
+        {
+          "source": "required-reading/10Redefiningtheobligation.pdf",
+          "locator": "PDF p. 1",
+          "firstSix": "העקרון המנח ה לצורך בדיווח בא",
+          "sha256": "3c4a91167a9298f451054fa5c310a44580c6502e078ba654a15b929836300503"
+        }
+      ]
     }
   },
   "corrections": {
@@ -497938,7 +498078,7 @@
     },
     "study/63s": {
       "issue": "law-2612/s63/63s",
-      "change": "c3eed245164139660116f7068e21655171a68bcc77772b14102515157ef64d60"
+      "change": "c5d78d0359ccb7e957ba5b9fed760a9cf2d954948800a3a5c098868cf49069f5"
     },
     "study/65s": {
       "issue": "lost-facts-2612/65s",
