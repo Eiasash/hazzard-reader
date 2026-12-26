@@ -395207,108 +395207,6 @@
       "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
       "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
     },
-    "study/36s/row/b6ae044534df5f4ed9ef@49740e1c9865fa178cf0338d5c1c44d36331b28d61100aa52122ed4e333dcd9f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 539",
-      "firstSix": "Indications for urgent gynecologic consultation include",
-      "sha256": "81dbee8a627eaaa5063b5c80257126a33adb50199829078f6d7d14bc770087a1"
-    },
-    "study/36s/row/b6ae044534df5f4ed9ef@dd967f85e6fb646b88b31b141640843c430582f54fc772bc615472e63f959e8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 539",
-      "firstSix": "If an asymptomatic simple cyst is",
-      "sha256": "82be566fa0de14288ce9060211d1229dc481e2b00571f1f5d5c9311808fb019e"
-    },
-    "study/48s/row/f0b84153a4ad3bfffa1e@9cdc31062247d6b058c0c12cd58c004adbfe38750db6dc6c02dc8b4779653f1d": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "לדווח לפקידת סעד ולא לשחרר עד",
-      "sha256": "cdb6224fb564d569a0d93b53ee6af7e8c5df26125ef987bd7edc2a3106e88b6d"
-    },
-    "study/48s/row/f0b84153a4ad3bfffa1e@1a20cb224f67c87c8f305e999e747744f604afc985ff314250753b3b6fcfe4fd": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 26",
-      "firstSix": "לדווח לפקידת סעד ולא לשחרר עד",
-      "sha256": "cdb6224fb564d569a0d93b53ee6af7e8c5df26125ef987bd7edc2a3106e88b6d"
-    },
-    "study/48s/row/f0b84153a4ad3bfffa1e@52c13a76f87ba069d701e04c59c15e343dfaa3f60cc56b1d8cac215ef6bc6e0c": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
-    },
-    "study/48s/row/f0b84153a4ad3bfffa1e@f3bc32b622085d3ee28c53cc1dfa9405608f95f624a9ecb895b72cd8bc8e8309": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "המטופל זקוק לאשפוז לפחות ל 24",
-      "sha256": "010d49240d07d40ead73b50a8d1696d7f703c4f3b45f7ceba1dd089440f9cb9a"
-    },
-    "study/2s/row/f4dc93f82cfc0c4d1907@90580db71bbfa95e733c8dbe7bafa29210e843c6065914f64115d92c058aa7da": {
-      "source": "subspecialty/2020_paper.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "30 מהקשישים בישראל רשומים במחלקות לשירותים",
-      "sha256": "5d69aeaec1b01fac9bea3e95585bc833a86e3e1985969a7b130f950e5de9b4c9"
-    },
-    "study/37s/row/d6c78aae5d2228681f8e@10f2fbd5e6ca65aa78cda78545352f33b39136f4ebbcbb6d4e5b38d0b3265fb1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 552",
-      "firstSix": "As per the Endocrine Society clinical",
-      "sha256": "8b84a78a95adc7388843f9b441be88c46bc49d1b6ef050f0ffd183ec76bd23a7"
-    },
-    "study/37s/row/d6c78aae5d2228681f8e@093ec57805a2cb71fadbe433fa1da19ed31532cbc6d635b985e7ff00f5d08f4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 551",
-      "firstSix": "Conversely in the European Male Ageing",
-      "sha256": "bd229f8c92eff93814ecfc25e33168800e655859bb5b2e77b43780e43b72bb03"
-    },
-    "study/37s/row/a614ecb128c1be5d083a@50d02683ddd61277886087ba7b52a936f251ebc6782176e5fb5f1506b95b81cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 552",
-      "firstSix": "PDE-5 inhibitors have some vasodilatory activity",
-      "sha256": "242738873e64476df87d5f3d15dd1e2943e3a3e350fed0ea365e313d0cae30cf"
-    },
-    "study/37s/row/a614ecb128c1be5d083a@88599e7aa27f319a70bd854072b736af9ea720e79867c874fb74c77b5c9ffebd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 552",
-      "firstSix": "Men with LUTS/BPH who are taking",
-      "sha256": "4625f34cb57a187887abe57a76dd3c650d6fd436cbfd4057f3539d1d0188a5e6"
-    },
-    "study/37s/row/a614ecb128c1be5d083a@1f88b7de92c847b6692be6111067b7f3dc7f24b70bdf9483c735cd469f495c01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 551",
-      "firstSix": "The most common first-line therapy of",
-      "sha256": "4444fd02a4d71e75f4605ba4320dab0563a3f3453147d93037a7f460d99d65d6"
-    },
-    "study/37s/row/d6c78aae5d2228681f8e@5c42f7d7d5526643fed18ba41ea8cfe128077f833c4dbfa05e0a6b9dcff56f01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 553",
-      "firstSix": "This was a large multi-center doubleblind",
-      "sha256": "cfab55f00061a0dfbda2dae89d348d3a54d853cb66e1b504889c625ba9bb5c27"
-    },
-    "study/24s/row/e868c432a97c960025c4@fd3a113bacc58ec26b22566bd3bac4ee7823a0de38b0aa04f70e5af4ed63e354": {
-      "source": "Hazzard 8e",
-      "locator": "p. 334",
-      "firstSix": "The most effective preparations appear to",
-      "sha256": "2593c8d2398c4726394031a9150133695909521b9c1bdaeeb8d01bdc5c493f4a"
-    },
-    "study/24s/row/e868c432a97c960025c4@b17a056e459b6f9cf861159b1580e1bb34362c71f787a267a25e4a61f1e88ce0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 332",
-      "firstSix": "The recent Omega-3 Fatty Acids in",
-      "sha256": "f421de181688933ff66190e5caa4a8889e76b92003b3d78d46ce96bbb4470dcf"
-    },
-    "study/24s/row/e868c432a97c960025c4@90d0c6151b5c35f12ce2d8f5fd6a799e2fe22285d1dd696f47c7971fd28b1b91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 332",
-      "firstSix": "There is mixed evidence regarding vitamin",
-      "sha256": "02beb7c7bdd662a5234dbdef354daeb86d9dd604a34fd2d06e88cb742e271ee0"
-    },
-    "study/24s/row/e868c432a97c960025c4@81bbeaf3175cf44df2f03b3347b846b90da075e243a931fa220de353738ef397": {
-      "source": "guidelines/ESC-EAS-2025-dyslipidaemias-focused-update.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Contributor either withdrew or was engaged",
-      "sha256": "4a7a228498771d34af8436a03e961d09aa0708b5bf115aae97bf8d62b9b0869f"
-    },
     "question/mcq-0122d91a2660bd30819dca8b/opening@586dd9cd6211e9c9165fb5a8976496af0a2d95cfb0094a483853baf2390e1bb6": {
       "source": "Hazzard 8e",
       "locator": "p. 458",
@@ -398290,12 +398188,6 @@
       "locator": "section: Summary of guideline recommendations and good practice points",
       "firstSix": "F Oxygen therapy for specific conditions",
       "sha256": "01466f4bb8f0a1c3ef921ea5812106a2f98801f1ffce8698ae38dd99e0334a3c"
-    },
-    "question/mcq-627ff19f2b46bf76ced241ee/opening@18fac3f56f4697facfe71129713f081b9db016f32f4c3c4273b4ce567ae443e6": {
-      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "על אחד מהקריטריונים Kidney Disease Improving",
-      "sha256": "52329a96eb1d7cabda374e93327d67015b354461af6884f65253ef98aca2bd27"
     },
     "question/mcq-627ff19f2b46bf76ced241ee/opening@57ccf26d707dd0aed0601956c539a4c80540f90b53a8d0a38511032164f4abc4": {
       "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
@@ -419910,122 +419802,128 @@
     "study/7s/sentence/da0ffa14ab031dca7431@da0ffa14ab031dca74314cdfb8e27df358d63ff383774be4e33cb88205d26202": {
       "source": "Hazzard 8e",
       "locator": "p. 112",
-      "firstSix": "If surgery might be contemplated then",
-      "sha256": "fc5db12302edc9ec8279ff15ba6b179e3763743196bbf5b23434751bbcba6c76"
+      "firstSix": "A carotid Doppler ultrasound is ordered",
+      "sha256": "b6ab5695031c8e904dd4da0a31dabddc5e9726c6b0b7d5409f8d8a25457d179c"
     },
     "study/7s/sentence/40e390d7f83050c85c46@40e390d7f83050c85c46880d34a394dacc22545d1cf970dacec8b50c9772aedc": {
       "source": "Hazzard 8e",
       "locator": "p. 110",
-      "firstSix": "Ultimately good decision making involves elicitation",
-      "sha256": "b5d7a357d4b9d1e3ff694041f14714573925a6a48ddef73d73a2a74624196009"
+      "firstSix": "Generally the primary goal of medical",
+      "sha256": "cedfcf9f827cf43a321634c78b930095c3e94791972c4a9ad8983f56a0f6baec"
     },
     "study/7s/sentence/30afabadef91bdc4d1de@30afabadef91bdc4d1de37e2ed67138285d7a89504c1c46b8665ffc0034ced65": {
       "source": "Hazzard 8e",
       "locator": "p. 114",
-      "firstSix": "Throughout an individual's journey of living",
-      "sha256": "190b4c79909aef5a64d8a1c1b0062185ca46918ec45f86488d34412bec0794b8"
+      "firstSix": "Each concept can be discussed individually",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18"
     },
     "study/17s/sentence/9601d699f81e1e60870d@9601d699f81e1e60870dde3cfe5143e53fac76b6bf9ddf54be0bc6b9182d9f35": {
       "source": "Hazzard 8e",
       "locator": "p. 243",
-      "firstSix": "Figure 17-1 arrays the services and",
-      "sha256": "509e35555d1c003f7328e7c39fbf8ff98264bb4badc1efe25f07451b7fc07fb5"
+      "firstSix": "We discuss the current evidence by",
+      "sha256": "971e12ea36c241145607311957edb1897e084a787a9a2cf75d290309374d4181"
     },
     "study/17s/sentence/0fac35e798572c76efb9@0fac35e798572c76efb9054185dbc847cad8f190092083f323768cdae4bb44da": {
       "source": "Hazzard 8e",
-      "locator": "p. 244",
-      "firstSix": "TABLE 17-2 EVIDENCE FOR EFFECTIVENESS OF",
-      "sha256": "ea644fbb4dd38993680804da49d387c03317c1fe64c469597291bb77c0780762"
+      "locator": "p. 243",
+      "firstSix": "Systematic reviews demonstrate reductions in emergency",
+      "sha256": "9fb0c84d680cd03a54f0c04e7f92125cdb8ace09119a4333c227609f5b38e890"
     },
     "study/17s/sentence/3ab11407a9a2bbf3dce3@3ab11407a9a2bbf3dce384dddaa24e26925a1ca59092d47bb57a1c098acd4b6e": {
       "source": "Hazzard 8e",
       "locator": "p. 240",
-      "firstSix": "Adult day care generally includes transportation",
-      "sha256": "dd899ef0e0ac7fee66c3f571112a0eb521e1fe9c094e8014270b47fbf2cc6de7"
+      "firstSix": "Social Supervised congregate activities 1 7d/wk",
+      "sha256": "e46b68baab14a84cbe85955df097f182ecf4ada2a38c34a6bfd8b0d50b0be3fd"
     },
     "study/21s/sentence/92a83318f0fdebc2c7ba@92a83318f0fdebc2c7bacd7fb4a6c494dd70548b71bddb5076eade17bffa9051": {
       "source": "Hazzard 8e",
       "locator": "p. 298",
-      "firstSix": "A first step in meeting their",
-      "sha256": "7d920224d686bda7c026b35554d6cccbb14b91cb26b9ec8fa066513ae90b605b"
+      "firstSix": "Overall 27 of caregivers had used",
+      "sha256": "5b95049c066b2188788341bb66fabb61af262508d3795884126308f400ab3742"
     },
     "study/21s/sentence/303fe7821d68b24e5395@303fe7821d68b24e539534024627e2cbe94ad5c1248ff7787868dfacd517716f": {
       "source": "Hazzard 8e",
-      "locator": "p. 287",
-      "firstSix": "Likewise the 18 who had been",
-      "sha256": "a7450406c1807cce7384fa76d2b962bd934719b45672dc6617b24d685ad69b90"
+      "locator": "p. 288",
+      "firstSix": "A CMR is an in-person telephone",
+      "sha256": "2a6aea37f2c939f16239f1a293bd4b69ac4dd2dedad043b476170236571d215c"
     },
     "study/21s/sentence/4a3c3a6d34d74db3fdd6@4a3c3a6d34d74db3fdd60d1dc8d6b464e20912b51c59ccd672dac1375b74b54b": {
       "source": "Hazzard 8e",
       "locator": "p. 294",
-      "firstSix": "Clinicians and patients should discuss the",
-      "sha256": "a7e686a37c829213761b577e1a87f41264da2f65e2aebffd6c43605a683a0c81"
+      "firstSix": "These poll results could help hospitals",
+      "sha256": "36b3953b253bb55b2ee6d7939c13c193feefe05ef0022158a48979b571e80550"
     },
     "study/26s/row/3bc4387c1ee6e132a570@695798212d487c47492fbed108f826cf53adc9036341e5586287c6ef5125d9ba": {
       "source": "Hazzard 8e",
       "locator": "p. 365",
-      "firstSix": "Among the basic questions to be",
-      "sha256": "ec6966c5ff3f6ddad54942df18c622baa1252ca45d8ed617177fc96cafa742f3"
+      "firstSix": "A patient's present cognitive and emotional",
+      "sha256": "160bf5c1cdda83afbbdebf30f266086ff906e83849aef648261608444111b936"
     },
     "study/26s/sentence/8a7817a6e914f52fc102@8a7817a6e914f52fc102e53d22140828deae39bcbf74997d6ed61fb558434f36": {
-      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md",
-      "locator": "section: נשימה",
-      "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
-      "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5"
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "בן68 פיברוזיס ראתי עם שימוש קבוע",
+      "sha256": "75e3640be89a2c7db266ee00ff5571cb62c533c43614bb767be21088fb42bf41"
     },
     "study/28s/sentence/87e62bd90d842343c556@87e62bd90d842343c556490a26f5de90de3cb9b0b0a056fe3b6d3895e15d9417": {
       "source": "Hazzard 8e",
-      "locator": "p. 384",
-      "firstSix": "While there is no recommended pharmaceutical",
-      "sha256": "0802fd9ab479c150ce20cf9798e51287cf6dcb9f784337c6bae3feb510ba1190"
+      "locator": "p. 391",
+      "firstSix": "TABLE 28-3 SUMMARY OF POD REDUCING",
+      "sha256": "66934dee0d163ce22ac6d543f5ea56bc1f7698b517b7a9fd207b07f21caa47c3"
     },
     "study/30s/sentence/f4538dc2e56008723790@f4538dc2e56008723790c97bbabac9d9e67a46a70a8147769e460768a752afd8": {
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
       "locator": "PDF p. 1",
-      "firstSix": "Careful hand-feeding for patients with severe",
-      "sha256": "5fb917f7f15b0d3a0aeafe6da70ac9dc312dcc2ed204cb8ea0a7025241add0bf"
+      "firstSix": "Don't recommend percutaneous feeding tubes in",
+      "sha256": "ba490f939e75ddf3423c1418f8f047141004a3906e105ef6cdd8fb525da8d00d"
     },
     "study/30s/sentence/8fe643b177cc3a1044c8@8fe643b177cc3a1044c8ab875a35bc943439103dd171a44aed9e52ba2250bd51": {
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "Careful hand-feeding for patients with severe",
-      "sha256": "5fb917f7f15b0d3a0aeafe6da70ac9dc312dcc2ed204cb8ea0a7025241add0bf"
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Oxandrolone a synthetic testosterone derivative with",
+      "sha256": "ca363db6623d53950637c2a9b114a229abe317455400494fac2196ad7199928e"
     },
     "study/36s/row/43c2c0561ddf5fa5772a@4530e4b39c084ce9fe85ad668826f0e47eafa8234f21012c57395c6a4bbfe82a": {
-      "source": "Hazzard 8e",
+      "firstSix": "ACOG states that endometrial sampling may",
       "locator": "p. 539",
-      "firstSix": "However biopsy for tissue diagnosis is",
-      "sha256": "69bb695e07c9af8a03915ea9a834686f9a676b099f4257481f83b0dcd72d9bc4"
+      "sha256": "7b79aeecb70d48500521f638479d1f20da5fe77f22395820259bc5091fa7818f",
+      "source": "Hazzard 8e"
     },
     "study/36s/row/61b11bcfc4f358e3f27f@226232b116f8d4e0219c1a30ec88ed420ab37a0ce9213ea12ab47415d537fe7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 540",
-      "firstSix": "HORMONES Menopause Menopause is defined as",
-      "sha256": "a34b1bd09680ca79e943b907057cc72d744b9f1462c17571fad438c3cae34271"
+      "source": "guidelines/vanderMeijden-2022-JEADV-2021-European-guideline-vulval-conditions-fulltext.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Topical tacrolimus 0.03 ointment appears to",
+      "sha256": "68f5224ecf94aa3c8bf02c7b6b7f58e6852549ae46b252057dd69449953d1067"
     },
     "study/37s/sentence/92d861891c5d2aa2f530@92d861891c5d2aa2f5309d43812bc0a9d00628d41bf585b618c6da37751babfe": {
       "source": "Hazzard 8e",
       "locator": "p. 550",
-      "firstSix": "Sometimes ED is the first symptom",
-      "sha256": "1fab094b8085e27a96efbaa8ec482c271b68ac6be5c1ed8e63ad6cb75670babf"
+      "firstSix": "It is recommended that men under",
+      "sha256": "ddfef888681de3b891149d2a367d224d7620b5fa7ab6167e7ae2a00b6b737443"
     },
     "study/37s/sentence/d64ba48826061e8ec841@d64ba48826061e8ec841fac6e9fa6b42de493d5ba6ebef6912af62fe485cc6ff": {
       "source": "Hazzard 8e",
       "locator": "p. 553",
-      "firstSix": "In this meta-analysis compared to placebo",
-      "sha256": "7141f7894b2dd0fcc4e23339c442b43d03346f27bcdd6e7d8b3390b095427335"
+      "firstSix": "Of the 459 men with low",
+      "sha256": "2259420bb825b8f27e7d02db4459e29307b08a9679fa685861fc29c94236cfda"
     },
     "study/48s/sentence/a730980c2669eabc2af8@a730980c2669eabc2af8f06edc22873a63a46761ed14b6aaf20af4f281cb0109": {
       "source": "Hazzard 8e",
-      "locator": "p. 720",
-      "firstSix": "The most consistent findings relate to",
-      "sha256": "b6bd975a49841ec2aa60401aaf665717ac273a4e13e8b4fc7b3d60b511f7dddf"
+      "locator": "p. 721",
+      "firstSix": "Studies suggest that women represent two-thirds",
+      "sha256": "a12f7725eef6c0d080bd6524a463a3a541b42ad37b01a7d3243230152be60069"
     },
     "study/48s/sentence/98ccf58033d84dc218b0@98ccf58033d84dc218b0fbd635b864a4574e8b306ac0899f2becf2e9c641d052": {
       "source": "Hazzard 8e",
       "locator": "p. 722",
-      "firstSix": "Examples include chronic diseases that frequently",
-      "sha256": "7cb905cf57f542765ebaf379ed62a89637b148e3b105f96a8c2db14421f33af1"
+      "firstSix": "One study showed that in comparison",
+      "sha256": "da23cce42318887039f45295f07258309fd6ebcc67cfdd00eef966dd16f1b430"
+    },
+    "question/mcq-627ff19f2b46bf76ced241ee/opening@e7a47fab8074190fbd735a274d997f5953c85ab2d8cf32662faca1e5b2778a13": {
+      "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "על אחד מהקריטריונים Kidney Disease Improving",
+      "sha256": "52329a96eb1d7cabda374e93327d67015b354461af6884f65253ef98aca2bd27"
     }
   },
   "corrections": {
@@ -431719,7 +431617,7 @@
     },
     "question/mcq-627ff19f2b46bf76ced241ee": {
       "issue": "explanation-contrast",
-      "change": "3a5b1bad6eb7fbe6825eb84f2028a63813ec6d6d1ff95be9258e088259ddf161"
+      "change": "0571c450cc77edb96abcb3cbecbb484461d9101679eab9b32473f157797fa883"
     },
     "question/mcq-628243869b61e797288d9b73": {
       "issue": "explanation-contrast",
@@ -452655,43 +452553,43 @@
     },
     "study/22s": {
       "issue": "revision-2612/r7/22s",
-      "change": "591f5196a1a2fc13f0223c6d536b1797a0614ff1056bcc8f4f64d8726ba7c482"
+      "change": "a5ad1ac6c0691f46c4231475a9c5a91d948ee51603902cf9b01512a2ac333f01"
     },
     "study/24s": {
       "issue": "revision-2612/r12/24s",
-      "change": "110d0a5281e88dffc1642f7d875c1b0d71d63274d9874770c07f3a17ffe119a7"
+      "change": "37917c2c583c623309a75dc1511cc6bb25b3f7ba98dcac3046c29d32b0e09083"
     },
     "study/2s": {
       "issue": "revision-2612/r13/2s",
-      "change": "cf2d039989a5021cb1de87862a2aa97c7e9ac8ce7a35781a5a1ded3440af3269"
+      "change": "acec74ae8741e6ef1c73c969f4614f5ee3f0c3a4b52e051ea8fa22a4157b9ad1"
     },
     "study/30s": {
       "issue": "revision-2612/r7/30s",
-      "change": "d2e6eeb280eaa1960bbb36ff74286eaa1e4892614c1be5435a56070f7122cd84"
+      "change": "d34cc49c075f2219149f2604223b4f37944e8b8dea32ecc172d1e3fddd9b768b"
     },
     "study/32s": {
       "issue": "revision-2612/r11/32s",
-      "change": "2b82d28b1254cfd4de1e4a218045f728619df78c2e484d19122fe205c183e2e2"
+      "change": "27782f6a2c7bf698c269fc7debd98624b57d275a3afeb86e38e9bbbf9dc8464a"
     },
     "study/36s": {
       "issue": "revision-2612/r13/36s",
-      "change": "60b5f93d81bada8efe5ced5c6bd28d63cf49619b33bdb04f633bbcb0a350c1e8"
+      "change": "c7392d7d77321b2c6c8903f5b4ef2b6e888a4fa922e874d6998ab820b8f77db7"
     },
     "study/37s": {
       "issue": "revision-2612/r13/37s",
-      "change": "acf93f08ebe876dd780d790ab86ca2bb0a3e145c4c6c36140d75447c4b4f5a8f"
+      "change": "063395c3e34ed84072295b12022658f4e73b86ade9faa725dfeb07e623b8f03d"
     },
     "study/48s": {
       "issue": "revision-2612/r13/48s",
-      "change": "694cf2ae4d8a8296a859e57c21b8b5d4aa31d13aa612dc2c56c7b708040a4139"
+      "change": "0aa80ac09d24331ede122b831097fc5e189bac5fff119c8d9ccd39e48be915df"
     },
     "study/8s": {
       "issue": "revision-2612/r10/8s",
-      "change": "e1b573c1416aece5e3965223af07c17b023938a9138020299869db4328e77687"
+      "change": "354e8b72aa6c57e0a0fd0f7673a3ef51dd9645c5663fd56d39d9a79fcbfa4bcb"
     },
     "study/91s": {
       "issue": "revision-2612/r12/91s",
-      "change": "4a130dea02c1202b4d20266b01d1474d5fa1b3261dc62d08bfc906ce500e8ef1"
+      "change": "4325e8c194749c83a8f692acf78c21243d50844a8e29e3073df641fa45bf2c96"
     }
   }
 }

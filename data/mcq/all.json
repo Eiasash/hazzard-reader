@@ -78560,7 +78560,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Keep metformin withheld because kidney function has worsened since contrast exposure. Her creatinine rose by 0.6 mg/dL in two days, meeting an acute kidney injury criterion.**\n\n**A. Withhold it until kidney function recovers.** Her creatinine rise meets the definition of acute kidney injury. Metformin could accumulate and cause lactic acidosis, so it stays off until recovery.\n**B. Resume it at a reduced dose.** A reduced dose suits a stable eGFR between 30 and 45. It would be right if creatinine were still 1.2 mg/dL.\n**C. Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged. Her creatinine has risen.\n**D. Switch permanently to linagliptin.** A permanent change fits an eGFR that stays below 30. It would be right if her kidney function had not recovered after three months.\n\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8.",
+    "explanation": "**Keep metformin withheld because kidney function has worsened since contrast exposure. A creatinine rise of 0.3 mg/dL or more means acute kidney injury.**\n\n**A. Withhold it until kidney function recovers.** Her creatinine rise meets the definition of acute kidney injury. Metformin could accumulate and cause lactic acidosis, so it stays off until recovery.\n**B. Resume it at a reduced dose.** A reduced dose suits a stable eGFR between 30 and 45. It would be right if creatinine were still 1.2 mg/dL.\n**C. Resume it at the previous dose.** The previous dose can restart 48 hours after contrast if kidney function is unchanged. Her creatinine has risen.\n**D. Switch permanently to linagliptin.** A permanent change fits an eGFR that stays below 30. It would be right if her kidney function had not recovered after three months.\n\nTrap: Elapsed time alone cannot justify resuming metformin at a reduced dose, so recheck whether renal function has recovered.\n\nReference · Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8.",
     "ref": "Hazzard 8e, Ch. 99, p. 1576 and Israeli Medical Association, Iodinated Contrast in Kidney Disease, May 2023, pp. 5 and 8",
     "images": [],
     "topic": 8,
@@ -78609,7 +78609,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Keep metformin withheld because kidney function has worsened since contrast exposure. Her creatinine rose by 0.6 mg/dL in two days, meeting an acute kidney injury criterion.**\n"
+        "text": "**Keep metformin withheld because kidney function has worsened since contrast exposure. A creatinine rise of 0.3 mg/dL or more means acute kidney injury.**\n"
       },
       {
         "options": [
