@@ -10,18 +10,18 @@ The table grades each risk factor by the strength of the evidence from prospecti
 
 **Risk factors for falls, strongest first**
 
-| The patient has | Evidence | What to know |
+| Evidence | The patient has | What to know |
 | --- | --- | --- |
-| Advanced age<br>A history of falls<br>Limits in daily activities<br>Dementia or impaired cognition<br>Stroke<br>Parkinson disease | **Strong** | Multiple sclerosis raises the risk too, but is not graded. Impaired cognition and incontinence matter even more in care homes. |
-| Depression<br>Fear of falling<br>A psychoactive drug<br>Four or more drugs | **Strong** | Depression and the antidepressant that treats it each count. |
-| Muscle weakness<br>Poor reaction time<br>Impaired gait and mobility<br>Difficulty standing up, transferring, leaning or reaching<br>Slow voluntary stepping, or poor recovery after a push | **Strong** | Unsteadiness in quiet standing has only moderate evidence. |
-| Reduced peripheral sensation<br>Reduced visual contrast sensitivity | **Strong** | Diabetes counts through neuropathy, and vitamin B12 deficiency through lost position sense. |
-| Female sex<br>Living alone<br>Inactivity<br>Incontinence | **Moderate** | Living alone is most likely confounded by sex and age. |
-| Acute illness<br>Arthritis or foot problems<br>Dizziness<br>Reduced acuity or visual field loss<br>An antihypertensive just started or changed in dose | **Moderate** | Dizziness has stronger evidence than vestibular disorders. |
-| Orthostatic hypotension<br>Vestibular disorders or reduced vestibular function | **Weak** | Community studies did not find them strong. Orthostatic hypotension may still matter in Parkinson disease. |
-| Home hazards<br>Poor footwear<br>Unsuitable glasses | **Weak** | Hazards outside the home have little or no evidence. |
-| Alcohol | **Little or none** | Large cohorts found no link, perhaps because heavy drinkers underreport or decline to join. |
-| NSAIDs | **Little or none** | The most comprehensive review found no increase after adjustment. |
+| **Strong** | Advanced age<br>A history of falls<br>Limits in daily activities<br>Dementia or impaired cognition<br>Stroke<br>Parkinson disease | Multiple sclerosis raises the risk too, but is not graded. Impaired cognition and incontinence matter even more in care homes. |
+| **Strong** | Depression<br>Fear of falling<br>A psychoactive drug<br>Four or more drugs | Depression and the antidepressant that treats it each count. |
+| **Strong** | Muscle weakness<br>Poor reaction time<br>Impaired gait and mobility<br>Difficulty standing up, transferring, leaning or reaching<br>Slow voluntary stepping, or poor recovery after a push | Unsteadiness in quiet standing has only moderate evidence. |
+| **Strong** | Reduced peripheral sensation<br>Reduced visual contrast sensitivity | Diabetes counts through neuropathy, and vitamin B12 deficiency through lost position sense. |
+| **Moderate** | Female sex<br>Living alone<br>Inactivity<br>Incontinence | Living alone is most likely confounded by sex and age. |
+| **Moderate** | Acute illness<br>Arthritis or foot problems<br>Dizziness<br>Reduced acuity or visual field loss<br>An antihypertensive just started or changed in dose | Dizziness has stronger evidence than vestibular disorders. |
+| **Weak** | Orthostatic hypotension<br>Vestibular disorders or reduced vestibular function | Community studies did not find them strong. Orthostatic hypotension may still matter in Parkinson disease. |
+| **Weak** | Home hazards<br>Poor footwear<br>Unsuitable glasses | Hazards outside the home have little or no evidence. |
+| **Little or none** | Alcohol | Large cohorts found no link, perhaps because heavy drinkers underreport or decline to join. |
+| **Little or none** | NSAIDs | The most comprehensive review found no increase after adjustment. |
 
 **Exam:** A **carotid bruit** or carotid stenosis is not in the table: it is not a proven strong risk factor.
 

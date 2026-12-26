@@ -418462,39 +418462,11 @@
       "firstSix": "OH is defined as a sustained",
       "sha256": "27d35c724a9efc4d72be57f6c9badff06bbc96c73f42e1860595cb5d371af4c7"
     },
-    "study/43s/row/e41fa1d6461983fc23e2@e41fa1d6461983fc23e2f471f461aa23ef0d40c1482fd6cd1427983a910c1f16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 636",
-          "firstSix": "These findings also need to be",
-          "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
-        }
-      ]
-    },
     "study/43s/sentence/eb396170aa70081c00c1@eb396170aa70081c00c17877840445b4d6c2c03ff260adbb5c7c669186db967b": {
       "source": "Hazzard 8e",
       "locator": "p. 641",
       "firstSix": "However the addition of cognitive behavioral",
       "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e"
-    },
-    "study/43s/row/a1e42942097d58a6ad78@4b938ad017781c41cb82c295cdb82d2db98e4d8231fc86ff2718cf027176b46e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "Major conditions include stroke Parkinson disease",
-          "sha256": "4138c7f4b185bb9683d97b9794fb25e6236d0c8cd60949d440cc0151ee28ac87"
-        }
-      ]
     },
     "study/43s/sentence/a4eaf668e902777f31b1@a4eaf668e902777f31b11109f1de772f3223c0a96b9a87911886de05cc34786e": {
       "source": "hams/Hams8e-ch27-Gait-Balance-and-Falls.pdf",
@@ -418525,26 +418497,6 @@
           "locator": "section: Level of Care Considerations",
           "firstSix": "Additionally inpatient care is generally indicated",
           "sha256": "967ec113c457b5609492ab814b06cdd362f5050ec6d380a83f91846580d0bf48"
-        }
-      ]
-    },
-    "study/43s/row/7d3fbf115fea67967bc1@7d3fbf115fea67967bc16dbb03900751c589bd39cd8e56330c63d47fac27df48": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "Despite examining the issue no significant",
-          "sha256": "d0de504bf762fc79c4c53949d35c1e49f52be04a26867cf53a476f891a6a1c0f"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "The lack of a positive association",
-          "sha256": "e42325755fa332c83b7a874fa733cdcde48d88fef8fe3def61fe34b129c235a2"
         }
       ]
     },
@@ -418728,20 +418680,6 @@
       "firstSix": "Besides neck pain cervical radiculopathy is",
       "sha256": "64b44364fb44cb9e762f4db2a43accb2800af21edf9b98870bf7c415c6da49a4"
     },
-    "study/43s/row/e16157dce457ed2e1f94@e16157dce457ed2e1f94f7067c4e0e37199427bc2e94836f6c104d6bbb6bae67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "Medications Both community and institutional studies",
-          "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
-        }
-      ]
-    },
     "study/43s/row/d816ef6f52d2d1449a9b@14fa99ece3222e35c906e243bd76999375b30bc7df2a5aef7bf443119c36ea7d": {
       "source": "Harrison 22e",
       "locator": "p. 180",
@@ -418807,20 +418745,6 @@
       "locator": "p. 638",
       "firstSix": "This work also showed that exercise",
       "sha256": "797a32b1f52a54c0025d075bfde16bb3d6449f5a19074e0780f441bdd3fdf998"
-    },
-    "study/43s/row/7b77193d180133ff502f@7b77193d180133ff502fc0e867fd1eb5315adefe3ef2ad2ccf470bd138b2387b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "The finding that living alone is",
-          "sha256": "76e1c7ed22bec56959c744920ec3ef8d04887a2a4ee131b1a0df583a53cfc885"
-        }
-      ]
     },
     "study/43s/row/8a50e259d8b03cb1d93a@8a50e259d8b03cb1d93ae8b421c23e396aac3d89befdce4f85bad60267e94684": {
       "source": "Hazzard 8e",
@@ -418896,12 +418820,6 @@
       "firstSix": "Single intervention strategies shown to successfully",
       "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
     },
-    "study/43s/row/4c91d73416b05e942a24@4c91d73416b05e942a24472ec0e160f16ba166b6efd4d5e3826ca99d2ac6a97f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
-    },
     "study/43s/sentence/15e590171025a42eeec3@15e590171025a42eeec3a84d58376b1d63786354be592cb099e01498376ee937": {
       "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
       "locator": "section: 1.3.11",
@@ -418939,12 +418857,6 @@
       "locator": "section: 1.6.2",
       "firstSix": "For people 16 and over who",
       "sha256": "7a55496dc1676ac3cd74b621f4fee3dd3a218537aa2d9d9624e43bf27460dca5"
-    },
-    "study/43s/row/a1e42942097d58a6ad78@0251ed5baa4491f45e5f58e45810ef471242afa81799fe9c15f763138dc673bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 634",
-      "firstSix": "These conditions increase the risk of",
-      "sha256": "0424a0ef30d3e22860a36474bc4b29a9f28d2387944eb189301c2f5159f64a6a"
     },
     "study/43s/row/7c32eb332202850d213e@b1ef1609be6a6ad92fb943bc37c4bb1ad476564a6004bad8a2807a7379f3d068": {
       "source": "Hazzard 8e",
@@ -419086,20 +418998,6 @@
       "firstSix": "Although there is insufficient evidence to",
       "sha256": "2bb54266736d9d0a9a8439ea90ade4467dc5e32ed0439ea45679365678defa4f"
     },
-    "study/43s/row/f59b1708c88c4ebf3428@f59b1708c88c4ebf3428c635753c27c07b8e8740998a21eaab1559b269f6a281": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 636",
-          "firstSix": "inconsistent across studies but the most",
-          "sha256": "1e28b4abcb458e85688254a30343926194249ada186c9ba9edfd0720fc115341"
-        }
-      ]
-    },
     "study/43s/sentence/e1f8063e1cb22c8178b6@e1f8063e1cb22c8178b658c8e7bb51b486462a0f9cec7848245c578c6726bf96": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
       "locator": "section: Assessment and algorithm flow",
@@ -419200,26 +419098,6 @@
         }
       ]
     },
-    "study/43s/row/28b79e73c7015e53dbe4@1192b18be6d747652bbaa042c32c3933424f6c6c077972334586cbe0d77c21ad": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 634",
-          "firstSix": "On the other hand certain conditions",
-          "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
-        }
-      ]
-    },
-    "study/43s/row/28b79e73c7015e53dbe4@6975a067c7ee727c576f2b40378f9f270a80cf4cf9b3100de49539388e356cfd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 634",
-      "firstSix": "On the other hand certain conditions",
-      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
-    },
     "study/43s/sentence/17572ce79f04b8a8bd5d@17572ce79f04b8a8bd5d04bc340c4e9342a89c5a806bf73e3d70448d336a597b": {
       "source": "Hazzard 8e",
       "locator": "p. 634",
@@ -419275,20 +419153,6 @@
       "locator": "p. 635",
       "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
       "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
-    },
-    "study/43s/row/e2556ec3040f45c46226@e2556ec3040f45c46226f1e8fe6cd511135de0256d4521b5516a0af0cc923b9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 670",
-          "firstSix": "Other common disorders of proprioception include",
-          "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
-        }
-      ]
     },
     "study/43s/sentence/ee55498b346e2c9243ac@ee55498b346e2c9243acaee8090f039b8062b9fb47cdbaea588238b6ee664ce8": {
       "source": "Hazzard 8e",
@@ -419970,12 +419834,6 @@
         }
       ]
     },
-    "study/43s/row/8854e1735e29c9513f7b@8854e1735e29c9513f7b89fd0404e038e8dcf3968864b9c0cc5741438b0d0e9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 635",
-      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
-      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
-    },
     "study/43s/sentence/ce3807dbe0dece01b174@ce3807dbe0dece01b1746d26ebc85239688dd6b787c03facad3704fdac57d846": {
       "source": "Hazzard 8e",
       "locator": "p. 636",
@@ -420095,6 +419953,148 @@
       "locator": "p. 637",
       "firstSix": "A test time 10 sec to",
       "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
+    },
+    "study/43s/row/2031aafcdd73d45e9d24@0251ed5baa4491f45e5f58e45810ef471242afa81799fe9c15f763138dc673bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "These conditions increase the risk of",
+      "sha256": "0424a0ef30d3e22860a36474bc4b29a9f28d2387944eb189301c2f5159f64a6a"
+    },
+    "study/43s/row/e9342582c333c546dc7f@e9342582c333c546dc7f8cb58712f0b00db2edd73ac361b920d4070fb55b2280": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Despite examining the issue no significant",
+          "sha256": "d0de504bf762fc79c4c53949d35c1e49f52be04a26867cf53a476f891a6a1c0f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "The lack of a positive association",
+          "sha256": "e42325755fa332c83b7a874fa733cdcde48d88fef8fe3def61fe34b129c235a2"
+        }
+      ]
+    },
+    "study/43s/row/5af0045a34b43374bdfe@5af0045a34b43374bdfe97791940ba0511d844473da1cda6ae9b6a2b7919075c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "inconsistent across studies but the most",
+          "sha256": "1e28b4abcb458e85688254a30343926194249ada186c9ba9edfd0720fc115341"
+        }
+      ]
+    },
+    "study/43s/row/eabd598efd0e88fa1098@eabd598efd0e88fa1098ca218b624fb3e6693ee187f8a0cdf24714ad58cc5ae9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "These findings also need to be",
+          "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
+        }
+      ]
+    },
+    "study/43s/row/33f70baf6eb32952b6a2@33f70baf6eb32952b6a26972e9310305ad5c3c80205759e2d6b9a0d27a7d4aa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "The finding that living alone is",
+          "sha256": "76e1c7ed22bec56959c744920ec3ef8d04887a2a4ee131b1a0df583a53cfc885"
+        }
+      ]
+    },
+    "study/43s/row/24e0d431d506e82f17eb@6975a067c7ee727c576f2b40378f9f270a80cf4cf9b3100de49539388e356cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "On the other hand certain conditions",
+      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+    },
+    "study/43s/row/2031aafcdd73d45e9d24@a0a69c8c8e68218fdd6e4b0263ad7019b02858124926803643f95a037a043c7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Major conditions include stroke Parkinson disease",
+          "sha256": "4138c7f4b185bb9683d97b9794fb25e6236d0c8cd60949d440cc0151ee28ac87"
+        }
+      ]
+    },
+    "study/43s/row/d2773fe8219831f0d33f@d2773fe8219831f0d33f5602dd145aae01bfec17fc043a7a085ad442c5b9d724": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Medications Both community and institutional studies",
+          "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+        }
+      ]
+    },
+    "study/43s/row/a8f6f17c6dd16f4e6943@a8f6f17c6dd16f4e6943593159b735845e864573bca820c2f365d6d277eb6db7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/row/5c62367c8ffd920e38c5@5c62367c8ffd920e38c51331f8c7a0b166f79933d738c982312a9c5cbdaf5b2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 670",
+          "firstSix": "Other common disorders of proprioception include",
+          "sha256": "c8d6696ba6bab9eebe72f8a46557a97fac49bc20b23f3dbe16c669e395b68177"
+        }
+      ]
+    },
+    "study/43s/row/c6f288f22cfdf14e5995@c6f288f22cfdf14e59952d6d1c0f922915857341e26ba25c177c53fb276420bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28"
+    },
+    "study/43s/row/24e0d431d506e82f17eb@f76cd7183a3a7cf28377b921556a42ee5034d244b9df4be517c8e2eb40231f5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "911b78cc4a30613a53013d60e70b0666e6a48a245e88fee279b6d8b0175e6c28",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "On the other hand certain conditions",
+          "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c"
+        }
+      ]
     }
   },
   "corrections": {
