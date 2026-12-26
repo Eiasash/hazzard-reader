@@ -469714,26 +469714,6 @@
         }
       ]
     },
-    "study/articles/sentence/fb5f1677dbd65d0d44d8@fb5f1677dbd65d0d44d83e7aab5d7b176e0365be753f604ace70d6b0d0db6cfd": {
-      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
-      "locator": "section: BIOMARKER CATEGORIZATION",
-      "firstSix": "We recommend as a minimum requirement",
-      "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "טיפול ב Interferon-Gamma 23 איזה דפוס",
-          "sha256": "a69c29b09037c902bd9d3c0febbc73e719c6ee5abe46f75436b8f3f2414e345a"
-        },
-        {
-          "source": "subspecialty/2026_key-after-appeal.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "23ב",
-          "sha256": "adb9a190584dd1efb8113d0cfb5caa1be3d45fdc324f52dbd4a419ada99e2c00"
-        }
-      ]
-    },
     "study/articles/sentence/72626f19c67678ca64ef@72626f19c67678ca64ef1b3a4382a7f305262bced013ab2cf90e389cddaaaf84": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 5",
@@ -470405,6 +470385,12 @@
           "sha256": "a69f5d20a8d519e9b904dd52ef0d863a42a16567ba151f4b2a0fa4ae33f5e2eb"
         }
       ]
+    },
+    "study/articles/sentence/2e865f382f65b95e5028@2e865f382f65b95e5028eb84a9964e70bda26e019839129a62d6096224d5a031": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: BIOMARKER CATEGORIZATION",
+      "firstSix": "We recommend as a minimum requirement",
+      "sha256": "93fc8da833e36b9229db82e5ad0b2384bfd23f31fd03dbc1d39faf5aea57067e"
     }
   },
   "corrections": {

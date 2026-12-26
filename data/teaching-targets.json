@@ -701,7 +701,7 @@
     "study-target": [
       "articles",
       "full",
-      "hearing loss 8 2 largest single share"
+      "hearing loss 8 2 of dementia cases"
     ]
   },
   "mcq-2a98558ad5630e49964afd55": {
@@ -1383,12 +1383,12 @@
     "study-target": [
       "articles",
       "full",
-      "dementia risk remains modifiable regardless of apoe"
+      "no intervention lowers the apoe ε4 risk"
     ],
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "dementia risk remains modifiable regardless of apoe"
+      "no intervention lowers the apoe ε4 risk"
     ]
   },
   "mcq-4bee25b18e6fe3dde6fca6d6": {
@@ -2295,12 +2295,12 @@
     "study-target": [
       "articles",
       "full",
-      "hearing aid users had 17 less dementia than non users"
+      "hearing aids were credited as lowering his risk"
     ],
     "law-card-cited-lancet-dementia-2024": [
       "articles",
       "full",
-      "hearing aid users had 17 less dementia than non users"
+      "hearing aids were credited as lowering his risk"
     ]
   },
   "mcq-7c91e769b4cc7ec153925566": {
@@ -2508,7 +2508,7 @@
     "study-target": [
       "articles",
       "full",
-      "leg more than the arm"
+      "affects the opposite leg more than the arm"
     ]
   },
   "mcq-87e574345e234de9dc82baf0": {
@@ -4157,7 +4157,7 @@
     "study-target": [
       "articles",
       "full",
-      "red flags requiring ent referral"
+      "red flags requiring ent"
     ]
   },
   "mcq-e02dc3465b3c555272329b04": {
@@ -17563,6 +17563,34 @@
       "99s",
       "full",
       "the kidney clears part of the insulin so the dose must often be cut substantially"
+    ]
+  },
+  "mcq-2bf17228f99344b4887b156b": {
+    "study-target": [
+      "articles",
+      "full",
+      "in some patients neglect after a right middle cerebral artery"
+    ]
+  },
+  "mcq-56a18f5157de81e337b3769d": {
+    "study-target": [
+      "articles",
+      "full",
+      "fasting 100 180 mg dl hba1c below 8 5 in advanced dementia"
+    ]
+  },
+  "mcq-7df358e819f02b4a8d3dd0d7": {
+    "study-target": [
+      "articles",
+      "full",
+      "long acting insulin titrated until symptoms improve"
+    ]
+  },
+  "mcq-0763892c4fe5cc16609cece1": {
+    "study-target": [
+      "articles",
+      "full",
+      "tube feeding sometimes requires physical or chemical restraint"
     ]
   }
 }
