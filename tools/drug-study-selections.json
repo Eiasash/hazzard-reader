@@ -1,0 +1,2670 @@
+{
+  "23-valent-pneumococcal-polysaccharide-vaccine": [
+    ["104s", "row", "Low serum vitamin B12", "Weaker 23-valent pneumococcal polysaccharide vaccine antibodies", null, null]
+  ],
+  "abaloparatide": [
+    ["51s", "row", "Abaloparatide 80 mcg SC daily", "2-year maximum", null, "+"]
+  ],
+  "abatacept": [
+    ["101s", "row", "Abatacept", "500–1,000 mg IV at weeks", null, "@"],
+    ["101s", "row", "Abatacept", "Increased infection risk, injection-site or infusion reaction, COPD exacerbation", null, "@"]
+  ],
+  "abciximab": [
+    ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
+  ],
+  "abiraterone": [
+    ["90s", "row", "Abiraterone (+ prednisone)", "Mineralocorticoid excess: edema (31%), hypokalemia", null, "Combination · Abiraterone (+ prednisone)"]
+  ],
+  "acalabrutinib": [
+    ["95s", "line", "", "First-line options include oral Bruton", "inhibitors (ibrutinib or acalabrutinib)", "B-cell CLL"]
+  ],
+  "acamprosate": [
+    ["23s", "row", "Acamprosate", "666 mg orally three times", null, null],
+    ["23s", "row", "Acamprosate", "Avoid it if CrCl is", "a day challenges adherence.", null]
+  ],
+  "acarbose": [
+    ["99s", "row", "α-Glucosidase inhibitors (acarbose, miglitol)", "Modest A1C reduction; flatulence and", null, "+"]
+  ],
+  "acebutolol": [
+    ["74s", "hook", "", "Calcified conduction tissue makes older", null, "Class · beta-blockers"]
+  ],
+  "acetaminophen": [
+    ["68s", "key", "Acetaminophen", "500 to 1,000 mg every", null, null],
+    ["102s", "row", "Acetaminophen", "Little acute benefit; hepatic or renal toxicity", null, "@"]
+  ],
+  "acetaminophen-orphenadrine": [
+    ["58s", "line", "", "Look for hidden anticholinergics, such", null, "Ingredient · Orphenadrine (Muscol)"]
+  ],
+  "acetaminophen-tramadol": [
+    ["65s", "key", "Tramadol with an antidepressant", "With an SSRI or venlafaxine", null, "Ingredient · Tramadol with an antidepressant"]
+  ],
+  "acetazolamide": [
+    ["H17s", "key", "IIH diagnostic CSF removal & initial drug dose", "Symptomatic LP removing 20–30 mL", null, null]
+  ],
+  "acetylcysteine": [
+    ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null]
+  ],
+  "aclidinium": [
+    ["81s", "line", "", "Long-acting muscarinic antagonists (LAMAs): Options", null, "COPD"]
+  ],
+  "acyclovir": [
+    ["107s", "key", "Oral antivirals for zoster", "Acyclovir 800 mg five times", null, null],
+    ["107s", "key", "Oral antivirals and the kidneys", "Oral acyclovir every 8 hours at 10 to 25.", "", "Oral antivirals and the kidneys · Creatinine clearance"],
+    ["107s", "line", "", "Eye pain or blurred vision", "which requires ophthalmology consultation.", "Ophthalmic zoster"],
+    ["107s", "key", "When zoster needs intravenous acyclovir", "Severe immune compromise or dissemination:", null, null]
+  ],
+  "adalimumab": [
+    ["101s", "row", "Adalimumab", "40 mg SC once weekly or every 2 weeks", null, "@"],
+    ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
+  ],
+  "adefovir": [
+    ["86s", "line", "", "Specialist care relies on quantitative", "to guide antiviral therapy", "Class · antiviral therapy"]
+  ],
+  "adenosine": [
+    ["77s", "row", "Acute stable SVT", "Vagal maneuvers, adenosine, IV beta-blocker, or diltiazem", "", null],
+    ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null]
+  ],
+  "aducanumab": [
+    ["59s", "line", "", "aducanumab was discontinued in 2024.", "", "Treatment and risk reduction"]
+  ],
+  "afatinib": [
+    ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
+  ],
+  "aflibercept": [
+    ["99s", "line", "", "Anti-VEGF injections (bevacizumab, ranibizumab, aflibercept)", "for center-involved macular edema.", "Diabetes Mellitus"]
+  ],
+  "albuterol": [
+    ["H56s", "line", "", "Shift (10–30 min): Regular insulin", null, "Hyperkalemia"]
+  ],
+  "albuterol-ipratropium": [
+    ["81s", "line", "", "Cautions include dry mouth, bradyarrhythmia,", "hyperplasia, and severe constipation.", "Ingredient · Ipratropium"]
+  ],
+  "alectinib": [
+    ["91s", "line", "", "After resection of ALK-positive disease", null, "Lung Cancer"]
+  ],
+  "alemtuzumab": [
+    ["H79s", "row", "T-cell immunodeficiency & systemic corticosteroids (prednisone equivalent ≥20 mg/day", "Common bacteria/viruses plus PJP, HSV/VZV", null, "T-cell immunodeficiency & systemic corticosteroids"]
+  ],
+  "alendronate": [
+    ["51s", "key", "Alendronate", "70 mg by mouth weekly.", null, null],
+    ["51s", "line", "", "Consider a monitored drug holiday", "treatment beyond 5 years.", "Bisphosphonate drug holidays"]
+  ],
+  "alfentanil": [
+    ["28s", "row", "Alfentanil", "Clearance slowed by coadministered erythromycin", null, "@"]
+  ],
+  "alfuzosin": [
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
+  ],
+  "alirocumab": [
+    ["74s", "hook", "", "Ezetimibe gave its largest absolute", null, null]
+  ],
+  "allopurinol": [
+    ["H384s", "key", "Allopurinol starting dose (standard vs eGFR <30 mL/min)", "≤100 mg/d vs 50 mg/d", null, null]
+  ],
+  "alogliptin": [
+    ["99s", "row", "DPP-4 inhibitors", "Linagliptin needs no renal adjustment.", "saxagliptin and alogliptin do.", "+"]
+  ],
+  "alprazolam": [
+    ["58s", "line", "", "Benzodiazepines worsen delirium and are", "and refractory terminal agitation.", "Class · Benzodiazepines"]
+  ],
+  "alprostadil": [
+    ["37s", "row", "Alprostadil (LOE B)", "5–20 mcg", null, "Alprostadil · Intracavernosal · Typical dose"],
+    ["37s", "row", "Alprostadil (LOE B)", "250–1000 mcg", null, "Intraurethral"],
+    ["37s", "hook", "", "Alprostadil injection can cause mild", null, null],
+    ["37s", "row", "Alprostadil (LOE B)", "Prolonged erection, pain, fibrosis", "", "Alprostadil · Intracavernosal · Adverse effects"]
+  ],
+  "alteplase": [
+    ["H438s", "key", "IV thrombolysis", "Give it within 4.5 hours.", null, "Acute ischemic stroke · IV thrombolysis"]
+  ],
+  "aluminum-hydroxide": [
+    ["87s", "row", "Calcium and antacids", "Calcium supplements caused constipation in", null, "Class · Calcium and antacids"]
+  ],
+  "alvimopan": [
+    ["H14s", "line", "", "Alvimopan is taken by mouth", "ileus after abdominal surgery.", null]
+  ],
+  "amantadine": [
+    ["61s", "row", "N-methyl-D-aspartate (NMDA) antagonist", "Peak-dose dyskinesia; mild tremor", null, "Amantadine · Main role"],
+    ["61s", "row", "N-methyl-D-aspartate (NMDA) antagonist", "Confusion, hallucinations, livedo reticularis, renal dosing", null, "Amantadine · Key exam caution"],
+    ["60s", "line", "", "The drugs for Parkinson disease", "can make hallucinations worse.", "Psychosis"]
+  ],
+  "amikacin": [
+    ["H136s", "line", "", "May 2024 Q134 accepted both", "and piperacillin–tazobactam with amikacin.", "Vertebral osteomyelitis"],
+    ["H321s", "row", "Aminoglycosides", "Freely filtered, accumulate in renal", null, "Class · Aminoglycosides"]
+  ],
+  "aminolevulinic-acid": [
+    ["93s", "row", "Photodynamic therapy (PDT)", "5-aminolevulinic acid (ALA) is a", null, null]
+  ],
+  "amiodarone": [
+    ["100s", "hook", "", "Amiodarone can raise the risk", null, null],
+    ["77s", "hook", "", "In NYHA class IV heart", null, "AF rate and rhythm"]
+  ],
+  "amitriptyline": [
+    ["68s", "key", "Amitriptyline and nortriptyline", "Avoid them: high anticholinergic activity.", null, null],
+    ["68s", "hook", "", "New confusion, dry mouth, blurred", null, null]
+  ],
+  "amlodipine": [
+    ["85s", "hook", "", "Heartburn despite a high-dose proton", null, null],
+    ["79s", "hook", "", "At 165/90 in spite of", null, null]
+  ],
+  "amoxicillin": [
+    ["75s", "key", "Antibiotic before dental work", "Amoxicillin 2 g by mouth, 1 hour before.", "", "Endocarditis prophylaxis before dental work"]
+  ],
+  "amoxicillin-clavulanate": [
+    ["105s", "key", "Antibiotics for a non-frail outpatient", "Amoxicillin-clavulanate or a second-generation cephalosporin,", null, "Community-acquired pneumonia · Antibiotics for a non-frail outpatient"]
+  ],
+  "amphetamine": [
+    ["44s", "line", "", "In one study, initiation carried", "180 or 365 days.", "Class · Methylphenidate and amphetamines"]
+  ],
+  "amphotericin-b": [
+    ["H321s", "row", "Amphotericin B", "Polyuria, hypomagnesemia, hypocalcemia, nongap metabolic acidosis", null, null]
+  ],
+  "ampicillin": [
+    ["H127s", "key", "Age cutoff to add ampicillin in adult bacterial meningitis", "Older than 50 years, or", null, null]
+  ],
+  "anakinra": [
+    ["101s", "row", "Anakinra", "Injection-site reactions, infections, renal dose adjustment", null, "@"]
+  ],
+  "anastrozole": [
+    ["89s", "line", "", "Letrozole, anastrozole, and exemestane (aromatase", "with falls or osteoporosis.", "Endocrine therapy toxicities"]
+  ],
+  "andexanet-alfa": [
+    ["H439s", "line", "", "Dabigatran: Idarucizumab (2 doses). Apixaban", null, null]
+  ],
+  "anifrolumab": [
+    ["101s", "line", "", "Anifrolumab: anti-type I interferon receptor therapy for extrarenal SLE.", null, null]
+  ],
+  "apalutamide": [
+    ["90s", "line", "", "Intermittent ADT matched continuous therapy", null, "Starting androgen deprivation"]
+  ],
+  "apixaban": [
+    ["77s", "key", "Apixaban dose if nonvalvular", "5 mg twice daily. 2.5", null, null],
+    ["77s", "hook", "", "It is not recommended below 15 or on dialysis.", "", "Israel · Creatinine clearance"],
+    ["77s", "hook", "", "For long-term treatment the Beers", null, null]
+  ],
+  "apomorphine": [
+    ["61s", "line", "", "On-demand rescue options for off", "subcutaneous or sublingual apomorphine", null]
+  ],
+  "aprepitant": [
+    ["91s", "line", "", "A neurokinin-1 (NK1) antagonist (oral aprepitant or IV fosaprepitant)", null, "Antiemetic prophylaxis with highly emetogenic cisplatin"]
+  ],
+  "arformoterol": [
+    ["81s", "line", "", "Long-acting β₂-agonists (LABAs): Maintenance agents", null, "COPD"]
+  ],
+  "aripiprazole": [
+    ["59s", "row", "Aripiprazole", "2 mg / no target", null, "@"],
+    ["59s", "row", "Aripiprazole", "Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation", null, "@"]
+  ],
+  "armodafinil": [
+    ["44s", "line", "", "armodafinil (150–250 mg once daily):", "and elevated blood pressure.", "Narcolepsy"]
+  ],
+  "arsenic-trioxide": [
+    ["95s", "line", "", "Use ATRA plus arsenic trioxide", "is 10,000/µL or less.", "Combination · Acute promyelocytic leukemia (APL) emergency"]
+  ],
+  "ascorbic-acid": [
+    ["H102s", "line", "", "Ascorbic acid enhances, whereas phytates/phosphates", "inhibit nonheme iron absorption.", null]
+  ],
+  "asenapine": [
+    ["60s", "line", "", "All antipsychotics carry a boxed", "weight gain and parkinsonism.", "Class · Antipsychotics"]
+  ],
+  "asparaginase": [
+    ["96s", "row", "Malignancy", "Prothrombotic drugs include lenalidomide, cisplatin and L-asparaginase.", null, null]
+  ],
+  "aspirin": [
+    ["74s", "key", "Aspirin for primary prevention", "After 70: no gain in", null, null],
+    ["12s", "key", "Drugs Beers says not to start", "Aspirin for primary prevention. A", null, null]
+  ],
+  "atazanavir": [
+    ["85s", "line", "", "Raising intragastric pH reduces bioavailability", "by 50% or more.", "Acid suppression"]
+  ],
+  "atenolol": [
+    ["76s", "hook", "", "Atenolol is not a proven", null, null]
+  ],
+  "atezolizumab": [
+    ["100s", "line", "", "Anti-programmed cell death ligand 1 (PD-L1): atezolizumab, avelumab, durvalumab.", null, null]
+  ],
+  "atorvastatin": [
+    ["107s", "key", "Statins with HIV", "Ages 40 to 75: give", null, null]
+  ],
+  "atropine": [
+    ["H286s", "line", "", "Stable sinus bradycardia: observe (atropine only if hypotension/hypoperfusion).", null, "Post-STEMI arrhythmias"],
+    ["67s", "line", "", "Trial an antimuscarinic (hyoscine [scopolamine],", "retention, delirium, or sedation.", "Noisy respiratory secretions near death"]
+  ],
+  "avanafil": [
+    ["37s", "row", "Avanafil (LOE A)", "Avoid in severe renal or hepatic impairment; less effective", null, "+"],
+    ["37s", "line", "", "100 mg", "", "Avanafil (LOE A) · Typical dose"]
+  ],
+  "avelumab": [
+    ["93s", "line", "", "Distant metastases can be treated", "as avelumab or pembrolizumab.", "Merkel cell carcinoma"]
+  ],
+  "axicabtagene-ciloleucel": [
+    ["H80s", "line", "", "CRS is the most common", "neurotoxicity, or severe HLH/MAS).", "Class · cytokine release syndrome (CRS)"]
+  ],
+  "azacitidine": [
+    ["95s", "hook", "", "Unfit adults get venetoclax plus", null, "Acute myeloid leukemia"]
+  ],
+  "azathioprine": [
+    ["101s", "row", "Azathioprine", "50–150 mg/day PO in 1–3 divided doses", null, "@"],
+    ["101s", "row", "Azathioprine", "Myelosuppression, hepatotoxicity, lymphoproliferative disorders, nausea,", null, "@"]
+  ],
+  "azithromycin": [
+    ["105s", "hook", "", "A fit older man treated", null, "Empiric CAP regimens"],
+    ["81s", "hook", "", "Before azithromycin, check hearing, rhythm and mycobacteria.", null, "COPD add-on therapies"]
+  ],
+  "aztreonam": [
+    ["H79s", "line", "", "Never choose ertapenem (no Pseudomonas", "monotherapy for stable NF", "Neutropenic fever"]
+  ],
+  "baclofen": [
+    ["68s", "row", "Baclofen or tizanidine", "Avoid baclofen if eGFR <60 mL/min (AGS Beers Criteria)", null, "Baclofen · Signature toxicity and monitoring"],
+    ["68s", "row", "Baclofen or tizanidine", "Baclofen 5–10 mg up to TID (taper gradually).", "", "Baclofen · Dosing"]
+  ],
+  "baloxavir-marboxil": [
+    ["108s", "row", "Baloxavir marboxil (oral)", "Single dose within 48 hours", null, "+"],
+    ["108s", "row", "Baloxavir marboxil (oral)", "Resistance emerges quickly (treatment-emergent in", null, "+"]
+  ],
+  "baricitinib": [
+    ["101s", "row", "Baricitinib", "2 mg PO daily", null, "@"],
+    ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
+  ],
+  "barium-sulfate": [
+    ["H16s", "line", "", "Contrast safety: Avoid oral barium", null, null]
+  ],
+  "bazedoxifene": [
+    ["51s", "line", "", "Conjugated estrogens 0.45 mg with", null, "Combination · Conjugated estrogens"]
+  ],
+  "beclomethasone": [
+    ["81s", "line", "", "Local deposition: Between 60% and", null, "Class · Inhaled corticosteroids"]
+  ],
+  "belimumab": [
+    ["101s", "line", "", "Belimumab: targets B-lymphocyte activating factor.", null, null]
+  ],
+  "bempedoic-acid": [
+    ["74s", "row", "Bempedoic acid (180 mg daily)", "Current practice: CLEAR Outcomes (statin", "avoid simvastatin >20 mg", null]
+  ],
+  "bendamustine": [
+    ["95s", "line", "", "Monitor asymptomatic low-burden advanced disease", "R-CHOP, or rituximab–cyclophosphamide–vincristine–prednisone (R-CVP).", "Combination · Follicular lymphoma"]
+  ],
+  "benserazide": [
+    ["61s", "row", "Levodopa with a decarboxylase inhibitor", "Carbidopa-levodopa or benserazide-levodopa", null, "Combination · Levodopa with a decarboxylase inhibitor"]
+  ],
+  "benztropine": [
+    ["61s", "key", "First drug over age 70", "In Parkinson disease (PD), levodopa", null, null]
+  ],
+  "bevacizumab": [
+    ["91s", "row", "Nonsquamous (alternative)", "bevacizumab adds hypertension, proteinuria, hemorrhage, thrombosis, impaired wound healing", "", "Nonsquamous lung cancer · Key efficacy and safety"],
+    ["92s", "line", "", "Before any bevacizumab, look for", "band ligation or carvedilol.", "Inoperable HCC with Child–Pugh A cirrhosis"]
+  ],
+  "bexarotene": [
+    ["98s", "line", "", "Rare central causes: pituitary or", null, "Overt hypothyroidism"]
+  ],
+  "bezlotoxumab": [
+    ["84s", "line", "", "Hazzard presents bezlotoxumab, a monoclonal", null, "C. difficile recurrence"]
+  ],
+  "bisacodyl": [
+    ["87s", "row", "Bisacodyl or picosulfate", "5–10 mg oral ≤3×/wk or", null, "+"],
+    ["87s", "row", "Bisacodyl or picosulfate", "Prodrug metabolite (cramps, rectal burning)", null, "+"]
+  ],
+  "bisoprolol": [
+    ["76s", "key", "Beta blockers: start and target", "Bisoprolol 1.25 to 2.5 mg", "day. Target: 10 mg.", "Heart failure with reduced ejection fraction · Beta blockers: start and target"],
+    ["44s", "hook", "", "On bisoprolol, enalapril, valsartan and", null, null],
+    ["76s", "row", "Beta blockers (carvedilol, metoprolol succinate, bisoprolol)", "Severe decompensated HF, significant bronchospastic", null, "+"]
+  ],
+  "bivalirudin": [
+    ["74s", "row", "Bivalirudin", "0.75 mg/kg IV bolus, then", null, "Bivalirudin · PCI · Dose"],
+    ["74s", "row", "Bivalirudin", "Equivalent efficacy with less bleeding in invasively managed ACS", null, "@"]
+  ],
+  "bleomycin": [
+    ["95s", "line", "", "Drop bleomycin after 2 cycles", "with stage I–IIA disease.", "Hodgkin lymphoma"]
+  ],
+  "bortezomib": [
+    ["95s", "row", "Bortezomib", "Once-weekly subcutaneous better tolerated than", null, "@"]
+  ],
+  "bosutinib": [
+    ["95s", "row", "Bosutinib", "Gastrointestinal (GI), hepatic, and renal toxicity", null, null]
+  ],
+  "bremelanotide": [
+    ["35s", "key", "Bremelanotide", "Premenopausal only. 1.75 mg under", null, null]
+  ],
+  "brentuximab-vedotin": [
+    ["95s", "line", "", "advanced-stage (III/IV) disease uses ABVD", "brentuximab vedotin plus AVD.", "Combination · Hodgkin lymphoma"]
+  ],
+  "brexpiprazole": [
+    ["60s", "row", "Brexpiprazole (FDA-approved for AD agitation)", "0.5 mg daily; target 2", null, null],
+    ["60s", "row", "Brexpiprazole (FDA-approved for AD agitation)", "Sedation, weight gain, EPS", null, "Key adverse effects"],
+    ["60s", "row", "Brexpiprazole (FDA-approved for AD agitation)", "Taper/discontinue if inadequate response after", null, "Brexpiprazole"]
+  ],
+  "brigatinib": [
+    ["91s", "row", "ALK rearrangement (3%–7%)", "brigatinib (ALTA-1L: ORR 71%, 12-month PFS 67% vs 43%)", "", null]
+  ],
+  "bromocriptine": [
+    ["99s", "row", "Rarely used (pramlintide, colesevelam, bromocriptine)", "Bromocriptine can cause orthostatic hypotension or worsen psychosis.", "", ""]
+  ],
+  "brotizolam": [
+    ["44s", "hook", "", "With falls on long-term brotizolam,", null, null]
+  ],
+  "budesonide": [
+    ["84s", "key", "Microscopic colitis", "Budesonide 9 mg a day", null, null]
+  ],
+  "bumetanide": [
+    ["76s", "row", "Loop diuretics (furosemide, bumetanide, torsemide) ± metolazone", "Furosemide 20–160 mg, bumetanide 0.5–5", null, "+"],
+    ["76s", "row", "Loop diuretics (furosemide, bumetanide, torsemide) ± metolazone", "IV route bypasses bowel edema;", null, "+"]
+  ],
+  "bupivacaine": [
+    ["107s", "line", "", "A single epidural block with", "does not prevent PHN.", "Combination · Herpes Zoster"]
+  ],
+  "buprenorphine": [
+    ["23s", "hook", "", "Buprenorphine needs no renal dose", null, "Medications for opioid use disorder"]
+  ],
+  "bupropion": [
+    ["81s", "row", "Bupropion", "Monitor closely for neuropsychiatric symptoms", null, "@"],
+    ["60s", "key", "Mirtazapine and bupropion doses", "Mirtazapine 7.5 mg a day,", null, null]
+  ],
+  "buspirone": [
+    ["66s", "hook", "", "Buspirone is no rescue drug.", null, null]
+  ],
+  "cabazitaxel": [
+    ["90s", "line", "", "Cabazitaxel, a semisynthetic taxane, improved", "it as second-line chemotherapy", "Prostate Cancer"]
+  ],
+  "cabergoline": [
+    ["61s", "line", "", "ergot agonists (bromocriptine, pergolide, cabergoline) cause pleuropulmonary/cardiac valvular fibrosis.", "", null]
+  ],
+  "cabozantinib": [
+    ["92s", "line", "", "Second-line options include regorafenib (RESORCE),", "similar regardless of age", "inoperable HCC with Child–Pugh A cirrhosis"]
+  ],
+  "cadexomer-iodine": [
+    ["46s", "line", "", "Biofilm is found in 60%", "silver or PHMB dressings.", null]
+  ],
+  "calamine": [
+    ["107s", "line", "", "Cool compresses, calamine lotion, cornstarch,", "symptoms and speed crusting.", "Herpes Zoster"]
+  ],
+  "calcitonin": [
+    ["H57s", "key", "Calcitonin / denosumab dosing (hypercalcemia)", "Calcitonin 4–8 IU/kg. Give it", "the first 48 h.", "Calcitonin for hypercalcemia"]
+  ],
+  "calcitriol": [
+    ["H322s", "line", "", "Calcitriol lowers PTH but may raise calcium and phosphate.", "", null]
+  ],
+  "calcium-acetate": [
+    ["83s", "line", "", "Start with dietary phosphate restriction.", "dose of calcium-based ones.", null]
+  ],
+  "calcium-carbonate": [
+    ["30s", "line", "", "Calcium carbonate is cheapest but", "as proton pump inhibitors.", null]
+  ],
+  "calcium-citrate": [
+    ["30s", "line", "", "Calcium carbonate is cheapest but", "as proton pump inhibitors.", null]
+  ],
+  "calcium-gluconate": [
+    ["82s", "key", "Treating acute hyperkalemia", "First calcium gluconate 10%, 10", null, null]
+  ],
+  "calcium-polycarbophil": [
+    ["87s", "line", "", "all bulk agents risk impaction when fluids are low.", "", "Class · Bulk laxatives"]
+  ],
+  "canagliflozin": [
+    ["99s", "row", "SGLT-2 inhibitors (canagliflozin, empagliflozin, dapagliflozin)", "Caution in renal insufficiency; genitourinary", null, "+"]
+  ],
+  "canakinumab": [
+    ["H20s", "line", "", "Fevers are IL-1β–mediated, respond to", "blockade (anakinra or canakinumab).", "Autoinflammatory disorders"]
+  ],
+  "candesartan": [
+    ["76s", "row", "ARBs (valsartan, candesartan, losartan)", "Hypotension, renal insufficiency, hyperkalemia; combining", null, "+"],
+    ["76s", "row", "ARBs (valsartan, candesartan, losartan)", "Valsartan 20–40 → 160 mg", null, "+"]
+  ],
+  "capecitabine": [
+    ["92s", "row", "Capecitabine", "Painful hand–foot toxicity can impair walking and pill handling", null, "@"],
+    ["89s", "hook", "", "Methotrexate causes mucositis and renal", null, null]
+  ],
+  "capmatinib": [
+    ["91s", "row", "MET exon 14 skipping (3%–5%)", "Capmatinib (GEOMETRY: first-line ORR 68%, pretreated 41%) or tepotinib", null, null]
+  ],
+  "capsaicin": [
+    ["68s", "key", "Capsaicin 0.075% cream", "A thin film on intact", null, null],
+    ["68s", "row", "Lidocaine or capsaicin", "Initial burning with capsaicin, minimal systemic toxicity", null, "Capsaicin · Signature toxicity and monitoring"]
+  ],
+  "captopril": [
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "+"]
+  ],
+  "carbamazepine": [
+    ["68s", "key", "Carbamazepine and oxcarbazepine", "Both can lower the sodium.", null, "Pain management · Carbamazepine and oxcarbazepine"],
+    ["68s", "row", "Carbamazepine", "Check sodium, levels, CBC, liver/renal tests, HLA", null, "@"],
+    ["68s", "hook", "", "Carbamazepine can lower the sodium. Asked in 2024.", null, null]
+  ],
+  "carbidopa": [
+    ["61s", "line", "", "Provide at least 25 mg", "doses last 6–8 hours.", "Combination · Starting and titrating levodopa"]
+  ],
+  "carbidopa-levodopa": [
+    ["61s", "line", "", "Initial therapy: In patients >70", "the fewest neuropsychiatric effects.", "Parkinson disease"],
+    ["61s", "line", "", "Provide at least 25 mg", "doses last 6–8 hours.", "Starting and titrating levodopa"]
+  ],
+  "carboplatin": [
+    ["89s", "hook", "", "Methotrexate, carboplatin and cisplatin need renal dosing.", "", "Metastatic breast cancer"],
+    ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
+  ],
+  "carfilzomib": [
+    ["95s", "row", "Carfilzomib / daratumumab", "Carfilzomib: cardiotoxicity", "", ""]
+  ],
+  "carvedilol": [
+    ["76s", "key", "Beta blockers: start and target", "Carvedilol 3.125 to 6.25 mg", "25 to 50 mg.", "Heart failure with reduced ejection fraction · Beta blockers: start and target"],
+    ["76s", "hook", "", "After pulmonary edema with a", null, null]
+  ],
+  "castor-oil": [
+    ["87s", "line", "", "Avoid phenolphthalein and castor oil.", "", "Traditional laxatives"]
+  ],
+  "cefadroxil": [
+    ["46s", "line", "", "For methicillin-sensitive staphylococci and streptococci,", "cefadroxil, dicloxacillin and clindamycin.", "wound infection"]
+  ],
+  "cefazolin": [
+    ["H133s", "row", "MSSA NVE", "cefazolin 2 g IV q8h", "wk (left-sided ≥6 wk)", null],
+    ["H133s", "row", "MSSA NVE", "Monotherapy only—do NOT add gentamicin", "(nephrotoxicity, no survival gain).", null]
+  ],
+  "cefditoren": [
+    ["H67s", "line", "", "Most often caused by sulfonamides, penicillins, and cephalosporins.", "", "Class · Cephalosporins · Immune hapten neutropenia"]
+  ],
+  "cefepime": [
+    ["105s", "hook", "", "Cefepime and ceftazidime both cover Pseudomonas. Asked in 2026.", null, null],
+    ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
+  ],
+  "cefixime": [
+    ["106s", "row", "Cefpodoxime / Cefixime", "Second-line cephalosporins when susceptible", null, "Treating acute simple cystitis · Key limits and cautions"]
+  ],
+  "cefotaxime": [
+    ["H53s", "key", "SBP cefotaxime regimen, course duration, & 48-h PMN drop target", "Cefotaxime 2 g IV q12h", null, null]
+  ],
+  "cefpodoxime": [
+    ["106s", "row", "Cefpodoxime / Cefixime", "Second-line cephalosporins when susceptible", null, "Treating acute simple cystitis · Key limits and cautions"]
+  ],
+  "ceftaroline": [
+    ["H133s", "row", "MRSA NVE", "Salvage for persistent bacteremia (≥4", "+ nafcillin or ceftaroline", "Combination · MRSA NVE"]
+  ],
+  "ceftazidime": [
+    ["105s", "hook", "", "Cefepime and ceftazidime both cover Pseudomonas. Asked in 2026.", null, null]
+  ],
+  "ceftriaxone": [
+    ["106s", "hook", "", "Fever, vomiting and dysuria with", null, null]
+  ],
+  "cefuroxime": [
+    ["105s", "hook", "", "A fit older man treated", null, "Empiric CAP regimens"]
+  ],
+  "celecoxib": [
+    ["68s", "row", "Celecoxib", "100 to 200 mg twice daily", null, "@"]
+  ],
+  "cemiplimab": [
+    ["93s", "line", "", "Cemiplimab (LOE B) is approved", "months, or HHI intolerance.", null]
+  ],
+  "cephalexin": [
+    ["75s", "row", "Oral, penicillin allergy", "No clindamycin; cephalexin 2 g", null, "Endocarditis prophylaxis before dental work · Oral, penicillin allergy"]
+  ],
+  "certolizumab-pegol": [
+    ["101s", "row", "TNF inhibitors (etanercept, infliximab, adalimumab, certolizumab pegol, golimumab)", "Serious, fungal, tuberculosis (TB), and", null, "+"]
+  ],
+  "cetrorelix": [
+    ["90s", "row", "LHRH agonists and antagonists", "Agonists act on the pituitary", null, "Class · LHRH agonists and antagonists"]
+  ],
+  "cetuximab": [
+    ["92s", "hook", "", "Cetuximab and panitumumab need wild-type", null, "Colorectal cancer"]
+  ],
+  "cevimeline": [
+    ["32s", "key", "Drug treatment of a dry mouth", "If gland function remains: pilocarpine", null, null]
+  ],
+  "chlorambucil": [
+    ["95s", "line", "", "In comorbid older adults (Cumulative", "chlorambucil or chlorambucil alone.", "Combination · B-cell CLL"]
+  ],
+  "chlordiazepoxide": [
+    ["66s", "row", "Acute alcohol withdrawal", "Chlordiazepoxide is not preferred", "", null]
+  ],
+  "chlorhexidine": [
+    ["H147s", "key", "ICU central line daily bath concentration & dressing interval", "2% chlorhexidine gluconate daily; dressing ≥every 7 days", null, null]
+  ],
+  "chloroquine": [
+    ["H436s", "line", "", "antimalarials (chloroquine, mefloquine)", "", "seizure-provoking drugs"]
+  ],
+  "chlorpromazine": [
+    ["27s", "line", "", "Avoid anticholinergic low-potency drugs like chlorpromazine and thioridazine.", "", "Postoperative delirium"]
+  ],
+  "chlorprothixene": [
+    ["60s", "line", "", "All antipsychotics carry a boxed", "weight gain and parkinsonism.", "Class · Antipsychotics"]
+  ],
+  "chlorthalidone": [
+    ["79s", "row", "Thiazide / thiazide-like diuretics (chlorthalidone, hydrochlorothiazide, indapamide)", "Volume depletion, hypotension, hyponatremia, hypokalemia,", null, "+"]
+  ],
+  "cholecalciferol": [
+    ["51s", "hook", "", "Severe deficiency may be treated", null, null]
+  ],
+  "ciclesonide": [
+    ["81s", "line", "", "Local deposition: Between 60% and", null, "Class · Inhaled corticosteroids"]
+  ],
+  "cilastatin": [
+    ["104s", "line", "", "For septic shock without a", null, null]
+  ],
+  "cilostazol": [
+    ["78s", "hook", "", "Cilostazol: up to 50% more", null, null]
+  ],
+  "cimetidine": [
+    ["81s", "hook", "", "Heart failure, cirrhosis, hypothyroidism and", null, null]
+  ],
+  "cinacalcet": [
+    ["83s", "line", "", "Avoid cinacalcet in nondialysis CKD", "hypocalcemia and side effects.", "Chronic kidney disease"]
+  ],
+  "cinnarizine": [
+    ["61s", "line", "", "Secondary parkinsonisms: dopamine blockers (antipsychotics,", "lithium, calcium-channel blockers (flunarizine/cinnarizine)", null]
+  ],
+  "ciprofloxacin": [
+    ["106s", "row", "Ciprofloxacin (oral)", "500 mg twice daily, 5–7 days", null, "Complicated urinary infections · Oral · CrCl > 60 mL/min"],
+    ["106s", "row", "Ciprofloxacin (oral)", "Empiric oral option, reduce if CrCl < 30 mL/min", null, "Complicated urinary infections"],
+    ["81s", "row", "Theophylline (target 8–12 mg/L)", "ciprofloxacin linked to twofold hospitalization risk", "", "Ciprofloxacin with theophylline"]
+  ],
+  "cisatracurium": [
+    ["28s", "key", "Muscle relaxants", "Before extubation the twitch ratio", null, null]
+  ],
+  "cisplatin": [
+    ["89s", "hook", "", "Methotrexate, carboplatin and cisplatin need renal dosing.", "", "Metastatic breast cancer"],
+    ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
+  ],
+  "citalopram": [
+    ["65s", "line", "", "Cap >60 yr doses: citalopram", null, "Citalopram and escitalopram · Dose limits"],
+    ["66s", "hook", "", "Constant worry in mild dementia,", null, null]
+  ],
+  "clarithromycin": [
+    ["85s", "line", "", "Once-daily standard PPI and clarithromycin", "doses in older trials.", "H. pylori eradication"]
+  ],
+  "clebopride": [
+    ["85s", "line", "", "Prokinetic drugs include metoclopramide, clebopride,", "trials in older adults.", null]
+  ],
+  "clindamycin": [
+    ["75s", "row", "Oral, penicillin allergy", "No clindamycin; cephalexin 2 g", null, "Endocarditis prophylaxis before dental work · Oral, penicillin allergy"]
+  ],
+  "clobetasol": [
+    ["93s", "line", "", "High-potency: clobetasol 0.05%", "", null]
+  ],
+  "clofibrate": [
+    ["H382s", "row", "Myalgias / myopathy", "Glucocorticoids, statins, clofibrate", "", null]
+  ],
+  "clomipramine": [
+    ["97s", "line", "", "Tricyclic antidepressants (TCAs), especially clomipramine", "", "Hyperprolactinemia"]
+  ],
+  "clonazepam": [
+    ["11s", "key", "Benzodiazepine on a long drug list", "Clonazepam is the first to", null, null],
+    ["61s", "key", "Drugs for dream enactment", "Melatonin first, as in Sleep", null, null],
+    ["22s", "hook", "", "Clonazepam lasts longer because the", null, null]
+  ],
+  "clonidine": [
+    ["22s", "hook", "", "Taper the clonazepam first. Clonidine", null, null]
+  ],
+  "clopidogrel": [
+    ["74s", "line", "", "In non-ST-elevation ACS at age", null, "Non-ST-elevation ACS"],
+    ["27s", "line", "", "Stop clopidogrel 5 to 7", "the P2Y12 inhibitor promptly.", "After coronary stenting"]
+  ],
+  "clozapine": [
+    ["61s", "key", "Drugs for psychosis in Parkinson disease", "First lower the dopaminergic dose.", null, null],
+    ["60s", "key", "Hallucinations with Lewy bodies", "Try donepezil. Avoid dopamine blockers.", null, null]
+  ],
+  "codeine": [
+    ["68s", "row", "Codeine", "Advises avoiding codeine due to", null, "+"]
+  ],
+  "colchicine": [
+    ["H384s", "key", "Low-dose acute oral colchicine regimen", "1.2 mg at onset, then", null, null],
+    ["H22s", "row", "Colchicine", "Prevents FMF attacks over weeks–months;", null, "@"]
+  ],
+  "colesevelam": [
+    ["99s", "row", "Rarely used (pramlintide, colesevelam, bromocriptine)", "Colesevelam reduces the absorption of", "It also raises triglycerides.", ""]
+  ],
+  "colestipol": [
+    ["H49s", "line", "", "cholestyramine/colestipol/colesevelam for BAD", "", "Bile acid diarrhea"]
+  ],
+  "collagenase": [
+    ["46s", "row", "Enzymatic", "Collagenase digests slough, often after sharp debridement.", null, null]
+  ],
+  "cosyntropin": [
+    ["97s", "line", "", "Definitive testing uses intramuscular (IM)", "µg/dL (about 500 nmol/L).", "adrenal insufficiency"]
+  ],
+  "crizotinib": [
+    ["91s", "row", "ROS1 rearrangement (1%–2%)", "Crizotinib (ORR 72%, median PFS 19.2 months)", "", null]
+  ],
+  "cyclobenzaprine": [
+    ["103s", "hook", "", "Tricyclics and cyclobenzaprine can cause", null, null]
+  ],
+  "cyclophosphamide": [
+    ["89s", "hook", "", "Cyclophosphamide can cause cystitis. Asked in 2025.", null, null],
+    ["H375s", "key", "Cyclophosphamide CBC safety thresholds", "WBC >3000/μL; neutrophils >1500/μL (check q1–2 wk)", null, null]
+  ],
+  "cyclosporine": [
+    ["101s", "key", "Dry eyes in Sjögren syndrome", "Artificial tears and low-dose cyclosporine", null, null],
+    ["100s", "hook", "", "Amiodarone can raise the risk", null, null]
+  ],
+  "cyproheptadine": [
+    ["30s", "hook", "", "Avoid megestrol and cyproheptadine. The", null, null]
+  ],
+  "cytarabine": [
+    ["H79s", "row", "Neutropenia (risk rises once ANC <1000/µL; NF threshold <500/µL; prolonged ≥10 days &", "AML induction (anthracycline + cytarabine)", null, "Combination · AML induction"]
+  ],
+  "dabigatran": [
+    ["77s", "row", "Dabigatran", "150 mg twice daily, 110", null, "Standard and reduced AF dose"],
+    ["96s", "row", "Dabigatran (thrombin inhibitor)", "Avoid if CrCl is below 30 mL/min.", null, "Creatinine clearance"],
+    ["96s", "row", "Dabigatran", "Idarucizumab", null, "+"]
+  ],
+  "dabrafenib": [
+    ["91s", "hook", "", "With osimertinib watch for pneumonitis", null, null]
+  ],
+  "dacarbazine": [
+    ["95s", "line", "", "Drop bleomycin after 2 cycles", "with stage I–IIA disease.", "Combination · Hodgkin lymphoma"]
+  ],
+  "dacomitinib": [
+    ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
+  ],
+  "dalbavancin": [
+    ["104s", "line", "", "Uncomplicated mild-to-moderate cellulitis can receive", "or oritavancin without admission.", null]
+  ],
+  "danazol": [
+    ["36s", "line", "", "Danazol and tamoxifen carry substantial", "poor fits after menopause.", null]
+  ],
+  "danthron": [
+    ["87s", "line", "", "Combined with danthron, it also increased incontinence.", "", "Combination · docusate sodium"]
+  ],
+  "dapagliflozin": [
+    ["99s", "hook", "", "Confusion and acidosis after surgery:", null, null],
+    ["76s", "row", "SGLT2 inhibitors (dapagliflozin, empagliflozin)", "Genital yeast infections, urinary tract", null, "+"]
+  ],
+  "dapsone": [
+    ["H375s", "row", "Idiopathic cutaneous vasculitis (pp. 2905–2906)", "Remove trigger / treat underlying", null, "Idiopathic cutaneous vasculitis"]
+  ],
+  "daptomycin": [
+    ["H133s", "row", "MRSA NVE", "Salvage for persistent bacteremia (≥4", "+ nafcillin or ceftaroline", "Combination · MRSA NVE"]
+  ],
+  "daratumumab": [
+    ["95s", "row", "Carfilzomib / daratumumab", "Daratumumab (intravenous/subcutaneous) used in transplant-ineligible older adults", null, "+"]
+  ],
+  "darifenacin": [
+    ["47s", "row", "Antimuscarinics", "Darifenacin: 7.5 to 15 mg a day.", "", null]
+  ],
+  "darolutamide": [
+    ["90s", "line", "", "Docetaxel was the first chemotherapy", "plus abiraterone or darolutamide.", "Combination · Prostate Cancer"]
+  ],
+  "daunorubicin": [
+    ["95s", "row", "Secondary AML (aged 60–75 years)", "Liposomal cytarabine–daunorubicin (CPX-351)", null, "Combination · Secondary AML (aged 60–75 years)"]
+  ],
+  "decitabine": [
+    ["95s", "line", "", "Decitabine reduces transfusions and symptoms", "definitive randomized survival benefit.", null]
+  ],
+  "denosumab": [
+    ["95s", "line", "", "Denosumab can cause severe hypocalcemia,", null, null],
+    ["51s", "hook", "", "Osteonecrosis of the jaw (ONJ)", null, null]
+  ],
+  "desflurane": [
+    ["28s", "row", "General anesthesia (GA)", "Inhalational agents (isoflurane, sevoflurane, desflurane, nitrous oxide, xenon)", "", null]
+  ],
+  "desipramine": [
+    ["65s", "line", "", "tricyclic antidepressants (TCAs) carry a", "are the preferred ones).", "Tricyclic antidepressants"]
+  ],
+  "desmopressin": [
+    ["38s", "line", "", "Desmopressin for nocturnal polyuria is", null, null]
+  ],
+  "desvenlafaxine": [
+    ["65s", "line", "", "Monitor sodium (syndrome of inappropriate", null, "Class · serotonin-norepinephrine reuptake inhibitors (SNRIs)"]
+  ],
+  "dexamethasone": [
+    ["97s", "key", "Sick days on long-term steroids", "Prednisone up to 10 mg", null, null],
+    ["68s", "line", "", "Dexamethasone is the preferred corticosteroid", "goals outweigh steroid harms.", null]
+  ],
+  "dexlansoprazole": [
+    ["85s", "line", "", "dexlansoprazole (the R-enantiomer of lansoprazole)", "", "PPI"]
+  ],
+  "dexmedetomidine": [
+    ["28s", "hook", "", "Drug class, ketamine and gabapentin", null, null]
+  ],
+  "dextranomer": [
+    ["47s", "line", "", "Perianal dextranomer microspheres with hyaluronic", "injectables showed no benefit).", "Combination · Fecal incontinence"]
+  ],
+  "dextromethorphan": [
+    ["61s", "line", "", "Adjuncts and on-demand rescue: Rasagiline", null, null]
+  ],
+  "dextrose": [
+    ["82s", "key", "Treating acute hyperkalemia", "First calcium gluconate 10%, 10", null, null]
+  ],
+  "diazepam": [
+    ["68s", "row", "Clonazepam or diazepam", "Falls and dependence, never mix with opioids", null, "+"]
+  ],
+  "diclofenac": [
+    ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "At most a day: ibuprofen", null, null],
+    ["68s", "line", "", "Topical NSAIDs: Diclofenac (1%/3% gel,", null, null]
+  ],
+  "dicloxacillin": [
+    ["46s", "line", "", "For methicillin-sensitive staphylococci and streptococci,", "cefadroxil, dicloxacillin and clindamycin.", "wound infection"]
+  ],
+  "diethylamine-salicylate": [
+    ["52s", "line", "", "Salicylate rubefacients have scant data", "burning, stinging, or erythema.", "Class · Salicylate rubefacients"]
+  ],
+  "diethylstilbestrol": [
+    ["36s", "line", "", "Breast cancer risk rises in", "known as DES daughters.", "Diethylstilbestrol (DES)"]
+  ],
+  "digoxin": [
+    ["76s", "key", "Digoxin", "Aim for 0.5 to 0.9", null, null],
+    ["22s", "key", "Digoxin in old age", "Avoid doses above 0.125 mg/day,", null, null]
+  ],
+  "diltiazem": [
+    ["79s", "hook", "", "Dihydropyridines cause ankle edema. Verapamil", null, null],
+    ["79s", "row", "CCBs — non-dihydropyridines (diltiazem, verapamil)", "Sinus bradycardia, heart block, heart", null, "+"],
+    ["77s", "key", "Heart rate in atrial fibrillation", "Few symptoms: aim for 80", null, null]
+  ],
+  "diphenhydramine": [
+    ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
+  ],
+  "dipyridamole": [
+    ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null]
+  ],
+  "dipyrone": [
+    ["68s", "line", "", "Mild chronic pain starts with nonopioid analgesics.", "", "Class · Nonopioid analgesics"]
+  ],
+  "disopyramide": [
+    ["76s", "row", "Negative inotropes and antiarrhythmics", "Depress contractility or conduction (quinidine, procainamide, disopyramide, flecainide, propafenone)", null, null]
+  ],
+  "disulfiram": [
+    ["23s", "key", "Disulfiram", "Generally avoid in older adults,", null, null],
+    ["23s", "row", "Disulfiram", "250 mg orally daily (range 125–500 mg).", null, "@"]
+  ],
+  "dobutamine": [
+    ["H314s", "row", "Dobutamine", "β₂-mediated vasodilation can worsen hypotension if preload/SVR are low", null, "Dobutamine · Key caveats"],
+    ["74s", "line", "", "Dobutamine can exacerbate atrial fibrillation with rapid ventricular response", "", "Pharmacologic stress cautions"]
+  ],
+  "docetaxel": [
+    ["91s", "hook", "", "From age 70, ramucirumab added", null, null]
+  ],
+  "docusate": [
+    ["87s", "row", "Docusate sodium", "Discourage (ineffective even at 300 mg/d)", null, "+"]
+  ],
+  "dofetilide": [
+    ["77s", "line", "", "Monitor QT intervals inpatient when", null, null],
+    ["77s", "hook", "", "With a reduced ejection fraction,", null, "AF rate and rhythm"]
+  ],
+  "dolasetron": [
+    ["88s", "row", "Serotonin (5-HT₃) antagonists", "A post hoc pooled analysis", null, null]
+  ],
+  "domperidone": [
+    ["97s", "line", "", "Gastrointestinal prokinetics: Metoclopramide and domperidone block dopamine.", null, null]
+  ],
+  "donanemab": [
+    ["57s", "hook", "", "Lecanemab and donanemab need confirmed", null, null],
+    ["57s", "hook", "", "Test for apolipoprotein E (APOE)", null, null]
+  ],
+  "donepezil": [
+    ["59s", "row", "Donepezil", "It can cause bradycardia, AV", null, "@"],
+    ["22s", "hook", "", "Donepezil, then incontinence, then fesoterodine", null, null]
+  ],
+  "dostarlimab": [
+    ["100s", "line", "", "Anti-programmed cell death receptor 1", null, null]
+  ],
+  "doxazosin": [
+    ["44s", "hook", "", "On bisoprolol, enalapril, valsartan and", null, null],
+    ["79s", "row", "Peripheral α1-antagonists (doxazosin, prazosin, terazosin, alfuzosin)", "Orthostatic hypotension, syncope, vasodilatory effects, cardiac arrhythmias", null, "+"]
+  ],
+  "doxepin": [
+    ["44s", "row", "Low-dose doxepin (H1 blocker)", "2025 AGS option, avoid within 3 hours of meal", null, "+"]
+  ],
+  "doxorubicin": [
+    ["95s", "hook", "", "Keep lifetime doxorubicin at 400", null, null]
+  ],
+  "doxycycline": [
+    ["75s", "row", "Oral, penicillin allergy", "No clindamycin; cephalexin 2 g", null, "Endocarditis prophylaxis before dental work · Oral, penicillin allergy"]
+  ],
+  "doxylamine": [
+    ["22s", "row", "Central nervous system (CNS), sleep & anticholinergics", "Avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine).", "", "@"]
+  ],
+  "dronabinol": [
+    ["14s", "line", "", "dronabinol/medical marijuana (psychoactive AEs).", "", "Inpatient nutrition"]
+  ],
+  "dronedarone": [
+    ["77s", "key", "Rhythm drug in heart failure", "Low ejection fraction or heart", null, null]
+  ],
+  "drospirenone": [
+    ["H56s", "line", "", "Review inhibitors of the renin–angiotensin–aldosterone", "spironolactone, eplerenone and drospirenone.", "Impaired potassium excretion"]
+  ],
+  "droxidopa": [
+    ["45s", "row", "Droxidopa", "100–600 mg up to 3×/day", "h before bedtime; individualize)", "Droxidopa · Dose"],
+    ["45s", "row", "Droxidopa", "Supine hypertension, headache, nausea, fatigue;", null, "@"]
+  ],
+  "dulaglutide": [
+    ["99s", "row", "GLP-1 receptor agonists (liraglutide, dulaglutide, albiglutide, lixisenatide)", "GI adverse effects (nausea, vomiting);", null, "+"]
+  ],
+  "duloxetine": [
+    ["68s", "key", "Duloxetine", "30 mg daily for 1", null, null],
+    ["103s", "hook", "", "For severe pain all over,", null, null]
+  ],
+  "durvalumab": [
+    ["91s", "key", "Durvalumab in stage III", "After concurrent chemoradiation: 10 mg/kg", null, "Stage III non–small-cell lung cancer"]
+  ],
+  "dutasteride": [
+    ["47s", "key", "Finasteride and dutasteride", "Finasteride 5 mg a day,", null, null],
+    ["38s", "key", "Prostate-specific antigen (PSA) on finasteride", "It falls 40% to 60%", null, null]
+  ],
+  "dutasteride-tamsulosin": [
+    ["16s", "line", "", "Health-basket medications, such as Duodart", null, "Combination · HMO responsibilities under Procedure 0.4.4"]
+  ],
+  "edoxaban": [
+    ["77s", "row", "Edoxaban", "60 mg daily, 30 mg", null, "Standard and reduced AF dose"],
+    ["77s", "row", "Edoxaban", "None in end-stage CKD or", null, "@"]
+  ],
+  "efavirenz": [
+    ["107s", "line", "", "Starting ART sharply reduces AIDS-related", "uninterrupted suppression remains essential.", "Class · Antiretroviral therapy (ART)"]
+  ],
+  "empagliflozin": [
+    ["76s", "row", "SGLT2 inhibitors (dapagliflozin, empagliflozin)", "Genital yeast infections, urinary tract", null, "+"],
+    ["76s", "hook", "", "Empagliflozin: the exam answer was", null, "Heart failure with preserved ejection fraction"]
+  ],
+  "enalapril": [
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "+"],
+    ["76s", "hook", "", "Sacubitril/valsartan raises creatinine less often", null, null]
+  ],
+  "enobosarm": [
+    ["49s", "line", "", "selective androgen receptor modulators (SARMs) lacked clear efficacy.", "", "Class · Sarcopenia"]
+  ],
+  "enoxaparin": [
+    ["74s", "row", "Enoxaparin (low-molecular-weight heparin [LMWH])", "Unstable angina or NSTEMI: 1", "mg/kg SC once daily.", null],
+    ["74s", "row", "Enoxaparin (low-molecular-weight heparin [LMWH])", "For all these regimens, enoxaparin", "at CrCl <15 mL/min.", ""],
+    ["74s", "hook", "", "Angioplasty in a very old", null, null]
+  ],
+  "entacapone": [
+    ["61s", "key", "Entacapone and amantadine", "Entacapone 200 mg goes with each dose of levodopa.", "", "Entacapone"]
+  ],
+  "entecavir": [
+    ["H355s", "row", "Chronic viral hepatitis (HCV / HBV) (p. 2710)", "HBV: entecavir or tenofovir strongly", "avoid interferon-α in cirrhosis", "Chronic viral hepatitis"]
+  ],
+  "entrectinib": [
+    ["91s", "row", "ROS1 rearrangement (1%–2%)", "CNS-penetrant entrectinib (ORR 77%, median PFS 19.0 months)", "", null]
+  ],
+  "enzalutamide": [
+    ["90s", "row", "Enzalutamide", "Seizures occur in about 1%,", "good after a seizure.", null]
+  ],
+  "epinephrine": [
+    ["H314s", "row", "Epinephrine", "First-line lifesaving agent in anaphylactic shock", null, null],
+    ["H317s", "line", "", "If still shockable, give epinephrine", "IV/IO every 3–5 minutes).", "VF / Pulseless VT"]
+  ],
+  "epirubicin": [
+    ["89s", "line", "", "The highest incidence of cardiac", "(which independently causes cardiomyopathy).", "Class · anthracycline"]
+  ],
+  "eplerenone": [
+    ["76s", "key", "Aldosterone blockers: dose and checks", "Spironolactone 12.5 to 50 mg", null, "Heart failure · Aldosterone blockers: dose and checks"],
+    ["76s", "hook", "", "Eplerenone does not change the", null, null]
+  ],
+  "eptifibatide": [
+    ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
+  ],
+  "ergocalciferol": [
+    ["83s", "line", "", "Replace low 25-hydroxyvitamin D with cholecalciferol or ergocalciferol.", "", "Pre-dialysis mineral and bone care"]
+  ],
+  "eribulin": [
+    ["89s", "row", "Eribulin", "Myelosuppression, fatigue, neuropathy", null, null]
+  ],
+  "erlotinib": [
+    ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
+  ],
+  "ertapenem": [
+    ["106s", "key", "Pyelonephritis with vomiting", "Start ceftriaxone or ertapenem into", null, null],
+    ["105s", "hook", "", "Germs with extended-spectrum beta-lactamase take", null, "Directed resistant HAP therapy"]
+  ],
+  "ertugliflozin": [
+    ["27s", "line", "", "Hold ertugliflozin at least 4", "once eating and stable.", "planned surgery"]
+  ],
+  "erythromycin": [
+    ["H51s", "key", "Pre-endoscopic erythromycin dose & timing / UGIB endoscopy window", "250 mg IV 30–90 min", null, null]
+  ],
+  "escitalopram": [
+    ["96s", "hook", "", "Escitalopram does not raise the", null, null],
+    ["65s", "line", "", "Cap >60 yr doses: citalopram", null, "Citalopram and escitalopram · Dose limits"]
+  ],
+  "esomeprazole": [
+    ["85s", "line", "", "40 mg", "", "Standard dose"],
+    ["85s", "line", "", "Omeprazole and esomeprazole are discouraged", "they block CYP2C19 bioactivation.", "Clopidogrel"]
+  ],
+  "estazolam": [
+    ["44s", "line", "", "The American Geriatrics Society (AGS)", "seizures, RBD or withdrawal.", "Class · Benzodiazepines"]
+  ],
+  "estradiol": [
+    ["36s", "key", "Vaginal estradiol", "Tablet of 10 μg: nightly", null, null]
+  ],
+  "estriol": [
+    ["106s", "row", "Vaginal estrogen", "Reduced UTI (estriol 0.5 vs 5.9 per patient-year)", null, null]
+  ],
+  "eszopiclone": [
+    ["44s", "row", "Eszopiclone (Z-drug)", "Beers avoid, sleep maintenance, avoid fatty meals", null, "+"],
+    ["44s", "row", "Eszopiclone (Z-drug)", "1–2 mg, 6 hours", null, "+"]
+  ],
+  "etanercept": [
+    ["101s", "row", "Etanercept", "25 mg SC twice weekly", null, "@"],
+    ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
+  ],
+  "ethambutol": [
+    ["105s", "line", "", "Give all four drugs for", "once susceptibility is proven.", "Active tuberculosis"]
+  ],
+  "ethosuximide": [
+    ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
+  ],
+  "etodolac": [
+    ["52s", "row", "Renal and heart failure", "Avoid systemic NSAIDs in chronic", null, "Class · Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "etomidate": [
+    ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
+  ],
+  "etoposide": [
+    ["91s", "key", "Relapse of small-cell cancer", "After more than 3 months", null, null]
+  ],
+  "evolocumab": [
+    ["H285s", "line", "", "PCSK9 inhibitor (alirocumab, evolocumab) if", "on maximally tolerated statin.", "Acute medical and antithrombotic therapy"]
+  ],
+  "exemestane": [
+    ["89s", "line", "", "Letrozole, anastrozole, and exemestane (aromatase", "with falls or osteoporosis.", "Endocrine therapy toxicities"]
+  ],
+  "exenatide": [
+    ["99s", "row", "GLP-1 receptor agonists", "Avoid exenatide and lixisenatide if", "in a frail adult.", null]
+  ],
+  "ezetimibe": [
+    ["74s", "hook", "", "Ezetimibe gave its largest absolute", null, null]
+  ],
+  "famciclovir": [
+    ["107s", "key", "Oral antivirals for zoster", "Acyclovir 800 mg five times", null, null]
+  ],
+  "famotidine": [
+    ["H48s", "line", "", "H₂ antagonists (cimetidine, famotidine) suit", "regurgitation or atypical symptoms).", null]
+  ],
+  "febuxostat": [
+    ["52s", "line", "", "Allopurinol is first-line and can", null, "Gout"]
+  ],
+  "felodipine": [
+    ["79s", "row", "CCBs — dihydropyridines (amlodipine, felodipine, nicardipine, nifedipine)", "Peripheral edema, lightheadedness/dizziness, flushing, headaches", null, "+"]
+  ],
+  "fenofibrate": [
+    ["H384s", "line", "", "Comorbidity drugs that also lower", null, null]
+  ],
+  "fentanyl": [
+    ["68s", "key", "Transdermal fentanyl", "25 mcg/h patch every 72", null, null]
+  ],
+  "ferric-carboxymaltose": [
+    ["H102s", "line", "", "FGF23-mediated hypophosphatemia (most common with", "osteomalacia and bone fractures.", null]
+  ],
+  "ferrous-sulfate": [
+    ["94s", "line", "", "ferrous sulfate 325 mg supplies 65 mg elemental iron", "", null]
+  ],
+  "fesoterodine": [
+    ["22s", "hook", "", "Donepezil, then incontinence, then fesoterodine", null, null]
+  ],
+  "fidaxomicin": [
+    ["104s", "key", "C. difficile: not fulminant", "Exam: oral vancomycin 125 mg", null, null]
+  ],
+  "finasteride": [
+    ["47s", "key", "Finasteride and dutasteride", "Finasteride 5 mg a day,", null, null],
+    ["38s", "key", "Prostate-specific antigen (PSA) on finasteride", "It falls 40% to 60%", null, null],
+    ["47s", "hook", "", "Breast growth and sexual dysfunction", null, null]
+  ],
+  "flecainide": [
+    ["77s", "row", "Coronary artery disease (CAD)", "Class Ic (flecainide, propafenone) contraindicated", null, null],
+    ["77s", "row", "Ongoing SVT prevention", "Flecainide or propafenone only without", null, null]
+  ],
+  "flibanserin": [
+    ["35s", "key", "Flibanserin", "100 mg at bedtime. Stop", null, null]
+  ],
+  "florbetapir": [
+    ["59s", "line", "", "In specialist memory care, blood", null, "Class · amyloid PET"]
+  ],
+  "fluconazole": [
+    ["32s", "key", "Oral candidiasis", "Mild: clotrimazole 10 mg 5", null, null]
+  ],
+  "fludrocortisone": [
+    ["45s", "row", "Fludrocortisone", "Exam: 0.1 to 0.5 mg/day.", null, "@"],
+    ["45s", "row", "Fludrocortisone", "Short-term use: supine hypertension, hypokalemia,", null, "@"]
+  ],
+  "flumazenil": [
+    ["H436s", "line", "", "flumazenil in benzodiazepine-dependent patients", "", "seizure-provoking drugs"]
+  ],
+  "flunisolide": [
+    ["81s", "line", "", "Local deposition: Between 60% and", null, "Class · Inhaled corticosteroids"]
+  ],
+  "fluocinonide": [
+    ["93s", "line", "", "fluocinonide 0.05%", "", "High-potency"]
+  ],
+  "fluorouracil": [
+    ["92s", "hook", "", "Fluorouracil, capecitabine and irinotecan match", null, null]
+  ],
+  "fluoxetine": [
+    ["65s", "key", "How to taper an antidepressant", "SSRI, serotonin-norepinephrine reuptake inhibitor or", null, null]
+  ],
+  "flurazepam": [
+    ["44s", "line", "", "Avoid long-acting flurazepam and quazepam.", "", null]
+  ],
+  "flutamide": [
+    ["90s", "row", "First-generation antiandrogens", "Daily oral bicalutamide, flutamide, nilutamide", null, null]
+  ],
+  "fluticasone": [
+    ["81s", "key", "Harms of inhaled corticosteroids", "Pneumonia: 1.2 to 1.6 times", null, null]
+  ],
+  "fluvastatin": [
+    ["74s", "line", "", "myopathy to one statin is", "automatically preclude trying another.", "Class · Statins"]
+  ],
+  "folic-acid": [
+    ["H375s", "row", "Methotrexate", "co-prescribe folic acid 1 mg/d", "weekly 24 h post-MTX)", null]
+  ],
+  "fondaparinux": [
+    ["74s", "row", "Fondaparinux", "2.5 mg SC daily (avoid", null, "Fondaparinux · ACS · Dose"],
+    ["74s", "row", "Fondaparinux", "Preferred over enoxaparin in non-ST-elevation", null, "@"]
+  ],
+  "formoterol": [
+    ["81s", "line", "", "Long-acting β₂-agonists (LABAs): Maintenance agents", null, null]
+  ],
+  "formoterol-budesonide": [
+    ["81s", "line", "", "Local deposition: Between 60% and", null, "Ingredient · Inhaled corticosteroids"]
+  ],
+  "formoterol-mometasone": [
+    ["81s", "line", "", "Local deposition: Between 60% and", null, "Ingredient · Inhaled corticosteroids"]
+  ],
+  "fosaprepitant": [
+    ["91s", "line", "", "A neurokinin-1 (NK1) antagonist (oral aprepitant or IV fosaprepitant)", null, "Antiemetic prophylaxis with highly emetogenic cisplatin"]
+  ],
+  "fosfomycin": [
+    ["106s", "key", "Reserve drugs for cystitis", "Fosfomycin 3 g as a", null, null],
+    ["106s", "row", "Fosfomycin trometamol (reserve)", "Lower efficacy, reserve for MDROs, never complicated UTI", null, "+"]
+  ],
+  "fosinopril": [
+    ["79s", "row", "ACE inhibitors (benazepril, captopril, fosinopril, lisinopril, ramipril)", "Hyperkalemia (with renal impairment), cough,", null, "+"]
+  ],
+  "fresh-frozen-plasma": [
+    ["27s", "row", "Warfarin (INR 2.0–3.0)", "Continue for low bleeding risk;", null, null]
+  ],
+  "fulvestrant": [
+    ["89s", "line", "", "Fulvestrant causes injection-site pain, hot flashes, malaise, and nausea.", "", null]
+  ],
+  "furosemide": [
+    ["22s", "hook", "", "Levodopa then furosemide is no", null, null],
+    ["H53s", "key", "Cirrhotic ascites sodium restriction & max diuretics (40:100 ratio)", "Na⁺ 2 g/d; furosemide max", null, null]
+  ],
+  "gabapentin": [
+    ["103s", "key", "Gabapentinoid doses", "Pregabalin: 150 to 300 mg", null, "Fibromyalgia · Gabapentinoid doses"],
+    ["103s", "hook", "", "Pregabalin and gabapentin may cause", null, null]
+  ],
+  "galantamine": [
+    ["59s", "row", "Galantamine", "With meals; max 16 mg", null, "@"]
+  ],
+  "ganciclovir": [
+    ["H142s", "row", "Ganciclovir + Foscarnet (CMV CNS infection)", "Ganciclovir: CSF 25–70%; granulocytopenia/thrombocytopenia 20–25%, GI ~20%.", "", null]
+  ],
+  "gefitinib": [
+    ["91s", "line", "", "Always separate actionable oncogenic drivers", "survival than standard chemotherapy.", "Class · EGFR"]
+  ],
+  "gemcitabine": [
+    ["92s", "hook", "", "FOLFIRINOX reaches a median survival", null, "Advanced pancreatic cancer"]
+  ],
+  "gemfibrozil": [
+    ["99s", "row", "Meglitinides", "Never combine repaglinide with gemfibrozil.", "", ""]
+  ],
+  "gentamicin": [
+    ["104s", "hook", "", "A native valve gets vancomycin", null, "Empirical therapy for suspected endocarditis"]
+  ],
+  "ginkgo-biloba-extract": [
+    ["22s", "line", "", "Clinicians must ask explicitly about", null, null]
+  ],
+  "gliclazide": [
+    ["22s", "row", "Diabetes & endocrine", "Avoid sulfonylureas as first- or", "glipizide, glimepiride and glyburide.", "@"]
+  ],
+  "glimepiride": [
+    ["99s", "row", "Sulfonylureas (glipizide, glimepiride, glyburide)", "Hypoglycemia (especially longer half-life: glyburide);", null, "+"]
+  ],
+  "glipizide": [
+    ["99s", "row", "Sulfonylureas (glipizide, glimepiride, glyburide)", "Hypoglycemia (especially longer half-life: glyburide);", null, "+"]
+  ],
+  "glyburide": [
+    ["99s", "line", "", "Avoid glyburide and all sulfonylureas", null, null]
+  ],
+  "glycerin": [
+    ["87s", "hook", "", "Outlet delay: clear by hand", null, null]
+  ],
+  "glycopyrrolate": [
+    ["81s", "line", "", "Long-acting muscarinic antagonists (LAMAs): Options", null, "COPD"]
+  ],
+  "golimumab": [
+    ["101s", "row", "Golimumab", "50 mg SC once monthly", null, "@"],
+    ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
+  ],
+  "granisetron": [
+    ["69s", "line", "", "Serotonin antagonists (ondansetron, granisetron): particularly", null, null]
+  ],
+  "griseofulvin": [
+    ["86s", "row", "Trimethoprim–sulfamethoxazole (TMP-sulfa), antifungals", "Griseofulvin, terbinafine, ketoconazole toxicity worsened by alcohol", null, ""]
+  ],
+  "guaifenesin": [
+    ["103s", "line", "", "Rigorous trials do not support", "medicines, guaifenesin, or vitamins.", "Fibromyalgia"]
+  ],
+  "guselkumab": [
+    ["101s", "cue", "", "Before a biologic, look for tuberculosis and hepatitis.", null, "Class · Biologics"]
+  ],
+  "haloperidol": [
+    ["58s", "key", "Haloperidol for dangerous agitation", "Only if severe agitation threatens", null, null],
+    ["58s", "key", "Haloperidol: repeat and stop", "It may be repeated every", null, null],
+    ["88s", "hook", "", "Nausea not helped by ondansetron", null, "Supportive and palliative oncology"]
+  ],
+  "heparin": [
+    ["96s", "key", "Heparin-induced thrombocytopenia (HIT)", "It typically starts 5 to", null, null],
+    ["96s", "hook", "", "Unfractionated heparin suits kidney failure", "because it reverses fast.", "VTE anticoagulants"]
+  ],
+  "hyaluronic-acid": [
+    ["52s", "line", "", "Intra-articular hyaluronic acid lacks clear", null, "Intra-articular injections"]
+  ],
+  "hydralazine": [
+    ["22s", "key", "Hydralazine-induced lupus", "Joint pain and a pericardial", null, null],
+    ["76s", "row", "Hydralazine + isosorbide dinitrate", "Alternative if renal insufficiency or", null, "+"]
+  ],
+  "hydrochlorothiazide": [
+    ["22s", "row", "Hydrochlorothiazide causes gout, which leads to anti-gout therapy", "Reassess thiazide indication or lower dose", null, "+"],
+    ["79s", "row", "Thiazide / thiazide-like diuretics (chlorthalidone, hydrochlorothiazide, indapamide)", "Volume depletion, hypotension, hyponatremia, hypokalemia,", null, "+"]
+  ],
+  "hydrocodone": [
+    ["68s", "row", "Hydrocodone–acetaminophen (weak)", "Max capped by 4,000 mg/day acetaminophen", null, "Hydrocodone–acetaminophen · Clinical rule and trap"]
+  ],
+  "hydrocodone-acetaminophen": [
+    ["68s", "line", "", "avoid fixed acetaminophen combinations when already taking acetaminophen.", "", "Ingredient · acetaminophen"]
+  ],
+  "hydrocortisone": [
+    ["97s", "key", "Daily hydrocortisone replacement", "15 to 20 mg a", null, null],
+    ["98s", "hook", "", "A drowsy older patient with", null, "Myxedema coma"]
+  ],
+  "hydrogen-peroxide": [
+    ["46s", "line", "", "Cleanse clean granulating beds with", "are toxic to fibroblasts.", null]
+  ],
+  "hydromorphone": [
+    ["68s", "line", "", "Hydromorphone: Roughly 4× more potent", null, null]
+  ],
+  "hydroxychloroquine": [
+    ["101s", "row", "Hydroxychloroquine", "Antimalarial (up to 5 mg/kg/day of actual body weight)", null, null],
+    ["101s", "row", "Hydroxychloroquine sulfate", "Retinal toxicity, rash", null, "+"]
+  ],
+  "hydroxyzine": [
+    ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
+  ],
+  "hypericum-perforatum": [
+    ["22s", "line", "", "Serotonin-reuptake inhibitors combined with St.", "can precipitate serotonin syndrome.", null]
+  ],
+  "hypochlorous-acid": [
+    ["46s", "line", "", "Cleanse open PIs at each", "a surfactant wound cleanser.", null]
+  ],
+  "ibandronate": [
+    ["51s", "row", "Ibandronate 150 mg monthly or 3 mg IV q3mo", "No proven hip or nonvertebral reduction; gastrointestinal upset", null, "+"]
+  ],
+  "ibrutinib": [
+    ["95s", "line", "", "Ibrutinib increases bleeding risk even", "or anticoagulant drugs carefully.", null]
+  ],
+  "ibuprofen": [
+    ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "At most a day: ibuprofen", null, null],
+    ["45s", "hook", "", "After a faint on ibuprofen,", null, null]
+  ],
+  "ibutilide": [
+    ["77s", "row", "Pre-excited SVT", "IV ibutilide or procainamide", null, null]
+  ],
+  "icosapent-ethyl": [
+    ["74s", "row", "Icosapent ethyl (2 g twice daily)", "Current practice: the only triglyceride-lowering", "mmol/L on a statin", null]
+  ],
+  "idarucizumab": [
+    ["64s", "key", "Reversal for a severe bleed", "Dabigatran: idarucizumab 5 g IV.", null, null],
+    ["85s", "hook", "", "Hazzard reverses dabigatran with idarucizumab.", null, null]
+  ],
+  "ifosfamide": [
+    ["H80s", "line", "", "Mesna detoxifies the metabolites. It", "the total ifosfamide dose.", "Hemorrhagic cystitis"]
+  ],
+  "iloperidone": [
+    ["60s", "line", "", "All antipsychotics carry a boxed", "weight gain and parkinsonism.", "Class · Antipsychotics"]
+  ],
+  "imatinib": [
+    ["95s", "hook", "", "Imatinib has the longest safety", null, null]
+  ],
+  "imipenem": [
+    ["104s", "line", "", "For septic shock without a", null, null]
+  ],
+  "imipramine": [
+    ["22s", "row", "Central nervous system (CNS), sleep & anticholinergics", "amitriptyline, nortriptyline, imipramine, clomipramine", "", "Avoid anticholinergic antidepressants"]
+  ],
+  "imiquimod": [
+    ["93s", "key", "Actinic keratosis treatment", "Isolated lesions: liquid nitrogen. Large", null, null]
+  ],
+  "indacaterol": [
+    ["81s", "line", "", "Long-acting β₂-agonists (LABAs): Maintenance agents", null, "COPD"]
+  ],
+  "indomethacin": [
+    ["68s", "line", "", "Avoid indomethacin and ketorolac outright", "and acute kidney injury.", "Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "infliximab": [
+    ["101s", "row", "Infliximab", "3–10 mg/kg IV at weeks", null, "@"],
+    ["84s", "row", "Infliximab (anti-TNF)", "Contraindicated in class III–IV heart", null, "+"]
+  ],
+  "insulin-aspart": [
+    ["99s", "row", "Rapid analogs (lispro, aspart, glulisine)", "5–15 min", null, "+"]
+  ],
+  "insulin-degludec": [
+    ["99s", "row", "Glargine U-100 (long-acting)", "About 2 h", null, "Degludec (ultra-long) · Onset"]
+  ],
+  "insulin-degludec-liraglutide": [
+    ["99s", "line", "", "Long-acting basal analogs (glargine, detemir,", "protamine Hagedorn (NPH) insulin.", "Ingredient · degludec"]
+  ],
+  "insulin-detemir": [
+    ["99s", "row", "Glargine U-100 (long-acting)", "About 2 h", null, "Detemir (long-acting) · Onset"]
+  ],
+  "insulin-glargine": [
+    ["99s", "row", "Glargine U-100 (long-acting)", "About 2 h", null, "+"]
+  ],
+  "insulin-glargine-lixisenatide": [
+    ["99s", "row", "GLP-1 receptor agonists", "Avoid exenatide and lixisenatide if", "below 30 mL/min/1.73 m².", "Ingredient · lixisenatide"]
+  ],
+  "insulin-glulisine": [
+    ["99s", "row", "Rapid analogs (lispro, aspart, glulisine)", "5–15 min", null, "+"]
+  ],
+  "insulin-lispro": [
+    ["99s", "row", "Rapid analogs (lispro, aspart, glulisine)", "5–15 min", null, "+"]
+  ],
+  "intravenous-immunoglobulin": [
+    ["H459s", "key", "Rescue IVIg / PLEX regimens", "IVIg 2 g/kg over 2–5", null, "Myasthenia gravis · Rescue IVIg / PLEX regimens"],
+    ["100s", "line", "", "Intravenous immunoglobulin (IVIG) for DM", null, "Dermatomyositis and immune-mediated necrotizing myopathy"]
+  ],
+  "ioflupane": [
+    ["61s", "line", "", "DaT SPECT trap (dopamine transporter", null, "Class · dopamine transporter"]
+  ],
+  "iothalamate": [
+    ["82s", "row", "Iothalamate clearance", "Gold-standard GFR measurement", null, null]
+  ],
+  "ipilimumab": [
+    ["93s", "line", "", "Ipilimumab blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4).", "", null]
+  ],
+  "ipratropium": [
+    ["81s", "line", "", "Ipratropium: Systemic absorption is low,", null, null]
+  ],
+  "irbesartan": [
+    ["79s", "row", "ARBs (candesartan, irbesartan, losartan, olmesartan, telmisartan, valsartan)", "Hyperkalemia, renal impairment; never combine with an ACEi", null, "+"]
+  ],
+  "irinotecan": [
+    ["92s", "row", "Irinotecan", "Patients >70 experience more severe neutropenia and diarrhea", null, "@"]
+  ],
+  "iron-sucrose": [
+    ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "Older stable IV preparations requiring multiple smaller doses", null, null]
+  ],
+  "isatuximab": [
+    ["95s", "line", "", "Give acyclovir or valacyclovir prophylaxis", "to prevent herpes zoster.", "Class · anti-CD38 antibodies"]
+  ],
+  "isoflurane": [
+    ["28s", "row", "General anesthesia (GA)", "Inhalational agents (isoflurane, sevoflurane, desflurane, nitrous oxide, xenon)", "", null]
+  ],
+  "isoniazid": [
+    ["105s", "key", "Treating active tuberculosis", "Four drugs for 2 months,", null, null]
+  ],
+  "isosorbide-dinitrate": [
+    ["76s", "row", "Hydralazine + isosorbide dinitrate", "Frequent dosing hurts adherence; lowered", null, "+"],
+    ["76s", "row", "Hydralazine + isosorbide dinitrate", "Alternative if renal insufficiency or", null, "+"]
+  ],
+  "isosorbide-mononitrate": [
+    ["76s", "row", "Nitrates & exploratory (isosorbide mononitrate; RELAX, n = 216; ESS-DHF, n = 192)", "Nitrates: no QoL/exercise gain and may reduce activity", "", "HFpEF · Isosorbide mononitrate"]
+  ],
+  "ivabradine": [
+    ["76s", "hook", "", "Eplerenone does not change the", null, null],
+    ["76s", "row", "Ivabradine criteria and contraindications", "Sinus rhythm with resting HR", null, null],
+    ["76s", "row", "Ivabradine", "Inhibits sinoatrial If current to", null, "@"]
+  ],
+  "ivosidenib": [
+    ["92s", "line", "", "For previously treated cholangiocarcinoma, pemigatinib", "specifically in older adults.", "Biliary tract cancers"]
+  ],
+  "ixabepilone": [
+    ["89s", "row", "Nab-paclitaxel, ixabepilone", "Myelosuppression, neuropathy, joint or muscle pain, alopecia", null, null]
+  ],
+  "ixekizumab": [
+    ["101s", "cue", "", "Before a biologic, look for tuberculosis and hepatitis.", null, "Class · Biologics"]
+  ],
+  "kanamycin": [
+    ["34s", "line", "", "Aminoglycosides such as streptomycin, gentamicin,", "apex, mimicking sensorineural presbycusis.", "Aminoglycosides"],
+    ["H321s", "row", "Aminoglycosides", "Freely filtered, accumulate in renal", null, "Class · Aminoglycosides"]
+  ],
+  "ketamine": [
+    ["28s", "row", "Ketamine", "Dissociative anesthesia, hallucinations (cut by", null, "@"]
+  ],
+  "ketoconazole": [
+    ["85s", "line", "", "Raising intragastric pH reduces bioavailability", "by 50% or more.", "Acid suppression"]
+  ],
+  "ketorolac": [
+    ["68s", "line", "", "Avoid indomethacin and ketorolac outright", "and acute kidney injury.", "Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "labetalol": [
+    ["79s", "key", "Hypertensive encephalopathy", "Exam: lower to 160/110 with", null, null]
+  ],
+  "lacosamide": [
+    ["H80s", "line", "", "Cancer seizures: Levetiracetam (preferred), Lacosamide,", null, null]
+  ],
+  "lactulose": [
+    ["87s", "hook", "", "Lactulose is a nonabsorbable sugar", null, null],
+    ["87s", "row", "Lactulose or sorbitol", "15–30 mL 1–2×/d, 24–48 h", null, "+"],
+    ["87s", "row", "Lactulose or sorbitol", "Bacterial fermentation (+1.9/wk, cramps, gas)", null, "+"]
+  ],
+  "lamotrigine": [
+    ["H436s", "line", "", "Lamotrigine: Slow titration required to", "h to 59 h)", null]
+  ],
+  "lansoprazole": [
+    ["85s", "line", "", "30 mg", "", "Standard dose"],
+    ["84s", "hook", "", "Exclude infection and advise the", null, "Microscopic colitis"]
+  ],
+  "lanthanum-carbonate": [
+    ["83s", "line", "", "Start with dietary phosphate restriction.", "dose of calcium-based ones.", "Pre-dialysis mineral and bone care"]
+  ],
+  "lapatinib": [
+    ["89s", "hook", "", "Lapatinib and pertuzumab cause diarrhea,", null, null]
+  ],
+  "larotrectinib": [
+    ["91s", "row", "NTRK 1–3 fusion (<1%)", "Larotrectinib (ORR 75%, 12-month PFS", null, "Metastatic lung cancer · NTRK 1–3 fusion (<1%)"]
+  ],
+  "lecanemab": [
+    ["59s", "key", "Lecanemab: effect and harm", "0.45 points less decline on", null, null],
+    ["57s", "hook", "", "Lecanemab and donanemab need confirmed", null, null]
+  ],
+  "leflunomide": [
+    ["101s", "row", "Leflunomide", "10–20 mg/day PO as a single dose", null, "@"],
+    ["101s", "row", "Leflunomide", "Myelosuppression, hepatotoxicity, cirrhosis, diarrhea, hair loss", null, "@"]
+  ],
+  "lemborexant": [
+    ["44s", "row", "Suvorexant / Lemborexant (DORAs)", "Suvorexant 5–20 mg (12 hours),", null, "+"],
+    ["44s", "row", "Suvorexant / Lemborexant (DORAs)", "2025 AGS option, long half-life, CYP3A4", null, "+"]
+  ],
+  "lenalidomide": [
+    ["95s", "row", "Lenalidomide", "Continuous lenalidomide–dexamethasone improves survival; adjust dose for renal insufficiency", null, "@"]
+  ],
+  "lenvatinib": [
+    ["92s", "hook", "", "In older adults sorafenib appears", null, null]
+  ],
+  "lercanidipine": [
+    ["79s", "line", "", "Calcium channel antagonists lower peripheral", "use lower starting doses.", "Class · Calcium channel blockers"]
+  ],
+  "letrozole": [
+    ["89s", "line", "", "Letrozole, anastrozole, and exemestane (aromatase", "with falls or osteoporosis.", "Endocrine therapy toxicities"]
+  ],
+  "leucovorin": [
+    ["92s", "row", "5-FU + leucovorin", "Pooled survival 11.3 vs 10.8", null, "Combination · Metastatic colorectal cancer · 5-FU + leucovorin"]
+  ],
+  "leuprolide": [
+    ["90s", "row", "LHRH agonists and antagonists", "Agonists act on the pituitary", "them after a surge.", "Class · LHRH agonists"]
+  ],
+  "levalbuterol": [
+    ["81s", "line", "", "Use albuterol or levalbuterol as", "heart disease or asthma.", "Bronchodilators"]
+  ],
+  "levetiracetam": [
+    ["30s", "hook", "", "Levetiracetam can cause loss of appetite. Asked in 2022.", null, null]
+  ],
+  "levodopa": [
+    ["61s", "hook", "", "Worse before each dose: give", null, null],
+    ["61s", "key", "First drug over age 70", "In Parkinson disease (PD), levodopa", null, null]
+  ],
+  "levofloxacin": [
+    ["45s", "hook", "", "Amiodarone, levofloxacin and escitalopram prolong", null, null]
+  ],
+  "levothyroxine": [
+    ["98s", "key", "Levothyroxine dose in old age", "At 65 or older, above", null, null],
+    ["98s", "hook", "", "Clear hypothyroidism in old age:", null, null]
+  ],
+  "lidocaine": [
+    ["H14s", "row", "Topical / systemic antiarrhythmics: 5% lidocaine patch", "Immediate relief for postherpetic neuralgia with prominent allodynia", null, "Topical lidocaine patch"],
+    ["107s", "row", "Topical", "Lidocaine 5% patch (up to 3 patches/day)", null, "+"]
+  ],
+  "linaclotide": [
+    ["87s", "row", "Linaclotide", "Lacks geriatric trials", null, "@"]
+  ],
+  "linagliptin": [
+    ["99s", "row", "DPP-4 inhibitors", "Linagliptin needs no renal adjustment.", "saxagliptin and alogliptin do.", "+"]
+  ],
+  "linezolid": [
+    ["105s", "hook", "", "Add linezolid or vancomycin for MRSA.", null, "Directed resistant HAP therapy"]
+  ],
+  "liraglutide": [
+    ["99s", "row", "GLP-1 receptor agonists (liraglutide, dulaglutide, albiglutide, lixisenatide)", "GI adverse effects (nausea, vomiting);", null, "+"]
+  ],
+  "lisinopril": [
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Down-titrate or stop if symptomatic", null, "@"],
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "@"]
+  ],
+  "lithium": [
+    ["60s", "key", "Lithium toxicity from other drugs", "Thiazides, loop diuretics, ACE inhibitors,", null, null]
+  ],
+  "lithium-carbonate": [
+    ["60s", "hook", "", "a new thiazide, added to", "bring on lithium toxicity.", "Lithium"]
+  ],
+  "lixisenatide": [
+    ["99s", "row", "GLP-1 receptor agonists (liraglutide, dulaglutide, albiglutide, lixisenatide)", "GI adverse effects (nausea, vomiting);", null, "+"]
+  ],
+  "loperamide": [
+    ["80s", "line", "", "With nintedanib, treat diarrhea at", null, null]
+  ],
+  "loratadine": [
+    ["38s", "key", "Drugs that tip into retention", "An opioid or an antihistamine", null, null]
+  ],
+  "lorazepam": [
+    ["58s", "key", "Severe agitation at the end of life", "When it is refractory, titrated", null, null]
+  ],
+  "losartan": [
+    ["76s", "row", "ARBs (valsartan, candesartan, losartan)", "Hypotension, renal insufficiency, hyperkalemia; combining", null, "+"],
+    ["76s", "row", "ARBs (valsartan, candesartan, losartan)", "Valsartan 20–40 → 160 mg", null, "+"]
+  ],
+  "lovastatin": [
+    ["74s", "line", "", "myopathy to one statin is", "automatically preclude trying another.", "Class · Statins"]
+  ],
+  "lubiprostone": [
+    ["87s", "row", "Lubiprostone", "24 μg twice daily; effective", null, "@"]
+  ],
+  "lurasidone": [
+    ["66s", "line", "", "Typical and atypical antipsychotics carry", null, "Class · Antipsychotics in dementia"]
+  ],
+  "lurbinectedin": [
+    ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
+  ],
+  "luspatercept": [
+    ["94s", "line", "", "Erythropoiesis-stimulating agents (ESAs) are widely", "MDS that needs transfusions.", null]
+  ],
+  "magnesium-citrate": [
+    ["87s", "line", "", "Magnesium salts have no clear", "magnesium citrate risks pseudo-obstruction.", "Magnesium salts"]
+  ],
+  "magnesium-hydroxide": [
+    ["87s", "row", "Magnesium hydroxide", "Avoid in chronic kidney disease (CKD)", null, "@"],
+    ["87s", "key", "Laxative side effects", "Senna: melanosis coli. Oral mineral", null, null],
+    ["87s", "row", "Magnesium hydroxide", "15–30 mL 1–2×/d, 1–3 h", null, "@"]
+  ],
+  "mannitol": [
+    ["H438s", "line", "", "Hypertonic saline or mannitol may help, but avoid hypovolemia.", "", "Cerebral edema and surgical decompression"]
+  ],
+  "meclizine": [
+    ["45s", "line", "", "For acute labyrinthitis, supportive care", null, null]
+  ],
+  "meclofenamate": [
+    ["98s", "row", "Displace protein binding", "Phenytoin, carbamazepine, high-dose furosemide, heparin,", null, "Thyroid · Displace protein binding"]
+  ],
+  "medroxyprogesterone": [
+    ["51s", "row", "Medications", "Glucocorticoids, anticonvulsants, heparin, aromatase inhibitors,", null, "Medications associated with osteoporosis and fractures"]
+  ],
+  "mefloquine": [
+    ["104s", "line", "", "Malaria chemoprophylaxis: Adverse effects increase", null, null]
+  ],
+  "megestrol": [
+    ["22s", "key", "Weight loss and drugs", "Stop drugs that suppress appetite", null, null]
+  ],
+  "melatonin": [
+    ["61s", "key", "Drugs for dream enactment", "Melatonin first, as in Sleep", null, null],
+    ["44s", "hook", "", "With Parkinson disease and dream", null, null]
+  ],
+  "meloxicam": [
+    ["68s", "row", "Meloxicam, diclofenac, nabumetone", "7.5–15 mg daily", "", "Meloxicam · Dosing"],
+    ["68s", "row", "Meloxicam, diclofenac, nabumetone", "Nonselective COX inhibition; monitor renal and gastrointestinal (GI) risk", null, null]
+  ],
+  "memantine": [
+    ["59s", "row", "Memantine", "Headache, dizziness, confusion; CrCl 5–29", null, "@"]
+  ],
+  "meperidine": [
+    ["H14s", "line", "", "Meperidine (50–100 mg IM/IV q3–4h):", null, null]
+  ],
+  "mepolizumab": [
+    ["H375s", "line", "", "mepolizumab 300 mg SC monthly", "(NOT for severe/life-threatening disease)", "EGPA management"]
+  ],
+  "mercaptopurine": [
+    ["84s", "line", "", "Before azathioprine or 6-mercaptopurine, check", null, null]
+  ],
+  "meropenem": [
+    ["104s", "line", "", "For septic shock without a", null, null]
+  ],
+  "mesalamine": [
+    ["84s", "row", "Mesalamine", "Up to 4.8 g/day", null, "@"],
+    ["84s", "row", "Mesalamine", "Headaches; generally well tolerated", null, "@"]
+  ],
+  "metaxalone": [
+    ["68s", "line", "", "Muscle relaxants treat acute spasm", "cyclobenzaprine, methocarbamol, and metaxalone.", "Muscle relaxants"]
+  ],
+  "metformin": [
+    ["99s", "key", "Kidney limits of the drugs", "Metformin: not with an estimated", "start it below 45.", null],
+    ["99s", "hook", "", "Lifestyle change delays diabetes better", null, null]
+  ],
+  "metformin-sitagliptin": [
+    ["99s", "row", "DPP-4 inhibitors", "Linagliptin needs no renal adjustment.", "saxagliptin and alogliptin do.", "Ingredient · Sitagliptin"],
+    ["99s", "key", "Kidney limits of the drugs", "Metformin: not with an estimated", "start it below 45.", "Ingredient · Metformin"]
+  ],
+  "methadone": [
+    ["68s", "row", "Methadone", "Long half-life and accumulation risk", null, "@"],
+    ["23s", "row", "Methadone", "Slight retention advantage over buprenorphine,", null, "@"]
+  ],
+  "methenamine": [
+    ["106s", "hook", "", "Exam: too little evidence for", null, "Recurrent UTI prevention"]
+  ],
+  "methimazole": [
+    ["98s", "hook", "", "Amiodarone thyrotoxicosis: steroids for destructive", null, null]
+  ],
+  "methocarbamol": [
+    ["68s", "line", "", "Muscle relaxants treat acute spasm", "cyclobenzaprine, methocarbamol, and metaxalone.", "Muscle relaxants"]
+  ],
+  "methohexital": [
+    ["28s", "row", "Methohexital", "Injection pain, marked excitatory phenomena,", null, "@"]
+  ],
+  "methotrexate": [
+    ["101s", "row", "Methotrexate", "Cytopenia, hepatotoxicity, pneumonitis, oral ulcers;", null, "@"],
+    ["101s", "key", "Methotrexate and the flu vaccine", "Hold methotrexate for 2 weeks", null, null],
+    ["101s", "row", "Methotrexate", "7.5–25 mg once weekly PO", null, "@"],
+    ["101s", "hook", "", "Two weeks without methotrexate after", null, null]
+  ],
+  "methylcellulose": [
+    ["87s", "row", "Psyllium or methylcellulose", "Bulk forming (+1.4/wk, impaction if dry)", null, "+"]
+  ],
+  "methyldopa": [
+    ["79s", "row", "Centrally acting α-agonists (methyldopa, clonidine)", "Sedation, dry mouth, constipation; avoid", null, "+"]
+  ],
+  "methylnaltrexone": [
+    ["87s", "row", "Methylnaltrexone", "Option for refractory opioid-induced constipation", null, "@"]
+  ],
+  "methylphenidate": [
+    ["44s", "line", "", "Methylphenidate and amphetamines: In one", null, null]
+  ],
+  "methylprednisolone": [
+    ["100s", "key", "Steroid dose in giant cell arteritis", "Without visual loss: prednisone 1", null, null]
+  ],
+  "methysergide": [
+    ["H305s", "row", "Major exudates", "drugs (nitrofurantoin, amiodarone, dasatinib, bromocriptine, dantrolene, methysergide, procarbazine)", "", "Pleural fluid · Major exudates"]
+  ],
+  "metoclopramide": [
+    ["88s", "hook", "", "Nausea not helped by ondansetron", null, "Supportive and palliative oncology"],
+    ["85s", "line", "", "Metoclopramide (taken between meals) should", "heightened tardive dyskinesia risk.", null]
+  ],
+  "metolazone": [
+    ["76s", "row", "Loop plus thiazide-like diuretics", "Metolazone 2.5–10 mg daily overcomes diuretic resistance (watch electrolytes)", null, null],
+    ["76s", "row", "Loop diuretics (furosemide, bumetanide, torsemide) ± metolazone", "metolazone risks severe electrolyte loss", "", "Metolazone · Monitoring"]
+  ],
+  "metoprolol": [
+    ["76s", "hook", "", "Atenolol is not a proven", null, null],
+    ["76s", "row", "Beta blockers (carvedilol, metoprolol succinate, bisoprolol)", "Carvedilol 3.125–6.25 → 25–50 mg", null, "+"],
+    ["79s", "row", "Beta-blockers — β1-selective (metoprolol)", "Sinus bradycardia, heart block, fatigue,", null, "+"]
+  ],
+  "metronidazole": [
+    ["104s", "key", "Fulminant C. difficile", "Hypotension, shock, ileus or toxic", null, null],
+    ["46s", "hook", "", "For a foul smell, put", null, null]
+  ],
+  "miconazole": [
+    ["32s", "line", "", "Treat mild oropharyngeal candidiasis for", "buccal tablet once daily.", null]
+  ],
+  "midazolam": [
+    ["58s", "key", "Severe agitation at the end of life", "When it is refractory, titrated", null, null],
+    ["28s", "row", "Midazolam", "Avoid in older adults because", null, "@"]
+  ],
+  "midodrine": [
+    ["45s", "row", "Midodrine", "2.5 to 10 mg three times daily", null, "@"],
+    ["45s", "row", "Midodrine", "Supine hypertension, piloerection (\"goose flesh\"),", null, "@"]
+  ],
+  "midostaurin": [
+    ["95s", "row", "Fit, minimal comorbidity (favorable/intermediate risk)", "Anthracycline plus cytarabine. Add midostaurin if FLT3-mutated.", null, "AML induction · Fit, minimal comorbidity (favorable/intermediate risk)"]
+  ],
+  "miglitol": [
+    ["99s", "row", "α-Glucosidase inhibitors (acarbose, miglitol)", "Modest A1C reduction; flatulence and", null, "+"]
+  ],
+  "milnacipran": [
+    ["103s", "row", "Milnacipran", "Start at 12.5 mg a", null, "@"]
+  ],
+  "milrinone": [
+    ["H316s", "row", "Milrinone (PDE-3 inodilator)", "For selected cardiogenic PE with", null, "Acute pulmonary edema · Milrinone"]
+  ],
+  "mineral-oil": [
+    ["87s", "key", "Laxative side effects", "Senna: melanosis coli. Oral mineral", null, null],
+    ["87s", "row", "Oral mineral oil", "Avoid (lipoid pneumonia, vitamin malabsorption)", null, "+"]
+  ],
+  "minocycline": [
+    ["93s", "row", "Oral minocycline", "risk of hyperpigmentation after >1 year", "", null]
+  ],
+  "minoxidil": [
+    ["79s", "line", "", "Avoid direct vasodilators (hydralazine, minoxidil)", "tachycardia, and fluid retention.", null]
+  ],
+  "mirabegron": [
+    ["47s", "key", "Mirabegron", "25 to 50 mg a", null, null],
+    ["47s", "row", "Beta-3 agonists: mirabegron 25–50 mg/d. Vibegron 75 mg/d", "Mirabegron raises blood pressure and", "B (moderate hepatic impairment).", "Kidney and liver function"],
+    ["38s", "hook", "", "An older woman with frequency", null, null]
+  ],
+  "mirtazapine": [
+    ["60s", "hook", "", "With clonazepam, venlafaxine, mirtazapine and", null, null],
+    ["60s", "key", "Mirtazapine and bupropion doses", "Mirtazapine 7.5 mg a day,", null, null]
+  ],
+  "misoprostol": [
+    ["85s", "hook", "", "Misoprostol works but causes diarrhea.", null, "NSAID ulcer prophylaxis"]
+  ],
+  "mitomycin": [
+    ["92s", "hook", "", "Fluorouracil, mitomycin and radiation keep", null, null]
+  ],
+  "mitotane": [
+    ["98s", "row", "Raise binding globulin (TBG)", "Estrogens, tamoxifen, raloxifene, fluorouracil, capecitabine,", null, null]
+  ],
+  "mitoxantrone": [
+    ["90s", "line", "", "Mitoxantrone with prednisone palliates bone pain without improving survival.", "", "CRPC · Chemotherapy"]
+  ],
+  "moclobemide": [
+    ["45s", "line", "", "Tricyclic antidepressants, monoamine oxidase inhibitors (MAOIs), and antipsychotics", null, "Class · Orthostatic hypotension and offending drugs"]
+  ],
+  "modafinil": [
+    ["69s", "hook", "", "In palliative care, methylphenidate or", null, "Fatigue management"]
+  ],
+  "mometasone": [
+    ["80s", "row", "Inhaled corticosteroid (ICS)", "Candidiasis, hoarseness; osteoporosis and cataracts", null, "Class · Inhaled corticosteroid (ICS)"]
+  ],
+  "morphine": [
+    ["28s", "hook", "", "In kidney failure, a morphine", null, null]
+  ],
+  "moxifloxacin": [
+    ["105s", "line", "", "Azithromycin, linezolid, and moxifloxacin need no renal adjustment.", "", null]
+  ],
+  "mupirocin": [
+    ["46s", "line", "", "Mupirocin is for methicillin-resistant Staphylococcus", null, null]
+  ],
+  "mycophenolate-mofetil": [
+    ["100s", "line", "", "Mycophenolate mofetil or calcineurin inhibitors (cyclosporine or tacrolimus).", null, "Inflammatory myopathy · Steroid-sparing agents"]
+  ],
+  "nabumetone": [
+    ["52s", "row", "Renal and heart failure", "Avoid systemic NSAIDs in chronic", null, "Class · Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "naldemedine": [
+    ["87s", "row", "Naldemedine / naloxegol", "PAMORAs for opioid constipation", null, null]
+  ],
+  "naloxegol": [
+    ["87s", "row", "Naldemedine / naloxegol", "PAMORAs for opioid constipation", null, null]
+  ],
+  "naloxone": [
+    ["H14s", "key", "Meperidine normeperidine seizure threshold", "Above about 1 g of", null, null],
+    ["H14s", "key", "Chronic opioid MME/day caution & avoidance thresholds", "≥50 MME/d (closer follow-up, consider naloxone); avoid ≥90 MME/d", null, "Chronic opioid exposure · MME/day"]
+  ],
+  "naltrexone": [
+    ["23s", "key", "Naltrexone", "50 to 100 mg a", null, null]
+  ],
+  "naproxen": [
+    ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "At most a day: ibuprofen", null, null]
+  ],
+  "natalizumab": [
+    ["H142s", "key", "PML natalizumab risk (overall / JCV− / JCV+ >24 mo + prior IS)", "~4/1000 / <0.1/1000 / >1.3/100", null, null]
+  ],
+  "nateglinide": [
+    ["99s", "row", "Meglitinides (repaglinide, nateglinide)", "Hypoglycemia; weight gain; frequent dosing schedule", null, "+"]
+  ],
+  "nebivolol": [
+    ["76s", "line", "", "In the SENIORS trial, nebivolol", null, null]
+  ],
+  "neostigmine": [
+    ["87s", "line", "", "Move to neostigmine after at", "seek urgent surgical assessment.", "Acute colonic pseudo-obstruction"]
+  ],
+  "niacin": [
+    ["23s", "row", "Alcohol and niacin", "Flushing and itching.", null, "+"]
+  ],
+  "nicardipine": [
+    ["79s", "key", "Hypertensive encephalopathy", "Exam: lower to 160/110 with", null, null],
+    ["79s", "row", "CCBs — dihydropyridines (amlodipine, felodipine, nicardipine, nifedipine)", "Peripheral edema, lightheadedness/dizziness, flushing, headaches", null, "+"]
+  ],
+  "nifedipine": [
+    ["79s", "row", "CCBs — dihydropyridines (amlodipine, felodipine, nicardipine, nifedipine)", "Peripheral edema, lightheadedness/dizziness, flushing, headaches", null, "+"]
+  ],
+  "nilotinib": [
+    ["95s", "row", "Nilotinib", "Higher risk of arterio-occlusive thrombosis, QT prolongation, and cardiotoxicity", null, "Nilotinib · Key toxicities"]
+  ],
+  "nimodipine": [
+    ["62s", "key", "Nimodipine", "After a subarachnoid hemorrhage, 60", null, null]
+  ],
+  "nintedanib": [
+    ["80s", "hook", "", "Nintedanib slows the loss of", null, "Idiopathic pulmonary fibrosis"],
+    ["80s", "line", "", "With nintedanib, treat diarrhea at", null, null]
+  ],
+  "nitrofurantoin": [
+    ["106s", "key", "Nitrofurantoin for simple cystitis", "A first-line choice: 100 mg", null, null],
+    ["106s", "key", "Nitrofurantoin: avoid", "Creatinine clearance below 30 mL/min,", null, null]
+  ],
+  "nitroglycerin": [
+    ["H285s", "line", "", "Nitroglycerin is contraindicated in right", "h, tadalafil <48 h)", null]
+  ],
+  "nitroprusside": [
+    ["79s", "key", "Hypertensive encephalopathy", "Exam: lower to 160/110 with", null, null],
+    ["H316s", "row", "IV Nitroprusside", "For hypertensive PE; requires arterial", null, "Acute pulmonary edema · IV Nitroprusside"]
+  ],
+  "nitrous-oxide": [
+    ["28s", "row", "General anesthesia (GA)", "Inhalational agents (isoflurane, sevoflurane, desflurane, nitrous oxide, xenon)", "", null]
+  ],
+  "nivolumab": [
+    ["93s", "line", "", "Nivolumab and pembrolizumab block programmed", "death receptor 1 (PD-1).", null]
+  ],
+  "nizatidine": [
+    ["22s", "row", "Renal limits (CrCl / eGFR)", "Cimetidine, famotidine and nizatidine: lower dose below 50.", "", "Renal limits (CrCl / eGFR) · mL/min"]
+  ],
+  "norepinephrine": [
+    ["H315s", "line", "", "For persistent hypotension after adequate", "least 65 mm Hg.", "Sepsis and Septic Shock"]
+  ],
+  "nortriptyline": [
+    ["68s", "key", "Amitriptyline and nortriptyline", "Avoid them: high anticholinergic activity.", null, null]
+  ],
+  "nystatin": [
+    ["32s", "line", "", "Treat mild oropharyngeal candidiasis for", "daily is the alternative.", "Mild oropharyngeal candidiasis"]
+  ],
+  "obeticholic-acid": [
+    ["86s", "line", "", "worsens pruritus and is contraindicated in decompensated liver failure.", "", "Primary biliary cholangitis · Obeticholic acid"]
+  ],
+  "obinutuzumab": [
+    ["95s", "line", "", "First-line options include oral Bruton", "1-year venetoclax plus obinutuzumab.", "Combination · B-cell CLL"]
+  ],
+  "octenidine": [
+    ["46s", "line", "", "For dirty or colonized beds,", "10 to 15 minutes.", "Dirty or colonized beds"]
+  ],
+  "octreotide": [
+    ["H51s", "key", "Octreotide regimen for variceal bleeding", "50 μg IV bolus →", null, null]
+  ],
+  "olanzapine": [
+    ["60s", "key", "Antipsychotics and death in dementia", "All carry a boxed warning.", null, null]
+  ],
+  "olaparib": [
+    ["92s", "line", "", "POLO tested maintenance olaparib (300", "16 weeks on platinum.", "Pancreatic cancer"]
+  ],
+  "olodaterol": [
+    ["81s", "line", "", "Maintenance agents include formoterol, arformoterol,", "salmeterol, olodaterol, and vilanterol.", "Long-acting β₂-agonists (LABAs)"],
+    ["81s", "line", "", "monitor heart risk for 30", "a LABA or LAMA.", "Class · Long-acting β₂-agonists (LABAs)"]
+  ],
+  "olodaterol-tiotropium": [
+    ["80s", "row", "LABA / LAMA", "Olodaterol / tiotropium", null, null],
+    ["81s", "line", "", "monitor heart risk for 30", "a LABA or LAMA.", "Class · LABA / LAMA"]
+  ],
+  "olsalazine": [
+    ["84s", "hook", "", "Aminosalicylates anchor ulcerative colitis treatment.", "", "Class · Aminosalicylates"]
+  ],
+  "omalizumab": [
+    ["80s", "row", "Anti-IgE", "Atopic asthma unresponsive to ICS/LABA and/or LAMA", null, "Class · Anti-IgE"]
+  ],
+  "omega-3-fatty-acids": [
+    ["52s", "line", "", "Evidence is also insufficient for", null, "Osteoarthritis"]
+  ],
+  "omeprazole": [
+    ["105s", "hook", "", "Starting omeprazole does not protect", null, null],
+    ["85s", "line", "", "20 mg", "", "Standard dose"],
+    ["85s", "line", "", "Omeprazole and esomeprazole are discouraged", "they block CYP2C19 bioactivation.", "Clopidogrel"]
+  ],
+  "ondansetron": [
+    ["28s", "key", "Nausea after surgery", "Ondansetron 4 mg IV every", null, null],
+    ["88s", "hook", "", "Nausea not helped by ondansetron", null, "Supportive and palliative oncology"]
+  ],
+  "opicapone": [
+    ["61s", "line", "", "opicapone once daily", "", "End-of-dose wearing-off"]
+  ],
+  "oritavancin": [
+    ["104s", "line", "", "Uncomplicated mild-to-moderate cellulitis can receive", "or oritavancin without admission.", "Cellulitis"]
+  ],
+  "orphenadrine": [
+    ["58s", "line", "", "Look for hidden anticholinergics, such", null, null]
+  ],
+  "oseltamivir": [
+    ["108s", "key", "Oseltamivir adult dose", "75 mg twice a day", null, null],
+    ["108s", "hook", "", "A woman with asthma, exposed", null, null],
+    ["108s", "row", "Oseltamivir (oral)", "Renal (treatment): 30 mg twice", "at CrCl >10–30 mL/min", "Oseltamivir (oral) · Renal adjustment"]
+  ],
+  "osimertinib": [
+    ["91s", "hook", "", "Osimertinib also blocks T790M. In", null, "Metastatic non–small-cell lung cancer"]
+  ],
+  "ospemifene": [
+    ["35s", "key", "Ospemifene by mouth", "60 mg daily with food.", null, null],
+    ["35s", "key", "Vaginal dryness without hormones", "Moisturizer 2 to 3 times", null, null]
+  ],
+  "oxaliplatin": [
+    ["92s", "hook", "", "Adjuvant fluorouracil keeps its benefit", null, "Adjuvant colorectal therapy"]
+  ],
+  "oxandrolone": [
+    ["30s", "hook", "", "Growth hormone raised deaths in", null, null]
+  ],
+  "oxazepam": [
+    ["66s", "row", "Acute alcohol withdrawal", "Supportive care (electrolytes, thiamine, hydration,", null, null]
+  ],
+  "oxcarbazepine": [
+    ["68s", "row", "Carbamazepine", "Check sodium, levels, CBC, liver/renal tests", "", "@"],
+    ["68s", "key", "Carbamazepine and oxcarbazepine", "Both can lower the sodium.", null, "Pain management · Carbamazepine and oxcarbazepine"]
+  ],
+  "oxybutynin": [
+    ["47s", "hook", "", "A residual of 300 mL", null, null]
+  ],
+  "oxycodone": [
+    ["68s", "hook", "", "Bone pain despite full-dose acetaminophen:", null, null]
+  ],
+  "oxycodone-naloxone": [
+    ["68s", "line", "", "Oxycodone may be poorly tolerated", "misuse risk is high.", "Ingredient · Oxycodone"]
+  ],
+  "paclitaxel": [
+    ["89s", "line", "", "Paclitaxel characteristically causes peripheral neuropathy,", "than left ventricular dysfunction.", null]
+  ],
+  "paliperidone": [
+    ["66s", "line", "", "Typical and atypical antipsychotics carry", null, "Class · Antipsychotics in dementia"]
+  ],
+  "palonosetron": [
+    ["88s", "row", "Serotonin (5-HT₃) antagonists", "A post hoc pooled analysis", null, null]
+  ],
+  "pamidronate": [
+    ["H57s", "key", "Zoledronic acid / pamidronate IV doses & GFR cutoff", "4 mg (~30 min) /", null, "Hypercalcemia · Zoledronic acid / pamidronate IV doses & GFR cutoff"],
+    ["95s", "hook", "", "Myeloma with lytic lesions and", null, null]
+  ],
+  "pancuronium": [
+    ["28s", "line", "", "Pancuronium is a long-acting nondepolarizer", null, null]
+  ],
+  "panitumumab": [
+    ["92s", "hook", "", "Cetuximab and panitumumab need wild-type", null, "Colorectal cancer"]
+  ],
+  "pantoprazole": [
+    ["85s", "line", "", "40 mg", "", "Standard dose"]
+  ],
+  "papaverine": [
+    ["37s", "row", "Combination therapy (LOE B)", "Alprostadil, papaverine, phentolamine, and/or atropine; prolonged erection, fibrosis, ecchymosis", null, "Combination · Intracavernosal · Combination therapy"]
+  ],
+  "paroxetine": [
+    ["60s", "key", "Paroxetine in older adults", "Avoid it. It is anticholinergic", null, null],
+    ["93s", "line", "", "SSRIs (LOE A for paraneoplastic", null, null]
+  ],
+  "pembrolizumab": [
+    ["93s", "line", "", "Nivolumab and pembrolizumab block programmed", "colitis, endocrinopathies, and nephritis.", "Melanoma"],
+    ["93s", "key", "Adjuvant immunotherapy for melanoma", "After surgery for stage IIB", null, null]
+  ],
+  "pemetrexed": [
+    ["91s", "hook", "", "With platinum, choose pemetrexed when the tumor is nonsquamous.", null, "Non–small-cell lung cancer"]
+  ],
+  "pemigatinib": [
+    ["92s", "line", "", "For previously treated cholangiocarcinoma, pemigatinib", "specifically in older adults.", "Biliary tract cancers"]
+  ],
+  "penicillamine": [
+    ["H319s", "row", "Membranous nephropathy (MN)", "Drugs: NSAIDs (idiosyncratic very early", "ampicillin, gold, mercury, penicillamine.", null]
+  ],
+  "penicillin": [
+    ["75s", "row", "Oral, penicillin allergy", "No clindamycin; cephalexin 2 g", null, "Endocarditis prophylaxis before dental work · Oral, penicillin allergy"],
+    ["H133s", "row", "Penicillin allergy (PO)", "NO cephalosporins in immediate hypersensitivity", null, "+"]
+  ],
+  "pentamidine": [
+    ["H56s", "line", "", "epithelial sodium channel blockers (amiloride,", "trimethoprim, pentamidine and nafamostat)", "Impaired potassium excretion"]
+  ],
+  "peramivir": [
+    ["108s", "row", "Peramivir (IV)", "Single 600 mg IV dose", null, "Peramivir (IV) · Treatment"],
+    ["108s", "row", "Peramivir (IV)", "Adjust for renal insufficiency", null, "@"]
+  ],
+  "perazine": [
+    ["66s", "line", "", "Typical and atypical antipsychotics carry", null, "Class · Antipsychotics in dementia"]
+  ],
+  "pergolide": [
+    ["61s", "line", "", "ergot agonists (bromocriptine, pergolide, cabergoline) cause pleuropulmonary/cardiac valvular fibrosis.", "", "Motor pharmacotherapy"]
+  ],
+  "perindopril": [
+    ["76s", "row", "ACE inhibitors (PEP-CHF, n = 850, perindopril)", "No overall mortality reduction; may", null, "HFpEF drug trials"]
+  ],
+  "perphenazine": [
+    ["60s", "line", "", "All antipsychotics carry a boxed", "weight gain and parkinsonism.", "Class · Antipsychotics"]
+  ],
+  "pertuzumab": [
+    ["89s", "hook", "", "Lapatinib and pertuzumab cause diarrhea,", null, null]
+  ],
+  "phenelzine": [
+    ["88s", "row", "Third-line", "MAOIs limited by dietary and drug restrictions", "", "Class · monoamine oxidase inhibitors"]
+  ],
+  "phenobarbital": [
+    ["63s", "line", "", "Older enzyme-inducing drugs (phenytoin, phenobarbital,", "loss, dizziness and falls).", "Epilepsy in older adults"]
+  ],
+  "phentolamine": [
+    ["37s", "hook", "", "Implants come last, with infection", null, "Erectile dysfunction"]
+  ],
+  "phenylbutazone": [
+    ["H67s", "row", "Neutropenia (peripheral destruction)", "Sulfa drugs, penicillins, cephalosporins (most", null, null]
+  ],
+  "phenytoin": [
+    ["98s", "hook", "", "Calcium, iron and proton pump", null, "Levothyroxine interactions"]
+  ],
+  "physostigmine": [
+    ["58s", "line", "", "Physostigmine can reverse anticholinergic delirium.", "", null]
+  ],
+  "pilocarpine": [
+    ["32s", "key", "Drug treatment of a dry mouth", "If gland function remains: pilocarpine", null, null]
+  ],
+  "pimavanserin": [
+    ["60s", "key", "Hallucinations with Lewy bodies", "Try donepezil. Avoid dopamine blockers.", null, null],
+    ["59s", "row", "Pimavanserin", "34 mg / 34 mg", null, "@"]
+  ],
+  "pindolol": [
+    ["45s", "line", "", "Diuretics, beta-blockers, nitrates, and alpha-1 blockers", null, "Class · Orthostatic hypotension and offending drugs"]
+  ],
+  "pioglitazone": [
+    ["99s", "row", "TZDs (pioglitazone, rosiglitazone)", "Weight gain; edema / heart failure; bone fractures", "", "Pioglitazone · Cons"]
+  ],
+  "piperacillin-tazobactam": [
+    ["H136s", "line", "", "May 2024 Q134 accepted both", "and piperacillin–tazobactam with amikacin.", "Vertebral osteomyelitis"]
+  ],
+  "pirfenidone": [
+    ["80s", "line", "", "Pirfenidone can cause a photosensitivity", null, null]
+  ],
+  "plecanatide": [
+    ["87s", "row", "Plecanatide", "Adult dose: 3 mg by", null, "@"]
+  ],
+  "polyethylene-glycol": [
+    ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null],
+    ["87s", "key", "Polyethylene glycol dose", "Maintenance is half to two", null, null],
+    ["87s", "row", "Polyethylene glycol", "Holds luminal water (89% disimpaction)", null, "@"],
+    ["84s", "hook", "", "Colonoscopy is safe past the", null, null]
+  ],
+  "polyethylene-glycol-with-electrolytes": [
+    ["84s", "line", "", "Standard-dose polyethylene glycol-based electrolyte lavage", "than 95% of colons.", "Colonoscopy"]
+  ],
+  "potassium-chloride": [
+    ["H56s", "line", "", "Never mix intravenous KCl into", "a dextrose-free saline carrier.", "Potassium chloride"]
+  ],
+  "povidone-iodine": [
+    ["46s", "line", "", "Cleanse clean granulating beds with", "are toxic to fibroblasts.", "Clean granulating beds"],
+    ["47s", "row", "Category II. Moderately Recommended for Adoption", "Refrain from daily meatal care", null, "Meatal care"]
+  ],
+  "pramipexole": [
+    ["44s", "key", "Dopamine agonists in restless legs", "Ropinirole 0.25 to 4 mg,", null, null]
+  ],
+  "pramlintide": [
+    ["99s", "row", "Rarely used (pramlintide, colesevelam, bromocriptine)", "Pramlintide is injected under the", "from insulin more likely.", "Pramlintide"]
+  ],
+  "pramoxine": [
+    ["83s", "line", "", "Moisturize skin or try topical capsaicin or pramoxine", null, "Uremic pruritus"]
+  ],
+  "prasterone": [
+    ["35s", "key", "Vaginal prasterone (DHEA)", "6.5 mg once daily. Insert", null, null]
+  ],
+  "prasugrel": [
+    ["74s", "key", "Antiplatelet choice in old age", "Prasugrel: boxed warning from age", null, null]
+  ],
+  "pravastatin": [
+    ["74s", "line", "", "myopathy to one statin is", "automatically preclude trying another.", "Class · Statins"]
+  ],
+  "prazosin": [
+    ["79s", "row", "Peripheral α1-antagonists (doxazosin, prazosin, terazosin, alfuzosin)", "Orthostatic hypotension, syncope, vasodilatory effects, cardiac arrhythmias", null, "+"]
+  ],
+  "prednisolone": [
+    ["101s", "key", "Prednisolone and infection", "Keep it short, under 3", null, null]
+  ],
+  "prednisone": [
+    ["97s", "key", "Steroid dose above the normal", "Prednisone of only 5 mg", null, null],
+    ["97s", "hook", "", "Shock after an injury in", null, null]
+  ],
+  "pregabalin": [
+    ["68s", "key", "Gabapentin and pregabalin", "Gabapentin: from 100 mg at", null, null]
+  ],
+  "prilocaine": [
+    ["46s", "line", "", "Topical options are EMLA cream", null, null]
+  ],
+  "primidone": [
+    ["9s", "line", "", "standard treatments are beta-blockers (propranolol) and primidone.", "", "Essential tremor"]
+  ],
+  "procainamide": [
+    ["101s", "key", "Drug-induced lupus", "All are ANA-positive. Over 90%", null, null],
+    ["101s", "hook", "", "Trap: classic drug-induced lupus (procainamide,", null, null]
+  ],
+  "procarbazine": [
+    ["H305s", "row", "Major exudates", "drugs (nitrofurantoin, amiodarone, dasatinib, bromocriptine, dantrolene, methysergide, procarbazine)", "", "Pleural fluid · Major exudates"]
+  ],
+  "prochlorperazine": [
+    ["22s", "row", "Antipsychotics", "in dementia with Lewy bodies", "clozapine, pimavanserin, and quetiapine", ""]
+  ],
+  "progesterone": [
+    ["34s", "hook", "", "Estrogen appears protective, whereas postmenopausal progesterone replacement harms hearing.", null, null]
+  ],
+  "promethazine": [
+    ["22s", "row", "Central nervous system (CNS), sleep & anticholinergics", "Avoid first-generation antihistamines (diphenhydramine, hydroxyzine, doxylamine, meclizine, promethazine).", "", "AGS Beers 2023"]
+  ],
+  "propafenone": [
+    ["77s", "row", "Coronary artery disease (CAD)", "Class Ic (flecainide, propafenone) contraindicated", null, null],
+    ["77s", "row", "Ongoing SVT prevention", "Flecainide or propafenone only without structural disease or ischemia", "", null]
+  ],
+  "propofol": [
+    ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
+  ],
+  "propranolol": [
+    ["76s", "hook", "", "After pulmonary edema with a", null, null]
+  ],
+  "propylthiouracil": [
+    ["98s", "key", "Antithyroid drugs", "Methimazole is preferred: propylthiouracil risks", null, null]
+  ],
+  "protamine": [
+    ["96s", "line", "", "Monitor aPTT to assess response", "heparin with protamine sulfate.", null]
+  ],
+  "prothrombin-complex-concentrate": [
+    ["27s", "row", "Warfarin (INR 2.0–3.0)", "Continue for low bleeding risk;", null, null]
+  ],
+  "prucalopride": [
+    ["87s", "row", "Prucalopride", "Beat placebo in two older-adult trials; no QTc risk", null, "@"]
+  ],
+  "pseudoephedrine": [
+    ["47s", "row", "Drugs for stress UI", "Pseudoephedrine is contraindicated in hypertension and cardiovascular disease.", "", ""]
+  ],
+  "psyllium": [
+    ["87s", "row", "Psyllium or methylcellulose", "5 mL up to 3×/d (polycarbophil 2–4 tablets/d)", null, "+"],
+    ["87s", "key", "Laxative with the best evidence", "Polyethylene glycol (PEG) is Level", null, null],
+    ["87s", "row", "Psyllium or methylcellulose", "Bulk forming (+1.4/wk, impaction if dry)", null, "+"]
+  ],
+  "pyrazinamide": [
+    ["105s", "key", "When tuberculosis needs 9 months", "A cavity with a culture", null, null]
+  ],
+  "pyridostigmine": [
+    ["H459s", "key", "Pyridostigmine dosing", "30–60 mg PO 3–4×/d (onset", null, "Myasthenia gravis (MG)"]
+  ],
+  "pyridoxine": [
+    ["105s", "key", "Treating active tuberculosis", "Four drugs for 2 months,", null, null]
+  ],
+  "quazepam": [
+    ["44s", "line", "", "Avoid long-acting flurazepam and quazepam.", "", "Benzodiazepines and Z-drugs"]
+  ],
+  "quetiapine": [
+    ["60s", "line", "", "Quetiapine 12.5 to 25 mg by mouth.", "", "Agitation in delirium, every 6 hours as needed"],
+    ["60s", "key", "Daily antipsychotic dose in dementia", "Quetiapine 12.5 to 150 mg.", "", null],
+    ["87s", "hook", "", "A bedbound patient full of", null, null]
+  ],
+  "quinacrine": [
+    ["H52s", "line", "", "Differential diagnosis is limited to", "and excessive phenol exposure.", "Yellow-skin mimics"]
+  ],
+  "quinapril": [
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "Class · ACE inhibitors · Monitoring"]
+  ],
+  "quinidine": [
+    ["H247s", "row", "QT-prolonging drugs", "Class 1A (quinidine, procainamide)", "", null],
+    ["76s", "row", "Negative inotropes and antiarrhythmics", "Depress contractility or conduction (quinidine, procainamide, disopyramide, flecainide, propafenone)", null, null]
+  ],
+  "quinine": [
+    ["96s", "row", "Immune, recall (anamnestic) response", "Trimethoprim–sulfamethoxazole (TMP–SMX), quinine, vancomycin, piperacillin,", null, "Drug-induced thrombocytopenia · Immune, recall (anamnestic) response"]
+  ],
+  "rabeprazole": [
+    ["85s", "line", "", "20 mg", "", "Standard dose"]
+  ],
+  "raloxifene": [
+    ["51s", "row", "Raloxifene 60 mg oral daily", "No proven nonvertebral benefit; uncommon", null, "+"]
+  ],
+  "ramelteon": [
+    ["44s", "row", "Ramelteon (MT1/MT2 agonist)", "8 mg", null, "+"],
+    ["44s", "row", "Ramelteon (MT1/MT2 agonist)", "2025 AGS option, sleep onset, dizziness", null, "+"]
+  ],
+  "ramipril": [
+    ["74s", "key", "Ramipril for high cardiovascular risk", "The dose tested was 10", null, null],
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "+"],
+    ["74s", "hook", "", "After a heart attack with", null, null]
+  ],
+  "ramucirumab": [
+    ["92s", "line", "", "Ramucirumab alone or with paclitaxel", "age-specific data were limited.", "Advanced gastric cancer"]
+  ],
+  "ranibizumab": [
+    ["99s", "line", "", "Anti-VEGF injections (bevacizumab, ranibizumab, aflibercept)", "for center-involved macular edema.", "Diabetic retinopathy"]
+  ],
+  "ranitidine": [
+    ["58s", "row", "Corticosteroids / histamine-2 receptor antagonists, H2RAs (ranitidine withdrawn)", "Lowest dose, shortest course for steroids; avoid H2RAs", null, "+"]
+  ],
+  "rasagiline": [
+    ["61s", "line", "", "Adjuncts and on-demand rescue: Rasagiline", null, null]
+  ],
+  "recombinant-zoster-vaccine": [
+    ["107s", "line", "", "RZV prevents even more cases", null, null],
+    ["104s", "line", "", "Recombinant zoster vaccine (RZV) in", null, null]
+  ],
+  "regorafenib": [
+    ["92s", "line", "", "Second-line options include regorafenib (RESORCE),", "is above 400 ng/mL.", "Inoperable HCC · Child–Pugh A cirrhosis"]
+  ],
+  "remdesivir": [
+    ["108s", "hook", "", "Now: early outpatient nirmatrelvir–ritonavir or", null, null]
+  ],
+  "remifentanil": [
+    ["28s", "row", "Remifentanil", "Titratable analgesia with rapid offset", null, "@"],
+    ["28s", "hook", "", "In kidney failure, a morphine", null, null]
+  ],
+  "repaglinide": [
+    ["99s", "row", "Meglitinides (repaglinide, nateglinide)", "Hypoglycemia; weight gain; frequent dosing schedule", null, "+"]
+  ],
+  "reserpine": [
+    ["22s", "row", "Renal limits (CrCl / eGFR)", "Drugs dropped from the list", "rosiglitazone) remain potentially inappropriate.", "Beers Criteria"]
+  ],
+  "revefenacin": [
+    ["81s", "line", "", "Long-acting muscarinic antagonists (LAMAs): Options", null, "COPD · Bronchodilators"]
+  ],
+  "ribavirin": [
+    ["108s", "line", "", "Ribavirin is the only licensed", "efficacy data remain sparse.", null]
+  ],
+  "rifabutin": [
+    ["105s", "line", "", "Substitute rifabutin for rifampin when using protease inhibitors.", "", "Active tuberculosis regimens"]
+  ],
+  "rifampin": [
+    ["105s", "key", "Treating active tuberculosis", "Four drugs for 2 months,", null, null]
+  ],
+  "rifapentine": [
+    ["105s", "line", "", "Four-month alternative for eligible patients", null, null]
+  ],
+  "rilpivirine": [
+    ["85s", "line", "", "Additional interactions involve warfarin, phenytoin,", "digoxin, nelfinavir, and rilpivirine.", "Proton pump inhibitors · Drug interactions"]
+  ],
+  "riluzole": [
+    ["63s", "key", "Amyotrophic lateral sclerosis (ALS)", "Upper and lower motor neurons", null, null]
+  ],
+  "rimantadine": [
+    ["108s", "line", "", "Adamantanes (amantadine and rimantadine) are", "strains are predominantly resistant.", null]
+  ],
+  "risedronate": [
+    ["51s", "row", "Risedronate 35 mg weekly or 150 mg monthly", "Approved for glucocorticoid osteoporosis", null, "+"],
+    ["51s", "row", "Risedronate renal cutoff", "CrCl <30 mL/min", "", "Renal cutoff"]
+  ],
+  "risperidone": [
+    ["60s", "key", "Daily antipsychotic dose in dementia", "Risperidone 0.25 to 1 mg.", "", null],
+    ["59s", "row", "Risperidone", "Caution in PD/related dementias and", null, "Key cautions"],
+    ["60s", "key", "Antipsychotics and death in dementia", "All carry a boxed warning.", null, null],
+    ["97s", "hook", "", "Risperidone can raise the prolactin level. Asked in 2023.", null, null]
+  ],
+  "ritonavir": [
+    ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with ritonavir", null, "Combination · Nirmatrelvir–ritonavir for COVID-19"]
+  ],
+  "rituximab": [
+    ["101s", "row", "Rituximab", "Increased infection risk, progressive multifocal", null, "@"]
+  ],
+  "rivaroxaban": [
+    ["77s", "row", "Rivaroxaban", "20 mg daily, 15 mg if CrCl 15–49 mL/min", null, "Standard and reduced AF dose"],
+    ["96s", "key", "Rivaroxaban for a clot", "15 mg twice daily for", null, null],
+    ["77s", "hook", "", "For long-term treatment the Beers", null, null]
+  ],
+  "rivastigmine": [
+    ["59s", "row", "Rivastigmine", "Use the total daily oral", null, "@"],
+    ["22s", "hook", "", "New urinary incontinence on rivastigmine:", null, null]
+  ],
+  "rocuronium": [
+    ["28s", "line", "", "Rocuronium and vecuronium are intermediate-acting", "by neostigmine or sugammadex.", null]
+  ],
+  "roflumilast": [
+    ["81s", "row", "Roflumilast 500 micrograms daily (oral phosphodiesterase-4 inhibitor)", "Ineffective in emphysema; more nausea,", null, "+"]
+  ],
+  "romosozumab": [
+    ["51s", "row", "Romosozumab 210 mg SC monthly", "12-dose limit (effect wanes); avoid after MI or stroke", null, "+"]
+  ],
+  "ropinirole": [
+    ["44s", "key", "Dopamine agonists in restless legs", "Ropinirole 0.25 to 4 mg,", null, null]
+  ],
+  "rose-bengal": [
+    ["101s", "row", "Ocular staining", "1% Rose Bengal staining", null, "Sjögren syndrome · Ocular staining"]
+  ],
+  "rosiglitazone": [
+    ["99s", "row", "TZDs (pioglitazone, rosiglitazone)", "Weight gain; edema / heart", null, "+"]
+  ],
+  "rosuvastatin": [
+    ["H438s", "line", "", "Lipids: Give a high-intensity statin,", "another cause than atherothrombosis.", "Stroke · Risk factor control"]
+  ],
+  "rotigotine": [
+    ["61s", "line", "", "when dysphagia precludes pills, use", "rotigotine, or subcutaneous apomorphine.", "Parkinson Disease"]
+  ],
+  "rucaparib": [
+    ["90s", "row", "Poly (ADP-ribose) polymerase (PARP) inhibitors", "rucaparib for BRCA-mutated disease", "", "Metastatic castration-resistant prostate cancer"]
+  ],
+  "saccharomyces-boulardii": [
+    ["84s", "line", "", "Probiotics such as Lactobacillus GG", "effectiveness in well-designed studies.", "C. difficile infection"]
+  ],
+  "sacubitril": [
+    ["76s", "hook", "", "Sacubitril/valsartan raises creatinine less often", null, null],
+    ["76s", "key", "Sacubitril with valsartan", "Start with 24/26 mg twice", null, null],
+    ["76s", "row", "ARNI (sacubitril/valsartan)", "Cut cardiovascular (CV) death or", null, "+"]
+  ],
+  "sacubitril-valsartan": [
+    ["76s", "hook", "", "Sacubitril/valsartan raises creatinine less often", null, null],
+    ["76s", "row", "ARNI (sacubitril/valsartan)", "Cut cardiovascular (CV) death or", null, "+"]
+  ],
+  "safinamide": [
+    ["61s", "line", "", "Monoamine oxidase type B (MAO-B)", "relief or adjunct smoothing.", "Parkinson disease"]
+  ],
+  "salmeterol": [
+    ["81s", "line", "", "Maintenance agents include formoterol, arformoterol,", "salmeterol, olodaterol, and vilanterol.", "Long-acting β₂-agonists (LABAs)"],
+    ["81s", "line", "", "monitor heart risk for 30", "a LABA or LAMA.", "Class · Long-acting β₂-agonists (LABAs)"]
+  ],
+  "salmeterol-fluticasone": [
+    ["81s", "key", "Harms of inhaled corticosteroids", "Pneumonia: 1.2 to 1.6 times", null, "Ingredient · Fluticasone · Harms of inhaled corticosteroids"]
+  ],
+  "salsalate": [
+    ["52s", "row", "Renal and heart failure", "Avoid systemic NSAIDs in chronic", null, "Class · Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "sarilumab": [
+    ["H375s", "key", "PMR prednisone & sarilumab threshold", "Prednisone 10–20 mg/d; sarilumab 200", null, null]
+  ],
+  "saw-palmetto-extract": [
+    ["38s", "line", "", "Trials of saw palmetto show", "avoid sexual side effects.", "Lower urinary tract symptoms"]
+  ],
+  "saxagliptin": [
+    ["99s", "row", "DPP-4 inhibitors", "Linagliptin needs no renal adjustment.", "saxagliptin and alogliptin do.", "+"]
+  ],
+  "scopolamine": [
+    ["28s", "hook", "", "For nausea, avoid scopolamine and diphenhydramine.", null, "Postoperative delirium prevention"]
+  ],
+  "secukinumab": [
+    ["H20s", "line", "", "anti-IL-17 antibodies (used in psoriasis)", "", "Class · Anticytokine therapy"]
+  ],
+  "selegiline": [
+    ["61s", "row", "MAO-B inhibitors", "Selegiline amphetamine metabolites (insomnia); serotonin caution", null, null]
+  ],
+  "selpercatinib": [
+    ["91s", "row", "RET fusion (1%–2%)", "Selpercatinib (LIBRETTO: first-line ORR 85%, pretreated 64%)", null, "Non–small-cell lung cancer · RET fusion"],
+    ["91s", "row", "RET fusion (1%–2%)", "Dry mouth, transaminitis, hypertension, diarrhea, fatigue", null, "RET fusion · Adverse effects"]
+  ],
+  "semaglutide": [
+    ["76s", "line", "", "For symptomatic HF with LVEF", null, null]
+  ],
+  "senna": [
+    ["87s", "key", "Laxative side effects", "Senna: melanosis coli. Oral mineral", null, null],
+    ["87s", "key", "Senna and bisacodyl dose", "Senna 20 mg daily was", null, null],
+    ["87s", "row", "Senna", "Myenteric stimulant (melanosis coli, cramps)", null, "@"],
+    ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null]
+  ],
+  "sertraline": [
+    ["65s", "key", "Tolerated drug, no full response", "Sertraline: raise it gradually to", "judge after some weeks.", null],
+    ["84s", "hook", "", "Exclude infection and advise the", null, "Microscopic colitis"]
+  ],
+  "sevelamer": [
+    ["H322s", "line", "", "The non-calcium binders sevelamer and", "calcium acetate or carbonate.", null]
+  ],
+  "sevoflurane": [
+    ["28s", "line", "", "Sevoflurane without surgery (59 volunteers,", null, "Sevoflurane without surgery"]
+  ],
+  "sildenafil": [
+    ["37s", "row", "Sildenafil (empty stomach; LOE A)", "25–100 mg", null, "+"],
+    ["H285s", "key", "PDE-5 inhibitor washout before nitrates", "Nitrates are contraindicated within 24", null, null]
+  ],
+  "silodosin": [
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
+  ],
+  "simvastatin": [
+    ["22s", "line", "", "combining simvastatin with amiodarone or", "to minimize myopathy risk.", "Key interactions"]
+  ],
+  "sipuleucel-t": [
+    ["90s", "hook", "", "Sipuleucel-T prolongs survival without lowering PSA.", null, "Castration-resistant prostate cancer"]
+  ],
+  "sitagliptin": [
+    ["99s", "row", "DPP-4 inhibitors", "Linagliptin needs no renal adjustment.", "saxagliptin and alogliptin do.", "+"]
+  ],
+  "sodium-bicarbonate": [
+    ["H315s", "row", "Renal (AKI)", "Give sodium bicarbonate only for", "(pH 7.2 or lower).", "Sepsis and Septic Shock"]
+  ],
+  "sodium-chloride": [
+    ["39s", "row", "Hypotension or shock", "0.9% sodium chloride", null, "Hypernatremia · Hypotension or shock"],
+    ["39s", "line", "", "Give isotonic saline initially to", "to correct hypernatremia safely.", "Pneumonia with shock and hypernatremia"]
+  ],
+  "sodium-hypochlorite": [
+    ["46s", "line", "", "Cleanse clean granulating beds with", "are toxic to fibroblasts.", "Clean granulating pressure injuries"]
+  ],
+  "sodium-phosphate": [
+    ["84s", "hook", "", "Colonoscopy is safe past the", null, null]
+  ],
+  "sodium-polystyrene-sulfonate": [
+    ["83s", "line", "", "Chronic hyperkalemia: Avoid chronic sodium", "to intestinal necrosis risk.", null]
+  ],
+  "sofosbuvir": [
+    ["86s", "line", "", "Crucially, HCV cure in established", "so surveillance must continue.", "Class · direct-acting antivirals (DAAs)"]
+  ],
+  "solifenacin": [
+    ["47s", "row", "Antimuscarinic", "not recommended in severe liver", "mg if CrCl <30", "Solifenacin"],
+    ["47s", "row", "Antimuscarinics", "Solifenacin: 5 to 10 mg a day.", "", null],
+    ["47s", "row", "Antimuscarinics", "Take care in glaucoma and", "They can precipitate retention.", "Class · Antimuscarinics"]
+  ],
+  "sonidegib": [
+    ["93s", "key", "Hedgehog pills for basal cell cancer", "For metastatic or inoperable locally", null, null]
+  ],
+  "sorafenib": [
+    ["92s", "hook", "", "In older adults sorafenib appears", null, null]
+  ],
+  "sorbitol": [
+    ["87s", "key", "Lactulose and sorbitol", "Sugars that are not absorbed.", null, null],
+    ["87s", "row", "Lactulose or sorbitol", "Bacterial fermentation (+1.9/wk, cramps, gas)", null, "+"]
+  ],
+  "sotalol": [
+    ["77s", "line", "", "Monitor QT intervals inpatient when", null, null]
+  ],
+  "spironolactone": [
+    ["76s", "key", "Aldosterone blockers: dose and checks", "Spironolactone 12.5 to 50 mg", null, "Heart failure · Aldosterone blockers: dose and checks"],
+    ["76s", "hook", "", "After pulmonary edema with a", null, null]
+  ],
+  "streptomycin": [
+    ["34s", "line", "", "Aminoglycosides such as streptomycin, gentamicin,", "apex, mimicking sensorineural presbycusis.", "Hearing loss"]
+  ],
+  "succinylcholine": [
+    ["28s", "line", "", "Succinylcholine is a short-acting depolarizer given IV or intramuscularly.", "", null]
+  ],
+  "sucralfate": [
+    ["H311s", "line", "", "Stress ulcer prophylaxis: Only for", null, null]
+  ],
+  "sufentanil": [
+    ["28s", "row", "Morphine", "Respiratory depression", "", "@"]
+  ],
+  "sulbactam": [
+    ["H133s", "row", "Empirical & culture-negative (pp. 1044–1045)", "Late PVE (>1 y) or", "or ampicillin-sulbactam) + doxycycline.", "Combination · Infective endocarditis"]
+  ],
+  "sulfadiazine": [
+    ["H67s", "line", "", "Most often caused by sulfonamides, penicillins, and cephalosporins.", "", "Class · Sulfonamides · Immune hapten neutropenia"]
+  ],
+  "sulfadimethoxine": [
+    ["H67s", "line", "", "Most often caused by sulfonamides, penicillins, and cephalosporins.", "", "Class · Sulfonamide antibiotics · Immune hapten neutropenia"]
+  ],
+  "sulfamethoxazole": [
+    ["106s", "key", "Trimethoprim-sulfamethoxazole for cystitis", "First-line: 160/800 mg twice a", null, null],
+    ["104s", "hook", "", "Cystitis: no nitrofurantoin below creatinine", null, null]
+  ],
+  "sulfamethoxypyridazine": [
+    ["H67s", "line", "", "Most often caused by sulfonamides, penicillins, and cephalosporins.", "", "Class · Sulfonamide antibiotics · Immune hapten neutropenia"]
+  ],
+  "sulfasalazine": [
+    ["101s", "row", "Sulfasalazine", "500–3,000 mg/day PO in 2–4 divided doses", null, "@"],
+    ["101s", "row", "Sulfasalazine", "Leukopenia, gastrointestinal upset, rash, avoid in sulfa allergy", null, "@"]
+  ],
+  "sulindac": [
+    ["52s", "row", "Renal and heart failure", "Avoid systemic NSAIDs in chronic", null, "Class · Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "sumatriptan": [
+    ["H48s", "line", "", "abort acute CVS with IV", "+ lorazepam or sumatriptan.", "Cyclic vomiting syndrome"]
+  ],
+  "sunitinib": [
+    ["98s", "line", "", "Tyrosine kinase inhibitors (TKIs) such", "thalidomide also causes hypothyroidism.", null]
+  ],
+  "supplemental-oxygen": [
+    ["81s", "line", "", "Target acute supplemental oxygen to SpO₂ 88%–92%.", "", "Acute COPD exacerbations"],
+    ["68s", "line", "", "Supplemental oxygen can mask hypoventilation on pulse oximetry.", "", "Opioids and perioperative care"]
+  ],
+  "suvorexant": [
+    ["44s", "row", "Suvorexant / Lemborexant (DORAs)", "Suvorexant 5–20 mg (12 hours),", null, "+"],
+    ["44s", "row", "Suvorexant / Lemborexant (DORAs)", "2025 AGS option, long half-life, CYP3A4", null, "+"]
+  ],
+  "tacrolimus": [
+    ["H56s", "line", "", "Other causes include epithelial sodium", "cyclosporine, tacrolimus and heparins.", "Impaired potassium excretion"]
+  ],
+  "tadalafil": [
+    ["38s", "key", "Tadalafil for urinary symptoms", "5 mg a day. Never", null, null],
+    ["H285s", "key", "PDE-5 inhibitor washout before nitrates", "Nitrates are contraindicated within 24", null, null]
+  ],
+  "tafamidis": [
+    ["73s", "line", "", "Tafamidis or acoramidis slows the", "vutrisiran is another option.", "Wild-type transthyretin amyloid cardiomyopathy"]
+  ],
+  "tamoxifen": [
+    ["89s", "hook", "", "Preventive tamoxifen or aromatase inhibitors", null, "Breast cancer prevention"]
+  ],
+  "tamsulosin": [
+    ["38s", "key", "Selective alpha-blockers", "Tamsulosin 0.4 to 0.8 mg,", null, null],
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "2–4 weeks; relaxes smooth muscle", null, "α1-Blockers · Speed and primary effect"]
+  ],
+  "tapentadol": [
+    ["68s", "row", "Tapentadol", "Norepinephrine activity may aid neuropathic pain", null, "+"]
+  ],
+  "tasimelteon": [
+    ["44s", "line", "", "Tasimelteon is a melatonin receptor", "(MT1 and MT2) agonist.", "Circadian rhythm disorders"]
+  ],
+  "temazepam": [
+    ["44s", "row", "Temazepam (benzodiazepine)", "Beers avoid, falls and delirium", null, "+"],
+    ["44s", "row", "Temazepam (benzodiazepine)", "7.5–30 mg (start 7.5 mg), 8.8 hours", null, "+"]
+  ],
+  "tenapanor": [
+    ["87s", "row", "Tenapanor", "Studied in younger adults (mean age 45)", null, "@"]
+  ],
+  "tenecteplase": [
+    ["H438s", "key", "IV thrombolysis", "Give it within 4.5 hours.", null, "Acute ischemic stroke · IV thrombolysis"]
+  ],
+  "tenofovir": [
+    ["86s", "line", "", "With kidney or bone disease,", "preferred over tenofovir disoproxil.", "Hepatitis B"]
+  ],
+  "terazosin": [
+    ["79s", "row", "Peripheral α1-antagonists (doxazosin, prazosin, terazosin, alfuzosin)", "Orthostatic hypotension, syncope, vasodilatory effects, cardiac arrhythmias", null, "+"]
+  ],
+  "terbinafine": [
+    ["86s", "row", "Trimethoprim–sulfamethoxazole (TMP-sulfa), antifungals", "Griseofulvin, terbinafine, ketoconazole toxicity worsened by alcohol", null, ""]
+  ],
+  "teriparatide": [
+    ["51s", "key", "Teriparatide", "20 mcg a day, at", null, null]
+  ],
+  "terlipressin": [
+    ["85s", "hook", "", "Octreotide or terlipressin on suspicion. Band, do not inject.", null, "Variceal bleeding care"]
+  ],
+  "testosterone": [
+    ["97s", "hook", "", "Metastatic prostate cancer is a", null, null],
+    ["97s", "key", "Follow-up on testosterone", "Check the hematocrit after 3", null, null]
+  ],
+  "tetanus-immune-globulin": [
+    ["16s", "line", "", "For an unvaccinated patient, start", "never needs immune globulin.", null]
+  ],
+  "tetracycline": [
+    ["31s", "line", "", "Doxycycline and tetracycline", null, "Pill esophagitis · Common culprits"],
+    ["85s", "line", "", "Side effects include salt overload,", "tetracycline, azithromycin, and quinolones.", "Antacids"]
+  ],
+  "thalidomide": [
+    ["88s", "line", "", "Always prevent and treat constipation", null, null]
+  ],
+  "theophylline": [
+    ["81s", "key", "Theophylline", "Target 8 to 12 mcg/mL.", null, null],
+    ["81s", "hook", "", "Theophylline raises the risk of seizures. Asked in 2024.", null, null]
+  ],
+  "thiamine": [
+    ["76s", "hook", "", "Thiamine deficiency causes high-output failure,", null, null],
+    ["23s", "key", "Alcohol withdrawal", "Benzodiazepines and thiamine, 50 to", null, null]
+  ],
+  "thiocolchicoside": [
+    ["103s", "line", "", "Generally avoid nonsteroidal anti-inflammatory drugs", "thiocolchicoside in older adults.", "Myofascial pain treatment"]
+  ],
+  "thiopental": [
+    ["28s", "row", "Thiopental", "Involuntary movements, cough, laryngospasm, hypersensitivity", null, "@"]
+  ],
+  "thioridazine": [
+    ["27s", "line", "", "Avoid anticholinergic low-potency drugs like chlorpromazine and thioridazine.", "", "Postoperative delirium"]
+  ],
+  "ticagrelor": [
+    ["74s", "line", "", "In non-ST-elevation ACS at age", null, "Non-ST-elevation ACS"],
+    ["74s", "hook", "", "Angioplasty in a very old", null, null]
+  ],
+  "ticarcillin": [
+    ["H58s", "line", "", "nonreabsorbable anions (IV carbenicillin/ticarcillin)", "", "Renal causes of metabolic alkalosis"]
+  ],
+  "ticlopidine": [
+    ["H120s", "line", "", "Ticlopidine (possibly clopidogrel) causes antibody-mediated", "(improves with withdrawal/dose reduction).", "Drug-induced microangiopathic hemolytic anemia"]
+  ],
+  "tigecycline": [
+    ["H315s", "row", "Intraabdominal (severe / biliary)", "Mild community extrabiliary: cefoxitin, ertapenem, moxifloxacin, or tigecycline", "", "Intraabdominal infection"]
+  ],
+  "timolol": [
+    ["33s", "row", "β-adrenergic blockers (second-line)", "Bradycardia, hypotension, decreased libido, bronchospasm,", null, "Class · Ophthalmic β-adrenergic blockers · Systemic side effects"]
+  ],
+  "tinidazole": [
+    ["85s", "line", "", "Avoid bismuth and antibiotics for", "any test of cure.", "Class · H. pylori eradication · Test of cure"]
+  ],
+  "tiotropium": [
+    ["81s", "line", "", "Long-acting muscarinic antagonists (LAMAs): Options", null, "Bronchodilators"]
+  ],
+  "tirofiban": [
+    ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
+  ],
+  "tizanidine": [
+    ["68s", "line", "", "tizanidine (often better tolerated, but risks orthostatic hypotension)", "", "Muscle relaxants"]
+  ],
+  "tobramycin": [
+    ["H321s", "row", "Aminoglycosides", "Freely filtered, accumulate in renal", null, "Class · Aminoglycosides"]
+  ],
+  "tocilizumab": [
+    ["101s", "row", "Tocilizumab", "4–8 mg/kg IV every 4", null, "@"],
+    ["100s", "hook", "", "With a high risk of", null, "Giant cell arteritis"]
+  ],
+  "tofacitinib": [
+    ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
+  ],
+  "tolazamide": [
+    ["99s", "line", "", "Avoid sulfonylureas as first- or", null, "Class · Sulfonylureas"]
+  ],
+  "tolcapone": [
+    ["61s", "line", "", "tolcapone requires liver monitoring", "", "COMT inhibitors"]
+  ],
+  "tolmetin": [
+    ["52s", "row", "Renal and heart failure", "Avoid systemic NSAIDs in chronic", null, "Class · Nonsteroidal anti-inflammatory drugs"]
+  ],
+  "tolterodine": [
+    ["47s", "row", "Antimuscarinics", "Tolterodine extended-release: 4 mg a day.", "", null],
+    ["47s", "row", "Antimuscarinic", "Immediate- and long-acting; CYP450 interactions", null, "Tolterodine"],
+    ["47s", "row", "Antimuscarinics", "Take care in glaucoma and", "They can precipitate retention.", "Class · Antimuscarinics"]
+  ],
+  "topiramate": [
+    ["H436s", "line", "", "Topiramate / zonisamide → renal", "also causes psychomotor slowing/glaucoma)", null]
+  ],
+  "topotecan": [
+    ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
+  ],
+  "torsemide": [
+    ["76s", "row", "Loop diuretics (furosemide, bumetanide, torsemide) ± metolazone", "Furosemide 20–160 mg, bumetanide 0.5–5", null, "+"],
+    ["76s", "row", "Loop diuretics (furosemide, bumetanide, torsemide) ± metolazone", "IV route bypasses bowel edema;", null, "+"]
+  ],
+  "tramadol": [
+    ["103s", "key", "Tramadol", "50 to 100 mg every", null, null],
+    ["52s", "key", "Harm from tramadol", "It is linked with higher", null, null],
+    ["52s", "hook", "", "Tramadol goes with higher mortality.", null, null]
+  ],
+  "trametinib": [
+    ["91s", "hook", "", "With osimertinib watch for pneumonitis", null, null]
+  ],
+  "trandolapril": [
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "trandolapril 4 mg daily", "", "Heart failure · ACE inhibitor target dose"],
+    ["76s", "row", "ACE inhibitors (captopril, enalapril, lisinopril, ramipril)", "Check BP, renal function, potassium;", null, "Class · ACE inhibitors · Monitoring"]
+  ],
+  "tranexamic-acid": [
+    ["H41s", "row", "3. Control bleeding", "500 mg/5 mL", "", "Hemoptysis · Topical / nebulized tranexamic acid"]
+  ],
+  "trastuzumab": [
+    ["92s", "hook", "", "Dose platinum carefully as renal", null, "Gastric cancer management"],
+    ["89s", "hook", "", "Trastuzumab can cause cardiomyopathy. Asked in 2026.", null, null]
+  ],
+  "trazodone": [
+    ["44s", "row", "Trazodone (antidepressant)", "25–150 mg after food", null, "+"],
+    ["44s", "row", "Trazodone (antidepressant)", "Insufficient evidence, fades at 2 weeks, orthostasis, priapism", null, "+"]
+  ],
+  "triamcinolone": [
+    ["52s", "line", "", "Intra-articular glucocorticoids (methylprednisolone, triamcinolone) treat", "painful despite oral drugs.", null]
+  ],
+  "triamterene": [
+    ["79s", "row", "Potassium-sparing diuretics (amiloride, eplerenone, triamterene, spironolactone)", "Monitor electrolytes and renal function for hyperkalemia", "", "Triamterene · Possible adverse effects and cautions"]
+  ],
+  "triazolam": [
+    ["44s", "line", "", "Triazolam is indicated only for", "tolerance develops with temazepam.", null]
+  ],
+  "trihexyphenidyl": [
+    ["61s", "key", "First drug over age 70", "In Parkinson disease (PD), levodopa", null, null]
+  ],
+  "trimethoprim": [
+    ["106s", "key", "Trimethoprim-sulfamethoxazole for cystitis", "First-line: 160/800 mg twice a", null, null],
+    ["104s", "hook", "", "Cystitis: no nitrofurantoin below creatinine", null, null]
+  ],
+  "trimethoprim-sulfamethoxazole": [
+    ["106s", "key", "Trimethoprim-sulfamethoxazole for cystitis", "First-line: 160/800 mg twice a", null, null],
+    ["104s", "hook", "", "Cystitis: no nitrofurantoin below creatinine", null, null]
+  ],
+  "trolamine-salicylate": [
+    ["52s", "line", "", "Salicylate rubefacients have scant data", "burning, stinging, or erythema.", "Class · Salicylate rubefacients"]
+  ],
+  "trospium": [
+    ["58s", "hook", "", "Stop trospium, other anticholinergics and", null, "Delirium · Precipitants and culprit drugs"]
+  ],
+  "tucatinib": [
+    ["89s", "hook", "", "Methotrexate causes mucositis and renal", null, null]
+  ],
+  "umeclidinium": [
+    ["81s", "line", "", "Long-acting muscarinic antagonists (LAMAs): Options", null, "COPD · Bronchodilators"]
+  ],
+  "umeclidinium-vilanterol-fluticasone": [
+    ["81s", "key", "Harms of inhaled corticosteroids", "Pneumonia: 1.2 to 1.6 times", null, "Ingredient · Fluticasone · Harms of inhaled corticosteroids"]
+  ],
+  "upadacitinib": [
+    ["101s", "row", "Upadacitinib", "15 mg PO once daily", null, "@"],
+    ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
+  ],
+  "urokinase": [
+    ["30s", "row", "Nonmetabolic: catheter occlusion", "Regular flushes; no line blood draws; urokinase", null, "Parenteral nutrition · Catheter occlusion"]
+  ],
+  "valacyclovir": [
+    ["107s", "key", "Oral antivirals for zoster", "Acyclovir 800 mg five times", null, null],
+    ["107s", "key", "Oral antivirals and the kidneys", "Valacyclovir every 12 hours at", null, null]
+  ],
+  "valproic-acid": [
+    ["60s", "line", "", "Mood stabilizers: Valproate does not", "sedation, ataxia and thrombocytopenia.", null],
+    ["H436s", "line", "", "Valproic acid: Hepatotoxicity, thrombocytopenia, hyperammonemia, tremor, weight gain.", null, null]
+  ],
+  "valsartan": [
+    ["76s", "hook", "", "Sacubitril/valsartan raises creatinine less often", null, null],
+    ["76s", "key", "Sacubitril with valsartan", "Start with 24/26 mg twice", null, null]
+  ],
+  "vancomycin": [
+    ["104s", "key", "Fulminant C. difficile", "Hypotension, shock, ileus or toxic", null, null]
+  ],
+  "vardenafil": [
+    ["37s", "row", "Vardenafil (empty stomach; LOE A)", "5–20 mg", null, "+"],
+    ["H285s", "key", "PDE-5 inhibitor washout before nitrates", "Nitrates are contraindicated within 24", null, null]
+  ],
+  "varenicline": [
+    ["23s", "key", "Varenicline", "0.5 mg daily on days", null, null],
+    ["81s", "row", "Varenicline", "Highest short-term quit rate with NRT; watch neuropsychiatric symptoms", null, "@"]
+  ],
+  "vecuronium": [
+    ["28s", "line", "", "Rocuronium and vecuronium are intermediate-acting", "by neostigmine or sugammadex.", "Neuromuscular blockers and reversal"]
+  ],
+  "vemurafenib": [
+    ["93s", "line", "", "Confirm BRAF V600 status before", "rapid response is needed.", "Melanoma"]
+  ],
+  "venetoclax": [
+    ["95s", "hook", "", "Unfit adults get venetoclax plus", null, "Acute myeloid leukemia"]
+  ],
+  "venlafaxine": [
+    ["103s", "key", "Venlafaxine dose", "75 to 100 mg a", null, "Fibromyalgia · Venlafaxine dose"],
+    ["60s", "hook", "", "With clonazepam, venlafaxine, mirtazapine and", null, null]
+  ],
+  "verapamil": [
+    ["87s", "hook", "", "Black coffee can move the", null, null],
+    ["79s", "hook", "", "Dihydropyridines cause ankle edema. Verapamil", null, null],
+    ["79s", "row", "CCBs — non-dihydropyridines (diltiazem, verapamil)", "Sinus bradycardia, heart block, heart", null, "+"]
+  ],
+  "vericiguat": [
+    ["76s", "line", "", "Vericiguat—an oral soluble guanylyl cyclase", "in 2022 AHA/ACC/HFSA guidelines).", "Heart failure with reduced ejection fraction"]
+  ],
+  "vibegron": [
+    ["47s", "row", "Beta-3 agonists: mirabegron 25–50 mg/d. Vibegron 75 mg/d", "Vibegron avoids hypertension and CYP2D6 warnings (monitor digoxin)", "", "Vibegron 75 mg/d"]
+  ],
+  "vilanterol": [
+    ["81s", "line", "", "Maintenance agents include formoterol, arformoterol,", "salmeterol, olodaterol, and vilanterol.", "Long-acting β₂-agonists (LABAs)"],
+    ["81s", "line", "", "monitor heart risk for 30", "a LABA or LAMA.", "Class · Long-acting β₂-agonists (LABAs)"]
+  ],
+  "vilanterol-fluticasone": [
+    ["81s", "key", "Harms of inhaled corticosteroids", "Pneumonia: 1.2 to 1.6 times", null, "Ingredient · Fluticasone · Harms of inhaled corticosteroids"]
+  ],
+  "vilanterol-umeclidinium": [
+    ["80s", "row", "LABA / LAMA", "Vilanterol / umeclidinium", null, null],
+    ["81s", "line", "", "monitor heart risk for 30", "a LABA or LAMA.", "Class · LABA / LAMA"]
+  ],
+  "vildagliptin": [
+    ["99s", "row", "DPP-4 inhibitors (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin)", "Urticaria / angioedema; possible ↑pancreatitis risk", "", "DPP-4 inhibitors · Cons"]
+  ],
+  "vinblastine": [
+    ["88s", "line", "", "Always prevent and treat constipation", null, "Constipation during cancer treatment"]
+  ],
+  "vincristine": [
+    ["88s", "line", "", "Always prevent and treat constipation", null, null]
+  ],
+  "vinorelbine": [
+    ["89s", "row", "Vinorelbine", "Peripheral neuropathy, alopecia, vesication, rare myelosuppression", null, "+"]
+  ],
+  "vismodegib": [
+    ["93s", "key", "Hedgehog pills for basal cell cancer", "For metastatic or inoperable locally", null, null]
+  ],
+  "vitamin-b12": [
+    ["104s", "hook", "", "An albumin below 3 g/dL", null, null],
+    ["88s", "key", "How common depression is with cancer", "17% to 25% have it,", null, null],
+    ["63s", "hook", "", "Screen treatable causes: liver and", null, "Neurodegenerative clinical approach"]
+  ],
+  "vitamin-k": [
+    ["27s", "row", "Warfarin (INR 2.0–3.0)", "Continue for low bleeding risk;", null, null]
+  ],
+  "voriconazole": [
+    ["H79s", "row", "CNS infections", "CNS Aspergillus: voriconazole; Mucorales: liposomal", "on echinocandins—poor CNS penetration).", ""]
+  ],
+  "warfarin": [
+    ["77s", "key", "Valvular atrial fibrillation", "Warfarin, whatever the score. Moderate", null, null],
+    ["106s", "hook", "", "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria).", null, null]
+  ],
+  "zafirlukast": [
+    ["80s", "row", "Leukotriene receptor antagonist (LRA)", "Controller medication; not as effective as ICS", null, "Class · Leukotriene receptor antagonist (LRA) · Asthma"]
+  ],
+  "zaleplon": [
+    ["44s", "row", "Zolpidem / Zaleplon (Z-drugs)", "Beers avoid, rapid onset, complex behaviors", null, "+"],
+    ["44s", "row", "Zolpidem / Zaleplon (Z-drugs)", "Zolpidem 5 mg (3 hours,", null, "+"]
+  ],
+  "zanamivir": [
+    ["108s", "key", "Prophylaxis after influenza exposure", "Oseltamivir is an option alongside", null, null],
+    ["108s", "row", "Zanamivir (inhaled)", "Can provoke bronchospasm; not recommended in asthma or COPD", null, "+"]
+  ],
+  "zidovudine": [
+    ["103s", "hook", "", "Review medications for painful myopathy", null, null]
+  ],
+  "ziprasidone": [
+    ["58s", "line", "", "Trials show no consistent benefit", null, "Delirium"]
+  ],
+  "zoledronic-acid": [
+    ["51s", "row", "Zoledronic acid 5 mg IV yearly", "A flu-like reaction can follow", null, "+"],
+    ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"],
+    ["90s", "line", "", "Of the bisphosphonates tested in", "effective against bone metastases.", "Advanced prostate cancer"]
+  ],
+  "zolpidem": [
+    ["44s", "row", "Zolpidem / Zaleplon (Z-drugs)", "Beers avoid, rapid onset, complex behaviors", null, "+"],
+    ["44s", "row", "Zolpidem / Zaleplon (Z-drugs)", "Zolpidem 5 mg (3 hours,", null, "+"]
+  ],
+  "zopiclone": [
+    ["43s", "line", "", "Avoid starting benzodiazepines, z-drugs, or", "favor nonpharmacological sleep therapy.", "Class · Nonbenzodiazepine hypnotics"]
+  ]
+}

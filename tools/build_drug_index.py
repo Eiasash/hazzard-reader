@@ -309,9 +309,9 @@ def medicine_source(text):
     return MEDICINE_SOURCE_PROSE.sub(source_list, READING_TRANSCRIPTION.sub('', text))
 
 
-def rendered_chapters():
+def rendered_chapters(include_study=False):
     entries = [e for e in json.loads((ROOT/'manifest.json').read_bytes())['chapters']
-               if re.fullmatch(r'\d+s?', e['number'])]
+               if re.fullmatch(r'\d+s?', e['number']) or include_study and re.fullmatch(r'H\d+s|articles', e['number'])]
     texts = [medicine_source((ROOT/'chapters'/e['file']).read_text(encoding='utf-8')) for e in entries]
     script = "const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
     rendered = json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(texts),capture_output=True,text=True,encoding='utf-8',check=True).stdout)
@@ -327,7 +327,7 @@ def rendered_chapters():
         yield entry,re.sub(r'<h([123])>([\s\S]*?)</h\1>',heading,html)
 
 
-def blocks_for(entry,html,bounds,anchors=None):
+def blocks_for(entry,html,bounds,anchors=None,root=None):
     """Walk source order. A page break inside a paragraph changes only later words."""
     ch = entry['number']
     study = ch.endswith('s')
@@ -395,7 +395,7 @@ def blocks_for(entry,html,bounds,anchors=None):
         if node is block:
             flush();owner=None
 
-    root=Tree(html).root
+    if root is None:root=Tree(html).root
     visit(root);flush()
     # Some printed chapter-end pages contain only references and have no anchor.
     page_anchors={n.attrs['id'] for n in root.walk() if PAGE_ANCHOR.fullmatch(n.attrs.get('id',''))}
@@ -409,12 +409,21 @@ def blocks_for(entry,html,bounds,anchors=None):
     return output
 
 
-def corpus(anchors=None):
+def corpus(anchors=None,study=None):
     toc=json.loads((ROOT/'data/mcq/hazzard8e-toc.json').read_bytes())['chapters']
     bounds={r['chapter']:(r['start'],r['end']) for r in toc}
     blocks=[]
-    for entry,html in rendered_chapters():
-        blocks.extend(blocks_for(entry,html,bounds,anchors))
+    aids=json.loads((ROOT/'data/memory-aids.json').read_bytes())['chapters'] if study is not None else {}
+    for entry,html in rendered_chapters(include_study=study is not None):
+        chapter=entry['number']
+        root=Tree(html).root
+        if study is not None and chapter.endswith('s'):
+            for row in study_lines(root):
+                study.append((chapter,*row))
+            for row in study_hooks(chapter,aids):
+                study.append((chapter,*row))
+        if re.fullmatch(r'\d+s?',chapter):
+            blocks.extend(blocks_for(entry,html,bounds,anchors,root))
     return blocks
 
 
@@ -778,6 +787,141 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
     return result
 
 
+# A study line need not have a matching page in the printed book. Keep it
+# separate from page citations. Only complete sentences or labelled rows
+# from the Study page itself can appear above the list of links.
+def study_lines(root):
+    heading = section = ''
+    for node in root.walk():
+        if node.tag == 'h2':
+            section = clean(node.text())
+        if node.tag in HEADINGS:
+            heading = clean(node.text())
+        if (SKIP_SECTION.fullmatch(section) or section in {
+                'References', 'Book quirks', 'Past exam questions', 'Past-exam questions',
+                'Test yourself', 'Sources', 'Source notes'} or not node.parent):
+            continue
+        if node.tag not in {'p', 'li', 'tr'}:
+            continue
+        parent=node.parent
+        while parent and not (parent.tag in ('td','th','nav','blockquote','del')
+                or parent.tag=='details' and 'memory-hook' not in parent.attrs.get('class','').split()
+                or 'data-reader-metadata' in parent.attrs
+                or 'note' in parent.attrs.get('class','').split()):
+            parent=parent.parent
+        if parent or 'study-question-row' in node.attrs.get('class',''):
+            continue
+        if node.tag=='tr':
+            cells=[n for n in node.children if isinstance(n,Node) and n.tag=='td']
+            if len(cells)<2:
+                continue
+            label=plain(cells[0].text())
+            if section=='Key numbers':
+                years=[plain(span.text()) for cell in cells[2:] for span in cell.walk()
+                       if 'exam-chip' in span.attrs.get('class','').split()]
+                # Each <br> in a key row separates instructions. Keep a
+                # regimen and all of its exceptions together.
+                lines=['']
+                for child in cells[1].children:
+                    if isinstance(child,Node) and child.tag=='br':
+                        lines.append('')
+                    else:
+                        lines[-1]+=child.text() if isinstance(child,Node) else child
+                yield 'key',label,[plain(line) for line in lines if line],', '.join(years)
+            else:
+                table=node.parent
+                while table and table.tag!='table':
+                    table=table.parent
+                if not table:
+                    continue
+                heads=[clean(h.text()) for h in table.walk() if h.tag=='th']
+                for i,cell in enumerate(cells[1:],1):
+                    name=heads[i] if i<len(heads) else ''
+                    if re.search(r'page|source|asked|reference',name,re.I):
+                        continue
+                    text=cell.text()
+                    for span in cell.walk():
+                        if 'study-source-link' in span.attrs.get('class','').split():
+                            text=text.replace(span.text(),'')
+                    yield 'row',label,[plain(text)],name
+        elif not any(n!=node and n.tag in {'li','p','table','details'} for n in node.walk()):
+            text=plain(node.text())
+            for span in node.walk():
+                if 'study-source-link' in span.attrs.get('class','').split():
+                    text=text.replace(span.text(),'')
+            text=re.sub(r' \(p\. \d+\)(?=\.)', '', text)
+            yield 'line','',[text],heading
+
+
+def study_hooks(chapter, aids):
+    for aid in aids.get(chapter,[]):
+        if aid.get('mnemonic'):
+            yield 'cue',aid['title'],[aid['mnemonic']],''
+        for i,group in enumerate(aid.get('groups',[]),1):
+            for n,text in enumerate(group['items'],1):
+                if f'{i}.{n}' not in aid.get('revisionRepeats',[]):
+                    yield 'hook','',[bank_text(text)],aid['title']
+
+
+# The locator format is [chapter, source type, row name, first words,
+# last words, display heading]. Null last words select the entire block.
+# Null heading keeps the row name, @ the column name, + keeps both.
+# Always take the text from the actual page. A revised or ambiguous
+# source must not silently attach the old regimen to a different row.
+def study_words(text):
+    return ''.join(ch.lower() if ch.isalpha() or ch.isdecimal() else ' ' for ch in text).split()
+
+
+def selected_line(records, locator):
+    chapter,kind,row,first,last,label=locator
+    matches=[]
+    for heading,body,context in records[chapter,kind]:
+        if row and not heading.startswith(row):
+            continue
+        if last is None:
+            if not body.startswith(first):continue
+            text=body
+        else:
+            start=body.find(first)
+            if start<0:continue
+            end=body.find(last,start+len(first)) if last else start+len(first)
+            if end<0:continue
+            text=body[start:end+len(last)]
+        name={None:heading,'@':context,'+':heading+' · '+context}.get(label,label)
+        rev=kind in ('key','hook','cue') and re.fullmatch(r'\d+s',chapter)
+        # A printed locator is not visible in the study line.
+        words=study_words(text.split('): ',1)[-1] if '(p. ' in text else text)
+        if not words:continue
+        # Prefer a distinctive phrase when a sentence has a very
+        # general opening shared by more than one medicine.
+        if not row and len(words)>9:
+            words=words[4:]
+        if kind=='row' and len(words)>7:
+            words=words[-7:]
+        line={'chapter':chapter,'focus':'revision' if rev else 'full','text':text,
+              'cue':' '.join(words[:5])}
+        if name:line['label']=name
+        if kind=='key' and re.fullmatch(r'20\d\d(?:,\s*20\d\d)*',context):
+            line['years']=context
+        if kind in ('row','key') and row:
+            line['row']=' '.join(study_words(row)[:5])
+        matches.append(line)
+    if matches and all(row==matches[0] for row in matches):
+        return matches[0]
+
+
+def add_study_lines(source, medicines):
+    selections=json.loads((ROOT/'tools/drug-study-selections.json').read_bytes())
+    records=defaultdict(list)
+    for chapter,kind,heading,lines,context in source:
+        if lines:
+            records[chapter,kind].append((heading,' '.join(lines),context))
+    for identity,locators in selections.items():
+        if identity not in medicines:continue
+        chosen=[line for ref in locators if (line:=selected_line(records,ref))]
+        if chosen:medicines[identity]['studyLines']=chosen
+
+
 def build(destination=None, audit=None, book=None):
     catalog=json.loads((ROOT/'data/drug-aliases.json').read_bytes())
     entries=catalog['entries']
@@ -822,7 +966,8 @@ def build(destination=None, audit=None, book=None):
                 members[cls].add(identity)
 
     anchors={}
-    blocks=corpus(anchors)
+    study=[]
+    blocks=corpus(anchors,study)
     by_chapter=defaultdict(list)
     for row in catalog.get('tables',[]):
         page=row.get('page') or int(PAGE_ANCHOR.fullmatch(row['anchor'])[1])
@@ -1172,6 +1317,8 @@ def build(destination=None, audit=None, book=None):
         for source in old['sources']:
             if source not in current['sources']:current['sources'].append(source)
         records.remove(old)
+    medicines={e['id']:e for e in records if e['kind']=='drug' and (e['passages'] or e['questions'])}
+    add_study_lines(study, medicines)
     if audit is not None:
         Path(audit).write_text(json.dumps({'omittedStudy':omissions,'sourceErrors':evidence_errors,'checkedPdfEntryBlocks':print_report['checkedPdfEntryBlocks'],'coveredPdfEntryBlocks':print_report['coveredPdfEntryBlocks']},ensure_ascii=False),encoding='utf-8')
     if evidence_errors and (destination is None or audit is None):
