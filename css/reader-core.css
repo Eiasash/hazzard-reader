@@ -2326,6 +2326,20 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 .reader-symbol::before {content:attr(data-shown)}
 .reader-symbol-original {font-size:0!important;line-height:0!important}
 #copy span.reading-empty-anchor {display:inline!important;position:relative;max-block-size:0;white-space:normal}
+
+/* On paper: the whole page under its name, without the app around it. */
+@media print {
+  @page {margin:14mm}
+  html, body, body :has(#copy) {display:block!important;position:static!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0!important;overflow:visible!important;contain:none!important;transform:none!important;background:#fff!important}
+  body > :not(:has(#copy)):not(#chapterHeader), #chapterHeader :is(a, button, nav), #copy :is(button, .reading-asked, .exam-count) {display:none!important}
+  #chapterHeader, #chapterHeader .chapter-heading, #chapterHeaderTitle {display:block!important;position:static!important;width:auto!important;max-width:none!important;height:auto!important;padding:0!important;transform:none!important;border:0!important;box-shadow:none!important;background:#fff!important;text-align:start!important}
+  #chapterHeader {margin-block-end:16px!important}
+  #copy {width:auto!important;max-width:none!important}
+  :root[data-theme=dark] :is(#copy, #copy *, #chapterHeaderTitle) {color:#111!important}
+  #copy * {content-visibility:visible!important}
+  #copy :is(h2, h3, h4) {break-after:avoid}
+  #copy :is(tr, .mistake-trap, .memory-hook) {break-inside:avoid}
+}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {
