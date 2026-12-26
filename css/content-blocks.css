@@ -497,5 +497,5 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 :is(#copy,#tableViewer) table.visual-grid .table-scale-caption {font-weight:400;color:var(--text);padding-block-start:6px}
 :is(#copy,#tableViewer) table.visual-grid.visual-cards[data-uniform-fields] tbody td[data-column] {grid-column:1/-1}
 .reader-symbol::before {content:attr(data-shown)}
-.reader-symbol-original {font-size:0;line-height:0}
+.reader-symbol-original {font-size:0!important;line-height:0!important}
 #copy span.reading-empty-anchor {display:inline!important;position:relative;max-block-size:0;white-space:normal}

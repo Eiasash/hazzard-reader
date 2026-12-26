@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1052",
+      "date": "2026-12-26",
+      "changes": [
+        "In the tables of the Harrison pages an arrow or a power of ten is shown once, not twice.",
+        "The Light theme stays light on a phone or browser that darkens web pages by itself."
+      ]
+    },
+    {
       "version": "v1051",
       "date": "2026-12-26",
       "changes": [

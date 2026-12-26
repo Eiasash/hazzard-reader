@@ -30,7 +30,7 @@
   --row-title-size: 19px; --row-title-line: 25px;
 }
 :root {
-  color-scheme:light;
+  color-scheme:only light;
   --ui:"Noto Sans","Noto Sans Hebrew",Inter,Heebo,system-ui,sans-serif;
   --reading:var(--ui);
   --ink:var(--text); --accent:var(--blue); --accent-soft:var(--pale);
