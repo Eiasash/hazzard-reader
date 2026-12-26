@@ -1742,7 +1742,7 @@
     "study-target": [
       "81s",
       "full",
-      "at least 2 cardinal symptoms dyspnea sputum volume"
+      "short acting bronchodilators prednisone 40 mg and an oral antibiotic"
     ]
   },
   "mcq-5dc3628b27aba20802051836": {
@@ -17208,6 +17208,62 @@
       "59s",
       "full",
       "preserved although tasks may take longer"
+    ]
+  },
+  "mcq-1d7675d40164e88332093c6a": {
+    "study-target": [
+      "81s",
+      "full",
+      "pulmonary rehabilitation lowers the risk of hospitalization"
+    ]
+  },
+  "mcq-26e8f15baa3a145e21c8d533": {
+    "study-target": [
+      "81s",
+      "full",
+      "89 with heart failure pulmonary hypertension or hematocrit above"
+    ]
+  },
+  "mcq-18741c7ea62219890efeda8a": {
+    "study-target": [
+      "81s",
+      "full",
+      "impaired with helper follows no commands"
+    ]
+  },
+  "mcq-0a8fce186272773039f15df2": {
+    "study-target": [
+      "81s",
+      "full",
+      "appear to speed up above 1000 micrograms a day"
+    ]
+  },
+  "mcq-6a3a4989b7a53b19593f44a7": {
+    "study-target": [
+      "81s",
+      "full",
+      "pcv13 once then ppsv23 once 6 to 12 months"
+    ]
+  },
+  "mcq-8a61d27740b818d564cb66db": {
+    "study-target": [
+      "81s",
+      "full",
+      "stomach ulcer and upper gastrointestinal bleeding are not listed"
+    ]
+  },
+  "mcq-e53fe32921107e7f9d4490f5": {
+    "study-target": [
+      "81s",
+      "full",
+      "the ratio falls with age so the fixed limit of"
+    ]
+  },
+  "mcq-f94957c688e051f74a5dd7d3": {
+    "study-target": [
+      "81s",
+      "full",
+      "at least 16 hours a day"
     ]
   }
 }
