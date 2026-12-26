@@ -31,7 +31,7 @@ If falls, stiffness or autonomic failure came first, see the look-alikes of Park
 - **Occipital lobes low**, with the posterior cingulate relatively spared (**cingulate island sign**): DLB.
 - **Large ventricles**, with sulci crowded at the vertex and a cortex that has shrunk little: normal pressure hydrocephalus.
 - **Cortex and striatum bright**, seen best on diffusion MRI: Creutzfeldt-Jakob disease.
-- **"Hot cross bun" in the pons**, or a slit beside the putamen: multiple system atrophy. Neither is sensitive or specific.
+- **"Hot cross bun" in the pons**, from degenerated pontocerebellar fibers, or a slit beside the putamen: multiple system atrophy. Neither is sensitive or specific.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–984</a>, <a href="?chapter=63#p986">986–987</a>, <a href="?chapter=63#p989">989</a>, <a href="?chapter=63#p991">991</a>, <a href="?chapter=63#p993">993</a>, <a href="?chapter=57#p862">Ch. 57 p. 862</a>, <a href="?chapter=57#p873">873</a>, <a href="?chapter=57#p876">876</a>, <a href="?chapter=59#p908">Ch. 59 p. 908</a>; Harrison 22e, pp. 196–197, 3497, 3530–3531</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-67b7012b2c6b8397c06e1497,mcq-7892555b8057c689d6d7f8d4">Asked 2x · 2025, 2021</a></p>
@@ -220,13 +220,13 @@ An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsc
 
 - **Postconcussive syndrome:** **irritability, anxiety, depression, even subtle personality change**, with headache, dizziness, poor sleep, fatigue and poor memory. Reassure, lighten his tasks for now, treat the headache. It usually settles, sometimes after many months, but may stay.
 - **Subdural hematoma:** confusion or drowsiness over days to weeks, even after a slight blow. Urgent [CT](?chapter=64s&focus=full) or MRI.
-- **Pituitary failure:** fatigue, weight loss, low pressure, low sodium, even after a mild injury. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
+- **Pituitary failure:** fatigue, weight loss, low pressure, low sodium, even after a mild injury. This suggests a lack of ACTH: measure morning cortisol. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 **Exam:** Postconcussive syndrome is common (**30% to 80%**). Injury severity does not directly predict it, though the paper also accepted the opposite.
 
 Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
-<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 3572, 3575; NICE NG232 head injury guideline, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3572, 3575; NICE NG232 head injury guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44">Asked 1x · 2024</a></p>
 
 ## First seizure in old age
