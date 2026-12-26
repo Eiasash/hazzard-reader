@@ -367,29 +367,23 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 20–130 G/L | Otherwise unexplained lowest platelet count that scores 2 points toward antiphospholipid syndrome (APS) classification. | 2026 |
-| 3–10 days (day 5) | A platelet fall this long after a drug is started points to an immune recall (anamnestic) reaction. | <span class="exam-chip">2026</span> |
-| 5–14 days | Heparin-induced thrombocytopenia (HIT) typically starts this long after heparin is begun. | <span class="exam-chip">2022</span> |
-| Heart rate over 100 | In the Wells pulmonary embolism (PE) score it gives 1.5 points. Signs of deep vein thrombosis (DVT) give 3 points. An alternative diagnosis less likely than PE also gives 3 points. | <span class="exam-chip">2021</span> |
-| Padua points | Previous venous thromboembolism (VTE) scores 3. Cancer also scores 3. Immobility for 3 days or more scores 3. Trauma or surgery in the last month scores 2. | <span class="exam-chip">2021</span> |
-| Under 24 hours or over 2 weeks | In drug-induced thrombocytopenia, a fall within 24 hours means an antibody was already there, and one after more than 2 weeks means marrow suppression or a new antibody (primary alloimmunization). | — |
-| Below 100 × 10⁹/L | An isolated platelet count this low defines primary immune thrombocytopenia (ITP). | — |
-| Below 30 × 10⁹/L | In newly diagnosed ITP with no bleeding or minor bleeding, steroids are started below this count. | — |
-| 0.5–2.0 mg/kg a day | The first-line prednisone dose in ITP. The other choice is dexamethasone 40 mg a day for 4 days. | — |
-| Age × 10 µg/L | For assays whose usual cutoff is 500 µg/L, this is the age-adjusted D-dimer cutoff. It is validated in outpatients aged 50 or older. | — |
-| Wells scores | DVT is unlikely below 2 points and likely at 2 or more. PE is unlikely at 4 points or less and likely above 4. | — |
-| Padua ≥4 | High VTE risk in hospitalized medical patients | — |
-| HAS-BLED 3 or more | A score in the high bleeding risk range. Use it to find and fix bleeding risks, not to withhold anticoagulation. | — |
-| At least 12 weeks | The wait before a positive antiphospholipid antibody test is repeated to confirm APS. | — |
-| 80 U/kg; 18 U/kg/h | The unfractionated heparin bolus and then the infusion for VTE. The target anti-Xa level is 0.35 to 0.7 U/mL. | — |
-| INR 2.0–3.0 | The target international normalized ratio (INR) on warfarin. Overlap a parenteral anticoagulant for at least 5 days, and until the INR has been over 2.0 for at least 24 hours. | — |
-| 10 mg twice daily for 7 days, then 5 mg twice daily | Apixaban for acute VTE. After 6 months of full-dose treatment the dose can be lowered to 2.5 mg twice daily. | — |
-| 15 mg twice daily for 21 days, then 20 mg a day | Rivaroxaban for acute VTE. Avoid it if creatinine clearance (CrCl) is below 30 mL/min. After 6 months of full-dose treatment the dose can be lowered to 10 mg once daily. | — |
-| 150 mg twice daily (after 5 days) | Dabigatran for VTE, after parenteral anticoagulation. Avoid it if CrCl is below 30 mL/min. | — |
-| 60 mg a day (after 5 days) | Edoxaban for VTE, after parenteral anticoagulation. Give 30 mg a day if CrCl is 15 to 50 mL/min, and avoid it below 15 mL/min. The Savaysa label also gives 30 mg once daily at 60 kg or less | — |
-| 3 months or longer | For VTE provoked by a transient risk factor, 3 months are enough. Unprovoked VTE with low to moderate bleeding risk gets more than 3 months. Nearly 20% of unprovoked VTE recurs within 2 years. | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Platelet fall after a drug | Within 24 hours: antibody already there.<br>Day 3 to 10: immune recall, as with trimethoprim-sulfamethoxazole.<br>After 2 weeks: marrow, or a new antibody. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a></span> · <span class="exam-chip">2026</span> |
+| Antiphospholipid syndrome | An unexplained lowest platelet count of 20 to 130 G/L scores 2 points toward classification.<br>Repeat a positive antibody test after at least 12 weeks. | <span class="study-source-link">Harrison 22e, p. 2838, <a href="?chapter=96#p1516">p. 1516</a></span> · <span class="exam-chip">2026</span> |
+| Heparin-induced thrombocytopenia (HIT) | It typically starts 5 to 14 days after heparin, with clots rather than bleeding.<br>Stop all heparin and give another anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>, Harrison 22e, p. 948</span> · <span class="exam-chip">2022</span> |
+| Wells points for pulmonary embolism | 3 each: signs of a leg clot, embolism likelier than other causes.<br>1.5 each: heart rate over 100, surgery or immobility, earlier clot.<br>1 each: hemoptysis, cancer. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> · <span class="exam-chip">2021</span> |
+| Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Wells score: likely or not | Deep vein thrombosis (DVT) is likely at 2 or more.<br>Pulmonary embolism (PE) is likely above 4. | <span class="study-source-link"><a href="?chapter=96#p1517">p. 1517</a>, <a href="?chapter=96#p1518">p. 1518</a></span> |
+| Age-adjusted D-dimer cutoff | From age 50 in outpatients: age × 10 µg/L, on assays with a usual cutoff of 500. | <span class="study-source-link"><a href="?chapter=96#p1518">p. 1518</a></span> |
+| Immune thrombocytopenia (ITP) | Isolated platelets below 100 × 10⁹/L define it.<br>Treat below 30 with no or minor bleeding: prednisone 0.5 to 2.0 mg/kg a day, or dexamethasone 40 mg a day for 4 days. | <span class="study-source-link"><a href="?chapter=96#p1513">p. 1513</a>, <a href="?chapter=96#p1514">p. 1514</a></span> |
+| Apixaban for a clot | 10 mg twice daily for 7 days, then 5 mg twice daily.<br>After 6 months, 2.5 mg twice daily is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
+| Rivaroxaban for a clot | 15 mg twice daily for 21 days, then 20 mg a day.<br>Avoid below a creatinine clearance (CrCl) of 30 mL/min. After 6 months, 10 mg is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
+| Dabigatran and edoxaban | Both start after 5 days of parenteral therapy. Dabigatran: 150 mg twice daily, not below CrCl 30.<br>Edoxaban: 60 mg a day, 30 mg if CrCl is 15 to 50, none below 15. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a></span> |
+| How long to anticoagulate | Provoked by a passing risk factor: 3 months.<br>Unprovoked with low to moderate bleeding risk: longer. Nearly 20% recur within 2 years. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a></span> |
+| Starting warfarin for a clot | Overlap heparin at least 5 days, and until the international normalized ratio (INR) is over 2.0 for 24 hours.<br>Target INR 2.0 to 3.0. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
+| Heparin infusion for a clot | 80 U/kg bolus, then 18 U/kg/h.<br>Anti-Xa target 0.35 to 0.7 U/mL. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
+| HAS-BLED score | 3 or more is high bleeding risk. Fix the risks. It is not a reason to withhold the anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a>, <a href="?chapter=77#p1202">Ch. 77, p. 1202</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset), p. 2838 (Table 369-2, 2023 ACR/EULAR antiphospholipid syndrome classification criteria) and p. 2446 (warfarin over DOACs in APS); <a href="?chapter=77#p1202">Hazzard p. 1202</a> (ch. 77; HAS-BLED score of 3–9 is high risk); Pradaxa (dabigatran) and Savaysa (edoxaban) prescribing information, 2026; Righini et al., JAMA, 2026 (ADJUST-DVT); Lavon &amp; Tamir, Sci Rep, 2022, Table 1 (Padua).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>

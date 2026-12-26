@@ -490,7 +490,7 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 | Nonsteroidal anti-inflammatory drugs | At most a day: ibuprofen 2400 mg, naproxen 1000 mg, diclofenac 150 to 200 mg.<br>Avoid indomethacin and ketorolac. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
 | Follow-up on an opioid | See the patient 1 to 4 weeks after starting, and then at least every 3 months.<br>Think twice above 50 morphine mg equivalents (MME) a day, and avoid more than 90. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
 | Benzodiazepines and muscle relaxants | No benzodiazepine with an opioid. Daily use for more than 30 days may cause dependence.<br>No baclofen if the estimated glomerular filtration rate is below 60. | <span class="study-source-link"><a href="?chapter=68#p1065">p. 1065</a>, AGS Beers 2023, Table 6</span> |
-| Capsaicin 0.075% cream | A thin film to the affected area, up to QID. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a></span> · <span class="exam-chip">2020</span> |
+| Capsaicin 0.075% cream | A thin film on intact skin, up to 4 times a day.<br>It takes 4 to 6 weeks of regular use to work. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a>, Ham's 8e, Table 32.3</span> · <span class="exam-chip">2020</span> |
 
 Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale, including which ones suit cognitive decline.
 
