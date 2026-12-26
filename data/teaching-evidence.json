@@ -334334,12 +334334,6 @@
       "firstSix": "There is a consistent higher mortality",
       "sha256": "5a2fc97f0db478f83da61631328ab9809382199f97cc191bf8f43b735012d29f"
     },
-    "study/30s/row/eb45e5ff0245a8ba648f@c298aed465ac6341c4f6678f7c0b311a8ed8f0a23acb814afae1b89f49c0d620": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "One approach is to intervene if",
-      "sha256": "042a27175f07842096e8ef15d3f467bdc506486d6461b2e435f25686ff4605af"
-    },
     "study/30s/sentence/0059b68bb0b207086946@0059b68bb0b207086946b47dae34471cf9de9f6207a4985db80fed94d367d1ff": {
       "source": "Harrison 22e",
       "locator": "p. 2100",
@@ -520553,12 +520547,6 @@
       "firstSix": "Between the second and ninth decades",
       "sha256": "3a8a8ba4ce6b6bc8b97a9ef56edac52b0e486fd59a2d0c0cf0d3cc9b932eef6c"
     },
-    "study/30s/row/6b1b8d3c93829c59d9a5@c80fe5ac639f4d03869d0eb27448a7613ee937f9cdc886956b535c0d3854672f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
-      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
-    },
     "study/30s/sentence/8b18620b96bfc1d74635@8b18620b96bfc1d7463517bf1d9b050af9b8de3293d52a607bd5fdbb70c499b6": {
       "source": "Hazzard 8e",
       "locator": "p. 428",
@@ -520769,12 +520757,6 @@
       "firstSix": "False-positive results occur when water contaminates",
       "sha256": "552273be90caefbb3db411b01092d0114d153136753f4706449a5ca9fd548c86"
     },
-    "study/30s/row/48acee4be3f309f5339c@0a7517f3a3621a9e28565e50945e8cc1e2e6b10d85f6061b8f3172eb7ba56ce7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "They also advise supplemental PN be",
-      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
-    },
     "study/30s/row/0cf1dadf2c0947236c91@c325fcac5ba0b241d1433acc5a759f9239fe1704d47ce16fbdd1c8d8e87cee93": {
       "source": "Hazzard 8e",
       "locator": "p. 428",
@@ -520798,20 +520780,6 @@
       "locator": "p. 432",
       "firstSix": "When significant diarrhea occurs infectious causes",
       "sha256": "6f656d70d4db4fef03697ea6c1651439e84e0e1d0da2e705301ab4b110a146f2"
-    },
-    "study/30s/sentence/c5b12c646ef0d43044c1@c5b12c646ef0d43044c16abbbcc6d9bee247c4bc23efa56968d680aa855f84ee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 425",
-      "firstSix": "However attempts should be made to",
-      "sha256": "edb72f28eb9dda1bdee31119c7d130c02f24f709f2b17ef51591f6c744490d53",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 425",
-          "firstSix": "Therefore delay in instituting nutritional support",
-          "sha256": "8501cd448a6e436215e01af0891987e6e283382e8b2bcdc4f948b90169fd72df"
-        }
-      ]
     },
     "study/30s/sentence/64e4748bf88e261ec848@64e4748bf88e261ec8482af9fdbf8b1026d6e75ba36897f188cb64794a16b93a": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
@@ -521094,20 +521062,6 @@
       "locator": "p. 411",
       "firstSix": "Normal weight is considered to be",
       "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
-    },
-    "study/30s/sentence/b31f5dcec69de7927d36@b31f5dcec69de7927d366ac7bff11c7bf07e40f0a3c8f459ba358140514beadd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2616",
-      "firstSix": "To diagnose malnutrition and its severity",
-      "sha256": "30ffde37fc7b2fc7f747f35d1fba6a3935195cebe276fe8f8b932b882d6b7da2",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2616",
-          "firstSix": "In 2019 four international nutrition societies",
-          "sha256": "b99c8e5ee076671b1ac7351d48c3b706408516deb69dad6885877aa943beadea"
-        }
-      ]
     },
     "study/30s/row/ae9f5ac1ac8c1d91280e@fad65dc7c096829fe2f87e10cea664e4038f4fb76207b0f3b0619582a38c278e": {
       "source": "Hazzard 8e",
@@ -521691,12 +521645,6 @@
         }
       ]
     },
-    "study/30s/row/6e328ef9ac8055069123@0acac65d75d5ef9dc58216767c700372f791cf038916b98a65fdeca380da0c31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
-      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
-    },
     "study/30s/row/7b5f522e43a28e7a3dd3@6958bc2ee39ddb548fdd2bfac61444b97eb212c99fb20cedc495cbd1c465c3e9": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 2",
@@ -521732,20 +521680,6 @@
           "locator": "p. 413",
           "firstSix": "For example a relative excess in",
           "sha256": "f1c0b54eabdd5f8222abf91c97039701b836c7af8faf8c89621dd0187576dc59"
-        }
-      ]
-    },
-    "study/30s/row/6e328ef9ac8055069123@a04047d26879f85f2d07efe497ee5738d12de954c9cdcecb8cca4880b033f65b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "Routine checking of gastric residual volume",
-      "sha256": "3f68ea5bdafe0888130ad1b81dba32d253e8c9f9b4c0744be2a1f4ae7c75e458",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 431",
-          "firstSix": "An evaluation for remediable factors eg",
-          "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
         }
       ]
     },
@@ -522257,12 +522191,6 @@
         }
       ]
     },
-    "study/30s/row/3390bd0e7e26fc9198af@8628eb1d10462b043beb8abd4d389be9394a555b8eca439f9b42817c5a73aba3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 430",
-      "firstSix": "The use of longer specialized feeding",
-      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
-    },
     "study/30s/sentence/e122053be25e5ab5040c@e122053be25e5ab5040c646dfe6e5d2ded6f3efd5031529ca114e8d90e17f219": {
       "source": "Hazzard 8e",
       "locator": "p. 420",
@@ -522601,12 +522529,6 @@
       "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
       "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
     },
-    "study/30s/row/48acee4be3f309f5339c@557c2ce3d346c7e09b8b626cc75c8f0c2b2559e638b447a9652d35a357a00be7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 429",
-      "firstSix": "For patients unable to fully meet",
-      "sha256": "f1d873e34b9ebc2b7ad39d04b697ca7adbd256c19475d798177c4f2d887c1e59"
-    },
     "study/30s/sentence/aaf80d75143a3f52bc50@aaf80d75143a3f52bc50da37d1073491efdb322b79a84aa74f07a54e5a06cf93": {
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
       "locator": "PDF p. 1",
@@ -522630,26 +522552,6 @@
       "locator": "p. 430",
       "firstSix": "Percutaneous tube placement gastrostomy gastrojejunostomy jejunostomy",
       "sha256": "d559c9280f2b301c0ba282e4ddf6358af8ac0f43baef8080e5272970ba3c53d6"
-    },
-    "study/30s/row/6b1b8d3c93829c59d9a5@3ab6bf772ab4c1b9ac2c21618c08e3e949f106a9ee78d2e45b04dcec3ab99137": {
-      "source": "Hazzard 8e",
-      "locator": "p. 430",
-      "firstSix": "for patients requiring relatively short-term EN",
-      "sha256": "644e723a371dd0d034868a57177b701f713b7c74041b7fc42c3ce04d84004e1a",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 430",
-          "firstSix": "Patient comfort is often problematic and",
-          "sha256": "84f661b0dc7253728b629665ee6d16b4c2f1e8bcf1218040c3c7f3509cb45fef"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 429",
-          "firstSix": "Nasogastric NG or nasointestinal tubes provide",
-          "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
-        }
-      ]
     },
     "study/30s/row/24fcead75e7e3e67d496@76020e00defd4fed3afb5d9bddcc23fa1f173a3978d62f6c8b7ce02b6e6d3852": {
       "source": "Hazzard 8e",
@@ -522885,20 +522787,6 @@
         }
       ]
     },
-    "study/30s/row/6e328ef9ac8055069123@992d4757baddfcb9416c39ffbb2781656e1f41d61e95ee947c51379bd4755863": {
-      "source": "Hazzard 8e",
-      "locator": "p. 431",
-      "firstSix": "An evaluation for remediable factors eg",
-      "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-OxyContin-oxycodone-ER-Knoa-2026-openFDA.json",
-          "locator": "section: pharmacodynamics",
-          "firstSix": "Effects on the Gastrointestinal Tract and",
-          "sha256": "53f407915ebaa6f7b466fe7faa55b0ba44c9ec0c5a88874f3117b5dd651eaa6d"
-        }
-      ]
-    },
     "study/30s/row/cda4456a21b67ef697be@c5a433e8a929b5a138e0c3cbcdd8750acdc9e7caf85ba1d5aafc175d2d9f984b": {
       "source": "Harrison 22e",
       "locator": "p. 359",
@@ -523007,24 +522895,6 @@
       "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
       "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
     },
-    "study/30s/row/3390bd0e7e26fc9198af@47b84415fcac6c48d60b3c4985bf727e5a833b1a173a3587564a0894e15d099a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 430",
-      "firstSix": "The use of longer specialized feeding",
-      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
-    },
-    "study/30s/row/6b1b8d3c93829c59d9a5@dcef1e1cb780fff880c51e155a822176d7270d754cc2532279624ac0054642bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 429",
-      "firstSix": "Nasogastric NG or nasointestinal tubes provide",
-      "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
-    },
-    "study/30s/row/48acee4be3f309f5339c@3150bab159237026c20602a7f46f461c028df03ddefadec00883fc8b326763ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 432",
-      "firstSix": "They also advise supplemental PN be",
-      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
-    },
     "study/30s/row/7082f20ddd9120903d4a@05bb9fa076737801ff93786bab385ad63fca66d1effa7c5c13ab1ab77bced29b": {
       "source": "Hazzard 8e",
       "locator": "p. 429",
@@ -523076,6 +522946,206 @@
           "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154"
         }
       ]
+    },
+    "study/30s/row/321ece49f995a08c3493@bff96c7aa67d28a817e6666701f495205001984ac5388ca1345a68b163649604": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "One approach is to intervene if",
+      "sha256": "042a27175f07842096e8ef15d3f467bdc506486d6461b2e435f25686ff4605af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 425",
+          "firstSix": "However attempts should be made to",
+          "sha256": "edb72f28eb9dda1bdee31119c7d130c02f24f709f2b17ef51591f6c744490d53"
+        }
+      ]
+    },
+    "study/30s/row/142b4b6098eb06440052@933dac739eefe86a2881258cdaf0893cc4885b247ff9d6f9eb660751c8b7d52b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "study/30s/sentence/aab91c1a1d36bced6c7a@aab91c1a1d36bced6c7a15b6a3cc53b465a2c5356f89751bace3b4648ed86206": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Tube maintenance with regular water flushing",
+      "sha256": "2a7f63b78e366058b85a16101bbfabe165a679262f0a914c3969598520b369a6"
+    },
+    "study/30s/row/fb436ff7f37660c36bc0@f30a136b80a851bcae76badb3fd124f62acb1750743f99e779d78dc66ab0f006": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Systematic reviews of cannabinoids dietary polyunsaturated",
+      "sha256": "fd7635699bad28d3c28ba59070b52e12c61e844f3b4155f32c5ef17aa92d6da1"
+    },
+    "study/30s/sentence/0024f8bf86f174085137@0024f8bf86f1740851372001228c820953815bac8f82ff0f065205ff75c4edb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Tube maintenance with regular water flushing",
+      "sha256": "2a7f63b78e366058b85a16101bbfabe165a679262f0a914c3969598520b369a6"
+    },
+    "study/30s/sentence/eababa2d9acf15fefabf@eababa2d9acf15fefabffee3d6a9a2e0a667a430ab80250d960646065d36fb48": {
+      "source": "guidelines/PMC12053077-GLIM-2025-malnutrition-5-year-update.xml",
+      "locator": "section: Low BMI",
+      "firstSix": "The suggested BMI cutoffs are 20",
+      "sha256": "7c9df9e24b5e0a734d316939d1cacd5b46614e51d703e23ff5cb7ec46aaa87f6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 411",
+          "firstSix": "Normal weight is considered to be",
+          "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+        }
+      ]
+    },
+    "study/30s/sentence/9f2d24e010f962f00878@9f2d24e010f962f008782f2bdc6e23821c772b06721d8264e0e9914cd2a52ccf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2616",
+      "firstSix": "To diagnose malnutrition and its severity",
+      "sha256": "30ffde37fc7b2fc7f747f35d1fba6a3935195cebe276fe8f8b932b882d6b7da2"
+    },
+    "study/30s/sentence/8ab8a6214d30fafe730b@8ab8a6214d30fafe730b3425ddf124b931f0e9ccbc53d56134dabb1a6755b7ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Therefore delay in instituting nutritional support",
+      "sha256": "8501cd448a6e436215e01af0891987e6e283382e8b2bcdc4f948b90169fd72df"
+    },
+    "study/30s/row/682dedd17490e689acae@69698ef157b11df55533959f7284529111cdad2800335626cd75e06e741edbc8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "They also advise supplemental PN be",
+      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 432",
+          "firstSix": "For critically ill patients who are",
+          "sha256": "87215838a221ae850c9666caa1d5426130734235c9154f14731f8e6b1f67f1b2"
+        }
+      ]
+    },
+    "study/30s/row/ae5eb8cc2d7b9d06bbf7@214eff8073e16e6bafc0af5063b87b345c9bbe3f1bc5eb6074fbc0ef2ea48da7": {
+      "source": "hams/Hams8e-ch45-Geriatric-Gastroenterology-A-Case-Based-Approach.pdf",
+      "locator": "p. 474",
+      "firstSix": "Metoclopramide can be prescribed to be",
+      "sha256": "23a35b4c7e70197f3b0b56f7c2048c7e42b56681f05afc39f701ba1f406e9fdc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+          "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+        }
+      ]
+    },
+    "study/30s/row/ae5eb8cc2d7b9d06bbf7@a04047d26879f85f2d07efe497ee5738d12de954c9cdcecb8cca4880b033f65b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "Routine checking of gastric residual volume",
+      "sha256": "3f68ea5bdafe0888130ad1b81dba32d253e8c9f9b4c0744be2a1f4ae7c75e458",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 431",
+          "firstSix": "An evaluation for remediable factors eg",
+          "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9"
+        }
+      ]
+    },
+    "study/30s/sentence/28ee33986f2c10a70b9c@28ee33986f2c10a70b9cbb9714ea4494a264f9a86a60ee2f924c97cc2068b699": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "One approach is to intervene if",
+      "sha256": "042a27175f07842096e8ef15d3f467bdc506486d6461b2e435f25686ff4605af"
+    },
+    "study/30s/row/1dff76d0f9b5fe2209b0@027f7efb8cced61ea8a4b6b60379b95001b8e1454c9a965536ab7d565578d9d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "The use of longer specialized feeding",
+      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
+    },
+    "study/30s/sentence/87f23bdd42ad26ad35b7@87f23bdd42ad26ad35b75a09bdc32f26cf90ca0bc023300bf904ff40cf4f170d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "However attempts should be made to",
+      "sha256": "edb72f28eb9dda1bdee31119c7d130c02f24f709f2b17ef51591f6c744490d53"
+    },
+    "study/30s/sentence/0f860c0619a4483c5657@0f860c0619a4483c565775cd1c94972f407f74277d966c55dd7a07ea4855ee40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "Tube maintenance with regular water flushing",
+      "sha256": "2a7f63b78e366058b85a16101bbfabe165a679262f0a914c3969598520b369a6"
+    },
+    "study/30s/row/682dedd17490e689acae@557c2ce3d346c7e09b8b626cc75c8f0c2b2559e638b447a9652d35a357a00be7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "For patients unable to fully meet",
+      "sha256": "f1d873e34b9ebc2b7ad39d04b697ca7adbd256c19475d798177c4f2d887c1e59"
+    },
+    "study/30s/row/142b4b6098eb06440052@3ab6bf772ab4c1b9ac2c21618c08e3e949f106a9ee78d2e45b04dcec3ab99137": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "for patients requiring relatively short-term EN",
+      "sha256": "644e723a371dd0d034868a57177b701f713b7c74041b7fc42c3ce04d84004e1a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 430",
+          "firstSix": "Patient comfort is often problematic and",
+          "sha256": "84f661b0dc7253728b629665ee6d16b4c2f1e8bcf1218040c3c7f3509cb45fef"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 429",
+          "firstSix": "Nasogastric NG or nasointestinal tubes provide",
+          "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
+        }
+      ]
+    },
+    "study/30s/row/321ece49f995a08c3493@196db666922bdaa6d45da15df33f323c5bd76216c39a4ad19724016a44cfef04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 425",
+      "firstSix": "Therefore delay in instituting nutritional support",
+      "sha256": "8501cd448a6e436215e01af0891987e6e283382e8b2bcdc4f948b90169fd72df"
+    },
+    "study/30s/row/ae5eb8cc2d7b9d06bbf7@992d4757baddfcb9416c39ffbb2781656e1f41d61e95ee947c51379bd4755863": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "An evaluation for remediable factors eg",
+      "sha256": "1a878db2b5028b015282c1cd97b670c18a418e525e0ff5ea248895c1d110f7d9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-OxyContin-oxycodone-ER-Knoa-2026-openFDA.json",
+          "locator": "section: pharmacodynamics",
+          "firstSix": "Effects on the Gastrointestinal Tract and",
+          "sha256": "53f407915ebaa6f7b466fe7faa55b0ba44c9ec0c5a88874f3117b5dd651eaa6d"
+        }
+      ]
+    },
+    "study/30s/row/fb436ff7f37660c36bc0@33d342587d05bc2e9ef5cc1588e5b124616d8eefc83a81d66956ccb4fcd09a8f": {
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Systematic reviews of cannabinoids dietary polyunsaturated",
+      "sha256": "fd7635699bad28d3c28ba59070b52e12c61e844f3b4155f32c5ef17aa92d6da1"
+    },
+    "study/30s/row/1dff76d0f9b5fe2209b0@636662d56a3e584b463d9c7b05a364ecc008d5157031b13cfb7aaef368b3151b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 430",
+      "firstSix": "The use of longer specialized feeding",
+      "sha256": "7b5d282c33c5d082d49c64d7e9baefeabade7d2c7a714e789c293144637d226a"
+    },
+    "study/30s/row/142b4b6098eb06440052@dcef1e1cb780fff880c51e155a822176d7270d754cc2532279624ac0054642bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 429",
+      "firstSix": "Nasogastric NG or nasointestinal tubes provide",
+      "sha256": "f72514201e5945e34f5fd35a143b35cc18cd2522ad04373a53ae15dbd4fe978c"
+    },
+    "study/30s/row/682dedd17490e689acae@3150bab159237026c20602a7f46f461c028df03ddefadec00883fc8b326763ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 432",
+      "firstSix": "They also advise supplemental PN be",
+      "sha256": "26b20fa0121a6a40a03805e6269128caad87679c05f8e02e7e25aa339fd007d6"
     }
   },
   "corrections": {
@@ -559412,8 +559482,8 @@
       "change": "e74584b9dc4c2f61a35d09d159795ad9c0bb7f54491ad6288ae8411f600cc2d7"
     },
     "study/30s": {
-      "issue": "summary2-2612/s30/30s",
-      "change": "0a8b45b08948ad5b85cc8fee32cf21badc05db4b30e5e7a475dc7719ff8ef358"
+      "issue": "t5-2712/s30/30s",
+      "change": "7a76bf3b7533572d5fc065a4ee3a89c20adf8af0aed6070a8cdc035c80702a5e"
     },
     "study/31s": {
       "issue": "revision-2612/r10/31s",
