@@ -32,7 +32,7 @@ Arm circumference assesses muscle mass.
 | Below 22, from age 70 | GLIM, 2025 | Low.<br>In people of Asian origin the limit is 20. |
 | Below 20, from age 70 | GLIM | Severely low. |
 
-GLIM (Global Leadership Initiative on Malnutrition) does not diagnose on a low BMI alone.
+**From age 70, go by GLIM** (Global Leadership Initiative on Malnutrition): a BMI below 22 is low, even inside Hazzard's normal range. GLIM does not diagnose on a low BMI alone.
 
 ### Albumin and prealbumin
 
@@ -165,6 +165,7 @@ After a hip fracture, oral supplements reduce complications and shorten the stay
 | Growth hormone | Generally no gain in muscle mass or strength. | Mortality rose in intensive care and heart failure. |
 | Testosterone | More muscle mass and strength. | Unclear role in malnutrition, and cardiovascular safety concerns. |
 | Oxandrolone | Some benefit in weight loss with burns or AIDS. | It can cause hepatitis, hirsutism and fluid retention. It is contraindicated in breast or prostate cancer. |
+| Cannabinoids, omega-3 (DHA, EPA), thalidomide, anabolic steroids | No adequate evidence that they add weight. | No adequate evidence that they are safe. |
 
 Stop megestrol if it has no effect by week 8, and by week 12 even when it works.
 
@@ -209,7 +210,7 @@ First ask about her prognosis and wishes.
 
 **In advanced dementia, no feeding tube.** Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort. Tube feeding goes with agitation, restraints and worsening pressure ulcers<span class="study-source-link"> (AGS Choosing Wisely)</span>. <a href="?chapter=71#p1094">Feeding decisions in dementia</a>.
 
-One approach starts hospital nutritional support after 5 to 7 days of severely limited intake or over 10% weight loss. Do not wait for that limit.
+In hospital, **start support early**: do not wait for her intake to improve. One approach acts after 5 to 7 days of severely limited intake, or a loss of over 10% of the weight before the illness. Take that as the latest point, because lost muscle is hard to regain.
 
 When food and supplements fail, a functioning gut favors tube feeding. Avoid it in:
 
@@ -221,12 +222,12 @@ When food and supplements fail, a functioning gut favors tube feeding. Avoid it 
 
 | The patient | The route | Because |
 |---|---|---|
-| **Tube for under 30 days** | A thin, soft nasogastric or nasointestinal tube. | The simplest way. Beyond 4 to 6 weeks it can harm nose and sinuses. |
+| **Tube for under 30 days** | A thin, soft nasogastric or nasointestinal tube. | The simplest way. **Avoid it beyond 4 to 6 weeks:** it can harm nose and sinuses. |
 | **Tube for longer** | Percutaneous gastrostomy, gastrojejunostomy or jejunostomy. | When more than 4 weeks are expected. |
-| **Slow stomach, high aspiration risk** | A tube beyond the ligament of Treitz. | The preferred site. |
+| **Slow stomach or high aspiration risk** | A tube beyond the ligament of Treitz. | The preferred site for either one. |
 | **Delirious, pulls the tube out** | **1 to 2 weeks:** some advise early parenteral nutrition (PN).<br>**Longer:** consider a gastrostomy, after reviewing the goals. | Confused patients tolerate a gastrostomy better.<br>Restraints are not justified only to keep a tube in. |
 | **Gut cannot be used** | PN. In intensive care:<br>**Well nourished:** not in the first week.<br>**Severely malnourished or at high risk:** consider it as soon as possible. | In the well nourished, early PN likely raises the risk of infection and other complications, without benefit. |
-| **Tube feeding falls short** | Keep the tube. Consider supplemental PN after 7 to 10 days, not before. | The tube covers at most 60% of energy and protein needs. |
+| **Tube feeding falls short** | Keep the tube. In intensive care, consider supplemental PN after 7 to 10 days, not before. | The tube covers at most 60% of energy and protein needs. |
 
 Always confirm tube placement radiologically before feeding. Endoscopic or radiologic gastrostomy placement carries a 1%–3% risk each for infection, hemorrhage, and peritonitis.
 
@@ -237,6 +238,8 @@ Always confirm tube placement radiologically before feeding. Endoscopic or radio
 Start at 10 to 30 mL/h. Outside intensive care, advance by 25 mL/h every 6 to 12 hours as tolerated.
 
 No formula covers the basal water need (about 30 mL/kg a day), so most patients need extra. Fever adds 300 to 400 mL per degree Celsius.
+
+**Flush the tube with water** every 4 to 8 hours on a continuous feed. Before and after each separate feed or drug, flush with 30 mL of warm water. This helps to keep it from plugging.
 
 Once her daily needs are met, feeding mainly at night can free her to move by day. With a slow stomach or high aspiration risk, generally avoid a bolus without a pump.
 
@@ -252,7 +255,7 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 | What you see | What to do | Do not miss |
 |---|---|---|
-| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid. Metoclopramide is another option. |
+| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid. Metoclopramide is an option, but not the first in old age: it can cause tardive dyskinesia. |
 | **Diarrhea** | First exclude infection, above all *Clostridioides difficile*. Then slow the rate. | Fiber or an antidiarrheal comes later. |
 | **Aspiration** | Raise the head of the bed at least 30°, ideally 45°. Keep the mouth clean. | Even postpyloric feeding cannot prevent secretion aspiration, the usual cause of aspiration pneumonia. |
 | **High glucose during an overnight feed** | Consider isophane (NPH) insulin when the feed starts. | Usually keep the basal dose. |
@@ -260,7 +263,7 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 | **Gastrostomy or jejunostomy tube out** | First 2–3 weeks after placement: replacement by the original specialist.<br>Well-established tract: patient or caregiver gently replaces the tube. After more than 6–12 hours the tract may close. | No feeding until x-ray confirms the position. |
 | **Drugs such as ciprofloxacin or azithromycin** | Hold the feed 15 minutes before and after the dose. | The feed lowers their bioavailability. |
 
-<p class="section-sources">Sources: <a href="?chapter=30#p430">Hazzard pp. 430–432</a>; ADA Standards of Care, hospital care, 2027; OxyContin (oxycodone) label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p430">Hazzard pp. 430–432</a>; ADA Standards of Care, hospital care, 2027; OxyContin (oxycodone) label (FDA), 2026; Ham's 8e, p. 474</p>
 
 ## Obesity: what it harms, and who should lose weight
 
@@ -517,7 +520,7 @@ Nutrition alone has not been shown to restore muscle, strength or endurance in f
 | Severe protein-energy malnutrition | Read together: more than 20% weight loss, albumin below 21 g/L, transferrin below 1 g/L and lymphocytes below 800/µL. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
 | Energy and protein per day | **Maintenance:** 25 to 30 kcal/kg.<br>**Adult protein allowance:** 0.8 g/kg.<br>**Older adults:** at least 1.0 g/kg.<br>**Acute illness in hospital:** at least 1.5 g/kg unless renal or hepatic disease requires restriction. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Oral nutritional supplements | 1.5 to 2.0 kcal/mL, between meals.<br>They may reduce complications and deaths in malnourished inpatients aged 75 or older. | <span class="study-source-link"><a href="?chapter=30#p428">p. 428</a></span> |
-| When to start hospital feeding | One approach: after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a></span> |
+| When to start hospital feeding | Early. At the latest after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a></span> |
 | Vitamin D and calcium per day | **Vitamin D intake:** 600 IU through age 70, then 800 IU.<br>**Calcium intake:** 1,000 to 1,200 mg.<br>**Osteoporosis chapter:** 1,200 to 1,500 mg/day of calcium for postmenopausal women and men over 65.<br>**Calcium upper limit over age 50:** 2,000 mg/day. | <span class="study-source-link"><a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=30#p421">p. 421</a></span> |
 | Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a></span> |
 | Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>More than 4 weeks expected: gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p429">p. 429</a>, <a href="?chapter=30#p430">p. 430</a></span> |
