@@ -177,6 +177,66 @@ window.HazzardSearchTerms = (() => {
     ['פצע|פצעים','46','wound*'],
     ['שיעול',null,'cough'],
     ['חום|חום גבוה',null,'fever'],
+    ['כאב נוירופתי|כאב נוירופטי|כאבים נוירופתיים|כאבים נוירופטיים|כאב עצבי','68','neuropathic pain'],
+    ['נוירופתיה|נוירופטיה|נאורופתיה|נאורופטיה|נוירופתיות',null,'neuropathy'],
+    ['נוירופתיה היקפית|נוירופתיה פריפרית|נוירופטיה היקפית|נוירופטיה פריפרית',null,'peripheral neuropathy'],
+    ['נוירופתיה סוכרתית|נוירופטיה סוכרתית|נוירופתיה סכרתית|נוירופטיה סכרתית','99','diabetic neuropathy'],
+    ['לאחר ניתוח|אחרי ניתוח|לאחר הניתוח|אחרי הניתוח|בתר ניתוחי|בתר ניתוחית|פוסט ניתוחי|פוסט ניתוחית','27','postoperative'],
+    ['ניתוח|ניתוחים',null,'surg*'],
+    ['הפסקת תרופה|הפסקת תרופות|להפסיק תרופה|להפסיק תרופות|להפסיק את התרופה|הפסקת התרופה|הפסקת טיפול תרופתי|להפסיק טיפול תרופתי','22','deprescri*'],
+    ['הפסקת טיפול|להפסיק טיפול|להפסיק את הטיפול',null,'discontinu*'],
+    ['תרופה|תרופות',null,'medication*'],
+    ['הפחתת מינון|הורדת מינון|להפחית מינון|להוריד מינון',null,'dose reduction'],
+    ['תוך ורידי|תוך ורידית|תוך ורידיים|תוך ורידיות',null,'intravenous*'],
+    ['הפסקה הדרגתית|הפסקת טיפול בהדרגה|הפחתה הדרגתית במינון',null,'taper*'],
+    ['מחלת לב איסכמית|מחלת לב איסקמית','74','coronary artery disease'],
+    ['אי ספיקה כלייתית|אי ספיקה כילייתית','83','kidney disease'],
+    ['אי ספיקה כלייתית כרונית|אי ספיקה כילייתית כרונית','83','chronic kidney disease'],
+    ['ירידה בזיכרון|ירידה בזכרון|פגיעה בזיכרון|פגיעה בזכרון',null,'memory loss'],
+    ['דמנציה מתקדמת|שיטיון מתקדם','59','advanced dementia'],
+    ['אקו לב|אקו של הלב|אקוקרדיוגרפיה',null,'echocardiogra*'],
+    ['אקג|אלקטרוקרדיוגרם','H247s','ecg'],
+    ['קוצב לב|קוצב|קוצבים','77','pacemaker*'],
+    ['אי ספיקת כליות חריפה|אי ספיקה כלייתית חריפה|פגיעה כלייתית חריפה','H321s','acute kidney injury'],
+    ['סימנים חיוניים|מדדים חיוניים',null,'vital signs'],
+    ['לחץ דם נמוך|תת לחץ דם',null,'hypotension'],
+    ['דיאליזה|דיאליזות','83','dialysis'],
+    ['המודיאליזה|המו דיאליזה','83','hemodialysis'],
+    ['הנשמה|הנשמה מלאכותית|הנשמה מכנית',null,'mechanical ventilation'],
+    ['ניקור מותני|ניקור מתני',null,'lumbar puncture'],
+    ['תרבית שתן|תרביות שתן|תרבית של שתן','106','urine culture*'],
+    ['תרבית דם|תרביות דם',null,'blood culture*'],
+    ['קתטר שתן|קטטר שתן|צנתר שתן|צנתר לשתן','106','urinary catheter*'],
+    ['קתטר|קטטר|צנתר|צנתרים',null,'catheter*'],
+    ['אלח דם|ספסיס|ספסיז','H315s','sepsis'],
+    ['צילום חזה|צילום בית חזה|צילום בית החזה',null,'chest radiograph*'],
+    ['גזים בדם|גזים בדם עורקי',null,'blood gas*'],
+    ['ספירת דם|ספירת דם מלאה',null,'blood count*'],
+    ['לויקוציטים|ליקוציטים|לאוקוציטים',null,'leukocyte*'],
+    ['טסיות|טסיות דם|טרומבוציטים',null,'platelet*'],
+    ['אלבומין',null,'albumin'],
+    ['סידן',null,'calcium'],
+    ['היפרקלצמיה|היפרקלצימיה','H57s','hypercalcemia'],
+    ['ויטמין ד|ויטמין d','51','vitamin d'],
+    ['ויטמין b12|ויטמין b 12|ויטמין בי 12',null,'vitamin b12'],
+    ['ברזל',null,'iron'],
+    ['גלוקוז|סוכר בדם|רמת הסוכר בדם',null,'glucose'],
+    ['עישון|עישון סיגריות',null,'smoking'],
+    ['ירידה בתפקוד|הידרדרות בתפקוד|התדרדרות תפקודית','55','functional decline'],
+    ['מרותק למיטה|מרותקת למיטה|רתוק למיטה|רתוקה למיטה',null,'bedbound'],
+    ['רחצה|רחיצה',null,'bathing'],
+    ['היפוקלצמיה|היפוקלצימיה','H57s','hypocalcemia'],
+    ['דריכה|נשיאת משקל','53','weight bearing'],
+    ['צפיפות עצם|צפיפות העצם','51','bone mineral density'],
+    ['החלפת מפרק ירך|החלפת מפרק הירך','53','hip arthroplasty'],
+    ['כאבי שרירים|כאב שרירים|מיאלגיה','100','myalgia*'],
+    ['היפרגליקמיה','99','hyperglycemia'],
+    ['ממאירות|ממאירויות',null,'malignanc*'],
+    ['גרורות|גרורה',null,'metastas*'],
+    ['גרורתי|גרורתית',null,'metastatic'],
+    ['חום ממושך|חום מתמשך',null,'persistent fever'],
+    ['היפרקלמיה|היפרקלימיה','H56s','hyperkalemia'],
+    ['היפוקלמיה|היפוקלימיה','H56s','hypokalemia'],
     ['חום גוף|טמפרטורת גוף',null,'body temperature'],
     ['קוצר נשימה|דיספניאה|דיספנאה',null,'dyspnea'],
     ['סטורציה|ריווי חמצן|רוויית חמצן',null,'oxygen saturation'],
@@ -372,7 +432,22 @@ window.HazzardSearchTerms = (() => {
     }).join('');
     return /[a-zא-ת]/i.test(result)?result:'';
   }
-  const countFor=(line,word)=>word?line+' for '+word:line;
+  // Keep direction changes within the matched phrase, away from the count.
+  const isolate=text=>'\u2068'+text+'\u2069';
+  const countFor=(line,word)=>word?line+' for '+isolate(word):line;
+  // Discard question wording only after neither complete query matched.
+  // A listed multiword phrase is a single unit, including its prepositions.
+  const general=new Set((
+    'מתי מדוע למה איך כיצד מה מהו מהי מהם מהן איזה איזו אילו כמה למי מי האם איפה היכן באיזה באילו באיזו '+
+    'של על עם לפני אחרי לאחר בזמן בעת את אצל עבור לגבי לפי בין או גם זה זו יש אין צריך צריכים אפשר כדאי מומלץ '+
+    'להתחיל לתת להפסיק לעשות לבצע לבדוק להפנות לטפל לקחת להמשיך למנוע לשקול להחליף לבחור להשתמש '+
+    'קריטריונים הקריטריונים תנאים הנחיות המלצות '+
+    'what why how when where who whom which should can may to for in on of after before at the a an with and or is are do does '+
+    'start stop give use take check criteria recommendations guidelines').split(' '));
+  function keyPhrases(phrases){
+    const useful=phrases.filter(word=>!general.has(word));
+    return [...new Set((useful.length?useful:phrases).map(word=>named(word)?.name||word))];
+  }
   function resultLine(line,problems=[]){
     const extra=lookupFailed?[...problems,HazzardHealth.trouble.medicineNames]:problems;
     return [line,...new Set(extra)].filter(Boolean).join(' ');
@@ -448,6 +523,7 @@ window.HazzardSearchTerms = (() => {
     if(entry?.term==='clostridioides difficile')found.push(term('c. difficile'));
     if(entry?.term==='anticoagulant*')found.push(begins('anticoagulation'));
     if(entry?.term==='nasogastric')found.push(term('tube feeding'));
+    if(entry?.term==='neuropathy')found.push(term('neuropathies'));
     if(entry?.loose)found.push(term(entry.name,{attached:hebrew(entry.name),loose:true,guess:entry.guess}));
     if(entry?.term)found.push(begins(entry.term,entry.loose?{loose:true,guess:entry.guess}:undefined));
     const medicines=generics(normalize(span),false);
@@ -765,5 +841,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {fold,originalRange,normalize,prepare,compile,pick,otherLayout,countFor,named,medicines,medicine,medicineMatch,ready,resultLine};
+  return {fold,originalRange,normalize,prepare,compile,pick,otherLayout,countFor,isolate,keyPhrases,named,medicines,medicine,medicineMatch,ready,resultLine};
 })();

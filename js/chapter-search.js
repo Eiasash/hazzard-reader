@@ -349,12 +349,13 @@ function showLibrarySearch(active){
     if(reader.currentView==='library'&&!library.hasAttribute('data-searching'))restore();
   });
 }
-async function searchChapters(groups,layout=''){
+async function searchChapters(groups,trial){
   if(groups&&!Object.keys(groups).length)groups=null;
   previewGroups=null;
   clearTimeout(searchTimer);searchTimer=0;
   ensureChapterRows();
-  const ticket=++searchTicket,input=$('#chapterSearch'),query=layout||input.value.trim().replace(/\s+/g,' ');
+  const ticket=trial?.ticket??++searchTicket,input=$('#chapterSearch');
+  const query=trial?.text||input.value.trim().replace(/\s+/g,' ');
   const status=$('#chapterSearchStatus'),host=$('#chapterResults');
   const {scopes}=librarySearch,wants=scope=>!scopes.length||scopes.includes(scope);
   const chapterNumber=/^(?:ch(?:apter)?\.?\s*)?(\d{1,3})$/i.exec(query)?.[1];
@@ -368,7 +369,8 @@ async function searchChapters(groups,layout=''){
   if(ticket!==searchTicket)return;
    // What the reader typed with its other names, from the shared search terms: a listed name is known at once, a medicine
    // when the medicines' lookup is in, another spelling when the printed words have been looked up.
-   let term=HazzardSearchTerms.compile(query),only='',preferredChapter=term.named?.chapter;
+   const layout=trial?.layout?query:'',only=trial&&!trial.layout?query:'';
+   let term=HazzardSearchTerms.compile(query),preferredChapter=term.named?.chapter;
    // A chapter named in the query supplies context for the other words.
    const context=term.phrases.map((phrase,i)=>({i,chapter:HazzardSearchTerms.named(phrase)?.chapter})).filter(x=>x.chapter);
    const selected=context.length===1&&term.phrases.length>1?context[0]:null;
@@ -376,7 +378,8 @@ async function searchChapters(groups,layout=''){
    const within=selected?HazzardSearchTerms.compile(term.phrases.filter((_,i)=>i!==selected.i).join(' ')):null;
    const match=(text,title)=>term.match(text,title),rows=[],seen=new Set(),problems=[];
    const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
-   const isLead=row=>!row.heading&&row.hit.at<48&&/^[^.:]{1,70}:/.test(row.text)&&row.hit.at<row.text.indexOf(':');
+   const isLead=row=>!row.heading&&(row.hit.at===0&&row.hit.length===row.text.length||
+     row.hit.at<48&&/^[^.:]{1,70}:/.test(row.text)&&row.hit.at<row.text.indexOf(':'));
    const sourceOrder=row=>row.source==='Medicine'?-1:row.source==='Question'?4:row.titleMatch?0:
       ['Summary','Revision'].includes(row.view||row.source)?(isLead(row)?0.5:1):2;
    const relevance=row=>row.titleMatch?-1:row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
@@ -620,28 +623,34 @@ async function searchChapters(groups,layout=''){
      // Nothing matches as typed: a medicine one letter away opens in Medicines. Nothing matches whole: parts of words count.
      if(ready&&!scopes.length&&!rows.some(row=>!row.hit.partial&&!row.hit.guess))await addMedicine(true);
      if(ticket!==searchTicket)return;
-     if(!rows.length&&term.phrases.length>1&&!problems.length){
-       const original=term;
-       const options=await Promise.all(term.phrases.map(async text=>{
-         const part=HazzardSearchTerms.compile(text);
-         const places=await Promise.all(indexes.map(i=>i.parts(part.keys)));
-         return {text,part,n:places.reduce((n,v)=>n+v.length,0)};
-       }));
-       for(const choice of options.filter(o=>o.n).sort((a,b)=>a.n-b.n)){
-         if(ticket!==searchTicket)return;
-         term=choice.part;
-         await search(false);
-         if(rows.some(row=>!row.hit.partial)){only=choice.text;break;}
-       }
-       if(!only)term=original;
-     }
      if(!rows.some(row=>!row.hit.partial))await search(true);
+     if(ticket!==searchTicket)return;
+     if(!rows.length&&!trial&&!problems.length){
+       // Keep the same input ticket. A later keystroke cancels every trial.
+       const retry=(text,layout=false)=>searchChapters(groups,{ticket,text,layout});
+       const alternate=HazzardSearchTerms.otherLayout(query);
+       if(alternate&&await retry(alternate,true))return;
+       if(ticket!==searchTicket)return;
+       if(term.phrases.length>1){
+         const words=HazzardSearchTerms.keyPhrases(term.phrases);
+         if(words.length<term.phrases.length&&await retry(words.join(' ')))return;
+         if(ticket!==searchTicket)return;
+         if(words.length>1){
+           const options=await Promise.all(words.map(async text=>{
+             const part=HazzardSearchTerms.compile(text);
+             const places=await Promise.all(indexes.map(i=>i.parts(part.keys)));
+             return {text,listed:!!part.named,n:places.reduce((n,v)=>n+v.length,0)};
+           }));
+           for(const option of options.filter(o=>o.n).sort((a,b)=>Number(b.listed)-Number(a.listed)||(a.listed?0:a.n-b.n))){
+             if(ticket!==searchTicket)return;
+             if(await retry(option.text))return;
+           }
+         }
+       }
+     }
    }
-  if(ticket!==searchTicket)return;
-   if(!layout&&!rows.length&&!problems.length){
-     const retry=HazzardSearchTerms.otherLayout(query);
-     if(retry)return searchChapters(groups,retry);
-   }
+   if(ticket!==searchTicket)return;
+   if(trial&&!rows.length)return false;
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial),guessed=whole.filter(row=>row.hit.guess);
    // Keep an explicit fold choice or a restored visit. A provisional first hit may rank much lower once all parts arrive.
@@ -651,12 +660,14 @@ async function searchChapters(groups,layout=''){
   // The count says how many of the places were not found as typed: by another name, or with another spelling.
   const number=n=>n.toLocaleString('en-GB'),kinds=new Set(guessed.map(row=>row.hit.guess));
   const how=kinds.size>1?'by another name or spelling':kinds.has('name')?'by another name':'with another spelling';
-  const count=(whole.length===1?'1 match':number(whole.length)+' matches')+
-    (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how);
-  const result=only?'Only: '+only+' · '+count:whole.length?HazzardSearchTerms.countFor(count,layout):
-    rows.length?(layout?HazzardSearchTerms.countFor(number(rows.length)+' partial matches',layout):'No exact matches - showing partial matches'):'No matches.';
+  const count=whole.length?((whole.length===1?'1 match':number(whole.length)+' matches')+
+    (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how)):
+    rows.length?number(rows.length)+' partial matches':'No matches.';
+  const result=only?'Only: '+HazzardSearchTerms.isolate(only)+' · '+count:
+    layout?HazzardSearchTerms.countFor(count,layout):!whole.length&&rows.length?'No exact matches - showing partial matches':count;
   status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
   window.HazzardDebug?.study?.matches(input,rows.length|| (problems.length?null:0));
+  return true;
 }
 // The reader is about to type: the shared search terms and the medicines' names are read beside the first letters.
 $('#chapterSearch').addEventListener('focus',()=>{

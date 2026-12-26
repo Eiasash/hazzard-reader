@@ -32,6 +32,11 @@ window.HazzardPracticeDirectory = (() => {
     if(query.chapter){settledChapterIds.set(query.chapter,await chapterIds(query.chapter));return;}
     if(!query.text)return;
     const myPrep=++prepSerial;
+    // A mistyped chapter command needs the same membership as the direct
+    // command, even on the first search in a directory or test builder.
+    const alternate=HazzardSearchTerms.otherLayout(term);
+    const chapter=alternate&&HazzardSearchTerms.compile(alternate).chapter;
+    if(chapter&&!settledChapterIds.has(chapter))settledChapterIds.set(chapter,await chapterIds(chapter));
     optionsRequest ||= HazzardQuestionData.searchOptions()
       .then(data=>{optionText=data;}).catch(error=>{optionsRequest=null;throw error;});
     await Promise.all([fullStems(rows),optionsRequest,HazzardSearchTerms.ready()]);
