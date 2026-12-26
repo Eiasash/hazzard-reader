@@ -107,6 +107,8 @@ Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long
 
 **Shock or lung edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
 
+**A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by an echo through the esophagus. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
+
 **Catheter ablation** keeps the rhythm better than drugs and helps the symptoms. It is not proved to prevent strokes, so the anticoagulant stays. In heart failure with a low ejection fraction fewer patients died after it. Above age 75 no gain was seen. When nothing slows the heart, ablate the AV node and give a pacemaker: the AF and the anticoagulant stay.
 
 **Treat what feeds it:** blood pressure, diabetes, alcohol and sleep apnea. Above a BMI of 27 he should lose 10% of his weight.
