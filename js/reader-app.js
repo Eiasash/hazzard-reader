@@ -1320,8 +1320,9 @@ function refreshQuestionMenus(){
   if(currentView==='reader'&&cid==='drugs')copy._drugsRefreshQuestions?.();
   else if(currentView==='library')chapterSearch?.refreshQuestionMenus();
 }
+// The index joins the lines of a table cell: put the space back after a full stop.
 function cleanSearchSnippet(text){
-  return text.replace(/\(\s*(?:printed\s+|pp?\.?\s*)\d+(?:(?:\s*[-–—,]\s*)(?:pp?\.?\s*)?\d+)*\s*\)/gi,'').replace(/\s+([,.;:])/g,'$1').replace(/\s+/g,' ').trim();
+  return text.replace(/([\p{Ll}\d\u05d0-\u05ea%)\]][.;:])(?=\p{Lu}\p{Ll}|[\u05d0-\u05ea]{2})/gu,'$1 ').replace(/\(\s*(?:printed\s+|pp?\.?\s*)\d+(?:(?:\s*[-–—,]\s*)(?:pp?\.?\s*)?\d+)*\s*\)/gi,'').replace(/\s+([,.;:])/g,'$1').replace(/\s+/g,' ').trim();
 }
 function wordStart(lower,q,from=0){
   if(!q)return -1;let at=from;
