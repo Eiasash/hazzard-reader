@@ -10937,9 +10937,9 @@
   },
   "mcq-0d89a920015148db0dbaa4e4": {
     "study-target": [
-      "77s",
+      "76s",
       "full",
-      "rhythm control is preferred when af causes symptoms"
+      "a stronger atrial contraction a wave compensates"
     ]
   },
   "mcq-1088a4413444ca574f93c1df": {
@@ -17663,13 +17663,6 @@
       "find out what changed from baseline and how fast"
     ]
   },
-  "mcq-62ca0466aaece5402ce7df47": {
-    "study-target": [
-      "65s",
-      "full",
-      "avoid tramadol with an ssri or venlafaxine"
-    ]
-  },
   "mcq-5370ea051bdd319b25804b14": {
     "study-target": [
       "58s",
@@ -17892,6 +17885,27 @@
       "unstageable"
     ]
   },
+  "mcq-1d601d564af4df044b9c49eb": {
+    "study-target": [
+      "38s",
+      "full",
+      "continuous positive airway pressure cpap reduces nocturia"
+    ]
+  },
+  "mcq-37a5b8a62da462c31c90caa9": {
+    "study-target": [
+      "38s",
+      "full",
+      "never when serum sodium is below normal"
+    ]
+  },
+  "mcq-e67ed6d39b3de3192047448f": {
+    "study-target": [
+      "38s",
+      "full",
+      "especially tamsulosin can cause intraoperative floppy iris syndrome"
+    ]
+  },
   "mcq-34374b839a39759abc644aa4": {
     "study-target": [
       "60s",
@@ -18001,6 +18015,28 @@
       "citalopram"
     ]
   },
+  "mcq-99e871e034eb992ca64c5fff": {
+    "study-target": [
+      "58s",
+      "full",
+      "clozapine and quetiapine worsen parkinsonism less"
+    ]
+  },
+  "mcq-b0740146fcdf0c6f2819b90b": {
+    "study-target": [
+      "45s",
+      "full",
+      "a binder raises the standing pressure without raising"
+    ]
+  },
+  "mcq-377694c344f2e388d776ad70": {
+    "study-target": [
+      "60s",
+      "full",
+      "mirtazapine",
+      "mirtazapine"
+    ]
+  },
   "mcq-1dddbf5cbecf18ddb2743abe": {
     "study-target": [
       "99s",
@@ -18099,13 +18135,6 @@
       "99s",
       "full",
       "metformin is contraindicated below an egfr of 30 and is not given"
-    ]
-  },
-  "mcq-7a88ba37423c018d21a742c5": {
-    "study-target": [
-      "79s",
-      "full",
-      "such as doxazosin cause postural hypotension"
     ]
   },
   "mcq-672b280a117b5b818c51546a": {
@@ -18777,20 +18806,6 @@
       "digoxin"
     ]
   },
-  "mcq-def61e8caade30d13b59cd2e": {
-    "study-target": [
-      "63s",
-      "full",
-      "atypical neuroleptics can be considered if delusions are a problem"
-    ]
-  },
-  "mcq-929be238bcf157c5e795b077": {
-    "study-target": [
-      "63s",
-      "full",
-      "fluent speech with loss of word object meaning"
-    ]
-  },
   "mcq-53fb716cbc9e94216b939adf": {
     "study-target": [
       "64s",
@@ -18805,27 +18820,6 @@
       "not valid when atrial fibrillation a beta blocker"
     ]
   },
-  "mcq-f1cc13450fbfa60b3cef2c3c": {
-    "study-target": [
-      "63s",
-      "full",
-      "autosomal dominant spinocerebellar ataxias"
-    ]
-  },
-  "mcq-45faa3f3aed45862274c9663": {
-    "study-target": [
-      "63s",
-      "full",
-      "loss of word object meaning and surface dyslexia"
-    ]
-  },
-  "mcq-c6c1e434afdb641736f42f77": {
-    "study-target": [
-      "63s",
-      "full",
-      "psp is a 4r tauopathy"
-    ]
-  },
   "mcq-bb429b587f28624d8687f636": {
     "study-target": [
       "45s",
@@ -18833,67 +18827,11 @@
       "ambulatory blood pressure monitoring can catch falls"
     ]
   },
-  "mcq-0f5980839fdcf9136b86fb63": {
-    "study-target": [
-      "63s",
-      "full",
-      "possible dlb one core feature alone"
-    ]
-  },
-  "mcq-ba8f51660d4d7900efcf1227": {
-    "study-target": [
-      "63s",
-      "full",
-      "effortful halting speech apraxia of speech agrammatism"
-    ]
-  },
-  "mcq-959ef926c69993fddf35e106": {
-    "study-target": [
-      "63s",
-      "full",
-      "one core feature and at least one suggestive feature"
-    ]
-  },
-  "mcq-f6553076861d31c331326ffb": {
-    "study-target": [
-      "63s",
-      "full",
-      "add levodopa for parkinsonism only once"
-    ]
-  },
-  "mcq-590fc5d637ef6cc2e17761fb": {
-    "study-target": [
-      "63s",
-      "full",
-      "add levodopa for parkinsonism only once"
-    ]
-  },
-  "mcq-72ec9475b053196055f36d12": {
-    "study-target": [
-      "63s",
-      "full",
-      "severe rbd can be treated with melatonin or clonazepam"
-    ]
-  },
   "mcq-ad97b66a48b6c1f150ddd2b4": {
     "study-target": [
       "H142s",
       "full",
       "autoimmune and paraneoplastic encephalitis"
-    ]
-  },
-  "mcq-dca48b8099c5d6f820ff97ad": {
-    "study-target": [
-      "63s",
-      "full",
-      "sign in the pons"
-    ]
-  },
-  "mcq-68c33f40d9052c676c666772": {
-    "study-target": [
-      "63s",
-      "full",
-      "cingulate island sign"
     ]
   },
   "mcq-30c82a2cc97c7930197d674a": {
@@ -18939,13 +18877,6 @@
       "skilled nursing facility subacute rehab"
     ]
   },
-  "mcq-bd0f0052aa882a252622a349": {
-    "study-target": [
-      "42s",
-      "full",
-      "level 7 is severe fully dependent for personal care"
-    ]
-  },
   "mcq-b04539f909c763ab6b570e67": {
     "study-target": [
       "11s",
@@ -18960,48 +18891,6 @@
       "climbing stairs foot over foot needs at least"
     ]
   },
-  "mcq-5adaca1e9fbc2bcc6b2f9a64": {
-    "study-target": [
-      "30s",
-      "full",
-      "because bmi cannot separate fat from muscle"
-    ]
-  },
-  "mcq-3b8faf6e64daca2d45b372a4": {
-    "study-target": [
-      "42s",
-      "full",
-      "proportion of accumulated deficits"
-    ]
-  },
-  "mcq-f2fa2020050b1185cfdb8d59": {
-    "study-target": [
-      "42s",
-      "revision",
-      "trouble with one flight of stairs"
-    ]
-  },
-  "mcq-2f065ad1b64332daa43c4d42": {
-    "study-target": [
-      "42s",
-      "full",
-      "level 6 is moderate"
-    ]
-  },
-  "mcq-097a3bdd5a95a5bdd8b70445": {
-    "study-target": [
-      "42s",
-      "full",
-      "9 edmonton frail scale domains"
-    ]
-  },
-  "mcq-98b5e7a8811d3459f5435e93": {
-    "study-target": [
-      "42s",
-      "full",
-      "clinical frailty scale cfs the clinician judges"
-    ]
-  },
   "mcq-b6e64b3fab0929e225111d7b": {
     "study-target": [
       "21s",
@@ -19009,81 +18898,11 @@
       "ask caregivers about their duties training backup help and respite"
     ]
   },
-  "mcq-eb632e618b15f7d9c30f0214": {
-    "study-target": [
-      "65s",
-      "full",
-      "initial activation insomnia jitteriness"
-    ]
-  },
-  "mcq-d0f6fae5fcbe47628b8351c9": {
-    "study-target": [
-      "65s",
-      "full",
-      "withdrawal after stopping ssris and snris"
-    ]
-  },
-  "mcq-db35f41289e8ea16b14f500e": {
-    "study-target": [
-      "65s",
-      "full",
-      "continue indefinitely only for multiple prior episodes"
-    ]
-  },
-  "mcq-17f3488247c30640591d893f": {
-    "study-target": [
-      "65s",
-      "full",
-      "in dementia where antidepressants generally do not work"
-    ]
-  },
-  "mcq-6e31836e7631d476f39cb0b7": {
-    "study-target": [
-      "65s",
-      "full",
-      "aripiprazole augmentation improved psychological well being"
-    ]
-  },
-  "mcq-1943e9855f21858f55a7695f": {
-    "study-target": [
-      "44s",
-      "full",
-      "stop bang snoring tiredness observed apnea"
-    ]
-  },
   "mcq-1e2a01386401e5c12b7b51af": {
     "study-target": [
       "60s",
       "full",
       "new tremor confusion drowsiness or falls on lithium"
-    ]
-  },
-  "mcq-e3d10a857e07527d2c01f50a": {
-    "study-target": [
-      "65s",
-      "full",
-      "cbt behavioral activation problem solving therapy"
-    ]
-  },
-  "mcq-c9d739e83acf9ba260ecbaa8": {
-    "study-target": [
-      "65s",
-      "full",
-      "citalopram 20 mg d corrected qt interval"
-    ]
-  },
-  "mcq-6112dd6b32f410e6f4b6fedc": {
-    "study-target": [
-      "65s",
-      "full",
-      "no fixed minimum effective dose"
-    ]
-  },
-  "mcq-ac8e5de5cb0fd4c6ba85f75e": {
-    "study-target": [
-      "65s",
-      "full",
-      "depression that returned after stopping not mere withdrawal"
     ]
   },
   "mcq-50266cbf40beafbf9ed6f412": {
@@ -19098,41 +18917,6 @@
       "60s",
       "full",
       "venlafaxine raises the blood pressure with the dose"
-    ]
-  },
-  "mcq-6e8c44962a3d728c76ccf859": {
-    "study-target": [
-      "65s",
-      "full",
-      "today the dose is cut step by step"
-    ]
-  },
-  "mcq-6f17abc40d9ca5895f0a7ecf": {
-    "study-target": [
-      "65s",
-      "full",
-      "mild depression where group exercise is today among the first line options"
-    ]
-  },
-  "mcq-1d5097c8c53b3d410b5548c1": {
-    "study-target": [
-      "65s",
-      "full",
-      "individualize the dose for tolerability and interactions"
-    ]
-  },
-  "mcq-122f5f899caa657cab8d50b4": {
-    "study-target": [
-      "65s",
-      "full",
-      "under half responded and under a third remitted at 6 months"
-    ]
-  },
-  "mcq-995c0cd72d2f69b30ead44ef": {
-    "study-target": [
-      "65s",
-      "full",
-      "extend or lifelong after a second or third episode"
     ]
   },
   "mcq-d3390289fc2a7b07d4824f8f": {
@@ -19283,32 +19067,11 @@
       "when the team gives the treatment itself"
     ]
   },
-  "mcq-ccd2711cf256f7a096138cdb": {
+  "mcq-d8e71ab579e90e2a0447f8b8": {
     "study-target": [
-      "96s",
+      "H57s",
       "full",
-      "repeat cus in 1 week if d dimer is positive"
-    ]
-  },
-  "mcq-f325648ac07812a3f61a9834": {
-    "study-target": [
-      "77s",
-      "full",
-      "target a resting rate of 80 to 110"
-    ]
-  },
-  "mcq-459fa7697d693f0f39f662e0": {
-    "study-target": [
-      "53s",
-      "full",
-      "one floor setup"
-    ]
-  },
-  "mcq-9eb504634160c4bce04a1d3a": {
-    "study-target": [
-      "53s",
-      "full",
-      "discharge highly functional patients with strong support directly home"
+      "hypercalcemia by parathyroid hormone level"
     ]
   },
   "mcq-933036ea40a797a9394778fb": {
@@ -19318,39 +19081,11 @@
       "epidural hematoma risk during neuraxial blocks"
     ]
   },
-  "mcq-cf36df531b34df478c92f653": {
-    "study-target": [
-      "53s",
-      "full",
-      "continue prophylaxis for 21 to 31 days"
-    ]
-  },
-  "mcq-4d65090c76e08c93f66e2753": {
-    "study-target": [
-      "57s",
-      "full",
-      "pdd often spares recognition memory"
-    ]
-  },
-  "mcq-1a600327d37cdbbd4ebcf0e4": {
-    "study-target": [
-      "57s",
-      "full",
-      "dementia more than 1 year after motor onset"
-    ]
-  },
   "mcq-8064586f416183c775fe30ca": {
     "study-target": [
       "59s",
       "full",
       "repeated medication or financial errors"
-    ]
-  },
-  "mcq-b4fa6fc48457f06a9a03ab39": {
-    "study-target": [
-      "57s",
-      "full",
-      "vitamin e 2 000 international units daily slowed functional decline"
     ]
   },
   "mcq-7c82a270f6c106f4b2a35abf": {
@@ -19361,109 +19096,11 @@
       "stage 1"
     ]
   },
-  "mcq-a5d2c920f5d5cc17b96e37ab": {
-    "study-target": [
-      "57s",
-      "full",
-      "dementia more than 1 year after motor onset"
-    ]
-  },
-  "mcq-1274723adbeb0ca0c00911ee": {
-    "study-target": [
-      "57s",
-      "full",
-      "probable dlb requires dementia plus at least two core features"
-    ]
-  },
-  "mcq-6d946dc50b7a8031a5e1f7dd": {
-    "study-target": [
-      "57s",
-      "full",
-      "logopenic aphasia lpa reflects short term working memory failure"
-    ]
-  },
-  "mcq-7ff5e87e900c75388d3c70d9": {
-    "study-target": [
-      "57s",
-      "full",
-      "neurodegeneration without amyloid increasing dementia risk"
-    ]
-  },
-  "mcq-8f17dcaf82076af1d15cd089": {
-    "study-target": [
-      "57s",
-      "full",
-      "age related word finding pauses improve markedly with cues"
-    ]
-  },
-  "mcq-b75876f6594beb483f5f5e32": {
-    "study-target": [
-      "63s",
-      "full",
-      "als combines progressive"
-    ]
-  },
-  "mcq-d470730d53d9dc2d11e6c3fb": {
-    "study-target": [
-      "57s",
-      "full",
-      "objective impairment in one or more domains"
-    ]
-  },
-  "mcq-1abcc4ebf64ed717fd54218d": {
-    "study-target": [
-      "57s",
-      "full",
-      "mild vci preserves independence"
-    ]
-  },
-  "mcq-b141d875ced91adb957f257b": {
-    "study-target": [
-      "63s",
-      "full",
-      "fluent speech with loss of word object meaning"
-    ]
-  },
-  "mcq-7382110ee70996ff7cef8022": {
-    "study-target": [
-      "57s",
-      "full",
-      "semantic memory vocabulary and general knowledge"
-    ]
-  },
-  "mcq-26e987c8c112a6aed081ad07": {
-    "study-target": [
-      "57s",
-      "full",
-      "they retain a stable proportion"
-    ]
-  },
-  "mcq-311c94117f86c61caaf32188": {
-    "study-target": [
-      "57s",
-      "full",
-      "slower information processing"
-    ]
-  },
-  "mcq-68f64b53bf7c49169f118707": {
-    "study-target": [
-      "57s",
-      "full",
-      "can miss mci at high education"
-    ]
-  },
   "mcq-69719194c4e703036dab54f6": {
     "study-target": [
       "59s",
       "full",
       "enlist caregivers if insight is lost"
-    ]
-  },
-  "mcq-6f682861103f0399368bf3db": {
-    "study-target": [
-      "57s",
-      "full",
-      "can miss mci at high education"
     ]
   },
   "mcq-1b5f46ae7f62020d83d22b8d": {
@@ -19474,174 +19111,152 @@
       "speech language pathologist"
     ]
   },
-  "mcq-6b8fe8efbddf1a5eb79a49c3": {
+  "mcq-403f5b8bf1af1eb1f1eaba6c": {
     "study-target": [
-      "57s",
+      "58s",
       "full",
-      "decline must impair independent daily living"
+      "around the clock with rescue doses"
     ]
   },
-  "mcq-ed6abfbf7fdd7f8b056306f8": {
+  "mcq-c8011072b9bc4a0d8d109047": {
     "study-target": [
-      "57s",
+      "H39s",
       "full",
-      "titrate antihypertensives gradually"
+      "suppressing respiratory drive"
     ]
   },
-  "mcq-70aff5a16afd9ed9dec0284b": {
+  "mcq-a5775dc3f3b63d06765128e4": {
     "study-target": [
-      "57s",
+      "H79s",
       "full",
-      "by contrast phonemic fluency"
+      "five best studied monotherapy agents"
     ]
   },
-  "mcq-3268a560461467cf9e81efa9": {
+  "mcq-6a7579842d9fd2be047cd3ef": {
     "study-target": [
-      "57s",
+      "23s",
       "full",
-      "reversion is commoner"
+      "do not exceed 25 every 2 weeks"
     ]
   },
-  "mcq-6f53b6cc9e45c059c358bdc8": {
+  "mcq-fc6b29a0e85cdaed184dd0ac": {
     "study-target": [
-      "98s",
+      "76s",
       "full",
-      "the intravenous iv dose is 75 of the oral dose"
+      "toxicity can occur at a therapeutic level"
     ]
   },
-  "mcq-efb709ce7d9951952073fc93": {
+  "mcq-92dbfcf6be3a2fcf5581ec19": {
     "study-target": [
-      "98s",
+      "11s",
       "full",
-      "raise binding globulin tbg",
-      "raise binding globulin"
+      "consider stopping primary prevention aspirin"
     ]
   },
-  "mcq-62ea502c494c013bb9384b7b": {
+  "mcq-e9eb3435fc763d1f678002cd": {
     "study-target": [
-      "98s",
+      "59s",
       "full",
-      "over age 65 treat when tsh is below 0 1"
+      "any cholinesterase inhibitor donepezil"
     ]
   },
-  "mcq-537012a2425e85f25bf6f282": {
+  "mcq-9a888e0024833f33db7adea9": {
     "study-target": [
-      "98s",
+      "H56s",
       "full",
-      "coma itself is not required"
+      "amiloride 2 5 to 10 mg daily can reduce lithium induced polyuria"
     ]
   },
-  "mcq-355d5b9843b988d9192bc1b9": {
+  "mcq-a68d5083701ee07b1ff1d1f7": {
     "study-target": [
-      "98s",
+      "H384s",
       "full",
-      "recheck tsh at 6 weeks or 7 to 8 weeks in older adults"
+      "other medicines that lower urate include losartan"
     ]
   },
-  "mcq-57f3e3ab49d029a8cd7fa2d6": {
+  "mcq-9296b559afb2f4e5c32a1c62": {
     "study-target": [
-      "98s",
+      "76s",
       "full",
-      "if methimazole was started alone"
+      "medication simplification"
     ]
   },
-  "mcq-e6f1e4eac23c567a4fc25228": {
+  "mcq-79c4a3e5807a8620122a7df5": {
     "study-target": [
-      "98s",
+      "60s",
       "full",
-      "choose the low end of the load"
+      "aggression that harms him or others"
     ]
   },
-  "mcq-d9309635c16e119114246a78": {
+  "mcq-a0d3ff23f69690ed51088758": {
     "study-target": [
-      "98s",
+      "38s",
       "full",
-      "during recovery tsh rises transiently"
+      "trial without catheter"
     ]
   },
-  "mcq-1797c2d98523eda4437b6c12": {
+  "mcq-274b9aac5f85ca97943ab06b": {
     "study-target": [
-      "98s",
+      "H319s",
       "full",
-      "isolated high t3"
+      "muddy brown granular casts"
     ]
   },
-  "mcq-71b51230d15fada242cefaca": {
+  "mcq-af8940879ae514b542bf358e": {
     "study-target": [
-      "98s",
+      "H322s",
       "full",
-      "repeat fna for growth or suspicious changes"
+      "calcimimetics cinacalcet and etelcalcetide"
     ]
   },
-  "mcq-9740a21f415b3ae25344cff5": {
+  "mcq-0535bdf0f3f6144cd15f7098": {
     "study-target": [
-      "98s",
+      "16s",
       "full",
-      "at age 65 or older treat persistent tsh"
+      "tetanus booster every 10 years"
     ]
   },
-  "mcq-29286c7a60c8b5b4c3ba9a4e": {
+  "mcq-a19f75710632112556aa1de3": {
     "study-target": [
-      "98s",
+      "H382s",
       "full",
-      "surgery is reserved for thyroid cancer or severe ophthalmopathy"
+      "nail pitting or onycholysis"
     ]
   },
-  "mcq-e9518a8b2d89bcec671f5e07": {
+  "mcq-0bd942603a4753f851e6aede": {
     "study-target": [
-      "98s",
+      "H49s",
       "full",
-      "checkpoint inhibitors such as pembrolizumab"
+      "postinfectious ibs reactive arthritis"
     ]
   },
-  "mcq-24036432e80b07afe9167631": {
+  "mcq-2109ef04b1be6b76ba5e3ed0": {
     "study-target": [
-      "98s",
+      "H347s",
       "full",
-      "purely cystic or"
+      "primary biliary cholangitis pbc",
+      "primary biliary cholangitis"
     ]
   },
-  "mcq-cf78ae875c143f1ce130a2ca": {
+  "mcq-741a16a0bbb6a0747782b460": {
     "study-target": [
-      "98s",
+      "H18s",
       "full",
-      "iodine driven synthesis in nodular or graves disease"
+      "fracture acuity bone marrow edema"
     ]
   },
-  "mcq-00328cccff9f7e5739ad1743": {
+  "mcq-0805c358c57a63e0fe6d63aa": {
     "study-target": [
-      "98s",
+      "78s",
       "full",
-      "this hypothyroidism may follow destructive thyroiditis"
+      "above 1 4 the arteries do not compress"
     ]
   },
-  "mcq-31c695311761af886e833069": {
+  "mcq-bc0d371199bfb320dbc9d7d5": {
     "study-target": [
-      "98s",
+      "H18s",
       "full",
-      "over age 65 treat when tsh is below 0 1"
-    ]
-  },
-  "mcq-acd47d887b2ee69c8af727de": {
-    "study-target": [
-      "98s",
-      "full",
-      "an abnormal thyroid gland may decompensate"
-    ]
-  },
-  "mcq-b66d8df007b02a93fa53e071": {
-    "study-target": [
-      "98s",
-      "full",
-      "ablating a toxic nodule"
-    ]
-  },
-  "mcq-0033764316dfbbfec8fafcb2": {
-    "study-target": [
-      "98s",
-      "full",
-      "displace protein binding",
-      "displace protein binding"
+      "acute phase of radicular pain from a herniated disk"
     ]
   }
 }
