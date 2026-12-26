@@ -665,11 +665,11 @@ On day 2, ask the patient to straighten his fingers and lift his arm sideways. I
 
 **Apraxia** is inability to carry out purposeful learned movements despite intact strength, mobility, sensation, coordination and comprehension. The lesion is most often left-sided.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> When is the leg weaker than the arm?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> Leg weaker than the arm?</a></p>
 
 **Anterior cerebral artery stroke** affects the opposite leg more than the arm. Look for abulia, urinary incontinence and difficulty initiating walking. Emboli cause it more often than atheroma.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> Sixth nerve palsy, opposite weakness</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> Sixth nerve palsy: which level?</a></p>
 
 **Lower pons** (Raymond), on the side of the eye palsy. Third nerve palsy means midbrain, tongue palsy medial medulla.
 
@@ -758,6 +758,14 @@ Do not cut long sleep to prevent dementia. It may be an early sign.
 
 Health and function set the goals. Prefer drugs that do not cause hypoglycemia.
 
+**Goals when safe, 2027**
+
+| Health | HbA1c, blood pressure | Fasting glucose, mg/dL |
+|---|---|---|
+| **Healthy:** few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
+| **Complex:** at least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150 |
+| **Very complex:** long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
+
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1b9947447ef263b529e44bd0"><span>2020 Q62</span> Which targets earned credit?</a></p>
 
 **Exam:** HbA1c below 7.5%, fasting glucose up to 150 mg/dL, blood pressure 140/80. The real 2020 healthy goals, fasting 90–130 and pressure below 140/90, earned no credit: 150 was the bedtime limit.
@@ -786,15 +794,9 @@ Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at
 
 **Replace small mealtime doses with a suitable noninsulin agent** in type 2 diabetes, when each dose is at most 10 units. For premixed insulin, give only morning basal insulin, 70% of the total dose.
 
-<details class="reading-extra reading-guide"><summary>How to choose the target and simplify insulin</summary>
+<details class="reading-extra reading-guide"><summary>When HbA1c misleads, and acute illness</summary>
 
-**Goals when safe, 2027**
-
-| Health | HbA1c, blood pressure | Glucose before meals, mg/dL |
-|---|---|---|
-| **Healthy:** few, stable illnesses, intact cognition and function | Below 7.0–7.5%<br>Below 130/80 | 80–130 |
-| **Complex:** at least three treated illnesses, or mild to moderate cognitive impairment | Below 8.0%<br>Below 130/80 | 90–150<br>Sensor: at least 50% of time at 70–180, under 1% below 70 |
-| **Very complex:** long-term care, end-stage illness, dialysis, moderate to severe cognitive impairment, or dependence | Avoid relying on HbA1c<br>Below 140/90 | 100–180 |
+**With a glucose sensor, in complex illness:** at least 50% of the time at 70–180 mg/dL, under 1% below 70.
 
 **HbA1c misleads** in kidney failure, after transfusion or blood loss, and on erythropoietin: use glucose readings.
 
