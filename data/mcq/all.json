@@ -533079,7 +533079,7 @@
     "id": "mcq-3d60e8389cee84e29759c6f2",
     "sourceIndex": 7270,
     "kind": "practice",
-    "q": "An 80-year-old with Alzheimer dementia has far fewer assaults after six weeks of scheduled brexpiprazole 2 mg daily alongside individualized care. Some dangerous episodes persist. His creatinine clearance is 48 mL/min. Which finding determines whether the dose can be increased?",
+    "q": "An 80-year-old with Alzheimer dementia has far fewer assaults after six weeks of scheduled brexpiprazole 2 mg daily alongside individualized care. Some dangerous episodes persist. His creatinine clearance is 48 mL/min. Which interpretation should guide the request for a higher dose?",
     "o": [
       "Treatment has failed clinically",
       "Renal function limits escalation",
@@ -562818,7 +562818,7 @@
     "id": "mcq-f7735918f08e6078d520ac33",
     "sourceIndex": 12121,
     "kind": "practice",
-    "q": "A 79-year-old man with a prosthetic mitral valve has a stage 4 sacral pressure injury with slough. Bedside sharp debridement is booked for tomorrow. Temperature is 36.8 °C and white cell count 7,000 per microliter. Which step could reduce endocarditis risk during debridement?",
+    "q": "A 79-year-old man with a prosthetic mitral valve has a stage 4 sacral pressure injury with slough. Bedside sharp debridement is booked for tomorrow. Temperature is 36.8 °C and white cell count is 7,000 per microliter. What is the best antimicrobial step before then?",
     "o": [
       "Cadexomer iodine dressing on the wound bed",
       "Broad-spectrum intravenous therapy until cultures return",
@@ -562907,7 +562907,7 @@
     },
     "content_changed": true,
     "he": {
-      "q": "בן 79 עם מסתם מיטרלי תותב, ופצע לחץ דרגה 4 בסקרום עם Slough. הטריה כירורגית ליד המיטה נקבעה למחר. חום 36.8, לויקוציטים 7,000 למיקרוליטר. איזה צעד עשוי להפחית את הסיכון לאנדוקרדיטיס בעת ההטריה?",
+      "q": "בן 79 עם מסתם מיטרלי תותב, ופצע לחץ דרגה 4 בסקרום עם Slough. הטריה כירורגית ליד המיטה נקבעה למחר. חום 36.8, לויקוציטים 7,000 למיקרוליטר. מהו הצעד האנטי-מיקרוביאלי המתאים ביותר עד אז?",
       "o": [
         "חבישת Cadexomer Iodine על מצע הפצע",
         "טיפול תוך ורידי רחב טווח עד לקבלת התרביות",
@@ -764749,7 +764749,7 @@
     "id": "mcq-b31e127c805d6ecf0a4eff18",
     "sourceIndex": 45075,
     "kind": "practice",
-    "q": "A 74-year-old man with a year of intermittent claudication takes clopidogrel and atorvastatin, has stopped smoking and walks daily. His ankle-brachial index is 0.5. A painful ulcer at the tip of his left great toe has not healed in 6 weeks. Which listed intervention can address the threat to his limb?",
+    "q": "A 74-year-old man with a year of intermittent claudication takes clopidogrel and atorvastatin, has stopped smoking and walks daily. His ankle-brachial index is 0.5. A painful ulcer at the tip of his left great toe has not healed in 6 weeks. What is the best next step?",
     "o": [
       "Endovascular revascularization",
       "Supervised exercise therapy",
