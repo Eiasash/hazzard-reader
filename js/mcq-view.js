@@ -944,17 +944,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           }
           // Publish the paper only after its grades, review dates and attempts all reach storage.
           function write(key,value){
-            const prior=localStorage.getItem(key);
+            const prior=HazzardStorage.storedValue(key);
             HazzardStorage.setItem(key,JSON.stringify(value));
             written.push([key,prior]);
           }
-          if(Object.keys(grades).length)write(KEY,mergeStore(baseStore,{version:1,answers:grades}));
-          if(Object.keys(attempts.items).length){
-            write(HazzardReview.KEY,review);
-            write(LOG_KEY,mergeLog(history,attempts));
-          }
-          draft.finished=true;draft.position=position;draft.finishedAt=draft.at=Date.now();
-          write(PAPER_KEY,{version:1,settings,paper:draft,at:draft.at});
+          HazzardStorage.together(()=>{
+            if(Object.keys(grades).length)write(KEY,mergeStore(baseStore,{version:1,answers:grades}));
+            if(Object.keys(attempts.items).length){
+              write(HazzardReview.KEY,review);
+              write(LOG_KEY,mergeLog(history,attempts));
+            }
+            draft.finished=true;draft.position=position;draft.finishedAt=draft.at=Date.now();
+            write(PAPER_KEY,{version:1,settings,paper:draft,at:draft.at});
+          });
           for(const [id,state] of Object.entries(grades))answers.set(id,state);
           if(Object.keys(grades).length)HazzardMCQ.gradesSaved(grades,()=>({kind:'test',grades:Object.entries(attempts.items).map(([id,[entry]])=>{
             const q=byId.get(id);
@@ -2124,7 +2126,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(lifetime.signal.aborted||displayedQuestionId!==q.id)return;
         if(todayMode&&!bonusMode&&!priorDay()&&todaySession()?.run!==todayRun?.run){sync();return;}
         let baseStore,previousAnswer,previousAnswers,review;
-        const rawStore=localStorage.getItem(KEY),rawReview=localStorage.getItem(HazzardReview.KEY),rawPaper=mockMode?localStorage.getItem(PAPER_KEY):null;
+        const rawStore=HazzardStorage.storedValue(KEY),rawReview=HazzardStorage.storedValue(HazzardReview.KEY),rawPaper=mockMode?localStorage.getItem(PAPER_KEY):null;
         try{
           baseStore=readStore(false);
           previousAnswers=currentAnswers(baseStore.answers);
@@ -2146,24 +2148,26 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(timing)log.entry.push(...timing);
         }
         try{
-          const merged=mergeStore(baseStore,{version:1,answers:{[q.id]:nextState}});
-          HazzardStorage.setItem(KEY,JSON.stringify(merged));
-          if(!persistedAnswer(q.id,nextState))throw Error(HazzardHealth.trouble.saveAnswer);
-          if(!annulledMock){
-            // A first grade on new wording starts with no earlier review interval.
-            HazzardReview.applyGrade(review,q,nextState,isCorrect,previousAnswers,gradeCatalog,
-              {inBatch,review:inBatch&&!reviewBatch.next&&!todayRun,overdueItems:overdueMode?items:null});
-            HazzardReview.write(review);
-          }
-          if(mockMode&&paper){
-            const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
-            const baseAns=samePaper(stored?.paper,paper)?mergePaperAnswers(stored.paper.answers,paper.answers):paper.answers;
-            const nextPaper={...paper,position,at:now,answers:{...baseAns,[pid]:nextState}};
-            HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:nextPaper,at:now}));
-            // Publish the in-memory paper only when all answer writes succeed.
-          }
-          if(!annulledMock && !log)throw Error(HazzardHealth.trouble.logSave);
-          appendLog(log);
+          HazzardStorage.together(()=>{
+            const merged=mergeStore(baseStore,{version:1,answers:{[q.id]:nextState}});
+            HazzardStorage.setItem(KEY,JSON.stringify(merged));
+            if(!persistedAnswer(q.id,nextState))throw Error(HazzardHealth.trouble.saveAnswer);
+            if(!annulledMock){
+              // A first grade on new wording starts with no earlier review interval.
+              HazzardReview.applyGrade(review,q,nextState,isCorrect,previousAnswers,gradeCatalog,
+                {inBatch,review:inBatch&&!reviewBatch.next&&!todayRun,overdueItems:overdueMode?items:null});
+              HazzardReview.write(review);
+            }
+            if(mockMode&&paper){
+              const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
+              const baseAns=samePaper(stored?.paper,paper)?mergePaperAnswers(stored.paper.answers,paper.answers):paper.answers;
+              const nextPaper={...paper,position,at:now,answers:{...baseAns,[pid]:nextState}};
+              HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:nextPaper,at:now}));
+              // Publish the in-memory paper only when all answer writes succeed.
+            }
+            if(!annulledMock && !log)throw Error(HazzardHealth.trouble.logSave);
+            appendLog(log);
+          });
           if(mockMode && paper){paper=JSON.parse(localStorage.getItem(PAPER_KEY)).paper;paperPending=false;}
           storageError='';
         }catch(error){

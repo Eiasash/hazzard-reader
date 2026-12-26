@@ -33,7 +33,7 @@ window.HazzardPlan = (() => {
   }
   function checkReadable() {
     if (window.HazzardStorage?.blocked(KEY)) throw Error(HazzardHealth.trouble.plan);
-    const raw = localStorage.getItem(KEY);
+    const raw = HazzardStorage.storedValue(KEY);
     if (raw !== null) {
       let parsed;
       try { parsed = JSON.parse(raw); } catch { throw Error(HazzardHealth.trouble.plan); }

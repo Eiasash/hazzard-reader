@@ -14,7 +14,15 @@ window.HazzardReview = (() => {
   // The calendar date, for files and saved copies.
   function date(at=Date.now()){return dayKey(israelParts(at));}
   const studyDay=p=>+p.hour<DAY_START?plus(dayKey(p),-1):dayKey(p);
-  function day(at=Date.now()){return studyDay(israelParts(at));}
+  // Attempts have minute precision. Avoid converting every past minute
+  // to Jerusalem time again on every tap in a large notebook.
+  const minuteDays=new Map();
+  function day(at=Date.now()){
+    const minute=Math.floor(at/60000);
+    if(minuteDays.has(minute))return minuteDays.get(minute);
+    if(minuteDays.size>=65536)minuteDays.clear();
+    const value=studyDay(israelParts(at));minuteDays.set(minute,value);return value;
+  }
   // Compare wall-clock readings in one coordinate system, independent of the device zone.
   const wallTime=p=>Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
   let currentDay=day(),dayTimer;
@@ -69,11 +77,10 @@ window.HazzardReview = (() => {
     }
     return last!=null&&Math.floor((row.gradedAt??row.at)/60000)===last/60000&&row.due===due;
   }
-  function finishOld(items){
-    let log;
+  function finishOld(items,log){
     for(const [id,row] of Object.entries(items)){
       if(!row.active||row.plan||row.step!==STEPS.length-1||row.removed!==undefined||row.spread||row.sixty)continue;
-      log??=HazzardMCQ.mergeLog(HazzardMCQ.emptyLog(),HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog)).items;
+      log??=HazzardMCQ.historyItems();
       if(finishedBefore(log[id],row))items[id]={...row,active:false,due:null};
     }
   }
@@ -91,20 +98,19 @@ window.HazzardReview = (() => {
     const {sixty,...rest}=row,step=missed===null?Math.min(row.step,MISS.length-1):(misses-1)%MISS.length;
     return {...rest,step,due:row.spread||missed===null?row.due:plus(missed,MISS[step]),plan:PLAN};
   }
-  function replanOld(items){
-    let log;
+  function replanOld(items,log){
     for(const [id,row] of Object.entries(items)){
       if(!row.active||row.plan||row.removed!==undefined)continue;
-      log??=HazzardMCQ.mergeLog(HazzardMCQ.emptyLog(),HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog)).items;
+      log??=HazzardMCQ.historyItems();
       items[id]=replan(row,log[id]);
     }
   }
-  function canonical(v){
+  function canonical(v,history){
     const items={};
     for(const [id,r] of Object.entries(v.items).sort(([a],[b])=>Number(a===HazzardMCQ.currentId(a))-Number(b===HazzardMCQ.currentId(b)))){
       const target=HazzardMCQ.currentId(id);if(!items[target]||changed(r)>=changed(items[target]))items[target]=r;
     }
-    finishOld(items);replanOld(items);
+    finishOld(items,history);replanOld(items,history);
     let batch=v.batch;
     if(batch){const answers={};for(const [id,a]of Object.entries(batch.answers)){const target=HazzardMCQ.currentId(id);if(!answers[target]||a.at>=answers[target].at)answers[target]=a;}const ids=[...new Set(batch.ids.map(HazzardMCQ.currentId))];batch={...batch,ids,answers,position:Math.min(batch.position,ids.length)};}
     if(batch?.returned)batch.returned=Object.fromEntries(Object.entries(batch.returned)
@@ -122,7 +128,7 @@ window.HazzardReview = (() => {
   const resolved=(r,a)=>!!r?.resolvedAt&&r.resolvedAt>=(a?.at||0);
   function advance(step,success,first=false){return success?Math.min(STEPS.length-1,first?1:step+1):Math.max(0,step-1);}
   function read(){return canonical(HazzardStorage.readStudy(KEY,empty,true));}
-  function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
+  function merge(a,b,history){a=canonical(a,history);b=canonical(b,history);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error(HazzardHealth.trouble.saveReviews);HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
   // Older review rows have no grade timestamp. Their checked answer supplies it.
   function withGradeTime(r,answer,q){

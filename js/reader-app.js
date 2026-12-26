@@ -1190,7 +1190,7 @@ function handleTab(button){
 
 function validHighlight(mark){return mark&&markColours.includes(mark.colour)&&typeof mark.text==='string'}
 function readHighlights(key=highlightStorageKey){
-  const raw=localStorage.getItem(key);
+  const raw=HazzardStorage.storedValue(key);
   const saved=HazzardStorage.readProtected(key,()=>({version:1,chapterId:key.slice(key.indexOf(':')+1),marks:{},history:[]}));
   if(!saved||saved.version!==1||(key===highlightStorageKey&&copy.dataset.chapterId&&!copy._mounting&&saved.chapterId!==copy.dataset.chapterId)||!saved.marks||typeof saved.marks!=='object'||Array.isArray(saved.marks))throw new Error('Invalid highlight store');
   for(const [id,mark] of Object.entries(saved.marks))if(!/^u\d+$/.test(id)||!validHighlight(mark))throw new Error('Invalid highlight');
@@ -1253,7 +1253,7 @@ function updateStorageNotice(){
   if(panel.open)viewport();
 }
 function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,opts=null,keptFlashIds=null){
-  const liveRaw=localStorage.getItem(key);
+  const liveRaw=HazzardStorage.storedValue(key);
   let out=saved;
   if(baseRaw!==undefined&&liveRaw!==baseRaw&&liveRaw!==null){
     try{
@@ -1284,7 +1284,7 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
     }
   }
   HazzardStorage.setItem(key,JSON.stringify(out),opts);
-  Object.defineProperty(saved,'_baseRaw',{value:localStorage.getItem(key),configurable:true});
+  Object.defineProperty(saved,'_baseRaw',{value:HazzardStorage.storedValue(key),configurable:true});
   if(!opts&&liveRaw&&localStorage.getItem(HazzardFlashcardStore.KEY)&&!HazzardStorage.blockedKeys().includes(key)){
     const before=JSON.parse(liveRaw),ch=key.slice('stage-a-highlights-v1:'.length);
     const removed=['marks','ranges'].flatMap(kind=>Object.keys(before[kind]||{}).filter(id=>!out[kind]?.[id]).map(id=>HazzardFlashcardStore.highlightId(ch,kind,id))).filter(id=>!keptFlashIds?.has(id));

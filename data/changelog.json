@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1063",
+      "date": "2026-12-26",
+      "changes": [
+        "Your notebook has more room for answers, highlights and notes. Existing backups still open and merge with your work."
+      ]
+    },
+    {
       "version": "v1062",
       "date": "2026-12-26",
       "changes": [

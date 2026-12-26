@@ -27,7 +27,7 @@
     }
     return result.sort((a,b)=>a.key.localeCompare(b.key));
   }
-  function readJSON(key){const raw=localStorage.getItem(key);return raw===null?null:JSON.parse(raw)}
+  function readJSON(key){const raw=HazzardStorage.storedValue(key);return raw===null?null:JSON.parse(raw)}
   async function counts(){
     const rows={},invalid=[];
     const read=key=>{try{return readJSON(key)}catch{invalid.push(key);return null}};
@@ -42,7 +42,7 @@
       const c=['yellow','blue','pink','green','purple'].includes(m.colour)?m.colour:'other';
       row.colours[c]=(row.colours[c]||0)+1;
     }
-    for(const {key} of storageInventory(localStorage)){
+    for(const key of HazzardStorage.storageKeys()){
       const match=/^stage-a-highlights-v1:(H?\d+s?|laws?|articles|bank|mock)$/.exec(key);
       if(!match)continue;
       const data=read(key), row=chapter(match[1]);
@@ -89,7 +89,7 @@
     if(!indexedDB.databases)return {unavailable:'Database enumeration unavailable'};
     const databases=[];
     for(const {name,version} of await indexedDB.databases()){
-      if(name!=='hazzard-reader-snapshots-v1'&&name!=='hazzard-reader-diagnostics-v1')continue;
+      if(name!=='hazzard-reader-snapshots-v1'&&name!=='hazzard-reader-snapshots-v1-large'&&name!=='hazzard-reader-diagnostics-v1')continue;
       const db=await new Promise((resolve,reject)=>{const r=indexedDB.open(name);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onupgradeneeded=()=>r.transaction.abort()});
       try{
         const stores={};
@@ -97,7 +97,7 @@
           if(!['snapshots','releases','last','errors'].includes(store))continue;
           stores[store]=await new Promise((resolve,reject)=>{
             const tx=db.transaction(store),s=tx.objectStore(store);
-            const snapshot=name==='hazzard-reader-snapshots-v1'&&store==='snapshots';
+            const snapshot=name.startsWith('hazzard-reader-snapshots-v1')&&store==='snapshots';
             const r=snapshot?s.openCursor():s.count(),times=[];
             r.onerror=()=>reject(r.error);
             r.onsuccess=()=>{
