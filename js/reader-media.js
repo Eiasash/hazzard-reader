@@ -520,14 +520,27 @@ function formatTableCaption(value){
     title=title.slice(repeat[0].length).replace(divider,'').trim();
   }
   const locator=/(\s*(?:\(p{1,2}\.\s*\d+[\d\s.–—-]*\)|,\s*p\d+))$/iu.exec(title);
-  const words=locator?title.slice(0,locator.index):title;
-  if(/[A-Z]{2}/u.test(words)&&!/[a-z]/u.test(words)){
-    const plain=sentenceCaseHeading(words);
+  // The letter of a footnote and a sample size stay small beside a name in capitals.
+  const words=(locator?title.slice(0,locator.index):title).replace(/(?<=[A-Z]{2}|[0-9)])(?=[a-z](?!\p{L}))/gu,'\u200b');
+  if(/[A-Z]{2}/u.test(words)&&!/[a-z]/u.test(words.replace(/\u200b[a-z]|\(n\s*=[^)]*\)/gu,''))){
+    const plain=sentenceCaseHeading(words).replace(/\u200b/g,'');
     title=plain.replace(/^[\p{P}\s]*\p{L}/u,first=>first.toUpperCase())+(locator?.[0]||'');
   }
   if(!label)return title;
   const prefix=(label[1]==='טבלה'?'טבלה':'Table')+' '+normalized(label[2]);
   return prefix+(title?': '+title:'');
+}
+// The printed name of a table can carry the letter of its footnote.
+function raiseNoteLetter(subject,source){
+  for(const note of source?.querySelectorAll('sup')||[]){
+    const letter=note.textContent,word=/(\S+)$/u.exec(note.previousSibling?.textContent||'')?.[1];
+    if(!word||!/^[a-z]$/i.test(letter))continue;
+    const line=subject.lastChild,text=line?.data||'',at=text.toLowerCase().indexOf((word+letter).toLowerCase());
+    if(at<0||/^\p{L}/u.test(text.slice(at+word.length+1)))continue;
+    const raised=document.createElement('sup');raised.textContent=letter;
+    line.data=text.slice(0,at+word.length);
+    subject.append(raised,text.slice(at+word.length+1));
+  }
 }
 // One heading and action strip for a table, a plate, a chart or a figure.
 function readingTableFrame(item,wrap,bar,caption,source,he=false){
@@ -541,11 +554,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   if(subject!==source){
     subject.textContent=display;
     subject.dataset.readerMetadata='table-title';
-    const foot=source?.querySelector('sup:last-child');
-    if(foot&&/^[a-z]$/i.test(foot.textContent)&&display.endsWith(foot.textContent)){
-      subject.textContent=display.slice(0,-foot.textContent.length);
-      const raised=document.createElement('sup');raised.textContent=foot.textContent;subject.append(raised);
-    }
+    raiseNoteLetter(subject,source);
   }
   if(source){
     source.classList.remove('caption-in-image','sr-only');
