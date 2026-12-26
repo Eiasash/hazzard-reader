@@ -179,9 +179,13 @@ window.HazzardStats=(()=>{
   // row (the questions the chapter cites); a topic with no chapter of that name counts its topic tag.
   const topicQuestions=(data,m,pool,{id,chapter})=>chapter?chapterQuestions(pool,chapter,data.evidence,m,data.lawIds,data.articleIds):
     pool.filter(q=>M().membership(q).map(String).includes(id));
-  function topicRows(data,m,pool=rankingPool(m)){
+  // exam: the past questions that weigh a topic. Its share is its own, whatever part of its questions the filters leave.
+  function topicRows(data,m,pool=rankingPool(m),exam=null){
     const rows=[],chapters=topicChapters(data);
-    const add=row=>rows.push(rowMeasure(m,topicQuestions(data,m,pool,row),row));
+    const add=row=>{
+      const asked=exam?topicQuestions(data,m,exam,row).map(q=>q.id):[];
+      rows.push({...rowMeasure(m,topicQuestions(data,m,pool,row),row),asked:asked.join(','),share:100*asked.length/(exam?.length||1)});
+    };
     for(const[id,name]of Object.entries(data.topics))add({id,name:M().topicName(name),chapter:chapters.get(id)||null});
     for(const[id,name]of [['law','Israeli law'],['articles','Required articles']])add({id,name,collection:true,chapter:id});
     // All rows are subsequences of the same pool in the same order. Equal
@@ -189,7 +193,7 @@ window.HazzardStats=(()=>{
     const distinct=new Map();
     for(const row of rows){
       if(!row.total)continue;
-      const key=row.ids.join(','),same=distinct.get(key);
+      const key=row.ids.join(',')+'|'+row.asked,same=distinct.get(key);
       if(same)same.name+=' / '+row.name;
       else distinct.set(key,row);
     }
@@ -225,8 +229,7 @@ window.HazzardStats=(()=>{
     if(!m.ready)throw Error(HazzardHealth.trouble.topics);
     const pool=m.all.filter(q=>m.eligible(q)&&(!scope||scope.has(q.id))),exam=rankingPool(m,{kind:'past',track:'Subspec'});
     const wrong=M().pick('menu',{rows:pool,lastWrong:true}),open=new Set(wrong.map(q=>q.id)),ids=new Map();
-    const topics=topicRows(data,m,pool).map(row=>({...row,misses:row.list.filter(q=>open.has(q.id)).map(q=>q.id),
-      share:100*topicQuestions(data,m,exam,row).length/(exam.length||1)}))
+    const topics=topicRows(data,m,pool,exam).map(row=>({...row,misses:row.list.filter(q=>open.has(q.id)).map(q=>q.id)}))
       .sort((a,b)=>b.share-a.share||b.misses.length-a.misses.length||a.name.localeCompare(b.name));
     for(const row of topics)for(const id of row.misses)if(!ids.has(id))ids.set(id,ids.size);
     for(const {id} of wrong)if(!ids.has(id))ids.set(id,ids.size);

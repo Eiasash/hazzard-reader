@@ -1415,6 +1415,12 @@ body #tableViewer[data-layout=grid] table {
   & :is(th,td) {min-inline-size:0;max-inline-size:24ch}
   & .row-name {max-inline-size:13ch}
   & .cell-value {max-inline-size:24ch}
+  /* A line across the whole table is read on the screen, not in the width of one column. */
+  & [colspan]:not([colspan="1"]) > * {max-inline-size:calc(100vw - 42px)}
+  /* The caps keep a wide table narrow. A table that fits the screen fills it. */
+  &[data-fits] {inline-size:100%}
+  &[data-fits] :is(th,td):not([colspan]:not([colspan="1"])),&[data-fits] .cell-value {max-inline-size:none}
+  &[data-fits] .row-name:not([colspan]:not([colspan="1"])) {max-inline-size:13ch}
 }
 body #tableViewer[data-layout=cards] .table-scroll {overflow-x:hidden}
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records,
@@ -2114,6 +2120,24 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-columns="1"] {table-layout:fixed}
+/* A raised letter or number does not push its line apart. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(thead th,.row-band,.cell-value) sup {line-height:0}
+/* A printed number is the mark of its line. No bullet stands before it. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(td,th) ul:has(> li > ol:first-child) {
+  padding-inline-start:0;
+  & > li:has(> ol:first-child) {list-style:none}
+  & > li > ul {padding-inline-start:36px;margin-block-start:5px}
+  & ol > .reading-paragraph-break {display:none}
+}
+/* Notes printed as subscript read as ordinary small print. */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid tfoot p {
+  &:last-child {margin-block-end:0}
+  & > sub:only-child {vertical-align:baseline;font:inherit;line-height:inherit}
+}
+/* The scroll handle owns the last 44 px of a phone. Save and Full screen of a table stand before it. */
+@media(width < 900px) {
+  #copy .reading-table-frame:not([hidden]) > .reading-table-title .table-actions:dir(ltr) {margin-inline-end:26px}
+}
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid:not([data-fit-geometry],.visual-cards) {table-layout:fixed}
 #copy table.visual-grid.reading-definition-grid {--table-bleed:var(--safe-table-bleed,12px)}
 @media(orientation:landscape) and (max-height:460px) and (pointer:coarse) {
