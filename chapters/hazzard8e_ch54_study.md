@@ -266,28 +266,24 @@ To prevent injury and giving up, use warm-ups, slow progress, flexible goals set
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 150–300 min/week | Moderate aerobic target (or 75–150 vigorous); ≥150 min/week moderate-to-vigorous activity associated with 28% lower all-cause mortality (>60 years) | — |
-| 21% / 40% / 80% | Lower all-cause mortality: any resistance training / resistance plus aerobic / elite versus lowest fitness | — |
-| 8–10 exercises, 8–12 reps, ≥2 d/wk | Resistance training target; static stretching also ≥2 d/wk | — |
-| ≤1.5 METs | Sedentary behavior threshold (1 metabolic equivalent [MET] = 3.5 mL O₂/kg/min) | — |
-| 3.2 METs | Walking at 5 km/h: the functional threshold example | — |
-| HR 0.82 | Hazard ratio for major mobility disability with structured activity in the LIFE trial (Lifestyle Interventions and Independence for Elders); 0.75 with lower versus 0.95 with moderately impaired baseline function, a nonsignificant difference (interaction P = 0.19) | — |
-| >20% per decade | Decline in peak oxygen consumption (VO₂peak) from the 70s onward | — |
-| ~30%–40% of peak | Muscle strength left by age 80; power appears to decline even faster | — |
-| 6%–30% (≥3 wk) | Maximal oxygen consumption (VO₂max) gain in previously sedentary healthy older adults; significant gains in as little as 3 weeks | — |
-| 4–10 mm Hg | Systolic blood pressure fall with moderate aerobic training in stage 1 hypertension (diastolic 3–8). Progressive resistance training lowers systolic and diastolic pressure by ~3 mm Hg overall, with a smaller, nonsignificant effect in hypertensives. | — |
-| 15%–25% | VO₂max gain with training in cardiovascular disease | — |
-| 35% / 28% | Lower mortality, and fewer readmissions, with supervised aerobic training in chronic heart failure. |
-| 1–50 min/week | Strength-training dose with the lowest cardiovascular mortality (curve may be J-shaped) | — |
-| 7% weight loss | Diabetes Prevention Program lifestyle target with exercise (ages 60–85) | — |
-| 1%–3% (up to 5%) | Average (maximum) bone mineral density (BMD) gain with exercise in postmenopausal women versus controls | — |
-| 24–48 hours | How long insulin sensitivity stays raised after vigorous exercise. In diabetes, hypoglycemia can come late, within this window. |
-| >14 mmol/L (250 mg/dL) | Delay exercise in type 1 diabetes if glucose is this high with ketones | — |
-| <5.0 mmol/L (90 mg/dL) | Take carbohydrate before exercise in type 1 diabetes | — |
-| RPE 12–14; 15–18 | Borg rating of perceived exertion (RPE, 6–20 scale) for aerobic / resistance work when beta-blockers blunt heart rate | — |
-| 30% of sedentary | Overall sudden-death risk of active men relative to sedentary men | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aerobic exercise each week | 150 to 300 minutes of moderate activity, or 75 to 150 minutes of vigorous activity.<br>From 150 minutes, all-cause mortality after age 60 was 28% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a>, <a href="?chapter=54#p813">p. 813</a></span> |
+| Strength training each week | 8 to 10 exercises with 8 to 12 repetitions, on at least 2 days.<br>Static stretching also on at least 2 days. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Type 1 diabetes: glucose before exercise | Above 14 mmol/L (250 mg/dL) with ketones, delay the exercise.<br>Below 5.0 mmol/L (90 mg/dL), take carbohydrate first. | <span class="study-source-link">Harrison 22e, p. 3206</span> |
+| Low glucose after exercise in diabetes | After vigorous exercise insulin sensitivity stays raised for 24 to 48 hours. Hypoglycemia can come late, within this window. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Chronic heart failure | Supervised aerobic training: 35% lower mortality and 28% fewer readmissions. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
+| Effort when a beta-blocker blunts the pulse | Judge it on the Borg scale of 6 to 20.<br>Aerobic work: 12 to 14. Resistance work: 15 to 18. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: about 3 mmHg overall, less in hypertension. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
+| Mortality with strength and fitness | Any resistance training: 21% lower. Together with aerobic training: 40% lower.<br>Elite against lowest fitness: 80% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a></span> |
+| Gain in maximal oxygen consumption | 6% to 30% in sedentary healthy older adults, in as little as 3 weeks.<br>15% to 25% in cardiovascular disease. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a>, <a href="?chapter=54#p807">p. 807</a></span> |
+| What aging takes | Peak oxygen consumption falls faster with each decade, in the end by more than 20% per decade.<br>By age 80, strength is about 30% to 40% of its peak. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
+| Structured activity in the LIFE trial | It lowered the risk of major mobility disability (hazard ratio 0.82). | <span class="study-source-link">Pahor et al. (LIFE), JAMA, 2014</span> |
+| Bone after menopause | Exercise adds 1% to 3% on average, up to 5% against controls. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
+| Weight target to prevent diabetes | 7% weight loss with exercise, in the Diabetes Prevention Program. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
+| Strength training and the heart | Cardiovascular deaths were fewest at 1 to 50 minutes a week. The curve may be J-shaped. | <span class="study-source-link"><a href="?chapter=54#p807">p. 807</a></span> |
+| Sudden death in active men | Their overall risk is only 30% of that in sedentary men. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Energy cost of sitting and walking | Sedentary means 1.5 metabolic equivalents (METs) or less.<br>Walking at 5 km/h costs 3.2 METs. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a>; Pahor et al. (LIFE), <em>JAMA</em>, 2014; Harrison 22e, p. 3206 (exercise and glucose); ICFSR consensus, 2025</p>
 

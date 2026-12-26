@@ -602,17 +602,17 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | Clot retrieval: window | Within 8 hours for a blocked large artery of the anterior circulation.<br>From 6 to 24 hours if imaging shows tissue that can still be saved. | <span class="study-source-link"><a href="?chapter=62#p968">p. 968</a>, <a href="?chapter=62#p969">p. 969</a></span> |
 | Blood pressure in ischemic stroke | After thrombolysis, keep it below 180/105 mmHg for at least 24 hours.<br>Without reperfusion, allow up to 220 mmHg systolic for the first 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=62#p969">p. 969</a>, <a href="?chapter=62#p970">p. 970</a></span> |
 | Blood pressure in a brain hemorrhage | Lower the systolic pressure to about 140 mmHg. From above 220, aim for 140 to 160.<br>Now the target is 130 to 140 mmHg. | <span class="study-source-link"><a href="?chapter=62#p977">p. 977</a></span> |
-| ABCD² score after a transient ischemic attack (TIA) | A score of 4 or more means an elevated risk of another stroke.<br>1 point: age over 60, pressure over 140/90, diabetes.<br>2 points: weakness on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
+| ABCD² score after a transient ischemic attack (TIA) | 4 or more: elevated risk of another stroke.<br>1 point each: age over 60, pressure over 140/90, diabetes, speech trouble alone, 10 to 59 minutes.<br>2 points each: weak on one side, 60 minutes or more. | <span class="exam-chip">2022</span> |
 | Carotid surgery after a stroke | Best within 2 weeks of a small stroke. After a large stroke, wait.<br>The benefit is high at 70% to 99% stenosis, modest at 50% to 69%.<br>Not if life expectancy is under 5 years. | <span class="study-source-link"><a href="?chapter=62#p972">p. 972</a></span> · <span class="exam-chip">2023</span> |
 | Carotid stenosis that sends emboli | Usually above 70%. An ulcerated plaque may send them at 50% to 70%. | <span class="exam-chip">2021</span> |
 | After a subarachnoid hemorrhage | Rebleeding is most frequent in the first 72 hours.<br>Vasospasm usually develops on days 4 to 14.<br>Hydrocephalus comes in the first day or two, or days to weeks later. | <span class="exam-chip">2023</span> |
-| Nimodipine after a subarachnoid hemorrhage | 60 mg by mouth every 4 hours. It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
+| Nimodipine | After a subarachnoid hemorrhage, 60 mg by mouth every 4 hours.<br>It reduces delayed ischemia and mortality. | <span class="study-source-link"><a href="?chapter=62#p978">p. 978</a></span> |
 | Size of a brain hemorrhage | Cerebellar, larger than 3 cm and getting worse: evacuate early.<br>Supratentorial, larger than 5 cm: poor prognosis. | <span class="study-source-link"><a href="?chapter=62#p976">p. 976</a>, <a href="?chapter=62#p977">p. 977</a></span> |
 | Lacunes that prove vascular disease | Two or more outside the brainstem.<br>One is enough in a strategic place, or with extensive white matter hyperintensities. | <span class="exam-chip">2026</span> |
 | Seizures in the first day | In the first 24 hours they are more common after a hemorrhagic than after an ischemic stroke. | <span class="exam-chip">2024</span> |
 | New epilepsy after age 65 | About 50% comes from cerebrovascular disease. | <span class="exam-chip">2024</span> |
 | Low platelets with a second stroke | Persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome. | <span class="exam-chip">2026</span> |
-| Share of anterior cerebral artery strokes | Under 3% of all strokes. | <span class="exam-chip">2023</span> |
+| Anterior cerebral artery | The opposite leg is weak, more than the arm.<br>It makes up under 3% of strokes. | <span class="exam-chip">2023</span> |
 | Aspirin after a stroke or TIA | 50 to 325 mg/day, unless the stroke came from the heart. | <span class="study-source-link"><a href="?chapter=62#p970">p. 970</a></span> |
 | When a CT scan shows the infarct | Acute ischemia may not appear on noncontrast computed tomography (CT) for 12 to 14 hours. |  |
 

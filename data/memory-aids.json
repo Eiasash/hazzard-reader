@@ -8296,7 +8296,9 @@
           {
             "title": "",
             "items": [
-              "Strong evidence (three stars): earlier falls, dementia, depression, psychoactive drugs, four or more drugs, poor gait, and reduced contrast sensitivity or peripheral sensation. Weak evidence (one star): orthostatic hypotension and vestibular disorders. Little or none (a dash): alcohol and nonsteroidal anti-inflammatory drugs."
+              "Of aspirin, valsartan, mirabegron and escitalopram, only escitalopram raises the risk of falls. Asked in 2025.",
+              "Orthostatic hypotension has only weak evidence, and carotid stenosis has none. Asked in 2021. Again in 2024.",
+              "Apixaban does not cause falls. It makes the bleeding worse. Asked in 2020."
             ]
           }
         ],
@@ -8343,7 +8345,9 @@
           {
             "title": "",
             "items": [
-              "With age people walk more slowly, with shorter, wider and more variable steps and more time on both feet. This way of walking predicts falls. Community fallers have weak knee extension; care-home fallers have weak ankle dorsiflexion as well. Numb feet force a wide base and constant watching of the feet."
+              "The visual loss that matters most is reduced contrast sensitivity. Asked in 2023.",
+              "A wide base with the eyes on the feet means diabetic neuropathy. Asked in 2021.",
+              "Trap: community fallers have weak knees. In care homes the ankles are weak as well."
             ]
           }
         ],
@@ -8364,13 +8368,15 @@
       },
       {
         "title": "Timed Up and Go",
-        "mnemonic": "Timed Up and Go: rise, walk three meters, turn, return, sit. No set cut-point.",
+        "mnemonic": "Rise, walk three meters, turn, return, sit. In the community, no cut-point predicts the fall.",
         "page": "637",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap: Hazzard gives no cut-point; the 15-second threshold comes from the World Falls Guidelines (2022)."
+              "It is a simple first screen with limited predictive value. Asked in 2026.",
+              "Note the time and also how well the patient walks.",
+              "Trap: the 15 seconds are not from Hazzard. They come from the World Falls Guidelines."
             ]
           }
         ],
@@ -8392,7 +8398,8 @@
           {
             "title": "",
             "items": [
-              "Community adults are screened first; hospital inpatients and most care-home residents are assumed at risk and go straight to assessment."
+              "Seventeen seconds for eight steps on the Alternate Step Test predict future falls. Asked in 2024.",
+              "Among the tests offered, the Timed Up and Go is the validated one for falls. Asked in 2023."
             ]
           }
         ],
@@ -8413,13 +8420,15 @@
       },
       {
         "title": "Exercise and vision prevention",
-        "mnemonic": "Yes to balance training, the first cataract and distance glasses outdoors. No to home exercise right after discharge. No to new glasses for everyone.",
+        "mnemonic": "Balance training, yes. First cataract, yes. Distance glasses, for those active outdoors. Home exercise after discharge raised falls in one trial.",
         "page": "638–639",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exercise alone helps in Parkinson disease and cognitive impairment but not in long-term stroke; single-lens distance glasses help only wearers who are active outdoors."
+              "Exercise is the most effective measure for older people in the community. Asked in 2023.",
+              "Cataract surgery prevents falls as a single measure. Asked in 2021. Again in 2025.",
+              "Trap: exercise alone helps in Parkinson disease and cognitive impairment, but not in long-term stroke."
             ]
           }
         ],
@@ -8451,7 +8460,9 @@
           {
             "title": "",
             "items": [
-              "Deprescribing alone, stand-alone cognitive-behavioral therapy, and community vitamin D did not prevent falls; pacing helps cardioinhibitory carotid sinus hypersensitivity, and multifactorial care works best delivered directly rather than by referral."
+              "After a trip on a rug, an occupational therapist checks the home. Asked in 2022. Again in 2024.",
+              "Pacing is for symptomatic cardioinhibitory carotid sinus hypersensitivity.",
+              "Trap: vitamin D does not prevent falls in the community, even in people who are deficient."
             ]
           }
         ],
@@ -8742,7 +8753,7 @@
             "title": "",
             "items": [
               "A normal pulse on standing does not exclude volume loss in an older patient.",
-              "Exam link (2026). In normal aging the baroreflex becomes less sensitive.",
+              "In normal aging the baroreflex becomes less sensitive. Asked in 2026.",
               "Trap: after long-standing hypertension, a sudden fall can starve the brain while the pressure still looks normal."
             ]
           }
@@ -8765,8 +8776,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024). Again in 2026. About an hour after a meal, blood pools in the gut and the vessels do not tighten.",
-              "Exam link (2023). Sore muscles after the event point to a seizure, not to syncope.",
+              "About an hour after a meal, blood pools in the gut and the vessels do not tighten. Asked in 2024. Again in 2026.",
+              "Sore muscles after the event point to a seizure, not to syncope. Asked in 2023.",
               "Trap: an alpha blocker such as terazosin or tamsulosin can bring on orthostatic syncope. With a beta-blocker it is especially dangerous."
             ]
           }
@@ -8800,8 +8811,8 @@
             "title": "",
             "items": [
               "The 24-hour Holter finds little. In unexplained syncope, implant a loop recorder early.",
-              "Exam link (2022). After a faint on ibuprofen, look for melena with a rectal examination.",
-              "Exam link (2021). Amiodarone, levofloxacin and escitalopram prolong the QT interval. Rivaroxaban does not."
+              "After a faint on ibuprofen, look for melena with a rectal examination. Asked in 2022.",
+              "Amiodarone, levofloxacin and escitalopram prolong the QT interval. Rivaroxaban does not. Asked in 2021."
             ]
           }
         ],
@@ -8828,7 +8839,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021). Benign paroxysmal positional vertigo comes suddenly, sometimes after a sharp turn of the head.",
+              "Benign paroxysmal positional vertigo comes suddenly, sometimes after a sharp turn of the head. Asked in 2021.",
               "In recurrent vestibulopathy the hearing stays normal. Acoustic neuroma may abolish the corneal reflex.",
               "Trap: the HINTS exam (head impulse, nystagmus, test of skew) is only for acute continuous vertigo with nystagmus."
             ]
@@ -8852,8 +8863,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024). Dizzy on getting up, with a pressure that falls on standing: first review the drugs.",
-              "Exam link (2024). Sleeping with the head raised can help in orthostatic hypotension.",
+              "Dizzy on getting up, with a pressure that falls on standing: first review the drugs. Asked in 2024.",
+              "Sleeping with the head raised can help in orthostatic hypotension. Asked in 2024.",
               "Glasses for walking should not be bifocals."
             ]
           }
@@ -8877,15 +8888,15 @@
     "46s": [
       {
         "title": "Pressure injury staging",
-        "mnemonic": "Stage 1 is red, 2 is raw, 3 shows fat, 4 shows bone. Slough hides the stage. Maroon means deep.",
+        "mnemonic": "Stage 1 is red, 2 is raw, 3 shows fat, 4 shows or lets you feel muscle, tendon or bone. A base you cannot see hides the stage. Maroon means deep.",
         "page": "685–689, 695",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stage 1 is intact skin with nonblanchable erythema (resolves 1–3 weeks); Stage 2 is partial-thickness loss with exposed dermis or a serum-filled blister (heals 2–4 weeks).",
-              "Stage 3 is full-thickness loss with visible fat (no fascia, muscle, tendon, or bone); Stage 4 exposes or makes palpable fascia, muscle, tendon, ligament, cartilage, or bone (a nonhealing Stage 4 means osteomyelitis until proved otherwise).",
-              "An unstageable injury is full-thickness loss hidden by slough or eschar; under it lies stage 3 or 4. Leave dry, stable eschar on a heel or an ischemic limb alone. Deep tissue pressure injury (DTPI) is deep red, maroon or purple skin, or a blood-filled blister, after intense pressure. Never reverse-stage, and never stage mucous membranes."
+              "Stage 4 is also exposed or palpable fascia, ligament or cartilage.",
+              "Intact brown-purple skin that does not blanch is a suspected deep tissue injury. Asked in 2020.",
+              "Trap: never reverse-stage a healing wound. Injuries of mucous membranes cannot be staged."
             ]
           }
         ],
@@ -8905,9 +8916,9 @@
           {
             "title": "",
             "items": [
-              "Risk scales: Braden scores six domains; Norton scores five (physical condition, mental condition, activity, mobility, incontinence) and uses no laboratory value. Never massage reddened skin.",
-              "Float the heels clear of the bed, because heel protectors only cut friction. An established heel wound needs a heel off-loading device, not pillows. Use an active alternating-air mattress for higher-risk patients who cannot be turned often.",
-              "For healing, feed by mouth, with a high-protein supplement that contains arginine, zinc and antioxidants. Tube feeding has not consistently healed pressure injuries, and it adds aspiration, tube problems, diarrhea and death. Isolated vitamins or minerals help only in a deficiency."
+              "A dynamic mattress is for the patient who cannot be turned often. Asked in 2022.",
+              "The Norton scale rates physical and mental condition, activity, mobility and incontinence, and no laboratory value. Asked in 2020.",
+              "Trap: tube feeding has not consistently healed pressure injuries, and it adds aspiration and death."
             ]
           }
         ],
@@ -8963,15 +8974,15 @@
       },
       {
         "title": "Five debridement methods",
-        "mnemonic": "Check the blood flow first, and spare the dry heel eschar.",
+        "mnemonic": "Check the blood flow first, and spare the dry, stable heel eschar.",
         "page": "688, 695–697",
         "groups": [
           {
             "title": "",
             "items": [
-              "The five methods are surgical or sharp, mechanical, autolytic, enzymatic and bio-surgical. Check the arterial supply before debriding any leg wound. Surgical debridement is the fastest. Use it for extensive necrosis, undermining of unknown extent, spreading cellulitis, infected bone or sepsis. Anticoagulants are a relative contraindication. Debride before starting negative-pressure wound therapy.",
-              "Avoid wet-to-dry gauze, which hurts and strips viable tissue. Iodine inhibits collagenase and silver does not combine well with it, so check the package insert. Autolytic debridement is the slowest. It is contraindicated in untreated infection, extensive necrosis, undermining, compromised immunity and severe malnutrition.",
-              "Disinfected maggots are applied at 5 to 8 per square centimeter. In controlled studies they fully cleared 80% of the wounds, against 48% with standard debridement."
+              "Active infection or extensive dead tissue needs surgical debridement. Asked in 2024. Again in 2026.",
+              "A black eschar on the heel of a patient with arterial disease stays where it is. Asked in 2024.",
+              "Trap: an eschar with erythema or fluctuance is not stable."
             ]
           }
         ],
@@ -9013,9 +9024,9 @@
           {
             "title": "",
             "items": [
-              "Match the dressing to the exudate: films fit minimal exudate, cooling hydrogels fit dry or low-exudate wounds, hydrocolloids fit low-to-moderate, and alginates (never on low exudate), hydrofibers, or foams absorb moderate-to-heavy drainage.",
-              "Clean a healthy wound with normal saline, never with hydrogen peroxide. Diagnose infection by tissue biopsy or a quantitative Levine swab, never by a surface swab. Bone that can be felt points to osteomyelitis. Confirm it with magnetic resonance imaging and a bone biopsy. A septic patient needs broad cover of gram-positive cocci, gram-negative rods and anaerobes, not a single drug chosen from a swab.",
-              "For severe wound pain, give opioids or nonsteroidal anti-inflammatory drugs before and after the procedure. In palliative care, give pain medication 30 to 40 minutes before turning. Put metronidazole into the wound for odor when it cannot be debrided."
+              "Clean the wound with normal saline. Asked in 2021.",
+              "A septic patient needs broad cover, not a drug chosen from a surface swab. Asked in 2021.",
+              "For a foul smell, put metronidazole into the wound. Asked in 2024."
             ]
           }
         ],
@@ -9091,9 +9102,9 @@
           {
             "title": "",
             "items": [
-              "Screen hospital pressure-injury risk within 12 hours of admission, inspect at-risk geriatric hospital skin daily (document weekly), and report any injury above Stage 2 to the District Health Bureau.",
-              "Complex nursing is for a patient who is permanently nursing-dependent or cognitively frail and also needs heavy, skilled care. An unstable medical state or a stage 3 or 4 pressure injury qualifies. So do prolonged intravenous treatment, complex respiratory care, permanent dialysis, actively treated cancer, and transfusions more than once a month.",
-              "Complex respiratory care means a tracheostomy, bilevel positive airway pressure, inhalations or suction more than once a day, or oxygen checks every shift. A stable gastrostomy or urinary catheter stays regular nursing. Patients with rehabilitation potential are not admitted. Neither are those on prolonged ventilation or being weaned from it."
+              "A paraplegic patient with an unstageable sacral injury fits complex nursing. Asked in 2022.",
+              "An unstable medical state or a stage 3 or 4 pressure injury qualifies.",
+              "So do prolonged intravenous treatment, complex respiratory care, permanent dialysis, actively treated cancer, and transfusions more than once a month."
             ]
           }
         ],
@@ -9845,8 +9856,8 @@
           {
             "title": "",
             "items": [
-              "Disability is context (International Classification of Functioning): 12 stairs disable in a two-story home, not in a single-level one (p. 741).",
-              "Trap: failing to walk while thinking (dual task) is itself a sign of mobility disability (p. 742)."
+              "Disability depends on the place: 12 stairs disable in a two-story home, not in a single-level one.",
+              "Trap: a patient who cannot think and walk at the same time already shows a mobility disability."
             ]
           }
         ],
@@ -9861,8 +9872,9 @@
           {
             "title": "",
             "items": [
-              "The Barthel index scores basic daily activities, not instrumental ones. The FIM scores disability in rehabilitation, not the risk of falls. The TUG measures mobility, not basic daily activities.",
-              "The earliest warning is a change in the way the patient walks a distance or climbs stairs, so ask about it."
+              "The SPPB is the test that fits the assessment of sarcopenia. Asked in 2024.",
+              "The Barthel index scores basic daily activities. The Functional Independence Measure scores disability in rehabilitation, not the risk of falls.",
+              "The earliest warning is a change in the way the patient walks a distance or climbs stairs."
             ]
           }
         ],
@@ -9884,9 +9896,9 @@
           {
             "title": "",
             "items": [
-              "A TUG of 25 seconds points to a mobility disability.",
+              "A TUG of 25 seconds predicts a raised risk of mobility disability. Asked in 2025.",
               "In a timed test, a longer time is worse. For a walking distance or the SPPB, more is better.",
-              "Write down how the test was done: a rolling or a standing start, the distance and the instructions. If the protocol changes, the result can seem to change too."
+              "Trap: a new start, distance or instruction changes the result, so write down how the test was done."
             ]
           }
         ],
@@ -9908,8 +9920,8 @@
           {
             "title": "",
             "items": [
-              "Exam 2023 (picture): arms crossed, repeated stands for 30 seconds = 30-second chair stand test (bedside screen, NEJM 2021); one rise then a 3-m walk and turn = TUG.",
-              "Fear of falling can make disability worse even when strength is intact. One yes-or-no question is enough to screen for it."
+              "Repeated stands with the arms crossed: this is the chair stand test. Asked in 2023.",
+              "Fear of falling can make disability worse even when strength is intact. A yes-or-no question screens for it."
             ]
           }
         ],
@@ -9931,9 +9943,8 @@
           {
             "title": "",
             "items": [
-              "Indoor dependence: 5% at 65–74, 30% at ≥85, about 80% in institutions (pp. 745–746).",
-              "Slow or abnormal gait can precede cognitive decline, especially vascular dementia (p. 746).",
-              "In older adults without disability, poor performance doubled the hospital admissions over 4 years, independent of their health at the start. Most of these were for dementia, pressure ulcers, fractures, pneumonia and dehydration."
+              "Slow or abnormal gait can come before cognitive decline, especially vascular dementia.",
+              "In older adults without disability, poor performance doubled the hospital admissions over 4 years."
             ]
           }
         ],
@@ -9948,8 +9959,9 @@
           {
             "title": "",
             "items": [
-              "Longer double support is normal aging. The ankle pushes off with less power, so the hip flexes more to make up for it. The foot turns outward, not inward.",
-              "A normal step is about two shoe lengths long. A gait whose steps keep changing without any pattern predicts falls, unlike a regular limp."
+              "With age both feet stay on the ground longer. Asked in 2023.",
+              "The ankle pushes off with less power, so the hip flexes more to make up for it.",
+              "Trap: the foot turns outward with age, not inward."
             ]
           }
         ],
@@ -9971,8 +9983,8 @@
           {
             "title": "",
             "items": [
-              "Reserve hides losses. A patient can look normal in the corridor and fall on ice at night, so test while the patient walks and talks, or with obstacles.",
-              "Trap: a power lift chair for someone with strong legs can start muscle loss (p. 750)."
+              "A patient can look normal in the corridor and fall on ice at night. Test walking while talking, or with obstacles.",
+              "Trap: a power lift chair for someone with strong legs can start muscle loss."
             ]
           }
         ],
@@ -9987,9 +9999,9 @@
           {
             "title": "",
             "items": [
-              "A gait is abnormal when the patient needs a walking aid, walks slower than 1.0 m/s, takes steps shorter than 2 foot lengths, or walks asymmetrically.",
-              "Severe dementia or irreversible paralysis favors compensation (care level, caregiver training, equipment, home adaptation) over improvement (p. 751).",
-              "Hesitation points to Parkinson disease, frontal disease or normal pressure hydrocephalus. A wide base points to the cerebellum or a neuropathy, and weaving points to the vestibular system."
+              "Hesitation points to Parkinson disease, frontal disease or normal pressure hydrocephalus.",
+              "A wide base points to the cerebellum or a neuropathy. Weaving points to the vestibular system.",
+              "Severe dementia or irreversible paralysis favors compensation over improvement."
             ]
           }
         ],
@@ -10004,9 +10016,9 @@
           {
             "title": "",
             "items": [
-              "In Parkinson disease, drugs speed up the gait but do not improve the balance, so without rehabilitation injurious falls can rise.",
-              "Avoid multifocal lenses while walking (p. 754).",
-              "Israel: rehabilitation for deconditioning after bed rest, acute illness or admission is a listed indication (Ministry of Health Circular 4/2009, section 5.1.4)."
+              "In Parkinson disease, drugs speed up the gait but do not improve the balance, so injurious falls can rise.",
+              "Avoid multifocal lenses while walking.",
+              "In Israel, deconditioning after bed rest, acute illness or admission is a listed reason for rehabilitation."
             ]
           }
         ],
@@ -10512,7 +10524,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020): mortality by sex — the answer is men, although women have most hip fractures."
+              "A man is more likely to die after it than a woman, although women have most of the fractures. Asked in 2020."
             ]
           }
         ],
@@ -10544,13 +10556,14 @@
       },
       {
         "title": "Hip fracture surgical repair",
-        "mnemonic": "The neck loses its thread of blood, so replace the head. The trochanter stays fed, so fix the bone.",
+        "mnemonic": "A displaced neck loses its thread of blood, so replace the head. The trochanter stays fed, so fix the bone.",
         "page": "794–795",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam link (2023, 2024): on the postoperative film, a prosthetic head means a femoral-neck (intracapsular) fracture; a screw or nail through the native head means intertrochanteric.",
+              "A nondisplaced neck fracture (Garden I) keeps its head and gets internal fixation. Asked in 2021.",
+              "On the film after surgery, a prosthetic head suggests an intracapsular fracture. A nail through the native head suggests an intertrochanteric fracture. Asked in 2023. Again in 2024.",
               "Trap: total hip replacement dislocates more often than hemiarthroplasty, not less."
             ]
           }
@@ -10625,8 +10638,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020): walking with a walker before the fall is not a reason to avoid surgery.",
-              "Exam link (2022): the 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the odds of death at 30 days.",
+              "Walking with a walker before the fall is not a reason to avoid surgery. Asked in 2020.",
+              "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the odds of death at 30 days. Asked in 2022.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
@@ -10654,8 +10667,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021): orthogeriatric collaboration shortens the stay and lowers in-hospital and long-term mortality.",
-              "Exam link (2025): on apixaban, general anesthesia lets surgery go ahead now; neither technique lowers mortality or delirium."
+              "Orthogeriatric collaboration shortens the stay and lowers in-hospital and long-term mortality. Asked in 2021.",
+              "On apixaban, general anesthesia lets surgery go ahead now; neither technique lowers mortality or delirium. Asked in 2025."
             ]
           }
         ],
@@ -10715,8 +10728,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024): do not swap the waves; cognition recovers early, balance in the middle, leg tasks last.",
-              "Exam link (2022): even transient depression slows rehabilitation; treat mild depression rather than dismissing it as reactive."
+              "Do not swap the waves; cognition recovers early, balance in the middle, leg tasks last. Asked in 2024.",
+              "Even transient depression slows rehabilitation; treat mild depression rather than dismissing it as reactive. Asked in 2022."
             ]
           }
         ],
@@ -10744,7 +10757,7 @@
             "title": "",
             "items": [
               "Israeli rule: temporary non-weight bearing is no reason to delay rehabilitation referral (Ministry of Health circular 4/2009).",
-              "Exam link (2024): count thromboprophylaxis from the operation, not from rehabilitation admission.",
+              "Count thromboprophylaxis from the operation, not from rehabilitation admission. Asked in 2024.",
               "Trap: hip protectors are no substitute for fall prevention and bone treatment."
             ]
           }
@@ -10763,15 +10776,15 @@
     "54s": [
       {
         "title": "Mortality benefits of exercise and breaking sedentary time",
-        "mnemonic": "Walking and strength training together do more than either alone.",
+        "mnemonic": "Walk and lift. Together they beat either alone.",
         "page": "805–806",
         "groups": [
           {
             "title": "",
             "items": [
-              "Every mortality figure in Key numbers is an association from cohorts and meta-analyses, not a trial result.",
-              "Sedentary means sitting, reclining or lying down while awake, with little use of energy. More breaks in sitting go with better function, whether or not the person also exercises.",
-              "Most people over 60 do less than recommended, so begin with the message that any activity is better than none."
+              "Any activity is better than none. Most people over 60 do less than recommended.",
+              "More breaks in sitting go with better function, even in people who exercise.",
+              "Trap: the mortality figures are associations from cohorts and meta-analyses, not trial results."
             ]
           }
         ],
@@ -10786,9 +10799,9 @@
           {
             "title": "",
             "items": [
-              "Power is force times velocity. It appears to fall faster than strength, and it matters more for function. Strength falls faster than muscle mass.",
-              "Trainability is preserved: older adults gain aerobic capacity and muscle size about as well as younger adults, with extra neural gains in strength.",
-              "The same gain in fitness can greatly improve function in a frail adult, but it barely changes the basic daily activities of a healthy one."
+              "Power is force times velocity. It appears to fall faster than strength, and it matters more for function.",
+              "Older adults still gain aerobic capacity, strength and power from training.",
+              "The same gain in fitness can greatly improve function in a frail adult and barely show in a healthy adult."
             ]
           }
         ],
@@ -10803,9 +10816,8 @@
           {
             "title": "",
             "items": [
-              "Low-to-moderate aerobic activity already lowers cardiovascular death. Short bouts are as good as long sessions when the total energy is the same.",
-              "With a depressed left ventricle, training gains may come mainly from the muscles' oxygen extraction rather than the heart.",
-              "In peripheral arterial disease, supervised walking is the first noninvasive treatment, and the claudication pain sets the dose. For resistance training there are not enough data."
+              "Short bouts are as good as long sessions when the total energy is the same.",
+              "In peripheral arterial disease, supervised walking comes first. The claudication pain sets the dose."
             ]
           }
         ],
@@ -10820,9 +10832,8 @@
           {
             "title": "",
             "items": [
-              "Limited data suggest that low-to-moderate intensity may lower the blood pressure more than vigorous exercise. Weight loss lowers it further.",
-              "Resistance training hardly changes the pressure in hypertension. The danger is the sudden rise with a Valsalva maneuver at high intensity. Moderate loads and proper breathing avoid it.",
-              "Lipid trap: Table 54-2 prints apolipoprotein A-I as reduced (a misprint; it rises with HDL), and resistance training has no consistent lipid effect."
+              "In lifting, the danger is the sudden rise with a Valsalva maneuver. Moderate loads and proper breathing avoid it.",
+              "Low-to-moderate intensity may lower the blood pressure more than vigorous exercise."
             ]
           }
         ],
@@ -10837,9 +10848,9 @@
           {
             "title": "",
             "items": [
-              "Weight loss alone costs fat-free mass and bone. Diet with aerobic and resistance training makes the losses smaller but does not reverse them.",
+              "Exercise makes the losses of a diet smaller but does not reverse them.",
               "Israeli context: at age 80 and over, the 2026 Israeli hypertension position paper advises against routine weight loss (except very fit elders or morbid obesity) for fear of muscle loss.",
-              "Pooled trials suggest fewer fractures, but publication bias is likely. In the Erlangen trial, which ran for 12 years, the difference was not significant."
+              "Trap: fewer fractures with exercise are likely, not proven. Publication bias is likely too."
             ]
           }
         ],
@@ -10854,9 +10865,9 @@
           {
             "title": "",
             "items": [
-              "Mixed programs have the largest effect on cognition, above all on executive control. In depression the effect is modest, and it appears comparable to behavioral or drug therapy.",
-              "In one study of older men, slow-wave sleep rose on the days with exercise but not on sedentary days, so aim for most days. Better sleep also predicts more activity.",
-              "After a stroke, the American Heart Association names three goals: to prevent the complications of inactivity, to lower recurrent events and to raise aerobic fitness."
+              "Mixed programs have the largest effect on cognition, above all on executive control.",
+              "In depression the effect is modest and appears comparable to behavioral or drug therapy.",
+              "After a stroke, exercise prevents the complications of inactivity, lowers recurrent events and raises fitness."
             ]
           }
         ],
@@ -10871,9 +10882,9 @@
           {
             "title": "",
             "items": [
-              "Overuse injuries of soft tissue are by far the most common. Eccentric work, which means lowering a weight, may add muscle injury.",
-              "The risk of sudden death rises briefly during vigorous exercise, yet regular activity lowers the overall risk.",
-              "Diabetes: delay exercise in type 1 diabetes if glucose is above 14 mmol/L (250 mg/dL) with ketones, watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
+              "Overuse injuries of soft tissue are by far the most common.",
+              "With proliferative retinopathy, avoid isometric lifting with a Valsalva maneuver.",
+              "Trap: sudden death is briefly more likely during vigorous exercise, yet regular activity lowers the overall risk."
             ]
           }
         ],
@@ -10888,9 +10899,9 @@
           {
             "title": "",
             "items": [
-              "In very frail patients, strength or balance training may have to come before aerobic work. Start low and increase as the patient tolerates it.",
-              "When 150 minutes are not possible, the patient should be as active as the illness allows. Add balance training when there is a risk of falls, and judge the effort by the patient's own fitness.",
-              "Adherence: written prescriptions beat generic advice; warm-ups, slow progression, praise and family support may cut dropout. Israeli context: the 2026 position paper favors group activity at age 80 and over against loneliness and depression."
+              "In very frail patients, strength or balance training may have to come before aerobic work.",
+              "When 150 minutes are not possible, the patient should be as active as the illness allows.",
+              "Israeli context: the 2026 position paper favors group activity at age 80 and over against loneliness and depression."
             ]
           }
         ],
@@ -10907,8 +10918,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2022). A cooperative stroke patient with cognitive impairment starts now. Acute infection, delirium, unstable circulation or a hidden fracture waits.",
-              "Exam link (2025). The occupational therapist trains self-care. The physical therapist trains gait and transfers."
+              "A cooperative stroke patient with cognitive impairment starts now. Acute infection, delirium, unstable circulation or a hidden fracture waits. Asked in 2022.",
+              "The occupational therapist trains self-care. The physical therapist trains gait and transfers. Asked in 2025."
             ]
           }
         ],
@@ -10939,9 +10950,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020). The FIM scores the burden of care, so only the FIM shows how much help a patient needs.",
-              "Exam link (2021). Transfers at 6 with problem solving at 2 still call for supervision.",
-              "Exam link (2026). Walking and stairs at the lowest score, with everything else intact, suggest that the leg may not bear weight."
+              "The FIM scores the burden of care, so only the FIM shows how much help a patient needs. Asked in 2020.",
+              "Transfers at 6 with problem solving at 2 still call for supervision. Asked in 2021.",
+              "Walking and stairs at the lowest score, with everything else intact, suggest that the leg may not bear weight. Asked in 2026."
             ]
           }
         ],
@@ -10973,8 +10984,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024). After a right ankle fracture, the right leg goes down the stairs first.",
-              "Exam link (2020). When a patient falls with a rollator, first watch the steering, braking and locking.",
+              "After a right ankle fracture, the right leg goes down the stairs first. Asked in 2024.",
+              "When a patient falls with a rollator, first watch the steering, braking and locking. Asked in 2020.",
               "Trap: a cane on the weak side acts as a brace and spoils the gait."
             ]
           }
@@ -11034,7 +11045,7 @@
             "items": [
               "Multiple sclerosis needs a cool pool (below 32.2 °C).",
               "In claudication the patient walks until the pain starts. The program lasts at least 6 months.",
-              "Exam link (2023). In stable heart failure, exercise improves quality of life and lowers mortality."
+              "In stable heart failure, exercise improves quality of life and lowers mortality. Asked in 2023."
             ]
           }
         ],
@@ -11056,8 +11067,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2020). A painful hemiplegic shoulder gets a sling, and early exercise against contractures. Avoid overhead pulleys.",
-              "Exam link (2020). Aspiration can be silent. No cough does not mean a safe swallow.",
+              "A painful hemiplegic shoulder gets a sling, and early exercise against contractures. Avoid overhead pulleys. Asked in 2020.",
+              "Aspiration can be silent. No cough does not mean a safe swallow. Asked in 2020.",
               "Trap: do not treat spasticity in the leg unless it is painful or disabling. The stiff leg helps the patient stand."
             ]
           }
@@ -11084,9 +11095,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023). A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons.",
-              "Exam link (2022). Again in 2025. A left middle cerebral stroke can take away language. A right one can bring neglect.",
-              "Exam link (2024). Strength and understanding are intact, but the patient cannot dress or use a knife and fork. This is apraxia."
+              "A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons. Asked in 2023.",
+              "A left middle cerebral stroke can take away language. A right one can bring neglect. Asked in 2022. Again in 2025.",
+              "Strength and understanding are intact, but the patient cannot dress or use a knife and fork. This is apraxia. Asked in 2024."
             ]
           }
         ],
@@ -11128,7 +11139,7 @@
             "title": "",
             "items": [
               "First ask the patient to repeat a sentence. In Broca, Wernicke, conduction and global aphasia this fails. In transcortical aphasia it works.",
-              "Exam link (2023). Again in 2024. Halting speech with good understanding and poor repetition is Broca aphasia, even with invented words."
+              "Halting speech with good understanding and poor repetition is Broca aphasia, even with invented words. Asked in 2023. Again in 2024."
             ]
           }
         ],
@@ -11155,8 +11166,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2024). After a posterior total hip replacement, sitting with the legs crossed is forbidden.",
-              "Exam link (2023). The day after a hip replacement, the patient gets up with weight bearing as tolerated.",
+              "After a posterior total hip replacement, sitting with the legs crossed is forbidden. Asked in 2024.",
+              "The day after a hip replacement, the patient gets up with weight bearing as tolerated. Asked in 2023.",
               "Trap: the knee replacement, not the hip, needs hard early range-of-motion work."
             ]
           }
@@ -11183,9 +11194,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023). Again in 2024. The patient who cannot cooperate does not go to rehabilitation.",
-              "Exam link (2021). A specialist in geriatrics or rehabilitation sets the goals.",
-              "Exam link (2021). Again in 2025. Too breathless to finish a sentence waits. A pressure ulcer or feeding tube that does not prevent therapy is no reason to wait."
+              "The patient who cannot cooperate does not go to rehabilitation. Asked in 2023. Again in 2024.",
+              "A specialist in geriatrics or rehabilitation sets the goals. Asked in 2021.",
+              "Too breathless to finish a sentence waits. A pressure ulcer or feeding tube that does not prevent therapy is no reason to wait. Asked in 2021. Again in 2025."
             ]
           }
         ],
@@ -11769,10 +11780,9 @@
           {
             "title": "",
             "items": [
-              "EEG trap (asked 2024 twice): generalized slowing of background alpha activity — delirium is thought to be functional brain failure, not a structural lesion.",
-              "Dopamine up, acetylcholine down, serotonin either way (asked 2025): anticholinergic drugs provoke delirium, and physostigmine can reverse anticholinergic delirium.",
-              "Missed in up to 70%–85% of patients across settings — screen with a tool instead of judging by conversation.",
-              "Not transient (asked 2022, 2026): symptoms usually last a month or more, as few as 20% fully resolve by 6 months, and cognition can stay affected for up to a year."
+              "The electroencephalogram (EEG) shows global slowing of the alpha waves. Asked in 2024.",
+              "The dopamine system is overactive. Asked in 2025.",
+              "Delirium raises mortality in the following year, and the risk of dementia. Asked in 2022. Again in 2026."
             ]
           }
         ],
@@ -11814,11 +11824,9 @@
           {
             "title": "",
             "items": [
-              "Vulnerability × insult: a brain with dementia can tip with one sleeping pill, a robust one only after many insults — so fixing one trigger alone often fails.",
-              "Medications are the most common remediable cause and harm even at customary doses and \"therapeutic\" levels — review over-the-counter drugs too (asked 2020, 2021, 2023).",
-              "Restraints are a precipitant, not a safety measure (asked 2021).",
-              "Silent triggers (asked 2022, 2023): infection without fever or leukocytosis, myocardial infarction or heart failure without chest pain or dyspnea, and abnormal albumin, urea, sodium, glucose or potassium, or metabolic acidosis.",
-              "Untreated pain drives delirium — give scheduled around-the-clock analgesia with rescue doses rather than PRN-only dosing, while avoiding meperidine."
+              "Stop trospium, other anticholinergics, antihistamines and benzodiazepines first. Asked in 2020. Again in 2021.",
+              "Untreated pain drives delirium. Give analgesia around the clock, with rescue doses. Asked in 2021.",
+              "Look in the blood, also at calcium and albumin. Asked in 2022. Again in 2023."
             ]
           }
         ],
@@ -11875,8 +11883,8 @@
           {
             "title": "",
             "items": [
-              "Trap: lethargic hypoactive delirium is blamed on low mood or fatigue — test attention before calling it depression.",
-              "Partial (subsyndromal) delirium also worsens long-term outcomes."
+              "Partial (subsyndromal) delirium also worsens long-term outcomes.",
+              "Trap: lethargic hypoactive delirium is blamed on low mood or fatigue. Test attention before calling it depression."
             ]
           }
         ],
@@ -11891,11 +11899,9 @@
           {
             "title": "",
             "items": [
-              "Trap (asked 2024): without onset history from someone who knows the patient, the CAM cannot be completed — lucid intervals hide fluctuation.",
-              "Trap (asked 2026): in a lucid interval with intact attention the CAM is negative, yet reported fluctuation alone scores 4 on the 4AT.",
-              "Inattention at the bedside (asked 2020, 2021): cannot repeat 5 digits forward or 3 backward, or recite the months backward.",
-              "Versions: CAM-ICU for intensive care, nursing-home and emergency-department versions, and CAM-Severity (CAM-S) to grade severity.",
-              "Trap: do not wait for a cause; the first step in evaluation should be to establish the diagnosis of delirium through careful cognitive assessment and to determine the acuity of change from the baseline cognitive state."
+              "Without someone who knows the patient, the onset is unknown and the CAM cannot be completed. Asked in 2024.",
+              "In a lucid morning the CAM can be negative, while reported fluctuation makes the 4AT positive. Asked in 2026.",
+              "Trap: do not wait for a cause. It is delirium even when no clear cause is found."
             ]
           }
         ],
@@ -11947,11 +11953,9 @@
           {
             "title": "",
             "items": [
-              "Psychosis keeps consciousness normal and hears complex voices; delirium clouds consciousness and usually sees things (asked 2025).",
-              "Dementia comes on over weeks to months with normal alertness; new fluctuating arousal in a person with dementia means delirium on top (asked 2024, 2026).",
-              "Unsure? Manage as delirium — anticholinergic antidepressants given for presumed depression make it worse.",
-              "Lumbar puncture only for fever with suspected meningitis or encephalitis (asked 2020); imaging for new focal signs, head trauma or no other cause — tremor and asterixis can be delirium itself.",
-              "EEG is mainly for subclinical seizures or nonorganic psychiatric mimics: 17% false-negative, 22% false-positive."
+              "A changing level of consciousness and visual hallucinations mark delirium. Asked in 2025. Again in 2026.",
+              "New drowsiness with hallucinations in the evening gets a full work-up for delirium. Asked in 2024.",
+              "Trap: when unsure, manage it as delirium. Anticholinergic antidepressants for a presumed depression make it worse."
             ]
           }
         ],
@@ -11993,10 +11997,9 @@
           {
             "title": "",
             "items": [
-              "PREVENT = the 7 targets of the Hospital Elder Life Program: sleep, dehydration, hearing, vision, immobility (exercise), cognition (name time and place) and psychoactive drugs.",
-              "Trap (asked 2020, 2023): restraints and tethers raise agitation, injury and delirium — remove unneeded catheters and lines, mobilize early and bring family in.",
-              "Sleep without pills: warm milk or herbal tea, relaxation music and back massage cut hospital sleeping-pill use from 54% to 31%.",
-              "Israel: physical restraint is a last resort under Ministry of Health Circular 15/2009 (see the law chapter)."
+              "Untie the patient, and take out the urinary catheter and the monitor leads. Asked in 2020.",
+              "After a hip fracture, early mobilization prevents delirium. Asked in 2023.",
+              "For sleep, try warm milk or herbal tea, relaxation music and a back massage before a pill."
             ]
           }
         ],
@@ -12028,12 +12031,9 @@
           {
             "title": "",
             "items": [
-              "Antipsychotics only for severe agitation that threatens safety or essential treatment such as ventilation or central lines — not for quiet hypoactive delirium (asked 2024).",
-              "No antipsychotic has improved duration, length of stay or mortality; all carry a mortality warning in dementia, and they are avoided in Parkinson disease and Lewy body dementia (asked 2024).",
-              "Benzodiazepines are the drug of choice only for seizures and alcohol or medication withdrawal (asked 2024); otherwise they oversedate and worsen confusion.",
-              "Dexmedetomidine shortened delirium and ICU stay in ventilated patients and worked in haloperidol-resistant agitation.",
-              "Capacity (asked 2022): return in a lucid interval for consent; surrogates speak when the decision cannot wait.",
-              "End of life: titrated midazolam is first-line for severe refractory terminal agitation (half initial dose over age 60; Hazzard lists haloperidol and lorazepam), chosen with the family by goals of care."
+              "An antipsychotic is for agitation that endangers the patient or the treatment. Asked in 2024. Again in 2026.",
+              "For consent, talk to the patient in the morning. The patient may then be lucid. Asked in 2022.",
+              "Trap: no antipsychotic shortens delirium. Avoid them in Parkinson disease and Lewy body dementia."
             ]
           }
         ],
@@ -12086,8 +12086,9 @@
           {
             "title": "",
             "items": [
-              "Over 250 causal mutations explain only about 40% of familial Alzheimer disease and 0.5% of all cases.",
-              "Trap: a causal APP, PSEN1 or presenilin 2 (PSEN2) mutation raises certainty for probable AD; apolipoprotein E (APOE) ε4 does not. Test these genes only through a specialist when familial disease is suspected."
+              "The gene on chromosome 21 is APP, the amyloid precursor protein. Asked in 2023.",
+              "When a causal gene is found in early disease in a family, it is most likely presenilin 1. Asked in 2024.",
+              "Trap: a causal APP, PSEN1 or PSEN2 mutation makes probable AD more certain. Apolipoprotein E ε4 does not."
             ]
           }
         ],
@@ -12114,8 +12115,8 @@
           {
             "title": "",
             "items": [
-              "Trap: one ε4 copy raises risk about fourfold and two about 12-fold, yet ε4 is neither necessary nor sufficient; ε2 protects, and routine APOE testing is not recommended.",
-              "Autopsy ABC score: Amyloid plaque phase, Braak tangle stage, and Consortium to Establish a Registry for Alzheimer Disease (CERAD) neuritic plaques; cerebral amyloid angiopathy is reported separately.",
+              "The most important risk factor for Alzheimer disease is age. Asked in 2022.",
+              "APOE is the only gene clearly linked to late-onset disease. Asked in 2024.",
               "Trap: 10%–30% of clinically diagnosed AD shows no plaques and tangles at autopsy."
             ]
           }
@@ -12148,9 +12149,9 @@
           {
             "title": "",
             "items": [
-              "A population-attributable fraction describes populations, not one patient; risk stays modifiable whatever the APOE ε4 status, so quitting smoking still helps late in life.",
-              "Trap: in one cohort (Lee, 2020), more than three vascular risks sped decline in AD mainly in ε4 carriers, not noncarriers.",
-              "Trap: Hazzard calls no therapy proven to prevent AD; SPRINT-MIND cut MCI, but its fall in probable dementia was not significant."
+              "Hearing loss in midlife weighs most, and hearing aids lower the risk. Asked in 2021. Again in 2023.",
+              "Quitting smoking helps even late in life. Asked in 2022.",
+              "Trap: in the SPRINT-MIND trial, tighter blood pressure control cut MCI. The fall in probable dementia was not significant."
             ]
           }
         ],
@@ -12197,15 +12198,14 @@
       },
       {
         "title": "Dementia diagnosis and workup",
-        "mnemonic": "Function draws the line. Wait out the delirium, then look for the reversible.",
+        "mnemonic": "Function draws the line. Look for reversible causes now. Judge the memory after the delirium clears.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: lost daily independence, not a borderline score, turns MCI into dementia; do not label dementia while delirium is resolving — retest after recovery.",
-              "Read scores against age and education norms; a high-baseline adult with a normal screen but functional loss needs neuropsychological testing. Montreal Cognitive Assessment abstraction means similarities (apple and orange).",
-              "Trap: cholinesterase inhibitors do not delay MCI turning into dementia; reassess MCI yearly.",
-              "Reversible DEMENTIA: Drugs, Eyes and ears, Metabolic (thyroid, vitamin D), Emotion (depression), Normal pressure hydrocephalus, Tumor (imaging), Infection (syphilis or HIV if at risk), Anemia (blood count, B12, folate); add alcohol and sleep apnea."
+              "A measurable decline with daily independence kept is MCI. Asked in 2026.",
+              "For MCI, prescribe exercise and a change of habits, not a drug. Asked in 2021.",
+              "Reversible DEMENTIA: Drugs, Eyes and ears, Metabolic, Emotion, Normal pressure hydrocephalus, Tumor, Infection, Anemia. Add alcohol and sleep apnea."
             ]
           }
         ],
@@ -12257,10 +12257,9 @@
           {
             "title": "",
             "items": [
-              "Frontotemporal dementia loses manners, empathy or words first and spares memory; Lewy body dementia adds fluctuations, visual hallucinations, parkinsonism, dream-enactment sleep disorder and severe neuroleptic sensitivity.",
-              "Trap: in cerebrospinal fluid, amyloid-β42 falls while phosphorylated tau rises.",
-              "Trap: vascular criteria plus positive AD biomarkers make mixed dementia; a single ε4 allele is not an AD biomarker.",
-              "Trap: amyloid-positive but cognitively normal is biological AD for AA 2024, yet only \"at risk\" for the International Working Group 2024."
+              "Lost empathy, or lost words with spared memory, is frontotemporal dementia. Asked in 2023. Again in 2024.",
+              "Lacunes with positive tau make it mixed dementia. Asked in 2026.",
+              "Trap: in cerebrospinal fluid, amyloid-β42 falls while phosphorylated tau rises."
             ]
           }
         ],
@@ -12317,11 +12316,9 @@
           {
             "title": "",
             "items": [
-              "Set expectations: acetylcholinesterase inhibitors (AChEIs) mostly slow decline; only 18%–48% improve. Not for MCI; in frontotemporal dementia they may worsen agitation.",
-              "Nausea: take with food. Insomnia: change the dosing time. Bradycardia, heart block, syncope or weight loss: deprescribe.",
-              "Memantine (N-methyl-D-aspartate antagonist) may be first-line when AChEIs fail from gut upset or bradycardia; dizziness and confusion are typical.",
-              "Lecanemab: about 27% slower decline, but ε4/ε4 carriers had brain-edema ARIA in 32.6%; genotype first and monitor with serial MRI.",
-              "Activities use intact skills: an aphasic patient may enjoy checkers, not crosswords."
+              "A slow pulse or a heart block on donepezil: the drug is the cause. Asked in 2020. Again in 2022.",
+              "Donepezil disturbs sleep. Memantine gives headache. Asked in 2024.",
+              "A cholinesterase inhibitor slows the decline and improves the quality of life. Asked in 2020. Again in 2026."
             ]
           }
         ],
@@ -12408,14 +12405,14 @@
       },
       {
         "title": "Advanced dementia care",
-        "mnemonic": "Cannot walk at stage 7c plus one crisis: hand-feed for comfort, skip tubes, skip hospital.",
+        "mnemonic": "Stage 7c plus a crisis opens the hospice door. Feed by hand, not by tube. The hospital only for comfort or for the patient's own goals.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: three stage 2 ulcers, cellulitis, FAST 6b or a low Mini-Mental score alone do not qualify; only multiple stage 3–4 ulcers count.",
-              "Feeding tubes neither prolong survival nor prevent aspiration, infection or ulcers: offer one-on-one hand feeding.",
-              "Antibiotics for pneumonia may prolong survival yet add discomfort; choose by goals, with do-not-hospitalize orders. Consider stopping AChEIs and memantine once interaction and self-care end."
+              "Antibiotics for pneumonia may prolong survival, yet they add discomfort. Choose by the goals. Asked in 2021.",
+              "The commonest complications are eating problems and infections. Asked in 2022.",
+              "Trap: stage 2 ulcers, cellulitis, FAST 6b or a low Mini-Mental score alone do not qualify."
             ]
           }
         ],
@@ -12457,9 +12454,8 @@
           {
             "title": "",
             "items": [
-              "Stages 1–5: normal, subjective slips, trouble at work and on new routes, complex tasks (finances, shopping), then help choosing clothes.",
-              "Trap: choosing clothes is stage 5; putting them on wrongly is 6a.",
-              "Stage 7c, unable to walk without help, is the hospice line; every earlier loss must already be present."
+              "Stage 7c, unable to walk without help, is the hospice line; every earlier loss must already be present.",
+              "Trap: choosing clothes is stage 5; putting them on wrongly is 6a."
             ]
           }
         ],
@@ -12734,9 +12730,9 @@
           {
             "title": "",
             "items": [
-              "Parkinsonism = TRAP (tremor at rest, rigidity, akinesia or bradykinesia, postural reflex loss) plus flexed posture and freezing of gait; bradykinesia is the one sign every diagnostic criterion requires.",
-              "Parkinson disease (PD) affects about 1% to 2% of people over 60, men about 1.5 times as often, and 10% to 20% of clinical diagnoses prove wrong at autopsy, the gold standard.",
-              "Risk trap: manganese and other heavy metals, pesticides, solvents, well water, and repeated head trauma raise risk; smoking, caffeinated coffee, high urate, and endogenous estrogen lower it. GBA variants (early-onset PD, also dementia with Lewy bodies) cluster in Ashkenazi Jews."
+              "TRAP is tremor at rest, rigidity, akinesia or bradykinesia, and postural reflex loss. Every set of criteria requires bradykinesia.",
+              "Exposure to manganese and other heavy metals raises the risk. Asked in 2024.",
+              "Contact sport raises the risk of dementia with Lewy bodies. Asked in 2024."
             ]
           }
         ],
@@ -12763,9 +12759,9 @@
           {
             "title": "",
             "items": [
-              "Stages 1–2 (premotor): Lewy pathology in the medulla (dorsal motor nucleus of the vagus) and olfactory bulb, so anosmia, constipation, and rapid eye movement (REM) sleep behavior disorder can precede motor signs by years.",
-              "Stages 3–4 (motor): substantia nigra and other midbrain and forebrain nuclei; loss of nigral dopaminergic neurons is the defining lesion.",
-              "Stages 5–6 (cortical): neocortical Lewy pathology brings dementia and psychosis. Trap: progressive supranuclear palsy and corticobasal degeneration are tauopathies, not synucleinopathies."
+              "Smell loss, constipation and dream enactment can precede the motor signs by years.",
+              "The defining lesion is the loss of dopaminergic neurons in the substantia nigra. Asked in 2024.",
+              "Trap: progressive supranuclear palsy and corticobasal degeneration are tauopathies, not synucleinopathies."
             ]
           }
         ],
@@ -12787,9 +12783,9 @@
           {
             "title": "",
             "items": [
-              "The DOTS are the four Movement Disorder Society (MDS) 2015 supportive criteria; olfactory loss and cardiac sympathetic denervation count as one, and clinically probable PD tolerates up to two red flags only if each is balanced by a supportive criterion.",
-              "Rest tremor favors PD; essential tremor is usually bilateral, postural or action (spoon, cup, writing), often eased by alcohol, and treated with a beta blocker or primidone.",
-              "United Kingdom Brain Bank criteria count postural instability as an inclusion criterion, whereas Gelb criteria play it down and stress asymmetric onset."
+              "A tremor at rest that starts on one side supports Parkinson disease. Asked in 2024. Again in 2026.",
+              "A symmetric tremor of both hands with a head tremor is essential tremor. Give a beta-blocker. Asked in 2021.",
+              "Trap: smell loss and cardiac denervation count as a single criterion."
             ]
           }
         ],
@@ -12831,9 +12827,9 @@
           {
             "title": "",
             "items": [
-              "Three clues away from PD: symmetric onset, poor levodopa response, absent rest tremor. Dopamine transporter scans separate PD from essential tremor and drug-induced parkinsonism, never from the atypical syndromes.",
-              "Progressive supranuclear palsy: early falls, downgaze palsy, hummingbird sign. Multiple system atrophy: severe early dysautonomia, ataxia, life-threatening nocturnal stridor, hot cross bun sign, cognition usually spared.",
-              "Corticobasal syndrome: asymmetric rigidity, alien limb, myoclonus. Dementia with Lewy bodies: dementia first plus two core features (parkinsonism, fluctuations, dream enactment, visual hallucinations), or one plus a biomarker."
+              "Severe autonomic failure with ataxia and a clear mind is multiple system atrophy. Asked in 2026.",
+              "A dopamine scan separates Parkinson disease from essential tremor. It cannot separate it from the atypical syndromes. Asked in 2025.",
+              "Symmetric onset, a poor response to levodopa and no rest tremor point away from Parkinson disease."
             ]
           }
         ],
@@ -12865,9 +12861,9 @@
           {
             "title": "",
             "items": [
-              "Agonists bring sleep attacks (even at the wheel), impulse control disorders (gambling, shopping, binge eating), hallucinations, and ankle edema; levodopa brings more wearing-off and dyskinesia. Antimuscarinics in older adults: confusion, hallucinations, freezing.",
-              "Wearing-off: shorten intervals or add a catechol-O-methyltransferase inhibitor (entacapone with every dose, opicapone once daily) or a monoamine oxidase B inhibitor; when doses fail from poor gastric emptying, consider intestinal levodopa infusion or deep brain stimulation.",
-              "Peak-dose chorea: cut each dose (taken more often) or add amantadine (renal dosing; confusion in older adults). Deep brain stimulation suits fluctuations or refractory tremor with intact cognition, not speech, gait, or suicidal-depression problems or atypical syndromes."
+              "Worse before each dose: give levodopa more often. Asked in 2026.",
+              "Dance-like movements on levodopa: lower the dose. Asked in 2024.",
+              "Gambling, shopping or binge eating: the dopamine agonist is the cause. Asked in 2022. Again in 2024."
             ]
           }
         ],
@@ -12929,9 +12925,9 @@
           {
             "title": "",
             "items": [
-              "Three or more unexplained early nonmotor features (smell loss, constipation, dream enactment, depression) warrant a parkinsonism work-up; dementia brings high delirium risk, and cholinesterase inhibitors help only modestly.",
-              "Psychosis: exclude infection or metabolic causes, cut anticholinergics, benzodiazepines, and opioids, lower dopaminergic load as tolerated, then low-dose quetiapine or pimavanserin; clozapine (weekly blood counts) if they fail or hallucinations frighten. Other antipsychotics worsen parkinsonism.",
-              "Depression is part of PD: treat with antidepressants or cognitive behavioral therapy, never by lowering dopaminergic drugs. Severe dream enactment: bedroom safety, stop provoking antidepressants, then clonazepam or melatonin (less effective, may go first)."
+              "For visions, first exclude infection and metabolic causes, then lower the drug load. Asked in 2026.",
+              "For frightening visions, give quetiapine. Most other antipsychotics worsen parkinsonism. Asked in 2021.",
+              "Depression does not improve when the dopaminergic dose is lowered. Asked in 2024."
             ]
           }
         ],
@@ -12978,9 +12974,9 @@
           {
             "title": "",
             "items": [
-              "A wide-based, watch-the-feet gait that fails when the eyes look away is sensory ataxia from peripheral neuropathy, not PD (narrow, stooped, shuffling, en bloc turns).",
-              "Visual cues lengthen stride and auditory cues set cadence through freezing; Lee Silverman Voice Treatment LOUD (voice, swallowing) and BIG (limb amplitude); exercise in the on state from diagnosis onward.",
-              "Treat vascular risk factors, keep neurologist follow-up (linked to lower mortality), and bring in palliative care for advanced dysphagia or nursing-home decisions."
+              "A wide base with the eyes on the feet is diabetic neuropathy, not Parkinson disease. Asked in 2021.",
+              "Visual cues lengthen the stride and auditory cues set the cadence through freezing.",
+              "LOUD trains voice and swallowing. BIG trains the size of the movements."
             ]
           }
         ],
@@ -13004,8 +13000,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2022). Weakness on one side and an attack of an hour or longer give the most points.",
-              "Exam link (2021). Emboli from an artery come mostly from a stenosis above 70%.",
+              "Weakness on one side and an attack of an hour or longer give the most points. Asked in 2022.",
+              "Emboli from an artery come mostly from a stenosis above 70%. Asked in 2021.",
               "Trap: a normal CT in the first hours does not exclude an infarct."
             ]
           }
@@ -13033,8 +13029,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2022). Again in 2023. Weak legs, lost initiative and urinary incontinence point to the anterior cerebral artery.",
-              "Exam link (2023). A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons.",
+              "Weak legs, lost initiative and urinary incontinence point to the anterior cerebral artery. Asked in 2022. Again in 2023.",
+              "A sixth-nerve palsy with weak limbs on the other side is a stroke in the pons. Asked in 2023.",
               "Trap: a basilar occlusion strikes both sides. The patient may be locked in or in coma."
             ]
           }
@@ -13082,9 +13078,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023). Again in 2024. Halting speech with good understanding and poor repetition is Broca, the nonfluent aphasia.",
-              "Exam link (2021). Again in 2025. After a right middle cerebral stroke, look for neglect of the left side.",
-              "Exam link (2024). The patient cannot dress or use cutlery, although strength and understanding are intact. This is apraxia."
+              "Halting speech with good understanding and poor repetition is Broca, the nonfluent aphasia. Asked in 2023. Again in 2024.",
+              "After a right middle cerebral stroke, look for neglect of the left side. Asked in 2021. Again in 2025.",
+              "The patient cannot dress or use cutlery, although strength and understanding are intact. This is apraxia. Asked in 2024."
             ]
           }
         ],
@@ -13164,8 +13160,8 @@
             "title": "",
             "items": [
               "Dual antiplatelets are given for 21 days after a minor stroke or a high-risk TIA.",
-              "Exam link (2023). With a moderate stenosis in a frail patient, life expectancy decides about surgery.",
-              "Exam link (2021). The paper sent a severe asymptomatic stenosis to endarterectomy. The book decides case by case."
+              "With a moderate stenosis in a frail patient, life expectancy decides about surgery. Asked in 2023.",
+              "For a severe asymptomatic stenosis, the exam answer was endarterectomy. The book decides case by case. Asked in 2021."
             ]
           }
         ],
@@ -13192,9 +13188,9 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021). Lobar bleeds that keep coming back mean cerebral amyloid angiopathy.",
-              "Exam link (2024). Acute seizures are more common with a hemorrhagic than with an ischemic stroke.",
-              "Trap: platelets given blindly make the outcome worse."
+              "Lobar bleeds that keep coming back mean cerebral amyloid angiopathy. Asked in 2021.",
+              "Acute seizures are more common with a hemorrhagic than with an ischemic stroke. Asked in 2024.",
+              "Trap: in a spontaneous brain hemorrhage, routine platelets raise death or dependence at 3 months. The exception is a planned neurosurgical procedure."
             ]
           }
         ],
@@ -13222,7 +13218,7 @@
             "title": "",
             "items": [
               "Thunderclap headache gets a CT first. If it is negative and suspicion stays high, do a lumbar puncture.",
-              "Exam link (2023). Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. The next step is a lumbar puncture.",
+              "Weeks later, unsteady gait, incontinence and poor memory suggest hydrocephalus. The next step is a lumbar puncture. Asked in 2023.",
               "Trap: pain behind the eye can be the early warning of a posterior communicating aneurysm."
             ]
           }
@@ -13262,8 +13258,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2026). Poor attention for months and several lacunes on imaging fit vascular dementia.",
-              "Exam link (2026). Lacunes with a positive tau in the cerebrospinal fluid mean mixed dementia.",
+              "Poor attention for months and several lacunes on imaging fit vascular dementia. Asked in 2026.",
+              "Lacunes with a positive tau in the cerebrospinal fluid mean mixed dementia. Asked in 2026.",
               "Trap: gait and urinary symptoms no longer count, and major depression no longer excludes it."
             ]
           }
@@ -17018,7 +17014,7 @@
           {
             "title": "",
             "items": [
-              "Exam link (2026). With age the lung loses elastin and gains rigid collagen.",
+              "With age the lung loses elastin and gains rigid collagen. Asked in 2026.",
               "Cilia move less, so mucus and pathogens stay longer.",
               "Naive T cells become few, so a new antigen meets a weak defense."
             ]
@@ -17059,8 +17055,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2023). Again in 2024. FEV1 falls faster than FVC, so their ratio falls too.",
-              "Exam link (2022). Again in 2024. Trapped air raises functional residual capacity and residual volume."
+              "FEV1 falls faster than FVC, so their ratio falls too. Asked in 2023. Again in 2024.",
+              "Trapped air raises functional residual capacity and residual volume. Asked in 2022. Again in 2024."
             ]
           }
         ],
@@ -17126,7 +17122,7 @@
             "title": "",
             "items": [
               "Chest CT shows honeycombing and reticular changes under the pleura, worst in the lower lungs.",
-              "Exam link (2021). Slow dyspnea, fine crackles on both sides and a normal echocardiogram point to the lung, not the heart.",
+              "Slow dyspnea, fine crackles on both sides and a normal echocardiogram point to the lung, not the heart. Asked in 2021.",
               "Trap: low total lung capacity with low diffusing capacity is disease, not normal aging."
             ]
           }
@@ -17149,8 +17145,8 @@
           {
             "title": "",
             "items": [
-              "Exam link (2021). Again in 2026. Nintedanib slows the loss of lung function.",
-              "Exam link (2025). Diarrhea and nausea are its common side effects.",
+              "Nintedanib slows the loss of lung function. Asked in 2021. Again in 2026.",
+              "Diarrhea and nausea are its common side effects. Asked in 2025.",
               "Trap: long-term steroids are not the treatment. They increase morbidity and mortality."
             ]
           }
