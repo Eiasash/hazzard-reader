@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1081",
+      "date": "2026-12-26",
+      "changes": [
+        "Parkinson Disease: ondansetron is not given to a patient on apomorphine. The Summary now says so in both places."
+      ]
+    },
+    {
       "version": "v1080",
       "date": "2026-12-26",
       "changes": [
