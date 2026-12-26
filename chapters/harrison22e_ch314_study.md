@@ -12,7 +12,7 @@ Shock results most commonly from impaired oxygen delivery in circulatory failure
 - **Determinants of oxygen delivery (p. 2310):**
   - `DO₂ = CO × CaO₂ = (HR × SV) × CaO₂`
   - `SV ∝ (Preload × Contractility) / SVR`
-  - <span id="oxygen-content"></span>**Arterial oxygen content in shock:** - `CaO₂ (mL/dL) = (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003)`
+  - <span id="oxygen-content"></span>**Arterial oxygen content in shock:** `CaO₂ (mL/dL) = (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003)`
   - **Which constants?** For the ICU example use 1.39 for hemoglobin-bound oxygen and 0.0031 for dissolved oxygen. Keep the pair given in the question.
 - **Three progressive stages of shock (p. 2311):**
   1. **Compensated shock (preshock):** compensation keeps BP up, with no overt signs of significant organ dysfunction. In early sepsis, heart rate and CO rise. In early hemorrhage, SVR and heart rate rise. Labs may already show a mild rise in creatinine, troponin or lactate.
