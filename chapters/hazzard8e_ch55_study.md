@@ -10,7 +10,7 @@ Start with the cause of the disability. Cause dictates treatment: knee osteoarth
 
 Ask whether the decline came suddenly or slowly, and whether shortness of breath or pain on weight bearing stops him. Note how he functioned and where he lived before, which aids he uses and how much help he gets.
 
-Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money. Set the goals together with the patient and the family. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
+Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money. Set the goals together with the patient and the family, around the tasks he values. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
 
 ### What makes rehabilitation wait
 
@@ -30,10 +30,6 @@ Judge the potential for rehabilitation when the acute illness has resolved. A pa
 
 **In Israel**, the Ministry of Health circular<span class="study-source-link"> (4/2009, section 5.2)</span> weighs as a contraindication an acute, severe problem that prevents the effort of rehabilitation, such as a severe acute infection, delirium, an acute cardiac state or deep vein thrombosis (DVT). When the acute event is over, the patient is assessed again.
 
-### What changes the goals
-
-Other factors shape the goals and the method.
-
 **What changes the goals of rehabilitation**
 
 | The patient | What you change |
@@ -43,6 +39,8 @@ Other factors shape the goals and the method.
 | **Long-standing disability or earlier rehabilitation** | Aim at ways to compensate, or at treating deconditioning. After earlier rehabilitation for the same problem, gains may be limited unless there is a new decline. |
 | **Low motivation or terminal illness** | With low motivation, set clear goals in measurable steps. In terminal illness, ease discomfort and the caregiver's burden. |
 | **Severity, social or cultural limits, or malnutrition** | Extremely mild disability may not need rehabilitation.<br>Extremely severe disability may gain very little.<br>Lack of a caregiver, money problems or cultural beliefs may rule out some techniques.<br>Malnutrition limits gains until it is corrected. |
+
+### In Israel: cooperation decides
 
 **In Israel**, earlier limitations of function are no contraindication when the doctor judges that the patient can return to his earlier function or improve significantly. Rehabilitation is given in cognitive decline too, on condition that he can cooperate at a level that allows it<span class="study-source-link"> (section 5.2)</span>.
 
@@ -60,16 +58,14 @@ The place is chosen by the prognosis, the medical and nursing care he needs, the
 
 With mild to moderate limitations of activity after a stroke, early supported discharge with a multidisciplinary team gives results comparable to rehabilitation in hospital<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-**In Israel**, a patient who is fit for rehabilitation goes to an inpatient ward, and not home, when at least one of these holds<span class="study-source-link"> (section 7)</span>:
+**In Israel**, a patient who is fit for rehabilitation goes to an inpatient ward, and not to the community, when at least one of these holds<span class="study-source-link"> (section 7)</span>:
 
 - The family, social or home conditions do not allow treatment at home, for example when there is no main caregiver.
 - His medical state needs supervision and prolonged nursing and medical care.
 - His motor, cognitive, language, emotional or behavioral deficits need a dedicated rehabilitation setting.
 - His health fund runs no suitable rehabilitation service in the community, or did not approve it.
 - He may not bear weight, unless he or his proxy agreed to the community and its services give the best answer.
-- After a stroke or another neurological injury his Functional Independence Measure (FIM) is below 75 or his Barthel Index is below 16.
-
-That Barthel is the version scored 0 to 20.
+- After a stroke or another neurological injury his Functional Independence Measure (FIM) is below 75 or his Barthel Index is below 16 out of 20.
 
 <p class="section-sources">Sources: <a href="?chapter=55#p817">Hazzard p. 817</a>, <a href="?chapter=55#p820">pp. 820–822</a>, <a href="?chapter=55#book-table-55-2">Table 55-2</a>, <a href="?chapter=55#book-table-55-3">Table 55-3</a> · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a>, sections 5 and 7 · AHA/ASA stroke rehabilitation guideline (Richards et al., 2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1bbe7663ed422d20fc60e429,mcq-b68a3e95e9873facb2f5f6cc,mcq-92187e5ab10d4fe7ecd14771,mcq-f6c1d45922e1027bb5ab4324,mcq-93ed9b58f5e9451decd9ae85,mcq-fda71abd73e488940f33d8a8,mcq-6ba05d11f3ef3af2f94b0786,mcq-584efd4ae05bbe5c48d0409f,mcq-e9726c2e2313e5408517930a,mcq-f7cdd68518d6671b51791c12">Asked 10x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -90,6 +86,10 @@ Brief office tests screen range of motion (ROM), strength, balance, and activiti
 | Standing balance (side-by-side, semitandem, tandem) | Static balance | Balance with smaller base of support |
 | Romberg test (eyes closed) | Proprioception | Balance without visual input |
 | Life-Space Assessment | 4-week home and community mobility | Nonphysical barriers (emotional, socioeconomic) |
+
+The Short Physical Performance Battery (SPPB) combines gait speed, five chair rises, and three standing stances. It predicts falls, nursing home placement, and mortality. A score below 10 points signals a risk of disability.
+
+A gait speed below 1.0 m/s signals a risk of future disability.
 
 ### Barthel Index and FIM
 
@@ -148,8 +148,6 @@ On stairs the patient goes “up with the good and down with the bad”. Going u
 
 <figure><img src="hams8e_ch15_figure-15-4_cdb5b80b.webp" alt="Figure 15.4"><figcaption>Standard crook, offset single-point, and four-point (quad) canes (Ham's 8e, Fig. 15.4, p. 143)</figcaption></figure>
 
-### Which aid for which patient
-
 **Which walking aid or wheelchair for which patient**
 
 | The patient | The aid | What to know |
@@ -158,14 +156,14 @@ On stairs the patient goes “up with the good and down with the bad”. Going u
 | Stroke with hemiparesis | Four-point (quad) cane | It allows greater weight bearing than a straight cane. Its wide base may not fit on a stair. |
 | Hip fracture when the leg may not bear weight, or an amputated leg before the prosthesis | Pick-up walker, without wheels | It is very stable and allows walking without weight on the leg. It must be lifted at each step, which needs arm strength and makes the gait slow. |
 | Deconditioning, Parkinson disease | Two-wheeled walker | The gait is smoother and faster than with a pick-up walker. It is more stable than a walker with four wheels. |
-| Heart or lung disease with breathlessness, or peripheral neuropathy with balance difficulty | Rollator, with four wheels | It has a seat for resting and large wheels for outdoors. It is less stable than the other walkers, and its hand brakes need coordination. |
-| Cannot walk and has cognitive impairment, or a low spinal cord injury with good endurance | Manual wheelchair | It needs the arms and some endurance, or someone to push. |
+| Heart or lung disease with breathlessness, or peripheral neuropathy with balance difficulty | Rollator, with four wheels | It has a seat for resting and large wheels for outdoors. It is less stable than the other walkers, and the patient must be able to work its hand brakes. |
+| Cannot walk and has cognitive impairment, or a low spinal cord injury with good endurance | Manual wheelchair | It is lighter than a power chair and folds for the car. It needs the arms and some endurance, or someone to push. |
 | High spinal cord injury, multiple sclerosis, amyotrophic lateral sclerosis, several amputated limbs | Power wheelchair | Its controls do not need intact arms. The patient must be able to drive it safely. |
 | Significant heart or lung disease | Scooter | It may be more acceptable to the patient than a power wheelchair. He must work the controls with his arms. |
 
 <figure><img src="hams8e_ch15_figure-15-2_43f5fe55.webp" alt="Figure 15.2"><figcaption>Two-wheeled rolling walker and four-wheeled rollator with seat and hand brakes (Ham's 8e, Fig. 15.2, p. 141)</figcaption></figure>
 
-A rollator is used with caution in a patient with an unsteady gait or significant cognitive impairment<span class="study-source-link"> (Ham's 8e, p. 145)</span>. The Merry Walker, with bars all around and a seat, gives the most support and is used in institutions for severe deficits of balance and coordination.
+A rollator can carry portable oxygen. It is used with caution in a patient with an unsteady gait or significant cognitive impairment<span class="study-source-link"> (Ham's 8e, p. 145)</span>. The Merry Walker, with bars all around and a seat, gives the most support and is used in institutions for severe deficits of balance and coordination.
 
 ### Wheelchair, bathroom and orthosis
 
@@ -197,11 +195,11 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 | Within 72 hours | A patient who could not walk at first but regains sitting balance and some voluntary movement of the leg has a 98% chance of walking independently within 6 months. Unable to sit for 30 seconds and unable to contract the leg, the chance is 27%. |
 | First month | Urinary incontinence affects 50% to 70%. Use timed voiding and check the postvoid residual. By 6 months the rate is back to that of the general population. |
 | First 1 to 3 months | Most of the neurological recovery comes now. Ham's places most of the gain in the first 2 months. |
-| After that | Recovery may go on much more slowly, for up to a year. Only about 10% of patients with a moderate or severe stroke recover fully. |
+| After that | Recovery may go on much more slowly, for up to a year. Ham's adds that gains still come with continued exercise programs at home and in the community. Only about 10% of patients with a moderate or severe stroke recover fully. |
 
 Functional recovery is the return of tasks, often through learned compensating movements, and training should be task-specific: in a trial it gave a shorter stay than the Bobath approach. A hemiplegic gait costs 50% to 67% more energy than normal walking at the same speed.
 
-In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Treadmill training helps most those who can already walk.
+In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Treadmill training, with or without body-weight support, helps most those who can already walk.
 
 ### Swallowing, bladder and shoulder
 
@@ -211,7 +209,7 @@ A patient admitted to rehabilitation with an indwelling urinary catheter should 
 
 Hemiplegic shoulder pain affects 34% to 84% of patients after a stroke. The main risks are advanced age and the change in muscle tone. Treat it with positioning that keeps the joint from subluxing, and with early range-of-motion exercises against contracture and spasticity. Electrical stimulation may ease the pain for up to 6 months after the treatment.
 
-For a subluxed shoulder a sling or another positioning device is reasonable<span class="study-source-link"> (AHA/ASA, 2026)</span>. Ham's names a lap tray on the wheelchair and a GivMohr sling, which supports the arm without turning the shoulder inward<span class="study-source-link"> (Ham's 8e, p. 145)</span>.
+For a subluxed shoulder a sling or another positioning device is reasonable<span class="study-source-link"> (AHA/ASA, 2026)</span>. To prevent subluxation Ham's names a lap tray on the wheelchair and a GivMohr sling, which supports the arm without turning the shoulder inward<span class="study-source-link"> (Ham's 8e, p. 145)</span>.
 
 <figure><img src="hams8e_ch15_figure-15-6_d4e40339.webp" alt="Figure 15.6"><figcaption>GivMohr supportive sling for hemiplegic shoulder subluxation without internal-rotation contracture (Ham's 8e, Fig. 15.6, p. 145)</figcaption></figure>
 
@@ -219,14 +217,14 @@ Taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in 
 
 ### Spasticity and the Brunnstrom stages
 
-The handbook describes **seven Brunnstrom stages** of motor recovery after stroke.
+The Stroke Rehabilitation Clinician Handbook describes **seven Brunnstrom stages** of motor recovery.
 
 1. Flaccid paralysis, with no reflexes.
 2. Some spastic tone. There is no voluntary movement, and synergies appear only with facilitation.
 3. Marked spasticity. The patient can now bring on the synergies himself.
-4. Spasticity decreases. Synergistic movements still predominate.
-5. Spasticity wanes. Patients can move out of synergies, though synergies remain present.
-6. Coordination and movement patterns are near normal. Rapid complex movements are still difficult.
+4. Spasticity decreases, and movement begins to return. Synergistic movements still predominate.
+5. Spasticity wanes. More difficult movement combinations become possible. Patients can move out of synergies, though synergies remain present.
+6. Spasticity disappears, and individual joint movements become possible. Coordination and movement patterns are near normal. Rapid complex movements are still difficult.
 7. Normal movement.
 
 Spasticity of the leg is generally not treated unless it impairs function and causes significant pain, because it may help the patient bear weight on the leg while standing. The main reason to treat is an equinovarus foot.
@@ -262,9 +260,11 @@ Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may 
 
 **Anterior cerebral artery (ACA)** infarcts account for less than 3% of all strokes (proximal occlusions may be compensated through the Circle of Willis) and involve the medial frontal and parietal cortex. The classic features are contralateral weakness and cortical sensory loss affecting the distal leg more than the arm, abulia (mutism or slowed mentation), urinary incontinence, a contralateral grasp reflex with paratonic rigidity, gait apraxia and, with left-sided lesions, transcortical motor aphasia.
 
+Interruption of the fibers that join the frontal lobes adds sympathetic apraxia of the left arm.
+
 **Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis. The cortical MCA branches supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
 
-Unlike ACA stroke, MCA occlusion affects the contralateral face and arm more than the leg, with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
+Unlike ACA stroke, MCA occlusion affects the contralateral face and arm more than the leg, paired with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
 
 Superior division (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right, whereas inferior division (M2) infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
 
@@ -286,7 +286,7 @@ The nerve gives the level: III in the midbrain, VI (abducens) and VII in the low
 
 **Brainstem and cerebellar syndromes**
 
-| Syndrome and site | On the side of the lesion | On the other side, and general signs |
+| Syndrome and site | Same side as the lesion | Other side, and general signs |
 |---|---|---|
 | **Wallenberg** (lateral medulla; vertebral artery or posterior inferior cerebellar artery, PICA) | Horner syndrome, loss of pain and temperature on the face, limb ataxia, dysphagia and hoarseness | Loss of pain and temperature on the body, and vertigo. No limb paralysis is listed. |
 | **Medial medullary** | CN XII tongue paralysis | Hemiparesis sparing the face |
@@ -304,16 +304,27 @@ Language is left-dominant in 97% of adults (99% right-handers, 70% left-handers)
 
 **Aphasia by fluency, comprehension and repetition**
 
-| Aphasia | Fluent | Understands | Repeats | Lesion and clue |
-|---|---|---|---|---|
-| **Broca** | No | Yes | No | Posterior-inferior frontal lobe. Telegraphic speech. |
-| **Transcortical motor** | No | Yes | Yes | Frontal lobe in front of or above Broca's area. |
-| **Global** | No | No | No | Generally the whole territory of the dominant MCA. |
-| **Mixed transcortical** | No | No | Yes | Also called isolation aphasia. |
-| **Wernicke** | Yes | No | No | Posterior part of the superior temporal gyrus. Paraphasias and invented words. |
-| **Transcortical sensory** | Yes | No | Yes | Posterior watershed. The patient may echo what he hears. |
-| **Conduction** | Yes | Yes | No | Arcuate fasciculus. He tries again and again for the right word. |
-| **Anomic** | Yes | Yes | Yes | Word-finding pauses only. The Handbook rates it mildly nonfluent. |
+| Aphasia | Fluent | Understands | Repeats |
+|---|---|---|---|
+| **Broca** | No | Yes | No |
+| **Transcortical motor** | No | Yes | Yes |
+| **Global** | No | No | No |
+| **Mixed transcortical** | No | No | Yes |
+| **Wernicke** | Yes | No | No |
+| **Transcortical sensory** | Yes | No | Yes |
+| **Conduction** | Yes | Yes | No |
+| **Anomic** | Yes | Yes | Yes |
+
+Repetition sorts them: it fails in Broca, Wernicke, conduction and global aphasia, and is kept in the transcortical types.
+
+- **Broca:** posterior-inferior frontal lobe. Speech is telegraphic.
+- **Transcortical motor:** frontal lobe in front of or above Broca's area.
+- **Global:** generally the whole territory of the dominant MCA.
+- **Mixed transcortical:** also called isolation aphasia, the two transcortical aphasias together.
+- **Wernicke:** posterior part of the superior temporal gyrus, with paraphasias and invented words.
+- **Transcortical sensory:** a watershed stroke that cuts the speech areas off from the posterior brain. The patient may echo what he hears.
+- **Conduction:** arcuate fasciculus. The patient tries again and again for the right word.
+- **Anomic:** word-finding pauses only. The Handbook rates it mildly nonfluent.
 
 Never classify aphasia by word-error style alone. **Nonfluent speech with intact comprehension and poor repetition** defines Broca aphasia even if neologisms occur.
 
@@ -321,7 +332,8 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 
 - **Ideomotor apraxia:** Left-hemisphere lesion where movement on command fails.
 - **Ideational apraxia:** Bilateral parietal lesion where task sequencing fails.
-- **Constructional and dressing apraxia:** either hemisphere, the right more often than the left.
+- **Constructional apraxia:** Either parietal lobe, the right more often than the left. The patient cannot draw a picture.
+- **Dressing apraxia:** Either hemisphere, the right more often than the left.
 - **Verbal apraxia:** Typically accompanies Broca aphasia.
 - **Gait apraxia:** Localizes to the frontal lobes.
 
@@ -340,13 +352,13 @@ After the repair the patient walks with an aid. How much weight the leg can take
 
 **Exam:** a question applied the same rule to the day after an uncomplicated hip replacement: mobilize as early as possible, with weight bearing as tolerated.
 
-A femoral neck fracture is usually treated with a hemiarthroplasty or a total arthroplasty, which opens the joint capsule and can lead to dislocation. An intertrochanteric fracture is usually fixed with a nail and screw: the capsule stays whole, and no dislocation precautions are needed<span class="study-source-link"> (Ham's 8e, pp. 140–141)</span>.
+The blood supply of the femoral head runs through the neck, so a femoral neck fracture often needs a hemiarthroplasty or a total arthroplasty. That opens the joint capsule and can lead to dislocation. An intertrochanteric fracture usually leaves the blood supply intact and is fixed with a nail and screw: the capsule stays whole, and no dislocation precautions are needed<span class="study-source-link"> (Ham's 8e, pp. 140–141)</span>.
 
 ### Hip and knee replacement
 
 In the early stages after a hip replacement by the traditional posterolateral approach, patients may need to avoid crossing the legs, flexing the hip beyond 90 degrees, and rolling the legs in or out, to lower the risk of dislocation. A raised toilet seat prevents too much hip flexion in the first few months.
 
-Ham's keeps the precautions for 4–6 weeks and names internal rotation only<span class="study-source-link"> (Ham's 8e, p. 141)</span>.
+After arthroplasty for a hip fracture, Ham's keeps the precautions for 4–6 weeks and names internal rotation only<span class="study-source-link"> (Ham's 8e, p. 141)</span>.
 
 <div hidden data-study-aid="Posterolateral hip precautions" data-reader-metadata="study-aid"></div>
 
@@ -391,10 +403,10 @@ Minor muscle soreness is expected. Ask a patient who starts or steps up a progra
 | The patient | The program | What to expect |
 |---|---|---|
 | **COPD with symptoms despite optimal drugs** | Exercise three times a week or more, up to moderate breathlessness. Strengthening the arms eases bathing and grooming. | Better exercise capacity, less breathlessness and a better quality of life. Supervised programs do better than unsupervised ones, and severe disease gains the most. |
-| **After myocardial infarction or bypass surgery, or stable angina** | Exercise with monitoring and control of risk factors. | At low risk it is safe, with fewer hospital admissions and a better quality of life. A home program does as well as a center. |
+| **After myocardial infarction, stenting or bypass surgery, or stable angina** | Exercise with monitoring and control of risk factors. | At low risk it is safe, with fewer hospital admissions and a better quality of life. A home program does as well as a center. |
 | **Heart failure** | Start only when the patient has been clinically stable, with controlled fluid status, for at least 3 to 4 weeks. | Peak oxygen consumption rises by 15% to 30%.<br>Shortness of breath, daily activities, anxiety, depression and well-being each improve by 15% to 50%.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%.<br>Left ventricular function is not harmed. |
-| **Claudication** | Walk until the pain begins, rest and walk again. Treadmill walking does more than strength training. | The distance walked before the pain grows. |
-| **Parkinson disease** | Resistive and flexibility exercises. Cues such as a beat to walk to, a walking stick or marks to see. “Training Big”, with repeated high-amplitude movements. | Exercise improved gait speed, balance and freezing. Cues can improve gait and reduce freezing for some patients. The long-term benefit is still unknown. |
+| **Claudication** | Walk until the pain begins, rest and walk again. Treadmill walking does more than strength training. A structured home program also works. | The distance walked before the pain grows. |
+| **Parkinson disease** | Resistive and flexibility exercises. Cues such as a beat to walk to, a walking stick or marks to see. Treadmill training. “Training Big”, with repeated high-amplitude movements. | Exercise improved gait speed, balance and freezing. Cues can improve gait and reduce freezing for some patients. The long-term benefit is still unknown. |
 | **Osteoarthritis of the knee or hip** | Strengthening exercises. With weight loss they do more than weight loss alone. Leave out an exercise that hurts. | Less pain and better function. The hip gains less than the knee. |
 | **Sarcopenia and deconditioning** | Resistance at 60% to 80% of one-repetition maximum (1RM), two to three times a week. Some add low-intensity, high-velocity training at least once a week, against the loss of power. | More muscle mass and strength. Sarcopenia from aging may not be reversible, but the other causes of decline improve with exercise. |
 
@@ -402,7 +414,7 @@ Minor muscle soreness is expected. Ask a patient who starts or steps up a progra
 
 In heart failure, training widens the vessels of working muscle, lowers sympathetic activity, and raises peak cardiac output, heart rate and stroke volume.
 
-In Parkinson disease, stretching exercises started early may limit the flexed posture. After rehabilitation, move the patient into a community exercise program.
+In Parkinson disease, exercises that keep the spine extended, started early, may limit the flexed posture and protect breathing. After rehabilitation, move the patient into a community exercise program.
 
 <p class="section-sources">Sources: <a href="?chapter=55#p823">Hazzard p. 823–825</a>, <a href="?chapter=55#p829">829–832</a> · Harrison 22e, p. 2174</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edc67e3460bd7dcaca620c0">Asked 1x · 2023</a></p>
@@ -417,9 +429,10 @@ These treatments are used mainly against pain, and work together with exercise, 
 |---|---|---|
 | **Superficial and deep heat** | Hot packs and paraffin help in arthritis and in neck or low-back pain. Ultrasound is used for contractures and tendonitis. | Keep ultrasound away from the brain, eyes, reproductive organs, pacemakers and arthroplasties. |
 | **Cryotherapy** | Cold narrows skin vessels, slows nerve conduction and lowers spasticity. It often lets patients move when pain would stop them. | Avoid it in arterial insufficiency, impaired sensation, cold hypersensitivity and Raynaud disease. |
-| **Aquatic therapy** | Buoyancy supports upright walking. | The heat can bring on chest pain in cardiac insufficiency.<br>Leaving the pool can cause postural hypotension.<br>Multiple sclerosis (MS) needs a cool pool. |
+| **Aquatic therapy** | Buoyancy supports upright walking. | The heat can bring on chest pain in cardiac insufficiency.<br>Leaving the pool can cause postural hypotension.<br>Multiple sclerosis (MS) may need a cool pool, below 32.2 °C (90 °F). |
 | **TENS** | Transcutaneous electrical nerve stimulation is a popular treatment for pain. | In chronic pain a Cochrane review could not show a benefit. Avoid it with impaired sensation or cognition, a pacemaker or an implanted defibrillator. |
 | **Neuromuscular and wound stimulation** | It activates muscles after stroke or knee surgery. It also treats ulcers that have not healed with usual care. | Muscles tire quickly with it. In wounds the evidence is strongest for pressure ulcers. |
+| **Phototherapy (MIRE)** | Pads give monochromatic infrared light of 890 nm. Each treatment takes 30 minutes, three times a week, 12 in all. | Most studies in neuropathy show no more benefit than placebo. |
 
 <p class="section-sources">Sources: <a href="?chapter=55#p825">Hazzard p. 825–826</a></p>
 
@@ -439,7 +452,9 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 | **Physician / APP** | Medical complexity (advanced practice provider) | Directs medical management and team care |
 | **Supportive specialists** | Meds, nutrition, coping, cognition, leisure | Pharmacist, dietician, social worker, psychologist/neuropsychologist, recreation therapist, chaplain |
 
-Disability models describe how a disease becomes a disability. Nagi's model, the first, dates from the 1960s. It runs in a line of four steps: active pathology, impairment, functional limitation and disability.
+### Disability models
+
+Nagi's disablement model, the first, dates from the 1960s. It runs in a line of four steps: active pathology, impairment, functional limitation and disability.
 
 In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model. A health condition (a disease, disorder, injury or aging) meets environmental factors, which are physical, social and attitudinal, and personal factors such as sex, fitness and coping.
 
@@ -539,7 +554,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | **Mobility** | Sit to stand | Rise to standing from a chair, wheelchair, or bedside |
 | **Mobility** | Chair / bed-to-chair transfer | Safely transfer between bed and chair or wheelchair |
 | **Mobility** | Toilet transfer | Get on and off a toilet or commode |
-| **Mobility** | Walking | Walk at least **10 ft** once standing; additional measures for **50 ft** with two turns and **150 ft** |
+| **Mobility** | Walking | Walk at least **3 m (10 ft)** once standing; additional measures for **15 m (50 ft)** with two turns and **46 m (150 ft)** |
 
 **Functional Assessment Standardized Items — scoring scale (Table 15.2)**
 
