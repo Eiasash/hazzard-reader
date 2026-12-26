@@ -14,7 +14,7 @@ In an older patient with painful joints, look first for a joint that is truly **
 | Start | Acute, in 2 to 6 large, proximal joints such as the shoulders | Small joints of the hands and feet first |
 | Dry eyes and mouth | Common | Sjögren syndrome in about 10% |
 | Nodules | Absent | In up to 40% of White patients with rheumatoid factor (RF) |
-| Weight loss | Typical | – |
+| Weight loss, high ESR | Typical | – |
 
 Swollen small joints of both hands still fit RA.
 
@@ -31,6 +31,8 @@ Swollen small joints of both hands still fit RA.
 | **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Low titers are common in healthy older people (up to 15%). |
 | **Anti-CCP** | It is as sensitive but **more specific** (88% to 96%), and stable with normal aging.<br>It also marks erosive disease and may precede clinical onset by years. |
 | **ESR** | It rises with age, above all in women, so it does not prove active joint disease. |
+
+**Exam:** RF is too unspecific to diagnose RA, and it is common in healthy old people: both were accepted (Basic, 2024).
 
 RF becomes more common after 60, reaching 30% by age 90. Tuberculosis and hepatitis give low titers, not high ones.
 
@@ -84,7 +86,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 ## Before the first strong drug: tuberculosis, hepatitis, vaccines
 
-**Tuberculosis.** Before any anti-TNF drug, do a **Mantoux** test or an interferon-gamma release assay, plus a chest X-ray. If positive, treat [latent tuberculosis](?chapter=105s&focus=full) for **at least 1 month** before the first dose<span class="study-source-link"> (Harrison 22e)</span>. Repeat every year in a nursing home or with regular travel to endemic countries.
+**Tuberculosis.** Before any anti-TNF or other anticytokine drug, do a **Mantoux** test or an interferon-gamma release assay, plus a chest X-ray. If positive, treat [latent tuberculosis](?chapter=105s&focus=full) for **at least 1 month** before the first dose<span class="study-source-link"> (Harrison 22e)</span>. Repeat every year in a nursing home or with regular travel to endemic countries.
 
 **Exam:** Mantoux, not an echocardiogram or lung function (2024).
 
@@ -92,9 +94,9 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **The patient herself.** Assess cognition, function, social support, falls, continence, hearing and sight. Poor memory can mean missed or doubled doses. Cancer, an unhealed pressure ulcer, chronic lung disease, frequent urinary infections and diverticulitis make complications likelier. Infection may show only as confusion, without fever or raised white cells.
 
-**Influenza vaccine on methotrexate.** Never miss it.
+**Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
 
-**Exam:** two answers were accepted: go on unchanged, or, if the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response (2024).
+**Exam:** going on unchanged was accepted too (2024).
 
 **Other vaccines.** Best before the drug, above all before rituximab. No live vaccine on a biologic. Around the other nonlive ones methotrexate goes on<span class="study-source-link"> (ACR, 2022)</span>.
 
@@ -119,7 +121,7 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 |---|---|
 | Heart failure, class III or IV | No anti-TNF drug. If failure begins on one, switch class. |
 | A clot in the past | No JAK inhibitor: tofacitinib carries a higher risk of thrombosis than TNF inhibitors. If on it, change to an anti-TNF drug and keep methotrexate. |
-| Both of these | Abatacept is a non-TNF option. |
+| Both of these | When methotrexate alone fails, adding abatacept is a non-TNF option. |
 | Serious infection within 12 months | If not at target, add a conventional drug; with sulfa allergy, hydroxychloroquine. No biologic, JAK inhibitor, or new or higher steroid dose. |
 | Nontuberculous mycobacteria in the lung | If not at target, add a conventional drug; if a biologic is needed, prefer abatacept. Lowest possible steroid dose. |
 | Lymphoma, even treated | In lymphoproliferative disorders, prefer rituximab. |
@@ -131,24 +133,24 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 - **Sulfasalazine:** low white cells, stomach, rash. Not in sulfa allergy.
 - **Leflunomide:** diarrhea, liver, low white cells. Half-life 14 days: in severe toxicity stop it and give cholestyramine. Leucovorin is for methotrexate.
 - **Anti-TNF drugs:** infection, tuberculosis, fungi, rarely demyelination.
-- **Tocilizumab:** infection, low white cells and platelets, lipids, liver, bowel perforation. Avoid if possible after diverticulitis.
-- **Rituximab:** infection, hepatitis B, weak vaccine response, rarely a brain infection (PML). Consider *Pneumocystis* prophylaxis.
-- **JAK inhibitors:** infection, zoster, clots, heart, cancer, perforation.
+- **Tocilizumab** (blocks the IL-6 receptor): infection, low white cells and platelets, lipids, liver, bowel perforation. Avoid if possible after diverticulitis.
+- **Rituximab** (against CD20): infection, hepatitis B, weak vaccine response, rarely a brain infection (PML). Consider *Pneumocystis* prophylaxis.
+- **JAK inhibitors:** infection, zoster, perforation; more clots, heart disease and cancer than with TNF inhibitors.
 - **Abatacept:** infection. Some glucose meters read falsely high.
 
 **Steroid.** No high dose for long. In active disease the book also allows a low dose for under 3 months. Compared with no steroid, 5 mg a day goes with 30% more serious infection after 3 months and 100% more after 3 years.
 
 Yearly hospital admissions for infection, per 100 patients: about 9 without, 11 on up to 5 mg a day, 14 on up to 10 mg, 18 on more<span class="study-source-link"> (George, 2020)</span>.
 
-For few swollen joints, steroid injections may be safer than oral glucocorticoids in poorly controlled diabetes, severe osteoporosis or heart failure. From age 50, assess [fracture risk](?chapter=51s&focus=full) before 3 months or more of steroid.
+For few swollen joints, intra-articular steroid injections may be safer than oral glucocorticoids in poorly controlled diabetes, severe osteoporosis or heart failure. From age 50, assess [fracture risk](?chapter=51s&focus=full) before 3 months or more of steroid.
 
-**In the last weeks of life** oral prednisone for relief may be a good option; a biologic only if it fails.
+**Near the end of life** oral prednisone for relief may be a good option; a biologic only if it fails.
 
-**NSAIDs** harm the kidney and cause bleeding, more with age and anticoagulants.
+**NSAIDs** harm the kidney and cause gastrointestinal bleeding, more with age and anticoagulants.
 
 ## She has had it for years: neck, hands, lungs, blood
 
-**Neck.** Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Slowly worsening clumsy or numb hands and weak legs, with brisk reflexes or upgoing toes, mean **pressure on the cervical cord**. Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem.
+**Neck.** Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Hands and legs that slowly become weak or numb, above all with brisk reflexes or upgoing toes, suggest **pressure on the cervical cord**. Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem.
 
 ![Figure 101-3: Radiographic atlantoaxial subluxation, bare-area erosions, and advanced hand rheumatoid arthritis (p. 1612)](hazzard8e_ch101_figure101-3.webp)
 
@@ -169,11 +171,11 @@ Pleuritis and pericarditis occur in 20% to 30%, usually without symptoms.
 
 **Blood.** **Felty syndrome** is long-standing erosive RA with a large spleen and low neutrophils. If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia. Mild to moderate anemia is very common; first exclude an NSAID or methotrexate.
 
-**Function.** Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. After a stroke the class overstates the arthritis: treat swollen joints, not the class.
+**Function.** Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. Another disease, such as a stroke, may be the reason for the limitation: treat swollen joints, not the class.
 
 When advanced RA limits walking despite control of inflammation, consider **joint replacement** for a severely damaged hip or knee.
 
-**Cardiovascular disease** is the most common cause of death.
+**Cardiovascular disease** is the most common cause of death in RA.
 
 ## Lupus in an older patient: first, is it a drug
 
@@ -192,13 +194,13 @@ ECG complexes that change in height from beat to beat (electrical alternans) mea
 |---|---|---|
 | Who | More often men: they get these drugs | About **4 women to 1 man**<br>(9:1 in the young) |
 | Course | Milder than ordinary lupus | Milder than in the young<br>Found 2 to 3 years late |
-| Joints and skin | Joint pain | Joints first, 60%<br>Rash 47% |
+| Joints and skin | Joint pain | Joint pain or arthritis 60%<br>Rash 47% |
 | Blood, lung, pleura | Low blood counts uncommon<br>Procainamide: above all lung and pleura | Cytopenias (45%), interstitial pneumonitis (41%)<br>Serositis (32%) |
 | Less often | Kidney, brain, skin | Kidney, hair loss, face or sun rash, mouth ulcers, lymph nodes |
 | Antibodies | ANA in all<br>Antihistone in over 90% with hydralazine or procainamide | Anti-double-stranded DNA in 31% to 86%<br>Anti-Smith in 0% to 24% |
 | What to do | **Stop the drug**<br>Usually settles within weeks | Treatment below |
 
-**Exam:** low blood counts may be more common than in the young. As many men as women is late-onset rheumatoid arthritis, not lupus (2023).
+**Exam:** low blood counts may be more common than in the young. So may serositis and interstitial pneumonitis. As many men as women is late-onset rheumatoid arthritis, not lupus (2023).
 
 **[Drugs](?chapter=22s&focus=full) with the strongest link**
 
@@ -243,7 +245,7 @@ Test **anti-Ro** if dryness began before the anticholinergic drug, or the paroti
 
 - Typical autoantibodies include ANA (>75%), RF (>66%), anti-Ro (70%), and anti-La (40%).
 - **Schirmer test:** less than 5 mm wet after 5 minutes.
-- **Lip biopsy:** more than 1 focus of lymphocytes in 4 mm².
+- **Lip biopsy:** more than 1 focus (a group of at least 50 lymphocytes) in 4 mm². The 2016 criteria also count exactly 1 focus and exactly 5 mm.
 - **Points,** with symptoms or signs: anti-Ro 3, biopsy 3, abnormal tears, saliva or eye staining 1 each. At least **4** are needed<span class="study-source-link"> (ACR/EULAR, 2016)</span>.
 
 A swollen parotid may be a **tumor**: biopsy it, not the lip.
@@ -311,7 +313,7 @@ Rheumatoid arthritis (RA) affects about 0.8% of people in Western countries and 
 
 Smoking is a strong risk factor. Smoking cessation is associated with lower RA activity and may delay seropositive RA. Gum disease may play a part. After parvovirus B19 and some other viruses a similar arthritis passes by itself.
 
-Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most common of these diseases. It affects nine women to one man and peaks in the fourth and fifth decades.
+Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most common of these diseases, after rheumatoid arthritis. It affects nine women to one man and peaks in the fourth and fifth decades.
 
 ## Book quirks
 

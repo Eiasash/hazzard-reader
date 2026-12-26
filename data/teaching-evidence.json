@@ -520419,12 +520419,6 @@
         }
       ]
     },
-    "study/101s/sentence/d64441e7df98de00cca0@d64441e7df98de00cca0807a2b74fa3def6903ade5ec213823cfe86948d20919": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1611",
-      "firstSix": "However use of this classification for",
-      "sha256": "3af4e646364054d214b0d91b8b29dd728faa28da44d93f4863f64db83be4c39d"
-    },
     "study/101s/sentence/b0f6214ecd5878152fd0@b0f6214ecd5878152fd072ee1be47a31325c6937d345bc895a8d0dea4cdbde9f": {
       "source": "Hazzard 8e",
       "locator": "p. 1609",
@@ -520665,20 +520659,6 @@
       "firstSix": "As tuberculosis is usually caused by",
       "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c"
     },
-    "study/101s/sentence/1ad779df222e1489a678@1ad779df222e1489a6782467b5375bb25b05d4cc44597512114456be2c0d80c7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1617",
-      "firstSix": "As tuberculosis is usually caused by",
-      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2851",
-          "firstSix": "Tuberculosis screening can be performed using",
-          "sha256": "8296dbc4e20b8e00ea77d12e1f3d6271118bb8e3d239e46cf525046a0b6829e7"
-        }
-      ]
-    },
     "study/101s/sentence/d40197fdd3e30d7d70f6@d40197fdd3e30d7d70f6418dce811481dfe0372a5bc556eb9760b519c648b57a": {
       "source": "Hazzard 8e",
       "locator": "p. 1612",
@@ -520771,26 +520751,6 @@
         }
       ]
     },
-    "study/101s/row/361919d6328c20caef47@361919d6328c20caef47258f9e8c9621a59f5c47b08eff850c9f00b90ba98340": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1616",
-      "firstSix": "Addition of non-TNF inhibitor bDMARD or",
-      "sha256": "9e233fbf34a162536c0dc42015ef259ce330e289465709b8f8e4158690a6830c",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Xeljanz-tofacitinib-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "Avoid XELJANZ/XELJANZ XR in patients that",
-          "sha256": "96698567faab5367815794f1fba71f36b7957647969653fff825a3702531c122"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2851",
-          "firstSix": "Abatacept has been shown in clinical",
-          "sha256": "13eb392de54a07581ae5dfab29ba2935af84d8765a1075573fb616dc9c166a8f"
-        }
-      ]
-    },
     "study/101s/sentence/a041425962bac850f390@a041425962bac850f39024d0a1466f2b947903ae741736133a0b43f868750384": {
       "source": "Hazzard 8e",
       "locator": "p. 1612",
@@ -520816,12 +520776,6 @@
           "sha256": "46f6a3af0bc98227e730640b7a5a0e9ddaab4a07e2991dc7b2dbc177b51306d0"
         }
       ]
-    },
-    "study/101s/sentence/54d84ea4da5859829301@54d84ea4da5859829301ab6dc7ee56ace0cb7254f8dfe83b0c01a9adb8496bf6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2841",
-      "firstSix": "Cardiovascular Disease The most common cause",
-      "sha256": "bdbe70209cb55973ddcbb9674370c7607fd34d147710e2f74e1d06ff0904c1e9"
     },
     "study/101s/sentence/04efcf63efdbbd229aa8@04efcf63efdbbd229aa8ead708c5a757aee81be31f942f3c95296885d17971f8": {
       "source": "Hazzard 8e",
@@ -521213,26 +521167,6 @@
       "firstSix": "Initiate csDMARD without short or long-term",
       "sha256": "93397c70aac7c26f2066a1a88be3cfec354251d261e77d0ffcc345400e658af3"
     },
-    "study/101s/sentence/96999c1aa1c1c14f6dc8@96999c1aa1c1c14f6dc8f63052bda713b7705e352025507da2f06145002f2181": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Short-term discontinuation of methotrexate for 2",
-      "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d",
-      "also": [
-        {
-          "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
-          "locator": "section: Methotrexate",
-          "firstSix": "For patients with RMD holding methotrexate",
-          "sha256": "4acf0989a8489e4e454c55fd4468611879d67d00f672c492deefab9dd2b4ead8"
-        },
-        {
-          "source": "subspecialty/2024b_key-after-appeal.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "87א ב",
-          "sha256": "b7ec62d89e8857890e6483b16882322048bd6093759d0122f92b160ee9c77956"
-        }
-      ]
-    },
     "study/101s/sentence/1da39c080ea164c5e719@1da39c080ea164c5e7195d4cc6eeb5548e299d1f80967d55f721a3b6945e9529": {
       "source": "Hazzard 8e",
       "locator": "p. 1623",
@@ -521316,20 +521250,6 @@
       "locator": "section: Anti-TNF therapies",
       "firstSix": "In light of this none of",
       "sha256": "8d195ceaca0e3adaeb76600a11392fce43b6b9b1d56d08b021155cf6fc620f20"
-    },
-    "study/101s/sentence/a8544597aedf274fbf57@a8544597aedf274fbf57ee6cb4a589d72ce52f42e431bc5477c5d9ee28975646": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1618",
-      "firstSix": "Judicious use of intra-articular steroid injections",
-      "sha256": "efd1fc532cb03d3a7631852b7d705868b92172729c66a23eead748943d5ab021",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2849",
-          "firstSix": "Finally if a patient exhibits one",
-          "sha256": "b2d919f444fb64e9c9e0fb1fb4283389a3fbc5c5f3494ac8c7a55e0f5522422f"
-        }
-      ]
     },
     "study/101s/sentence/79a373d4011e3dde0c0b@79a373d4011e3dde0c0b4d71b903fc42b6fe35455ccb24f959a86ee5a195ff42": {
       "source": "Hazzard 8e",
@@ -521683,20 +521603,6 @@
         }
       ]
     },
-    "study/101s/sentence/bf2c4bf546eb9f5a77df@bf2c4bf546eb9f5a77df3dfb21c9719a8d74575f2114e0d1f19aee85b5360cab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1619",
-      "firstSix": "Instead of DMARDs the use of",
-      "sha256": "eda2fd873cca92bcc74bbdbeecf535114bdd8cedff7b0e58e6a75f120d006ae9",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1619",
-          "firstSix": "Biologic therapies achieve their therapeutic effect",
-          "sha256": "004f542e47a736ddac158754be3c3caa94be96858a5fcfda490c1c2c79e66d52"
-        }
-      ]
-    },
     "study/101s/sentence/9e6d3230d7c6f47b8809@9e6d3230d7c6f47b880900373563d27aa5fac884f07d84bc4ec8ced92283a542": {
       "source": "Hazzard 8e",
       "locator": "p. 1618",
@@ -521801,46 +521707,6 @@
         }
       ]
     },
-    "study/101s/sentence/90d5fcf9a8f2df1e740f@90d5fcf9a8f2df1e740fd64ae0828ff8f54f9e898acfaf51ab5f9d69e6474f16": {
-      "source": "Harrison 22e",
-      "locator": "p. 2886",
-      "firstSix": "While bacterial infections are seen in",
-      "sha256": "967b71f816fac1d12490ea6496377d5f80cb56ebe0a0f9b19564f5887805b501",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2852",
-          "firstSix": "Recent studies have also found an",
-          "sha256": "93128ec5998331c7ec79e25f8540d2c573f474972f153102ca37d906f6850e5e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1615",
-          "firstSix": "Increase risk of gastrointestinal perforation OTHER",
-          "sha256": "d8f2cc871df4029d1ca6e6b99f51510e02a3377e76403d0c54fa436727f0ced9"
-        }
-      ]
-    },
-    "study/101s/row/8866eef8a5f02744124c@8866eef8a5f02744124ca149abe424544350c029cdc18a562602810e644ad719": {
-      "source": "Harrison 22e",
-      "locator": "p. 2835",
-      "firstSix": "Symptoms may include fever rash arthralgia",
-      "sha256": "825b9b4df98711ecfb16d042b4478fa7d60db2a0ec032ca3f3513cdddfbf196c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1621",
-          "firstSix": "Arthritis/arthralgia 60",
-          "sha256": "43a7aa9482f6f465609ff245b4a0b3ed5570d1c63ea833a8a25b57bb04a87a9e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1621",
-          "firstSix": "Rash 47",
-          "sha256": "0371a4bcece886217ecb055c8d01d5dfaf0a00d555c2de413a283e2384906bdc"
-        }
-      ]
-    },
     "study/101s/row/33dd79c54b6acb46a831@33dd79c54b6acb46a8317b359cd862f65760d99848e3b8f1c3eea25665d43eac": {
       "source": "Harrison 22e",
       "locator": "p. 2847",
@@ -521926,20 +521792,6 @@
       "locator": "p. 564",
       "firstSix": "N5-Tet rahydrofolate or N5-formyltetrahydrofolate leucovorin can",
       "sha256": "0ecafc12d44d7ef4ffe79b9cbe99dc85a5255a9ed8c10247feded09776b83fe6"
-    },
-    "study/101s/sentence/f43465a11b5dd0e99082@217d43b7faac9e2f3df50f081a8bc102f43a7b2b4a970b227da7144dc685156b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1622",
-      "firstSix": "The test is considered positive when",
-      "sha256": "97fe776d3e2db766e5d4a9f8c0385fcb90e21f187e3fd74d802d53b5d7b9bc46",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1622",
-          "firstSix": "Minor salivary gland biopsy is the",
-          "sha256": "4b28cf558289836ea3ea3500e5859930ba7f6354eff41be144504d5e716ca976"
-        }
-      ]
     },
     "study/101s/sentence/a3c035a306cfcfaf8e24@a3c035a306cfcfaf8e249cb24ca670a37477941ad52df82556758274487ed4e4": {
       "source": "Hazzard 8e",
@@ -522148,26 +522000,6 @@
       "locator": "p. 1623",
       "firstSix": "Meticulous oral hygiene and frequent dental",
       "sha256": "b9a0ad68bd1b8c086772a01e0a54e7706ea7000f8d3d64a97ef4b94b28055fac"
-    },
-    "study/101s/sentence/2973fec9a76a14fa2b1e@2973fec9a76a14fa2b1e50800e171de6037bfcdef4570cba96c0fadb4247656a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1615",
-      "firstSix": "Age-dependent increased risk of upper GI",
-      "sha256": "0fd5369110e03982a94b374b0eb613d24c2c59b11471cef2c5284c21a4d82242",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1615",
-          "firstSix": "Nephrotoxicity COX-2 inhibitors",
-          "sha256": "60b4e6f456c9480a9be2c196434122db8a4f1a61b1d86ebdcbef2b798d6bf1d8"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1062",
-          "firstSix": "Caution should be given when prescribing",
-          "sha256": "db8789a35c0a83f052deb57099cc232e8f8b7af1da7eb014d0b91da236658011"
-        }
-      ]
     },
     "study/101s/sentence/c9d0240d97330d5cdce4@c9d0240d97330d5cdce4b367464354d6486a60e687d301cf95cfae2dcc4c684e": {
       "source": "Hazzard 8e",
@@ -522709,26 +522541,6 @@
         }
       ]
     },
-    "study/101s/sentence/a5fe1b87b9de57833ec0@a5fe1b87b9de57833ec0ea0d85145bd4d893d0004c16bdcf1ed8ce75639c6644": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1617",
-      "firstSix": "Patients on rituximab are at risk",
-      "sha256": "b07a84125110a3a3fcce31da7c3df3cb325a3f9edf6b454c5c5fdaaeaa833828",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2851",
-          "firstSix": "Studies in recent years have also",
-          "sha256": "e118a6f0300ad68ff11270bec29e2061461e3070cf4f5c829ec220567668b657"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2851",
-          "firstSix": "Notably there have been rare isolated",
-          "sha256": "ca0ca30bb44a06bf96c4772001bf99c8ff0875c8c183e63be56e97b2e7e58956"
-        }
-      ]
-    },
     "study/101s/sentence/663987346f93f305726c@663987346f93f305726cc8cf281422d3042289181c7b6eb302fac13427f13cbd": {
       "source": "Hazzard 8e",
       "locator": "p. 1622",
@@ -522786,26 +522598,6 @@
       "locator": "p. 1624",
       "firstSix": "Rituximab may be considered for severe",
       "sha256": "19d64f97803893f77bbb183e6e693d57ce66b5387dafc60bf8f2309a5c56c94d"
-    },
-    "study/101s/sentence/c6735fedc61e0eb3f446@c6735fedc61e0eb3f4464c9b14e1770200302ff28de493f03c0c80395a7f3d62": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1622",
-      "firstSix": "Epidemiology Depending on the definition and",
-      "sha256": "b91100d4efd0812c2de57763a0fe27e2b5af3b97314d47781447fc813ff89839"
-    },
-    "study/101s/sentence/0eaa67779fd3fdef386f@0eaa67779fd3fdef386f44e7128fd4b52ac714380b2c275a4025f4633a2ef767": {
-      "source": "Harrison 22e",
-      "locator": "p. 2840",
-      "firstSix": "Neurologic manifestations are rarely a present",
-      "sha256": "a16ab1f46815a9a0b6f6ad9a739407342d6e6b515d2940c58f51edaae4569b8b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2840",
-          "firstSix": "Atlantoaxial involvement of the cervical spine",
-          "sha256": "6cf736ed5c4198ce02e9c2266f4b191a2ba9c51d6b19b06c7b05df2ed304a436"
-        }
-      ]
     },
     "study/101s/sentence/90ca8982cda15a9878c8@90ca8982cda15a9878c825c0634223de2c102c520ac1e655c58456846218df60": {
       "source": "Harrison 22e",
@@ -523131,26 +522923,6 @@
       "firstSix": "It should be noted that the",
       "sha256": "560a444c2f0e3a585397c6c27f48939238d3aeceee03ef3f0f2753eef6a0952e"
     },
-    "study/101s/sentence/dfa016ee81e4094c486e@dfa016ee81e4094c486e21e561d9ec2361b14bcb4042dbd48ffea3b3825968fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "Anti-IL-6 receptor agents have been associated",
-      "sha256": "4b977b5828afcb2436ff39e2b4cb14f2867a26da087e4840509e44482f3fca4c",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
-          "locator": "section: warnings_and_cautions",
-          "firstSix": "2.10 5.3 Laboratory monitoring recommended due",
-          "sha256": "eaa78a28451de82393b8d3b5ae01d5305ab928b24f9f649a1ddac4ab1582d90a"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2851",
-          "firstSix": "Anti-IL-6 receptor agents have also been",
-          "sha256": "af7d9531527da5392038b6ebd24e58631345d9b1efda252594bf3125003f36ef"
-        }
-      ]
-    },
     "study/101s/sentence/0d331d85875437ba5d3f@0d331d85875437ba5d3f2faba1c5f89111dcad1017baf284f24fcb22e4d512e8": {
       "source": "Hazzard 8e",
       "locator": "p. 1621",
@@ -523200,12 +522972,6 @@
           "sha256": "df57850cb1bcfeedcd70e07af5480ac9b89ddffaaa0f9f3cebb26c48350039e8"
         }
       ]
-    },
-    "study/101s/row/1b021a2ca88a60f258a9@1b021a2ca88a60f258a9ef589f14a3b7416f3409b82d9c8b500eba5360298259": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1610",
-      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
-      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
     },
     "study/101s/row/a62477ae8ab6a6bdc523@a62477ae8ab6a6bdc52390e78f5552d50e50dcad30b1633805304ec916d5741f": {
       "source": "Harrison 22e",
@@ -523264,6 +523030,258 @@
       "locator": "section: RESULTS",
       "firstSix": "The 1-year cumulative incidence of hospitalized",
       "sha256": "16cba6a3795c103322e638685173fae64092bb95c77cd803fe137eeb8a7ac158"
+    },
+    "study/101s/sentence/dd1f0e8e2c15b1ad2c5e@dd1f0e8e2c15b1ad2c5ef99ebb79f0d495523797c6a862881437f19705521d1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1611",
+      "firstSix": "However use of this classification for",
+      "sha256": "3af4e646364054d214b0d91b8b29dd728faa28da44d93f4863f64db83be4c39d"
+    },
+    "study/101s/sentence/a2ce0d0336648f933e15@a2ce0d0336648f933e150a063d7e7bdf8050195df166e02543a5382b48b466a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "As tuberculosis is usually caused by",
+      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "Tuberculosis screening can be performed using",
+          "sha256": "8296dbc4e20b8e00ea77d12e1f3d6271118bb8e3d239e46cf525046a0b6829e7"
+        }
+      ]
+    },
+    "study/101s/sentence/6132da5ebbcbf24e875c@6132da5ebbcbf24e875cb1776c5f6c4acc0105dbfcc071d8232861eb1f775480": {
+      "source": "Harrison 22e",
+      "locator": "p. 2841",
+      "firstSix": "Cardiovascular Disease The most common cause",
+      "sha256": "bdbe70209cb55973ddcbb9674370c7607fd34d147710e2f74e1d06ff0904c1e9"
+    },
+    "study/101s/sentence/54d1510d51a8b9505940@54d1510d51a8b950594046ff397162be1846f6e0833c882653df3e4eff33932c": {
+      "source": "subspecialty/2024b_key-after-appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "87א ב",
+      "sha256": "b7ec62d89e8857890e6483b16882322048bd6093759d0122f92b160ee9c77956"
+    },
+    "study/101s/sentence/22c6e7067b4fb7fc1640@22c6e7067b4fb7fc1640996e153c2ed77863dae2532a6e8974f8f532121d21cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2840",
+      "firstSix": "Neurologic manifestations are rarely a present",
+      "sha256": "a16ab1f46815a9a0b6f6ad9a739407342d6e6b515d2940c58f51edaae4569b8b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2840",
+          "firstSix": "Atlantoaxial involvement of the cervical spine",
+          "sha256": "6cf736ed5c4198ce02e9c2266f4b191a2ba9c51d6b19b06c7b05df2ed304a436"
+        }
+      ]
+    },
+    "study/101s/sentence/e7f184e4968a1b41985c@e7f184e4968a1b41985c48e940e9c43cf56183466d878941fe5ba47df3b0ab03": {
+      "source": "guidelines/PMC10291822-ACR-2022-vaccinations-RMD-guideline-Bass-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Methotrexate",
+      "firstSix": "For patients with RMD holding methotrexate",
+      "sha256": "4acf0989a8489e4e454c55fd4468611879d67d00f672c492deefab9dd2b4ead8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1619",
+          "firstSix": "Short-term discontinuation of methotrexate for 2",
+          "sha256": "3155d488f90353cb5d705357412d0638eac3785144dacfa1f013b6de9b7ca12d"
+        }
+      ]
+    },
+    "study/101s/row/407f9d53b676cf91962b@407f9d53b676cf91962baf0b2b217bdb1750fd0bb395650dc1ffc42e74305428": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Symptoms may include fever rash arthralgia",
+      "sha256": "825b9b4df98711ecfb16d042b4478fa7d60db2a0ec032ca3f3513cdddfbf196c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1621",
+          "firstSix": "Arthritis/arthralgia 60",
+          "sha256": "43a7aa9482f6f465609ff245b4a0b3ed5570d1c63ea833a8a25b57bb04a87a9e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1621",
+          "firstSix": "Rash 47",
+          "sha256": "0371a4bcece886217ecb055c8d01d5dfaf0a00d555c2de413a283e2384906bdc"
+        }
+      ]
+    },
+    "study/101s/sentence/becf94fb7e5f6abaa070@a868ff34352102c0f3ee8be1077f9a82e43d68e23ae452e707638d0a7830d5f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "The test is considered positive when",
+      "sha256": "97fe776d3e2db766e5d4a9f8c0385fcb90e21f187e3fd74d802d53b5d7b9bc46"
+    },
+    "study/101s/sentence/06d7800fe3c0571a179c@06d7800fe3c0571a179cc72fb6ddfe0ad190ff371dde923edf9767b6e8e03bfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1615",
+      "firstSix": "Age-dependent increased risk of upper GI",
+      "sha256": "0fd5369110e03982a94b374b0eb613d24c2c59b11471cef2c5284c21a4d82242",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1615",
+          "firstSix": "Nephrotoxicity COX-2 inhibitors",
+          "sha256": "60b4e6f456c9480a9be2c196434122db8a4f1a61b1d86ebdcbef2b798d6bf1d8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1062",
+          "firstSix": "Caution should be given when prescribing",
+          "sha256": "db8789a35c0a83f052deb57099cc232e8f8b7af1da7eb014d0b91da236658011"
+        }
+      ]
+    },
+    "study/101s/sentence/6d8cf388d9b223aecd18@6d8cf388d9b223aecd18d7e91ba749b2a3c4e720461f2219919185a1693e6d8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1622",
+      "firstSix": "Epidemiology Depending on the definition and",
+      "sha256": "b91100d4efd0812c2de57763a0fe27e2b5af3b97314d47781447fc813ff89839"
+    },
+    "study/101s/sentence/fe3fa5ed24477d35797c@fe3fa5ed24477d35797cbccbc7af2c1a27ea982f01b3a41e7aaf766ae7c3fd18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1621",
+      "firstSix": "Patients with LOL may be more",
+      "sha256": "d1f88f819667eef3c14999e5be6fa7e081a949fbd89b65300011e8107ec81d59"
+    },
+    "study/101s/sentence/99fe02146e9210be913e@99fe02146e9210be913e8c2a627209f3b1b514c81f9824346621dd4f1ffc4e3a": {
+      "source": "guidelines/PubMed-27785888-Shiboski-2017-ACR-EULAR-2016-Sjogren-criteria-abstract.xml",
+      "locator": "section: RESULTS",
+      "firstSix": "The final classification criteria are based",
+      "sha256": "c6c987fe348e28290b7212668972e9d19417817f0e19c80ef28ca9fe78ffb1d8"
+    },
+    "study/101s/row/a863cd09f04c3217c293@a863cd09f04c3217c29321f776cde72d251ba181fa53a4fde9b6790af067cb0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1610",
+      "firstSix": "TABLE 101-2 CLINICAL FEATURES OF OLDER",
+      "sha256": "167d38bea0f6f1bbdcce3585c8847473061570dcbd741170cf5ee10ce1a802cb"
+    },
+    "study/101s/row/f3af5d6ec9971479bd64@f3af5d6ec9971479bd642cdec600f091b8c5ae24f18b249d477e593fa12baaff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Addition of non-TNF inhibitor bDMARD or",
+      "sha256": "9e233fbf34a162536c0dc42015ef259ce330e289465709b8f8e4158690a6830c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Xeljanz-tofacitinib-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Avoid XELJANZ/XELJANZ XR in patients that",
+          "sha256": "96698567faab5367815794f1fba71f36b7957647969653fff825a3702531c122"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "Abatacept has been shown in clinical",
+          "sha256": "13eb392de54a07581ae5dfab29ba2935af84d8765a1075573fb616dc9c166a8f"
+        }
+      ]
+    },
+    "study/101s/sentence/8e3d17c07da09846fb54@8e3d17c07da09846fb54426baf8d8c7c04da6ec9c18841a84a462969830fe169": {
+      "source": "basic/2024-05/key_after_appeal.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "112ב ד",
+      "sha256": "15a1b3495777e409bba84f3b98b2fe40da4b043535b8e6982b94d3c30f46dd6a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1608",
+          "firstSix": "Anti-CCP antibodies are as sensitive 70",
+          "sha256": "d252020c17c64ee7a0cdb5ecfb81ead3b69da2fc718d4e0785e8306d3efb1596"
+        }
+      ]
+    },
+    "study/101s/sentence/3ae184f47c6aa7d44c88@3ae184f47c6aa7d44c88553f132afe285a686a22b280ea5b9396cacc87f5432a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1618",
+      "firstSix": "Judicious use of intra-articular steroid injections",
+      "sha256": "efd1fc532cb03d3a7631852b7d705868b92172729c66a23eead748943d5ab021",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2849",
+          "firstSix": "Finally if a patient exhibits one",
+          "sha256": "b2d919f444fb64e9c9e0fb1fb4283389a3fbc5c5f3494ac8c7a55e0f5522422f"
+        }
+      ]
+    },
+    "study/101s/sentence/fb58e8f19ca8b9741cc4@fb58e8f19ca8b9741cc490ff6b1b36d3a117c9a9c3f405c3ff5219b13b4e527e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2886",
+      "firstSix": "While bacterial infections are seen in",
+      "sha256": "967b71f816fac1d12490ea6496377d5f80cb56ebe0a0f9b19564f5887805b501",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2852",
+          "firstSix": "Recent studies have also found an",
+          "sha256": "93128ec5998331c7ec79e25f8540d2c573f474972f153102ca37d906f6850e5e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1615",
+          "firstSix": "Increase risk of gastrointestinal perforation OTHER",
+          "sha256": "d8f2cc871df4029d1ca6e6b99f51510e02a3377e76403d0c54fa436727f0ced9"
+        }
+      ]
+    },
+    "study/101s/sentence/038b5392e21289ab76d3@038b5392e21289ab76d36d18729c4982fe904a69739f0f1717dcb84c07a6fa75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1619",
+      "firstSix": "Instead of DMARDs the use of",
+      "sha256": "eda2fd873cca92bcc74bbdbeecf535114bdd8cedff7b0e58e6a75f120d006ae9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1619",
+          "firstSix": "Biologic therapies achieve their therapeutic effect",
+          "sha256": "004f542e47a736ddac158754be3c3caa94be96858a5fcfda490c1c2c79e66d52"
+        }
+      ]
+    },
+    "study/101s/sentence/4fed4b5aee4825775358@4fed4b5aee4825775358919462a7482f504c7d093dfa52de75719a65dc884f3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1617",
+      "firstSix": "Patients on rituximab are at risk",
+      "sha256": "b07a84125110a3a3fcce31da7c3df3cb325a3f9edf6b454c5c5fdaaeaa833828",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "Studies in recent years have also",
+          "sha256": "e118a6f0300ad68ff11270bec29e2061461e3070cf4f5c829ec220567668b657"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "Notably there have been rare isolated",
+          "sha256": "ca0ca30bb44a06bf96c4772001bf99c8ff0875c8c183e63be56e97b2e7e58956"
+        }
+      ]
+    },
+    "study/101s/sentence/f3d1fb20c98ce00d1850@f3d1fb20c98ce00d18507b8df2c6676402b71e9bc59d1ada7846541c12696a60": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Anti-IL-6 receptor agents have been associated",
+      "sha256": "4b977b5828afcb2436ff39e2b4cb14f2867a26da087e4840509e44482f3fca4c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Actemra-tocilizumab-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "2.10 5.3 Laboratory monitoring recommended due",
+          "sha256": "eaa78a28451de82393b8d3b5ae01d5305ab928b24f9f649a1ddac4ab1582d90a"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2851",
+          "firstSix": "Anti-IL-6 receptor agents have also been",
+          "sha256": "af7d9531527da5392038b6ebd24e58631345d9b1efda252594bf3125003f36ef"
+        }
+      ]
     }
   },
   "corrections": {
@@ -559481,7 +559499,7 @@
     },
     "study/101s": {
       "issue": "law-2612/s101/101s",
-      "change": "28ae6560561c17f39d3bc52e7b38a148cdd0e25e95ec1885fb79004c8ff18715"
+      "change": "4db4b44332ca86e8ebfcfde797d47f04283ef71e60d20b26b501b09e2a064a34"
     },
     "study/102s": {
       "issue": "lost-facts-2612/102s",
