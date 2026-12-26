@@ -270,7 +270,7 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 | Rapid urease test | Result in 1 hour. Sensitivity and specificity 90% to 95%. | Invasive; false negatives with acute bleeding, PPIs, antibiotics, or bismuth. |
 | Culture | High specificity; antibiotic susceptibility | Invasive; more than 7 days; low sensitivity |
 | Serology | Easy | Low sensitivity and specificity; cannot distinguish active from past infection; inaccurate in older people |
-| Stool antigen | Noninvasive, with sensitivity and specificity of 94% to 97%. Shows active infection and is used to monitor treatment. | Less acceptable to some; active bleeding lowers specificity, not sensitivity. |
+| Stool antigen | Noninvasive, with sensitivity and specificity of 94% to 97%. Shows active infection, and is used after the treatment to check the result. | Less acceptable to some; active bleeding lowers specificity, not sensitivity. |
 | Carbon-13 (13C)-urea breath test | Noninvasive; 91%–92%; shows active infection; monitoring after treatment | False negatives with PPIs, bismuth, antibiotics, or active ulcer bleeding |
 
 **Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. A noninvasive test may be used for mild or moderate chronic gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients. Stop PPIs for 2 weeks before a breath or stool antigen test; an H2-blocker or antacid may continue<span class="study-source-link"> (ACG, 2024)</span>. Avoid bismuth and antibiotics for at least 4 weeks before any test of cure<span class="study-source-link"> (ACG, 2024)</span>.
@@ -554,7 +554,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 | 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
 | ≥ 60 yr | Rapid urease sensitivity falls [<a href="?chapter=85#p1327">p. 1327</a>]. Above 60 yr, only one-third have typical ulcer pain [<a href="?chapter=85#p1326">p. 1326</a>] | — |
 | ≥ 1 month | Wait after therapy before testing for *H. pylori* cure | — |
-| ≥ 7 days | The book's triple therapy is a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice daily. Older trials used clarithromycin 250 mg. | — |
+| ≥ 7 days | The book's triple therapy is a PPI, clarithromycin 500 mg and amoxicillin 1 g, each twice daily. In older patients, clarithromycin 250 mg twice daily cured as many as 500 mg. The book therefore suggests the low dose for them. | — |
 | < 15% / < 40% | Use clarithromycin below the first level of local resistance and metronidazole below the second. | — |
 | 3 | The number needed to treat with a PPI to prevent a nonsteroidal anti-inflammatory drug (NSAID) ulcer. Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | — |
 | > 50% | Share of upper gastrointestinal bleeding (UGIB) in cirrhosis that is nonvariceal | — |

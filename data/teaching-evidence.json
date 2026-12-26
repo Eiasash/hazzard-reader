@@ -337575,12 +337575,6 @@
       "firstSix": "AAA is defined by increase in",
       "sha256": "efd45309c103764e3eecf7febb6f4a774ab19185f6ecf1eb5120a0cf30374559"
     },
-    "study/78s/row/1914df068e8f45aea8f7@7dc86940dd045b659427f2a83d225552d1870537b306e04f259555ee991c8516": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1215",
-      "firstSix": "It is generally accepted that AAAs",
-      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
-    },
     "study/78s/row/0a38091c88a527e6cf0f@e26efe3e8f3529aaf816d1dc0f48e3e9ab95f422771c1e0773f8f830cb93640d": {
       "source": "Hazzard 8e",
       "locator": "p. 1215",
@@ -338373,12 +338367,6 @@
       "firstSix": "This study identified that among men",
       "sha256": "6a8aa5b6020509ecfeb367925ccf03efc61dde68580147843f5eb3c6e5443073"
     },
-    "study/79s/sentence/ef1ed41810f9ea6d3b1b@ef1ed41810f9ea6d3b1bfac8335df29a0d7c024c63a23c5a53b9005b694f2f03": {
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
-      "locator": "section: BP Classification, Confirmation, and Measurement",
-      "firstSix": "When SBP and DBP fall into",
-      "sha256": "887e2f02697b285032fdfc691bfb54d0c6f62386c0f95336438597aae7d8eb51"
-    },
     "study/79s/sentence/68669bc8761f1a6d699c@68669bc8761f1a6d699ccde3d26e6211556b7f1aa56c86855e54edfd10f2acec": {
       "source": "Hazzard 8e",
       "locator": "p. 1222",
@@ -338607,12 +338595,6 @@
       "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
       "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
     },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@d2e74612d859ceb2031dff81c49fad56123424840f5e22ef876083792260d3c4": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "ומעלה בקשישים כדאי 2 אף על",
-      "sha256": "7fdbdef2f1125dd2be3f6379e6c7dbdb79aa2788c8d99c8936cd5e0f02940cdf"
-    },
     "study/79s/sentence/d2e74612d859ceb2031d@d2e74612d859ceb2031dff81c49fad56123424840f5e22ef876083792260d3c4": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 4",
@@ -338697,12 +338679,6 @@
       "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
       "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
     },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@6893b0436f4f11f909cc5727c8e2799533da0f41f355e14eab9ea20fd95a44b8": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
-      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
-    },
     "study/79s/row/1bf1a082cf18fc11436e@6893b0436f4f11f909cc5727c8e2799533da0f41f355e14eab9ea20fd95a44b8": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -338720,42 +338696,6 @@
       "locator": "PDF p. 3",
       "firstSix": "שכיחות יתר לחץ 100 היו מעל",
       "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@53699b6a63f4deba96c9764fd5bec5e73f160ee045afed9f3355882fcb484578": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
-      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@433713577a55c9764e8f1e01cce93dc77591ffb490b8714e0846a3748f7fc134": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
-      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@2fa863111185ac3adcf1c52e7fd22d993190b943ab741f89809a9592fc7f4a1e": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@8344609d2f0c4e53131c350fd570a63139bb67989f32d8c54e8458c3b5fb714e": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
-      "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@0ca794b63b138f57c7304658ff1bf6f1a7b206c1d32dc06b79c993a025e89f8a": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
-      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
-    },
-    "study/79s/row/5e41ef9c9f1ad4a3892a@376b34767037ddef20028cad94bf68b949ba8f4ea31c8971c2a940eff5416352": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
-      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
     },
     "study/79s/row/be41578782dffcaed562@2252e0941a862830fba2faa8702daca4c1b99b8a956497a95d79f931a2ddc24b": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
@@ -338858,12 +338798,6 @@
       "locator": "p. 1222",
       "firstSix": "First since the majority of hypertension",
       "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d"
-    },
-    "study/79s/row/664b4951e7c3e1a17648@d0d8187c6ab2d1a2fd7ea9c943529134aef11472a88905e5c8d226dab4c28a60": {
-      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
-      "locator": "section: Conclusions",
-      "firstSix": "In this analysis we found that",
-      "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
     },
     "study/79s/row/89d7f9f2ca02be702f01@288e172a4337beb2cfaf9c2dc49c7b4a7668855d0cd4e155d7ef6568ec9b77d4": {
       "source": "Hazzard 8e",
@@ -339784,24 +339718,6 @@
       "firstSix": "TABLE 85-5 TESTING FOR H PYLORI",
       "sha256": "03f7547ae26a096fbc97a1d21fac3e362d89d1fba6c324d187f7bfbbbb566c1f"
     },
-    "study/85s/row/e3069143a9d994bd0634@6081a4b46b9d9c60b9264a0f8864886135f32a76228158bc45d5f685465be88a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
-    "study/85s/row/e3069143a9d994bd0634@3edf6985ce6d4a06abf50953964c0efafb705a7d3c56d027d094ceed49f37714": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
-    "study/85s/row/e3069143a9d994bd0634@12102c3fe4f8ea56dc133820a53a337cf79f35459ebe82eecb9c6d2f1a932e2f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "TEST PROS LIMITS H pylori stool",
-      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
-    },
     "study/85s/row/b2668329031852e6de13@ad6e0fedd10ec44f250724123b5e242a57f66fda9e37fdbd3f2d014263455a02": {
       "source": "Hazzard 8e",
       "locator": "p. 1317",
@@ -339868,18 +339784,6 @@
       "locator": "p. 1329",
       "firstSix": "NSAID-related PUD Drug Treatment NSAID or",
       "sha256": "5f3093651a170256295aeafb9a78ca097453e0546628e95640827ed09535c6ac"
-    },
-    "study/85s/row/67c1768e3d390603af63@cfb0d88d943d2273d8da5c25bce5f93f92e16e0786a517c04ee40605f1eb022a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "Management Eradication of H pylori infection",
-      "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
-    },
-    "study/85s/row/67c1768e3d390603af63@1ae20551db0d5ea1febd6870b056b64fc5e9d16fea3bc6bbc4d551eac4dba20d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1328",
-      "firstSix": "Since aging may modify the pharmacokinetic",
-      "sha256": "35fb7bff22776af25393bf44dd7600953d81dd1b6850cbf4885198d69f51d54b"
     },
     "study/85s/row/65cf47df503ba7c1d76a@2e06a03d9b49e94b0fb93f2872ee30297206004ca30fd5b7846aa9316a70d04e": {
       "source": "Hazzard 8e",
@@ -340169,12 +340073,6 @@
       "firstSix": "In multivariate analysis persons 65 years",
       "sha256": "e89b7f7dfaac7ae1132ee195e4462dda969e4745645b7189e3cdb831410415df"
     },
-    "study/92s/sentence/ce3b5d32a6bf4e994aa1@ce3b5d32a6bf4e994aa1170c6c573376527a54d46184f3fd0c3e9cdac6855893": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1444",
-      "firstSix": "A severe rash early in the",
-      "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3"
-    },
     "study/92s/sentence/7b097fcee7efb85cb0ec@7b097fcee7efb85cb0ece2b381a695620ec28a2b478dd1c9b73a432bb9859be0": {
       "source": "Hazzard 8e",
       "locator": "p. 1445",
@@ -340270,12 +340168,6 @@
       "locator": "p. 1448",
       "firstSix": "OS was significantly longer in the",
       "sha256": "d00fad12623b080aa3fb3ebeee2eb3839f895c290ba6c41cabfca1c8c92b3fab"
-    },
-    "study/92s/sentence/784e8bedca74cb85169a@784e8bedca74cb85169aba518f1543708abc94ead8b0fa231b6cbe558c797ff0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1449",
-      "firstSix": "In a separate study at the",
-      "sha256": "624893864dceaadf39174dab92b3901335069d64d57ad23da4b90db6102c2c95"
     },
     "study/92s/sentence/0db6db3ba94e61862903@0db6db3ba94e6186290315b0072a9985e5b5f1f8b6f06a80e8d22b4c9ca1c1c6": {
       "source": "Hazzard 8e",
@@ -340720,12 +340612,6 @@
       "locator": "p. 1512",
       "firstSix": "Older adults presenting with an acute",
       "sha256": "d989a55cf3194fbdea54d4a9c9dfbe4d8a7ab5f668f10f33476780eb14c1e64a"
-    },
-    "study/96s/sentence/e8d8f745f2ecebbbeaf1@e8d8f745f2ecebbbeaf19213341ed8ef6639c0f326c5058825cab167cd7f3458": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
     },
     "study/96s/sentence/006c36465318d56e579a@006c36465318d56e579aed89a7b30c57f266266b73df724ea2e9ca1c7a0007b4": {
       "source": "Hazzard 8e",
@@ -341249,12 +341135,6 @@
       "firstSix": "Recent surgery and/or trauma 2",
       "sha256": "f03558377a5537b93fe505abb26c3eda0a8b7e03bdee8f46d4a023ed1ad54450"
     },
-    "study/96s/row/bd77fa2fe841b95c7d1a@7a985cb1565784ecdb56009985a0e7a9506cf7e6bfa4661a1a2bdca868070253": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1514",
-      "firstSix": "The diagnosis of HIT can be",
-      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
-    },
     "study/96s/row/9994047930c3a2ddaf98@65c0fd9e933b61bed2d87033f003f502124d225d69c48eb04f3aa8586bf9b152": {
       "source": "Hazzard 8e",
       "locator": "p. 1514",
@@ -341668,12 +341548,6 @@
       "locator": "section: זכאות לשיקום ריאות",
       "firstSix": "הזכאות לשיקום ריאות בישראל היא עבור",
       "sha256": "1730f35397ffe5b5e47116207de6116d435247e9c10c85f3af1995037c4e8fe2"
-    },
-    "study/80s/sentence/111ce47ac08a30067d03@111ce47ac08a30067d033bf2698309baa63fd74c4af6eb37b87a007a5ffe2206": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1230",
-      "firstSix": "Accumulated injuries lead to an accelerated",
-      "sha256": "3d5f330ffb9828588c0170a8c69601833eaf498dff615f414b67093b7d9dbb5e"
     },
     "study/80s/sentence/c2e0d4f1c974d0cfe9f4@c2e0d4f1c974d0cfe9f4f3a11ed18edcb268866921b0ff3dca1830a8b4a83768": {
       "source": "Hazzard 8e",
@@ -342474,30 +342348,6 @@
       "firstSix": "The presence of underlying chronic kidney",
       "sha256": "7d7ea60462512204edc2353d253c7afec1918352276ca8f986e5e73adfc1b473"
     },
-    "study/90s/row/fefc1489a43c557056c2@143f608798c0f877ce9432651d9d9b8858efaa3d7de19fd3c4ac8c5ddaeaa5fa": {
-      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
-      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
-    },
-    "study/90s/row/fefc1489a43c557056c2@c3c25056d6e29598c9f080b4f0517c88a18abd802e01fd9af5389529318c1679": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "In addition bisphosphonate use is rarely",
-      "sha256": "9e491180d6a491eebab57d1555d3d282d56dccb946c09c0b2a02eae87923392f"
-    },
-    "study/90s/row/fefc1489a43c557056c2@fe36b200c8e1df502168ba1e1ae3072d342ff4b1bc6d0af6ff3493cdc5f5e004": {
-      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
-      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
-    },
-    "study/90s/row/fefc1489a43c557056c2@e0c0f0d4154e0eb031790d31ef531aa252542b305fd1ba0cddc8f0dc2fd61e0d": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Avoid invasive dental procedures during treatment",
-      "sha256": "7cd1991a86a7ecb67c2d8a4ce7ac90aec3eb7c8d38a6d40fc6f5bffb493f252f"
-    },
     "study/90s/row/838f0dab18814ba581a5@cf3ea85d5e3d9bc7f5cc21f042b1efe2620ff4735a9145777dbd73e6cd59230e": {
       "source": "Hazzard 8e",
       "locator": "p. 1412",
@@ -342599,30 +342449,6 @@
       "locator": "PDF p. 16",
       "firstSix": "Life stage group Calcium IOM/BHOF mg/day",
       "sha256": "bd4d3bcba49256927b9cfc8a7c0d4822cd463921bdc184245e3b52bd1466fc1d"
-    },
-    "study/90s/row/6b7b466456692ded0e8f@d3f9344df6dde0c048406ec80f9259b19330c504b0a529ac24d62697fb79b812": {
-      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "An increased risk of hypocalcemia has",
-      "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
-    },
-    "study/90s/row/6b7b466456692ded0e8f@6aad479069e7230fef6515bdfabfeb2d16daf6afe13b6de8a831c87ee11d4289": {
-      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "Zoledronic acid injection treatment is not",
-      "sha256": "561c74c9bfdca4ab885520a9b56d3cc124e6ecae1bb425d1e5d258b2d25bbf81"
-    },
-    "study/90s/row/6b7b466456692ded0e8f@06a0e67ac6e6bc463b9c40093b8402c84e2f36f3f0cc68fb65a1dacf8ea3dfae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Intravenous zoledronic acid is generally well",
-      "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
-    },
-    "study/90s/row/6b7b466456692ded0e8f@e259b35b337bd5bf2dcfa3e2cc73125f5389fae205bcbf8f092341b20092893d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab can be administered as a",
-      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd"
     },
     "study/90s/row/17b5654059db55537fec@a7e81533b46a00dffa29a258ce5a693031e296a37f0cd014d64a6a023deabb08": {
       "source": "Hazzard 8e",
@@ -344370,18 +344196,6 @@
       "firstSix": "Cholinergic deficits are much more severe",
       "sha256": "0173a6e1fe4ff2f34e39d3cc8951269b7fa12b631657ac7209577568a1909a48"
     },
-    "study/56s/sentence/0e0ff0d5c259134567d5@0e0ff0d5c259134567d5c1eafc722d8d54c9bffdb683f3f01240bb261f299854": {
-      "source": "Hazzard 8e",
-      "locator": "p. 842",
-      "firstSix": "Particularly striking is a reduced ability",
-      "sha256": "faceb944285d22390f7effe4d1a9e4490ce2c16a402bf074ff9c65ec8336d69d"
-    },
-    "study/56s/sentence/2d19f8301308470fa34e@2d19f8301308470fa34ed6912bd6e798052ae39c985418b31db1a1e94c5ee01c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 843",
-      "firstSix": "Increased levels of glucocorticoids including those",
-      "sha256": "492ad9ba4ead6be65c4fea3573ab91379b95e47f334089acedd9e59c1efb0b16"
-    },
     "study/56s/sentence/d85a80fea9b961b29126@d85a80fea9b961b291266a6df145af983e0ddb51b2ad5b508a118f57e6adaf70": {
       "source": "Hazzard 8e",
       "locator": "p. 843",
@@ -345755,6 +345569,228 @@
       "locator": "p. 1639",
       "firstSix": "Those patients with high self-reported health",
       "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
+    },
+    "study/79s/sentence/55b46423243097f6aed4@55b46423243097f6aed4d8f66f43c14b3b087f0e42aad3465dc482255813ed3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "A final fifth point concerning blood",
+      "sha256": "b161d1ecb7c95b790c126949164da65bf011c929aaad57e8104ac77c78694220"
+    },
+    "study/79s/sentence/5b37b6bb7c530e4d25d1@5b37b6bb7c530e4d25d14494ffef98c5e81a739723fb1087a75eada9d97ffbe9": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@b88fa29015bf203872f9815cdabf0feddc6fb5e586057fa843fedb1789406c90": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@d2e74612d859ceb2031dff81c49fad56123424840f5e22ef876083792260d3c4": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "ומעלה בקשישים כדאי 2 אף על",
+      "sha256": "7fdbdef2f1125dd2be3f6379e6c7dbdb79aa2788c8d99c8936cd5e0f02940cdf"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@6893b0436f4f11f909cc5727c8e2799533da0f41f355e14eab9ea20fd95a44b8": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@53699b6a63f4deba96c9764fd5bec5e73f160ee045afed9f3355882fcb484578": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "כמו כן מומלצת בדיקת לחץ שעות.24",
+      "sha256": "febd2b72ecf4043f828f1f2df2d55a175242056a191d41d5c0b526096b0b3fc7"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@433713577a55c9764e8f1e01cce93dc77591ffb490b8714e0846a3748f7fc134": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "לכן ערך המדידה במרפאה המצריך התחלת",
+      "sha256": "04ab8c3092fea6b448370e2c3635d5c1f3b7825fc18c56ee21a61d90d464d524"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@8344609d2f0c4e53131c350fd570a63139bb67989f32d8c54e8458c3b5fb714e": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לעומת זאת במטופלים במצב אובדן79 65",
+      "sha256": "fe640167994df926e08a6c79bf9352b657ba1a0e181f55da2fc764f0987944a1"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@0ca794b63b138f57c7304658ff1bf6f1a7b206c1d32dc06b79c993a025e89f8a": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "בהמשך ואם הטיפול נסבל ניתן אף",
+      "sha256": "0fce9cf962805ef799a4e91a38b6ef9332936b75e51c9dbd3aa4b342fa35779f"
+    },
+    "study/79s/row/3ca2ae813a99bf791faa@376b34767037ddef20028cad94bf68b949ba8f4ea31c8971c2a940eff5416352": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
+      "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/row/2fd7f53d9aa95a0b1138@b6897001c4b18015285543ba17ba694b8e69e2905fd88939e96a97b2420b8972": {
+      "source": "guidelines/PMC9086939-Chen-2022-JAMAIntMed-time-to-clinical-benefit-intensive-BP-lowering-60-plus-fulltext.xml",
+      "locator": "section: Conclusions",
+      "firstSix": "In this analysis we found that",
+      "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
+    },
+    "study/80s/sentence/5ac34525f2ea5aff95c3@5ac34525f2ea5aff95c327d555ce765f82a4503cde63e1961a66ba408141f810": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1230",
+      "firstSix": "Accumulated injuries lead to an accelerated",
+      "sha256": "3d5f330ffb9828588c0170a8c69601833eaf498dff615f414b67093b7d9dbb5e"
+    },
+    "study/90s/row/1f84d08a297136a04653@143f608798c0f877ce9432651d9d9b8858efaa3d7de19fd3c4ac8c5ddaeaa5fa": {
+      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
+      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
+    },
+    "study/90s/row/1f84d08a297136a04653@ec4424b6ef2fc8d236f9255b38dff949bcb5f866c3349bcb057dbd439e65457c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "In addition bisphosphonate use is rarely",
+      "sha256": "9e491180d6a491eebab57d1555d3d282d56dccb946c09c0b2a02eae87923392f"
+    },
+    "study/90s/row/1f84d08a297136a04653@fe36b200c8e1df502168ba1e1ae3072d342ff4b1bc6d0af6ff3493cdc5f5e004": {
+      "source": "guidelines/PubMed-21353695-Fizazi-2011-denosumab-vs-zoledronic-acid-CRPC-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "Osteonecrosis of the jaw occurred infrequently",
+      "sha256": "fc5a8ffe6f97961d336824e32dd185a4a30e3a00476f6e9170963d845f632e24"
+    },
+    "study/90s/row/1f84d08a297136a04653@e0c0f0d4154e0eb031790d31ef531aa252542b305fd1ba0cddc8f0dc2fd61e0d": {
+      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Avoid invasive dental procedures during treatment",
+      "sha256": "7cd1991a86a7ecb67c2d8a4ce7ac90aec3eb7c8d38a6d40fc6f5bffb493f252f"
+    },
+    "study/90s/row/d16d363478e304a0e3e6@d3f9344df6dde0c048406ec80f9259b19330c504b0a529ac24d62697fb79b812": {
+      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "An increased risk of hypocalcemia has",
+      "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb"
+    },
+    "study/90s/row/d16d363478e304a0e3e6@53d3d297b6e2d9ae2ab6e9a2fb70b16e922c2a962d029f6993a62f95a440ff5c": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Zoledronic acid injection treatment is not",
+      "sha256": "561c74c9bfdca4ab885520a9b56d3cc124e6ecae1bb425d1e5d258b2d25bbf81"
+    },
+    "study/90s/row/d16d363478e304a0e3e6@06a0e67ac6e6bc463b9c40093b8402c84e2f36f3f0cc68fb65a1dacf8ea3dfae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Intravenous zoledronic acid is generally well",
+      "sha256": "8003cc173b7644ba69a255a8a617666ab683007dd8f592274b12936bb4774789"
+    },
+    "study/90s/row/d16d363478e304a0e3e6@e259b35b337bd5bf2dcfa3e2cc73125f5389fae205bcbf8f092341b20092893d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Denosumab can be administered as a",
+      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd"
+    },
+    "study/92s/sentence/8865f5aa07d6532dd7f2@8865f5aa07d6532dd7f2db40a5f245b34b4cf75cf414ee1954b63b551f47e1c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1444",
+      "firstSix": "A severe rash early in the",
+      "sha256": "34b3a218b13d8d3dd72004005b03b7bc2552012d2d79bb232646efa9ca727ee3"
+    },
+    "study/92s/sentence/5bb7b45e9d27d13c680a@5bb7b45e9d27d13c680a07b5b407780f84d97cc3f9cdadb116b79f9b88e01987": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Although survival at 30 days did",
+      "sha256": "f75bc2e2b2cdd6fd36e17ab30bb1a43a676c7c49d181b4f16949575d40cf7b58"
+    },
+    "study/96s/sentence/9713e6a275c5aa932df0@9713e6a275c5aa932df0504c53d4df0938b5baf18c02c0c2820ad4b282de4c72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/96s/sentence/46b8034287933dfaad8c@46b8034287933dfaad8c6cf96a3ecbdac4eade4235c35cb726f732c0e415bfc6": {
+      "source": "Harrison 22e",
+      "locator": "p. 931",
+      "firstSix": "The results are expressed in Bethesda",
+      "sha256": "2d056b87345f1c73c4a677d07d0c8e229181d66fa10214bf5189e7c5eb251ac8"
+    },
+    "study/96s/sentence/c101c045c20554055d96@c101c045c20554055d969e9d84ee5e7e2019e52fc18c837cf115e2c1260419e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "Treatment of acquired inhibitors of coagulation",
+      "sha256": "38607ffa8d02eea7793c026ab6a5561a50af25f99b1466ba21a1a8410fb76f8b"
+    },
+    "study/96s/sentence/32b9aee7e570c3dda4a4@32b9aee7e570c3dda4a4047f89e0bad6d8d697d637c1df290c1184f39ef4366d": {
+      "source": "Harrison 22e",
+      "locator": "p. 936",
+      "firstSix": "The use of activated bypass products",
+      "sha256": "0c85716f34cb51670fab87e3f746ef4ef4f60ca4ea24fec9242b9d5d86f9b71e"
+    },
+    "study/96s/row/8cfb3dc92c15048fd8ce@78446bcc77db52c7470a6f9de3453980e8c592709b892a995748a9eb772c0a26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1514",
+      "firstSix": "The diagnosis of HIT can be",
+      "sha256": "d782bcad671dd3a17bf680e145a4fe0c614cdc223e9e169bf62ca834f4c1397b"
+    },
+    "study/56s/sentence/98b3ea19dc0688065282@98b3ea19dc0688065282da024be1c09c720e903e5adfaa4505b3aa684126959e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 842",
+      "firstSix": "Particularly striking is a reduced ability",
+      "sha256": "faceb944285d22390f7effe4d1a9e4490ce2c16a402bf074ff9c65ec8336d69d"
+    },
+    "study/56s/sentence/e5f67c529efaa425d4b3@e5f67c529efaa425d4b32a8a52c192775458be0ef0fecefbbc41fdf7c65675c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 843",
+      "firstSix": "Increased levels of glucocorticoids including those",
+      "sha256": "492ad9ba4ead6be65c4fea3573ab91379b95e47f334089acedd9e59c1efb0b16"
+    },
+    "study/78s/row/6c72cb936cc92cee76f5@7dc86940dd045b659427f2a83d225552d1870537b306e04f259555ee991c8516": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "It is generally accepted that AAAs",
+      "sha256": "c4c2d30ba5e1f3e995f462399a8fe5dcd1762deea0a38e192783e80f2d199642"
+    },
+    "study/78s/row/6c72cb936cc92cee76f5@e7f9020ca9fe12e3ccedf95adce8273b5783a92b7cd828db2c8d78954b7332c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1215",
+      "firstSix": "Any symptoms potentially related to the",
+      "sha256": "63d4c26892c6dfc51fcd61b3d1c093fd0dbb6ba0e87ab6db59954b1142cb8802"
+    },
+    "study/85s/row/dbee94155968334c2f73@6081a4b46b9d9c60b9264a0f8864886135f32a76228158bc45d5f685465be88a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "TEST PROS LIMITS H pylori stool",
+      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
+    },
+    "study/85s/row/dbee94155968334c2f73@8533288757fcec5699cf882f5558719ddfdd2c15158d526853de51d3c74f4812": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "TEST PROS LIMITS H pylori stool",
+      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
+    },
+    "study/85s/row/dbee94155968334c2f73@12102c3fe4f8ea56dc133820a53a337cf79f35459ebe82eecb9c6d2f1a932e2f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "TEST PROS LIMITS H pylori stool",
+      "sha256": "208fd653c30ba4ef72e46bee075dd78e5b2e5b0f42cfc7bc6a85b03bbcd9a54c"
+    },
+    "study/85s/row/791b13da0afd49469537@cfb0d88d943d2273d8da5c25bce5f93f92e16e0786a517c04ee40605f1eb022a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Management Eradication of H pylori infection",
+      "sha256": "d1f5e561d58ecab3f231581a2330e62ba6cf8a454a9dcd1cd8d55bdfa84e182b"
+    },
+    "study/85s/row/791b13da0afd49469537@f0617f717a79f87ed12e8dcc14bd329d53cb8c151998c1ac07baff5971b8b90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "Results demonstrated no significant differences in",
+      "sha256": "bd9c148a1550a8f98d1836466d0d942f9aab310b4b0fc8946932f7bbfa347f48"
+    },
+    "study/85s/row/791b13da0afd49469537@1612687535abd61a4ccb9012a4af0410d4ea738ac6536a5ac35e56db0ae89856": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1328",
+      "firstSix": "All these findings suggest that in",
+      "sha256": "fb31ae39cac2edb8b3235fef9ed757ac503025fd65dde5985694729ac055a49c"
     },
     "study/46s/sentence/1e591149f55681dd2448@1e591149f55681dd2448ae37af7eaa372995a169fa32ce5b80b8b0bf1e7fc43c": {
       "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
@@ -378727,8 +378763,8 @@
       "change": "738467241e8d8890be30e4536864b8d4b2895a068b8e5e1535230ffd1bee9bec"
     },
     "study/56s": {
-      "issue": "prose-2512/s2/56s",
-      "change": "edeba14ae982e6892be375c67073bb429d55fe9ccbcaf91882d40ce52dc7905f"
+      "issue": "prose-2512/s20/56s",
+      "change": "656568a6e547e39b208efd386f2df1eaeb1237bc3db1d3ac454f658e1d0d5631"
     },
     "study/57s": {
       "issue": "prose-2512/s5/57s",
@@ -378823,20 +378859,20 @@
       "change": "bb83e59fb219ceb08b63619db71fca246e059bf6a47d2f0b2fded460eca45d7c"
     },
     "study/78s": {
-      "issue": "prose-2512/s4/78s",
-      "change": "7f0633918d0fa94270b1306ac02ab699fcf6c1ab851eca48641a8af92cb7f51e"
+      "issue": "prose-2512/s20/78s",
+      "change": "a5ef381700bbfe108e8bc1fd3b4ad1fa267c7eac3ae8d375deba613fc72a9575"
     },
     "study/79s": {
-      "issue": "prose-2512/s3/79s",
-      "change": "3d6f6aec940fa2a15b8485b51cce066926105030dc765457117b394d18c74151"
+      "issue": "prose-2512/s20/79s",
+      "change": "e8d9db94b2beaa9045adfbc6b9a2e01a56f3f8cebffa8c98e6c63424aaf792f9"
     },
     "study/7s": {
       "change": "6650e9c8fe5bbbb4b37838437973104a2a2c8eb061698f87c6dea7cb9f77ed99",
       "issue": "caveats-2512/s9/7s"
     },
     "study/80s": {
-      "issue": "prose-2512/s2/80s",
-      "change": "0cf356e2151f97ee5e658a14fcb4250600e51fd086976abf849ce17409302ca5"
+      "issue": "prose-2512/s20/80s",
+      "change": "b0e02a5eb8cda012be681739fd0504f7414ce7bc128f25b135be588da8355c4d"
     },
     "study/81s": {
       "issue": "prose-2512/s6/81s",
@@ -378855,8 +378891,8 @@
       "change": "564b87b75626279881fd3fd3a396ff0f0ad571d2a823beb931df9918d0a53c7a"
     },
     "study/85s": {
-      "issue": "prose-2512/s3/85s",
-      "change": "b7cf9d191d28d5e550f5104c9508cd330d6ef110158413378b8247fba4a5c79f"
+      "issue": "prose-2512/s20/85s",
+      "change": "fe9d64f8336e498027a8d45d637704f77217593da766dd5bca15279628094c58"
     },
     "study/86s": {
       "issue": "onefact-2512",
@@ -378879,16 +378915,16 @@
       "change": "fad2261388e4df67bf86421175b05b54f26e80bc8c89ccad6979c31b3ae57827"
     },
     "study/90s": {
-      "issue": "prose-2512/s2/90s",
-      "change": "27a412a6bc89cee59c9ffd1bfe48cf89dc06af289150754259b29ffb20d33258"
+      "issue": "prose-2512/s20/90s",
+      "change": "c6d8f452133ed6763543bcc2b0bd12377ce3fc5607ee589ceb23f65a2068c6ed"
     },
     "study/91s": {
       "change": "a390fecd3a22f3a62354d201cdf22cc024a52cfdc396f6a69576379c6ae4868f",
       "issue": "caveats-2512/s2/91s"
     },
     "study/92s": {
-      "issue": "prose-2512/s3/92s",
-      "change": "61724b254253ccb40764c325a76663b1080502c0fbcfd614c8c7f00fd97c1f62"
+      "issue": "prose-2512/s20/92s",
+      "change": "968c6d1e56faaac2531034513fb2fbff497aef74a80f5b0f492855c82f77c06e"
     },
     "study/93s": {
       "issue": "prose-2512/s15/93s",
@@ -378903,8 +378939,8 @@
       "change": "06f6fe8907c69d7308f64617b57bd7e8b4c5063d89182c86aab21667350accac"
     },
     "study/96s": {
-      "issue": "prose-2512/s2/96s",
-      "change": "30ef9b1e80e34dd1e1a04d04395b2ff7558bcb9cc1bffc0f646b137683f9306f"
+      "issue": "prose-2512/s20/96s",
+      "change": "7606829e9b265cbde93e1ef594bb37262fb98c97e5ca3a7f7db2892e388ddfa1"
     },
     "study/97s": {
       "issue": "prose-2512/s10/97s",

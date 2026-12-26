@@ -319,7 +319,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | >80 yr (ESVS ≥70 yr) | Prefer CEA over transfemoral carotid stenting (CAS) | — |
 | Under 3% and under 6% | The accepted 30-day risk of stroke or death after CEA is under 3% without symptoms and under 6% with symptoms. | — |
 | Over 3 cm | In men, an aorta this wide is generally called an abdominal aortic aneurysm (AAA). | — |
-| Over 5.5 cm, or 5 cm in women | At this size the yearly risk of rupture is high enough to repair an AAA electively in a good-risk patient. | — |
+| Over 5.5 cm, or 5 cm in women | At this size the yearly risk of rupture is high enough to repair an AAA electively in a good-risk patient. Any symptom that may come from the aneurysm calls for a new scan, because it may be growing fast. | — |
 | Over 0.5 cm in 6 months | An AAA that grows this fast should also be repaired. | — |
 | Every 3 years, 12 months or 6 months | Image an AAA of 3.0 to 3.9 cm every 3 years, one of 4.0 to 4.9 cm every 12 months, and one of 5.0 to 5.4 cm every 6 months. In women the 6-month interval starts at 4.5 cm<span class="study-source-link"> (American aortic guideline, 2022)</span>. | — |
 | 1 month, then once a year | After endovascular repair, do CT at 1 month and then duplex every year if there is no endoleak and the sac has not grown<span class="study-source-link"> (American aortic guideline, 2022)</span>. | — |
