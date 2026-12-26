@@ -119,22 +119,31 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 
 ## Which dementia is it: what came first
 
-**From first trouble to diagnosis**
+**Thinking or behavior first**
 
-| What came first | Think of | Remember |
-|---|---|---|
-| **Disinhibited (rude) or apathetic, craves sweets** | Behavioral variant frontotemporal dementia | The frontotemporal group starts gradually, usually in the late 50s to early 60s.<br>Early executive loss sparing memory and visuospatial skills fairly well.<br>**Exam:** **tau**, found in almost half of the group. |
-| **Labored or ungrammatical speech** | Nonfluent aphasia | Often with apraxia of speech.<br>He understands simple but not complex sentences.<br>Usually **tau**.<br>**Exam:** **tau** was credited, and on appeal also "14-3-3 protein deposits". In the book, 14-3-3 in spinal fluid helps to diagnose prion disease. |
-| **Fluent speech, words without meaning** | Semantic aphasia | He no longer knows what objects are, but repeats well.<br>Often **TDP-43**. |
-| **Pauses to find words** | Logopenic aphasia | He knows objects, and his grammar usually holds.<br>He repeats single words but not sentences, probably because short-term memory is weak.<br>Usually **Alzheimer disease**. |
-| **One stiff, clumsy, jerking hand** | Corticobasal syndrome | Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia, slowly progressive.<br>Tremor, lost coordination or slow word finding may join. Memory usually holds early.<br>Usually **tau**. Alzheimer disease in up to 30% of some series<span class="study-source-link"> (Harrison 22e, p. 3488)</span>. |
-| **Early falls, slow, apathetic** | Progressive supranuclear palsy | The key sign, **vertical gaze palsy**, may be absent early.<br>Often mistaken for Parkinson disease.<br>**Tau**. |
-| **Changed behavior, wasted twitching muscles** | Frontotemporal dementia with motor neuron disease | Reflexes may be abnormal. He may choke, or laugh and cry without control.<br>Death typically comes 3 to 5 years after symptoms begin. |
-| **Failing within weeks to months** | Prion disease | See below. |
-| **Gait and bladder trouble** | Normal pressure hydrocephalus | The ventricles are large. |
-| **Good and bad days, sees people** | [Dementia with Lewy bodies](?chapter=63s&focus=full) | He may act out his dreams.<br>**Alpha-synuclein**, as in Parkinson disease dementia. |
-| **Slow, poor at planning** | Vascular dementia | The scan shows vascular disease. |
-| **Forgets recent events** | [Alzheimer disease](?chapter=59s&focus=full) | It worsens gradually.<br>**Amyloid with tau**. |
+| What came first | Think of |
+|---|---|
+| Forgets recent events | **[Alzheimer disease](?chapter=59s&focus=full)**<br>It worsens gradually. **Amyloid with tau**. |
+| Slow, poor at planning | **Vascular dementia**<br>The scan shows vascular disease. |
+| Good and bad days, sees people | **[Dementia with Lewy bodies](?chapter=63s&focus=full)**<br>He may act out his dreams. **Alpha-synuclein**, as in Parkinson disease dementia. |
+| Disinhibited (rude) or apathetic, craves sweets | **Behavioral variant frontotemporal dementia**<br>The frontotemporal group starts gradually, usually in the late 50s to early 60s. Early executive loss sparing memory and visuospatial skills fairly well.<br>**Exam:** **tau**, found in almost half of the group. |
+| Failing within weeks to months | **Prion disease**<br>See below. |
+
+**Speech or movement first**
+
+| What came first | Think of |
+|---|---|
+| Labored or ungrammatical speech | **Nonfluent aphasia**<br>Often with apraxia of speech. He understands simple but not complex sentences. Usually **tau**. |
+| Fluent speech, words without meaning | **Semantic aphasia**<br>He no longer knows what objects are, but repeats well. Often **TDP-43**. |
+| Pauses to find words | **Logopenic aphasia**<br>He knows objects, and his grammar usually holds. He repeats single words but not sentences, probably because short-term memory is weak. Usually **Alzheimer disease**. |
+| One stiff, clumsy, jerking hand | **Corticobasal syndrome**<br>Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia, slowly progressive. Tremor, lost coordination or slow word finding may join. Memory usually holds early. Usually **tau**. |
+| Early falls, slow, apathetic | **Progressive supranuclear palsy**<br>The key sign, **vertical gaze palsy**, may be absent early. Often mistaken for Parkinson disease. **Tau**. |
+| Gait and bladder trouble | **Normal pressure hydrocephalus**<br>The ventricles are large. |
+| Changed behavior, wasted twitching muscles | **Frontotemporal dementia with motor neuron disease**<br>Reflexes may be abnormal. He may choke, or laugh and cry without control. Death typically comes 3 to 5 years after symptoms begin. |
+
+**Exam:** for nonfluent aphasia **tau** was credited, and on appeal also "14-3-3 protein deposits". In the book, 14-3-3 in spinal fluid helps to diagnose prion disease.
+
+Corticobasal syndrome is Alzheimer disease in up to 30% of some series<span class="study-source-link"> (Harrison 22e, p. 3488)</span>.
 
 In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family. Three of six features make it **possible**. Functional decline with frontal or temporal atrophy makes it **probable**.
 
