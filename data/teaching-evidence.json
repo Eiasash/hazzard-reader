@@ -487508,20 +487508,6 @@
         }
       ]
     },
-    "study/104s/sentence/6a5257c350a5b754d545@6a5257c350a5b754d545fd9a7e28c361e91f2a33a640bff392458566ba37bb39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1674",
-      "firstSix": "The highest cure rates are achieved",
-      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1067",
-          "firstSix": "Implant retention offers a good chance",
-          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
-        }
-      ]
-    },
     "study/104s/sentence/8ed1617e681ea3c72834@8ed1617e681ea3c728348df10ae9f7c28c311683bc0f251cf174ea2cd3134a3c": {
       "source": "Harrison 22e",
       "locator": "p. 1045",
@@ -487886,26 +487872,6 @@
       "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
       "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
-    "study/104s/sentence/f6aab7c4a6ab28a64f7f@e9db96ed49f8c47794bfabd5db3a1b1b7a30b8f78544e6d3636085146d39563d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1676",
-      "firstSix": "In both 18F-FDG-PET/CT and temporal artery",
-      "sha256": "1c05038dc6b35c60026e183c120048b446e44eb3fbe75c482eda53f5875af7f3",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1676",
-          "firstSix": "This is particularly important in older",
-          "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 153",
-          "firstSix": "18F-FDG-PET/CT may be confounded in vasculitis",
-          "sha256": "f1736aab1745d2324d3455e9c44be5f6f3dce93d55ae93e85796dfb43365ab01"
-        }
-      ]
-    },
     "study/104s/sentence/fdd97926f72b97b71782@fdd97926f72b97b71782626380df963e81f6f4a2e36d6c5ee7af8601f2582f1d": {
       "source": "Harrison 22e",
       "locator": "p. 1055",
@@ -488150,26 +488116,6 @@
       "firstSix": "Further such pathogens are commonly the",
       "sha256": "d024a7b988fe198cc3df1e76f1ae629d5fd83353883f5c797143f9820414271c"
     },
-    "study/104s/sentence/df8a95e7972e46d65057@df8a95e7972e46d65057465c5f7c8bb495278856f43d52f6ae9d20cbe3b81ae1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1066",
-      "firstSix": "For therapeutic decision-making see below it",
-      "sha256": "990077a0cbcf98bdc66340f3fc813f6b5b307898181dc3f01b1ca78f446ef108",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1674",
-          "firstSix": "Cure may be difficult with the",
-          "sha256": "603f0f4590dd247515a9477e6d7cede0ec1bd5935105a07513622bae971a92e1"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1674",
-          "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-          "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
-        }
-      ]
-    },
     "study/104s/sentence/a66e5565946ab4528b3d@a66e5565946ab4528b3d93a4d7337bef23e75a8371ec27943ac9c3372fe5ab8a": {
       "source": "basic/2023/questions.pdf",
       "locator": "PDF p. 36",
@@ -488317,20 +488263,6 @@
           "locator": "p. 1710",
           "firstSix": "TABLE 222-3 Treatment of Mucocutaneous Candidal",
           "sha256": "84c9327f44fcfe455e5a61850f980e091374db4ee4e8d0263af5abd43b73a5ab"
-        }
-      ]
-    },
-    "study/104s/sentence/55d08db2c12e63ebbba0@55d08db2c12e63ebbba0c41a6b288a0b4529c72dc628ddb83d135156a288ebd6": {
-      "source": "Harrison 22e",
-      "locator": "p. 153",
-      "firstSix": "However temporal artery biopsy is still",
-      "sha256": "613fdebac9acc64cd764048285a73d966f15f4714ab8b3088ac87228a7e4a08b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 153",
-          "firstSix": "Giant cell arteritis often involves large",
-          "sha256": "66be0562b155e7512b8fbc8c2b75fff2c4089dd800f2e7c6e665bb8fa254edeb"
         }
       ]
     },
@@ -488651,20 +488583,6 @@
       "locator": "p. 1671",
       "firstSix": "Culture stewardship using preset criteria to",
       "sha256": "40a7a071d9de5520dd7823a31e1df376a4973f028c0fc681d3fb144ed2f37051"
-    },
-    "study/104s/sentence/b597e3932d88b8939e07@b597e3932d88b8939e074d6e78a497b873d1bebb8ad7cf6e787765a8d7abda2d": {
-      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-      "locator": "section: Recommendations",
-      "firstSix": "In older patients with functional and/or",
-      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98",
-      "also": [
-        {
-          "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
-          "locator": "section: Recommendations",
-          "firstSix": "In older patients with functional and/or",
-          "sha256": "2c32c03532462c63822f7cd05ad4425dd21b6ff3bc33767ab6706fe0a10f349f"
-        }
-      ]
     },
     "study/104s/sentence/7d8115828e8a699f9a3c@7d8115828e8a699f9a3c6d41899570711c1d13d641af12a26980b6e4973c37f6": {
       "source": "Hazzard 8e",
@@ -489854,21 +489772,7 @@
       "source": "Hazzard 8e",
       "locator": "p. 1674",
       "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
-      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1066",
-          "firstSix": "For therapeutic decision-making see below it",
-          "sha256": "990077a0cbcf98bdc66340f3fc813f6b5b307898181dc3f01b1ca78f446ef108"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1067",
-          "firstSix": "Implant retention offers a good chance",
-          "sha256": "e18fb1859d6d979c40d52053a7b38fb364e99f2126fe6ef586abe085f8c4cb15"
-        }
-      ]
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
     },
     "study/104s/sentence/a8602855fd11da223139@a8602855fd11da22313987a8a2dcf451a52ed4eb80ce09152779b8ac7e778cc1": {
       "source": "Hazzard 8e",
@@ -489925,26 +489829,6 @@
       "locator": "p. 1672",
       "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
       "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
-    },
-    "study/104s/row/d9528d5bddc49e0d5e90@d9528d5bddc49e0d5e90374ec3c9d797dcbad5a1ac126b5b84aa9a6f518a4c8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1672",
-      "firstSix": "source with catheter 3rd gen cephalosporin",
-      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1672",
-          "firstSix": "Early catheter exchange improves outcome Acute",
-          "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1175",
-          "firstSix": "These cephalosporins which include cefoperazone cefotaxime",
-          "sha256": "9df9d18316b03718c438bfe22a587ad13cd6e17f9740da1adb9cbea8e8392570"
-        }
-      ]
     },
     "study/104s/row/452d1c8035967847da0f@de9d27e87e55e39283fe6fc711962e856069b9a400cc87ac3f5c4577c5a11918": {
       "source": "guidelines/PubMed-8554224-Fata-1996-B12-pneumococcal-vaccine-response-abstract.txt",
@@ -490353,6 +490237,128 @@
       "locator": "p. 1674",
       "firstSix": "episodes of bacteremia seeding the implant",
       "sha256": "9865398ad8872a36856a9df80383fba7a4e01669033d75be64aa0820da2d9e88"
+    },
+    "study/104s/sentence/9c998ec7f78ccaf82ed3@9c998ec7f78ccaf82ed309c4eddfbaa2ad53928c6ecb3e0bbd4817fec1d31f57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154"
+    },
+    "study/104s/row/be6a331457c6afe32c7b@f486cb1538f7e6bf6add41f5b12cd423fc058aab9e1c8a4095f49933ff30f585": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "ID consult for MDRO Catheter-associated urosepsis",
+      "sha256": "3f6e0b0242ef3ba06151645949a58fdde9da977e267b1809dad3af15b5a8aa20"
+    },
+    "study/104s/sentence/a457e161507fd486d00d@a457e161507fd486d00d085b999964b0b7502ec09b16e8daac68a19936c3e228": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "In both 18F-FDG-PET/CT and temporal artery",
+      "sha256": "1c05038dc6b35c60026e183c120048b446e44eb3fbe75c482eda53f5875af7f3"
+    },
+    "study/104s/sentence/de682a955392d5415bc4@de682a955392d5415bc4009f7d7287e843aaf0de86ba68002ea3f744763f5771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "When future ambulation is not likely",
+      "sha256": "587a8fc4f07040ed816bd31e608945b1677829956213787228946c36fe362f50"
+    },
+    "study/104s/sentence/e761d73c1d87cc471028@e761d73c1d87cc4710285e770d02b6db6b7dbe90be42841916b49898a9b127ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "However temporal artery biopsy is still",
+      "sha256": "613fdebac9acc64cd764048285a73d966f15f4714ab8b3088ac87228a7e4a08b"
+    },
+    "study/104s/sentence/110fbadc94b8da63c53a@110fbadc94b8da63c53a95b3b73784998268d1273af78a2c090db1828d1d9d21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+    },
+    "study/104s/sentence/26dfd3c522ab43eb8fac@26dfd3c522ab43eb8facaa706e56455bf752b70da8ef5ff712617980c88f1f6c": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "Giant cell arteritis often involves large",
+      "sha256": "0ec01194fde31b7de2b85b1ca0a61bec2d5e65aced3f8c6e3c0bbbf8d7ecb888",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1676",
+          "firstSix": "This is particularly important in older",
+          "sha256": "e5fa2155e7480c3920a5e6e4a76eb41fb1caa79e7bc2f094a539de0aad8f05d1"
+        }
+      ]
+    },
+    "study/104s/sentence/8fc29187924e83191270@8fc29187924e8319127025f518d6c93e37954332357f60e9c4db8e6643a6918d": {
+      "source": "guidelines/CDC-2025-tuberculin-skin-test-clinical-testing-guidance-page.html",
+      "locator": "section: Interpreting test results",
+      "firstSix": "The skin test reaction should be",
+      "sha256": "13c5978cf50f14fab9073aec8e459a865d52b9280d117c483aa232af5a65d080"
+    },
+    "study/104s/sentence/3be6b6b9245c9a497eda@3be6b6b9245c9a497eda80961e56fe0759f2110bd27d195dbe65bfa063e04b24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "This has led some authors to",
+      "sha256": "4863540bbb098a374537907c70dbb157211f5bcdb7894a786d7560d81d5adfdd"
+    },
+    "study/104s/sentence/85218d841eec5b48ce44@85218d841eec5b48ce44ed46b5e06d91c860660d467de3f84a7e485c07101315": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "1674 CHAPTER 104 INFECTION AND APPROPRIATE",
+      "sha256": "a009391608540da8ba8a2acbfb5e372655d9eed935ec52f32d63c6d4140e0154",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1674",
+          "firstSix": "The highest cure rates are achieved",
+          "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+        }
+      ]
+    },
+    "study/104s/sentence/76b5eda5eda165a41f12@76b5eda5eda165a41f12c6872dfeee304cd244af52b2c98e6ede15f7aa092f07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1674",
+      "firstSix": "The highest cure rates are achieved",
+      "sha256": "7d0abfe5ecb07e39ea10b80c13fcef3bc1639b6efee64a608de5e3ad3caf00c7"
+    },
+    "study/104s/row/be6a331457c6afe32c7b@f48b72294ce65c96a8c72f84c1be06f37f51c828a2da82d7d865b44375c7e947": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "source with catheter 3rd gen cephalosporin",
+      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335"
+    },
+    "study/104s/sentence/e40f1b6d32f450eb346e@e40f1b6d32f450eb346e17ae7df56ee272df55689b89c9d41a87753f1cbf5a79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1676",
+      "firstSix": "Yellow fever risk in travelers is",
+      "sha256": "8863d1ea4bc1433c42528d2b5628a97e7f4948d26b6c4b26f3014765fe772beb"
+    },
+    "study/104s/sentence/a8cf9de0ba000ef6e24a@a8cf9de0ba000ef6e24a381e0a44601256659111f257b24870ce9998fa954a26": {
+      "source": "guidelines/IDSA-2019-asymptomatic-bacteriuria-guideline-page.html",
+      "locator": "section: Recommendations",
+      "firstSix": "In older patients with functional and/or",
+      "sha256": "865b1bdf937e58410388ebfc8b43f916d6cf5452b4fd0257a5dc3b4f328d7f98",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1706",
+          "firstSix": "For residents without an indwelling urinary",
+          "sha256": "bfbacafc57a9b6303f3ca7373220c60d8484254c7548dbe5afcb80a406181201"
+        }
+      ]
+    },
+    "study/104s/row/be6a331457c6afe32c7b@25070a0aa55fae939f88ef4520ad0824351d23c0325e2b56a64c538ef5a713be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "source with catheter 3rd gen cephalosporin",
+      "sha256": "a3d632f3a19e83ad5c9dc474773417e207d7dc5906d7328b90d742254531a335",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1672",
+          "firstSix": "Early catheter exchange improves outcome Acute",
+          "sha256": "c79b0ad09c0489de500adf4babbb5d270be808c010f3a1f348d562bed203dc10"
+        }
+      ]
     }
   },
   "corrections": {
@@ -526581,7 +526587,7 @@
       "change": "c8cb34a78a444e48529edc5515819f92ea31e4de91f1b11990e5698e6fa53aab"
     },
     "study/104s": {
-      "issue": "summary2-2612/s104/104s",
+      "issue": "t1-2612/s104/104s",
       "change": "495d6f5eaf5d15853c00fa8c1374b79edfa0636e7cceb2c44dfd3e6515d40f98"
     },
     "study/105s": {

@@ -22,7 +22,7 @@ Practice **culture stewardship** by almost universally avoiding surface wound sw
 
 With cognitive impairment and subtle symptoms, needless cultures can detect harmless colonization, such as asymptomatic bacteriuria. Dehydration or medication changes may cause the symptoms. When a resident is drowsy after his diuretic was raised, and only the dipstick is positive, consider reducing the diuretic and give fluids.
 
-In older patients with functional or cognitive impairment, when bacteriuria is found with delirium or a fall but without urinary symptoms, fever, or instability, look for other causes and observe, without antibiotics<span class="study-source-link"> (IDSA, 2019)</span>.
+**Without a urinary catheter**, in older patients with functional or cognitive impairment, when bacteriuria is found with delirium or a fall but without urinary symptoms, fever, or instability, look for other causes and observe, without antibiotics<span class="study-source-link"> (IDSA, 2019)</span>.
 
 **With a urinary catheter**, one sign is enough to start antibiotics: fever, rigors, new delirium or flank tenderness. Remove or replace the catheter before the culture<span class="study-source-link"> (<a href="?chapter=106#p1706">Chapter 106</a>)</span>.
 
@@ -85,7 +85,7 @@ Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapte
 | The infection | First drugs | What decides |
 |---|---|---|
 | Severe hospital-acquired pneumonia | Intravenous vancomycin plus cefepime, piperacillin-tazobactam or meropenem | Linezolid can substitute for vancomycin.<br>Not severe, low MRSA risk: the same without vancomycin, or levofloxacin alone. |
-| Urinary sepsis with a catheter | A third-generation cephalosporin such as ceftriaxone, plus ampicillin or vancomycin | Cover enterococci and exchange catheter early. |
+| Urinary sepsis with a catheter | From the community: a third-generation cephalosporin such as ceftriaxone, plus ampicillin or vancomycin.<br>Caught in hospital: vancomycin plus a third-generation cephalosporin or a fluoroquinolone. | Cover enterococci and exchange catheter early. |
 | Bacterial meningitis | Ampicillin, ceftriaxone and vancomycin.<br>Dexamethasone with or before them. | Ampicillin is for *Listeria*, after age 50 or with comorbid disease.<br>Severe penicillin allergy: vancomycin, aztreonam and trimethoprim-sulfamethoxazole (TMP-SMX). |
 | Abdominal infection | Ampicillin-sulbactam plus gentamicin, or piperacillin-tazobactam, or a carbapenem | Surgery: nearly always for ischemic colitis or an abscess, rarely for diverticulitis. |
 | Infected venous catheter | Vancomycin.<br>Immunocompromised: add cefepime or ceftazidime. | Septic thrombophlebitis needs surgery. |
@@ -269,9 +269,11 @@ Infections lead in these older adults and in non-Western cohorts, whereas noninf
 
 When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. The first imaging test is now ultrasound of the temporal and axillary arteries where expertise exists, with MRI as an alternative<span class="study-source-link"> (EULAR, 2023)</span>.
 
-Corticosteroids given beyond a few days can sharply lower ¹⁸F-FDG-PET/CT and biopsy sensitivity, so a negative scan then does not exclude GCA. The biopsy is still worth doing, ideally within 1 week of starting them<span class="study-source-link"> (<a href="?chapter=100#p1605">p. 1605</a>)</span>.
+PET/CT can diagnose most cases of GCA, but **a negative scan does not exclude it**. Some authors then skip the biopsy. From age 55 it is still advised<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>, and it is the safe answer.
 
-From age 55, biopsy is still advised, although PET/CT can diagnose most cases<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>.
+Corticosteroids given beyond a few days can sharply lower the sensitivity of both the scan and the biopsy. The biopsy is still worth doing, ideally within 1 week of starting them<span class="study-source-link"> (<a href="?chapter=100#p1605">p. 1605</a>)</span>.
+
+
 
 Start corticosteroids at once in **anyone suspected of GCA**, before the biopsy, because sight can be lost suddenly. The doses are in [Giant Cell Arteritis](?chapter=100s&focus=full).
 
@@ -302,9 +304,9 @@ In clinically stable patients, **withhold empiric antibiotics** before sampling.
 
 Function decides the strategy, never age alone.
 
-- **To keep the implant, one time limit must be met:** symptoms under 3 weeks, or under 30 days since implantation. Even an old implant may be kept.
-- **A loose implant is exchanged for cure**, even when symptoms are recent.
-- **If he will not walk again even when cured**, or life is short and surgery risky: aspiration, intravenous antibiotics, then long-term tablets may be reasonable.
+- **To keep the implant, one time limit must be met:** symptoms under 3 weeks, or under 30 days since implantation. A week of symptoms in an old implant fits both, keeping and exchange.
+- **Then the implant and the germ decide.** Stable, with a germ highly susceptible to a well-absorbed tablet: keep it. Loose, or with a germ that no such tablet reaches: exchange it for cure, even when symptoms are recent.
+- **If he will not walk again even when cured**, or life is short and surgery risky: aspiration, intravenous antibiotics, then long-term tablets may be reasonable. For this patient the book does not ask for a stable implant.
 - **Antibiotics without surgery** as a rule only suppress the infection<span class="study-source-link"> (Harrison 22e, pp. 1066–1067)</span>.
 
 **Strategies for the infected prosthesis**
@@ -351,7 +353,7 @@ Advanced age raises active TB risk, yet classic fever, night sweats, cough, and 
 - **Steps:** IGRA is one blood draw, without a second step.
 - **Latent or active:** neither test can tell, so exclude active disease first.
 
-**If you use the skin test in an older patient, do it in two steps.** After a reaction below 10 mm, repeat it 2 weeks later. It is positive at 10 mm or more with a rise of at least 6 mm over the first test<span class="study-source-link"> (<a href="?chapter=105#p1693">p. 1693</a>)</span>.
+**If you use the skin test in an older patient, do it in two steps.** Read it after 48 to 72 hours<span class="study-source-link"> (CDC, 2025)</span>. After a reaction below 10 mm, repeat it 2 weeks later. It is positive at 10 mm or more with a rise of at least 6 mm over the first test<span class="study-source-link"> (<a href="?chapter=105#p1693">p. 1693</a>)</span>.
 
 **In Israel**, the skin test comes first. Treatment is taught in [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full).
 
@@ -415,7 +417,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 
 ### Travel
 
-- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare one resembles yellow fever itself and can be fatal. One dose protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>.
+- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare one resembles yellow fever itself and can be fatal. One dose protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>. When the risk on the journey is low, a doctor's letter of exemption is often accepted.
 - **Malaria prevention:** Mefloquine may cause dizziness, confusion, bradycardia or a long QT. Take care with heart disease and cardiac drugs.
 - **Travelers' diarrhea:** Fluids and electrolytes come first. Give no antibiotic when Shiga toxin is found.
 
