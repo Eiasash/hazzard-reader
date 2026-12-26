@@ -227901,12 +227901,6 @@
       "firstSix": "The sen sitivity and specificity of",
       "sha256": "01ba34bf0456d8bf93a64f93dc91ebfb472f653fb4b67b4b1b64d42041cd94b3"
     },
-    "study/57s/sentence/107f2c6ad8b97a242fe9@107f2c6ad8b97a242fe916cf04561cbf457951a18a6b33550caf89544d7dd1a4": {
-      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Progression of the neuropathologic burden leads",
-      "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
-    },
     "study/57s/sentence/1d3f26756e78e295846e@1d3f26756e78e295846e1cd9e119e8939ff4cd9a3177d3b136fd42a6c6b2bcf9": {
       "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
       "locator": "section: What are the severity levels for the MoCA?",
@@ -464257,9 +464251,17 @@
     },
     "study/57s/row/13585ffd474c3dd99613@3b66b5f8e1f81a7b48a4b6ced69040a4ced6f1d28b65d0b3fad5bba07bc27846": {
       "source": "Hazzard 8e",
-      "locator": "p. 867",
-      "firstSix": "While cognitive screeners such as the",
-      "sha256": "35348cefe15f72df7884e1c29653d9820830fc410eb3fb96fff55a16a3e0707f"
+      "locator": "p. 873",
+      "firstSix": "Unfortunately cognitive screeners such as the",
+      "sha256": "494a8377386f3e26a9215283e95eef8dc2c54ccbef62f5cfdf2fd1a9d2da0ff6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 989",
+          "firstSix": "Neuropsychological testing demonstrates abnormalities in executive",
+          "sha256": "b84a0096a327ef9c2cb9eb7b8a53db477faa31f5c694ba4c9c5745f830bb77ac"
+        }
+      ]
     },
     "study/57s/sentence/150fef956c608c6f05f8@150fef956c608c6f05f8808a495b96be0e7bd3938b8e2abe98d909d925259e04": {
       "source": "Hazzard 8e",
@@ -464272,26 +464274,6 @@
       "locator": "section: Indicative biomarkers.",
       "firstSix": "Probable DLB should not be diagnosed",
       "sha256": "ce71cb74dbd6fcbb4d2bbbf2fc22c361c6b84aa38d3c017475e45a4ba221cf8f"
-    },
-    "study/57s/row/abe7933e1d147b505682@62540b7e1fc2c4953ad938fbfea1fc2c50ec6f186fc3e6ac3b2c81d6a678034c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 856",
-      "firstSix": "Mental rotations of objects or spatial",
-      "sha256": "8a6b7f4663ef0e4f9952de0cc96beb66ac5d97493d3b86d6e6067614129fdf39",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 856",
-          "firstSix": "This body of literature suggests that",
-          "sha256": "ac6a11ee95e173e8608fe364daa35e969ab0125d17676f33d49b809b326193cb"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 856",
-          "firstSix": "Speed does not appear to account",
-          "sha256": "a9025db22b412f7aa8e7322f23e3f0cd846669885ca3b018feae940f60fbf4e0"
-        }
-      ]
     },
     "study/57s/sentence/8aa24a260eab6212cadc@8aa24a260eab6212cadcd59de7b7e030993be4fea5d9a1c1384d8cee0a5b9a3e": {
       "source": "Hazzard 8e",
@@ -464518,10 +464500,10 @@
       "sha256": "4a25482bf4a7cbc1c7fae772ab101ca20f100d70649b2ed293abab09f44bc66e"
     },
     "study/57s/row/22261137800af306dfe3@a8d6fe6507d981db480ce04e3ecd533efd6d79f206551dba417d204543c7470d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3480",
-      "firstSix": "Cholinesterase inhibitors may also be effective",
-      "sha256": "9293d17742acf9ef4f339834c9cfb74690d290360964931653911f80cdf6f36c"
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Cholinesterase inhibitors including donepezil and rivastigmine",
+      "sha256": "68a2f3aa71498d2b960a3da9ed100c0382868026d396263038e52d0d07e97c94"
     },
     "study/57s/sentence/1a1d01366627dab0ab37@1a1d01366627dab0ab3778a7c3b34ce73d9fe02f1ecef28dc30006770038f54f": {
       "source": "Hazzard 8e",
@@ -464997,12 +464979,6 @@
       "firstSix": "The hypothesized mechanism behind some of",
       "sha256": "2cb750099c6a26b84a6bb11022413e258b002595efdbed246c90d5a83c22bec3"
     },
-    "study/57s/row/38d841f9d31fb66a8a6c@eec02fe43c2973a702a100f4ea2f6ee078c43b8b3e388274c66448a48e5595c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 873",
-      "firstSix": "Patients with PNFA also typically have",
-      "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
-    },
     "study/57s/row/4fe845ca276d56dceb3b@cfbe3127e8dcf876d55beb94f8b0fb65cb0ac9cbbdbcb95c85fda88cc557442a": {
       "source": "Hazzard 8e",
       "locator": "p. 1256",
@@ -465301,26 +465277,6 @@
       "firstSix": "This proteinopathy was first discovered in",
       "sha256": "293609f709b03ceb4903a6e73eac9c4c4f22c5db37f9d2548528e2001d9e99a5"
     },
-    "study/57s/row/38d841f9d31fb66a8a6c@0960cb32e77ce383a6be6b531da6b67d1eb946f49e4f4c29dd69ee28aad338ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 873",
-      "firstSix": "Progressive Nonfluent/Agrammatic Aphasia Progressive nonfluent/agrammatic aphasia",
-      "sha256": "b65d0053669daafa9c6aab4a0ce56d6d0da387c1c170a39bbb232ac9243e9bc4",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 873",
-          "firstSix": "Patients with PNFA also typically have",
-          "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 988",
-          "firstSix": "Most patients show tau pathology at",
-          "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc"
-        }
-      ]
-    },
     "study/57s/sentence/6c5fcd2fe80a45ae7727@6c5fcd2fe80a45ae7727a50016e6ced0800bbaf31487dc69198379dba328f5d0": {
       "source": "Hazzard 8e",
       "locator": "p. 865",
@@ -465384,26 +465340,6 @@
       "locator": "p. 855",
       "firstSix": "Although patients recall less information at",
       "sha256": "b6fb35be1ca83871b0f2833cd7eee3747ed4c0fcee46f6c196ae91392bd3cfdf"
-    },
-    "study/57s/sentence/35db184fe30ec91148f1@35db184fe30ec91148f1ec3f5edb4637c88ae02fa3f56c7e6b14ad9242946559": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "In general the features of PD",
-      "sha256": "1df0fbc3ce95ad31159f91762e803873efabdaa31598e1c22f7e439b86f68e71",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 944",
-          "firstSix": "Dopamine agonists are more likely than",
-          "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 948",
-          "firstSix": "Dementia in PD is often associated",
-          "sha256": "f3c3a86f2a2701fa252e889bcb6177207f348d54decaef538765e073c9426fb4"
-        }
-      ]
     },
     "study/57s/sentence/eab65fe5138660e9519a@eab65fe5138660e9519ad2e715bd99c1b004de0304b25b2f7bb6ee45706cbf94": {
       "source": "Hazzard 8e",
@@ -465674,26 +465610,6 @@
       "locator": "p. 907",
       "firstSix": "aging individuals may experience a decline",
       "sha256": "269c07d1821ac2fe80e7b337f82247f23f568fd7d0606d39bed8191227142f79"
-    },
-    "study/57s/row/aca4e5b1182d78a4af1e@eadb3a1d8ab3943e2ddbb0e6f7d658e2eb932f74034291090606787a5c18a88d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "aging individuals may experience a decline",
-      "sha256": "269c07d1821ac2fe80e7b337f82247f23f568fd7d0606d39bed8191227142f79",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 907",
-          "firstSix": "For example a healthy older adult",
-          "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 867",
-          "firstSix": "Results are compared to normative data",
-          "sha256": "fe8b56b00ee738347df408ce736608a7f6808d3111b8e6f93eccd4f0f0bed4bf"
-        }
-      ]
     },
     "study/57s/sentence/e056fadd48a4dc8759d4@e056fadd48a4dc8759d437e4d476be99e0fed2b654adc55e48a7e41b1cd50d58": {
       "source": "Hazzard 8e",
@@ -466075,12 +465991,6 @@
         }
       ]
     },
-    "study/57s/sentence/a19f1464ce8d3e4d2593@a19f1464ce8d3e4d2593378f868c2d34db43b55d75fc12f85a5eaf07ec2e1b31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 948",
-      "firstSix": "Dementia in PD is often associated",
-      "sha256": "f3c3a86f2a2701fa252e889bcb6177207f348d54decaef538765e073c9426fb4"
-    },
     "study/57s/sentence/1bab15cd2a826791500d@1bab15cd2a826791500da30a10b903a89964c8c2a19f891ad5526d2ca5ea61c9": {
       "source": "Hazzard 8e",
       "locator": "p. 868",
@@ -466331,12 +466241,6 @@
       "firstSix": "To satisfactorily assess a person's true",
       "sha256": "7d0e74c164ed0da1662399d56e5409e4c846d0c306f1e45773a986bc5accbd46"
     },
-    "study/57s/sentence/78ad11ea46178daf7342@78ad11ea46178daf7342fc1c5770ad1960949aeaa6ec80dc460ebdcfc5ad2937": {
-      "source": "Hazzard 8e",
-      "locator": "p. 860",
-      "firstSix": "Overall there is little evidence that",
-      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
-    },
     "study/57s/row/5ba276cb0c5bb9dd941b@1ee396b7b7bc87e5c080cd9ca1d08061a3cb54128aa820ef51374c47dac0e069": {
       "source": "Hazzard 8e",
       "locator": "p. 869",
@@ -466472,26 +466376,6 @@
       "locator": "p. 987",
       "firstSix": "Called logopenic aphasia by Gorno-Tempini and",
       "sha256": "28dd61025777de8ba69af52ecdd4ffbf82f459931ee32f8e7986a9bc2259743b"
-    },
-    "study/57s/row/38d841f9d31fb66a8a6c@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
-      "source": "Hazzard 8e",
-      "locator": "p. 988",
-      "firstSix": "Most patients show tau pathology at",
-      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 874",
-          "firstSix": "Corticobasal Syndrome Corticobasal syndrome CBS is",
-          "sha256": "09aeeed460109a1fde4e06732e6ce0395e001e3d744e964d8f49d4511e6d32c8"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 939",
-          "firstSix": "Unlike PD both PSP and CBS",
-          "sha256": "3248cb7af3d8d8627e982636fabf77c949967cefd1e95c9c501c2d59af09d8e1"
-        }
-      ]
     },
     "study/57s/row/d52705e6338f51c43e5d@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
       "source": "Hazzard 8e",
@@ -466839,12 +466723,6 @@
         }
       ]
     },
-    "study/57s/row/aca4e5b1182d78a4af1e@c8e1ed14e345813d499138830648b5b851efac29d38f68e69482eee71ecd50db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 907",
-      "firstSix": "If a patient does not meet",
-      "sha256": "8e67440734f7d484a0dbf0bfffc981c8aad3b90169c572ab1aed38f8f54eb7f7"
-    },
     "study/57s/row/23df7e4ab3063623c610@5c805d00355987c79e74e5f3722864315481eb49245b5e2c3b9aa55d913fb9a5": {
       "source": "Hazzard 8e",
       "locator": "p. 875",
@@ -466908,12 +466786,6 @@
       "locator": "p. 869",
       "firstSix": "Other causes such as traumatic brain",
       "sha256": "ce29644e427b214abc71a9eefda8a84a56421a8ac6790cada6136aaf3aeea01d"
-    },
-    "study/57s/row/abe7933e1d147b505682@19dd92bc66a038da62ab6ce5073c1517a4f770601cf52f38da2e8fce0da67595": {
-      "source": "Hazzard 8e",
-      "locator": "p. 854",
-      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
-      "sha256": "e50505984260e944fcd82628b28c6197f7b3ae06dac1ef38bcfa9cc893f05080"
     },
     "study/57s/row/b133a07c6b9ef4277693@3d90dc2fb9364a2c33bde48233bd5e5c862afabeddeafaa1d3ee97d0eb8e27f5": {
       "source": "Hazzard 8e",
@@ -466994,6 +466866,240 @@
           "sha256": "bdc024f52f204a5d230885c72f16f2133bea4ec5a063d27efa7e144dc02d5cb7"
         }
       ]
+    },
+    "study/57s/sentence/2cb8d8e2c417195bc8b7@2cb8d8e2c417195bc8b7fd47f6f05e4cdfcd18851a22a1b7ac6c6fc691d2d351": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Dementia in PD is often associated",
+      "sha256": "f3c3a86f2a2701fa252e889bcb6177207f348d54decaef538765e073c9426fb4"
+    },
+    "study/57s/row/4ba536736a8902cf8c5e@8c25d920edf650cc9ac97ecf715c95698744b66f34ded7c41158c42d7904d259": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "For instance after controlling for processing",
+      "sha256": "96e3dd1fe7f1354df8d5f8cd671da74d1fea0907620597bd6aac1031349c8494",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 856",
+          "firstSix": "This body of literature suggests that",
+          "sha256": "ac6a11ee95e173e8608fe364daa35e969ab0125d17676f33d49b809b326193cb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 856",
+          "firstSix": "Therefore performance on tests of visuospatial",
+          "sha256": "9a908cf3d78a650d1eaebd1643f934d21715165baa148c0ec77b8cf3aa14fa78"
+        }
+      ]
+    },
+    "study/57s/row/4ba536736a8902cf8c5e@2815bfe2ff236a3e8381297f726e352631e606c4f46d9e7db137c6d358c181bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 856",
+      "firstSix": "Mental rotations of objects or spatial",
+      "sha256": "8a6b7f4663ef0e4f9952de0cc96beb66ac5d97493d3b86d6e6067614129fdf39"
+    },
+    "study/57s/sentence/bf00973ac4737a5cc10c@bf00973ac4737a5cc10ceda489792372585664a36a1c01d2a408e6505e585069": {
+      "source": "Hazzard 8e",
+      "locator": "p. 870",
+      "firstSix": "There are several pharmacological interventions that",
+      "sha256": "89368d2bf1184cc386082255476424b2f7d1b207f6e9a02a4373031686631a88"
+    },
+    "study/57s/row/e92ae459c10dac14d0a1@ee26b5334f4c1092978388ee2e94b1ca5bdad0570f98d81e8d3bcd8bdd4cb569": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "פתולוגיה מסוגTAU ב",
+      "sha256": "fff594caa6e1a1a7df0e802f82e7bc21486f5e338d6a162ebdf90a0ede42ccf5",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "משקעי חלבון14-3-3",
+          "sha256": "184da15a2f615a176ee0a5cec18e46e10e054885d625581816d0501798823376"
+        },
+        {
+          "source": "subspecialty/2023_key-after-appeal.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "58א ד",
+          "sha256": "b9b68650354d796bcd13acfd1d202381d2bd3641ab200e9bb0bfc7a3a0a25bcb"
+        }
+      ]
+    },
+    "study/57s/row/e92ae459c10dac14d0a1@eec02fe43c2973a702a100f4ea2f6ee078c43b8b3e388274c66448a48e5595c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "Patients with PNFA also typically have",
+      "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
+    },
+    "study/57s/sentence/faa54538143cab8e5c31@faa54538143cab8e5c31e8ced7b1e9a3af55bfcf7d55155bc39ce227a8a6dae3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "While hearing loss which is common",
+      "sha256": "fc5effba0967cbeebdf075eae70cf94733dc50375c768dfa3b5e96843e720e87"
+    },
+    "study/57s/row/02c1a442a26ab2f1c079@7a189c20f5195b9d5189c9d5e60f1dda1f58a37d0e5609bab7a47f5662ae7b1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "If a patient does not meet",
+      "sha256": "8e67440734f7d484a0dbf0bfffc981c8aad3b90169c572ab1aed38f8f54eb7f7"
+    },
+    "study/57s/sentence/844cb67c69300e3bcdf3@844cb67c69300e3bcdf30b49827a94e7c5b5dab2b704dbfa7817c060c7266fb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "A largescale clinical trial however showed",
+      "sha256": "13a88f00fa4c9d9e41e715a020524cb59814a1e5d26dab780c4cff639cd99d11"
+    },
+    "study/57s/row/e92ae459c10dac14d0a1@f97ad4cb50ccb6bd79e2219088a3f03dda934651160e6a9377d325d96068e4fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+      "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+    },
+    "study/57s/row/e92ae459c10dac14d0a1@0960cb32e77ce383a6be6b531da6b67d1eb946f49e4f4c29dd69ee28aad338ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 873",
+      "firstSix": "Progressive Nonfluent/Agrammatic Aphasia Progressive nonfluent/agrammatic aphasia",
+      "sha256": "b65d0053669daafa9c6aab4a0ce56d6d0da387c1c170a39bbb232ac9243e9bc4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 873",
+          "firstSix": "Patients with PNFA also typically have",
+          "sha256": "82d0e282b9e72123ad4d606c87ae876be6e7bc55aed8156d011c666afb531425"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 988",
+          "firstSix": "Most patients show tau pathology at",
+          "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc"
+        }
+      ]
+    },
+    "study/57s/sentence/e7403e50d453918d7e77@e7403e50d453918d7e7721295d422b4ba2db7fa7753d5bb9566174bd6031a144": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "Dopamine agonists are more likely than",
+      "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 939",
+          "firstSix": "In general the features of PD",
+          "sha256": "1df0fbc3ce95ad31159f91762e803873efabdaa31598e1c22f7e439b86f68e71"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 946",
+          "firstSix": "Mental changes of psychosis confusion agitation",
+          "sha256": "23122f4fbe2dc86702998a6d757b32d2d1fe2e96df29199573a5452b9a8bcc41"
+        }
+      ]
+    },
+    "study/57s/row/02c1a442a26ab2f1c079@eadb3a1d8ab3943e2ddbb0e6f7d658e2eb932f74034291090606787a5c18a88d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 907",
+      "firstSix": "aging individuals may experience a decline",
+      "sha256": "269c07d1821ac2fe80e7b337f82247f23f568fd7d0606d39bed8191227142f79",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 907",
+          "firstSix": "For example a healthy older adult",
+          "sha256": "9ab2d2538746b1497810805081ee2b193ea9c9a724471075af82bd677d3165e7"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 867",
+          "firstSix": "Results are compared to normative data",
+          "sha256": "fe8b56b00ee738347df408ce736608a7f6808d3111b8e6f93eccd4f0f0bed4bf"
+        }
+      ]
+    },
+    "study/57s/sentence/ae13db46e6d75adec04b@ae13db46e6d75adec04be4fc804e9417eb052b73d6ba84e821ee6ee954bd0974": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: DIAGNOSIS",
+      "firstSix": "3 In this update we propose",
+      "sha256": "b0313632cd34866e636cd6e36e30658226248f7799bddfc3c1b72ea080def901",
+      "also": [
+        {
+          "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+          "locator": "section: DIAGNOSIS",
+          "firstSix": "Both advances are of high relevance",
+          "sha256": "3dad1883054d2f0b3945bc44f2d6173d74f3ee0a809ef9a28747877def71bf9e"
+        }
+      ]
+    },
+    "study/57s/sentence/5bcf48983eb9ce6efd71@5bcf48983eb9ce6efd719d8eb07d40a136f7856008801ed96bd14c625f157148": {
+      "source": "Hazzard 8e",
+      "locator": "p. 912",
+      "firstSix": "TABLE 59-7 FDA-APPROVED MEDICATIONS FOR THE",
+      "sha256": "2b1eb9323f8d13674cfa30b4692bfa3c3ffc16ca466c7197e35b474ad3941367",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 912",
+          "firstSix": "Bradycardia or heart block syncope nausea",
+          "sha256": "72cae7676ea0d65112c6c9f78e72d75273df39235e9afaca8e319ca5afbb404b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 913",
+          "firstSix": "Nausea vomiting anorexia dyspepsia weakness Rivastigmine",
+          "sha256": "5335d60b51511639b5761cb558a6eebbd9f9f5e9c8fa6c12b9c2aeb3e48c76bc"
+        }
+      ]
+    },
+    "study/57s/sentence/2175f877d7ebac49ea19@2175f877d7ebac49ea19448866931f50801378c498a26c5ac73d803186b9a46d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 860",
+      "firstSix": "Overall there is little evidence that",
+      "sha256": "f1f2341b7e438301ec727ed4c1afe01fa32e6bbdb803fbf735f4b268a2a80b5a"
+    },
+    "study/57s/row/e92ae459c10dac14d0a1@03202a10703ad8638ed4abb13809d44e2c1cdfa01f5df1ffb3c5ef1a92abcace": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Most patients show tau pathology at",
+      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 874",
+          "firstSix": "Corticobasal Syndrome Corticobasal syndrome CBS is",
+          "sha256": "09aeeed460109a1fde4e06732e6ce0395e001e3d744e964d8f49d4511e6d32c8"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 939",
+          "firstSix": "Unlike PD both PSP and CBS",
+          "sha256": "3248cb7af3d8d8627e982636fabf77c949967cefd1e95c9c501c2d59af09d8e1"
+        }
+      ]
+    },
+    "study/57s/row/02c1a442a26ab2f1c079@ef21fe221c53ba547a8114c2c7125127f0fa231d026568a2db882f008a6b517d": {
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Such patients should be provided with",
+      "sha256": "7a02deb83d89047033bf37b0ee9f0f7114fe5e6bea67bc079f92dc3c1b8167db",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Patients may report increased reliance on",
+          "sha256": "4c4d9aa1df79f69cfd0fd15df305ac1aa1e35425546a6478d54fe8471cb57ff4"
+        },
+        {
+          "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "On objective cognitive tests they will",
+          "sha256": "59c37f0ae273219efa46942af21e9a7ecc3bb5d5be657ec1bec7852942b859bc"
+        }
+      ]
+    },
+    "study/57s/row/4ba536736a8902cf8c5e@19dd92bc66a038da62ab6ce5073c1517a4f770601cf52f38da2e8fce0da67595": {
+      "source": "Hazzard 8e",
+      "locator": "p. 854",
+      "firstSix": "TABLE 57-1 COGNITIVE EFFECTS OF NORMAL",
+      "sha256": "e50505984260e944fcd82628b28c6197f7b3ae06dac1ef38bcfa9cc893f05080"
     }
   },
   "corrections": {
@@ -498823,7 +498929,7 @@
     },
     "study/57s": {
       "issue": "law-2612/s57/57s",
-      "change": "9792a35fd4c155156ce3b09045f58d017bc54483b8065c541ea52f951feaae0d"
+      "change": "9f9a1134bdacddc327c482c418bd260f9dfa1a90db82c2780c7203253af46d9c"
     },
     "study/5s": {
       "issue": "revision-2612/r11/5s",
