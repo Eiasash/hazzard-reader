@@ -480,7 +480,7 @@
     let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
     const searches=new Map();
     // Only this live view knows the attempt ID. Usage receives totals only.
-    let attempt,exposure=0,watching=false,returnTo,recentReturn,arrival;
+    let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
     let sitting=0,taps=0,started=false;
     function answerClock(q){
@@ -488,10 +488,10 @@
       if(!meta.q||meta.q.id!==(q.id||q)||meta.phase!=='question'||!meta.kind)return null;
       return [Math.round(phaseTime/1000),null,Math.floor(sitting/minute)+1,null];
     }
-    function trackAttempt(id,token){attempt={id,token,opened:false};exposure=0;watching=false;}
+    function trackAttempt(id,token){attempt={id,token,opened:false,ms:0};watching=false;}
     function saveExposure(){
       if(!attempt)return;
-      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,Math.round(exposure/1000),attempt.opened);
+      window.HazzardMCQ?.explanationTime(attempt.id,attempt.token,Math.round(attempt.ms/1000),attempt.opened);
     }
     function firstStudy(delay=sitting){
       if(!part||started)return;
@@ -547,7 +547,7 @@
         if(depth)inc(q.p||={},depth);
       }
       if(meta.phase==='explanation'){
-        saveExposure();attempt=null;watching=false;exposure=0;
+        saveExposure();attempt=null;watching=false;
       }
       phaseTime=depth=0;chosen=false;
     }
@@ -569,7 +569,7 @@
         }
         if(visit.studied)part.i[7]+=ms;
       }
-      if(meta.phase==='explanation'&&watching)exposure+=ms;
+      if(meta.phase==='explanation'&&watching&&attempt)attempt.ms+=ms;
       if(arrival&&studyTime+ms-arrival.at>=readyToRead){inc(bucket(row(),'landings',arrival.kind),'stayed');arrival=null;}
       visit.ms+=ms;studyTime+=ms;phaseTime+=ms;part.i[1]+=ms;
     }
@@ -626,7 +626,13 @@
       }
       if(meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind)endPhase();
       name=next;meta=info;
-      if(info.phase==='explanation'&&info.event&&!attempt)trackAttempt(info.q.id,info.event);
+      // List hides the explanation. Resume the same grade only while that
+      // question frame is still alive, without counting time in the sheet.
+      if(info.phase==='explanation'&&info.token){
+        if(!attempt)attempt=frameAttempts.get(info.token);
+        if(info.event&&attempt?.token!==info.event)trackAttempt(info.q.id,info.event);
+        if(attempt)frameAttempts.set(info.token,attempt);
+      }
       if(at-last<minute)start();
     }
     function chosenNow(){
@@ -924,7 +930,7 @@
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
       forgetPending();
-      attempt=arrival=returnTo=recentReturn=null;started=watching=false;exposure=sitting=taps=0;
+      frameAttempts=new WeakMap();attempt=arrival=returnTo=recentReturn=null;started=watching=false;sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
     }

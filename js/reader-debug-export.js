@@ -492,6 +492,7 @@
     const week=usage?.summary?.['7d'];
     const seconds=n=>n==null?'unknown':n+' s';
     const leader=map=>entries(map)[0]?.[0]||'None';
+    const duration=n=>n<60?Math.max(1,Math.round(n))+' sec':Math.round(n/60)+' min';
     const body=document.createElement('tbody');
     function row(label,...items){
       const tr=body.insertRow(),th=document.createElement('th');
@@ -504,16 +505,16 @@
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
-    table.tHead.hidden=!studied.length;
-    for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
-    row('Missed at least twice',result?result.repeatedOpen+' still wrong':'Unknown');
-    if(!week||!week.sittings)row('Study on this phone',usage?.days?'No study sittings recorded yet':'Unknown');
+    row('Wrong twice or more, still open (all time)',result?.repeatedOpen??'Unknown');
+    if(!week||!week.sittings)row('Study time',usage?.days?'No study sittings recorded yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;
-      row('Study time',(week.activeSec>0&&week.activeSec<3?'<0.1':tenth(week.activeSec/60))+' min in '+days+(days===1?' day':' days'));
-      row('Sittings',week.sittings+(week.sittings?' · median '+seconds(week.medianSittingSec):''));
+      row('Study time',duration(week.activeSec)+' in '+days+(days===1?' day':' days'));
+      const count=week.sittings,typical=week.medianSittingSec;
+      row('Study pattern',count+(count===1?' sitting':' sittings')+
+        (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
       if(week.medianQuestionSec!=null||week.medianExplanationSec!=null)
         row('Median time','Question '+seconds(week.medianQuestionSec)+' · Explanation '+seconds(week.medianExplanationSec));
       row('Most time',leader(week.topScreensSec));
@@ -521,6 +522,14 @@
       row('Waits over 1 s',sum(week.waitsOver1s));
     }
     row('Opened without reading',week?.openedWithoutReading.join(', ')||(usage?.days?'None':'Unknown'));
+    if(studied.length){
+      const header=body.insertRow();
+      for(const title of ['Chapter','Min','Questions','Marks']){
+        const th=document.createElement('th');
+        th.scope='col';th.textContent=title;header.append(th);
+      }
+      for(const [name,time,answers,marks] of studied.slice(0,3))row(name,time>0&&time<3?'<0.1':tenth(time/60),answers,marks);
+    }
     table.tBodies[0]?.remove();table.append(body);
   }
   HazzardDebug.exportReport=async()=>{
@@ -535,7 +544,7 @@
       <dialog id="clearDebugLog" aria-labelledby="clearDebugQuestion"><p id="clearDebugQuestion">What do you want to clear? Your notebook is kept.</p>
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
-      <table><caption>Last 7 days</caption><thead hidden><tr><th scope="col">Chapter</th><th scope="col">Min</th><th scope="col">Questions</th><th scope="col">Marks</th></tr></thead></table>
+      <table><caption>Last 7 days</caption></table>
       <p>Save file includes your notes, answers and diagnostics. Copy shares only errors and timings.</p>
       <p role="status"></p>
       <textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>`);

@@ -260,16 +260,9 @@ confirmSent.onclick=()=>{
     }
   }).catch(()=>{});
 }
-function shareableNotebook(contents,stem){
-  if(!navigator.share)return;
-  // Some Android share sheets accept only plain text. Keep the same JSON bytes.
-  for(const [ext,type] of [['.json','application/json'],['.json','text/plain'],['.txt','text/plain']]){
-    try{
-      const file=new File([contents],stem+ext,{type});
-      if(navigator.canShare?.({files:[file]}))return file;
-    }catch{} // A rejected file type must not break the other backup controls.
-  }
-}
+ function canShareNotebook(){
+   return !!navigator.share&&!!navigator.canShare?.({files:[new File(['{}'],'notebook.txt',{type:'text/plain'})]});
+ }
 // Only a requested file carries diagnostics. A slow or failed report must not
 // prevent a backup or outlast the tap that opened the native share sheet.
 async function notebookFile(notebook){
@@ -291,7 +284,7 @@ async function notebookFile(notebook){
   return {json:JSON.stringify(notebook),notice:' Diagnostics were unavailable and left out.'};
 }
  const sendNotebook=$('#sendNotebook');
- sendNotebook.hidden=!shareableNotebook('{}','notebook');
+ sendNotebook.hidden=!canShareNotebook();
  async function exportBackup(send,confirmed=false){
   if(exportBusy)return;
   exportBusy=true;
@@ -312,14 +305,14 @@ async function notebookFile(notebook){
     const stem='hazzard-notebook-'+backupDate(at).filename+'-'+crypto.randomUUID().slice(0,6);
     const {json,notice}=await notebookFile(notebook);
      if(send){
-       let file;
+       // Android Chrome accepts plain text attachments; the notebook payload is still JSON.
+       const payload={files:[new File([json],stem+'.txt',{type:'text/plain'})]};
        try{
-         file=shareableNotebook(json,stem);
-         if(!file)throw Error(HazzardHealth.trouble.share);
-         await navigator.share({files:[file]});
+         if(!navigator.canShare?.(payload))throw Error(HazzardHealth.trouble.share);
+         await navigator.share(payload);
        }catch(error){notebookStatus(error.name==='AbortError'?'Sharing canceled.':HazzardHealth.trouble.share);return;}
        const operation='Share sheet opened.'+notice;
-       try{pendingSend={name:file.name,fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
+       try{pendingSend={name:stem+'.txt',fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
        catch{notebookStatus(operation+' '+HazzardHealth.trouble.backupCount);return}
        showPendingSend();
        try{sessionStorage.setItem(BACKUP_SENT_KEY,JSON.stringify(pendingSend))}
