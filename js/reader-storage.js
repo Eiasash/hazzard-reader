@@ -714,14 +714,14 @@ window.HazzardStorage = (() => {
   const installed=window.matchMedia?.('(display-mode: standalone)').matches;
   // The newest snapshots have number keys. Everything else, a day's last copy included, has a name.
   const newestRows=()=>IDBKeyRange.upperBound(Infinity),dayId=day=>'day:'+day;
-  const firstDay=()=>HazzardReview.plus(HazzardReview.day(),-KEEP_DAYS);
+  const firstDay=()=>HazzardReview.plus(HazzardReview.date(),-KEEP_DAYS);
   const undoPrefix=beforeId+':';
   function pruneUndo(store){
     const first=firstDay();
     store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
     // Older versions had a single fixed slot.
     const legacy=store.get(beforeId);
-    legacy.onsuccess=()=>{if(legacy.result&&HazzardReview.day(legacy.result.at)<first)store.delete(beforeId);};
+    legacy.onsuccess=()=>{if(legacy.result&&HazzardReview.date(legacy.result.at)<first)store.delete(beforeId);};
   }
   let launchValue=null;
   function saveLaunch(value){
@@ -944,8 +944,8 @@ window.HazzardStorage = (() => {
           for(const [i,row] of ordered.entries()){
             if(i<KEEP)continue;
             // The copy after it is from a later day: this was the last one of its own day.
-            const day=HazzardReview.day(row.at);
-            if(day>=first&&day!==HazzardReview.day(ordered[i-1].at))store.put({...row,id:dayId(day)});
+            const day=HazzardReview.date(row.at);
+            if(day>=first&&day!==HazzardReview.date(ordered[i-1].at))store.put({...row,id:dayId(day)});
             store.delete(row.id);
           }
           store.delete(IDBKeyRange.bound(dayId(''),dayId(first),false,true));
@@ -966,10 +966,10 @@ window.HazzardStorage = (() => {
   // Keep the immediate undo first and the seven day choices in their usual
   // positions. Older undo copies follow, so trying another day is reversible.
   async function heldCopies(){
-    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.day(),first=firstDay(),days=new Map(),undo=[];
+    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.date(),first=firstDay(),days=new Map(),undo=[];
     for(const {id,at,hash} of all){
       if(!Number.isFinite(at))continue;
-      const day=HazzardReview.day(at);
+      const day=HazzardReview.date(at);
       if(day<first)continue;
       if(id===beforeId||String(id).startsWith(undoPrefix)){undo.push({id,at,before:true});continue;}
       if(typeof id!=='number'&&!String(id).startsWith(dayId('')))continue;
@@ -989,14 +989,14 @@ window.HazzardStorage = (() => {
     const held=await transaction('readonly',store=>store.getAll());
     const row=before?held.find(r=>r.id===(id||beforeId)):
       held.findLast(r=>r.at===at&&(!selectedHash||r.hash===selectedHash)&&(typeof r.id==='number'||String(r.id).startsWith(dayId(''))));
-    if(!row||row.at!==at||HazzardReview.day(at)<firstDay()||!await usable(row))throw Error(HazzardHealth.trouble.badCopy);
+    if(!row||row.at!==at||HazzardReview.date(at)<firstDay()||!await usable(row))throw Error(HazzardHealth.trouble.badCopy);
     if(blockedKeys().length)throw Error(HazzardHealth.trouble.beforeGoBack);
-    const now=Date.now(),day=HazzardReview.day(now);
+    const now=Date.now(),day=HazzardReview.date(now);
     const prior=held.filter(r=>String(r.id).startsWith(undoPrefix+day+':')).map(r=>r.at);
     const storage=capture(),kept={version:1,at:Math.max(now,...prior.map(t=>t+1)),storage,hash:await hash(storage)};
     // The last grade must not be replayed over the older notebook after a restart.
     await transaction('readwrite',store=>{
-      store.add({id:undoPrefix+HazzardReview.day(kept.at)+':'+kept.at,...kept});store.delete(gradeId);
+      store.add({id:undoPrefix+HazzardReview.date(kept.at)+':'+kept.at,...kept});store.delete(gradeId);
     });
     graded=null;gradeBases=[];
     const stays=key=>key==='stage-a-display-v4'||key==='hazzard-last-backup-v1'||retiredKeys.has(key);

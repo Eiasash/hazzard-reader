@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1040",
+      "date": "2026-12-26",
+      "changes": [
+        "Your study day now starts at 04:00. An evening that goes on past midnight stays one day: Today keeps its questions, and what you missed comes back after a night’s sleep.",
+        "In Models of Hospital and Outpatient Care, tapping ACE in “ACE inhibitors” no longer opens Acute Care for Elders."
+      ]
+    },
+    {
       "version": "v1039",
       "date": "2026-12-26",
       "changes": [
