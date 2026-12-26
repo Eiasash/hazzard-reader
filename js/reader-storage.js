@@ -982,15 +982,16 @@ window.HazzardStorage = (() => {
       await checkpoint(changes);
       return;
     }
-    // The small notebook keeps the original synchronous storage format.
-    // Free only the entries that this restore replaces, as for Go back.
+    // A full phone can fit either notebook but not a mixture of the
+    // largest keys in both. Shrink first. The reverse order also frees
+    // space before restoring larger originals if a later write fails.
+    const size=(key,value)=>value===null?0:key.length+value.length;
+    const growth=c=>size(c.key,c.next)-size(c.key,c.previous);
     const written=[];
     try{
-      for(const c of changes){
-        if(c.next===null){localStorage.removeItem(c.key);written.push(c);}
-      }
-      for(const c of changes){
-        if(c.next!==null){localStorage.setItem(c.key,c.next);written.push(c);}
+      for(const c of [...changes].sort((a,b)=>growth(a)-growth(b))){
+        physicalPut(c.key,c.next);
+        written.push(c);
       }
     }catch(error){
       for(const {key,previous} of written.reverse())physicalPut(key,previous);
