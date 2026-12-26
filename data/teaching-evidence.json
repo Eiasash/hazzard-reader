@@ -144625,12 +144625,6 @@
       "firstSix": "Third while not directly related to",
       "sha256": "27649da6756749045f64f961018abc39b2963713c47d0eb3921cdb048a5c48f1"
     },
-    "study/79s/sentence/9886448311b132fcbf16@9886448311b132fcbf16ff72b1dc9c679eb7213904242dcf4f2a0fc88217ac66": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1222",
-      "firstSix": "This is especially true for those",
-      "sha256": "9c278ff42bfcb2f26884c870590c6d99c932eb5358130e8b8d8aa3b0d0876b10"
-    },
     "study/79s/sentence/e5aea6691e29fb6a4db1@e5aea6691e29fb6a4db1679fd244634bc4bd6a4f9a34636f6335fa5f3c94b3d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1223",
@@ -466329,6 +466323,20 @@
           "sha256": "7fdbdef2f1125dd2be3f6379e6c7dbdb79aa2788c8d99c8936cd5e0f02940cdf"
         }
       ]
+    },
+    "study/79s/sentence/774788056dcb228aa286@774788056dcb228aa286a52e5e65fed505ede5f92fe5901d43f0a7321f9b10c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "First since the majority of hypertension",
+      "sha256": "762d914707812bb2327ce250aee36267030c7356b7ec50be02aac7105288a85d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1222",
+          "firstSix": "This is especially true for those",
+          "sha256": "9c278ff42bfcb2f26884c870590c6d99c932eb5358130e8b8d8aa3b0d0876b10"
+        }
+      ]
     }
   },
   "corrections": {
@@ -498910,7 +498918,7 @@
     },
     "study/79s": {
       "issue": "summary2-2612/s79/79s",
-      "change": "54d08727dece5dcb39a1be463bcb43ea48d46b3968a68f5df0d97a8476475026"
+      "change": "da88a4f95d428331c838d1943e0a96b8b704a98f87229bf7ea7581608e7d19fd"
     },
     "study/89s": {
       "issue": "lost-facts-2612/89s",
