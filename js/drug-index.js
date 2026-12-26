@@ -89,6 +89,47 @@ window.HazzardDrugs = (() => {
     return {key:kind.toLowerCase()+':'+num.toLowerCase(),label:kind+' '+num,rank};
   }
 
+  // Keep every quoted instruction intact. When text grows or the phone
+  // turns, drop whole lower-priority lines before the existing references.
+  function studyLines(entry,body,titleOf){
+    if(!entry.studyLines?.length)return;
+    const list=el('section','','drug-study-lines');
+    list.setAttribute('aria-label','Study lines');
+    for(const line of entry.studyLines){
+      const item=el('div','','drug-study-line'),text=el('p',line.text);
+      const ch=line.chapter.replace(/s$/,'');
+      const where=line.focus==='revision'?'Revision':ch.startsWith('H')?'Harrison '+ch.slice(1):'Summary';
+      const title=titleOf.get(ch)||line.title||'';
+      const link=el('a',line.label||title||where);
+      link.setAttribute('aria-label',[line.label,where,title].filter(Boolean).join(' · '));
+      link.href='?chapter='+encodeURIComponent(line.chapter)+'&focus='+line.focus+
+        '#medicine-'+encodeURIComponent(line.cue+(line.row?'~'+line.row:''));
+      link.className='drug-study-link';
+      link.append(el('span',' ↗'));
+      item.append(link,text);
+      if(line.years)item.append(el('small','Asked in '+line.years));
+      list.append(item);
+    }
+    body.prepend(list);
+    const summary=body.parentElement.querySelector(':scope>summary');
+    function fit(){
+      if(!list.clientWidth)return;
+      const header=document.getElementById('chapterHeader').getBoundingClientRect();
+      const bottom=document.getElementById('appTabs')?.getBoundingClientRect().top||innerHeight;
+      let room=Math.min(innerHeight,bottom)-header.bottom-summary.offsetHeight-28,shown=false;
+      for(const item of list.children){
+        item.hidden=false;
+        const need=item.offsetHeight;
+        item.hidden=need>room&&shown;
+        if(!item.hidden){room-=need;shown=true;}
+      }
+    }
+    fit();
+    const watch=new ResizeObserver(fit);
+    watch.observe(summary);
+    watch.observe(list);
+  }
+
   function routeKey(params){return JSON.stringify(['drug','drugSearch','drugKind'].map(name=>params.get(name)||''));}
   async function mount(copy) {
     copy.classList.add('drug-index');
@@ -204,9 +245,23 @@ window.HazzardDrugs = (() => {
       rowPromises.set(row,promise);
       return promise;
     }
+    function showStudyStart(entry){
+      if(!entry.open||!entry.isConnected||copy.hidden)return;
+      const lines=entry.querySelector('.drug-study-lines');
+      if(!lines)return;
+      const top=Math.max(scroller.getBoundingClientRect().top,document.getElementById('chapterHeader').getBoundingClientRect().bottom);
+      const rowTop=entry.getBoundingClientRect().top;
+      const bottom=document.getElementById('appTabs')?.getBoundingClientRect().top||innerHeight;
+      if(rowTop<top||lines.getBoundingClientRect().bottom>bottom)
+        scroller.scrollBy({top:rowTop-top-4,behavior:'instant'});
+    }
     results.addEventListener('click',event=>{
       const summary=event.target.closest('details.drug-entry > summary');
-      if(summary&&results.contains(summary)){if(!summary.parentElement.open)populateRow(summary.parentElement);return;}
+      if(summary&&results.contains(summary)){
+        const entry=summary.parentElement;
+        if(!entry.open)populateRow(entry)?.then(()=>requestAnimationFrame(()=>showStudyStart(entry)));
+        return;
+      }
       const link=event.target.closest('a[href]');
       if(!link||link.dataset.drugPageArt||link.origin!==location.origin)return;
       const row=link.closest('.drug-entry');if(!row)return;
@@ -404,6 +459,7 @@ window.HazzardDrugs = (() => {
         link.href=passageURL(s);p.append(link,' · ',el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
+      studyLines(entry,body,titleOf);
     }
     function entryRow(entry,selected,query){
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
@@ -592,7 +648,11 @@ window.HazzardDrugs = (() => {
         else status.textContent=HazzardHealth.trouble.medicineMissing+' '+status.textContent;
       }
       results.replaceChildren(fragment);
-      if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
+      if(selected&&!restoreDrug)requestAnimationFrame(()=>{
+        if(!selected.isConnected)return;
+        selected.scrollIntoView({block:'start'});
+        rowPromises.get(selected)?.then(()=>requestAnimationFrame(()=>showStudyStart(selected)));
+      });
     }
     async function open(){
       status.textContent='Loading medicines…';
