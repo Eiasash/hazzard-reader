@@ -3281,7 +3281,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Both advanced age and vitamin B12 deficiency earned credit. Falls increase with age, and deficiency can impair balance by reducing position sense.**\n\n**A. גיל מבוגר.** Falls become more frequent with increasing age among older people living in the community.\n**B. מין זכר.** In the community, women fall more often than men. The setting matters when comparing the sexes.\n**C. טיפול בתרופות מסוג NSAID.** The adjusted analysis did not show a consistent increase in falls with anti-inflammatory drugs. Gastrointestinal bleeding and kidney injury remain concerns.\n**D. חסר ויטמין B 12.** Vitamin B12 deficiency can damage peripheral nerves and impair vibration and position sense. A patient may lose balance without visual cues.\n\nTrap: Do not use community rates to dismiss risk in men on a ward. In hospitals and institutions, men may fall as often as women or more often.\n\nKey note: The key accepts א, ד. The published key gives credit for multiple answers. Advanced age raises fall risk. Vitamin B12 deficiency can also impair position sense and cause sensory ataxia.\n\nReference · Hazzard 8e, Ch. 43, pp. 633–636, Table 43-1, and Ch. 30, p. 419; Hazzard 8e, p. 312.",
+    "explanation": "**Falls become more frequent with age, and vitamin B12 deficiency can take away position sense and with it balance. In the community women fall more than men, and the most comprehensive review found no added risk with anti-inflammatory drugs.**\n\n**A. גיל מבוגר.** Falls become more frequent with increasing age among older people living in the community.\n**B. מין זכר.** In the community, women fall more often than men. The setting matters when comparing the sexes.\n**C. טיפול בתרופות מסוג NSAID.** The adjusted analysis did not show a consistent increase in falls with anti-inflammatory drugs. Gastrointestinal bleeding and kidney injury remain concerns.\n**D. חסר ויטמין B 12.** Vitamin B12 deficiency can damage peripheral nerves and impair vibration and position sense. A patient may lose balance without visual cues.\n\nTrap: Do not use community rates to dismiss risk in men on a ward. In hospitals and institutions, men may fall as often as women or more often.\n\nKey note: The key accepts א, ד. The published key gives credit for multiple answers. Advanced age raises fall risk. Vitamin B12 deficiency can also impair position sense and cause sensory ataxia.\n\nReference · Hazzard 8e, Ch. 43, pp. 633–636, Table 43-1, and Ch. 30, p. 419; Hazzard 8e, p. 312.",
     "ref": "Hazzard 7e · p. 724-725",
     "images": [],
     "topic": 4,
@@ -3333,7 +3333,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Both advanced age and vitamin B12 deficiency earned credit. Falls increase with age, and deficiency can impair balance by reducing position sense.**\n"
+        "text": "**Falls become more frequent with age, and vitamin B12 deficiency can take away position sense and with it balance. In the community women fall more than men, and the most comprehensive review found no added risk with anti-inflammatory drugs.**\n"
       },
       {
         "options": [
@@ -8691,7 +8691,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Apixaban is the exception. Its main relevance to this fall is the risk of serious bleeding after injury.**\n\n**A. AMIODARONE (PROCOR).** Amiodarone is an antiarrhythmic. Drugs in this class can cause dizziness and contribute to a fall.\n**B. FUROSAMIDE (FUSID).** Furosemide can increase urine volume, frequency and urgency. He fell getting up at night to use the toilet.\n**C. APIXABAN (ELIQUIS).** As an anticoagulant, apixaban increases the consequences of trauma without directly impairing balance.\n**D. ECITRALOPAM (CIPRALEX).** Escitalopram is an antidepressant, a psychoactive drug class consistently associated with falls.\n\nTrap: Escitalopram (Cipralex) can cause drowsiness, which may contribute to falling. Separate that risk from bleeding once a fall has happened.\n\nReference · Hazzard 8e, Ch. 43, p. 634, Ch. 45, p. 671, Ch. 47, p. 703, Table 47-4, Hazzard 8e, p. 930, and Ch. 74, p. 1147.",
+    "explanation": "**Apixaban is the exception. Its main relevance to this fall is the risk of serious bleeding after injury.**\n\n**A. AMIODARONE (PROCOR).** Amiodarone is an antiarrhythmic. Drugs in this class can cause dizziness and contribute to a fall.\n**B. FUROSAMIDE (FUSID).** Furosemide can increase urine volume, frequency and urgency. He fell getting up at night to use the toilet.\n**C. APIXABAN (ELIQUIS).** As an anticoagulant, apixaban increases the consequences of trauma without directly impairing balance.\n**D. ECITRALOPAM (CIPRALEX).** Escitalopram is an antidepressant, a psychoactive drug class consistently associated with falls.\n\nTrap: It is tempting to clear amiodarone, because it is a drug for the heart. Antiarrhythmics act on the brain too and can cause dizziness, while the danger of an anticoagulant is bleeding once he has fallen.\n\nReference · Hazzard 8e, Ch. 43, p. 634, Ch. 45, p. 671, Ch. 47, p. 703, Table 47-4, and Ch. 74, p. 1147.",
     "ref": "Hazzard 7e · p. 725",
     "images": [],
     "topic": 4,
@@ -8760,7 +8760,7 @@
         ]
       },
       {
-        "text": "\nTrap: Escitalopram (Cipralex) can cause drowsiness, which may contribute to falling. Separate that risk from bleeding once a fall has happened.\n\nReference · Hazzard 8e, Ch. 43, p. 634, Ch. 45, p. 671, Ch. 47, p. 703, Table 47-4, Hazzard 8e, p. 930, and Ch. 74, p. 1147."
+        "text": "\nTrap: It is tempting to clear amiodarone, because it is a drug for the heart. Antiarrhythmics act on the brain too and can cause dizziness, while the danger of an anticoagulant is bleeding once he has fallen.\n\nReference · Hazzard 8e, Ch. 43, p. 634, Ch. 45, p. 671, Ch. 47, p. 703, Table 47-4, and Ch. 74, p. 1147."
       }
     ]
   },
@@ -72651,7 +72651,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Gait speed below 0.8 m/s indicates impaired mobility. After one uncomplicated fall this places her at intermediate risk and warrants strength and balance training.**\n\n**A. Routine advice with annual reassessment.** Annual review with primary prevention fits a low-risk person, whereas her walking speed indicates impairment.\n**B. Targeted strength and balance training.** One nonsevere fall with slow walking is the pattern most suited to this exercise intervention.\n**C. Comprehensive multifactorial falls assessment.** Recurrent falls, injury, inability to rise or frailty would raise risk, but none accompanies this isolated trip.\n**D. Specialist assessment for transient blackouts.** Loss of consciousness would change the evaluation, whereas she remained conscious through a mechanical fall.\n\nTrap: A Timed Up and Go result alone is a poor basis for routine advice. Consider the observed walking impairment when selecting treatment.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641. Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow. NICE NG249, 2025, recommendations 1.1.3–1.1.6.",
+    "explanation": "**Gait speed below 0.8 m/s indicates impaired mobility. After one uncomplicated fall this places her at intermediate risk and warrants strength and balance training.**\n\n**A. Routine advice with annual reassessment.** Annual review with primary prevention fits a low-risk person, whereas her walking speed indicates impairment.\n**B. Targeted strength and balance training.** One nonsevere fall with slow walking is the pattern most suited to this exercise intervention.\n**C. Comprehensive multifactorial falls assessment.** Recurrent falls, injury, inability to rise or frailty would raise risk, but none accompanies this isolated trip.\n**D. Specialist assessment for transient blackouts.** Loss of consciousness would change the evaluation, whereas she remained conscious through a mechanical fall.\n\nTrap: A Timed Up and Go result alone is a poor basis for routine advice. Consider the observed walking impairment when selecting treatment.\n\nKey note: Hazzard advises further assessment and an individual plan after one or more falls in the past year with a poor balance or gait test. The World Falls Guidelines 2022, however, keep the full multifactorial assessment for high-risk falls and give strength and balance exercise after one mild fall with slow gait.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641. Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow. NICE NG249, 2025, recommendations 1.1.3–1.1.6.",
     "ref": "Hazzard 8e, Ch. 43, pp. 637, 641. Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow. NICE NG249, 2025, recommendations 1.1.3–1.1.6",
     "images": [],
     "topic": 4,
@@ -72722,7 +72722,7 @@
         ]
       },
       {
-        "text": "\nTrap: A Timed Up and Go result alone is a poor basis for routine advice. Consider the observed walking impairment when selecting treatment.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641. Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow. NICE NG249, 2025, recommendations 1.1.3–1.1.6."
+        "text": "\nTrap: A Timed Up and Go result alone is a poor basis for routine advice. Consider the observed walking impairment when selecting treatment.\n\nKey note: Hazzard advises further assessment and an individual plan after one or more falls in the past year with a poor balance or gait test. The World Falls Guidelines 2022, however, keep the full multifactorial assessment for high-risk falls and give strength and balance exercise after one mild fall with slow gait.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641. Montero-Odasso et al., Age and Ageing 2022, Assessment and algorithm flow. NICE NG249, 2025, recommendations 1.1.3–1.1.6."
       }
     ],
     "sourceOptionOrder": true,
@@ -79032,7 +79032,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Use stimulus-control therapy to break the association between bed and lying awake watching the clock. If she cannot sleep, leave bed safely for a quiet activity and return when sleepy.**\n\n**A. Evening bright light therapy.** Evening light helps an unusually early sleep schedule, whereas her problem is prolonged waking overnight.\n**B. Stimulus-control therapy.** After about 20 minutes awake, she should leave bed safely and return when sleepy.\n**C. Low-dose bedtime trazodone.** Without depression, the short-lived sleep benefit offers little help for a year of insomnia.\n**D. Short-acting bedtime zolpidem.** Zolpidem increases the risk of falls and fractures in someone who has already fallen twice.\n\nTrap: Low-dose trazodone offered only brief benefit in patients without depression, so any initial improvement may fade.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and Ch. 44, pp. 659, 661–662.",
+    "explanation": "**Use stimulus-control therapy to break the association between bed and lying awake watching the clock. If she cannot sleep, leave bed safely for a quiet activity and return when sleepy.**\n\n**A. Evening bright light therapy.** Evening light helps an unusually early sleep schedule, whereas her problem is prolonged waking overnight.\n**B. Stimulus-control therapy.** After about 20 minutes awake, she should leave bed safely and return when sleepy.\n**C. Low-dose bedtime trazodone.** Trazodone is an antidepressant, a class linked to falls, and she has already fallen twice. In patients without depression its benefit for sleep faded after 2 weeks.\n**D. Short-acting bedtime zolpidem.** Zolpidem increases the risk of falls and fractures in someone who has already fallen twice.\n\nTrap: It is tempting to see trazodone as the safe choice beside zolpidem. Both are psychoactive drugs, and such drugs are linked to falls.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and Ch. 44, pp. 659, 661–662.",
     "ref": "Hazzard 8e, Ch. 43, pp. 634, 639 and Ch. 44, pp. 659, 661–662",
     "images": [],
     "topic": 4,
@@ -79069,7 +79069,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose bedtime trazodone.** Without depression, the short-lived sleep benefit offers little help for a year of insomnia."
+          "body": ". Low-dose bedtime trazodone.** Trazodone is an antidepressant, a class linked to falls, and she has already fallen twice. In patients without depression its benefit for sleep faded after 2 weeks."
         }
       ],
       [
@@ -79105,7 +79105,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low-dose trazodone offered only brief benefit in patients without depression, so any initial improvement may fade.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and Ch. 44, pp. 659, 661–662."
+        "text": "\nTrap: It is tempting to see trazodone as the safe choice beside zolpidem. Both are psychoactive drugs, and such drugs are linked to falls.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and Ch. 44, pp. 659, 661–662."
       }
     ],
     "content_changed": true
@@ -110409,7 +110409,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prioritize rapid stepping practice because his toes catch when he tries to place his feet on successive targets.**\n\n**A. Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if five rises took him more than 12 seconds or he needed his arms.\n**B. Rapid stepping practice.** His strength is good, but he cannot place his feet quickly enough to recover a step. Training in quick, accurate stepping reduces falls and treats that deficit.\n**C. Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but walking alone does not prevent falls.\n**D. Calf stretching.** Stretching helps a stiff ankle. It would come first if he could not bring his heel to the floor.\n\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638.",
+    "explanation": "**Prioritize rapid stepping practice because his toes catch when he tries to place his feet on successive targets.**\n\n**A. Loaded chair rises.** Loaded chair rises build thigh strength. They would come first if five rises took him more than 12 seconds or he needed his arms.\n**B. Rapid stepping practice.** His strength is good, but he cannot place his feet quickly enough to recover a step. Training in quick, accurate stepping reduces falls and treats that deficit.\n**C. Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but it is uncertain whether walking alone prevents falls.\n**D. Calf stretching.** Stretching helps a stiff ankle. It would come first if he could not bring his heel to the floor.\n\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638. Sherrington et al., Exercise for preventing falls in older people living in the community, Cochrane Database of Systematic Reviews 2019, abstract, Main results.",
     "ref": "Hazzard 8e, Ch. 43, pp. 637, 638",
     "images": [],
     "topic": 4,
@@ -110445,7 +110445,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but walking alone does not prevent falls."
+          "body": ". Longer walks on level ground.** Walking builds endurance. It would come first if he tired after a short distance, but it is uncertain whether walking alone prevents falls."
         }
       ],
       [
@@ -110481,7 +110481,7 @@
         ]
       },
       {
-        "text": "\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638."
+        "text": "\nTrap: Loaded chair rises target leg strength, so watch what happens when he has to place a foot quickly on a target.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 638. Sherrington et al., Exercise for preventing falls in older people living in the community, Cochrane Database of Systematic Reviews 2019, abstract, Main results."
       }
     ],
     "content_changed": true,
@@ -202826,7 +202826,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Use the Timed Up and Go to screen for fall risk. It identifies a need for closer assessment but has limited predictive value on its own in the community.**\n\n**A. מבחן TIMED UP AND GO.** Time rising from a chair, walking 3 m, turning, returning and sitting. Observe the quality of the transfers and gait too.\n**B. מדד BBARTHEL.** The Barthel index measures independence in daily tasks. Its mobility items describe what help a person needs.\n**C. אומדן FIM.** The Functional Independence Measure (FIM) estimates the type and amount of assistance needed in daily life.\n**D. FRAILTY לפי FRIED.** Meeting at least three of the five Fried criteria identifies physical frailty. That is a different assessment.\n\nTrap: Slow walking is part of the Fried frailty assessment. Here the examiner observes transfers as well as gait.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2, Ch. 42, p. 619, and Ch. 50, p. 743. Cournan, Rehabilitation Nursing 2011, PDF p. 2.",
+    "explanation": "**Use the Timed Up and Go to screen for fall risk. It identifies a need for closer assessment but has limited predictive value on its own in the community.**\n\n**A. מבחן TIMED UP AND GO.** Time rising from a chair, walking 3 m, turning, returning and sitting. Observe the quality of the transfers and gait too.\n**B. מדד BBARTHEL.** The Barthel index measures independence in daily tasks. Its mobility items describe what help a person needs.\n**C. אומדן FIM.** The Functional Independence Measure (FIM) estimates the type and amount of assistance needed in daily life.\n**D. FRAILTY לפי FRIED.** The Fried criteria identify physical frailty when at least three of the five are present. A fall in a frail person counts as high risk, but these criteria are not among the validated screens for falls.\n\nTrap: Slow walking is part of the Fried frailty assessment. Here the examiner observes transfers as well as gait.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2, Ch. 42, p. 619, and Ch. 50, p. 743. Cournan, Rehabilitation Nursing 2011, PDF p. 2. World Falls Guidelines 2022, Assessment and algorithm flow.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -202865,7 +202865,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". FRAILTY לפי FRIED.** Meeting at least three of the five Fried criteria identifies physical frailty. That is a different assessment."
+          "body": ". FRAILTY לפי FRIED.** The Fried criteria identify physical frailty when at least three of the five are present. A fall in a frail person counts as high risk, but these criteria are not among the validated screens for falls."
         }
       ]
     ],
@@ -202894,7 +202894,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slow walking is part of the Fried frailty assessment. Here the examiner observes transfers as well as gait.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2, Ch. 42, p. 619, and Ch. 50, p. 743. Cournan, Rehabilitation Nursing 2011, PDF p. 2."
+        "text": "\nTrap: Slow walking is part of the Fried frailty assessment. Here the examiner observes transfers as well as gait.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2, Ch. 42, p. 619, and Ch. 50, p. 743. Cournan, Rehabilitation Nursing 2011, PDF p. 2. World Falls Guidelines 2022, Assessment and algorithm flow."
       }
     ]
   },
@@ -216175,7 +216175,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**His Alternate Step Test is slow enough to predict an increased risk of falling.**\n\n**A. ערך צפיפות עצם T-SCORE של -2.7.** His T-score of −2.7 falls below the osteoporosis threshold of −2.5. It indicates fracture risk without measuring balance.\n**B. ירידה של 10 mmHg בלחץ הדם הסיסטולי במעבר בין שכיבה לעמידה.** The systolic pressure must fall by at least 20 mm Hg to meet the systolic criterion. A drop of 10 mm Hg is the diastolic criterion.\n**C. זמן ביצוע Alternate Step Test מתוזמן ב-17 שניות להשלמת 8 צעדים.** Place the feet alternately on an 18 cm step as fast as possible. More than 10 seconds for eight steps indicates impaired performance.\n**D. זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** His Timed Up and Go takes 10 seconds, within the screening limit. More than 12 seconds calls for further evaluation.\n\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard uses this limit to prompt assessment. The falls chapter instead reports that no single cutoff reliably predicts falls in community-dwelling older adults.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121.",
+    "explanation": "**His Alternate Step Test is slow enough to predict an increased risk of falling.**\n\n**A. ערך צפיפות עצם T-SCORE של -2.7.** His T-score of −2.7 falls below the osteoporosis threshold of −2.5. It indicates fracture risk without measuring balance.\n**B. ירידה של 10 mmHg בלחץ הדם הסיסטולי במעבר בין שכיבה לעמידה.** The systolic pressure must fall by at least 20 mm Hg to meet the systolic criterion. A drop of 10 mm Hg is the diastolic criterion.\n**C. זמן ביצוע Alternate Step Test מתוזמן ב-17 שניות להשלמת 8 צעדים.** Place the feet alternately on an 18 cm step as fast as possible. More than 10 seconds for eight steps indicates impaired performance.\n**D. זמן ביצוע Timed Up & Go מתוזמן ב-10 שניות.** His Timed Up and Go takes 10 seconds, within the screening limit. More than 12 seconds calls for further evaluation.\n\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: For the Timed Up and Go, the assessment chapter of Hazzard uses more than 12 seconds to prompt further evaluation, whereas its falls chapter recommends no cut-off.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121.",
     "ref": "Hazzard 8e · p. 637 · Table 43-2",
     "images": [],
     "topic": 4,
@@ -216243,7 +216243,7 @@
         ]
       },
       {
-        "text": "\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: Hazzard uses this limit to prompt assessment. The falls chapter instead reports that no single cutoff reliably predicts falls in community-dwelling older adults.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121."
+        "text": "\nTrap: Several timed tasks look alike on paper. Ask whether he stepped repeatedly onto a platform or rose, walked and turned before applying any cutoff.\n\nKey note: For the Timed Up and Go, the assessment chapter of Hazzard uses more than 12 seconds to prompt further evaluation, whereas its falls chapter recommends no cut-off.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–637, Table 43-2, Ch. 51, p. 759, and Ch. 77, p. 1193; Hazzard 8e, Ch. 8, p. 121."
       }
     ]
   },
@@ -230088,7 +230088,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The Timed Up and Go is useful for screening. A slow time also earned credit as proof of high risk, but it cannot reliably predict a fall in a community dweller.**\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow result justifies concern, but even a very slow time does not establish high fall risk by itself.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Her loss of confidence makes a simple mobility screen useful even if she cannot recall a fall.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** She must rise, walk, turn and sit down. That sequence involves much more than hip muscle strength.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** Record how she transfers and walks as well as the time. No single cutoff reliably separates community dwellers who will fall from those who will not.\n\nTrap: A reassuring time does not replace a fall history. Since she is unsure whether she fell last year, try to clarify that history.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, pp. 636–637.",
+    "explanation": "**The Timed Up and Go is a simple first screen that shows who needs a balance and gait assessment. Its power to predict falls in the community is limited, and no cut-off can be recommended.**\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow result justifies concern, but even a very slow time does not establish high fall risk by itself.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Her loss of confidence makes a simple mobility screen useful even if she cannot recall a fall.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** She must rise, walk, turn and sit down. That sequence involves much more than hip muscle strength.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** Record how she transfers and walks as well as the time. No single cutoff reliably separates community dwellers who will fall from those who will not.\n\nTrap: A reassuring time does not replace a fall history. Since she is unsure whether she fell last year, try to clarify that history.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, pp. 636–637.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -230144,7 +230144,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The Timed Up and Go is useful for screening. A slow time also earned credit as proof of high risk, but it cannot reliably predict a fall in a community dweller.**\n"
+        "text": "**The Timed Up and Go is a simple first screen that shows who needs a balance and gait assessment. Its power to predict falls in the community is limited, and no cut-off can be recommended.**\n"
       },
       {
         "options": [
@@ -240404,7 +240404,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Expedited first-eye cataract surgery reduced falls. The other credited intervention was single-vision distance glasses for regular multifocal wearers who are active outdoors.**\n\n**A. שימוש במכשיר שמיעה.** A later secondary analysis found 27% fewer reported falls over three years with a hearing intervention.\n**B. ניתוח קטרקט.** Expediting surgery on the first eye lowered the fall rate by 34%. The reduction after surgery on the second eye did not reach statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D may reduce falls in residential care, but routine supplementation has not prevented falls among community dwellers.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Regular multifocal wearers received single-vision distance glasses and counseling for outdoor use. The subgroup active outdoors had 40% fewer falls.\n\nTrap: Hearing aids were tested together with counseling. That result does not isolate the effect of fitting an aid alone.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Expedited first-eye cataract surgery reduces falls. The benefit from changing glasses applies specifically to regular multifocal wearers who use single-lens distance glasses outdoors.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639 and p. 499. Goman et al., Lancet Public Health 2025, PMID 40441816, Methods and Findings.",
+    "explanation": "**Two single measures here lowered falls in trials: early surgery on the first cataract, and single-lens distance glasses for multifocal wearers who are often outdoors. Vitamin D did not do so in the community.**\n\n**A. שימוש במכשיר שמיעה.** Hearing aids are not yet an established single measure against falls. A secondary analysis of one randomized trial found 27% fewer reported falls over three years, but the aids came together with counseling.\n**B. ניתוח קטרקט.** Expediting surgery on the first eye lowered the fall rate by 34%. The reduction after surgery on the second eye did not reach statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D may reduce falls in residential care. In the community it has not prevented falls, even in people with a deficiency.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Regular multifocal wearers received single-vision distance glasses and counseling for outdoor use. The subgroup active outdoors had 40% fewer falls. A general vision check with new treatment is different: in one trial it raised falls by about 50%.\n\nTrap: Hearing aids were tested together with counseling. That result does not isolate the effect of fitting an aid alone.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Expedited first-eye cataract surgery reduces falls. The benefit from changing glasses applies specifically to regular multifocal wearers who use single-lens distance glasses outdoors.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639 and p. 499. Goman et al., Lancet Public Health 2025, PMID 40441816, Methods and Findings.",
     "ref": "Hazzard 8e · p. 638,641",
     "images": [],
     "topic": 4,
@@ -240432,7 +240432,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". שימוש במכשיר שמיעה.** A later secondary analysis found 27% fewer reported falls over three years with a hearing intervention."
+          "body": ". שימוש במכשיר שמיעה.** Hearing aids are not yet an established single measure against falls. A secondary analysis of one randomized trial found 27% fewer reported falls over three years, but the aids came together with counseling."
         }
       ],
       [
@@ -240446,20 +240446,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D may reduce falls in residential care, but routine supplementation has not prevented falls among community dwellers."
+          "body": ". תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D may reduce falls in residential care. In the community it has not prevented falls, even in people with a deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Regular multifocal wearers received single-vision distance glasses and counseling for outdoor use. The subgroup active outdoors had 40% fewer falls."
+          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Regular multifocal wearers received single-vision distance glasses and counseling for outdoor use. The subgroup active outdoors had 40% fewer falls. A general vision check with new treatment is different: in one trial it raised falls by about 50%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Expedited first-eye cataract surgery reduced falls. The other credited intervention was single-vision distance glasses for regular multifocal wearers who are active outdoors.**\n"
+        "text": "**Two single measures here lowered falls in trials: early surgery on the first cataract, and single-lens distance glasses for multifocal wearers who are often outdoors. Vitamin D did not do so in the community.**\n"
       },
       {
         "options": [
@@ -242662,7 +242662,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Escitalopram is the antidepressant on his list. This drug class is consistently associated with falls in both community and residential settings.**\n\n**A. ASPIRIN.** With aspirin, weigh cardiovascular benefit against bleeding risk. It is outside the psychoactive drug classes most consistently linked to falling.\n**B. ESCITALOPRAM (CIPRALEX).** Review escitalopram alongside other medicines that act on the brain, including sedatives and antipsychotics.\n**C. VALSARTAN (VECTOR).** Evidence varies by blood pressure drug class. Angiotensin system blockers have even been associated with fewer falls.\n**D. MIRABEGRON (BETMIGA).** Mirabegron treats his bladder symptoms. Monitor blood pressure and pulse because both can increase.\n\nTrap: Valsartan would count in the 24 hours after it is started or its dose is changed. He has taken it for years.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140.",
+    "explanation": "**Escitalopram is the antidepressant on his list. This drug class is consistently associated with falls in both community and residential settings.**\n\n**A. ASPIRIN.** With aspirin, weigh cardiovascular benefit against bleeding risk. It is outside the psychoactive drug classes most consistently linked to falling.\n**B. ESCITALOPRAM (CIPRALEX).** Review escitalopram alongside other medicines that act on the brain, including sedatives and antipsychotics.\n**C. VALSARTAN (VECTOR).** Evidence varies by blood pressure drug class. Angiotensin system blockers have even been associated with fewer falls.\n**D. MIRABEGRON (BETMIGA).** Mirabegron acts on the bladder and is not a psychoactive drug. It can raise the blood pressure and the pulse, so check those.\n\nTrap: Valsartan would count in the 24 hours after it is started or its dose is changed. He has taken it for years.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712; Hazzard 8e, p. 1140.",
     "ref": "Hazzard 8e · p. 634-636",
     "images": [],
     "topic": 4,
@@ -242701,7 +242701,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MIRABEGRON (BETMIGA).** Mirabegron treats his bladder symptoms. Monitor blood pressure and pulse because both can increase."
+          "body": ". MIRABEGRON (BETMIGA).** Mirabegron acts on the bladder and is not a psychoactive drug. It can raise the blood pressure and the pulse, so check those."
         }
       ]
     ],
@@ -250852,7 +250852,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange a multifactorial falls assessment. His injury needed medical treatment, placing him at high risk despite a single fall and normal gait.**\n\n**A. Multifactorial falls risk assessment.** Suturing the wound counts as treatment even though he stood up independently.\n**B. Repeat gait speed screening in 12 months.** Annual rescreening suits a low-risk person whose fall caused no significant injury.\n**C. Group strength and balance exercise.** His walking speed of 1.1 m/s exceeds the 0.8 m/s risk threshold. Exercise alone does not address all his risks.\n**D. Start daily vitamin D supplements.** Recommend supplementation when he is at risk of deficiency. It cannot replace assessment after an injury.\n\nTrap: Before scheduling repeat gait screening, ask what happened after the fall. Slipping on ice explains the trigger, not the consequences.\n\nReference · Hazzard 8e, Ch. 43, pp. 633, 634, 637 and NICE NG249, recommendation 1.1.3, and World Guidelines for Falls Prevention 2022, Risk stratification.",
+    "explanation": "**Arrange a multifactorial falls assessment. His injury needed medical treatment, placing him at high risk despite a single fall and normal gait.**\n\n**A. Multifactorial falls risk assessment.** Suturing the wound counts as treatment even though he stood up independently.\n**B. Repeat gait speed screening in 12 months.** Annual rescreening suits a low-risk person whose fall caused no significant injury.\n**C. Group strength and balance exercise.** His walking speed of 1.1 m/s exceeds the 0.8 m/s risk threshold. Exercise alone does not address all his risks.\n**D. Start daily vitamin D supplements.** Vitamin D is for a patient at risk of deficiency. In the community it has not prevented falls, and it cannot replace the assessment after an injury.\n\nTrap: Before scheduling repeat gait screening, ask what happened after the fall. Slipping on ice explains the trigger, not the consequences.\n\nReference · Hazzard 8e, Ch. 43, pp. 633, 634, 637, 639 and NICE NG249, recommendation 1.1.3, and World Guidelines for Falls Prevention 2022, Risk stratification and Vitamin D interventions.",
     "ref": "Hazzard 8e, Ch. 43, pp. 633, 634, 637 and NICE NG249, recommendation 1.1.3, and World Guidelines for Falls Prevention 2022, Risk stratification",
     "images": [],
     "topic": 4,
@@ -250896,7 +250896,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start daily vitamin D supplements.** Recommend supplementation when he is at risk of deficiency. It cannot replace assessment after an injury."
+          "body": ". Start daily vitamin D supplements.** Vitamin D is for a patient at risk of deficiency. In the community it has not prevented falls, and it cannot replace the assessment after an injury."
         }
       ]
     ],
@@ -250925,7 +250925,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before scheduling repeat gait screening, ask what happened after the fall. Slipping on ice explains the trigger, not the consequences.\n\nReference · Hazzard 8e, Ch. 43, pp. 633, 634, 637 and NICE NG249, recommendation 1.1.3, and World Guidelines for Falls Prevention 2022, Risk stratification."
+        "text": "\nTrap: Before scheduling repeat gait screening, ask what happened after the fall. Slipping on ice explains the trigger, not the consequences.\n\nReference · Hazzard 8e, Ch. 43, pp. 633, 634, 637, 639 and NICE NG249, recommendation 1.1.3, and World Guidelines for Falls Prevention 2022, Risk stratification and Vitamin D interventions."
       }
     ],
     "content_changed": true
@@ -700064,7 +700064,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer single-lens distance glasses and counseling for outdoor walking. Multifocals can blur ground-level hazards, and she walks outside daily.**\n\n**A. Single-lens distance spectacles.** In regular outdoor walkers, this intervention reduced the fall rate by 40%.\n**B. Daily vitamin D supplementation.** Correct deficiency when indicated, but supplementation alone has not prevented falls reliably in community settings.\n**C. Expedited first-eye cataract surgery.** Early surgery on the first affected eye can help patients with cataracts. No cataract is reported.\n**D. Low-vision home hazard modification.** Targeted home modification benefits people with severe low vision. Her difficulty occurs outdoors.\n\nTrap: Before selecting home hazard modification, ask where she fell and which lenses she wore.\n\nReference · Hazzard 8e, Ch. 43, p. 639.",
+    "explanation": "**Offer single-lens distance glasses and counseling for outdoor walking. Multifocals can blur ground-level hazards, and she walks outside daily.**\n\n**A. Single-lens distance spectacles.** In regular outdoor walkers, this intervention reduced the fall rate by 40%.\n**B. Daily vitamin D supplementation.** Her deficiency can be treated for its own sake. In the community vitamin D has not prevented falls, even in people with a deficiency.\n**C. Expedited first-eye cataract surgery.** Early surgery on the first affected eye can help patients with cataracts. No cataract is reported.\n**D. Low-vision home hazard modification.** Targeted home modification benefits people with severe low vision. Her difficulty occurs outdoors.\n\nTrap: Before selecting home hazard modification, ask where she fell and which lenses she wore.\n\nReference · Hazzard 8e, Ch. 43, p. 639.",
     "explanationParts": [
       {
         "text": "**Offer single-lens distance glasses and counseling for outdoor walking. Multifocals can blur ground-level hazards, and she walks outside daily.**\n"
@@ -700105,7 +700105,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily vitamin D supplementation.** Correct deficiency when indicated, but supplementation alone has not prevented falls reliably in community settings."
+          "body": ". Daily vitamin D supplementation.** Her deficiency can be treated for its own sake. In the community vitamin D has not prevented falls, even in people with a deficiency."
         }
       ],
       [
@@ -702700,7 +702700,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer for specialist assessment of possible pacing. Massage reproduced her dizziness with a 4-second pause, but one fall without documented syncope is insufficient to commit her to implantation.**\n\n**A. Arrange expedited cataract extraction.** Expedited cataract extraction prevents falls in older adults with visual impairment from cataracts. No visual or lens impairment is identified in her evaluation.\n**B. Refer for cardiac pacing.** Pacing reduced falls in some studies of cardioinhibitory carotid sinus hypersensitivity. The clearest candidates for implantation have recurrent unpredictable syncope.\n**C. Start vitamin D supplementation.** Vitamin D supplementation prevents falls specifically in people with low vitamin D levels living in residential aged care facilities. This patient lives in the community and has no documented deficiency.\n**D. Implant a loop recorder.** A loop recorder can help investigate unexplained events. Here the reproducible pause already gives the specialist a specific mechanism to assess.\n\nTrap: Before prescribing vitamin D specifically to prevent falls, check for low levels and the care setting. Neither documented deficiency nor residential care applies here.\n\nReference · Hazzard 8e, Ch. 42, p. 619 and Ch. 43, pp. 633, 638, 641. Brignole et al., ESC syncope guideline 2018, p. 1918, PDF p. 36.",
+    "explanation": "**Refer for specialist assessment of possible pacing. Massage reproduced her dizziness with a 4-second pause, but one fall without documented syncope is insufficient to commit her to implantation.**\n\n**A. Arrange expedited cataract extraction.** Expedited cataract extraction prevents falls in older adults with visual impairment from cataracts. No visual or lens impairment is identified in her evaluation.\n**B. Refer for cardiac pacing.** Pacing reduced falls in some studies of cardioinhibitory carotid sinus hypersensitivity. The clearest candidates for implantation have recurrent unpredictable syncope.\n**C. Start vitamin D supplementation.** Vitamin D can lower falls in people with low levels who live in residential care. She lives in the community, where it has not prevented falls, even in people with a deficiency.\n**D. Implant a loop recorder.** A loop recorder can help investigate unexplained events. Here the reproducible pause already gives the specialist a specific mechanism to assess.\n\nTrap: It is tempting to give vitamin D after any fall. In the community it has not prevented falls, and here the massage points to a possible cause that a specialist should assess.\n\nReference · Hazzard 8e, Ch. 42, p. 619 and Ch. 43, pp. 633, 638, 639, 641. Brignole et al., ESC syncope guideline 2018, p. 1918, PDF pp. 18 and 36.",
     "explanationParts": [
       {
         "text": "**Refer for specialist assessment of possible pacing. Massage reproduced her dizziness with a 4-second pause, but one fall without documented syncope is insufficient to commit her to implantation.**\n"
@@ -702726,7 +702726,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before prescribing vitamin D specifically to prevent falls, check for low levels and the care setting. Neither documented deficiency nor residential care applies here.\n\nReference · Hazzard 8e, Ch. 42, p. 619 and Ch. 43, pp. 633, 638, 641. Brignole et al., ESC syncope guideline 2018, p. 1918, PDF p. 36."
+        "text": "\nTrap: It is tempting to give vitamin D after any fall. In the community it has not prevented falls, and here the massage points to a possible cause that a specialist should assess.\n\nReference · Hazzard 8e, Ch. 42, p. 619 and Ch. 43, pp. 633, 638, 639, 641. Brignole et al., ESC syncope guideline 2018, p. 1918, PDF pp. 18 and 36."
       }
     ],
     "optionRationales": [
@@ -702748,7 +702748,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start vitamin D supplementation.** Vitamin D supplementation prevents falls specifically in people with low vitamin D levels living in residential aged care facilities. This patient lives in the community and has no documented deficiency."
+          "body": ". Start vitamin D supplementation.** Vitamin D can lower falls in people with low levels who live in residential care. She lives in the community, where it has not prevented falls, even in people with a deficiency."
         }
       ],
       [

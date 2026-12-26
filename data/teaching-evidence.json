@@ -13905,18 +13905,6 @@
       "firstSix": "The tool is designed to measure",
       "sha256": "f87ac22cce93d27cab6676776fc0af771c07c9a1f2b0735e674d862362163cab"
     },
-    "question/mcq-041747d2188be93271d452d3/option/3@54998df60d48b7a0c557e2127009d84f583bc856d4ae58ee6ed3582e4f7e1225": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "Those individuals who meet at least",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
-    },
-    "question/mcq-041747d2188be93271d452d3/option/3@c6ee083d3f1872e57fcb15594e86bc185fe3773f137f9e693a167f29784099f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "Those individuals who meet at least",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
-    },
     "question/mcq-041747d2188be93271d452d3/trap@74ffb0ff0f60ef26d984f8ddc5cae2c292c18710a33a9376a94086a78ffbbd98": {
       "source": "Hazzard 8e",
       "locator": "p. 619",
@@ -65466,18 +65454,6 @@
       "firstSix": "However a systematic review involving 25",
       "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
     },
-    "question/mcq-2fdd846e83242323d98210d5/opening@27e6914140d23c4515745f026cc6cb93bb9acfad951100dd9233711558876b70": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Best practice guidelines recommend the Timed",
-      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
-    },
-    "question/mcq-2fdd846e83242323d98210d5/opening@3eef80f2e3a493d418c4b40260f266785d36f130e3efbd1c6912a78078feec73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
     "question/mcq-2fdd846e83242323d98210d5/option/0@d5b1061e8e05e088bfb29440780f26d504f8d3130db9d58f1ab8573a153d90b7": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -77261,18 +77237,6 @@
       "locator": "p. 636",
       "firstSix": "In fact there is evidence that",
       "sha256": "1d44f9fd0c1d6854a5e6c4325e032d8da204718956ba16645555db75f7844a69"
-    },
-    "question/mcq-3929e741ee0d01c333a58865/option/3@5c553da7c6eca878962ea544f66f3cbed19676ba71e30ce8553675eaa858a1b4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
-      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e"
-    },
-    "question/mcq-3929e741ee0d01c333a58865/option/3@aed84f7e92d3cbb3656160a14f5bbb1b2aaa59c977876c1dd903e83e04ac0d79": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
-      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e"
     },
     "question/mcq-3929e741ee0d01c333a58865/trap@0d6802f4b75c0ba0cbf929cf854da64a72e01d099e941d7b838b5fa93921a20b": {
       "source": "Hazzard 8e",
@@ -99768,18 +99732,6 @@
       "firstSix": "Medications Both community and institutional studies",
       "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
     },
-    "question/mcq-4cd9324a98a56ce5a20d1d9d/trap@1b5124b33ab88d1d97856f845aec60782a364fc5ab407536c5fa2d0f0e9cfbca": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1147",
-      "firstSix": "For instance a frail older person",
-      "sha256": "0976d61bdae32d0f3db616bbebd3c1200339b9b90d0a391eb151b25f313d59f8"
-    },
-    "question/mcq-4cd9324a98a56ce5a20d1d9d/trap@8b8ef0ba76765a76a1146171993e8831f17120c01159e6ba4529cc1b115c7466": {
-      "source": "Hazzard 8e",
-      "locator": "p. 930",
-      "firstSix": "Though SSRIs are generally well tolerated",
-      "sha256": "d6647174a9746843f1a0be7889ab0c09871e46cd991d2af2a5c64d546cbd610c"
-    },
     "question/mcq-4cdacb95b5a45f9148a306e0/opening@43730dfff262c7ba946411b6d3ad4c27a6986a985a43393314497f9f9a56b5a6": {
       "source": "Hazzard 8e",
       "locator": "p. 946",
@@ -106963,18 +106915,6 @@
       "locator": "PDF p. 79",
       "firstSix": "On the FIMTM instrument item 39L",
       "sha256": "c271cf11bb9205f8a3b5ad91e445081e10d63c17c8cdad8f506caeeb74e1d45c"
-    },
-    "question/mcq-5324b8a6225029bff2dabcee/opening@ece341817e9f1b07524c8ae461c8adf74191849cafe4363b9ac3d1d911ac1c87": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Psychosocial and Demographic Risk Factors Falls",
-      "sha256": "69f1a6319bdb0ee459336f6959e99cf16278560009717e426d0b00de2c7b5a8f"
-    },
-    "question/mcq-5324b8a6225029bff2dabcee/opening@f814947b715fb0fda72f44780fa7fda9c623c6187ae8a92e277976c4988aed99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 419",
-      "firstSix": "And there is a neurologic disorder",
-      "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
     },
     "question/mcq-5324b8a6225029bff2dabcee/option/0@0ffef4e8d5dbea50963e6d4f6da7731e532af6eb2d96f55c3c06f019344b6250": {
       "source": "Hazzard 8e",
@@ -145778,18 +145718,6 @@
       "locator": "section: Falls risk stratification and algorithm",
       "firstSix": "For risk stratification we recommend use",
       "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
-    },
-    "question/mcq-7239d9834e172e57d85c9352/option/3@20c5dd1153267075c5219bf595f2151dadf56c5cd115bcebeb2354872f8c0d39": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Vitamin D interventions",
-      "firstSix": "If older adults are considered at",
-      "sha256": "2b072595b936f7d122df5a2f1d83060179025d053d64c76749cf171407cddd38"
-    },
-    "question/mcq-7239d9834e172e57d85c9352/option/3@c30a89082f4510cb895777de5bb94bc5ad670a17612c9fa4cd3c52af7c50f08e": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Vitamin D interventions",
-      "firstSix": "If older adults are considered at",
-      "sha256": "2b072595b936f7d122df5a2f1d83060179025d053d64c76749cf171407cddd38"
     },
     "question/mcq-7239d9834e172e57d85c9352/trap@545dd54da8b50c865ae6d49841d2a84da29709aeaeb9962797ded799123eb30f": {
       "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
@@ -185654,23 +185582,11 @@
       "firstSix": "If the patient cannot fall asleep",
       "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0"
     },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/2@58dc6b472446c1db4562cdeaaf58be4f4493862c9d5612e9887efebb2a833eed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "In fact a study in the",
-      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71"
-    },
     "question/mcq-93b284dfc4d5668ada0aa526/option/3@944eb71cabc9b4a70148a59ea451184df1e9d4ffb2cebc88426dde5e272577cf": {
       "source": "Hazzard 8e",
       "locator": "p. 659",
       "firstSix": "Concerns remain regarding the risks of",
       "sha256": "fd7f05b30e072d003ecb6516e5aae5883b66f0ef7e4af1ef5237e3ea24550d16"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/trap@b302ac1238c42eb64bc3af736ca43ccc181f75a5046c53f134a03e8782002067": {
-      "source": "Hazzard 8e",
-      "locator": "p. 661",
-      "firstSix": "In fact a study in the",
-      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71"
     },
     "question/mcq-93ccedd90799481334f485da/key-note@6a71964a689f037753edce490365058488cc2c2eaa8af7fcc8e3a3c11b612304": {
       "firstSix": "examination is normal Inflammatory Bowel Disease",
@@ -201574,12 +201490,6 @@
       "firstSix": "The exercise classes comprise balance-specific individually",
       "sha256": "a1342ef7266322af6dd307729a9e49e91dba3a940bbee9d701244cfd3a68fd67"
     },
-    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/2@6103895dc537e689bf6cc5cfadc9aea31aaa946b3f6f79ced7d9ae5ff0b6d0a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "A systematic review showed that greater",
-      "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15"
-    },
     "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/3@d947ab25936abe18e16bf1cf809d69402655c0d91207a9dfd80159fbc040d133": {
       "source": "Hazzard 8e",
       "locator": "p. 638",
@@ -210890,18 +210800,6 @@
       "locator": "p. 1552",
       "firstSix": "The smallest available doses 25 and",
       "sha256": "02d3de24ee0fb1a9ad748a1f4d0d44f4d367eb32d1b387ecfa1e2b4a06f007f7"
-    },
-    "question/mcq-a95e9c5ca09aca36f108c948/key-note@0fbfdb6b2f5720f40a8a5d1c5f97e1b1e5966efcefa68e2825df4d53c96bb5d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
-    "question/mcq-a95e9c5ca09aca36f108c948/key-note@d4855ea6e7dd09abdda76b10039c08a5b89cc310d7ba19559a6e239b3a0295b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 121",
-      "firstSix": "The timed up and go test",
-      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
     },
     "question/mcq-a95e9c5ca09aca36f108c948/opening@44817e90605011733880410c3aeacc334b930f80a61cb97d99baa01eb936502a": {
       "source": "Hazzard 8e",
@@ -265684,18 +265582,6 @@
       "firstSix": "Overall these studies indicate that pacemakers",
       "sha256": "7164a1bb0a912b8d6b44c334c9e19f8107dc8b3866282b83bcdd47c080bd78c0"
     },
-    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@e17a66514f46000b852163dd5c8156780c091d82ec2e29bd7f47ba8e5d3709b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Single intervention strategies shown to successfully",
-      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff"
-    },
-    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@ffd896b680552596c17834bd2d140037131a539663f8aaebf1009ecbd02361f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 633",
-      "firstSix": "Prospective studies undertaken in community settings",
-      "sha256": "803ed8e4e1d12000780c55b31667c42ab4ea30348a6117d8104b8b55962afa87"
-    },
     "question/mcq-da9aa58405e2699ebfa6a2f6/option/3@01d4764dbc5ad2d17f91252f5240ba8f930f932a9271614c8d24cb7362862009": {
       "source": "Hazzard 8e",
       "locator": "p. 641",
@@ -265707,18 +265593,6 @@
       "locator": "p. 641",
       "firstSix": "Individuals presenting with recurrent falls and",
       "sha256": "984704a6e6a6b6a1889b1a35a4b36002dfeae18d10800e5ef2e6ebac3ba89617"
-    },
-    "question/mcq-da9aa58405e2699ebfa6a2f6/trap@55477b4dc7b6ffcb5181b2fe6b10582834bab2135a19504a89c2ffe96fc0bbb7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "Single intervention strategies shown to successfully",
-      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
-    },
-    "question/mcq-da9aa58405e2699ebfa6a2f6/trap@5641a6f2ff59f5c83f4ea52cb8a56f0e377f2c72b43106de5dd0994ad81d77a6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 638",
-      "firstSix": "Single intervention strategies shown to successfully",
-      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
     },
     "question/mcq-dab406d7d1b72255c764472d/opening@bdabf7009add1f782f0c56516df031560845c9241dcb6f3768a7d06113a66318": {
       "source": "Hazzard 8e",
@@ -287024,24 +286898,6 @@
       "firstSix": "Height loss and kyphosis should heighten",
       "sha256": "22a919add6e421d4041220fb822172a7e1365722dc4a1f9cad3739365418163f"
     },
-    "question/mcq-ebb48fc2c1941aee8ce92d21/opening@c2ea33dda42e8e5c7c0019ad141a2794d2479a8a01c65331f159286ddcd0324a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "A third RCT provided single lens",
-      "sha256": "c90cf8e1b224877a9c71bbb9caa7357dda85bbb1cc4bcd48afe2800fc0a63919"
-    },
-    "question/mcq-ebb48fc2c1941aee8ce92d21/opening@f28a6f77668ad3635b09b7a4ae7014dc024227f5d0be8f448f51afa0c928d215": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "The first examined the efficacy of",
-      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651"
-    },
-    "question/mcq-ebb48fc2c1941aee8ce92d21/option/0@d2ad74b108a22bf1449d5e81631a14829813117c24ed5678c6dc22f1ca87b579": {
-      "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
-      "locator": "section: FINDINGS",
-      "firstSix": "In adjusted analyses the intervention group",
-      "sha256": "08315798755cf8a311f8664f758a226a2fc744f3d7c193b99c311d3408caf157"
-    },
     "question/mcq-ebb48fc2c1941aee8ce92d21/option/1@067be4267e4ccc5213c35f231e3d26c84cc5a10deda8273e0e79ceb616ae222c": {
       "source": "Hazzard 8e",
       "locator": "p. 639",
@@ -287053,12 +286909,6 @@
       "locator": "p. 639",
       "firstSix": "The second trial showed that cataract",
       "sha256": "dc2b999cc69fd5b010493ba65903b45682c7c67a09be229733b9898c4b39025a"
-    },
-    "question/mcq-ebb48fc2c1941aee8ce92d21/option/2@4413368222b303921000eaa8992870e864ed8753a5496c11bb93d3e8a6dc7f37": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "Current evidence from systematic reviews and",
-      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
     },
     "question/mcq-ebb48fc2c1941aee8ce92d21/option/3@49bdb56eae76533aac7a71e58b27c5ebae55f6d75604a4cdd5649baaea3a60ec": {
       "source": "Hazzard 8e",
@@ -289399,12 +289249,6 @@
       "locator": "p. 639",
       "firstSix": "This visual intervention involved counseling as",
       "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
-    },
-    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/1@c229b484253a494b2cc8e5037caec00660b4c972fb5a72968fa86089033e9611": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "Current evidence from systematic reviews and",
-      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
     },
     "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/2@8e152e69e53e77d9c438e959d3a4682b16844e07b779038521a2f7e8651f951c": {
       "source": "Hazzard 8e",
@@ -487813,6 +487657,300 @@
       "locator": "PDF p. 9",
       "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
       "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "question/mcq-041747d2188be93271d452d3/option/3@fdeeabe50986e4b1687d9e210d97cb6731cbee160460a368efadcf6576810e12": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "Finally those at high risk include",
+      "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "TABLE 43-2 EXAMPLES OF VALIDATED FALL-RISK",
+          "sha256": "c2e055fc77f5e9455c207f4bb5432968988156ca09e1bcbebe580ce799ab1fed"
+        }
+      ]
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/option/3@4ceebddf8ab602e39b970d3e7f6fe3dd056ef7f71f8ac4d9b5be0e1a4f2e5779": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "A second RCT that assessed vision",
+      "sha256": "40acd5ed80cae7d3ae7db4b2bf85fe37b39a77b4479c229c8dc24af1b6af125e"
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/option/0@6c7395de2b20caa328014a639e762b676f3515261943ee4289ad4f5a9e2a48cc": {
+      "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In adjusted analyses the intervention group",
+      "sha256": "08315798755cf8a311f8664f758a226a2fc744f3d7c193b99c311d3408caf157",
+      "also": [
+        {
+          "source": "guidelines/PubMed-40441816-Goman-2025-LancetPublicHealth-ACHIEVE-hearing-intervention-falls-abstract.txt",
+          "locator": "section: METHODS",
+          "firstSix": "Participants were randomly assigned 1 1",
+          "sha256": "dbdedc07d8876239994409eb24f54003fe84e90450503a94195786ca070a8903"
+        }
+      ]
+    },
+    "question/mcq-4cd9324a98a56ce5a20d1d9d/trap@bda2cc8044c544a36b7d73bb1cd750442c1cc322e8a85ce4b4792e04efaf11dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Antiarrhythmics anticonvulsants and anxiolytics are responsible",
+      "sha256": "f8b7db68691e3189ca44c1463fe9b35c89f04e062c935eedbd95eff90a78ea03",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1147",
+          "firstSix": "For instance a frail older person",
+          "sha256": "0976d61bdae32d0f3db616bbebd3c1200339b9b90d0a391eb151b25f313d59f8"
+        }
+      ]
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/trap@cfda088ba2b86bf6d9d8541f48cdfb2a86d6c82a91e1df64f4edbd5c37090300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+    },
+    "question/mcq-5324b8a6225029bff2dabcee/opening@b896b3df4ccbdfbcb993ce6bc4c266284de5292c5b1e84f109821800bbbb5265": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Psychosocial and Demographic Risk Factors Falls",
+      "sha256": "69f1a6319bdb0ee459336f6959e99cf16278560009717e426d0b00de2c7b5a8f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 419",
+          "firstSix": "And there is a neurologic disorder",
+          "sha256": "40eaff3c09935435a4c099c809aace10fb601fb77969a35cacf4a18748cee715"
+        }
+      ]
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/key-note@1d4e4971f2328cbcbdbc14e253e9090413098eda854381679e87c278d2484569": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "However a systematic review involving 25",
+          "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+        }
+      ]
+    },
+    "question/mcq-a2b9273cef40f7553f70b104/key-note@9679c76af281737dd8c21504726b90ba019f71b8cf2199d7b917b59c0c7fe3a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Community Older people living in",
+      "sha256": "a70ac424146dfb6f9b8a8a3eaead871eba5a88da55727aa4b6814c3334f51928"
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/option/0@762b8de57421e70268549fb09edd1ac601cacb40ebee3af4ad0a3a5793d82138": {
+      "source": "Hazzard 8e",
+      "locator": "p. 638",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/1@4f0b0a3d426138cb41d5eefef1f40393b308569b411a1952678431c06300358d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@38725c749e88c7e9506323fadefbcb93f144b886be07fd0f59574841982332a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "In fact a study in the",
+      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/trap@a44dd4fb4d3429dd4212484b9d71f63d00ac5e3ed778a2d335cc8dfaa3c81bd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352",
+      "also": [
+        {
+          "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+          "locator": "PDF p. 18",
+          "firstSix": "Syncope was induced in only 5",
+          "sha256": "7c92487be71125907fe5529af5542518f02aee9f04e341685a0bbf42a3724130"
+        }
+      ]
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/3@2736d8787530f872a64f9022ae0c3ca8c658c871574ae920c5efbc269f192c9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Falls risk stratification and algorithm",
+          "firstSix": "An adult who sustains an injury",
+          "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125"
+        }
+      ]
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/option/2@c0bfcd04dc14e51b6e0301b331bf61c032c2aeadff2b99c29aca57e1bb416aa3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-ed6e77e2d26c2c83ba4d4c6d/option/1@db989d1a20ac22bb5f5edcc53b0befe6d32e951e1831bf0fce34fc79de15e231": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-5324b8a6225029bff2dabcee/opening@390382985d03313475bece355ef2d481d661b4a6a81874434ba7d4033eb488e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Psychosocial and Demographic Risk Factors Falls",
+      "sha256": "69f1a6319bdb0ee459336f6959e99cf16278560009717e426d0b00de2c7b5a8f",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 636",
+          "firstSix": "inconsistent across studies but the most",
+          "sha256": "1e28b4abcb458e85688254a30343926194249ada186c9ba9edfd0720fc115341"
+        }
+      ]
+    },
+    "question/mcq-3929e741ee0d01c333a58865/option/3@05fc6f9620bd13aad387ca6031147124832fab4cdb5b8a06c1d74bbb4a9320be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e"
+    },
+    "question/mcq-4cd9324a98a56ce5a20d1d9d/trap@e69751174890c8b179e9b262232014b2dd63f7b637413913b14609381c712d5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 671",
+      "firstSix": "Antiarrhythmics anticonvulsants and anxiolytics are responsible",
+      "sha256": "f8b7db68691e3189ca44c1463fe9b35c89f04e062c935eedbd95eff90a78ea03"
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/trap@242327be632d10666bc29ee5e20b14bbd7db05c29c6a12dfeaf4667224014a64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/trap@285a4adbe5e09e56e090200d50fc577acd597ea89e86957dc45c6528a9e1bf72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/2@d59318d3dbe77ec1daab1e96fac4c69aafd6455679e8abd6c38a0df1d28e6045": {
+      "source": "guidelines/PubMed-30703272-Sherrington-2019-Cochrane-exercise-falls-community-abstract.txt",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "We are uncertain of the effects",
+      "sha256": "a0054d39d61b5908cde4343b01469ba6574c2de9d91e6317a086eb4dc9b191e6"
+    },
+    "question/mcq-2fdd846e83242323d98210d5/opening@a4abc8660949b66480abbfbd49dc1eb0e5df574c7c7bc1ed24595ea5a3ddb3fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-3929e741ee0d01c333a58865/option/3@20fc96f69f1b30eb668571b2bc8052a37879caa4da5a303a5839ba7fd724c47e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 634",
+          "firstSix": "Medications Both community and institutional studies",
+          "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+        }
+      ]
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@13ce3b57ec7c842dbae478476d8c12ec435d8365051ffdae279a93fd065c4e71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-041747d2188be93271d452d3/option/3@77120eab8a97544791ff1e48d66491d94fc0840cd27f55e3d4978e6ffe8da46a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "question/mcq-2fdd846e83242323d98210d5/opening@3307c98749ce35fc3e4fb593b6a22a4c47e66131101b049f37121be9bbbc9186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Best practice guidelines recommend the Timed",
+      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
+    },
+    "question/mcq-a2b9273cef40f7553f70b104/key-note@00fc3f9f2b00cc92cdc105ac1e0a478ff3b23d66efb37781c26a9f7c8bb5a3e3": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment and algorithm flow",
+      "firstSix": "Older adults who had a single",
+      "sha256": "dc7be73e53bc1c8bfa42059ef2a8bd07298ace64c3d3ed43f698866797e602d6",
+      "also": [
+        {
+          "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+          "locator": "section: Assessment and algorithm flow",
+          "firstSix": "Finally those at high risk include",
+          "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37"
+        }
+      ]
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@565d3691d3b4d75821850034531327b89768b92c10abb24e557a9e9f4c418885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 634",
+      "firstSix": "Medications Both community and institutional studies",
+      "sha256": "658ebd46195a110f1a3d2c164105336bd9366eb8e28747790c8d2e9f5dd4fc2a"
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/opening@163b8de4f4c20d23762170fd08e4b872ea06d1149fab736d1ff191b2f815410b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "The first examined the efficacy of",
+      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "This visual intervention involved counseling as",
+          "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+        }
+      ]
+    },
+    "question/mcq-da9aa58405e2699ebfa6a2f6/option/2@71042a2cd93142740956e78ad60321dffc5aa93867fbad1e5f5d1e8a15889ff4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 633",
+      "firstSix": "Single intervention strategies shown to successfully",
+      "sha256": "86f633aba5f5e45573f1e454e60967911a43691f8e989be307622c21d61454ff",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 639",
+          "firstSix": "Current evidence from systematic reviews and",
+          "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+        }
+      ]
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/opening@dd21a08920f9401c7270d1351ecca8256d2b64f0efd8ff220826adce0305fb04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/3@19f06a4978ac88e44367d8674e51bb40e5ec3006d39669ee2c808239c83ce2cc": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Vitamin D interventions",
+      "firstSix": "If older adults are considered at",
+      "sha256": "2b072595b936f7d122df5a2f1d83060179025d053d64c76749cf171407cddd38"
+    },
+    "question/mcq-ebb48fc2c1941aee8ce92d21/option/2@5e8be827d90428c3928295f4434467f2cc4abcb732af94828de65c3f898215d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "Current evidence from systematic reviews and",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352"
     }
   },
   "corrections": {
@@ -490869,8 +491007,8 @@
       "change": "735dccb586fddcc82757bc452a1a2a846b28d5d00cf1d55964b26ee4f1b206a7"
     },
     "question/mcq-041747d2188be93271d452d3": {
-      "issue": "explanation-contrast",
-      "change": "2c48042434c4fca7160c4dbd300cf3d454ce8410b1c5855d33251246297bcbff"
+      "issue": "t1-2612/s43/mcq-041747d2188be93271d452d3",
+      "change": "fc77dab9d699503c2c66f297ef0393bf73f606b970dca75288ee02dbbea137f2"
     },
     "question/mcq-04182e576b08982e7e75a1af": {
       "issue": "explanation-contrast",
@@ -495717,8 +495855,8 @@
       "change": "d00eecf1df2f87c563ec2496c8ec8f55b38f5d9f2f2a63bbacdde848a9f4bbbc"
     },
     "question/mcq-2fdd846e83242323d98210d5": {
-      "issue": "explanation-contrast",
-      "change": "a7f35f3c4c458792ebdce35c731549d033035a022d8262e9fcaeb0d4ccd70c12"
+      "issue": "t1-2612/s43/mcq-2fdd846e83242323d98210d5",
+      "change": "f484d99f6e94677a4666a05f3f1a093edf4f2cd9d2d08a25a6bbbdcf02bfa320"
     },
     "question/mcq-2fe2599fffb8850de97c2d42": {
       "issue": "explanation-contrast",
@@ -496789,8 +496927,8 @@
       "change": "6517223ed899d079c8c476eefe2d652ec056a50a75ab24d2b041a2fd4008798e"
     },
     "question/mcq-3929e741ee0d01c333a58865": {
-      "issue": "lost-facts-2612/mcq-3929e741ee0d01c333a58865",
-      "change": "c6d7497cbed03e13b09541616c9bd930849fad75b80cd56d853f17791a346c4b"
+      "issue": "t1-2612/s43/mcq-3929e741ee0d01c333a58865",
+      "change": "d4ae2c3cdfd0442374e41350702dadbeb10d7f58decd25295a534308072f5d5b"
     },
     "question/mcq-392a084da2a4b39dd0a1eaed": {
       "issue": "explanation-contrast",
@@ -498861,8 +498999,8 @@
       "change": "1d204732bf98e439b6b1604a456be817b76804738673d0fe0763e71fee094864"
     },
     "question/mcq-4cd9324a98a56ce5a20d1d9d": {
-      "issue": "explanation-contrast",
-      "change": "e53af239563c9dddde886f04bfcd6930aa909b7c35db7fadff14a21df63aba84"
+      "issue": "t1-2612/s43/mcq-4cd9324a98a56ce5a20d1d9d",
+      "change": "85f8c40353d49f0fd374c336da1a297dfe8a55e9eb007c41401fb8b734d19bf6"
     },
     "question/mcq-4cdacb95b5a45f9148a306e0": {
       "issue": "explanation-contrast",
@@ -499553,8 +499691,8 @@
       "change": "89f1e6dc3f10b0bd88065c6317680b06508a5759b85f66126083ddaf2091444b"
     },
     "question/mcq-5324b8a6225029bff2dabcee": {
-      "issue": "explanation-contrast",
-      "change": "b5ac0bc3b1b147777941d281d5afac09de54266cffc40e578f94f24f004ee0b8"
+      "issue": "t1-2612/s43/mcq-5324b8a6225029bff2dabcee",
+      "change": "f8df1cd93ecc77dad29ca966f52ae5c757a3c3601a681f0b6abb14b38de7deca"
     },
     "question/mcq-5325db78de9e1a87bab36580": {
       "issue": "parked-unchecked-16.12.2026",
@@ -502997,8 +503135,8 @@
       "change": "9b44a086a91fb6a7b85a76e2f2b52f0e37904562bb71bbc8d6d8bbaeeb52f81b"
     },
     "question/mcq-7239d9834e172e57d85c9352": {
-      "issue": "explanation-contrast",
-      "change": "df281254f299c86d172cabd98b58fe7344a42aaaeee872b49fa79acd18d9f81e"
+      "issue": "t1-2612/s43/mcq-7239d9834e172e57d85c9352",
+      "change": "678f54f0e238048394ab828a77d646b55cbeb34f0968d4ddb5f7eeaca8f596bf"
     },
     "question/mcq-723d1e36937ce93b26dd50b4": {
       "issue": "review-B7-mcq-723d1e36937ce93b26dd50b4",
@@ -506561,8 +506699,8 @@
       "change": "5d57ec9e5db808550f740bb519fe9e97dd6689808308a4ef3e0de1251c52b3be"
     },
     "question/mcq-93b284dfc4d5668ada0aa526": {
-      "issue": "explanation-contrast",
-      "change": "615c7395babb20c1f8cf4d7389282c6e982dd68c45f44fb269677108d6059d9c"
+      "issue": "t1-2612/s43/mcq-93b284dfc4d5668ada0aa526",
+      "change": "ca4252f4e10127ff0074cb77a28066322013402d03fe8536dd5cde02ef502752"
     },
     "question/mcq-93c05af150003f9fa72f29f6": {
       "issue": "approved-surplus-mcq-93c05af150003f9fa72f29f6",
@@ -508013,8 +508151,8 @@
       "change": "16dcc4620700558fc57ad09e6daadf6d60e751ecb857db729f2db49d664c6c36"
     },
     "question/mcq-a0f0930ec8107ebe4ba2ebf6": {
-      "issue": "lost-facts-2612/mcq-a0f0930ec8107ebe4ba2ebf6",
-      "change": "e777f904ca7fe210c4a9108cf5c242e907215f601c1529a474ee51b85acb3208"
+      "issue": "t1-2612/s43/mcq-a0f0930ec8107ebe4ba2ebf6",
+      "change": "349bcc0a0ff3804eefacaf6f3785123e726fe7e88a9f44a12b4d938be6331e50"
     },
     "question/mcq-a0f55cfbfc37629308eebbb8": {
       "issue": "explanation-contrast",
@@ -508181,8 +508319,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-a2b9273cef40f7553f70b104": {
-      "issue": "explanation-contrast",
-      "change": "9dbba823784840cfe8ca850073210e97b356efa97c991942931bce6aaed80bd5"
+      "issue": "t1-2612/s43/mcq-a2b9273cef40f7553f70b104",
+      "change": "3da5a5aba04d7ae15a305bfef0cea991c169e085f0f3e7e7c38f5ec9cfd8583e"
     },
     "question/mcq-a2cc06f4ec7abef33d3db8ff": {
       "issue": "unpark3-p005#4",
@@ -508873,8 +509011,8 @@
       "change": "4859aa84f195ec94ebfea2ca1057149528e57d39f541b4bc558364bdda299b09"
     },
     "question/mcq-a95e9c5ca09aca36f108c948": {
-      "issue": "explanation-contrast",
-      "change": "4e400031a89d4768ae6c9a79bfe5c7fa7e4624a784d43ece4db1cdfbcf232203"
+      "issue": "t1-2612/s43/mcq-a95e9c5ca09aca36f108c948",
+      "change": "d2a8d27d8fcdcaf0b1caa1c02f3635324eede54a4d7aacf5c22857d71c14dfa1"
     },
     "question/mcq-a976083c8b94dbf439bef55f": {
       "issue": "explanation-contrast",
@@ -513937,8 +514075,8 @@
       "change": "2b2a45c050a329929c17c6cb1f644866a2849552dfdb74dead2c56d0a0dd81fa"
     },
     "question/mcq-da9aa58405e2699ebfa6a2f6": {
-      "issue": "explanation-contrast",
-      "change": "c195a3cd1552ba7e6a1bfca6a49f341c952810acafcaaa75d6be9ebf256c3103"
+      "issue": "t1-2612/s43/mcq-da9aa58405e2699ebfa6a2f6",
+      "change": "dd564e33595020f9acdecefcd97f268bc41a31a566590a1e6286efc0332bdda5"
     },
     "question/mcq-da9ccf02a29f851a8fea60c8": {
       "issue": "parked-unchecked-16.12.2026",
@@ -515869,8 +516007,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-ebb48fc2c1941aee8ce92d21": {
-      "issue": "explanation-contrast",
-      "change": "2bdb7464d944a4382717de711e17a9aa530196b7e771f76f81b59b9321c17145"
+      "issue": "t1-2612/s43/mcq-ebb48fc2c1941aee8ce92d21",
+      "change": "3d26690f3160327f5a37b18190870f93c4c61908d69a93861023316e1932db45"
     },
     "question/mcq-ebba40a5f40890d4204132a8": {
       "issue": "explanation-contrast",
@@ -516089,8 +516227,8 @@
       "change": "c8b4cc7b1f3a7952de2f87bfed346d1f8ab8e09dab9f038ee33c6efecfaed93c"
     },
     "question/mcq-ed6e77e2d26c2c83ba4d4c6d": {
-      "issue": "explanation-contrast",
-      "change": "08f3a77c0024ee932665b40a097be7197e0e2394dbc085d58cef99c4dcec74d7"
+      "issue": "t1-2612/s43/mcq-ed6e77e2d26c2c83ba4d4c6d",
+      "change": "7c7da968474c162d37f68b8424fe81fb069969d4574fe31c898890f24c6e9c87"
     },
     "question/mcq-ed71e22138431121e6efcc32": {
       "issue": "parked-unchecked-16.12.2026",
