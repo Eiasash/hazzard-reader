@@ -333,7 +333,7 @@ In HHS, **intravenous volume and sodium replacement** is the focus of treatment.
 ### The first hours (ADA/EASD consensus, 2024)
 
 1. **Fluid.** Start with 0.9% saline. In older adults, and in heart failure or dialysis, give smaller boluses, such as 250 mL, with frequent hemodynamic checks.
-2. **Sodium.** In HHS a normal measured sodium can hide a large lack of water. Add 1.6 mmol/L to it for each 100 mg/dL rise in glucose. If serum sodium is above 150 mmol/L, change to 0.45% saline<span class="study-source-link"> (Harrison 22e, p. 3219)</span>.
+2. **Sodium.** In HHS a normal measured sodium can hide a large lack of water. Add 1.6 mmol/L to it for each 100 mg/dL rise in glucose. Change to 0.45% saline only if the osmolality does not fall although he got enough fluid and insulin. An early rise in sodium is expected and is no reason to change. Harrison changes when serum sodium is above 150 mmol/L<span class="study-source-link"> (Harrison 22e, p. 3219)</span>.
 3. **Potassium.** It falls during treatment. Below 3.5 mmol/L on admission, replace it first and delay the insulin. Otherwise, once he passes enough urine, replace it below 5.0 mmol/L.
 4. **Insulin.** In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously.
 5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
