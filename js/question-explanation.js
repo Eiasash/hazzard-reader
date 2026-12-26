@@ -971,6 +971,17 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       HazzardChapterContent.capitalizeBoxStart(trap);
     }
   }
+  // "Mr.", "Dr.", "vs." and "U.S." end no sentence.
+  function sentencesOf(text,lang){
+    const out=[];
+    for(const {index,segment} of new Intl.Segmenter(lang,{granularity:'sentence'}).segment(text)){
+      const last=out.at(-1);
+      if(last&&/(?:^|[\s(])(?:Mrs?|Ms|Drs?|St|vs|ed|pp|U\.S)\.\s*$/u.test(last.segment))last.segment+=segment;
+      else out.push({index,segment});
+    }
+    return out;
+  }
+  const BRIEF='p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)';
   function answerOverview(section,q,order,accepted,actions){
     if(!section||section.dataset.answerLayout)return;
     const body=section.querySelector(':scope > .mcq-mixed');
@@ -978,7 +989,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     section.dataset.answerLayout='flow';
     // The printed review and the 22e reading link can use different chapter numbers.
     const sources=explanationSources(body,q.reviewLayout?'Printed review':String(q.sourceLine||'').match(/^(?:Harrison|Ham[’']s)\s+\d+e\b/u)?.[0]);
-    let concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)'));
+    let concept=[...body.children].find(p=>p.matches(BRIEF));
     // A whole-sentence answer ("The answer is C.") is the first line by itself; the text after it is the concept.
     const verdict=concept?.matches('.mcq-answer-declaration')&&concept.querySelector(':scope > strong[style]');
     if(verdict&&/[.!?]$/u.test(verdict.textContent.trim())){
@@ -1006,7 +1017,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         if(!pieces.length||pieces.map(p=>p.textContent).join('')!==n.textContent)break;
         for(const p of pieces)p.classList.add('answer-lead');
       }
-      const sentences=[...new Intl.Segmenter(lang.lang,{granularity:'sentence'}).segment(concept.textContent)];
+      const sentences=sentencesOf(concept.textContent,lang.lang);
       // Review prose sometimes names a choice in a sentence instead of supplying separate option rows.
       // Keep the original sequence and highlight region. A comparison mentioning two choices has no single key.
       const proseOnly=!q.optionRationales&&order.every((n,i)=>n===i);
@@ -1366,9 +1377,56 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   addEventListener('storage',event=>{
     if(event.key===null||event.key===HazzardStorage.explanationFlags.key)refreshFlags();
   });
+  // After an answer the reason usually stands below the edge of the screen. Its deciding words wait on the lower edge,
+  // over the page and without moving it, until the reader reaches the Key point itself. A tap goes there.
+  function answerStrip(section,q,order,accepted,right){
+    const question=section.closest('.mcq-question'),host=section.closest('#mcqViewport');
+    const head=section.querySelector('.mcq-explanation-head');
+    // A printed review opens with "The answer is C.", sometimes in a line of its own. The strip has said that already.
+    const wordsOf=p=>p.innerText.replace(/\s+/gu,' ').trim().replace(/^The answer is [A-J](?:(?:, | and | or )[A-J])*\.\s*/u,'');
+    let point=section.querySelector('.answer-brief');
+    while(point&&!(point.matches(BRIEF)&&wordsOf(point)))point=point.nextElementSibling;
+    if(!question||!host||!head||!point)return;
+    const he=section.lang==='he',{letters}=questionScript(q);
+    const strip=document.createElement('div'),button=document.createElement('button');
+    const lines=document.createElement('span'),word=document.createElement('b'),text=document.createTextNode('');
+    strip.className='answer-strip '+(right?'correct':'wrong');strip.dir=section.dir;strip.lang=section.lang;
+    // The verdict and the explanation are already announced and read in their own place.
+    strip.setAttribute('aria-hidden','true');button.type='button';button.tabIndex=-1;
+    if(right)word.textContent=he?'נכון. ':'Right. ';
+    else{
+      const letter=document.createElement('bdi');letter.textContent=accepted.map(i=>letters[order.indexOf(i)]).join(', ');
+      word.append(he?'התשובה ':'Answer ',letter,'. ');
+    }
+    lines.append(word,text);button.append(lines);strip.append(button);question.append(strip);
+    // Whole sentences from the start, as many as four lines hold. A short first sentence that would stand alone
+    // often only gives the order ("Choose nintedanib."), so the next one, which holds the reason, comes with it.
+    // The style sheet cuts at five lines.
+    const sentences=[];
+    for(let p=point;p?.matches(BRIEF)&&sentences.length<4;p=p.nextElementSibling)
+      sentences.push(...sentencesOf(wordsOf(p),section.lang).map(s=>s.segment.trim()));
+    const line=parseFloat(getComputedStyle(lines).lineHeight);
+    const fits=n=>{text.data=sentences.slice(0,n).join(' ');return lines.clientHeight<4.5*line;};
+    let n=1;
+    while(n<sentences.length&&fits(n+1))n++;
+    if(n===1&&sentences.length>1&&sentences[0].length<75)n=2;
+    fits(n);
+    const reached=()=>point.getBoundingClientRect().top<=lines.getBoundingClientRect().top;
+    const end=()=>{host.removeEventListener('scroll',check);strip.remove();};
+    function check(){
+      delete strip.dataset.rest;
+      if(!strip.isConnected||reached())end();
+    }
+    if(reached())return end();
+    // The heading says the verdict too: whole above the strip it stands, half behind it it waits for the first scroll.
+    if(head.getBoundingClientRect().bottom<=button.getBoundingClientRect().top)word.remove();
+    else strip.dataset.rest='';
+    button.onclick=()=>section.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+    host.addEventListener('scroll',check,{passive:true});
+  }
   function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false,actions='',verdict=null}={}){
     if(!section)return;
-    const question=section.closest('.mcq-question');
+    const question=section.closest('.mcq-question'),result=question?.querySelector(':scope > .mcq-result');
     for(const line of question?.querySelectorAll(':scope > .mcq-result,:scope > .mcq-official-order')||[]){
       isolateAnswerLabels(line,line.textContent);
     }
@@ -1381,13 +1439,18 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       title.classList.add(verdict.correct?'correct':'wrong');
       title.insertAdjacentHTML('afterbegin',HazzardIcon(verdict.correct?'check':'close'));
       title.setAttribute('role','status');
-      question?.querySelector(':scope > .mcq-result')?.remove();
+      result?.remove();
     }
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
     HazzardChapterContent.layOutReadableBlocks(section);
     mountExplanationFlag(section,q);
     const remove=question?.querySelector('.mcq-review-remove');
     if(remove)section.querySelector('.explanation-flag')?.append(remove);
+    if(verdict||result){
+      const right=verdict?verdict.correct:result.classList.contains('correct');
+      // A question opened anew gets its footer, on which the strip stands, only after this.
+      requestAnimationFrame(()=>{if(section.isConnected)answerStrip(section,q,order,accepted,right);});
+    }
   }
   return {rich, reviewHTML, stemHTML, questionImagesHTML, sourceLine, revealAnswerMark, explanationSection, finishExplanation};
 };
