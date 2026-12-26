@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1058",
+      "date": "2026-12-26",
+      "changes": [
+        "About 460 more practice explanations: the finding that decides stands first, and each choice says when it would be the right one.",
+        "35 practice questions moved to the exam topic they belong to.",
+        "The names of about 25 tables of the book are easier to read: no more names in capitals, \"patient’S\" or a footnote letter stuck to a word."
+      ]
+    },
+    {
       "version": "v1057",
       "date": "2026-12-26",
       "changes": [
