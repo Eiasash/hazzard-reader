@@ -113,44 +113,19 @@
     }
     return databases;
   }
-  async function cacheStats(inspect){
-    const list=[];
-    for(const name of await caches.keys()){
-      if(!/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(name))continue;
-      const cache=await caches.open(name),keys=await cache.keys(),reader=name.startsWith('hazzard-shell-');
-      const receipt=reader?await cache.match('./.offline-ready').then(r=>r?.json()).catch(()=>null):null;
-      const manifest=reader?await cache.match('./asset-list.json').then(r=>r?.json()).catch(()=>null):null;
-      const wanted=new Map((manifest?.files||[]).map(f=>[new URL(f.url,location.href).href,f]));
-      const check=reader&&(!receipt?.complete||name.includes('-'+inspect+'-'));
-      let total=0,stale=0,disappeared=0,next=0;
-      const present=new Set(keys.map(k=>k.url));
-      // The installer already checked complete packs. Do not read hundreds of MB on the ward.
-      if(!check&&manifest){
-        const files=[...wanted].filter(([url])=>present.has(url));
-        list.push({name,entries:keys.length,receiptComplete:true,missing:wanted.size-files.length,
-          listedBytes:files.reduce((n,[,f])=>n+(Number(f.bytes)||0),0)});
-        continue;
-      }
-      async function measure(){
-        while(next<keys.length){
-          const k=keys[next++],res=await cache.match(k);
-          if(!res){disappeared++;continue}
-          const expected=wanted.get(k.url);
-          if(check&&expected){
-            const buffer=await res.arrayBuffer();total+=buffer.byteLength;
-            const hash=await crypto.subtle.digest('SHA-256',buffer);
-            if(Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('')!==expected.sha256)stale++;
-          }else{
-            const body=await res.blob();
-            total+=body.size;
-          }
-        }
-      }
-      await Promise.all(Array.from({length:4},measure));
-      list.push({name,entries:keys.length,bodyBytes:total,receiptComplete:reader?!!receipt?.complete:null,changedDuringScan:disappeared,
-        ...(check?{missing:manifest?Array.from(wanted.keys()).filter(k=>!present.has(k)).length:null,stale:manifest?stale:null}: {})});
-    }
-    return list;
+  async function cacheStats(){
+    // Listing thousands of responses can outlast the share gesture on a phone.
+    // Report what the worker verified at installation, without claiming a fresh scan.
+    const names=(await caches.keys()).filter(name=>/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(name));
+    return Promise.all(names.map(async name=>{
+      const read=path=>caches.match(path,{cacheName:name}).then(r=>r?.json()).catch(()=>null);
+      const [receipt,manifest]=await Promise.all([read('./.offline-ready'),read('./asset-list.json')]);
+      const files=Array.isArray(manifest?.files)?manifest.files:null;
+      const complete=files&&receipt?.complete===true&&receipt.version===manifest.version&&
+        name.includes('-'+manifest.version+'-')&&receipt.assets?.length===files.length+1;
+      return {name,receiptComplete:!!complete,verifiedAt:complete?numericTime(receipt.completedAt):null,
+        listedFiles:files?.length??null,listedBytes:files?.reduce((n,f)=>n+(Number(f.bytes)||0),0)??null};
+    }));
   }
   function device(){
     const net=navigator.connection||{},v=visualViewport;
@@ -180,7 +155,7 @@
     // device data untouched and report only the retained diagnostics database.
     out.records=await safely(H.totals);
     const [events,history,cache,db,estimate,persisted,chapterCounts]=await Promise.all([
-      safely(()=>H.rows('errors')),safely(()=>H.rows('releases')),safely(()=>cacheStats(waiting?.version)),safely(snapshots),
+      safely(()=>H.rows('errors')),safely(()=>H.rows('releases')),safely(cacheStats),safely(snapshots),
       safely(()=>navigator.storage.estimate()),safely(()=>navigator.storage.persisted()),safely(counts)]);
     out.errors=Array.isArray(events)?events.sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-200):events;
     out.updateHistory=Array.isArray(history)?history.map(e=>({version:validVersion(e.version),at:numericTime(Date.parse(e.at))})).sort((a,b)=>String(a.at).localeCompare(String(b.at))).slice(-40):history;
