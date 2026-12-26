@@ -2,17 +2,47 @@
 
 # Electrocardiography
 
-In older adults—where polypharmacy, diuretic electrolyte shifts, COPD, hypertension, and occult intracranial or pericardial crises routinely converge—the **12-lead ECG serves as an immediate bedside window into life-threatening metabolic derangements, drug toxicities, sudden-death risk, and ischemia** well before laboratory or imaging results return (pp. 1868, 1874–1875).
+**Use the 12-lead ECG to look for ischemia, dangerous electrolyte disturbances and drug toxicity before the laboratory results arrive.** In an older patient, review all medications, especially diuretics. Hypertension and COPD can change the tracing. An unexpected pattern can also point to a pericardial effusion, intracranial disease or a risk of sudden cardiac death.
 
 ## Conduction sequence, waveforms, intervals, and QRS axis
 
-The surface ECG records depolarization and repolarization only from **working atrial and ventricular myocardium** (p. 1868). Normal activation originates in the **SA node** (spontaneous automaticity) → right and left atria → **AV junction** (AV node + His bundle) → right and left bundle branches (**left bundle divides into anterior and posterior fascicles**) → Purkinje fibers → ventricular myocardium (p. 1868; Fig. 247-1). Ventricular depolarization spreads **endocardium to epicardium**, whereas repolarization proceeds **epicardium to endocardium**, explaining why normal QRS and T-wave vectors are roughly concordant (within **~45°** in the frontal plane) (pp. 1868, 1870).
+The surface ECG records depolarization and repolarization of the working atrial and ventricular muscle. It does not directly record the activity of the conduction system.
 
-- **Waveforms and action-potential correlates (pp. 1868–1870; Fig. 247-2):**
-  - **P wave** = atrial depolarization (normal sinus vector points downward/leftward: **positive in II, negative in aVR**; retrograde ectopic/AV-junctional P wave is negative in II, positive in aVR; V1 is often biphasic with a small **<1 mm²** terminal negative left atrial deflection).
-  - **QRS complex** = ventricular depolarization (**phase 0** rapid Na⁺ influx; impaired Na⁺ influx from hyperkalemia or class 1 drugs like flecainide widens QRS). Phase 1 septal activation runs left-to-right/anteriorly (**septal r in V1, septal q in V6**); phase 2 LV-dominant activation points leftward/posteriorly (**deep S in V1, tall R in V6**), with normal R-wave progression reaching the **transition zone (R ≈ S) at V3–V4** (Fig. 247-6, p. 1870).
-  - **ST-T-U complex** = ventricular repolarization (**J point** = QRS–ST junction; **phase 2 plateau** = isoelectric ST segment; **phase 3** = T wave). **Atrial repolarization (ST-Ta)** is normally invisible but may appear in **acute pericarditis, atrial infarction, and AV block** (p. 1868). Normal **U waves** are **≤1 mm** with the same polarity as the T wave; prominent U waves (hypokalemia, dofetilide, amiodarone, sotalol, quinidine) signal **torsades de pointes** risk (p. 1870).
-- **Standard grid, intervals, and supplementary leads (pp. 1868–1870; Figs. 247-3 to 247-5):** At **25 mm/s**, 1 small box (1 mm) = **40 ms (0.04 s)** and 1 large box = **200 ms (0.20 s)** (HR = 300 ÷ large boxes or 1500 ÷ small boxes); vertical calibration **1 mV = 10 mm**. Normal **PR = 120–200 ms**; normal **QRS ≤100–110 ms**. Rate-corrected **QTc** uses `QT/√RR` (seconds; errs at extreme heart rates) or the Framingham formula `QT + 0.154(1000 – RR)` (ms), with proposed upper normal limits **460 ms (women)** and **450 ms (men)** (p. 1869). Add **V3R–V6R** for right ventricular MI (with inferior MI) and **V7–V9** (horizontal plane of V4: midaxillary, posterior axillary, posterior scapular) for posterolateral MI (p. 1869).
+The sinoatrial node fires spontaneously. The impulse crosses both atria and passes through the AV node and His bundle. The right and left bundle branches carry it to the Purkinje fibers and ventricular muscle. The left bundle divides into anterior and posterior fascicles.
+
+Ventricular depolarization spreads from endocardium to epicardium. Repolarization travels in the opposite direction. This explains why the normal QRS and T vectors point roughly the same way, within about 45° in the frontal plane.
+
+**What does each wave represent?**
+
+- **P wave:** the atria depolarize. Normal sinus activation points down and to the left, giving a positive P in II and a negative P in aVR. Retrograde activation from a low atrial or junctional focus can reverse both signs. A biphasic P in V1 may be normal if the terminal negative left atrial component is small, under 1 mm².
+- **QRS:** ventricular depolarization begins with rapid sodium entry during phase 0. Hyperkalemia and class I drugs such as flecainide can slow sodium entry and widen the QRS.
+
+**Follow the R wave across the chest**
+
+- **First phase:** septal activation goes left to right and anteriorly. Look for a small r in V1 and a small q in V6.
+- **Second phase:** both ventricles depolarize, but the larger left ventricle dominates. Activation points left and posteriorly, producing a deep S in V1 and a tall R in V6.
+- **Transition** is where R and S are roughly equal, usually V3 or V4.
+
+**Repolarization: the ST-T-U complex**
+
+- The **J point** marks the end of QRS and start of ST. The normally isoelectric ST segment corresponds to the phase 2 plateau. The T wave reflects phase 3 of the ventricular action potential.
+- The **U wave** normally follows the T wave, has the same polarity and measures at most 1 mm. A prominent U wave suggests hypokalemia or a drug effect from dofetilide, amiodarone, sotalol or quinidine. Marked U waves with prolonged repolarization warn of torsades de pointes.
+- **Atrial repolarization (ST-Ta)** is usually invisible. It can become visible in acute pericarditis, atrial infarction or AV block.
+
+**Measure the tracing**
+
+- At 25 mm/s, a small 1 mm square represents 40 ms (0.04 s) and a large square 200 ms (0.20 s). At standard gain, 10 mm vertically equals 1 mV.
+- **Regular rhythm:** divide 300 by the number of large squares between R waves, or 1,500 by the number of small squares.
+- **PR:** normally 120 to 200 ms. **QRS:** usually no longer than 100 to 110 ms.
+- **QTc:** for Bazett use QT/√RR with both intervals in seconds. It is less reliable at extreme heart rates. For Framingham use QT + 0.154 × (1000 − RR) in milliseconds. Proposed upper limits are 460 ms in women and 450 ms in men.
+
+**Which extra leads?** With inferior MI, use V3R to V6R to check for RV involvement. With suspected posterolateral MI, record V7 to V9 at the horizontal level of V4.
+
+- **V7:** left posterior axillary line.
+- **V8:** left midscapular line.
+- **V9:** left paraspinal border.
+
+<span class="study-source-link">Lead placement: St John clinical procedures, p. 91, and ACT Ambulance Service, 15-lead ECG placement.</span>
 
 **QRS axis and its causes**
 
@@ -29,7 +59,9 @@ The surface ECG records depolarization and repolarization only from **working at
 
 ## Chamber enlargement, cor pulmonale, and bundle branch blocks
 
-ECG voltage criteria for hypertrophy have **low sensitivity in middle-aged and older adults** (reduced further by obesity, smoking, and RBBB) and false positives in young athletes, so echocardiography or CMR is needed for definitive anatomy—yet **ECG-LVH remains a major noninvasive marker of cardiovascular morbidity, mortality, and sudden cardiac death** (p. 1871).
+**Can a normal ECG exclude hypertrophy?** Voltage criteria miss many cases in middle-aged and older adults, particularly with obesity, smoking or right bundle branch block. Young athletes may meet the criteria without pathological hypertrophy.
+
+Use **echocardiography or cardiac MRI** to establish anatomy. LV hypertrophy on the ECG still predicts cardiovascular illness, mortality and sudden cardiac death.
 
 **Chamber enlargement and bundle branch block**
 
@@ -43,8 +75,11 @@ ECG voltage criteria for hypertrophy have **low sensitivity in middle-aged and o
 | **Chronic cor pulmonale / COPD (emphysema)** | **Low-voltage QRS** (hyperaeration), **diminished r waves in right-to-mid precordial leads (slow R-wave progression)** from downward heart and diaphragm shift | Usually **lacks classic tall right precordial R waves** of pressure-overload RVH |
 | **Complete RBBB / LBBB** | Widest QRS **≥120 ms** (incomplete: **~110–120 ms**).<br>**RBBB:** rSR′ in V1, qRS in V6.<br>**LBBB:** wide QS in V1, monophasic R in V6 (mimicked by RV pacing spike) | RBBB occurs more often without structural disease; **LBBB** marks 4 high-risk states: **CAD (often ↓LVEF), hypertensive heart disease, aortic valve disease (incl. post-TAVR), cardiomyopathy** |
 
-- **Secondary vs primary ST-T changes (p. 1872):** In BBB and ventricular pacing, the T wave is normally **discordant** (opposite to the terminal QRS deflection) due to altered depolarization sequence; **concordant T-wave inversions** (e.g., right precordial in LBBB or left precordial in RBBB) indicate superimposed **primary** repolarization injury such as ischemia.
-- **Extrinsic QRS widening (p. 1872):** Slowed conduction from **hyperkalemia, class 1 antiarrhythmics, TCAs, or phenothiazines**, or ventricular **preexcitation (WPW)** rather than intrinsic bundle block.
+**Which T-wave changes are expected?** With a bundle branch block or ventricular pacing, the altered activation sequence usually makes the T wave point away from the terminal QRS deflection. This is a secondary change.
+
+**Concordant T-wave inversion** suggests a primary repolarization abnormality such as ischemia. Look for it in the right chest leads with LBBB or the left chest leads with RBBB.
+
+**Other reasons for a wide QRS** include hyperkalemia, class I antiarrhythmics, tricyclic antidepressants and phenothiazines. In Wolff–Parkinson–White syndrome, early ventricular activation can widen the QRS even without a bundle branch block.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In older patients with <strong>COPD/emphysema</strong>, expect <strong>low QRS voltage and diminished r waves in right-to-mid precordial leads (slow R-wave progression)</strong> rather than classic tall right precordial R waves. <span class="study-source-link">(p. 1871)</span></p></div>
 
@@ -53,15 +88,37 @@ ECG voltage criteria for hypertrophy have **low sensitivity in middle-aged and o
 
 ## Myocardial ischemia, infarction, and ST-elevation mimics
 
-Acute severe ischemia lowers resting membrane potential and shortens action potential duration, generating **currents of injury** that displace the ST segment (p. 1872; Fig. 247-11). **Transmural/epicardial ischemia** directs the ST vector outward (**ST elevation** and early **hyperacute tall positive T waves**); **subendocardial ischemia** directs it inward toward the cavity (**ST depression** in overlying leads with **ST elevation in aVR**). Separating **ST-elevation MI (STEMI)** from **non-ST-elevation MI** is vital because emergency reperfusion (minutes to hours) has consistent efficacy in STEMI (p. 1872).
+**Where is the ischemia?** Severe ischemia reduces the resting membrane potential and shortens the action potential. The resulting injury currents displace the ST segment.
 
-- **Localization & evolution (pp. 1872–1873; Figs. 247-12, 247-13):** ST elevation localizes infarct territory far better than ST depression:
+- **Transmural ischemia** shifts the ST vector outward toward the epicardium. Look for ST elevation and, early on, tall positive hyperacute T waves.
+- **Subendocardial ischemia** shifts the ST vector inward toward the ventricular cavity. The overlying leads show ST depression, sometimes with elevation in aVR.
+
+Recognize **STEMI** promptly. Emergency reperfusion within minutes to hours has a consistent benefit in STEMI that has not been shown across all non-ST elevation infarctions.
+
+**ST elevation localizes the infarct better than ST depression.**
   - **Anterior/apical/lateral:** V1–V6, I, aVL (reciprocal ST depression in II, III, aVF).
   - **Inferior:** II, III, aVF (reciprocal ST depression in V1–V3 or aVL).
-  - **Posterior (usually with inferior/lateral):** indirect **reciprocal ST depressions in V1–V3** (**STEMI "equivalent"**), later reciprocal tall R waves in V1–V2 without conventional Q waves; **V7–V9** show acute ST elevation.
+  - **Posterior infarction** usually accompanies an inferior or lateral infarct. Reciprocal ST depression in V1 to V3 can be the only clue to an acute occlusion. Check V7 to V9 for ST elevation. Later, tall R waves in V1 and V2 can mirror the lost posterior forces without conventional Q waves.
   - **Right ventricular:** ST elevation in **V3R–V6R**.
-  - **STEMI timeline:** Early normal ECG → **hyperacute T waves** → **ST elevation** → evolving **T-wave inversions** and often **abnormal Q waves** (classify chronic MI as "Q-wave" vs "non-Q-wave", as Q waves do not strictly separate transmural from subendocardial MI). Transient transmural ischemia (Prinzmetal vasospasm) resolves without Q waves. **Deep precordial T-wave inversions (V1–V4, ± I/aVL; Wellens sign)** in ischemic chest pain—even with normal enzymes—point to **high-grade LAD stenosis** (p. 1873). ST elevations persisting weeks after Q-wave MI reflect severe wall-motion abnormality (not always frank aneurysm) (p. 1873).
-- **Diagnostic limits & pseudoinfarct mimics (pp. 1873–1874; Table 247-1):** A single normal ECG never rules out acute MI, though a persistently normal ECG throughout an acute infarct is distinctly uncommon. **LBBB, ventricular pacing, and WPW** obscure ischemic patterns. <br><br>**Nonischemic ST-elevation mimics (Table 247-1)** include **acute pericarditis**, **early repolarization**, **LVH/LBBB** (V1–V3), **takotsubo syndrome**, **myocarditis** (including COVID-19), **acute PE** (V1–V3), **Brugada pattern** (RBBB-like + right precordial STE), **class 1C drugs**, transient DC cardioversion, **hyperkalemia/hypercalcemia** (V1–V3), **hypothermia (Osborn waves)**, and LV tumor/trauma. Nonischemic **cardiac memory** T-wave inversions also appear in normally conducted beats after intermittent ventricular pacing or LBBB (p. 1874).
+
+**How does the tracing evolve?**
+
+- **STEMI:** an early ECG can look normal. Hyperacute T waves may appear first, followed by ST elevation, T-wave inversion and often abnormal Q waves.
+- **Old infarction:** classify it by the presence or absence of Q waves. Q waves alone cannot distinguish transmural from subendocardial infarction.
+- **Prinzmetal angina:** transient transmural ischemia from coronary spasm can resolve without leaving Q waves.
+- **Wellens sign:** deep T-wave inversions in V1 to V4, sometimes also in I and aVL, suggest severe LAD stenosis in a patient with ischemic chest pain. Cardiac enzymes can be normal.
+- **ST elevation persisting for weeks after a Q-wave MI** suggests a severe wall motion abnormality. An aneurysm is possible but is not required.
+
+**One normal ECG cannot exclude an acute MI.** A tracing that stays normal throughout an infarct is unusual. LBBB, ventricular pacing and preexcitation in WPW can mask ischemia.
+
+**What else causes ST elevation?**
+
+- Consider acute pericarditis, early repolarization, LV hypertrophy or LBBB. With LV hypertrophy or LBBB, the elevation can appear in V1 to V3.
+- Consider takotsubo syndrome, myocarditis including COVID-19, and acute pulmonary embolism. Pulmonary embolism can produce elevation in V1 to V3.
+- An RBBB-like tracing with ST elevation in the right chest leads suggests a Brugada pattern.
+- Check for class IC drugs, recent electrical cardioversion, hyperkalemia or hypercalcemia with changes in V1 to V3, hypothermia with Osborn waves, and LV tumor or trauma.
+
+**Cardiac memory:** T waves can remain inverted in normally conducted beats after intermittent ventricular pacing or LBBB. These inversions can mimic ischemia.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 247, pp. 1872–1874; Table 247-1; Figs. 247-11, 247-12, 247-13.</p>
 
@@ -91,9 +148,12 @@ Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage ca
 
 ## Low QRS voltage, nonspecific ST-T changes, and electrical alternans
 
-- **Nonspecific ST-T changes (p. 1874):** T-wave flattening, minimal T inversions, or slight ST depression are seen across electrolyte/acid-base, infectious/inflammatory, CNS, endocrine, drug, hypoxic, cardiopulmonary, and normal physiologic (postural/postprandial) states.
-- **Low QRS voltage (p. 1874):** Arbitrarily defined as peak-to-trough QRS amplitudes **≤5 mm in all 6 limb leads** and/or **≤10 mm in the chest leads**. Major serious etiologies: **pericardial effusion, pleural effusion, COPD, cardiac amyloidosis, and anasarca**.
-- **Pericardial tamponade triad (pp. 1874–1875; Fig. 247-17):** The combination of **(1) sinus tachycardia, (2) low QRS voltage, and (3) total electrical alternans (beat-to-beat P-QRS-T alternation**, often clearest in V3–V4) is **relatively/highly specific for pericardial effusion, usually with cardiac tamponade**, though of **limited sensitivity**—obtain urgent echocardiography.
+- **Nonspecific ST-T changes** include flattened or shallowly inverted T waves and slight ST depression. Review drugs, oxygenation, electrolytes and acid-base balance. Consider infection, inflammation and neurologic, endocrine or cardiopulmonary disease. Similar changes can occur normally after eating or a change of posture.
+- **Low QRS voltage:** measure from peak to trough. Look for 5 mm or less in all six limb leads or 10 mm or less in the chest leads, or both. Consider pericardial or pleural effusion, COPD, cardiac amyloidosis and anasarca.
+
+**When should you suspect tamponade?** Look for sinus tachycardia, low QRS voltage and **total electrical alternans**. The P wave, QRS complex and T wave alternate from beat to beat. Look closely at V3 and V4.
+
+Together these findings strongly suggest a pericardial effusion, usually with tamponade. Their absence cannot exclude it. Obtain urgent echocardiography.
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Tamponade ECG triad + Low-voltage 5 / 10 rule</strong></summary><div class="memory-hook-body"><ul><li><strong>Triad:</strong> Sinus tachycardia + Low voltage (<strong>≤5 mm</strong> limb leads and/or <strong>≤10 mm</strong> chest leads) + Total electrical alternans (high specificity, low sensitivity → immediate echo) (pp. 1874–1875).</li></ul></div></details>
 

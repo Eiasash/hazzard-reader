@@ -426139,6 +426139,840 @@
       "locator": "p. 2124",
       "firstSix": "Accelerated Idioventricular Rhythm Accelerated idioventricu lar",
       "sha256": "4cd0595ee8facf19f5686cbff770112ae2174ba87ca11495b04099cd8d1272f6"
+    },
+    "study/H247s/sentence/7e80f6781a31ee8b3afe@7e80f6781a31ee8b3afe9535a16843211fd2235f95fb904dd1c014045dd140f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The 12-lead ECG can be supplemented",
+      "sha256": "ad0712c512dce2dbeb8f738f745d2f5b25b4acfb6535591d31b15d65571232f9",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1868",
+          "firstSix": "In addition to its use in",
+          "sha256": "1687b77a364c18d93bd4bea7a37f6d2ee46a1f66f25df49ec40af4e769564aad"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Certain life-threatening electrolyte disturbances may be",
+          "sha256": "c6bdb0cfa1b55f01c4e36b6bb92ab8756ade82c87e5543ac3700236d9df8440b"
+        }
+      ]
+    },
+    "study/H247s/sentence/45667515235bb0279f1c@45667515235bb0279f1cfe822d8346268d231b4b1abe72c0aca9f1ff8fa5c4e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Prolongation of the QT interval is",
+          "sha256": "70fdf9aa42b5a3e839c5fe6dc8073fd27d37affd663672618e4811274d576341"
+        }
+      ]
+    },
+    "study/H247s/sentence/297227f56fc1c53c31e4@297227f56fc1c53c31e43daa655d878e0216dc03bf6ab0af618a1c4a42105237": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Low-voltage complexes are commonly present owing",
+      "sha256": "84a868de624b051cdcc8db99dcf40bc839eec2fcd301f09d9dc388194369487a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1871",
+          "firstSix": "Left ventricular hypertrophy may increase limb",
+          "sha256": "9449790488bd92b05130a465d602b5eda5dd883b2d584cb80d4e5ef2f5c6ce96"
+        }
+      ]
+    },
+    "study/H247s/sentence/19930c564a428556167d@19930c564a428556167d409335620fb05cd4b6d83aa74a2c30a0319ab7e8550a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1874",
+          "firstSix": "Total electrical alternans P-QRS-T with sinus",
+          "sha256": "771a5d4ca455115882b7deb494ea931410cb4f7444c3fd8fc66f8bcd65ce03ed"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1871",
+          "firstSix": "ECG evidence for left ventricular hypertrophy",
+          "sha256": "a262b92a92c3b8d2e0b43c749458c713219de4609de5fd87d12452790fa65615"
+        }
+      ]
+    },
+    "study/H247s/sentence/acbacc7ee05f278f4355@acbacc7ee05f278f4355e4d629b7c5e72e5331052c9be815053dad462cfecd2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The ECG records only the depolarization",
+      "sha256": "6c3048ba5e295d6f187196bc63d4ba1d17773e6f23a109ef7f42f8d186171974"
+    },
+    "study/H247s/sentence/6f380de6214662d656cc@6f380de6214662d656cc0ddc75664c5b4698ce74f14131e8b2fe2cc6feeec720": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The ECG records only the depolarization",
+      "sha256": "6c3048ba5e295d6f187196bc63d4ba1d17773e6f23a109ef7f42f8d186171974"
+    },
+    "study/H247s/sentence/f6a6e62907e7239c58f4@f6a6e62907e7239c58f401334f4a0fa559555cfb55f7eae1e140e841fc4ecd2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The stimulus initiating the normal heartbeat",
+      "sha256": "3bb58c95e234b79d0c8c2d409e8382d1bcd3ac843fd43cf6e8da2f47a80d0bf8"
+    },
+    "study/H247s/sentence/6f67ae6bf9adb6f73e2e@6f67ae6bf9adb6f73e2e53b318870c3ebc2f7d5cb8bad3d418b34989fa4e65b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Spread of the depolarization wave through",
+      "sha256": "a3b82dde23d934fcc084eb2c7d1f52ddd68ed6fd505c85d16c1cbfe8fca09910",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1868",
+          "firstSix": "Next the impulse stimulates specialized conduction",
+          "sha256": "2b6394ad671ff5a7e79b8cd41a00e3604b5b2b33c406cd52b4a65affbfef4995"
+        }
+      ]
+    },
+    "study/H247s/sentence/5e5c8e1838c368997b3e@5e5c8e1838c368997b3e5fd5dbc208a257500c44dd5611f66088f170b26347bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The bundle of His bifurcates into",
+      "sha256": "f9cc8488eaa37ee632da5c6f3db365a0fa01fa7a62c3cd4c900e04bbfeb318d6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1868",
+          "firstSix": "The main left bundle fans out",
+          "sha256": "a566fb48229881a66c33796ee8e4f12568376f3be1f47fcfd894aa24c9c083e4"
+        }
+      ]
+    },
+    "study/H247s/sentence/2121046e75fcbc661e2b@2121046e75fcbc661e2b66a02e540ff1bd0d3d9416ea7c195738a4af97d83bb7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The main left bundle fans out",
+      "sha256": "a566fb48229881a66c33796ee8e4f12568376f3be1f47fcfd894aa24c9c083e4"
+    },
+    "study/H247s/sentence/bc1f37afe25dafc406c5@bc1f37afe25dafc406c58f3b37ed770f07f5abf7099b6e045188efd9405a7f8b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The depolarization wavefronts then spread through",
+      "sha256": "484d4f2ebc3d3a00d855eec0ba00003baa4a296a1734de5a95e1b3e458a2ec5d"
+    },
+    "study/H247s/sentence/91c3e3613a882e33fd59@91c3e3613a882e33fd5963b6393f02e8bc1db008c076958645c547d7e0a22c25": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Since depolarization and repolarization are electrically",
+      "sha256": "e5e04e82772230ad8d3fd3a4c4e571beae22866179532cb81410c6f644e22ffc"
+    },
+    "study/H247s/sentence/ed9bfe4e5d886ce47d0d@ed9bfe4e5d886ce47d0df962c1679963ed114da77cfeb158711beb32e96407cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "T WAVE AND U WAVE Normally",
+      "sha256": "e92e67c6a75f8a4cc8c016b42ddb66fbc175bcc6302c922bb19a12bc234c68d1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1870",
+          "firstSix": "Since depolarization and repolarization are electrically",
+          "sha256": "e5e04e82772230ad8d3fd3a4c4e571beae22866179532cb81410c6f644e22ffc"
+        }
+      ]
+    },
+    "study/H247s/sentence/0e2cce7c618bcd5e944a@0e2cce7c618bcd5e944a1f85c4dd9e02a2db3f3fee0f7f4fd8dd676c9fa95dc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "BASIC ECG WAVEFORMS AND INTERVALS The",
+      "sha256": "73207ebd199d0dfa0ee06c429c3c5419c91b1598d3265a788e84f89814538cc5"
+    },
+    "study/H247s/sentence/f6a46a4bbe51df404158@f6a46a4bbe51df40415899e8d41a5facee2e4a3cac79ac22b497c2a4bc7898e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "BASIC ECG WAVEFORMS AND INTERVALS The",
+      "sha256": "73207ebd199d0dfa0ee06c429c3c5419c91b1598d3265a788e84f89814538cc5"
+    },
+    "study/H247s/sentence/34a143b44164fef5dde3@34a143b44164fef5dde33833037ef2306a171951043632b6a8978f947dd5b094": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "GENESIS OF THE NORMAL ECG P",
+      "sha256": "3ef92445e0e05b18b93155911377ea0efc6e11d1aab87ba62eac051a568ecbaf",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1869",
+          "firstSix": "Since this vector points toward the",
+          "sha256": "6db09c61e6246f48be8dcdf00bee59d0088f4954b7c40a6215bcffa792ea2bda"
+        }
+      ]
+    },
+    "study/H247s/sentence/1f6ec1d1f2f25432ba1e@1f6ec1d1f2f25432ba1e046e58e51ac4704c68752acd46a13203bc0b24d882ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "By contrast activation of the atria",
+      "sha256": "36fbbcb8045e72e7acdf7a21c153f4a822cd9c3ff4965eebee130002ac120d6b"
+    },
+    "study/H247s/sentence/cf1ea5ca139862c206a5@5fde448d05e5fe0771dd45ed5181061cf3828fedae1dc72eb68f7d3a32b25462": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The normal P wave in lead",
+      "sha256": "c9722b577ad6f2d8a5d5329fc8fca02774c9ae2853bbee4a4d69f3af7125abd1"
+    },
+    "study/H247s/sentence/cb63fce29a80d7bec765@cb63fce29a80d7bec7655af8552c49682924327f6f8bdb341defe8f8359d6aca": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The QRS complex represents ventricular depolarization",
+      "sha256": "4052486caa2af77ec232e02b4d11726738c19798275c3f458b14e8a5ad98005d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1868",
+          "firstSix": "The rapid upstroke phase 0 of",
+          "sha256": "2d6830c9d163b6109bfd7d875a12a6e73fb44634a3f86f1085e406bef9639f98"
+        }
+      ]
+    },
+    "study/H247s/sentence/4cb5919527fa483d0c84@4cb5919527fa483d0c843d2a96aaf297a8b056a347bf18e51a7bbd8a5cb545a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Factors that decrease the slope of",
+      "sha256": "3dfc2adc6a43da0e18c083d92e5d85dd3a86896add766e1ac36082aa740c9c7b"
+    },
+    "study/H247s/sentence/2c20ac19e37177c19aaf@2c20ac19e37177c19aaf1ea01aa30a615e53c15a16198490c919fa8696b0ad7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "The lead where the R and",
+      "sha256": "c26106e94d468b14c5bb463ea69819fa04ae695322e8db9fc9b6359d59ef1bb9"
+    },
+    "study/H247s/sentence/7d30da1e8e383c607a86@7d30da1e8e383c607a86724d0806c12c024c59f20f6a7df4f96430f4cea760f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "The first and shortest phase is",
+      "sha256": "3271b3000cbd68316375e3eeea0df73d27aef1902a87cfdbab7d6e3bf3aabd03"
+    },
+    "study/H247s/sentence/c803ddaa7a0121e4e282@c803ddaa7a0121e4e282b43f3ff1c5557b275084ad6da5d52359b7e446095ba9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Therefore a right precordial lead V1",
+      "sha256": "55b7ee238c883f36b3f00c432d0395a6114792a90e8a06595dc2af9f1fa1ce37",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1870",
+          "firstSix": "A left precordial lead for example",
+          "sha256": "34c5d51005eb810fa033085c4e5a8efb6b2c64358b5272166d3fac83d0becb9b"
+        }
+      ]
+    },
+    "study/H247s/sentence/902b253a596c82ce6ff6@902b253a596c82ce6ff67cc4265192aa7598e0c41c2995ea2f747de0ab43d034": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "B Simultaneous depolarization of the left",
+      "sha256": "7b70e1f611ac9cf83224aa26b2a91bef38bf077c759087f4b277d00196f6b42c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1870",
+          "firstSix": "Vector 2 is oriented to the",
+          "sha256": "2e52e28dadd9bb6934d987faf1a18e6cf1c124d6702654667399d2428118a071"
+        }
+      ]
+    },
+    "study/H247s/sentence/a345d8f7dba7e882b630@a345d8f7dba7e882b6306d4e73c0e8b59631d6c6d5907f1daff564293b6a41a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Therefore a right precordial lead V1",
+      "sha256": "55b7ee238c883f36b3f00c432d0395a6114792a90e8a06595dc2af9f1fa1ce37",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1870",
+          "firstSix": "A left precordial lead for example",
+          "sha256": "34c5d51005eb810fa033085c4e5a8efb6b2c64358b5272166d3fac83d0becb9b"
+        }
+      ]
+    },
+    "study/H247s/sentence/5dc91f4512749009586e@5dc91f4512749009586ec92a7f61e1b8afe2de8c68236e4ef518c2338f1e247c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "The lead where the R and",
+      "sha256": "c26106e94d468b14c5bb463ea69819fa04ae695322e8db9fc9b6359d59ef1bb9"
+    },
+    "study/H247s/sentence/e294063ba98193200529@e294063ba9819320052986f3d041f79a03beb8c2c8b071c3841f1f00e7de1cd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The QRS complex represents ventricular depolarization",
+      "sha256": "4052486caa2af77ec232e02b4d11726738c19798275c3f458b14e8a5ad98005d"
+    },
+    "study/H247s/sentence/dca8312cdf0bd778a7b1@dca8312cdf0bd778a7b163a839bcd15f30fa8a474a192b64f9854baff53df509": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The J point is the junction",
+      "sha256": "a68450f6bee40df2f54fb0a83ce2fbe801bf91a8e932a55ef16bc8084e90a9a2"
+    },
+    "study/H247s/sentence/6ae9d36938b38f73466e@6ae9d36938b38f73466e3737b521e480228d6eef7e65de0bc7fe4d3409c301b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The plateau phase 2 corresponds to",
+      "sha256": "c4724fb924e23090af57054d3e3d8edd4ba874f0edc8e2fa14c50eb7e561056e"
+    },
+    "study/H247s/sentence/2c42fc355be7ac563383@2c42fc355be7ac563383d3f6885505c61a6b4e71d83dc9fd009b8a86507933ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "The plateau phase 2 corresponds to",
+      "sha256": "c4724fb924e23090af57054d3e3d8edd4ba874f0edc8e2fa14c50eb7e561056e"
+    },
+    "study/H247s/sentence/d08efd222f5a082e42c5@d08efd222f5a082e42c5454c2f1e1d474e508d1ed6c6b5232440e7fb70fa6f60": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "The normal U wave is a",
+      "sha256": "743bb60843123ef55375b39989bde6593fdb123db1424939ddce365930e87047"
+    },
+    "study/H247s/sentence/f087e4327eeb3428e67f@f087e4327eeb3428e67ff16f47e7ca69d1edc7f6b04e8ba97bb20199dc617abb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "An abnormal increase in U-wave amplitude",
+      "sha256": "8e0ccccd236f1ee04056594e6022cf4a1784ba9bceb3c1bdc85f33e8e3b18e58"
+    },
+    "study/H247s/sentence/20bfbc5f740584f2ae96@20bfbc5f740584f2ae965efdd8e7f6c65b4238321267f4f5f7de053fb1a810e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Very prominent U waves as part",
+      "sha256": "1ad548fda15d819c923b07e7063ae566e932176684f09e8f9175265ef06f8e0c"
+    },
+    "study/H247s/sentence/f99979f7881b88070669@f99979f7881b88070669353b755f6d6cda65eb3d446e4c44d3be1e1c59d99173": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Atrial repolarization waveforms ST-Ta are usually",
+      "sha256": "eaa5f6b86a0d19f9e68c5a500f82bb52481cd94d457b2f82068dc10ccf47f76e"
+    },
+    "study/H247s/sentence/96370454636608542a11@96370454636608542a11b8802f420641c46cfd09e46f3a177028a930f8afc57c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Atrial repolarization waveforms ST-Ta are usually",
+      "sha256": "eaa5f6b86a0d19f9e68c5a500f82bb52481cd94d457b2f82068dc10ccf47f76e"
+    },
+    "study/H247s/sentence/d1e98d57c4817fb00c8d@d1e98d57c4817fb00c8de8bcb7810448ea61755c53fb9d390e534170a1bfaabc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "When the recording sweep speed is",
+      "sha256": "a2136c920a0fa2597013daf1c887350522ee8e0d7be5ce1eeed5942d042ee0c9"
+    },
+    "study/H247s/sentence/9e2dd2d3922185ec61a7@9e2dd2d3922185ec61a70c0f9b788055e220fed6aab6090b51a9d8d073f57973": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "When the recording sweep speed is",
+      "sha256": "a2136c920a0fa2597013daf1c887350522ee8e0d7be5ce1eeed5942d042ee0c9"
+    },
+    "study/H247s/sentence/b1475d687a98bc6558f2@b1475d687a98bc6558f285ac05461d8287845e190e860c88b854c1ec1f3d544d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1868",
+      "firstSix": "Vertically the ECG graph measures the",
+      "sha256": "07279a8b8409509f25087a00f83e23910cc22e451f595ed317c1ec8f115eb7fd"
+    },
+    "study/H247s/sentence/d27eb71b1fdd481403a3@d27eb71b1fdd481403a37590009d330eb777b5b1783c59be4aed9f8f57259434": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "This complex process can be divided",
+      "sha256": "3389602a566eabf95b052b2bab81ebdc2dca56c6e27e12d40e85b814ca6b3305"
+    },
+    "study/H247s/sentence/7909ae46e6fb4c4053cf@7909ae46e6fb4c4053cf46ff2e4c695ff32d9fe6c21d8e2c3fdaf2cd3a77ce4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The PR interval measures the time",
+      "sha256": "bfcbc37a924776c72d22bf21e1f86197b55cabfd6a9edf512a2d203293777831",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1869",
+          "firstSix": "The QRS interval normally 100 110",
+          "sha256": "0f3de60a41b31a40ba50e99c630e8d1346c7a1b2a5eb2ef085308d239cf5a05e"
+        }
+      ]
+    },
+    "study/H247s/sentence/5301e2799ccc27e6060f@5301e2799ccc27e6060fa81e642568c63f264ccbdb678644cf58a0073421a9f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The classic square root formula QTc",
+      "sha256": "657943320a3c34bd5d56c3df1028c3776c54dc2b362e29233a6d7fb4379dea98"
+    },
+    "study/H247s/sentence/ff00937ec17f10a0c10d@ff00937ec17f10a0c10d4e2461bd235c21aea222f6187f23fc28f6df64102895": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The classic square root formula QTc",
+      "sha256": "657943320a3c34bd5d56c3df1028c3776c54dc2b362e29233a6d7fb4379dea98"
+    },
+    "study/H247s/sentence/a6300f6e81bdf472918e@a6300f6e81bdf472918ef5f63e42841479b0fae8b3b297e21b3ab0a6d6f19fcf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "One alternative is the Framingham formula",
+      "sha256": "8ca99bc3a7b2f9d29b7ac9b64aedd6b17c5ac84a20820b83624cbeadd359ec20"
+    },
+    "study/H247s/sentence/eb10191efc7641eb64d1@eb10191efc7641eb64d13d69bd0b171d68c91a35bec2f1856ba66ede76242177": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The following upper normal limits based",
+      "sha256": "a323c3395586184e1a37947e73ce0d244e9c4afc297feef704fc89c8c9b1429a"
+    },
+    "study/H247s/sentence/f84715c8e5154b4f9eda@f84715c8e5154b4f9eda818ed5defa91df989328b133b26f29ffb721c449a81b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "Additional posterior leads are sometimes placed",
+      "sha256": "8a3b467d1596a0c1df1458d26963d46ea76247927d4c17d830d72151115bc9eb"
+    },
+    "study/H247s/sentence/1aeda7b602a28942996e@1aeda7b602a28942996e3a676a7692124e93d8305805d020b242860cbaf273b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "Right chest leads V3R V6R may",
+      "sha256": "7fc745535ecdcbfdff6e731a4df7a0f8b70481e168cb06c5475ca230242eb14c"
+    },
+    "study/H247s/sentence/6b40297ce36166e471ce@6b40297ce36166e471ce63ed3de88906cdcae2efedef23ca2e2eb0e79de4940b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "Additional posterior leads are sometimes placed",
+      "sha256": "8a3b467d1596a0c1df1458d26963d46ea76247927d4c17d830d72151115bc9eb"
+    },
+    "study/H247s/sentence/243c242962da0e8dc10f@243c242962da0e8dc10fcea30e99a2fb00e503905beb2cef7f23074d02503657": {
+      "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
+      "locator": "PDF p. 91",
+      "firstSix": "b V7 place in the left",
+      "sha256": "b03f8e6e18a6d2b4c75eea05f4f6cafdff5f8f0bda9122624e38685d2c6e165f"
+    },
+    "study/H247s/sentence/ef54f0162342ef64b97e@ef54f0162342ef64b97e9a858e0fc7ed8b11aa42b675f1b40122681f972063ea": {
+      "source": "guidelines/ACT-Ambulance-Service-15-lead-ECG-placement.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "locate V8 position in line with",
+      "sha256": "3765757126533eb737ed90fc10c53b57f57bfcc4c712a4eb1b8e1817977bd947"
+    },
+    "study/H247s/sentence/59be79224c4c6cfee7c6@59be79224c4c6cfee7c6ea86c3b4803bfb50dd4e864dabc2ad34c3b459234293": {
+      "source": "guidelines/ACT-Ambulance-Service-15-lead-ECG-placement.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "locate V9 position in line with",
+      "sha256": "61510e1ea7bfc10ad68ad94079611a0d17367c46624bdbedd96eec16c0d90cff"
+    },
+    "study/H247s/sentence/19138d0759e05a78f5fb@19138d0759e05a78f5fb28d7c88995c9b931777adb3004d509fa8f4e502ade8d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "However because of false-positive and false-negative",
+      "sha256": "32df4a8a18b9f9fecb544bbb5ff5b0aece544f4eda880059ff92dd070814fe10"
+    },
+    "study/H247s/sentence/5d931ef32eec331ea109@5d931ef32eec331ea1091e58d572dc500b0d8719558d8e16ecf6e7805aa9e836": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "The sensitivities of conventional voltage criteria",
+      "sha256": "74aee6eb3dac332f7ec6e4befc0562b95624f53d36d7428800339bfbf2d2010e"
+    },
+    "study/H247s/sentence/00865903c1df46747f50@00865903c1df46747f50d6348b418a1e23842509107de3c611d7817fa23200ed": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "The presence of left atrial abnormality",
+      "sha256": "cf94c48d99e6c99e4019eb36bb0f9322a5f7d0dffba67187a3eda1214f549464",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1871",
+          "firstSix": "However because of false-positive and false-negative",
+          "sha256": "32df4a8a18b9f9fecb544bbb5ff5b0aece544f4eda880059ff92dd070814fe10"
+        }
+      ]
+    },
+    "study/H247s/sentence/36da07d5cc9f025380b7@36da07d5cc9f025380b7d9fd83d803237924bf68b36130a1c18a6c790b1f9e8a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "More definitive anatomic and functional information",
+      "sha256": "938ee8783c00e3c8f97d67071c91d6832c1fee39517382e445ba8e7cab4e3073"
+    },
+    "study/H247s/sentence/fdbbc2f873b15fe364e8@fdbbc2f873b15fe364e82476d8a5b6b0867a816053c2abfce5c4fadfcde7ddf1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "ECG evidence for left ventricular hypertrophy",
+      "sha256": "a262b92a92c3b8d2e0b43c749458c713219de4609de5fd87d12452790fa65615"
+    },
+    "study/H247s/sentence/9ff258f6f3cfc9bf8094@9ff258f6f3cfc9bf80944f7872ebeb1a0aad413d970adf8173553066b6aaea7d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With bundle branch blocks the T",
+      "sha256": "4898d1dd17a4d3bb1d1d1c784f46d1940a57455b635e18ddb7d8cf5a48e6da28"
+    },
+    "study/H247s/sentence/d2fc7f290eb428b2b758@d2fc7f290eb428b2b75826897e83fb3d8c5483b52dd6b3954b6ee77b65d430ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With bundle branch blocks the T",
+      "sha256": "4898d1dd17a4d3bb1d1d1c784f46d1940a57455b635e18ddb7d8cf5a48e6da28"
+    },
+    "study/H247s/sentence/67546addc0e67819623c@67546addc0e67819623c143d138129267623340f7ef6cb01ca07a24c4c1cc0f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "This discordance of the QRS T-wave",
+      "sha256": "4322872836ff7f43649d8bdab49528e105c8d0317ea4c0477a75cddff6ff834a"
+    },
+    "study/H247s/sentence/d7af1abff9c5ee216cdd@d7af1abff9c5ee216cdd83f5ad5d14a62ad06b3073c80d3390a412f546739472": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Ischemia electrolyte imbalance and drugs such",
+      "sha256": "124d4436fca7d6247edb6e0fc69d562aa61b02cab572360aac8865d3ddc71a02",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1872",
+          "firstSix": "For example T-wave inversions in the",
+          "sha256": "88e644991132a027cb03c7009fa0489b2edef67ee3d4c974ef259d28459800a0"
+        }
+      ]
+    },
+    "study/H247s/sentence/b377dc47c29fdc5f2951@b377dc47c29fdc5f2951acbd8107f86019601ca409e15ba53002015919d2d48c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "For example T-wave inversions in the",
+      "sha256": "88e644991132a027cb03c7009fa0489b2edef67ee3d4c974ef259d28459800a0"
+    },
+    "study/H247s/sentence/c8adbdab50b9aeb9e965@c8adbdab50b9aeb9e9657af873169d834b9c877bc5b7f4b57b03bf4d3088dfc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Intraventricular conduction delays also can be",
+      "sha256": "fa5f1ccc738d007696926c0b4ea6e022fa66d6dad9316d50886bf17388017742"
+    },
+    "study/H247s/sentence/a7f72edc4c66c16b6439@a7f72edc4c66c16b643905d7b92de0446b9dec1152d82cc105155fb69102a535": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Prolongation of QRS duration does not",
+      "sha256": "dc0be11f1514eff84d5e9ad637eaae3f5728fa789b5bd7ef0e3be3f9093d557b"
+    },
+    "study/H247s/sentence/5c4216e66a0ca2e982c9@5c4216e66a0ca2e982c994084658176dba6517512cf8eab2371375916ca7e453": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "These currents of injury are represented",
+      "sha256": "19d4f17efe86f9b4699fc17cd13657b11279e23a656910ba0de2b01f0fc6bb12"
+    },
+    "study/H247s/sentence/6fbfd21c12da96ab287b@6fbfd21c12da96ab287b56657201f79caaef2ffec857d67feb34083a7b8bf5c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Severe acute ischemia lowers the resting",
+      "sha256": "1046e9e84ee68259fcb000778d393f0953731f1b6556d6b9f91e1397860568d9"
+    },
+    "study/H247s/sentence/0c85a9a5b451313cb73c@0c85a9a5b451313cb73c45d6a94cb014c6a9908fce20140812866dcb7f37a0de": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Such changes cause a voltage gradient",
+      "sha256": "5712f958ee84b7a02f89d65f7458da495aeec83fd15c8154ad730660e699ab95",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1872",
+          "firstSix": "These currents of injury are represented",
+          "sha256": "19d4f17efe86f9b4699fc17cd13657b11279e23a656910ba0de2b01f0fc6bb12"
+        }
+      ]
+    },
+    "study/H247s/sentence/09eb48864e3532b5348d@09eb48864e3532b5348df9660d621280bfb27af29d8dbb7ee4ce93bce6b1c533": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "study/H247s/sentence/7ac3696693a37245881c@7ac3696693a37245881c99537c02c15d246519af34bea9855f8323666e501176": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "study/H247s/sentence/0e62fbe79fb053460d97@0e62fbe79fb053460d97eb3200b51308b8eccdca095635067c504e26f9d749e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "f818a9f2e5c8606915b13d9bc6c02624a1fb76d0cfd7c5d4902933ca1037ee13"
+    },
+    "study/H247s/sentence/292feb1fca0db6896671@292feb1fca0db6896671807488cb4d330b698407567f3d6d55639358425f45c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "f818a9f2e5c8606915b13d9bc6c02624a1fb76d0cfd7c5d4902933ca1037ee13"
+    },
+    "study/H247s/sentence/a114c88ec5f4b8998a8a@a114c88ec5f4b8998a8abd0dbe7b9e24effc126c3e22f0746198daee0d4c0ab4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "The division of acute myocardial infarction",
+      "sha256": "90667e1027ed999c9e644439aed0c1e34e9a980fed25a5807e61cad04f134eea"
+    },
+    "study/H247s/sentence/58c41a476b5ef14842b5@58c41a476b5ef14842b561b06c9ae6f895b337ea5435062870c962dbb5154093": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "The division of acute myocardial infarction",
+      "sha256": "90667e1027ed999c9e644439aed0c1e34e9a980fed25a5807e61cad04f134eea"
+    },
+    "study/H247s/sentence/5c6fc6c45f29971aaf00@5c6fc6c45f29971aaf00e75ce6727ae75c24bfc0b69ea05229ac210baee198fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "The ECG leads are usually more",
+      "sha256": "6ecf56cd8855574e8777288e96cc2e915275d80575f2af4fc4cff2d8b1235dcd"
+    },
+    "study/H247s/sentence/ed665b44bf20ed31eee1@ed665b44bf20ed31eee17551bb559ad451b0d8e6f70671201531aa5170e4780d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Posterior wall ischemia almost always associated",
+      "sha256": "ec99a32433dcf7c95a3011bc7e2f27d8276ebec9a02d06740f3262443634ff2f"
+    },
+    "study/H247s/sentence/ae5e16f5749af6db933d@ae5e16f5749af6db933d38438a43d35b3bb171c7b9a1ccf81d7fb82b7dcbd125": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Posterior wall ischemia almost always associated",
+      "sha256": "ec99a32433dcf7c95a3011bc7e2f27d8276ebec9a02d06740f3262443634ff2f"
+    },
+    "study/H247s/sentence/238e1c166cdd5b6c133b@238e1c166cdd5b6c133b9c5e4e84a618eb90ea86e0f28dc0b85faf8c06156bcd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Additional leads V7 V9 may show",
+      "sha256": "67fe4a4fbf330c017ffae775e1bea0745426160abbd5b83c198dc6d683c589ce"
+    },
+    "study/H247s/sentence/8c5a9471dc56a1ccb573@8c5a9471dc56a1ccb573856963dfaa12684c8466d119006d7e7d89f347c9c3e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Loss of depolarization forces due to",
+      "sha256": "cf5edb290ad0120c35d0fb1f9393e6fbb7a0ecb61c2e52ec0e6f890dedc63881"
+    },
+    "study/H247s/sentence/a3a17f97b6821e0f6842@a3a17f97b6821e0f6842c98e55fc87808f963a1bfdb1d11a9b562933520bd137": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When ischemic ST elevations occur as",
+      "sha256": "cca9d2352d70485a812a0ac496a62ed27e9971d96033ea73604951b22aaec605"
+    },
+    "study/H247s/sentence/204f0b5843c418f9379b@204f0b5843c418f9379b149a1ca359d6ecc1613894dac77ced07c4b42178ab05": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Although a single normal ECG does",
+      "sha256": "31a824291c7f2aa5c008547e520e5437c78ee11b69b95fcd2a7bc060c27a02c8"
+    },
+    "study/H247s/sentence/15fa45eb2147b69406b8@15fa45eb2147b69406b8137d64525209753f104e8ef6d43d36c32f4c0b45b0c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1872",
+          "firstSix": "When ischemic ST elevations occur as",
+          "sha256": "cca9d2352d70485a812a0ac496a62ed27e9971d96033ea73604951b22aaec605"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1873",
+          "firstSix": "Necrosis of sufficient myocardial tissue may",
+          "sha256": "5db7ebfa25f19be748e1394515de2c0245e6e9a3edeb2fc5069cc29b27fc7840"
+        }
+      ]
+    },
+    "study/H247s/sentence/1a77c82db67df6c0d240@1a77c82db67df6c0d24080ac1c2e8f30877223f2656c00ebe848ff1aa58c9110": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Therefore evolving or chronic infarcts are",
+      "sha256": "782c4133492b1f6ab6b06a184757eca73403603f103c2c7c90de052ba070cf14"
+    },
+    "study/H247s/sentence/19a905742af2d62fff5c@19a905742af2d62fff5cdc86a0ec936c80f61155789e3ecdd4ef003a6246b2e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "However transmural infarcts may occur without",
+      "sha256": "dae422a445ae8ab228e079b0329a00ffadff924c5fe3d886872e79ab334bc6fe"
+    },
+    "study/H247s/sentence/9d3dc2e2b3104a8b00ad@9d3dc2e2b3104a8b00ad2ff6f46794add461b6db5609f1cf08e09248acc15015": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "ischemia for example due to coronary",
+      "sha256": "6f928c2e017bc1660935860594f7b8de0af70cbd3ad352cbb9f36660a83c00cc"
+    },
+    "study/H247s/sentence/2cae65d9659cc5b21725@2cae65d9659cc5b21725ebee190e226cb20264c45b90a490e5e89c8374b14dae": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Patients with ischemic chest pain who",
+      "sha256": "6674f663097cdab15a199ce40b5300efb5617123cfa5488ade256e66d4b4810f"
+    },
+    "study/H247s/sentence/81dc6a61c77f43b519d6@81dc6a61c77f43b519d600e625589ab026fbc06dfb2c612f691700a35705956d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Patients with ischemic chest pain who",
+      "sha256": "6674f663097cdab15a199ce40b5300efb5617123cfa5488ade256e66d4b4810f"
+    },
+    "study/H247s/sentence/f32d045b23edb07f9fae@f32d045b23edb07f9faea746dc3140f7b4dd9343ce815c3f2a9966ad487d5344": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "In contrast ST-segment elevations that persist",
+      "sha256": "853f6824daf5c30822b17220d82889e74ac200a218cda6181ce9c3d9b430cddf"
+    },
+    "study/H247s/sentence/d4dcb0c145c3afdd3a6e@d4dcb0c145c3afdd3a6e054c3deba90a6314b7c6b9ff54d52d3c8509e780d0d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "In contrast ST-segment elevations that persist",
+      "sha256": "853f6824daf5c30822b17220d82889e74ac200a218cda6181ce9c3d9b430cddf"
+    },
+    "study/H247s/sentence/1cf748f3b094150c1a9f@1cf748f3b094150c1a9f4f5c4c8f089968ebf03d773ac9e184460df340c9eedf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Although a single normal ECG does",
+      "sha256": "31a824291c7f2aa5c008547e520e5437c78ee11b69b95fcd2a7bc060c27a02c8"
+    },
+    "study/H247s/sentence/ce2b419af344dfc5758e@ce2b419af344dfc5758e8c492825af76b5808fbe499589520e189b79acf6bed7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Although a single normal ECG does",
+      "sha256": "31a824291c7f2aa5c008547e520e5437c78ee11b69b95fcd2a7bc060c27a02c8"
+    },
+    "study/H247s/sentence/5a2c5f44f92905941071@5a2c5f44f92905941071eadf9def1990c57a49d886658b9a8871e7d5fd59d00d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Furthermore the diagnostic changes of acute",
+      "sha256": "e60b665b08d7b4dee8be2b9e655fc44dce6c1ae3c7ea3c8e68be94a678d7fd29"
+    },
+    "study/H247s/sentence/fd2ee6451b953b0bf572@fd2ee6451b953b0bf572688573de4f94ce8f603fb9f4d4a24ef0548c7bfb878b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/16e33b4eb027226027ed@16e33b4eb027226027ed2eeb4f4eac37cd4a8b7ef9e35cead34c9a4f07184dd4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/ef1c2f057c57256d3a1c@ef1c2f057c57256d3a1c3a2a5c05697dc004fdf00b541d3f78b5f82b8a6e05ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/e39bd63392d57c394169@e39bd63392d57c39416972755f4adf69ffebcbe080b17b9b71d2fc26af5e38cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1873",
+          "firstSix": "Similarly tall T waves do not",
+          "sha256": "00b441e2fa3985f7b30fa93ba15548bffd5935d9e5039954b5d88f304f9320b1"
+        }
+      ]
+    },
+    "study/H247s/sentence/58622a7b59710792a88d@58622a7b59710792a88d4e134213adf2cb87a37d766006399d7c299f21f7fa49": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/82fab9a1e3b4eecabb8c@82fab9a1e3b4eecabb8c669a4291e8fdea44c7fd30a8efa597aaa521533441d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/734134e0ecf8e0e5600c@734134e0ecf8e0e5600cce55b381e891c7bff0db222d10cb8fa7a25d75129968": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "TABLE 247-1 Differential Diagnosis of ST-Segment",
+      "sha256": "5be224f4ada180a4d5c4264dadf801733d5c8d2c7d7fdaeb4a88509b2f2fd9d0"
+    },
+    "study/H247s/sentence/535928b28f60204babb8@535928b28f60204babb8ffb0854a7904d0cd45a47f15e17c1a29b5978537ecbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Diagnostic confusion may also occur when",
+      "sha256": "8f510d8318837c3fb2e675ee506ac36a76a4ebb05579dabdcd0deea1e93e0549"
+    },
+    "study/H247s/sentence/6d4afe62a5cb23a82e9b@6d4afe62a5cb23a82e9ba3ddb67ab16f2a91babb2f513651c77b34cc35f500a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Diagnostic confusion may also occur when",
+      "sha256": "8f510d8318837c3fb2e675ee506ac36a76a4ebb05579dabdcd0deea1e93e0549"
+    },
+    "study/H247s/sentence/a9d3fd9be56fa98c24e9@a9d3fd9be56fa98c24e9378cb3c6f8c8c16fd634bdff1376c6ba48c61ed6a3d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "T-wave flattening minimal T-wave inversions or",
+      "sha256": "100f4524cff31cbf9261c6e7ec54ee015a6da4dc48f7f9ac20c54bc3aa2be016"
+    },
+    "study/H247s/sentence/fe06068d6a5575d389e6@fe06068d6a5575d389e65de1c4aefab004b17c369041ecec07b20dd91fd56525": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "T-wave flattening minimal T-wave inversions or",
+      "sha256": "100f4524cff31cbf9261c6e7ec54ee015a6da4dc48f7f9ac20c54bc3aa2be016"
+    },
+    "study/H247s/sentence/7ea4ee8b9c076fc1173e@7ea4ee8b9c076fc1173ebfee6e50870a18de08d584176892c04925dd75c2f82f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "T-wave flattening minimal T-wave inversions or",
+      "sha256": "100f4524cff31cbf9261c6e7ec54ee015a6da4dc48f7f9ac20c54bc3aa2be016"
+    },
+    "study/H247s/sentence/0b5603bcf81012be2dd4@0b5603bcf81012be2dd4409da9ab8ccc9e59d1d2a2bdc076ce598ce52119e044": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "T-wave flattening minimal T-wave inversions or",
+      "sha256": "100f4524cff31cbf9261c6e7ec54ee015a6da4dc48f7f9ac20c54bc3aa2be016"
+    },
+    "study/H247s/sentence/6dc9b32c7e165f2795cb@6dc9b32c7e165f2795cbdae0e7cf1eeb86194cc09e332af1f7dee53a20a855a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Low QRS voltage is arbitrarily defined",
+      "sha256": "25addf1dd1c7d96ff5ac71fc1d54db2ce72c7204fe0b2f410a9eef64a8fd12f2"
+    },
+    "study/H247s/sentence/14d97260209297e78484@14d97260209297e78484c27943a4786eaa7cf339e5f3a80b00a29cdaf6e7c724": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Low QRS voltage is arbitrarily defined",
+      "sha256": "25addf1dd1c7d96ff5ac71fc1d54db2ce72c7204fe0b2f410a9eef64a8fd12f2"
+    },
+    "study/H247s/sentence/9f76b5e1642e6e3471dc@9f76b5e1642e6e3471dc4a0426a60adcacc2de43c94c0acbd1f47d433ae32954": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Among the most serious include pericardial",
+      "sha256": "13393de8f7a72fa254f57fde1fdcb570bfeec99ac0c06641477c0cde44f1f345"
+    },
+    "study/H247s/sentence/354fe0b58ca3744ae6ab@354fe0b58ca3744ae6ab06581323e3a63a189bd1c406fd4a7e214f5c8a6f7f75": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "FIGURE 247-17 Classic triad of findings",
+      "sha256": "49f0e0e0837b16fcf1888b660e4d77422a26c6b1dd953ad2a469a43618808015"
+    },
+    "study/H247s/sentence/17d53f1ea178b9934bce@17d53f1ea178b9934bced1e94c9936f9a647f2ef6bd29a1311f00d17dc59e271": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "FIGURE 247-17 Classic triad of findings",
+      "sha256": "49f0e0e0837b16fcf1888b660e4d77422a26c6b1dd953ad2a469a43618808015"
+    },
+    "study/H247s/sentence/11c616eb6ecfc1b2c88b@11c616eb6ecfc1b2c88b4e8a1e2e9e3599d7b48ddcf543c63735d163f971237d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "771a5d4ca455115882b7deb494ea931410cb4f7444c3fd8fc66f8bcd65ce03ed"
+    },
+    "study/H247s/sentence/9f0987cd2d21cd7227ea@9f0987cd2d21cd7227ea0c4b2e22b22931369ce3d61e1553fbed1d77a464f394": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "FIGURE 247-17 Classic triad of findings",
+      "sha256": "49f0e0e0837b16fcf1888b660e4d77422a26c6b1dd953ad2a469a43618808015"
+    },
+    "study/H247s/sentence/d25349df5a1217b7d5f9@d25349df5a1217b7d5f907a2bbad4eb31960c076a619966277e3e4650b40e96f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "This triad is highly suggestive of",
+      "sha256": "51a1dbbd707cf45833b625e83bec13d1cdd52fb855e0c98f4b120c6240814811"
+    },
+    "study/H247s/sentence/15fde9438bcdb28d6f3e@15fde9438bcdb28d6f3ef6c2396f5172d353c312ce2866629228b0831d294851": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "This triad is highly suggestive of",
+      "sha256": "51a1dbbd707cf45833b625e83bec13d1cdd52fb855e0c98f4b120c6240814811"
+    },
+    "study/H247s/sentence/8baebff69e9f1ffc97cf@8baebff69e9f1ffc97cf44de6ea1a8ea34d06ab4bb6a338dfe56db0791bde2c0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "This triad is highly suggestive of",
+      "sha256": "51a1dbbd707cf45833b625e83bec13d1cdd52fb855e0c98f4b120c6240814811"
     }
   },
   "corrections": {
@@ -458163,8 +458997,8 @@
       "change": "3360e9f31746c27d1c7141642385ad77ee2fa8555ca40ce620a3220d9fd2b651"
     },
     "study/H247s": {
-      "issue": "r4-guide#70",
-      "change": "3ce212f042b645753c24574d778d9037a8cf0c8877531dbe15d1f8efb8815d22"
+      "issue": "U2-H247s",
+      "change": "abcc78eb0eecd1a6b71a9c8821d6baffcf1ed640da6db4c69da40737c21b4733"
     },
     "study/H285s": {
       "issue": "names-2612/H285s",
