@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1047",
+      "date": "2026-12-26",
+      "changes": [
+        "After a highlight, the Undo arrow no longer lies on the letters of a long chapter title.",
+        "A picture you open is dimmed in the dark theme, like the pictures on the page.",
+        "Until 28.02.2027 about three of the 15 new questions a day in Today are about rehabilitation, hip fractures, falls, mobility or stroke. The number of questions stays the same.",
+        "The Revision page of Pain Management no longer opens with an empty red bar.",
+        "A question quoted beside your note in the Notebook now ends at a whole word."
+      ]
+    },
+    {
       "version": "v1046",
       "date": "2026-12-26",
       "changes": [

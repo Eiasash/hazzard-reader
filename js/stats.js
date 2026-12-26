@@ -267,6 +267,9 @@ window.HazzardStats=(()=>{
     const last=[...papers].sort(([a],[b])=>date(b)-date(a)).slice(0,3);
     return last.reduce((n,[,p])=>n+p.group/p.n,0)/(last.length||1);
   }
+  // Rehabilitation, hip fractures, falls, mobility and stroke come up more often among the new questions
+  // until this day. After it the exam's shares stand alone again.
+  const MORE={until:'2027-02-28',times:7,chapters:['55','53','43','50','62']};
   function todayDrawTopics(data){
     const m=model(data);
     const weak=rankedWeak(data,m),weakRank=new Map();
@@ -274,6 +277,7 @@ window.HazzardStats=(()=>{
     // The manifest weighs the numbered chapters. A Harrison chapter weighs what the past papers filed under it.
     const shares={...data.examShares},past=m.questions.filter(q=>q.kind==='past');
     for(const q of past){const chapter=String(M().studyChapter(q));if(chapter.startsWith('ima-harrison-'))shares[chapter]=(shares[chapter]||0)+1/past.length;}
+    if(HazzardReview.day()<=MORE.until)for(const chapter of MORE.chapters)if(shares[chapter])shares[chapter]*=MORE.times;
     return {lawShare:practiceShare(m),weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares};
   }
   const rankedWeak=(data,m)=>m.ready?missedTopicRows(data,m).filter(isWeak)

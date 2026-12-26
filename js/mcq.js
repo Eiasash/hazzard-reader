@@ -1470,31 +1470,31 @@ window.HazzardMCQ = (() => {
     let dirty=null,timer,editing=null;
     function html(q,requested=false){
       const draft=failedNotes.get(q.id),note=draft||HazzardPlan.errorFor(q.id);
-      const {dir,lang}=questionScript(displayQuestion(q)),he=lang==='he';
+      const {dir,lang}=questionScript(displayQuestion(q));
       const value=note?.rule||'',label=(value?'Noted':'Note');
        if(requested&&!handledArrival.has(q.id)||draft&&editing===null)editing=q.id;
       const open=editing===q.id,id='question-note-'+q.id;
       return '<button type="button" data-question-note-toggle="'+q.id+'" aria-expanded="'+open+'" aria-controls="'+id+'" lang="'+lang+'"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg>'+label+'</button>'+
          '<div class="question-note'+(open?' note-sheet-open':'')+'" id="'+id+'" data-error-log="'+q.id+'" dir="'+dir+'" lang="'+lang+'"'+(!open&&!value?' hidden':'')+'>'+
         '<p data-note-preview'+(open||!value?' hidden':'')+'><small>' +'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
-         '<div data-note-editor role="group" aria-label="'+'Question note'+'"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>'+'Question note'+'</strong><small class="mcq-error-saved" role="status">'+(draft?(he?HazzardHealth.trouble.noteFailureHe:HazzardHealth.trouble.noteFailure):'')+'</small><button type="button" data-note-done aria-label="'+'Close'+'">×</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
+         '<div data-note-editor role="group" aria-label="'+'Question note'+'"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>'+'Question note'+'</strong><small class="mcq-error-saved" role="status">'+(draft?HazzardHealth.trouble.noteFailure:'')+'</small><button type="button" data-note-done aria-label="'+'Close'+'">×</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
     }
     function flush(){
       clearTimeout(timer);
       if(!dirty)return true;
       const input=dirty,box=input.closest('[data-error-log]');if(!box)return false;
-      const id=box.dataset.errorLog,he=box.lang==='he',status=box.querySelector('.mcq-error-saved');
+      const id=box.dataset.errorLog,status=box.querySelector('.mcq-error-saved');
       try{
         HazzardPlan.setError(id,input.value);
         if(input.value.trim()&&!box.querySelector('[data-note-text]')?.hasChildNodes())window.HazzardDebug?.study?.mark('note');
         clearFailedErrorNote(id);dirty=null;
         box.querySelector('[data-note-text]').textContent=input.value;
-        status.setAttribute('role','status');status.textContent=he?'נשמר':'Saved';return true;
+        status.setAttribute('role','status');status.textContent='Saved';return true;
       }catch(error){
         const retained=failedNotes.get(id)||HazzardPlan.errorFor(id);
         rememberFailedNote(id,{tag:retained?.tag||'',rule:input.value});
         if(!HazzardHealth.isQuota(error))HazzardHealth.error('question note save',error);
-        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?(he?HazzardHealth.trouble.noteFullHe:HazzardHealth.trouble.noteFull):(he?HazzardHealth.trouble.noteFailureHe:HazzardHealth.trouble.noteFailure);
+        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?HazzardHealth.trouble.noteFull:HazzardHealth.trouble.noteFailure;
         return false;
       }
     }
