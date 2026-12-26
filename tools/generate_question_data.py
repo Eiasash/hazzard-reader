@@ -250,6 +250,24 @@ def generate():
     write_decisions(bank)
     titles = review_titles(bank)
     all_questions = [clean_question(align_review(q, titles)) for q in bank]
+    # A published case keeps its source identity. Its study destination
+    # is separate and must cite an actual exam question. Other cases stay
+    # in the Harrison review menu, without a fallback study chapter.
+    placement = json.loads((ROOT / 'data/mcq/review-study.json').read_bytes())
+    papers = {q['id'] for q in bank if q['kind']=='past' and not q.get('retired')}
+    lessons = {str(c['number']) for c in json.loads((ROOT/'manifest.json').read_bytes())['chapters']}
+    for question in all_questions:
+        if question.get('source') != 'harrison-rq' or question.get('retired'):
+            continue
+        assigned = placement.pop(question['id'], None)
+        question['studyChapter'] = None
+        if assigned:
+            chapter, *evidence = assigned
+            if chapter+'s' not in lessons or not evidence or not set(evidence) <= papers:
+                raise ValueError(f"Check the study assignment for {question['id']}")
+            question['studyChapter'] = 'ima-harrison-22e-ch'+chapter[1:] if chapter.startswith('H') else chapter
+    if placement:
+        raise ValueError(f"Unknown review assignment {next(iter(placement))}")
     # Preserve the publisher's key and wording. A separately reviewed explanation
     # can grant additional practice credit in every view, including the score index.
     clarifications = json.loads((ROOT / 'data/mcq/review-clarifications.json').read_text(encoding='utf-8'))

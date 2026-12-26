@@ -133,10 +133,10 @@ function chapterNavigation(mcq){
   const findLabel=mcq?.active?'Find questions':'Find on this page';
   $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
   delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);
-  if(!chapter||harrison||citation)return;
+  if(!chapter||citation||harrison&&!chapter.hasQuestions)return;
   const study=base==='law'?'laws':base==='articles'?'articles':base+'s',isStudy=cid==='articles'||cid!==base;
   const viaPractice=base==='articles'&&new URLSearchParams(location.search).get('via')==='practice';
-  const views=base==='articles'?[[study,'Summary','']]:[[study,'Revision','revision'],[study,'Summary','full'],[base,'Book','']];
+  const views=harrison||base==='articles'?[[study,'Summary','']]:[[study,'Revision','revision'],[study,'Summary','full'],[base,'Book','']];
   for(const [id,label,focus] of views){
     if(!manifestChapters.some(c=>String(c.number)===id))continue;
     const tab=document.createElement('a');
@@ -147,13 +147,14 @@ function chapterNavigation(mcq){
     if(currentMode!=='questions'&&cid===id&&(!focus||HazzardRevisionFocus.on()===(focus==='revision')))tab.setAttribute('aria-current','page');
     modes.append(tab);
   }
-  if(manifestChapters.some(c=>String(c.number)===study)){
+  if(chapter.hasQuestions!==false&&manifestChapters.some(c=>String(c.number)===study)){
     const questions=document.createElement('a');
     questions.innerHTML=HazzardIcon('question')+'Questions';
     questions.href='?chapter='+encodeURIComponent(study)+'&view=questions'+(viaPractice?'&via=practice':'');
     if(currentMode==='questions')questions.setAttribute('aria-current','page');
     modes.append(questions);
   }
+  if(harrison)return;
   const sequence=isStudy?summaryChapters():orderedChapters;
   if(currentMode==='questions'||copy.dataset.notLoaded)return;
   const next=sequence[sequence.indexOf(chapter)+1];
@@ -393,13 +394,14 @@ async function restoreChapterHighlights(stale){
 function teachingMatch(record,id,medicine=false){
   if(!record||record[0]!==host.copy.dataset.chapterId)return null;
   const [,mode,cue,rowName]=record;
+  const review=id?.startsWith('pq-');
   const root=mode.startsWith('ima-harrison-')?host.copy.querySelector('#law-card-'+CSS.escape(mode)):host.copy;
   if(!root)return null;
   const needle=cue.split(' ');
   const tokens=/[\p{L}\p{Nd}]+/gu;
   for(const block of root.querySelectorAll('p,li,td,th,h2,h3,h4,figcaption,.memory-aid-cue,.hook-heading strong,dt,dd')){
     if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.read-inline-question,.memory-aid-source')||
-        block.querySelector('p,li,td,th'))continue;
+        block.querySelector('p,li,td,th')&&!(review&&block.matches('li')))continue;
     const map=blockTextMap(block);
     if(rowName){
       const cell=block.closest('tr')?.cells[0];
@@ -412,10 +414,10 @@ function teachingMatch(record,id,medicine=false){
       if(!needle.every((word,j)=>parts[i+j][0].toLowerCase()===word))continue;
       const at=parts[i].index,last=parts[i+needle.length-1];
       const hit=mappedRange(map,at,last.index+last[0].length-at);
-      if(!hit)continue;
+      if(!hit||review&&block.matches('li')&&hit.startContainer.parentElement.closest('li')!==block)continue;
       const hidden=block.closest('[hidden]');
       if(hidden?._noteButton){
-        if(!medicine||!hidden.matches('details.content-note.reading-guide'))continue;
+        if(!(medicine||review)||!hidden.matches('details.content-note.reading-guide'))continue;
         // Open this source in place so the quoted line can be marked.
         // Restore the normal note button once the reader closes it.
         hidden.hidden=false;

@@ -250,17 +250,18 @@ window.HazzardPracticeDirectory = (() => {
     };
   }
   // Weak: every question last answered wrong, by its topic's share of the subspecialty exam (HazzardStats.weakSpots).
-  async function weakSpots(rows,state,members,answers){
+  async function weakSpots(rows,state,members,answers,topicPool){
     await HazzardLoadScript('js/stats.js');
-    const pool=selected(rows,{...state,mode:'all',topics:[]},members,null,answers);
-    const selectedRows=topicRows(pool,state.topics,members);
+    // Apply chapter membership once. A review section may include cases
+    // that are deliberately absent from the general chapter list.
+    const selectedRows=selected(rows,{...state,mode:'all'},members,topicPool,answers);
     return HazzardStats.weakSpots(new Set(selectedRows.map(q=>HazzardMCQ.currentId(q.id))));
   }
-  function topicRows(pool,topics,members){
-    if(!topics?.length)return pool;
+  function topicRows(pool,topics,members,includeSaved=false){
+    if(!topics?.length)return includeSaved?pool:pool.filter(q=>!HazzardMCQ.reviewOnly(q));
     if(topics.includes(NO_TOPICS))return [];
     const scopes=topics.map(id=>id.startsWith('ch:')?members?.get(id.slice(3)):Number(id));
-    return pool.filter(q=>scopes.some(scope=>typeof scope==='number'?HazzardMCQ.membership(q).includes(scope):scope?.has(q.id)));
+    return pool.filter(q=>scopes.some(scope=>typeof scope==='number'?!HazzardMCQ.reviewOnly(q)&&HazzardMCQ.membership(q).includes(scope):scope?.has(q.id)));
   }
   function selected(rows,{kind='all',term='',track='all',sitting='',topics=[],mode,picture,saved},chapterMembers,showPool,answers,weak){
     function select(word){
@@ -274,11 +275,11 @@ window.HazzardPracticeDirectory = (() => {
       return pool;
     }
     const direct=select(term);
-    const result=topicRows(direct,topics,chapterMembers);
+    const result=topicRows(direct,topics,chapterMembers,saved);
     if(!result.length&&term){
       const layout=HazzardSearchTerms.otherLayout(term);
       if(layout){
-        const pool=select(layout),retry=topicRows(pool,topics,chapterMembers);
+        const pool=select(layout),retry=topicRows(pool,topics,chapterMembers,saved);
         if(retry.length){showPool?.(pool,layout);return retry;}
       }
     }
@@ -294,7 +295,7 @@ window.HazzardPracticeDirectory = (() => {
       context.collections.israeliLawEthics?.ids,context.collections.suppliedArticles?.ids);
     for(const q of context.catalog){
       if(!harrisonFiled(q)||q.retired||HazzardMCQ.retired(q.id))continue;
-      if(requiredHarrison.has(q.chapter)){
+      if(q.source!=='harrison-rq'&&requiredHarrison.has(q.chapter)){
         if(!map.has(q.chapter))map.set(q.chapter,new Set());
         map.get(q.chapter).add(q.id);
       }
@@ -304,7 +305,7 @@ window.HazzardPracticeDirectory = (() => {
         // One review belongs to its primary Harrison chapter. Its study
         // collection and any further citations must not multiply the count.
         const chapterKey='rq-'+q.chapter;
-        if(!map.has(chapterKey))map.set(chapterKey,Object.assign(new Set(),{reviewChapter:q.chapter}));
+        if(!map.has(chapterKey))map.set(chapterKey,Object.assign(new Set(),{reviewChapter:q.chapter,title:HazzardChapterLabel(q.chapter)}));
         map.get(chapterKey).add(q.id);
         const section=q.t.split(' · ')[1];
         for(const name of ['All questions',section].filter(Boolean)){
@@ -312,6 +313,9 @@ window.HazzardPracticeDirectory = (() => {
           if(!map.has(key))map.set(key,Object.assign(new Set(),{title:'Harrison review · '+name,section:name}));
           map.get(key).add(q.id);
         }
+        // Only the reviewed assignment from the shared chapter map
+        // belongs in a lesson. Source sections still contain every case.
+        continue;
       }
       for(const tag of HazzardMCQ.membership(q)){
         const name=context.topics?.[tag];
@@ -461,7 +465,7 @@ window.HazzardPracticeDirectory = (() => {
           row.count=size(row.scope);row.total.textContent=row.count;
         }
       }
-      const n=topicRows(pool,state.topics,members).length;
+      const n=topicRows(pool,state.topics,members,state.saved).length;
       count.dataset.selection=n.toLocaleString('en-GB')+(n===1?' question chosen':' questions chosen');
       findTopics();
     }
@@ -478,9 +482,10 @@ window.HazzardPracticeDirectory = (() => {
       }
       for(const group of groups){
         const n=group.ids.filter(id=>ids.has(id)).length;
-        group.box.checked=implicit||n===group.ids.length;
+        const implicitMember=implicit&&(!group.all||state.saved);
+        group.box.checked=implicitMember||n===group.ids.length;
         group.box.indeterminate=n>0&&n<group.ids.length;
-        for(const row of group.choices)row.input.checked=implicit||ids.has(row.id);
+        for(const row of group.choices)row.input.checked=implicitMember||ids.has(row.id);
         if(opening)group.open=n>0;
         if(n&&n===group.ids.length){
           remove(group.name,group.ids);
@@ -739,16 +744,21 @@ window.HazzardPracticeDirectory = (() => {
       start.hidden=true;
       status.textContent='Searching…';
       status.classList.remove('sr-only');status.hidden=false;
-      let weak=null;
+      let weak=null,topicPool;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted){status.textContent=HazzardHealth.trouble.searchQuestions;status.classList.remove('sr-only');}return;}
-      try{if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers);}
+      try{
+        // A miss in the separate review collection must still make its
+        // section selectable when Weak is chosen before the chapter.
+        if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers,topics.length?
+          pool=>{topicPool=HazzardMCQ.pick('menu',{rows:pool,lastWrong:true,answers});}:null);
+      }
       catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent=HazzardHealth.trouble.weakLoad;}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead Weak, ready before the questions so nothing below them jumps.
       const matches=selected(rows,selection,members,(pool,layout)=>{
         searchLayout=layout;
-        filters.showPool?.(pool);
+        filters.showPool?.(topicPool||pool);
       },answers,weak?.ids);
       const prepare=async batch=>{
         if(batch.some(q=>q.q==null)){
