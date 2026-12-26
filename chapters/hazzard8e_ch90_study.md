@@ -79,6 +79,8 @@ The Israeli Ministry of Health (MoH) list of periodic checks for older adults do
 
 > Current practice (not the book): Exam: shared decision on PSA at ages 55 to 69. Now: from age 50. Start at 45 with a family history or African descent, and at 40 with a BRCA2 mutation. <span class="study-source-link">— EAU, 2026</span>
 
+**How often to repeat it:** every 2 years if the PSA is above 1 ng/mL at age 40 or above 2 ng/mL at age 60. Otherwise the next test can wait up to 8 years<span class="study-source-link"> (EAU, 2026)</span>.
+
 **Screening requires an active discussion that takes overall health and treatment preferences into account.** Tell men with a life expectancy below 10 to 15 years that screening may offer no benefit. Encourage screening in younger African-American men, men with a family history, and BRCA2 carriers.
 
 Screening age limits never apply to symptomatic patients. Check PSA as part of the initial evaluation of any man with these findings, because hormonal therapy can bring significant improvement:

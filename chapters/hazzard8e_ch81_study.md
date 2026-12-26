@@ -296,7 +296,7 @@ Needing long-term oxygen therapy (LTOT) signals poor prognosis. **Daily LTOT imp
 
 Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. For the sleep apnea of the COPD-OSA overlap, noninvasive positive pressure ventilation (NPPV) is given as continuous positive airway pressure (CPAP). Bilevel positive airway pressure (BPAP) treats acute hypercapnic acidosis.
 
-**Criteria for long-term and nocturnal oxygen therapy**
+<span id="home-oxygen"></span>**Criteria for long-term and nocturnal oxygen therapy**
 
 | Support modality | Threshold criteria | Duration and clinical rule |
 |---|---|---|
@@ -371,7 +371,9 @@ Selected severe emphysema patients may receive lung volume reduction surgery (LV
 
 ### Burden, triggers, and diagnostic workup
 
-An exacerbation is an acute worsening of sputum volume, purulence, or dyspnea requiring therapy change. Older adults average an estimated 2 to 3 flares yearly, each lasting up to 2 weeks. Flares cause up to 20% of admissions at age ≥75 and raise heart attack, pulmonary embolism, and stroke risk.
+An exacerbation is an acute worsening of sputum volume, purulence, or dyspnea requiring therapy change. It builds up over a few days, at most 14<span class="study-source-link"> (GOLD, 2027)</span>.
+
+Older adults average an estimated 2 to 3 flares yearly, each lasting up to 2 weeks. Flares cause up to 20% of admissions at age ≥75 and raise heart attack, pulmonary embolism, and stroke risk.
 
 Exacerbation risk rises with prior flares (≥2/year or hospitalization), weak cough, and comorbidities. Respiratory infections trigger about 70% of flares. Viruses appear in up to two-thirds (rhinovirus most often), while bacteria cause 40% to 60% via new strains.
 

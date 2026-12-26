@@ -88,7 +88,7 @@ Hazzard lists **seven cardiac conditions** in which exercise training may be con
 - Acute pericarditis
 - Decompensated HF
 
-In severe AS, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
+In <a href="?chapter=75s&amp;focus=full#as-severity">severe AS</a>, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
 
 > Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
 

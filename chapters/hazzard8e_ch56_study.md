@@ -394,6 +394,11 @@ Each CSF analyte answers a distinct question, and no mechanism explains why CSF 
 
 > Current practice (not the book): Exam and now: raised plasma p-tau217 can establish Alzheimer disease in a cognitively impaired patient in specialized care, but it is not a screening test. The book's low rating of blood tests is out of date. <span class="study-source-link">— Alzheimer's Association, 2024 and 2025</span>
 
+What the result can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
+
+- **Sensitivity and specificity of at least 90%:** it can replace amyloid PET or cerebrospinal fluid.
+- **Sensitivity of at least 90%, but specificity of only 75%:** it can only triage. A negative result makes Alzheimer disease very unlikely. Confirm a positive one by cerebrospinal fluid or amyloid PET.
+
 Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
 
 **Algorithm — interpreting Alzheimer disease biomarkers alongside clinical evaluation (p. 850)**
