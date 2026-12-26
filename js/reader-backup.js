@@ -512,7 +512,7 @@ function showRestored(keys){
 }
 const goBackRow=$('#goBackNotebook');
 const copyName=({at,before})=>{
-  const day=HazzardReview.day(at),away=HazzardPlan.daysBetween(day,HazzardReview.day()),label=backupDate(at).label;
+  const day=HazzardReview.date(at),away=HazzardPlan.daysBetween(day,HazzardReview.date()),label=backupDate(at).label;
   const name=away===0?'today':away===1?'yesterday':new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',weekday:'long'}).format(at);
   return name+', '+label+(before?' (before you went back)':'');
 };

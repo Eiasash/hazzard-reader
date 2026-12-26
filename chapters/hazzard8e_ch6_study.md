@@ -187,12 +187,10 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 80% | Estimated share of health outcomes in which social determinants of health (SDOH) play a role | — |
-| 5 domains; 5 levels | SDOH domains and Social Ecological Model action levels | — |
-| Age 50 or older | Often-cited cutoff for an older incarcerated adult. Incarceration may accelerate aging by 10 to 15 years. | — |
-| 14.8%; 19.9% | Israel 2023: poor families headed by someone aged 65+ after transfers and taxes; 65+ living alone (Myers-JDC-Brookdale Institute yearbook 2025) | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Social determinants of health | Economic stability, education, health care, the neighborhood, and the social and community context.<br>They play a role in an estimated 80% of health outcomes. | <span class="study-source-link"><a href="?chapter=6#p95">p. 95</a></span> |
+| Aging in prison | Age 50 or older often counts as an older incarcerated adult.<br>Incarceration may accelerate aging by 10 to 15 years. | <span class="study-source-link"><a href="?chapter=6#p99">p. 99</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29</p>
 

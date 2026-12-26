@@ -334,24 +334,14 @@ no: Spread it to those who want it early. State who qualifies and what the resul
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 7 | Key components of successful geriatric models (Table 14-1): safely at home, prevent disability, quality of life, patient goals, safety, family caregivers, psychosocial needs | — |
-| 4Ms | Age-Friendly Health Systems: What Matters, Medication, Mentation, Mobility | — |
-| 4 components | Acute Care for Elders (ACE): prepared environment, patient-centered nursing, medical care review, interdisciplinary rounds with transition planning | — |
-| Age 70 or older, with at least 1 risk factor | Eligibility for delirium prevention in the Hospital Elder Life Program (HELP). | — |
-| 6 protocols | HELP: cognitive impairment, sleep deprivation, immobility, visual impairment, hearing impairment, dehydration | — |
-| 40% | HELP: 40% lower odds of incident delirium (15.0% → 9.9%, OR 0.60) in the Delirium Prevention Trial; severity and recurrence not lower | — |
-| Nearly 500 | Hospitals designated in Nurses Improving Care for Health System Elders (NICHE) | — |
-| Within 24 hours | Inpatient STRIDE supervised walking: gait and balance assessment after admission | — |
-| ≥65 years; 12 protocols | Geriatric Resources for Assessment and Care of Elders (GRACE): low-income patients who keep their own primary care physician | — |
-| 85% within 30 days, and 5.3 | Share of patients whose GRACE team met that soon after enrollment, and the mean number of protocols activated per patient. | — |
-| ≥55 years; about 50% | Program of All-Inclusive Care for the Elderly (PACE): nursing-home eligible yet living at home; share with dementia | — |
-| 24–72 hours | Independence at Home: first home visit after hospital discharge | — |
-| 17% | Lower total costs over a mean of 2 years in a case-control study of home-based primary care | — |
-| At least a call every 4 months | Minimum contact in the University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care program. | — |
-| Age 65 or older | Gerofit group exercise, for people able to function independently in a group. | — |
-| 3 / 6 / 4 | Steps to launch a model / practices to sustain it / Project ECHO dissemination components | — |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| HELP against delirium | From age 70, with at least 1 risk factor.<br>It works on cognition, sleep, walking, vision, hearing and fluids.<br>40% lower odds of delirium. Severity and recurrence were not lower. | <span class="study-source-link"><a href="?chapter=14#p198">p. 198</a>, Inouye et al., 1999</span> |
+| Acute Care for Elders (ACE) unit | Prepared environment, patient-centered nursing, medical care review, and interdisciplinary rounds with transition planning. | <span class="study-source-link"><a href="?chapter=14#p194">p. 194</a></span> |
+| Walking in hospital (inpatient STRIDE) | Gait and balance are assessed within 24 hours of admission, then walking is supervised. | <span class="study-source-link"><a href="?chapter=14#p199">p. 199</a></span> |
+| GRACE home-based model | Age 65 or older with a low income. The patient keeps their own primary care doctor. | <span class="study-source-link"><a href="?chapter=14#p200">p. 200</a></span> |
+| PACE and home-based primary care | All-inclusive care (PACE): from age 55, nursing-home eligible yet living at home.<br>Home-based primary care: costs 17% lower.<br>First home visit 24 to 72 hours after discharge. | <span class="study-source-link"><a href="?chapter=14#p201">p. 201</a>, <a href="?chapter=14#p202">p. 202</a></span> |
+| Age-Friendly care: 4Ms | What Matters, Medication, Mentation and Mobility. | <span class="study-source-link"><a href="?chapter=14#p193">p. 193</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
 

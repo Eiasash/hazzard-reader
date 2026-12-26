@@ -249,23 +249,16 @@ Older adults vary widely in health status and priorities, making surgical qualit
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| :--- | :--- | :--- |
-| 6–12 months | Most patients decline at first, then recover close to their function before surgery within this time. Success is judged over a year or more. |
-| 3–6 months | After cancer surgery, quality of life (QOL) is back to baseline or better within this time. These patients were 75 or older. After pancreatic resection, it returns to baseline by 6 months. |
-| 50% / 67% / 84% | Loss of independence at discharge at ages 65 to 74, 75 to 84, and 85 or older. |
-| Up to 50% | Older surgical patients who develop postoperative delirium | — |
-| Up to 40% | Delirium preventable with relatively simple changes in perioperative care | — |
-| Over 1% | The inpatient mortality that defines high-risk surgery at age 65 or older. Among more than 500,000 such patients, 4.6% died. The median stay was 5.4 days, and 28.8% went to a nursing facility. |
-| 4.3% and 8.9% | 90-day mortality with geriatric co-management, and with the surgical team alone. This is from one retrospective study of elective cancer surgery at age 75 or older. |
-| 23% and 5% | Mortality after gastric cancer surgery in frail and in fit patients, in a study of 180. |
-| OR 1.4–8.33 / 1.1–4.97 | The odds ratios (OR) for death with frailty, at 30 days and at 1 year. They come from a review of 23 studies that used 21 frailty tools. |
-| 65.4% / 25% | Recovered by 6 months after major surgery with initial decline / still not recovered at 1 year (cohort aged ≥70) | — |
-| 45% / 36% | Readmitted within 18 months, and readmitted for unrelated reasons. This was after major elective noncardiac surgery at age 70 or older. |
-| RR 1.9 / 1.5 / 2.3 | Delirium without a major complication raises the relative risk (RR) of a longer stay, discharge to an institution, and 30-day readmission. |
-| RR 1.8 / 3.0 | With both delirium and a major complication, these are the risks of discharge to an institution and of 30-day readmission. |
-| 12% / 18% / 37% | Cognitive decline 3 months after cancer surgery at ≥65: all / age >75 or anesthesia >210 minutes / plus a lower Mini-Mental State Examination (MMSE) score | — |
-| Over 98% | The share of the 5 years after cancer surgery that older adults spent at home. Most survivors had 14 or fewer institution days a year in years 1 to 4. |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Recovery after major surgery | Most decline first, then come close to baseline in 6 to 12 months.<br>A quarter had not recovered within a year.<br>Quality of life after cancer surgery is back in 3 to 6 months. | <span class="study-source-link">p. 399, p. 401, p. 402</span> |
+| Frailty and surgical risk | Frailty predicts morbidity and mortality better than age.<br>Gastric cancer surgery, in one study: 23% of frail and 5% of fit patients died. | <span class="study-source-link">p. 399, p. 400</span> |
+| Delirium after surgery | The most common complication, in up to half of patients.<br>Simple changes in care prevent up to 40%.<br>Even alone, it makes readmission within 30 days 2.3 times as likely. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
+| Drugs for postoperative delirium | No drug for routine prevention.<br>If nondrug measures fail: low-dose haloperidol for a short time. No benzodiazepines, except in alcohol withdrawal. | <span class="study-source-link">ESAIC 2023</span> |
+| Loss of independence at discharge | 50% at ages 65 to 74.<br>67% at 75 to 84, and 84% at 85 or older. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
+| Geriatric co-management | In one study, 90-day mortality was 4.3% with co-management and 8.9% without. | <span class="study-source-link"><a href="?chapter=29#p401">p. 401</a></span> |
+| Cognitive decline after cancer surgery | At 3 months, from age 65: 12%.<br>Over age 75 or with major surgery: 18%. With a lower MMSE as well: 37%.<br>Major surgery meant anesthesia over 210 minutes. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
+| High-risk surgery | At age 65 or older, it means inpatient mortality over 1%. | <span class="study-source-link"><a href="?chapter=29#p400">p. 400</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=29#p399">Hazzard pp. 399–404</a></p>
 

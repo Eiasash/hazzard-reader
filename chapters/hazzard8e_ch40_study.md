@@ -93,7 +93,7 @@ The **National Institute on Aging (NIA)** runs the Interventions Testing Program
 
 Sex and replication details change how these results read, both in the program and in <a href="?chapter=40#book-table-40-3">Table 40-3</a>:
 
-- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014).
+- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014). Later cohorts (2020, 2024): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan.
 - Aspirin caveat: no benefit at either of two doses in a 2019 program cohort (Miller et al. 2019).
 - Both sexes: rapamycin (larger effect in females) and glycine (small 4%–6% gain) (Miller et al. 2014, 2019).
 - Metformin: alone (0.1% of the diet) it did not extend lifespan in the program; only the rapamycin-plus-metformin combination counted (Strong et al. 2016). Table 40-3 still lists metformin and exercise under healthspan plus lifespan.
@@ -128,7 +128,7 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 Translating aging discoveries into care rests on **six general principles**. Interventions must target primary aging mechanisms. They require strong preclinical support or single-disease human efficacy with pleiotropic effects.
 
-Human pilot studies must first confirm safety, dosing, and target engagement across diverse older adults. Definitive trials must then evaluate clinically meaningful healthspan, resilience, or lifespan endpoints.
+Human pilot studies must first confirm safety, dosing, and target engagement across diverse older adults. Later trials: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women. Definitive trials must then evaluate clinically meaningful healthspan, resilience, or lifespan endpoints.
 
 Clinical trials use **two conceptual frameworks** to test aging interventions. Both frameworks focus on three core clinical targets: geriatric syndromes, multimorbidity, and resilience.
 
@@ -227,7 +227,7 @@ Aging commands major commercial attention. Early geroscience candidates include 
 - Mechanistic plausibility is not proof: linking an agent to an aging hallmark does not establish clinical benefit or safety.
 - Unregulated clinics are not controlled trials. Commercial anti-aging packages and testimonials lack randomization, comparators, and systematic safety monitoring.
 - Do not blindly reverse age-related changes. Some physiologic changes with aging may be adaptive or represent consequences rather than causes.
-- Protect older adults from disproportionate harm. Most investigational therapies fail. Older adults also typically face greater risk of harm from adverse drug reactions and the misuse of medications.
+- Protect older adults from disproportionate harm. Most investigational therapies fail. Older adults also typically face greater risk of harm from adverse drug reactions and the misuse of medications. When you are asked about these substances ahead of rigorous trials and approval, let common-sense clinical judgment prevail.
 
 **Algorithm — counseling older patients about anti-aging therapies (p. 593, 602–603)**
 
@@ -260,19 +260,15 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 ## Key numbers
 
-| Number | What it means | Asked? |
+| Measure | Value | Page / Asked |
 |---|---|---|
-| 8 / 12 | Aging pillars in Hazzard (8) vs. the 2023 canonical hallmarks (12) | — |
-| Up to 40% | Rodent lifespan gain from food restriction without malnutrition, first seen in the 1930s | — |
-| 7 of 26 | Drugs that significantly extended mouse lifespan in the Interventions Testing Program (plus rapamycin + metformin) | — |
-| 4 and 3 | Four shared predisposing factors predict three syndromes: urinary incontinence, falls, and functional dependence. |
-| 2 models | Geroscience trials test healthspan (slow decline) or resilience (an acute stressor). |
-| 25% | The calorie restriction that CALERIE prescribed for 2 years in nonobese adults. The restriction achieved was 11.7%. |
-| 30 days | Resilience-trial endpoint example: survival after myocardial infarction | — |
-| 6 criteria | Progressive steps to validate an aging biomarker (Table 40-5) | — |
-| 2 prerequisites | Step 6 (mediation) needs an accepted geroscience outcome and an intervention proven to change it | — |
-| 1.30 | Hazard ratio for death per point of a five-biomarker blood index | — |
-| 0 drugs | None is approved to treat aging; counsel patients against unproven commercial regimens | — |
+| Drugs approved against aging | None. Counsel patients against unproven commercial regimens. | <span class="study-source-link"><a href="?chapter=40#p603">p. 603</a></span> |
+| Predictors of three syndromes | Slow chair stands, weak arms, poor vision and hearing, anxiety or depression.<br>They predict incontinence, falls and dependence. | <span class="study-source-link"><a href="?chapter=40#p596">p. 596</a></span> |
+| Calorie restriction | In rodents, up to 40% longer life, without malnutrition.<br>CALERIE prescribed 25% restriction in nonobese adults.<br>The restriction achieved was 11.7%. | <span class="study-source-link">p. 594, p. 599</span> |
+| Mouse lifespan trials | 7 of 26 drugs lengthened life, and so did rapamycin with metformin. | <span class="study-source-link"><a href="?chapter=40#p598">p. 598</a></span> |
+| Geroscience trial designs | Healthspan trials follow a slow decline.<br>Resilience trials test an acute stress, such as 30-day survival after myocardial infarction. | <span class="study-source-link">p. 600, p. 601</span> |
+| Hallmarks of aging | The updated list has twelve, more than the pillars Hazzard describes. | <span class="study-source-link"><a href="?chapter=40#p593">p. 593</a>, López-Otín 2023</span> |
+| Validating an aging biomarker | There are 6 steps.<br>The last needs an accepted outcome and an intervention proven to change it. | <span class="study-source-link"><a href="?chapter=40#p601">p. 601</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a>; López-Otín et al., <em>Cell</em>, 2023; Ravussin et al., <em>J Gerontol A</em>, 2015</p>
 

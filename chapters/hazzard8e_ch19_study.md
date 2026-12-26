@@ -347,7 +347,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 |---|---|---|
 | Glucose target in old age | In most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.<br>At 75, hypoglycemia now may offset fewer complications later. | <span class="study-source-link">p. 264, p. 273</span> |
 | Choosing Wisely in geriatrics | The American Geriatrics Society lists 10 practices to avoid in older adults. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
-| Readmission as a measure | Readmission within 30 days of discharge stands for poor health. | <span class="study-source-link"><a href="?chapter=19#p273">p. 273</a></span> |
+| Readmission as a measure | Readmission within 30 days of discharge is counted as a sign of poor health. | <span class="study-source-link"><a href="?chapter=19#p273">p. 273</a></span> |
 | Bundle payment | One payment for the whole episode, up to 90 days after discharge. | <span class="study-source-link"><a href="?chapter=19#p265">p. 265</a></span> |
 | Parts of value-based models | Shared financial risk, quality measures, care coordination and population health. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
 | Quality frameworks | Donabedian: structure, process and outcome.<br>The Consolidated Framework for Implementation Research has 5 domains. | <span class="study-source-link"><a href="?chapter=19#p272">p. 272</a>, <a href="?chapter=19#p274">p. 274</a></span> |

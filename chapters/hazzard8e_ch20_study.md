@@ -340,16 +340,13 @@ Gerontologically trained social workers are integral to interprofessional geriat
 
 ## Key numbers
 
-| Number | What it means | Asked? |
-| --- | --- | --- |
-| 80% | Patients who say they wish to die at home. It is the preferred setting for most. |
-| Round the clock | Skilled nursing facilities and some assisted-living facilities offer nurses round the clock, but no 1:1 care. |
-| About 7% (over 65) | How common dementia is after that age. High cognitive reserve can mask the decline. |
-| 5% (up to 44%) | Depression affects 5% overall, but up to 44% in some groups, such as homebound and socially isolated older adults. |
-| About 5% | How common anxiety is. It very often occurs with depression. |
-| About 4% | How common substance use disorders are. Misuse of alcohol and prescription drugs is rising. |
-| About 1% | How common schizophrenia is. A first diagnosis after age 40 is rare. |
-| Under 1% | How common bipolar disorder (I and II) is. Older men with it, especially if untreated, are at especially high risk for suicide. |
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Temporary decision maker in Israel | No proxy or guardian: the hospital social worker may certify one, with the director's approval.<br>First the spouse, then a child, a parent, a sibling.<br>Valid for 6 months. | <span class="study-source-link">Patient's Rights Act</span> |
+| How common mental illness is | Dementia: about 7%. Depression: 5%, but up to 44% in the homebound and isolated.<br>Anxiety: about 5%, very often with depression.<br>Substance use disorders: about 4%. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
+| Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
+| Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |
+| Nursing in long-term settings | Skilled nursing facilities and some assisted-living facilities have nurses round the clock, but no 1:1 care. | <span class="study-source-link"><a href="?chapter=20#p280">p. 280</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 

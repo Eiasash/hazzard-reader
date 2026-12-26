@@ -2212,7 +2212,7 @@ function refreshBackupStatus(){
     // With no backup at all, wait until a week of real work would be lost.
     const grades=at?[]:Object.values(readJSON(HazzardMCQ.KEY,{}).answers||{});
     line.hidden=at?now-at<=WEEK:!(grades.length>=20&&grades.some(a=>a.at>0&&now-a.at>=WEEK));
-    line.firstElementChild.textContent=at?'Last backup file: '+HazzardReview.day(at).split('-').reverse().join('.'):'No backup file yet';
+    line.firstElementChild.textContent=at?'Last backup file: '+HazzardReview.date(at).split('-').reverse().join('.'):'No backup file yet';
   }catch{line.hidden=true;}
 }
 $('#homeBackup button').onclick=()=>loadBackup().then(backup=>backup.saveFile())

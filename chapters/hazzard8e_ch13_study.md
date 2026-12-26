@@ -279,7 +279,7 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Geriatricians for the older population | Israel, Argentina, Belgium and Portugal report the most.<br>A British proposal asks for 2 per 100,000 people aged 75 or older. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+| Geriatricians for the older population | Israel, Argentina, Belgium and Portugal report the most. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
 | Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
 | Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
 | Growth of the older population | It tripled over the past 50 years.<br>It is projected to more than triple again over the next 50. | <span class="study-source-link"><a href="?chapter=13#p179">p. 179</a></span> |
