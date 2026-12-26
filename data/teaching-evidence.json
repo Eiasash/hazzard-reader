@@ -324094,12 +324094,6 @@
       "firstSix": "The days spent delirious and the",
       "sha256": "1b4658faa38cce14a48d868d0a3df39869beb8dea00168bcea2212f2cb29ba3f"
     },
-    "study/14s/sentence/34a5869eda05b60aee84@34a5869eda05b60aee84af1d0696e6d467408a18531ce08231bbd786cd8c4b91": {
-      "source": "Hazzard 8e",
-      "locator": "p. 199",
-      "firstSix": "The days spent delirious and the",
-      "sha256": "1b4658faa38cce14a48d868d0a3df39869beb8dea00168bcea2212f2cb29ba3f"
-    },
     "study/14s/sentence/f53d25488c85a6bb7abe@f53d25488c85a6bb7abe385a658577b8987db958e04bfa3b4b5d0cb363e9e6de": {
       "source": "Hazzard 8e",
       "locator": "p. 198",
@@ -324598,12 +324592,6 @@
       "firstSix": "Greater state expenditures on LTSS are",
       "sha256": "d35120ff20627f9e4ef613f28b30331d4a9bb1a2564719f9c54208c8ee46199b"
     },
-    "study/17s/sentence/659c4930ff33c98924d8@659c4930ff33c98924d837825a9ca27bd85853090d6685b5fa1ef00e69ab6c95": {
-      "source": "Hazzard 8e",
-      "locator": "p. 245",
-      "firstSix": "TABLE 17-2 EVIDENCE FOR EFFECTIVENESS OF",
-      "sha256": "1c2f2256eec76426899fe32976bf2528a62f71055320b41734931fab0ab59498"
-    },
     "study/17s/sentence/bc18b980dcd70ed7c7c4@bc18b980dcd70ed7c7c43a3d8b043f6327f2d8cdc89b0644ea89411636939f88": {
       "source": "Hazzard 8e",
       "locator": "p. 246",
@@ -324669,12 +324657,6 @@
       "locator": "p. 245",
       "firstSix": "Greater state expenditures on LTSS are",
       "sha256": "d35120ff20627f9e4ef613f28b30331d4a9bb1a2564719f9c54208c8ee46199b"
-    },
-    "study/17s/diagram/d59f32109d24da4c8ba9@d59f32109d24da4c8ba91ff48d284f8059b5059219c0ea8cf5e4691b5dd070a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 241",
-      "firstSix": "Health maintenance strategies such as preventive",
-      "sha256": "51c33c36e6d56c6763df01158bff4a9a6b49a04d9480d6903fb3bfd74c5647e4"
     },
     "study/17s/diagram/d0e2cd82c1c9d8fd989e@d0e2cd82c1c9d8fd989edf3690f168c58b112106926d1498eede4768c11b5352": {
       "source": "Hazzard 8e",
@@ -324808,12 +324790,6 @@
       "firstSix": "Early involvement in decision making also",
       "sha256": "51d50f5043a7abc08da5d008cd3a76d0660e6213980e73564cea3025e67d91be"
     },
-    "study/18s/sentence/7e512cf138ee983dff1d@7e512cf138ee983dff1de3705a8754c48f5d8c579f4f62992cdbfda47a929591": {
-      "source": "Hazzard 8e",
-      "locator": "p. 255",
-      "firstSix": "This is critical for patients with",
-      "sha256": "ac992ea265e6093656dcba5caa9d53e12404bda4ca4b8d1805afca2c15fd2e31"
-    },
     "study/18s/sentence/e34d160b24b02c5492df@e34d160b24b02c5492df36b93cb74098c56e9e859989435f772dec6443aa549c": {
       "source": "Hazzard 8e",
       "locator": "p. 253",
@@ -324897,12 +324873,6 @@
       "locator": "p. 258",
       "firstSix": "Both of these interventions however are",
       "sha256": "3f087f0af20bd2c635954c8ad20f683fd933551b93aea3229e36c1bc904fb1c8"
-    },
-    "study/18s/sentence/1bf84cf9934aed3d60a4@1bf84cf9934aed3d60a44deba6a62428bee0401a189209347ae34af45222de01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 258",
-      "firstSix": "One of these the Coordinated-Transitional Care",
-      "sha256": "d7ba5fc8aef21dd29ba56198103d49ebb3818c684fb73c5a984f44db966a757b"
     },
     "study/18s/sentence/075360dbc65518bf9fb7@075360dbc65518bf9fb7beeed16843b83760061662c498964a81ec2f3bc22f68": {
       "source": "Hazzard 8e",
@@ -325186,12 +325156,6 @@
       "firstSix": "The upside risk models provide the",
       "sha256": "56019ff13edd8771f282e67c8fd9ce7227ac08142c4d5dfa4c12be7b73ebf544"
     },
-    "study/19s/sentence/7650f194fec4179ad81b@7650f194fec4179ad81b27ababfa8b5439eea837e6fdd88a3f7e36661d1dd07e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 265",
-      "firstSix": "The upside risk models provide the",
-      "sha256": "56019ff13edd8771f282e67c8fd9ce7227ac08142c4d5dfa4c12be7b73ebf544"
-    },
     "study/19s/sentence/6c9459d9ca7d279b0b79@6c9459d9ca7d279b0b7990886e858608a8adae9907564ce36f7229015d562fc1": {
       "source": "Hazzard 8e",
       "locator": "p. 265",
@@ -325209,12 +325173,6 @@
       "locator": "p. 265",
       "firstSix": "Second in the presence of a",
       "sha256": "c6acf2801a2f0a8a8e5e6984697383893651c1332c72b28e55a34f302f8c5c79"
-    },
-    "study/19s/sentence/56147fdf10291023f86a@56147fdf10291023f86ac36d7d4edbbbcbb37e6d8cf674e65728b20b936de5c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 265",
-      "firstSix": "In a fully capitated model without",
-      "sha256": "72734139e4c1e978db8ec0b347cb704ab3c6c02220147c24990ebbf60aac065a"
     },
     "study/19s/sentence/d8d1c5a4afe17c4d00ff@d8d1c5a4afe17c4d00ff61a2056bc1852e67e2e2cb1ff9bde0483041f027af07": {
       "source": "Hazzard 8e",
@@ -325366,12 +325324,6 @@
       "firstSix": "The benefits of tight control only",
       "sha256": "8c451d9bc75c10fed9e214e00c8d2e34f2de2922b83435f37bd649246f70d563"
     },
-    "study/19s/sentence/e56a6648e714d8648410@e56a6648e714d8648410c3a188f4f63a4db12a3d5419184caeb66c62a32b6cfb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 274",
-      "firstSix": "Attention has to be given to",
-      "sha256": "91b7aae37beefa0b9b261ff615d1d63a0307109b02096546822054683b6ff092"
-    },
     "study/19s/sentence/dce9a9de398015aae54b@dce9a9de398015aae54b888fc0ce28afdc7378d6f55dd281f2925b77963bc307": {
       "source": "Hazzard 8e",
       "locator": "p. 274",
@@ -325408,18 +325360,6 @@
       "firstSix": "Low-value care is often defined as",
       "sha256": "5ee14bb38eacaf9d3ecfe2e0ce0d15ffc7dc5a3b14181c506775270f1d2f0291"
     },
-    "study/19s/diagram/c56cd22ff92565f50d2a@257eaaabbf3d429c8d8414c62bfb16f2f3c20ba946387d89b2f8979468bdfdc1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 264",
-      "firstSix": "Don't use benzodiazepines or other sedative-hypnotics",
-      "sha256": "bfd303dd7676adaebb277c888fcb3a8216161df38f6a7bbce17f1bd1fcb67fb6"
-    },
-    "study/19s/diagram/c56cd22ff92565f50d2a@9787695d57b855b48b640ea72253dda7587c6357e01b7671fa44afdda03361bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 264",
-      "firstSix": "Don't recommend percutaneous feeding tubes in",
-      "sha256": "b3cd3018be2ede8a6124ef30fd793665adf53d31951759b2c206e9cce9707d78"
-    },
     "study/19s/diagram/48854d97208a9cffa7cb@48854d97208a9cffa7cb80e9f4fa15a9738c428f0589604fda31d6092184138c": {
       "source": "Hazzard 8e",
       "locator": "p. 265",
@@ -325431,12 +325371,6 @@
       "locator": "p. 265",
       "firstSix": "In the CJR model providers are",
       "sha256": "8aa49374ae9d94c6696c68652ad4a67a42e2743ec9d712717e9458281bed3726"
-    },
-    "study/19s/diagram/bc1841fb3393229fcdd6@bc1841fb3393229fcdd60e7dad18af7dfbefb91e9bf9c78812212f1029405a96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 265",
-      "firstSix": "Second in the presence of a",
-      "sha256": "c6acf2801a2f0a8a8e5e6984697383893651c1332c72b28e55a34f302f8c5c79"
     },
     "study/19s/diagram/1203628eba1f5e167dcf@1203628eba1f5e167dcf079b7cf6a4ba378d3a56ead1ac125896c4de470aaf48": {
       "source": "Hazzard 8e",
@@ -325593,12 +325527,6 @@
       "locator": "p. 288",
       "firstSix": "A CMR is an in-person telephone",
       "sha256": "2a6aea37f2c939f16239f1a293bd4b69ac4dd2dedad043b476170236571d215c"
-    },
-    "study/21s/sentence/66033d6e98db98e68414@66033d6e98db98e68414cd450ce316f461bcf20016d3a74c4cb6457f40930ebb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 289",
-      "firstSix": "Patients should be counseled about the",
-      "sha256": "7edda84ffca0cfd65b0e5987b452526bc58b64c199d654d011c5bfab96d9ec8d"
     },
     "study/21s/sentence/c477d7c6cbab26715541@c477d7c6cbab267155415d05d27f712a5c3f4ef30b589f2e05d97329ff00ffd5": {
       "source": "Hazzard 8e",
@@ -325936,12 +325864,6 @@
       "firstSix": "Health care providers who prescribe and",
       "sha256": "f7d68a83de2fa3f453c08b9bf285a972ae62c6ec4fb5adfbfcf805006eafae5c"
     },
-    "study/21s/diagram/ac549cb78b2c8f7ad3dd@ac549cb78b2c8f7ad3ddb5e732b12084f21575e552db949575e8ca2e86cb966f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 290",
-      "firstSix": "Since there are effective nonopioid medication",
-      "sha256": "342e6cdb9d7cf046e34358612f883684d7f65dc8a1e7917738123f7c07373762"
-    },
     "study/21s/diagram/c8da12f954c4ad1f9640@951b47a16f626aff9e378e6680ae79230bcc78a477f509503ea20e88008a3f04": {
       "source": "Hazzard 8e",
       "locator": "p. 290",
@@ -326259,12 +326181,6 @@
       "locator": "p. 335",
       "firstSix": "The 2018 practice guidelines of the",
       "sha256": "8fccf390d78a2885812cf4f49a948c617bce0284495e7f86d994ae4b2507d095"
-    },
-    "study/24s/sentence/d2ba91bfbeb0ecd6be04@d2ba91bfbeb0ecd6be0456a688f701468c3643dde28ab329665fc0abdf71889a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 335",
-      "firstSix": "Despite it being a commonly used",
-      "sha256": "2a6f99e6369fc3fe26bbddccda7749ad5fd23ea53e4f3b1a422575d9014242cb"
     },
     "study/24s/sentence/601ed8c19f5e15511bc9@601ed8c19f5e15511bc9b8d01986a7f13ce612013c9e4c25588c3a774444b867": {
       "source": "Hazzard 8e",
@@ -327227,12 +327143,6 @@
       "firstSix": "The results of these self-management support",
       "sha256": "ca101607e619d26980461155ae028e960a629f5b4492039e3e04dda10919cbec"
     },
-    "study/25s/sentence/b6bfebc17190347b80d3@b6bfebc17190347b80d307b494b16f48a5926d840bb9c9fc9e010c1002621a3f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 354",
-      "firstSix": "Confidence in the outcomes found was",
-      "sha256": "d13aea88f663edaff38a3295bbf4254f42543eb835edbb4355a34117561da60f"
-    },
     "study/25s/sentence/29c74aff2b05a2fa1d4e@29c74aff2b05a2fa1d4e8bf997b3ecb0a2be2383db7b7483ce79424f0303a6f4": {
       "source": "Hazzard 8e",
       "locator": "p. 354",
@@ -327262,12 +327172,6 @@
       "locator": "p. 355",
       "firstSix": "Burden of treatment for older adults",
       "sha256": "6169b20fa0319e2e8af225f3b23ea782575181dbff24598ba17203b54c06b60a"
-    },
-    "study/25s/sentence/116c008a5bab9477235b@116c008a5bab9477235ba9d17a14526f25e22a97ba98f920758d8b6da4616ceb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 350",
-      "firstSix": "These practice guidelines are not adjusted",
-      "sha256": "16b14e68fd5f3046cc86ace39311f7bbe2bfeb791f2ea6ef7ae97d3f61651a3b"
     },
     "study/25s/sentence/2586a481bcba2207214c@2586a481bcba2207214ca5a1965b698c8e3a01003bd2f28d89f8d479ebda7031": {
       "source": "Hazzard 8e",
@@ -327677,12 +327581,6 @@
       "firstSix": "A patient's present cognitive and emotional",
       "sha256": "160bf5c1cdda83afbbdebf30f266086ff906e83849aef648261608444111b936"
     },
-    "study/26s/sentence/c369404e0d958b2d202a@c369404e0d958b2d202a460c03458eb4f9aa20fc6c0f115316c1d8319bce06e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 366",
-      "firstSix": "may be susceptible to manipulation by",
-      "sha256": "05122824118da0b475541a7a4a258cc413f3d2f153dc0b9311304c4f27171f7c"
-    },
     "study/26s/sentence/c813916d6d5fae337e82@c813916d6d5fae337e8272d3a02e337a7a9175c302c89e83371d8845006cb0ef": {
       "source": "Hazzard 8e",
       "locator": "p. 365",
@@ -327798,18 +327696,6 @@
       "sha256": "f861e7cca82b3a9fac42dbebdf59672db47e12fa1245e4b853891a5ce2078bee"
     },
     "study/26s/sentence/4a21afac4c014e1778f4@4a21afac4c014e1778f41eacfc19667a7a284f95172d84bbf4fc248673d79e50": {
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
-      "locator": "PDF p. 30",
-      "firstSix": "הטיפול למטפל אחר על פי הסדר",
-      "sha256": "33290f6c5f7df6a0f28a468ad69443c938ae18e5cc8290898c0849d2e0eb9cd7"
-    },
-    "study/26s/sentence/62270e5d4535d7d0e89a@62270e5d4535d7d0e89adc4e81daba6d8d25c2a3038669262eb876ce18ab4006": {
-      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
-      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
-    },
-    "study/26s/sentence/5de7ecf76984a33bd2d1@5de7ecf76984a33bd2d1526648186fd80304d178d2da2e576adfe99f7cc7ce57": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 30",
       "firstSix": "הטיפול למטפל אחר על פי הסדר",
@@ -327964,6 +327850,144 @@
       "locator": "section: נשימה",
       "firstSix": "אי ספיקה נשימתית המצריכה שימוש בחמצן",
       "sha256": "b8b347187bf29608a28d2471184e49ce63e5f0d0cacb561fbca9751b2e1688d5"
+    },
+    "study/14s/sentence/2139b80ec2327c62b99a@2139b80ec2327c62b99a55c21ddc2e7c5e7a21edceb8801d24750b29fa0657df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 199",
+      "firstSix": "The days spent delirious and the",
+      "sha256": "1b4658faa38cce14a48d868d0a3df39869beb8dea00168bcea2212f2cb29ba3f"
+    },
+    "study/17s/sentence/01a07574d4a4ebe7481d@01a07574d4a4ebe7481d3cdb382218251779928f51849bcb4154c743ecedee83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 245",
+      "firstSix": "TABLE 17-2 EVIDENCE FOR EFFECTIVENESS OF",
+      "sha256": "1c2f2256eec76426899fe32976bf2528a62f71055320b41734931fab0ab59498"
+    },
+    "study/17s/diagram/62622808742713ba593f@62622808742713ba593f6d8a8e2671e15ed379e056a26e75a063b7cd6fdc4171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 241",
+      "firstSix": "Health maintenance strategies such as preventive",
+      "sha256": "51c33c36e6d56c6763df01158bff4a9a6b49a04d9480d6903fb3bfd74c5647e4"
+    },
+    "study/18s/sentence/aaa86d7527581179ee09@aaa86d7527581179ee09d85f6edbc741ee054f82b36444559e380dce13331fc5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 255",
+      "firstSix": "This is critical for patients with",
+      "sha256": "ac992ea265e6093656dcba5caa9d53e12404bda4ca4b8d1805afca2c15fd2e31"
+    },
+    "study/18s/sentence/0447e5265ba540b37a76@0447e5265ba540b37a7619c0700654d45508a6bc63ac1839f5a213194b02c422": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "One of these the Coordinated-Transitional Care",
+      "sha256": "d7ba5fc8aef21dd29ba56198103d49ebb3818c684fb73c5a984f44db966a757b"
+    },
+    "study/19s/sentence/162857e763ab4f2954ee@162857e763ab4f2954eeb33de7ebb136ec1a744331d5be5114937aeebf79720d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 265",
+      "firstSix": "The upside risk models provide the",
+      "sha256": "56019ff13edd8771f282e67c8fd9ce7227ac08142c4d5dfa4c12be7b73ebf544"
+    },
+    "study/19s/sentence/cac6cbc24d7134d27a5b@cac6cbc24d7134d27a5b874c2967304f8b4f78cfe9290be6e1ddb7f7f284a176": {
+      "source": "Hazzard 8e",
+      "locator": "p. 265",
+      "firstSix": "In a fully capitated model without",
+      "sha256": "72734139e4c1e978db8ec0b347cb704ab3c6c02220147c24990ebbf60aac065a"
+    },
+    "study/19s/sentence/23071205a9b1a48df896@23071205a9b1a48df8968991edf63635dc52afb8d0349a1a69b54f20b348c86f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 274",
+      "firstSix": "Attention has to be given to",
+      "sha256": "91b7aae37beefa0b9b261ff615d1d63a0307109b02096546822054683b6ff092"
+    },
+    "study/19s/diagram/d9365ae11bb894c97f59@7e0f54d29b3e22ae4d0ce24f7cd89eab65589c05f453fe7d7acafadc2ac3ae3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 264",
+      "firstSix": "Don't use benzodiazepines or other sedative-hypnotics",
+      "sha256": "bfd303dd7676adaebb277c888fcb3a8216161df38f6a7bbce17f1bd1fcb67fb6"
+    },
+    "study/19s/diagram/d9365ae11bb894c97f59@9787695d57b855b48b640ea72253dda7587c6357e01b7671fa44afdda03361bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 264",
+      "firstSix": "Don't recommend percutaneous feeding tubes in",
+      "sha256": "b3cd3018be2ede8a6124ef30fd793665adf53d31951759b2c206e9cce9707d78"
+    },
+    "study/19s/diagram/e3da95b79bdd7ec4d81b@e3da95b79bdd7ec4d81bf736b5008135d179db5d9edf48f4c94e82b41df6606b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 271",
+      "firstSix": "ACOs also must typically meet certain",
+      "sha256": "9710f7d7fa53e748ce19c8b8fee04ab6e8c83e189fa1e50e2ae9aa35e71e28a7"
+    },
+    "study/21s/sentence/704c85e837b3aa27974a@704c85e837b3aa27974aabe8e2a801831dd95f41fb961c2b6b9ba539f895859c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 289",
+      "firstSix": "Patients should be counseled about the",
+      "sha256": "7edda84ffca0cfd65b0e5987b452526bc58b64c199d654d011c5bfab96d9ec8d"
+    },
+    "study/21s/diagram/2adb5ad57025f54f32ba@2adb5ad57025f54f32ba67743425300c8253a6f97dfed114d655b7dbeaae7442": {
+      "source": "Hazzard 8e",
+      "locator": "p. 290",
+      "firstSix": "If you had a serious health",
+      "sha256": "82b39a7d32cb8f4253551bd39708989e614a5824d1a4e564096bb3995a075ca6"
+    },
+    "study/24s/sentence/bba68e11403bc3cf85c6@bba68e11403bc3cf85c658f47b20082b57fe44a061ffbde28b3bffd37c0efd84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Despite it being a commonly used",
+      "sha256": "2a6f99e6369fc3fe26bbddccda7749ad5fd23ea53e4f3b1a422575d9014242cb"
+    },
+    "study/24s/sentence/5284959bc0001be5aed0@5284959bc0001be5aed0d5ef74c9f8a0100ae5a2459f399edbc9d348614948a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 336",
+      "firstSix": "One reported but uncommon adverse effect",
+      "sha256": "9871e2942b06345558a83fb5a3d46e70692af7348e528ea0cf4e878a493a715f"
+    },
+    "study/25s/sentence/db7639ef1f71869e505a@db7639ef1f71869e505a3e7bb6cc3551c1994613d5bb5922ca1d112dcf6b475e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 354",
+      "firstSix": "The results of these self-management support",
+      "sha256": "ca101607e619d26980461155ae028e960a629f5b4492039e3e04dda10919cbec"
+    },
+    "study/25s/sentence/b9068b92a03b8c1fd46f@b9068b92a03b8c1fd46fcca87913ac7c92f5fa0ec60d5bd0fb0f38256edbb7cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 350",
+      "firstSix": "These practice guidelines are not adjusted",
+      "sha256": "16b14e68fd5f3046cc86ace39311f7bbe2bfeb791f2ea6ef7ae97d3f61651a3b"
+    },
+    "study/26s/sentence/42b33a504366b00e24e8@42b33a504366b00e24e8facd9053bf1524108fa92b97ea5eefdbb5a71a825c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 366",
+      "firstSix": "may be susceptible to manipulation by",
+      "sha256": "05122824118da0b475541a7a4a258cc413f3d2f153dc0b9311304c4f27171f7c"
+    },
+    "study/26s/sentence/a7638c428e4b23035bbd@a7638c428e4b23035bbdb4043ca92b41edb04d1a4604a60792b7308bcc1118cf": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "א32 עורך דין שעבר הכשרה לעניין",
+      "sha256": "fb09dc6eeaf2c2f65c2d311c2a7c97262b216f1e7c814becfab0290421ac42a2"
+    },
+    "study/26s/sentence/df0e28621d4689e78f18@df0e28621d4689e78f183db3b09dbcafced18668fc45b20e26d7870ac08d340f": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "לבריאותו בחוק זה ייפוי כוח רפואי",
+      "sha256": "89882612a4800533484528effe902a4162f8ebfe5d4848d4bebb55fa8d4ad5df"
+    },
+    "study/26s/sentence/f7353c17651eddb90aad@f7353c17651eddb90aad68fc956bd6fdf153ada17564194140de5f2e2520f13d": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5"
+    },
+    "study/26s/sentence/9923062371f78328da50@9923062371f78328da50826df53d62ac608fe1782b1f2370547ceeb79bb10bc5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "א37 גבי טופס שנוסחו מובא בתוספת",
+      "sha256": "9db94ba59fcdb52b32ad36f6d2b96296d477fed868e399e137162b54a509277e"
+    },
+    "study/26s/sentence/55000ce959c3ef265a77@55000ce959c3ef265a778786e10bede7264268fa7ddea7a31fb06599c5758ec0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "הטיפול למטפל אחר על פי הסדר",
+      "sha256": "33290f6c5f7df6a0f28a468ad69443c938ae18e5cc8290898c0849d2e0eb9cd7"
     }
   },
   "corrections": {
@@ -359696,8 +359720,8 @@
       "issue": "caveats-2512/s8/13s"
     },
     "study/14s": {
-      "issue": "prose-2512/s16/14s",
-      "change": "8851fbcc32133d78ab35e50cd40a79b5dd6f94054c2a62dc03c21fe4794a3d69"
+      "issue": "prose-2512/s29/14s",
+      "change": "6714e09ec37d1d1a77f60db380146e8acff67a5bb2b6af2f242f1bef92fa7370"
     },
     "study/15s": {
       "change": "6d38b76e8e63dc1e9ba3909a11c389960b3471b6c1117c0a0f471fc1516c34c9",
@@ -359708,16 +359732,16 @@
       "change": "0e68eefb4ce6dae6ad434a93a0325df1a996f79f5224b92f7c3535f8da03dce4"
     },
     "study/17s": {
-      "issue": "prose-2512/s16/17s",
-      "change": "48606277eecdbc61db1c9f1ec2356774e757bac7f4f8a77d2bfd31a637650fe7"
+      "issue": "prose-2512/s29/17s",
+      "change": "d87108b16711d7c457a1e8cb872cd56e79029bd2f9be388a511a9d0621471410"
     },
     "study/18s": {
-      "issue": "prose-2512/s16/18s",
-      "change": "7ca153d98104d7984fd6590a1bcea98490ab49fef2bffbea1993b2d82774ddd0"
+      "issue": "prose-2512/s29/18s",
+      "change": "eb250dc29d001683a0466ee86057fcee402069475ea06319a353c12b401055a4"
     },
     "study/19s": {
-      "issue": "prose-2512/s16/19s",
-      "change": "e56cb06ea29eecabc53b18ff986985ed6e55e934b9835b8e85a871df739cfdc3"
+      "issue": "prose-2512/s29/19s",
+      "change": "563245e201eea5b9e9c66537f5a4f81b73e0d5dc1809eae499190e04c2f34066"
     },
     "study/1s": {
       "change": "053a0a97d8713e6ff29c38fd23275b0358d08065f14ebce6de0d12b7723a6ed6",
@@ -359728,8 +359752,8 @@
       "change": "be5ecc4157d42410d9f0bce93cb23c9faf6c7c9f8fd6185215326adec0d1ec72"
     },
     "study/21s": {
-      "issue": "prose-2512/s16/21s",
-      "change": "34259ea16a6fe18817fa403f084420f17a1f97e9c97cc956d11627eced890b13"
+      "issue": "prose-2512/s29/21s",
+      "change": "944f1b08b8117cf4c8b79077cbd1fca78a6ab392f86e698e75113b6f17a73a18"
     },
     "study/22s": {
       "change": "fd1c2259af41e52238178aada94940a222b1fcc0fe9105bb2060a6d74b6942fd",
@@ -359740,16 +359764,16 @@
       "change": "56df85930fd939c69eeff6510d43bce5ea430bf7eb67526126b531819a3fb956"
     },
     "study/24s": {
-      "issue": "prose-2512/s16/24s",
-      "change": "97a2332bdd30f1786bdc9f574b776cb90d7634c0ceccd7077c03a6a151f012ea"
+      "issue": "prose-2512/s29/24s",
+      "change": "1258ebb143d4eedbf051fa5db0b6271a7da7253947efc176ee2b877a5f4797b2"
     },
     "study/25s": {
-      "issue": "prose-2512/s16/25s",
-      "change": "43d8212e1bbeeeedb4f709c3cc2882899ec85c0ff5e7a35327d3f23c384e8a38"
+      "issue": "prose-2512/s29/25s",
+      "change": "f3d0973dfe3205204f4293b164bf3bb242e12b8f947ec7f1f67c40f8684d3a2a"
     },
     "study/26s": {
-      "issue": "prose-2512/s16/26s",
-      "change": "18d93f7ece538a2f839d648ea89abee033078f4e6d7529fd111401493aa1158f"
+      "issue": "prose-2512/s29/26s",
+      "change": "8ff54726bd830494e2abec452ffa482a40fa36f964db9f556a17ce8c74f05e68"
     },
     "study/27s": {
       "change": "77abdbc6a622fc4168fba6d8060a5453a1fcb1403e5030bfb65c973836cb9245",
