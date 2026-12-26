@@ -2,188 +2,246 @@
 
 # Parkinson Disease and Related Disorders
 
-Parkinsonism is defined by **bradykinesia** plus rest tremor, rigidity, or postural instability; idiopathic Parkinson disease (PD) starts asymmetrically, responds well to levodopa, and must be separated from essential tremor, drug-induced parkinsonism, and atypical mimics.
+Parkinson disease (PD) is slow movement (**bradykinesia**) with a tremor at rest or stiffness. It begins on one side and responds clearly to levodopa.
 
-## Definition, epidemiology, and causes
+**After age 70, start with levodopa.** If he slows down before the next dose, shorten the interval. If dance-like movements come at the peak of a dose, make each dose smaller. If he sees things, first look for an acute illness, then cut the other Parkinson drugs before levodopa.
 
-Parkinsonism comprises six motor features — **bradykinesia (central)**, rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait — whereas PD is its commonest neurodegenerative cause. Prevalence is about **1%–2% after age 60** (incidence 27.2–107.2/100,000 person-years; male-to-female ratio **1.5:1**), rising steeply with age. At autopsy, the gold standard, 10% to 20% of clinical diagnoses prove wrong.
+## Is it Parkinson disease
 
-Over **90% of PD is sporadic**. Suggested risk factors include aging, **manganese** and other heavy metals, pesticides (paraquat, rotenone), MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), industrial solvents, rural well water, and **head trauma** (cumulative concussion/boxing; Chapter 64), whereas cigarette smoking, caffeinated coffee, higher uric acid, and endogenous estrogen exposure show inverse associations.
+Look for six motor signs: **bradykinesia**, tremor at rest, rigidity, loss of the balance reflexes, a bent posture, and freezing, when the feet stick to the floor for a moment. Bradykinesia is the central one, and every set of criteria asks for it.
 
-Monogenic PD (<10%) includes autosomal dominant *SNCA* (α-synuclein) and *LRRK2* (common in Ashkenazi Jews and North Africans), recessive young-onset *PRKN*/*PINK1*/*DJ-1*, and the strong susceptibility gene ***GBA1*** (frequent in Ashkenazi Jews; higher dementia risk).
+Let him tap finger and thumb: the taps get smaller or slower. At rest his hand shakes 4 to 6 times a second, and stops when he starts to move it.
 
-Motor progression slows slightly in tremor-dominant disease; dementia raises mortality, the life-expectancy gap versus age-matched peers is largest in early-onset disease, and neurologist follow-up is linked to lower mortality.
+**What speaks for Parkinson disease, and what against it**
 
-Table 61-1 (p. 936): the causes of parkinsonism sorted into primary, secondary, parkinsonism-plus and other degenerative disorders.
+| Look at | Parkinson disease | Another cause |
+|---|---|---|
+| **Start** | On one side | On both sides alike |
+| **Tremor at rest** | Usual, but he can have PD without it | Often missing |
+| **Levodopa** | A clear benefit. A mild change does not count. | Little benefit from a sufficient dose |
+| **Falls and freezing** | Late | Early. More than one fall a year from poor balance within 3 years speaks against PD. In the first year falls point to progressive supranuclear palsy. |
+| **Course** | Slow | Fast: a wheelchair within 5 years, or early trouble with speech or swallowing |
+| **Autonomic failure** | Mild to moderate | Severe, and no drug explains it: multiple system atrophy |
+| **Dementia** | More than 1 year after the motor signs | Before them or within 1 year: dementia with Lewy bodies |
 
-![Table 61-1: Classification of the parkinsonian states (p. 936)](hazzard8e_ch61_table61-1_p936.webp)
+**Exam:** the UK Brain Bank criteria count **postural instability** for PD, beside bradykinesia. The Gelb criteria play it down, because atypical parkinsonism has it too, and make the **one-sided start** the key sign.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–938</a> (<a href="?chapter=61#book-table-61-2">Table 61-2</a>), <a href="?chapter=64#p999">Chapter 64 p. 999</a>; Ham's 8e, ch. 53, p. 585.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a">Asked 2x · 2024</a></p>
-
-## Pathophysiology and Braak staging
-
-Motor PD emerges only after **>60%–80% loss of posterior-dorsal putamen dopaminergic terminals** (normal aging loses 0.5%–1% of nigrostriatal terminals per year after the third decade, diffusely).
-
-Dopamine depletion suppresses the direct (D1) pathway and disinhibits the indirect (D2) pathway, raising globus pallidus interna/substantia nigra pars reticulata (GPi/SNr) inhibitory output to the thalamus and causing bradykinesia and rigidity.
-
-Pathologic hallmarks are Lewy bodies and Lewy neurites containing misfolded **α-synuclein**.
-
-- **Braak stages 1 and 2 (premotor):** the patient has anosmia, constipation, and rapid eye movement (REM) sleep behavior disorder (RBD). Lewy pathology sits in the medulla (dorsal motor nucleus of the vagus) and the olfactory bulb.
-- **From Braak stage 3 (motor):** it reaches the substantia nigra, then other midbrain and forebrain nuclei, and classic motor parkinsonism appears.
-- **Braak stages 5 and 6 (cortical):** it reaches the neocortex and brings Parkinson disease dementia (PDD) and psychosis.
-
-**Pathology contrast:** PD, dementia with Lewy bodies (DLB), and multiple system atrophy (MSA) are **α-synucleinopathies** (MSA has glial cytoplasmic inclusions), whereas progressive supranuclear palsy (PSP) and corticobasal degeneration (CBD) are **4R-tauopathies**.
-
-<p class="section-sources">Sources: <a href="?chapter=61#p938">Hazzard pp. 938–939</a>.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-66ccc4806be30db38956eb5f">Asked 1x · 2024</a></p>
-
-## Presentation, diagnosis, and look-alikes
-
-Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **lessened by action**), bradykinesia (decrement in finger tapping), and lead-pipe/cogwheel limb rigidity. **Bradykinesia and limb rigidity respond best to levodopa**, whereas **axial signs** (postural instability, freezing, dysarthria, dysphagia) respond poorly.
-
-UK Brain Bank criteria require **bradykinesia** plus ≥1 of rigidity, 4–6 Hz rest tremor, or postural instability; **MDS 2015** (Movement Disorder Society) clinically established PD requires bradykinesia plus rest tremor and/or rigidity, **zero absolute exclusions**, zero red flags, and **≥2 of 4 supportive criteria** (clear dopaminergic response, levodopa-induced dyskinesia, limb rest tremor, or olfactory loss/cardiac metaiodobenzylguanidine [MIBG] denervation).
+**MDS criteria (2015):** PD is clinically established with bradykinesia and rest tremor or rigidity, no absolute exclusion, no red flag, and at least **2 of 4 supportive criteria**: a clear response to levodopa, dyskinesia from levodopa, rest tremor of a limb, and lost smell or a denervated heart on a MIBG scan.
 
 <div hidden data-study-aid="MDS Parkinson criteria" data-reader-metadata="study-aid"></div>
 
-- **Essential tremor (ET) vs PD:** ET is a **usually bilateral postural/kinetic action tremor** (worsens holding a cup or writing, often improves with alcohol, family history common) without bradykinesia or rigidity; standard drug therapy is a β-blocker such as **propranolol** or primidone.
-- **DaT SPECT trap** (dopamine transporter single-photon emission computed tomography): separates **ET and drug-induced parkinsonism** (normal uptake) from presynaptic dopaminergic degeneration (PD), but **cannot distinguish PD from atypical parkinsonisms** (PSP, MSA, corticobasal syndrome [CBS], DLB all show reduced uptake).
-- **Secondary parkinsonisms:** dopamine blockers (antipsychotics, **metoclopramide**, prochlorperazine), valproate, lithium, calcium-channel blockers (flunarizine/cinnarizine), vascular lower-body parkinsonism, and normal pressure hydrocephalus.
-- **Atypical mimics are 5% to 10% as common as PD.** **Suspect them when there are repeated falls or freezing within 3 years of onset, rapid progression, early bulbar failure or a poor response to levodopa:**
-  - **PSP:** vertical **supranuclear downgaze palsy**, early **year-1 backward falls**, axial rigidity, dorsal midbrain **"hummingbird sign."**
-  - **MSA:** early severe **autonomic failure** (orthostatic hypotension, urinary incontinence, erectile dysfunction) with parkinsonism or **cerebellar ataxia**, nocturnal stridor, **"hot cross bun"** pontine sign, and **usually spared cognition**.
-  - **CBS:** markedly asymmetric rigidity/dystonia, **alien limb**, cortical sensory loss, apraxia, myoclonus.
-- **DLB or PDD (the 1-year rule):** it is **DLB** when dementia comes before the motor signs or **within 1 year** of them, and **PDD** when it comes **more than 1 year** after them. DLB brings fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism and extreme sensitivity to neuroleptics. PDD develops in about 50% within 10 years of the diagnosis.
+Lost smell, constipation, acting out dreams or depression can come years before the first motor sign. Three or more nonmotor signs without another explanation call for a search for parkinsonism.
 
-Table 61-3 (p. 940): findings that argue against Parkinson disease, each with the diagnosis it points to.
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard p. 935</a>, <a href="?chapter=61#p939">pp. 939–942</a>; <a href="?chapter=61#book-table-61-3">Table 61-3</a>; <a href="?chapter=61#book-table-61-4">Table 61-4</a>; Postuma et al., MDS clinical diagnostic criteria, 2015; Harrison 22e, pp. 3495, 3501.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-13fabc9f0d6f8fd34d20852e,mcq-639704ca0a2e07b231f57fca,mcq-fe0fe26539d3780822b8f018">Asked 3x · 2026, 2024, 2023</a></p>
 
-**Criteria to exclude Parkinson disease in favor of another cause of parkinsonism**
+## Is it only a tremor
 
-| Finding | Likely diagnosis |
-|---|---|
-| History of: encephalitis | Postencephalitic |
-| History of: exposure to carbon monoxide, manganese, or other toxins | Toxin induced |
-| History of: recent exposure to neuroleptic medications or metoclopramide | Drug induced |
-| Onset of parkinsonian symptoms following: head trauma | Posttraumatic |
-| Onset of parkinsonian symptoms following: stroke | Vascular |
-| Presence on examination of: cerebellar ataxia | MSA, primary ataxic disorders |
-| Presence on examination of: loss of downward ocular movements | PSP |
-| Presence on examination of: pronounced postural hypotension not because of concurrent medication | MSA |
-| Presence on examination of: pronounced unilateral rigidity with or without dystonia, apraxia, cortical sensory loss, alien limb | CBS |
-| Presence on examination of: myoclonus | CBS, MSA |
-| Presence on examination of: falling or freezing of gait early in the course of the disease | PSP |
-| Presence on examination of: autonomic dysfunction not because of medications | MSA |
-| Presence on examination of: excessive drooling of saliva | MSA |
-| Presence on examination of: early dementia or hallucinations from medications | DLB |
-| Presence on examination of: dystonia induced with low-dose levodopa | MSA |
-| Neuroimaging (MRI or CT scan) revealing: lacunar infarcts | Vascular parkinsonism |
-| Neuroimaging (MRI or CT scan) revealing: capacious cerebral ventricles | Normal pressure hydrocephalus |
-| Neuroimaging (MRI or CT scan) revealing: cerebellar atrophy | MSA, primary ataxic disorders |
-| Neuroimaging (MRI or CT scan) revealing: atrophy of the midbrain or other parts of the brain stem | PSP, MSA |
-| Effect of medication: poor response to levodopa | PSP, MSA, CBS, vascular, NPH |
-| Effect of medication: no dyskinesias despite high-dose levodopa | PSP, MSA, CBS, vascular, NPH |
+**Parkinson tremor or essential tremor**
 
-**How to read Table 61-3**
+| Look at | Parkinson disease | Essential tremor |
+|---|---|---|
+| **When it shakes** | At rest, less when he moves | When he holds his arms out, lifts a spoon or writes |
+| **Where** | First on one side | Usually both hands, sometimes the head or voice |
+| **Other clues** | Slow and stiff, with small handwriting | Neither slow nor stiff, with large, shaky handwriting. Alcohol eases it and stress makes it worse. It often runs in the family. |
+| **Dopamine transporter scan** | Reduced uptake | Normal |
 
-- **Left column** is the finding in the history, examination, scan or drug response; **right column** is the diagnosis to think of instead.
-- **CBS** corticobasal syndrome, **DLB** dementia with Lewy bodies, **MSA** multiple system atrophy, **NPH** normal pressure hydrocephalus, **PSP** progressive supranuclear palsy.
+**Essential tremor** needs no drug while it is mild. If it disables him, give a **beta blocker** such as propranolol, or primidone. He can also have both diseases.
 
-Table 61-4 (p. 941): side-by-side features for and against Parkinson disease and its four atypical look-alikes.
-
-![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
-
-REM sleep behavior disorder is a core feature of dementia with Lewy bodies, although Table 61-4 lists it only as supportive. It may come years before the cognitive decline. Dementia with Lewy bodies: dementia first plus two core features (parkinsonism, fluctuations, dream enactment, visual hallucinations), or one plus a biomarker.
-
-**How to read Table 61-4**
-
-- **Plus and minus signs** show how strongly a feature is tied to that disorder; more plus signs mean a stronger link.
-- **Not a checklist:** a diagnosis does not need every inclusion feature, and one exclusion feature does not rule it out.
+The scan is normal in **drug-induced parkinsonism** too. It does **not** tell PD from multiple system atrophy, progressive supranuclear palsy or dementia with Lewy bodies, because all of them lower the uptake. In corticobasal syndrome it can be normal.
 
 Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B).
 
 ![Figure 61-1: Dopamine transporter SPECT scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B) (p. 942)](hazzard8e_ch61_figure61-1.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p938">p. 938</a>, <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); Harrison 22e, p. 3509 (essential tremor drugs).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-592ed9671a2804086a3079b9,mcq-639704ca0a2e07b231f57fca,mcq-a107f1d68006598cfe6fe356,mcq-13fabc9f0d6f8fd34d20852e,mcq-c1a3dda929d99ddfdddc6b5c">Asked 8x · 2026, 2025, 2024, 2023, 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard pp. 939–942</a>; <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>; Harrison 22e, p. 3509; atypical parkinsonism algorithm, 2024.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a107f1d68006598cfe6fe356,mcq-c1a3dda929d99ddfdddc6b5c,mcq-592ed9671a2804086a3079b9">Asked 3x · 2025, 2024, 2021</a></p>
 
-## Motor pharmacotherapy and surgical treatment
+## Which other parkinsonism is it
 
-**Initial therapy:** In patients **>70 years** (or with cognitive impairment), start **carbidopa-levodopa** first — it is the most potent motor agent with the fewest neuropsychiatric effects. Avoid **antimuscarinics** (trihexyphenidyl, benztropine) at >70 years (delirium, retention, glaucoma).
+**What else causes parkinsonism**
 
-**Dopamine agonists** (pramipexole, ropinirole, rotigotine patch) delay motor fluctuations in younger patients but cause **hallucinations, orthostasis, leg edema, sudden sleep attacks, and impulse-control disorders (ICDs: gambling, hypersexuality, shopping)**; ergot agonists (bromocriptine, pergolide, cabergoline) cause **pleuropulmonary/cardiac valvular fibrosis**. **Monoamine oxidase type B (MAO-B) inhibitors** (rasagiline, selegiline, safinamide) offer mild early relief or adjunct smoothing.
+| The cause | What gives it away | Also know |
+|---|---|---|
+| **Progressive supranuclear palsy** | He **cannot look down**. Falls in the first year, often backward. Stiff neck and trunk, alike on both sides. | The dorsal midbrain is atrophied: the **hummingbird sign** on MRI. Early autonomic failure speaks against it. |
+| **Multiple system atrophy** | **Severe and early autonomic failure**: orthostatic hypotension, incontinence, impotence. Or cerebellar ataxia. Much drooling, or dystonia on a low dose of levodopa, points to it too. | His thinking usually stays good. **Hot cross bun sign** in the pons and an atrophied cerebellum. A mild benefit from levodopa does not exclude it. |
+| **Corticobasal syndrome** | One stiff, twisted, jerking limb. He cannot use it properly (apraxia), or it moves by itself (**alien limb**). He cannot recognize a key by touch. | It affects one side, but it is not PD. Alzheimer disease can also cause this syndrome. |
+| **Dementia with Lewy bodies** | Recurrent visual hallucinations, alertness that fluctuates, acting out dreams. Early dementia, or hallucinations as soon as he gets a Parkinson drug. | He is very sensitive to antipsychotics. A cholinesterase inhibitor comes first. |
+| **Drugs** | Recent use of antipsychotics, metoclopramide, reserpine, valproate, lithium, flunarizine, cinnarizine | Stop the drug. It clears within 6 months (Ham's). |
+| **Strokes** | The legs are slow, more than the arms. Many lacunar infarcts. | Little benefit from levodopa |
+| **Normal pressure hydrocephalus** | Feet that seem nailed to the floor, incontinence, dementia, large ventricles | Little benefit from levodopa |
+| **Toxins and injury** | Carbon monoxide, manganese, encephalitis, head trauma | Ask about them. |
 
-**Motor fluctuations and dyskinesias:** Over **50%** develop fluctuations or dyskinesias after 5 years of levodopa.
+**Probable dementia with Lewy bodies** means dementia with two of four core features: parkinsonism, fluctuations, acting out dreams, and recurrent visual hallucinations. One is enough if a biomarker is positive, such as a reduced dopamine transporter scan. Acting out dreams can come many years before the rest.
 
-**End-of-dose wearing-off** (adequate dose lasts **<6 h**) is treated by **shortening dosing intervals** (smaller, more frequent doses), switching to extended-release formulations, or adding a **catechol-O-methyltransferase (COMT) inhibitor** (entacapone 200 mg with each dose, opicapone once daily; tolcapone requires liver monitoring), an **MAO-B inhibitor**, or istradefylline.
+A high-pitched noise at night (**stridor**) in multiple system atrophy can threaten his life. Send him to an ENT doctor to look at the vocal folds. CPAP helps some patients.
 
-Dietary protein competes with levodopa for absorption, so when responses fluctuate take levodopa **before, not with, protein-rich meals**.
+**Watch him walk.** In PD the base is narrow, the steps are short and shuffling and pick up speed, and the arms swing less. A **wide base with the eyes on the feet**, worse in the dark, means lost feeling in the feet (peripheral neuropathy). A stroke leaves one stiff leg that swings outward.
 
-**Peak-dose dyskinesias** are treated by **lowering each individual levodopa dose** (keeping daily total similar via shorter intervals), reducing/stopping agonists or COMT/MAO-B inhibitors, or adding **amantadine** (100–200 mg twice daily; 300–400 mg/d antidyskinetic; watch livedo reticularis, edema, confusion).
+<p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a>, <a href="?chapter=61#p939">pp. 939–943</a>; <a href="?chapter=61#book-table-61-1">Table 61-1</a>; <a href="?chapter=61#book-table-61-3">Table 61-3</a>; <a href="?chapter=61#book-table-61-4">Table 61-4</a>; <a href="?chapter=9#p148">Ch. 9, p. 148</a>; Harrison 22e, pp. 179–180, 3496–3497; Ham's 8e, ch. 53; Rehab - Gait, falls and Parkinson 2020, p. 7.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-67b7012b2c6b8397c06e1497,mcq-4856c7ff9699788b6989204c,mcq-5aff8ef3237b31ebc14818a4,mcq-7a1406b4b7eebfa0139f33f4">Asked 4x · 2026, 2025, 2021, 2020</a></p>
 
-**Parkinson disease medicines**
+## Which drug first
 
-| Drug class | Key agents | Main role | Key exam caution |
-|---|---|---|---|
-| Levodopa with a decarboxylase inhibitor | Carbidopa-levodopa or benserazide-levodopa | First choice over age 70, with the strongest motor relief. | Over half have fluctuations or dyskinesias after 5 years. Protein competes with its absorption. |
-| Dopamine agonists | Pramipexole, ropinirole, rotigotine; apomorphine rescue | Younger monotherapy or wearing-off adjunct | **ICDs, sleep attacks, hallucinations**, edema, orthostasis |
-| COMT inhibitors | Entacapone (200 mg/dose), opicapone | Prolong levodopa for wearing-off | Orange urine, diarrhea; dyskinesia; tolcapone hepatotoxicity |
-| MAO-B inhibitors | Rasagiline, selegiline, safinamide | Mild monotherapy or wearing-off adjunct | Selegiline amphetamine metabolites (insomnia); serotonin caution |
-| N-methyl-D-aspartate (NMDA) antagonist | Amantadine (100–200 mg twice daily) | **Peak-dose dyskinesia**; mild tremor | Confusion, hallucinations, livedo reticularis, renal dosing |
-| Antimuscarinics | Trihexyphenidyl, benztropine | Tremor in younger patients (limited efficacy) | **Avoid >70 yr** (delirium, cognitive decline, retention) |
+**After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
-**Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias.
+**Slowness and rigidity of the arms and legs respond best.** Tremor responds in some patients. A soft voice, trouble swallowing, poor balance and some freezing often do not respond.
 
-**Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS).
+**Levodopa beside a dopamine agonist**
 
-**Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable; in Israel subcutaneous apomorphine is registered for disabling "off" periods that oral drugs do not control<span class="study-source-link"> (Ministry of Health, APO-go label)</span>.
+| Look at | Levodopa | Agonist (pramipexole, ropinirole, rotigotine) |
+|---|---|---|
+| **Strength** | The strongest | Weaker, but it lasts longer |
+| **Place** | First after age 70 | In a younger patient it can come first: it brings less wearing-off and dyskinesia. |
+| **Happens more often** | **Wearing-off and dyskinesia**: in over half of patients after 5 years | **Sudden sleep**, even at the wheel. **Gambling, shopping, binge eating, hypersexuality**. Hallucinations. Ankle edema. Low blood pressure on standing. |
+| **What to do then** | See the next section. | Lower the agonist or stop it, step by step. He must not drive as long as he has sudden sleep attacks. |
 
-Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental changes that develop in Parkinson disease.
+**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. Give the agonist back at the lowest dose that helps.
 
-![Table 61-6: Pattern of development of response fluctuations, dyskinesias, and other complications (p. 945)](hazzard8e_ch61_table61-6_p945.webp)
+The rotigotine **patch** suits a patient who cannot swallow well or is stiff at night. Ergot agonists such as cabergoline and bromocriptine are not recommended, because they can cause fibrosis of the heart valves, lungs and retroperitoneum.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); Sinemet (carbidopa-levodopa) label, 2026; amantadine hydrochloride tablets label (DailyMed), 2025; Ham's 8e, ch. 53.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-7c399ddd1ed048f9ccb52dbf,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-16cdb9d2de9f736383dda397,mcq-991b3e62e78d2629cd03bad6,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-5fc8a91de7d78511b9bbba72">Asked 9x · 2026, 2025, 2024, 2022, 2021</a></p>
+**The other Parkinson drugs**
 
-## Nonmotor features and complications
+| The drug | When | Watch for |
+|---|---|---|
+| **COMT inhibitor** | For wearing-off, only with levodopa: entacapone 200 mg with the dose, opicapone once a day | More dyskinesia. Diarrhea, and orange urine that does no harm. Tolcapone can damage the liver, so check the liver tests. |
+| **MAO-B inhibitor** | A mild effect. Rasagiline or selegiline can be the first drug. Beside levodopa all of them, also safinamide, ease wearing-off. | Selegiline is broken down to amphetamines. |
+| **Amantadine** | For dyskinesia: it blocks glutamate (NMDA) receptors | Confusion, hallucinations, ankle edema, livedo reticularis. Lower the dose from age 65 and in poor kidney function, and never stop it at once. |
+| **Anticholinergic** | Trihexyphenidyl or benztropine, for tremor in a younger patient, with limited effect | **Avoid it after 70.** It brings confusion, hallucinations, urinary retention and glaucoma, and is linked to freezing. |
 
-Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, orthostatic hypotension, sialorrhea, urinary urgency, and dementia — often precede motor onset and are often the strongest drivers of quality of life.
+**Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone. **Vomiting in hospital:** give ondansetron, **but not to a patient on apomorphine**: together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
 
-- **Psychosis (visual hallucinations, delusions):** First look for delirium, infection and a metabolic cause, and review the other drugs. Benzodiazepines, opioids and anticholinergics can worsen confusion.
-- Then **cut the drugs for Parkinson disease** as far as movement allows, in this order<span class="study-source-link"> (German Society of Neurology, 2024)</span>:
-  1. Anticholinergics
-  2. Amantadine
-  3. MAO-B inhibitors
-  4. Dopamine agonists
-  5. COMT inhibitors
-- If severe psychosis forces a temporary stop, do it in steps over **3 days**. Stopping levodopa abruptly can cause a reaction like neuroleptic malignant syndrome.
-- For persistent distress, consider quetiapine or pimavanserin (clozapine if these fail or hallucinations frighten) and avoid typical antipsychotics, risperidone, and olanzapine.
-- **Depression & anxiety:** common intrinsic PD features (NOT a dopaminergic side effect — **lowering dopamine does NOT treat PD depression**); treat with selective serotonin reuptake inhibitors (SSRIs, e.g., sertraline, citalopram/escitalopram), serotonin-norepinephrine reuptake inhibitors (SNRIs), bupropion, nortriptyline, or cognitive behavioral therapy.
-- **RBD (dream enactment):** secure bedroom safety first, remove exacerbating antidepressants if feasible, and treat severe episodes with **melatonin** (less effective, may be tried first) or **clonazepam 0.5–2 mg at bedtime** (the mainstay; caution falls and cognition).
-- **Cognition & autonomic care:** **rivastigmine** (or donepezil) for PDD/DLB; fluids/salt, compression stockings, head-up tilt, **midodrine**, **fludrocortisone**, or droxidopa for orthostatic hypotension; polyethylene glycol (macrogol) for constipation; sublingual atropine drops or botulinum toxin for sialorrhea.
+**Meals:** protein competes with levodopa for absorption, so he takes it before a meal rich in protein, not with it.
 
-Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
+<p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard p. 939</a>, <a href="?chapter=61#p943">pp. 943–947</a>; <a href="?chapter=61#book-table-61-5">Table 61-5</a>; <a href="?chapter=61#book-table-61-7">Table 61-7</a>; Harrison 22e, pp. 3503, 3507; Ham's 8e, ch. 53; German Society of Neurology, 2024; Parkinson guideline, 2026; Beers, 2023; amantadine label.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-991b3e62e78d2629cd03bad6,mcq-584a3091801f4b8f87c4f086,mcq-3ed537d091c4ac13b638e895,mcq-16cdb9d2de9f736383dda397,mcq-7a90308e12b3ad9cc1b6f81a">Asked 5x · 2026, 2025, 2024, 2022</a></p>
 
-![Table 61-7: Nondopaminergic agents (p. 947)](hazzard8e_ch61_table61-7_p947.webp)
+## He slows down between doses, or moves too much
 
-Avoid antimuscarinics after age 70.
+**What he feels, and when**
 
-> **Note.** The psychosis row lists clozapine and quetiapine only; the text adds pimavanserin 17 mg once or twice daily, which, unlike quetiapine, has prospective clinical trial data supporting its efficacy for psychosis in PD<span class="study-source-link"> (<a href="?chapter=61#p946">p. 946</a>)</span>. Its label dose is 34 mg once daily, and it prolongs the QT interval<span class="study-source-link"> (Nuplazid prescribing information, 2026)</span>.
+| What he feels | What it is | What to do |
+|---|---|---|
+| **Slow again before the next dose** | **Wearing-off**: a sufficient dose lasts less than 6 hours | **Give levodopa more often, or add a COMT inhibitor.** An MAO-B inhibitor, an agonist, istradefylline or extended-release levodopa can help too. |
+| **Panic, pain, low mood or bloating before the next dose** | Wearing-off too, even if he still moves well | Shorten the interval. Do not start an antidepressant for it. |
+| **Dance-like movements when he moves best** | **Peak-dose dyskinesia** | **Make each dose smaller**, if needed at shorter intervals. Or add amantadine. |
+| **Leg movements when a dose starts and ends** | Diphasic dyskinesia | This is not a peak-dose dyskinesia: a higher dose can relieve it. |
+| **Stops moving within minutes, without warning** | A sudden "off" | Inhaled levodopa works in 10 to 30 minutes. Apomorphine works fast but can cause strong nausea. **Ondansetron is contraindicated with it.** |
+| **Painful foot cramp on waking** | Early-morning dystonia | It responds to levodopa: give the extended-release form at bedtime. |
+| **Stiff at night, cannot turn in bed** | The evening dose has worn off | Add or raise a bedtime dose of levodopa. |
+| **One foot always twisted** | Dystonia in one place | Botulinum toxin into the muscle, which it can weaken |
 
-<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; Ham's 8e, ch. 53, pp. 584, 588.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-d6cc2532e17ec18447c17651,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 6x · 2026, 2025, 2024, 2022, 2021</a></p>
+**Entacapone:** add it to the dose that wears off too soon, not to one that already causes dyskinesia. If the morning dose starts too slowly, add immediate-release levodopa: the extended-release form starts slowly and lasts a little longer.
 
-## Rehabilitation, gait, and continuing care
+**Amantadine** against dyskinesia: start with 100 mg twice daily and go up to 200 mg twice daily if needed.
 
-Early **multidisciplinary rehabilitation** preserves mobility and independence: Lee Silverman Voice Treatment **LSVT BIG** (amplitude-based movement) and **LSVT LOUD** (hypophonia/dysphagia), aerobic/resistance/balance exercise (Tai Chi, tango), external visual/auditory cueing for freezing of gait, and swallow evaluation for aspiration risk.
+A few patients keep raising their levodopa beyond what they need to move, and finish their tablets too soon. This is **dopamine dysregulation**, an addiction to the drug.
 
-Fiber and dried fruit help against constipation. Protein interferes with the absorption of levodopa, so shift it to other meals only in a patient whose response fluctuates.
+**If he is still slow on six or more doses a day**, his stomach may be emptying too slowly. A pump that gives levodopa into the intestine or under the skin keeps the level steady, so he has less "off" time without more dyskinesia. The other way is deep brain stimulation.
 
-**Gait localization trap:** Parkinsonian gait is narrow-based, stooped, shuffling, and festinating with reduced arm swing and en-bloc turning, whereas a **wide-based, cautious, foot-watching gait** (worsening in the dark / positive Romberg) indicates **peripheral sensory neuropathy**, NOT PD.
+**Exam:** for disabling peak-dose dyskinesia with good movement, the pump was the answer.
 
-Screen fall risk with a timed gait test (e.g., Timed Up and Go), assess home hazards, evaluate bone health/osteoporosis, ensure **on-time inpatient levodopa administration**, and integrate early palliative care for advanced dysphagia, recurrent aspiration, and caregiver burden.
+**In Israel** the health basket covers a pump that gives apomorphine under the skin, for patients with strong motor fluctuations who need continuous treatment.
 
-<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a> (<a href="?chapter=61#book-figure-61-2">Figure 61-2</a>); Rehab - Gait, falls and Parkinson 2020 (pp. 7, 11–13).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–948</a>; <a href="?chapter=61#book-table-61-6">Table 61-6</a>; Harrison 22e, pp. 3502, 3504, 3506; German Society of Neurology, 2024; National Health Insurance Law.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-8967c8cfe2bde76fda19ff30,mcq-229f23d07885f884509c55bc">Asked 3x · 2026, 2024, 2022</a></p>
+
+## Who should have deep brain stimulation
+
+**Refer** a patient whose fluctuations or dyskinesia are hard to control, or whose tremor resists the drugs, and whose thinking is intact. Age alone does not exclude him.
+
+**Exam:** the one to refer was 83 years old.
+
+**Usually do not refer** a patient with:
+
+- cognitive difficulties, which can get worse
+- depression with suicidal thoughts, because the risk of suicide can rise
+- clear trouble with speech or gait: what levodopa does not relieve, stimulation does not relieve either, except tremor
+- atypical, vascular or drug-induced parkinsonism
+
+The electrodes lie in the subthalamic nucleus or the internal globus pallidus. **Focused ultrasound** treats tremor without anesthesia, an implant or programming visits, but its lesion is permanent and cannot be adjusted.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–949</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5fc8a91de7d78511b9bbba72,mcq-7c399ddd1ed048f9ccb52dbf">Asked 2x · 2025, 2021</a></p>
+
+## He sees things or is confused
+
+Hallucinations from the drugs are mostly visual, mild and not frightening. Go step by step:
+
+1. **Look for an acute cause:** delirium, infection, a metabolic problem. Go through all his drugs and stop those that confuse him, the newest first: anticholinergics such as oxybutynin, benzodiazepines, opioids.
+2. **Cut the Parkinson drugs** as far as his movement allows, in this order: anticholinergic, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor. **Levodopa comes last**<span class="study-source-link"> (German Society of Neurology, 2024)</span>.
+3. **If he still suffers, add quetiapine**, 25 mg at bedtime at first, or pimavanserin 34 mg once a day, which prolongs the QT interval.
+4. **If these fail or the hallucinations frighten him, give clozapine**, the strongest. It causes agranulocytosis in about 1% to 2%, so check his blood count every week.
+
+**Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
+
+**Exam:** for frightening hallucinations quetiapine was the answer. Clozapine was not among the choices.
+
+**Delirium during an infection:** treat the infection first. If he pulls at the oxygen or the line in spite of all care, quetiapine may be given. Clozapine and benzodiazepines can make a delirium worse.
+
+**In hospital give every dose of levodopa on time, and never stop it at once.** Fever, rigidity and confusion after missed doses are an emergency that looks like neuroleptic malignant syndrome. Give levodopa back at once, by nasogastric tube if he cannot swallow. If severe psychosis forces a temporary stop, do it in steps over **3 days**.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p946">Hazzard pp. 946–947</a>; <a href="?chapter=60#p922">Ch. 60, p. 922</a>; German Society of Neurology, 2024; Parkinson guideline, 2026; Beers, 2023; Nuplazid label, 2026; hospital care review, 2025.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-b722617aa8858adb7209c45d">Asked 2x · 2026, 2021</a></p>
+
+## Memory, mood, sleep and blood pressure
+
+**Exam:** constipation is a **nonmotor** sign. Trouble swallowing, drooling, a soft voice and a masked face are **motor** signs. The book itself counts drooling as nonmotor.
+
+**Nonmotor problems, and what helps**
+
+| The problem | What to know | What helps |
+|---|---|---|
+| **Dementia** | In about 50% within 10 years of the diagnosis | A cholinesterase inhibitor: **rivastigmine or donepezil**. If rivastigmine makes the tremor worse, change to donepezil. |
+| **Depression or anxiety** | Part of the disease. **Exam:** lowering the Parkinson drugs does **not** help it. | An SSRI, an SNRI, bupropion or nortriptyline, or cognitive behavioral therapy. If he cannot fall asleep: low-dose mirtazapine. |
+| **Acting out dreams** | REM sleep behavior disorder. An antidepressant can bring it on: stop it if you can. Levodopa hardly helps. | Make the bedroom safe. **Melatonin first**, though it is weaker, then clonazepam 0.5 to 2 mg at bedtime. If both fail, a rivastigmine patch. |
+| **Orthostatic hypotension** | From the disease or from its drugs | Fluids, salt, head of the bed up, and by day an abdominal binder, which works better than stockings. Then midodrine, fludrocortisone or droxidopa. |
+| **Constipation** | Anticholinergics make it worse. | Fiber, dried fruit, macrogol |
+| **Drooling** | It can lead to aspiration. | Botulinum toxin into the salivary glands |
+| **Tired all day** | Fatigue is not sleepiness: look for depression and poor sleep. | Treat these. If he falls asleep by day, look at his Parkinson drugs. |
+| **Restless legs** | About twice as common in PD. Check his iron. | A long-acting agonist or levodopa. If these fail: gabapentin. |
+
+**Falls or sleep apnea** speak for melatonin and against clonazepam, which sedates him and can make the apnea worse. Stopping melatonin causes no withdrawal. For sleep in dementia its benefit is not proven.
+
+Midodrine and fludrocortisone also raise the pressure when he lies down. How to choose is on the page <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+
+**Urgency is common in advanced PD.** Measure the residual urine before you give a drug for it.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p947">pp. 947–948</a>; <a href="?chapter=61#book-table-61-7">Table 61-7</a>; <a href="?chapter=60#p931">Ch. 60, p. 931</a>; <a href="?chapter=45#p675">Ch. 45, p. 675</a>; Harrison 22e, p. 3494; American Academy of Sleep Medicine, 2023; Parkinson guidelines, 2024 and 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-fb38ffdddc5df94e127de7f1,mcq-d6cc2532e17ec18447c17651,mcq-d1250479506c48ee2bf3b920,mcq-dac49a0a832949e5496bfde8">Asked 4x · 2025, 2024, 2022</a></p>
+
+## Walking, exercise and late care
+
+**Exercise starts when the diagnosis is made** and helps at every stage: endurance, strength and balance, for example Tai Chi. In moderate or advanced PD add physical therapy with gait training, to keep him walking and prevent falls.
+
+**LSVT LOUD** trains his soft voice, which sounds normal to him. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
+
+**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he swallows badly.
+
+A neurologist should follow him too, because that is linked to lower mortality. Start **palliative care** when he needs a wheelchair, swallows worse or plans to enter a nursing home. Talk about his goals before a feeding tube.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a>; Rehab - Gait, falls and Parkinson 2020, pp. 11–13.</p>
+
+## Why it happens and who gets it
+
+The defining lesion is the loss of dopaminergic neurons in the substantia nigra. The cells that remain hold **Lewy bodies**, clumps of misfolded alpha-synuclein. The loss of cholinergic neurons adds to the failing memory, not to the slowness.
+
+When the motor signs appear, **over 60% to 80%** of the dopamine nerve endings in the posterior putamen are already lost. Without dopamine the direct pathway, which starts movement, is weaker, and the indirect pathway, which holds it back, is stronger.
+
+**Lewy bodies climb upward (Braak):** first the medulla and the sense of smell, in stages 1 and 2, with lost smell, bad sleep and constipation before any motor sign. In stage 3 they reach the nigra and the motor signs begin. In stages 5 and 6 they reach the cortex, with cognitive impairment and dementia.
+
+**Alpha-synuclein** marks PD, dementia with Lewy bodies and multiple system atrophy, where it lies in glial cells. **Tau** marks progressive supranuclear palsy and corticobasal degeneration.
+
+**PD is more common** in men (1.5 to 1) and in older age. Head injury and contact with manganese, pesticides, solvents or well water go with a higher risk too. **It is less common** in smokers, coffee drinkers, and people with high uric acid or long exposure to estrogen.
+
+It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of the genes, *GBA1* and *LRRK2* are common in Ashkenazi Jews, *LRRK2* also in North Africans, and *GBA1* goes with more dementia. Autopsy proves 10% to 20% of the clinical diagnoses wrong.
+
+**How common the others are:** progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together are only 5% to 10% as common as PD. Dementia with Lewy bodies is more common than these. Progressive supranuclear palsy starts in the sixth and seventh decades.
+
+**Exam:** contact sport raises the risk of dementia with Lewy bodies.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–939</a>, <a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p948">p. 948</a>; <a href="?chapter=61#book-table-61-2">Table 61-2</a>; <a href="?chapter=64#p999">Ch. 64, p. 999</a>; Ham's 8e, ch. 53, p. 585.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-66ccc4806be30db38956eb5f,mcq-c52415f4d7c73e695361110a,mcq-5461c18463aace56c08459fe">Asked 3x · 2024</a></p>
 
 ## Book quirks
 
@@ -201,13 +259,13 @@ Screen fall risk with a timed gait test (e.g., Timed Up and Go), assess home haz
 | Drugs for psychosis in Parkinson disease | First cut the drugs, in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor.<br>Then quetiapine 25 mg at bedtime.<br>Clozapine needs weekly blood counts. It causes agranulocytosis in about 1% to 2%. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2021</span> |
 | Stopping antiparkinsonian drugs | Reduce them first, as far as tolerated.<br>If severe psychosis forces a temporary stop, do it stepwise over 3 days, to avoid a reaction like neuroleptic malignant syndrome. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> |
 | Movement Disorder Society (MDS) criteria: established disease | Bradykinesia with rest tremor or rigidity, no absolute exclusion, no red flag, and at least 2 of 4 supportive criteria. | <span class="study-source-link"><a href="?chapter=61#p940">p. 940</a>; MDS 2015</span> · <span class="exam-chip">2024, 2023</span> |
-| Early falls and freezing | Falls in the first year favor progressive supranuclear palsy.<br>Freezing, or more than one fall a year from poor balance, within 3 years of onset argues against Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p938">pp. 938, 941</a>, MDS 2015</span> · <span class="exam-chip">2026, 2024</span> |
+| Early falls and freezing | Falls in the first year favor progressive supranuclear palsy.<br>More than one fall a year from poor balance within 3 years of onset argues against Parkinson disease, and so does freezing early in the course. | <span class="study-source-link"><a href="?chapter=61#p940">pp. 940–941</a>, MDS 2015</span> · <span class="exam-chip">2026, 2024</span> |
 | When tablets fail | With six or more doses of levodopa a day that do not hold, consider duodenal infusion or deep brain stimulation. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
-| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2025</span> |
+| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p948">p. 948</a></span> · <span class="exam-chip">2025</span> |
 | Entacapone and amantadine | Entacapone 200 mg goes with each dose of levodopa.<br>Amantadine is usually 100 mg twice daily, and 300 to 400 mg a day against dyskinesia. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p946">p. 946</a></span> |
 | Drugs for dream enactment | Melatonin first, as in Sleep Disorders and the exam.<br>Then clonazepam 0.5 to 2 mg at bedtime, this chapter's mainstay.<br>Melatonin has fewer side effects. | <span class="study-source-link"><a href="?chapter=61#p947">p. 947</a>, <a href="?chapter=44#p655">Ch. 44, p. 655</a></span> · <span class="exam-chip">2024</span> |
-| Loss before the first motor sign | Over 60% to 80% of the dopaminergic terminals in the posterior putamen. | <span class="study-source-link"><a href="?chapter=61#p937">p. 937</a></span> |
-| How common the look-alikes are | Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together: 5% to 10% of the prevalence of Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p941">p. 941</a></span> |
+| Loss before the first motor sign | Over 60% to 80% of the dopaminergic terminals in the posterior putamen. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
+| How common the look-alikes are | Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together: 5% to 10% of the prevalence of Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
 
 Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
 
@@ -289,8 +347,8 @@ Dopamine agonist | 28%</code></pre>
 
 ### Rehabilitation, gait, and continuing care
 
-- **Exercise and diet as disease-modifying care:** Because current PD medications treat symptoms without slowing progression, counsel patients that **20–30 minutes/day** (or **150 minutes/week**) of moderate-to-vigorous aerobic activity plus **≥2 days/week** of strength and flexibility training—alongside mind–body exercise (**tai chi, qigong, yoga, Pilates**)—reduce both symptom burden and disease progression.
-- A **Mediterranean / plant-forward diet** (with moderate caffeine and red wine) is also commonly advised.
+- **Exercise and diet:** As little as **20–30 minutes a day** of moderate-to-vigorous activity has been shown to lower both symptoms and progression. The usual advice is **150 minutes a week** of aerobic activity, with strength and flexibility training on **at least 2 days a week**. Mind-body exercise (**tai chi, qigong, yoga, Pilates**) trains movement and may calm nonmotor symptoms.
+- A **Mediterranean diet** is commonly recommended too. A plant-forward diet with moderate caffeinated drinks and red wine may also help.
 - **Education, psychotherapy, social prescribing, and team roles:** Early education about living well with PD improves mood and psychosocial functioning; **CBT** and **mindfulness** help depression, anxiety, and post-diagnosis adjustment reactions; and **social prescribing** (PD support groups, buddy systems, PD exercise classes) reduces stigma and isolation.
 - Beyond PT/OT/SLP, involve a **neuropsychologist** (cognitive tracking, work/driving accommodations), a **clinical social worker** (illness adjustment, future planning), and **palliative care** as essential symptom management in advanced PD—not only end-of-life care.
 - **Care partners ("the hidden patient"):** Caregiver burden carries major health risks (depression, anxiety, sleep deprivation, injury, neglected self-care), and one study reported a **63% higher mortality risk** among PD care partners.
