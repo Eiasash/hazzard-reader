@@ -183760,7 +183760,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Choose the 82-year-old with exertional angina. Valve area and peak velocity suggest severe aortic stenosis, although the unexpectedly low mean gradient warrants confirmation.**\n\n**A. בן 82, מזה 3 חודשים תעוקת חזה במאמץ 0.9 סמ\"ר 4.5 מ/ש 20 ממ\"כ.** His area below 1.0 cm² and velocity above 4 m/s indicate severe stenosis, but his mean gradient falls short of the usual value above 40 mm Hg.\n**B. בן 79, מועמד לניתוח מעקפים אלקטיבי 1.7 סמ\"ר 2.8 מ/ש 20 ממ\"כ.** Planned bypass surgery favors replacing a severely stenotic valve at the same operation. This valve is only mildly narrowed.\n**C. בן 69, עם אירועים חוזרים של התעלפות 1.6 סמ\"ר 2.5 מ/ש 24 ממ\"כ.** Syncope needs investigation, but his valve area and velocity do not indicate severe obstruction.\n**D. בן 80, מתהלך עם מקל, אסימפטומטי 0.8 סמ\"ר 4.5 מ/ש 50 ממ\"כ.** His stenosis is severe, but he reports no symptoms and ventricular function is preserved.\n\nTrap: Do not rank candidates by gradient alone. Ask about exertional symptoms at the level of activity each patient actually reaches.\n\nReference · Hazzard 8e, ch. 75, pp. 1150, 1152, Tables 75-1 and 75-2.",
+    "explanation": "**Choose the 82-year-old with exertional angina. Valve area and peak velocity suggest severe aortic stenosis, although the unexpectedly low mean gradient warrants confirmation.**\n\n**A. בן 82, מזה 3 חודשים תעוקת חזה במאמץ 0.9 סמ\"ר 4.5 מ/ש 20 ממ\"כ.** His area below 1.0 cm² and velocity above 4 m/s indicate severe stenosis, but his mean gradient falls short of the usual value above 40 mm Hg.\n**B. בן 79, מועמד לניתוח מעקפים אלקטיבי 1.7 סמ\"ר 2.8 מ/ש 20 ממ\"כ.** Planned bypass surgery favors replacing a severely stenotic valve at the same operation. This valve is only mildly narrowed.\n**C. בן 69, עם אירועים חוזרים של התעלפות 1.6 סמ\"ר 2.5 מ/ש 24 ממ\"כ.** Syncope needs investigation, but his valve area and velocity do not indicate severe obstruction.\n**D. בן 80, מתהלך עם מקל, אסימפטומטי 0.8 סמ\"ר 4.5 מ/ש 50 ממ\"כ.** His stenosis is severe, but he has no symptoms and his ventricle is normal, so the exam follows him instead of replacing the valve.\n\nTrap: Do not rank candidates by gradient alone. Ask about exertional symptoms at the level of activity each patient actually reaches.\n\nCurrent practice: Early valve replacement is now an alternative to close follow-up when the risk of the procedure is low and an exercise test, if feasible, confirms that he has no symptoms (European Society of Cardiology, 2025).\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2. European valvular heart disease guidelines 2025, PDF p. 36, Recommendation Table 4.",
     "ref": "Hazzard 7e · p. 1168-1169 · Table 78-1,78-2",
     "images": [],
     "topic": 17,
@@ -183849,7 +183849,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בן 80, מתהלך עם מקל, אסימפטומטי 0.8 סמ\"ר 4.5 מ/ש 50 ממ\"כ.** His stenosis is severe, but he reports no symptoms and ventricular function is preserved."
+          "body": ". בן 80, מתהלך עם מקל, אסימפטומטי 0.8 סמ\"ר 4.5 מ/ש 50 ממ\"כ.** His stenosis is severe, but he has no symptoms and his ventricle is normal, so the exam follows him instead of replacing the valve."
         }
       ]
     ],
@@ -183878,7 +183878,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not rank candidates by gradient alone. Ask about exertional symptoms at the level of activity each patient actually reaches.\n\nReference · Hazzard 8e, ch. 75, pp. 1150, 1152, Tables 75-1 and 75-2."
+        "text": "\nTrap: Do not rank candidates by gradient alone. Ask about exertional symptoms at the level of activity each patient actually reaches.\n\nCurrent practice: Early valve replacement is now an alternative to close follow-up when the risk of the procedure is low and an exercise test, if feasible, confirms that he has no symptoms (European Society of Cardiology, 2025).\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2. European valvular heart disease guidelines 2025, PDF p. 36, Recommendation Table 4."
       }
     ]
   },
@@ -204066,7 +204066,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Coexisting coronary artery disease is the most common explanation of angina in aortic stenosis, although 40% of these patients do not have significant coronary artery disease.**\n\n**A. מחלה קורונרית.** Angina can result from coronary artery disease accompanying the valve obstruction. That combination is particularly common in patients over 65.\n**B. איסכמיה סב-אנדוקרדיאלית.** When coronary arteries are unobstructed, the thickened ventricle still needs more oxygen and has less coronary flow reserve.\n**C. חוסר התאמה בין ה- CARDIAC OUTPUT לצרכים.** Angina reflects a mismatch between myocardial oxygen demand and supply. Inadequate cardiac output during exertion better explains syncope.\n**D. פרפור עליות.** Atrial fibrillation can worsen symptoms by removing coordinated atrial contraction. That contribution to ventricular filling matters especially in older people with aortic stenosis.\n\nTrap: Subendocardial ischemia from hypertrophy explains angina when significant coronary disease is absent. Coronary artery disease often coexists with aortic stenosis in older patients.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1151; Harrison 22e, p. 2037.",
+    "explanation": "**Coexisting coronary artery disease is the most common explanation of angina in aortic stenosis, although 40% of these patients do not have significant coronary artery disease.**\n\n**A. מחלה קורונרית.** Angina can result from coronary artery disease accompanying the valve obstruction. That combination is particularly common in patients over 65.\n**B. איסכמיה סב-אנדוקרדיאלית.** When coronary arteries are unobstructed, the thickened ventricle still needs more oxygen and has less coronary flow reserve.\n**C. חוסר התאמה בין ה- CARDIAC OUTPUT לצרכים.** Angina reflects a mismatch between myocardial oxygen demand and supply. Inadequate cardiac output during exertion better explains syncope.\n**D. פרפור עליות.** Atrial fibrillation is not the usual cause of angina. It takes away the atrial beat that fills the stiff ventricle, so it brings on or worsens symptoms such as breathlessness.\n\nTrap: Subendocardial ischemia from hypertrophy explains angina when significant coronary disease is absent. Coronary artery disease often coexists with aortic stenosis in older patients.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1151; Harrison 22e, p. 2037.",
     "ref": "Hazzard 8e · p. 1150-1151",
     "images": [],
     "topic": 17,
@@ -204108,7 +204108,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרפור עליות.** Atrial fibrillation can worsen symptoms by removing coordinated atrial contraction. That contribution to ventricular filling matters especially in older people with aortic stenosis."
+          "body": ". פרפור עליות.** Atrial fibrillation is not the usual cause of angina. It takes away the atrial beat that fills the stiff ventricle, so it brings on or worsens symptoms such as breathlessness."
         }
       ]
     ],
@@ -205329,7 +205329,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Monitor the asymptomatic woman with an ejection fraction of 55% and no other cardiac surgery planned. A fall below 50% would change the decision.**\n\n**A. EF = 60%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת עם תלונות על כאבים בחזה.** Valve area below 1.0 cm² and a mean gradient above 40 mm Hg indicate severe stenosis. Chest pain makes it symptomatic and supports replacement if life expectancy is adequate.\n**B. EF = 40%, שטח מסתם = 0.9 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** A valve area of 0.9 square centimeters and mean gradient of 45 mm Hg reflect severe aortic stenosis. Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction below 50%, here 40%) have an established indication for valve replacement.\n**C. EF = 55%, שטח מסתם = 0.7 ס\"מ² ומפל לחצים של 45 מ\"מ כספית במטופלת א-תסמינית שמתוכננת לניתוח CABG.** Her severe stenosis can be treated during the planned bypass even though ventricular function remains preserved.\n**D. EF = 55%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** An asymptomatic patient without another indication for surgery still needs regular echocardiographic surveillance of severe stenosis.\n\nTrap: Check the operative plan before choosing an asymptomatic patient because planned coronary bypass can justify replacing a severely narrowed valve at the same operation.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2.",
+    "explanation": "**Monitor the asymptomatic woman with an ejection fraction of 55% and no other cardiac surgery planned. A fall below 50% would change the decision.**\n\n**A. EF = 60%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת עם תלונות על כאבים בחזה.** Valve area below 1.0 cm² and a mean gradient above 40 mm Hg indicate severe stenosis. Chest pain makes it symptomatic and supports replacement if life expectancy is adequate.\n**B. EF = 40%, שטח מסתם = 0.9 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** A valve area of 0.9 square centimeters and mean gradient of 45 mm Hg reflect severe aortic stenosis. Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction below 50%, here 40%) have an established indication for valve replacement.\n**C. EF = 55%, שטח מסתם = 0.7 ס\"מ² ומפל לחצים של 45 מ\"מ כספית במטופלת א-תסמינית שמתוכננת לניתוח CABG.** Her severe stenosis can be treated during the planned bypass even though ventricular function remains preserved.\n**D. EF = 55%, שטח מסתם = 0.8 ס״מ² ומפל לחצים של 45 מ״מ כספית במטופלת א-תסמינית.** An asymptomatic patient without another indication for surgery still needs regular echocardiographic surveillance of severe stenosis.\n\nTrap: Check the operative plan before choosing an asymptomatic patient because planned coronary bypass can justify replacing a severely narrowed valve at the same operation.\n\nCurrent practice: Early valve replacement is now an alternative to close follow-up when the risk of the procedure is low and an exercise test, if feasible, confirms that she has no symptoms (European Society of Cardiology, 2025).\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2. European valvular heart disease guidelines 2025, PDF p. 36, Recommendation Table 4.",
     "ref": "Hazzard 8e · pp. 1150,1152 · Tables 75-1,75-2",
     "images": [],
     "topic": 17,
@@ -205408,7 +205408,7 @@
         ]
       },
       {
-        "text": "\nTrap: Check the operative plan before choosing an asymptomatic patient because planned coronary bypass can justify replacing a severely narrowed valve at the same operation.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2."
+        "text": "\nTrap: Check the operative plan before choosing an asymptomatic patient because planned coronary bypass can justify replacing a severely narrowed valve at the same operation.\n\nCurrent practice: Early valve replacement is now an alternative to close follow-up when the risk of the procedure is low and an exercise test, if feasible, confirms that she has no symptoms (European Society of Cardiology, 2025).\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1152, Tables 75-1 and 75-2. European valvular heart disease guidelines 2025, PDF p. 36, Recommendation Table 4."
       }
     ]
   },
@@ -216263,7 +216263,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Severe aortic stenosis can impair platelet function. Reduced von Willebrand factor contributes to the bleeding tendency.**\n\n**A. חסם עלייתי חדרי.** Heart block can occur if calcium in the valve ring extends into the conduction system. The bleeding tendency is a direct consequence of severe stenosis.\n**B. השטחה של המיקרווילי ברירית המעי הדק.** Flattened small bowel villi suggest celiac disease. Look for malabsorption and fatty stools with that finding.\n**C. הפרעה בתפקוד הטסיות.** About 20% may present with nosebleeds or bruising from impaired platelet function. The abnormality can resolve after valve replacement.\n**D. עליה ברמות VON WILLEBRAND FACTOR.** Severe stenosis is associated with reduced von Willebrand factor levels, so an increase is the wrong direction.\n\nTrap: The bowel clue in severe aortic stenosis is bleeding from abnormal colonic vessels. Think of Heyde syndrome if a patient presents with gastrointestinal bleeding.\n\nReference · Hazzard 8e, ch. 75, p. 1151; Harrison 22e, pp. 1925–1926, 2545.",
+    "explanation": "**Severe aortic stenosis can impair platelet function. Reduced von Willebrand factor contributes to the bleeding tendency.**\n\n**A. חסם עלייתי חדרי.** Heart block can come beside the stenosis, when calcium in the valve ring reaches the conduction system. It comes from the calcium and not from the tight valve. The platelet defect belongs to the severe stenosis itself and goes away with a new valve.\n**B. השטחה של המיקרווילי ברירית המעי הדק.** Flattened small bowel villi suggest celiac disease. Look for malabsorption and fatty stools with that finding.\n**C. הפרעה בתפקוד הטסיות.** About 20% may present with nosebleeds or bruising from impaired platelet function. The abnormality can resolve after valve replacement.\n**D. עליה ברמות VON WILLEBRAND FACTOR.** Severe stenosis is associated with reduced von Willebrand factor levels, so an increase is the wrong direction.\n\nTrap: The bowel clue in severe aortic stenosis is bleeding from abnormal colonic vessels. Think of Heyde syndrome if a patient presents with gastrointestinal bleeding.\n\nReference · Hazzard 8e, ch. 75, p. 1151; Harrison 22e, pp. 1925–1926, 2545.",
     "ref": "Hazzard 8e · p. 1151",
     "images": [],
     "topic": 17,
@@ -216285,7 +216285,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חסם עלייתי חדרי.** Heart block can occur if calcium in the valve ring extends into the conduction system. The bleeding tendency is a direct consequence of severe stenosis."
+          "body": ". חסם עלייתי חדרי.** Heart block can come beside the stenosis, when calcium in the valve ring reaches the conduction system. It comes from the calcium and not from the tight valve. The platelet defect belongs to the severe stenosis itself and goes away with a new valve."
         }
       ],
       [
@@ -240893,7 +240893,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**His advanced dementia and severe symptomatic aortic stenosis make relief of distress the priority. Palliative care fits when valve replacement is unlikely to improve survival or symptoms.**\n\n**A. Surgical Aortic Valve Replacement (SAVR).** A low chance of meaningful recovery weighs against open surgery. Longer life expectancy and a need for another cardiac operation could favor it.\n**B. Transcatheter Aortic Valve Replacement (TAVR).** A catheter approach can help when open surgery is too risky. It still requires a reasonable prospect of meaningful benefit.\n**C. טיפול פליאטיבי לצורך הקלת התסמינים.** Discuss his goals and likely recovery. Palliative care fits when life expectancy remains below one year even after successful replacement or symptom relief is unlikely.\n**D. בהעדר קריטריונים להתערבות לבצע בדיקה חוזרת בעוד שנה.** Annual or biannual echocardiography applies only to truly asymptomatic severe aortic stenosis, whereas this patient has chest pain with a valve area of 0.6 square centimeters and 50 mm Hg gradient. Untreated symptomatic angina carries 50% 5-year survival.\n\nTrap: Transcatheter replacement is less invasive, but the question is whether intervention will improve his symptoms or survival. Advanced dementia makes meaningful benefit less certain.\n\nReference · Hazzard 8e, ch. 75, pp. 1151, 1152, 1153, Table 75-3.",
+    "explanation": "**His advanced dementia and severe symptomatic aortic stenosis make relief of distress the priority. Palliative care fits when valve replacement is unlikely to improve survival or symptoms.**\n\n**A. Surgical Aortic Valve Replacement (SAVR).** Surgery suits a patient with a longer life expectancy and little frailty. His advanced dementia speaks against it.\n**B. Transcatheter Aortic Valve Replacement (TAVR).** The catheter suits a patient with severe lung, liver or kidney disease who can still expect to live at least 1 year. His severe dementia is a reason for palliative care instead.\n**C. טיפול פליאטיבי לצורך הקלת התסמינים.** Palliative care eases his pain for a while, although it does not prolong life. It is mainly for a patient who is expected to live less than 1 year even after a successful procedure, or whose dementia or frailty makes a poor result likely.\n**D. בהעדר קריטריונים להתערבות לבצע בדיקה חוזרת בעוד שנה.** Annual or biannual echocardiography applies only to truly asymptomatic severe aortic stenosis, whereas this patient has chest pain with a valve area of 0.6 square centimeters and 50 mm Hg gradient. Untreated symptomatic angina carries 50% 5-year survival.\n\nTrap: It is tempting to offer the catheter, because he recovers from it faster than from surgery. Advanced dementia is a reason for palliative care, also when the catheter could be done.\n\nReference · Hazzard 8e, ch. 75, pp. 1151, 1152, 1153, Table 75-3.",
     "ref": "Hazzard 8e · p. 1153 · Table 75-3",
     "images": [],
     "topic": 52,
@@ -240912,21 +240912,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surgical Aortic Valve Replacement (SAVR).** A low chance of meaningful recovery weighs against open surgery. Longer life expectancy and a need for another cardiac operation could favor it."
+          "body": ". Surgical Aortic Valve Replacement (SAVR).** Surgery suits a patient with a longer life expectancy and little frailty. His advanced dementia speaks against it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transcatheter Aortic Valve Replacement (TAVR).** A catheter approach can help when open surgery is too risky. It still requires a reasonable prospect of meaningful benefit."
+          "body": ". Transcatheter Aortic Valve Replacement (TAVR).** The catheter suits a patient with severe lung, liver or kidney disease who can still expect to live at least 1 year. His severe dementia is a reason for palliative care instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול פליאטיבי לצורך הקלת התסמינים.** Discuss his goals and likely recovery. Palliative care fits when life expectancy remains below one year even after successful replacement or symptom relief is unlikely."
+          "body": ". טיפול פליאטיבי לצורך הקלת התסמינים.** Palliative care eases his pain for a while, although it does not prolong life. It is mainly for a patient who is expected to live less than 1 year even after a successful procedure, or whose dementia or frailty makes a poor result likely."
         }
       ],
       [
@@ -240962,7 +240962,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transcatheter replacement is less invasive, but the question is whether intervention will improve his symptoms or survival. Advanced dementia makes meaningful benefit less certain.\n\nReference · Hazzard 8e, ch. 75, pp. 1151, 1152, 1153, Table 75-3."
+        "text": "\nTrap: It is tempting to offer the catheter, because he recovers from it faster than from surgery. Advanced dementia is a reason for palliative care, also when the catheter could be done.\n\nReference · Hazzard 8e, ch. 75, pp. 1151, 1152, 1153, Table 75-3."
       }
     ]
   },
@@ -496597,7 +496597,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Ventricular remodeling after infarction can cause secondary mitral regurgitation. Restricted leaflet motion reflects ventricular tethering despite coexisting atrial enlargement.**\n\n**A. Left atrial dilatation.** Persistent atrial fibrillation supports an atrial mechanism. Atrial functional regurgitation usually preserves leaflet movement, unlike his restricted systolic motion.\n**B. Papillary muscle rupture.** Rupture can complicate infarction but typically produces acute regurgitation. Sudden pulmonary distress would fit better than gradual progression over a year.\n**C. Posterior leaflet prolapse.** Prolapse would imply primary leaflet pathology, whereas ventricular tethering can mimic prolapse and fits his regional dysfunction.\n**D. Ventricular leaflet tethering.** His regional akinesis and depressed ejection fraction favor a ventricular cause over a purely atrial process.\n\nTrap: Left atrial dilatation alone misses regional akinesis and an ejection fraction below 50%, clues to ventricular disease.\n\nReference · Hazzard 8e, ch. 75, pp. 1158–1160. European valvular heart disease guidelines 2025, pp. 4675–4676, sections 9.2.1–9.2.3.",
+    "explanation": "**Ventricular remodeling after infarction can cause secondary mitral regurgitation. Restricted leaflet motion reflects ventricular tethering despite coexisting atrial enlargement.**\n\n**A. Left atrial dilatation.** Persistent atrial fibrillation supports an atrial mechanism. Atrial functional regurgitation usually preserves leaflet movement, unlike his restricted systolic motion.\n**B. Papillary muscle rupture.** Rupture can complicate infarction but typically produces acute regurgitation. Sudden pulmonary distress would fit better than gradual progression over a year.\n**C. Posterior leaflet prolapse.** Prolapse is a disease of the leaflet itself. His leaflet is held back in systole beside an akinetic wall, which is the picture of a ventricle that pulls on it.\n**D. Ventricular leaflet tethering.** His regional akinesis and depressed ejection fraction favor a ventricular cause over a purely atrial process.\n\nTrap: Left atrial dilatation alone misses regional akinesis and an ejection fraction below 50%, clues to ventricular disease.\n\nReference · Hazzard 8e, ch. 75, pp. 1158–1160. European valvular heart disease guidelines 2025, pp. 4675–4676, sections 9.2.1–9.2.3.",
     "ref": "Hazzard 8e, ch. 75, pp. 1158–1160. European valvular heart disease guidelines 2025, pp. 4675–4676, sections 9.2.1–9.2.3",
     "images": [],
     "topic": 52,
@@ -496633,7 +496633,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Posterior leaflet prolapse.** Prolapse would imply primary leaflet pathology, whereas ventricular tethering can mimic prolapse and fits his regional dysfunction."
+          "body": ". Posterior leaflet prolapse.** Prolapse is a disease of the leaflet itself. His leaflet is held back in systole beside an akinetic wall, which is the picture of a ventricle that pulls on it."
         }
       ],
       [
@@ -703073,7 +703073,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange exercise testing. He may feel well because giving up hill walking has concealed symptoms of severe mitral regurgitation.**\n\n**A. Repeat echocardiography after 6 to 12 months.** Echocardiography every 6 to 12 months suits severe regurgitation once absence of symptoms is confirmed.\n**B. Refer him now for surgical mitral valve repair.** Symptoms in functional classes II to IV support repair even with preserved ventricular function.\n**C. Start a vasodilator and review him in 6 months.** Normal blood pressure and ventricular function provide no indication for a vasodilator.\n**D. Arrange exercise testing to check for symptoms.** His regurgitant volume of 68 mL per beat exceeds the severe threshold of 60 mL. Exercise can reveal the functional effect.\n\nTrap: Before deciding against surgical repair, also check for atrial fibrillation, pulmonary hypertension and changes in ventricular size or function.\n\nReference · Hazzard 8e, Ch. 75, pp. 1158–1160.",
+    "explanation": "**Arrange exercise testing. He may feel well because giving up hill walking has concealed symptoms of severe mitral regurgitation.**\n\n**A. Repeat echocardiography after 6 to 12 months.** Echocardiography every 6 to 12 months suits severe regurgitation once absence of symptoms is confirmed.\n**B. Refer him now for surgical mitral valve repair.** Repair is right once symptoms are shown, even with a good ventricle. He says that he feels well, and nobody has yet shown that the valve is why he stopped hill walking.\n**C. Start a vasodilator and review him in 6 months.** Normal blood pressure and ventricular function provide no indication for a vasodilator.\n**D. Arrange exercise testing to check for symptoms.** His regurgitant volume of 68 mL per beat exceeds the severe threshold of 60 mL. Exercise can reveal the functional effect.\n\nTrap: Before deciding against surgical repair, also check for atrial fibrillation, pulmonary hypertension and changes in ventricular size or function.\n\nReference · Hazzard 8e, Ch. 75, pp. 1158–1160.",
     "ref": "Hazzard 8e, Ch. 75, pp. 1158–1160",
     "images": [],
     "topic": 17,
@@ -703099,7 +703099,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer him now for surgical mitral valve repair.** Symptoms in functional classes II to IV support repair even with preserved ventricular function."
+          "body": ". Refer him now for surgical mitral valve repair.** Repair is right once symptoms are shown, even with a good ventricle. He says that he feels well, and nobody has yet shown that the valve is why he stopped hill walking."
         }
       ],
       [
@@ -703515,7 +703515,7 @@
     "id": "mcq-4ea763ce281881b338490628",
     "sourceIndex": 43280,
     "kind": "practice",
-    "q": "A 79-year-old man with a mechanical aortic valve takes warfarin; his international normalized ratio is 2.8. Elective hernia repair is booked in 2 weeks. Preoperative electrocardiography shows an irregularly irregular rhythm without P waves. How should his anticoagulation be managed around the operation?",
+    "q": "A 79-year-old man with a mechanical aortic valve takes warfarin; his international normalized ratio is 2.8. Elective hernia repair is booked in 2 weeks. He is in sinus rhythm, and preoperative echocardiography shows an ejection fraction of 28%. How should his anticoagulation be managed around the operation?",
     "o": [
       "Hold warfarin without heparin and restart it after surgery",
       "Hold warfarin, give oral vitamin K and check the ratio daily",
@@ -703527,7 +703527,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Exam: Hold warfarin and bridge with heparin when the international normalized ratio (INR) falls below 2. Now: Atrial fibrillation alone does not mandate bridging under European guidance.**\n\n**A. Hold warfarin without heparin and restart it after surgery.** The exam schedule without risk factors is to hold warfarin 48 to 72 hours before surgery and restart within 24 hours afterward.\n**B. Hold warfarin, give oral vitamin K and check the ratio daily.** At an INR of 5 to 10 the exam approach allows holding warfarin, giving 1 to 2.5 mg of oral vitamin K and checking daily. His INR is 2.8.\n**C. Hold warfarin and start heparin when the ratio falls below 2.** The irregular rhythm without P waves indicates atrial fibrillation, a risk factor in the exam rule. Hold heparin 4 to 6 hours before surgery and restart when bleeding risk permits.\n**D. Hold warfarin and give fresh frozen plasma before surgery.** Emergency surgery could require rapid reversal with plasma under the exam rule. His planned repair allows time to interrupt therapy.\n\nTrap: Before deciding to interrupt warfarin without heparin, identify the valve generation and other clotting risks. The European criteria specify atrial fibrillation with significant mitral stenosis.\n\nCurrent practice: European guidance in 2025 allows interruption without bridging for newer mechanical aortic valves without additional risks. For an INR of 4.5 to 10 without bleeding, adding oral vitamin K to a temporary hold showed no benefit. If urgent major surgery requires rapid reversal, use four-factor prothrombin complex concentrate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, pp. 4693–4694, sections 14.3.1.2–14.3.1.3 and Table 11, PDF pp. 59–60.",
+    "explanation": "**Hold warfarin and start heparin when the international normalized ratio (INR) falls below 2. His ejection fraction of 28% is a risk factor for a clot on the valve.**\n\n**A. Hold warfarin without heparin and restart it after surgery.** This fits a mechanical aortic valve without risk factors: warfarin is held 48 to 72 hours before surgery and restarted within 24 hours after it. His ejection fraction is below 30%, so he should not be left without heparin.\n**B. Hold warfarin, give oral vitamin K and check the ratio daily.** At an INR of 5 to 10 the exam approach allows holding warfarin, giving 1 to 2.5 mg of oral vitamin K and checking daily. His INR is 2.8.\n**C. Hold warfarin and start heparin when the ratio falls below 2.** A weak ventricle puts him in the group that gets heparin while warfarin is held. Hold heparin 4 to 6 hours before surgery and restart when bleeding risk permits.\n**D. Hold warfarin and give fresh frozen plasma before surgery.** Emergency surgery could require rapid reversal with plasma under the exam rule. His planned repair allows time to interrupt therapy.\n\nTrap: It is tempting to hold warfarin without heparin, because the valve is in the aortic position. That is right only when there is no risk factor, such as a weak ventricle or a recent embolus.\n\nCurrent practice: European guidance in 2025 allows interruption without bridging for newer mechanical aortic valves without additional risks. It counts an ejection fraction below 35% as such a risk, but atrial fibrillation only together with a significant mitral stenosis. For an INR of 4.5 to 10 without bleeding, adding oral vitamin K to a temporary hold showed no benefit. If urgent major surgery requires rapid reversal, use four-factor prothrombin complex concentrate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, pp. 4693–4694, sections 14.3.1.2–14.3.1.3 and Table 11, PDF pp. 59–60.",
     "ref": "Hazzard 8e, Ch. 75, pp. 1161–1162; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, sections 14.3.1.2–14.3.1.3, PDF pp. 1, 59",
     "images": [],
     "topic": 52,
@@ -703539,17 +703539,16 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 75, pp. 1161–1162",
       "outcome": "VERIFIED",
-      "release": "v937",
+      "release": "v1082",
       "route": "meaning",
-      "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T14:01:57+00:00"
+      "changedAt": "2026-12-27T00:59:39+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hold warfarin without heparin and restart it after surgery.** The exam schedule without risk factors is to hold warfarin 48 to 72 hours before surgery and restart within 24 hours afterward."
+          "body": ". Hold warfarin without heparin and restart it after surgery.** This fits a mechanical aortic valve without risk factors: warfarin is held 48 to 72 hours before surgery and restarted within 24 hours after it. His ejection fraction is below 30%, so he should not be left without heparin."
         }
       ],
       [
@@ -703563,7 +703562,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hold warfarin and start heparin when the ratio falls below 2.** The irregular rhythm without P waves indicates atrial fibrillation, a risk factor in the exam rule. Hold heparin 4 to 6 hours before surgery and restart when bleeding risk permits."
+          "body": ". Hold warfarin and start heparin when the ratio falls below 2.** A weak ventricle puts him in the group that gets heparin while warfarin is held. Hold heparin 4 to 6 hours before surgery and restart when bleeding risk permits."
         }
       ],
       [
@@ -703576,7 +703575,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Exam: Hold warfarin and bridge with heparin when the international normalized ratio (INR) falls below 2. Now: Atrial fibrillation alone does not mandate bridging under European guidance.**\n"
+        "text": "**Hold warfarin and start heparin when the international normalized ratio (INR) falls below 2. His ejection fraction of 28% is a risk factor for a clot on the valve.**\n"
       },
       {
         "options": [
@@ -703599,7 +703598,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before deciding to interrupt warfarin without heparin, identify the valve generation and other clotting risks. The European criteria specify atrial fibrillation with significant mitral stenosis.\n\nCurrent practice: European guidance in 2025 allows interruption without bridging for newer mechanical aortic valves without additional risks. For an INR of 4.5 to 10 without bleeding, adding oral vitamin K to a temporary hold showed no benefit. If urgent major surgery requires rapid reversal, use four-factor prothrombin complex concentrate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, pp. 4693–4694, sections 14.3.1.2–14.3.1.3 and Table 11, PDF pp. 59–60."
+        "text": "\nTrap: It is tempting to hold warfarin without heparin, because the valve is in the aortic position. That is right only when there is no risk factor, such as a weak ventricle or a recent embolus.\n\nCurrent practice: European guidance in 2025 allows interruption without bridging for newer mechanical aortic valves without additional risks. It counts an ejection fraction below 35% as such a risk, but atrial fibrillation only together with a significant mitral stenosis. For an INR of 4.5 to 10 without bleeding, adding oral vitamin K to a temporary hold showed no benefit. If urgent major surgery requires rapid reversal, use four-factor prothrombin complex concentrate.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, pp. 4693–4694, sections 14.3.1.2–14.3.1.3 and Table 11, PDF pp. 59–60."
       }
     ],
     "content_changed": true
@@ -704993,7 +704992,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The exam interval for asymptomatic moderate stenosis is echocardiography every 1 to 2 years. European guidance favors at least annual reassessment of moderate degenerative stenosis, especially with significant calcification.**\n\n**A. Her valve warrants referral for replacement at this stage.** Even without symptoms, a peak velocity of at least 5 m/s could support intervention in a low-risk surgical candidate.\n**B. Her valve warrants supervised exercise testing at this stage.** Testing can uncover symptoms in apparently asymptomatic severe stenosis. Her area of 1.3 cm² is above the severe range below 1.0 cm².\n**C. Her valve warrants repeat echocardiography in 1 to 2 years.** Her mean gradient of 30 mm Hg falls in the moderate range of 25 to 40. Report angina, fainting or signs of heart failure promptly.\n**D. Her valve warrants repeat echocardiography in 3 to 5 years.** This longer interval fits mild disease with a valve area above 1.5 cm². The corresponding mean gradient is below 25 mm Hg.\n\nTrap: Before recommending replacement because bleeding suggests a valve-related disorder, check the measured severity. The association is strongest with severe obstruction.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, PDF p. 37, follow-up of aortic stenosis.",
+    "explanation": "**The exam interval for asymptomatic moderate stenosis is echocardiography every 1 to 2 years. European guidance favors at least annual reassessment of moderate degenerative stenosis, especially with significant calcification.**\n\n**A. Her valve warrants referral for replacement at this stage.** Her valve area of 1.3 cm² and gradient of 30 mm Hg are moderate, so her bleeding alone is no reason to replace the valve. A moderate stenosis is replaced during another heart operation.\n**B. Her valve warrants supervised exercise testing at this stage.** Testing can uncover symptoms in apparently asymptomatic severe stenosis. Her area of 1.3 cm² is above the severe range below 1.0 cm².\n**C. Her valve warrants repeat echocardiography in 1 to 2 years.** Her mean gradient of 30 mm Hg falls in the moderate range of 25 to 40. Report angina, fainting or signs of heart failure promptly.\n**D. Her valve warrants repeat echocardiography in 3 to 5 years.** This longer interval fits mild disease with a valve area above 1.5 cm². The corresponding mean gradient is below 25 mm Hg.\n\nTrap: Before recommending replacement because bleeding suggests a valve-related disorder, check the measured severity. The association is strongest with severe obstruction.\n\nReference · Hazzard 8e, Ch. 75, pp. 1150–1152. ESC/EACTS Guidelines for the management of valvular heart disease, 2025, PDF p. 37, follow-up of aortic stenosis.",
     "ref": "Hazzard 8e, Ch. 75, pp. 1150–1152, Table 75-1",
     "images": [],
     "topic": 52,
@@ -705012,7 +705011,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her valve warrants referral for replacement at this stage.** Even without symptoms, a peak velocity of at least 5 m/s could support intervention in a low-risk surgical candidate."
+          "body": ". Her valve warrants referral for replacement at this stage.** Her valve area of 1.3 cm² and gradient of 30 mm Hg are moderate, so her bleeding alone is no reason to replace the valve. A moderate stenosis is replaced during another heart operation."
         }
       ],
       [
@@ -766468,7 +766467,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Start long-term anticoagulation. In rheumatic mitral stenosis, even brief episodes of atrial fibrillation carry embolic risk.**\n\n**A. Start a beta-blocker.** Slowing the heart rate can ease exertional symptoms by extending diastolic filling time. It does not provide stroke prevention.\n**B. Refer for balloon valvuloplasty.** A valve area of 1.4 cm² is moderate stenosis, and she has no breathlessness. Valvuloplasty would suit symptomatic severe stenosis with favorable valve features and no atrial thrombus.\n**C. Start long-term anticoagulation.** Her monitoring shows paroxysmal atrial fibrillation, which with mitral stenosis warrants anticoagulation. Systemic emboli occur in 20% of patients with mitral stenosis, and age and atrial fibrillation predict them.\n**D. Continue follow-up without new treatment.** Close follow-up for symptoms would suit her if monitoring showed sinus rhythm. The recorded atrial fibrillation now calls for treatment.\n\nTrap: Continuing follow-up alone overlooks what the monitor detected. Her ability to garden comfortably tells you little about embolic risk.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157",
+    "explanation": "**Start long-term anticoagulation. In rheumatic mitral stenosis, even brief episodes of atrial fibrillation carry embolic risk.**\n\n**A. Start a beta-blocker.** Slowing the heart rate can ease exertional symptoms by extending diastolic filling time. It does not provide stroke prevention.\n**B. Refer for balloon valvuloplasty.** By the exam's limits a valve area of 1.4 cm² is moderate, and she has no breathlessness. Today 1.5 cm² or less counts as severe, and brief atrial fibrillation is a reason to consider the balloon if the valve suits, but she needs the anticoagulant in either case.\n**C. Start long-term anticoagulation.** Emboli occur in 20% of patients with mitral stenosis, and age and atrial fibrillation predict them. The drug is warfarin, because direct oral anticoagulants are avoided when the valve area is 2.0 cm² or less.\n**D. Continue follow-up without new treatment.** Close follow-up for symptoms would suit her if monitoring showed sinus rhythm. The recorded atrial fibrillation now calls for treatment.\n\nTrap: Continuing follow-up alone overlooks what the monitor detected. Her ability to garden comfortably tells you little about embolic risk.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157. European valvular heart disease guidelines 2025, PDF pp. 46 and 48, section 10.2 and Recommendation Table 8.",
     "ref": "Hazzard 8e, Ch. 75, pp. 1156–1157",
     "images": [],
     "topic": 17,
@@ -766494,14 +766493,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer for balloon valvuloplasty.** A valve area of 1.4 cm² is moderate stenosis, and she has no breathlessness. Valvuloplasty would suit symptomatic severe stenosis with favorable valve features and no atrial thrombus."
+          "body": ". Refer for balloon valvuloplasty.** By the exam's limits a valve area of 1.4 cm² is moderate, and she has no breathlessness. Today 1.5 cm² or less counts as severe, and brief atrial fibrillation is a reason to consider the balloon if the valve suits, but she needs the anticoagulant in either case."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start long-term anticoagulation.** Her monitoring shows paroxysmal atrial fibrillation, which with mitral stenosis warrants anticoagulation. Systemic emboli occur in 20% of patients with mitral stenosis, and age and atrial fibrillation predict them."
+          "body": ". Start long-term anticoagulation.** Emboli occur in 20% of patients with mitral stenosis, and age and atrial fibrillation predict them. The drug is warfarin, because direct oral anticoagulants are avoided when the valve area is 2.0 cm² or less."
         }
       ],
       [
@@ -766537,7 +766536,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing follow-up alone overlooks what the monitor detected. Her ability to garden comfortably tells you little about embolic risk.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157"
+        "text": "\nTrap: Continuing follow-up alone overlooks what the monitor detected. Her ability to garden comfortably tells you little about embolic risk.\n\nReference · Hazzard 8e, Ch. 75, pp. 1156–1157. European valvular heart disease guidelines 2025, PDF pp. 46 and 48, section 10.2 and Recommendation Table 8."
       }
     ],
     "he": {
