@@ -414,7 +414,9 @@ window.HazzardDrugs = (() => {
       if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.displayName,entry.class].join(' ')),true)){
         const aliases=entry.displayName===entry.name?entry.aliases:[entry.name,...entry.aliases];
         const exact=aliases.find(name=>HazzardSearchTerms.normalize(name)===query.text);
-        const matched=exact?[exact]:aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
+        const found=exact?[exact]:aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
+        // One brand stands in the register once per strength: the bare name says it, at most three of them.
+        const matched=found.filter(name=>!found.some(other=>other!==name&&name.startsWith(other))).slice(0,3);
         if(matched.length){
           const label=el('small','Matched name: ','drug-brand-match');
           label.append(el('bdi',matched.join(' · ')));summary.append(label);
