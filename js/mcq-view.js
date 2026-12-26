@@ -1310,7 +1310,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         actions.querySelector('[data-mcq="next"]').disabled=nextDisabled;
         // Leave the stem, images, notes and navigation in place when the
         // selected option and its feedback are the only changed content.
-        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time'))node.remove();
+        for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .answer-strip,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time'))node.remove();
         content.querySelector('.mcq-options').insertAdjacentHTML('afterend',answerFeedback);
         if(!topicWaits)content.querySelector('.mcq-topic-label [data-waits]')?.removeAttribute('data-waits');
       }else{
