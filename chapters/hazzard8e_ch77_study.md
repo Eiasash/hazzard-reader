@@ -175,6 +175,8 @@ A block that gets worse on exercise lies below the node.
 
 **Exam:** half a year after an infarction, NYHA III and 35% is right. Two weeks after an infarction or 1 month after a bypass is too early.
 
+**Now, as long as nothing has happened:** first give 3 months of the best drugs<span class="study-source-link"> (ESC, 2026)</span>.
+
 **After an event** the ejection fraction does not matter: a survived cardiac arrest without a cause that can be removed, a sustained ventricular tachycardia in a diseased heart, or a faint with a tachycardia that can be started in the laboratory.
 
 **Now:** first give 3 months of the best drugs, and only when he is likely to live more than 1 year in good function<span class="study-source-link"> (ESC, 2026)</span>. Age alone does not forbid it. It prevents more deaths than rhythm drugs do.
