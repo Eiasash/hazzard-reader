@@ -109684,12 +109684,6 @@
       "firstSix": "Of note suvorexant is the only",
       "sha256": "22485f9056b3894593d7033cb880ffeb4ad911fc8cfe8545f790c04112a389ca"
     },
-    "study/44s/sentence/a5441b1f481dd79dd575@a5441b1f481dd79dd575531318992a7df7cb17471b7d1c5dc456a5bfefb6b385": {
-      "source": "Hazzard 8e",
-      "locator": "p. 655",
-      "firstSix": "Avoiding benzodiazepines is generally preferable in",
-      "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
-    },
     "study/44s/sentence/ce2b4b9b1f8d14643b08@ce2b4b9b1f8d14643b083dacff51aab23bdbb82f55177716fbc40eb720e677bd": {
       "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
       "locator": "section: indications_and_usage",
@@ -160170,12 +160164,6 @@
       "firstSix": "2026",
       "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab"
     },
-    "study/44s/row/1989de406c9c449cefeb@a4619e8f6625b175eebb0656184d7c40f964c78835a3156cedaaa64333b0438d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 652",
-      "firstSix": "Estimates of augmentation on the long-acting",
-      "sha256": "0894408121987ebff4a138ad556f7ac3cd52bb099609f0110ebe15f1974a88ae"
-    },
     "study/44s/sentence/327ce2db488c93893ae8@327ce2db488c93893ae8fc4052858b7a368e32676c8561f402ade79d01896ee9": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 5",
@@ -160223,12 +160211,6 @@
       "locator": "p. 649",
       "firstSix": "Overall these studies have found that",
       "sha256": "0947eb66e34bb34f618c23a7befaedb062d2bf8caf47236d5af65822529d6849"
-    },
-    "study/44s/row/1989de406c9c449cefeb@3e50f324e5e59a12cdab55302b31250343e9984b3615b2af602301a672ad5b55": {
-      "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 3 Ascending Dosage Schedule of",
-      "sha256": "b5113f724c7ac1a14ed8d8baf86ec32382f56977658d72eb0cb4259f9f1434dd"
     },
     "study/44s/row/a37ad65484cba668fed9@3e23666511b95cbb0eac15fa2aaf81ebef86769fb0b58cff5b21e2cb5e88a63f": {
       "source": "Hazzard 8e",
@@ -160356,12 +160338,6 @@
       "firstSix": "However these devices are not validated",
       "sha256": "4d3cbde5e25eb50d818dd9139f6b95bf15c06d7a75ba9bc82f0fc01539a4423d"
     },
-    "study/44s/row/1989de406c9c449cefeb@3ab3b70b9d7f8e63fcbdee251bc826ed9f9f00e839821f57961a6b6253ae7004": {
-      "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Table 3 Ascending Dosage Schedule of",
-      "sha256": "b5113f724c7ac1a14ed8d8baf86ec32382f56977658d72eb0cb4259f9f1434dd"
-    },
     "study/44s/sentence/542d2e4709f1149ae420@542d2e4709f1149ae42090d275c0063eddaf230df84998fde89849225b9c52d0": {
       "source": "Hazzard 8e",
       "locator": "p. 651",
@@ -160403,12 +160379,6 @@
       "locator": "PDF p. 23",
       "firstSix": "מקצרות מעט את הזמן שלוקח לה",
       "sha256": "6554219ba0a768a14cbe38dd43d897f40d1eaa192198a8a5534378a76864e226"
-    },
-    "study/44s/row/1989de406c9c449cefeb@9031d9b3182cb737a92796a0f287637f96e6093a89cfcb09e1e353ffc83903a5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Sinemet 0.25 4 mg 0.125 2",
-      "sha256": "b2be871c6e2d2560e2f2464ca735cc7a68d89ac6b9bdbdc7dd63ca93169a2f2c"
     },
     "study/44s/row/69a28ad4bc843a54146a@ca44f0652b1aae79dd34730ae317fddc1b93beecec29fd3916bd6dd0069e896c": {
       "source": "Hazzard 8e",
@@ -464676,99 +464646,11 @@
         }
       ]
     },
-    "study/44s/sentence/4a74a0da400d542c3812@4a74a0da400d542c38124513a6b9dfeae9c019744f10ea524de8473bff2d155a": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
-      "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08",
-      "also": [
-        {
-          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
-          "locator": "section: Zopiclone",
-          "firstSix": "Mechanism of action It is a",
-          "sha256": "e0387982dcdb4e53c1a5a49fd836525efc25d59303cc63daf495549190763fb0"
-        }
-      ]
-    },
-    "study/44s/sentence/cf525f8d3d3e992816b3@cf525f8d3d3e992816b3eb52cd667dbde4a1060a92d07c907bbbb7b7a3c9788f": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "בת65 מתלוננת על הפרעות בשינה",
-      "sha256": "b1a53731fbde56f243d0cc732bbc3ce61a18ba13dad3517166599174caed6848",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "במהלך השינה צועקת ומרביצה לבן זוגה",
-          "sha256": "60a9f897c68e778fa6dcf69757a7c577974c5ef41deb79cb35d6403508a90087"
-        },
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "בבוקר אינה זוכרת את שאירע",
-          "sha256": "1667e57a2a7188b91e065b2f5b0312d1a4ce9db0cf396d475178a23a20e71d85"
-        }
-      ]
-    },
-    "study/44s/sentence/cbe717a23c1a8c310362@cbe717a23c1a8c310362a82fb322877e2d423d95a0caa2d34aafc334517e663c": {
-      "source": "subspecialty/2022_paper.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "מטופלת ב ENALAPRIL אנלדקס BISOPROLOL קרדילוקVALSARTAN",
-      "sha256": "fa596fbeb71ce28603449d3bf7cf035e810035f30b033963584320255aefe9b0",
-      "also": [
-        {
-          "source": "subspecialty/2022_paper.pdf",
-          "locator": "PDF p. 6",
-          "firstSix": "מתלוננת על נדודי שינה בחודשים האחרונים",
-          "sha256": "6557660402859e16bb2ab13eb63bcd3bdef7fa281c57c5d1bfac993d59ee9a9b"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 658",
-          "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
-          "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3"
-        }
-      ]
-    },
     "study/44s/sentence/343c942362405d4f7fce@343c942362405d4f7fce5da513f2cebafb42642050a51bcdf439a3b98f7994a1": {
       "source": "Hazzard 8e",
       "locator": "p. 650",
       "firstSix": "Randomized trials found promising results in",
       "sha256": "d21a4934e54ab45b50b3dd8736f5646f55c46270d97f184ccc97fcb3a6166f8a"
-    },
-    "study/44s/sentence/9a8638ec9f1f9f5ffd5f@9a8638ec9f1f9f5ffd5f5f20575ccc469bf115af5e9f249247bf4f0e31461da8": {
-      "source": "basic/2024-05/questions.pdf",
-      "locator": "PDF p. 31",
-      "firstSix": "ניסה טיפול ב CPAP שהופסק אחרי",
-      "sha256": "3950d2cad65cb67908fa5aee191b0c7d4e11dd75f215f73e354844676b4385fa",
-      "also": [
-        {
-          "source": "basic/2024-05/questions.pdf",
-          "locator": "PDF p. 31",
-          "firstSix": "בן78 ברקע יתר לחץ דם דיכאון",
-          "sha256": "ef636d809a62d7537de7504a627d940cf72d7fe3ef84fd8f293ec2b7abfc7cc5"
-        },
-        {
-          "source": "basic/2024-05/key_after_appeal.pdf",
-          "locator": "PDF p. 3",
-          "firstSix": "103א ד",
-          "sha256": "80a07fc6f6056833a480b5b8318e0737041f0ed4f45e1f294edf340abb6b8aeb"
-        }
-      ]
-    },
-    "study/44s/sentence/cf3abae96ca752a15ca2@cf3abae96ca752a15ca2dec63ae1808cb16151e767c28d62173bcbcd0117fee8": {
-      "source": "subspecialty/2023_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "מה נחשב לשינוי נורמלי בשינה בגיל",
-      "sha256": "a2baff1e1792085128413b63dad4bfa9210cde84b1ce513f580b5ca27e254f08",
-      "also": [
-        {
-          "source": "subspecialty/2023_paper.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "שכיחות מוגברת שלVIVID DREAMS",
-          "sha256": "52198dfedd22c7db2e834b690cfd9ffbbf4d4bc9c691c3e781b4b9789e95c5d3"
-        }
-      ]
     },
     "study/44s/row/98125461f7e4ad791261@83da21961d58c864b62255ceb86ec383ed14552a6a5a6f19d406caf81658eccf": {
       "source": "Hazzard 8e",
@@ -464787,46 +464669,6 @@
           "locator": "p. 649",
           "firstSix": "Safety concerns of ASV in heart",
           "sha256": "2c3e4b5cc9336a43145c35e83adaf099a9c42637bdd41159e371a85191041080"
-        }
-      ]
-    },
-    "study/44s/sentence/dd7c50b8acc53b3aba1b@dd7c50b8acc53b3aba1b3146aa765d550554a5028defc8a8ff2613e92f6c6eed": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "הפסקת טיפול ב BUPROPION WELLBUTRIN 36",
-      "sha256": "81050a032efdcb3c8a87597f30a7448bae7e00bbea5690a48dfbc3c42b5e36cf"
-    },
-    "study/44s/sentence/9d396792521cee555b65@9d396792521cee555b65ed2f2e6f1e6cd7df6e118cc47d422b96e74ac46b3b83": {
-      "source": "subspecialty/2026_paper.pdf",
-      "locator": "PDF p. 27",
-      "firstSix": "מה הטיפול הראשוני המומלץ א",
-      "sha256": "71487680bcdeb253ccbd50b54c8a78883baa70485f81ff17ac460507a4d87f4b",
-      "also": [
-        {
-          "source": "subspecialty/2026_paper.pdf",
-          "locator": "PDF p. 27",
-          "firstSix": "חשיפה לאור בשעות היום ד",
-          "sha256": "ead73ad801743cd42a99a83828a7fa30ee21daac67e1eda34771f0f3f3c4577c"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 663",
-          "firstSix": "Ensure that patient environment is brightly",
-          "sha256": "d4838091b3557a87e2a68096a5ffb0664e3d0c2b3eed4a82a2779a9e403df296"
-        }
-      ]
-    },
-    "study/44s/sentence/77451095de340384a2a5@77451095de340384a2a52f260eaf51bccd34677bd270892dd9a36033c797f45a": {
-      "source": "subspecialty/2021_paper.pdf",
-      "locator": "PDF p. 21",
-      "firstSix": "מדווח שאינו נוחר במשך היום נותן",
-      "sha256": "c49a31fd049d7cfa11898fd2343a70904e6c30d9ec8d1747029e33cba6baa423",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 21",
-          "firstSix": "החלפתTOLTERODINE DETRUSITOL בחסם מוסקריני אחר כגוןSOLIFENACIN",
-          "sha256": "21fe67b2188d092849466fc9787bbcae4118d4ea9f1c9162cac8c55fcf4db5a9"
         }
       ]
     },
@@ -465410,20 +465252,6 @@
         }
       ]
     },
-    "study/44s/row/ec0a77d2d794260cc824@283de51fab7a5c991b090562522913a8cf18ce469821c24cc4d766ca97240db8": {
-      "source": "subspecialty/2024a_paper.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "איזו מהתרופות הבאות לא מתאימה להתחלת",
-      "sha256": "846e58704fbd9981feb54e105e96b7dcc1fc0c28ddf60c41e1f5a71851054daa",
-      "also": [
-        {
-          "source": "subspecialty/2024a_paper.pdf",
-          "locator": "PDF p. 29",
-          "firstSix": "MAGNESIUM 95",
-          "sha256": "0bdf25da297888cf46fb2200604e91d02038d4d412182e8e6f6275a0be3e8d4b"
-        }
-      ]
-    },
     "study/44s/sentence/9f89923fe17e1493e9b0@9f89923fe17e1493e9b05ba5d8b871bfdb3cc6cdba191a3a55b722ea0fa90893": {
       "source": "Hazzard 8e",
       "locator": "p. 643",
@@ -465747,20 +465575,6 @@
       "locator": "section: Magnesium",
       "firstSix": "Consequently RLS should not be treated",
       "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33"
-    },
-    "study/44s/row/ec0a77d2d794260cc824@7db45ad23e5c1255acaa040f6783c97f209aaf2e2aada7303d82eb191409289d": {
-      "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
-      "locator": "section: Magnesium",
-      "firstSix": "Consequently RLS should not be treated",
-      "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33",
-      "also": [
-        {
-          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
-          "locator": "section: Magnesium",
-          "firstSix": "Oral magnesium administration is often anecdotally",
-          "sha256": "a00f6b7e22b8ee9038082955ac58553aa3775a88926f09807a59aa915d86db28"
-        }
-      ]
     },
     "study/44s/sentence/5e887b6603a534bc2a73@5e887b6603a534bc2a73a140e178d6ae7c8cf1205a13e93dacadccb0af4c28d4": {
       "source": "Hazzard 8e",
@@ -466644,40 +466458,6 @@
         }
       ]
     },
-    "study/44s/sentence/751cbffde8f01697172d@751cbffde8f01697172d0205f2ba790e1c1a7df90786e04edcb1558a62136cde": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "Zolpidem Stilnox ד",
-      "sha256": "89036a7b7183ed09eff8ab579d575c5644fde6f6d158ce51c7e5e3b84ce9dce7",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "Zopiclone Nocturno 57",
-          "sha256": "fd2a2e82d7ebcbbfaf5e2545d86f9611ba4866ec2a3c803eff95c3695401495f"
-        },
-        {
-          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
-          "locator": "section: Selective Benzodiazepine Receptor Agonists (Z-drugs)",
-          "firstSix": "Selective BZD receptor agonists marketed so",
-          "sha256": "8957b9b4d4ab7ed14220823dd88c47c292ccf5ebdec1176715a45c8ee934d446"
-        }
-      ]
-    },
-    "study/44s/sentence/833d60cec044357ecfb0@833d60cec044357ecfb029a50437c45ed6e68fbdda282424ca0c6e92a321e4f6": {
-      "source": "subspecialty/2025_paper.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "טיפול ב OXAZEPAM VABEN ד",
-      "sha256": "86cad205c8196b57f5201d01245889f3fe83990a176d218f0a27b0126eb972e4",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 14",
-          "firstSix": "Brotizolam Bondormin ב",
-          "sha256": "0337f21f7a5db01e12cef03522c6fd116a5a554cb3b0de9a2436685edf391c29"
-        }
-      ]
-    },
     "study/44s/sentence/9b862bcc24c502a0049d@9b862bcc24c502a0049d48cbb42b3ecb4f4032e74eb2f9396e1f945721897866": {
       "source": "Hazzard 8e",
       "locator": "p. 655",
@@ -466811,26 +466591,6 @@
       "locator": "PDF p. 68",
       "firstSix": "The use of adaptive servo-ventilation ASV",
       "sha256": "c705cfb008f941ff9829c39d73fe75fba8f32ba316d5f0d52beeda03fdefda91"
-    },
-    "study/44s/sentence/f969bfafe377ea76bdf7@f969bfafe377ea76bdf74a96f52ff1c6e4fb96ae3e1c4826c918fd381756a08b": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "מצב זה יכול להקדים הופעה של",
-      "sha256": "b240b86fa10475327c5b2749f930a1998d77b59304c49f34e4dac9bd53b600b2",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 654",
-          "firstSix": "Often RBD is the first manifestation",
-          "sha256": "1e44699a180ad5b75920f33d3985d428af799dadbaa655716af962b613ca317f"
-        },
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 218",
-          "firstSix": "The patient or the bed partner",
-          "sha256": "9cfd66ec683a4f6511ff877f143d749657450b89c2c8170a23771833245f0374"
-        }
-      ]
     },
     "study/44s/sentence/3c8fe78d0ce0d97214c3@3c8fe78d0ce0d97214c3e16a2acbf701d0a21b074462c8456c665ba17ac5f68b": {
       "source": "Hazzard 8e",
@@ -467491,6 +467251,356 @@
       "locator": "p. 652",
       "firstSix": "Evaluation The diagnosis of RLS can",
       "sha256": "35fd7ffc117ad13a873d8de38a64b2820bf5e9deb2689c63e8c100ef62068025"
+    },
+    "study/44s/sentence/2582e49e9fe98ff57c1e@2582e49e9fe98ff57c1e41bf6ed42638e8506fd05a027b68817a2e2a5916f23b": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Patients should be asked about any",
+      "sha256": "c6ab1800618c6727df5003a58952790ba785f47711cdc7b83bcaa08886a2d01d"
+    },
+    "study/44s/row/ac92fc0b59b29d5be37b@a4619e8f6625b175eebb0656184d7c40f964c78835a3156cedaaa64333b0438d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Estimates of augmentation on the long-acting",
+      "sha256": "0894408121987ebff4a138ad556f7ac3cd52bb099609f0110ebe15f1974a88ae"
+    },
+    "study/44s/sentence/451c5219099b45ed2b3a@451c5219099b45ed2b3a9b955746471f29b600b992e753fc55b438aa6f8a2037": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Given that many commonly prescribed medications",
+      "sha256": "7b35b5057b4b279d70c0df2c52b2c90cb600bc448e676f2f3117b020eb99ee44",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Evaluation for sleep apnea should also",
+          "sha256": "0dc41ea9a33a152e1de119fa98d199d6898d170a5a05c3d23d9dbc256bd40892"
+        }
+      ]
+    },
+    "study/44s/sentence/7b897db7cd59250e7a39@7b897db7cd59250e7a399a082c2432c695de28211e767f1de7f3a47f33a76ea0": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Melatonin Circadin ג",
+      "sha256": "4fc85d97af13ef4dcb948688f8d9ae3cf14d495fb47f5cafafe6de8bceb2fe53",
+      "also": [
+        {
+          "source": "subspecialty/2025_paper.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "טיפול ב MELATONIN CIRCADIN ג",
+          "sha256": "6901d0461bdc36f14f33edeff3b392a9d96457a26d0538133dea32f88e8498fe"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 655",
+          "firstSix": "Avoiding benzodiazepines is generally preferable in",
+          "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9"
+        }
+      ]
+    },
+    "study/44s/row/ac92fc0b59b29d5be37b@3e50f324e5e59a12cdab55302b31250343e9984b3615b2af602301a672ad5b55": {
+      "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 3 Ascending Dosage Schedule of",
+      "sha256": "b5113f724c7ac1a14ed8d8baf86ec32382f56977658d72eb0cb4259f9f1434dd"
+    },
+    "study/44s/sentence/d0843cbfbc792061f336@d0843cbfbc792061f336953e4839b7e28ec17c7b934cf43f286d455ec89e48a8": {
+      "source": "subspecialty/2020_paper.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "מתעניין לגבי אפשרות לשימוש בתרופות ממשפחתNon",
+      "sha256": "09b400f9fe74441f3c782d3dba6332ce42ac2137042fb13067ec6dc4372f4d8f",
+      "also": [
+        {
+          "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+          "locator": "section: TABLE 2",
+          "firstSix": "Avoid Moderate Strong Nonbenzodiazepine benzodiazepine receptor",
+          "sha256": "e802b8a0a240751a81c9c542cb54c687c52365ad017ad92967c92d5f7ef90e08"
+        },
+        {
+          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
+          "locator": "section: Zopiclone",
+          "firstSix": "Mechanism of action It is a",
+          "sha256": "e0387982dcdb4e53c1a5a49fd836525efc25d59303cc63daf495549190763fb0"
+        }
+      ]
+    },
+    "study/44s/sentence/fb07031078c3b73bfd6c@fb07031078c3b73bfd6c6035cfa0b7758441e1f8bafd2e66ef23987a3f34fa7c": {
+      "source": "basic/2024-05/questions.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "ניסה טיפול ב CPAP שהופסק אחרי",
+      "sha256": "3950d2cad65cb67908fa5aee191b0c7d4e11dd75f215f73e354844676b4385fa",
+      "also": [
+        {
+          "source": "basic/2024-05/questions.pdf",
+          "locator": "PDF p. 31",
+          "firstSix": "בן78 ברקע יתר לחץ דם דיכאון",
+          "sha256": "ef636d809a62d7537de7504a627d940cf72d7fe3ef84fd8f293ec2b7abfc7cc5"
+        },
+        {
+          "source": "basic/2024-05/key_after_appeal.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "103א ד",
+          "sha256": "80a07fc6f6056833a480b5b8318e0737041f0ed4f45e1f294edf340abb6b8aeb"
+        }
+      ]
+    },
+    "study/44s/sentence/0ab5cd2cfb8acc8a28bf@0ab5cd2cfb8acc8a28bf0117091b60c6dfd343281ef7f31310b5176bca6213f4": {
+      "source": "subspecialty/2021_paper.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "מדווח שאינו נוחר במשך היום נותן",
+      "sha256": "c49a31fd049d7cfa11898fd2343a70904e6c30d9ec8d1747029e33cba6baa423",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "החלפתTOLTERODINE DETRUSITOL בחסם מוסקריני אחר כגוןSOLIFENACIN",
+          "sha256": "21fe67b2188d092849466fc9787bbcae4118d4ea9f1c9162cac8c55fcf4db5a9"
+        },
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 21",
+          "firstSix": "הפנייה לבדיקת שינה ד.להמליץ על שימוש",
+          "sha256": "3e8392e865b2cd85524d11956817cc3be2052d72b4004c11c3231a84cf618f9a"
+        }
+      ]
+    },
+    "study/44s/sentence/9e361369aa232771647e@9e361369aa232771647e71ba9b0de96a31a58a8a1f7fd965a838ab0974b7bee8": {
+      "source": "subspecialty/2022_paper.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מטופלת ב ENALAPRIL אנלדקס BISOPROLOL קרדילוקVALSARTAN",
+      "sha256": "fa596fbeb71ce28603449d3bf7cf035e810035f30b033963584320255aefe9b0",
+      "also": [
+        {
+          "source": "subspecialty/2022_paper.pdf",
+          "locator": "PDF p. 6",
+          "firstSix": "מתלוננת על נדודי שינה בחודשים האחרונים",
+          "sha256": "6557660402859e16bb2ab13eb63bcd3bdef7fa281c57c5d1bfac993d59ee9a9b"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 658",
+          "firstSix": "TABLE 44-3 EFFECT OF COMMON DRUGS",
+          "sha256": "dbe59ee4db5579ee3ea65308d70f45159700bcbe1937c03f4f1af71aefb8fae3"
+        }
+      ]
+    },
+    "study/44s/sentence/2b72dbe38d046a7507ac@2b72dbe38d046a7507aceb1578beda2071490b4cbf83f688116b1b4e3deec12b": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "מה נחשב לשינוי נורמלי בשינה בגיל",
+      "sha256": "a2baff1e1792085128413b63dad4bfa9210cde84b1ce513f580b5ca27e254f08",
+      "also": [
+        {
+          "source": "subspecialty/2023_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "שכיחות מוגברת שלVIVID DREAMS",
+          "sha256": "52198dfedd22c7db2e834b690cfd9ffbbf4d4bc9c691c3e781b4b9789e95c5d3"
+        }
+      ]
+    },
+    "study/44s/sentence/dc82799d4dcdccf2f8df@dc82799d4dcdccf2f8dfdcb2725dd027c818c276a4dde72a32e3f526c9492e73": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "הפסקת טיפול ב BUPROPION WELLBUTRIN 36",
+      "sha256": "81050a032efdcb3c8a87597f30a7448bae7e00bbea5690a48dfbc3c42b5e36cf"
+    },
+    "study/44s/sentence/a0c3188793318ba6937c@a0c3188793318ba6937ccbacd732176dd3c75b56b03cfb39557219d3aa5e074d": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "בת65 מתלוננת על הפרעות בשינה",
+      "sha256": "b1a53731fbde56f243d0cc732bbc3ce61a18ba13dad3517166599174caed6848",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "במהלך השינה צועקת ומרביצה לבן זוגה",
+          "sha256": "60a9f897c68e778fa6dcf69757a7c577974c5ef41deb79cb35d6403508a90087"
+        },
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "מצב זה יכול להקדים הופעה של",
+          "sha256": "b240b86fa10475327c5b2749f930a1998d77b59304c49f34e4dac9bd53b600b2"
+        }
+      ]
+    },
+    "study/44s/sentence/f606d30f1d66bf5ab8e3@f606d30f1d66bf5ab8e3ac55c7d49567723563c697137fd7ddc942ea0159209c": {
+      "source": "subspecialty/2026_paper.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "מה הטיפול הראשוני המומלץ א",
+      "sha256": "71487680bcdeb253ccbd50b54c8a78883baa70485f81ff17ac460507a4d87f4b",
+      "also": [
+        {
+          "source": "subspecialty/2026_paper.pdf",
+          "locator": "PDF p. 27",
+          "firstSix": "חשיפה לאור בשעות היום ד",
+          "sha256": "ead73ad801743cd42a99a83828a7fa30ee21daac67e1eda34771f0f3f3c4577c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 663",
+          "firstSix": "Ensure that patient environment is brightly",
+          "sha256": "d4838091b3557a87e2a68096a5ffb0664e3d0c2b3eed4a82a2779a9e403df296"
+        }
+      ]
+    },
+    "study/44s/sentence/db87687053541a3efa30@db87687053541a3efa302f4b6a06251bea50faf667980b0fb9397f7531eaf09f": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "In cases where DEB has resulted",
+      "sha256": "3aa21d083037e5b6337bd6a4f2ea244bf7d71e46eb1305a1b83156cfef75ff4e",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Additionally because RBD is associated with",
+          "sha256": "5777e60b82f112efef861d98ae2b67b7cd21f660d874a59b1330147d4d60616d"
+        }
+      ]
+    },
+    "study/44s/sentence/fcd4273c800e1f4189a1@fcd4273c800e1f4189a1ac66412c34fa13f08c5c9a8d5b87003ff6649403803a": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Nausea mood swings and enuresis were",
+      "sha256": "4fc5ddcb01b7a0fe622b50dc9a0d61b6bdf98bf993cee3d9c37499576908cfbb",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Confusion and palpitations were reported in",
+          "sha256": "8d471f344484da7ec8373b11266e1bfdc9ac832293d773860d47bbe5303e96d7"
+        }
+      ]
+    },
+    "study/44s/row/63de7088769225ea74e5@75aa000e3be9a7797eaf96b8fa3c6c48b9a148ec2592e16399224fd344f283a1": {
+      "source": "subspecialty/2024a_paper.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "איזו מהתרופות הבאות לא מתאימה להתחלת",
+      "sha256": "846e58704fbd9981feb54e105e96b7dcc1fc0c28ddf60c41e1f5a71851054daa",
+      "also": [
+        {
+          "source": "subspecialty/2024a_paper.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "MAGNESIUM 95",
+          "sha256": "0bdf25da297888cf46fb2200604e91d02038d4d412182e8e6f6275a0be3e8d4b"
+        }
+      ]
+    },
+    "study/44s/sentence/a5058ab21a318d0dccbc@a5058ab21a318d0dccbcaf348ea09ffdcce3499ff96d56a1616907c37aa12720": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Sodium oxybate may cause the appearance",
+      "sha256": "37a8900bbd746d9c0de54f914d27e7b5673fab5a9fae6175ebd439ce2c3f1add"
+    },
+    "study/44s/sentence/5f335e044831bdde1dd8@5f335e044831bdde1dd83d179ccf6a1ae40d6697665c2eff724e8db07be16776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 660",
+      "firstSix": "Lemborexant 5 5 10 17 19",
+      "sha256": "399b18917b980a72486174a5d0280634c04395b3a78d8a983c3fb9723425628d"
+    },
+    "study/44s/row/63de7088769225ea74e5@7db45ad23e5c1255acaa040f6783c97f209aaf2e2aada7303d82eb191409289d": {
+      "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+      "locator": "section: Magnesium",
+      "firstSix": "Consequently RLS should not be treated",
+      "sha256": "77ff8eff08e17e47906b82d881296fc207abdfc1f296ef3197955578529d2f33",
+      "also": [
+        {
+          "source": "guidelines/PMC11539677-DGN-2024-restless-legs-syndrome-guidelines.xml",
+          "locator": "section: Magnesium",
+          "firstSix": "Oral magnesium administration is often anecdotally",
+          "sha256": "a00f6b7e22b8ee9038082955ac58553aa3775a88926f09807a59aa915d86db28"
+        }
+      ]
+    },
+    "study/44s/sentence/d9e73c3c422bbeeb9698@d9e73c3c422bbeeb96981795bd283a17c4a9914f5ecff41746ef8ac5a3a6b34f": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "It is clinically recommended that patients",
+      "sha256": "ee5436d6158effa6faf68bcae863c11eec65be26626c433e2f660970cac1bca4"
+    },
+    "study/44s/sentence/5cc31dd23dbb6c0c3627@5cc31dd23dbb6c0c3627771ad60362af86e8d92f2527769871d70aeb06cebb39": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "123 Methadone is commonly prescribed for",
+      "sha256": "06614a0868eee22bf652f5e3800d3b174933c9d1bdc29e1bec3bbe507891bfbe"
+    },
+    "study/44s/sentence/457b50e0fcdf23265fab@457b50e0fcdf23265fab5b5c6112e6d2c5c4ca8e46cd18b8919b17bc38fc60af": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Once augmented symptoms are better controlled",
+      "sha256": "ed2770489a0b9ba200919e70791d98898ca16ebd49c74682901748e1bb845a6e"
+    },
+    "study/44s/row/ac92fc0b59b29d5be37b@3ab3b70b9d7f8e63fcbdee251bc826ed9f9f00e839821f57961a6b6253ae7004": {
+      "source": "guidelines/FDA-label-pramipexole-29b639e3-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Table 3 Ascending Dosage Schedule of",
+      "sha256": "b5113f724c7ac1a14ed8d8baf86ec32382f56977658d72eb0cb4259f9f1434dd"
+    },
+    "study/44s/sentence/7fcf004df3277bd281c6@7fcf004df3277bd281c6bb0dc4ed26a8d8b5ca5121d6f203b56f905aba8c82f0": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Zolpidem Stilnox ד",
+      "sha256": "89036a7b7183ed09eff8ab579d575c5644fde6f6d158ce51c7e5e3b84ce9dce7",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Zopiclone Nocturno 57",
+          "sha256": "fd2a2e82d7ebcbbfaf5e2545d86f9611ba4866ec2a3c803eff95c3695401495f"
+        },
+        {
+          "source": "guidelines/PMC10869237-2023-Brazilian-Sleep-Association-insomnia-guidelines-fulltext.xml",
+          "locator": "section: Selective Benzodiazepine Receptor Agonists (Z-drugs)",
+          "firstSix": "Selective BZD receptor agonists marketed so",
+          "sha256": "8957b9b4d4ab7ed14220823dd88c47c292ccf5ebdec1176715a45c8ee934d446"
+        }
+      ]
+    },
+    "study/44s/sentence/50a9942cfc2ece1820b5@50a9942cfc2ece1820b589bb0ceeed844ac91f4bf0faae919fd0b8423f399852": {
+      "source": "subspecialty/2025_paper.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "טיפול ב OXAZEPAM VABEN ד",
+      "sha256": "86cad205c8196b57f5201d01245889f3fe83990a176d218f0a27b0126eb972e4",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 14",
+          "firstSix": "Brotizolam Bondormin ב",
+          "sha256": "0337f21f7a5db01e12cef03522c6fd116a5a554cb3b0de9a2436685edf391c29"
+        }
+      ]
+    },
+    "study/44s/sentence/f1465b419aba130fe28d@f1465b419aba130fe28dc8ffc55641a145b63b5c598b91b5d6897016fa873b44": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "145 Sodium oxybate is a central",
+      "sha256": "353642326974b088448bdd3eeba7c7d6f4592c0cfc6fd3f72d167886c93ef80f"
+    },
+    "study/44s/sentence/399d671cc9b49497d16e@399d671cc9b49497d16e6bcad6b5bd13bd002daf4fc6bcf7d0ded64cadae3d7a": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "A recommended starting dose for methadone",
+      "sha256": "76bf492841daad9671c050c276374a582c53d9f23ed56de0f53ba2051fb47b2c",
+      "also": [
+        {
+          "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Doses can be titrated to effect",
+          "sha256": "9b79409ee820e6834e90dd6231fa3ea44ab34a1b1093bef10f42ec1670432500"
+        }
+      ]
+    },
+    "study/44s/sentence/86430029281b16fba679@86430029281b16fba6792af93b8c1f9c8c0be835ec8ec6bfc912d2c4fce0ae97": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "124 Other concerns about opiate prescribing",
+      "sha256": "59fc749a0977dadd9d9b5f8396b733c9654b4f4975b1968ee248c212d1b41061"
+    },
+    "study/44s/sentence/b2608e4d43a87459def1@b2608e4d43a87459def111c6ee7b59838fbc95c6b0cfca0990a250e6deadcd83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Avoid caffeine alcohol and cigarettes after",
+      "sha256": "f7222d6d27d3f3f0fa2c06978c8a6108f9f04f4ff78e45fc8f066583aee4d199"
     }
   },
   "corrections": {
@@ -499744,7 +499854,7 @@
     },
     "study/44s": {
       "issue": "law-2612/s44/44s",
-      "change": "85bd5c361e9bb1598a703a831ce0605653a607ffaa8a48e0b1b40dc2ff27ed96"
+      "change": "17f375fb584bba1376862f4846e0880e92b67bac51356db59ab92e9e5b927834"
     },
     "study/45s": {
       "issue": "summary2-2612/s45/45s",
