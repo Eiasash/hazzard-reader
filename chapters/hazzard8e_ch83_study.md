@@ -14,26 +14,30 @@ Outcomes are better when the urine is above 400 mL/day. Oliguria is 100 to 400 m
 
 In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common. At home, obstruction and too many drugs are more likely than in hospital.
 
-**Where the injury lies**
+**Before the kidney (prerenal)**
 
-| The patient has | The injury is | Because |
-| :--- | :--- | :--- |
-| Diarrhea, vomiting or bleeding | **Prerenal** | He loses fluid. |
-| Advanced liver disease | **Prerenal** | Albumin is low, so the vessels are underfilled, even with edema. |
-| Malnutrition or nephrotic syndrome | **Prerenal** | Albumin is low here too. |
-| Heart failure | **Prerenal** | Output is low, even with leg and lung edema. |
-| Septic shock | **Prerenal** | Fluid moves out of the effective circulation. |
-| A long seizure or long lie | **Intrinsic** | Muscle releases myoglobin, which injures the tubules. |
-| Acute pyelonephritis | **Intrinsic** | The kidney itself is infected. |
-| Hemolytic-uremic syndrome | **Intrinsic** | It injures the small renal vessels. |
-| Hypercalcemia, for example from calcitriol | **Intrinsic** | The renal vessels constrict. |
-| Myeloma | **Intrinsic** | Its proteins block the tubules. |
-| Large prostate or neuropathic bladder | **Postrenal** | The bladder does not empty. |
-| Fecal impaction | **Postrenal** | It presses on the ureter from outside. |
+- **Diarrhea, vomiting or bleeding:** he loses fluid.
+- **Advanced liver disease:** albumin is low, so the vessels are underfilled, even with edema.
+- **Malnutrition or nephrotic syndrome:** albumin is low here too.
+- **Heart failure:** output is low, even with leg and lung edema.
+- **Septic shock:** fluid moves out of the effective circulation.
+
+**In the kidney (intrinsic)**
+
+- **A long seizure or long lie:** muscle releases myoglobin, which injures the tubules.
+- **Acute pyelonephritis:** the kidney itself is infected.
+- **Hemolytic-uremic syndrome:** it injures the small renal vessels.
+- **Hypercalcemia,** for example from calcitriol: the renal vessels constrict.
+- **Myeloma:** its proteins block the tubules.
+
+**After the kidney (postrenal)**
+
+- **Large prostate or neuropathic bladder:** the bladder does not empty.
+- **Fecal impaction:** it presses on the ureter from outside.
 
 **Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
 
-**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI<span class="study-source-link"> (May 2024)</span>.
+**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI (2024).
 
 **Hepatorenal syndrome** is intrinsic in the book's table, but hard to tell from prerenal injury.
 
@@ -41,19 +45,24 @@ One blocked ureter usually does not raise the creatinine much, unless he had CKD
 
 If the first blood and urine tests are abnormal, consider a kidney ultrasound with Doppler.
 
-**What the urine and ultrasound say**
+**In the urine**
 
-| You find | Think of | What to know |
-| :--- | :--- | :--- |
-| Muddy brown granular casts | ATN | Tubular cells support it. A fractional sodium excretion below 1% does not exclude it. |
-| Bland sediment | Prerenal injury | It reverses quickly once perfusion returns. |
-| Red-cell casts | Glomerulonephritis | Refer to a nephrologist. |
-| White-cell casts | Interstitial nephritis | In older adults, usually from a drug. |
-| Dilated renal pelvis | Ureteral or severe bladder outlet obstruction | Relieve it. |
-| Small kidneys | Long-standing CKD<br>Congenital disease | The damage is old, even without an earlier creatinine. |
-| Large kidneys | Polycystic disease<br>Amyloidosis, infiltration<br>Diabetic or HIV nephropathy | Large kidneys do not exclude chronic disease. |
-| Bright (echogenic) kidneys | CKD<br>Infiltration<br>ATN | Brightness does not prove chronic disease. |
-| Poor blood flow on Doppler | Blocked renal artery or vein<br>Long-standing CKD | Also after a renal infarct. |
+| You find | Think of |
+|---|---|
+| Muddy brown granular casts | **ATN**<br>Tubular cells support it. A fractional sodium excretion below 1% does not exclude it. |
+| Bland sediment | **Prerenal injury**<br>It reverses quickly once perfusion returns. |
+| Red-cell casts | **Glomerulonephritis**<br>Refer to a nephrologist. |
+| White-cell casts | **Interstitial nephritis**<br>In older adults, usually from a drug. |
+
+**On ultrasound**
+
+| You see | Think of |
+|---|---|
+| Dilated renal pelvis | **Ureteral or severe bladder outlet obstruction**<br>Relieve it. |
+| Small kidneys | **Long-standing CKD**, or congenital disease<br>The damage is old, even without an earlier creatinine. |
+| Large kidneys | Polycystic disease, amyloidosis, infiltration, diabetic or HIV nephropathy<br>Large kidneys do not exclude chronic disease. |
+| Bright (echogenic) kidneys | CKD, infiltration or ATN<br>Brightness does not prove chronic disease. |
+| Poor blood flow on Doppler | Blocked renal artery or vein, or long-standing CKD<br>Also after a renal infarct. |
 
 ### Drugs and toxins
 
@@ -127,7 +136,7 @@ Up to 40% of patients with kidney failure itch, and it can spoil their sleep. Th
 - Keep the skin protected and moist. Capsaicin or pramoxine lotion may be added.
 - **Low-dose gabapentin** reduces uremic itch on hemodialysis.
 
-With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited<span class="study-source-link"> (May 2024, June 2026)</span>.
+With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited (2024, 2026).
 
 Intravenous difelikefalin, a kappa-opioid agonist, also reduced itch in trials. Avoid the anticholinergic drugs diphenhydramine and hydroxyzine if at all possible.
 
@@ -169,7 +178,9 @@ Monitor phosphate, 25-hydroxyvitamin D and PTH. If phosphate is high, start with
 | Severe, progressive PTH rise<br>stage 4 or 5, not on dialysis | **Calcitriol** may be used, with great care, if vitamin D supplements fail. In milder disease before dialysis it is not routine<span class="study-source-link"> (KDIGO, 2017)</span>. | High calcium **and** high phosphate. |
 | PTH still high on dialysis<br>phosphate controlled | A **calcimimetic** or parathyroidectomy. | More active vitamin D can raise calcium. |
 
-**Alendronate is contraindicated below an eGFR of 35 mL/min.** **Exam:** giving it for falls on dialysis was wrong<span class="study-source-link"> (June 2025)</span>.
+**Alendronate is contraindicated below an eGFR of 35 mL/min.**
+
+**Exam:** giving it for falls on dialysis was wrong (2025).
 
 ### Joints
 
@@ -252,7 +263,7 @@ There are few absolute contraindications. Some propose to withhold dialysis in:
 
 Separately, unsafe or violent behavior may harm other patients' care.
 
-**Exam:** planning to stop dialysis was a wrong choice in mild dementia, in a patient who walks alone with a walker<span class="study-source-link"> (June 2025)</span>.
+**Exam:** planning to stop dialysis was a wrong choice in mild dementia, in a patient who walks alone with a walker (2025).
 
 ### Access, transplant or conservative care
 
@@ -306,7 +317,7 @@ Edema and high blood pressure occur in both.
 
 **Diabetic nephropathy** is the commonest cause of nephrotic syndrome in the general adult population (United States). Biopsies show other diseases first, because typical diabetes is rarely biopsied.
 
-**Exam:** the commonest cause in older adults is **diabetic nephropathy**, not membranous nephropathy<span class="study-source-link"> (May 2024)</span>.
+**Exam:** the commonest cause in older adults is **diabetic nephropathy**, not membranous nephropathy (2024).
 
 In older adults biopsied for isolated nephrotic syndrome, **membranous nephropathy** leads with 30% to 40%, and minimal change disease follows with about 15%. When the syndrome seems primary, about 10% of biopsies show amyloidosis, most often the primary type.
 
@@ -475,7 +486,7 @@ Raise it to the highest approved dose he tolerates. A creatinine rise of up to *
 
 In type 2 diabetes with CKD, both **SGLT2 inhibitors** and GLP-1 receptor agonists lower kidney risks.
 
-**Exam:** Starting empagliflozin was right in diabetes with albuminuria and an eGFR of 40<span class="study-source-link"> (May 2024)</span>. The book's diabetes chapter calls the class contraindicated below 30, but this chapter recommends it at any stage if tolerated.
+**Exam:** Starting empagliflozin was right in diabetes with albuminuria and an eGFR of 40 (2024). The book's diabetes chapter calls the class contraindicated below 30, but this chapter recommends it at any stage if tolerated.
 
 **Now:** In type 2 diabetes, start at an eGFR of 20 or more and, if he tolerates it, continue until dialysis or transplant<span class="study-source-link"> (ADA, 2027; KDIGO, 2024)</span>. Without diabetes, give it at an eGFR of 20 or more with an ACR of 200 mg/g or more, or with heart failure whatever the albuminuria. With a lower ACR and an eGFR of 20 to 45 the advice is weaker<span class="study-source-link"> (KDIGO, 2024)</span>.
 
