@@ -8142,7 +8142,7 @@
       },
       {
         "title": "Frailty Index and Clinical Frailty Scale",
-        "mnemonic": "By sound: five needs help with finances, six with the shower. Seven is severe yet stable, eight is near the end, and nine is not frail, just terminal.",
+        "mnemonic": "By sound: five needs help with finances, six with the shower. Seven is severe yet stable, eight is near the end, and nine is terminal without severe frailty.",
         "page": "621, 623; Ch. 8 p. 124",
         "groups": [
           {
@@ -8491,7 +8491,9 @@
           {
             "title": "",
             "items": [
-              "Normal aging lengthens sleep latency, increases wake after sleep onset (WASO), lowers sleep efficiency, and reduces deep N3 sleep (especially in men), while rapid eye movement (REM) changes remain unclear."
+              "A longer time to fall asleep and more awakenings at night are normal. Asked in 2023. Again in 2026.",
+              "Unplanned daytime napping suggests comorbidities like depression, pain or nocturia.",
+              "Trap: poor sleep goes with illness more than with age. Look for the cause."
             ]
           }
         ],
@@ -8518,7 +8520,7 @@
           {
             "title": "",
             "items": [
-              "Obstructive sleep apnea (OSA) keeps respiratory effort against a closed airway; central sleep apnea (CSA) loses the effort itself, most often from heart failure (Cheyne-Stokes breathing), stroke, or opioids."
+              "Central sleep apnea comes most often from heart failure, with Cheyne-Stokes breathing. Stroke and opioids also cause it."
             ]
           }
         ],
@@ -8533,8 +8535,9 @@
           {
             "title": "",
             "items": [
-              "Older adults with OSA often lack classic obesity or loud snoring and instead present with nocturia (even refractory to bladder therapy), morning headaches, insomnia, or nocturnal confusion.",
-              "A negative home sleep apnea test never excludes OSA; it suits only high-probability patients without major cardiopulmonary disease, and peripheral arterial tone devices are invalid in atrial fibrillation or on alpha-blockers."
+              "Night urination, morning headache and tiredness call for a sleep study, even without snoring. Asked in 2021.",
+              "Peripheral arterial tone home devices are not valid in atrial fibrillation or on alpha-blockers.",
+              "Trap: a negative home test never excludes obstructive sleep apnea. It is only for a high probability without major heart or lung disease."
             ]
           }
         ],
@@ -8556,7 +8559,8 @@
           {
             "title": "",
             "items": [
-              "Trap: mandibular advancement devices need native teeth to anchor, which many older adults lack; tongue-retaining devices are a less studied, less effective fallback."
+              "In a sleepy driver, press for treatment. With minimal symptoms, declining it is reasonable.",
+              "Trap: a mandibular advancement device needs native teeth, which many older adults lack."
             ]
           }
         ],
@@ -8571,7 +8575,8 @@
           {
             "title": "",
             "items": [
-              "Restless legs syndrome (RLS) is diagnosed clinically while awake; periodic limb movement disorder (PLMD) needs polysomnography, and periodic leg movements alone are common and often harmless in older adults."
+              "Restless legs syndrome is diagnosed clinically. Periodic limb movement disorder needs polysomnography.",
+              "Trap: periodic leg movements alone are common and often harmless in older adults."
             ]
           }
         ],
@@ -8586,7 +8591,9 @@
           {
             "title": "",
             "items": [
-              "Alpha-2-delta calcium channel ligands (gabapentin enacarbil, gabapentin, pregabalin) are favored first-line, while magnesium is not a listed evidence-based treatment."
+              "Magnesium is not a drug to start for restless legs. Asked in 2024.",
+              "Most antidepressants worsen restless legs. Bupropion does so less often.",
+              "Trap: augmentation means earlier and more severe symptoms, or spread to the upper body."
             ]
           }
         ],
@@ -8608,7 +8615,9 @@
           {
             "title": "",
             "items": [
-              "Make the bedroom safe first, treat sleep apnea, taper or switch triggering antidepressants (bupropion is the exception), and prefer melatonin over clonazepam in most older adults."
+              "Shouting and hitting in sleep can come before Parkinson disease. Asked in 2024.",
+              "With Parkinson disease and dream enactment, the drug is melatonin. Asked in 2024. Again in 2025.",
+              "Make the bedroom safe first. Antidepressants can trigger it, but bupropion is the exception."
             ]
           }
         ],
@@ -8640,7 +8649,9 @@
           {
             "title": "",
             "items": [
-              "Advanced sleep phase: wear sunglasses in the morning and spend late afternoons outdoors without them."
+              "Advanced sleep phase: wear sunglasses in the morning and spend late afternoons outdoors without them.",
+              "Sleep cooking, eating or driving can follow zolpidem, zaleplon or eszopiclone.",
+              "Trap: a retired adult sleeping comfortably from 8 PM to 4 AM needs no diagnosis."
             ]
           }
         ],
@@ -8655,7 +8666,9 @@
           {
             "title": "",
             "items": [
-              "Alerting drugs: beta-blockers and calcium channel blockers (other antihypertensives sedate), corticosteroids, bronchodilators, thyroid hormone, central nervous system stimulants, alcohol and nicotine."
+              "On bisoprolol, enalapril, valsartan and doxazosin, the beta-blocker is the likeliest to disturb sleep. Asked in 2022.",
+              "Alerting drugs: beta-blockers and calcium channel blockers (other antihypertensives sedate), corticosteroids, bronchodilators, thyroid hormone, central nervous system stimulants, alcohol and nicotine.",
+              "Trap: polysomnography is not necessary to evaluate uncomplicated insomnia."
             ]
           }
         ],
@@ -8677,8 +8690,9 @@
           {
             "title": "",
             "items": [
-              "Stimulus control: leave the bed after about 20 minutes awake. Sleep restriction: set time in bed to average sleep plus about 15 minutes. Add 15 minutes once sleep efficiency reaches 80% to 85%. Repeat until sleep reaches about 8 hours.",
-              "Never abruptly stop or merely switch long-term benzodiazepines in patients with falls: use an individualized gradual taper supported by CBT-I (cognitive behavioral therapy for insomnia)."
+              "Stimulus control: leave the bed after about 20 minutes awake.",
+              "Sleep restriction: time in bed is average sleep plus about 15 minutes. Add 15 minutes once sleep efficiency reaches 80% to 85%.",
+              "With falls on long-term brotizolam, taper gradually and refer for behavioral therapy. Asked in 2020."
             ]
           }
         ],
@@ -8700,8 +8714,9 @@
           {
             "title": "",
             "items": [
-              "Avoid benzodiazepines, Z-drugs (delirium, falls, complex sleep behaviors), first-generation antihistamines, doxepin over 6 mg daily, and 3 or more central nervous system-active drugs.",
-              "If CBT-I fails, potentially safer short-term options are low-dose doxepin (3 to 6 mg, for maintenance), ramelteon (8 mg), or dual orexin receptor antagonists."
+              "The advantage of Z-drugs is small: they slightly shorten the time to fall asleep. Asked in 2020.",
+              "Avoid 3 or more drugs that act on the central nervous system together.",
+              "Trap: above 6 mg/day, doxepin is strongly anticholinergic and should be avoided."
             ]
           }
         ],
@@ -8728,7 +8743,9 @@
           {
             "title": "",
             "items": [
-              "Recent data suggest the most promising nursing-home approaches are daytime bright light, nighttime melatonin, and acupressure; most hypnotics are relatively contraindicated in significant dementia."
+              "A resident with dementia who sleeps badly at night gets light by day first. Asked in 2026.",
+              "Cap naps at 1 hour in early afternoon. Keep nights dark and quiet.",
+              "Trap: most hypnotics are relatively contraindicated in significant dementia."
             ]
           }
         ],
@@ -10112,7 +10129,8 @@
           {
             "title": "",
             "items": [
-              "Exam: treat wrist, vertebral and hip fractures without bone density testing; now: only hip and vertebral."
+              "A fall in the shower breaks ribs and a vertebra in a patient with osteopenia: give a bisphosphonate. Asked in 2023.",
+              "Book and exam: treat wrist, vertebral and hip fractures without bone density testing. Now: only hip and vertebral."
             ]
           }
         ],
@@ -10134,7 +10152,9 @@
           {
             "title": "",
             "items": [
-              "Exam pairs: thyroxine (T4) and thyroid-stimulating hormone for hyperthyroidism, ionized calcium and PTH for hyperparathyroidism, protein electrophoresis for myeloma."
+              "Hyperthyroidism is a secondary cause of osteoporosis. Asked in 2025.",
+              "On prednisone for months: take a higher dose during a febrile illness. Asked in 2026.",
+              "Test thyroxine (T4) for the thyroid, ionized calcium and parathyroid hormone for the parathyroids, protein electrophoresis for myeloma."
             ]
           }
         ],
@@ -10161,7 +10181,9 @@
           {
             "title": "",
             "items": [
-              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. For osteopenia, the exam answer is to follow for further bone loss. Now treatment starts at a 10-year risk of 20% or more for major fracture, or 3% or more for hip fracture."
+              "A prior vertebral fracture is a risk factor for another. Asked in 2022.",
+              "For osteopenia, the exam answer is to follow for further bone loss.",
+              "Now treatment starts at a 10-year risk of 20% or more for a major fracture, or 3% or more for a hip fracture."
             ]
           }
         ],
@@ -10198,8 +10220,9 @@
           {
             "title": "",
             "items": [
-              "Trap: brisk walking or cycling does not raise bone density; progressive lower-limb resistance training does.",
-              "Severe vitamin D deficiency may be treated with vitamin D2 50,000 IU weekly for 8 to 12 weeks, then vitamin D3 800 to 1000 IU daily. Supplements should raise 25-hydroxyvitamin D to approximately 30 ng/mL (75 nmol/L) and maintain it at this level."
+              "Severe deficiency may be treated with vitamin D2 50,000 IU weekly for 8 to 12 weeks, then vitamin D3 800 to 1000 IU daily.",
+              "Supplements should keep 25-hydroxyvitamin D at about 30 ng/mL (75 nmol/L).",
+              "Trap: brisk walking or cycling does not raise bone density. Progressive lower-limb resistance training does."
             ]
           }
         ],
@@ -10226,7 +10249,9 @@
           {
             "title": "",
             "items": [
-              "Traps: estrogen is not recommended in older women, and limited life expectancy alone should not delay alendronate."
+              "Start with alendronate 70 mg once a week. Asked in 2020.",
+              "Limited life expectancy alone should not delay alendronate.",
+              "Trap: estrogen is not recommended in older women."
             ]
           }
         ],
@@ -10253,7 +10278,9 @@
           {
             "title": "",
             "items": [
-              "Traps: stopping denosumab can trigger multiple rebound vertebral fractures, so switch to another antiresorptive first; do not combine teriparatide with a bisphosphonate."
+              "Missed injections, then new vertebral fractures and a much lower density: the drug was denosumab. Asked in 2026.",
+              "Teriparatide is limited to 2 years because of the concern about osteosarcoma. Asked in 2024.",
+              "Trap: do not combine teriparatide with a bisphosphonate."
             ]
           }
         ],
@@ -10285,7 +10312,9 @@
           {
             "title": "",
             "items": [
-              "Traps: a dental checkup should not delay treatment; thigh or groin pain on an antiresorptive needs x-rays of both femurs."
+              "After long alendronate treatment, with no fracture and a low but not osteoporotic density: stop it. Asked in 2021.",
+              "After long alendronate treatment, a possible complication is an atypical femoral fracture. Asked in 2026.",
+              "Jaw osteonecrosis is a possible side effect of denosumab. Asked in 2022."
             ]
           }
         ],
@@ -13473,7 +13502,7 @@
             "title": "",
             "items": [
               "Nonfluent: insight is kept and depression is common. Supranuclear palsy, corticobasal degeneration or ALS signs may follow.",
-              "Semantic: the patient cannot sound out irregular words such as \"pint\". Right-sided cases have trouble recognizing famous people.",
+              "Semantic: the patient mispronounces irregularly spelled words such as \"pint\". Right-sided cases have trouble recognizing famous people.",
               "Logopenic: parts of long phrases drop out on repetition. If biomarkers show Alzheimer disease, a cholinesterase inhibitor may help."
             ]
           }
@@ -14325,14 +14354,14 @@
     "68s": [
       {
         "title": "Chronic pain classification and sensitization",
-        "mnemonic": "Hyperalgesia: a pinprick hurts too much. Allodynia: all touch hurts.",
+        "mnemonic": "Hyperalgesia: a pinprick hurts too much. Allodynia: a bedsheet hurts.",
         "page": "1055–1058",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: angina, arthritis and cellulitis are nociceptive (receptors driven by ischemia or inflammation); phantom limb pain and postherpetic neuralgia are neuropathic (somatosensory lesion).",
-              "Hyperalgesia: exaggerated pain from a painful stimulus (lowered nociceptor threshold). Allodynia: pain from nonpainful touch such as clothing, bedsheets or a cool breeze (rewired central pathways)."
+              "Angina is nociceptive pain, from ischemia. Asked in 2026.",
+              "Trap: arthritis pain is nociceptive too. Phantom limb pain is neuropathic."
             ]
           }
         ],
@@ -14354,8 +14383,9 @@
           {
             "title": "",
             "items": [
-              "Pain Assessment in Advanced Dementia (PAINAD) scores five behaviors: breathing, vocalization, facial expression, body language, consolability. Ask ‘Does this hurt?’ first.",
-              "Advanced dementia with dysphagia: assisted oral feeding, not a feeding tube (no survival or aspiration benefit; associated with pressure ulcers and restraints)."
+              "Severe dementia with agitation: rate the pain with PAINAD. Asked in 2023.",
+              "In advanced dementia, tube feeding is associated with pressure ulcers. Asked in 2025.",
+              "Antibiotics for aspiration pneumonia improve survival, not comfort. Asked in 2025."
             ]
           }
         ],
@@ -14392,8 +14422,8 @@
           {
             "title": "",
             "items": [
-              "Avoid the 100-mm Visual Analog Scale (VAS). Use a vertical Numeric Rating Scale (NRS); with cognitive impairment, the Iowa Pain Thermometer (IPT) or Colored Analog Scale (CAS); in severe dementia, observational PAINAD.",
-              "Trap: IPT, CAS and the Faces Pain Scale–Revised all need visual acuity."
+              "With cognitive decline, the Colored Analog Scale can be used. Asked in 2026.",
+              "Trap: the Colored Analog Scale, the Iowa Pain Thermometer and the faces scale all need sight."
             ]
           }
         ],
@@ -14415,8 +14445,9 @@
           {
             "title": "",
             "items": [
-              "Tolerance to nausea and drowsiness develops within days (warn about driving until stable), but not to constipation: start a standing bowel regimen with the first dose.",
-              "Why lower doses: less albumin raises free drug, lower glomerular filtration accumulates metabolites, and a stiffer chest wall raises respiratory-depression risk."
+              "Stopping an opioid suddenly can bring withdrawal symptoms. Asked in 2020.",
+              "Warn about nausea with the first opioid dose. Tolerance to it develops after a few days. Asked in 2022.",
+              "Trap: constipation does not fade with time. Start a bowel regimen with the first dose."
             ]
           }
         ],
@@ -14443,9 +14474,8 @@
           {
             "title": "",
             "items": [
-              "Already taking acetaminophen: add single-agent immediate-release oxycodone, not a combination tablet (its dose is capped by the acetaminophen).",
-              "Opioid-induced hyperalgesia, unlike tolerance: higher doses often bring more pain, with diffuse allodynia; taper and add nonopioids, buprenorphine or N-methyl-D-aspartate antagonists.",
-              "Supplemental oxygen keeps oximetry reassuring despite hypoventilation: in high-risk patients, consider end-tidal CO₂ monitoring for the first 24 hours after surgery."
+              "Bone pain despite full-dose acetaminophen: add oxycodone alone, not a combination tablet. Asked in 2023.",
+              "Chronic pain treated with high-dose opioids raises the risk of hyperalgesia. Asked in 2025."
             ]
           }
         ],
@@ -14472,8 +14502,8 @@
           {
             "title": "",
             "items": [
-              "Count every source toward 4 g: 1 g intravenous four times daily already reaches the cap, so add no oral or combination acetaminophen.",
-              "Celecoxib spares the stomach and platelets, not the heart; topical diclofenac gel limits systemic exposure."
+              "A patient who already gets 4 g a day intravenously gets no more acetaminophen. Asked in 2025.",
+              "Celecoxib spares the stomach and platelets, not the heart. Diclofenac gel limits systemic exposure."
             ]
           }
         ],
@@ -14489,15 +14519,15 @@
       },
       {
         "title": "Adjuvant antidepressants, anticonvulsants, topicals",
-        "mnemonic": "Creatinine clearance under 30: no duloxetine. Under 60: less gabapentin, and no baclofen either.",
+        "mnemonic": "Creatinine clearance under 30: no duloxetine. Under 60: less gabapentin. Filtration rate under 60: no baclofen.",
         "page": "1063–1065",
         "groups": [
           {
             "title": "",
             "items": [
-              "Tricyclics (amitriptyline, nortriptyline) work at low doses but bring anticholinergic confusion, urinary retention, constipation and tachycardia: avoid in older adults.",
-              "Carbamazepine or oxcarbazepine: check sodium, drug levels, complete blood count, liver and renal tests; consider human leukocyte antigen (HLA)-B*15:02 and HLA-A*31:01 screening; carbamazepine induces cytochrome P450 (watch warfarin).",
-              "Avoid opioids with gabapentinoids or benzodiazepines. Hazzard contraindicates gabapentinoids in renal impairment; the kidney cutoffs in the hook are those of the Beers Criteria."
+              "Duloxetine starts at 30 mg a day. It raises blood pressure. Asked in 2024. Again in 2026.",
+              "New confusion, dry mouth, blurred vision and constipation point to amitriptyline. Asked in 2025.",
+              "Carbamazepine can lower the sodium. Asked in 2024."
             ]
           }
         ],
@@ -14544,8 +14574,9 @@
           {
             "title": "",
             "items": [
-              "Most vertebral compression fractures follow bending or lifting, not falls (only a quarter); avoid cement with coagulopathy or a retropulsed burst fracture.",
-              "Hip osteoarthritis hallmark: groin pain with pain on internal rotation."
+              "Only a quarter of vertebral compression fractures come from falls. Bending or lifting causes most.",
+              "No cement with coagulopathy or blood thinners, a retropulsed burst fracture, or more than 66% loss of height.",
+              "Hip osteoarthritis: groin pain, with pain on internal rotation."
             ]
           }
         ],
@@ -14560,8 +14591,9 @@
           {
             "title": "",
             "items": [
-              "Facial neuropathic pain: brain magnetic resonance imaging (MRI, trigeminal protocol) first to exclude a mass or vascular compression. V2 and V3 are the maxillary and mandibular trigeminal divisions; sphenopalatine ganglion block is for cluster headache.",
-              "Behavioral options: cognitive behavioral therapy (CBT), acceptance and commitment therapy, biofeedback, mindfulness; aquatic exercise for chronic pain with stiffness."
+              "Suspected neuropathic facial pain: first a brain magnetic resonance imaging (MRI) with trigeminal protocol, to exclude a mass or vascular compression.",
+              "The sphenopalatine ganglion block is for cluster headache.",
+              "Behavioral options are cognitive behavioral therapy, acceptance and commitment therapy, biofeedback and mindfulness."
             ]
           }
         ],
@@ -15729,9 +15761,9 @@
           {
             "title": "",
             "items": [
-              "Sclerosis: thickened or calcified leaflets without meaningful obstruction; stenosis: outflow obstruction, severe below 1.0 cm².",
+              "Severe stenosis impairs platelet function, so the patient may bleed. A new valve ends it. Asked in 2024.",
               "Angina 5, syncope 3, failure 2: years until about half have died without valve replacement.",
-              "Trap: the bleeding of severe stenosis (impaired platelets, von Willebrand factor loss, Heyde colonic angiodysplasia) resolves after valve replacement; no left ventricular hypertrophy on the electrocardiogram does not exclude severe stenosis."
+              "Angina usually means coronary disease. The electrocardiogram often shows left ventricular hypertrophy. Asked in 2023."
             ]
           }
         ],
@@ -15763,9 +15795,9 @@
           {
             "title": "",
             "items": [
-              "No drug, statins included, slows stenosis; avoid diuretics with a small left ventricle.",
-              "Exercise testing only for apparently asymptomatic severe stenosis, never when symptomatic; stop at any blood pressure fall, significant ST depression or arrhythmia.",
-              "Balloon valvuloplasty only bridges or palliates: restenosis within 6–12 months, 1-year mortality no better than untreated stenosis."
+              "Angina calls for replacement. Without symptoms, an ejection fraction of 55% does not. Asked in 2020. Again in 2023.",
+              "In severe stenosis without symptoms, repeat the echocardiogram twice a year. Asked in 2024.",
+              "Trap: never do an exercise test in a patient with symptoms."
             ]
           }
         ],
@@ -15797,8 +15829,9 @@
           {
             "title": "",
             "items": [
-              "Transcatheter (TAVR) versus surgical (SAVR) replacement: TAVR brings less stroke, major bleeding and atrial fibrillation and faster recovery, but more paravalvular leak, pacemakers and vascular complications.",
-              "Three-vessel coronary disease needing bypass favors SAVR; severe dementia or life expectancy under 1 year favors palliative care; age alone never bars surgery."
+              "Advanced dementia with severe stenosis gets palliative care. Asked in 2025.",
+              "Three-vessel coronary disease favors surgery, with the bypass in the same operation. Asked in 2026.",
+              "Before surgical replacement, male sex predicts a better outcome. Asked in 2026."
             ]
           }
         ],
@@ -15829,15 +15862,15 @@
       },
       {
         "title": "Aortic insufficiency",
-        "mnemonic": "Water-hammer backflow bans the balloon pump. Replace at 50% ejection or 50 millimeters.",
+        "mnemonic": "Water-hammer backflow bans the balloon pump. Severe but silent: operate below 50% ejection, consider above 50 mm.",
         "page": "1149, 1153–1155",
         "groups": [
           {
             "title": "",
             "items": [
-              "Corrigan pulse rises and collapses abruptly; Hill sign: blood pressure higher in the legs than the arms.",
-              "Beta-blockers are not first-line for hypertension here (bradycardic effect); no vasodilator if normotensive with normal ventricular function.",
-              "The hook's 50s: replace at ejection fraction under 50%, consider at end-systolic dimension over 50 mm (confirm size or function triggers on two consecutive studies); Hazzard does not advise transcatheter valves for regurgitation."
+              "Severe regurgitation: expect the Corrigan pulse, which rises and collapses abruptly. Asked in 2021.",
+              "The 50 mm is the end-systolic dimension. Confirm size or function on two consecutive studies before surgery.",
+              "Trap: beta-blockers are not first-line for hypertension here. A normotensive patient with normal ventricular function needs no vasodilator."
             ]
           }
         ],
@@ -15847,11 +15880,6 @@
             "sitting": "2021-Dec",
             "number": 70,
             "questionId": "mcq-1ca54bc9605d926030d7d932"
-          },
-          {
-            "sitting": "2024-May-Basic",
-            "number": 104,
-            "questionId": "mcq-8b25bc06ab666f9e2b1a5628"
           }
         ],
         "revisionGroup": "Aortic insufficiency"
@@ -15864,9 +15892,9 @@
           {
             "title": "",
             "items": [
-              "Ortner syndrome: an enlarged left atrium compresses the left recurrent laryngeal nerve, causing hoarseness.",
-              "Balloon valvuloplasty favors a low Wilkins score (mobile, thin leaflets, little calcium or subvalvular thickening). Left atrial clot or moderate-to-severe regurgitation excludes it. Patients over 65 have lower success.",
-              "Atrial fibrillation beyond 24–48 hours: anticoagulate promptly and exclude left atrial thrombus by transesophageal echocardiography before cardioversion."
+              "Hoarseness points to mitral stenosis: the large left atrium presses on the recurrent laryngeal nerve. Asked in 2024.",
+              "A low Wilkins score means mobile, thin leaflets with little calcium or thickening below the valve.",
+              "Atrial fibrillation beyond 24 to 48 hours: anticoagulate, and exclude an atrial clot by transesophageal echocardiography before cardioversion."
             ]
           }
         ],
@@ -15882,14 +15910,15 @@
       },
       {
         "title": "Mitral regurgitation repair",
-        "mnemonic": "Mend the mitral, don't swap it. Repair at 60% ejection or 40 millimeters.",
+        "mnemonic": "Mend the mitral, don't swap it. Severe but silent: operate below 60% ejection or from 40 mm.",
         "page": "1149, 1158–1160, 1163",
         "groups": [
           {
             "title": "",
             "items": [
-              "Repair beats replacement: about 2% versus 6% operative mortality (0.7% versus 14% in one study over age 70); repair preserves ventricular geometry and avoids lifelong anticoagulation.",
-              "Asymptomatic severe regurgitation: operate at ejection fraction under 60% or dilatation of 40 mm or more; do not replace disease limited to under half the posterior leaflet unless repair fails."
+              "Repair beats replacement: operative mortality is about 2% against 6%, without lifelong anticoagulation.",
+              "The 40 mm is the end-systolic dimension.",
+              "Trap: do not replace the valve for disease of less than half the posterior leaflet, unless repair fails."
             ]
           }
         ],
@@ -15904,8 +15933,9 @@
           {
             "title": "",
             "items": [
-              "Book: mechanical aortic INR 2–3 (2.5–3.5 with risk factors), mitral 2.5–3.5, plus aspirin. Current practice: INR 2.5 aortic or 3.0 mitral without routine aspirin; never direct oral anticoagulants for mechanical valves.",
-              "In the book, for INR 5 to 10 without bleeding, hold warfarin and give oral vitamin K at 1 to 2.5 mg. For active bleeding, give fresh frozen plasma (current practice prefers prothrombin complex concentrate)."
+              "After mechanical mitral valve replacement, the anticoagulant is warfarin. Asked in 2025.",
+              "With an amoxicillin allergy, the exam accepts clindamycin 600 mg or azithromycin 500 mg. Asked in 2025.",
+              "Bronchoscopy in a patient with mitral stenosis needs no endocarditis antibiotic. Asked in 2021."
             ]
           }
         ],
@@ -15957,9 +15987,9 @@
           {
             "title": "",
             "items": [
-              "Skipping the drugs and the diet is the commonest trigger. Asked in 2023.",
               "An anti-inflammatory drug worsens HF. A proton pump inhibitor protects only against bleeding from the gut. Asked in 2024.",
-              "High-output failure is HOT-AS: Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt. The exam answer was thiamine. Asked in 2024."
+              "Thiamine deficiency causes high-output failure, and a supplement may help a patient on a diuretic. Asked in 2022. Again in 2024.",
+              "High-output failure is HOT-AS: Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt."
             ]
           }
         ],
@@ -17253,7 +17283,8 @@
           {
             "title": "",
             "items": [
-              "Same direction, smaller size: aging lowers FEV₁/FVC and PaO₂ but keeps carbon dioxide normal even on exercise; COPD can raise it."
+              "In the aging lung FEV1 falls. Asked in 2023.",
+              "COPD can raise carbon dioxide. In aging alone the carbon dioxide response to exercise stays normal."
             ]
           }
         ],
@@ -17291,7 +17322,9 @@
           {
             "title": "",
             "items": [
-              "Exam trap: aging lowers cardiac output yet raises peripheral resistance; opiates, benzodiazepines, statins, and beta-blockers each add risk."
+              "The risk of osteoporosis rises with age, and it matters in COPD. Asked in 2021.",
+              "Opiates and benzodiazepines depress ventilation and raise aspiration risk.",
+              "Trap: aging lowers cardiac output yet raises peripheral resistance."
             ]
           }
         ],
@@ -17313,7 +17346,8 @@
           {
             "title": "",
             "items": [
-              "The fixed 0.70 ratio over-labels healthy older never-smokers, while a low forced vital capacity (kyphosis, obesity, weak muscles) pseudo-normalizes the ratio."
+              "GOLD can overdiagnose older adults because FEV1/FVC falls with normal aging. Asked in 2026.",
+              "Trap: kyphosis, obesity or weak muscles lower FVC. The ratio then looks normal and hides disease."
             ]
           }
         ],
@@ -17335,7 +17369,7 @@
           {
             "title": "",
             "items": [
-              "GOLD grades post-bronchodilator FEV₁ as grade 1 ≥80%, grade 2 50%–79%, grade 3 30%–49% and grade 4 below 30% (very severe); Table 81-5 prints only three bands (≥80%, 50%–79%, <50%). Anyone with at least one moderate or severe flare last year is Group E (otherwise A or B)."
+              "Grade 4, very severe, is below 30%. Table 81-5 of the book prints only three bands."
             ]
           }
         ],
@@ -17350,7 +17384,8 @@
           {
             "title": "",
             "items": [
-              "Preserved ratio, impaired spirometry (PRISm): normal ratio but low FEV₁ with inflamed airways, at risk of progression; think alpha-1-antitrypsin deficiency when emphysema is basilar or early."
+              "Preserved ratio, impaired spirometry (PRISm) is a normal ratio with a low FEV1. It can progress.",
+              "Think of α1-antitrypsin deficiency when emphysema is basilar or early."
             ]
           }
         ],
@@ -17360,13 +17395,15 @@
       },
       {
         "title": "Inhaler devices and cognition",
-        "mnemonic": "Dry powder demands forty-five liters; soft mist fits weak breath; nebulizers fit failing minds.",
+        "mnemonic": "Dry powder needs a flow above 45 L/min. Soft mist fits a weak breath. A nebulizer fits a failing mind with a helper.",
         "page": "1248, 1255",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam trap: with a Mini-Mental score of 23, watch the technique with teach-back before blaming the drug; command failure plus a caregiver points to a nebulizer."
+              "With an MMSE of 23, the patient may not be using the inhalers correctly. Asked in 2020.",
+              "A patient who cannot follow commands, with low inspiratory flow and a close carer, suits a nebulizer. Asked in 2023.",
+              "Trap: watch the technique with teach-back before blaming the drug."
             ]
           }
         ],
@@ -17409,7 +17446,9 @@
           {
             "title": "",
             "items": [
-              "Exam trap: inhaled steroids bring bone loss, cataract, bruising, thrush and pneumonia, but upper gastrointestinal bleeding is not on the list."
+              "Long-term inhaled steroids can bring osteoporosis. Asked in 2023.",
+              "They do not cause upper gastrointestinal bleeding. Asked in 2024.",
+              "Rinse the mouth after each use."
             ]
           }
         ],
@@ -17436,7 +17475,9 @@
           {
             "title": "",
             "items": [
-              "Theophylline levels rise with heart failure, cirrhosis, hypothyroidism, cimetidine, and ciprofloxacin; azithromycin needs a hearing, rhythm, and mycobacteria check first."
+              "Theophylline raises the risk of seizures. Asked in 2024.",
+              "Before azithromycin, check hearing, rhythm and mycobacteria.",
+              "Heart failure, cirrhosis, hypothyroidism and cimetidine also raise theophylline levels."
             ]
           }
         ],
@@ -17458,7 +17499,8 @@
           {
             "title": "",
             "items": [
-              "Five A's: Ask, Advise, Assess, Assist, Arrange. Hazzard gives 13-valent then 23-valent once; Israel now gives one 20-valent conjugate dose from 65 (Ministry of Health, 2025)."
+              "Besides the influenza vaccine, give the 13-valent and the 23-valent pneumococcal vaccines, once each. Now in Israel one 20-valent dose replaces both. Asked in 2023.",
+              "For smoking, use the 5 A's: Ask, Advise, Assess, Assist, Arrange."
             ]
           }
         ],
@@ -17480,7 +17522,9 @@
           {
             "title": "",
             "items": [
-              "Oxygen for exertional desaturation alone brings no survival gain. Its value for night-time hypoxemia alone is unclear. Acute hypercapnic acidosis gets bilevel ventilation. Hypercapnia that persists after a flare gets home ventilation."
+              "A saturation of 89% or less with right heart failure calls for oxygen. Asked in 2023.",
+              "A resting PaO2 below 55 mmHg calls for oxygen at least 16 hours a day. Asked in 2024.",
+              "Trap: oxygen for exertional desaturation alone brings no survival gain."
             ]
           }
         ],
@@ -17507,7 +17551,8 @@
           {
             "title": "",
             "items": [
-              "Refer within 90 days of a flare admission; age over 70 is no reason to withhold rehabilitation."
+              "To prevent more admissions after a flare, refer to pulmonary rehabilitation. Asked in 2020.",
+              "Refer within 90 days of a flare admission."
             ]
           }
         ],
@@ -17523,13 +17568,15 @@
       },
       {
         "title": "COPD exacerbation diagnosis",
-        "mnemonic": "Skip routine sputum and procalcitonin; positive viral swabs lie unless it's flu or coronavirus.",
+        "mnemonic": "Skip routine sputum and procalcitonin. A positive viral swab does not prove the cause.",
         "page": "1259–1261",
         "groups": [
           {
             "title": "",
             "items": [
-              "In influenza season, test (direct fluorescent antibody or polymerase chain reaction) because antivirals change management; culture sputum only after outpatient failure or Pseudomonas risk."
+              "In a winter flare, take an influenza swab to decide on antiviral treatment. Asked in 2025.",
+              "Treat a positive test for influenza or coronavirus as the cause.",
+              "Culture sputum only after outpatient failure or with Pseudomonas risk."
             ]
           }
         ],
@@ -17551,7 +17598,9 @@
           {
             "title": "",
             "items": [
-              "Give antibiotics when sputum purulence or volume has increased. Cover resistant organisms after a nursing-home or recent facility stay. At discharge, have a pharmacist reconcile the medicines and refer to rehabilitation."
+              "Purulent sputum and wheeze: bronchodilators, prednisone 40 mg and an oral antibiotic. Asked in 2024.",
+              "Cover resistant organisms after a nursing-home or recent facility stay.",
+              "At discharge, have a pharmacist reconcile the medicines and refer to rehabilitation."
             ]
           }
         ],
@@ -18885,7 +18934,8 @@
           {
             "title": "",
             "items": [
-              "The exam follows the book: 2 or fewer stools a week, for at least 12 weeks in the last 12 months. Rome V counts fewer than three spontaneous stools a week over the last 3 months, with onset at least 6 months before the diagnosis."
+              "Ask directly about straining, stool consistency and outlet delay. Stool form may tell more about transit than frequency.",
+              "Trap: the book counts 2 or fewer stools a week. Now Rome V counts fewer than three spontaneous stools a week."
             ]
           }
         ],
@@ -18916,7 +18966,9 @@
           {
             "title": "",
             "items": [
-              "Aging reduces enteric acetylcholine and nitric oxide neurons, increases left-colonic collagen, lowers circular-muscle inhibition, and raises gut beta-endorphin binding past age 60, while rectal sensation stays intact."
+              "Aging takes away neurons that make acetylcholine. Collagen in the left colon increases. Asked in 2024.",
+              "Hard straining with incomplete emptying points to rectal dysmotility or dyssynergia. Asked in 2026.",
+              "Trap: rectal sensation does not change with normal aging."
             ]
           }
         ],
@@ -18947,7 +18999,9 @@
           {
             "title": "",
             "items": [
-              "Hypokalemia blunts acetylcholine stimulation of gut muscle, so check potassium in pseudo-obstruction or volvulus; in a bedbound patient with fecal loading, taper the anticholinergic (such as quetiapine) first."
+              "A bedbound patient full of stool on quetiapine: taper the quetiapine first. Asked in 2025.",
+              "Black coffee can move the colon. Verapamil, calcium supplements and tricyclics constipate. Asked in 2024.",
+              "A swollen belly after hip surgery: check for low potassium. Asked in 2023."
             ]
           }
         ],
@@ -18968,7 +19022,9 @@
           {
             "title": "",
             "items": [
-              "Fecal impaction in frail patients can present as delirium, fever with leukocytosis (thought to come from microscopic stercoral ulcers), arrhythmias or tachypnea, and evacuation can trigger vasovagal syncope."
+              "Watery stool for a month in a patient with dementia: the first test is a rectal examination. Asked in 2020.",
+              "Impaction can present as delirium, fever with leukocytosis, arrhythmias or tachypnea.",
+              "Trap: evacuation can trigger vasovagal syncope."
             ]
           }
         ],
@@ -19004,9 +19060,9 @@
           {
             "title": "",
             "items": [
-              "Start with nothing by mouth, a flatus tube, and correction of potassium and magnesium. Next comes neostigmine if there is no mechanical obstruction and no relative contraindication: recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers. Endoscopic decompression follows. Polyethylene glycol then reduces recurrence.",
-              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension.",
-              "Trap: air in the rectum implies that nothing blocks the colon. Think pseudo-obstruction, and correct potassium and magnesium first. Stool on the film suggests impaction. A bent inner tube suggests volvulus."
+              "Tube and electrolytes first, then neostigmine, then endoscopy. Asked in 2022. Again in 2025.",
+              "A swollen, painful belly with a dilated colon after hip surgery is Ogilvie syndrome. Asked in 2024.",
+              "Trap: air in the rectum implies that nothing blocks the colon. Stool on the film suggests impaction. A bent inner tube suggests volvulus."
             ]
           }
         ],
@@ -19027,7 +19083,9 @@
           {
             "title": "",
             "items": [
-              "Retained stool can be soft in laxative users with outlet delay, and an empty rectum does not exclude constipation: get a plain abdominal radiograph."
+              "Overflow leakage: the rectal examination comes before the plain film. Asked in 2020.",
+              "Retained stool can be soft in laxative users with outlet delay. An empty rectum does not exclude constipation.",
+              "Trap: constipation alone does not need colonoscopy. Bleeding, anemia, weight loss or a recent unexplained change does."
             ]
           }
         ],
@@ -19041,7 +19099,8 @@
           {
             "title": "",
             "items": [
-              "Schedule unhurried toileting after breakfast to use the preserved gastrocolic reflex, with a footstool on a real toilet or sani-chair; avoid bedpans."
+              "Schedule unhurried toileting after breakfast, with a footstool on a real toilet or sani-chair. Avoid bedpans.",
+              "Trap: with significant cognitive impairment, use timed toileting, caregiver cues and drugs instead of biofeedback."
             ]
           }
         ],
@@ -19077,8 +19136,9 @@
           {
             "title": "",
             "items": [
-              "Mechanisms: lactulose is a nonabsorbable sugar split by colonic bacteria, polyethylene glycol holds water osmotically and is not a fiber, and senna stimulates the myenteric plexus.",
-              "Signature harms: senna causes melanosis coli, oral mineral oil lipoid pneumonia, magnesium hydroxide hypermagnesemia even with normal creatinine, and phosphate enemas hyperphosphatemia in renal impairment."
+              "Polyethylene glycol has the strongest evidence. Senna causes melanosis coli. Asked in 2024.",
+              "Mineral oil causes lipoid pneumonia. Asked in 2023.",
+              "Lactulose is a nonabsorbable sugar that colonic bacteria split. Asked in 2021."
             ]
           }
         ],
@@ -19092,11 +19152,13 @@
           {
             "title": "",
             "items": [
-              "Ambulant patients get psyllium, then bedtime senna, then lactulose or sorbitol 15 milliliters. High-risk patients (bedridden, neurologic disease, prior impaction) get senna plus 30 milliliters of either from the start, adding polyethylene glycol (PEG) if needed."
+              "Ambulant patients get psyllium, then bedtime senna, then lactulose or sorbitol 15 mL.",
+              "High risk (bedridden, neurologic disease, prior impaction): senna plus 30 mL of either from the start, then PEG if needed.",
+              "Outlet delay: clear by hand and enema, then glycerin before bisacodyl suppositories."
             ]
           }
         ],
-        "mnemonic": "Oil before oral: a blocked colon gets oil enemas first. Stairs to the toilet? Clear out slowly."
+        "mnemonic": "Oil before oral: a colon blocked by impacted stool gets oil enemas first. Stairs to the toilet? Clear out slowly."
       }
     ],
     "88s": [
@@ -21348,7 +21410,8 @@
           {
             "title": "",
             "items": [
-              "A mildly raised thyroid-stimulating hormone (TSH) with normal free thyroxine (T4) in a well older adult is expected aging, not occult thyroid failure; any other thyroid test abnormality needs a search for thyroid disease or drug effects."
+              "In a well older adult, a mildly raised TSH with normal free T4 is normal aging. Asked in 2024. Again in 2026.",
+              "Trap: any other thyroid test abnormality needs a search for thyroid disease or drug effects."
             ]
           }
         ],
@@ -21375,10 +21438,9 @@
           {
             "title": "",
             "items": [
-              "Amiodarone can cause destructive thyroiditis (corticosteroids) or excess synthesis in nodular or Graves glands (methimazole); because the two are hard to separate, both may be started while amiodarone usually continues.",
-              "Dopamine, glucocorticoids, octreotide, and bexarotene lower pituitary thyroid-stimulating hormone (TSH) secretion, whereas lithium alters gland secretion, tamoxifen raises thyroxine-binding globulin (TBG), and sertraline speeds hepatic clearance.",
-              "In nonthyroidal illness, low triiodothyronine (T3) comes first (reverse T3 rises but need not be measured), then low free thyroxine (T4) and mildly low TSH; withhold hormone replacement and recheck as an outpatient after recovery, when a transient TSH rise is expected.",
-              "Estrogens, tamoxifen and acute hepatitis raise thyroxine-binding globulin. A normally functioning thyroid compensates and keeps free hormones stable, but total thyroxine (T4) may change."
+              "Amiodarone thyrotoxicosis: steroids for destructive thyroiditis. When the cause is unclear, methimazole and a beta-blocker join them. Asked in 2024. Again in 2026.",
+              "Abnormal tests during severe illness on steroids: repeat them weeks later, and treat nothing yet. Asked in 2020. Again in 2026.",
+              "Early test changes on amiodarone need follow-up only. New hypothyroid symptoms call for a TSH test. Asked in 2021. Again in 2025."
             ]
           }
         ],
@@ -21430,8 +21492,9 @@
           {
             "title": "",
             "items": [
-              "Use beta-blockers for hyperadrenergic symptoms of any cause, treat thyroiditis with anti-inflammatories rather than antithyroid drugs, and prefer methimazole over propylthiouracil (PTU), which risks fulminant hepatic failure.",
-              "Treat persistent subclinical hyperthyroidism to euthyroidism: it is associated with atrial fibrillation, heart failure, cardiovascular mortality, fracture, and dementia."
+              "Some older patients present with confusion, which young patients do not. Asked in 2023.",
+              "Thyroiditis leaks stored hormone, so antithyroid drugs do not work. Use an anti-inflammatory drug, and a beta-blocker for symptoms.",
+              "Trap: persistent subclinical hyperthyroidism is not harmless. It is linked to atrial fibrillation, fracture and dementia."
             ]
           }
         ],
@@ -21453,8 +21516,9 @@
           {
             "title": "",
             "items": [
-              "Replace with levothyroxine alone; triiodothyronine (T3) or desiccated thyroid should not be used in older adults because of cardiac risk.",
-              "When TSH climbs on a stable dose, check adherence first, then gut binders or proton pump inhibitors (absorption), carbamazepine, phenytoin, phenobarbital, or rifampin (metabolism), or estrogens (more thyroxine-binding globulin)."
+              "Clear hypothyroidism in old age: start levothyroxine and aim for a TSH of 4 to 6. Asked in 2025.",
+              "Calcium, iron and proton pump inhibitors cut absorption. Carbamazepine, phenytoin and rifampin speed clearance.",
+              "Trap: do not use T3 or desiccated thyroid in older adults, because of the cardiac risk."
             ]
           }
         ],
@@ -21481,9 +21545,9 @@
           {
             "title": "",
             "items": [
-              "Myxedema coma causes hypothermia, bradycardia, and hypoventilation (altered mental status is common; coma is not required), and may also present with hyponatremia, hypoglycemia, and high creatine kinase. Drug metabolism is slowed, so avoid sedatives in particular.",
-              "Draw serum cortisol first and give intravenous hydrocortisone before levothyroxine; generally discourage triiodothyronine (T3).",
-              "In subclinical hypothyroidism past age 65, confirm persistence, then treat at TSH 10 mU/L or higher (25 to 50 micrograms daily), consider at 7.0 to 9.9, and monitor annually below 7."
+              "A drowsy older patient with untreated thyroid loss gets hydrocortisone first. Asked in 2020. Again in 2025.",
+              "Hypothermia, bradycardia and slow breathing are the core. Low glucose and high creatine kinase are clues.",
+              "Trap: subclinical hypothyroidism is not linked to fractures, dementia or depression. In a trial, treatment did not improve fatigue."
             ]
           }
         ],
@@ -21510,8 +21574,9 @@
           {
             "title": "",
             "items": [
-              "Check TSH first: a low TSH calls for a radionuclide scan, and hot nodules skip biopsy. Palpability and multiplicity do not change malignancy risk; ultrasound features and size decide fine-needle aspiration (FNA).",
-              "Medullary carcinoma lacks the sodium-iodide symporter (radioiodine useless; test RET), anaplastic carcinoma has a 5-month median survival, and lymphoma needs large-needle or surgical biopsy without thyroidectomy."
+              "A solid 2 cm nodule with microcalcifications needs aspiration, even with normal thyroid tests. Asked in 2021.",
+              "Calcifications in the gland on ultrasound raise the risk of cancer. Asked in 2025.",
+              "Medullary cancer: test the RET gene. Lymphoma needs a large-needle or surgical biopsy, without thyroidectomy."
             ]
           }
         ],
@@ -22964,7 +23029,9 @@
           {
             "title": "",
             "items": [
-              "Comorbidities such as diabetes raise pneumonia risk, and silent microaspiration rises with male sex, dementia, chronic obstructive pulmonary disease (COPD), antipsychotics, and proton pump inhibitors (PPIs). Vaccination and angiotensin-converting enzyme (ACE) inhibitors (cough stimulation) are protective."
+              "Diabetes raises the risk of pneumonia in a nursing home resident. Asked in 2021.",
+              "Silent microaspiration risk rises with male sex, dementia, COPD, antipsychotics and proton pump inhibitors.",
+              "Vaccination and angiotensin-converting enzyme (ACE) inhibitors, which stimulate cough, are protective."
             ]
           }
         ],
@@ -22980,13 +23047,15 @@
       },
       {
         "title": "Pneumonia pathogens and HAP",
-        "mnemonic": "Pneumococcus leads. After day 5 in the hospital, expect resistant germs.",
+        "mnemonic": "Pneumococcus leads. From day 5 in the hospital, resistant germs rise.",
         "page": "1683",
         "groups": [
           {
             "title": "",
             "items": [
-              "Cooling towers signal Legionella, influenza precedes Staphylococcus aureus, chronic steroids risk Aspergillus, and birds carry Chlamydia psittaci. Per Harrison 22e (correcting Hazzard's swapped table), sheep or goats carry Coxiella burnetii and rabbits carry Francisella tularensis."
+              "Cooling towers signal Legionella, and influenza precedes Staphylococcus aureus.",
+              "Long-term steroids suggest Aspergillus, and birds Chlamydophila psittaci.",
+              "Trap: rabbits carry Francisella tularensis. For Coxiella burnetii, think of sheep and goats."
             ]
           }
         ],
@@ -23001,7 +23070,8 @@
           {
             "title": "",
             "items": [
-              "Chronic dialysis within 30 days alone meets Hazzard's health care-associated pneumonia (HCAP) criteria. Severe COPD with forced expiratory volume in 1 second (FEV1) below 35% (Figure 105-1 prints below 30%) or bronchiectasis signals Pseudomonas aeruginosa."
+              "A patient on hemodialysis meets the definition of health care-associated pneumonia. Asked in 2024.",
+              "COPD with a FEV1 below 35% raises the risk of Pseudomonas aeruginosa. Asked in 2021."
             ]
           }
         ],
@@ -23033,7 +23103,9 @@
           {
             "title": "",
             "items": [
-              "Normal heart rate and temperature delay antibiotics and raise intensive care admission, so a raised respiratory rate or altered consciousness, even without fever, should trigger a pneumonia work-up."
+              "A raised respiratory rate or altered consciousness, even without fever, should trigger a pneumonia work-up.",
+              "Altered mental status, falls or new loss of function may be how it shows.",
+              "Trap: a normal heart rate and temperature delay antibiotics and raise intensive care admission."
             ]
           }
         ],
@@ -23048,7 +23120,9 @@
           {
             "title": "",
             "items": [
-              "Diastolic blood pressure 60 mm Hg or lower scores a CURB-65 point even when systolic pressure is normal, and age 65 or older alone (score 1) does not require admission."
+              "Count the diastolic: 60 mmHg or less scores a point even when the systolic is normal. Asked in 2022. Again in 2026.",
+              "A score of 1 means under 2% mortality, and home care if there is support. Asked in 2024.",
+              "A high score on arrival still calls for admission, even after quick improvement. Asked in 2023."
             ]
           }
         ],
@@ -23100,7 +23174,9 @@
           {
             "title": "",
             "items": [
-              "Non-frail and prefrail community-acquired pneumonia (CAP) take a beta-lactam plus azithromycin or a fluoroquinolone, while frail patients receive ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin. Intensive care needs combination therapy, which beats fluoroquinolone monotherapy."
+              "A fit older man treated at home: cefuroxime with azithromycin. Asked in 2022.",
+              "Frail patients take ertapenem, amoxicillin-clavulanate, or ceftriaxone with clindamycin.",
+              "Trap: intensive care needs combination therapy. A fluoroquinolone alone is not enough."
             ]
           }
         ],
@@ -23122,7 +23198,9 @@
           {
             "title": "",
             "items": [
-              "Add linezolid or vancomycin for methicillin-resistant Staphylococcus aureus (MRSA). Note that ceftazidime and cefepime cover Pseudomonas aeruginosa without covering MRSA, Legionella, or extended-spectrum beta-lactamase (ESBL) organisms."
+              "Cefepime and ceftazidime both cover Pseudomonas. Asked in 2026.",
+              "Add linezolid or vancomycin for MRSA.",
+              "Germs with extended-spectrum beta-lactamase take ertapenem. Avoid cefepime even if reported susceptible."
             ]
           }
         ],
@@ -23144,8 +23222,9 @@
           {
             "title": "",
             "items": [
-              "Seat out of bed at least 20 minutes from day 1, perform daily oral care (unproven in nursing-home trials), avoid sedatives and especially antipsychotics, justify proton pump inhibitors (PPIs), and consider angiotensin-converting enzyme (ACE) inhibitors.",
-              "Hazzard gives 13-valent conjugate (PCV13) then 23-valent polysaccharide (PPSV23) vaccine at least 8 weeks later (6 to 12 months in Chapter 11); Israel now gives a single 20-valent conjugate (PCV20) dose from age 65 (Ministry of Health, 2025)."
+              "Poor mouth care and aspiration: order careful oral hygiene. Asked in 2025.",
+              "Starting omeprazole does not protect against aspiration pneumonia. Asked in 2020.",
+              "Trap: raising the head of the bed after meals makes sense, but trials have not proven it."
             ]
           }
         ],
@@ -23172,7 +23251,9 @@
           {
             "title": "",
             "items": [
-              "Older adults show less cavitation and more middle- or lower-lobe, miliary, and extrapulmonary disease, risking delayed diagnosis. Tuberculous lymphadenopathy is the most common extrapulmonary site, and tuberculous meningitis is the most feared."
+              "Miliary tuberculosis and tuberculous meningitis are more common in older adults than once thought.",
+              "Lymph nodes are the commonest site outside the lung. Meningitis carries a high mortality.",
+              "Trap: diagnosis is often delayed until late disease or autopsy."
             ]
           }
         ],
@@ -23187,7 +23268,9 @@
           {
             "title": "",
             "items": [
-              "Interferon-gamma release assay (IGRA) avoids bacillus Calmette-Guerin (BCG) and nontuberculous mycobacteria false positives, yet cannot separate latent from active tuberculosis."
+              "The skin test can be positive after BCG vaccination. Asked in 2025.",
+              "The Mantoux skin test is still the first choice, in Israel too. The blood test is mainly a second check after BCG.",
+              "Trap: a negative single skin test never excludes active tuberculosis."
             ]
           }
         ],
@@ -23209,7 +23292,8 @@
           {
             "title": "",
             "items": [
-              "Of the four first-line drugs only ethambutol is not hepatotoxic; after stopping for hepatitis, restart isoniazid, rifampin, and pyrazinamide one at a time once liver tests fall below twice normal."
+              "Isoniazid, rifampin and pyrazinamide can harm the liver. Ethambutol does not.",
+              "After drug hepatitis, restart isoniazid, rifampin and pyrazinamide one at a time once liver tests fall below twice normal."
             ]
           }
         ],
