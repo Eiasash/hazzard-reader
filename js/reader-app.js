@@ -196,7 +196,7 @@ const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrde
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
 const summaryChapters=()=>orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===summaryId(c)));
 function nextChapterQuestions(chapter){
-  const list=summaryChapters().filter(c=>rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
+  const list=summaryChapters().filter(c=>c.hasQuestions!==false&&rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
   return next?'?chapter='+summaryId(next)+'&view=questions':'';
 }
 const CHAPTER_SORT_KEY='hazzard-chapters-sort-v1';
@@ -1328,8 +1328,11 @@ function wordStart(lower,q,from=0){
   if(!q)return -1;let at=from;
   while((at=lower.indexOf(q,at))!==-1){if(at===0||!/[\p{L}\p{N}\p{M}_]/u.test(lower[at-1]))return at;at+=1}return -1;
 }
-function blockTextMap(block){
-  const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest(HazzardChapterContent.searchMetadata+',button')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+function blockTextMap(block,figureTitle=false){
+  // An explicit study link can point to the displayed caption. Keep it
+  // out of ordinary searches, which already index the underlying figure.
+  const skip=figureTitle?'button':HazzardChapterContent.searchMetadata+',button';
+  const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest(skip)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   let text='',points=[],node,space=false;
   while(node=walker.nextNode())for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
   return {text,points};

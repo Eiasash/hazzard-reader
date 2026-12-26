@@ -847036,5 +847036,568 @@
         "גירוי עצבי חשמלי מלעורי (TENS)"
       ]
     }
+  },
+  {
+    "id": "mcq-d9d68c1c16d4094c239375b3",
+    "sourceIndex": 45854,
+    "kind": "practice",
+    "q": "During a dressing change in a nursing home, you examine the two pressure injuries shown. Which wound bed tissues should you record, in the order of the photographs?",
+    "o": [
+      "Granulation tissue, then slough",
+      "Epithelial tissue, then eschar",
+      "Epithelial tissue, then slough",
+      "Granulation tissue, then eschar"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 46, pp. 689–690, Figures 46-2 and 46-3",
+    "images": [
+      "data/mcq/images/283e49ed277357de5b06.png",
+      "data/mcq/images/0c2464a5c5037216d78f.png"
+    ],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 46, pp. 689–690, Figures 46-2 and 46-3",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T12:58:35+00:00",
+      "release": "v1066"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Granulation tissue, then slough.** Granulation is a sign of healing in the first wound. In the second, the yellow slough is the target for debridement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Epithelial tissue, then eschar.** The first bed lacks a covering of new skin. The second lacks the firmly attached brown, tan or black covering of eschar."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Epithelial tissue, then slough.** Slough fits the second bed, but epithelium would appear as islands of new skin or grow inward from the wound edges."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Granulation tissue, then eschar.** The first bed is granulating, but the yellow layer in the second wound is typical of slough."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The moist, grainy red surface in the first wound is granulation tissue. The yellow coating in the second wound is slough.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Epithelial tissue scores 1 on the Pressure Ulcer Scale for Healing, but the red granular bed in the first photograph scores 2.\n\nReference · Hazzard 8e, ch. 46, pp. 689–690, Figures 46-2 and 46-3."
+      }
+    ],
+    "explanation": "**The moist, grainy red surface in the first wound is granulation tissue. The yellow coating in the second wound is slough.**\n\n**A. Granulation tissue, then slough.** Granulation is a sign of healing in the first wound. In the second, the yellow slough is the target for debridement.\n**B. Epithelial tissue, then eschar.** The first bed lacks a covering of new skin. The second lacks the firmly attached brown, tan or black covering of eschar.\n**C. Epithelial tissue, then slough.** Slough fits the second bed, but epithelium would appear as islands of new skin or grow inward from the wound edges.\n**D. Granulation tissue, then eschar.** The first bed is granulating, but the yellow layer in the second wound is typical of slough.\n\nTrap: Epithelial tissue scores 1 on the Pressure Ulcer Scale for Healing, but the red granular bed in the first photograph scores 2.\n\nReference · Hazzard 8e, ch. 46, pp. 689–690, Figures 46-2 and 46-3."
+  },
+  {
+    "id": "mcq-4c1ed97e45dbe6a9aa7216d5",
+    "sourceIndex": 45855,
+    "kind": "practice",
+    "q": "The photograph shows the fingernail of a patient seen in a geriatric clinic. Which diagnosis best explains the appearance of the nail and surrounding skin?",
+    "o": [
+      "Subungual hematoma",
+      "Fungal nail infection",
+      "Psoriatic nail disease",
+      "Subungual melanoma"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "ref": "Hazzard 8e, ch. 93, pp. 1466–1467, Figure 93-19. Harrison 22e, pp. 386 and 389",
+    "images": [
+      "data/mcq/images/2c72040831ffd81ebe74.png"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1466–1467, Figure 93-19. Harrison 22e, pp. 386 and 389",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T12:58:35+00:00",
+      "release": "v1066"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Subungual hematoma.** A hematoma can mimic the dark streak. The adjacent brown pigment on the skin at the nail base argues against a simple bruise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fungal nail infection.** Fungal infection usually thickens and clouds the nail, with debris beneath it rather than a distinct longitudinal band."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Psoriatic nail disease.** Pitting or separation of the nail from its bed would support psoriasis more than this pattern of pigmentation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Subungual melanoma.** The lesion usually arises in the nail matrix beneath the proximal fold. A streak may appear without a visible mass."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An irregular brown streak along the nail, pigment on the proximal nail fold and distortion of the nail plate suggest subungual melanoma.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The black thread marks the biopsy site. Before calling the stripe a hematoma, look for brown pigment on the skin beside that stitch.\n\nReference · Hazzard 8e, ch. 93, pp. 1466–1467, Figure 93-19. Harrison 22e, pp. 386 and 389."
+      }
+    ],
+    "explanation": "**An irregular brown streak along the nail, pigment on the proximal nail fold and distortion of the nail plate suggest subungual melanoma.**\n\n**A. Subungual hematoma.** A hematoma can mimic the dark streak. The adjacent brown pigment on the skin at the nail base argues against a simple bruise.\n**B. Fungal nail infection.** Fungal infection usually thickens and clouds the nail, with debris beneath it rather than a distinct longitudinal band.\n**C. Psoriatic nail disease.** Pitting or separation of the nail from its bed would support psoriasis more than this pattern of pigmentation.\n**D. Subungual melanoma.** The lesion usually arises in the nail matrix beneath the proximal fold. A streak may appear without a visible mass.\n\nTrap: The black thread marks the biopsy site. Before calling the stripe a hematoma, look for brown pigment on the skin beside that stitch.\n\nReference · Hazzard 8e, ch. 93, pp. 1466–1467, Figure 93-19. Harrison 22e, pp. 386 and 389."
+  },
+  {
+    "kind": "practice",
+    "t": "Hazzard",
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "id": "mcq-024479086ca1bbe2df5c998f",
+    "sourceIndex": 45856,
+    "q": "An older woman comes to the clinic with left hand pain and difficulty gripping utensils. Her hand radiograph is shown. Which pattern of bony enlargement would match the narrowed joint spaces?",
+    "o": [
+      "Bouchard nodes on several fingers and a Heberden node on the index finger",
+      "Heberden nodes on several fingers and a Bouchard node on the middle finger",
+      "Bouchard nodes on several fingers and a Heberden node on the middle finger",
+      "Heberden nodes on several fingers and a Bouchard node on the index finger"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "images": [
+      "data/mcq/images/49f26a6300e3d43ddd7e.png"
+    ],
+    "ref": "Hazzard 8e, ch. 52, pp. 781–783, Figure 52-2",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 52, pp. 781–783, Figure 52-2",
+      "release": "v1066",
+      "changedAt": "2026-12-26T13:01:28+00:00",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bouchard nodes on several fingers and a Heberden node on the index finger.** Multiple Bouchard nodes would correspond to narrowing at several proximal interphalangeal joints. Here the repeated narrowing lies closer to the nails."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Heberden nodes on several fingers and a Bouchard node on the middle finger.** Trace the middle finger from its tip toward the palm. It has narrowing at both levels, so both types of node would fit that finger."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bouchard nodes on several fingers and a Heberden node on the middle finger.** A Heberden node would fit the end joint of the middle finger. The index, ring and little fingers show narrowing at the same level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Heberden nodes on several fingers and a Bouchard node on the index finger.** A Bouchard node on the index finger would correspond to its proximal interphalangeal joint. The conspicuous narrowing at that level is on the middle finger."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The distal interphalangeal joints are narrowed from index to little finger, matching the sites of Heberden nodes. The middle finger also shows proximal interphalangeal narrowing at the site of a Bouchard node.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: On the index finger, the conspicuous narrowing lies close to the nail. For a Bouchard node, compare the next row of joints toward the palm.\n\nReference · Hazzard 8e, ch. 52, pp. 781–783, Figure 52-2."
+      }
+    ],
+    "explanation": "**The distal interphalangeal joints are narrowed from index to little finger, matching the sites of Heberden nodes. The middle finger also shows proximal interphalangeal narrowing at the site of a Bouchard node.**\n\n**A. Bouchard nodes on several fingers and a Heberden node on the index finger.** Multiple Bouchard nodes would correspond to narrowing at several proximal interphalangeal joints. Here the repeated narrowing lies closer to the nails.\n**B. Heberden nodes on several fingers and a Bouchard node on the middle finger.** Trace the middle finger from its tip toward the palm. It has narrowing at both levels, so both types of node would fit that finger.\n**C. Bouchard nodes on several fingers and a Heberden node on the middle finger.** A Heberden node would fit the end joint of the middle finger. The index, ring and little fingers show narrowing at the same level.\n**D. Heberden nodes on several fingers and a Bouchard node on the index finger.** A Bouchard node on the index finger would correspond to its proximal interphalangeal joint. The conspicuous narrowing at that level is on the middle finger.\n\nTrap: On the index finger, the conspicuous narrowing lies close to the nail. For a Bouchard node, compare the next row of joints toward the palm.\n\nReference · Hazzard 8e, ch. 52, pp. 781–783, Figure 52-2."
+  },
+  {
+    "kind": "practice",
+    "t": "Hazzard",
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "id": "mcq-7e61acc2eae85e7f74c86eca",
+    "sourceIndex": 45857,
+    "q": "An older woman with a permanent pacemaker is admitted for rehabilitation. You review her chest radiograph to document her cardiac history. Which pacing system is shown?",
+    "o": [
+      "Single-chamber ventricular pacing",
+      "Conventional dual-chamber pacing",
+      "Cardiac resynchronization pacing",
+      "Single-chamber atrial pacing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "images": [
+      "data/mcq/images/fbf7a3c8f8dee0f7fda3.png"
+    ],
+    "ref": "Hazzard 8e, ch. 77, pp. 1197, 1199–1200, Figures 77-2A and 77-5A",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 77, pp. 1197, 1199–1200, Figures 77-2A and 77-5A",
+      "release": "v1066",
+      "changedAt": "2026-12-26T13:01:28+00:00",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Single-chamber ventricular pacing.** The red arrow identifies a right ventricular lead, which could fit single-chamber pacing. The green arrow identifies a separate atrial lead."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Conventional dual-chamber pacing.** A conventional dual-chamber pacemaker has leads in the right atrium and right ventricle. Those account for the green and red arrows only."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cardiac resynchronization pacing.** The lead running toward the patient’s left allows the device to pace the left ventricle alongside the right ventricle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Single-chamber atrial pacing.** The curved lead at the green arrow is atrial. A single atrial system would not have the ventricular lead marked in red."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The blue arrow marks the coronary sinus lead for left ventricular pacing. Together with the right ventricular lead at the red arrow, this identifies cardiac resynchronization pacing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A conventional dual-chamber system accounts for the right-sided pair. Look along the left heart border for an additional pacing lead.\n\nReference · Hazzard 8e, ch. 77, pp. 1197, 1199–1200, Figures 77-2A and 77-5A."
+      }
+    ],
+    "explanation": "**The blue arrow marks the coronary sinus lead for left ventricular pacing. Together with the right ventricular lead at the red arrow, this identifies cardiac resynchronization pacing.**\n\n**A. Single-chamber ventricular pacing.** The red arrow identifies a right ventricular lead, which could fit single-chamber pacing. The green arrow identifies a separate atrial lead.\n**B. Conventional dual-chamber pacing.** A conventional dual-chamber pacemaker has leads in the right atrium and right ventricle. Those account for the green and red arrows only.\n**C. Cardiac resynchronization pacing.** The lead running toward the patient’s left allows the device to pace the left ventricle alongside the right ventricle.\n**D. Single-chamber atrial pacing.** The curved lead at the green arrow is atrial. A single atrial system would not have the ventricular lead marked in red.\n\nTrap: A conventional dual-chamber system accounts for the right-sided pair. Look along the left heart border for an additional pacing lead.\n\nReference · Hazzard 8e, ch. 77, pp. 1197, 1199–1200, Figures 77-2A and 77-5A."
+  },
+  {
+    "id": "mcq-3eee29037488dc9ec1efe54d",
+    "sourceIndex": 45858,
+    "kind": "practice",
+    "q": "A woman is referred to a memory clinic for evaluation of cognitive decline. Her brain magnetic resonance images are shown. Which diagnosis does this pattern most strongly support?",
+    "o": [
+      "Typical Alzheimer disease",
+      "Normal pressure hydrocephalus",
+      "Frontotemporal lobar degeneration",
+      "Subcortical vascular dementia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The frontal and anterior temporal lobes have lost far more tissue than the posterior cortex. This pattern favors frontotemporal lobar degeneration.**\n\n**A. Typical Alzheimer disease.** Typical Alzheimer disease favors the hippocampi and posterior cortex, whereas the most striking loss here is anterior.\n**B. Normal pressure hydrocephalus.** Here the cortex around the enlarged ventricles is markedly thinned. Crowded sulci at the vertex would strengthen the case for hydrocephalus.\n**C. Frontotemporal lobar degeneration.** The axial view shows deep gaps between thin frontal gyri. The coronal view also shows bilateral temporal atrophy.\n**D. Subcortical vascular dementia.** Extensive, scattered white matter lesions would support a vascular cause. The dominant finding here is regional cortical loss.\n\nTrap: In normal pressure hydrocephalus the ventricles look too large for the amount of cortical loss. Here the surrounding gyri are strikingly thin.\n\nReference · Hazzard 8e, ch. 63, pp. 986–987, Figure 63-3, and p. 989. Harrison 22e, ch. 31, p. 197 and ch. 442, p. 3483.",
+    "ref": "Hazzard 8e, ch. 63, pp. 986–987, Figure 63-3, and p. 989. Harrison 22e, ch. 31, p. 197 and ch. 442, p. 3483",
+    "images": [
+      "data/mcq/images/126c5a03c91a7619b8c6.png"
+    ],
+    "imageCredit": "Hazzard 8e · Figure 63-3 · p. 987",
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 63, pp. 986–987, Figure 63-3, and p. 989. Harrison 22e, ch. 31, p. 197 and ch. 442, p. 3483",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:01:21+00:00",
+      "release": "v1066"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Typical Alzheimer disease.** Typical Alzheimer disease favors the hippocampi and posterior cortex, whereas the most striking loss here is anterior."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal pressure hydrocephalus.** Here the cortex around the enlarged ventricles is markedly thinned. Crowded sulci at the vertex would strengthen the case for hydrocephalus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Frontotemporal lobar degeneration.** The axial view shows deep gaps between thin frontal gyri. The coronal view also shows bilateral temporal atrophy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Subcortical vascular dementia.** Extensive, scattered white matter lesions would support a vascular cause. The dominant finding here is regional cortical loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The frontal and anterior temporal lobes have lost far more tissue than the posterior cortex. This pattern favors frontotemporal lobar degeneration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: In normal pressure hydrocephalus the ventricles look too large for the amount of cortical loss. Here the surrounding gyri are strikingly thin.\n\nReference · Hazzard 8e, ch. 63, pp. 986–987, Figure 63-3, and p. 989. Harrison 22e, ch. 31, p. 197 and ch. 442, p. 3483."
+      }
+    ]
+  },
+  {
+    "id": "mcq-84661c272973f1cbb829d1a1",
+    "sourceIndex": 45859,
+    "kind": "practice",
+    "q": "A 64-year-old man with hearing loss brings the pure-tone audiograms shown to his clinic visit. Which pattern should you document in his chart?",
+    "o": [
+      "Bilateral loss across low and high frequencies",
+      "Bilateral loss confined to high frequencies",
+      "A right-sided notch with normal left thresholds",
+      "A left-sided notch with normal right thresholds"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Both curves sit well below the normal range from the lowest pitches onward. The hearing loss affects low and high tones in both ears.**\n\n**A. Bilateral loss across low and high frequencies.** On each plot, a point farther down means that the listener needs a louder tone. The relatively flat curves show that the problem extends across the tested range.\n**B. Bilateral loss confined to high frequencies.** A high-frequency loss alone would spare the low tones. His right ear worsens at higher pitches, but the low tones are already affected.\n**C. A right-sided notch with normal left thresholds.** A notch would dip and recover around a narrow band of frequencies. The right trace stays down even at the highest pitch.\n**D. A left-sided notch with normal right thresholds.** An isolated left notch would leave the other frequencies in that ear near normal. The left trace here stays depressed across the range.\n\nTrap: The left trace looks fairly flat. Normal thresholds would lie much nearer the top of the chart, around 0 to 25 decibels.\n\nReference · Hazzard 8e, ch. 34, pp. 495–496, Figure 34-5.",
+    "ref": "Hazzard 8e, ch. 34, pp. 495–496, Figure 34-5",
+    "images": [
+      "data/mcq/images/459ca2a4983277644d85.png"
+    ],
+    "imageCredit": "Hazzard 8e · Figure 34-5B · p. 496",
+    "topic": 37,
+    "law": false,
+    "chapter": "34",
+    "chapterTitle": "HEARING LOSS: ASSESSMENT AND MANAGEMENT",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 34, pp. 495–496, Figure 34-5",
+      "outcome": "VERIFIED",
+      "route": "picture-cases",
+      "changedAt": "2026-12-26T13:01:21+00:00",
+      "release": "v1066"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bilateral loss across low and high frequencies.** On each plot, a point farther down means that the listener needs a louder tone. The relatively flat curves show that the problem extends across the tested range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bilateral loss confined to high frequencies.** A high-frequency loss alone would spare the low tones. His right ear worsens at higher pitches, but the low tones are already affected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A right-sided notch with normal left thresholds.** A notch would dip and recover around a narrow band of frequencies. The right trace stays down even at the highest pitch."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A left-sided notch with normal right thresholds.** An isolated left notch would leave the other frequencies in that ear near normal. The left trace here stays depressed across the range."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Both curves sit well below the normal range from the lowest pitches onward. The hearing loss affects low and high tones in both ears.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The left trace looks fairly flat. Normal thresholds would lie much nearer the top of the chart, around 0 to 25 decibels.\n\nReference · Hazzard 8e, ch. 34, pp. 495–496, Figure 34-5."
+      }
+    ]
   }
 ]
