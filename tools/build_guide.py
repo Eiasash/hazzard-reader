@@ -260,7 +260,7 @@ def steps(page, url):
     marked = control('#copy :is([data-marked],[data-range]):visible')
     page.locator('#highlightEditor').wait_for()
     yield ('Highlight',
-           'Hold a word, drag to the end of the passage and let go. Tap the highlight to change its colour, add a note or remove it. The notebook icon at the top keeps them all.',
+           'Hold a word, drag to the end of the passage and let go. Tap the highlight for its menu. Number starts a numbered list: every highlight after it takes the next number, until you tap Done. Erase removes it. More has the colours, a note and Erase several. The notebook icon at the top keeps them all.',
            (38,HEIGHT), [marked])
 
     go('?tab=chapters')
