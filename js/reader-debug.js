@@ -332,6 +332,10 @@
             if(out&&(view.q.accepted||[view.q.c]).includes(choice))u.count('crossRight');
           }
         }
+        if(name==='answer'&&view.q&&(view.kind==='paper'||view.kind==='test')){
+          const choice=Number(el.dataset.choice??el.dataset.option);
+          if(Number.isInteger(choice))u.step('choose',view.q.id,choice);
+        }
         if(name==='answer sources'&&!el.parentElement.open)u.count('sources');
         else if(Object.hasOwn(counter,name))u.count(counter[name]);
         else if(el.matches('a[href]')&&el.closest('.mcq-question,.sim-page')){
@@ -426,7 +430,7 @@
     ['.topic-performance-row','topic performance'],['.all-topics','all topics list'],['[data-card-passage]','card passage'],
     ...byControl('kind',{past:'past exams',practice:'practice questions',drug:'medicine filter',class:'medicine classes'}),
     ...byControl('track',{Subspec:'subspecialty',Basic:'basic'}),
-    ...byControl('mode',{all:'all questions',unanswered:'not answered',saved:'saved questions',wrong:'wrong questions'}),
+    ...byControl('mode',{all:'all questions',unanswered:'not answered',saved:'saved questions',wrong:'wrong questions',weak:'weak questions'}),
     ['[data-filter-unanswered]','not answered only'],['.question-search select','find scope'],
     ['.chapter-switch [data-summary-mode=quick]','revision tab'],['.chapter-switch a[href*="view=questions"]','questions tab'],
     ['.chapter-switch [data-summary-mode=full],.chapter-switch a[href*="articles"]','summary tab'],['.chapter-switch a','book tab'],
@@ -469,7 +473,7 @@
     ['[data-layout=grid]','table grid'],['[data-layout=cards]','table cards'],['.table-close','close table'],['.table-fit','fit table'],
     ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
     ['.zoom-out,[data-zoom=out]','zoom out'],['img[role=button]','open picture'],['a.pg','page link'],
-    ['#copy a[href*="chapter=bank"]','reading question'],['#copy a[href*="chapter="]','reading chapter'],['a[target=_blank]','external link'],
+    ['.study-abbr','explain abbreviation'],['#copy a[href*="chapter=bank"]','reading question'],['#copy a[href*="chapter="]','reading chapter'],['a[target=_blank]','external link'],
     ['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
     ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
     ['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
@@ -481,7 +485,7 @@
     ...byControl('debug',{copy:'copy log',save:'save log',clear:'clear log',errors:'clear errors',all:'clear errors and usage',cancel:'cancel clear'}),
     ['.tip','help'],['.sheet-close','close sheet'],['.sheet-row','sheet choice'],['[data-panel]','panel'],
     ['.memory-hook>summary','memory aid'],['.cram-card>summary','key numbers chapter'],['summary','section'],['a[href],[role=link]','link'],['textarea','edit note'],['input','field'],['select','select'],
-    ['.study-abbr','explain abbreviation'],['.study-diagram svg[role=button]','open diagram'],
+['.study-diagram svg[role=button]','open diagram'],
     ['.directory-filter-trigger','question filters'],['.directory-more','show more questions'],
     ['.question-navigator button','question navigator'],['.directory-filter button','question filters'],
     ['.choice-chips button','choose filter'],['.settings-group button','settings action'],
@@ -537,7 +541,7 @@
       }
     }
     let previousSearch,exposureWrite;
-    let frameAttempts=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
+    let frameAttempts=new WeakMap(),frameTimes=new WeakMap(),attempt,watching=false,returnTo,recentReturn,arrival;
     const readyToRead=5000;
     let sitting=0,taps=0,started=false,answeredAt=-Infinity;
     function answerClock(q){
@@ -623,7 +627,7 @@
     function endPhase(){
       if(meta.phase==='explanation'){
         saveExposure();attempt=null;watching=false;
-      }
+      }else if(meta.phase==='question'&&meta.token)frameTimes.set(meta.token,phaseTime);
       phaseTime=depth=0;chosen=false;
     }
     function charge(ms){
@@ -676,6 +680,7 @@
       if(now-last>=gap){
         if(meta.read||meta.q)returnTo={name,heading:heading(),token:meta.token};
         leave();endPhase();part=null;searches.clear();started=false;sitting=taps=0;
+        phaseTime=meta.phase==='question'&&frameTimes.get(meta.token)||0;
       }
       wall=stamp;at=now;
       if(input)last=now;
@@ -719,7 +724,11 @@
         if(info.total>0)tab.p=Math.max(tab.p||0,Math.ceil(4*(info.position+1)/info.total));
       }
       const changed=meta.phase!==info.phase||meta.token!==info.token||meta.kind!==info.kind;
-      if(changed)endPhase();
+      if(changed){
+        endPhase();
+        // The List or a note does not end the time spent on an open question.
+        if(info.phase==='question'&&info.token)phaseTime=frameTimes.get(info.token)||0;
+      }
       if(changed||next!==name)step(info.phase||'screen',next,info.q?.id||'',info.read||'');
       name=next;meta=info;
       // List hides the explanation. Resume the same grade only while that
@@ -831,7 +840,9 @@
       const list=row().marks||=[];
       let entry=list.find(r=>Object.keys(place).every(k=>place[k]===r[k]));
       if(!entry){entry=place;list.push(entry)}
-      for(const [k,n] of Object.entries(values))if(Number.isSafeInteger(n)&&n>0)inc(entry,k,n);
+      for(const [k,n] of Object.entries(values))if(Number.isSafeInteger(n)&&n>0){
+        inc(entry,k,n);step('mark',k,(place.ch||'')+'/'+(place.tab||''),place.h||'');
+      }
     }
     function opened(ch,type,title){
       const list=row().opened||=[];
@@ -839,6 +850,7 @@
       title=title||(type==='figure'&&meta.q?'Question picture':null);
       const entry=list.find(r=>r.ch===ch&&r.title===title&&r.type===type);
       if(entry)entry.n++;else list.push({ch,type,title,n:1});
+      step('opened',type,ch||'',title||'');
       if(type==='table')tableOpen(ch,title);
     }
     // Watch only the current viewer. Its contents can switch between
@@ -1132,7 +1144,14 @@
     }
     // This records an interruption, not a diagnosis of its cause. A background
     // close or a normal update ends the visit before the next launch.
+    const leftKey='hazzard-visit-left';
     let firstLaunch=true;
+    try{
+      // A refresh, an update and a link to another page say goodbye first.
+      const left=Number(sessionStorage.getItem(leftKey));sessionStorage.removeItem(leftKey);
+      if(left&&Date.now()-left<60000)firstLaunch=false;
+    }catch{}
+    addEventListener('pagehide',()=>{try{sessionStorage.setItem(leftKey,String(Date.now()));}catch{}});
     const runId=crypto.randomUUID();
     function running(on){
       if(!matchMedia('(display-mode: standalone)').matches)return;
@@ -1161,7 +1180,7 @@
     document.addEventListener('visibilitychange',()=>document.hidden?hide():resume());
     function reset(){
       forgetPending();studied.clear();previousSearch=null;
-      frameAttempts=new WeakMap();attempt=arrival=returnTo=recentReturn=null;started=watching=false;sitting=taps=0;
+      frameAttempts=new WeakMap();frameTimes=new WeakMap();attempt=arrival=returnTo=recentReturn=null;started=watching=false;sitting=taps=0;
       data=local();part=visit=from=null;phaseTime=depth=studyTime=0;chosen=false;searches.clear();
       at=last=writeAt=performance.now();wall=Date.now();cal=date(wall);
     }
@@ -1267,6 +1286,7 @@
       else if(label==='reading link'||label==='reading chapter'||label==='page link'){arrive('reading link');arrival.pending=true;}
       if(label==='font size')inc(bucket(row(),'sizes',name),['small','medium','large'].includes(el.dataset.size)?el.dataset.size:'other');
       if(!el){
+        if(node.closest?.('#imageZoom,#tableViewer'))return;
         const owner=node.closest?.(target);
         const spot=names[owners.findIndex(s=>owner?.matches(s))];
         fault('miss '+(spot&&spot!=='Side panel'?spot:name||'Reader background'));

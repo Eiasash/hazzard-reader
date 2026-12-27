@@ -1833,7 +1833,8 @@ function followScroll(scroller,root=false){
   }
   if(readingTools?.activeMark&&now<=scrollIntentUntil)readingTools?.dismissMarkBar();
   if(scroller.id==='mcqViewport'&&questionScreenOpen()&&!scroller.matches('.is-directory,:has(.sim-result-breakdown)'))return;
-  if(y<=2){setHeaderHidden(false);postTouchUpTravel=0;return;}
+  // The space above the text belongs to the bar. Never leave it empty near the top.
+  if(y<=2||delta<0&&y<(lastHeaderHeight||0)){setHeaderHidden(false);postTouchUpTravel=0;return;}
   if(maxY>40&&y>=maxY-2)return;
   if(delta>0){
     postTouchUpTravel=0;

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1095",
+      "date": "2026-12-27",
+      "changes": [
+        "Diagnostics now shows the same weak topics, in the same order, as Weak in Questions & progress. Until now it left out the required articles.",
+        "While you scroll back up a page, the title and tabs return near the top. They used to leave an empty strip there.",
+        "Diagnostics no longer shows zeros for things it has not recorded yet."
+      ]
+    },
+    {
       "version": "v1094",
       "date": "2026-12-27",
       "changes": [

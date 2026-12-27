@@ -167,7 +167,7 @@
       const key=id+'|'+token,early=index.exposures.get(key);
       if(!early||early.sec<=sec)index.exposures.set(key,{sec,opened:!!opened||!!early?.opened});
     }
-    index.chapterOf=new Map();index.past=new Set();
+    index.chapterOf=new Map();index.past=new Set();index.firsts=new Map();index.seen=new Map();
     const episodes=index.episodes=new Map(),read=index.read=new Map();
     const chapters=index.byChapter=Object.create(null);
     const topicFor=key=>chapters[key]||={first:{right:0,wrong:0},before:{right:0,wrong:0},after:{right:0,wrong:0},justRead:0,open:0};
@@ -212,7 +212,7 @@
       const key=q.topic??'unknown',ch=String(q.chapter||'').replace(/^ima-harrison-\d+e-ch/,'H');
       index.chapterOf.set(q.id,ch);if(q.kind==='past')index.past.add(q.id);
       const chapter=topicFor(ch);
-      const seen=valid.at(-1)[0]*60000;
+      const seen=valid.at(-1)[0]*60000;index.seen.set(q.id,seen);
       chapter.lastSeen=Math.max(chapter.lastSeen||0,seen);
       if(stop-Date.parse(HazzardReview.day(seen))<30*86400000)index.opened.add(ch);
       const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
@@ -241,7 +241,7 @@
           }
           if(index.timelineSince&&at>=index.timelineSince)outcome(chapter[last?'after':'before'],e);
           const label=e[1]==='c'?'firstRight':'firstWrong';
-          answer[label]++;topic[label]++;outcome(chapter.first,e);
+          answer[label]++;topic[label]++;outcome(chapter.first,e);index.firsts.set(q.id,e[1]==='c');
           outcome(by(answer.firstByHour,hour.format(ms)),e);
         }
         if(e[6]==null)answer.unknownAnswerTime++;
@@ -291,6 +291,14 @@
         const opened=new Set(recent.flatMap(row=>[...Object.keys(row.r||{}).map(place=>place.split('/')[0]),...(row.marks||[]).map(r=>r.ch)]));
         Object.assign(index,{opened,days:span,openMisses:{},log:m.s.log.value,timelineSince:span.find(d=>d.path?.length)?.path[0][0]});
         index.outcomes=attempts(m,index,today);
+        // The same list, order and counts as Weak in Questions & progress.
+        const scope=new Set(m.all.filter(q=>q.kind!=='past'||q.t?.endsWith('-Subspec')).map(q=>q.id));
+        index.weak=(await HazzardStats.weakSpots(scope)).rows.map(row=>{
+          const tries=row.list.filter(q=>index.firsts.has(q.id)),times=row.list.map(q=>index.seen.get(q.id)||0);
+          const last=Math.max(0,...times,index.read.get(String(row.chapter||''))?.at(-1)||0);
+          return {topic:row.name,mistakes:row.misses.length,share:tenth(row.share),newRight:tries.filter(q=>index.firsts.get(q.id)).length,
+            newTries:tries.length,last:last?HazzardReview.day(last):null};
+        });
         const weights=examShares||{},papers=m.questions.filter(q=>q.kind==='past'&&q.t.endsWith('-Subspec')).length;
         for(const [key,times]of index.read){
           const c=index.byChapter[key];if(c)c.lastSeen=Math.max(c.lastSeen||0,times.at(-1));
@@ -412,7 +420,7 @@
     const events=recent.flatMap(d=>d.path||[]).sort((a,b)=>a[0]-b[0]);
     const slowest=[],questions=[],searches=new Map(),landings=[],missed={},minutes={reading:0,questions:0,around:0,offline:0};
     const reasonTimes={},disclosures={},repeat={},newest=new Map(),numbered=new Map(),interruptions=[];
-    let latestSearch,link,opened;
+    let latestSearch,link,opened,page='';
     let searchesToCheck=0,uncleanExits=0,recoveredAnswers=0,crossedRight=0;
     const detailed=HazzardDebug.includeStudyDetails;
     for(const r of recent){
@@ -445,7 +453,7 @@
       if(kind==='open')slowest.push({at,screen:a,ms:b});
       if(kind==='list')numbered.set(a+'|'+b+'|'+first,{page:a,section:b,unit:first,count:c});
       if(kind==='restart')interruptions.push({at,endedWithoutClosing:true,recoveredAnswers:a});
-      if(kind==='question'&&b){
+      if(kind==='question'&&b&&!newest.has(b)){
         const pending={at,id:b,outcome:'unanswered'};
         questions.push(pending);newest.set(b,pending);
       }
@@ -467,10 +475,11 @@
       }
       if(kind==='search'){
         // A page that was opened and read answered its search.
-        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000&&!(a-latestSearch.hitAt>=10000))latestSearch.failed='searched again';
+        if(latestSearch&&latestSearch.key!==a&&at-latestSearch.at<60000&&!(a-latestSearch.hitAt>=10000))latestSearch.failed||='searched again';
         latestSearch={key:a,at,box:b,words:c,...(first?{failed:'no exact match'}:{})};
         searches.set(a,latestSearch);
       }
+      if(kind==='choose'&&newest.has(a))(newest.get(a).choices||=[]).push(b);
       if(kind==='cross'&&newest.has(a)){
         const item=newest.get(a),out=new Set(item.crossed);
         if(c)out.add(b);else out.delete(b);
@@ -478,6 +487,8 @@
       }
       if(kind==='result'&&searches.has(a)){
         opened=searches.get(a);opened.opened=b;opened.hitAt=at;
+        // Find and Medicines open their hit on the page already shown.
+        if(['Page','Medicines'].includes(opened.box))opened.page=page;
       }
       if(kind==='link'){link={at,id:a,chapter:b};landings.push(link);}
       if(kind==='destination'&&link)link.page=a;
@@ -488,6 +499,7 @@
         if(kind==='screen'&&c){
           if(opened&&opened.page&&opened.page.split('/')[0]!==c.split('/')[0]&&at-opened.hitAt<10000)opened.failed='changed chapter';
           if(opened&&!opened.page)opened.page=c;
+          page=c;
         }
       }
     }
@@ -541,7 +553,7 @@
     }
     const controls={};
     for(const day of span)merge(controls,day.c);
-    const {topics,log,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
+    const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
     return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,
       omitted:{localRows:source.omitted||0,days:0,weeks:0},days};
   }
@@ -582,7 +594,6 @@
   }
   function showWeek(table,usage){
     const week=usage?.summary?.['7d'];
-    const seconds=n=>n==null?'unknown':n+' s';
     const duration=n=>n<60?Math.max(1,Math.round(n))+' sec':Math.round(n/60)+' min';
     let body=document.createElement('tbody');
     const show=host=>{host.hidden=!body.rows.length;host.tBodies[0]?.remove();host.append(body);body=document.createElement('tbody');};
@@ -601,10 +612,10 @@
     }
     const chapters=week?.study?.topChapters||[],result=usage?.outcomes;
     const studied=week?.sittings?chapters.filter(([,seconds,answers,marks])=>seconds>=5||answers||marks):[];
-    for(const item of usage?.lastSeven?.byTopic.filter(r=>r.open).slice(0,3)||[]){
-      const {right=0,wrong=0}=item.first||{},tries=right+wrong;
-      row(item.topic,[item.open+' still wrong',...(tries?[right+' of '+tries+' right this week']:[]),
-        (item.asked||0)+' past questions','Last studied '+item.lastSeen.split('-').reverse().join('.')]);
+    for(const item of usage?.weak?.slice(0,3)||[]){
+      row(item.topic,[item.mistakes+(item.mistakes===1?' mistake':' mistakes'),item.share+'% of the exam',
+        ...(item.newTries?['New this week: '+item.newRight+' of '+item.newTries+' right']:[]),
+        ...(item.last?['Last studied '+item.last.split('-').reverse().join('.')]:[])]);
     }
     show(table.previousElementSibling);
     row('Answers',result?.answers??week?.answers??'Unknown');
@@ -618,14 +629,14 @@
       row('Study pattern',count+(count===1?' sitting':' sittings')+
         (typical==null?'':(count===1?' of ':', usually ')+duration(typical)));
       if(week.medianQuestionSec!=null||week.medianAfterWrongSec!=null)
-        row('Usual time',seconds(week.medianQuestionSec)+' on a question · '+seconds(week.medianAfterWrongSec)+' on the reason after a miss');
+        row('Usual time',[[week.medianQuestionSec,'on a question'],[week.medianAfterWrongSec,'on the reason after a miss']]
+          .filter(([n])=>n!=null).map(([n,what])=>n+' s '+what));
       const m=usage.lastSeven.minutes;
       if(m.reading||m.questions||m.around)row('Recorded minutes',m.reading+' reading · '+m.questions+' questions · '+m.around+' elsewhere');
-      row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
+      if(week.medianAfterWrongSec!=null)row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
       if(usage.lastSeven.crossedRight>0)row('Crossed out the right answer',usage.lastSeven.crossedRight);
-      row('Searches that led nowhere',usage.lastSeven.searchesToCheck);
-      const again=entries(usage.lastSeven.repeatedTapsOrBack)[0];
-      if(again)row('Repeated taps or Back',again[0]+' · '+again[1]);
+      const searches=usage.lastSeven.searches?.length;
+      if(searches)row('Searches that led nowhere',usage.lastSeven.searchesToCheck+' of '+searches);
     }
     if(usage?.recordedSince)row('Recording began',usage.recordedSince.split('-').reverse().join('.'));
     if(result?.firstByHour){
@@ -660,7 +671,7 @@
       <dialog id="clearDebugLog" aria-labelledby="clearDebugQuestion"><p id="clearDebugQuestion">What do you want to clear? Your notebook is kept.</p>
         <form method="dialog"><button autofocus data-debug="cancel">Cancel</button><button data-debug="errors">Errors only</button><button data-debug="all">Errors and usage</button></form>
       </dialog>
-      <table hidden><caption>Still wrong, most asked first</caption></table>
+      <table hidden><caption>Weak topics, most asked first</caption></table>
       <table><caption>Last 7 days</caption></table>
       <p>Backup → Save file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order.</p>
       <p role="status"></p>`);
@@ -669,9 +680,9 @@
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);
     function describe(records){
-      summary.textContent=records&&!records.unavailable?
-        records.errors+(records.errors===1?' error':' errors')+' · '+records.releases+(records.releases===1?' release':' releases')+
-          ' · '+records.updateEvents+(records.updateEvents===1?' update event':' update events'):'';
+      // The file keeps the updates and releases. Here only errors count.
+      summary.textContent=records&&!records.unavailable&&records.errors?
+        records.errors+(records.errors===1?' error is':' errors are')+' in the log. Save file sends '+(records.errors===1?'it':'them')+' along.':'';
     }
     HazzardDebug.show=async()=>{
       await H.release(window.HazzardRelease?.version);
