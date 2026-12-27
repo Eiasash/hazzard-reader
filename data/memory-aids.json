@@ -10697,13 +10697,14 @@
           {
             "title": "",
             "items": [
+              "Now operate on the day of admission or the day after.",
               "Walking with a walker before the fall is not a reason to avoid surgery. Asked in 2020.",
               "The 24-hour mortality benefit is observational; without surgery, bed rest carries 3.8 times the risk of death at 30 days compared with early mobilization. Asked in 2022.",
               "Trap: the 6-hour target of the HIP ATTACK trial did not lower 90-day mortality or major complications."
             ]
           }
         ],
-        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; Jain, Int Orthop 2003; HIP ATTACK, Lancet 2020; AAOS 2021",
+        "source": "Hazzard 8e, p795, 797; Bhandari & Swiontkowski, NEJM 2017; Jain, Int Orthop 2003; HIP ATTACK, Lancet 2020; AAOS 2021; NICE CG124, 2023",
         "tested": [
           {
             "sitting": "2020",
@@ -10727,7 +10728,7 @@
             "title": "",
             "items": [
               "Orthogeriatric collaboration goes with a shorter stay and lower in-hospital and long-term mortality. Asked in 2021.",
-              "On apixaban, general anesthesia avoids the wait before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
+              "On apixaban, general anesthesia avoids the wait of at least 72 hours before a spinal; neither technique lowers mortality or delirium. Asked in 2025, then cancelled."
             ]
           }
         ],

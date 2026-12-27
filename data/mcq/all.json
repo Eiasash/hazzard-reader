@@ -3556,7 +3556,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**About 36% of men die within a year after hip fracture. For a previously independent survivor, needing a walking aid at a year is still possible.**\n\n**A. הסיכון לתמותה תוך שנה בגברים לאחר שבר בצואר הירך מגיע ל- 36%.** About 36% of men and 18% of women die within the first year after hip fracture.\n**B. 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to 50% of previously independent older adults may need a cane or walker a year later. Three quarters overstates that estimate.\n**C. הסיכון לפצעי לחץ לאחר שבר בצואר הירך הוא כ- 10% בחודש הראשון.** About 5% developed a pressure injury of stage II or worse within 21 days. The estimate depends on both severity and time.\n**D. דיכאון משני לשבר בצואר הירך נשאר בדרך כלל לטווח ארוך לאחר השיפור התפקודי.** Depressive symptoms often improve within two months with limited intervention. They need not persist after functional recovery.\n\nTrap: Do not turn possible dependence on a walking aid into a prediction of permanent disability. Neither population estimate tells this man exactly how far he will recover.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 799, 801 and Ch. 46, p. 679.",
+    "explanation": "**About 36% of men die within a year after hip fracture. For a previously independent survivor, needing a walking aid at a year is still possible.**\n\n**A. הסיכון לתמותה תוך שנה בגברים לאחר שבר בצואר הירך מגיע ל- 36%.** About 36% of men and 18% of women die within the first year after hip fracture.\n**B. 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to 50% of previously independent older adults may need a cane or walker a year later. The exam follows this figure, so 75% is too high here. A review article counts more: 80% of those who lived in the community use a walking aid at one year.\n**C. הסיכון לפצעי לחץ לאחר שבר בצואר הירך הוא כ- 10% בחודש הראשון.** About 5% developed a pressure injury of stage II or worse within 21 days. The estimate depends on both severity and time.\n**D. דיכאון משני לשבר בצואר הירך נשאר בדרך כלל לטווח ארוך לאחר השיפור התפקודי.** Depressive symptoms often improve within two months with limited intervention. They need not persist after functional recovery.\n\nTrap: Do not turn possible dependence on a walking aid into a prediction of permanent disability. Neither population estimate tells this man exactly how far he will recover.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 799, 801 and Ch. 46, p. 679. Bhandari and Swiontkowski, NEJM 2017, PDF p. 2.",
     "ref": "Hazzard 7e · p. 1827,1832,1834",
     "images": [],
     "topic": 48,
@@ -3591,7 +3591,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to 50% of previously independent older adults may need a cane or walker a year later. Three quarters overstates that estimate."
+          "body": ". 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to 50% of previously independent older adults may need a cane or walker a year later. The exam follows this figure, so 75% is too high here. A review article counts more: 80% of those who lived in the community use a walking aid at one year."
         }
       ],
       [
@@ -3634,7 +3634,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not turn possible dependence on a walking aid into a prediction of permanent disability. Neither population estimate tells this man exactly how far he will recover.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 799, 801 and Ch. 46, p. 679."
+        "text": "\nTrap: Do not turn possible dependence on a walking aid into a prediction of permanent disability. Neither population estimate tells this man exactly how far he will recover.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 799, 801 and Ch. 46, p. 679. Bhandari and Swiontkowski, NEJM 2017, PDF p. 2."
       }
     ]
   },
@@ -244266,7 +244266,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**All choices received credit after cancellation. Neither technique clearly lowers delirium or mortality, and apixaban raises bleeding risk with spinal or epidural anesthesia.**\n\n**A. הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia can avoid waiting solely for a spinal block. The surgical team still needs to assess bleeding risk before proceeding.\n**B. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Delirium rates were similar after spinal and general anesthesia. Decisions about interrupting apixaban require a separate assessment.\n**C. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Regional anesthesia did not lower 30-day mortality compared with general anesthesia for hip fracture surgery.\n**D. הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** Reduced postoperative opioid use is associated with regional techniques as part of a multimodal pain plan.\n\nTrap: Do not assume a fixed interruption of apixaban makes spinal anesthesia safe. The team must plan anticoagulant timing around the proposed block.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Regional anesthesia showed no clear advantage over general anesthesia for mortality or delirium after hip fracture.\n\nReference · Hazzard 8e, Ch. 28, pp. 384–385, 388–389, and Ch. 53, p. 797. Neuman et al., REGAIN, 2021, PMID 34623788, Conclusions.",
+    "explanation": "**After hip fracture surgery no difference was found between spinal and general anesthesia in deaths or delirium. What differs is the wait: apixaban for atrial fibrillation is stopped at least 72 hours before a spinal.**\n\n**A. הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia avoids the 72 hours that a spinal needs. Experts find surgery reasonable even within 36 hours of the last dose, and general anesthesia too if the estimated kidney filtration rate is above 60.\n**B. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Two days are too short: the guideline asks for at least 72 hours, or a drug level if the block must come sooner. Delirium was as frequent after spinal as after general anesthesia.\n**C. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Two days are too short here as well. Regional anesthesia did not lower 30-day mortality compared with general anesthesia for hip fracture surgery.\n**D. הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** Reduced postoperative opioid use is associated with regional techniques as part of a multimodal pain plan.\n\nTrap: Two days without apixaban sound long enough for a spinal. Waiting the full 72 hours would delay an operation that belongs on the day of admission or the day after.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Regional anesthesia showed no clear advantage over general anesthesia for mortality or delirium after hip fracture.\n\nReference · Hazzard 8e, Ch. 28, pp. 384–385, 388–389, and Ch. 53, p. 797. Neuman et al., REGAIN, 2021, PMID 34623788, Conclusions. American Society of Regional Anesthesia and Pain Medicine, fifth edition, PDF pp. 2, 8. International consensus on hip fracture and direct oral anticoagulants, 2024, PMID 38319797. NICE CG124, recommendation 1.2.1.",
     "ref": "Hazzard 8e · p. 869",
     "images": [],
     "topic": 38,
@@ -244292,21 +244292,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia can avoid waiting solely for a spinal block. The surgical team still needs to assess bleeding risk before proceeding."
+          "body": ". הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia avoids the 72 hours that a spinal needs. Experts find surgery reasonable even within 36 hours of the last dose, and general anesthesia too if the estimated kidney filtration rate is above 60."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Delirium rates were similar after spinal and general anesthesia. Decisions about interrupting apixaban require a separate assessment."
+          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Two days are too short: the guideline asks for at least 72 hours, or a drug level if the block must come sooner. Delirium was as frequent after spinal as after general anesthesia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Regional anesthesia did not lower 30-day mortality compared with general anesthesia for hip fracture surgery."
+          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Two days are too short here as well. Regional anesthesia did not lower 30-day mortality compared with general anesthesia for hip fracture surgery."
         }
       ],
       [
@@ -244319,7 +244319,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**All choices received credit after cancellation. Neither technique clearly lowers delirium or mortality, and apixaban raises bleeding risk with spinal or epidural anesthesia.**\n"
+        "text": "**After hip fracture surgery no difference was found between spinal and general anesthesia in deaths or delirium. What differs is the wait: apixaban for atrial fibrillation is stopped at least 72 hours before a spinal.**\n"
       },
       {
         "options": [
@@ -244342,7 +244342,7 @@
         ]
       },
       {
-        "text": "\nTrap: Do not assume a fixed interruption of apixaban makes spinal anesthesia safe. The team must plan anticoagulant timing around the proposed block.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Regional anesthesia showed no clear advantage over general anesthesia for mortality or delirium after hip fracture.\n\nReference · Hazzard 8e, Ch. 28, pp. 384–385, 388–389, and Ch. 53, p. 797. Neuman et al., REGAIN, 2021, PMID 34623788, Conclusions."
+        "text": "\nTrap: Two days without apixaban sound long enough for a spinal. Waiting the full 72 hours would delay an operation that belongs on the day of admission or the day after.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Regional anesthesia showed no clear advantage over general anesthesia for mortality or delirium after hip fracture.\n\nReference · Hazzard 8e, Ch. 28, pp. 384–385, 388–389, and Ch. 53, p. 797. Neuman et al., REGAIN, 2021, PMID 34623788, Conclusions. American Society of Regional Anesthesia and Pain Medicine, fifth edition, PDF pp. 2, 8. International consensus on hip fracture and direct oral anticoagulants, 2024, PMID 38319797. NICE CG124, recommendation 1.2.1."
       }
     ]
   },
@@ -716058,7 +716058,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Schedule senna each evening. Regular opioid use and limited mobility put him at high risk of constipation between therapy sessions.**\n\n**A. Senna on request.** As-needed laxatives wait until constipation is established, and older patients often do not report it. They would fit a mobile patient without opioids.\n**B. Senna every evening.** Immobility with regular opioids makes constipation very likely, and the risk lasts throughout rehabilitation. Give a regular laxative with fluids and toileting after meals.\n**C. Daily stool chart without treatment.** Recording stools is part of care but prevents nothing by itself. It would be enough if his risk were low.\n**D. Home hazard visit before discharge.** A home visit can guide fall prevention after discharge. It does not address the immediate bowel risk during inpatient rehabilitation.\n\nTrap: Senna on request depends on the patient reporting constipation. Some older patients do not volunteer that complaint.\n\nReference · Hazzard 8e, Ch. 53, p. 801.",
+    "explanation": "**Schedule senna each evening. Regular opioid use and limited mobility put him at high risk of constipation between therapy sessions.**\n\n**A. Senna on request.** A laxative on request starts only when he is constipated and asks, while opioids and lying still already put him at high risk. It would fit a mobile patient without opioids.\n**B. Senna every evening.** Immobility with regular opioids makes constipation very likely, and the risk lasts throughout rehabilitation. Add regular toileting after breakfast.\n**C. Daily stool chart without treatment.** Recording stools is part of care but prevents nothing by itself. It would be enough if his risk were low.\n**D. Home hazard visit before discharge.** A home visit can guide fall prevention after discharge. It does not address the immediate bowel risk during inpatient rehabilitation.\n\nTrap: Senna on request sounds enough while he has no complaint. With regular opioids and little movement, constipation should be prevented, not awaited.\n\nReference · Hazzard 8e, Ch. 53, p. 801 and Ch. 87, p. 1380.",
     "explanationParts": [
       {
         "text": "**Schedule senna each evening. Regular opioid use and limited mobility put him at high risk of constipation between therapy sessions.**\n"
@@ -716084,7 +716084,7 @@
         ]
       },
       {
-        "text": "\nTrap: Senna on request depends on the patient reporting constipation. Some older patients do not volunteer that complaint.\n\nReference · Hazzard 8e, Ch. 53, p. 801."
+        "text": "\nTrap: Senna on request sounds enough while he has no complaint. With regular opioids and little movement, constipation should be prevented, not awaited.\n\nReference · Hazzard 8e, Ch. 53, p. 801 and Ch. 87, p. 1380."
       }
     ],
     "optionRationales": [
@@ -716092,14 +716092,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Senna on request.** As-needed laxatives wait until constipation is established, and older patients often do not report it. They would fit a mobile patient without opioids."
+          "body": ". Senna on request.** A laxative on request starts only when he is constipated and asks, while opioids and lying still already put him at high risk. It would fit a mobile patient without opioids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Senna every evening.** Immobility with regular opioids makes constipation very likely, and the risk lasts throughout rehabilitation. Give a regular laxative with fluids and toileting after meals."
+          "body": ". Senna every evening.** Immobility with regular opioids makes constipation very likely, and the risk lasts throughout rehabilitation. Add regular toileting after breakfast."
         }
       ],
       [
@@ -793215,7 +793215,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In the year after a hip fracture, older women lose more bone mineral density at the opposite femoral neck than at the total hip. These losses far exceed the loss expected in women of the same age.**\n\n**A. In women, muscle mass falls within two months, and fat mass falls during the year.** Muscle mass does fall by 3% to 6% within 2 months, but fat mass moves the other way and rises by 3% to 4% during the year.\n**B. In men, bone density of the opposite hip is preserved during the year.** Men are not spared, because they also lose bone in the opposite hip faster than aging alone would explain.\n**C. In women, bone density falls more at the opposite femoral neck than at the total hip.** Women lose more than 4.5% at the opposite femoral neck, compared with nearly 3% at the total hip.\n**D. In women, bone density of the total hip falls at the rate expected for age.** The loss is many times the 0.5% expected in women of the same age, comorbidity and starting bone density.\n\nTrap: Do not infer a fall in fat mass from the early loss of muscle. The two compartments change in opposite directions during recovery.\n\nReference · Hazzard 8e, Ch. 53, p. 796.",
+    "explanation": "**In the year after a hip fracture, older women lose more bone mineral density at the opposite femoral neck than at the total hip. These losses far exceed the loss expected in women of the same age.**\n\n**A. In women, muscle mass falls within two months, and fat mass falls during the year.** Muscle mass does fall by 3% to 6% within 2 months, but fat mass moves the other way and rises by 3% to 4% during the year.\n**B. In men, bone density of the opposite hip is preserved during the year.** Men are not spared, because they also lose bone in the opposite hip faster than aging alone would explain.\n**C. In women, bone density falls more at the opposite femoral neck than at the total hip.** Women lose more than 4.5% at the opposite femoral neck, compared with nearly 3% at the total hip.\n**D. In women, bone density of the total hip falls at the rate expected for age.** Total hip density falls by nearly 3% in the year, faster than expected in similar women. The expected 0.5% belongs to the femoral neck, where they lose more than 4.5%.\n\nTrap: Do not infer a fall in fat mass from the early loss of muscle. The two compartments change in opposite directions during recovery.\n\nReference · Hazzard 8e, Ch. 53, p. 796.",
     "ref": "Hazzard 8e, Ch. 53, p. 796",
     "images": [],
     "topic": 48,
@@ -793255,7 +793255,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". In women, bone density of the total hip falls at the rate expected for age.** The loss is many times the 0.5% expected in women of the same age, comorbidity and starting bone density."
+          "body": ". In women, bone density of the total hip falls at the rate expected for age.** Total hip density falls by nearly 3% in the year, faster than expected in similar women. The expected 0.5% belongs to the femoral neck, where they lose more than 4.5%."
         }
       ]
     ],
