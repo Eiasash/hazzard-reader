@@ -187,7 +187,7 @@ Simultaneously confirm delirium, look for its causes, rule out the life-threaten
 | **Heart or lung disease** | ECG, chest radiograph or arterial blood gas | Either may hide behind delirium. |
 | **A clue to rarer causes** | Thyroid tests, B12, cortisol, ammonia<br>Drug levels, toxicology, syphilis serology | Not routine. |
 | **Fever with suspected meningitis or encephalitis** | Lumbar puncture | Hazzard's flowchart adds unexplained fever.<br>If he needs a brain scan first, take blood cultures and give antibiotics before it.<br>On warfarin, start the antibiotics without waiting, and give vitamin K and prothrombin complex before the puncture. |
-| **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found. |
+| **A new focal sign or head trauma** | Brain CT or MRI | Suspect a stroke or subdural hematoma. Tremor and asterixis can be the delirium itself. Image also when no other cause is found.<br>After a head injury, CT within 1 hour for a GCS below 15 after 2 hours, a seizure, a focal deficit or more than one vomit, among other signs. The whole list: [Emergency Department Care](?chapter=15s&focus=full).<br>Within 8 hours from age 65 after any loss of consciousness or amnesia. |
 | **Suspected nonconvulsive seizures** | EEG | Lip smacking raises the suspicion. |
 
 Lumbar puncture, brain imaging and EEG are probably indicated in fewer than 5% to 10% of cases.

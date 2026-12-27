@@ -342158,38 +342158,6 @@
       "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
       "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b"
     },
-    "study/58s/row/186e0148610c4ac7fc56@2287f7c5a846e5e61be945e4fa7bfa48d302ce0d735a090c75f722b29f5262fd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 885",
-      "firstSix": "Of note some neurologic symptoms are",
-      "sha256": "73fa5fb7a28e3d49f3e12b6889d20a58a26e90d7299116352afd11c3034d00d5"
-    },
-    "study/58s/row/186e0148610c4ac7fc56@4a6e9395b08fcbe47313941fc5c3d5d1e6c2167272ad6ade57cf6b157390fda0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 885",
-      "firstSix": "Brain imaging such as CT or",
-      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c"
-    },
-    "study/58s/row/186e0148610c4ac7fc56@f4fcca6b0a945094ccd82626733256fe971bfd2cc8a3e207c70b28731dfad1f5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 885",
-      "firstSix": "Brain imaging such as CT or",
-      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 885",
-          "firstSix": "New focal neurologic deficits should raise",
-          "sha256": "e183190caa77e32aa1e4dba9dc4c0b145ec71e14b5697946ecd9a4bf4987da64"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 885",
-          "firstSix": "Of note some neurologic symptoms are",
-          "sha256": "73fa5fb7a28e3d49f3e12b6889d20a58a26e90d7299116352afd11c3034d00d5"
-        }
-      ]
-    },
     "study/58s/row/2075c3c52b87828fc93b@1d5ea0857b583b9a1f1fbe10b3377df246002548db53a96b861d301657e1162f": {
       "source": "Hazzard 8e",
       "locator": "p. 884",
@@ -370967,18 +370935,6 @@
       "locator": "p. 1174",
       "firstSix": "Troponin in those with suspected myocardial",
       "sha256": "5fd2cc1fa3196701d1d251a97b453f5fd02ed8b2b9c1734ebec2e1a8e51799fa"
-    },
-    "study/76s/row/e8e1971b3b6c942d719f@194680d8545b3671f0edb867f215d4e2f975549267c1956b94448d8a9b079636": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1174",
-      "firstSix": "BNP levels more than 500 pg/mL",
-      "sha256": "4896bffbc7838840b7f40d342b8c83459fa28237d97e7ae883e248f17bf3434e"
-    },
-    "study/76s/row/e8e1971b3b6c942d719f@7ed2d8bfeb1edbb5e8b6d39fd18c371c13c87d1a886b06cc4c684a4a652c1b16": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1174",
-      "firstSix": "BNP levels more than 500 pg/mL",
-      "sha256": "4896bffbc7838840b7f40d342b8c83459fa28237d97e7ae883e248f17bf3434e"
     },
     "study/76s/row/e99d2bb135b1c389dd17@e99d2bb135b1c389dd17e3f15c77b13165832a2acf44ec95c051ad1348bf02e7": {
       "source": "Hazzard 8e",
@@ -400464,32 +400420,6 @@
       "firstSix": "Moderate-intensity walking may not lead to",
       "sha256": "284eac145e7342cab0e15c2dd5f33de22ad333b0dee4610872d24e33f85ff077"
     },
-    "study/99s/row/43f2a32277c1fe5b7448@26683030c8eafe6a740fbf4164121d948f0d1ce7063f4a0f89491d1109562ff2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "The major side effects are local",
-      "sha256": "ca11c4023e78c5c61c72f732936aca41aab6f49e7647ebb815fd54ad85f7db5c"
-    },
-    "study/99s/row/43f2a32277c1fe5b7448@689e442b9aaf6b9c5116cf3aa58d95e5f0c20123e3498e208ef146d5714cce39": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "They are particularly helpful to reduce",
-      "sha256": "c2b9dc277618d5f4624077b8d533fbd2684fa07e4abc22e4bc082c7623c96736",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1578",
-          "firstSix": "Frequent dosing schedule with meals Thiazolidinediones",
-          "sha256": "09856d0cba75a10daa1e1296047d36a775ebd6b29322993a68c001bca87df679"
-        }
-      ]
-    },
-    "study/99s/row/43f2a32277c1fe5b7448@76cef7caccc2de4df6c8efa32f31bb4c412f386541f9f182a51a943c035cb38d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "One can expect an approximate 0.5",
-      "sha256": "b58dba7bd417b40c01be9e64ad024b1fe142dd18d6541dbeea951e7f813048b1"
-    },
     "study/99s/row/4adac89b1b7f9deb4d85@571ec19ab1ba6e2f4e926289e5e5269038e21f86da7d97b4ba7eed1a853d31c8": {
       "source": "Hazzard 8e",
       "locator": "p. 1586",
@@ -400868,32 +400798,6 @@
       "firstSix": "and 1 IADL impairment 3 or",
       "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
     },
-    "study/99s/row/871cac2cd8ff17093eb8@3a1e367d91a5d265b1013713eb4b8c04102167400ca97c2d09f3c2b839845aee": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "However they can cause fluid retention",
-      "sha256": "ea6d20e8f7e9794c659cf061b12b4d292f6f12ab3f3b784d213ce06abcad8839"
-    },
-    "study/99s/row/871cac2cd8ff17093eb8@d2da4f9d80788a16d9a0116c2adf6d2c18a0d8381a7a2981f703a181da7f5bc7": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 11",
-      "firstSix": "Pioglitazone Pioglitazone has a low risk",
-      "sha256": "61586231ae7f11353fa09990d7b970af49bead7437014bc57632cb27194918aa"
-    },
-    "study/99s/row/871cac2cd8ff17093eb8@dfbed58a9fc340865c0d5592a9f9a1b9597701ebad983ea38f0311fc4c27ccc2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Use of these agents should also",
-      "sha256": "05bdd501642ed5dc686f9460de8ee6cb1e4c3d0585ef78945a72e3ded12d12e5",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1578",
-          "firstSix": "Edema/heart failure avoid in renal impairment",
-          "sha256": "b4aa103a1182f9d198d6bcfc0781deb2811e0758ab2effa9a3ed5d8e9156a5e1"
-        }
-      ]
-    },
     "study/99s/row/8780e3c3639ca097eb46@8780e3c3639ca097eb46cf6369bb59ae4f2a09e075c6752cc9678e732fb57fd2": {
       "source": "Hazzard 8e",
       "locator": "p. 1579",
@@ -401245,46 +401149,6 @@
       "locator": "p. 1571",
       "firstSix": "and 1 IADL impairment 3 or",
       "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "study/99s/row/bf9466d68aef94b2bb42@073a37e8e4e36c9f17b9947900cc7ac2bf6f53a9bd1bbaf74a05268a3a4f6e96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Repaglinide should not be combined with",
-      "sha256": "c42516349b710fcef998581cf3b002e552a6d38eb79125582f69c2a53fc47a1d"
-    },
-    "study/99s/row/bf9466d68aef94b2bb42@0c369e9b09e5f86f9c444b2d05ea9d59ad68477e7d1914efe58e29e1c5cf0232": {
-      "source": "Harrison 22e",
-      "locator": "p. 3211",
-      "firstSix": "TABLE 416-6 Agents Used for Treatment",
-      "sha256": "7e55fa4c2f84ce566d573da967670761de87e8ede9697a88bc788355777b9765",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1578",
-          "firstSix": "Weight gain",
-          "sha256": "0d46bc2e8785f0735124cb1b4e93e32825cd56b77d4f87b9a59f8a3d7bfa668b"
-        }
-      ]
-    },
-    "study/99s/row/bf9466d68aef94b2bb42@cb94b26c1bf0892a8ab87cbc29cf2525ff666bd8fed0f159cd13cbe898e42095": {
-      "source": "Harrison 22e",
-      "locator": "p. 3213",
-      "firstSix": "For patients with chronic kidney disease",
-      "sha256": "d5399cf04707fd095b7c894382175de9a998f134613dfb8e862e392556c1e9fb"
-    },
-    "study/99s/row/bf9466d68aef94b2bb42@f6c3251b141a4fe6382a2537e237f54440b3e6a225e406b0bb182e942c62dbe5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3213",
-      "firstSix": "Repaglinide and nateglinide are not sulfonylureas",
-      "sha256": "22e8677754b26a3c60dd1343c21c0e8b6ffe483b0bb9104c5fa82fad4caf306d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1580",
-          "firstSix": "Both drugs were designed to be",
-          "sha256": "d1c3d652eaa55e297636d6d92eabf3f008845af7e1da9ca6f0ef57b4fb696403"
-        }
-      ]
     },
     "study/99s/row/c1deebda30dda6250679@c1deebda30dda6250679877a04aa41d0f4368bc6b6f9ffed5979fd2fe854ab36": {
       "source": "Harrison 22e",
@@ -622628,78 +622492,6 @@
         }
       ]
     },
-    "study/47s/row/09d8f42f5222b0f53d1f@0280348b81d5000a901f777a4ed8e6eae0f594a96f3e39c502cc2347f5044f61": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "The PCPT and the Reduction by",
-      "sha256": "7608705926b4b773d73cc21ac7f046e71b435f01aaeb946bbbf07bb57e091f80",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1410",
-          "firstSix": "Both of these randomized double-blind placebo-controlled",
-          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
-        }
-      ]
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@0f0ff756dec476212c9ab47aca4e74266dcb25f8213923474e88991a9a6214a8": {
-      "source": "guidelines/EMA-finasteride-dutasteride-referral-page-2025.html",
-      "locator": "section: Background",
-      "firstSix": "Most cases of suicidal ideation were",
-      "sha256": "e1b2dc41d8601209c22232ad99e144ff35f67ef8233475feaefc3b2ad51effe7"
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@35c46fdfaf6ef68433938eb69d7051ae0389933032473d8b9cab2dbc3358c3c1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
-      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 713",
-          "firstSix": "conversion of testosterone to 5-alpha-dihydrotestosterone",
-          "sha256": "3d3a87196aee064c7713561f307533768dc106e9a6f83c0dc00391adedbbd924"
-        }
-      ]
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@5b23cc01075ae68d83b00b94a0a5d7479f988a5f677d86987ee52c5e15bc8ecb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1410",
-      "firstSix": "Both the PCPT and REDUCE trials",
-      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@91f6ab75165513d0bfec20b4ed9a4a529a6739d4e6a24564f4f3730da98ce784": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "מהו מנגנון הפעולה שלFinasteride Propecia",
-      "sha256": "91535370c84a0bc863584178837cb7e2325900f0ee6b62b6be61979ed520c0b3",
-      "also": [
-        {
-          "source": "subspecialty/2024b_paper.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "חסימת הפוספורילציה שלEstradiol 51",
-          "sha256": "441bf8cb8547f1228922d560ee197eed2908feb396bf7d9f5a6156f6b4895cce"
-        }
-      ]
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@ac0887a6a6830b741810f7b5ccb5f6625c0bcb7b3a9d721fc2d977668854628f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@b76c7b7ade8a680b2cfc6869e4022a7c72ffb648221596a15579f619f2d05c51": {
-      "source": "Hazzard 8e",
-      "locator": "p. 566",
-      "firstSix": "5αRIs decrease prostate volume over 6",
-      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
-    },
-    "study/47s/row/09d8f42f5222b0f53d1f@c8b6069604ca00e18e2ffd41203fc4fd5ff2ab74e37f2bb33ae996feec467d09": {
-      "source": "Hazzard 8e",
-      "locator": "p. 713",
-      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
-      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
-    },
     "study/52s/row/dec5eaa7f2d46b331429@390d58002299d0227c652d252aeee970d771d445fea4946a5406bd786e3c453f": {
       "source": "Hazzard 8e",
       "locator": "p. 788",
@@ -628255,6 +628047,504 @@
           "locator": "p. 693",
           "firstSix": "Several methods can be used to",
           "sha256": "d8dced73c45d1cb2bf67fcb4a68bcd39f2c43d8a2a0ad00f7013b1b69d1acd4a"
+        }
+      ]
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@0280348b81d5000a901f777a4ed8e6eae0f594a96f3e39c502cc2347f5044f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "The PCPT and the Reduction by",
+      "sha256": "7608705926b4b773d73cc21ac7f046e71b435f01aaeb946bbbf07bb57e091f80",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1410",
+          "firstSix": "Both of these randomized double-blind placebo-controlled",
+          "sha256": "295e99bd3494db4fda6da53322c9ec8c5f27d98a924f6ad7f331d720d31f8a16"
+        }
+      ]
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@0f0ff756dec476212c9ab47aca4e74266dcb25f8213923474e88991a9a6214a8": {
+      "source": "guidelines/EMA-finasteride-dutasteride-referral-page-2025.html",
+      "locator": "section: Background",
+      "firstSix": "Most cases of suicidal ideation were",
+      "sha256": "e1b2dc41d8601209c22232ad99e144ff35f67ef8233475feaefc3b2ad51effe7"
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@35c46fdfaf6ef68433938eb69d7051ae0389933032473d8b9cab2dbc3358c3c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
+      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 713",
+          "firstSix": "conversion of testosterone to 5-alpha-dihydrotestosterone",
+          "sha256": "3d3a87196aee064c7713561f307533768dc106e9a6f83c0dc00391adedbbd924"
+        }
+      ]
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@5b23cc01075ae68d83b00b94a0a5d7479f988a5f677d86987ee52c5e15bc8ecb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1410",
+      "firstSix": "Both the PCPT and REDUCE trials",
+      "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@7fd7cbd2210e1766965328a4c95638e2779fd48c9159722d5f2f41127d46eb7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "Sexual dysfunction with finasteride was 8",
+      "sha256": "9775cb274bdb59bd5e4e568d193056c756c83319f9b38cc4bb6186b8a44d50ee"
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@91f6ab75165513d0bfec20b4ed9a4a529a6739d4e6a24564f4f3730da98ce784": {
+      "source": "subspecialty/2024b_paper.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "מהו מנגנון הפעולה שלFinasteride Propecia",
+      "sha256": "91535370c84a0bc863584178837cb7e2325900f0ee6b62b6be61979ed520c0b3",
+      "also": [
+        {
+          "source": "subspecialty/2024b_paper.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "חסימת הפוספורילציה שלEstradiol 51",
+          "sha256": "441bf8cb8547f1228922d560ee197eed2908feb396bf7d9f5a6156f6b4895cce"
+        }
+      ]
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@ac0887a6a6830b741810f7b5ccb5f6625c0bcb7b3a9d721fc2d977668854628f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@b76c7b7ade8a680b2cfc6869e4022a7c72ffb648221596a15579f619f2d05c51": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5αRIs decrease prostate volume over 6",
+      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
+    },
+    "study/47s/row/d72e002f9c032bcd9c79@c8b6069604ca00e18e2ffd41203fc4fd5ff2ab74e37f2bb33ae996feec467d09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@2287f7c5a846e5e61be945e4fa7bfa48d302ce0d735a090c75f722b29f5262fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "Of note some neurologic symptoms are",
+      "sha256": "73fa5fb7a28e3d49f3e12b6889d20a58a26e90d7299116352afd11c3034d00d5"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@4833ead942b1c4d270ae82f2614c41162289eb0ecb634454fe6ec6c1ebcd4e53": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.8",
+      "firstSix": "For people 16 and over who",
+      "sha256": "8a536246f54c79287cf75537975edf8f4608d0f5dbade7b9e26226f539c4d385"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@4a6e9395b08fcbe47313941fc5c3d5d1e6c2167272ad6ade57cf6b157390fda0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "Brain imaging such as CT or",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@4b0fc96174c59f99f81de7e8bfc9de7108bb11d4be950c41ebcfb8aea6824fbd": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.9",
+      "firstSix": "For people 16 and over who",
+      "sha256": "566bd39ae697a47502680d6f12137c0209d4b34417385c1d33013b7d4871ca41"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@c5bb90c2004734269b48567c24b8a6dd81071a502b8c4efee0dce55c4dbb5ce1": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.5.8",
+      "firstSix": "For people 16 and over who",
+      "sha256": "8a536246f54c79287cf75537975edf8f4608d0f5dbade7b9e26226f539c4d385"
+    },
+    "study/58s/row/2c7d49aa1c26fc55ed54@f4fcca6b0a945094ccd82626733256fe971bfd2cc8a3e207c70b28731dfad1f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "Brain imaging such as CT or",
+      "sha256": "ac0f7afc14b7ba0a26d637e61fce99b06b5e2d6f2fa4973cc02565a40c76762c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 885",
+          "firstSix": "New focal neurologic deficits should raise",
+          "sha256": "e183190caa77e32aa1e4dba9dc4c0b145ec71e14b5697946ecd9a4bf4987da64"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 885",
+          "firstSix": "Of note some neurologic symptoms are",
+          "sha256": "73fa5fb7a28e3d49f3e12b6889d20a58a26e90d7299116352afd11c3034d00d5"
+        }
+      ]
+    },
+    "study/76s/row/bec2eb61d3ae8a27bbf3@194680d8545b3671f0edb867f215d4e2f975549267c1956b94448d8a9b079636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1174",
+      "firstSix": "BNP levels more than 500 pg/mL",
+      "sha256": "4896bffbc7838840b7f40d342b8c83459fa28237d97e7ae883e248f17bf3434e"
+    },
+    "study/76s/row/bec2eb61d3ae8a27bbf3@401744f7ee33bfe37a57da502d626d9a205634bb63b31b4fab90c4ff27f2649d": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "cThe currently recommended non-age-adjusted natriuretic peptide",
+      "sha256": "395b7c549bbebcbfadbbf35c2959fe8aca0c671b08ce1902663535e14f9aa04c"
+    },
+    "study/76s/row/bec2eb61d3ae8a27bbf3@7ed2d8bfeb1edbb5e8b6d39fd18c371c13c87d1a886b06cc4c684a4a652c1b16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1174",
+      "firstSix": "BNP levels more than 500 pg/mL",
+      "sha256": "4896bffbc7838840b7f40d342b8c83459fa28237d97e7ae883e248f17bf3434e"
+    },
+    "study/76s/row/de3b20f2545fdc39f349@de3b20f2545fdc39f349256fcc152098838449d8f60cfabbc52243d5a09cad4b": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ-corrected-21Dec2026.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "cThe currently recommended non-age-adjusted natriuretic peptide",
+      "sha256": "395b7c549bbebcbfadbbf35c2959fe8aca0c671b08ce1902663535e14f9aa04c"
+    },
+    "study/99s/row/4e3245b38f365bd9c48b@3a1e367d91a5d265b1013713eb4b8c04102167400ca97c2d09f3c2b839845aee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they can cause fluid retention",
+      "sha256": "ea6d20e8f7e9794c659cf061b12b4d292f6f12ab3f3b784d213ce06abcad8839"
+    },
+    "study/99s/row/4e3245b38f365bd9c48b@917dc98382194b309185aa3b6c19631d44aa94e0066b3c4d226250fa91beca4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "15 45 mg qd",
+      "sha256": "1c2299cac6ee45b624bd5a6ea3ea426076bda8312e8690f4dfc6a3134c500886"
+    },
+    "study/99s/row/4e3245b38f365bd9c48b@d2da4f9d80788a16d9a0116c2adf6d2c18a0d8381a7a2981f703a181da7f5bc7": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "Pioglitazone Pioglitazone has a low risk",
+      "sha256": "61586231ae7f11353fa09990d7b970af49bead7437014bc57632cb27194918aa"
+    },
+    "study/99s/row/4e3245b38f365bd9c48b@dfbed58a9fc340865c0d5592a9f9a1b9597701ebad983ea38f0311fc4c27ccc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Use of these agents should also",
+      "sha256": "05bdd501642ed5dc686f9460de8ee6cb1e4c3d0585ef78945a72e3ded12d12e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1578",
+          "firstSix": "Edema/heart failure avoid in renal impairment",
+          "sha256": "b4aa103a1182f9d198d6bcfc0781deb2811e0758ab2effa9a3ed5d8e9156a5e1"
+        }
+      ]
+    },
+    "study/99s/row/82f77c8bc3e84439d79d@04ad64d01cf68195923cff894838aad96ac54d1608192f2889e506b9c1373c73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "0.5 4 mg QAC",
+      "sha256": "f90da8b9168383a3f0a3a9134e37aa7f5f4086a4d33a7c38235cb2b7bc20d746"
+    },
+    "study/99s/row/82f77c8bc3e84439d79d@073a37e8e4e36c9f17b9947900cc7ac2bf6f53a9bd1bbaf74a05268a3a4f6e96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Repaglinide should not be combined with",
+      "sha256": "c42516349b710fcef998581cf3b002e552a6d38eb79125582f69c2a53fc47a1d"
+    },
+    "study/99s/row/82f77c8bc3e84439d79d@0c369e9b09e5f86f9c444b2d05ea9d59ad68477e7d1914efe58e29e1c5cf0232": {
+      "source": "Harrison 22e",
+      "locator": "p. 3211",
+      "firstSix": "TABLE 416-6 Agents Used for Treatment",
+      "sha256": "7e55fa4c2f84ce566d573da967670761de87e8ede9697a88bc788355777b9765",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1578",
+          "firstSix": "Weight gain",
+          "sha256": "0d46bc2e8785f0735124cb1b4e93e32825cd56b77d4f87b9a59f8a3d7bfa668b"
+        }
+      ]
+    },
+    "study/99s/row/82f77c8bc3e84439d79d@cb94b26c1bf0892a8ab87cbc29cf2525ff666bd8fed0f159cd13cbe898e42095": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "For patients with chronic kidney disease",
+      "sha256": "d5399cf04707fd095b7c894382175de9a998f134613dfb8e862e392556c1e9fb"
+    },
+    "study/99s/row/82f77c8bc3e84439d79d@f6c3251b141a4fe6382a2537e237f54440b3e6a225e406b0bb182e942c62dbe5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "Repaglinide and nateglinide are not sulfonylureas",
+      "sha256": "22e8677754b26a3c60dd1343c21c0e8b6ffe483b0bb9104c5fa82fad4caf306d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1580",
+          "firstSix": "Both drugs were designed to be",
+          "sha256": "d1c3d652eaa55e297636d6d92eabf3f008845af7e1da9ca6f0ef57b4fb696403"
+        }
+      ]
+    },
+    "study/99s/row/a6660c25de792b2ebbb2@a6660c25de792b2ebbb23e6df2b0913726a71e0dc3c9c47981fd2f8e0ad7d986": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Diabetic neuropathy is classified into distinct",
+      "sha256": "ebcaae2e5960dd527aca4546c07aef813326e7eceaca27e2aa07c228d14d0659"
+    },
+    "study/99s/row/f2fccceac9ef22aebc5c@26683030c8eafe6a740fbf4164121d948f0d1ce7063f4a0f89491d1109562ff2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "The major side effects are local",
+      "sha256": "ca11c4023e78c5c61c72f732936aca41aab6f49e7647ebb815fd54ad85f7db5c"
+    },
+    "study/99s/row/f2fccceac9ef22aebc5c@689e442b9aaf6b9c5116cf3aa58d95e5f0c20123e3498e208ef146d5714cce39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "They are particularly helpful to reduce",
+      "sha256": "c2b9dc277618d5f4624077b8d533fbd2684fa07e4abc22e4bc082c7623c96736",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1578",
+          "firstSix": "Frequent dosing schedule with meals Thiazolidinediones",
+          "sha256": "09856d0cba75a10daa1e1296047d36a775ebd6b29322993a68c001bca87df679"
+        }
+      ]
+    },
+    "study/99s/row/f2fccceac9ef22aebc5c@7338df07ee011ae43839313dfed624b931682d2c64a338633b9ee786e3d70309": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "25 100 mg TID with meals",
+      "sha256": "cc5a032dd8b58c219ee31029822cf399ce720a1ece9701f18c4357b8452055c8"
+    },
+    "study/99s/row/f2fccceac9ef22aebc5c@76cef7caccc2de4df6c8efa32f31bb4c412f386541f9f182a51a943c035cb38d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "One can expect an approximate 0.5",
+      "sha256": "b58dba7bd417b40c01be9e64ad024b1fe142dd18d6541dbeea951e7f813048b1"
+    },
+    "study/99s/sentence/007eb6ca26475e353498@007eb6ca26475e35349890d74e0c260cf87f00ff500967b93a5fbdcbc33c12a4": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "glucose values are 70 100 mg/dL",
+      "sha256": "d41555c3a581d00bddb199f614bd0d1aa96a78e3d00c063295043df3a6427de0"
+    },
+    "study/99s/sentence/134e7f43c76cdee7feac@134e7f43c76cdee7feaca4e8eb6bc0db24f4aff8eddd7f7191928faf21e6671f": {
+      "source": "guidelines/ADA-2027-S9-pharmacologic-treatment.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Frias JP Bonora E Nevarez Ruiz",
+      "sha256": "5908c7243a16bed1418109d094092fb4b889c22d0a87d92a5c5b134f93fe9722"
+    },
+    "study/99s/sentence/2b8975e34a696d2ead2c@2b8975e34a696d2ead2c21d63ad27ba856375362b056070b345452be31a0b4c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "2.5 10 mg qd BID",
+      "sha256": "59090061ef7f0b9f0fb95c1dca9ee98e2e05918a572754a03df5fe143c6d687b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "1 4 mg qd",
+          "sha256": "59dfb924d2693f686172d1d43786dad519a3e1555f5fbb7bb089079dca5f8907"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "40 mg qd 160 mg BID",
+          "sha256": "b987b3a16ee31faa50b33ed90793d291a6a50a613bf3bb240c5de2e1b1d763c0"
+        }
+      ]
+    },
+    "study/99s/sentence/30f820099554c32bb1cd@30f820099554c32bb1cdb272da5ade4c2c6cdc5d6d8c06979884a4390aed1221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "500 1000 mg BID",
+      "sha256": "69c265847768cafbe5cfc0a07d87346e32eeb8dcd0236bc68d4e609b038c4587",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "Max 2500 mg/d",
+          "sha256": "61127183fdb598c929021b4a3fc771ec7abe6958cb13ab1334c2d2cae8288b0c"
+        }
+      ]
+    },
+    "study/99s/sentence/323e12c2c2caee7bb29a@323e12c2c2caee7bb29a718429c274ee36aa23c082db0798300964f26e5ecd84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "50 mg qd BID",
+      "sha256": "610dcac7282dc3f5f9da80e4fed205c19f0601d8b8f26a7a2f8caf39681ac0ab"
+    },
+    "study/99s/sentence/37a18319237033249ccd@37a18319237033249ccd40183b01baf684014348e977a2a5dd9af6fb8079780c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "0.6 1.8 mg SC qd",
+      "sha256": "0c19a336e390a07df368144a3fa60dd3b39815413b2947a504aec0e36ae615bb"
+    },
+    "study/99s/sentence/3c427acde058f24ab78c@3c427acde058f24ab78c2e1af39d5a7dc217a43371304781a1f2f7fc20402436": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "However treatment of hypoglycemia should not",
+      "sha256": "9d0cde5744cbcbe6a1198b850052bec8f5aa79433f22be2d43bee934d7e1b94a"
+    },
+    "study/99s/sentence/3d281aea36b0543fa531@3d281aea36b0543fa531b9d8c532b778b86b7020d0b711ab171534e18adf2eec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "0.25 1 mg SC qwk",
+      "sha256": "c87ab4f3b56452ec2e2b651a87a37c35b9ea0eca42105ec7b35e9c41324ff505",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "Oral 3 14 mg qd",
+          "sha256": "0b3526df69c12f9f04ded7f312e30b2d4e3375effa15367e11c71883c2631f79"
+        }
+      ]
+    },
+    "study/99s/sentence/42600d143ecfd64bdc83@42600d143ecfd64bdc8381c019e72c7cfca989a97ea01a35bd66930bcf26520f": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Many antimicrobials most commonly flu oroquinolones",
+      "sha256": "dd6990d5db38544c0f7fa3848c13a32b8290bfdf5a2d3ae376900d0f4b55dd07"
+    },
+    "study/99s/sentence/467ac3ea5fdca55ab19a@467ac3ea5fdca55ab19a8fe7bf95be8eac9d600144426e9b03829071e4e813c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1562",
+      "firstSix": "Among people aged 65 or older",
+      "sha256": "8847bc8b5b97738406c5d1f6985765ca7087a531f8500936b0d25ebbea8cba43"
+    },
+    "study/99s/sentence/55a9c4e594293a307b62@55a9c4e594293a307b62c1cff61a5af11553d567bf0d5b00bcf5262df280e76f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Nonproliferative retinopathy is characterized by nerve",
+      "sha256": "e0ead5af7324ed32a737f026138fd9d1cfa53fe6e45483176ae8715b420b259f"
+    },
+    "study/99s/sentence/57c2aeab7742d82473b4@57c2aeab7742d82473b4122a36157a499df1316de54f86f39135590cb8154de3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "0.75 mg/0.5 mL SC qwk",
+      "sha256": "f95ca8823b1830df17e8d0a452138d3a12656955b16415d9a8038e6957401cd2"
+    },
+    "study/99s/sentence/603b0a6db5133af0f185@603b0a6db5133af0f1857fe887817d997307064aa225ccfced80935c67d91082": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "Therefore there is a trend to",
+      "sha256": "ae5680ba66b20e17dff02f26f1002de07c3b41d721e9f18060aae63029d7f027"
+    },
+    "study/99s/sentence/68f0e92e9183a6d80c5d@68f0e92e9183a6d80c5df90f24422e5213dca02524da544d9b4abc596ed82d31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "5 mg qd",
+      "sha256": "32a1df50b634c6feb84d3409792251ba6a9fbb64ae73763d07961ac80a03dd59",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "2.5 5 mg qd",
+          "sha256": "0b103246d34e476732d3d3b5fe4c90c5d8950cf2f713d4c218d5222b57dcb5f6"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1577",
+          "firstSix": "25 mg qd",
+          "sha256": "c851f5a9007531b96cf9a2af0a0296597dfa888ffdcb173bcdbde72d78fa55c3"
+        }
+      ]
+    },
+    "study/99s/sentence/714de44b3d267fea7c0b@714de44b3d267fea7c0bd9d64dcb2403f28c44efd36c5dcd0a3903d158b4adad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1565",
+      "firstSix": "It has been estimated that abnormalities",
+      "sha256": "0c1ce7940edc06d9e235b803a0b13731981f3ff2a489af2a863a6be4079ec243"
+    },
+    "study/99s/sentence/8a896cd9646e51eb3a09@8a896cd9646e51eb3a0967455b61211c33ccc947127d4f9d6b83817c91f0c108": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "any reading is too high for",
+      "sha256": "6874474323a2ced06ccf885b01fd66f5226f3862a353d27de4751ed5f6804dc3"
+    },
+    "study/99s/sentence/a84a1454e3b8b46ae747@a84a1454e3b8b46ae74763fe433168ff0bf7f21c7d2bed89feec654bb5a67be6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "Based on national surveys the prevalence",
+      "sha256": "05c5248ce796599509618a8789daaf04efccc5edd1935a46a063521206169dba"
+    },
+    "study/99s/sentence/b44051c781ac516edb9c@b44051c781ac516edb9c4581b0a2b602e3ff8a730de468722be5c8ab70fc4a66": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Call a healthcare professional imme diately",
+      "sha256": "55c0884f8588540ce673bda3608a79a807f63156403df005a474ef865385ffcb"
+    },
+    "study/99s/sentence/b8f836a42e6ebfcde9ef@b8f836a42e6ebfcde9ef9af9b8ee9df77084433faab20353c0fb165d2014abcf": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "glucose values are consistently 300 mg/dL",
+      "sha256": "5ef29c31791eae1ffd38a7dc772f9e595b8d53501ad37e1c58e1030be58b3b88"
+    },
+    "study/99s/sentence/c57ce33b91576db98bfa@c57ce33b91576db98bfae2f7107104467c38363f8ffb308d997300de5b03564a": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Call a healthcare professional imme diately",
+      "sha256": "55c0884f8588540ce673bda3608a79a807f63156403df005a474ef865385ffcb"
+    },
+    "study/99s/sentence/c5ac26d8097ed43022b3@c5ac26d8097ed43022b39d18d53e93823a3e80e76fd1b92ff65832dde1475368": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "500 2000 mg qd",
+      "sha256": "6ffba6ac9adb00efeb7158431fbe75c0e470f6c2fd12dd026226aad659d8bf4a"
+    },
+    "study/99s/sentence/d0deea7f82a9a5767e37@d0deea7f82a9a5767e3747fca1f1c9f6fc827cdc628a965ea525fc20756da5c2": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "the individual is sick with symp",
+      "sha256": "8c7219047d4b20252c881925c3b92262054483e67580a35ff1518749bd172ca9"
+    },
+    "study/99s/sentence/d13d1ac5dcdb117a6ec6@d13d1ac5dcdb117a6ec67544148cd4249a5ac0984fff4a60c25a68a837fd899e": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Many antimicrobials most commonly flu oroquinolones",
+      "sha256": "dd6990d5db38544c0f7fa3848c13a32b8290bfdf5a2d3ae376900d0f4b55dd07"
+    },
+    "study/99s/sentence/d4d4c5ffcb32fe580269@d4d4c5ffcb32fe5802699ee9a084248748b4de4562eaaf720836dfa7767028e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "10 25 mg qd",
+      "sha256": "0d8733ab58eedd4aa342205acec539579b3b112080f62516243daf858567f389",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1578",
+          "firstSix": "5 10 mg qd",
+          "sha256": "72972b364437fee378ba97a2b1592024bded34b3f02c815fff138b0ab94bbbc6"
+        }
+      ]
+    },
+    "study/99s/sentence/dc1b69242fcf01ffde87@dc1b69242fcf01ffde87c012316cd77ab7caa15e014a3696a38801ceff802c15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1578",
+      "firstSix": "100 300 mg qd",
+      "sha256": "8eeec9b712b1b9c28e64f9c0e160a6452e182c1c3ac21c1d9a70dcabbb35ed24",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1578",
+          "firstSix": "5 15 mg qd",
+          "sha256": "d402b8a8e153e1ef385ce73226337f14a4259ac686b1c54779632c9c594a8e28"
+        }
+      ]
+    },
+    "study/99s/sentence/e5bfaaa4f3f0792d00dd@e5bfaaa4f3f0792d00dde30b33ddf7d2537eeab85a118e5df2c327a0be4ecfdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1573",
+      "firstSix": "Nonproliferative retinopathy is characterized by nerve",
+      "sha256": "e0ead5af7324ed32a737f026138fd9d1cfa53fe6e45483176ae8715b420b259f"
+    },
+    "study/99s/sentence/f5cff763db1f86abc053@f5cff763db1f86abc0538e602ddfa7fc80d0cc1bad5c4ffc2cea3cf27db520c6": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "two or more blood glucose val",
+      "sha256": "90791be5a560919ee66f0a3ab63306d915ee2bac5772360ba067f3aac6ad76d6",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 17",
+          "firstSix": "glucose values are consistently 250 mg/dL",
+          "sha256": "1d66553c1c0c285aab748fbcbab32405c7e51aafbaef1f2a1988304e86fd72ae"
         }
       ]
     }
@@ -664665,8 +664955,8 @@
       "change": "9f50b25cb71e6dfe8a7c476a443db5cd3feb4516e2cff85aa1d7523156693d32"
     },
     "study/47s": {
-      "issue": "unity-2712/47s",
-      "change": "47c0976e659e9250592feaf844b2621d0d233c972dd7dfbc301c028b43fbb97b"
+      "issue": "back2-2712/g/47s",
+      "change": "a833b68018a790a80c13d457c7095bbab34458e33ae0e5ef9cfcabd157f7e4df"
     },
     "study/48s": {
       "issue": "revision-2612/r13/48s",
@@ -664713,8 +665003,8 @@
       "change": "f463b9e6bdb098f851a95138828c4b57175a5f25b9d073725874c4009e2b35d6"
     },
     "study/58s": {
-      "issue": "back2-2712/a/58s",
-      "change": "e015d23c23b814988668632cfdf5e8ecf45ceafe6fbf88e0564a88915fd27c56"
+      "issue": "back2-2712/g/58s",
+      "change": "31e74f626272b2c819b93cde83e76eeb78bd5ba1037fe64bda608dda3698db04"
     },
     "study/59s": {
       "issue": "back1-2712/b1a/59s",
@@ -664793,8 +665083,8 @@
       "change": "c89e8c1ea4683e24ceb4d690f1da164a3bdbf4d74c36f7dcea2a80a1558a6996"
     },
     "study/76s": {
-      "issue": "back2-2712/a/76s",
-      "change": "0368b40924da4b32ae256d8854a69bcf2158bd737b19f5da151fdef7201568d4"
+      "issue": "back2-2712/g/76s",
+      "change": "7ef94110b4667888dc2efca61ddbe13436140c9317ce6d10887357169750c473"
     },
     "study/77s": {
       "issue": "t12-2712/s77/77s",
@@ -664893,8 +665183,8 @@
       "change": "0f202400afad595708fe462102023e026931f2a2351a171eef44726d26ca5b62"
     },
     "study/99s": {
-      "issue": "back2-2712/a/99s",
-      "change": "da35884a5b74d16f5ec80e7aa1150d16a6949a5ed76a043a67b07c28224daf69"
+      "issue": "back2-2712/g/99s",
+      "change": "51453561c24a9c28c2f9e80f198082e20386e4b8a481530ae992bacb2a461249"
     },
     "study/9s": {
       "issue": "t16-2712/s9/9s",

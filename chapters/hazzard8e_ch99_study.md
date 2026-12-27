@@ -150,6 +150,8 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 
 ### Metformin
 
+**Usual dose:** 500 to 1000 mg twice a day, at most 2500 mg a day. Extended release: 500 to 2000 mg once a day.
+
 **Diarrhea** comes with higher doses, so go back to the dose he tolerated<span class="study-source-link"> (Harrison 22e, p. 3212)</span>. The extended-release form causes less of it.
 
 **Lactic acidosis** is very rare but life-threatening. Because of it, metformin is contraindicated below an eGFR of 30 and is not given in:
@@ -163,6 +165,8 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 Check **vitamin B12** every year after more than 4 years of metformin<span class="study-source-link"> (ADA, 2027)</span>.
 
 ### SGLT2 inhibitors
+
+**Usual dose, once a day:** empagliflozin 10 to 25 mg, dapagliflozin 5 to 10 mg. Canagliflozin 100 to 300 mg, ertugliflozin 5 to 15 mg.
 
 | The harm | What to know |
 |---|---|
@@ -182,6 +186,8 @@ A possible bladder cancer signal was seen with dapagliflozin<span class="study-s
 
 Liraglutide, semaglutide and dulaglutide reduce cardiovascular events and may slow CKD, with no dose change in kidney disease. Avoid exenatide and lixisenatide below an eGFR of 30.
 
+**Usual subcutaneous dose:** liraglutide 0.6 to 1.8 mg once a day. Semaglutide 0.25 to 1 mg once a week, or 3 to 14 mg a day as a tablet. Dulaglutide 0.75 mg once a week. Trials went up to 4.5 mg.
+
 In type 2 diabetes at high cardiovascular risk, semaglutide reduced cardiovascular events. The same trial found more retinopathy complications with semaglutide<span class="study-source-link"> (SUSTAIN-6 and Harrison 22e, p. 3213)</span>.
 
 Harms:
@@ -197,6 +203,7 @@ They lower HbA1c modestly, less than metformin does. Urticaria and angioedema ar
 - **Linagliptin** needs no renal adjustment.
 - **Sitagliptin**, 100 mg a day, falls to 50 mg at an eGFR of 30 to below 45, and to 25 mg below 30<span class="study-source-link"> (Januvia prescribing information)</span>.
 - **Saxagliptin** and **alogliptin** also need a lower dose.
+- **Usual dose:** linagliptin 5 mg, saxagliptin 2.5 to 5 mg and alogliptin 25 mg once a day. Vildagliptin 50 mg once or twice a day.
 
 ### Sulfonylureas
 
@@ -204,17 +211,21 @@ They lower HbA1c modestly, less than metformin does. Urticaria and angioedema ar
 
 Avoid the whole class as first- or second-line treatment unless safer drugs are out of reach. Then choose the short-acting **glipizide**<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
+**Usual dose:** glipizide 2.5 to 10 mg once or twice a day, glimepiride 1 to 4 mg once a day, gliclazide from 40 mg once a day to 160 mg twice a day.
+
 They can cause hyponatremia, so avoid a thiazide when that is a concern.
+
+**Many antibiotics increase their effect**, above all fluoroquinolones and trimethoprim-sulfamethoxazole. Expect hypoglycemia.
 
 ### Repaglinide, pioglitazone and acarbose
 
 | The drug | When it helps | What it costs |
 |---|---|---|
-| **Repaglinide** | Repaglinide just before meals can limit postmeal glucose rises. | It can cause low glucose and weight gain.<br>Never combine it with gemfibrozil, which raises its level.<br>Use it cautiously in CKD<span class="study-source-link"> (Harrison 22e, p. 3213)</span>. |
-| **Pioglitazone** | It rarely causes low glucose. | It causes edema and weight gain.<br>Avoid it with a risk of osteoporosis, falls, fractures or macular edema, and in renal impairment. |
-| **Acarbose** | Taken with meals, it limits postmeal glucose rises. HbA1c falls by about 0.5%. | Flatulence, diarrhea and abdominal discomfort. |
+| **Repaglinide** | Repaglinide just before meals can limit postmeal glucose rises.<br>Dose: 0.5 to 4 mg before each meal. | It can cause low glucose and weight gain.<br>Never combine it with gemfibrozil, which raises its level.<br>Use it cautiously in CKD<span class="study-source-link"> (Harrison 22e, p. 3213)</span>. |
+| **Pioglitazone** | It rarely causes low glucose.<br>Dose: 15 to 45 mg once a day. | It causes edema and weight gain.<br>Avoid it with a risk of osteoporosis, falls, fractures or macular edema, and in renal impairment. |
+| **Acarbose** | Taken with meals, it limits postmeal glucose rises. HbA1c falls by about 0.5%.<br>Dose: 25 to 100 mg with each main meal. | Flatulence, diarrhea and abdominal discomfort. |
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard p. 1571</a>, <a href="?chapter=99#p1576">pp. 1576–1581</a>, <a href="?chapter=99#p1583">1583–1584</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>), <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>; Harrison 22e, pp. 3211–3215; ADA Standards of Care 2027, sections 9, 10, 11, 13 and 16; KDIGO CKD guideline, 2024; ESC heart failure guideline, 2026; American Geriatrics Society Beers Criteria, 2023; Israeli position paper on iodinated contrast and kidney disease, 2023; European Medicines Agency metformin review, 2016; Marso et al., SUSTAIN-6 semaglutide trial, 2016; Jardiance (empagliflozin) label (FDA), 2026; Januvia (sitagliptin) label (FDA), 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard p. 1571</a>, <a href="?chapter=99#p1576">pp. 1576–1581</a>, <a href="?chapter=99#p1583">1583–1584</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>), <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>; Harrison 22e, pp. 3211–3215; ADA Standards of Care 2027, sections 9, 10, 11, 13 and 16; KDIGO CKD guideline, 2024; ESC heart failure guideline, 2026; American Geriatrics Society Beers Criteria, 2023; Israeli position paper on iodinated contrast and kidney disease, 2023; European Medicines Agency metformin review, 2016; Marso et al., SUSTAIN-6 semaglutide trial, 2016; Jardiance (empagliflozin) label (FDA), 2026; Januvia (sitagliptin) label (FDA), 2026; ADA Standards of Care 2027, section 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37b56e13ad45cb6e9d57eec9,mcq-538cb2dab0c6ea72540a81e9,mcq-2d266bac558345e208370988,mcq-e3682940da67f696841ee7d2,mcq-01c8254e450aebaf3421ecef,mcq-5b24a87b943acb8c2ca491fa,mcq-04182e576b08982e7e75a1af">Asked 7x · 2026, 2024, 2023, 2022, 2020</a></p>
 
 ## Insulin: starting, adjusting, simplifying
@@ -421,6 +432,8 @@ Conditions that shorten red blood cell survival falsely lower HbA1c. Check gluco
 
 Do the same in anemia and after a transfusion or erythropoietin<span class="study-source-link"> (ADA, 2027)</span>.
 
+**How common it is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
+
 ### Who to screen, and how often
 
 Age 65 does **not** end diabetes screening. Test everyone older than 65 with fasting glucose, HbA1c or both, and repeat **every 2 to 3 years**, depending on the patient's situation.
@@ -467,7 +480,7 @@ The reasons:
 
 **Exam trap:** normal aging does **not** lower fasting glucose or insulin levels, and it does not improve insulin sensitivity.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025; <a href="?chapter=99#p1562">Hazzard pp. 1562</a>, <a href="?chapter=99#p1585">1585</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-f705217fdbb945bd5ee28a3c,mcq-d4c5ed16d4adcbcec8e93954,mcq-90bbae3292be580263244c30">Asked 4x · 2026, 2024, 2022, 2021</a></p>
 
 ## Heart and vessels: statin, blood pressure, aspirin
@@ -525,6 +538,8 @@ Years after a stent, without a new event, do not add clopidogrel to aspirin<span
 
 ## Kidneys, eyes, nerves and feet: what to look for each year
 
+The glucose may be abnormal **8 to 10 years before** the diagnosis.
+
 The onset of type 2 diabetes may be hard to date, so look for complications **on the day of the diagnosis**. Check the kidneys, eyes and nerves again every year. In type 1 diabetes the search starts 5 years after the diagnosis<span class="study-source-link"> (ADA, 2027)</span>.
 
 **What diabetes adds in older patients**
@@ -545,6 +560,8 @@ The onset of type 2 diabetes may be hard to date, so look for complications **on
 
 ### Kidney
 
+**Albumin-to-creatinine ratio, in mg/g:** below 30 is normal, 30 to 300 was called microalbuminuria, above 300 macroalbuminuria.
+
 Albuminuria is often the earliest kidney sign. It predicts cardiovascular and renal prognosis and shows the response to treatment. It must be confirmed on 2 of 3 samples over 3 to 6 months.
 
 A raised creatinine is a poor sign: it suggests substantial damage and an irreversible decline. Before you call it chronic, compare it with earlier results and think of acute kidney injury<span class="study-source-link"> (KDIGO, 2024)</span>.
@@ -559,6 +576,8 @@ A raised creatinine is a poor sign: it suggests substantial damage and an irreve
 ### Eye
 
 **Exam:** the **most common microvascular complication** may be retinopathy, not nephropathy.
+
+**Nonproliferative retinopathy** has no new vessels. The ophthalmologist sees cotton-wool spots, hard exudates, retinal hemorrhages, microaneurysms, and dilated or tortuous vessels.
 
 Proliferative retinopathy features **neovascularization**, risking vitreous hemorrhage or retinal detachment.
 
@@ -576,6 +595,7 @@ Diabetic neuropathy **may already be present when type 2 diabetes is diagnosed**
 |---|---|
 | Numb or painful feet on both sides, worse at night | Distal symmetric polyneuropathy |
 | Double vision and a drooping eyelid, with a **normal pupil** | Third-nerve palsy |
+| Numbness of one hand, mostly the thumb, index and middle fingers | Median nerve |
 | New deficits in separate nerves, such as one hand and then the opposite foot | Mononeuropathy multiplex |
 | Trouble along thoracic or lumbar nerve roots | Polyradiculopathy |
 
@@ -631,7 +651,7 @@ Ask about hearing. Measure bone density from age 65<span class="study-source-lin
 
 The general evaluation also includes an ECG, lipids, an ultrasound for abdominal aortic aneurysm and cancer screening.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1562">Hazzard pp. 1562–1563</a>, <a href="?chapter=99#p1566">1566–1567</a>, <a href="?chapter=99#p1572">1572–1574</a>, <a href="?chapter=99#p1580">p. 1580</a>, <a href="?chapter=47#p705">Ch. 47 p. 705</a>; Harrison 22e, pp. 3224, 3226–3227; ADA Standards of Care 2027, sections 4, 5, 10, 11, 12 and 13; KDIGO diabetes and CKD guideline, 2022; KDIGO CKD guideline, 2024; ESC diabetes cardiovascular guideline, 2023; American Geriatrics Society Beers Criteria, 2023; NICE guideline CG173 (neuropathic pain); Israeli guideline on pain treatment in older adults, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1562">Hazzard pp. 1562–1563</a>, <a href="?chapter=99#p1566">1566–1567</a>, <a href="?chapter=99#p1572">1572–1574</a>, <a href="?chapter=99#p1580">p. 1580</a>, <a href="?chapter=47#p705">Ch. 47 p. 705</a>; Harrison 22e, pp. 3224, 3226–3227; ADA Standards of Care 2027, sections 4, 5, 10, 11, 12 and 13; KDIGO diabetes and CKD guideline, 2022; KDIGO CKD guideline, 2024; ESC diabetes cardiovascular guideline, 2023; American Geriatrics Society Beers Criteria, 2023; NICE guideline CG173 (neuropathic pain); Israeli guideline on pain treatment in older adults, 2025; <a href="?chapter=99#p1565">Hazzard p. 1565</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-c2279ef45642c96c7994044f">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Preventing diabetes, exercise, food and monitoring
@@ -702,6 +722,15 @@ Time in range means glucose of 70 to 180 mg/dL. The goal is at least **70%** of 
 In a nursing home, observational data show better survival at A1C 8% to 9%. Usually aim for basic diabetes care, not tight goals.
 
 For a community patient in short rehabilitation at a skilled nursing facility, aim for glucose of 100 to 200 mg/dL. Do not rely on A1C<span class="study-source-link"> (ADA, 2027)</span>.
+
+**When the nurse calls you**
+
+- **At once:** glucose below 70 mg/dL. She treats the hypoglycemia first, then she calls.
+- **Soon:** 70 to 100 mg/dL, because the treatment may be too strong.
+- **Soon:** above 250 mg/dL through 24 hours, or twice in that time with a clear change in his condition.
+- **Soon:** above 300 mg/dL for 2 days in a row.
+- **Soon:** a value too high for the meter.
+- **Soon:** he is ill, with symptoms of hyperglycemia, vomiting, fever, lethargy or poor oral intake.
 
 > Current practice (not the book): Exam: short-acting insulin right after the meal when intake is irregular; now: rapid-acting, not short-acting, insulin as soon as possible after the meal. <span class="study-source-link">— ADA, 2027</span>
 
