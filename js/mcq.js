@@ -252,21 +252,50 @@ window.HazzardMCQ = (() => {
   function readingOrder(){
     const day=HazzardReview.day(),[places,progress]=readingKeys.map(HazzardStorage.storedValue);
     if(lastReading?.day===day&&lastReading.places===places&&lastReading.progress===progress)return lastReading;
-    const pages=new Set();
+    const pages=new Map();
     const normalize=id=>String(id).replace(/^ima-harrison-\d+e-ch/,'H').replace(/^(H?\d+|law)s$/,'$1');
     for(const [raw,manual] of [[places,false],[progress,true]]){
       try{
         for(const [id,record] of Object.entries(JSON.parse(raw)?.chapters||{})){
           const at=manual?record?.read&&record.readAt:record?.at;
-          if(at>0&&HazzardReview.day(at)===day)pages.add(normalize(id));
+          const key=normalize(id);
+          if(at>0&&HazzardReview.day(at)===day)pages.set(key,Math.max(at,pages.get(key)||0));
         }
       }catch{} // A missing reading position cannot block practice.
     }
     // As in the exam counts, only the home chapter and Required articles
     // own a past question. Bibliography links to other chapters do not.
-    const read=q=>pages.size>0&&(pages.has(normalize(studyChapter(q)))||!!q.suppliedArticle&&pages.has('articles'));
-    const waits=q=>q?.kind==='past'&&read(q);
-    const preferred=q=>q?.kind==='practice'&&read(q);
+    function recentPage(q){
+      if(!pages.size)return;
+      const home=normalize(studyChapter(q));
+      if(q.suppliedArticle&&pages.get('articles')>(pages.get(home)||0))return 'articles';
+      if(pages.has(home))return home;
+    }
+    const waits=q=>q?.kind==='past'&&!!recentPage(q);
+    const preferred=q=>q?.kind==='practice'&&!!recentPage(q);
+    // Give each page one turn before a second, newest first on ties.
+    // A refill continues around the same pages, counting the slots kept.
+    function fromReading(pool,prior,limit,choose){
+      const groups=new Map();
+      for(const q of pool){
+        const page=recentPage(q);
+        if(!groups.has(page))groups.set(page,{at:pages.get(page),used:0,rows:[]});
+        groups.get(page).rows.push(q);
+      }
+      for(const q of prior){
+        const group=groups.get(recentPage(q));
+        if(group)group.used++;
+      }
+      const queue=[...groups.values()],result=[];
+      while(queue.length&&result.length<limit){
+        queue.sort((a,b)=>a.used-b.used||b.at-a.at);
+        const group=queue[0];
+        result.push(choose(group.rows));
+        group.used++;
+        if(!group.rows.length)queue.shift();
+      }
+      return result;
+    }
     function chapterSet(rows,chapter,filter,answers){
       if(chapter==='bank'||filter.term||filter.saved||filter.sitting||filter.kind==='past'||filter.mode==='weak')
         return {now:rows,waiting:[]};
@@ -277,7 +306,7 @@ window.HazzardMCQ = (() => {
       const now=rows.filter(q=>!waits(q)).sort((a,b)=>rank(a)-rank(b));
       return {now,waiting};
     }
-    return lastReading={day,places,progress,waits,preferred,chapterSet};
+    return lastReading={day,places,progress,waits,preferred,fromReading,chapterSet};
   }
   // A chapter includes its bibliography, its collection and every question
   // filed there. Collection lists alone omit newer practice questions.
@@ -1310,18 +1339,19 @@ window.HazzardMCQ = (() => {
     // Keep the fractional part in the average over time after the weak-group floor expires.
     const groupTarget=(places+already.length)*lawShare;
     const needed=Math.max(0,Math.floor(groupTarget+random())-already.filter(lawOrArticle).length);
-    const {preferred}=readingOrder();
-    const priority=practice.filter(preferred);
-    const reserve=Math.min(Math.max(0,places-1),practice.filter(lawOrArticle).length,needed);
-    draw(priority.filter(lawOrArticle),places);
-    draw(priority.filter(q=>!lawOrArticle(q)),places-Math.max(reserve,selected.length-papers));
-    const others=practice.filter(q=>!preferred(q));
+    const {preferred,fromReading}=readingOrder();
+    const priority=practice.filter(preferred),others=practice.filter(q=>!preferred(q));
+    const budget=Math.ceil((places+already.length)/2)-already.filter(preferred).length;
+    const recent=fromReading(priority,already,Math.min(places,Math.max(budget,places-others.length)),choose);
+    const left=places-recent.length;
+    // Keep the ordinary weak-topic and weighted draw separate. Recent
+    // law and article questions have already filled part of its reserve.
+    if(recent.length)weakSlots=Math.min(weakSlots,Math.ceil(left/2));
+    const lawLeft=Math.max(0,needed-recent.filter(lawOrArticle).length);
     const group=others.filter(lawOrArticle),rest=others.filter(q=>!lawOrArticle(q));
-    const left=count-selected.length;
-    const lawLeft=Math.max(0,needed-selected.slice(papers).filter(lawOrArticle).length);
     draw(group,Math.min(group.length,Math.max(left-rest.length,Math.min(left,lawLeft))));
-    draw(rest,count-selected.length);
-    return shuffledBank(selected,seed,false,true).sort((a,b)=>Number(preferred(b))-Number(preferred(a))).map(q=>currentId(q.id));
+    draw(rest,count-recent.length-selected.length);
+    return recent.concat(shuffledBank(selected,seed,false,true)).map(q=>currentId(q.id));
   }
   function todayQuestions(items,batch,session=history.state?.todaySession){
     items=items.filter(dailyEligible);
@@ -1611,25 +1641,41 @@ window.HazzardMCQ = (() => {
     todayNew:({candidates,count,day,run,topics,weakSlots,prior})=>drawTodayNew(candidates.filter(dailyEligible),count,day,run,topics,weakSlots,prior),
     // Take a short sitting only from unfilled Today slots. Its existing
     // draw already accounts for weak topics, paper shares and twin questions.
-    quickFour:({rows,review,done,next})=>{
+    quickFour:({rows,review,done,next,prior=[]})=>{
       const {waits,preferred}=readingOrder();
       const remaining=rows.filter(q=>!done(q)),ready=remaining.filter(q=>!waits(q));
       const open=ready.length?ready:remaining;
-      // Next already drew and ordered its new questions. Continue that same list.
-      if(next)return open.sort((a,b)=>Number(preferred(b))-Number(preferred(a))).slice(0,4).map(q=>q.id);
-      const due=open.filter(review),fresh=open.filter(q=>!review(q));
-      const chosen=due.slice(0,1),places=Math.min(4-chosen.length,fresh.length);
-      if(places){
-        const past=fresh.filter(q=>q.kind==='past'),practice=fresh.filter(q=>q.kind==='practice');
-        const group=practice.filter(lawOrArticle);
-        const papers=Math.min(places-Number(group.length>0||practice.some(preferred)),Math.round(places*past.length/fresh.length));
-        const written=[...group.slice(0,1),...practice.filter(q=>!lawOrArticle(q)),...group.slice(1)];
-        written.sort((a,b)=>Number(preferred(b))-Number(preferred(a)));
-        chosen.push(...written.slice(0,places-papers),...past.slice(0,papers));
+      const due=next?[]:open.filter(review),fresh=next?open:open.filter(q=>!review(q));
+      const reserved=q=>q.kind==='practice'&&lawOrArticle(q)&&(next||!review(q));
+      const picks=[];
+      let readLeft=2-prior.filter(preferred).length;
+      function take(q){
+        if(!q||picks.length+prior.length>=4||picks.includes(q))return;
+        if(preferred(q)){
+          if(readLeft<=0)return;
+          readLeft--;
+        }
+        picks.push(q);
       }
-      chosen.push(...due.slice(1,5-chosen.length));
-      const first=chosen.find(q=>!review(q)&&preferred(q));
-      return (first?[first,...chosen.filter(q=>q!==first)]:chosen).map(q=>q.id);
+      // Secure the subject slot and one due review before taking recent
+      // practice. A reserved article can itself use one of the two turns.
+      const first=prior.some(reserved)?null:fresh.find(q=>reserved(q)&&(readLeft>0||!preferred(q)));
+      take(first);
+      if(!next&&!prior.some(review))take(due.find(q=>readLeft>0||!preferred(q)));
+      for(const q of fresh.filter(preferred))take(q);
+      const rest=fresh.filter(q=>!preferred(q)&&!picks.includes(q));
+      if(next)rest.forEach(take);
+      else if(fresh.length){
+        const past=rest.filter(q=>q.kind==='past'),practice=rest.filter(q=>q.kind==='practice');
+        const places=Math.min(4-prior.length-Number(picks.some(review)),fresh.length);
+        const papers=Math.min(past.length,Math.round(places*past.length/fresh.length));
+        const written=Math.max(0,4-prior.length-picks.length-papers);
+        practice.slice(0,written).forEach(take);
+        past.forEach(take);
+      }
+      due.forEach(take);
+      const rank=q=>q===first?0:preferred(q)&&(next||!review(q))?1:2;
+      return picks.sort((a,b)=>rank(a)-rank(b)).map(q=>q.id);
     },
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
     todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),

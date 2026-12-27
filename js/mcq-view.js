@@ -694,14 +694,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!bonusMode)dayOrder=rows.map(q=>q.id);
       return rows;
     }
-    function quickDraw(rows){
-      return pick('quickFour',{rows,review:inReviewBatch,done:doneInSet,next:reviewBatch.next});
+    function quickDraw(rows,prior=[]){
+      return pick('quickFour',{rows,review:inReviewBatch,done:doneInSet,next:reviewBatch.next,prior});
     }
     function chooseQuick(saved,restore=false){
       const rows=todayRows(),byId=new Map(rows.map(q=>[q.id,q]));
       const kept=Array.isArray(saved?.ids)?saved.ids.map(currentId).filter(id=>byId.has(id)).slice(0,4):[];
       if(kept.length&&(restore||kept.some(id=>!doneInSet(byId.get(id))))){
-        const fill=kept.length<saved.ids.length?quickDraw(rows.filter(q=>!kept.includes(q.id))):[];
+        const fill=kept.length<saved.ids.length?quickDraw(rows.filter(q=>!kept.includes(q.id)),kept.map(id=>byId.get(id))):[];
         quickIds=kept.concat(fill).slice(0,4);todayActive=saved.activeId;
       }else{
         quickIds=quickDraw(rows);
