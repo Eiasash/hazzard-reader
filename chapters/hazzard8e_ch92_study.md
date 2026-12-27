@@ -56,7 +56,7 @@ Right-colon cancers typically ulcerate and bleed slowly, causing hypochromic, mi
 | **Colonoscopy** | **50%** lower cancer incidence.<br>One colonoscopy finds about 25% more advanced lesions than one stool blood test with sigmoidoscopy. | More perforation and bleeding than sigmoidoscopy |
 | **Flexible sigmoidoscopy** | **35%** lower cancer death at 70 or older<br>20% fewer cancers | Misses right-sided tumors |
 | **CT colonography** | In expert centers, sensitivity comparable to colonoscopy for polyps of **6 mm** or more | Bowel preparation, gas and a risk of perforation.<br>A polyp above 6 mm still needs colonoscopy. |
-| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death | Many false positives<br>The false-positive rate is 86% to 98%. |
+| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death | Of people without symptoms 2% to 4% test positive<span class="study-source-link"> (Harrison 22e, p. 655)</span>.<br>**Of the positive tests 86% to 98% are not cancer.**<br>Up to half of the cancers give a negative test<span class="study-source-link"> (Harrison 22e, p. 655)</span>. |
 | **Immunochemical stool test (FIT)** | Finds 73.8% of cancers, whatever the age<span class="study-source-link"> (USPSTF, 2021; the book prints FIT and stool DNA swapped)</span>. | A positive result needs colonoscopy |
 | **Stool DNA test** | Finds 92.3% of cancers | Not recommended at **85 or older** |
 | **Blood test (methylated septin 9)** | A test without stool or endoscopy | Not recommended: false positives rise with age. |

@@ -137,7 +137,7 @@ The **Timed Up and Go (TUG)** is a simple screen that shows who needs an assessm
 | Sit to Stand Test | Rises from a chair five times as fast as possible | **More than 12 seconds** is impaired. |
 | Short Physical Performance Battery (SPPB) | Standing balance, chair rise ability, and gait | 0–4 per test, total score 12 |
 
-In the SPPB more points are better. A total of **8 or less** out of 12 is poor performance ([Muscle Aging and Sarcopenia](?chapter=49s&focus=full)). What it measures: [Muscle Aging and Sarcopenia](?chapter=49s&focus=full).
+In the SPPB more points are better. A total of **8 or less** out of 12 is poor performance. What it measures: [Muscle Aging and Sarcopenia](?chapter=49s&focus=full).
 
 The book credits the last three with good predictive accuracy for falls. The study behind the two cut-offs found it only poor to fair.
 
@@ -286,7 +286,7 @@ These programs seem to work better when the team gives the treatment itself than
 - **Dairy foods.** In one trial in residents who had enough vitamin D but ate too little calcium and protein, more milk, yoghurt and cheese lowered falls by 11% and hip fractures by 46%<span class="study-source-link"> (Iuliano, BMJ 2021)</span>.
 - **No restraints.** Do not use lap belts, bed rails or chairs that are difficult to get out of to prevent falls<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Plan a daily routine in which the resident regularly stands up and walks<span class="study-source-link"> (NICE NG249, 2025)</span>.
 
-After a fall on the ward, look for injuries and for what brought the fall on, such as a new illness or delirium<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. If the patient became slow or inattentive in the hours or days before, test for **delirium** with the 4AT<span class="study-source-link"> (NICE CG103, 2023)</span>. A 4AT of 4 or more points, out of 12, suggests delirium ([Delirium](?chapter=58s&focus=full)). What the 4AT asks: [Delirium](?chapter=58s&focus=full).
+After a fall on the ward, look for injuries and for what brought the fall on, such as a new illness or delirium<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. If the patient became slow or inattentive in the hours or days before, test for **delirium** with the 4AT<span class="study-source-link"> (NICE CG103, 2023)</span>. A 4AT of 4 or more points, out of 12, suggests delirium. What the 4AT asks: [Delirium](?chapter=58s&focus=full).
 
 <p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637</a>, <a href="?chapter=43#p639">pp. 639–641</a>; World Falls Guidelines, Age Ageing 2022; NICE guideline NG249 (falls, 2025, recs 1.3.23–1.3.24); Cochrane review of multifactorial interventions, 2026; <a href="?chapter=58#p884">Ch. 58 p. 884</a></p>
 

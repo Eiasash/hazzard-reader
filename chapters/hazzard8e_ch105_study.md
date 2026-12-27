@@ -79,18 +79,12 @@ Below 10 points the risk is low, 10 to 19 intermediate.
 
 - **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
 - **Earlier function.** Patients with moderate to severe dependence die more often.
-- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more ([Emergency Department Care](?chapter=15s&focus=full)). What they ask: [Emergency Department Care](?chapter=15s&focus=full).
+- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more. What they ask: [Emergency Department Care](?chapter=15s&focus=full).
 - **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
 
 CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
 
 ### Pneumonia Severity Index
-
-**Class III** (above 70 points) or higher meets criteria for admission. A short-stay unit is a safe alternative in class III or at a CURB-65 of 2.
-
-30-day mortality is 2.8% in class III (71 to 90), 8.2% in class IV (91 to 130) and 29.2% in class V (above 130). Class I, age up to 50 without any risk factor, has 0.1%. Class II, up to 70 points, has 0.6%.
-
-ATS/IDSA prefer this index to CURB-65, with clinical judgment<span class="study-source-link"> (2019, conditional)</span>. It gives age too much weight and leaves out COPD.
 
 **Points added to the age in years (10 less in a woman)**
 
@@ -100,6 +94,20 @@ ATS/IDSA prefer this index to CURB-65, with clinical judgment<span class="study-
 | **20 points** | Liver disease<br>Confusion<br>30 breaths/min or more<br>Systolic below 90<br>Urea above 60 mg/dL or creatinine above 1.5 mg/dL<br>Sodium below 130 mmol/L |
 | **15 points** | Temperature below 35 °C or above 40 °C |
 | **10 points** | Heart failure<br>Stroke<br>Kidney disease<br>Nursing home resident<br>Pulse 125/min or more<br>Glucose above 250 mg/dL<br>Hematocrit below 30%<br>PaO₂ below 60 or saturation below 90%<br>Pleural effusion |
+
+**What the sum means**
+
+| Class | Points | Die within 30 days |
+|---|---|---|
+| **I** | Age up to 50, no risk factor | 0.1% |
+| **II** | Up to 70 | 0.6% |
+| **III** | 71 to 90 | 2.8% |
+| **IV** | 91 to 130 | 8.2% |
+| **V** | Above 130 | 29.2% |
+
+**Class III** (above 70 points) or higher meets criteria for admission. A short-stay unit is a safe alternative in class III or at a CURB-65 of 2.
+
+ATS/IDSA prefer this index to CURB-65, with clinical judgment<span class="study-source-link"> (2019, conditional)</span>. It gives age too much weight and leaves out COPD.
 
 ### Who needs intensive care
 

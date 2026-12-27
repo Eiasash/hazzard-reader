@@ -475,11 +475,24 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 | Diet, exercise, cognitive training and vascular risk control, 2 years (FINGER) | Better cognition; too short to show dementia prevention | Healthy older adults at increased risk of decline |
 | Nondrug delirium prevention | May prevent about 50% of delirium<br>6 fewer dementia cases per 1000 patients | Dementia figure: a simulation, not a trial |
 
-**Share of dementia linked to each factor**
+**Share of dementia linked to each factor (2020)**
 
-- **2020:** hearing loss 8.2% (largest single share), less education 7.1%, smoking 5.2%, depression 3.9%, social isolation 3.5%, brain injury 3.4%, air pollution 2.3%, hypertension 1.9%, inactivity 1.6%, diabetes 1.1%, alcohol above 21 UK units (168 g) a week 0.8%, obesity 0.7%.
+| Factor | Share | Relative risk |
+|---|---|---|
+| Hearing loss | **8.2%** | 1.9 |
+| Less education | 7.1% | 1.6 |
+| Smoking | 5.2% | 1.6 |
+| Depression | 3.9% | 1.9 |
+| Social isolation | 3.5% | 1.6 |
+| Brain injury | 3.4% | 1.8 |
+| Air pollution | 2.3% | 1.1 |
+| Hypertension | 1.9% | 1.6 |
+| Inactivity | 1.6% | 1.4 |
+| Diabetes | 1.1% | 1.5 |
+| Alcohol above 21 UK units (168 g) a week | 0.8% | 1.2 |
+| Obesity | 0.7% | 1.6 |
+
 - **2024:** hearing loss and high LDL cholesterol lead, 7% each.
-- **Relative risks (2020):** hearing loss and depression 1.9, brain injury 1.8. Less education, hypertension, obesity, smoking and social isolation 1.6. Diabetes 1.5, inactivity 1.4, alcohol 1.2, air pollution 1.1.
 - **A share also counts how common the factor is.** So hearing loss, in 31.7% of people, weighs more than depression, in 13.2%, with the same risk.
 
 **Other evidence**

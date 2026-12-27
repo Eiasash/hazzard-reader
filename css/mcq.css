@@ -32,7 +32,8 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 [data-review-link]{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600}
 
 /* Verified source tables replace only their exact flattened display span. */
-.mcq-lab-scroll{overflow-x:auto;max-width:100%;margin:12px 0;direction:ltr}
+/* A table stands 6 px beyond the text on each side: the frame makes room for it, so a table that fits does not slide. */
+.mcq-lab-scroll{overflow-x:auto;margin:12px -6px;padding-inline:6px;direction:ltr}
 .mcq-lab-table{border-collapse:collapse;font:400 var(--type-label)/1.45 var(--ui);text-align:left;white-space:normal;width:100%;max-width:100%;overflow-wrap:normal;word-break:normal}
 .mcq-lab-table th,.mcq-lab-table td{border:1px solid var(--rule);padding:6px 9px;background:var(--page);color:var(--ink)}
 .mcq-lab-table thead th{background:var(--soft)}

@@ -37,9 +37,32 @@ The two small 2s in the name mark what counts double: **A**ge 75 and **S**troke.
 
 **Now:** the sex is left out (CHA₂DS₂-VA). Give it from 2 points, and think of it at 1<span class="study-source-link"> (ESC, 2026)</span>.
 
-The risk a year is 1.3% at 1 point, 2.2% at 2, 3.2% at 3, 4.0% at 4, 6.7% at 5 and 9.8% at 6. At 0 points it is 0%. At 7, 8 and 9 points it is 9.6%, 6.7% and 15.2%.
+**Stroke risk a year by the score**
 
-**The bleeding score, HAS-BLED**, gives 1 point each for **hypertension (systolic above 160 mm Hg)**, abnormal liver function, abnormal kidney function, a stroke, an earlier bleed, an unstable INR, age above 65, alcohol, and aspirin or an NSAID. From **3** the risk is high. Heart failure and diverticulosis are not in it.
+| Points | Risk a year |
+|---|---|
+| 0 | 0% |
+| 1 | 1.3% |
+| 2 | 2.2% |
+| 3 | 3.2% |
+| 4 | **4.0%** |
+| 5 | 6.7% |
+| 6 | 9.8% |
+| 7, 8 and 9 | 9.6%, 6.7% and 15.2% |
+
+**The bleeding score, HAS-BLED**
+
+| Letter | 1 point each |
+|---|---|
+| **H** | **Hypertension**, systolic above 160 mm Hg |
+| **A** | Abnormal liver function<br>Abnormal kidney function |
+| **S** | Stroke |
+| **B** | An earlier bleed |
+| **L** | Labile, an unstable INR |
+| **E** | Elderly, above 65 |
+| **D** | Drugs: aspirin or an NSAID<br>Alcohol |
+
+From **3** the risk is high. Heart failure and diverticulosis are not in it.
 
 **A high score or falls do not forbid the drug.** They tell you what to repair: the blood pressure, alcohol, an NSAID, aspirin. See him more often, with blood count, liver and kidney tests.
 

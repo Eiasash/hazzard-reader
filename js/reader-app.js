@@ -591,7 +591,8 @@ function displayPane(name,snap=null){
     syncBookmark();
     if(!snap){
       const saved=HazzardScreenResume.get('notebook');
-      if(saved?.notebookQuery)snap=saved;
+      // A search left half an hour ago is over: he sees all his highlights, the new ones too.
+      if(saved?.notebookQuery&&Date.now()-saved.at<30*60000)snap=saved;
     }
     if(snap&&typeof snap.notebookQuery==='string')$('#notebookSearch').value=snap.notebookQuery;
     else if(enteringNotebook)$('#notebookSearch').value='';
@@ -1191,7 +1192,10 @@ function handleTab(button){
     router.go(tabRoots[tab],{force:true,state:atRoot?{hazzardSnapshot:null}:{}}).then(()=>{if(atRoot)window.scrollTo(0,0);});
     return;
   }
-  if(openTabVisit(HazzardScreenResume.tabVisit(tab)))return;
+  const visit=HazzardScreenResume.tabVisit(tab),left=visit?.snapshot;
+  // The tab does not bring back a Notebook search left half an hour ago; Back still returns to it.
+  if(left?.notebookQuery&&Date.now()-left.capturedAt>=30*60000)visit.snapshot={...left,notebookQuery:''};
+  if(openTabVisit(visit))return;
   // A tab not visited yet on this device: Chapters starts from the saved reading place, as Resume does.
   const last=readJSON(PLACE_KEY,{}).last?.chapter;
   if(tab==='chapters'&&last&&manifestChapters.some(c=>String(c.number)===String(last))){
