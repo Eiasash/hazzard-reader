@@ -4004,19 +4004,19 @@
       },
       {
         "title": "Sex dosing and reconciliation",
-        "mnemonic": "Every handover is a drug review. Women get half the zolpidem.",
+        "mnemonic": "Every handover is a drug review. Zolpidem in old age: 5 mg, man or woman.",
         "page": "309–312",
         "groups": [
           {
             "title": "",
             "items": [
               "Review all medications at care transitions. Changes caused adverse events in 20% of transfers from hospital to nursing home.",
-              "The recommended zolpidem dose for women is now half.",
+              "The recommended zolpidem dose for women is now half. In older patients both sexes get the same 5 mg.",
               "Try non-drug care first, such as gentle exercise for pain or a structured bedtime routine in dementia."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp309–312; ACR 2026 OA Summary; AGS 2025 Alternatives",
+        "source": "Hazzard 8e, pp309–312; Ambien label (FDA); ACR 2026 OA Summary; AGS 2025 Alternatives",
         "tested": [],
         "revisionGroup": "Drug cautions & clinical pitfalls"
       },

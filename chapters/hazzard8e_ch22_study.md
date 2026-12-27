@@ -14,14 +14,26 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are two
 
 **Common prescribing cascades**
 
-| The drug | What it causes, and the drug wrongly added | Do instead |
-|---|---|---|
-| Cholinesterase inhibitor | Donepezil, rivastigmine and galantamine can sometimes cause urge incontinence, which is also common in dementia itself.<br>**Added:** a bladder antimuscarinic such as fesoterodine. It may cause retention and postural hypotension and counter the cognitive benefit. | First consider lowering or stopping it.<br>**Exam:** mirabegron and urodynamic testing were wrong choices. |
-| Antipsychotic or metoclopramide | Parkinsonism: slow and stiff.<br>**Added:** levodopa, which may bring postural hypotension and delirium. | Stop it or lower the dose. If an antipsychotic is essential, consider one that blocks dopamine less, at the lowest possible dose.<br>After stopping metoclopramide, stiffness generally clears within 2 to 3 months. |
-| Calcium channel blocker (CCB) | It may cause ankle edema, most often with long-term high doses of drugs such as amlodipine or nifedipine.<br>**Added:** furosemide, which has little effect. | Adjust or switch the CCB instead of adding furosemide. |
-| Hydrochlorothiazide | It is linked to gout.<br>**Added:** allopurinol.<br>**Exam:** an NSAID (etodolac), then gout, then allopurinol was credited too, on appeal (2022). | Switch it if feasible, preferably to losartan. A loop diuretic also raises urate. |
-| NSAID | It can raise blood pressure.<br>**Added:** an antihypertensive. | Choose safer pain relief, such as a topical NSAID or acetaminophen. |
-| Cholinesterase inhibitor with a laxative | Diarrhea, for example with sennosides.<br>**Added:** an antidiarrheal and bowel tests. | First check what was started or raised. |
+| The drug | Its side effect, and the drug wrongly added |
+|---|---|
+| **Donepezil, rivastigmine, galantamine** | Urge incontinence<br>**Added:** fesoterodine or another bladder antimuscarinic |
+| **Antipsychotic, metoclopramide** | Parkinsonism: slow and stiff<br>**Added:** levodopa |
+| **Amlodipine, nifedipine** | Ankle edema<br>**Added:** furosemide |
+| **Hydrochlorothiazide** | Gout<br>**Added:** allopurinol |
+| **NSAID** | Higher blood pressure<br>**Added:** another antihypertensive |
+| **Donepezil with a laxative** | Diarrhea<br>**Added:** an antidiarrheal, and bowel tests |
+
+**Exam:** an NSAID (etodolac), then gout, then allopurinol was credited too, on appeal (2022).
+
+**What to do instead**
+
+- **Leaking on a cholinesterase inhibitor:** first consider lowering or stopping it. It can sometimes cause urge incontinence, which is also common in dementia itself. A bladder antimuscarinic may cause retention and postural hypotension and counter the cognitive benefit.
+- **Exam:** mirabegron and urodynamic testing were wrong choices (2023).
+- **Parkinsonism:** stop the drug or lower the dose. If an antipsychotic is essential, consider one that blocks dopamine less, at the lowest possible dose. Levodopa may bring postural hypotension and delirium. After stopping metoclopramide, stiffness generally clears within 2 to 3 months.
+- **Ankle edema:** a calcium channel blocker (CCB) may cause it, most often with long-term high doses. Adjust or switch the CCB instead of adding furosemide, which has little effect.
+- **Gout:** switch hydrochlorothiazide if feasible, preferably to losartan. A loop diuretic also raises urate.
+- **Higher pressure on an NSAID:** choose safer pain relief, such as a topical NSAID or acetaminophen.
+- **Diarrhea:** first check what was started or raised.
 
 **At the bedside**
 
@@ -49,9 +61,11 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are two
 
 | The patient has | Think of, and do |
 |---|---|
-| Confusion with low sodium | **SSRI, SNRI, tricyclic, mirtazapine**<br>**Carbamazepine, oxcarbazepine**<br>**Antipsychotic, diuretic**<br>**Tramadol**, mostly in the first week<br>Check sodium when starting it or changing the dose. |
+| Confusion with low sodium | **SSRI, SNRI, tricyclic, mirtazapine, carbamazepine, oxcarbazepine, antipsychotic, diuretic**<br>**Tramadol**, mostly in the first week |
 | Bleeding, delirium or low glucose | Bleeding: **an anticoagulant**<br>Delirium: **an opioid**<br>Low glucose: **insulin**<br>Suspect these three highest-risk classes first. |
 | Fever or low neutrophils | **Clozapine**<br>In any fever, look for low neutrophils and for infection. |
+
+Check sodium when you start one of the drugs that lower it, or change its dose.
 
 **Something hurts, moves or takes his breath**
 
@@ -93,15 +107,23 @@ Avoid **three or more** brain-active drugs together: falls and fractures increas
 
 **Drugs the Beers list avoids**
 
-| Drug group | Avoid | Accepted, or safer |
-|---|---|---|
-| **Benzodiazepines** | All | Seizures<br>REM sleep behavior disorder<br>Severe generalized anxiety<br>Anesthesia<br>Benzodiazepine or alcohol withdrawal: in severe liver disease lorazepam rather than diazepam |
-| **Z-drugs, barbiturates** | All, such as zolpidem, phenobarbital | See insomnia, below |
-| **First-generation antihistamines** | Such as diphenhydramine, hydroxyzine | A newer one, such as fexofenadine<br>Diphenhydramine in a severe allergic reaction |
-| **Anticholinergic antidepressants** | Such as amitriptyline, nortriptyline, paroxetine<br>Doxepin above 6 mg a day | Low-dose doxepin |
-| **Benztropine, trihexyphenidyl** | Both | More effective Parkinson drugs |
-| **Muscle relaxants** | Such as cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine | Baclofen or tizanidine for spasticity, though both can harm |
-| **Bladder antimuscarinics** | Caution with all. Oxybutynin has the best evidence of cognitive harm | A beta-3 agonist |
+| Drug group | Avoid, and what is accepted or safer |
+|---|---|
+| **Benzodiazepines** | **Avoid all.** The few accepted uses are listed below. |
+| **Z-drugs, barbiturates** | **Avoid all**, such as zolpidem, phenobarbital.<br>Safer: see insomnia, below. |
+| **First-generation antihistamines** | **Avoid**, such as diphenhydramine, hydroxyzine.<br>Safer: a newer one, such as fexofenadine.<br>Accepted: diphenhydramine in a severe allergic reaction. |
+| **Anticholinergic antidepressants** | **Avoid**, such as amitriptyline, nortriptyline, paroxetine, and doxepin above 6 mg a day.<br>Safer: low-dose doxepin. |
+| **Benztropine, trihexyphenidyl** | **Avoid both.** There are more effective Parkinson drugs. |
+| **Muscle relaxants** | **Avoid**, such as cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine.<br>For spasticity: baclofen or tizanidine, though both can harm. |
+| **Bladder antimuscarinics** | **Caution** with all. Oxybutynin has the best evidence of cognitive harm.<br>Safer: a beta-3 agonist. |
+
+**When a benzodiazepine is accepted**
+
+- Seizures
+- REM sleep behavior disorder, though [melatonin comes first](?chapter=44s&focus=full)
+- Severe generalized anxiety
+- Anesthesia
+- Benzodiazepine or alcohol withdrawal: in severe liver disease lorazepam rather than diazepam
 
 ### When an antipsychotic is accepted
 
@@ -197,12 +219,14 @@ With clopidogrel avoid omeprazole and esomeprazole. Omeprazole weakens clopidogr
 
 **Other classes**
 
-| Drug | Avoid | Instead |
-|---|---|---|
-| Sulfonylureas | All, as first or second line, unless safer drugs are out of reach | If needed, glipizide: glimepiride and glyburide bring long hypoglycemia. |
-| Sliding-scale insulin | Without basal insulin | Add it. |
-| Systemic estrogen | Starting it; consider stopping | Vaginal, low-dose: first-line to prevent recurrent urinary infection. |
-| Nonselective oral NSAIDs | Long use, or short use with a corticosteroid, anticoagulant or antiplatelet, unless nothing else works and he can take gastroprotection | Proton pump inhibitor or misoprostol: less bleeding, not none. |
+| Drug | Avoid, and what instead |
+|---|---|
+| Sulfonylureas | **Avoid all**, as first or second line, unless safer drugs are out of reach.<br>If needed, glipizide: glimepiride and glyburide bring long hypoglycemia. |
+| Sliding-scale insulin | **Avoid** it without basal insulin: add basal insulin. |
+| Systemic estrogen | **Do not start** it; consider stopping.<br>Vaginal, low-dose: first-line to prevent recurrent urinary infection. |
+| Nonselective oral NSAIDs | **Avoid** long use, or short use with a corticosteroid, anticoagulant or antiplatelet, unless nothing else works and he can take gastroprotection. |
+
+With an NSAID he cannot do without, a proton pump inhibitor or misoprostol makes bleeding less likely, not impossible.
 
 **Exam, by the 2019 list:** avoid only long-acting sulfonylureas, such as glyburide, with no clearance limit<span class="study-source-link"> (Beers, 2019)</span>. The table gives the 2023 rule.
 
@@ -283,13 +307,15 @@ The first four rows are **pharmacokinetics**, what the body does to the drug. Th
 
 **From absorption to effect**
 
-| The step | With age | What it means |
-|---|---|---|
-| **Absorption** | Largely unchanged | Age spares it |
-| **Distribution** | More fat, less lean mass | **Highly lipid-soluble drugs** (e.g. clonazepam) spread into a larger volume and act longer |
-| **Liver** | Oxidation by cytochrome P450 slows | Drugs it breaks down clear more slowly |
-| **Kidney** | Kidney function declines | Dose drugs the kidney clears by kidney function, above all with a narrow therapeutic index.<br>Weight may also guide the dose. |
-| **Response** | May be stronger at the same drug level | Seen with **benzodiazepines, opioids and warfarin**.<br>Start opioids low. Consider the same for warfarin. |
+| The step | With age, and what it means |
+|---|---|
+| **Absorption** | **Largely unchanged:** age spares it. |
+| **Distribution** | **More fat, less lean mass.** Highly lipid-soluble drugs (e.g. clonazepam) spread into a larger volume and act longer. |
+| **Liver** | **Oxidation by cytochrome P450 slows.** Drugs it breaks down clear more slowly. |
+| **Kidney** | **Kidney function declines.** Dose drugs the kidney clears by kidney function, above all with a narrow therapeutic index. |
+| **Response** | **It may be stronger at the same drug level,** as with benzodiazepines, opioids and warfarin. Start opioids low. |
+
+Consider a lower starting dose of warfarin too. Weight may also guide the dose of a drug.
 
 The kidney does not explain the longer effect of clonazepam: less than 2% leaves unchanged in the urine<span class="study-source-link"> (Klonopin label, 2025)</span>.
 
@@ -302,17 +328,29 @@ Illness, other drugs, supplements, diet and lifestyle may change clearance more 
 
 ## Weak kidneys, and drugs that clash
 
-**By creatinine clearance**
+**Avoid by creatinine clearance**
 
-| Clearance, mL/min | Avoid | Lower the dose |
-|---|---|---|
-| **Above 95** | Edoxaban | – |
-| **80 or below** | – | Levetiracetam |
-| **Below 60** | Baclofen (eGFR below 60) | Gabapentin, pregabalin<br>**Dofetilide:** lower dose at 20 to 59. Avoid below 20. |
-| **Below 50** | – | Cimetidine, famotidine, nizatidine<br>Rivaroxaban and edoxaban, at 15 to 50 |
-| **Below 30** | Dabigatran, fondaparinux<br>Amiloride, triamterene, spironolactone<br>All NSAIDs, duloxetine, extended-release tramadol<br>Probenecid<br>Nitrofurantoin, and for long-term suppression at any clearance | Enoxaparin, ciprofloxacin, colchicine, immediate-release tramadol<br>Trimethoprim-sulfamethoxazole (TMP-SMX), at 15 to 29 |
-| **Below 20** | Dofetilide: long QTc, torsades de pointes | – |
-| **Below 15** | Rivaroxaban, edoxaban, TMP-SMX | – |
+| Clearance, mL/min | Avoid |
+|---|---|
+| **Above 95** | Edoxaban |
+| **Below 60** | Baclofen (eGFR below 60) |
+| **Below 30** | Dabigatran, fondaparinux<br>Amiloride, triamterene, spironolactone<br>All NSAIDs, duloxetine, extended-release tramadol<br>Probenecid, nitrofurantoin |
+| **Below 20** | Dofetilide: long QTc, torsades de pointes |
+| **Below 15** | Rivaroxaban, edoxaban<br>Trimethoprim-sulfamethoxazole (TMP-SMX) |
+
+Avoid nitrofurantoin for long-term suppression at any clearance.
+
+**Lower the dose by creatinine clearance**
+
+| Clearance, mL/min | Lower the dose |
+|---|---|
+| **80 or below** | Levetiracetam |
+| **Below 60** | Gabapentin, pregabalin |
+| **20 to 59** | Dofetilide |
+| **Below 50** | Cimetidine, famotidine, nizatidine |
+| **15 to 50** | Rivaroxaban, edoxaban |
+| **Below 30** | Enoxaparin, ciprofloxacin, colchicine, immediate-release tramadol |
+| **15 to 29** | TMP-SMX |
 
 **Levetiracetam** and **gabapentin** can build up on an unchanged dose, when an acute illness such as diarrhea lowers his clearance. He may become sleepy and unsteady.
 
@@ -320,8 +358,10 @@ Illness, other drugs, supplements, diet and lifestyle may change clearance more 
 
 | The pair | What happens, and what you do |
 |---|---|
-| **Opioid with benzodiazepine or gabapentinoid** | Deep sedation, slow shallow breathing, death<br>Avoid opioids with benzodiazepines.<br>Avoid gabapentinoids too, except during a switch or opioid dose reduction, and use caution even then. |
-| **Warfarin with amiodarone, antibiotic or SSRI** | The INR may rise with amiodarone and some antibiotics.<br>An SSRI may weaken the platelets: he can bleed even if the INR does not change.<br>Amiodarone, ciprofloxacin, TMP-SMX, macrolides other than azithromycin, SSRIs: avoid when possible. If not, monitor INR closely. |
+| **Opioid with a benzodiazepine** | Deep sedation, slow shallow breathing, death<br>Avoid the pair. |
+| **Opioid with a gabapentinoid** | The same danger<br>Avoid the pair, except during a switch or opioid dose reduction, and use caution even then. |
+| **Warfarin with amiodarone or an antibiotic** | The INR may rise with amiodarone and some antibiotics. Avoid amiodarone, ciprofloxacin, TMP-SMX and macrolides other than azithromycin when possible. If not, monitor INR closely. |
+| **Warfarin with an SSRI** | An SSRI may weaken the platelets: he can bleed even if the INR does not change.<br>Avoid when possible. If not, monitor INR closely. |
 | **Herbal products** | *Ginkgo biloba* with warfarin may increase bleeding.<br>St John's wort with an SSRI can bring serotonin syndrome.<br>Ask him. |
 | **Sulfonylurea with TMP-SMX or a fluoroquinolone** | May bring low glucose<br>Lower or pause the sulfonylurea<span class="study-source-link"> (ADA, 2027)</span>. |
 
@@ -337,11 +377,14 @@ Illness, other drugs, supplements, diet and lifestyle may change clearance more 
 
 | The pair | What happens, and what you do |
 |---|---|
-| **Lithium with a blood pressure drug** | Lithium toxicity<br>Avoid **lithium** with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), angiotensin receptor–neprilysin inhibitors (ARNIs) and loop diuretics, and monitor its level.<br>Thiazides raise it too. For hypertension without type 2 diabetes, choose a CCB such as amlodipine. |
+| **Lithium with an ACE inhibitor, ARB, ARNI or loop diuretic** | Lithium toxicity<br>Avoid the pair, and monitor the lithium level. |
+| **Lithium with a thiazide** | The level rises too.<br>For hypertension without type 2 diabetes, choose a CCB such as amlodipine. |
 | **TMP-SMX with methotrexate** | Rarely, bone marrow suppression: neutrophils or platelets fall<br>Check the blood count. Fever with very low neutrophils: evaluate at once. |
 | **TMP-SMX with phenytoin** | Phenytoin toxicity<br>Avoid. |
 | **Theophylline with cimetidine or ciprofloxacin** | Theophylline toxicity<br>Avoid. |
 | **SSRI that blocks CYP2D6** | Fluoxetine with timolol eye drops: slow pulse.<br>Paroxetine with nortriptyline: nortriptyline level rises.<br>Count eye drops as drugs.<br>Monitor nortriptyline levels. |
+
+ARNI is an angiotensin receptor–neprilysin inhibitor.
 
 If lithium must continue despite much dilute urine, consider amiloride.
 
@@ -382,11 +425,17 @@ Intensifying treatment in hospital can lead to syncope and falls.
 
 **HbA1c goals by health**
 
-| His health | AGS, in this chapter | Now: ADA, 2027 |
-| --- | --- | --- |
-| **Healthy** | **7% to 7.5%**<br>Long life expectancy | **Below 7.0% to 7.5%**<br>Few chronic illnesses, intact cognition and function |
-| **Moderately ill** | **7.5% to 8%**<br>Moderate comorbidity and a life expectancy below 10 years | **Below 8.0%.**<br>At least three chronic illnesses, more than two ADL impairments, or mild to moderate cognitive impairment |
-| **Very ill** | **8% to 9%**<br>Multiple illnesses and a shorter life expectancy | **No number:** avoid hypoglycemia and symptomatic hyperglycemia<br>End-stage illness, moderate to severe cognitive impairment, or long-term care |
+| His health | The goal |
+| --- | --- |
+| **Healthy** | AGS, in this chapter: **7% to 7.5%**<br>Now, ADA 2027: **below 7.0% to 7.5%** |
+| **Moderately ill** | AGS: **7.5% to 8%**<br>Now: **below 8.0%** |
+| **Very ill** | AGS: **8% to 9%**<br>Now: **no number**. Avoid hypoglycemia and symptomatic hyperglycemia. |
+
+**Who belongs where**
+
+- **Healthy:** a long life expectancy (AGS); few chronic illnesses, intact cognition and function (ADA).
+- **Moderately ill:** moderate comorbidity and a life expectancy below 10 years (AGS); at least three chronic illnesses, or mild to moderate cognitive impairment (ADA).
+- **Very ill:** multiple illnesses and a shorter life expectancy (AGS); end-stage illness, moderate to severe cognitive impairment, long-term care, or at least 2 impaired basic activities (ADA).
 
 **Exam:** with advanced dementia and full care needs, below **8.5%** (2022, 2025). See [Diabetes](?chapter=99s&focus=full).
 
@@ -426,12 +475,14 @@ Women get more psychoactive drugs, have more adverse events and discuss stopping
 
 **Beers and STOPP/START**
 
-| The point | Beers 2023 | STOPP/START version 3 |
-|---|---|---|
-| **What it lists** | Drugs to avoid or use with caution, also by disease, other drugs and kidney function | START: 57 criteria for missing drugs<br>STOPP: 133 for drugs to stop.<br>It also flags any drug without an indication, taken too long or duplicated |
-| **For whom** | 65 or older, not in hospice or end-of-life care | 65 or older<br>STOPPFrail: extremely frail and near the end of life |
-| **Benzodiazepines** | Avoid all | Not for 4 weeks or longer. |
-| **Antipsychotics in parkinsonism** | Parkinson disease: only clozapine, pimavanserin, quetiapine | Parkinsonism, dementia with Lewy bodies: only clozapine, quetiapine |
+| The point | Beers 2023, and STOPP/START version 3 |
+|---|---|
+| **What it lists** | Beers: drugs to avoid or use with caution<br>STOPP: 133 drugs to stop<br>START: 57 missing drugs |
+| **For whom** | Both: age 65 or older<br>Beers: not in hospice or end-of-life care |
+| **Benzodiazepines** | Beers: avoid all<br>STOPP: not for 4 weeks or longer |
+| **Antipsychotics in parkinsonism** | Beers, for Parkinson disease: only clozapine, pimavanserin, quetiapine<br>STOPP, for parkinsonism and dementia with Lewy bodies: only clozapine, quetiapine |
+
+Beers also sorts by disease, other drugs and kidney function. STOPP also flags any drug without an indication, taken too long or duplicated. **STOPPFrail** is for the extremely frail near the end of life.
 
 Neither is a law: weigh his preferences. The book has version 2 (114 criteria).
 
@@ -460,7 +511,7 @@ Trials often leave out older adults, above all women, frail people and those wit
 
 A **propensity score**, used against confounding, is the probability of receiving a drug, predicted from baseline characteristics.
 
-The **zolpidem** dose for women is half the dose for men.
+In this chapter the **zolpidem** dose for women is half the dose for men. **In older patients both sexes get the same low dose:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien labels, FDA)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–302</a>, <a href="?chapter=22#p308">308–311</a></p>
 
