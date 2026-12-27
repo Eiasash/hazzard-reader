@@ -8,6 +8,8 @@
 
 ## What age changes in the lung
 
+**What the tests measure.** He breathes in as deep as he can and blows out hard until nothing more comes: all of this air is the **FVC**, and what comes in the first second is the **FEV1**. **DLCO** uses a trace of carbon monoxide to show how well gas passes into the blood.
+
 **Up, down or the same**
 
 | The measure | With age | Why |
@@ -60,6 +62,8 @@ Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an acc
 5. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain film rarely names the disease.
 
 **Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Inhaled steroids go on. **Weigh the risk first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and with a pneumothorax or an unstable heart<span class="study-source-link"> (ATS and ERS, 2019)</span>.
+
+Indacaterol, vilanterol and olodaterol are stopped 36 hours before.
 
 **What the pattern says**
 
@@ -134,7 +138,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 
 **Exam:** palliative care joins early (2022). Prednisone with azathioprine and N-acetylcysteine brought more deaths and more hospital stays.
 
-**Exam:** diarrhea and nausea are side effects of these drugs, and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it.
+**Exam:** diarrhea and nausea are side effects of these drugs, and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it. In the trials 21% stopped nintedanib because of side effects (15% on placebo) and 14.6% pirfenidone (9.6% on placebo).
 
 **Nintedanib,** 150 mg twice a day:
 
@@ -177,7 +181,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 - **Rheumatoid arthritis, mostly scars:** an antifibrotic, and no prednisone for the lung. The drugs for the joints go on.
 - **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is easier to bear. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
 
-**Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>.
+**Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262, 2265; NICE guideline on IPF; Korean guideline on interstitial lung disease, 2026; British Society for Rheumatology, 2026; ATS, ERS, JRS and ALAT guideline, 2022.</p>
 
@@ -202,7 +206,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 
 ## Why the lung ages, and what a virus shows
 
-**Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring.
+**Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring. What they release has a name, the senescence-associated secretory phenotype (SASP).
 
 **What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
 
@@ -224,7 +228,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 |---|---|---|
 | Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
 | Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
-| Diarrhea with nintedanib | About 62%, against 18% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
+| Diarrhea with nintedanib | About 62%, against 18% with placebo.<br>Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
 | What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, <a href="?chapter=81#p1238">Ch. 81, p. 1238</a></span> |
 | Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
 | Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
