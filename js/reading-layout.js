@@ -1616,16 +1616,21 @@ window.HazzardReading = (() => {
     const eligible=HazzardMCQ.servable();
     const own=context.catalog.filter(q=>q.kind==='practice'&&members.has(q.id)&&eligible(q));
     const fresh=HazzardMCQ.unanswered(own);
-    return fresh.length?fresh.slice(0,20).map(q=>q.id):pastIds.length?pastIds:own.map(q=>q.id);
+    if(fresh.length)return fresh.slice(0,20).map(q=>q.id);
+    const past=pastIds.length?pastIds:context.catalog.filter(q=>q.kind==='past'&&members.has(q.id)&&eligible(q)).map(q=>q.id);
+    return past.length?past:own.map(q=>q.id);
   }
   function placePractice(copy,ch,pastIds,ids){
     if(!ids.length||copy.querySelector(':scope > .reading-practice-chapter'))return;
     const practice=makeLink('Practice this chapter',HazzardMCQ.setURL(ids),'reading-practice-chapter');
+    // The address follows the same choice before a new tab or the link's own menu uses it.
+    const choose=()=>chapterPractice(ch,pastIds).catch(()=>ids).then(now=>{practice.href=HazzardMCQ.setURL(now);return practice.href;});
+    for(const near of ['pointerenter','focus'])practice.addEventListener(near,choose,{once:true});
     practice.addEventListener('click',async event=>{
       if(event.ctrlKey||event.metaKey||event.shiftKey)return;
       event.preventDefault();event.stopPropagation();
-      const now=await chapterPractice(ch,pastIds).catch(()=>ids);
-      if(practice.isConnected)HazzardRouter.go(HazzardMCQ.setURL(now));
+      const href=await choose();
+      if(practice.isConnected)HazzardRouter.go(href);
     });
     practice.dataset.standaloneLink='';
     practice.insertAdjacentHTML('afterbegin',HazzardIcon('play'));
