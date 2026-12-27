@@ -40,6 +40,15 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 
 You need the X-ray only when the picture is unclear or to see how bad it is. In the knee mostly the inner side is narrow. It misses early disease. MRI is not needed.
 
+**The criteria of the American College of Rheumatology** put these together:
+
+- age above 50, pain, and less than 30 minutes of stiffness in the morning
+- crepitus, and bony enlargement or tenderness
+- normal inflammation tests, a negative rheumatoid factor and joint fluid that fits
+- osteophytes on the X-ray
+
+They serve studies: they classify, they do not make the diagnosis.
+
 ![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint](hazzard8e_ch52_figure52-1.webp)
 
 **Erosive osteoarthritis** is the inflamed form of the end and middle finger joints. The X-ray shows erosions in the center of the joint, like the wings of a gull.
@@ -59,6 +68,8 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 
 **Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
 
+If obese people came down to a normal weight, there would be 21% less osteoarthritis of the knee in men and 33% less in women.
+
 **It also comes from**
 
 - An old injury of the joint, a meniscus that was taken out, or a hip that was once dislocated
@@ -71,9 +82,13 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 
 **A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth.
 
+Rarer causes are bone dysplasia, a seronegative spondyloarthropathy, juvenile arthritis and ochronosis.
+
 **The nodal form** usually comes in middle-aged women with a family history: the fingers and the thumb base first, and a tendency to knee, hip and spine.
 
-Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less.
+About 240 million people in the world suffer from it. How many adults have pain from it: 13% to 26% in the hand and 10% to 14% in the knee. In the hip it is about 10% from the age of 45. In the foot it was 17% above the age of 50.
+
+Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less. It often comes together with heart disease, diabetes and depression.
 
 <p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–780</a>; <a href="?chapter=52#book-table-52-1">Table 52-1</a>; Harrison 22e, pp. 2951–2952.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
@@ -113,7 +128,11 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Also possible:** yoga or radiofrequency ablation for the knee, and cognitive behavioral therapy when the pain rules his life. Brace, thumb splint and tai chi stay on the list today, but as weaker advice<span class="study-source-link"> (ACR, 2026)</span>.
 
+The book also gives a weaker yes to balance training, to kinesiotape, and to a brace for the kneecap.
+
 **It does not help:** TENS and wedged insoles. Acupuncture gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
+
+The book is also against modified shoes, manual therapy, iontophoresis and pulsed vibration.
 
 **Exam:** the guideline is against massage for the knee and the hip.
 
@@ -128,7 +147,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 | The patient | What to give |
 |---|---|
-| **Knee, hand or foot** | **Diclofenac gel first.** 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it. |
+| **Knee, hand or foot** | **Diclofenac gel first.** 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it.<br>Each time 4 g for a knee or foot and 2 g for a hand. |
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
 | **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
 | **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
@@ -161,6 +180,8 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Exam:** the harm of tramadol to know is a **higher risk of death**. It also lowers the threshold for seizures, even at the usual dose. It constipates and slows the breath less than other opioids.
 
+It is a weak opioid that also blocks the reuptake of serotonin and norepinephrine. The usual complaints are nausea, vomiting, dizziness and sleepiness, and long use can make him dependent.
+
 **Tramadol can lower the sodium,** mostly in the first week. Doses with weak kidneys: [Pain](?chapter=68s).
 
 **Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol at once.
@@ -172,6 +193,8 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 **Opioids in old people** bring confusion, falls, constipation and a bladder that does not empty.
 
 **These do not help:** glucosamine and chondroitin, tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers. Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes.
+
+Creams with salicylate may be added, but hardly any studies support them.
 
 **Exam:** no methotrexate for osteoarthritis.
 
@@ -185,6 +208,8 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 **Exam:** an old woman with an eGFR of 28 hardly leaves the house, mostly because of one knee. Physiotherapy hardly helped. **A steroid injection into the knee eases the pain for up to 2 months.** An NSAID is forbidden at this eGFR, also as an injection into the muscle. Washing out the joint does not help.
 
 **It suits** one or a few joints that still hurt although he takes tablets, best the knee and the hip. The hip is injected under ultrasound.
+
+The usual drugs are methylprednisolone and triamcinolone.
 
 **Exam:** at most 3 injections within 6 months.
 

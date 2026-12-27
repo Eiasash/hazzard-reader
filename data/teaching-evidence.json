@@ -582518,12 +582518,6 @@
       "firstSix": "SSA is far less common than",
       "sha256": "26b84f7c3867e76e379310ad1910aa483c091dfb454d5006bfde76511671b886"
     },
-    "study/73s/row/442ee8a349013be5f31a@68f5e395c6eae40ca73a04751fe451436427091f324a598e2f315d695a783a7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "The total number of cardiomyocytes may",
-      "sha256": "2b6884fdf215e911404ed9cb94c5e87965a8f9f94242553e52a9636bdd43e366"
-    },
     "study/73s/sentence/74ebfb5d18727561ed31@74ebfb5d18727561ed31fcf66b7c410cf3dddf4d7d512e8202eb5ce9f9315794": {
       "source": "Hazzard 8e",
       "locator": "p. 1119",
@@ -582890,12 +582884,6 @@
       "firstSix": "Aortic valve sclerosis conversely is accompanied",
       "sha256": "0e53fca9b631349ea44713b5814e2fb890a882a022064bc0c2eca51960cb24ee"
     },
-    "study/73s/row/442ee8a349013be5f31a@26b73562de30d95aae1a1475e0d5585ce616bb8905beecc957938be04486ce76": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Interestingly the largest cells are also",
-      "sha256": "c2fa52d93897a012bba360ce2ecaa4f32fd54b84ca5bd10342707bab1b4415b8"
-    },
     "study/73s/sentence/5bf99524fbb9327572c6@5bf99524fbb9327572c64722c964f359e09d632d068e41e7f957ceba0f4a77b3": {
       "source": "Hazzard 8e",
       "locator": "p. 1131",
@@ -583105,12 +583093,6 @@
           "sha256": "8ca17b9e8ba39ac336c05656388c23f2fd1ad534cc0173c07a26503168aadf39"
         }
       ]
-    },
-    "study/73s/row/442ee8a349013be5f31a@55b82c51a26d18ddc0b9cf3dbec9ca43e3d3c7b2d97502ef4d847cc06859d816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Those remaining cardiac myocytes are increased",
-      "sha256": "9d67f4787697a246bbbb4bb9fea0f5a07a86500bc7b75a83f821b2db48138441"
     },
     "study/73s/sentence/06009c5a8d7cc44a6e89@06009c5a8d7cc44a6e893ec2629c8a312fff369de5b86bf0fc16e2a65d3f7642": {
       "source": "Hazzard 8e",
@@ -618128,12 +618110,6 @@
       "firstSix": "Although the overall failure rate at",
       "sha256": "38d30b15a1721e32176a4661e8e48aacb04b2b0f641ae390a9a2e12cf86373b4"
     },
-    "study/52s/row/9b4f24c5d11a84a66b52@7cbd0266038cf4cf9de105c381e99b7092e30439f8a80dce91f8d0583d2792ed": {
-      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Daily Per Dose For your arthritis",
-      "sha256": "a465785331078a660d9f0a59e6fc4baeb3c62ddc47407e3f9e8856041923b91f"
-    },
     "study/52s/sentence/93ca8b09d4ee1804add3@93ca8b09d4ee1804add3b6633de74ec5b61b8757af945ea86c235e3278a932d7": {
       "source": "Hazzard 8e",
       "locator": "p. 784",
@@ -619386,12 +619362,6 @@
       "firstSix": "It is important to remember that",
       "sha256": "283a68b0851ef16cd38abc5ab11f7c4006e534e7fb6e15ecb8e0002098ba27ef"
     },
-    "study/52s/row/9b4f24c5d11a84a66b52@69fe0b9be254f4b5ca227fc2a181449e6a5fe8513768e4af309ad7292ac62a39": {
-      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
-      "locator": "section: indications_and_usage",
-      "firstSix": "Uses for the temporary relief of",
-      "sha256": "a7c68ce8f49aec09fc29d2e631dcf02d89c701221061be4b165f5409a18e0fff"
-    },
     "study/52s/sentence/cbe220eef7c7e0dc2318@cbe220eef7c7e0dc2318bf7e850751d546b7d424d75e88a55b614faed52a1635": {
       "source": "Hazzard 8e",
       "locator": "p. 788",
@@ -619451,20 +619421,6 @@
       "locator": "p. 781",
       "firstSix": "They may have difficulty climbing the",
       "sha256": "0769a1418d757a8a9829c85e429350dba489d9d7a560ff622596781f21c87be0"
-    },
-    "study/52s/row/9b4f24c5d11a84a66b52@ab28616f1668599ae47e796adbc51aa2f80e4f41ae9a926ca1c5e7f170c9bb01": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Topical NSAIDs Topical NSAIDs such as",
-      "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 787",
-          "firstSix": "They are also recommended as first-line",
-          "sha256": "2eb6c42fe4e066d0b322b141c277c2aa595a04da2d5256bf376087f1d0365d10"
-        }
-      ]
     },
     "study/52s/sentence/d4742c8c346e0e34d21c@d4742c8c346e0e34d21c9bfb077cc32a4cf5ced57c59b487715bf619eb2c2303": {
       "source": "Hazzard 8e",
@@ -620171,12 +620127,6 @@
       "locator": "PDF p. 2",
       "firstSix": "Strong Low In people with hip",
       "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733"
-    },
-    "study/52s/row/9b4f24c5d11a84a66b52@7823a1f0b912c9b5690ef337e4361bc60f40e657f54e4dc703c816aebdc3f5f4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 787",
-      "firstSix": "Similar to capsaicin topical NSAIDs are",
-      "sha256": "0428fd8e13c2aa2352468814642f563bd8d575abb26d7ffa4a5e095d583c45b1"
     },
     "study/52s/row/d2426cc2e7fd57b2aacd@2710d61204412c206bca0e33cdbdbe929c31dc1fdd67699059a41598f42c076c": {
       "source": "Hazzard 8e",
@@ -623657,6 +623607,1064 @@
       "locator": "PDF p. 12",
       "firstSix": "Functional Independence Measure FIM FIM is",
       "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
+    },
+    "study/95s/row/dd1c1c3d60f6556bec0a@dd1c1c3d60f6556bec0a04934ef0cf1bb7deff01e5499f4723988ca8dc53cadb": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/27s/row/d3bf8c7ca60ee3066ad2@d3bf8c7ca60ee3066ad267e5ebd4e1aaebd28c62debd8bd9824029d6130264c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/95s/row/e542d7d8649c78c37337@e542d7d8649c78c37337980dce8bda85a7fe8a6e4ae35b7c26101c8c4b701e57": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/27s/row/c3bac208b28e82115f42@c3bac208b28e82115f422b2e569f1ce22d73777a08d1de5d84daab083d99e31f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/95s/row/af1445934c77c2305786@2771057693c4a6ac8081d2a929f29cd796bb81dc84975e74e80dc0c9b9bf4515": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/27s/row/6e3f789dee5ac652c3d6@1bdd0fda15be5e4f6a583ed8bedbd63b57fe6f587974e1a3490afe7ac533a6da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "study/27s/row/e5d160c1ce8778eeb2ce@e5d160c1ce8778eeb2ce03cd9d5fb43e3574e7438a4b8a03f73fbf32d037af35": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/95s/row/a65d952c4e00cea44604@087ce91e187c844ca00cbaa44a82457b153571969c8a308278e7e421e667cbd7": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Up and about 50 of waking",
+      "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+    },
+    "study/52s/row/e48cdeb7aa015aca3766@7cbd0266038cf4cf9de105c381e99b7092e30439f8a80dce91f8d0583d2792ed": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Daily Per Dose For your arthritis",
+      "sha256": "a465785331078a660d9f0a59e6fc4baeb3c62ddc47407e3f9e8856041923b91f"
+    },
+    "study/27s/row/8e8d3358e8bf2186bb55@8e8d3358e8bf2186bb55ac1ce7a97c8c0a9d645e2cd36495d957a05854bed816": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/95s/row/51365ac6a0992e3ad598@51365ac6a0992e3ad59874fb9855092ad25f50c2ff74c2ed7ca974a8fba4291d": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Up and about 50 of waking",
+      "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 503",
+          "firstSix": "Totally confined to bed or chair",
+          "sha256": "2875f4c669e54f4754032c967236479927c0979f1dc8aca20efa29b216cd2b82"
+        }
+      ]
+    },
+    "study/95s/row/5fd13b1088182bcbc3c4@5fd13b1088182bcbc3c4f13080e85ecb3bf254a9c0df510a1f9cd63ddd18c1ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Totally confined to bed or chair",
+      "sha256": "2875f4c669e54f4754032c967236479927c0979f1dc8aca20efa29b216cd2b82"
+    },
+    "study/27s/row/6e0b7cd6447550135a03@6e0b7cd6447550135a03e52875525a336eca6c50c945ebb2695add291631a8d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/27s/row/b38bdbc440b90f7ea30e@b38bdbc440b90f7ea30e996abbfd0d856c4beb233e2c5dc52b28f059a702940f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/73s/row/a84b15a8ee4ea1c554c1@a4aadac7b24a56dd20b8d3709d248584664c1e4dae6f6b8aa64e68a1b4bf9182": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Lipofuscin occupies up to 10 of",
+      "sha256": "b6743ae855089472699a9725f5f7e2c5f141a2c2ee9f6965a683cd25dd6149ce"
+    },
+    "study/95s/sentence/a38e0a940e4caf1171f5@a38e0a940e4caf1171f570b816283d2a8c94227807acd9ef1e3524f4360edcbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1505",
+      "firstSix": "The International Myeloma Working Group developed",
+      "sha256": "325b9016fedb9d1fdee92137e69722b6f4104d1f8b6ac6855b284c50aa6f3ea9"
+    },
+    "study/51s/sentence/886e00be293c2999ee18@886e00be293c2999ee18466b9db4d36b7c36186b97383ccf457210c8722c5fc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "In a phase 3 trial abaloparatide",
+      "sha256": "e92af184f443714f99353303b061c1399e5032069356abf6ed1c2a9a97360a2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "Like teriparatide the use of abaloparatide",
+          "sha256": "3ebcfdab40bbaae8f85288aa2b37fbd5be4ac2a47bdc4b69b19a8c65bbb8eeae"
+        }
+      ]
+    },
+    "study/27s/sentence/899285279a00129b2150@899285279a00129b215023e46d508d854f8f3978fa1ef5d5e9c4b912ac3cee0b": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Synopsis Perioperative myocardial injury occurs in",
+      "sha256": "0cdeeee830a4567f8d1d7fb48feb39df498dbcb546cf6fc5f2d68beb4e42ed9f"
+    },
+    "study/52s/sentence/b8f5947c3495ca84c39e@b8f5947c3495ca84c39e41ae96addfe20bdf5b6e4ed29eb1c75077273bde5e35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Approximately 240 million people worldwide are",
+      "sha256": "94c29d6706a82db646e2b6e82d23c428af57fb2a102d860753324e16de1a363c"
+    },
+    "study/51s/sentence/fa74b487cbdc76b1e700@fa74b487cbdc76b1e700ce2b952e4f6a08f3d6484ee23e29e325744da219554b": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "For high doses 7.5 mg daily",
+      "sha256": "8ec4fe763684352bea3f8a8ca4b253ccdeef841b8bccb88073a0db19ea902801"
+    },
+    "study/27s/sentence/f19c42f665228d34e270@f19c42f665228d34e270539af914a956a1e28a0657982645944d489d9b4bed6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "Older age 65 years is also",
+      "sha256": "22cf51a8d45ecaceb2a13e73c7566209938c6b1590f54edb5914d043c6584ca8"
+    },
+    "study/95s/sentence/756a7982e3f2401a711e@756a7982e3f2401a711e0b0153ccdce3166a29bab047182686877a08fafa82df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
+      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
+    },
+    "study/27s/sentence/b0bd6b05ef612be77e42@b0bd6b05ef612be77e42d6645c23b9dbd68b9f3f5f84d61027861750b4f3a571": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "A positive inquiry about falling should",
+      "sha256": "72838dd2ca42cc58566a83be96ff945968cbf3567d88535dd9bae2283d7c5c60"
+    },
+    "study/95s/sentence/46626e5590b4fba3dd13@46626e5590b4fba3dd1338338ce7b01c2896217b76b2fe4812c4f00de11ac075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Induction therapy is followed by consolidation",
+      "sha256": "7e12a0022112f0055ba1d07fc7c48a18fb487d02fd2988b1e5169ec6841291c0"
+    },
+    "study/27s/sentence/03a4be4de8cbeb9e3bb6@03a4be4de8cbeb9e3bb6aba1af046238a8f63b3308a013aae8bc8068c70883a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 374",
+      "firstSix": "Nonpharmacologic management should include exercise as",
+      "sha256": "2fb3c8a9e0193ad0dc53d502877e1c81eaf43fcb4197cc6feb5c832acf14fa46"
+    },
+    "study/27s/row/3aaf7ed6fe4c8002c956@3e0649020b9b81a80579af9247ddb62fb1c7dfe21d33a6a773b68858318c998e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/95s/sentence/c426670abc52bce99e96@c426670abc52bce99e96b01eed058a0d30f6c2e2b21fef743ee0e3fab8a66183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Risk factors for the development of",
+      "sha256": "ba434ccdda3bfef3f08b6b9bf119cb20279f6ac1a336de5ff23bfe516c8a68e6"
+    },
+    "study/27s/row/3aaf7ed6fe4c8002c956@92007e09b2e7fb0626be67169f2c5f966867d9858ec880d3fee7cf243121151f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/95s/sentence/f0ebe8ebf7bd2693c3b3@f0ebe8ebf7bd2693c3b3f31c295a700881ee5989944bc2685d422dd97f8c97ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Average survival can exceed 15 years",
+      "sha256": "a278b932737ed2237d6aea5a8ca25b8ebaf54472434df38aa753b56eb08ac4a0"
+    },
+    "study/51s/sentence/ada4333fa811ebef1418@ada4333fa811ebef1418535110a2ed3afc0e8287e3352d4298aa234d6423e778": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
+    },
+    "study/51s/sentence/600360532b3bb3d3aae9@600360532b3bb3d3aae9d39999e710daca873d1ef1165ec71505fc1674f22f44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
+    },
+    "study/95s/sentence/5c3e08c20359899d5034@5c3e08c20359899d5034c0554407455c2d53a2ffdacff2c0f502804cac835c60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Any of the following 10 19",
+      "sha256": "50c15fbe65cb332e53bb99d575a065004109a7e3353cf4da8d52debae9227115"
+    },
+    "study/95s/sentence/78e9b2293d5b74d30d44@78e9b2293d5b74d30d449339a40669491894670f66ff6324cc555a7dbf6879bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1504",
+      "firstSix": "Presentation The most common presenting symptom",
+      "sha256": "e8792b48e263374274cb9a15e2a1250d85fc012847a0acd16f28593e640174c0"
+    },
+    "study/73s/sentence/60ea069ea5275e8b9dd7@60ea069ea5275e8b9dd78326cdd67e2374a930b46662c0d410fbf18afde54489": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Often seen in older patients and",
+      "sha256": "afdac5e0028ff68e8dd09d59e16f8cf6f6d09118ba777da6970d5b2d00445d20"
+    },
+    "study/27s/row/3aaf7ed6fe4c8002c956@66c0f7bc95e7ab91cd316e1d462c3bf2c26fb46a1671ef79d95af37dad598bbc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/52s/sentence/ef617fd77fd88c742bad@ef617fd77fd88c742bad91948b4ed0edac9c1c098007fb1f29d305c81a697503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Rubefacients containing salicylates eg trolamine salicylate",
+      "sha256": "62f6a8ad9ba9a7a1205068ab5e43696fc1af050b74eafdc4c057052cbc5967f6"
+    },
+    "study/73s/sentence/ff93a9fd1924413292fd@ff93a9fd1924413292fdf441a1c1f1a553ccd7fa8db4a6b825438cb1e0dc2834": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "1.5 1.0 0.5 m/s Mild Dysfunction",
+      "sha256": "c2a36c66dc97e677f56148fa2e19541a06e212742a7bf70b5cc864186bf50c2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1883",
+          "firstSix": "Although historic radiation doses with cardiac",
+          "sha256": "3022653e688cc4fd4a4aac995bc73c78dc979ce4725bce5a458725a77f013912"
+        }
+      ]
+    },
+    "study/51s/sentence/e79b0f76a2dd9f6f5a4b@e79b0f76a2dd9f6f5a4b802064016eedd32a082a0576184e5f23c29be211ef35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "tebral fractures by 20 over 3",
+      "sha256": "7ad2f14f1c840a2847b56501727f0b076b0457c8957d16145575795f3d4acea4"
+    },
+    "study/95s/row/2ad1acde2351ba382296@2ad1acde2351ba382296f81beb9e9f014a6d00a4690a56ae057aac9570d8da90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1504",
+      "firstSix": "In a randomized trial of lenalidomide",
+      "sha256": "79865a5e7015cba9a74873bec41c8799f78444e8a179a04d80a4afe2b05666a5"
+    },
+    "study/95s/row/8079515205e6d7db29a4@2f81ab9dbfe03c29b0b4728595f3e7b03b1e72a4cc4f7fef1117c24a62c8c929": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "With a median age at diagnosis",
+      "sha256": "732eae176ab80d19c4a5e47938789d81ab531d7fb437772d5dcd4c9515d20939",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1497",
+          "firstSix": "Diffuse Large B-Cell Lymphoma Introduction Diffuse",
+          "sha256": "43cf1019ad637241202fec88a822fe741d0a35333826292163699ba09c74412a"
+        }
+      ]
+    },
+    "study/52s/row/e48cdeb7aa015aca3766@bd536d542cc250157e2a6e6eee24073af44ef1a4054a9ac520ad41d7dede8aef": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Daily Per Dose For your arthritis",
+      "sha256": "a465785331078a660d9f0a59e6fc4baeb3c62ddc47407e3f9e8856041923b91f"
+    },
+    "study/27s/row/0d686bf787c4d8c29213@2be5d7606a0eb3d2558a5fd413d5f7cbfcfe9f4b947720655765a083c4974694": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/27s/row/6e3f789dee5ac652c3d6@bd0f521ae390c0fd13ac5faeb6d353a800f92178c5730fad37ca9b696605dbd9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "study/51s/sentence/1258d00b1638e2f9ed24@1258d00b1638e2f9ed24b6fc9c62bebff629aa10baac8b7d67dfb2750472e8f4": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Table 2 Approximate adjustments and considerations",
+      "sha256": "223ffce041264bf5d50ab117526e55406329634d1de5ce2da6409fc7796597dc"
+    },
+    "study/51s/sentence/9bb97dda75dc5200e0b2@9bb97dda75dc5200e0b2b79f8e5b999e1e73b804096d62ef0dc5ed8a591ece5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 770",
+      "firstSix": "The FRAX index http www.shef.ac.uk/FRAX estimates",
+      "sha256": "b183d9d928a1333ddca5d91ac35699a7fdbfda889b984f36c579439e56761471",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3297",
+          "firstSix": "The FRAX score incorporates clinical risk",
+          "sha256": "0bfe102e21edbcdaa409313c79a74ef1d22ef7c689118058c4345258abbac5db"
+        }
+      ]
+    },
+    "study/95s/sentence/2406cf1be651e5142ed7@2406cf1be651e5142ed73a8f8795eee6496a43a1e006b340ec2c15e969e7cb37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
+      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
+    },
+    "study/95s/row/8079515205e6d7db29a4@b1bef1fe0e0ebad283108b45e03005bbdbdfe006cfaf84eeaf34452d213b6ba2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "Follicular Lymphoma/Indolent Lymphomas Introduction Follicular lymphoma",
+      "sha256": "f97771a89f117580de60ef461c4a4a441e3be4ce498edbd254a8b6275e15cd25"
+    },
+    "study/27s/sentence/2bd93eb9625275894783@2bd93eb962527589478335ddd99c3a7a3c825de366093cd275a17cbc9fbb0d9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Participation in activities of daily living",
+      "sha256": "67936abaf04efcd334e00e3d9cdf7bcd2420fd047443a03d41495de493a9f09b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3906",
+          "firstSix": "Patients with moderate or greater 24",
+          "sha256": "2d14793afc74b3e1dccc7005931381093644aea3c2633148643cc4687fe587d2"
+        }
+      ]
+    },
+    "study/73s/sentence/56a3d7338c35dc80376e@56a3d7338c35dc80376e7551e0fcea3b295e708b151454a3fdde8a45168fb77f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "Left ventricle diastolic filling patterns normal",
+      "sha256": "b8bca1ad43529ffd2f97e662999649c4bb0a561e53b1268d2e8f0c3db9b7e169"
+    },
+    "study/95s/sentence/2af5cd37e014ed8f654c@2af5cd37e014ed8f654cc6b6e87279084edd2cfebb1f22409758585d895bd470": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "I 28 62 β2M 3.5 ALB",
+      "sha256": "50a8c0dae5e32ea3887b63f41224466f2ee66a424c39f26a4176ed44afb25c2d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "II 39 44 β2M 5.5 or",
+          "sha256": "46c8b98c8a0fe88d04b7d196d0aca04b61e866fa850e5d4a292aaa121133259e"
+        }
+      ]
+    },
+    "study/95s/sentence/1a8128cc9ba5f5510ad8@1a8128cc9ba5f5510ad868df5872d78e451de4f0e19ef05a9393f8fb32e80769": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "TABLE 116-3 Risk Stratification in Myeloma",
+      "sha256": "8ed68f545d4b97dea0860bfb6aa386a83a439e06934a3d23517871f9e2aa51ab",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "I 28 62 β2M 3.5 ALB",
+          "sha256": "50a8c0dae5e32ea3887b63f41224466f2ee66a424c39f26a4176ed44afb25c2d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "Abbreviations β2M serum β2-microglobulin in mg/L",
+          "sha256": "c4c16382207e6cf2d917c30b5e129e8546e121c8dde5d3eb9f76e4a1ead9d24d"
+        }
+      ]
+    },
+    "study/95s/sentence/2ff6416c72c2834512f9@2ff6416c72c2834512f9eed3b10f4422f53d8a1a8e9b0bd92fdfd54a19830636": {
+      "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "At a median follow-up of 20.5",
+      "sha256": "eb694deacad0fd03f576ff3228a91bc96e0c1ff65a3fa1fe981634af380d9475"
+    },
+    "study/95s/row/c0c7fea7d2b3d7740788@c0c7fea7d2b3d7740788cc30ed6b6338392f52119f46f69eed17cadcc6d7088d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/27s/row/0d686bf787c4d8c29213@4c441863696a06f9030d6940eec7100a8e9b76581e73ebc6b6375df134cfc384": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "study/52s/sentence/962eb3ff09e95e37fb4c@962eb3ff09e95e37fb4cea78099121f8ad48786454dc040d3937016b731eeac4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Symptomatic OA is less prevalent with",
+      "sha256": "8d7fbf9b8c4009f041c05e40a76d7828250982347762b0946b6535e7e72eed3f"
+    },
+    "study/52s/sentence/bce9a7708cbe8a0233d4@bce9a7708cbe8a0233d40c0c3f8169fbb48833152e2e732941e0f3f2d96b8f4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "It is estimated that the reduction",
+      "sha256": "e9ae8315129c1ee28aa602815104b99da81c4fba449b6c8f1128791647982952"
+    },
+    "study/95s/sentence/8b93821665bc4ffa9c28@8b93821665bc4ffa9c2846a393e45ddb5915c2f86233ae7b90fc4a4a3458ad44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1502",
+      "firstSix": "NAa 1.5 per year to Waldenström",
+      "sha256": "0dd9be9e1e840b330567b873ff1361410145268ca97aceaf4b926f7aa887acba"
+    },
+    "study/95s/sentence/7981ee2a62ba6894bfb1@7981ee2a62ba6894bfb1ab56c7d64eddd4491afc2cc863589526b00592386507": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1495",
+      "firstSix": "The most salient changes included formal",
+      "sha256": "c59f3840342547e1e8e35501f34692bb799d8dc353aa82c057fb9cbbeb852676"
+    },
+    "study/95s/sentence/4bf323ef6a050f4fe88d@4bf323ef6a050f4fe88d4b186b9abd554b6ac580140c574baffad754c747b5ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "Employing a week of corticosteroid and",
+      "sha256": "a37d08e9b17765235e05718099dabb7fb67ffa0055228ffe0ccc2fe7977cdbee"
+    },
+    "study/95s/row/a65d952c4e00cea44604@b2f90641ca4adbbe6ef47c95e0e544fda95c1cba986a927772ee26d70c4ca989": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Up and about 50 of waking",
+      "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+    },
+    "study/95s/sentence/9c822a2ee778c24fbaf3@9c822a2ee778c24fbaf305c64f691aaeaf74acfa647fc7468ce0ecda5dd4298a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1498",
+      "firstSix": "Employing a week of corticosteroid and",
+      "sha256": "a37d08e9b17765235e05718099dabb7fb67ffa0055228ffe0ccc2fe7977cdbee"
+    },
+    "study/73s/sentence/3def8e4567d87dc5bf7a@3def8e4567d87dc5bf7a8d3c5ff366ccb7b50b3b54b209c5c9e9f2f01a90e292": {
+      "source": "Harrison 22e",
+      "locator": "p. 2002",
+      "firstSix": "TABLE 266-1 Classification of Cardiomyopathies CARDIOMYOPATHY",
+      "sha256": "ffd1f07f16c48400b340c6e3c1b8ae79dce6098ce5986716d7f0cf7bb7b34015"
+    },
+    "study/52s/sentence/1124046f713782f06617@1124046f713782f06617a0a79139dcc5f02a1ab331bab853c8244bdaf183d1fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "In one study symptomatic foot OA",
+      "sha256": "ee863eaa3cdcbe166a607537985a74632d940796f9cf69863936d35d89ea1bd9"
+    },
+    "study/52s/sentence/12dfb76a3d28f39b789a@12dfb76a3d28f39b789a3cfd4d8a305b350389ed9a4e488c4129a79aa8638a55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "Among adults 45 years or older",
+      "sha256": "d31b3e03a28d90662551a760658430f7b3063e4813cc3623c9b63b66da3aa628"
+    },
+    "study/51s/sentence/12bde026921039865ceb@12bde026921039865ceb1903818f2eb5a7a32bfc787d04e9b4d7b0c300353b60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "These changes lead to declines in",
+      "sha256": "65f12e48ff4b6b0390609ea2eca8b84353ca466c8b1f19d1eccc832ad515aa10"
+    },
+    "study/51s/sentence/8010b8d5c1c97b02059b@8010b8d5c1c97b02059bfee2f4e581408277e725b0ffec29e2ed5b70de33e8d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 762",
+      "firstSix": "In trabecular bone the erosion period",
+      "sha256": "10ecd0390e1e631859f5e3e206f34aa4325cf86f7935ee0207311d05f66ab8bf"
+    },
+    "study/95s/row/e70e03cb6e6cdc74b797@e70e03cb6e6cdc74b7976179eef7c3eb9d2477bd0edd48a17fa645b03912d3a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/51s/sentence/85255793dbaf5a75a7dc@85255793dbaf5a75a7dc88c4199d546798de3221b873d058409fa197fd6eeaec": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/52s/sentence/a811e221a937f6fdbe0a@a811e221a937f6fdbe0ae1f5f703de5857adea18e7e617182da1363cdc3a5a9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Narcotic analgesics Tramadol is a weak",
+      "sha256": "e7bdbcedb960366408791476283cd722fd6a18cd7b5708aee73311a00a0a230b"
+    },
+    "study/52s/row/e48cdeb7aa015aca3766@69fe0b9be254f4b5ca227fc2a181449e6a5fe8513768e4af309ad7292ac62a39": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Uses for the temporary relief of",
+      "sha256": "a7c68ce8f49aec09fc29d2e631dcf02d89c701221061be4b165f5409a18e0fff"
+    },
+    "study/52s/sentence/2fec76260d37115a125e@2fec76260d37115a125e28d05b488f6457e10b84dbc5468377447a976a4e2887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 779",
+      "firstSix": "In addition OA is associated with",
+      "sha256": "bccd4502b4eecbbd9e1bf215eb2d388c511b3f54b6626444a1eb6bfcde700aea"
+    },
+    "study/52s/row/e48cdeb7aa015aca3766@ab28616f1668599ae47e796adbc51aa2f80e4f41ae9a926ca1c5e7f170c9bb01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Topical NSAIDs Topical NSAIDs such as",
+      "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 787",
+          "firstSix": "They are also recommended as first-line",
+          "sha256": "2eb6c42fe4e066d0b322b141c277c2aa595a04da2d5256bf376087f1d0365d10"
+        }
+      ]
+    },
+    "study/95s/sentence/279059080c29e4a5e232@279059080c29e4a5e232fd54b62991cd4ea76b2fb59a8ac2f85cdfa8c1d5429e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1502",
+      "firstSix": "Absent 0.3 per year to light",
+      "sha256": "d77f3a21b5fee7dd3533aaa20d1666c0936aa7959f329bd0d5f2074c3be26f76"
+    },
+    "study/95s/row/dfc75beac3f1be4711d8@dfc75beac3f1be4711d8e50b48b9362d1fa42def02ac8618807050328471894c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/95s/sentence/6ea45871fada9839ad6b@6ea45871fada9839ad6badb917692f3abe8481db6df8ada401ccefd6c52b92ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Risk factors for the development of",
+      "sha256": "ba434ccdda3bfef3f08b6b9bf119cb20279f6ac1a336de5ff23bfe516c8a68e6"
+    },
+    "study/27s/sentence/d308e025ea4bdb14b272@d308e025ea4bdb14b2728c8bbc3cd97e9d07d92fa22595cfbfa7071d7c24e689": {
+      "source": "Harrison 22e",
+      "locator": "p. 3906",
+      "firstSix": "Participation in activities of daily living",
+      "sha256": "67936abaf04efcd334e00e3d9cdf7bcd2420fd047443a03d41495de493a9f09b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3906",
+          "firstSix": "Patients with moderate or greater 24",
+          "sha256": "2d14793afc74b3e1dccc7005931381093644aea3c2633148643cc4687fe587d2"
+        }
+      ]
+    },
+    "study/27s/sentence/11ae8901eb130219aabd@11ae8901eb130219aabde2f8a78883785832f02c94d2afa6bfd48ac644613aba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Ventricular arrhythmias frequent ventricular ectopic beats",
+      "sha256": "75e6f724b3b99b414deec33e7bce0db6d9185bc532500bcc86717c30423c04e8"
+    },
+    "study/73s/row/a84b15a8ee4ea1c554c1@68f5e395c6eae40ca73a04751fe451436427091f324a598e2f315d695a783a7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "The total number of cardiomyocytes may",
+      "sha256": "2b6884fdf215e911404ed9cb94c5e87965a8f9f94242553e52a9636bdd43e366"
+    },
+    "study/95s/sentence/1ae6db99f6a189ed9c20@1ae6db99f6a189ed9c20d39e82068fde2556b71f2fe840892f5f70281bbcb243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1492",
+      "firstSix": "In the United States the B-cell",
+      "sha256": "2be7ed3b13bff366ab95fbdb54f0843c851508b8216f3a4fcb0b51fa29807dfb"
+    },
+    "study/51s/sentence/2dfafb4827583325d07b@2dfafb4827583325d07b05aa5a72fe332d9daf9010498f4efe7978a4a331d7e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 763",
+      "firstSix": "The coordinated process of bone resorption",
+      "sha256": "a4866a8ffe293a4c55ac70ebcc3ceaa2315b7b59cbc83e2dc419899c284a3139"
+    },
+    "study/95s/sentence/4ebaab8db3a6bdba3488@4ebaab8db3a6bdba3488f98ffbbb4184eb1188a63d3d1edbb4722955d4e8a367": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1496",
+      "firstSix": "TABLE 95-11 VARIOUS PROGNOSTIC SCORES FOR",
+      "sha256": "5ecec2e2ce1ed273f366bd84806d3399eeed4e5762a1eccf01b0c6691f39eb5f"
+    },
+    "study/73s/sentence/946655995a5a16a7f9c4@946655995a5a16a7f9c48799f7b0b1140d70228199920f92aa29076c0557874a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "1.5 1.0 0.5 m/s Mild Dysfunction",
+      "sha256": "c2a36c66dc97e677f56148fa2e19541a06e212742a7bf70b5cc864186bf50c2b",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1883",
+          "firstSix": "Although historic radiation doses with cardiac",
+          "sha256": "3022653e688cc4fd4a4aac995bc73c78dc979ce4725bce5a458725a77f013912"
+        }
+      ]
+    },
+    "study/51s/sentence/9711c014c78775841921@9711c014c7877584192102eaa7ad49ec0e6a420c6e6e795232d20b9954cb0237": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "resorption 60 mg daily orally Postmenopausal",
+      "sha256": "fbe0ca7efb3c1f5f78f3ba02733f9b1a5df75a15217cb9c3121e75dcc3bef8d1"
+    },
+    "study/52s/sentence/a49626b4a7ecfc313c3a@a49626b4a7ecfc313c3a45ac5abff5c0650079a1aac5715bd07d7eabe1637ae6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "TABLE 52-1 SECONDARY CAUSES OF OSTEOARTHRITIS",
+      "sha256": "b2b337172b0a691fb1c239760f770b8e24c4265b65f8caf5829d52ff20e0900f"
+    },
+    "study/73s/sentence/7c5dd1ba082fbc9627c3@7c5dd1ba082fbc9627c33986f52f38db50fb190e4bb02399932444939f69cc95": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "Although historic radiation doses with cardiac",
+      "sha256": "3022653e688cc4fd4a4aac995bc73c78dc979ce4725bce5a458725a77f013912",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1883",
+          "firstSix": "1.5 1.0 0.5 m/s Mild Dysfunction",
+          "sha256": "c2a36c66dc97e677f56148fa2e19541a06e212742a7bf70b5cc864186bf50c2b"
+        }
+      ]
+    },
+    "study/27s/row/3853ca7f7fdf02a84bd1@3853ca7f7fdf02a84bd1d16ef7769e45a60c13e795b158cd1de851c9a20c2a11": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "Discharge not to home Risk Analysis",
+      "sha256": "af0b1c2d9ab8cf714e0353774af079511d14125d47ef721a3e436748c7fe39a8"
+    },
+    "study/27s/sentence/087ade25404667038fc9@087ade25404667038fc912bfe90825ba184099847b2e36dea802424b0b8d38e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Operative risk associated with SAVR should",
+      "sha256": "30cd74eb5ffd74ecc210dc44c1ca565b4a903a6be1adaef96d6adf97ec8eb8e5"
+    },
+    "study/51s/sentence/77b31fbd64c8fd3a2d46@77b31fbd64c8fd3a2d46429ebdfb5d9b792e817703f7c5e3dc9d3160e5e944b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-4 RISK FACTORS FOR OSTEOPOROTIC",
+      "sha256": "76a2912dae225d09e39d68b5e40c351147856af93d5ce3b966e5e790a5e6f617"
+    },
+    "study/95s/sentence/884472e89a37c74bf3a1@884472e89a37c74bf3a10bef6428ff5434d0d6b0eb721e5f5cdbed4d2eb5bf93": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "TABLE 116-3 Risk Stratification in Myeloma",
+      "sha256": "8ed68f545d4b97dea0860bfb6aa386a83a439e06934a3d23517871f9e2aa51ab",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "I 28 62 β2M 3.5 ALB",
+          "sha256": "50a8c0dae5e32ea3887b63f41224466f2ee66a424c39f26a4176ed44afb25c2d"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "Abbreviations β2M serum β2-microglobulin in mg/L",
+          "sha256": "c4c16382207e6cf2d917c30b5e129e8546e121c8dde5d3eb9f76e4a1ead9d24d"
+        }
+      ]
+    },
+    "study/95s/sentence/4ff1356a45c31a4b568f@4ff1356a45c31a4b568f3545bb35ce2c4139e4e47bb686d441b228c495fb0382": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "I 28 62 β2M 3.5 ALB",
+      "sha256": "50a8c0dae5e32ea3887b63f41224466f2ee66a424c39f26a4176ed44afb25c2d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "II 39 44 β2M 5.5 or",
+          "sha256": "46c8b98c8a0fe88d04b7d196d0aca04b61e866fa850e5d4a292aaa121133259e"
+        }
+      ]
+    },
+    "study/95s/sentence/43cb2d1f5119200403b2@43cb2d1f5119200403b2409ec294df59f00088189279afca7e747db8a9175a7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "II 39 44 β2M 5.5 or",
+      "sha256": "46c8b98c8a0fe88d04b7d196d0aca04b61e866fa850e5d4a292aaa121133259e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "III 33 29 aPercentage of patients",
+          "sha256": "113df8c82f4b6b390d7434e65d6670f2916fbcc9828836ecd30f49d77d841f01"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 889",
+          "firstSix": "Abbreviations β2M serum β2-microglobulin in mg/L",
+          "sha256": "c4c16382207e6cf2d917c30b5e129e8546e121c8dde5d3eb9f76e4a1ead9d24d"
+        }
+      ]
+    },
+    "study/27s/sentence/85fe5cb94f35f83576a2@85fe5cb94f35f83576a259e7b1c239a8205c7a3264319a1c535fb0ec2bff3497": {
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf",
+      "locator": "PDF p. 65",
+      "firstSix": "Synopsis Perioperative myocardial injury occurs in",
+      "sha256": "0cdeeee830a4567f8d1d7fb48feb39df498dbcb546cf6fc5f2d68beb4e42ed9f"
+    },
+    "study/51s/sentence/854718102f3d8fba7bf1@854718102f3d8fba7bf140bf0e0559da5ff7da2e4f49f04922cb597c89146341": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Common leg cramps nausea and dizziness",
+      "sha256": "97726798f2a3802c180e4df38584d6e508f276626da2137b6ff0ee8c50a628ea"
+    },
+    "study/27s/sentence/0a8b1eff9c4cf0c7f606@0a8b1eff9c4cf0c7f60603262f6c184fe62a050b94ef5abf3579eb0e1a48890a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2581",
+      "firstSix": "TABLE 339-3 American Society of Anesthesiologists",
+      "sha256": "e546bc144b58eee5637f018288de6ab71b24ef72e22404848e287bb9a22f523b"
+    },
+    "study/95s/sentence/03ac2027729e7515b779@03ac2027729e7515b779b9b872270e073039c140d58880eb6af7b12568fb59bd": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/27s/sentence/5d1cae207928bd2ef588@5d1cae207928bd2ef5883dcc984b9516e83375652a6814d5683371070c319baa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "Several screens are available for clinical",
+      "sha256": "d8dd6413697de0a6ad699eb8093c1d120f9815bbedfc3df01520f4a65f82e856"
+    },
+    "study/51s/sentence/f295a3e4ce9ae1e51e6d@f295a3e4ce9ae1e51e6db36f407a9a6a4756ab3642319be0223593bafddc124d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "The criteria are 1 difficulty lifting",
+      "sha256": "15fe882d7c29824ea3fc8af528e1ea0aaed7c7815d352ee410e1abe077d925e6",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "The first four criteria are scored",
+          "sha256": "780e04073adbf0df7e67bd540945ff2011ecaff9f3dd5b2ca82d5e56bc9c460c"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 771",
+          "firstSix": "The last criterion is none 0",
+          "sha256": "30e1ac3aa53e857a4c92b53b6e5fa18345aa131d319cfb0de4bc79e1b62c880d"
+        }
+      ]
+    },
+    "study/95s/sentence/e3cae81102e00e5f5058@e3cae81102e00e5f5058e1556e2df256f956b5b4c581c9292145d6661d3c259e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Short Physical Performance Battery The",
+      "sha256": "5fcf529fdfe343fa5f87aef7bab0403cdb649f76ee853e0fd088a594ff30a93e"
+    },
+    "study/95s/sentence/85addd7c5e0c444dfa46@85addd7c5e0c444dfa466f9ea14894d1b4fd76b9ca2a48e056f384bcef394925": {
+      "source": "Harrison 22e",
+      "locator": "p. 837",
+      "firstSix": "Chroni Phase 40-50 55-65 Age 260",
+      "sha256": "385b34dfd1e9b853f8c3de2befd185f7fa463af80597c3312780de5558121391"
+    },
+    "study/27s/sentence/2761cda73a14987b858d@2761cda73a14987b858d5457c9d700f67a9ba27cff3a7cf33190848b864a6747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "High-potency antipsychotics such as risperidone haloperidol",
+      "sha256": "e7f02c10f81b3848f9880becccf54bea7e6a0c62e8ed57acf36fda8bd4b75b0d"
+    },
+    "study/52s/sentence/e6b463b1f42e6ef3de6e@e6b463b1f42e6ef3de6ea96271827ef83b0205ae004af1e972bf503edfb810e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 785",
+      "firstSix": "Exercise Strongly recommended Conditionally recommended Hand",
+      "sha256": "2a27ca5ebbf758e9a57cb596bc9332e9764f5d30140973064d70702f1c31145d"
+    },
+    "study/52s/sentence/c748664b34d79e57ab45@c748664b34d79e57ab45263e06802eeb9f59b8760a5b46b8e5eef5b669bbe344": {
+      "source": "Hazzard 8e",
+      "locator": "p. 786",
+      "firstSix": "With foot OA footwear known as",
+      "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
+    },
+    "study/52s/sentence/4e5f4d0a997671a07b90@4e5f4d0a997671a07b9009de4d88b2fdeb6851f215c24fc94ec02c2c902f736e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/95s/sentence/1b8b0f83e16d2d0b8186@1b8b0f83e16d2d0b818666aea803fba1cc2a15bf1c76f1a3cf8059a4b75068c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/52s/row/e48cdeb7aa015aca3766@7823a1f0b912c9b5690ef337e4361bc60f40e657f54e4dc703c816aebdc3f5f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Similar to capsaicin topical NSAIDs are",
+      "sha256": "0428fd8e13c2aa2352468814642f563bd8d575abb26d7ffa4a5e095d583c45b1"
+    },
+    "study/73s/row/a84b15a8ee4ea1c554c1@26b73562de30d95aae1a1475e0d5585ce616bb8905beecc957938be04486ce76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Interestingly the largest cells are also",
+      "sha256": "c2fa52d93897a012bba360ce2ecaa4f32fd54b84ca5bd10342707bab1b4415b8"
+    },
+    "study/95s/sentence/2bfbc67ccb90bc525eec@2bfbc67ccb90bc525eec146dafa0e18774eb5f0d63d8edae0c4a69e25c0e6ad0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Impaired cognition modified Mini Mental Status",
+      "sha256": "07e9c3fcbbc7e5ff3adaac91bccc66f323b8efbdfce05eabcccc2aa24be73eed"
+    },
+    "study/95s/sentence/e14e224efaa7e4f645e1@e14e224efaa7e4f645e1c6ad1eda864d7e75102b7c77877163c3aa0ff2e40597": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "TABLE 73-5 The Eastern Cooperative Oncology",
+      "sha256": "333123d865f7b1dfb518ab2a3d3eee8282e1fac35f5c71959e21566ca5241e0d"
+    },
+    "study/73s/sentence/2799f26bf1564b78ee60@2799f26bf1564b78ee608b3e3101bf4c59edd888265fc88e2f872facd4beef2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1883",
+      "firstSix": "Left ventricle diastolic filling patterns normal",
+      "sha256": "b8bca1ad43529ffd2f97e662999649c4bb0a561e53b1268d2e8f0c3db9b7e169"
+    },
+    "study/95s/sentence/9958a3a62b39c567c8e9@9958a3a62b39c567c8e96ad916950c28bada4bb4e79dc9b0df5bd249cadd25d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "Combination of serum β2-microglobulin and albumin",
+      "sha256": "7359203399f935fcd9edce39dc41496aa0d22e3f50d88f1f5762134215078408"
+    },
+    "study/51s/sentence/1f688d30c1f65de1a268@1f688d30c1f65de1a268d3fecf5364291f70c294bb9a159700ef707a00bf3fc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 762",
+      "firstSix": "In cortical bone the resorption period",
+      "sha256": "279bf3ea0eaf2a690b18e1f30c75877a0819784d8c069737de982db3b2de3ed5"
+    },
+    "study/52s/sentence/3fe9000ec1cac66a170c@3fe9000ec1cac66a170c8dc5181afef5919a50a6d91273e387fe83f2485063f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Like other narcotic agents it can",
+      "sha256": "177c942c9811b8cce2daeff92c9b702721ae57c317d57ae9a2fcd54250f90d6c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 788",
+          "firstSix": "Long-term use may also lead to",
+          "sha256": "ccd4d9e9c49fccbb87ceba61f7604eb7f0e311e879b71bf99c37157bee99255f"
+        }
+      ]
+    },
+    "study/52s/sentence/eaa0fb5ef3b8ee875c9f@eaa0fb5ef3b8ee875c9fc06b3202e9cef0468e5d9329d15446c2d0f734127148": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Intra-Articular Therapies Glucocorticoid agents Intra-articular glucocorticoid",
+      "sha256": "10d6f4307e31220ad8205dd6fe34f029c674ced1c7e56fe6c846089c04f77f50"
+    },
+    "study/51s/sentence/ad479b72e49429e14a1f@ad479b72e49429e14a1fbf502a6c6187714f58eef5450170b5b50c7cab868962": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "Pain and kyphosis height loss and",
+      "sha256": "3e8a0e2e404ed0876b4fb6d5d3b0cd77078a43e432ebc7032d87d0daf6969265"
+    },
+    "study/52s/sentence/ef2c2618264bdf06431c@ef2c2618264bdf06431c516e395985bded71e715043731ab10e7638be9e8382e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria only apply to patients",
+      "sha256": "595a1768efa9c469fe3408393c7b3322144d36d1e3bc67e786df58afc3a1f6de"
+    },
+    "study/73s/sentence/ba50bbf71eedc72f7617@ba50bbf71eedc72f761722653649c1d2d9c821393adb6b1a4112b9d48fe3cadc": {
+      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
+      "locator": "PDF p. 89",
+      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
+      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
+    },
+    "study/73s/row/a84b15a8ee4ea1c554c1@55b82c51a26d18ddc0b9cf3dbec9ca43e3d3c7b2d97502ef4d847cc06859d816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Those remaining cardiac myocytes are increased",
+      "sha256": "9d67f4787697a246bbbb4bb9fea0f5a07a86500bc7b75a83f821b2db48138441"
+    },
+    "study/95s/row/af1445934c77c2305786@e792894aea70f97366eb702129201a197161055e72f0e599d85d6d1a2122921e": {
+      "source": "Harrison 22e",
+      "locator": "p. 503",
+      "firstSix": "Up and about 50 of waking",
+      "sha256": "6d24471906ec1d8d31ebe948fc7a96326fc0e0b92410f5e088b7c1d7551e0785"
+    },
+    "study/51s/sentence/cd5fd8ee07009eae7b9a@cd5fd8ee07009eae7b9ace8145b8e5b36063bf2d021ad9218b41222bb2618cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "In a phase 3 trial abaloparatide",
+      "sha256": "e92af184f443714f99353303b061c1399e5032069356abf6ed1c2a9a97360a2b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "Like teriparatide the use of abaloparatide",
+          "sha256": "3ebcfdab40bbaae8f85288aa2b37fbd5be4ac2a47bdc4b69b19a8c65bbb8eeae"
+        }
+      ]
+    },
+    "study/95s/row/9d77eba69545d4fe5c43@9d77eba69545d4fe5c43d4a6f677c346a5643db4c4a223fbb154c40a4398b352": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/95s/row/d8a61cd00cd8346f5ff2@d8a61cd00cd8346f5ff2d8845b83a9b50a453090e6b3c85943f7ad0be63eee21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1485",
+      "firstSix": "TABLE 95-2 OVERALL SURVIVAL AND RISK",
+      "sha256": "2f4722e3682d32d2847f12ec51831fd03f005b891b3b6c7adc279abb800db600"
+    },
+    "study/27s/sentence/6a116ca104c759b2fde9@6a116ca104c759b2fde9b65c3d197d8c5607bf707b861c127bc895b88764e11a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 373",
+      "firstSix": "TABLE 27-2 SELECTED FRAILTY SCALES USED",
+      "sha256": "41e60efa51385f1662c03bf5e3df2662a949b0a1f6bbd50e84845a1f66e4a25b"
+    },
+    "study/51s/sentence/268809e2aabb1f5b1312@268809e2aabb1f5b1312c7128f630b9e963c56f22ed75a523581bd8f5d6c5bb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 774",
+          "firstSix": "Common leg cramps nausea and dizziness",
+          "sha256": "97726798f2a3802c180e4df38584d6e508f276626da2137b6ff0ee8c50a628ea"
+        }
+      ]
+    },
+    "study/95s/sentence/cf26ea5237d64dcbf4f3@cf26ea5237d64dcbf4f3e9ddb1f2c40c7aace88c8d2a24305c3eec0fbe154979": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1497",
+      "firstSix": "Based on randomized controlled trials RCTs",
+      "sha256": "77f63f83484773d09904924f8098706857acc56336e2aee557df8bb039f565de"
+    },
+    "study/95s/sentence/43b4475ad399b92fb57f@43b4475ad399b92fb57f6501751bdcf4be88c207e3e6bb820b99ab6a55c3c47f": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "For Diffuse Large B-Cell Lymphoma Treated",
+      "sha256": "a55db0c77f5e87cec4896d03adaeaf5b5cad218104587d81423593686ada9836"
+    },
+    "study/95s/sentence/a74819311df7284b1730@a74819311df7284b173001789f9ba59aaf6c0ddd87016f781341f96695d21834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1502",
+      "firstSix": "imaging 60 bone or 20 soft",
+      "sha256": "7c3a6fefd052b97d81a984a81d9dcc990d860da53f9da9c141ea42f315fae7b8"
+    },
+    "study/95s/sentence/e720e1a33328f7699c5a@e720e1a33328f7699c5ad0a6fc8f8d723f8dedefd367a2f6649b4c444e3e28a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "Cardiac involvement portends a particularly poor",
+      "sha256": "617b00590a94d0d229c624c752a26ae1ba64074dc17067d9722263611c58037e"
+    },
+    "study/95s/sentence/d263231bb543a213914c@d263231bb543a213914cbbeecb2501cc5fd1acdb571f8ae6c9182898ae746d8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1506",
+      "firstSix": "In patients with no high-risk factors",
+      "sha256": "4f92cbdd01c1ef06a0e5c8f3ee56a13bb5eb81e78c1f6985cba122a3b21bd075"
+    },
+    "study/27s/sentence/89aeeb871fb44b9c0ff9@89aeeb871fb44b9c0ff98fab7db1c88ec94d52dff781ea6744745693f9e9d975": {
+      "source": "Harrison 22e",
+      "locator": "p. 3905",
+      "firstSix": "Based on the presence of none",
+      "sha256": "38619a7db23d48322b043056d39c3db1975901724272987805584ac909b17a6c"
+    },
+    "study/95s/sentence/901bcacb5dcaa9496e2c@4987f5f851e56227ed05cd79331d70244cfb93be6c52fd6d24132363d2e088e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1489",
+      "firstSix": "Any of the following 10 19",
+      "sha256": "50c15fbe65cb332e53bb99d575a065004109a7e3353cf4da8d52debae9227115"
+    },
+    "study/95s/sentence/a5eb0b7faebb4e9c9e51@a5eb0b7faebb4e9c9e51cb4a74217d36a7d4dd3842abc58c1a527754acec34fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/52s/sentence/bed17466594228ace368@bed17466594228ace368b7b508ee3ccf4927fb9054cc32d8b159dd5e49c26c0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/51s/sentence/06c5011963d34b71dd9e@06c5011963d34b71dd9e36cfbb48e0c8f3e8356168323b08bb287b98f817efe5": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/51s/sentence/5345512c4a23704e5ffb@5345512c4a23704e5ffb32750e19768281961ef4895cdc4b5fab17d1aa99a868": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/95s/sentence/f89528f722b4fd4abd51@f89528f722b4fd4abd518fba0da599a48e08aa970c2d87de59435a3e5b0bf0f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Risk factors for the development of",
+      "sha256": "ba434ccdda3bfef3f08b6b9bf119cb20279f6ac1a336de5ff23bfe516c8a68e6"
+    },
+    "study/52s/sentence/bd23e3c48637185427b3@bd23e3c48637185427b356f6cd786809814a6205ad429c0e3193252f70a96e4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/95s/sentence/a7a107305ec05f652502@a7a107305ec05f652502a55bb140b949a85298dd6a1d1e1f37dab463f76f5512": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/95s/sentence/4853e5e69ba6c0f918e0@c63dbdc59a242ae3ccbf1fbb550e415cd6b3a9816dd5f8c7438f67c8bfe92940": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1499",
+      "firstSix": "At least one of the following",
+      "sha256": "fe56d531f1f17f475f4b94c54a8f6430e7af8f555205f6fb67a472cfbb148e1e"
+    },
+    "study/95s/sentence/b46203400f663c3600bb@b46203400f663c3600bb39606ae99b6b477153c00307b5b2cefc2cb67857d464": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/52s/sentence/5f5e146384a62ffbacb5@5f5e146384a62ffbacb5f93c5e9ef6ec37f6614043d525dac05282504ba9dc04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/52s/sentence/8f4d404e55fd7ad34c83@8f4d404e55fd7ad34c8383fbac8dffdb21c2a953d057ba122ff5dca194f4f353": {
+      "source": "Hazzard 8e",
+      "locator": "p. 781",
+      "firstSix": "These criteria are based on a",
+      "sha256": "be7b762da6c748595d45a103eae28c87de2c46e0986850021b4aaa22c42b27c0"
+    },
+    "study/95s/sentence/59146d15d2455da651eb@59146d15d2455da651ebf2096b1b0ace1d1dc6bcd0caf024a01e840bd837ca20": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/51s/sentence/51c97ded812939bdfe8c@51c97ded812939bdfe8cedd0b2caa0ce10bdb892a6d9d83c35a801a191d90028": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/95s/sentence/7f02145da318a0c46c24@7f02145da318a0c46c24b327d944c7fa8c183e03f96216ea0519b37a25f47059": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1486",
+      "firstSix": "Risk factors for the development of",
+      "sha256": "ba434ccdda3bfef3f08b6b9bf119cb20279f6ac1a336de5ff23bfe516c8a68e6"
+    },
+    "study/51s/sentence/2be05e42cf0b55ac26fc@2be05e42cf0b55ac26fcab2dcdc5425ded6a98b41168aa7019e419a822c4a601": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
+    },
+    "study/95s/sentence/38b6c06320415559cfbb@38b6c06320415559cfbba7649f9758deab0f6819d7b419ca463d7b0ee89a5f6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 861",
+      "firstSix": "TABLE 113-7 International Prognostic Index for",
+      "sha256": "cdb9477ddbba5a54429944addb35a2e4f9e5b03840344d351a8aac475d4098e0"
+    },
+    "study/51s/sentence/654deb6ecfc629e351cc@654deb6ecfc629e351cc25dcfec5759390829a8a142fb87e4843f9d5e2803281": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "Table 8 Risk factors included in",
+      "sha256": "64de5b4148ebefdbd34bd42d7c64ef39dfd0f281b3dab9134c4b6ef030aea121"
     },
     "study/83s/row/c7a8872f3464af3bf21a@c7a8872f3464af3bf21aa587805082a1a4e18fd9fbd0d33f11eda85d5cae2e51": {
       "source": "guidelines/KDIGO-2012-AKI-guideline-fulltext.pdf",
@@ -666417,8 +667425,8 @@
       "change": "890450b85781e07c5e4c73e46bddc507c8d3624785ad58a71c1a1d30ea33b0e0"
     },
     "study/52s": {
-      "issue": "unity-2712/52s",
-      "change": "2bacdff6d048a0c320945ddaf5831f35481cda22936296b338d1ebc8591b2393"
+      "issue": "back1-2712/b1d/52s",
+      "change": "f6465cf7a9dd6875a38b4147920ad2b76356f83f3b8ad962f666f39077c37998"
     },
     "study/53s": {
       "issue": "t3-2612/s53/53s",
@@ -666509,8 +667517,8 @@
       "change": "51c47962c3abe5f22a81942e020987c7b856d39105a33dffbb47183000062f1e"
     },
     "study/73s": {
-      "issue": "t13-2712/s73/73s",
-      "change": "0c909d8e3820eed7449ef520de25e41b9d784303d4536d1c6d28b233f2b05113"
+      "issue": "back1-2712/b1d/73s",
+      "change": "296b313b3fe01207daa4d43c5c78bed109159e8aa2f2a2bc129203fc14249528"
     },
     "study/74s": {
       "issue": "t15-2712/s74/74s",
