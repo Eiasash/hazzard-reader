@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1101",
+      "date": "2026-12-27",
+      "changes": [
+        "Your flagged question on Pseudomonas: the explanation now keeps the two limits apart. A hospital stay with intravenous antibiotics counts for 90 days, a culture from the airways for a year.",
+        "Practice this chapter, at the end of a page, opens up to 20 practice questions you have not answered. The past-exam questions of the page wait, and each section still links to its own. Required articles and the Harrison pages have the button now too.",
+        "Israeli law tables: numbers stand at the right of their column again.",
+        "Two explanations that did not answer the question say it now: when to change to subcutaneous immunoglobulin in CIDP, and which of four patients can start rehabilitation today."
+      ]
+    },
+    {
       "version": "v1100",
       "date": "2026-12-27",
       "changes": [

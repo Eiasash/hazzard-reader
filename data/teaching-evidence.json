@@ -34835,12 +34835,6 @@
       "firstSix": "Patients who require more frequent IVIg",
       "sha256": "daacce1910c8ea0bdf3ceda2c9300bbae8a7cae817efc005e75e353ec5d68c80"
     },
-    "question/mcq-177ece0dba3f992d3c9c841f/option/1@aa17331377ddde73abaaad9ba1370cad9925b06485679f42ce337086848718b9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3622",
-      "firstSix": "Patients who require more frequent IVIg",
-      "sha256": "daacce1910c8ea0bdf3ceda2c9300bbae8a7cae817efc005e75e353ec5d68c80"
-    },
     "question/mcq-177ece0dba3f992d3c9c841f/option/2@5b0c71e37698e4fc2e416dfffe4c74f2dceec059d638b18f9625f6d8ce4712ad": {
       "source": "Harrison 22e",
       "locator": "p. 3622",
@@ -171184,24 +171178,6 @@
       "firstSix": "TABLE 55-3 FACTORS THAT MAY INFLUENCE",
       "sha256": "11c4f7a013c766d8bd31746ca8935aeefcbf7e9a8eadc4f1eac848d64ab12271"
     },
-    "question/mcq-93ed9b58f5e9451decd9ae85/option/0@a8b5a4b3cf8593234df18dab9a49db958ecc0415ef531663052b784a230d7cc4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
-      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
-    },
-    "question/mcq-93ed9b58f5e9451decd9ae85/option/1@1dc854ade91401d61cc749d5153a662e916822b4b29df8993aecd6ebe8a39b8b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
-      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
-    },
-    "question/mcq-93ed9b58f5e9451decd9ae85/option/1@adf70b153993f3abc2233637fe11be40acf837b3a5914e832b308c0318b1f46f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
-      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1"
-    },
     "question/mcq-93ed9b58f5e9451decd9ae85/option/2@8461399cb4df334525f74f744ecd1a96471cc2ffb9faefabe528db81606edd95": {
       "source": "Hazzard 8e",
       "locator": "p. 821",
@@ -180931,30 +180907,6 @@
       "firstSix": "Progressive dysphagia can be seen in",
       "sha256": "76df613c791243303dd2bb71de474c3b3bffc3989e43a162b1d3e1d31e7a9473"
     },
-    "question/mcq-9cd07d96747870d78496bc0c/opening@1f7eaf82f436ff7e17780cdb53a30c3570005f05621d10afc9599b68d7ea7c45": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
-      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
-    },
-    "question/mcq-9cd07d96747870d78496bc0c/opening@cf87d1b3646642919144ce9938c2a8d959c12955cfc79af313a650bfc429314d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "azithromycin or clarithromycin Recommendation based on",
-      "sha256": "7c1d503cb83e17aa4321ccc3325a2e1070c8d02012c26568f5bdcd48dcff54c0"
-    },
-    "question/mcq-9cd07d96747870d78496bc0c/option/0@c592bd127948c92f6b4bf0a310f81a7aa91345f2d56f9dea9bb9961a37e92f5e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
-      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
-    },
-    "question/mcq-9cd07d96747870d78496bc0c/option/1@999ed6f296bf0ec5841c4210a0015cb3431a30a06e72e98ac8d7addfa8676520": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
-      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
-    },
     "question/mcq-9cd07d96747870d78496bc0c/option/2@5abaf911eb6337b2605fac80746fe4bdc430a6705c16c65594dbe476f23a6806": {
       "source": "Harrison 22e",
       "locator": "p. 2321",
@@ -180966,18 +180918,6 @@
       "locator": "p. 2321",
       "firstSix": "If carbapenem-resistant Acinetobacter is suspected addition",
       "sha256": "516ad00826523ad058431b2eabd87895154fdab8c281f6acaf9779acd86064a5"
-    },
-    "question/mcq-9cd07d96747870d78496bc0c/option/3@d14c617eaf0ac3c3dac54b31392d7606df04655cdee85eac3e89487fe4be7952": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
-      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
-    },
-    "question/mcq-9cd07d96747870d78496bc0c/trap@2b0f0454fe42d2a8c24a45249662c6b8c1d9f975fe74d7da128960848d4e1b86": {
-      "source": "Harrison 22e",
-      "locator": "p. 2321",
-      "firstSix": "azithromycin or clarithromycin Recommendation based on",
-      "sha256": "7c1d503cb83e17aa4321ccc3325a2e1070c8d02012c26568f5bdcd48dcff54c0"
     },
     "question/mcq-9cd512aa5d4da9861ca5104a/option/0@d2c423fc97e96f4d473d9b282cec48172362478af45eb0a05c243513fe74184a": {
       "source": "Hazzard 8e",
@@ -642193,6 +642133,140 @@
       "locator": "p. 825",
       "firstSix": "Severe muscle soreness and general body",
       "sha256": "6e73c314c1f67364e7f98ff649aab7eeec784852364456e07e6d9471a7877f21"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/trap@3606cd233a673d4da78f97f60f2e7a224ae3e32a06f62f490c2edc3a112fd008": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Rationale for the recommendation",
+      "firstSix": "The major additional risk factors for",
+      "sha256": "ecf97b68aafd49911b97f46e19f3c5d0e9ac2a646c6007462c8f1106d170c4ab",
+      "also": [
+        {
+          "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+          "locator": "section: Rationale for the recommendation",
+          "firstSix": "The second principle was that there",
+          "sha256": "a147a333a1a37610a4bae26962714a3834f64a27349c0b9eeb3120ad1a59c74d"
+        }
+      ]
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/trap@56515c59ded6a2de1ed276e548ec55efa94bf96fedde0a767b5189e700e49405": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Rationale for the recommendation",
+      "firstSix": "The major additional risk factors for",
+      "sha256": "ecf97b68aafd49911b97f46e19f3c5d0e9ac2a646c6007462c8f1106d170c4ab"
+    },
+    "question/mcq-177ece0dba3f992d3c9c841f/option/1@ebc17a479af1f63d0fe9eddaec8cfc91e025863831ce965dce63c23c5ec2df59": {
+      "source": "Harrison 22e",
+      "locator": "p. 3622",
+      "firstSix": "Controlled studies have shown that high-dose",
+      "sha256": "ba125bdfb40426707e42dc93eb787bfc781de160331199099f518a280260d4b3"
+    },
+    "question/mcq-177ece0dba3f992d3c9c841f/option/1@ef115a8aebfe2a96301473e801b3de3738258b5f42c2615c6829a24b495e6225": {
+      "source": "Harrison 22e",
+      "locator": "p. 3622",
+      "firstSix": "Patients who require more frequent IVIg",
+      "sha256": "3b7a751b2c65463418cebe350e32c50a986cc512f2ca2d968042c5ffaa0a4c24"
+    },
+    "question/mcq-177ece0dba3f992d3c9c841f/option/1@faa9eeaf2fcbd97424f915363daaeb325872a58a6a36b0e5ade54340f7f2578a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3622",
+      "firstSix": "Patients who require more frequent IVIg",
+      "sha256": "3b7a751b2c65463418cebe350e32c50a986cc512f2ca2d968042c5ffaa0a4c24"
+    },
+    "question/mcq-93ed9b58f5e9451decd9ae85/option/1@ce39f180255d0a296d9991d1657747e4d14a89fe44805b9fd31f78646babebce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "50ffc0ee64a30ecd3eae2ba3785ab5f9629a26e98795295765e68f3da840fa60"
+    },
+    "question/mcq-93ed9b58f5e9451decd9ae85/option/1@35182e5dcf51a340d30b5fc5b310ff8cc7f78eddc6ef011c1acfb9862161cdd3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "50ffc0ee64a30ecd3eae2ba3785ab5f9629a26e98795295765e68f3da840fa60"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/3@c3d2cde119ea4a1e0965fe270d232879a0844f488a225461224695d0d6d917ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
+      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2321",
+          "firstSix": "Recommendation based on local validation of",
+          "sha256": "de8d7ee39a30cbf10db934f77888cdebae34c7947279e29f028d33284e509de4"
+        }
+      ]
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/3@e5bbfca28ebeb1f0e0262340ad108993f19e6ccbcd75823349e20ad4e4129f90": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Rationale for the recommendation",
+      "firstSix": "The major additional risk factors for",
+      "sha256": "ecf97b68aafd49911b97f46e19f3c5d0e9ac2a646c6007462c8f1106d170c4ab"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/opening@e5dd57f61ec51fe2e9aa2fe4a202edf6e20f2c9d03a67439e2bf9e3b14e2c6fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Recommendation based on local validation of",
+      "sha256": "de8d7ee39a30cbf10db934f77888cdebae34c7947279e29f028d33284e509de4",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2321",
+          "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
+          "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
+        }
+      ]
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/opening@dd7870105300f2b1b4e35556cc15e260d2b41c3fa0efbad0b1e6d44afdfadd2f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
+      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
+    },
+    "question/mcq-93ed9b58f5e9451decd9ae85/option/0@bc842585f7d077ae356bde751afe78b7c8b933b6d4823c5a715098610f908bf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "50ffc0ee64a30ecd3eae2ba3785ab5f9629a26e98795295765e68f3da840fa60"
+    },
+    "question/mcq-93ed9b58f5e9451decd9ae85/option/0@c254fc07aace63ed4454f5449f504b696168d7323181c40ec090d5d91881b490": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "sha256": "50ffc0ee64a30ecd3eae2ba3785ab5f9629a26e98795295765e68f3da840fa60"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/0@1bec3ec055862e4c7ee244288efa93fe82f09201f2dda608594e26aa29e3c585": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "TABLE 315-1 Site-Specific Empiric Antibiotic Recommendations",
+      "sha256": "9d388b41eabd99a8faa24a53cbd3c9cf4c16d05d53685032e7915a524c3194a7"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/0@c92e314fad92a7efd1f69382b5cb942257717ebe5428ce2fa4ce78298327189e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
+      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/1@47888c103c1673592fdb82fbd63815db73ef9178cfa885e76152de4e9aec9f77": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Rationale for the recommendation",
+      "firstSix": "The second principle was that there",
+      "sha256": "a147a333a1a37610a4bae26962714a3834f64a27349c0b9eeb3120ad1a59c74d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2321",
+          "firstSix": "Recommendation based on local validation of",
+          "sha256": "de8d7ee39a30cbf10db934f77888cdebae34c7947279e29f028d33284e509de4"
+        }
+      ]
+    },
+    "question/mcq-9cd07d96747870d78496bc0c/option/1@ad6a20b24cd3d18cdd2688008b15f736f69dc12e531156665ca55b5281ecdda7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Pulmonary ic Recommendations CAP Multidrug therapy",
+      "sha256": "3570d9399bf77940e18b53d0b5b33ffbefac64f5f5abf3ea67bf0066eb8062d4"
     }
   },
   "corrections": {
@@ -647418,7 +647492,7 @@
     },
     "question/mcq-177ece0dba3f992d3c9c841f": {
       "issue": "explanation-contrast",
-      "change": "e66c292247252d22cf35307de61dff1daa4c5592e3922b79ea3f5564d9fc45ac"
+      "change": "962e178e4227dca29f146a97f9a3bdf3fd13b5a37f64732bbe8cd85b23f26fb0"
     },
     "question/mcq-1787f551c27f4865f33c86c7": {
       "issue": "past-2612/st60/mcq-1787f551c27f4865f33c86c7",
@@ -660978,7 +661052,7 @@
     },
     "question/mcq-93ed9b58f5e9451decd9ae85": {
       "issue": "explanation-contrast",
-      "change": "8610541290977572b634c907d2dfa18226db39217fa2179f42398d02c576bcc3"
+      "change": "1f8fee67dd1c3a8ec691afa4139433a4d82a6823498ff7494f678b160b638c22"
     },
     "question/mcq-93f179bd5d621cc60c66e14a": {
       "issue": "lost-facts-2612/mcq-93f179bd5d621cc60c66e14a",
@@ -661942,7 +662016,7 @@
     },
     "question/mcq-9cd07d96747870d78496bc0c": {
       "issue": "explanation-contrast",
-      "change": "5c79bf9b07e27de37151a1b55f38456607ad358b99ca130991454450903e4caa"
+      "change": "c71f3d460ab718597b983bc1bf09624e940524807dbcbd932368063093c20079"
     },
     "question/mcq-9cd512aa5d4da9861ca5104a": {
       "issue": "explanation-contrast",
