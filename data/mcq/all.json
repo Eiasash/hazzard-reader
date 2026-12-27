@@ -543,7 +543,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Paget disease can cause a persistent bone ache that worsens at night and with weight bearing.**\n\n**A. מעורבות של עצמות ה- ULNA וה- RADIUS.** The pelvis, lumbar spine and proximal femur are more typical sites than the forearm.\n**B. כאב עצמות שמחמיר בלילה.** Stretching of the periosteum and increased bone vascularity can contribute to this deep ache.\n**C. סיכון להיפוקלצמיה.** Low calcium is a concern around zoledronic acid treatment. Ensure adequate calcium and vitamin D beforehand.\n**D. עמידות יחסית של העצמות לטראומה.** Affected bone can fracture with minimal trauma. Increased bone turnover does not confer resistance to injury.\n\nTrap: When longstanding aching abruptly changes after minor trauma, consider a fracture through affected bone.\n\nReference · Hazzard 8e, ch. 97, pp. 1537, 1541–1542.",
+    "explanation": "**Paget disease can cause a persistent bone ache that worsens at night and with weight bearing.**\n\n**A. מעורבות של עצמות ה- ULNA וה- RADIUS.** The pelvis, lumbar spine and proximal femur are more typical sites than the forearm.\n**B. כאב עצמות שמחמיר בלילה.** Stretching of the periosteum and increased bone vascularity can contribute to this deep ache.\n**C. סיכון להיפוקלצמיה.** The disease itself can raise calcium, when many bones are affected and the patient is immobile. Low calcium is a risk of zoledronic acid, so correct low calcium or vitamin D before the infusion.\n**D. עמידות יחסית של העצמות לטראומה.** Affected bone can fracture with minimal trauma. Increased bone turnover does not confer resistance to injury.\n\nTrap: It is tempting to read thick, dense bone on the film as strong bone. But its structure is disorganized, and that makes it fragile.\n\nReference · Hazzard 8e, ch. 97, pp. 1537, 1540–1542.",
     "ref": "Hazzard 8e · p. 1541",
     "images": [],
     "topic": 71,
@@ -575,7 +575,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סיכון להיפוקלצמיה.** Low calcium is a concern around zoledronic acid treatment. Ensure adequate calcium and vitamin D beforehand."
+          "body": ". סיכון להיפוקלצמיה.** The disease itself can raise calcium, when many bones are affected and the patient is immobile. Low calcium is a risk of zoledronic acid, so correct low calcium or vitamin D before the infusion."
         }
       ],
       [
@@ -611,7 +611,7 @@
         ]
       },
       {
-        "text": "\nTrap: When longstanding aching abruptly changes after minor trauma, consider a fracture through affected bone.\n\nReference · Hazzard 8e, ch. 97, pp. 1537, 1541–1542."
+        "text": "\nTrap: It is tempting to read thick, dense bone on the film as strong bone. But its structure is disorganized, and that makes it fragile.\n\nReference · Hazzard 8e, ch. 97, pp. 1537, 1540–1542."
       }
     ]
   },
@@ -177480,7 +177480,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Give parenteral hydrocortisone urgently because hypotension and vomiting after steroid withdrawal suggest adrenal crisis. Starting thyroid replacement can precipitate the crisis.**\n\n**A. Norepinephrine infusion.** A vasopressor may support persistent hypotension but leaves the suspected cortisol deficiency untreated.\n**B. Intravenous broad-spectrum antibiotics.** Antibiotics treat suspected septic shock but cannot replace the missing steroid after withdrawal.\n**C. Parenteral hydrocortisone.** Vomiting makes oral dosing unreliable, so give 100 mg of hydrocortisone by injection.\n**D. Dobutamine infusion.** His normal echocardiogram argues against the pump failure that would justify dobutamine.\n\nTrap: If infection is suspected, intravenous antibiotics may also be needed, but they cannot replace urgently needed adrenal coverage.\n\nReference · Hazzard 8e, pp. 1531–1532, 1553, Table 97-3, Harrison 22e, pp. 2315, 2320, 3068–3069, European Society of Endocrinology and Endocrine Society 2024, recommendations 2.9 and 3.1–3.2, and Eltroxin data sheet, Medsafe, PDF p. 3.",
+    "explanation": "**Give parenteral hydrocortisone urgently because hypotension and vomiting after steroid withdrawal suggest adrenal crisis. Starting thyroid replacement can precipitate the crisis.**\n\n**A. Norepinephrine infusion.** A vasopressor may support persistent hypotension but leaves the suspected cortisol deficiency untreated.\n**B. Intravenous broad-spectrum antibiotics.** Suspected septic shock needs antibiotics within 1 hour, but his normal temperature and CRP do not point to infection. Antibiotics cannot replace the steroid that he stopped.\n**C. Parenteral hydrocortisone.** Vomiting makes oral dosing unreliable, so give 100 mg of hydrocortisone by injection.\n**D. Dobutamine infusion.** His normal echocardiogram argues against the pump failure that would justify dobutamine.\n\nTrap: If infection is suspected, intravenous antibiotics may also be needed, but they cannot replace urgently needed adrenal coverage.\n\nReference · Hazzard 8e, pp. 1531–1532, 1553, Table 97-3, Harrison 22e, pp. 2315, 2320, 3068–3069, European Society of Endocrinology and Endocrine Society 2024, recommendations 2.9 and 3.1–3.2, and Eltroxin data sheet, Medsafe, PDF p. 3.",
     "ref": "Hazzard 8e, pp. 1531–1532, 1553, Table 97-3, Harrison 22e, pp. 2315, 2320, 3068–3069, European Society of Endocrinology and Endocrine Society 2024, recommendations 2.9 and 3.1–3.2, and Eltroxin data sheet, Medsafe, PDF p. 3",
     "images": [],
     "topic": 23,
@@ -177509,7 +177509,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous broad-spectrum antibiotics.** Antibiotics treat suspected septic shock but cannot replace the missing steroid after withdrawal."
+          "body": ". Intravenous broad-spectrum antibiotics.** Suspected septic shock needs antibiotics within 1 hour, but his normal temperature and CRP do not point to infection. Antibiotics cannot replace the steroid that he stopped."
         }
       ],
       [
@@ -181599,7 +181599,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Expect an inadequate cortisol response to adrenocorticotropic hormone. Her postural hypotension with low sodium and high potassium suggests primary adrenal insufficiency.**\n\n**A. רמת CRTISOL בשתן מעל מהנורמה.** High urinary free cortisol would suggest excessive secretion, the opposite of the suspected problem.\n**B. רמת TSH מתחת לנורמה.** Hyperthyroidism can cause weakness and weight loss in older adults, but would not readily explain her electrolyte pattern.\n**C. תגובה מופחתת למתן ACTH.** Corticotropin stimulation tests whether her adrenal glands have enough reserve to increase cortisol production.\n**D. תגובה מופחתת ל- LOW DOSE DEXAMETHASONE SUPRESSION TEST.** Failure to suppress cortisol with low-dose dexamethasone would prompt evaluation for Cushing syndrome.\n\nTrap: High potassium helps localize the problem. Pituitary causes of low cortisol usually spare aldosterone secretion.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1530–1531; Hazzard 8e, p. 1549; Harrison 22e, Ch. 388, p. 2980.",
+    "explanation": "**Expect an inadequate cortisol response to adrenocorticotropic hormone. Her postural hypotension with low sodium and high potassium suggests primary adrenal insufficiency.**\n\n**A. רמת CRTISOL בשתן מעל מהנורמה.** High urinary free cortisol would suggest excessive secretion, the opposite of the suspected problem.\n**B. רמת TSH מתחת לנורמה.** Hyperthyroidism can cause weakness and weight loss in older adults, but would not readily explain her electrolyte pattern.\n**C. תגובה מופחתת למתן ACTH.** Corticotropin stimulation tests whether her adrenal glands have enough reserve to increase cortisol production. Her high potassium points to the adrenal itself, because pituitary causes of low cortisol usually spare aldosterone secretion.\n**D. תגובה מופחתת ל- LOW DOSE DEXAMETHASONE SUPRESSION TEST.** Cortisol that stays high after low-dose dexamethasone points to Cushing syndrome, an excess of cortisol. Her weight loss, fall in pressure on standing and high potassium point to a lack of cortisol.\n\nTrap: It is tempting to look for hyperthyroidism, because in old age it can look like a wasting illness. But low sodium with high potassium points to the adrenal.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1530–1531; Hazzard 8e, p. 1549; Harrison 22e, Ch. 388, p. 2980 and Ch. 398, pp. 3058, 3068.",
     "ref": "Hazzard 7e · p. 1610",
     "images": [],
     "topic": 71,
@@ -181684,14 +181684,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תגובה מופחתת למתן ACTH.** Corticotropin stimulation tests whether her adrenal glands have enough reserve to increase cortisol production."
+          "body": ". תגובה מופחתת למתן ACTH.** Corticotropin stimulation tests whether her adrenal glands have enough reserve to increase cortisol production. Her high potassium points to the adrenal itself, because pituitary causes of low cortisol usually spare aldosterone secretion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תגובה מופחתת ל- LOW DOSE DEXAMETHASONE SUPRESSION TEST.** Failure to suppress cortisol with low-dose dexamethasone would prompt evaluation for Cushing syndrome."
+          "body": ". תגובה מופחתת ל- LOW DOSE DEXAMETHASONE SUPRESSION TEST.** Cortisol that stays high after low-dose dexamethasone points to Cushing syndrome, an excess of cortisol. Her weight loss, fall in pressure on standing and high potassium point to a lack of cortisol."
         }
       ]
     ],
@@ -181720,7 +181720,7 @@
         ]
       },
       {
-        "text": "\nTrap: High potassium helps localize the problem. Pituitary causes of low cortisol usually spare aldosterone secretion.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1530–1531; Hazzard 8e, p. 1549; Harrison 22e, Ch. 388, p. 2980."
+        "text": "\nTrap: It is tempting to look for hyperthyroidism, because in old age it can look like a wasting illness. But low sodium with high potassium points to the adrenal.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1530–1531; Hazzard 8e, p. 1549; Harrison 22e, Ch. 388, p. 2980 and Ch. 398, pp. 3058, 3068."
       }
     ]
   },
@@ -188696,7 +188696,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Prednisone exposure and hypotension after a hip fracture raise concern for adrenal crisis. Give intravenous hydrocortisone and fluids promptly while assessing other causes of shock.**\n\n**A. לתת 2 מנות דם מסוג O ללא הצלבה ו 6 מנות טסיות.** Plasma can be required in massive transfusion, but the findings do not establish that he needs this fixed regimen.\n**B. מתן אינסולין קצר טווח.** Correcting a modest glucose elevation would leave a possible life-threatening adrenal crisis untreated.\n**C. מתן SC CLEXAN במינון 80 מ\"ג.** Calf swelling merits assessment for thrombosis, but anticoagulation cannot replace urgent treatment of possible adrenal crisis.\n**D. מתן HYDROCORTISONE תוך ורידי.** Even prednisone 5 mg daily is supraphysiologic for many older adults and suppresses the hypothalamic-pituitary-adrenal axis, evidenced by central obesity and bruising. With hip fracture trauma and hemodynamic instability, suspected adrenal crisis requires immediate parenteral hydrocortisone and fluid resuscitation.\n\nTrap: Treating hemorrhage alone could leave a cortisol deficit uncorrected, so address possible adrenal crisis while assessing for blood loss.\n\nReference · Hazzard 8e, pp. 1526, 1530. Harrison 22e, pp. 807, 2163, 2314, 3234. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
+    "explanation": "**Prednisone exposure and hypotension after a hip fracture raise concern for adrenal crisis. Give intravenous hydrocortisone and fluids promptly while assessing other causes of shock.**\n\n**A. לתת 2 מנות דם מסוג O ללא הצלבה ו 6 מנות טסיות.** He may be bleeding too, but the search for bleeding must not delay hydrocortisone. Red cells are right in shock from ongoing bleeding, and platelets are added in massive transfusion. Neither is established here.\n**B. מתן אינסולין קצר טווח.** A glucose of 160 mg/dL lies within the hospital goal of 140 to 180 mg/dL and does not explain his shock. Short-acting insulin would fit a glucose above that range.\n**C. מתן SC CLEXAN במינון 80 מ\"ג.** His swollen, tender calf needs a test for thrombosis, but enoxaparin does not treat a lack of cortisol, and he may be bleeding. A full dose, 1 mg/kg twice daily, is for venous thromboembolism with normal renal function and no active bleeding.\n**D. מתן HYDROCORTISONE תוך ורידי.** Even prednisone 5 mg daily is supraphysiologic for many older adults and suppresses the hypothalamic-pituitary-adrenal axis, evidenced by central obesity and bruising. With hip fracture trauma and hemodynamic instability, suspected adrenal crisis requires immediate parenteral hydrocortisone and fluid resuscitation. Give 100 mg at once, then 200 mg over 24 hours.\n\nTrap: It is tempting to blame blood loss alone, because he is pale, his pulse is 130 and his hip is broken. But prednisone, central obesity and bruises mean that his own adrenal is suppressed and cannot answer the stress.\n\nReference · Hazzard 8e, pp. 1526, 1530. Harrison 22e, pp. 2163, 2314, 3069, 3219. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
     "ref": "GRS — Endocrinology — Adrenal Insufficiency",
     "images": [],
     "topic": 71,
@@ -188713,28 +188713,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לתת 2 מנות דם מסוג O ללא הצלבה ו 6 מנות טסיות.** Plasma can be required in massive transfusion, but the findings do not establish that he needs this fixed regimen."
+          "body": ". לתת 2 מנות דם מסוג O ללא הצלבה ו 6 מנות טסיות.** He may be bleeding too, but the search for bleeding must not delay hydrocortisone. Red cells are right in shock from ongoing bleeding, and platelets are added in massive transfusion. Neither is established here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מתן אינסולין קצר טווח.** Correcting a modest glucose elevation would leave a possible life-threatening adrenal crisis untreated."
+          "body": ". מתן אינסולין קצר טווח.** A glucose of 160 mg/dL lies within the hospital goal of 140 to 180 mg/dL and does not explain his shock. Short-acting insulin would fit a glucose above that range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מתן SC CLEXAN במינון 80 מ\"ג.** Calf swelling merits assessment for thrombosis, but anticoagulation cannot replace urgent treatment of possible adrenal crisis."
+          "body": ". מתן SC CLEXAN במינון 80 מ\"ג.** His swollen, tender calf needs a test for thrombosis, but enoxaparin does not treat a lack of cortisol, and he may be bleeding. A full dose, 1 mg/kg twice daily, is for venous thromboembolism with normal renal function and no active bleeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מתן HYDROCORTISONE תוך ורידי.** Even prednisone 5 mg daily is supraphysiologic for many older adults and suppresses the hypothalamic-pituitary-adrenal axis, evidenced by central obesity and bruising. With hip fracture trauma and hemodynamic instability, suspected adrenal crisis requires immediate parenteral hydrocortisone and fluid resuscitation."
+          "body": ". מתן HYDROCORTISONE תוך ורידי.** Even prednisone 5 mg daily is supraphysiologic for many older adults and suppresses the hypothalamic-pituitary-adrenal axis, evidenced by central obesity and bruising. With hip fracture trauma and hemodynamic instability, suspected adrenal crisis requires immediate parenteral hydrocortisone and fluid resuscitation. Give 100 mg at once, then 200 mg over 24 hours."
         }
       ]
     ],
@@ -188763,7 +188763,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treating hemorrhage alone could leave a cortisol deficit uncorrected, so address possible adrenal crisis while assessing for blood loss.\n\nReference · Hazzard 8e, pp. 1526, 1530. Harrison 22e, pp. 807, 2163, 2314, 3234. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
+        "text": "\nTrap: It is tempting to blame blood loss alone, because he is pale, his pulse is 130 and his hip is broken. But prednisone, central obesity and bruises mean that his own adrenal is suppressed and cannot answer the stress.\n\nReference · Hazzard 8e, pp. 1526, 1530. Harrison 22e, pp. 2163, 2314, 3069, 3219. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
       }
     ]
   },
@@ -198511,7 +198511,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Read the stimulated cortisol as 10 µg/dL. At one hour this is below the assay-dependent cutoff of 16 to 18 µg/dL and supports adrenal insufficiency.**\n\n**A. טיפול ב- HYDROCORTISONE 20 מ\"ג בבוקר + 10 מ\"ג בערב.** The proposed 30 mg daily exceeds the usual replacement of 15 to 20 mg. A typical divided regimen gives 15 mg on waking and 5 mg at lunch, avoiding a late dose.\n**B. טיפול משולב ב- HYDROCORTISONE ו-FLUDROCORTISONE.** Primary adrenal failure with hyperkalemia or persistent hypotension despite adequate glucocorticoids favors adding fludrocortisone. His potassium is within the stated range, and his pressure has not been reassessed on replacement.\n**C. בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** With a fever of 38.6 °C or more, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then.\n**D. טיפול ב- PREDNISONE במינון 10 מ\"ג.** Prednisone 10 mg is roughly equivalent to hydrocortisone 40 mg. That exceeds his usual replacement needs even though larger doses may be needed during illness.\n\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069.",
+    "explanation": "**His cortisol an hour after corticotropin is 10 μg/dL and should exceed 18, so he has adrenal insufficiency. When he has a fever of 38.6 °C or more, he takes three times his daily hydrocortisone.**\n\n**A. טיפול ב- HYDROCORTISONE 20 מ\"ג בבוקר + 10 מ\"ג בערב.** The proposed 30 mg daily exceeds the usual replacement of 15 to 20 mg. A typical divided regimen gives 15 mg on waking and 5 mg at lunch, avoiding a late dose.\n**B. טיפול משולב ב- HYDROCORTISONE ו-FLUDROCORTISONE.** Primary adrenal failure with hyperkalemia or persistent hypotension despite adequate glucocorticoids favors adding fludrocortisone. His potassium is within the stated range, and his pressure has not been reassessed on replacement.\n**C. בזמן מחלת חום יש לקחת טיפול פי 3 מהמינון הקבוע.** With a fever of 38.6 °C or more, the sick-day plan triples the usual daily hydrocortisone dose for three days. He needs medical review if he is not significantly better then.\n**D. טיפול ב- PREDNISONE במינון 10 מ\"ג.** Prednisone 10 mg is roughly equivalent to hydrocortisone 40 mg. That exceeds his usual replacement needs even though larger doses may be needed during illness.\n\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nCurrent practice: Double the daily dose, hydrocortisone 40 mg in all, is usually enough in a fever (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
     "ref": "Hazzard 8e · p. 1531-1532",
     "images": [],
     "topic": 71,
@@ -198591,7 +198591,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Read the stimulated cortisol as 10 µg/dL. At one hour this is below the assay-dependent cutoff of 16 to 18 µg/dL and supports adrenal insufficiency.**\n"
+        "text": "**His cortisol an hour after corticotropin is 10 μg/dL and should exceed 18, so he has adrenal insufficiency. When he has a fever of 38.6 °C or more, he takes three times his daily hydrocortisone.**\n"
       },
       {
         "options": [
@@ -198614,7 +198614,7 @@
         ]
       },
       {
-        "text": "\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069."
+        "text": "\nTrap: His low blood pressure makes fludrocortisone attractive, but the stimulation test does not establish primary adrenal failure. Secondary adrenal failure does not require mineralocorticoid replacement.\n\nKey note: The question and Hazzard print cortisol in mg/dL, but the intended unit is µg/dL. The exact response threshold depends on the assay. Hazzard gives a threefold dose for fever. Harrison describes doubling the routine oral dose during an illness with fever and bed rest.\n\nCurrent practice: Double the daily dose, hydrocortisone 40 mg in all, is usually enough in a fever (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, ch. 97, pp. 1531–1532, Table 97-3. Harrison 22e, pp. 3068–3069. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
       }
     ],
     "sourceOptionOrder": true
@@ -209960,7 +209960,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Multiple myeloma fits hypercalcemia with suppressed PTH and renal dysfunction. Bone destruction releases calcium and light chains can injure the kidneys.**\n\n**A. טיפול ב- DISOTHIAZIDE.** Thiazides can raise calcium, but medication exposure is not established in this case.\n**B. היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism would leave hormone levels elevated or inappropriately normal despite high calcium.\n**C. היפרפאראתירואידיזם שלישוני.** Tertiary hyperparathyroidism follows prolonged severe parathyroid stimulation. The hormone level here is suppressed.\n**D. MULTIPLE MYELOMA.** Myeloma can explain the calcium and kidney abnormalities together. Lytic lesions and anemia would lend further support.\n\nTrap: Kidney dysfunction may suggest a parathyroid disorder. Check whether the gland is driving the calcium rise or appropriately suppressing its output.\n\nReference · Hazzard 8e, ch. 97, pp. 1536, 1538; Hazzard 8e, p. 1503.",
+    "explanation": "**Multiple myeloma fits hypercalcemia with suppressed PTH and renal dysfunction. Bone destruction releases calcium and light chains can injure the kidneys.**\n\n**A. טיפול ב- DISOTHIAZIDE.** A thiazide also raises calcium with a low PTH, but it is an uncommon cause and no such drug is mentioned. It would fit a patient who takes a thiazide and has no sign of malignancy, the common cause of a high calcium with a low PTH.\n**B. היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism would leave hormone levels elevated or inappropriately normal despite high calcium.\n**C. היפרפאראתירואידיזם שלישוני.** Tertiary hyperparathyroidism follows prolonged severe parathyroid stimulation. The hormone level here is suppressed.\n**D. MULTIPLE MYELOMA.** Myeloma can explain the calcium and kidney abnormalities together. Lytic lesions and anemia would lend further support.\n\nTrap: It is tempting to blame the parathyroid, because his kidneys are failing. But his PTH of 12 pg/mL is low, so the gland is not driving the calcium.\n\nReference · Hazzard 8e, ch. 97, pp. 1536, 1538; Hazzard 8e, p. 1503.",
     "ref": "Hazzard 8e · p. 1538 · Table 97-9",
     "images": [],
     "topic": 71,
@@ -209978,7 +209978,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב- DISOTHIAZIDE.** Thiazides can raise calcium, but medication exposure is not established in this case."
+          "body": ". טיפול ב- DISOTHIAZIDE.** A thiazide also raises calcium with a low PTH, but it is an uncommon cause and no such drug is mentioned. It would fit a patient who takes a thiazide and has no sign of malignancy, the common cause of a high calcium with a low PTH."
         }
       ],
       [
@@ -210028,7 +210028,7 @@
         ]
       },
       {
-        "text": "\nTrap: Kidney dysfunction may suggest a parathyroid disorder. Check whether the gland is driving the calcium rise or appropriately suppressing its output.\n\nReference · Hazzard 8e, ch. 97, pp. 1536, 1538; Hazzard 8e, p. 1503."
+        "text": "\nTrap: It is tempting to blame the parathyroid, because his kidneys are failing. But his PTH of 12 pg/mL is low, so the gland is not driving the calcium.\n\nReference · Hazzard 8e, ch. 97, pp. 1536, 1538; Hazzard 8e, p. 1503."
       }
     ]
   },
@@ -231693,7 +231693,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Prolonged daily prednisone can suppress the adrenal response. During a febrile illness, she may need more than her usual 5 mg to cover the stress.**\n\n**A. בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. Only a patient who takes more than 10 mg a day needs no increase.\n**B. לאור מינון נמוך של Prednisone אין צורך במתן ביספוספונטים.** At 78, she exceeds the age cutoff of 70 for bone protection during prolonged glucocorticoid therapy. The low dose does not remove that indication.\n**C. יש להימנע משתיית מוצרי חלב לאור נטייה ליצירת אבני כליה.** Glucocorticoid exposure makes adequate calcium intake important, so routine avoidance of dairy products is inappropriate.\n**D. עקב חשש לפתח עצירות, חשוב ליטול במקביל תכשיר משלשל.** Constipation is not a reason for routine laxatives with prednisone. Regular opioid use would raise that concern.\n\nTrap: Even 5 mg daily can exceed normal cortisol production. Ask how long she has taken prednisone before assuming her adrenal response is intact.\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results.",
+    "explanation": "**Prolonged daily prednisone can suppress the adrenal response. During a febrile illness, she may need more than her usual 5 mg to cover the stress.**\n\n**A. בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. By the exam's rule, only a patient who takes more than 10 mg a day needs no increase.\n**B. לאור מינון נמוך של Prednisone אין צורך במתן ביספוספונטים.** At 78, she exceeds the age cutoff of 70 for bone protection during prolonged glucocorticoid therapy. The low dose does not remove that indication.\n**C. יש להימנע משתיית מוצרי חלב לאור נטייה ליצירת אבני כליה.** Glucocorticoid exposure makes adequate calcium intake important, so routine avoidance of dairy products is inappropriate.\n**D. עקב חשש לפתח עצירות, חשוב ליטול במקביל תכשיר משלשל.** Constipation is not a reason for routine laxatives with prednisone. Regular opioid use would raise that concern.\n\nTrap: It is tempting to think that 5 mg is too little to matter. But it is more than many older patients need, it can suppress her adrenal, and at 78 her age alone calls for bone treatment.\n\nCurrent practice: She raises her 5 mg to 10 mg a day in all for 2 to 5 days, until she is well. A patient who already takes 10 mg or more usually needs no increase (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
     "ref": "Hazzard 8e · p. 1532,769",
     "images": [],
     "topic": 71,
@@ -231711,7 +231711,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. Only a patient who takes more than 10 mg a day needs no increase."
+          "body": ". בתקופה של מחלת חום יש ליטול מינון מוגבר של ה- Prednisone.** Her maintenance dose does not provide reliable stress coverage. Give her instructions for a temporary increase during fever. By the exam's rule, only a patient who takes more than 10 mg a day needs no increase."
         }
       ],
       [
@@ -231761,7 +231761,7 @@
         ]
       },
       {
-        "text": "\nTrap: Even 5 mg daily can exceed normal cortisol production. Ask how long she has taken prednisone before assuming her adrenal response is intact.\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results."
+        "text": "\nTrap: It is tempting to think that 5 mg is too little to matter. But it is more than many older patients need, it can suppress her adrenal, and at 78 her age alone calls for bone treatment.\n\nCurrent practice: She raises her 5 mg to 10 mg a day in all for 2 to 5 days, until she is well. A patient who already takes 10 mg or more usually needs no increase (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, ch. 97, pp. 1530, 1532; ch. 51, p. 769. Hazzard 8e, p. 1075. Harrison 22e, p. 2449. Paccou et al., European Calcified Tissue Society recommendations on glucocorticoid-induced osteoporosis, European Journal of Endocrinology 2024, abstract, Results. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
       }
     ]
   },
@@ -268388,7 +268388,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Refer him to urology for the confirmed rise in PSA, even though his rectal examination is normal.**\n\n**A. Repeat the antigen measurement.** Confirmation matters when a single test shows a rise, but the second measurement has already confirmed it.\n**B. Refer for urologic assessment.** His level rose by 1.5 ng/mL in 9 months, exceeding the referral threshold of more than 1.4 ng/mL within 12 months.\n**C. Resume routine screening.** Usual screening follows an uneventful initial assessment. The size of the rise requires earlier evaluation even though his level is below 4 ng/mL.\n**D. Evaluate severe urinary symptoms.** A symptom score above 19 would indicate severe urinary symptoms, but his remains 18.\n\nTrap: Before resuming routine screening, compare the new result with his baseline. The change can warrant referral even below the absolute threshold.\n\nReference · Hazzard 8e, ch. 97, pp. 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, recommendation 3.2.",
+    "explanation": "**Refer him to urology for the confirmed rise in PSA, even though his rectal examination is normal.**\n\n**A. Repeat the antigen measurement.** Confirmation matters when a single test shows a rise, but the second measurement has already confirmed it.\n**B. Refer for urologic assessment.** His level rose by 1.5 ng/mL in 9 months, exceeding the referral threshold of more than 1.4 ng/mL within 12 months. Stop the testosterone gel and refer him.\n**C. Resume routine screening.** Usual screening follows an uneventful initial assessment. The size of the rise requires earlier evaluation even though his level is below 4 ng/mL.\n**D. Evaluate severe urinary symptoms.** A symptom score above 19 would indicate severe urinary symptoms, but his remains 18.\n\nTrap: Before resuming routine screening, compare the new result with his baseline. The change can warrant referral even below the absolute threshold.\n\nReference · Hazzard 8e, ch. 97, pp. 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, recommendation 3.2.",
     "ref": "Hazzard 8e, ch. 97, pp. 1535–1536. Bhasin et al., Endocrine Society guideline, 2018, recommendation 3.2",
     "images": [],
     "topic": 43,
@@ -268410,7 +268410,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer for urologic assessment.** His level rose by 1.5 ng/mL in 9 months, exceeding the referral threshold of more than 1.4 ng/mL within 12 months."
+          "body": ". Refer for urologic assessment.** His level rose by 1.5 ng/mL in 9 months, exceeding the referral threshold of more than 1.4 ng/mL within 12 months. Stop the testosterone gel and refer him."
         }
       ],
       [
@@ -527730,7 +527730,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Offer zoledronic acid for painful Paget disease. The abnormal femur is symptomatic despite normal alkaline phosphatase.**\n\n**A. Single infusion of zoledronic acid.** His creatinine clearance of 60 mL/min is above the limit of 35. After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years.\n**B. Annual alkaline phosphatase monitoring.** Observation can suit mild asymptomatic disease with little risk of complications. He has persistent night pain.\n**C. Palliative radiotherapy.** Bone metastases would suggest another approach. The expansion and coarse trabeculae here are typical of Paget disease.\n**D. Total hip arthroplasty.** Pain on joint movement and restricted hip motion would suggest arthritis. His hip moves freely without pain.\n\nTrap: Annual enzyme monitoring cannot treat his thigh pain. Ask which bone hurts and compare that location with the scan.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
+    "explanation": "**Offer zoledronic acid for painful Paget disease. The abnormal femur is symptomatic despite normal alkaline phosphatase.**\n\n**A. Single infusion of zoledronic acid.** His creatinine clearance of 60 mL/min is above the limit of 35. After checking calcium and vitamin D, give a single 5 mg intravenous infusion over 15 to 20 minutes. Remission often lasts 5 to 6 years.\n**B. Annual alkaline phosphatase monitoring.** Observation can suit mild asymptomatic disease with little risk of complications. He has persistent night pain.\n**C. Palliative radiotherapy.** Palliative radiotherapy relieves pain from bone metastases. The expansion and coarse trabeculae here are typical of Paget disease.\n**D. Total hip arthroplasty.** Pain on joint movement and restricted hip motion would suggest arthritis. His hip moves freely without pain.\n\nTrap: It is tempting only to watch him, because his alkaline phosphatase is normal. But it may be normal when a single bone is affected, and his pain is a reason to treat.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and Ch. 90, p. 1419 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
     "images": [],
     "topic": 71,
@@ -527766,7 +527766,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative radiotherapy.** Bone metastases would suggest another approach. The expansion and coarse trabeculae here are typical of Paget disease."
+          "body": ". Palliative radiotherapy.** Palliative radiotherapy relieves pain from bone metastases. The expansion and coarse trabeculae here are typical of Paget disease."
         }
       ],
       [
@@ -527802,7 +527802,7 @@
         ]
       },
       {
-        "text": "\nTrap: Annual enzyme monitoring cannot treat his thigh pain. Ask which bone hurts and compare that location with the scan.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8."
+        "text": "\nTrap: It is tempting only to watch him, because his alkaline phosphatase is normal. But it may be normal when a single bone is affected, and his pain is a reason to treat.\n\nReference · Hazzard 8e, Ch. 97, pp. 1541, 1542 and Ch. 90, p. 1419 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8."
       }
     ],
     "content_changed": true
@@ -605337,7 +605337,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Replace hydrochlorothiazide with a non-thiazide antihypertensive. It can worsen hypercalcemia in primary hyperparathyroidism.**\n\n**A. Start cinacalcet for hypercalcemia.** Discuss this with an endocrinologist for selected symptomatic patients unable to have surgery. Older adults often tolerate it poorly.\n**B. Stop her cholecalciferol supplement.** Her 25-hydroxyvitamin D is 28 ng/mL, below the cited sufficiency threshold of over 30 ng/mL. This does not suggest excess.\n**C. Replace her antihypertensive drug.** Removing the thiazide addresses a reversible contributor to her calcium of 10.9 mg/dL.\n**D. Restrict her dietary calcium intake.** Maintain adequate dietary calcium and avoid excess. Her intake already meets that goal.\n\nTrap: Before adding cinacalcet to lower calcium, review medicines that may be raising it.\n\nReference · Hazzard 8e, ch. 97, pp. 1538–1539.",
+    "explanation": "**Replace hydrochlorothiazide with a non-thiazide antihypertensive. It can worsen hypercalcemia in primary hyperparathyroidism.**\n\n**A. Start cinacalcet for hypercalcemia.** Cinacalcet is for selected patients with symptoms who cannot have surgery, together with an endocrinologist. Her disease was found by screening and no symptoms are reported, and older adults often tolerate it poorly.\n**B. Stop her cholecalciferol supplement.** Her 25-hydroxyvitamin D of 28 ng/mL is still below 30 ng/mL, the limit for deficiency in an older patient. So she needs the supplement, because deficiency raises parathyroid hormone (PTH) further.\n**C. Replace her antihypertensive drug.** Removing the thiazide addresses a reversible contributor to her calcium of 10.9 mg/dL.\n**D. Restrict her dietary calcium intake.** Maintain adequate dietary calcium and avoid excess. Her intake already meets that goal.\n\nTrap: Before adding cinacalcet to lower calcium, review medicines that may be raising it.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1538–1539.",
     "ref": "Hazzard 8e, ch. 97, pp. 1538–1539",
     "images": [],
     "topic": 71,
@@ -605350,14 +605350,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start cinacalcet for hypercalcemia.** Discuss this with an endocrinologist for selected symptomatic patients unable to have surgery. Older adults often tolerate it poorly."
+          "body": ". Start cinacalcet for hypercalcemia.** Cinacalcet is for selected patients with symptoms who cannot have surgery, together with an endocrinologist. Her disease was found by screening and no symptoms are reported, and older adults often tolerate it poorly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop her cholecalciferol supplement.** Her 25-hydroxyvitamin D is 28 ng/mL, below the cited sufficiency threshold of over 30 ng/mL. This does not suggest excess."
+          "body": ". Stop her cholecalciferol supplement.** Her 25-hydroxyvitamin D of 28 ng/mL is still below 30 ng/mL, the limit for deficiency in an older patient. So she needs the supplement, because deficiency raises parathyroid hormone (PTH) further."
         }
       ],
       [
@@ -605400,7 +605400,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before adding cinacalcet to lower calcium, review medicines that may be raising it.\n\nReference · Hazzard 8e, ch. 97, pp. 1538–1539."
+        "text": "\nTrap: Before adding cinacalcet to lower calcium, review medicines that may be raising it.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1538–1539."
       }
     ],
     "sourceChecked": {
@@ -681071,7 +681071,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Refer for parathyroid surgery evaluation because the kidney stone counts even without pain.**\n\n**A. Parathyroid surgery evaluation.** The stone is an independent indication despite normal urinary calcium and kidney function.\n**B. Periodic calcium surveillance.** Her calcium is only 0.7 mg/dL above normal, but the threshold of more than 1 mg/dL is just one route to referral.\n**C. Intravenous zoledronic acid.** This drug can treat painful Paget disease but does not address the parathyroid disorder.\n**D. Oral vitamin D replacement.** Correcting a coexisting deficiency would not remove the surgical indication from the stone.\n\nTrap: Periodic calcium surveillance alone would overlook a renal complication already visible on imaging.\n\nReference · Hazzard 8e, Ch. 97, p. 1526.",
+    "explanation": "**Refer for parathyroid surgery evaluation because the kidney stone counts even without pain.**\n\n**A. Parathyroid surgery evaluation.** The stone is an independent indication despite normal urinary calcium and kidney function.\n**B. Periodic calcium surveillance.** Her calcium is only 0.7 mg/dL above normal, but the threshold of more than 1 mg/dL is just one route to referral.\n**C. Intravenous zoledronic acid.** A bisphosphonate may improve bone density in a patient who cannot have surgery. Her problem is a kidney stone, which calls for surgery to be considered.\n**D. Oral vitamin D replacement.** Vitamin D is replaced when it is low, because deficiency raises parathyroid hormone (PTH) further. No low level is reported here, and replacement would leave the stone as a reason for surgery.\n\nTrap: Periodic calcium surveillance alone would overlook a renal complication already visible on imaging.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1538–1539.",
     "explanationParts": [
       {
         "text": "**Refer for parathyroid surgery evaluation because the kidney stone counts even without pain.**\n"
@@ -681097,7 +681097,7 @@
         ]
       },
       {
-        "text": "\nTrap: Periodic calcium surveillance alone would overlook a renal complication already visible on imaging.\n\nReference · Hazzard 8e, Ch. 97, p. 1526."
+        "text": "\nTrap: Periodic calcium surveillance alone would overlook a renal complication already visible on imaging.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1538–1539."
       }
     ],
     "optionRationales": [
@@ -681119,14 +681119,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous zoledronic acid.** This drug can treat painful Paget disease but does not address the parathyroid disorder."
+          "body": ". Intravenous zoledronic acid.** A bisphosphonate may improve bone density in a patient who cannot have surgery. Her problem is a kidney stone, which calls for surgery to be considered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral vitamin D replacement.** Correcting a coexisting deficiency would not remove the surgical indication from the stone."
+          "body": ". Oral vitamin D replacement.** Vitamin D is replaced when it is low, because deficiency raises parathyroid hormone (PTH) further. No low level is reported here, and replacement would leave the stone as a reason for surgery."
         }
       ]
     ],
@@ -724778,7 +724778,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Triple oral hydrocortisone to 60 mg daily for 3 days because his fever reaches the sick-day threshold and he can swallow.**\n\n**A. Keep 20 mg daily for 3 days.** A fever of 38.6°C or more calls for triple the daily dose, and his is 38.9°C. The exception for prednisone above 10 mg daily does not apply.\n**B. Inject 100 mg into muscle now.** Intramuscular hydrocortisone is for illness that stops him taking tablets, such as severe vomiting. He is eating and drinking normally.\n**C. Admit for high-dose stress cover.** Hospital stress dosing fits major surgery or severe illness requiring intensive care.\n**D. Take 60 mg daily for 3 days.** He should seek medical review if he is not substantially better after this course.\n\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532.",
+    "explanation": "**Triple oral hydrocortisone to 60 mg daily for 3 days because his fever reaches the sick-day threshold and he can swallow.**\n\n**A. Keep 20 mg daily for 3 days.** A fever of 38.6°C or more calls for triple the daily dose, and his is 38.9°C. The exception for prednisone above 10 mg daily does not apply.\n**B. Inject 100 mg into muscle now.** Intramuscular hydrocortisone is for illness that stops him taking tablets, such as severe vomiting. He is eating and drinking normally.\n**C. Admit for high-dose stress cover.** Hospital stress dosing fits major surgery or severe illness requiring intensive care.\n**D. Take 60 mg daily for 3 days.** He should seek medical review if he is not substantially better after this course.\n\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nCurrent practice: Double the daily dose, 40 mg in all, is usually enough in a fever. He takes it for 2 to 5 days until he is well, or for as long as he takes the antibiotic (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1529, 1531–1532",
     "images": [],
     "topic": 71,
@@ -724847,7 +724847,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532."
+        "text": "\nTrap: Keeping his usual 20 mg ignores the need for extra steroid during high fever.\n\nCurrent practice: Double the daily dose, 40 mg in all, is usually enough in a fever. He takes it for 2 to 5 days until he is well, or for as long as he takes the antibiotic (ESE/Endocrine Society, 2024).\n\nReference · Hazzard 8e, Ch. 97, pp. 1529, 1531–1532. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
       }
     ]
   },
@@ -724956,7 +724956,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The exam favors intravenous zoledronic acid for active Paget disease of the skull. The site matters even before hearing symptoms appear.**\n\n**A. Observation without drugs is reasonable while symptoms are absent.** Treatment can be withheld in asymptomatic, mild disease with minimal risk of complications. Active skull involvement does not meet that description, because it can cause hearing loss.\n**B. Vitamin D repletion is needed before treatment with a bone drug.** His 25-hydroxyvitamin D of 32 ng/mL on supplements is above the deficiency range of below 20 ng/mL. With a low level, repletion with adequate calcium would come before zoledronic acid to avoid hypocalcemia.\n**C. Zoledronic acid infusion is warranted by the bone involved.** His creatinine clearance of 42 mL/min and adequate vitamin D support a 5 mg intravenous infusion over 15 to 20 minutes.\n**D. His kidney function favors specialist referral for denosumab.** The label contraindicates zoledronic acid below a creatinine clearance of 35 mL/min or with acute renal impairment.\n\nTrap: Observation alone fits mild disease at a site unlikely to cause complications. A normal hearing screen cannot establish that the skull lesion is inactive.\n\nKey note: Hazzard recommends treating active skull disease because of hearing risk. Guideline authors find the clinical benefit uncertain without symptoms. Hearing protection has not been demonstrated.\n\nReference · Hazzard 8e, Ch. 97, pp. 1540–1542. Ralston et al., Paget disease guideline 2019, PMC6522384. Reclast prescribing information, contraindications.",
+    "explanation": "**The exam favors intravenous zoledronic acid for active Paget disease of the skull. The site matters even before hearing symptoms appear.**\n\n**A. Observation without drugs is reasonable while symptoms are absent.** Treatment can be withheld in asymptomatic, mild disease with minimal risk of complications. Active skull involvement does not meet that description, because it can cause hearing loss.\n**B. Vitamin D repletion is needed before treatment with a bone drug.** His 25-hydroxyvitamin D of 32 ng/mL is above 30 ng/mL, the limit for deficiency in an older patient. With a low level, repletion with adequate calcium would come before zoledronic acid to avoid hypocalcemia.\n**C. Zoledronic acid infusion is warranted by the bone involved.** His creatinine clearance of 42 mL/min and adequate vitamin D support a 5 mg intravenous infusion over 15 to 20 minutes.\n**D. His kidney function favors specialist referral for denosumab.** His creatinine clearance of 42 mL/min is above the limit of 35 mL/min, so his kidneys allow zoledronic acid. Below 35 mL/min or in acute renal impairment it is contraindicated. Then a metabolic bone specialist may choose denosumab.\n\nTrap: Observation alone fits mild disease at a site unlikely to cause complications. A normal hearing screen cannot establish that the skull lesion is inactive.\n\nKey note: Hazzard recommends treating active skull disease because of hearing risk. Guideline authors find the clinical benefit uncertain without symptoms. Hearing protection has not been demonstrated.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1540–1542. Ralston et al., Paget disease guideline 2019, PMC6522384. Reclast prescribing information, contraindications.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1540–1542",
     "images": [],
     "topic": 71,
@@ -724982,7 +724982,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vitamin D repletion is needed before treatment with a bone drug.** His 25-hydroxyvitamin D of 32 ng/mL on supplements is above the deficiency range of below 20 ng/mL. With a low level, repletion with adequate calcium would come before zoledronic acid to avoid hypocalcemia."
+          "body": ". Vitamin D repletion is needed before treatment with a bone drug.** His 25-hydroxyvitamin D of 32 ng/mL is above 30 ng/mL, the limit for deficiency in an older patient. With a low level, repletion with adequate calcium would come before zoledronic acid to avoid hypocalcemia."
         }
       ],
       [
@@ -724996,7 +724996,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His kidney function favors specialist referral for denosumab.** The label contraindicates zoledronic acid below a creatinine clearance of 35 mL/min or with acute renal impairment."
+          "body": ". His kidney function favors specialist referral for denosumab.** His creatinine clearance of 42 mL/min is above the limit of 35 mL/min, so his kidneys allow zoledronic acid. Below 35 mL/min or in acute renal impairment it is contraindicated. Then a metabolic bone specialist may choose denosumab."
         }
       ]
     ],
@@ -725025,7 +725025,7 @@
         ]
       },
       {
-        "text": "\nTrap: Observation alone fits mild disease at a site unlikely to cause complications. A normal hearing screen cannot establish that the skull lesion is inactive.\n\nKey note: Hazzard recommends treating active skull disease because of hearing risk. Guideline authors find the clinical benefit uncertain without symptoms. Hearing protection has not been demonstrated.\n\nReference · Hazzard 8e, Ch. 97, pp. 1540–1542. Ralston et al., Paget disease guideline 2019, PMC6522384. Reclast prescribing information, contraindications."
+        "text": "\nTrap: Observation alone fits mild disease at a site unlikely to cause complications. A normal hearing screen cannot establish that the skull lesion is inactive.\n\nKey note: Hazzard recommends treating active skull disease because of hearing risk. Guideline authors find the clinical benefit uncertain without symptoms. Hearing protection has not been demonstrated.\n\nReference · Hazzard 8e, Ch. 97, pp. 1526, 1540–1542. Ralston et al., Paget disease guideline 2019, PMC6522384. Reclast prescribing information, contraindications."
       }
     ]
   },
@@ -744424,7 +744424,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Primary hyperparathyroidism is most likely. After adjustment for low albumin, her calcium is high and her PTH remains elevated.**\n\n**A. Her calcium is truly normal, fitting normocalcemic primary hyperparathyroidism.** A normal measured calcium is insufficient for this diagnosis. Her adjusted value exceeds the laboratory upper limit.\n**B. Her calcium is truly normal, fitting secondary hyperparathyroidism.** Vitamin D deficiency can raise PTH, but by itself it fits poorly with an elevated corrected calcium.\n**C. Her calcium is truly raised, fitting primary hyperparathyroidism.** Add 0.8 mg/dL to total calcium for each 1.0 g/dL that albumin falls below 4.0 g/dL. Her PTH of 92 pg/mL is inappropriately high for the corrected calcium.\n**D. Her calcium is truly raised, fitting cancer-related bone breakdown.** Bone destruction from cancer generally suppresses PTH, whereas her value is elevated.\n\nTrap: Before attributing the high hormone level to secondary hyperparathyroidism from vitamin D deficiency, account for her low albumin.\n\nReference · Hazzard 8e, Ch. 97, pp. 1538–1539. Harrison 22e, Ch. 57, p. 364, albumin correction in g/dL.",
+    "explanation": "**Primary hyperparathyroidism is most likely. After adjustment for low albumin, her calcium is high and her PTH remains elevated.**\n\n**A. Her calcium is truly normal, fitting normocalcemic primary hyperparathyroidism.** The 10.1 mg/dL only looks normal, because her albumin of 2.6 g/dL is low. Normocalcemic primary hyperparathyroidism would fit if her calcium stayed within the range after correction.\n**B. Her calcium is truly normal, fitting secondary hyperparathyroidism.** Vitamin D deficiency can raise PTH, but by itself it fits poorly with an elevated corrected calcium.\n**C. Her calcium is truly raised, fitting primary hyperparathyroidism.** Add 0.8 mg/dL to calcium for each 1.0 g/dL of albumin below 4.0. Hers is 1.4 g/dL below, and the first 1.0 alone brings calcium from 10.1 to 10.9 mg/dL, above the limit. So a PTH of 92 pg/mL means that the parathyroid drives it.\n**D. Her calcium is truly raised, fitting cancer-related bone breakdown.** Bone destruction from cancer generally suppresses PTH, whereas her value is elevated.\n\nTrap: Before attributing the high hormone level to secondary hyperparathyroidism from vitamin D deficiency, account for her low albumin.\n\nReference · Hazzard 8e, Ch. 97, pp. 1538–1539. Harrison 22e, Ch. 57, p. 364, albumin correction in g/dL.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1538–1539",
     "images": [],
     "topic": 71,
@@ -744443,7 +744443,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her calcium is truly normal, fitting normocalcemic primary hyperparathyroidism.** A normal measured calcium is insufficient for this diagnosis. Her adjusted value exceeds the laboratory upper limit."
+          "body": ". Her calcium is truly normal, fitting normocalcemic primary hyperparathyroidism.** The 10.1 mg/dL only looks normal, because her albumin of 2.6 g/dL is low. Normocalcemic primary hyperparathyroidism would fit if her calcium stayed within the range after correction."
         }
       ],
       [
@@ -744457,7 +744457,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her calcium is truly raised, fitting primary hyperparathyroidism.** Add 0.8 mg/dL to total calcium for each 1.0 g/dL that albumin falls below 4.0 g/dL. Her PTH of 92 pg/mL is inappropriately high for the corrected calcium."
+          "body": ". Her calcium is truly raised, fitting primary hyperparathyroidism.** Add 0.8 mg/dL to calcium for each 1.0 g/dL of albumin below 4.0. Hers is 1.4 g/dL below, and the first 1.0 alone brings calcium from 10.1 to 10.9 mg/dL, above the limit. So a PTH of 92 pg/mL means that the parathyroid drives it."
         }
       ],
       [
@@ -776084,7 +776084,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Reduce hydrocortisone gradually toward a replacement dose. Excess glucocorticoid can explain his worsening proximal weakness.**\n\n**A. Reduce the daily levothyroxine dose.** His free thyroxine is in the middle of the reference range, with no biochemical evidence of excess.\n**B. Reduce the daily hydrocortisone dose.** He takes 40 mg daily, about twice the upper end of the usual 15 to 20 mg replacement range.\n**C. Increase the daily hydrocortisone dose.** A higher dose such as 60 mg daily is used for febrile illness. He has no reported acute illness.\n**D. Increase the daily levothyroxine dose.** Low free thyroxine would support an increase. His result gives no reason to add more.\n\nTrap: Before increasing hydrocortisone for weakness, look for other signs of underreplacement such as anorexia, nausea or weight loss.\n\nReference · Hazzard 8e, Ch. 97, pp. 1525–1526 and 1530–1531, Table 97-3.",
+    "explanation": "**Reduce hydrocortisone gradually toward a replacement dose. Excess glucocorticoid can explain his worsening proximal weakness.**\n\n**A. Reduce the daily levothyroxine dose.** His free thyroxine is in the middle of the reference range, with no biochemical evidence of excess.\n**B. Reduce the daily hydrocortisone dose.** He takes 40 mg daily, about twice the upper end of the usual 15 to 20 mg replacement range.\n**C. Increase the daily hydrocortisone dose.** The exam gives 60 mg a day for a fever, and today 40 mg, his present dose, is usually enough even then. He has no reported acute illness.\n**D. Increase the daily levothyroxine dose.** Low free thyroxine would support an increase. His result gives no reason to add more.\n\nTrap: Before increasing hydrocortisone for weakness, look for other signs of underreplacement such as anorexia, nausea or weight loss.\n\nReference · Hazzard 8e, Ch. 97, pp. 1525–1526 and 1530–1531, Table 97-3. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1525–1526, 1530",
     "images": [],
     "topic": 71,
@@ -776117,7 +776117,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase the daily hydrocortisone dose.** A higher dose such as 60 mg daily is used for febrile illness. He has no reported acute illness."
+          "body": ". Increase the daily hydrocortisone dose.** The exam gives 60 mg a day for a fever, and today 40 mg, his present dose, is usually enough even then. He has no reported acute illness."
         }
       ],
       [
@@ -776153,7 +776153,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before increasing hydrocortisone for weakness, look for other signs of underreplacement such as anorexia, nausea or weight loss.\n\nReference · Hazzard 8e, Ch. 97, pp. 1525–1526 and 1530–1531, Table 97-3."
+        "text": "\nTrap: Before increasing hydrocortisone for weakness, look for other signs of underreplacement such as anorexia, nausea or weight loss.\n\nReference · Hazzard 8e, Ch. 97, pp. 1525–1526 and 1530–1531, Table 97-3. ESE/Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency (Beuschlein et al.), 2024."
       }
     ]
   },
@@ -811350,7 +811350,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Overtreatment with vitamin D shows first in the urine: hypercalciuria comes before hypercalcemia.**\n\n**A. Elevated serum calcium.** This is a later sign once excessive urinary calcium excretion is already present.\n**B. Elevated urinary calcium.** Hypercalciuria is the first indication of overtreatment, and it predisposes to nephrolithiasis before hypercalcemia develops.\n**C. Elevated serum phosphate.** The earliest warning concerns calcium handling in the kidney rather than serum phosphate.\n**D. Elevated urinary phosphate.** The urinary change associated with early stone risk involves excess calcium rather than phosphate.\n\nTrap: Elevated serum calcium is the familiar sign of vitamin D toxicity, but it appears later, after calcium in the urine has already risen.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1540; Hazzard 8e, p. 1280; Harrison 22e, p. 3272.",
+    "explanation": "**Overtreatment with vitamin D shows first in the urine: hypercalciuria comes before hypercalcemia.**\n\n**A. Elevated serum calcium.** This is a later sign once excessive urinary calcium excretion is already present.\n**B. Elevated urinary calcium.** Hypercalciuria is the first indication of overtreatment, and it predisposes to nephrolithiasis before hypercalcemia develops.\n**C. Elevated serum phosphate.** Serum phosphate is often high too once vitamin D has raised the calcium, because the gut absorbs more and the kidney excretes less. But calcium in the urine is the first sign.\n**D. Elevated urinary phosphate.** Once vitamin D has raised the calcium, the kidney excretes less phosphate, not more. Phosphate in the urine rises when parathyroid hormone (PTH) is high.\n\nTrap: Elevated serum calcium is the familiar sign of vitamin D toxicity, but it appears later, after calcium in the urine has already risen.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1540; Hazzard 8e, p. 1280; Harrison 22e, pp. 364, 3272.",
     "ref": "Hazzard 8e, Ch. 97, pp. 1536, 1540; Hazzard 8e, p. 1280; Harrison 22e, p. 3272",
     "images": [],
     "topic": 71,
@@ -811383,14 +811383,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Elevated serum phosphate.** The earliest warning concerns calcium handling in the kidney rather than serum phosphate."
+          "body": ". Elevated serum phosphate.** Serum phosphate is often high too once vitamin D has raised the calcium, because the gut absorbs more and the kidney excretes less. But calcium in the urine is the first sign."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Elevated urinary phosphate.** The urinary change associated with early stone risk involves excess calcium rather than phosphate."
+          "body": ". Elevated urinary phosphate.** Once vitamin D has raised the calcium, the kidney excretes less phosphate, not more. Phosphate in the urine rises when parathyroid hormone (PTH) is high."
         }
       ]
     ],
@@ -811419,7 +811419,7 @@
         ]
       },
       {
-        "text": "\nTrap: Elevated serum calcium is the familiar sign of vitamin D toxicity, but it appears later, after calcium in the urine has already risen.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1540; Hazzard 8e, p. 1280; Harrison 22e, p. 3272."
+        "text": "\nTrap: Elevated serum calcium is the familiar sign of vitamin D toxicity, but it appears later, after calcium in the urine has already risen.\n\nReference · Hazzard 8e, Ch. 97, pp. 1536, 1540; Hazzard 8e, p. 1280; Harrison 22e, pp. 364, 3272."
       }
     ],
     "examForm": "fact"
@@ -846751,7 +846751,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The right pelvic brim is thickened and the bone is expanded with coarse trabeculae. Treat painful Paget disease with intravenous zoledronic acid after safety checks.**\n\n**A. Physical therapy and right hip arthroplasty.** Treat active disease before elective surgery involving the affected bone.\n**B. Computed tomography and biopsy for metastases.** Reserve further imaging for features suggesting malignancy. This radiograph has a typical pagetic pattern.\n**C. Intravenous zoledronic acid after baseline laboratories.** Check calcium, vitamin D and renal function first. The usual dose is a single 5 mg infusion over 15 to 20 minutes.\n**D. Daily subcutaneous teriparatide for insufficiency fracture.** Avoid this agent in Paget disease because of increased baseline osteosarcoma risk.\n\nTrap: Before treating the bone ahead of any hip arthroplasty, check creatinine clearance. Below 35 mL/min, the recommended infusion is contraindicated.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1542. Harrison 22e, ch. 424, pp. 3313–3314. Israeli Forteo physician leaflet (2025), §5.1, p. 2.",
+    "explanation": "**The right pelvic brim is thickened and the bone is expanded with coarse trabeculae. Treat painful Paget disease with intravenous zoledronic acid after safety checks.**\n\n**A. Physical therapy and right hip arthroplasty.** Paget disease in the bone around that hip explains her pain, and it is treated with a drug first. An arthroplasty would fit a joint damaged by osteoarthritis, and even then the Paget disease is treated before the operation.\n**B. Computed tomography and biopsy for metastases.** This radiograph has a typical pagetic pattern. Computed tomography is needed only when the film raises suspicion of malignancy.\n**C. Intravenous zoledronic acid after baseline laboratories.** Check calcium, vitamin D and renal function first. Below a creatinine clearance of 35 mL/min the infusion is contraindicated. The usual dose is a single 5 mg infusion over 15 to 20 minutes.\n**D. Daily subcutaneous teriparatide for insufficiency fracture.** Teriparatide is avoided in Paget disease, because these patients already have a higher risk of osteosarcoma. It would fit osteoporosis with a high risk of fracture.\n\nTrap: It is tempting to look for metastases, because she has had months of pain and the bone is dense. But an enlarged bone with a thick cortex and coarse trabeculae is the picture of Paget disease.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1541–1542. Harrison 22e, ch. 424, pp. 3313–3314. Israeli Forteo physician leaflet (2025), §1, p. 1 and §5.1, p. 2.",
     "ref": "Hazzard 8e, ch. 97, pp. 1526, 1542; Harrison 22e, ch. 424, pp. 3313–3314",
     "images": [
       "data/mcq/images/c38d3fe7c8e7c01daf8d.jpg"
@@ -846776,28 +846776,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Physical therapy and right hip arthroplasty.** Treat active disease before elective surgery involving the affected bone."
+          "body": ". Physical therapy and right hip arthroplasty.** Paget disease in the bone around that hip explains her pain, and it is treated with a drug first. An arthroplasty would fit a joint damaged by osteoarthritis, and even then the Paget disease is treated before the operation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Computed tomography and biopsy for metastases.** Reserve further imaging for features suggesting malignancy. This radiograph has a typical pagetic pattern."
+          "body": ". Computed tomography and biopsy for metastases.** This radiograph has a typical pagetic pattern. Computed tomography is needed only when the film raises suspicion of malignancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous zoledronic acid after baseline laboratories.** Check calcium, vitamin D and renal function first. The usual dose is a single 5 mg infusion over 15 to 20 minutes."
+          "body": ". Intravenous zoledronic acid after baseline laboratories.** Check calcium, vitamin D and renal function first. Below a creatinine clearance of 35 mL/min the infusion is contraindicated. The usual dose is a single 5 mg infusion over 15 to 20 minutes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily subcutaneous teriparatide for insufficiency fracture.** Avoid this agent in Paget disease because of increased baseline osteosarcoma risk."
+          "body": ". Daily subcutaneous teriparatide for insufficiency fracture.** Teriparatide is avoided in Paget disease, because these patients already have a higher risk of osteosarcoma. It would fit osteoporosis with a high risk of fracture."
         }
       ]
     ],
@@ -846826,7 +846826,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before treating the bone ahead of any hip arthroplasty, check creatinine clearance. Below 35 mL/min, the recommended infusion is contraindicated.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1542. Harrison 22e, ch. 424, pp. 3313–3314. Israeli Forteo physician leaflet (2025), §5.1, p. 2."
+        "text": "\nTrap: It is tempting to look for metastases, because she has had months of pain and the bone is dense. But an enlarged bone with a thick cortex and coarse trabeculae is the picture of Paget disease.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1541–1542. Harrison 22e, ch. 424, pp. 3313–3314. Israeli Forteo physician leaflet (2025), §1, p. 1 and §5.1, p. 2."
       }
     ],
     "he": {

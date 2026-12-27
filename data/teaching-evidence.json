@@ -12657,12 +12657,6 @@
       "firstSix": "Treatment Treatment is not needed for",
       "sha256": "b029d15ee9c2f230215edcde6f353b8db9d1d8761234b83b40e42e30c339ac9c"
     },
-    "question/mcq-02df4347afa815f96ffd12a0/option/2@20dbced2850cb1e439396b8583c09926dcb0d8ef7db70ae35e46b2d8fbed768a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "TABLE 97-12 CAUSES OF INCREASED SERUM",
-      "sha256": "32268f0163234a55ce32c820c0cce246d3175cfca89fbdd57c098fa198769acb"
-    },
     "question/mcq-02df4347afa815f96ffd12a0/option/2@903d6412e12a92686f01094b6a400a22375c3b8c41a71cbf2b0f47556b07dfe1": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
@@ -12680,18 +12674,6 @@
       "locator": "p. 1541",
       "firstSix": "Constant aching bone pain due to",
       "sha256": "24332a82942262690068549264daae14d87f5aff448fbd17066e6f4de950395e"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/trap@51e08e4f9f73720b204bee58333e3902163fe81305f9db9de35751bc2d1ba246": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Indications for treatment include symptoms of",
-      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/trap@c244f4b499c733c2c891b8839ea65289692ef16e914448f6b43233eced0ea6f3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Indications for treatment include symptoms of",
-      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
     },
     "question/mcq-02e3654d2d0a63b1ea1c432f/opening@7016587770c6ff0dc4eb944daec909ab62f1b80abad566af880cf474c66a4841": {
       "source": "Hazzard 8e",
@@ -20171,18 +20153,6 @@
       "firstSix": "The first indication of over-treatment with",
       "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf"
     },
-    "question/mcq-08dd12ad61563ba7bebbc2c6/option/2@aeece3da84359e852efb044eac2921432d14c375417335116146e866f86d1eb9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The first indication of over-treatment with",
-      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf"
-    },
-    "question/mcq-08dd12ad61563ba7bebbc2c6/option/3@a88a169e83fcd6e46a5b3930e6a80f89bd92c8fa7100c86f5027d73932127e6d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "The first indication of over-treatment with",
-      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf"
-    },
     "question/mcq-08dd12ad61563ba7bebbc2c6/trap@5e3bdf95dbb9f02d4ea2b57a26f22fc48ad59050aee4ae37be6808c51902040e": {
       "source": "Hazzard 8e",
       "locator": "p. 1540",
@@ -26742,12 +26712,6 @@
       "firstSix": "The management of sick days is",
       "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
     },
-    "question/mcq-0dd3353be9d7e981544cb1cf/option/0@77eba20da4fbb2d5b366aeadc39a52f5790ce8d71483834e3160817c20824506": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
-    },
     "question/mcq-0dd3353be9d7e981544cb1cf/option/1@9596957166d9985f177af1dbd123a9803cb52239b96e8af8d26fc93e44d1c916": {
       "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
       "locator": "section: RESULTS",
@@ -26777,18 +26741,6 @@
       "locator": "p. 1530",
       "firstSix": "Physiology and presentation Glucocorticoids are generally",
       "sha256": "6e0a89b2c56a14ccfcbebb6ce98bff655af24860558ccc087c33602b78553c36"
-    },
-    "question/mcq-0dd3353be9d7e981544cb1cf/trap@3b893fd6b26b9c563dfaba2742940bad7ba63be4512a1dded77caa42bcfe8d7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1530",
-      "firstSix": "Daily dosages of prednisone as low",
-      "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4"
-    },
-    "question/mcq-0dd3353be9d7e981544cb1cf/trap@e6ef28c781dcc73284facfad8edf19ee9117674c521602ac1b1d0db1c526fa30": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "For patients that are on chronic",
-      "sha256": "ba890741cc248124d22d95970fc96802f2d983953fde130b150675e954136de9"
     },
     "question/mcq-0e047bf953f0e6f426a35fb0/opening@3ea61a78aa66b63b23e5164ee745eb98ca6544e96f3fa168607a1723b14c7052": {
       "source": "Hazzard 8e",
@@ -46637,18 +46589,6 @@
       "locator": "p. 1526",
       "firstSix": "Parathyroid surgery should be considered in",
       "sha256": "970e303c1463c121efe90c512b84f35651596f22d044eb0c3e61347e63995097"
-    },
-    "question/mcq-209b10c7263cda6a6bb20bab/option/2@51a7bcdbbb1a67d6829419472df1a10032ee0d54b496a5b037378cbc9ef3f409": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1526",
-      "firstSix": "Patients with signififficant bone pain or",
-      "sha256": "5a478ec8ee4d89c5f2b259c88fd44e0c80d14aa444f69abbc875f105a630e309"
-    },
-    "question/mcq-209b10c7263cda6a6bb20bab/option/3@ffa0e0baee7b29ae5908897c4ba75040387f94738e7c33d1587fddf065f4205e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1526",
-      "firstSix": "Older patients with hypertension that requires",
-      "sha256": "8d6f7f1a683d901c9d490e0ea33c8e1f6ce230b41a1e8c0efbd0525b933cf1de"
     },
     "question/mcq-209b10c7263cda6a6bb20bab/trap@b2f2a4b66e5f5d016cee3da32591b7c0579ceb09ecab78bfd412b270438ab1ad": {
       "source": "Hazzard 8e",
@@ -67190,35 +67130,11 @@
       "firstSix": "If PTH-dependent hypercalcemia is established with",
       "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
     },
-    "question/mcq-3250b9949f7af985908c21ac/option/0@b175d14ebca715ea480075d65ea590d74c416d3c0312a7a37e8e827a712e8eb9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "The corrected total calcium preferred vs",
-      "sha256": "0eef4da01063ad0a027f11a442c10ebde95084511dbf8621582b6c505430d148"
-    },
-    "question/mcq-3250b9949f7af985908c21ac/option/0@c567410cd56c8b62a8847a3abdb98a446d6d46716a81f7de6bcd1e9a396afea9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "The corrected total calcium preferred vs",
-      "sha256": "0eef4da01063ad0a027f11a442c10ebde95084511dbf8621582b6c505430d148"
-    },
     "question/mcq-3250b9949f7af985908c21ac/option/1@e84d0c30f87a4bd0bdaee9199d66e932991cddfe291a2f8ee2d4c942e849c5b0": {
       "source": "Hazzard 8e",
       "locator": "p. 1539",
       "firstSix": "Secondary hyperparathyroidism occurs in 40 and",
       "sha256": "58e1b1d9fe436dc4d9153b1cd82049e9bbcbad89e24f2134dec1a11549086c52"
-    },
-    "question/mcq-3250b9949f7af985908c21ac/option/2@6705515a720ef131d7c601eb035712a0213e9365ebcc4605ad4f2cc3d5f2ae7d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "If PTH-dependent hypercalcemia is established with",
-      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
-    },
-    "question/mcq-3250b9949f7af985908c21ac/option/2@bd41730160e4fa70a7354e06f8794d814abafd524d8e5702c53afd676fff22c8": {
-      "source": "Harrison 22e",
-      "locator": "p. 364",
-      "firstSix": "When serum albumin concentrations are reduced",
-      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
     },
     "question/mcq-3250b9949f7af985908c21ac/option/3@8f51702f2c3c621e7932cc44761a0567673ddf0a916b815bbfb996bac5614b26": {
       "source": "Hazzard 8e",
@@ -71127,30 +71043,6 @@
       "locator": "p. 1538",
       "firstSix": "Treatment Management of older patients with",
       "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
-    },
-    "question/mcq-3582ecfafbe5296673bbc430/option/0@4dfe8ae56093324dd57e965e25fc1e3f9c85d47efff6f531d57ed24b30338049": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "For selected older patients with symptomatic",
-      "sha256": "8191800a916ede1a472af3b7a951e51ad1735342d1b859cd60cdd04beebc4445"
-    },
-    "question/mcq-3582ecfafbe5296673bbc430/option/0@c6b8c2b095e5526d9e0d4911e306086334d61fc433411e853bab5317e73f2010": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "However cinacalcet has not been shown",
-      "sha256": "8637a094a7c0e1fa20518e45d461b399031ad8721640fa0b26286011eec472de"
-    },
-    "question/mcq-3582ecfafbe5296673bbc430/option/1@1b477226a4e7f34c58631632dd3fd83df099e3a400ee2dc938367b69701244d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on the minimal 25-hydroxyvitamin D",
-      "sha256": "2a295b942bcdc12af89d24a8302541c850b658879180642c5758e885394d1ccd"
-    },
-    "question/mcq-3582ecfafbe5296673bbc430/option/1@45c326914b226730be72ea0411a7dc8ca627bbe6295e1e6df255ff55574dc633": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on the minimal 25-hydroxyvitamin D",
-      "sha256": "2a295b942bcdc12af89d24a8302541c850b658879180642c5758e885394d1ccd"
     },
     "question/mcq-3582ecfafbe5296673bbc430/option/2@f7c697f67bf3a8a0bf717680346235d5d2e9a74c3384f3837124a7bc976ce3d1": {
       "source": "Hazzard 8e",
@@ -83782,19 +83674,7 @@
       "firstSix": "The bisphosphonate zoledronic acid 5 mg",
       "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
     },
-    "question/mcq-40e7722f21580588c14c15d0/option/0@b45bbe40159c4ef0d1abe93f1b2f6ad11411dda6d26a443a4b9dc6a7095327a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Indications for treatment include symptoms of",
-      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
-    },
     "question/mcq-40e7722f21580588c14c15d0/option/1@6e2291c9d46c1a9f03a179763b217c9a95d011ade8cde2c623bc6cc0957b19e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "CT or MRI is not necessary",
-      "sha256": "c5072d07651e86472799b13d24f54a3e46299daab90b22715a8d6153acb3953f"
-    },
-    "question/mcq-40e7722f21580588c14c15d0/option/1@c29ebc04d5541b2b8a0b1d0565464b0410ae1a32b72b516a765b563b52091d94": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
       "firstSix": "CT or MRI is not necessary",
@@ -83811,24 +83691,6 @@
       "locator": "p. 1542",
       "firstSix": "The bisphosphonate zoledronic acid 5 mg",
       "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
-    },
-    "question/mcq-40e7722f21580588c14c15d0/option/3@28d59aff1071f025cfe9595c4691f53bb6a678732b8c011efa1947fa1bd29955": {
-      "source": "guidelines/Israel-2025-Forteo-teriparatide-physician-leaflet-Rishum01_20_22734425.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Metabolic bone diseases other than osteoporosis",
-      "sha256": "3fcbe3941f96730fac2aa06c20818c770a53e4f4abbd32baa9608886fd118b9c"
-    },
-    "question/mcq-40e7722f21580588c14c15d0/trap@9f93122e6564c21c5bd4377d11c9610f19753f6819a982dc65e2adb684eba2a0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Bisphosphonates are contraindicated in patients with",
-      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
-    },
-    "question/mcq-40e7722f21580588c14c15d0/trap@ecbb1eacff9b54cb953204949e43b9aee0419e9df6b158ecb6e09617d27eb622": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Bisphosphonates are contraindicated in patients with",
-      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
     },
     "question/mcq-40ff6bb056ecd5220da57296/opening@f1cdf45a24f1357e702264368468e5fa010257efdcaed7ebdeded2ef6c4ad837": {
       "source": "Harrison 22e",
@@ -124196,12 +124058,6 @@
       "firstSix": "Treatment Treatment is not needed for",
       "sha256": "b029d15ee9c2f230215edcde6f353b8db9d1d8761234b83b40e42e30c339ac9c"
     },
-    "question/mcq-627a25576cfb7fded20f9fec/option/1@9da6730b4fafc5bc9c8d540adaf8cabebc464b8837681618764869f229e6dedc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Patients with severe vitamin D deficiency",
-      "sha256": "efee5b9c4ebf1b23b795bfb3d764ba4a12a481cef2239b765074595f1a34165f"
-    },
     "question/mcq-627a25576cfb7fded20f9fec/option/1@e4beb0b79f46cbaa5cd1c140027197d1947fc6f17ed6574213a7a77d1bf3ae08": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
@@ -124213,12 +124069,6 @@
       "locator": "p. 1542",
       "firstSix": "The bisphosphonate zoledronic acid 5 mg",
       "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
-    },
-    "question/mcq-627a25576cfb7fded20f9fec/option/3@e4c960e50f9ea158cf60701a36d878604846f0bd54e144264d0912be243c936c": {
-      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
-      "locator": "section: contraindications",
-      "firstSix": "Hypocalcemia 4 Patients with creatinine clearance",
-      "sha256": "ed78642842a0847b08acba5d7c0e5782658c538735ce92d4c37e5c6dd1cfcc76"
     },
     "question/mcq-627a25576cfb7fded20f9fec/trap@98b0419bf6a4a7cb419779f8028c944078fdb38261402e06fbd516a3d94ead3b": {
       "source": "Hazzard 8e",
@@ -148554,18 +148404,6 @@
       "locator": "p. 3069",
       "firstSix": "These gener ally consist of doubling",
       "sha256": "20f9b233d31d407e4beead36e21d3ad8006aff1b68627a8a0fdef3726696fc8c"
-    },
-    "question/mcq-76624b03e2c62f9093ab0142/opening@5f6214127c9b6986570bcc74b7b40730a8562c52e28227eef1793038e15b7ffd": {
-      "source": "Harrison 22e",
-      "locator": "p. 3068",
-      "firstSix": "The cutoff for failure is usually",
-      "sha256": "58a6ff9801390addaa654e13f7337fcbdaa9c356841d79b8a0f72208a98ea9ae"
-    },
-    "question/mcq-76624b03e2c62f9093ab0142/opening@a0a37f5b2d7c64e44ed07cc762fc59968f57f91c0eb48df52523b2beda0e5621": {
-      "source": "Harrison 22e",
-      "locator": "p. 3068",
-      "firstSix": "The cutoff for failure is usually",
-      "sha256": "58a6ff9801390addaa654e13f7337fcbdaa9c356841d79b8a0f72208a98ea9ae"
     },
     "question/mcq-76624b03e2c62f9093ab0142/option/0@a72809504909044abd6dc7cb71cc54fe7595d8f8b3cc1f5e05d1aebbdbd4b6cc": {
       "source": "Hazzard 8e",
@@ -210361,12 +210199,6 @@
       "firstSix": "Vasopressor and Inotropic Support If intravascular",
       "sha256": "c989d6a7b7debe8844960271cf925db6f9103e72c3cfcd7921d97a2663dfebe8"
     },
-    "question/mcq-acbd6d2ca63d3e3f315e7085/option/1@89b184569bbf2c28d33de6ff1bab3d5b8f17349c6da104259d8427fe28216b35": {
-      "source": "Harrison 22e",
-      "locator": "p. 2320",
-      "firstSix": "Consequently in patients with suspected or",
-      "sha256": "0675ec7cdec22b535db907a5706fce14ea41dcd4501f4d80825e0ffcf1bbd0fe"
-    },
     "question/mcq-acbd6d2ca63d3e3f315e7085/option/2@b96c007c498e6da820782b093eb7cda1939a2b9f344d47fc6d3fa4be1dd1ef5b": {
       "source": "Hazzard 8e",
       "locator": "p. 1532",
@@ -228043,24 +227875,6 @@
       "firstSix": "The definitive diagnosis of adrenal insufficiency",
       "sha256": "7020a25467c598707a7ea80aba6cc5abb0608f39d58dab46d84ec28e0125f42c"
     },
-    "question/mcq-bbadbe9e5282d5e1d70af0eb/option/3@b4835a4a1b21195a6f3170ea8a6c25761534cfa9974b0cf9746e41424daa5906": {
-      "source": "Harrison 22e",
-      "locator": "p. 2980",
-      "firstSix": "An example is the dexamethasone suppression",
-      "sha256": "8851ede18264243e52ecf8bf06999241cc08c2c32874756bdd8ff8d5dc20b08c"
-    },
-    "question/mcq-bbadbe9e5282d5e1d70af0eb/trap@96204ff9138f9965769e40b85881380a5671522873557455dceae17d2a6ca6ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "Patients with secondary adrenal insufficiency due",
-      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
-    },
-    "question/mcq-bbadbe9e5282d5e1d70af0eb/trap@a481978455fc1dfaa226fd912b7c4783c8b7a6ed1b404c052a8f986f1d4960b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1531",
-      "firstSix": "Patients with secondary adrenal insufficiency due",
-      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af"
-    },
     "question/mcq-bbb490eb2074a0141f5a365c/opening@434b99a78449ea0f844f353fd670d98f7c97034b5fc6e7460c57269a27b0c7e6": {
       "source": "Harrison 22e",
       "locator": "p. 1321",
@@ -245127,12 +244941,6 @@
       "firstSix": "It is essential that patients with",
       "sha256": "5fe74b17d7d2551cdf10109202eceec51d9a89c37b6bc65dd32aa891b611d178"
     },
-    "question/mcq-cb73469390fa7cb9497edd22/option/2@8ce734c614264c2412a3719fc4a69c376bb41c524992c7e90ea50dbeec6435a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1526",
-      "firstSix": "It is essential that patients with",
-      "sha256": "5fe74b17d7d2551cdf10109202eceec51d9a89c37b6bc65dd32aa891b611d178"
-    },
     "question/mcq-cb73469390fa7cb9497edd22/option/3@3a75cb31a69d4442ee328f3697011e57161dbd9d2c5104c708931b3a5820eefd": {
       "source": "Hazzard 8e",
       "locator": "p. 1526",
@@ -250995,12 +250803,6 @@
       "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
       "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
     },
-    "question/mcq-d0fbd7b7469793665d39657d/option/0@b94f51c90d4a449f03f9babda04875c1d5d14aea167b72120330701b83f045d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "cancer 1 25 OH vitamin D-dependent",
-      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
-    },
     "question/mcq-d0fbd7b7469793665d39657d/option/1@3e94c0ac0ee7645f2ac002fa76b51cc33353b55c2e5bc375bba9c5178e105276": {
       "source": "Hazzard 8e",
       "locator": "p. 1538",
@@ -251030,18 +250832,6 @@
       "locator": "p. 1503",
       "firstSix": "Multiple Myeloma Definition Multiple myeloma is",
       "sha256": "a345f2673ef9e97d026e22bc6bbb08eb640938b84ad0fac364404ad80b589d6f"
-    },
-    "question/mcq-d0fbd7b7469793665d39657d/trap@0c665062b19fef1694bbf4c7aeed15ae3543f0f660cf8084ff47d11f268b209b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
-    },
-    "question/mcq-d0fbd7b7469793665d39657d/trap@383ec925727e51e5a0449f5506f26b7adba68504fe869d5d87a32249cc8bbeea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
-      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a"
     },
     "question/mcq-d11f7e393abeddb0c2efe855/opening@173314fdd79b238bc8eda039ccb8ab04bbee3a5b6e999a68fdfddcce887bcbbb": {
       "source": "Harrison 22e",
@@ -257362,24 +257152,6 @@
       "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
       "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45"
     },
-    "question/mcq-d7379922f12176eafcb6759f/option/0@24fef4191e26d1bc1e02c3e57856afa41fe3bed4ec9e286ae48c483a0450403e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2314",
-      "firstSix": "In cases of massive transfusion platelets",
-      "sha256": "8d569c39f8ce24262a16add1763cbe9ea1ed77c3f1ac13b2f31387efcedaf910"
-    },
-    "question/mcq-d7379922f12176eafcb6759f/option/1@63360ba49bd4645c6480522c4aa088eefa02b2380fd44022f4b05bfeb79a5d67": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
-      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45"
-    },
-    "question/mcq-d7379922f12176eafcb6759f/option/2@9fdf97b5b3077040b65c4825aa563fd65f1ccfea8bf50184c3eb7b8670a71afb": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
-      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45"
-    },
     "question/mcq-d7379922f12176eafcb6759f/option/3@82e31fb1bbcceb45276e5393c57bc6ed92aa7361b95fc26ffd8810dbc78f66df": {
       "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
       "locator": "section: Summary of Recommendations",
@@ -257391,12 +257163,6 @@
       "locator": "p. 1530",
       "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-d7379922f12176eafcb6759f/trap@4f34f450896b80fc23fa9a3ca55fbb0e697d16f9a3b30229171bf160e1f3980c": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Summary of Recommendations",
-      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
-      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45"
     },
     "question/mcq-d751e95da8bf0c52b94a7599/opening@7ae6e1ed48f24126fa9fe24b1fad6faeebf7e57e27047485b47df5d5bf8b3dc7": {
       "source": "Hazzard 8e",
@@ -291652,18 +291418,6 @@
       "firstSix": "Constant aching bone pain due to",
       "sha256": "24332a82942262690068549264daae14d87f5aff448fbd17066e6f4de950395e"
     },
-    "question/mcq-f37f1403dad31e7fe082843a/option/2@1f4bfb316582656af1e0cf13f2f6064c74b7bb68582e7365ea3eeacfeb2547c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Before administering zoledronic acid patients should",
-      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
-    },
-    "question/mcq-f37f1403dad31e7fe082843a/option/2@6cecadcc43eefe164e98ba62bdb18d5c864b50eb03c4779757a577ba1fc4ec3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "Before administering zoledronic acid patients should",
-      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
-    },
     "question/mcq-f37f1403dad31e7fe082843a/option/3@7e32ef55d178f8ef0f8e215f0bd1978d37b2ca8b9c46e6a03ce282886e2cdd44": {
       "source": "Hazzard 8e",
       "locator": "p. 1541",
@@ -291671,12 +291425,6 @@
       "sha256": "1df68ca829abbbc9628b39fcae4cf1df6571488b8baf1fd3f55ecdf060d4bf94"
     },
     "question/mcq-f37f1403dad31e7fe082843a/option/3@ea2be3c28bffec67fe54f4aa244827e72da01458149d1fe9d1302c5345e452b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1541",
-      "firstSix": "Pain may also be due to",
-      "sha256": "1df68ca829abbbc9628b39fcae4cf1df6571488b8baf1fd3f55ecdf060d4bf94"
-    },
-    "question/mcq-f37f1403dad31e7fe082843a/trap@e66afe57d3c35e71ea5e2ee32fbb33e7bb5d9087629c46e7d467197946ac8892": {
       "source": "Hazzard 8e",
       "locator": "p. 1541",
       "firstSix": "Pain may also be due to",
@@ -429804,18 +429552,6 @@
       "firstSix": "Diagnosis According to Endocrine Society clinical",
       "sha256": "553f2be871e4762a78c941f21423390444724d22d0b10c08888a858aa844876a"
     },
-    "study/97s/row/2d4d6a7084d6c6044c4f@5ef701a32730a16cbbb1cfa993f3b91a84cefde5d8891ebbcec50e5026000c8c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
-    },
-    "study/97s/row/2d4d6a7084d6c6044c4f@8266e4b82d1009c5eec1dc7d1a355a63acc11d2c06b68d09441eb643a9d573d8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The patient should take 100 mg",
-      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
-    },
     "study/97s/row/3c27716f53204a1f12c4@f4bc78dc781cd9b072ee4c91a5f9956b3d686f10e3f2d0752fac4ac6541bb87e": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
       "locator": "section: Recommendations",
@@ -429833,18 +429569,6 @@
       "locator": "p. 1531",
       "firstSix": "Typical regimens 20 mg once daily",
       "sha256": "628febf229e87fdc3e462ee3dfa42b766d9ca1d1bb0461666a6fe8893adac710"
-    },
-    "study/97s/row/558fc315263d13657af5@d455c0ffba269cfa9f1e0d6ba5adcedae8a6725f6118c8578040b6313497348d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Masses greater than 4 cm are",
-      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11"
-    },
-    "study/97s/row/558fc315263d13657af5@f50adcf46e3050261f2b7b9d63475a48a07a3d92c66f83b528bab94b150ad616": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Low radiodensity due to fat content",
-      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257"
     },
     "study/97s/row/8b11fcb57a905d4b7903@b4d4fc39ccf0b538e153debb160b30e2f9075d118f5438f93c68dd7def16aa4d": {
       "source": "Hazzard 8e",
@@ -429942,30 +429666,6 @@
       "firstSix": "Creatinine clearance 60 mL/min 24-hour urine",
       "sha256": "289898d7ae0b0588576b66d2c679956c5439c7855e0cc1930c4388c35e9d075d"
     },
-    "study/97s/row/df26a9c38c95ca4c2556@2b6208a235bc0904b071be4290ffc591604bc854122953be8db4dfceb20884cc": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
-    },
-    "study/97s/row/df26a9c38c95ca4c2556@6c3d9838344dc969ca156f33b48c4ee282131d7ac2659b2a296fd19ddb892303": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
-    },
-    "study/97s/row/df26a9c38c95ca4c2556@6df6cc7524932a26db0875cbe5a79b9c0338c2b4972389beef58fcb227e0da72": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Continue for 2-5 days until well",
-      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117"
-    },
-    "study/97s/row/df26a9c38c95ca4c2556@8d9107f131a73348587ba3a099c00c1540192585decf9b82427f85a2685d30ac": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
-      "sha256": "ff8b0461c24743086cfeb29d5785f32faf357018112171fe3d951c7783dd3267"
-    },
     "study/97s/row/e04b67abf0d91ff68c63@00dbdd8008c1aab97c81a92afbd005df953fc96627488a89fdfe3ef5f7d0e74f": {
       "source": "Hazzard 8e",
       "locator": "p. 1530",
@@ -430020,12 +429720,6 @@
       "firstSix": "RISPERIDONE ב",
       "sha256": "6e63ae2ad94b5d3a01a965a4e85eb8f76dd4bff2939a95d64a39191e2f4ca1f8"
     },
-    "study/97s/sentence/0cbc1b11ce52c9024619@0cbc1b11ce52c90246193c4d2ea1c62b2e39ee0bfa48fb558cad3f57d14241d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Low radiodensity due to fat content",
-      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257"
-    },
     "study/97s/sentence/107b78dc5f4ccb5764d1@107b78dc5f4ccb5764d1ac93bac5cbe11781c387672fc3d0c41526797e956100": {
       "source": "subspecialty/2020_paper.pdf",
       "locator": "PDF p. 1",
@@ -430043,12 +429737,6 @@
       "locator": "p. 1528",
       "firstSix": "Patients 65 years or older with",
       "sha256": "14df7907942f4f39bb9dff52159ebc237e35ca3e801567daf19f06193126bd39"
-    },
-    "study/97s/sentence/260030d1717c0a8204ab@260030d1717c0a8204aba705c30cc8b29a9eae6553e2c2d9b84277e1a28cf5e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
-      "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
     },
     "study/97s/sentence/2a4ed6b8159c14c450b5@2a4ed6b8159c14c450b5e1974a378474290cd06f2f7642bc5d806633393c9f3f": {
       "source": "Hazzard 8e",
@@ -430080,12 +429768,6 @@
       "firstSix": "the patient about natural remedies and",
       "sha256": "35facea0bbded4648309f2bf1d089579280ba1ac7329f7f1cbc0b23e843a9546"
     },
-    "study/97s/sentence/33035da753d275bb7b69@33035da753d275bb7b6944838e2f50844937012e03f5bf766302ea1b6785a921": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Masses greater than 4 cm are",
-      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11"
-    },
     "study/97s/sentence/3573cbb8e7a746b13543@3573cbb8e7a746b13543297bef7c755982c540a9cef5a76a3b236a2e6633f851": {
       "source": "Hazzard 8e",
       "locator": "p. 1534",
@@ -430110,12 +429792,6 @@
       "firstSix": "In a properly executed corticotropin Cosyntropin",
       "sha256": "c91ae1e478cc376e922ae7e3dbab3286abbdfb0aa11ecec82d8e8666ea25ef7c"
     },
-    "study/97s/sentence/4627ac9157e1f854c4ff@4627ac9157e1f854c4ffb2d9be1641a1c1f02e635c5c451a169c7a0e4bd48ce2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
-      "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
-    },
     "study/97s/sentence/4c2662332e06e2525ad5@4c2662332e06e2525ad5043e3f7c6bd968ba58d6c120e8a8344f9ae801ab109b": {
       "source": "Hazzard 8e",
       "locator": "p. 1526",
@@ -430127,12 +429803,6 @@
       "locator": "p. 1531",
       "firstSix": "Review whether the patient has IM",
       "sha256": "958c9936199d29fc81e4fa7b2859be43a2b21d72dcf8b5b8c7b614eb2b445e82"
-    },
-    "study/97s/sentence/51a9a4ffd8a03949624d@51a9a4ffd8a03949624d63c8cae36fb61be0d017af740030a4bd18694a122d7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1539",
-      "firstSix": "Based on the minimal 25-hydroxyvitamin D",
-      "sha256": "2a295b942bcdc12af89d24a8302541c850b658879180642c5758e885394d1ccd"
     },
     "study/97s/sentence/5c969d16616c423a9a08@5c969d16616c423a9a0867992bbbdddd361c938c36adde26dcfb9298ecea88ad": {
       "source": "Hazzard 8e",
@@ -430391,12 +430061,6 @@
       "locator": "p. 1539",
       "firstSix": "Referral to an experienced parathyroid surgeon",
       "sha256": "46dd68c8a1112af7d10b40dd8ce968a2b07b1497cbf775982dd1dd2737cdee64"
-    },
-    "study/97s/sentence/cff2023702a9fee5a149@cff2023702a9fee5a1492787917ed941931cd5346303b7f2baf03f855b771737": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Short-term administration of stress dosages of",
-      "sha256": "1a656e673ff57fad23df071508aad0978428b78a5b43f785225eb9d40be0c6e5"
     },
     "study/97s/sentence/cff53132634d273580a5@cff53132634d273580a509e2dae4036c6534ea20e9ab00abf1cf5a5f98578687": {
       "source": "Hazzard 8e",
@@ -522345,17 +522009,9 @@
     },
     "study/97s/row/f17a8631dd019f128fc6@27bec8926d5d97aed09a1a2d437c0cd45f27ddccfb13acf85045c31014fee318": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Rationale",
+      "locator": "section: Recommendations",
       "firstSix": "The recommended stress dose of hydrocortisone",
-      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3069",
-          "firstSix": "These gener ally consist of doubling",
-          "sha256": "20f9b233d31d407e4beead36e21d3ad8006aff1b68627a8a0fdef3726696fc8c"
-        }
-      ]
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
     },
     "study/97s/row/3f723ae229eb8c0f3f7c@e702001b5bfffd9105c7e63d7cf9b2e5c16a529e998ed39b5ee9b6c405c6ed30": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
@@ -523540,6 +523196,710 @@
           "locator": "p. 1530",
           "firstSix": "These symptoms are much less specific",
           "sha256": "daffc85b71942099a2ca00e7a17d4d36966e6d8862f64bd41a7eb7a50260cf38"
+        }
+      ]
+    },
+    "question/mcq-209b10c7263cda6a6bb20bab/option/2@babccd72fba669c80e48c28c8ef8c1b8ce5f2e516eddc1b728e44b62a0226c7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Bisphosphonates may be used to improve",
+      "sha256": "a5e8fe685270b69a5ed4590273df4c034eeb02364c988531a295dc0180f8aebe"
+    },
+    "study/97s/sentence/d579525b0df5fab2a48c@d579525b0df5fab2a48cd0e0d2875b33a6787fccf7deace482d3d0fb3811d9ca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Masses greater than 4 cm are",
+      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/2@358f86f5ee1850f31ecc506cdcb793a5952d5d573fd13bbc75299895e196b4ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "TABLE 290-4 Anticoagulation of VTE Non-Warfarin",
+      "sha256": "0bf575b3999d0fd7d5cdcc65b9fff8605fc7eb520b12d12de5932a5f47df9e1e",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "INFERIOR VENA CAVA FILTERS The two",
+          "sha256": "4cdca3aed4cf9644bf6b98e3b3ef640a6b90c560e0ea5590242b609022924467"
+        }
+      ]
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/1@e9b879a5c401f9069efea2de8e246ca99594ab8009dce87555ecd8a2b386d5b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "The ADA suggests the following glycemic",
+      "sha256": "a3502a4d507c2115314ae3e01f110c1a6ef8a37f47c5fc6640e03527644a9f33"
+    },
+    "question/mcq-0dd3353be9d7e981544cb1cf/current-practice@a5ae075b1ecf8d5d4108d95ac52a90d20dd8965696964602cb39cfc21f0b171a": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Good clinical practice Figure 3.Management of",
+      "sha256": "05a442f05bec8ad98c336dbed342a8a2a539d028baf3f8ed34a1a89f4a95437b"
+    },
+    "question/mcq-d0fbd7b7469793665d39657d/option/0@123eec21f7bc535abe6a62c0eb3c197d796cbd6eca71999ed8ad6726dee8846d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "cancer 1 25 OH vitamin D-dependent",
+      "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+    },
+    "study/97s/row/3812decbb1b159e1ae43@d455c0ffba269cfa9f1e0d6ba5adcedae8a6725f6118c8578040b6313497348d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Masses greater than 4 cm are",
+      "sha256": "6ab2a8f94e91e92ca7c743e8c8ebd8622ba0fbac25379880f7479535284a3d11"
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/2@1c000d6879e2f6bf211f79b0185da2021f7af9254c6ee3bb3e7d7023889d9a2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "study/97s/row/3812decbb1b159e1ae43@f50adcf46e3050261f2b7b9d63475a48a07a3d92c66f83b528bab94b150ad616": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Low radiodensity due to fat content",
+      "sha256": "949998d168f87b9b2c78c6a564d7e462100996418619539bd1df43f42d232257"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/0@00b1d88d197e7686782aebf9aa21f1fed9130315b8aa5c7b533a85ff0c18ff98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1541",
+          "firstSix": "Constant aching bone pain due to",
+          "sha256": "24332a82942262690068549264daae14d87f5aff448fbd17066e6f4de950395e"
+        }
+      ]
+    },
+    "study/97s/sentence/2808e854f9f72f5d38be@2808e854f9f72f5d38be4ad11918f2ffe2ff925a77037a5589d156d65de10b04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Vitamin D deficiency is defined by",
+      "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+    },
+    "question/mcq-acbd6d2ca63d3e3f315e7085/option/1@c0889111a8433f19a3d39ffe3d1ba51e6137e28918862cb0396c283f88a04d9b": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45"
+    },
+    "study/97s/row/b3d0473f8753ce9407f3@2b6208a235bc0904b071be4290ffc591604bc854122953be8db4dfceb20884cc": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Moderate and major stress If the",
+      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+    },
+    "question/mcq-627a25576cfb7fded20f9fec/option/3@900c3b82ca0c6a819d67e5a19101571df00f6276d0db1882a01b0fbc1ac7cc04": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Hypocalcemia 4 Patients with creatinine clearance",
+      "sha256": "ed78642842a0847b08acba5d7c0e5782658c538735ce92d4c37e5c6dd1cfcc76"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/2@1456cefdc065076f7bd057821f0dd375f6def3f624e161755b79e1c5a9a0f79c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Bisphosphonates are contraindicated in patients with",
+      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/trap@40d24603b955967951b1a9123a3b47e95f8afeb76e996a51abd607bd5faf5cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Typically plain radiographs eg Figures 97-2",
+      "sha256": "19e0e4d26096b233a5f05dcd7b38d4f9c573a63fc0f01c3c7dfc34bc5595c4b7"
+    },
+    "question/mcq-08dd12ad61563ba7bebbc2c6/option/2@4985f60afd6a2c34178aedbabfcabfd49cc73377c1c038a7ef32f61951b08622": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "The first indication of over-treatment with",
+      "sha256": "f4d267b2b11f488882d77d013120f2aacf62b263a71fcea609f5244b6ef80ebf"
+    },
+    "question/mcq-d0fbd7b7469793665d39657d/trap@cbe9fb32d692c1792f2866a9221ca143744d2a8c0297c37d7e4482d4f0c7de00": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
+    },
+    "question/mcq-0dd3353be9d7e981544cb1cf/trap@549940fbd6d14f6ba01d2dd48d91b1720322770b14dc370273374083d75a28d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Daily dosages of prednisone as low",
+      "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "For patients that are on chronic",
+          "sha256": "ba890741cc248124d22d95970fc96802f2d983953fde130b150675e954136de9"
+        },
+        {
+          "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "R7-12 Anti-osteoporosis treatment is indicated for",
+          "sha256": "0d6716b005a65e72b5b17b09419f110298990698b53d1cafd912a7ee2f6527a4"
+        }
+      ]
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/trap@2ea19808517b7969df56b569411a905bd2e292bd6f172d16c9d3c2545a33190c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Alkaline phosphatase may be normal or",
+      "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1542",
+          "firstSix": "Indications for treatment include symptoms of",
+          "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+        }
+      ]
+    },
+    "question/mcq-f37f1403dad31e7fe082843a/trap@b3d6f5e52559f2eb2562f19dee6e271de458c477db3b67b2b2cac5019b34afb9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "The resulting disorganized bone architecture and",
+      "sha256": "c63130971d4b54f91cc28180dce46293f5f4edec6488c3bb261b86b748cc4d14"
+    },
+    "question/mcq-bbadbe9e5282d5e1d70af0eb/trap@c0e7a0fa9a116086ab884f1a7843a7d3df38306e814e5a6adc38d006a6611a9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Compared to patients with secondary hypoadrenalism",
+      "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3068",
+          "firstSix": "TABLE 398-9 Signs and Symptoms of",
+          "sha256": "cdc5ad3369e694e577142c2022f4d95843bce5630cf9cafed54980a7e6e417ea"
+        }
+      ]
+    },
+    "question/mcq-d7379922f12176eafcb6759f/trap@c749d69c56ac11f376eb6d8ed1dc12bdd08585007680e9494b5643e8ea88db8c": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Good clinical practice RationalePatients with a",
+      "sha256": "7b391dbbfa4c3f890958bb75e9b937b93e8d706cc88cf32c8a2dadebf8c1ec51"
+    },
+    "question/mcq-0dd3353be9d7e981544cb1cf/option/0@b3477eb82c4dfc1d04b0187b65e4b09762ec4b12a8cd53ddd6ce01211b2a61aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/0@ae24b627b8c236faddbe49c1c489290e2fb281bf5d8cb8116bb1965a8693ca9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "For selected older patients with symptomatic",
+      "sha256": "8191800a916ede1a472af3b7a951e51ad1735342d1b859cd60cdd04beebc4445"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/1@18a47d2e4bf91ba086829e496252acbf95e074582a2d86054fdf65bebd3bb88f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "CT or MRI is not necessary",
+      "sha256": "c5072d07651e86472799b13d24f54a3e46299daab90b22715a8d6153acb3953f"
+    },
+    "question/mcq-bbadbe9e5282d5e1d70af0eb/option/3@b4cad269c0d3d81be0de5a7a49a1d37d2a09bb0cc487f3ae22701906dd6b2d2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2980",
+      "firstSix": "An example is the dexamethasone suppression",
+      "sha256": "8851ede18264243e52ecf8bf06999241cc08c2c32874756bdd8ff8d5dc20b08c",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3058",
+          "firstSix": "3058 2 a A a E",
+          "sha256": "327f9b4287822ed898e16c36d0dc85a5f57a1a15f7fc9625073a92e20aafe421"
+        }
+      ]
+    },
+    "question/mcq-dc030cfc2464c9142e0153ae/current-practice@54e5cc63ae131f7478b3c736b9d8b1c59bce875e1b489e9147283e65b55055a3": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
+    },
+    "question/mcq-76624b03e2c62f9093ab0142/current-practice@fa05c25fc7fb6f436f8caa440f3f88076e9caba150267dbd889306f8c9172019": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
+    },
+    "study/97s/row/b3f9ffda018102285323@7d6eb12cddd1c5f6f06be0bccb57f6d95b18ecedb6de8f48a16d33d9d2aa0f34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
+    },
+    "study/97s/sentence/de1b80bf5616f8dac0a8@de1b80bf5616f8dac0a85857672ddd53be9f31b779a68ca54851db783fbbd5e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Based on 25-hydroxyvitamin D concentrations that",
+      "sha256": "8078e2983b1866aef7faf9c025e909c072314727d0eb617065cc0e7b83cdbd4f"
+    },
+    "study/97s/sentence/f34aa659942b24fee313@f34aa659942b24fee313cc152359af028cf2bb2648eba891d2afe767f1504768": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Good clinical practice Figure 3.Management of",
+      "sha256": "05a442f05bec8ad98c336dbed342a8a2a539d028baf3f8ed34a1a89f4a95437b"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/3@35b701ed3b30464c18ba1c2f3589e26cd11ac3991d5dca138354e247852d5b25": {
+      "source": "Harrison 22e",
+      "locator": "p. 3069",
+      "firstSix": "Glucocorticoid replacement should be initiated by",
+      "sha256": "f8232815cd5e11559ba373eeee48028cb8bb0e45bb51ab287f36a9f166058b8e"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/0@176871eb0ec2762c3fb255e726660c9ef95895a90dafb2d0177c458b199132b5": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Therefore timely therapy is essential and",
+      "sha256": "a6f6d3e91fb2ddf15d0cceadf6dee1d3aba41b098bf62c9e53d750876bb52f99"
+    },
+    "question/mcq-dc030cfc2464c9142e0153ae/current-practice@642c2ae40ee26aaa527745e6221b00b4b5a9f3f1a5fa8128339e28afecae0072": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "aa45c84f205a7aa64488a3d6c1f7254a667375b7d21f0b2f77dc16c77c34f3ac",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Continue for 2-5 days until well",
+          "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117"
+        }
+      ]
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/1@475a65cae7c7d1d7450c71b61af98b2d7cb3376579b0c5a873ca60da8f05419c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Vitamin D deficiency is defined by",
+      "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/0@29e63e1dcac4ec3211c0bdc3473e1608fd166b40fdab17cd1fa840f2d7eb0ddb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "For selected older patients with symptomatic",
+      "sha256": "8191800a916ede1a472af3b7a951e51ad1735342d1b859cd60cdd04beebc4445",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1539",
+          "firstSix": "However cinacalcet has not been shown",
+          "sha256": "8637a094a7c0e1fa20518e45d461b399031ad8721640fa0b26286011eec472de"
+        }
+      ]
+    },
+    "question/mcq-bbadbe9e5282d5e1d70af0eb/option/2@b7a8fe44fa9c5d48bb34e444f7f7c265593ca00e35d5963b114c6be9d09bfc0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "Patients with secondary adrenal insufficiency due",
+      "sha256": "4fc50053b227476ea5580646cfbd15a30fb3124a3c8d840977e09d44e75f86af",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Compared to patients with secondary hypoadrenalism",
+          "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
+        }
+      ]
+    },
+    "question/mcq-209b10c7263cda6a6bb20bab/option/2@2e0de2cf8a4125d3d1872372971df2da0f6b55603316745c385d5abc6889c81c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Parathyroid surgery should be considered in",
+      "sha256": "970e303c1463c121efe90c512b84f35651596f22d044eb0c3e61347e63995097"
+    },
+    "question/mcq-bbadbe9e5282d5e1d70af0eb/option/3@37fe3f8431665c842988e6b611c69d7de7c31771aacd1dbd72640b57e8a3018e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "In severe glucocorticoid deficiency patients may",
+      "sha256": "4a8b699a85bcabe9d150e153c303e1e8689d29cf205cfa69c48a6a8768114204",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1531",
+          "firstSix": "Compared to patients with secondary hypoadrenalism",
+          "sha256": "de847d09508c1b77fd91c679871224114b45ee7239f0a6aebb7340f0bf52868a"
+        }
+      ]
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/2@069c1610c316f31ab5b1967aacac1389836733e3a0eb32f17e841067a606828b": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "question/mcq-627a25576cfb7fded20f9fec/option/1@c2d6ca4d8bc84b71e1b02230fc05e265251d1ec3fe9fcb39badf0cdc9695457f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Vitamin D deficiency is defined by",
+      "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+    },
+    "question/mcq-76624b03e2c62f9093ab0142/opening@9eb8f16b56c7553384a3dbb7f48ff14ea5a7b7739aa9e5b7390869920d5057d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1531",
+      "firstSix": "In a properly executed corticotropin Cosyntropin",
+      "sha256": "c91ae1e478cc376e922ae7e3dbab3286abbdfb0aa11ecec82d8e8666ea25ef7c"
+    },
+    "question/mcq-627a25576cfb7fded20f9fec/option/3@fd5cc25f4c51790f7a6a0cd4dfd79b7b3ec8c71be94d3c363419c78c07365633": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "Hypocalcemia 4 Patients with creatinine clearance",
+      "sha256": "ed78642842a0847b08acba5d7c0e5782658c538735ce92d4c37e5c6dd1cfcc76"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/2@0df1fcff7d5a0dc8d82552ed9c31b8837b2bfa5962fa126ba356bd8a9c21bca7": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Summary of Recommendations",
+      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+      "sha256": "a0759a7b6e200c88b78cfc1ac3b2c2bc895e95ed639e033f3c7892662ff13b45",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2163",
+          "firstSix": "INFERIOR VENA CAVA FILTERS The two",
+          "sha256": "4cdca3aed4cf9644bf6b98e3b3ef640a6b90c560e0ea5590242b609022924467"
+        }
+      ]
+    },
+    "study/97s/sentence/e9a77433f2242b2f5983@e9a77433f2242b2f5983576f0b8080967cc481580881e66b11744241bdcc03ab": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Regarding the criteria of benign adrenal",
+      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/trap@a1c8a811eda12f2e2af0463a02422200be3adc40030324f72f1fbc3a7bb87731": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Alkaline phosphatase may be normal or",
+      "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/trap@5a16a6863ec793ebd74e387393f2ea0579577f2bed0696e9454c75d1f3ca16b0": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Therefore timely therapy is essential and",
+      "sha256": "a6f6d3e91fb2ddf15d0cceadf6dee1d3aba41b098bf62c9e53d750876bb52f99"
+    },
+    "question/mcq-d0fbd7b7469793665d39657d/trap@85d791dc0f9f18f53f24364a26dace3bfb4ea73e90ae7769067ddae9af7b8215": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "question/mcq-bbadbe9e5282d5e1d70af0eb/trap@000a94570e36aae48c643f0677a2c5cf2b2023ff314bd5a541301dde06952858": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1549",
+      "firstSix": "This presentation has been referred to",
+      "sha256": "6cc5507b10a2fcb8ea6d39e90894551dfe920b4304149d7c480b0200768e7b6d"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/trap@900e800db6ddb790366fa47d5fab0348f06106b46cee543cc1db9f7618839580": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "TABLE 97-12 CAUSES OF INCREASED SERUM",
+      "sha256": "32268f0163234a55ce32c820c0cce246d3175cfca89fbdd57c098fa198769acb"
+    },
+    "question/mcq-f37f1403dad31e7fe082843a/trap@77cded77573c09b642d968922491831a52ef3fc4d70055cf10162adefe6b8e4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Typically plain radiographs eg Figures 97-2",
+      "sha256": "19e0e4d26096b233a5f05dcd7b38d4f9c573a63fc0f01c3c7dfc34bc5595c4b7"
+    },
+    "question/mcq-0dd3353be9d7e981544cb1cf/trap@44766ae1fafb1652b97c0bd065478bd3da2e18af904e6130e926ffee9ea30000": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1530",
+      "firstSix": "Daily dosages of prednisone as low",
+      "sha256": "d3f1279fdef3185509daf3a08d953b6c35477462dace6b218eda3ecce7da3bf4"
+    },
+    "question/mcq-d0fbd7b7469793665d39657d/option/0@abd1ec223554d4b088a2984a2ea8056a6d5e556a3d6512d7cf92705168abcd89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "TABLE 97-9 PTH-DEPENDENT AND PTH-INDEPENDENT CAUSES",
+      "sha256": "0dec9ffde607f9453e103a124add801e016ea01660dd0173b0ba46056cc5462a",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1538",
+          "firstSix": "cancer 1 25 OH vitamin D-dependent",
+          "sha256": "df5cb3121fdf167b468324d5a4345b48b96feba7bace5506d516afcdc66f1ebe"
+        }
+      ]
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/3@716b2f2f27e63956e5d0caca628b45ca3b89b091e69da2c47b0a3e38d935b93d": {
+      "source": "guidelines/Israel-2025-Forteo-teriparatide-physician-leaflet-Rishum01_20_22734425.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "X FORTPN F 08 Page 1",
+      "sha256": "e5e7f111a9cb3afbc013285a472d7b5a92987c4ff3ecdf1b4b9a40a778c5135f"
+    },
+    "question/mcq-f37f1403dad31e7fe082843a/option/2@27f1afa8b1cfd976a13dfb57807cc42667f5db66286734695f0ff3557a35f5f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Before administering zoledronic acid patients should",
+      "sha256": "a9eb152d82d8ad0bc6fdcd490c5d3ce9ff10c48b553413cc1433b3d659cb530c"
+    },
+    "study/97s/row/b3d0473f8753ce9407f3@8d9107f131a73348587ba3a099c00c1540192585decf9b82427f85a2685d30ac": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+      "sha256": "ff8b0461c24743086cfeb29d5785f32faf357018112171fe3d951c7783dd3267"
+    },
+    "study/97s/sentence/c28cd9758addd37c2a84@c28cd9758addd37c2a84bc702193cc930b481ca9d8623e6872642216246924ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "Vitamin D deficiency is defined by",
+      "sha256": "cac09733e5b61d837368659ab8c0ed1c7b846af4493c7ec1ef822d1860a89f28"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/0@9507e84c7cc697282cffd4b43aa91ee396c2ee347baea18c9e61f18150c8403e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2314",
+      "firstSix": "In cases of massive transfusion platelets",
+      "sha256": "8d569c39f8ce24262a16add1763cbe9ea1ed77c3f1ac13b2f31387efcedaf910"
+    },
+    "question/mcq-209b10c7263cda6a6bb20bab/option/3@bada07184e608110d41c48e2e19666fc050112cbe0af10c9dde2eb620954aa2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Radiographic nephrolithiasis or nephrocalcinosis by x-ray",
+      "sha256": "da30441d925276093140c45e2dce4557d3dbdc9cacf083c88c35d28b15e4f5f7"
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/0@4c1c9bea29ea32a3d9e6cc4b54a2f79d7b1fba8e2432f0225e9bbc098cef4371": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "The corrected total calcium preferred vs",
+      "sha256": "0eef4da01063ad0a027f11a442c10ebde95084511dbf8621582b6c505430d148"
+    },
+    "study/97s/sentence/c9af84815aebc00fdb49@c9af84815aebc00fdb491f5fc24fed037cc3db8a1e58d18b79594b867e1932a5": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
+    },
+    "study/97s/sentence/0255ac6eb0fd5b687c1e@0255ac6eb0fd5b687c1ecc10c52e437966514a60dcc0e1129701c7bdd08f850f": {
+      "source": "guidelines/PubMed-38828931-Demay-2024-ES-vitamin-D-prevention-guideline-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "No clinical trial evidence was found",
+      "sha256": "5a9f7d7aca86235d2bc05f5253fba146a81b77a5db8f53a30358c9f668519a14"
+    },
+    "study/97s/sentence/f4797218fb8b473eaad1@f4797218fb8b473eaad18026b85b1dff2020efcb57a944854e341dd62c314a6c": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Moderate and major stress If the",
+      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+    },
+    "study/97s/sentence/0efc1b332b15da27f8ad@0efc1b332b15da27f8ad5a53fd007b9e079244428435b245ecd951c6cdc8c3e9": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "In patients using other glucocorticoid formulations",
+          "sha256": "1b9d9a6466218d07c9b7d89a4bcc5b796c51f198dfa0be5c95f59b70703109e5"
+        }
+      ]
+    },
+    "study/97s/row/b3d0473f8753ce9407f3@451f8aadf1e8140d2009055af3935bebcb6a54e5e07751ad971660db1ea87a9d": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117"
+    },
+    "study/97s/row/3812decbb1b159e1ae43@dad09a66c03d8fe5cae9b528f2b4a6333c7d3ad0ddc37bb4136b0259d0ca0b0e": {
+      "source": "guidelines/PMC10475962-2023-EndocrinolMetab-adrenal-incidentaloma-guideline-updates-review-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Regarding the criteria of benign adrenal",
+      "sha256": "e31241389aa0e8961c9d01343022a07ba18cc049597e8ac3baee2f6b579e448e"
+    },
+    "study/97s/row/b3f9ffda018102285323@27bec8926d5d97aed09a1a2d437c0cd45f27ddccfb13acf85045c31014fee318": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "The recommended stress dose of hydrocortisone",
+      "sha256": "b61d437859abec6f2c4a6a163b196776cc6f6a71afab4e263eb3ac7eb354313b"
+    },
+    "question/mcq-08dd12ad61563ba7bebbc2c6/option/3@c62ed7f8133722567b86734f9fb2bdaa85bc40c6c3549c220904289fe0e3dcb9": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "With vitamin D or 1 25",
+      "sha256": "58e2068b364e7ffac17bd2a82fe99995824e7f451ecf6acbb8367321c6996830"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/0@3625522bd27dc2bcf0a9ba39f3cca439a738ea5942bbfad12ddabdd396d80756": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1541",
+      "firstSix": "Constant aching bone pain due to",
+      "sha256": "24332a82942262690068549264daae14d87f5aff448fbd17066e6f4de950395e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1542",
+          "firstSix": "The bisphosphonate zoledronic acid 5 mg",
+          "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
+        }
+      ]
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/2@8e600fed09f528a802afcb8726e98ea005c4dea2000fd22fe1320f8a4ca54cb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1419",
+      "firstSix": "Palliative Radiation and Systemic Radioisotopes Palliative",
+      "sha256": "c30b3de9854fad3a2ab63de40fee9d8aaabe0d018d9d358d1fbe44e3c80be067"
+    },
+    "question/mcq-08dd12ad61563ba7bebbc2c6/option/3@7438043f0524c059e946ea3d511b1f069354d8668b80f76043323727e89dcf16": {
+      "source": "Harrison 22e",
+      "locator": "p. 3272",
+      "firstSix": "The renal actions of PTH are",
+      "sha256": "d62d4081f1bc2234be59bd99c70eda72fa36a3c6e2c24e0776b574883a87b4f4"
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/0@b45750c1c4c76bec5e832cceec820cf71b99e3bf464fc2cf7f26da828310ceaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2314",
+      "firstSix": "In patients with hypovolemic shock due",
+      "sha256": "911b48b29ab1ba5298cb44606e55394dfc593c4b805b0e258086823b03dc4ebd",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2314",
+          "firstSix": "In cases of massive transfusion platelets",
+          "sha256": "8d569c39f8ce24262a16add1763cbe9ea1ed77c3f1ac13b2f31387efcedaf910"
+        }
+      ]
+    },
+    "question/mcq-08dd12ad61563ba7bebbc2c6/option/2@d790d5bfc32471c09b206853376720288208936b1843f0528d69e721ee641ebe": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "With vitamin D or 1 25",
+      "sha256": "58e2068b364e7ffac17bd2a82fe99995824e7f451ecf6acbb8367321c6996830"
+    },
+    "question/mcq-0dd3353be9d7e981544cb1cf/current-practice@210c8338a5a439e41288a06695b1d26271341e78aeb801d771f24836597449b5": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Continue for 2-5 days until well.Minor",
+          "sha256": "c7cd233abca8905583580d78d1c52e8bb37aca8efb9854d2f81b65514b755548"
+        }
+      ]
+    },
+    "question/mcq-d7379922f12176eafcb6759f/option/1@194b2e638a63c70c641c7c51465bca4813feafa07a9e4bf42bcfe9622f24842a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "The ADA suggests the following glycemic",
+      "sha256": "a3502a4d507c2115314ae3e01f110c1a6ef8a37f47c5fc6640e03527644a9f33"
+    },
+    "study/97s/row/b3d0473f8753ce9407f3@a84e079d8f67d7bd9f5e7376ac53df53348a22b4cc604eba9ee8f9b5650473f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/2@ba0d3651e1e4307045cb66f0340817c2ac641ef3fdbc08068b353a0ce706ad90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
+    },
+    "question/mcq-3582ecfafbe5296673bbc430/option/1@31de9bf120dd8ad38aefd2be88c46130f9d5136bb441df68584e7a8a841d76ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
+    "question/mcq-9847ea09b7d02aa1a2bf02b1/option/1@8451db20c2fae03ba8b8a6b797e63d99396e5233fc012d95d4a92e6614644808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In patients who develop a confirmed",
+      "sha256": "1c0c86fad3db86b00f8dc8717218e722f624b418271589a4f5928eb5fde8ed03"
+    },
+    "question/mcq-acbd6d2ca63d3e3f315e7085/option/1@242a4880842baf52c8e5ef9d50c51eb50d8a466ed503b08e767fec92ea3cf114": {
+      "source": "Harrison 22e",
+      "locator": "p. 2320",
+      "firstSix": "Consequently in patients with suspected or",
+      "sha256": "0675ec7cdec22b535db907a5706fce14ea41dcd4501f4d80825e0ffcf1bbd0fe"
+    },
+    "question/mcq-40e7722f21580588c14c15d0/option/3@a7dcce67ef7cba8dc96e7514265c3b56f1cb41cef47448e80d5fe97727911fdd": {
+      "source": "guidelines/Israel-2025-Forteo-teriparatide-physician-leaflet-Rishum01_20_22734425.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid FORTEO use in patients with",
+      "sha256": "969ef3ded7ab13db1b271f13641f24bf852c241395df0ddf252c8e746e8c9d35",
+      "also": [
+        {
+          "source": "guidelines/Israel-2025-Forteo-teriparatide-physician-leaflet-Rishum01_20_22734425.pdf",
+          "locator": "PDF p. 2",
+          "firstSix": "Metabolic bone diseases other than osteoporosis",
+          "sha256": "3fcbe3941f96730fac2aa06c20818c770a53e4f4abbd32baa9608886fd118b9c"
+        }
+      ]
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/0@54e2fdeba78c65429a44d8895d415725a1cb1e7a2e363a6b91ac379985224159": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "question/mcq-f37f1403dad31e7fe082843a/option/2@32be2e109edbbd01593d903fab355da9d3d01460f0d68cd1cbfa79ca1527eb63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1541",
+      "firstSix": "In patients with a high burden",
+      "sha256": "8c5363a05052f6b5151dbb62446ad5d9e331b657705274131236bef4d3dbd5be"
+    },
+    "question/mcq-cb73469390fa7cb9497edd22/option/2@3538934e595dbad2517667f3dad70fd160713e690bec5d770346de9b0e86a18f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1526",
+      "firstSix": "It is essential that patients with",
+      "sha256": "5fe74b17d7d2551cdf10109202eceec51d9a89c37b6bc65dd32aa891b611d178",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Good clinical practice Figure 3.Management of",
+          "sha256": "05a442f05bec8ad98c336dbed342a8a2a539d028baf3f8ed34a1a89f4a95437b"
+        }
+      ]
+    },
+    "question/mcq-627a25576cfb7fded20f9fec/option/3@dfbb98cb4538b65cda83eecc92a1d247b28cc59a8557068acd9700685a7b4898": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "These patients should be referred to",
+      "sha256": "78fc7bd9962ba61c2ef2ac4128b69578c1e750f71b59d368864068305a91254f"
+    },
+    "study/97s/sentence/5503ae64aacbb0a3070d@5503ae64aacbb0a3070d25812dfee448aaa0d84cde10bceaf159c37090937660": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "Short-term administration of stress dosages of",
+      "sha256": "1a656e673ff57fad23df071508aad0978428b78a5b43f785225eb9d40be0c6e5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The management of sick days is",
+          "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+        }
+      ]
+    },
+    "question/mcq-209b10c7263cda6a6bb20bab/option/3@ed0e1fdc61724099adc44db33f0246e8573193607c3f34d9caabc3418e75b0c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "Treatment Management of older patients with",
+      "sha256": "a27166e9afbb15517e63452cd01f16cb84b1f68adc9880faa62b55c8956a1587"
+    },
+    "study/97s/row/b3f9ffda018102285323@8266e4b82d1009c5eec1dc7d1a355a63acc11d2c06b68d09441eb643a9d573d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The patient should take 100 mg",
+      "sha256": "1ee7b03b49ba4892fa2f2c0b04122b842d1b4fea49d93182e958adb03be8f2e9"
+    },
+    "question/mcq-76624b03e2c62f9093ab0142/opening@0df6cb40bd5c528ee9b3d79cc7ce49feb52f41885db459a671177fa1128a00e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The geriatrician should also reinforce the",
+      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b",
+      "conversions": [
+        {
+          "from": "101.5 °F",
+          "to": "38.6 °C"
         }
       ]
     }
@@ -526490,8 +526850,8 @@
       "change": "2f154fb0ed4d96e344e2093be09f048b75e235a08cdb7e0ba4e8eff3f3062857"
     },
     "question/mcq-02df4347afa815f96ffd12a0": {
-      "issue": "lost-facts-2612/mcq-02df4347afa815f96ffd12a0",
-      "change": "037f5ab90049254e70798606e415477b30f34dddb56b842313c1bbd81837b80b"
+      "issue": "t9-2712/s97/mcq-02df4347afa815f96ffd12a0",
+      "change": "b2adeeb4c7e5ca1e8e84c4dd6ba0e8bde6c79ee46750f0b7acf227039b37b1d9"
     },
     "question/mcq-02e3654d2d0a63b1ea1c432f": {
       "change": "86ed232216f33c6f2bb3eb1707b6e0e44e8b93829d59230b5c1e9e50a06877c3",
@@ -527198,8 +527558,8 @@
       "change": "11f442a74aaea6666a62bc84809576553309eccdb8e37e48c8d90411feca7706"
     },
     "question/mcq-08dd12ad61563ba7bebbc2c6": {
-      "change": "6930a961130ff138b62f4bfc0f9b2df55cb91d98033f34bb40ac5372b8be3f4b",
-      "issue": "explanation-contrast"
+      "issue": "t9-2712/s97/mcq-08dd12ad61563ba7bebbc2c6",
+      "change": "2378771ff4d743816ad2d2a5c42a61064e6c35ab2f6d9c1281d93a0a91a14696"
     },
     "question/mcq-08e57c41fba38974834cfcc7": {
       "issue": "explanation-contrast",
@@ -527774,8 +528134,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-0dd3353be9d7e981544cb1cf": {
-      "issue": "lost-facts-2612/mcq-0dd3353be9d7e981544cb1cf",
-      "change": "dbd808cad184c10e9074a20a21e87fa3bb174ff5e1d37687f2b3e69da7769017"
+      "issue": "t9-2712/s97/mcq-0dd3353be9d7e981544cb1cf",
+      "change": "9b2acf1a86b8f28c4266bd2f46ffbe58afa2876da379c746a31a7a4b7b28778c"
     },
     "question/mcq-0de6708ff9a20447ed9eb748": {
       "issue": "parked-unchecked-16.12.2026",
@@ -529746,8 +530106,8 @@
       "change": "591bcdf5b9ec146ed85d8171bca6c701f2aa8c287b7ad632ab848a57237e2011"
     },
     "question/mcq-209b10c7263cda6a6bb20bab": {
-      "change": "f37b1ee8f808257cf157bc2bb7d20e00a9cdcf5394bee0480c141b7a0be11a4c",
-      "issue": "explanation-contrast"
+      "issue": "t9-2712/s97/mcq-209b10c7263cda6a6bb20bab",
+      "change": "1ef66e67af37b225ff679395fd7f1fa86c3210978942de37fe1455ebb594b259"
     },
     "question/mcq-20a1c94987a2ae69e6f88bcc": {
       "issue": "lost-facts-2612/mcq-20a1c94987a2ae69e6f88bcc",
@@ -531702,8 +532062,8 @@
       "change": "6ee55728313770f038d79649a4b9d3b75fc16e7d69e16f9a4a71e44d8dd92947"
     },
     "question/mcq-3250b9949f7af985908c21ac": {
-      "issue": "lost-facts-2612/mcq-3250b9949f7af985908c21ac",
-      "change": "ef848f4dd3782feff7d36db086c2162ca8f4280196e4568a3cbb4898f253668e"
+      "issue": "t9-2712/s97/mcq-3250b9949f7af985908c21ac",
+      "change": "4c54189b3afa6b7bd585bddbc606c30ef7f23a265c704b3e2e7fb303b657e181"
     },
     "question/mcq-3250fb29aa354afe8da672ef": {
       "issue": "explanation-contrast",
@@ -532082,8 +532442,8 @@
       "change": "d925890614f182088b8b023ddb4f506f2d4f9fe79840660b1868eb1004d8b8d6"
     },
     "question/mcq-3582ecfafbe5296673bbc430": {
-      "change": "65de52ec5e4e0fe71f003810f54b14cacebc370caca0f93b4354459b8217ac2d",
-      "issue": "explanation-contrast"
+      "issue": "t9-2712/s97/mcq-3582ecfafbe5296673bbc430",
+      "change": "4f6cbb70e04f46a300867275e935a25040bf03b5be9d76b3b28d3ab4f4b9211d"
     },
     "question/mcq-358f3f7006781ebbd15645d8": {
       "issue": "explanation-contrast",
@@ -533250,8 +533610,8 @@
       "change": "08d9e3fe6f791b947bd62245eff5d7bcde5948f59c5c15318552250d64fa5f22"
     },
     "question/mcq-40e7722f21580588c14c15d0": {
-      "issue": "explanation-contrast",
-      "change": "4d3cc5b61f4079d73c56f3fe6cedec69ea3c8e36689d1b977c30b848b5236fa7"
+      "issue": "t9-2712/s97/mcq-40e7722f21580588c14c15d0",
+      "change": "38b5fc90ec478e4f7a5e82302fc7551f1b5453ca42f782bbcb90fbebe9c9f5b4"
     },
     "question/mcq-40ff6bb056ecd5220da57296": {
       "issue": "lost-facts-2612/mcq-40ff6bb056ecd5220da57296",
@@ -537018,8 +537378,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-627a25576cfb7fded20f9fec": {
-      "change": "50b180e5557dac1f9746b4453f1fc28104937615118c1b4357624b0ec171090e",
-      "issue": "explanation-contrast"
+      "issue": "t9-2712/s97/mcq-627a25576cfb7fded20f9fec",
+      "change": "653d660cb75f1431194f61031d55a4be2535b1fe4c1a71a6f63fb727ebe3ed50"
     },
     "question/mcq-627ff19f2b46bf76ced241ee": {
       "issue": "t1-2612/s99/mcq-627ff19f2b46bf76ced241ee",
@@ -539174,8 +539534,8 @@
       "change": "d05bc72e4c8f451bae1d488741e72c618c1258219c993ab4e31c9a091da7315c"
     },
     "question/mcq-76624b03e2c62f9093ab0142": {
-      "issue": "lost-facts-2612/mcq-76624b03e2c62f9093ab0142",
-      "change": "cab8508bacfd279d91144f090256079f4ddd6c1c6aa3cb5c693184ea246cb27d"
+      "issue": "t9-2712/s97/mcq-76624b03e2c62f9093ab0142",
+      "change": "28a67e6676eacc82efb3ced7361c1c3c8a62157bd981a6d418e5493887e7cc43"
     },
     "question/mcq-766aecb1c1359ae07b51af4b": {
       "issue": "lost-facts-2612/mcq-766aecb1c1359ae07b51af4b",
@@ -542850,8 +543210,8 @@
       "change": "d33121945806681c2fe63a1c17406fff015265d0512917a22366b2f3f0d1a6ff"
     },
     "question/mcq-9847ea09b7d02aa1a2bf02b1": {
-      "issue": "lost-facts-2612/mcq-9847ea09b7d02aa1a2bf02b1",
-      "change": "6bbcb66e3c90c362fc050bdd498c9a5b8db15a55e8368ad10b1fe464943f6bc7"
+      "issue": "t9-2712/s97/mcq-9847ea09b7d02aa1a2bf02b1",
+      "change": "2592ceac1a35f71fb2a715a1a34138c4a0ea4a824d5c27970072467c35121b26"
     },
     "question/mcq-984f0179b0c73b772c9fc507": {
       "issue": "explanation-contrast",
@@ -544954,8 +545314,8 @@
       "change": "190f470e692326f80be27ed607e8f4ecfa9273e31718b6cf5a8eb3764dde57cf"
     },
     "question/mcq-acbd6d2ca63d3e3f315e7085": {
-      "issue": "explanation-contrast",
-      "change": "6b8edae47f0af06c32773180856f9c19c780b171c74fc77b5a6256b3c6aa17a7"
+      "issue": "t9-2712/s97/mcq-acbd6d2ca63d3e3f315e7085",
+      "change": "5115e640900b92f8c677387cdff9651253e44d981f27fb78dce1d4d0e86bf903"
     },
     "question/mcq-acc28715733fa06a4dfd612c": {
       "issue": "explanation-contrast",
@@ -546506,8 +546866,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-bbadbe9e5282d5e1d70af0eb": {
-      "issue": "explanation-contrast",
-      "change": "8ea92437b1f3b83cf3c524a95f25d11d42a50b8cfa3e84b06be51f7e3f606341"
+      "issue": "t9-2712/s97/mcq-bbadbe9e5282d5e1d70af0eb",
+      "change": "39cddf3012bc2ca9bcc33e384615b02dde3db5cad9bc78aef18f40464ebac359"
     },
     "question/mcq-bbb490eb2074a0141f5a365c": {
       "issue": "explanation-contrast",
@@ -548118,8 +548478,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-cb73469390fa7cb9497edd22": {
-      "change": "d9c85ed0b8ba72e58283e5cf6ae293d01fc35f1ba82efdb9e417f0256ccac6bd",
-      "issue": "explanation-contrast"
+      "issue": "t9-2712/s97/mcq-cb73469390fa7cb9497edd22",
+      "change": "7560acbd5b1f1ddf8c65397e3de392b112e599c665f8787182d3743931d1e989"
     },
     "question/mcq-cb776c27783aeeca963cad68": {
       "issue": "lost-facts-2612/mcq-cb776c27783aeeca963cad68",
@@ -548698,8 +549058,8 @@
       "change": "80f4349728eec38c6761bac9ec837b61fdc12f00856cde66fb061ba1fa15fa4f"
     },
     "question/mcq-d0fbd7b7469793665d39657d": {
-      "issue": "lost-facts-2612/mcq-d0fbd7b7469793665d39657d",
-      "change": "4f79cb364868ab944184f2b161ee9f7fef6ce23e693ae8f1516831300c929878"
+      "issue": "t9-2712/s97/mcq-d0fbd7b7469793665d39657d",
+      "change": "12020237ef73fc257b6104dcd3d39685ae3ff5224842923f6608e369d5785016"
     },
     "question/mcq-d11f7e393abeddb0c2efe855": {
       "issue": "exam-2412/mcq-d11f7e393abeddb0c2efe855",
@@ -549294,8 +549654,8 @@
       "change": "5fb155bd56dfdbe7a47ad3d952b8f04895b1d346db4a9bdef04051a298317bc8"
     },
     "question/mcq-d7379922f12176eafcb6759f": {
-      "issue": "official-explanation",
-      "change": "6b918338c3461f5ed1edcc5225d20dc05c51b6508101c48e16ccf98c8a62466a"
+      "issue": "t9-2712/s97/mcq-d7379922f12176eafcb6759f",
+      "change": "69e4f5efb7a755e68180a9c9374d7fff55fd075c1c8ab5e04786b0cca9c62085"
     },
     "question/mcq-d7515d83f63918dcf066a658": {
       "issue": "parked-unchecked-16.12.2026",
@@ -549818,8 +550178,8 @@
       "change": "43d46fc142e5b51f36cd2bc84f3d6853322d688e1218c169b305ace4d207d789"
     },
     "question/mcq-dc030cfc2464c9142e0153ae": {
-      "issue": "lost-facts-2612/mcq-dc030cfc2464c9142e0153ae",
-      "change": "ab5b7a36e41b0600f8466201c91c1ca5b52c5539fd3f96ea0ef1843b175fa8c4"
+      "issue": "t9-2712/s97/mcq-dc030cfc2464c9142e0153ae",
+      "change": "39e3320decf0e46153752df8b735ed671b91874f66e14adde3e64649777f87ab"
     },
     "question/mcq-dc034cba2bb5ba38b87ef87c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -552478,8 +552838,8 @@
       "change": "7e18b16c37e186782525eaf2554b776f5652182ab82d10fe49cb9cb90fcdccee"
     },
     "question/mcq-f37f1403dad31e7fe082843a": {
-      "issue": "explanation-contrast",
-      "change": "b913fd31e12bc4f39f2f98a9d11197177cf02112a31a6f7fbe5ac89a7d1871f5"
+      "issue": "t9-2712/s97/mcq-f37f1403dad31e7fe082843a",
+      "change": "352623383159d82a68958ba1b62cf28d12492c59c44d2545559f33ac0b2ed119"
     },
     "question/mcq-f381cc18b90f83e0b0d1a0ac": {
       "issue": "t3-2612/s68/mcq-f381cc18b90f83e0b0d1a0ac",
@@ -560170,8 +560530,8 @@
       "change": "434f77c2b06c8325edfc27091fd15cf90744fce5f6f84a3d73871fb32e9d7078"
     },
     "study/97s": {
-      "issue": "law-2612/s97/97s",
-      "change": "f941860dbedb25044b52a2364bdc208140be8696b686159940955c2be80b7cb6"
+      "issue": "t9-2712/s97/97s",
+      "change": "1814aaa11866178dc3126c23b24f449a94b2f1d2d3a1c28b58079e64caf2007e"
     },
     "study/98s": {
       "issue": "law-2612/s98/98s",
