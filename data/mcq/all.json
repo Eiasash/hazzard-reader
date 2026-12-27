@@ -6573,7 +6573,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Assess her for a left ventricular assist device. In selected patients with advanced heart failure it can improve quality of life and prolong survival.**\n\n**א. השתלת לב.** Many transplant centers use upper age limits around 70 to 75 years. At 73, her eligibility depends on the center and her other illnesses.\n**ב. מכשיר תומך בחדר שמאל Left ventricular assisted device.** A pump can provide long-term support even when transplantation is not planned.\n**ג. הזלפת תכשירים אינוטרופיים כגון DOBUTAMINE או MILRINONE.** Continuous dobutamine or milrinone may ease refractory symptoms. A survival benefit is unproven.\n**ד. אין מה שיכול לשפר את מצבה, יש להעבירה לטיפול פליאטיבי בלבד.** Discuss her goals and palliative needs alongside assessment for advanced treatment. Repeated admissions alone do not preclude benefit.\n\nTrap: In June 2025 the same decision favored assessment for a left ventricular assist device even after intensive drug treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190. June 2025 subspecialty paper, Q92, PDF p. 27 and final key p. 3.",
+    "explanation": "**Assess her for a left ventricular assist device. In selected patients with advanced heart failure it can improve quality of life and prolong survival.**\n\n**א. השתלת לב.** Most transplant centers exclude patients older than 70 to 75 years, and she is 73. Good results after 65 come from carefully selected patients, and she has diabetes and disease of the leg and kidney arteries.\n**ב. מכשיר תומך בחדר שמאל Left ventricular assisted device.** A pump can provide long-term support even when transplantation is not planned.\n**ג. הזלפת תכשירים אינוטרופיים כגון DOBUTAMINE או MILRINONE.** Continuous dobutamine or milrinone may ease refractory symptoms. A survival benefit is unproven.\n**ד. אין מה שיכול לשפר את מצבה, יש להעבירה לטיפול פליאטיבי בלבד.** Discuss her goals and palliative needs alongside assessment for advanced treatment. Repeated admissions alone do not preclude benefit.\n\nTrap: It is tempting to choose the dobutamine or milrinone infusion, because it may make her feel better. The question also asks for a longer life, which the infusion has not been shown to give.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190.",
     "ref": "Hazzard 7e · p. 1202",
     "images": [],
     "topic": 18,
@@ -6596,7 +6596,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". השתלת לב.** Many transplant centers use upper age limits around 70 to 75 years. At 73, her eligibility depends on the center and her other illnesses."
+          "body": ". השתלת לב.** Most transplant centers exclude patients older than 70 to 75 years, and she is 73. Good results after 65 come from carefully selected patients, and she has diabetes and disease of the leg and kidney arteries."
         }
       ],
       [
@@ -6646,7 +6646,7 @@
         ]
       },
       {
-        "text": "\nTrap: In June 2025 the same decision favored assessment for a left ventricular assist device even after intensive drug treatment.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190. June 2025 subspecialty paper, Q92, PDF p. 27 and final key p. 3."
+        "text": "\nTrap: It is tempting to choose the dobutamine or milrinone infusion, because it may make her feel better. The question also asks for a longer life, which the infusion has not been shown to give.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190."
       }
     ]
   },
@@ -151326,7 +151326,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Empagliflozin reduces heart failure admissions in symptomatic disease with preserved ejection fraction. Diabetes is not required for benefit.**\n\n**A. Sacubitril–valsartan.** A possible benefit in women is relevant, but the evidence across preserved ejection fractions is less consistent.\n**B. Daily empagliflozin.** The trial benefit was driven mainly by fewer heart failure admissions, directly addressing her recent course.\n**C. Metoprolol succinate.** The benefits established in systolic failure do not extend reliably to ejection fractions of at least 50%.\n**D. Low-dose digoxin.** Its limited role in this phenotype is primarily additional rate control for atrial fibrillation, whereas she is in sinus rhythm.\n\nTrap: When comparing the evidence with sacubitril-valsartan, separate admissions from mortality. The relevant trial reduced heart failure admissions without reducing cardiovascular death.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65.",
+    "explanation": "**Empagliflozin reduces heart failure admissions in symptomatic disease with preserved ejection fraction. Diabetes is not required for benefit.**\n\n**A. Sacubitril–valsartan.** A possible benefit in women is relevant, but the evidence across preserved ejection fractions is less consistent.\n**B. Daily empagliflozin.** The trial benefit was driven mainly by fewer heart failure admissions, directly addressing her recent course.\n**C. Metoprolol succinate.** The benefits established in systolic failure do not extend reliably to ejection fractions of at least 50%.\n**D. Low-dose digoxin.** Its limited role in this phenotype is primarily additional rate control for atrial fibrillation, whereas she is in sinus rhythm.\n\nTrap: It is tempting to add sacubitril-valsartan, because it is a first choice when the ejection fraction is reduced. With a preserved ejection fraction it did not significantly lower heart failure admissions and cardiovascular deaths, counted together. Empagliflozin did, through fewer admissions, without a significant fall in cardiovascular deaths alone.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1180, 1187–1188 and Heidenreich et al., Circulation 2022, PDF pp. 55–56, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65.",
     "ref": "Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65",
     "images": [],
     "topic": 18,
@@ -151397,7 +151397,7 @@
         ]
       },
       {
-        "text": "\nTrap: When comparing the evidence with sacubitril-valsartan, separate admissions from mortality. The relevant trial reduced heart failure admissions without reducing cardiovascular death.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65."
+        "text": "\nTrap: It is tempting to add sacubitril-valsartan, because it is a first choice when the ejection fraction is reduced. With a preserved ejection fraction it did not significantly lower heart failure admissions and cardiovascular deaths, counted together. Empagliflozin did, through fewer admissions, without a significant fall in cardiovascular deaths alone.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1180, 1187–1188 and Heidenreich et al., Circulation 2022, PDF pp. 55–56, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65."
       }
     ],
     "content_changed": true,
@@ -152080,7 +152080,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Add patiromer to lower the persistently high potassium. A binder may allow continued lisinopril when she is clinically stable and benefits from it.**\n\n**A. Intravenous insulin with glucose.** Intravenous insulin with glucose rapidly shifts potassium into cells during a hyperkalemic emergency.\n**B. Spironolactone.** Potassium should be below 5.0 mEq/L before starting spironolactone. Her repeated value of 5.7 is too high.\n**C. Dapagliflozin.** Dapagliflozin has heart failure benefits but is not the treatment for her current potassium elevation.\n**D. Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as NSAIDs, then repeat potassium promptly.\n\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Lisinopril goes on unless creatinine rises by more than 30% within 4 weeks, and hers has not.\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41.",
+    "explanation": "**Add patiromer to lower the persistently high potassium. A binder may allow continued lisinopril when she is clinically stable and benefits from it.**\n\n**A. Intravenous insulin with glucose.** Intravenous insulin with glucose rapidly shifts potassium into cells during a hyperkalemic emergency.\n**B. Spironolactone.** Potassium should be below 5.0 mEq/L before starting spironolactone. Her repeated value of 5.7 is too high.\n**C. Dapagliflozin.** Dapagliflozin has heart failure benefits but is not the treatment for her current potassium elevation.\n**D. Patiromer.** Patiromer increases potassium removal through the gut. Review diet and medications such as NSAIDs, then repeat potassium promptly.\n\nTrap: It is tempting to give up lisinopril, because creatinine rose as well. Her rise is about 17%, and in heart failure a rise of less than 50% is accepted as long as eGFR stays above 15 mL/min/1.73 m².\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1180, and p. 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41. European Society of Cardiology heart failure guideline, 2026, PDF p. 66.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1179, 1180 and KDIGO chronic kidney disease guideline 2024, PDF pp. 44, 111–112, practice points 3.6.2–3.6.5 and 3.11.2.1",
     "images": [],
     "topic": 18,
@@ -152152,7 +152152,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before replacing lisinopril or adding spironolactone, separate the potassium problem from the creatinine change. Lisinopril goes on unless creatinine rises by more than 30% within 4 weeks, and hers has not.\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, pp. 1179–1180, 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41."
+        "text": "\nTrap: It is tempting to give up lisinopril, because creatinine rose as well. Her rise is about 17%, and in heart failure a rise of less than 50% is accepted as long as eGFR stays above 15 mL/min/1.73 m².\n\nKey note: Hazzard advises reducing or stopping an ACE inhibitor when potassium exceeds 5.5 mEq/L. The current kidney guideline instead favors measures that lower potassium, including binders, before the drug is reduced.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1180, and p. 1271. KDIGO chronic kidney disease guideline 2024, practice points 3.6.2–3.6.5. Heidenreich et al., Circulation 2022, PDF pp. 37 and 41. European Society of Cardiology heart failure guideline, 2026, PDF p. 66."
       }
     ],
     "content_changed": true,
@@ -192531,7 +192531,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Carpal tunnel syndrome is the clue to transthyretin cardiac amyloidosis, especially when it affects both wrists. Ask which side was involved.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** An ejection fraction of 40% indicates impaired contraction. It does not identify the underlying cause, and she also has ischemic heart disease.\n**B. היותה אישה.** Wild-type transthyretin amyloidosis is diagnosed more often in men. Her sex does not particularly suggest it.\n**C. CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome, alongside lumbar spinal stenosis or ruptured biceps tendon, is a recognized extracardiac warning sign of transthyretin amyloid deposition.\n**D. חוסר עליה של BNP.** A disproportionately high natriuretic peptide level would raise suspicion. Her result is within the stated normal range.\n\nTrap: The clue may be outside the heart. Ask about lumbar spinal stenosis or a previous biceps tendon rupture as well.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bilateral carpal tunnel syndrome is the characteristic warning sign, and the history does not specify laterality.\n\nReference · European Society of Cardiology heart failure guideline, 2021, PDF p. 88, Table 35. Hazzard 8e, ch. 76, pp. 1174–1175. Harrison 22e, p. 2022.",
+    "explanation": "**Carpal tunnel syndrome is the clue to transthyretin cardiac amyloidosis, especially when it affects both wrists.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** An ejection fraction of 40% indicates impaired contraction. It does not identify the underlying cause, and she also has ischemic heart disease.\n**B. היותה אישה.** Wild-type transthyretin amyloidosis is diagnosed more often in men. Her sex does not particularly suggest it.\n**C. CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome is a warning sign of transthyretin amyloid that lies outside the heart. So are lumbar spinal stenosis and a ruptured biceps tendon.\n**D. חוסר עליה של BNP.** A disproportionately high natriuretic peptide level would raise suspicion. Her result is within the stated normal range.\n\nTrap: It is tempting to look for the clue in the heart tests, but here it is in the background illnesses. Ask about lumbar spinal stenosis or a previous biceps tendon rupture as well.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bilateral carpal tunnel syndrome is the characteristic warning sign, and the history does not specify laterality.\n\nReference · European Society of Cardiology heart failure guideline, 2026, PDF p. 75, Table 20. Hazzard 8e, ch. 76, p. 1175. Harrison 22e, p. 2022.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -192562,7 +192562,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome, alongside lumbar spinal stenosis or ruptured biceps tendon, is a recognized extracardiac warning sign of transthyretin amyloid deposition."
+          "body": ". CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome is a warning sign of transthyretin amyloid that lies outside the heart. So are lumbar spinal stenosis and a ruptured biceps tendon."
         }
       ],
       [
@@ -192575,7 +192575,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Carpal tunnel syndrome is the clue to transthyretin cardiac amyloidosis, especially when it affects both wrists. Ask which side was involved.**\n"
+        "text": "**Carpal tunnel syndrome is the clue to transthyretin cardiac amyloidosis, especially when it affects both wrists.**\n"
       },
       {
         "options": [
@@ -192598,7 +192598,7 @@
         ]
       },
       {
-        "text": "\nTrap: The clue may be outside the heart. Ask about lumbar spinal stenosis or a previous biceps tendon rupture as well.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bilateral carpal tunnel syndrome is the characteristic warning sign, and the history does not specify laterality.\n\nReference · European Society of Cardiology heart failure guideline, 2021, PDF p. 88, Table 35. Hazzard 8e, ch. 76, pp. 1174–1175. Harrison 22e, p. 2022."
+        "text": "\nTrap: It is tempting to look for the clue in the heart tests, but here it is in the background illnesses. Ask about lumbar spinal stenosis or a previous biceps tendon rupture as well.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bilateral carpal tunnel syndrome is the characteristic warning sign, and the history does not specify laterality.\n\nReference · European Society of Cardiology heart failure guideline, 2026, PDF p. 75, Table 20. Hazzard 8e, ch. 76, p. 1175. Harrison 22e, p. 2022."
       }
     ]
   },
@@ -203262,7 +203262,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Influenza vaccination is associated with lower mortality in heart failure. Vaccination is recommended for older patients.**\n\n**A. חיסון נגד שפעת הוכח כמפחית תמותה.** Older adults with heart failure are particularly vulnerable to respiratory viruses, including influenza.\n**B. מעכבי SGLT2 יעילים בהפחתת תמותה בצעירים אך לא בזקנים.** Sodium-glucose cotransporter-2 (SGLT2) inhibitors reduce death and heart failure hospitalization, and their efficacy appears similar above and below age 75, with or without diabetes.\n**C. טיפול במשתנים הוכח כמפחית סימפטומים של גודש ריאתי ובצקות, וכן כמפחית תמותה.** Diuretics are the most effective agents for relieving congestion and edema, but no data suggest a mortality benefit, so the second half of the statement is false.\n**D. חוסמי בטא הוכחו כמונעים אשפוזים, אך יש קונטראינדיקציה יחסית בזקנים.** Beta-blockers are standard therapy in almost all patients with symptomatic reduced ejection fraction, and in a trial of patients 70 or older nebivolol's benefit held even beyond age 85, so age is no contraindication.\n\nTrap: A patient may breathe more easily after a diuretic, but symptom relief by itself does not show a survival benefit.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182.",
+    "explanation": "**Influenza vaccination is associated with lower mortality in heart failure. Vaccination is recommended for older patients.**\n\n**A. חיסון נגד שפעת הוכח כמפחית תמותה.** Vaccination goes with a lower risk of death, and it is effective and safe in older adults with heart failure. They are particularly vulnerable to influenza.\n**B. מעכבי SGLT2 יעילים בהפחתת תמותה בצעירים אך לא בזקנים.** Sodium-glucose cotransporter-2 (SGLT2) inhibitors reduce death and heart failure hospitalization, and their efficacy appears similar above and below age 75, with or without diabetes.\n**C. טיפול במשתנים הוכח כמפחית סימפטומים של גודש ריאתי ובצקות, וכן כמפחית תמותה.** Diuretics are the most effective agents for relieving congestion and edema, but no data suggest a mortality benefit, so the second half of the statement is false.\n**D. חוסמי בטא הוכחו כמונעים אשפוזים, אך יש קונטראינדיקציה יחסית בזקנים.** Beta-blockers are standard therapy in almost all patients with symptomatic reduced ejection fraction, and in a trial of patients 70 or older nebivolol's benefit held even beyond age 85, so age is no contraindication.\n\nTrap: A patient may breathe more easily after a diuretic, but symptom relief by itself does not show a survival benefit.\n\nKey note: The key calls the lower mortality proven, whereas Hazzard describes an association. In a randomized trial, deaths were not fewer overall, only in the periods of peak influenza.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182; Loeb et al., Lancet Glob Health 2022, IVVE trial, abstract, Findings.",
     "ref": "Hazzard 8e · p. 1179-1182",
     "images": [],
     "topic": 18,
@@ -203280,7 +203280,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". חיסון נגד שפעת הוכח כמפחית תמותה.** Older adults with heart failure are particularly vulnerable to respiratory viruses, including influenza."
+          "body": ". חיסון נגד שפעת הוכח כמפחית תמותה.** Vaccination goes with a lower risk of death, and it is effective and safe in older adults with heart failure. They are particularly vulnerable to influenza."
         }
       ],
       [
@@ -203330,7 +203330,7 @@
         ]
       },
       {
-        "text": "\nTrap: A patient may breathe more easily after a diuretic, but symptom relief by itself does not show a survival benefit.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182."
+        "text": "\nTrap: A patient may breathe more easily after a diuretic, but symptom relief by itself does not show a survival benefit.\n\nKey note: The key calls the lower mortality proven, whereas Hazzard describes an association. In a randomized trial, deaths were not fewer overall, only in the periods of peak influenza.\n\nReference · Hazzard 8e, pp. 1176, 1179, 1181–1182; Loeb et al., Lancet Glob Health 2022, IVVE trial, abstract, Findings."
       }
     ]
   },
@@ -209669,7 +209669,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**In heart failure with preserved ejection fraction, empagliflozin lowered the combined endpoint of death or heart-failure hospitalization. Fewer admissions drove the benefit on the combined endpoint, which does not establish a separate mortality benefit.** The hazard ratio was 0.79 with 10 mg once daily, consistent with or without diabetes.\n\n**A. EMPAGLIFLOZIN מוריד אשפוזים ותמותה.** Empagliflozin lowered the composite of death or heart-failure hospitalization with a hazard ratio of 0.79, mainly through a lower risk of admission.\n**B. CANDESRATAN מוריד תמותה אך לא מוריד אשפוזים.** The direction is reversed, because candesartan left mortality unchanged while cutting the risk of heart-failure hospitalization by 16% and total heart-failure admissions by 29%.\n**C. חסמי בטא משפרים פרוגנוזה.** In trials with an ejection fraction of at least 50%, beta-blockers showed no benefit and a nonsignificant increase in all-cause mortality. They improve prognosis in heart failure with reduced ejection fraction, where long-term treatment reduces both total mortality and sudden cardiac death.\n**D. DIGOXIN מוריד אשפוזים ומוריד תמותה.** Digoxin showed no survival benefit, only trends toward fewer heart failure admissions and more admissions for unstable angina. Digoxin is not recommended in this form except as an adjunct for controlling heart rate in patients with atrial fibrillation.\n\nTrap: The candesartan option reverses the trial result. Heart failure admissions fell, while mortality did not change.\n\nKey note: The key credits a reduction in both hospitalization and mortality. The trial showed a combined benefit driven mainly by fewer heart failure admissions, whereas a separate reduction in all-cause mortality was not established.\n\nReference · Hazzard 8e, pp. 1179, 1186–1188, Table 76-11. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results.",
+    "explanation": "**With a preserved ejection fraction, empagliflozin lowered cardiovascular death or heart failure admission, counted together. Most of the benefit was fewer admissions.**\n\n**A. EMPAGLIFLOZIN מוריד אשפוזים ותמותה.** Of these four, only empagliflozin has a clear benefit in this form of heart failure. The hazard ratio was 0.79 with 10 mg once daily, with or without diabetes.\n**B. CANDESRATAN מוריד תמותה אך לא מוריד אשפוזים.** The direction is reversed, because candesartan left mortality unchanged while cutting the risk of heart-failure hospitalization by 16% and total heart-failure admissions by 29%.\n**C. חסמי בטא משפרים פרוגנוזה.** In trials with an ejection fraction of at least 50%, beta-blockers showed no benefit and a nonsignificant increase in all-cause mortality. They improve prognosis in heart failure with reduced ejection fraction, where long-term treatment reduces both total mortality and sudden cardiac death.\n**D. DIGOXIN מוריד אשפוזים ומוריד תמותה.** Digoxin showed no survival benefit, only trends toward fewer heart failure admissions and more admissions for unstable angina. Digoxin is not recommended in this form except as an adjunct for controlling heart rate in patients with atrial fibrillation.\n\nTrap: The candesartan option reverses the trial result. Heart failure admissions fell, while mortality did not change.\n\nKey note: The key credits a reduction in both hospitalization and mortality. The trial showed a combined benefit driven mainly by fewer heart failure admissions, whereas a separate reduction in all-cause mortality was not established.\n\nReference · Hazzard 8e, pp. 1179, 1184–1188, Table 76-11. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results.",
     "ref": "Hazzard 8e · p. 1186-1187",
     "images": [],
     "topic": 18,
@@ -209693,7 +209693,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". EMPAGLIFLOZIN מוריד אשפוזים ותמותה.** Empagliflozin lowered the composite of death or heart-failure hospitalization with a hazard ratio of 0.79, mainly through a lower risk of admission."
+          "body": ". EMPAGLIFLOZIN מוריד אשפוזים ותמותה.** Of these four, only empagliflozin has a clear benefit in this form of heart failure. The hazard ratio was 0.79 with 10 mg once daily, with or without diabetes."
         }
       ],
       [
@@ -209720,7 +209720,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In heart failure with preserved ejection fraction, empagliflozin lowered the combined endpoint of death or heart-failure hospitalization. Fewer admissions drove the benefit on the combined endpoint, which does not establish a separate mortality benefit.** The hazard ratio was 0.79 with 10 mg once daily, consistent with or without diabetes.\n"
+        "text": "**With a preserved ejection fraction, empagliflozin lowered cardiovascular death or heart failure admission, counted together. Most of the benefit was fewer admissions.**\n"
       },
       {
         "options": [
@@ -209743,7 +209743,7 @@
         ]
       },
       {
-        "text": "\nTrap: The candesartan option reverses the trial result. Heart failure admissions fell, while mortality did not change.\n\nKey note: The key credits a reduction in both hospitalization and mortality. The trial showed a combined benefit driven mainly by fewer heart failure admissions, whereas a separate reduction in all-cause mortality was not established.\n\nReference · Hazzard 8e, pp. 1179, 1186–1188, Table 76-11. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results."
+        "text": "\nTrap: The candesartan option reverses the trial result. Heart failure admissions fell, while mortality did not change.\n\nKey note: The key credits a reduction in both hospitalization and mortality. The trial showed a combined benefit driven mainly by fewer heart failure admissions, whereas a separate reduction in all-cause mortality was not established.\n\nReference · Hazzard 8e, pp. 1179, 1184–1188, Table 76-11. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results."
       }
     ]
   },
@@ -247037,7 +247037,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Recurrent admissions and severe pump failure despite treatment warrant assessment for a left ventricular assist device. Selected patients can gain both quality of life and survival.**\n\n**A. השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is for a QRS of at least 150 ms with an ejection fraction of 35% or less. Her tracing shows no conduction disorder.\n**B. מכשיר תומך בחדר שמאל - Left ventricular assisted device (LVAD).** The device improves symptoms, exercise tolerance, quality of life and survival in selected end-stage patients, including those in their 70s.\n**C. תיקון מסתם מיטראלי – Mitral Clip.** Clip repair can help selected patients with substantial secondary mitral regurgitation despite medical treatment. Her regurgitation is mild.\n**D. אין מה שיכול לשפר את מצבה, מומלץ להעבירה לטיפול פליאטיבי בלבד.** Patients in their seventies can still benefit from mechanical support. Advanced frailty or severe comorbidity may weigh against implantation after individual assessment.\n\nTrap: In the 2020 version, repeated admissions for advanced heart failure also pointed to a left ventricular assist device.\n\nReference · Hazzard 8e, pp. 1184, 1189. 2020 subspecialty paper, Q72, PDF p. 30 and final key p. 2.",
+    "explanation": "**Recurrent admissions and severe pump failure despite treatment warrant assessment for a left ventricular assist device. Selected patients can gain both quality of life and survival.**\n\n**A. השתלת קוצב – Cardiac resynchronization therapy (CRT).** Resynchronization is for a QRS of at least 150 ms with an ejection fraction of 35% or less. Her tracing shows no conduction disorder.\n**B. מכשיר תומך בחדר שמאל - Left ventricular assisted device (LVAD).** The device improves symptoms, exercise tolerance, quality of life and survival in selected end-stage patients, including those in their 70s.\n**C. תיקון מסתם מיטראלי – Mitral Clip.** Clip repair can help selected patients with substantial secondary mitral regurgitation despite medical treatment. Her regurgitation is mild.\n**D. אין מה שיכול לשפר את מצבה, מומלץ להעבירה לטיפול פליאטיבי בלבד.** Patients in their seventies can still benefit from mechanical support. Advanced frailty or severe comorbidity may weigh against implantation after individual assessment.\n\nTrap: It is tempting to offer resynchronization or a clip, because both are steps for a weak ventricle on full treatment. Resynchronization needs a wide QRS and the clip a substantial leak, and she has neither.\n\nReference · Hazzard 8e, pp. 1184, 1189.",
     "ref": "Hazzard 8e · p. 1184,1189",
     "images": [],
     "topic": 18,
@@ -247105,7 +247105,7 @@
         ]
       },
       {
-        "text": "\nTrap: In the 2020 version, repeated admissions for advanced heart failure also pointed to a left ventricular assist device.\n\nReference · Hazzard 8e, pp. 1184, 1189. 2020 subspecialty paper, Q72, PDF p. 30 and final key p. 2."
+        "text": "\nTrap: It is tempting to offer resynchronization or a clip, because both are steps for a weak ventricle on full treatment. Resynchronization needs a wide QRS and the clip a substantial leak, and she has neither.\n\nReference · Hazzard 8e, pp. 1184, 1189."
       }
     ]
   },
@@ -263252,7 +263252,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Digoxin can supplement beta blockade for persistent rapid atrial fibrillation. With ejection fraction below 40%, avoid diltiazem because it can worsen heart failure.**\n\n**A. Oral diltiazem.** Its myocardial depressant effect makes it unsuitable with this degree of systolic dysfunction.\n**B. Oral digoxin.** Adjunctive digoxin slows ventricular rate when symptoms persist despite the tolerated beta blocker dose.\n**C. Oral ivabradine.** His pulse is fast enough, but this agent requires sinus rhythm for its heart failure indication.\n**D. Oral dronedarone.** Permanent atrial fibrillation with cardiovascular risk makes dronedarone inappropriate for chronic rate control.\n\nTrap: After ruling out oral diltiazem, remember to monitor the alternative appropriately. When serum levels are indicated, aim for less than 1.2 ng/mL.\n\nKey note: Hazzard allows diltiazem after other rate control measures fail. Current guidance instead advises against it below an ejection fraction of 40%.\n\nReference · Hazzard 8e, ch. 76, p. 1183 and Joglar et al., Circulation 2024, section 7.2.2, Long-Term Rate Control.",
+    "explanation": "**Digoxin can supplement beta blockade for persistent rapid atrial fibrillation. With ejection fraction below 40%, avoid diltiazem because it can worsen heart failure.**\n\n**A. Oral diltiazem.** Its myocardial depressant effect makes it unsuitable with this degree of systolic dysfunction.\n**B. Oral digoxin.** Adjunctive digoxin slows ventricular rate when symptoms persist despite the tolerated beta blocker dose.\n**C. Oral ivabradine.** His pulse is fast enough, but this agent requires sinus rhythm for its heart failure indication.\n**D. Oral dronedarone.** Permanent atrial fibrillation with cardiovascular risk makes dronedarone inappropriate for chronic rate control.\n\nTrap: It is tempting to add diltiazem, because it slows the rate. At an ejection fraction of 30% it can worsen his heart failure. With digoxin, aim for a level of 0.5 to 0.9 ng/mL, because he has heart failure as well.\n\nKey note: Hazzard allows diltiazem after other rate control measures fail. Current guidance instead advises against it below an ejection fraction of 40%.\n\nReference · Hazzard 8e, ch. 76, pp. 1182–1183 and Joglar et al., Circulation 2024, section 7.2.2, Long-Term Rate Control.",
     "ref": "Hazzard 8e, ch. 76, p. 1183 and Joglar et al., Circulation 2024, section 7.2.2, Long-Term Rate Control",
     "images": [],
     "topic": 18,
@@ -263317,7 +263317,7 @@
         ]
       },
       {
-        "text": "\nTrap: After ruling out oral diltiazem, remember to monitor the alternative appropriately. When serum levels are indicated, aim for less than 1.2 ng/mL.\n\nKey note: Hazzard allows diltiazem after other rate control measures fail. Current guidance instead advises against it below an ejection fraction of 40%.\n\nReference · Hazzard 8e, ch. 76, p. 1183 and Joglar et al., Circulation 2024, section 7.2.2, Long-Term Rate Control."
+        "text": "\nTrap: It is tempting to add diltiazem, because it slows the rate. At an ejection fraction of 30% it can worsen his heart failure. With digoxin, aim for a level of 0.5 to 0.9 ng/mL, because he has heart failure as well.\n\nKey note: Hazzard allows diltiazem after other rate control measures fail. Current guidance instead advises against it below an ejection fraction of 40%.\n\nReference · Hazzard 8e, ch. 76, pp. 1182–1183 and Joglar et al., Circulation 2024, section 7.2.2, Long-Term Rate Control."
       }
     ],
     "sourceChecked": {
@@ -575430,7 +575430,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Use gated radionuclide angiography to measure left ventricular function. Even contrast ultrasound failed to outline the ventricle.**\n\n**A. Gated radionuclide angiography.** This method also gives information on cavity size and leakage through the valves.\n**B. Contrast magnetic resonance.** This excels at showing scar or inflammation. Her eGFR of 24 mL/min/1.73 m² limits some contrast agents, not all.\n**C. Transthoracic echocardiography.** This usual first test has already proved inadequate even with contrast enhancement.\n**D. Invasive coronary angiography.** Reserve this for relevant ischemia or angina when revascularization is feasible. Advanced kidney impairment raises the risk of dialysis.\n\nTrap: Before requesting contrast MRI, distinguish a question about pumping function from one about myocardial tissue.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
+    "explanation": "**Use gated radionuclide angiography to measure left ventricular function. Even contrast ultrasound failed to outline the ventricle.**\n\n**A. Gated radionuclide angiography.** This method also gives information on cavity size and leakage through the valves.\n**B. Contrast magnetic resonance.** Magnetic resonance shows scar and inflammation better, but the question here is only how well the ventricle pumps. With an eGFR of 24 mL/min/1.73 m², some types of contrast are contraindicated.\n**C. Transthoracic echocardiography.** This usual first test has already proved inadequate even with contrast enhancement.\n**D. Invasive coronary angiography.** Reserve this for relevant ischemia or angina when revascularization is feasible. Advanced kidney impairment raises the risk of dialysis.\n\nTrap: Before requesting contrast MRI, distinguish a question about pumping function from one about myocardial tissue.\n\nReference · Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
     "ref": "Hazzard 8e, ch. 76, pp. 1174–1175 (Table 76-6; evaluation of left ventricular function by echocardiography, radionuclide angiography and magnetic resonance imaging)",
     "images": [],
     "topic": 18,
@@ -575450,7 +575450,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Contrast magnetic resonance.** This excels at showing scar or inflammation. Her eGFR of 24 mL/min/1.73 m² limits some contrast agents, not all."
+          "body": ". Contrast magnetic resonance.** Magnetic resonance shows scar and inflammation better, but the question here is only how well the ventricle pumps. With an eGFR of 24 mL/min/1.73 m², some types of contrast are contraindicated."
         }
       ],
       [
@@ -736466,7 +736466,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Use warfarin because the sudden clot in an otherwise healthy brachial artery suggests an unexplained embolus. The target INR is 2 to 3 even in sinus rhythm.**\n\n**A. Warfarin targeting an international normalized ratio of 2 to 3.** It is the prior arterial event that establishes the indication despite his regular rhythm.\n**B. Warfarin targeting an international normalized ratio of 1.5 to 2.** A lower target with aspirin applies to selected mechanical valves after 3 months, not to prior bleeding alone.\n**C. Aspirin alone.** Reduced ejection fraction alone does not explain why this patient now needs anticoagulation.\n**D. Clopidogrel alone.** Changing antiplatelet agents would still leave him without anticoagulation after the embolic event.\n\nTrap: Aspirin alone may suffice in sinus rhythm without another indication for anticoagulation, but he has had an embolus.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184; Ch. 75, p. 1162.",
+    "explanation": "**Use warfarin because the sudden clot in an otherwise healthy brachial artery suggests an unexplained embolus. The target INR is 2 to 3 even in sinus rhythm.**\n\n**A. Warfarin targeting an international normalized ratio of 2 to 3.** It is the prior arterial event that establishes the indication despite his regular rhythm.\n**B. Warfarin targeting an international normalized ratio of 1.5 to 2.** A lower target with aspirin applies to selected mechanical valves after 3 months, not to prior bleeding alone.\n**C. Aspirin alone.** He had the embolus while he was taking aspirin, and an unexplained arterial embolus calls for warfarin. Aspirin alone would fit his old infarction if he had had no embolus.\n**D. Clopidogrel alone.** Changing antiplatelet agents would still leave him without anticoagulation after the embolic event.\n\nTrap: Aspirin alone may suffice in sinus rhythm without another indication for anticoagulation, but he has had an embolus.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184; Ch. 75, p. 1162.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184; Ch. 75, p. 1162",
     "images": [],
     "topic": 18,
@@ -736502,7 +736502,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aspirin alone.** Reduced ejection fraction alone does not explain why this patient now needs anticoagulation."
+          "body": ". Aspirin alone.** He had the embolus while he was taking aspirin, and an unexplained arterial embolus calls for warfarin. Aspirin alone would fit his old infarction if he had had no embolus."
         }
       ],
       [
@@ -738151,7 +738151,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Amlodipine is the likely cause because the ankle swelling began after treatment while his heart failure remained stable.**\n\n**A. Skipped furosemide has caused his heart failure to retain fluid again.** Missed diuretic doses might aggravate congestion, but his exercise tolerance and weight are unchanged.\n**B. Amlodipine has weakened cardiac contraction and worsened his heart failure.** Worsening pump function would be more convincing with other signs of decompensation.\n**C. Amlodipine is causing the swelling while his heart failure remains stable.** A calcium channel blocker can cause peripheral edema without increasing systemic fluid overload.\n**D. Kidney deterioration is causing the swelling while his heart remains stable.** Stable creatinine makes a new decline in kidney function a less likely explanation.\n\nTrap: Skipped furosemide can cause fluid retention, but there is no weight gain or neck vein distension.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173.",
+    "explanation": "**Amlodipine is the likely cause because the ankle swelling began after treatment while his heart failure remained stable.**\n\n**A. Skipped furosemide has caused his heart failure to retain fluid again.** Missed diuretic doses might aggravate congestion, but his exercise tolerance and weight are unchanged.\n**B. Amlodipine has weakened cardiac contraction and worsened his heart failure.** His walking and weight are unchanged and his neck veins are flat, so his heart failure has not worsened. Diltiazem and verapamil are to be avoided with a reduced ejection fraction, whereas amlodipine depresses the heart muscle less.\n**C. Amlodipine is causing the swelling while his heart failure remains stable.** A calcium channel blocker can cause peripheral edema without increasing systemic fluid overload.\n**D. Kidney deterioration is causing the swelling while his heart remains stable.** Stable creatinine makes a new decline in kidney function a less likely explanation.\n\nTrap: Skipped furosemide can cause fluid retention, but there is no weight gain or neck vein distension.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173, 1183. Heidenreich et al., Circulation 2022, PDF p. 42.",
     "ref": "Hazzard 8e, Ch. 76, pp. 1172–1173",
     "images": [],
     "topic": 18,
@@ -738177,7 +738177,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amlodipine has weakened cardiac contraction and worsened his heart failure.** Worsening pump function would be more convincing with other signs of decompensation."
+          "body": ". Amlodipine has weakened cardiac contraction and worsened his heart failure.** His walking and weight are unchanged and his neck veins are flat, so his heart failure has not worsened. Diltiazem and verapamil are to be avoided with a reduced ejection fraction, whereas amlodipine depresses the heart muscle less."
         }
       ],
       [
@@ -738220,7 +738220,7 @@
         ]
       },
       {
-        "text": "\nTrap: Skipped furosemide can cause fluid retention, but there is no weight gain or neck vein distension.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173."
+        "text": "\nTrap: Skipped furosemide can cause fluid retention, but there is no weight gain or neck vein distension.\n\nReference · Hazzard 8e, Ch. 76, pp. 1172–1173, 1183. Heidenreich et al., Circulation 2022, PDF p. 42."
       }
     ]
   },
@@ -770649,7 +770649,7 @@
     "id": "mcq-0d89a920015148db0dbaa4e4",
     "sourceIndex": 45082,
     "kind": "practice",
-    "q": "An 83-year-old woman with hypertension developed heart failure when atrial fibrillation began 6 weeks ago. Ejection fraction is 60%. She takes bisoprolol and apixaban. Now euvolemic on furosemide, with ventricular rate 72 beats/min at rest and 90 after walking, she remains breathless on exertion. What is the best next step?",
+    "q": "An 83-year-old woman with hypertension developed heart failure when atrial fibrillation began 6 weeks ago. Ejection fraction is 60%. She has taken bisoprolol and apixaban without a break since then. Now euvolemic on furosemide, with ventricular rate 72 beats/min at rest and 90 after walking, she remains breathless on exertion. What is the best next step?",
     "o": [
       "Increase the bisoprolol dose",
       "Increase the furosemide dose",
@@ -770661,7 +770661,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Arrange electrical cardioversion to restore sinus rhythm. She remains breathless despite good rate and volume control, and an older ventricle depends on atrial contraction for filling.**\n\n**A. Increase the bisoprolol dose.** Her rate is controlled at rest and with walking. More bisoprolol cannot restore atrial contraction.\n**B. Increase the furosemide dose.** A higher dose could help persistent congestion. She is already euvolemic, yet exertional breathlessness continues.\n**C. Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction, which can supply a large share of ventricular filling in older people, is the remaining target.\n**D. Arrange atrioventricular node ablation and pacing.** Ablation with pacing can control a rapid ventricular rate that resists medication. Her problem persists despite an adequate rate.\n\nTrap: Before increasing bisoprolol, distinguish a fast ventricular rate from the loss of atrial contraction. The latter impairs filling even at a controlled rate.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201.",
+    "explanation": "**Arrange electrical cardioversion to restore sinus rhythm. She remains breathless despite good rate and volume control, and an older ventricle depends on atrial contraction for filling.**\n\n**A. Increase the bisoprolol dose.** Her rate is controlled at rest and with walking. More bisoprolol cannot restore atrial contraction.\n**B. Increase the furosemide dose.** A higher dose could help persistent congestion. She is already euvolemic, yet exertional breathlessness continues.\n**C. Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction is the remaining target. She has taken apixaban for 6 weeks without a break, and at least 3 weeks are needed before an elective cardioversion unless imaging excludes a clot.\n**D. Arrange atrioventricular node ablation and pacing.** Ablation with pacing can control a rapid ventricular rate that resists medication. Her problem persists despite an adequate rate.\n\nTrap: Before increasing bisoprolol, distinguish a fast ventricular rate from the loss of atrial contraction. The latter impairs filling even at a controlled rate.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201. Joglar et al., Circulation 2024, Prevention of Thromboembolism in the Setting of Cardioversion.",
     "ref": "Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201",
     "images": [],
     "topic": 18,
@@ -770673,7 +770673,8 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 76, p. 1169; Ch. 77, p. 1201",
       "outcome": "VERIFIED",
-      "release": "v937"
+      "release": "v1082",
+      "changedAt": "2026-12-27T01:03:51+02:00"
     },
     "optionRationales": [
       [
@@ -770694,7 +770695,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction, which can supply a large share of ventricular filling in older people, is the remaining target."
+          "body": ". Arrange electrical cardioversion.** Her heart failure began with atrial fibrillation and persists despite euvolemia and rate control, so recovering atrial contraction is the remaining target. She has taken apixaban for 6 weeks without a break, and at least 3 weeks are needed before an elective cardioversion unless imaging excludes a clot."
         }
       ],
       [
@@ -770730,9 +770731,10 @@
         ]
       },
       {
-        "text": "\nTrap: Before increasing bisoprolol, distinguish a fast ventricular rate from the loss of atrial contraction. The latter impairs filling even at a controlled rate.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201."
+        "text": "\nTrap: Before increasing bisoprolol, distinguish a fast ventricular rate from the loss of atrial contraction. The latter impairs filling even at a controlled rate.\n\nReference · Hazzard 8e, Ch. 76, p. 1169; Ch. 77, p. 1201. Joglar et al., Circulation 2024, Prevention of Thromboembolism in the Setting of Cardioversion."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-60df3cb273c2c844f19bec93",
@@ -806204,7 +806206,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults face increased gastrointestinal bleeding risk after implantation of a left ventricular assist device.**\n\n**A. Pump thrombosis.** A rise in lactate dehydrogenase can suggest hemolysis from developing pump thrombosis.\n**B. Device infection.** Infection is common, especially around the driveline. Frequency alone does not establish an age effect.\n**C. Ischemic stroke.** Stroke can complicate device implantation, particularly around the time of the operation.\n**D. Gastrointestinal bleeding.** Intestinal arteriovenous malformations are an important cause of bleeding in device recipients.\n\nTrap: Pump thrombosis was more important with older devices. Distinguish the generation of the pump from the age of its recipient.\n\nReference · Hazzard 8e, Ch. 76, p. 1189; Harrison 22e, p. 2032.",
+    "explanation": "**Older adults face increased gastrointestinal bleeding risk after implantation of a left ventricular assist device.**\n\n**A. Pump thrombosis.** Pump thrombosis can occur in any recipient, but the risk that is higher in older adults is bleeding.\n**B. Device infection.** Infection is common, especially around the driveline. Frequency alone does not establish an age effect.\n**C. Ischemic stroke.** Stroke is possible too, mostly around the time of the operation, but the risk that is higher in older adults is bleeding from the gut.\n**D. Gastrointestinal bleeding.** Intestinal arteriovenous malformations are an important cause of bleeding in device recipients.\n\nTrap: Pump thrombosis was more important with older devices. Distinguish the generation of the pump from the age of its recipient.\n\nReference · Hazzard 8e, Ch. 76, p. 1189; Harrison 22e, p. 2032.",
     "ref": "Hazzard 8e, Ch. 76, p. 1189; Harrison 22e, p. 2032",
     "images": [],
     "topic": 18,
@@ -806223,7 +806225,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pump thrombosis.** A rise in lactate dehydrogenase can suggest hemolysis from developing pump thrombosis."
+          "body": ". Pump thrombosis.** Pump thrombosis can occur in any recipient, but the risk that is higher in older adults is bleeding."
         }
       ],
       [
@@ -806237,7 +806239,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ischemic stroke.** Stroke can complicate device implantation, particularly around the time of the operation."
+          "body": ". Ischemic stroke.** Stroke is possible too, mostly around the time of the operation, but the risk that is higher in older adults is bleeding from the gut."
         }
       ],
       [
@@ -806303,7 +806305,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiac resynchronization improves symptoms, quality of life and survival in selected patients; the greatest benefit is with left bundle branch block, and benefits tend to be greater in women.**\n\n**A. Implantable defibrillators reduce sudden cardiac death and also improve quality of life.** A defibrillator reduces sudden cardiac death. That benefit does not guarantee improvement in daily quality of life.\n**B. Cardiac resynchronization improves exercise tolerance but leaves survival unchanged in octogenarians.** Carefully selected octogenarians can gain both exercise capacity and survival with resynchronization.\n**C. Cardiac resynchronization improves symptoms, with greater average benefit in women than in men.** Symptoms improve in selected patients, and the evidence is that the benefits tend to be greater in women than in men.\n**D. Cardiac resynchronization helps most when the electrocardiogram shows right bundle branch block.** Left bundle branch block predicts the strongest response. Benefit is less certain with predominantly right-sided delay.\n\nTrap: A single device can include defibrillator and resynchronization functions. Ask which function improves quality of life and which prevents sudden death.\n\nReference · Hazzard 8e, Ch. 76, p. 1184; Harrison 22e, p. 1999.",
+    "explanation": "**Cardiac resynchronization improves symptoms, quality of life and survival in selected patients; the greatest benefit is with left bundle branch block, and benefits tend to be greater in women.**\n\n**A. Implantable defibrillators reduce sudden cardiac death and also improve quality of life.** The first half is right, but a defibrillator does not improve quality of life. Resynchronization does.\n**B. Cardiac resynchronization improves exercise tolerance but leaves survival unchanged in octogenarians.** Carefully selected octogenarians can gain both exercise capacity and survival with resynchronization.\n**C. Cardiac resynchronization improves symptoms, with greater average benefit in women than in men.** Symptoms improve in selected patients, and the evidence is that the benefits tend to be greater in women than in men.\n**D. Cardiac resynchronization helps most when the electrocardiogram shows right bundle branch block.** Left bundle branch block predicts the strongest response. Benefit is less certain with predominantly right-sided delay.\n\nTrap: A single device can include defibrillator and resynchronization functions. Ask which function improves quality of life and which prevents sudden death.\n\nReference · Hazzard 8e, Ch. 76, p. 1184; Harrison 22e, p. 1999.",
     "ref": "Hazzard 8e, Ch. 76, p. 1184; Harrison 22e, p. 1999",
     "images": [],
     "topic": 18,
@@ -806322,7 +806324,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Implantable defibrillators reduce sudden cardiac death and also improve quality of life.** A defibrillator reduces sudden cardiac death. That benefit does not guarantee improvement in daily quality of life."
+          "body": ". Implantable defibrillators reduce sudden cardiac death and also improve quality of life.** The first half is right, but a defibrillator does not improve quality of life. Resynchronization does."
         }
       ],
       [

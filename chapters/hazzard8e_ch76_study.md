@@ -326,6 +326,8 @@ In an outpatient, raise the dose every week or two. Check blood pressure, renal 
 
 Low pressure without symptoms does not by itself call for a lower dose.
 
+> Current practice (not the book): Exam: reduce or stop an ACE inhibitor when creatinine stays up by 1 mg/dL or more. Now: in heart failure, a creatinine rise of less than 50% is accepted as long as eGFR stays above 15 mL/min/1.73 m². In chronic kidney disease the limit is stricter: a rise of more than 30% within 4 weeks of starting it or raising the dose. <span class="study-source-link">— ESC, 2026; KDIGO, 2024</span>
+
 High potassium can often be managed by lowering the potassium rather than cutting the drug<span class="study-source-link"> (KDIGO, 2024)</span>. Potassium binders such as patiromer do this<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
 A dry cough makes 5% to 10% of patients stop the ACE inhibitor. An ARB does not cause this cough. In patients who could not tolerate an ACE inhibitor, candesartan cut cardiovascular death or HF admission by 30% against placebo.
@@ -405,6 +407,8 @@ Disease management programs lower readmissions and deaths. Ideally, one designat
 ### Exercise
 
 Regular exercise is recommended for most patients. It may significantly improve functional capacity and quality of life, in reduced and in preserved ejection fraction. Too much rest worsens function through deconditioning.
+
+**Exam:** in 2023 the credited answer said that exercise improves quality of life and lowers mortality. **Now:** a review found no evidence of fewer deaths, but probably fewer hospital admissions<span class="study-source-link"> (Cochrane, 2024)</span>.
 
 - **What:** stretching, elastic bands or light weights, and walking, cycling or swimming.
 - **How often:** daily if possible, at least 3 times a week.
@@ -543,6 +547,7 @@ Check the pulse during activity, not only at rest.
 
 - **It hardly rises:** this is chronotropic incompetence. It is common in HFpEF, and a beta blocker may make it worse.
 - **It races in atrial fibrillation:** the heart rate must be controlled on exertion as well as at rest.
+- **The rate is controlled in atrial fibrillation, and he is still breathless:** consider bringing back sinus rhythm, for example by cardioversion, because a stiff ventricle depends on the atrial kick<span class="study-source-link"> (Chapter 77)</span>. When the fibrillation has lasted 48 hours or more, an elective cardioversion needs 3 weeks of uninterrupted anticoagulation first, or imaging that shows no clot in the heart<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 ### Drugs and what the trials showed
 
@@ -742,7 +747,7 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 | Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | When a beta blocker must wait | Severe decompensated HF, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | ACE inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: 10 to 20 mg twice a day, or 50 mg three times a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
-| When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms. Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | Angiotensin receptor blockers | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
 | Reduced or preserved | Hazzard: below 45% is reduced (HFrEF), 45% or more is preserved.<br>Now, in the European guideline, below 50% is reduced, and 50% or more is preserved. | <span class="study-source-link"><a href="?chapter=76#p1175">p. 1175</a></span> |
 | Exercise in stable HF | Start with 2 to 5 minutes of slow walking, at least three times a week. Add 1 to 2 minutes a session each week.<br>After an infarction, wait 2 weeks. | <span class="study-source-link"><a href="?chapter=76#p1178">p. 1178</a></span> |
