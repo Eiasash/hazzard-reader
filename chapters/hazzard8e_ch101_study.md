@@ -57,7 +57,7 @@ Entry requires **at least 1 joint** with definite clinical synovitis. No other d
 | **ESR or CRP** | Raised: 1 |
 | **Duration** | 6 weeks or longer: 1 |
 
-**6 or more** mean definite RA. Blood tests and duration alone reach only 5. Small joints are wrists, knuckles, middle finger joints, thumb and toe bases.
+**6 or more** mean definite RA. Blood tests and duration alone reach only 5. Small joints are the wrists, the knuckles (MCP), the middle finger joints (PIP), the thumb's interphalangeal joint and the toe bases (MTP).
 
 **Three patients**
 
