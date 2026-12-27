@@ -140163,12 +140163,6 @@
       "firstSix": "Corticosteroids are a useful adjunct to",
       "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
     },
-    "question/mcq-765f7737231c2578f2a85a38/option/0@b2928846cf1a704534982a0dbdef832f2d7ab79ef5d14aa766e42953797ee2ae": {
-      "source": "guidelines/PubMed-34398289-MASCC-2021-antiemetics-advanced-cancer-abstract.txt",
-      "locator": "section: CONCLUSION",
-      "firstSix": "First-line antiemetics for nausea and vomiting",
-      "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9"
-    },
     "question/mcq-765f7737231c2578f2a85a38/option/1@03e236e1da57a47b7a97826a509cabe2d2ffc68ef0d069a773449a8c2fb81c52": {
       "source": "Hazzard 8e",
       "locator": "p. 930",
@@ -396538,12 +396532,6 @@
       "firstSix": "In the genesis of neoplasia they",
       "sha256": "ba15245146bd6cd1a0af3a1efdd0fbf8934ae288196558e933cbb068631e4da5"
     },
-    "study/88s/sentence/e2815d3f4822cd0f8d62@e2815d3f4822cd0f8d621687ae9582e6821e9ad37a31718cdfcbea885ecf6ef8": {
-      "source": "Harrison 22e",
-      "locator": "p. 509",
-      "firstSix": "Treatment A variety of drugs have",
-      "sha256": "0f0b3c0a91d115a90350158b168c7b94a2b3fe4cd0e409bf882ee64040a34e43"
-    },
     "study/88s/sentence/e789bc88fe69236e7452@e789bc88fe69236e7452270a3f02da3fa683eab42d4490171092475cd63c56ab": {
       "source": "subspecialty/2022_paper.pdf",
       "locator": "PDF p. 28",
@@ -396561,12 +396549,6 @@
       "locator": "p. 1390",
       "firstSix": "Also there is a decrease in",
       "sha256": "3510fc2d71e5a712705d9569c50634047177ba6225eaa94e486e8646ecb5eb91"
-    },
-    "study/88s/sentence/f59be65d3ccedd505ed5@f59be65d3ccedd505ed5a32927ad30cf355c87ab99e7dcf32a74e540f6fb3a9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "To identify patients who are likely",
-      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
     },
     "study/89s/row/07fc825f87ea02e410c0@0c0dddf647b5e6d092f9cd38db119047463737a7a12a08b2f5cb6b4766e3f7c9": {
       "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
@@ -469469,20 +469451,6 @@
         }
       ]
     },
-    "study/88s/sentence/1266a5ce9a2aba116992@1266a5ce9a2aba1169925287d48fd62455b3991322c8a795037fd754cfc6a91d": {
-      "source": "subspecialty/2024b_paper.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Haloperidol ב",
-      "sha256": "64bb79188d76fc2df536e7c49d23025178ebf40a42a560f940b442c934acabf2",
-      "also": [
-        {
-          "source": "subspecialty/2024b_key-after-appeal.pdf",
-          "locator": "PDF p. 1",
-          "firstSix": "11א",
-          "sha256": "0cc99589f6689849962e6c8ba3b7a69f2688fe9b95eea4cb1dd882736c588780"
-        }
-      ]
-    },
     "study/88s/row/4ffc33e6d5384a47b8bb@d6f99d7daf0a5c836a3976e4e3dc58ba9ac022a5f120c3ab06044b3f55f98a81": {
       "source": "Hazzard 8e",
       "locator": "p. 1392",
@@ -469606,20 +469574,6 @@
           "locator": "p. 1388",
           "firstSix": "These studies demonstrate that CGA-guided interventions",
           "sha256": "828d73323332da2f6d3ed8466540986a253de57918390eca8054d6dda0760986"
-        }
-      ]
-    },
-    "study/88s/row/2a125d8dd26301c9d720@5caab0789d212b48d59eff64b0118405682bb7930aa90b533ec8233da8ce1fa0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "Corticosteroids are a useful adjunct to",
-      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 299",
-          "firstSix": "Metoclopramide a 5-HT agonist and D",
-          "sha256": "7103a6980a2a2ba5b4b328c1246ec5116d3fdbddf4f745df08df89bc01c5bf4d"
         }
       ]
     },
@@ -469755,12 +469709,6 @@
         }
       ]
     },
-    "study/88s/sentence/ee4ca02f77911c7e76ce@ee4ca02f77911c7e76cecf2e0147e3e276afb49e2b04da2b89a977b76146eba5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "To identify patients who are likely",
-      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
-    },
     "study/88s/row/547d056baea8cc07d1d7@003fd58bef2e45786359552c9377f3e7f938055769d387e240d02bde61d66cdd": {
       "source": "guidelines/FDA-label-Wellbutrin-XL-bupropion-Bausch-2026-openFDA.json",
       "locator": "section: adverse_reactions",
@@ -469860,12 +469808,6 @@
       "locator": "p. 1392",
       "firstSix": "We recommend checking thyroid-stimulating hormone TSH",
       "sha256": "0850a1f21c8a0876706b368955994203b996549fea0f305145ccad68175a83cf"
-    },
-    "study/88s/sentence/2eb01d9bf4913f01c0f7@2eb01d9bf4913f01c0f7dc5bb7023621e9ba3a27c9b276ac9e34e3e63f4d93bd": {
-      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
-      "locator": "section: Endocrine toxicity",
-      "firstSix": "Patients with asthma or chronic obstructive",
-      "sha256": "1d45091ec85f8fded623cdcdce082f32ef5da625472a684b052cd336f1ca1430"
     },
     "study/88s/sentence/a5f05be96c817e4fe9a6@a5f05be96c817e4fe9a65def20a235f958104dd58387a139167013d17554baa4": {
       "source": "Hazzard 8e",
@@ -470685,12 +470627,6 @@
       "firstSix": "A CGA comprises several domains including",
       "sha256": "60ed4a0a1fe61da393359d9f0fc9a22676d9cd7e4fb4aad506bcd8ebaeda5b67"
     },
-    "study/88s/row/2a125d8dd26301c9d720@f4557fd0851776bcd9c4edde852c70e3c918740853c3e08eab1899db7b265671": {
-      "source": "Harrison 22e",
-      "locator": "p. 299",
-      "firstSix": "Metoclopramide causes irreversible movement disorders like",
-      "sha256": "6739ef29eb6047fa7c06679ed08bf24b9af624e7a57c659c2812516e3823bd6f"
-    },
     "study/88s/sentence/a975fbd430140264b5c3@a975fbd430140264b5c31be4f4c0e8dd7a4cc9047abc66709a10c7550ead489d": {
       "source": "Harrison 22e",
       "locator": "p. 82",
@@ -471394,12 +471330,6 @@
       "locator": "p. 1410",
       "firstSix": "Both the PCPT and REDUCE trials",
       "sha256": "8532169ec2ee391b4a35451bc8a0f9d5984bba5cf44431b07d78cb1cd71e0b88"
-    },
-    "study/88s/sentence/1bf566705e4b963a1e1e@1bf566705e4b963a1e1e0cc0441574dbf7c081fef37f9b37b6bfb4ac875d041b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1391",
-      "firstSix": "While some irAEs can be mild",
-      "sha256": "57cfee9e858fa48ac327a5bfd16cd80f0ab8e258f0a45037069b09e334003b18"
     },
     "study/88s/row/1b0ec5e5a3d3546dfc00@62c372f26171cd11001c0308bd4ce4c52adaf6b531476bbde5d828d5ab6e1eeb": {
       "source": "Hazzard 8e",
@@ -586947,6 +586877,246 @@
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     },
+    "study/88s/sentence/fa4b86ab266daf723e9c@fa4b86ab266daf723e9cec956bb04fd2c6799f2bc59f38a8ea8df23495cdc1b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/sentence/e8d1fddf06e32e05f9f5@e8d1fddf06e32e05f9f5348803ea197f54ea661eb0c700377485f3fd40d1f7f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "To identify patients who are likely",
+      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
+    },
+    "study/88s/sentence/0ab4c531019c04b5b5b2@0ab4c531019c04b5b5b2b0e9d4752156ab6a7f6eacd550eda9e504e9224b3f16": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "First-line approaches in the management of",
+      "sha256": "31ad261357220c83d1040f4846e283bd2327081fec99d3de02da6583cb33df7e",
+      "also": [
+        {
+          "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+          "locator": "section: First-line treatment",
+          "firstSix": "Patients with an expected duration of",
+          "sha256": "1b295b9085551386b4b59e070560df14b92aa6eac5d90bc75450099c2f63aad1"
+        }
+      ]
+    },
+    "study/88s/sentence/8b44cfe5f8590d48178c@8b44cfe5f8590d48178c2410ca022e1aa1bb62e8691d476f638d93690d4bf563": {
+      "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "7 DRUG INTERACTIONS Antipsychotics Potential for",
+      "sha256": "49d0c662303267f2b3e690b48b9ac03f18fd69db79cbd46be55a3449b8a3d428",
+      "also": [
+        {
+          "source": "guidelines/PubMed-34398289-MASCC-2021-antiemetics-advanced-cancer-abstract.txt",
+          "locator": "section: CONCLUSION",
+          "firstSix": "First-line antiemetics for nausea and vomiting",
+          "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9"
+        }
+      ]
+    },
+    "study/88s/sentence/2bdcf8eb300e275f69bb@2bdcf8eb300e275f69bbf6795892a3edce7d74f27f85470b83da3a2775dcd4d9": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "In contrast to the high-risk situation",
+      "sha256": "311a214b862073f8b91825797f802643b94c046c9c8c14baa320128ca68b7075"
+    },
+    "study/88s/sentence/23c50b1a04b752031128@23c50b1a04b7520311287bca4d190c62da3508b14c812673c2601d388e3fc62b": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Endocrine toxicity panel recommendations",
+      "firstSix": "Levothyroxine should be administered to patients",
+      "sha256": "51d8400d693db2c160b6e7ecb060e04fc00ef5bfcd4ab3ae363147c091272578"
+    },
+    "study/88s/sentence/39de3ad0ca312091ed37@39de3ad0ca312091ed3728e15a2b7fd7dd9ce167f60e788cbec80ef8a1b13047": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "study/88s/row/e241a874343a7c8ca7ca@5caab0789d212b48d59eff64b0118405682bb7930aa90b533ec8233da8ce1fa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "Corticosteroids are a useful adjunct to",
+      "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 299",
+          "firstSix": "Metoclopramide a 5-HT agonist and D",
+          "sha256": "7103a6980a2a2ba5b4b328c1246ec5116d3fdbddf4f745df08df89bc01c5bf4d"
+        }
+      ]
+    },
+    "study/88s/sentence/92b59d8c2796cb6475d6@92b59d8c2796cb6475d6e05fac4a9de56c4dfc0da032dfb2aa73e25c568b5099": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "To identify patients who are likely",
+      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
+    },
+    "study/88s/sentence/62a858366a179da6f17b@62a858366a179da6f17b911a1df790ebacc9bda23ed1954669837ddc63a98eef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "To identify patients who are likely",
+      "sha256": "fb4c6b38baa09cb2d739eea7b86d002d439adf5f24978a5572f214cc2353f8af"
+    },
+    "study/88s/sentence/eabab09be8f4d2b43420@eabab09be8f4d2b434207008c7a61ead9c16315e3c9cd600fbdbde4448ec6b2b": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Endocrine toxicity panel recommendations",
+      "firstSix": "HypophysitisPatients with low TSH and normal",
+      "sha256": "b7c6aef5dd7eab2a9349c3e7a50780491929355b285ac43a41ece4004c8d23bf",
+      "also": [
+        {
+          "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+          "locator": "section: Endocrine toxicity panel recommendations",
+          "firstSix": "Levothyroxine should be administered to patients",
+          "sha256": "51d8400d693db2c160b6e7ecb060e04fc00ef5bfcd4ab3ae363147c091272578"
+        }
+      ]
+    },
+    "study/88s/sentence/c9550ef9b422350abf2d@c9550ef9b422350abf2d3ccd628fe799249b9bfe0b82ed7c4f25d754ec13780d": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "Avoid unplanned cessation of denosumab because",
+      "sha256": "f568c92f5721ab75ba320a6488d38d6db0233399f3e0843b246c9cd9f25091c1"
+    },
+    "study/88s/sentence/164b96c2024cdba6ab59@164b96c2024cdba6ab59dbe976ef453a6e9f3eaf059b631a17ca0a98c65b5491": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "In contrast to the high-risk situation",
+      "sha256": "311a214b862073f8b91825797f802643b94c046c9c8c14baa320128ca68b7075"
+    },
+    "question/mcq-1d48795cfd7c82a0d2603459/current-practice@a9638265b701eed46487afe1fd640edb8449f8c90aec6823219c8531f891298a": {
+      "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "RECOMMENDATIONSClinicians should recommend exercise CBT mindfulness-based",
+      "sha256": "9ec1ae9f275c0c0ba0cb208a37a1cac112fcfaa2575b90144f71f626532843e1",
+      "also": [
+        {
+          "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+          "locator": "section: Abstract",
+          "firstSix": "Patients at the end of life",
+          "sha256": "240c6fdc5f1d800730d268dc39a0a4c333cba2ceb1fc23c075a6846684b379b2"
+        }
+      ]
+    },
+    "study/88s/sentence/412fd5e7f868507d3c05@412fd5e7f868507d3c05dbb05c9fb6fc8d54750f898ba17d2d039319cf4d7d70": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "Antibacterial agents for empirical therapy in",
+      "sha256": "832d83240e8f6e4f6710ebfba0fdbb59033284ca1c690bda19c336255a4d7451"
+    },
+    "question/mcq-765f7737231c2578f2a85a38/option/0@ca9c96cfaa3ba1d8816522fed636a27c12bf85a1da125bbcd08856bc659987b1": {
+      "source": "guidelines/PubMed-34398289-MASCC-2021-antiemetics-advanced-cancer-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "First-line antiemetics for nausea and vomiting",
+      "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9"
+    },
+    "study/88s/sentence/026ba18db9a16c8afd33@026ba18db9a16c8afd334343a76a8bd2827c534ce241fdba02de61468df1eb1e": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "In contrast to the high-risk situation",
+      "sha256": "311a214b862073f8b91825797f802643b94c046c9c8c14baa320128ca68b7075"
+    },
+    "study/88s/sentence/9615aa9f66d59035db7e@9615aa9f66d59035db7e6545a6c684ed39b7053baf7e3662510ac8251d03ffd0": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "In contrast to the high-risk situation",
+      "sha256": "311a214b862073f8b91825797f802643b94c046c9c8c14baa320128ca68b7075",
+      "also": [
+        {
+          "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+          "locator": "section: First-line treatment",
+          "firstSix": "Daily clinical monitoring is mandatory",
+          "sha256": "e320c689f20ef5dd14531cb3a0847080ca228e5320e0c7ef9c679fd52c52e836"
+        }
+      ]
+    },
+    "study/88s/row/e241a874343a7c8ca7ca@f4557fd0851776bcd9c4edde852c70e3c918740853c3e08eab1899db7b265671": {
+      "source": "Harrison 22e",
+      "locator": "p. 299",
+      "firstSix": "Metoclopramide causes irreversible movement disorders like",
+      "sha256": "6739ef29eb6047fa7c06679ed08bf24b9af624e7a57c659c2812516e3823bd6f"
+    },
+    "study/88s/sentence/4d88d0536cb164ecfd64@4d88d0536cb164ecfd64db799265810c4cd16244134d81aef51e9b356bb7dc73": {
+      "source": "guidelines/PubMed-34398289-MASCC-2021-antiemetics-advanced-cancer-abstract.txt",
+      "locator": "section: CONCLUSION",
+      "firstSix": "First-line antiemetics for nausea and vomiting",
+      "sha256": "fbd218bf7bbf433bdd74d9cb7f4f33e7cc8d8d2c0c43e21142fc443fe65bfbd9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
+          "locator": "section: drug_interactions",
+          "firstSix": "7 DRUG INTERACTIONS Antipsychotics Potential for",
+          "sha256": "49d0c662303267f2b3e690b48b9ac03f18fd69db79cbd46be55a3449b8a3d428"
+        }
+      ]
+    },
+    "question/mcq-1d48795cfd7c82a0d2603459/current-practice@04ff207fe7208007da5f58dfef70b858ba8598efc74aa9f8c9f61fb4f92d94ab": {
+      "source": "guidelines/PMC12082589-ASCO-cancer-fatigue-2024-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Clinicians should not recommend L-carnitine antidepressants",
+      "sha256": "dd6dd1cff541c064bd9161d8a1f2d1820d0a6a7ebfa87d6d7f0b0c932ad2f04b"
+    },
+    "study/88s/sentence/c0a5b9486678751a8cd0@c0a5b9486678751a8cd06ef106149fa1e47bfff85c9dc0e4d73d6b5a75e5deac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "While some irAEs can be mild",
+      "sha256": "57cfee9e858fa48ac327a5bfd16cd80f0ab8e258f0a45037069b09e334003b18"
+    },
+    "study/88s/row/e241a874343a7c8ca7ca@23f237dd4a2ec9777e4586dcb06dd5b42239ffbc76482245a9f51ce112d27c53": {
+      "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "7 DRUG INTERACTIONS Antipsychotics Potential for",
+      "sha256": "49d0c662303267f2b3e690b48b9ac03f18fd69db79cbd46be55a3449b8a3d428"
+    },
+    "question/mcq-765f7737231c2578f2a85a38/option/0@6819b9652ab0b1ef3ebf75b5342ba94cb8075c3b2823576c166f5715f5b6bb71": {
+      "source": "guidelines/FDA-label-Reglan-metoclopramide-tablets-openFDA.json",
+      "locator": "section: drug_interactions",
+      "firstSix": "7 DRUG INTERACTIONS Antipsychotics Potential for",
+      "sha256": "49d0c662303267f2b3e690b48b9ac03f18fd69db79cbd46be55a3449b8a3d428"
+    },
+    "study/88s/sentence/0286c0178392e599b931@0286c0178392e599b9314003208862656ecb257a1e3bcef5779328e6472205cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "After a swift history and physical",
+      "sha256": "290921841accb7345c2f13bccdc162727da98796a65f223e191490a573731016",
+      "also": [
+        {
+          "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+          "locator": "section: First-line treatment",
+          "firstSix": "Antibacterial agents for empirical therapy in",
+          "sha256": "832d83240e8f6e4f6710ebfba0fdbb59033284ca1c690bda19c336255a4d7451"
+        }
+      ]
+    },
+    "study/88s/sentence/22e2e58cb58a94ecf3cf@22e2e58cb58a94ecf3cfd973ab544ce899517006e540d24c229f9818a62007ba": {
+      "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+      "locator": "section: First-line treatment",
+      "firstSix": "Patients with an expected duration of",
+      "sha256": "1b295b9085551386b4b59e070560df14b92aa6eac5d90bc75450099c2f63aad1",
+      "also": [
+        {
+          "source": "guidelines/PMC11836497-AGIHO-2024-FUO-neutropenia-guideline-fulltext.xml",
+          "locator": "section: First-line treatment",
+          "firstSix": "In contrast to the high-risk situation",
+          "sha256": "311a214b862073f8b91825797f802643b94c046c9c8c14baa320128ca68b7075"
+        }
+      ]
+    },
+    "study/88s/sentence/e09dce8e15514f1fa750@e09dce8e15514f1fa75029a20a71f3151b67d410d0ee44afd19d6e9b787c4afc": {
+      "source": "guidelines/PMC8237720-SITC-2021-immunotherapy-adverse-events-fulltext.xml",
+      "locator": "section: Endocrine toxicity panel recommendations",
+      "firstSix": "Management of thyroid toxicities and T1DM",
+      "sha256": "15274881331fb3a15d077b27f9b46e58004f4f7aea0b7cbf1f0933d9975ddeff"
+    },
+    "study/88s/sentence/b98a7c2a3b38c58257b3@b98a7c2a3b38c58257b3ef6d65d342b61e1103d6ca850891323d5894cbaf731c": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "In patients predisposed to hypocalcaemia e.g",
+      "sha256": "7ffeee5070a1c4bf54f495d1abe3de7b1eb5065375ba3392fa8767a6db97de67"
+    },
     "study/80s/sentence/d9839e99536d852bf7bb@d9839e99536d852bf7bb17366298c9209fd99df8945c0623f5bcae84659e0474": {
       "source": "guidelines/FDA-label-pirfenidone-AvKARE-2026-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -604344,8 +604514,8 @@
       "change": "075d0f80ccd5f11e3a43c12ffa816a51350e01551d71c798df6e4f92092a3df8"
     },
     "question/mcq-1d48795cfd7c82a0d2603459": {
-      "issue": "lost-facts-2612/mcq-1d48795cfd7c82a0d2603459",
-      "change": "daa84f15beab471bbbda1acf8e513d2105355fe5fd8d15fee5174e94ee2d72b2"
+      "issue": "t12-2712/s88/mcq-1d48795cfd7c82a0d2603459",
+      "change": "a102575f296680e57bac3586bb6849f700f3cc9f16f2e10981c63d361e64c833"
     },
     "question/mcq-1d4fc70101c88cd2cefb9e42": {
       "issue": "parked-unchecked-16.12.2026",
@@ -614188,8 +614358,8 @@
       "change": "ff36f3b105a0202994a51a8c3aaca7d0f720c1453f41b99d51f6b39afa6437c4"
     },
     "question/mcq-765f7737231c2578f2a85a38": {
-      "issue": "explanation-contrast",
-      "change": "d05bc72e4c8f451bae1d488741e72c618c1258219c993ab4e31c9a091da7315c"
+      "issue": "t12-2712/s88/mcq-765f7737231c2578f2a85a38",
+      "change": "80ceb60cb5bf3a163fcf15cc27eb264aeb8a2d63b508b79c3b10df8dbf5b9703"
     },
     "question/mcq-76624b03e2c62f9093ab0142": {
       "issue": "t9-2712/s97/mcq-76624b03e2c62f9093ab0142",
@@ -635148,8 +635318,8 @@
       "change": "bb3996c98fc74267888c0f088132c7e74d47d9eb13a2bc68e479aa7fe6a924be"
     },
     "study/88s": {
-      "issue": "summary2-2612/s88/88s",
-      "change": "b5e5b2030806a6c81777840b909e1549f3e8e9072a542b416168693e25848b3e"
+      "issue": "t12-2712/s88/88s",
+      "change": "00e44d1b5c36163898bab9f963fdf5444fcf9aff09b075b137f2e179ef38da3f"
     },
     "study/89s": {
       "issue": "lost-facts-2612/89s",
