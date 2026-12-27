@@ -503091,12 +503091,6 @@
       "firstSix": "Radiographic nephrolithiasis or nephrocalcinosis by x-ray",
       "sha256": "da30441d925276093140c45e2dce4557d3dbdc9cacf083c88c35d28b15e4f5f7"
     },
-    "question/mcq-3250b9949f7af985908c21ac/option/0@4c1c9bea29ea32a3d9e6cc4b54a2f79d7b1fba8e2432f0225e9bbc098cef4371": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "The corrected total calcium preferred vs",
-      "sha256": "0eef4da01063ad0a027f11a442c10ebde95084511dbf8621582b6c505430d148"
-    },
     "study/97s/sentence/c9af84815aebc00fdb49@c9af84815aebc00fdb491f5fc24fed037cc3db8a1e58d18b79594b867e1932a5": {
       "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
       "locator": "section: Recommendations",
@@ -590238,6 +590232,12 @@
       "locator": "p. 2847",
       "firstSix": "involvement 1 large joint shoulder elbow",
       "sha256": "fded980ef83c2e51ce1baeb7b6c944cfdc01444d6bd0095ec7c431eafc06c7e6"
+    },
+    "question/mcq-3250b9949f7af985908c21ac/option/0@e03e47a9acad68bc696f8d28e8f94c0cbc5acae8e13810f250699ff0c219d7dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "In contrast to primary hyperparathyroidism serum",
+      "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
     }
   },
   "corrections": {
@@ -598399,7 +598399,7 @@
     },
     "question/mcq-3250b9949f7af985908c21ac": {
       "issue": "t9-2712/s97/mcq-3250b9949f7af985908c21ac",
-      "change": "4c54189b3afa6b7bd585bddbc606c30ef7f23a265c704b3e2e7fb303b657e181"
+      "change": "82ce53eaef2a81e0b7fbf7fa3c518e5b7bcb89a3f1d3a111c46c0cda021dc1ca"
     },
     "question/mcq-3250fb29aa354afe8da672ef": {
       "issue": "explanation-contrast",
