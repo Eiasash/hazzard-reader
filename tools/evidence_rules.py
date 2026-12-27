@@ -255,23 +255,30 @@ def metric(pair, claim, text, source):
     return tokens
 
 
-def cells(pair, claim, source):
-    """A cell count per liter and per microliter: 50 × 10⁹/L is 50,000/μL. Only the exact equal passes."""
+PER_LITER = r"\s*[×x*]\s*109\s*/\s*l(?![^\W\d_])"
+PER_MICRO = r"\s*(?:/|per )\s*(?:μl|mm3|microliter|cubic millimeter)(?![^\W\d_])"
+
+
+def cells(pair, claim, text, source):
+    """A cell count per liter and per microliter: 50 × 10⁹/L is 50,000/μL. Only the exact equal passes, and each count
+    stands beside its own unit in the source and in the claim, also as the lower end of a range."""
     if not isinstance(pair, dict) or set(pair) != {"from", "to"}:
         return None
     sides = []
     for name in ("from", "to"):
         raw = normalized(str(pair[name])).casefold()
-        liter = re.fullmatch(r"([\d.,]+)\s*[×x*]\s*109\s*/\s*l", raw)
-        micro = re.fullmatch(r"([\d.,]+)\s*(?:/|per )\s*(?:μl|mm3|microliter|cubic millimeter)", raw)
-        if not (liter or micro):
+        unit = next((unit for unit in (PER_LITER, PER_MICRO) if re.fullmatch(r"[\d.,]+" + unit, raw)), None)
+        if not unit:
             return None
-        sides.append((value((liter or micro)[1]), bool(liter)))
-    (a, liters), (b, result) = sides
-    if (liters == result or (a * 1000 != b if liters else a != b * 1000)
-            or (a, "") not in set(source) or (b, "") not in set(claim)):
+        sides.append((value(re.match(r"[\d.,]+", raw)[0]), unit))
+    (a, given), (b, wanted) = sides
+    beside_unit = lambda amount, unit, words: any(
+        value(match[0]) == amount and re.match(r"(?:\s*(?:[-–—−]|to|or|and)\s*[\d.,]+)?" + unit, words[match.end():])
+        for words in [normalized(words).casefold()] for match in NUMBER.finditer(words))
+    if (given == wanted or (a * 1000 != b if given == PER_LITER else a != b * 1000)
+            or not beside_unit(a, given, source) or not beside_unit(b, wanted, text) or (b, "") not in set(claim)):
         raise ValueError("invalid cell count conversion")
-    return {(b, "")} | ({(Decimal(109), "")} if result else set())
+    return {(b, "")} | ({(Decimal(109), "")} if wanted == PER_LITER else set())
 
 
 STEP = re.compile(r"([\d.,]+)\s*([+*/×÷−-])\s*([\d.,]+)\s*=\s*([\d.,]+)")
@@ -279,10 +286,13 @@ STEP = re.compile(r"([\d.,]+)\s*([+*/×÷−-])\s*([\d.,]+)\s*=\s*([\d.,]+)")
 
 def worked(steps, inputs):
     """The results of a declared working, as for a corrected calcium: 4 - 2.1 = 1.9, 1.9 * 0.8 = 1.52, 9.7 + 1.52 = 11.2.
-    Every operand stands in the source or in the case, or is the result of a step before it."""
+    Every operand stands in the source or in the case, or is the result of a step before it. Each result keeps its units:
+    a sum needs one and the same, a product or quotient of two measured values may be in a third one ("?")."""
     if not isinstance(steps, list) or not 2 <= len(steps) <= 4:
         raise ValueError("a working has two to four steps")
-    pool, results = {number for number, _ in inputs}, set()
+    pool, results = {}, {}
+    for number, unit in inputs:
+        pool.setdefault(number, set()).add(unit)
     for step in steps:
         row = STEP.fullmatch(normalized(str(step)))
         if not row:
@@ -290,11 +300,20 @@ def worked(steps, inputs):
         a, b, c = value(row[1]), value(row[3]), value(row[4])
         if a not in pool or b not in pool or row[2] in "/÷" and not b:
             raise ValueError("a step uses a number that is in no source, case or earlier step")
-        exact = a + b if row[2] == "+" else a * b if row[2] in "*×" else a / b if row[2] in "/÷" else a - b
+        left, right = pool[a], pool[b]
+        if row[2] in "+-−":
+            units = {u if u not in ("", "?") else v for u in left for v in right if "?" in (u, v) or _compatible(u, v)}
+            if not units:
+                raise ValueError("a step adds two different units")
+            exact = a + b if row[2] == "+" else a - b
+        else:
+            units = {u for u in left | right if u} or {""}
+            if any(left - {""}) and any(right - {""}):
+                units.add("?")
+            exact = a * b if row[2] in "*×" else a / b
         if exact.quantize(Decimal(1).scaleb(c.as_tuple().exponent), rounding=ROUND_HALF_UP) != c:
             raise ValueError("a step does not add up")
-        pool.add(c)
-        results.add(c)
+        pool[c] = results[c] = units
     return results
 
 
@@ -377,12 +396,17 @@ def verify_claim(claim, evidence, lookup, question_inputs=()):
     # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
     facts = list(quantities(claim))
     supplied = {token for pair in evidence.get("conversions", []) for token in
-                acuity(pair, facts, cited) or cells(pair, facts, cited) or metric(pair, facts, claim, "\n".join(quoted)) or {converted(pair, facts, cited)}}
+                acuity(pair, facts, cited) or cells(pair, facts, claim, "\n".join(quoted)) or metric(pair, facts, claim, "\n".join(quoted)) or {converted(pair, facts, cited)}}
     # Only direct inputs may be operands. Never feed a result back into the pool.
     inputs = cited.union(*(quantities(text) for text in question_inputs))
-    results = worked(evidence["steps"], inputs) if "steps" in evidence else ()
+    results = worked(evidence["steps"], inputs) if "steps" in evidence else {}
+    printed = normalized("\n".join((*quoted, *question_inputs))).casefold()
     for number, unit in demanded(claim):
-        if (number, unit) in supplied or number in results or any(n == number and _compatible(unit, u) for n, u in inputs):
+        units = results.get(number, ())
+        # A result stands with the unit of its working. A third unit (mL/min from age, weight and creatinine) is printed there.
+        if unit in units or unit and {"", "?"} & set(units) and unit in printed:
+            continue
+        if (number, unit) in supplied or any(n == number and _compatible(unit, u) for n, u in inputs):
             continue
         if not _one_step(number, unit, inputs):
             raise ValueError(f"unverified number {number} {unit}".rstrip())

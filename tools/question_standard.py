@@ -598,11 +598,16 @@ def explanation_rules(q, reference=None, *, revision=True):
     if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
                         for line in lines):
         bad.add("key-note")
+    def whole(i):
+        """A labelled line together with the lines that go on under it."""
+        after = next((j for j in range(i + 1, len(lines)) if lines[j].strip() and j not in under), len(lines))
+        return " ".join(line.strip() for line in lines[i:after] if line.strip())
+
     multiple = len(q["accepted"]) > 1
     if multiple and len(notes) != 1:
         bad.add("key-note")
     for i in notes:
-        note = lines[i].partition(":")[2].strip()
+        note = whole(i).partition(":")[2].strip()
         valid = multiple_credit(q, note, he) if multiple else (not revision or states_conflict(note))
         if not note or not lines[i].startswith(KEY_NOTE[he]) or not valid:
             bad.add("key-note")
@@ -610,7 +615,7 @@ def explanation_rules(q, reference=None, *, revision=True):
                 "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
             bad.add("key-note")
     for i in updates:
-        if not re.search(r"\b(?:19|20)\d{2}\b", lines[i]):
+        if not re.search(r"\b(?:19|20)\d{2}\b", whole(i)):
             bad.add("current-practice")
 
     prose = "\n".join(body)
