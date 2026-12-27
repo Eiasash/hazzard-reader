@@ -2302,6 +2302,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid td[data-paired-fields] .row-band {display:block;padding:7px 8px;background:var(--table-head);margin:0 0 4px}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name {background:var(--pale)}
+/* A Hebrew field that holds only a number keeps its full stop behind it: "60%.", never ".60%". */
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table [data-number-cell] {direction:ltr;text-align:right}
 /* A name with words beside it: the name is bold, the words are plain. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name[data-row-name-lead] {font-weight:400}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name strong {font-weight:700}

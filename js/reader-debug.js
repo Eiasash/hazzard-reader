@@ -165,6 +165,8 @@
           totals.set(key,t);
         }
         for(const [key,t] of totals)u.grades(detail.kind,key,...t);
+        const sums=[...totals.values()].reduce((a,t)=>[a[0]+t[0],a[1]+t[3]],[0,0]);
+        u.step('exam result',detail.kind,...sums);
       }
     }
 
