@@ -1975,6 +1975,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 #copy.reading-copy li+li {margin-block-start:5px}
 #copy.reading-copy li::marker {color:var(--blue)}
+#copy.reading-copy ol > li::marker {font-weight:700}
 #copy.reading-copy .book-bullets > li > p:not([hidden]) {margin-block:0}
 #copy .book-lead {display:block;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);margin-block:0 var(--heading-gap)}
 .reading-paragraph-break {display:block;height:var(--prose-gap)}

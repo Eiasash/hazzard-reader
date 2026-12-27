@@ -610,6 +610,8 @@ window.HazzardStorage = (() => {
     try{putRaw(key,JSON.stringify(next));}catch(error){throw storageFull(error);}
     unreadable.delete(key);
     if(key===REMOVALS_KEY)applySavedRemovals(next);
+    if(key===HazzardPlan.KEY&&installed&&snapshotsAvailable)
+      transaction('readwrite',store=>store.delete(noteId)).catch(error=>setError('snapshot',snapshotFailure(error),error));
     snapshot();
   }
   function snapshotTime(at){
@@ -1139,13 +1141,13 @@ window.HazzardStorage = (() => {
   // Chrome may acknowledge edits before flushing its local storage. Remember
   // only the question edits, never the timer or exam date sharing their key.
   // A replay must start at the exact previous note, including its timestamp.
-  function rememberNote(id,before,after){
+  function rememberNote(id,before,after,initial){
     if(!installed||volume||!snapshotsAvailable)return;
     transaction('readwrite',store=>{
       const read=store.get(noteId);
       read.onsuccess=()=>{
-        const changes=read.result?.changes||[];
-        store.put({id:noteId,changes:[...changes.slice(1-GRADE_HISTORY),{id,before,after}]});
+        const changes=initial?[]:read.result?.changes||[];
+        store.put({id:noteId,changes:[...changes.slice(1-GRADE_HISTORY),{id,before,after,initial}]});
       };
     }).catch(error=>setError('snapshot',snapshotFailure(error),error));
   }
@@ -1154,8 +1156,8 @@ window.HazzardStorage = (() => {
     const row=await transaction('readonly',store=>store.get(noteId));
     if(!Array.isArray(row?.changes))return;
     const key=HazzardPlan.KEY,raw=rawValue(key);
-    if(!validRaw(key,raw))return;
-    const plan=JSON.parse(raw);
+    if(raw===null?!row.changes[0]?.initial:!validRaw(key,raw))return;
+    const plan=raw===null?HazzardPlan.empty():JSON.parse(raw);
     let changed=false;
     for(const {id,before,after} of row.changes){
       if(!HazzardMCQ.questionId(id)||!after||after.at<=(before?.at||0))continue;

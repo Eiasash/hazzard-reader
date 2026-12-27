@@ -254,9 +254,33 @@ function displayMathSigns(root){
     hidden.className='reader-symbol-original';original.before(wrap);hidden.append(original);wrap.append(hidden);
   }
 }
+// An ordered instruction can open with a short action or condition.
+// Keep explicit emphasis, including any dose or warning later in the step.
+function stepLeads(root){
+  if(!root.matches('.study-page'))return;
+  for(const item of root.querySelectorAll('ol > li')){
+    if(item.closest('table,.study-test,[data-reader-metadata],.reading-past-list')||item.querySelector('.step-lead'))continue;
+    const body=item.querySelector(':scope > p:first-child')||item;
+    const walk=proseWalker(body);
+    let node;
+    while((node=walk.nextNode())&&!node.data.trim()){}
+    if(!node||node.parentElement.closest('strong,b,a,button,[data-reader-metadata]'))continue;
+    // A complete phrase, never a word count or the width of the screen.
+    const lead=node.data.match(/^\s*((?:[A-Z][^.!?:,\n]{2,68}?)(?:[.!?:](?=\s|$)|(?=,\s|\s+because\s)))/u);
+    if(!lead||lead[1].trim().split(/\s+/).length<2)continue;
+    // Leave a pure inventory of short findings at normal weight.
+    if(lead[0].length===node.length&&!node.nextSibling&&
+       ![...item.parentElement.children].some(li=>li.querySelector('ul,ol,strong:not(.step-lead)')||
+           /^(?:If|When|After|Before|Ask|Avoid|Check|Give|Take|Stop|Treat|Use|Write)\b/.test(li.textContent.trim())))continue;
+    if(lead[0].length<node.length)node.splitText(lead[0].length);
+    const label=document.createElement('strong');label.className='step-lead';
+    node.before(label);label.append(node);
+  }
+}
 function layOutReadableBlocks(root,{book=false}={}){
   if(!root)return;
   displayMathSigns(root);
+  if(!book)stepLeads(root);
   const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';
   const excluded='[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former,.source-aside,.mcq-stem,.mcq-options,.chapter-sources,.reading-sources,.read-exam-source,summary,figure,.study-source-note,.meta';
   for(const block of root.querySelectorAll(selector)){
