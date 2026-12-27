@@ -5381,7 +5381,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Exam: worsening while lying on the back earned credit. Clinically, lumbar stenosis usually improves when supine or flexed and worsens with extension.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Sitting tends to flex the lumbar spine and relieve symptoms rather than provoke them.\n**B. הכאב מחמיר בהליכה בעליה.** Walking downhill tends to extend the back. Leaning forward uphill can ease symptoms.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Pain triggered by lifting or turning in bed can occur with a vertebral compression fracture.\n**D. הכאב מחמיר בשכיבה על הגב.** The credited position conflicts with the usual pattern. Lying on the back often brings relief.\n\nTrap: Ask whether leaning over a shopping cart helps while the patient keeps walking. Flexion creates more space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631–1633, 1636, Table 102-3.",
+    "explanation": "**By exclusion, the exam's answer is pain that worsens when lying on the back. Stenosis should not hurt on sitting up or cause severe pain on lifting, and walking uphill often eases it.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Stenosis should not hurt on going from lying to sitting, and sitting itself relieves it. Pain on sitting up is the pattern of mechanical low back pain.\n**B. הכאב מחמיר בהליכה בעליה.** Walking uphill bends the spine slightly forward and often eases stenosis. Walking downhill extends the spine and makes the pain worse.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Stenosis should not cause severe pain on lifting. Severe pain that began suddenly and worsens on lifting, coughing or rolling in bed suggests a vertebral compression fracture.\n**D. הכאב מחמיר בשכיבה על הגב.** This is the choice that remains once the others fall. At the bedside expect the opposite: lying on the back eases stenosis, while lying on the belly, standing and walking downhill worsen it.\n\nTrap: It is tempting to choose walking uphill, because stenosis hurts on walking. But going uphill the spine bends slightly forward, and bending forward gives the nerve roots more space.\n\nKey note: The key credits pain that worsens when lying on the back. Hazzard describes relief in that position, as with bending forward and squatting.\n\nReference · Hazzard 8e, ch. 102, pp. 1631–1634, 1636, Tables 102-3 and 102-4, and ch. 52, p. 782.",
     "ref": "Hazzard 7e · p. 1884",
     "images": [],
     "topic": 55,
@@ -5405,34 +5405,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הכאב מחמיר במעבר משכיבה לישיבה.** Sitting tends to flex the lumbar spine and relieve symptoms rather than provoke them."
+          "body": ". הכאב מחמיר במעבר משכיבה לישיבה.** Stenosis should not hurt on going from lying to sitting, and sitting itself relieves it. Pain on sitting up is the pattern of mechanical low back pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הכאב מחמיר בהליכה בעליה.** Walking downhill tends to extend the back. Leaning forward uphill can ease symptoms."
+          "body": ". הכאב מחמיר בהליכה בעליה.** Walking uphill bends the spine slightly forward and often eases stenosis. Walking downhill extends the spine and makes the pain worse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הכאב מחמיר בהרמה של חפצים כבדים.** Pain triggered by lifting or turning in bed can occur with a vertebral compression fracture."
+          "body": ". הכאב מחמיר בהרמה של חפצים כבדים.** Stenosis should not cause severe pain on lifting. Severe pain that began suddenly and worsens on lifting, coughing or rolling in bed suggests a vertebral compression fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הכאב מחמיר בשכיבה על הגב.** The credited position conflicts with the usual pattern. Lying on the back often brings relief."
+          "body": ". הכאב מחמיר בשכיבה על הגב.** This is the choice that remains once the others fall. At the bedside expect the opposite: lying on the back eases stenosis, while lying on the belly, standing and walking downhill worsen it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Exam: worsening while lying on the back earned credit. Clinically, lumbar stenosis usually improves when supine or flexed and worsens with extension.**\n"
+        "text": "**By exclusion, the exam's answer is pain that worsens when lying on the back. Stenosis should not hurt on sitting up or cause severe pain on lifting, and walking uphill often eases it.**\n"
       },
       {
         "options": [
@@ -5455,7 +5455,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ask whether leaning over a shopping cart helps while the patient keeps walking. Flexion creates more space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631–1633, 1636, Table 102-3."
+        "text": "\nTrap: It is tempting to choose walking uphill, because stenosis hurts on walking. But going uphill the spine bends slightly forward, and bending forward gives the nerve roots more space.\n\nKey note: The key credits pain that worsens when lying on the back. Hazzard describes relief in that position, as with bending forward and squatting.\n\nReference · Hazzard 8e, ch. 102, pp. 1631–1634, 1636, Tables 102-3 and 102-4, and ch. 52, p. 782."
       }
     ]
   },
@@ -183387,7 +183387,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A hidden vertebral fracture is least likely given the negative bone scan and magnetic resonance imaging (MRI). The disc changes could still be incidental.**\n\n**A. שרירים תפוסים בגב בשל שימוש בנעליים חדשות.** Muscle strain is a mechanical cause of low back pain, and her pain began when she started walking in new shoes, so the timing fits.\n**B. ניוון של הדיסקים בין החוליות הלומבריות.** Disc degeneration is seen on her MRI and can cause low back pain, although the same changes are often found without symptoms.\n**C. בלט דיסק קל לימין בין חוליה L3 לבין חוליה L4.** The bulge could contribute, but imaging alone cannot establish that. In one study, 52% of people without back pain had a disc bulge on MRI.\n**D. שבר אוסטאופורוטי זעיר שלא נראה בהדמיה.** A plain film can miss a new vertebral fracture. Here the bone scan and MRI show no fracture, and her pain has persisted beyond the usual 4 to 6 weeks.\n\nTrap: A visible disc bulge can distract from a simple muscle strain. The timing of her new shoes still matters.\n\nReference · Hazzard 8e, ch. 102, pp. 1630–1631, 1636.",
+    "explanation": "**When neither the bone scan nor the MRI shows a fracture, a tiny hidden fracture is the least likely cause. Muscle strain and disc changes remain possible causes.**\n\n**A. שרירים תפוסים בגב בשל שימוש בנעליים חדשות.** Muscle strain is a mechanical cause of low back pain, and her pain began when she started walking in new shoes, so the timing fits.\n**B. ניוון של הדיסקים בין החוליות הלומבריות.** Disc degeneration is seen on her MRI and can cause low back pain, although the same changes are often found without symptoms.\n**C. בלט דיסק קל לימין בין חוליה L3 לבין חוליה L4.** The bulge could contribute, but imaging alone cannot establish that. In one study, 52% of people without back pain had a disc bulge on MRI.\n**D. שבר אוסטאופורוטי זעיר שלא נראה בהדמיה.** A plain film can miss a new vertebral fracture, but on MRI a fresh one shows marrow edema. Here the bone scan and MRI show no fracture, and her pain has persisted beyond the usual 4 to 6 weeks.\n\nTrap: It is tempting to strike out the disc bulge, because bulges are common in people without pain. That leaves the bulge an unproven cause, whereas two scans without a sign of fracture speak directly against a fracture.\n\nReference · Hazzard 8e, ch. 102, pp. 1630–1631, 1636; Miao et al., Radiological Diagnosis and Advances in Imaging of Vertebral Compression Fractures 2024, sections 4.3 and 4.4.",
     "ref": "Hazzard 7e · p. 1736",
     "images": [],
     "topic": 55,
@@ -183427,13 +183427,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". שבר אוסטאופורוטי זעיר שלא נראה בהדמיה.** A plain film can miss a new vertebral fracture. Here the bone scan and MRI show no fracture, and her pain has persisted beyond the usual 4 to 6 weeks."
+          "body": ". שבר אוסטאופורוטי זעיר שלא נראה בהדמיה.** A plain film can miss a new vertebral fracture, but on MRI a fresh one shows marrow edema. Here the bone scan and MRI show no fracture, and her pain has persisted beyond the usual 4 to 6 weeks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A hidden vertebral fracture is least likely given the negative bone scan and magnetic resonance imaging (MRI). The disc changes could still be incidental.**\n"
+        "text": "**When neither the bone scan nor the MRI shows a fracture, a tiny hidden fracture is the least likely cause. Muscle strain and disc changes remain possible causes.**\n"
       },
       {
         "options": [
@@ -183456,7 +183456,7 @@
         ]
       },
       {
-        "text": "\nTrap: A visible disc bulge can distract from a simple muscle strain. The timing of her new shoes still matters.\n\nReference · Hazzard 8e, ch. 102, pp. 1630–1631, 1636."
+        "text": "\nTrap: It is tempting to strike out the disc bulge, because bulges are common in people without pain. That leaves the bulge an unproven cause, whereas two scans without a sign of fracture speak directly against a fracture.\n\nReference · Hazzard 8e, ch. 102, pp. 1630–1631, 1636; Miao et al., Radiological Diagnosis and Advances in Imaging of Vertebral Compression Fractures 2024, sections 4.3 and 4.4."
       }
     ]
   },
@@ -201357,7 +201357,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Leg pain with numbness or heaviness suggests neurogenic claudication from lumbar stenosis. Relief on leaning forward strengthens that diagnosis.**\n\n**A. הכאב מוחמר בישיבה, ומוחמר במעבר משכיבה לישיבה.** Sitting flexes the spine and relieves the symptoms of lumbar stenosis, so pain that worsens on sitting points away from it. Pain on going from lying to sitting, or on bending, is a characteristic of mechanical low back pain.\n**B. הכאב מוקל בהליכה במישור בירידה ולא במישור בעלייה.** Walking with the lower back extended tends to aggravate narrowing of the lumbar canal.\n**C. הכאב מקרין לצוואר וגב עליון ולא לרגליים.** Lumbar canal narrowing typically causes symptoms in the legs, so radiation toward the neck argues against it.\n**D. הכאב מתחיל ברגליים, מלווה בנימול, רדימות, כיווצים ותחושת שריפה.** Heaviness, numbness, cramping and burning in the legs are what patients with neurogenic claudication from lumbar stenosis report. The symptoms are usually worse with extension of the spine, so patients often lean forward as they walk, the shopping cart sign.\n\nTrap: Going downhill seems easier on the legs, but it extends the lower back and may worsen symptoms.\n\nReference · Hazzard 8e, ch. 102, pp. 1632–1633, 1636, Table 102-3; Hazzard 8e, p. 782; Harrison 22e, p. 130.",
+    "explanation": "**Leg pain with numbness or heaviness suggests neurogenic claudication from lumbar stenosis. Relief on leaning forward strengthens that diagnosis.**\n\n**A. הכאב מוחמר בישיבה, ומוחמר במעבר משכיבה לישיבה.** Sitting flexes the spine and relieves the symptoms of lumbar stenosis, so pain that worsens on sitting points away from it. Pain on going from lying to sitting, or on bending, is a characteristic of mechanical low back pain.\n**B. הכאב מוקל בהליכה במישור בירידה ולא במישור בעלייה.** The direction is reversed: walking downhill extends the spine and worsens stenosis, while walking uphill bends her slightly forward and is often easier. Leg pain that comes on with walking and eases on simply stopping would fit vascular claudication.\n**C. הכאב מקרין לצוואר וגב עליון ולא לרגליים.** Lumbar canal narrowing typically causes symptoms in the legs, so radiation toward the neck argues against it. Neck pain with pain or numbness in the shoulder or arm fits cervical radiculopathy.\n**D. הכאב מתחיל ברגליים, מלווה בנימול, רדימות, כיווצים ותחושת שריפה.** Heaviness, numbness, cramping and burning in the legs are what patients with neurogenic claudication from lumbar stenosis report. The symptoms are usually worse with extension of the spine, so patients often lean forward as they walk, the shopping cart sign.\n\nTrap: Going downhill seems easier on the legs, but it extends the lower back and may worsen symptoms.\n\nReference · Hazzard 8e, ch. 102, pp. 1632–1633, 1636, Table 102-3; Hazzard 8e, p. 782; Harrison 22e, pp. 130, 2172.",
     "ref": "Hazzard 8e · p. 1632 · Table 102-3",
     "images": [],
     "topic": 55,
@@ -201383,14 +201383,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הכאב מוקל בהליכה במישור בירידה ולא במישור בעלייה.** Walking with the lower back extended tends to aggravate narrowing of the lumbar canal."
+          "body": ". הכאב מוקל בהליכה במישור בירידה ולא במישור בעלייה.** The direction is reversed: walking downhill extends the spine and worsens stenosis, while walking uphill bends her slightly forward and is often easier. Leg pain that comes on with walking and eases on simply stopping would fit vascular claudication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הכאב מקרין לצוואר וגב עליון ולא לרגליים.** Lumbar canal narrowing typically causes symptoms in the legs, so radiation toward the neck argues against it."
+          "body": ". הכאב מקרין לצוואר וגב עליון ולא לרגליים.** Lumbar canal narrowing typically causes symptoms in the legs, so radiation toward the neck argues against it. Neck pain with pain or numbness in the shoulder or arm fits cervical radiculopathy."
         }
       ],
       [
@@ -201426,7 +201426,7 @@
         ]
       },
       {
-        "text": "\nTrap: Going downhill seems easier on the legs, but it extends the lower back and may worsen symptoms.\n\nReference · Hazzard 8e, ch. 102, pp. 1632–1633, 1636, Table 102-3; Hazzard 8e, p. 782; Harrison 22e, p. 130."
+        "text": "\nTrap: Going downhill seems easier on the legs, but it extends the lower back and may worsen symptoms.\n\nReference · Hazzard 8e, ch. 102, pp. 1632–1633, 1636, Table 102-3; Hazzard 8e, p. 782; Harrison 22e, pp. 130, 2172."
       }
     ]
   },
@@ -226135,7 +226135,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Consider injectable salmon calcitonin as adjunctive analgesia within 10 days of an acute vertebral fracture in hospital.**\n\n**A. Calcitonin.** Give 50 to 100 international units daily by subcutaneous or intramuscular injection for up to 4 weeks.\n**B. Vertebroplasty.** Use of a blood thinner is a contraindication to vertebroplasty, and he takes apixaban. Without that barrier, cement augmentation is an option when severe fracture pain persists despite conservative management.\n**C. Gabapentin.** Burning or radiating neuropathic pain would support a gabapentinoid, whereas his focal pain is linked to loading a newly fractured vertebra.\n**D. Oxycodone.** An opioid can help severe pain when tolerated. Delirium on another opioid favors a different drug class.\n\nTrap: Vertebroplasty may be considered for continuing severe pain, but he is currently anticoagulated.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1066 and Ch. 102, p. 1638; National Osteoporosis Guideline Group 2024, Section 8, p. 44.",
+    "explanation": "**In hospital, injected calcitonin adds pain relief within 10 days of a vertebral fracture. He is on day five, morphine caused delirium, and apixaban rules out cement.**\n\n**A. Calcitonin.** Pain keeps him from standing, and calcitonin eases the pain of a fresh fracture at rest and when walking. Give 50 to 100 international units daily by subcutaneous or intramuscular injection for up to 4 weeks.\n**B. Vertebroplasty.** Use of a blood thinner is a contraindication to vertebroplasty, and he takes apixaban. Without that barrier, cement is kept for severe fracture pain that persists despite conservative care, and it is not routine today.\n**C. Gabapentin.** Gabapentin may help chronic nerve pain, such as diabetic neuropathy, whereas his focal pain comes from a newly fractured vertebra. After a fracture, gabapentin is avoided unless nothing safer exists.\n**D. Oxycodone.** An opioid can help severe pain when tolerated. Delirium on another opioid favors a different drug class.\n\nTrap: Vertebroplasty may be considered for continuing severe pain, but he is currently anticoagulated.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1066 and Ch. 102, p. 1638; National Osteoporosis Guideline Group 2024, Section 8, p. 44; Ebeling et al., American Society for Bone and Mineral Research 2019; American Geriatrics Society Beers Criteria 2023.",
     "ref": "Hazzard 8e, Ch. 68, pp. 1064, 1066 and Ch. 102, p. 1638; National Osteoporosis Guideline Group 2024, Section 8, p. 44",
     "images": [],
     "topic": 14,
@@ -226157,21 +226157,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Calcitonin.** Give 50 to 100 international units daily by subcutaneous or intramuscular injection for up to 4 weeks."
+          "body": ". Calcitonin.** Pain keeps him from standing, and calcitonin eases the pain of a fresh fracture at rest and when walking. Give 50 to 100 international units daily by subcutaneous or intramuscular injection for up to 4 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vertebroplasty.** Use of a blood thinner is a contraindication to vertebroplasty, and he takes apixaban. Without that barrier, cement augmentation is an option when severe fracture pain persists despite conservative management."
+          "body": ". Vertebroplasty.** Use of a blood thinner is a contraindication to vertebroplasty, and he takes apixaban. Without that barrier, cement is kept for severe fracture pain that persists despite conservative care, and it is not routine today."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gabapentin.** Burning or radiating neuropathic pain would support a gabapentinoid, whereas his focal pain is linked to loading a newly fractured vertebra."
+          "body": ". Gabapentin.** Gabapentin may help chronic nerve pain, such as diabetic neuropathy, whereas his focal pain comes from a newly fractured vertebra. After a fracture, gabapentin is avoided unless nothing safer exists."
         }
       ],
       [
@@ -226184,7 +226184,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Consider injectable salmon calcitonin as adjunctive analgesia within 10 days of an acute vertebral fracture in hospital.**\n"
+        "text": "**In hospital, injected calcitonin adds pain relief within 10 days of a vertebral fracture. He is on day five, morphine caused delirium, and apixaban rules out cement.**\n"
       },
       {
         "options": [
@@ -226207,7 +226207,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vertebroplasty may be considered for continuing severe pain, but he is currently anticoagulated.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1066 and Ch. 102, p. 1638; National Osteoporosis Guideline Group 2024, Section 8, p. 44."
+        "text": "\nTrap: Vertebroplasty may be considered for continuing severe pain, but he is currently anticoagulated.\n\nReference · Hazzard 8e, Ch. 68, pp. 1064, 1066 and Ch. 102, p. 1638; National Osteoporosis Guideline Group 2024, Section 8, p. 44; Ebeling et al., American Society for Bone and Mineral Research 2019; American Geriatrics Society Beers Criteria 2023."
       }
     ],
     "content_changed": true
@@ -229893,7 +229893,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Steroid-dependent lung disease implies prolonged glucocorticoid exposure, an explicit back pain red flag. Diabetes also raises concern through immunosuppression.**\n\n**A. רקע של סוכרת מטופלת באינסולין.** Diabetes is also listed as a risk through immunosuppression. It matters especially when spinal infection is suspected.\n**B. רקע של COPD קשה תלוי בסטרואידים.** Severe chronic obstructive pulmonary disease that depends on steroids means prolonged glucocorticoid exposure. New back pain in such a patient may come from a vertebral fracture or an infection.\n**C. משך סימנים מעל שבועיים.** Back pain lasting less than 4 weeks is acute. Persistence beyond six weeks raises concern even without other warning signs.\n**D. כאב מוקל בכפיפה קדימה.** Relief on bending forward is typical of lumbar spinal stenosis, because flexion widens the spinal canal. It points to a mechanical cause rather than a systemic one.\n\nTrap: Waiting six weeks before investigating new pain could miss a vertebral fracture in a patient taking long-term steroids.\n\nKey note: Only steroid dependence was credited, but the red-flag table also includes diabetes mellitus as an example of immunosuppression. The patient with diabetes therefore has a relevant risk factor as well.\n\nReference · Hazzard 8e, ch. 102, pp. 1630, 1632, 1636, Table 102-7, and ch. 101, p. 1618; Harrison 22e, p. 3563.",
+    "explanation": "**Steroid-dependent lung disease implies prolonged glucocorticoid exposure, an explicit back pain red flag. Diabetes also raises concern through immunosuppression.**\n\n**A. רקע של סוכרת מטופלת באינסולין.** Diabetes is a red flag too, as a cause of immunosuppression, above all when spinal infection is suspected. When diabetes and long steroid use are both offered, choose the steroids. They also raise the risk of fracture.\n**B. רקע של COPD קשה תלוי בסטרואידים.** Severe chronic obstructive pulmonary disease that depends on steroids means prolonged glucocorticoid exposure. New back pain in such a patient may come from a vertebral fracture or an infection.\n**C. משך סימנים מעל שבועיים.** Back pain lasting less than 4 weeks is acute. Persistence beyond six weeks raises concern even without other warning signs.\n**D. כאב מוקל בכפיפה קדימה.** Relief on bending forward is typical of lumbar spinal stenosis, because flexion widens the spinal canal. It points to a mechanical cause rather than a systemic one.\n\nTrap: Waiting six weeks before investigating new pain could miss a vertebral fracture in a patient taking long-term steroids.\n\nKey note: Only steroid dependence was credited, but the red-flag table also includes diabetes mellitus as an example of immunosuppression. The patient with diabetes therefore has a relevant risk factor as well.\n\nReference · Hazzard 8e, ch. 102, pp. 1630, 1631, 1632, 1636, Table 102-7, and ch. 101, p. 1618; Harrison 22e, p. 3563.",
     "ref": "Hazzard 7e · p. 1887 · Table 122-7",
     "images": [],
     "topic": 55,
@@ -229915,7 +229915,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רקע של סוכרת מטופלת באינסולין.** Diabetes is also listed as a risk through immunosuppression. It matters especially when spinal infection is suspected."
+          "body": ". רקע של סוכרת מטופלת באינסולין.** Diabetes is a red flag too, as a cause of immunosuppression, above all when spinal infection is suspected. When diabetes and long steroid use are both offered, choose the steroids. They also raise the risk of fracture."
         }
       ],
       [
@@ -229965,7 +229965,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting six weeks before investigating new pain could miss a vertebral fracture in a patient taking long-term steroids.\n\nKey note: Only steroid dependence was credited, but the red-flag table also includes diabetes mellitus as an example of immunosuppression. The patient with diabetes therefore has a relevant risk factor as well.\n\nReference · Hazzard 8e, ch. 102, pp. 1630, 1632, 1636, Table 102-7, and ch. 101, p. 1618; Harrison 22e, p. 3563."
+        "text": "\nTrap: Waiting six weeks before investigating new pain could miss a vertebral fracture in a patient taking long-term steroids.\n\nKey note: Only steroid dependence was credited, but the red-flag table also includes diabetes mellitus as an example of immunosuppression. The patient with diabetes therefore has a relevant risk factor as well.\n\nReference · Hazzard 8e, ch. 102, pp. 1630, 1631, 1632, 1636, Table 102-7, and ch. 101, p. 1618; Harrison 22e, p. 3563."
       }
     ]
   },
@@ -269332,7 +269332,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Gradual compression of upper or middle thoracic vertebrae often causes little pain. Increasing kyphosis with loss of stature warrants looking for clinically silent vertebral fractures.**\n\n**A. Thoracic vertebral compression fractures.** Slow compression in the upper or middle thoracic spine often causes little pain.\n**B. Diffuse idiopathic skeletal hyperostosis.** Look for flowing ossification along at least four adjacent vertebrae with relative preservation of disc height.\n**C. Lumbar disc degeneration.** Lumbar disc changes are common with age but explain the new thoracic deformity poorly.\n**D. Lumbar vertebral compression fractures.** Lumbar compression usually produces more striking mechanical pain than this slow upper-back change.\n\nTrap: Known lumbar disc degeneration should not distract from new thoracic rounding and loss of height.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1632, 1633, 1636 and NOGG 2024, section 3, p. 15.",
+    "explanation": "**Gradual compression of upper or middle thoracic vertebrae often causes little pain. Increasing kyphosis with loss of stature warrants looking for clinically silent vertebral fractures.**\n\n**A. Thoracic vertebral compression fractures.** Her 5 cm of lost height and her growing kyphosis point to vertebral fractures. In the upper and middle thoracic spine they often form slowly and without pain, so she recalls no severe episode.\n**B. Diffuse idiopathic skeletal hyperostosis.** Hyperostosis makes a spine stiff: bone flows along at least four adjacent vertebrae, and the discs keep their height. Her spine is getting shorter and rounder, which suggests fractures.\n**C. Lumbar disc degeneration.** Lumbar disc changes are common with age but explain the new thoracic deformity poorly.\n**D. Lumbar vertebral compression fractures.** Lumbar compression usually produces more striking mechanical pain than this slow upper-back change.\n\nTrap: Known lumbar disc degeneration should not distract from new thoracic rounding and loss of height.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1632, 1633, 1636 and NOGG 2024, section 3, p. 15.",
     "ref": "Hazzard 8e, Ch. 102, pp. 1631, 1632, 1633, 1636 and NOGG 2024, section 3, p. 15",
     "images": [],
     "topic": 55,
@@ -269356,14 +269356,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thoracic vertebral compression fractures.** Slow compression in the upper or middle thoracic spine often causes little pain."
+          "body": ". Thoracic vertebral compression fractures.** Her 5 cm of lost height and her growing kyphosis point to vertebral fractures. In the upper and middle thoracic spine they often form slowly and without pain, so she recalls no severe episode."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diffuse idiopathic skeletal hyperostosis.** Look for flowing ossification along at least four adjacent vertebrae with relative preservation of disc height."
+          "body": ". Diffuse idiopathic skeletal hyperostosis.** Hyperostosis makes a spine stiff: bone flows along at least four adjacent vertebrae, and the discs keep their height. Her spine is getting shorter and rounder, which suggests fractures."
         }
       ],
       [
@@ -611170,7 +611170,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer an epidural glucocorticoid injection for severe radiating pain matching the disc lesion despite initial conservative treatment.**\n\n**A. Vertebral augmentation.** Augmentation is for persistent severe pain from the fracture itself. His fracture pain is mild, and the severe pain runs down the leg.\n**B. Short course of calcitonin.** Calcitonin can ease the first weeks after a fracture. His fracture is 4 months old and the pain is radicular.\n**C. Lumbar decompression surgery.** Reserve surgery for continued disabling pain despite nonsurgical treatment when no progressive deficit is present.\n**D. Epidural glucocorticoid injection.** An injection can help persistent sciatica while the disc-related symptoms have time to settle.\n\nTrap: Lumbar decompression can be considered for persistent symptoms, but the examination shows no deficit requiring urgent surgery.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1638–1640.",
+    "explanation": "**Offer an epidural glucocorticoid injection for severe radiating pain matching the disc lesion despite initial conservative treatment.**\n\n**A. Vertebral augmentation.** Augmentation is for persistent severe pain from the fracture itself. His fracture pain is mild, and the severe pain runs down the leg.\n**B. Short course of calcitonin.** Calcitonin can ease the first weeks after a fracture. His fracture is 4 months old and the pain is radicular.\n**C. Lumbar decompression surgery.** Without a deficit, surgery for a disc waits until severe leg pain persists despite conservative care and an injection, and he has not had one. A severe or progressive neurologic deficit would call for surgery now, but his strength, reflexes and sphincters are normal.\n**D. Epidural glucocorticoid injection.** An injection can help persistent sciatica while the disc-related symptoms have time to settle.\n\nTrap: It is tempting to go to surgery because drugs and physical therapy have failed. But he has no neurologic deficit, and an epidural injection comes first.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1638–1640; Harrison 22e, p. 128.",
     "ref": "Hazzard 8e, Ch. 102, pp. 1632, 1638–1640",
     "images": [],
     "topic": 55,
@@ -611206,7 +611206,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lumbar decompression surgery.** Reserve surgery for continued disabling pain despite nonsurgical treatment when no progressive deficit is present."
+          "body": ". Lumbar decompression surgery.** Without a deficit, surgery for a disc waits until severe leg pain persists despite conservative care and an injection, and he has not had one. A severe or progressive neurologic deficit would call for surgery now, but his strength, reflexes and sphincters are normal."
         }
       ],
       [
@@ -611242,7 +611242,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lumbar decompression can be considered for persistent symptoms, but the examination shows no deficit requiring urgent surgery.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1638–1640."
+        "text": "\nTrap: It is tempting to go to surgery because drugs and physical therapy have failed. But he has no neurologic deficit, and an epidural injection comes first.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632, 1638–1640; Harrison 22e, p. 128."
       }
     ],
     "content_changed": true
@@ -656383,7 +656383,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Begin isometric abdominal strengthening. Pain confined to changes in spinal position suggests mechanical instability.**\n\n**A. Scheduled simple analgesics.** Simple analgesics may help persistent pain. Pain provoked only by spinal movement often responds poorly to medication alone.\n**B. Isometric abdominal strengthening.** Stabilization exercises target the movements that trigger his pain. Teach back protection during position changes as well.\n**C. Low-dose nortriptyline.** A pain adjuvant may help a neuropathic component. His pain follows a mechanical pattern without reported nerve symptoms.\n**D. Epidural glucocorticoid injection.** An injection may give short relief of leg pain from nerve root compression. He has back pain without leg symptoms, and his examination is normal.\n\nTrap: Before scheduling simple analgesics, ask whether he hurts at rest or only when changing position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1639–1640.",
+    "explanation": "**Begin isometric abdominal strengthening. Pain confined to changes in spinal position suggests mechanical instability.**\n\n**A. Scheduled simple analgesics.** Simple analgesics may help persistent pain. Pain provoked only by spinal movement often responds poorly to medication alone.\n**B. Isometric abdominal strengthening.** Stabilization exercises target the movements that trigger his pain. Teach back protection during position changes as well.\n**C. Low-dose nortriptyline.** Nortriptyline is only an add-on for back pain, and pain that comes only with movement often responds poorly to pain drugs. It was chosen as the milder tricyclic, but in old age it is avoided today, because it is strongly anticholinergic and sedating.\n**D. Epidural glucocorticoid injection.** An injection may give short relief of leg pain from nerve root compression. He has back pain without leg symptoms, and his examination is normal.\n\nTrap: Before scheduling simple analgesics, ask whether he hurts at rest or only when changing position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1639–1640 and Ch. 68, p. 1064; American Geriatrics Society Beers Criteria 2023.",
     "explanationParts": [
       {
         "text": "**Begin isometric abdominal strengthening. Pain confined to changes in spinal position suggests mechanical instability.**\n"
@@ -656409,7 +656409,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before scheduling simple analgesics, ask whether he hurts at rest or only when changing position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1639–1640."
+        "text": "\nTrap: Before scheduling simple analgesics, ask whether he hurts at rest or only when changing position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1639–1640 and Ch. 68, p. 1064; American Geriatrics Society Beers Criteria 2023."
       }
     ],
     "optionRationales": [
@@ -656431,7 +656431,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose nortriptyline.** A pain adjuvant may help a neuropathic component. His pain follows a mechanical pattern without reported nerve symptoms."
+          "body": ". Low-dose nortriptyline.** Nortriptyline is only an add-on for back pain, and pain that comes only with movement often responds poorly to pain drugs. It was chosen as the milder tricyclic, but in old age it is avoided today, because it is strongly anticholinergic and sedating."
         }
       ],
       [
@@ -658405,7 +658405,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mechanical low back pain fits the asymmetric spinal movement and weak hip extension. Passive motion of the hip is preserved.**\n\n**A. Primary hip joint disease.** Compare her measurements with expected passive motion of 40 degrees of abduction, more than 100 degrees of flexion and 20 degrees of internal rotation. None of her movements is restricted.\n**B. Sacral insufficiency fracture.** Osteoporosis and buttock pain warrant a check for focal sacral tenderness. That finding would increase suspicion of a fracture.\n**C. Spinal malignant neoplasm.** Tumor as a cause of back pain is suggested by gradually worsening nonpositional pain lasting more than a month with systemic symptoms and signs. Her two-week history with focal mechanical and motor findings does not fit that course.\n**D. Mechanical low back pain.** Asymmetric loss of lumbar range of motion and subtle weakness of hip extensors are characteristic physical findings of mechanical low back pain. A negative supine straight leg raise test does not exclude lumbar pathology.\n\nTrap: A sacral insufficiency fracture deserves consideration in an older woman with osteoporosis. Her asymmetric spinal movement and hip extensor weakness favor a lumbar source.\n\nReference · Hazzard 8e, Ch. 102, pp. 1633–1634.",
+    "explanation": "**Mechanical low back pain fits the asymmetric spinal movement and weak hip extension. Passive motion of the hip is preserved.**\n\n**A. Primary hip joint disease.** Compare her measurements with expected passive motion of 40 degrees of abduction, more than 100 degrees of flexion and 20 degrees of internal rotation. None of her movements is restricted.\n**B. Sacral insufficiency fracture.** A sacral fracture usually leaves the lumbar spine and leg strength normal, whereas her spinal motion is asymmetric and her hip extension is weak. With osteoporosis and buttock pain, still press on the sacrum: in a fracture this is very painful.\n**C. Spinal malignant neoplasm.** Tumor as a cause of back pain is suggested by gradually worsening nonpositional pain lasting more than a month with systemic symptoms and signs. Her two-week history with focal mechanical and motor findings does not fit that course.\n**D. Mechanical low back pain.** Asymmetric loss of lumbar range of motion and subtle weakness of hip extensors are characteristic physical findings of mechanical low back pain. A negative supine straight leg raise test does not exclude lumbar pathology.\n\nTrap: A sacral insufficiency fracture deserves consideration in an older woman with osteoporosis. Her asymmetric spinal movement and hip extensor weakness favor a lumbar source.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1633–1635.",
     "explanationParts": [
       {
         "text": "**Mechanical low back pain fits the asymmetric spinal movement and weak hip extension. Passive motion of the hip is preserved.**\n"
@@ -658431,7 +658431,7 @@
         ]
       },
       {
-        "text": "\nTrap: A sacral insufficiency fracture deserves consideration in an older woman with osteoporosis. Her asymmetric spinal movement and hip extensor weakness favor a lumbar source.\n\nReference · Hazzard 8e, Ch. 102, pp. 1633–1634."
+        "text": "\nTrap: A sacral insufficiency fracture deserves consideration in an older woman with osteoporosis. Her asymmetric spinal movement and hip extensor weakness favor a lumbar source.\n\nReference · Hazzard 8e, Ch. 102, pp. 1631, 1633–1635."
       }
     ],
     "optionRationales": [
@@ -658446,7 +658446,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sacral insufficiency fracture.** Osteoporosis and buttock pain warrant a check for focal sacral tenderness. That finding would increase suspicion of a fracture."
+          "body": ". Sacral insufficiency fracture.** A sacral fracture usually leaves the lumbar spine and leg strength normal, whereas her spinal motion is asymmetric and her hip extension is weak. With osteoporosis and buttock pain, still press on the sacrum: in a fracture this is very painful."
         }
       ],
       [
@@ -658494,7 +658494,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Suspect vertebral disc infection. A prosthetic valve and pain that persists at rest raise concern for infection even without fever.**\n\n**A. Vertebral disc infection.** A bloodstream infection can seed the disc. His artificial valve increases concern about an endovascular focus.\n**B. Pathological vertebral fracture.** A vertebral tumor often causes progressive pain that is worse at night. His abrupt onset and valve history make infection more concerning.\n**C. Lumbar disc herniation.** Mechanical disc disease causes abrupt positional back pain and L5 nerve-root deficits. Unremitting pain at rest, poor appetite, and an artificial heart valve point to infection rather than uncomplicated disc herniation.\n**D. Osteoporotic compression fracture.** A compression fracture can cause sudden pain with movement. New root weakness is unusual in an uncomplicated fracture.\n\nTrap: Before attributing the weakness to a lumbar disc herniation, ask whether rest relieves the pain and whether infection could have reached the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630–1631.",
+    "explanation": "**Suspect vertebral disc infection. A prosthetic valve and pain that persists at rest raise concern for infection even without fever.**\n\n**A. Vertebral disc infection.** A bloodstream infection can seed the disc. His artificial valve increases concern about an endovascular focus.\n**B. Pathological vertebral fracture.** A vertebra thinned by a tumor can also break suddenly, without an injury. Known cancer, or pain that had grown slowly for weeks and was worse at night, would suggest it. His artificial valve points to infection instead.\n**C. Lumbar disc herniation.** Mechanical disc disease causes abrupt positional back pain and L5 nerve-root deficits. Unremitting pain at rest, poor appetite, and an artificial heart valve point to infection rather than uncomplicated disc herniation.\n**D. Osteoporotic compression fracture.** A compression fracture can cause sudden pain with movement. New root weakness is unusual in an uncomplicated fracture.\n\nTrap: Before attributing the weakness to a lumbar disc herniation, ask whether rest relieves the pain and whether infection could have reached the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630–1631, 1636.",
     "explanationParts": [
       {
         "text": "**Suspect vertebral disc infection. A prosthetic valve and pain that persists at rest raise concern for infection even without fever.**\n"
@@ -658520,7 +658520,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before attributing the weakness to a lumbar disc herniation, ask whether rest relieves the pain and whether infection could have reached the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630–1631."
+        "text": "\nTrap: Before attributing the weakness to a lumbar disc herniation, ask whether rest relieves the pain and whether infection could have reached the spine.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630–1631, 1636."
       }
     ],
     "optionRationales": [
@@ -658535,7 +658535,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pathological vertebral fracture.** A vertebral tumor often causes progressive pain that is worse at night. His abrupt onset and valve history make infection more concerning."
+          "body": ". Pathological vertebral fracture.** A vertebra thinned by a tumor can also break suddenly, without an injury. Known cancer, or pain that had grown slowly for weeks and was worse at night, would suggest it. His artificial valve points to infection instead."
         }
       ],
       [
@@ -814544,7 +814544,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In one nonrandomized trial, vertebroplasty relieved fracture pain faster than conservative care in the first few days. Clinical outcomes at six weeks were no different.**\n\n**A. Vertebroplasty eases pain in the first days without better outcomes at six weeks.** The early advantage also disappeared at longer follow-up between 6 and 12 months.\n**B. Vertebroplasty injects bone cement after an inflated balloon has raised the end plate.** Balloon elevation belongs to kyphoplasty. In vertebroplasty, positioning opens the cleft before cement injection.\n**C. Kyphoplasty restores some vertebral height, and its evidence base is of high quality.** The study compared 40 treated patients with 20 who declined treatment, leaving scope for selection bias.\n**D. Kyphoplasty treats severe fracture pain and is offered before a trial of analgesics.** Try analgesics, calcitonin and exercise first. Reserve augmentation for severe persistent pain attributable to the fracture despite conservative care.\n\nTrap: Better pain scores and fewer fractures at one year after kyphoplasty do not establish high-quality evidence. Neither comparison was randomized.\n\nReference · Hazzard 8e, Ch. 102, p. 1638.",
+    "explanation": "**In one nonrandomized trial, vertebroplasty relieved fracture pain faster than conservative care in the first few days. Clinical outcomes at six weeks were no different.**\n\n**A. Vertebroplasty eases pain in the first days without better outcomes at six weeks.** The early advantage also disappeared at longer follow-up between 6 and 12 months.\n**B. Vertebroplasty injects bone cement after an inflated balloon has raised the end plate.** Balloon elevation belongs to kyphoplasty. In vertebroplasty, positioning opens the cleft before cement injection.\n**C. Kyphoplasty restores some vertebral height, and its evidence base is of high quality.** Kyphoplasty does restore some height, but the evidence for it is of low quality. The kyphoplasty study compared 40 treated patients with 20 who chose not to have the procedure, so the two groups may have differed from the start.\n**D. Kyphoplasty treats severe fracture pain and is offered before a trial of analgesics.** Try analgesics, calcitonin and exercise first. Reserve augmentation for severe persistent pain attributable to the fracture despite conservative care.\n\nTrap: Better pain scores and fewer fractures at one year after kyphoplasty do not establish high-quality evidence. Neither comparison was randomized.\n\nCurrent practice: Vertebral augmentation is not routine (American Society for Bone and Mineral Research, 2019). Vertebroplasty is no better than placebo, and evidence for kyphoplasty is insufficient. The early relief above was measured against conservative care, not against placebo.\n\nReference · Hazzard 8e, Ch. 102, p. 1638; Ebeling et al., American Society for Bone and Mineral Research 2019.",
     "ref": "Hazzard 8e, Ch. 102, p. 1638",
     "images": [],
     "topic": 55,
@@ -814577,7 +814577,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Kyphoplasty restores some vertebral height, and its evidence base is of high quality.** The study compared 40 treated patients with 20 who declined treatment, leaving scope for selection bias."
+          "body": ". Kyphoplasty restores some vertebral height, and its evidence base is of high quality.** Kyphoplasty does restore some height, but the evidence for it is of low quality. The kyphoplasty study compared 40 treated patients with 20 who chose not to have the procedure, so the two groups may have differed from the start."
         }
       ],
       [
@@ -814613,7 +814613,7 @@
         ]
       },
       {
-        "text": "\nTrap: Better pain scores and fewer fractures at one year after kyphoplasty do not establish high-quality evidence. Neither comparison was randomized.\n\nReference · Hazzard 8e, Ch. 102, p. 1638."
+        "text": "\nTrap: Better pain scores and fewer fractures at one year after kyphoplasty do not establish high-quality evidence. Neither comparison was randomized.\n\nCurrent practice: Vertebral augmentation is not routine (American Society for Bone and Mineral Research, 2019). Vertebroplasty is no better than placebo, and evidence for kyphoplasty is insufficient. The early relief above was measured against conservative care, not against placebo.\n\nReference · Hazzard 8e, Ch. 102, p. 1638; Ebeling et al., American Society for Bone and Mineral Research 2019."
       }
     ],
     "examForm": "statement"
