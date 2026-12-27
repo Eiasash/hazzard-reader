@@ -407,7 +407,7 @@
     "study-target": [
       "100s",
       "full",
-      "the 1990 acr criteria 94 sensitivity 91"
+      "temporal artery tenderness or decreased pulsation unrelated to cervical arteriosclerosis"
     ]
   },
   "mcq-187eadc07d0f6464af5a1c18": {
@@ -3975,6 +3975,11 @@
       "100",
       "full",
       "rheumatoid factor and antinuclear antibody testing are negative"
+    ],
+    "study-target": [
+      "100s",
+      "full",
+      "look for another connective tissue disease"
     ]
   },
   "mcq-d999fc66e84432d68688a775": {
@@ -11319,7 +11324,7 @@
     "study-target": [
       "100s",
       "full",
-      "responds to vitamin d replacement with calcium and phosphate"
+      "responds to vitamin d replacement with calcium or phosphate"
     ]
   },
   "mcq-e028d22aeed69c04c2cfe447": {
@@ -13055,7 +13060,7 @@
     "study-target": [
       "100s",
       "full",
-      "skip lesions cause an initial negative biopsy"
+      "keep the first steroid dose if the other findings fit"
     ]
   },
   "mcq-d4c5ac5942b6b8735e3ffb3b": {
@@ -14931,7 +14936,7 @@
     "study-target": [
       "100s",
       "full",
-      "cancer associated myositis cam and severe cutaneous disease"
+      "cancer associated myositis cam and severe cutaneous"
     ]
   },
   "mcq-816a79a1791517b190352ff2": {
@@ -15015,7 +15020,7 @@
     "study-target": [
       "100s",
       "full",
-      "ck falls rapidly over days to 1 week with conservative care"
+      "fall rapidly over days to a week with conservative care"
     ]
   },
   "mcq-d545b51c475b1d54ee9006f6": {
@@ -22836,6 +22841,48 @@
       "104s",
       "full",
       "oral vancomycin prophylaxis the same question also credited no prophylaxis"
+    ]
+  },
+  "mcq-12c69c59f425d3c5e2eb601a": {
+    "study-target": [
+      "100s",
+      "full",
+      "older than 60 and a 2 1 female to male"
+    ]
+  },
+  "mcq-775eea0fe2be25460871ab1d": {
+    "study-target": [
+      "100s",
+      "full",
+      "drugs that share the cyp3a4 pathway such as amiodarone cyclosporine"
+    ]
+  },
+  "mcq-1fcd40e8291a57c865060963": {
+    "study-target": [
+      "100s",
+      "full",
+      "shoulder pain 75 90 is more common than hip pain"
+    ]
+  },
+  "mcq-b278a02fd7eb7f2e75f74912": {
+    "study-target": [
+      "100s",
+      "full",
+      "the answer was myopathic changes on emg in the proximal"
+    ]
+  },
+  "mcq-0aa5f686e3b59340f14db1f7": {
+    "study-target": [
+      "100s",
+      "full",
+      "in new disease add it early when the risk of"
+    ]
+  },
+  "mcq-6a914458cacf7c8f2fe7390b": {
+    "study-target": [
+      "100s",
+      "full",
+      "exam repeating a negative biopsy is advised"
     ]
   }
 }
