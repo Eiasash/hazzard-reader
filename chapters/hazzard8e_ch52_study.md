@@ -16,7 +16,7 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 
 | What you find | Think of |
 |---|---|
-| **Stiff for more than 1 hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
+| **Stiff for more than an hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
 | **More than 2 knuckles at the base of the fingers (MCP)** | Another arthritis. In the second and third knuckle of both hands test ferritin and iron saturation for **hemochromatosis**. |
 | **A hot joint that swelled suddenly** | Infection, gout or pseudogout. Take fluid now: cell count, Gram stain, culture and crystals. |
 | **Sudden calf pain after a fullness behind the knee** | A Baker cyst that burst. A clot looks the same, so look at the veins with ultrasound. |
@@ -40,11 +40,11 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 
 You need the X-ray only when the picture is unclear or to see how bad it is. In the knee mostly the inner side is narrow. It misses early disease. MRI is not needed.
 
-![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint (p. 783)](hazzard8e_ch52_figure52-1.webp)
+![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and fluid in the joint](hazzard8e_ch52_figure52-1.webp)
 
 **Erosive osteoarthritis** is the inflamed form of the end and middle finger joints. The X-ray shows erosions in the center of the joint, like the wings of a gull.
 
-![Figure 52-2: Hand X-ray with narrow end joints of the fingers and possible central erosions (p. 783)](hazzard8e_ch52_figure52-2.webp)
+![Figure 52-2: Hand X-ray with narrow end joints of the fingers and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
 **Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
@@ -151,7 +151,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
-**Exam:** 3 g of paracetamol a day at most in osteoarthritis. The ceiling for any pain is 4 g a day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
+**Exam:** at most 3 g/day of paracetamol in osteoarthritis. The ceiling for any pain is 4 g a day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
 
 **Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
 
