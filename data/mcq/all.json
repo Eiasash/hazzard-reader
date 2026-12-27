@@ -46243,7 +46243,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Offer alendronate now after checking kidney function. Her fracture estimate misses the extra risk from recurrent falls.**\n\n**A. Start raloxifene now.** Protection of her hip would be uncertain: raloxifene has been shown to reduce vertebral fracture risk, but a reduction in hip fractures has not been demonstrated. It can be considered in women as follow-on treatment after an anabolic drug, which she has not had.\n**B. Repeat the estimate in two years.** After at least two falls in a year, increase the estimated fracture risk by 30%. That moves her above the clinic's treatment threshold.\n**C. Give calcium and vitamin D alone.** The role of calcium and vitamin D supplements in decreasing fracture risk is debated, so they cannot replace a drug once her risk is above the threshold. They suit older adults at risk who do not get enough calcium from their diet, such as those who are housebound.\n**D. Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the GFR is 35 mL/min or lower.\n\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31.",
+    "explanation": "**Offer alendronate now after checking kidney function. Her fracture estimate misses the extra risk from recurrent falls.**\n\n**A. Start raloxifene now.** Protection of her hip would be uncertain: raloxifene has been shown to reduce vertebral fracture risk, but a reduction in hip fractures has not been demonstrated. It can be considered in women as follow-on treatment after an anabolic drug, which she has not had.\n**B. Repeat the estimate in two years.** After at least two falls in a year, increase the estimated fracture risk by 30%. That moves her above the clinic's treatment threshold.\n**C. Give calcium and vitamin D alone.** The role of calcium and vitamin D supplements in decreasing fracture risk is debated, so they cannot replace a drug once her risk is above the threshold. They suit older adults at risk who do not get enough calcium from their diet, such as those who are housebound.\n**D. Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Where the treatment limit is 20%, as in the American guide, her estimate is already enough. Check her kidneys first: alendronate is not given below 35 mL/min.\n\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773, 774 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31. Bone Health and Osteoporosis Foundation Clinician’s Guide 2022, PDF p. 26.",
     "ref": "Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31",
     "images": [],
     "topic": 15,
@@ -46286,7 +46286,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Use caution with alendronate if the GFR is 35 mL/min or lower."
+          "body": ". Start alendronate now.** Increasing her 26% estimate by 30% puts it above the clinic's 30% threshold. Where the treatment limit is 20%, as in the American guide, her estimate is already enough. Check her kidneys first: alendronate is not given below 35 mL/min."
         }
       ]
     ],
@@ -46315,7 +46315,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31."
+        "text": "\nTrap: Waiting to repeat the estimate ignores the falls that her original calculation left out.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773, 774 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31. Bone Health and Osteoporosis Foundation Clinician’s Guide 2022, PDF p. 26."
       }
     ],
     "content_changed": true
@@ -124274,7 +124274,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Measure intact PTH before deciding on denosumab. Below an eGFR of 30 mL/min/1.73 m², the risk of severe hypocalcemia rises.**\n\n**A. Serum protein electrophoresis.** Suspected myeloma would prompt monoclonal protein testing. That test does not establish the mineral disorder that raises her treatment risk.\n**B. Celiac antibody testing.** Malabsorption would favor this test, but the case points to an advanced kidney disorder.\n**C. Thyroid-stimulating hormone.** This would investigate thyroid hormone excess as a possible cause of bone loss.\n**D. Intact parathyroid hormone.** At an eGFR of 23, complete the mineral assessment with intact PTH and active vitamin D. A clinician experienced in renal bone disease should supervise treatment.\n\nTrap: Before pursuing myeloma with protein electrophoresis, distinguish the vitamin D tests. Normal 25-hydroxyvitamin D does not replace testing for the active form.\n\nReference · Hazzard 8e, Ch. 51, pp. 769, 776 and FDA Prolia prescribing information, boxed warning and sections 2.2 and 5.1, and NOGG 2024, section 3, p. 15.",
+    "explanation": "**Measure intact PTH before deciding on denosumab. Below an eGFR of 30 mL/min/1.73 m², the risk of severe hypocalcemia rises.**\n\n**A. Serum protein electrophoresis.** Suspected myeloma would prompt monoclonal protein testing. That test does not establish the mineral disorder that raises her treatment risk.\n**B. Celiac antibody testing.** Malabsorption would favor this test, but the case points to an advanced kidney disorder.\n**C. Thyroid-stimulating hormone.** This would investigate thyroid hormone excess as a possible cause of bone loss.\n**D. Intact parathyroid hormone.** At an eGFR of 23, complete the mineral assessment with intact PTH and active vitamin D. A clinician experienced in renal bone disease should supervise treatment.\n\nTrap: It is tempting to go ahead because calcium and 25-hydroxyvitamin D are normal. But below an eGFR of 30 mL/min/1.73 m2 denosumab can drop the calcium severely, and only a full mineral assessment with PTH shows how her bone stands.\n\nReference · Hazzard 8e, Ch. 51, pp. 769, 776 and FDA Prolia prescribing information, boxed warning and sections 2.2 and 5.1, and NOGG 2024, section 3, p. 15.",
     "ref": "Hazzard 8e, Ch. 51, pp. 769, 776 and FDA Prolia prescribing information, boxed warning and sections 2.2 and 5.1, and NOGG 2024, section 3, p. 15",
     "images": [],
     "topic": 15,
@@ -124346,7 +124346,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before pursuing myeloma with protein electrophoresis, distinguish the vitamin D tests. Normal 25-hydroxyvitamin D does not replace testing for the active form.\n\nReference · Hazzard 8e, Ch. 51, pp. 769, 776 and FDA Prolia prescribing information, boxed warning and sections 2.2 and 5.1, and NOGG 2024, section 3, p. 15."
+        "text": "\nTrap: It is tempting to go ahead because calcium and 25-hydroxyvitamin D are normal. But below an eGFR of 30 mL/min/1.73 m2 denosumab can drop the calcium severely, and only a full mineral assessment with PTH shows how her bone stands.\n\nReference · Hazzard 8e, Ch. 51, pp. 769, 776 and FDA Prolia prescribing information, boxed warning and sections 2.2 and 5.1, and NOGG 2024, section 3, p. 15."
       }
     ],
     "content_changed": true,
@@ -183023,7 +183023,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**After seven years of alendronate without a fracture, reassess her risk. A temporary bisphosphonate holiday can be considered after three to five years if fracture risk is low or moderate.**\n\n**A. להמשך טיפול ב- ALENDRONATE.** Continuing alendronate beyond five years can benefit patients who remain at high risk. Her history includes no prior fragility fracture.\n**B. להמשיך טיפול ב- ALENDRONATE ולהוסיף טיפול ב- TERIPARATIDE (FORTEO).** Adding teriparatide to alendronate can blunt the gain in bone density. An antiresorptive is used after a course of teriparatide to preserve that gain.\n**C. להפסיק טיפול ב- ALENDRONATE.** Alendronate retains some protection after stopping, making a monitored pause reasonable if reassessment confirms lower risk. Denosumab loses protection after withdrawal and should not be given the same holiday.\n**D. להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5, with existing fractures and a T-score below −2.5, or when fractures or bone loss go on after 2 years of a bisphosphonate. Her femoral neck T-score is −2.22 and she has no fracture history.\n\nTrap: Switching to teriparatide would also stop alendronate, but reaching seven years calls for reassessing fracture risk rather than automatically starting an anabolic drug.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777.",
+    "explanation": "**Stop alendronate. After 7 years she has never broken a bone, and her T-score of −2.22 is above −2.5, so her risk allows a pause.**\n\n**A. להמשך טיפול ב- ALENDRONATE.** Going on beyond 5 years is for a patient at high risk, for example with a T-score of −2.5 or lower, or with a broken hip or vertebra, old or new. She has neither.\n**B. להמשיך טיפול ב- ALENDRONATE ולהוסיף טיפול ב- TERIPARATIDE (FORTEO).** Adding teriparatide to alendronate can blunt the gain in bone density. An antiresorptive is used after a course of teriparatide to preserve that gain.\n**C. להפסיק טיפול ב- ALENDRONATE.** Alendronate stays in the bone and goes on protecting her after it stops. The pause is temporary, so her risk is checked again. Denosumab cannot be paused like this, because its protection is gone 12 months after stopping.\n**D. להפסיק טיפול ב- ALENDRONATE ולתת טיפול ב- TERIPARATIDE (FORTEO).** Teriparatide may be considered with a T-score below −3.5, with existing fractures and a T-score below −2.5, or when fractures or bone loss go on after 2 years of a bisphosphonate. Her femoral neck T-score is −2.22 and she has no fracture history.\n\nTrap: It is tempting to continue, because her bone density is still low. But a T-score of −2.22 is osteopenia, and the drug in her bone goes on working.\n\nCurrent practice: The UK guideline plans at least 10 years of tablets when they were started at 70 or older, so by that guideline she would go on (National Osteoporosis Guideline Group, 2024).\n\nReference · Hazzard 8e, ch. 51, pp. 760, 776–777; LeBoff et al., Osteoporos Int 2022 (BHOF Clinician’s Guide), PDF p. 29; National Osteoporosis Guideline Group, UK osteoporosis guideline 2024, PDF p. 35.",
     "ref": "Hazzard 7e · p. 1818-1819",
     "images": [],
     "topic": 15,
@@ -183046,7 +183046,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". להמשך טיפול ב- ALENDRONATE.** Continuing alendronate beyond five years can benefit patients who remain at high risk. Her history includes no prior fragility fracture."
+          "body": ". להמשך טיפול ב- ALENDRONATE.** Going on beyond 5 years is for a patient at high risk, for example with a T-score of −2.5 or lower, or with a broken hip or vertebra, old or new. She has neither."
         }
       ],
       [
@@ -183060,7 +183060,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". להפסיק טיפול ב- ALENDRONATE.** Alendronate retains some protection after stopping, making a monitored pause reasonable if reassessment confirms lower risk. Denosumab loses protection after withdrawal and should not be given the same holiday."
+          "body": ". להפסיק טיפול ב- ALENDRONATE.** Alendronate stays in the bone and goes on protecting her after it stops. The pause is temporary, so her risk is checked again. Denosumab cannot be paused like this, because its protection is gone 12 months after stopping."
         }
       ],
       [
@@ -183073,7 +183073,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**After seven years of alendronate without a fracture, reassess her risk. A temporary bisphosphonate holiday can be considered after three to five years if fracture risk is low or moderate.**\n"
+        "text": "**Stop alendronate. After 7 years she has never broken a bone, and her T-score of −2.22 is above −2.5, so her risk allows a pause.**\n"
       },
       {
         "options": [
@@ -183096,7 +183096,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching to teriparatide would also stop alendronate, but reaching seven years calls for reassessing fracture risk rather than automatically starting an anabolic drug.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777."
+        "text": "\nTrap: It is tempting to continue, because her bone density is still low. But a T-score of −2.22 is osteopenia, and the drug in her bone goes on working.\n\nCurrent practice: The UK guideline plans at least 10 years of tablets when they were started at 70 or older, so by that guideline she would go on (National Osteoporosis Guideline Group, 2024).\n\nReference · Hazzard 8e, ch. 51, pp. 760, 776–777; LeBoff et al., Osteoporos Int 2022 (BHOF Clinician’s Guide), PDF p. 29; National Osteoporosis Guideline Group, UK osteoporosis guideline 2024, PDF p. 35."
       }
     ]
   },
@@ -201445,7 +201445,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**A vertebral fracture after falling from standing height establishes osteoporosis despite her previous bone density. Add a bisphosphonate to reduce further fractures.**\n\n**A. המשך מתן סידן וויטמין עם הקפדה על היענות לטיפול.** Continue adequate calcium and vitamin D intake. She now also needs fracture prevention with an osteoporosis drug.\n**B. BISPHOSPHONATES.** Her vertebral fragility fracture calls for an osteoporosis drug, and her creatinine is normal. Yearly intravenous zoledronic acid would also spare her regular tablets as her cognition declines.\n**C. TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate.\n**D. Hormone Replacement Therapy (HRT).** Estrogen is not recommended for osteoporosis 5 to 10 or more years after menopause, because better options exist, and she is 84. Postmenopausal estrogen prevents bone loss at the hip and spine when it is started within 10 years of menopause.\n\nTrap: Before moving to teriparatide for treatment failure, check what she has actually taken. She received supplements alone.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 768, 772–773, 776.",
+    "explanation": "**A vertebral fracture after falling from standing height establishes osteoporosis despite her previous bone density. Add a bisphosphonate to reduce further fractures.**\n\n**A. המשך מתן סידן וויטמין עם הקפדה על היענות לטיפול.** Continue adequate calcium and vitamin D intake. She now also needs fracture prevention with an osteoporosis drug.\n**B. BISPHOSPHONATES.** Her vertebral fragility fracture calls for an osteoporosis drug, and her creatinine is normal. Yearly intravenous zoledronic acid would also spare her regular tablets as her cognition declines.\n**C. TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate. It also needs an injection every day, which she may not manage, living alone with a cognitive decline.\n**D. Hormone Replacement Therapy (HRT).** Estrogen is not recommended for osteoporosis 5 to 10 or more years after menopause, because better options exist, and she is 84. Postmenopausal estrogen prevents bone loss at the hip and spine when it is started within 10 years of menopause.\n\nTrap: Before moving to teriparatide for treatment failure, check what she has actually taken. She received supplements alone.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 768, 772–773, 776.",
     "ref": "Hazzard 8e · p. 773-776",
     "images": [],
     "topic": 15,
@@ -201524,7 +201524,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate."
+          "body": ". TERIPARATIDE (FORTEO).** Teriparatide is for a T-score worse than −3.5, or worse than −2.5 with fractures, and hers is −1.5. Consider it also if fractures or bone loss continue after two years on a bisphosphonate. It also needs an injection every day, which she may not manage, living alone with a cognitive decline."
         }
       ],
       [
@@ -232471,7 +232471,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Denosumab is a monoclonal antibody against receptor activator of nuclear factor kappa-B ligand (RANKL) given every 6 months that is not incorporated into bone, so 2 missed doses allow rebound vertebral fractures.** Protection falls back to pretreatment levels by 12 months after discontinuation, with particular risk after prior vertebral fracture. If denosumab is stopped, switch to another antiresorptive drug.\n\n**A. Zolendronic Acid.** Zoledronic acid is given as a 5 mg intravenous infusion once yearly, so missing 2 doses spans 2 years rather than 1 year. Furthermore, bisphosphonates bind to bone matrix and their antifracture protection persists even after discontinuation.\n**B. Denosumab.** Denosumab is given as 60 mg subcutaneously every 6 months. New vertebral fractures have occurred as early as 7 months after the last injection.\n**C. Teriparatide.** Teriparatide is a PTH analog injected at 20 mcg subcutaneously once daily for up to 24 months, so missing 2 doses spans only 2 days.\n**D. Romosozumab.** Romosozumab is a sclerostin-inhibiting monoclonal antibody given at 210 mg subcutaneously monthly for a maximum 12-month course. Two missed doses represent 2 months rather than a full year of missed 6-monthly injections.\n\nTrap: Zoledronic acid also comes as an infrequent injection, but it stays in bone. Rapid bone loss after missed doses is the clue here.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776–777, Table 51-5. Prolia prescribing information, §§2.3 and 5.6, Multiple Vertebral Fractures Following Discontinuation.",
+    "explanation": "**The injections were denosumab. It is given every 6 months and does not stay in the bone, so after two missed doses the protection is gone and several vertebrae can break.**\n\n**A. Zolendronic Acid.** Zoledronic acid is given as a 5 mg intravenous infusion once yearly, so missing 2 doses spans 2 years rather than 1 year. Furthermore, bisphosphonates bind to bone matrix and their antifracture protection persists even after discontinuation.\n**B. Denosumab.** At 60 mg every 6 months, two missed doses are a year without the drug. New vertebral fractures have occurred as early as 7 months after the last injection. If denosumab is stopped, switch to another antiresorptive drug.\n**C. Teriparatide.** Teriparatide is a PTH analog injected at 20 mcg subcutaneously once daily for up to 24 months, so missing 2 doses spans only 2 days.\n**D. Romosozumab.** Romosozumab is a sclerostin-inhibiting monoclonal antibody given at 210 mg subcutaneously monthly for a maximum 12-month course. Two missed doses represent 2 months rather than a full year of missed 6-monthly injections.\n\nTrap: Zoledronic acid also comes as an infrequent injection, but it stays in bone. Rapid bone loss after missed doses is the clue here.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776–777, Table 51-5. Prolia prescribing information, §§2.3 and 5.6, Multiple Vertebral Fractures Following Discontinuation. National Osteoporosis Guideline Group, UK osteoporosis guideline 2024, PDF p. 30.",
     "ref": "Hazzard 8e · p. 774-776 · Table 51-5",
     "images": [],
     "topic": 15,
@@ -232496,7 +232496,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Denosumab.** Denosumab is given as 60 mg subcutaneously every 6 months. New vertebral fractures have occurred as early as 7 months after the last injection."
+          "body": ". Denosumab.** At 60 mg every 6 months, two missed doses are a year without the drug. New vertebral fractures have occurred as early as 7 months after the last injection. If denosumab is stopped, switch to another antiresorptive drug."
         }
       ],
       [
@@ -232516,7 +232516,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab is a monoclonal antibody against receptor activator of nuclear factor kappa-B ligand (RANKL) given every 6 months that is not incorporated into bone, so 2 missed doses allow rebound vertebral fractures.** Protection falls back to pretreatment levels by 12 months after discontinuation, with particular risk after prior vertebral fracture. If denosumab is stopped, switch to another antiresorptive drug.\n"
+        "text": "**The injections were denosumab. It is given every 6 months and does not stay in the bone, so after two missed doses the protection is gone and several vertebrae can break.**\n"
       },
       {
         "options": [
@@ -232539,7 +232539,7 @@
         ]
       },
       {
-        "text": "\nTrap: Zoledronic acid also comes as an infrequent injection, but it stays in bone. Rapid bone loss after missed doses is the clue here.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776–777, Table 51-5. Prolia prescribing information, §§2.3 and 5.6, Multiple Vertebral Fractures Following Discontinuation."
+        "text": "\nTrap: Zoledronic acid also comes as an infrequent injection, but it stays in bone. Rapid bone loss after missed doses is the clue here.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776–777, Table 51-5. Prolia prescribing information, §§2.3 and 5.6, Multiple Vertebral Fractures Following Discontinuation. National Osteoporosis Guideline Group, UK osteoporosis guideline 2024, PDF p. 30."
       }
     ]
   },
@@ -247301,7 +247301,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Hyperthyroidism is a recognized endocrine cause of secondary osteoporosis. A broader list of associated disorders also includes diabetes.**\n\n**A. היפרתירואידיזם.** Excess thyroid hormone speeds bone remodeling, so bone is lost and osteoporosis can follow.\n**B. מין – אישה.** Female sex increases fracture risk. It does not identify an underlying disease that could account for secondary bone loss.\n**C. קורס של 5 ימים של PREDNISONE 30 mg.** The prednisone dose is substantial, but this is a brief course. The usual risk pattern involves at least 7.5 mg daily for more than 3 months.\n**D. סוכרת שאינה תלויה באינסולין.** Type 2 diabetes increases fracture risk and can be associated with generalized osteoporosis. This makes the option clinically plausible.\n\nTrap: A 30 mg prednisone prescription catches the eye. Check how long the patient received it before attributing osteoporosis to a five-day course.\n\nKey note: Only hyperthyroidism was credited, but the table of disorders associated with generalized osteoporosis includes both type 1 and type 2 diabetes.\n\nReference · Hazzard 8e, ch. 51, pp. 768–769, Tables 51-3 and 51-4; Harrison 22e, pp. 3295–3296, Table 423-2.",
+    "explanation": "**Hyperthyroidism is the disease here that causes secondary osteoporosis. Excess thyroid hormone speeds bone remodeling, and bone is lost.**\n\n**A. היפרתירואידיזם.** Test for it with T4 and thyroid-stimulating hormone (TSH). Too much thyroxine takes bone in the same way, so check the dose in a patient treated for hypothyroidism.\n**B. מין – אישה.** Female sex increases fracture risk. It does not identify an underlying disease that could account for secondary bone loss.\n**C. קורס של 5 ימים של PREDNISONE 30 mg.** The prednisone dose is substantial, but this is a brief course. The usual risk pattern involves at least 7.5 mg daily for more than 3 months.\n**D. סוכרת שאינה תלויה באינסולין.** Type 2 diabetes goes with more fractures, and one list names it beside osteoporosis. Hyperthyroidism is the stronger answer: it stands on the list of secondary causes to test for, and diabetes does not.\n\nTrap: A 30 mg prednisone prescription catches the eye. Check how long the patient received it before attributing osteoporosis to a five-day course.\n\nKey note: Only hyperthyroidism was credited, but the table of disorders associated with generalized osteoporosis includes both type 1 and type 2 diabetes.\n\nReference · Hazzard 8e, ch. 51, pp. 768–769, Tables 51-3 and 51-4; Harrison 22e, pp. 3295–3296, Table 423-2.",
     "ref": "Hazzard 8e · p. 768-769 · Table 51-3",
     "images": [],
     "topic": 15,
@@ -247319,7 +247319,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". היפרתירואידיזם.** Excess thyroid hormone speeds bone remodeling, so bone is lost and osteoporosis can follow."
+          "body": ". היפרתירואידיזם.** Test for it with T4 and thyroid-stimulating hormone (TSH). Too much thyroxine takes bone in the same way, so check the dose in a patient treated for hypothyroidism."
         }
       ],
       [
@@ -247340,13 +247340,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". סוכרת שאינה תלויה באינסולין.** Type 2 diabetes increases fracture risk and can be associated with generalized osteoporosis. This makes the option clinically plausible."
+          "body": ". סוכרת שאינה תלויה באינסולין.** Type 2 diabetes goes with more fractures, and one list names it beside osteoporosis. Hyperthyroidism is the stronger answer: it stands on the list of secondary causes to test for, and diabetes does not."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hyperthyroidism is a recognized endocrine cause of secondary osteoporosis. A broader list of associated disorders also includes diabetes.**\n"
+        "text": "**Hyperthyroidism is the disease here that causes secondary osteoporosis. Excess thyroid hormone speeds bone remodeling, and bone is lost.**\n"
       },
       {
         "options": [
@@ -256885,7 +256885,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Her level of 34 ng/mL meets the target of about 30 ng/mL. Switch from weekly repletion to vitamin D 1000 units daily for maintenance.**\n\n**A. Double the weekly vitamin D dose.** Persistent malabsorption can require higher doses, but her level rose substantially on standard treatment.\n**B. Vitamin D 1000 units daily.** Maintenance usually requires 1000 to 2000 units daily, adjusted to keep the level near target.\n**C. Eight more weeks of the same weekly dose.** A common repletion course for severe deficiency is 50,000 units weekly for 8 to 12 weeks.\n**D. Calcitriol daily.** Calcitriol may be needed in stage 5 kidney disease. She has stable stage 3 disease and responded to ordinary vitamin D.\n\nTrap: Before ordering eight more weeks of replacement, compare her current level with the target, not her original low result.\n\nReference · Hazzard 8e, Ch. 51, p. 773 and Hazzard 8e, Ch. 97, p. 1540 and Bone Health and Osteoporosis Foundation, Clinician’s Guide 2022, p. 16.",
+    "explanation": "**Her level of 34 ng/mL meets the target of about 30 ng/mL. Switch from weekly repletion to vitamin D 1000 units daily for maintenance.**\n\n**A. Double the weekly vitamin D dose.** Persistent malabsorption can require higher doses, but her level rose substantially on standard treatment.\n**B. Vitamin D 1000 units daily.** Maintenance usually requires 1000 to 2000 units daily, adjusted to keep the level near target.\n**C. Eight more weeks of the same weekly dose.** Her level has already reached the target of about 30 ng/mL, so the weekly course is over. A course of 50,000 units a week lasts 8 to 12 weeks, and more weeks would fit if her level were still low.\n**D. Calcitriol daily.** Calcitriol may be needed in stage 5 kidney disease. She has stable stage 3 disease and responded to ordinary vitamin D.\n\nTrap: Before ordering eight more weeks of replacement, compare her current level with the target, not her original low result.\n\nReference · Hazzard 8e, Ch. 51, p. 773 and Hazzard 8e, Ch. 97, p. 1540 and Bone Health and Osteoporosis Foundation, Clinician’s Guide 2022, p. 16.",
     "ref": "Hazzard 8e, Ch. 51, p. 773 and Hazzard 8e, Ch. 97, p. 1540 and Bone Health and Osteoporosis Foundation, Clinician’s Guide 2022, p. 16",
     "images": [],
     "topic": 15,
@@ -256914,7 +256914,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Eight more weeks of the same weekly dose.** A common repletion course for severe deficiency is 50,000 units weekly for 8 to 12 weeks."
+          "body": ". Eight more weeks of the same weekly dose.** Her level has already reached the target of about 30 ng/mL, so the weekly course is over. A course of 50,000 units a week lasts 8 to 12 weeks, and more weeks would fit if her level were still low."
         }
       ],
       [
@@ -662301,7 +662301,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Continue the oral bisphosphonate. Her previous hip fracture and persistent osteoporosis keep fracture risk high despite stable bone density.**\n\n**A. Start a temporary bisphosphonate holiday.** Consider a break after 3 to 5 years when fracture risk is low or moderate.\n**B. Switch to daily subcutaneous teriparatide.** An anabolic agent can be appropriate for very high risk or multiple fractures. Further fractures or bone loss after 2 years of bisphosphonate therapy would favor switching.\n**C. Continue current oral bisphosphonate regimen.** Patients at high risk may continue to benefit beyond five years of treatment.\n**D. Switch to monthly subcutaneous romosozumab.** This alternative is limited to 12 months because of cardiovascular concerns. She has had no further fracture on the current regimen.\n\nTrap: Before offering a holiday, look at the actual bone density as well as its trend. A stable femoral neck T-score of minus 2.7 still reflects osteoporosis.\n\nReference · Hazzard 8e, Ch. 51, pp. 776–778.",
+    "explanation": "**Continue the oral bisphosphonate. Her previous hip fracture and persistent osteoporosis keep fracture risk high despite stable bone density.**\n\n**A. Start a temporary bisphosphonate holiday.** Consider a break after 3 to 5 years when fracture risk is low or moderate.\n**B. Switch to daily subcutaneous teriparatide.** A fracture with a T-score below −2.5 can be a reason for teriparatide. But she is already treated, and only a new fracture or bone loss after 2 years of a bisphosphonate would be a reason to switch.\n**C. Continue current oral bisphosphonate regimen.** Patients at high risk may continue to benefit beyond five years of treatment.\n**D. Switch to monthly subcutaneous romosozumab.** Romosozumab builds bone for at most 12 months, and then an antiresorptive drug must follow. She has had no new fracture and no bone loss on her tablets, so nothing calls for this change.\n\nTrap: Before offering a holiday, look at the actual bone density as well as its trend. A stable femoral neck T-score of minus 2.7 still reflects osteoporosis.\n\nReference · Hazzard 8e, Ch. 51, pp. 776–778.",
     "explanationParts": [
       {
         "text": "**Continue the oral bisphosphonate. Her previous hip fracture and persistent osteoporosis keep fracture risk high despite stable bone density.**\n"
@@ -662342,7 +662342,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to daily subcutaneous teriparatide.** An anabolic agent can be appropriate for very high risk or multiple fractures. Further fractures or bone loss after 2 years of bisphosphonate therapy would favor switching."
+          "body": ". Switch to daily subcutaneous teriparatide.** A fracture with a T-score below −2.5 can be a reason for teriparatide. But she is already treated, and only a new fracture or bone loss after 2 years of a bisphosphonate would be a reason to switch."
         }
       ],
       [
@@ -662356,7 +662356,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to monthly subcutaneous romosozumab.** This alternative is limited to 12 months because of cardiovascular concerns. She has had no further fracture on the current regimen."
+          "body": ". Switch to monthly subcutaneous romosozumab.** Romosozumab builds bone for at most 12 months, and then an antiresorptive drug must follow. She has had no new fracture and no bone loss on her tablets, so nothing calls for this change."
         }
       ]
     ],
@@ -664391,10 +664391,10 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Use lifestyle measures and monitor bone loss. His low fracture risk and T-score of −1.7 support osteopenia, with a score of −1 or lower but above −2.5.**\n\n**A. Start an antiresorptive drug with calcium.** Antiresorptives such as bisphosphonates or denosumab, paired with calcium and vitamin D, are indicated for osteoporosis defined by a T-score of −2.5 or below or a fragility fracture. A T-score of −1.7 represents osteopenia.\n**B. Start an anabolic agent with vitamin D.** Anabolic treatments such as teriparatide or romosozumab are used for osteoporosis rather than low-risk osteopenia. Anabolic starting therapy is reserved for very high fracture risk, such as multiple fractures or a T-score worse than −3.5.\n**C. Track bone loss with lifestyle measures.** Low bone mass still warrants follow-up. Promote measures that maintain bone health and reassess for further loss.\n**D. Screen clinical fracture risk factors.** Fracture risk assessment including clinical factors should be performed in every person older than 65. This patient has already completed clinical bone risk evaluation.\n\nTrap: Before starting an antiresorptive drug, combine the scan result with fracture history and clinical risk. His overall risk is low.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760, 776–777.",
+    "explanation": "**Use lifestyle measures and monitor bone loss. His fracture risk is low, and a T-score of −1.7 is osteopenia: below −1.0 but above −2.5.**\n\n**A. Start an antiresorptive drug with calcium.** An antiresorptive drug is for osteoporosis: a T-score of −2.5 or lower, or a fragility fracture. With his −1.7 it is given today only when the 10-year risk is at least 20% for a major fracture or 3% for the hip, and his risk is low.\n**B. Start an anabolic agent with vitamin D.** Anabolic treatments such as teriparatide or romosozumab are used for osteoporosis rather than low-risk osteopenia. Anabolic starting therapy is reserved for very high fracture risk, such as multiple fractures or a T-score worse than −3.5.\n**C. Track bone loss with lifestyle measures.** Low bone mass still warrants follow-up. Promote measures that maintain bone health and reassess for further loss.\n**D. Screen clinical fracture risk factors.** Fracture risk assessment including clinical factors should be performed in every person older than 65. This patient has already completed clinical bone risk evaluation.\n\nTrap: Before starting an antiresorptive drug, combine the scan result with fracture history and clinical risk. His overall risk is low.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760, 776–777; Bone Health and Osteoporosis Foundation Clinician’s Guide 2022, PDF p. 26.",
     "explanationParts": [
       {
-        "text": "**Use lifestyle measures and monitor bone loss. His low fracture risk and T-score of −1.7 support osteopenia, with a score of −1 or lower but above −2.5.**\n"
+        "text": "**Use lifestyle measures and monitor bone loss. His fracture risk is low, and a T-score of −1.7 is osteopenia: below −1.0 but above −2.5.**\n"
       },
       {
         "options": [
@@ -664417,7 +664417,7 @@
         ]
       },
       {
-        "text": "\nTrap: Before starting an antiresorptive drug, combine the scan result with fracture history and clinical risk. His overall risk is low.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760, 776–777."
+        "text": "\nTrap: Before starting an antiresorptive drug, combine the scan result with fracture history and clinical risk. His overall risk is low.\n\nReference · Hazzard 8e, Ch. 51, pp. 759–760, 776–777; Bone Health and Osteoporosis Foundation Clinician’s Guide 2022, PDF p. 26."
       }
     ],
     "optionRationales": [
@@ -664425,7 +664425,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start an antiresorptive drug with calcium.** Antiresorptives such as bisphosphonates or denosumab, paired with calcium and vitamin D, are indicated for osteoporosis defined by a T-score of −2.5 or below or a fragility fracture. A T-score of −1.7 represents osteopenia."
+          "body": ". Start an antiresorptive drug with calcium.** An antiresorptive drug is for osteoporosis: a T-score of −2.5 or lower, or a fragility fracture. With his −1.7 it is given today only when the 10-year risk is at least 20% for a major fracture or 3% for the hip, and his risk is low."
         }
       ],
       [
@@ -792296,7 +792296,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Age-related osteoporosis affects both sexes. Fewer osteoblasts mean less bone formation and lower turnover.**\n\n**A. Reduced turnover from a loss of osteoblasts.** The number of bone-forming cells falls in senile osteoporosis, and this lowers bone turnover.\n**B. Reduced turnover from a loss of estrogen.** Menopausal estrogen loss raises turnover, with bone resorption outpacing formation.\n**C. Increased resorption from a loss of estrogen.** This is the postmenopausal type, in which estrogen deficiency at the menopausal transition drives resorption.\n**D. Increased resorption from a loss of osteoblasts.** Losing bone-forming cells reduces formation. It does not directly increase bone breakdown.\n\nTrap: Estrogen can play a role in both forms. The distinguishing feature is whether bone turnover increases or decreases.\n\nReference · Hazzard 8e, Ch. 51, pp. 759, 765, 769.",
+    "explanation": "**In senile osteoporosis fewer osteoblasts are left, so less bone is built and turnover is low. After menopause it is the opposite: missing estrogen speeds resorption.**\n\n**A. Reduced turnover from a loss of osteoblasts.** The number of bone-forming cells falls in senile osteoporosis, and this lowers bone turnover.\n**B. Reduced turnover from a loss of estrogen.** Menopausal estrogen loss raises turnover, with bone resorption outpacing formation.\n**C. Increased resorption from a loss of estrogen.** This is the postmenopausal type, in which estrogen deficiency at the menopausal transition drives resorption.\n**D. Increased resorption from a loss of osteoblasts.** Losing bone-forming cells reduces formation. It does not directly increase bone breakdown.\n\nTrap: Estrogen can play a role in both forms. The distinguishing feature is whether bone turnover increases or decreases.\n\nReference · Hazzard 8e, Ch. 51, pp. 759, 765, 769.",
     "ref": "Hazzard 8e, Ch. 51, pp. 759, 765, 769",
     "images": [],
     "topic": 15,
@@ -792342,7 +792342,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Age-related osteoporosis affects both sexes. Fewer osteoblasts mean less bone formation and lower turnover.**\n"
+        "text": "**In senile osteoporosis fewer osteoblasts are left, so less bone is built and turnover is low. After menopause it is the opposite: missing estrogen speeds resorption.**\n"
       },
       {
         "options": [
@@ -792386,7 +792386,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Romosozumab increases bone formation while reducing resorption. This dual action distinguishes it from a purely anabolic treatment.**\n\n**A. Romosozumab increases bone formation and is injected subcutaneously every day.** The injection is given monthly. Daily subcutaneous dosing is used for teriparatide.\n**B. Romosozumab lowers fracture risk and is given for up to 24 months.** Limit romosozumab itself to 12 months because of safety concerns, including cardiovascular events.\n**C. Romosozumab increases bone formation and also decreases bone resorption.** Blocking sclerostin removes an inhibitory signal that normally limits osteoblast activity.\n**D. Romosozumab surpasses alendronate against vertebral fracture but equals it against hip fracture.** At two years the relative reduction compared with alendronate was 48% for vertebral fractures and 38% for hip fractures.\n\nTrap: The treatment sequence can span 24 months. Check which drug was used in the second year, when patients had switched to denosumab.\n\nReference · Hazzard 8e, Ch. 51, p. 777; Harrison 22e, p. 3303.",
+    "explanation": "**Romosozumab increases bone formation while reducing resorption. This dual action distinguishes it from a purely anabolic treatment.**\n\n**A. Romosozumab increases bone formation and is injected subcutaneously every day.** The injection is given monthly. Daily subcutaneous dosing is used for teriparatide.\n**B. Romosozumab lowers fracture risk and is given for up to 24 months.** Romosozumab is given for up to 12 months, because its bone-building effect wanes after 12 monthly doses. A limit of 24 months belongs to teriparatide.\n**C. Romosozumab increases bone formation and also decreases bone resorption.** Blocking sclerostin removes an inhibitory signal that normally limits osteoblast activity.\n**D. Romosozumab surpasses alendronate against vertebral fracture but equals it against hip fracture.** At two years the relative reduction compared with alendronate was 48% for vertebral fractures and 38% for hip fractures.\n\nTrap: The treatment sequence can span 24 months. Check which drug was used in the second year, when patients had switched to denosumab.\n\nReference · Hazzard 8e, Ch. 51, p. 777; Harrison 22e, pp. 3303, 3308; Evenity (romosozumab) prescribing information, section 1.2.",
     "ref": "Hazzard 8e, Ch. 51, p. 777; Harrison 22e, p. 3303",
     "images": [],
     "topic": 15,
@@ -792412,7 +792412,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Romosozumab lowers fracture risk and is given for up to 24 months.** Limit romosozumab itself to 12 months because of safety concerns, including cardiovascular events."
+          "body": ". Romosozumab lowers fracture risk and is given for up to 24 months.** Romosozumab is given for up to 12 months, because its bone-building effect wanes after 12 monthly doses. A limit of 24 months belongs to teriparatide."
         }
       ],
       [
@@ -792455,7 +792455,7 @@
         ]
       },
       {
-        "text": "\nTrap: The treatment sequence can span 24 months. Check which drug was used in the second year, when patients had switched to denosumab.\n\nReference · Hazzard 8e, Ch. 51, p. 777; Harrison 22e, p. 3303."
+        "text": "\nTrap: The treatment sequence can span 24 months. Check which drug was used in the second year, when patients had switched to denosumab.\n\nReference · Hazzard 8e, Ch. 51, p. 777; Harrison 22e, pp. 3303, 3308; Evenity (romosozumab) prescribing information, section 1.2."
       }
     ],
     "examForm": "statement",
