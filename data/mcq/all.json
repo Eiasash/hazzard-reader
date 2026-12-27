@@ -8499,7 +8499,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**All choices received credit after cancellation. The available history cannot identify a reliable exception among these markers of vulnerability after discharge.**\n\n**A. מטופל שגר לבד.** Ask whether a caregiver is available. Some emergency screens flag living alone specifically when nobody can help.\n**B. דיכאון.** Depression is included in a geriatric emergency screen alongside falls and functional problems.\n**C. טיפול ביותר מ- 5 תרופות.** Taking five or more prescription medicines counts in the triage risk screen.\n**D. מטופל שנזקק לטיפול של עובד זר.** The need for help may signal preexisting dependence. What the caregiver does matters more than who provides the help.\n\nTrap: Distinguish his usual need for help from a new loss of ability. Ask what changed with this illness.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Living alone does not establish social isolation. Available help, baseline function, mood and medication effects all matter, so the history does not identify a clear exception.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217; McCusker J et al., ISAR screening tool, J Am Geriatr Soc 1999;47:1229–1237; Goldstein J et al., Frailty in older adults using pre-hospital care and the emergency department, Can Geriatr J 2012;15(1).",
+    "explanation": "**Living alone without help, depression, five or more drugs and needing help before the illness are all markers of vulnerability after an emergency visit. So none of the four is a safe exception.**\n\n**A. מטופל שגר לבד.** Ask whether a caregiver is available. Some emergency screens flag living alone specifically when nobody can help.\n**B. דיכאון.** Depression is included in a geriatric emergency screen alongside falls and functional problems.\n**C. טיפול ביותר מ- 5 תרופות.** Taking five or more prescription medicines counts in the triage risk screen.\n**D. מטופל שנזקק לטיפול של עובד זר.** The need for help may signal preexisting dependence. What the caregiver does matters more than who provides the help.\n\nTrap: Distinguish his usual need for help from a new loss of ability. Ask what changed with this illness.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Living alone does not establish social isolation. Available help, baseline function, mood and medication effects all matter, so the history does not identify a clear exception.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217; McCusker J et al., ISAR screening tool, J Am Geriatr Soc 1999;47:1229–1237; Goldstein J et al., Frailty in older adults using pre-hospital care and the emergency department, Can Geriatr J 2012;15(1).",
     "ref": "Hazzard 7e · p. 259",
     "images": [],
     "topic": 39,
@@ -8547,7 +8547,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**All choices received credit after cancellation. The available history cannot identify a reliable exception among these markers of vulnerability after discharge.**\n"
+        "text": "**Living alone without help, depression, five or more drugs and needing help before the illness are all markers of vulnerability after an emergency visit. So none of the four is a safe exception.**\n"
       },
       {
         "options": [
@@ -47271,7 +47271,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Obtain cervical MRI because bilateral hand symptoms after trauma suggest cord injury despite normal CT.**\n\n**A. Magnetic resonance of the hip.** Persistent hip pain despite normal radiographs would raise concern for an occult fracture.\n**B. Angiography of the neck vessels.** His alignment is normal and the examination does not suggest a posterior circulation injury.\n**C. Repeat computed tomography of the head.** New deterioration during observation would warrant reassessment for bleeding, whereas the hand deficits began at impact.\n**D. Magnetic resonance of the neck.** Persistent sensory and motor findings in both hands justify imaging the cervical cord.\n\nTrap: Angiography of the neck vessels is more useful after malalignment, high-risk fracture or signs of posterior circulation injury.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and NICE NG232, recommendations 1.6.9, 1.6.10 and 1.9.15, and NICE CG124, recommendation 1.1.1.",
+    "explanation": "**Obtain cervical MRI because bilateral hand symptoms after trauma suggest cord injury despite normal CT.**\n\n**A. Magnetic resonance of the hip.** Persistent hip pain despite normal radiographs would raise concern for an occult fracture.\n**B. Angiography of the neck vessels.** His alignment is normal and the examination does not suggest a posterior circulation injury.\n**C. Repeat computed tomography of the head.** New deterioration during observation would warrant reassessment for bleeding, whereas the hand deficits began at impact.\n**D. Magnetic resonance of the neck.** Tingling and a weak grip in both hands since the fall can mean a cord injury, so the MRI is done now, before he goes home.\n\nTrap: Angiography of the neck vessels is more useful after malalignment, high-risk fracture or signs of posterior circulation injury.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and NICE NG232, recommendations 1.6.9, 1.6.10 and 1.9.15, and NICE CG124, recommendation 1.1.1.",
     "ref": "Hazzard 8e, Ch. 15, p. 215 and NICE NG232, recommendations 1.6.9, 1.6.10 and 1.9.15, and NICE CG124, recommendation 1.1.1",
     "images": [],
     "topic": 4,
@@ -47314,7 +47314,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Magnetic resonance of the neck.** Persistent sensory and motor findings in both hands justify imaging the cervical cord."
+          "body": ". Magnetic resonance of the neck.** Tingling and a weak grip in both hands since the fall can mean a cord injury, so the MRI is done now, before he goes home."
         }
       ]
     ],
@@ -509220,7 +509220,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Record him as fit or managing well. Score his function two weeks before the acute illness, when he drove, shopped and gardened independently.**\n\n**A. Terminally ill.** This category requires an expected survival below six months in someone without otherwise evident frailty.\n**B. Living with severe frailty.** He would already have needed complete help with personal care before the pneumonia.\n**C. Fit or managing well.** His independent travel and shopping describe his baseline better than his current need for help washing.\n**D. Living with moderate frailty.** Someone at this level needs help with outside activities and housekeeping at baseline.\n\nTrap: Before recording severe frailty, ask when the need for help began. Acute respiratory failure has changed what he can do today.\n\nReference · Hazzard 8e, Ch. 15, p. 217. Rockwood and Theou, Canadian Geriatrics Journal 2020, Using the Clinical Frailty Scale in Allocating Scarce Health Care Resources. Dalhousie University, Clinical Frailty Scale Top Tips, 2020, PDF p. 1.",
+    "explanation": "**Record him as fit or managing well. Score his function two weeks before the acute illness, when he drove, shopped and gardened independently.**\n\n**A. Terminally ill.** This grade is for a life expectancy that was already below 6 months, without evident frailty. Two weeks ago he drove and tended his garden, and the pneumonia of today does not change his baseline.\n**B. Living with severe frailty.** He would already have needed complete help with personal care before the pneumonia.\n**C. Fit or managing well.** His independent travel and shopping describe his baseline better than his current need for help washing.\n**D. Living with moderate frailty.** Someone at this level needs help with outside activities and housekeeping at baseline.\n\nTrap: Before recording severe frailty, ask when the need for help began. Acute respiratory failure has changed what he can do today.\n\nReference · Hazzard 8e, Ch. 15, p. 217. Rockwood and Theou, Canadian Geriatrics Journal 2020, Using the Clinical Frailty Scale in Allocating Scarce Health Care Resources. Dalhousie University, Clinical Frailty Scale Top Tips, 2020, PDF p. 1.",
     "ref": "Hazzard 8e, Ch. 15, p. 217. Rockwood and Theou, Canadian Geriatrics Journal 2020, Using the Clinical Frailty Scale in Allocating Scarce Health Care Resources. Dalhousie University, Clinical Frailty Scale Top Tips, 2020, PDF p. 1",
     "images": [],
     "topic": 39,
@@ -509242,7 +509242,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Terminally ill.** This category requires an expected survival below six months in someone without otherwise evident frailty."
+          "body": ". Terminally ill.** This grade is for a life expectancy that was already below 6 months, without evident frailty. Two weeks ago he drove and tended his garden, and the pneumonia of today does not change his baseline."
         }
       ],
       [
@@ -509407,7 +509407,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Bruises of different ages and her behavior around her son raise concern for possible abuse, so involve social work early.**\n\n**A. Social work.** Speak with her privately, document the injuries and coordinate a safety assessment before discharge.\n**B. Physiotherapy.** Balance and strength training can follow assessment of the unexplained injuries and immediate safety.\n**C. Hematology.** Other bleeding or an abnormal platelet count would increase concern for a bleeding disorder.\n**D. Orthopedics.** Her films show no fracture that would make orthopedic assessment the immediate priority.\n\nTrap: Physiotherapy can reduce future falls but cannot establish whether she is safe to return home.\n\nReference · Hazzard 8e, Ch. 15, p. 213, Ch. 43, p. 634 and Ch. 96, p. 1511.",
+    "explanation": "**Bruises of different ages and her behavior around her son raise concern for possible abuse, so involve social work early.**\n\n**A. Social work.** Speak with her privately, document the injuries and coordinate a safety assessment before discharge. In Israel you must also report as soon as possible, to a welfare officer or the police, when you have reasonable grounds to suspect that the person responsible for a dependent patient harmed her.\n**B. Physiotherapy.** Balance and strength training can follow assessment of the unexplained injuries and immediate safety.\n**C. Hematology.** Other bleeding or an abnormal platelet count would increase concern for a bleeding disorder.\n**D. Orthopedics.** Her films show no fracture that would make orthopedic assessment the immediate priority.\n\nTrap: Physiotherapy can reduce future falls but cannot establish whether she is safe to return home.\n\nReference · Hazzard 8e, Ch. 15, p. 213, Ch. 43, p. 634 and Ch. 96, p. 1511; Israeli Penal Law, 1977, duty to report.",
     "ref": "Hazzard 8e, Ch. 15, p. 213, Ch. 43, p. 634 and Ch. 96, p. 1511",
     "images": [],
     "topic": 39,
@@ -509429,7 +509429,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Social work.** Speak with her privately, document the injuries and coordinate a safety assessment before discharge."
+          "body": ". Social work.** Speak with her privately, document the injuries and coordinate a safety assessment before discharge. In Israel you must also report as soon as possible, to a welfare officer or the police, when you have reasonable grounds to suspect that the person responsible for a dependent patient harmed her."
         }
       ],
       [
@@ -509479,7 +509479,7 @@
         ]
       },
       {
-        "text": "\nTrap: Physiotherapy can reduce future falls but cannot establish whether she is safe to return home.\n\nReference · Hazzard 8e, Ch. 15, p. 213, Ch. 43, p. 634 and Ch. 96, p. 1511."
+        "text": "\nTrap: Physiotherapy can reduce future falls but cannot establish whether she is safe to return home.\n\nReference · Hazzard 8e, Ch. 15, p. 213, Ch. 43, p. 634 and Ch. 96, p. 1511; Israeli Penal Law, 1977, duty to report."
       }
     ],
     "content_changed": true
@@ -668046,7 +668046,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The 4 Assessment Test score of six suggests possible delirium, so look for acute precipitants now.**\n\n**A. Possible delirium; search for acute precipitants.** Mild sleepiness under 10 seconds scores 0. A change within 2 weeks still evident in the past 24 hours adds four points.\n**B. Possible cognitive impairment; arrange dementia follow-up.** The range for possible cognitive impairment alone is 1 to 3, below her total.\n**C. Unlikely cognitive disorder; proceed with routine discharge.** One orientation error scores 1. Starting but reciting fewer than 7 months backward adds another point.\n**D. Indeterminate screen; await collateral history before clearing.** Her son has already confirmed the acute change that brings her above the threshold of 4.\n\nTrap: Arranging dementia follow-up alone overlooks the recent fluctuation her son witnessed overnight.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212.",
+    "explanation": "**The 4 Assessment Test score of six suggests possible delirium, so look for acute precipitants now.**\n\n**A. Possible delirium; search for acute precipitants.** Mild sleepiness under 10 seconds scores 0. A change within 2 weeks still evident in the past 24 hours adds four points. She fell, so the search for a cause includes bleeding in the head.\n**B. Possible cognitive impairment; arrange dementia follow-up.** The range for possible cognitive impairment alone is 1 to 3, below her total.\n**C. Unlikely cognitive disorder; proceed with routine discharge.** One orientation error scores 1. Starting but reciting fewer than 7 months backward adds another point.\n**D. Indeterminate screen; await collateral history before clearing.** Her son has already confirmed the acute change that brings her above the threshold of 4.\n\nTrap: Arranging dementia follow-up alone overlooks the recent fluctuation her son witnessed overnight.\n\nReference · Hazzard 8e, Ch. 15, pp. 210–212.",
     "explanationParts": [
       {
         "text": "**The 4 Assessment Test score of six suggests possible delirium, so look for acute precipitants now.**\n"
@@ -668072,7 +668072,7 @@
         ]
       },
       {
-        "text": "\nTrap: Arranging dementia follow-up alone overlooks the recent fluctuation her son witnessed overnight.\n\nReference · Hazzard 8e, Ch. 15, pp. 211–212."
+        "text": "\nTrap: Arranging dementia follow-up alone overlooks the recent fluctuation her son witnessed overnight.\n\nReference · Hazzard 8e, Ch. 15, pp. 210–212."
       }
     ],
     "optionRationales": [
@@ -668080,7 +668080,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Possible delirium; search for acute precipitants.** Mild sleepiness under 10 seconds scores 0. A change within 2 weeks still evident in the past 24 hours adds four points."
+          "body": ". Possible delirium; search for acute precipitants.** Mild sleepiness under 10 seconds scores 0. A change within 2 weeks still evident in the past 24 hours adds four points. She fell, so the search for a cause includes bleeding in the head."
         }
       ],
       [
@@ -693422,7 +693422,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n\n**A. Screen for underlying chronic dementia.** A brief screen can identify possible dementia for further assessment after discharge.\n**B. Consult a geriatric medication pharmacist.** Medication review supports safer prescribing without answering why she repeatedly forgets the discussion.\n**C. Arrange outpatient fall prevention care.** A fall would warrant a prevention plan, but no fall prompted this visit.\n**D. Coordinate social work neglect review.** Social work assessment is important for suspected neglect, which the history does not suggest.\n\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208.",
+    "explanation": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n\n**A. Screen for underlying chronic dementia.** A brief screen can identify possible dementia for further assessment after discharge.\n**B. Consult a geriatric medication pharmacist.** Medication review supports safer prescribing without answering why she repeatedly forgets the discussion.\n**C. Arrange outpatient fall prevention care.** A fall would warrant a prevention plan, but no fall prompted this visit.\n**D. Coordinate social work neglect review.** Dehydration can be a sign of neglect, so ask who helps her at home. Social work comes first when other signs join it, such as malnutrition or bruises.\n\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208, 214.",
     "explanationParts": [
       {
         "text": "**Repeated questions and poor recall with a negative delirium assessment suggest undiagnosed dementia. A short validated screen in the emergency department can start the evaluation.**\n"
@@ -693448,7 +693448,7 @@
         ]
       },
       {
-        "text": "\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208."
+        "text": "\nTrap: A geriatric pharmacist can review the six medicines, but a drug review alone cannot assess her repeated memory lapses.\n\nReference · Hazzard 8e, Ch. 15, pp. 207–208, 214."
       }
     ],
     "optionRationales": [
@@ -693477,7 +693477,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Coordinate social work neglect review.** Social work assessment is important for suspected neglect, which the history does not suggest."
+          "body": ". Coordinate social work neglect review.** Dehydration can be a sign of neglect, so ask who helps her at home. Social work comes first when other signs join it, such as malnutrition or bruises."
         }
       ]
     ],
@@ -784209,7 +784209,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**On the 4 Assessment Test (4AT), clearly abnormal alertness scores 4 points by itself. A total of 4 or above means possible delirium, with or without cognitive impairment.**\n\n**A. Two mistakes on the four orientation items.** Two or more errors score 2 points. Totals of 1 to 3 suggest possible cognitive impairment.\n**B. Being untestable on the months backward.** Inability to start because of illness scores more than refusal, which scores 1 point.\n**C. Clearly abnormal alertness during the assessment.** Marked drowsiness or agitation can be enough to trigger further assessment for delirium.\n**D. Mild sleepiness for five seconds after waking.** Mild sleepiness that lasts less than 10 seconds after waking and then clears is rated as normal and scores 0.\n\nTrap: Being untestable on the months backward scores 2 for attention even when drowsiness prevents starting.\n\nReference · Hazzard 8e, Ch. 15, p. 211.",
+    "explanation": "**On the 4 Assessment Test (4AT), clearly abnormal alertness scores 4 points by itself. A total of 4 or above means possible delirium, with or without cognitive impairment.**\n\n**A. Two mistakes on the four orientation items.** Two or more errors score 2 points. Totals of 1 to 3 suggest possible cognitive impairment.\n**B. Being untestable on the months backward.** A patient too unwell, drowsy or inattentive to start scores 2 points, half of the 4 that are needed. Refusing to start scores 1.\n**C. Clearly abnormal alertness during the assessment.** Marked drowsiness or agitation can be enough to trigger further assessment for delirium.\n**D. Mild sleepiness for five seconds after waking.** Mild sleepiness that lasts less than 10 seconds after waking and then clears is rated as normal and scores 0.\n\nTrap: Being untestable on the months backward scores 2 for attention even when drowsiness prevents starting.\n\nReference · Hazzard 8e, Ch. 15, p. 211.",
     "ref": "Hazzard 8e, Ch. 15, p. 211",
     "images": [],
     "topic": 5,
@@ -784235,7 +784235,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Being untestable on the months backward.** Inability to start because of illness scores more than refusal, which scores 1 point."
+          "body": ". Being untestable on the months backward.** A patient too unwell, drowsy or inattentive to start scores 2 points, half of the 4 that are needed. Refusing to start scores 1."
         }
       ],
       [
