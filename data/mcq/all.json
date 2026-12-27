@@ -711571,7 +711571,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n\n**A. Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney little while the pressure stays high, so routine visits are not enough. They would fit once the pressure is at its target.\n**B. Start a dietary protein restriction plan.** Protein restriction aimed at uremic symptoms does not address the clear pressure elevation.\n**C. Intensify blood pressure lowering drug therapy.** Her lipids and glucose are at goal, so the pressure is what is left to treat. In frailty, frequent falls or dizziness on standing the target would be less strict.\n**D. Switch to an angiotensin receptor blocker.** Changing between these drug classes alone is insufficient if blood pressure remains uncontrolled.\n\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class helps much until the pressure comes down.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97.",
+    "explanation": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n\n**A. Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney, but not enough while the pressure stays high, so routine visits will not do. They would fit once the pressure is at its target.\n**B. Start a dietary protein restriction plan.** Protein restriction aimed at uremic symptoms does not address the clear pressure elevation.\n**C. Intensify blood pressure lowering drug therapy.** Her lipids and glucose are at goal, so the pressure is what is left to treat. In frailty, frequent falls or dizziness on standing the target would be less strict.\n**D. Switch to an angiotensin receptor blocker.** Changing between these drug classes alone is insufficient if blood pressure remains uncontrolled.\n\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class is enough while the pressure stays high.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97.",
     "explanationParts": [
       {
         "text": "**Intensify blood pressure treatment because systolic pressure remains high despite therapy. Aim below 120 mm Hg if tolerated using standardized office measurements.**\n"
@@ -711597,7 +711597,7 @@
         ]
       },
       {
-        "text": "\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class helps much until the pressure comes down.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97."
+        "text": "\nTrap: It is tempting to switch to an angiotensin receptor blocker, because that class protects the kidney. She already has that kind of protection, and neither class is enough while the pressure stays high.\n\nReference · Hazzard 8e, Ch. 82, pp. 1274–1275 and KDIGO 2024 CKD guideline, section 3.4, PDF p. 97."
       }
     ],
     "optionRationales": [
@@ -711605,7 +711605,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney little while the pressure stays high, so routine visits are not enough. They would fit once the pressure is at its target."
+          "body": ". Maintain current regimen with routine visits.** Her average of 146 at home and in the clinic is far above the target of 120. Her angiotensin-converting enzyme inhibitor protects the kidney, but not enough while the pressure stays high, so routine visits will not do. They would fit once the pressure is at its target."
         }
       ],
       [

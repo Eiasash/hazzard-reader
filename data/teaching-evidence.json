@@ -590993,12 +590993,6 @@
       "firstSix": "Among medications associated with hyperkalemia heparin",
       "sha256": "e421344d9622909b4cfc65acd57d7ccb53c8ce0cff187ebcfca2e1a96c2bac2d"
     },
-    "question/mcq-4d64a9635b7f73540456f382/option/0@62dbf27aadf97f12c0dbfede50523ced64f2df67a2100d8d2deb165bc0d624e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "However it should be kept in",
-      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
-    },
     "question/mcq-4d64a9635b7f73540456f382/option/0@9789b83d6f2b0b68ae3359009bfd937d0bbbf0d8c3dbd9943e7558dd08ecb205": {
       "source": "Hazzard 8e",
       "locator": "p. 1275",
@@ -591268,12 +591262,6 @@
       "locator": "PDF p. 51",
       "firstSix": "Chapter 5 Optimal models of care",
       "sha256": "97ea7248670cb926a0816de98a206d54c233d3c39e3d29b39d220b2709449f73"
-    },
-    "question/mcq-4d64a9635b7f73540456f382/trap@8fa71a59d5b0f0a5176129aecc97d278d0a0c72b60e2954685917784c1da78d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1275",
-      "firstSix": "However it should be kept in",
-      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     },
     "study/82s/sentence/84c132076612b2fd6888@84c132076612b2fd6888220b89d6e8f127f56e2226395fda3a0fbb6785bf52c9": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
@@ -594034,6 +594022,18 @@
       "locator": "section: Background",
       "firstSix": "According to the law physicians in",
       "sha256": "4ea673892ad5d9245bd35131b008622710dc88085a30effbc9d8b309b305b322"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/trap@c0862c14ad446348f323ccb8d578b1d61cecd7eb1564dbf2d6223dd4cfba93a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "However it should be kept in",
+      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
+    },
+    "question/mcq-4d64a9635b7f73540456f382/option/0@21dc61467050fa027ff060dd2ae691be83d9626c4e1cb8db47e5368de6125809": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1275",
+      "firstSix": "However it should be kept in",
+      "sha256": "e3ae72eaa564e7bafd2c20e49d78e1f916d222235c8f4e90abdb2adffc91e8ce"
     }
   },
   "corrections": {
@@ -605135,7 +605135,7 @@
     },
     "question/mcq-4d64a9635b7f73540456f382": {
       "issue": "t15-2712/s82/mcq-4d64a9635b7f73540456f382",
-      "change": "72eb15fb0fec4c76b63a25c55324654281e0764a3e3aebeb0c10eaf5afb9fd60"
+      "change": "e60af3eafa9ec4d9c3a6397a86ce854c0a6d52cab3ee513eb1b4444f1391000a"
     },
     "question/mcq-4d65090c76e08c93f66e2753": {
       "issue": "explanation-contrast",
