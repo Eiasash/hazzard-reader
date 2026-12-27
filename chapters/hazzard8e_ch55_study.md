@@ -95,6 +95,30 @@ A gait speed below 1.0 m/s signals a risk of future disability.
 
 ### Barthel Index and FIM
 
+Both scales score daily life item by item, and in both a high score is good.
+
+**The Barthel Index** has 10 items, all of them physical. He gets fewer points when he needs help and 0 when he cannot do it. 100 points mean that he needs nobody.
+
+**The 10 items of the Barthel Index**
+
+| Full points | The items |
+|---|---|
+| **15 each** | Transfers from bed to chair and back. Walking on the level, also with a stick or another aid. |
+| **10 each** | Feeding, dressing, toilet use, stairs, continent bowels, continent bladder |
+| **5 each** | Bathing. Grooming: face, hair, teeth, shaving. |
+
+**The Functional Independence Measure (FIM)** has 18 items, 13 motor and 5 cognitive. Each gets a level from 1, total help, to 7, complete independence.
+
+**The 18 items of the FIM**
+
+| The part | Its items |
+|---|---|
+| **Self-care** (6) | Eating, grooming, bathing, dressing the upper body, dressing the lower body, toileting |
+| **Sphincters** (2) | Bladder, bowel |
+| **Transfers** (3) | To a bed or chair, to the toilet, into the bath or shower |
+| **Moving** (2) | Walking or wheelchair, stairs |
+| **Cognitive** (5) | Comprehension, expression, social interaction, problem solving, memory |
+
 <span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>**Exam:** The Barthel Index describes what a patient “can do.” The Functional Independence Measure (FIM) describes the **burden of care** by recording the type and amount of help needed.
 
 **Now:** Score the Barthel Index from the patient’s actual performance. Someone who needs supervision is not fully independent.
@@ -115,6 +139,18 @@ The cognitive items of the FIM are comprehension, expression, problem solving, s
 ### Reading a FIM sheet
 
 Level 6 is modified independence: the patient needs a device or extra time. Level 5 is supervision or setup.
+
+**The seven levels of a FIM item**
+
+| Level | The help he needs |
+|---|---|
+| **7** | None: no helper, no device, in a reasonable time |
+| **6** | No helper, but a device, more time, or a safety risk |
+| **5** | A helper who stands by, cues or sets things up, without touching him |
+| **4** | Only a touch: he does 75% or more himself |
+| **3** | More than a touch: he does 50% to 74% |
+| **2** | He does 25% to 49% |
+| **1** | He does less than 25%, or needs two helpers |
 
 Always inspect **individual FIM items** rather than relying solely on the total score. Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
 
@@ -498,7 +534,7 @@ Consider an older woman with knee osteoarthritis and a hip fracture living alone
 | Silent aspiration after a stroke | Aspiration may be silent in up to a third of patients with dysphagia. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | Hemiplegic shoulder pain | It affects 34% to 84% of patients after stroke.<br>There is some evidence that electrical stimulation eases it for up to 6 months. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | Walking again after a stroke | Cannot walk at first, but sits and moves the leg within 72 hours: 98% walk alone within 6 months.<br>Can neither sit for 30 seconds nor move the leg: 27%. | <span class="study-source-link">Stroke Rehabilitation Clinician Handbook (2020)</span> |
-| Barthel Index | It has 10 items, each scored 0, 5, 10 or 15.<br>The total runs from 0 to 100, and 100 means independent in every task. | <span class="study-source-link"><a href="?chapter=50#p743">Ch. 50, p. 743</a></span> |
+| Barthel Index | It has 10 items, each scored 0, 5, 10 or 15.<br>Full points: transfers and walking 15 each, bathing and grooming 5 each, the other six 10 each.<br>The total runs from 0 to 100, and 100 means independent in every task. | <span class="study-source-link"><a href="?chapter=50#p743">Ch. 50, p. 743</a></span> |
 | Length of inpatient rehabilitation | At least 14 days in orthopedic rehabilitation.<br>At least 25 days after a neurological injury. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | Deadlines for the rehabilitation referral | The hospital tells the health fund and the family at least 2 working days before discharge.<br>The fund answers within 2 working days at the latest. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | Checks around exercise | Check vital signs, and glucose in diabetes, before and after exercise.<br>Ask how the patient feels 24 hours later. | <span class="study-source-link"><a href="?chapter=55#p821">p. 821</a>, <a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |

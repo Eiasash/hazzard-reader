@@ -48,13 +48,15 @@ Angina with only moderate stenosis: look for coronary disease before you blame t
 
 ## How severe is it, and does he need a new valve now
 
+The echo gives three numbers: how wide the valve opens (**valve area**), how fast the blood shoots through it (**peak velocity**), and the pressure step across it (**mean gradient**). The tighter the valve, the smaller the area and the higher the other two.
+
 <span id="as-severity"></span>**How severe is the aortic stenosis**
 
-| On the echo | Moderate | Severe |
-|---|---|---|
-| **Valve area** | 1.0 to 1.5 cm² | Below 1.0 cm² |
-| **Peak velocity** | 3.0 to 4.0 m/s | Above 4.0 m/s |
-| **Mean gradient** | 25 to 40 mm Hg | Above 40 mm Hg |
+| Grade | Valve area | Peak velocity | Mean gradient |
+|---|---|---|---|
+| **Mild** | Above 1.5 cm² | Below 3 m/s | Below 25 mm Hg |
+| **Moderate** | 1.0 to 1.5 cm² | 3 to 4 m/s | 25 to 40 mm Hg |
+| **Severe** | Below 1.0 cm² | Above 4 m/s | Above 40 mm Hg |
 
 **Now** the limits themselves already count as severe: 1.0 cm², 4 m/s and 40 mm Hg<span class="study-source-link"> (ACC/AHA, 2020)</span>.
 
@@ -192,6 +194,18 @@ With sudden chest pain and a new diastolic murmur do CT angiography of the aorta
 - he has another heart operation
 - the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
 
+The echo measures how much of each beat leaks back.
+
+**How severe is the aortic regurgitation**
+
+| On the echo | Mild | Moderate | Severe |
+|---|---|---|---|
+| **Jet, share of the outflow tract** | Below 25% | 25% to 64% | 65% or more |
+| **Vena contracta**, the jet at its narrowest | Below 0.3 cm | 0.3 to 0.59 cm | 0.6 cm or more |
+| **Volume that leaks back in a beat** | Below 30 mL | 30 to 59 mL | 60 mL or more |
+| **Share of the beat that leaks back** | Below 30% | 30% to 49% | 50% or more |
+| **Orifice of the leak** | Below 10 mm² | 10 to 29 mm² | 30 mm² or more |
+
 **Severe is "the sixes":** a vena contracta of 0.6 cm, a regurgitant volume of 60 mL a beat, a jet of 65% of the outflow tract, each of them or more. Then half of the stroke leaks back (50%), through an orifice of 30 mm² or more. If the echo is poor or does not fit, cardiac MRI measures the leak.
 
 **Follow-up:** mild every 2 to 3 years (now 3 to 5), moderate every 1 to 2 years, severe once or twice a year, and every 4 to 6 months when the ventricle is wider than 70 mm.
@@ -216,6 +230,16 @@ Without symptoms he may exercise, but not lift or press hard. For high blood pre
 
 At another heart operation a severe leak is repaired too. New atrial fibrillation or pulmonary hypertension is a reason to consider surgery. With none of these, operate early only if a lasting repair is almost certain. A clip in primary disease is for a patient at high surgical risk.
 
+**How severe is the mitral regurgitation**
+
+| On the echo | Mild | Moderate | Severe |
+|---|---|---|---|
+| **Jet in the left atrium** | Small and central | Larger, but no sign of a severe leak | Large, or hits the wall |
+| **Vena contracta**, the jet at its narrowest | Below 0.3 cm | 0.3 to 0.69 cm | 0.7 cm or more |
+| **Volume that leaks back in a beat** | Below 30 mL | 30 to 59 mL | 60 mL or more |
+| **Share of the beat that leaks back** | Below 30% | 30% to 49% | 50% or more |
+| **Orifice of the leak** | Below 0.20 cm² | 0.20 to 0.39 cm² | 0.40 cm² or more |
+
 **Severe** means a regurgitant volume of 60 mL a beat or more, a fraction of 50% or more, a vena contracta of 0.7 cm or more, or an orifice of 0.40 cm² or more. If he is breathless although the leak looks moderate at rest, do an echo during exercise.
 
 **Follow-up without symptoms:** severe every 6 to 12 months after an exercise test, moderate every 1 to 2 years, mild every 3 to 5 years. With a normal ventricle and normal blood pressure he needs no drug and may exercise freely.
@@ -231,6 +255,16 @@ Surgery gives an old patient back his expected years as it does a young one. In 
 ## Mitral stenosis: atrial fibrillation, balloon or surgery
 
 Most cases are rheumatic. In old age it can also be calcium that grows from the ring into the leaflets. **Severe** is an area below 1.0 cm² with a gradient above 10 mm Hg. **Now:** 1.5 cm² or less is severe.
+
+A normal mitral valve opens 4 to 5 cm². Symptoms usually start at 2.5 to 1.5 cm².
+
+**How severe is the mitral stenosis**
+
+| Grade | Valve area | Mean gradient | Pressure in the pulmonary artery |
+|---|---|---|---|
+| **Mild** | Above 1.5 cm² | Below 5 mm Hg | Below 30 mm Hg |
+| **Moderate** | 1.0 to 1.5 cm² | 5 to 10 mm Hg | 30 to 50 mm Hg |
+| **Severe** | Below 1.0 cm² | Above 10 mm Hg | Above 50 mm Hg |
 
 **Anticoagulate** for any atrial fibrillation, however short, for an earlier embolus and for a clot in the left atrium. The drug is **warfarin**: a direct oral anticoagulant is avoided when the valve area is 2.0 cm² or less.
 
@@ -271,7 +305,7 @@ After age 65, 90% of aortic stenosis comes from calcium on a normal valve with t
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg.<br>Mild: over 1.5 cm², under 3 m/s, under 25 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Also a low gradient with ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Valve replacement or palliation | Consider replacement if remaining life expectancy is at least 1 year. Palliate if it is under 1 year.<br>Also palliate with severe dementia or severe frailty. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2025</span> |
 | Catheter (TAVR) or surgical (SAVR) aortic valve | Catheter: less stroke, major bleeding and atrial fibrillation. But more pacemakers and leak around the valve.<br>Surgery: favored for triple-vessel coronary disease that needs bypass. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a>, <a href="?chapter=75#p1153">p. 1153</a></span> · <span class="exam-chip">2026, 2024</span> |

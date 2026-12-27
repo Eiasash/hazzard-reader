@@ -471,7 +471,8 @@ function installSavedHighlightPaint(main){
   // marker backgrounds and underlines in place on iOS and desktop WebKit.
   if(CSS.supports('-webkit-touch-callout','none')||CSS.supports('-webkit-hyphens','none'))return;
   const colours=['yellow','green','blue','pink','purple'];
-  const marker='[data-marked]';
+  // The Revision panel is reader-made, and its text is marked like the page's own.
+  const marker='[data-marked]',unread='[data-reader-metadata]:not([data-reader-metadata="cram-panel"])';
   let scheduled=false;
   function paint(){
     scheduled=false;
@@ -479,13 +480,13 @@ function installSavedHighlightPaint(main){
     for(const root of main.querySelectorAll('#copy,.mcq-explanation,[data-mark-prompt] .mcq-stem,[data-mark-prompt] .mcq-options')){
       const marks=new Map();
       for(const part of root.querySelectorAll(marker)){
-        if(!HazzardChapterContent.isProseNode(part)||part.matches('img')||part.closest('[data-reader-metadata]'))continue;
+        if(!HazzardChapterContent.isProseNode(part)||part.matches('img')||part.closest(unread))continue;
         const id=part.dataset.answerHighlight||part.dataset.range||part.dataset.unit;
         if(!id||!byColour.has(part.dataset.marked))continue;
         const text=HazzardChapterContent.proseWalker(part);
         let first=null,last=null,node;
         while(node=text.nextNode()){
-          if(!node.length||node.parentElement.closest('[data-reader-metadata]'))continue;
+          if(!node.length||node.parentElement.closest(unread))continue;
           if(!first)first=node;last=node;
         }
         if(!first)continue;

@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1097",
+      "date": "2026-12-27",
+      "changes": [
+        "Highlights you make in Revision now show on the page. They were saved before, but stayed invisible.",
+        "Home fits one phone screen without scrolling, in Small and Medium text.",
+        "Undo no longer covers the end of Back to question.",
+        "Settings ends with Backup, then Offline, then Diagnostics.",
+        "Rehabilitation: what the Barthel Index and the FIM consist of, item by item, and what each FIM level from 1 to 7 means, before the two are compared.",
+        "Valvular Heart Disease: mild, moderate and severe side by side for aortic stenosis (area, velocity, gradient), aortic regurgitation, mitral regurgitation and mitral stenosis."
+      ]
+    },
+    {
       "version": "v1096",
       "date": "2026-12-27",
       "changes": [

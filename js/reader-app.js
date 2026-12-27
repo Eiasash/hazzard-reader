@@ -537,7 +537,7 @@ const advanced=document.createElement('section');advanced.id='settingsAdvanced';
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
 advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
 settingsParts.set('diagnostics',$('#readerDebug'));
-settingsPage.append(settingsPage.querySelector('.settings-exam-date'),offlineGroup,advanced,settingsBackup);
+settingsPage.append(settingsPage.querySelector('.settings-exam-date'),settingsBackup,offlineGroup,advanced);
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
 for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['#examDatePick','calendar']]){
   document.querySelector(selector)?.insertAdjacentHTML('afterbegin',HazzardIcon(icon)+' ');

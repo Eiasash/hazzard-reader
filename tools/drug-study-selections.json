@@ -2103,7 +2103,7 @@
     ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"]
   ],
   "quinine": [
-    ["96s", "line", "", "Quinine, vancomycin, piperacillin and", "the other drugs.", "Low platelets from a drug"]
+    ["96s", "line", "", "Quinine, vancomycin, piperacillin and", "are known culprits", "Low platelets from a drug"]
   ],
   "rabeprazole": [
     ["85s", "row", "Rabeprazole", "20 mg", null, "Standard dose"],
