@@ -3215,7 +3215,7 @@
     "study-target": [
       "104s",
       "full",
-      "first line nonfulminant therapy drops metronidazole and"
+      "vancomycin 125 mg four times daily for 10 days or"
     ]
   },
   "mcq-a783600c347387919b4a077a": {
@@ -4182,7 +4182,7 @@
     "study-target": [
       "104s",
       "full",
-      "prosthetic device and prosthetic joint infections"
+      "withhold empiric antibiotics before sampling culture joint fluid"
     ]
   },
   "mcq-e0442a2c3f110f17c5d83bf7": {
@@ -8905,7 +8905,7 @@
     "study-target": [
       "104s",
       "full",
-      "true drivers like dehydration or drug toxicity"
+      "dipstick is positive consider reducing the diuretic and give fluids"
     ]
   },
   "mcq-be69fa5e9dfa0e03e3dc7f6e": {
@@ -11914,7 +11914,7 @@
     "study-target": [
       "104s",
       "full",
-      "corticosteroids given beyond a few days sharply lower"
+      "corticosteroids given beyond a few days can sharply lower"
     ]
   },
   "mcq-a0b3a4c15c0261f15900c0db": {
@@ -14042,7 +14042,7 @@
     "study-target": [
       "104s",
       "full",
-      "an infected knee can often be drained by repeated needle aspiration"
+      "infected knee may be drained by repeated needle aspiration"
     ]
   },
   "mcq-6c1cd2dd860fc2678f715511": {
@@ -17269,7 +17269,7 @@
     "study-target": [
       "104s",
       "full",
-      "if records cannot confirm prior vaccination treat the patient as unvaccinated and vaccinate"
+      "an earlier pneumococcal vaccine vaccinate a repeat dose is allowed"
     ]
   },
   "mcq-0a63b1fdce0707c8e2c49e60": {
@@ -22787,6 +22787,55 @@
       "96s",
       "full",
       "immune recall anamnestic response"
+    ]
+  },
+  "mcq-863336ec5faa197f470aa3e6": {
+    "study-target": [
+      "104s",
+      "full",
+      "commonest single cause is temporal arteritis or polymyalgia rheumatica"
+    ]
+  },
+  "mcq-80b1b47e42e14b119b805b9f": {
+    "study-target": [
+      "104s",
+      "full",
+      "antibodies after the pneumococcal polysaccharide vaccine are weaker"
+    ]
+  },
+  "mcq-f487d5826d3f57bd7350d653": {
+    "study-target": [
+      "104s",
+      "full",
+      "credited intravenous vancomycin plus piperacillin tazobactam with or without oral"
+    ]
+  },
+  "mcq-69627e46d0dee853a8d53e0e": {
+    "study-target": [
+      "104s",
+      "full",
+      "with or without recurrent pulmonary embolism also occasionally causes fuo"
+    ]
+  },
+  "mcq-cb2418301a941a2746f83dca": {
+    "study-target": [
+      "104s",
+      "full",
+      "make the skin test falsely positive it does not affect"
+    ]
+  },
+  "mcq-c8b02247f79a908e51cd5f6b": {
+    "study-target": [
+      "104s",
+      "full",
+      "is a more frequent cause above age 60 than in young adults"
+    ]
+  },
+  "mcq-1eb064d03b4a7940c7ca9ab5": {
+    "study-target": [
+      "104s",
+      "full",
+      "oral vancomycin prophylaxis the same question also credited no prophylaxis"
     ]
   }
 }

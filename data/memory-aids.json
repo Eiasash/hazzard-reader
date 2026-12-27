@@ -22944,7 +22944,7 @@
             "title": "",
             "items": [
               "With a long-term catheter, culture the urine only if you suspect a symptomatic infection.",
-              "Delirium alone with bacteriuria: observe, and look for other causes."
+              "Delirium alone with bacteriuria, no catheter: observe, and look for other causes."
             ]
           }
         ],
@@ -22961,7 +22961,7 @@
             "items": [
               "Septic shock without a clear focus: vancomycin into a vein plus piperacillin-tazobactam or a carbapenem.",
               "In septic shock at age 65 or older, aim first for a mean arterial pressure of 60 to 65 mmHg.",
-              "A native valve gets vancomycin plus ceftriaxone, and now so does a prosthetic valve after its first year. In that year: vancomycin, gentamicin and cefepime."
+              "A native valve gets vancomycin plus ceftriaxone, and now so does a prosthetic valve after its first year, plus doxycycline. In that year: vancomycin, gentamicin and cefepime."
             ]
           }
         ],
@@ -23008,7 +23008,7 @@
       },
       {
         "title": "Gastrointestinal infection and C. difficile",
-        "mnemonic": "Vancomycin first in the exam, fidaxomicin first now. Stool transplant for the relapse.",
+        "mnemonic": "Vancomycin first in the exam, fidaxomicin first now. Stool transplant for repeated relapse.",
         "page": "1672–1673, 1675",
         "groups": [
           {
@@ -23079,7 +23079,7 @@
             "items": [
               "Autoimmune disease is commoner than in the young. The commonest single cause is temporal arteritis or polymyalgia rheumatica. Asked in 2021. Again in 2026.",
               "Deep vein thrombosis is one cause of fever of unknown origin. Asked in 2024.",
-              "Trap: when giant cell arteritis threatens vision, start the steroid at once, before the biopsy."
+              "Trap: when giant cell arteritis is suspected, start the steroid at once, before the biopsy."
             ]
           }
         ],
