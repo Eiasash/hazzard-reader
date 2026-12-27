@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1103",
+      "date": "2026-12-28",
+      "changes": [
+        "Explanations are easier to read. The reason of each choice and the Exam trap break into short paragraphs, also where they used to stand as one block.",
+        "The words that decide can now stand out: in bold and in the title colour, dark red in the Exam trap. The explanations written in the new way will use it, starting with Israeli law.",
+        "Facts are back in about 310 more explanations that the shortening of 26 December had cut: when a wrong choice would be right, and the limits, doses and names an examiner asks next.",
+        "Heart failure, diabetes, stroke, rehabilitation, depression, falls and pain: for example diltiazem only in rapid atrial fibrillation that does not respond to beta blockers, no fixed minimum dose for an antidepressant, and what each step fits when a patient speaks of suicide.",
+        "Hip fracture, pneumonia, tuberculosis, COPD, constipation and aging cognition: for example an indwelling catheter only when draining every 4 hours is not enough, eosinophils below 100 for stopping inhaled steroids, and a digit span below 5.",
+        "Kidney disease, valves, syncope, sleep, surgery, endocrine disease, arthritis and back pain: for example what a low complement points to, when the aortic valve is replaced without symptoms, and which scan to take when MRI is impossible."
+      ]
+    },
+    {
       "version": "v1102",
       "date": "2026-12-28",
       "changes": [
