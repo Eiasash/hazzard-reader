@@ -658586,7 +658586,7 @@
     "id": "mcq-0d4c83f971ce207b3fea21cc",
     "sourceIndex": 41158,
     "kind": "practice",
-    "q": "A 79-year-old woman has had 6 weeks of aching and morning stiffness around both shoulders and hips. Shoulder movement is painful, and the sedimentation rate is markedly raised. Antibodies to cyclic citrullinated peptide are strongly positive. What is the most likely diagnosis?",
+    "q": "A 79-year-old woman has had 6 weeks of aching and morning stiffness around both shoulders and hips. Both shoulders are swollen and painful to move, and the sedimentation rate is markedly raised. Antibodies to cyclic citrullinated peptide are strongly positive. What is the most likely diagnosis?",
     "o": [
       "Polymyalgia rheumatica",
       "Late-onset spondyloarthropathy",
@@ -658608,9 +658608,10 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 101, pp. 1610–1611",
+      "locator": "Ch. 101, pp. 1608, 1610–1611",
       "outcome": "VERIFIED",
-      "release": "v878"
+      "release": "v1085",
+      "changedAt": "2026-12-27T03:22:16+02:00"
     },
     "optionRationales": [
       [
@@ -658669,7 +658670,8 @@
       {
         "text": "\nTrap: Polymyalgia rheumatica matches the aching, stiffness and raised ESR, but in one small study none of the patients with that condition had antibodies to cyclic citrullinated peptide.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610–1611"
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-bf70d46e7c292c348cdc16c5",

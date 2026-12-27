@@ -22254,7 +22254,7 @@
       },
       {
         "title": "RA evaluation and imaging",
-        "mnemonic": "After ten years of disease, film the neck before you intubate.",
+        "mnemonic": "After ten years of disease, warn the anesthetist about the neck.",
         "page": "1611–1613",
         "groups": [
           {
@@ -22331,7 +22331,7 @@
             "title": "",
             "items": [
               "Before an anti-TNF drug, do a Mantoux test for latent tuberculosis. Asked in 2024.",
-              "Trap: from age 65, a JAK inhibitor is now used only when no other drug suits."
+              "Trap: now give a JAK inhibitor only after weighing heart, cancer and clot risks, highest from age 65 and in smokers."
             ]
           }
         ],
