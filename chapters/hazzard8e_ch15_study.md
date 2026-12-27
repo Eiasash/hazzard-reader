@@ -32,7 +32,9 @@ An acute change alone reaches 4, even when he is alert and answers everything ri
 
 A nursing home resident with a hip fracture is slightly drowsy but can be woken. He does not know his age, the place or the date. Asked for the months backward, he says December, January, February.
 
-He has 2 points for the AMT4 and 1 for the months. A total of 3 is unfinished: ask the nursing home how he was before.
+He has 2 points for the AMT4 and 1 for the months. A total of 3 is unfinished: ask the nursing home how he was before. The exam counted his slight drowsiness as 0, because only clearly abnormal alertness scores 4.
+
+**Until you know, manage him as delirious** and look for the cause<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
 The **Confusion Assessment Method (CAM)** needs an **acute onset and a fluctuating course**, and **inattention**, plus disorganized thinking or altered consciousness. Without baseline history, CAM is incomplete.
 
@@ -88,12 +90,13 @@ Find the cause and treat it. Discharging untreated delirium invites return ED vi
 
 Besides infection, medication changes and metabolic disorders, these can bring it on<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">more causes: Delirium</a>)</span>:
 
+- hypoxia, hypercarbia or shock
+- a heart attack, sometimes without chest pain, or heart failure
 - undertreated pain
 - drug use or withdrawal
 - stroke, intracranial hemorrhage or seizure
 - meningitis or encephalitis
 - hypothermia or hyperthermia
-- hypercarbia or shock
 
 Ward teams often use a different scale, so tell them clearly what you found and what you did.
 
@@ -109,9 +112,9 @@ Diurnal lighting and frequent reorientation seem sensible, but are untested in t
 
 After admission, give at-risk patients a tailored multicomponent prevention package<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
-Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less. Avoid it in Parkinson disease and Lewy body dementia.
+Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less. Avoid it in Parkinson disease and Lewy body dementia. Before the first dose take an ECG and correct the electrolytes<span class="study-source-link"> (MHRA, 2021)</span>.
 
-Evidence does not settle whether an older ED patient with delirium needs a routine head CT<span class="study-source-link"> (Geriatric ED Guidelines, 2026)</span>.
+Evidence does not settle whether an older ED patient with delirium needs a **routine** head CT<span class="study-source-link"> (Geriatric ED Guidelines, 2026)</span>. But strongly consider one when he is hard to rouse, above all after a fall, with an anticoagulant or with a new focal deficit<span class="study-source-link"> (Lee et al., 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard pp. 209–212</a>, <a href="?chapter=58#p885">Ch. 58 pp. 885–886</a>, <a href="?chapter=58#p889">Ch. 58 p. 889</a>, <a href="?chapter=66#p1026">Ch. 66 pp. 1026–1027</a>; NICE Delirium Guideline CG103, 2023; Geriatric ED Guidelines (delirium), 2026</p>
 
@@ -205,6 +208,11 @@ Give every older patient simple, harmless measures against delirium and falls.
 
 ## After a fall: why, what is hidden, what prevents the next
 
+**First, what cannot wait:**
+
+- **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
+- **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
+
 **Which bedside test fits his story**
 
 | He tells you | What you do |
@@ -228,7 +236,6 @@ Falls are often **multifactorial**<span class="study-source-link"> (<a href="?ch
 
 Hyperextension of a degenerative neck with a narrow canal sometimes causes a **central cord syndrome**, with the arms weaker than the legs<span class="study-source-link"> (Harrison 22e, p. 3564)</span>.
 
-Numb or weak hands after a fall can mean cord injury, even when the CT is normal: add an **MRI of the neck**<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 
 ### What prevents the next fall
 
@@ -245,6 +252,8 @@ Yearly falls affect one-third of community-dwelling adults over 65 and 50% of th
 A drug may be the reason he came. Look for interactions with his other drugs and with his diseases. Glucose and blood pressure are often overtreated, and that too can bring him to the ED.
 
 When you find such a drug, start to **deprescribe** in the ED. Tell his usual doctor, directly or through the patient.
+
+**Never stop a regular benzodiazepine at once.** He may depend on it, so lower the dose step by step<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
 If withdrawal from a **benzodiazepine** stays intolerable although the taper was slowed and paused, consider going back to the last tolerated dose until he is stable. Going back up is otherwise generally avoided. Consider inpatient care for severe or complicated withdrawal<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
@@ -310,7 +319,7 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 | Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
 | Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
 | Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a></span> |
-| Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM rules delirium in, with 95.8% to 96.9% specificity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a></span> |
+| Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM makes delirium much more likely: 95.8% to 96.9% of patients without delirium test negative.<br>A negative one does not exclude it: the sensitivity is only 78% to 84%. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a></span> |
 | Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |
 | Senior Aid elder-abuse screen | It starts with the AMT4. Then 6 questions ask about the last 6 months.<br>Sensitivity 94.1%. | <span class="study-source-link">Platts-Mills et al., 2020</span> |
 | Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> |
