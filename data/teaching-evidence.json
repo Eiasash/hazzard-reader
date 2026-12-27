@@ -623280,40 +623280,6 @@
       "firstSix": "Multifactorial interventions versus falls advice or",
       "sha256": "6430d6aa19298d8c61acd54c50a4c3e88d9532093714d28de32586216a2d1e55"
     },
-    "study/43s/row/df8b102bbc61662105b7@13879b71789ffdb6cba9fe1966b9dcf432df7465066837eb3edc4fe98eb63186": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "The Sit to Stand Test The",
-      "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 637",
-          "firstSix": "A test time 12 sec to",
-          "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92"
-        }
-      ]
-    },
-    "study/43s/row/df8b102bbc61662105b7@cb30c2af5070ca8388baab0cbac49d28f97307f121a8bcd72179c6d7ebdfd5ea": {
-      "source": "guidelines/Tiedemann-2008-AgeAgeing-eight-mobility-tests-falls-fulltext.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
-      "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
-    },
-    "study/43s/row/df8b102bbc61662105b7@f403298d4c551c1b5b54b6c1fc06240ef2bc9cbc3df2d9db42a40a74447b8b69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "The Alternate Step Test The Alternate",
-      "sha256": "dd6d40bf74f2f98766b4d8f329411a4e40f5114831ac15027c87f6e898e77899",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 637",
-          "firstSix": "A test time 10 sec to",
-          "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
-        }
-      ]
-    },
     "study/43s/sentence/0cc4c33e8eff741e147d@0cc4c33e8eff741e147d84ece701a07a55defbaeeac2cf6ada168376c56284a9": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -624037,6 +624003,40 @@
           "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803"
         }
       ]
+    },
+    "study/43s/row/0844ecd44e3597aeb73e@13879b71789ffdb6cba9fe1966b9dcf432df7465066837eb3edc4fe98eb63186": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Sit to Stand Test The",
+      "sha256": "a09e6496c740da78a181a25c211a939267fdd4176baf892d15800865511710d8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 12 sec to",
+          "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92"
+        }
+      ]
+    },
+    "study/43s/row/0844ecd44e3597aeb73e@f403298d4c551c1b5b54b6c1fc06240ef2bc9cbc3df2d9db42a40a74447b8b69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "The Alternate Step Test The Alternate",
+      "sha256": "dd6d40bf74f2f98766b4d8f329411a4e40f5114831ac15027c87f6e898e77899",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 637",
+          "firstSix": "A test time 10 sec to",
+          "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156"
+        }
+      ]
+    },
+    "study/43s/row/0844ecd44e3597aeb73e@b9e7dd6cbee5a85d277edb01e207976d70e3179e8a5605febdfdb87c43860c28": {
+      "source": "guidelines/Tiedemann-2008-AgeAgeing-eight-mobility-tests-falls-fulltext.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Sit-to-stand once 1s 0.49 0.34 0.64",
+      "sha256": "3c1de02f778f1762148fa6251d502aec5bef0624c48ee1b55d312f5ac89382d8"
     }
   },
   "corrections": {
@@ -660430,7 +660430,7 @@
     },
     "study/43s": {
       "issue": "unity-2712/43s",
-      "change": "f1f87bdd2d6f1bd0e4d88361397d0a50b965d3c954bb0a244e6b860ac639a3ca"
+      "change": "21e31e996cad993daecbc2bc41a042bbe27684de2cdca92708e8bfd6bc2bd975"
     },
     "study/44s": {
       "issue": "t6-2712/s44/44s",
