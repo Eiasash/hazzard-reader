@@ -1665,6 +1665,11 @@
       "30",
       "full",
       "urinary incontinence"
+    ],
+    "study-target": [
+      "30s",
+      "full",
+      "bmi of 30 urinary incontinence was the credited harm"
     ]
   },
   "mcq-5a7769df58e6752daab8f368": {
@@ -22967,6 +22972,41 @@
       "79s",
       "full",
       "ace inhibitor it improves survival after an infarction"
+    ]
+  },
+  "mcq-a7176a5f42d0f58dc5e4419b": {
+    "study-target": [
+      "30s",
+      "full",
+      "phosphate potassium and magnesium move into the cells"
+    ]
+  },
+  "mcq-5f5bd52885b3e44f366df72b": {
+    "study-target": [
+      "30s",
+      "full",
+      "advice was to stop the drugs that harm appetite"
+    ]
+  },
+  "mcq-5e8b2616064c7017b1a9e357": {
+    "study-target": [
+      "30s",
+      "full",
+      "levetiracetam was the drug that can reduce appetite"
+    ]
+  },
+  "mcq-9133456e88257f8d41edd4d4": {
+    "study-target": [
+      "30s",
+      "full",
+      "phosphate potassium and magnesium move into the cells"
+    ]
+  },
+  "mcq-7b26cdc007e22b5187d35b3b": {
+    "study-target": [
+      "30s",
+      "full",
+      "credited next step was to ask about recent weight loss"
     ]
   }
 }
