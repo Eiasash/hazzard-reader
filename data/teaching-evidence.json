@@ -67026,35 +67026,11 @@
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@036bd1949edd9b5273745a27cb8e6d04fccc97ff15c159297259bfa69b53ae9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In general as anabolic agents both",
-      "sha256": "b6cc8fb8e0f504eff10425f7050a4b15e49a9ddcd357ee9cedac8f2e7b32088b"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@75dd87d85aa06d0900796bb0b923abdc922fb5a5191b379007de080d2808579a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "In addition patients who continue to",
-      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
-    },
     "question/mcq-349720c7eb9ae5ec75966c6c/option/2@fd340160a3f9bbd17d9503474522d1eb8ddb4e525d036da7298e34e8e5ae6726": {
       "source": "Hazzard 8e",
       "locator": "p. 777",
       "firstSix": "In high-risk patients careful consideration for",
       "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@60b22104e23a5f3e406b9aa69d6284e1936592f07342515c185849bc2fbc93da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Its use is currently restricted to",
-      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@a7f263cf4cb4658309dd42483582f7d064385a30bf2c5ed305551e2936a3d05c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Its use is currently restricted to",
-      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
     },
     "question/mcq-349720c7eb9ae5ec75966c6c/trap@604354e3fb035d5a87c8391dc5dedb48748126ee98d3126622823552f69adedf": {
       "source": "Hazzard 8e",
@@ -91506,18 +91482,6 @@
       "firstSix": "שירותים אלו כוללים פ על י",
       "sha256": "dbf7e3ea91949dda7da941b37c74d3adb3c2bf0a412e99f9336e31d3212f97b3"
     },
-    "question/mcq-4b4661426332a286351b76b3/opening@3692a753502b9d93b1a57888ebd71a04f362c6862d2f5d1cb1645727c3635b88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
-      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
-    },
-    "question/mcq-4b4661426332a286351b76b3/opening@62a521be8629fae8f1af126b5bcc544044d4b370b25cf061249b1501beaf02f3": {
-      "source": "Harrison 22e",
-      "locator": "p. 3296",
-      "firstSix": "ida TABLE 423-2 Diseases Associated with",
-      "sha256": "406c8fddecec1ef92021a68fbd79db171a32c21c2c2f8de1f061942f08467f25"
-    },
     "question/mcq-4b4661426332a286351b76b3/option/1@31d3bffebf23c92374e924fd6a63fb68c7dada2b5f7b9d0030f4f022a8a052c5": {
       "source": "Hazzard 8e",
       "locator": "p. 769",
@@ -91541,18 +91505,6 @@
       "locator": "p. 769",
       "firstSix": "Bone loss typically occurs in the",
       "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
-    },
-    "question/mcq-4b4661426332a286351b76b3/option/3@279c27df3879fce8a0166affbe05435a1748d5f14469e15860457a70a7c899d0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3296",
-      "firstSix": "ida TABLE 423-2 Diseases Associated with",
-      "sha256": "406c8fddecec1ef92021a68fbd79db171a32c21c2c2f8de1f061942f08467f25"
-    },
-    "question/mcq-4b4661426332a286351b76b3/option/3@a117ba2ec7437964a92745e52a55f6ce607e41d2b1166b6e68310e55f47cea05": {
-      "source": "Harrison 22e",
-      "locator": "p. 3295",
-      "firstSix": "Both type 1 and type 2",
-      "sha256": "9b201f7c6ed435c00e0a02b700f0bb87ea2a4ef3e21225e364d940bbf8566476"
     },
     "question/mcq-4b4661426332a286351b76b3/trap@25d1c93777d2ab9ad227e0454c743702b78ff8f063c0feb4b81481308c7d582e": {
       "source": "Hazzard 8e",
@@ -96218,30 +96170,6 @@
       "firstSix": "However the rates of paravalvular leak",
       "sha256": "0b2e19886470277f37aba1880127683b478ec4f203a1751f80c9f0d71b9a6d34"
     },
-    "question/mcq-4f755479112a3e00ce0716a7/opening@6b61e57a6b0fd0c7ad0a04f53f3a91bdbdfaf09391dc93814084d3c37c097606": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/opening@72818a84cb3a0bf83d8f9a0ceb25a3b127d56fc0444c65c8683bbd398b4a6a0a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "However it is still crucial to",
-      "sha256": "f70aaa774e000d880d43542f7d5e648d7bac59b3470dc318ff89bce18496201a"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/0@653995369f5cf3af286ae447f272a4e26819443ef6f51839b2ca4208216ed52c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/0@bd213edd865daeaf393c2e2919c9caecb54d8592d6e80a281c4d54adda50085c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
     "question/mcq-4f755479112a3e00ce0716a7/option/1@681af34629451c6b3c51078d3f62a0227575009c494a989338808dd899f80d17": {
       "source": "Hazzard 8e",
       "locator": "p. 776",
@@ -96253,18 +96181,6 @@
       "locator": "p. 776",
       "firstSix": "However it is imperative to treat",
       "sha256": "d6dc03f733208aca3b6556ac6f51dc9f7489f29502eeb07074128e97c60e99b4"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/2@799bc3135274fba93ad4cfe8e85d3d45aa098a90200775406f1f691857cac690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/2@f320a7bc05613b88b281a07df5b39c465a32b04e8d883b810fb632889032e566": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effectiveness of bisphosphonates persists",
-      "sha256": "e58cbce40139e41cfde69cf14bf5075bd6633b99a3b0fd1d8199ab18d827b15c"
     },
     "question/mcq-4f755479112a3e00ce0716a7/option/3@d659082109e78e711561ea2d73f84780626e4125a186994d46dee2ec827aafcc": {
       "source": "Hazzard 8e",
@@ -96285,12 +96201,6 @@
           "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
         }
       ]
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/trap@c0fa3d33cafded6e55a9ab7c5dbdf10d5cdebf16a04c8f94be59bea694c9b29a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "However it is still crucial to",
-      "sha256": "f70aaa774e000d880d43542f7d5e648d7bac59b3470dc318ff89bce18496201a"
     },
     "question/mcq-4f7568d806648dd460891c39/opening@0d5fc0f9e86453a31434507ce8f66aa3e58929854029982282b95e5002c3ae87": {
       "source": "Harrison 22e",
@@ -130501,18 +130411,6 @@
       "firstSix": "To minimize the risk of hypocalcemia",
       "sha256": "aab5f92ab30c3abbce98da43e5cb3af12ba85a1b48a8fe014d7bd39ed3c6f8bf"
     },
-    "question/mcq-6dce0a323206853cad760389/trap@ca88d6fa07087c11a0d7bba9a42ec34b7b5bbdc6e1a95360331e16d4d7778d38": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "To minimize the risk of hypocalcemia",
-      "sha256": "aab5f92ab30c3abbce98da43e5cb3af12ba85a1b48a8fe014d7bd39ed3c6f8bf"
-    },
-    "question/mcq-6dce0a323206853cad760389/trap@f4ad1d5504db302173c3a3666d142c803438bc4f61f5c159174105e763d2a725": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "To minimize the risk of hypocalcemia",
-      "sha256": "aab5f92ab30c3abbce98da43e5cb3af12ba85a1b48a8fe014d7bd39ed3c6f8bf"
-    },
     "question/mcq-6dd0582ccbebe8441d37dde5/opening@526d4771f0c8f0743fbd5e1eb2ccef1c6ff7cfee092886db7cf0e38812dbe4de": {
       "source": "Hazzard 8e",
       "locator": "p. 948",
@@ -151112,12 +151010,6 @@
       "locator": "PDF p. 13",
       "firstSix": "McCloskey et al 2016 88 Hip",
       "sha256": "06feff6b314fe0d88c2a446aaf29f3f306d6da824284a31992e233cb35759c12"
-    },
-    "question/mcq-7f305fad6d80bcc05afcae72/option/3@48e1ebe9e0465193d47ad18175dbf53d5b3d60e5836e04418caf929e1a14ccd9": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "Zoledronate and risedronate are contraindicated in",
-      "sha256": "e39d80b0b637f85027539980fef3864256c4ffc5de9663a20baf5fc9aebaea8f"
     },
     "question/mcq-7f305fad6d80bcc05afcae72/trap@bebe4ac361a0c6b1be151076086004964504d5b7f28f7b3a4b1182073b329fb3": {
       "source": "Hazzard 8e",
@@ -198575,12 +198467,6 @@
       "firstSix": "This regimen should be followed by",
       "sha256": "8a23d30d2ad7cab56494b03637b2d4db8ed6dbdf983b850ea8db0efe3b270b06"
     },
-    "question/mcq-ab72006e3e7d075045bdfef5/option/2@71a77b54e6e3ca84e0adebc9323bf4078adefd603bdc962bf13f51acfb4b244a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1540",
-      "firstSix": "Alternatively severely vitamin D deficient patients",
-      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
-    },
     "question/mcq-ab72006e3e7d075045bdfef5/option/3@6ad9a875832c9f85fac7f60d08be7355f4674fd35856055761c042b35113a8bc": {
       "source": "Hazzard 8e",
       "locator": "p. 1540",
@@ -214125,24 +214011,6 @@
       "firstSix": "For example applying this equation a",
       "sha256": "2cf9df78c63526aff87fc67b3efebfccd29d424eea7d1b7578df62ebd0860346"
     },
-    "question/mcq-b9e9379a1932f5609365e505/opening@379ee4e87a0b87e973e8efcdc1f1635a903ef5b44905b957d2af9fc048cb00e5": {
-      "firstSix": "maximum of 24 months Postmenopausal women",
-      "locator": "p. 774",
-      "sha256": "c23f2a9f0bb233e4176c4a95dc2d2d3dfd84d3f0bc80cdecd4bb8a32ea34c816",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b9e9379a1932f5609365e505/opening@7289486638eb593c56485c62bbb8e5ba5aa45eeb3976eded7d09994f854ec481": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "If Prolia treatment is discontinued patients",
-      "sha256": "71aabd5ac030bd9c63bbafeb040cc1c96de53424933465bd1050851570ae972b"
-    },
-    "question/mcq-b9e9379a1932f5609365e505/opening@dfec5a31b381a16331f3ee23bcb9de80d0e4d6632be747a5e9240460df1016fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
-    },
     "question/mcq-b9e9379a1932f5609365e505/option/0@bdf88072f8a7c0dfc6595c6039c4eafbb69e3b803863901fddd39926d2b4e8b5": {
       "firstSix": "Zoledronic acid was shown to be",
       "locator": "p. 776",
@@ -214154,12 +214022,6 @@
       "locator": "p. 776",
       "sha256": "e58cbce40139e41cfde69cf14bf5075bd6633b99a3b0fd1d8199ab18d827b15c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-b9e9379a1932f5609365e505/option/1@1a80ddbd58f5969afed89e895340164fef2570c8c9448a258c56ff58f965d87d": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.3 Administer 60 mg every 6",
-      "sha256": "f043a7b81d6e70401a7f8be030e16171ff696de462ab18481d125ed1360f65a3"
     },
     "question/mcq-b9e9379a1932f5609365e505/option/1@2b1ce7ff57c3f938a3f2ece89921b288b66b829c73080a4cc5302b59f9028b27": {
       "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
@@ -232857,12 +232719,6 @@
       "locator": "p. 777",
       "firstSix": "Romosozumab due to its anabolic effect",
       "sha256": "2188cab33bd2315a07937e31abc6aa2c61df014b4a4c767ed2429658f3a88e0d"
-    },
-    "question/mcq-cbd118bd5d6c496fea5f223d/option/1@ffddc046afcfb1604513ece5f77a0a3a77641b251a63c909073a7db24c193889": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Its use is currently restricted to",
-      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
     },
     "question/mcq-cbd118bd5d6c496fea5f223d/option/2@87bcc868eca9b37f2a24b735cbe063c6832470c9b00cad8f7ffad9b329374feb": {
       "source": "Hazzard 8e",
@@ -257892,24 +257748,6 @@
       "firstSix": "They therefore should be followed carefully",
       "sha256": "362b8a3825de73c12b464b25b3f2a2a2cbfa948170206e5db238082840bbc48c"
     },
-    "question/mcq-e38a159784baf82abc35df47/opening@ad39aa00b6676e89942cf41d98d6f71209751f068f32b87a6d9ec982263e9bbe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "b1968d083ea3ca8955683012b88eaa541dca31635442a02511978a3d6e4a7373"
-    },
-    "question/mcq-e38a159784baf82abc35df47/option/0@23b24cd9c8cf2dffb4204cc87d067acd848891cdd982d93c5f30f43e09f9a65f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "As seen in Table 51-1 a",
-      "sha256": "bcb4692d61659b0e7bed1d8bad39fe8070970c1fb80eff0337cae28b46579310"
-    },
-    "question/mcq-e38a159784baf82abc35df47/option/0@f89747ad35df95c7c9e7a68886fbb5a16818779f59993f4d10703ec602f6c88b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "As seen in Table 51-1 a",
-      "sha256": "bcb4692d61659b0e7bed1d8bad39fe8070970c1fb80eff0337cae28b46579310"
-    },
     "question/mcq-e38a159784baf82abc35df47/option/1@11bdaf5f742f1b2eb614ea86d9157fdd96eeb1d4b5d5e3ff7d620f19129ad325": {
       "source": "Hazzard 8e",
       "locator": "p. 759",
@@ -281854,18 +281692,6 @@
       "locator": "p. 715",
       "firstSix": "Care of terminally ill or severely",
       "sha256": "0464c32137f8c9d295390f9c28187bf41c99408a9325361c273a8dec90201fb3"
-    },
-    "question/mcq-f87c56a418e9b4c3bc372b7a/opening@21bb03e4fa7e77666c833867d2e2c602fb95541440e13059e67f7ceabfcd1bc3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "It affects both men and women",
-      "sha256": "66413edf6e4bb402465a360fc3ca907d0dc23dcdba1e94adb7f465a4f024f493"
-    },
-    "question/mcq-f87c56a418e9b4c3bc372b7a/opening@dad65aa5c6c5ddde30272c01260bda7f0aecdd9eaca043c0593a8d995d9b8e20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "It affects both men and women",
-      "sha256": "66413edf6e4bb402465a360fc3ca907d0dc23dcdba1e94adb7f465a4f024f493"
     },
     "question/mcq-f87c56a418e9b4c3bc372b7a/option/0@c874cf188e91a7031dcf826c491af978f4cf227ebec3297bd832989dac883a9e": {
       "source": "Hazzard 8e",
@@ -339587,54 +339413,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
     },
-    "study/51s/row/033b97453ec256f57d4a@30b5e58f2352be11c56107e73fd76f8fb48b3c2cb410f7972fcc75d07061b1c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The management of sick days is",
-      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
-    },
-    "study/51s/row/033b97453ec256f57d4a@3fecfdae0ec7308a89271d826ee5fb5bcdc985e1f3fd7698b4e6c52f30adcf9c": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Moderate and major stress If the",
-      "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
-    },
-    "study/51s/row/033b97453ec256f57d4a@49dbadcb0ea390f354ab27af3d916563a9a89f893073bfaff52d76ab18df8562": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "The geriatrician should also reinforce the",
-      "sha256": "d6d7dcb94bdbc8c0a2e2227efef80cc1546e58a2cd86424890152c4fb21f177b"
-    },
-    "study/51s/row/033b97453ec256f57d4a@a8bcfab51dd019b304c56a568a4e887bd7503072029bb4600ebfc1c0b60faa5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1532",
-      "firstSix": "Give hydrocortisone 100 mg IM",
-      "sha256": "01d30f36ea77102662a149e28673b40b7870a5bdf930e674dd7f464ad29cb4e1"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@0492229871ac93bac1a89ae5e7fd9d14a49967525abfc15189b3cb396c9d6b31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 767",
-      "firstSix": "Serum levels of 25 OH vitamin",
-      "sha256": "327d827b4001b173c0a4f2d48256c7c5e7cd6677e6d099a792ccbdc4319428c6"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@634b8e3dee3b685254125a5fa067aac1e34286e17d941f7d752babcca2fc7e94": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@94a7547d48989efa5059c5c7cfeebe82eb072daa72a7885a3e4c0d934e76e13d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "To add to the controversy surrounding",
-      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
-    },
-    "study/51s/row/0b49aff07fcaa7144741@c6fc0422aa4958f1f3ea9cb2c48b3ca933da22101b47c6cf670aee6ba0e5284e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 767",
-      "firstSix": "Patients with serum levels between 35",
-      "sha256": "93569920910b4be20cdff3901c1fd040570cbb8cc54633b7437d8c3351ee771e"
-    },
     "study/51s/row/0bbad02a922bcde0f6ab@23bcd7708b5a0fe7fc83af36198ad3ffa2f8f4098effc7bbd791402d9dcfeaa5": {
       "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -339791,24 +339569,6 @@
       "firstSix": "This includes height loss and progressive",
       "sha256": "d7bb53d18dd95e11064d877550c7c0119797397fe6001124ceb883379c85cc07"
     },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@0484941db74e5a16ca26d33e3c13f260723dd5123e1dd41343c9939acb3ff114": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Reassess patient and BMD status for",
-      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
-    },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@2bda00cae894203fceaf8de7e3a89e520291ce5286bb02adaa0a072c042ce7a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "study/51s/row/8ff1eef6dbe02cdd0d89@3baeb211352363f01529394bfd9e67c20cca62f89f72c9002f5af874537a3071": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
-    },
     "study/51s/row/a2eafcaf2d154ccf1c51@0bb13a38c3806080e35c17bc8683792cce274b083d921b53d61747894b7d95e4": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 7",
@@ -339922,30 +339682,6 @@
       "locator": "p. 768",
       "firstSix": "Men are more likely to have",
       "sha256": "3f57c78148844517785e7dfdf8d804764aa423f46c48a07255bf5a3fd0a1ccd9"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@1370c51f6768188d6d08855274c242def7daece01fd17fe55f95c4629f1f827b": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: warnings_and_cautions",
-      "firstSix": "New vertebral fractures occurred as early",
-      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@15d510cc210f4b6e8b4691737ddf89d99f6920070b429f9c24579fc7a20b2d71": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
-      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@241a8afeaa35b182a587ef7d6fed5496208c5c1727e3109ad97ee6867f32fc7b": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "After discontinuing treatment with denosumab it",
-      "sha256": "d69760e9c3787f99a43972b5af9887be15dcac8a8f8dd586ccf185b02fa69ae0"
-    },
-    "study/51s/row/ca9c75ee53a40b829ab8@8ef411d8dbcdeb6bae5a8d1010c1932111d3159a4358cfcfe3c1880617007cef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The antifracture effect declines to pretreatment",
-      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
     },
     "study/51s/row/d1b4827740ac73a7f5d9@c38c2e0b0c67f47f1f13ab543e2dc78462a4d0f7129997aaa371a8ea55d2eaec": {
       "source": "Hazzard 8e",
@@ -474367,26 +474103,6 @@
         }
       ]
     },
-    "study/51s/row/0547bdca09f18ca5e712@d28334b79e069a3c76b02880b948386b8f35bdcf45d110ba55afd4fcdc9d0fe2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Overall a professional dental checkup should",
-      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4"
-    },
-    "study/51s/row/0547bdca09f18ca5e712@d57f4fd1313e7cc36ad51bbf2d86f78c52a4159231dd154528924fa47d258745": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "ONJ is defined as the presence",
-      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 777",
-          "firstSix": "The risk of ONJ may be",
-          "sha256": "8f7ba5f2a4095c1e83f4c1ee380e914214c702df96eae05be3b81112e8d17a5c"
-        }
-      ]
-    },
     "study/51s/row/07caae879442edd4ef65@07caae879442edd4ef657198176a1d00b9a84e9078b090a1a18b92b667a94738": {
       "source": "Hazzard 8e",
       "locator": "p. 769",
@@ -474398,32 +474114,6 @@
       "locator": "p. 773",
       "firstSix": "While frank vitamin D deficiency 30",
       "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
-    },
-    "study/51s/row/1700f9bd65d24e82b9ac@20812022dcb9c7640a0006306ffa0dcea25f6842cf106d3af5d90d36654883a1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-    },
-    "study/51s/row/1700f9bd65d24e82b9ac@419e679f5a64b973d1e805791d488fc184ed065c06478bbd5dd880462eb4cb4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 773",
-      "firstSix": "While frank vitamin D deficiency 30",
-      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 3295",
-          "firstSix": "However vitamin D does prevent progression",
-          "sha256": "523e504c83e651504c1b6dbb3eee44ba9ddfa16338bd7c01795600e9bfcd9c86"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 778",
-          "firstSix": "Individuals with levels 30 nmol/L should",
-          "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-        }
-      ]
     },
     "study/51s/row/1d5a8a12ecd7351676de@2d3f93dfc8dae140c168f5860cb5a2e1a41b832af68ae50bc64fc671674d4da8": {
       "source": "Hazzard 8e",
@@ -474596,20 +474286,6 @@
       "locator": "p. 769",
       "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
       "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
-    },
-    "study/51s/row/5f66317530412a93c9db@5f66317530412a93c9dbb38f69c54c80bea24a0ef495b7e194dcae49d0047abd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Postmenopausal women with significant kyphosis and",
-      "sha256": "aa203c645512df8a1f3ad8d24e5e6ba258ce2401ce11c6c3178b2362f76e3de6",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 771",
-          "firstSix": "Instead both of these subsets of",
-          "sha256": "6937f3a69e51654757ab59ad1f34644d619092bb1c37dbfb36552437533606b8"
-        }
-      ]
     },
     "study/51s/row/691e91885512eaa4acfa@000b8f2f0fd7313a92a35b96e0af1454441290da887811222d3959522cecb9a3": {
       "source": "Hazzard 8e",
@@ -474790,12 +474466,6 @@
       "locator": "PDF p. 3",
       "firstSix": "Current FDA-approved pharmacologic options for osteoporosis",
       "sha256": "07e311bf579fa7c167da009b06141db2b7584418898c8cba222666f36f8be898"
-    },
-    "study/51s/row/af18c09c39a72542548f@af18c09c39a72542548fd0195ff28375aa32d737fa7bfec2d257a68fa08e2fcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Glucocorticoid-induced osteoporosis is preventable if treatment",
-      "sha256": "a691fb97b347ce9ca0784bace77e770e1e731716e4c696270191150505dffbb8"
     },
     "study/51s/row/c02b3a2cc955116b774c@08682a0b7a8d0905b2394cff055ec58d1277f08c8797f8d324e04af6476e0dd1": {
       "source": "Hazzard 8e",
@@ -475071,20 +474741,6 @@
         }
       ]
     },
-    "study/51s/sentence/21994d3f0a0aefc75718@21994d3f0a0aefc7571814c6fe87b7906ec8505ea4e85c797940253561f00660": {
-      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 Laboratory Testing in Patients with",
-      "sha256": "2559ff12939287231dfc71beed9eaca1194f3aa6a3f7217a9fdb4bc5b531bb54",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
-          "locator": "section: boxed_warning",
-          "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
-          "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6"
-        }
-      ]
-    },
     "study/51s/sentence/225a5a0ede9747eba64e@225a5a0ede9747eba64ee6435d1f97ba16aaaa470ccc3080f39bb6d5e3c63790": {
       "source": "Hazzard 8e",
       "locator": "p. 772",
@@ -475122,26 +474778,6 @@
       "locator": "p. 3307",
       "firstSix": "In clinical practice a single infusion",
       "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
-    },
-    "study/51s/sentence/2bb0aab6bb2f4e70bb9f@2bb0aab6bb2f4e70bb9f04486863053099f1d13f77c7c76038f74032f8119d61": {
-      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-      "locator": "section: Recommendations",
-      "firstSix": "Good clinical practice Figure 3.Management of",
-      "sha256": "05a442f05bec8ad98c336dbed342a8a2a539d028baf3f8ed34a1a89f4a95437b",
-      "also": [
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Recommendations",
-          "firstSix": "Moderate and major stress If the",
-          "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
-        },
-        {
-          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
-          "locator": "section: Recommendations",
-          "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
-          "sha256": "ff8b0461c24743086cfeb29d5785f32faf357018112171fe3d951c7783dd3267"
-        }
-      ]
     },
     "study/51s/sentence/2e88efac047bc3ae6841@2e88efac047bc3ae68416ff3e7651cf3143ab310971aabd0062dbae6e07f4b26": {
       "source": "Hazzard 8e",
@@ -475703,12 +475339,6 @@
       "firstSix": "Immobilization predisposes to bone mineral loss",
       "sha256": "f6de5d03d7d24bd3878fd168536fce670de5af5006712686317742853c5c6333"
     },
-    "study/51s/sentence/9395ac84363e3c8235c3@9395ac84363e3c8235c393233d88d1ce987997a2f84239596d0fd9f981b6b513": {
-      "source": "Harrison 22e",
-      "locator": "p. 3307",
-      "firstSix": "In clinical practice a single infusion",
-      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d"
-    },
     "study/51s/sentence/9433e5c3e124e8118e0c@9433e5c3e124e8118e0c0f33725669b2bc80d5cb666d2bc116667b9c65ec7a50": {
       "source": "Hazzard 8e",
       "locator": "p. 767",
@@ -475748,12 +475378,6 @@
       "locator": "p. 771",
       "firstSix": "A score of 4 or greater",
       "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91"
-    },
-    "study/51s/sentence/98b7912cd74e651423e8@98b7912cd74e651423e82e8d33507cbb5717d59d9db9261a8a2a72a422ddab77": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 29",
-      "firstSix": "For patients who continue to demonstrate",
-      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82"
     },
     "study/51s/sentence/9c49c649135e68e54c36@9c49c649135e68e54c36093648857276dc5307810940275edb3be07d6d7ffe75": {
       "source": "Hazzard 8e",
@@ -475860,20 +475484,6 @@
       "locator": "p. 760",
       "firstSix": "On reaching the age of 90",
       "sha256": "9f0b3460d33e05ea7cc7820a45972657a0db71fa6fc670bdd9f86caac11e0499"
-    },
-    "study/51s/sentence/b1f409d0451fb440f7db@b1f409d0451fb440f7dba56e9fb63c0b82195477160ae622d71fd54070c2086b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "It is also contraindicated in Paget",
-      "sha256": "0717b8ea9390a9a6932374478c7750da9abbb333d917797b18f71440af5e4682",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 774",
-          "firstSix": "maximum of 24 months Men and",
-          "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
-        }
-      ]
     },
     "study/51s/sentence/b4662d5730e88d8fe0d7@b4662d5730e88d8fe0d777a5697ceb165436fb7043453de466d048bd4abd0d80": {
       "source": "Hazzard 8e",
@@ -476065,20 +475675,6 @@
         }
       ]
     },
-    "study/51s/sentence/dafc7d4f4dd3116f6683@dafc7d4f4dd3116f66836c3d37ab094a7c7eca3f654000c1baf97471b19506fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Glucocorticoid-induced osteoporosis is preventable if treatment",
-      "sha256": "a691fb97b347ce9ca0784bace77e770e1e731716e4c696270191150505dffbb8",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 769",
-          "firstSix": "Replacement of gonadal hormones and treatment",
-          "sha256": "b1c695a67f7f64dd8225207f30c90b75d2cf4b207ca9a802a841e6add3eac770"
-        }
-      ]
-    },
     "study/51s/sentence/dc8d6164f80c7d76b6f1@dc8d6164f80c7d76b6f1402357985ce2bfa0e102fb0dc98138defe7f116c245e": {
       "source": "subspecialty/2026_paper.pdf",
       "locator": "PDF p. 28",
@@ -476152,12 +475748,6 @@
           "sha256": "d8a2f3fb42861e54ff21890b06009553338546d8cb4eeaa35865a060d06f6cd1"
         }
       ]
-    },
-    "study/51s/sentence/e700a948695c0d4f42fb@e700a948695c0d4f42fb9ddb5bda9ee54339553a1f86aea6e2bbe2f863f637ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 771",
-      "firstSix": "Assessment of BMD should also be",
-      "sha256": "1ababf4a56b001ebde86c2bb88635bd5cbaa8d370137817475ca3b9f573219c1"
     },
     "study/51s/sentence/e9c49f1ffd3c75a8a054@e9c49f1ffd3c75a8a0547c321e2a9ddee901e2a4cef3b9b3e91b4139747a9d54": {
       "source": "Hazzard 8e",
@@ -590238,6 +589828,766 @@
       "locator": "p. 1536",
       "firstSix": "In contrast to primary hyperparathyroidism serum",
       "sha256": "e1ddf3dfbbc9a5946727cdc00afb9ddb250a4b4915a3b8a5c2a9fea79397efb5"
+    },
+    "study/51s/row/c7f2de91f3597216aecc@419e679f5a64b973d1e805791d488fc184ed065c06478bbd5dd880462eb4cb4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3295",
+          "firstSix": "However vitamin D does prevent progression",
+          "sha256": "523e504c83e651504c1b6dbb3eee44ba9ddfa16338bd7c01795600e9bfcd9c86"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 778",
+          "firstSix": "Individuals with levels 30 nmol/L should",
+          "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+        }
+      ]
+    },
+    "question/mcq-ab72006e3e7d075045bdfef5/option/2@f22db5356ef4fa4408a31604efd25d562d49ed88370862187364fc97641c5292": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "Supplemental vitamin D should be administered",
+          "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135"
+        }
+      ]
+    },
+    "study/51s/sentence/1a29753bb47da6badda6@1a29753bb47da6badda64853332611697b6a2ee784d506f3b9f44f4ed355c66f": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
+      "also": [
+        {
+          "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "R7-12 Anti-osteoporosis treatment is indicated for",
+          "sha256": "0d6716b005a65e72b5b17b09419f110298990698b53d1cafd912a7ee2f6527a4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Bone loss typically occurs in the",
+          "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+        }
+      ]
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@102ffb925358522cf91dcb1351c45628eeb86632f6f47b2a89de7cf3cc73fc6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
+    },
+    "question/mcq-cbd118bd5d6c496fea5f223d/option/1@9e1dfb1f3885460fb2b44e397310cc4384d2d7c3579324dfed6a981376b4c0ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 3308",
+      "firstSix": "Because of the rodent osteosarcoma data",
+      "sha256": "0b26f88ad05b618286b2a7bae0b84f8c125217e799e7a3a5a1fb451fe3129049"
+    },
+    "study/51s/sentence/2aec6ea1a903ec08aa71@2aec6ea1a903ec08aa71c3d23a72c51a807a5c06196f8ee31c62f96b4bb26b41": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "It is reasonable to evaluate patients",
+      "sha256": "3493a7252ea8bbc1ec6a4550d92ab3c35d60c8f014630a38e37d0350aadc59d1",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "If a new fracture occurs after",
+          "sha256": "dbf10959cb054a4dbc9ef625df9fa874f573a793b64f0e37ca2eadea6dd07eca"
+        }
+      ]
+    },
+    "study/51s/row/87ecac3340cce62122a8@ef7a193d826a6de80f5812e76927aa1d613c535f617131a376b83cee6b8e0824": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Postmenopausal women with significant kyphosis and",
+      "sha256": "aa203c645512df8a1f3ad8d24e5e6ba258ce2401ce11c6c3178b2362f76e3de6"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/opening@26de2d03789368e997387da1d5d3b2edca719ab92c6ff61e8f8d4cb1082c7969": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "Bisphosphonate holiday For patients on bisphosphonates",
+      "sha256": "cc10616e990293066e76fd017ed8b326632be3e27dd014c14f1289a2331f9c5c",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "A drug holiday may be considered",
+          "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+        }
+      ]
+    },
+    "question/mcq-f87c56a418e9b4c3bc372b7a/opening@4cd263a8a1156aa96b5625f88f74f1a78eb80747193f05db7cbc6a482154bafa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Key Clinical Points menopausal transition which",
+      "sha256": "e19a3d14f357899e4be3f49925a1c58501215d21037c372e2a54051045db7dc8",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 765",
+          "firstSix": "Overall there is a high turnover",
+          "sha256": "4fbb809075f9ccb921148df7addb54fa7ecb63ce0dd96019fe790542360546b4"
+        }
+      ]
+    },
+    "study/51s/row/d6c59643c51f7b3fad9b@88c155a5709e8b96f63754d2b79bc5c43dc196b3fa094b8868fe83f04cbace48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "The amount of vitamin D required",
+      "sha256": "bbae852505f1b700e4c584d0665e4f1e457ca18e47f3ec51138793464ba8ebf7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 767",
+          "firstSix": "Patients with serum levels between 35",
+          "sha256": "93569920910b4be20cdff3901c1fd040570cbb8cc54633b7437d8c3351ee771e"
+        }
+      ]
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/2@42f3c8c5c8bb33a2356cd0fbb3d9e19ba48c3529d6596bf34282d741bb2a9222": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effectiveness of bisphosphonates persists",
+      "sha256": "e58cbce40139e41cfde69cf14bf5075bd6633b99a3b0fd1d8199ab18d827b15c",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "The rationale for a bisphosphonate holiday",
+          "sha256": "06d6ec1fa7cebff697816356b9aa2e3ec5b86d4a89cd9f72a28715c42c7e26fc"
+        }
+      ]
+    },
+    "question/mcq-e38a159784baf82abc35df47/option/0@d7be6a34227ade50cb081b554bc5744c31fe94da774edcc5b47ccdb946ebd268": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "As seen in Table 51-1 a",
+      "sha256": "bcb4692d61659b0e7bed1d8bad39fe8070970c1fb80eff0337cae28b46579310",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 759",
+          "firstSix": "Osteoporosis may also be defined either",
+          "sha256": "287a386f063268e625a06f0b8ff34e3975a032fb35fd679c2d57f92ff84434a4"
+        }
+      ]
+    },
+    "study/51s/row/d6c59643c51f7b3fad9b@b6298ebd0b86f2fc982c68ee494b6d8b2d3eb1f9b528f39b406b3d41d3736f14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Individuals with levels 30 nmol/L should",
+      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1540",
+          "firstSix": "Alternatively severely vitamin D deficient patients",
+          "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+        }
+      ]
+    },
+    "question/mcq-b9e9379a1932f5609365e505/option/1@f101419346ad4f1694efcf618ee964891bb9e2509a42d4eba39c4fb68d244af0": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.3 Administer 60 mg every 6",
+      "sha256": "f043a7b81d6e70401a7f8be030e16171ff696de462ab18481d125ed1360f65a3"
+    },
+    "study/51s/row/d6c59643c51f7b3fad9b@94a7547d48989efa5059c5c7cfeebe82eb072daa72a7885a3e4c0d934e76e13d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "To add to the controversy surrounding",
+      "sha256": "94da5b074eef379356359e2787c537697f7ad31af209f21ed274a64c509650d4"
+    },
+    "study/51s/sentence/b9443df0a99c6fdf3adb@b9443df0a99c6fdf3adbe68ae799013b39878bb75109ee46ac6b9519c25689dc": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
+      "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6"
+    },
+    "study/51s/row/c2788fbe1102dd5055f1@0d1fab99639963793e0cec345b033aa240699a241b188b0dbbe479d73aaf0d8e": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
+      "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "2.1 Before initiating Prolia in patients",
+          "sha256": "cb43a5e307cea73dc030c8a0534506046eabc246b9b4a6568be5679245ca1f18"
+        }
+      ]
+    },
+    "study/51s/row/250f642bf5547abb8664@2bda00cae894203fceaf8de7e3a89e520291ce5286bb02adaa0a072c042ce7a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/trap@5e845804cce8d2293a4ce2ab7f4e58874e37c0829eca1cb4df245514fbd1c699": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "The antifracture effectiveness of bisphosphonates persists",
+          "sha256": "e58cbce40139e41cfde69cf14bf5075bd6633b99a3b0fd1d8199ab18d827b15c"
+        }
+      ]
+    },
+    "question/mcq-6dce0a323206853cad760389/trap@ed7bc354f6aadab866d80af4bcce2d13c0ecf0be4db233dc7d9828d0a948e209": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: boxed_warning",
+      "firstSix": "WARNING SEVERE HYPOCALCEMIA IN PATIENTS WITH",
+      "sha256": "de81af185fcd847c0fbc47beab02a73dea3ef142c5dedab400e2883ae9bc68b6",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "To minimize the risk of hypocalcemia",
+          "sha256": "aab5f92ab30c3abbce98da43e5cb3af12ba85a1b48a8fe014d7bd39ed3c6f8bf"
+        }
+      ]
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@86a43b913ab8daaa05619ac893f4e713bff402b9dc02f5024ee1591de5235642": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "In addition patients who continue to",
+      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/3@a3e101e7a816d4cc3564b918cbe9ef8afdfffe2d4350d18c7b79c30ac325382e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "study/51s/row/c2788fbe1102dd5055f1@15d510cc210f4b6e8b4691737ddf89d99f6920070b429f9c24579fc7a20b2d71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "resorption 60 mg 6-monthly subcutaneous injection",
+      "sha256": "fcc25721bf8eacb8bf3e7ec80c6ffb0f0c9d5eea5f91d2b27b4f4a2515209316"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/2@541d4913316d4da47341dcf89ed2a19cc159f695e216f082c9ff45c59f262fd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effect declines to pretreatment",
+      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
+    },
+    "study/51s/row/a0aa258542234ced619e@3c38810c35458f7ee8567654c08e361dcdd5c3086c61e8e0e217109dc8713cc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Overall a professional dental checkup should",
+      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 39",
+          "firstSix": "In those with severe dental disease",
+          "sha256": "f6a66d2d5d9d131c43cabf70dde38258734304a983bf8ea55fb82632027e1b1f"
+        }
+      ]
+    },
+    "study/51s/sentence/aeadba1b07b13d80e09c@aeadba1b07b13d80e09c85a7b9221cd53eba265811860e6180c4c6cd60f01362": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
+    },
+    "question/mcq-4b4661426332a286351b76b3/opening@9d761bb192aa8d0d9f454b53665af562a1696d8a516c226545632fa246889d9a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3296",
+      "firstSix": "Excessive doses of thyroid hormone can",
+      "sha256": "fb265bdbeb683ace6890730e6d182ecb1a7b59e4b0959d587801615fc3cdd90e"
+    },
+    "study/51s/row/669cbbff0cbbe2b702c1@82d6e04bb7d6e82c15c1f02c210dc14c0a712568b806d54a0feb1c744a7ed434": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1532",
+      "firstSix": "The management of sick days is",
+      "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+    },
+    "study/51s/row/250f642bf5547abb8664@0c03f58a553649f013c81252da2a8325304b21b7050f4f964284323f80c0e6df": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Longer durations of treatment for at",
+          "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+        }
+      ]
+    },
+    "study/51s/sentence/2ef2e4e765cdd77fa2eb@2ef2e4e765cdd77fa2eb253f3ffebdc14de15357d8910b8f876cc4471a7c25fd": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "It suggests that women who experience",
+          "sha256": "117bf80ffc2f533d2288b4b0062123e6a0262eb023190c4a3d08ad8371e75c6d"
+        },
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Longer durations of treatment for at",
+          "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+        }
+      ]
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/0@7fcbce71e2661bc3a60c6478229c72da3b79241fd2d7fef3fcfeab005a399af3": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "It suggests that women who experience",
+          "sha256": "117bf80ffc2f533d2288b4b0062123e6a0262eb023190c4a3d08ad8371e75c6d"
+        },
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 35",
+          "firstSix": "Longer durations of treatment for at",
+          "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+        }
+      ]
+    },
+    "question/mcq-ab72006e3e7d075045bdfef5/option/2@17885704b9aa5ad342b6ff1676ed58540a41a8bb4379096bed088ba9154bf32f": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Supplemental vitamin D should be administered",
+      "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 16",
+          "firstSix": "This regimen should be followed by",
+          "sha256": "8a23d30d2ad7cab56494b03637b2d4db8ed6dbdf983b850ea8db0efe3b270b06"
+        }
+      ]
+    },
+    "question/mcq-e38a159784baf82abc35df47/opening@b1bdfe8dad3c32ab85740806685ba7e67dc1cbe1e439a632721cc0535aaa9c33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
+    },
+    "question/mcq-4b4661426332a286351b76b3/opening@abfe7cb54129e36891ad1d5f07d877900b95b407ed85bda1176e70aff3c6c85b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "question/mcq-4b4661426332a286351b76b3/option/3@82e3c3674c1fb095a7ea4072f988fb7d690ec5f72a3898d7edcb862987407430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "question/mcq-b9e9379a1932f5609365e505/option/1@7289486638eb593c56485c62bbb8e5ba5aa45eeb3976eded7d09994f854ec481": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If Prolia treatment is discontinued patients",
+      "sha256": "71aabd5ac030bd9c63bbafeb040cc1c96de53424933465bd1050851570ae972b"
+    },
+    "study/51s/sentence/96d04061aee21a9e613d@96d04061aee21a9e613dbbd816ecc2ef1b29fb7d042d53b287d2a9ce77fcd793": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "In clinical practice a single infusion",
+      "sha256": "6d2e39347302e7f70465ca98f04a5f27f40f50b707e77f7c6c7819c974698e0d",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Zoledronate and risedronate are contraindicated in",
+          "sha256": "e39d80b0b637f85027539980fef3864256c4ffc5de9663a20baf5fc9aebaea8f"
+        }
+      ]
+    },
+    "study/51s/sentence/5a518f58c676b37e9c98@5a518f58c676b37e9c983575097ca8b36de2d8185f4eddb321d2109da8a92895": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "If symptoms do not resolve or",
+      "sha256": "3bc1546f8cc3c586de6b5f267526ffcaecce1f0feb98fd81091e6accc24ac305",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Moderate and major stress If the",
+          "sha256": "100fe97556b1201983bf9b3afc198a2010fda4177c35127c46a4bb47874363b1"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The management of sick days is",
+          "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+        }
+      ]
+    },
+    "study/51s/sentence/7cb665eacd7b59d884be@7cb665eacd7b59d884bee6c76d937194e9336ed2751f0716e1c596dd15c7aa76": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
+    },
+    "study/51s/row/640d9cc8bd60037ff5e0@385a5559c0ad1506f3128d2b7806bae1e05ddb8861fd2b968586b8b920bbd4d0": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
+    },
+    "question/mcq-f87c56a418e9b4c3bc372b7a/opening@e9dd4731dd555ae192829753112e138a3b5281cc4a94da24719452203ef18e75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "It affects both men and women",
+      "sha256": "66413edf6e4bb402465a360fc3ca907d0dc23dcdba1e94adb7f465a4f024f493"
+    },
+    "question/mcq-3bde7ff46a9992e97fc59c24/option/2@e83fe5744130dfe9c7266e4d893352237f10232ba5bd58bf0042bc3374782c98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The major limitations to the use",
+      "sha256": "a16cc05f4a8a06ec3bf4b8459a313edb6db8c578702b4db55e2e4b9d712adf7d"
+    },
+    "question/mcq-b9e9379a1932f5609365e505/opening@653578cd2b40ac16aee5bcb5a2fe46b13f59abd99c638ba3bab06259a3653d4b": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.3 Administer 60 mg every 6",
+      "sha256": "f043a7b81d6e70401a7f8be030e16171ff696de462ab18481d125ed1360f65a3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 776",
+          "firstSix": "However unlike bisphosphonates denosumab is not",
+          "sha256": "081b023655fceb4eb12eca57d54645ebbf0461f1cfd08962ff96bff8e6bbced5"
+        },
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 30",
+          "firstSix": "Patients who discontinue denosumab have an",
+          "sha256": "9deebb64fc22f89efb7e914bb30d8b34299f1243d697eae9994faa2e006a8163"
+        }
+      ]
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/trap@f3145b207dcf3c6a98e5ffdfcdd6b82dfad5a76afce6d2980ac4171dbf1163da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 760",
+      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
+      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
+    },
+    "question/mcq-6dce0a323206853cad760389/trap@7c559fb43e1ad192dbc8c7c0abfd944cb05cf8d0cfff7136599280f4a231e45f": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "To minimize the risk of hypocalcemia",
+      "sha256": "aab5f92ab30c3abbce98da43e5cb3af12ba85a1b48a8fe014d7bd39ed3c6f8bf"
+    },
+    "study/51s/sentence/361ed3bcdb1b916df572@361ed3bcdb1b916df572eca003c2b741ac7bc76300f8642074e12eb85e63decb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "maximum of 24 months Men and",
+      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 32",
+          "firstSix": "Teriparatide is contraindicated in patients with",
+          "sha256": "a965b3979d32ecc79ee1a2295c65123eeeffa1d8fa600e982ccaf21d305f5585"
+        }
+      ]
+    },
+    "study/51s/row/250f642bf5547abb8664@0484941db74e5a16ca26d33e3c13f260723dd5123e1dd41343c9939acb3ff114": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Reassess patient and BMD status for",
+      "sha256": "93f272d229adc701fa505e7583c3fead5687a22d561bf27c76f3cdf3a5b1508e"
+    },
+    "study/51s/sentence/15894740d282cf60a5d8@15894740d282cf60a5d8b1dd642e605c4f17529f9fcfe940a4d88a1c32c92513": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117"
+    },
+    "study/51s/row/669cbbff0cbbe2b702c1@fe7c4cc1e38c38ad2ee407b80ad1ee3c9051578375de30021568b66e7260515b": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "Continue for 2-5 days until well",
+      "sha256": "9adb267725133803440130aa998e5ce187aea5465b7955833e56895b03a08117"
+    },
+    "study/51s/row/c7f2de91f3597216aecc@99fbf2c275fd68190cc28da8b2b22c35bb0546a49c7678a234fd3ed6e5be8816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+    },
+    "study/51s/row/a0aa258542234ced619e@d57f4fd1313e7cc36ad51bbf2d86f78c52a4159231dd154528924fa47d258745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "ONJ is defined as the presence",
+      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "The risk of ONJ may be",
+          "sha256": "8f7ba5f2a4095c1e83f4c1ee380e914214c702df96eae05be3b81112e8d17a5c"
+        }
+      ]
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@040229048bd43697f1788449cf268df941da832d26e37c0a9471f022da0d8d25": {
+      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Therefore the duration of EVENITY use",
+      "sha256": "491a1f501b8c0d06d5c50d5fb918fa0f149fe2ba8dbdf5d175d7e4b1622209ae",
+      "also": [
+        {
+          "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+          "locator": "PDF p. 24",
+          "firstSix": "Sclerostin inhibitor romosozumab Romosozumab-aqqg brand name",
+          "sha256": "e308bcd51a4e10d1da21432bd8742e74cdc1ea5233203143ec09b7f3c8673134"
+        }
+      ]
+    },
+    "question/mcq-cbd118bd5d6c496fea5f223d/option/1@b430e3e818a907ee6280fd33400d7d6c8103ec7bf524f3b026c2f9ca30e5a119": {
+      "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "1.2 Limitations of Use The anabolic",
+      "sha256": "8185b40ac08daac51c50ffbb2fe217c7d1ed5f0570b2a33f454d934572412461",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Evenity-romosozumab-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "Therefore the duration of EVENITY use",
+          "sha256": "491a1f501b8c0d06d5c50d5fb918fa0f149fe2ba8dbdf5d175d7e4b1622209ae"
+        }
+      ]
+    },
+    "study/51s/row/669cbbff0cbbe2b702c1@8c168afb07a1915e2b00e1955bf6ce3b36d780105051b3fed46563b0b7e54064": {
+      "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+      "locator": "section: Recommendations",
+      "firstSix": "If symptoms do not resolve or",
+      "sha256": "3bc1546f8cc3c586de6b5f267526ffcaecce1f0feb98fd81091e6accc24ac305",
+      "also": [
+        {
+          "source": "guidelines/PMC11180513-ESE-ES-2024-glucocorticoid-induced-adrenal-insufficiency-guideline-fulltext.xml",
+          "locator": "section: Recommendations",
+          "firstSix": "Good clinical practice R3.1A Oral glucocorticoids",
+          "sha256": "ff8b0461c24743086cfeb29d5785f32faf357018112171fe3d951c7783dd3267"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1532",
+          "firstSix": "The management of sick days is",
+          "sha256": "509f347fba3923ce43ac8848e501c0319539fc4fd177bb464e22f4fe8df10858"
+        }
+      ]
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@b24f0673f1e6565020372fad32cadfe55e67565e1905f544a65c9a36503343a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "In addition patients who continue to",
+      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/0@41061f26707362f15d132f560663e456f26c6c13a3ed9a0edecd2c7826921367": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "For patients who continue to demonstrate",
+      "sha256": "b15aeebf30078f608111936caf8b85cf67efd986809b86f8fbdda0bbdb2d9d82"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/opening@75b08401a7059479aa36154fedc57e764efb5995ba89b4c1a8fe89b52a2b5f1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "study/51s/row/c2788fbe1102dd5055f1@241a8afeaa35b182a587ef7d6fed5496208c5c1727e3109ad97ee6867f32fc7b": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If Prolia treatment is discontinued patients",
+      "sha256": "71aabd5ac030bd9c63bbafeb040cc1c96de53424933465bd1050851570ae972b"
+    },
+    "study/51s/row/640d9cc8bd60037ff5e0@878ecdb90cdf3561850d32503d2d23fddb009897ae1b7808a0fae2146bbf8f70": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
+      "also": [
+        {
+          "source": "guidelines/PubMed-39556468-Paccou-2024-ECTS-GIOP-guideline-abstract.xml",
+          "locator": "section: RESULTS",
+          "firstSix": "R7-12 Anti-osteoporosis treatment is indicated for",
+          "sha256": "0d6716b005a65e72b5b17b09419f110298990698b53d1cafd912a7ee2f6527a4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 769",
+          "firstSix": "Bone loss typically occurs in the",
+          "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+        }
+      ]
+    },
+    "question/mcq-4b4661426332a286351b76b3/option/0@82eaf6813a0d05af8b32e9cad28b0bb4a7e8d228c2b115c8061a2b05263610a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
+      "sha256": "b373fe20b960aac8246ba5568a442b7f4bc83c0604ecb80543a3b628782d73c2"
+    },
+    "study/51s/sentence/093f9898f5b98387a966@093f9898f5b98387a966b3ca5437d735fa40c3b55ad1b6643a7d6d9a5a456ccb": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/current-practice@2f0a4f6faef693712f8003ecf15abb4501e8d5c923cac5a6b4c6427b55cacbd5": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "Longer durations of treatment for at",
+      "sha256": "e93d6e9fc1c00b735ec0e2eca3c0d1988ccf8bf9805cd844d7babf5a24d14679"
+    },
+    "study/51s/row/c2788fbe1102dd5055f1@8ef411d8dbcdeb6bae5a8d1010c1932111d3159a4358cfcfe3c1880617007cef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The antifracture effect declines to pretreatment",
+      "sha256": "1a538b20fff9dab9a9e00af3a57aac961cd57cc94570e171506421a7f10322aa"
+    },
+    "question/mcq-b9e9379a1932f5609365e505/opening@9b75d578198f11461ace81af9b3ca50f4f63c1e199aca9a6f626594afd06adaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "However unlike bisphosphonates denosumab is not",
+      "sha256": "081b023655fceb4eb12eca57d54645ebbf0461f1cfd08962ff96bff8e6bbced5"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/2@3c0e5ed6fa8654daaa7c7ad45cdfa70942979df38700607e899ca0e447aaac76": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "A bisphosphonate holiday is defined as",
+      "sha256": "cf0af708982262bd3b7b81855b2a818dee770265f41d5c78ed0744d6e6714ce5",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 777",
+          "firstSix": "However it is still crucial to",
+          "sha256": "f70aaa774e000d880d43542f7d5e648d7bac59b3470dc318ff89bce18496201a"
+        }
+      ]
+    },
+    "study/51s/row/c7f2de91f3597216aecc@20812022dcb9c7640a0006306ffa0dcea25f6842cf106d3af5d90d36654883a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Individuals with levels 30 nmol/L should",
+      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+    },
+    "study/51s/sentence/2429dec724e6afd022fd@2429dec724e6afd022fdf827fa610c77a810276d064f1360ffb0f25c45949cab": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Discontinuation of bisphosphonate or denosumab therapy",
+      "sha256": "1f4db37eca6c95576d76af2c0ca8ba23991835b03971ec5f5da02cc2475a0b60",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 40",
+          "firstSix": "Surgical treatment with intramedullary nailing is",
+          "sha256": "624d97d7fc48276513f4ce8c727078142b321aa74b411d63e35d096bb8bb83ab"
+        }
+      ]
+    },
+    "question/mcq-4b4661426332a286351b76b3/option/0@6ddc519c631f28338891c194fe243ab52c145d17f0bdbcc438e202bb1742a87a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Medications that adversely affect BMD include",
+      "sha256": "d068bfb6aeed18a4a2fb7b070d9a627327e59a39bb87cf8624c69709b44f99c0",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3296",
+          "firstSix": "Excessive doses of thyroid hormone can",
+          "sha256": "fb265bdbeb683ace6890730e6d182ecb1a7b59e4b0959d587801615fc3cdd90e"
+        }
+      ]
+    },
+    "question/mcq-4b4661426332a286351b76b3/option/3@cfb2eb29470a9ff18721cb844add49f95fdb5cb47676d94e9b0f0868d852591d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3295",
+      "firstSix": "Both type 1 and type 2",
+      "sha256": "9b201f7c6ed435c00e0a02b700f0bb87ea2a4ef3e21225e364d940bbf8566476",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3296",
+          "firstSix": "ida TABLE 423-2 Diseases Associated with",
+          "sha256": "406c8fddecec1ef92021a68fbd79db171a32c21c2c2f8de1f061942f08467f25"
+        }
+      ]
+    },
+    "study/51s/row/c2788fbe1102dd5055f1@1370c51f6768188d6d08855274c242def7daece01fd17fe55f95c4629f1f827b": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "New vertebral fractures occurred as early",
+      "sha256": "29075e0d145cc9dc1c45a4864439954ea277a15ac5f8bfc82648044d798b378b"
+    },
+    "study/51s/row/d6c59643c51f7b3fad9b@0492229871ac93bac1a89ae5e7fd9d14a49967525abfc15189b3cb396c9d6b31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 767",
+      "firstSix": "Serum levels of 25 OH vitamin",
+      "sha256": "327d827b4001b173c0a4f2d48256c7c5e7cd6677e6d099a792ccbdc4319428c6"
+    },
+    "study/51s/sentence/1615aa18471ed2617aca@1615aa18471ed2617aca1e9cc2ec810450a9f7b7747043816f02c5f0de35f1ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 29",
+          "firstSix": "Zoledronate and risedronate are contraindicated in",
+          "sha256": "e39d80b0b637f85027539980fef3864256c4ffc5de9663a20baf5fc9aebaea8f"
+        }
+      ]
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/3@bdabac51ee56acd91a78e4141f659c57f15ac99b0482f3e06d21a1623d6a63d9": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "High fracture risk and need for",
+      "sha256": "b63e4374783ec0bb6d513e48cde7ba9aa27177b4a942f8e5589fb4ba7382603c"
+    },
+    "study/51s/sentence/705b88674ba5f427f63b@705b88674ba5f427f63bda804cace339b5693c042a9086e0a5abf91e6363d7d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Replacement of gonadal hormones and treatment",
+      "sha256": "b1c695a67f7f64dd8225207f30c90b75d2cf4b207ca9a802a841e6add3eac770"
+    },
+    "question/mcq-e38a159784baf82abc35df47/option/0@273e600cf8c68039dce679f0d32c2e2daec394f4bfb2c9dd9d985045123ba53c": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "High fracture risk and need for",
+      "sha256": "b63e4374783ec0bb6d513e48cde7ba9aa27177b4a942f8e5589fb4ba7382603c"
+    },
+    "study/51s/row/87ecac3340cce62122a8@b0e2c22ca33c992444357b5a39e662ef0c0f06387ebc51a61c0fddfdd3a36241": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "Postmenopausal women and men aged 50",
+      "sha256": "5a1a54795ee4c3e96199073f0e9242eb32ae0add869dabbcae896b1b533abdfd"
     }
   },
   "corrections": {
@@ -598686,8 +599036,8 @@
       "change": "1231fcd8316ee0ac9e1e7107e986b66e79c3739d3dfaf1d47d372d58b13b7b0e"
     },
     "question/mcq-349720c7eb9ae5ec75966c6c": {
-      "issue": "explanation-contrast",
-      "change": "d59a4402227f19d0a6f1cc7b007dbe73392648a0c5324b7f9774743c7d5ddde8"
+      "issue": "t14-2712/s51/mcq-349720c7eb9ae5ec75966c6c",
+      "change": "6ec708665d3938279d2dd4ca8e67b118da5ff6207462d3bff9c713e69a51840b"
     },
     "question/mcq-349fbc4c250c4251c1913eae": {
       "change": "4f772aa2bff6359fe009fe58723c072e96cb1e04d246487470d0c64f0a774096",
@@ -599474,8 +599824,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-3bde7ff46a9992e97fc59c24": {
-      "issue": "lost-facts-2612/mcq-3bde7ff46a9992e97fc59c24",
-      "change": "7cd845e38c7a6e54ef1b96e84f27627101e2b7ecf4991a807f972ef51e158aae"
+      "issue": "t14-2712/s51/mcq-3bde7ff46a9992e97fc59c24",
+      "change": "d1d0b612c3600d403b4a7fe37c3a873f6f2296f59a8f3ff160f34888d66cd869"
     },
     "question/mcq-3be0b68883d9e6f697bcb80b": {
       "change": "e06382a408b4d6902b0a11874a7c44d632ae6cac75c17744ec6227acd3a08b5d",
@@ -601134,8 +601484,8 @@
       "change": "3717a4b298a6fc2b2ba49325735d670f152ee293caf1fbbe784b5dcb466a2222"
     },
     "question/mcq-4b4661426332a286351b76b3": {
-      "issue": "explanation-contrast",
-      "change": "f25b9e58fc7a2116ddb3ccb60c274ba3c4118328ea234fbad345312104fec7df"
+      "issue": "t14-2712/s51/mcq-4b4661426332a286351b76b3",
+      "change": "eb434f03994f4f922a161473957917cc326d6e473e149b0cd9c370c57f0f8352"
     },
     "question/mcq-4b596b9b45143301d1dbc87c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -601562,8 +601912,8 @@
       "change": "a4863d2536f17e8600fde23f1f35fb193d848e19849a47f5da214a76890fdf63"
     },
     "question/mcq-4f755479112a3e00ce0716a7": {
-      "issue": "lost-facts-2612/mcq-4f755479112a3e00ce0716a7",
-      "change": "bae213fcbc9a606fa10440b7bcc1be0e8e8c6d4733ac23a8850285eb88f32649"
+      "issue": "t14-2712/s51/mcq-4f755479112a3e00ce0716a7",
+      "change": "451530521b4047908544126b44e8aea9a908892727d484af3fb99c45f1ea55ff"
     },
     "question/mcq-4f7568d806648dd460891c39": {
       "issue": "lost-facts-2612/mcq-4f7568d806648dd460891c39",
@@ -604874,8 +605224,8 @@
       "issue": "explanation-contrast"
     },
     "question/mcq-6dce0a323206853cad760389": {
-      "issue": "lost-facts-2612/mcq-6dce0a323206853cad760389",
-      "change": "8a7d87040652803f29d7546689d259da99be4c8ea1db80c3f76ae0452c22cc51"
+      "issue": "t14-2712/s51/mcq-6dce0a323206853cad760389",
+      "change": "6f8edd3d050027330f9c3c269fec9f195b54e8f8a2abf40cb0bdee4adffcf043"
     },
     "question/mcq-6dd0582ccbebe8441d37dde5": {
       "issue": "explanation-contrast",
@@ -606826,8 +607176,8 @@
       "change": "aabceea23a96c530e5e55d44aad29a608aa53be2a52d510001ccbce4416a25f7"
     },
     "question/mcq-7f305fad6d80bcc05afcae72": {
-      "issue": "lost-facts-2612/mcq-7f305fad6d80bcc05afcae72",
-      "change": "ac552a926b22b986cf9163a2a478960272644ef3cb0bafc4a53f449e95b483db"
+      "issue": "t14-2712/s51/mcq-7f305fad6d80bcc05afcae72",
+      "change": "0cec8ae66466e65af42805a19f78ea99c0cfb8138bf651d6990d705bc0752918"
     },
     "question/mcq-7f37692252b5d21a25a72812": {
       "change": "fa99dd95191e7a1d2f8eb9ffb6e0bd3c98e09da708c975475e988a4650cf1e2c",
@@ -611530,8 +611880,8 @@
       "change": "3ed9602dda4368e54a24f09bdefdf5d98985ab1f8ce7f220e5277013785d8b3b"
     },
     "question/mcq-ab72006e3e7d075045bdfef5": {
-      "issue": "explanation-contrast",
-      "change": "5b0321c04a5102eb226b17c6127c90101879df664e26a9ff0989ea0390a07675"
+      "issue": "t14-2712/s51/mcq-ab72006e3e7d075045bdfef5",
+      "change": "7cbe7d1c36bfe336d2dc646c23af3100841681b6f080b7a8b0824ab8b6cfbd83"
     },
     "question/mcq-ab8aa14b6cb35dc299bb7f20": {
       "issue": "explanation-contrast",
@@ -613030,8 +613380,8 @@
       "change": "d78f9d42cbe4aaca45f74083b2583ed912c27e9fb2ce24e611574fe700bf4ba4"
     },
     "question/mcq-b9e9379a1932f5609365e505": {
-      "issue": "lost-facts-2612/mcq-b9e9379a1932f5609365e505",
-      "change": "9a1656d02af36560e95b6740847d12a2b23ab118ed7b8d26eab71b813c8009ef"
+      "issue": "t14-2712/s51/mcq-b9e9379a1932f5609365e505",
+      "change": "1e5338866fa9c7b9338b4c517f4bf1d6b842f9cdd31e8c24c15f6aae380d3993"
     },
     "question/mcq-b9f28fdc801ab59fa7f7e5dc": {
       "change": "3dd60ff7467d7dd672d1b0b1bec1addf3f3fcc7644fd95ca80ca6f15f1197544",
@@ -614850,8 +615200,8 @@
       "change": "dfacc7d6410478267728716c1d4992e59397876c59a7f54dda1c15c8ea186257"
     },
     "question/mcq-cbd118bd5d6c496fea5f223d": {
-      "issue": "explanation-contrast",
-      "change": "6bc2ce6cdf45a54db8c04375adcbf1c977360eb2e0d44f6400c6d6ecb4be3b56"
+      "issue": "t14-2712/s51/mcq-cbd118bd5d6c496fea5f223d",
+      "change": "97ee6e2663c1180ff41d60dffaf51589d0c11062b519037bdeae050b90ecbda2"
     },
     "question/mcq-cbd1c8cbffbb23b13cf5ab63": {
       "issue": "parked-unchecked-16.12.2026",
@@ -617334,8 +617684,8 @@
       "change": "e6a8ff9948cb1fa51fa4d59f282a55bb0434c99774d29b13e6ed5da3934461f8"
     },
     "question/mcq-e38a159784baf82abc35df47": {
-      "change": "1dd80ede132d87ced45fd65e0bb2bf8d6a399475e33e641bd44e5fa057514e59",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s51/mcq-e38a159784baf82abc35df47",
+      "change": "a9bbbd63040eed55e88586ff91e72ba3a71064979abe79771ffd0f7107d4b9cf"
     },
     "question/mcq-e3a98b6ee3b58c73a12e6ed4": {
       "issue": "explanation-contrast",
@@ -619694,8 +620044,8 @@
       "change": "6b9cc9285d8e060b6e72563032a36bf230a131838dae1ac9431f41c4c22d8aeb"
     },
     "question/mcq-f87c56a418e9b4c3bc372b7a": {
-      "change": "4e365b226ab2b3156d4a0e85bc0725671148f1ef2f3da60125a728b9c6450dc4",
-      "issue": "explanation-contrast"
+      "issue": "t14-2712/s51/mcq-f87c56a418e9b4c3bc372b7a",
+      "change": "6af796c490b84675472f550cc364e26f2c704cc78cd061d7f69c0412de16eb77"
     },
     "question/mcq-f87cedfc00ec7744e82aee8b": {
       "issue": "B6-reviewed-mcq-f87cedfc00ec7744e82aee8b",
@@ -626666,8 +627016,8 @@
       "change": "2f8472b920a5cf854e53cd8154ea3f0d0d8cbfd30545017e0203aa5609089001"
     },
     "study/51s": {
-      "issue": "summary-2612/51s",
-      "change": "9d789f0f6b79bcd45adacc9bb74cecddf5a7ff24e6e35c1b203d9e5229ac563f"
+      "issue": "t14-2712/s51/51s",
+      "change": "890450b85781e07c5e4c73e46bddc507c8d3624785ad58a71c1a1d30ea33b0e0"
     },
     "study/52s": {
       "issue": "revision-2612/r6/52s",
