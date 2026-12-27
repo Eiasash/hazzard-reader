@@ -4,18 +4,17 @@
     ["81s", "line", "", "The older pneumococcal vaccines", "adult with COPD.", null]
   ],
   "abaloparatide": [
-    ["51s", "row", "Abaloparatide", "80 mcg SC daily", null, "@"]
+    ["51s", "row", "Abaloparatide", "80 mcg SC daily", null, "Osteoporosis: dose, route, and schedule"]
   ],
   "abatacept": [
-    ["101s", "row", "Abatacept", "500–1,000 mg IV at weeks", null, "@"],
+    ["101s", "row", "Abatacept", "500–1,000 mg IV at weeks", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Abatacept", "Increased infection risk, injection-site or infusion reaction, COPD exacerbation", null, "@"]
   ],
   "abciximab": [
     ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
   ],
   "abiraterone": [
-    ["90s", "row", "Abiraterone, always with prednisone. Also when he has epilepsy.", "Swollen legs, high pressure,", null, "@"],
-    ["90s", "line", "", "Many places, and opioids", null, null]
+    ["90s", "row", "Abiraterone, always with prednisone. Also when he has epilepsy.", "Swollen legs, high pressure,", null, "@"]
   ],
   "acalabrutinib": [
     ["95s", "line", "", "First-line options include oral Bruton", "inhibitors (ibrutinib or acalabrutinib)", "B-cell CLL"]
@@ -32,7 +31,7 @@
   ],
   "acetaminophen": [
     ["68s", "key", "Acetaminophen", "500 to 1,000 mg every", null, null],
-    ["68s", "row", "Nonopioid", "1,000 mg 3×/day, up", null, "@", "Acetaminophen"],
+    ["68s", "row", "Nonopioid", "1,000 mg 3×/day, up", null, "Pain: dosage", "Acetaminophen"],
     ["68s", "row", "Nonopioid", "First choice for mild-to-moderate", null, "@", "Acetaminophen"],
     ["52s", "key", "Acetaminophen daily ceiling", "3 g a day", null, null]
   ],
@@ -60,7 +59,7 @@
     ["107s", "key", "When zoster needs intravenous acyclovir", "Severe immune compromise or dissemination:", null, null]
   ],
   "adalimumab": [
-    ["101s", "row", "Adalimumab", "40 mg SC once weekly or every 2 weeks", null, "@"],
+    ["101s", "row", "Adalimumab", "40 mg SC once weekly or every 2 weeks", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
   ],
   "adefovir": [
@@ -87,7 +86,7 @@
   ],
   "alendronate": [
     ["51s", "key", "Alendronate", "70 mg by mouth weekly.", null, null],
-    ["51s", "row", "Alendronate", "70 mg PO weekly", null, "@"],
+    ["51s", "row", "Alendronate", "70 mg PO weekly", null, "Osteoporosis: dose, route, and schedule"],
     ["51s", "row", "Alendronate", "CrCl <35 mL/min", null, "@"],
     ["51s", "key", "Bisphosphonate drug holiday", "May be considered after", null, null]
   ],
@@ -170,7 +169,7 @@
     ["H127s", "key", "Age cutoff to add ampicillin in adult bacterial meningitis", "Older than 50 years, or", null, null]
   ],
   "anakinra": [
-    ["101s", "row", "Anakinra", "100 mg SC daily", null, "@"],
+    ["101s", "row", "Anakinra", "100 mg SC daily", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Anakinra", "Increased infection risk, injection-site", null, "@"]
   ],
   "anastrozole": [
@@ -229,7 +228,7 @@
     ["107s", "key", "Statins with HIV", "Ages 40 to 75: give", null, null]
   ],
   "atropine": [
-    ["H286s", "line", "", "If the slow rate", "1 mg IV.", null],
+    ["H286s", "line", "", "If the slow rate", "1 mg IV.", "Slow pulse after an infarction"],
     ["67s", "line", "", "A drug only when", null, "Rattling breath at the end of life"],
     ["H286s", "line", "", "Stable sinus bradycardia: observe.", null, "Stable sinus bradycardia after an infarction"]
   ],
@@ -247,7 +246,7 @@
     ["95s", "hook", "", "Unfit adults get venetoclax plus", null, "Acute myeloid leukemia"]
   ],
   "azathioprine": [
-    ["101s", "row", "Azathioprine", "50–150 mg/day PO in 1–3 divided doses", null, "@"],
+    ["101s", "row", "Azathioprine", "50–150 mg/day PO in 1–3 divided doses", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Azathioprine", "Myelosuppression, hepatotoxicity, lymphoproliferative disorders, nausea,", null, "@"]
   ],
   "azithromycin": [
@@ -267,7 +266,7 @@
     ["108s", "row", "Baloxavir marboxil (oral)", "Resistance emerges quickly (treatment-emergent in", null, "+"]
   ],
   "baricitinib": [
-    ["101s", "row", "Baricitinib", "2 mg PO daily", null, "@"],
+    ["101s", "row", "Baricitinib", "2 mg PO daily", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
   ],
   "barium-sulfate": [
@@ -310,8 +309,8 @@
     ["76s", "hook", "", "Atenolol is not a", "and bisoprolol are.", null]
   ],
   "bivalirudin": [
-    ["74s", "row", "Bivalirudin", "0.75 mg/kg, then 1.75", null, "@"],
-    ["74s", "row", "Bivalirudin", "Less bleeding. Clearance below", null, "@"]
+    ["74s", "row", "Bivalirudin", "0.75 mg/kg, then 1.75", null, "Acute coronary syndrome: dose"],
+    ["74s", "row", "Bivalirudin", "Less bleeding. Clearance below", null, "Acute coronary syndrome: in old age"]
   ],
   "bleomycin": [
     ["95s", "row", "Hodgkin lymphoma, stage I to IIA, in an older patient", "ABVD (doxorubicin, bleomycin, vinblastine,", null, null],
@@ -348,7 +347,7 @@
     ["76s", "row", "Has persistent lung congestion or edema", "Monitor electrolytes closely, above", null, "+"]
   ],
   "buprenorphine": [
-    ["68s", "row", "Buprenorphine patch", "5 mcg/h, changed every", null, "@"],
+    ["68s", "row", "Buprenorphine patch", "5 mcg/h, changed every", null, "Pain: usual adult dose"],
     ["68s", "row", "Buprenorphine patch", "A partial agonist: it", null, "@"],
     ["23s", "hook", "", "Buprenorphine needs no renal dose", null, "Medications for opioid use disorder"]
   ],
@@ -365,7 +364,7 @@
     ["61s", "line", "", "Ergot agonists such as", "lungs and retroperitoneum.", null]
   ],
   "cabozantinib": [
-    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", null]
+    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", "Liver cancer"]
   ],
   "cadexomer-iodine": [
     ["46s", "line", "", "It re-forms, so repeat", null, "Biofilm"]
@@ -413,7 +412,7 @@
   ],
   "capsaicin": [
     ["68s", "key", "Capsaicin 0.075% cream", "A thin film on intact", null, null],
-    ["68s", "row", "Topical", "0.025% or 0.075% gel", null, "@", "Capsaicin"],
+    ["68s", "row", "Topical", "0.025% or 0.075% gel", null, "Pain: dosage", "Capsaicin"],
     ["68s", "row", "Topical", "Burning of skin/eyes/airway; needs", null, "@", "Capsaicin"]
   ],
   "captopril": [
@@ -484,7 +483,7 @@
     ["105s", "hook", "", "A fit older man treated", null, "Empiric CAP regimens"]
   ],
   "celecoxib": [
-    ["68s", "row", "Celecoxib", "100 to 200 mg", null, "@"],
+    ["68s", "row", "Celecoxib", "100 to 200 mg", null, "Pain: dose"],
     ["68s", "row", "Celecoxib", "It blocks only COX-2:", null, "@"],
     ["52s", "line", "", "For the heart naproxen,", "in heart failure.", null]
   ],
@@ -495,7 +494,7 @@
     ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"]
   ],
   "certolizumab-pegol": [
-    ["101s", "row", "Certolizumab", "400 mg SC loading", null, "@"],
+    ["101s", "row", "Certolizumab", "400 mg SC loading", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Certolizumab", "Infections (TB, histoplasmosis, others),", null, "@"]
   ],
   "cetuximab": [
@@ -565,7 +564,7 @@
   ],
   "clarithromycin": [
     ["85s", "key", "Book triple therapy for H. pylori", "A proton pump inhibitor,", null, null],
-    ["85s", "line", "", "In old patients a", "did as well.", null]
+    ["85s", "line", "", "In old patients a", "did as well.", "H. pylori"]
   ],
   "clindamycin": [
     ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"]
@@ -588,18 +587,18 @@
     ["22s", "hook", "", "Taper the clonazepam first. Clonidine", null, null]
   ],
   "clopidogrel": [
-    ["74s", "row", "Clopidogrel", "300 to 600 mg,", null, "@"],
-    ["74s", "row", "Clopidogrel", "Bleeds less than ticagrelor.", null, "@"],
+    ["74s", "row", "Clopidogrel", "300 to 600 mg,", null, "Acute coronary syndrome: dose"],
+    ["74s", "row", "Clopidogrel", "Bleeds less than ticagrelor.", null, "Acute coronary syndrome: in old age"],
     ["27s", "key", "Clopidogrel before surgery", "After coronary stenting: stop", null, null],
     ["74s", "line", "", "From age 70, in", "he bleeds easily.", null]
   ],
   "clozapine": [
     ["60s", "row", "Clozapine", "6.25 to 75 mg", null, "Behavior in dementia: dose a day"],
-    ["61s", "line", "", "If these fail or", null, null],
+    ["61s", "line", "", "If these fail or", null, "Psychosis in Parkinson disease"],
     ["60s", "key", "Hallucinations with Lewy bodies", "Try donepezil. Avoid dopamine blockers.", null, null]
   ],
   "codeine": [
-    ["68s", "row", "Codeine", "15 to 60 mg", null, "@"],
+    ["68s", "row", "Codeine", "15 to 60 mg", null, "Pain: usual adult dose"],
     ["68s", "row", "Codeine", "It works only after", null, "@"],
     ["68s", "row", "Codeine", "Advises avoiding codeine due to", null, "+"]
   ],
@@ -639,7 +638,7 @@
     ["H79s", "row", "Neutropenia (risk rises once ANC <1000/µL; NF threshold <500/µL; prolonged ≥10 days &", "AML induction (anthracycline + cytarabine)", null, "Combination · AML induction"]
   ],
   "dabigatran": [
-    ["77s", "row", "Dabigatran", "150 mg twice a", null, "@"],
+    ["77s", "row", "Dabigatran", "150 mg twice a", null, "Atrial fibrillation: dose and limits"],
     ["77s", "line", "", "A dangerous bleed: for", "dabigatran give idarucizumab.", null],
     ["96s", "row", "Dabigatran", "Idarucizumab", null, "+"]
   ],
@@ -738,7 +737,7 @@
     ["77s", "key", "Heart rate in atrial fibrillation", "Few symptoms: aim for 80", null, null]
   ],
   "diphenhydramine": [
-    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "Dose in old age", "Diphenhydramine"],
+    ["44s", "row", "Antihistamine", "12.5–25 mg", null, "For sleep: dose in old age", "Diphenhydramine"],
     ["83s", "key", "Uremic itch on hemodialysis", "Low-dose gabapentin. Watch for sedation", null, null]
   ],
   "dipyridamole": [
@@ -798,7 +797,7 @@
     ["75s", "row", "Allergic to penicillin", "Azithromycin or clarithromycin 500", null, "Before dental work, allergic to penicillin"]
   ],
   "doxylamine": [
-    ["44s", "row", "Antihistamine", "25 mg", null, "Dose in old age", "Doxylamine"],
+    ["44s", "row", "Antihistamine", "25 mg", null, "For sleep: dose in old age", "Doxylamine"],
     ["93s", "line", "", "Avoid first-generation sedating antihistamines", "the least sedating.", null]
   ],
   "dronabinol": [
@@ -832,7 +831,7 @@
     ["16s", "line", "", "Health-basket medications, such as Duodart", null, "Combination · HMO responsibilities under Procedure 0.4.4"]
   ],
   "edoxaban": [
-    ["77s", "row", "Edoxaban", "60 mg a day.", null, "@"],
+    ["77s", "row", "Edoxaban", "60 mg a day.", null, "Atrial fibrillation: dose and limits"],
     ["77s", "line", "", "On dialysis, or below", null, null],
     ["96s", "row", "Edoxaban", "60 mg daily, after", null, "@"]
   ],
@@ -846,8 +845,8 @@
     ["76s", "hook", "", "Sacubitril/valsartan raises creatinine less often", null, null]
   ],
   "enoxaparin": [
-    ["74s", "row", "Enoxaparin", "1 mg/kg every 12", null, "@"],
-    ["74s", "row", "Enoxaparin", "Clearance below 30 mL/min:", null, "@"],
+    ["74s", "row", "Enoxaparin", "1 mg/kg every 12", null, "Acute coronary syndrome: dose"],
+    ["74s", "row", "Enoxaparin", "Clearance below 30 mL/min:", null, "Acute coronary syndrome: in old age"],
     ["74s", "line", "", "Enoxaparin beside fibrinolysis from", null, null],
     ["74s", "hook", "", "Angioplasty in a very old", null, null]
   ],
@@ -916,13 +915,13 @@
     ["106s", "line", "", "After menopause, consider vaginal", null, null]
   ],
   "eszopiclone": [
-    ["44s", "row", "Z-drug", "1–2 mg", null, "Dose in old age", "Eszopiclone"],
+    ["44s", "row", "Z-drug", "1–2 mg", null, "For sleep: dose in old age", "Eszopiclone"],
     ["44s", "line", "", "Eszopiclone 6 hours", null, "Half-life"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
     ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
   "etanercept": [
-    ["101s", "row", "Etanercept", "25 mg SC twice weekly", null, "@"],
+    ["101s", "row", "Etanercept", "25 mg SC twice weekly", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
   ],
   "ethambutol": [
@@ -1034,8 +1033,8 @@
     ["H375s", "row", "Methotrexate", "co-prescribe folic acid 1 mg/d", "weekly 24 h post-MTX)", null]
   ],
   "fondaparinux": [
-    ["74s", "row", "Fondaparinux", "2.5 mg a day", null, "@"],
-    ["74s", "row", "Fondaparinux", "Not for primary PCI.", null, "@"],
+    ["74s", "row", "Fondaparinux", "2.5 mg a day", null, "Acute coronary syndrome: dose"],
+    ["74s", "row", "Fondaparinux", "Not for primary PCI.", null, "Acute coronary syndrome: in old age"],
     ["74s", "line", "", "Fondaparinux is for an", null, null]
   ],
   "formoterol": [
@@ -1119,7 +1118,7 @@
     ["81s", "line", "", "Watch the heart in", null, null]
   ],
   "golimumab": [
-    ["101s", "row", "Golimumab", "50 mg SC once monthly", null, "@"],
+    ["101s", "row", "Golimumab", "50 mg SC once monthly", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Adalimumab", "Infections (TB, histoplasmosis, others), injection-site", null, "@"]
   ],
   "granisetron": [
@@ -1155,7 +1154,7 @@
     ["79s", "row", "Thiazide / thiazide-like diuretics (chlorthalidone, hydrochlorothiazide, indapamide)", "Volume depletion, hypotension, hyponatremia, hypokalemia,", null, "+"]
   ],
   "hydrocodone": [
-    ["68s", "row", "Opioid", "5 mg q6h", null, "@", "Hydrocodone"],
+    ["68s", "row", "Opioid", "5 mg q6h", null, "Pain: dosage", "Hydrocodone"],
     ["68s", "row", "Opioid", "Often combined with nonopioids,", null, "@", "Hydrocodone"]
   ],
   "hydrocodone-acetaminophen": [
@@ -1169,13 +1168,13 @@
     ["46s", "line", "", "To clean a red,", "to 15 minutes.", null]
   ],
   "hydromorphone": [
-    ["68s", "row", "Hydromorphone", "1 to 2 mg", null, "@"],
+    ["68s", "row", "Hydromorphone", "1 to 2 mg", null, "Pain: usual adult dose"],
     ["68s", "row", "Hydromorphone", "It suits poor kidney", null, "@"],
     ["68s", "line", "", "Hydromorphone: Roughly 4× more potent", null, null]
   ],
   "hydroxychloroquine": [
-    ["101s", "row", "Hydroxychloroquine sulfate", "200–400 mg/day PO in", null, "@"],
-    ["101s", "line", "", "Everyone: hydroxychloroquine, 5 mg/kg", null, null],
+    ["101s", "row", "Hydroxychloroquine maximum dose", "Caps at 5 mg/kg/day", null, "Hazzard: highest dose"],
+    ["101s", "row", "Hydroxychloroquine maximum dose", "200–400 mg/day in two", null, "Ham’s: dose and highest dose"],
     ["101s", "row", "Hydroxychloroquine sulfate", "Retinal toxicity, rash", null, "+"]
   ],
   "hydroxyzine": [
@@ -1188,7 +1187,7 @@
     ["46s", "line", "", "Cleanse open PIs at each", "a surfactant wound cleanser.", null]
   ],
   "ibandronate": [
-    ["51s", "row", "Ibandronate", "150 mg by mouth", null, "@"]
+    ["51s", "row", "Ibandronate", "150 mg by mouth", null, "Osteoporosis: dose, effect, trap"]
   ],
   "ibrutinib": [
     ["95s", "line", "", "Ibrutinib increases bleeding risk.", "failure, and hypertension.", null]
@@ -1237,7 +1236,7 @@
     ["68s", "row", "Indomethacin or ketorolac", "Bleeding from the gut", null, "@"]
   ],
   "infliximab": [
-    ["101s", "row", "Infliximab", "3–10 mg/kg IV at weeks", null, "@"],
+    ["101s", "row", "Infliximab", "3–10 mg/kg IV at weeks", null, "Rheumatoid arthritis: usual dose"],
     ["84s", "row", "Infliximab (anti-TNF)", "Contraindicated in class III–IV heart", null, "+"]
   ],
   "insulin-aspart": [
@@ -1258,11 +1257,11 @@
   ],
   "insulin-glargine": [
     ["99s", "line", "", "Long-acting insulins cause fewer", null, null],
-    ["99s", "line", "", "In type 2 diabetes give", null, null]
+    ["99s", "line", "", "In type 2 diabetes give", null, "In the last days of life, type 2 diabetes"]
   ],
   "insulin-glargine-lixisenatide": [
     ["99s", "line", "", "Avoid exenatide and lixisenatide", "eGFR of 30.", "Ingredient · Lixisenatide"],
-    ["99s", "line", "", "In type 2 diabetes give", null, "Ingredient · Glargine"]
+    ["99s", "line", "", "Long-acting insulins cause fewer", null, "Ingredient · Glargine"]
   ],
   "insulin-glulisine": [
     ["99s", "row", "Rapid-acting (lispro, aspart, glulisine)", "45 to 75 minutes", null, "Rapid-acting, peak"],
@@ -1374,7 +1373,7 @@
     ["57s", "hook", "", "Lecanemab and donanemab need confirmed", null, null]
   ],
   "leflunomide": [
-    ["101s", "row", "Leflunomide", "10–20 mg/day PO as a single dose", null, "@"],
+    ["101s", "row", "Leflunomide", "10–20 mg/day PO as a single dose", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Leflunomide", "Myelosuppression, hepatotoxicity, cirrhosis, diarrhea, hair loss", null, "@"]
   ],
   "lemborexant": [
@@ -1426,7 +1425,7 @@
     ["107s", "row", "Topical", "Lidocaine 5% patch (up to 3 patches/day)", null, "+"]
   ],
   "linaclotide": [
-    ["87s", "row", "Linaclotide and plecanatide", "Diarrhea. Plecanatide: 3 mg", null, "@"],
+    ["87s", "row", "Linaclotide and plecanatide", "Linaclotide lacks trials in older people.", "", "@"],
     ["87s", "row", "Linaclotide and plecanatide", "Activate guanylate cyclase C", null, "@"]
   ],
   "linagliptin": [
@@ -1443,8 +1442,8 @@
   "lisinopril": [
     ["76s", "line", "", "A dry cough makes", "the ACE inhibitor.", null],
     ["76s", "line", "", "Combining an ACE inhibitor", "events without benefit.", null],
-    ["76s", "row", "Lisinopril", "A low dose", null, "@"],
-    ["76s", "row", "Lisinopril", "20 to 40 mg", null, "@"]
+    ["76s", "row", "Lisinopril", "A low dose", null, "Heart failure: start"],
+    ["76s", "row", "Lisinopril", "20 to 40 mg", null, "Heart failure: target"]
   ],
   "lithium": [
     ["60s", "key", "Lithium toxicity from other drugs", "Thiazides, loop diuretics, ACE inhibitors,", null, null]
@@ -1512,7 +1511,7 @@
     ["44s", "hook", "", "With Parkinson disease and dream", null, null]
   ],
   "meloxicam": [
-    ["68s", "row", "Meloxicam or diclofenac", "Meloxicam 7.5 to 15", null, "@"],
+    ["68s", "row", "Meloxicam or diclofenac", "Meloxicam 7.5 to 15", null, "Pain: dose"],
     ["68s", "row", "Meloxicam or diclofenac", "Not for long-term use", null, "@"],
     ["52s", "line", "", "Names that mislead: meloxicam", "inhibitor with it.", null]
   ],
@@ -1552,7 +1551,7 @@
     ["99s", "key", "Kidney limits of the drugs", "Metformin: not with an estimated", "start it below 45.", "Ingredient · Metformin"]
   ],
   "methadone": [
-    ["68s", "row", "Methadone", "2.5 to 10 mg", null, "@"],
+    ["68s", "row", "Methadone", "2.5 to 10 mg", null, "Pain: usual adult dose"],
     ["68s", "row", "Methadone", "It builds up, because", null, "@"],
     ["68s", "row", "Opioid", "Highly variable half-life (toxicity", null, "@", "Methadone"],
     ["23s", "row", "Methadone", "Slight retention advantage over buprenorphine,", null, "@"]
@@ -1572,7 +1571,7 @@
   "methotrexate": [
     ["101s", "row", "Methotrexate", "Myelosuppression, hepatotoxicity, hepatic fibrosis/cirrhosis,", null, "@"],
     ["101s", "key", "Methotrexate and the flu vaccine", "Hold methotrexate for 2 weeks", null, null],
-    ["101s", "row", "Methotrexate", "7.5–25 mg once weekly PO", null, "@"],
+    ["101s", "row", "Methotrexate", "7.5–25 mg once weekly PO", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "hook", "", "Two weeks without methotrexate after", null, null]
   ],
   "methylcellulose": [
@@ -1602,7 +1601,7 @@
   ],
   "metolazone": [
     ["76s", "row", "Loop plus thiazide-like diuretics", "Metolazone 2.5–10 mg daily overcomes diuretic resistance (watch electrolytes)", null, null],
-    ["76s", "row", "Metolazone, added", "2.5 to 10 mg", null, "@"],
+    ["76s", "row", "Metolazone, added", "2.5 to 10 mg", null, "Heart failure: usual daily dose"],
     ["76s", "row", "Metolazone, added", "When the loop diuretic", null, "@"]
   ],
   "metoprolol": [
@@ -1641,7 +1640,7 @@
   ],
   "mineral-oil": [
     ["87s", "key", "Laxative side effects", "Senna: melanosis coli. Oral mineral", null, null],
-    ["87s", "row", "Mineral oil by mouth", "Paraffin oil lubricates the", null, "@"],
+    ["87s", "row", "Mineral oil by mouth", "Paraffin oil lubricates the", "in older adults", "@"],
     ["87s", "row", "Mineral oil by mouth", "Lipoid pneumonia when aspirated,", null, "@"]
   ],
   "minocycline": [
@@ -1653,7 +1652,7 @@
   ],
   "mirabegron": [
     ["47s", "key", "Mirabegron", "25 to 50 mg a", null, null],
-    ["47s", "row", "Mirabegron", "25 to 50 mg", null, "@"],
+    ["47s", "row", "Mirabegron", "25 to 50 mg", null, "Bladder: dose"],
     ["47s", "row", "Mirabegron", "Mirabegron can raise blood", null, "@"],
     ["38s", "hook", "", "An older woman with frequency", null, null]
   ],
@@ -1926,7 +1925,7 @@
     ["76s", "row", "ACE inhibitor", "It may be reasonable,", null, "+"]
   ],
   "permethrin": [
-    ["104s", "line", "", "Prefer permethrin 5% cream", "for crusted scabies.", null]
+    ["104s", "line", "", "Prefer permethrin 5% cream", "for crusted scabies.", "Scabies in a nursing home"]
   ],
   "perphenazine": [
     ["60s", "line", "", "All antipsychotics carry a boxed", "weight gain and parkinsonism.", "Class · Antipsychotics"]
@@ -1971,7 +1970,8 @@
     ["80s", "line", "", "Rash in the sun:", null, "With pirfenidone"]
   ],
   "plecanatide": [
-    ["87s", "row", "Linaclotide and plecanatide", "Diarrhea. Plecanatide: 3 mg", null, "@"]
+    ["87s", "row", "Linaclotide and plecanatide", "Plecanatide: 3 mg by", "mouth once daily", "@"],
+    ["87s", "row", "Linaclotide and plecanatide", "Activate guanylate cyclase C", null, "@"]
   ],
   "polyethylene-glycol": [
     ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null],
@@ -2019,7 +2019,7 @@
     ["68s", "key", "Gabapentin and pregabalin", "Reduce below creatinine clearance 60 mL/min.", "", "Kidney function"]
   ],
   "prilocaine": [
-    ["46s", "line", "", "EMLA cream, tested in", "on before debridement.", null],
+    ["46s", "line", "", "EMLA cream, tested in", "on before debridement.", "Venous ulcer"],
     ["103s", "line", "", "Topical diclofenac, lidocaine, capsaicin", null, null]
   ],
   "primidone": [
@@ -2110,10 +2110,10 @@
     ["85s", "row", "Rabeprazole", "10 mg / 40", null, "Half / double dose"]
   ],
   "raloxifene": [
-    ["51s", "row", "Raloxifene", "60 mg by mouth", null, "@"]
+    ["51s", "row", "Raloxifene", "60 mg by mouth", null, "Osteoporosis: dose, effect, trap"]
   ],
   "ramelteon": [
-    ["44s", "row", "Melatonin receptor agonist", "8 mg", null, "Dose in old age", "Ramelteon"],
+    ["44s", "row", "Melatonin receptor agonist", "8 mg", null, "For sleep: dose in old age", "Ramelteon"],
     ["44s", "row", "Cannot fall asleep", "Ramelteon 8 mg Dizziness,", null, null]
   ],
   "ramipril": [
@@ -2123,8 +2123,8 @@
     ["74s", "hook", "", "After a heart attack with", null, null]
   ],
   "ramucirumab": [
-    ["92s", "line", "", "Ramucirumab, alone or with", null, null],
-    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", null, null]
+    ["92s", "line", "", "Ramucirumab, alone or with", null, "Stomach cancer"],
+    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", null, "Liver cancer"]
   ],
   "ranitidine": [
     ["60s", "line", "", "Some anticholinergic drugs are", null, null]
@@ -2137,7 +2137,7 @@
     ["104s", "line", "", "Recombinant zoster vaccine (RZV) in", null, null]
   ],
   "regorafenib": [
-    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", null]
+    ["92s", "line", "", "Regorafenib, cabozantinib and nivolumab", "benefit after sorafenib.", "Liver cancer"]
   ],
   "remdesivir": [
     ["108s", "row", "High-risk symptomatic outpatient (alternative)", "200 mg day 1,", null, "At home, at high risk"],
@@ -2181,7 +2181,7 @@
     ["108s", "line", "", "Exam: amantadine and rimantadine", null, null]
   ],
   "risedronate": [
-    ["51s", "row", "Risedronate", "35 mg once a", null, "@"],
+    ["51s", "row", "Risedronate", "35 mg once a", null, "Osteoporosis: dose, effect, trap"],
     ["51s", "row", "Risedronate renal cutoff", "CrCl <30 mL/min", "", "Renal cutoff"]
   ],
   "risperidone": [
@@ -2194,11 +2194,11 @@
     ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with ritonavir", null, "Combination · Nirmatrelvir–ritonavir for COVID-19"]
   ],
   "rituximab": [
-    ["101s", "row", "Rituximab", "1,000 mg IV at", null, "@"],
+    ["101s", "row", "Rituximab", "1,000 mg IV at", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Rituximab", "Increased infection risk, progressive multifocal", null, "@"]
   ],
   "rivaroxaban": [
-    ["77s", "row", "Rivaroxaban", "20 mg a day.", null, "@"],
+    ["77s", "row", "Rivaroxaban", "20 mg a day.", null, "Atrial fibrillation: dose and limits"],
     ["96s", "row", "Rivaroxaban", "15 mg twice daily", null, "@"],
     ["96s", "key", "Rivaroxaban for a clot", "15 mg twice daily for", null, null],
     ["77s", "hook", "", "For long-term treatment the Beers", null, null]
@@ -2338,7 +2338,7 @@
   ],
   "solifenacin": [
     ["47s", "row", "Antimuscarinic", "not recommended in severe liver", "mg if CrCl <30", "Solifenacin"],
-    ["47s", "row", "Solifenacin", "5 to 10 mg", null, "@"],
+    ["47s", "row", "Solifenacin", "5 to 10 mg", null, "Bladder: dose"],
     ["47s", "row", "Solifenacin", "Lower dose in severe", null, "@"]
   ],
   "sonidegib": [
@@ -2389,7 +2389,7 @@
     ["H67s", "line", "", "Most often caused by sulfonamides, penicillins, and cephalosporins.", "", "Class · Sulfonamide antibiotics · Immune hapten neutropenia"]
   ],
   "sulfasalazine": [
-    ["101s", "row", "Sulfasalazine", "500–3,000 mg/day PO in 2–4 divided doses", null, "@"],
+    ["101s", "row", "Sulfasalazine", "500–3,000 mg/day PO in 2–4 divided doses", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "line", "", "Sulfasalazine: low white cells,", null, null]
   ],
   "sulindac": [
@@ -2434,7 +2434,7 @@
     ["44s", "row", "One sleep, later every day", "Non-24-hour rhythm, mostly in", null, null]
   ],
   "temazepam": [
-    ["44s", "row", "Benzodiazepine", "7.5 mg", null, "Dose in old age", "Temazepam"],
+    ["44s", "row", "Benzodiazepine", "7.5 mg", null, "For sleep: dose in old age", "Temazepam"],
     ["44s", "line", "", "Temazepam 8.8 hours", null, "Half-life"],
     ["44s", "line", "", "All benzodiazepines, above all", null, "Not for sleep"]
   ],
@@ -2492,8 +2492,8 @@
     ["27s", "line", "", "No chlorpromazine and no thioridazine.", "", "Delirium after an operation"]
   ],
   "ticagrelor": [
-    ["74s", "row", "Ticagrelor", "180 mg, then 90", null, "@"],
-    ["74s", "row", "Ticagrelor", "Seems safe from 75.", null, "@"],
+    ["74s", "row", "Ticagrelor", "180 mg, then 90", null, "Acute coronary syndrome: dose"],
+    ["74s", "row", "Ticagrelor", "Seems safe from 75.", null, "Acute coronary syndrome: in old age"],
     ["74s", "line", "", "From age 70, in", "he bleeds easily.", null],
     ["74s", "hook", "", "Angioplasty in a very old", null, null]
   ],
@@ -2526,11 +2526,11 @@
     ["H321s", "row", "Aminoglycosides", "Nonoliguric AKI (over 400", null, null]
   ],
   "tocilizumab": [
-    ["101s", "row", "Tocilizumab", "4–8 mg/kg IV every 4", null, "@"],
+    ["101s", "row", "Tocilizumab", "4–8 mg/kg IV every 4", null, "Rheumatoid arthritis: usual dose"],
     ["100s", "hook", "", "With a high risk of", null, "Giant cell arteritis"]
   ],
   "tofacitinib": [
-    ["101s", "row", "Tofacitinib", "11 mg PO daily", null, "@"],
+    ["101s", "row", "Tofacitinib", "11 mg PO daily", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
   ],
   "tolazamide": [
@@ -2549,7 +2549,7 @@
     ["91s", "hook", "", "Carboplatin can replace cisplatin in", null, "Small-cell lung cancer"]
   ],
   "torsemide": [
-    ["76s", "row", "Torsemide", "5 to 100 mg", null, "@"],
+    ["76s", "row", "Torsemide", "5 to 100 mg", null, "Heart failure: usual daily dose"],
     ["76s", "row", "Torsemide", "Better absorbed, acts 12", null, "@"]
   ],
   "tramadol": [
@@ -2583,7 +2583,7 @@
     ["22s", "row", "Two RAS inhibitors", "High potassium In chronic", null, null]
   ],
   "triazolam": [
-    ["44s", "row", "Benzodiazepine", "0.125–0.25 mg", null, "Dose in old age", "Triazolam"],
+    ["44s", "row", "Benzodiazepine", "0.125–0.25 mg", null, "For sleep: dose in old age", "Triazolam"],
     ["44s", "row", "Benzodiazepine", "Enhances GABA; drowsiness, dizziness, amnesia, falls, tolerance,", null, null, "Triazolam"],
     ["44s", "line", "", "Triazolam is indicated only for", "tolerance develops with temazepam.", null]
   ],
@@ -2599,7 +2599,7 @@
     ["104s", "hook", "", "Cystitis: no nitrofurantoin below creatinine", null, null]
   ],
   "trospium": [
-    ["47s", "row", "Trospium", "20 mg twice a", null, "@"],
+    ["47s", "row", "Trospium", "20 mg twice a", null, "Bladder: dose"],
     ["58s", "hook", "", "Stop trospium, other anticholinergics and", null, "Delirium · Precipitants and culprit drugs"]
   ],
   "tucatinib": [
@@ -2614,7 +2614,7 @@
     ["81s", "key", "Harms of inhaled corticosteroids", "Pneumonia: 1.2 to 1.6 times", null, "Ingredient · Fluticasone · Harms of inhaled corticosteroids"]
   ],
   "upadacitinib": [
-    ["101s", "row", "Upadacitinib", "15 mg PO once daily", null, "@"],
+    ["101s", "row", "Upadacitinib", "15 mg PO once daily", null, "Rheumatoid arthritis: usual dose"],
     ["101s", "row", "Tofacitinib", "Increased risk of MACE, VTE, infections, and overall mortality", null, "@"]
   ],
   "valacyclovir": [
@@ -2662,7 +2662,7 @@
     ["76s", "line", "", "Vericiguat—an oral soluble guanylyl cyclase", "in 2022 AHA/ACC/HFSA guidelines).", "Heart failure with reduced ejection fraction"]
   ],
   "vibegron": [
-    ["47s", "row", "Vibegron", "75 mg a day.", null, "@"],
+    ["47s", "row", "Vibegron", "75 mg a day.", null, "Bladder: dose"],
     ["47s", "row", "Vibegron", "No significant change of", null, "@"]
   ],
   "vilanterol": [
@@ -2713,7 +2713,7 @@
     ["80s", "row", "Leukotriene receptor antagonist (LRA)", "Controller medication; not as effective as ICS", null, "Class · Leukotriene receptor antagonist (LRA) · Asthma"]
   ],
   "zaleplon": [
-    ["44s", "row", "Z-drug", "5 mg", null, "Dose in old age", "Zaleplon"],
+    ["44s", "row", "Z-drug", "5 mg", null, "For sleep: dose in old age", "Zaleplon"],
     ["44s", "line", "", "Z-drugs (zolpidem, zaleplon, eszopiclone,", "to avoid them.", null],
     ["44s", "line", "", "After even one complex", "or eszopiclone again.", null]
   ],
@@ -2725,11 +2725,11 @@
     ["103s", "hook", "", "Review medications for painful myopathy", null, null]
   ],
   "ziprasidone": [
-    ["58s", "row", "First-line", "5.0–10.0 mg IM (max", null, "@"],
+    ["58s", "row", "First-line", "5.0–10.0 mg IM (max", null, "Delirium: dosing"],
     ["58s", "row", "First-line", "Cardiac toxicity (arrhythmia, heart", null, "@"]
   ],
   "zoledronic-acid": [
-    ["51s", "row", "Zoledronic acid", "5 mg into a", null, "@"],
+    ["51s", "row", "Zoledronic acid", "5 mg into a", null, "Osteoporosis: dose, effect, trap"],
     ["51s", "line", "", "Weak kidneys: no alendronate", "30 or below.", null],
     ["90s", "hook", "", "Zoledronic acid is proven", null, null],
     ["90s", "key", "Bone drugs for metastases", "Zoledronic acid is the only", "in severe renal impairment.", "Advanced prostate cancer · Bone metastases"]
