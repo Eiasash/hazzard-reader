@@ -297,7 +297,11 @@
     function note(item,id){mark('note',item,null,markPlace(id))}
     function tap(el,name){
       if(!el)return;
-      if(el.matches(selector)&&(!el.matches('summary')||!el.parentElement.open))u.disclosure(revealKey(el),'opened');
+      if(el.matches(selector)&&(!el.matches('summary')||!el.parentElement.open)){
+        u.disclosure(revealKey(el),'opened');
+        // Name only printed titles of a chapter page, never text from the notebook.
+        if(view.read&&el.closest('#copy'))u.step('reveal',view.read,el.textContent.trim().slice(0,80));
+      }
       // Capture pre-existing marks too, before the reader deletes or edits one.
       if(view.read&&el.id==='markDelete')markPlace(one('#highlightEditor select')?.value);
       if(el.matches('summary')&&!el.parentElement.open){
@@ -319,6 +323,15 @@
       if(view.kind&&view.phase!=='finished'){
         const counter={'question list':'list','previous question':'prev','cross out':'cross','save question':'save',
           'question note':'note','flag explanation':'flag','try again':'retry','mark for review':'flag'};
+        if(name==='cross out'&&view.q){
+          const button=el.closest('.mcq-option-row')?.querySelector('[data-cross]'),choice=Number(button?.dataset.cross);
+          if(button){
+            const out=button.getAttribute('aria-pressed')!=='true';
+            u.step('cross',view.q.id,choice,out);
+            // Count each crossing. Restoring one from before the log was cleared must not cancel a new one.
+            if(out&&(view.q.accepted||[view.q.c]).includes(choice))u.count('crossRight');
+          }
+        }
         if(name==='answer sources'&&!el.parentElement.open)u.count('sources');
         else if(Object.hasOwn(counter,name))u.count(counter[name]);
         else if(el.matches('a[href]')&&el.closest('.mcq-question,.sim-page')){
@@ -898,7 +911,8 @@
         tick();lookedAgain();
         const prev=searches.get(box);
         const continuation=prev?.text&&!prev.hit&&studyTime-prev.start<minute&&text.trim().startsWith(prev.text);
-        if(!continuation&&previousSearch&&studyTime-previousSearch.start<minute)checkSearch(previousSearch);
+        // A page that was opened and read answered its search.
+        if(!continuation&&previousSearch&&studyTime-previousSearch.start<minute&&!(studyTime-previousSearch.hitAt>=10000))checkSearch(previousSearch);
         searches.set(box,continuation?{...prev,done:false}:{box,start:studyTime,key:Date.now()});
       },
       search(box,letters,empty,text,none){
@@ -932,7 +946,7 @@
         const s=searches.get(box);if(!s?.done||s.hit)return;
         const x=bucket(row(),'x',box);
         step('result',s.key,String(destination).slice(0,80));arrive('search',s);arrival.pending=true;
-        inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;
+        inc(x,'hit');inc(x,'t',studyTime-s.start);s.hit=true;s.hitAt=studyTime;
       },
       end(step){if(name)inc(bucket(row(),'end',name),step)}
     };
