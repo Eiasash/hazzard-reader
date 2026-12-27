@@ -389,15 +389,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 /* A trap of two paragraphs in one box: the first carries the class again and must not bring a second frame. */
 #copy.reading-copy .mistake-trap > p.mistake-trap:not([hidden],details,:last-child) {margin:0 0 var(--prose-gap);padding:0;border:0;background:none;font:inherit}
 #reader #copy.reading-copy .study-current-practice:not(details) p:not([hidden],.meta,.eyebrow):not(:has(~ :is(p,ul,ol):not([hidden]))) {margin-block-end:0}
-#copy .reading-actions-only {margin-block-end:4px}
-#copy .reading-actions-only .reading-table-subject {position:absolute}
 #copy .reading-media-footer {align-items:center;gap:4px 12px}
 
-#copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
-#copy .reading-table-title.reading-actions-only {min-height:36px}
-#copy.reading-copy .heading-beside-actions {display:flow-root;margin-block-end:4px}
-#copy .heading-beside-actions + .table-wrap {margin-block-start:0}
-#copy .heading-beside-actions + .table-wrap > .reading-actions-only[hidden] {display:none}
 #copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
 #copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
 
@@ -533,7 +526,7 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
   #copy :is(tr, .mistake-trap, .memory-hook) {break-inside:avoid}
 }
 
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) :is(.reading-table-frame:not([hidden]),.heading-beside-actions) {
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-frame:not([hidden]) {
   & .table-actions {float:inline-end;display:flex;margin:0;margin-inline-start:8px;gap:0}
   & .table-actions button {
     display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;

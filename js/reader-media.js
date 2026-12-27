@@ -584,13 +584,16 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   const previous=neighbor(wrap,'previousElementSibling');
   if(previous?.matches('h2,h3,h4,p:has(>strong:only-child)')&&
      tableText(previous).trim()===display.trim()&&!subject.matches('[data-marked],:has([data-marked])')){
-    subject.classList.add('sr-only');
-    title.classList.add('reading-actions-only');
-    // This short heading leaves room for the two buttons on its own line.
-    if(previous.nextElementSibling===wrap){
-      previous.classList.add('heading-beside-actions');
-      previous.prepend(bar);
-      title.hidden=true;
+    // Use the actual heading as the table title, including its existing
+    // jump ID and saved marks. The icons stay inside the same title bar.
+    if(subject!==source){
+      previous.classList.add('reading-table-subject');
+      subject.replaceWith(previous);
+      if(previous.matches('h2,h3,h4')){
+        title.removeAttribute('role');title.removeAttribute('aria-level');
+      }
+    }else if(!previous.matches('[data-marked],:has([data-marked]),h2,h3,h4')){
+      previous.dataset.tableHeadingCopy='';
     }
   }
   wrap.prepend(title);
