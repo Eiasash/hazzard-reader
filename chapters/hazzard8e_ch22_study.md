@@ -130,7 +130,7 @@ Avoid **three or more** brain-active drugs together: falls and fractures increas
 The Beers list accepts an antipsychotic for approved uses such as:
 
 - schizophrenia
-- **bipolar disorder**, an accepted use on the Beers list
+- **bipolar disorder**, the answer in the exam
 - psychosis in Parkinson disease
 - major depression, as an add-on
 - vomiting, short term only
@@ -317,7 +317,7 @@ The first four rows are **pharmacokinetics**, what the body does to the drug. Th
 
 Consider a lower starting dose of warfarin too. Weight may also guide the dose of a drug.
 
-The kidney does not explain the longer effect of clonazepam: less than 2% leaves unchanged in the urine<span class="study-source-link"> (Klonopin label, 2025)</span>.
+The kidney does not explain the longer effect of clonazepam: less than 2% leaves unchanged in the urine. Its metabolites do leave through the kidneys, so be cautious when kidney function is impaired<span class="study-source-link"> (Klonopin label, 2025)</span>.
 
 Short-acting benzodiazepines and Z-drugs such as zolpidem may carry a similar risk of fall injuries to long-acting benzodiazepines.
 
@@ -477,9 +477,9 @@ Women get more psychoactive drugs, have more adverse events and discuss stopping
 
 | The point | Beers 2023, and STOPP/START version 3 |
 |---|---|
-| **What it lists** | Beers: drugs to avoid or use with caution<br>STOPP: 133 drugs to stop<br>START: 57 missing drugs |
+| **What it lists** | Beers: drugs to avoid or use with caution<br>STOPP: 133 criteria for drugs to stop<br>START: 57 criteria for missing drugs |
 | **For whom** | Both: age 65 or older<br>Beers: not in hospice or end-of-life care |
-| **Benzodiazepines** | Beers: avoid all<br>STOPP: not for 4 weeks or longer |
+| **Benzodiazepines** | Beers: avoid all<br>STOPP: not for 4 weeks or longer; for insomnia, not for 2 weeks or longer |
 | **Antipsychotics in parkinsonism** | Beers, for Parkinson disease: only clozapine, pimavanserin, quetiapine<br>STOPP, for parkinsonism and dementia with Lewy bodies: only clozapine, quetiapine |
 
 Beers also sorts by disease, other drugs and kidney function. STOPP also flags any drug without an indication, taken too long or duplicated. **STOPPFrail** is for the extremely frail near the end of life.
@@ -511,7 +511,7 @@ Trials often leave out older adults, above all women, frail people and those wit
 
 A **propensity score**, used against confounding, is the probability of receiving a drug, predicted from baseline characteristics.
 
-In this chapter the **zolpidem** dose for women is half the dose for men. **In older patients both sexes get the same low dose:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien labels, FDA)</span>.
+In this chapter the **zolpidem** dose for women is half the dose for men. In older patients the label gives both sexes the same low dose: 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien labels, FDA)</span>. **The Beers list still says to avoid it.**
 
 <p class="section-sources">Sources: <a href="?chapter=22#p301">Hazzard pp. 301–302</a>, <a href="?chapter=22#p308">308–311</a></p>
 
