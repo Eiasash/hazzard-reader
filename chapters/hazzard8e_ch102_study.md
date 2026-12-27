@@ -248,7 +248,7 @@ The book finds weakness in almost every sciatica, Harrison<span class="study-sou
 **Disc with sciatica**
 
 - **First:** it usually improves by itself. Avoid prolonged bed rest.
-- **Then:** an **epidural steroid injection** may help. Consider surgery only if the pain persists despite conservative care.
+- **Then:** an **epidural steroid injection** may help. Consider surgery only if the pain persists despite conservative care and an injection<span class="study-source-link"> (Harrison 22e, p. 128)</span>.
 - A severe or progressive neurologic deficit needs decompression<span class="study-source-link"> (Harrison 22e, p. 128, 2025)</span>.
 
 **Mechanical pain**
