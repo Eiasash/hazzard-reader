@@ -606,7 +606,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
     }
   }
   // A table that opens a fold of the same name does not say the name again under it.
-  if(subject!==source&&previous?.matches('summary')&&sameTitle(previous)&&!subject.matches('[data-marked],:has([data-marked])')){
+  if(subject!==source&&previous?.matches('.reading-guide > summary')&&sameTitle(previous)&&!subject.matches('[data-marked],:has([data-marked])')){
     subject.hidden=true;title.removeAttribute('role');title.removeAttribute('aria-level');
   }
   wrap.prepend(title);
